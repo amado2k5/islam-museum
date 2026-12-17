@@ -1,0 +1,221 @@
+id: is-g05.u7
+number: 7
+slug: unit-7
+title: A fair share
+question: What makes a share fair?
+intro: |
+  A trust is something given to you to look after. In this unit you look at sharing water, a gift and food. You learn to compare equal shares with shares that fit a need, and to hear each side.
+lessons: [is-g05.u7.l25, is-g05.u7.l26, is-g05.u7.l27, is-g05.u7.l28]
+likely_error: "Judging by who spoke first."
+repair: "Hear each side and check the need."
+summary_points:
+  - "An equal share gives the same to each. A share by need gives each what it must have."
+  - "A report in Sahih al-Bukhari says a father was told to be just to his children."
+  - "A report says the Ash'ari tribe gathered food in one cloth and shared it equally with a measure."
+  - "Verses 4:58 and 16:90 ask for justice."
+  - "Before deciding, hear each side and check each need. Speaking first is not a reason."
+key_visual: is-g05-u7-fair-path
+handout:
+  title: My fair turn card
+  task: |
+    Think of a pretend case with two or three children and one thing to share. Write what each one needs. Write one question you would ask each. Choose a fair turn and give one reason. Draw the shared thing at the top of the page.
+  needs: Paper and a pen.
+investigation:
+  id: is-g05.u7.inv
+  title: One magnifying glass
+  minutes: 20
+  brief: "Three children on a nature walk have one magnifying glass. Work out a fair turn, and write a reason card."
+  steps:
+    - id: needs
+      title: Read the needs
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Dina must draw a leaf before the walk ends. Omar wants to look at a stone. Hiba wants to look at a feather she found. There is one glass for all three.
+        - type: sort
+          id: facts
+          evidence: guided
+          prompt: Which cards are needs, and which only say who spoke first?
+          categories:
+            - { id: need, label: A need }
+            - { id: speed, label: Only about who was first }
+          items:
+            - { id: a, text: Dina must finish a drawing before the walk ends., category: need, feedback: "It says what Dina must do and by when." }
+            - { id: b, text: Omar shouted before the others., category: speed, feedback: "Shouting first tells nothing about what he needs." }
+            - { id: c, text: Hiba wants to study the lines on a feather., category: need, feedback: "It says what she wants to use it for." }
+            - { id: d, text: Omar reached the glass first., category: speed, feedback: "Reaching first is not a need." }
+          hint: Ask whether the card says what the glass is for.
+    - id: plan
+      title: Choose a turn
+      minutes: 5
+      blocks:
+        - type: choice
+          id: plan
+          evidence: guided
+          prompt: Which plan fits best?
+          options:
+            - { id: dina, text: "Dina first for a short turn, then the other two in turn.", correct: true, feedback: "Yes. It fits the deadline and gives everyone a turn." }
+            - { id: omar, text: "Omar keeps it, because he reached it first.", feedback: "That judges by speed, not by need." }
+            - { id: none, text: Nobody uses the glass., feedback: "Then nobody's need is met." }
+          unsure: Who has something that cannot wait?
+          hint: Look for the need with a time limit.
+    - id: write
+      title: Write the card
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "A card for two children sharing one ruler."
+          moves:
+            - { label: Each side, text: "I asked both what they need it for." }
+            - { label: Rule, text: "Neha first for two minutes, then Ali." }
+            - { label: Reason, text: "Neha only has one line to draw, and Ali has many." }
+        - type: teachback
+          id: card
+          prompt: "Write your own reason card for the magnifying glass."
+          model: |
+            I would ask each child what they need. Dina has a deadline, so she goes first for a short turn. Then Omar and Hiba take turns. I would check that everyone had a turn.
+          criteria:
+            - "It says what at least two children need."
+            - "It gives a turn plan with a reason."
+            - "It does not judge by who spoke or reached first."
+  product: A reason card for a fair turn.
+  self_check:
+    - "My card says what each child needs."
+    - "My plan has a reason."
+    - "My reason is not about who was first."
+  paper: "Copy the three needs onto slips. Lay them in turn order and write the reason card underneath."
+checks:
+  a:
+    id: is-g05.u7.ca
+    title: Check A
+    items:
+      - id: is-g05.u7.ca.1
+        goal: is-g05.u7.o27
+        kind: recall
+        rationale: "Recall of the Ash'ari sharing from lesson 27."
+        type: choice
+        prompt: "What did the Ash'ari tribe do when food ran short?"
+        options:
+          - { id: cloth, text: "Gathered it in one cloth and shared it equally with a measure.", correct: true, feedback: "Yes. That is what the report says." }
+          - { id: own, text: "Each family kept its own food and ate apart.", feedback: "The report says they gathered it together." }
+          - { id: sell, text: "Sold the food and shared the money.", feedback: "The report says nothing about selling." }
+        unsure: Think of the cloth.
+        hint: Recall what they used to divide the food.
+      - id: is-g05.u7.ca.2
+        goal: is-g05.u7.o25
+        kind: meaning
+        rationale: "Meaning of a share by need from lesson 25."
+        type: choice
+        prompt: "Which is a share by need?"
+        options:
+          - { id: need, text: "The longer job gets more time.", correct: true, feedback: "Yes. The share follows what the job must have." }
+          - { id: equal, text: "Each job gets the same time.", feedback: "That is an equal share." }
+          - { id: first, text: "The first to ask gets the time.", feedback: "Asking first is not a need." }
+        unsure: Which answer looks at the job itself?
+        hint: A need is about what must be done.
+      - id: is-g05.u7.ca.3
+        goal: is-g05.u7.o26
+        kind: source
+        show: "h:bukhari-2587"
+        rationale: "Source use from lesson 26: what the report asks of the father."
+        type: choice
+        prompt: "What does this report show Prophet Muhammad asking the father?"
+        options:
+          - { id: all, text: "Whether he had given the like to all his children.", correct: true, feedback: "Yes. That is the question in the report." }
+          - { id: cost, text: "Whether the gift had been expensive.", feedback: "The report does not mention the cost." }
+          - { id: thanks, text: "Whether the son had thanked him.", feedback: "The report says nothing about thanks." }
+        unsure: Look at the question about the children.
+        hint: The question is about more than one child.
+      - id: is-g05.u7.ca.4
+        goal: is-g05.u7.o28
+        kind: apply
+        rationale: "Hearing both sides before deciding, lesson 28."
+        type: choice
+        prompt: "Two children each say the football is theirs for this break. What do you do first?"
+        options:
+          - { id: ask, text: "Ask each what was agreed and what they need.", correct: true, feedback: "Yes. Both sides are heard first." }
+          - { id: first, text: "Give it to the one who spoke first.", feedback: "Speaking first is not a reason." }
+          - { id: take, text: "Take the ball away from both for the day.", feedback: "That decides without hearing anyone." }
+        unsure: How many sides have you heard?
+        hint: Think about what you still do not know.
+      - id: is-g05.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error of judging by who spoke first."
+        type: choice
+        prompt: "At a craft table, Ana asks first for the glue. Ben's model will fall apart without it now. What is fair?"
+        options:
+          - { id: check, text: "Hear both, then let Ben go first for the urgent part.", correct: true, feedback: "Yes. The need matters more than who asked first." }
+          - { id: ana, text: "Give it all to Ana, since she asked first.", feedback: "That judges by speed and misses Ben's need." }
+          - { id: half, text: "Give each half a minute without asking.", feedback: "Equal time may not save the model." }
+        unsure: What happens if Ben has to wait?
+        hint: Compare what each child needs right now.
+  b:
+    id: is-g05.u7.cb
+    title: Check B
+    items:
+      - id: is-g05.u7.cb.1
+        goal: is-g05.u7.o26
+        kind: recall
+        rationale: "Recall of the outcome of the gift report, lesson 26."
+        type: choice
+        prompt: "What did the father do after he was told to be just to his children?"
+        options:
+          - { id: back, text: "He took the gift back.", correct: true, feedback: "Yes. The report ends with that." }
+          - { id: same, text: "He kept the gift with his son and said nothing.", feedback: "The report says he took it back." }
+          - { id: sold, text: "He sold the gift.", feedback: "Selling is not in the report." }
+        unsure: Think of the end of the report.
+        hint: Think about what happened to the gift.
+      - id: is-g05.u7.cb.2
+        goal: is-g05.u7.o28
+        kind: meaning
+        rationale: "What it means to hear a side, lesson 28."
+        type: choice
+        prompt: "What does it mean to hear both sides?"
+        options:
+          - { id: both, text: "Let each person explain before you decide.", correct: true, feedback: "Yes. Each gets a chance to tell it." }
+          - { id: one, text: "Listen carefully to the one you trust more.", feedback: "Then one person has not been heard." }
+          - { id: loud, text: "Wait and agree with whoever talks longest.", feedback: "Long talking does not make a side right." }
+        unsure: Who gets to speak in a fair hearing?
+        hint: Count the sides.
+      - id: is-g05.u7.cb.3
+        goal: is-g05.u7.o25
+        kind: source
+        show: "q:16:90"
+        rationale: "Source use: verse 16:90 names justice and kindness, lesson 25."
+        type: choice
+        prompt: "Which of these does this verse name?"
+        options:
+          - { id: justice, text: "Justice and kindness.", correct: true, feedback: "Yes. Both are named in the verse." }
+          - { id: cups, text: "How many cups each plant gets.", feedback: "The verse does not count cups." }
+          - { id: first, text: "That the first to ask should get more.", feedback: "The verse does not say this." }
+        unsure: Read the verse's words about what Allah asks for.
+        hint: Stay with words that appear in the verse.
+      - id: is-g05.u7.cb.4
+        goal: is-g05.u7.o27
+        kind: apply
+        rationale: "Using the gather-and-measure way in a new setting, lesson 27."
+        type: choice
+        prompt: "A group has a few biscuits spread across several bags. Which plan is like the Ash'aris' way?"
+        options:
+          - { id: gather, text: "Put them together and count out the same number to each.", correct: true, feedback: "Yes. Gather first, then share equally." }
+          - { id: keep, text: "Leave each bag with its owner.", feedback: "Then some stay short." }
+          - { id: hunt, text: "Let each grab from the pile.", feedback: "Grabbing gives unequal amounts." }
+        unsure: What did the tribe do before measuring?
+        hint: There are two steps in the report.
+      - id: is-g05.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A boy says first, \"I had the chair.\" A girl has not spoken yet. What do you do?"
+        options:
+          - { id: hear, text: "Ask her what happened before you choose.", correct: true, feedback: "Yes. Her side is needed too." }
+          - { id: boy, text: "Believe him, because he spoke first.", feedback: "Being first does not make it complete." }
+          - { id: swap, text: "Give the chair to her to balance things.", feedback: "That still decides without listening." }
+        unsure: Whose words are missing?
+        hint: Who has not had a turn to speak?
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

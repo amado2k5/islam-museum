@@ -1,0 +1,133 @@
+id: is-g05.u3.l11
+unit: is-g05.u3
+number: 11
+slug: a-good-example
+title: A good example
+question: What does it mean to follow a good example?
+outcome:
+  id: is-g05.u3.o11
+  can: choose a fair way to follow a good example by doing something, and give the reason
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: example, term: example, plain: "a person or act that shows you a way to copy" }
+  - { id: follow, term: follow, plain: "to try to act in the same good way" }
+  - { id: quality, term: quality, plain: "a good part of how someone acts, such as being gentle" }
+sources: ["q:33:21", "q:3:159"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra says she admires gentle people. Then she snatches a marker from her friend. Her friend looks surprised.
+      - type: figure
+        asset: is-g05-pic-stepping-stones
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does it take to follow a good example?
+        options:
+          - { id: do, text: "Saying you admire it, and also trying to act that way.", correct: true, feedback: "Yes. Watch how the lesson joins words and actions." }
+          - { id: say, text: "Saying kind words about it is enough.", feedback: "Words are a start. A step on a path is something you do." }
+          - { id: wait, text: "Waiting until you are perfect before you try.", feedback: "Nobody has to be perfect to try. Small steps count." }
+        unsure: "Think of learning a skill. Is watching it enough?"
+        hint: "Ask what Yusra's friend saw, not only what she heard."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:33:21"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that the believers have a good example in the messenger of Allah. It is for anyone who looks to Allah and the Last Day. It is for anyone who remembers Allah much.
+      - type: gloss
+        term: example
+      - type: gloss
+        term: follow
+      - type: source
+        ref: "q:3:159"
+        teach: |
+          This verse tells of Prophet Muhammad being gentle with people. Being gentle is one quality a person can try to copy.
+      - type: gloss
+        term: quality
+      - type: text
+        text: |
+          To follow an example, you do not have to copy everything at once. Pick one good quality. Think of a place where you can use it. Then do a small fair act.
+
+          A fair way keeps other people in mind. It does not show off or boss anyone about.
+      - type: figure
+        asset: is-g05-u3-follow-steps
+      - type: text
+        text: |
+          A good example is like a path someone has walked before you. You can see where they went, and you can take your own steps.
+
+          Some days are harder than others. If you forget, you can try again. Keep your act small enough to really do. A kind word or a helping hand is a good place to start.
+      - type: example
+        title: A worked example
+        setup: "Faris wants to follow gentleness in a game."
+        moves:
+          - { label: Notice, text: "He picks one quality: being gentle." }
+          - { label: Find a place, text: "His team is losing and a teammate drops the ball." }
+          - { label: Act, text: "He says, \"Never mind, try again.\"" }
+
+  - id: try
+    title: Put the steps in order
+    minutes: 2
+    blocks:
+      - type: order
+        id: plan
+        evidence: guided
+        prompt: Put the plan in order for following a good quality.
+        items:
+          - { id: act, text: "Do one small fair act." }
+          - { id: choose, text: "Choose one good quality." }
+          - { id: place, text: "Think of a place to use it." }
+        orders:
+          - [choose, place, act]
+        why: "First you pick the quality. Next you find a place for it. Then you act."
+        hint: "You cannot act until you know what to do and where."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new pupil is standing alone near the lunch tables. Salma has just learned about gentleness.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which choice follows the good quality in a fair way?
+        options:
+          - { id: invite, text: "Ask kindly if they would like to sit with her group.", correct: true, feedback: "Yes. It is gentle, and it leaves the new pupil free to say no." }
+          - { id: pull, text: "Take their bag and pull them to her table.", feedback: "Salma means well, but pulling is not gentle. Let them choose." }
+          - { id: tell, text: "Tell everyone that she is being very kind today.", feedback: "That speaks about kindness. It does not help the new pupil yet." }
+        reason:
+          prompt: Why is asking a fair way?
+          options:
+            - { id: free, text: "It is kind and lets the other person choose.", correct: true, feedback: "Yes. A fair act keeps the other person in mind." }
+            - { id: seen, text: "Others can see how good Salma is.", feedback: "Being seen is not the aim. Helping is." }
+            - { id: quick, text: "Asking is always the quickest way.", feedback: "Speed is not the point. Care is." }
+        unsure: "Which choice would feel kind if you were new?"
+        hint: "Look for an act that is gentle and leaves a choice."
+        retry:
+          prompt: "Another one. Your cousin is stuck on a puzzle. Which choice follows gentleness fairly?"
+          options:
+            - { id: offer, text: "Ask if they want a hint, and wait for their answer.", correct: true, feedback: "Yes. It is gentle and leaves them a choice." }
+            - { id: grab, text: "Take the puzzle and finish it for them.", feedback: "They may want to solve it themselves. Ask first." }
+            - { id: boast, text: "Say you are very patient and helpful.", feedback: "That is talk about a quality. Try an act." }
+
+recall:
+  - { id: is-g05.u3.l11.r1, q: "What does Qur'an 33:21 say the believers have in the messenger of Allah?", a: "A good example, for those who look to Allah and remember Allah much." }
+  - { id: is-g05.u3.l11.r2, q: "What are the three steps for following a good quality?", a: "Choose one quality, think of a place to use it, then do a small fair act." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three footprints in a row. Write Quality, Place and Act in them. Fill them in for a made-up pupil. Say your plan aloud.

@@ -1,0 +1,131 @@
+id: is-g05.u4.l14
+unit: is-g05.u4
+number: 14
+slug: what-fasting-may-grow
+title: What fasting may grow
+question: What does the verse hope fasting will grow?
+outcome:
+  id: is-g05.u4.o14
+  can: name in plain words what Qur'an 2:183 hopes fasting will grow
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: taqwa, term: taqwa, plain: "remembering Allah and taking care to keep away from what is wrong" }
+  - { id: hope, term: hope, plain: "something you wish will happen" }
+  - { id: habit, term: habit, plain: "something you do again and again until it comes easily" }
+sources: ["q:2:183"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rami waters a small plant each morning. He does not see it grow in one day. After some weeks, he sees a new leaf.
+
+          His aunt says that some good things in a person grow slowly too.
+      - type: figure
+        asset: is-g05-pic-seedling
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the Qur'an say fasting is meant to grow in a person?
+        options:
+          - { id: care, text: "Care to keep away from what is wrong.", correct: true, feedback: "Yes. Watch for this in the verse." }
+          - { id: hunger, text: "A wish to feel hungry.", feedback: "Hunger happens, but the verse gives a different aim." }
+          - { id: proud, text: "A feeling of being better than others.", feedback: "Think of what would be good for a person and for those around them." }
+        unsure: "Think about the aim of a good habit. What does it help you do?"
+        hint: "Picture a plant that grows slowly. What good thing could grow?"
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:183"
+        teach_heading: What the verse says
+        teach: |
+          The verse says fasting is set for the believers, as for people before them. It ends with a hope. The hope is that they may ward off evil.
+        applies: |
+          To ward off means to keep something away. Many Muslims use the word taqwa for this care. The verse does not promise it happens in one day.
+      - type: gloss
+        term: taqwa
+      - type: gloss
+        term: hope
+      - type: figure
+        asset: is-g05-u4-taqwa-tree
+      - type: text
+        text: |
+          Care can show in small places. You might stop before saying an unkind word. You might give back something you found. You might remember Allah when nobody is watching.
+
+          These are only examples, not rules from the verse. A habit grows when you keep choosing it.
+      - type: gloss
+        term: habit
+      - type: text
+        text: |
+          Think about the word may. A gardener waters a plant and hopes it will grow. The gardener cannot force it. In the same way, the verse speaks of a hope.
+
+          A person can work toward that hope. Each small choice can help. Guarding your words is one example. Being honest is another.
+      - type: example
+        title: A worked example
+        setup: "Tariq is about to say something mean about a game."
+        moves:
+          - { label: Stop, text: "He pauses before speaking." }
+          - { label: Think, text: "He asks whether the words would harm someone." }
+          - { label: Choose, text: "He says something fair instead." }
+
+  - id: try
+    title: Choose the best help
+    minutes: 2
+    blocks:
+      - type: choice
+        id: grow
+        evidence: guided
+        prompt: A pupil finds a coin that is not theirs. Which act shows care to keep away from wrong?
+        options:
+          - { id: give, text: "Take it to the person in charge.", correct: true, feedback: "Yes. It keeps away from taking what is not theirs." }
+          - { id: keep, text: "Keep it because nobody saw.", feedback: "Nobody seeing does not make it theirs." }
+          - { id: share, text: "Spend it on treats for friends.", feedback: "Sharing is kind, but the coin still belongs to someone." }
+        unsure: "Who does the coin belong to?"
+        hint: "Which choice keeps away from taking?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Amira writes on a card what she thinks the verse hopes for.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which card says it best, in plain words?
+        options:
+          - { id: care, text: "That believers may keep away from what is wrong.", correct: true, feedback: "Yes. This restates the end of the verse simply." }
+          - { id: food, text: "That believers may enjoy food more.", feedback: "The verse does not say this." }
+          - { id: done, text: "That believers will never do wrong again.", feedback: "The verse says may, a hope. It does not promise this." }
+        reason:
+          prompt: Why is may an important word here?
+          options:
+            - { id: hope, text: "It shows a hope, not a promise that it always happens.", correct: true, feedback: "Yes. Keep to what the verse says." }
+            - { id: month, text: "It names the month.", feedback: "Here may is not a month." }
+            - { id: skip, text: "It means fasting can be left out.", feedback: "The word is about the aim, not about leaving it out." }
+        unsure: "Look for the card that keeps to the end of the verse."
+        hint: "Which card adds nothing and does not promise too much?"
+        retry:
+          prompt: "Another one. Which act is an example of the care the verse hopes for?"
+          options:
+            - { id: honest, text: "Telling the truth when a lie would be easier.", correct: true, feedback: "Yes. It keeps away from a wrong." }
+            - { id: show, text: "Telling everyone that you are very good.", feedback: "That is showing off, not keeping away from wrong." }
+            - { id: sleep, text: "Sleeping longer on a free day.", feedback: "Rest is fine, but it is not this kind of care." }
+
+recall:
+  - { id: is-g05.u4.l14.r1, q: "What hope does Qur'an 2:183 give for fasting?", a: "That believers may ward off evil." }
+  - { id: is-g05.u4.l14.r2, q: "What does the word taqwa mean in this lesson?", a: "Remembering Allah and taking care to keep away from what is wrong." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a plant with three leaves. On each leaf, write one small example of care. Under the pot, write the hope from the verse in your own words.

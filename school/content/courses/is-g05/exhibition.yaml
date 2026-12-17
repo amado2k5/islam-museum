@@ -1,0 +1,56 @@
+id: is-g05.exhibition
+title: The shared field
+minutes: 40
+intro: |
+  This is your last task. A small field has one water channel. Three made-up families share it. You find who needs what, choose a fair rule and give a reason.
+
+  You work on paper. Nobody collects it. You can ask a grown-up you trust to read it with you.
+steps:
+  - title: Choose your cards.
+    text: "Pick one source card, one object card and one case card. Choose ones you can explain to a friend. About 5 minutes."
+  - title: Name the parts.
+    text: "Write what is shared, who needs it and what each family needs. If you are not sure, write \"I would ask\". About 10 minutes."
+  - title: Choose a rule.
+    text: "Choose a fair rule. Say which rule it is: the same for each, more for more need, or turns. Give one reason from your source card. About 10 minutes."
+  - title: Plan a check.
+    text: "Say how the families will know the rule still works. Say how they could change it kindly. About 5 minutes."
+  - title: Compare and improve.
+    text: "Read the two model answers. Change one sentence in yours. About 10 minutes."
+cards:
+  sources:
+    - { id: src-trust, label: "Judge justly", ref: "q:4:58", prompt: "What does this verse ask when you judge between people?" }
+    - { id: src-kindness, label: "Justice and kindness", ref: "q:16:90", prompt: "What two good things does this verse ask for first?" }
+    - { id: src-hatred, label: "Fair even when upset", ref: "q:5:8", prompt: "What should not stop a person from being fair?" }
+    - { id: src-food, label: "Sharing food", ref: "h:bukhari-2486", prompt: "What did the families do when food ran short?" }
+    - { id: src-gift, label: "Fair to each child", ref: "h:bukhari-2587", prompt: "What was the father asked about his children?" }
+  places:
+    - { id: place-channel, label: "A water channel", prompt: "A narrow ditch that carries water to three plots.", caution: "The channel is only a thing. The fairness is in the rule for using it." }
+    - { id: place-gate, label: "A small gate", prompt: "A wooden gate that can stop or open the water.", caution: "The gate does not choose. People choose the rule." }
+    - { id: place-jug, label: "A water jug", prompt: "A jug that can hold a measured amount.", caution: "A measure helps you share evenly. It does not say who needs more." }
+    - { id: place-board, label: "A turn board", prompt: "A board that shows whose turn comes next.", caution: "A board only records. The families must agree first." }
+  cases:
+    - { id: case-field, label: "The shared field", prompt: "Three families share one channel. One plot is large, one is small and one is new with young plants." }
+    - { id: case-books, label: "The one set of pencils", prompt: "Four pupils share one box of pencils. One pupil has no pencil at home." }
+    - { id: case-bench, label: "The garden bench", prompt: "Two groups want the only bench at the same time. One group has an older neighbour with them." }
+    - { id: case-ball, label: "The one ball", prompt: "A class has one ball. Some pupils have never had a turn this week." }
+example:
+  theme: "What makes a share fair?"
+  source: "Qur'an 4:58. Label: this verse asks people to judge justly when they judge between others."
+  place: "A turn board. Label: it shows whose turn comes next. It only records what the families agreed."
+  case: "The shared field. Label: the new plot has young plants and needs water first. The others wait a short time."
+  link: "The verse asks for justice. The board keeps the rule clear. The case shows that equal is not always fair."
+models:
+  - level: clear
+    label: "The water should be shared by turns. Each family gets one morning. This is fair because everyone gets a turn."
+    comment: "A clear answer with a rule and a reason. It does not yet ask whether one plot needs more."
+  - level: strong
+    label: "First I ask what each plot needs. The new plot has young plants, so it gets water first. Then the others take turns. The verse says to judge justly. After a week, the families check the plants and change the rule if needed."
+    comment: "It asks about need, gives a reason from a source and plans a check."
+rubric:
+  - { criterion: "Parts", look: "Are the thing, the people and the needs named?", clear: "Names the thing and the people.", strong: "Also says what each needs, or what to ask." }
+  - { criterion: "Rule", look: "Is there one clear rule?", clear: "Gives a rule.", strong: "Says why this rule fits these needs." }
+  - { criterion: "Source", look: "Is the source used carefully?", clear: "Names a source.", strong: "Says only what the source says." }
+  - { criterion: "Check", look: "Is there a way to check?", clear: "Says someone will look.", strong: "Says when to look and how to change kindly." }
+paper: "Draw the channel and three plots. Label each family's need. Write your rule and one reason under the drawing."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

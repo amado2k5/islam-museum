@@ -1,0 +1,145 @@
+id: is-g05.u1.l1
+unit: is-g05.u1
+number: 1
+slug: which-way-to-go
+title: Which way at the fork?
+question: How does a person find a good way when they are not sure?
+outcome:
+  id: is-g05.u1.o1
+  can: tell a guess from a guide, and choose who to ask when not sure
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: guess, term: guess, plain: "an idea that nobody has checked yet" }
+  - { id: guide, term: guide, plain: "someone or something that knows the way and can be checked" }
+  - { id: guidance, term: guidance, plain: "help that shows a good way to go" }
+sources: ["q:21:107", "q:16:36"]
+
+steps:
+  - id: open
+    title: At the fork
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami is at a big park with a grown-up. They want to find the picnic garden. The path splits in two, and Sami has never been here.
+
+          His cousin says, "Go left! I just feel it."
+      - type: figure
+        asset: is-g05-pic-two-paths
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help Sami most?
+        options:
+          - id: board
+            text: Look for the park sign, or ask a park helper.
+            correct: true
+            feedback: "Yes. A sign or a helper can know the way, and you can check what they say."
+          - id: feel
+            text: Follow the cousin, because the cousin sounds very sure.
+            feedback: "Sounding sure is not the same as knowing. A strong feeling is still a guess."
+          - id: wide
+            text: Take the wider path, because wide paths feel safer.
+            feedback: "A wide path can lead anywhere. Its width does not tell where it goes."
+        unsure: "Think about who or what in a park could truly know the way."
+        hint: "Ask which choice could be checked."
+
+  - id: read
+    title: Read about guidance
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Sometimes we are not sure which way is good. Muslims believe that Allah does not leave people with only guesses. He sends help to find a good way.
+
+          In this lesson you will meet two verses about that help. Read them slowly. Then you will sort some ideas of your own.
+      - type: source
+        ref: "q:21:107"
+        teach_heading: What this verse says
+        teach: "This verse speaks to Prophet Muhammad. It says he was sent only as a mercy for all peoples."
+        applies: "A mercy is a great kindness. So this verse shows guidance coming as a kindness."
+      - type: source
+        ref: "q:16:36"
+        teach_heading: What this verse says
+        teach: "This verse says Allah raised a messenger in every nation. Each one called people to serve Allah and keep away from false gods. Some people were guided. Others went wrong."
+        applies: "Here guidance comes through messengers. We do not use this verse to judge anyone today."
+      - type: gloss
+        term: guidance
+      - type: gloss
+        term: guess
+      - type: gloss
+        term: guide
+      - type: example
+        title: A worked example
+        setup: "A friend says about a sick plant, \"I think it needs lots of water.\""
+        moves:
+          - { label: Spot the guess, text: "The words \"I think\" show that nobody has checked." }
+          - { label: Pick a guide, text: "A gardener knows this plant and can look at its soil." }
+          - { label: Check, text: "Ask the gardener before you pour." }
+
+  - id: try
+    title: Guess or guide?
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u1-guess-or-guide
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Put each sentence where it belongs.
+        categories:
+          - { id: guess, label: "A guess" }
+          - { id: guide, label: "A guide to check" }
+        items:
+          - { id: i1, text: "I think the left path is right because it looks nicer.", category: guess, feedback: "Looking nice is not knowing. Nobody has checked." }
+          - { id: i2, text: "The park sign shows the picnic garden on the right.", category: guide, feedback: "A sign made by the park can be read and checked." }
+          - { id: i3, text: "A park helper says the garden is past the pond.", category: guide, feedback: "A helper who works there is likely to know." }
+          - { id: i4, text: "My cousin has a feeling about this one.", category: guess, feedback: "A feeling can be right or wrong. It is not yet checked." }
+        hint: "Ask: who or what really knows, and could you check it?"
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana wants to return a library book. She does not know if the library is open today.
+      - type: choice
+        id: library
+        evidence: independent
+        prompt: What should Hana do first?
+        options:
+          - { id: sign, text: "Look at the sign on the library door, or ask the librarian.", correct: true, feedback: "Yes. The sign and the librarian know the hours." }
+          - { id: yesterday, text: "Decide it is open, because it was open yesterday.", feedback: "Yesterday is a clue, but today may be different. That is still a guess." }
+          - { id: loud, text: "Ask the pupil who talks the most in class.", feedback: "Talking a lot does not show that someone knows the hours." }
+        reason:
+          prompt: Why is that the best choice?
+          options:
+            - { id: knows, text: "It goes to a source that knows and can be checked.", correct: true, feedback: "Right. That is what makes a guide." }
+            - { id: quick, text: "It gives the fastest answer she can get.", feedback: "Fast is nice, but a fast guess can still be wrong." }
+            - { id: hope, text: "It gives the answer she hopes to hear.", feedback: "Wanting an answer does not make it true." }
+        unsure: "Which source would know the opening hours for sure?"
+        hint: "Think about where opening hours are written."
+        retry:
+          prompt: "Another one. Omar is not sure which bus goes to the pool. What should he do?"
+          options:
+            - { id: ask, text: "Read the bus stop board, or ask the driver.", correct: true, feedback: "Yes. The board and the driver know the route." }
+            - { id: hop, text: "Get on the first bus and hope it goes there.", feedback: "Hoping is a guess. A wrong bus can take him far away." }
+            - { id: colour, text: "Choose the bus whose colour he likes best.", feedback: "A colour does not tell where a bus goes." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, draw two paths. Label one with a guess and one with a guide."
+        criteria:
+          - "My guess is an idea that nobody has checked."
+          - "My guide is something or someone I could check."
+
+recall:
+  - { id: is-g05.u1.l1.r1, q: "What is the difference between a guess and a guide?", a: "A guess is an idea that nobody has checked. A guide knows the way and can be checked." }
+  - { id: is-g05.u1.l1.r2, q: "How does verse 21:107 describe the sending of Prophet Muhammad?", a: "As a mercy for all peoples." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a path that splits in two. On one branch write "I think, but I have not checked." On the other write "Someone or something that knows." Add one example of your own to each branch. Then circle the branch you would follow.

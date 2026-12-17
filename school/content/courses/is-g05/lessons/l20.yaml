@@ -1,0 +1,184 @@
+id: is-g05.u5.l20
+unit: is-g05.u5
+number: 20
+slug: getting-ready-ramadan
+title: A helpful week
+question: How can a family get ready for Ramadan?
+outcome:
+  id: is-g05.u5.o20
+  can: plan a helpful week with a grown-up, using what the sources say about Ramadan
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: Ramadan
+  term: Ramadan
+  plain: a month of the lunar year in which many Muslims fast
+- id: plan
+  term: plan
+  plain: a list of what to do and when
+sources:
+- h:bukhari-1923
+- q:2:185
+steps:
+- id: open
+  title: One week to go
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Ramadan is one week away. In the kitchen, the Khalil family sits around the table with a blank sheet.
+
+      "What can we get ready?" asks Mum. Little Noor wants to help. So does her brother Adam. Their grandmother fasts in a different way this year, because she is unwell.
+  - type: figure
+    asset: is-g05-pic-ready-kitchen
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might go on a ready list?
+    options:
+    - id: many
+      text: Food for suhur, kind habits, and ways to help each other.
+      correct: true
+      feedback: That is where the lesson is going. Read to see why each one fits.
+    - id: food
+      text: Only the biggest dinner they can think of.
+      feedback: Food is one part. Think about mornings, words and helping too.
+    - id: none
+      text: Nothing, because Ramadan just happens.
+      feedback: A little planning can make the month gentler for everyone.
+    unsure: Think about the early meal and about how people treat each other.
+    hint: A family has more to get ready than one meal.
+- id: read
+  title: Read what the sources say
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:2:185
+    teach: This verse says the Qur'an was sent down in Ramadan as guidance for people. Those who are present that month are to fast it. Someone who is ill or travelling makes up the days later. Allah wants ease for people, not hardship.
+    applies: The verse does not tell children what they must do. Families guide their children.
+  - type: source
+    ref: h:bukhari-1923
+    teach: A report in Sahih al-Bukhari, number 1923, says Prophet Muhammad told people to eat suhur. There is a blessing in it.
+    applies: So an early meal can be on a family's list.
+  - type: gloss
+    term: Ramadan
+  - type: gloss
+    term: plan
+  - type: text
+    text: |-
+      The Khalil family thinks about ease. Grandmother is unwell, so they plan a quiet rest for her. She and a grown-up decide what is right for her.
+
+      Getting ready is not only about shopping. A family can talk about how they will speak and help.
+  - type: figure
+    asset: is-g05-u5-week-plan
+  - type: example
+    title: A worked example
+    setup: The family writes one job for each of three days.
+    moves:
+    - label: Monday
+      text: Choose simple foods for suhur.
+    - label: Wednesday
+      text: Make a calm corner for reading the Qur'an.
+    - label: Friday
+      text: Pick a neighbour to share iftar food with, with a grown-up.
+- id: try
+  title: Sort the list
+  minutes: 3
+  blocks:
+  - type: sort
+    id: jobs
+    evidence: guided
+    prompt: Sort each idea. Does it help the family get ready?
+    categories:
+    - id: help
+      label: Helps get ready
+    - id: not
+      label: Does not help
+    items:
+    - id: s1
+      text: Choose an easy breakfast food for suhur.
+      category: help
+      feedback: It makes the early meal simple.
+    - id: s2
+      text: Practise a calm answer for when someone is rude.
+      category: help
+      feedback: Good words are part of a good fast.
+    - id: s3
+      text: Plan to stay up very late every night.
+      category: not
+      feedback: A tired family may find the early meal hard.
+    - id: s4
+      text: Let Grandmother rest when she needs to.
+      category: help
+      feedback: This fits the ease the verse speaks of.
+    - id: s5
+      text: Tell everyone they must do the same as you.
+      category: not
+      feedback: People's days are different. Each person is guided by their family.
+    after: Good plans care about food, words and people.
+    hint: Ask if the idea makes the month gentler for someone.
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why plan rest for Grandmother?
+    options:
+    - id: ease
+      text: The verse says Allah wants ease, and the ill are named in it.
+      correct: true
+      feedback: Yes. That is the reason the verse gives.
+    - id: lazy
+      text: Old people do not need to do anything.
+      feedback: Age is not the reason here. The verse speaks of illness and travel.
+    - id: quiet
+      text: A quiet house looks nicer.
+      feedback: That is not from the verse. Look for what it says about ill people.
+    unsure: Which people does the verse name?
+    hint: Think about the words ease and ill.
+- id: new
+  title: Plan somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Sana's family will travel during part of Ramadan. What could they add to the plan?
+    options:
+    - id: ask
+      text: Talk with a grown-up about travel days, because the verse names travellers.
+      correct: true
+      feedback: Yes. The verse names people on a journey, so the grown-ups can plan.
+    - id: same
+      text: Plan exactly as if nobody will travel.
+      feedback: The verse gives a special mention to travellers. The plan can notice that.
+    - id: kids
+      text: Let the children decide alone who fasts.
+      feedback: Children are guided by their families. This is for the grown-ups.
+    unsure: Which group does the verse name besides the ill?
+    hint: Look at the word the verse uses for being on the road.
+    retry:
+      prompt: Another one. A grown-up in Kareem's home is ill in Ramadan. What helps the plan?
+      options:
+      - id: gentle
+        text: Ask that grown-up what would help, and plan gently.
+        correct: true
+        feedback: Yes. The verse names ill people and speaks of ease.
+      - id: push
+        text: Tell them they must do the same as everyone.
+        feedback: The verse names the ill for a different way.
+      - id: forget
+        text: Leave them out of the plan.
+        feedback: They are part of the family. The plan can care for them.
+recall:
+- id: is-g05.u5.l20.r1
+  q: Name one thing that can help a family get ready for Ramadan.
+  a: For example, choosing simple foods for suhur, or planning calm words and rest.
+- id: is-g05.u5.l20.r2
+  q: Which two kinds of people does the verse 2:185 name?
+  a: People who are ill and people on a journey.
+paper:
+  title: A helpful week
+  text: Draw a row of seven boxes, one for each day of a week. Put one small helpful job in three boxes. Show the sheet to a grown-up you trust. Ask them which job would help most.

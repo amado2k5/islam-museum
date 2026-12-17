@@ -1,0 +1,134 @@
+id: is-g05.u7.l27
+unit: is-g05.u7
+number: 27
+slug: sharing-when-food-ran-short
+title: One cloth, one measure
+question: How did some families share food when it ran short?
+outcome:
+  id: is-g05.u7.o27
+  can: put the steps of the Ash'ari sharing in order and say what made it fair
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: measure, term: measure, plain: "a cup or scoop used to give the same amount each time" }
+  - { id: tribe, term: tribe, plain: "a large group of families who belong together" }
+sources: ["h:bukhari-2486"]
+
+steps:
+  - id: open
+    title: The picnic problem
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Four picnic bags are opened on the grass. One bag is full of dates. One has a few. Another is nearly empty. Yet all four families are hungry.
+      - type: text
+        text: |
+          Someone says, "Each family should eat its own food." Is that the only way? Long ago, one group of families had a different answer when their food ran short. You will read about them. Look for what they did first, and what they did next. Picture the bags on the grass as you read. Ask who has plenty and who has little.
+      - type: figure
+        asset: is-g05-pic-cloth-dates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could the families do so that no one is left short?
+        options:
+          - { id: pool, text: "Put all the food together and share it out.", correct: true, feedback: "That is one good idea. You will read about people who did this." }
+          - { id: own, text: Each family eats only its own bag., feedback: "Then the nearly empty bag stays nearly empty. Think of another way." }
+          - { id: fastest, text: Let the quickest eaters have the most., feedback: "Speed does not help the family with little." }
+        unsure: What happens to the bag with very little?
+        hint: Think about the family with almost nothing.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-2486"
+        teach: |
+          A report in Sahih al-Bukhari, number 2486, is narrated by Abu Musa al-Ash'ari. It tells what the Ash'ari tribe did when food ran short. They gathered what they had in one cloth. Then they shared it equally with a measure. Prophet Muhammad praised them.
+      - type: gloss
+        term: tribe
+      - type: gloss
+        term: measure
+      - type: text
+        text: |
+          This is an equal share. Sometimes needs are very different. Here the families had joined their food. Then each got the same measure. Sharing this way can help when everyone is short together.
+      - type: figure
+        asset: is-g05-u7-one-cloth
+      - type: example
+        title: A worked example
+        setup: "A group of friends has only a few pencils and many drawings to finish."
+        moves:
+          - { label: Gather, text: "Put all the pencils in one box." }
+          - { label: Share, text: "Give each friend the same number to start." }
+          - { label: Check, text: "Ask if anyone still cannot draw." }
+
+  - id: try
+    title: Order the sharing
+    minutes: 3
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: What did the Ash'ari tribe do? Put it in order.
+        items:
+          - { id: short, text: Their food ran short. }
+          - { id: cloth, text: They gathered what they had in one cloth. }
+          - { id: share, text: They shared it equally with a measure. }
+        orders:
+          - [short, cloth, share]
+        why: "First came the shortage. Then the food was gathered. Last, it was measured out equally."
+        hint: Ask what problem came first.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why did a measure help them share?
+        options:
+          - { id: same, text: Each portion could be the same size., correct: true, feedback: "Yes. A measure gives the same amount each time." }
+          - { id: grow, text: It made more food appear., feedback: "A measure cannot add food. It only counts it out." }
+          - { id: quick, text: It let the strongest take first., feedback: "A measure helps no one grab more." }
+        unsure: What does a scoop do each time you fill it?
+        hint: Think about filling a cup to the same line.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: paint
+        evidence: independent
+        prompt: "A class is short of blue paint. Each table has a different amount left. Which plan is like the Ash'aris' way?"
+        options:
+          - { id: pool, text: "Pour it into one pot, then give each table the same spoonfuls.", correct: true, feedback: "Yes. Gather, then share with a measure." }
+          - { id: keep, text: Each table keeps what it has., feedback: "A table with almost none would stay short." }
+          - { id: one, text: Give all the paint to the table that asked first., feedback: "That leaves the other tables with nothing." }
+        reason:
+          prompt: What makes this plan fair?
+          options:
+            - { id: each, text: Every table gets the same from one shared store., correct: true, feedback: "Yes. It is shared together and measured equally." }
+            - { id: hide, text: Nobody can see how much paint there was., feedback: "Fair sharing does not need hiding." }
+            - { id: more, text: It doubles the amount of paint., feedback: "No plan can make paint appear." }
+        unsure: What did the tribe do with everything first?
+        hint: Think about the cloth and the measure.
+        retry:
+          prompt: "A new one. Some gardeners have a few seeds left, in different amounts. What is like the Ash'aris' way?"
+          options:
+            - { id: pool, text: "Put all the seeds in one bowl, then count out equal handfuls.", correct: true, feedback: "Yes. Gather first, then share equally." }
+            - { id: keep, text: Each gardener keeps their own bag., feedback: "Some would have too few to plant." }
+            - { id: throw, text: Plant every seed in one bed only., feedback: "That is not a share for each gardener." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "Draw one cloth and four equal cups on paper. Write one sentence saying why the cups match."
+        criteria:
+          - My four cups are the same size.
+          - My sentence mentions sharing equally.
+
+recall:
+  - { id: is-g05.u7.l27.r1, q: What did the Ash'ari tribe do when food ran short?, a: "They gathered what they had in one cloth and shared it equally with a measure." }
+  - { id: is-g05.u7.l27.r2, q: What did Prophet Muhammad do about their way of sharing?, a: He praised them. }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards: food ran short, gather in one cloth, share with a measure. Mix them up. Put them back in order. Then count out equal little piles of buttons or beans.

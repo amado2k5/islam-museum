@@ -1,0 +1,136 @@
+id: is-g05.u2.l7
+unit: is-g05.u2
+number: 7
+slug: steady-in-a-hard-time
+title: Steady in a hard time
+question: What did Prophet Ayyub show in a hard time?
+outcome:
+  id: is-g05.u2.o7
+  can: retell what the verse says about Prophet Ayyub's patience without adding to it
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: patience, term: patience, plain: "keeping going calmly when something is hard" }
+  - { id: steadfast, term: steadfast, plain: "staying firm and not giving up" }
+sources: ["q:38:44"]
+
+steps:
+  - id: open
+    title: The slow seed
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dina plants a seed and waters it with care. After a week she sees only soil. She wants to stop.
+      - type: figure
+        asset: is-g05-pic-first-shoot
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might patience look like here?
+        options:
+          - { id: care, text: "Keep watering with care and check again tomorrow.", correct: true, feedback: "Yes. Patience keeps doing the good thing calmly." }
+          - { id: dig, text: "Dig the seed up every hour to look.", feedback: "That can harm the seed. Give it time." }
+          - { id: stop, text: "Forget the pot and never look again.", feedback: "Patience is not forgetting. It keeps caring." }
+        unsure: "Think about what a seed needs while you wait."
+        hint: "Is there something good to keep doing?"
+
+  - id: read
+    title: Read about Prophet Ayyub
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The Qur'an speaks about Prophet Ayyub, who is called Job in English. Verse 44 of Surah Sad ends with praise for him. A surah is a chapter of the Qur'an.
+
+          It says Allah found him *steadfast*. It calls him an excellent servant. It says he kept turning back to Allah.
+      - type: gloss
+        term: steadfast
+      - type: gloss
+        term: patience
+      - type: more
+        title: Where this comes from
+        source: "q:38:44"
+        text: "The praise comes at the end of verse 44 of Surah Sad. You can read the whole verse with a grown-up."
+      - type: text
+        text: |
+          The verse does not tell us what Ayyub felt inside. It does not give us words he said during the hard time. So we should not add any. We can say what it says.
+
+          Being patient does not mean feeling happy all the time. It means keeping on with what is good while things are hard. You can be patient and still ask for help.
+      - type: safety
+        title: Patience is not staying silent
+        text: |
+          If something hurts you or makes you afraid, tell a grown-up you trust. Asking for help is not a lack of patience.
+      - type: example
+        title: A worked example
+        setup: "A friend asks, \"What does the end of the verse say about Ayyub?\""
+        moves:
+          - { label: Steadfast, text: "Allah found him firm." }
+          - { label: Servant, text: "Allah praised him as an excellent servant." }
+          - { label: Turning back, text: "He kept turning back to Allah." }
+
+  - id: try
+    title: Say it, do not add
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u2-three-praises
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which sentences come from the verse, and which are added?
+        categories:
+          - { id: verse, label: "The verse says it" }
+          - { id: added, label: "Added by someone" }
+        items:
+          - { id: i1, text: "Ayyub was steadfast.", category: verse, feedback: "The verse says Allah found him steadfast." }
+          - { id: i2, text: "Ayyub cried for many days.", category: added, feedback: "The verse does not say this." }
+          - { id: i3, text: "Ayyub kept turning back to Allah.", category: verse, feedback: "The end of the verse says this." }
+          - { id: i4, text: "Ayyub felt angry with his friends.", category: added, feedback: "No feelings or friends are in this part." }
+        hint: "Check each sentence against the three words of praise."
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Karim tells his class about Ayyub. He says, "Ayyub was patient, and he said he would never feel sad."
+      - type: choice
+        id: retell
+        evidence: independent
+        prompt: How can Karim make his retelling careful?
+        options:
+          - { id: keep, text: "Keep what the verse says and take out the added words.", correct: true, feedback: "Yes. A careful retelling stays with the verse." }
+          - { id: more, text: "Add what Ayyub probably felt, to make it vivid.", feedback: "Guessed feelings are not in the verse." }
+          - { id: drop, text: "Say nothing about Ayyub at all.", feedback: "He can speak about him. He only needs to be careful." }
+        reason:
+          prompt: Why take out the words Ayyub is said to have spoken?
+          options:
+            - { id: not, text: "The verse does not give those words.", correct: true, feedback: "Right. We do not put words in a prophet's mouth." }
+            - { id: long, text: "The sentence is too long to remember.", feedback: "Length is not the problem. The words are not in the verse." }
+            - { id: sad, text: "Sadness is a bad word to use.", feedback: "Feeling sad is normal. The problem is adding what the verse does not say." }
+        unsure: "Ask whether the verse reports those words."
+        hint: "Which part of Karim's sentence can you find in the verse?"
+        retry:
+          prompt: "Another one. Lama says, \"Ayyub was an excellent servant and he had red hair.\" What is fair to keep?"
+          options:
+            - { id: part, text: "Keep \"excellent servant\" and leave out the hair.", correct: true, feedback: "Yes. The verse praises him. It says nothing about looks." }
+            - { id: both, text: "Keep both, because details are fun.", feedback: "The verse gives no looks. Leave that out." }
+            - { id: none, text: "Leave out both parts.", feedback: "The praise is in the verse, so you may keep it." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, write one careful sentence about Ayyub from the verse."
+        criteria:
+          - "My sentence uses only what the verse says."
+          - "I added no feelings or spoken words."
+
+recall:
+  - { id: is-g05.u2.l7.r1, q: "What does the end of verse 38:44 say about Ayyub?", a: "Allah found him steadfast, an excellent servant who kept turning back to Him." }
+  - { id: is-g05.u2.l7.r2, q: "Why should we not add Ayyub's feelings to the story?", a: "The verse does not give them, so we should not make them up." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a plant pot. Draw a small shoot coming up. Around it write the words: steadfast, excellent servant, turned back to Allah. Do not draw any person.

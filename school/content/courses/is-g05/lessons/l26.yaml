@@ -1,0 +1,135 @@
+id: is-g05.u7.l26
+unit: is-g05.u7
+number: 26
+slug: the-gift-taken-back
+title: The gift that went back
+question: Why did a father take back a gift?
+outcome:
+  id: is-g05.u7.o26
+  can: say what the report asks a parent about gifts to children
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: witness, term: witness, plain: "a person who sees something and can say it happened" }
+  - { id: just, term: just, plain: "fair to everyone who should be treated fairly" }
+sources: ["h:bukhari-2587"]
+
+steps:
+  - id: open
+    title: One gift, one child
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Long ago, a father gave his son al-Nu'man a gift. His mother asked for Prophet Muhammad to be a witness to it. Prophet Muhammad asked the father a question first.
+      - type: text
+        text: |
+          A gift is a happy thing. Yet one gift can matter to more than one person. As you read, look for who else the question is about. Then ask why that matters. The story is short, so read every line with care.
+      - type: figure
+        asset: is-g05-pic-wrapped-gift
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think Prophet Muhammad asked about?
+        options:
+          - { id: others, text: Whether the father gave the same to all his children., correct: true, feedback: "Yes. You will see that this was the question." }
+          - { id: price, text: How much money the gift had cost., feedback: "The question was not about price. Think about who else might have been waiting." }
+          - { id: wrap, text: Whether the boy liked the gift., feedback: "The question was about more than one child. Read on." }
+        unsure: Think about who else lives in that family.
+        hint: A gift to one person can matter to other people too.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-2587"
+        teach: |
+          A report in Sahih al-Bukhari, number 2587, comes from al-Nu'man ibn Bashir. His father gave him a gift. His mother asked for Prophet Muhammad to witness it. Prophet Muhammad asked if he gave the like to all his children. The father said no. Prophet Muhammad told him to be mindful of Allah and just to his children. The father took the gift back.
+      - type: gloss
+        term: witness
+      - type: gloss
+        term: just
+      - type: text
+        text: |
+          The report is about a father and his children. It does not say the gift was bad. The question was about the other children. Being *just* means they matter too.
+      - type: figure
+        asset: is-g05-u7-gift-strip
+      - type: example
+        title: A worked example
+        setup: "A grown-up buys one new paintbrush. Three children paint every week."
+        moves:
+          - { label: Ask, text: "Does each child have what the others have?" }
+          - { label: Think, text: "If only one gets a new brush, the others may miss out." }
+          - { label: Change, text: "Give each the like, or talk it over before choosing." }
+
+  - id: try
+    title: Put it in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: events
+        evidence: guided
+        prompt: Put the events of the report in order.
+        items:
+          - { id: gift, text: The father gives his son a gift. }
+          - { id: ask, text: The mother asks for Prophet Muhammad to witness it. }
+          - { id: question, text: Prophet Muhammad asks about the other children. }
+          - { id: back, text: The father takes the gift back. }
+        orders:
+          - [gift, ask, question, back]
+        why: "The gift comes first. Then the mother asks for a witness. The question follows, and the gift goes back at the end."
+        hint: Start with what the father did before anyone asked anything.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why did the father take the gift back?
+        options:
+          - { id: fair, text: "He was told to be just to all his children, and only one had received it.", correct: true, feedback: "Yes. The reason is fairness among his children." }
+          - { id: broke, text: The gift was broken., feedback: "The report does not say this. Keep to what it tells." }
+          - { id: son, text: "His son had done something wrong.", feedback: "Nothing in the report says the son did anything wrong." }
+        unsure: What did the father say when he was asked about his other children?
+        hint: Look for the question about the other children.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: helpers
+        evidence: independent
+        prompt: "A club leader has three helpers who did the same job. She gives new scissors to only one. What should she ask herself first?"
+        options:
+          - { id: each, text: "Have I given each helper the like?", correct: true, feedback: "Yes. It looks at all who should be treated fairly." }
+          - { id: quiet, text: "Will the other two notice?", feedback: "Fairness matters even if nobody notices." }
+          - { id: favour, text: "Which helper do I like most?", feedback: "Liking one more does not make a share fair." }
+        reason:
+          prompt: Why does that question help?
+          options:
+            - { id: all, text: It makes her think about all three., correct: true, feedback: "Yes. The report asks about all the children, not only one." }
+            - { id: cheap, text: It saves money., feedback: "The report is not about money. It is about fair treatment." }
+            - { id: fast, text: It lets her decide faster., feedback: "Speed is not the aim. Fairness is." }
+        unsure: How many helpers did the same job?
+        hint: Think about the two helpers with old scissors.
+        retry:
+          prompt: "A new one. A coach gives stickers to one of two players who both practised. What should the coach do first?"
+          options:
+            - { id: check, text: Think about whether both players got the like., correct: true, feedback: "Yes. Both practised, so both matter." }
+            - { id: hide, text: Ask the first player to keep the stickers secret., feedback: "Hiding it does not make it fair." }
+            - { id: louder, text: Give the stickers to whoever asks loudest., feedback: "Asking loudly is not a reason." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "On paper, write the question Prophet Muhammad asked, in your own words. Add why it matters."
+        criteria:
+          - My question is about all the children.
+          - My reason mentions being just.
+
+recall:
+  - { id: is-g05.u7.l26.r1, q: "In the report, what did Prophet Muhammad ask the father?", a: Whether he had given the like to all his children. }
+  - { id: is-g05.u7.l26.r2, q: Why did the father take the gift back?, a: "He was told to be just to his children, and he had not given the like to all of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into four boxes. In each box, draw one event: the gift, the request for a witness, the question, and the return. Draw only objects, not people. Number the boxes and say each event aloud.

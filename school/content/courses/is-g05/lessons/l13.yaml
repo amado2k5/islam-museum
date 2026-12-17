@@ -1,0 +1,137 @@
+id: is-g05.u4.l13
+unit: is-g05.u4
+number: 13
+slug: what-is-a-fast
+title: What is a fast?
+question: What is a fast, in one sentence?
+outcome:
+  id: is-g05.u4.o13
+  can: say in one sentence what a fast is, what stops and when
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fast, term: fast, plain: "for Muslims, going without food and drink from dawn to sunset, for Allah" }
+  - { id: dawn, term: dawn, plain: "the first light of morning" }
+  - { id: sunset, term: sunset, plain: "when the sun goes down in the evening" }
+sources: ["q:2:183", "h:bukhari-8"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Ilyas is asked, "What is a fast?" He says, "It is when you skip lunch because you are busy." His sister shakes her head.
+      - type: figure
+        asset: is-g05-pic-bread-and-water
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think is missing from Ilyas's answer?
+        options:
+          - { id: when, text: "The times it starts and ends, and why it is done.", correct: true, feedback: "Yes. Watch for both in the lesson." }
+          - { id: food, text: "The names of the foods he likes.", feedback: "A favourite food does not tell us what a fast is." }
+          - { id: busy, text: "How busy he was that day.", feedback: "Being busy is not what makes a fast." }
+        unsure: "Think about what a clear answer would need to tell someone new."
+        hint: "When does it start, and when does it stop?"
+
+  - id: read
+    title: Read about the fast
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:183"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to believers. It says fasting is set for them, as it was set for people before them.
+      - type: source
+        ref: "h:bukhari-8"
+        teach: |
+          A report in Sahih al-Bukhari (number 8), narrated by Abdullah ibn Umar, says Islam is built on five things. Fasting Ramadan is one of them.
+      - type: gloss
+        term: fast
+      - type: gloss
+        term: dawn
+      - type: gloss
+        term: sunset
+      - type: figure
+        asset: is-g05-u4-day-line
+      - type: text
+        text: |
+          Ramadan is a month. During Ramadan, many Muslims stop eating and drinking at dawn. They eat and drink again after sunset.
+
+          A clear one-sentence answer has three parts. It says what stops, when it starts and when it ends. Families decide how a child learns about fasting. A grown-up you trust can tell you how your family does it.
+      - type: safety
+        title: Feeling unwell
+        text: |
+          If you feel unwell, dizzy or very weak, tell a grown-up you trust straight away. You do not need to wait.
+      - type: text
+        text: |
+          Think of a morning in Ramadan. A family may eat a meal before the light comes. Then the fast begins. At sunset the family breaks the fast and eats again.
+
+          Fasting is not the same as being too busy to eat. A person who fasts does it on purpose, for Allah. The start and the end are both clear.
+      - type: example
+        title: A worked example
+        setup: "Dina builds one sentence from the day line."
+        moves:
+          - { label: What stops, text: "Eating and drinking." }
+          - { label: When, text: "From dawn to sunset." }
+          - { label: One sentence, text: "A fast means no food or drink from dawn to sunset." }
+
+  - id: try
+    title: Order the day
+    minutes: 2
+    blocks:
+      - type: order
+        id: day
+        evidence: guided
+        prompt: Put a fasting day in order.
+        items:
+          - { id: eat, text: "Eat and drink again after the sun goes down." }
+          - { id: dawn, text: "Dawn comes and the fast begins." }
+          - { id: day, text: "Spend the day without food or drink." }
+        orders:
+          - [dawn, day, eat]
+        why: "The fast begins at dawn, lasts through the day and ends at sunset."
+        hint: "Follow the light from morning to evening."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A visitor to class asks you to explain a fast in one sentence.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence is the clearest and most complete?
+        options:
+          - { id: full, text: "Muslims who fast have no food or drink from dawn to sunset.", correct: true, feedback: "Yes. It says who, what stops and when." }
+          - { id: partial, text: "Muslims who fast eat less at lunch.", feedback: "This misses drink and the times." }
+          - { id: night, text: "Muslims who fast have no food or drink all night.", feedback: "Check which part of the day the day line shows." }
+        reason:
+          prompt: What makes your sentence complete?
+          options:
+            - { id: three, text: "It tells what stops, when it starts and when it ends.", correct: true, feedback: "Yes. Those are the three parts." }
+            - { id: long, text: "It is long.", feedback: "A long sentence can still miss a part." }
+            - { id: food, text: "It names a meal.", feedback: "A meal name does not give the times." }
+        unsure: "Look for the three parts in each sentence."
+        hint: "Which sentence names both the start and the end?"
+        retry:
+          prompt: "Another one. A card says, \"A fast is no food from dawn to sunset.\" What should be added?"
+          options:
+            - { id: drink, text: "Drink also stops.", correct: true, feedback: "Yes. A fast leaves both food and drink." }
+            - { id: sleep, text: "Sleep also stops.", feedback: "Sleeping is not part of what stops." }
+            - { id: talk, text: "All talking stops.", feedback: "A fast does not mean silence." }
+
+recall:
+  - { id: is-g05.u4.l13.r1, q: "Say what a fast is in one sentence.", a: "Going without food and drink from dawn to sunset, for Allah." }
+  - { id: is-g05.u4.l13.r2, q: "Which report names fasting Ramadan as one of the five things Islam is built on?", a: "A report in Sahih al-Bukhari, number 8." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a long line across your page. Mark Dawn at the left and Sunset at the right. Colour the part between them. Write your one sentence under the line.

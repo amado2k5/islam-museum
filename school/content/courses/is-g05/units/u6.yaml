@@ -1,0 +1,321 @@
+id: is-g05.u6
+number: 6
+slug: unit-6
+title: Giving
+question: What is the difference between zakat and sadaqah?
+intro: Giving is one way Muslims care for others. In this unit you meet two kinds of giving and learn how to choose a good gift.
+lessons:
+- is-g05.u6.l21
+- is-g05.u6.l22
+- is-g05.u6.l23
+- is-g05.u6.l24
+likely_error: Thinking giving needs money.
+repair: A kind act is a gift too.
+summary_points:
+- Zakat is a set share of wealth that some Muslims give each year.
+- Sadaqah is a gift anyone may give, and every good deed counts.
+- Give good things, not spoiled ones.
+- Some people described in the Qur'an fed others and wished for no thanks.
+key_visual: is-g05-u6-two-gifts
+handout:
+  title: Two kinds of giving
+  task: Fold a sheet in half. Head one side zakat and the other sadaqah. Write one line about each. Under sadaqah list three kind acts that need no money.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g05.u6.inv
+  title: A giving list with no money
+  minutes: 20
+  brief: 'Make a list of gifts that cost nothing: time, help and a smile. Then check each one is a good gift.'
+  steps:
+  - id: two
+    title: Two kinds of giving
+    minutes: 8
+    blocks:
+    - type: text
+      text: Zakat is a set share that some Muslims give each year. Sadaqah can be any good gift or kind act, at any time.
+    - type: sort
+      id: which
+      evidence: guided
+      prompt: Sort each example.
+      categories:
+      - id: zakat
+        label: Zakat
+      - id: sadaqah
+        label: Sadaqah
+      items:
+      - id: a1
+        text: A share of wealth set aside each year.
+        category: zakat
+        feedback: That is a set yearly share.
+      - id: a2
+        text: Helping carry bags.
+        category: sadaqah
+        feedback: A kind act is sadaqah.
+      - id: a3
+        text: A smile that welcomes someone.
+        category: sadaqah
+        feedback: It costs nothing and it is a good deed.
+      - id: a4
+        text: Reading to a small child.
+        category: sadaqah
+        feedback: Time given kindly is a good deed.
+      hint: Ask whether it is a set yearly share.
+  - id: list
+    title: Make the list
+    minutes: 7
+    blocks:
+    - type: text
+      text: 'On paper, write three columns: time, help and smile. Put one idea in each. Choose ideas that a child can do with a grown-up''s yes.'
+    - type: selfcheck
+      id: cols
+      prompt: Check your list.
+      criteria:
+      - Each column has an idea.
+      - No idea costs money.
+      - Each idea helps someone.
+  - id: check
+    title: Is it a good gift?
+    minutes: 5
+    blocks:
+    - type: choice
+      id: good
+      evidence: independent
+      prompt: Sami writes, "Give my old, broken torch to a neighbour." Is it a good gift?
+      options:
+      - id: 'no'
+        text: No. Choose something that works.
+        correct: true
+        feedback: Yes. Gifts should be good.
+      - id: yes1
+        text: Yes, because anything given counts.
+        feedback: A broken torch is not a good thing to give.
+      - id: yes2
+        text: Yes, because it frees up space.
+        feedback: Making space is not the aim of giving.
+      unsure: Would Sami be glad to get a broken torch?
+      hint: Think about verse 2:267.
+      retry:
+        prompt: Another one. Sami writes, "Spend ten minutes helping my aunt with the shopping bags." Is it a good gift?
+        options:
+        - id: 'yes'
+          text: Yes. Time and help are good deeds.
+          correct: true
+          feedback: Yes. It is a kind act.
+        - id: no1
+          text: No. It costs no money.
+          feedback: A gift does not need money.
+        - id: no2
+          text: No. Only grown-ups can give.
+          feedback: Children can do good deeds.
+  product: A list with no money, sorted into time, help and smile.
+  self_check:
+  - My list has three ideas.
+  - None of them needs money.
+  - Each one would help or cheer someone.
+  paper: 'Write three columns on paper: time, help, smile. Put one idea in each. Show a grown-up you trust before you try one.'
+checks:
+  a:
+    id: is-g05.u6.ca
+    title: Check A
+    items:
+    - id: is-g05.u6.ca.1
+      goal: is-g05.u6.o21
+      kind: recall
+      rationale: Recall of zakat from lesson 21.
+      type: choice
+      prompt: Which of these describes zakat?
+      options:
+      - id: a
+        text: A set share of wealth that some Muslims give each year.
+        correct: true
+        feedback: Yes. That is zakat.
+      - id: b
+        text: Any smile to a friend.
+        feedback: A smile can be a good deed, but zakat is a set share.
+      - id: c
+        text: A prize for good work.
+        feedback: A prize is not a share given to others.
+      unsure: Think about the share and how often.
+      hint: It is checked once a year.
+    - id: is-g05.u6.ca.2
+      goal: is-g05.u6.o22
+      kind: meaning
+      rationale: Meaning of sadaqah, from lesson 22.
+      type: choice
+      prompt: Which is the best meaning of sadaqah?
+      options:
+      - id: a
+        text: A gift or good act that a person chooses to give.
+        correct: true
+        feedback: Yes. It can be money, help or a kind word.
+      - id: b
+        text: Only a large sum of money.
+        feedback: The report says every good deed is charity.
+      - id: c
+        text: A fee for a school trip.
+        feedback: A fee is paid for something, so it is not a gift.
+      unsure: Does it need money?
+      hint: Think of kind acts too.
+    - id: is-g05.u6.ca.3
+      goal: is-g05.u6.o23
+      kind: source
+      rationale: Source use from lesson 23.
+      type: choice
+      show: q:2:267
+      prompt: Read the verse. What does it say about choosing what to give?
+      options:
+      - id: a
+        text: Give from good things, not bad things you would not happily take.
+        correct: true
+        feedback: Yes. That is what the verse says.
+      - id: b
+        text: Give only the things you dislike.
+        feedback: The verse says the opposite.
+      - id: c
+        text: Give only when you have nothing left.
+        feedback: The verse speaks of what you earn and what the earth brings.
+      unsure: Read the verse again. What should not be picked?
+      hint: Look for the words good and bad.
+    - id: is-g05.u6.ca.4
+      goal: is-g05.u6.o24
+      kind: apply
+      rationale: Applying the verses of lesson 24.
+      type: choice
+      prompt: Lina brings soup to a tired neighbour. Which reason fits verses 76:8 and 76:9?
+      options:
+      - id: a
+        text: For Allah's sake, asking for no thanks or reward.
+        correct: true
+        feedback: Yes. That matches the verses.
+      - id: b
+        text: So the neighbour will owe her a favour.
+        feedback: The verses say no reward is wished for.
+      - id: c
+        text: So others will praise her.
+        feedback: The verses say no thanks is wished for.
+      unsure: What did the givers in the verses not want?
+      hint: Think of thanks and reward.
+    - id: is-g05.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at the error that giving needs money.
+      type: choice
+      prompt: A pupil has no money but wants to give. What is the best advice?
+      options:
+      - id: a
+        text: Give time, help or a kind word.
+        correct: true
+        feedback: Yes. A kind act is a gift too.
+      - id: b
+        text: Wait until you are rich.
+        feedback: You can give now without money.
+      - id: c
+        text: Borrow money from a friend to give.
+        feedback: You do not need money to do a good deed.
+      unsure: What good deeds cost nothing?
+      hint: Think of help and words.
+  b:
+    id: is-g05.u6.cb
+    title: Check B
+    items:
+    - id: is-g05.u6.cb.1
+      goal: is-g05.u6.o22
+      kind: recall
+      rationale: Recall of sadaqah from lesson 22.
+      type: choice
+      prompt: Which is true about sadaqah?
+      options:
+      - id: a
+        text: It can be given any time and can be a kind act.
+        correct: true
+        feedback: Yes. It has no set day or share.
+      - id: b
+        text: It is given only once a year.
+        feedback: That is how zakat is described.
+      - id: c
+        text: It must always be food.
+        feedback: It can be money, help or a kind word.
+      unsure: Think about the set share and the free gift.
+      hint: Is there a set day?
+    - id: is-g05.u6.cb.2
+      goal: is-g05.u6.o21
+      kind: meaning
+      rationale: Meaning of zakat, from lesson 21.
+      type: choice
+      prompt: Why is zakat called a share?
+      options:
+      - id: a
+        text: It is a part of a person's wealth that goes to others.
+        correct: true
+        feedback: Yes. A share is a part of a larger amount.
+      - id: b
+        text: It is all of a person's wealth.
+        feedback: A share is a part, not the whole.
+      - id: c
+        text: It is money a person keeps.
+        feedback: Zakat goes to others.
+      unsure: What is a share of a whole?
+      hint: Think of a slice and the whole.
+    - id: is-g05.u6.cb.3
+      goal: is-g05.u6.o24
+      kind: source
+      rationale: Source use from lesson 24.
+      type: choice
+      show: q:76:8-9
+      prompt: Read the verses. What do the givers say they do not wish for?
+      options:
+      - id: a
+        text: Reward or thanks from those they feed.
+        correct: true
+        feedback: Yes. That is what the verses say.
+      - id: b
+        text: Food for the orphan.
+        feedback: The verses say they feed the orphan.
+      - id: c
+        text: Doing good for Allah's sake.
+        feedback: That is why they feed, not something they refuse.
+      unsure: Read the second verse again.
+      hint: Look for the words no and nor.
+    - id: is-g05.u6.cb.4
+      goal: is-g05.u6.o23
+      kind: apply
+      rationale: Choosing a good gift, from lesson 23.
+      type: choice
+      prompt: A giving box needs food. Which one should go in?
+      options:
+      - id: a
+        text: A sealed, clean packet of pasta.
+        correct: true
+        feedback: Yes. It is good and safe.
+      - id: b
+        text: A packet that is torn and spilling.
+        feedback: A broken packet may spoil.
+      - id: c
+        text: Fruit that has gone soft and smelly.
+        feedback: Spoiled food should not be given.
+      unsure: Would you be glad to get it?
+      hint: Pick the clean and whole one.
+    - id: is-g05.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at the error that giving needs money.
+      type: choice
+      prompt: A class wants to help an elderly neighbour with no money at all. What could they do?
+      options:
+      - id: a
+        text: Help tidy the garden together, with grown-ups.
+        correct: true
+        feedback: Yes. Time and help are good deeds.
+      - id: b
+        text: Do nothing, since they cannot pay.
+        feedback: Helping can be a gift without money.
+      - id: c
+        text: Give the neighbour a broken chair.
+        feedback: A gift should be a good thing.
+      unsure: What can they give with their hands and time?
+      hint: Think of kind acts.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

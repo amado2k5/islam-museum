@@ -1,0 +1,149 @@
+id: is-g05.u3.l10
+unit: is-g05.u3
+number: 10
+slug: gentle-with-people
+title: Gentle with people
+question: How did Prophet Muhammad treat people around him?
+outcome:
+  id: is-g05.u3.o10
+  can: restate simply what Qur'an 9:128 and 3:159 say about how Prophet Muhammad cared for people
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: gentle, term: gentle, plain: "soft and kind in the way you treat someone" }
+  - { id: pardon, term: pardon, plain: "to let go of a wrong and not hold it against someone" }
+  - { id: consult, term: consult, plain: "to ask others what they think before you decide" }
+sources: ["q:9:128", "q:3:159"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami leads a group that is planning a class display. One helper spilled some paint and looks worried. The group is waiting to hear what Sami will say.
+      - type: figure
+        asset: is-g05-pic-round-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think helps the group stay together and keep working?
+        options:
+          - { id: gentle, text: "Speaking gently and asking the group for ideas.", correct: true, feedback: "Yes. Watch for this idea in the verses." }
+          - { id: stern, text: "Speaking sharply so that nobody makes another mistake.", feedback: "Sharp words can make people want to leave. See what one verse says about that." }
+          - { id: alone, text: "Deciding everything alone and not asking anyone.", feedback: "That may seem fast. One verse talks about asking others." }
+        unsure: "Think of a time a group works well. What do its members hear?"
+        hint: "Which way of speaking would make you want to stay and help?"
+
+  - id: read
+    title: Read two verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:9:128"
+        teach_heading: A caring messenger
+        teach: |
+          This verse says a messenger came who is one of the people he speaks to. Muslims understand it to mean Prophet Muhammad. Their hardship weighs on him. He cares greatly about them. To the believers he is full of pity and merciful.
+      - type: source
+        ref: "q:3:159"
+        teach_heading: A gentle way
+        teach: |
+          This verse says that by Allah's mercy Prophet Muhammad was gentle with the people. If he had been harsh, they would have scattered from around him. It asks him to pardon them, ask forgiveness for them and consult them.
+        applies: |
+          We can learn about gentleness from this verse. It speaks to Prophet Muhammad about his own companions.
+      - type: gloss
+        term: gentle
+      - type: gloss
+        term: pardon
+      - type: gloss
+        term: consult
+      - type: figure
+        asset: is-g05-u3-gentle-acts
+      - type: text
+        text: |
+          Both verses speak about care. One tells how much the messenger cared about people and their hardship. The other tells how gentleness helped people stay close.
+
+          In our own groups we can notice the same things. A soft voice can help. Letting a mistake go can help. Asking for ideas shows that each person matters.
+      - type: example
+        title: A worked example
+        setup: "A helper says, \"I knocked over the box of chalk.\" Noor uses the diagram."
+        moves:
+          - { label: Be gentle, text: "Noor speaks softly and does not mock." }
+          - { label: Pardon, text: "Noor says it is all right and helps pick up." }
+          - { label: Consult, text: "Noor asks where the box should go next time." }
+
+  - id: try
+    title: Help the group leader
+    minutes: 2
+    blocks:
+      - type: case
+        id: paint
+        evidence: guided
+        prompt: The paint has spilled. What does Sami do first?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: calm
+            label: Say it can be cleaned, and ask who has a cloth
+            outcome: "The helper looks less worried. Others reach for cloths."
+            follow:
+              type: choice
+              id: next
+              prompt: The floor is clean. What could Sami ask now?
+              options:
+                - { id: ideas, text: "What should we change so it does not spill again?", correct: true, feedback: "Yes. This asks the group for their ideas." }
+                - { id: blame, text: "Who is the careless one here?", feedback: "That points at one person. Try a question that helps the group." }
+              unsure: "Which question helps the next step?"
+              hint: "Look for a question that asks for ideas."
+          - id: loud
+            label: Say sharply that the helper was careless
+            outcome: "The helper goes quiet and steps back. The others feel uneasy."
+            follow:
+              type: choice
+              id: mend
+              prompt: Sami wants to repair this. Which words help?
+              options:
+                - { id: sorry, text: "I spoke too sharply. I am sorry. Let us clean it together.", correct: true, feedback: "Yes. It owns the sharp words and brings the helper back." }
+                - { id: joke, text: "I was only joking, so do not be upset.", feedback: "That does not take back the words. A clear sorry helps more." }
+              unsure: "Which answer takes back the harsh words?"
+              hint: "Look for words that admit and repair."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a book corner, a child returns a book with a torn page. The child says it was an accident.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response uses all three ideas from the diagram?
+        options:
+          - { id: all, text: "Speak softly, forgive the accident, and ask how to protect the books.", correct: true, feedback: "Yes. Gentle, pardon and consult are all there." }
+          - { id: two, text: "Speak softly and forgive, then decide the new rule alone.", feedback: "Two ideas are there. Who else has not been asked?" }
+          - { id: cold, text: "Forgive the child, but in a sharp voice.", feedback: "Forgiving matters. The voice should be gentle too." }
+        reason:
+          prompt: Why ask the others how to protect the books?
+          options:
+            - { id: consult, text: "Because consulting lets others share their ideas.", correct: true, feedback: "Yes. That is what consult means." }
+            - { id: blame, text: "Because it shows who is to blame.", feedback: "Consulting is not about blame. It is about ideas." }
+            - { id: slow, text: "Because asking takes a long time.", feedback: "Time is not the point. Sharing ideas is." }
+        unsure: "Check each answer for all three words."
+        hint: "Tick gentle, pardon and consult for each answer."
+        retry:
+          prompt: "Another one. A friend forgets to bring the game pieces. Which answer is gentle, pardoning and consulting?"
+          options:
+            - { id: full, text: "Say it is fine, speak kindly, and ask what you can play instead.", correct: true, feedback: "Yes. All three are there." }
+            - { id: cross, text: "Sigh loudly and say it is fine.", feedback: "The words forgive, but the sigh is not gentle." }
+            - { id: decide, text: "Say it is fine and choose a new game yourself.", feedback: "Kind, but nobody was asked for ideas." }
+
+recall:
+  - { id: is-g05.u3.l10.r1, q: "What does Qur'an 9:128 say the messenger felt about people's hardship?", a: "Their hardship weighs on him, and he cares greatly about them." }
+  - { id: is-g05.u3.l10.r2, q: "Name three things from Qur'an 3:159 about treating people.", a: "Being gentle, pardoning them and consulting them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three small cards. Write Gentle, Pardon and Consult. Under each, write one thing a group leader could say. Use a made-up group, not a real person.

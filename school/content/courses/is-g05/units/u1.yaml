@@ -1,0 +1,217 @@
+id: is-g05.u1
+number: 1
+slug: unit-1
+title: Why guidance?
+question: Why does Allah send guidance?
+intro: |
+  Muslims believe the Qur'an was sent to guide people. In this unit you look at why guidance is sent. You tell a guess from a guide, meet the messengers' shared message and find names of prophets.
+lessons: [is-g05.u1.l1, is-g05.u1.l2, is-g05.u1.l3, is-g05.u1.l4]
+likely_error: "Thinking the Qur'an names every messenger."
+repair: "The verses say some messengers are named and some are not. A list of names from one place is not the whole list."
+summary_points:
+  - "A guess has not been checked. A guide knows the way and can be checked."
+  - "Verse 21:107 says Prophet Muhammad was sent as a mercy for all peoples."
+  - "Messengers to different nations taught people to worship Allah alone."
+  - "Messengers brought good news, warning and a fair way to live."
+  - "The Qur'an names some messengers and not others."
+key_visual: is-g05-u1-why-guidance
+handout:
+  title: My guidance card
+  task: |
+    Fold a card in half. On the front, write "Where can I find a good way?" Inside, draw three places a person can look. For each, write one sentence saying why it can be checked.
+  needs: Card or paper and a pencil.
+investigation:
+  id: is-g05.u1.inv
+  title: Make a guidance card
+  minutes: 20
+  brief: "Make a card that shows three places a person can look for a good way. Keep guesses out of it."
+  steps:
+    - id: think
+      title: Guess or guide
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Jana wants to make a card for her cousin. It will show where to look when you are not sure.
+        - type: sort
+          id: places
+          evidence: guided
+          prompt: Which are good places to look, and which are only guesses?
+          categories:
+            - { id: place, label: "A place to check" }
+            - { id: guess, label: "Only a guess" }
+          items:
+            - { id: s1, text: "A grown-up you trust who knows about it.", category: place, feedback: "You can ask and check what they say." }
+            - { id: s2, text: "The verses of the Qur'an that a teacher shows you.", category: place, feedback: "Muslims look to the Qur'an for guidance." }
+            - { id: s3, text: "A feeling that the left side is luckier.", category: guess, feedback: "A feeling is not a check." }
+            - { id: s4, text: "What the loudest voice said.", category: guess, feedback: "A loud voice does not show that someone knows." }
+          hint: "Ask if you could check each one."
+    - id: message
+      title: The shared message
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Verses 16:36 and 21:25 say messengers taught people to worship Allah. Choose the sentence that says it best.
+        - type: choice
+          id: pick
+          evidence: guided
+          prompt: Which sentence belongs on the card?
+          options:
+            - { id: shared, text: "Messengers taught people to worship Allah alone.", correct: true, feedback: "Yes. Both verses point to this." }
+            - { id: city, text: "Messengers all came to one city.", feedback: "The verses say every nation." }
+            - { id: same, text: "Messengers all spoke one language.", feedback: "The verses say nothing about language." }
+          unsure: "Read verse 21:25 again. What was each messenger told?"
+          hint: "Think about what was asked of people."
+    - id: make
+      title: Build the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write three places on your card. Add one sentence about why each can be checked."
+          model: |
+            First, a grown-up I trust, because I can ask and listen. Second, a sign or a helper who knows the place, because I can look. Third, verses that a teacher shows me, because I can read them.
+          criteria:
+            - "It names three places."
+            - "Each has a reason it can be checked."
+            - "No place is only a guess."
+  product: "A folded guidance card with three places and reasons."
+  self_check:
+    - "My card has three places to look."
+    - "Each place can be checked."
+    - "I did not write a feeling as a guide."
+  paper: "Do the sorting on small slips of paper, then copy the three best places onto your card."
+checks:
+  a:
+    id: is-g05.u1.ca
+    title: Check A
+    items:
+      - id: is-g05.u1.ca.1
+        goal: is-g05.u1.o2
+        kind: recall
+        rationale: "Recall of the shared message from lesson 2."
+        type: choice
+        prompt: "What did the messengers ask people to do?"
+        options:
+          - { id: worship, text: "To worship Allah alone.", correct: true, feedback: "Yes. Verses 16:36 and 21:25 say this." }
+          - { id: one-city, text: "To move to one city.", feedback: "No verse you read says this." }
+          - { id: many, text: "To choose any god they liked.", feedback: "Think about the shared message of the messengers." }
+        unsure: "Think of the sentence that every messenger was told."
+        hint: "It is about whom to worship."
+      - id: is-g05.u1.ca.2
+        goal: is-g05.u1.o3
+        kind: meaning
+        rationale: "Meaning of warning, from lesson 3."
+        type: choice
+        prompt: "What does warning mean in this unit?"
+        options:
+          - { id: care, text: "A word that asks people to take care.", correct: true, feedback: "Yes. It helps people think before they act." }
+          - { id: gift, text: "A present that is given to everyone.", feedback: "A warning is a message, not a present." }
+          - { id: song, text: "A happy song at a party.", feedback: "That is not what the word means here." }
+        unsure: "Think about a sign that says the floor is wet."
+        hint: "What does a sign like that ask you to do?"
+      - id: is-g05.u1.ca.3
+        goal: is-g05.u1.o4
+        kind: source
+        show: "q:40:78"
+        rationale: "Using a verse about messengers named and not named, from lesson 4."
+        type: choice
+        prompt: "Read the verse. Which sentence does it support?"
+        options:
+          - { id: some, text: "Some messengers are told to us, and some are not.", correct: true, feedback: "Yes. The verse says exactly this." }
+          - { id: all, text: "All messengers are named in the Qur'an.", feedback: "Look at the words about messengers not told." }
+          - { id: one, text: "There was only one messenger.", feedback: "The verse speaks of messengers, more than one." }
+        unsure: "Find the words about those who were not told."
+        hint: "The verse speaks of two groups."
+      - id: is-g05.u1.ca.4
+        goal: is-g05.u1.o1
+        kind: apply
+        rationale: "Choosing who to ask, from lesson 1, in a new setting."
+        type: choice
+        prompt: "Faris is not sure which door leads to the school hall. What should he do?"
+        options:
+          - { id: ask, text: "Ask a teacher or look for a sign.", correct: true, feedback: "Yes. A teacher or a sign knows and can be checked." }
+          - { id: lucky, text: "Pick the door that feels lucky.", feedback: "A lucky feeling is a guess." }
+          - { id: follow, text: "Follow a younger child who is just walking.", feedback: "The child may not know the way." }
+        unsure: "Who or what could know for sure?"
+        hint: "Think about something that can be checked."
+      - id: is-g05.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error that every messenger is named."
+        type: choice
+        prompt: "A poster says, \"Here are the names of all messengers.\" It lists only the names from three verses. What is fair?"
+        options:
+          - { id: fix, text: "Change it to say these are some of the names.", correct: true, feedback: "Yes. Some messengers are not named at all." }
+          - { id: keep, text: "Keep it, because three verses give a long list.", feedback: "A long list can still be incomplete." }
+          - { id: drop, text: "Throw it away, because no names are true.", feedback: "The names in the verses are fine. Only the word all is the problem." }
+        unsure: "Is there a verse about messengers we are not told about?"
+        hint: "Look at the word all on the poster."
+  b:
+    id: is-g05.u1.cb
+    title: Check B
+    items:
+      - id: is-g05.u1.cb.1
+        goal: is-g05.u1.o1
+        kind: recall
+        rationale: "Recall of guess and guide from lesson 1."
+        type: choice
+        prompt: "Which of these is a guess?"
+        options:
+          - { id: guess, text: "\"I think it is on the left, but I have not looked.\"", correct: true, feedback: "Yes. Nobody has checked it." }
+          - { id: sign, text: "\"The sign says the hall is on the left.\"", feedback: "A sign can be read and checked." }
+          - { id: ask, text: "\"The caretaker says the hall is on the left.\"", feedback: "A caretaker who works there can know." }
+        unsure: "Which sentence has not been checked?"
+        hint: "Look for words that show nobody checked."
+      - id: is-g05.u1.cb.2
+        goal: is-g05.u1.o2
+        kind: meaning
+        rationale: "Meaning of messenger, from lesson 2."
+        type: choice
+        prompt: "What is a messenger in this unit?"
+        options:
+          - { id: sent, text: "A person Allah sends with a message for people.", correct: true, feedback: "Yes. The messengers brought Allah's message." }
+          - { id: post, text: "Any person who carries a parcel.", feedback: "In this unit, the word has a special meaning." }
+          - { id: best, text: "The fastest runner in a race.", feedback: "Speed is not part of the meaning." }
+        unsure: "Who did Allah raise in every nation?"
+        hint: "Think about who sent them and why."
+      - id: is-g05.u1.cb.3
+        goal: is-g05.u1.o3
+        kind: source
+        show: "q:57:25"
+        rationale: "Using a verse about what messengers were given, from lesson 3."
+        type: choice
+        prompt: "Read the verse. What is the Balance linked to?"
+        options:
+          - { id: fair, text: "People acting with right measure.", correct: true, feedback: "Yes. The verse links them." }
+          - { id: race, text: "Winning races.", feedback: "The verse does not speak of races." }
+          - { id: size, text: "Building the tallest houses.", feedback: "The verse does not speak of houses." }
+        unsure: "Find the words just after the Balance."
+        hint: "Read what the Balance is meant to help mankind do."
+      - id: is-g05.u1.cb.4
+        goal: is-g05.u1.o4
+        kind: apply
+        rationale: "Finding a name in a verse list, from lesson 4."
+        type: choice
+        prompt: "A card shows the names Yunus, Lut and Hud. Which is not in verses 6:84 to 6:86?"
+        options:
+          - { id: hud, text: "Hud", correct: true, feedback: "Yes. These three verses do not name Hud." }
+          - { id: yunus, text: "Yunus", feedback: "Verse 6:86 names Jonah, who is Yunus." }
+          - { id: lut, text: "Lut", feedback: "Verse 6:86 names Lot, who is Lut." }
+        unsure: "Think of the English names Jonah and Lot."
+        hint: "Two of these names have English forms in verse 6:86."
+      - id: is-g05.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a retelling setting."
+        type: choice
+        prompt: "Your friend says, \"If a messenger is not named, he did not exist.\" What is the best reply?"
+        options:
+          - { id: no, text: "\"A verse says some messengers are not told to us, so that does not follow.\"", correct: true, feedback: "Yes. Not being named is not the same as not existing." }
+          - { id: yes, text: "\"That is right. Only named ones were real.\"", feedback: "Verse 40:78 speaks of messengers not told." }
+          - { id: skip, text: "\"It does not matter what the verses say.\"", feedback: "Check the verse before replying." }
+        unsure: "What does verse 4:164 say about messengers not mentioned?"
+        hint: "Think about the difference between being named and being sent."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,342 @@
+id: is-g05.u3
+number: 3
+slug: unit-3
+title: Prophet Muhammad, a mercy
+question: How is Prophet Muhammad described in these verses?
+intro: This unit reads four passages about Prophet Muhammad and the messengers. You will meet mercy, gentleness, a good example and one family picture. Each idea becomes something you can do.
+lessons:
+- is-g05.u3.l9
+- is-g05.u3.l10
+- is-g05.u3.l11
+- is-g05.u3.l12
+likely_error: Thinking respect means only saying words.
+repair: Following is also doing. A good word helps most when a fair act goes with it.
+summary_points:
+- Qur'an 21:107 says Prophet Muhammad was sent as a mercy for the peoples.
+- Qur'an 9:128 and 3:159 speak of his care and gentleness with people.
+- Qur'an 33:21 calls the messenger of Allah a good example for believers to follow.
+- A report compares prophets to brothers from one father, with one religion.
+key_visual: is-g05-u3-four-cards
+handout:
+  title: My good quality plan
+  task: Fold a sheet into three. Write a good quality, a place and a small act. Draw a star by the act you will try first. Keep it about a made-up pupil.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g05.u3.inv
+  title: A thank-you for guidance
+  minutes: 20
+  brief: Gather what the verses show about Prophet Muhammad. Then write a two-line thank-you for guidance, and plan one good act.
+  steps:
+  - id: gather
+    title: Gather the clues
+    minutes: 7
+    blocks:
+    - type: story
+      text: A class is making a thank-you wall. Each card starts with one idea from the verses in this unit.
+    - type: inspect
+      id: cards
+      prompt: Open each card and read it.
+      clues:
+      - id: mercy
+        label: 'Card A: a mercy'
+        reveal: Qur'an 21:107 says Prophet Muhammad was sent as a mercy for the peoples.
+      - id: gentle
+        label: 'Card B: gentle'
+        reveal: Qur'an 3:159 says he was gentle with people, by the mercy of Allah.
+      - id: example
+        label: 'Card C: a good example'
+        reveal: Qur'an 33:21 says the believers have a good example in the messenger of Allah.
+    - type: sort
+      id: shown
+      evidence: guided
+      prompt: Which sentences do the cards show?
+      categories:
+      - id: card
+        label: A card shows this
+      - id: not
+        label: No card shows this
+      items:
+      - id: s1
+        text: He was sent as a mercy.
+        category: card
+        feedback: Yes. Card A says so.
+      - id: s2
+        text: He was gentle with people.
+        category: card
+        feedback: Yes. Card B says so.
+      - id: s3
+        text: He spoke only to people of one town.
+        category: not
+        feedback: No card says this. Card A speaks of the peoples.
+      - id: s4
+        text: He wore a green coat that day.
+        category: not
+        feedback: No card says anything about clothes.
+      hint: Look for each sentence on a card.
+  - id: write
+    title: Write your thank-you
+    minutes: 8
+    blocks:
+    - type: example
+      title: A worked example
+      setup: Here is how one made-up pupil thanked someone for a map.
+      moves:
+      - label: 'Line 1: what was given'
+        text: Thank you for showing me the way to the library.
+      - label: 'Line 2: what I will do'
+        text: I will help the next new pupil find it.
+    - type: teachback
+      id: thanks
+      prompt: Write two lines. Line 1 thanks Allah for guidance. Line 2 names one good act.
+      model: Thank you, Allah, for guidance and for a good example. I will try to speak gently when someone makes a mistake.
+      criteria:
+      - Line 1 thanks for guidance.
+      - Line 2 names an act you can really do.
+      - Nothing personal or secret is in it.
+  - id: check
+    title: Words and doing
+    minutes: 5
+    blocks:
+    - type: choice
+      id: doing
+      evidence: independent
+      prompt: Which plan shows respect by doing, not only by saying?
+      options:
+      - id: act
+        text: Say thank you, and then help someone who has dropped their books.
+        feedback: Yes. Words and a kind act go together.
+        correct: true
+      - id: words
+        text: Say thank you very loudly, many times.
+        feedback: Loud words are still words. What could you do?
+      - id: wait
+        text: Say thank you and wait to do something good next year.
+        feedback: Following can start today in small ways.
+      unsure: What can someone see you do?
+      hint: Look for a plan with an action in it.
+      retry:
+        prompt: Another one. Which plan shows gentleness by doing?
+        options:
+        - id: help
+          text: Speak softly and help clean up a spill.
+          feedback: Yes. It is an act, done gently.
+          correct: true
+        - id: praise
+          text: Write that gentleness is very nice.
+          feedback: That is praise. Where is the act?
+        - id: hope
+          text: Hope that other people will be gentle.
+          feedback: Hoping is not yet doing.
+  product: 'A card with two lines: a thank-you for guidance and one good act.'
+  self_check:
+  - My first line thanks for guidance.
+  - My second line names an act I can do.
+  - I used only ideas the verses give.
+  - I wrote nothing private.
+  paper: Fold a sheet in half. Copy the three card ideas onto slips. Write your two lines inside the fold.
+checks:
+  a:
+    id: is-g05.u3.ca
+    title: Check A
+    items:
+    - id: is-g05.u3.ca.1
+      goal: is-g05.u3.o9
+      kind: recall
+      rationale: Recall of 21:107 from lesson 9.
+      type: choice
+      prompt: What does Qur'an 21:107 say Prophet Muhammad was sent as?
+      options:
+      - id: mercy
+        text: A mercy for the peoples.
+        feedback: Yes. That is how the verse puts it.
+        correct: true
+      - id: king
+        text: A king over one city.
+        feedback: The verse does not call him a king or name a city.
+      - id: judge
+        text: A judge of who is good.
+        feedback: Look for the word the verse uses about how he was sent.
+      unsure: Think of the rain on the garden.
+      hint: Which word did the lesson teach for kindness and care?
+    - id: is-g05.u3.ca.2
+      goal: is-g05.u3.o10
+      kind: meaning
+      rationale: Meaning of consult from lesson 10.
+      type: choice
+      prompt: What does it mean to consult people?
+      options:
+      - id: ask
+        text: To ask what they think before you decide.
+        feedback: Yes. That is consulting.
+        correct: true
+      - id: tell
+        text: To tell them your choice after it is made.
+        feedback: Telling after deciding is not asking.
+      - id: avoid
+        text: To keep away from them when they disagree.
+        feedback: Consulting brings people in.
+      unsure: Which one invites ideas?
+      hint: Ask who speaks before the decision.
+    - id: is-g05.u3.ca.3
+      goal: is-g05.u3.o11
+      kind: source
+      rationale: Restating 33:21 from lesson 11.
+      show: q:33:21
+      type: choice
+      prompt: Which sentence fits this verse?
+      options:
+      - id: example
+        text: The believers have a good example in the messenger of Allah.
+        feedback: Yes. It matches the verse.
+        correct: true
+      - id: perfect
+        text: Only perfect people may try to follow him.
+        feedback: The verse does not say you must be perfect first.
+      - id: words
+        text: Saying kind things about him is the whole point.
+        feedback: The verse speaks of an example, which is something to follow.
+      unsure: Read the verse slowly.
+      hint: What does an example invite you to do?
+    - id: is-g05.u3.ca.4
+      goal: is-g05.u3.o12
+      kind: apply
+      rationale: Applying the family picture of lesson 12.
+      type: choice
+      prompt: A card shows Musa and Isa as two brothers in a family picture. What is shared?
+      options:
+      - id: religion
+        text: Their religion.
+        feedback: Yes. The report says their religion is one.
+        correct: true
+      - id: person
+        text: They are the same person.
+        feedback: Brothers are two different people.
+      - id: place
+        text: They lived in the same house.
+        feedback: The report gives no house.
+      unsure: What can two brothers share?
+      hint: Think of the words about religion.
+    - id: is-g05.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer of the likely error: respect is also doing.'
+      type: choice
+      prompt: Noor says she respects the classroom rules about kindness. Which act shows it?
+      options:
+      - id: invite
+        text: Inviting a pupil who is alone to join her group.
+        feedback: Yes. It is kindness that can be seen.
+        correct: true
+      - id: poster
+        text: Making a poster that says Be Kind, and ignoring a pupil who is alone.
+        feedback: A poster is words. The pupil is still alone.
+      - id: say
+        text: Saying that kindness matters many times.
+        feedback: Saying it is a start. Doing it shows it.
+      unsure: What would the lonely pupil notice?
+      hint: Look for an act that helps someone.
+  b:
+    id: is-g05.u3.cb
+    title: Check B
+    items:
+    - id: is-g05.u3.cb.1
+      goal: is-g05.u3.o9
+      kind: recall
+      rationale: Recall of who the mercy is for, from lesson 9.
+      type: choice
+      prompt: In Qur'an 21:107, who is the mercy for?
+      options:
+      - id: peoples
+        text: The peoples.
+        feedback: Yes. The verse ends with the peoples.
+        correct: true
+      - id: family
+        text: One family only.
+        feedback: That is much smaller than the verse says.
+      - id: teachers
+        text: Teachers only.
+        feedback: No job is named in the verse.
+      unsure: Think of the wide part of the verse.
+      hint: Remember the third box in the diagram.
+    - id: is-g05.u3.cb.2
+      goal: is-g05.u3.o10
+      kind: meaning
+      rationale: Meaning of pardon from lesson 10.
+      type: choice
+      prompt: What does it mean to pardon someone?
+      options:
+      - id: letgo
+        text: To let go of a wrong and not hold it against them.
+        feedback: Yes. That is pardon.
+        correct: true
+      - id: remind
+        text: To remind them of it every week.
+        feedback: Reminding keeps the wrong alive.
+      - id: pay
+        text: To make them pay before you speak to them.
+        feedback: Pardon does not wait for a price.
+      unsure: Which one lets the wrong go?
+      hint: Think of the helper who knocked over the chalk.
+    - id: is-g05.u3.cb.3
+      goal: is-g05.u3.o11
+      kind: source
+      rationale: Reading 3:159 for the quality of gentleness.
+      show: q:3:159
+      type: choice
+      prompt: Which quality can a person copy from this verse?
+      options:
+      - id: gentle
+        text: Being gentle with people.
+        feedback: Yes. The verse speaks of being gentle.
+        correct: true
+      - id: harsh
+        text: Being harsh so people listen.
+        feedback: The verse says harshness would scatter people.
+      - id: secret
+        text: Keeping every plan secret.
+        feedback: The verse asks to consult people.
+      unsure: Read about being gentle and harsh.
+      hint: Which way of speaking keeps people close?
+    - id: is-g05.u3.cb.4
+      goal: is-g05.u3.o12
+      kind: apply
+      rationale: Applying the report in a new retelling.
+      type: choice
+      prompt: A pupil says, "Prophets are like brothers, so they are all one person." What is wrong?
+      options:
+      - id: different
+        text: Brothers are different people, even with one religion.
+        feedback: Yes. The report keeps the difference.
+        correct: true
+      - id: nothing
+        text: Nothing is wrong.
+        feedback: Think about what a family picture shows.
+      - id: religion
+        text: The report says their religions are different.
+        feedback: Read it again. It says their religion is one.
+      unsure: Can brothers be two people?
+      hint: Find the part that differs and the part that is shared.
+    - id: is-g05.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer of the likely error: following is also doing.'
+      type: choice
+      prompt: Sami says he loves the gentle example. Then he mocks a friend who drops a cup. What helps most?
+      options:
+      - id: sorry
+        text: Saying sorry, helping pick up and speaking gently next time.
+        feedback: Yes. That is following by doing.
+        correct: true
+      - id: tell
+        text: Telling the friend that gentleness is important.
+        feedback: Telling does not undo the mocking.
+      - id: forget
+        text: Forgetting about it, because he meant well.
+        feedback: Meaning well is not the same as acting well.
+      unsure: What does the friend need now?
+      hint: Look for words and actions together.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

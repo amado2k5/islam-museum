@@ -1,0 +1,221 @@
+id: is-g05.u8
+number: 8
+slug: unit-8
+title: Sharing well
+question: How do we solve a case about something shared?
+intro: |
+  Fair sharing means looking at what each person needs. In this unit you name what is shared, choose a rule, check it, and then solve a new case.
+lessons: [is-g05.u8.l29, is-g05.u8.l30, is-g05.u8.l31, is-g05.u8.l32]
+likely_error: "Choosing a rule before learning the need."
+repair: "Ask what each person needs, then choose."
+summary_points:
+  - "Name the resource, the people and each need before you choose."
+  - "A rule may be equal shares, shares by need or taking turns."
+  - "A shared rule needs a check, and a kind change when it does not work."
+  - "Verses 4:58 and 5:8 ask for justice. Verse 5:8 says dislike must not make you unfair."
+key_visual: is-g05-u8-solve-steps
+handout:
+  title: My sharing case sheet
+  task: |
+    Invent a pretend case about one shared thing. Write the resource, the people and each need. Choose a rule and give a reason. Write how and when you will check it.
+  needs: Paper and a pen.
+investigation:
+  id: is-g05.u8.inv
+  title: The shared garden
+  minutes: 20
+  brief: "Two families share a small garden and one watering can. Solve the case on paper."
+  steps:
+    - id: parts
+      title: Name the case
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The Ali family grows lettuce that dries out fast. The Karim family grows cactus that needs little water. They have one can between them.
+        - type: sort
+          id: parts
+          evidence: guided
+          prompt: Put each card in its place.
+          categories:
+            - { id: thing, label: Shared thing }
+            - { id: people, label: People }
+            - { id: need, label: A need }
+          items:
+            - { id: a, text: The watering can, category: thing, feedback: "Both families use it." }
+            - { id: b, text: The two families, category: people, feedback: "They share the garden." }
+            - { id: c, text: Lettuce needs water often., category: need, feedback: "This says what the lettuce lacks." }
+            - { id: d, text: Cactus needs only a little water., category: need, feedback: "This says what the cactus lacks." }
+          hint: A need says what something must have.
+    - id: rule
+      title: Choose a rule
+      minutes: 5
+      blocks:
+        - type: choice
+          id: rule
+          evidence: guided
+          prompt: Which rule fits best?
+          options:
+            - { id: need, text: "Give water by what the plants need, and use the can in turns.", correct: true, feedback: "Yes. It fits both the plants and the one can." }
+            - { id: same, text: "Pour the same amount on every plant.", feedback: "The cactus may get far too much." }
+            - { id: first, text: "Whoever gets the can first keeps it all day.", feedback: "That ignores the needs." }
+          unsure: What is different about the two kinds of plants?
+          hint: There is one can and two different needs.
+    - id: finish
+      title: Check and write
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked check
+          setup: "A check for two children sharing one easel."
+          moves:
+            - { label: When, text: "Every Friday, look at both pictures." }
+            - { label: Ask, text: "Did each have enough time to paint?" }
+            - { label: Change, text: "If not, agree a new turn length together." }
+        - type: teachback
+          id: answer
+          prompt: "Write your answer for the garden: needs, rule, reason and check."
+          model: |
+            The lettuce needs water often and the cactus needs little. The families take turns with the can, and water by need. Once a week they look at the soil. They change the plan if a plant is too dry or wet.
+          criteria:
+            - "It names both needs."
+            - "It gives a rule and a reason."
+            - "It says how to check the rule."
+  product: A one-page answer with a garden drawing, a rule, a reason and a check.
+  self_check:
+    - "I named the thing, the people and the needs."
+    - "My rule fits the needs."
+    - "I wrote when and how to check."
+  paper: "Draw the garden with two patches and one can. Write your answer beside it."
+checks:
+  a:
+    id: is-g05.u8.ca
+    title: Check A
+    items:
+      - id: is-g05.u8.ca.1
+        goal: is-g05.u8.o29
+        kind: recall
+        rationale: "Recall of the three things to name, lesson 29."
+        type: choice
+        prompt: "What do you name first in a sharing case?"
+        options:
+          - { id: three, text: "The resource, the people and the needs.", correct: true, feedback: "Yes. Those are the parts." }
+          - { id: winner, text: "The winner, the loser and the prize.", feedback: "A sharing case is not a contest." }
+          - { id: rule, text: "The rule, the time and the punishment.", feedback: "A rule comes later, after the needs." }
+        unsure: Think of what is being shared and who shares it.
+        hint: There are three parts to name.
+      - id: is-g05.u8.ca.2
+        goal: is-g05.u8.o31
+        kind: meaning
+        rationale: "Meaning of checking a rule, lesson 31."
+        type: choice
+        prompt: "What does it mean to check a shared rule?"
+        options:
+          - { id: look, text: "Look again to see if it is working for each.", correct: true, feedback: "Yes. It is a fresh look." }
+          - { id: force, text: "Make sure nobody ever changes it.", feedback: "A check may lead to a change." }
+          - { id: spy, text: "Watch only the person you dislike.", feedback: "A fair check is the same for all." }
+        unsure: What would you want to know about a rule later?
+        hint: Think about looking a second time.
+      - id: is-g05.u8.ca.3
+        goal: is-g05.u8.o30
+        kind: source
+        show: "h:bukhari-2486"
+        rationale: "Source use: what the Ash'ari report shows about one kind of rule, lesson 30."
+        type: choice
+        prompt: "Which rule did the people in this report use?"
+        options:
+          - { id: equal, text: "Equal shares from one shared store.", correct: true, feedback: "Yes. They gathered and shared equally." }
+          - { id: need, text: "More food to whoever was biggest.", feedback: "The report says they shared equally." }
+          - { id: turns, text: "Each family took turns eating everything.", feedback: "The report does not say this." }
+        unsure: Look at the word that says how they shared.
+        hint: Stay with what the report says.
+      - id: is-g05.u8.ca.4
+        goal: is-g05.u8.o32
+        kind: apply
+        rationale: "Solving a new case, lesson 32."
+        type: choice
+        prompt: "Three children want one swing. One leaves in two minutes. What is a fair start?"
+        options:
+          - { id: hear, text: "Ask each their need, then let the one leaving go first.", correct: true, feedback: "Yes. It hears all and fits the time." }
+          - { id: last, text: "Give it to the loudest child.", feedback: "Loudness is not a need." }
+          - { id: equal, text: "Make all three wait until one gives up.", feedback: "Waiting does not solve it." }
+        unsure: Who cannot wait?
+        hint: Look for the time limit.
+      - id: is-g05.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at choosing a rule before learning the need."
+        type: choice
+        prompt: "Your group wants to set a rule for one tablet right now. Nobody has said what they use it for. What is best?"
+        options:
+          - { id: ask, text: "Ask what each uses it for, then choose a rule.", correct: true, feedback: "Yes. Needs come first." }
+          - { id: ten, text: "Set ten minutes each at once.", feedback: "It may not fit what they need." }
+          - { id: none, text: "Choose no rule at all.", feedback: "Then the problem stays." }
+        unsure: What would you need to know to pick a good rule?
+        hint: Think about what is still missing.
+  b:
+    id: is-g05.u8.cb
+    title: Check B
+    items:
+      - id: is-g05.u8.cb.1
+        goal: is-g05.u8.o30
+        kind: recall
+        rationale: "Recall of the kinds of rule, lesson 30."
+        type: choice
+        prompt: "Which list shows three kinds of sharing rule?"
+        options:
+          - { id: three, text: "Equal shares, shares by need, taking turns.", correct: true, feedback: "Yes. All three are rules." }
+          - { id: other, text: "Water, plants, gardeners.", feedback: "Those are parts of a case, not rules." }
+          - { id: win, text: "Speed, noise, size.", feedback: "Those are not fair rules." }
+        unsure: Think of ways to divide something.
+        hint: A rule tells you how to share.
+      - id: is-g05.u8.cb.2
+        goal: is-g05.u8.o29
+        kind: meaning
+        rationale: "Meaning of a resource, lesson 29."
+        type: choice
+        prompt: "Which is a resource in a sharing case?"
+        options:
+          - { id: room, text: "A quiet room that two clubs use.", correct: true, feedback: "Yes. It is what people use." }
+          - { id: club, text: "The members of the two clubs.", feedback: "Those are the people." }
+          - { id: wish, text: "That a club wants to sing.", feedback: "That is a need." }
+        unsure: Which one can people use?
+        hint: A resource is a thing or space, not a person or wish.
+      - id: is-g05.u8.cb.3
+        goal: is-g05.u8.o31
+        kind: source
+        show: "q:5:8"
+        rationale: "Source use: verse 5:8 on fairness toward disliked people, lesson 31."
+        type: choice
+        prompt: "What does this verse say about people you dislike?"
+        options:
+          - { id: just, text: "Disliking them must not make you unfair.", correct: true, feedback: "Yes. You are still to be just." }
+          - { id: skip, text: "You may leave them out of the rule.", feedback: "The verse says the opposite." }
+          - { id: first, text: "They should always get more than others.", feedback: "The verse asks for justice, not extra." }
+        unsure: Read the words about hatred and justice.
+        hint: Think about what the verse says should not happen.
+      - id: is-g05.u8.cb.4
+        goal: is-g05.u8.o32
+        kind: apply
+        rationale: "Solving and checking a new case, lesson 32."
+        type: choice
+        prompt: "Two pupils share one stapler. One has two pages, one has thirty. Which answer is complete?"
+        options:
+          - { id: full, text: "Ask both, take turns, give the long job more time, then check.", correct: true, feedback: "Yes. It hears, chooses and checks." }
+          - { id: rule, text: "Five minutes each, with no questions.", feedback: "It skips the needs and the check." }
+          - { id: keep, text: "The one with thirty pages keeps it.", feedback: "The other also has a need." }
+        unsure: Does the answer hear both, choose and check?
+        hint: Look for all four steps.
+      - id: is-g05.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at choosing a rule too early."
+        type: choice
+        prompt: "A rule gives every plant the same water. One plant is wilting and one is soaked. What do you do?"
+        options:
+          - { id: need, text: "Learn what each plant needs, then change the rule.", correct: true, feedback: "Yes. The rule did not fit the need." }
+          - { id: keep, text: "Keep the rule, because it is equal.", feedback: "Equal here is harming one plant." }
+          - { id: stop, text: "Stop watering both plants.", feedback: "The wilting plant still needs water." }
+        unsure: Why are the two plants so different?
+        hint: Think about what the rule failed to check.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

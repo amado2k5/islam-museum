@@ -1,0 +1,137 @@
+id: is-g05.u7.l28
+unit: is-g05.u7
+number: 28
+slug: hear-both-sides
+title: Before you decide
+question: How do you hear both sides?
+outcome:
+  id: is-g05.u7.o28
+  can: ask a fair question of each side before deciding
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: judge, term: judge, plain: "to decide what is right between people" }
+  - { id: side, term: side, plain: "one person's part of a story, as they see it" }
+sources: ["q:4:58"]
+
+steps:
+  - id: open
+    title: Two hands, one box
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          There is one box of coloured pencils on the table. Sami says, "I asked for it first!" Lina says, "My map is due today!" You have been asked to help decide.
+      - type: text
+        text: |
+          Both children sound sure. Each one has told you only part of the story. A good helper slows down, asks, and listens before choosing. That takes a little patience, and it is worth it. You will practise that now. Listen to both of them.
+      - type: figure
+        asset: is-g05-pic-pencil-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you do first?
+        options:
+          - { id: ask, text: Ask each of them what they need and why., correct: true, feedback: "Yes. You learn both stories before choosing." }
+          - { id: sami, text: "Give it to Sami, because he spoke first.", feedback: "Speaking first is not a reason. You have not heard Lina's need." }
+          - { id: louder, text: Give it to whoever sounds most upset., feedback: "A strong voice does not show the whole story." }
+        unsure: What do you still not know?
+        hint: Think about what each child has told you, and what they have not.
+
+  - id: read
+    title: Read about judging justly
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          This verse tells people to give back what was trusted to them. When they judge between people, they should judge justly. It ends by saying that Allah hears and sees.
+        applies: |
+          The verse asks for justice. It does not list the steps. Hearing each side is one sensible way to try.
+      - type: gloss
+        term: judge
+      - type: gloss
+        term: side
+      - type: text
+        text: |
+          A *side* is how one person sees things. Each may leave out something without meaning to. Ask each the same kind of question. Then check the need. Who spoke first does not decide.
+      - type: figure
+        asset: is-g05-u7-two-sides
+      - type: example
+        title: A worked example
+        setup: "Two children both want the class magnifying glass."
+        moves:
+          - { label: Ask one, text: "What are you using it for? When do you need it?" }
+          - { label: Ask the other, text: "What are you using it for? When do you need it?" }
+          - { label: Decide, text: "One needs it for five minutes now. The other can use it after." }
+
+  - id: try
+    title: Good questions
+    minutes: 3
+    blocks:
+      - type: sort
+        id: questions
+        evidence: guided
+        prompt: Does each question help you hear a side fairly?
+        categories:
+          - { id: helps, label: Helps to hear }
+          - { id: blames, label: Already blames }
+        items:
+          - { id: i1, text: What do you need the pencils for?, category: helps, feedback: "It asks about the need and leaves room to answer." }
+          - { id: i2, text: Why are you always so greedy?, category: blames, feedback: "It judges the person before hearing them." }
+          - { id: i3, text: When does your work need to be done?, category: helps, feedback: "Time can show who needs it now." }
+          - { id: i4, text: "You grabbed it, didn't you?", category: blames, feedback: "It decides what happened before asking." }
+        hint: Ask whether the question lets the person explain.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why ask Lina after Sami has spoken?
+        options:
+          - { id: whole, text: You need her side to see the whole story., correct: true, feedback: "Yes. One side alone may miss something." }
+          - { id: polite, text: Only so she does not feel left out., feedback: "Kindness matters, but her answer may also change what is fair." }
+          - { id: check, text: So you can catch her saying something wrong., feedback: "You are not trying to trap anyone. You are learning." }
+        unsure: What could Lina know that Sami did not say?
+        hint: Think about what Sami could not tell you.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: swing
+        evidence: independent
+        prompt: "Yusra says the other child stayed on the swing too long. What is a fair next step?"
+        options:
+          - { id: both, text: "Ask the other child how long they have been on, and ask Yusra too.", correct: true, feedback: "Yes. You hear each side before you decide." }
+          - { id: yusra, text: Tell the other child to get off at once., feedback: "You have heard only one side." }
+          - { id: walk, text: Say nothing and hope it stops., feedback: "Waiting does not help you learn what happened." }
+        reason:
+          prompt: Why is that step fair?
+          options:
+            - { id: both, text: Each person can explain before a choice is made., correct: true, feedback: "Yes. Both sides are heard." }
+            - { id: first, text: The first complaint is usually right., feedback: "Being first does not make a story complete." }
+            - { id: easy, text: It is the fastest way to end it., feedback: "Fast is not the same as fair." }
+        unsure: Who has not spoken yet?
+        hint: Count how many people are in the story and how many have spoken.
+        retry:
+          prompt: "A new one. A friend says, \"He took my eraser.\" You did not see it happen. What is fair?"
+          options:
+            - { id: ask, text: Ask him what happened before you decide., correct: true, feedback: "Yes. He may have a reason you do not know." }
+            - { id: believe, text: Believe your friend and tell others., feedback: "Passing it on before hearing him could be unfair." }
+            - { id: grab, text: Take the eraser back from his desk., feedback: "Taking things does not show what happened." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "Write two questions on paper, one for each side. Use kind words."
+        criteria:
+          - Both questions ask about a need or what happened.
+          - Neither question blames anyone.
+
+recall:
+  - { id: is-g05.u7.l28.r1, q: Why should you hear both sides before deciding?, a: "Each person may know something the other did not say." }
+  - { id: is-g05.u7.l28.r2, q: "What does verse 4:58 say about judging between people?", a: That it should be done justly. }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two chairs and one box of pencils. Above each chair, write one question you would ask. Under the table, write what you would decide after hearing both answers.

@@ -1,0 +1,128 @@
+id: is-g05.u3.l12
+unit: is-g05.u3
+number: 12
+slug: one-family-of-messengers
+title: One family of messengers
+question: How are the messengers like one family?
+outcome:
+  id: is-g05.u3.o12
+  can: restate the report that compares prophets to brothers who share one religion
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: messenger, term: messenger, plain: "a person Allah sends with guidance" }
+  - { id: religion, term: religion, plain: "a way of believing in God and living by that belief" }
+  - { id: compare, term: compare, plain: "to show how one thing is like another" }
+sources: ["h:bukhari-3443", "q:2:136"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zain has a box of cards with names of prophets. He lines up Ibrahim, Musa, Isa and Muhammad. He asks, "Are these cards from one set or many sets?"
+      - type: figure
+        asset: is-g05-pic-branching-tree
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think joins the messengers?
+        options:
+          - { id: one, text: "They share one religion, though they are different people.", correct: true, feedback: "Yes. A report you will read uses a family picture for this." }
+          - { id: rival, text: "Each one has a separate religion that competes with the others.", feedback: "Differences between people do not have to mean rival religions. Read on." }
+          - { id: same, text: "They are all the same person with different names.", feedback: "They are different people. The report speaks of brothers, not one brother." }
+        unsure: "Think of brothers. Can they be different and still belong together?"
+        hint: "The word family is a clue."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-3443"
+        teach: |
+          A report in Sahih al-Bukhari (number 3443), narrated by Abu Hurayrah, records words of Prophet Muhammad. He said he is the closest of people to Jesus son of Mary. Muslims also call him Prophet Isa. The report compares prophets to brothers from one father. Their mothers differ, and their religion is one.
+      - type: gloss
+        term: messenger
+      - type: gloss
+        term: religion
+      - type: gloss
+        term: compare
+      - type: figure
+        asset: is-g05-u3-one-religion
+      - type: source
+        ref: "q:2:136"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers to say they believe in Allah and in what was revealed to them. It names Ibrahim, Isma'il, Ishaq, Ya'qub, the tribes, Musa and Isa. It speaks of what the prophets received from their Lord. It says believers make no distinction between any of them.
+      - type: text
+        text: |
+          Think of a family photo. The people in it are not the same person. Yet they belong together. The report uses a family picture like this to help us understand.
+
+          So a good sentence keeps two ideas. The prophets are different people. Their religion is one. Losing either idea changes what the report says.
+      - type: example
+        title: A worked example
+        setup: "Hiba explains the family picture to a friend."
+        moves:
+          - { label: The picture, text: "Brothers who share a father but have different mothers." }
+          - { label: What is shared, text: "The prophets share one religion." }
+          - { label: What differs, text: "They are different people." }
+
+  - id: try
+    title: Sort what is shared
+    minutes: 2
+    blocks:
+      - type: sort
+        id: family
+        evidence: guided
+        prompt: In the family picture, what is shared and what is different?
+        categories:
+          - { id: shared, label: Shared }
+          - { id: differ, label: Different }
+        items:
+          - { id: s1, text: "Their religion.", category: shared, feedback: "Yes. The report says their religion is one." }
+          - { id: s2, text: "Their mothers, in the family picture.", category: differ, feedback: "Yes. The picture says the mothers differ." }
+          - { id: s3, text: "The father, in the family picture.", category: shared, feedback: "Yes. Brothers in the picture share one father." }
+        hint: "Read the two sentences about the brothers again."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zain makes a class chart. He wants one line under the four names.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line fits the report?
+        options:
+          - { id: good, text: "Different prophets, like brothers, with one religion.", correct: true, feedback: "Yes. It keeps both the difference and what is shared." }
+          - { id: one, text: "One prophet with four names.", feedback: "The report speaks of brothers, so they are different people." }
+          - { id: apart, text: "Four strangers with four religions.", feedback: "The report says their religion is one." }
+        reason:
+          prompt: Why does the report use brothers?
+          options:
+            - { id: close, text: "To show they belong together while being different people.", correct: true, feedback: "Yes. A family shows closeness and difference." }
+            - { id: age, text: "To tell us who was oldest.", feedback: "The report gives no ages." }
+            - { id: homes, text: "To say they lived in one house.", feedback: "The report speaks of a picture, not a house." }
+        unsure: "What does a family picture help you see?"
+        hint: "Find the line that keeps both sides of the comparison."
+        retry:
+          prompt: "Another one. A card says prophets have the same religion, so they are one person. What is wrong?"
+          options:
+            - { id: brothers, text: "Sharing a religion does not make them one person.", correct: true, feedback: "Yes. Brothers share something and are still separate." }
+            - { id: religion, text: "Prophets do not share a religion.", feedback: "The report says their religion is one." }
+            - { id: nothing, text: "Nothing is wrong with the card.", feedback: "The card joins two ideas that do not belong. Think about brothers." }
+
+recall:
+  - { id: is-g05.u3.l12.r1, q: "How does the report in Bukhari 3443 compare the prophets?", a: "Like brothers from one father. Their mothers differ and their religion is one." }
+  - { id: is-g05.u3.l12.r2, q: "What does Qur'an 2:136 say believers make between the prophets?", a: "No distinction between any of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw one big circle and write One religion in it. Around it, write the names Ibrahim, Musa, Isa and Muhammad. Draw a line from each name to the circle.

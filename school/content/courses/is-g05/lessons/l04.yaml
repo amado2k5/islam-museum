@@ -1,0 +1,138 @@
+id: is-g05.u1.l4
+unit: is-g05.u1
+number: 4
+slug: named-and-not-named
+title: Named and not named
+question: Which names of prophets does the Qur'an give?
+outcome:
+  id: is-g05.u1.o4
+  can: find names of prophets in cited verses, and say that not every messenger is named
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: prophet, term: prophet, plain: "a person Allah chose and gave a message to" }
+  - { id: named, term: named, plain: "called by name" }
+sources: ["q:4:164", "q:6:84-86", "q:40:78"]
+
+steps:
+  - id: open
+    title: A long list
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zain finds a list of names in a book about prophets. He asks, "Is this all of them? Did every messenger have his name written in the Qur'an?"
+      - type: figure
+        asset: is-g05-pic-lanterns
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think?
+        options:
+          - { id: some, text: "Some messengers are named, and some are not.", correct: true, feedback: "Yes. The verses you are about to read say so." }
+          - { id: all, text: "Every single messenger is named.", feedback: "A list can feel complete. Check what the verses say." }
+          - { id: none, text: "No messenger is ever called by name.", feedback: "You will find many names in these verses." }
+        unsure: "Think about whether any list can hold every person."
+        hint: "You will check your idea against the verses."
+
+  - id: read
+    title: Read the verses
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some names come up in these verses, and you may know a few of them. Muslims often use the Arabic forms. The English meaning uses other forms, such as Noah for Nuh.
+
+          Look at what each verse says about names. Then look at the list of names.
+      - type: source
+        ref: "q:4:164"
+        teach_heading: What this verse says
+        teach: "This verse says Allah has told about some messengers before, and not about others. It also says Allah spoke directly to Musa."
+        applies: "So there are messengers whose names we are not told."
+      - type: source
+        ref: "q:6:84-86"
+        teach_heading: What these verses say
+        teach: "These verses name seventeen people whom Muslims know as prophets. They include Nuh, Dawud, Yusuf, Musa and Isa."
+        applies: "The verses praise them as guided and good. They give names, not full stories."
+      - type: source
+        ref: "q:40:78"
+        teach_heading: What this verse says
+        teach: "This verse says Allah told Prophet Muhammad about some messengers and not about others."
+        applies: "Two verses say the same thing. So a list of names is never the list of all messengers."
+      - type: gloss
+        term: prophet
+      - type: gloss
+        term: named
+      - type: example
+        title: A worked example
+        setup: "Is Ayyub named in these verses?"
+        moves:
+          - { label: Search, text: "Read the names in verse 6:84." }
+          - { label: Find, text: "The English says Job. Muslims say Ayyub in Arabic." }
+          - { label: Answer, text: "Yes, Ayyub is named there." }
+
+  - id: try
+    title: Find the names
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u1-named
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which of these names are in verses 6:84 to 6:86?
+        categories:
+          - { id: in, label: "In these verses" }
+          - { id: out, label: "Not in these verses" }
+        items:
+          - { id: i1, text: "Yunus (Jonah)", category: in, feedback: "Verse 6:86 names Jonah, who is Yunus." }
+          - { id: i2, text: "Sulayman (Solomon)", category: in, feedback: "Verse 6:84 names Solomon, who is Sulayman." }
+          - { id: i3, text: "Hud", category: out, feedback: "These three verses do not name Hud. Other parts of the Qur'an may." }
+          - { id: i4, text: "Prophet Muhammad", category: out, feedback: "These three verses do not include his name." }
+        hint: "Use the labelled chart and the English verses."
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor says, "I counted the names in these verses. So there were only seventeen messengers."
+      - type: choice
+        id: count
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - { id: more, text: "\"These are only the names here. Some messengers are not named.\"", correct: true, feedback: "Yes. Verses 4:164 and 40:78 say some are not told." }
+          - { id: agree, text: "\"Right, seventeen is the full number.\"", feedback: "A count of one passage is not a count of all messengers." }
+          - { id: zero, text: "\"Then we know nothing about any messenger.\"", feedback: "We know the ones named. We just do not know all." }
+        reason:
+          prompt: Why is your reply right?
+          options:
+            - { id: verse, text: "A verse says some messengers are not told to us.", correct: true, feedback: "Right. That is in 4:164 and 40:78." }
+            - { id: feel, text: "It feels as if there must be more.", feedback: "A feeling is not enough. Point to a verse." }
+            - { id: long, text: "Because seventeen is a small number.", feedback: "The size of a number is not a reason." }
+        unsure: "Which verse tells about messengers we have not been told about?"
+        hint: "Look for the words about messengers not mentioned or not told."
+        retry:
+          prompt: "Another one. A friend asks, \"Can you name every prophet for me?\" What is fair to say?"
+          options:
+            - { id: fair, text: "\"I can name some from the verses. Not all are named.\"", correct: true, feedback: "Yes. That is honest and careful." }
+            - { id: full, text: "\"Sure, I have the whole list.\"", feedback: "The verses say the list is not complete." }
+            - { id: refuse, text: "\"No, I cannot name any at all.\"", feedback: "You can name several from these verses." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, write three names from the verses. Add the words: not all are named."
+        criteria:
+          - "My three names are in verses 6:84 to 6:86."
+          - "I wrote that not every messenger is named."
+
+recall:
+  - { id: is-g05.u1.l4.r1, q: "Does the Qur'an name every messenger?", a: "No. Verses 4:164 and 40:78 say some are told and some are not." }
+  - { id: is-g05.u1.l4.r2, q: "Name two prophets found in verses 6:84 to 6:86.", a: "For example, Nuh and Yunus. Other names there are also right." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. In the first, write five names from verses 6:84 to 6:86. In the second, write "Some messengers are not named." Underline the verse numbers you used.

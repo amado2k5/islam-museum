@@ -1,0 +1,134 @@
+id: is-g05.u3.l9
+unit: is-g05.u3
+number: 9
+slug: a-mercy-for-the-peoples
+title: A mercy for the peoples
+question: Why is Prophet Muhammad called a mercy?
+outcome:
+  id: is-g05.u3.o9
+  can: restate in own words what Qur'an 21:107 says about why Prophet Muhammad was sent
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mercy, term: mercy, plain: "kindness and care, given even when nobody has earned it" }
+  - { id: peoples, term: peoples, plain: "many groups of human beings, in many places" }
+  - { id: restate, term: restate, plain: "to say the same idea in your own words" }
+sources: ["q:21:107"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rain falls on a garden. It reaches the big tree and the tiny herb. It reaches the flowers near the gate and the grass at the far end.
+
+          Hana's class is talking about the word mercy. Hana wonders who mercy is for.
+      - type: figure
+        asset: is-g05-pic-rain-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A verse calls Prophet Muhammad a mercy. Who do you think the verse says it is for?
+        options:
+          - { id: peoples, text: "For many peoples, far beyond one home or town.", correct: true, feedback: "Yes. The verse you will read speaks of the peoples." }
+          - { id: town, text: "Only for the people of one town.", feedback: "It is natural to think of nearby people first. Read the verse and see how wide it speaks." }
+          - { id: grown, text: "Only for grown-ups who already know a lot.", feedback: "The verse does not set an age or a level. Check its last words." }
+        unsure: "Think about the rain. Does it pick one plant, or reach many?"
+        hint: "Picture how far a kindness could travel."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:21:107"
+        teach_heading: What the verse says
+        teach: |
+          Allah speaks to Prophet Muhammad in this verse. It says he was sent only as a mercy for the peoples.
+        applies: |
+          The verse gives three things to notice. Someone was sent. He was sent as a mercy. The mercy is for the peoples. It does not list the peoples by name.
+      - type: gloss
+        term: mercy
+      - type: gloss
+        term: peoples
+      - type: figure
+        asset: is-g05-u3-mercy-strip
+      - type: text
+        text: |
+          Many Muslims remember this verse when they speak about Prophet Muhammad. They call him a mercy because the Qur'an says it.
+
+          Remember that the verse is wide. It does not say the mercy is for one family or one language. A good restatement keeps the wide part.
+      - type: gloss
+        term: restate
+      - type: text
+        text: |
+          When you restate a verse, you keep its meaning and change only the words. Try not to shrink it or stretch it. You might say kindness instead of mercy. Still, the sense should stay the same.
+
+          Ask yourself three short questions. Who was sent? As what? For whom? If your sentence answers all three, it is a good start.
+      - type: example
+        title: A worked example
+        setup: "Karim wants to restate the verse. He uses the three boxes in the diagram."
+        moves:
+          - { label: Who, text: "Allah sent Prophet Muhammad." }
+          - { label: As what, text: "He was sent as a mercy." }
+          - { label: For whom, text: "The mercy is for the peoples." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 2
+    blocks:
+      - type: sort
+        id: says
+        evidence: guided
+        prompt: Which sentences come from the verse, and which were added?
+        categories:
+          - { id: verse, label: The verse says it }
+          - { id: added, label: Someone added it }
+        items:
+          - { id: s1, text: "Prophet Muhammad was sent as a mercy.", category: verse, feedback: "Yes. This is the heart of the verse." }
+          - { id: s2, text: "The mercy is for the peoples.", category: verse, feedback: "Yes. The verse ends with the peoples." }
+          - { id: s3, text: "The mercy is only for one town.", category: added, feedback: "No town is named. This makes the verse smaller." }
+          - { id: s4, text: "The verse tells us the weather that day.", category: added, feedback: "The verse says nothing about weather." }
+        hint: "Point to the words in the verse for each card."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina is making a poster about the verse for a hall where many families visit.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line restates the verse well?
+        options:
+          - { id: good, text: "Allah sent Prophet Muhammad as a mercy for the peoples.", correct: true, feedback: "Yes. It keeps who was sent, as what and for whom." }
+          - { id: small, text: "Allah sent Prophet Muhammad as a mercy for our street.", feedback: "The street is much smaller than the peoples. Check the last part." }
+          - { id: missing, text: "Allah sent Prophet Muhammad to the peoples.", feedback: "The key word mercy has gone. A restatement should keep it." }
+        reason:
+          prompt: Which reason fits your choice?
+          options:
+            - { id: three, text: "It keeps all three parts of the verse.", correct: true, feedback: "Yes. Who, as what and for whom are all there." }
+            - { id: short, text: "It is the shortest line.", feedback: "Short is nice, but a short line can lose something important." }
+            - { id: nice, text: "It sounds friendly on a poster.", feedback: "Friendly is good. First, the line must match the verse." }
+        unsure: "Check each line against the three boxes, one at a time."
+        hint: "Count the three parts in each line."
+        retry:
+          prompt: "Another one. A card says the mercy is for a few people only. What should you change?"
+          options:
+            - { id: wide, text: "Say it is for the peoples, as the verse does.", correct: true, feedback: "Yes. That puts the wide part back." }
+            - { id: remove, text: "Take out the word mercy.", feedback: "Mercy is the main word. Keep it." }
+            - { id: keep, text: "Change nothing, because few people can read a card.", feedback: "The card should still say what the verse says." }
+
+recall:
+  - { id: is-g05.u3.l9.r1, q: "How does Qur'an 21:107 describe why Prophet Muhammad was sent?", a: "As a mercy for the peoples." }
+  - { id: is-g05.u3.l9.r2, q: "What three parts help you restate the verse?", a: "Who was sent, as what, and for whom." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a strip of paper into three parts. Write Who, As what and For whom. Fill each part from the verse. Read your strip aloud as one sentence.

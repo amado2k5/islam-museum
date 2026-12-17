@@ -1,0 +1,135 @@
+id: is-g05.u1.l2
+unit: is-g05.u1
+number: 2
+slug: one-message
+title: One message, many messengers
+question: What did every messenger ask people to do?
+outcome:
+  id: is-g05.u1.o2
+  can: say in your own words the message that the messengers shared
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: messenger, term: messenger, plain: "a person Allah sends with a message for people" }
+  - { id: worship, term: worship, plain: "to honour and serve Allah, for example by praying" }
+sources: ["q:16:36", "q:21:25"]
+
+steps:
+  - id: open
+    title: Five notes
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A head teacher sends a note to five classes. The notes use different words and arrive on different days.
+
+          At lunch, pupils compare them. One says, "Our notes look different. Do they ask for different things?"
+      - type: figure
+        asset: is-g05-pic-envelopes
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can different notes ask for the same thing?
+        options:
+          - { id: yes, text: "Yes. The words can differ while the main point stays the same.", correct: true, feedback: "Yes. You would read each one and look for what they share." }
+          - { id: no, text: "No. Different words always mean different requests.", feedback: "Two people can say one idea in two ways. Read for the main point." }
+          - { id: late, text: "Only if all the notes arrive on the same day.", feedback: "The day does not change what a note asks. Look at the message itself." }
+        unsure: "Think of two friends giving you one instruction in their own words."
+        hint: "Compare what is asked, not how it sounds."
+
+  - id: read
+    title: Read about the messengers
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *messenger* brings a message from Allah to people. The Qur'an speaks of many messengers, sent to different peoples. Here are two verses about what they taught.
+
+          Read both. Look for the words that are alike. Those words will help you say the shared message.
+      - type: gloss
+        term: messenger
+      - type: source
+        ref: "q:16:36"
+        teach_heading: What this verse says
+        teach: "This verse says Allah raised a messenger in every nation. The message was to serve Allah and keep away from false gods."
+        applies: "So the message was for every nation, not only for one."
+      - type: source
+        ref: "q:21:25"
+        teach_heading: What this verse says
+        teach: "This verse speaks to Prophet Muhammad. It says every messenger before him was told that there is no god but Allah. So people should worship Him."
+        applies: "The verse gives the shared heart of the message: worship Allah alone."
+      - type: gloss
+        term: worship
+      - type: example
+        title: A worked example
+        setup: "A pupil reads verse 21:25 and wants to say it in her own words."
+        moves:
+          - { label: Find who, text: "The messengers sent before Prophet Muhammad." }
+          - { label: Find what, text: "There is no god but Allah, so worship Him." }
+          - { label: Say it short, text: "Every messenger taught people to worship Allah alone." }
+
+  - id: try
+    title: Find the shared part
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u1-one-message
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which sentences match the verses, and which add something?
+        categories:
+          - { id: verses, label: "The verses say it" }
+          - { id: added, label: "Someone added it" }
+        items:
+          - { id: i1, text: "Messengers were sent to every nation.", category: verses, feedback: "Verse 16:36 says this." }
+          - { id: i2, text: "Messengers taught people to worship Allah.", category: verses, feedback: "Both verses point to this." }
+          - { id: i3, text: "Every messenger spoke the same language.", category: added, feedback: "Neither verse says anything about languages." }
+          - { id: i4, text: "All messengers lived in one city.", category: added, feedback: "The verses say every nation, not one city." }
+        hint: "Point to the words in the verse for each sentence."
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend says, "Each messenger had his own new god to teach about." You have the two verses in front of you.
+      - type: choice
+        id: answer
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - { id: one, text: "\"The verses say they all taught people to worship Allah alone.\"", correct: true, feedback: "Yes. That is what 16:36 and 21:25 show." }
+          - { id: some, text: "\"Some taught about Allah and some taught other things.\"", feedback: "Verse 21:25 says no messenger before was without this message." }
+          - { id: unknown, text: "\"Nobody can know what any messenger taught.\"", feedback: "These verses tell us what the message was." }
+        reason:
+          prompt: Why is that reply fair to the verses?
+          options:
+            - { id: says, text: "It says what the verses say, and nothing more.", correct: true, feedback: "Right. A careful reply stays with the words." }
+            - { id: nice, text: "It sounds kind, so it must be right.", feedback: "Kindness is good, but the verses decide what is true here." }
+            - { id: short, text: "It is short, so it must be right.", feedback: "Being short does not make a reply accurate." }
+        unsure: "Look again at the end of verse 21:25."
+        hint: "Ask what each messenger was told."
+        retry:
+          prompt: "Another one. A friend says, \"Messengers were only sent to one nation.\" What is the best reply?"
+          options:
+            - { id: every, text: "\"Verse 16:36 says a messenger was raised in every nation.\"", correct: true, feedback: "Yes. It says every nation." }
+            - { id: maybe, text: "\"Maybe, because nobody knows about other nations.\"", feedback: "Verse 16:36 does speak about other nations." }
+            - { id: large, text: "\"Only the large nations had messengers.\"", feedback: "The verse says every nation. It does not speak of size." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, write the shared message in one sentence of your own."
+        criteria:
+          - "My sentence names Allah."
+          - "My sentence is about worship."
+
+recall:
+  - { id: is-g05.u1.l2.r1, q: "What did every messenger ask people to do?", a: "To worship Allah alone, and to keep away from false gods." }
+  - { id: is-g05.u1.l2.r2, q: "To which nations does verse 16:36 say a messenger was raised?", a: "To every nation." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw five envelopes. On each, write "A nation." Under all five, draw one box. In the box, write the shared message in your own words. Join each envelope to the box with a line.

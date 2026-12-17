@@ -1,0 +1,172 @@
+id: is-g05.u5.l18
+unit: is-g05.u5
+number: 18
+slug: what-is-iftar
+title: When the sun goes down
+question: What is iftar?
+outcome:
+  id: is-g05.u5.o18
+  can: say that iftar ends the fast at sunset and put an evening in order
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: iftar
+  term: iftar
+  plain: the food and drink that end a fast, at sunset
+- id: sunset
+  term: sunset
+  plain: the time when the sun goes down
+- id: delay
+  term: delay
+  plain: to put something off until later
+sources:
+- h:bukhari-1957
+steps:
+- id: open
+  title: The waiting table
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      The sun is low and orange. A bowl of dates and a jug of water wait on the table.
+
+      Omar's father looks at the window. "Not yet," he says. Omar is helping to set out the cups. He asks, "How will we know when it is time?"
+  - type: figure
+    asset: is-g05-pic-sunset-table
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: When do you think the family will break the fast?
+    options:
+    - id: sun
+      text: When the sun has set.
+      correct: true
+      feedback: That is where the lesson is going. Read on to learn the name of this moment.
+    - id: hungry
+      text: When the first person gets very hungry.
+      feedback: Each person may feel hungry at a different time. The fast ends at one time for the day.
+    - id: late
+      text: Late at night, just before bed.
+      feedback: That would make the fast longer than the day. Look again at the sky in the story.
+    unsure: Look at the window in the story. What is the sun doing?
+    hint: Think about where the sun is in the story.
+- id: read
+  title: Read about breaking the fast
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-1957
+    teach: A report in Sahih al-Bukhari, number 1957, comes from Sahl ibn Sa'd. It says that people stay in good as long as they do not delay breaking the fast.
+    applies: The report tells people not to put off iftar. It does not say which food to choose.
+  - type: gloss
+    term: iftar
+  - type: gloss
+    term: sunset
+  - type: gloss
+    term: delay
+  - type: text
+    text: |-
+      A fast runs from dawn until sunset. When the sun has set, the fast is over for that day. Then people eat and drink. This is iftar.
+
+      Some families share iftar with neighbours. Some eat quietly at home. Some people thank Allah before they begin. There are many ways, and the time is the same idea. Iftar comes when the sun has gone down, and there is no need to wait longer.
+  - type: figure
+    asset: is-g05-u5-evening-strip
+  - type: example
+    title: A worked example
+    setup: Lina asks her uncle about an evening. She writes what happens in order.
+    moves:
+    - label: Before
+      text: The table is set while the sun is still up.
+    - label: Time
+      text: The sun sets.
+    - label: After
+      text: The family drinks water and eats. The fast ends.
+- id: try
+  title: Put the evening in order
+  minutes: 3
+  blocks:
+  - type: order
+    id: evening
+    evidence: guided
+    prompt: Put Omar's evening in order.
+    items:
+    - id: set
+      text: Omar sets out the cups.
+    - id: wait
+      text: The family waits while the sun is still up.
+    - id: sunset
+      text: The sun sets.
+    - id: eat
+      text: The family eats iftar.
+    orders:
+    - - set
+      - wait
+      - sunset
+      - eat
+    why: The table is made ready first. Then comes waiting, then sunset, and then iftar.
+    hint: Which step comes only after the sun is gone?
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. The family does not wait after sunset. Which reason fits the report?
+    options:
+    - id: report
+      text: The report says not to delay breaking the fast.
+      correct: true
+      feedback: Yes. That is the reason the report gives.
+    - id: cold
+      text: The food will get cold if they wait.
+      feedback: Food can cool, but the report does not speak about that. Look for what it says.
+    - id: first
+      text: The first family to eat wins.
+      feedback: Iftar is not a race. The report speaks about not putting it off.
+    unsure: Which word in the lesson means putting something off?
+    hint: Think about the word the report uses for waiting longer than needed.
+- id: new
+  title: Try a new evening
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Ali is fasting with his family. The sun has set, but Ali wants to finish one more puzzle. What fits the report?
+    options:
+    - id: now
+      text: Break the fast now, and finish the puzzle after.
+      correct: true
+      feedback: Yes. The report says not to delay breaking the fast.
+    - id: later
+      text: Finish the whole puzzle first, however long it takes.
+      feedback: That puts off iftar. The report speaks against delaying it.
+    - id: skip
+      text: Skip iftar so that the fast lasts longer.
+      feedback: A longer fast is not the aim. The fast for that day ends at sunset.
+    unsure: 'Ask yourself: has the sun set? What does the report say to do then?'
+    hint: The sun has already gone down in this story.
+    retry:
+      prompt: Another one. Nadia says, "I will eat when the sun is down, not later." Is this close to the report?
+      options:
+      - id: 'yes'
+        text: Yes. She is not delaying iftar.
+        correct: true
+        feedback: Yes. She breaks the fast at its time.
+      - id: no1
+        text: No. She should wait until it is fully dark for an hour.
+        feedback: Waiting an extra hour would be a delay.
+      - id: no2
+        text: No. She should eat while the sun is still up.
+        feedback: While the sun is up, the fast is not over yet.
+recall:
+- id: is-g05.u5.l18.r1
+  q: What is iftar?
+  a: Iftar is the food and drink that end a fast, when the sun has set.
+- id: is-g05.u5.l18.r2
+  q: What does the report in Sahih al-Bukhari, number 1957, say about breaking the fast?
+  a: People stay in good as long as they do not delay it.
+paper:
+  title: A sunset card
+  text: Fold a sheet in half. On the left draw a window with the sun still up. Write what the family does while waiting. On the right draw a window with the sun gone down. Write what happens next. Read your card from left to right.

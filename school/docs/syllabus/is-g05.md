@@ -10,7 +10,8 @@ No teacher or scholar has reviewed it and no child has tried the lessons.
 **Who it is for:** a child of ten or eleven who reads alone. Lessons take 8 to 12 minutes, with 200 to 340 core
 words, no sentence over 20 words, at most 3 new terms, and at least two pictures each.
 
-**Retrieval from Grade 4:** revelation, worship across the year, responsibility. Each unit opens with one restated idea.
+**Retrieval from Grade 4:** how the Qur'an began to be revealed, the lunar year of worship with Ramadan and the two
+festivals and Hajj, and keeping a trust. Each unit opens with one restated idea; the lunar calendar is not retaught.
 
 **Not pre-empted (Grade 6, released):** checking before sharing, faith and evidence, preparing for prayer, what
 fasting and giving change, stories of Musa and Yusuf, how a community took shape, who carries knowledge. None of
@@ -65,24 +66,24 @@ Details that differ between families or schools of law are called different.
 **Likely error:** thinking respect means only saying words.
 **Repair:** following is also doing.
 
-## Unit 4. The month of fasting
+## Unit 4. What is fasting for?
 
-**Unit question:** What is fasting in Ramadan, and when is it?
+**Unit question:** Why do Muslims fast?
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 13 | What is fasting? | Say what a fast leaves off and when | 2:183; B8 |
-| 14 | When is Ramadan? | Find Ramadan on a drawn lunar year | 2:185 |
-| 15 | Why does Ramadan move through the seasons? | Read a lunar calendar against a solar one | 2:189 (calendar); museum records |
-| 16 | Who does not have to fast? | Say that some people are excused and others help them decide | 2:184-185 |
+| 13 | What is a fast, in one sentence? | Restate what Grade 4 taught, then say what stops and when | 2:183; B8 |
+| 14 | What does the verse hope fasting will grow? | Name what 2:183 hopes for, in plain words | 2:183 |
+| 15 | How does the passage speak of ease? | Restate that Allah desires ease | 2:185 |
+| 16 | Who is excused from fasting? | Say that the sick and the traveller are named, and families guide children | 2:184-185 |
 
-**Investigation:** make a paper Ramadan line: the month before, Ramadan, the month after. **Check:** A and B, five items each.
+**Investigation:** make a reason card: one reason for fasting and one for ease. **Check:** A and B, five items each.
 **Likely error:** thinking everyone, of any age, must fast.
 **Repair:** the verses name the sick and the traveller; children are guided by their families.
 
-## Unit 5. A day of fasting
+## Unit 5. A good fast
 
-**Unit question:** What helps a fasting day go well?
+**Unit question:** What makes a fast a good fast?
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |

@@ -1,0 +1,223 @@
+id: is-g05.u2
+number: 2
+slug: unit-2
+title: Prophets we are told about
+question: What can we learn from how prophets acted?
+intro: |
+  The Qur'an tells us about some prophets. In this unit you read one short passage each about Isma'il, Musa, Ayyub and Sulayman. You say only what the verses say.
+lessons: [is-g05.u2.l5, is-g05.u2.l6, is-g05.u2.l7, is-g05.u2.l8]
+likely_error: "Adding feelings or words that the verse does not give."
+repair: "Say only what the verse says. If it gives no feeling or speech, leave that space empty."
+summary_points:
+  - "Verse 19:54 says Isma'il kept his promise."
+  - "Musa asked for his brother Harun to help with a big task."
+  - "The end of verse 38:44 says Ayyub was steadfast and kept turning back to Allah."
+  - "Sulayman asked to be thankful for Allah's favour and to do good."
+key_visual: is-g05-u2-four-names
+handout:
+  title: Four signs
+  task: |
+    Draw four signposts in a row. Under each, write a prophet's name: Isma'il, Musa, Ayyub, Sulayman. On each sign write one quality that the verses show. Draw no people.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g05.u2.inv
+  title: Four signs
+  minutes: 20
+  brief: "Make a row of four signs, one for each quality you find. Draw no people."
+  steps:
+    - id: promise
+      title: Sign one and sign two
+      minutes: 9
+      blocks:
+        - type: story
+          text: |
+            Draw the first two signs. One is about Isma'il and one is about Musa.
+        - type: sort
+          id: qualities
+          evidence: guided
+          prompt: Which sentence goes on which sign?
+          categories:
+            - { id: ismail, label: "Isma'il's sign" }
+            - { id: musa, label: "Musa's sign" }
+          items:
+            - { id: s1, text: "He kept his promise.", category: ismail, feedback: "Verse 19:54 says this." }
+            - { id: s2, text: "He asked for a helper.", category: musa, feedback: "Verses 20:29 to 32 say this." }
+            - { id: s3, text: "He was a messenger and a prophet.", category: ismail, feedback: "Verse 19:54 says this about Isma'il." }
+            - { id: s4, text: "He asked that his task be shared.", category: musa, feedback: "Verse 20:32 says this." }
+          hint: "Ask which verse speaks of a promise and which speaks of a helper."
+    - id: more
+      title: Sign three and sign four
+      minutes: 6
+      blocks:
+        - type: choice
+          id: third
+          evidence: guided
+          prompt: Which words belong on Ayyub's sign?
+          options:
+            - { id: firm, text: "Steadfast, and turning back to Allah.", correct: true, feedback: "Yes. The end of verse 38:44 says this." }
+            - { id: cried, text: "Cried every night.", feedback: "The verse gives no such detail." }
+            - { id: rich, text: "Became very rich.", feedback: "That is not in the verse." }
+          unsure: "What did the end of the verse praise?"
+          hint: "Look for words of praise, not guesses."
+        - type: choice
+          id: fourth
+          evidence: guided
+          prompt: Which words belong on Sulayman's sign?
+          options:
+            - { id: thank, text: "Asked to be thankful.", correct: true, feedback: "Yes. Verse 27:19 says this." }
+            - { id: proud, text: "Asked to be praised by all.", feedback: "The verse says nothing about praise from people." }
+            - { id: silent, text: "Asked for silence from the ants.", feedback: "That is not in the verse." }
+          unsure: "What did he ask his Lord to help him be?"
+          hint: "Think about what comes after receiving a favour."
+    - id: draw
+      title: Draw the row
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: row
+          prompt: "Draw four signs in a row and say each quality in your own words."
+          model: |
+            Isma'il kept a promise. Musa asked for a helper. Ayyub stayed steadfast and kept turning back to Allah. Sulayman asked to be thankful and to do good.
+          criteria:
+            - "Each sign has a name and one quality."
+            - "Each quality comes from the verse."
+            - "There are no people in the drawing."
+  product: "A row of four signs, one quality on each, with no people."
+  self_check:
+    - "I used only what the verses say."
+    - "My drawing has no people."
+    - "I did not add feelings or speech."
+  paper: "Cut four strips of paper for the signs. Stick them in a row and write the names and qualities."
+checks:
+  a:
+    id: is-g05.u2.ca
+    title: Check A
+    items:
+      - id: is-g05.u2.ca.1
+        goal: is-g05.u2.o6
+        kind: recall
+        rationale: "Recall of who Musa asked for, from lesson 6."
+        type: choice
+        prompt: "Whom did Prophet Musa ask for as a helper?"
+        options:
+          - { id: harun, text: "Harun, his brother.", correct: true, feedback: "Yes. Verses 20:29 and 20:30 say this." }
+          - { id: ismail, text: "Isma'il, the keeper of a promise.", feedback: "Isma'il is in another verse." }
+          - { id: sulayman, text: "Sulayman, who heard an ant.", feedback: "Sulayman is in another passage." }
+        unsure: "Think of the family member Musa named."
+        hint: "Look back at the start of Musa's request."
+      - id: is-g05.u2.ca.2
+        goal: is-g05.u2.o7
+        kind: meaning
+        rationale: "Meaning of steadfast, from lesson 7."
+        type: choice
+        prompt: "What does steadfast mean?"
+        options:
+          - { id: firm, text: "Staying firm and not giving up.", correct: true, feedback: "Yes. It is how the end of verse 38:44 praises Ayyub." }
+          - { id: fast, text: "Running very quickly.", feedback: "The word is about staying firm, not speed." }
+          - { id: quiet, text: "Never saying a word.", feedback: "Being firm is not the same as being silent." }
+        unsure: "Think of a plant stake that stays upright in wind."
+        hint: "It is about what you keep doing when it is hard."
+      - id: is-g05.u2.ca.3
+        goal: is-g05.u2.o5
+        kind: source
+        show: "q:19:54"
+        rationale: "Reading the verse about Isma'il, from lesson 5."
+        type: choice
+        prompt: "Read the verse. Which sentence is in it?"
+        options:
+          - { id: kept, text: "Isma'il kept his promise.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: well, text: "Isma'il promised to water a garden.", feedback: "The verse does not say what he promised." }
+          - { id: song, text: "Isma'il sang about his promise.", feedback: "Nothing about singing is in the verse." }
+        unsure: "Which sentence stays with the words of the verse?"
+        hint: "Do not add what the verse does not say."
+      - id: is-g05.u2.ca.4
+        goal: is-g05.u2.o8
+        kind: apply
+        rationale: "Using Sulayman's asking in a new setting, from lesson 8."
+        type: choice
+        prompt: "Nour is praised for a lovely drawing. Which choice is closest to Sulayman's way?"
+        options:
+          - { id: thank, text: "Be thankful for the skill and use it kindly.", correct: true, feedback: "Yes. Thanks and good deeds go together." }
+          - { id: brag, text: "Say that no one else can draw.", feedback: "Boasting does not show thanks." }
+          - { id: stop, text: "Stop drawing so that no one is jealous.", feedback: "A gift can be used to do good." }
+        unsure: "What two things did Sulayman ask about?"
+        hint: "One is about thanks, and one is about doing."
+      - id: is-g05.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of adding words or feelings."
+        type: choice
+        prompt: "A retelling says, \"Musa felt very lonely and said he could not sleep.\" You read verses 20:29 to 32. What do you do?"
+        options:
+          - { id: cut, text: "Take out the feeling and the words that the verses do not give.", correct: true, feedback: "Yes. The verses give the request, not those details." }
+          - { id: keep, text: "Keep it, because it makes the story lively.", feedback: "A lively detail can still be made up." }
+          - { id: more, text: "Add even more feelings.", feedback: "That moves further from the verses." }
+        unsure: "Do the verses mention sleep or loneliness?"
+        hint: "Check each detail against the verses."
+  b:
+    id: is-g05.u2.cb
+    title: Check B
+    items:
+      - id: is-g05.u2.cb.1
+        goal: is-g05.u2.o5
+        kind: recall
+        rationale: "Recall of what 19:54 says, from lesson 5."
+        type: choice
+        prompt: "Which prophet is praised for keeping his promise?"
+        options:
+          - { id: ismail, text: "Isma'il", correct: true, feedback: "Yes. Verse 19:54 says so." }
+          - { id: musa, text: "Musa", feedback: "Musa asked for a helper in the verses you read." }
+          - { id: ayyub, text: "Ayyub", feedback: "Ayyub is praised for being steadfast." }
+        unsure: "Think of the lesson about the class plant."
+        hint: "Think about which prophet's verse is about keeping your word."
+      - id: is-g05.u2.cb.2
+        goal: is-g05.u2.o8
+        kind: meaning
+        rationale: "Meaning of thankful, from lesson 8."
+        type: choice
+        prompt: "What does thankful mean?"
+        options:
+          - { id: glad, text: "Glad for a gift and ready to say thank you.", correct: true, feedback: "Yes. It shows you value the gift." }
+          - { id: proud, text: "Sure that you are better than others.", feedback: "That is pride, not thanks." }
+          - { id: busy, text: "Having many jobs to do.", feedback: "That is a different idea." }
+        unsure: "Think about what you say when someone gives you something."
+        hint: "It is about how you feel toward a gift."
+      - id: is-g05.u2.cb.3
+        goal: is-g05.u2.o6
+        kind: source
+        show: "q:20:29-32"
+        rationale: "Reading Musa's request, from lesson 6."
+        type: choice
+        prompt: "Read the verses. What does Musa ask Harun to do with the task?"
+        options:
+          - { id: share, text: "Share it with him.", correct: true, feedback: "Yes. Verse 20:32 says so." }
+          - { id: take, text: "Take it away from him fully.", feedback: "Musa asks for help, not to be replaced." }
+          - { id: stop, text: "Stop it from happening.", feedback: "The verses ask for strength, not stopping." }
+        unsure: "Read the last verse shown."
+        hint: "Look at what comes after the word let."
+      - id: is-g05.u2.cb.4
+        goal: is-g05.u2.o7
+        kind: apply
+        rationale: "Applying patience in a mild new setting, from lesson 7."
+        type: choice
+        prompt: "Sami is learning a hard song. Which choice shows steady patience?"
+        options:
+          - { id: practise, text: "Practise a little each day and ask for help when stuck.", correct: true, feedback: "Yes. He keeps going calmly and gets help." }
+          - { id: shout, text: "Shout at the music and quit.", feedback: "That does not keep going." }
+          - { id: hide, text: "Pretend he knows it and never try again.", feedback: "Pretending does not help him learn." }
+        unsure: "Which choice keeps doing the good thing?"
+        hint: "Patience keeps going, and it can ask for help."
+      - id: is-g05.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, with Sulayman's verse."
+        type: choice
+        prompt: "A poster says, \"Sulayman cried and said he was the best.\" What is the fair fix?"
+        options:
+          - { id: fix, text: "Keep what verse 27:19 says: he smiled and asked to be thankful.", correct: true, feedback: "Yes. That is what the verse gives." }
+          - { id: tears, text: "Keep the crying but remove the words.", feedback: "The verse says he smiled, not that he cried." }
+          - { id: stay, text: "Leave it, because it sounds exciting.", feedback: "Exciting words that the verse does not give should go." }
+        unsure: "What does verse 27:19 say Sulayman did when he heard the ant?"
+        hint: "Compare each part of the poster with the verse."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

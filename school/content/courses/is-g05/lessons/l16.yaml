@@ -1,0 +1,153 @@
+id: is-g05.u4.l16
+unit: is-g05.u4
+number: 16
+slug: who-can-wait
+title: Who may fast later?
+question: Who is excused from fasting?
+outcome:
+  id: is-g05.u4.o16
+  can: say that Qur'an 2:184-185 names the sick and the traveller, and that families guide children
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: excused, term: excused, plain: "allowed not to do something at that time" }
+  - { id: traveller, term: traveller, plain: "a person on a journey" }
+  - { id: guide, term: guide, plain: "to show or help someone find a good way" }
+sources: ["q:2:184-185"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          It is Ramadan in a made-up family. Uncle Bilal is packing for a long journey. Little Huda wants to know if everyone must fast.
+      - type: figure
+        asset: is-g05-pic-suitcase
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do you think everyone, of any age and health, must fast?
+        options:
+          - { id: not, text: "No. The passage names some people who may fast later.", correct: true, feedback: "Yes. Read who is named." }
+          - { id: all, text: "Yes. Every single person, whatever their health.", feedback: "Read on. The passage names people who may fast on other days." }
+          - { id: none, text: "No one has to fast at all.", feedback: "The passage speaks of fasting. It also names exceptions." }
+        unsure: "Think of someone who is ill in bed. Would the passage speak of them?"
+        hint: "Uncle Bilal's suitcase is a clue."
+
+  - id: read
+    title: Read the passage
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:184-185"
+        teach_heading: Who is named
+        teach: |
+          These verses name a person who is sick and a person on a journey. Each may leave the fast then, and fast the same number of days later. The passage also speaks of feeding a person in need in some cases. Then it says Allah desires ease for you.
+      - type: gloss
+        term: excused
+      - type: gloss
+        term: traveller
+      - type: figure
+        asset: is-g05-u4-named-people
+      - type: text
+        text: |
+          The sick and the traveller are excused at that time. Grown-ups and scholars talk about the details.
+
+          The verses do not give an age for children. Many families guide children. Some practise for part of a day. Others wait until they are older.
+
+          This lesson does not decide what you should do. Ask a grown-up you trust.
+      - type: gloss
+        term: guide
+      - type: safety
+        title: Your health matters
+        text: |
+          If you feel unwell, tell a grown-up you trust straight away. You do not need to hide it or wait.
+      - type: text
+        text: |
+          Being excused is not the same as being left out. A sick person can still be part of family life. A traveller can still think about Ramadan.
+
+          When you read a passage, look for the people it names. Then stop there. Do not add new groups or new ages. If you are unsure, ask a grown-up.
+      - type: example
+        title: A worked example
+        setup: "Uncle Bilal is on a journey."
+        moves:
+          - { label: Find the person, text: "The passage names a person on a journey." }
+          - { label: Find what it says, text: "The same number of days may be fasted later." }
+          - { label: Keep to it, text: "Say only that, and ask about details." }
+
+  - id: try
+    title: Help Huda
+    minutes: 2
+    blocks:
+      - type: case
+        id: huda
+        evidence: guided
+        prompt: Huda asks her mother if she must fast today. What is a good answer?
+        note: You can open both choices and change your mind.
+        branches:
+          - id: guide
+            label: Her mother says they will talk about it together
+            outcome: "Huda listens. Her mother explains how their family helps children learn."
+            follow:
+              type: choice
+              id: after
+              prompt: Which sentence fits the passage?
+              options:
+                - { id: age, text: "The passage does not give children an age.", correct: true, feedback: "Yes. Families guide children." }
+                - { id: seven, text: "The passage says children start at seven.", feedback: "No age is given in the passage." }
+              unsure: "Did the verses give an age?"
+              hint: "Look for a number of years. Is there one?"
+          - id: rule
+            label: Her mother says the passage orders every child
+            outcome: "Huda feels unsure. The verses she reads do not say that."
+            follow:
+              type: choice
+              id: fix
+              prompt: What could her mother say instead?
+              options:
+                - { id: talk, text: "Let us read it together and see whom it names.", correct: true, feedback: "Yes. This goes back to the passage." }
+                - { id: same, text: "Just do what I said and do not ask.", feedback: "Asking is how we learn. Go back to the passage." }
+              unsure: "Which answer invites Huda to look?"
+              hint: "Which answer checks the source?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A teacher says a made-up pupil, Jamal, has a fever in Ramadan.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What does the passage say about someone who is sick?
+        options:
+          - { id: later, text: "They may fast the same number of days another time.", correct: true, feedback: "Yes. The verse names the sick." }
+          - { id: now, text: "They must fast today, however ill they are.", feedback: "The verse names the sick as people who may fast later." }
+          - { id: never, text: "They are never asked to fast again.", feedback: "The verse speaks of other days." }
+        reason:
+          prompt: Why does this answer fit?
+          options:
+            - { id: named, text: "The passage names the sick and says other days.", correct: true, feedback: "Yes. It comes straight from the passage." }
+            - { id: easy, text: "Because it sounds the easiest.", feedback: "A good answer comes from the passage, not from what sounds easy." }
+            - { id: friend, text: "Because a friend said so.", feedback: "Check the passage rather than what someone said." }
+        unsure: "Find the word sick in the passage."
+        hint: "What does the passage say happens on other days?"
+        retry:
+          prompt: "Another one. A woman is on a long journey in Ramadan. Which sentence fits the passage?"
+          options:
+            - { id: trav, text: "She may fast the same number of days at another time.", correct: true, feedback: "Yes. A journey is named." }
+            - { id: ignore, text: "A journey is not mentioned at all.", feedback: "Look again for the word journey." }
+            - { id: must, text: "She must fast while travelling, with no other choice.", feedback: "The verse speaks of other days for travellers." }
+
+recall:
+  - { id: is-g05.u4.l16.r1, q: "Which two people does Qur'an 2:184-185 name as able to fast on other days?", a: "A sick person and a person on a journey." }
+  - { id: is-g05.u4.l16.r2, q: "Does the passage give an age for children?", a: "No. Families guide children." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, one marked Sick and one marked Journey. On each, write what the passage says. Make a third card marked Children, and write Families guide.

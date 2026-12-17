@@ -1,0 +1,186 @@
+id: is-g05.u6.l21
+unit: is-g05.u6
+number: 21
+slug: what-is-zakat
+title: A share that is set aside
+question: What is zakat?
+outcome:
+  id: is-g05.u6.o21
+  can: say that zakat is a yearly share of wealth that some Muslims give
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: zakat
+  term: zakat
+  plain: a set share of wealth that some Muslims give each year, mainly to help people in need
+- id: wealth
+  term: wealth
+  plain: money and other things a person owns
+- id: share
+  term: share
+  plain: a part of a larger amount
+sources:
+- h:bukhari-8
+- q:9:60
+steps:
+- id: open
+  title: A jar with a plan
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Amina sees her grandfather count some coins into a jar. He writes something on a small card. "Is that for a new toy?" she asks.
+
+      "No," he says, smiling. "This is a share that goes to others. I check it once a year."
+  - type: figure
+    asset: is-g05-pic-coin-jar
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the jar be for?
+    options:
+    - id: share
+      text: A part of his wealth, set aside for people who need it.
+      correct: true
+      feedback: That is where the lesson is going. Read on to learn its name.
+    - id: toy
+      text: A present for Amina that he wants to hide.
+      feedback: Her grandfather said the coins go to others. Look at his words again.
+    - id: lost
+      text: Coins that he forgot he owned.
+      feedback: He is counting them on purpose. They have a plan.
+    unsure: What did the grandfather say about where the coins go?
+    hint: He said the share goes to others.
+- id: read
+  title: Read about zakat
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-8
+    teach: A report in Sahih al-Bukhari, number 8, comes from Abdullah ibn Umar. It says Islam is built on five. They are the testimony of faith, prayer, zakat, Hajj and fasting in Ramadan.
+    applies: So zakat is one of the five. It is not a small side matter.
+  - type: gloss
+    term: zakat
+  - type: gloss
+    term: wealth
+  - type: gloss
+    term: share
+  - type: source
+    ref: q:9:60
+    teach: This verse tells who alms may go to. It names the poor, the needy and others, including travellers. Muslims read it as a list for zakat.
+    applies: The verse says who receives. It does not say how much to give.
+  - type: text
+    text: Zakat is not given by everyone. It is for people who have enough wealth, and teachers explain the rules. Children are not asked to work it out. A grown-up can explain how your family gives.
+  - type: figure
+    asset: is-g05-u6-zakat-path
+  - type: example
+    title: A worked example
+    setup: A made-up neighbour, Mr Karim, explains his yearly plan in three moves.
+    moves:
+    - label: Check
+      text: Once a year he looks at what he owns.
+    - label: Set aside
+      text: He sets aside a share of it.
+    - label: Give
+      text: The share goes to people the verse names, such as people in need.
+- id: try
+  title: Sort the facts
+  minutes: 3
+  blocks:
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: 'yes'
+      label: Fits zakat
+    - id: 'no'
+      label: Does not fit zakat
+    items:
+    - id: s1
+      text: A share of wealth that goes to others.
+      category: 'yes'
+      feedback: That is what zakat is.
+    - id: s2
+      text: Something some Muslims give once a year.
+      category: 'yes'
+      feedback: It is checked and given each year.
+    - id: s3
+      text: A present you buy for your own birthday.
+      category: 'no'
+      feedback: That is for yourself, not a share for others.
+    - id: s4
+      text: One of the five things the report names.
+      category: 'yes'
+      feedback: The report names zakat among the five.
+    - id: s5
+      text: A prize for winning a game.
+      category: 'no'
+      feedback: A prize is not a share of wealth for people in need.
+    after: Zakat is a share set aside each year.
+    hint: Ask who receives it and how often.
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why does Mr Karim set aside zakat?
+    options:
+    - id: five
+      text: It is one of the five in the report, and it helps people the verse names.
+      correct: true
+      feedback: Yes. That joins the report and the verse.
+    - id: show
+      text: He wants neighbours to praise him.
+      feedback: The lesson does not say that. Look for what the report and verse say.
+    - id: toys
+      text: He has no room for more toys.
+      feedback: Zakat is a share of wealth for others, not a way to tidy up.
+    unsure: Which report names zakat?
+    hint: Think about both sources.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A grown-up in a story says, "It is zakat time. I have set aside a share." What is it mainly for?
+    options:
+    - id: need
+      text: People the verse names, such as people in need.
+      correct: true
+      feedback: Yes. The verse names those who receive.
+    - id: party
+      text: A party for the grown-up's own friends.
+      feedback: Zakat goes to people the verse names, not to a party.
+    - id: keep
+      text: Keeping it safely for himself.
+      feedback: A share set aside as zakat goes to others.
+    unsure: Which people did the verse name?
+    hint: Look for people who need help.
+    retry:
+      prompt: Another one. Which of these is a zakat plan?
+      options:
+      - id: year
+        text: Each year, set aside a share for people the verse names.
+        correct: true
+        feedback: Yes. That is a yearly share for others.
+      - id: once
+        text: Give away a toy you no longer like, once.
+        feedback: That is a kind act, but zakat is a set share each year.
+      - id: save
+        text: Save for a bicycle every week.
+        feedback: That is saving for yourself.
+recall:
+- id: is-g05.u6.l21.r1
+  q: What is zakat?
+  a: A set share of wealth that some Muslims give each year, mainly to help people in need.
+- id: is-g05.u6.l21.r2
+  q: Name two groups that verse 9:60 lists.
+  a: For example, the poor and the needy. It also lists travellers and others.
+paper:
+  title: A zakat picture
+  text: Draw a jar with a part marked off with a line. Write the word zakat beside the part. Under it write two groups the verse names. Do not write any amount.

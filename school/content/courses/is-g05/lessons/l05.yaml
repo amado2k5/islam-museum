@@ -1,0 +1,137 @@
+id: is-g05.u2.l5
+unit: is-g05.u2
+number: 5
+slug: a-promise-kept
+title: A promise kept
+question: What does the Qur'an say about Prophet Isma'il and promises?
+outcome:
+  id: is-g05.u2.o5
+  can: retell the verse about Prophet Isma'il and say why keeping a promise matters
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: promise, term: promise, plain: "words that say you will do something" }
+  - { id: keeper, term: keeper of a promise, plain: "a person who does what they said they would do" }
+sources: ["q:19:54"]
+
+steps:
+  - id: open
+    title: The class plant
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Adam tells his class, "I will water our plant on Friday." On Friday he has football and feels in a hurry.
+      - type: figure
+        asset: is-g05-pic-seedling
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good thing for Adam to do?
+        options:
+          - { id: do, text: "Water the plant before football, or tell someone early.", correct: true, feedback: "Yes. He keeps his word, or speaks up so the plant is not forgotten." }
+          - { id: skip, text: "Skip it and say nothing, because it is only a plant.", feedback: "The class is counting on him. The plant needs water." }
+          - { id: later, text: "Say \"I forgot\" next week.", feedback: "By then the plant may be dry. Telling early is better." }
+        unsure: "Think about who is counting on Adam."
+        hint: "Think about what his words meant."
+
+  - id: read
+    title: Read about Prophet Isma'il
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *promise* is more than a sentence. Other people plan around it. The Qur'an praises a prophet who kept his word.
+
+          In this lesson you will read that praise. You will also think about a school day, where a promise can be easy to forget.
+      - type: gloss
+        term: promise
+      - type: source
+        ref: "q:19:54"
+        teach_heading: What this verse says
+        teach: "This verse asks Prophet Muhammad to mention Isma'il in the Book. It says he kept his promise. It says he was a messenger and a prophet."
+        applies: "The verse does not tell us which promise. We should not guess a story for it."
+      - type: gloss
+        term: keeper
+      - type: text
+        text: |
+          Keeping a promise helps others trust you. If you cannot keep it, you can say so early. Then the other person can make a new plan.
+
+          A note or a reminder can help you remember. A small promise matters too.
+      - type: example
+        title: A worked example
+        setup: "Retell verse 19:54 without adding anything."
+        moves:
+          - { label: Who, text: "Prophet Isma'il." }
+          - { label: What he did, text: "He kept his promise." }
+          - { label: What he was, text: "A messenger and a prophet." }
+
+  - id: try
+    title: Keep your word
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u2-promise-strip
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Put Mira's promise in a good order.
+        items:
+          - { id: say, text: "Mira says she will bring the scissors." }
+          - { id: note, text: "She writes a note to help her remember." }
+          - { id: pack, text: "She packs the scissors in her bag." }
+          - { id: give, text: "She hands them to her group." }
+        orders:
+          - [say, note, pack, give]
+        why: "The promise comes first. A note helps her remember. Packing comes before handing them over."
+        hint: "Start with the moment she gives her word."
+      - type: safety
+        title: Some secrets are not for keeping
+        text: |
+          Never keep a promise that hides something making you feel unsafe. Tell a grown-up you trust. That is the right thing to do.
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra promised to feed the school fish on Monday. On Monday morning she finds she must leave early.
+      - type: choice
+        id: fish
+        evidence: independent
+        prompt: What should she do?
+        options:
+          - { id: tell, text: "Tell the teacher early so someone else can feed them.", correct: true, feedback: "Yes. The fish still get fed, and nobody is left waiting." }
+          - { id: quiet, text: "Leave quietly and hope someone notices.", feedback: "Nobody may notice. Say it early." }
+          - { id: pretend, text: "Say later that she fed them.", feedback: "That would not be true, and the fish would still be hungry." }
+        reason:
+          prompt: Why is this the best choice?
+          options:
+            - { id: word, text: "People can count on what she says, even when plans change.", correct: true, feedback: "Right. Honest words keep trust." }
+            - { id: praise, text: "It makes the teacher give her a prize.", feedback: "A good choice does not need a prize." }
+            - { id: easy, text: "It is the easiest thing to do.", feedback: "Ease is not the reason. Care for others is." }
+        unsure: "Who needs to know that her plan has changed?"
+        hint: "Someone is still counting on the fish being fed."
+        retry:
+          prompt: "Another one. Sara promised to return a friend's ruler today. She left it at home. What should she do?"
+          options:
+            - { id: say, text: "Tell her friend now and bring it tomorrow.", correct: true, feedback: "Yes. She is honest and makes a new plan." }
+            - { id: hide, text: "Avoid her friend all day.", feedback: "Her friend will still wonder. Speak up." }
+            - { id: blame, text: "Say the friend never lent it to her.", feedback: "That is not true and would hurt their trust." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, draw a promise sign. Write one promise a pupil might make."
+        criteria:
+          - "My sign shows a promise, with no people."
+          - "I added what to do if plans change."
+
+recall:
+  - { id: is-g05.u2.l5.r1, q: "What does verse 19:54 say Isma'il did with his promise?", a: "He kept it. He was also a messenger and a prophet." }
+  - { id: is-g05.u2.l5.r2, q: "What can you do if you cannot keep a promise?", a: "Tell the other person early, honestly, so they can make a new plan." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a strip of four boxes. Write: I promise, I remember, I do it, or I tell early. Draw a small object in each box. Do not draw people.

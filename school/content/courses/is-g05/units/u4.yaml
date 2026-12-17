@@ -1,0 +1,342 @@
+id: is-g05.u4
+number: 4
+slug: unit-4
+title: What is fasting for?
+question: Why do Muslims fast?
+intro: This unit looks at fasting in the Qur'an. You will say what a fast is and name its hope. You will restate ease and see who may fast later.
+lessons:
+- is-g05.u4.l13
+- is-g05.u4.l14
+- is-g05.u4.l15
+- is-g05.u4.l16
+likely_error: Thinking everyone, of any age, must fast.
+repair: The verses name the sick and the traveller. Children are guided by their families.
+summary_points:
+- A fast means no food or drink from dawn to sunset, for Allah.
+- Qur'an 2:183 hopes fasting helps believers ward off evil.
+- Qur'an 2:185 says Allah desires ease, not hardship.
+- The passage names the sick and the traveller, and families guide children.
+key_visual: is-g05-u4-fast-cards
+handout:
+  title: My fasting reason card
+  task: Fold a sheet in half. On one side draw a day line from dawn to sunset. On the other, write one reason from the verses.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g05.u4.inv
+  title: The reason card
+  minutes: 20
+  brief: Make a card with one reason for fasting and one reason about ease. Keep each reason to what a verse says.
+  steps:
+  - id: clues
+    title: Read the clue cards
+    minutes: 7
+    blocks:
+    - type: story
+      text: A class wants a small card to explain fasting to a new friend. Three clue cards lie on the table.
+    - type: inspect
+      id: file
+      prompt: Open each clue card.
+      clues:
+      - id: set
+        label: 'Clue A: set for believers'
+        reveal: Qur'an 2:183 says fasting is set for believers, as for people before them.
+      - id: hope
+        label: 'Clue B: the hope'
+        reveal: The same verse says, so that they may ward off evil.
+      - id: ease
+        label: 'Clue C: ease'
+        reveal: Qur'an 2:185 says Allah desires ease for you, not hardship.
+    - type: sort
+      id: which
+      evidence: guided
+      prompt: Is each sentence a reason from a clue, or something added?
+      categories:
+      - id: clue
+        label: A clue gives this
+      - id: added
+        label: Someone added this
+      items:
+      - id: s1
+        text: Fasting is meant to help believers keep away from evil.
+        category: clue
+        feedback: Yes. Clue B says this.
+      - id: s2
+        text: Allah desires ease, not hardship.
+        category: clue
+        feedback: Yes. Clue C says this.
+      - id: s3
+        text: Fasting is to show others how strong you are.
+        category: added
+        feedback: No clue says this.
+      - id: s4
+        text: Every child must fast all month.
+        category: added
+        feedback: No clue gives an age or says this.
+      hint: Find the clue for each sentence.
+  - id: make
+    title: Make the card
+    minutes: 8
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A made-up pupil makes a card about reading.
+      moves:
+      - label: 'One side: reason'
+        text: We read to learn new things.
+      - label: 'Other side: care'
+        text: We can stop and rest our eyes.
+    - type: teachback
+      id: card
+      prompt: 'Write or say your reason card. One side: why fast. Other side: how the passage speaks of ease.'
+      model: 'Why: the verse hopes believers may ward off evil. Ease: the passage says Allah desires ease for you, not hardship.'
+      criteria:
+      - One side gives the hope from the verse.
+      - One side gives the words about ease.
+      - Nothing is added to the verses.
+  - id: fair
+    title: Check a claim
+    minutes: 5
+    blocks:
+    - type: choice
+      id: claim
+      evidence: independent
+      prompt: A friend says, "The card shows that everyone, at any age, must fast." What do you say?
+      options:
+      - id: check
+        text: The verses name the sick and the traveller, and give no age for children.
+        feedback: Yes. It keeps to what the verses say.
+        correct: true
+      - id: 'yes'
+        text: Yes, the card proves it.
+        feedback: The card gives reasons. It does not give an age.
+      - id: none
+        text: No one needs to fast at all.
+        feedback: The verse says fasting is set for believers.
+      unsure: Which people do the verses name?
+      hint: Look for who is named, and whether an age appears.
+      retry:
+        prompt: Another one. A poster says, "Sick people must fast like everyone else." What is the best reply?
+        options:
+        - id: verse
+          text: The verse names the sick and speaks of other days.
+          feedback: Yes. That keeps to the passage.
+          correct: true
+        - id: agree
+          text: The poster is right.
+          feedback: The passage names the sick differently.
+        - id: skip
+          text: Nobody who is sick ever fasts again.
+          feedback: The passage speaks of other days.
+  product: A reason card with two sides.
+  self_check:
+  - One side gives a reason for fasting from a verse.
+  - One side speaks about ease.
+  - I did not say everyone must fast.
+  - I used my own words.
+  paper: Cut a card from paper. Write Why on one side and Ease on the other. Fill each side from the clue cards.
+checks:
+  a:
+    id: is-g05.u4.ca
+    title: Check A
+    items:
+    - id: is-g05.u4.ca.1
+      goal: is-g05.u4.o13
+      kind: recall
+      rationale: Recall of when a fast begins and ends, from lesson 13.
+      type: choice
+      prompt: When does a daily fast begin and end?
+      options:
+      - id: dawnset
+        text: At dawn, ending at sunset.
+        feedback: Yes. Those are the two times.
+        correct: true
+      - id: noon
+        text: At noon, ending at midnight.
+        feedback: Think of the day line from left to right.
+      - id: setdawn
+        text: At sunset, ending at dawn.
+        feedback: That is the other part of the day.
+      unsure: Picture the day line.
+      hint: Which part of the line has no food or drink?
+    - id: is-g05.u4.ca.2
+      goal: is-g05.u4.o14
+      kind: meaning
+      rationale: Meaning of taqwa from lesson 14.
+      type: choice
+      prompt: What does taqwa mean in this unit?
+      options:
+      - id: care
+        text: Taking care to keep away from what is wrong, remembering Allah.
+        feedback: Yes. That is how the lesson explains it.
+        correct: true
+      - id: hunger
+        text: Feeling hungry all day.
+        feedback: Hunger may happen, but it is not the meaning.
+      - id: show
+        text: Showing others how long you can wait.
+        feedback: This is about showing off, not care.
+      unsure: Think of the plant and its leaves.
+      hint: Think about keeping away from something.
+    - id: is-g05.u4.ca.3
+      goal: is-g05.u4.o15
+      kind: source
+      rationale: Reading 2:185 for ease, from lesson 15.
+      show: q:2:185
+      type: choice
+      prompt: Which sentence fits this verse?
+      options:
+      - id: ease
+        text: Allah desires ease for you, not hardship.
+        feedback: Yes. It matches the verse.
+        correct: true
+      - id: hard
+        text: Allah desires that fasting be as hard as possible.
+        feedback: The verse says the opposite about hardship.
+      - id: none
+        text: The verse does not speak about travel.
+        feedback: Read it again. It names a journey.
+      unsure: Look for the word ease.
+      hint: Find what is desired and what is not.
+    - id: is-g05.u4.ca.4
+      goal: is-g05.u4.o16
+      kind: apply
+      rationale: Applying the named groups to a new case.
+      type: choice
+      prompt: Grandpa is on a long journey in Ramadan. What does the passage say?
+      options:
+      - id: later
+        text: He may fast the same number of days another time.
+        feedback: Yes. A journey is named.
+        correct: true
+      - id: must
+        text: He must fast while travelling.
+        feedback: The verse speaks of other days for travellers.
+      - id: never
+        text: He never needs to fast again.
+        feedback: The verse speaks of other days.
+      unsure: Which people are named?
+      hint: Think of the diagram with three rows.
+    - id: is-g05.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer of the likely error: not everyone must fast.'
+      type: choice
+      prompt: A card says, "All people, young and old, must fast." What is fair to say?
+      options:
+      - id: named
+        text: The verses name the sick and the traveller, and families guide children.
+        feedback: Yes. It keeps to the verses and the lesson.
+        correct: true
+      - id: right
+        text: The card is right for everyone.
+        feedback: Some people are named who may fast later.
+      - id: nobody
+        text: No one is asked to fast.
+        feedback: The verse says fasting is set for believers.
+      unsure: Who is named in the passage?
+      hint: Look for a sentence that does not say everyone.
+  b:
+    id: is-g05.u4.cb
+    title: Check B
+    items:
+    - id: is-g05.u4.cb.1
+      goal: is-g05.u4.o13
+      kind: recall
+      rationale: Recall of what stops in a fast, from lesson 13.
+      type: choice
+      prompt: What stops during a daily fast?
+      options:
+      - id: both
+        text: Food and drink.
+        feedback: Yes. Both stop.
+        correct: true
+      - id: food
+        text: Only food.
+        feedback: Something else stops too.
+      - id: play
+        text: All play and talking.
+        feedback: A fast does not stop these.
+      unsure: Think of the bread and the glass.
+      hint: There are two things on the table.
+    - id: is-g05.u4.cb.2
+      goal: is-g05.u4.o14
+      kind: meaning
+      rationale: Meaning of the word may in 2:183, from lesson 14.
+      type: choice
+      prompt: The verse says fasting is set so that believers may ward off evil. What does may tell us?
+      options:
+      - id: hope
+        text: It is a hope for the believer.
+        feedback: Yes. It is the aim, not a promise.
+        correct: true
+      - id: sure
+        text: It will surely happen in one day.
+        feedback: The word may is softer than that.
+      - id: month
+        text: It is the month of May.
+        feedback: Here may is not a month.
+      unsure: Think of the plant that grows slowly.
+      hint: Which choice does not promise too much?
+    - id: is-g05.u4.cb.3
+      goal: is-g05.u4.o15
+      kind: source
+      rationale: Reading 2:185 for who makes up days.
+      show: q:2:185
+      type: choice
+      prompt: Which sentence does this verse say about a sick person?
+      options:
+      - id: other
+        text: The same number of other days.
+        feedback: Yes. The verse speaks of other days.
+        correct: true
+      - id: today
+        text: Fast today even when very ill.
+        feedback: The verse does not say this.
+      - id: gone
+        text: The days are gone for good.
+        feedback: The verse speaks of other days.
+      unsure: Find the word sick.
+      hint: Look for what follows it.
+    - id: is-g05.u4.cb.4
+      goal: is-g05.u4.o16
+      kind: apply
+      rationale: Applying the lesson about children.
+      type: choice
+      prompt: Leila asks if the passage says at what age she must start. Which answer is fair?
+      options:
+      - id: noage
+        text: The passage gives no age. A grown-up you trust can guide you.
+        feedback: Yes. It keeps to the verses.
+        correct: true
+      - id: seven
+        text: The passage says seven.
+        feedback: No age is in the passage.
+      - id: never
+        text: Children may never try.
+        feedback: The passage does not say this.
+      unsure: Did the verses give a number of years?
+      hint: Think about who guides children.
+    - id: is-g05.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of the likely error in a new setting.
+      type: choice
+      prompt: A school club writes, "Every member must fast, sick or not." What should be changed?
+      options:
+      - id: fix
+        text: Take out sick or not, because the passage names the sick.
+        feedback: Yes. That matches the verses.
+        correct: true
+      - id: keep
+        text: Keep it, because clubs make rules.
+        feedback: A club line should not say more than the source does.
+      - id: allno
+        text: Change it to nobody should fast.
+        feedback: That leaves out what the verse does say.
+      unsure: What does the passage say about sickness?
+      hint: Find the words that go against the verse.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

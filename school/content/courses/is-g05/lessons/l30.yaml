@@ -1,0 +1,142 @@
+id: is-g05.u8.l30
+unit: is-g05.u8
+number: 30
+slug: a-rule-for-each
+title: Choose a fair rule
+question: Which rule would be fair to each?
+outcome:
+  id: is-g05.u8.o30
+  can: choose a sharing rule that fits the needs and give a reason
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rule, term: rule, plain: "a way of doing something that people agree to follow" }
+  - { id: turn, term: turn, plain: "your time to use something, before someone else uses it" }
+sources: ["h:bukhari-2486", "q:16:90"]
+
+steps:
+  - id: open
+    title: One tap, three plots
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Three small plots share one tap. Amir grows thirsty tomatoes. Rana has dry, new seeds. Jad has a few hardy herbs. Each wants water this afternoon.
+      - type: text
+        text: |
+          The tap can fill only one can at a time. The gardeners must agree on a way to share. A good way helps each plot, and everyone can say why.
+      - type: figure
+        asset: is-g05-pic-garden-tap
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which rule would you try first?
+        options:
+          - { id: need, text: Give each plot water by what it needs., correct: true, feedback: "That is a good start. You will test it against other rules." }
+          - { id: first, text: Whoever reaches the tap first uses it all., feedback: "Then the others may get nothing today." }
+          - { id: same, text: "One minute each, without looking at the plots.", feedback: "It is equal, but the plots are very different." }
+        unsure: Look at what each gardener grows.
+        hint: Think about which plants could wait longest.
+
+  - id: read
+    title: Read and compare
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-2486"
+        teach: |
+          A report in Sahih al-Bukhari, number 2486, is narrated by Abu Musa al-Ash'ari. When food ran short, the Ash'ari tribe gathered it in one cloth. They shared it equally with a measure. Prophet Muhammad praised them.
+      - type: source
+        ref: "q:16:90"
+        teach: |
+          This verse says Allah asks for justice and kindness, and for giving to relatives. It also tells people to stay away from shameful and wrong things.
+        applies: |
+          Neither source chooses a garden rule. They give ideas to think with: justice, kindness and careful sharing.
+      - type: gloss
+        term: rule
+      - type: gloss
+        term: turn
+      - type: text
+        text: |
+          Three rules are common. Equal shares give the same amount. Shares by need follow what each must have. Taking *turns* lets each use the thing in order. A good rule fits the case.
+      - type: figure
+        asset: is-g05-u8-rule-table
+      - type: example
+        title: A worked example
+        setup: "Two pupils share one pair of garden gloves. Each needs both gloves."
+        moves:
+          - { label: Cannot split, text: "One glove each would not help either pupil." }
+          - { label: Rule, text: "Take turns, ten minutes each." }
+          - { label: Reason, text: "Each gets the full pair for a while." }
+
+  - id: try
+    title: Match rule to case
+    minutes: 3
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which rule fits each case best?
+        categories:
+          - { id: equal, label: Equal shares }
+          - { id: need, label: Shares by need }
+          - { id: turns, label: Take turns }
+        items:
+          - { id: i1, text: Six identical stickers for two children with the same job., category: equal, feedback: "The jobs match, so three each fits." }
+          - { id: i2, text: "Water for a thirsty bed and a damp bed.", category: need, feedback: "The beds lack different amounts." }
+          - { id: i3, text: One small watering can for two gardeners., category: turns, feedback: "A can cannot be cut in half, so they use it in order." }
+          - { id: i4, text: "Blue paint for a sky and for a tiny flag.", category: need, feedback: "A sky takes much more paint than a tiny flag." }
+        hint: "Ask two things. Can it be split? Are the needs alike?"
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why might need be better than equal water for the three plots?
+        options:
+          - { id: differ, text: "The plants need different amounts.", correct: true, feedback: "Yes. The reason looks at the plots." }
+          - { id: always, text: Need always beats equal shares., feedback: "Not always. The tribe in the report shared equally." }
+          - { id: ease, text: It is the easiest rule to measure., feedback: "Equal shares are often easier to measure." }
+        unsure: Compare the tomatoes and the herbs.
+        hint: A good reason speaks about this garden.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: headphones
+        evidence: independent
+        prompt: "Two pupils share one set of headphones. Both must listen to a ten minute story. Which rule fits?"
+        options:
+          - { id: turns, text: "One listens first, then the other.", correct: true, feedback: "Yes. It cannot be split, and both need all ten minutes." }
+          - { id: half, text: Each listens to five minutes and stops., feedback: "Then neither hears the whole story." }
+          - { id: fast, text: The faster pupil keeps the headphones., feedback: "Then one pupil gets nothing." }
+        reason:
+          prompt: What reason supports your rule?
+          options:
+            - { id: whole, text: Each needs the whole story and only one set exists., correct: true, feedback: "Yes. It fits both the thing and the needs." }
+            - { id: fun, text: Turns are always more fun., feedback: "Fun is not the reason here." }
+            - { id: quiet, text: It keeps the room quiet., feedback: "Quiet is nice, but the question is about fairness." }
+        unsure: Can the headphones be cut in two?
+        hint: Check what each pupil must finish.
+        retry:
+          prompt: "A new one. Two helpers pack the same size of box. There are eight rolls of tape. Which rule fits?"
+          options:
+            - { id: four, text: Four rolls each., correct: true, feedback: "Yes. The jobs are alike and the rolls can be split." }
+            - { id: one, text: All eight go to one helper., feedback: "Then the other cannot work." }
+            - { id: turns, text: One helper waits until the other ends., feedback: "Waiting is not needed. There are enough rolls to split." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "Write a rule card on paper for the three plots. Add one reason."
+        criteria:
+          - My card states one clear rule.
+          - My reason speaks about the plants.
+
+recall:
+  - { id: is-g05.u8.l30.r1, q: Name three kinds of sharing rule., a: "Equal shares, shares by need and taking turns." }
+  - { id: is-g05.u8.l30.r2, q: When do turns help?, a: "When a thing cannot be split, and each one needs it for a while." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes. Label them equal, need and turns. Write one example case in each box. Circle the rule that fits the garden tap, and write why.
