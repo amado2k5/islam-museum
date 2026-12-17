@@ -28,6 +28,7 @@ import { quotesForPerson, quoteText } from "../lib/quotes";
 import { subjectIds, subjectHref } from "../lib/explorer";
 import { formatDate } from "../lib/dates";
 import { connectionsOf, externalUrl, hasKidsRead, jsonLd, levelOf, placesOf, regionLabel, sectionRole, traditionLabel } from "../lib/entity";
+import { citationLd, publisherLd } from "../lib/structured-data";
 import IslamGuide from "../components/IslamGuide.astro";
 import { INTRO, linksToIntro } from "../lib/islam-guide";
 import type { Node } from "../../../scripts/build-graph";
@@ -207,12 +208,17 @@ const crumbs = n.class === "question" ? [
   ...(parentNode ? [{ label: labelOf(parentNode, lang), href: href(lang, parentNode.id) }] : []),
 ];
 const structured = jsonLd(n, lang, path);
+// the WebPage node carries the publisher and the page's source list: schema.org defines `citation` for a
+// CreativeWork, not for the Person or Place the page is about
+Object.assign(structured[1], {
+  publisher: publisherLd(SITE, lang),
+  ...(ownSources.length ? { citation: citationLd(ownSources.map((s) => ({ name: s.data.title ?? labelOf(s, lang), url: SITE + href(lang, s.id), data: s.data }))) } : {}),
+});
 if (n.class === "question") {
   const [subject, page] = structured;
   subject["@id"] = SITE + path + "#question";
   subject.isPartOf = { "@id": SITE + path };
   page.description = subject.description;
-  page.publisher = { "@id": SITE + "/#organization" };
   page.isPartOf = { "@id": SITE + "/#website" };
   page.about = { "@id": subject["@id"] };
   page.breadcrumb = {
