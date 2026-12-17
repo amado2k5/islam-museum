@@ -23,6 +23,7 @@ method: >-
   and each was then read on the page image itself. Capital letters and punctuation were not compared
   and are shown as the digital file has them.
 also_checked:
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), Grade 2. No person has repeated this check.", verses: "1:1-7, 2:83, 2:127, 2:185, 2:2, 4:86, 9:40, 14:37, 14:41, 17:78, 20:14, 30:17-18, 59:9, 64:13, 65:3, 74:4, 113:1-5, 114:1-6", how: "Compared with the text layer of the same scan. 20:14 and 64:13 differed and were read on the page images; other differences were errors of the text layer." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "18:1-98, 18:102-110", how: "Compared word by word with the text layer of the same scan, ignoring capital letters and punctuation. Where a difference remained, the page image was read. Eight verses differed: 18:7, 8, 14, 31, 37, 55, 57 and 110." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "67:6-11, 104:1-9", how: "Compared with the text layer of the same scan; the segments that did not match were errors of the text layer." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "33:40, 60:10", how: "Compared with the text layer of the same scan; segments that did not match are page breaks or footnote marks." }
@@ -87,6 +88,8 @@ corrections:
   - { ref: "18:55", file: "that the judgment of", print: "that the judgement of", page: 301, leaf: 313 }
   - { ref: "18:57", file: "(to the Judgment)", print: "(to the Judgement)", page: 301, leaf: 313 }
   - { ref: "18:110", file: "your Allah is only One Allah", print: "your God is only One God", page: 306, leaf: 318 }
+  - { ref: "20:14", file: "There is no Allah save Me", print: "There is no God save Me", page: 318, leaf: 330 }
+  - { ref: "64:13", file: "There is no Allah save Him", print: "There is no God save Him", page: 589, leaf: 601 }
   - { ref: "17:106", file: "that thou mayst recite", print: "that thou mayest recite", page: 292, leaf: 304 }
   - { ref: "97:1", file: "on the Night of Predestination", print: "on the Night of Power", page: 661, leaf: 673 }
   - { ref: "97:5", file: "(The night is)", print: "(That night is)", page: 661, leaf: 673 }

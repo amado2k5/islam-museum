@@ -1,0 +1,196 @@
+id: is-g02.u4.l15
+unit: is-g02.u4
+number: 15
+slug: washing-things
+title: Things that help
+question: Which things help you wash?
+outcome:
+  id: is-g02.u4.o3
+  can: choose clean water and things that can help
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-159
+- q:7:31
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What do you need to wash well?
+    options:
+    - id: a
+      text: Water.
+      correct: true
+      feedback: Yes. Water is what we use.
+    - id: b
+      text: Only sand.
+      feedback: We use clean water.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-water-jug
+  - type: story
+    text: 'To wash, we need clean water.
+
+
+      A jug or tap can give it.
+
+
+      A towel dries us.
+
+
+      Sami saves water.
+
+
+      He turns the tap off.
+
+
+      Water is a gift.
+
+
+      The jug holds clean water.
+
+
+      The towel hangs near the basin.
+
+
+      Sami checks that the floor is dry.
+
+
+      Wet floors can be slippery.
+
+
+      He wipes up a small splash.
+
+
+      His mother says, "Good care."
+
+
+      Now everything is ready.
+
+
+      A verse says not to waste.
+
+
+      This is a modern tap, as an example.
+
+
+      Use a step only with a grown-up helping.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami saves water.
+    moves:
+    - label: Open
+      text: Sami opens the tap a little.
+    - label: Close
+      text: Then he closes the tap.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-159
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:7:31
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the things.
+    categories:
+    - id: help
+      label: Helps us wash
+    - id: not
+      label: Does not
+    items:
+    - id: i1
+      text: A water jug
+      category: help
+      feedback: Yes. It holds water.
+      picture: is-g02-water-jug
+    - id: i2
+      text: A towel
+      category: help
+      feedback: Yes. It dries us.
+      picture: is-g02-towel
+    - id: i3
+      text: A toy car
+      category: not
+      feedback: A car cannot help wash.
+      picture: is-g02-toy-car
+    hint: Think about what the lesson said.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: The tap is running for nothing. What helps?
+    options:
+    - id: a
+      text: Turn it off with a grown-up.
+      correct: true
+      feedback: Yes. Save water.
+    - id: b
+      text: Let it run all day.
+      feedback: That wastes water.
+    - id: c
+      text: Splash it on the floor.
+      feedback: A wet floor is slippery.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: You only need a little water. What is good?
+      options:
+      - id: a
+        text: Use a little and close the tap.
+        correct: true
+        feedback: Yes. Small and careful.
+      - id: b
+        text: Fill the whole room.
+        feedback: That wastes water.
+      - id: c
+        text: Pour it on the mat.
+        feedback: The mat should stay dry.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name two things that help you wash.
+  - type: safety
+    title: Stay safe
+    text: Use a step only with a grown-up helping you.
+recall:
+- id: is-g02.u4.l15.r1
+  q: What do we use to dry?
+  a: A towel.
+- id: is-g02.u4.l15.r2
+  q: Should we waste water?
+  a: No.
+paper:
+  title: Washing things
+  text: Draw a jug, a towel and a tap.
+adult_note: Let your child turn a tap off after washing.
