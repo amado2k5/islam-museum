@@ -1,0 +1,148 @@
+id: ih-g01.u3.l2
+unit: ih-g01.u3
+number: 10
+slug: where-is-makkah
+title: Makkah
+question: What is Makkah?
+outcome:
+  id: ih-g01.u3.o2
+  can: name the Makkah card
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: makkah
+    term: Makkah
+    plain: the name of a city in Arabia
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A card shows hills around a town.
+      - type: figure
+        asset: ih-g01-card-makkah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does our card show?
+        options:
+          - id: hills-and-a-town
+            text: Hills and a town
+            correct: true
+            feedback: Yes. Our card shows hills and homes.
+            picture: ih-g01-card-makkah
+          - id: a-boat-on-water
+            text: A boat on water
+            feedback: Our card has no boat.
+            picture: ih-g01-boat
+          - id: a-snowy-peak
+            text: A snowy peak
+            feedback: Our card has no snow.
+            picture: ih-g01-snow-hill
+        unsure: What is around the houses?
+        hint: Look at the shapes.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Makkah is a city in Arabia. Arabia is a large land. Hills stand around Makkah. Muslims love Makkah. Our card is a picture to remember it. It does not show the way there. Say: Makkah."
+      - type: gloss
+        term: makkah
+      - type: text
+        text: Museum records say Makkah is in Arabia.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Sami names it
+        setup: Sami sees our card.
+        moves:
+          - label: Look
+            text: He sees hills and homes.
+          - label: Say
+            text: He says Makkah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which of our cards is Makkah?
+        options:
+          - id: the-card-with-hills
+            text: The card with hills
+            correct: true
+            feedback: Yes. Our hills card is Makkah.
+            picture: ih-g01-card-makkah
+          - id: the-card-with-palms
+            text: The card with palms
+            feedback: Our palm card is Madinah.
+            picture: ih-g01-card-madinah
+          - id: the-path-card
+            text: The path card
+            feedback: The path card shows travelling.
+            picture: ih-g01-card-journey
+        unsure: Which card has a low middle?
+        hint: Which shows high ground?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What stands around the town on our card?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes. Hills stand around it.
+            picture: ih-g01-hills
+          - id: snow
+            text: Snow
+            feedback: Our card shows no snow.
+            picture: ih-g01-snow-hill
+          - id: the-sea
+            text: The sea
+            feedback: Our card shows no sea.
+            picture: ih-g01-boat
+        unsure: What is tall and brown?
+        hint: Think of high ground.
+        retry:
+          prompt: What is our Makkah card for?
+          options:
+            - id: to-help-us-remember
+              text: To help us remember
+              correct: true
+              feedback: Yes. It reminds us of the city.
+            - id: to-show-the-way
+              text: To show the way
+              feedback: It cannot show the way there.
+            - id: to-show-every-house
+              text: To show every house
+              feedback: It does not show everything there.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to the Makkah card and say its name.
+        criteria:
+          - I found the card.
+          - I said Makkah.
+recall:
+  - id: ih-g01.u3.l2.r1
+    q: What stands around Makkah?
+    a: Hills.
+  - id: ih-g01.u3.l2.r2
+    q: What is Makkah?
+    a: A city in Arabia.
+paper:
+  title: On paper
+  text: Draw hills and a town. Say Makkah.
+band: 1-2
+adult_note: Say MAK-kah. It is in today's Saudi Arabia. Madinah has hills too.

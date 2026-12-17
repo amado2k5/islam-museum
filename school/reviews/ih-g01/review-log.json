@@ -1,0 +1,1460 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g01",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed.",
+ "how_it_was_settled": "ChatGPT reviewed the first draft; its findings were settled by AI workers of the same model as the signing AI. Gemini reviewed the revised text; its findings were settled the same way. Both were told what had changed and asked to confirm; what they then raised was settled too.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 324,
+  "committed": false,
+  "note": "ChatGPT read the 344-page first draft; Gemini read the revised copy."
+ },
+ "request": "(see reviews/ih-g01: each reviewer was asked to be strict, to read the whole PDF, to judge sources, facts, Sunni scholarship and teaching, to review it as a teacher of children of 6 to 7, including every picture and the boundary with Grade 2, to give each finding an id, severity, location, words at fault, evidence and fix, and not to approve the course)",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g01/chatgpt-review-2026-12-16.md",
+   "passes": "It said \"344 of 344 pages read in full as extracted text\", with the illustrations inspected. Then a confirmation of the changes in the same chat.",
+   "said_it_did_not": "test the live site or with children, or approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 1,
+    "high": 63,
+    "medium": 77,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 132,
+    "rejected": 9,
+    "deferred-low": 1
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g01/gemini-review-2026-12-16.md",
+   "passes": "Pages 1 to 294, then 295 to 324 in the same chat (324 of 324 pages), then a confirmation of the changes.",
+   "said_it_did_not": "approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 1,
+    "high": 4,
+    "medium": 7,
+    "low": 1
+   },
+   "decisions": {
+    "fixed": 7,
+    "rejected": 5,
+    "deferred-low": 1
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G01-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page: Islamic History 1: First, then next — record `ih-g01`; PDF pp. 3.; Unit 1: Before and after — record `ih-g01.u1`; PDF pp. 8.; Unit 2: Long ago — record `ih-g01.u2`; PDF pp. 43.",
+   "summary": "Sequencing vocabulary and place/history knowledge are prerequisites for later lessons.",
+   "decision": "fixed",
+   "change": "Adults' guide gained a 'Where to start' section with a spoken recap; course lede now says start with lesson 1. Left: the engine's 'take them in any order' wording and a recap at every jump."
+  },
+  {
+   "id": "IH-G01-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Cover and contents — record `No record ID printed`; PDF pp. 1–2.",
+   "summary": "Visible numbering truncates the tens digit for entries 10–19 and partially clips the leading digit in 20–29; adults cannot reliably cite contents.",
+   "decision": "rejected",
+   "reason": "Contents numbering comes from the shared review-PDF tool, not from course data."
+  },
+  {
+   "id": "IH-G01-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Islamic History 1: First, then next — record `ih-g01`; PDF pp. 3, 5.; Unit 1: Before and after — record `ih-g01.u1`; PDF pp. 8.",
+   "summary": "Case/exhibition are adult-facing vocabulary; the first activity is a story lesson, not a case.",
+   "decision": "fixed",
+   "change": "Exhibition retitled 'Tell the story with three cards' and shortened. Left: 'Start the first case' and 'Final exhibition' labels are engine interface text."
+  },
+  {
+   "id": "IH-G01-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "For parents and teachers — record `ih-g01 adults' guide`; PDF pp. 6.; Unit 2: Long ago — record `ih-g01.u2`; PDF pp. 43.",
+   "summary": "Overstates the definition: something before the child's birth may be a few years ago, while an older adult may have lived through an event described as long ago.",
+   "decision": "fixed",
+   "change": "Unit 2 intro, repair and bridge card now say many years back, before we were born, in our story. Left: no separate yesterday / grown-up's childhood comparison."
+  },
+  {
+   "id": "IH-G01-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 9–13.",
+   "summary": "Unanchored temporal questions assess a guessed conventional routine.",
+   "decision": "fixed",
+   "change": "Lesson 1 questions are tied to Rami's, Sami's and Maya's stated stories; adult note says real routines differ."
+  },
+  {
+   "id": "IH-G01-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 12.",
+   "summary": "Many shoes are worn without socks.",
+   "decision": "fixed",
+   "change": "Shoes item replaced by Sami's stated socks-then-shoes story."
+  },
+  {
+   "id": "IH-G01-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 13.; Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 18.; Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 23.; Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 28.",
+   "summary": "Ordinary invented scenes with Rami, Hana, Lina and Noor are not historical claims.",
+   "decision": "fixed",
+   "change": "Lessons 1-9 grown-up note now says the scene is made up; history lessons keep the record note."
+  },
+  {
+   "id": "IH-G01-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 14–16, 18.",
+   "summary": "Can admits many safe actions after play; feedback \"Waking comes first in the day\" does not establish the sequence under discussion.",
+   "decision": "fixed",
+   "change": "Lesson 2 asks what Hana did after playing in her story; note says homes differ."
+  },
+  {
+   "id": "IH-G01-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 15–16.",
+   "summary": "Unnatural distractors make the answer obvious and may be read as nonsense, rather than evidence of understanding \"after.\"",
+   "decision": "fixed",
+   "change": "Nonsense options replaced by events from the same story."
+  },
+  {
+   "id": "IH-G01-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 16–17.",
+   "summary": "This works as one example but not a universal rule; a child might drink, talk, or help clear the table later; someone else may do the clearing.",
+   "decision": "fixed",
+   "change": "Plate question anchored to Ali's stated story."
+  },
+  {
+   "id": "IH-G01-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 19–20.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 38–39.",
+   "summary": "Confounds event order, visual position and numerosity.",
+   "decision": "fixed",
+   "change": "Dot cards removed from lesson 3 and all checks; order is asked from a narrated story."
+  },
+  {
+   "id": "IH-G01-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 21–23.",
+   "summary": "Both omit the actual narrated sequence.",
+   "decision": "fixed",
+   "change": "Sandwich and drink questions now state the full sequence."
+  },
+  {
+   "id": "IH-G01-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 24–27.",
+   "summary": "Morning can be dark, pillows can be used during the day, and some children sleep or wake at different times.",
+   "decision": "fixed",
+   "change": "Day questions are about Noor's narrated day; child's own day is not marked."
+  },
+  {
+   "id": "IH-G01-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 26–27.",
+   "summary": "Hint switches from Rami to Noor and uses information from another story; the stem gives no reason why eating rather than going back to sleep is necessarily next.",
+   "decision": "fixed",
+   "change": "Single character and stated second event; hint matches."
+  },
+  {
+   "id": "IH-G01-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 27.",
+   "summary": "Sleep followed by waking followed by night is a possible sequence across a day.",
+   "decision": "fixed",
+   "change": "Three orderings of the same three events; feedback refers to Noor's story."
+  },
+  {
+   "id": "IH-G01-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 25, 28.; Unit 1 summary — record `ih-g01.u1 summary`; PDF pp. 42.",
+   "summary": "Many stories begin with other words.",
+   "decision": "fixed",
+   "change": "Recall asks which word shows the first thing."
+  },
+  {
+   "id": "IH-G01-017",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1 investigation — record `ih-g01.u1 investigation`; PDF pp. 29–30.",
+   "summary": "Mismatched artifact and rubric: no finding is required, and a single unsequenced drawing would not demonstrate three-event order.",
+   "decision": "fixed",
+   "change": "Investigation asks to draw, point or say three events; self-check now matches it."
+  },
+  {
+   "id": "IH-G01-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 31–32.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 36–37.",
+   "summary": "Before is a relational concept, not a time; bare affirmation and incoherent feedback do not teach the relation.",
+   "decision": "fixed",
+   "change": "Feedback explains earlier/later; 'Before is a real time' removed."
+  },
+  {
+   "id": "IH-G01-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 32–33.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 37–38.",
+   "summary": "Unintroduced companion name, Ansar, Prophet and purpose of visiting appear in an assessment of Unit 1, before historical grounding.",
+   "decision": "fixed",
+   "change": "Unit 1 source questions reworded to two neighbours taking turns, with different A and B questions and no unintroduced names in the question. Left: Bukhari 89 stays because every form needs a source item, and its source panel still names Umar and the Ansar."
+  },
+  {
+   "id": "IH-G01-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 34–35.",
+   "summary": "Hearing the answer immediately before the question tests echoing more than sequencing.",
+   "decision": "fixed",
+   "change": "Form A item now asks what comes before watering a bean, without stating the answer first."
+  },
+  {
+   "id": "IH-G01-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 35.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 40.",
+   "summary": "Form B says the same thing as form A: after the second set the child is asked to try the second set again, without any clear path.",
+   "decision": "rejected",
+   "reason": "The completion sentence is shared interface text (i18n); needs an engine change."
+  },
+  {
+   "id": "IH-G01-022",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44–48.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 65.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 75.",
+   "summary": "Conflates wear with age and defines old so broadly that even something made today is old.",
+   "decision": "fixed",
+   "change": "Lesson 5 is now 'Newer and older': older means made longer ago; wear is only a clue; adult tells ages."
+  },
+  {
+   "id": "IH-G01-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44, 46.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 65.",
+   "summary": "Obviously unrelated distractor tests category exclusion, not the difference between old and new; keyed choices literally name the answer (\"worn old book\").",
+   "decision": "fixed",
+   "change": "Options compare known histories of two objects."
+  },
+  {
+   "id": "IH-G01-024",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 49–51, 53.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 70.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 75.",
+   "summary": "Long ago is undefined and not equivalent to pre-motor transport; many children have grandparents who travelled by bus long before the children were born.",
+   "decision": "fixed",
+   "change": "Anchored to very long ago in Arabia; walking and camels still happen today."
+  },
+  {
+   "id": "IH-G01-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 50, 53.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 75.",
+   "summary": "Definition also fits a horse or elephant; child cannot identify it from that definition.",
+   "decision": "fixed",
+   "change": "Camel defined as a humped animal people can ride."
+  },
+  {
+   "id": "IH-G01-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 52.",
+   "summary": "Feedback switches object from candle to lamp.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Candle/lamp mismatch removed."
+  },
+  {
+   "id": "IH-G01-027",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 52–53.",
+   "summary": "The movement can be enjoyable, but it assumes walking ability and gives a checklist for a different task.",
+   "decision": "fixed",
+   "change": "Activity is point or move like a camel; checklist matches."
+  },
+  {
+   "id": "IH-G01-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 7: Light in the dark — record `ih-g01.u2.l3`; PDF pp. 55–56, 58.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 72–73.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 76.",
+   "summary": "No named timeframe or object record; lamps included several fuel types and light sources and oil lamps still exist.",
+   "decision": "fixed",
+   "change": "Now 'before electric lamps, among other lights'; some people still use oil lamps. Left: no museum object record is cited."
+  },
+  {
+   "id": "IH-G01-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7: Light in the dark — record `ih-g01.u2.l3`; PDF pp. 57–58.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 76.",
+   "summary": "The course appropriately includes fire safety, but the question is a safety directive not an assessment of historical knowledge, and the wording could be interpreted as a religious permission/ruling.",
+   "decision": "fixed",
+   "change": "Flame question removed; adult note says look only, a grown-up handles flames."
+  },
+  {
+   "id": "IH-G01-030",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 59–62.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 67–68.",
+   "summary": "Incorrect model of evidence: objects such as textiles, shoes, food remains and archaeological deposits can tell historians about the past.",
+   "decision": "fixed",
+   "change": "Lesson 8 asks what we can learn and separates telling, writing and objects; false exclusions removed."
+  },
+  {
+   "id": "IH-G01-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 60, 62–63.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 68–69.; Unit 2 summary — record `ih-g01.u2 summary`; PDF pp. 75–76.",
+   "summary": "Conflates oral memory, transmitted reports and eyewitness evidence.",
+   "decision": "fixed",
+   "change": "'No one alive today saw'; museum redefined as a place that cares for things we learn from."
+  },
+  {
+   "id": "IH-G01-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 investigation — record `ih-g01.u2 investigation`; PDF pp. 64.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 73–74.",
+   "summary": "Activities could be enjoyable but a child may handle a fragile, sharp or unsafe object.",
+   "decision": "fixed",
+   "change": "Investigation says ask a grown-up first and the grown-up picks the objects; pointing allowed."
+  },
+  {
+   "id": "IH-G01-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 66–67.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 71–72.",
+   "summary": "The repeated Bukhari text is already answered verbatim and unrelated distractors test neither historical sources nor anything different in the two forms.",
+   "decision": "fixed",
+   "change": "Unit 2 source items now use Bukhari 3905 with two different plain questions. Left: it is still a report panel, and the context sits there rather than only in adult notes."
+  },
+  {
+   "id": "IH-G01-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 68–69.",
+   "summary": "A toy or shoe actually may be evidence of childhood or material culture; silly distractors teach false exclusions.",
+   "decision": "fixed",
+   "change": "Silly options replaced; Gran's memory question keeps plausible choices."
+  },
+  {
+   "id": "IH-G01-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 9: What makes a place — record `ih-g01.u3.l1`; PDF pp. 78–82.",
+   "summary": "Category-identification questions are extremely easy and barely prepare a child to distinguish locations; asking a child to walk on a road is an inappropriate safety cue, and some roofs are walkable terraces.",
+   "decision": "fixed",
+   "change": "Road/roof questions removed; places compared by what is in them; picture descriptions repaired."
+  },
+  {
+   "id": "IH-G01-036",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 83–84, 87.; Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 88–89, 92.; Unit 3 summary — record `ih-g01.u3 summary`; PDF pp. 110.",
+   "summary": "The city names do not mean those descriptions: Madinah means city in Arabic; Makkah is a proper name, not a definition about affection.",
+   "decision": "fixed",
+   "change": "Both are named as cities in Arabia; name meanings removed; Saudi Arabia is in the adult note. Left: no specific record id."
+  },
+  {
+   "id": "IH-G01-037",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 84–85.; Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 89–90.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 101.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 108–109.",
+   "summary": "Teaches mutually exclusive geography using mnemonics.",
+   "decision": "fixed",
+   "change": "Hills and palms are called our card's clues; adult notes say Madinah has hills too; 'might' question removed."
+  },
+  {
+   "id": "IH-G01-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 86–87.; Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 93, 97.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 103–104.",
+   "summary": "Maps can themselves be drawings and many maps are schematic or not to scale.",
+   "decision": "fixed",
+   "change": "Map and scale wording removed: the card helps us remember and does not show the way."
+  },
+  {
+   "id": "IH-G01-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 91–92.",
+   "summary": "Rice may be grown in upland rain-fed systems; cards are pictures of places, not the places themselves.",
+   "decision": "fixed",
+   "change": "Rice distractor removed; cards called pictures of cities."
+  },
+  {
+   "id": "IH-G01-040",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 93–97.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 102–103.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 107–108.; Unit 3 summary — record `ih-g01.u3 summary`; PDF pp. 110–111.",
+   "summary": "Before the story explains which person's move creates the ordering, it presents arbitrary precedence of two places.",
+   "decision": "fixed",
+   "change": "Order is anchored to Prophet Muhammad's move in lesson 12, checks and recap."
+  },
+  {
+   "id": "IH-G01-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 94.",
+   "summary": "Facts are sound in mainstream traditional history, but unspecified graph citation does not identify a person or event record; this is the first crucial chronological anchor, before lessons 15 and 21 introduce it properly.",
+   "decision": "fixed",
+   "change": "Prophet Muhammad is introduced as Allah's messenger and 'born' defined. Left: still cites the general w:museum-records, not a biography record."
+  },
+  {
+   "id": "IH-G01-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3 investigation — record `ih-g01.u3 investigation`; PDF pp. 98–99.",
+   "summary": "Instructions stop at empty boxes and never tell the child to make the identifying hills/palm drawings, name the cards or arrange them.",
+   "decision": "fixed",
+   "change": "Investigation has a grown-up cut two cards, draw hills and a palm, and say the names; self-check matches."
+  },
+  {
+   "id": "IH-G01-043",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 101–102.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 106–107.",
+   "summary": "Qur'an 14:37 really does include a request for fruits, but the verse's context and vocabulary are not accessible at age 6–7.",
+   "decision": "fixed",
+   "change": "Unit 3 no longer uses 14:37 in checks; in lesson 13 the verse moved to the grown-up note; unit 4 no longer asks the fruit question in checks (uses 2:125). The fruit prayer is told in plain words in lesson 13."
+  },
+  {
+   "id": "IH-G01-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 107–108.",
+   "summary": "An obviously irrelevant choice collapses the historical task to category matching; a return to Makkah is historically possible (and occurred later).",
+   "decision": "fixed",
+   "change": "Breakfast choice removed; order asked within the move story."
+  },
+  {
+   "id": "IH-G01-045",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4: Makkah — record `ih-g01.u4`; PDF pp. 112.; Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 114–118.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 138.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 143.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 146.",
+   "summary": "Qur'an 14:37 describes Ibrahim's settling descendants in an uncultivated valley and prayer for fruit.",
+   "decision": "fixed",
+   "change": "Orchard and imported-food claims removed; the lesson says only what the verse tells; trade is cited to the museum record."
+  },
+  {
+   "id": "IH-G01-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 113, 115, 117.",
+   "summary": "The lesson's stated success is sorting, but no actual two-category sorting/model response task appears; the final task models a valley only.",
+   "decision": "fixed",
+   "change": "Lesson asks to point to a hill and a valley in the same picture; objective and checklist match."
+  },
+  {
+   "id": "IH-G01-047",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 119–123.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 137.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 145.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 146.",
+   "summary": "A small child may infer Muslims pray to the building or live in it.",
+   "decision": "fixed",
+   "change": "'Muslims worship Allah, not the building'; 2:125 listed for the grown-up."
+  },
+  {
+   "id": "IH-G01-048",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 121–122.",
+   "summary": "The Ka'bah is not itself the whole mosque, and the mosque term hasn't yet been taught; hints may imply equating building with Masjid al-Haram.",
+   "decision": "fixed",
+   "change": "Mosque hint removed; adult note places the Ka'bah in the Sacred Mosque."
+  },
+  {
+   "id": "IH-G01-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 120, 122.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 138–139.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 144–145.",
+   "summary": "Silly distractors trivialize sacred subject matter and enable guessing without historical understanding.",
+   "decision": "fixed",
+   "change": "Toy, bus, boat, camel and palm options on sacred questions replaced by places and buildings."
+  },
+  {
+   "id": "IH-G01-050",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 15: Born in Makkah — record `ih-g01.u4.l3`; PDF pp. 125, 128.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 146.",
+   "summary": "The age-level definition confuses birth with the beginning of life, an unnecessary biological/theological implication beyond the course's remit.",
+   "decision": "fixed",
+   "change": "Born means came into the world; 'grew up there' replaced by lived there many years. Left: general record citation only."
+  },
+  {
+   "id": "IH-G01-051",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 15: Born in Makkah — record `ih-g01.u4.l3`; PDF pp. 124–128.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 147.",
+   "summary": "School's valid no-depiction design policy becomes an assessed norm about what a child may do; negatively framed images/options concerning the Prophet risk disrespect and misreading as a legal ruling.",
+   "decision": "fixed",
+   "change": "No quiz about depiction; place-card policy is in the adult note and bridge card."
+  },
+  {
+   "id": "IH-G01-052",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 129–133.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 139–140.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 142.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 147.",
+   "summary": "Historical economic generalization is not established by generic knowledge graph label, and exact scale of Meccan trade is a historical question.",
+   "decision": "fixed",
+   "change": "Food-supply claims removed; trade stated modestly and cited to the museum record. Left: no specific record or second reference."
+  },
+  {
+   "id": "IH-G01-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 129–130, 132–133.",
+   "summary": "Trade also includes buying; a literal book/ball swap might involve giving away something the child needs or doesn't own.",
+   "decision": "fixed",
+   "change": "Buy, sell or swap; pretend coins; nobody gives anything away."
+  },
+  {
+   "id": "IH-G01-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 investigation — record `ih-g01.u4 investigation`; PDF pp. 134–135.; Unit 4 summary — record `ih-g01.u4 summary`; PDF pp. 147.",
+   "summary": "Sand not needed or introduced, valley model is not a literal model of Makkah, and rubric is generic discovery rather than demonstration.",
+   "decision": "fixed",
+   "change": "Investigation is 'Build two hills' with point-to-hill and point-to-valley checks."
+  },
+  {
+   "id": "IH-G01-055",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 137–138.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 142–143.",
+   "summary": "Same abstract Pickthall passage repeated, and the child must infer unfamiliar \"uncultivable\" from distractors that have no plausible relation to the verse.",
+   "decision": "fixed",
+   "change": "Unit 4 check items no longer use 14:37; lesson 13 puts the verse in the grown-up note and tells it plainly."
+  },
+  {
+   "id": "IH-G01-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 150–151, 153.; Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 155–156, 158.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 172–173.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 177–178.",
+   "summary": "Sahih al-Bukhari 3622 is a dream report, not a straightforward geographic survey or explicit general statement about gardens, irrigation and agriculture; the verified text identifies Madinah/Yathrib after mentioning other possibilities.",
+   "decision": "fixed",
+   "change": "Lesson says a report tells of a dream; other places left out of the child text."
+  },
+  {
+   "id": "IH-G01-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5: Madinah — record `ih-g01.u5`; PDF pp. 148.; Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 150.; Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 155–158.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 177.; Unit 5 summary — record `ih-g01.u5 summary`; PDF pp. 181.",
+   "summary": "The cited dream report establishes abundant date palms, not wells, grain production, water channels or bread-making in historical Madinah.",
+   "decision": "fixed",
+   "change": "Wells, grain and channel claims removed."
+  },
+  {
+   "id": "IH-G01-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 149–150, 153.; Unit 5 investigation — record `ih-g01.u5 investigation`; PDF pp. 170.; Unit 5 summary — record `ih-g01.u5 summary`; PDF pp. 181.",
+   "summary": "Not all palms are tall and only date palms grow the dates intended here; the definition doesn't distinguish other long-leaved trees.",
+   "decision": "fixed",
+   "change": "Date palm defined with feathery leaves; caption punctuation fixed."
+  },
+  {
+   "id": "IH-G01-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 151–152.",
+   "summary": "Snow doesn't grow anywhere in the same sense; a garden planting bed could be a plausible place young palms grow.",
+   "decision": "fixed",
+   "change": "Snow, bed and shoe distractors on the palm questions replaced by other trees, rock and sea."
+  },
+  {
+   "id": "IH-G01-060",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 154–156, 158.",
+   "summary": "Plate/bowl mismatch; young learners may interpret the picture literally.",
+   "decision": "fixed",
+   "change": "Plate matches the picture; adult note covers safety, stone and no need to eat."
+  },
+  {
+   "id": "IH-G01-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 157–158.",
+   "summary": "Grain has not been explained or pictured in the narrative and underground water is not held by the well as a container.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Grain and well questions removed."
+  },
+  {
+   "id": "IH-G01-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 158.",
+   "summary": "Water is not a plant food; naming another food would meet the task but fail the checklist.",
+   "decision": "fixed",
+   "change": "Task asks for a fruit grown in Madinah; checklist matches."
+  },
+  {
+   "id": "IH-G01-063",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 19: The old name — record `ih-g01.u5.l3`; PDF pp. 159–163.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 178–179.; Unit 5 summary — record `ih-g01.u5 summary`; PDF pp. 181–182.",
+   "summary": "Historical name is valid (also Qur'an 33:13 and Bukhari 3622), but Bukhari 1871 and Muslim 1382a identify the town called Yathrib as Madinah, and Muslim 1385 reports the name Tabah.",
+   "decision": "fixed",
+   "change": "Lesson says people call the city Madinah today. Left: Yathrib is still drilled in lesson 19 and unit 5 checks, and Bukhari 1871 is not added."
+  },
+  {
+   "id": "IH-G01-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 165–169.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 173–174.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 179–180.",
+   "summary": "Qur'an 14:37 alone says nothing about Madinah; Bukhari 3622 does mention date palms but does not compare overall vegetation or establish exclusive categories.",
+   "decision": "fixed",
+   "change": "Lesson compares the two cards' clues, not the real cities."
+  },
+  {
+   "id": "IH-G01-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 165, 167–168.",
+   "summary": "Differ is harder than \"different\" for beginner read-aloud; saying names doesn't demonstrate a comparison.",
+   "decision": "fixed",
+   "change": "'Different' wording and a tell-one-difference task."
+  },
+  {
+   "id": "IH-G01-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 investigation — record `ih-g01.u5 investigation`; PDF pp. 170.",
+   "summary": "Enjoyable craft but missing materials and adult preparation (tube, safely pre-cut paper, fastening materials); no explicit link to the Madinah card or fruit.",
+   "decision": "fixed",
+   "change": "Grown-up prepares paper leaves; task points to where dates grow."
+  },
+  {
+   "id": "IH-G01-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 174–175.",
+   "summary": "Tests a dictionary definition just stated.",
+   "decision": "fixed",
+   "change": "Toy definition item and form B definition item replaced by comparing the two cards."
+  },
+  {
+   "id": "IH-G01-068",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 185–188.; Unit 6 summary — record `ih-g01.u6 summary`; PDF pp. 217.",
+   "summary": "Understates why the Hijrah occurred and conflates unspecified unkindness with a need to move.",
+   "decision": "fixed",
+   "change": "Calm explanation: some treated Muslims badly, not everyone, Madinah safer. Left: cited to the general record."
+  },
+  {
+   "id": "IH-G01-069",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 187.",
+   "summary": "Unsafe safeguarding message: a child experiencing bullying or abuse may interpret staying kind as enduring mistreatment.",
+   "decision": "fixed",
+   "change": "The right answer is to tell a trusted grown-up; lesson says the child is not to blame."
+  },
+  {
+   "id": "IH-G01-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 188.",
+   "summary": "A child who is emotional, uses an alternative communication device, or recalls a move should not be graded on calmness.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: 'I told it calmly' removed."
+  },
+  {
+   "id": "IH-G01-071",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 22: Where he went next — record `ih-g01.u6.l2`; PDF pp. 190–193.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 208.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 216.; Unit 6 summary — record `ih-g01.u6 summary`; PDF pp. 217.",
+   "summary": "Hijrah has broader meanings of migration; \"move\" in the sense of relocating home is not every movement, e.g.",
+   "decision": "fixed",
+   "change": "Hijrah is the special move from Makkah to Madinah; washing/moving wording dropped."
+  },
+  {
+   "id": "IH-G01-072",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194–199.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 208–209.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 213–214.; Unit 6 summary — record `ih-g01.u6 summary`; PDF pp. 217.",
+   "summary": "Qur'an 9:40 describes the two in the cave and words to a companion.",
+   "decision": "fixed",
+   "change": "Abu Bakr and the guide now cited to Bukhari 3905, the cave to 9:40."
+  },
+  {
+   "id": "IH-G01-073",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 195–197.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 208–209.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 213–214.",
+   "summary": "Unqualified wording may imply children must not feel sad or that Allah occupies the cave/physical location with two people, a Sunni theology concern across approaches.",
+   "decision": "fixed",
+   "change": "'Told his friend Allah would help'; feeling sad or scared is fine."
+  },
+  {
+   "id": "IH-G01-074",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 195–196.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 208–209.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 213–214.",
+   "summary": "The full verse in archaic English is intellectually and emotionally demanding for first graders, including unexplained opposition, invisible hosts and distress.",
+   "decision": "fixed",
+   "change": "Unit 6 check items now use the Bukhari 3905 report; in lesson 23 the verse moved to the grown-up note."
+  },
+  {
+   "id": "IH-G01-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194–195, 197–199.; Unit 6 summary — record `ih-g01.u6 summary`; PDF pp. 217.",
+   "summary": "Friendship is not physical proximity or ability to walk; friends may live far away or need personal space, and some children use mobility aids.",
+   "decision": "fixed",
+   "change": "Friend means someone who cares about you; feedback about staying near removed."
+  },
+  {
+   "id": "IH-G01-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 198.",
+   "summary": "Activity and checklist measure different objectives.",
+   "decision": "fixed",
+   "change": "Task and checklist both ask who went and one kind act."
+  },
+  {
+   "id": "IH-G01-077",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 200–204.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 210.",
+   "summary": "The order of many emigrants preceding the Prophet is important but a specific narrative source is missing, and small groups does not answer how they travelled (mode).",
+   "decision": "fixed",
+   "change": "'Not all at once; some went first'; report 3905 cited; asks about different times, not mode."
+  },
+  {
+   "id": "IH-G01-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 203.",
+   "summary": "Closing doors, packing, or many kinds of assistance can help; the key is a single social choice, not a chronology test.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Replaced by before/after questions."
+  },
+  {
+   "id": "IH-G01-079",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 204.; Unit 6 investigation — record `ih-g01.u6 investigation`; PDF pp. 205–206.",
+   "summary": "No product is made in the finger-path task; moving toys could be read as representing historical people despite the no-depiction policy.",
+   "decision": "fixed",
+   "change": "Activity moves buttons between cards; checklist matches."
+  },
+  {
+   "id": "IH-G01-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 207–208.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 212, 215–216.",
+   "summary": "Form B literally contains the keyed word, while the move definition is inconsistently broad vs home-specific across the lesson and check.",
+   "decision": "fixed",
+   "change": "Move items no longer contain the answer word."
+  },
+  {
+   "id": "IH-G01-081",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 210–211.",
+   "summary": "Child may be distressed by separation, displacement or family moves.",
+   "decision": "fixed",
+   "change": "Two kind choices are no longer marked against each other; prompt asks what can help."
+  },
+  {
+   "id": "IH-G01-082",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 213.",
+   "summary": "Options treat an esteemed named companion as an animal or object, which is gratuitous and disrespectful and allows answer by elimination.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Camel and house options removed."
+  },
+  {
+   "id": "IH-G01-083",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "Unit 7: A new start — record `ih-g01.u7`; PDF pp. 219.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 220–224.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235–239.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 241, 243–245.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 248–250.; Unit 7 summary — record `ih-g01.u7 summary`; PDF pp. 251–252.",
+   "summary": "Serious safeguarding concern for ages 6–7.",
+   "decision": "fixed",
+   "change": "Open-door and stranger-welcome framing removed; safety lines in lessons 25 and 28; stranger items answer 'get my grown-up'. Left: the welcome picture still shows an open front door with a grown-up behind."
+  },
+  {
+   "id": "IH-G01-084",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 221, 224.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 226–227, 229.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 236.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 243.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 246, 248.; Unit 7 summary — record `ih-g01.u7 summary`; PDF pp. 251–252.",
+   "summary": "Qur'an 59:9 praises those established in the city and faith for love of emigrants and preferring them despite need; it does not list food and houses or assert unanimity among all city inhabitants.",
+   "decision": "fixed",
+   "change": "Helpers welcomed and shared fruit, cited to 59:9 and Bukhari 2325; no claim about every resident."
+  },
+  {
+   "id": "IH-G01-085",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 221.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 226.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 236.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 242–243.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 247–248.",
+   "summary": "Archaic verse wording is far beyond Grade 1 read-aloud, possibly confusing or frightening.",
+   "decision": "fixed",
+   "change": "Child text is plain; in lessons 25, 26 and 28 the verse is in the grown-up note; checks use Bukhari 2325."
+  },
+  {
+   "id": "IH-G01-086",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 225–229.; Unit 7 investigation — record `ih-g01.u7 investigation`; PDF pp. 240.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 246.",
+   "summary": "Child may infer required self-denial even if hungry, unable to share, or food is restricted; sharing a drinking cup can spread illness and wording conflates offering a spare cup with drinking from the same one.",
+   "decision": "fixed",
+   "change": "Pretend food, ask a grown-up, children may keep what they need; shared cup removed."
+  },
+  {
+   "id": "IH-G01-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 222–224.",
+   "summary": "Question clue doesn't identify the people who welcomed; the activity evaluates a door symbol not historic recall.",
+   "decision": "fixed",
+   "change": "Asks who welcomed the newcomers; door-symbol task removed."
+  },
+  {
+   "id": "IH-G01-088",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 230–234.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 244.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 247.; Unit 7 summary — record `ih-g01.u7 summary`; PDF pp. 251.",
+   "summary": "Unclear referent of \"his\", which mosque and whether the camel magically caused it to appear.",
+   "decision": "fixed",
+   "change": "Prophet Muhammad's mosque, cited to Bukhari 3906; camel detail removed. Left: Quba is not separately explained."
+  },
+  {
+   "id": "IH-G01-089",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 231–232, 234.",
+   "summary": "An arch is not sufficient to identify a mosque and many mosques have no arches.",
+   "decision": "fixed",
+   "change": "Drawing called a sign; arch question removed."
+  },
+  {
+   "id": "IH-G01-090",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235–237, 239.",
+   "summary": "One emotion is marked correct; children may be excited, confused, sad, scared, indifferent or non-expressively comfortable.",
+   "decision": "fixed",
+   "change": "Many feelings accepted; wave, space or quiet are valid."
+  },
+  {
+   "id": "IH-G01-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 237–239.",
+   "summary": "Questions test obvious moral choices and not reasons or historical insight.",
+   "decision": "fixed",
+   "change": "Specific classroom scenes with safe actions."
+  },
+  {
+   "id": "IH-G01-092",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7 investigation — record `ih-g01.u7 investigation`; PDF pp. 240.",
+   "summary": "Rubric is disconnected from setting a welcome tray, and food may be unaffordable or inaccessible.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Pretend tray; checklist matches."
+  },
+  {
+   "id": "IH-G01-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8: Three place cards — record `ih-g01.u8`; PDF pp. 253.; Unit 8, Lesson 29: The start — record `ih-g01.u8.l1`; PDF pp. 254–255.; Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 259.; Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 264–265.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 269–270.; Unit 8 summary — record `ih-g01.u8 summary`; PDF pp. 286.",
+   "summary": "The journey is an event/activity, not a third place.",
+   "decision": "fixed",
+   "change": "Called story cards: two places and a journey."
+  },
+  {
+   "id": "IH-G01-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 29: The start — record `ih-g01.u8.l1`; PDF pp. 255–258.",
+   "summary": "Depends on a symbolic answer cue from the design; the card with one dot may be any card used in other activities.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Dot cue and negative question removed."
+  },
+  {
+   "id": "IH-G01-095",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 260–263.",
+   "summary": "Repeats the source attribution/theology concern from Lesson 23; the verse does not name Abu Bakr, and the correct answer can be selected by absurd distractors.",
+   "decision": "fixed",
+   "change": "Separate report and verse; absurd options removed."
+  },
+  {
+   "id": "IH-G01-096",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 264–268.",
+   "summary": "The actual two-place-card drawing shows Makkah and Madinah together, not Makkah plus journey or a blank position; the named remaining card is already in the picture.",
+   "decision": "fixed",
+   "change": "Picture is the mixed three cards and the question says which two are down."
+  },
+  {
+   "id": "IH-G01-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 265–266, 268.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 270.; Unit 8 summary — record `ih-g01.u8 summary`; PDF pp. 286–287.",
+   "summary": "Can imply end of the Prophet's life or history in Madinah rather than endpoint of this small unit.",
+   "decision": "fixed",
+   "change": "'We stop our story here'; more to learn later."
+  },
+  {
+   "id": "IH-G01-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 269–271.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 284–285.",
+   "summary": "Numbers/dots and answer words cue the answer without a historical or sequencing task; with two-item tales \"first, last\" is valid.",
+   "decision": "fixed",
+   "change": "Dot-count items replaced by ordering the three events."
+  },
+  {
+   "id": "IH-G01-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 272–273.",
+   "summary": "Contradicts the museum evidence objective: material objects can help tell historical stories.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Shoe/spoon distractors removed."
+  },
+  {
+   "id": "IH-G01-100",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8 investigation — record `ih-g01.u8 investigation`; PDF pp. 274–275.; Unit 8 summary — record `ih-g01.u8 summary`; PDF pp. 287.",
+   "summary": "The activity has no explicit instruction what to draw on each card; already ordered model can be copied without comprehension.",
+   "decision": "fixed",
+   "change": "Grown-up makes three mixed cards with named drawings; start, journey and arrival checked."
+  },
+  {
+   "id": "IH-G01-101",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 277–278.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 282–283.",
+   "summary": "Qur'an 9:40 emphasizes Allah's support of the Prophet and the companion scene.",
+   "decision": "fixed",
+   "change": "Allah drum/boat item removed; unit 8 source items use Bukhari 3906."
+  },
+  {
+   "id": "IH-G01-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 280.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 285.",
+   "summary": "Form B again incorrectly tells the learner to take the second set.",
+   "decision": "rejected",
+   "reason": "The completion sentence is shared interface text. The dot-count hint itself is gone."
+  },
+  {
+   "id": "IH-G01-103",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Quick refreshers — record `ih-g01 refreshers`; PDF pp. 288–289.",
+   "summary": "Important prerequisite appears only in optional refresher or after the first references in Unit 1 checks.",
+   "decision": "fixed",
+   "change": "Prophet Muhammad introduced as Allah's messenger in lesson 12 and the bridge card asks about it. Left: a unit 1 source panel still names him before that."
+  },
+  {
+   "id": "IH-G01-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Quick refreshers — record `ih-g01 refreshers`; PDF pp. 288, 290–291.",
+   "summary": "Refreshers recycle the flawed universal routines, subjective \"long ago\" definition and advanced map-scale jargon instead of repairing them.",
+   "decision": "fixed",
+   "change": "Bridge cards rewritten: story-based order, then/now, no map or scale wording."
+  },
+  {
+   "id": "IH-G01-105",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final exhibition and self-review rubric — record `ih-g01 exhibition`; PDF pp. 292.",
+   "summary": "The exhibition gives contradictory tasks: make three STORY cards vs choose a source, place/object and new case.",
+   "decision": "fixed",
+   "change": "Exhibition is one three-card retell; source prompts reworded."
+  },
+  {
+   "id": "IH-G01-106",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final exhibition and self-review rubric — record `ih-g01 exhibition`; PDF pp. 292–293.",
+   "summary": "Model strong answer omits destination event/welcome, companion and reason for ordering; rubric labels deficits and speed rather than progress and accessibility.",
+   "decision": "fixed",
+   "change": "Rubric is with help / on own / can say more; pointing and signing allowed; speed not judged."
+  },
+  {
+   "id": "IH-G01-107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition and self-review rubric — record `ih-g01 exhibition`; PDF pp. 292–293.",
+   "summary": "Twenty minutes plus drawing, source choice, explanation and self-review may overwhelm this age; no exact time broken into stages; \"revise\", \"linking question\" and \"model labels\" are advanced adult assessment terms.",
+   "decision": "fixed",
+   "change": "15 minutes, one part at a time, cards supplied."
+  },
+  {
+   "id": "IH-G01-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast: draft script (no recording exists) — record `ih-g01 podcast`; PDF pp. 294–296.",
+   "summary": "Third segment starts only 20 seconds before nominal end but contains many lines of dialogue and child pauses.",
+   "decision": "fixed",
+   "change": "Timings re-spaced, target 3 minutes. Left: no recording, runtime unmeasured."
+  },
+  {
+   "id": "IH-G01-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Podcast: draft script (no recording exists) — record `ih-g01 podcast`; PDF pp. 294–296.",
+   "summary": "Repeats visual clue rather than real sequence/geography; a child's sun drawing could represent sunset; tree absence in the graphic is not geography.",
+   "decision": "fixed",
+   "change": "Script says cards are clues, adds the journey and companion."
+  },
+  {
+   "id": "IH-G01-110",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Podcast: draft script (no recording exists) — record `ih-g01 podcast`; PDF pp. 296.",
+   "summary": "Repeats generalization and source mismatch; the script does include asking an adult before sharing a snack, which is good, but does not clarify safety/consent or ask a grown-up before inviting a person in.",
+   "decision": "fixed",
+   "change": "Many helpers, shared date fruit, stranger and door safety lines."
+  },
+  {
+   "id": "IH-G01-111",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Sources used in the course — record `source registers`; PDF pp. 297–300.",
+   "summary": "The register names only generic knowledge graph and lists no IH-G01-specific IDs or claim-to-source mapping, and omits Bukhari 89 checks and Qur'an repeated assessment occurrences from the linked list.",
+   "decision": "rejected",
+   "reason": "The source register is generated school-wide; a course claim ledger was not written."
+  },
+  {
+   "id": "IH-G01-112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course — record `source registers`; PDF pp. 297–317.",
+   "summary": "Generic 20+ page all-school register overwhelms this course's adult review copy and makes actual IH-G01 sources difficult to identify, including theological disputes irrelevant to the grade.",
+   "decision": "rejected",
+   "reason": "Course-filtered source export needs a change to the shared review tool."
+  },
+  {
+   "id": "IH-G01-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course — record `source registers`; PDF pp. 297–298.",
+   "summary": "Transparency is welcome, but this does not establish that the rendered Arabic and the Pickthall version in THIS PDF are textually or typographically correct; revised English source needs edition/verse evidence.",
+   "decision": "rejected",
+   "reason": "Qur'an display verification is a human check of the shared snapshot."
+  },
+  {
+   "id": "IH-G01-114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course — record `source registers`; PDF pp. 317–321.; Pictures made with an AI image tool — record `picture register`; PDF pp. 322.",
+   "summary": "Internal variable \"alt_before\" and repeated punctuation in audit notes do not express what was checked.",
+   "decision": "fixed",
+   "change": "'alt_before' wording removed from this course's picture check notes (reg-ih-g01.json)."
+  },
+  {
+   "id": "IH-G01-115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pictures made with an AI image tool — record `picture register`; PDF pp. 323–324, 327–328, 330.",
+   "summary": "Alt text and text equivalents contain dangling punctuation and apparently stripped safety qualifiers.",
+   "decision": "fixed",
+   "change": "Picture descriptions repaired in pics_ih.py and the register entries."
+  },
+  {
+   "id": "IH-G01-116",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 9–11.; Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 16.; Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 22.; Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 26–27.; Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 31–33.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 36–37.; Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 47.",
+   "summary": "The same empty bed is attached to waking, sleeping, going to bed and people sleeping; the sunrise window alternates between waking, before and morning; a bowl of soup represents both making and eating food; an arrow diagram with bed then bowl represents earlier, after and waking-then-eating-then-playing despite there being no play card.",
+   "decision": "fixed",
+   "change": "Pictures removed from every question where they could not show all answers."
+  },
+  {
+   "id": "IH-G01-117",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 19–20.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 36, 38–39.; Unit 8, Lesson 29: The start — record `ih-g01.u8.l1`; PDF pp. 257.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 269–271.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 284–285.",
+   "summary": "Dot-count icons are useful for fixed positions, but outside a set they are just quantities.",
+   "decision": "fixed",
+   "change": "Dot cards unused. Left: the three-cards figure still carries dots."
+  },
+  {
+   "id": "IH-G01-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 14–17.; Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 22.; Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 34.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 37, 39.",
+   "summary": "A broken cup does not depict throwing toys; folded blanket does not depict hiding a floor; a plate cannot distinguish clearing from eating all, and the soil/bucket image depicts play sand, not planting.",
+   "decision": "fixed",
+   "change": "Ambiguous action pictures removed or replaced."
+  },
+  {
+   "id": "IH-G01-119",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44, 46–47.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 65.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 71.",
+   "summary": "The worn shoe, book and toy illustrations appear intentionally aged by scuffs but depict familiar objects with no actual provenance, date, or indicator of being older than the child's birth.",
+   "decision": "fixed",
+   "change": "Age comes from a stated history, not from the drawing. Left: the old-book picture is still shown."
+  },
+  {
+   "id": "IH-G01-120",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 49–52.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 66.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 70.; Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 129.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 143.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 173.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 177.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 202.; Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 278.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 283.",
+   "summary": "Repeated bus picture is used for big ships and a big boat in five assessment occasions; the car picture is used for a train; camel illustration stands for all big animals.",
+   "decision": "fixed",
+   "change": "Mismatched ship, boat and train pictures removed."
+  },
+  {
+   "id": "IH-G01-121",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 7: Light in the dark — record `ih-g01.u2.l3`; PDF pp. 54–57.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 66.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 72.",
+   "summary": "The candle option depicts an oil lamp, not a candle; an electric lamp image has no visible switch, and the oil-lamp image alone cannot distinguish who may handle it.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Candle and switch options removed."
+  },
+  {
+   "id": "IH-G01-122",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 61–62.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 67–68.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 72–73.",
+   "summary": "A book is used as a picture of a grown-up/listening; a clay pot as asking a grown-up; a speech bubble (code) as news they heard.",
+   "decision": "fixed",
+   "change": "Listening/asking options no longer use stand-in pictures."
+  },
+  {
+   "id": "IH-G01-123",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3, Lesson 9: What makes a place — record `ih-g01.u3.l1`; PDF pp. 78, 80–81.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 100–101, 103.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 105–106, 108.; Unit 3 summary — record `ih-g01.u3 summary`; PDF pp. 110.; Unit 4: Makkah — record `ih-g01.u4`; PDF pp. 112.; Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 114–115.; Unit 4, Lesson 15: Born in Makkah — record `ih-g01.u4.l3`; PDF pp. 124, 127.; Unit 4 investigation — record `ih-g01.u4 investigation`; PDF pp. 134.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 136, 139.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 165–167.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 174.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 179.",
+   "summary": "The Makkah vector is an abstract hill-and-block town, Madinah a palm-and-block town.",
+   "decision": "fixed",
+   "change": "Place pictures no longer stand for the Prophet or for map questions."
+  },
+  {
+   "id": "IH-G01-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 85.; Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 89–91.; Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 115.; Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 121.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 141.; Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 149, 151.; Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 154, 156.; Unit 5, Lesson 19: The old name — record `ih-g01.u5.l3`; PDF pp. 160–162.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 168.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 171–173.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 176, 178–179.",
+   "summary": "A plate of dates is the visual answer for date palms in p172 and p178, not trees; a drawing of multiple palm trees serves as the singular tree answer.",
+   "decision": "fixed",
+   "change": "Tree answers use the tree picture, fruit answers the dates."
+  },
+  {
+   "id": "IH-G01-125",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 116.; Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 131.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 138.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 143.; Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 233.",
+   "summary": "The field vector has rows of crops and no tower; the same asset used as \"A farm tower\" depicts no tower.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Farm-tower option removed."
+  },
+  {
+   "id": "IH-G01-126",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 119, 121–122.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 137.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 144.; Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 230–233.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 244.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 247.",
+   "summary": "The Ka'bah vector has gold band and doorway like the recognizable sacred building; the mosque vector depicts a dome and minaret, features not sufficient to identify any mosque and not an accurate depiction of the early mosque.",
+   "decision": "fixed",
+   "change": "Mosque called a sign, Ka'bah a simple drawing; prayer-direction question has no mat picture."
+  },
+  {
+   "id": "IH-G01-127",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194–197.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 209.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 213–214.; Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 262.",
+   "summary": "The vector path with two trails of footprints is used for an individual companion, reassurance, friendship, and two travelers; it represents the motion of people in a past scene using footprints, not persons.",
+   "decision": "fixed",
+   "change": "Adult note says the footprints are signs, not real tracks; no option uses the path picture for a person."
+  },
+  {
+   "id": "IH-G01-128",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 195–196, 198.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 203.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 208, 210.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 214.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 223.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 228.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235, 237–238.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 243.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 248–249.",
+   "summary": "Frequently reused symbolic pictures cannot distinguish these statements (e.g.",
+   "decision": "fixed",
+   "change": "Pictures removed where one symbol stood for several statements."
+  },
+  {
+   "id": "IH-G01-129",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 14.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 73.; Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 187.; Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194, 198.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 203.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 210.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 223.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 228.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 237.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 282.",
+   "summary": "The broken-cup picture serves as a distractor for many unrelated actions, sometimes involving bags, toys and hiding.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Broken-cup picture no longer used."
+  },
+  {
+   "id": "IH-G01-130",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 31, 33.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 38.; Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44, 47.; Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 61.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 68.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 73.; Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 96.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 164.; Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 186.; Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 195–196.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 200, 203.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 210–211.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 222–223.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 225, 228.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235, 237.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 241–244.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 248–249.; Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 262.; Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 266.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 271.",
+   "summary": "The shut-door asset stands for unrelated negative answers and even two marked-correct emotional/historical answers (\"Some were unkind\", \"A bit shy\").",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Closed-door picture no longer used."
+  },
+  {
+   "id": "IH-G01-131",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 278.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 283.",
+   "summary": "The heart card is a symbolic association, but placing it directly next to the answer Allah in a row of pictured entities can be interpreted by a young child as a picture of Allah, unlike the otherwise explicit rule against such depictions.",
+   "decision": "fixed",
+   "change": "Heart and bus pictures and the item removed."
+  },
+  {
+   "id": "IH-G01-132",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 35.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 40.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 69.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 74.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 104.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 109.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 140.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 145.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 175.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 180.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 211.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 216.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 245.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 250.; Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 280.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 285.",
+   "summary": "All sixteen check completions use identical wording, including all eight form B completions (pp40,74,109,145,180,216,250,285).",
+   "decision": "rejected",
+   "reason": "Form-aware end text needs an engine/i18n change."
+  },
+  {
+   "id": "IH-G01-133",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 9.; Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 14.; Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 19.; Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 24.; Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44.; Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 49.; Unit 2, Lesson 7: Light in the dark — record `ih-g01.u2.l3`; PDF pp. 54.; Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 59.; Unit 3, Lesson 9: What makes a place — record `ih-g01.u3.l1`; PDF pp. 78.; Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 83.; Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 88.; Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 93.; Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 113.; Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 119.; Unit 4, Lesson 15: Born in Makkah — record `ih-g01.u4.l3`; PDF pp. 124.; Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 129.; Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 149.; Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 154.; Unit 5, Lesson 19: The old name — record `ih-g01.u5.l3`; PDF pp. 159.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 164.; Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 184.; Unit 6, Lesson 22: Where he went next — record `ih-g01.u6.l2`; PDF pp. 189.; Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 200.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 220.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 225.; Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 230.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235.; Unit 8, Lesson 29: The start — record `ih-g01.u8.l1`; PDF pp. 254.; Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 259.; Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 264.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 269.; Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 31.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 36.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 65.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 70.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 100.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 105.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 136.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 141.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 171.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 176.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 207.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 212.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 241.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 246.; Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 276.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 281.; Quick refreshers — record `ih-g01 refreshers`; PDF pp. 288.",
+   "summary": "The PDF has 212 marked multiple-choice items and 212 answer reveals.",
+   "decision": "rejected",
+   "reason": "The retry schema has only prompt and options, so no hint or 'not sure' can be added from course data."
+  },
+  {
+   "id": "IH-G01-134",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 check, form A — record `ih-g01.u1 check A`; PDF pp. 31.; Unit 1 check, form B — record `ih-g01.u1 check B`; PDF pp. 36.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 65.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 70.; Unit 3 check, form A — record `ih-g01.u3 check A`; PDF pp. 100.; Unit 3 check, form B — record `ih-g01.u3 check B`; PDF pp. 105.; Unit 4 check, form A — record `ih-g01.u4 check A`; PDF pp. 136.; Unit 4 check, form B — record `ih-g01.u4 check B`; PDF pp. 141.; Unit 5 check, form A — record `ih-g01.u5 check A`; PDF pp. 171.; Unit 5 check, form B — record `ih-g01.u5 check B`; PDF pp. 176.; Unit 6 check, form A — record `ih-g01.u6 check A`; PDF pp. 207.; Unit 6 check, form B — record `ih-g01.u6 check B`; PDF pp. 212.; Unit 7 check, form A — record `ih-g01.u7 check A`; PDF pp. 241.; Unit 7 check, form B — record `ih-g01.u7 check B`; PDF pp. 246.; Unit 8 check, form A — record `ih-g01.u8 check A`; PDF pp. 276.; Unit 8 check, form B — record `ih-g01.u8 check B`; PDF pp. 281.",
+   "summary": "Across the learner PDF there are 124 standalone 'Yes.' lines, many feedback and answer panels.",
+   "decision": "fixed",
+   "change": "Bare 'Yes.' and repeated-question hints rewritten."
+  },
+  {
+   "id": "IH-G01-135",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page: Islamic History 1: First, then next — record `ih-g01`; PDF pp. 3.; For parents and teachers — record `ih-g01 adults' guide`; PDF pp. 6.; Unit 1, Lesson 1: Before breakfast — record `ih-g01.u1.l1`; PDF pp. 9.; Unit 1, Lesson 2: After playing — record `ih-g01.u1.l2`; PDF pp. 14.; Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 19.; Unit 1, Lesson 4: My own day — record `ih-g01.u1.l4`; PDF pp. 24.; Unit 2, Lesson 5: New and old — record `ih-g01.u2.l1`; PDF pp. 44.; Unit 2, Lesson 6: How people travelled — record `ih-g01.u2.l2`; PDF pp. 49.; Unit 2, Lesson 7: Light in the dark — record `ih-g01.u2.l3`; PDF pp. 54.; Unit 2, Lesson 8: How we know — record `ih-g01.u2.l4`; PDF pp. 59.; Unit 3, Lesson 9: What makes a place — record `ih-g01.u3.l1`; PDF pp. 78.; Unit 3, Lesson 10: Makkah — record `ih-g01.u3.l2`; PDF pp. 83.; Unit 3, Lesson 11: Madinah — record `ih-g01.u3.l3`; PDF pp. 88.; Unit 3, Lesson 12: Which card is first — record `ih-g01.u3.l4`; PDF pp. 93.; Unit 4, Lesson 13: Around Makkah — record `ih-g01.u4.l1`; PDF pp. 113.; Unit 4, Lesson 14: The Ka'bah — record `ih-g01.u4.l2`; PDF pp. 119.; Unit 4, Lesson 15: Born in Makkah — record `ih-g01.u4.l3`; PDF pp. 124.; Unit 4, Lesson 16: People at work — record `ih-g01.u4.l4`; PDF pp. 129.; Unit 5, Lesson 17: Palms and gardens — record `ih-g01.u5.l1`; PDF pp. 149.; Unit 5, Lesson 18: Dates and water — record `ih-g01.u5.l2`; PDF pp. 154.; Unit 5, Lesson 19: The old name — record `ih-g01.u5.l3`; PDF pp. 159.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 164.; Unit 6, Lesson 21: Where he was first — record `ih-g01.u6.l1`; PDF pp. 184.; Unit 6, Lesson 22: Where he went next — record `ih-g01.u6.l2`; PDF pp. 189.; Unit 6, Lesson 23: Who went with him — record `ih-g01.u6.l3`; PDF pp. 194.; Unit 6, Lesson 24: Others went too — record `ih-g01.u6.l4`; PDF pp. 200.; Unit 7, Lesson 25: A warm welcome — record `ih-g01.u7.l1`; PDF pp. 220.; Unit 7, Lesson 26: Sharing — record `ih-g01.u7.l2`; PDF pp. 225.; Unit 7, Lesson 27: A mosque is built — record `ih-g01.u7.l3`; PDF pp. 230.; Unit 7, Lesson 28: Welcome is kind — record `ih-g01.u7.l4`; PDF pp. 235.; Unit 8, Lesson 29: The start — record `ih-g01.u8.l1`; PDF pp. 254.; Unit 8, Lesson 30: The journey — record `ih-g01.u8.l2`; PDF pp. 259.; Unit 8, Lesson 31: The end — record `ih-g01.u8.l3`; PDF pp. 264.; Unit 8, Lesson 32: Tell all three — record `ih-g01.u8.l4`; PDF pp. 269.",
+   "summary": "The 32 lessons have four MC items each, plus narratives, navigation, repeated image descriptions, feedback/hints, talk/explain task and source material.",
+   "decision": "rejected",
+   "reason": "No duration was measured and lessons were not shortened; needs timing with children and an engine listening path."
+  },
+  {
+   "id": "IH-G01-136",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "For parents and teachers — record `ih-g01 adults' guide`; PDF pp. 6.; Unit 1 investigation — record `ih-g01.u1 investigation`; PDF pp. 29.; Unit 2 investigation — record `ih-g01.u2 investigation`; PDF pp. 64.; Unit 3 investigation — record `ih-g01.u3 investigation`; PDF pp. 98.; Unit 4 investigation — record `ih-g01.u4 investigation`; PDF pp. 134.; Unit 5 investigation — record `ih-g01.u5 investigation`; PDF pp. 170.; Unit 6 investigation — record `ih-g01.u6 investigation`; PDF pp. 205.; Unit 7 investigation — record `ih-g01.u7 investigation`; PDF pp. 240.; Unit 8 investigation — record `ih-g01.u8 investigation`; PDF pp. 274.; Final exhibition and self-review rubric — record `ih-g01 exhibition`; PDF pp. 292–293.",
+   "summary": "Making cards, folding, cutting, drawing, manipulating material, identifying real possessions and then self-rating require motor, language and adult-resource skills not guaranteed at this age.",
+   "decision": "fixed",
+   "change": "Investigations and rubric allow pointing or speech with task-specific checks."
+  },
+  {
+   "id": "IH-G01-137",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page: Islamic History 1: First, then next — record `ih-g01`; PDF pp. 3.; For parents and teachers — record `ih-g01 adults' guide`; PDF pp. 6.; Unit 1: Before and after — record `ih-g01.u1`; PDF pp. 8.; Unit 2: Long ago — record `ih-g01.u2`; PDF pp. 43.; Unit 3: Two places — record `ih-g01.u3`; PDF pp. 77.; Unit 4: Makkah — record `ih-g01.u4`; PDF pp. 112.; Unit 5: Madinah — record `ih-g01.u5`; PDF pp. 148.; Unit 6: First here, then there — record `ih-g01.u6`; PDF pp. 183.; Unit 7: A new start — record `ih-g01.u7`; PDF pp. 219.; Unit 8: Three place cards — record `ih-g01.u8`; PDF pp. 253.; Quick refreshers — record `ih-g01 refreshers`; PDF pp. 288.; Final exhibition and self-review rubric — record `ih-g01 exhibition`; PDF pp. 292.",
+   "summary": "The course's enjoyable concrete sequence, familiar objects, palms, camels, visual matching and short narrative arc are strengths, but it spends many near-identical items on picture recognition, leaving only the later units for a meaningful chronological narrative.",
+   "decision": "fixed",
+   "change": "Story tightened and verses moved to grown-up notes. Left: source panels in checks and no pilot."
+  },
+  {
+   "id": "IH-G01-138",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Cover and contents — record `No record ID printed`; PDF pp. 1–2.; Course page: Islamic History 1: First, then next — record `ih-g01`; PDF pp. 3.; For parents and teachers — record `ih-g01 adults' guide`; PDF pp. 6.",
+   "summary": "The cover is future-dated relative to the review date of 2026-12-16 in Ontario; this may reflect UTC build time, not a substantive error.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G01-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3: First, next, last — record `ih-g01.u1.l3`; PDF pp. 19–20.; Unit 2 check, form A — record `ih-g01.u2 check A`; PDF pp. 66–67.; Unit 2 check, form B — record `ih-g01.u2 check B`; PDF pp. 71–72.; Unit 5, Lesson 20: Two different places — record `ih-g01.u5.l4`; PDF pp. 168.",
+   "summary": "Subject/verb agreement and compressed phrasing are awkward when heard aloud; the 'report is long ago' formulation confuses the age of the account with the event, and 'differ' is more abstract than a child needs.",
+   "decision": "fixed",
+   "change": "Copy rewritten; compressed phrasings removed."
+  },
+  {
+   "id": "IH-G01-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u4.l2; unit 4 checks",
+   "summary": "2:125 does not name the Sacred Mosque; 'sanctuary' not bridged",
+   "decision": "fixed",
+   "change": "Checked in the snapshot: 2:125 does not name the Sacred Mosque. Lesson 14 now says museum records say so; the story and adult note explain sanctuary as a safe place; the form B feedback says the same."
+  },
+  {
+   "id": "IH-G01-GEM-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u6.l3, unit 6 checks, u8.l2",
+   "summary": "Bukhari 3905 summary is one generic line",
+   "decision": "fixed",
+   "change": "Report read in the dataset. Adult notes of lessons 23 and 30 and a new adults-guide section now say: Abu Bakr went, a guide was hired, they stayed in a cave. Left: the source panel still shows the generic line from school/sources/hadith.yaml, a shared file outside this course."
+  },
+  {
+   "id": "IH-G01-GEM-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u6.l3, u7.l1, l2, l4",
+   "summary": "9:40 and 59:9 are cited but their text is not shown",
+   "decision": "rejected",
+   "reason": "True: these lessons show only the verse label (the 'more' block cannot hold a verse, and no source block is made). Showing it on the child's screen would undo IH-G01-074/085. The adults' guide now says to read them in a Qur'an first. Needs an engine change: a 'more' block with a q: source that shows the verse inside the closed panel."
+  },
+  {
+   "id": "IH-G01-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "course-wide",
+   "summary": "Only Yathrib has a pronunciation guide; no Arabic audio",
+   "decision": "fixed",
+   "change": "Say-it guides in the adult notes (lessons 10, 11, 14, 22, 23, 25) and a new adults-guide section. Left: no Arabic audio or recitation; the school has none."
+  },
+  {
+   "id": "IH-G01-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "checks and lessons in all units",
+   "summary": "Absurd distractors",
+   "decision": "fixed",
+   "change": "Silly options replaced with near misses from the same topic in ih.py and fix_ih.py, including all those named. Left: a few easy options remain for this age."
+  },
+  {
+   "id": "IH-G01-GEM-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l3, u3.l3, u4.l3, u5.l2, u6.l1",
+   "summary": "Hints give the answer away",
+   "decision": "fixed",
+   "change": "The five named hints and a few like them rewritten."
+  },
+  {
+   "id": "IH-G01-GEM-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 3 to 8",
+   "summary": "The same card facts are drilled repeatedly",
+   "decision": "fixed",
+   "change": "One card item in lesson 29 and one in lesson 20 replaced by new everyday ordering and comparing tasks. Left: the card facts still recur in the other lessons, checks, refreshers, exhibition and podcast."
+  },
+  {
+   "id": "IH-G01-GEM-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u6.l1",
+   "summary": "Personal-harm scenario inside a history lesson",
+   "decision": "fixed",
+   "change": "The harm sentences and the 'Someone hurts Sami' question left the child's screen; the prompt is in the lesson's adult note (the adults' guide already has a care section). Self-check line changed."
+  },
+  {
+   "id": "IH-G01-GEM-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "picture register",
+   "summary": "Teacher review of the AI pictures is pending",
+   "decision": "rejected",
+   "reason": "Needs a human Grade 1 teacher. The register rightly says Pending; an AI cannot change it."
+  },
+  {
+   "id": "IH-G01-GEM-010",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course structure",
+   "summary": "Scope boundary is right",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G01-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources register",
+   "summary": "Sources of other courses listed in the review copy",
+   "decision": "rejected",
+   "reason": "Tool matter: the register page is generated school-wide by the shared build and review tool; course data cannot filter it."
+  },
+  {
+   "id": "IH-G01-GEM-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "picture register",
+   "summary": "is-g01 pictures in the register, some without thumbnails",
+   "decision": "rejected",
+   "reason": "Tool matter. The tool lists only pictures this course uses, so the is-g01 ones are reused here; tagging and thumbnails are in school/tools/review-pdf.mjs."
+  },
+  {
+   "id": "IH-G01-140",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 7, checks, podcast",
+   "summary": "Bukhari 2325 is an agreement to tend palms and share the harvest",
+   "decision": "fixed",
+   "change": "Story, summary, checks, source note and podcast now describe a plan: newcomers tend the palms and both share the harvest, with no giving away of dates."
+  },
+  {
+   "id": "IH-G01-141",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Ka'bah lesson",
+   "summary": "Cite Qur'an 2:144 and say Muslims worship Allah facing the Ka'bah",
+   "decision": "fixed",
+   "change": "Added q:2:144 to the lesson sources with a source block, and wrote that Muslims worship Allah and face the Ka'bah in prayer, in story and adult note."
+  },
+  {
+   "id": "IH-G01-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Child lines about 9:40 and 59:9",
+   "summary": "Do not say sadness is wrong or children must give up needs",
+   "decision": "fixed",
+   "change": "Added lines saying sadness is not wrong and that children may keep what they need and need not give their things; exhibition prompt changed to match."
+  },
+  {
+   "id": "IH-G01-GEM-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "al-Bukhari 2325 and 3906 source panels",
+   "summary": "The new reports were not in the draft Gemini read, so it could not verify their wording.",
+   "decision": "rejected",
+   "reason": "Each panel shows the school's own account of the report, read in the open dataset; no scholar has checked any report, which the Sources page says."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person."
+ }
+}

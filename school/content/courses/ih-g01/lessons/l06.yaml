@@ -1,0 +1,151 @@
+id: ih-g01.u2.l2
+unit: ih-g01.u2
+number: 6
+slug: how-people-travelled
+title: How people travelled
+question: How did people travel very long ago?
+outcome:
+  id: ih-g01.u2.o2
+  can: point to walking and camels
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: camel
+    term: camel
+    plain: a humped animal that people can ride
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A camel stands on the sand.
+      - type: figure
+        asset: ih-g01-camel
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which could carry a person very long ago?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. People could ride camels then.
+            picture: ih-g01-camel
+          - id: a-bus
+            text: A bus
+            feedback: There were no buses yet.
+            picture: is-g01-bus
+          - id: a-car
+            text: A car
+            feedback: There were no cars yet.
+            picture: ih-g01-car
+        unsure: Which has long legs?
+        hint: Which one is an animal?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Very long ago, there were no cars. There were no buses. In Arabia, people walked. Some rode camels. A camel has a hump and long legs. We still walk today. Some people still ride camels too.
+      - type: gloss
+        term: camel
+      - type: text
+        text: Old stories tell of journeys on camels.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Maya thinks
+        setup: Maya looks at two pictures.
+        moves:
+          - label: Then
+            text: Very long ago, no buses came.
+          - label: Both
+            text: People walk then and now.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which way came much later?
+        options:
+          - id: riding-a-bus
+            text: Riding a bus
+            correct: true
+            feedback: Yes. Buses came much later.
+            picture: is-g01-bus
+          - id: walking
+            text: Walking
+            feedback: People walked very long ago too.
+            picture: ih-g01-sandals-path
+          - id: riding-a-camel
+            text: Riding a camel
+            feedback: People rode camels very long ago.
+            picture: ih-g01-camel
+        unsure: Which is made with an engine?
+        hint: Which one has wheels?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which animal could carry bags on sand?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. A camel can carry bags.
+            picture: ih-g01-camel
+          - id: a-small-cat
+            text: A small cat
+            feedback: A cat is too small for bags.
+            picture: is-g01-cat-bowl
+          - id: a-boat
+            text: A boat
+            feedback: A boat cannot go over sand.
+            picture: ih-g01-boat
+        unsure: Which one is very big?
+        hint: Think of a dry, sandy land.
+        retry:
+          prompt: Which is a way to travel very long ago?
+          options:
+            - id: on-foot
+              text: On foot
+              correct: true
+              feedback: Yes. People walked.
+              picture: ih-g01-sandals-path
+            - id: by-car
+              text: By car
+              feedback: Cars came much later.
+              picture: ih-g01-car
+            - id: by-bus
+              text: By bus
+              feedback: Buses came much later.
+              picture: is-g01-bus
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a camel, or move like one.
+        criteria:
+          - I pointed to a camel.
+          - I named one way to travel.
+recall:
+  - id: ih-g01.u2.l2.r1
+    q: What could carry people long ago?
+    a: Camels.
+  - id: ih-g01.u2.l2.r2
+    q: How else did people travel?
+    a: They walked.
+paper:
+  title: On paper
+  text: Draw a camel on sand.
+band: 1-2
+adult_note: Talk about how you travel today. We still walk and ride.

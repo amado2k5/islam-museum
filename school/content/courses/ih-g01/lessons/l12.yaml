@@ -1,0 +1,148 @@
+id: ih-g01.u3.l4
+unit: ih-g01.u3
+number: 12
+slug: which-card-first
+title: Which city came first
+question: Where did the move begin?
+outcome:
+  id: ih-g01.u3.o4
+  can: say Makkah first, then Madinah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: born
+    term: born
+    plain: came into the world as a baby
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two cards wait on the table.
+      - type: figure
+        asset: ih-g01-two-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A move begins at home. What comes first?
+        options:
+          - id: the-old-home
+            text: The old home
+            correct: true
+            feedback: Yes. A move starts at the old home.
+          - id: the-new-home
+            text: The new home
+            feedback: The new home comes after.
+          - id: unpacking-there
+            text: Unpacking there
+            feedback: Unpacking comes at the end.
+        unsure: Where are you before you move?
+        hint: Think of moving house.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Muslims believe Prophet Muhammad is Allah's messenger. He was born in Makkah. Later he moved to Madinah. In this story, Makkah comes first. Then comes Madinah. Say: first Makkah, then Madinah."
+      - type: gloss
+        term: born
+      - type: text
+        text: Museum records tell of the move to Madinah.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Rami orders
+        setup: Rami tells of the move.
+        moves:
+          - label: First
+            text: He puts down the Makkah card.
+          - label: Then
+            text: He puts the Madinah card next.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: In this move, which city came first?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes. The move began in Makkah.
+            picture: ih-g01-card-makkah
+          - id: madinah
+            text: Madinah
+            feedback: The move ended in Madinah.
+            picture: ih-g01-card-madinah
+          - id: neither-city
+            text: Neither city
+            feedback: The path joins the two cities.
+            picture: ih-g01-card-journey
+        unsure: Which card has hills?
+        hint: Where was he born?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where did Prophet Muhammad move to?
+        options:
+          - id: madinah
+            text: Madinah
+            correct: true
+            feedback: Yes. He moved to Madinah.
+            picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: He moved away from Makkah.
+            picture: ih-g01-card-makkah
+          - id: the-sea
+            text: The sea
+            feedback: His new home was not the sea.
+            picture: ih-g01-boat
+        unsure: Which card came second?
+        hint: Think of palm trees.
+        retry:
+          prompt: Lina puts Madinah first. What can help?
+          options:
+            - id: put-makkah-first
+              text: Put Makkah first
+              correct: true
+              feedback: Yes. The move began in Makkah.
+              picture: ih-g01-card-makkah
+            - id: keep-it-so
+              text: Keep it so
+              feedback: In this story, Madinah comes second.
+              picture: ih-g01-card-madinah
+            - id: use-the-sea-card
+              text: Use the sea card
+              feedback: The story has no sea card.
+              picture: ih-g01-boat
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put two cards in order and tell.
+        criteria:
+          - I put Makkah first.
+          - I put Madinah next.
+recall:
+  - id: ih-g01.u3.l4.r1
+    q: Where did the move begin?
+    a: In Makkah.
+  - id: ih-g01.u3.l4.r2
+    q: Where did it end?
+    a: In Madinah.
+paper:
+  title: On paper
+  text: Draw Makkah, an arrow, then Madinah.
+band: 1-2
+adult_note: Prophet Muhammad is Allah's messenger to Muslims. We never draw him.
