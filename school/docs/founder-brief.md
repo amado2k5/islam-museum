@@ -3,6 +3,15 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Arabic 9, 16 December 2026
+
+`ar-g09` ("Verb families and linked accounts", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No Arabic teacher has read it, and one should before learners
+rely on it: many verb forms are worked out from Thatcher's patterns, many nouns and the letter phrases come from the
+AI writer's general knowledge (each word list entry says which), and the last three changes were not shown to a
+reviewer again. It goes live only at your next school deploy.
+
 ## Qur'an 9, 16 December 2026
 
 `qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:

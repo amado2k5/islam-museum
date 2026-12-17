@@ -98,12 +98,12 @@ investigation:
             options:
               - { id: five, text: "{w:taallama}", correct: true, feedback: "Yes. The learner gains the knowledge." }
               - { id: two, text: "{w:allama}", feedback: "This means taught someone else." }
-              - { id: six, text: "{w:takaataba}", feedback: "This means wrote to one another." }
+              - { id: six, text: "{w:takaataba}", feedback: "This is the form of writing to one another." }
         - type: teachback
           id: inv-captions
           prompt: "Write three captions in Latin letters: one with a form V verb, one with form VI, and one present caption. Add plain English under each."
           model: |
-            V: {w:u3-s-tasallama} English: Karim received the letter. Added: ta- and a doubled l. VI: {w:u3-s-takaataba} English: The two friends wrote to one another. Added: ta- and a long ā. Present: {w:u3-s-yataallamu} English: The children learn drawing. Added: ya-, before ta- and a doubled l. Compare yours with these; the page cannot check your own Arabic.
+            V: {w:u3-s-tasallama} English: Karim received the letter. Added: ta- and a doubled l. VI: {w:u3-s-takaataba} English: The two friends wrote to each other. Added: ta- and a long ā. Present: {w:u3-s-yataallamu} English: The children learn drawing. Added: ya-, before ta- and a doubled l. Compare yours with these; the page cannot check your own Arabic.
           criteria:
             - "One caption has a verb with ta- and a doubled letter."
             - "One caption has a shared action with a long ā."
@@ -250,4 +250,4 @@ checks:
           - { id: d, text: "Two friends chat with each other.", category: six, feedback: "The talk is shared." }
         hint: "Ask whether two sides act on each other."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }

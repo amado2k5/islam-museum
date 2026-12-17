@@ -9,7 +9,7 @@ outcome:
   can: "read a form VI verb as people acting on one another, and tell it from forms III and V"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
 terms:
   - { id: subject, term: subject, plain: "the word or words for who does the action" }
   - { id: another, term: one another, plain: "each one does it, and each one receives it" }
@@ -139,7 +139,7 @@ steps:
 
 recall:
   - { id: ar-g09.u3.l10.r1, q: "What is the shape of a form VI verb in the past?", a: "ta- in front and a long ā after the first root letter: tafāʿala." }
-  - { id: ar-g09.u3.l10.r2, q: "What does {w:takaataba} say that {w:kaataba} does not?", a: "That the writing goes both ways. The verb is singular; the plural form, for they, ends in -ū." }
+  - { id: ar-g09.u3.l10.r2, q: "What does {w:takaataba} say that {w:kaataba} does not?", a: "That the writing goes both ways. The verb is singular; the plural for a group of men, or a mixed group, ends in -ū." }
 
 paper:
   title: Without a screen

@@ -150,6 +150,13 @@ are the museum's frozen Tanzil records; no recording is used and no picture of a
   editions and restated; no editor's note, translation or verbatim passage is reproduced.
 - **Museum records:** facts on theology, pasture reserves and endowments, CC0.
 
+## Arabic 9 (`ar-g09`), 16 December 2026
+
+Grammar restated from G. W. Thatcher, Arabic Grammar of the Written Language (1911), marked by the Internet Archive as not
+in copyright. Words and sentences written by an AI; news items and letters are invented. Verse words from the frozen
+Tanzil records with Pickthall 1930. 8 diagrams written as SVG code by an AI system; none shows a person. No recording
+exists. This is not legal advice.
+
 ## Qur'an 9 (`qr-g09`), 16 December 2026
 
 Verses of surah Yusuf from the frozen Tanzil records, shown unchanged, with Pickthall's English of 1930 (seven places in

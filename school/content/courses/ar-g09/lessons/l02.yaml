@@ -9,7 +9,7 @@ outcome:
   can: recognise form II by its doubled middle root letter and say what it often does to the meaning
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
 terms:
   - { id: form-ii, term: form II, plain: "a verb shape that doubles the middle letter of the root" }
   - { id: double, term: doubled letter, plain: "a consonant held longer: one Arabic letter with a small sign, shadda, and two Latin letters" }
@@ -43,7 +43,7 @@ steps:
     blocks:
       - type: text
         text: |
-          **Form II** takes the root letters, usually three, and doubles the middle one. Arabic writes that letter once, with a shadda sign above it. Latin letters write it twice: kas-sa-ra. Its pattern is written faʿʿala, using f, ʿ and l to stand for the three root letters.
+          **Form II**, for the three-letter roots studied in this course, doubles the second root letter. Arabic writes that letter once, with a shadda sign above it. Latin letters write it twice: kas-sa-ra. Its pattern is written faʿʿala, using f, ʿ and l to stand for the three root letters.
       - type: gloss
         term: form-ii
       - type: gloss

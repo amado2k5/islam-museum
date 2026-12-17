@@ -9,7 +9,7 @@ outcome:
   can: separate what happened from what someone said, and keep an opinion marked as the speaker's
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
 terms:
   - { id: said, term: reported words, plain: "words or ideas that the news says a person spoke" }
   - { id: opinion, term: opinion, plain: "what a person thinks, which others may not share" }
@@ -150,4 +150,4 @@ paper:
 explore:
   - title: Spot the added word
     text: "Write one faithful report of Huda's line, then one with an added word of your own. Circle the added word."
-    answer: "Faithful: Huda said the best thing is the big map. An added word could be 'everyone' or 'clearly'."
+    answer: "Faithful: Huda said the best thing is the big map. With an added word: Huda said the best thing is clearly the big map. The added word to circle is clearly."

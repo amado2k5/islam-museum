@@ -578,3 +578,9 @@ D-11 — Inconsistent Hudā spelling carried over into Unit 8: In Unit 8, Lesson
 ar-g09-part4-first.pdf
 
 Final Verdict: Course ar-g09 is not approved. Please send the remaining pages of Part 4 when ready to complete the audit.
+
+## Confirmation of the changed points (same chat)
+
+Summarised from the reviewer's later answer, given on a list of the changes without a new PDF.
+
+It accepted all 15 listed findings and the note that the quoted misspellings are not in the course files, and reported no new problem of medium severity or worse.

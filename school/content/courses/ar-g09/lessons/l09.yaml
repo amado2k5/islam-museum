@@ -9,7 +9,7 @@ outcome:
   can: "recognise a form V verb and say how it usually turns a form II action back on the doer"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
 terms:
   - { id: root, term: root, plain: "the letters, usually three, that a family of words is built on" }
   - { id: form, term: form, plain: "a pattern that builds one kind of verb from a root" }

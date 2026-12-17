@@ -894,3 +894,13 @@ This supplementary review does not constitute independent verification of every 
 
 The visual review is complete. I am not approving the course.
 
+
+## Confirmation of the changed points (same chat)
+
+Summarised from the reviewer's two later answers in the same chat.
+
+First confirmation, with the revised PDF (385 pages): it accepted all four high findings and most medium ones, and left seven open: C-M01, C-M02, C-M09, C-M12, C-M21, C-M29 and C-M30. It compared the text of all pages and inspected 62 page images.
+
+Second confirmation, after those seven were changed (387 pages, 29 page images inspected): it accepted C-M01, C-M09, C-M12, C-M29 and C-M30. It held C-M02 (one picture description still said "they wrote", and the plural ending needed "for a masculine or mixed group") and C-M21 (lesson 24's model gave only one of two reports), and reported one new medium point, R3-M01: the line on form II should speak of three-letter roots and the second root letter. It said this was not approval.
+
+After the second confirmation the signing AI made those three changes in the reviewer's own terms. The reviewer was not shown them again.
