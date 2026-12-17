@@ -6,7 +6,7 @@ title: The word for the
 question: How do you say a thing with al-?
 outcome:
   id: ar-g05.u1.o3
-  can: read a noun with al- and hear whether the l is heard or joined
+  can: read a noun with al- and tell whether the l is heard or joined
 minutes: 10
 terms:
   - { id: article, term: al-, plain: "the Arabic word for the, joined to the front of a noun" }
@@ -31,7 +31,7 @@ steps:
           - { id: join, text: "The l may not be heard.", correct: true, feedback: "Yes. With some letters the l joins the next sound." }
           - { id: gone, text: "The whole al- is left out.", feedback: "The al- is still written. Only part of its sound changes." }
           - { id: same, text: "Nothing can ever change.", feedback: "A fair guess. But some letters do change the sound." }
-        unsure: "Think about saying a word quickly."
+        unsure: "Think about two sounds that sit side by side."
         hint: "Which part of al- might run into the next sound?"
   - id: read
     title: Join al- to a noun
@@ -41,12 +41,14 @@ steps:
         text: |
           Arabic has a little word for the. It is al-. It joins the front of the noun, so the two are written as one word.
 
-          With some letters you hear the l. Those are moon letters. With other letters the l joins the next sound. Those are sun letters. You write al- in both cases.
+          With some letters you hear the l. Those are moon letters. With other letters the l joins the next sound. Those are sun letters. That letter is then said doubled, not louder. You write al- in both cases.
 
-          In Latin letters this course shows the change. So the sun word begins ash, not al.
+          The Arabic marks help you. A moon word has a small circle on the l. A sun word has a w-shaped mark on the letter after the l.
+
+          Sun letters you will meet include sh, ṣ, ṭ and n. The Latin letters show the change: ash, aṣ, aṭ or an.
       - type: text
         text: |
-          Try the two words aloud: the sun and the moon. Listen to the first sounds.
+          Look at the Arabic for the sun and the moon below. Find the small circle and the w-shaped mark.
       - type: gloss
         term: article
       - type: gloss
@@ -63,7 +65,7 @@ steps:
         setup: "Lina wants to say the house. A house is {w:bayt}."
         moves:
           - { label: Add, text: "Put al- in front. The word becomes {w:al-bayt}." }
-          - { label: Listen, text: "b is a moon letter, so you hear the l." }
+          - { label: Sound, text: "b is a moon letter, so you hear the l." }
           - { label: Look, text: "The ending changes too. You do not need to learn it here." }
       - type: more
         title: Where this comes from
@@ -88,7 +90,7 @@ steps:
           - { id: s2, text: "{w:ash-shams}", category: joined, feedback: "The l joins the sh. It means the sun." }
           - { id: s3, text: "{w:al-bab}", category: heard, feedback: "You hear al before the b. It means the door." }
           - { id: s4, text: "{w:al-bayt}", category: heard, feedback: "You hear al before the b. It means the house." }
-        hint: "Read the Latin letters and look for the l."
+        hint: "In the Arabic, find the small circle or the w-shaped mark."
   - id: use
     title: A new card
     minutes: 3
@@ -128,10 +130,10 @@ steps:
           - "The moon label begins al."
 recall:
   - { id: ar-g05.u1.l3.r1, q: "What does al- mean?", a: "It means the. It joins the front of a noun." }
-  - { id: ar-g05.u1.l3.r2, q: "What happens to the l before a sun letter?", a: "It is not heard, and the sun letter is said more strongly." }
+  - { id: ar-g05.u1.l3.r2, q: "What happens to the l before a sun letter?", a: "It is not heard, and the sun letter is said doubled." }
 paper:
   title: Without a screen
   text: |
     Draw a sun and a moon on a sheet. Under the sun write ash-shamsu. Under the moon write al-qamaru. Draw a small arrow where the l joins the next sound.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

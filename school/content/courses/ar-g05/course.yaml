@@ -8,19 +8,16 @@ status: pilot
 language: en
 edition: 2026.12-ai.1
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 headline: Can you describe a made-up yesterday in Arabic?
 lede: Say what a thing is, who someone is and where things are. Then tell what a made-up child did yesterday, in
   four short sentences.
 about: |
-  Eight short units, each built around one question. You start with this is, then the thing is, who and where. Next come past verbs: he did, she did and I did. At the end you tell a made-up child's day in order.
+  Eight short units, each built around one question. You start with this is, then the thing is, who and where. Next come past verbs: he did, she did and I did. At the end you tell a made-up child's day in order. Later units use words from earlier ones. Take the units in number order the first time. For revision, any order is fine. If you know hādhā and hādhihi, the two words for this, use the first lessons to review.
 
-  Every Arabic word comes with its Latin letters and its meaning. You can follow even if you cannot read the script yet. Each lesson takes about ten minutes. You read, look at a picture, choose a reason and make something on paper.
+  Each word you learn comes with its Latin letters and meaning. A line, as in ā, makes a vowel longer. A dot under a letter, and the marks ʿ and ʾ, show sounds that English spelling lacks. Latin letters cannot replace hearing Arabic. Each lesson is planned for about ten minutes.
 
-  There is no recording and the course cannot hear you. You need a teacher or a fluent speaker to hear how the words sound. No Arabic teacher has checked this course.
+  There is no recording. The Listen button uses an English voice, so it cannot say Arabic correctly. A teacher or fluent speaker is needed for sound. Saying words aloud is optional. For help, ask a parent, carer, teacher or an adult they know. You need not contact anyone online or send a recording. No Arabic teacher has checked this course.
 perspective: The course teaches from within mainstream Sunni Islam, as the museum does, and says so. Arabic is spoken
   by people of many faiths and none. A verse of the Qur'an is shown whole with its English meaning.
 time: Each unit has four lessons of about 10 minutes, one thing to make and a short check. Eight units and a 30-minute

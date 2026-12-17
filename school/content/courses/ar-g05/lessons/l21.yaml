@@ -9,7 +9,7 @@ outcome:
   can: say that I did something by using the ending -tu
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
 - {id: speaker, term: speaker, plain: the person who is talking}
 sources:
@@ -21,21 +21,21 @@ steps:
   blocks:
   - type: story
     text: |
-      Zayd is a made-up boy. He finished a book. Now he wants to say, in his own voice, that he did it.
+      Zayd is a made-up boy. He has just finished writing in his notebook. Now he wants to say, in his own voice, that he did it.
   - type: figure
     asset: ar-g05-pic-desk
   - type: choice
     id: guess
     evidence: predict
-    prompt: The word for he read is qaraʾa. What do you guess Zayd changes to say I read?
+    prompt: The word for he wrote is kataba. What do you guess Zayd changes to say I wrote?
     options:
     - id: end
       text: The ending of the verb.
       correct: true
       feedback: Yes. The ending shows who did it.
     - id: start
-      text: The name of the book.
-      feedback: The book stays the same. The verb tells who read.
+      text: The word for notebook.
+      feedback: The notebook stays the same. The verb tells who wrote.
     - id: none
       text: Nothing at all.
       feedback: The he word cannot speak about the speaker.
@@ -49,7 +49,7 @@ steps:
     term: speaker
   - type: text
     text: |
-      When the *speaker* did the action, the past verb ends in -tu. Take off the last -a from the he word. Put -tu there.
+      When the *speaker* did the action, the past verb ends in -tu. For the verbs here, swap the last -a of the he word for -tu.
 
       A girl uses -tu about herself too. The ending does not change for a girl or a boy.
   - type: words
@@ -83,7 +83,7 @@ steps:
       Use -tu only when the speaker is talking about what the speaker did.
   - type: more
     title: Where this comes from
-    text: Thatcher's grammar of 1911, page 62, prints kataba, katabtu and their meanings.
+    text: Thatcher's grammar of 1911, page 62, prints kataba, katabtu and their meanings. Some verbs, such as he slept, change inside too. This lesson does not build those.
     source: w:thatcher-arabic-grammar
 - id: try
   title: Listen for the speaker

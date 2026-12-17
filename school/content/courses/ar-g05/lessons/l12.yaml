@@ -9,7 +9,7 @@ outcome:
   can: introduce a made-up child in two sentences
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
   - { id: introduce, term: introduce, plain: "to tell others who someone is" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -48,9 +48,9 @@ steps:
         text: |
           First, point to the person and say the name. For a boy, use {w:hadha}. {w:s-this-zayd}. It means this is Zayd.
 
-          For a girl, use {w:hadhihi}. You can say {w:hadhihi} {w:hind}, this is Hind.
+          For a girl, use {w:hadhihi}. You can say {w:s-this-hind}, this is Hind.
 
-          Next, say what the person is. For Zayd: {w:huwa} {w:tilmidh}. For Hind: {w:hiya} {w:tilmidha}.
+          Next, say what the person is. For Zayd: {w:s-huwa-pupil}. For Hind: {w:s-hiya-pupil}.
 
           Keep one person in both sentences. If you start with a boy, stay with the boy words.
       - type: figure
@@ -62,8 +62,8 @@ steps:
         title: A worked example
         setup: "You introduce a made-up girl called Hind."
         moves:
-          - { label: Point and name, text: "{w:hadhihi} {w:hind}." }
-          - { label: Say what she is, text: "{w:hiya} {w:tilmidha}." }
+          - { label: Point and name, text: "{w:s-this-hind}." }
+          - { label: Say what she is, text: "{w:s-hiya-pupil}." }
           - { label: Check, text: "Both lines use the words for a girl." }
 
       - type: more
@@ -106,32 +106,32 @@ steps:
     blocks:
       - type: story
         text: |
-          A made-up girl named Hind joins a made-up art club. Her teacher is a woman. Now you introduce the teacher, not Hind.
+          A made-up art club has a new teacher. She is a woman, and her made-up name is Hind.
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Which pair of sentences introduces the teacher?"
+        prompt: "Which pair of sentences introduces the teacher, name first?"
         options:
-          - { id: ok, text: "{w:hadhihi} {w:muallima}. {w:hiya} {w:muallima}.", correct: true, feedback: "Yes. Both lines use the words for a woman." }
-          - { id: m, text: "{w:hadha} {w:muallim}. {w:huwa} {w:muallim}.", feedback: "These words are for a man. The teacher is a woman." }
-          - { id: mix, text: "{w:hadhihi} {w:muallima}. {w:huwa} {w:muallim}.", feedback: "The second line changes to a man. Keep one person in both lines." }
+          - { id: ok, text: "{w:s-this-hind}. {w:s-hiya}.", correct: true, feedback: "Yes. Both lines use the words for a woman." }
+          - { id: m, text: "{w:s-this-zayd}. {w:s-huwa}.", feedback: "These words are for a man. The teacher is a woman." }
+          - { id: mix, text: "{w:s-this-hind}. {w:s-huwa}.", feedback: "The second line changes to a man. Keep one person in both lines." }
         reason:
           prompt: "Why does that pair fit?"
           options:
             - { id: same, text: "Both sentences speak of one woman.", correct: true, feedback: "Yes. One person, one set of words." }
-            - { id: name, text: "An introduction must always use the word Hind.", feedback: "The teacher is not Hind. The words follow the person you introduce." }
+            - { id: name, text: "An introduction must always use the name Hind.", feedback: "Any made-up name can be used. The words follow the person you introduce." }
             - { id: art, text: "An art club needs feminine words for everything.", feedback: "The club does not choose the words. The person does." }
         unsure: "Who is being introduced? Check each line against her."
         hint: "Both lines must speak of the same person."
         retry:
-          prompt: "Another one. A man teaches the club. Which pair introduces him?"
+          prompt: "Another one. Now a man teaches the club. His made-up name is Zayd. Which pair introduces him?"
           options:
-            - { id: ok, text: "{w:hadha} {w:muallim}. {w:huwa} {w:muallim}.", correct: true, feedback: "Yes. Both lines use the words for a man." }
-            - { id: f, text: "{w:hadhihi} {w:muallima}. {w:hiya} {w:muallima}.", feedback: "These words are for a woman." }
-            - { id: mix, text: "{w:hadha} {w:muallim}. {w:hiya} {w:muallima}.", feedback: "The second line changes to a woman. Keep one person." }
+            - { id: ok, text: "{w:s-this-zayd}. {w:s-huwa}.", correct: true, feedback: "Yes. Both lines use the words for a man." }
+            - { id: f, text: "{w:s-this-hind}. {w:s-hiya}.", feedback: "These words are for a woman." }
+            - { id: mix, text: "{w:s-this-zayd}. {w:s-hiya}.", feedback: "The second line changes to a woman. Keep one person." }
 
 recall:
-  - { id: ar-g05.u3.l12.r1, q: "Which two sentences introduce a made-up boy called Zayd as a pupil?", a: "{w:s-this-zayd}. {w:huwa} {w:tilmidh}." }
+  - { id: ar-g05.u3.l12.r1, q: "Which two sentences introduce a made-up boy called Zayd as a pupil?", a: "{w:s-this-zayd}. {w:s-huwa-pupil}." }
   - { id: ar-g05.u3.l12.r2, q: "What must stay the same in both sentences?", a: "The person. If it is a girl, keep the words for a girl." }
 
 paper:

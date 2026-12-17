@@ -9,7 +9,7 @@ outcome:
   can: choose -ta for a boy and -ti for a girl when saying you did
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
 - {id: listener, term: listener, plain: the person who is being spoken to}
 sources:
@@ -49,9 +49,11 @@ steps:
     term: listener
   - type: text
     text: |
-      A sentence that speaks to a *listener* uses an ending for you. To a boy, the past verb ends in -ta. To a girl, it ends in -ti.
+      When you say what the *listener* did, use an ending for you. To a boy, the past verb ends in -ta. To a girl, it ends in -ti.
 
       The only difference is the last vowel. Read it slowly in the Latin letters.
+
+      Take care: -ta also ends in an a sound. The t before it shows that it means you.
   - type: words
     title: You did
     entries:

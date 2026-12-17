@@ -9,7 +9,7 @@ outcome:
   can: choose anta or anti by who is being spoken to
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
   - { id: listener, term: listener, plain: "the person you are speaking to" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -46,7 +46,7 @@ steps:
         term: listener
       - type: text
         text: |
-          Arabic has two words for you here. Use {w:anta} when you speak to a boy or a man. Use {w:anti} when you speak to a girl or a woman.
+          When you speak to one person, there are two words for you. Use {w:anta} when you speak to a boy or a man. Use {w:anti} when you speak to a girl or a woman.
 
           The only mark that differs is the last one. anta ends in a, and anti ends in i.
 
@@ -62,7 +62,7 @@ steps:
         moves:
           - { label: Who listens, text: "The listener is a boy, so choose {w:anta}." }
           - { label: Describe him, text: "He is lively. The word for a boy is {w:nashit}." }
-          - { label: Say it, text: "{w:anta} {w:nashit}. It means you are lively." }
+          - { label: Say it, text: "{w:s-anta-lively}. It means you are lively." }
 
       - type: more
         title: Where this comes from
@@ -110,13 +110,13 @@ steps:
         options:
           - { id: ok, text: "{w:s-anti}", correct: true, feedback: "Yes. Hind is the listener and a girl." }
           - { id: m, text: "{w:s-anta}", feedback: "This speaks to a boy. Zayd is a boy, but Hind is the listener." }
-          - { id: he, text: "{w:huwa} {w:walad} {w:nashit}", feedback: "This talks about a boy. Zayd speaks to Hind." }
+          - { id: he, text: "{w:s-huwa-lively}", feedback: "This talks about a boy. Zayd speaks to Hind." }
         reason:
           prompt: "Why does that line fit?"
           options:
             - { id: hears, text: "Hind hears it and Hind is a girl.", correct: true, feedback: "Yes. The listener decides." }
             - { id: says, text: "Zayd is a boy, so he uses the boy word.", feedback: "The speaker does not decide. Ask who hears it." }
-            - { id: pool, text: "A swimming pool always needs anti.", feedback: "The place does not choose the word." }
+            - { id: pool, text: "Hind was named first, so the word follows the first name.", feedback: "The order of names does not choose. Ask who is spoken to." }
         unsure: "Ask who is spoken to."
         hint: "Point at the listener in the story."
         retry:

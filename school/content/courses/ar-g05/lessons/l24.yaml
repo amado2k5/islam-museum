@@ -9,7 +9,7 @@ outcome:
   can: answer as a made-up child with four past verbs about yesterday
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms: []
 sources:
 - w:thatcher-arabic-grammar
@@ -65,9 +65,9 @@ steps:
     - label: First
       text: She says {w:woke-i}, I woke up.
     - label: Second
-      text: She says {w:washed-i}, I washed.
+      text: She says thumma ghasaltu, then I washed.
     - label: Third
-      text: She says {w:ate-i}, I ate.
+      text: She says thumma akaltu, then I ate.
     - label: Fourth
       text: 'She finishes: {w:s-i-ball}.'
   - type: text
@@ -119,7 +119,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Zayd is asked the same question. He woke, drank, went to school and read.
+      Zayd is asked the same question. He woke, drank, went somewhere and read.
   - type: choice
     id: zayd
     evidence: independent

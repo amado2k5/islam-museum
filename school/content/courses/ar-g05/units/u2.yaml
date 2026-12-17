@@ -9,9 +9,9 @@ lessons: [ar-g05.u2.l5, ar-g05.u2.l6, ar-g05.u2.l7, ar-g05.u2.l8]
 likely_error: "Matching the wrong form of a describing word."
 repair: "Feminine thing, feminine word. Check the thing first, then pick the word."
 summary_points:
-  - "al- on the thing, but not on the describing word, makes a sentence: al-baytu kabīrun."
+  - "In our sentences, al- on the thing only makes a sentence: al-baytu kabīrun."
   - "A feminine thing takes the feminine word, often with a round ta."
-  - "mā hādhā asks what this is. Answer with this and the thing."
+  - "mā hādhā asks what this is. For a thing you know is feminine, you can ask mā hādhihi."
   - "ayna asks where. Answer with the thing, a place word and the place."
 key_visual: ar-g05-u2-match-table
 handout:
@@ -23,7 +23,7 @@ investigation:
   id: ar-g05.u2.inv
   title: A two-column match
   minutes: 20
-  brief: "A classroom shelf has a new book, an old bag, a clean room and a big house. Make a two-column match of the words that describe them."
+  brief: "A classroom shelf has new and old books and bags. Make a two-column match of words that describe things."
   steps:
     - id: look
       title: Look and read
@@ -81,7 +81,7 @@ investigation:
           prompt: "A room is feminine. Which sentence says the room is small?"
           options:
             - { id: ok, text: "al-ghurfatu ṣaghīratun", correct: true, feedback: "Yes. A feminine thing takes a feminine word." }
-            - { id: masc, text: "al-ghurfatu ṣaghīrun", feedback: "A room is feminine here." }
+            - { id: masc, text: "al-ghurfatu ṣaghīrun", feedback: "A room is feminine." }
             - { id: both, text: "al-ghurfatu aṣ-ṣaghīratu", feedback: "That means the small room, not a full sentence." }
           unsure: "Check the group of the room first."
           hint: "Which form has the round ta?"
@@ -138,7 +138,7 @@ checks:
           - { id: first, text: "Only the word for path.", feedback: "Look at the front of the last word too." }
           - { id: last, text: "Only the word for straight.", feedback: "Look at the front of the word for path too." }
         unsure: "Look at the front of each word."
-        hint: "al- joins the right end of a word."
+        hint: "al- joins the right end of a word. Its alif may carry a tiny loop."
       - id: ar-g05.u2.ca.4
         goal: ar-g05.u2.o8
         kind: apply
@@ -159,8 +159,8 @@ checks:
         prompt: "A school is feminine. Which sentence says the school is clean?"
         options:
           - { id: ok, text: "al-madrasatu naẓīfatun", correct: true, feedback: "Yes. A feminine thing takes the feminine word." }
-          - { id: masc, text: "al-madrasatu naẓīfun", feedback: "The school is feminine here." }
-          - { id: both, text: "al-madrasatu an-naẓīfatu", feedback: "That means the clean school." }
+          - { id: masc, text: "al-madrasatu naẓīfun", feedback: "A school is feminine." }
+          - { id: both, text: "al-madrasatu an-naẓīfatu", feedback: "That means the clean school. Here an- is al- before n, a sun letter." }
         unsure: "Check the group first."
         hint: "Which ending goes with a feminine thing?"
   b:
@@ -203,21 +203,21 @@ checks:
           - { id: two, text: "Word 1 and word 3.", feedback: "Word 3 starts with a different letter." }
           - { id: three, text: "Word 2 and word 3.", feedback: "Look for an alif then a lam at the front." }
         unsure: "Count from the right and check each front."
-        hint: "Look for an alif followed by a lam."
+        hint: "Look for an alif, which may carry a tiny loop, then a lam."
       - id: ar-g05.u2.cb.4
         goal: ar-g05.u2.o6
         kind: apply
         rationale: "Matches forms of new describing words."
         type: sort
-        prompt: "Which thing can each word describe?"
+        prompt: "These words are new: they mean long, short and beautiful. Use the ending. Which thing can each describe?"
         categories:
           - { id: m, label: "A book" }
           - { id: f, label: "A bag" }
         items:
-          - { id: s1, text: "{w:tawil}", category: m, feedback: "No round ta, so it goes with a book." }
-          - { id: s2, text: "{w:qasira}", category: f, feedback: "It has the round ta, so it goes with a bag." }
-          - { id: s3, text: "{w:jamil}", category: m, feedback: "No round ta, so it goes with a book." }
-          - { id: s4, text: "{w:jamila}", category: f, feedback: "It has the round ta, so it goes with a bag." }
+          - { id: s1, text: "{w:tawil}", category: m, feedback: "It means long. No round ta, so it goes with a book." }
+          - { id: s2, text: "{w:qasira}", category: f, feedback: "It means short. The round ta goes with a bag." }
+          - { id: s3, text: "{w:jamil}", category: m, feedback: "It means beautiful. No round ta, so it goes with a book." }
+          - { id: s4, text: "{w:jamila}", category: f, feedback: "It means beautiful. The round ta goes with a bag." }
         hint: "Look at the ending."
       - id: ar-g05.u2.cb.5
         goal: transfer
@@ -232,4 +232,4 @@ checks:
         unsure: "Look at the thing, not the person."
         hint: "Which group is a bag in?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

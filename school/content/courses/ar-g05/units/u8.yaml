@@ -14,14 +14,13 @@ likely_error: Changing person in the middle of the story.
 repair: Choose one made-up child first, then check every verb ending against that child.
 summary_points:
 - A plan has four lines, each with one past verb, and then on lines two to four.
-- -a is for he, -at for she, -tu for I, -ta and -ti for you.
+- -a is for he, -at for she, -tu for I, -ta and -ti for you. Read the whole ending.
 - al-ḥamdu means praise and rabbi means Lord, met in the whole verse.
 - Other correct sentences than the model are fine.
 key_visual: ar-g05-u8-four-plan
 handout:
   title: My checking card
-  task: 'On a small card write four checks. They are: past verb, ending fits the child, then on lines two to four,
-    made-up child. Use it while you write.'
+  task: 'On a small card write five checks. They are: past verb, ending fits the child, amsi in line one, then on lines two to four, made-up child. Use it while you write.'
   needs: Card or paper and a pencil.
 investigation:
   id: ar-g05.u8.inv
@@ -88,15 +87,24 @@ investigation:
     - type: teachback
       id: write4
       prompt: Write your four sentences in order. Compare them with the model.
-      model: '{w:amsi} {w:woke-he} {w:zayd}. {w:thumma} {w:ate-he}. {w:thumma} {w:sat-he}. {w:thumma} {w:played-he}.'
+      model: |
+        1. {w:s-y-zayd}.
+
+        2. {w:s-then-ate-he}.
+
+        3. {w:s-then-sat-he}.
+
+        4. {w:s-then-played-he}.
       criteria:
       - Four sentences, each with a past verb.
-      - The same child all the way.
+      - Line one says amsi, and the same child does every action.
       - Lines two to four start with then.
   product: Four sentences on paper about a made-up child's yesterday.
   self_check:
   - My child is made up.
-  - Every verb ending fits the child.
+  - I wrote four sentences, one on each line.
+  - Each sentence has a past verb that fits the child.
+  - Line one names the child and says amsi.
   - Lines two to four start with then.
   paper: Write on lined paper, one sentence on each line. Number the lines one to four. Tick the card checks when
     done.
@@ -123,7 +131,7 @@ checks:
         text: ghadan, tomorrow.
         feedback: The story is about yesterday.
       unsure: Which word shows the next step?
-      hint: Think of an order word.
+      hint: Which word did your plan put at the start of box two?
     - id: ar-g05.u8.ca.2
       goal: ar-g05.u8.o30
       kind: meaning
@@ -210,7 +218,7 @@ checks:
       kind: recall
       rationale: Recall of the plan from lesson 1.
       type: choice
-      prompt: How many past verbs do four sentences need?
+      prompt: Our story has four sentences, each with one past action. How many past verbs does it need?
       options:
       - id: '4'
         text: Four, one in each.
@@ -242,7 +250,7 @@ checks:
         text: She did it.
         feedback: She is -at.
       unsure: Think of katabtu.
-      hint: It is the speaker.
+      hint: Look back at the table of endings.
     - id: ar-g05.u8.cb.3
       goal: ar-g05.u8.o31
       kind: source
@@ -302,7 +310,4 @@ checks:
       unsure: What did you learn about one child?
       hint: Keep the doer the same.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: write three sentences about a picture of a room, using place words
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
   - { id: describe, term: describe, plain: "to tell what something is like and where things are" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -66,7 +66,7 @@ steps:
 
       - type: more
         title: Where this comes from
-        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 41 and 299 to 301. It is used for the way place words change the ending of the noun. No Arabic teacher has checked this course yet."
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 41 and 299 to 301. It is used for the endings of the place words in these sentences. No Arabic teacher has checked this course yet."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -76,17 +76,17 @@ steps:
       - type: sort
         id: room
         evidence: guided
-        prompt: "Look at the drawing of the room. Which word tells where each thing is?"
+        prompt: "Look at the drawing. Where is the first thing, compared with the second?"
         categories:
           - { id: ala, label: "ʿalā (on)" }
           - { id: tahta, label: "taḥta (under)" }
           - { id: amama, label: "amāma (in front)" }
           - { id: beside, label: "bi-jānibi (beside)" }
         items:
-          - { id: pen, text: "The pen and the table", category: ala, feedback: "The pen lies on top of the table." }
-          - { id: ball, text: "The ball and the bed", category: tahta, feedback: "The ball lies below the bed." }
-          - { id: chair, text: "The chair and the table", category: amama, feedback: "The chair stands in front of the table." }
-          - { id: bag, text: "The bag and the door", category: beside, feedback: "The bag stands next to the door." }
+          - { id: pen, text: "The pen, compared with the table", category: ala, feedback: "The pen lies on top of the table." }
+          - { id: ball, text: "The ball, compared with the bed", category: tahta, feedback: "The ball lies below the bed." }
+          - { id: chair, text: "The chair, compared with the table", category: amama, feedback: "The chair stands in front of the table." }
+          - { id: bag, text: "The bag, compared with the door", category: beside, feedback: "The bag stands next to the door." }
         after: "Choose the word from what you see, not from what you expect."
         hint: "Look at the two things together."
 
@@ -94,7 +94,7 @@ steps:
         text: |
           A good description has one sentence for each thing. It does not mix up the thing and the place.
 
-          If a sentence does not match the picture, change the sentence or the drawing. Then check again.
+          In your own drawing, you may change the sentence or the drawing. With a given picture, change only the sentence.
 
           You can look at the room from left to right. That way you will not miss a thing.
 

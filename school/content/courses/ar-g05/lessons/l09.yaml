@@ -9,7 +9,7 @@ outcome:
   can: say who a made-up child is with anā and a role word
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
   - { id: speaker, term: speaker, plain: "the person who is talking" }
   - { id: role, term: role, plain: "what someone is, like a pupil or a teacher" }
@@ -30,8 +30,8 @@ steps:
         evidence: predict
         prompt: "Zayd wants to say I am a pupil. Guess: how many Arabic words will he need?"
         options:
-          - { id: two, text: "Two: one for I and one for pupil.", correct: true, feedback: "Yes. Arabic needs no word for am in this sentence." }
-          - { id: three, text: "Three: one for I, one for am and one for pupil.", feedback: "English uses three words. Arabic can leave out am. Look at the next part." }
+          - { id: two, text: "Two: one for I and one for pupil.", correct: true, feedback: "Yes. Arabic needs no separate word for am or a here." }
+          - { id: three, text: "Three: one each for I, am and pupil.", feedback: "English uses four words: I, am, a, pupil. Arabic can say this with two." }
           - { id: one, text: "One: only the word for pupil.", feedback: "Then we would not know who is meant. The sentence needs a word for I." }
         unsure: "Count the English words. Then ask which one Arabic might leave out."
         hint: "Think about the words is and are in Arabic."
@@ -57,6 +57,8 @@ steps:
       - type: text
         text: |
           Read the two rows again. A boy and a girl both start with anā. Only the second word changes. Look at its end.
+
+          In running speech, the last a of anā is short, like ana. When you stop on it, it is long.
       - type: example
         title: A worked example
         setup: "Zayd is a made-up boy. He wants to say who he is."
@@ -87,8 +89,8 @@ steps:
         items:
           - { id: a, text: "{w:s-ana-m}", category: boy, feedback: "The role word has no -atun ending. It is the form for a boy." }
           - { id: b, text: "{w:s-ana-f}", category: girl, feedback: "The role word ends in -atun. It is the form for a girl." }
-          - { id: c, text: "{w:ana} {w:muallim}", category: boy, feedback: "The word for a man teacher has no -atun ending." }
-          - { id: d, text: "{w:ana} {w:muallima}", category: girl, feedback: "The word for a woman teacher ends in -atun." }
+          - { id: c, text: "{w:s-ana-teacher-m}", category: boy, feedback: "The word for a man teacher has no -atun ending." }
+          - { id: d, text: "{w:s-ana-teacher-f}", category: girl, feedback: "The word for a woman teacher ends in -atun." }
         after: "The first word is the same every time. The role word shows the difference."
         hint: "Look at the end of the second word."
 
@@ -110,8 +112,8 @@ steps:
         evidence: independent
         prompt: "Which line does Hind say to mean I am a teacher?"
         options:
-          - { id: f, text: "{w:ana} {w:muallima}", correct: true, feedback: "Yes. Hind is a girl, so the role word ends in -atun." }
-          - { id: m, text: "{w:ana} {w:muallim}", feedback: "This is the form for a man or boy. Hind is a girl." }
+          - { id: f, text: "{w:s-ana-teacher-f}", correct: true, feedback: "Yes. Hind is a girl, so the role word ends in -atun." }
+          - { id: m, text: "{w:s-ana-teacher-m}", feedback: "This is the form for a man or boy. Hind is a girl." }
           - { id: p, text: "{w:s-ana-f}", feedback: "This says I am a pupil. In the play Hind is the teacher." }
         reason:
           prompt: "Why does that line fit?"
@@ -124,8 +126,8 @@ steps:
         retry:
           prompt: "Another one. In the play Zayd pretends to be the teacher. What does he say for I am a teacher?"
           options:
-            - { id: m, text: "{w:ana} {w:muallim}", correct: true, feedback: "Yes. Zayd is a boy, so the role word has no -atun." }
-            - { id: f, text: "{w:ana} {w:muallima}", feedback: "This is the form for a woman or girl. Zayd is a boy." }
+            - { id: m, text: "{w:s-ana-teacher-m}", correct: true, feedback: "Yes. Zayd is a boy, so the role word has no -atun." }
+            - { id: f, text: "{w:s-ana-teacher-f}", feedback: "This is the form for a woman or girl. Zayd is a boy." }
             - { id: p, text: "{w:s-ana-m}", feedback: "This says I am a pupil. Zayd is playing the teacher." }
 
 recall:

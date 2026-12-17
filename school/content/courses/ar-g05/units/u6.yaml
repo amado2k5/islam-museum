@@ -143,14 +143,14 @@ checks:
       prompt: Zayd says he woke up, drank, sat down and drew. Which answer is his?
       options:
       - id: a
-        text: '{w:woke-i}. {w:thumma} {w:drank-i}. {w:thumma} {w:sat-i}. {w:thumma} {w:drew-i}.'
+        text: '{w:s-ans-i}.'
         correct: true
         feedback: Yes. All four verbs speak about Zayd himself, in order.
       - id: b
-        text: '{w:woke-he}. {w:thumma} {w:drank-he}. {w:thumma} {w:sat-he}. {w:thumma} {w:drew-he}.'
+        text: '{w:s-ans-he}.'
         feedback: These talk about another boy, not about the speaker.
       - id: c
-        text: '{w:woke-i}. {w:thumma} {w:drank-m}. {w:thumma} {w:sat-she}. {w:thumma} {w:drew-i}.'
+        text: '{w:s-ans-mix}.'
         feedback: The person changes in the middle of the answer.
       unsure: Check one verb at a time.
       hint: Ask who is talking, and check every ending for that person.
@@ -176,10 +176,10 @@ checks:
     - id: ar-g05.u6.ca.3
       goal: ar-g05.u6.o21
       kind: source
-      rationale: Seeing I in a verse's English.
+      rationale: Seeing who I points to in a verse's English.
       show: q:18:73
       type: choice
-      prompt: In the English of this verse, who says I forgot?
+      prompt: In the English of this verse, who says I forgot? Wroth is an old word for angry.
       options:
       - id: a
         text: Prophet Musa, speaking about himself
@@ -211,7 +211,7 @@ checks:
         text: katabtu
         feedback: That means I wrote.
       unsure: Who hears it?
-      hint: Hind is a girl.
+      hint: Who hears it, and which ending goes with that listener?
     - id: ar-g05.u6.ca.5
       goal: transfer
       kind: apply
@@ -279,12 +279,12 @@ checks:
       rationale: Seeing that one person speaks to another in a verse's English.
       show: q:18:75
       type: choice
-      prompt: In this verse, which English word shows that a listener is spoken to?
+      prompt: A servant of Allah speaks to Prophet Musa about being patient. Which words show someone is spoken to? Couldst is an old way to say could.
       options:
       - id: a
-        text: thee
+        text: thee and thou
         correct: true
-        feedback: Yes. It is an old word for you.
+        feedback: Yes. Both are old words for you, said to one listener.
       - id: b
         text: I
         feedback: That is the speaker.
@@ -292,7 +292,7 @@ checks:
         text: He
         feedback: That names the one who said it.
       unsure: Find the person being addressed.
-      hint: It is an old word for you.
+      hint: Which words could you swap for the word you?
     - id: ar-g05.u6.cb.4
       goal: ar-g05.u6.o23
       kind: apply
@@ -323,10 +323,10 @@ checks:
       - {id: boy, label: 'You, a boy'}
       - {id: girl, label: 'You, a girl'}
       items:
-      - {id: a, text: jalastu, category: me, feedback: -tu is the speaker.}
-      - {id: b, text: jalasta, category: boy, feedback: -ta speaks to a boy.}
-      - {id: c, text: jalasti, category: girl, feedback: -ti speaks to a girl.}
-      - {id: d, text: labistu, category: me, feedback: -tu is the speaker.}
+      - {id: a, text: '{w:sat-i}', category: me, feedback: -tu is the speaker.}
+      - {id: b, text: '{w:sat-m}', category: boy, feedback: -ta speaks to a boy.}
+      - {id: c, text: '{w:sat-f}', category: girl, feedback: -ti speaks to a girl.}
+      - {id: d, text: '{w:wore-i}', category: me, feedback: -tu is the speaker.}
       hint: Read the last vowel.
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

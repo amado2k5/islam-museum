@@ -9,14 +9,11 @@ outcome:
   can: read four sentences about a made-up child and say what happened in order
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
 - id: past-verb
   term: past verb
-  plain: a doing word for an action that is finished
+  plain: 'a doing word that, in our stories, tells what happened before now'
 sources:
 - w:thatcher-arabic-grammar
 steps:
@@ -26,7 +23,7 @@ steps:
   blocks:
   - type: story
     text: A card sits on a table. It holds four lines about Zayd, a made-up boy. Each line tells one thing he did.
-      You do not need to read the script yet, because Latin letters sit beside it.
+      Try reading the Arabic first. Latin letters sit beside it to help you.
   - type: figure
     asset: ar-g05-pic-day-breakfast
   - type: choice
@@ -53,7 +50,7 @@ steps:
   - type: gloss
     term: past-verb
   - type: text
-    text: Each sentence has a past verb, a doing word for a finished action. Read the four lines slowly, one at
+    text: Each sentence has a past verb. Here it tells what happened before now. Read the four lines slowly, one at
       a time.
   - type: words
     title: The four lines
@@ -61,7 +58,7 @@ steps:
     - s-zayd-woke
     - s-then-face
     - s-then-bread
-    - sat-he
+    - s-then-sat-he
   - type: figure
     asset: ar-g05-u7-four-lines
   - type: text
@@ -109,35 +106,30 @@ steps:
       prompt: How do you know the order?
       options:
       - id: t
-        text: Each line after the first starts with then.
+        text: The card gives the lines in story order, and then links each to the one before.
         correct: true
-        feedback: Yes. Then shows what comes next.
+        feedback: Yes. Then says a line follows the line before it.
       - id: n
         text: The lines are in alphabetical order.
         feedback: Letters do not set the order of a day.
       - id: s
         text: Zayd is named in every line.
         feedback: He is named only in line one.
-  - type: order
-    id: lines
+  - type: sort
+    id: match
     evidence: guided
-    prompt: Put the four English meanings in the order of the card.
+    prompt: Match each Arabic line to its meaning. Look at the Arabic first.
+    categories:
+    - {id: woke, label: Zayd woke up in the morning}
+    - {id: face, label: Then he washed his face}
+    - {id: bread, label: Then he ate the bread}
+    - {id: sat, label: Then he sat down}
     items:
-    - id: lines2
-      text: Then he washed his face.
-    - id: lines4
-      text: Then he sat down.
-    - id: lines1
-      text: Zayd woke up in the morning.
-    - id: lines3
-      text: Then he ate the bread.
-    orders:
-    - - lines1
-      - lines2
-      - lines3
-      - lines4
-    why: The card begins with waking and ends with sitting down.
-    hint: Which line has no then?
+    - {id: m3, text: '{w:s-then-bread}', category: bread, feedback: The last word means the bread.}
+    - {id: m1, text: '{w:s-zayd-woke}', category: woke, feedback: This line names Zayd.}
+    - {id: m4, text: '{w:s-then-sat-he}', category: sat, feedback: The verb means he sat down.}
+    - {id: m2, text: '{w:s-then-face}', category: face, feedback: The last word means the face.}
+    hint: Find the line with a name. Then look at the last word of the others.
   - type: text
     text: Go back to the card if you need to. Reading twice is a good habit. You can point to each line as you say
       its meaning.
@@ -146,7 +138,7 @@ steps:
   minutes: 3
   blocks:
   - type: story
-    text: Hind, a made-up girl, has a shorter card. It says {w:s-hind-milk}. It says next {w:thumma} {w:sat-she}.
+    text: Hind, a made-up girl, has a shorter card. It says {w:s-hind-milk}. It says next {w:s-then-sat-she}.
   - type: choice
     id: hind
     evidence: independent
@@ -165,7 +157,7 @@ steps:
     unsure: Which word follows then?
     hint: Look for the verb after thumma.
     retry:
-      prompt: Hind's next card says {w:thumma} {w:drew-she}. What did she do then?
+      prompt: Hind's next card says {w:s-then-drew-she}. What did she do then?
       options:
       - id: d
         text: She drew.

@@ -9,8 +9,8 @@ outcome:
   can: read a short sentence that says what something is, with no word for is
 minutes: 10
 terms:
-  - { id: verb, term: verb, plain: "a word for an action or a happening, such as ran or ate" }
-  - { id: nominal, term: nominal sentence, plain: "a sentence that starts with a noun or this and needs no verb" }
+  - { id: verb, term: verb, plain: "a word for an action or a state, such as ran, ate or is" }
+  - { id: nominal, term: nominal sentence, plain: "a sentence that starts with a noun or this; ours need no word for is" }
 sources: ["w:thatcher-arabic-grammar"]
 steps:
   - id: open
@@ -38,7 +38,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Here is a rule that helps a lot. Arabic has no word for is or are in a sentence like this. You put the two parts side by side.
+          Here is a rule that helps a lot. In short sentences like these, Arabic needs no separate word for is or are. You put the two parts side by side.
 
           The first part can be this. The second part says what it is. Such a sentence is called a nominal sentence. It has no verb.
 
@@ -68,12 +68,12 @@ steps:
         text: "Source: Thatcher's grammar of 1911, page 24. It says Arabic uses no word for is here."
         source: "w:thatcher-arabic-grammar"
   - id: try
-    title: Put the parts in order
+    title: Try each choice
     minutes: 2
     blocks:
       - type: text
         text: |
-          Sentence parts are on two slips. Put them in the order you say them. Then check the English.
+          Yusef has word slips for this and for a bag. Try each choice and see what happens.
       - type: case
         id: bag-slips
         evidence: guided
@@ -89,6 +89,9 @@ steps:
       - type: text
         text: |
           Now write a label for something you have not labelled. Find the group of the noun. Choose this. Put the noun after it. Then stop: the sentence is complete.
+      - type: text
+        text: |
+          Formal writing often uses another word for a window, nāfidhatun. That one is feminine. Here we use shubbākun.
       - type: choice
         id: window
         evidence: independent
@@ -109,7 +112,7 @@ steps:
           prompt: "A room is {w:ghurfa}. Which label says this is a room?"
           options:
             - { id: ok, text: "hādhihi ghurfatun", correct: true, feedback: "Yes. A room is feminine, and the two parts make the sentence." }
-            - { id: masc, text: "hādhā ghurfatun", feedback: "A room ends in a round ta, so it is feminine here." }
+            - { id: masc, text: "hādhā ghurfatun", feedback: "A room ends in a round ta, so it is feminine." }
             - { id: word, text: "ghurfatun hādhā", feedback: "Start with the word for this." }
       - type: teachback
         id: museum
@@ -127,4 +130,4 @@ paper:
   text: |
     Draw a book, a bag and a room. Under each, write a two-part label: hādhā kitābun, hādhihi ḥaqībatun, hādhihi ghurfatun. Cover the labels and say them again.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

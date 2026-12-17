@@ -18,7 +18,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Ravi sorts a shelf in the classroom. There is a new book and an old bag. He lines them up side by side. He wants labels that say the thing is new, or the thing is old. He knows the word for new. But one label looks wrong to him.
+          Ravi sorts a shelf in the classroom. There are two books and two bags. Some look new, and some have worn, pale corners. He wants a label that says a thing is new. He knows the word for new. But one label looks wrong to him.
       - type: figure
         asset: ar-g05-pic-new-old
       - type: choice
@@ -90,7 +90,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Now label a thing from the shelf. First find the group of the thing. Then pick the matching word.
+          Now label a thing from the shelf. First find the group of the noun. Then pick the matching word.
       - type: choice
         id: bag
         evidence: independent
@@ -129,4 +129,4 @@ paper:
   text: |
     Make two columns. Write masculine words on the left and feminine words on the right. Draw a line from each masculine word to its partner.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

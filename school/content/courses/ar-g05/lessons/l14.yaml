@@ -9,10 +9,10 @@ outcome:
   can: use khalfa and amāma to say where a thing is
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
-  - { id: front, term: in front of, plain: "nearer to you, on the side you see first" }
-  - { id: back, term: behind, plain: "on the far side, partly hidden" }
+  - { id: front, term: in front of, plain: "between you and the other thing, as you look" }
+  - { id: back, term: behind, plain: "on the far side of the other thing, away from you" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -28,13 +28,13 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "Guess: a chair stands nearer to you than a table. How would you say where it is?"
+        prompt: "Guess: a chair stands between you and a table. How would you say where it is?"
         options:
-          - { id: front, text: "It is in front of the table.", correct: true, feedback: "Yes. The nearer thing is in front." }
-          - { id: behind, text: "It is behind the table.", feedback: "Behind is the far side. The chair is nearer to you." }
-          - { id: under, text: "It is under the table.", feedback: "Under means below the top. The question is about near and far." }
-        unsure: "Think about which thing you would see first."
-        hint: "Which side is nearer to you?"
+          - { id: front, text: "It is in front of the table.", correct: true, feedback: "Yes. A thing between you and the table is in front of it." }
+          - { id: behind, text: "It is behind the table.", feedback: "Behind is the far side. The chair is on your side." }
+          - { id: under, text: "It is under the table.", feedback: "Under means right below something. The chair is not below the table." }
+        unsure: "Picture where you stand, and where the table is."
+        hint: "Is the chair on your side of the table, or the far side?"
 
   - id: read
     title: Two new place words
@@ -53,12 +53,12 @@ steps:
 
           {w:s-chair-table}. It means the chair is in front of the table. {w:s-garden-house}. It means the garden is behind the house.
 
-          Both sentences start with the thing. Then comes the place word, then the place. The place ends in -i again.
+          Both sentences start with the thing. Then comes the place word, then the place. In these two sentences, the place ends in -i.
       - type: figure
         asset: ar-g05-u4-front-behind
       - type: text
         text: |
-          Look at a picture like this. The nearer thing hides part of the farther thing. That tells you which is in front.
+          In these pictures, you look from one spot. A thing between you and another is in front. A thing on the far side is behind. It may be partly hidden.
       - type: example
         title: A worked example
         setup: "Where is the garden in the story?"
@@ -84,12 +84,12 @@ steps:
           - { id: front, label: "amāma" }
           - { id: behind, label: "khalfa" }
         items:
-          - { id: a, text: "A bench stands nearer to you than the door.", category: front, feedback: "The bench is in front of the door." }
+          - { id: a, text: "A bench stands between you and a door.", category: front, feedback: "The bench is in front of the door." }
           - { id: b, text: "A tree is hidden by the wall.", category: behind, feedback: "The wall hides the tree, so the tree is behind it." }
-          - { id: c, text: "A bag sits nearer to you than a chair.", category: front, feedback: "The nearer thing is in front." }
+          - { id: c, text: "A bag sits between you and a chair.", category: front, feedback: "The bag is on your side of the chair, so it is in front." }
           - { id: d, text: "A broom leans on the far side of a cupboard.", category: behind, feedback: "The far side means behind." }
-        after: "Ask which thing you see first."
-        hint: "Nearer is amāma. Hidden on the far side is khalfa."
+        after: "Think about where you are looking from."
+        hint: "On your side is amāma. On the far side is khalfa."
 
       - type: text
         text: |
@@ -122,13 +122,13 @@ steps:
             - { id: hid, text: "The building stands between you and the bike.", correct: true, feedback: "Yes. That is what behind means here." }
             - { id: small, text: "A bike is smaller than a building.", feedback: "Size does not choose the place word." }
             - { id: boy, text: "The bike belongs to a boy.", feedback: "Who owns it does not change where it is." }
-        unsure: "Think about which thing you would see first."
-        hint: "Is the bike nearer, or hidden on the far side?"
+        unsure: "Picture where the boy stands, then the building."
+        hint: "Is the bike on his side, or the far side?"
         retry:
-          prompt: "Another one. A ball lies nearer to you than a gate. Which word?"
+          prompt: "Another one. A ball lies between you and a gate. Which word?"
           options:
             - { id: ok, text: "{w:amama}", correct: true, feedback: "Yes. The ball is in front of the gate." }
-            - { id: kh, text: "{w:khalfa}", feedback: "That means behind. The ball is nearer." }
+            - { id: kh, text: "{w:khalfa}", feedback: "That means behind. The ball is on your side." }
             - { id: fi, text: "{w:fi}", feedback: "That means in. The ball is not inside the gate." }
 
 recall:

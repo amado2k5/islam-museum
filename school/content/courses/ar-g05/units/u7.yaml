@@ -12,11 +12,11 @@ lessons:
 - ar-g05.u7.l27
 - ar-g05.u7.l28
 likely_error: Losing the order of the actions.
-repair: Use thumma for then, and start with the line that has no then.
+repair: Use thumma for then. Use the story or time words to set the whole order.
 summary_points:
 - amsi means yesterday, al-yawma means today, and ghadan means tomorrow.
-- wa means and. thumma means then and shows what came next.
-- sabahan means in the morning and masaan means in the evening.
+- wa means and, and is written joined to the next word. thumma means then and shows what came next.
+- ṣabāḥan means in the morning and masāʾan means in the evening.
 - A short day can be told in four sentences, one past verb in each.
 key_visual: ar-g05-u7-three-days
 handout:
@@ -91,16 +91,18 @@ investigation:
     - type: teachback
       id: say
       prompt: Under each box write a past verb. Then say the strip in order.
-      model: '{w:woke-he}. {w:thumma} {w:ate-he}. {w:thumma} {w:read-he}. {w:thumma} {w:sat-he}.'
+      model: 'For Zayd: {w:s-y-zayd}. {w:s-then-ate-he}. {w:s-then-read-he}. {w:s-then-sat-he}. For Hind: {w:s-y-hind}. {w:s-then-ate-she}. {w:s-then-read-she}. {w:s-then-sat-she}.'
       criteria:
-      - Each box has one past verb.
-      - Arrows say thumma.
+      - Each box has one past verb that fits the child.
+      - Arrows say thumma, and amsi is above the strip.
       - The order is the same from start to end.
   product: A four-box strip about a made-up child, with thumma on each arrow.
   self_check:
   - My child is made up.
   - Each box has one action.
   - The boxes are in order.
+  - Each verb ending fits the child.
+  - I wrote amsi above the boxes and thumma on all three arrows.
   paper: Use a strip of paper. Draw four boxes and three arrows. Write the day word above and a past verb under
     each box.
 checks:
@@ -145,27 +147,27 @@ checks:
         text: Neither one happened.
         feedback: The word is about order.
       unsure: Think of the English word then.
-      hint: It is about order.
+      hint: Picture this word between two steps of a story.
     - id: ar-g05.u7.ca.3
       goal: transfer
       kind: source
-      rationale: Reading direction in a verse, linking the day words to where a line starts.
-      show: q:1:2
+      rationale: Finds the word for then, from lesson 2, inside a short verse.
+      show: q:18:92
       type: choice
-      prompt: The verse shown begins with al-ḥamdu, praise. Where is that first word on the Arabic line?
+      prompt: Look at the verse shown. Which word, counting from the right, means then?
       options:
-      - id: r
-        text: At the right end.
+      - id: '1'
+        text: Word 1.
         correct: true
-        feedback: Yes. Arabic starts at the right.
-      - id: l
-        text: At the left end.
-        feedback: That is where the line finishes.
-      - id: m
-        text: In the middle.
-        feedback: A first word sits at one end.
-      unsure: Which end does Arabic start from?
-      hint: Think of the direction of the script.
+        feedback: Yes. It is thumma, then.
+      - id: '2'
+        text: Word 2.
+        feedback: The English gives then before the word about following.
+      - id: '3'
+        text: Word 3.
+        feedback: Compare its letters with thumma. They are not the same.
+      unsure: Say the word for then to yourself first.
+      hint: Look for the letters you saw in thumma.
     - id: ar-g05.u7.ca.4
       goal: ar-g05.u7.o27
       kind: apply
@@ -174,11 +176,11 @@ checks:
       prompt: A made-up girl read in the morning. Which word tells the time?
       options:
       - id: s
-        text: sabahan
+        text: ṣabāḥan
         correct: true
         feedback: Yes.
       - id: m
-        text: masaan
+        text: masāʾan
         feedback: That is in the evening.
       - id: a
         text: thumma
@@ -209,24 +211,24 @@ checks:
     title: Check B
     items:
     - id: ar-g05.u7.cb.1
-      goal: ar-g05.u7.o25
+      goal: ar-g05.u7.o28
       kind: recall
-      rationale: Recall of ghadan from lesson 1.
+      rationale: Recall of the order on the short-day card from lesson 4.
       type: choice
-      prompt: Which word means tomorrow?
+      prompt: On Zayd's four-line card, what did he do first?
       options:
-      - id: g
-        text: ghadan
+      - id: w
+        text: He woke up.
         correct: true
-        feedback: Yes.
+        feedback: Yes. That is line one.
       - id: a
-        text: amsi
-        feedback: That is yesterday.
-      - id: y
-        text: al-yawma
-        feedback: That is today.
-      unsure: Which day has not come yet?
-      hint: It points forward.
+        text: He ate the bread.
+        feedback: That is line three.
+      - id: s
+        text: He sat down.
+        feedback: That is the last line.
+      unsure: Think of the card from top to bottom.
+      hint: His day began in the morning.
     - id: ar-g05.u7.cb.2
       goal: ar-g05.u7.o26
       kind: meaning
@@ -247,25 +249,25 @@ checks:
       unsure: Think of the word and.
       hint: It is one of the joining words.
     - id: ar-g05.u7.cb.3
-      goal: ar-g05.u7.o28
+      goal: ar-g05.u7.o25
       kind: source
-      rationale: Counting from the right in a verse.
-      show: q:1:2
+      rationale: Finds the word for tomorrow from lesson 1 inside a verse.
+      show: q:12:12
       type: choice
-      prompt: Look at the verse shown. To count its words, where do you begin?
+      prompt: In this verse, Yusuf's brothers speak to their father. Which word, counting from the right, means tomorrow?
       options:
-      - id: r
-        text: At the right end.
+      - id: '3'
+        text: Word 3.
         correct: true
-        feedback: Yes. Arabic starts at the right.
-      - id: l
-        text: At the left end.
-        feedback: That is where the line finishes.
-      - id: a
-        text: Anywhere you like.
-        feedback: The order matters.
-      unsure: Arabic has one starting side.
-      hint: Think of the direction of the script.
+        feedback: Yes. It is ghadan.
+      - id: '1'
+        text: Word 1.
+        feedback: The English begins with send him, not tomorrow.
+      - id: '2'
+        text: Word 2.
+        feedback: That word stands for with us.
+      unsure: Say the three day words to yourself first.
+      hint: Look for the word that starts with the same letter as ghadan.
     - id: ar-g05.u7.cb.4
       goal: ar-g05.u7.o27
       kind: apply
@@ -274,11 +276,11 @@ checks:
       prompt: Zayd came back home in the evening. Which word fits?
       options:
       - id: m
-        text: masaan
+        text: masāʾan
         correct: true
         feedback: Yes.
       - id: s
-        text: sabahan
+        text: ṣabāḥan
         feedback: That is in the morning.
       - id: g
         text: ghadan
@@ -306,7 +308,4 @@ checks:
       unsure: What did you use for Zayd?
       hint: Look for the order word.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

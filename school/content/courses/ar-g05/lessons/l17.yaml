@@ -9,10 +9,10 @@ outcome:
   can: spot a past verb that says he did something, and give its meaning
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
 - {id: verb, term: verb, plain: 'a word that tells an action, such as write or drink'}
-- {id: past-verb, term: past verb, plain: a verb for an action that is already finished}
+- {id: past-verb, term: past verb, plain: 'a verb that, in these stories, tells what happened before now'}
 - {id: ending, term: ending, plain: 'the last sound of a word, which can change'}
 sources:
 - w:thatcher-arabic-grammar
@@ -23,7 +23,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Zayd is a made-up boy. He puts his pen down and closes his notebook. The page is full.
+      Zayd is a made-up boy. He has finished writing, and the page is full. He puts his pen down and closes his notebook.
 
       His friend asks what happened. One Arabic word can say that he wrote.
   - type: figure
@@ -55,9 +55,9 @@ steps:
     term: past-verb
   - type: text
     text: |
-      Arabic can tell a whole small sentence with one word. A *past verb* tells an action that has finished.
+      Arabic can tell a whole small sentence with one word. In our stories, a *past verb* tells what happened before now. Later you will meet its other uses.
 
-      The word for he wrote ends in the sound -a. That ending also tells you who did it: he.
+      The word for he wrote ends in the sound -a. In verbs like these, that last -a says he did it.
   - type: gloss
     term: ending
   - type: words
@@ -112,7 +112,7 @@ steps:
       feedback: Yes. The word tells a finished action by him.
     - id: reads
       text: He is reading now.
-      feedback: The past verb tells what is over, not what goes on.
+      feedback: Here the word tells what happened before now.
     - id: she
       text: She read.
       feedback: The ending -a is for he. A girl needs another ending.
@@ -149,7 +149,7 @@ steps:
       feedback: Yes. This finished action was done by him.
     - id: will
       text: He will sit down.
-      feedback: A past verb does not look ahead.
+      feedback: In this story the word tells what happened, not what comes next.
     - id: you
       text: You sit down now.
       feedback: This is not a request. The word tells what happened.
@@ -164,12 +164,12 @@ steps:
         feedback: Yes. The action is finished, and he did it.
       - id: writes
         text: He is writing.
-        feedback: A past verb is finished.
+        feedback: Here the word tells what happened before now.
       - id: wrote-you
         text: She wrote.
         feedback: The -a ending is for he.
 recall:
-- {id: ar-g05.u5.l17.r1, q: 'What does a past verb tell?', a: An action that is already finished.}
+- {id: ar-g05.u5.l17.r1, q: 'What does a past verb tell?', a: 'In our stories, what happened before now.'}
 - {id: ar-g05.u5.l17.r2, q: 'Which ending says he did it?', a: 'The sound -a at the end, as in kataba.'}
 paper:
   title: Without a screen

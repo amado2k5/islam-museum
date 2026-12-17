@@ -27,7 +27,7 @@ steps:
         evidence: predict
         prompt: "Why do you think Arabic has two words for this? Make a guess."
         options:
-          - { id: groups, text: "The word depends on the group of the thing.", correct: true, feedback: "Yes. Arabic nouns fall into two groups, and this follows the group." }
+          - { id: groups, text: "The word depends on the group of the noun.", correct: true, feedback: "Yes. Arabic nouns fall into two groups, and this follows the group." }
           - { id: size, text: "One word is for big things and one for small things.", feedback: "A good guess, but size does not decide it. Something about the noun itself does." }
           - { id: near, text: "One word is for things in front and one for things behind.", feedback: "Both words point at something near. Look at the noun for the clue." }
         unsure: "Think about a door and a bag. What might be different about their words?"
@@ -40,7 +40,9 @@ steps:
         text: |
           Arabic nouns belong to one of two groups. The groups are called masculine and feminine. A noun is a word for a thing, a place or a person. The groups are about words. A door is not a boy, and a bag is not a girl.
 
-          To say this, use one word for masculine nouns. Use another word for feminine nouns. You will read the Arabic and its Latin letters together.
+          To say this, use one word for one masculine noun. Use another word for one feminine noun. You will read the Arabic and its Latin letters together.
+
+          The Latin letters show a long a at the start of both words. The usual Arabic spelling does not write it. Know this lesson already? Use it as a quick review.
 
           No recording comes with this course. To hear how words sound, ask a grown-up you trust to find a teacher or a fluent speaker.
       - type: gloss
@@ -130,4 +132,4 @@ paper:
   text: |
     Draw two boxes. Label one masculine and one feminine. Draw a door and a book in the first box. Draw a bag and a table in the second. Write hādhā or hādhihi under each box.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

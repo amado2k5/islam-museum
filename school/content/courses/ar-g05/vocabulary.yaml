@@ -1,6 +1,6 @@
 id: ar-g05.vocabulary
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 entries:
   - id: hadha
     ar: "هَذَا"
@@ -26,7 +26,7 @@ entries:
     ar: "أَنَا"
     translit: "anā"
     meaning: "I"
-    verified: "Copied with its marks from the ar-g06 word list, not re-read for ar-g05 unless said here. That list records: Thatcher (1911), p. 31. Checked in Wiktionary (en), 16 December 2026."
+    verified: "Copied with its marks from the ar-g06 word list, not re-read for ar-g05 unless said here. That list records: Thatcher (1911), p. 31. Checked in Wiktionary (en), 16 December 2026. Wiktionary (en) pronunciation note, read 17 December 2026: the final a is short in running speech and long in pause."
   - id: anta
     ar: "أَنْتَ"
     translit: "anta"
@@ -742,6 +742,16 @@ entries:
     translit: "mā hādhā?"
     meaning: "what is this?"
     verified: "Sentence written for this course from checked entries (rules used: copula not expressed, p. 24; after a preposition kasra, p. 41; subject -u and object -a, p. 279). No source prints it."
+  - id: s-what-this-f
+    ar: "مَا هَذِهِ؟"
+    translit: "mā hādhihi?"
+    meaning: "what is this? (about a feminine thing)"
+    verified: "Put together for ar-g05 from the checked entries ma and hadhihi (hadhihi: Thatcher (1911), p. 53, as cited there). No source read for this prints it as one question. A teacher should check it."
+  - id: s-pen-bag
+    ar: "الْقَلَمُ فِي الْحَقِيبَةِ"
+    translit: "al-qalamu fī al-ḥaqībati"
+    meaning: "the pen is in the bag"
+    verified: "Sentence written for this course from the checked entries qalam, fi and haqiba (rules used: copula not expressed, p. 24; after a preposition kasra, p. 41). No source prints it."
   - id: s-where-pen
     ar: "أَيْنَ الْقَلَمُ؟"
     translit: "ayna al-qalamu?"
@@ -869,3 +879,268 @@ entries:
     translit: "rabbi"
     meaning: "Lord"
     verified: "Word 3 of verse 1:2 in the snapshot, counted at the spaces."
+  - id: s-ana-teacher-m
+    ar: "أَنَا مُعَلِّمٌ"
+    translit: "anā muʿallimun"
+    meaning: "I am a teacher (a man speaking)"
+    verified: "Sentence put together from the checked entries ana, muallim, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-ana-teacher-f
+    ar: "أَنَا مُعَلِّمَةٌ"
+    translit: "anā muʿallimatun"
+    meaning: "I am a teacher (a woman speaking)"
+    verified: "Sentence put together from the checked entries ana, muallima, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-huwa-boy
+    ar: "هُوَ وَلَدٌ"
+    translit: "huwa waladun"
+    meaning: "he is a boy"
+    verified: "Sentence put together from the checked entries huwa, walad, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-hiya-girl
+    ar: "هِيَ بِنْتٌ"
+    translit: "hiya bintun"
+    meaning: "she is a girl"
+    verified: "Sentence put together from the checked entries hiya, bint, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-huwa-pupil
+    ar: "هُوَ تِلْمِيذٌ"
+    translit: "huwa tilmīdhun"
+    meaning: "he is a pupil"
+    verified: "Sentence put together from the checked entries huwa, tilmidh, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-hiya-pupil
+    ar: "هِيَ تِلْمِيذَةٌ"
+    translit: "hiya tilmīdhatun"
+    meaning: "she is a pupil"
+    verified: "Sentence put together from the checked entries hiya, tilmidha, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-this-hind
+    ar: "هَذِهِ هِنْدٌ"
+    translit: "hādhihi Hindun"
+    meaning: "this is Hind"
+    verified: "Sentence put together from the checked entries hadhihi, hind, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-anta-lively
+    ar: "أَنْتَ نَشِيطٌ"
+    translit: "anta nashīṭun"
+    meaning: "you are lively (to a boy)"
+    verified: "Sentence put together from the checked entries anta, nashit, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: s-huwa-lively
+    ar: "هُوَ وَلَدٌ نَشِيطٌ"
+    translit: "huwa waladun nashīṭun"
+    meaning: "he is a lively boy"
+    verified: "Sentence put together from the checked entries huwa, walad, nashit, with their marks unchanged (copula not expressed, Thatcher p. 24). No source prints it."
+  - id: drew-m
+    ar: "رَسَمْتَ"
+    translit: "rasamta"
+    meaning: "you, to a boy, drew"
+    verified: "Formed from entry drew-he with the ending for this person, printed for kataba, Thatcher (1911), p. 62 (read for ar-g05 on 16 December 2026); not read printed for this verb."
+  - id: drew-f
+    ar: "رَسَمْتِ"
+    translit: "rasamti"
+    meaning: "you, to a girl, drew"
+    verified: "Formed from entry drew-he with the ending for this person, printed for kataba, Thatcher (1911), p. 62 (read for ar-g05 on 16 December 2026); not read printed for this verb."
+  - id: s-y-woke-zayd
+    ar: "أَمْسِ اِسْتَيْقَظَ زَيْدٌ صَبَاحًا"
+    translit: "amsi istayqaẓa Zaydun ṣabāḥan"
+    meaning: "yesterday Zayd woke up in the morning"
+    verified: "Put together from the checked entries amsi, s-zayd-woke with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-y-zayd
+    ar: "أَمْسِ اِسْتَيْقَظَ زَيْدٌ"
+    translit: "amsi istayqaẓa Zaydun"
+    meaning: "yesterday Zayd woke up"
+    verified: "Put together from the checked entries amsi, woke-he, zayd with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-y-hind
+    ar: "أَمْسِ اِسْتَيْقَظَتْ هِنْدٌ"
+    translit: "amsi istayqaẓat Hindun"
+    meaning: "yesterday Hind woke up"
+    verified: "Put together from the checked entries amsi, woke-she, hind with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-y-hind-morning
+    ar: "أَمْسِ اِسْتَيْقَظَتْ هِنْدٌ صَبَاحًا"
+    translit: "amsi istayqaẓat Hindun ṣabāḥan"
+    meaning: "yesterday Hind woke up in the morning"
+    verified: "Put together from the checked entries amsi, woke-she, hind, sabahan with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-woke-zayd
+    ar: "اِسْتَيْقَظَ زَيْدٌ"
+    translit: "istayqaẓa Zaydun"
+    meaning: "Zayd woke up"
+    verified: "Put together from the checked entries woke-he, zayd with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-woke-hind
+    ar: "اِسْتَيْقَظَتْ هِنْدٌ"
+    translit: "istayqaẓat Hindun"
+    meaning: "Hind woke up"
+    verified: "Put together from the checked entries woke-she, hind with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-sat-he
+    ar: "ثُمَّ جَلَسَ"
+    translit: "thumma jalasa"
+    meaning: "then he sat down"
+    verified: "Put together from the checked entries thumma, sat-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-sat-she
+    ar: "ثُمَّ جَلَسَتْ"
+    translit: "thumma jalasat"
+    meaning: "then she sat down"
+    verified: "Put together from the checked entries thumma, sat-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-drew-he
+    ar: "ثُمَّ رَسَمَ"
+    translit: "thumma rasama"
+    meaning: "then he drew"
+    verified: "Put together from the checked entries thumma, drew-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-drew-she
+    ar: "ثُمَّ رَسَمَتْ"
+    translit: "thumma rasamat"
+    meaning: "then she drew"
+    verified: "Put together from the checked entries thumma, drew-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-read-he
+    ar: "ثُمَّ قَرَأَ"
+    translit: "thumma qaraʾa"
+    meaning: "then he read"
+    verified: "Put together from the checked entries thumma, read-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-read-she
+    ar: "ثُمَّ قَرَأَتْ"
+    translit: "thumma qaraʾat"
+    meaning: "then she read"
+    verified: "Put together from the checked entries thumma, read-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-played-he
+    ar: "ثُمَّ لَعِبَ"
+    translit: "thumma laʿiba"
+    meaning: "then he played"
+    verified: "Put together from the checked entries thumma, played-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-played-she
+    ar: "ثُمَّ لَعِبَتْ"
+    translit: "thumma laʿibat"
+    meaning: "then she played"
+    verified: "Put together from the checked entries thumma, played-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-played-m
+    ar: "ثُمَّ لَعِبْتَ"
+    translit: "thumma laʿibta"
+    meaning: "then you, to a boy, played"
+    verified: "Put together from the checked entries thumma, played-m with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-ate-he
+    ar: "ثُمَّ أَكَلَ"
+    translit: "thumma akala"
+    meaning: "then he ate"
+    verified: "Put together from the checked entries thumma, ate-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-ate-she
+    ar: "ثُمَّ أَكَلَتْ"
+    translit: "thumma akalat"
+    meaning: "then she ate"
+    verified: "Put together from the checked entries thumma, ate-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-washed-he
+    ar: "ثُمَّ غَسَلَ"
+    translit: "thumma ghasala"
+    meaning: "then he washed"
+    verified: "Put together from the checked entries thumma, washed-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-washed-she
+    ar: "ثُمَّ غَسَلَتْ"
+    translit: "thumma ghasalat"
+    meaning: "then she washed"
+    verified: "Put together from the checked entries thumma, washed-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-washed-i
+    ar: "ثُمَّ غَسَلْتُ"
+    translit: "thumma ghasaltu"
+    meaning: "then I washed"
+    verified: "Put together from the checked entries thumma, washed-i with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-hind-milk
+    ar: "ثُمَّ شَرِبَتْ هِنْدٌ الْحَلِيبَ"
+    translit: "thumma sharibat Hindun al-ḥalība"
+    meaning: "then Hind drank the milk"
+    verified: "Put together from the checked entries thumma, s-hind-milk with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-kitab
+    ar: "ثُمَّ كِتَابٌ"
+    translit: "thumma kitābun"
+    meaning: "then a book (not a full sentence)"
+    verified: "Put together from the checked entries thumma, kitab with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-then-garden
+    ar: "ثُمَّ لَعِبَتْ فِي الْحَدِيقَةِ"
+    translit: "thumma laʿibat fī al-ḥadīqati"
+    meaning: "then she played in the garden"
+    verified: "Entry s-i-ball with its verb changed to entry played-she, marks unchanged. No source prints it."
+  - id: s-zayd-and-hind
+    ar: "زَيْدٌ وَهِنْدٌ"
+    translit: "Zaydun wa-Hindun"
+    meaning: "Zayd and Hind"
+    verified: "Put together from the checked entries zayd, wa, hind with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it. wa is written joined to the next word, the ordinary spelling."
+  - id: s-ate-and-drank
+    ar: "أَكَلَ وَشَرِبَ"
+    translit: "akala wa-shariba"
+    meaning: "he ate and drank"
+    verified: "Put together from the checked entries ate-he, wa, drank-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it. wa is written joined to the next word, the ordinary spelling."
+  - id: s-y-drew-she
+    ar: "أَمْسِ رَسَمَتْ"
+    translit: "amsi rasamat"
+    meaning: "yesterday she drew"
+    verified: "Put together from the checked entries amsi, drew-she with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-y-played-he
+    ar: "أَمْسِ لَعِبَ"
+    translit: "amsi laʿiba"
+    meaning: "yesterday he played"
+    verified: "Put together from the checked entries amsi, played-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-sat-she-y
+    ar: "جَلَسَتْ أَمْسِ"
+    translit: "jalasat amsi"
+    meaning: "she sat down yesterday"
+    verified: "Put together from the checked entries sat-she, amsi with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-woke-she-morning
+    ar: "اِسْتَيْقَظَتْ صَبَاحًا"
+    translit: "istayqaẓat ṣabāḥan"
+    meaning: "she woke up in the morning"
+    verified: "Put together from the checked entries woke-she, sabahan with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-woke-he-morning
+    ar: "اِسْتَيْقَظَ صَبَاحًا"
+    translit: "istayqaẓa ṣabāḥan"
+    meaning: "he woke up in the morning"
+    verified: "Put together from the checked entries woke-he, sabahan with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-woke-he-evening
+    ar: "اِسْتَيْقَظَ مَسَاءً"
+    translit: "istayqaẓa masāʾan"
+    meaning: "he woke up in the evening"
+    verified: "Put together from the checked entries woke-he, masaan with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-evening-played
+    ar: "مَسَاءً لَعِبَ"
+    translit: "masāʾan laʿiba"
+    meaning: "in the evening he played"
+    verified: "Put together from the checked entries masaan, played-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-evening-sat
+    ar: "مَسَاءً جَلَسَ"
+    translit: "masāʾan jalasa"
+    meaning: "in the evening he sat down"
+    verified: "Put together from the checked entries masaan, sat-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-morning-sat
+    ar: "صَبَاحًا جَلَسَ"
+    translit: "ṣabāḥan jalasa"
+    meaning: "in the morning he sat down"
+    verified: "Put together from the checked entries sabahan, sat-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-today-sat
+    ar: "الْيَوْمَ جَلَسَ"
+    translit: "al-yawma jalasa"
+    meaning: "today he sat down"
+    verified: "Put together from the checked entries al-yawm, sat-he with their marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: sat-m
+    ar: "جَلَسْتَ"
+    translit: "jalasta"
+    meaning: "you, to a boy, sat down"
+    verified: "Formed from entry sat-he with the ending for this person, printed for kataba, Thatcher (1911), p. 62; not read printed for this verb. No teacher has checked it."
+  - id: sat-f
+    ar: "جَلَسْتِ"
+    translit: "jalasti"
+    meaning: "you, to a girl, sat down"
+    verified: "Formed from entry sat-he with the ending for this person, printed for kataba, Thatcher (1911), p. 62; not read printed for this verb. No teacher has checked it."
+  - id: returned-f
+    ar: "رَجَعْتِ"
+    translit: "rajaʿti"
+    meaning: "you, to a girl, came back"
+    verified: "Formed from entry returned-he with the ending for this person, printed for kataba, Thatcher (1911), p. 62; not read printed for this verb. No teacher has checked it."
+  - id: did-i
+    ar: "فَعَلْتُ"
+    translit: "faʿaltu"
+    meaning: "I did"
+    verified: "Formed from entry did-m with the ending for I, printed for kataba, Thatcher (1911), p. 62; not read printed for this verb. No teacher has checked it."
+  - id: s-ans-i
+    ar: "اِسْتَيْقَظْتُ. ثُمَّ شَرِبْتُ. ثُمَّ جَلَسْتُ. ثُمَّ رَسَمْتُ"
+    translit: "istayqaẓtu. thumma sharibtu. thumma jalastu. thumma rasamtu"
+    meaning: "I woke up. Then I drank. Then I sat down. Then I drew."
+    verified: "Put together from the checked entries woke-i, drank-i, sat-i, drew-i and thumma, marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-ans-he
+    ar: "اِسْتَيْقَظَ. ثُمَّ شَرِبَ. ثُمَّ جَلَسَ. ثُمَّ رَسَمَ"
+    translit: "istayqaẓa. thumma shariba. thumma jalasa. thumma rasama"
+    meaning: "He woke up. Then he drank. Then he sat down. Then he drew."
+    verified: "Put together from the checked entries woke-he, drank-he, sat-he, drew-he and thumma, marks unchanged, so that the page shows the Arabic in its own right-to-left order. No source prints it."
+  - id: s-ans-mix
+    ar: "اِسْتَيْقَظْتُ. ثُمَّ شَرِبْتَ. ثُمَّ جَلَسَتْ. ثُمَّ رَسَمْتُ"
+    translit: "istayqaẓtu. thumma sharibta. thumma jalasat. thumma rasamtu"
+    meaning: "I woke up. Then you drank. Then she sat down. Then I drew."
+    verified: "Put together from the checked entries woke-i, drank-m, sat-she, drew-i and thumma, marks unchanged, so that the page shows the Arabic in its own right-to-left order. The person changes on purpose: it is a wrong choice in a check. No source prints it."

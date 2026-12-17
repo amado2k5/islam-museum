@@ -2,7 +2,7 @@ id: ar-g05.u2.l8
 unit: ar-g05.u2
 number: 8
 slug: where-is-it
-title: Where did it go?
+title: Where is it?
 question: How do you ask where is it?
 outcome:
   id: ar-g05.u2.o8
@@ -26,7 +26,7 @@ steps:
         evidence: predict
         prompt: "What must a where question tell the listener?"
         options:
-          - { id: thing, text: "Which thing you are looking for.", correct: true, feedback: "Yes. The question names the thing." }
+          - { id: thing, text: "Which thing you are looking for.", correct: true, feedback: "Yes. In this question pattern, you name the thing." }
           - { id: place, text: "The exact place, before you know it.", feedback: "If you knew the place, you would not need to ask." }
           - { id: colour, text: "The colour of the thing, every time.", feedback: "A colour can help, but it is not needed to ask." }
         unsure: "Think about what you say when a thing is lost."
@@ -39,9 +39,11 @@ steps:
         text: |
           The word {w:ayna} means where. To ask where the pen is, say ayna, then the thing with al-.
 
-          The answer starts with the thing, then a place word, then the place. Two place words you may know are {w:ala}, on, and {w:fi}, in.
+          In our full answer, say the thing, then a place word, then the place. Two place words you may know are {w:ala}, on, and {w:fi}, in.
 
-          After a place word, the noun ends in the sound i. You can see it, and you are not tested on it.
+          After a place word, the noun ends in the sound i. You can see it, and you are not tested on it. For a pen in a bag, say {w:s-pen-bag}.
+
+          Before ṭ, a sun letter, al- sounds like aṭ-. So aṭ-ṭāwilati means the table here.
       - type: text
         text: |
           A where question helps in a home or a classroom. You name the thing you lost.
@@ -51,7 +53,7 @@ steps:
         term: place-word
       - type: words
         title: Words for this lesson
-        entries: [ayna, ala, fi, s-where-pen, s-pen-table]
+        entries: [ayna, ala, fi, s-where-pen, s-pen-table, s-pen-bag]
       - type: figure
         asset: ar-g05-u2-where
       - type: example
@@ -63,7 +65,7 @@ steps:
           - { label: Place, text: "Then on, then the table: {w:s-pen-table}." }
       - type: more
         title: Where this comes from
-        text: "The word for where is in Thatcher's Arabic grammar of 1911, page 384. The ending after a place word is on page 41."
+        text: "The word for where is in the word list of Thatcher's Arabic grammar of 1911, page 384. The ending after a place word is on page 41."
         source: "w:thatcher-arabic-grammar"
   - id: try
     title: Put the answer together
@@ -128,4 +130,4 @@ paper:
   text: |
     Put a pen on a table or a book, or draw it. Ask ayna al-qalamu and answer in three parts. Move the pen and try again.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

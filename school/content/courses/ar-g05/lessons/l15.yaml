@@ -9,7 +9,7 @@ outcome:
   can: use taḥta and bi-jānibi to say where a thing is
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
 terms:
   - { id: beside, term: beside, plain: "next to something, at its side" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -27,7 +27,7 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "The ball is below the bed. Guess which English word tells that."
+        prompt: "The ball is right below the bed. Guess which English word tells that."
         options:
           - { id: under, text: "Under.", correct: true, feedback: "Yes. Under means below something." }
           - { id: on, text: "On.", feedback: "On means on top. The ball is below the bed." }
@@ -55,7 +55,7 @@ steps:
         asset: ar-g05-u4-under-beside
       - type: text
         text: |
-          Look at the thing and then at the place. If the thing is below, choose taḥta. If it is at the side, choose bi-jānibi.
+          Look at the thing and then at the place. If the thing is right below it, choose taḥta. If it is at the side, choose bi-jānibi.
       - type: example
         title: A worked example
         setup: "Zayd wants to say where his bag is."
@@ -83,14 +83,14 @@ steps:
         items:
           - { id: a, text: "Shoes sit below a chair.", category: under, feedback: "Below a chair means under it." }
           - { id: b, text: "A lamp stands next to a bed.", category: beside, feedback: "Next to means at its side." }
-          - { id: c, text: "A book lies below a table.", category: under, feedback: "Below the top of the table is under it." }
+          - { id: c, text: "A book lies on the floor, right below a table top.", category: under, feedback: "The table is right above the book, so it is under." }
           - { id: d, text: "A plant stands at the side of a door.", category: beside, feedback: "At the side means beside." }
-        after: "Under is below. Beside is at the side."
+        after: "Under is right below. Beside is at the side."
         hint: "Ask if the thing is below or at the side."
 
       - type: text
         text: |
-          Under and beside are easy to mix up. A thing under a table is below the top. A thing beside it stands next to it.
+          Under and beside are easy to mix up. A thing under a table has the table right above it. A thing beside it may sit low, but it is at the side.
 
           Try saying both model sentences. Then close your eyes and picture each one. Which way does each word point?
 

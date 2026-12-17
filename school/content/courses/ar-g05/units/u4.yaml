@@ -41,10 +41,10 @@ investigation:
             - { id: amama, label: "amāma (in front)" }
           items:
             - { id: a, text: "a pen on top of a table", category: ala, feedback: "On top means on." }
-            - { id: b, text: "a chair nearer than a table", category: amama, feedback: "The nearer thing is in front." }
+            - { id: b, text: "a chair between you and a table", category: amama, feedback: "It is on your side of the table, so it is in front." }
             - { id: c, text: "a cup on top of a shelf", category: ala, feedback: "On top means on." }
-            - { id: d, text: "a bench nearer than a door", category: amama, feedback: "The bench is in front of the door." }
-          hint: "Ask if it is on top or nearer to you."
+            - { id: d, text: "a bench between you and a door", category: amama, feedback: "The bench is in front of the door." }
+          hint: "Ask if it is on top, or on your side of something."
     - id: label
       title: Add the labels
       minutes: 5
@@ -124,9 +124,9 @@ checks:
         show: "q:30:18"
         rationale: "Lesson 13: find the word for in, in a verse shown whole."
         type: choice
-        prompt: "The Qur'an's spelling has extra signs. Small attached words count as part of the word they join. Find word 3 of the verse. Which word of this unit is it?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words count with their word. A last letter may be written without its two dots. Find word 3 of the verse. Which word of this unit is it?"
         options:
-          - { id: fi, text: "{w:fi}, in", correct: true, feedback: "Yes. Word 3 is the word for in." }
+          - { id: fi, text: "{w:fi}, in", correct: true, feedback: "Yes. Word 3 is the word for in. The verse writes it without two dots." }
           - { id: ala, text: "{w:ala}, on", feedback: "Look at word 3 again. It has a different first letter." }
           - { id: kh, text: "{w:khalfa}, behind", feedback: "Word 3 is shorter than the word for behind." }
         unsure: "Count three words from the right."
@@ -148,10 +148,10 @@ checks:
         kind: apply
         rationale: "The unit's likely error: thing and place swapped."
         type: choice
-        prompt: "A made-up boy means a pen is on a table. He writes the table is on the pen. What is the fix?"
+        prompt: "A made-up boy means a pen is on a table. He writes the table is on the pen. He keeps the word on. What is the fix?"
         options:
           - { id: swap, text: "Swap them so that the pen is the thing and the table is the place.", correct: true, feedback: "Yes. The thing that sits on top is the pen." }
-          - { id: word, text: "Change on to under, and keep the rest.", feedback: "Then the sentence would say something else. The thing and place are swapped." }
+          - { id: word, text: "Change on to in, and keep the rest.", feedback: "Then it would say the table is in the pen. The two things are swapped." }
           - { id: none, text: "Nothing. Both sentences mean the same.", feedback: "A table on a pen is not a pen on a table." }
         unsure: "What is sitting on top?"
         hint: "Ask which thing is where."
@@ -189,9 +189,9 @@ checks:
         show: "q:48:18"
         rationale: "Lesson 15: find the word for under, in a verse shown whole."
         type: choice
-        prompt: "The Qur'an's spelling has extra signs. Small attached words count as part of the word they join. Find word 8 of the verse. Which word of this unit is it?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words count with their word. Here believers make a serious promise to Prophet Muhammad. Thee means him. The round sign is not a word. Find word 8 of the verse. Which word of this unit is it?"
         options:
-          - { id: tahta, text: "{w:tahta}, under", correct: true, feedback: "Yes. Word 8 is the word for under." }
+          - { id: tahta, text: "{w:tahta}, under", correct: true, feedback: "Yes. Word 8 is the word for under. Beneath means under, so it says under the tree." }
           - { id: am, text: "{w:amama}, in front of", feedback: "Count again. Word 8 starts with a different letter." }
           - { id: ala, text: "{w:ala}, on", feedback: "Word 8 has two dots above its first letter." }
         unsure: "Count from the right until you reach eight."
@@ -221,4 +221,4 @@ checks:
         unsure: "Which is bigger, and which is inside?"
         hint: "Start with the thing that is inside."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

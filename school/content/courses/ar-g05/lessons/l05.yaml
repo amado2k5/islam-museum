@@ -37,11 +37,13 @@ steps:
     blocks:
       - type: text
         text: |
-          Start with the thing. It takes al-, so it means the house. Then say the describing word. It has no al-.
+          In the sentences here, start with the thing. It takes al-, so it means the house. Then say the describing word. It has no al-.
 
           No word for is goes between them. Together they make a full sentence: the house is big.
 
-          Put al- on both words and the meaning changes. Then you have the big house, a thing, not a full sentence.
+          Put al- on both words and the meaning changes. Then you have the big house. That is a phrase, not a full sentence.
+
+          Before ṣ, a sun letter, al- sounds like aṣ-. So aṣ-ṣaghīru is small with al- on it.
       - type: gloss
         term: describing
       - type: words
@@ -56,13 +58,13 @@ steps:
           - { label: Thing, text: "Add al- to make the door: {w:al-bab}." }
           - { label: About it, text: "Add the word for small: {w:saghir}. No al- on it." }
           - { label: Read, text: "al-bābu ṣaghīrun means the door is small." }
-      - type: source
+      - type: verse
         ref: "q:1:6"
-        teach_heading: A verse with both words marked
+        marks:
+          - { words: [2], label: "aṣ-ṣirāṭa, path, with al-" }
+          - { words: [3], label: "al-mustaqīma, straight, with al-" }
         teach: |
-          This verse asks to be shown the straight path. In the Arabic, the word for path and the word for straight both begin with al-.
-        applies: |
-          Both words have al-, so it means the straight path, a thing. It does not say the path is straight. We only look at al- here.
+          This verse asks to be shown the straight path. Both marked words have al-, so they mean the straight path, a thing. In this spelling the alif of al- carries a tiny loop. We only look at al- here.
       - type: more
         title: Where this comes from
         text: "Using al- on the thing only is set out in Thatcher's Arabic grammar of 1911, page 26."
@@ -73,17 +75,17 @@ steps:
     blocks:
       - type: text
         text: |
-          Noor has slips of paper. Put them in order to say the house is small.
+          Noor has two word slips and a full stop. Put them in order to say the house is small.
       - type: order
         id: build
         evidence: guided
         prompt: "Put the slips in the order you read them aloud."
         items:
-          - { id: the, text: "al- (the)" }
-          - { id: thing, text: "baytu (house)" }
+          - { id: thing, text: "al-baytu (the house)" }
           - { id: about, text: "ṣaghīrun (small)" }
-        orders: [[the, thing, about]]
-        why: "The thing comes first, with al-. Then the describing word, without al-. No word for is is needed."
+          - { id: dot, text: "a full stop" }
+        orders: [[thing, about, dot]]
+        why: "The thing comes first, with al- joined on. Then the describing word, without al-. No word for is is needed."
         hint: "Which word has al-?"
   - id: use
     title: A new sentence
@@ -130,4 +132,4 @@ paper:
   text: |
     Cut two small card houses, or draw them. Write al-baytu on one slip and kabīrun or ṣaghīrun on others. Make the two sentences.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

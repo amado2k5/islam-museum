@@ -4,16 +4,16 @@ slug: unit-5
 title: He did
 question: How do you say what happened?
 intro: |
-  A past verb tells a finished action. In this unit you meet one for him and one for her. You also read a short morning. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
+  In these lessons, a past verb tells what happened before now. In this unit you meet one for him and one for her. You also read a short morning. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
 lessons:
 - ar-g05.u5.l17
 - ar-g05.u5.l18
 - ar-g05.u5.l19
 - ar-g05.u5.l20
 likely_error: Using the he form for she.
-repair: Look at who did it. For she, add the ending -at.
+repair: Look at who did it. For she, swap the last -a for -at.
 summary_points:
-- A past verb tells an action that is finished.
+- In this unit, a past verb tells what happened before now.
 - The ending -a says he did it. The ending -at says she did it.
 - A morning can be told with past verbs, linked by thumma, then.
 key_visual: ar-g05-u5-key
@@ -71,11 +71,11 @@ investigation:
     blocks:
     - type: text
       text: |
-        Cut three boxes. Put the actions in an order that fits a morning.
+        Cut three boxes. A card says Zayd woke up, then washed, then ate. Build that morning in Arabic.
     - type: order
       id: strip
       evidence: guided
-      prompt: Put Zayd's morning in order.
+      prompt: Put the words in the card's order.
       items:
       - {id: w, text: '{w:woke-he}'}
       - {id: g, text: '{w:washed-he}'}
@@ -84,8 +84,8 @@ investigation:
       - - w
         - g
         - a
-      why: He wakes, then washes, then eats, as in the models.
-      hint: Start with waking.
+      why: This matches the card. Another morning could go in a different order.
+      hint: Say what each word means, then compare it with the card.
   - id: girl
     title: Tell it for her
     minutes: 5
@@ -127,13 +127,15 @@ investigation:
           text: kataba
           feedback: That says he wrote.
         - id: i
-          text: katabtu
-          feedback: That says I wrote.
+          text: kitābun
+          feedback: That means a book. It is not a verb.
   product: A morning strip of three actions for a boy, and the same strip for a girl.
   self_check:
   - My first verb is about waking.
   - Every verb for Zayd ends in -a.
   - Every verb for Hind ends in -at.
+  - Both strips have all three actions, waking, washing and eating, in that order.
+  - I used thumma before the second and third action.
   paper: Draw three boxes. Write istayqaẓa, ghasala and akala. Then write the three words for Hind under them.
 checks:
   a:
@@ -174,8 +176,8 @@ checks:
         text: He did it.
         feedback: He uses -a.
       - id: c
-        text: I did it.
-        feedback: I uses -tu.
+        text: It is a question.
+        feedback: The ending -at does not ask. It says she did it.
       unsure: Think of sharibat.
       hint: Which person had a t with no vowel?
     - id: ar-g05.u5.ca.3
@@ -195,7 +197,20 @@ checks:
         feedback: Those are things, not actions.
       - id: c
         text: And and the
-        feedback: Those are small joining words.
+        feedback: And joins ideas. The points to a particular thing. Neither one is an action.
+      reason:
+        prompt: Which ending on our Arabic verbs also tells a finished action by him?
+        options:
+        - id: a
+          text: -a, as in kataba
+          correct: true
+          feedback: Yes. Kataba means he wrote, and it is finished.
+        - id: un
+          text: -un, as in kitābun
+          feedback: That ends a naming word, not a past verb.
+        - id: at
+          text: -at, as in katabat
+          feedback: That ending says she did it.
       unsure: Look for words that tell what was done.
       hint: Find the words after He hath.
     - id: ar-g05.u5.ca.4
@@ -255,10 +270,10 @@ checks:
         text: -a
         feedback: That is for he.
       - id: c
-        text: -tu
-        feedback: That is for I.
+        text: -un
+        feedback: That ends a naming word, such as book.
       unsure: Think of Hind and her milk.
-      hint: She drank was sharibat.
+      hint: Compare the word for Hind drinking with the word for Zayd drinking.
     - id: ar-g05.u5.cb.2
       goal: ar-g05.u5.o19
       kind: meaning
@@ -296,6 +311,19 @@ checks:
       - id: c
         text: And
         feedback: It is a joining word.
+      reason:
+        prompt: Which of these Arabic words also tells something he already did?
+        options:
+        - id: jalasa
+          text: jalasa
+          correct: true
+          feedback: Yes. It means he sat down.
+        - id: kitab
+          text: kitābun
+          feedback: That means a book. It is not an action.
+        - id: thumma
+          text: thumma
+          feedback: That means then. It links actions.
       unsure: Look for what he did.
       hint: Which word is an action?
     - id: ar-g05.u5.cb.4
@@ -333,4 +361,4 @@ checks:
       - {id: d, text: jalasa, category: he, feedback: It ends in -a.}
       hint: Read the last two letters.
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }

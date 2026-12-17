@@ -10,7 +10,7 @@ likely_error: "Mixing anta and anti."
 repair: "Check who is spoken to. Use anta for a boy or man and anti for a girl or woman."
 summary_points:
   - "anā means I. It is the same for a boy and a girl."
-  - "huwa talks about a boy or man, and hiya about a girl or woman."
+  - "For people, huwa is for a boy or man, and hiya for a girl or woman."
   - "anta speaks to a boy or man, and anti speaks to a girl or woman."
   - "To introduce a made-up child, name them and then say what they are."
 key_visual: ar-g05-u3-key
@@ -42,8 +42,8 @@ investigation:
           items:
             - { id: a, text: "{w:s-ana-m}", category: boy, feedback: "This role word has no -atun ending." }
             - { id: b, text: "{w:s-ana-f}", category: girl, feedback: "This role word ends in -atun." }
-            - { id: c, text: "{w:hiya} {w:tilmidha}", category: girl, feedback: "hiya talks about a girl." }
-            - { id: d, text: "{w:huwa} {w:tilmidh}", category: boy, feedback: "huwa talks about a boy." }
+            - { id: c, text: "{w:s-hiya-pupil}", category: girl, feedback: "hiya talks about a girl." }
+            - { id: d, text: "{w:s-huwa-pupil}", category: boy, feedback: "huwa talks about a boy." }
           hint: "Look at the words and their endings."
     - id: lines
       title: Write two lines
@@ -55,7 +55,7 @@ investigation:
         - type: teachback
           id: two
           prompt: "Say or write the two lines about your made-up child."
-          model: "{w:s-ana-m}. {w:huwa} {w:tilmidh}."
+          model: "{w:s-ana-m}. {w:s-huwa-pupil}."
           criteria:
             - "The first line begins with the word for I."
             - "The second line begins with huwa or hiya."
@@ -69,22 +69,23 @@ investigation:
           evidence: independent
           prompt: "A friend talks about Hind and says she is a pupil. Which line?"
           options:
-            - { id: she, text: "{w:hiya} {w:tilmidha}", correct: true, feedback: "Yes. Hind is talked about, and she is a girl." }
-            - { id: he, text: "{w:huwa} {w:tilmidh}", feedback: "This talks about a boy." }
+            - { id: she, text: "{w:s-hiya-pupil}", correct: true, feedback: "Yes. Hind is talked about, and she is a girl." }
+            - { id: he, text: "{w:s-huwa-pupil}", feedback: "This talks about a boy." }
             - { id: ana, text: "{w:s-ana-f}", feedback: "This is Hind speaking about herself." }
           unsure: "Who is talking, and who is talked about?"
           hint: "The friend does not speak about herself."
           retry:
             prompt: "Another one. A friend talks about Zayd and says he is a pupil. Which line?"
             options:
-              - { id: he, text: "{w:huwa} {w:tilmidh}", correct: true, feedback: "Yes. Zayd is a boy." }
-              - { id: she, text: "{w:hiya} {w:tilmidha}", feedback: "This talks about a girl." }
+              - { id: he, text: "{w:s-huwa-pupil}", correct: true, feedback: "Yes. Zayd is a boy." }
+              - { id: she, text: "{w:s-hiya-pupil}", feedback: "This talks about a girl." }
               - { id: ana, text: "{w:s-ana-m}", feedback: "This is Zayd speaking about himself." }
   product: "A name card with two lines about a made-up child."
   self_check:
     - "My card is about a made-up child."
     - "The child's own line begins with the word for I."
     - "Boy words stay with a boy and girl words stay with a girl."
+    - "The line about my friend begins with huwa or hiya."
   paper: "Draw the card on paper. Write the Latin lines and the English meaning under each line. Draw a small flower on the front."
 checks:
   a:
@@ -123,7 +124,7 @@ checks:
         type: choice
         prompt: "The Qur'an's spelling has extra signs. Small attached words count as part of the word they join. The line that opens the surah is not counted. Find word 2 of the verse. Which word of this unit is it?"
         options:
-          - { id: huwa, text: "{w:huwa}, he", correct: true, feedback: "Yes. Word 2 is the word for he." }
+          - { id: huwa, text: "{w:huwa}, he", correct: true, feedback: "Yes. Word 2 is the word for he. Here it speaks of Allah, who is not a man." }
           - { id: ana, text: "{w:ana}, I", feedback: "Count again. Word 2 begins with a different letter." }
           - { id: anta, text: "{w:anta}, you", feedback: "Look at word 2 again. It is shorter than the word for you." }
         unsure: "Count the words from the right, after the opening line."
@@ -186,7 +187,7 @@ checks:
         show: "q:20:14"
         rationale: "Lesson 9: find the word for I in a verse shown whole."
         type: choice
-        prompt: "The Qur'an's spelling has extra signs. Small attached words count as part of the word they join. Find word 2 of the verse. Which word of this unit is it?"
+        prompt: "In this verse Allah speaks to Prophet Musa. Lo is an old word that draws attention to something important. The spelling has extra signs. Small attached words count with their word. Find word 2 of the verse. Which word of this unit is it?"
         options:
           - { id: ana, text: "{w:ana}, I", correct: true, feedback: "Yes. Word 2 is the word for I." }
           - { id: huwa, text: "{w:huwa}, he", feedback: "Look at word 2 again. It does not start like the word for he." }
@@ -200,9 +201,9 @@ checks:
         type: choice
         prompt: "Which two lines introduce a made-up girl called Hind as a pupil?"
         options:
-          - { id: ok, text: "{w:hadhihi} {w:hind}. {w:hiya} {w:tilmidha}.", correct: true, feedback: "Yes. Both lines are for a girl." }
-          - { id: m, text: "{w:hadha} {w:hind}. {w:huwa} {w:tilmidh}.", feedback: "These are the boy words." }
-          - { id: mix, text: "{w:hadhihi} {w:hind}. {w:huwa} {w:tilmidh}.", feedback: "The second line changes to a boy." }
+          - { id: ok, text: "{w:s-this-hind}. {w:s-hiya-pupil}.", correct: true, feedback: "Yes. Both lines are for a girl." }
+          - { id: m, text: "{w:s-this-zayd}. {w:s-huwa-pupil}.", feedback: "These lines are about Zayd, a boy. Hind is a girl." }
+          - { id: mix, text: "{w:s-this-hind}. {w:s-huwa-pupil}.", feedback: "The second line changes to a boy." }
         unsure: "Is Hind a boy or a girl?"
         hint: "Keep one person in both lines."
       - id: ar-g05.u3.cb.5
@@ -218,4 +219,4 @@ checks:
         unsure: "Who hears it?"
         hint: "Look for the listener."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g05/review-log.json" }
