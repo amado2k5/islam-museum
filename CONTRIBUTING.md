@@ -121,11 +121,13 @@ data.
 ## The canary — every change, no exceptions
 
 Every change that lands on `main` — feature, fix, content, docs, config —
-**appends an entry to [`CANARY.md`](CANARY.md) in the same commit**. Append it
-under the current version block at the top, grouped by kind (Added, Changed,
-Fixed, Removed, Performance, Tests, Data, Breaking, Rolled back), written for
-readers: what changed and why it matters, never a bare commit message. A change
-without its canary entry is not finished and does not merge. Details:
+**carries a release note in the same commit**: a new file of your own under
+[`canary.d/`](canary.d/README.md), named `<YYYY-MM-DD>-<slug>.md`, with your
+entries grouped by kind (Added, Changed, Fixed, Removed, Performance, Tests,
+Data, Breaking, Rolled back) and written for readers: what changed and why it
+matters, never a bare commit message. Nobody else writes to your file, so it
+never conflicts; a later step folds the notes into [`CANARY.md`](CANARY.md).
+A change without its release note is not finished and does not merge. Details:
 [`docs/engineering/15-release-notes-and-versioning.md`](docs/engineering/15-release-notes-and-versioning.md).
 
 ## Submitting your pull request
