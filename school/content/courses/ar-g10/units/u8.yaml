@@ -11,13 +11,13 @@ repair: "Keep the meaning of the whole sentence, then check the ending of each w
 summary_points:
   - "A label names an object and says which one is meant."
   - "The Arabic and English sides should carry the same facts, with nothing added or lost."
-  - "Proofread endings by asking the job: subject, object, or after a preposition or in a pair."
+  - "Proofread endings by finding each noun's job and case: nominative, accusative or genitive."
   - "An honest guide says what the card does not tell."
 key_visual: ar-g10-u8-label-plan
 handout:
   title: A label card
   task: |
-    Cut or draw a card and split it in two. Put an Arabic sentence of the course on one side, in Latin letters or Arabic script, and its English on the other. Under it write one thing the card does not tell. Make cards for the lamp (s1), the box (s3), the map (s2) and the sand clock (e1).
+    Cut or draw a card and split it in two. Put an Arabic sentence of the course on one side, in Latin letters or Arabic script, and its English on the other. Under it write one thing the card does not tell. Make cards for the lamp ({w:s1}), the box ({w:s3}), the map ({w:s2}) and the sand clock ({w:e1}).
   needs: Paper and a pencil.
 investigation:
   id: ar-g10.u8.inv
@@ -36,11 +36,11 @@ investigation:
           id: objects
           prompt: Look at what each sentence is about before choosing four.
           clues:
-            - { id: lamp, label: Lamp, reveal: "s1 says it lights the hall. s10 says a craftsman made a lamp." }
-            - { id: box, label: Box, reveal: "s3 says the box with the keys is old." }
-            - { id: map, label: Map, reveal: "s2 says a student drew it." }
-            - { id: book, label: Book, reveal: "s5 says someone read it yesterday." }
-            - { id: clock, label: Sand clock, reveal: "e1 says the students use it." }
+            - { id: lamp, label: Lamp, reveal: "{w:s1} says it lights the hall. {w:s10} says a craftsman made a lamp." }
+            - { id: box, label: Box, reveal: "{w:s3} says the box with the keys is old." }
+            - { id: map, label: Map, reveal: "{w:s2} says a student drew it." }
+            - { id: book, label: Book, reveal: "{w:s5} says someone read it yesterday." }
+            - { id: clock, label: Sand clock, reveal: "{w:e1} says the students use it." }
     - id: match
       title: Match the two sides
       minutes: 13
@@ -49,9 +49,9 @@ investigation:
           title: A worked example
           setup: "A label for the box."
           moves:
-            - { label: Arabic, text: "as-sunduqu lladhi fihi l-mafatihu qadimun." }
+            - { label: Arabic, text: "al-ṣundūqu alladhī fīhi al-mafātīḥu qadīmun." }
             - { label: English, text: "The box that holds the keys is old." }
-            - { label: Endings, text: "The subject takes -u, and qadimun, which says something about it, takes -un." }
+            - { label: Endings, text: "The subject is nominative, -u, and the predicate qadīmun is nominative too, -un." }
         - type: choice
           id: check
           evidence: guided
@@ -71,9 +71,9 @@ investigation:
           prompt: Check each of your four labels.
           criteria:
             - "Both sides say the same facts."
-            - "A relative word, where there is one, agrees with the noun before it."
-            - "A label with an indefinite noun has no relative word."
-            - "Each noun's ending fits its job."
+            - "A relative pronoun, where there is one, agrees with the noun it describes."
+            - "A clause after an indefinite noun has no relative pronoun."
+            - "Each noun's ending fits its case."
         - type: teachback
           id: gap
           prompt: "Pick one label and say in two or three sentences what it does not tell a visitor."
@@ -86,7 +86,7 @@ investigation:
   self_check:
     - "I kept the meaning, not the word order, in the English."
     - "I added no fact that the Arabic sentence does not say."
-    - "I checked the ending of each noun by its job."
+    - "I checked the ending of each noun by its job and case."
     - "I wrote down one thing a visitor cannot learn."
   paper: "Draw four boxes, each split into an Arabic half and an English half. Copy the sentences in Latin letters from the word list, then write the gap note under the guide."
 checks:
@@ -103,7 +103,7 @@ checks:
         options:
           - { id: which, text: "Say which one is meant.", correct: true, feedback: "Yes. A visitor needs to tell it apart." }
           - { id: praise, text: "Say that it is very beautiful.", feedback: "Praise is an opinion, not the second job." }
-          - { id: price, text: "Say what it cost.", feedback: "Nothing in the unit asks for a price." }
+          - { id: price, text: "Say when it was made.", feedback: "A date helps only if it is known, and it is not the second job of the label." }
         unsure: "Think of two similar objects side by side."
         hint: "Ask what a visitor needs when two look alike."
       - id: ar-g10.u8.ca.2
@@ -111,10 +111,10 @@ checks:
         kind: meaning
         rationale: "Reading an ending by job, from lesson 31."
         type: choice
-        prompt: "In {w:s15} (The visitor read the label.), what does the -a on l-bitaqata show?"
+        prompt: "In {w:s15}, where al-zāʾiru is the visitor, what does the -a on al-biṭāqata show?"
         options:
-          - { id: object, text: "The label receives the action.", correct: true, feedback: "Yes. It is the object of reading." }
-          - { id: doer, text: "The label does the reading.", feedback: "The doer is z-za'iru, with -u." }
+          - { id: object, text: "The label is the object of reading.", correct: true, feedback: "Yes. The object is accusative." }
+          - { id: doer, text: "The label is the subject of the verb.", feedback: "The subject is al-zāʾiru, nominative with -u." }
           - { id: prep, text: "The label follows a preposition.", feedback: "There is no preposition in this sentence." }
         unsure: "Ask who reads and what is read."
         hint: "Ask what job the word has."
@@ -148,11 +148,11 @@ checks:
         kind: apply
         rationale: "Applying meaning-first translation to a new card, aimed at word-by-word translation."
         type: choice
-        prompt: "For {w:s6} (The girl whose mother is a teacher is here.), which English side is best?"
+        prompt: "For {w:s6}, where ummuhā means her mother and hunā means here, which English side is best?"
         options:
-          - { id: whose, text: "The girl whose mother is a teacher is here.", correct: true, feedback: "Yes. It keeps the meaning in natural English." }
-          - { id: literal, text: "The girl who her mother teacher here.", feedback: "That follows the Arabic shape word by word." }
-          - { id: swap, text: "The teacher whose daughter is here is a girl.", feedback: "The people's roles have been swapped." }
+          - { id: whose, text: "The girl student whose mother is a teacher is here.", correct: true, feedback: "Yes. It keeps the meaning in natural English." }
+          - { id: literal, text: "The girl student who her mother is a teacher is here.", feedback: "That is a word by word gloss of the Arabic shape, not natural English." }
+          - { id: swap, text: "The girl student whose mother is here is a teacher.", feedback: "Here and teacher have changed places." }
         unsure: "Say who is here, and whose mother is a teacher."
         hint: "Ask who the sentence is about."
   b:
@@ -166,22 +166,22 @@ checks:
         type: choice
         prompt: "What is true of the first noun of a possessive pair?"
         options:
-          - { id: bare, text: "It has no al- and no -n.", correct: true, feedback: "Yes, as in babu l-mathafi." }
+          - { id: bare, text: "It has no al- and no tanwin.", correct: true, feedback: "Yes, as in bābu al-matḥafi." }
           - { id: al, text: "It always begins with al-.", feedback: "The first noun of a pair has no al-." }
-          - { id: third, text: "It always ends in -i.", feedback: "Its ending follows its own job; the second noun takes -i." }
+          - { id: third, text: "It always ends in -i.", feedback: "Its case follows its own job; the second noun is genitive." }
         unsure: "Think of the words for the door of the museum."
-        hint: "Look at the start and end of babu."
+        hint: "Look at the start and end of bābu."
       - id: ar-g10.u8.cb.2
         goal: ar-g10.u8.o29
         kind: meaning
         rationale: "What the relative clause on a label does, from lesson 29."
         type: choice
-        prompt: "In {w:e2} (The label beside the box is in Arabic.), what does the part after llati do?"
+        prompt: "In {w:e2} (The label beside the box is in Arabic.), what does the part after allatī do?"
         options:
           - { id: which, text: "Says which label is meant.", correct: true, feedback: "Yes: the one beside the box." }
           - { id: who, text: "Says who wrote the label.", feedback: "No writer is mentioned." }
           - { id: old, text: "Says how old the box is.", feedback: "No age is mentioned." }
-        unsure: "Look at the words after llati."
+        unsure: "Look at the words after allatī."
         hint: "Ask what question those words answer."
       - id: ar-g10.u8.cb.3
         goal: ar-g10.u8.o32
@@ -201,7 +201,7 @@ checks:
         kind: apply
         rationale: "Spotting an added fact in a new pair, from lesson 30."
         type: choice
-        prompt: "The Arabic is {w:s24} (These are two useful books.). A draft says \"These are two useful old books.\" What is wrong?"
+        prompt: "The Arabic is {w:s24}, where kitābāni is two books and mufīdāni is useful. A draft says \"These are two useful old books.\" What is wrong?"
         options:
           - { id: add, text: "It adds a fact about age.", correct: true, feedback: "Yes. The Arabic does not say old." }
           - { id: number, text: "It changes the number of books.", feedback: "Both sides say two." }
@@ -213,7 +213,7 @@ checks:
         kind: apply
         rationale: "Meaning-first translation of a new card, aimed at word-by-word translation."
         type: choice
-        prompt: "For {w:s11} (In the museum is a box that has pens in it.), which English side is natural and faithful?"
+        prompt: "For {w:s11}, where ṣundūqun is a box and aqlāmun is pens, which English side is natural and faithful?"
         options:
           - { id: good, text: "There is a box of pens in the museum.", correct: true, feedback: "Yes. It keeps box, pens and museum in natural English." }
           - { id: literal, text: "In the museum box in it pens.", feedback: "That copies the Arabic order and is not English." }

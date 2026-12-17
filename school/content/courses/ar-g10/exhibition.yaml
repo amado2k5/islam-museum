@@ -10,14 +10,15 @@ steps:
 - title: Choose your cards.
   text: Pick one object card, one layout card and one case card. About 5 minutes.
 - title: Write four labels.
-  text: For each, copy a sentence from the vocabulary of the course that describes an object, then write
-    the English. Use at least two relative clauses. About 20 minutes.
+  text: For each label, copy a course sentence that describes an object and write its English beneath.
+    Use at least two relative clauses. In at least one label, change the object (for example a lamp to
+    a box) and then check the relative word and the endings yourself. About 20 minutes.
 - title: Mark the endings.
-  text: Under each label, circle one ending and say whose job it shows. Use at least three different endings
-    across the guide. About 15 minutes.
-- title: Write the invitation.
-  text: Copy an opening, one request or invitation sentence and a closing from the lesson on letters.
-    Say who it is from, using an invented name. About 10 minutes.
+  text: Under each of the four labels, circle one ending and name its case. Across the guide, show at
+    least three different cases or ending patterns. About 15 minutes.
+- title: Write an invitation.
+  text: 'Invite an invented visitor: copy an opening, an invitation sentence and a closing from the letter
+    lessons, and sign with an invented name. About 10 minutes.'
 - title: Compare and revise.
   text: Check the models and the checklist, correct one line, then try your case card. About 10 minutes.
 cards:
@@ -54,7 +55,8 @@ cards:
   cases:
   - id: case-agree
     label: Wrong who
-    prompt: An invented label uses the word for a masculine noun before a map. What would you change?
+    prompt: An invented label puts {w:alladhi}, the masculine relative pronoun, after the feminine noun
+      {w:kharita}. What is wrong, and how do you repair it?
   - id: case-ending
     label: Ending mix-up
     prompt: An invented label puts the subject ending on the thing that receives. How do you repair it?
@@ -72,14 +74,13 @@ example:
   link: The clause describes the lamp; the noun before it takes its own ending from its job in the sentence.
 models:
 - level: clear
-  label: 'Labels: {w:s1} {w:s2} with their English; one clause each. Invitation: an opening, one sentence
-    and a close from the letter lesson.'
-  comment: 'Clear: two relative clauses and a polite note.'
+  label: 'Four labels: {w:s1} {w:s2} {w:s3} {w:s10}, each with its English. Invitation: {w:l1} {w:l7}
+    then an invented signature.'
+  comment: 'Clear: four labels, three with relative clauses and one without a relative word.'
 - level: strong
-  label: Four labels, two with relative clauses and one without a relative word ({w:s10}), with three
-    endings circled and explained, a line saying what the label does not tell, and an invitation from
-    an invented person.
-  comment: 'Strong: endings are explained and limits are stated.'
+  label: The same four labels, one ending circled in each and named (nominative, accusative, genitive),
+    one line saying what each label does not tell, and the invitation {w:l1} {w:l2} {w:l7} {w:l6}.
+  comment: 'Strong: cases are named and the limits are stated.'
 rubric:
 - criterion: Relative clauses
   look: Fewer than two.
@@ -88,7 +89,7 @@ rubric:
 - criterion: Endings
   look: No ending explained.
   clear: Three different endings marked.
-  strong: I say what job each shows.
+  strong: I name each case, and I changed a noun and fixed its agreement and ending.
 - criterion: Two languages
   look: The English and Arabic differ.
   clear: Both say the same.

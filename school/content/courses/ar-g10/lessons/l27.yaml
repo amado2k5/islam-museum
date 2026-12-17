@@ -49,9 +49,9 @@ steps:
         text: |
           The first closing line thanks: {w:l5} It means "And thank you very much for your time." The ending -kum in waqtikum, "your time", is the polite plural again.
 
-          The second takes leave: {w:l6} It means "Please accept my highest respect." Treat it as one set phrase. Its English sounds formal because the Arabic is formal too.
+          The second takes leave: {w:l6} It means "Please accept my highest respect." Its first word is an imperative in form, used here as a courtesy. Treat the line as one set phrase.
 
-          Inside it you can spot endings you know. After the preposition bi- the word qabuli ends in -i. The words fa'iqi and l-ihtirami also end in -i, because each is the second noun of a possessive pair.
+          Inside it you can spot endings you know. After the preposition bi- the word qabūli ends in -i. The words fāʾiqi and al-iḥtirāmi are genitive too, because each is the second noun of a possessive pair.
 
           These are common modern formulas written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
       - type: text
@@ -61,8 +61,8 @@ steps:
         title: A worked example
         setup: "Sami has asked about the time. He now ends the letter."
         moves:
-          - { label: Thank, text: "wa-shukran jazilan 'ala waqtikum (And thank you very much for your time)." }
-          - { label: Take leave, text: "wa-tafaddalu bi-qabuli fa'iqi l-ihtirami (Please accept my highest respect)." }
+          - { label: Thank, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)." }
+          - { label: Take leave, text: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)." }
           - { label: Sign, text: "He writes an invented first name under the closing." }
       - type: more
         title: Where the endings come from
@@ -78,9 +78,9 @@ steps:
         evidence: guided
         prompt: "Put the end of the letter in order: first the question about a time, then the thanks, and last the words of respect."
         items:
-          - { id: respect, text: "wa-tafaddalu bi-qabuli fa'iqi l-ihtirami (Please accept my highest respect)" }
-          - { id: time, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)" }
-          - { id: thanks, text: "wa-shukran jazilan 'ala waqtikum (And thank you very much for your time)" }
+          - { id: respect, text: "wa-tafaḍḍalū biqabūli fāʾiqi al-iḥtirāmi (Please accept my highest respect)" }
+          - { id: time, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)" }
+          - { id: thanks, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)" }
         orders:
           - [time, thanks, respect]
         why: "The business ends first, then the thanks, then the leave-taking."
@@ -92,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          "Bye!" or "See you" would end a note to a friend. A formal letter to a director ends with thanks and the respectful line. A possible mix-up is to move the respect line to the top; it is a closing, so keep it at the end.
+          "Bye!" or "See you" would end a note to a friend. In this template a letter to a director ends with thanks and the respectful line. A possible mix-up is to move the respect line to the top; it is a closing, so keep it at the end.
 
   - id: elsewhere
     title: A second letter
@@ -116,8 +116,8 @@ steps:
             - { id: top, text: "Move the respect line up to the greeting.", feedback: "It is a closing line, not an opening one." }
 
 recall:
-  - { id: ar-g10.u7.l27.r1, q: "Which line thanks the reader, and what does it mean?", a: "wa-shukran jazilan 'ala waqtikum: And thank you very much for your time." }
-  - { id: ar-g10.u7.l27.r2, q: "Why does qabuli end in -i?", a: "It comes after the preposition bi-." }
+  - { id: ar-g10.u7.l27.r1, q: "Which line thanks the reader, and what does it mean?", a: "wa-shukran jazīlan ʿalā waqtikum: And thank you very much for your time." }
+  - { id: ar-g10.u7.l27.r2, q: "Why does qabūli end in -i?", a: "It comes after the preposition bi-." }
 paper:
   title: The end of a letter
   text: "Write the two closing lines in Latin letters with their meanings. Circle each word that ends in -i and say, for each, whether it follows a preposition or is the second noun of a pair."

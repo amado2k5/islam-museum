@@ -2,18 +2,18 @@ id: ar-g10.u4.l13
 unit: ar-g10.u4
 number: 13
 slug: subject-endings-u-and-un
-title: The ending of the one who does
+title: The ending of the subject
 question: "Which ending does a subject take?"
 outcome:
   id: ar-g10.u4.o13
-  can: "mark the subject form in -u and -un"
+  can: "mark the nominative case in -u and -un"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: subject, term: subject form, plain: "the form of a noun that is the subject or does the action" }
+  - { id: subject, term: nominative, plain: "the case of a subject, and of what is said about it" }
   - { id: predicate, term: predicate, plain: "what the sentence says about the subject" }
-  - { id: doer, term: doer, plain: "the one who does the action of the verb" }
+  - { id: doer, term: tanwīn, plain: "the n sound added after the last vowel of a noun" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -27,16 +27,16 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "In this card, al-misbahu ends in -u and qadimun ends in -un. What do you expect they share?"
+        prompt: "In this card, al-miṣbāḥu ends in -u and qadīmun ends in -un. What do you expect they share?"
         options:
-          - { id: form, text: "Both are in the subject form, one with al and one without.", correct: true, feedback: "Yes. Arabic marks the job with the vowel, and an indefinite word adds -n." }
+          - { id: form, text: "Both are nominative, one with al- and one with tanwīn.", correct: true, feedback: "Yes. The vowel marks the case, and tanwīn adds the n sound." }
           - { id: obj, text: "Both show that something is being done to the lamp.", feedback: "Nothing is done to the lamp here. The card only says what it is like." }
           - { id: num, text: "Both show that there is more than one lamp.", feedback: "The card speaks of one lamp. The vowels are not about number here." }
         unsure: "Ask what the sentence is about and what it says about it."
         hint: "Look at what the card does with the lamp: act on it, or describe it?"
 
   - id: read
-    title: Who and what about
+    title: The nominative
     minutes: 5
     blocks:
       - type: gloss
@@ -47,23 +47,26 @@ steps:
         term: doer
       - type: words
         title: Words for this lesson
-        entries: [s14, s15, misbah, zair]
+        entries: [s14, s15, s17, s27, s28, zair]
       - type: figure
         asset: ar-g10-u4-ending-chart
       - type: text
         text: |
-          Arabic nouns change their endings with their job. In the *subject form* an indefinite noun ends in *-un* and a definite noun in *-u*.
+          An Arabic noun changes its ending with its *case*. There are three: *nominative*, *accusative* and *genitive*. This unit's endings are for ordinary singular nouns that take all three; proper names and some nouns follow other patterns, which the course does not teach.
 
-          Two jobs take this form. In a sentence without a verb, both the subject and what is said about it, the *predicate*, take it: *al-misbahu qadimun*. In a sentence with a verb, the *doer* takes it: in {w:s15} the doer is *z-za'iru*, the visitor.
+          The nominative is -u when the noun is definite with al- or is the first noun of a construct, as bābu is in {w:s17} It is -un when the noun has *tanwīn*, the n sound, written as a doubled vowel mark rather than the letter nūn. Tanwīn usually goes with indefinite nouns, but it is not a sure sign of them.
+      - type: text
+        text: |
+          Nominative is the case of a subject and a single noun or adjective predicate in a sentence with no verb: al-miṣbāḥu qadīmun. A predicate made with a preposition is different: in {w:s28} al-matḥafi is genitive.
 
-          Here are two ways to write the same noun: {w:zair} is a visitor, ending in -un. With *al*, the same visitor as a doer ends in -u, as in s15.
+          It is also the case of a verb's grammatical subject, as al-zāʾiru is in {w:s15} The subject is not always the one acting: in {w:s27} the letter receives the action, yet al-risālatu is nominative.
       - type: example
         title: A worked example
-        setup: "Take the card {w:s14} and mark the subject forms."
+        setup: "Take the card {w:s14} and mark the nominative."
         moves:
-          - { label: Find the subject, text: "Al-misbahu, the lamp. It has al, so it ends in -u." }
-          - { label: Find the predicate, text: "Qadimun, old. It has no al, so it ends in -un." }
-          - { label: Check the job, text: "Both belong to the sentence with no verb, so both take the subject form." }
+          - { label: Find the subject, text: "al-miṣbāḥu has al-, so it ends in -u." }
+          - { label: Find the predicate, text: "qadīmun has tanwīn, so it ends in -un." }
+          - { label: Check the role, text: "A sentence with no verb: both are nominative." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 sets out the case endings in lessons 6 and 7. This course restates the point in its own words."
@@ -76,27 +79,29 @@ steps:
       - type: sort
         id: form
         evidence: guided
-        prompt: "Sort these words from the lesson's sentences."
+        prompt: "Sort these words from the lesson's sentences by case."
         categories:
-          - { id: subj, label: "Subject form" }
-          - { id: other, label: "Another form" }
+          - { id: subj, label: "Nominative" }
+          - { id: other, label: "Another case" }
         items:
-          - { id: i1, text: "al-misbahu (the lamp, in s14)", category: subj, feedback: "It is the subject of a sentence with no verb." }
-          - { id: i2, text: "qadimun (old, in s14)", category: subj, feedback: "It is the predicate, so it takes the same form." }
-          - { id: i3, text: "z-za'iru (the visitor, in s15)", category: subj, feedback: "The visitor does the reading." }
-          - { id: i4, text: "l-bitaqata (the label, in s15)", category: other, feedback: "The label receives the reading, so it ends in -a." }
-        hint: "Look at the last vowel of each word and ask what job it has."
+          - { id: i1, text: "al-miṣbāḥu (the lamp, in {w:s14})", category: subj, feedback: "It is the subject of a sentence with no verb." }
+          - { id: i2, text: "qadīmun (old, in {w:s14})", category: subj, feedback: "It is a single adjective predicate, so it is nominative." }
+          - { id: i3, text: "al-zāʾiru (the visitor, in {w:s15})", category: subj, feedback: "The visitor is the subject of the verb." }
+          - { id: i4, text: "al-biṭāqata (the label, in {w:s15})", category: other, feedback: "The label is the object, so it is accusative and ends in -a." }
+          - { id: i5, text: "al-risālatu (the letter, in {w:s27})", category: subj, feedback: "The subject of a passive verb is nominative." }
+          - { id: i6, text: "al-matḥafi (the museum, in {w:s28})", category: other, feedback: "It follows fī, so it is genitive." }
+        hint: "Look at the last vowel and ask what role the word has."
       - type: order
         id: parts
         evidence: guided
         prompt: "Rebuild the sentence: the visitor read the label."
         items:
-          - { id: a, text: "qara'a (read)" }
-          - { id: b, text: "z-za'iru (the visitor)" }
-          - { id: c, text: "l-bitaqata (the label)" }
+          - { id: a, text: "qaraʾa (read)" }
+          - { id: b, text: "al-zāʾiru (the visitor)" }
+          - { id: c, text: "al-biṭāqata (the label)" }
         orders:
           - [a, b, c]
-        why: "The verb comes first, then the doer in -u, then what is read."
+        why: "The verb comes first, then the subject in -u, then the object."
         hint: "Ask where the action word sits in this sentence."
 
   - id: repair
@@ -105,9 +110,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The slip here is to hear -un and think it means something other than -u. It does not. Both mark the subject form. The difference is whether the noun is definite: with *al* you get -u, without it you get -un.
+          The slip here is to hear -un and think it means a different case from -u. It does not: both are nominative. The difference is definiteness and tanwīn.
 
-          Ask first what the job is, then whether the noun has *al*.
+          Ask first what role the noun has, then whether it is definite.
 
   - id: elsewhere
     title: A new sentence
@@ -115,27 +120,27 @@ steps:
     blocks:
       - type: story
         text: |
-          Another card in the made-up exhibit reads {w:s2} A guide asks which word names the one who drew.
+          Another card in the made-up exhibit reads {w:s2} A guide asks which word is the subject of the drawing.
       - type: choice
         id: drew
         evidence: independent
-        prompt: "Which word is the doer of rasama, and so in the subject form?"
+        prompt: "Which word is the subject of rasama, and so nominative?"
         options:
-          - { id: talib, text: "talibun, a student, ending in -un", correct: true, feedback: "Yes. The student does the drawing, and the noun is indefinite." }
-          - { id: map, text: "l-kharitatu, the map, although it is not the one drawing", feedback: "The map is what the sentence is about, but it does not draw. Ask who does the drawing." }
-          - { id: ha, text: "the ending -ha on rasamaha", feedback: "That small ending points back to the map. It is what was drawn, not who drew." }
-        unsure: "Ask: who drew?"
-        hint: "Find the action, then ask who carried it out."
+          - { id: talib, text: "ṭālibun, a student, ending in -un", correct: true, feedback: "Yes. The student is the subject, with tanwīn." }
+          - { id: map, text: "al-kharīṭatu, the map, although it is not the subject of drew", feedback: "The map is what the sentence is about, but the student is the subject of drew." }
+          - { id: ha, text: "the ending -ha on rasamahā", feedback: "That small ending points back to the map. It is the object of drew, not its subject." }
+        unsure: "Ask what the verb drew is about."
+        hint: "Find the verb, then ask what its subject is."
         retry:
-          prompt: "Another sentence: {w:s13} Which word is the doer of katabahu?"
+          prompt: "Another sentence: {w:s13} Which word is the subject of katabahu?"
           options:
-            - { id: mudir, text: "l-mudiru, the director, ending in -u", correct: true, feedback: "Yes. The director wrote, and the noun has al, so it ends in -u." }
+            - { id: mudir, text: "al-mudīru, the director, ending in -u", correct: true, feedback: "Yes. The director is the subject, and the noun has al-, so it ends in -u." }
             - { id: hu, text: "the ending -hu on katabahu", feedback: "That ending points back to the thing written." }
-            - { id: ma, text: "ma, the word for what", feedback: "Ma stands for the thing written, not the writer." }
+            - { id: ma, text: "mā, the word for what", feedback: "Mā stands for the thing written, not the writer." }
 
 recall:
-  - { id: ar-g10.u4.l13.r1, q: "Which endings mark the subject form for a definite and an indefinite noun?", a: "-u for a definite noun and -un for an indefinite noun." }
-  - { id: ar-g10.u4.l13.r2, q: "Which two parts of a sentence with no verb take the subject form?", a: "The subject and the predicate." }
+  - { id: ar-g10.u4.l13.r1, q: "Which endings mark the nominative of an ordinary singular noun?", a: "-u when definite or first noun of a construct, and -un with tanwīn." }
+  - { id: ar-g10.u4.l13.r2, q: "Is the grammatical subject of a passive verb nominative?", a: "Yes, although it receives the action." }
 paper:
-  title: Underline the doers
-  text: "Copy the visitor sentence and the card about the lamp in Latin letters. Underline each word in the subject form, and write D beside a doer and P beside a predicate."
+  title: Underline the nominative
+  text: "Copy the visitor sentence and the lamp card in Latin letters, or in Arabic script from their word entries. Underline each nominative word, and write S beside a subject and P beside a predicate."

@@ -11,8 +11,8 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: request, term: request, plain: "asking politely for something, without ordering" }
-  - { id: polite-plural, term: polite plural, plain: "a plural \"you\" used to one reader to show respect" }
+  - { id: request, term: request, plain: "asking politely for something" }
+  - { id: polite-plural, term: polite plural, plain: "a plural \"you\" that can be used to one reader to show respect" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -51,19 +51,21 @@ steps:
 
           The second asks for a time: {w:l4} It means "I hope you will tell me a suitable time."
 
-          Both lines use a plural *you* even though one director reads the letter. In the first line you can see it in the ending -kum of ilaykum, "to you". This is the polite plural. It sets a respectful distance.
+          Both lines use a plural *you* although one director reads the letter: see -kum in ilaykum, "to you". This polite plural is one convention. A respectful singular is also possible, and a plural may address an institution or several readers.
+
+          An imperative can also be a polite request, so grammar and politeness are different things: a later closing line begins with one.
 
           Both lines are formulas. They are common modern wordings written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
       - type: example
         title: A worked example
         setup: "Nadia has written the address line and the greeting. She now needs to ask for a visit."
         moves:
-          - { label: State the purpose, text: "aktubu ilaykum li-atluba ziyarata l-mathafi (I am writing to you to ask to visit the museum)." }
-          - { label: Ask for a time, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)." }
+          - { label: State the purpose, text: "aktubu ilaykum li-aṭluba ziyārata al-matḥafi (I am writing to you to ask to visit the museum)." }
+          - { label: Ask for a time, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)." }
           - { label: Check the tone, text: "Both lines ask; neither one orders, and both use the plural you." }
       - type: more
         title: Where the endings come from
-        text: "Thatcher's grammar of 1911 is the course's source for case endings, such as the -i on a word after a preposition. It is not the source for the letter formulas."
+        text: "Thatcher's grammar of 1911 is the course's source for case endings, such as the genitive after a preposition. It is not the source for the letter formulas."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -79,10 +81,10 @@ steps:
           - { id: time, label: Asks for a time }
           - { id: other, label: Not a request }
         items:
-          - { id: a, text: "aktubu ilaykum li-atluba ziyarata l-mathafi (I am writing to you to ask to visit the museum)", category: why, feedback: "It opens with the purpose of the letter." }
-          - { id: b, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)", category: time, feedback: "It asks the reader to name a time." }
-          - { id: c, text: "tahiyyatan tayyibatan wa-ba'du (With good greetings, and now to the matter)", category: other, feedback: "This greets the reader. It asks for nothing." }
-          - { id: d, text: "as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)", category: other, feedback: "This names the reader. It asks for nothing." }
+          - { id: a, text: "aktubu ilaykum li-aṭluba ziyārata al-matḥafi (I am writing to you to ask to visit the museum)", category: why, feedback: "It opens with the purpose of the letter." }
+          - { id: b, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)", category: time, feedback: "It asks the reader to name a time." }
+          - { id: c, text: "taḥiyyatan ṭayyibatan wa-baʿdu (With good greetings, and now to the matter)", category: other, feedback: "This greets the reader. It asks for nothing." }
+          - { id: d, text: "al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)", category: other, feedback: "This names the reader. It asks for nothing." }
         hint: "For each line, ask what it wants from the reader."
 
   - id: repair
@@ -91,7 +93,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Writing to a director as if to a friend, or ordering a reply, is the slip to watch for. Keep the plural you, and use a line that asks.
+          Writing to a director as if to a friend, or demanding a reply, is the slip to watch for. Keep a respectful address, here the plural you, and use a line that asks.
       - type: safety
         title: Real letters need an adult
         text: "These letters are practice between invented people. Never arrange to meet or message an adult you do not know. If a real letter should be sent, a parent or carer sends it and handles the reply."
@@ -113,13 +115,13 @@ steps:
         retry:
           prompt: "Another made-up pupil, Huda, writes: \"I am writing to you to ask to visit the museum.\" She now wants to know when. Which line should follow?"
           options:
-            - { id: time, text: "arju an tukhbiruni bil-maw'idi l-munasibi (I hope you will tell me a suitable time)", correct: true, feedback: "Yes. It asks politely for a time." }
-            - { id: greet, text: "tahiyyatan tayyibatan wa-ba'du (With good greetings, and now to the matter)", feedback: "The greeting belongs before the request, not after it." }
-            - { id: name, text: "as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)", feedback: "The reader has already been named at the top." }
+            - { id: time, text: "arjū an tukhbirūnī bi-al-mawʿidi al-munāsibi (I hope you will tell me a suitable time)", correct: true, feedback: "Yes. It asks politely for a time." }
+            - { id: greet, text: "taḥiyyatan ṭayyibatan wa-baʿdu (With good greetings, and now to the matter)", feedback: "The greeting belongs before the request, not after it." }
+            - { id: name, text: "al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)", feedback: "The reader has already been named at the top." }
 
 recall:
-  - { id: ar-g10.u7.l26.r1, q: "What does the first request line, with li-atluba, ask for?", a: "To visit the museum. It says why the writer is writing." }
-  - { id: ar-g10.u7.l26.r2, q: "What is the polite plural?", a: "A plural you used to one reader to show respect, as in ilaykum." }
+  - { id: ar-g10.u7.l26.r1, q: "What does the first request line, with li-aṭluba, ask for?", a: "To visit the museum. It says why the writer is writing." }
+  - { id: ar-g10.u7.l26.r2, q: "What is the polite plural?", a: "A plural you that can be used to one reader to show respect, as in ilaykum." }
 paper:
   title: Ask on paper
   text: "Copy the two request lines in Latin letters with their meanings. Underline the part of the first line that shows the plural you (ilaykum). Then say each meaning aloud in your own English."

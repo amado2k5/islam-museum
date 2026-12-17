@@ -49,7 +49,7 @@ steps:
         text: |
           Take the lamp card: {w:s1} It means "This is the lamp that lights the hall." The relative clause says which lamp. The English keeps that: "that lights the hall".
 
-          Take the book card: {w:s5} It means "This is the book that I read yesterday." The Arabic verb qara'tuhu carries a pointing pronoun, -hu, back to the book. English does not say "it" there. A card that read "the book that I read it yesterday" would copy the Arabic shape and sound wrong.
+          Take the book card: {w:s5} It means "This is the book that I read yesterday." The Arabic verb qaraʾtuhu carries a pointing pronoun, -hu, back to the book. English does not say "it" there. A card that read "the book that I read it yesterday" would copy the Arabic shape and sound wrong.
 
           To check a pair, read the Arabic meaning, then the English, and ask of each fact: is it on both sides? Is anything added or lost?
       - type: text
@@ -74,7 +74,7 @@ steps:
       - type: sort
         id: pairs
         evidence: guided
-        prompt: "The Arabic is s5, \"This is the book that I read yesterday.\" Sort each English side."
+        prompt: "The Arabic is {w:s5}, \"This is the book that I read yesterday.\" Sort each English side."
         categories:
           - { id: match, label: Keeps the meaning }
           - { id: change, label: Changes the meaning }
@@ -116,7 +116,7 @@ steps:
 
 recall:
   - { id: ar-g10.u8.l30.r1, q: "What is the risk of word-by-word translation?", a: "It can give stiff or wrong English, or change the meaning." }
-  - { id: ar-g10.u8.l30.r2, q: "In \"the book that I read\", what does -hu in qara'tuhu do in Arabic?", a: "It points back to the book. English does not add \"it\" there." }
+  - { id: ar-g10.u8.l30.r2, q: "In \"the book that I read\", what does -hu in qaraʾtuhu do in Arabic?", a: "It points back to the book. English does not add \"it\" there." }
 paper:
   title: A two-column check
   text: "Draw two columns. Put the facts in the Arabic meaning of the lamp card on the left, and the facts in your own English on the right. Tick each fact that appears on both sides."

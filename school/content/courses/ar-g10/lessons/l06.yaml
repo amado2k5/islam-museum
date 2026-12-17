@@ -6,12 +6,12 @@ title: "When the verb is enough"
 question: "When does the verb already show it?"
 outcome:
   id: ar-g10.u2.o6
-  can: "compare s4 and s5 and say why one has a pointing ending and the other does not"
+  can: "compare {w:s4} and {w:s5} and say why one has a pointing ending and the other does not"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: doer, term: "doer", plain: "the one who does the action of a verb" }
+  - { id: doer, term: "grammatical subject", plain: "the noun or pronoun a verb is about in its grammar; the verb ending shows it" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -27,14 +27,14 @@ steps:
         evidence: predict
         prompt: "What might be different about the man in card one?"
         options:
-          - { id: doer, text: "He is the one who does the action in the clause.", correct: true, feedback: "Yes. When the noun is the doer, the verb already shows it." }
-          - { id: person, text: "He is a person, and people never need a pronoun.", feedback: "The rule is not about people. Ask who does what in each clause." }
-          - { id: longer, text: "His clause is longer, so it needs no pronoun.", feedback: "Length does not matter. Ask who does the action." }
-        unsure: "In each clause, ask who is doing something."
+          - { id: doer, text: "He is the grammatical subject of the verb in the clause.", correct: true, feedback: "Yes. When the noun is the subject, the verb ending already shows it." }
+          - { id: person, text: "He is a person, and people never need a pronoun.", feedback: "The rule is not about people. Ask what role the noun has in each clause." }
+          - { id: longer, text: "His clause is longer, so it needs no pronoun.", feedback: "Length does not matter. Ask what the subject of the clause is." }
+        unsure: "In each clause, ask what the verb is about."
         hint: "In card two, who does the reading?"
 
   - id: read
-    title: Who does the action
+    title: What the verb carries
     minutes: 4
     blocks:
       - type: gloss
@@ -44,18 +44,20 @@ steps:
         entries: [s4, s5]
       - type: text
         text: |
-          Card one is {w:s4} The clause is kataba r-risalata, wrote the letter. The man is the *doer* of the writing. The verb kataba already shows him, as he, so nothing more is added.
+          Card one is {w:s4} The clause is kataba al-risālata, wrote the letter. The man is the *grammatical subject* of the writing. Arabic verbs carry their subject: kataba holds a hidden he, called an implicit subject pronoun, so nothing more is added.
 
-          Card two is {w:s5} The clause is qara'tuhu amsi, I read it yesterday. Here the doer is I, and the verb shows I. The book is not the doer: it is what was read. So the ending -hu is needed to stand for it.
+          Card two is {w:s5} The clause is qaraʾtuhu amsi, I read it yesterday. Here -tu, joined to the verb, is I, the subject. The book is the object, what was read, so the ending -hu is needed to stand for it.
 
-          So ask one question of any clause: is the noun before alladhi the one who does the action? If it is, the verb shows it. If it is not, a pronoun in the clause stands for it.
+          So ask one question of any clause: is the noun before the relative pronoun the grammatical subject of the verb? If it is, the verb shows it. If it is not, a pronoun in the clause stands for it.
+
+          The subject is not always the one who acts. In a passive sentence such as {w:s27} the letter receives the action and is still the subject. A clause that is only a place phrase, as in {w:e2}, needs no pronoun either.
       - type: example
         title: A worked example
         setup: "Decide for {w:s1} (This is the lamp that lights the hall.)"
         moves:
-          - { label: Ask who acts, text: "The lamp lights the hall, so the lamp is the doer." }
-          - { label: Check the verb, text: "yudi'u already shows it." }
-          - { label: Decide, text: "No added pronoun; l-qa'ata, the hall, is what gets lit." }
+          - { label: Find the subject, text: "The lamp lights the hall, so the lamp is the subject of yuḍīʾu." }
+          - { label: Check the verb, text: "yuḍīʾu already shows it." }
+          - { label: Decide, text: "No added pronoun; al-qāʿata, the hall, is what gets lit." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
@@ -67,20 +69,20 @@ steps:
     blocks:
       - type: text
         text: |
-          For each item, look at the clause and ask who acts. Then decide whether the noun before it is the doer.
+          For each item, look at the clause and find the verb's grammatical subject. Then decide whether it is the noun before the pronoun.
       - type: sort
         id: acts
         evidence: guided
-        prompt: "Is the noun before the relative word the doer of the verb?"
+        prompt: "Is the noun before the relative pronoun the grammatical subject of the verb?"
         categories:
-          - { id: doer, label: "Doer: the verb shows it" }
-          - { id: other, label: "Not the doer: a pronoun stands for it" }
+          - { id: doer, label: "Subject: the verb shows it" }
+          - { id: other, label: "Not the subject: a pronoun stands for it" }
         items:
           - { id: man, text: "the man, in: the man who wrote the letter", category: doer, feedback: "He wrote, so the verb kataba shows him." }
           - { id: book, text: "the book, in: the book that I read", category: other, feedback: "I read it. The book receives the action, so -hu is added." }
           - { id: map, text: "the map, in: the map that a student drew", category: other, feedback: "A student drew it, so -ha stands for the map." }
-          - { id: lamp, text: "the lamp, in: the lamp that lights the hall", category: doer, feedback: "The lamp does the lighting, so the verb shows it." }
-        hint: "Turn each clause into a plain report and ask who does the action in it."
+          - { id: lamp, text: "the lamp, in: the lamp that lights the hall", category: doer, feedback: "The lamp is the subject of the lighting, so the verb shows it." }
+        hint: "Turn each clause into a plain report and ask what its verb is about."
 
   - id: repair
     title: Do not add one by habit
@@ -90,7 +92,7 @@ steps:
         text: |
           Once you learn to add a pointing pronoun, you may add one everywhere. In {w:s4} the ending on kataba would not stand for the man: he is already the one writing. The letter is what was written.
 
-          So do not guess from the English. Ask who does the action and who receives it, and then decide.
+          So do not guess from the English. Find the subject and the object of the verb, and then decide.
 
   - id: elsewhere
     title: Which card needs one
@@ -104,21 +106,21 @@ steps:
         evidence: independent
         prompt: "In which card does the verb alone show the noun, with no added pronoun for it?"
         options:
-          - { id: s1, text: "The lamp card: the lamp lights the hall.", correct: true, feedback: "Yes. The lamp is the doer, so the verb is enough." }
-          - { id: s2, text: "The map card: a student drew the map.", feedback: "The map is not the doer; the student is. Look for the ending on the verb." }
-          - { id: s5, text: "The book card: I read the book.", feedback: "I am the doer. The book is what was read, so an ending stands for it." }
-        unsure: "For each card, ask who does the action."
-        hint: "Find the card where the noun before is the one acting."
+          - { id: s1, text: "The lamp card: the lamp lights the hall.", correct: true, feedback: "Yes. The lamp is the subject, so the verb is enough." }
+          - { id: s2, text: "The map card: a student drew the map.", feedback: "The map is not the subject; the student is. Look for the ending on the verb." }
+          - { id: s5, text: "The book card: I read the book.", feedback: "I am the subject. The book is what was read, so an ending stands for it." }
+        unsure: "For each card, ask what the verb is about."
+        hint: "Find the card where the noun before is the subject of the verb."
         retry:
           prompt: "Two more cards: {w:s4} {w:s10} In which one does an added ending stand for the noun being described?"
           options:
             - { id: s10, text: "The lamp a craftsman made: -hu stands for the lamp.", correct: true, feedback: "Yes. The craftsman did the making, so the lamp needs an ending." }
-            - { id: s4, text: "The man who wrote: an ending stands for the man.", feedback: "The man is the doer, and the verb shows him." }
-            - { id: both, text: "Both cards, since each has a verb after the noun.", feedback: "A verb alone does not mean a pronoun is added. Ask who acts." }
+            - { id: s4, text: "The man who wrote: an ending stands for the man.", feedback: "The man is the subject, and the verb shows him." }
+            - { id: both, text: "Both cards, since each has a verb after the noun.", feedback: "A verb alone does not mean a pronoun is added. Ask what the subject is." }
 
 recall:
-  - { id: ar-g10.u2.l6.r1, q: "When does a clause need no added pronoun for the noun?", a: "When the noun is the doer and the verb already shows it." }
-  - { id: ar-g10.u2.l6.r2, q: "Why does the book card have -hu?", a: "The book is not the doer; I am, so -hu stands for the book." }
+  - { id: ar-g10.u2.l6.r1, q: "When does a clause need no added pronoun for the noun?", a: "When the noun is the grammatical subject and the verb ending shows it, or when the clause is a place phrase." }
+  - { id: ar-g10.u2.l6.r2, q: "Why does the book card have -hu?", a: "The book is not the subject; I am, so -hu stands for the book." }
 paper:
-  title: "Who acts"
-  text: "Write the two transliterations: ra'aytu r-rajula lladhi kataba r-risalata, and hadha huwa l-kitabu lladhi qara'tuhu amsi. Under each, write who does the action inside the clause, and circle any ending that stands for the noun before."
+  title: "Who is the subject"
+  text: "Write the two transliterations: raʾaytu al-rajula alladhī kataba al-risālata, and hādhā huwa al-kitābu alladhī qaraʾtuhu amsi. Under each, write the subject of the verb inside the clause, and circle any ending that stands for the noun before."

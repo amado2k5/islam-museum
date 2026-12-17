@@ -49,21 +49,24 @@ cards:
   example: '"The box that is on the table" says which box.'
   used_in: Units 1 to 3 and 8.
 - id: ar-g10.bridge.jobs
-  title: Doer and receiver
+  title: Who does it, what is done to
   minutes: 2
-  idea: In "The visitor read the label", the visitor does the reading and the label is read. Arabic shows
-    these two jobs by different endings.
+  idea: 'In "The visitor read the label", the visitor is the grammatical subject and the label is the
+    object. Arabic calls the subject''s case nominative and the object''s case accusative, and shows them
+    by endings.
+
+    '
   question:
     id: jobs
-    prompt: In "The student drew a map", which word receives the drawing?
+    prompt: In "The student drew a map", which word is the object?
     options:
     - id: map
       text: a map
       correct: true
-      feedback: Yes. It is the thing drawn.
+      feedback: Yes. It is the thing drawn, the object.
     - id: student
       text: The student
-      feedback: The student does the drawing.
+      feedback: The student is the subject.
     - id: drew
       text: drew
       feedback: That is the action.

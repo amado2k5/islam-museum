@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: label, term: label, plain: "a short card beside an object that says what it is" }
   - { id: exhibit, term: exhibit, plain: "an object shown for visitors to look at" }
-  - { id: relative-clause, term: relative clause, plain: "a small sentence that says which noun you mean" }
+  - { id: relative-clause, term: relative clause, plain: "a clause that describes a noun, often saying which one is meant" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -52,9 +52,9 @@ steps:
         text: |
           A good *label* does two jobs. It names the object, and it says which one is meant.
 
-          Here is one: {w:s2} It means "This is the map that a student drew." The name is kharita, a map. The part after {w:allati} is a relative clause: it says which map. It uses allati because kharita is feminine. The -ha on rasamaha points back to the map.
+          Here is one: {w:s2} It means "This is the map that a student drew." The name is kharīṭa, a map. {w:allati} is the relative pronoun, and the relative clause after it says which map. It uses allatī because kharīṭa is feminine. The -ha on rasamahā points back to the map.
 
-          Another card places a thing: {w:e2} It means "The label beside the box is in Arabic." Here allati again follows a feminine noun, bitaqa.
+          Another card places a thing: {w:e2} It means "The label beside the box is in Arabic." Here allatī again follows a feminine noun, biṭāqa.
 
           The objects and facts of this exhibit are made up for the course. A label should hold only what the writer knows.
       - type: text
@@ -66,12 +66,12 @@ steps:
         title: A worked example
         setup: "Plan a card for the map that a student drew."
         moves:
-          - { label: Name the object, text: "kharita, a map." }
-          - { label: Say which one, text: "The one a student drew, joined with allati because kharita is feminine." }
-          - { label: Write it, text: "hadhihi hiya l-kharitatu llati rasamaha talibun, with its English under it." }
+          - { label: Name the object, text: "kharīṭa, a map." }
+          - { label: Say which one, text: "The one a student drew, joined with allatī because kharīṭa is feminine." }
+          - { label: Write it, text: "hādhihi hiya al-kharīṭatu allatī rasamahā ṭālibun, with its English under it." }
       - type: more
         title: The source for the clause
-        text: "Thatcher's grammar of 1911 is the course's source for allati and the clause it begins. The exhibit and its facts were invented for this course."
+        text: "Thatcher's grammar of 1911 is the course's source for allatī and the clause it begins. The exhibit and its facts were invented for this course."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -98,7 +98,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A frequent slip is to reach for alladhi every time. Look at the noun before the clause. For a feminine noun such as kharita or bitaqa, use allati. Do not add a fact to make a card more interesting. If you only know that a student drew the map, say that and stop.
+          A frequent slip is to reach for alladhī every time. Look at the noun before the clause. For a feminine noun such as kharīṭa or biṭāqa, use allatī. Do not add a fact to make a card more interesting. If you only know that a student drew the map, say that and stop.
 
   - id: elsewhere
     title: A new object
@@ -107,23 +107,23 @@ steps:
       - type: choice
         id: lamp
         evidence: independent
-        prompt: "A card must say which lamp is meant: the one that lights the hall. Misbah, a lamp, is masculine. Which relative word starts the clause?"
+        prompt: "A card must say which lamp is meant: the one that lights the hall. Miṣbāḥ, a lamp, is masculine. Which relative pronoun comes before the clause?"
         options:
-          - { id: alladhi, text: "alladhi", correct: true, feedback: "Yes. A definite masculine noun takes alladhi, as in al-misbahu lladhi." }
-          - { id: allati, text: "allati", feedback: "allati is for a feminine noun or a plural of things. Misbah is one masculine lamp." }
-          - { id: none, text: "no relative word at all", feedback: "The lamp is definite, \"the lamp\", so a relative word is needed." }
+          - { id: alladhi, text: "alladhī", correct: true, feedback: "Yes. A definite masculine noun takes alladhī, as in al-miṣbāḥu alladhī." }
+          - { id: allati, text: "allatī", feedback: "allatī is for a feminine noun or a plural of things. Miṣbāḥ is one masculine lamp." }
+          - { id: none, text: "no relative pronoun at all", feedback: "The lamp is definite, \"the lamp\", so a relative pronoun is needed." }
         unsure: "Ask the gender of the noun before the clause."
         hint: "Look at the noun, not the object."
         retry:
-          prompt: "A new card must say which box is meant: the one that holds the keys. Sunduq, a box, is masculine. Which word starts the clause?"
+          prompt: "A new card must say which box is meant: the one that holds the keys. Ṣundūq, a box, is masculine. Which word comes before the clause?"
           options:
-            - { id: alladhi, text: "alladhi", correct: true, feedback: "Yes. A definite masculine noun takes alladhi." }
-            - { id: allati, text: "allati", feedback: "The noun is sunduq, masculine. allati does not fit it." }
+            - { id: alladhi, text: "alladhī", correct: true, feedback: "Yes. A definite masculine noun takes alladhī." }
+            - { id: allati, text: "allatī", feedback: "The noun is ṣundūq, masculine. allatī does not fit it." }
             - { id: man, text: "man", feedback: "man means whoever and does not describe a box." }
 
 recall:
   - { id: ar-g10.u8.l29.r1, q: "What two jobs does a good label do?", a: "It names the object and says which one is meant." }
-  - { id: ar-g10.u8.l29.r2, q: "Why does the card about the map use allati?", a: "The noun kharita is feminine." }
+  - { id: ar-g10.u8.l29.r2, q: "Why does the card about the map use allatī?", a: "The noun kharīṭa is feminine." }
 paper:
   title: Draft two cards
-  text: "Pick the map and the box. For each, write in Latin letters the sentence of the lesson or the unit that names it, and its English. Mark the noun and the relative word."
+  text: "Pick the map and the box. For each, write in Latin letters the sentence of the lesson or the unit that names it, and its English. Mark the noun and the relative pronoun."

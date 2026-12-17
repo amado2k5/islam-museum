@@ -6,12 +6,12 @@ title: When the museum was closed
 question: What does kana change?
 outcome:
   id: ar-g10.u6.o2
-  can: add kana to a sentence and give the predicate the object form
+  can: add kāna to a sentence and give the predicate the accusative
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: kana, term: kana, plain: "a word meaning was, put before a sentence; it changes the predicate" }
+  - { id: kana, term: kāna, plain: "a word meaning was, put before a sentence; its predicate is then accusative" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -28,49 +28,50 @@ steps:
         prompt: "In the notice, which word has changed from its usual ending of -un?"
         options:
           - { id: closed, text: "The word for closed", correct: true, feedback: "Yes. It is mughlaqan, with -an." }
-          - { id: museum, text: "The word for the museum", feedback: "l-mathafu ends in -u, the subject form." }
-          - { id: kana, text: "The word kana", feedback: "kana is a verb meaning was; it is not the noun that changed here." }
-        unsure: "Read the endings of the two words after kana."
+          - { id: museum, text: "The word for the museum", feedback: "al-matḥafu ends in -u, the nominative." }
+          - { id: kana, text: "The word kāna", feedback: "kāna is a verb meaning was; it is not the noun that changed here." }
+        unsure: "Read the endings of the two words after kāna."
         hint: "Compare each ending with the word on its own."
 
   - id: read
-    title: What kana does
+    title: What kāna does
     minutes: 5
     blocks:
       - type: gloss
         term: kana
       - type: words
         title: Words for this lesson
-        entries: [kana, mathaf, mughlaq, s21]
+        entries: [kana, kanat, mathaf, mughlaq, s21]
       - type: text
         text: |
-          {w:kana} means was. It goes in front of a sentence about a subject and a predicate. The subject keeps the subject form, so the museum stays l-mathafu. The predicate takes the object form, so closed becomes mughlaqan.
+          {w:kana} means was. It goes in front of a sentence about a subject and a predicate. The subject stays nominative, so the museum is al-matḥafu. The predicate becomes accusative, so closed is mughlaqan. kāna governs the whole predicate phrase, not merely the next word.
 
-          This is the mirror of inna. After inna, the subject changes and the predicate does not. After kana, the predicate changes and the subject does not.
+          This mirrors inna. After inna the subject is accusative and the predicate nominative. After kāna it is the other way round.
+
+          kāna is the form for one male or masculine thing spoken about. For a feminine singular subject it is {w:kanat}. This lesson practises only the masculine singular.
+
       - type: compare
-        title: inna and kana side by side
-        columns: [inna, kana]
+        title: inna and kāna side by side
+        columns: [inna, kāna]
         rows:
-          - { label: Subject, cells: ["Object form", "Subject form"] }
-          - { label: Predicate, cells: ["Subject form", "Object form"] }
+          - { label: Subject, cells: ["Accusative", "Nominative"] }
+          - { label: Predicate, cells: ["Nominative", "Accusative"] }
       - type: example
         title: A worked example
         setup: "Read {w:s21} It means: the museum was closed."
         moves:
-          - { label: Find kana, text: "It opens the sentence." }
-          - { label: Subject, text: "l-mathafu keeps -u." }
+          - { label: Find kāna, text: "It opens the sentence." }
+          - { label: Subject, text: "al-matḥafu keeps -u." }
           - { label: Predicate, text: "mughlaqan takes -an." }
       - type: more
         title: Where this comes from
-        text: "A grammar of 1911 by G. W. Thatcher describes the endings after kana. No Arabic teacher has checked this course."
+        text: "A grammar of 1911 by G. W. Thatcher describes the endings after kāna. No Arabic teacher has checked this course."
         source: "w:thatcher-arabic-grammar"
       - type: text
         text: |
           Notice what stays the same. The museum is still what the sentence is about, and closed is still what is said about it. Only the time and the ending of the second word differ from a sentence about now. So you do not need to relearn the nouns, only to watch the one ending.
 
-          When you write a notice about yesterday, start with kana, then name the thing, then say what it was like. Read your line back and ask which word is the thing and which describes it. Check that the thing ends in -u and the description in -an.
-
-          The word kana is used here in one form only, for one thing spoken about.
+          When you write a notice about yesterday, start with kāna, then name the thing, then say what it was like. Read your line back and ask which word is the thing and which describes it. Check that the thing ends in -u and the description in -an.
 
   - id: try
     title: Which form where
@@ -81,13 +82,13 @@ steps:
         evidence: guided
         prompt: "Sort these words from the cards by their form. {w:s20} means: truly, the lamp is old."
         categories:
-          - { id: subj, label: "Subject form" }
-          - { id: obj, label: "Object form" }
+          - { id: subj, label: "Nominative" }
+          - { id: obj, label: "Accusative" }
         items:
-          - { id: a, text: "l-mathafu (the museum, after kana)", category: subj, feedback: "kana leaves the subject in the subject form." }
-          - { id: b, text: "mughlaqan (closed, after kana)", category: obj, feedback: "kana gives the predicate the object form." }
-          - { id: c, text: "l-misbaha (the lamp, after inna)", category: obj, feedback: "inna gives the subject the object form." }
-          - { id: d, text: "qadimun (old, after inna)", category: subj, feedback: "inna leaves the predicate in the subject form." }
+          - { id: a, text: "al-matḥafu (the museum, after kāna)", category: subj, feedback: "kāna leaves the subject in the nominative." }
+          - { id: b, text: "mughlaqan (closed, after kāna)", category: obj, feedback: "kāna gives the predicate the accusative." }
+          - { id: c, text: "al-miṣbāḥa (the lamp, after inna)", category: obj, feedback: "inna gives the subject the accusative." }
+          - { id: d, text: "qadīmun (old, after inna)", category: subj, feedback: "inna leaves the predicate in the nominative." }
         hint: "For each word, ask which front word it follows and what job it does."
 
   - id: repair
@@ -96,9 +97,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely slip is to treat kana like inna and give the subject -a. Ask first which word opens the sentence. Then name the subject and the predicate. Only then choose the ending.
+          The likely slip is to treat kāna like inna and give the subject -a. Ask first which word opens the sentence. Then name the subject and the predicate. Only then choose the ending.
 
-          If you remember only one thing: kana changes what is said about the subject.
+          If you remember only one thing: kāna changes what is said about the subject.
 
   - id: elsewhere
     title: A sentence moved to yesterday
@@ -107,23 +108,23 @@ steps:
       - type: choice
         id: lamp
         evidence: independent
-        prompt: "Put kana in front of {w:s14} (the lamp is old). Which is right?"
+        prompt: "Put kāna in front of {w:s14} (the lamp is old). Which is right?"
         options:
-          - { id: pred, text: "al-misbahu stays; qadimun becomes qadiman.", correct: true, feedback: "Yes. kana changes the predicate only." }
-          - { id: subj, text: "al-misbahu becomes l-misbaha; qadimun stays.", feedback: "That is what inna does. kana changes the other word." }
-          - { id: both, text: "al-misbahu becomes l-misbaha; qadimun becomes qadiman.", feedback: "kana does not change the subject." }
-        unsure: "Think of the two columns: inna and kana."
-        hint: "Ask which of the two words kana changes."
+          - { id: pred, text: "al-miṣbāḥu stays; qadīmun becomes qadīman.", correct: true, feedback: "Yes. kāna changes the predicate only." }
+          - { id: subj, text: "al-miṣbāḥu becomes al-miṣbāḥa; qadīmun stays.", feedback: "That is what inna does. kāna changes the other word." }
+          - { id: both, text: "al-miṣbāḥu becomes al-miṣbāḥa; qadīmun becomes qadīman.", feedback: "kāna does not change the subject." }
+        unsure: "Think of the two columns: inna and kāna."
+        hint: "Ask which of the two words kāna changes."
         retry:
-          prompt: "Put kana in front of {w:s17} (the door of the museum is open). Which word takes the object form?"
+          prompt: "Put kāna in front of {w:s17} (the door of the museum is open). Which word takes the accusative?"
           options:
-            - { id: open, text: "maftuhun, as maftuhan", correct: true, feedback: "Yes. It is the predicate." }
-            - { id: door, text: "babu, as baba", feedback: "The door is the subject and keeps -u after kana." }
-            - { id: mus, text: "l-mathafi, as l-mathafa", feedback: "The museum is the second noun of a pair and keeps -i." }
+            - { id: open, text: "maftūḥun, as maftūḥan", correct: true, feedback: "Yes. It is the predicate." }
+            - { id: door, text: "bābu, as bāba", feedback: "The door is the subject and keeps -u after kāna." }
+            - { id: mus, text: "al-matḥafi, as al-matḥafa", feedback: "The museum is the second noun of a pair and keeps -i." }
 
 recall:
-  - { id: ar-g10.u6.l22.r1, q: "What does kana mean in this course?", a: "Was." }
-  - { id: ar-g10.u6.l22.r2, q: "Which word takes the object form after kana?", a: "The predicate. The subject keeps the subject form." }
+  - { id: ar-g10.u6.l22.r1, q: "What does kāna mean in this course?", a: "Was." }
+  - { id: ar-g10.u6.l22.r2, q: "Which word takes the accusative after kāna?", a: "The predicate. The subject stays nominative." }
 paper:
   title: A two-column page
-  text: "Draw two columns headed inna and kana. In each, write subject and predicate and the form each takes. Then add the course sentence that shows it: s20 for inna, s21 for kana, copied in transliteration."
+  text: "Draw two columns headed inna and kāna. In each, write subject and predicate and the form each takes. Then add the course sentence that shows it: {w:s20} for inna, {w:s21} for kāna, copied in transliteration."

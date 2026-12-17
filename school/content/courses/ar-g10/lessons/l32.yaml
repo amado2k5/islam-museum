@@ -47,7 +47,7 @@ steps:
         entries: [s10, e1, misbah, saa]
       - type: text
         text: |
-          Read the lamp card: {w:s10} It means "This is a lamp that a craftsman made." Its claims are few: it is a lamp, and a craftsman made it. Misbah is indefinite, so no relative word is used; the -hu on sana'ahu points back to the lamp. We cannot learn the craftsman's name, the date or the place.
+          Read the lamp card: {w:s10} It means "This is a lamp that a craftsman made." Its claims are few: it is a lamp, and a craftsman made it. Miṣbāḥ is indefinite, so no relative pronoun is used; the -hu on ṣanaʿahu points back to the lamp. We cannot learn the craftsman's name, the date or the place.
 
           The sand clock card: {w:e1} "This is a sand clock that the students use." We learn that students use it. We cannot learn who the students are, how often, or what for.
 
@@ -64,7 +64,7 @@ steps:
           - { label: Answer, text: "\"The card does not say how old it is.\"" }
       - type: more
         title: The source for the form
-        text: "Thatcher's grammar of 1911 is the course's source for the rule that an indefinite noun takes no relative word. The exhibit was invented for this course."
+        text: "Thatcher's grammar of 1911 is the course's source for the rule that an indefinite noun takes no relative pronoun. The exhibit was invented for this course."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -74,13 +74,13 @@ steps:
       - type: sort
         id: facts
         evidence: guided
-        prompt: "Use the lamp card, s10. Does it tell a visitor each thing?"
+        prompt: "Use the lamp card, {w:s10}. Does it tell a visitor each thing?"
         categories:
           - { id: told, label: The card says it }
           - { id: not-told, label: The card does not say it }
         items:
-          - { id: a, text: "This object is a lamp.", category: told, feedback: "The word misbahun says it." }
-          - { id: b, text: "A craftsman made it.", category: told, feedback: "sana'ahu hirafiyyun says it." }
+          - { id: a, text: "This object is a lamp.", category: told, feedback: "The word miṣbāḥun says it." }
+          - { id: b, text: "A craftsman made it.", category: told, feedback: "ṣanaʿahu ḥirafiyyun says it." }
           - { id: c, text: "The craftsman's name.", category: not-told, feedback: "No name appears." }
           - { id: d, text: "The year it was made.", category: not-told, feedback: "No date appears." }
           - { id: e, text: "The town it came from.", category: not-told, feedback: "No place appears." }
@@ -92,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          It is tempting to fill gaps so that a card sounds richer. Do not. If you want to say more, find out first; until then write what you know and leave the rest out. You can add one plain sentence such as "The maker's name is not known."
+          It is tempting to fill gaps so that a card sounds richer. Do not. If you want to say more, find out first; until then write what you know and leave the rest out. You can add one plain sentence such as "This label does not identify the maker."
 
   - id: elsewhere
     title: The map card
@@ -103,8 +103,8 @@ steps:
         evidence: independent
         prompt: "The map card says {w:s2} (This is the map that a student drew.). Which question can it not answer?"
         options:
-          - { id: place, text: "Which place does the map show?", correct: true, feedback: "Yes. The card says who drew it, not what it shows." }
-          - { id: drew, text: "What kind of person drew it?", feedback: "The card says a student drew it." }
+          - { id: place, text: "Which place does the map show?", correct: true, feedback: "Yes. The card says what kind of person drew it, a student, but not which place it shows." }
+          - { id: drew, text: "What kind of person drew it?", feedback: "It can: a student. It does not say which student." }
           - { id: what, text: "What kind of object is it?", feedback: "The card calls it a map." }
         unsure: "Check each question against the words of the card."
         hint: "Ask which question has no word to answer it."
@@ -116,7 +116,7 @@ steps:
             - { id: kind, text: "What sort of clock is it?", feedback: "The card calls it a sand clock." }
 
 recall:
-  - { id: ar-g10.u8.l32.r1, q: "Why does the lamp card use no relative word?", a: "The noun misbah is indefinite." }
+  - { id: ar-g10.u8.l32.r1, q: "Why does the lamp card use no relative pronoun?", a: "The noun miṣbāḥ is indefinite." }
   - { id: ar-g10.u8.l32.r2, q: "What should a guide say when the card does not answer a question?", a: "That the card does not say, without guessing." }
 paper:
   title: Known and not known

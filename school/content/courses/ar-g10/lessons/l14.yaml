@@ -2,18 +2,18 @@ id: ar-g10.u4.l14
 unit: ar-g10.u4
 number: 14
 slug: object-ending-a
-title: The ending of what receives
+title: The ending of the object
 question: "Which ending does an object take?"
 outcome:
   id: ar-g10.u4.o14
-  can: "mark the object form in -a"
+  can: "mark the accusative in -a"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: object, term: object, plain: "the person or thing that receives the action" }
-  - { id: objform, term: object form, plain: "the form of a noun that is the object, ending in -a when definite" }
-sources: ["w:thatcher-arabic-grammar"]
+  - { id: object, term: object, plain: "the noun a verb acts on" }
+  - { id: objform, term: accusative, plain: "the case of the object of a verb, among other uses" }
+sources: ["q:96:5", "w:thatcher-arabic-grammar"]
 
 steps:
   - id: open
@@ -28,14 +28,14 @@ steps:
         evidence: predict
         prompt: "Which word do you think names the thing that the action happens to?"
         options:
-          - { id: label, text: "l-bitaqata, the label", correct: true, feedback: "Yes. The label is read, and its ending is -a." }
-          - { id: visitor, text: "z-za'iru, the visitor", feedback: "The visitor does the reading. Ask what is read." }
-          - { id: verb, text: "qara'a, read", feedback: "That is the action itself, not a thing that receives it." }
+          - { id: label, text: "al-biṭāqata, the label", correct: true, feedback: "Yes. The label is read, and its ending is -a." }
+          - { id: visitor, text: "al-zāʾiru, the visitor", feedback: "The visitor does the reading. Ask what is read." }
+          - { id: verb, text: "qaraʾa, read", feedback: "That is the action itself, not a thing that receives it." }
         unsure: "Ask: what did the visitor read?"
-        hint: "First ask who acts, then ask what is acted on."
+        hint: "First find the subject of read, then its object."
 
   - id: read
-    title: The object form
+    title: The accusative
     minutes: 5
     blocks:
       - type: gloss
@@ -44,57 +44,61 @@ steps:
         term: objform
       - type: words
         title: Words for this lesson
-        entries: [s15, s4, s1]
+        entries: [s15, s4, s1, s27]
       - type: figure
         asset: ar-g10-u4-ending-chart
       - type: text
         text: |
-          The object of a verb takes the *object form*. A definite noun then ends in *-a*. In the visitor card, *l-bitaqata* is what is read, so it ends in -a, while the doer *z-za'iru* ends in -u.
+          The object of a verb takes the *accusative* case. A definite noun then ends in *-a*. In the visitor card, al-biṭāqata is what is read, so it ends in -a, while the subject al-zāʾiru ends in -u.
 
-          Look at this one too: {w:s4} The speaker saw a man, and the man wrote a letter. *R-rajula* is what is seen, so it ends in -a. *R-risalata* is what is written, so it ends in -a too. In the card about the lamp, {w:s1} *l-qa'ata*, the hall, receives the lighting.
+          Look at this one too: {w:s4} The speaker saw the man, who wrote the letter. Al-rajula is what is seen, and al-risālata is what is written, so both are accusative. In {w:s1} al-qāʿata, the hall, receives the lighting.
 
-          So one noun can end in -u in one sentence and -a in another. The word stays; its job changes. To test a word, ask whether the action happens to it. If the answer is yes, and the noun has *al*, expect -a.
+          One noun can end in -u in one sentence and -a in another; the word stays, and its role changes. In a passive sentence such as {w:s27} the noun that receives the action is the grammatical subject, so it is nominative, not accusative. And not every accusative noun is an object, as you will see with inna.
       - type: example
         title: A worked example
         setup: "Take {w:s4}"
         moves:
-          - { label: Find the verbs, text: "Ra'aytu, I saw, and kataba, wrote." }
-          - { label: Ask what is seen, text: "R-rajula, the man, ending in -a." }
-          - { label: Ask what is written, text: "R-risalata, the letter, ending in -a." }
+          - { label: Find the verbs, text: "Raʾaytu, I saw, and kataba, wrote." }
+          - { label: Ask what is seen, text: "Al-rajula, the man, ending in -a." }
+          - { label: Ask what is written, text: "Al-risālata, the letter, ending in -a." }
+      - type: source
+        ref: "q:96:5"
+        teach: "This verse says: teacheth man that which he knew not."
+        applies: "The verb for taught has two objects here: al-insāna, man, the one taught, in the accusative, and mā, that which, what is taught. Mā does not change its ending."
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 sets out the case endings in lessons 6 and 7 and treats their use. This course restates the point in its own words."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
-    title: Doer or object?
+    title: Subject or object?
     minutes: 5
     blocks:
       - type: sort
         id: job
         evidence: guided
-        prompt: "Sort each word by the job it has in its sentence."
+        prompt: "Sort each word by its role in its sentence."
         categories:
-          - { id: doer, label: "Doer" }
+          - { id: doer, label: "Subject" }
           - { id: obj, label: "Object" }
         items:
-          - { id: i1, text: "z-za'iru (in: the visitor read the label)", category: doer, feedback: "The visitor reads, and the ending is -u." }
-          - { id: i2, text: "l-bitaqata (in: the visitor read the label)", category: obj, feedback: "The label is read, and the ending is -a." }
-          - { id: i3, text: "r-risalata (in: the man who wrote the letter)", category: obj, feedback: "The letter is what is written." }
-          - { id: i4, text: "l-mudiru (in: I read what the director wrote)", category: doer, feedback: "The director wrote, and the ending is -u." }
-        hint: "Ask who does and who or what receives."
+          - { id: i1, text: "al-zāʾiru (in: the visitor read the label)", category: doer, feedback: "The visitor is the subject, and the ending is -u." }
+          - { id: i2, text: "al-biṭāqata (in: the visitor read the label)", category: obj, feedback: "The label is read, and the ending is -a." }
+          - { id: i3, text: "al-risālata (in: the man who wrote the letter)", category: obj, feedback: "The letter is what is written." }
+          - { id: i4, text: "al-mudīru (in: I read what the director wrote)", category: doer, feedback: "The director is the subject, and the ending is -u." }
+        hint: "Find the verb, then its subject and its object."
       - type: order
         id: check
         evidence: guided
         prompt: "Rebuild the sentence: the worker put the lamp on the table."
         items:
-          - { id: a, text: "wada'a (put)" }
-          - { id: b, text: "l-'amilu (the worker)" }
-          - { id: c, text: "l-misbaha (the lamp)" }
-          - { id: d, text: "'ala t-tawilati (on the table)" }
+          - { id: a, text: "waḍaʿa (put)" }
+          - { id: b, text: "al-ʿāmilu (the worker)" }
+          - { id: c, text: "al-miṣbāḥa (the lamp)" }
+          - { id: d, text: "ʿalā al-ṭāwilati (on the table)" }
         orders:
           - [a, b, c, d]
-        why: "The verb, then the doer in -u, then the object in -a, then where. The word after 'ala ends in -i."
+        why: "The verb, then the subject in -u, the object in -a, then where. The noun after ʿalā is genitive, in -i."
         hint: "Ask: what was put, and by whom?"
 
   - id: repair
@@ -103,9 +107,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is to give the object the -u of the subject, because the noun looks familiar from the word list. The list shows the subject form only. In a sentence, ask who does and who receives, then choose the ending.
-
-          If the word is what the action happens to, it takes -a when definite.
+          The likely mistake is to give the object the -u of the nominative, because the noun looks familiar from the word list, which shows that case. In a sentence, find the verb, its subject and its object, then choose the ending.
 
   - id: elsewhere
     title: The hall lamp
@@ -117,23 +119,23 @@ steps:
       - type: choice
         id: put
         evidence: independent
-        prompt: "Which word is the object of wada'a?"
+        prompt: "Which word is the object of waḍaʿa?"
         options:
-          - { id: lamp, text: "l-misbaha, the lamp", correct: true, feedback: "Yes. The lamp is what gets put, and its ending is -a." }
-          - { id: worker, text: "l-'amilu, the worker", feedback: "The worker does the putting, so the ending is -u." }
-          - { id: table, text: "t-tawilati, the table", feedback: "It follows 'ala and ends in -i. It is where the lamp goes, not what is put." }
+          - { id: lamp, text: "al-miṣbāḥa, the lamp", correct: true, feedback: "Yes. The lamp is what gets put, and its ending is -a." }
+          - { id: worker, text: "al-ʿāmilu, the worker", feedback: "The worker is the subject, so the ending is -u." }
+          - { id: table, text: "al-ṭāwilati, the table", feedback: "It follows ʿalā and ends in -i. It is where the lamp goes, not what is put." }
         unsure: "Ask: what did the worker put?"
         hint: "Find the action, then ask what it happens to."
         retry:
           prompt: "Another card: {w:s1} Which word receives the lighting?"
           options:
-            - { id: hall, text: "l-qa'ata, the hall", correct: true, feedback: "Yes. The hall is lit, and the ending is -a." }
-            - { id: lamp, text: "l-misbahu, the lamp", feedback: "The lamp is what lights. Ask what is lit." }
-            - { id: who, text: "lladhi, who", feedback: "That is the relative word. It names no thing that is lit." }
+            - { id: hall, text: "al-qāʿata, the hall", correct: true, feedback: "Yes. The hall is lit, and the ending is -a." }
+            - { id: lamp, text: "al-miṣbāḥu, the lamp", feedback: "The lamp is what lights. Ask what is lit." }
+            - { id: who, text: "alladhī, who", feedback: "That is the relative pronoun. It names no thing that is lit." }
 
 recall:
   - { id: ar-g10.u4.l14.r1, q: "Which ending does a definite object take?", a: "-a." }
-  - { id: ar-g10.u4.l14.r2, q: "What two questions tell the doer from the object?", a: "Who does the action, and who or what receives it?" }
+  - { id: ar-g10.u4.l14.r2, q: "What two questions tell the subject from the object?", a: "What is the subject of the verb, and what is its object?" }
 paper:
   title: Two colours of line
-  text: "Copy the visitor sentence in Latin letters. Draw a wavy line under the doer and a straight line under the object, then write the last vowel of each beside it."
+  text: "Copy the visitor sentence in Latin letters, or in Arabic script from its word entry. Draw a wavy line under the subject and a straight line under the object, then write the last vowel of each beside it."

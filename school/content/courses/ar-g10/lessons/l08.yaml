@@ -16,21 +16,21 @@ sources: ["w:thatcher-arabic-grammar"]
 
 steps:
   - id: open
-    title: Which girl
+    title: Which girl student
     minutes: 3
     blocks:
       - type: story
         text: |
-          A visitor to a made-up hall says, "The girl whose mother is a teacher is here." His friend asks how Arabic can say whose, since none of the words learned so far means it.
+          A visitor to a made-up hall says, "The girl student whose mother is a teacher is here." His friend asks how Arabic can say whose, since none of the words learned so far means it.
       - type: choice
         id: predict
         evidence: predict
-        prompt: "Which English rewording could Arabic use instead of whose?"
+        prompt: "Which word-for-word gloss shows how Arabic says whose? (A gloss is not natural English.)"
         options:
-          - { id: her, text: "The girl who her mother is a teacher is here.", correct: true, feedback: "Yes. The word her stands for the girl inside the clause." }
-          - { id: she, text: "The girl who she is a teacher is here.", feedback: "That would make the girl the teacher. The card says her mother is." }
-          - { id: and, text: "The girl and a teacher are here today.", feedback: "That loses the link between the girl and the teacher." }
-        unsure: "Think of a word that stands for the girl and can stick to mother."
+          - { id: her, text: "Gloss: the girl student who her mother is a teacher, here.", correct: true, feedback: "Yes. The gloss shows her standing for the girl student. In good English we say whose." }
+          - { id: she, text: "Gloss: the girl student who she is a teacher, here.", feedback: "That would make the girl student the teacher. The card says her mother is." }
+          - { id: and, text: "Gloss: the girl student and a teacher, here.", feedback: "That loses the link between the girl student and the teacher." }
+        unsure: "Think of a word that stands for the girl student and can stick to mother."
         hint: "Ask which small word means belonging to her."
 
   - id: read
@@ -44,20 +44,20 @@ steps:
         entries: [allati, taliba, s6]
       - type: text
         text: |
-          Here is the sentence in Arabic: {w:s6} It means: The girl whose mother is a teacher is here.
+          Here is the sentence in Arabic: {w:s6} It means: The girl student whose mother is a teacher is here.
 
-          Look at ummuha. It is the word for mother with the ending -ha, her. So ummuha means her mother. The clause is ummuha mu'allimatun: her mother is a teacher.
+          Look at ummuhā. It is the word for mother with the ending -ha, her. So ummuhā means her mother. The clause is ummuhā muʿallimatun: her mother is a teacher.
 
-          The word {w:allati} is used because {w:taliba} is feminine. It links the clause to the girl. The -ha points back to the girl, who stands before allati.
+          The word {w:allati} is used because {w:taliba} is feminine. It links the clause to the girl student. The -ha points back to the girl student, who stands before allatī.
 
-          The last word, huna, means here, and it is what the sentence says about the girl. Lift out the clause and you still have: the girl is here.
+          The last word, hunā, means here, and it is what the sentence says about the girl student. Lift out the clause and you still have: the girl student is here.
       - type: example
         title: A worked example
         setup: "Read {w:s6} step by step."
         moves:
-          - { label: Find the noun before, text: "at-talibatu, the girl." }
-          - { label: Find the clause, text: "ummuha mu'allimatun, her mother is a teacher." }
-          - { label: Point back, text: "The -ha on ummu- stands for the girl." }
+          - { label: Find the noun before, text: "al-ṭālibatu, the girl student." }
+          - { label: Find the clause, text: "ummuhā muʿallimatun, her mother is a teacher." }
+          - { label: Point back, text: "The -ha on ummu- stands for the girl student." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
@@ -78,10 +78,10 @@ steps:
           - { id: out, label: "Outside the clause" }
           - { id: in, label: "Inside the clause" }
         items:
-          - { id: girl, text: "at-talibatu (the girl)", category: out, feedback: "This is the noun the clause describes." }
-          - { id: mother, text: "ummuha (her mother)", category: in, feedback: "The clause begins with her mother." }
-          - { id: teacher, text: "mu'allimatun (a teacher)", category: in, feedback: "This says what her mother is." }
-          - { id: here, text: "huna (here)", category: out, feedback: "This says what is true of the girl, outside the clause." }
+          - { id: girl, text: "al-ṭālibatu (the girl student)", category: out, feedback: "This is the noun the clause describes." }
+          - { id: mother, text: "ummuhā (her mother)", category: in, feedback: "The clause begins with her mother." }
+          - { id: teacher, text: "muʿallimatun (a teacher)", category: in, feedback: "This says what her mother is." }
+          - { id: here, text: "hunā (here)", category: out, feedback: "This says what is true of the girl student, outside the clause." }
         hint: "The clause is a whole small sentence that could stand alone once you know who her is."
 
   - id: repair
@@ -90,7 +90,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is to write whose as one word and leave out the pronoun on the noun. Without -ha, the clause would speak of a mother, and nothing would say she belongs to the girl.
+          The likely mistake is to write whose as one word and leave out the pronoun on the noun. Without -ha, the clause would speak of a mother, and nothing would say she belongs to the girl student.
 
           Ask what inside the clause stands for the noun. Here it is the ending on ummu-.
 
@@ -100,27 +100,27 @@ steps:
     blocks:
       - type: story
         text: |
-          Amal writes a draft card: "The girl, allati, mother, a teacher, is here." She has the word for who and the word for teacher, but the card does not yet say whose mother it is.
+          Amal writes a draft card: "The girl student, allatī, mother, a teacher, is here." She has the word for who and the word for teacher, but the card does not yet say whose mother it is.
       - type: choice
         id: missing
         evidence: independent
         prompt: "What must be added inside the clause?"
         options:
-          - { id: ha, text: "The ending -ha on the word for mother.", correct: true, feedback: "Yes. It makes mother into her mother and points back to the girl." }
-          - { id: ladhi, text: "A second word for who, before huna.", feedback: "The clause already has its link. It needs something for whose." }
-          - { id: fihi, text: "The word fihi, to show she is inside.", feedback: "Fihi means in it. The card is about belonging, not place." }
+          - { id: ha, text: "The ending -ha on the word for mother.", correct: true, feedback: "Yes. It makes mother into her mother and points back to the girl student." }
+          - { id: ladhi, text: "A second word for who, before hunā.", feedback: "The clause already has its link. It needs something for whose." }
+          - { id: fihi, text: "The word fīhi, to show she is inside.", feedback: "Fīhi means in it. The card is about belonging, not place." }
         unsure: "Ask how the clause shows whose mother."
-        hint: "Look at what would make mother belong to the girl."
+        hint: "Look at what would make mother belong to the girl student."
         retry:
           prompt: "In {w:s6} which piece is a noun that carries the pointing pronoun?"
           options:
-            - { id: umm, text: "ummuha, the word for her mother", correct: true, feedback: "Yes. It is a noun with her joined to it." }
-            - { id: teacher, text: "mu'allimatun, the word for a teacher", feedback: "That word says what she is. It has no her joined to it." }
-            - { id: here, text: "huna, the word for here", feedback: "That word says where the girl is. It is not a noun for a person." }
+            - { id: umm, text: "ummuhā, the word for her mother", correct: true, feedback: "Yes. It is a noun with her joined to it." }
+            - { id: teacher, text: "muʿallimatun, the word for a teacher", feedback: "That word says what she is. It has no her joined to it." }
+            - { id: here, text: "hunā, the word for here", feedback: "That word says where the girl student is. It is not a noun for a person." }
 
 recall:
-  - { id: ar-g10.u2.l8.r1, q: "How does Arabic say whose in a relative clause?", a: "With a pronoun joined to the noun inside the clause, such as -ha in ummuha, her mother." }
-  - { id: ar-g10.u2.l8.r2, q: "What does the -ha in ummuha point back to?", a: "The girl, the noun before allati." }
+  - { id: ar-g10.u2.l8.r1, q: "How does Arabic say whose in a relative clause?", a: "With a pronoun joined to the noun inside the clause, such as -ha in ummuhā, her mother." }
+  - { id: ar-g10.u2.l8.r2, q: "What does the -ha in ummuhā point back to?", a: "The girl student, the noun before allatī." }
 paper:
   title: "Whose on paper"
-  text: "Copy at-talibatu llati ummuha mu'allimatun huna. Draw a box round the clause, underline the noun inside it that carries a pronoun, and draw an arrow from -ha to the girl."
+  text: "Copy al-ṭālibatu allatī ummuhā muʿallimatun hunā. Draw a box round the clause, underline the noun inside it that carries a pronoun, and draw an arrow from -ha to the girl student."

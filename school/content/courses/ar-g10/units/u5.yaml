@@ -3,7 +3,7 @@ number: 5
 slug: unit-5
 title: Prepositions and possession
 question: When does a word take -i?
-intro: Some words change their ending because of what stands before them. In this unit you use fi, 'ala, ila and min, join two and three nouns, and check a label for its endings. No Arabic teacher has checked the language.
+intro: Some words change their ending because of what stands before them. In this unit you use fī, ʿalā, ilā and min, join two and three nouns, and check a label for its endings. No Arabic teacher has checked the language.
 lessons:
 - ar-g10.u5.l17
 - ar-g10.u5.l18
@@ -12,10 +12,10 @@ lessons:
 likely_error: Giving the first noun of an idafa 'the'.
 repair: Drop al- from the first noun.
 summary_points:
-- A noun after fi, 'ala, ila or min takes -i with the word for the, and -in without it.
-- In a pair of possession the first noun has no al- and no -n, and the second noun takes the third form.
+- A noun after fī, ʿalā, ilā or min is genitive; an ordinary singular noun shows -i with al- or -in with tanwin.
+- In a pair of possession the first noun has no al- and no tanwin, the second is genitive, and the last noun decides if the whole is definite.
 - In a chain of nouns a middle noun is second in one pair and first in the next.
-- Check a label by asking what stands before each noun and what job it does.
+- Check a label by finding each noun's phrase, what stands before it and which case its job needs.
 key_visual: ar-g10-u5-two-reasons
 handout:
   title: Why -i? A check sheet
@@ -59,7 +59,7 @@ investigation:
     - type: sort
       id: why
       evidence: guided
-      prompt: Why does each word take the third form?
+      prompt: Why does each word take the genitive?
       categories:
       - id: prep
         label: A preposition
@@ -67,25 +67,25 @@ investigation:
         label: Second noun of a pair
       items:
       - id: table
-        text: t-tawilati (the table)
+        text: al-ṭāwilati (the table)
         category: prep
-        feedback: It follows 'ala, on.
+        feedback: It follows ʿalā, on.
       - id: museum
-        text: l-mathafi in babu l-mathafi
+        text: al-matḥafi in bābu al-matḥafi
         category: pair
         feedback: It is the second noun of the pair.
       - id: hall
-        text: l-qa'ati in fi l-qa'ati
+        text: al-qāʿati in fī al-qāʿati
         category: prep
-        feedback: It follows fi, in.
+        feedback: It follows fī, in.
       - id: director
-        text: l-mudiri in sunduqi l-mudiri
+        text: al-mudīri in ṣundūqi al-mudīri
         category: pair
         feedback: It is the second noun of the pair.
       - id: show
-        text: l-ma'ridi in ila l-ma'ridi
+        text: al-maʿriḍi in ilā al-maʿriḍi
         category: prep
-        feedback: It follows ila, to.
+        feedback: It follows ilā, to.
       hint: 'Look at the word just before: is it a small word or a noun?'
   - id: make
     title: Write your five labels
@@ -93,21 +93,21 @@ investigation:
     blocks:
     - type: teachback
       id: labels
-      prompt: 'Write five labels on paper: for a table, a museum door, a hall, an exhibition and a box. Use fi, ''ala, ila or min, or a pair of nouns. Write the Arabic by copying the words table, or in Latin letters, with an English line under each.'
-      model: 'On the table: ''ala t-tawilati. The door of the museum: babu l-mathafi. In the hall: fi l-qa''ati. To the exhibition: ila l-ma''ridi. From a box: min sunduqin. Each noun after a preposition, and each second noun of a pair, takes -i or -in.'
+      prompt: 'Write five labels on paper: for a table, a museum door, a hall, an exhibition and a box. Use fī, ʿalā, ilā or min, or a pair of nouns. Write the Arabic by copying the words table, or in Latin letters, with an English line under each.'
+      model: 'On the table: ʿalā al-ṭāwilati. The door of the museum: bābu al-matḥafi. In the hall: fī al-qāʿati. To the exhibition: ilā al-maʿriḍi. From a box: min ṣundūqin. Each noun after a preposition, and each second noun of a pair, is genitive: -i or -in for these ordinary nouns.'
       criteria:
       - Each noun after a preposition ends in -i or -in.
-      - In each pair the first noun has no al- and no -n.
+      - In each pair the first noun has no al- and no tanwin.
       - Each label has an English line that keeps the meaning.
     - type: choice
       id: fix
       evidence: independent
-      prompt: A sixth card reads al-miftahu s-sunduqi and is meant to say the key of the box. What is wrong?
+      prompt: A sixth card reads al-miftāḥu al-ṣundūqi and is meant to say the key of the box. What is wrong?
       options:
       - id: first
         text: The first noun should lose al-.
         correct: true
-        feedback: Yes. The first noun of a pair takes no word for the.
+        feedback: Yes. The first noun of a pair takes no al-.
       - id: second
         text: The second noun should end in -u.
         feedback: The second noun is right to end in -i.
@@ -117,22 +117,22 @@ investigation:
       unsure: Check the first noun of the pair.
       hint: Ask what the first noun of a pair loses.
       retry:
-        prompt: Another card reads fi l-mathafu. What is wrong?
+        prompt: Another card reads fī al-matḥafu. What is wrong?
         options:
         - id: i
           text: The noun should end in -i.
           correct: true
-          feedback: Yes. A noun after fi takes the third form.
+          feedback: Yes. A noun after fī takes the genitive.
         - id: al
           text: The noun should lose al-.
-          feedback: A noun after a preposition may keep the word for the.
+          feedback: A noun after a preposition may keep al-.
         - id: none
           text: Nothing is wrong with it.
-          feedback: -u is the subject form, and a preposition stands before it.
+          feedback: -u is the nominative, and a preposition stands before it.
   product: Five label cards with an English line under each.
   self_check:
   - Every noun after a preposition ends in -i or -in.
-  - In every pair the first noun has no al- and no -n.
+  - In every pair the first noun has no al- and no tanwin.
   - I can say why each -i is there.
   - My English keeps the meaning, not word for word.
   paper: Cut five slips. Write the English on one side and the label on the other. Shuffle, then check each label from the English side.
@@ -146,7 +146,7 @@ checks:
       kind: recall
       rationale: Recall of how a chain of nouns carries al-, from lesson 3.
       type: choice
-      prompt: In a chain of three nouns such as the key of the director's box, which noun carries the word for the?
+      prompt: In the tag about the key of the director's box, which noun carries al-?
       options:
       - id: last
         text: The last noun in the chain.
@@ -154,7 +154,7 @@ checks:
         feedback: Yes. The earlier nouns are each first of a pair and take no al-.
       - id: first
         text: The first noun in the chain.
-        feedback: The first noun of a pair takes no word for the.
+        feedback: The first noun of a pair takes no al-.
       - id: mid
         text: The middle noun in the chain.
         feedback: The middle noun is also a first noun, so it has no al-.
@@ -165,7 +165,7 @@ checks:
       kind: meaning
       rationale: Meaning of a two-noun phrase, from lesson 2.
       type: choice
-      prompt: What does babu l-mathafi mean?
+      prompt: What does bābu al-matḥafi mean?
       options:
       - id: door
         text: the door of the museum
@@ -204,18 +204,18 @@ checks:
       kind: apply
       rationale: Checking a draft label, from lesson 4.
       type: choice
-      prompt: A draft label shows 'ala t-tawilatu. What should a checker write?
+      prompt: A draft label shows ʿalā al-ṭāwilatu. What should a checker write?
       options:
       - id: i
-        text: '''ala t-tawilati'
+        text: 'ʿalā al-ṭāwilati'
         correct: true
-        feedback: Yes. After 'ala the noun takes -i.
+        feedback: Yes. After ʿalā the noun takes -i.
       - id: a
-        text: '''ala t-tawilata'
-        feedback: -a is the object form, and here 'ala stands before the noun.
+        text: 'ʿalā al-ṭāwilata'
+        feedback: -a is the accusative, and here ʿalā stands before the noun.
       - id: same
-        text: '''ala t-tawilatu, unchanged'
-        feedback: -u is the subject form, not the form after a preposition.
+        text: 'ʿalā al-ṭāwilatu, unchanged'
+        feedback: -u is the nominative, not the form after a preposition.
       unsure: Look at what comes before the noun.
       hint: Name the word before the noun.
     - id: ar-g10.u5.ca.5
@@ -226,15 +226,15 @@ checks:
       prompt: Which phrase means the pen of the teacher?
       options:
       - id: ok
-        text: qalamu l-mu'allimi
+        text: qalamu al-muʿallimi
         correct: true
         feedback: Yes. No al- on the first noun and -i on the second.
       - id: al
-        text: al-qalamu l-mu'allimi
+        text: al-qalamu al-muʿallimi
         feedback: The first noun of a pair takes no al-.
       - id: nom
-        text: qalamu l-mu'allimu
-        feedback: The second noun of a pair takes the third form.
+        text: qalamu al-muʿallimu
+        feedback: The second noun of a pair takes the genitive.
       unsure: Think about each noun's place in the pair.
       hint: Check the first noun's start, then the second noun's end.
   b:
@@ -265,7 +265,7 @@ checks:
       kind: meaning
       rationale: Meaning of a pair, from lesson 2.
       type: choice
-      prompt: What does miftahu s-sunduqi mean?
+      prompt: What does miftāḥu al-ṣundūqi mean?
       options:
       - id: key
         text: the key of the box
@@ -304,12 +304,12 @@ checks:
       kind: apply
       rationale: Checking a draft label, from lesson 4.
       type: choice
-      prompt: A draft shows al-miftahu l-mu'allimi for the key of the teacher. What is the fix?
+      prompt: A draft shows al-miftāḥu al-muʿallimi for the key of the teacher. What is the fix?
       options:
       - id: drop
         text: Take al- off the first noun.
         correct: true
-        feedback: Yes. The first noun of a pair has no word for the.
+        feedback: Yes. The first noun of a pair has no al-.
       - id: nom
         text: Give the second noun -u.
         feedback: The second noun is already in the right form.
@@ -326,16 +326,16 @@ checks:
       prompt: Which phrase means in a letter?
       options:
       - id: in
-        text: fi risalatin
+        text: fī risālatin
         correct: true
-        feedback: Yes. After fi the noun takes the third form, -in without the word for the.
+        feedback: Yes. After fī the noun takes the genitive, -in without al-.
       - id: un
-        text: fi risalatun
-        feedback: -un is the subject form.
+        text: fī risālatun
+        feedback: -un is the nominative.
       - id: an
-        text: fi risalatan
-        feedback: -an is the object form.
-      unsure: Think of a noun without the word for the.
+        text: fī risālatan
+        feedback: -an is the accusative.
+      unsure: Think of a noun without al-.
       hint: Ask which form follows a preposition.
 updated: '2026-12-16'
 review:

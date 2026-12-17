@@ -6,14 +6,14 @@ title: An invitation arrives
 question: "How do I answer an invitation?"
 outcome:
   id: ar-g10.u7.o28
-  can: read an invitation to an exhibition and reply with thanks in the polite plural
+  can: read an invitation to an exhibition and reply with thanks, accepting or declining
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: invitation, term: invitation, plain: "a letter that asks you to come to something" }
   - { id: reply, term: reply, plain: "the letter you send back in answer" }
-  - { id: relative-clause, term: relative clause, plain: "a small sentence that says which noun you mean" }
+  - { id: relative-clause, term: relative clause, plain: "a clause that describes a noun, often saying which one is meant" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -47,48 +47,49 @@ steps:
         term: relative-clause
       - type: words
         title: Words for this lesson
-        entries: [l7, l8, allati, maarad]
+        entries: [l7, l8, l9, l10, allati, maarad]
       - type: text
         text: |
-          The card says: {w:l7} It means "We are pleased to invite you to the exhibition." The -kum in nad'uwakum, "invite you", is the polite plural.
+          The card says: {w:l7} It means "We are pleased to invite you to the exhibition." It goes to a family, so -kum in nadʿuwakum is an ordinary plural, more than one person, not only politeness.
 
-          The reply begins: {w:l8} It means "Thank you for your letter that reached us yesterday."
+          The reply begins: {w:l8} The relative pronoun {w:allati} follows risāla, a feminine definite noun, and waṣalatnā amsi says which letter. The letter is the grammatical subject, shown by the verb, and -nā is "us". Here -kum can address an institution or several people.
 
-          This sentence has a *relative clause*. {w:allati} is used because risala, the letter, is feminine. The clause, wasalatna amsi, says which letter: the one that reached us yesterday. Here the letter is the doer, and the verb shows it, so no extra pointing pronoun is needed. The -na on wasalatna is "us".
+          Then answer the question. To accept: {w:l9} To decline: {w:l10}
 
-          Both lines are common modern formulas written from an AI's knowledge. No reference was opened for them and no Arabic teacher has checked them.
-      - type: text
-        text: |
-          Read the reply aloud in English before you copy it. It does two things: it thanks, and it says which letter is meant, so the writers know that their card has reached you.
+          These are common modern formulas from an AI's knowledge. No reference was opened and no Arabic teacher has checked them.
+
       - type: example
         title: A worked example
         setup: "Lina answers the card."
         moves:
-          - { label: Name the invitation, text: "She has read yasurruna an nad'uwakum ila l-ma'ridi (We are pleased to invite you to the exhibition)." }
-          - { label: Thank, text: "She writes ashkurukum 'ala risalatikumu llati wasalatna amsi (Thank you for your letter that reached us yesterday)." }
+          - { label: Name the invitation, text: "She has read yasurrunā an nadʿuwakum ilā al-maʿriḍi (We are pleased to invite you to the exhibition)." }
+          - { label: Thank, text: "She writes ashkurukum ʿalā risālatikumu allatī waṣalatnā amsi (Thank you for your letter that reached us yesterday)." }
+          - { label: Answer, text: "If the family can go: yasurrunā an naqbala daʿwatakum (We are pleased to accept your invitation). If not: naʿtadhiru ʿan ʿadami al-ḥuḍūri (We are sorry that we cannot attend)." }
           - { label: Close, text: "She adds the thanks and the respectful line at the end." }
       - type: more
         title: Relative clauses
-        text: "Thatcher's grammar of 1911 is the course's source for alladhi, allati and the clause they begin. It is not the source for these letter lines."
+        text: "Thatcher's grammar of 1911 is the course's source for alladhī, allatī and the clause after them. It is not the source for these letter lines."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
-    title: Sort the two letters
+    title: Sort the lines
     minutes: 4
     blocks:
       - type: sort
         id: which-letter
         evidence: guided
-        prompt: Does each line belong to the invitation or to the reply?
+        prompt: What does each line do?
         categories:
-          - { id: invite, label: Invitation }
-          - { id: answer, label: Reply }
+          - { id: invite, label: Invites }
+          - { id: accept, label: Accepts }
+          - { id: decline, label: Declines }
+          - { id: thank, label: Only thanks }
         items:
-          - { id: a, text: "yasurruna an nad'uwakum ila l-ma'ridi (We are pleased to invite you to the exhibition)", category: invite, feedback: "It asks the reader to come." }
-          - { id: b, text: "ashkurukum 'ala risalatikumu llati wasalatna amsi (Thank you for your letter that reached us yesterday)", category: answer, feedback: "It answers a letter that has arrived." }
-          - { id: c, text: "We are glad to have you come to our show.", category: invite, feedback: "These English words ask someone to come." }
-          - { id: d, text: "Your letter arrived, and thank you for it.", category: answer, feedback: "These English words respond to a letter." }
-        hint: "Ask whether the line asks someone to come or answers a letter."
+          - { id: a, text: "yasurrunā an nadʿuwakum ilā al-maʿriḍi", category: invite, feedback: "nadʿuwakum is we invite you." }
+          - { id: b, text: "yasurrunā an naqbala daʿwatakum", category: accept, feedback: "naqbala is we accept; it begins like the invitation, so read past the first word." }
+          - { id: c, text: "naʿtadhiru ʿan ʿadami al-ḥuḍūri", category: decline, feedback: "It apologises for not attending." }
+          - { id: d, text: "ashkurukum ʿalā risālatikumu allatī waṣalatnā amsi", category: thank, feedback: "It thanks for the letter but does not yet say yes or no." }
+        hint: "Find the verb in each line and ask what the writers do."
 
   - id: repair
     title: Keep the respect
@@ -96,7 +97,7 @@ steps:
     blocks:
       - type: text
         text: |
-          An invitation can feel friendly, and it is tempting to answer with "Great, see you!" In a formal reply, keep the thanks, the plural you and a respectful close. Any real answer to a real invitation is for a parent or carer to send.
+          An invitation can feel friendly, and it is tempting to answer with "Great, see you!" In a formal reply, keep the thanks, a clear yes or no and a respectful close. Any real answer to a real invitation is for a parent or carer to send.
 
   - id: elsewhere
     title: A new card
@@ -105,23 +106,23 @@ steps:
       - type: choice
         id: new-card
         evidence: independent
-        prompt: "A made-up museum writes to a school club that it is pleased to invite them. Which opening of the reply fits?"
+        prompt: "A made-up museum invites a school club, which cannot come. Which reply fits?"
         options:
-          - { id: thanks, text: "Thank them for the letter that reached you.", correct: true, feedback: "Yes. That is what the second line of this lesson does, in the polite plural." }
-          - { id: time, text: "Ask them to tell you a suitable time.", feedback: "That asks for a time but does not yet thank them for their letter." }
-          - { id: again, text: "Invite them to the same exhibition.", feedback: "They invited you. A reply answers that." }
-        unsure: "Look for the line that answers a letter."
-        hint: "Ask what a reply acknowledges first."
+          - { id: thanks, text: "Thank them for the letter, then say naʿtadhiru ʿan ʿadami al-ḥuḍūri.", correct: true, feedback: "Yes. It acknowledges the letter and declines clearly and politely." }
+          - { id: time, text: "Thank them for the letter, then ask for a suitable time to visit.", feedback: "The museum still does not learn whether the club is coming to the exhibition." }
+          - { id: again, text: "Thank them for the letter, then say yasurrunā an naqbala daʿwatakum.", feedback: "That line accepts, but the club cannot come." }
+        unsure: "Look for the line that says the writers cannot come."
+        hint: "Ask what the museum needs to know."
         retry:
-          prompt: "In a new made-up reply, which word joins \"your letter\" to \"reached us yesterday\"?"
+          prompt: "In a new made-up reply, which relative pronoun joins \"your letter\" to \"reached us yesterday\"?"
           options:
-            - { id: allati, text: "allati, because risala is feminine", correct: true, feedback: "Yes. The noun is feminine and definite, so allati is used." }
-            - { id: alladhi, text: "alladhi, because a letter is a thing", feedback: "Look at the noun before: risala is feminine." }
-            - { id: none, text: "no word, because the letter is definite", feedback: "A definite noun takes a relative word. Only an indefinite noun does without one." }
+            - { id: allati, text: "allatī, because risāla is feminine", correct: true, feedback: "Yes. The noun is feminine and definite, so allatī is used." }
+            - { id: alladhi, text: "alladhī, because a letter is a thing", feedback: "Look at the noun before: risāla is feminine." }
+            - { id: none, text: "no relative pronoun, because the letter is definite", feedback: "After a definite noun a relative pronoun is used. After an indefinite noun it is not." }
 
 recall:
-  - { id: ar-g10.u7.l28.r1, q: "What does the line that begins yasurruna do?", a: "It invites: we are pleased to invite you to the exhibition." }
-  - { id: ar-g10.u7.l28.r2, q: "Why is it risalatikumu llati and not alladhi?", a: "Risala is feminine, so the relative word is allati." }
+  - { id: ar-g10.u7.l28.r1, q: "What does the line that begins yasurrunā do?", a: "It invites: we are pleased to invite you to the exhibition." }
+  - { id: ar-g10.u7.l28.r2, q: "Why is it risālatikumu allatī and not alladhī?", a: "Risāla is feminine, so the relative pronoun is allatī." }
 paper:
   title: Answer a card
-  text: "Copy the invitation line and the reply line with their meanings. Underline allati in the reply and draw an arrow back to the noun it describes."
+  text: "Copy the invitation line and write two replies, one that accepts and one that declines, each starting with the thanks line. Underline allatī and draw an arrow back to the noun it describes. Send nothing."

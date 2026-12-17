@@ -3,16 +3,16 @@ unit: ar-g10.u1
 number: 2
 slug: choosing-allati-for-the-map
 title: "Which word for the map"
-question: "When is it allati?"
+question: "When is it allatī?"
 outcome:
   id: ar-g10.u1.o2
-  can: "choose alladhi or allati by looking at the noun before"
+  can: "choose alladhī or allatī by looking at the noun before"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: masculine, term: "masculine", plain: "the group of nouns that take alladhi when there is one of them" }
-  - { id: feminine, term: "feminine", plain: "the group of nouns that take allati when there is one of them" }
+  - { id: masculine, term: "masculine", plain: "the group of nouns that take alladhī when there is one of them" }
+  - { id: feminine, term: "feminine", plain: "the group of nouns that take allatī when there is one of them" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          In the made-up exhibit, a card for the map reads: "This is the map that a student drew." Sami has already written a card for the lamp with alladhi, and he wants to use it again.
+          In the made-up exhibit, a card for the map reads: "This is the map that a student drew." Sami has already written a card for the lamp with alladhī, and he wants to use it again.
       - type: choice
         id: predict
         evidence: predict
@@ -32,7 +32,7 @@ steps:
           - { id: student, text: "The person in the clause, who here is the student.", feedback: "The student is inside the description. Ask which thing the card is about." }
           - { id: place, text: "The place of the card, which here is the wall.", feedback: "Where a card hangs does not change its grammar." }
         unsure: "Ask what the card is describing."
-        hint: "Ask what the relative word stands for."
+        hint: "Ask what the relative pronoun stands for."
 
   - id: read
     title: Two words to choose from
@@ -49,18 +49,19 @@ steps:
         text: |
           Arabic sorts nouns into *masculine* and *feminine*, and things are sorted too. {w:misbah} is masculine and takes {w:alladhi}. {w:kharita} is feminine and takes {w:allati}. Sami's card is {w:s2} It means: This is the map that a student drew.
 
-          The word allati is also used for a plural of things, such as several maps.
+          The pronoun allatī is also used for a plural of things, such as several maps. The noun described may be one word or a longer phrase.
 
-          Among this course's nouns, the feminine ones end in -atun, such as kharitatun. Treat that as a clue for these words only, not as a rule for every Arabic noun.
+          Among this course's nouns, the feminine ones end in -atun, such as kharīṭatun. Treat that as a clue for these words only, not as a rule for every Arabic noun.
 
-          Look also at {w:e1} It means: This is a sand clock that the students use. The sand clock is feminine, and the ending -ha at yasta'miluha points back to it. There is no allati, because it is 'a' sand clock: an indefinite noun takes no relative word.
+          Look also at {w:e1} It means: This is a sand clock that the students use. The sand clock is feminine, and the ending -ha at yastaʿmiluhā points back to it. There is no allatī, because it is 'a' sand clock: an indefinite noun takes no relative pronoun.
       - type: example
         title: A worked example
         setup: "You want to write: the label that is beside the box. Which word comes after 'the label'?"
         moves:
-          - { label: Name the noun, text: "The noun is bitaqatun, a label." }
+          - { label: Name the noun, text: "The noun is biṭāqatun, a label." }
           - { label: Check its group, text: "It is feminine; among these words it ends in -atun." }
-          - { label: Choose, text: "Use allati, as in {w:e2} It means: The label beside the box is in Arabic." }
+          - { label: Choose, text: "Use allatī, as in {w:e2} It means: The label beside the box is in Arabic." }
+          - { label: Look again, text: "Arabic writes no word for is here. After allatī comes only a place phrase, bi-jānibi al-ṣundūqi, so no pronoun points back." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
@@ -78,15 +79,15 @@ steps:
         evidence: guided
         prompt: "Which word goes after each noun when it has 'the'?"
         categories:
-          - { id: m, label: "alladhi" }
-          - { id: f, label: "allati" }
+          - { id: m, label: "alladhī" }
+          - { id: f, label: "allatī" }
         items:
-          - { id: lamp, text: "misbahun (a lamp)", category: m, feedback: "A lamp is masculine, so alladhi." }
-          - { id: map, text: "kharitatun (a map)", category: f, feedback: "A map is feminine, so allati." }
-          - { id: book, text: "kitabun (a book)", category: m, feedback: "A book is masculine, so alladhi." }
-          - { id: clock, text: "sa'atun (a clock)", category: f, feedback: "A clock is feminine, so allati." }
-          - { id: box, text: "sunduqun (a box)", category: m, feedback: "A box is masculine, so alladhi." }
-          - { id: letter, text: "risalatun (a letter)", category: f, feedback: "A letter is feminine, so allati." }
+          - { id: lamp, text: "miṣbāḥun (a lamp)", category: m, feedback: "A lamp is masculine, so alladhī." }
+          - { id: map, text: "kharīṭatun (a map)", category: f, feedback: "A map is feminine, so allatī." }
+          - { id: book, text: "kitābun (a book)", category: m, feedback: "A book is masculine, so alladhī." }
+          - { id: clock, text: "sāʿatun (a clock)", category: f, feedback: "A clock is feminine, so allatī." }
+          - { id: box, text: "ṣundūqun (a box)", category: m, feedback: "A box is masculine, so alladhī." }
+          - { id: letter, text: "risālatun (a letter)", category: f, feedback: "A letter is feminine, so allatī." }
         hint: "Look at the noun itself, and ask which group this course's clue puts it in."
 
   - id: repair
@@ -95,9 +96,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is to write alladhi for every noun because it was the first word you learned. The repair is short: before you write the relative word, look at the noun before it.
+          The likely mistake is to write alladhī for every noun because it was the first word you learned. The repair is short: before you write the relative pronoun, look at the noun before it.
 
-          Do not look inside the clause. In the map card the student is masculine, but the card describes the map, so the word is allati.
+          Do not look inside the clause. In the map card the student is masculine, but the card describes the map, so the word is allatī.
 
   - id: elsewhere
     title: A letter in the case
@@ -105,27 +106,27 @@ steps:
     blocks:
       - type: story
         text: |
-          Layla is writing a card for a letter in a glass case. It will begin: "This is the letter that ..." The noun is risalatun, a letter.
+          Layla is writing a card for a letter in a glass case. It will begin: "This is the letter that ..." The noun is risālatun, a letter.
       - type: choice
         id: letter-word
         evidence: independent
         prompt: "Which word should follow the noun on Layla's card?"
         options:
-          - { id: f, text: "allati, because a letter is a feminine noun.", correct: true, feedback: "Yes. The noun before decides, and risalatun is feminine." }
-          - { id: m, text: "alladhi, because a man may have written it.", feedback: "Who wrote it does not matter here. Look at the noun the card describes." }
-          - { id: none, text: "No word, because a letter is only a thing.", feedback: "Things have a group too. With 'the letter', a relative word is needed." }
+          - { id: f, text: "allatī, because a letter is a feminine noun.", correct: true, feedback: "Yes. The noun before decides, and risālatun is feminine." }
+          - { id: m, text: "alladhī, because a man may have written it.", feedback: "Who wrote it does not matter here. Look at the noun the card describes." }
+          - { id: none, text: "No word, because a letter is only a thing.", feedback: "Things have a group too. With 'the letter', a relative pronoun is needed." }
         unsure: "Find the noun and ask which group it is in."
         hint: "Ask what the card is about, not who made it."
         retry:
           prompt: "Another card begins: This is the pen that ... The noun is qalamun, a pen. Which word follows it?"
           options:
-            - { id: m, text: "alladhi, because a pen is a masculine noun.", correct: true, feedback: "Yes. A pen is masculine, and it does not end in -atun." }
-            - { id: f, text: "allati, because a student may have used it.", feedback: "The one who uses it does not decide. Look at the noun itself." }
-            - { id: none, text: "No word, because a pen is only a thing.", feedback: "With 'the pen' a relative word is needed." }
+            - { id: m, text: "alladhī, because a pen is a masculine noun.", correct: true, feedback: "Yes. A pen is masculine, and it does not end in -atun." }
+            - { id: f, text: "allatī, because a student may have used it.", feedback: "The one who uses it does not decide. Look at the noun itself." }
+            - { id: none, text: "No word, because a pen is only a thing.", feedback: "With 'the pen' a relative pronoun is needed." }
 
 recall:
-  - { id: ar-g10.u1.l2.r1, q: "Which word follows one feminine noun with 'the'?", a: "allati." }
-  - { id: ar-g10.u1.l2.r2, q: "What decides the choice between alladhi and allati?", a: "The noun before the relative word, the one being described." }
+  - { id: ar-g10.u1.l2.r1, q: "Which word follows one feminine noun with 'the'?", a: "allatī." }
+  - { id: ar-g10.u1.l2.r2, q: "What decides the choice between alladhī and allatī?", a: "The noun being described, which comes before the relative pronoun." }
 paper:
   title: "Two piles"
-  text: "Cut six slips and write one noun on each: lamp, map, book, clock, box, letter. Put them into an alladhi pile and an allati pile. Check: the map, the clock and the letter are in the allati pile."
+  text: "Cut six slips and write one noun on each: lamp, map, book, clock, box, letter. Put them into an alladhī pile and an allatī pile. Check: the map, the clock and the letter are in the allatī pile."

@@ -2,17 +2,17 @@ id: ar-g10.u4.l16
 unit: ar-g10.u4
 number: 16
 slug: find-the-job-of-a-word
-title: The job behind the ending
+title: The role behind the ending
 question: "How do I find the job of a word?"
 outcome:
   id: ar-g10.u4.o16
-  can: "diagnose the job of each word in a short sentence"
+  can: "diagnose the grammatical role of each noun in a short sentence"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: job, term: job, plain: "the part a word plays in a sentence, such as doer or object" }
-  - { id: form, term: form, plain: "the shape a noun takes, shown here by its ending" }
+  - { id: job, term: grammatical role, plain: "the part a noun plays, such as subject or object" }
+  - { id: form, term: case, plain: "nominative, accusative or genitive, shown here by the ending" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -22,15 +22,15 @@ steps:
     blocks:
       - type: story
         text: |
-          Three cards lie on the made-up exhibit table. One says the lamp is old, one that the visitor read the label, and one that somebody saw a visitor in the hall. A guide must say what each noun is doing.
+          Three cards lie on the made-up exhibit table. One says the lamp is old, one that the visitor read the label, and one that somebody saw a visitor in the hall. A guide must say what role each noun has.
       - type: choice
         id: predict
         evidence: predict
         prompt: "What should the guide ask first about a sentence?"
         options:
-          - { id: action, text: "Is there an action, and if so, who does it and who receives it?", correct: true, feedback: "Yes. The jobs come from the sentence. The ending then confirms them." }
-          - { id: first, text: "Which word comes first, since the first word is the doer?", feedback: "The order alone does not decide. In the visitor card the verb comes first." }
-          - { id: long, text: "Which word is longest, since long words do more?", feedback: "Length tells nothing about the job." }
+          - { id: action, text: "Is there a verb, and if so what are its subject and object?", correct: true, feedback: "Yes. The roles come from the sentence, and the ending confirms them." }
+          - { id: first, text: "Which word comes first, since the first word is the subject?", feedback: "The order alone does not decide. In the visitor card the verb comes first." }
+          - { id: long, text: "Which word is longest, since long words do more?", feedback: "Length tells nothing about the role." }
         unsure: "Think about what helped you tell the visitor from the label."
         hint: "Ask what the sentence is about before you look at endings."
 
@@ -44,45 +44,49 @@ steps:
         term: form
       - type: words
         title: Words for this lesson
-        entries: [s14, s15, s19]
+        entries: [s14, s15, s19, s27, s28]
       - type: text
         text: |
-          To find a word's *job*, work in order. First, is there a verb? If there is no verb, the sentence has a subject and a predicate, both in the subject form. If there is a verb, ask who does it: that word is in the subject form. Then ask what receives it: that word is in the object form. A noun after a word such as *fi* or *'ala* takes the third form.
+          To find a noun's *role*, work in order. First, is there a verb? If there is none, the sentence has a subject and a predicate: the subject and a single noun or adjective predicate are nominative, but a predicate made with a preposition keeps its noun genitive, as in {w:s28}
 
-          Only then look at the ending. It should match the job. If it does not, check your answer.
+          If there is a verb, find its grammatical subject: it is nominative, even when the verb is passive, as in {w:s27} Then find the object: it is accusative. A noun after fī or ʿalā, or second in a construct, is genitive.
 
-          Read {w:s14}: no verb, so both words are in the subject form. In {w:s19} the speaker does the seeing, shown in the verb, and *za'iran* is the object.
+          Only then look at the ending. It should match the role. If it does not, check your answer.
+      - type: text
+        text: |
+          Nouns that are neither subject nor object have a case too. In the card about the visitor in the hall, al-qāʿati is genitive because it follows fī, however the English words it.
       - type: example
         title: A worked example
         setup: "Diagnose {w:s15}"
         moves:
-          - { label: Verb, text: "Qara'a, read: there is an action." }
-          - { label: Who does it, text: "Z-za'iru, ending in -u." }
-          - { label: What receives it, text: "L-bitaqata, ending in -a." }
+          - { label: Verb, text: "Qaraʾa, read: there is an action." }
+          - { label: Subject, text: "al-zāʾiru, nominative, ending in -u." }
+          - { label: Object, text: "al-biṭāqata, accusative, ending in -a." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 treats the case endings in lessons 6 and 7 and has a lesson on the use of the cases. This course restates the point in its own words."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
-    title: Sort the jobs
+    title: Sort the roles
     minutes: 5
     blocks:
       - type: sort
         id: jobs
         evidence: guided
-        prompt: "Give each word its job in its own sentence."
+        prompt: "Give each word its role in its own sentence."
         categories:
           - { id: subj, label: "Subject of a sentence with no verb" }
           - { id: pred, label: "Predicate" }
-          - { id: doer, label: "Doer" }
+          - { id: doer, label: "Subject of a verb" }
           - { id: obj, label: "Object" }
         items:
-          - { id: i1, text: "al-misbahu (in: the lamp is old)", category: subj, feedback: "The card is about the lamp." }
-          - { id: i2, text: "qadimun (in: the lamp is old)", category: pred, feedback: "It is what is said about the lamp." }
-          - { id: i3, text: "z-za'iru (in: the visitor read the label)", category: doer, feedback: "The visitor reads." }
-          - { id: i4, text: "l-bitaqata (in: the visitor read the label)", category: obj, feedback: "The label is read." }
-          - { id: i5, text: "za'iran (in: I saw a visitor)", category: obj, feedback: "The visitor is seen." }
+          - { id: i1, text: "al-miṣbāḥu (in: the lamp is old)", category: subj, feedback: "The card is about the lamp." }
+          - { id: i2, text: "qadīmun (in: the lamp is old)", category: pred, feedback: "It is what is said about the lamp." }
+          - { id: i3, text: "al-zāʾiru (in: the visitor read the label)", category: doer, feedback: "It is the subject of read." }
+          - { id: i4, text: "al-biṭāqata (in: the visitor read the label)", category: obj, feedback: "The label is read." }
+          - { id: i5, text: "zāʾiran (in: I saw a visitor)", category: obj, feedback: "It is the object of saw." }
+          - { id: i6, text: "al-risālatu (in: the letter was written)", category: doer, feedback: "The subject of a passive verb is nominative." }
         hint: "For each, ask first whether its sentence has a verb."
       - type: order
         id: steps
@@ -90,12 +94,12 @@ steps:
         prompt: "Put the diagnosis in order, using the method in the lesson."
         items:
           - { id: a, text: "Look for a verb." }
-          - { id: b, text: "Ask who does it." }
-          - { id: c, text: "Ask what receives it." }
+          - { id: b, text: "Find its grammatical subject." }
+          - { id: c, text: "Find its object." }
           - { id: d, text: "Check that each ending matches." }
         orders:
           - [a, b, c, d]
-        why: "The lesson's order: verb first, then doer, then object, then the check."
+        why: "The lesson's order: verb first, then subject, then object, then the check."
         hint: "Which step does the lesson leave until last?"
 
   - id: repair
@@ -104,9 +108,9 @@ steps:
     blocks:
       - type: text
         text: |
-          It is tempting to read the last vowel first and guess. A word's ending can match more than one job: -u may be the subject of a sentence without a verb, or the doer of a verb.
+          It is tempting to read the last vowel first and guess. An ending can match more than one role: -u may be the subject of a sentence without a verb, or the subject of a verb.
 
-          So work from the sentence to the ending, not the other way round. If doer and object seem swapped, ask who does and who receives.
+          So work from the sentence to the ending. If subject and object seem swapped, ask again which the verb is about.
 
   - id: elsewhere
     title: A sentence you have not diagnosed
@@ -118,23 +122,23 @@ steps:
       - type: choice
         id: lamp
         evidence: independent
-        prompt: "What job does l-misbaha have in this card?"
+        prompt: "What role does al-miṣbāḥa have in this card?"
         options:
           - { id: obj, text: "It is the object: it is what gets put.", correct: true, feedback: "Yes. The lamp receives the putting, and ends in -a." }
-          - { id: doer, text: "It is the doer: it is the thing on the table.", feedback: "Being on the table is the result. Ask who does the putting." }
-          - { id: place, text: "It is the place: it shows where something goes.", feedback: "The place is t-tawilati, after 'ala. The lamp is what is moved." }
-        unsure: "Find the action first, then ask who and what."
+          - { id: doer, text: "It is the subject: it is the thing on the table.", feedback: "Being on the table is the result. The worker is the subject." }
+          - { id: place, text: "It is the place: it shows where something goes.", feedback: "The place is al-ṭāwilati, genitive after ʿalā. The lamp is what is moved." }
+        unsure: "Find the verb first, then its subject and object."
         hint: "Ask: what did the worker put?"
         retry:
-          prompt: "Now read {w:s13} What job does l-mudiru have?"
+          prompt: "Now read {w:s13} What role does al-mudīru have?"
           options:
-            - { id: doer, text: "It is the doer of the writing.", correct: true, feedback: "Yes. The director wrote, and the noun ends in -u." }
-            - { id: obj, text: "It is the object that gets read.", feedback: "What is read is the thing written, ma. The director wrote it." }
-            - { id: after, text: "It is a noun after a word like fi.", feedback: "No such word stands before it, and it does not end in -i." }
+            - { id: doer, text: "It is the subject of the writing.", correct: true, feedback: "Yes. The director is the subject, so the noun ends in -u." }
+            - { id: obj, text: "It is the object that gets read.", feedback: "What is read is the thing written, mā. The director wrote it." }
+            - { id: after, text: "It is genitive, after a word like fī.", feedback: "No such word stands before it, and it does not end in -i." }
 
 recall:
-  - { id: ar-g10.u4.l16.r1, q: "What do you ask first when you find the job of a word?", a: "Whether there is a verb, and if so who does it and what receives it." }
-  - { id: ar-g10.u4.l16.r2, q: "What form do both parts of a sentence with no verb take?", a: "The subject form." }
+  - { id: ar-g10.u4.l16.r1, q: "What do you ask first when you find the role of a noun?", a: "Whether there is a verb, and if so what are its subject and object." }
+  - { id: ar-g10.u4.l16.r2, q: "What case are a subject and a single noun or adjective predicate in a sentence with no verb?", a: "Nominative." }
 paper:
   title: A diagnosis sheet
-  text: "Choose the three cards of this lesson. For each, write the verb or no verb, then each noun with its job and its last vowel, and check that they agree."
+  text: "Choose the three cards of this lesson. For each, write the verb or no verb, then each noun with its role, case and last vowel, and check that they agree. Then copy one card in Arabic script from its word entry, if you can."

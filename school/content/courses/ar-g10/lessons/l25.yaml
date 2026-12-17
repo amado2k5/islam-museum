@@ -50,7 +50,7 @@ steps:
         entries: [l1, l2, mudir, risala]
       - type: text
         text: |
-          Many formal letters in Modern Standard Arabic open with two set lines. The first is the address line: {w:l1} It means "Dear respected Director," and it names the role and shows respect.
+          One common template for a formal letter in Modern Standard Arabic opens with two set lines; other formal letters may open differently. The first is the address line: {w:l1} It means "Dear respected Director," and it names the role and shows respect.
 
           The second is the greeting: {w:l2} It means "With good greetings, and now to the matter." It wishes the reader well, then turns to the business of the letter.
 
@@ -64,8 +64,8 @@ steps:
         title: A worked example
         setup: "Lina, a made-up pupil, writes to the director of a museum she has never visited. How does she start?"
         moves:
-          - { label: Name the reader, text: "She copies the address line, as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)." }
-          - { label: Greet, text: "She copies the greeting, tahiyyatan tayyibatan wa-ba'du." }
+          - { label: Name the reader, text: "She copies the address line, al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)." }
+          - { label: Greet, text: "She copies the greeting, taḥiyyatan ṭayyibatan wa-baʿdu." }
           - { label: Then business, text: "Only after these two lines does she say why she writes." }
       - type: more
         title: What the grammar book does and does not cover
@@ -81,9 +81,9 @@ steps:
         evidence: guided
         prompt: "Put the start of a formal letter in order: the reader is named first, the greeting comes next, and the request comes last."
         items:
-          - { id: greet, text: "tahiyyatan tayyibatan wa-ba'du (With good greetings, and now to the matter)" }
-          - { id: ask, text: "aktubu ilaykum li-atluba ziyarata l-mathafi (I am writing to you to ask to visit the museum)" }
-          - { id: name, text: "as-sayyidu l-mudiru l-muhtaramu (Dear respected Director)" }
+          - { id: greet, text: "taḥiyyatan ṭayyibatan wa-baʿdu (With good greetings, and now to the matter)" }
+          - { id: ask, text: "aktubu ilaykum li-aṭluba ziyārata al-matḥafi (I am writing to you to ask to visit the museum)" }
+          - { id: name, text: "al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)" }
         orders:
           - [name, greet, ask]
         why: "The address line names the reader, the greeting wishes the reader well, and then the business starts."
@@ -119,7 +119,7 @@ steps:
             - { id: date, text: "A second greeting in English.", feedback: "Another greeting does not name the reader." }
 
 recall:
-  - { id: ar-g10.u7.l25.r1, q: "What are the two set lines that open the letter in this lesson?", a: "The address line, as-sayyidu l-mudiru l-muhtaramu, and the greeting, tahiyyatan tayyibatan wa-ba'du." }
+  - { id: ar-g10.u7.l25.r1, q: "What are the two set lines that open the letter in this lesson?", a: "The address line, al-sayyidu al-mudīru al-muḥtaramu, and the greeting, taḥiyyatan ṭayyibatan wa-baʿdu." }
   - { id: ar-g10.u7.l25.r2, q: "What does wa-ba'du signal in the greeting line?", a: "The line turns from the good wishes to the matter of the letter." }
 paper:
   title: Two lines on paper

@@ -4,26 +4,26 @@ slug: unit-4
 title: Endings for subject and object
 question: How does an ending show a job?
 intro: |
-  In Arabic the end of a noun often shows its job. In this unit you meet the subject form in -u and -un, the object form in -a and -an, and a way to find the job of any word in a short sentence. No Arabic teacher has checked the language.
+  In Arabic the end of a noun often shows its case. In this unit you meet the nominative in -u and -un, the accusative in -a and -an, the genitive after a preposition, and a way to find the role of a noun. The endings are those of ordinary singular nouns. No Arabic teacher has checked the language.
 lessons: [ar-g10.u4.l13, ar-g10.u4.l14, ar-g10.u4.l15, ar-g10.u4.l16]
 likely_error: "Putting -u on the object."
-repair: "Ask who does and who receives. The receiver takes the object form."
+repair: "Find the verb, then its grammatical subject (nominative) and its object (accusative)."
 summary_points:
-  - "The subject form ends in -u when definite and -un when indefinite."
-  - "The subject and predicate of a sentence with no verb, and the doer of a verb, take the subject form."
-  - "The object of a verb takes the object form: -a when definite, -an when indefinite."
-  - "To find a job, look for a verb, ask who does and who receives, then check the ending."
+  - "Nominative: -u when definite or first in a construct, -un with tanwīn, for ordinary singular nouns."
+  - "The subject of a verb, even a passive one, and a nominal subject with a single noun or adjective predicate are nominative."
+  - "The object of a verb is accusative: -a when definite, -an with tanwīn."
+  - "After a preposition or second in a construct the noun is genitive: -i or -in."
 key_visual: ar-g10-u4-ending-chart
 handout:
-  title: Endings by job
+  title: Endings by case
   task: |
-    Draw a table with three columns: job, with al, without al. Add rows for the subject form, the object form and the form after words such as fi. Fill the endings -u, -un, -a, -an, -i and -in. Under each row write one word from a lesson sentence that shows it, or leave the space empty if no lesson sentence does.
+    Draw a table with three columns: case, definite, with tanwīn. Add rows for nominative, accusative and genitive. Fill the endings -u, -un, -a, -an, -i and -in. Under each row write one word from a lesson sentence that shows it, or leave the space empty if none does.
   needs: Paper and a pencil.
 investigation:
   id: ar-g10.u4.inv
-  title: A chart of endings by job
+  title: A chart of endings by case
   minutes: 30
-  brief: "Make a chart that shows which ending goes with which job, readable with no colour, and test it on sentences from the exhibit."
+  brief: "Make a chart that shows which ending goes with which case, readable with no colour, and test it on sentences from the exhibit."
   steps:
     - id: sentences
       title: Read the sentences
@@ -49,16 +49,16 @@ investigation:
           evidence: guided
           prompt: Put each word under its ending.
           categories:
-            - { id: u, label: "-u or -un" }
-            - { id: a, label: "-a or -an" }
-            - { id: i, label: "-i" }
+            - { id: u, label: "Nominative: -u or -un" }
+            - { id: a, label: "Accusative: -a or -an" }
+            - { id: i, label: "Genitive: -i" }
           items:
-            - { id: w1, text: "al-misbahu (sentence A)", category: u, feedback: "Subject of a sentence with no verb." }
-            - { id: w2, text: "l-bitaqata (sentence B)", category: a, feedback: "The thing read." }
-            - { id: w3, text: "za'iran (sentence C)", category: a, feedback: "An indefinite object." }
-            - { id: w4, text: "l-qa'ati (sentence C)", category: i, feedback: "After fi." }
-            - { id: w5, text: "l-'amilu (sentence D)", category: u, feedback: "The doer." }
-            - { id: w6, text: "t-tawilati (sentence D)", category: i, feedback: "After 'ala." }
+            - { id: w1, text: "al-miṣbāḥu (sentence A)", category: u, feedback: "Subject of a sentence with no verb." }
+            - { id: w2, text: "al-biṭāqata (sentence B)", category: a, feedback: "The thing read." }
+            - { id: w3, text: "zāʾiran (sentence C)", category: a, feedback: "An indefinite object." }
+            - { id: w4, text: "al-qāʿati (sentence C)", category: i, feedback: "After fī." }
+            - { id: w5, text: "al-ʿāmilu (sentence D)", category: u, feedback: "The subject of put." }
+            - { id: w6, text: "al-ṭāwilati (sentence D)", category: i, feedback: "After ʿalā." }
           hint: "Read the last letters of each word."
     - id: chart
       title: Draw and explain your chart
@@ -66,42 +66,42 @@ investigation:
       blocks:
         - type: example
           title: A worked example
-          setup: "One row of the chart, for the object form."
+          setup: "One row of the chart, for the accusative."
           moves:
-            - { label: Job, text: "Receives the action." }
-            - { label: With al, text: "-a, as in l-bitaqata." }
-            - { label: Without al, text: "-an, as in za'iran." }
+            - { label: Role, text: "Object of the verb." }
+            - { label: Definite, text: "-a, as in al-biṭāqata." }
+            - { label: With tanwīn, text: "-an, as in zāʾiran." }
         - type: teachback
           id: explain
-          prompt: "Draw your chart with words or shapes, not colour, for the subject form and the object form. Then explain it in two sentences and compare with the model."
-          model: "Subject form: -u with al, -un without; used for the doer and for both parts of a sentence with no verb, as in al-misbahu qadimun. Object form: -a with al, -an without; used for what receives the action, as in l-bitaqata and za'iran."
+          prompt: "Draw your chart with words or shapes, not colour, for nominative, accusative and genitive. Explain it in two sentences and compare with the model. Then copy one noun of each case in Arabic script from its sentence, if you can, and check the final mark."
+          model: "Nominative: -u definite, -un with tanwīn; subject of a verb, and subject and single noun or adjective predicate of a sentence with no verb, as in al-miṣbāḥu qadīmun. Accusative: -a, -an; the object, as in al-biṭāqata and zāʾiran. Genitive: -i, -in; after a preposition, as in al-qāʿati."
           criteria:
-            - "It shows both forms without using colour."
-            - "It shows the endings with and without al."
-            - "It names a job for each form."
+            - "It shows all three cases without using colour."
+            - "It shows the endings for definite nouns and for tanwīn."
+            - "It names a role for each case."
         - type: choice
           id: test
           evidence: independent
-          prompt: "A classmate's chart row for the object form shows -u. In the sentence the visitor read the label, which word proves it wrong?"
+          prompt: "A classmate's chart row for the accusative shows -u. In the sentence the visitor read the label, which word proves it wrong?"
           options:
-            - { id: label, text: "l-bitaqata, because the label is read and ends in -a.", correct: true, feedback: "Yes. It is the object and it ends in -a." }
-            - { id: visitor, text: "z-za'iru, because it ends in -u and reads.", feedback: "That word is the doer, so it cannot show what an object does." }
-            - { id: verb, text: "qara'a, because it ends in -a.", feedback: "That is a verb, not a noun receiving an action." }
-          unsure: "Which word receives the reading?"
+            - { id: label, text: "al-biṭāqata, because the label is read and ends in -a.", correct: true, feedback: "Yes. It is the object and it ends in -a." }
+            - { id: visitor, text: "al-zāʾiru, because it ends in -u and reads.", feedback: "That word is the subject, so it cannot show the accusative." }
+            - { id: verb, text: "qaraʾa, because it ends in -a.", feedback: "That is a verb, not a noun receiving an action." }
+          unsure: "Which word is the object of read?"
           hint: "Find the object first, then look at its ending."
           retry:
-            prompt: "Another row shows -u for the doer in an I saw sentence. In sentence C, which word ends in -an?"
+            prompt: "Another row shows -u for the object in the I saw sentence. In sentence C, which word ends in -an?"
             options:
-              - { id: obj, text: "za'iran, the visitor who is seen", correct: true, feedback: "Yes. It is the indefinite object." }
-              - { id: hall, text: "l-qa'ati, the hall", feedback: "That ends in -i after fi." }
-              - { id: verb, text: "ra'aytu, I saw", feedback: "That is the verb, with the doer inside it." }
-  product: "A colour-free chart of the subject and object forms with a short explanation."
+              - { id: obj, text: "zāʾiran, the visitor who is seen", correct: true, feedback: "Yes. It is the indefinite object." }
+              - { id: hall, text: "al-qāʿati, the hall", feedback: "That is genitive, after fī." }
+              - { id: verb, text: "raʾaytu, I saw", feedback: "That is the verb, with its subject inside it." }
+  product: "A colour-free chart of the three cases with a short explanation."
   self_check:
     - "My chart can be read in black and white."
-    - "It shows endings with and without al."
-    - "Each form has a job beside it."
-    - "My object row does not use -u."
-  paper: "Draw the chart on paper with boxes, using a solid line for the subject form and a dashed line for the object form."
+    - "It shows endings for definite nouns and for tanwīn."
+    - "Each case has a role beside it."
+    - "My accusative row does not use -u."
+  paper: "Draw the chart on paper with boxes, using a different line for each of the three cases."
 checks:
   a:
     id: ar-g10.u4.ca
@@ -110,64 +110,64 @@ checks:
       - id: ar-g10.u4.ca.1
         goal: ar-g10.u4.o13
         kind: recall
-        rationale: "Recall of the subject-form endings, lesson 13."
+        rationale: "Recall of the nominative endings, lesson 13."
         type: choice
-        prompt: "Which pair are the subject-form endings, definite then indefinite?"
+        prompt: "Which pair are the nominative endings of an ordinary singular noun, definite then with tanwīn?"
         options:
-          - { id: u, text: "-u and -un", correct: true, feedback: "Yes." }
-          - { id: a, text: "-a and -an", feedback: "Those mark the object form." }
-          - { id: i, text: "-i and -in", feedback: "Those mark the form after words such as fi." }
-        unsure: "Recall the endings for the lamp in the lamp is old."
-        hint: "Ask which form the doer takes, then think of its two endings."
+          - { id: u, text: "-u then -un", correct: true, feedback: "Yes." }
+          - { id: rev, text: "-un then -u", feedback: "Tanwīn is the n sound, so -un goes with it, not with the definite noun." }
+          - { id: a, text: "-a then -an", feedback: "Those are the accusative endings." }
+        unsure: "Recall the endings in the lamp is old."
+        hint: "Ask which case a subject takes."
       - id: ar-g10.u4.ca.2
         goal: ar-g10.u4.o14
         kind: meaning
-        rationale: "Meaning of the object ending, lesson 14."
+        rationale: "Meaning of the accusative ending, lesson 14."
         type: choice
-        prompt: "In {w:s15} (the visitor read the label), what does the -a on l-bitaqata show?"
+        prompt: "In {w:s15} (the visitor read the label), what does the -a on al-biṭāqata show?"
         options:
-          - { id: rec, text: "The label receives the reading.", correct: true, feedback: "Yes. It is the object of the verb." }
-          - { id: do, text: "The label does the reading.", feedback: "The doer is in the subject form, with -u." }
-          - { id: desc, text: "The label is being described as old.", feedback: "No describing word is in this sentence." }
+          - { id: rec, text: "It is the object of the verb.", correct: true, feedback: "Yes. The accusative marks the object here." }
+          - { id: do, text: "It is the subject of the verb.", feedback: "The subject is nominative, with -u." }
+          - { id: desc, text: "It is the second noun of a construct.", feedback: "That noun is genitive, with -i." }
         unsure: "Ask what was read."
-        hint: "Find the action and ask what it happens to."
+        hint: "Find the verb and ask what it acts on."
       - id: ar-g10.u4.ca.3
         goal: ar-g10.u4.o16
         kind: source
         show: "q:96:5"
-        rationale: "Finding who does and who receives in a translated verse, the unit's method."
+        rationale: "The two objects of the verb in 96:5, from lesson 14."
         type: choice
-        prompt: "This verse speaks of teaching. In its English, which one is being taught?"
+        prompt: "The verb for taught in this verse takes two objects. Which are they?"
         options:
-          - { id: man, text: "man, the human being", correct: true, feedback: "Yes. The verse says man is taught." }
-          - { id: one, text: "the one who teaches", feedback: "The one who teaches is the doer, not the receiver." }
-          - { id: not, text: "that which he knew not", feedback: "That names what is taught, not who is taught." }
-        unsure: "Read the English and ask who learns."
-        hint: "Ask who does the teaching, then ask who gets it."
+          - { id: both, text: "man, and that which he knew not", correct: true, feedback: "Yes. One is the person taught, the other what is taught." }
+          - { id: man, text: "man, and the one who teaches him", feedback: "The one who teaches is the subject of the verb, not an object." }
+          - { id: what, text: "that which he knew not, and knowing", feedback: "Knew belongs inside the second object. Who is taught is also an object." }
+        unsure: "Ask who is taught and what is taught."
+        hint: "Ask two questions of the verb: whom, and what."
       - id: ar-g10.u4.ca.4
         goal: ar-g10.u4.o15
         kind: apply
         rationale: "Choosing the -an ending for a new indefinite object, lesson 15."
         type: choice
-        prompt: "The word table gives miftahun, a key. Which form belongs in: I found a key?"
+        prompt: "The word table gives miftāḥun, a key. Which form belongs in: I found a key?"
         options:
-          - { id: an, text: "miftahan", correct: true, feedback: "Yes. An indefinite object takes -an." }
-          - { id: un, text: "miftahun", feedback: "That is the subject form. The key is what was found." }
-          - { id: a, text: "miftaha", feedback: "-a alone goes with a definite object." }
-        unsure: "Is the key being found, and is it particular?"
-        hint: "Ask for the job first, then whether the noun has 'the'."
+          - { id: an, text: "miftāḥan", correct: true, feedback: "Yes. An indefinite object takes -an." }
+          - { id: un, text: "miftāḥun", feedback: "That is the nominative. The key is the object." }
+          - { id: a, text: "miftāḥa", feedback: "-a alone goes with a definite object." }
+        unsure: "Is the key the object, and is it particular?"
+        hint: "Ask for the role first, then whether the noun is definite."
       - id: ar-g10.u4.ca.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at the likely error: the subject ending on an object."
+        rationale: "Transfer aimed at the likely error: the nominative ending on an object."
         type: choice
-        prompt: "A card for the made-up exhibit must say the director opened the box, and the word for box is the object. A learner writes s-sunduqu for the box. What is wrong?"
+        prompt: "A card for the made-up exhibit must say the director opened the box. A learner writes al-ṣundūqu for the box. What is wrong?"
         options:
-          - { id: a, text: "The box receives the action, so it should end in -a.", correct: true, feedback: "Yes. The object form of a definite noun is -a." }
-          - { id: i, text: "The box follows the director, so it should end in -i.", feedback: "Order alone does not call for -i. It follows words such as fi." }
-          - { id: ok, text: "Nothing: a definite noun always keeps -u.", feedback: "The ending depends on the job, not on being definite." }
+          - { id: a, text: "The box is the object, so it should end in -a.", correct: true, feedback: "Yes. A definite object is accusative, in -a." }
+          - { id: i, text: "The box follows the director, so it should end in -i.", feedback: "Order alone does not call for -i. That is for prepositions and constructs." }
+          - { id: ok, text: "Nothing: a definite noun always keeps -u.", feedback: "The ending depends on the role, not on being definite." }
         unsure: "Ask what was opened."
-        hint: "Find the doer and receiver before you look at the ending."
+        hint: "Find the subject and object before you look at the ending."
   b:
     id: ar-g10.u4.cb
     title: Check B
@@ -177,50 +177,50 @@ checks:
         kind: recall
         rationale: "Recall of the indefinite object ending, lesson 15."
         type: choice
-        prompt: "An object with no al ends in which ending?"
+        prompt: "An indefinite object of an ordinary singular noun ends in which ending?"
         options:
           - { id: an, text: "-an", correct: true, feedback: "Yes." }
-          - { id: un, text: "-un", feedback: "That is the indefinite subject form." }
-          - { id: in, text: "-in", feedback: "That is the form after words such as fi, with no al." }
-        unsure: "Think of the word for a visitor in I saw a visitor."
-        hint: "Ask what job an object is and whether it has 'the'."
+          - { id: a, text: "-a", feedback: "That ending is for a definite object." }
+          - { id: in, text: "-in", feedback: "That is the genitive with tanwīn." }
+        unsure: "Think of the visitor in I saw a visitor."
+        hint: "Ask what case an object takes and whether it is definite."
       - id: ar-g10.u4.cb.2
         goal: ar-g10.u4.o13
         kind: meaning
-        rationale: "Meaning of the subject form, lesson 13."
+        rationale: "Meaning of the nominative predicate, lesson 13."
         type: choice
-        prompt: "In {w:s14} (the lamp is old), why does qadimun end in -un?"
+        prompt: "In {w:s14} (the lamp is old), why does qadīmun end in -un?"
         options:
-          - { id: pred, text: "It is the predicate of a sentence with no verb, and has no al.", correct: true, feedback: "Yes. Both reasons together give -un." }
-          - { id: obj, text: "It receives an action from the lamp, and has no al.", feedback: "There is no action here." }
-          - { id: after, text: "It comes after a word such as fi, and has no al.", feedback: "No such word comes before it, and that form ends in -in." }
+          - { id: pred, text: "It is the predicate, a single adjective, with tanwīn.", correct: true, feedback: "Yes. A single adjective predicate is nominative." }
+          - { id: obj, text: "It receives an action from the lamp, with tanwīn.", feedback: "There is no verb here." }
+          - { id: after, text: "It follows a word such as fī, with tanwīn.", feedback: "No such word comes before it, and that case would give -in." }
         unsure: "What does the sentence say about the lamp?"
         hint: "Ask whether the sentence has a verb."
       - id: ar-g10.u4.cb.3
         goal: ar-g10.u4.o16
         kind: source
         show: "q:96:4"
-        rationale: "Finding the doer in a translated verse, the unit's method."
+        rationale: "Finding the subject of a verb in a translated verse, the unit's method."
         type: choice
-        prompt: "The verse speaks of the one who teaches by the pen. What job does that one have in the teaching?"
+        prompt: "The verse speaks of the one who teaches by the pen. What is the role of that one in the teaching?"
         options:
-          - { id: doer, text: "Does the teaching.", correct: true, feedback: "Yes. The one described is the doer of the teaching." }
-          - { id: rec, text: "Is being taught.", feedback: "The verse describes the one who teaches, not a learner." }
-          - { id: pen, text: "Is the tool used for teaching.", feedback: "The pen is the means named, not the one who teaches." }
-        unsure: "Read the English: who does what?"
-        hint: "Ask who carries out the action."
+          - { id: doer, text: "Subject of the verb.", correct: true, feedback: "Yes. The one described is the subject of teaches." }
+          - { id: rec, text: "Object of the verb.", feedback: "The verse describes the one who teaches, not a learner." }
+          - { id: pen, text: "Noun after a preposition.", feedback: "The pen follows the preposition by; the teacher does not." }
+        unsure: "Read the English: what is the verb about?"
+        hint: "Ask who carries out the teaching."
       - id: ar-g10.u4.cb.4
         goal: ar-g10.u4.o14
         kind: apply
-        rationale: "Marking the object in a new sentence, lesson 14."
+        rationale: "Error diagnosis: a passive subject mistaken for an object, lesson 14."
         type: choice
-        prompt: "In {w:s23} (I thanked the teachers), who receives the thanking?"
+        prompt: "A learner marks al-risālatu in {w:s27} as the object, because the letter gets written. What should you say?"
         options:
-          - { id: tea, text: "The teachers, who are thanked.", correct: true, feedback: "Yes. They receive the action." }
-          - { id: me, text: "The speaker, who does the thanking.", feedback: "The speaker does it." }
-          - { id: none, text: "No one, because there is no object.", feedback: "Someone is thanked." }
-        unsure: "Ask who is thanked."
-        hint: "Find the doer, then ask who the action reaches."
+          - { id: subj, text: "It is the subject of a passive verb, so it is nominative.", correct: true, feedback: "Yes. It receives the action but is the grammatical subject." }
+          - { id: obj, text: "Right: whatever receives an action is accusative.", feedback: "The ending is -u, the nominative, and the verb is passive." }
+          - { id: gen, text: "It follows a preposition, so it is genitive.", feedback: "No preposition stands before it." }
+        unsure: "Look at the ending of the noun."
+        hint: "Ask what the verb is grammatically about."
       - id: ar-g10.u4.cb.5
         goal: transfer
         kind: apply
@@ -228,10 +228,10 @@ checks:
         type: choice
         prompt: "A made-up sign must say the student carried the map. Which pair of endings fits the student and the map, in that order?"
         options:
-          - { id: ua, text: "-u and -a", correct: true, feedback: "Yes. The student does it and the map receives it." }
-          - { id: uu, text: "-u and -u", feedback: "That puts the doer's ending on the map, the likely error." }
-          - { id: au, text: "-a and -u", feedback: "That swaps the doer and the receiver." }
-        unsure: "Ask who does and who receives."
-        hint: "Give a job to each noun before choosing endings."
+          - { id: ua, text: "-u and -a", correct: true, feedback: "Yes. The student is the subject, the map the object." }
+          - { id: uu, text: "-u and -u", feedback: "That puts the subject's ending on the map, the likely error." }
+          - { id: au, text: "-a and -u", feedback: "That swaps the subject and the object." }
+        unsure: "Ask which noun the verb is about and which it acts on."
+        hint: "Give a role to each noun before choosing endings."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

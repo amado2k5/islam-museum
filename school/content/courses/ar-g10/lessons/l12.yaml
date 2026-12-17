@@ -6,12 +6,12 @@ title: When the noun is only a
 question: "What if the noun is 'a'?"
 outcome:
   id: ar-g10.u3.o12
-  can: "describe an indefinite noun with a clause that has no relative word"
+  can: "describe an indefinite noun with a clause that has no relative pronoun"
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: definite, term: definite noun, plain: "a noun that names a particular one, such as the lamp" }
+  - { id: definite, term: definite noun, plain: "a noun naming a particular one, shown by al-, a construct, an attached pronoun or a proper name" }
   - { id: indefinite, term: indefinite noun, plain: "a noun that names one of a kind, such as a lamp" }
   - { id: clause, term: describing clause, plain: "a small sentence that says more about a noun" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -29,14 +29,14 @@ steps:
         evidence: predict
         prompt: "In the second label the noun is only a lamp. What do you think Arabic does after the word for lamp?"
         options:
-          - { id: none, text: "It goes straight to the clause, with no relative word.", correct: true, feedback: "Yes. A clause after an indefinite noun needs no who or which." }
-          - { id: same, text: "It puts alladhi there, as in the first label.", feedback: "That is what the first label does, but there the noun is definite." }
-          - { id: fem, text: "It puts allati there, because a clause is feminine.", feedback: "The clause does not decide the word. The noun does." }
+          - { id: none, text: "It goes straight to the clause, with no relative pronoun.", correct: true, feedback: "Yes. A clause after an indefinite noun needs no who or which." }
+          - { id: same, text: "It puts alladhī there, as in the first label.", feedback: "That is what the first label does, but there the noun is definite." }
+          - { id: fem, text: "It puts allatī there, because a clause is feminine.", feedback: "The clause does not decide the word. The noun does." }
         unsure: "Ask whether the label means a particular lamp or just a lamp."
         hint: "Compare the two English nouns: what differs between them?"
 
   - id: read
-    title: No 'the', no relative word
+    title: Definite or indefinite
     minutes: 5
     blocks:
       - type: gloss
@@ -47,21 +47,21 @@ steps:
         term: clause
       - type: words
         title: Words for this lesson
-        entries: [s1, s10, s11]
+        entries: [s1, s10, s11, s17, s29, man, ma, s12, s13]
       - type: text
         text: |
-          When the noun is definite, a relative word opens the clause: {w:s1} The noun is *al-misbahu*, the lamp, with *al*.
+          When the noun is *definite*, a relative pronoun opens the clause: {w:s1} The noun is al-miṣbāḥu, with al-. But al- is not the only sign. In a construct with a definite last noun, as in {w:s17} the first noun is definite too. A noun with an attached pronoun, such as ummuhā, her mother, and a proper name are also definite. In {w:s29} the construct is indefinite.
 
-          When the noun is indefinite, no relative word is used: {w:s10} The noun is *misbahun*, a lamp, with *-un*. The clause comes straight after it: *sana'ahu hirafiyyun*, a craftsman made it. The small ending *-hu* still points back to the lamp.
+          When the noun is indefinite, no relative pronoun is used: {w:s10} The noun is miṣbāḥun, a lamp. The clause comes straight after it, and -hu still points back. In {w:s11} fīhi aqlāmun follows ṣundūqun in the same way.
 
-          The second example works the same way: {w:s11} After *sunduqun*, a box, comes *fihi aqlamun*, in it are pens. Again there is no who or which. In English we still say "a box that has pens in it".
+          Two words, {w:man} and {w:ma}, can stand with no noun before them: {w:s12} and {w:s13}
       - type: example
         title: A worked example
         setup: "Decide what to do with {w:s10}"
         moves:
-          - { label: Check the noun, text: "Misbahun has no al and ends in -un: it is indefinite." }
-          - { label: Skip the word, text: "No relative word comes before the clause." }
-          - { label: Keep the pointer, text: "The -hu on sana'ahu points back to the lamp." }
+          - { label: Check the noun, text: "Miṣbāḥun has no al-, no noun after it to define it and no attached pronoun: it is indefinite." }
+          - { label: Skip the word, text: "No relative pronoun comes before the clause." }
+          - { label: Keep the pointer, text: "The -hu on ṣanaʿahu points back to the lamp." }
       - type: more
         title: Where this comes from
         text: "G. W. Thatcher's Arabic grammar of 1911 treats relative clauses, including those after indefinite nouns, in lesson 31. This course restates the point in its own words."
@@ -74,25 +74,27 @@ steps:
       - type: sort
         id: nouns
         evidence: guided
-        prompt: "After each noun, would a describing clause need a relative word?"
+        prompt: "After each noun, would a describing clause need a relative pronoun?"
         categories:
-          - { id: needs, label: "Needs a relative word" }
-          - { id: none, label: "No relative word" }
+          - { id: needs, label: "Needs a relative pronoun" }
+          - { id: none, label: "No relative pronoun" }
         items:
-          - { id: i1, text: "al-misbahu (the lamp)", category: needs, feedback: "It is definite, with al." }
-          - { id: i2, text: "misbahun (a lamp)", category: none, feedback: "It is indefinite." }
-          - { id: i3, text: "al-kharitatu (the map)", category: needs, feedback: "It is definite." }
-          - { id: i4, text: "sunduqun (a box)", category: none, feedback: "It is indefinite." }
-        hint: "Look for al at the start and -un at the end."
+          - { id: i1, text: "al-miṣbāḥu (the lamp)", category: needs, feedback: "It is definite, with al-." }
+          - { id: i2, text: "miṣbāḥun (a lamp)", category: none, feedback: "It is indefinite." }
+          - { id: i3, text: "al-kharīṭatu (the map)", category: needs, feedback: "It is definite." }
+          - { id: i4, text: "ṣundūqun (a box)", category: none, feedback: "It is indefinite." }
+          - { id: i5, text: "bābu al-matḥafi (the door of the museum)", category: needs, feedback: "It has no al-, but the last noun is definite, so the whole construct is." }
+          - { id: i6, text: "bābu matḥafin (a door of a museum)", category: none, feedback: "The last noun is indefinite, so the construct is." }
+        hint: "Ask whether the noun is definite, not only whether it has al-."
       - type: order
         id: lamp
         evidence: guided
         prompt: "Rebuild: this is a lamp that a craftsman made."
         items:
-          - { id: a, text: "hadha (this is)" }
-          - { id: b, text: "misbahun (a lamp)" }
-          - { id: c, text: "sana'ahu (made it)" }
-          - { id: d, text: "hirafiyyun (a craftsman)" }
+          - { id: a, text: "hādhā (this is)" }
+          - { id: b, text: "miṣbāḥun (a lamp)" }
+          - { id: c, text: "ṣanaʿahu (made it)" }
+          - { id: d, text: "ḥirafiyyun (a craftsman)" }
         orders:
           - [a, b, c, d]
         why: "The noun comes before the clause, and nothing stands between them."
@@ -104,9 +106,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is to put *alladhi* after a noun that means only "a lamp". English pushes you to, because English says "a lamp that...". The repair is short: no "the", no relative word.
+          The likely mistake is to put *alladhī* after a noun that means only "a lamp". English pushes you to, because English says "a lamp that...". So check definiteness first.
 
-          First look at the noun. If it has *al*, add the relative word that fits it. If it does not, start the clause at once and keep the pointing pronoun inside it.
+          Ask whether the noun is definite. al- is one sign; a construct with a definite last noun, an attached pronoun and a name are others. If it is definite, add the relative pronoun that fits it. If not, start the clause at once and keep the pointing pronoun inside it.
 
   - id: elsewhere
     title: A box on the shelf
@@ -114,27 +116,27 @@ steps:
     blocks:
       - type: story
         text: |
-          A label must say that in the museum is a box that has pens in it. The planner has written the word for a box, *sunduqun*.
+          A label must say that in the museum is a box that has pens in it. The planner has written the word for a box, *ṣundūqun*.
       - type: choice
         id: box
         evidence: independent
-        prompt: "What should come straight after sunduqun?"
+        prompt: "What should come straight after ṣundūqun?"
         options:
-          - { id: fihi, text: "fihi, which begins the clause (in it)", correct: true, feedback: "Yes. The noun is indefinite, so the clause starts at once." }
-          - { id: alladhi, text: "alladhi, because a box is one masculine thing", feedback: "The word would fit a definite noun. This one is only a box." }
-          - { id: allati, text: "allati, because there are several pens", feedback: "The clause describes the box, not the pens, and the box is indefinite." }
+          - { id: fihi, text: "fīhi, which begins the clause (in it)", correct: true, feedback: "Yes. The noun is indefinite, so the clause starts at once." }
+          - { id: alladhi, text: "alladhī, because a box is one masculine thing", feedback: "The word would fit a definite noun. This one is only a box." }
+          - { id: allati, text: "allatī, because there are several pens", feedback: "The clause describes the box, not the pens, and the box is indefinite." }
         unsure: "Ask whether the box is a particular box or just a box."
         hint: "Check the noun before you choose a who or which word."
         retry:
-          prompt: "Another label means: this is the lamp that lights the hall. What comes straight after al-misbahu?"
+          prompt: "Another label means: this is the lamp that lights the hall. What comes straight after al-miṣbāḥu?"
           options:
-            - { id: word, text: "lladhi, the relative word", correct: true, feedback: "Yes. The noun is definite, so it needs the relative word." }
+            - { id: word, text: "alladhī, the relative pronoun", correct: true, feedback: "Yes. The noun is definite, so it needs the relative pronoun." }
             - { id: none, text: "nothing: the clause starts at once", feedback: "That works only for an indefinite noun." }
-            - { id: two, text: "lladhani, the word for two", feedback: "There is one lamp here." }
+            - { id: two, text: "alladhāni, the word for two", feedback: "There is one lamp here." }
 
 recall:
-  - { id: ar-g10.u3.l12.r1, q: "When is no relative word used?", a: "When the noun being described is indefinite, such as a lamp." }
-  - { id: ar-g10.u3.l12.r2, q: "What still points back to the noun inside the clause?", a: "A pronoun, such as -hu in sana'ahu, or the one in fihi." }
+  - { id: ar-g10.u3.l12.r1, q: "When is no relative pronoun used?", a: "When the noun being described is indefinite; definiteness is more than al-." }
+  - { id: ar-g10.u3.l12.r2, q: "What still points back to the noun inside the clause?", a: "A pronoun, such as -hu in ṣanaʿahu, or the one in fīhi." }
 paper:
   title: Two lamps
-  text: "Write the two lamp sentences one above the other. Circle al on the noun in the first one and circle the relative word. In the second, mark the place where no relative word stands."
+  text: "Write the two lamp sentences one above the other. Circle al- on the noun in the first one and circle the relative pronoun. In the second, mark the place where no relative pronoun stands."

@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: proofread, term: proofread, plain: "to read again, slowly, looking for mistakes" }
-  - { id: case-ending, term: case ending, plain: "the vowel, with or without -n, at the end of a noun that shows its job" }
+  - { id: case-ending, term: case ending, plain: "the ending that shows a noun's case: a vowel, with or without tanwin, or a longer ending such as -ūna or -āni" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -35,7 +35,7 @@ steps:
         hint: "Ask what decides which ending fits."
 
   - id: read
-    title: Three jobs
+    title: Three cases
     minutes: 6
     blocks:
       - type: gloss
@@ -47,24 +47,28 @@ steps:
         entries: [s16, s17, fi, ala]
       - type: text
         text: |
-          Read a label in this order. First find the doer of a verb, or the subject: it ends in -u or -un. Next find the object of a verb: it ends in -a or -an. Last find words after a preposition, or the second noun of a possessive pair: they end in -i or -in.
+          Find the whole phrase and its job. The grammatical subject of a verb is nominative, also in the passive, where it receives the action. The subject of a sentence without a verb and a single-word predicate are nominative too. An object is accusative. A noun after a preposition, or second in a possessive pair, is genitive.
 
-          Card one: {w:s16} "The worker put the lamp on the table." The worker does the putting, the lamp receives it, and the table comes after 'ala.
+          On ordinary singular nouns these show as -u or -un, -a or -an, -i or -in. Duals and sound masculine plurals use -āni or -ayni and -ūna or -īna.
 
-          Card two: {w:s17} "The door of the museum is open." Babu is the first noun of a pair, so it has no "al-" and no -n. L-mathafi is the second, so it ends in -i. Maftuhun says something about the door and takes the subject form.
+          Card one: {w:s16} "The worker put the lamp on the table." The worker is the subject, the lamp the object, and the table follows ʿalā.
+
+          Card two: {w:s17} "The door of the museum is open." bābu is a first noun, with no al- and no tanwin. al-matḥafi is genitive, and maftūḥun is the predicate, nominative.
+
       - type: text
         text: |
-          Proofreading works best one noun at a time. Say its job aloud, then look at its last sound. If they do not fit, check the job again before you change anything, because a correct ending depends on the job being right.
+          Check one noun at a time: name its job, then its ending. These Latin letters show endings for connected reading; at a pause a final short vowel is often not said, so proofread the written form, not only the sound.
+
       - type: example
         title: A worked example
         setup: "Proofread card one, word by word."
         moves:
-          - { label: Doer, text: "l-'amilu, the worker, ends in -u." }
-          - { label: Object, text: "l-misbaha, the lamp, ends in -a." }
-          - { label: After a preposition, text: "t-tawilati, the table, follows 'ala and ends in -i." }
+          - { label: Subject, text: "al-ʿāmilu, the worker, is nominative and ends in -u." }
+          - { label: Object, text: "al-miṣbāḥa, the lamp, is accusative and ends in -a." }
+          - { label: After a preposition, text: "al-ṭāwilati, the table, follows ʿalā and ends in -i." }
       - type: more
         title: The source for endings
-        text: "Thatcher's grammar of 1911 is the course's source for these three endings and for the first noun of a pair having no al- and no -n."
+        text: "Thatcher's grammar of 1911 is the course's source for the three cases and for the first noun of a pair having no al- and no tanwin."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -76,15 +80,15 @@ steps:
         evidence: guided
         prompt: "Sort these words from the two cards by the ending's job."
         categories:
-          - { id: subject, label: Subject form }
-          - { id: object, label: Object form }
-          - { id: third, label: After a preposition or second noun }
+          - { id: subject, label: Nominative }
+          - { id: object, label: Accusative }
+          - { id: third, label: "Genitive (after a preposition or second noun)" }
         items:
-          - { id: worker, text: "l-'amilu (the worker)", category: subject, feedback: "The worker does the putting, and the word ends in -u." }
-          - { id: lamp, text: "l-misbaha (the lamp)", category: object, feedback: "The lamp is what is put, and it ends in -a." }
-          - { id: table, text: "t-tawilati (the table)", category: third, feedback: "It follows 'ala and ends in -i." }
-          - { id: door, text: "babu (the door)", category: subject, feedback: "The door is the subject and ends in -u." }
-          - { id: museum, text: "l-mathafi (the museum)", category: third, feedback: "It is the second noun of the pair and ends in -i." }
+          - { id: worker, text: "al-ʿāmilu (the worker)", category: subject, feedback: "The worker is the grammatical subject, and the word ends in -u." }
+          - { id: lamp, text: "al-miṣbāḥa (the lamp)", category: object, feedback: "The lamp is what is put, and it ends in -a." }
+          - { id: table, text: "al-ṭāwilati (the table)", category: third, feedback: "It follows ʿalā and ends in -i." }
+          - { id: door, text: "bābu (the door)", category: subject, feedback: "The door is the subject and ends in -u." }
+          - { id: museum, text: "al-matḥafi (the museum)", category: third, feedback: "It is the second noun of the pair and ends in -i." }
         hint: "Look at the last vowel of each word."
 
   - id: repair
@@ -93,7 +97,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Watch for two slips. One is putting -u on an object: ask who does and who receives. The other is giving the first noun of a pair "al-": drop it, as in babu l-mathafi.
+          Watch for two slips. One is putting -u on an object: find the verb, its subject and its object. The other is giving the first noun of a pair al-: drop it, as in bābu al-matḥafi.
 
   - id: elsewhere
     title: A card you have not seen
@@ -102,23 +106,23 @@ steps:
       - type: choice
         id: key
         evidence: independent
-        prompt: "A card shows {w:s18} (The key of the director's box is small.). In sunduqi, why is the ending -i?"
+        prompt: "A card shows {w:s18} (The key of the director's box is small.). In ṣundūqi, why is the ending -i?"
         options:
-          - { id: second, text: "It is a second noun in a possessive pair.", correct: true, feedback: "Yes. The box follows miftahu in the pair, so it takes the third form." }
+          - { id: second, text: "It is a second noun in a possessive pair.", correct: true, feedback: "Yes. The box follows miftāḥu in the pair, so it takes the genitive." }
           - { id: object, text: "It is the object of a verb.", feedback: "There is no verb in this card." }
-          - { id: subject, text: "It is the subject of the sentence.", feedback: "The subject is miftahu, which ends in -u." }
-        unsure: "Look at the word before sunduqi."
+          - { id: subject, text: "It is the subject of the sentence.", feedback: "The subject is miftāḥu, which ends in -u." }
+        unsure: "Look at the word before ṣundūqi."
         hint: "Ask what comes just before this noun."
         retry:
-          prompt: "Card: {w:s19} (I saw a visitor in the hall.). Why does za'iran end in -an?"
+          prompt: "Card: {w:s19} (I saw a visitor in the hall.). Why does zāʾiran end in -an?"
           options:
             - { id: object, text: "It is the object of seeing.", correct: true, feedback: "Yes. It receives the action and is indefinite." }
-            - { id: after, text: "It follows the preposition fi.", feedback: "fi comes before l-qa'ati, not before za'iran." }
-            - { id: doer, text: "It is the one who saw.", feedback: "The doer is \"I\", shown inside the verb ra'aytu." }
+            - { id: after, text: "It follows the preposition fī.", feedback: "fī comes before al-qāʿati, not before zāʾiran." }
+            - { id: doer, text: "It is the subject of the verb.", feedback: "The subject is \"I\", shown inside the verb raʾaytu." }
 
 recall:
-  - { id: ar-g10.u8.l31.r1, q: "Which ending does a word take after a preposition?", a: "The third form, -i or -in." }
-  - { id: ar-g10.u8.l31.r2, q: "What does the first noun of a possessive pair never have?", a: "It has no al- and no -n." }
+  - { id: ar-g10.u8.l31.r1, q: "Which ending does a word take after a preposition?", a: "The genitive: -i or -in on an ordinary singular noun." }
+  - { id: ar-g10.u8.l31.r2, q: "What does the first noun of a possessive pair never have?", a: "It has no al- and no tanwin." }
 paper:
   title: Proofread by hand
-  text: "Copy card two in Latin letters. Under each noun write its job (subject, or second noun of a pair) and check that its ending fits. Do the same for card one."
+  text: "Copy card two in Latin letters. Under each noun write its job and case (nominative subject, or genitive second noun) and check that its ending fits. Do the same for card one."

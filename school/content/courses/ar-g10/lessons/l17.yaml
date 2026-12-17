@@ -6,13 +6,13 @@ title: After a small word
 question: After a preposition?
 outcome:
   id: ar-g10.u5.o1
-  can: use fi, 'ala, ila and min and give the noun after them the right ending
+  can: use fī, ʿalā, ilā and min and give the noun after them the right ending
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: preposition, term: preposition, plain: "a small word such as in, on, to or from that comes before a noun" }
-  - { id: third-form, term: third form, plain: "the ending -i, or -in, that a noun takes after a preposition" }
+  - { id: third-form, term: genitive, plain: "the case a noun takes after a preposition; for an ordinary singular noun it shows as -i or -in" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -26,11 +26,11 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which word in the sentence takes its ending because of the small word 'ala, on?
+        prompt: Which word in the sentence takes its ending because of the small word ʿalā, on?
         options:
-          - { id: table, text: "t-tawilati, the table", correct: true, feedback: "Yes. It comes straight after 'ala and ends in -i." }
-          - { id: lamp, text: "l-misbaha, the lamp", feedback: "The lamp comes before 'ala. It is what the worker put, so it has another job." }
-          - { id: worker, text: "l-'amilu, the worker", feedback: "The worker does the putting. Look for the word that stands after 'ala." }
+          - { id: table, text: "al-ṭāwilati, the table", correct: true, feedback: "Yes. It comes straight after ʿalā and ends in -i." }
+          - { id: lamp, text: "al-miṣbāḥa, the lamp", feedback: "The lamp comes before ʿalā. It is what the worker put, so it has another job." }
+          - { id: worker, text: "al-ʿāmilu, the worker", feedback: "The worker does the putting. Look for the word that stands after ʿalā." }
         unsure: "Find the small word first, then look at what stands next to it."
         hint: "Ask which word stands right after the small word."
 
@@ -47,23 +47,26 @@ steps:
         entries: [fi, ala, ila, min, s16]
       - type: text
         text: |
-          The four words are {w:fi} (in), {w:ala} (on), {w:ila} (to) and {w:min} (from). Each one stands in front of a noun. The noun after it takes the third form.
+          The four words are {w:fi} (in), {w:ala} (on), {w:ila} (to) and {w:min} (from). Each is a preposition. A noun after one is in the genitive, one of three cases; the other two are the nominative and the accusative.
 
-          With the word for the, the ending is -i. Without it, the ending is -in. So a table after 'ala can be t-tawilati, the table, or tawilatin, a table. The small word itself does not change.
+          Here is the pattern for an ordinary, fully declinable singular noun: -i when it has al-, and -in when it has tanwin, the written n sound. So a table after ʿalā can be al-ṭāwilati, the table, or ṭāwilatin, a table. Proper names and some nouns follow other patterns, which this course does not teach.
+
+          A preposition can also take an attached pronoun instead of a noun, as in fīhi, in it.
+
       - type: example
         title: A worked example
         setup: "Take {w:s16} It means: the worker put the lamp on the table."
         moves:
-          - { label: Find the small word, text: "It is 'ala, on." }
-          - { label: Look at the next noun, text: "t-tawilati: it takes -i because of 'ala." }
-          - { label: Check the others, text: "l-'amilu does the action and ends in -u. l-misbaha receives it and ends in -a." }
+          - { label: Find the small word, text: "It is ʿalā, on." }
+          - { label: Look at the next noun, text: "al-ṭāwilati: it takes -i because of ʿalā." }
+          - { label: Check the others, text: "al-ʿāmilu is the grammatical subject, nominative, -u. al-miṣbāḥa is the object, accusative, -a." }
       - type: more
         title: Where this comes from
-        text: "A grammar of 1911 by G. W. Thatcher sets out the three case endings. This course restates the rules in its own words. No Arabic teacher has checked this course."
+        text: "A grammar of 1911 by G. W. Thatcher sets out the three cases. This course restates the rules in its own words. No Arabic teacher has checked this course."
         source: "w:thatcher-arabic-grammar"
       - type: text
         text: |
-          Here is why it matters. A card that keeps the old ending still looks like a list of words, but the reader cannot tell how the words belong together. The ending is one of the ways the sentence shows it. When you copy a noun after a small word, change its ending at the same moment, and read the pair aloud or in your head as one piece.
+          Why it matters: the ending is one of the ways a sentence shows how its words belong together. A note on the Latin letters: they show the endings for connected reading, and at a pause, such as the end of a sentence, a final short vowel is often not said. The al- is written as it is spelled, although in speech its a drops after another word and its l takes the sound of some letters.
 
   - id: try
     title: Which words take -i
@@ -80,11 +83,11 @@ steps:
           - { id: prep, label: "After a preposition" }
           - { id: other, label: "Another job" }
         items:
-          - { id: mathaf, text: "l-mathafi (the museum, in the first sentence here)", category: prep, feedback: "It stands after fi." }
-          - { id: qaa, text: "l-qa'ati (the hall)", category: prep, feedback: "It stands after fi." }
-          - { id: zair, text: "za'iran (a visitor)", category: other, feedback: "It is who was seen, the object, so it takes -an." }
-          - { id: lamp, text: "l-misbaha (the lamp, in the card about the worker)", category: other, feedback: "It is what the worker put, so it takes -a." }
-          - { id: table, text: "t-tawilati (the table)", category: prep, feedback: "It stands after 'ala." }
+          - { id: mathaf, text: "al-matḥafi (the museum, in the first sentence here)", category: prep, feedback: "It stands after fī." }
+          - { id: qaa, text: "al-qāʿati (the hall)", category: prep, feedback: "It stands after fī." }
+          - { id: zair, text: "zāʾiran (a visitor)", category: other, feedback: "It is the person seen, the object, so it is accusative, -an, written with an extra alif." }
+          - { id: lamp, text: "al-miṣbāḥa (the lamp, in the card about the worker)", category: other, feedback: "It is what the worker put, the object, so it is accusative, -a." }
+          - { id: table, text: "al-ṭāwilati (the table)", category: prep, feedback: "It stands after ʿalā." }
         hint: "For each word, look at what comes just before it."
 
   - id: repair
@@ -93,9 +96,9 @@ steps:
     blocks:
       - type: text
         text: |
-          A common slip is to carry over the ending the noun had somewhere else. A list may show a museum as mathafun, its subject form. After fi it must change: fi l-mathafi, in the museum.
+          A common slip is to carry over the ending the noun had somewhere else. A list may show a museum as matḥafun, its nominative. After fī it must change: fī al-matḥafi, in the museum.
 
-          To check, find the small word, then read the noun that follows. If that noun has the word for the, look for -i. If it has not, look for -in.
+          To check, find the small word, then read the noun that follows. For an ordinary singular noun with al-, look for -i; with tanwin, look for -in.
 
   - id: elsewhere
     title: A new sign
@@ -106,21 +109,21 @@ steps:
         evidence: independent
         prompt: "A sign needs the words 'to the hall'. Which is right?"
         options:
-          - { id: i, text: "ila l-qa'ati", correct: true, feedback: "Yes. The noun after ila takes -i with the word for the." }
-          - { id: u, text: "ila l-qa'atu", feedback: "-u is the subject form. The word ila calls for the third form." }
-          - { id: a, text: "ila l-qa'ata", feedback: "-a is the object form. A noun after ila is not an object of a verb here." }
+          - { id: i, text: "ilā al-qāʿati", correct: true, feedback: "Yes. The noun after ilā takes -i with al-." }
+          - { id: u, text: "ilā al-qāʿatu", feedback: "-u is the nominative. The word ilā calls for the genitive." }
+          - { id: a, text: "ilā al-qāʿata", feedback: "-a is the accusative. A noun after ilā is not an object of a verb here." }
         unsure: "Ask which form follows a preposition."
         hint: "Look at what kind of word stands in front of the noun."
         retry:
-          prompt: "A card needs 'from a box', without the word for the. Which is right?"
+          prompt: "A card needs 'from a box', without al-. Which is right?"
           options:
-            - { id: in, text: "min sunduqin", correct: true, feedback: "Yes. Without the word for the, the third form is -in." }
-            - { id: un, text: "min sunduqun", feedback: "-un is the subject form. After min the noun changes." }
-            - { id: an, text: "min sunduqan", feedback: "-an is the object form, not the form after a preposition." }
+            - { id: in, text: "min ṣundūqin", correct: true, feedback: "Yes. With tanwin, the genitive is -in." }
+            - { id: un, text: "min ṣundūqun", feedback: "-un is the nominative. After min the noun changes." }
+            - { id: an, text: "min ṣundūqan", feedback: "-an is the accusative, not the form after a preposition." }
 
 recall:
-  - { id: ar-g10.u5.l17.r1, q: "What do fi, 'ala, ila and min mean?", a: "In, on, to and from." }
-  - { id: ar-g10.u5.l17.r2, q: "What ending does a noun take after a preposition?", a: "The third form: -i with the word for the, -in without it." }
+  - { id: ar-g10.u5.l17.r1, q: "What do fī, ʿalā, ilā and min mean?", a: "In, on, to and from." }
+  - { id: ar-g10.u5.l17.r2, q: "What ending does a noun take after a preposition?", a: "The genitive: for an ordinary singular noun, -i with al- or -in with tanwin." }
 paper:
   title: Four places on paper
-  text: "Draw a table, a hall, a box and a museum. Under each, write one phrase with fi, 'ala, ila or min, using the course words. Underline the ending you gave the noun and check it against the rule."
+  text: "Draw a table, a hall, a box and a museum. Under each, write one phrase with fī, ʿalā, ilā or min, using the course words. Underline the ending you gave the noun and check it against the rule."
