@@ -1,0 +1,103 @@
+id: is-g02.exhibition
+title: My day wheel
+minutes: 20
+intro: Make a paper day wheel. It can be for a made-up child. Show five prayer times, one clean habit and one kind act. Say each part to a grown-up.
+steps:
+- title: Make the wheel
+  text: Draw a big circle. Make five sky places.
+- title: Name the times
+  text: Draw Fajr, Dhuhr, Asr, Maghrib and Isha in order.
+- title: Add one clean habit
+  text: Draw soap or a tidy shelf.
+- title: Add one kind act
+  text: Draw a basket or a shared plate.
+- title: Say it
+  text: Point at each part and say it aloud.
+cards:
+  sources:
+  - id: s-times
+    label: Praise through the day
+    ref: q:30:17-18
+    prompt: Which times does it name?
+  - id: s-clothes
+    label: Clean clothes
+    ref: q:74:4
+    prompt: What should be clean?
+  - id: s-river
+    label: The river story
+    ref: h:bukhari-528
+    prompt: How many washes?
+  - id: s-giving
+    label: Giving in Ramadan
+    ref: h:bukhari-1902-g02
+    prompt: Who gave a lot?
+  places:
+  - id: p-home
+    label: A home
+    prompt: Where does your wheel hang?
+    caution: Every home is different.
+  - id: p-garden
+    label: A garden
+    prompt: Where can you see the sun?
+    caution: Never look straight at the sun.
+  - id: p-mosque
+    label: A mosque
+    prompt: What is a mosque for?
+    caution: Go with a grown-up.
+  cases:
+  - id: c-wash
+    label: Before food
+    prompt: Hands are muddy. What now?
+  - id: c-pray
+    label: Quiet time
+    prompt: Grandma is praying. What helps?
+  - id: c-share
+    label: A full basket
+    prompt: Who could share it?
+  - id: c-moon
+    label: A thin moon
+    prompt: What month might start?
+example:
+  theme: Clean, pray and share
+  source: Praise through the day
+  place: A home
+  case: Before food
+  link: Sami names Fajr to Isha, washes, then shares food.
+models:
+- level: clear
+  label: Fajr, Dhuhr, Asr, Maghrib, Isha. Wash hands.
+  comment: This names the five times and a clean habit.
+- level: strong
+  label: Fajr, Dhuhr, Asr, Maghrib, Isha. Wash, then share dates.
+  comment: This adds a kind act that helps someone.
+rubric:
+- criterion: Times
+  look: Five places.
+  clear: Three or four named.
+  strong: All five in order.
+- criterion: Clean
+  look: A clean habit.
+  clear: One habit drawn.
+  strong: The child says why.
+- criterion: Kind
+  look: A kind act.
+  clear: One act drawn.
+  strong: The child says who it helps.
+- criterion: Telling
+  look: Saying aloud.
+  clear: Says some parts.
+  strong: Says each part in order.
+paper: Draw a circle. Add five sky places, one clean habit and one kind act.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json

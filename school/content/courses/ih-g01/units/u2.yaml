@@ -1,0 +1,269 @@
+id: ih-g01.u2
+number: 2
+slug: unit-2
+title: Long ago
+question: What is long ago?
+intro: In our story, long ago means many, many years back.
+lessons:
+  - ih-g01.u2.l1
+  - ih-g01.u2.l2
+  - ih-g01.u2.l3
+  - ih-g01.u2.l4
+likely_error: Long ago means yesterday.
+repair: Long ago is many years before we were born.
+summary_points:
+  - Long ago is a very old time.
+  - People walked or rode camels then.
+  - Records and old things help us learn.
+key_visual: ih-g01-oil-lamp
+handout:
+  title: Old and new
+  task: Talk about an older thing and a newer one.
+  needs: Paper and crayons, or just talk.
+investigation:
+  id: ih-g01.u2.inv
+  title: Which is older?
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Ask a grown-up before you touch things. The grown-up picks an older and newer thing.
+        - type: figure
+          asset: ih-g01-oil-lamp
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Point to the older one and say why.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up.
+          criteria:
+            - I pointed to the older one.
+            - I said why.
+  product: Something you show, say or point to.
+  self_check:
+    - I did it with a grown-up.
+    - I pointed to the older one.
+    - I said why.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u2.ca
+    title: Check A
+    items:
+      - id: ih-g01.u2.ca.1
+        goal: ih-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Gran's cup is from her childhood. Mine is new."
+        type: choice
+        prompt: Gran's cup is from her childhood. Mine is new.
+        options:
+          - id: gran-s-cup-is-older
+            text: Gran's cup is older
+            correct: true
+            feedback: Yes. Hers was made longer ago.
+          - id: my-cup-is-older
+            text: My cup is older
+            feedback: Yours is new.
+          - id: they-are-both-new
+            text: They are both new
+            feedback: Gran's is from long before.
+        unsure: Which was here first?
+        hint: Think of when each began.
+      - id: ih-g01.u2.ca.2
+        goal: ih-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a camel?"
+        type: choice
+        prompt: What is a camel?
+        options:
+          - id: a-humped-animal
+            text: A humped animal
+            correct: true
+            feedback: Yes. People can ride it.
+            picture: ih-g01-camel
+          - id: a-kind-of-lamp
+            text: A kind of lamp
+            feedback: A lamp gives light.
+            picture: ih-g01-oil-lamp
+          - id: a-kind-of-pot
+            text: A kind of pot
+            feedback: A pot holds things.
+            picture: ih-g01-old-pot
+        unsure: Does it have legs?
+        hint: Think of the sand picture.
+      - id: ih-g01.u2.ca.3
+        goal: ih-g01.u2.o3
+        kind: source
+        rationale: "Reads the source shown: Aishah told of a long journey. How do we know it?"
+        show: h:bukhari-3905
+        type: choice
+        prompt: Aishah told of a long journey. How do we know it?
+        options:
+          - id: o1
+            text: It was told and written
+            correct: true
+            feedback: Yes. Her words were kept.
+          - id: o2
+            text: We saw it ourselves
+            feedback: It was long before we were born.
+          - id: o3
+            text: We just guess
+            feedback: We have her words to read.
+        unsure: Were you there?
+        hint: What did people do with her words?
+      - id: ih-g01.u2.ca.4
+        goal: ih-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Before electric lamps, what gave some light?"
+        type: choice
+        prompt: Before electric lamps, what gave some light?
+        options:
+          - id: an-oil-lamp
+            text: An oil lamp
+            correct: true
+            feedback: Yes. Oil fed a small flame.
+            picture: ih-g01-oil-lamp
+          - id: a-clay-pot
+            text: A clay pot
+            feedback: An empty pot gives no light.
+            picture: ih-g01-old-pot
+          - id: an-old-book
+            text: An old book
+            feedback: A book gives no light.
+            picture: ih-g01-old-book
+        unsure: Which one can shine?
+        hint: Think of a little flame.
+      - id: ih-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran tells what she saw as a child. Can we learn?"
+        type: choice
+        prompt: Gran tells what she saw as a child. Can we learn?
+        options:
+          - id: yes-we-can-listen
+            text: Yes, we can listen
+            correct: true
+            feedback: Yes. Her memory can teach us.
+          - id: no-never
+            text: No, never
+            feedback: What people remember can help.
+          - id: only-from-new-books
+            text: Only from new books
+            feedback: Gran herself can tell us too.
+        unsure: What can your ears do?
+        hint: Who was there then?
+  b:
+    id: ih-g01.u2.cb
+    title: Check B
+    items:
+      - id: ih-g01.u2.cb.1
+        goal: ih-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which way of travel is very old?"
+        type: choice
+        prompt: Which way of travel is very old?
+        options:
+          - id: walking
+            text: Walking
+            correct: true
+            feedback: Yes. People have long walked.
+            picture: ih-g01-sandals-path
+          - id: car
+            text: Car
+            feedback: Cars came much later.
+            picture: ih-g01-car
+          - id: bus
+            text: Bus
+            feedback: Buses came much later.
+            picture: is-g01-bus
+        unsure: Which needs no engine?
+        hint: Think of your feet.
+      - id: ih-g01.u2.cb.2
+        goal: ih-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: In our story, what does long ago mean?"
+        type: choice
+        prompt: In our story, what does long ago mean?
+        options:
+          - id: many-years-back
+            text: Many years back
+            correct: true
+            feedback: Yes. Far before we were born.
+          - id: this-morning
+            text: This morning
+            feedback: This morning was just now.
+          - id: next-week
+            text: Next week
+            feedback: Next week is still to come.
+        unsure: Were we born then?
+        hint: Think of our old story.
+      - id: ih-g01.u2.cb.3
+        goal: ih-g01.u2.o3
+        kind: source
+        rationale: "Reads the source shown: This report tells of long ago. Were we there?"
+        show: h:bukhari-3905
+        type: choice
+        prompt: This report tells of long ago. Were we there?
+        options:
+          - id: o1
+            text: No, we were not born
+            correct: true
+            feedback: Yes. We learn from what was told.
+          - id: o2
+            text: Yes, this morning
+            feedback: It happened very long ago.
+          - id: o3
+            text: Yes, last week
+            feedback: It happened very long ago.
+        unsure: What does long ago mean?
+        hint: Think how old the story is.
+      - id: ih-g01.u2.cb.4
+        goal: ih-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You see an old pot. What can you ask?"
+        type: choice
+        prompt: You see an old pot. What can you ask?
+        options:
+          - id: how-was-it-used
+            text: How was it used?
+            correct: true
+            feedback: Yes. That helps us learn.
+          - id: what-is-for-lunch
+            text: What is for lunch?
+            feedback: That does not ask about the pot.
+          - id: is-my-cup-clean
+            text: Is my cup clean?
+            feedback: That asks about another thing.
+        unsure: What would you like to know?
+        hint: Think of what pots do.
+      - id: ih-g01.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: No one alive saw it. How can we know?"
+        type: choice
+        prompt: No one alive saw it. How can we know?
+        options:
+          - id: from-records-and-things
+            text: From records and things
+            correct: true
+            feedback: Yes. People left records and things.
+            picture: ih-g01-old-book
+          - id: from-a-guess
+            text: From a guess
+            feedback: A guess alone is not enough.
+            picture: is-g01-bed
+          - id: from-a-new-toy
+            text: From a new toy
+            feedback: A new toy was made just now.
+            picture: is-g01-toys
+        unsure: What can we read?
+        hint: Think of what people left.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }

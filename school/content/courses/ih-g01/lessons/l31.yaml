@@ -1,0 +1,142 @@
+id: ih-g01.u8.l3
+unit: ih-g01.u8
+number: 31
+slug: the-end
+title: Where we stop
+question: Which card ends our story?
+outcome:
+  id: ih-g01.u8.o3
+  can: put the Madinah card last
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: end
+    term: end
+    plain: where something finishes
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three story cards wait their turn.
+      - type: figure
+        asset: ih-g01-three-cards-mixed
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Makkah and the path are down. What waits?
+        options:
+          - id: the-madinah-card
+            text: The Madinah card
+            correct: true
+            feedback: Yes. Madinah has not been put down.
+          - id: the-makkah-card
+            text: The Makkah card
+            feedback: Makkah is already down.
+          - id: the-path-card
+            text: The path card
+            feedback: The path is already down.
+        unsure: Where did the journey go?
+        hint: Which city is still missing?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "The last card is Madinah. Prophet Muhammad came there. Helpers welcomed him. A mosque was built. We stop our story here. There is much more to learn later. Say: last, Madinah. Find the palm card."
+      - type: gloss
+        term: end
+      - type: text
+        text: Museum records tell of the move to Madinah.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Noor finishes
+        setup: Noor has one card left.
+        moves:
+          - label: Look
+            text: It shows palm trees.
+          - label: Put
+            text: She puts it last.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card goes at the end?
+        options:
+          - id: the-palm-card
+            text: The palm card
+            correct: true
+            feedback: Yes. That is Madinah.
+            picture: ih-g01-card-madinah
+          - id: the-hills-card
+            text: The hills card
+            feedback: That is the start.
+            picture: ih-g01-card-makkah
+          - id: the-path-card
+            text: The path card
+            feedback: That is the middle.
+            picture: ih-g01-card-journey
+        unsure: Which city was the new home?
+        hint: Where did the trip end?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What happened after he reached Madinah?
+        options:
+          - id: helpers-welcomed-him
+            text: Helpers welcomed him
+            correct: true
+            feedback: Yes. They welcomed him.
+          - id: he-was-born
+            text: He was born
+            feedback: He was born in Makkah, earlier.
+          - id: he-set-out-from-makkah
+            text: He set out from Makkah
+            feedback: That came before.
+        unsure: Who was waiting there?
+        hint: Think of the new city.
+        retry:
+          prompt: Where does our Grade 1 story stop?
+          options:
+            - id: in-madinah
+              text: In Madinah
+              correct: true
+              feedback: Yes. We stop there for now.
+            - id: on-the-path
+              text: On the path
+              feedback: The path leads to the city.
+            - id: in-makkah
+              text: In Makkah
+              feedback: Makkah is where we began.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put all three cards in a row.
+        criteria:
+          - I put Madinah last.
+          - I pointed to each card.
+recall:
+  - id: ih-g01.u8.l3.r1
+    q: Which card is last?
+    a: Madinah.
+  - id: ih-g01.u8.l3.r2
+    q: What is an end?
+    a: Where something finishes.
+paper:
+  title: On paper
+  text: Draw three cards in a row.
+band: 1-2
+adult_note: Our story stops here. Later grades tell much more.

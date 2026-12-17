@@ -1,0 +1,156 @@
+id: ih-g01.u4.l1
+unit: ih-g01.u4
+number: 13
+slug: around-makkah
+title: Around Makkah
+question: What was around Makkah?
+outcome:
+  id: ih-g01.u4.o1
+  can: point to hills and a valley
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: valley
+    term: valley
+    plain: low ground between hills
+sources:
+  - w:museum-records
+  - q:14:37
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hills stand on two sides.
+      - type: figure
+        asset: ih-g01-valley
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is between the two hills?
+        options:
+          - id: a-low-valley
+            text: A low valley
+            correct: true
+            feedback: Yes. The low ground is a valley.
+            picture: ih-g01-valley
+          - id: a-house-roof
+            text: A house roof
+            feedback: A roof is on a house.
+            picture: ih-g01-house
+          - id: a-high-peak
+            text: A high peak
+            feedback: A peak is high ground.
+            picture: ih-g01-snow-hill
+        unsure: Is it high or low?
+        hint: Look in the middle.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Makkah sits in a valley. A valley is low ground. Hills stand around it. Ibrahim's family lived in that valley. Crops did not grow there. He asked Allah to give them fruit.
+      - type: gloss
+        term: valley
+      - type: text
+        text: A verse tells of a valley without crops.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Maya points
+        setup: Maya looks at one picture.
+        moves:
+          - label: Hill
+            text: She points up to high ground.
+          - label: Valley
+            text: She points down between hills.
+      - type: more
+        title: For the grown-up
+        text: The verse tells of a valley without crops.
+        source: q:14:37
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which part is the valley?
+        options:
+          - id: the-low-ground
+            text: The low ground
+            correct: true
+            feedback: Yes. That is the valley.
+            picture: ih-g01-valley
+          - id: the-high-hills
+            text: The high hills
+            feedback: Those are the hills.
+            picture: ih-g01-hills
+          - id: a-palm-tree
+            text: A palm tree
+            feedback: A palm is a tree.
+            picture: ih-g01-palm
+        unsure: Where would water run?
+        hint: Which part is down low?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What did not grow in the valley?
+        options:
+          - id: crops
+            text: Crops
+            correct: true
+            feedback: Yes. The verse tells of no crops.
+            picture: ih-g01-farm
+          - id: hills
+            text: Hills
+            feedback: Hills are land, not plants.
+            picture: ih-g01-hills
+          - id: homes
+            text: Homes
+            feedback: The verse speaks of growing food.
+            picture: ih-g01-house
+        unsure: What needs water and soil?
+        hint: Think of farms.
+        retry:
+          prompt: Which shows a hill?
+          options:
+            - id: high-ground
+              text: High ground
+              correct: true
+              feedback: Yes. A hill is high ground.
+              picture: ih-g01-hills
+            - id: low-ground
+              text: Low ground
+              feedback: That is the valley.
+              picture: ih-g01-valley
+            - id: a-road
+              text: A road
+              feedback: A road is a way to go.
+              picture: ih-g01-road
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a hill and a valley.
+        criteria:
+          - I pointed to a hill.
+          - I pointed to a valley.
+recall:
+  - id: ih-g01.u4.l1.r1
+    q: What is a valley?
+    a: Low ground between hills.
+  - id: ih-g01.u4.l1.r2
+    q: Did crops grow there?
+    a: No, not in that verse.
+paper:
+  title: On paper
+  text: Draw two hills and a valley.
+band: 1-2
+adult_note: The verse speaks of Ibrahim's family in this valley.

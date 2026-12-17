@@ -1,0 +1,149 @@
+id: is-g01.u5.l2
+unit: is-g01.u5
+number: 18
+slug: the-place
+title: The place
+question: Where is Hajj?
+outcome:
+  id: is-g01.u5.o2
+  can: say Hajj is in Makkah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: makkah
+    term: Makkah
+    plain: the city where Muslims go for Hajj
+  - id: kaaba
+    term: Kaaba
+    plain: the house Muslims face when they pray
+sources:
+  - h:bukhari-8
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A drawing shows the Kaaba between hills.
+      - type: figure
+        asset: is-g01-card-makkah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: This drawing shows Makkah. What is in it?
+        options:
+          - id: hills-and-the-kaaba
+            text: Hills and the Kaaba
+            correct: true
+            feedback: Yes. The Kaaba is in Makkah.
+          - id: hills-and-a-garden
+            text: Hills and a garden
+            feedback: Look at the square house.
+          - id: a-house-and-the-sea
+            text: A house and the sea
+            feedback: Look for hills, not water.
+        unsure: Point to the middle.
+        hint: Look at the tall shapes.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hajj is in Makkah. The Kaaba is in Makkah. It is a house of worship. Muslims face it when they pray. This picture is a drawing. It is not a map. Say Makkah and Kaaba with me.
+      - type: gloss
+        term: makkah
+      - type: gloss
+        term: kaaba
+      - type: source
+        ref: h:bukhari-8
+        teach: The report names Hajj, the special journey.
+      - type: example
+        title: Look together
+        setup: A grown-up points at the drawing.
+        moves:
+          - label: Point
+            text: Touch the hills gently.
+          - label: Say
+            text: The Kaaba is in Makkah.
+      - type: more
+        title: For the grown-up
+        text: The museum records describe Makkah and Hajj.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a hill town with the Kaaba?
+        options:
+          - id: makkah-drawing
+            text: Makkah drawing
+            correct: true
+            feedback: Yes. That shows Makkah.
+            picture: is-g01-card-makkah
+          - id: a-morning-window
+            text: A morning window
+            feedback: That is a view from a room.
+            picture: is-g01-window-morning
+          - id: a-sun-over-hills
+            text: A sun over hills
+            feedback: That picture has no Kaaba.
+            picture: is-g01-sun
+        unsure: Which has the Kaaba?
+        hint: Look for the square house.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where do Muslims go for Hajj?
+        options:
+          - id: to-makkah
+            text: To Makkah
+            correct: true
+            feedback: Yes. The Kaaba is there.
+          - id: to-any-big-city
+            text: To any big city
+            feedback: Hajj is in Makkah.
+          - id: to-their-own-garden
+            text: To their own garden
+            feedback: Hajj is a journey to Makkah.
+        unsure: What city did we name?
+        hint: Think of the drawing.
+        retry:
+          prompt: What do Muslims face when they pray?
+          options:
+            - id: the-kaaba
+              text: The Kaaba
+              correct: true
+              feedback: Yes. It is in Makkah.
+            - id: the-sun
+              text: The sun
+              feedback: They face the Kaaba.
+            - id: any-window
+              text: Any window
+              feedback: They face the Kaaba.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to the drawing and say Makkah.
+        criteria:
+          - I said Makkah.
+          - I said Kaaba.
+recall:
+  - id: is-g01.u5.l2.r1
+    q: What city is Hajj in?
+    a: Makkah.
+  - id: is-g01.u5.l2.r2
+    q: What do Muslims face in prayer?
+    a: The Kaaba.
+paper:
+  title: On paper
+  text: Draw hills and a square house.
+band: 1-2
+adult_note: Say the names for your child. No reading needed.

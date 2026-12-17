@@ -16,8 +16,8 @@ status_values: [planned, pilot, published]
 address: "/en/grades/{grade number}/{subject slug}/"
 courses:
   # Islamic Studies
-  - { id: is-g01, grade: g01, subject: islamic-studies, status: planned }
-  - { id: is-g02, grade: g02, subject: islamic-studies, status: planned }
+  - { id: is-g01, grade: g01, subject: islamic-studies, status: pilot }
+  - { id: is-g02, grade: g02, subject: islamic-studies, status: published }
   - { id: is-g03, grade: g03, subject: islamic-studies, status: planned }
   - { id: is-g04, grade: g04, subject: islamic-studies, status: pilot }
   - { id: is-g05, grade: g05, subject: islamic-studies, status: planned }
@@ -55,7 +55,7 @@ courses:
   - { id: ar-g11, grade: g11, subject: arabic, status: pilot }
   - { id: ar-g12, grade: g12, subject: arabic, status: published }
   # Islamic History
-  - { id: ih-g01, grade: g01, subject: islamic-history, status: planned }
+  - { id: ih-g01, grade: g01, subject: islamic-history, status: pilot }
   - { id: ih-g02, grade: g02, subject: islamic-history, status: planned }
   - { id: ih-g03, grade: g03, subject: islamic-history, status: planned }
   - { id: ih-g04, grade: g04, subject: islamic-history, status: planned }
@@ -68,7 +68,7 @@ courses:
   - { id: ih-g11, grade: g11, subject: islamic-history, status: pilot }
   - { id: ih-g12, grade: g12, subject: islamic-history, status: published }
   # Hadith
-  - { id: hd-g01, grade: g01, subject: hadith, status: planned }
+  - { id: hd-g01, grade: g01, subject: hadith, status: pilot }
   - { id: hd-g02, grade: g02, subject: hadith, status: planned }
   - { id: hd-g03, grade: g03, subject: hadith, status: planned }
   - { id: hd-g04, grade: g04, subject: hadith, status: planned }

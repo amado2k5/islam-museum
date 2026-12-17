@@ -1,0 +1,188 @@
+id: is-g02.u5.l17
+unit: is-g02.u5
+number: 17
+slug: five-prayers
+title: Five stops in a day
+question: How many daily prayers are there?
+outcome:
+  id: is-g02.u5.o1
+  can: count five stops across a day
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:muslim-612
+- q:30:17-18
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Count five stones. How many?
+    options:
+    - id: a
+      text: Five.
+      picture: is-g02-five-stones
+      correct: true
+      feedback: Yes. Five.
+    - id: b
+      text: Two.
+      picture: is-g02-two-stones
+      feedback: Count again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-day-wheel
+  - type: story
+    text: 'Muslims pray five times a day.
+
+
+      The first is at dawn.
+
+
+      Then midday and afternoon.
+
+
+      Then sunset and night.
+
+
+      That makes five stops.
+
+
+      Sami counts them on one hand.
+
+
+      A day is long.
+
+
+      It has a morning and a night.
+
+
+      Muslims pause to pray in it.
+
+
+      Sami draws five little suns.
+
+
+      He places one for each prayer.
+
+
+      He points at each sun.
+
+
+      Five stops, five suns.
+
+
+      These five are the daily prayers.'
+  - type: source
+    ref: q:30:17-18
+    teach_heading: What it says
+    teach: These verses praise Allah at night, morning, afternoon and noon.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami counts.
+    moves:
+    - label: One
+      text: Dawn.
+    - label: Two
+      text: Midday.
+    - label: Three
+      text: Then more, up to five.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-612
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: How many daily prayers do Muslims pray?
+    options:
+    - id: a
+      text: Five.
+      picture: is-g02-five-stones
+      correct: true
+      feedback: Yes. Five each day.
+    - id: b
+      text: One.
+      picture: is-g02-one-stone
+      feedback: There are more than one.
+    - id: c
+      text: Nine.
+      picture: is-g02-many-stones
+      feedback: There are five.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A day wheel has five dots. What are they?
+    options:
+    - id: a
+      text: Five prayer times.
+      picture: is-g02-day-wheel
+      correct: true
+      feedback: Yes. Five times.
+    - id: b
+      text: Five toys.
+      picture: is-g02-toy-box
+      feedback: No. Think of prayer.
+    - id: c
+      text: Five cups.
+      picture: is-g02-cup-water
+      feedback: No. Think of prayer.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+    retry:
+      prompt: A card shows three places. What is missing?
+      options:
+      - id: a
+        text: Two more places.
+        correct: true
+        feedback: Yes. There are five.
+      - id: b
+        text: Nothing is missing.
+        feedback: Count to five.
+      - id: c
+        text: Ten more places.
+        feedback: Only two more.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Count to five with your fingers.
+recall:
+- id: is-g02.u5.l17.r1
+  q: How many daily prayers?
+  a: Five.
+- id: is-g02.u5.l17.r2
+  q: Which comes first?
+  a: The dawn prayer.
+paper:
+  title: Five stones
+  text: Put five small stones in a row. Count.
+adult_note: Muslims also pray extra prayers. Do not check your child's own prayers.

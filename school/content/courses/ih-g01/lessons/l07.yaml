@@ -1,0 +1,151 @@
+id: ih-g01.u2.l3
+unit: ih-g01.u2
+number: 7
+slug: lighting-the-dark
+title: Light in the dark
+question: How was it light before electric lamps?
+outcome:
+  id: ih-g01.u2.o3
+  can: point to an oil lamp
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: lamp
+    term: lamp
+    plain: something that gives light
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: It is night. The room is dark.
+      - type: figure
+        asset: ih-g01-night-sky
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can help us see at night?
+        options:
+          - id: a-lamp
+            text: A lamp
+            correct: true
+            feedback: Yes. A lamp gives light.
+            picture: is-g01-lamp
+          - id: a-pot
+            text: A pot
+            feedback: A pot holds things. It gives no light.
+            picture: ih-g01-old-pot
+          - id: a-book
+            text: A book
+            feedback: A book gives no light itself.
+            picture: is-g01-book
+        unsure: What do you use in the dark?
+        hint: Which one shines?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Today many of us use electric lamps. Before them, people used other lights. Many used oil lamps. Oil fed a small flame. Some people still use oil lamps. Only a grown-up touches a flame.
+      - type: gloss
+        term: lamp
+      - type: text
+        text: An oil lamp is one old kind of light.
+      - type: more
+        title: For the grown-up
+        text: The children and scene here are made up.
+        source: w:museum-records
+      - type: example
+        title: Watch how Rami compares
+        setup: Rami sees two pictures.
+        moves:
+          - label: Oil
+            text: A small flame gives light.
+          - label: Electric
+            text: A switch turns it on.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is an oil lamp?
+        options:
+          - id: the-one-with-a-flame
+            text: The one with a flame
+            correct: true
+            feedback: Yes. Oil feeds that small flame.
+            picture: ih-g01-oil-lamp
+          - id: the-one-with-a-shade
+            text: The one with a shade
+            feedback: That is an electric lamp.
+            picture: is-g01-lamp
+          - id: the-sun
+            text: The sun
+            feedback: The sun is not a lamp.
+            picture: is-g01-sun
+        unsure: Which one looks like a tiny pot?
+        hint: Look for a little spout.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What did an oil lamp burn?
+        options:
+          - id: oil
+            text: Oil
+            correct: true
+            feedback: Yes. Oil fed the flame.
+            picture: ih-g01-oil-lamp
+          - id: water
+            text: Water
+            feedback: Water does not burn.
+            picture: is-g01-water-glass
+          - id: sand
+            text: Sand
+            feedback: Sand does not burn.
+            picture: is-g01-sand
+        unsure: What is in the lamp?
+        hint: What fed the small flame?
+        retry:
+          prompt: Before electric lamps, what could light a room?
+          options:
+            - id: an-oil-lamp
+              text: An oil lamp
+              correct: true
+              feedback: Yes. Its flame gave light.
+              picture: ih-g01-oil-lamp
+            - id: a-clay-pot
+              text: A clay pot
+              feedback: An empty pot gives no light.
+              picture: ih-g01-old-pot
+            - id: a-glass-of-water
+              text: A glass of water
+              feedback: Water gives no light.
+              picture: is-g01-water-glass
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a light at home.
+        criteria:
+          - I pointed to a light.
+          - I named an oil lamp.
+recall:
+  - id: ih-g01.u2.l3.r1
+    q: What lit many rooms long ago?
+    a: Oil lamps, among other lights.
+  - id: ih-g01.u2.l3.r2
+    q: Who may touch a flame?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw an oil lamp and an electric lamp.
+band: 1-2
+adult_note: Look only. Do not touch or light matches, candles or lamps.

@@ -1,0 +1,139 @@
+id: is-g01.u2.l2
+unit: is-g01.u2
+number: 6
+slug: thank-a-grown-up
+title: Thank a grown-up
+question: Why do we thank a grown-up?
+outcome:
+  id: is-g01.u2.o2
+  can: give one reason to thank a helper
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: care
+    term: care
+    plain: looking after someone
+sources:
+  - q:31:14
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A grown-up cooks soup for Sami.
+      - type: figure
+        asset: is-g01-soup
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why can Sami say thank you?
+        options:
+          - id: someone-looked-after-him
+            text: Someone looked after him
+            correct: true
+            feedback: Yes. Cooking is care.
+          - id: the-soup-is-very-hot
+            text: The soup is very hot
+            feedback: The reason is the care.
+          - id: he-wants-a-second-bowl
+            text: He wants a second bowl
+            feedback: Thanks is for the care given.
+        unsure: What did the grown-up do?
+        hint: Think about the cook.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A grown-up chops and stirs. The soup smells good. Cooking takes time. That is care. Sami says, thank you for cooking. Muslims thank Allah too. A helper may cook, wash or listen.
+      - type: gloss
+        term: care
+      - type: source
+        ref: q:31:14
+        teach: "Allah says: give thanks to Me and your parents."
+      - type: example
+        title: Try it like Sami
+        setup: The soup is ready.
+        moves:
+          - label: Think
+            text: Someone made it for me.
+          - label: Say
+            text: Thank you for cooking.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What keeps you warm on a cold day?
+        options:
+          - id: a-coat
+            text: A coat
+            correct: true
+            feedback: Yes. A grown-up may find it.
+            picture: is-g01-coat
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-shirt
+            text: A shirt
+            feedback: A shirt alone may not be enough.
+            picture: is-g01-shirt
+        unsure: Think of winter.
+        hint: Which one goes on top?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana's aunt packs her lunch. What is that?
+        options:
+          - id: a-way-of-caring
+            text: A way of caring
+            correct: true
+            feedback: Yes. She looks after Hana.
+          - id: only-tidying-the-kitchen
+            text: Only tidying the kitchen
+            feedback: The lunch is to feed Hana.
+          - id: a-thing-hana-must-pay-for
+            text: A thing Hana must pay for
+            feedback: It is a way of caring.
+        unsure: What is care?
+        hint: Who is being looked after?
+        retry:
+          prompt: Leo's neighbour waters his plant. What can Leo say?
+          options:
+            - id: thank-you-for-looking-after-it
+              text: Thank you for looking after it
+              correct: true
+              feedback: Yes. That was care.
+            - id: the-plant-is-green
+              text: The plant is green
+              feedback: True, but no thanks yet.
+            - id: you-gave-it-too-much
+              text: You gave it too much
+              feedback: Kind thanks comes first.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one way someone looks after you.
+        criteria:
+          - I named one way.
+          - I showed thanks.
+recall:
+  - id: is-g01.u2.l2.r1
+    q: What is care?
+    a: Looking after someone.
+  - id: is-g01.u2.l2.r2
+    q: Name one way to care.
+    a: Cooking soup.
+paper:
+  title: On paper
+  text: Draw one helpful thing.
+band: 1-2
+adult_note: Use any safe grown-up your child knows.

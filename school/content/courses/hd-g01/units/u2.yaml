@@ -1,0 +1,287 @@
+id: hd-g01.u2
+number: 2
+slug: unit-2
+title: A happy face
+question: What can a smile do?
+intro: A kind face is a good thing. We try it gently.
+lessons:
+  - hd-g01.u2.l1
+  - hd-g01.u2.l2
+  - hd-g01.u2.l3
+  - hd-g01.u2.l4
+likely_error: Some think small good does not matter.
+repair: Do not look down on small good deeds.
+summary_points:
+  - A cheerful face is a good thing.
+  - We can greet people kindly.
+  - Small good things count.
+key_visual: is-g01-sun
+handout:
+  title: My sunny gift
+  task: Draw a warm sun. Give it to someone you trust.
+  needs: Paper and yellow crayon.
+investigation:
+  id: hd-g01.u2.inv
+  title: A sunny drawing
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Choose one small helpful thing to do. Do it with a grown-up you trust.
+        - type: figure
+          asset: is-g01-sun
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Tell them whom it helped.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u2.ca
+    title: Check A
+    items:
+      - id: hd-g01.u2.ca.1
+        goal: hd-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Gran arrives. What can you give?"
+        type: choice
+        prompt: Gran arrives. What can you give?
+        options:
+          - id: a-warm-hello
+            text: A warm hello
+            correct: true
+            feedback: Yes. A warm hello helps Gran feel welcome.
+            picture: is-g01-speech-bubble
+          - id: a-quick-goodbye
+            text: A quick goodbye
+            feedback: Gran has only just arrived.
+            picture: is-g01-shoes
+          - id: a-frown
+            text: A frown
+            feedback: Kind is better.
+            picture: is-g01-rain-cloud
+        unsure: What did Noor give Gran?
+        hint: Gran has just walked in.
+      - id: hd-g01.u2.ca.2
+        goal: hd-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does greet mean?"
+        type: choice
+        prompt: What does greet mean?
+        options:
+          - id: say-a-kind-hello
+            text: Say a kind hello
+            correct: true
+            feedback: Yes. Greet means a kind hello.
+            picture: is-g01-speech-bubble
+          - id: stay-silent
+            text: Stay silent
+            feedback: Greeting is saying hello.
+            picture: is-g01-closed-door
+          - id: say-goodbye
+            text: Say goodbye
+            feedback: Greeting is saying hello.
+            picture: is-g01-shoes
+        unsure: What do you say first?
+        hint: Think of the door.
+      - id: hd-g01.u2.ca.3
+        goal: hd-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report say about small good?"
+        show: h:muslim-2626
+        type: choice
+        prompt: What does the report say about small good?
+        options:
+          - id: it-still-counts
+            text: It still counts
+            correct: true
+            feedback: Yes. A small good deed still matters.
+            picture: is-g01-heart-card
+          - id: it-is-nothing
+            text: It is nothing
+            feedback: It does count.
+            picture: is-g01-empty-plate
+          - id: only-big-counts
+            text: Only big counts
+            feedback: Small counts too.
+            picture: is-g01-table
+        unsure: Did Hana's spoon help?
+        hint: Think of one spoon.
+      - id: hd-g01.u2.ca.4
+        goal: hd-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A new friend visits. What can you do?"
+        type: choice
+        prompt: A new friend visits. What can you do?
+        options:
+          - id: welcome-them-warmly
+            text: Welcome them warmly
+            correct: true
+            feedback: Yes. A warm welcome helps a new friend.
+            picture: is-g01-sun
+          - id: hide-the-toys
+            text: Hide the toys
+            feedback: Welcome them.
+            picture: is-g01-closed-door
+          - id: make-a-bang
+            text: Make a bang
+            feedback: Welcome them gently.
+            picture: is-g01-drum
+        unsure: What did Maya do?
+        hint: Think of a sunny face.
+      - id: hd-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You only have a small kind word. What now?"
+        type: choice
+        prompt: You only have a small kind word. What now?
+        options:
+          - id: say-the-small-word
+            text: Say the small word
+            correct: true
+            feedback: Yes. A small word can still be kind.
+            picture: is-g01-speech-bubble
+          - id: keep-it-in
+            text: Keep it in
+            feedback: Small words count.
+            picture: is-g01-closed-door
+          - id: wait-for-a-gift
+            text: Wait for a gift
+            feedback: Words can be given now.
+            picture: is-g01-gift
+        unsure: What did the report say?
+        hint: Is small still good?
+  b:
+    id: hd-g01.u2.cb
+    title: Check B
+    items:
+      - id: hd-g01.u2.cb.1
+        goal: hd-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which greeting is cheerful?"
+        type: choice
+        prompt: Which greeting is cheerful?
+        options:
+          - id: a-glad-hello
+            text: A glad hello
+            correct: true
+            feedback: Yes. A glad hello sounds friendly.
+            picture: is-g01-sun
+          - id: a-cross-shout
+            text: A cross shout
+            feedback: A shout may upset someone.
+            picture: is-g01-rain-cloud
+          - id: no-answer-at-all
+            text: No answer at all
+            feedback: A hello is warmer.
+            picture: is-g01-bed
+        unsure: What feels friendly?
+        hint: Think of sunshine.
+      - id: hd-g01.u2.cb.2
+        goal: hd-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What keeps a greeting safe?"
+        type: choice
+        prompt: What keeps a greeting safe?
+        options:
+          - id: a-grown-up-nearby
+            text: A grown-up nearby
+            correct: true
+            feedback: Yes. A trusted grown-up can help you.
+            picture: hd-g01-two-houses
+          - id: going-alone
+            text: Going alone
+            feedback: Stay with a trusted grown-up.
+            picture: is-g01-shoes
+          - id: hiding-away
+            text: Hiding away
+            feedback: Stay with a trusted grown-up.
+            picture: is-g01-closed-door
+        unsure: Where did Sami stand?
+        hint: Who looks after you?
+      - id: hd-g01.u2.cb.3
+        goal: hd-g01.u2.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report call good?"
+        show: h:muslim-2626
+        type: choice
+        prompt: What does the report call good?
+        options:
+          - id: a-cheerful-face
+            text: A cheerful face
+            correct: true
+            feedback: Yes. The report speaks of a cheerful face.
+            picture: is-g01-sun
+          - id: a-slammed-door
+            text: A slammed door
+            feedback: That is not cheerful.
+            picture: is-g01-closed-door
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That does not help.
+            picture: is-g01-broken-cup
+        unsure: How did Noor greet Gran?
+        hint: Think of greeting.
+      - id: hd-g01.u2.cb.4
+        goal: hd-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A guest is shy. What can you do?"
+        type: choice
+        prompt: A guest is shy. What can you do?
+        options:
+          - id: say-come-and-sit
+            text: Say come and sit
+            correct: true
+            feedback: Yes. An invitation helps a guest join.
+            picture: is-g01-speech-bubble
+          - id: say-go-home
+            text: Say go home
+            feedback: Welcome them.
+            picture: is-g01-closed-door
+          - id: bang-a-drum
+            text: Bang a drum
+            feedback: Gentle is better.
+            picture: is-g01-drum
+        unsure: What did Maya say?
+        hint: Make it feel safe.
+      - id: hd-g01.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran looks tired. What small good helps?"
+        type: choice
+        prompt: Gran looks tired. What small good helps?
+        options:
+          - id: offer-her-a-cushion
+            text: Offer her a cushion
+            correct: true
+            feedback: Yes. A cushion may help Gran rest.
+            picture: is-g01-pillow
+          - id: make-loud-noise
+            text: Make loud noise
+            feedback: She needs gentle help.
+            picture: is-g01-drum
+          - id: hide-her-shoes
+            text: Hide her shoes
+            feedback: That does not help.
+            picture: is-g01-shoes
+        unsure: Think of small deeds.
+        hint: What makes sitting soft?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }

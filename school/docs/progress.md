@@ -218,6 +218,26 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
 
+## Grade 1, 16 December 2026 (Claude Sonnet 5.5)
+
+- Grade 1 map and the five syllabi merged (amado2k5/islam-museum#11738).
+- `is-g01`: 32 lessons, 8 units, refresher cards, exhibition, podcast script and adults' guide drafted on
+  `school/grade1-islamic-studies` (status draft; not in the catalogue). 49 pictures made with ChatGPT's image tool and
+  looked at by the AI; not yet registered, because the engine change for these grades is not yet on `main`.
+- Note on the pictures: the first six were first saved by a script in the ChatGPT page. That was stopped, because
+  OpenAI's terms forbid extracting output by program, and every picture was saved again with the page's own download
+  button.
+- Next: the drawings (SVG), then, when the engine is on `main`, registration, checks and review. Meanwhile drafting
+  `hd-g01`.
+
+Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): ChatGPT (334 pages) and Gemini (315 pages) reviewed it, 179 findings settled, log in `reviews/is-g01/review-log.json`. `hd-g01`, `ih-g01`, `qr-g01` and `ar-g01` are written, checked and reviewed by ChatGPT on their branches; Gemini is next.
+
+Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); log in `reviews/hd-g01/review-log.json`.
+
+Grade 1, 17 December 2026: **`ih-g01` released** on the AI review route (D20); log in `reviews/ih-g01/review-log.json`.
+- Grade 2, 16 December 2026: the engine for Grades 1 to 5 is on `main` and merged into `school/grade2-islamic-studies`. `is-g02` records are written (32 lessons, 8 units) and check clean except for pictures not yet registered. Picture bank for `is-g02`: 70 pictures from ChatGPT plus 14 SVG drawings (made-up people appear in present-day story scenes only). ChatGPT asked the account to slow down once ("try again in 2 minutes"), so generation now runs in one chat with pauses. Next: convert, register, check, review, sign off `is-g02`.
+
+- Grade 2, 17 December 2026: Islamic Studies 2 (`is-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", each said it read all 334 pages); `reviews/is-g02/`, 69 ChatGPT pictures and 18 drawings. 189 findings: 165 fixed, 17 rejected with reasons, 7 low ones deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Hadith (`hd-g02`).
 ## Grade 4, is-g04 drafted, 16 December 2026
 
 - All 32 lessons, 8 units, cards, exhibition, podcast script and guide written (Claude Sonnet 5.5, with four helper agents). Checker with the old limits: no errors; core-reading warnings only. Waiting for the young-grades engine to make pictures, then review.

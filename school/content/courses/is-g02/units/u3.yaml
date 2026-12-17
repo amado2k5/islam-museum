@@ -1,0 +1,285 @@
+id: is-g02.u3
+number: 3
+slug: unit-3
+title: Clean and fresh
+question: Why do Muslims keep clean?
+intro: Clean hands, clothes and places matter. It helps us and others.
+lessons:
+- is-g02.u3.l9
+- is-g02.u3.l10
+- is-g02.u3.l11
+- is-g02.u3.l12
+likely_error: Thinking clean only means washed skin.
+repair: It also means clothes and places.
+summary_points:
+- A report says purification is half of faith.
+- Keep clothes clean.
+- Keep places tidy.
+- Wash before food.
+key_visual: is-g02-soap
+handout:
+  title: Tidy corner
+  task: Tidy one small corner with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u3.inv
+  title: Clean-up time
+  minutes: 10
+  brief: Tidy a small corner together.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar finds toys and paper.
+    - type: sort
+      id: act1
+      evidence: guided
+      prompt: Sort where things go.
+      categories:
+      - id: box
+        label: Toy box
+      - id: bin
+        label: Bin
+      items:
+      - id: i1
+        text: A block
+        category: box
+        feedback: Yes.
+        picture: is-g02-blocks
+      - id: i2
+        text: A torn wrapper
+        category: bin
+        feedback: Yes.
+        picture: is-g02-litter
+      - id: i3
+        text: A toy car
+        category: box
+        feedback: Yes.
+        picture: is-g02-toy-car
+      hint: Look at each answer slowly.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He washes his hands after.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put washing in order.
+      items:
+      - id: i1
+        text: Wet hands
+      - id: i2
+        text: Rub with soap
+      - id: i3
+        text: Rinse and dry
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Water, soap, then dry.
+      hint: Think about what the lesson said.
+  product: A tidy corner and clean hands.
+  self_check:
+  - The toys are away.
+  - The rubbish is in the bin.
+  - I washed my hands.
+  paper: Draw the tidy corner.
+checks:
+  a:
+    id: is-g02.u3.ca
+    title: Check A
+    items:
+    - id: is-g02.u3.ca.1
+      goal: is-g02.u3.o1
+      kind: recall
+      rationale: Checks retell that cleanliness is a great part of faith.
+      type: choice
+      prompt: What did the report call purification?
+      options:
+      - id: a
+        text: Half of faith.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Half of lunch.
+        feedback: No.
+      - id: c
+        text: Half a toy.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u3.ca.2
+      goal: is-g02.u3.o2
+      kind: meaning
+      rationale: Checks sort clean and muddy clothes.
+      type: choice
+      prompt: Which shirt is clean?
+      options:
+      - id: a
+        text: The fresh shirt.
+        picture: is-g02-clean-shirt
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The muddy shirt.
+        picture: is-g02-muddy-shirt
+        feedback: That needs washing.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u3.ca.3
+      goal: is-g02.u3.o3
+      kind: source
+      rationale: Checks put things back and pick litter up.
+      show: q:74:4
+      type: choice
+      prompt: This verse was told to Prophet Muhammad. What should be kept clean?
+      options:
+      - id: a
+        text: Clothes
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Toys
+        feedback: The verse speaks of clothes.
+      unsure: That is fine.
+      hint: Listen to the verse.
+    - id: is-g02.u3.ca.4
+      goal: is-g02.u3.o4
+      kind: apply
+      rationale: Checks choose the time to wash before food.
+      type: choice
+      prompt: You ate sticky dates. What helps?
+      options:
+      - id: a
+        text: Wash your hands.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Rub the curtain.
+        feedback: Not the curtain.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Mud is on your boots. What helps?
+      options:
+      - id: a
+        text: Take them off at the door.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Walk on the rug.
+        feedback: The rug gets muddy.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+  b:
+    id: is-g02.u3.cb
+    title: Check B
+    items:
+    - id: is-g02.u3.cb.1
+      goal: is-g02.u3.o1
+      kind: recall
+      rationale: Checks retell that cleanliness is a great part of faith.
+      type: choice
+      prompt: Where does a torn wrapper go?
+      options:
+      - id: a
+        text: In the bin.
+        picture: is-g02-bin
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: In the bed.
+        picture: is-g02-bed
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u3.cb.2
+      goal: is-g02.u3.o2
+      kind: meaning
+      rationale: Checks sort clean and muddy clothes.
+      type: choice
+      prompt: How can Lina put clean clothes away?
+      options:
+      - id: a
+        text: Fold them and put them away
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: In the mud.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at each answer slowly.
+    - id: is-g02.u3.cb.3
+      goal: is-g02.u3.o3
+      kind: source
+      rationale: Checks put things back and pick litter up.
+      show: h:muslim-223
+      type: choice
+      prompt: What does cleanliness go with?
+      options:
+      - id: a
+        text: Faith.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Noise.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u3.cb.4
+      goal: is-g02.u3.o4
+      kind: apply
+      rationale: Checks choose the time to wash before food.
+      type: choice
+      prompt: A cup spills. What helps?
+      options:
+      - id: a
+        text: Wipe it up.
+        picture: is-g02-towel
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Leave a puddle.
+        picture: is-g02-puddle
+        feedback: People may slip.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Food is ready. What is first?
+      options:
+      - id: a
+        text: Wash hands.
+        picture: is-g02-soap
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Grab bread.
+        picture: is-g02-bread
+        feedback: Wash first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
