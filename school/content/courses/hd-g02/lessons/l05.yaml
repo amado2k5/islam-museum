@@ -1,0 +1,174 @@
+id: hd-g02.u2.l5
+unit: hd-g02.u2
+number: 5
+slug: what-is-a-report
+title: What is a report?
+question: What is a report?
+outcome:
+  id: hd-g02.u2.o1
+  can: say a report tells what someone said or did
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: report
+  term: report
+  plain: words that tell what someone said or did
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Dad asks you to tell Mum, "Dinner is ready." What do you pass on?
+    options:
+    - id: a
+      text: A message.
+      correct: true
+      feedback: Yes. You pass his words on.
+    - id: b
+      text: A story you made up.
+      feedback: You pass on what Dad said.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A report tells what someone said or did.
+
+
+      A hadith is a report about Prophet Muhammad.
+
+
+      People heard or saw what he said and did.
+
+
+      Then they told others with care.
+
+
+      Anas told such reports.
+
+
+      He told that Prophet Muhammad often said things three times.
+
+
+      People remembered this and passed it on.
+
+
+      We tell the meaning in our own words.
+
+
+      We keep it true.
+
+
+      Sami''s aunt asks him to tell Mum, "Dinner is ready."
+
+
+      He tells Mum the same message.
+
+
+      Some things are private, so we do not pass them on.'
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Watch a report travel.
+    moves:
+    - label: Knew
+      text: Anas knew what Prophet Muhammad did.
+    - label: Told
+      text: He told others.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Someone hears
+    - id: i2
+      text: They remember
+    - id: i3
+      text: They tell another
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Hear, remember, tell.
+    hint: Think how news gets to you.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which is a report?
+    options:
+    - id: a
+      text: Words that tell what someone really said.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A wish for next week.
+      feedback: A wish does not tell what happened.
+    - id: c
+      text: A game you made up.
+      feedback: A made-up game is not a report.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: Mum heard a rule and tells you. What is it?
+      options:
+      - id: a
+        text: A passed-on message.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A rule you made up.
+        feedback: Mum heard it and passed it on.
+      - id: c
+        text: A secret nobody may hear.
+        feedback: A rule from Mum is for sharing, not a secret.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I heard it, and I tell it."
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u2.l5.r1
+  q: What is a hadith?
+  a: A report about Prophet Muhammad.
+- id: hd-g02.u2.l5.r2
+  q: Who told of the three times?
+  a: Anas.
+paper:
+  title: Message path
+  text: Draw a path from one circle to another.
+adult_note: Use a harmless message. Some news is private and stays private.

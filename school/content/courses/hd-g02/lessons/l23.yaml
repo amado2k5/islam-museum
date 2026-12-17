@@ -1,0 +1,177 @@
+id: hd-g02.u6.l23
+unit: hd-g02.u6
+number: 23
+slug: stay-quiet
+title: Quiet is kind too
+question: When is it good to stay quiet?
+outcome:
+  id: hd-g02.u6.o3
+  can: choose a pause instead of hurtful words
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You feel cross. A mean word wants out. What helps?
+    options:
+    - id: a
+      text: Stay quiet and breathe.
+      correct: true
+      feedback: Yes. Wait a moment.
+    - id: b
+      text: Whisper the mean word instead.
+      feedback: A whisper can still hurt.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-five-stones
+  - type: story
+    text: 'A report says to speak good or stay silent.
+
+
+      Sometimes we feel cross, which means upset.
+
+
+      Feeling cross is all right.
+
+
+      A mean word may come to mind.
+
+
+      We can hold it back.
+
+
+      Sami shows one way to wait.
+
+
+      His brother took his crayon.
+
+
+      Sami counts slowly to five.
+
+
+      His cross feeling gets a bit smaller.
+
+
+      Then he asks for the crayon kindly.
+
+
+      Counting does not help everyone.
+
+
+      You can step away or ask a grown-up.
+
+
+      If someone hurts you, get help at once.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami waits.
+    moves:
+    - label: Feel
+      text: He feels cross.
+    - label: Count
+      text: He counts to five.
+    - label: Speak
+      text: He speaks gently.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Feel cross
+    - id: i2
+      text: Count to five
+    - id: i3
+      text: Speak gently
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Feel, count, speak.
+    hint: Think how Sami did it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your brother takes your crayon. What helps?
+    options:
+    - id: a
+      text: Pause, then ask kindly.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Take one of his crayons.
+      feedback: That may start a bigger quarrel.
+    - id: c
+      text: Say you will never share again.
+      feedback: Pause first. Then ask.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A friend hurts you again. What can you do?
+      options:
+      - id: a
+        text: Tell a trusted grown-up.
+        correct: true
+        feedback: Yes. That helps.
+      - id: b
+        text: Stay quiet and tell nobody.
+        feedback: Hurt should not stay hidden.
+      - id: c
+        text: Hurt them back the same way.
+        feedback: That brings more hurt. Get help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Count slowly to five with your grown-up.
+  - type: safety
+    title: Stay safe
+    text: If someone hurts you, tell a trusted grown-up at once. Do not keep it quiet.
+  - type: figure
+    asset: is-g02-five-stones
+recall:
+- id: hd-g02.u6.l23.r1
+  q: What can you do when cross?
+  a: Pause, count or step away.
+- id: hd-g02.u6.l23.r2
+  q: Whom do you tell if hurt?
+  a: A trusted grown-up.
+paper:
+  title: Five stones
+  text: Draw five stones. Touch one for each slow count.
+adult_note: Practise one calm pause together. Never make a child wait for help.

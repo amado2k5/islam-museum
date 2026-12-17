@@ -1,0 +1,184 @@
+id: hd-g02.u6.l24
+unit: hd-g02.u6
+number: 24
+slug: guest-welcome
+title: A welcome guest
+question: How can we be kind to a guest?
+outcome:
+  id: hd-g02.u6.o4
+  can: choose small ways to welcome a guest
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: generous
+  term: generous
+  plain: giving gladly
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Auntie comes to visit. What is kind?
+    options:
+    - id: a
+      text: Wave or say hello.
+      correct: true
+      feedback: Yes. A warm welcome.
+    - id: b
+      text: Bang your toys loudly.
+      feedback: That is hard on a tired guest.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-guest
+  - type: story
+    text: 'The same report speaks of guests.
+
+
+      It asks believers to be generous to a guest.
+
+
+      Generous means giving gladly.
+
+
+      Lina shows one way to welcome.
+
+
+      Her dad opens the door to Auntie.
+
+
+      Lina says a kind hello.
+
+
+      Dad pours water into cups.
+
+
+      Lina carries one cup to Auntie.
+
+
+      She puts a cushion on a chair.
+
+
+      Auntie sits down and smiles.
+
+
+      The grown-ups look after the food.
+
+
+      If Lina feels shy, she can just wave.
+
+
+      A welcome can be small and warm.'
+  - type: gloss
+    term: generous
+  - type: example
+    title: Watch how
+    setup: Watch how Lina welcomes.
+    moves:
+    - label: Hello
+      text: She says hello.
+    - label: Seat
+      text: She places a cushion.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the welcomes.
+    categories:
+    - id: 'yes'
+      label: Welcomes
+    - id: 'no'
+      label: Does not welcome
+    items:
+    - id: i1
+      text: A cup of water from Dad
+      category: 'yes'
+      feedback: Yes.
+      picture: is-g02-cup-water
+    - id: i2
+      text: A chair to sit on
+      category: 'yes'
+      feedback: Yes.
+      picture: is-g02-grandfather-chair
+    - id: i3
+      text: Racing toy cars round her feet
+      category: 'no'
+      feedback: She could trip. Play later.
+      picture: is-g02-toy-car
+    hint: Imagine you are the guest.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Auntie is hot and tired. What helps?
+    options:
+    - id: a
+      text: Ask Dad to bring her water.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Show her all your toys first.
+      feedback: Toys can wait. She needs a rest.
+    - id: c
+      text: Ask her to play a running game.
+      feedback: She is tired. Offer a rest.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Auntie comes in. You feel shy. What is fine?
+      options:
+      - id: a
+        text: A small wave or smile.
+        correct: true
+        feedback: Yes. That is a warm welcome.
+      - id: b
+        text: Hide her shoes for a joke.
+        feedback: That could upset her.
+      - id: c
+        text: Shout to make her laugh.
+        feedback: A soft hello is kinder.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Practise "Welcome, please sit."
+recall:
+- id: hd-g02.u6.l24.r1
+  q: What is generous?
+  a: Giving gladly.
+- id: hd-g02.u6.l24.r2
+  q: Name a way to welcome.
+  a: A hello, a smile or a seat.
+paper:
+  title: Welcome picture
+  text: Draw a cup and a cushion.
+adult_note: You host the guest. Your child may help, wave or just watch.

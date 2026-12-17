@@ -1,0 +1,179 @@
+id: hd-g02.u5.l17
+unit: hd-g02.u5
+number: 17
+slug: knock-and-greet
+title: At the door
+question: How did Prophet Muhammad ask to come in?
+outcome:
+  id: hd-g02.u5.o1
+  can: retell that he greeted when he asked to come in
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+- h:bukhari-6245
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You want to go into a shut room. What is good?
+    options:
+    - id: a
+      text: Knock and ask first.
+      correct: true
+      feedback: Yes. Ask first.
+    - id: b
+      text: Peek in first, then ask.
+      feedback: Ask before you look inside.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-door
+  - type: story
+    text: 'Anas told how Prophet Muhammad asked to come in.
+
+
+      He greeted three times when he asked.
+
+
+      Another report says to go back if no yes comes.
+
+
+      Today we may knock, then greet and ask.
+
+
+      Lina visits Grandma with her dad.
+
+
+      Lina knocks softly on the door.
+
+
+      She says, "As-salamu alaykum, Grandma."
+
+
+      She asks, "May we come in?"
+
+
+      Then she waits quietly beside Dad.
+
+
+      She does not push the door.
+
+
+      Grandma says, "Yes, come in."
+
+
+      Lina steps inside with Dad.
+
+
+      Waiting can feel long, and that is fine.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina asks.
+    moves:
+    - label: Knock
+      text: Lina knocks softly.
+    - label: Greet
+      text: She greets and asks to come in.
+    - label: Wait
+      text: She waits for yes.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6245
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Knock on the door
+    - id: i2
+      text: Greet and ask to come in
+    - id: i3
+      text: Wait for yes
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Knock, greet and ask, then wait.
+    hint: Act it out with your hand.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: In the reports, how many times may you ask?
+    options:
+    - id: a
+      text: Up to three times.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only one time.
+      feedback: The report allows more than one.
+    - id: c
+      text: As many times as you like.
+      feedback: The report gives a limit.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: You come to a friend's door with Dad. What first?
+      options:
+      - id: a
+        text: Knock and say hello.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Try the handle.
+        feedback: Ask before opening.
+      - id: c
+        text: Call your friend to come out.
+        feedback: Knock and greet at the door first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Knock, greet, then ask "May I come in?"
+  - type: figure
+    asset: hd-g02-story-door
+recall:
+- id: hd-g02.u5.l17.r1
+  q: How many times may you ask?
+  a: Up to three times.
+- id: hd-g02.u5.l17.r2
+  q: What do you wait for?
+  a: A yes.
+paper:
+  title: Door picture
+  text: Draw a door with a small sun.
+adult_note: Practise knocking before entering a room. Wait for a yes.
