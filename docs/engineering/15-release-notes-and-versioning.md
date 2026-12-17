@@ -49,10 +49,13 @@ one-line version.
   `scripts/canary-writers.test.ts` (the same bytes as `renderNote`, no problem
   from `parseNote`). The fold is the only program in the repository that writes
   `CANARY.md`.
-- The older way, a direct edit of `CANARY.md`, is still accepted by the checks: a
-  lander that runs from an older checkout still makes one, and the wording of
-  `AGENTS.md` and the union merge in `.gitattributes` are the founder's to
-  change. New work does not use it.
+- `AGENTS.md` says since 16 December 2026 that nothing but the fold writes to
+  `CANARY.md` (wording approved by the founder that day). The checks still let
+  the older way, a direct edit, through: `pr-check` counts it as a release note
+  and the union merge stays in `.gitattributes`, because a lander that runs from
+  an older checkout still makes one. Removing the union merge and tightening the
+  check are the founder's to decide
+  (`docs/delegation/canary-writers-proposal.md`, section 7).
 
 ## Notes as separate files (`canary.d/`)
 
