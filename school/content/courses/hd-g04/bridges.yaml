@@ -60,7 +60,7 @@ cards:
 - id: hd-g04.bridge.honest
   title: Telling the truth
   minutes: 2
-  idea: To be *honest* is to say what is true and not hide what matters.
+  idea: To be *honest* is to say what is true and not hide what matters. You may also say you do not want to answer, and tell a trusted adult.
   question:
     id: honest
     prompt: Which is honest?
@@ -70,7 +70,7 @@ cards:
       correct: true
       feedback: Yes. That tells what happened.
     - id: b
-      text: Saying you are not sure how it broke, when you saw it fall from your hand.
+      text: Saying you do not know it broke, when you saw it hit the floor and break.
       feedback: You do know what happened. Honest words do not hide it.
     unsure: Which sentence matches what happened?
     hint: 'Ask: which words tell what you saw happen?'

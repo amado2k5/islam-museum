@@ -30,7 +30,9 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: hd-g04-pic-fruit-tree, caption: "A planted tree can feed others." }
+  - type: figure
+    asset: hd-g04-pic-fruit-tree
+    caption: A planted tree can feed others.
   - type: story
     text: Sami and his aunt are Muslims. They plant a small fruit tree behind their building. Sami asks a question. The fruit will take a long time to grow. Who will eat it?
   - type: choice
@@ -65,12 +67,13 @@ steps:
   - type: gloss
     term: crop
   - type: text
-    text: |-
-      Look at the report again. It names three eaters: a bird, a person and an animal. The planter may not hand over any food. The report still counts it as charity for the planter.
+    text: 'Look at the report again. It names three eaters: a bird, a person and an animal. The planter may not hand over any food. The report still counts it as charity for the planter.
 
-      Ask before you pick or eat from someone else's plant.
 
-      A plant can be small, like one bean stem. A crop can be a whole field. The report speaks of both a tree and a crop. So a tree is not the only planting that counts.
+      Ask before you pick or eat from someone else''s plant.
+
+
+      A plant can be small, like one bean stem. A crop can be a whole field. The report speaks of both a tree and a crop. So a tree is not the only planting that counts.'
   - type: figure
     asset: hd-g04-u7-who-eats
     caption: A teaching diagram of the report's three eaters.
@@ -111,9 +114,9 @@ steps:
       category: named
       feedback: The report names an animal.
     - id: shop
-      text: A shopkeeper who sells fruit
+      text: A basket that holds fruit
       category: other
-      feedback: The report does not speak of selling.
+      feedback: A basket does not eat. The report names a bird, a person or an animal.
     - id: cloud
       text: Another plant growing nearby
       category: other

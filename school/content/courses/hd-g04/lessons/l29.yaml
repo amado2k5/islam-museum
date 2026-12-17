@@ -30,9 +30,11 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: hd-g04-pic-water-bowl, caption: "Water can help a thirsty animal." }
+  - type: figure
+    asset: hd-g04-pic-water-bowl
+    caption: Water can help a thirsty animal.
   - type: text
-    text: "From lesson 10: a summary tells a report's meaning in our words."
+    text: 'From lesson 10: a summary tells a report''s meaning in our words.'
   - type: story
     text: Dina tells her brother about kindness to animals. She says a report speaks of a dog. Then she adds that her cat likes cold water.
   - type: choice
@@ -56,6 +58,9 @@ steps:
   title: Read the report
   minutes: 4
   blocks:
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know. Tell a trusted grown-up.
   - type: source
     ref: h:bukhari-2363-g04
     teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for helping every living creature.
@@ -67,10 +72,10 @@ steps:
   - type: gloss
     term: example
   - type: text
-    text: |-
-      A report has its own ideas. A person may add a name, a colour or a day. Those extras may be fun, but they are not from the report.
+    text: 'A report has its own ideas. A person may add a name, a colour or a day. Those extras may be fun, but they are not from the report.
 
-      You can still use extras. Just say they are yours. A careful speaker says, this part is from the report. Then they say, this part is my example. The listener can tell them apart.
+
+      You can still use extras. Just say they are yours. A careful speaker says, this part is from the report. Then they say, this part is my example. The listener can tell them apart.'
   - type: figure
     asset: hd-g04-u8-two-cards
     caption: A teaching diagram. The two cards are not the same.

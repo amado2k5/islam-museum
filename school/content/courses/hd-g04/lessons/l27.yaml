@@ -31,7 +31,9 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: hd-g04-pic-herb-pot, caption: "Living things near us." }
+  - type: figure
+    asset: hd-g04-pic-herb-pot
+    caption: Living things near us.
   - type: story
     text: On a warm day, Zaid sees a pot of dry herbs. A cat rests in the shade nearby. Zaid wants to be kind.
   - type: choice
@@ -55,6 +57,9 @@ steps:
   title: Read the reports
   minutes: 4
   blocks:
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know. Tell a trusted grown-up.
   - type: source
     ref: h:bukhari-2363-g04
     teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for helping every living creature.
@@ -70,10 +75,10 @@ steps:
   - type: gloss
     term: kind
   - type: text
-    text: |-
-      Care can be small. You can water, make space, or call an adult. An unkind act hurts or upsets a living thing for no good reason.
+    text: 'Care can be small. You can water, make space, or call an adult. An unkind act hurts or upsets a living thing for no good reason.
 
-      Some animals need quiet. Some plants are easy to break. When you are not sure, stop and ask first.
+
+      Some animals need quiet. Some plants are easy to break. When you are not sure, stop and ask first.'
   - type: figure
     asset: hd-g04-u7-kind-unkind
     caption: A teaching diagram with made-up examples.
@@ -89,7 +94,7 @@ steps:
       text: This is a kind act.
   - type: safety
     title: Stay safe
-    text: Do not touch an animal you do not know. Ask an adult first. Give it space.
+    text: Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
 - id: try
   title: Sort the acts
   minutes: 2

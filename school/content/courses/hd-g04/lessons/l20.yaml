@@ -47,7 +47,9 @@ steps:
   title: Read the report
   minutes: 3
   blocks:
-  - { type: figure, asset: hd-g04-pic-shop-counter, caption: "A pretend sale." }
+  - type: figure
+    asset: hd-g04-pic-shop-counter
+    caption: A pretend sale.
   - type: source
     ref: h:bukhari-2079
     teach_heading: What it says
@@ -106,7 +108,7 @@ steps:
   - type: choice
     id: ticket
     evidence: independent
-    prompt: A pretend buyer pays for one ticket. The seller hands over two by mistake. Which words tell the truth?
+    prompt: A pretend buyer pays for one ticket. The seller hands over two by mistake. Which words tell the truth and make the problem clear?
     options:
     - id: two
       text: You gave me two. I paid for one.
