@@ -1,0 +1,276 @@
+id: is-g04.u4
+number: 4
+slug: unit-4
+title: Ramadan
+question: What happens in Ramadan?
+intro: Ramadan is the ninth month of the lunar year. In this unit you read how it begins. You meet the Qur'an and giving in it. You also meet a surah about a special night.
+lessons:
+- is-g04.u4.l13
+- is-g04.u4.l14
+- is-g04.u4.l15
+- is-g04.u4.l16
+likely_error: Ramadan is only about not eating.
+repair: It is also the month of the Qur'an, prayer and generosity. Children who are not old enough need not fast, and can join in other ways.
+summary_points:
+- A report says to begin when the crescent is seen. If clouds hide it, complete thirty days of Shaban.
+- Verse 2:185 says the Qur'an was revealed in Ramadan, as guidance for people.
+- A report says Prophet Muhammad was most generous, and more so in Ramadan.
+- Surah 97 speaks of the Night of Decree, or Night of Power. It is peace until dawn. It is better than a thousand months.
+key_visual: is-g04-u4-month-strip
+handout:
+  title: My Ramadan page
+  task: Fold a sheet in three. Draw a book in one part. Show something you could give in the next. Write a kind word in the last.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u4.inv
+  title: My Ramadan page
+  minutes: 15
+  brief: Make one page about Ramadan with one reading, one giving and one kind word.
+  steps:
+  - id: look
+    title: Look back
+    minutes: 5
+    blocks:
+    - type: text
+      text: Ramadan is the ninth month. It is the month in which the Qur'an was revealed. Prophet Muhammad was even more generous in it.
+    - type: figure
+      asset: is-g04-u4-month-strip
+    - type: choice
+      id: parts
+      evidence: guided
+      prompt: Which page shows more than not eating?
+      options:
+      - id: full
+        text: A book, a shared bowl and a kind word.
+        correct: true
+        feedback: Yes. These show reading, giving and kindness.
+      - id: food
+        text: 'Only a plate of food for sunset.'
+        feedback: 'That shows only food. Ramadan has more in it.'
+      - id: bed
+        text: 'Only a new set of clothes.'
+        feedback: 'Clothes were not part of what the lessons showed about this month.'
+      unsure: Think about the Qur'an and giving.
+      hint: Which page shows more than one part of the month?
+  - id: make
+    title: Make your page
+    minutes: 10
+    blocks:
+    - type: text
+      text: Fold a sheet into three parts. In the first, draw a book. In the second, show a thing you could give. In the third, write a kind word. Fasting is not needed to make this page.
+    - type: selfcheck
+      id: check
+      prompt: Check your page.
+      criteria:
+      - My page has one reading, one giving and one kind word.
+      - Nothing on my page needs money.
+      - My page does not judge anyone.
+  product: 'A three-part Ramadan page: one reading, one giving, one kind word.'
+  self_check:
+  - My page shows reading.
+  - My page shows giving.
+  - My page shows a kind word.
+  paper: Use any sheet of paper. Fold it in three and fill the parts.
+checks:
+  a:
+    id: is-g04.u4.ca
+    title: Check A
+    items:
+    - id: is-g04.u4.ca.1
+      goal: is-g04.u4.o1
+      kind: recall
+      rationale: Recall of the report on the crescent from lesson 13.
+      type: choice
+      prompt: The sky hides the crescent. What does the report say?
+      options:
+      - id: thirty
+        text: Complete thirty days of Shaban.
+        correct: true
+        feedback: Yes. Then the new month begins.
+      - id: now
+        text: Start at once.
+        feedback: A hidden crescent does not show that the month began.
+      - id: never
+        text: 'Start on the same date as last year.'
+        feedback: 'Dates move. The report gives a way to count.'
+      unsure: Think of the cloudy path.
+      hint: What does the report say to count?
+    - id: is-g04.u4.ca.2
+      goal: is-g04.u4.o3
+      kind: meaning
+      rationale: Meaning of generosity from lesson 15.
+      type: choice
+      prompt: Which act shows being generous?
+      options:
+      - id: share
+        text: Sharing time to help someone.
+        correct: true
+        feedback: Yes. It gives something to another.
+      - id: boast
+        text: 'Giving only to get something back.'
+        feedback: 'A generous act does not ask for a return.'
+      - id: keep
+        text: 'Promising help and then not giving it.'
+        feedback: 'A promise alone gives nothing yet.'
+      unsure: What goes from you to another person?
+      hint: Who gains from each act?
+    - id: is-g04.u4.ca.3
+      goal: is-g04.u4.o2
+      kind: source
+      rationale: Using verse 2:185 from lesson 14.
+      show: q:2:185
+      type: choice
+      prompt: Read the verse. What was revealed in Ramadan?
+      options:
+      - id: quran
+        text: The Qur'an.
+        correct: true
+        feedback: Yes. The verse names it.
+      - id: moon
+        text: The moon.
+        feedback: The verse does not say the moon was revealed.
+      - id: cal
+        text: A list of month names.
+        feedback: The verse names one month, not a list.
+      unsure: Look at the start of the verse.
+      hint: What does the verse call a guidance?
+    - id: is-g04.u4.ca.4
+      goal: is-g04.u4.o4
+      kind: apply
+      rationale: Applying the retelling of Surah 97 from lesson 16.
+      type: choice
+      prompt: You tell a friend about Surah 97. Which sentence keeps to the surah?
+      options:
+      - id: peace
+        text: It is a night of peace until the dawn.
+        correct: true
+        feedback: Yes. That is in the surah.
+      - id: date
+        text: It is on the last day of the month.
+        feedback: The surah gives no date.
+      - id: list
+        text: 'Everyone must stay awake all that night.'
+        feedback: 'The surah does not say what anyone must do.'
+      unsure: Which sentence could you find in the surah?
+      hint: Think about its last verse.
+    - id: is-g04.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: aimed at the idea that Ramadan is only about not eating.'
+      type: choice
+      prompt: A friend says Ramadan is only about not eating. What is the best reply?
+      options:
+      - id: more
+        text: It is also linked with the Qur'an and giving.
+        correct: true
+        feedback: Yes. The sources show both.
+      - id: 'yes'
+        text: Yes, nothing else happens.
+        feedback: The lessons showed the Qur'an and generosity too.
+      - id: rude
+        text: 'It is mainly about staying up late.'
+        feedback: 'The lessons showed the Qur''an and giving.'
+      unsure: What else did you read about this month?
+      hint: What did verse 2:185 and the report add?
+  b:
+    id: is-g04.u4.cb
+    title: Check B
+    items:
+    - id: is-g04.u4.cb.1
+      goal: is-g04.u4.o2
+      kind: recall
+      rationale: Recall of the month of the Qur'an from lesson 14.
+      type: choice
+      prompt: Sami makes a card for the month of the Qur'an. Which number on the ring goes on it?
+      options:
+      - id: ram
+        text: Nine
+        correct: true
+        feedback: Yes. Verse 2:185 names Ramadan, the ninth month.
+      - id: shab
+        text: One
+        feedback: One is Muharram, where the year starts. The verse names another month.
+      - id: saf
+        text: Twelve
+        feedback: Twelve is Dhul-Hijjah, the month of Hajj. The verse names another.
+      unsure: Which month does the card need?
+      hint: First name the month, then find it on the ring.
+    - id: is-g04.u4.cb.2
+      goal: is-g04.u4.o4
+      kind: meaning
+      rationale: Meaning of the comparison in Surah 97.
+      type: choice
+      prompt: What does better than a thousand months tell us about the night?
+      options:
+      - id: great
+        text: The surah gives it very great worth.
+        correct: true
+        feedback: Yes. It is compared with a very long time.
+      - id: long
+        text: The night lasts a thousand months.
+        feedback: It compares worth, not length.
+      - id: month
+        text: It comes once every thousand months.
+        feedback: The surah does not say how often it comes.
+      unsure: Is it about length or worth?
+      hint: Does better compare length or worth?
+    - id: is-g04.u4.cb.3
+      goal: is-g04.u4.o3
+      kind: source
+      rationale: Using report 1902 from lesson 15.
+      show: h:bukhari-1902
+      type: choice
+      prompt: Read the report. Who did Prophet Muhammad go over the Qur'an with each night in Ramadan?
+      options:
+      - id: jibril
+        text: Jibril.
+        correct: true
+        feedback: Yes. The report names Jibril.
+      - id: merchant
+        text: 'Khadijah.'
+        feedback: 'The report names someone else.'
+      - id: child
+        text: 'A group of his Companions.'
+        feedback: 'The report does not say this.'
+      unsure: Look for the name in the report.
+      hint: It is someone who was named in the lesson.
+    - id: is-g04.u4.cb.4
+      goal: is-g04.u4.o1
+      kind: apply
+      rationale: Applying the report on seeing the crescent to a new case.
+      type: choice
+      prompt: This year the new crescent of Ramadan is seen. What follows from the report?
+      options:
+      - id: begin
+        text: Ramadan begins.
+        correct: true
+        feedback: Yes. Seeing the crescent starts the month.
+      - id: thirty
+        text: Add thirty more days first.
+        feedback: That is only for a hidden crescent.
+      - id: end
+        text: Ramadan is over.
+        feedback: This crescent opens the month.
+      unsure: Was it seen or hidden?
+      hint: What does the report say about seeing it?
+    - id: is-g04.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: aimed at the only-food error with a child who does not fast.'
+      type: choice
+      prompt: Ibrahim does not fast. How can he still take part in Ramadan?
+      options:
+      - id: join
+        text: Listen to the Qur'an and help someone.
+        correct: true
+        feedback: Yes. Those fit what the month is about.
+      - id: none
+        text: He cannot take part at all.
+        feedback: There are other ways, such as listening and helping.
+      - id: joke
+        text: 'He can only watch until he is grown.'
+        feedback: 'He can take part now, in ways such as listening and helping.'
+      unsure: What is Ramadan about besides food?
+      hint: What else did the lessons link with this month?
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }

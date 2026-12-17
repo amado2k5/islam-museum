@@ -1,0 +1,156 @@
+id: is-g04.u4.l16
+unit: is-g04.u4
+number: 16
+slug: night-of-decree
+title: A night of peace
+question: What is the Night of Decree?
+outcome:
+  id: is-g04.u4.o4
+  can: retell Surah 97 in two plain sentences
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: decree
+  term: Night of Decree
+  plain: the night in Surah 97, also called the Night of Power
+- id: surah
+  term: surah
+  plain: one chapter of the Qur'an
+- id: dawn
+  term: dawn
+  plain: the first light before sunrise
+sources:
+- q:97:1-5
+steps:
+- id: open
+  title: Which night?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amina hears her aunt speak of a special night in Ramadan. Amina asks what makes it special.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a surah might say about such a night?
+    options:
+    - id: qur
+      text: That something great came from Allah on it.
+      correct: true
+      feedback: A good guess. Now read the surah.
+    - id: food
+      text: 'That fasting ended on that night.'
+      feedback: 'Think about what came down.'
+    - id: game
+      text: 'That Hajj takes place on it.'
+      feedback: 'Hajj is in another month. Think about what came down.'
+    unsure: What came down in Ramadan?
+    hint: Think about the verse on Ramadan.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-night-dawn, caption: "A drawing of night turning toward dawn." }
+  - type: source
+    ref: q:97:1-5
+    teach: This short surah says Allah revealed it on the Night of Power, also called the Night of Decree. It says the night is better than a thousand months. The angels and the Spirit come down, by their Lord's permission. It is peace until dawn.
+    applies: We retell it. We do not try to picture angels or the Spirit.
+  - type: gloss
+    term: decree
+  - type: gloss
+    term: surah
+  - type: figure
+    asset: is-g04-u4-night-to-dawn
+    caption: Peace runs from night until dawn. A teaching sketch.
+  - type: gloss
+    term: dawn
+  - type: text
+    text: In the first verse, the word it points to the Qur'an. In Arabic the night is called Laylat al-Qadr. A thousand months is more than eighty years. Better than that means very great worth, not a long night.
+  - type: text
+    text: 'Spirit is a special name here. Many Sunni explanations say it means the angel Jibril. The Qur''an also came in parts, over years. A careful retelling keeps to the surah. It does not add a date, a sound or a colour.'
+  - type: example
+    title: A worked example
+    setup: Retell the surah in two sentences.
+    moves:
+    - label: Sentence one
+      text: Allah sent the Qur'an down on a night better than a thousand months.
+    - label: Sentence two
+      text: Angels and the Spirit come down by permission, and it is peace until dawn.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which sentence says only what the surah says?
+    options:
+    - id: peace
+      text: The night is peace until the dawn.
+      correct: true
+      feedback: Yes. That is the last verse.
+    - id: date
+      text: The night is on the first day of Ramadan.
+      feedback: The surah does not give a date.
+    - id: sleep
+      text: Everyone must stay awake all of it.
+      feedback: The surah does not say what anyone must do.
+    unsure: Check each sentence against the source note.
+    hint: Look for something the surah really says.
+    reason:
+      prompt: Why is this answer a safe one to give?
+      options:
+      - id: text
+        text: It comes from the words of the surah.
+        correct: true
+        feedback: Yes. A retelling keeps to the source.
+      - id: long
+        text: 'It uses the word night.'
+        feedback: 'A sentence can use that word and still add things.'
+      - id: nice
+        text: 'It sounds pleasant, so it must be in the surah.'
+        feedback: 'Something can sound nice and still not be there.'
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: retell
+    evidence: independent
+    prompt: Which pair of sentences retells the surah best?
+    options:
+    - id: good
+      text: 'Allah sent the Qur''an down on a night better than a thousand months. Angels and the Spirit come down; it is peace until dawn.'
+      correct: true
+      feedback: 'Yes. Both sentences come from the surah.'
+    - id: extra
+      text: 'The Qur''an came down on a night lasting a thousand months. Then dawn came.'
+      feedback: 'The surah says better than a thousand months. It compares worth, not length.'
+    - id: less
+      text: 'The night comes once in a thousand months. Angels come down until noon.'
+      feedback: 'The surah does not say how often. It says peace until dawn.'
+    unsure: Find the number and the last word in the surah.
+    hint: Keep to what the surah says.
+    retry:
+      prompt: Which sentence adds something the surah does not say?
+      options:
+      - id: add
+        text: The surah gives the exact date of the night.
+        correct: true
+        feedback: Yes. That is added. The surah gives no date.
+      - id: months
+        text: The night is better than a thousand months.
+        feedback: This is in the surah, so it is not added.
+      - id: peace
+        text: The night is peace until dawn.
+        feedback: This is in the surah, so it is not added.
+recall:
+- id: is-g04.u4.l16.r1
+  q: How does Surah 97 compare the night with months?
+  a: It says the night is better than a thousand months.
+- id: is-g04.u4.l16.r2
+  q: How long does the peace of the night last, in the surah?
+  a: Until the dawn.
+paper:
+  title: Two sentences and a dawn
+  text: Draw night, then first light before the sun appears. Write your two sentences about the night under the drawing.

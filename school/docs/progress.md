@@ -235,3 +235,12 @@ Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): C
 Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); log in `reviews/hd-g01/review-log.json`.
 
 Grade 1, 17 December 2026: **`ih-g01` released** on the AI review route (D20); log in `reviews/ih-g01/review-log.json`.
+## Grade 4, is-g04 drafted, 16 December 2026
+
+- All 32 lessons, 8 units, cards, exhibition, podcast script and guide written (Claude Sonnet 5.5, with four helper agents). Checker with the old limits: no errors; core-reading warnings only. Waiting for the young-grades engine to make pictures, then review.
+
+## Grade 4, is-g04 released, 16 December 2026
+
+- `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
+
+- Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
