@@ -1,0 +1,126 @@
+id: ar-g10.u7.l25
+unit: ar-g10.u7
+number: 25
+slug: opening-a-formal-letter
+title: The first two lines
+question: "How does a letter begin?"
+outcome:
+  id: ar-g10.u7.o25
+  can: choose an opening that suits a formal letter to someone you do not know
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: formula, term: formula, plain: "a set phrase that many letters use in the same words" }
+  - { id: address-line, term: address line, plain: "the first line, which names the person you are writing to with respect" }
+  - { id: greeting, term: greeting, plain: "a short line that wishes the reader well before the business starts" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A letter to a stranger
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim, a made-up pupil, wants to write to the director of a small museum in a made-up town. He has never met the director. His first try begins, "Hi! I have a question."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which first line would you expect a director to receive from a stranger?
+        options:
+          - { id: respect, text: "A line that names the director with respect.", correct: true, feedback: "Yes. A stranger usually begins by showing respect for the reader and the role." }
+          - { id: chat, text: "A cheerful line like one between friends.", feedback: "That tone assumes a closeness that two strangers do not have yet." }
+          - { id: demand, text: "A line that states at once what is wanted.", feedback: "The request matters, but a formal letter usually greets the reader first." }
+        unsure: "Think of how you would speak to an adult you meet for the first time."
+        hint: "Ask what the two people know about each other."
+
+  - id: read
+    title: Two set lines
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: formula
+      - type: gloss
+        term: address-line
+      - type: gloss
+        term: greeting
+      - type: words
+        title: Words for this lesson
+        entries: [l1, l2, mudir, risala]
+      - type: text
+        text: |
+          One common template for a formal letter in Modern Standard Arabic opens with two set lines; other formal letters may open differently. The first is the address line: {w:l1} It means "Dear respected Director," and it names the role and shows respect.
+
+          The second is the greeting: {w:l2} It means "With good greetings, and now to the matter." It wishes the reader well, then turns to the business of the letter.
+
+          These are *formulas*: you copy them as whole lines and do not build them word by word. They are common modern wordings, written for this course from an AI's knowledge. No reference book was opened to check them, and no Arabic teacher has checked them.
+      - type: text
+        text: |
+          Read each line with its meaning, and notice where it sits on the page. The address line stands alone at the top. The greeting follows it, and only then does the writer begin the business of the letter. Keep that order when you copy.
+      - type: figure
+        asset: ar-g10-u7-letter-parts
+      - type: example
+        title: A worked example
+        setup: "Lina, a made-up pupil, writes to the director of a museum she has never visited. How does she start?"
+        moves:
+          - { label: Name the reader, text: "She copies the address line, al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)." }
+          - { label: Greet, text: "She copies the greeting, taḥiyyatan ṭayyibatan wa-baʿdu." }
+          - { label: Then business, text: "Only after these two lines does she say why she writes." }
+      - type: more
+        title: What the grammar book does and does not cover
+        text: "An English grammar of Arabic by G. W. Thatcher, from 1911, is the course's source for how case endings work. It is not the source for these letter formulas."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the opening together
+    minutes: 5
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the start of a formal letter in order: the reader is named first, the greeting comes next, and the request comes last."
+        items:
+          - { id: greet, text: "taḥiyyatan ṭayyibatan wa-baʿdu (With good greetings, and now to the matter)" }
+          - { id: ask, text: "aktubu ilaykum li-aṭluba ziyārata al-matḥafi (I am writing to you to ask to visit the museum)" }
+          - { id: name, text: "al-sayyidu al-mudīru al-muḥtaramu (Dear respected Director)" }
+        orders:
+          - [name, greet, ask]
+        why: "The address line names the reader, the greeting wishes the reader well, and then the business starts."
+        hint: "Read the English: which line speaks to the reader by role?"
+
+  - id: repair
+    title: Friend or stranger
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to write as if to a friend: a quick "hello" and then straight to the point. With a stranger in a role, use the two set lines. If you are writing to a different kind of reader, do not guess new forms of these lines. Ask a teacher.
+
+  - id: elsewhere
+    title: A new reader
+    minutes: 4
+    blocks:
+      - type: choice
+        id: new-reader
+        evidence: independent
+        prompt: "Sami, a made-up pupil, must write to a museum director he has never spoken to. Which opening fits?"
+        options:
+          - { id: formal, text: "The address line, then the greeting.", correct: true, feedback: "Yes. He names the reader with respect and greets before the business." }
+          - { id: skip, text: "The request, then the address line.", feedback: "The request arrives before the reader has been named or greeted." }
+          - { id: warm, text: "A friendly joke, then the greeting.", feedback: "A joke assumes a closeness Sami does not have with this reader." }
+        unsure: "Ask who the reader is and what comes first in the worked example."
+        hint: "Ask what a stranger needs to hear before the business."
+        retry:
+          prompt: "Yusra, a made-up pupil, has drafted a letter to a director. It starts with the greeting and ends the opening there. What is missing at the top?"
+          options:
+            - { id: line, text: "The line that names the director.", correct: true, feedback: "Yes. The address line comes before the greeting." }
+            - { id: thanks, text: "A line of thanks for the reply.", feedback: "Thanks belong later in a letter, not above the greeting." }
+            - { id: date, text: "A second greeting in English.", feedback: "Another greeting does not name the reader." }
+
+recall:
+  - { id: ar-g10.u7.l25.r1, q: "What are the two set lines that open the letter in this lesson?", a: "The address line, al-sayyidu al-mudīru al-muḥtaramu, and the greeting, taḥiyyatan ṭayyibatan wa-baʿdu." }
+  - { id: ar-g10.u7.l25.r2, q: "What does wa-ba'du signal in the greeting line?", a: "The line turns from the good wishes to the matter of the letter." }
+paper:
+  title: Two lines on paper
+  text: "Copy the address line and the greeting in Latin letters, with their meanings. Then cover them and write the two English meanings from memory, in the right order."

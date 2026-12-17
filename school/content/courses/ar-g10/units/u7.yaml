@@ -1,0 +1,231 @@
+id: ar-g10.u7
+number: 7
+slug: unit-7
+title: Formal letters
+question: "How do I write politely to someone I do not know?"
+intro: |
+  This unit teaches one common template for a formal letter: a line to name the reader, a greeting, lines that ask, and lines that close. Other formal letters are arranged and worded differently. You copy the lines and accept or decline an invitation. The formulas are common modern ones written from an AI's knowledge. No reference was opened for them, and no Arabic teacher has checked them.
+lessons: [ar-g10.u7.l25, ar-g10.u7.l26, ar-g10.u7.l27, ar-g10.u7.l28]
+likely_error: "Writing as if to a friend."
+repair: "In this course's template, use the polite plural, and use the set lines that name the reader, greet, ask, thank and close with respect."
+summary_points:
+  - "One common template opens with a line naming the reader, then a greeting."
+  - "Politeness is not the same as grammatical mood. These lines use a plural you; a respectful singular is also possible."
+  - "A close thanks the reader for their time and then takes leave with respect."
+  - "A reply thanks for the letter, with allatī after risāla, and then accepts or declines."
+key_visual: ar-g10-u7-letter-parts
+handout:
+  title: The letter frame
+  task: |
+    Draw five boxes down a page and label them: name the reader, greet, ask, thank, close. Copy into each the Latin letters and meaning of the right line: {w:l1} {w:l2} the two request lines, and the two closing lines. Sign with an invented first name. Keep it as practice; do not send it.
+  needs: Paper, a pencil and the words of the unit.
+investigation:
+  id: ar-g10.u7.inv
+  title: A letter asking to visit a museum
+  minutes: 30
+  brief: "Write a short formal letter from an invented pupil to the director of an invented museum, asking to visit. The letter is practice and is not sent."
+  steps:
+    - id: plan
+      title: Plan the letter
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The made-up Harbour Street Museum has a director whom your invented writer has never met. The writer wants to visit and to learn a suitable time.
+        - type: order
+          id: frame
+          evidence: guided
+          prompt: "Put the jobs of the letter in order: name the reader, greet, say why you write, ask for a time, then close."
+          items:
+            - { id: why, text: "Say why you write" }
+            - { id: close, text: "Thank and take leave" }
+            - { id: name, text: "Name the reader" }
+            - { id: time, text: "Ask for a suitable time" }
+            - { id: greet, text: "Greet" }
+          orders:
+            - [name, greet, why, time, close]
+          why: "The reader is named and greeted before the business, and the leave-taking ends it."
+          hint: "Start with who the letter is for."
+    - id: write
+      title: Write the letter
+      minutes: 12
+      blocks:
+        - type: words
+          title: "A finished letter from the invented Maryam to a made-up museum director"
+          entries: [l1, l11, l2, l3, l4, l5, l6, l12]
+        - type: example
+          title: How the model is laid out
+          setup: "Read the finished letter from top to bottom, one line to a row."
+          moves:
+            - { label: Recipient, text: "The first line, on its own, names the director." }
+            - { label: Subject and greeting, text: "A subject line says what the letter is about, then the greeting." }
+            - { label: Body, text: "The two request lines, the purpose first and the time second." }
+            - { label: Closing and signature, text: "Thanks, respect, then the sender's first name, last." }
+    - id: check
+      title: Check the tone
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: tone
+          prompt: "Read your letter. Explain in three short sentences why it is not a note to a friend."
+          model: "It names the reader with a respectful line and greets before the business. It asks with a request line and, in this template, uses the plural you, as in ilaykum and waqtikum. It ends with thanks and a line of respect."
+          criteria:
+            - "It points to the respectful address line."
+            - "It points to the respectful form of you."
+            - "It points to the closing with thanks and respect."
+        - type: choice
+          id: slip
+          evidence: independent
+          prompt: "A made-up draft to a director says only: \"Hi, when can I come?\" What is the best change?"
+          options:
+            - { id: full, text: "Use the set lines: name, greet, ask, close.", correct: true, feedback: "Yes. The frame fits a reader you do not know." }
+            - { id: louder, text: "Add more questions about the time.", feedback: "More questions do not make the tone formal." }
+            - { id: short, text: "Make it even shorter and friendlier.", feedback: "That goes further towards writing as to a friend." }
+          unsure: "Ask who the reader is."
+          hint: "Ask what the draft leaves out."
+          retry:
+            prompt: "Another draft names the director, asks, and stops. What does it still need?"
+            options:
+              - { id: close, text: "Thanks and a respectful close.", correct: true, feedback: "Yes. A letter should take leave properly." }
+              - { id: second, text: "A second request for a time.", feedback: "Asking again does not close the letter." }
+              - { id: casual, text: "A quick goodbye as to a friend.", feedback: "The close should stay formal." }
+  product: "One handwritten practice letter with a recipient line, subject, greeting, body, closing and signature, in Latin letters or Arabic script, with the meanings beside it."
+  self_check:
+    - "My letter names the reader and greets before it asks."
+    - "It asks politely and addresses the reader respectfully."
+    - "It ends with thanks and a respectful line."
+    - "I kept it as practice and sent nothing to anyone."
+  paper: "Everything can be done on paper. Copy the lines of the model letter, then cover the list and put the jobs in order from memory. A real letter, if ever needed, is sent by a parent or carer."
+checks:
+  a:
+    id: ar-g10.u7.ca
+    title: Check A
+    items:
+      - id: ar-g10.u7.ca.1
+        goal: ar-g10.u7.o25
+        kind: recall
+        rationale: "Recall of the opening order, from lesson 25."
+        type: choice
+        prompt: "Which line comes first in the formal letter of this unit?"
+        options:
+          - { id: name, text: "The line that names the director.", correct: true, feedback: "Yes. The address line comes first." }
+          - { id: ask, text: "The line that asks for a time.", feedback: "Requests come after the opening." }
+          - { id: thank, text: "The line that thanks the reader.", feedback: "Thanks belong near the end." }
+        unsure: "Think of the top box of the letter frame."
+        hint: "Ask which line says who the letter is for."
+      - id: ar-g10.u7.ca.2
+        goal: ar-g10.u7.o26
+        kind: meaning
+        rationale: "Meaning of the time request, from lesson 26."
+        type: choice
+        prompt: "What does {w:l4} ask the reader to do?"
+        options:
+          - { id: time, text: "Tell the writer a suitable time.", correct: true, feedback: "Yes. That is the meaning of the line." }
+          - { id: invite, text: "Invite the writer to an exhibition.", feedback: "That is the line about an invitation, which starts differently." }
+          - { id: thank, text: "Accept the writer's thanks.", feedback: "Thanks are in the closing lines." }
+        unsure: "Look for the word about an appointed time."
+        hint: "Ask what the writer hopes to hear."
+      - id: ar-g10.u7.ca.3
+        goal: ar-g10.u7.o28
+        kind: source
+        show: "q:96:4"
+        rationale: "Linking a which-one clause in a verse's meaning with the reply line of lesson 28."
+        type: choice
+        prompt: "The meaning shown begins with Who and says which one is meant. Which letter line uses a relative pronoun to say which thing is meant?"
+        options:
+          - { id: reply, text: "ashkurukum ʿalā risālatikumu allatī waṣalatnā amsi (Thank you for your letter that reached us yesterday)", correct: true, feedback: "Yes. allatī begins the clause that says which letter." }
+          - { id: invite, text: "yasurrunā an nadʿuwakum ilā al-maʿriḍi (We are pleased to invite you to the exhibition)", feedback: "It invites, but has no relative pronoun." }
+          - { id: thanks, text: "wa-shukran jazīlan ʿalā waqtikum (And thank you very much for your time)", feedback: "It thanks, but has no relative pronoun." }
+        unsure: "Look for alladhī or allatī."
+        hint: "Look for a part that answers the question which one."
+      - id: ar-g10.u7.ca.4
+        goal: ar-g10.u7.o27
+        kind: apply
+        rationale: "Choosing the close of a new letter, from lesson 27."
+        type: choice
+        prompt: "A made-up writer has asked a director about the opening day. Which pair should end the letter?"
+        options:
+          - { id: close, text: "Thanks for your time, then highest respect.", correct: true, feedback: "Yes. The two closing lines, in this order." }
+          - { id: open, text: "Director's name line, then greetings.", feedback: "Those open a letter." }
+          - { id: ask, text: "A visit request, then a suitable time.", feedback: "Those are request lines." }
+        unsure: "Ask what a letter does last."
+        hint: "Ask which lines take leave."
+      - id: ar-g10.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Applying formal tone to a new reader, aimed at writing as to a friend."
+        type: choice
+        prompt: "A made-up pupil writes to a librarian they do not know. Which habit should they keep?"
+        options:
+          - { id: plural, text: "Name and greet the reader before asking.", correct: true, feedback: "Yes. In this template the reader is addressed with respect before the business." }
+          - { id: casual, text: "Open with the request, so it is seen first.", feedback: "It is clear, but it skips the address and greeting that this template puts first." }
+          - { id: order, text: "Put the closing respect line at the top.", feedback: "That line takes leave, so it belongs at the end." }
+        unsure: "Think about the order of the model letter."
+        hint: "Ask what a stranger reads before the business."
+  b:
+    id: ar-g10.u7.cb
+    title: Check B
+    items:
+      - id: ar-g10.u7.cb.1
+        goal: ar-g10.u7.o27
+        kind: recall
+        rationale: "Recall of the thanks line, from lesson 27."
+        type: choice
+        prompt: "Which line means \"And thank you very much for your time\"?"
+        options:
+          - { id: l5, text: "wa-shukran jazīlan ʿalā waqtikum", correct: true, feedback: "Yes. Shukran is thanks and waqtikum is your time." }
+          - { id: l6, text: "wa-tafaḍḍalū bi-qabūli fāʾiqi al-iḥtirāmi", feedback: "That line expresses respect at the very end." }
+          - { id: l2, text: "taḥiyyatan ṭayyibatan wa-baʿdu", feedback: "That is the greeting near the top." }
+        unsure: "Listen for the word for thanks."
+        hint: "Ask which line mentions time."
+      - id: ar-g10.u7.cb.2
+        goal: ar-g10.u7.o25
+        kind: meaning
+        rationale: "Meaning of the greeting line, from lesson 25."
+        type: choice
+        prompt: "What does {w:l2} do in a letter?"
+        options:
+          - { id: greet, text: "Wishes well, then turns to the matter.", correct: true, feedback: "Yes. It greets and moves on to business." }
+          - { id: name, text: "Names the role of the person.", feedback: "That is the address line above it." }
+          - { id: end, text: "Says goodbye at the end.", feedback: "The greeting is near the top, not the end." }
+        unsure: "Look at where the line sits."
+        hint: "Ask what comes after it."
+      - id: ar-g10.u7.cb.3
+        goal: ar-g10.u7.o28
+        kind: source
+        show: "q:96:5"
+        rationale: "Comparing the standalone that which in a verse's meaning with allatī after a noun in the reply line."
+        type: choice
+        prompt: "Compare the words that which in the meaning shown with allatī in the reply line about a letter. What is the difference?"
+        options:
+          - { id: letter, text: "allatī follows a named noun; that which has none before it.", correct: true, feedback: "Yes. allatī follows risāla. that which stands for something not named, as mā can do in Arabic." }
+          - { id: time, text: "allatī is for people; that which is for things.", feedback: "allatī here follows a letter, which is not a person." }
+          - { id: show, text: "that which follows man; allatī follows yesterday.", feedback: "man is who is taught, not what that which describes; allatī follows the letter." }
+        unsure: "Look for a noun just before each one that it describes."
+        hint: "Ask what each relative points back to."
+      - id: ar-g10.u7.cb.4
+        goal: ar-g10.u7.o26
+        kind: apply
+        rationale: "Choosing request lines for a new purpose, from lesson 26."
+        type: choice
+        prompt: "A made-up writer wants both to ask for a visit and to hear when. Which pair does this?"
+        options:
+          - { id: pair, text: "The visit line, then the time line.", correct: true, feedback: "Yes. One states the wish and one asks for a time." }
+          - { id: open, text: "The name line, then the greeting.", feedback: "These ask for nothing." }
+          - { id: end, text: "The thanks line, then the respect line.", feedback: "These close the letter." }
+        unsure: "Find the lines that ask."
+        hint: "Ask what each line wants from the reader."
+      - id: ar-g10.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Spotting a friendly tone in a new reply, aimed at the likely error."
+        type: choice
+        prompt: "A made-up reply to a museum's invitation reads: \"Cool, see you there!\" What is the best advice?"
+        options:
+          - { id: formal, text: "Thank them, accept with a set line, and close with respect.", correct: true, feedback: "Yes. It answers the question formally and takes leave." }
+          - { id: longer, text: "Add -kum to the same sentence and send it.", feedback: "One plural ending does not make a chatty line into a formal reply." }
+          - { id: copy, text: "Send the line that asks for a suitable time.", feedback: "That asks something, but it does not say whether the writer is coming." }
+        unsure: "Ask what the museum needs to learn from the reply."
+        hint: "Ask what is missing besides respect."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

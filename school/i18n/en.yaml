@@ -432,3 +432,11 @@ vocab:
   word: "word {n}"
   wordsList: "words {n}"
   inVerse: "word {n} of Qur’an {ref}, marked"
+# Pages of Grades 1 to 5 (decision D44). Sent to the browser only when such a course is built.
+young:
+  adult: "For the adult with you"
+# Pictures made with an AI image tool (decision D44). Sent only when a picture option or a generated picture exists.
+pic:
+  credit: "Picture made with an AI tool. It is not a photograph."
+  creditMany: "Pictures made with an AI tool. They are not photographs."
+  made: "Made with an AI image tool ({tool}) on {date}. Not a photograph. Looked at by {by}."

@@ -14,6 +14,7 @@
 // a release. They are still counted, the build still records that the edition is not approved,
 // and every page says that no teacher or scholar has reviewed it. "Released" never means
 // approved, and no record, page or log may say that a person reviewed what no person reviewed.
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { contentHash } from "./load.mjs";
 import { sha256, stableJson, readText, exists } from "./util.mjs";
@@ -39,7 +40,8 @@ export function reviewables(site) {
   add("sources", "sources.quran", { verses: Object.fromEntries(Object.entries(site.quran.verses ?? {}).map(([k, v]) => [k, v.text_sha256])) }, "Qur'an snapshot");
   for (const a of site.assets.assets ?? []) {
     const file = a.file ? join(site.root, "assets", "art", a.file) : null;
-    add("asset", `asset.${a.id}`, { ...a, file_sha256: file && exists(file) ? sha256(readText(file)) : null });
+    // A drawing is hashed as text, as it always was; a WebP picture is hashed by its bytes.
+    add("asset", `asset.${a.id}`, { ...a, file_sha256: file && exists(file) ? sha256(/\.svg$/i.test(a.file) ? readText(file) : readFileSync(file)) : null });
   }
   for (const [loc, dict] of Object.entries(site.i18n ?? {})) add("interface", `interface.${loc}`, dict, `Interface text (${loc})`);
   return out.sort((a, b) => a.id.localeCompare(b.id));

@@ -1,0 +1,143 @@
+id: ar-g10.u3.l10
+unit: ar-g10.u3
+number: 10
+slug: a-group-of-people-alladhina
+title: Everyone who arrived
+question: "A group of people: which word?"
+outcome:
+  id: ar-g10.u3.o10
+  can: "use alladhīna to say which group of people is meant"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: relative, term: relative pronoun, plain: "a word such as who or which that opens a relative clause" }
+  - { id: clause, term: relative clause, plain: "a small sentence inside a bigger one that picks out or describes a noun" }
+sources: ["q:2:2", "q:2:3", "w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The morning queue
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At the made-up museum, several visitors, men and women, came in the morning and others in the afternoon. A note for the guide must say which ones entered the hall first: the visitors who arrived in the morning.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which word would you expect for who, when it points to a group of visitors?"
+        options:
+          - { id: group, text: "{w:alladhina}", correct: true, feedback: "Yes. This is the word for a group of men or a mixed group." }
+          - { id: one, text: "{w:alladhi}", feedback: "That is for one masculine noun. The note speaks of several people." }
+          - { id: two, text: "{w:alladhani}", feedback: "That is for exactly two. Several visitors are more than two." }
+        unsure: "Ask how many people the note is about."
+        hint: "Count the people before you pick the word."
+
+  - id: read
+    title: The group word
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: relative
+      - type: gloss
+        term: clause
+      - type: words
+        title: Words for this lesson
+        entries: [alladhina, s8]
+      - type: text
+        text: |
+          For a group of men, or a mixed group, the relative pronoun is {w:alladhina}. Here is the note: {w:s8} It starts with al-zuwwāru, the visitors. Then alladhīna, and its clause: waṣalū ṣabāḥan, they arrived in the morning. The verb ends in -ū, an attached subject ending for such a group, so no extra pronoun is added. Then the news: they entered the hall.
+      - type: source
+        ref: "q:2:2"
+        teach: "This verse says the Scripture is a guidance to those who ward off evil."
+      - type: verse
+        ref: "q:2:3"
+        marks:
+          - { words: [1], label: "The word alladhīna, those who: it opens the verse." }
+        teach: |
+          This verse tells of people who believe in the Unseen, establish worship, and spend of what was bestowed on them. Grammarians often read alladhīna as a relative pronoun describing al-muttaqīna, those who ward off evil, in verse 2, so it stands in a genitive position; other readings of the grammar exist. The verbs after it have their own subjects, the people described.
+      - type: example
+        title: A worked example
+        setup: "Take the note {w:s8} and find its three parts."
+        moves:
+          - { label: The group, text: "Al-zuwwāru, the visitors, comes first." }
+          - { label: The clause, text: "Alladhīna waṣalū ṣabāḥan: who arrived in the morning." }
+          - { label: The news, text: "Dakhalū al-qāʿata: entered the hall." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 lists the relative pronouns in lesson 31. This course restates the point in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the groups
+    minutes: 5
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "Which word goes with each description? Use the number in the English."
+        categories:
+          - { id: one, label: "alladhī: one masculine" }
+          - { id: two, label: "alladhāni: two masculine" }
+          - { id: many, label: "alladhīna: men or a mixed group" }
+        items:
+          - { id: i1, text: "the visitor, one man, who wrote the letter", category: one, feedback: "One man takes alladhī." }
+          - { id: i2, text: "the two male visitors who drew the map", category: two, feedback: "Exactly two men take alladhāni." }
+          - { id: i3, text: "the visitors, men and women, who arrived in the morning", category: many, feedback: "A mixed group takes alladhīna." }
+          - { id: i4, text: "the men who read the guide", category: many, feedback: "Again a group of men." }
+        hint: "Count each time before you choose."
+      - type: order
+        id: note
+        evidence: guided
+        prompt: "Rebuild the note: the visitors who arrived in the morning entered the hall."
+        items:
+          - { id: a, text: "al-zuwwāru (the visitors)" }
+          - { id: b, text: "alladhīna (who)" }
+          - { id: c, text: "waṣalū ṣabāḥan (arrived in the morning)" }
+          - { id: d, text: "dakhalū al-qāʿata (entered the hall)" }
+        orders:
+          - [a, b, c, d]
+        why: "The group is named first. The relative pronoun and its clause say which group. The main news comes last."
+        hint: "Ask what comes right before the word who."
+
+  - id: repair
+    title: People, and which people
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The pronoun {w:alladhina} is for a group of men or a mixed group. A group of women or girls takes {w:allatina}. A plural of things, such as maps or keys, takes {w:allati}.
+
+          So ask: people or things? If people, how many, and are they all women? Then choose.
+
+  - id: elsewhere
+    title: Another list
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A made-up sign is being written about students who read the guide. They are a mixed group of many boys and girls.
+      - type: choice
+        id: students
+        evidence: independent
+        prompt: "Which word opens the clause about these students?"
+        options:
+          - { id: many, text: "{w:alladhina}", correct: true, feedback: "Yes. A mixed group takes this word." }
+          - { id: thing, text: "{w:allati}", feedback: "This serves one feminine noun or a plural of things. These are a mixed group of people." }
+          - { id: one, text: "{w:alladhi}", feedback: "This serves one masculine noun, not many people." }
+        unsure: "Ask whether the students are people, and how many there are."
+        hint: "Ask two things: what kind of noun, and how many?"
+        retry:
+          prompt: "Now a sign speaks of several maps that were drawn by students. Which word opens the clause about the maps?"
+          options:
+            - { id: things, text: "{w:allati}", correct: true, feedback: "Yes. A plural of things takes this word, although students drew them." }
+            - { id: people, text: "{w:alladhina}", feedback: "The students are people, but the clause describes the maps." }
+            - { id: single, text: "{w:alladhi}", feedback: "That is for one masculine noun. Maps are a plural of things." }
+
+recall:
+  - { id: ar-g10.u3.l10.r1, q: "Which relative pronoun goes with a group of men or a mixed group?", a: "Alladhīna." }
+  - { id: ar-g10.u3.l10.r2, q: "Which word goes with a plural of things?", a: "Allatī, the same word as for one feminine noun." }
+paper:
+  title: Three parts
+  text: "Write the note about the morning visitors in Latin letters on a strip of paper. Cut it into the group, the clause and the news. Mix the pieces, then rebuild the sentence without looking."

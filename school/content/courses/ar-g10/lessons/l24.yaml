@@ -1,0 +1,126 @@
+id: ar-g10.u6.l24
+unit: ar-g10.u6
+number: 24
+slug: two-books-ani-or-ayni
+title: A pair of books
+question: The pair in -āni and -ayni?
+outcome:
+  id: ar-g10.u6.o4
+  can: choose -āni or -ayni for a pair by asking what job it does
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: dual, term: dual, plain: "the form for exactly two of something" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two books on a shelf
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mariam has two cards about two books. One says {w:s24} It means: these are two useful books. The other says {w:s25} It means: I read two books. In one card the word for two books ends in -āni, in the other in -ayni.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Why does the word end in -ayni in {w:s25} (I read two books)?"
+        options:
+          - { id: obj, text: "The books are what was read.", correct: true, feedback: "Yes. They receive the reading, so they are not the subject." }
+          - { id: two, text: "There are two books.", feedback: "The first card also speaks of two books, yet it ends in -āni." }
+          - { id: useful, text: "The books are useful.", feedback: "Usefulness is not in this card, and it does not set the ending." }
+        unsure: "Ask who does the reading and what is read."
+        hint: "Compare the jobs of the word in the two cards."
+
+  - id: read
+    title: Two endings for a pair
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: dual
+      - type: words
+        title: Words for this lesson
+        entries: [kitab, mufid, s24, s25]
+      - type: text
+        text: |
+          Arabic has a form for exactly two, the dual. It ends in -āni in the nominative and in -ayni in the accusative and genitive. As a first noun it drops the final n.
+
+          In the first card, kitābāni is the predicate of a sentence without a verb, so it is nominative, and mufīdāni, which describes it, matches. In the second card the subject is I, inside qaraʾtu, and the books are the object, so kitābayni is accusative.
+
+      - type: example
+        title: A worked example
+        setup: "Read {w:s25} It means: I read two books."
+        moves:
+          - { label: Subject, text: "I, shown inside qaraʾtu." }
+          - { label: What is read, text: "Two books, the object." }
+          - { label: Ending, text: "kitābayni, with -ayni." }
+      - type: text
+        text: |
+          There is also another card to compare: {w:s7} It means: the two visitors who drew the map are present. Here the visitors are the subject, so they end in -āni.
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher gives the two endings of the dual. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          The dual is not a plural. It is used for exactly two, never for one and never for three or more. In a card, the number two may be shown only by the ending of the noun, so a reader has to notice it.
+
+          The words that describe the pair change with it. That is why mufīdāni matches kitābāni in the first card. When you write about two things, look at every word that refers to them.
+
+  - id: try
+    title: Sort the pairs
+    minutes: 5
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: "Which ending does each pair need?"
+        categories:
+          - { id: ani, label: "-āni" }
+          - { id: ayni, label: "-ayni" }
+        items:
+          - { id: a, text: "Two keys are old. (the keys)", category: ani, feedback: "The keys are the subject." }
+          - { id: b, text: "I saw two boxes. (the boxes)", category: ayni, feedback: "The boxes are the object." }
+          - { id: c, text: "Something is in two halls. (the halls)", category: ayni, feedback: "The halls come after a preposition." }
+          - { id: d, text: "Two students read the label. (the students)", category: ani, feedback: "The students do the reading." }
+          - { id: e, text: "The keys of two boxes (the boxes)", category: ayni, feedback: "They are the second noun of a pair." }
+        hint: "Ask whether the pair is the subject."
+
+  - id: repair
+    title: Two is not the whole story
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to pick -āni for every pair, because it is the form met first. The number tells you to use the dual. The case tells you which ending.
+
+          Ask two questions in order. Are there exactly two? Is the word nominative, accusative or genitive? Then choose.
+
+  - id: elsewhere
+    title: A new pair
+    minutes: 4
+    blocks:
+      - type: choice
+        id: lamps
+        evidence: independent
+        prompt: "A note says the worker moved two lamps. Which form of the word for lamp goes with 'two lamps' as what was moved?"
+        options:
+          - { id: ayni, text: "miṣbāḥayni", correct: true, feedback: "Yes. The lamps receive the action, so they take -ayni." }
+          - { id: ani, text: "miṣbāḥāni", feedback: "-āni is nominative. Here the lamps are the object, and the worker is the subject." }
+          - { id: un, text: "miṣbāḥun", feedback: "That means one lamp. The note has two." }
+        unsure: "Ask who does and what is moved."
+        hint: "Find the subject first."
+        retry:
+          prompt: "A note says that two pens are in the box. Which form goes with 'two pens' as the subject?"
+          options:
+            - { id: ani, text: "qalamāni", correct: true, feedback: "Yes. They are the subject, so they take -āni." }
+            - { id: ayni, text: "qalamayni", feedback: "-ayni is accusative or genitive." }
+            - { id: un, text: "qalamun", feedback: "That means one pen." }
+
+recall:
+  - { id: ar-g10.u6.l24.r1, q: "Which two endings does the dual have?", a: "-āni for the nominative and -ayni for the accusative and genitive." }
+  - { id: ar-g10.u6.l24.r2, q: "Why is it kitābayni in I read two books?", a: "The books are the object of reading, not the subject." }
+paper:
+  title: Pairs on paper
+  text: "Copy kitābāni and kitābayni in two columns. Under each, write one English clue of your own that would call for that ending, and say what case the pair is in."

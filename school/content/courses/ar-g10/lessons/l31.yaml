@@ -1,0 +1,128 @@
+id: ar-g10.u8.l31
+unit: ar-g10.u8
+number: 31
+slug: proofreading-label-endings
+title: Check the endings
+question: "Which ending goes on each word?"
+outcome:
+  id: ar-g10.u8.o31
+  can: proofread the endings in a label by asking what job each word has
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: proofread, term: proofread, plain: "to read again, slowly, looking for mistakes" }
+  - { id: case-ending, term: case ending, plain: "the ending that shows a noun's case: a vowel, with or without tanwīn, or a longer ending such as -ūna or -āni" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A small slip
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A card is nearly ready. The writer is sure the words are right but has not checked how each noun ends. In Arabic, the ending can show the job of a word.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best way to check an ending?
+        options:
+          - { id: job, text: "Ask what job the word does in the sentence.", correct: true, feedback: "Yes. The job decides the ending." }
+          - { id: sound, text: "Choose the ending that sounds nicest.", feedback: "Sound alone does not tell you the job." }
+          - { id: same, text: "Give every noun the same ending.", feedback: "Nouns with different jobs take different endings." }
+        unsure: "Think of a subject and an object in one English sentence."
+        hint: "Ask what decides which ending fits."
+
+  - id: read
+    title: Three cases
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: proofread
+      - type: gloss
+        term: case-ending
+      - type: words
+        title: Words for this lesson
+        entries: [s16, s17, fi, ala]
+      - type: text
+        text: |
+          Find the whole phrase and its job. The grammatical subject of a verb is nominative, also in the passive, where it receives the action. The subject of a sentence without a verb and a single-word predicate are nominative too. An object is accusative. A noun after a preposition, or second in a possessive pair, is genitive.
+
+          On ordinary singular nouns these show as -u or -un, -a or -an, -i or -in. Duals and sound masculine plurals use -āni or -ayni and -ūna or -īna.
+
+          Card one: {w:s16} "The worker put the lamp on the table." The worker is the subject, the lamp the object, and the table follows ʿalā.
+
+          Card two: {w:s17} "The door of the museum is open." bābu is a first noun, with no al- and no tanwīn. al-matḥafi is genitive, and maftūḥun is the predicate, nominative.
+
+      - type: text
+        text: |
+          Check one noun at a time: name its job, then its ending. These Latin letters show endings for connected reading; an adjective takes the case of its noun. At a pause, final -un and -in are not said, -an is often said as ā, tāʾ marbūṭa as h, so proofread the written form, not only the sound.
+
+      - type: example
+        title: A worked example
+        setup: "Proofread card one, word by word."
+        moves:
+          - { label: Subject, text: "al-ʿāmilu, the worker, is nominative and ends in -u." }
+          - { label: Object, text: "al-miṣbāḥa, the lamp, is accusative and ends in -a." }
+          - { label: After a preposition, text: "al-ṭāwilati, the table, follows ʿalā and ends in -i." }
+      - type: more
+        title: The source for endings
+        text: "Thatcher's grammar of 1911 is the course's source for the three cases and for the first noun of a pair having no al- and no tanwīn."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by job
+    minutes: 4
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: "Sort these words from the two cards by the ending's job."
+        categories:
+          - { id: subject, label: Nominative }
+          - { id: object, label: Accusative }
+          - { id: third, label: "Genitive (after a preposition or second noun)" }
+        items:
+          - { id: worker, text: "al-ʿāmilu (the worker)", category: subject, feedback: "The worker is the grammatical subject, and the word ends in -u." }
+          - { id: lamp, text: "al-miṣbāḥa (the lamp)", category: object, feedback: "The lamp is what is put, and it ends in -a." }
+          - { id: table, text: "al-ṭāwilati (the table)", category: third, feedback: "It follows ʿalā and ends in -i." }
+          - { id: door, text: "bābu (the door)", category: subject, feedback: "The door is the subject and ends in -u." }
+          - { id: museum, text: "al-matḥafi (the museum)", category: third, feedback: "It is the second noun of the pair and ends in -i." }
+        hint: "Look at the last vowel of each word."
+
+  - id: repair
+    title: Two common slips
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Watch for two slips. One is putting -u on an object: find the verb, its subject and its object. The other is giving the first noun of a pair al-: drop it, as in bābu al-matḥafi.
+
+  - id: elsewhere
+    title: A card you have not seen
+    minutes: 4
+    blocks:
+      - type: choice
+        id: key
+        evidence: independent
+        prompt: "A card shows {w:s18} (The key of the director's box is small.). In ṣundūqi, why is the ending -i?"
+        options:
+          - { id: second, text: "It is a second noun in a possessive pair.", correct: true, feedback: "Yes. The box follows miftāḥu in the pair, so it takes the genitive." }
+          - { id: object, text: "It is the object of a verb.", feedback: "There is no verb in this card." }
+          - { id: subject, text: "It is the subject of the sentence.", feedback: "The subject is miftāḥu, which ends in -u." }
+        unsure: "Look at the word before ṣundūqi."
+        hint: "Ask what comes just before this noun."
+        retry:
+          prompt: "Card: {w:s19} (I saw a visitor in the hall.). Why does zāʾiran end in -an?"
+          options:
+            - { id: object, text: "It is the object of seeing.", correct: true, feedback: "Yes. It receives the action and is indefinite." }
+            - { id: after, text: "It follows the preposition fī.", feedback: "fī comes before al-qāʿati, not before zāʾiran." }
+            - { id: doer, text: "It is the subject of the verb.", feedback: "The subject is \"I\", shown inside the verb raʾaytu." }
+
+recall:
+  - { id: ar-g10.u8.l31.r1, q: "Which ending does a word take after a preposition?", a: "The genitive: -i or -in on an ordinary singular noun." }
+  - { id: ar-g10.u8.l31.r2, q: "What does the first noun of a possessive pair never have?", a: "It has no al- and no tanwīn." }
+paper:
+  title: Proofread by hand
+  text: "Copy card two in Latin letters. Under each noun write its job and case (nominative subject, or genitive second noun) and check that its ending fits. Do the same for card one."

@@ -1,0 +1,127 @@
+id: ar-g10.podcast
+episode: AR-G10-EN-01
+course_edition: "2026.12-ai.1"
+title: Which one, and how it ends
+language: en
+target_minutes: 3
+question: How does one Arabic sentence say which one you mean?
+summary: 'Two voices walk through part of the course in about three minutes: the words for who and which,
+  the pronoun that points back, the case endings and a polite letter.
+
+  '
+key_ideas:
+- A relative word agrees with the noun it describes.
+- An ending shows a word's job.
+- A formal letter opens and closes politely.
+pause_questions:
+- Which noun does the clause describe?
+- Who does the action in the sentence?
+voices:
+- id: guide
+  role: Guide
+- id: learner
+  role: Learner
+audio:
+  status: not-recorded
+rights: 'Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under
+  a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil''s
+  voice. No recitation. Music: none planned. Nothing here is cleared until the founder records the licences
+  in assets/register.yaml.
+
+  '
+chapters:
+- id: ar-g10.podcast.c1
+  start: 0:00
+  title: Which one
+  action: Pick the noun a clause describes.
+  lessons:
+  - ar-g10.u1.l1
+  - ar-g10.u1.l2
+  lines:
+  - who: guide
+    text: Welcome to Islam Museum School. This is the companion to Arabic 10, Who, which and how a word
+      ends. It lasts about three minutes. No Arabic teacher has checked the course, and there is no recording
+      of how words sound.
+  - who: guide
+    text: When you want to say which lamp, Arabic puts a word for who or which after the noun. For a masculine
+      noun it is {w:alladhi}. For a feminine noun it is {w:allati}.
+  - who: learner
+    text: So the word follows the noun it describes.
+  - who: guide
+    text: Yes. Pause. In the lamp that lights the hall, which noun is being described?
+  - who: learner
+    text: So I find the noun first, and then choose the word.
+  - who: guide
+    text: That is the habit. Read the English too, and ask which thing or person the words after who or
+      which are about. If you cannot say which noun it is, read the sentence once more.
+- id: ar-g10.podcast.c2
+  start: 0:50
+  title: The pointing pronoun
+  action: Find the pronoun that points back.
+  lessons:
+  - ar-g10.u2.l5
+  - ar-g10.u2.l6
+  lines:
+  - who: guide
+    text: 'Listen for a sentence where a student drew the map: {w:s2}.'
+  - who: learner
+    text: What is the ha at the end of the verb?
+  - who: guide
+    text: 'It points back to the map. The clause is a sentence of its own, and it normally has that pronoun.
+      When the noun is indefinite, like a lamp, no relative word is used at all: {w:s10}. Pause. Which
+      word points back to the lamp?'
+- id: ar-g10.podcast.c3
+  start: '1:40'
+  title: Endings
+  action: Say what an ending shows.
+  lessons:
+  - ar-g10.u4.l13
+  - ar-g10.u4.l14
+  lines:
+  - who: guide
+    text: Who is the subject, and what is the object? In {w:s15}, the visitor is the subject, in the nominative
+      case, and takes the u ending. The label is the object, in the accusative, and takes the a ending.
+  - who: learner
+    text: And after a word like on?
+  - who: guide
+    text: After a preposition the noun is genitive and takes the i ending, as in {w:s16}. Pause. Which
+      word is the object in the first sentence?
+  - who: learner
+    text: How do I know which job a word has?
+  - who: guide
+    text: Ask which noun is the subject and which the object, then check for a preposition before the
+      noun or a construct. These cover most sentences in this course, though not every Arabic sentence.
+- id: ar-g10.podcast.c4
+  start: '2:20'
+  title: A polite letter
+  action: Choose an opening and a close.
+  lessons:
+  - ar-g10.u7.l25
+  - ar-g10.u7.l27
+  lines:
+  - who: guide
+    text: A formal letter to a museum opens with {w:l1} and then {w:l2}. It closes with {w:l6}.
+  - who: learner
+    text: These are only for people I do not know well?
+  - who: learner
+    text: Then I say what I want, clearly and politely.
+  - who: guide
+    text: They suit a respectful letter. These are common formulas, not checked against a reference book.
+      Thank you for listening.
+pronunciation:
+- term: alladhī
+  say: al-LA-dhee
+- term: allatī
+  say: al-LA-tee
+- term: idafa
+  say: i-DAA-fa
+prohibited:
+- No voice recites the Qur'an or imitates recitation.
+- No voice plays a prophet or a companion.
+- No claim that anyone's speech was checked.
+sources:
+- w:thatcher-arabic-grammar
+disclosure: This script was written by an AI (Claude) and has not been reviewed by a teacher or a scholar.
+  No recording exists. Any voices, when recorded, will be disclosed.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

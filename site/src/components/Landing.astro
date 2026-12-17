@@ -45,11 +45,12 @@ const DIVE_IS_LIVE = true;
 const UNIVERSITY_IS_LIVE = true;
 // The "Explore Islam at school" banner (SchoolFront), right below the university's. The school is built and deployed
 // apart from the website, by its own workflows (school-build.yml, school-deploy-uat.yml, school-deploy.yml), on a
-// host of its own, school.islam.museum. Off: no edition of the school has been released, and the landing page must
-// not offer a door to an address that is not there. The founder sets this to true once https://school.islam.museum/
-// answers with a released edition (school/docs/cloudflare-runbook.md). The School link in the header and footer of
-// every page has a switch of its own in BaseLayout.astro.
-const SCHOOL_IS_LIVE = false;
+// host of its own, school.islam.museum. Switched on by the founder's instruction of 16 December 2026, so that the
+// museum's next deploy shows it: https://school.islam.museum/ answers with a released edition. Its note says in
+// seven languages that the courses are in English, written by AI and checked by no teacher or scholar, and that the
+// school awards no certificate or credit. The School link in the header and footer of every page has a switch of
+// its own in BaseLayout.astro, which is still off (it rewrites every page).
+const SCHOOL_IS_LIVE = true;
 const T = ui(lang);
 const intro = byId.get(INTRO)!;
 const publisher = {

@@ -1,0 +1,1111 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ar-g10",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No Arabic teacher or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on.",
+  "how_it_was_settled": "The signing AI read both reviews, rebuilt every transliteration from the vowelled Arabic, rewrote the grammar list, had AI workers of the same model apply the fixes and sent the changed text back to both reviewers. Their remaining points were fixed or rejected and were not sent back again. The drawings ChatGPT could not see in the change file were looked at and already showed the corrected rules. The checker and tests were then run.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 328,
+    "committed": false
+  },
+  "request": "Course ar-g10. You are reviewing an English-medium course for learners aged about 15 to 16, Arabic 10: relative clauses, case endings, formal letters and a bilingual exhibit guide, in Modern Standard Arabic with a small labelled Qur'anic strand, written by an AI for a free school. The attached PDF is the whole course. Please read all of it, then report every problem you find, each with a severity (critical, high, medium or low), the lesson or item where it is, and a short explanation and fix. Look especially for: wrong Arabic (grammar, case endings, vowel marks, agreement, unnatural wording), transliteration or meaning that does not match the Arabic, wrong grammar rules, wrong or ambiguous answer keys, letter formulas that are not used, unsafe or unsuitable content for this age, and reading-level problems. Say honestly whether you read the whole PDF, how many pages it has, and anything you did not or could not check. Do not call your review an approval.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g10/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over the whole PDF (it said all 328 pages, text), then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course, check every printed diacritic, or check a recording or the live site",
+      "findings": {
+        "critical": 0,
+        "high": 7,
+        "medium": 67,
+        "low": 15
+      },
+      "decisions": {
+        "fixed": 72,
+        "rejected": 2,
+        "deferred-low": 15
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "mode shown: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ar-g10/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts (106, 109 and 117 pages), all of which it said it read, then the changed text in two files.",
+      "said_it_did_not": "approve the course, check every printed diacritic, or check a recording or the live site",
+      "findings": {
+        "critical": 0,
+        "high": 3,
+        "medium": 18,
+        "low": 9
+      },
+      "decisions": {
+        "fixed": 16,
+        "rejected": 5,
+        "deferred-low": 9
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "AR10-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Units 4–6; Lessons 13–24; Lesson 31; podcast",
+      "summary": "Grammatical cases are misidentified. The terms “subject form”, “object form” and “third form” obscure the actual nominative, accusative and genitive cases. An accusative noun is not necessarily an object, as the course's own examples with [Arabic text] demonstrate. Introduce nominative ([Arabic text",
+      "decision": "fixed",
+      "change": "Cases are now named nominative, accusative and genitive, with inna shown as an accusative that is not an object."
+    },
+    {
+      "id": "AR10-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 4, pp. 117–153; Unit 5; Lesson 31",
+      "summary": "The rules for endings are overgeneralised. The course repeatedly teaches that nouns with [Arabic text] take -u, -a or -i and nouns without it take -un, -an or -in. Definite construct nouns, nouns with attached possessive pronouns, proper names and diptotes do not all follow this rule. Restrict the i",
+      "decision": "fixed",
+      "change": "The ending rules are limited to ordinary, fully declinable singular nouns, with definiteness kept apart from tanwin."
+    },
+    {
+      "id": "AR10-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lessons 5–6; Unit 2 investigation, pp. 67–68; Unit 2 checks; p. 299",
+      "summary": "Direct-object resumptive pronouns are incorrectly presented as universally compulsory. In appropriate definite relative constructions, formal Arabic permits omission of a recoverable direct-object pronoun: for example, [Arabic text]. The explicit form [Arabic text] remains an excellent teaching mode",
+      "decision": "fixed",
+      "change": "An omitted object pronoun is now said to be allowed in formal Arabic, with an example; the course writes it in practice."
+    },
+    {
+      "id": "AR10-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Lesson 12, p. 101; parents' guide, p. 7; Unit 3 investigation and summary",
+      "summary": "Absence of [Arabic text] is incorrectly equated with indefiniteness. The instruction “If it has al, add the relative word … If it does not, start the clause at once” fails for definite constructs and possessed nouns. The course itself uses [Arabic text] in Lesson 28. Teach learners to identify defin",
+      "decision": "fixed",
+      "change": "Definiteness is taught through al-, a definite construct, an attached pronoun or a name, not al- alone."
+    },
+    {
+      "id": "AR10-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 3 diagram, p. 80; Lessons 9–11; assessments and vocabulary",
+      "summary": "The masculine plural relative pronoun is taught with an incorrect selection rule. [Arabic text] is repeatedly described as applying to any group of people. The rule on p. 90 asks only whether there are more than two and whether they are people. An exclusively female group normally takes [Arabic text",
+      "decision": "fixed",
+      "change": "alladhīna is now for men or a mixed group and allātī for women, in lessons, vocabulary and drawing."
+    },
+    {
+      "id": "AR10-H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Throughout; especially pp. 80, 94–97, 115 and 321–328",
+      "summary": "The transliteration system is internally inconsistent and loses essential grammatical distinctions. It usually omits vowel length, uses apostrophes for different Arabic consonants and sometimes distinguishes long vowels only when convenient. On p. 94, the plural forms at-talibaatu and nashitaatun be",
+      "decision": "fixed",
+      "change": "Every transliteration is rebuilt from the vowelled Arabic with long vowels and marked consonants, and a key is added."
+    },
+    {
+      "id": "AR10-H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 6 diagram, p. 189; Lessons 23–24, pp. 200–209; p. 222",
+      "summary": "The dual and plural case rules are incorrect when expressed as “subject versus everything else”. A nominative predicate can also take -ūna or -āni, while a subject-like noun following [Arabic text] can take -īna or -ayni. Teach these endings by grammatical case, including the loss of final [Arabic t",
+      "decision": "fixed",
+      "change": "Dual and sound masculine plural endings are taught by case, with the dropped n in constructs."
+    },
+    {
+      "id": "AR10-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 1–4; summaries and podcast",
+      "summary": "Relative clauses are defined almost exclusively as saying “which one is meant”. They can also provide additional description without distinguishing one entity from another. Introduce both descriptive and identifying uses.",
+      "decision": "fixed",
+      "change": "Lessons now say a relative clause may describe as well as pick out."
+    },
+    {
+      "id": "AR10-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 2–3; Unit 1 checks",
+      "summary": "Learners are repeatedly instructed to identify the noun immediately before the relative word. The antecedent may be a longer noun phrase, including adjectives or a construct. Explain that it is the noun or noun phrase being described.",
+      "decision": "fixed",
+      "change": "Lesson 3 teaches the antecedent as a noun or noun phrase."
+    },
+    {
+      "id": "AR10-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 1–3; Lesson 10; Unit 1 investigation",
+      "summary": "The boundaries of the relative clause are treated inconsistently. Some passages include the relative pronoun in the clause and others separate it. Distinguish the relative pronoun ([Arabic text]) from its following clause ([Arabic text]), while explaining the broader English terminology.",
+      "decision": "fixed",
+      "change": "The relative pronoun is named apart from its clause, and tasks box pronoun and clause together."
+    },
+    {
+      "id": "AR10-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 5–6",
+      "summary": "The “doer” rule does not account for passive or non-verbal relative clauses. A grammatical subject is not necessarily the performer of an action. Teach grammatical subjecthood rather than relying entirely on semantic roles.",
+      "decision": "fixed",
+      "change": "The doer idea is replaced by the grammatical subject, with passive and place-phrase cases."
+    },
+    {
+      "id": "AR10-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 6, 9–11",
+      "summary": "The course says that the verb already shows the antecedent but does not explain the implicit subject pronoun or attached subject endings. Introduce these concepts with the existing examples [Arabic text] and [Arabic text].",
+      "decision": "fixed",
+      "change": "The hidden subject and verb endings are explained where the examples use them."
+    },
+    {
+      "id": "AR10-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9, pp. 81–86; p. 80 diagram",
+      "summary": "The dual relative pronoun [Arabic text] is taught without adequately distinguishing its nominative form from [Arabic text], used in accusative and genitive positions. Feminine dual forms [Arabic text] and [Arabic text] are absent. Add a compact paradigm or explicitly limit what is being taught. imam",
+      "decision": "fixed",
+      "change": "A compact set of dual forms is added and the lesson says which one it practises."
+    },
+    {
+      "id": "AR10-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9, p. 86, offline task",
+      "summary": "Learners are told to underline two -ani endings in the two-visitors sentence. There are three: [Arabic text] and [Arabic text]. Correct the instruction and key.",
+      "decision": "fixed",
+      "change": "The paper task now asks for all three words ending in the dual ending."
+    },
+    {
+      "id": "AR10-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 10, p. 90; Unit 3 investigation",
+      "summary": "Questions about unspecified groups of students or visitors can have different answers depending on gender. Specify that they are male, mixed-gender or exclusively female before requiring a particular relative pronoun.",
+      "decision": "fixed",
+      "change": "Groups now state their gender before a pronoun is asked for."
+    },
+    {
+      "id": "AR10-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 11, p. 97",
+      "summary": "Both relative pronouns are written as allati in the refresher answer. This contradicts the earlier distinction between allati and allaati. Use allatī and allātī, or their equivalents in the chosen transliteration system.",
+      "decision": "fixed",
+      "change": "allatī and allātī are written differently everywhere."
+    },
+    {
+      "id": "AR10-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 3 investigation, pp. 103–105",
+      "summary": "The sorting categories “one definite thing”, “two”, “many people” and “indefinite” mix definiteness with number. An indefinite noun can also denote two or many entities. Separate the decisions about definiteness, number and gender.",
+      "decision": "fixed",
+      "change": "Number and definiteness are decided separately in the investigation and handout."
+    },
+    {
+      "id": "AR10-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 12; vocabulary s12–s13, p. 325",
+      "summary": "The rule that a relative word follows a definite noun does not explain standalone relatives, although the vocabulary includes [Arabic text] and [Arabic text]. Introduce a short distinction between relatives modifying a noun and standalone constructions such as [Arabic text].",
+      "decision": "fixed",
+      "change": "Standalone man and mā are introduced with their sentences."
+    },
+    {
+      "id": "AR10-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 2 investigation, pp. 66–67",
+      "summary": "The investigation says that one of its four sentences has no relative clause, but two do not: the simple statement about the lamp being old and the sentence about the worker putting the lamp on the table. Correct the count and say “no relative clause”, rather than “no clause”. B. Case endings and gr",
+      "decision": "fixed",
+      "change": "The investigation now says two sentences have no relative clause."
+    },
+    {
+      "id": "AR10-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 13, pp. 119–120; Lesson 16; Unit 4 summary",
+      "summary": "The claim that both parts of a sentence without a verb take the subject form is too broad. A prepositional predicate has a genitive noun internally, as in [Arabic text]. Restrict the rule to a basic nominal sentence with a single declinable noun or adjective as its predicate.",
+      "decision": "fixed",
+      "change": "The nominal-sentence rule is limited to single noun or adjective predicates, with a genitive contrast."
+    },
+    {
+      "id": "AR10-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 13–16",
+      "summary": "The subject is described as the person or thing doing an action and the object as what receives it. This fails with passive verbs and many other constructions. Explain the grammatical roles, using [Arabic text] as a contrasting example. [Arabic text] is nominative despite receiving the action.",
+      "decision": "fixed",
+      "change": "Subject and object are grammatical roles, shown with a passive sentence."
+    },
+    {
+      "id": "AR10-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 13–15; Unit 4 diagram",
+      "summary": "Nunation is explained merely as the additional -n of an indefinite word. Give its name ([Arabic text]), distinguish it from an actual written [Arabic text] and explain that it is not an infallible marker of indefiniteness.",
+      "decision": "fixed",
+      "change": "Tanwin is named, told apart from the letter nun and called an unsure sign of indefiniteness."
+    },
+    {
+      "id": "AR10-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 15",
+      "summary": "The course explains -an predominantly through Latin letters, without adequately teaching the written Arabic spelling of accusative tanwin. Explain examples such as [Arabic text] and the absence of an additional alif in [Arabic text].",
+      "decision": "fixed",
+      "change": "Lesson 15 explains the added alif and its absence after ta marbuta."
+    },
+    {
+      "id": "AR10-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 17, p. 156",
+      "summary": "Prepositions are defined as words placed before a noun. They also take attached pronouns, as the earlier relative clause example [Arabic text] already demonstrates. Include both constructions.",
+      "decision": "fixed",
+      "change": "A preposition with an attached pronoun is added."
+    },
+    {
+      "id": "AR10-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 18–19, pp. 161–166",
+      "summary": "The iḍāfa explanation omits definiteness inheritance. [Arabic text] is definite, whereas [Arabic text] is indefinite, although neither first noun has [Arabic text]. Explain how the complete construction becomes definite.",
+      "decision": "fixed",
+      "change": "The construct's definiteness now comes from its last noun, with both examples."
+    },
+    {
+      "id": "AR10-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 19, p. 166",
+      "summary": "“Only the last noun has the word for the” is presented too generally. The final noun may be indefinite, a proper name or a noun with an attached possessive pronoun. Restrict the diagram to the particular definite chain illustrated.",
+      "decision": "fixed",
+      "change": "Only the last noun has al- is limited to the chain shown."
+    },
+    {
+      "id": "AR10-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 18–19 and summaries",
+      "summary": "The first noun of an iḍāfa is said to lose “-n”. For ordinary singular nouns this refers to tanwin; in the dual and sound masculine plural it refers to the actual ending [Arabic text]. Explain the difference through examples such as [Arabic text].",
+      "decision": "fixed",
+      "change": "Loss of tanwin and loss of final n are separated."
+    },
+    {
+      "id": "AR10-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 20, pp. 171–172; Lesson 31, pp. 269–273",
+      "summary": "The proofreading method relies excessively on the preceding word. Genitive, accusative and nominative agreement can also result from adjective agreement and other syntactic relationships. Include a step for identifying the complete phrase and its grammatical structure.",
+      "decision": "fixed",
+      "change": "Proofreading now takes the whole phrase, and adjective agreement is stated."
+    },
+    {
+      "id": "AR10-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 21–22, pp. 191–198",
+      "summary": "The course explains that [Arabic text] and [Arabic text] each change one word. This works with the chosen two-word examples but not necessarily with longer noun phrases and agreeing adjectives. Clarify that they govern grammatical constituents, not merely individual adjacent words.",
+      "decision": "fixed",
+      "change": "inna and kāna are said to govern whole phrases."
+    },
+    {
+      "id": "AR10-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 22, p. 197",
+      "summary": "[Arabic text] is described as the form used for “one thing spoken about”. It is specifically the third-person masculine singular form. A feminine singular subject can require [Arabic text]. State that the lesson practises only the masculine singular example.",
+      "decision": "fixed",
+      "change": "kāna is said to be masculine singular and kānat is added."
+    },
+    {
+      "id": "AR10-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 23, pp. 200–202",
+      "summary": "“The sound plural” is used where “sound masculine plural” is required. The sound feminine plural has a distinct case pattern: -ātu(n) in the nominative and -āti(n) in the accusative and genitive. Name both and identify which one is practised.",
+      "decision": "fixed",
+      "change": "Sound masculine plural is named and the feminine forms with and without tanwin are given."
+    },
+    {
+      "id": "AR10-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 31, p. 270",
+      "summary": "A case ending is defined as a vowel with or without -n. This excludes the very dual and sound masculine plural forms taught in Unit 6. Revise this important cumulative-review definition.",
+      "decision": "fixed",
+      "change": "The definition of a case ending now includes the longer dual and plural endings."
+    },
+    {
+      "id": "AR10-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Units 4–6; pronunciation explanations",
+      "summary": "The distinction between fully inflected connected reading and pausal pronunciation is missing. Learners may think they must pronounce every final case vowel in ordinary speech and at sentence endings. State the course's recitation and reading convention, including typical pausal forms. C. Arabic, tr",
+      "decision": "fixed",
+      "change": "Lessons say what happens to final vowels, tanwin and ta marbuta at a pause."
+    },
+    {
+      "id": "AR10-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Vocabulary s6 and s9; Lessons 8 and 11; p. 285",
+      "summary": "[Arabic text] is translated as “the girl”, and [Arabic text] as “the girls”. The Arabic specifically identifies them as female students. Preserve that information in the English, especially because Unit 8 requires meaning to be neither added nor lost.",
+      "decision": "fixed",
+      "change": "Meanings now say girl students. The lessons, checks and tables affected were updated."
+    },
+    {
+      "id": "AR10-M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 14, p. 125",
+      "summary": "The explanation says the speaker saw “a man” who wrote “a letter”. The actual Arabic uses [Arabic text] and [Arabic text], both definite. Change the explanation to “the man” and “the letter”.",
+      "decision": "fixed",
+      "change": "The explanation now says the man and the letter."
+    },
+    {
+      "id": "AR10-M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 8, p. 61",
+      "summary": "“The girl who her mother is a teacher is here” is marked correct as an English representation of Arabic structure. This is acceptable only as an explicitly labelled literal gloss, not natural English. Clearly distinguish the structural gloss from the translation.",
+      "decision": "fixed",
+      "change": "The literal sentence is labelled as a gloss."
+    },
+    {
+      "id": "AR10-M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 9; vocabulary s7, p. 325",
+      "summary": "[Arabic text], meaning “the two drew”, is written as rasama. Without marking the final long vowel, this is indistinguishable from [Arabic text], “he drew”. Write rasamā or rasamaa. Apply the same correction to other dual and plural verb endings.",
+      "decision": "fixed",
+      "change": "Dual verbs show their long final vowel. The lessons, checks and tables affected were updated."
+    },
+    {
+      "id": "AR10-M31",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 1–32; vocabulary appendix",
+      "summary": "The transliteration obscures differences between consonants, including [Arabic text] and [Arabic text], [Arabic text] and [Arabic text], and [Arabic text] and [Arabic text]. Examples include misbah, qa'a, yudi'u and sa'a. A course teaching grammatical precision should use distinguishable symbols.",
+      "decision": "fixed",
+      "change": "Transliterations now tell the consonants apart with marks."
+    },
+    {
+      "id": "AR10-M32",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 20; vocabulary e3, p. 327",
+      "summary": "[Arabic text] is transliterated iqra'i l-bitaqata. Explain that the final short kasra connects the masculine singular imperative to the following word; it is not the feminine imperative ending -ī. Otherwise learners could misidentify the form.",
+      "decision": "fixed",
+      "change": "Lesson 20 explains the linking vowel of the imperative."
+    },
+    {
+      "id": "AR10-M33",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Throughout the course",
+      "summary": "Forms such as alladhi and lladhi, or al-misbahu and l-misbahu, alternate without a clear explanation. Introduce hamzat al-waṣl and connected pronunciation, along with the assimilation of the definite article before sun letters. D. Qur'anic Arabic strand",
+      "decision": "fixed",
+      "change": "al- is said to be written as spelled, with the spoken joining and assimilation explained."
+    },
+    {
+      "id": "AR10-M34",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, p. 25, worked example on 96:1",
+      "summary": "“Createth says which Lord is meant” introduces an inappropriate restrictive implication. The relative clause describes Allah as the One who creates; it is not distinguishing Him from other possible lords. Replace the explanation accordingly.",
+      "decision": "fixed",
+      "change": "The explanation no longer says the clause singles the Lord out from others."
+    },
+    {
+      "id": "AR10-M35",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, pp. 27–28, question on 96:4",
+      "summary": "The answer says that “thy Lord” occurs “just before” the relative word. The preceding verse contains [Arabic text] after [Arabic text]. Say that the relative construction refers back to the Lord described in the preceding verse.",
+      "decision": "fixed",
+      "change": "Verse 96:4 now refers back to the Lord described in verse 3."
+    },
+    {
+      "id": "AR10-M36",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 4, p. 28",
+      "summary": "“Read verse 3 and then verse 4 without stopping” could be understood as a Qur'anic recitation instruction. If the purpose is understanding the sentence structure, explicitly tell learners to read the English meanings together. Avoid implying a rule about stopping in recitation.",
+      "decision": "fixed",
+      "change": "The task now asks to read the English meanings together."
+    },
+    {
+      "id": "AR10-M37",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 10, p. 88; Unit 6 check A, Q3, pp. 215–216",
+      "summary": "The treatment of [Arabic text] in 2:3 does not adequately explain its grammatical connection to the preceding verse. The assessment feedback also risks implying that its form is nominative because the group performs the actions. A standard grammatical analysis identifies it as a relative pronoun in ",
+      "decision": "fixed",
+      "change": "The genitive reading of alladhīna in 2:3 is explained with 2:2."
+    },
+    {
+      "id": "AR10-M38",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 4 check A, Q3, p. 145; Unit 6 check B, Q3, p. 219",
+      "summary": "The questions on 96:5 correctly identify the human being as the recipient of teaching, but the grammar explanation is incomplete: [Arabic text] has two objects in the construction, [Arabic text] and [Arabic text]. Explain that distinction rather than implying that only the recipient is an object.",
+      "decision": "fixed",
+      "change": "Both objects of the verb in 96:5 are taught and tested."
+    },
+    {
+      "id": "AR10-M39",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 7 check B, Q3, p. 253",
+      "summary": "Qur'an 96:5 is displayed, but the assessed question concerns a separate modern Arabic letter. The learner can answer without reading the verse. Either explain the distinction between [Arabic text] and [Arabic text] as relative constructions or replace the question with one genuinely assessing the so",
+      "decision": "fixed",
+      "change": "The check now compares that which in the verse with the relative pronoun."
+    },
+    {
+      "id": "AR10-M40",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Source register, p. 300",
+      "summary": "Qur'an 96:5 is missing from the course-specific passage list despite appearing on pp. 145, 219, 253, 287 and in the vocabulary appendix. Add the verse and its assessment locations. E. Formal letters",
+      "decision": "fixed",
+      "change": "96:5 is now a source of lesson 14 and shown there."
+    },
+    {
+      "id": "AR10-M41",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 25–28; Unit 7 summary, p. 256",
+      "summary": "The course presents one sequence of address, greeting, request, thanks and closing as virtually obligatory. Formal correspondence permits other legitimate structures and formulas. Present this as one conventional template rather than a universal rule.",
+      "decision": "fixed",
+      "change": "The letter is presented as one common template."
+    },
+    {
+      "id": "AR10-M42",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 26–28",
+      "summary": "The plural address is repeatedly described as necessary for respectful correspondence to one person. Respectful singular address is also possible, and plural address may refer to an institution or multiple recipients. Explain these alternatives.",
+      "decision": "fixed",
+      "change": "A respectful singular and a plural for an institution are explained."
+    },
+    {
+      "id": "AR10-M43",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, p. 241",
+      "summary": "The invitation [Arabic text] addresses a family. Here -[Arabic text] can be an ordinary literal plural rather than an honorific plural. Distinguish those two functions.",
+      "decision": "fixed",
+      "change": "The plural to a family is marked as an ordinary plural."
+    },
+    {
+      "id": "AR10-M44",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 26–27; Unit 7 summary",
+      "summary": "Requests are contrasted too absolutely with imperative forms. Arabic imperatives can perform polite requests, illustrated by the course's own [Arabic text] closing formula. Distinguish grammatical mood from communicative politeness.",
+      "decision": "fixed",
+      "change": "Grammatical mood is separated from politeness."
+    },
+    {
+      "id": "AR10-M45",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28, pp. 240–244",
+      "summary": "The lesson teaches how to answer an invitation, but the model merely acknowledges receipt and expresses thanks. It does not accept or decline. Add complete sample replies for both situations, without requiring learners to make real contact.",
+      "decision": "fixed",
+      "change": "Accepting and declining replies are added and practised."
+    },
+    {
+      "id": "AR10-M46",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 7 investigation, pp. 245–246",
+      "summary": "The worked example does not display the complete finished letter in Arabic. It provides the first two lines and instructs learners to add the rest. Show a complete, properly formatted example with an invented sender, recipient, subject, body and signature.",
+      "decision": "fixed",
+      "change": "The investigation now shows a complete letter."
+    },
+    {
+      "id": "AR10-M47",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 25–28; vocabulary l1–l8",
+      "summary": "No modern correspondence reference was consulted when drafting the formulas. This is disclosed honestly, but it leaves a central learning outcome insufficiently supported. Use a reliable contemporary Arabic correspondence guide and authentic institutional examples, alongside the historical grammar s",
+      "decision": "rejected",
+      "reason": "No modern correspondence guide was opened; the course keeps saying the formulas are unchecked and presents one common template."
+    },
+    {
+      "id": "AR10-M48",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Course introduction, p. 3; throughout",
+      "summary": "The course states that learners can start without previous Arabic knowledge or the ability to read Arabic script. The intended content includes relatively advanced syntax and inflection. Add a readiness checklist covering script, basic sentence construction, gender, number and verb conjugation, with",
+      "decision": "fixed",
+      "change": "A readiness checklist is added to unit 1 and the course page."
+    },
+    {
+      "id": "AR10-M49",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "All eight units; investigations and final task",
+      "summary": "Learners can complete most tasks through copying or transliteration without demonstrating that they can write the relevant Arabic forms. This is insufficient for the stated Grade 10 Arabic writing outcomes. Include scaffolded Arabic-script production and correction questions.",
+      "decision": "rejected",
+      "reason": "Independent Arabic-script writing cannot be checked by this static site; only optional copying with a letter check was added."
+    },
+    {
+      "id": "AR10-M50",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 1 investigation, pp. 31–32",
+      "summary": "Learners must analyse five sentences, but the model does not show the completed analysis of all five. Provide each sentence with its antecedent, relative pronoun and relative clause identified.",
+      "decision": "fixed",
+      "change": "The unit 1 model analyses all five sentences."
+    },
+    {
+      "id": "AR10-M51",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 2 investigation, pp. 66–68",
+      "summary": "The model answer explains two constructions but does not actually provide the requested four-sentence note with its markings. Supply the complete finished model.",
+      "decision": "fixed",
+      "change": "The unit 2 model gives the whole note. The lessons, checks and tables affected were updated."
+    },
+    {
+      "id": "AR10-M52",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 3 investigation, pp. 103–105",
+      "summary": "The principal four-row assessment omits feminine plural relatives, despite the unit devoting a lesson to them. Add an explicitly female group and a non-human plural contrast.",
+      "decision": "fixed",
+      "change": "A girl-students card and a plural of things are added."
+    },
+    {
+      "id": "AR10-M53",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 6 check A, Q5, p. 216",
+      "summary": "The stem says the teachers received a letter from the director, but asks which form follows the preposition meaning to. Change the wording to “the director addressed a letter to the teachers”.",
+      "decision": "fixed",
+      "change": "The stem now says the director addressed a letter to the teachers."
+    },
+    {
+      "id": "AR10-M54",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 32, p. 276",
+      "summary": "“The maker's name is not known” claims more than the evidence establishes. The absence of a name from one label does not prove that nobody knows it. Replace it with “This label does not identify the maker.”",
+      "decision": "fixed",
+      "change": "It now says this label does not identify the maker."
+    },
+    {
+      "id": "AR10-M55",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 32, p. 277",
+      "summary": "The feedback says the map card tells the reader “who drew it”. It identifies only the type of person, a student, not the individual's identity. Say that explicitly.",
+      "decision": "fixed",
+      "change": "The feedback now says the kind of person, not which one."
+    },
+    {
+      "id": "AR10-M56",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 8 check A, Q5, p. 285",
+      "summary": "The question supplies the English translation and then asks learners to select that same English translation. This tests matching rather than translation or comprehension. Remove the supplied translation from the question stem. Check other assessments for the same design pattern.",
+      "decision": "fixed",
+      "change": "Translations that gave the answer away are removed."
+    },
+    {
+      "id": "AR10-M57",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, pp. 296–297",
+      "summary": "The task requires four bilingual labels, but the “Clear” model describes only two, and the “Strong” model does not display four complete labels. Provide a full example satisfying every requirement.",
+      "decision": "fixed",
+      "change": "Both exhibition models now show four labels, the invitation with its close and, in the strong one, the endings and a changed object."
+    },
+    {
+      "id": "AR10-M58",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, pp. 296–297",
+      "summary": "The instructions require an ending to be circled under each of four labels, but the strong model refers to three endings circled. Clarify that four forms must be marked, representing at least three distinct cases or ending patterns.",
+      "decision": "fixed",
+      "change": "The steps ask for one ending under each of four labels, three cases or patterns in all."
+    },
+    {
+      "id": "AR10-M59",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, pp. 296–297",
+      "summary": "The task calls for an invitation but permits learners to copy a request sentence instead. Requesting permission to visit and inviting another person to visit are different communicative tasks. Define which one is required or explicitly offer two alternatives.",
+      "decision": "fixed",
+      "change": "The task is an invitation only. The lessons, checks and tables affected were updated."
+    },
+    {
+      "id": "AR10-M60",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition, p. 296",
+      "summary": "The “Wrong who” case says a masculine relative word occurs before a map. The intended error concerns a masculine relative pronoun following the feminine antecedent [Arabic text]. Correct the direction and supply the erroneous Arabic expression for learners to repair.",
+      "decision": "fixed",
+      "change": "The case card now uses the definite map and asks to change the pronoun."
+    },
+    {
+      "id": "AR10-M61",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition rubric, p. 297",
+      "summary": "The rubric does not adequately distinguish copying an existing sentence from independently constructing or correcting one. Add criteria covering grammatical accuracy, matching translations, correct relative agreement and application to a new example.",
+      "decision": "fixed",
+      "change": "The rubric's strong row asks for a changed object with correct pronoun and endings."
+    },
+    {
+      "id": "AR10-M62",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Throughout the course",
+      "summary": "Many assessment distractors are obviously implausible, and questions frequently repeat previously supplied answers. For learners aged 15–16, add exercises using plausible grammatical alternatives, unfamiliar sentences and error diagnosis rather than overwhelmingly recognition-based questions.",
+      "decision": "fixed",
+      "change": "Weak distractors were replaced with plausible errors and an error-diagnosis item added, though many items remain recognition."
+    },
+    {
+      "id": "AR10-M63",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Throughout; especially grammatical glossaries",
+      "summary": "The English reading level is accessible, but the terminology is oversimplified for secondary-level instruction. Expressions such as “who-word”, “third form” and “the one who does” should introduce recognised grammatical terminology rather than permanently replace it.",
+      "decision": "fixed",
+      "change": "Nominative, accusative, genitive, tanwin, antecedent and the Arabic terms replace the informal ones."
+    },
+    {
+      "id": "AR10-M64",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Source register, p. 304",
+      "summary": "Thatcher's source entry explicitly describes its use in earlier Arabic grades but does not properly document Grade 10's extensive grammar coverage. Add references for relative clauses, case endings, construct phrases, duals, sound plurals, [Arabic text] and [Arabic text]. 3. Low-severity findings",
+      "decision": "fixed",
+      "change": "The source register now records what Thatcher is used for in Arabic 10."
+    },
+    {
+      "id": "AR10-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course introduction, p. 3",
+      "summary": "The stated 17 hours accounts for one check per unit and the final project, but not the second check forms or four refreshers. Label 17 hours as the core pathway and give an optional-practice estimate.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course and unit navigation text",
+      "summary": "Learners are told they can take the material in any order, although later lessons depend heavily on earlier concepts. Keeping everything unlocked is fine, but recommend the sequence clearly.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 17, p. 156",
+      "summary": "The statement that a preposition never changes overlooks connected forms such as [Arabic text] and forms with attached pronouns. Qualify the statement.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 26, pp. 231–233",
+      "summary": "[Arabic text] is understandable but slightly awkward for requesting permission. A more precise version is [Arabic text].",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 25",
+      "summary": "[Arabic text], as a correspondence heading, would benefit from a more specific example such as [Arabic text]. The original formula is recognisable; the change improves practical usefulness.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 28, p. 241",
+      "summary": "The reply switches between “I thank you” and “reached us”. This can be appropriate when one individual represents a family, but the context should explain it.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lessons 25–27",
+      "summary": "The closing is treated as the final part of the letter without consistently explaining the signature or sender identification that follows. Include these in the letter diagram.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lessons and investigations using s1–s25 or e1–e3",
+      "summary": "Internal sentence IDs occasionally appear in learner-facing instructions without clearly identifying the corresponding sentence. Replace them with visible labels or repeat the short example.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L09",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Qur'anic recitation guidance throughout",
+      "summary": "The guidance to use a parent, teacher or parent-approved adult is generally appropriate. Clarify that any help obtained from an unfamiliar adult online must be parent-supervised, with no private communication.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L10",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Table of contents, p. 1 onward",
+      "summary": "The leftmost digits of several numbered entries are visibly clipped in the PDF. Fix the list indentation and print margins.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L11",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "PDF page breaks, including pp. 284–285",
+      "summary": "Some question headings are separated from their question content across pages. Use page-break controls to keep headings, Arabic examples and question stems together where possible.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L12",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Final exhibition, p. 296",
+      "summary": "Several labels and sentences run together without adequate spacing, including “LanguageWhich” and “Two columnsArabic”. Repair the formatting and use separate, clearly titled cards.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L13",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Final exhibition, p. 296",
+      "summary": "The heading “A place or an object” introduces choices that are actually layout options. Rename it “Guide layout”.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-L14",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Final exhibition and sources",
+      "summary": "The historical grammar book appears directly beside invented exhibit examples in a way that may suggest the sentences were taken from the book. Clearly distinguish a source supporting the grammatical rule from an AI-created example applying that rule. 4. Findings summary",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-R2-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 2 and 6, unit 2, syllabus",
+      "summary": "Place-phrase clauses said to have no returning pronoun",
+      "decision": "fixed",
+      "change": "Now says that no extra pronoun is written, which leaves the traditional analysis open."
+    },
+    {
+      "id": "AR10-R2-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Syllabus, lesson 11",
+      "summary": "Lesson 11 outcome says to use the singular feminine pronoun",
+      "decision": "fixed",
+      "change": "The syllabus row now names the pronoun for a group of women or girls."
+    },
+    {
+      "id": "AR10-R2-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lesson 28 recall",
+      "summary": "Two formulas begin with the same word",
+      "decision": "fixed",
+      "change": "The question now quotes the whole invitation phrase, so only one answer fits."
+    },
+    {
+      "id": "AR10-R2-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Lesson 5",
+      "summary": "Says the pronoun is always written beside an example that omits it",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Unit 3",
+      "summary": "Contradictory spelling of the two similar pronouns",
+      "decision": "fixed",
+      "change": "The same-spelling claims are removed and the two are written differently everywhere."
+    },
+    {
+      "id": "AR10-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 11",
+      "summary": "Long vowel and plural object ending not explained",
+      "decision": "fixed",
+      "change": "Lesson 11 glosses the feminine plural ending and the plural object."
+    },
+    {
+      "id": "AR10-03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 1 to 3",
+      "summary": "Inconsistent transliteration of al-",
+      "decision": "fixed",
+      "change": "al- is written the same way everywhere, rebuilt from the Arabic."
+    },
+    {
+      "id": "AR10-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 6, unit 2",
+      "summary": "Internal sentence ids shown to learners",
+      "decision": "fixed",
+      "change": "Visible ids are replaced by the words themselves."
+    },
+    {
+      "id": "AR10-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 4",
+      "summary": "Word count of 96:1 starts after the opening line, unsaid",
+      "decision": "fixed",
+      "change": "The lesson and unit now say word 4 is counted after the opening line."
+    },
+    {
+      "id": "AR10-06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Course-wide",
+      "summary": "Parenthesis and period glitches",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Lesson 2",
+      "summary": "Place-phrase clause not explained early",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-08",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Unit 3 checks and summary",
+      "summary": "Same spelling contradiction in checks and summary",
+      "decision": "fixed",
+      "change": "Summary and checks now spell the two pronouns differently."
+    },
+    {
+      "id": "AR10-09",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lessons 13 and 22",
+      "summary": "Internal ids shown to learners",
+      "decision": "fixed",
+      "change": "Visible ids are replaced by the words themselves."
+    },
+    {
+      "id": "AR10-10",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 4 to 6",
+      "summary": "l looks like I and al- dropped",
+      "decision": "fixed",
+      "change": "Transliterations are rebuilt with al- written out; the capital-like l is the print font."
+    },
+    {
+      "id": "AR10-11",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lessons 17 and 21",
+      "summary": "Inline Arabic turned into symbols",
+      "decision": "rejected",
+      "reason": "This is an effect of the PDF's text extraction or lettering: the records hold the correct characters and the rendered pages show them."
+    },
+    {
+      "id": "AR10-12",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Unit 5 check B",
+      "summary": "Opening line shown above 96:1 without separation",
+      "decision": "rejected",
+      "reason": "The page already notes that the opening line is shown and not numbered, and the check asks only about the English."
+    },
+    {
+      "id": "AR10-13",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 22",
+      "summary": "Doubled letter in museum",
+      "decision": "rejected",
+      "reason": "This is an effect of the PDF's text extraction or lettering: the records hold the correct characters and the rendered pages show them."
+    },
+    {
+      "id": "AR10-14",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Lesson 18",
+      "summary": "Wrong letter in museum",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-15",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Unit 5 check B",
+      "summary": "Stray foreign glyph",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-16",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Course-wide",
+      "summary": "Parenthesis reversals",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-17",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "Sources page",
+      "summary": "96:5 used but not listed",
+      "decision": "fixed",
+      "change": "Lesson 14 now lists and shows 96:5, so the Sources page includes it."
+    },
+    {
+      "id": "AR10-18",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 6 to 8",
+      "summary": "Internal ids shown to learners",
+      "decision": "fixed",
+      "change": "Visible ids are replaced by the words themselves."
+    },
+    {
+      "id": "AR10-19",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 26",
+      "summary": "Wrong consonant in museum",
+      "decision": "rejected",
+      "reason": "This is an effect of the PDF's text extraction or lettering: the records hold the correct characters and the rendered pages show them."
+    },
+    {
+      "id": "AR10-20",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Lesson 28",
+      "summary": "Misspelled transliteration",
+      "decision": "rejected",
+      "reason": "This is an effect of the PDF's text extraction or lettering: the records hold the correct characters and the rendered pages show them."
+    },
+    {
+      "id": "AR10-21",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Unit 7 checks",
+      "summary": "Transliteration printed twice",
+      "decision": "fixed",
+      "change": "The typed transliteration after the word token is removed."
+    },
+    {
+      "id": "AR10-22",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 6 to 8",
+      "summary": "l looks like I and al- dropped",
+      "decision": "fixed",
+      "change": "Transliterations are rebuilt with al- written out."
+    },
+    {
+      "id": "AR10-23",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Unit 6 check A",
+      "summary": "Vowel mismatch in museum",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-24",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Lesson 27",
+      "summary": "Hamza on a linking alif",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "AR10-25",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Course-wide",
+      "summary": "Parenthesis reversals",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "tanwin, hadhihi, -ha and bi- written without long marks",
+      "decision": "fixed",
+      "change": "Those spellings are normalised throughout the records."
+    },
+    {
+      "id": "G-F02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "Tanwin treated as the opposite of definite",
+      "decision": "fixed",
+      "change": "Lessons say tanwin is a usual but not certain sign of indefiniteness and describe the n sound correctly."
+    },
+    {
+      "id": "G-F03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "Job wording where case is meant",
+      "decision": "fixed",
+      "change": "Unit 6 now asks which case the word is in."
+    },
+    {
+      "id": "G-F04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check of the changed text",
+      "summary": "Vocabulary still says subject form and group of people",
+      "decision": "fixed",
+      "change": "Both meanings now use the case name and men or a mixed group."
+    },
+    {
+      "id": "G-F05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Check of the changed text",
+      "summary": "Leftover wording and punctuation points",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}
