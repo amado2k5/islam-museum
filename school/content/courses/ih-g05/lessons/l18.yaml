@@ -1,0 +1,171 @@
+id: ih-g05.u5.l18
+unit: ih-g05.u5
+number: 18
+slug: paper-at-samarkand
+title: Paper at Samarkand
+question: How did paper-making reach Samarkand?
+outcome:
+  id: ih-g05.u5.o18
+  can: say what the records tell about paper at Samarkand, and which part is not certain
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: historian
+  term: historian
+  plain: a person who studies the past by checking what was left and written
+- id: rags
+  term: rags
+  plain: old pieces of cloth
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A famous paper
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina hears that a city called Samarkand became famous for its paper. She asks how people there learned to make it. Her friend says, "I know a story."
+  - type: figure
+    asset: ih-g05-pic-paper-rags
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is every old story about how something began certain?
+    options:
+    - id: check
+      text: No. We can ask who told it and when it was written.
+      correct: true
+      feedback: Yes. A story can be interesting and still need checking.
+    - id: all
+      text: Yes. If a story is old, it must be true.
+      feedback: Age alone does not make a story certain. Someone wrote it down, and we can ask when.
+    - id: none
+      text: No. So we should ignore every old story.
+      feedback: Old stories can still help us. We say how sure we are.
+    unsure: Think about what you would ask the storyteller.
+    hint: What could you ask about where the story came from?
+- id: read
+  title: What is sure and what is not
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: historian
+  - type: text
+    text: Paper was made in China first. It was known in Central Asia early on. Samarkand is a city in Central Asia.
+  - type: text
+    text: Samarkand became famous for its paper. Its paper was widely sold. It was made from old linen and hemp *rags*.
+  - type: gloss
+    term: rags
+  - type: text
+    text: An old story tells how Chinese craftsmen taught paper-making there. The story was written down about two hundred years later.
+  - type: text
+    text: A *historian* of today, Jonathan Bloom, doubts this story. He says paper was already known in Central Asia before. So we are not sure how paper-making reached Samarkand.
+  - type: figure
+    asset: ih-g05-u5-sure-story
+  - type: text
+    text: Honest words help. We can say, "a record says" for one thing. We can say, "an old story tells" for another.
+  - type: text
+    text: A careful reader asks who wrote a story, and when. Writing something down later does not prove it wrong. It is one reason to check it. A story can still be worth telling. We just tell it with care.
+  - type: example
+    title: A worked example
+    setup: A friend says, "Chinese craftsmen surely taught Samarkand to make paper."
+    moves:
+    - label: Find the sure word
+      text: The word is surely.
+    - label: Check
+      text: The story was written later, and a historian doubts it.
+    - label: Say it fairly
+      text: An old story tells this, but not all historians believe it.
+  - type: more
+    title: Where these facts come from
+    text: The museum's record on the Samarkand paper mill reports the old story. Its record on paper in Baghdad reports the historian's doubt. No person has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Sure or a story?
+  minutes: 2
+  blocks:
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Which words fit each sentence?
+    categories:
+    - id: sure
+      label: Given as supported
+    - id: story
+      label: A later account that is debated
+    items:
+    - id: s1
+      text: Paper was made in China first.
+      category: sure
+      feedback: The records give this as supported.
+    - id: s2
+      text: Samarkand became famous for its paper.
+      category: sure
+      feedback: The records give this as supported.
+    - id: s3
+      text: Chinese craftsmen taught paper-making in Samarkand.
+      category: story
+      feedback: This comes from an old report, and a historian doubts it.
+    - id: s4
+      text: Samarkand paper was made from old rags.
+      category: sure
+      feedback: The record on the paper mill gives this as supported.
+    hint: Ask which sentence a historian doubts.
+- id: use
+  title: Write a fair label
+  minutes: 2
+  blocks:
+  - type: choice
+    id: label
+    evidence: independent
+    prompt: A museum label must tell how paper-making came to Samarkand. Which sentence is fair?
+    options:
+    - id: fair
+      text: An old story says Chinese craftsmen taught it, but not all historians believe this.
+      correct: true
+      feedback: Yes. It tells the story and shows the doubt.
+    - id: certain
+      text: Chinese craftsmen taught it, and everyone agrees about this.
+      feedback: Not everyone agrees. One historian doubts the story.
+    - id: never
+      text: Nothing about paper was ever known in Samarkand.
+      feedback: The records say Samarkand became famous for its paper.
+    unsure: Choose the sentence that shows both the story and the doubt.
+    hint: Look for the sentence that does not claim too much.
+    reason:
+      prompt: Why is that sentence fair?
+      options:
+      - id: both
+        text: It shows the story and shows that it is doubted.
+        correct: true
+        feedback: Yes. The reader learns both.
+      - id: short
+        text: It is the shortest, so it must be right.
+        feedback: Length does not show whether a sentence is fair.
+      - id: loud
+        text: It sounds very sure, so people will trust it.
+        feedback: Sounding sure is not the same as being checked.
+    retry:
+      prompt: Another label is about the famous paper. Which sentence do the records support?
+      options:
+      - id: fame
+        text: Samarkand became famous for its paper.
+        correct: true
+        feedback: Yes. The records say this.
+      - id: only
+        text: Samarkand is the only city that ever made paper.
+        feedback: China made paper first, and other places made it later.
+      - id: first
+        text: Paper was first invented in Samarkand.
+        feedback: The records say paper was made in China first.
+recall:
+- id: ih-g05.u5.l18.r1
+  q: Where was paper made first?
+  a: In China, long before Islam.
+- id: ih-g05.u5.l18.r2
+  q: Why do we call the craftsmen account an old story?
+  a: It was written down about two hundred years later, and a modern historian doubts it.
+paper:
+  title: A two-column note
+  text: 'Fold a sheet down the middle. On the left, write "Given as supported". On the right, write "A debated later account". Both are written in records. Put these under the right heading: Samarkand was famous for paper. Chinese craftsmen taught paper-making there. Add one question you would ask a historian.'

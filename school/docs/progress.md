@@ -291,6 +291,14 @@ warning, which is the course's own reading. Next: `ih-g05`.
 - `ih-g04` **released in the repository** on its AI review; `reviews/ih-g04/`, `docs/evidence/2026-12-16/checks-ih-g04.md`. Next: `qr-g04` (drafted), `ar-g04`.
 
 **Grade 3, Qur'an (`qr-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/qr-g03/`); neither checked the revised copy. No teacher, reciter or scholar has reviewed it and no child has tried it. Not deployed.
+
+## Grade 5, `ih-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Islamic History 5: 32 lessons, AI-made pictures and SVG sketches; reviewed by ChatGPT and Gemini (whole PDF, then a
+confirmation pass), signed off by an AI. No historian or teacher has reviewed it and no child has tried it. For a
+person to look at: the added sources (Folkerts 2001, Di Branco 2012, a page summary of State Library Victoria, the
+Emirate of Cordoba page), the al-Hasan wording, and the House of Wisdom hedges. The museum record for the algebra
+book lacks Segovia 1145.
 - Grade 2, 17 December 2026: Islamic History 2 (`ih-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 302 pages); `reviews/ih-g02/`. 140 findings and notes: 132 fixed, 7 rejected with reasons, 1 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Qur'an (`qr-g02`).
 
 

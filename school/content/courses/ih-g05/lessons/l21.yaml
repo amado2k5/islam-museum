@@ -1,0 +1,172 @@
+id: ih-g05.u6.l21
+unit: ih-g05.u6
+number: 21
+slug: what-is-a-translator
+title: Words that cross over
+question: What is a translator?
+outcome:
+  id: ih-g05.u6.o21
+  can: say what a translator does and why knowing two languages matters
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: translator
+  term: translator
+  plain: a person who expresses in one language the meaning of another
+- id: circle
+  term: circle
+  plain: a group of people who work together
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Two cousins
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami's cousin speaks a language Sami does not know. She sends a short note about her garden. Sami asks a grown-up to help him understand it.
+  - type: figure
+    asset: ih-g05-pic-two-books
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What must a helper know to do this well?
+    options:
+    - id: both
+      text: Both languages, so they can try to keep the meaning.
+      correct: true
+      feedback: Yes. A good helper needs to understand one and write the other.
+    - id: one
+      text: Only one language, because words are the same everywhere.
+      feedback: Different languages use different words. One is not enough.
+    - id: draw
+      text: How to draw, because pictures say everything.
+      feedback: Pictures may help, but the note has words to carry across.
+    unsure: Think about what the helper must read and what the helper must write.
+    hint: How many languages are part of the job?
+- id: read
+  title: Translators long ago
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: translator
+  - type: text
+    text: A *translator* reads or hears one language and tries to express its meaning in another. The writer al-Jahiz said a translator must know both languages well.
+  - type: text
+    text: Think of the late Umayyad and early Abbasid times. Many people then translated books into Arabic. They included Muslims and people of other faiths.
+  - type: text
+    text: The books came from Greek, Syriac, Persian and Sanskrit. A writer of the 900s, Ibn al-Nadim, names dozens of translators.
+  - type: figure
+    asset: ih-g05-u6-two-languages
+  - type: gloss
+    term: circle
+  - type: text
+    text: One translator was Ibn al-Muqaffa. He translated from Persian. Another was Hunayn ibn Ishaq. He and his *circle* translated Greek books around 835.
+  - type: text
+    text: 'A translator does more than swap one word for another. Two languages often put words in a different order. A translator tries to keep the meaning, but versions can differ. That is why knowing both languages well matters.
+
+
+      Translating also gave readers something new. A person who read Arabic could now read books that began in other languages. Think of the job as a bridge. On one side is the first book. On the other side is the new reader.'
+  - type: example
+    title: A worked example
+    setup: A book is in Persian. Someone wants to read it in Arabic.
+    moves:
+    - label: Who helps
+      text: A translator who knows Persian and Arabic.
+    - label: What happens
+      text: The meaning is put from Persian into Arabic.
+    - label: Name one
+      text: Ibn al-Muqaffa translated from Persian.
+  - type: more
+    title: Where these facts come from
+    text: These facts come from the museum's records about translators, about Ibn al-Muqaffa and about Hunayn's circle. No historian has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Which language?
+  minutes: 2
+  blocks:
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Where does each clue belong?
+    categories:
+    - id: from
+      label: Language the books came from
+    - id: into
+      label: Language they were turned into
+    items:
+    - id: s1
+      text: Greek
+      category: from
+      feedback: Books were translated from Greek.
+    - id: s2
+      text: Arabic
+      category: into
+      feedback: Books were turned into Arabic.
+    - id: s3
+      text: Persian
+      category: from
+      feedback: Ibn al-Muqaffa translated from Persian.
+    - id: s4
+      text: Sanskrit
+      category: from
+      feedback: Sanskrit books were among those translated.
+    hint: Only one language was the goal.
+- id: use
+  title: A new task
+  minutes: 2
+  blocks:
+  - type: choice
+    id: task
+    evidence: independent
+    prompt: A library wants an old Syriac book in Arabic. Who fits best?
+    options:
+    - id: two
+      text: Someone who knows Syriac and Arabic well.
+      correct: true
+      feedback: Yes. The job needs both languages.
+    - id: fast
+      text: The fastest writer, whatever languages they know.
+      feedback: Fast writing does not help if they cannot read Syriac.
+    - id: greek
+      text: Someone who knows only Greek very well.
+      feedback: The book is in Syriac and must be turned into Arabic.
+    unsure: Look at the two languages in the question.
+    hint: One language is the book's. Which is the other?
+    reason:
+      prompt: Why does that person fit?
+      options:
+      - id: meaning
+        text: They can read the first and write the second.
+        correct: true
+        feedback: Yes. The meaning can then cross over.
+      - id: age
+        text: Older people always translate better than young people.
+        feedback: Age does not show which languages someone knows.
+      - id: ink
+        text: They own the best pens and the best ink.
+        feedback: Good pens do not tell what a person can read.
+    retry:
+      prompt: A shop has a Persian story and wants it in Arabic. Whom do you ask?
+      options:
+      - id: pa
+        text: A person who knows Persian and Arabic.
+        correct: true
+        feedback: Yes. Both languages are needed.
+      - id: a
+        text: A person who knows only Arabic.
+        feedback: They could write it, but not read the Persian.
+      - id: p
+        text: A person who knows only Persian.
+        feedback: They could read it, but not write the Arabic.
+recall:
+- id: ih-g05.u6.l21.r1
+  q: What does a translator do?
+  a: A translator tries to express the meaning of one language in another.
+- id: ih-g05.u6.l21.r2
+  q: Why should a translator know two languages well?
+  a: To understand the first one and write the meaning in the other.
+paper:
+  title: A bridge of words
+  text: Fold a sheet in half. On the left, write kitab, the Arabic word for book, in English letters. On the right, write book. Draw a bridge between them and write "translator" on it.

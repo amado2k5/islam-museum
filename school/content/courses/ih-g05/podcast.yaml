@@ -1,0 +1,166 @@
+# The companion episode for Islamic History 5: a script only. No audio exists yet, and the page says so.
+id: ih-g05.podcast
+episode: IH-G05-EN-01
+course_edition: "2026.12-ai.1"
+title: "How a book travels"
+language: en
+target_minutes: 6
+question: How can a book travel from one city to another?
+summary: |
+  A guide and a learner walk through Islamic History 5 in about six minutes. They cover dates, the two ruling times, cities, paper, translators and one book route. You pause and answer aloud.
+key_ideas:
+  - One time can carry a Hijri year and a CE year.
+  - The Umayyad time was followed by the Abbasid time.
+  - A route sketch can show stages, but not every part of a journey.
+pause_questions:
+  - Which century is the year 762 in?
+  - What can your route sketch not show?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. No recording has been made. A recording needs two performers with a written release, or a disclosed licensed synthetic voice; no real child's voice.
+chapters:
+  - id: ih-g05.podcast.c1
+    start: "0:00"
+    title: "Two year numbers"
+    action: "Pause and say which century 762 is in."
+    lessons: [ih-g05.u1.l1, ih-g05.u1.l2, ih-g05.u1.l3]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Islamic History 5. It lasts about six minutes. Two voices ask questions, and you can pause to answer."
+      - who: learner
+        text: "I saw a museum card that said 145 AH, 762 CE. Are those two events?"
+      - who: guide
+        text: "No. It is one time, counted in two ways. AH counts Hijri years from the Hijrah. CE is the everyday count."
+      - who: learner
+        text: "And what is a century?"
+      - who: guide
+        text: "A century is one hundred years. Pause now. Which century is the year 762 in?"
+      - who: learner
+        text: "The 8th, because it is between 701 and 800."
+      - who: guide
+        text: "Yes. And how do we know about long ago? Historians use clues such as coins, writing on walls, things found in the ground and later reports. Each clue has limits."
+      - who: learner
+        text: "What kind of limit?"
+      - who: guide
+        text: "A coin can show writing and a year. It cannot tell us what one person bought with it."
+  - id: ih-g05.podcast.c2
+    start: "1:10"
+    title: "Damascus and coins"
+    action: "Name one reason Damascus was important."
+    lessons: [ih-g05.u2.l5, ih-g05.u2.l6, ih-g05.u2.l7]
+    lines:
+      - who: guide
+        text: "The first four caliphs led first. Then al-Hasan, Ali's son, led briefly. He agreed that Muawiya would lead. The Umayyad time ran from 661 to 750. Its capital was Damascus."
+      - who: learner
+        text: "Why Damascus?"
+      - who: guide
+        text: "The Barada river leaves the mountains there, and channels fed a green oasis. A road also ran north to south through it. Muawiya had already led Syria for over twenty years."
+      - who: learner
+        text: "Did anything else change?"
+      - who: guide
+        text: "Coins did. Some earlier coins already had Arabic words. Under Caliph Abd al-Malik, new coins carried writing instead of pictures of people, about 696. He did not invent money. Reports differ a little on the year, so we say about."
+      - who: learner
+        text: "I like that we can say about."
+      - who: guide
+        text: "Builders made things too. Abd al-Malik ordered the Dome of the Rock in Jerusalem. Al-Walid I built the Great Mosque of Damascus."
+  - id: ih-g05.podcast.c3
+    start: "2:10"
+    title: "Cities and Baghdad"
+    action: "Say who founded Baghdad and when."
+    lessons: [ih-g05.u3.l10, ih-g05.u4.l14, ih-g05.u4.l15]
+    lines:
+      - who: guide
+        text: "Some cities began as camps. Kufa was founded in 638, and it grew into a built city with a mosque, homes and markets."
+      - who: learner
+        text: "And Baghdad?"
+      - who: guide
+        text: "Pause and think. Who founded it?"
+      - who: learner
+        text: "Caliph al-Mansur. Work began in 762."
+      - who: guide
+        text: "Yes. That was in the Abbasid time, which came after the Umayyad time. Baghdad stood on the Tigris river. Records give reasons such as fertile land, canals and caravan routes."
+      - who: learner
+        text: "What did people study there?"
+      - who: guide
+        text: "Records name medicine, law, astronomy, mathematics and books of wisdom."
+      - who: learner
+        text: "Was anything about numbers written there?"
+      - who: guide
+        text: "Yes. Al-Khwarizmi wrote about algebra, and about reckoning with Indian numerals."
+      - who: learner
+        text: "That is a lot of learning."
+  - id: ih-g05.podcast.c4
+    start: "3:15"
+    title: "Paper and translators"
+    action: "Say why paper mattered for books."
+    lessons: [ih-g05.u5.l18, ih-g05.u5.l20, ih-g05.u6.l21, ih-g05.u6.l22]
+    lines:
+      - who: learner
+        text: "Was paper always there?"
+      - who: guide
+        text: "No. It was made in China first. It was known in Central Asia, where Samarkand is, and later it was made in Baghdad. An old story tells how Chinese craftsmen taught it. Not all historians believe that story."
+      - who: learner
+        text: "Why did paper matter?"
+      - who: guide
+        text: "It often cost less than papyrus and parchment. Books could still cost a lot, but more could be written."
+      - who: learner
+        text: "And the translators?"
+      - who: guide
+        text: "Many people, including Muslims and people of other faiths, put books into Arabic from Greek, Syriac, Persian and Sanskrit. A library in Baghdad was called the House of Wisdom. Historians disagree about its part in translating Greek books."
+      - who: learner
+        text: "Where exactly did it stand?"
+      - who: guide
+        text: "That is not known. Saying so is honest."
+      - who: learner
+        text: "Who made the copies?"
+      - who: guide
+        text: "Copyists wrote books by hand. A binder joined the sheets and added a cover."
+  - id: ih-g05.podcast.c5
+    start: "4:25"
+    title: "One book on a route"
+    action: "Choose three stops and say one limit."
+    lessons: [ih-g05.u7.l26, ih-g05.u7.l28, ih-g05.u8.l29, ih-g05.u8.l32]
+    lines:
+      - who: guide
+        text: "A story book can travel too. Kalila and Dimna is a book of animal tales. Many of its tales have roots in India. Old writers disagreed about who made the book. It came into Arabic from a Persian book, translated by Ibn al-Muqaffa."
+      - who: learner
+        text: "Can we draw its road?"
+      - who: guide
+        text: "No. A sketch can show the order of languages, not the road or the carriers."
+      - who: learner
+        text: "So a dashed line can mark something we do not know."
+      - who: guide
+        text: "Yes. Add a key, so a reader knows what each mark means. Now trace al-Khwarizmi's algebra book. He wrote it in Arabic in Baghdad, between 813 and 833."
+      - who: learner
+        text: "Then Robert of Chester put its first part into Latin. A historian says this was in Segovia, in 1145."
+      - who: guide
+        text: "Good. Later it was printed in London in 1831, with an English translation. A new Arabic edition appeared in Cairo in 1939. These are separate versions. Our records do not show one copy travelling between them."
+      - who: learner
+        text: "My three stops can be Baghdad, the Latin translation and London, 1831."
+      - who: guide
+        text: "Pause now. Say one thing your sketch cannot show."
+      - who: learner
+        text: "It cannot show who carried the book."
+      - who: guide
+        text: "Say it in your own way. It is fine to pause. Knowing what is missing is part of knowing the story. You can ask a grown-up you trust to listen."
+      - who: guide
+        text: "Well done. Thank you for listening."
+pronunciation:
+  - { term: al-Khwarizmi, say: "al-KHWAA-riz-mee" }
+  - { term: Umayyad, say: "oo-MY-yad" }
+  - { term: Abbasid, say: "ab-BAA-sid" }
+  - { term: Ibn al-Muqaffa, say: "ibn al-mu-KAF-fa" }
+prohibited:
+  - "No Qur'an recitation by a machine voice."
+  - "No voice speaks as a prophet or a Companion."
+  - "No music."
+sources: ["w:museum-records", "w:folkerts-early-texts"]
+disclosure: "This script was written by AI. No teacher or scholar has reviewed it, and no recording exists."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

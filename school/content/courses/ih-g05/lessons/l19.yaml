@@ -1,0 +1,164 @@
+id: ih-g05.u5.l19
+unit: ih-g05.u5
+number: 19
+slug: paper-to-baghdad
+title: A sheet reaches Baghdad
+question: How did paper reach Baghdad?
+outcome:
+  id: ih-g05.u5.o19
+  can: follow a simple sketch from China to Baghdad and say what it cannot show
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: workshop
+  term: workshop
+  plain: a room or building where people make things
+- id: encyclopedia
+  term: encyclopedia
+  plain: a large book or set of books with facts on many subjects
+- id: sketch
+  term: sketch
+  plain: a simple drawing that leaves out many details
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Three names
+  minutes: 2
+  blocks:
+  - type: story
+    text: Idris draws three boxes on a sheet. He writes China, Samarkand and Baghdad. He wants to show how paper-making travelled.
+  - type: figure
+    asset: ih-g05-pic-paper-stack
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can Idris's three boxes show best?
+    options:
+    - id: way
+      text: A simple direction, from one place towards another.
+      correct: true
+      feedback: Yes. Boxes and arrows can show a direction without every detail.
+    - id: road
+      text: The exact road that every paper maker walked.
+      feedback: No record gives that road. A simple drawing cannot show it.
+    - id: names
+      text: The name of each person who carried paper.
+      feedback: Three boxes hold no names of travellers, and no record gives them all.
+    unsure: Think about what three boxes can hold.
+    hint: Does a box tell you which road someone took?
+- id: read
+  title: What records say
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: sketch
+  - type: text
+    text: Paper-making moved from east to west over time. It was made in China first. It was known in Central Asia, where Samarkand is. Later it was made in Baghdad.
+  - type: gloss
+    term: encyclopedia
+  - type: gloss
+    term: workshop
+  - type: text
+    text: One *encyclopedia*, made in Turkey, says that al-Fadl ibn Yahya proposed a paper *workshop* in Baghdad. This was in the time of Harun al-Rashid. It gives the year 178 AH, which is 794 to 795 CE.
+  - type: text
+    text: The historian Jonathan Bloom also says Baghdad made paper by the late 700s. He does not confirm that year or that man.
+  - type: figure
+    asset: ih-g05-u5-paper-route
+  - type: text
+    text: So the *sketch* is a simple direction. It is not a known road, and not one chain of teachers. It names no travellers. Later, paper was made in Damascus, Egypt and North Africa too.
+  - type: text
+    text: Look at the two ends of the sketch. China is on the right, in the east. Baghdad is on the left, in the west. That does not mean every sheet stopped at Samarkand. The sketch also does not say how long anything took. Say clearly what it shows first. Then say what it leaves out.
+  - type: example
+    title: A worked example
+    setup: A card says, "Paper reached Baghdad in 794 to 795."
+    moves:
+    - label: Ask
+      text: Who says this year?
+    - label: Find
+      text: One encyclopedia gives it, for a proposed workshop.
+    - label: Write
+      text: One account dates a proposed workshop to 794 to 795.
+  - type: more
+    title: Where these facts come from
+    text: The dates and names come from the museum's record on paper in Baghdad. The record reports that writers disagree. No historian has checked it for this course.
+    source: w:museum-records
+- id: try
+  title: Put the places in order
+  minutes: 2
+  blocks:
+  - type: order
+    id: route
+    evidence: guided
+    prompt: Put these places in order from east to west.
+    items:
+    - id: china
+      text: China
+    - id: samarkand
+      text: Central Asia, with Samarkand
+    - id: baghdad
+      text: Baghdad
+    orders:
+    - - china
+      - samarkand
+      - baghdad
+    why: China is furthest east, then Central Asia, then Baghdad. This is a direction, not a proven chain.
+    hint: Think about which place is furthest east.
+- id: use
+  title: What the sketch leaves out
+  minutes: 2
+  blocks:
+  - type: choice
+    id: limit
+    evidence: independent
+    prompt: A friend says, "Your sketch proves paper travelled on one road, through one city after another." What is the best answer?
+    options:
+    - id: simple
+      text: It is a simple direction. It does not show a known road or named travellers.
+      correct: true
+      feedback: Yes. A sketch leaves out what we do not know.
+    - id: 'yes'
+      text: Yes. An arrow is a road, so the sketch proves it.
+      feedback: An arrow in a sketch is not a road. No record here gives one.
+    - id: wrong
+      text: No. Paper never moved from place to place at all.
+      feedback: The records do show paper known in China, then in places further west.
+    unsure: Ask what an arrow can and cannot tell you.
+    hint: Did any record here give a road?
+    reason:
+      prompt: Why is that the best answer?
+      options:
+      - id: gap
+        text: No record here gives the road or the travellers.
+        correct: true
+        feedback: Yes. We should not add what the records do not say.
+      - id: pretty
+        text: The arrows look neat, so the route is correct.
+        feedback: Neat arrows do not prove a route.
+      - id: short
+        text: A sketch is small, so it cannot be trusted at all.
+        feedback: A sketch can still show a direction. It just cannot show everything.
+    retry:
+      prompt: Another card says, "A workshop was surely started by one man in 794." What is fair?
+      options:
+      - id: account
+        text: One account says a workshop was proposed then. Another writer confirms only the late 700s.
+        correct: true
+        feedback: Yes. It names the account and shows the difference.
+      - id: agree
+        text: Every historian agrees on the man and the year.
+        feedback: Another historian does not confirm the year or the man.
+      - id: none
+        text: Nobody ever made paper in Baghdad.
+        feedback: Paper was made in Baghdad by the late 700s.
+recall:
+- id: ih-g05.u5.l19.r1
+  q: What do we know about where paper-making was?
+  a: Made first in China, known in Central Asia, and made in Baghdad by the late 700s.
+- id: ih-g05.u5.l19.r2
+  q: Why is the sketch not a road map?
+  a: No record here gives the road or the people who travelled it.
+paper:
+  title: Draw the sketch
+  text: 'Draw three boxes in a row, from right to left: China, Samarkand and Baghdad. Draw one wide arrow underneath, pointing left. Under the sketch, write two lines. One says what it shows. The other says one thing it cannot show.'

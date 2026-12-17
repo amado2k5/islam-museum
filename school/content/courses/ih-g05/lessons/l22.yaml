@@ -1,0 +1,181 @@
+id: ih-g05.u6.l22
+unit: ih-g05.u6
+number: 22
+slug: house-of-wisdom
+title: The House of Wisdom
+question: What was the House of Wisdom?
+outcome:
+  id: ih-g05.u6.o22
+  can: say what the records tell about the House of Wisdom and what is still not known
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: scribe
+  term: scribe
+  plain: a person whose work is writing and copying by hand
+- id: unclear
+  term: unclear
+  plain: not known for sure
+sources:
+- w:museum-records
+- w:ih-g05-erunsal-2023
+- w:ih-g05-dibranco-2012
+steps:
+- id: open
+  title: A library with a name
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Lina reads the name House of Wisdom. She imagines every detail: its rooms, its doors and its garden. Then she stops. How would she know?'
+  - type: figure
+    asset: ih-g05-pic-library-shelf
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Lina do before she draws it?
+    options:
+    - id: check
+      text: Find out what records say, and what they leave out.
+      correct: true
+      feedback: Yes. Then she can mark what is not known.
+    - id: guess
+      text: Draw everything she imagines and call it true.
+      feedback: A drawing from imagination can look true when it is not.
+    - id: stop
+      text: Say nothing about it, because nothing is known.
+      feedback: Some things are known. Others are not.
+    unsure: Some things may be known and some not.
+    hint: Is it all or nothing?
+- id: read
+  title: What a library held
+  minutes: 4
+  blocks:
+  - type: text
+    text: The House of Wisdom was a library in Baghdad. Records say the caliph al-Rashid began it, and the caliph al-Ma'mun made it larger.
+  - type: gloss
+    term: scribe
+  - type: text
+    text: Some accounts connect it with translating. In Baghdad, *scribes* copied books by hand.
+  - type: text
+    text: Al-Ma'mun asked the Byzantine emperor for old books of learning. The emperor led a neighbouring empire. Al-Ma'mun sent people to bring the books.
+  - type: gloss
+    term: unclear
+  - type: text
+    text: Some things are *unclear*. Historians disagree about its part in translating Greek books. We do not know how it was organised. We do not know exactly where it stood.
+  - type: figure
+    asset: ih-g05-u6-known-unknown
+  - type: text
+    text: It was an important library of the Abbasid court. Much of what people picture goes further than the old writings. A good reader can hold two ideas together. Some things about the House of Wisdom are reported. Other things are not known. A picture of the library may look very real. Still, its walls, doors and shelves would be imagined. When you are not sure, say so. That is a helpful answer, not a weak one.
+  - type: example
+    title: A worked example
+    setup: A guide says, "The House of Wisdom stood right here, by this wall."
+    moves:
+    - label: Ask
+      text: Do records give the exact place?
+    - label: Answer
+      text: No. It is not known.
+    - label: Say it fairly
+      text: It was in Baghdad, but its exact place is not known.
+  - type: more
+    title: Where these facts come from
+    text: These facts come from the museum's record on the House of Wisdom. No historian has checked it for this course.
+    source: w:museum-records
+  - type: more
+    title: Historians still discuss it
+    text: A historian, Marco Di Branco, reports that scholars disagree about its part in translating Greek books.
+    source: w:ih-g05-dibranco-2012
+  - type: more
+    title: A second view
+    text: A review of a modern book, in a Turkish journal of Islamic studies, shows the discussion.
+    source: w:ih-g05-erunsal-2023
+- id: try
+  title: Known or not?
+  minutes: 2
+  blocks:
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Is it reported, debated or not known?
+    categories:
+    - id: said
+      label: Reported in our records
+    - id: debated
+      label: Historians disagree
+    - id: open
+      label: Not known
+    items:
+    - id: s1
+      text: It was a library in Baghdad.
+      category: said
+      feedback: The museum's record says this.
+    - id: s2
+      text: Its part in translating Greek books.
+      category: debated
+      feedback: Historians disagree about this.
+    - id: s3
+      text: Exactly where it stood.
+      category: open
+      feedback: The record says this is not known.
+    - id: s4
+      text: How it was organised.
+      category: open
+      feedback: The record says this is not known.
+    hint: One item is argued over, and two are gaps.
+- id: use
+  title: Fix a sentence
+  minutes: 2
+  blocks:
+  - type: choice
+    id: fix
+    evidence: independent
+    prompt: A poster says, "We know exactly where the House of Wisdom stood." How should it be fixed?
+    options:
+    - id: fix
+      text: It was in Baghdad, but its exact place is not known.
+      correct: true
+      feedback: Yes. That keeps the fact and marks the gap.
+    - id: corner
+      text: It stood on a street corner in the middle of Baghdad.
+      feedback: No record says that. This adds a detail.
+    - id: gone
+      text: There was never any library with that name.
+      feedback: The records say there was a library in Baghdad.
+    unsure: Keep what is known and mark what is not.
+    hint: Which answer does not add a place?
+    reason:
+      prompt: Why is that the best fix?
+      options:
+      - id: honest
+        text: It says what is known and what is not.
+        correct: true
+        feedback: Yes. A reader can see both.
+      - id: shorter
+        text: It uses fewer words, so it must be true.
+        feedback: Fewer words do not make a sentence true.
+      - id: bigger
+        text: It makes the library sound larger and grander.
+        feedback: A grand sound does not add knowledge.
+    retry:
+      prompt: Another poster says, "The library had a famous star tower." What is fair?
+      options:
+      - id: none
+        text: The record we use does not mention a tower, so leave it out.
+        correct: true
+        feedback: Yes. Do not add what the record does not say.
+      - id: tower
+        text: Keep it, because libraries often have towers.
+        feedback: That is a guess about one library.
+      - id: draw
+        text: Draw the tower so people can picture it.
+        feedback: A picture would make a guess look sure.
+recall:
+- id: ih-g05.u6.l22.r1
+  q: What was the House of Wisdom?
+  a: A library of the Abbasid court in Baghdad.
+- id: ih-g05.u6.l22.r2
+  q: Name one thing about it that is not known.
+  a: Exactly where it stood. How it was organised is also unknown.
+paper:
+  title: A known and unknown card
+  text: Fold a card in half. On one side write two things the records say about the House of Wisdom. On the other side write two things that are not known. Draw a question mark beside each unknown thing.

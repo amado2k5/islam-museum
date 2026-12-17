@@ -1,0 +1,197 @@
+id: ih-g05.u8.l29
+unit: ih-g05.u8
+number: 29
+slug: choose-a-route
+title: Choose three stops
+question: How do you choose a route to trace?
+outcome:
+  id: ih-g05.u8.o29
+  can: follow al-Khwarizmi's algebra book and pick three stops that have dates
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: route
+  term: route
+  plain: the order of places and times where a book turns up
+- id: stop
+  term: stop
+  plain: one version of the book, at a place and time
+- id: algebra
+  term: algebra
+  plain: a part of mathematics that works out unknown numbers
+sources:
+- w:museum-records
+- w:folkerts-early-texts
+steps:
+- id: open
+  title: Which book?
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Imran will trace one book for a class display. He needs three stops. He also wants a date or a time for each.
+
+      His teacher says a guess is not enough. Each stop must come from a record.
+  - type: figure
+    asset: ih-g05-pic-three-books
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would make a book a good choice to trace?
+    options:
+    - id: known
+      text: We know some of its stops and roughly when they happened.
+      correct: true
+      feedback: Yes. A good route has stops that a record can support.
+    - id: thick
+      text: It is a very thick book with many pages.
+      feedback: The size of a book does not help us follow its journey.
+    - id: pretty
+      text: It has a beautiful cover.
+      feedback: A cover does not tell us where the book went.
+    unsure: Think about what Imran needs to write on each card.
+    hint: He needs stops and dates.
+- id: read
+  title: Meet the book
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: route
+  - type: gloss
+    term: algebra
+  - type: text
+    text: |-
+      A scholar called al-Khwarizmi wrote a book about *algebra* in Arabic. He wrote it in Baghdad, under Caliph al-Mamun, who ruled from 813 to 833. The record gives the reign, not the year.
+
+      The word algebra comes from the book's title. The Arabic title includes the words al-jabr.
+
+      This book is a good one to trace. The records give several of its stops with a date or a time.
+  - type: gloss
+    term: stop
+  - type: text
+    text: |-
+      Here are four *stops*. First, Baghdad, where it was written. Second, a Latin translation of its first part by Robert of Chester. A historian dates it to 1145, in Segovia, now in Spain.
+
+      Third, London in 1831. The Arabic text was printed there with an English translation. Fourth, Cairo in 1939, with a new Arabic edition.
+
+      An edition is one prepared version of a book. It may be printed more than once.
+
+      These are separate versions. Our sources do not show one copy going from stop to stop.
+  - type: figure
+    asset: ih-g05-u8-stops
+  - type: example
+    title: A worked example
+    setup: Imran picks Baghdad. What can he say about it?
+    moves:
+    - label: Place
+      text: Baghdad.
+    - label: Happened
+      text: Al-Khwarizmi wrote the book in Arabic.
+    - label: When
+      text: Between 813 and 833, in al-Mamun's reign.
+  - type: more
+    title: Where this comes from
+    text: The museum's records of the book and of algebra give these stops. Menso Folkerts, a historian, gives Segovia and 1145.
+    source: w:museum-records
+  - type: more
+    title: About 1145
+    text: Menso Folkerts, who studies old mathematics books, gives Segovia and 1145 for this Latin version.
+    source: w:folkerts-early-texts
+- id: try
+  title: Sort the stops
+  minutes: 2
+  blocks:
+  - type: sort
+    id: dates
+    evidence: guided
+    prompt: What kind of date does each stop have?
+    categories:
+    - id: year
+      label: An exact year
+    - id: span
+      label: A stretch of time
+    items:
+    - id: i1
+      text: London
+      category: year
+      feedback: The record gives 1831.
+    - id: i2
+      text: Cairo
+      category: year
+      feedback: The record gives 1939.
+    - id: i3
+      text: Baghdad
+      category: span
+      feedback: We have al-Mamun's reign, not the year.
+    - id: i4
+      text: The Latin translation
+      category: year
+      feedback: A historian gives 1145.
+    hint: Look for a single year on the strip.
+- id: new
+  title: Pick three
+  minutes: 2
+  blocks:
+  - type: story
+    text: Imran must choose three stops. He wants a route that shows where it began and two later times.
+  - type: choice
+    id: three
+    evidence: independent
+    prompt: Which set of three is a good choice?
+    options:
+    - id: good
+      text: Baghdad, the Latin translation, and London 1831.
+      correct: true
+      feedback: Yes. It starts where the book was written and shows two later stops. Other sets like this work too.
+    - id: late
+      text: London 1831, Cairo 1939, and a cover colour.
+      feedback: A cover colour is not a stop, and it leaves out where the book began.
+    - id: same
+      text: Baghdad, Baghdad and Baghdad.
+      feedback: One stop repeated is not a journey.
+    unsure: Check each item. Is it a stop with a time?
+    hint: A journey needs a start and later places or moments.
+    reason:
+      prompt: Why is that a good set?
+      options:
+      - id: start
+        text: It begins where the book was written and moves on.
+        correct: true
+        feedback: Right. The route has a beginning and later stops.
+      - id: short
+        text: It uses the fewest words.
+        feedback: Fewer words do not make a better route.
+      - id: new
+        text: It only uses new places.
+        feedback: Old stops matter most to show the journey.
+    retry:
+      prompt: Another child picks Baghdad, London and "a street nobody has named". What should change?
+      options:
+      - id: swap
+        text: Swap the unnamed street for a recorded stop, such as Cairo 1939.
+        correct: true
+        feedback: Yes. A stop should come from a record.
+      - id: keep
+        text: Keep it, because every book passes through streets.
+        feedback: We have no record of that street.
+      - id: date
+        text: Give the street a date you like.
+        feedback: A made-up date is not a fact.
+  - type: selfcheck
+    id: pick
+    prompt: On paper, write your three stops in order. Put a date or time beside each.
+    criteria:
+    - I chose three stops from the strip.
+    - Each has a date or a stretch of time.
+    - My first stop is where the book was written.
+recall:
+- id: ih-g05.u8.l29.r1
+  q: Where was al-Khwarizmi's algebra book written, and roughly when?
+  a: In Baghdad, in al-Mamun's reign, between 813 and 833.
+- id: ih-g05.u8.l29.r2
+  q: Name one later stop of the book.
+  a: The Latin translation of 1145, London in 1831, or Cairo in 1939.
+paper:
+  title: Without a screen
+  text: Write the four stops on four slips of paper. Put them in time order. Then choose three for your route.

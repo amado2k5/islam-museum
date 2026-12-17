@@ -1,0 +1,194 @@
+id: ih-g05.u7.l27
+unit: ih-g05.u7
+number: 27
+slug: how-a-book-changes
+title: A book that changes
+question: How can a book change as it is passed on?
+outcome:
+  id: ih-g05.u7.o27
+  can: give an example of how Kalila and Dimna changed as it was passed on
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: chapter
+  term: chapter
+  plain: one of the main parts a book is divided into
+- id: extract
+  term: extract
+  plain: a part taken out of a longer work
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Two copies
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Maya and her cousin each have a copy of the same story book. Maya's copy has more parts than her cousin's.
+
+      "Are they still the same book?" asks her cousin.
+  - type: figure
+    asset: ih-g05-pic-loose-sheets
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can copies of one book be different from each other?
+    options:
+    - id: 'yes'
+      text: Yes. A copy may have more or fewer parts.
+      correct: true
+      feedback: Yes. This happened with Kalila and Dimna.
+    - id: 'no'
+      text: No. Every copy of a book is always exactly the same.
+      feedback: Old books were copied by hand, and copies could differ.
+    - id: cover
+      text: Only their covers can ever be different.
+      feedback: The parts inside could differ too.
+    unsure: Think about what could happen when many people pass a book on.
+    hint: Maya's copy has more parts. What does that tell you?
+- id: read
+  title: Read what changed
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: chapter
+  - type: text
+    text: |-
+      Kalila and Dimna did not stay in one shape.
+
+      This is a story book written by people. This lesson is not about the words of the Quran.
+
+      Reports give different counts of its *chapters*. Some said 17 chapters. Some said 13.
+  - type: text
+    text: |-
+      Ibn al-Nadim, a writer of the 10th century, saw one copy with two added chapters. So one copy could be longer than another.
+
+      Writers also turned the book into verse, which means lines of poetry.
+  - type: gloss
+    term: extract
+  - type: text
+    text: |-
+      Others made collections and *extracts*. They chose parts of the book and put them together.
+
+      The record does not say that translating caused the different numbers of chapters. It only tells us that copies and versions differed.
+
+      So when you hold a copy, you can ask a good question. Which copy or version is this one?
+
+      Then you can say what you see in it, without guessing about other copies.
+  - type: figure
+    asset: ih-g05-u7-change
+  - type: example
+    title: A worked example
+    setup: A friend says, "Translating gave it extra chapters." Can we say this?
+    moves:
+    - label: Look
+      text: The record tells of a copy with two added chapters.
+    - label: Ask
+      text: Does it say why they were added?
+    - label: Say
+      text: No. We say only that one copy had two added chapters.
+  - type: more
+    title: Where this comes from
+    text: The museum's record cites pages 423 to 424 of Ibn al-Nadim's book, the Fihrist. His report is one writer's account.
+    source: w:museum-records
+- id: try
+  title: Match the change
+  minutes: 2
+  blocks:
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: What kind of difference is each one?
+    categories:
+    - id: parts
+      label: Number of parts
+    - id: shape
+      label: Shape of the writing
+    - id: taken
+      label: Parts taken out
+    items:
+    - id: i1
+      text: One copy had two added chapters.
+      category: parts
+      feedback: Chapters are parts of the book.
+    - id: i2
+      text: Some said 17 chapters and some said 13.
+      category: parts
+      feedback: These are counts of parts.
+    - id: i3
+      text: Writers turned the book into verse.
+      category: shape
+      feedback: Verse changes how the words are set out.
+    - id: i4
+      text: Others chose parts and put them together.
+      category: taken
+      feedback: These are extracts.
+    hint: Ask if it counts chapters, rewrites in verse, or picks parts.
+- id: new
+  title: A change elsewhere
+  minutes: 2
+  blocks:
+  - type: story
+    text: A story about a helpful gardener is passed round a club. One pupil turns it into a poem. Another keeps only the best two parts.
+  - type: choice
+    id: example
+    evidence: independent
+    prompt: Which change is most like a change to Kalila and Dimna?
+    options:
+    - id: poem
+      text: Turning the story into a poem.
+      correct: true
+      feedback: Yes. Writers turned Kalila and Dimna into verse.
+    - id: cover
+      text: Putting a new sticker on the cover.
+      feedback: A sticker does not change the words or parts inside.
+    - id: shelf
+      text: Moving the book to another shelf.
+      feedback: The book stays the same inside.
+    unsure: 'Think of the changes the record names: verse, extracts and added chapters.'
+    hint: Which change alters the writing itself?
+    reason:
+      prompt: Why is that a real change to the book?
+      options:
+      - id: words
+        text: The words are set out in a new way.
+        correct: true
+        feedback: Right. Verse changes how the words are written.
+      - id: new
+        text: The pupil is new to the club.
+        feedback: Who the pupil is does not change the book.
+      - id: long
+        text: The poem must be longer than the story.
+        feedback: We do not know that. It may be shorter.
+    retry:
+      prompt: Keeping only two parts of the gardener story is most like what?
+      options:
+      - id: ex
+        text: Making extracts.
+        correct: true
+        feedback: Yes. Extracts are parts taken from a longer work.
+      - id: add
+        text: Adding two chapters.
+        feedback: Adding makes it longer. This makes it shorter.
+      - id: tr
+        text: Translating into a new language.
+        feedback: The language has not changed.
+  - type: selfcheck
+    id: change-card
+    prompt: On paper, draw one book, then show one change the record names.
+    criteria:
+    - I drew a change the record names.
+    - I wrote what changed.
+    - I did not say why it changed.
+recall:
+- id: ih-g05.u7.l27.r1
+  q: Give one way Kalila and Dimna changed as it was passed on.
+  a: Writers turned it into verse, made extracts, or one copy had two added chapters.
+- id: ih-g05.u7.l27.r2
+  q: How many chapters did people say it had?
+  a: Some said 17 and some said 13.
+paper:
+  title: Without a screen
+  text: Fold a small booklet with four pages. Draw a story step on each page. Then copy two of those steps, unchanged, into a second booklet. The second booklet is an extract.

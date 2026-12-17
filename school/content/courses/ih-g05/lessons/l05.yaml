@@ -1,0 +1,135 @@
+id: ih-g05.u2.l5
+unit: ih-g05.u2
+number: 5
+slug: the-umayyad-period
+title: A wide land
+question: What was the Umayyad period?
+outcome:
+  id: ih-g05.u2.o5
+  can: say when the Umayyad period was and where its centre was
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+  - { id: period, term: period, plain: "a stretch of time in history" }
+  - { id: quraysh, term: Quraysh, plain: "a tribe of Makkah; the Umayyads were one family of it" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A very wide land
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Bilal hears that the Umayyad caliphs led a very wide land. He asks, "Where did they lead it from?"
+      - type: figure
+        asset: ih-g05-pic-peg-line
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where do you think they led from? We call that place the centre.
+        options:
+          - { id: syria, text: "In Syria, at Damascus.", correct: true, feedback: "Yes. The capital was at Damascus, in Syria." }
+          - { id: east, text: "At the far eastern edge, in Central Asia.", feedback: "The lands reached there, but the centre was not there." }
+          - { id: west, text: "At the far western edge, in al-Andalus.", feedback: "Al-Andalus was at the far edge. The centre was elsewhere." }
+        unsure: "Which city did the Umayyad time use as its capital?"
+        hint: "Think about the capital city."
+  - id: read
+    title: When and where
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *period* is a stretch of time. The Umayyad period ran from 41 to 132 AH, which is 661 to 750 CE. All its caliphs came from one family of *Quraysh*.
+
+          Its centre was in Syria, and the capital was Damascus. At its widest, the land reached from al-Andalus in the far west to Central Asia in the east.
+
+          Over time, many people in lands from Central Asia to al-Andalus became Muslim or spoke Arabic. It happened step by step, over a long while. It did not happen everywhere at once.
+
+          Think of a period like a chapter in a long book. It has a beginning, an end and many people inside it. Knowing the years helps you find it. Then you can look for the right names.
+      - type: gloss
+        term: period
+      - type: gloss
+        term: quraysh
+      - type: figure
+        asset: ih-g05-u2-reach
+      - type: text
+        text: |
+          Several rulers are named. Muawiya led from 661 to 680. Abd al-Malik led from 685 to 705. Al-Walid I led from 705 to 715. Umar II led from 717 to 720.
+
+          No single ruler did everything. So when you tell a story, name the ruler the record names.
+      - type: example
+        title: A worked example
+        setup: "A card says, \"The ruler made a big change in 700.\""
+        moves:
+          - { label: Find the years, text: "700 falls between 685 and 705." }
+          - { label: Name the ruler, text: "Abd al-Malik led in those years." }
+          - { label: Keep care, text: "Check the record before saying what he did." }
+      - type: more
+        title: Where these years come from
+        source: "w:museum-records"
+        text: |
+          The years and places in this lesson come from museum records. No historian has checked them yet.
+  - id: try
+    title: Match rulers to years
+    minutes: 3
+    blocks:
+      - type: order
+        id: rulers
+        evidence: guided
+        prompt: Put these rulers in time order, earliest first.
+        items:
+          - { id: muawiya, text: "Muawiya, from 661." }
+          - { id: abd, text: "Abd al-Malik, from 685." }
+          - { id: walid, text: "Al-Walid I, from 705." }
+          - { id: umar, text: "Umar II, from 717." }
+        orders:
+          - [muawiya, abd, walid, umar]
+        why: "The starting years are 661, 685, 705 and 717."
+        hint: "Compare the first year of each."
+      - type: choice
+        id: centre
+        evidence: guided
+        prompt: Which card about the Umayyad period is right?
+        options:
+          - { id: good, text: "661 to 750 CE, capital at Damascus.", correct: true, feedback: "Yes. These match the record." }
+          - { id: dates, text: "750 to 1258 CE, capital at Damascus.", feedback: "Those years are later. Check the start and end." }
+          - { id: city, text: "661 to 750 CE, capital at Makkah.", feedback: "The capital was not Makkah. Look at Syria." }
+        unsure: "Check both the years and the city."
+        hint: "Two parts must match: the years and the city."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A game card says, "One ruler did all the great things of the Umayyad period."
+      - type: choice
+        id: one-ruler
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - { id: many, text: "There were several rulers. Name the one the record names.", correct: true, feedback: "Yes. Different things belong to different rulers." }
+          - { id: yes, text: "Yes, Muawiya did all of them.", feedback: "Other rulers did other things, in later years." }
+          - { id: none, text: "No ruler did anything at all.", feedback: "Rulers did things. The point is to name the right one." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: years, text: "Several rulers led, one after another, over 89 years.", correct: true, feedback: "Yes. One person cannot fill the whole time." }
+            - { id: short, text: "The period lasted only one year.", feedback: "It lasted from 661 to 750." }
+            - { id: names, text: "Rulers never have names in records.", feedback: "Several rulers are named." }
+        unsure: "How many rulers did the lesson name?"
+        hint: "Count the rulers in the lesson."
+        retry:
+          prompt: "Another one. A card says a change happened in 710. Which ruler's years fit?"
+          options:
+            - { id: walid, text: "Al-Walid I.", correct: true, feedback: "Yes. He led from 705 to 715." }
+            - { id: muawiya, text: "Muawiya.", feedback: "His years ended in 680." }
+            - { id: umar, text: "Umar II.", feedback: "His years began in 717." }
+recall:
+  - { id: ih-g05.u2.l5.r1, q: "When was the Umayyad period?", a: "From 661 to 750 CE, or 41 to 132 AH." }
+  - { id: ih-g05.u2.l5.r2, q: "Where was its centre?", a: "In Syria, with the capital at Damascus." }
+paper:
+  title: A ruler strip
+  text: |
+    Draw a long strip and mark 661 and 750 at the ends. Add the rulers Muawiya, Abd al-Malik, al-Walid I and Umar II near their years. Write "Damascus" in the middle of the page. Say one sentence about the centre.

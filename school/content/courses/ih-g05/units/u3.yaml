@@ -1,0 +1,360 @@
+id: ih-g05.u3
+number: 3
+slug: unit-3
+title: Cities
+question: What does a city need?
+intro: In this unit you look at cities long ago. You sort what a city may need. You follow a town as it grows, water as it travels and goods as they meet.
+lessons:
+- ih-g05.u3.l9
+- ih-g05.u3.l10
+- ih-g05.u3.l11
+- ih-g05.u3.l12
+likely_error: Drawing one real city from imagination.
+repair: Say your map is imagined. A sketch you make up is not a picture of a real city.
+summary_points:
+- Writers used the word misr, a great city, in different ways.
+- Kufa and Basra began as camps and grew into built cities.
+- Canals, channels and tanks helped bring or store water.
+- Markets brought goods and many kinds of people together.
+key_visual: ih-g05-u3-imagined-map
+handout:
+  title: My imagined city map
+  task: Draw a picture map of a city you make up. Write the word imagined on it. Add a mosque, a market, water and homes. Draw a small key that says what each sign means.
+  needs: Paper, a pencil and coloured pencils.
+investigation:
+  id: ih-g05.u3.inv
+  title: Plan an imagined city
+  minutes: 20
+  brief: A blank sheet needs a city. Read the clues, choose what to include, and draw a picture map with a key. The city is made up.
+  steps:
+  - id: read
+    title: Read the clues
+    minutes: 5
+    blocks:
+    - type: story
+      text: Your blank sheet is a city that nobody has seen. Before you draw, read what records show about real old cities.
+    - type: figure
+      asset: ih-g05-pic-model-town
+    - type: inspect
+      id: clues
+      prompt: Open each clue.
+      clues:
+      - id: kufa
+        label: 'Clue A: Kufa'
+        reveal: The mosque and the governor's house were marked first. Homes spread out from the middle.
+      - id: basra
+        label: 'Clue B: Basra'
+        reveal: Its first houses were reed huts, later rebuilt in mud. Later it had a river port.
+      - id: misr
+        label: 'Clue C: a writer'
+        reveal: 'Al-Muqaddasi gave his own meaning of a great city: where the chief ruler lives and offices gather.'
+  - id: choose
+    title: Choose what goes on the map
+    minutes: 5
+    blocks:
+    - type: sort
+      id: choose
+      evidence: guided
+      prompt: Which things could go on your imagined map?
+      categories:
+      - id: 'yes'
+        label: Put it on the map
+      - id: 'no'
+        label: Leave it off
+      items:
+      - id: i1
+        text: A congregational mosque
+        category: 'yes'
+        feedback: Old cities had one.
+      - id: i2
+        text: A market
+        category: 'yes'
+        feedback: Old cities had markets.
+      - id: i3
+        text: A water channel
+        category: 'yes'
+        feedback: A city needs water.
+      - id: i4
+        text: A label saying your map shows a real city
+        category: 'no'
+        feedback: This city is imagined.
+      - id: i5
+        text: A drawing from your head, called a real famous building
+        category: 'no'
+        feedback: A made-up drawing should not be named as a real place.
+      hint: 'Ask: is it a made-up part of a city, or a real place?'
+  - id: make
+    title: Draw your map
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: Here is how one map starts.
+      moves:
+      - label: Title
+        text: '"Imagined town by the hills."'
+      - label: Signs
+        text: A square for the mosque, stripes for the market, a wavy line for water.
+      - label: Key
+        text: Each sign has its word beside it.
+    - type: teachback
+      id: tell
+      prompt: Draw your map. Then say which place you put in the middle and why.
+      model: This is an imagined city. I put the mosque in the middle, because Kufa marked its mosque first. The key shows the market, water and homes.
+      criteria:
+      - It says the city is imagined.
+      - It names one thing on the map.
+      - It gives a reason.
+    - type: choice
+      id: label
+      evidence: independent
+      prompt: A friend asks, "Is this a picture of Kufa?" What is the honest reply?
+      options:
+      - id: 'no'
+        text: No. It is an imagined city that uses some ideas from records.
+        correct: true
+        feedback: Yes. You say clearly that you made it up.
+      - id: 'yes'
+        text: Yes. Kufa looked exactly like this.
+        feedback: Nothing shows that. Your map is a drawing you made up.
+      - id: maybe
+        text: It might be Kufa, since I used one idea from it.
+        feedback: One idea does not make your map a picture of Kufa.
+      unsure: Did anyone give you a picture of Kufa?
+      hint: Think about the word on your map.
+      retry:
+        prompt: Another friend asks, "Did your market come from a real map?" What is honest?
+        options:
+        - id: made
+          text: No. I made it up for an imagined city.
+          correct: true
+          feedback: Yes. Be clear about what you made.
+        - id: real
+          text: Yes. I copied it from a map made long ago.
+          feedback: You did not copy any map.
+        - id: know
+          text: I am sure it looked like this long ago.
+          feedback: Nothing shows that it did.
+  product: A picture map of an imagined city with a key and the word imagined.
+  self_check:
+  - My map says it is imagined.
+  - My key explains each sign.
+  - Nothing on my map claims to be a real place.
+  - My map shows water.
+  paper: Draw the whole map on one sheet. Write imagined at the top. Make a key box in one corner.
+checks:
+  a:
+    id: ih-g05.u3.ca
+    title: Check A
+    items:
+    - id: ih-g05.u3.ca.1
+      goal: ih-g05.u3.o9
+      kind: recall
+      rationale: Recall of al-Muqaddasi's own meaning, lesson 9.
+      type: choice
+      prompt: What did al-Muqaddasi himself mean by a great city?
+      options:
+      - id: rule
+        text: Where the chief ruler lives and government offices are gathered
+        correct: true
+        feedback: Yes. That was his own meaning.
+      - id: friday
+        text: Any town with a Friday mosque
+        feedback: Some legal scholars used a meaning with a mosque. His own was different.
+      - id: old
+        text: The oldest town in a land
+        feedback: Age was not part of his meaning.
+      unsure: Think of the three boxes in lesson 9.
+      hint: His meaning is about who is there.
+    - id: ih-g05.u3.ca.2
+      goal: ih-g05.u3.o10
+      kind: meaning
+      rationale: Meaning of growth from a camp, lesson 10.
+      type: choice
+      prompt: '"A camp grew into a built city." What does this mean?'
+      options:
+      - id: slow
+        text: A simple staying place became a town with buildings.
+        correct: true
+        feedback: Yes. It grew over time.
+      - id: tent
+        text: A tent became taller each day.
+        feedback: A tent does not grow. The town gained buildings.
+      - id: gone
+        text: The people left and the city vanished.
+        feedback: It grew bigger. It did not vanish.
+      unsure: What is a camp?
+      hint: Think of what gets built.
+    - id: ih-g05.u3.ca.3
+      goal: ih-g05.u3.o11
+      kind: source
+      show: q:17:36
+      rationale: Using a verse to judge a claim about water, lesson 11.
+      type: choice
+      prompt: Read the verse shown. A child has no record for how a city got water. What fits the verse?
+      options:
+      - id: say
+        text: Say you do not know, and look for a record.
+        correct: true
+        feedback: Yes. The verse reminds us to be careful about what we claim. History skill, not part of the verse, is to keep a guess apart as a question.
+      - id: invent
+        text: Make up a canal and call it a fact.
+        feedback: That follows something you do not know.
+      - id: copy
+        text: Copy a friend's guess without checking.
+        feedback: A guess is not knowledge.
+      unsure: Read the first sentence of the English.
+      hint: It is about knowing.
+    - id: ih-g05.u3.ca.4
+      goal: ih-g05.u3.o12
+      kind: apply
+      rationale: Applying who and what met in a market, lesson 12.
+      type: sort
+      prompt: Sort these from a Baghdad market.
+      categories:
+      - id: goods
+        label: Goods
+      - id: people
+        label: People
+      items:
+      - id: i1
+        text: Cotton cloth
+        category: goods
+        feedback: It was sold and sent out.
+      - id: i2
+        text: A money changer
+        category: people
+        feedback: A person with a trade.
+      - id: i3
+        text: A bookseller
+        category: people
+        feedback: A person who sold books.
+      - id: i4
+        text: Leather
+        category: goods
+        feedback: Baghdad was known for it.
+      hint: Is it someone or something?
+    - id: ih-g05.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the likely error.
+      type: choice
+      prompt: Your class makes up a town on an island and draws it. Which label is best?
+      options:
+      - id: imag
+        text: Imagined island town
+        correct: true
+        feedback: Yes. It tells the reader that you made it up.
+      - id: real
+        text: The island town, as it really was
+        feedback: There is no record. That would mislead.
+      - id: famous
+        text: A famous city you have heard of
+        feedback: That gives your drawing a real name it does not have.
+      unsure: Did your class make the town up, or copy a source that shows it?
+      hint: Say what kind of picture it is.
+  b:
+    id: ih-g05.u3.cb
+    title: Check B
+    items:
+    - id: ih-g05.u3.cb.1
+      goal: ih-g05.u3.o9
+      kind: recall
+      rationale: Recall of different uses of misr, lesson 9.
+      type: choice
+      prompt: Which is true about the word misr?
+      options:
+      - id: many
+        text: People used it in different ways.
+        correct: true
+        feedback: Yes. Al-Muqaddasi noted this.
+      - id: one
+        text: Everyone agreed on one meaning.
+        feedback: He showed that they did not.
+      - id: river
+        text: It means a river.
+        feedback: It means a great city.
+      unsure: Look back at the three boxes.
+      hint: Think about agreement.
+    - id: ih-g05.u3.cb.2
+      goal: ih-g05.u3.o10
+      kind: meaning
+      rationale: Order of growth at Kufa, lesson 10.
+      type: order
+      prompt: Put Kufa's growth in order.
+      items:
+      - id: camp
+        text: A place is chosen by the river.
+      - id: mosque
+        text: The mosque and governor's house are marked.
+      - id: homes
+        text: Homes spread by family groups.
+      - id: city
+        text: A built city stands.
+      orders:
+      - - camp
+        - mosque
+        - homes
+        - city
+      why: The place comes first, then the shared buildings, then homes, then the city.
+      hint: Start with choosing a place.
+    - id: ih-g05.u3.cb.3
+      goal: ih-g05.u3.o11
+      kind: source
+      show: q:17:36
+      rationale: Using a verse to judge a claim, lesson 11.
+      type: choice
+      prompt: Read the verse shown. Which is the better thing to say about water in an old city?
+      options:
+      - id: rec
+        text: '"The record says canals were dug."'
+        correct: true
+        feedback: Yes. You pass on what you have knowledge of.
+      - id: sure
+        text: '"I am sure pipes reached every house."'
+        feedback: No record here says that.
+      - id: any
+        text: '"Surely boats brought all the water."'
+        feedback: This is a guess, not knowledge.
+      unsure: Which sentence has something behind it?
+      hint: Look for the word record.
+    - id: ih-g05.u3.cb.4
+      goal: ih-g05.u3.o12
+      kind: apply
+      rationale: Where people met, lesson 12.
+      type: choice
+      prompt: Where did people who read and studied often meet?
+      options:
+      - id: books
+        text: At booksellers' shops
+        correct: true
+        feedback: Yes. The shops were meeting places.
+      - id: ditch
+        text: In the ditch around the city
+        feedback: A ditch was part of the walls, not a shop.
+      - id: tank
+        text: Inside the water tanks
+        feedback: A tank holds water.
+      unsure: Think about which shop sold books.
+      hint: The answer is a kind of shop.
+    - id: ih-g05.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the likely error.
+      type: choice
+      prompt: A poster for a school play shows a made-up city on a hill. What should the poster say?
+      options:
+      - id: imag
+        text: '"An imagined city for our play."'
+        correct: true
+        feedback: Yes. It is honest about being made up.
+      - id: old
+        text: '"A drawing of Baghdad long ago."'
+        feedback: Baghdad is on a river plain, and this is made up.
+      - id: photo
+        text: '"A photo of a real city."'
+        feedback: A drawing of an invented place is not a photo.
+      unsure: Was the city invented?
+      hint: Say so on the poster.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }

@@ -1,0 +1,178 @@
+id: ih-g05.u5.l17
+unit: ih-g05.u5
+number: 17
+slug: before-paper
+title: Before paper
+question: What did people write on before paper?
+outcome:
+  id: ih-g05.u5.o17
+  can: compare papyrus, parchment and paper as things to write on
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+- id: papyrus
+  term: papyrus
+  plain: a writing sheet made in Egypt from strips of a plant
+- id: parchment
+  term: parchment
+  plain: a writing sheet made from animal skin
+- id: fibre
+  term: fibre
+  plain: a very thin thread that comes from a plant or cloth
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A blank page
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami takes a clean sheet of paper from a drawer. He wants to write a list. Then he stops and wonders something. What did people write on before there was paper?
+  - type: figure
+    asset: ih-g05-pic-writing-materials
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think people wrote on before paper?
+    options:
+    - id: many
+      text: Several different things, such as papyrus and parchment.
+      correct: true
+      feedback: Yes. People had more than one material to write on.
+    - id: nothing
+      text: Nothing at all, because nobody could write.
+      feedback: People wrote long before paper reached these lands. They used other materials.
+    - id: paper
+      text: Only paper, because paper has always been here.
+      feedback: Paper has a beginning. It was made in China long before Islam, and it travelled later.
+    unsure: Think about flat things that can hold marks.
+    hint: Is paper the only flat thing a person could write on?
+- id: read
+  title: Three materials
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: papyrus
+  - type: text
+    text: Long ago, people in many places wrote on clay, stone and metal. These can last a long time. They can also be heavy to carry. Two lighter materials were important too.
+  - type: text
+    text: One was *papyrus*. It was made in Egypt from a plant. Strips of the plant were laid across each other to make a sheet.
+  - type: gloss
+    term: parchment
+  - type: text
+    text: The other was *parchment*. It was made from animal skin. People who made it were called parchment makers.
+  - type: gloss
+    term: fibre
+  - type: text
+    text: '*Paper* is different. It is made from *fibre* mixed in water. A maker lifts the fibres out on a screen, a fine mesh like a sieve. Then the thin layer dries into a sheet.'
+  - type: figure
+    asset: ih-g05-u5-three-materials
+  - type: text
+    text: Paper was made in China long before Islam. When paper arrived, the older materials did not vanish at once. Parchment was still used for some books.
+  - type: text
+    text: A writing material must hold marks so a reader can see them later. It also helps if a person can carry it. Stone can be heavy, but a thin sheet is light. When you meet a material, ask two questions. What is it made from? Can a person carry it easily?
+  - type: example
+    title: A worked example
+    setup: 'A museum card says: this sheet was made from crossed strips of a plant.'
+    moves:
+    - label: Look for
+      text: The words plant and strips.
+    - label: Decide
+      text: This sheet is papyrus.
+    - label: Check
+      text: Paper also starts with fibres, but they are mixed in water first.
+  - type: more
+    title: Where these facts come from
+    text: These facts come from the museum's records about paper making and about the crafts of the book. They are a first draft, and no historian has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Sort the clues
+  minutes: 2
+  blocks:
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Which material does each clue describe?
+    categories:
+    - id: papyrus
+      label: Papyrus
+    - id: parchment
+      label: Parchment
+    - id: paper
+      label: Paper
+    items:
+    - id: s1
+      text: Crossed strips of a plant.
+      category: papyrus
+      feedback: Papyrus sheets were made from strips laid across each other.
+    - id: s2
+      text: Made from animal skin.
+      category: parchment
+      feedback: Parchment comes from skin.
+    - id: s3
+      text: Fibres lifted from water on a screen.
+      category: paper
+      feedback: This is how paper is made.
+    - id: s4
+      text: Made in Egypt from a plant.
+      category: papyrus
+      feedback: Egypt is where papyrus was made.
+    hint: Think about plant strips, skin, and fibres in water.
+- id: use
+  title: A new card
+  minutes: 2
+  blocks:
+  - type: choice
+    id: card
+    evidence: independent
+    prompt: 'Noor reads a card: "This sheet was lifted from water on a screen and then dried." What is the sheet?'
+    options:
+    - id: paper
+      text: Paper.
+      correct: true
+      feedback: Yes. Lifting fibres from water on a screen is how paper is made.
+    - id: papyrus
+      text: Papyrus.
+      feedback: Papyrus is made from strips laid across each other, not lifted from water.
+    - id: parchment
+      text: Parchment.
+      feedback: Parchment is made from skin. No screen of fibres is used.
+    unsure: Which material begins with fibres in water?
+    hint: Look for the word screen.
+    reason:
+      prompt: Which clue on the card helps you most?
+      options:
+      - id: screen
+        text: It was lifted from water on a screen.
+        correct: true
+        feedback: Yes. That step belongs to paper.
+      - id: dried
+        text: It was dried, because only one material is ever dried.
+        feedback: Other materials can be dried too. The screen is the better clue.
+      - id: sheet
+        text: It is called a sheet, so it must be this one.
+        feedback: All three can be sheets. That does not tell them apart.
+    retry:
+      prompt: 'Another card says: "This page is made from animal skin." What is it?'
+      options:
+      - id: parchment
+        text: Parchment.
+        correct: true
+        feedback: Yes. Parchment is made from skin.
+      - id: papyrus
+        text: Papyrus.
+        feedback: Papyrus comes from a plant.
+      - id: paper
+        text: Paper.
+        feedback: Paper is made from fibres mixed in water.
+recall:
+- id: ih-g05.u5.l17.r1
+  q: Name two materials people wrote on before paper reached them.
+  a: Papyrus and parchment. People also wrote on clay, stone and metal.
+- id: ih-g05.u5.l17.r2
+  q: How is paper made, in simple words?
+  a: Fibres are mixed in water, lifted on a screen and dried into a sheet.
+paper:
+  title: Three label cards
+  text: 'Cut a sheet into three cards. Write papyrus, parchment and paper, one on each. Under each name, write what it is made from. Draw one small mark to remind you: a plant, a blank square and a screen. Then say which one begins with fibres in water.'

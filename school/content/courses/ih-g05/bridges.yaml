@@ -1,0 +1,70 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked."
+cards:
+  - id: ih-g05.bridge.century
+    title: Reading a century
+    minutes: 2
+    idea: |
+      A *century* is one hundred years. The 7th century is years 601 to 700. The 8th century is years 701 to 800.
+    question:
+      id: century
+      prompt: "Which century is the year 762?"
+      options:
+        - { id: right, text: "The 8th century.", correct: true, feedback: "Yes. It falls between 701 and 800." }
+        - { id: seven, text: "The 7th century.", feedback: "The 7th century ends at the year 700." }
+        - { id: nine, text: "The 9th century.", feedback: "The 9th century starts at the year 801." }
+      unsure: "Think of the years 701 to 800."
+      hint: "Find which block of one hundred years holds 762."
+    example: |
+      661 is between 601 and 700. So it is in the 7th century.
+    used_in: "Unit 1 and later dates."
+  - id: ih-g05.bridge.two-counts
+    title: Two year counts
+    minutes: 2
+    idea: |
+      The Hijri count starts from the Hijrah, when Prophet Muhammad moved from Makkah to Madinah. A Hijri year is marked *AH*. The everyday count is marked *CE*. Years were first numbered this way in Caliph Umar's time, after he asked others.
+    question:
+      id: two-counts
+      prompt: "A card says 145 AH, 762 CE. What does it show?"
+      options:
+        - { id: right, text: "One time, counted in two ways.", correct: true, feedback: "Yes. The two numbers name the same time." }
+        - { id: two, text: "Two different events.", feedback: "The card gives one event two year numbers." }
+        - { id: error, text: "One number that must be wrong.", feedback: "Both counts can be right, because they start in different places." }
+      unsure: "Look at the small letters after each number."
+      hint: "Each count starts from a different point."
+    example: |
+      72 AH and 691 or 692 CE name the same time.
+    used_in: "Units 1, 2 and 4."
+  - id: ih-g05.bridge.four-caliphs
+    title: The first four caliphs
+    minutes: 2
+    idea: |
+      A *caliph* is a leader of the Muslim community after Prophet Muhammad. The first four were Abu Bakr, Umar, Uthman and Ali. They led from 632 to 661 CE. In Sunni history they are called the rightly guided caliphs. Then al-Hasan, Ali's son, led briefly in 661. He agreed that Muawiya would lead, which helped bring peace.
+    question:
+      id: four
+      prompt: "Which family's time began after al-Hasan's short time as caliph?"
+      options:
+        - { id: right, text: "The Umayyad time.", correct: true, feedback: "Yes. It ran from 661 to 750 CE." }
+        - { id: abbasid, text: "The Abbasid time.", feedback: "The Abbasid time came later, from 750 CE." }
+        - { id: ottoman, text: "The Ottoman time.", feedback: "The Ottomans came many centuries later." }
+      unsure: "Put the two family names on a line of years."
+      hint: "Look for the family named in the year 661."
+    example: |
+      Four caliphs led first. Then came the Umayyad family.
+    used_in: "Units 1, 2 and 4."
+  - id: ih-g05.bridge.new-towns
+    title: Why new towns were built
+    minutes: 2
+    idea: |
+      In Caliph Umar's time, new towns were built. An encyclopaedia says Umar wanted the newcomers from Arabia to live together, near Arabia. Over time these towns grew into busy cities.
+    question:
+      id: towns
+      prompt: "Why were towns such as Kufa built?"
+      options:
+        - { id: right, text: "So the newcomers could live together, near Arabia.", correct: true, feedback: "Yes. That is the reason an encyclopaedia gives." }
+        - { id: paper, text: "So that people could make paper there.", feedback: "Paper is a later part of the story." }
+        - { id: sea, text: "So every town could be far out at sea.", feedback: "Kufa was near a branch of the Euphrates river." }
+      unsure: "Think about what Umar wanted for the newcomers."
+      hint: "Think about who would live there, and how close to home."
+    example: |
+      Kufa was founded in about 638 CE, which the record gives as 17 AH.
+    used_in: "Unit 3."

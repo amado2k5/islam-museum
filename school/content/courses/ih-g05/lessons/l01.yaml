@@ -1,0 +1,141 @@
+id: ih-g05.u1.l1
+unit: ih-g05.u1
+number: 1
+slug: what-is-a-century
+title: A line of centuries
+question: What is a century?
+outcome:
+  id: ih-g05.u1.o1
+  can: read a line of centuries and say which century a year belongs to
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+  - { id: century, term: century, plain: "a block of one hundred years" }
+  - { id: ce, term: CE, plain: "short for Common Era, the everyday way of numbering years" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A year on a card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami finds a card in a box of museum notes. It says, "Work on Baghdad began in 762 CE."
+
+          His sister asks, "Which century is that?" Sami is not sure. It starts with a 7.
+      - type: figure
+        asset: ih-g05-pic-stepping-path
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which century do you think the year 762 CE belongs to?
+        options:
+          - { id: eighth, text: "The 8th century.", correct: true, feedback: "Yes. The years 701 to 800 make the 8th century." }
+          - { id: seventh, text: "The 7th century.", feedback: "The year starts with a 7, but the 7th century ended at the year 700." }
+          - { id: sixth, text: "The 6th century.", feedback: "The 6th century is earlier. Count forward in hundreds." }
+        unsure: "Try counting the first hundred years. Which years does it hold?"
+        hint: "Think about which hundred years come after the year 700."
+  - id: read
+    title: Counting in hundreds
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *century* is one hundred years. The first century is years 1 to 100. The second is years 101 to 200. The pattern goes on.
+
+          The 7th century is years 601 to 700. The 8th century is years 701 to 800. For three digits, take the first digit and add one.
+
+          A year that ends in 00 closes its century. So 700 is in the 7th century, and 701 opens the 8th.
+
+          Longer years work the same way. The years 1201 to 1300 make the 13th century. So 1200 ends the 12th century, and 1201 and 1204 are in the 13th.
+
+          The letters *CE* mark the everyday way of numbering years. You will see them on many dates.
+      - type: gloss
+        term: century
+      - type: gloss
+        term: ce
+      - type: figure
+        asset: ih-g05-u1-century-line
+      - type: text
+        text: |
+          Here are three times from history. The Umayyad time ran from 661 to 750 CE. Work on Baghdad began in 762 CE. A library called the House of Wisdom grew in the late 8th and early 9th centuries.
+
+          Some dates are sure. Others are close guesses. Good history says "about" when it is not sure.
+      - type: example
+        title: A worked example
+        setup: "Where does the year 661 go on a line of centuries?"
+        moves:
+          - { label: Find the hundred, text: "661 is between 601 and 700." }
+          - { label: Name the century, text: "The years 601 to 700 are the 7th century." }
+          - { label: Check, text: "661 does not end in 00, so no special case applies." }
+      - type: more
+        title: Why one date can cross two centuries
+        source: "w:museum-records"
+        text: |
+          The Umayyad time began in 661 and ended in 750. It starts in the 7th century and ends in the 8th. So one time can sit across two centuries.
+  - id: try
+    title: Put years in their place
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-centuries
+        evidence: guided
+        prompt: Which century does each year belong to?
+        categories:
+          - { id: c7, label: "7th century" }
+          - { id: c8, label: "8th century" }
+          - { id: c9, label: "9th century" }
+        items:
+          - { id: i1, text: "The year 661.", category: c7, feedback: "It is between 601 and 700." }
+          - { id: i2, text: "The year 750.", category: c8, feedback: "It is between 701 and 800." }
+          - { id: i3, text: "The year 800.", category: c8, feedback: "A year ending in 00 closes its century." }
+          - { id: i4, text: "The year 801.", category: c9, feedback: "It opens the next century, years 801 to 900." }
+          - { id: i5, text: "The year 691.", category: c7, feedback: "It is between 601 and 700." }
+        hint: "Find the hundred block for each year. Watch the years that end in 00."
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why does the year 762 belong to the 8th century?
+        options:
+          - { id: block, text: "It is inside the block of years from 701 to 800.", correct: true, feedback: "Yes. The block it sits in gives the century." }
+          - { id: seven, text: "It starts with a 7, so it is in the 7th century.", feedback: "The first digit is one less than the century number here." }
+          - { id: close, text: "It is close to 800, so we round it up.", feedback: "We do not round years. We find the block they sit in." }
+        unsure: "Say the first and last year of the 8th century. Is 762 between them?"
+        hint: "Think of the block of one hundred years around 762."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mariam is putting a card on a class timeline. The card says a mosque was finished in about 715 CE.
+      - type: choice
+        id: new-year
+        evidence: independent
+        prompt: Where should the card go?
+        options:
+          - { id: eighth, text: "In the 8th century.", correct: true, feedback: "Yes. The years 701 to 800 hold 715." }
+          - { id: seventh, text: "In the 7th century.", feedback: "The 7th century ends at 700. 715 comes after it." }
+          - { id: none, text: "Nowhere, because \"about\" means we cannot place it.", feedback: "An estimate can still go on a line. Keep the word about." }
+        reason:
+          prompt: What tells you the century?
+          options:
+            - { id: block, text: "Which hundred years hold the number.", correct: true, feedback: "Yes. That is the rule." }
+            - { id: first, text: "Only the first digit of the number.", feedback: "That gives one less than the century here." }
+            - { id: age, text: "How old the building looks today.", feedback: "How it looks does not give the year." }
+        unsure: "Say the years of the 8th century out loud. Is 715 there?"
+        hint: "Find the hundred years around 715."
+        retry:
+          prompt: "Another one. A coin is dated 697 CE. Which century is it?"
+          options:
+            - { id: seventh, text: "The 7th century.", correct: true, feedback: "Yes. 697 is between 601 and 700." }
+            - { id: sixth, text: "The 6th century.", feedback: "The 6th century ended at 600." }
+            - { id: eighth, text: "The 8th century.", feedback: "The 8th century starts at 701." }
+recall:
+  - { id: ih-g05.u1.l1.r1, q: "What is a century?", a: "A block of one hundred years." }
+  - { id: ih-g05.u1.l1.r2, q: "Which years make the 8th century?", a: "The years 701 to 800." }
+paper:
+  title: Make a century line
+  text: |
+    Draw a long line on paper. Use a ruler to mark three equal parts. Do not cut the paper. Write 601 to 700, 701 to 800 and 801 to 900. Put 661, 750 and 762 in the right parts. Write "about" next to any date you are unsure of. Then circle the century that holds 762. The answer is the middle part.

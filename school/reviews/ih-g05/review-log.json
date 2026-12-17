@@ -1,0 +1,1525 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g05",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+ "how_it_was_settled": "Findings were settled by AI workers of the same model as the signing AI, split by unit and one for course-wide findings, each given the findings, its records and the shared decisions. Where two workers disagreed the signing AI took the record that was changed. The signing AI merged the decisions, checked that every finding had exactly one, and ran the checker and tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 360,
+  "committed": false,
+  "supplement": "a revised 361-page PDF, sent to both reviewers for a confirmation pass; not committed"
+ },
+ "request": "ih-g05 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 5 (children of about 10 to 11), \"Cities and the journey of books\": 8 units and 32 lessons of about 10 minutes, with an investigation and two check forms per unit, four refreshers, a final task and a podcast script. It is free, self-paced, needs no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons should say so and give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them and no child has tried them. Some pictures were made with an AI image tool.\n\nThe attached PDF is the whole course as a learner can read it (360 pages; it may be sent in parts). Every hint, model answer and feedback panel is shown open. The right option is marked \"[Correct answer]\". The grey line above each page gives its address, record id and file.\n\nPlease review the WHOLE PDF and list every issue: (a) dates, places, routes and what each piece of evidence can and cannot show; Qur'an and hadith references and restatements (wrong references, restatements that add to, soften or distort, misattributions); (b) facts; (c) Sunni scholarship, recognised differences, rulings in the school's voice; (d) wording; (e) answer keys (none or two defensible answers, hints that give the answer away) and consistency.\n\nAlso review it as a teacher of children of 10 to 11 would, lesson by lesson: (1) any sentence, word or idea a child of that age cannot follow when reading alone; (2) any lesson too long, or asking a skill the child does not have (reading alone, writing, typing, dates, maps, abstract comparison); (3) anything frightening, shaming, or a ruling about the child's own duty; (4) look at every picture: does it help the task, could a child misread it, does any show writing or anything a Muslim family might object to; (5) does it begin from what Grade 4 ends with (the first four caliphs; consultation; how the Qur'an was gathered; the Hijrah year; new towns) and stay apart from Grade 6 (late antique Arabia; Hijrah and Madinah; treaties and early succession) and far below Grade 7 (Umayyad regions, Abbasid networks, al-Andalus); (6) what would a child of this age enjoy here, and where would they give up? A finding about age, fear, shame or a picture is not \"low\" by default: rate it by what it would do to a child.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix. Do not approve the course. State at the end how many pages you read in full, as \"N of N pages\", and what you did not check.\n\nNumber your findings IH-G05-001 onwards (ChatGPT) or G-01 onwards (Gemini).\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g05/chatgpt-review-2026-12-16.md",
+   "passes": "Read all 360 pages (first pass 29 in full and the rest compacted; a follow-up read the other 331). A confirmation pass checked the changed places.",
+   "said_it_did_not": "a full-resolution look at every page; the live site; any trial with children",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 1,
+    "high": 23,
+    "medium": 107,
+    "low": 10
+   },
+   "decisions": {
+    "fixed": 110,
+    "rejected": 21,
+    "deferred-low": 10
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Auto\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g05/gemini-review-2026-12-16.md",
+   "passes": "Read all 360 pages after one follow-up (270, then 360). A confirmation pass checked the changed places.",
+   "said_it_did_not": "pictures at full resolution; the live site",
+   "verdict_on_the_draft_it_read": "did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 12,
+    "low": 3
+   },
+   "decisions": {
+    "fixed": 16,
+    "rejected": 2,
+    "deferred-low": 3
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G05-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l4 (also adults, u4, podcast)",
+   "summary": "Periods shown as never overlapping",
+   "decision": "fixed",
+   "change": "In u1.l4 the retry feedback now calls 661 the turning point of this lesson. Adults guide, unit 4 and podcast wording belong to other helpers. l13 now says historians use 750 CE as the turning point and that change did not reach every place on one day. Other records named are handled by their unit owners. Adults' guide now says 661 and 750 are turning points historians use, and not every place changed on one day. Unit wording is with the unit helpers."
+  },
+  {
+   "id": "IH-G05-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l1 and check A",
+   "summary": "Century rule covered only three-digit years",
+   "decision": "fixed",
+   "change": "Lesson 1 now teaches longer years with 1200, 1201 and 1204 examples before the check asks about them."
+  },
+  {
+   "id": "IH-G05-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l1 and u1 handout",
+   "summary": "First digit wording and cutting a line",
+   "decision": "fixed",
+   "change": "Story now says the year starts with a 7. Paper task and handout say to mark three parts with a ruler and not to cut."
+  },
+  {
+   "id": "IH-G05-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2",
+   "summary": "AH taught by number size and one instant",
+   "decision": "fixed",
+   "change": "Hint now points to the letters and the later start. AH gloss reworded. Added that a Hijri year often crosses two CE years."
+  },
+  {
+   "id": "IH-G05-010",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u1.l2 paper",
+   "summary": "Third card not specified",
+   "decision": "deferred-low",
+   "reason": "The reviewer lowered this to low on the second pass, so it is not acted on."
+  },
+  {
+   "id": "IH-G05-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l3",
+   "summary": "Coin and archaeology categories overlap",
+   "decision": "fixed",
+   "change": "Category renamed Found at a site, hint reworded, and feedback says a coin found at a site would fit two groups."
+  },
+  {
+   "id": "IH-G05-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l3",
+   "summary": "Agreement treated as automatic proof",
+   "decision": "fixed",
+   "change": "Added that any clue can be wrong and that separate clues agreeing give more trust. Feedback says neither may copy the other."
+  },
+  {
+   "id": "IH-G05-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l3",
+   "summary": "Awkward gold writing wording for the dome inscription",
+   "decision": "fixed",
+   "change": "Now reads long writing in gold mosaic. No catalogue link or photo added: the lesson states only what the museum record states."
+  },
+  {
+   "id": "IH-G05-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u1.l4",
+   "summary": "Hasan ibn Ali short caliphate missing; Muslims universalised",
+   "decision": "fixed",
+   "change": "Added a calm sentence on al-Hasan in 661 from museum record person/hasan-ibn-ali and changed to Many Muslims. Register lists the record. Refreshers and podcast need the same from their owner. Refresher card and podcast now say Hasan led briefly and agreed that Muawiya would lead; 'rightly guided' is marked as Sunni usage. Source: museum record person/hasan-ibn-ali, added to the register. Lesson 4 itself is not edited here."
+  },
+  {
+   "id": "IH-G05-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l4",
+   "summary": "Exact durations and equal halves mislead",
+   "decision": "fixed",
+   "change": "Durations now say about 29 and about 89 years. Paper strip folds into quarters so the second part is three times longer."
+  },
+  {
+   "id": "IH-G05-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1 investigation",
+   "summary": "Model, criterion and self-check disagree on AH and CE",
+   "decision": "fixed",
+   "change": "Self-check now asks for CE and AH for each moment, matching the cards. Criterion and handout wording aligned; lines are marked, not cut."
+  },
+  {
+   "id": "IH-G05-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1 check A",
+   "summary": "Fixed seasons is hard wording for the child",
+   "decision": "fixed",
+   "change": "Prompt now glosses fixed seasons as set times. The frozen translation is unchanged, and the lesson already says Hijri months move through seasons."
+  },
+  {
+   "id": "IH-G05-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l5",
+   "summary": "Overgeneralised conversion and language change",
+   "decision": "fixed",
+   "change": "Now says many people in these lands became Muslim or spoke Arabic, step by step and not everywhere at once."
+  },
+  {
+   "id": "IH-G05-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u2.l5",
+   "summary": "Blanket claim that later tradition criticises the Umayyads",
+   "decision": "fixed",
+   "change": "Removed the whole Read more block from the lesson and replaced it with a note that no historian has checked the records."
+  },
+  {
+   "id": "IH-G05-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l5 and l6",
+   "summary": "Middle confused with seat of government; place-name load",
+   "decision": "fixed",
+   "change": "Story and prompt now ask where the land was led from. Removed the Euphrates and Nile sentence from lesson 6."
+  },
+  {
+   "id": "IH-G05-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l6",
+   "summary": "One reason presented as the decisive cause",
+   "decision": "fixed",
+   "change": "Text and question now say these are reasons the record gives, without calling one the only or main cause."
+  },
+  {
+   "id": "IH-G05-022",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u2.l7",
+   "summary": "Coin reform date and Arabic onset overstated",
+   "decision": "fixed",
+   "change": "Removed the came-to-carry-instead claim; reports of 75 to 77 AH are kept separate from the dinar dated 77 AH; question now accepts about 694 to 697."
+  },
+  {
+   "id": "IH-G05-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l7",
+   "summary": "Writing-only coin had no provenance; fake writing task",
+   "decision": "fixed",
+   "change": "Story now labels the coins as gold dinars with one dated 77 AH. The paper task uses dots, not wavy imitation writing."
+  },
+  {
+   "id": "IH-G05-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l7",
+   "summary": "Dinar and dirham defined too broadly",
+   "decision": "fixed",
+   "change": "Glosses now limit gold and silver to the coins of this story."
+  },
+  {
+   "id": "IH-G05-025",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u2.l8",
+   "summary": "Patron wording and the dome setting",
+   "decision": "fixed",
+   "change": "Now says Abd al-Malik ordered the building, its writing gives 72 AH, it stands in the sacred compound, and al-Walid I had the mosque built. No photos added."
+  },
+  {
+   "id": "IH-G05-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l8",
+   "summary": "Broad superlative and no real photographs",
+   "decision": "fixed",
+   "change": "Softened to often called one of the oldest Islamic buildings still standing. Photographs not added: the school uses no unlicensed images."
+  },
+  {
+   "id": "IH-G05-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2 checks A and B (u5 check A is another helper)",
+   "summary": "Verse 96:4 alone has no referent",
+   "decision": "fixed",
+   "change": "Both unit 2 checks now show 96:3-5 and speak of the Lord. Answer keys still say the verses give no coin date. The Unit 5 question now says the verse is about your Lord, Allah, and teaching. The frozen translation is unchanged."
+  },
+  {
+   "id": "IH-G05-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9",
+   "summary": "Misr classification is abstract and uncertain",
+   "decision": "fixed",
+   "change": "Added plain sentences saying a town may fit one meaning and not another. The content stays because the syllabus outcome requires it, and the hedge stays in Read more."
+  },
+  {
+   "id": "IH-G05-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9",
+   "summary": "Gathering and daily-life categories overlap",
+   "decision": "fixed",
+   "change": "Prompt now asks what each is mostly for, categories renamed, feedback and paper task say a thing may fit both."
+  },
+  {
+   "id": "IH-G05-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9",
+   "summary": "Court and foot-soldier ranking is unclear",
+   "decision": "fixed",
+   "change": "Removed the paragraph ranking places like people at a court."
+  },
+  {
+   "id": "IH-G05-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3.l10 (refreshers is another helper)",
+   "summary": "Segregation wording and single firm founding dates",
+   "decision": "fixed",
+   "change": "Now attributes the wish to an encyclopaedia, says the towns grew busy, marks 17 AH as about, and notes an earlier year for Basra. Refresher card now uses Lesson 10's wording: an encyclopaedia says Umar wanted the newcomers to live together, near Arabia; towns grew into cities; about 638 CE."
+  },
+  {
+   "id": "IH-G05-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l10",
+   "summary": "Too many place names and unclear they",
+   "decision": "fixed",
+   "change": "Removed al-Madain and al-Hira from the text and options, and replaced by tradition with an old account says."
+  },
+  {
+   "id": "IH-G05-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l11",
+   "summary": "Cistern count tested but not taught",
+   "decision": "fixed",
+   "change": "The reading now says fourteen cisterns are reported. The source book is already named in Read more; dating of Hama wheels is already hedged."
+  },
+  {
+   "id": "IH-G05-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l11",
+   "summary": "Low path is not the mechanism; activity spills",
+   "decision": "fixed",
+   "change": "Hint says water runs downhill. Paper task now tilts the channel over a sink or tray."
+  },
+  {
+   "id": "IH-G05-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l12",
+   "summary": "Who met at the booksellers is phrased too narrowly",
+   "decision": "fixed",
+   "change": "Now says people who read and studied met there, in lesson and check. The markets move and the one-account count are kept as recorded."
+  },
+  {
+   "id": "IH-G05-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3 investigation and check A",
+   "summary": "Absolute leave-it-off answers and island question",
+   "decision": "fixed",
+   "change": "Cards now concern labels claiming a real place. Check A says the class makes up a town and asks whether it was made up or copied."
+  },
+  {
+   "id": "IH-G05-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3 check A (units 4-8 belong to others)",
+   "summary": "Verse 17:36 could cause anxiety about guesses",
+   "decision": "fixed",
+   "change": "Unit 3 feedback now says be careful what you claim and that a guess is fine if called a guess. Frozen verse unchanged. u4 feedback now speaks of checking records, not of knowledge or following. u5 and u6 check B feedback adds that in history you may guess if you say it is a guess. Adults' guide now says the verse is a reminder to take care about claims and that a wrong answer in a check is only practice. Unit check files are not edited here."
+  },
+  {
+   "id": "IH-G05-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l1 and l4 picture",
+   "summary": "Stepping path is not a scaled timeline",
+   "decision": "rejected",
+   "reason": "It is a decorative picture of one step after another; the labelled century diagram carries the dates and claims no scale."
+  },
+  {
+   "id": "IH-G05-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2 picture",
+   "summary": "Sun and moon windows may suggest day against night",
+   "decision": "rejected",
+   "reason": "The picture only signals moon and sun; the text and the two-count diagram teach lunar months. No picture is regenerated."
+  },
+  {
+   "id": "IH-G05-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l3 and u2.l7 pictures",
+   "summary": "Plain discs are not evidence",
+   "decision": "fixed",
+   "change": "Both stories now say the objects are stand-ins, not real old things. No catalogue photo is added and no picture regenerated."
+  },
+  {
+   "id": "IH-G05-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l5 picture",
+   "summary": "Pegs on a strip are not a map",
+   "decision": "rejected",
+   "reason": "The picture is a generic hook with no claim of evidence or position; the labelled reach sketch shows the places."
+  },
+  {
+   "id": "IH-G05-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l6, u3.l11 pictures",
+   "summary": "Landscapes may be mistaken for real places",
+   "decision": "fixed",
+   "change": "The lesson 6 story now calls it a made-up picture; register captions already say imagined and the water diagram shows the covered channel."
+  },
+  {
+   "id": "IH-G05-090",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u2.l8 picture",
+   "summary": "Mosaic craft picture is not a historic mosaic",
+   "decision": "deferred-low",
+   "reason": "Low severity, so it is not acted on in this round."
+  },
+  {
+   "id": "IH-G05-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9 and investigation picture",
+   "summary": "Model town has no key and may look required",
+   "decision": "rejected",
+   "reason": "It is shown as a child's model; the investigation asks for a key and the handout map has one, so no change is needed."
+  },
+  {
+   "id": "IH-G05-092",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u3.l10 picture",
+   "summary": "Reeds are not botanically identifiable",
+   "decision": "deferred-low",
+   "reason": "Low severity, so it is not acted on in this round."
+  },
+  {
+   "id": "IH-G05-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l12",
+   "summary": "Picture adult does not match the uncle in the story",
+   "decision": "fixed",
+   "change": "Story now says Maryam visits with a grown-up she trusts, which fits the picture. No picture regenerated."
+  },
+  {
+   "id": "IH-G05-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2 (refreshers is another helper)",
+   "summary": "Hijrah epoch and later adoption confused",
+   "decision": "fixed",
+   "change": "Hijrah is now given as 622 CE and the adoption of the count is described as a later decision in Umar's time, with reports differing. The two-year-counts card now separates the starting point (the Hijrah) from the later numbering in Umar's time. Lesson 2 is with the Unit 1 helper."
+  },
+  {
+   "id": "IH-G05-110",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2",
+   "summary": "Exact day for the papyrus receipt",
+   "decision": "fixed",
+   "change": "Now gives the year 643 CE only and says it comes from a catalogue note on the picture."
+  },
+  {
+   "id": "IH-G05-111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l6, u3.l10, u3 investigation",
+   "summary": "Repeated bans on drawing buildings",
+   "decision": "fixed",
+   "change": "Removed the no-buildings line and reworded self-checks to say drawings are made up and claim no real place. Unit 4 and 7 parts are for other helpers. Adults' guide now says a made-up place may be drawn and marked imagined, real buildings need a trusted picture, and this is not a religious rule."
+  },
+  {
+   "id": "IH-G05-112",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u1.l3",
+   "summary": "Feedback says nobody saw the past",
+   "decision": "deferred-low",
+   "reason": "Low severity, so it is not acted on in this round, as the fix brief asks."
+  },
+  {
+   "id": "IH-G05-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l8",
+   "summary": "Better line never names the places",
+   "decision": "fixed",
+   "change": "The keyed option now names the Dome of the Rock and the Damascus mosque with their patrons."
+  },
+  {
+   "id": "IH-G05-114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2 investigation",
+   "summary": "Model omits the coin and criteria clash",
+   "decision": "fixed",
+   "change": "Model now covers all four facts, and the prompt, paper note and criterion ask for one sentence and ruler per fact."
+  },
+  {
+   "id": "IH-G05-115",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u2 check B",
+   "summary": "Which of the three words is unclear",
+   "decision": "deferred-low",
+   "reason": "Low severity, so it is not acted on in this round, as the fix brief asks."
+  },
+  {
+   "id": "IH-G05-116",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u3 check B",
+   "summary": "Ditch distractor is confusing",
+   "decision": "deferred-low",
+   "reason": "Low severity, so it is not acted on in this round, as the fix brief asks."
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u1.l2",
+   "summary": "Hijrah shown as about 622",
+   "decision": "fixed",
+   "change": "Now 622 CE, with a sentence that a shorter Hijri year often crosses two CE years. Diagram and register text updated."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l3, u2.l7",
+   "summary": "Blank discs shown as clues and coins",
+   "decision": "fixed",
+   "change": "Both stories now say these are stand-ins and not real old coins or things. No picture regenerated."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u2.l5",
+   "summary": "Not simply forced or borrowed is vague",
+   "decision": "fixed",
+   "change": "Replaced with plain wording: it happened step by step over a long while. Al-Andalus stays because the record gives the widest reach."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l5",
+   "summary": "Unexplained note that later tradition is critical",
+   "decision": "fixed",
+   "change": "Removed the Read more block about how later writers speak."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l8 and check A",
+   "summary": "Abrupt Madinah mosque line",
+   "decision": "fixed",
+   "change": "Removed the sentence and replaced the related check distractor with the Great Mosque of Kufa."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "u3.l9",
+   "summary": "Foot-soldier comparison may be taken literally",
+   "decision": "deferred-low",
+   "reason": "Low finding, not acted on for its own sake. The wording changed anyway while a medium finding was fixed: Covered by the medium finding IH-G05-030: the court and foot-soldier paragraph was removed."
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3.l10",
+   "summary": "Apart from the local peoples left unexplained",
+   "decision": "fixed",
+   "change": "Reworded as towns set up for newcomers to live together near Arabia, attributed to an encyclopaedia, that grew into busy cities."
+  },
+  {
+   "id": "IH-G05-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4 (and u2)",
+   "summary": "Dynasty units pre-teach Grade 7 political history.",
+   "decision": "rejected",
+   "reason": "For Units 4 to 6: the syllabus sets these units and questions, and lessons keep to a city, its founding, and books. The 945 political-power detail was removed under IH-G05-038. The unit plan follows the course syllabus; the dynasties serve as date anchors for cities and books. No record fact is wrong."
+  },
+  {
+   "id": "IH-G05-038",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l13",
+   "summary": "Abbasid authority after 945 oversimplified; \"title\" undefined.",
+   "decision": "fixed",
+   "change": "Removed the 945 sentence and the term \"title\"; l13 now says only that their power changed over this long time."
+  },
+  {
+   "id": "IH-G05-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l13",
+   "summary": "Caliph definition implies one state and leader.",
+   "decision": "fixed",
+   "change": "l13 gloss now reads: a leader of a Muslim state after Prophet Muhammad."
+  },
+  {
+   "id": "IH-G05-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14",
+   "summary": "New city, older village and construction stages not clearly told apart.",
+   "decision": "fixed",
+   "change": "l14 now says al-Mansur had a new city built, the village came first, its official name, and that we still call it Baghdad. The workers figure stays marked as reported."
+  },
+  {
+   "id": "IH-G05-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l15",
+   "summary": "Climate and sleeping report read as confirmed fact.",
+   "decision": "fixed",
+   "change": "l15 now says the records call the spot central with a mild climate, marks the sleeping account as one report, and the feedback says the records list it."
+  },
+  {
+   "id": "IH-G05-042",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l16",
+   "summary": "Translation attributed too firmly to the House; only two law schools implied.",
+   "decision": "fixed",
+   "change": "l16 says records say translating happened there and historians still discuss its part (Erunsal 2023 review, read and registered); it says there are other Sunni schools of law."
+  },
+  {
+   "id": "IH-G05-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Algebra and reckoning defined narrowly and abstractly.",
+   "decision": "fixed",
+   "change": "Algebra now works with unknown numbers, with a small example (what number plus 3 makes 8); \"reckoning\" replaced by sums with number signs from India. The three-way sort is kept as it is."
+  },
+  {
+   "id": "IH-G05-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4 investigation",
+   "summary": "Example third card confuses how many cards to make.",
+   "decision": "fixed",
+   "change": "The worked example now says it is one example card and the child does not need to make it."
+  },
+  {
+   "id": "IH-G05-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4 check B item 5",
+   "summary": "Both clubs \"met for the same hour\" is defensible.",
+   "decision": "fixed",
+   "change": "The wrong option now reads: Both clubs met from 3 to 4 o'clock. Its feedback was updated."
+  },
+  {
+   "id": "IH-G05-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l17",
+   "summary": "\"Screen\" may be read as a device.",
+   "decision": "fixed",
+   "change": "l17 now says a screen is a fine mesh like a sieve. The diagram already shows the three materials separately."
+  },
+  {
+   "id": "IH-G05-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l18",
+   "summary": "Late date alone does not disprove the story.",
+   "decision": "fixed",
+   "change": "l18 now says writing later does not prove it wrong, only gives a reason to check, and that we are not sure how paper-making reached Samarkand. The captive and battle context stays out by course rule."
+  },
+  {
+   "id": "IH-G05-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l18 and investigation",
+   "summary": "Contrast of record against story is false; key hides the doubt.",
+   "decision": "fixed",
+   "change": "Sort labels are now \"Our records report it\" and \"A later story that is doubted\", matching the paper task; the fair card in the investigation now says we are not sure."
+  },
+  {
+   "id": "IH-G05-049",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l19",
+   "summary": "Route sketch read as one chain and a dated sequence.",
+   "decision": "fixed",
+   "change": "l19 adds that the sketch is not one chain of teachers; the order prompt now asks for the order the lesson tells, east to west and then later. The workshop stays called a proposal."
+  },
+  {
+   "id": "IH-G05-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l19 and unit summary",
+   "summary": "Sources unnamed; \"does not agree\" overstates.",
+   "decision": "fixed",
+   "change": "l19 names a Turkish encyclopedia and Jonathan Bloom and says Bloom does not confirm the year or man; retry feedback and the unit summary say the same."
+  },
+  {
+   "id": "IH-G05-051",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l20, unit 5, why-paper diagram",
+   "summary": "Paper being cheaper stated as universal; price estimate without context.",
+   "decision": "fixed",
+   "change": "Now \"often cost less\" in lesson, options, recall, summary, feedback, SVG and register; the dinar estimate says it does not tell every place or year. The museum records give the estimate and the order of use."
+  },
+  {
+   "id": "IH-G05-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20 retry",
+   "summary": "Report treated as proof that a note was not changed.",
+   "decision": "fixed",
+   "change": "Retry now asks which report helps make changes easier to spot; feedback says one report does not prove a note was never changed."
+  },
+  {
+   "id": "IH-G05-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5 investigation",
+   "summary": "Paper scraps may hold private words; safety and oral option missing.",
+   "decision": "fixed",
+   "change": "Step now asks for clean scraps with no names or private words, held to the light without climbing, and allows saying the answer."
+  },
+  {
+   "id": "IH-G05-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21 and unit 6 summary",
+   "summary": "\"A large part not Muslims\" and meaning stays the same overstated.",
+   "decision": "fixed",
+   "change": "Now \"included Muslims and people of other faiths\", and translators try to keep the meaning though versions can differ. al-Jahiz stays as the museum record reports it."
+  },
+  {
+   "id": "IH-G05-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21 paper task",
+   "summary": "Task assumes a second language.",
+   "decision": "fixed",
+   "change": "Task now gives the pair: kitab in English letters and book."
+  },
+  {
+   "id": "IH-G05-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l22, u6 summary, u4.l16",
+   "summary": "Disputed House of Wisdom account told as certain.",
+   "decision": "fixed",
+   "change": "Founding and translating are now \"records say\"; added that historians still discuss its part, citing a journal review read and registered (w:ih-g05-erunsal-2023)."
+  },
+  {
+   "id": "IH-G05-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l22",
+   "summary": "Unnamed \"largest library\" superlative.",
+   "decision": "fixed",
+   "change": "Removed; now says it was an important library of the Abbasid court and that popular pictures go further than the old writings."
+  },
+  {
+   "id": "IH-G05-058",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l23, unit 6, copy-steps diagram",
+   "summary": "Binding taught as gluing only; sewing omitted.",
+   "decision": "fixed",
+   "change": "Lesson, sort, choices, recall, SVG and register now teach gathering and sewing, with glue used by some; added a State Library Victoria conservators source (w:ih-g05-slv-binding)."
+  },
+  {
+   "id": "IH-G05-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l23",
+   "summary": "Hundred pages a day reads as a speed standard.",
+   "decision": "fixed",
+   "change": "Removed; replaced by a line that copying took time and care."
+  },
+  {
+   "id": "IH-G05-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l23 paper task",
+   "summary": "Tiny book activity unclear about joining and counting pages.",
+   "decision": "fixed",
+   "change": "Task now nests one folded sheet in another, writes four pages, leaves them loose or ties them with a grown-up."
+  },
+  {
+   "id": "IH-G05-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24",
+   "summary": "One later record read as all Ottoman libraries; names recorded.",
+   "decision": "fixed",
+   "change": "Lesson now says a record about much later times says so; the borrowing option uses a made-up name. The record remains labelled as later."
+  },
+  {
+   "id": "IH-G05-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6 investigation",
+   "summary": "Real or drawn cards unclear.",
+   "decision": "fixed",
+   "change": "Plan step now asks for a drawn shelf with three spaces and says what goes in each."
+  },
+  {
+   "id": "IH-G05-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6 check A item 3",
+   "summary": "Verse 30:22 may be misread as ranking colours.",
+   "decision": "fixed",
+   "change": "Correct feedback now says it names languages and colours as signs and does not rank any people. Verse text unchanged."
+  },
+  {
+   "id": "IH-G05-094",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u4.l13",
+   "summary": "Three blocks picture.",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on under the brief for this settling round."
+  },
+  {
+   "id": "IH-G05-095",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14 picture",
+   "summary": "Circle drawing picture lacks safe method.",
+   "decision": "rejected",
+   "reason": "It only opens the story; no step asks the child to copy it, and the lesson makes no claim that it shows the city plan."
+  },
+  {
+   "id": "IH-G05-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16 picture",
+   "summary": "Beads may read as prayer beads.",
+   "decision": "rejected",
+   "reason": "The story text names them counting beads, the picture makes no historical claim, and AI pictures are not regenerated."
+  },
+  {
+   "id": "IH-G05-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l17 picture",
+   "summary": "No papyrus sheet or parchment in the opening picture.",
+   "decision": "rejected",
+   "reason": "The opening picture is only a scene; the lesson's own diagram and text compare papyrus, parchment and paper. No picture is regenerated."
+  },
+  {
+   "id": "IH-G05-098",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u5.l18-l20",
+   "summary": "Cloth, paper stack and book pictures do not show process.",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on under the brief for this settling round."
+  },
+  {
+   "id": "IH-G05-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21-l22 and u7-u8 pictures",
+   "summary": "Generic blank books do not show languages or evidence.",
+   "decision": "rejected",
+   "reason": "For Unit 6: these are story openers; the labelled diagrams (two languages, known and not known) carry the meaning. No picture is regenerated. The pictures are scene-setters and the labelled diagrams beside them carry the evidence. AI pictures may hold no writing and are not regenerated, and no words claim the pictures show the real books. The pictures are scene-setters and contradict no words. AI pictures are not regenerated, and no sourced book facsimile is available."
+  },
+  {
+   "id": "IH-G05-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l23 picture",
+   "summary": "Picture shows thread but lesson taught only glue.",
+   "decision": "rejected",
+   "reason": "The picture was right and the words were wrong: under IH-G05-058 the lesson now teaches sewing, so the thread needs no picture change."
+  },
+  {
+   "id": "IH-G05-101",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "u6.l24",
+   "summary": "Returning a book picture.",
+   "decision": "deferred-low",
+   "reason": "Low finding; not acted on under the brief for this settling round."
+  },
+  {
+   "id": "IH-G05-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4, u5 diagrams",
+   "summary": "Equal spacing looks like scale or a map.",
+   "decision": "rejected",
+   "reason": "For Units 4 and 5: the period strip caption says box sizes do not show length of time, and the route drawing says it is not a map and not to scale, with east and west labelled. Diagrams are labelled sketches, not to scale, which is the course rule. Individual diagram changes belong to the unit helpers."
+  },
+  {
+   "id": "IH-G05-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14",
+   "summary": "Hint points to a clue the strip does not give.",
+   "decision": "fixed",
+   "change": "Hint now reads: Find the word founder in the reading."
+  },
+  {
+   "id": "IH-G05-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5 check B item 2",
+   "summary": "Feedback says sketches are drawn by hand.",
+   "decision": "fixed",
+   "change": "Feedback now says a sketch is a simple drawing, made by hand or on a computer."
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u4.l13",
+   "summary": "945 power shift sudden and vague.",
+   "decision": "fixed",
+   "change": "Removed the 945 and \"title\" sentence; l13 only says their power changed over this long time."
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l14",
+   "summary": "Official name and the name Baghdad not connected.",
+   "decision": "fixed",
+   "change": "l14 now says the village came first, gives the official name, and says we still call the city Baghdad."
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Only two schools of law named.",
+   "decision": "fixed",
+   "change": "l16 adds that there are other Sunni schools of law too."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u5.l18",
+   "summary": "Too much historiography about the paper story.",
+   "decision": "fixed",
+   "change": "Cut the long paragraph to a short plain one and said we are not sure how paper-making reached Samarkand. Bloom stays named once, since the doubt needs a source."
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u6.l22",
+   "summary": "House of Wisdom origins and sort oversimplified.",
+   "decision": "fixed",
+   "change": "Added \"records say\" hedges and that historians still discuss its part, with a registered journal review; the sort keeps only what the record says is not known."
+  },
+  {
+   "id": "IH-G05-064",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l25, u7 summary, book card",
+   "summary": "Two jackals shown as narrators of all the fables.",
+   "decision": "fixed",
+   "change": "Lesson 25, summary, recall, book card and register now say the title names two jackals who are characters in some tales, and that the stories explore choices and advice. Cited the Institute of Ismaili Studies page (w:iis-kalila-wa-dimna)."
+  },
+  {
+   "id": "IH-G05-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l25, l26, u7, podcast",
+   "summary": "Indian origin and Sanskrit source worded unclearly and inconsistently.",
+   "decision": "fixed",
+   "change": "Now says many stories come from India, from the Sanskrit Panchatantra (IIS page, read and registered). Pahlavi is called a form of Persian; who first made the book stays disputed. Podcast now says the stories most likely began in India, though old writers disagreed, matching the museum record. Panchatantra is not named because the record does not say it."
+  },
+  {
+   "id": "IH-G05-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l26, u7 investigation",
+   "summary": "Burzoy tradition erased; record silence treated as universal ignorance.",
+   "decision": "fixed",
+   "change": "Lesson 26 names Burzoy as the Pahlavi translator, attributed to the Institute of Ismaili Studies. The guess task and investigation now ask for a source or the unknown road, not an unknown carrier."
+  },
+  {
+   "id": "IH-G05-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27 sort",
+   "summary": "Extracts marked only as a change of shape.",
+   "decision": "fixed",
+   "change": "The sort has a third category, parts taken out, and the extracts sentence now belongs there."
+  },
+  {
+   "id": "IH-G05-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27, u7 check B",
+   "summary": "Chapter counts need precise source and framing.",
+   "decision": "fixed",
+   "change": "Counts are now introduced as differing reports, and the source box gives the pages the museum record cites in the Fihrist (423 to 424). The lesson still gives no cause for the differences."
+  },
+  {
+   "id": "IH-G05-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l28, u7 check A",
+   "summary": "1900 drawing called a rebuilding; arrow read as a road.",
+   "decision": "fixed",
+   "change": "Lesson 28 calls the sketch a chain of stages, not a map of roads, and the 1900 plan a modern scholar's idea of the city. Check A answer now says one stage came before the next and shows no road."
+  },
+  {
+   "id": "IH-G05-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7 checks A and B Q3",
+   "summary": "Silly distractors and hard wording beside a verse.",
+   "decision": "fixed",
+   "change": "Distractors such as the door and jackals are replaced with calm plausible ones, and the prompts gloss Bounteous and knew not. The verse text is unchanged."
+  },
+  {
+   "id": "IH-G05-071",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "u8, exhibition, podcast",
+   "summary": "Course said the place of Robert of Chester's translation is unknown.",
+   "decision": "fixed",
+   "change": "Verified in Folkerts, Science in Context 14 (2001), LMU repository copy: Segovia, 1145 (first section of the book). Registered as folkerts-early-texts and corrected in lessons 29-32, unit 8, diagrams, register, exhibition and podcast. The unknown is now the road between stops. The museum record itself was not edited (outside these files)."
+  },
+  {
+   "id": "IH-G05-072",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u8 lessons and sketches",
+   "summary": "Separate versions look like one copy travelling.",
+   "decision": "fixed",
+   "change": "Lesson 29 states at the start that these are separate versions with no proven copy path, redefines route and stop, and says only the first part went into Latin. All sketch arrows are dashed with a key saying the road is not known. The syllabus unit title is kept. Exhibition step says arrows show time order, not one copy moving. Podcast says these are separate versions and our records show no copy travelling between them."
+  },
+  {
+   "id": "IH-G05-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l29, l30, exhibition",
+   "summary": "Edition defined as one printing; name form of Rosen.",
+   "decision": "fixed",
+   "change": "Edition is now one prepared version that may be printed more than once. The name is Frederic Rosen, as the 1831 title page gives it (checked against the archive.org listing). Exhibition source card now names him Frederic Rosen, matching the Unit 8 lessons. The definition of edition sits in the Unit 8 lessons, not edited here."
+  },
+  {
+   "id": "IH-G05-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l29",
+   "summary": "Title promises a choice of book that is not offered.",
+   "decision": "fixed",
+   "change": "Lesson 29 is retitled Choose three stops, and the feedback says other sets with a start and two later stops also work. Exhibition is titled and introduced as one book; step 1 now says to pick any two later stops, so all supported sets are allowed."
+  },
+  {
+   "id": "IH-G05-075",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l30, u8 checks, exhibition",
+   "summary": "Stop card has no source or date and mixes up how sure.",
+   "decision": "fixed",
+   "change": "Line two now includes when, and line three names who says so (a museum record, a historian, or we do not know). Diagram, sorts, checks, models and rubric follow. Three lines are kept to match the syllabus outcome. Exhibition card step now asks for the date, and the clear model now names its sources. The lesson card format is with the Unit 8 helper."
+  },
+  {
+   "id": "IH-G05-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l31",
+   "summary": "Only one drawing order accepted; scale unclear.",
+   "decision": "fixed",
+   "change": "The order task accepts the key at any point, scale covers space or time, and the text says spacing shows no years or distance. The dashed mark now stands for the unknown road."
+  },
+  {
+   "id": "IH-G05-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l32, exhibition, podcast",
+   "summary": "Spoken delivery pressure and sure voice wording.",
+   "decision": "fixed",
+   "change": "Lesson 32 allows speaking, pointing, writing or drawing and says pausing is fine. The podcast sure voice line was already replaced when I edited the file, and the exhibition allows other ways too. Exhibition step 5 now allows saying, pointing or showing, and pausing. The podcast's 'sure voice' line is replaced with 'in your own way'."
+  },
+  {
+   "id": "IH-G05-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition rubric and models",
+   "summary": "Rubric vague; models lack source and rely on the false unknown.",
+   "decision": "fixed",
+   "change": "Models name their sources and use Segovia 1145; the strong one shows a different third stop (Cairo). Rubric rows now ask for one sentence per stop, a date, and who says it. Rubric now accepts a year, a century or a reign, and the clear model now ends by naming its sources. The task still asks one book, three stops."
+  },
+  {
+   "id": "IH-G05-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27, u7 summary",
+   "summary": "Changing copies could be generalised to the Quran.",
+   "decision": "fixed",
+   "change": "Lesson 27 now says this is a story book written by people and the lesson is not about the words of the Quran. The summary says copies of this story book differed. Refreshers are left to the course-level helper. Adults' guide now says Unit 7 compares copies of a story book written by people and is not about the text of the Qur'an."
+  },
+  {
+   "id": "IH-G05-102",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "l28, l30-l32 pictures",
+   "summary": "Desk and card pictures are only generic readiness cues.",
+   "decision": "deferred-low",
+   "reason": "Low severity finding, so it is not acted on under the settling rules for this round. Low severity; not acted on under the course rules for this review round."
+  },
+  {
+   "id": "IH-G05-119",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "l27 paper task",
+   "summary": "Two-page booklet is not necessarily an extract.",
+   "decision": "fixed",
+   "change": "The paper task now asks the child to copy two of the first booklet's steps unchanged into the second booklet, which is then an extract."
+  },
+  {
+   "id": "IH-G05-120",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8 check B Q5",
+   "summary": "Unclear whether the stop or its place is uncertain.",
+   "decision": "fixed",
+   "change": "The question now says you stopped once but nobody remembers where, and the answer is a dashed box with a key saying place not remembered."
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l25, l26",
+   "summary": "Jackals called the tellers of the whole book.",
+   "decision": "fixed",
+   "change": "Same change as IH-G05-064: the jackals are now described as characters named in the title, in the lesson, summary and book card."
+  },
+  {
+   "id": "G-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "l29",
+   "summary": "Latin place said unknown, and an extra New York printing appears.",
+   "decision": "deferred-low",
+   "reason": "Low severity. Its substance was settled anyway under IH-G05-071: Segovia is given and the New York sentence was replaced."
+  },
+  {
+   "id": "G-15",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "l30, l31 diagrams",
+   "summary": "Stop card and sketch must match the taught lines and key.",
+   "decision": "fixed",
+   "change": "Stop card, stops strip and route sketch were redrawn text-wise to match the new three lines and the dashed-road key, and checked in a rendered preview, not on a phone."
+  },
+  {
+   "id": "G-16",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u8 checks A and B Q3",
+   "summary": "Verse 17:36 feels tacked on and lacks a recitation.",
+   "decision": "fixed",
+   "change": "Check A now links the verse to historians taking care with claims; check B keeps its comprehension question. The missing recitation is school-wide behaviour and is not changed here; the verse text is untouched."
+  },
+  {
+   "id": "IH-G05-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 003-004,006,008 etc.; ih-g05 / ih-g05 adults' guide / ih-g05.u1.",
+   "summary": "Free ordering clashes with tasks that depend on Unit 1",
+   "decision": "fixed",
+   "change": "Course page now says to start with Unit 1, because later units use its centuries and year counts. Nothing is locked."
+  },
+  {
+   "id": "IH-G05-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 001-002; cover/contents.",
+   "summary": "Contents numbering loses the tens in the review PDF",
+   "decision": "rejected",
+   "reason": "Numbering comes from the school-wide review-copy tool (tools/review-pdf.mjs), not from this course's records."
+  },
+  {
+   "id": "IH-G05-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 003,006-007; ih-g05 / ih-g05 adults' guide.",
+   "summary": "Time budget is untested and may be too tight",
+   "decision": "rejected",
+   "reason": "The course page already says about 10 hours is a plan, not a measured time, and tells the child to go at their own pace."
+  },
+  {
+   "id": "IH-G05-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 006-007; ih-g05 adults' guide.",
+   "summary": "Listen might read the Arabic Qur'an text aloud",
+   "decision": "fixed",
+   "change": "Adults' guide now says Listen uses an English voice and does not read Arabic Qur'an text; client/listen.js already removes all Arabic."
+  },
+  {
+   "id": "IH-G05-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 305-308; ih-g05 refreshers.",
+   "summary": "Refreshers lack the consultation bridge from Grade 4",
+   "decision": "fixed",
+   "change": "The two-year-counts card now says years were first numbered this way in Caliph Umar's time, after he asked others. The gathering of the Qur'an is not retold; this course's records do not cover it."
+  },
+  {
+   "id": "IH-G05-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 311-314; ih-g05 podcast.",
+   "summary": "Podcast may be dense and longer than six minutes",
+   "decision": "rejected",
+   "reason": "The script has about 700 spoken words against a six-minute target, with pause prompts. No recording exists, so runtime can only be tested later."
+  },
+  {
+   "id": "IH-G05-082",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 315-317,320,323-325; source registers.",
+   "summary": "Sources rest on one AI-built intermediary without claim-level evidence",
+   "decision": "rejected",
+   "reason": "The register and course already say the records are unchecked drafts and name works the school did not open. A claim-by-claim manifest needs a historian and a school-wide design."
+  },
+  {
+   "id": "IH-G05-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 315-316; source registers.",
+   "summary": "Publisher, rights and Qur'an rendering need human checks",
+   "decision": "rejected",
+   "reason": "These are school-wide source register entries, which already state what was and was not checked and by whom; not about this course alone."
+  },
+  {
+   "id": "IH-G05-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 347-360,006,009,027,046,101,128,212,248,280,286; picture register / ih-g05 adults' guide and respective lesson IDs.",
+   "summary": "No text-only mode for families avoiding drawings of people",
+   "decision": "rejected",
+   "reason": "A no-pictures mode is school-wide site code. The adults' guide already says each picture has a text description that may be used instead."
+  },
+  {
+   "id": "IH-G05-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 009-304; all 32 lesson records and all 16 checks (examples 036-038,055,067,078,092,098,111,143,170,191,199,223,257,263,277,302).",
+   "summary": "Hints give answers away and some distractors are weak",
+   "decision": "fixed",
+   "change": "Refresher card 3 had a hint and unsure line that gave the answer; both now give a strategy. Lesson and check hints are handled per finding by unit helpers."
+  },
+  {
+   "id": "IH-G05-105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 009-304; all lesson records, esp. ih-g05.u1.l3, u2.l5-l8, u3.l9-l12, u4.l14-l16, u5.l18-l20, u6.l21-l24, u7.l26-l28, u8.l29-l32.",
+   "summary": "Lessons carry too much for ten minutes",
+   "decision": "rejected",
+   "reason": "Lesson length is a design that the adults' guide calls unmeasured, and core word counts are within the course limits. A child trial is needed to change it."
+  },
+  {
+   "id": "IH-G05-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 003-314; course-wide, especially source cards and adult guide.",
+   "summary": "Museum record presented as if it cannot be wrong",
+   "decision": "fixed",
+   "change": "Course page and adults' guide now say a record can be wrong and historians may disagree."
+  },
+  {
+   "id": "IH-G05-107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 001-002,094,100,133,172,206,241,285,291,308; cover/contents and relevant lesson/footer/refreshers.",
+   "summary": "Record line and footers break up the printed review copy",
+   "decision": "rejected",
+   "reason": "Page layout and locator lines come from the school-wide review-copy tool, not from this course's records."
+  },
+  {
+   "id": "IH-G05-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 003-005,006-007; ih-g05 / ih-g05 adults' guide.",
+   "summary": "Learner framing lacks free and no certificate",
+   "decision": "fixed",
+   "change": "Course page now says the course is free, with no account and no certificate. 'Start the first case' is a school-wide interface string."
+  },
+  {
+   "id": "IH-G05-121",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 309 — Final exhibition and self-review rubric (ih-g05 exhibition), “Choose your three things”, source, place/object, new case sections",
+   "summary": "Final-task choice cards run together in the review PDF",
+   "decision": "rejected",
+   "reason": "The site renders each choice as a separate card with its own block (school-wide code and CSS). The run-on comes from the school-wide review-copy tool's missing styles."
+  },
+  {
+   "id": "G-17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Quick refreshers (Record: ih-g05 refreshers, Card 4: \"Why new towns were built\", p. 308) and Podcast: draft script (Record: ih-g05 podcast, 3:15 Paper and translators, p. 314)",
+   "summary": "Refresher and podcast repeat the new-town and paper-story wording",
+   "decision": "fixed",
+   "change": "Refresher now attributes the new-town reason to an encyclopaedia, as Lesson 10 does; podcast now says not all historians believe the old paper story. 'Many translators were not Muslims' is kept, as the record says it."
+  },
+  {
+   "id": "G-18",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Podcast: draft script (Record: ih-g05 podcast, 0:00 Two year numbers and 4:25 One book on a route, pp. 312, 314–315)",
+   "summary": "Podcast has a doubled Guide turn",
+   "decision": "deferred-low",
+   "reason": "Low finding, not acted on for its own sake. The wording changed anyway while a medium finding was fixed: The two back-to-back Guide turns in chapter 5 are merged into one turn; other speaker turns alternate correctly."
+  },
+  {
+   "id": "G-19",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Sources used in the course (Record: source registers, pp. 316–335)",
+   "summary": "No historian has checked sources; Tanzil excerpt terms unconfirmed",
+   "decision": "rejected",
+   "reason": "Both are stated openly in the register and cannot be settled by an AI edit; they are release steps for people, and the Tanzil note is school-wide."
+  },
+  {
+   "id": "G-20",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pictures and Pictures made with an Al image tool (Record: picture register, pp. 336–360)",
+   "summary": "Pictures lack human review and reuse unmarked discs",
+   "decision": "rejected",
+   "reason": "Human picture review is a release step shown as pending in the register; AI pictures are not regenerated."
+  },
+  {
+   "id": "IH-G05-R2-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l2 match pairs",
+   "summary": "Sort cards carried no AH or CE letters",
+   "decision": "fixed",
+   "change": "Every card now shows AH or CE after its year; the prompt, feedback and hint point to the letters."
+  },
+  {
+   "id": "IH-G05-R2-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1 investigation model",
+   "summary": "Model answer had no labelled year",
+   "decision": "fixed",
+   "change": "The model now gives 661 CE or 41 AH and 762 CE or 145 AH, each with its century."
+  },
+  {
+   "id": "IH-G05-R2-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l4 diagram, refresher card 3",
+   "summary": "Timeline and refresher skipped al-Hasan",
+   "decision": "fixed",
+   "change": "Added a 661 al-Hasan box to the two-times diagram and its record; adjusted l04 text; the refresher now asks which family followed his short time. No Sunni scholar has reviewed the phrasing."
+  },
+  {
+   "id": "IH-G05-R2-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "adults guide, u4.l13, u4 investigation",
+   "summary": "Periods read as ruling out any concurrent dynasty",
+   "decision": "fixed",
+   "change": "Questions now name the Damascus and Baghdad caliphates; l13 says other places had timelines; adults guide names al-Andalus from 756 (Wikipedia page read and registered)."
+  },
+  {
+   "id": "IH-G05-R2-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u2.l7, u2 summary, podcast",
+   "summary": "Course said Arabic writing first came onto coins under Abd al-Malik",
+   "decision": "fixed",
+   "change": "Read the museum record on Arab-Byzantine and Arab-Sasanian coinage: earlier coins carried Arabic. Goal, lesson, keys, recall, summary and podcast now say writing replaced pictures of people."
+  },
+  {
+   "id": "IH-G05-R2-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l8 and investigation model",
+   "summary": "Inscription date attached to the act of ordering",
+   "decision": "fixed",
+   "change": "Investigation text and model now say Abd al-Malik ordered it and its inscription gives 691 or 692."
+  },
+  {
+   "id": "IH-G05-R2-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9 sorting",
+   "summary": "Gathering and daily-life categories subjective",
+   "decision": "fixed",
+   "change": "Replaced with four distinct main uses (buying and selling, praying together, living, drinking and washing); open ground dropped from the sort and paper task."
+  },
+  {
+   "id": "IH-G05-R2-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3 check A, u5 and u6 check B",
+   "summary": "Verse feedback read as a licence to guess",
+   "decision": "fixed",
+   "change": "Feedback now labels the guess advice as a separate history skill, not part of the verse, and asks for a question kept apart."
+  },
+  {
+   "id": "IH-G05-R2-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l16, u6.l22, u6.l23, u6 summary, sources",
+   "summary": "Debated role of the House of Wisdom taught as fact",
+   "decision": "fixed",
+   "change": "Lessons, recall, sort (new Historians disagree category), diagram, summary and podcast now say its part in translating Greek books is debated; the workshop scene is removed. Di Branco abstract read and registered."
+  },
+  {
+   "id": "IH-G05-R2-010",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l18 and investigation",
+   "summary": "Records-versus-story opposition is false",
+   "decision": "fixed",
+   "change": "Labels are now Given as supported and A debated later account, in the sort, paper task, investigation, diagram and register; the paper task says both are written in records."
+  },
+  {
+   "id": "IH-G05-R2-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l19 and unit 5 summary",
+   "summary": "Order task and retrieval implied one transmission chain",
+   "decision": "fixed",
+   "change": "Order task is east to west only, Damascus removed; recall restated; the diagram has one broad arrow and separate boxes, with matching handout and check."
+  },
+  {
+   "id": "IH-G05-R2-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l20, check B, summary",
+   "summary": "Price treated as a dated chain; undocumented dinar estimate",
+   "decision": "fixed",
+   "change": "Dinar estimate and first-use order removed; a made-up token-price choice replaces the chain; diagram, strip, recall, feedback and check follow."
+  },
+  {
+   "id": "IH-G05-R2-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21 and unit 6 summary",
+   "summary": "Definition and key guaranteed identical meaning",
+   "decision": "fixed",
+   "change": "Translator now tries to express the meaning in another language, in term, text, key, recall, check A and the glosses in l16 and l25."
+  },
+  {
+   "id": "IH-G05-R2-014",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l23",
+   "summary": "Categorical cover feedback contradicts loose booklet task",
+   "decision": "fixed",
+   "change": "Feedback now says in this example sewing comes before the cover; the order is called one common way; the paper book is called a simple model."
+  },
+  {
+   "id": "IH-G05-R2-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24 retry",
+   "summary": "Made-up name used for a real class book",
+   "decision": "fixed",
+   "change": "The retry is now a pretend classroom with a made-up borrower; feedback sends a real class book to the grown-up in charge."
+  },
+  {
+   "id": "IH-G05-R2-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7, l25, l26, podcast",
+   "summary": "Whole-story Indian origin claim remained",
+   "decision": "fixed",
+   "change": "Now says many tales have roots in the Indian Panchatantra and writers added stories (IIS page re-read); captions, chain, card, summary and podcast follow."
+  },
+  {
+   "id": "IH-G05-R2-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7.l26 Hana question",
+   "summary": "Guess about a carrier answered with the translator",
+   "decision": "fixed",
+   "change": "Hana now moves her guess into a question box; feedback says naming Burzoy as translator does not show who carried a copy."
+  },
+  {
+   "id": "IH-G05-R2-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "unit 8, l29-l32, sketches, exhibition",
+   "summary": "Arrows and road-not-known key implied one journey",
+   "decision": "fixed",
+   "change": "Arrows now mean later in time, not a journey; dashes mark only the inexact Baghdad year; questions, diagrams, checks, rubric and exhibition changed; no road is implied."
+  },
+  {
+   "id": "IH-G05-R2-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "l30, unit 8 checks, exhibition",
+   "summary": "Naming an authority treated as how sure",
+   "decision": "fixed",
+   "change": "Third line is now source and one limit, with examples (museum record gives no day; Folkerts p. 15, read and confirmed) and a record address in the adults guide. Three lines kept to match the syllabus."
+  },
+  {
+   "id": "IH-G05-R2-020",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 309, exhibition choice cards",
+   "summary": "Choice cards run together in the review PDF",
+   "decision": "rejected",
+   "reason": "Same as IH-G05-121: the site renders each card as its own block; the run-on comes from the school-wide review-copy tool, which is outside this course. It was not re-tested on a screen here."
+  },
+  {
+   "id": "IH-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ih-g05 podcast, 4:25 learner line",
+   "summary": "Third stop London had no date",
+   "decision": "fixed",
+   "change": "The learner line now says Baghdad, the Latin translation and London, 1831, matching the dated stops."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

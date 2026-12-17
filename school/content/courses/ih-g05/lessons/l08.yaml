@@ -1,0 +1,134 @@
+id: ih-g05.u2.l8
+unit: ih-g05.u2
+number: 8
+slug: what-builders-made
+title: A dome and a mosque
+question: What did builders make in this time?
+outcome:
+  id: ih-g05.u2.o8
+  can: name one dome and one mosque from the Umayyad period and one fact about each
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g05/review-log.json" }
+terms:
+  - { id: dome, term: dome, plain: "a rounded roof, shaped like half a ball" }
+  - { id: mosaic, term: mosaic, plain: "a picture or pattern made from many small pieces set side by side" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: Small pieces, big walls
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Salma fits small coloured squares together on a table. She asks, "Could walls be covered like this?"
+      - type: figure
+        asset: ih-g05-pic-mosaic-tiles
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think many small coloured pieces can make?
+        options:
+          - { id: pattern, text: "A pattern on a wall or floor.", correct: true, feedback: "Yes. This is called a mosaic." }
+          - { id: water, text: "A river.", feedback: "Small pieces cannot make water." }
+          - { id: coin, text: "A single coin.", feedback: "A coin is one stamped piece of metal." }
+        unsure: "Think of fitting squares side by side."
+        hint: "What do many pieces make when you fit them together?"
+  - id: read
+    title: Two famous places
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Abd al-Malik ordered the building of the Dome of the Rock. It stands in the sacred compound in Jerusalem. Its long writing gives 72 AH, 691 or 692 CE. It has a *dome* inside two walkways with eight sides each.
+
+          It is richly decorated with *mosaic*, with no human figures. It is often called one of the oldest Islamic buildings still standing.
+
+          Al-Walid I had the Great Mosque of Damascus built. One source says it was begun about 706 and finished about 715 CE. It has a courtyard and a prayer hall with a dome. Its walls have marble and glass mosaic.
+
+          These two places are different from each other. Each has its own ruler, city and date. When you write about them, keep each fact with the right place. A short card with a ruler, a place and a date is a good start. Then add one thing you can say about it.
+      - type: gloss
+        term: dome
+      - type: gloss
+        term: mosaic
+      - type: figure
+        asset: ih-g05-u2-buildings
+      - type: text
+        text: |
+          We do not draw these real buildings from imagination. If you want to see them, look for real photographs with a grown-up you trust.
+      - type: example
+        title: A worked example
+        setup: "Write one card about the Great Mosque of Damascus."
+        moves:
+          - { label: Who, text: "Al-Walid I built it." }
+          - { label: When, text: "About 706 to 715 CE, one source says." }
+          - { label: One thing, text: "Its walls have marble and glass mosaic." }
+      - type: more
+        title: A record with a limit
+        source: "w:museum-records"
+        text: |
+          Scholars have discussed why the Dome of the Rock was built. They have not settled it.
+  - id: try
+    title: Which place?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: places
+        evidence: guided
+        prompt: Which place does each fact belong to?
+        categories:
+          - { id: rock, label: "Dome of the Rock" }
+          - { id: mosque, label: "Great Mosque of Damascus" }
+        items:
+          - { id: i1, text: "It is in Jerusalem.", category: rock, feedback: "The Dome of the Rock is in Jerusalem." }
+          - { id: i2, text: "Al-Walid I built it.", category: mosque, feedback: "He built the mosque in Damascus." }
+          - { id: i3, text: "It dates from 72 AH.", category: rock, feedback: "That year belongs to the Dome of the Rock." }
+          - { id: i4, text: "It has a courtyard and a prayer hall.", category: mosque, feedback: "The record lists these for the mosque." }
+          - { id: i5, text: "Abd al-Malik ordered it.", category: rock, feedback: "He ordered the Dome of the Rock." }
+        hint: "Link the city and the ruler to each place."
+      - type: choice
+        id: hedge
+        evidence: guided
+        prompt: How should we say when the Great Mosque was finished?
+        options:
+          - { id: one, text: "One source says about 715 CE.", correct: true, feedback: "Yes. This shows where the date comes from." }
+          - { id: sure, text: "Surely on one day in 700 CE.", feedback: "The lesson gives no day, and 700 is before 706." }
+          - { id: later, text: "In 900 CE.", feedback: "That is after the Umayyad period ended." }
+        unsure: "Which date in the lesson has the words one source?"
+        hint: "Look for words that show care."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Ali writes a guidebook line: "All Umayyad buildings were built by one ruler."
+      - type: choice
+        id: guide
+        evidence: independent
+        prompt: Which better line should Ali write?
+        options:
+          - { id: two, text: "Abd al-Malik ordered the Dome of the Rock. Al-Walid I had the Damascus mosque built.", correct: true, feedback: "Yes. Two rulers are named for two places." }
+          - { id: walid, text: "Al-Walid I ordered every Umayyad building.", feedback: "The Dome of the Rock was ordered by Abd al-Malik." }
+          - { id: nobody, text: "Nobody knows who built any of them.", feedback: "The records name rulers for both." }
+        reason:
+          prompt: Why is the better line fair?
+          options:
+            - { id: names, text: "It names the ruler for each place.", correct: true, feedback: "Yes. That is what the records say." }
+            - { id: short, text: "It is shorter than the first line.", feedback: "Short is nice, but truth matters more." }
+            - { id: draw, text: "It draws the buildings from memory.", feedback: "It does not draw anything. It names rulers." }
+        unsure: "Who is linked with each place?"
+        hint: "Think of two rulers and two places."
+        retry:
+          prompt: "Another one. A card says the Dome of the Rock shows people in its mosaic. What is right?"
+          options:
+            - { id: none, text: "Its mosaic has no human figures.", correct: true, feedback: "Yes. The record says so." }
+            - { id: all, text: "It shows many people.", feedback: "The record says there are no human figures." }
+            - { id: plain, text: "It has no mosaic at all.", feedback: "It is richly decorated with mosaic." }
+recall:
+  - { id: ih-g05.u2.l8.r1, q: "Who ordered the Dome of the Rock?", a: "Abd al-Malik." }
+  - { id: ih-g05.u2.l8.r2, q: "Who built the Great Mosque of Damascus?", a: "Al-Walid I." }
+paper:
+  title: A mosaic pattern
+  text: |
+    Draw a square grid on paper. Colour small squares to make a pattern with no people or animals. Under it, write two facts: one about the Dome of the Rock and one about the Great Mosque.
