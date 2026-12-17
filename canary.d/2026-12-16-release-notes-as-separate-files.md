@@ -1,0 +1,6 @@
+### Changed
+- Release notes can now be written one file per change. A change adds a small file to the new folder `canary.d/` in place of a line at the top of `CANARY.md`, so two agents working at once never write to the same place. The changelog page (`/{lang}/changelog/`) shows these notes in the newest release from the first build after they land. One step, the fold (`npm run canary:fold`), moves them into `CANARY.md`, each under its subhead, and opens a new release block when a note asks for a version step. Writing straight into `CANARY.md` still works while the scripts that do so are moved over. The reason: 121 commits changed the same few lines of one file in the 24 hours before this change, and on 16 December 2026 the file held 71 repeated subheads (in 17 of its 29 release blocks) and 113 entries that appear more than once (`docs/delegation/canary-fragments-proposal.md`).
+- `npm run validate` now also checks every note in `canary.d/` (`npm run canary:check`), and a pull request is checked for its release note: it must add a note or change `CANARY.md`.
+
+### Tests
+- 14 new tests (`scripts/canary.test.ts`) hold the note format, the fold (entries land under the right subhead, nothing outside the block that is written changes by a byte, a version step opens one new block), the changelog page's view of waiting notes, and the command-line tool.

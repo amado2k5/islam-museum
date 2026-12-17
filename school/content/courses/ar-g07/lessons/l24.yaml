@@ -1,0 +1,129 @@
+id: ar-g07.u6.l24
+unit: ar-g07.u6
+number: 24
+slug: please-and-do-not-at-the-museum-door
+title: At the gallery door
+question: How do I say please, and do not?
+outcome:
+  id: ar-g07.u6.o4
+  can: choose polite words and a do-not form that fit one boy or one girl
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: polite, term: polite words, plain: "small words such as please and thank you that make a request kind" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, one gallery is closed for cleaning. Sami, a volunteer, sees a girl walking to the door. He wants to ask her, kindly, not to go in.
+      - type: words
+        title: Please, two ways
+        entries: [min-fadlika, min-fadliki]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One please is for a boy or man, one for a girl or woman. Which one should Sami use, and why might the spelling differ?"
+        options:
+          - { id: ki, text: "min faḍliki, because the word changes with the person asked.", correct: true, feedback: "Yes. The end changes from -ka to -ki for a girl or woman." }
+          - { id: ka, text: "min faḍlika, because Sami is a boy and the word follows him.", feedback: "The form follows the person asked, not the speaker." }
+          - { id: any, text: "Either one, since please is the same request for everyone.", feedback: "The meanings show one form for each kind of listener." }
+        unsure: "Read the meaning under each word. Who is it said to?"
+        hint: "Read the meaning next to each word."
+
+  - id: read
+    title: Polite words and do not
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: polite
+      - type: text
+        text: |
+          **Polite words.** To a boy or man, say {w:min-fadlika} or {w:law-samahta}. To a girl or woman, say {w:min-fadliki} or {w:law-samahti}. {w:shukran} is thank you, and {w:afwan} is you are welcome or excuse me.
+
+          **Do not.** Put *la* with the verb: {w:la-tadkhul} to a boy, {w:la-tadkhuli} to a girl. Look at the ending: -i for a girl, as in other commands.
+
+          The word *la* is small, but it changes the whole meaning: udkhulī asks her to enter, and lā tadkhulī asks her not to. So listen for *la* first, then look at the ending to see who is asked.
+      - type: words
+        title: Do not
+        entries: [la-tadkhul, la-tadkhuli, la-tajlis]
+      - type: example
+        title: A worked example
+        setup: "Sami asks a boy not to sit on a box."
+        moves:
+          - { label: Who is asked, text: "One boy." }
+          - { label: Say do not, text: "{w:la-tajlis}" }
+          - { label: Add please, text: "{w:min-fadlika}" }
+      - type: more
+        title: Where this comes from
+        text: "Do not with a verb is described in Thatcher's grammar. The polite words were written from general knowledge of Arabic by an AI. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: A call at the door
+    minutes: 3
+    blocks:
+      - type: case
+        id: door
+        evidence: guided
+        prompt: "Sami asks the girl not to enter. What might he say?"
+        branches:
+          - { id: good, label: "{w:la-tadkhuli}, then {w:min-fadliki}", outcome: "It fits. Both words are for a girl, and the please makes it kind." }
+          - { id: boy, label: "{w:la-tadkhul}, then {w:min-fadlika}", outcome: "The message is right, but both words are for a boy. Change the ending to -i and use fadliki." }
+          - { id: cmd, label: "{w:udkhuli}, then {w:min-fadliki}", outcome: "This asks her to enter. lā with a ta- form makes do not, and the verb changes shape too: udkhul, but lā tadkhul." }
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to put *la* in front of the command udkhul. Do not uses the verb that begins with ta-: *lā tadkhul*, not the entering command. Read the whole phrase from the list above.
+
+          The please forms here are for one person. This course gives no please form for a group, so keep them for one listener. The same is true of the do-not forms you have met: each speaks to one boy or one girl.
+
+          A kind voice matters too. The polite words help, and so does a calm tone. If you are not sure how a phrase sounds, ask a teacher or a fluent speaker to say it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a library, a wet seat has a card on it. A helper sees a man about to sit there.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which words ask the man, politely, not to sit?"
+        options:
+          - { id: ok, text: "{w:la-tajlis}, then {w:min-fadlika}", correct: true, feedback: "Yes. Do not sit, to a man, with his please." }
+          - { id: cmd, text: "{w:ijlis}, then {w:min-fadlika}", feedback: "This politely asks him to sit. Something is missing at the front." }
+          - { id: fem, text: "{w:la-tajlis}, then {w:min-fadliki}", feedback: "The do-not words fit a man, but fadliki is said to a woman." }
+        reason:
+          prompt: Why do those words fit?
+          options:
+            - { id: both, text: "La makes it do not, and fadlika is the please said to a man.", correct: true, feedback: "Yes. Each part matches the request and the person." }
+            - { id: polite, text: "Please turns any command into a request not to do the action.", feedback: "Please only makes a request kinder. La is what says do not." }
+            - { id: speaker, text: "The helper chooses the please that matches the helper.", feedback: "The please matches the person asked." }
+        unsure: "Which part says do not, and which part shows who is asked?"
+        hint: "Check for la, then check the please."
+        retry:
+          prompt: "Another one. A woman is about to go into a room that is closed. How do you ask her not to enter, politely?"
+          options:
+            - { id: ok, text: "{w:la-tadkhuli}, then {w:law-samahti}", correct: true, feedback: "Yes. Both parts are for a woman." }
+            - { id: m, text: "{w:la-tadkhul}, then {w:law-samahta}", feedback: "Both parts are the forms for a man." }
+            - { id: in, text: "{w:udkhuli}, then {w:law-samahti}", feedback: "This politely asks her to enter. The request needs la and the do-not verb." }
+
+recall:
+  - { id: ar-g07.u6.l24.r1, q: "What is please to a boy or man, and to a girl or woman?", a: "{w:min-fadlika} to a boy or man, {w:min-fadliki} to a girl or woman." }
+  - { id: ar-g07.u6.l24.r2, q: "How do you ask a girl not to enter?", a: "{w:la-tadkhuli}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four small cards: do not enter (boy), do not enter (girl), please (boy), please (girl). Write the Arabic words in Latin letters on each. Mix them, then pick the two cards you would use for a girl at a closed door.

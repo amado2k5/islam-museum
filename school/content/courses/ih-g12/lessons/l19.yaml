@@ -1,0 +1,155 @@
+id: ih-g12.u5.l19
+unit: ih-g12.u5
+number: 19
+slug: the-page-and-the-signal
+title: The page and the signal
+question: What does broadcasting add?
+outcome:
+  id: ih-g12.u5.o3
+  can: compare print and radio without claiming who listened or what they understood
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: broadcast, term: broadcast, plain: "to send sound or pictures out so that many receivers can pick them up" }
+  - { id: medium, term: medium, plain: "a way of carrying words to people, such as print or radio" }
+  - { id: reach, term: reach, plain: "who actually receives something" }
+sources: ["w:ih12-saudipedia-radio", "w:ih12-saudipedia-printing"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sara and Yusuf are planning one exhibition wall. Sara wants a printed page. Yusuf wants a radio. "The radio is better," he says, "because it reaches everyone." Sara asks him how he knows.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can radio do that a printed page cannot do by itself?
+        options:
+          - id: sound
+            text: Carry a voice to listeners far from the speaker.
+            correct: true
+            feedback: "Yes. A broadcast carries sound. Who actually listens is a separate question."
+          - id: everyone
+            text: Make sure that every person in a land hears it.
+            feedback: "A signal can be sent out without anyone switching on."
+          - id: keep
+            text: Stay on a shelf to be checked again next week.
+            feedback: "That is closer to what a printed page does."
+        unsure: "Think of what leaves a station, and what a listener needs."
+        hint: "Ask what kind of thing each one carries."
+
+  - id: read
+    title: Read the dates
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, Saudi radio began broadcasting from Jeddah in 1949. A Qur'an radio developed from Riyadh from 1972.
+
+          Saudipedia also says that a complex for printing the Qur'an opened in Madinah in 1984.
+      - type: gloss
+        term: broadcast
+      - type: gloss
+        term: medium
+      - type: gloss
+        term: reach
+      - type: compare
+        title: Two ways of carrying words
+        columns: [Printed copy, Radio broadcast]
+        rows:
+          - { label: What it carries, cells: ["Written words", "Sound"] }
+          - { label: Can you go back to it, cells: ["Yes, if you keep the copy", "Not unless it is repeated or recorded"] }
+          - { label: What a count shows, cells: ["Copies made", "Not given in these facts"] }
+      - type: text
+        text: |
+          The table describes the two kinds of medium in general. It is not a finding about Saudi listeners or readers. The dates give a start, not an audience: neither fact says how far the signal travelled, how many sets were switched on, or what people understood.
+
+          Note also the order. Saudi radio begins before the complex opens. That does not show that radio came before print: these dates are about particular institutions only. A comparison of media is strongest when it says what each can do and then asks, separately, what people actually did with it.
+      - type: example
+        title: A worked example
+        setup: "Turn \"Radio spread the Qur'an to all\" into a fair label."
+        moves:
+          - { label: Dated fact, text: "A Qur'an radio developed from Riyadh from 1972." }
+          - { label: Not shown, text: "Who heard it, or how often." }
+          - { label: Label, text: "From 1972 a Qur'an radio developed from Riyadh (Saudipedia). Its audience is not given here." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-saudipedia-radio"
+        text: "Saudipedia, \"Timeline of the development of Saudi radio\", read on 16 December 2026. The address is in the course's source list."
+      - type: more
+        title: The printing date
+        source: "w:ih12-saudipedia-printing"
+        text: "Saudipedia, \"King Fahd Glorious Quran Printing Complex\", read on 16 December 2026."
+
+  - id: try
+    title: Sort what each shows
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-media
+        evidence: guided
+        prompt: "Use only the dates above. Which sentences are dated facts, and which are claims about an audience?"
+        categories:
+          - { id: dated, label: A dated fact we have }
+          - { id: audience, label: A claim about an audience }
+        items:
+          - { id: jeddah, text: Saudi radio began broadcasting from Jeddah in 1949., category: dated, feedback: "A start date for broadcasting, on the page." }
+          - { id: quran, text: A Qur'an radio developed from Riyadh from 1972., category: dated, feedback: "A dated development, on the page." }
+          - { id: villages, text: Most villages could now hear recitation daily., category: audience, feedback: "It speaks of who received what and how often. Nothing gives that." }
+          - { id: prefer, text: Listeners came to prefer hearing over reading., category: audience, feedback: "A preference is about people's minds and needs their own evidence." }
+        hint: "Ask whether the sentence is about a station or about listeners."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to say that a new medium *replaced* an older one. Nothing here shows that. The same person might read a copy and hear a broadcast. The strongest case for Yusuf is that a voice can reach someone who cannot read the page. That is a fair point about what radio *can* do. To say how often it did so, you would need listener evidence.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up record says: \"Valley Station began broadcasting lessons in 1970. A local press printed the lessons in 1975.\" What can you fairly say?"
+        options:
+          - id: both
+            text: By 1975 lessons had been broadcast and printed; audiences are not given.
+            correct: true
+            feedback: "Yes. It joins the two dated acts and keeps the audience open."
+          - id: replaced
+            text: Print took over from radio there once the lessons were in books.
+            feedback: "A later printing does not show that broadcasting stopped or lost listeners."
+          - id: wanted
+            text: Listeners asked for print because hearing once was not enough.
+            feedback: "The record gives no requests and no reasons."
+        reason:
+          prompt: Why is that the fair answer?
+          options:
+            - { id: gap, text: "The record dates two acts and says nothing of who received them.", correct: true, feedback: "Yes. The dates are facts about the makers." }
+            - { id: newer, text: "The newer medium is usually the one that people choose.", feedback: "That is a general guess, not something the record shows." }
+            - { id: radio, text: "Radio always reaches more people than any printed book.", feedback: "Nothing here compares numbers." }
+        unsure: "What did each maker do, and in which year? What is said about listeners or readers?"
+        hint: "Separate what the station and press did from what people did with it."
+        retry:
+          prompt: "Another one. A made-up record says a town's first radio station opened in 1960. What can you not tell from it?"
+          options:
+            - { id: heard, text: "How many people in the town listened to it.", correct: true, feedback: "Yes. An opening date is no audience figure." }
+            - { id: year, text: "The year in which the station opened.", feedback: "The record gives the year." }
+            - { id: kind, text: "That the opening was of a radio station.", feedback: "The record says so." }
+
+recall:
+  - { id: ih-g12.u5.l19.r1, q: "What happened in radio in 1949 and 1972, according to Saudipedia?", a: "In 1949 Saudi radio began broadcasting from Jeddah. From 1972 a Qur'an radio developed from Riyadh." }
+  - { id: ih-g12.u5.l19.r2, q: "What does a broadcast's start date not tell you?", a: "Who listened, how often or what they understood." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark 1949, 1972 and 1984, naming each event. Under each mark write one thing about its audience that the lesson does not know. Then say in two sentences what radio can do that a page cannot.

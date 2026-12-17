@@ -1,0 +1,91 @@
+# The companion episode for Islamic History 11: a script only. No audio exists, and the page says so.
+id: ih-g11.podcast
+episode: IH-G11-EN-01
+course_edition: "2026.12-ai.1"
+title: "A promise on paper"
+language: en
+target_minutes: 4
+question: What can a promise show, and what can it not?
+summary: |
+  A learner reads a promise made in 1830 and a report written in 1847. Two voices walk through a selection of the course in about four minutes: documents and later accounts, a second pair from India, people who translated and taught, and dates of independence.
+key_ideas:
+  - A document shows what was set down; a later account shows what one writer saw or judged.
+  - Match each claim to its source, place and date, and say what remains unknown.
+  - A date of independence marks a change; it does not tell the whole story.
+pause_questions:
+  - What does the 1830 promise not show?
+  - What would you check before repeating a later writer's judgement?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ih-g11.podcast.c1
+    start: "0:00"
+    title: A promise
+    action: Say what a promise can show.
+    lessons: [ih-g11.u1.l1]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic History 11, Promises, schools and new states. It lasts about four minutes and covers a selection of the course. The course teaches from within mainstream Sunni Islam. It tells hard history in a neutral voice and stops before today's politics.
+      - who: learner
+        text: I found a promise from 1830. It says religion and property would not be harmed. So that is what happened?
+      - who: guide
+        text: It is what was set down. It was the convention of capitulation of Algiers, on the fifth of July 1830, in 1246 of the Hijri calendar, converted. A promise shows what was agreed, not how it was kept.
+  - id: ih-g11.podcast.c2
+    start: "0:45"
+    title: A later report
+    action: Name the writer's position before repeating him.
+    lessons: [ih-g11.u2.l6, ih-g11.u2.l8]
+    lines:
+      - who: learner
+        text: Is there anything written later?
+      - who: guide
+        text: In 1847 Alexis de Tocqueville, a deputy who supported French rule, presented a commission's report to the French Chamber of Deputies. He wrote that France had taken over the revenues of charitable and teaching foundations, partly diverting them, let schools fall and scattered seminaries, and that Muslim society had become much more wretched and ignorant than before. He wrote about Algeria, not only the city, so it does not prove that each clause of 1830 was broken in Algiers. Pause. What would you still want to know?
+  - id: ih-g11.podcast.c3
+    start: "1:40"
+    title: A second pair
+    action: Separate a judgement from proof.
+    lessons: [ih-g11.u3.l9, ih-g11.u3.l10, ih-g11.u3.l11]
+    lines:
+      - who: guide
+        text: In India in 1858 a royal proclamation said that none would be molested for their faith, that all would have the equal and impartial protection of the law, and that subjects of any race or creed could be admitted to offices, so far as may be, for duties they were qualified for. In a letter of 1896, printed in his book of 1901, Dadabhai Naoroji wrote that pledges of equal citizenship had been flagrantly broken.
+      - who: learner
+        text: Then it was broken.
+      - who: guide
+        text: That is his judgement, and he was arguing a case. Evidence about who was actually appointed would be needed to test it.
+  - id: ih-g11.podcast.c4
+    start: "2:25"
+    title: Learning and teaching
+    action: Name one person and what they set up.
+    lessons: [ih-g11.u4.l13, ih-g11.u5.l17, ih-g11.u6.l22]
+    lines:
+      - who: learner
+        text: Did anyone respond by teaching?
+      - who: guide
+        text: Many people. Rifaa al-Tahtawi translated and worked with a newspaper in Egypt. Sir Sayyid Ahmad Khan set up a college at Aligarh in the 1870s. Ismail Gasprinsky promoted a new school method and a newspaper. Nana Asmau organised a network of women teachers, and Rokeya Sakhawat Hossain opened a girls' school in Calcutta.
+  - id: ih-g11.podcast.c5
+    start: "3:10"
+    title: Dates and a conclusion
+    action: Write one limited conclusion.
+    lessons: [ih-g11.u7.l26, ih-g11.u8.l31]
+    lines:
+      - who: guide
+        text: Some dates of independence are 1945 for Indonesia, 1951 for Libya, 1956 for Morocco, 1960 for Nigeria and 1962 for Algeria. A date marks a change and does not tell what life was like after it. Now write one conclusion about your own pair of sources that goes only as far as the evidence, and name its limit. Then keep it somewhere private. Thank you for listening.
+pronunciation:
+  - { term: Tocqueville, say: TOK-vil }
+  - { term: Naoroji, say: now-ROH-jee }
+  - { term: Tahtawi, say: tah-TAH-wee }
+prohibited:
+  - Do not add, remove or change any statement about what a source says.
+  - Do not add present-day politics.
+  - Do not use a voice that imitates a real person.
+sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847", "w:proclamation-1858", "w:naoroji-poverty-1901", "w:museum-records"]
+disclosure: This episode was written by an AI system and checked by other AI systems. No teacher, historian or scholar has reviewed it, and no recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }

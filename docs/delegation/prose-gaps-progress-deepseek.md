@@ -507,3 +507,7 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **13 Dec 2026, packet `deepseek-work-242` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
 - **13 Dec 2026, packet `deepseek-work-243` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
 - **16 Dec 2026, packet `deepseek-work-244` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.
+- **13 Dec 2026, packet `deepseek-work-245` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-246` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-247` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **16 Dec 2026, packet `deepseek-work-248` (2 building + 2 person pages, occupation refinement).** Persons use the primary occupation's Arabic job label; buildings fall back to the region.

@@ -1,0 +1,114 @@
+id: hd-g12.u3.l9
+unit: hd-g12.u3
+number: 9
+slug: two-lists-side-by-side
+title: Two lists side by side
+question: How do you compare two wordings without copying either?
+outcome:
+  id: hd-g12.u3.o9
+  can: set two versions of a report in a comparison table written in your own words, with a full reference for each
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: version, term: version, plain: "one form in which a teaching is reported, in a particular book and from a particular narrator" }
+  - { id: paraphrase, term: paraphrase, plain: "the content of a passage, restated in your own words and not put in quotation marks" }
+  - { id: comment, term: comment, plain: "what you yourself notice or ask about a passage, kept apart from what it says" }
+sources: ["h:muslim-55", "h:tirmidhi-1926"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia, an adult learner, wants to compare two versions of a report. Her first page is two long passages copied out in quotation marks, from a source that only summarised them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which problem with her page seems most serious?
+        options:
+          - { id: false, text: "The marks claim exact words that she never read.", correct: true, feedback: "Keep this guess. A summary cannot become a quotation by adding marks to it." }
+          - { id: long, text: "The two passages are too long to be read side by side.", feedback: "Length makes comparing harder, but look first at what the marks tell a reader." }
+          - { id: order, text: "The older collection should have been written first.", feedback: "Order can help a reader, but it does not change whether the page is honest." }
+        unsure: "What does a pair of quotation marks promise a reader?"
+        hint: "Ask what a reader would believe about where the words came from."
+  - id: read
+    title: Two reports
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: version
+      - type: source
+        ref: "h:muslim-55"
+        teach: "Sahih Muslim, number 55, narrated by Tamim al-Dari: Prophet Muhammad said that religion is sincere good will. Asked to whom, he answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: source
+        ref: "h:tirmidhi-1926"
+        teach: "Jami al-Tirmidhi, number 1926, narrated by Abu Hurayrah: religion is sincere good will, said three times. Asked to whom, he named Allah, His Book, the leaders of the Muslims and their people in general. This wording does not mention His Messenger. Al-Tirmidhi calls it fair and sound."
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: comment
+      - type: text
+        text: |
+          Both descriptions here are paraphrases by this school. A comparison table keeps them honest. Give each version its own column, with the collection, number and narrator at the top. Break the content into small rows. Write each cell in your own words, with no quotation marks. Keep your comments under the table, not inside it.
+
+          Say in the column how close you got to the source. If you read a description and not the book, write that at the foot of the table. The strongest objection to a table is that rows can make two versions look more alike than they are. So re-read each row and ask whether both cells really say it.
+  - id: model
+    title: Build the table
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own table of the two reports above, made from the school's descriptions."
+        moves:
+          - { label: Head each column, text: "Muslim 55, Tamim al-Dari. Tirmidhi 1926, Abu Hurayrah." }
+          - { label: One row per point, text: "Religion is good will: both. Said three times: stated for 1926; our description of 55 does not say." }
+          - { label: List the recipients, text: "Allah and His Book: both. His Messenger: 55 only. Leaders of the Muslims and their people: both." }
+          - { label: Comment apart, text: "My question: is the difference found in other versions too?" }
+      - type: figure
+        asset: hd-g12-u3-recipients
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: A learner's notes on the two reports. Is each line a paraphrase or the learner's comment?
+        categories:
+          - { id: para, label: Paraphrase }
+          - { id: com, label: Comment }
+        items:
+          - { id: a, text: "Tirmidhi 1926 names Allah, His Book, and the Muslims' leaders and people.", category: para, feedback: "It restates what the version contains." }
+          - { id: b, text: "I want to check whether another book has the same list.", category: com, feedback: "This is the learner's own plan." }
+          - { id: c, text: "In Muslim 55 a question is asked about who the good will is for.", category: para, feedback: "It restates part of the report." }
+          - { id: d, text: "The lists look close enough to me to study together.", category: com, feedback: "This is a judgement of the learner's own, about the two lists." }
+        hint: "Ask whether the line tells what the report holds or what the writer thinks."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          In a made-up reading circle, Sami has read only two short descriptions of one saying, in two notebooks. He wants to show the group how the two differ.
+      - type: choice
+        id: share
+        evidence: independent
+        prompt: Which plan keeps the comparison honest?
+        options:
+          - { id: table, text: "Two referenced columns in his own words, saying he read descriptions.", correct: true, feedback: "Yes. The reader can see what was compared and how close to the source he got." }
+          - { id: quote, text: "Each description in quotation marks, with its collection and number under it.", feedback: "A reference does not turn a description into the report's words." }
+          - { id: merge, text: "One paragraph that joins both into the fullest form of the saying.", feedback: "Joining them hides which point came from which version." }
+        unsure: "What could a listener check for each difference he shows?"
+        hint: "Ask whether each point can be traced to one version, and what was really read."
+        retry:
+          prompt: "Lina has read two summaries of a saying and is making one slide. Which plan is honest?"
+          options:
+            - { id: cols, text: "Two labelled columns of her paraphrases, each with its reference.", correct: true, feedback: "Yes. Each point stays with its own source and nothing is claimed as exact wording." }
+            - { id: best, text: "Only the longer summary on one slide, since it seems to hold both.", feedback: "A comparison needs both, and longer does not mean that it contains the other." }
+            - { id: marks, text: "Both summaries as quotations, so nobody thinks she wrote them.", feedback: "Naming the source shows where they came from. Marks would claim exact words." }
+
+recall:
+  - { id: hd-g12.u3.l9.r1, q: "What goes at the top of each column in a comparison table?", a: "The collection, the number and the narrator of that version." }
+  - { id: hd-g12.u3.l9.r2, q: "Why are the cells written without quotation marks?", a: "They are paraphrases. Quotation marks would claim the exact words of the report, which were not read or copied." }
+paper:
+  title: A table by hand
+  text: "Draw two columns. Head them Muslim 55 (Tamim al-Dari) and Tirmidhi 1926 (Abu Hurayrah). Make one row for each point in the two descriptions, write each cell from memory in your own words, then check against the lesson. Add one comment under the table."

@@ -1,0 +1,62 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: qr-g08.bridge.surah
+    title: "Where we are"
+    minutes: 2
+    idea: "**Al-Hujurat** is surah 49 of the Qur'an. It has 18 verses. This course reads verses 1 to 13: manners with the messenger, checking news, making peace, how to speak about people, and a verse to all people."
+    question:
+      id: surah
+      prompt: "Which verses does this course read closely?"
+      options:
+        - { id: first, text: "Verses 1 to 13 of al-Hujurat.", correct: true, feedback: "Yes. The first thirteen of its eighteen verses." }
+        - { id: all, text: "All eighteen verses of al-Hujurat.", feedback: "The surah has eighteen, but the course stops earlier." }
+        - { id: last, text: "Verses 14 to 18 of al-Hujurat.", feedback: "Those come after the part we read." }
+      unsure: "Think of the two numbers on the course."
+      hint: "Ask where the course starts and where it stops."
+    example: "Verse 13 begins by speaking to all people."
+    used_in: "Every unit."
+  - id: qr-g08.bridge.words
+    title: "Counting words"
+    minutes: 2
+    idea: "To point at one place, the course gives the verse number and the word number. Words are counted from 1 at the spaces of the printed Arabic, from the right. The small stop marks are not counted."
+    question:
+      id: count
+      prompt: "A line has a word, a small stop mark, and another word. How many words is that?"
+      options:
+        - { id: two, text: "Two, because a mark is not a word.", correct: true, feedback: "Yes. Marks are skipped when counting." }
+        - { id: three, text: "Three, because the mark takes a place.", feedback: "The mark guides a reader. It is not counted." }
+        - { id: one, text: "One, because the mark joins them.", feedback: "Each word is still counted on its own." }
+      unsure: "Is a stop mark a word?"
+      hint: "Ask what a reader would say aloud."
+    example: "Word 1 is the first word on the right."
+    used_in: "Units 1 to 8."
+  - id: qr-g08.bridge.marks
+    title: "Two small marks"
+    minutes: 2
+    idea: "Two small marks occur in these verses. One means you may stop, but continuing is preferred. The other means stopping and continuing are both allowed. Neither one orders you to stop."
+    question:
+      id: marks
+      prompt: "You meet the mark where continuing is preferred. What does it tell you?"
+      options:
+        - { id: may, text: "You may stop here, though carrying on is preferred.", correct: true, feedback: "Yes. It states a preference." }
+        - { id: must, text: "You must stop here before reading the next word.", feedback: "It does not order a stop." }
+        - { id: never, text: "You are not allowed to stop here at all.", feedback: "Stopping is still possible." }
+      unsure: "Is it a preference or an order?"
+      hint: "Ask how strong the word preferred is."
+    example: "In verse 9 the first mark, after word 7, is of this kind."
+    used_in: "Units 3 to 8."
+  - id: qr-g08.bridge.layers
+    title: "Verse, commentary, your idea"
+    minutes: 2
+    idea: "Keep three things apart: what **the verse** says in translation, what **a commentary** explains, and **your own idea** about using it. Say which is which."
+    question:
+      id: layers
+      prompt: "Someone says: I think this verse means I should check a message before I share it. Which layer is that?"
+      options:
+        - { id: own, text: "Their own idea about using the verse.", correct: true, feedback: "Yes. It starts with I think, and it applies the verse." }
+        - { id: verse, text: "The words of the verse as translated.", feedback: "The translation says nothing about messages." }
+        - { id: comm, text: "What a named commentary explains.", feedback: "No commentary is named here." }
+      unsure: "Who is speaking?"
+      hint: "Look for who the sentence belongs to."
+    example: "Ibn Kathir explains is a signal of the second layer."
+    used_in: "Units 2 and 4 to 8."

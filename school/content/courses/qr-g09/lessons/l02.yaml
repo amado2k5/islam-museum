@@ -1,0 +1,129 @@
+id: qr-g09.u1.l2
+unit: qr-g09.u1
+number: 2
+slug: the-dream-and-the-advice
+title: The dream and the advice
+question: What does Yusuf tell his father, and what is the advice?
+outcome:
+  id: qr-g09.u1.o2
+  can: retell Yusuf's dream and his father's advice from verses 12:4 and 12:5, and add nothing
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: vision, term: vision, plain: "Pickthall's word for what is seen in the dream" }
+  - { id: prostrate, term: prostrate, plain: "to bow right down to the ground" }
+  - { id: interpretation, term: interpretation, plain: "explaining what something means" }
+sources: ["q:12:4-6", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: News to share
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor, an invented pupil, has good news and wants to tell everyone at once. An adult she trusts asks her to think first about who hears it. In this lesson a son tells his father something, and the father gives advice.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you go: A boy tells his father about a surprising dream. What could a careful father do first?"
+        options:
+          - { id: advise, text: "Listen, then advise him about who to tell.", correct: true, feedback: "A good first guess. Check it against verse 5." }
+          - { id: spread, text: "Call the whole family together so that everyone can hear it.", feedback: "Possible in another story. Read verse 5 to see what this father says." }
+          - { id: ignore, text: "Say that dreams never matter.", feedback: "This father does not say that. Read verses 5 and 6." }
+        unsure: "Think about what a caring parent might weigh."
+        hint: "Ask who else might hear, and how they might feel."
+
+  - id: read
+    title: Read the three verses
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:4-6"
+        teach: |
+          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon prostrating themselves before him. His father tells him not to tell his brothers, or they may plot against him, and says that Satan is an open enemy to people. Verse 6 speaks of the Lord choosing him, teaching him the interpretation of events and completing His grace on him and on the family of Yaqub.
+      - type: text
+        text: |
+          Pickthall writes Joseph and Jacob. These are the Prophet Yusuf and his father, the Prophet Yaqub. Ibn Kathir takes verse 6 as the father's words to his son.
+      - type: words
+        entries: [ya-abati, ruyaka, tawil-6]
+      - type: gloss
+        term: vision
+      - type: gloss
+        term: prostrate
+      - type: gloss
+        term: interpretation
+      - type: text
+        text: |
+          The abridged English Ibn Kathir reports a saying of Ibn Abbas that the dreams of prophets are revelations from Allah. It also says scholars explain the eleven stars as the brothers, and the sun and moon as the father and mother. It adds that the father feared the brothers would envy Yusuf. These are commentary points, not words of verses 4 and 5.
+      - type: more
+        title: Where this comes from
+        text: "The commentary points in this lesson were read in the abridged English Ibn Kathir and are told here in the school's own words. No scholar has checked them."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: The father said the brothers hated Yusuf."
+        moves:
+          - { label: Look, text: "Verse 5 warns that they may plot. It does not use the word hate." }
+          - { label: Repair, text: "The father warned that the brothers might plot against him." }
+          - { label: Record, text: "Write 12:5 beside it." }
+
+  - id: try
+    title: Put the talk in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: talk
+        evidence: guided
+        prompt: Put the parts of verses 4 and 5 in order.
+        items:
+          - { id: dream, text: "Yusuf tells what he saw." }
+          - { id: warn, text: "The father says not to tell the brothers." }
+          - { id: reason, text: "The father gives the danger: they may plot." }
+          - { id: satan, text: "The father speaks of Satan as an open enemy." }
+        orders: [[dream, warn, reason, satan]]
+        why: "Verse 4 gives the dream. Verse 5 gives the advice, then the danger, then the words about Satan."
+        hint: "Read verse 5 from its first words to its last."
+
+  - id: repair
+    title: Care with advice
+    minutes: 3
+    blocks:
+      - type: safety
+        title: This is not a rule to hide hurt
+        text: |
+          In these verses a father protects his son. The advice is not a reason to hide being hurt or frightened. If anyone asks you to keep a secret that makes you feel unsafe, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
+      - type: text
+        text: |
+          The verses are about the Prophet Yusuf. Do not use them to decide what your own dreams mean. They also report only what was said. Verse 4 gives no reply from the father before the advice in verse 5, and it does not describe how either of them felt.
+
+  - id: transfer
+    title: A new retelling
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which retelling of verses 4 and 5 adds nothing?"
+        options:
+          - { id: keep, text: "Yusuf told of a dream, and his father warned him not to tell his brothers.", correct: true, feedback: "Yes. Both parts are in the verses." }
+          - { id: meaning, text: "Yusuf said the stars were his brothers, and his father agreed.", feedback: "Yusuf does not say this in verse 4. The meaning of the stars comes from commentary." }
+          - { id: done, text: "The father warned him after the brothers had made a plot.", feedback: "Verse 5 speaks of a plot that might happen, not one already made." }
+        unsure: "Check each part against verse 4 or verse 5."
+        hint: "Ask who says each thing, and when."
+        retry:
+          prompt: "Which sentence about verse 6 keeps to it?"
+          options:
+            - { id: keep, text: "It speaks of grace on Yusuf and on the family of Yaqub.", correct: true, feedback: "Yes. Both are named in the verse." }
+            - { id: only, text: "It says grace is for Yusuf alone.", feedback: "The verse also names the family of Yaqub." }
+            - { id: dream, text: "It lists what each of the eleven planets, the sun and the moon means.", feedback: "Verse 6 gives no such list." }
+
+recall:
+  - { id: qr-g09.u1.l2.r1, q: "What did Yusuf see in his dream, according to 12:4?", a: "Eleven planets, the sun and the moon, prostrating themselves before him." }
+  - { id: qr-g09.u1.l2.r2, q: "What advice does the father give in 12:5?", a: "Not to tell his brothers about the vision, or they may plot against him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. In the first write what Yusuf tells, with 12:4. In the second write the advice and its reason, with 12:5. Your words may differ from Pickthall's. Underline any claim the verse does not support, then remove it.

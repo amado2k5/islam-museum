@@ -1,0 +1,238 @@
+id: qr-g09.u4
+number: 4
+slug: unit-4
+title: In the prison
+question: What does Yusuf do with a question?
+intro: |
+  Two young men in the prison bring the Prophet Yusuf a question about their dreams. In this unit you follow what he does with it: what they ask, what he says first, what he asks them about worship, what he answers, and what is then forgotten.
+lessons: [qr-g09.u4.l13, qr-g09.u4.l14, qr-g09.u4.l15, qr-g09.u4.l16]
+likely_error: "The order of his speech does not matter."
+repair: "Compare verses 36, 37 and 41. The request comes first, the promise and words about faith next, and the meanings only after the question about worship."
+summary_points:
+  - "In 12:36 two young men tell two dreams and ask for their interpretation."
+  - "In 12:37-38 the Prophet Yusuf promises to tell them, says his Lord taught him, and speaks of his faith and forefathers."
+  - "In 12:39-40 he asks about many lords or the One, and says the names they worship have no sanction."
+  - "In 12:41-42 he answers, asks to be mentioned, and the request is forgotten."
+  - "An ordinary dream is not a prophet's knowledge: do not offer to read anyone's dreams."
+key_visual: qr-g09-u4-question-path
+handout:
+  title: Ask, say, answer
+  task: |
+    Fold a sheet into two columns. Head them "What was asked" and "What he did". In the left column write the request of 12:36. In the right column list, in order with verse numbers, what the Prophet Yusuf says in 12:37-42. Underline where he first answers the request.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u4.inv
+  title: A map of one question
+  minutes: 30
+  brief: "Make a two-column map of what was asked, what the Prophet Yusuf said first and what he answered. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: asked
+      title: What was asked
+      minutes: 8
+      blocks:
+        - type: verse
+          ref: "q:12:36"
+          marks:
+            - { words: [7, 8, 9, 10], label: "The first dream." }
+            - { words: [13, 14, 15, 16, 17, 18, 19, 20, 21], label: "The second dream." }
+            - { words: [22, 23], label: "The request." }
+        - type: teachback
+          id: ask
+          prompt: "Draw two columns. In the left, restate the two dreams and the request, with the reference."
+          model: |
+            12:36. One young man dreamed he was pressing wine. The other dreamed he carried bread on his head and birds ate from it. They asked for the interpretation.
+          criteria:
+            - "Both dreams are there."
+            - "The request is there."
+            - "No name, reason or feeling is added."
+    - id: first
+      title: What he said first
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:12:37"
+          teach: |
+            In our words: he will tell them the interpretation (Pickthall: before their food comes); his Lord taught him; he has shunned the religion of people who do not believe in Allah and reject the Hereafter.
+        - type: choice
+          id: first
+          evidence: guided
+          prompt: Which goes at the top of your right-hand column, before any meaning of a dream?
+          options:
+            - { id: promise, text: "A promise to tell them, and where his knowledge comes from.", correct: true, feedback: "Yes. Verse 37 begins this way." }
+            - { id: wine, text: "The meaning of the wine dream, followed by the meaning of the bread dream.", feedback: "That comes later, in verse 41." }
+            - { id: mention, text: "A request to be mentioned.", feedback: "That is in verse 42." }
+          unsure: "Look at the first lines of verse 37."
+          hint: "Ask which verse follows directly after the request."
+    - id: build
+      title: Finish the map
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: map
+          prompt: "Finish the right-hand column with verses 37 to 42 in order. Then write two sentences: why the order matters, and one thing the passage does not tell."
+          model: |
+            37: he promises to tell them and says his Lord taught him. 38: he followed the way of the prophets Ibrahim, Ishaq and Yaqub. 39-40: he asks about many lords or the One and gives reasons. 41: he gives the two answers. 42: he asks to be mentioned; it is forgotten. The order shows that the meanings come after his words about faith. The passage does not tell what the two men said in reply.
+          criteria:
+            - "Verses run in order from 37 to 42."
+            - "The answers are placed at 41, not earlier."
+            - "One gap in the passage is named without filling it."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate has drawn verse 41 straight after verse 36 to save space. What is lost?"
+          options:
+            - { id: order, text: "What he said before answering, and that it came first.", correct: true, feedback: "Yes. Verses 37 to 40 sit between the request and the answers." }
+            - { id: nothing, text: "Nothing, because the order of his speech does not matter.", feedback: "Skipping 37 to 40 hides what he did with the question." }
+            - { id: dreams, text: "Only the two dreams.", feedback: "The dreams are in verse 36, which the classmate kept." }
+          unsure: "Count the verses between 36 and 41."
+          hint: "Ask what stands between the request and the answer."
+          retry:
+            prompt: "Another classmate puts verse 42 before verse 41. What is wrong?"
+            options:
+              - { id: later, text: "The request follows the two answers.", correct: true, feedback: "Yes. Verse 41 answers, then verse 42 asks to be mentioned." }
+              - { id: fine, text: "Nothing: they can go either way.", feedback: "The verses give an order; keep it." }
+              - { id: first, text: "Verse 42 should come before verse 36.", feedback: "Verse 36 is where the two men first ask." }
+  product: "A two-column map of 12:36-42 with verse numbers, and two sentences about order and a gap."
+  self_check:
+    - "Every entry has its verse number."
+    - "The answers come after the words about faith and worship."
+    - "I did not add names, feelings or reasons."
+    - "I kept the verses apart from any commentary."
+  paper: "Draw two columns on one sheet. Write the request on the left and the speech on the right, one line for each verse. Draw an arrow from the request to the line where the answer comes."
+checks:
+  a:
+    id: qr-g09.u4.ca
+    title: Check A
+    items:
+      - id: qr-g09.u4.ca.1
+        goal: qr-g09.u4.o13
+        kind: recall
+        rationale: "Recall of the request from lesson 13."
+        type: choice
+        prompt: What do the two young men ask the Prophet Yusuf for in 12:36?
+        options:
+          - { id: meaning, text: "The interpretation of their dreams.", correct: true, feedback: "Yes. They ask him to announce it to them." }
+          - { id: free, text: "Help to get out of the prison.", feedback: "A request about being mentioned comes later, and it is his, not theirs." }
+          - { id: teach, text: "Lessons about how to worship.", feedback: "He speaks about worship, but that is not what they asked." }
+        unsure: "Which did they describe just before asking?"
+        hint: "Ask what the two had just told him."
+      - id: qr-g09.u4.ca.2
+        goal: qr-g09.u4.o15
+        kind: meaning
+        rationale: "Meaning of the sanction line, lesson 15."
+        type: choice
+        prompt: "In 12:40, what does it mean that Allah \"hath revealed no sanction\" for the names?"
+        options:
+          - { id: proof, text: "Nothing from Allah gives them authority.", correct: true, feedback: "Yes. A sanction is permission or proof." }
+          - { id: punish, text: "No punishment has been announced for them.", feedback: "\"Sanction\" here means authority or permission, not a penalty." }
+          - { id: unknown, text: "Nobody has heard the names before.", feedback: "The verse says they and their fathers gave the names." }
+        unsure: "Think of \"sanction\" as permission."
+        hint: "Ask what a name would need to be approved."
+      - id: qr-g09.u4.ca.3
+        goal: qr-g09.u4.o14
+        kind: source
+        show: "q:12:38"
+        rationale: "Reading whose way he followed, lesson 14."
+        type: choice
+        prompt: "In the verse shown, what does the Prophet Yusuf say he has followed?"
+        options:
+          - { id: fathers, text: "The religion of his forefathers.", correct: true, feedback: "Yes. The verse names Abraham, Isaac and Yaqub." }
+          - { id: prison, text: "The habits of the people in prison.", feedback: "The verse speaks of his fathers, not the people around him." }
+          - { id: many, text: "The way of most people.", feedback: "It says most men give not thanks, so that is not what he followed." }
+        unsure: "Find the word \"followed\"."
+        hint: "Ask whose names follow the word \"fathers\"."
+      - id: qr-g09.u4.ca.4
+        goal: qr-g09.u4.o16
+        kind: apply
+        rationale: "Ordering the answers and the request, lesson 16."
+        type: order
+        prompt: "Put these events of 12:41-42 in order."
+        items:
+          - { id: answers, text: "The two answers are given." }
+          - { id: ask, text: "He asks to be mentioned." }
+          - { id: forget, text: "The request is forgotten." }
+          - { id: stay, text: "He stays in prison." }
+        orders: [[answers, ask, forget, stay]]
+        why: "Verse 41 answers; verse 42 asks, reports the forgetting and then the stay."
+        hint: "Begin with the verse that uses \"one of you\"."
+      - id: qr-g09.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: order matters."
+        type: choice
+        prompt: "An invented story: a pupil asks a librarian for a book. She first explains the library rules, then gives the book. Which retelling keeps the order?"
+        options:
+          - { id: order, text: "The pupil asked, she explained the rules, then gave the book.", correct: true, feedback: "Yes. It keeps all three in sequence." }
+          - { id: short, text: "The pupil asked for the book and the librarian handed it over at once, with no rules.", feedback: "It drops the explanation that came in between." }
+          - { id: swap, text: "She explained the rules, then the pupil asked for a book.", feedback: "The request came first." }
+        unsure: "Say what happened first, next and last."
+        hint: "Ask what stands between the request and the book."
+  b:
+    id: qr-g09.u4.cb
+    title: Check B
+    items:
+      - id: qr-g09.u4.cb.1
+        goal: qr-g09.u4.o15
+        kind: recall
+        rationale: "Recall of the question about worship, lesson 15."
+        type: choice
+        prompt: Which two things does the Prophet Yusuf set side by side in 12:39?
+        options:
+          - { id: one, text: "Many different lords and Allah, the One.", correct: true, feedback: "Yes. That is his question." }
+          - { id: wine, text: "The wine dream and the bread dream.", feedback: "Those are the dreams, not the question about worship." }
+          - { id: free, text: "The one to be freed and the other man.", feedback: "That distinction comes in verse 41." }
+        unsure: "Think of the question about worship."
+        hint: "Recall the words of the question, not the dreams."
+      - id: qr-g09.u4.cb.2
+        goal: qr-g09.u4.o13
+        kind: meaning
+        rationale: "Meaning of interpretation, lesson 13."
+        type: choice
+        prompt: "In 12:36, what is an \"interpretation\" of a dream?"
+        options:
+          - { id: means, text: "An account of what it means.", correct: true, feedback: "Yes. They want to be told its meaning." }
+          - { id: again, text: "A second telling of the same dream.", feedback: "Retelling is not explaining." }
+          - { id: cause, text: "A judgment on whether the dream was pleasant.", feedback: "They ask what it means, not whether it was pleasant." }
+        unsure: "What would help after telling a dream?"
+        hint: "Ask what someone wants to know after describing a dream."
+      - id: qr-g09.u4.cb.3
+        goal: qr-g09.u4.o16
+        kind: source
+        show: "q:12:41"
+        rationale: "Reading the two answers without adding, lesson 16."
+        type: sort
+        prompt: "With the verse shown, is each statement in it or added?"
+        categories:
+          - { id: in, label: "In the verse" }
+          - { id: added, label: "Added" }
+        items:
+          - { id: pour, text: "One of them will pour wine for his master.", category: in, feedback: "The verse says this." }
+          - { id: names, text: "The verse names which man is which.", category: added, feedback: "It says \"one of you\" and \"the other\"." }
+          - { id: judged, text: "The matter they asked about is decided.", category: in, feedback: "The verse ends with this." }
+        hint: "Check each statement against the words shown."
+      - id: qr-g09.u4.cb.4
+        goal: qr-g09.u4.o14
+        kind: apply
+        rationale: "Applying what he says about his knowledge, lesson 14."
+        type: choice
+        prompt: "A pupil writes about 12:37: \"He says he learned this from other prisoners.\" Which correction fits the verse?"
+        options:
+          - { id: lord, text: "He says his Lord taught him.", correct: true, feedback: "Yes. The verse names his Lord as the source." }
+          - { id: self, text: "He says he taught himself.", feedback: "The verse says \"my Lord hath taught me\"." }
+          - { id: none, text: "He says nothing about where it comes from.", feedback: "Verse 37 does say where." }
+        unsure: "Find who did the teaching in verse 37."
+        hint: "Ask who the verse says did the teaching."
+      - id: qr-g09.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, using another order."
+        type: choice
+        prompt: "An invented note says a coach answered a question about a game only after talking about fair play. Why keep the order when retelling?"
+        options:
+          - { id: shows, text: "It shows what came before the answer.", correct: true, feedback: "Yes. Leaving it out changes what the listener learns about the speech." }
+          - { id: proof, text: "It proves the answer is correct.", feedback: "Order does not prove that an answer is right." }
+          - { id: none, text: "It does not matter, if the answer is the same.", feedback: "The answer may be the same, but the account of what happened changes." }
+        unsure: "What would a listener miss if the talk were dropped?"
+        hint: "Ask what a listener learns from where the talk stands."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

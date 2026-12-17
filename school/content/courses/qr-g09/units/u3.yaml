@@ -1,0 +1,229 @@
+id: qr-g09.u3
+number: 3
+slug: unit-3
+title: From the well to Egypt
+question: How does the surah move quickly through time and place?
+intro: |
+  Four verses, 12:19-22, take the Prophet Yusuf from a pit to Egypt and on to his prime. You put the events in order, separate a man's words from what the verse adds, and mark what the passage does not tell.
+lessons: [qr-g09.u3.l9, qr-g09.u3.l10, qr-g09.u3.l11, qr-g09.u3.l12]
+likely_error: "I can fill in ages, days and places so that the story is complete."
+repair: "Write only what the verses give. Where they give nothing, write that the passage does not say."
+summary_points:
+  - "In 12:19-20 a caravan comes, a youth is found, hidden and sold for a low price."
+  - "In 12:21 the man from Egypt speaks of receiving him well; the verse then goes on to Allah's purpose."
+  - "In 12:22 wisdom and knowledge are given when he reaches his prime."
+  - "A gap is marked \"not told here\". A commentary's point is named as the commentary's."
+key_visual: qr-g09-u3-road
+handout:
+  title: Mind the gap
+  task: |
+    Read 12:19-22. Draw a line with one mark for each event, and write the verse number beside each. Break the line where time or place jumps and write "not told here". Add no age, day or place that the verses do not give.
+  needs: Paper, a pen and the four verses.
+investigation:
+  id: qr-g09.u3.inv
+  title: A timeline with honest gaps
+  minutes: 30
+  brief: "Draw a timeline of 12:19-22 that shows both what is told and what is not. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: collect
+      title: Collect the events
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:12:19-21"
+          teach: |
+            A restatement in the school's words: a caravan finds a youth, he is hidden as goods to be sold and then sold, and the man from Egypt who bought him asks his wife to receive him well. The verse then speaks of Allah's purpose.
+        - type: order
+          id: first
+          evidence: guided
+          prompt: Put these four moments in the order the verses give them.
+          items:
+            - { id: sold, text: "He is sold." }
+            - { id: order, text: "The man speaks to his wife." }
+            - { id: caravan, text: "The caravan arrives." }
+            - { id: pail, text: "The pail is let down." }
+          orders: [[caravan, pail, sold, order]]
+          why: "Verse 19 gives the arrival and the pail, verse 20 the sale, verse 21 the man's words."
+          hint: "Go through the verses by number."
+    - id: draw
+      title: Draw the line
+      minutes: 12
+      blocks:
+        - type: source
+          ref: "q:12:22"
+          teach: |
+            In the school's words: when he reached his prime, Allah gave him wisdom and knowledge, and in this way Allah rewards those who do good.
+        - type: teachback
+          id: timeline
+          prompt: "Draw one timeline for 12:19-22 with verse numbers. Break it wherever time or place jumps and write \"not told here\" in each break. Under it, write two sentences about how the passage moves."
+          model: |
+            12:19, a caravan comes and a youth is found and hidden. 12:20, he is sold for a low price. Break: the journey is not told here. 12:21, in Egypt the man asks that he be received honourably. Break: the years between are not told here. 12:22, at his prime he is given wisdom and knowledge. The passage moves from scene to scene and passes over long stretches without describing them.
+          criteria:
+            - "Each event has its verse number."
+            - "At least the jump before verse 22 is marked."
+            - "No age, number of days or new place is added."
+    - id: test
+      title: Test your line
+      minutes: 8
+      blocks:
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate adds \"ten years later\" above your break before verse 22. What do you say?"
+          options:
+            - { id: out, text: "Remove the number; the verse says only \"his prime\".", correct: true, feedback: "Yes. A time has passed, but the passage gives no count." }
+            - { id: keep, text: "Keep it, because reaching his prime shows that about ten years must have passed.", feedback: "That time passed does not tell us how much." }
+            - { id: none, text: "Remove the break, because no time passed at all.", feedback: "Reaching his prime shows a later stage of life." }
+          unsure: "Which words in verse 22 speak about time?"
+          hint: "Compare the number with what the verse actually says."
+          retry:
+            prompt: "Another classmate writes \"a port city\" beside the sale. What do you say?"
+            options:
+              - { id: out, text: "The verses name no place for the sale, so leave it out.", correct: true, feedback: "Yes. Verse 20 tells of the sale without saying where." }
+              - { id: keep, text: "Keep it, because goods are often sold in ports.", feedback: "What often happens is not what this passage says." }
+              - { id: egypt, text: "Write \"a port city in Egypt\", since verse 21 names Egypt.", feedback: "Verse 21 tells where the buyer was from. It does not place a port or the sale." }
+  product: "One timeline with verse numbers and breaks marked \"not told here\", and two sentences about how the passage moves."
+  self_check:
+    - "Every event on my line has a verse number."
+    - "I marked the jumps instead of filling them."
+    - "I added no age, day count or place."
+    - "I kept any commentary point labelled and apart."
+  paper: "Use a long strip of paper. Write each event on it in order, and tear or leave a space where the passage says nothing."
+checks:
+  a:
+    id: qr-g09.u3.ca
+    title: Check A
+    items:
+      - id: qr-g09.u3.ca.1
+        goal: qr-g09.u3.o11
+        kind: recall
+        rationale: "Recall of the two gifts, lesson 11."
+        type: choice
+        prompt: "In 12:22, what two things are given to him when he reaches his prime?"
+        options:
+          - { id: wk, text: "Wisdom and knowledge.", correct: true, feedback: "Yes. These are the two gifts the verse names." }
+          - { id: wp, text: "Knowledge and power.", feedback: "Power in the land is not one of the two gifts in this verse." }
+          - { id: ws, text: "Wisdom and safety.", feedback: "The verse names wisdom, but its second gift is something else." }
+        unsure: "Both are to do with understanding."
+        hint: "Which two gifts does the verse join with \"and\"?"
+      - id: qr-g09.u3.ca.2
+        goal: qr-g09.u3.o12
+        kind: meaning
+        rationale: "Meaning of a time jump, lesson 12."
+        type: choice
+        prompt: "What does \"not told here\" mean on a timeline?"
+        options:
+          - { id: silent, text: "The passage being studied gives no detail for that part.", correct: true, feedback: "Yes. It is a statement about the passage." }
+          - { id: empty, text: "Nothing at all took place during that part of the life.", feedback: "Silence about a time is not the same as an empty time." }
+          - { id: secret, text: "The passage shows that this part of the life did not matter.", feedback: "The passage passes over it and makes no comment on its importance." }
+        unsure: "Is it a note about the life or about the passage?"
+        hint: "Ask what the words describe: what happened, or what was said."
+      - id: qr-g09.u3.ca.3
+        goal: qr-g09.u3.o10
+        kind: source
+        show: "q:12:21"
+        rationale: "Separating the man's words from what follows, lesson 10."
+        type: choice
+        prompt: "Read the verse. Which of these is part of what the man says?"
+        options:
+          - { id: son, text: "We may adopt him as a son.", correct: true, feedback: "Yes. He says this to his wife." }
+          - { id: land, text: "We established Yusuf in the land.", feedback: "This follows the man's words. \"We\" is Allah." }
+          - { id: know, text: "Most of mankind know not.", feedback: "This is the close of the verse, not the man's speech." }
+        unsure: "Find where his speech to his wife ends."
+        hint: "Ask where the word \"Thus\" falls."
+      - id: qr-g09.u3.ca.4
+        goal: qr-g09.u3.o9
+        kind: apply
+        rationale: "Ordering the events of the caravan verses, lesson 9."
+        type: order
+        prompt: "Order these events from 12:19-20."
+        items:
+          - { id: hid, text: "He is hidden, as goods to be sold." }
+          - { id: sent, text: "The waterdrawer is sent." }
+          - { id: sold, text: "He is sold." }
+          - { id: said, text: "A youth is announced." }
+        orders: [[sent, said, hid, sold]]
+        why: "The man is sent, finds a youth, he is hidden, and the sale follows in verse 20."
+        hint: "Ask which event each of the others depends on."
+      - id: qr-g09.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at inventing ages and places."
+        type: choice
+        prompt: "An invented family note says: \"Grandfather left the village as a boy. As a grown man he built a bridge.\" Which summary is careful?"
+        options:
+          - { id: gap, text: "He left as a boy and later built a bridge; the time between is not told.", correct: true, feedback: "Yes. It keeps both points and marks the gap." }
+          - { id: school, text: "He left as a boy, trained as a builder in a city, and built a bridge.", feedback: "The training and the city are not in the note." }
+          - { id: near, text: "He left as a boy and returned as a grown man to bridge his village.", feedback: "The note does not say where the bridge was or that he returned." }
+        unsure: "Underline the words of the note that each summary uses."
+        hint: "Look for any event or place that the note never gives."
+  b:
+    id: qr-g09.u3.cb
+    title: Check B
+    items:
+      - id: qr-g09.u3.cb.1
+        goal: qr-g09.u3.o9
+        kind: recall
+        rationale: "Recall of the sale, lesson 9."
+        type: choice
+        prompt: "How do the verses describe the price for which he is sold?"
+        options:
+          - { id: low, text: "Low, a number of silver coins.", correct: true, feedback: "Yes. Verse 20 says this and gives no exact count." }
+          - { id: gold, text: "Fair, a usual sum in silver.", feedback: "The verse speaks of silver, but it calls the price low." }
+          - { id: ten, text: "Exactly ten silver coins.", feedback: "The verse gives no exact number." }
+        unsure: "Think about how much they valued him."
+        hint: "Recall whether the verse counts the coins."
+      - id: qr-g09.u3.cb.2
+        goal: qr-g09.u3.o10
+        kind: meaning
+        rationale: "Meaning of the man's hope, lesson 10."
+        type: choice
+        prompt: "In 12:21, what does \"Perchance he may prove useful to us\" express?"
+        options:
+          - { id: hope, text: "A hope about what might happen.", correct: true, feedback: "Yes. \"Perchance\" means perhaps." }
+          - { id: fact, text: "A report of help already given.", feedback: "The man is looking ahead, not back." }
+          - { id: order, text: "A command given to Yusuf.", feedback: "He is speaking to his wife about Yusuf." }
+        unsure: "What does \"perchance\" do to the sentence?"
+        hint: "Ask whether the thing has happened yet."
+      - id: qr-g09.u3.cb.3
+        goal: qr-g09.u3.o12
+        kind: source
+        show: "q:12:20-21"
+        rationale: "Finding a jump in place, lesson 12."
+        type: choice
+        prompt: "Read the two verses. Which of these do they not tell?"
+        options:
+          - { id: road, text: "What happened on the way to Egypt.", correct: true, feedback: "Yes. The journey is not described." }
+          - { id: price, text: "Whether the price was low or high.", feedback: "Verse 20 says it was low." }
+          - { id: from, text: "Where the man who bought him was from.", feedback: "Verse 21 says he was of Egypt." }
+        unsure: "Try to find words in the verses for each answer."
+        hint: "Which one has no words you can point to?"
+      - id: qr-g09.u3.cb.4
+        goal: qr-g09.u3.o11
+        kind: apply
+        rationale: "Restating the closing line without adding, lesson 11."
+        type: choice
+        prompt: "A poster restates the end of 12:22. Which wording neither adds nor narrows?"
+        options:
+          - { id: good, text: "In this way Allah rewards those who do good.", correct: true, feedback: "Yes. It keeps the line its own size." }
+          - { id: once, text: "In this way Allah at once rewards each good deed.", feedback: "The verse gives no time and does not speak of each deed." }
+          - { id: only, text: "In this way Allah rewards prophets and no others.", feedback: "The verse speaks of the good. It sets no such limit." }
+        unsure: "Which wording brings in a word the verse does not have?"
+        hint: "Look for added times or limits."
+      - id: qr-g09.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at inventing details, in a new setting."
+        type: sort
+        prompt: "An invented log says: \"The seed was planted. The tree now shades the gate.\" Sort each sentence."
+        categories:
+          - { id: told, label: "The log tells it" }
+          - { id: not, label: "The log does not tell it" }
+        items:
+          - { id: a, text: "A seed was planted.", category: told, feedback: "The first sentence says so." }
+          - { id: b, text: "The tree shades the gate.", category: told, feedback: "The second sentence says so." }
+          - { id: c, text: "The tree took twenty years to grow.", category: not, feedback: "No number of years is given." }
+          - { id: d, text: "Someone watered it each week.", category: not, feedback: "Nothing is said about watering." }
+        hint: "Point to the words of the log for each sentence."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

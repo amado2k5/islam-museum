@@ -1,0 +1,146 @@
+id: qr-g08.u4.l13
+unit: qr-g08.u4
+number: 13
+slug: when-news-arrives
+title: When news arrives
+question: What should you do when news arrives?
+outcome:
+  id: qr-g08.u4.o1
+  can: say what verse 6 asks a believer to do with news before acting, and plan a safe way to check
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: verify, term: verify, plain: "find out whether something is true before you rely on it" }
+  - { id: wrongdoer, term: wrongdoer, plain: "here, the word for the verse's Arabic word fasiq, which scholars explain as a sinful or wicked person" }
+  - { id: source, term: source, plain: "the person or place that news first came from" }
+sources: ["q:49:6", "h:bukhari-6018", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A message before practice
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A message reaches a pupil: "Practice is cancelled. Tell everyone." The sender did not say who decided this. The pupil is about to pass it to the whole team.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you expect a careful pupil to do first?
+        options:
+          - { id: find, text: "Find out whether it is true before passing it on.", correct: true, feedback: "That is the habit this lesson builds. A message can sound sure and still be mistaken." }
+          - { id: send, text: "Send it on fast, so that no teammate makes a wasted trip.", feedback: "Wanting to help is kind. But if the message is mistaken, speed spreads the mistake. What could you do before sending?" }
+          - { id: many, text: "Wait until several teammates repeat it, then treat it as true.", feedback: "Several people may all be repeating one mistaken message. Where did it start?" }
+        unsure: "Think about what would happen if the message were mistaken."
+        hint: "Ask what the pupil knows about where the message started."
+
+  - id: read
+    title: What verse 6 asks
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse speaks to believers. It says that if a wrongdoer brings them news, they should verify it. The reason given is so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          The verse speaks of news brought by a wrongdoer. We use one idea here: check before you act. This does not mean that a friend who sends you news is a wrongdoer.
+      - type: gloss
+        term: verify
+      - type: gloss
+        term: wrongdoer
+      - type: text
+        text: |
+          Ibn Kathir explains that such news is to be checked so that a decision does not rest on it before anyone knows whether it is true.
+
+          The word "wrongdoer" means more than someone who gets things wrong. The course does not ask you to decide who is one.
+
+          How can you check safely? Look for the **source**. Ask someone who would really know. Until then, you can simply not pass the news on. A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should say what is good or stay silent. We use it here as a reason not to hurry.
+      - type: gloss
+        term: source
+      - type: more
+        title: The commentary
+        text: "Ibn Kathir explains the order to check in this way: the news is to be investigated so that its truth is made sure. This course reads the English abridgement and quotes nothing from it."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: The report
+        text: "The same report also speaks of not harming a neighbour and of being generous to a guest. We use only its words about speaking or staying silent."
+        source: "h:bukhari-6018"
+      - type: example
+        title: A worked example
+        setup: "A pupil hears that tomorrow's lesson has moved to another room."
+        moves:
+          - { label: Notice, text: "She has heard it from a classmate, who did not say where it came from." }
+          - { label: Check, text: "She asks the teacher, who would know about the room." }
+          - { label: Act, text: "Only then does she decide where to go and what to tell others." }
+
+  - id: try
+    title: Put the steps in order
+    minutes: 2
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Verse 6 asks for checking before acting. Put these three moments in that order.
+        items:
+          - { id: arrive, text: "A message says the club will not meet." }
+          - { id: check, text: "You ask the club leader whether that is true." }
+          - { id: act, text: "You decide whether to stay at home." }
+        orders:
+          - [arrive, check, act]
+        why: "The news comes first, the check comes next and the action comes last. Acting first would leave nothing for the check to change."
+        hint: "Ask which moment depends on the answer to another."
+
+  - id: repair
+    title: A tempting mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"My friend sent it, so I do not need to check it.\" What is a fair reply?"
+        options:
+          - { id: ask, text: "\"Trust your friend, and ask how they know.\"", correct: true, feedback: "Yes. A kind, honest person can pass on something mistaken." }
+          - { id: bad, text: "\"A friend who sends news without checking it is a wrongdoer.\"", feedback: "That judges your friend, which neither the lesson nor you can do from one message. Ask about the news, not the person's heart." }
+          - { id: fine, text: "\"Friends mean well, so their news is safe to act on.\"", feedback: "Meaning well does not make news true. Where did your friend get it?" }
+        unsure: "Can a person you trust be mistaken?"
+        hint: "Separate two things: whether your friend means well, and whether the news is true."
+      - type: safety
+        title: If someone may be in danger
+        text: "If news says that someone is being hurt or is in danger, tell a trusted adult straight away. You do not need to prove it first. Telling an adult is not the same as spreading it. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. You may report even one incident, without proof and without confronting anyone first."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil reads an unsigned note: \"The library is closed all week.\" He wants to return a book today. What should he do?"
+        options:
+          - { id: ask, text: "Ask the library staff before changing his plan.", correct: true, feedback: "Yes. The staff would know, and he checks before acting." }
+          - { id: skip, text: "Keep the book at home for the whole week, to be on the safe side.", feedback: "That already acts on the note. If it is mistaken, the book is late." }
+          - { id: tell, text: "Tell his class about the note so that they can decide.", feedback: "That spreads an unchecked note. Who would know the answer?" }
+        unsure: "Think about who decides when the library is open."
+        hint: "Ask who would really know."
+        reason:
+          prompt: "Why is that a good check?"
+          options:
+            - { id: know, text: "It goes to someone who is in a position to know.", correct: true, feedback: "Yes. A good check goes closer to the source." }
+            - { id: count, text: "It adds one more person who has read the note.", feedback: "Reading the note again adds nothing about whether it is true." }
+            - { id: blame, text: "It shows who wrote the note so he can be blamed.", feedback: "The aim is to find out what is true, not to blame someone." }
+        retry:
+          prompt: "A girl hears from a neighbour that the bus will not run tomorrow. She has to get to school. Which plan fits?"
+          options:
+            - { id: notice, text: "With an adult, find the bus company's notice.", correct: true, feedback: "Yes. She goes to the source before she changes anything." }
+            - { id: walk, text: "Plan to walk, and tell friends the bus is off.", feedback: "That acts on the news and spreads it before any check." }
+            - { id: again, text: "Ask the neighbour to say it again, more firmly.", feedback: "Saying it again does not show how anyone knows it." }
+
+recall:
+  - { id: qr-g08.u4.l13.r1, q: "What does verse 6 ask believers to do if a wrongdoer brings news?", a: "Verify it, so that they do not harm people in ignorance and regret it." }
+  - { id: qr-g08.u4.l13.r2, q: "Name one safe way to check news.", a: "Ask someone who would really know, or look for the source, before acting or passing it on." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short message about a change of plan. Under it, write three lines: who would know, how you would ask, and what you would do while you wait. Use no real names.

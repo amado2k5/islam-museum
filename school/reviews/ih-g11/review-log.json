@@ -1,0 +1,636 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ih-g11",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+  "how_it_was_settled": "ChatGPT and Gemini reviewed the whole course. Helpers of the same model as the signing AI checked every medium, high and critical finding against the records and sources and fixed or rejected it; the signing AI ran the checker, told ChatGPT what had changed after its findings (it named no remaining medium-or-higher problem, from the description, not a revised PDF), and Gemini reviewed the text after those changes. 'verified' says what was opened.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 307,
+    "committed": false
+  },
+  "request": "Course id ih-g11. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 11 (ages 16 to 17), \"Promises, schools and new states\": colonialism, reform and education, and independence, from about the late eighteenth century to 1962, ending with a contrast of a historical document and a later account. It has 8 units and 32 lessons of about 20 minutes, a project and two check forms per unit, four refreshers, a final demonstration and a podcast script. It is free, asks for no account, awards no certificate, and is in English. It tells colonial history in a neutral voice with judgements attributed, stops before any present-day conflict, and shows no picture of a real person. Documents used: the 1830 Algiers capitulation and Tocqueville's report of 1847, the 1858 Proclamation and Naoroji (1901); other facts come from the museum's own records. The lessons were drafted by an AI model. No teacher, historian or scholar has reviewed them.\n\nThe school also has a hard rule: no course may mention, quote, link or allude to any terrorist organisation or its media, and no movement is followed forward into one. Flag any mention or allusion you see.\n\nThe PDF is the whole course as a learner can read it. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue you find, in particular:\n1. History: dates (including converted Hijri years), names, places, order of events, and anything stated more firmly than the sources allow.\n2. Sources: quotations and translations (especially the French), restatements that add to, soften or distort a document or account.\n3. Balance: slant for or against colonial powers, reformers or states; a contested matter given as settled.\n4. Suitability for ages 16 to 17 and sensitivity.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful feedback; hints that give the answer away; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix.\nSeverity: critical = serious harm or a fundamental misrepresentation. High = a substantial error of fact or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local improvement.\nDo not approve the course. Start with a table of counts by severity, and say plainly how many pages you read in full, as \"N of N pages\".",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g11/chatgpt-review-2026-12-16.md",
+      "passes": "One pass of the first review copy, 304 pages (\"304 of 304 pages\"), and one short follow-up on the changes in the same chat.",
+      "said_it_did_not": "verify every underlying museum reference; check the revised PDF; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 8,
+        "medium": 32,
+        "low": 8
+      },
+      "decisions": {
+        "fixed": 40,
+        "rejected": 0,
+        "deferred-low": 8
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g11/gemini-review-2026-12-16.md",
+      "passes": "The copy after ChatGPT's changes, 307 pages in three PDFs. It first reviewed only pages 306-307 (the rest had not arrived with the request); the three files were attached again and it reviewed pages 1-305, saying \"305 of 307\" with 306-307 already supplied. The two answers together cover all 307.",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 1,
+        "medium": 6,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 7,
+        "rejected": 0,
+        "deferred-low": 5
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u2.l5 and Units 1, 2, 8",
+      "summary": "The 1830 quotation is presented as a whole clause but the sentence continues.",
+      "decision": "fixed",
+      "change": "Lesson 5 now calls it part of one sentence, says it goes on to a pledge about women that the course does not study, and the outcome speaks of the quoted words. Syllabus and register say excerpt.",
+      "verified": "French Wikisource text read; it continues with women and the commander's pledge."
+    },
+    {
+      "id": "H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u1.l1, u2.l6, Unit 2 checks, l29, l31, podcast",
+      "summary": "Tocqueville presented the report to the Chamber for a commission.",
+      "decision": "fixed",
+      "change": "Lessons 1, 6, 8, 29, 31, Units 1 and 2, recall, podcast and syllabus now say a deputy presented it to the Chamber of Deputies on behalf of a parliamentary commission.",
+      "verified": "Wikisource contents: report 'au nom de la commission de la Chambre'."
+    },
+    {
+      "id": "H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u3.l10-l12, l30, Units 3 and 8, podcast",
+      "summary": "Naoroji's passage was written in 1896, printed in 1901.",
+      "decision": "fixed",
+      "change": "Every date of writing is now 1896 (letter of 15 February 1896 to Lord Welby), printed in the 1901 book; cards, keys, diagram, exhibition, podcast, register and syllabus revised.",
+      "verified": "archive.org text layer: letter IV dated 15 February 1896 covers pages 362-363."
+    },
+    {
+      "id": "H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u7.l25",
+      "summary": "Abd al-Qadir's leadership began in 1832, not 1830.",
+      "decision": "fixed",
+      "change": "Lesson 25 now says the French took Algiers in 1830 and local tribes gave him allegiance in 1832, resisting until 1847; a note gives the TDV date of 22 November 1832.",
+      "verified": "TDV article read; museum record says 1832 to 1847."
+    },
+    {
+      "id": "H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u7.l27",
+      "summary": "Answer key says the return preceded independence talks.",
+      "decision": "fixed",
+      "change": "The correct option now says the return came before the 1956 independence agreements and the title of king in 1957, with no claim about when talks began.",
+      "verified": "Museum record gives 1955 return, 1956 independence, 1957 title."
+    },
+    {
+      "id": "H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Unit 4 Check B, item 4",
+      "summary": "Sorting categories overlap.",
+      "decision": "fixed",
+      "change": "Categories are now 'Through a book or handbook', 'Through a teaching institution' and 'Through a periodical', and feedback for the weekly sheet matches.",
+      "verified": "Read the item."
+    },
+    {
+      "id": "H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u6.l21 transfer",
+      "summary": "Correct answer compares reach with the cook's own visits.",
+      "decision": "fixed",
+      "change": "The correct answer now says the rhymes reached families through the neighbours but the story does not say how many.",
+      "verified": "Read the item."
+    },
+    {
+      "id": "H08",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u8.l31 transfer",
+      "summary": "Story does not say fishers were charged.",
+      "decision": "fixed",
+      "change": "The made-up inspector now writes that fishers were charged fees at the north pier, and the correct answer says fees charged to fishers.",
+      "verified": "Read the item."
+    },
+    {
+      "id": "M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u1.l1, Unit 1 summary",
+      "summary": "Later reports are also documents.",
+      "decision": "fixed",
+      "change": "Lesson 1 now says 'document' is used here for a text made at the time, and that a later report is also a document in the wider sense; summary and refresher say contemporary document."
+    },
+    {
+      "id": "M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u1.l3, Unit 1",
+      "summary": "Definition of colonial rule is too broad.",
+      "decision": "fixed",
+      "change": "Definition is now control of a land by a government based elsewhere in which the people of the land have less power; a shared ruler alone is not enough. Recall and summary match."
+    },
+    {
+      "id": "M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l9",
+      "summary": "1858 Proclamation lacks its context.",
+      "decision": "fixed",
+      "change": "Lesson 9 now says the East India Company governed until 1858, there was a large uprising in 1857, and Parliament moved government to the Crown.",
+      "verified": "Proclamation text states the transfer and a rebellion; year from museum event records."
+    },
+    {
+      "id": "M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u2.l6, Units 2 and 8",
+      "summary": "Revenues were partly diverted and charities reduced.",
+      "decision": "fixed",
+      "change": "Lesson 6, Units 2 and 8, lessons 29 and 31 and the podcast now say revenues were taken over and partly turned from old uses, and lesson 6 adds reduced charitable establishments.",
+      "verified": "French report text read."
+    },
+    {
+      "id": "M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u2.l6",
+      "summary": "Tocqueville also said the society was not uncivilised.",
+      "decision": "fixed",
+      "change": "Lesson 6 now gives both halves, not uncivilised but with a backward and imperfect civilisation, as his view and not the course's. Syllabus matches.",
+      "verified": "French report text read."
+    },
+    {
+      "id": "M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 2 overview, u2.l7",
+      "summary": "Liberty is missing from the comparison table.",
+      "decision": "fixed",
+      "change": "A liberty row is added to the diagram, its text equivalent, lesson 7, the sort, paper task, handout, investigation and model, marked silent in the lines used from the report.",
+      "verified": "Passage of the report read: no mention of liberty there."
+    },
+    {
+      "id": "M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u8.l31 worked revision",
+      "summary": "Foundation property is not named in the 1830 clause.",
+      "decision": "fixed",
+      "change": "The worked revision now cites the protection of inhabitants' property and says whether it covered foundation revenues needs more evidence; the correct option is worded to match."
+    },
+    {
+      "id": "M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l10-l12, l30",
+      "summary": "Naoroji's argument is reduced to one judgement.",
+      "decision": "fixed",
+      "change": "Lessons 10 and 30 now summarise his reasoning (spending without a vote, higher posts held back) before the quoted conclusion and separate it from independent testing.",
+      "verified": "archive.org pages 361-363 read."
+    },
+    {
+      "id": "M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l11, u8.l30",
+      "summary": "Naoroji links his argument to the 1858 Proclamation.",
+      "decision": "fixed",
+      "change": "Lesson 11 now says page 361 names the Proclamation on examinations for Indian services, while the closing sentence does not say every clause was broken; lesson 30 and its sort match.",
+      "verified": "archive.org page 361 read."
+    },
+    {
+      "id": "M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u3.l10",
+      "summary": "His role and audience are omitted.",
+      "decision": "fixed",
+      "change": "Lesson 10 now says he campaigned on India's costs, wrote to Lord Welby for a commission on Indian spending, and aimed to persuade it to share costs more fairly.",
+      "verified": "archive.org text of the letters read."
+    },
+    {
+      "id": "M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 3 investigation, l30, Unit 8",
+      "summary": "Testimony is treated inconsistently as evidence.",
+      "decision": "fixed",
+      "change": "Unit 3 criteria now accept records or first-hand accounts, its feedback calls a writer's word testimony that is not enough proof, and Unit 8's model calls the report one writer's evidence, unchecked."
+    },
+    {
+      "id": "M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u8.l30 predict",
+      "summary": "A gap in one source is not silence in both.",
+      "decision": "fixed",
+      "change": "The correct option now says gaps show what one or both texts do not tell you, and the feedback asks which text is silent."
+    },
+    {
+      "id": "M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u4.l13, Unit 4",
+      "summary": "Founding claim left unnecessarily open.",
+      "decision": "fixed",
+      "change": "Lesson 13 now says one dictionary credits him with founding the paper, other works date it to 1828 under Muhammad Ali with Hasan al-Attar as first editor, and that his later editing is better supported.",
+      "verified": "TDV article (in charge from 1841) and museum records citing EI2 and TDV."
+    },
+    {
+      "id": "M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5.l17, Unit 5",
+      "summary": "Aligarh dating omits 1877.",
+      "decision": "fixed",
+      "change": "Lesson 17 and Unit 5 now separate the 1875 school, the college founded 7 January 1877 in the university's history and 1878 in a museum record; the history page is registered.",
+      "verified": "AMU history page read."
+    },
+    {
+      "id": "M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5.l19",
+      "summary": "Women's admission in 1938 needs clarification.",
+      "decision": "fixed",
+      "change": "Lesson 19 now says admission to some degrees in 1938 is a different step from the women's college becoming an undergraduate college of the university in 1937.",
+      "verified": "Museum record for 1938; English Wikipedia article on the university for 1937."
+    },
+    {
+      "id": "M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5.l18, Unit 5",
+      "summary": "The new method is not explained.",
+      "decision": "fixed",
+      "change": "Lesson 18 now says it taught letters by their sounds (usul-i savtiyye) so children could read in their mother tongue, and changed what was taught; the TDV article is registered.",
+      "verified": "TDV article on Gasprinsky read."
+    },
+    {
+      "id": "M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u4.l15, u5.l18",
+      "summary": "Subscribers are turned into readers.",
+      "decision": "fixed",
+      "change": "Lesson 18 now says Terciman had subscribers in the named places, and lesson 20 says the newspaper carried ideas to subscribers. Lesson 15 already kept the two apart.",
+      "verified": "Museum record says subscribers."
+    },
+    {
+      "id": "M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5.l19",
+      "summary": "Shefiqa's editorial role is omitted.",
+      "decision": "fixed",
+      "change": "Lesson 19 now names the magazine Alem-i Nisvan (Women's World) and says Shefiqa edited it.",
+      "verified": "Museum records of Gasprinsky and Shefiqa."
+    },
+    {
+      "id": "M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6.l21, Unit 6",
+      "summary": "Nana Asma'u's death year taught as settled.",
+      "decision": "fixed",
+      "change": "Lesson 21, the Unit 6 summary and the syllabus now give 1864 or 1865, with the AH years to match; lesson 24 already reported the difference.",
+      "verified": "Museum record and Wikipedia page read; the Oxford article could not be opened."
+    },
+    {
+      "id": "M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6.l21",
+      "summary": "Languages of surviving works need checking.",
+      "decision": "fixed",
+      "change": "Lesson 21 now attributes the four languages to the museum record and says the school has not checked them against a list of surviving works, above all for Tamacheq.",
+      "verified": "Museum record and Wikipedia read; Oxford article not opened."
+    },
+    {
+      "id": "M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6.l22",
+      "summary": "Rokeya's ideas are under-represented.",
+      "decision": "fixed",
+      "change": "Lesson 22 adds that she held women and men equally rational and education the first condition of independence, wrote against extreme purdah, and that purdah at the school belonged to that time, not a rule for learners.",
+      "verified": "Museum record read."
+    },
+    {
+      "id": "M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u1.l4, Unit 7, l26",
+      "summary": "Libya's date marks independence, not only a king.",
+      "decision": "fixed",
+      "change": "Lessons 4 and 26, the Unit 7 investigation, diagram and syllabus now say independence was proclaimed and Idris became king on 24 December 1951.",
+      "verified": "English Wikipedia article on Libya read."
+    },
+    {
+      "id": "M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u7.l26, l28",
+      "summary": "Indonesia lacks the intervening context.",
+      "decision": "fixed",
+      "change": "Lessons 26 and 28 now name the Japanese occupation of 1942 to 1945, the Dutch attempt to restore rule and acceptance at the end of 1949; the New Guinea question is not added.",
+      "verified": "Museum record and English Wikipedia on the revolution read."
+    },
+    {
+      "id": "M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u7.l26",
+      "summary": "Negotiation defined as always succeeding.",
+      "decision": "fixed",
+      "change": "The gloss is now 'to discuss and bargain in an attempt to reach an agreement', and the text says talk that aims at an agreement."
+    },
+    {
+      "id": "M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u7.l25",
+      "summary": "The difference between the two resistances is not stated.",
+      "decision": "fixed",
+      "change": "Lesson 25 now says Abd al-Qadir led armed resistance and Bamba resisted by a peaceful spiritual struggle, in the text and worked example, without ranking or detail.",
+      "verified": "Museum records read."
+    },
+    {
+      "id": "M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition",
+      "summary": "Two incompatible selection instructions.",
+      "decision": "fixed",
+      "change": "Step 1 now says to choose one source card, which sets the pair, then a place and a made-up case to test against; card labels name their partner. The three pickers stay because the shared page layout needs them.",
+      "verified": "Read the renderer and schema."
+    },
+    {
+      "id": "M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition models",
+      "summary": "The Strong model misses its own rubric.",
+      "decision": "fixed",
+      "change": "The Strong model now names date, purpose and position, keeps place, names trade as a silence, states the limit and says that records of particular foundations are needed."
+    },
+    {
+      "id": "M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition models",
+      "summary": "No model for the India pair.",
+      "decision": "fixed",
+      "change": "The Clear model is now a complete India pair model with the Proclamation's conditions, Naoroji's 1896 position, a meeting point and a limit."
+    },
+    {
+      "id": "M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 8 investigation",
+      "summary": "Model gives only one row.",
+      "decision": "fixed",
+      "change": "The model now gives two rows for each of the two pairs, with claims, evidence and silences."
+    },
+    {
+      "id": "M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "All check forms",
+      "summary": "Checks are too easy for Grade 11.",
+      "decision": "fixed",
+      "change": "Four transfer items (Units 4, 5, 7 and 8) now use real evidence from the course with competing interpretations. The other items keep their form, and the units still ask for written arguments."
+    },
+    {
+      "id": "M31",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Lessons 4 and 13-28, register",
+      "summary": "Sources cannot be traced precisely.",
+      "decision": "fixed",
+      "change": "The 'where these facts come from' notes in Unit 4 to 7 lessons now name museum record ids, the works they rest on, pages where known, and say which originals the school did not open. Lesson 4 already names its record.",
+      "verified": "Museum records read with git show."
+    },
+    {
+      "id": "M32",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Source register",
+      "summary": "Register says French is quoted but none is shown.",
+      "decision": "fixed",
+      "change": "Lessons 5 and 6 now show the French wording beside the school's translations, and the register says where.",
+      "verified": "French Wikisource texts read."
+    },
+    {
+      "id": "L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course page",
+      "summary": "Study time excludes refreshers. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u1.l4",
+      "summary": "Some CE years overlap three Hijri years. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u4.l15, u5.l18",
+      "summary": "AH life dates labelled inconsistently. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Unit 5 diagram",
+      "summary": "'Crimea, Russia' should be Russian Empire. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Unit 3 Check A",
+      "summary": "Position and job title are treated as distinct. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Unit 7 investigation",
+      "summary": "Only one of five boxes is modelled. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Final exhibition",
+      "summary": "Selection labels run together in the PDF. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u2.l6",
+      "summary": "Introduce the term waqf. (low finding)",
+      "decision": "deferred-low",
+      "reason": "Rated low; the task was to act only on high and medium findings, so this is left for a later pass."
+    },
+    {
+      "id": "R-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "u7.l25 and Unit 7 checks",
+      "summary": "The ranking reply treats armed and peaceful resistance as a matter of a missing standard.",
+      "decision": "fixed",
+      "change": "The correct reply now says they acted in different settings and that which was better, in ethics or effect, is a separate question needing stated criteria and more evidence. A related Unit 7 hint was reworded.",
+      "verified": "Read lesson 25 and the Unit 7 item."
+    },
+    {
+      "id": "R-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "u2.l5 French note",
+      "summary": "The French word mahometane is translated without a note; closing guillemet looks wrong.",
+      "decision": "fixed",
+      "change": "Added a translator's note that mahometane is an old French word, not used today. The guillemet needed no change: the source file already has the French closing mark.",
+      "verified": "Read lesson 5 source file."
+    },
+    {
+      "id": "R-03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "u5.l17, u1.l4 and full dates",
+      "summary": "Converted Hijri dates are marked inconsistently.",
+      "decision": "fixed",
+      "change": "Added 'converted' to 1315 AH; full CE days now read 'in <year> AH, converted' instead of 'about' (except the approximate Hijri day of 5 July 1830), and lesson 4 states that rule.",
+      "verified": "Searched the course for full dates."
+    },
+    {
+      "id": "R-04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "u4.l15, u5.l19, u6.l21-22, u7.l26",
+      "summary": "Claims resting on draft or Wikipedia-based records read as established narrative.",
+      "decision": "fixed",
+      "change": "Lessons 15, 19, 21, 22 and 26 now attribute the claims in the main text to the museum's draft records, keeping the existing source notes.",
+      "verified": "Read the lessons and their source notes."
+    },
+    {
+      "id": "R-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Check hints in Units 1, 2, 4, 7",
+      "summary": "Several hints give the answer away.",
+      "decision": "fixed",
+      "change": "The four hints cited (Unit 1 check A item 4, Unit 2 check B item 1, Unit 4 check A item 2, Unit 7 check A item 1) now point back to a lesson or concept without naming the cue.",
+      "verified": "Read each item."
+    },
+    {
+      "id": "R-06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Contents pages of review PDF",
+      "summary": "Contents numbering looks corrupted in the PDF text.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "R-07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "u4 diagram",
+      "summary": "The Unit 4 diagram includes Gasprinsky and omits Sir Sayyid.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "R-08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Sources page",
+      "summary": "Tanzil excerpt terms unconfirmed and page break in Sources.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Picture credits, Units 7 and 8",
+      "summary": "The last two pictures lack a pending historian check.",
+      "decision": "fixed",
+      "change": "The pending lines of the Unit 7 and Unit 8 pictures now also ask a historian to confirm the labels (and dates for Unit 7).",
+      "verified": "Read the register files."
+    },
+    {
+      "id": "G2-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Picture credits, Units 1 to 6",
+      "summary": "Only two pictures say that no person is depicted.",
+      "decision": "fixed",
+      "change": "Added 'No person is depicted.' to the provenance line of the six Unit 1 to 6 pictures.",
+      "verified": "Checked the SVG files: boxes and text only."
+    },
+    {
+      "id": "G2-03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Picture credits",
+      "summary": "'No third-party material' is repeated in entries.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G2-04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Picture credits",
+      "summary": "Pending teacher-check wording differs between entries.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

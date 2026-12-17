@@ -1,0 +1,250 @@
+id: ih-g08.u4
+number: 4
+slug: unit-4
+title: Mali and Mansa Musa
+question: How did the world hear about Mali?
+intro: |
+  Writers told of a new power, a king's pilgrimage, gold, mosques and an embassy with a giraffe. In this unit you ask who told each story, when, and how sure it is.
+lessons: [ih-g08.u4.l13, ih-g08.u4.l14, ih-g08.u4.l15, ih-g08.u4.l16]
+likely_error: "Thinking that a famous story must be certain."
+repair: "Name the witness or the writer. Fame shows that a story travelled, not that somebody checked it."
+summary_points:
+  - "In Ibn Khaldun's account, Mari Jata took power from the Susu, about 632 AH (about 1235 CE, an approximate later reckoning), and Mali began."
+  - "Mansa Musa made the Hajj in 724 AH; different writers tell different parts, and some wrote much later."
+  - "Many in Mansa Musa's procession were enslaved; one report counts over twelve thousand enslaved women, a number we cannot check."
+  - "The story that gold lost value in Egypt is passed on as something said, without an amount."
+  - "The museum's record links al-Sahili with the Djinguereber mosque and names Ibn Khaldun; what is reported from his account is a domed building, not said to be that mosque."
+key_visual: ih-g08-u4-timeline
+handout:
+  title: The dated claim strip
+  task: |
+    Draw a line across a sheet of paper. Mark about 632 AH, 724 AH, about 1327 CE, about 1330 CE and 762 AH in time order. Under each, write one event and who reports it. Circle the years that say about. Then write two sentences: one thing you can say about Mali, and one thing these records do not tell you.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u4.inv
+  title: The gifts and the giraffe
+  minutes: 20
+  brief: "An embassy from Mali reached Fez with a giraffe. Put the events in order and write a dated claim card that names who reports it."
+  steps:
+    - id: clues
+      title: Read the file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Your file holds four cards. Each comes from the museum's records. The school did not open the books they cite.
+        - type: inspect
+          id: file
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: arrive, label: "Card A · Ibn Khaldun", reveal: "In Safar 762 AH (about December 1360 CE) an embassy from Mali reached Fez with a giraffe. It was a return gift for an embassy sent by Sultan Abu al-Hasan." }
+            - { id: day, label: "Card B · Ibn Khaldun", reveal: "The sultan in Fez sat in public. Crowds pressed to see the giraffe, and poets recited praise." }
+            - { id: late, label: "Card C · Ibn Khaldun", reveal: "The envoys said the gift was late because of a struggle over Mali's throne after Mansa Sulayman's death." }
+            - { id: meal, label: "Card D · Ibn Battuta", reveal: "Ibn Battuta, in Mali in 753 to 754 AH, says Mansa Sulayman gave a meal in memory of Sultan Abu al-Hasan, who had died." }
+    - id: order
+      title: Put it in order
+      minutes: 6
+      blocks:
+        - type: order
+          id: time
+          evidence: guided
+          prompt: Put these events in the order they happened.
+          items:
+            - { id: sent, text: "Sultan Abu al-Hasan sends an embassy to Mali." }
+            - { id: meal, text: "Mansa Sulayman holds a meal in memory of Abu al-Hasan." }
+            - { id: death, text: "Mansa Sulayman dies, and there is a struggle over the throne." }
+            - { id: arrive, text: "The embassy with the giraffe reaches Fez." }
+          orders:
+            - [sent, meal, death, arrive]
+          why: "Abu al-Hasan sent his embassy while he lived, so before the meal in his memory. Sulayman was alive at the meal. The gift was late because of the struggle after his death, so the embassy arrived last."
+          hint: "A meal in someone's memory comes after that person has died."
+        - type: sort
+          id: saw
+          evidence: guided
+          prompt: Who reports each detail?
+          categories:
+            - { id: khaldun, label: "Ibn Khaldun" }
+            - { id: battuta, label: "Ibn Battuta" }
+          items:
+            - { id: s1, text: "Crowds pressed to see the giraffe.", category: khaldun, feedback: "Card B is Ibn Khaldun's." }
+            - { id: s2, text: "A meal was held in memory of Abu al-Hasan.", category: battuta, feedback: "Card D is Ibn Battuta's." }
+            - { id: s3, text: "The envoys explained why the gift was late.", category: khaldun, feedback: "Card C is Ibn Khaldun's." }
+          hint: "Look at the name on each card."
+    - id: claim
+      title: Write a dated claim card
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A claim card about a different event."
+          moves:
+            - { label: Claim, text: "A king of Mali made the Hajj in 724 AH." }
+            - { label: Who says it, text: "Ibn Khaldun, as the museum's records give it." }
+            - { label: Not shown, text: "The card does not say what the writer saw for himself." }
+        - type: teachback
+          id: card
+          prompt: "Now write or say a claim card about the giraffe: the claim with its date, who says it, and one thing not shown."
+          model: |
+            An embassy from Mali reached Fez with a giraffe in Safar 762 AH (about December 1360 CE). Ibn Khaldun says so, as the museum's records give it. These cards do not show that he stood there and saw it.
+          criteria:
+            - "It gives a claim with a date."
+            - "It names who says it."
+            - "It says one thing that the cards do not show."
+        - type: choice
+          id: fame
+          evidence: independent
+          prompt: "A poster says, \"Everyone knows the giraffe story, so every detail must be true.\" What is the best reply?"
+          options:
+            - { id: name, text: "Name the writer of each detail; being well known is not proof.", correct: true, feedback: "Yes. A detail is as strong as the report behind it." }
+            - { id: count, text: "Agree if at least a few hundred people have heard the story.", feedback: "Counting hearers does not show who saw what." }
+            - { id: drop, text: "Reply that famous stories are all made up and should be left out.", feedback: "Fame does not make a story false either. Look at its report." }
+          unsure: "What would you ask about any one detail?"
+          hint: "Ask where the detail comes from."
+          retry:
+            prompt: "Another one. A friend says, \"The giraffe is so famous that the crowd must have been a million.\" What do you reply?"
+            options:
+              - { id: none, text: "The card says crowds came; it gives no number.", correct: true, feedback: "Yes. Do not add a number the report does not give." }
+              - { id: more, text: "It was probably more than a million, since it was famous.", feedback: "Fame gives no count." }
+              - { id: zero, text: "There was no crowd, because no number is written down.", feedback: "The card does say crowds came. Only the number is missing." }
+  product: "A dated claim card about the embassy."
+  self_check:
+    - "My card gives a date from a source."
+    - "My card names who says it."
+    - "My card says one thing that is not shown."
+    - "My card adds no number or detail that is not on the file cards."
+  paper: "Copy the four cards onto slips. Order the four events on a table, then write the claim card under them."
+checks:
+  a:
+    id: ih-g08.u4.ca
+    title: Check A
+    items:
+      - id: ih-g08.u4.ca.1
+        goal: ih-g08.u4.o1
+        kind: recall
+        rationale: "Recall of how Mali began in Ibn Khaldun's account, from lesson 13."
+        type: choice
+        prompt: "In Ibn Khaldun's account, from whom did Mari Jata take power?"
+        options:
+          - { id: susu, text: "From the Susu, who had overpowered Ghana.", correct: true, feedback: "Yes. Then Mali began." }
+          - { id: fez, text: "From the sultan who ruled in the city of Fez.", feedback: "Fez appears in the giraffe story, much later. It is not where Mari Jata took power." }
+          - { id: egypt, text: "From the rulers of Egypt, whose city was Cairo.", feedback: "Cairo appears in the gold story. Mari Jata's struggle was in West Africa." }
+        unsure: "Which people overpowered Ghana first?"
+        hint: "Think of the order: one kingdom grew weak, and another people came next."
+      - id: ih-g08.u4.ca.2
+        goal: ih-g08.u4.o3
+        kind: meaning
+        rationale: "Meaning of 'is said' from lesson 15."
+        type: choice
+        prompt: "A writer says a king \"is said\" to have given much gold. What do those words mean?"
+        options:
+          - { id: passed, text: "The writer passes the claim on without showing it here.", correct: true, feedback: "Yes. It is weaker than a statement the writer checked." }
+          - { id: saw, text: "The writer saw the gold given away with his own eyes.", feedback: "If he had seen it, he would have no need to say it is said." }
+          - { id: false, text: "The writer is sure the story is false and wants you to know.", feedback: "Saying that something is said does not call it false." }
+        unsure: "Who is doing the saying?"
+        hint: "Think about where the writer got it."
+      - id: ih-g08.u4.ca.3
+        goal: transfer
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading what the verse says and applying it, as our use, to a famous story."
+        type: choice
+        prompt: "This verse tells a person not to follow what they have no knowledge of. A friend wants to repeat a famous story as certain. Which step fits it best?"
+        options:
+          - { id: find, text: "Find what the story rests on, and say what you do not know.", correct: true, feedback: "Yes. That keeps you from going beyond your knowledge. This is our use of the verse." }
+          - { id: pass, text: "Repeat it, because it is famous and others already tell it.", feedback: "Fame is not knowledge. Look again at the words of the verse." }
+          - { id: deny, text: "Tell everyone it is false, because you did not see it happen.", feedback: "Saying it is false would also need knowledge." }
+        unsure: "Read the first sentence of the English again."
+        hint: "Ask what you actually know."
+      - id: ih-g08.u4.ca.4
+        goal: ih-g08.u4.o2
+        kind: apply
+        rationale: "Matching reports to speakers, from lesson 14."
+        type: sort
+        prompt: "A guide makes a list about the Hajj of Mansa Musa. Who reports each line?"
+        categories:
+          - { id: khaldun, label: "Ibn Khaldun" }
+          - { id: ency, label: "Encyclopaedia of Islam" }
+        items:
+          - { id: a, text: "Over twelve thousand enslaved women dressed in silk.", category: khaldun, feedback: "Lesson 14 gives this figure as Ibn Khaldun's." }
+          - { id: b, text: "He left a deputy to rule in his absence.", category: ency, feedback: "Lesson 14 gives this as the encyclopaedia's statement." }
+          - { id: c, text: "He travelled by way of Timbuktu.", category: ency, feedback: "Lesson 14 gives this as the encyclopaedia's statement." }
+        hint: "Recall which writer gave the number and which work spoke of his route."
+      - id: ih-g08.u4.ca.5
+        goal: ih-g08.u4.o4
+        kind: apply
+        rationale: "Linking a building to its report and its limit, from lesson 16."
+        type: choice
+        prompt: "A label says, \"Sankore mosque, raised about 1330.\" What should a careful visitor add?"
+        options:
+          - { id: who, text: "Which record says so, and that the year is approximate.", correct: true, feedback: "Yes. The date is from a modern history, and it says about." }
+          - { id: day, text: "The exact day in 1330 when its first stone was laid.", feedback: "No record here gives a day." }
+          - { id: same, text: "That the building has not changed in any way since then.", feedback: "The records do not say what has changed." }
+        unsure: "What does the label leave out?"
+        hint: "Think about who and how sure."
+  b:
+    id: ih-g08.u4.cb
+    title: Check B
+    items:
+      - id: ih-g08.u4.cb.1
+        goal: ih-g08.u4.o2
+        kind: recall
+        rationale: "Recall of the Hajj date and reporter from lesson 14."
+        type: choice
+        prompt: "In which year of the Hijri count does Ibn Khaldun place Mansa Musa's Hajj?"
+        options:
+          - { id: y724, text: "724 AH.", correct: true, feedback: "Yes. The encyclopaedia dates it 1324 CE." }
+          - { id: y632, text: "632 AH.", feedback: "That is about when Mari Jata took power." }
+          - { id: y762, text: "762 AH.", feedback: "That is when the giraffe reached Fez." }
+        unsure: "Think about the three years on the timeline."
+        hint: "It comes between the start of Mali and the giraffe."
+      - id: ih-g08.u4.cb.2
+        goal: ih-g08.u4.o1
+        kind: meaning
+        rationale: "Meaning of 'about' with a year, from lesson 13."
+        type: choice
+        prompt: "What does \"about 1235 CE\" tell you about the start of Mali?"
+        options:
+          - { id: close, text: "The year is close, but it is not certain.", correct: true, feedback: "Yes. It is worked out by later reckoning, not written down by a witness." }
+          - { id: exact, text: "The year is exact, to the day and the month.", feedback: "About is the opposite of exact." }
+          - { id: none, text: "Nobody has given any year for it at all.", feedback: "A year is given. It is just not certain." }
+        unsure: "Would you write about if you were sure?"
+        hint: "Think about why a writer adds that word."
+      - id: ih-g08.u4.cb.3
+        goal: ih-g08.u4.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Using the verse, as our use, on an uncertain claim about gold, from lesson 15."
+        type: choice
+        prompt: "A note with no name on it says a merchant once paid a sack of gold for one book. Which step fits the verse shown?"
+        options:
+          - { id: verify, text: "Say you do not know it, and ask who first told it.", correct: true, feedback: "Yes. It keeps you from stating what you have no knowledge of. This is our use of the verse." }
+          - { id: accept, text: "Copy it as fact, since gold stories are often told.", feedback: "A story told often is still not knowledge of what happened." }
+          - { id: silence, text: "Say it is surely false, since the note has no name.", feedback: "Calling it false would also need knowledge." }
+        unsure: "What do you actually know about the book and the gold?"
+        hint: "Ask who saw it and how you would know."
+      - id: ih-g08.u4.cb.4
+        goal: ih-g08.u4.o4
+        kind: apply
+        rationale: "Keeping two reports apart, from lesson 16."
+        type: choice
+        prompt: "A report says al-Sahili built a domed building. The museum's record links him with the Djinguereber mosque. What may you write?"
+        options:
+          - { id: both, text: "Both reports, saying that nothing here shows they are one building.", correct: true, feedback: "Yes. Each report keeps its own words." }
+          - { id: one, text: "Only that the domed building was the Djinguereber mosque.", feedback: "Nothing here joins them." }
+          - { id: deny, text: "Only that neither report can be true, since they differ.", feedback: "They can both be true. They name different things." }
+        unsure: "Does either report name the other's building?"
+        hint: "Compare what each report names."
+      - id: ih-g08.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error, famous means certain, in a new setting."
+        type: choice
+        prompt: "A famous story says a school's old tree was planted by a visiting scientist. What is the best first question?"
+        options:
+          - { id: who, text: "Who first said it, and did that person see the planting?", correct: true, feedback: "Yes. This looks for a witness or a source." }
+          - { id: many, text: "How many pupils in the school have already heard it?", feedback: "Many hearers do not make a witness." }
+          - { id: old, text: "Is the tree large enough to have been planted long ago?", feedback: "A large tree shows age, not who planted it." }
+        unsure: "Who could know this for themselves?"
+        hint: "Ask where the story began."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

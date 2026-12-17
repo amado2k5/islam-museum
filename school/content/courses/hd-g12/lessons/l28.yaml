@@ -1,0 +1,134 @@
+id: hd-g12.u7.l28
+unit: hd-g12.u7
+number: 28
+slug: could-not-trace-it
+title: I could not trace it
+question: What if you cannot find a saying at all?
+outcome:
+  id: hd-g12.u7.o4
+  can: report honestly that a saying could not be traced, and say why that is not proof that it does not exist
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: untraced, term: untraced, plain: "not found in the places that were searched" }
+  - { id: proof, term: proof, plain: "something that settles a question" }
+  - { id: search, term: search record, plain: "a note of where you looked, with what words, and what you saw" }
+sources: ["q:17:36", "q:49:6"]
+
+steps:
+  - id: open
+    title: A saying with no address
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Amina is sent a picture with a saying about patience and the words "reported by many". No collection, no number, no narrator. She searches one open hadith dataset for half an hour and finds nothing that matches.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Amina honestly say now?
+        options:
+          - { id: not, text: "I could not trace it in the one place I searched.", correct: true, feedback: "Yes. It says what she did and what she found, and no more." }
+          - { id: fake, text: "It is not a real report, since a search of the data found nothing.", feedback: "One search with her own words cannot show that. Other wordings and places remain." }
+          - { id: fine, text: "It is probably real, since so many people have passed it along to her.", feedback: "Passing something on does not give it a source." }
+        unsure: "What did she look at, and what did she not look at?"
+        hint: "Ask how far her search reached."
+
+  - id: read
+    title: Read two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: Following without knowledge
+        teach: |
+          This verse says not to follow what you have no knowledge of, and that hearing, sight and heart will each be asked about.
+        applies: |
+          The lesson applies it in both directions: not passing on the saying as if known, and not declaring it false as if known.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: Checking news
+        teach: |
+          This verse tells believers that if a wrongdoer brings them news, they should verify it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          It speaks of news from a wrongdoer. A friend who forwards a saying is not thereby a wrongdoer. The lesson borrows only the habit of checking first.
+      - type: gloss
+        term: untraced
+      - type: gloss
+        term: proof
+      - type: gloss
+        term: search
+      - type: text
+        text: |
+          A search can miss things. Translations use different words, books are numbered in different ways, and no one dataset holds everything. So write what you searched, the words you tried and the date. If an AI assistant offers a reference, treat it as a lead and open it yourself. A qualified person may know where to look.
+      - type: example
+        title: A worked example
+        setup: "Yusuf cannot find a saying about neighbours that a poster quotes."
+        moves:
+          - { label: Searched, text: "One dataset, two English words, on a date he writes down." }
+          - { label: Found, text: "Reports about neighbours, none with this saying." }
+          - { label: Says, text: "I could not trace this wording. I have not checked printed books." }
+
+  - id: try
+    title: Put the search in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put Amina's next moves in a sensible order."
+        items:
+          - { id: note, text: "Write down the exact saying as it reached her." }
+          - { id: look, text: "Search other wordings and another collection, noting each." }
+          - { id: ask, text: "Ask a person who knows the books where else to look." }
+          - { id: tell, text: "Tell the sender what was searched and not found." }
+        orders:
+          - [note, look, ask, tell]
+          - [note, ask, look, tell]
+        why: "Record first, so the search has a fixed target. Then search and ask, and report only after that."
+        hint: "Ask what must exist before a search can be described."
+
+  - id: repair
+    title: Not found is not false
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Two slips pull in opposite directions. One says, "I cannot find it, but it sounds right, so I will share it." The other says, "I cannot find it, so it is invented." Both claim to know. The honest line is shorter: not traced, with what was searched. You may then decide not to pass it on, which is different from calling it false.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An AI assistant tells Rayan that a saying is in a collection at a certain number. He opens that number and finds a different report. What should he write?"
+        options:
+          - { id: miss, text: "That number holds another report; I have not traced the saying yet.", correct: true, feedback: "Yes. It reports the failed lead and leaves the saying's status open." }
+          - { id: false, text: "The assistant was wrong here, so it must have made the saying up itself.", feedback: "A wrong number shows the reference is wrong, not where the saying came from." }
+          - { id: keep, text: "The number is close enough, so I will cite the collection without it.", feedback: "That keeps a claim he could not confirm." }
+        reason:
+          prompt: What has Rayan actually learned?
+          options:
+            - { id: lead, text: "That this particular reference does not support the saying.", correct: true, feedback: "Yes. That and no more." }
+            - { id: all, text: "That no collection anywhere holds the saying in any wording.", feedback: "He opened one place only." }
+            - { id: near, text: "That the report he found must be the true form of the saying.", feedback: "A different report is a different report." }
+        unsure: "What did opening the number show, and what did it not show?"
+        hint: "Separate the reference from the saying."
+        retry:
+          prompt: "Another one. A speaker names a collection but no number, and Sami finds nothing in a quick search. What fits?"
+          options:
+            - { id: ask, text: "Say he has not found it yet, and politely ask for the number.", correct: true, feedback: "Yes. It is honest and gives a way forward." }
+            - { id: accuse, text: "Say the speaker invented it to impress the audience that day.", feedback: "Nothing shows that, and it judges a motive." }
+            - { id: trust, text: "Write the collection name in his notes as though he had checked it.", feedback: "He did not check it, so the note should say so." }
+
+recall:
+  - { id: hd-g12.u7.l28.r1, q: "Why is a failed search not proof that a saying does not exist?", a: "It covers only the places and wordings tried. Other wordings, collections or editions may remain." }
+  - { id: hd-g12.u7.l28.r2, q: "What goes into a search record?", a: "Where you looked, with which words, on what date, and what you saw." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a saying and a made-up person who sends it. Draw a table with four columns: Where I looked, Words I tried, Date, What I saw. Fill two rows with made-up results. Under the table, write the message you would send back, using the words "I could not trace" and naming what you did not check.

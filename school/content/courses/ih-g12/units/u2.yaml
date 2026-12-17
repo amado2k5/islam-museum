@@ -1,0 +1,244 @@
+id: ih-g12.u2
+number: 2
+slug: unit-2
+title: Moving for work and study
+question: Why did people move?
+intro: |
+  Three signatures on a time line, a job meant to be temporary, three reasons to move and two headlines from one figure. In this unit you read agreements and counts carefully, and say what happened without guessing what anyone thought.
+lessons: [ih-g12.u2.l5, ih-g12.u2.l6, ih-g12.u2.l7, ih-g12.u2.l8]
+likely_error: "Thinking that a temporary plan stays temporary."
+repair: "A plan is not a result. Record what happened, step by step, and say where the record stops."
+summary_points:
+  - "West Germany and Turkey signed a recruitment agreement for time-limited work in 1961. Belgium signed agreements with Morocco and Turkey in 1964."
+  - "According to bpb, about 870,000 workers came from Turkey before recruitment stopped in 1973, and about half a million people went back in the same period."
+  - "People move for work, study or family, among other reasons. Each figure counts its own group."
+  - "A total and a share answer different questions. Always say what the whole is and which year."
+key_visual: ih-g12-u2-timeline
+handout:
+  title: Plan and result
+  task: |
+    Draw a time line from 1960 to 1980 and mark the signatures, the stop and the family movement with their sources. Under it write two columns, planned and happened, and one question that neither column answers.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u2.inv
+  title: The Harbour Street display
+  minutes: 30
+  brief: "A made-up club wants four honest panels on why people moved. Order the events, check a claim, read the numbers and prepare a one-minute talk."
+  steps:
+    - id: dates
+      title: Order the events
+      minutes: 7
+      blocks:
+        - type: order
+          id: inv-order
+          evidence: guided
+          prompt: Put these in order, earliest first.
+          items:
+            - { id: stop, text: "Recruitment from Turkey to West Germany stops" }
+            - { id: sign, text: "West Germany and Turkey sign an agreement" }
+            - { id: join, text: "The years in which many family members join workers end" }
+            - { id: bel, text: "Belgium signs its agreement with Morocco" }
+          orders:
+            - [sign, bel, stop, join]
+          why: "1961, February 1964, 1973, then the end of 1974 to 1980."
+          hint: "Write the year beside each first."
+    - id: claim
+      title: Check a panel claim
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The draft panel says: "The workers came for a short time and all went home." According to bpb, about 870,000 workers came from Turkey before 1973 and about half a million people went back in that period. Later many family members joined workers.
+        - type: choice
+          id: inv-claim
+          evidence: guided
+          prompt: Which rewrite is fair?
+          options:
+            - { id: both, text: "Work was planned as time-limited; many returned, and later many relatives joined workers.", correct: true, feedback: "Yes. Plan and events, nothing added." }
+            - { id: stay, text: "Work was planned as time-limited, but every worker chose to stay for good.", feedback: "Many went back. Nothing shows what every worker chose." }
+            - { id: sum, text: "About 870,000 came and half a million left, so exactly 370,000 workers stayed for good in West Germany.", feedback: "The two figures are not shown to count the same people, and no total of stayers is given." }
+          unsure: "Which parts were planned, and which were recorded later?"
+          hint: "Test each rewrite against every sentence of the story."
+    - id: numbers
+      title: Read the numbers
+      minutes: 8
+      blocks:
+        - type: text
+          text: "Destatis, citing UN DESA: migrants were 2.9% of the world's people in 1990 and 3.7% in 2024. UNESCO: about 6.9 million higher-education students study outside their home country (reported 2025), three times the number in 2000."
+        - type: sort
+          id: inv-nums
+          evidence: independent
+          prompt: Can each panel line be said from these figures?
+          categories:
+            - { id: yes, label: Supported }
+            - { id: no, label: Not supported }
+          items:
+            - { id: rise, text: "The share of migrants among all people rose by 0.8 percentage points.", category: yes, feedback: "3.7 minus 2.9 is 0.8." }
+            - { id: trip, text: "Students abroad were about three times as many as in 2000.", category: yes, feedback: "UNESCO says three times." }
+            - { id: all, text: "Most migrants are students.", category: no, feedback: "Nothing compares the two groups." }
+            - { id: faith, text: "3.7% of Muslims are migrants.", category: no, feedback: "The share is of all people, all religions." }
+          hint: "Say what whole or group each figure is about."
+    - id: talk
+      title: Prepare a one-minute talk
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A talk that states another view at its strongest, on the question of a temporary plan."
+          moves:
+            - { label: Claim, text: "Temporary plans do not tell us what happened." }
+            - { label: Strongest other view, text: "A plan shows what governments intended, and many workers did go back." }
+            - { label: Reply, text: "Both are true. Intention and later events need separate lines." }
+        - type: teachback
+          id: inv-talk
+          prompt: "Write and then say aloud a one-minute talk: what the panels show, one strong other view, and one thing the sources do not say."
+          model: |
+            In 1961 West Germany and Turkey agreed on time-limited work (bpb). About half a million people went back before 1973, so returning was common. Another view says the plan largely worked, and the returns support part of that. Yet many relatives joined workers from 1974 to 1980. These figures do not say why each person stayed or left.
+          criteria:
+            - "Each date or figure has its source."
+            - "The other view is stated fairly, at its strongest."
+            - "It names something the sources do not say."
+  product: "Four panel notes and a one-minute talk with a strong other view."
+  self_check:
+    - "Each date and figure has a source."
+    - "I did not turn a plan into a result."
+    - "I did not say what anyone felt or wanted."
+    - "I named the whole for every share."
+  paper: "Write the events on slips, order them, and give your talk to a wall or a willing listener."
+checks:
+  a:
+    id: ih-g12.u2.ca
+    title: Check A
+    items:
+      - id: ih-g12.u2.ca.1
+        goal: ih-g12.u2.o1
+        kind: recall
+        rationale: "Recall of the 1961 agreement, from lesson 5."
+        type: choice
+        prompt: "What did West Germany and Turkey sign on 30 October 1961?"
+        options:
+          - { id: rec, text: "A recruitment agreement for time-limited work.", correct: true, feedback: "Yes. So bpb describes it." }
+          - { id: fam, text: "An agreement allowing families to come and join workers.", feedback: "The 1961 agreement was about workers. bpb reports many family members moving between 1974 and 1980." }
+          - { id: stop, text: "An agreement to end the hiring of workers.", feedback: "Recruitment stopped in 1973." }
+        unsure: "What was the work meant to be?"
+        hint: "Think of what the word on the time line was."
+      - id: ih-g12.u2.ca.2
+        goal: ih-g12.u2.o4
+        kind: meaning
+        rationale: "Meaning of percentage points, from lesson 8."
+        type: choice
+        prompt: "A share goes from 4% to 6%. What has it risen by?"
+        options:
+          - { id: pts, text: "2 percentage points.", correct: true, feedback: "Yes. It is the plain difference between the two." }
+          - { id: pct, text: "2 percent of its old size.", feedback: "Two percent of 4% would be tiny. Compared with its old size, it grew by half." }
+          - { id: ppl, text: "2 people in every ten.", feedback: "6 in 100 less 4 in 100 is 2 in 100." }
+        unsure: "Subtract one share from the other."
+        hint: "Ask what kind of difference the question wants."
+      - id: ih-g12.u2.ca.3
+        goal: ih-g12.u2.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 and keeping claims to knowledge, linked to lesson 6."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of.", correct: true, feedback: "Yes. It adds that hearing, sight and heart will be asked about." }
+          - { id: travel, text: "Do not travel to a land that you do not know.", feedback: "The verse does not speak of travel." }
+          - { id: ask, text: "Only the learned will be asked about what they hear.", feedback: "The verse speaks of the hearing, sight and heart without limiting who." }
+        unsure: "Read the first sentence again."
+        hint: "Test each statement against the words shown."
+      - id: ih-g12.u2.ca.4
+        goal: ih-g12.u2.o3
+        kind: apply
+        rationale: "Separating reasons, from lesson 7."
+        type: choice
+        prompt: "A made-up woman moves to take a research job and brings her parents, who come to live with her. Which note is fair?"
+        options:
+          - { id: two, text: "She moved for a job; her parents moved to live with her.", correct: true, feedback: "Yes. Each person's stated reason is kept." }
+          - { id: one, text: "All three moved for work, since her job began it.", feedback: "Her parents' stated reason is family." }
+          - { id: fam, text: "All three moved for family, since they ended up living together.", feedback: "Her reason is the job." }
+        unsure: "Ask the reason for each person."
+        hint: "Treat each mover separately."
+      - id: ih-g12.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a temporary plan stays temporary."
+        type: choice
+        prompt: "A made-up repair camp was built for one summer. Which question helps you find out what really happened?"
+        options:
+          - { id: after, text: "What records show the camp in the following years?", correct: true, feedback: "Yes. A plan needs a later record." }
+          - { id: plan, text: "How carefully was the plan for the summer written?", feedback: "A careful plan still does not show what happened." }
+          - { id: word, text: "Did the plan use the word temporary more than once?", feedback: "Repeating a word does not show the outcome." }
+        unsure: "Where would the ending be written down?"
+        hint: "Ask whether a source was made before or after the events."
+  b:
+    id: ih-g12.u2.cb
+    title: Check B
+    items:
+      - id: ih-g12.u2.cb.1
+        goal: ih-g12.u2.o4
+        kind: recall
+        rationale: "Recall of the world migrant share, from lesson 8."
+        type: choice
+        prompt: "According to Destatis, citing UN DESA, what share of the world's people were international migrants in 2024?"
+        options:
+          - { id: a, text: "3.7%", correct: true, feedback: "Yes. It was 2.9% in 1990." }
+          - { id: b, text: "2.9%", feedback: "That is the share for 1990." }
+          - { id: c, text: "29%", feedback: "29% is Pew's share of migrants who were Muslim in 2020." }
+        unsure: "Which year does each figure belong to?"
+        hint: "Recall the two bars and their years."
+      - id: ih-g12.u2.cb.2
+        goal: ih-g12.u2.o1
+        kind: meaning
+        rationale: "Meaning of time-limited, from lesson 5."
+        type: choice
+        prompt: "What does time-limited work mean?"
+        options:
+          - { id: fixed, text: "Work set to last for a fixed time.", correct: true, feedback: "Yes. It describes the plan." }
+          - { id: short, text: "Work with very few hours each day.", feedback: "That is part-time work." }
+          - { id: done, text: "Work that in fact ended when planned.", feedback: "The phrase states the plan, not the outcome." }
+        unsure: "Does the phrase describe a plan or a result?"
+        hint: "Look at what limited refers to."
+      - id: ih-g12.u2.cb.3
+        goal: ih-g12.u2.o2
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 without adding a claim about anyone's mind."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: best, text: "The noblest in God's sight is the best in conduct.", correct: true, feedback: "Yes. The verse says this and that God knows." }
+          - { id: stay, text: "People should stay in the nation where they were born.", feedback: "The verse says nothing about staying or moving." }
+          - { id: judge, text: "People can tell who is best by their tribe.", feedback: "The verse speaks of conduct in God's sight." }
+        unsure: "Look at what the verse says about the noblest."
+        hint: "Match each statement to words shown."
+      - id: ih-g12.u2.cb.4
+        goal: ih-g12.u2.o3
+        kind: apply
+        rationale: "Separating groups counted, from lesson 7."
+        type: sort
+        prompt: "Sort these made-up figures by the reason they count."
+        categories:
+          - { id: work, label: Work }
+          - { id: study, label: Study }
+          - { id: family, label: Family }
+        items:
+          - { id: a, text: "300 people given permits to take up jobs", category: work, feedback: "Jobs are counted." }
+          - { id: b, text: "120 people arriving to enrol at a college", category: study, feedback: "Enrolment is counted." }
+          - { id: c, text: "90 people arriving to live with a spouse", category: family, feedback: "A spouse is family." }
+          - { id: d, text: "50 students starting a language course", category: study, feedback: "Study is the stated activity." }
+        hint: "Ask what each count says people came to do."
+      - id: ih-g12.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "A made-up poster says, \"The pop-up library was planned for a month, so it closed after a month.\" What is wrong?"
+        options:
+          - { id: plan, text: "It treats the plan as proof of what happened.", correct: true, feedback: "Yes. A record of closing is needed." }
+          - { id: month, text: "The plan should have said why one month was chosen.", feedback: "A reason for the plan would still not show what happened afterwards." }
+          - { id: name, text: "A short plan is less likely to have been kept than a long one.", feedback: "Length gives no evidence either way about whether it was kept." }
+        unsure: "Which part of the sentence has evidence?"
+        hint: "Look at the word so."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }

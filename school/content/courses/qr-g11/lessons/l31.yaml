@@ -1,0 +1,146 @@
+id: qr-g11.u8.l31
+unit: qr-g11.u8
+number: 31
+slug: name-a-limitation
+title: Name a limitation
+question: What limitation must you name?
+outcome:
+  id: qr-g11.u8.o31
+  can: state an honest limitation of a reading of Qur'an 16:90
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: limitation, term: limitation, plain: "something your reading or evidence does not settle" }
+  - { id: excellence, term: excellence, plain: "doing good, or doing something well; commentators differ over how duties and voluntary good deeds fit in. Pickthall writes kindness" }
+sources: ["q:16:90", "w:tafsir-al-tabari", "w:tafsir-al-kashshaf"]
+
+steps:
+  - id: open
+    title: A perfect answer?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ines writes, "My reading of 16:90 answers every question about fairness." Her partner Jules asks, "Does it say who gets the last seat on a made-up club bus?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Ines do?
+        options:
+          - id: say
+            text: Say what her reading covers and what it does not decide.
+            correct: true
+            feedback: "Yes. A stated limit makes the rest of her answer easier to trust."
+          - id: bus
+            text: Add a bus rule to the restatement of the verse.
+            feedback: "That puts a new rule into a verse that does not mention it."
+          - id: give
+            text: Drop the whole reading, since it cannot answer this.
+            feedback: "A reading can be good and still leave many cases open."
+        unsure: "Do the words of the verse name any seats?"
+        hint: "Think about what a reading can honestly claim."
+
+  - id: read
+    title: General words
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:16:90"
+        teach: |
+          Allah commands justice and kindness (excellence) and giving to relatives, and forbids lewdness, abomination and wickedness. He exhorts you so that you may take heed.
+        applies: |
+          The lesson uses these general words to practise naming a limit. The verse does not decide a particular case here.
+      - type: text
+        text: |
+          Commentators define the two words differently. *al-Tabari* relates that justice is affirming the oneness of Allah and excellence is doing the duties. *al-Zamakhshari*, of the Mutazili school, says justice is what is obligatory and excellence the voluntary extra.
+
+          Whichever you defend, the general words do not decide particular cases. That is one honest *limitation*. A second: you are relying on a short account of what each commentator says, not on their whole discussion.
+
+          A limitation is not an apology. It shows where your support stops.
+      - type: gloss
+        term: limitation
+      - type: gloss
+        term: excellence
+      - type: text
+        text: |
+          To find a limit, ask a made-up case. Two friends both agree that justice is obligatory, yet they disagree about what is owed to a third friend. The definition is the same for both, so the definition has not settled the case.
+      - type: more
+        title: "Where al-Tabari is read"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari relates this on 16:90."
+      - type: more
+        title: "Where al-Zamakhshari says this"
+        source: "w:tafsir-al-kashshaf"
+        text: "al-Zamakhshari, al-Kashshaf, on 16:90."
+
+  - id: try
+    title: Real limit or not
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Reading: al-Zamakhshari, justice is what is owed and excellence the extra."
+        moves:
+          - { label: Weak limit, text: "I might be wrong." }
+          - { label: Honest limit, text: "This does not tell me what is owed in a particular case." }
+          - { label: Why it matters, text: "Someone could agree with the definition and still disagree about a case." }
+      - type: sort
+        id: real
+        evidence: guided
+        prompt: Is each line an honest limitation of a reading of 16:90?
+        categories:
+          - { id: yes, label: "Honest limitation" }
+          - { id: no, label: "Not one" }
+        items:
+          - { id: r1, text: "The general words do not settle how much a made-up person should give to each relative.", category: yes, feedback: "It names something specific that the reading leaves open." }
+          - { id: r2, text: "I only read a short account of the commentary.", category: yes, feedback: "It tells the reader how far your evidence goes." }
+          - { id: r3, text: "Maybe everything I wrote is wrong.", category: no, feedback: "It names nothing that is left open." }
+          - { id: r4, text: "The verse forbids wickedness.", category: no, feedback: "That is something the verse does say." }
+        hint: "Ask whether the line points to a particular thing that stays open."
+
+  - id: repair
+    title: Too small or too big
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A limit can be too small, such as a spelling choice, or too big, such as saying nothing can be known. Choose one that would matter to a reader who trusted your answer. Do not use a limit to dodge a hard part that you could have checked.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil defends al-Tabari's account of the two words. Which limitation is best?
+        options:
+          - id: case
+            text: It does not decide what is fair in a particular case, and another commentator defines the words differently.
+            correct: true
+            feedback: "Yes. It is specific and tells the reader something they need."
+          - id: none
+            text: It has no limitation, because he was a great scholar.
+            feedback: "A scholar's account still leaves things open."
+          - id: english
+            text: It has a limitation because the English word kindness is short.
+            feedback: "Word length does not show what the reading leaves open."
+        unsure: "What would a reader still not know after your answer?"
+        hint: "Name the question your reading cannot answer."
+        retry:
+          prompt: "Another one. Which limitation fits a reading built on a single commentator's definition?"
+          options:
+            - { id: single, text: "I compared no other definition, so I cannot say how widely it is shared.", correct: true, feedback: "Yes. It says where the evidence stops." }
+            - { id: wrong, text: "It is certainly wrong, because it is only one view.", feedback: "One view may be sound; it is only untested against others." }
+            - { id: all, text: "All commentators agree, so there is nothing to add.", feedback: "Nothing shown says they all agree." }
+
+recall:
+  - { id: qr-g11.u8.l31.r1, q: "What is a limitation?", a: "Something your reading or evidence does not settle." }
+  - { id: qr-g11.u8.l31.r2, q: "What do the general words of 16:90 not do?", a: "They do not decide particular cases." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your reading in one sentence. Under it, finish the line "This does not settle..." and then "It matters because..."

@@ -1,0 +1,139 @@
+id: qr-g09.u8.l31
+unit: qr-g09.u8
+number: 31
+slug: map-one-theme
+title: Map one theme
+question: How do you map one theme across the passage?
+outcome:
+  id: qr-g09.u8.o31
+  can: build a map of one theme with accurate references, keeping the verse and the link apart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: theme, term: theme, plain: "an idea that returns in several places, such as patience or hope" }
+  - { id: link, term: link, plain: "your reason for putting a verse on the map; it is your reading, not the verse's words" }
+sources: ["q:12:18", "q:12:67", "q:12:83", "q:12:87", "q:12:90", "q:12:92"]
+
+steps:
+  - id: open
+    title: A map with a gap
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rami draws a map headed "Patience in surah Yusuf". He writes one line in a big box: "Yaqub was patient, so the whole surah is about patience." There are no verse numbers.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Make a first guess: what would make Rami's map better first?"
+        options:
+          - { id: refs, text: "A verse number and a short, true line for each entry.", correct: true, feedback: "A fair first guess. Then anyone could check each entry." }
+          - { id: colour, text: "A colour for every box and a larger title.", feedback: "Colour can help, but it cannot show where an idea comes from." }
+          - { id: more, text: "A longer sentence about how patient people are and why that matters to everyone.", feedback: "A longer claim is still a claim without a place." }
+        unsure: "How would a friend check the line in the big box?"
+        hint: "Think about what a reader would look up."
+
+  - id: read
+    title: Six places
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: theme
+      - type: gloss
+        term: link
+      - type: source
+        ref: "q:12:18"
+        teach: |
+          When the sons bring the shirt with false blood, their father says they have been misled by their own minds. His course is comely patience, and Allah's help is to be sought.
+      - type: source
+        ref: "q:12:67"
+        teach: |
+          The father tells his sons to go in by different gates. He says he cannot help them against Allah, and he puts his trust in Him.
+      - type: source
+        ref: "q:12:83"
+        teach: |
+          Later he speaks of comely patience again and says it may be that Allah will bring them all to him.
+      - type: source
+        ref: "q:12:87"
+        teach: |
+          He sends his sons to look for Yusuf and his brother, and tells them not to despair of the Spirit of Allah.
+      - type: source
+        ref: "q:12:90"
+        teach: |
+          Yusuf speaks of whoever wards off evil and endures, and says that Allah does not lose the wages of the kindly. "Findeth favour" is Pickthall's bracketed addition.
+      - type: source
+        ref: "q:12:92"
+        teach: |
+          Yusuf tells his brothers there is no blame on them that day and prays that Allah forgive them.
+
+  - id: try
+    title: Keep verse and link apart
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked entry
+        setup: "One entry on a map about hope."
+        moves:
+          - { label: Verse, text: "12:87. He tells his sons not to despair of the Spirit of Allah." }
+          - { label: My link, text: "I put it under hope, because it tells them not to give up." }
+      - type: words
+        title: Words for your map
+        entries: [jamil, tawakkaltu, asa-83]
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Is each line what the verse says, or the writer's link?"
+        categories:
+          - { id: verse, label: "What the verse says" }
+          - { id: link, label: "My link" }
+        items:
+          - { id: a, text: "12:18: His course is comely patience.", category: verse, feedback: "The verse has these words." }
+          - { id: b, text: "12:18 and 12:83 go together on my patience map.", category: link, feedback: "Joining two verses is the writer's choice." }
+          - { id: c, text: "12:67: He puts his trust in Allah.", category: verse, feedback: "The verse says this." }
+          - { id: d, text: "To me, 12:92 belongs on a map about mercy.", category: link, feedback: "Choosing the theme is the writer's reading." }
+        hint: "Which lines could you point to in the verse, and which explain a choice?"
+
+  - id: repair
+    title: One verse is not all
+    minutes: 2
+    blocks:
+      - type: safety
+        title: If forgiving or grief feels hard
+        text: |
+          These verses hold grief, wrongs and forgiveness. Forgiving does not mean staying somewhere unsafe. Feeling without hope is not used here to judge anyone's faith. If you are being hurt, or a loss weighs on you: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
+      - type: text
+        text: |
+          A theme is larger than one verse. A map shows which verses you used and leaves room for others.
+
+          Choose a theme first, then look for verses. For each one, write the number, say what the verse says in plain words, and only then add your link. If a verse does not fit, leave it off. At the end, note what the map leaves out.
+
+  - id: transfer
+    title: A new theme
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rami now maps trust. Which entry is the best made?"
+        options:
+          - { id: full, text: "12:67: he puts his trust in Allah. I link it to advice about the gates.", correct: true, feedback: "Yes. It has the place, the words' meaning and a labelled link." }
+          - { id: noref, text: "The father trusts Allah very much. Trust is important here.", feedback: "There is no verse number, so nobody can check it." }
+          - { id: more, text: "12:67: he trusts Allah, so he never worries about anything.", feedback: "The verse says nothing about never worrying." }
+        unsure: "Look for a number, a true line and a label on the link."
+        hint: "Check each entry for a place and for anything extra."
+        retry:
+          prompt: "A new one, on a map about hope. Which entry is best?"
+          options:
+            - { id: full, text: "12:83: it may be that Allah will bring them all. I link it to hope.", correct: true, feedback: "Yes. It keeps the word of possibility." }
+            - { id: sure, text: "12:83: Allah will surely bring every one of them back to him today. I link it to hope.", feedback: "The verse says it may be; it gives no day." }
+            - { id: bare, text: "12:83: hope. Everyone in the story hopes the same way.", feedback: "The verse does not speak about everyone." }
+
+recall:
+  - { id: qr-g09.u8.l31.r1, q: "What does each entry on a theme map need?", a: "A verse number, a true line about the verse and a link labelled as your own." }
+  - { id: qr-g09.u8.l31.r2, q: "Why keep the link apart from the verse's words?", a: "So a reader can tell what the verse says from what you chose." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a theme in the middle of a page. Draw three branches. On each, write a verse number, what that verse says, and your link, starting with "To me".

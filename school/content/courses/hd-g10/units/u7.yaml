@@ -1,0 +1,362 @@
+id: hd-g10.u7
+number: 7
+slug: unit-7
+title: The limits of an assessment
+question: What does a grading leave open?
+intro: 'A grading is a judgement about something in particular. In this unit you look at what it is attached to: which copy, which chain, which words. You keep apart what a pupil can report from what scholars work out, and you check a confident claim before it travels.'
+lessons:
+- hd-g10.u7.l25
+- hd-g10.u7.l26
+- hd-g10.u7.l27
+- hd-g10.u7.l28
+likely_error: Thinking that a grading settles every question.
+repair: Ask what was graded and what was not.
+summary_points:
+- Ibn Rajab records that al-Tirmidhi called one report hasan, and that some copies of the book have hasan sahih.
+- A doubt about one chain is not by itself a claim that the wording or the teaching is false.
+- A pupil can report and attribute a grading; judging narrators and chains is scholars' work.
+- A grading in a message can be checked by asking who, where and about which wording.
+key_visual: hd-g10-u7-what-a-grade-covers
+handout:
+  title: What was graded, what was not
+  task: 'Draw a table with two columns: Graded and Not graded. Take report 1987 of al-Tirmidhi''s book. Write what the book grades in the first column, and three things the grading does not settle in the second. Under the table, write one sentence saying who you would ask about one of them.'
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u7.inv
+  title: Check an invented post
+  minutes: 30
+  brief: A confident post about one report has been passed around. Find what it says about the grading, what it leaves out, and write a fair reply that judges no report yourself.
+  steps:
+  - id: post
+    title: Read the post and its card
+    minutes: 8
+    blocks:
+    - type: story
+      text: 'An invented post says: "PROVEN. Scholars graded this report sound, so every version of it is sound and nobody can question it." Below it is a report about being mindful of God, following a bad deed with a good one that wipes it out, and good character.
+
+
+        No book, number or name is given.'
+    - type: inspect
+      id: card
+      prompt: Open each note on the card a teacher has made.
+      clues:
+      - id: book
+        label: 'Note A: where it is'
+        reveal: Jami al-Tirmidhi, report 1987. The printed edition of Shakir and others has the grading hasan sahih.
+      - id: copies
+        label: 'Note B: the copies'
+        reveal: Ibn Rajab records that al-Tirmidhi called it hasan, with hasan sahih in some copies.
+      - id: chain
+        label: 'Note C: the chain'
+        reveal: Ibn Rajab finds the grading of sound far-fetched and records hasan without challenging it there. He discusses problems in how the chain was narrated.
+      - id: routes
+        label: 'Note D: other routes'
+        reveal: Ibn Rajab also reports that related words of this advice come through other routes.
+  - id: sort
+    title: What does the post claim, and what is shown?
+    minutes: 10
+    blocks:
+    - type: sort
+      id: shown
+      evidence: guided
+      prompt: Sort each sentence by what the card shows.
+      categories:
+      - id: shown
+        label: The card shows it
+      - id: not
+        label: The card does not show it
+      items:
+      - id: s1
+        text: Some copies of the book have hasan sahih.
+        category: shown
+        feedback: Notes A and B show a grading with those words in a copy or edition.
+      - id: s2
+        text: Every version of the advice is sound.
+        category: not
+        feedback: The card gives no grading for each version.
+      - id: s3
+        text: Ibn Rajab finds the grading of sound far-fetched.
+        category: shown
+        feedback: Note C says so.
+      - id: s4
+        text: Nobody can question the grading.
+        category: not
+        feedback: Note C shows a scholar doing exactly that.
+      - id: s5
+        text: Related words come by other routes.
+        category: shown
+        feedback: Note D reports this.
+      - id: s6
+        text: Ibn Rajab says the report is false.
+        category: not
+        feedback: Nothing on the card says so.
+      hint: Find the note that says it. If none does, it is not shown.
+  - id: reply
+    title: Write a reply
+    minutes: 12
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A different post said a scholar settled everything about a report.
+      moves:
+      - label: What was graded
+        text: One report, as given in one book, with that book's words.
+      - label: What was not
+        text: Other versions, and what anyone is required to do.
+      - label: Where to look
+        text: The named book and place, or a qualified scholar.
+    - type: teachback
+      id: reply
+      prompt: 'Write a three-sentence reply: what was graded and by whom, what was questioned and by whom, and what stays open.'
+      model: The printed edition of al-Tirmidhi's book used here gives report 1987 as hasan sahih. Ibn Rajab records hasan, with hasan sahih in some copies; and he finds the word sound far-fetched. This does not settle every version or what anyone must do, and I have not opened the books myself.
+      criteria:
+      - It names where the grading stands and who questioned it.
+      - It keeps the question to what was questioned.
+      - It says at least one thing left open.
+    - type: choice
+      id: cover
+      evidence: independent
+      prompt: The post says the grading covers every version. Which sentence answers it best?
+      options:
+      - id: which
+        text: A grading belongs to what was graded; ask which words and route.
+        correct: true
+        feedback: Yes. It asks what the grade is attached to and adds no grade of your own.
+      - id: none
+        text: A grading covers nothing, since copies sometimes differ.
+        feedback: Copies differing is a reason to record carefully, not to drop every grading.
+      - id: all
+        text: A grading covers all versions, if the grader is well known.
+        feedback: Fame does not stretch a grading to words and routes it did not speak of.
+      unsure: What was the grade attached to?
+      hint: Ask which words the grade was given to.
+      retry:
+        prompt: Another invented post says one scholar's doubt cancels every report on a topic. Which answer is fair?
+        options:
+        - id: one
+          text: The doubt concerns what he discussed; other reports need their own look.
+          correct: true
+          feedback: Yes. It keeps his finding to what he discussed.
+        - id: all
+          text: The doubt concerns the topic, so all its reports are now in question.
+          feedback: One discussion does not reach reports that were not looked at.
+        - id: skip
+          text: The doubt concerns a detail, so it can be ignored in every case.
+          feedback: A doubt raised by a scholar deserves to be reported.
+  product: A three-sentence reply to the invented post, with the source of each claim noted beside it.
+  self_check:
+  - I named who gave each grading or doubt.
+  - I did not call the report sound or false myself.
+  - I wrote at least one thing the card does not settle.
+  paper: Copy the four notes onto four slips and the post onto another. Mark each claim in the post as shown or not shown, then write your reply underneath.
+checks:
+  a:
+    id: hd-g10.u7.ca
+    title: Check A
+    items:
+    - id: hd-g10.u7.ca.1
+      goal: hd-g10.u7.o1
+      kind: recall
+      rationale: Recall of lesson 25 on the grading words and copies.
+      type: choice
+      prompt: According to Ibn Rajab, what grading words did al-Tirmidhi give the report on being mindful of God?
+      options:
+      - id: has
+        text: Hasan, with hasan sahih in some copies.
+        correct: true
+        feedback: Yes. That is what Ibn Rajab records.
+      - id: sah
+        text: Sahih, with hasan in some copies.
+        feedback: The words are the other way round. Ibn Rajab records hasan, with the longer wording in some copies.
+      - id: dai
+        text: Weak, with hasan in some copies.
+        feedback: Weak is not one of the words recorded for this report here.
+      unsure: Which word does Ibn Rajab give first, and which appears in some copies?
+      hint: Ask which grading he records and what some copies add.
+    - id: hd-g10.u7.ca.2
+      goal: hd-g10.u7.o2
+      kind: meaning
+      rationale: Keeping chain and teaching apart (lesson 26).
+      type: choice
+      prompt: A scholar says one chain of a report has a break. What does this say, taken by itself?
+      options:
+      - id: chain
+        text: Something about that path of transmission.
+        correct: true
+        feedback: Yes. It is a statement about how those words were passed on.
+      - id: adv
+        text: Something about whether the advice is good.
+        feedback: A break in a chain is not a judgement of the advice.
+      - id: all
+        text: Something about every chain of the report.
+        feedback: Only one chain was described.
+      unsure: Which of chain, wording or teaching was looked at?
+      hint: Ask what the word chain covers.
+    - id: hd-g10.u7.ca.3
+      goal: hd-g10.u7.o3
+      kind: source
+      rationale: Using 16:43 for what it says, not beyond (lesson 27).
+      show: q:16:43
+      type: choice
+      prompt: Which sentence states what the verse shown tells its listeners, without adding to it?
+      options:
+      - id: ask
+        text: If they do not know, ask the followers of the Remembrance.
+        correct: true
+        feedback: Yes. That is what the verse tells them.
+      - id: grade
+        text: If they do not know, ask hadith scholars to grade it.
+        feedback: The verse does not mention hadith or grading. That is an application.
+      - id: guess
+        text: If they do not know, judge for themselves what seems right.
+        feedback: The verse directs them to ask, not to judge alone.
+      unsure: What does the verse tell people to do when they lack knowledge?
+      hint: Ask which words are in the verse and which were added.
+    - id: hd-g10.u7.ca.4
+      goal: hd-g10.u7.o4
+      kind: apply
+      rationale: Checking a confident grading (lesson 28).
+      type: choice
+      prompt: A message says "Graded sound!" and gives no name or book. What is the first thing to do?
+      options:
+      - id: who
+        text: Ask who graded it and where.
+        correct: true
+        feedback: Yes. Until then the grading cannot be verified, though you can search and note what you cannot show.
+      - id: share
+        text: Pass it on with the word maybe added.
+        feedback: Adding maybe does not check anything, and it spreads the claim.
+      - id: deny
+        text: Reply that the report is certainly weak.
+        feedback: Missing details do not show weakness.
+      unsure: What would you need before anyone could check this?
+      hint: Ask what is missing from the message.
+    - id: hd-g10.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Against the likely error that a grading settles every question.
+      type: choice
+      prompt: A booklet says a report is graded hasan by a named scholar. A reader says this also tells him what he must do today. What is fair?
+      options:
+      - id: sep
+        text: The grading concerns the report; a ruling is a further question.
+        correct: true
+        feedback: Yes. A grading does not by itself give a ruling for a person.
+      - id: 'yes'
+        text: The grading is positive, so it settles the duty for the reader.
+        feedback: A positive grading does not decide what a particular person must do.
+      - id: 'no'
+        text: The grading is hasan and not sahih, so the report means nothing.
+        feedback: Hasan is a grading in its own right, and this is not how to judge meaning.
+      unsure: What question did the grading answer, and what did it not answer?
+      hint: Ask what was graded, and what was not.
+  b:
+    id: hd-g10.u7.cb
+    title: Check B
+    items:
+    - id: hd-g10.u7.cb.1
+      goal: hd-g10.u7.o1
+      kind: recall
+      rationale: The same recall with a new example.
+      type: choice
+      prompt: You read "hasan sahih" in the Shakir edition. A handout says other copies show "hasan" but names none. What should your reference say?
+      options:
+      - id: both
+        text: Both wordings, the edition read, and that the handout names no copy.
+        correct: true
+        feedback: Yes. It records where each was read and what you do not know.
+      - id: print
+        text: The printed wording alone, since it can be seen.
+        feedback: That hides a known difference.
+      - id: short
+        text: The shorter wording alone, since it claims less.
+        feedback: Choosing the more cautious word still leaves your reader uninformed.
+      unsure: What would a reader need to check each word?
+      hint: Ask what differs and where each was read.
+    - id: hd-g10.u7.cb.2
+      goal: hd-g10.u7.o2
+      kind: meaning
+      rationale: Sorting chain, wording, teaching with new sentences.
+      type: sort
+      prompt: A scholar's note has three sentences. Sort each.
+      categories:
+      - id: chain
+        label: Chain
+      - id: wording
+        label: Wording
+      - id: teaching
+        label: Teaching
+      items:
+      - id: a
+        text: The third narrator did not hear from the second.
+        category: chain
+        feedback: This is about a link between people.
+      - id: b
+        text: Another route has the word always.
+        category: wording
+        feedback: This is about particular words.
+      - id: c
+        text: The report urges honesty in buying.
+        category: teaching
+        feedback: This is what the words advise.
+      hint: Does the sentence name people, words or advice?
+    - id: hd-g10.u7.cb.3
+      goal: hd-g10.u7.o4
+      kind: source
+      rationale: Using 49:6 without overstating it (lesson 28).
+      show: q:49:6
+      type: choice
+      prompt: Which habit does this verse support for someone who gets news they have not checked?
+      options:
+      - id: verify
+        text: Check the news before acting on it.
+        correct: true
+        feedback: Yes. The verse tells believers to check a wrongdoer's news; we borrow that habit for other news.
+      - id: refuse
+        text: Refuse every piece of news from others.
+        feedback: The verse asks for checking, not for rejecting everything.
+      - id: senders
+        text: Call whoever sent it a bad person.
+        feedback: The verse speaks of a wrongdoer's news; it does not tell you to label every sender.
+      unsure: What does the verse ask be done with the news?
+      hint: Ask what comes before any action.
+    - id: hd-g10.u7.cb.4
+      goal: hd-g10.u7.o3
+      kind: apply
+      rationale: Telling what a pupil may do (lesson 27).
+      type: choice
+      prompt: A pupil has two books that give different gradings. Which action is within a pupil's reach?
+      options:
+      - id: record
+        text: Record both gradings with their authors and places.
+        correct: true
+        feedback: Yes. That is accurate reporting.
+      - id: choose
+        text: Decide which grader knew the narrators better.
+        feedback: That is a judgement for people trained in it.
+      - id: merge
+        text: Combine the two into a middle grading.
+        feedback: There is no such thing to make; it would be your own grade.
+      unsure: Which action reports, and which judges?
+      hint: Ask what needs training in narrators.
+    - id: hd-g10.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting for the likely error.
+      type: choice
+      prompt: A poster says a report is "sahih" and therefore every story told about it is true. What is the fair reply?
+      options:
+      - id: just
+        text: The grading concerns the report, not each story told around it.
+        correct: true
+        feedback: Yes. It keeps the grading to what was graded.
+      - id: 'yes'
+        text: A sound report makes the stories about it sound as well.
+        feedback: Stories are separate claims and need their own support.
+      - id: 'false'
+        text: Stories are unreliable, so the grading of the report is too.
+        feedback: A doubtful story does not undo the grading of the report.
+      unsure: What exactly was graded here?
+      hint: Ask what was graded and what was added.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

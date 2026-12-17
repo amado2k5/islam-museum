@@ -1,0 +1,250 @@
+id: qr-g08.u3
+number: 3
+slug: unit-3
+title: Measured stops
+question: Where may you pause, and what does each mark say?
+intro: |
+  Thirteen verses of al-Hujurat carry two small stop marks. In this unit you find them, say what each one allows, learn what to do when there is no mark or your breath runs out, and make a plan for a long verse. The course has no recording and cannot check your recitation.
+lessons: [qr-g08.u3.l9, qr-g08.u3.l10, qr-g08.u3.l11, qr-g08.u3.l12]
+likely_error: "Treating every mark as an order to stop."
+repair: "Ask of each mark: what does it allow, and does it prefer anything? Sili prefers carrying on; jim leaves the choice open. Neither orders a stop."
+summary_points:
+  - "Sili: you may stop, but continuing is preferred."
+  - "Jim: stopping and continuing are both allowed."
+  - "No mark is neither a ban nor a recommendation. If forced to stop at a poor place, Ibn al-Jazari's poem says to go back and start from before; a teacher can say which places are poor."
+  - "A stop plan uses the printed marks and your breath. A qualified listener, not a page, can tell how you read."
+key_visual: qr-g08-u3-stop-chart
+handout:
+  title: My stop plan
+  task: |
+    Draw three columns: verse, word number of each mark, and what the mark says. Fill them for verses 49:9 and 49:12. Under the table, choose where you expect to breathe in verse 49:12 and write one question for a qualified listener.
+  needs: Paper, a pen and a printed copy of verses 49:9 and 49:12.
+investigation:
+  id: qr-g08.u3.inv
+  title: A card of marked places
+  minutes: 20
+  brief: "A reading circle wants one card showing the stop marks of some verses, what each mark says, and what the card cannot tell them."
+  steps:
+    - id: meanings
+      title: Write the key
+      minutes: 4
+      blocks:
+        - type: sort
+          id: key-sort
+          evidence: guided
+          prompt: "Sili means you may stop but continuing is preferred. Jim means both are allowed. Which mark does each line fit?"
+          categories:
+            - { id: sili, label: "sili only" }
+            - { id: jim, label: "jim only" }
+            - { id: both, label: "both marks" }
+          items:
+            - { id: a, text: "Carrying on is preferred.", category: sili, feedback: "Only sili states a preference." }
+            - { id: b, text: "Neither choice is put above the other.", category: jim, feedback: "Jim leaves it open." }
+            - { id: c, text: "A reader is allowed to stop.", category: both, feedback: "Each mark allows a stop." }
+            - { id: d, text: "A reader is not ordered to stop.", category: both, feedback: "Neither mark is an order." }
+          hint: "Ask which mark ranks one choice above the other."
+    - id: one
+      title: Verses 49:1 and 49:3
+      minutes: 6
+      blocks:
+        - type: verse
+          ref: "q:49:1"
+          numbered: true
+          marks:
+            - { words: [9], label: "Sili follows this word." }
+            - { words: [11], label: "Jim follows this word." }
+        - type: verse
+          ref: "q:49:3"
+          numbered: true
+          marks:
+            - { words: [13], label: "Jim follows this word." }
+        - type: choice
+          id: one-choice
+          evidence: guided
+          prompt: "Which line about these two verses belongs on the card?"
+          options:
+            - { id: right, text: "49:1 word 9 prefers carrying on; 49:3 word 13 is open.", correct: true, feedback: "Yes. One is sili and the other jim." }
+            - { id: swap, text: "49:1 word 9 is open; 49:3 word 13 prefers carrying on.", feedback: "Check the labels: word 9 of 49:1 is sili." }
+            - { id: stop, text: "Both marks require the reader to stop.", feedback: "Both allow a stop, but neither requires one." }
+          unsure: "Read each label again."
+          hint: "Match each word to the name of its mark."
+    - id: two
+      title: Verse 49:5 and the limits
+      minutes: 5
+      blocks:
+        - type: verse
+          ref: "q:49:5"
+          numbered: true
+          marks:
+            - { words: [9], label: "Jim follows this word." }
+        - type: teachback
+          id: card-say
+          prompt: "Add verse 49:5 to your card. Then write one line saying what the card cannot tell a reader."
+          model: |
+            49:5, after word 9: jim, stopping and continuing are both allowed. The card cannot tell a reader whether their recitation is sound.
+          criteria:
+            - "The word number and the name of the mark are given."
+            - "The meaning says both choices are allowed."
+            - "A limit of the card is stated."
+    - id: finish
+      title: A verse with no mark
+      minutes: 5
+      blocks:
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A member wants to add \"49:6: no stopping allowed\" because it has no mark. What do you write instead?"
+          options:
+            - { id: silent, text: "49:6 has no mark; ask a teacher about pauses.", correct: true, feedback: "Yes. A missing mark is not a ban." }
+            - { id: ban, text: "49:6 has no mark, so no pause at all is permitted.", feedback: "The page gives no guidance there; it does not forbid." }
+            - { id: any, text: "49:6 has no mark, so any place is as good.", feedback: "A missing mark does not make places equal." }
+          unsure: "What can a missing sign tell you?"
+          hint: "Ask whether silence is the same as a command."
+          retry:
+            prompt: "Another member writes \"49:6: stop halfway\" on the card. What do you do?"
+            options:
+              - { id: remove, text: "Remove it, as no printed mark says that.", correct: true, feedback: "Yes. The card records what is printed." }
+              - { id: keep, text: "Keep it, as a long verse needs a set stop.", feedback: "Length does not create a mark." }
+              - { id: jim, text: "Keep it, and call that place a jim.", feedback: "Jim is a printed mark, and none is printed there." }
+  product: "A card giving the marks of verses 49:1, 49:3 and 49:5, a line about 49:6, and one limit of the card."
+  self_check:
+    - "Each mark has a verse, a word number and a meaning."
+    - "No line says a reader must stop."
+    - "The line about 49:6 does not forbid pausing."
+    - "The card does not promise to check anyone's recitation."
+  paper: "Write each verse number on its own line. Beside it, write the word number and mark, or write no mark. Finish with one sentence about what the card cannot tell a reader."
+checks:
+  a:
+    id: qr-g08.u3.ca
+    title: Check A
+    items:
+      - id: qr-g08.u3.ca.1
+        goal: qr-g08.u3.o1
+        kind: recall
+        rationale: "Recall of the meaning of sili, from lesson 9."
+        type: choice
+        prompt: "What does the sili mark say?"
+        options:
+          - { id: pref, text: "You may stop; carrying on is preferred.", correct: true, feedback: "Yes. Both halves are in the meaning." }
+          - { id: open, text: "You may stop or go on, with no preference.", feedback: "That is jim. Sili puts one choice first." }
+          - { id: must, text: "You have to stop before you go any further.", feedback: "Sili does not order a stop." }
+        unsure: "Does sili put one choice first?"
+        hint: "Ask what is allowed and what is preferred."
+      - id: qr-g08.u3.ca.2
+        goal: qr-g08.u3.o2
+        kind: meaning
+        rationale: "Meaning of jim, from lesson 10."
+        type: choice
+        prompt: "What does it mean that jim leaves the choice open?"
+        options:
+          - { id: both, text: "Stopping and continuing are both allowed.", correct: true, feedback: "Yes. Neither is stated as better." }
+          - { id: unknown, text: "The meaning of the mark is not yet known.", feedback: "The meaning is known: both choices are allowed." }
+          - { id: skip, text: "A reader should carry on and not pause.", feedback: "Jim allows a pause." }
+        unsure: "Think about the two choices a reader has."
+        hint: "Ask what a reader may do at this mark."
+      - id: qr-g08.u3.ca.3
+        goal: qr-g08.u3.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Forced stop in a verse with no mark, from lesson 11."
+        type: choice
+        prompt: "A reader is forced to pause inside this verse, at a place a teacher calls unsuitable. What does Ibn al-Jazari's poem say to do?"
+        options:
+          - { id: back, text: "Go back and start from before.", correct: true, feedback: "Yes. That mends a forced stop at a poor place." }
+          - { id: next, text: "Start at the very next word.", feedback: "The poem says to start from before." }
+          - { id: end, text: "Leave out the rest of the verse.", feedback: "Nothing is left out. The reader goes back and reads on." }
+        unsure: "Think about where a reader restarts."
+        hint: "Ask in which direction the reader moves before going on."
+      - id: qr-g08.u3.ca.4
+        goal: qr-g08.u3.o4
+        kind: apply
+        rationale: "Using marks to plan, from lesson 12."
+        type: choice
+        prompt: "Verse 49:8 has 7 words and a jim mark after word 4. A reader needs one breath inside it. Which plan fits?"
+        options:
+          - { id: four, text: "Breathe after word 4.", correct: true, feedback: "Yes. Jim allows a stop there." }
+          - { id: three, text: "Breathe after word 3.", feedback: "No mark follows word 3." }
+          - { id: six, text: "Breathe after word 6.", feedback: "No mark follows word 6." }
+        unsure: "Where is the printed guidance?"
+        hint: "Ask which place has a mark."
+      - id: qr-g08.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at treating every mark as an order."
+        type: choice
+        prompt: "Verse 49:10 has a jim mark after word 6. A pupil reads past it without pausing. What can you say?"
+        options:
+          - { id: fine, text: "The mark allows that.", correct: true, feedback: "Yes. Jim allows continuing as well as stopping." }
+          - { id: missed, text: "He missed a required stop.", feedback: "Jim requires nothing." }
+          - { id: sound, text: "His recitation is now proven sound.", feedback: "A mark cannot judge a voice." }
+        unsure: "Does jim give a command?"
+        hint: "Ask what the mark lets a reader do."
+  b:
+    id: qr-g08.u3.cb
+    title: Check B
+    items:
+      - id: qr-g08.u3.cb.1
+        goal: qr-g08.u3.o2
+        kind: recall
+        rationale: "Recall of which mark has no preference, from lesson 10."
+        type: choice
+        prompt: "Which mark in this passage allows either choice and states no preference?"
+        options:
+          - { id: jim, text: "jim", correct: true, feedback: "Yes. Stopping and continuing are both allowed." }
+          - { id: sili, text: "sili", feedback: "Sili prefers continuing." }
+          - { id: none, text: "neither one", feedback: "One of the two marks does leave it open." }
+        unsure: "Think about which mark prefers carrying on."
+        hint: "Rule out the mark with a preference."
+      - id: qr-g08.u3.cb.2
+        goal: qr-g08.u3.o1
+        kind: meaning
+        rationale: "Meaning of preferred, from lesson 9."
+        type: choice
+        prompt: "Continuing is preferred at sili. What does preferred mean here?"
+        options:
+          - { id: better, text: "The better choice, with stopping still allowed.", correct: true, feedback: "Yes. It ranks the choices without banning one." }
+          - { id: only, text: "The only choice a reader is permitted to make.", feedback: "Stopping is allowed too." }
+          - { id: easy, text: "The choice that takes a reader the least breath.", feedback: "Carrying on may take more breath. The word is about which is better." }
+        unsure: "Is the other choice still open?"
+        hint: "Ask whether preferred is the same as required."
+      - id: qr-g08.u3.cb.3
+        goal: qr-g08.u3.o4
+        kind: source
+        show: "q:49:11"
+        rationale: "Finding printed marks in a long verse, from lesson 12."
+        type: choice
+        prompt: "Find the marks in this verse, counting words from the right. After which words may a reader stop, although carrying on is preferred?"
+        options:
+          - { id: right, text: "After words 22 and 28.", correct: true, feedback: "Yes. Both are sili places." }
+          - { id: mix, text: "After words 28 and 33.", feedback: "One of these has a different mark. Compare the two shapes." }
+          - { id: near, text: "After words 21 and 27.", feedback: "Count again. The mark comes after the word." }
+        unsure: "Look for the two shapes and tell them apart."
+        hint: "First find every small mark, then ask which kind ranks a choice."
+      - id: qr-g08.u3.cb.4
+        goal: qr-g08.u3.o3
+        kind: apply
+        show: "q:49:4"
+        rationale: "A missing mark, from lesson 11."
+        type: choice
+        prompt: "A pupil wants to know whether the print suggests a place to pause inside this verse. What is the careful answer?"
+        options:
+          - { id: ask, text: "It gives no guidance here; ask a teacher.", correct: true, feedback: "Yes. There is no mark inside it, and judging a place needs a qualified teacher." }
+          - { id: ban, text: "It forbids any pause inside the verse.", feedback: "Silence on the page is not a ban." }
+          - { id: good, text: "It approves a pause at any word.", feedback: "Silence on the page is not a recommendation." }
+        unsure: "Search the verse for small signs before you answer."
+        hint: "Ask what the page actually prints inside this verse."
+      - id: qr-g08.u3.cb.5
+        goal: transfer
+        kind: apply
+        show: "q:49:9"
+        rationale: "Transfer aimed at treating every mark as an order, in another verse."
+        type: choice
+        prompt: "A pupil says every mark in this verse is a stop she must make, and asks where the choice is left fully open. What is right?"
+        options:
+          - { id: may, text: "After word 20; and no mark here orders a stop.", correct: true, feedback: "Yes. That place has jim. The others prefer carrying on, and none orders a stop." }
+          - { id: two, text: "After words 7 and 26; the third mark orders a stop.", feedback: "Compare the shapes. Neither kind orders a stop." }
+          - { id: none, text: "Nowhere; each of the three marks orders a stop.", feedback: "Each mark leaves stopping as a choice." }
+        unsure: "Find each mark and recall what its shape says."
+        hint: "Ask of each mark whether it ranks one choice above the other."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

@@ -1,0 +1,218 @@
+id: qr-g11.u3
+number: 3
+slug: unit-3
+title: Witness even against yourself
+question: "What makes testimony just?"
+intro: |
+  Qur'an 4:135 asks for firmness in justice, even when the truth counts against oneself or one's family. In this unit you restate the verse with its conditions, meet two commentators on testimony against oneself, weigh the pull of loyalty, and learn where jurists differ.
+lessons: [qr-g11.u3.l9, qr-g11.u3.l10, qr-g11.u3.l11, qr-g11.u3.l12]
+likely_error: "Thinking that loyalty to someone close is a good reason to stay silent or to bend what you know."
+repair: "Say what you know, mark what you do not know, and add no guess. If speaking could put someone at risk, tell a trusted adult. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. Do not wait to collect proof."
+summary_points:
+  - "Qur'an 4:135 asks for firmness in justice as witnesses for Allah, even against oneself, parents or relatives, for rich and poor alike."
+  - "al-Zamakhshari and al-Razi read testimony against oneself as admitting what one owes."
+  - "al-Tabari reports that twisting testimony or holding it back is one reading of the closing warning."
+  - "The verse does not say how to weigh loyalty against harm in practice."
+  - "al-Qurtubi records that jurists differ on whether relatives may testify for each other."
+key_visual: qr-g11-u3-pulls
+handout:
+  title: The plain statement
+  task: |
+    Draw three columns: what I saw, what I did not see, and what pulls at me. Fill them for a fictional witness. Then write the witness statement using only the first column, and one sentence from the second that admits what is not known.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u3.inv
+  title: A statement that leans
+  minutes: 30
+  brief: "At the fictional Reedmere community garden, a water barrel was tipped over. Dalia saw it happen and it was her cousin. Her first statement leans. Find where, and rewrite it."
+  steps:
+    - id: facts
+      title: What Dalia knows
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Dalia's notes: "I saw my cousin Idris pull the barrel to move it. It tipped and the water ran out. I did not see whether the ground under it was uneven. I borrowed the garden trowel last week and still have it."
+        - type: story
+          text: |
+            Her first statement: "The barrel fell, probably because the ground is bad. Idris is always careful. Anyway I was busy and did not see much."
+        - type: sort
+          id: knows
+          evidence: guided
+          prompt: Which sentences are supported by Dalia's notes?
+          categories:
+            - { id: yes, label: Her notes support it }
+            - { id: no, label: Her notes do not }
+          items:
+            - { id: a, text: "Idris pulled the barrel and it tipped.", category: yes, feedback: "Her notes say she saw this." }
+            - { id: b, text: "Bad ground made it fall.", category: no, feedback: "She did not see the ground." }
+            - { id: c, text: "She did not see much.", category: no, feedback: "She saw the pull and the tipping." }
+            - { id: d, text: "She still has the garden trowel.", category: yes, feedback: "This counts against her own tidiness, and it is in her notes." }
+          hint: "Find each sentence, or its opposite, in the notes."
+    - id: pulls
+      title: Name what bends it
+      minutes: 7
+      blocks:
+        - type: choice
+          id: bend
+          evidence: guided
+          prompt: The gardener asks who has any of the tools. What fits the reading of testimony against oneself as admitting what one owes?
+          options:
+            - { id: own, text: "Dalia says that she still has the trowel.", correct: true, feedback: "Yes. The trowel is due back, and she says so although nobody asked about her by name." }
+            - { id: wait, text: "Dalia waits to be asked by name.", feedback: "The question already reaches her, and she knows the answer." }
+            - { id: other, text: "Dalia says that several people use the tools.", feedback: "That may be true, but it does not admit what she owes." }
+          unsure: "What is in Dalia's hands that belongs to others?"
+          hint: "Look at the last sentence of her notes."
+    - id: rewrite
+      title: Rewrite the statement
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: statement
+          prompt: "Rewrite Dalia's statement in three or four sentences."
+          model: |
+            I saw my cousin Idris pull the barrel to move it, and it tipped over. I did not see whether the ground under it was uneven. I also still have the garden trowel that I borrowed last week.
+          criteria:
+            - "It says what Dalia saw, including who pulled the barrel."
+            - "It says honestly what she did not see and adds no guess."
+            - "It admits what she owes."
+  product: "A rewritten witness statement and a note of what was changed."
+  self_check:
+    - "Every sentence comes from Dalia's notes."
+    - "I removed the excuse and the praise that stood in place of facts."
+    - "I did not say whether Idris meant to do it."
+    - "I can name one thing the verse does not settle about this case."
+  paper: "Copy the notes and the first statement. Cross out each unsupported sentence, then write the new statement underneath."
+checks:
+  a:
+    id: qr-g11.u3.ca
+    title: Check A
+    items:
+      - id: qr-g11.u3.ca.1
+        goal: qr-g11.u3.o2
+        kind: recall
+        rationale: "Recall of the reading taught in lesson 10."
+        type: choice
+        prompt: "How do al-Zamakhshari and al-Razi explain testimony against oneself?"
+        options:
+          - { id: owe, text: "As admitting what one owes.", correct: true, feedback: "Yes. This is the reading both give." }
+          - { id: all, text: "As announcing every private mistake to everyone.", feedback: "Their reading speaks of what one owes, which is narrower." }
+          - { id: low, text: "As speaking humbly about one's own abilities.", feedback: "That is about manner and opinion, not about testimony." }
+        unsure: "Think about what a person could be holding back from another."
+        hint: "Ask what a witness has to say when the facts are about the witness."
+      - id: qr-g11.u3.ca.2
+        goal: qr-g11.u3.o1
+        kind: meaning
+        rationale: "Restating the verse with its conditions, lesson 9."
+        type: choice
+        prompt: "Which short summary of the request in Qur'an 4:135 adds nothing and keeps its main conditions?"
+        options:
+          - { id: full, text: "Be firm in justice as witnesses for Allah, even against yourselves or family, for rich or poor, and do not let passion turn you from truth.", correct: true, feedback: "Yes. It keeps who is named and the warning." }
+          - { id: enemy, text: "Be firm in justice as witnesses for Allah, especially against people you dislike.", feedback: "Dislike is not what this verse names." }
+          - { id: poor, text: "Be firm in justice as witnesses for Allah, and lean towards the poor.", feedback: "The verse gives neither rich nor poor a lean." }
+        unsure: "List the people the verse names, then compare each option."
+        hint: "Check each option for a group or a lean that you cannot find in the verse."
+      - id: qr-g11.u3.ca.3
+        goal: transfer
+        kind: source
+        show: "q:4:135"
+        rationale: "Using the source in a new case against the unit's likely error."
+        type: choice
+        prompt: "A fictional referee's aunt plays in a chess match and touches a piece she then does not move. The referee saw it. Which answer is supported by the verse shown?"
+        options:
+          - { id: say, text: "Family closeness is no reason to deny what the referee saw.", correct: true, feedback: "Yes. The verse names testimony against relatives." }
+          - { id: protect, text: "Protecting an aunt comes before saying what was seen.", feedback: "Look at whom the verse names. It does not make this exception." }
+          - { id: rule, text: "The verse states what the penalty in a chess match is.", feedback: "The verse gives no rule about games." }
+        unsure: "Which words of the verse concern relatives?"
+        hint: "Find the list that follows the words even though it be against."
+      - id: qr-g11.u3.ca.4
+        goal: qr-g11.u3.o3
+        kind: apply
+        rationale: "Judging the pull of loyalty, lesson 11."
+        type: choice
+        prompt: "A fictional team captain is asked whether her teammate took an extra turn. She saw it happen. Which reply is fair?"
+        options:
+          - { id: true, text: "\"Yes, I saw her take two turns. I don't know whether she lost count.\"", correct: true, feedback: "Yes. It says what was seen and marks what is unknown." }
+          - { id: shield, text: "\"I was looking somewhere else at the time.\"", feedback: "This is untrue, and it is loyalty bending the account." }
+          - { id: judge, text: "\"Yes, and she did it to cheat.\"", feedback: "The captain saw the turns, not the teammate's purpose." }
+        unsure: "What did the captain see, and what could she not see?"
+        hint: "Separate the action from any reason for it."
+      - id: qr-g11.u3.ca.5
+        goal: qr-g11.u3.o4
+        kind: apply
+        rationale: "Keeping the discussed question apart from the verse, lesson 12."
+        type: choice
+        prompt: "A fictional pupil asks, \"May a grandmother testify for her grandson?\" What is the honest answer from this unit?"
+        options:
+          - { id: differ, text: "Jurists differ on relatives testifying for each other; a real case needs a qualified person.", correct: true, feedback: "Yes. It reports the difference and gives no verdict." }
+          - { id: yes, text: "Yes, because the verse tells relatives to support one another.", feedback: "The verse shown in this unit does not say that." }
+          - { id: no, text: "No, because the verse forbids it.", feedback: "The verse speaks of testimony against relatives and states no such ban." }
+        unsure: "Which did the unit show you: an answer, or a difference?"
+        hint: "Ask what al-Qurtubi records about this kind of question."
+  b:
+    id: qr-g11.u3.cb
+    title: Check B
+    items:
+      - id: qr-g11.u3.cb.1
+        goal: qr-g11.u3.o4
+        kind: recall
+        rationale: "Recall of what al-Qurtubi records, lesson 12."
+        type: choice
+        prompt: "What does al-Qurtubi record that jurists differ on, when discussing Qur'an 4:135?"
+        options:
+          - { id: for, text: "Whether relatives may testify for each other.", correct: true, feedback: "Yes." }
+          - { id: rich, text: "Whether a rich person may be a witness at all.", feedback: "The lesson reported no such question." }
+          - { id: truth, text: "Whether a witness needs to be truthful.", feedback: "The verse itself warns against lapsing from truth." }
+        unsure: "The question concerns people who are close to each other."
+        hint: "Think about which direction of testimony the verse does not speak of."
+      - id: qr-g11.u3.cb.2
+        goal: qr-g11.u3.o3
+        kind: meaning
+        rationale: "What the verse leaves open, lesson 11."
+        type: choice
+        prompt: "Which question does Qur'an 4:135 leave open?"
+        options:
+          - { id: weigh, text: "How to weigh loyalty against possible harm in a particular case.", correct: true, feedback: "Yes. The verse gives no method for this." }
+          - { id: kin, text: "Whether relatives are included.", feedback: "They are named." }
+          - { id: poor, text: "Whether the poor are included.", feedback: "They are named beside the rich." }
+        unsure: "Cross off what the verse names outright."
+        hint: "Look for the question that needs facts about one situation."
+      - id: qr-g11.u3.cb.3
+        goal: qr-g11.u3.o1
+        kind: source
+        show: "q:4:135"
+        rationale: "Reading the verse's reason and warning from the source, lesson 9."
+        type: choice
+        prompt: "According to the verse shown, why is the witness not to lean on account of a person's wealth or poverty?"
+        options:
+          - { id: nearer, text: "Allah has a greater claim on both of them than the witnesses have.", correct: true, feedback: "Yes. Pickthall writes 'nearer unto both'. al-Tabari explains it as a greater claim and better knowledge of their good, not distance." }
+          - { id: same, text: "Rich and poor people have the same amount of money in the end.", feedback: "The verse says nothing of the kind." }
+          - { id: none, text: "Money matters are outside testimony.", feedback: "The verse names the case of a rich or poor person within testimony." }
+        unsure: "Find the words about the rich and the poor and read on."
+        hint: "Which word in the verse introduces a reason?"
+      - id: qr-g11.u3.cb.4
+        goal: qr-g11.u3.o2
+        kind: apply
+        rationale: "Applying the reading of testimony against oneself, lesson 10."
+        type: choice
+        prompt: "A fictional photographer was lent a stand by a school club and has not returned it. The club is listing missing items. Which act fits testimony against oneself?"
+        options:
+          - { id: tell, text: "Telling the club that he still has the stand.", correct: true, feedback: "Yes. He admits what he owes." }
+          - { id: help, text: "Offering to help search the cupboards.", feedback: "That hides what he already knows." }
+          - { id: said, text: "Saying that stands often go missing.", feedback: "A general remark admits nothing." }
+        unsure: "What does he know that the club does not?"
+        hint: "Ask what is due to the club."
+      - id: qr-g11.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The likely error of silence out of loyalty in a new setting."
+        type: choice
+        prompt: "A fictional friend says, \"Real friends see nothing.\" You saw your friend take the last of the shared paint and are asked who used it. What is the best reply to him?"
+        options:
+          - { id: honest, text: "I can care about you and still say truthfully what I saw.", correct: true, feedback: "Yes. Care does not need a false account." }
+          - { id: quiet, text: "All right, silence does no harm to anyone.", feedback: "Others may be suspected, and what you know is kept back." }
+          - { id: cruel, text: "I will say you always waste things, to prove I am fair.", feedback: "Fairness does not mean adding claims you did not see." }
+        unsure: "Is being truthful the same as being against your friend?"
+        hint: "Look for a reply that neither hides nor adds."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

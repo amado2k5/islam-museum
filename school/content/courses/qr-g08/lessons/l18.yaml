@@ -1,0 +1,141 @@
+id: qr-g08.u5.l18
+unit: qr-g08.u5
+number: 18
+slug: what-justly-adds
+title: Peace that is fair
+question: "What does \"justly\" add to making peace?"
+outcome:
+  id: qr-g08.u5.o2
+  can: explain what justice and fairness add to making peace in verse 9
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: justly, term: justly, plain: "in a fair way that gives each side what is right" }
+  - { id: equitable, term: equitable, plain: "fair; the English meaning of verse 9 uses this word" }
+sources: ["q:49:9", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Is any peace enough?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils argue because one of them used up all the glue that they were meant to share. A third pupil says, "Just shake hands. Quiet is all that matters." The arguing stops, but one pupil still has no glue.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from this quiet ending?
+        options:
+          - { id: fair, text: "Anything that puts right what happened.", correct: true, feedback: "Many would say so. The problem is still there. Now see what verse 9 says about how to make peace." }
+          - { id: loud, text: "A longer argument, so that one person wins.", feedback: "A longer argument would not give anyone glue. Think about what is still wrong." }
+          - { id: nothing, text: "Nothing, since they are no longer arguing.", feedback: "The noise has stopped. Ask whether the problem has." }
+        unsure: "Ask what has changed for the pupil with no glue."
+        hint: "Compare the noise with the problem."
+
+  - id: read
+    title: The words about fairness
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:9"
+        teach_heading: What the verse says
+        teach: |
+          Believers who fight are to be brought to peace. If one side wrongs the other, the verse says to fight it until it returns to God's command. Then peace is to be made between them justly. The verse adds that people should be fair, and that God loves those who are fair.
+        applies: |
+          We look at how the second peace is described, and apply the verse to no conflict. This speaks to the believers as a community, about groups that fight. It is never a task for a pupil: do not join a fight or punish anyone; get away and tell a trusted adult.
+      - type: gloss
+        term: justly
+      - type: gloss
+        term: equitable
+      - type: text
+        text: |
+          Compare the two places where peace is asked for. The first says to make peace. The second says to make peace *justly*, and then asks for fairness. It comes after the case where one side has done wrong. Justice is named at this later step; that does not mean the first peacemaking may be unfair.
+
+          Ibn Kathir explains that this means being fair in judging the dispute that happened between them.
+
+          So a peace that only brings quiet falls short of what the second step asks. Fairness also does not mean splitting everything in half. It asks what is right in the case.
+      - type: more
+        title: Where the explanation comes from
+        text: "The explanation of fairness here is from an English abridgement of Ibn Kathir's commentary, restated in our own words. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil compares two endings to the glue quarrel. In one, both say sorry and stop. In the other, the one who used the glue also brings more to share."
+        moves:
+          - { label: Observe, text: "Both endings stop the argument." }
+          - { label: Ask, text: "Which one deals with what was done? Only the second." }
+          - { label: Limit, text: "This is our small example of fairness. The verse itself speaks of fighting between believers." }
+      - type: safety
+        title: When it is more than a quarrel
+        text: "If someone is being hurt, threatened or frightened, do not try to settle it yourself. Tell a trusted adult straight away, even after one incident, without proof and without confronting anyone. No one who is being hurt has to make friends with the person hurting them; they tell an adult. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number."
+
+  - id: try
+    title: Quiet or fair?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: endings
+        evidence: guided
+        prompt: "In each case, does the ending only bring quiet, or does it also deal with what was done?"
+        categories:
+          - { id: quiet, label: "Quiet only" }
+          - { id: fair, label: "Deals with what was done" }
+        items:
+          - { id: a, text: "One pupil lost the other's book. They agree never to mention it, and no book is returned.", category: quiet, feedback: "Silence does not bring the book back." }
+          - { id: b, text: "One pupil lost the other's book. She replaces it, and they agree to work together again.", category: fair, feedback: "The loss is put right." }
+          - { id: c, text: "One pupil took the other's turn. A friend tells them both to forget it, and no turn is given back.", category: quiet, feedback: "The missed turn is still missed." }
+          - { id: d, text: "One pupil took the other's turn. He gives the next turn to the one who missed it.", category: fair, feedback: "What was taken is given back." }
+        hint: "Ask whether anything that was wrong is now put right."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"To be fair, always blame both sides the same amount.\" What is a better reply?"
+        options:
+          - { id: case, text: "Fairness looks at what each side actually did.", correct: true, feedback: "Yes. The verse itself speaks of a case where one side wrongs the other." }
+          - { id: half, text: "Equal blame is right, because both groups are believers.", feedback: "Both are called believers, yet the verse still speaks of one doing wrong to the other." }
+          - { id: win, text: "Fairness means the stronger side should decide the ending.", feedback: "Strength does not show what is right. Look at what was done." }
+        unsure: "Think of a case where only one person did the harm."
+        hint: "Ask whether equal blame fits a case where only one side did wrong."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two players agree on the facts: one broke the other's kite by pulling its string. They want to be friends again. Which ending is both peaceful and fair?"
+        options:
+          - { id: mend, text: "He helps mend the kite and they fly it together.", correct: true, feedback: "Yes. It ends the quarrel and deals with the damage." }
+          - { id: sorry, text: "Both say sorry for the kite and leave it broken.", feedback: "Only one broke it, and it stays broken. What still needs doing?" }
+          - { id: back, text: "The owner breaks something of his in return.", feedback: "That adds a new harm and is unlikely to bring peace." }
+        unsure: "Look for an ending that does two things."
+        hint: "Ask what happens to the kite and to the friendship."
+        reason:
+          prompt: "Why does this ending fit the idea of peace made justly?"
+          options:
+            - { id: two, text: "It stops the quarrel and also puts the harm right.", correct: true, feedback: "Yes. Both parts are there. This is our use of the idea, not a ruling on the case." }
+            - { id: fast, text: "It is the fastest way to make the two stop talking.", feedback: "Speed is not the point, and mending may take longer." }
+            - { id: same, text: "It treats both players as having done the same thing.", feedback: "They did not do the same thing. The facts say one broke the kite." }
+        retry:
+          prompt: "Two pupils agree that one spilled water on the other's drawing by accident. Which ending is peaceful and fair?"
+          options:
+            - { id: redo, text: "The one who spilled helps to redo the drawing.", correct: true, feedback: "Yes. It was an accident, and the damage can still be dealt with." }
+            - { id: spill, text: "The artist spills water on the other pupil's page.", feedback: "That makes a second damaged page." }
+            - { id: hush, text: "Both agree never to speak about the drawing.", feedback: "The drawing is still spoiled." }
+
+recall:
+  - { id: qr-g08.u5.l18.r1, q: "What word does verse 9 add when it asks for peace the second time?", a: "Justly. It also asks for fairness." }
+  - { id: qr-g08.u5.l18.r2, q: "What does Ibn Kathir explain about that justice?", a: "That it means being fair in judging the dispute that happened between the two." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a small quarrel about a shared object, with no real names. Write one ending that only brings quiet and one that also puts the problem right. Under them, write one line saying how you can tell the two apart.

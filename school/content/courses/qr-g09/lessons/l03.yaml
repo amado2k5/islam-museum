@@ -1,0 +1,131 @@
+id: qr-g09.u1.l3
+unit: qr-g09.u1
+number: 3
+slug: three-kinds-of-sentence
+title: Three kinds of sentence
+question: How are a translation, a restatement and a commentary different?
+outcome:
+  id: qr-g09.u1.o3
+  can: label a sentence about verse 12:4 as translation, restatement or commentary and say how you know
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: translation, term: translation, plain: "a passage put into another language by a translator" }
+  - { id: restatement, term: restatement, plain: "your own words for what a passage says" }
+  - { id: commentary, term: commentary, plain: "a scholar's explanation of a passage, also called tafsir" }
+sources: ["q:12:4", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Three sentences
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented pupils argue. Maya says, "The verse says the planets are his brothers." Adam says, "No, a commentary says that." Who has kept the sources apart?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you go: Why might it matter who says a sentence about a verse?"
+        options:
+          - { id: source, text: "A reader can check it in the right place.", correct: true, feedback: "A good first guess: a label tells a reader where to look. Test it with verse 12:4." }
+          - { id: longer, text: "A longer sentence is always more correct.", feedback: "Length does not show where an idea comes from. Think about checking." }
+          - { id: none, text: "It does not matter if the idea sounds right.", feedback: "An idea can sound right and still not be in the verse." }
+        unsure: "Imagine a friend asks you to show where you found it."
+        hint: "Ask how a reader could test the sentence."
+
+  - id: read
+    title: Three layers
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:4"
+        teach: |
+          Yusuf speaks to his father. He says he saw in a dream eleven planets, the sun and the moon, and saw them prostrating themselves before him, which means bowing right down to the ground.
+        applies: |
+          This one verse is used to practise three kinds of sentence. It tells what Yusuf said to his father. It does not say in this place what the planets, the sun or the moon stand for.
+      - type: gloss
+        term: translation
+      - type: gloss
+        term: restatement
+      - type: gloss
+        term: commentary
+      - type: figure
+        asset: qr-g09-u1-three-layers
+      - type: text
+        text: |
+          The English beside the Arabic is a translation by Pickthall. The paragraph headed by the verse is the school's restatement. The abridged English Ibn Kathir gives commentary: scholars explain that the eleven stars stand for Yusuf's brothers, and the sun and moon for his father and mother. Note that Pickthall writes planets, while this commentary writes stars.
+      - type: more
+        title: Where this comes from
+        text: "The commentary points in this lesson were read in the abridged English Ibn Kathir and are told here in the school's own words. No scholar has checked them."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          Each layer answers a different question. The translation answers: how did this translator put the passage into English? The restatement answers: how would I say what it reports? The commentary answers: how does a named scholar explain it? Asking the question helps you choose the label.
+      - type: example
+        title: A worked example
+        setup: "Label three sentences about verse 12:4."
+        moves:
+          - { label: Translation, text: "Pickthall's own words: \"Lo! I saw in a dream eleven planets\"." }
+          - { label: Restatement, text: "Yusuf told his father that in a dream the planets, sun and moon prostrated before him." }
+          - { label: Commentary, text: "Ibn Kathir reports that the sun and moon stand for his parents." }
+
+  - id: try
+    title: Label them
+    minutes: 3
+    blocks:
+      - type: sort
+        id: label
+        evidence: guided
+        prompt: Label each sentence.
+        categories:
+          - { id: tr, label: Translation }
+          - { id: re, label: Restatement }
+          - { id: co, label: Commentary }
+        items:
+          - { id: a, text: "Pickthall's words: \"I saw them prostrating themselves unto me.\"", category: tr, feedback: "These are the translator's words, as shown." }
+          - { id: b, text: "In my words: Yusuf saw them prostrate before him in a dream.", category: re, feedback: "It puts the verse in new words and adds no explanation." }
+          - { id: c, text: "Ibn Kathir reports that the eleven stars stand for his brothers.", category: co, feedback: "It says what something stands for, and names a work you can check." }
+          - { id: d, text: "In my words: Yusuf spoke to his father about a dream.", category: re, feedback: "It is your own wording of what the verse says." }
+        hint: "Ask: whose words are these, and do they explain something the verse does not state?"
+
+  - id: repair
+    title: The mistake to fix
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is: *my restatement is what the verse says*. A restatement can drop a detail or add one. Say *in my words* before it, give the number, and keep the translation beside it. A commentary point needs its scholar or work named. It is not the verse, and a name alone does not prove it: check what that work says.
+
+          Test a restatement by reading it beside the translation. Has something gone, such as the sun or the moon? Has something arrived, such as a feeling, a reason or a place? Is *some* now *all*, or *may* now *must*? Fix the sentence before you use it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A poster reads: 12:4 says Yusuf's brothers will prostrate before him. What is the best repair?"
+        options:
+          - { id: split, text: "Give the dream as the verse says it, then name the commentary for the brothers.", correct: true, feedback: "Yes. Each layer is kept apart and can be checked." }
+          - { id: drop, text: "Remove the verse number and keep the sentence, so that it no longer seems to claim that the verse itself says this.", feedback: "Without a number nobody can check it, and the mix stays." }
+          - { id: quote, text: "Put the whole sentence in quotation marks.", feedback: "Quotation marks would claim these are a translator's or the verse's words." }
+        unsure: "Which part of the poster is not stated in verse 12:4?"
+        hint: "Look for brothers in the verse shown."
+        retry:
+          prompt: "Another poster reads: Pickthall says the sun is Yusuf's father. What is wrong?"
+          options:
+            - { id: wrong, text: "This is a commentary point, not Pickthall's wording of 12:4.", correct: true, feedback: "Yes. Pickthall's verse names the sun and does not say whom it stands for." }
+            - { id: fine, text: "Nothing, because a translator explains everything a verse means as part of the translation.", feedback: "A translation gives the passage in another language. This explanation is from commentary." }
+            - { id: sun, text: "The verse does not mention the sun.", feedback: "It does: look at verse 4 again." }
+
+recall:
+  - { id: qr-g09.u1.l3.r1, q: "What is a restatement?", a: "Your own words for what a passage says. It is not the passage itself." }
+  - { id: qr-g09.u1.l3.r2, q: "What must a commentary point always carry?", a: "A scholar or work that a reader can trace and check, kept apart from the verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: translation, restatement, commentary. For verse 12:4 write one sentence in each. Copy the translation exactly, mark your restatement as yours, and name Ibn Kathir beside the commentary point.

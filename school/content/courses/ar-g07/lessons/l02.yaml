@@ -1,0 +1,140 @@
+id: ar-g07.u1.l2
+unit: ar-g07.u1
+number: 2
+slug: my-turn-or-our-turn
+title: "My turn or our turn?"
+question: "How do I say I and we?"
+outcome:
+  id: ar-g07.u1.o2
+  can: say a present verb for I with a- and for we with na-
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: speaker, term: speaker, plain: "the person who is talking" }
+  - { id: beginning, term: beginning, plain: "the sounds at the front of a word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Who is included?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, Layla and Noor have been asked to fill in a visitors' card. Layla wants to tell a guide what is happening. Sometimes she means only herself. Sometimes she means herself and Noor. The guide cannot see the card yet, so the words Layla chooses must say clearly who is doing what.
+      - type: words
+        title: Two forms Layla knows
+        entries: [i-write, we-write]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Both words are about writing. Guess: which one does Layla use for herself and Noor together?"
+        options:
+          - { id: we, text: "{w:we-write}", correct: true, feedback: "Yes. You will see that na- at the front takes in others with the speaker." }
+          - { id: i, text: "{w:i-write}", feedback: "Keep this guess in mind and read on. This form speaks of the speaker alone." }
+          - { id: either, text: "Either one, since both begin a word about writing.", feedback: "The action is the same, but the fronts differ. That difference carries meaning." }
+        unsure: "Look at the fronts of the two Latin spellings. What is different?"
+        hint: "Ask what the changed front could be telling you."
+
+  - id: read
+    title: a- and na-
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The **speaker** is the one talking. A present verb shows whether the speaker stands alone or with others, by its **beginning**.
+
+          **a-** means *I*: only the speaker. **na-** means *we*: the speaker and at least one other. Arabic has separate words for these too: {w:ana} is I, and {w:nahnu} is we. The verb already shows the person, so it can stand on its own.
+
+          The action stays in the inner sounds. So you can change the front and keep the rest: writing stays writing, and going stays going. Only the person changes.
+      - type: gloss
+        term: speaker
+      - type: gloss
+        term: beginning
+      - type: words
+        title: A second pair
+        entries: [i-go, we-go]
+      - type: text
+        text: |
+          Notice what you can and cannot learn from the word. From na- you know that the speaker is included. You do not learn who else is meant, or how many. For that you need more clues, such as the people named or pointed at.
+
+          Before you speak, ask two things. Am I doing this myself? Is anyone else doing it with me? The first question tells you whether your own form fits at all. The second chooses between a- and na-.
+      - type: example
+        title: A worked example
+        setup: "Layla wants to say that she and Noor are going."
+        moves:
+          - { label: Is Layla in it?, text: "Yes, so choose a form that includes the speaker." }
+          - { label: Alone or with others?, text: "With Noor, so use na- and not a-." }
+          - { label: Say it, text: "{w:we-go}. It means we go." }
+      - type: more
+        title: Where this comes from
+        text: "The forms for I and we are in the printed present tables of Thatcher's grammar (1911). The course restates the pattern."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Three moments
+    minutes: 4
+    blocks:
+      - type: case
+        id: moments
+        evidence: guided
+        prompt: "Layla speaks to the guide at three different moments. Choose a moment and see which form fits."
+        branches:
+          - { id: alone, label: "Layla writes while Noor looks at a map.", outcome: "Only Layla is writing, and she speaks about herself: {w:i-write}. Noor is not part of the action, so na- would add a person who is not doing it." }
+          - { id: both, label: "Layla and Noor both write on the card.", outcome: "Layla speaks for both: {w:we-write}. The na- takes in the speaker and Noor." }
+          - { id: other, label: "Noor alone writes while Layla watches.", outcome: "Layla is not doing the action. She talks about Noor with {w:she-writes}, because Noor is a girl. Neither a- nor na- fits." }
+
+  - id: repair
+    title: One form for everyone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Karim knows {w:i-write} and uses it for every speaker and group. When he and his friends all write, a listener hears only about him. He should change the front to na-.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Karim and two friends are going to the hall together. Karim tells a guide. Which word?"
+        options:
+          - { id: we, text: "{w:we-go}", correct: true, feedback: "Yes. Karim is one of the group, so na- is right." }
+          - { id: i, text: "{w:i-go}", feedback: "This means I go. His friends would be left out." }
+          - { id: he, text: "{w:go-he}", feedback: "This tells about a he. Karim is speaking about a group that includes himself." }
+        unsure: "Is Karim in the action? Is he alone in it?"
+        hint: "Ask the two questions from the worked example."
+
+  - id: transfer
+    title: At the library
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Huda is at a library with her cousin. Both are writing a list. Huda tells the librarian what they are doing. Which word does she say?"
+        options:
+          - { id: we, text: "{w:we-write}", correct: true, feedback: "Yes. She speaks for herself and her cousin." }
+          - { id: i, text: "{w:i-write}", feedback: "This speaks of Huda alone, but her cousin is writing too." }
+          - { id: she, text: "{w:she-writes}", feedback: "This talks about a she, or speaks to a boy. Huda is speaking about herself and her cousin." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: inc, text: "The speaker is one of the people writing, with another.", correct: true, feedback: "Yes. That is what na- takes in." }
+            - { id: lib, text: "The listener is a librarian, so the form is polite.", feedback: "na- is not a polite form. It shows who is doing the action." }
+            - { id: list, text: "They are making one list, so one word is enough.", feedback: "The number of lists does not decide the form. The people writing do." }
+        unsure: "Who is doing the writing, and is Huda one of them?"
+        hint: "Count the people in the action and find the speaker."
+        retry:
+          prompt: "Another one. Adam walks to the exit by himself and tells the guide what he is doing. Which word?"
+          options:
+            - { id: i, text: "{w:i-go}", correct: true, feedback: "Yes. Only the speaker is going: a-." }
+            - { id: we, text: "{w:we-go}", feedback: "This would add someone else to the walk." }
+            - { id: he, text: "{w:go-he}", feedback: "This is how another person would talk about Adam. He is speaking about himself." }
+
+recall:
+  - { id: ar-g07.u1.l2.r1, q: "What does a- tell you at the front of a present verb, and what does na- tell you?", a: "a- means I, the speaker alone. na- means we, the speaker with at least one other." }
+  - { id: ar-g07.u1.l2.r2, q: "How do you say: we go?", a: "{w:we-go}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw one dot and, next to it, three dots. Under one dot write {w:i-go}. Under three dots write {w:we-go}. Add the meaning. Then change the action to writing with {w:i-write} and {w:we-write}.

@@ -425,6 +425,19 @@
       "kind": "public-download",
       "name": "Cisco Umbrella Top 1M list (2026-12-15), public download",
       "public": true
+    },
+    {
+      "id": "E65",
+      "kind": "public-download",
+      "name": "Tranco full list 5QVVN (2026-12-16), public download",
+      "sha256": "f1388ada6a4444ec2e3ee2dfff1d02b53264b68696b11edd6cda0494704998a3",
+      "public": true
+    },
+    {
+      "id": "E66",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-16), public download",
+      "public": true
     }
   ],
   "rankings": [
@@ -705,6 +718,18 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-12-16",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 296362,
+      "exact": true,
+      "observed": "2026-12-16",
+      "evidence": "E65",
+      "status": "verified-file",
+      "note": "Exact row '296362,islam.museum' in the full list 5QVVN of 4,192,000 domains (line 296362).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "umbrella-2026-11-30",
       "provider": "Cisco Umbrella",
       "metric": "rank",
@@ -894,6 +919,18 @@
       "evidence": "E64",
       "status": "verified-file",
       "note": "Exact row '534716,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-15 01:09 UTC, up from row '642694,islam.museum' in the list of 2026-12-14. Umbrella recalculates daily from DNS query volume and swings widely.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-16",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 386309,
+      "exact": true,
+      "observed": "2026-12-16",
+      "evidence": "E66",
+      "status": "verified-file",
+      "note": "Exact row '386309,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-16 01:29 UTC, up from row '534716,islam.museum' in the list of 2026-12-15. Umbrella recalculates daily from DNS query volume and swings widely.",
       "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
     },
     {
@@ -1215,6 +1252,11 @@
         {
           "date": "2026-12-15",
           "rank": 303586,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-16",
+          "rank": 296362,
           "status": "verified-file"
         }
       ],

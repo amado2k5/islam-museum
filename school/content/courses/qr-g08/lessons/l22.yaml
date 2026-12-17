@@ -1,0 +1,136 @@
+id: qr-g08.u6.l22
+unit: qr-g08.u6
+number: 22
+slug: a-name-that-hurts
+title: A name that sticks
+question: What makes a nickname hurtful?
+outcome:
+  id: qr-g08.u6.o2
+  can: explain when a nickname is hurtful and why silence does not show that it is welcome
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: nickname, term: nickname, plain: "a name people use for someone in place of, or as well as, their own name" }
+  - { id: repent, term: repent, plain: "to turn back to God from a wrong and give it up" }
+sources: ["q:49:11", "w:tafsir-ibn-kathir-abridged", "h:bukhari-6018", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: A name in the group
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a team's group messages, one player is always called "Turtle". He answers to it. Nobody has heard him object. A new player wonders whether to use it too.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What matters most in deciding whether "Turtle" is a hurtful name?
+        options:
+          - { id: dislike, text: "Whether he dislikes it.", correct: true, feedback: "Yes. You will see this in a commentary on the verse. Finding that out takes care." }
+          - { id: meant, text: "Whether the first person to say it meant well.", feedback: "A kind aim does not settle how the name lands on the one who carries it." }
+          - { id: used, text: "Whether everyone on the team already uses it.", feedback: "Many people can use a name that its owner dislikes." }
+        unsure: "Think about whose name it is."
+        hint: "Ask whose view of the name counts."
+
+  - id: read
+    title: Names in verse 11
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:49:11"
+        marks:
+          - { words: [26, 27, 28], label: "Do not call one another by hurtful nicknames." }
+          - { words: [29, 30, 31, 32, 33], label: "How bad is the name of wrongdoing after faith." }
+          - { words: [34, 35, 36, 37, 38, 39], label: "Those who do not repent are wrongdoers." }
+        teach: |
+          Verse 11 tells believers not to call one another by hurtful nicknames. It says how bad the name of wrongdoing is after faith, and that those who do not repent are wrongdoers.
+      - type: gloss
+        term: nickname
+      - type: gloss
+        term: repent
+      - type: text
+        text: |
+          Ibn Kathir explains that the nicknames meant are ones people dislike. So the verse, as he explains it, is not a ban on every extra name. The question is how the person takes it.
+
+          Here is our own advice. A laugh, a reply or silence does not show that someone likes a name. If you do not know, use the name they give for themselves.
+      - type: more
+        title: Where the explanation comes from
+        text: "An AI read the abridged English of Ibn Kathir's commentary on this verse. It is restated here, not quoted."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, includes this: whoever believes in Allah and the Last Day should say what is good or stay silent.
+        applies: |
+          We use it for one choice: when a name might hurt, there is always the person's own name, or saying nothing. The report is about speech in general.
+      - type: example
+        title: A worked example
+        setup: "A pupil is called \"Professor\" after getting a question wrong."
+        moves:
+          - { label: Look, text: "The word sounds like praise, but it is used after a mistake." }
+          - { label: Do not guess, text: "The pupil laughs. That does not show whether the name is liked." }
+          - { label: Choose, text: "Use the pupil's own name. If the name is disliked, it is the kind the commentary describes." }
+
+  - id: try
+    title: Name by name
+    minutes: 3
+    blocks:
+      - type: case
+        id: turtle
+        evidence: guided
+        prompt: The new player has to choose what to call the teammate today.
+        branches:
+          - { id: own, label: "Use his own name, unless he asks for another", outcome: "Use the name a person asks others to use. If you have not been told, his own name is a fair start, and you can ask him quietly." }
+          - { id: join, label: "Say \"Turtle\" like everyone else", outcome: "If he dislikes it, one more person is now using it. Not hearing an objection did not tell you that he likes it." }
+          - { id: ask, label: "Ask him quietly, with no audience, what he likes to be called", outcome: "This lets him answer with less pressure. If he still seems unsure, his own name is a safe choice." }
+
+  - id: repair
+    title: "Nobody complained"
+    minutes: 2
+    blocks:
+      - type: safety
+        title: If a name upsets someone
+        text: |
+          If a name upsets you or someone else, tell a trusted adult. You may report it even if it happened only once, without proof and without confronting anyone first. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult.
+      - type: more
+        title: Speaking up to stop harm
+        text: "This is from Al-Nawawi's Riyad al-Salihin, in the chapter on backbiting that is allowed (in Arabic). An AI read the start of it; no scholar has checked the restatement."
+        source: "w:nawawi-riyad-backbiting"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A cousin has been called \"Shorty\" at home for years. She goes quiet each time. What fits the lesson best?"
+        options:
+          - { id: name, text: "Use her own name.", correct: true, feedback: "Yes. You cannot tell from silence that she likes it, and her name is always open to you." }
+          - { id: years, text: "Keep it, since years of use show that she accepts it.", feedback: "Time does not show liking. She may have stopped saying anything." }
+          - { id: family, text: "Keep it, since names used inside a family cannot hurt.", feedback: "The person who carries a name can dislike it anywhere." }
+        reason:
+          prompt: Why is silence not enough to go on?
+          options:
+            - { id: unknown, text: "It may hide a dislike.", correct: true, feedback: "Yes. Silence is something you see. What it means is a guess." }
+            - { id: proof, text: "It proves that she is hurt and angry.", feedback: "That is also a guess. Silence does not prove it." }
+            - { id: young, text: "It only counts when an adult is silent.", feedback: "Age does not turn silence into agreement." }
+        unsure: "What can you actually tell from her going quiet?"
+        hint: "Ask what you saw, and what you would be guessing."
+        retry:
+          prompt: "A classmate asks the class to stop using \"Speedy\" for him. A friend says it was meant as praise. What now?"
+          options:
+            - { id: stop, text: "Stop, because he dislikes it.", correct: true, feedback: "Yes. His dislike is now plain, whatever was meant." }
+            - { id: praise, text: "Carry on, because the word itself is a kind one.", feedback: "A kind word can be a disliked name. He has said so." }
+            - { id: half, text: "Use it only in messages that he cannot see.", feedback: "It is still the name he asked people to stop using." }
+
+recall:
+  - { id: qr-g08.u6.l22.r1, q: "Which nicknames does Ibn Kathir explain are meant?", a: "Ones that people dislike." }
+  - { id: qr-g08.u6.l22.r2, q: "Why does a lack of complaint not settle whether a name is welcome?", a: "A person may dislike it and say nothing. Silence shows neither liking nor dislike." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a pupil and a nickname. Write what a classmate can see, what the classmate would only be guessing, and what the classmate could call the pupil instead. Use no real person's name or nickname.

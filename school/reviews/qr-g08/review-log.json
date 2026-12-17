@@ -1,0 +1,501 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "qr-g08",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). Doubts are logged at the potential severity the reviewer gave.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding and checked the sources where a finding turned on them (Ibn al-Jazari's poem, al-Nawawi's chapter, the reports, and images of the disputed pages). Shared source records were changed by the signing AI; unit text was changed by two AI workers of the same model, each given its units and the decisions. The signing AI read the changed passages of the lessons it judged most sensitive and ran the checker and tests.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 352,
+    "committed": false
+  },
+  "request": "Course qr-g08 review. Sent to each reviewer with the whole course as PDF: background (the school, Qur'an for Grade 8, ages 13 to 14, al-Hujurat 49:1-13, stop marks, ethics of speech, written by AI, reviewed by no person), and a request for every issue in restatements of the Qur'an, stopping guidance, attributions, verses 49:9-10, safeguarding, teaching and assessment and consistency, each with an id, a severity, a location, the words at fault, evidence and a fix; the reviewer was asked not to approve the course and to say how many of the 352 pages it read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g08/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over one PDF: \"Pages read: 352 of 352\", from extracted text with selected pages viewed.",
+      "said_it_did_not": "a character-by-character comparison of the Arabic with Tanzil's distribution, a visual check of every page, or a test of the live site; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 6,
+        "medium": 24,
+        "low": 7
+      },
+      "decisions": {
+        "fixed": 28,
+        "rejected": 2,
+        "deferred-low": 7
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g08/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts in one chat; it first said it had read 305 pages, then the other 47 were sent again and it said it had read 352 of 352.",
+      "said_it_did_not": "approve the course or confirm its religious accuracy",
+      "findings": {
+        "critical": 0,
+        "high": 2,
+        "medium": 5,
+        "low": 6
+      },
+      "decisions": {
+        "fixed": 3,
+        "rejected": 4,
+        "deferred-low": 6
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "QR-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "qr-g08.u3.l11",
+      "summary": "The good stop was explained as stopping only at a verse end.",
+      "decision": "fixed",
+      "change": "Now: a reader may stop there but does not start again from the next word unless the stop ends a verse, as the poem has it."
+    },
+    {
+      "id": "QR-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "qr-g08.u3",
+      "summary": "Going back after a forced stop was stated for every forced stop.",
+      "decision": "fixed",
+      "change": "Conditioned on being forced to stop in a poor place, everywhere it is taught or assessed, with a teacher to say which places are poor."
+    },
+    {
+      "id": "QR-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "qr-g08.u1.l2, u5.l17, podcast",
+      "summary": "49:9 said \"oppose\" and an ordering skipped the step.",
+      "decision": "fixed",
+      "change": "Now \"fight\" the side doing wrong until it returns to God's command, and sequence tasks include that step."
+    },
+    {
+      "id": "QR-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "qr-g08.u5",
+      "summary": "The fighting step could be read as a task for children.",
+      "decision": "fixed",
+      "change": "Beside every appearance: it speaks to the believers as a community about groups that fight; a pupil does not join a fight or punish anyone, and tells a trusted adult."
+    },
+    {
+      "id": "QR-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "safety boxes",
+      "summary": "Safety advice did not say what to do if the first adult does not help.",
+      "decision": "fixed",
+      "change": "Safety boxes add another safe adult, emergency services in immediate danger, and that one incident without proof may be reported."
+    },
+    {
+      "id": "QR-H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "qr-g08.u3 investigation",
+      "summary": "A rejected option was also true.",
+      "decision": "fixed",
+      "change": "The option now says both marks require a stop, which is false."
+    },
+    {
+      "id": "QR-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u2.l7",
+      "summary": "49:3 lacked the testing of hearts.",
+      "decision": "fixed",
+      "change": "Restatements include that God has tested their hearts for righteousness."
+    },
+    {
+      "id": "QR-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u2 check A",
+      "summary": "The summary of 49:4-5 omitted parts.",
+      "decision": "fixed",
+      "change": "The right answer includes all three parts."
+    },
+    {
+      "id": "QR-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u5.l19",
+      "summary": "49:10 was incompletely explained.",
+      "decision": "fixed",
+      "change": "Full restatements keep brothers, peace, mindfulness and mercy; brotherhood in faith is attributed to Ibn Kathir."
+    },
+    {
+      "id": "QR-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u5.l17",
+      "summary": "The first peacemaking looked as if it need not be fair.",
+      "decision": "fixed",
+      "change": "Reworded; justice is named at the later step, and no one being hurt has to make friends with the person hurting them."
+    },
+    {
+      "id": "QR-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "49:11 restatements",
+      "summary": "The repentance warning was weakened or dropped.",
+      "decision": "fixed",
+      "change": "Now \"those who do not repent are wrongdoers\", kept in full restatements."
+    },
+    {
+      "id": "QR-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u6.l23",
+      "summary": "Defaming and searching for faults were merged.",
+      "decision": "fixed",
+      "change": "Taught as two things: the verse, and the separate report in Bukhari 6064."
+    },
+    {
+      "id": "QR-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u1.l2",
+      "summary": "\"Great suspicion\" changed the wording.",
+      "decision": "fixed",
+      "change": "Now \"much suspicion\" everywhere. Changed in the lessons concerned."
+    },
+    {
+      "id": "QR-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u7, u8",
+      "summary": "A passing thought could seem sinful.",
+      "decision": "fixed",
+      "change": "A thought can arrive without being chosen; the verse warns against holding and building on baseless suspicion. Bukhari 5269 was read and added where cited."
+    },
+    {
+      "id": "QR-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "backbiting definitions",
+      "summary": "Backbiting was defined inconsistently.",
+      "decision": "fixed",
+      "change": "One definition from Muslim 2589 everywhere, with false accusation kept apart."
+    },
+    {
+      "id": "QR-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "safety lines",
+      "summary": "\"Muslim scholars\" named no source for the exception.",
+      "decision": "fixed",
+      "change": "Al-Nawawi's chapter in Riyad al-Salihin was opened and is now cited: complaining of a wrong to someone able to set it right and asking help to stop a wrong."
+    },
+    {
+      "id": "QR-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u4 summary",
+      "summary": "49:7-8 was cut short.",
+      "decision": "fixed",
+      "change": "The summary restores what was made hateful and the rightly guided."
+    },
+    {
+      "id": "QR-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u6.l21-l22",
+      "summary": "Reporting seemed to need repetition.",
+      "decision": "fixed",
+      "change": "One incident may be reported. Changed in the lessons concerned."
+    },
+    {
+      "id": "QR-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u6.l23",
+      "summary": "A child was told to move a hot pan.",
+      "decision": "fixed",
+      "change": "Now warn others away and tell an adult. Changed in the lessons concerned."
+    },
+    {
+      "id": "QR-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u6.l22",
+      "summary": "A universal claim about hearing one's name.",
+      "decision": "fixed",
+      "change": "Now use the name a person asks others to use."
+    },
+    {
+      "id": "QR-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u8.l32",
+      "summary": "\"No one is being hurt\" about a spreading private story.",
+      "decision": "fixed",
+      "change": "Now no safety concern needs the story to be told."
+    },
+    {
+      "id": "QR-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "listening notes",
+      "summary": "Who can judge a reading was inconsistent.",
+      "decision": "fixed",
+      "change": "A qualified teacher, arranged with a parent or trusted adult; a recording can model but not check."
+    },
+    {
+      "id": "QR-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u1 investigation",
+      "summary": "The model lacked the verse numbers it required.",
+      "decision": "fixed",
+      "change": "Verse numbers given beside each topic. Changed in the lessons concerned."
+    },
+    {
+      "id": "QR-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "observed/inferred tasks",
+      "summary": "Items marked seen were not in the case.",
+      "decision": "fixed",
+      "change": "Every item marked seen is stated in the case."
+    },
+    {
+      "id": "QR-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08.u8 l30-l31",
+      "summary": "Model explanations left parts out.",
+      "decision": "fixed",
+      "change": "Models of 49:13 and 49:6 are complete. Changed in the lessons concerned."
+    },
+    {
+      "id": "QR-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "qr-g08 exhibition",
+      "summary": "Models were incomplete and one overclaimed.",
+      "decision": "fixed",
+      "change": "Both models are now complete two-verse submissions that claim no more than the verses."
+    },
+    {
+      "id": "QR-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "check forms B",
+      "summary": "Items gave the answer in the question.",
+      "decision": "fixed",
+      "change": "In the second forms of units 3, 4, 6, 7 and 8, items now ask the learner to find the mark or clause."
+    },
+    {
+      "id": "QR-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Clipped numbers.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "course page",
+      "summary": "Order of units.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 4",
+      "summary": "Who calls the mark sili.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "stop lessons",
+      "summary": "How a verse end is shown.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 28",
+      "summary": "A word number wraps.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "exhibition page",
+      "summary": "Template labels.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Placeholder in the Tanzil notice and report numbering.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "QR-D01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "stop lessons",
+      "summary": "Doubt: \"except for a reason\" unexplained.",
+      "decision": "fixed",
+      "change": "The lesson says the poem's line does not list the reasons and a teacher can explain, and that the marks come from the school's Tanzil text, not from the poem."
+    },
+    {
+      "id": "QR-D02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "numbered verses",
+      "summary": "Doubt: the frozen text should be compared mechanically.",
+      "decision": "rejected",
+      "reason": "The verses are copied by tool from the frozen records and npm run snapshot:verify compares them; the rendered pages were looked at. No qualified reader has checked them, and the course says so."
+    },
+    {
+      "id": "QR-D03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "commentary and reports",
+      "summary": "Doubt: a scholar should verify attributions.",
+      "decision": "rejected",
+      "reason": "No scholar is available to this session; the course and the source register already say no scholar has checked them."
+    },
+    {
+      "id": "G-001",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "lessons 11 and 21",
+      "summary": "Arabic looked broken and labels wrong in the reviewer's extracted text.",
+      "decision": "rejected",
+      "reason": "The rendered pages (checked as images, pages 216 to 217 and 111) show correct Arabic and one label after each marked word; the fault is in text extraction, not the course."
+    },
+    {
+      "id": "G-002",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "lessons 1, 3, 4",
+      "summary": "Stop signs looked replaced by digits in the extracted text.",
+      "decision": "rejected",
+      "reason": "The rendered page shows the signs; the digits are extraction artefacts."
+    },
+    {
+      "id": "G-003",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "qr-g08.u6.l21",
+      "summary": "Step 4 had only a safety box.",
+      "decision": "fixed",
+      "change": "A question on \"it was only a joke\" was added and the box kept."
+    },
+    {
+      "id": "G-007",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "qr-g08.u8.l32",
+      "summary": "A second printing of 49:12 looked altered.",
+      "decision": "rejected",
+      "reason": "Both printings come from the same frozen snapshot and the rendered page shows the same words; the difference is in text extraction."
+    },
+    {
+      "id": "G-008",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "unit 8 pages",
+      "summary": "Blocks looked duplicated or cut.",
+      "decision": "rejected",
+      "reason": "The rendered pages were looked at: the repeats are the answer panels, shown open in the review copy, and nothing is cut."
+    },
+    {
+      "id": "G-004",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "record ids",
+      "summary": "l looks like 1 in extracted text.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-005",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "parents page",
+      "summary": "Table alignment.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-006",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Contents numbering looks garbled.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-009",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lesson 32 header",
+      "summary": "l looks like 1.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-010",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "exhibition and podcast",
+      "summary": "Short reference label.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-011",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Characters in the copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-D1",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "stop lessons",
+      "summary": "Doubt: \"except for a reason\" and the origin of the marks.",
+      "decision": "fixed",
+      "change": "Same change as ChatGPT D01. Changed in the lessons concerned."
+    },
+    {
+      "id": "G-D2",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "safety lines",
+      "summary": "Doubt: no source named for the exception.",
+      "decision": "fixed",
+      "change": "Same change as ChatGPT M10. Changed in the lessons concerned."
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

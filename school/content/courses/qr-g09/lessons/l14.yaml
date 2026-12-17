@@ -1,0 +1,138 @@
+id: qr-g09.u4.l14
+unit: qr-g09.u4
+number: 14
+slug: before-the-answer
+title: Before the answer
+question: What does Yusuf say before he answers?
+outcome:
+  id: qr-g09.u4.o14
+  can: say what the Prophet Yusuf says about his knowledge, his faith and his forefathers in verses 37 and 38
+minutes: 20
+terms:
+  - { id: hereafter, term: Hereafter, plain: "the life after death" }
+  - { id: partner, term: partner to Allah, plain: "anything set beside Allah as if it shared in being God" }
+sources: ["q:12:37-38", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A question, and then what?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two young men in the prison have told the Prophet Yusuf their dreams and asked what they mean. They are waiting for an answer.
+
+          Sometimes a speaker says something important before the answer. Watch for the order.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A first guess, to check against the verses. What do you expect the Prophet Yusuf to do first?
+        options:
+          - { id: speak, text: "Say something about himself and his faith before the meanings.", correct: true, feedback: "A sound first guess. Check it: what does he say before any meaning?" }
+          - { id: straight, text: "Give both meanings at once.", feedback: "A fair guess after a direct question. Read on and see whether the meanings come yet." }
+          - { id: refuse, text: "Refuse to answer at all.", feedback: "He does not turn them away. Read verse 37 to see what he says about answering." }
+        unsure: "Think of the question they asked, then read and see what comes first."
+        hint: "Ask whether a speaker always answers the moment a question is put."
+
+  - id: read
+    title: Verses 37 and 38
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: hereafter
+      - type: gloss
+        term: partner
+      - type: source
+        ref: "q:12:37-38"
+        teach_heading: Our restatement
+        teach: |
+          In Pickthall's English, he will tell them the interpretation before their food comes to them. This is part of what his Lord has taught him. He has shunned (kept away from) the religion of people who do not believe in Allah and reject the Hereafter. He has followed the way of his forefathers Ibrahim, Ishaq and Yaqub. It was never for them to set any partner beside Allah. This is Allah's favour to them and to people, but most people do not give thanks.
+      - type: text
+        text: |
+          Pickthall writes Abraham, Isaac and Jacob for these three prophets. Jacob is the Prophet Yaqub, the father of the Prophet Yusuf.
+
+          Ibn Kathir explains that Yusuf calls the two men to the oneness of God before he interprets their dreams. It reads the promise as telling them before the dreams come true: another reading than before the food comes.
+
+          Pickthall's "forsaken" may sound as if he once held that religion. Ibn Kathir explains it as shunning it.
+      - type: example
+        title: A worked example
+        setup: "Where does the knowledge to interpret come from, according to the verses?"
+        moves:
+          - { label: Find, text: "Verse 37 speaks of what \"my Lord hath taught me\"." }
+          - { label: Say, text: "He says it is something his Lord taught him." }
+          - { label: Stop, text: "Do not add how or when he was taught. These verses do not say." }
+
+      - type: text
+        text: |
+          Notice the two verses move from one thing to the next. First comes the promise about the food. Then comes what his Lord taught him. Then comes what he shunned and what he followed. The verses end with Allah's favour and with thanks. When you retell them, you can say "first" and "then" without adding any reason that the verses do not give.
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put what the Prophet Yusuf says in the order of verses 37 and 38.
+        items:
+          - { id: promise, text: "He promises to tell them the interpretation." }
+          - { id: taught, text: "This is part of what his Lord taught him." }
+          - { id: left, text: "He has shunned the religion of those who do not believe in Allah." }
+          - { id: followed, text: "He has followed the way of his forefathers." }
+          - { id: thanks, text: "Most people do not give thanks for Allah's favour." }
+        orders: [[promise, taught, left, followed, thanks]]
+        why: "Verse 37 gives the promise, its source and what he shunned. Verse 38 gives what he followed and ends with thanks."
+        hint: "Start with what concerns their question, then follow the verses to the end."
+        unsure: "Look again for which verse speaks of food and which speaks of forefathers."
+
+  - id: repair
+    title: Not a detour
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A reader might think these words are unimportant because they are not the meanings. But the passage gives them two verses, and keeps the meanings for later. Say what is there, in order, before judging it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A classmate says: \"In verses 37 and 38 he ignores the two men's question.\" What is the best reply?"
+        options:
+          - { id: promise, text: "He first promises to tell them, then speaks about his faith.", correct: true, feedback: "Yes. Verse 37 promises an answer, so the question is not ignored." }
+          - { id: gives, text: "He gives both meanings in verse 37, then speaks about his faith.", feedback: "Verse 37 promises the interpretation. It does not give it there." }
+          - { id: agree, text: "Yes, he changes the subject and says nothing about the dreams.", feedback: "Look at the start of verse 37. It speaks about telling them the interpretation." }
+        unsure: "Reread the first sentence of verse 37."
+        hint: "Ask whether any words in verse 37 concern their request."
+        reason:
+          prompt: Which words support your reply?
+          options:
+            - { id: ere, text: "\"I shall tell you the interpretation\"", correct: true, feedback: "Yes. It is a promise to answer." }
+            - { id: most, text: "\"most men give not thanks\"", feedback: "That is how verse 38 ends; it does not show a promise." }
+        retry:
+          prompt: "Another classmate says: \"He says he worked out the meanings by his own cleverness.\" What do you say?"
+          options:
+            - { id: taught, text: "He says his Lord taught him.", correct: true, feedback: "Yes. Verse 37 names where the knowledge comes from." }
+            - { id: clever, text: "That is right, because he offers to interpret.", feedback: "Offering to interpret does not show cleverness alone; verse 37 names his Lord." }
+            - { id: fathers, text: "He says the two men taught him.", feedback: "Nothing in the verses says that. They ask him." }
+
+explore:
+  - title: A commentary note
+    text: |
+      Ibn Kathir explains that the favour in verse 38 is the oneness of God, revealed to these messengers, and that they were sent to call people to it. This is the commentary's explanation. The verse itself speaks of Allah's favour to them and to people.
+    source: "w:tafsir-ibn-kathir-abridged"
+
+recall:
+  - { id: qr-g09.u4.l14.r1, q: "According to verse 37, where does his knowledge of interpretation come from?", a: "His Lord taught him." }
+  - { id: qr-g09.u4.l14.r2, q: "Whose way does the Prophet Yusuf say he followed?", a: "The way of his forefathers, the prophets Ibrahim, Ishaq and Yaqub." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two lists headed "What he shunned" and "What he followed". Fill each from verses 37 and 38 in your own words. Under them write: "When will he tell them the meaning?" Answer in Pickthall's words, then add how Ibn Kathir explains it.
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

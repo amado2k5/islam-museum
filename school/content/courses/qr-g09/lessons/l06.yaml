@@ -1,0 +1,131 @@
+id: qr-g09.u2.l6
+unit: qr-g09.u2
+number: 6
+slug: the-request-to-their-father
+title: Asking their father
+question: How do the brothers ask their father?
+outcome:
+  id: qr-g09.u2.o6
+  can: compare what the brothers ask their father with what they said among themselves
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: heedless, term: heedless, plain: "not paying attention" }
+  - { id: band, term: band, plain: "here, a group of people who act together" }
+sources: ["q:12:9-10", "q:12:11-14", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Two ways of speaking
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented class, two pupils plan to hide a friend's bag. Then one says to the teacher, "Let us look after it for you." The words to the teacher sound kind. To judge them fairly, you set them beside the plan.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you go: The brothers go to their father, the Prophet Yaqub. How might their request compare with their plan?"
+        options:
+          - { id: differ, text: "It may speak of care and play, not of the plan.", correct: true, feedback: "A good first guess. Check it against verses 11 and 12." }
+          - { id: same, text: "It may repeat their plan to their father word for word, without changing anything.", feedback: "Check verses 11 and 12: do they mention a pit or killing?" }
+          - { id: none, text: "They may take Yusuf without asking.", feedback: "Verses 11 to 14 show them speaking with their father. Read on." }
+        unsure: "Think about what someone with a secret plan is likely to say aloud."
+        hint: "Ask what a person would need to get permission."
+
+  - id: read
+    title: The request and the answer
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:12:11-14"
+        teach: |
+          The brothers ask why their father will not trust them with Yusuf (Pickthall writes Joseph), claiming that they wish him well. They ask him to send Yusuf with them tomorrow to enjoy himself and play, and they promise to take good care of him. Their father answers that it saddens him for them to take him, and that he fears the wolf may eat him while they are not paying attention.
+      - type: gloss
+        term: heedless
+      - type: gloss
+        term: band
+      - type: text
+        text: |
+          In verse 14 they reply that if a wolf ate him while they were such a strong band, they would surely have already perished.
+
+          Now set this beside the talk among themselves.
+      - type: source
+        ref: "q:12:9-10"
+        teach: |
+          Among themselves they spoke of killing him, casting him to another land, or putting him in the pit.
+      - type: text
+        text: |
+          Ibn Kathir explains that the brothers began with these friendly words while meaning the opposite, out of envy. He also says they later used their father's fear of the wolf. That is his explanation; the verses themselves give the words.
+      - type: more
+        title: A commentary on verse 13
+        text: "The abridged English Ibn Kathir explains that the Prophet Yaqub feared his sons might be careless while busy with the cattle and with shooting, and that a wolf might come then. The verse itself speaks of them being heedless."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "Compare one line from each scene."
+        moves:
+          - { label: Said among themselves, text: "Verse 10, my restatement: put him in the pit." }
+          - { label: Said to their father, text: "Verse 12, my restatement: we will take good care of him." }
+          - { label: What I can say, text: "The two do not fit together. I can show this from the verses." }
+
+  - id: try
+    title: Which scene?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: scene
+        evidence: guided
+        prompt: Where does each idea belong?
+        categories:
+          - { id: ask, label: "Brothers to their father" }
+          - { id: father, label: "Their father's answer" }
+          - { id: private, label: "Brothers among themselves" }
+        items:
+          - { id: i1, text: "Let him come and play.", category: ask, feedback: "Verse 12 is part of the request." }
+          - { id: i2, text: "I am afraid a wolf may eat him.", category: father, feedback: "Verse 13 gives this fear." }
+          - { id: i3, text: "Drop him into the pit.", category: private, feedback: "Verse 10, spoken among themselves." }
+          - { id: i4, text: "If a wolf ate him despite our strength, we would have perished.", category: ask, feedback: "This restates their reply in verse 14. It is an argument, not a promise that it cannot happen." }
+        after: "Laying the scenes side by side shows what was said to whom."
+        hint: "Ask who is listening to each line."
+
+  - id: repair
+    title: Do not add what is not said
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Verse 14 is the last reply you read here. It does not say in words "Yes, take him." Verse 15 then begins with them leading Yusuf off. So write that they led him off, and do not invent a sentence of permission.
+
+          You may see that the words and the plan differ. You still cannot say what each brother felt while speaking.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A summary says, "The brothers told their father they planned to leave Yusuf in a pit." Which fix fits verses 11 and 12?
+        options:
+          - { id: a, text: "They told him they would look after Yusuf while he played.", correct: true, feedback: "Yes. The pit is in their talk among themselves, not in the request." }
+          - { id: b, text: "They told him they would send Yusuf away to another land for a while.", feedback: "That idea is in verse 9, among themselves. It is not in the request." }
+          - { id: c, text: "They told him nothing and went without him knowing.", feedback: "Verses 11 to 14 show a conversation with their father." }
+        unsure: "Find what was said to the father, and only that."
+        hint: "Ask which words are addressed to \"our father\"."
+        retry:
+          prompt: "Another one. A summary says, \"The father had no worry at all about the trip.\" Which verse shows otherwise?"
+          options:
+            - { id: a, text: "Verse 13, where he speaks of sadness and fear.", correct: true, feedback: "Yes. He says it saddens him and that he fears the wolf." }
+            - { id: b, text: "Verse 12, where they promise to take care of him.", feedback: "That is the brothers' promise, not the father's worry." }
+            - { id: c, text: "Verse 9, where a plan is proposed.", feedback: "Their father is not speaking there. It is the brothers' talk." }
+
+recall:
+  - { id: qr-g09.u2.l6.r1, q: "What do the brothers ask and promise in verses 11 and 12?", a: "That their father trust them with Yusuf and send him with them to enjoy himself and play, and that they will take good care of him." }
+  - { id: qr-g09.u2.l6.r2, q: "What does their father say in verse 13?", a: "That it saddens him for them to take Yusuf, and that he fears a wolf may eat him while they are not paying attention." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns, "Among themselves" and "To their father". Write two lines in each with verse numbers. Then write one sentence about how they differ.
