@@ -1,0 +1,159 @@
+id: hd-g03.u5.l19
+unit: hd-g03.u5
+number: 19
+slug: help-that-fits-the-need
+title: The empty cup
+question: What does meeting a need look like?
+outcome:
+  id: hd-g03.u5.o3
+  can: choose help that matches what a person needs
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: need
+  term: need
+  plain: something a person lacks, like water when thirsty
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-2442-g03
+steps:
+- id: open
+  title: A warm day
+  minutes: 2
+  blocks:
+  - type: story
+    text: Bilal and Noor run in from the garden. It is a warm day. On the table stand a clay jug and a cup. Noor holds her throat and says, "I am so thirsty." Bilal is holding a new ball. He could show it to her. He looks at the jug.
+  - type: figure
+    asset: is-g03-water-jug
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Noor need right now?
+    options:
+    - id: water
+      text: A drink of water.
+      correct: true
+      feedback: Yes. She says she is thirsty.
+    - id: ball
+      text: A turn with the ball.
+      feedback: The ball is fun. She told Bilal something else.
+    - id: coat
+      text: A warm coat.
+      feedback: The day is warm. Listen to what Noor says.
+    unsure: Listen to the words Noor says.
+    hint: Think about what Noor said.
+- id: read
+  title: Read about helping
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A thirsty child lacks water. That is a *need*. Good help fits the need. A *report* about helping a brother comes from Prophet Muhammad. Abdullah ibn Umar is the one who told it.
+
+
+      A helper can ask a question first. "What would help you?" is a kind question. Then the helper can listen. It is fine if the person says no.'
+  - type: source
+    ref: h:bukhari-2442-g03
+    teach_heading: Helping a brother
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother in need, Allah helps him. This is part of a longer report.
+    applies: A helper first looks. What does this person need? Then the helper asks before acting.
+  - type: gloss
+    term: need
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Huda sees her friend searching her desk.
+    moves:
+    - label: Notice
+      text: Her friend needs a pencil.
+    - label: Help that fits
+      text: Huda lends one of her pencils.
+- id: picture
+  title: Look, think, help
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows three steps. A helper looks before acting. Then the help can fit.
+  - type: figure
+    asset: hd-g03-u5-need-strip
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each help. Does it fit the need?
+    categories:
+    - id: fit
+      label: Fits the need
+    - id: not
+      label: Does not fit
+    items:
+    - id: cup
+      text: 'Thirsty: fill a cup'
+      category: fit
+      feedback: Water is what a thirsty person needs.
+    - id: sing
+      text: 'Thirsty: sing a song'
+      category: not
+      feedback: A song is nice, but the thirst stays.
+    - id: book
+      text: 'Lost page: find it together'
+      category: fit
+      feedback: Finding the page meets that need.
+    - id: hat
+      text: 'Lost page: give a hat'
+      category: not
+      feedback: A hat does not help find a page.
+    hint: Read the need first. Then read the help.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami's shoelace is loose and he cannot tie it. What fits his need?
+    options:
+    - id: tie
+      text: Ask if he wants help, and show him how.
+      correct: true
+      feedback: Yes. That meets his need and lets him learn.
+    - id: cup
+      text: Give him a cup of water.
+      feedback: He did not say he is thirsty. Look at his lace.
+    - id: run
+      text: Ask him to race right now.
+      feedback: A loose lace may trip him. Deal with the lace first.
+    reason:
+      prompt: Why is it good help?
+      options:
+      - id: match
+        text: It matches what he needs.
+        correct: true
+        feedback: Yes. Good help fits the need.
+      - id: big
+        text: It is the biggest thing to do.
+        feedback: Big is not the point. The help must fit.
+    unsure: What is the problem Sami has?
+    hint: The problem is at his foot.
+    retry:
+      prompt: Amina cannot read a small word. What fits?
+      options:
+      - id: read
+        text: Sit with her and read it together.
+        correct: true
+        feedback: Yes. That fits what she needs.
+      - id: toy
+        text: Give her a toy car.
+        feedback: A toy does not help her read the word.
+recall:
+- id: hd-g03.u5.l19.r1
+  q: What is a need?
+  a: Something a person lacks, like water when thirsty.
+- id: hd-g03.u5.l19.r2
+  q: What comes before helping?
+  a: Looking for what the person needs.
+paper:
+  title: Need and help
+  text: Draw a thing that shows a need, such as an empty cup. Next to it, draw help that fits. Write one sentence about why it fits.

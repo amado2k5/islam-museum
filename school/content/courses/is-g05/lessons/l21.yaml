@@ -1,0 +1,185 @@
+id: is-g05.u6.l21
+unit: is-g05.u6
+number: 21
+slug: what-is-zakat
+title: A share that is set aside
+question: What is zakat?
+outcome:
+  id: is-g05.u6.o21
+  can: say that zakat is a duty share of wealth for Muslims who have enough
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+- id: zakat
+  term: zakat
+  plain: a share of wealth that Muslims who have enough must give to others
+- id: wealth
+  term: wealth
+  plain: money and other things a person owns
+- id: share
+  term: share
+  plain: a part of a larger amount
+sources:
+- h:bukhari-8
+- q:9:60
+steps:
+- id: open
+  title: A jar with a plan
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Amina sees her grandfather count some coins into a jar. He writes something on a small card. "Is that for a new toy?" she asks.
+
+      "No," he says, smiling. "This is a share that goes to others. I check my savings once a year."
+  - type: figure
+    asset: is-g05-pic-coin-jar
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the jar be for?
+    options:
+    - id: share
+      text: A part of his wealth, set aside for people who need it.
+      correct: true
+      feedback: That is where the lesson is going. Read on to learn its name.
+    - id: toy
+      text: A present for Amina that he wants to hide.
+      feedback: Her grandfather said the coins go to others. Look at his words again.
+    - id: lost
+      text: Coins that he forgot he owned.
+      feedback: He is counting them on purpose. They have a plan.
+    unsure: What did the grandfather say about where the coins go?
+    hint: He said the share goes to others.
+- id: read
+  title: Read about zakat
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-8
+    teach: A report in Sahih al-Bukhari, number 8, comes from Abdullah ibn Umar. It says Islam is built on five. They are the testimony of faith, prayer, zakat, Hajj and fasting in Ramadan.
+    applies: So zakat is one of the five. For Muslims who have enough wealth, it is a duty, not a free choice.
+  - type: gloss
+    term: zakat
+  - type: gloss
+    term: wealth
+  - type: gloss
+    term: share
+  - type: text
+    text: "In plain words: this giving is for the poor, people in need and some other groups. It is a duty from Allah."
+  - type: source
+    ref: q:9:60
+    teach: Alms here means gifts for others. The verse names eight groups. Among them are the poor, the needy, people with debts and the wayfarer, or traveller. Here that means debts that qualify and travellers in need. Muslims read it as the list for zakat.
+    applies: The verse says who receives. It does not say how much to give.
+  - type: text
+    text: Zakat is a duty when a Muslim's wealth is enough and other conditions are met. A yearly savings check is only one example. It does not describe every kind of zakat. Grown-ups can ask a trusted scholar. Working it out is a grown-up job. A grown-up you trust can tell you more.
+  - type: figure
+    asset: is-g05-u6-zakat-path
+  - type: example
+    title: A worked example
+    setup: A made-up neighbour, Mr Karim, explains his yearly plan in three moves.
+    moves:
+    - label: Check
+      text: Once a year he looks at what he owns.
+    - label: Set aside
+      text: He sets aside a share of it.
+    - label: Give
+      text: The share goes to people the verse names, such as people in need.
+- id: try
+  title: Sort the facts
+  minutes: 3
+  blocks:
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: 'yes'
+      label: Fits zakat
+    - id: 'no'
+      label: Does not fit zakat
+    items:
+    - id: s1
+      text: A share of wealth that goes to others.
+      category: 'yes'
+      feedback: That is what zakat is.
+    - id: s2
+      text: A gift you may choose to give or not.
+      category: 'no'
+      feedback: Zakat is a duty for Muslims who have enough.
+    - id: s3
+      text: A present you buy for your own birthday.
+      category: 'no'
+      feedback: That is for yourself, not a share for others.
+    - id: s4
+      text: One of the five things the report names.
+      category: 'yes'
+      feedback: The report names zakat among the five.
+    - id: s5
+      text: A prize for winning a game.
+      category: 'no'
+      feedback: A prize is not a share of wealth for people in need.
+    after: Zakat is a share that is due from those with enough wealth.
+    hint: Ask who receives it, and whether it can be skipped.
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why does Mr Karim set aside zakat?
+    options:
+    - id: five
+      text: It is one of the five in the report, and it helps people the verse names.
+      correct: true
+      feedback: Yes. That joins the report and the verse.
+    - id: show
+      text: He wants neighbours to praise him.
+      feedback: The lesson does not say that. Look for what the report and verse say.
+    - id: toys
+      text: He has no room for more toys.
+      feedback: Zakat is a share of wealth for others, not a way to tidy up.
+    unsure: Which report names zakat?
+    hint: Think about both sources.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A grown-up in a story says, "It is zakat time. I have set aside a share." What is it mainly for?
+    options:
+    - id: need
+      text: People the verse names, such as people in need.
+      correct: true
+      feedback: Yes. The verse names those who receive.
+    - id: party
+      text: A party for the grown-up's own friends.
+      feedback: Zakat goes to people the verse names, not to a party.
+    - id: keep
+      text: Keeping it safely for himself.
+      feedback: A share set aside as zakat goes to others.
+    unsure: Which people did the verse name?
+    hint: Look for people who need help.
+    retry:
+      prompt: Another one. Which of these is a zakat plan?
+      options:
+      - id: year
+        text: Set aside the share that is due, for people the verse names.
+        correct: true
+        feedback: Yes. That is a share that is due to others.
+      - id: once
+        text: Give away a toy you no longer like, once.
+        feedback: That is a kind act you choose. Zakat is a share that is due.
+      - id: save
+        text: Save for a bicycle every week.
+        feedback: That is saving for yourself.
+recall:
+- id: is-g05.u6.l21.r1
+  q: What is zakat?
+  a: A share of wealth that Muslims who have enough must give. It goes to groups such as the poor.
+- id: is-g05.u6.l21.r2
+  q: Name two groups that verse 9:60 lists.
+  a: For example, the poor and the needy. It also lists people with qualifying debts and travellers in need.
+paper:
+  title: A zakat picture
+  text: Draw a jar with a part marked off with a line. Write the word zakat beside the part. Under it write two groups the verse names. Do not write any amount.

@@ -1,0 +1,140 @@
+id: qr-g01.u4.l4
+unit: qr-g01.u4
+number: 16
+slug: whose-path
+title: The way of the blessed
+question: Whose way do we ask for?
+outcome:
+  id: qr-g01.u4.o4
+  can: say we ask for the way of blessed people
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: blessed
+    term: blessed
+    plain: helped by Allah to His good way
+sources:
+  - q:1:6
+  - q:1:7
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya walks with Gran along a garden path.
+      - type: figure
+        asset: qr-g01-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Whose way do we ask to follow?
+        options:
+          - id: those-allah-guided
+            text: Those Allah guided
+            correct: true
+            feedback: Yes. Those He blessed.
+          - id: those-with-the-most-toys
+            text: Those with the most toys
+            feedback: Toys do not make a person better.
+          - id: those-who-run-fastest
+            text: Those who run fastest
+            feedback: This line is not about running.
+        unsure: It is okay not to know yet.
+        hint: Think of good guides.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran knows the way. Maya walks beside her. Al-Fatihah asks for a special way. It is the way of people Allah blessed. He guided them to His good way. Homes and water can be gifts. More things do not make anyone better.
+      - type: gloss
+        term: blessed
+      - type: source
+        ref: q:1:6
+        teach: Guide us along the straight path.
+      - type: source
+        ref: q:1:7
+        teach: This is our plain explanation. The way of those You blessed. Not of those who earn Your anger. Not of those who lose the way.
+      - type: example
+        title: Watch how Maya learns
+        setup: Gran knows the way.
+        moves:
+          - label: Listen
+            text: Maya hears the meaning.
+          - label: Ask
+            text: She asks to be guided too.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who are the blessed people in this line?
+        options:
+          - id: people-who-run-fast
+            text: People who run fast
+            feedback: This is about Allah's way.
+          - id: people-allah-guided
+            text: People Allah guided
+            correct: true
+            feedback: Yes. He guided them well.
+          - id: people-with-big-houses
+            text: People with big houses
+            feedback: Things do not make anyone better.
+        unsure: A grown-up can read again.
+        hint: Think of guidance.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: We ask to walk which way?
+        options:
+          - id: any-way-at-all
+            text: Any way at all
+            feedback: We ask to be guided.
+          - id: the-fastest-way
+            text: The fastest way
+            feedback: It is not a race.
+          - id: the-way-allah-guides
+            text: The way Allah guides
+            correct: true
+            feedback: Yes. His good way.
+        unsure: Listen to the meaning.
+        hint: Who do we ask?
+        retry:
+          prompt: Ali has more toys than Sam. What is true?
+          options:
+            - id: toys-do-not-make-ali-better
+              text: Toys do not make Ali better
+              correct: true
+              feedback: Yes. Being good matters.
+            - id: ali-is-the-better-one
+              text: Ali is the better one
+              feedback: Things do not make anyone better.
+            - id: sam-is-bad
+              text: Sam is bad
+              feedback: Sam is not bad.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say or point to one thing you learned.
+        criteria:
+          - I heard whose way we ask.
+          - I know things do not make people better.
+recall:
+  - id: qr-g01.u4.l4.r1
+    q: Whose way do we ask for?
+    a: Those Allah blessed.
+  - id: qr-g01.u4.l4.r2
+    q: Do more toys make someone better?
+    a: No.
+paper:
+  title: On paper
+  text: Draw a garden path.
+band: 1-2
+adult_note: "Do not label present-day people or groups. Keep 1:7 calm: it speaks of anger and losing the way. Ask a teacher about details."

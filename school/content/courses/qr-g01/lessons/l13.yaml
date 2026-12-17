@@ -1,0 +1,136 @@
+id: qr-g01.u4.l1
+unit: qr-g01.u4
+number: 13
+slug: whom-we-worship
+title: Allah alone
+question: Whom do Muslims worship?
+outcome:
+  id: qr-g01.u4.o1
+  can: say Muslims worship Allah alone
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: worship
+    term: worship
+    plain: showing love to Allah, such as praying
+sources:
+  - q:1:5
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Gran sits near a clean prayer mat.
+      - type: figure
+        asset: is-g01-prayer-mat
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Whom do Muslims worship?
+        options:
+          - id: allah-alone
+            text: Allah alone
+            correct: true
+            feedback: Yes. Only Allah.
+          - id: the-sun
+            text: The sun
+            feedback: Muslims believe Allah made the sun.
+          - id: a-kind-person
+            text: A kind person
+            feedback: We thank people. We worship Allah.
+        unsure: It is okay not to know yet.
+        hint: He is the Creator.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami hears a line of al-Fatihah. It speaks to Allah. It says we worship You alone. Worship shows love to Allah. Praying is one way. Muslims do not worship the sun or people. They worship Allah alone.
+      - type: gloss
+        term: worship
+      - type: source
+        ref: q:1:5
+        teach: We worship You alone. We ask You for help.
+      - type: example
+        title: Watch how Sami hears it
+        setup: Gran says the meaning.
+        moves:
+          - label: Hear
+            text: Sami hears the word alone.
+          - label: Say
+            text: He says only Allah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does alone mean in this line?
+        options:
+          - id: any-kind-thing
+            text: Any kind thing
+            feedback: Worship is only for Allah.
+          - id: only-allah
+            text: Only Allah
+            correct: true
+            feedback: Yes. Allah and no other.
+          - id: allah-and-the-sun
+            text: Allah and the sun
+            feedback: Muslims worship only Allah.
+        unsure: What did Sami say?
+        hint: Listen for one only.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is one way to worship Allah?
+        options:
+          - id: grabbing-a-toy
+            text: Grabbing a toy
+            feedback: That is not worship.
+          - id: shouting-at-a-friend
+            text: Shouting at a friend
+            feedback: That is not worship.
+          - id: praying-to-him
+            text: Praying to Him
+            correct: true
+            feedback: Yes. Prayer is worship.
+        unsure: What did Gran do?
+        hint: Think of the mat.
+        retry:
+          prompt: Maya asks about the sun. What do Muslims say?
+          options:
+            - id: allah-made-it-we-worship-him
+              text: Allah made it; we worship Him
+              correct: true
+              feedback: Yes. Worship is for Allah.
+            - id: we-worship-the-sun
+              text: We worship the sun
+              feedback: Muslims worship Allah alone.
+            - id: we-worship-both
+              text: We worship both
+              feedback: Muslims worship Allah alone.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Say or point: Allah alone."
+        criteria:
+          - I said whom Muslims worship.
+          - I heard the word alone.
+recall:
+  - id: qr-g01.u4.l1.r1
+    q: Whom do Muslims worship?
+    a: Allah alone.
+  - id: qr-g01.u4.l1.r2
+    q: Name one way to worship.
+    a: Praying.
+paper:
+  title: On paper
+  text: Draw a clean place to pray.
+band: 1-2
+adult_note: Worship includes prayer and doing good to please Allah. This is not a rule test.

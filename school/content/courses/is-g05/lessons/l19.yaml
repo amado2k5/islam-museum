@@ -1,0 +1,208 @@
+id: is-g05.u5.l19
+unit: is-g05.u5
+number: 19
+slug: speak-well-fasting
+title: Words while fasting
+question: How should a fasting person speak?
+outcome:
+  id: is-g05.u5.o19
+  can: choose a calm, true answer that fits what the two reports ask of a fasting person
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+- id: shield
+  term: shield
+  plain: something that protects
+- id: insult
+  term: insult
+  plain: rude words meant to hurt someone
+- id: 'false'
+  term: 'false'
+  plain: not true
+sources:
+- h:bukhari-1894
+- h:bukhari-1903
+steps:
+- id: open
+  title: A sharp word
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      It is a hot afternoon, and Uncle Zayd is fasting. In the garden, his cousin grabs the last seat on the bench. "You are so slow!" the cousin laughs.
+
+      Zayd feels cross. He wants to say something sharp back.
+  - type: figure
+    asset: is-g05-pic-garden-bench
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might a fasting person try to do here?
+    options:
+    - id: calm
+      text: Stay calm and not answer with rude words.
+      correct: true
+      feedback: That is where the lesson is going. Two reports speak about this.
+    - id: shout
+      text: Shout back louder, to win.
+      feedback: Shouting adds more rude words. Read on to see what the reports ask.
+    - id: food
+      text: Only keep from food, so any words are fine.
+      feedback: It is a common idea. Read on, because the reports say more than that.
+    unsure: That is fine. Think about which answer would leave the garden calmer.
+    hint: Ask what a fast might change besides food.
+- id: read
+  title: Read two reports
+  minutes: 3
+  blocks:
+  - type: source
+    ref: h:bukhari-1894
+    teach: A report in Sahih al-Bukhari, number 1894, comes from Abu Hurayrah. It says fasting is a shield. A fasting person should not behave badly. If someone fights or insults them, they should say twice that they are fasting.
+    applies: This gives a calm answer. The shield does not stop others hurting you. Nobody has to stay where they feel unsafe.
+  - type: source
+    ref: h:bukhari-1903
+    teach: A second report, number 1903, is also from Abu Hurayrah. It is about a person who does not give up false words and acting on them. Allah has no need for that person to leave food and drink.
+    applies: So a good fast is about words and actions too. This is not a ruling on whether a fast counts. Anyone who slips can say sorry and try again.
+  - type: gloss
+    term: shield
+  - type: gloss
+    term: insult
+  - type: gloss
+    term: 'false'
+  - type: figure
+    asset: is-g05-u5-three-parts
+  - type: example
+    title: A worked example
+    setup: Someone calls Aunt Salma a mean name while she is fasting. Here is one calm way.
+    moves:
+    - label: Stop
+      text: Salma takes one slow breath.
+    - label: Speak
+      text: She says quietly, "I am fasting," and says it twice.
+    - label: Move
+      text: She steps away. She asks for help whenever she needs it.
+  - type: safety
+    title: If someone is unkind
+    text: If anyone hurts, worries or threatens you, tell a grown-up you trust, even the first time.
+  - type: safety
+    title: Who fasts?
+    text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
+- id: try
+  title: Choose a calm answer
+  minutes: 3
+  blocks:
+  - type: case
+    id: bench
+    evidence: guided
+    prompt: Back to the bench. What could Uncle Zayd do?
+    note: You can open every choice and change your mind.
+    branches:
+    - id: say
+      label: Say, "I am fasting," twice, in a calm voice
+      outcome: Zayd does not join the rude words. His cousin looks surprised and moves over a little.
+      follow:
+        type: choice
+        id: why-say
+        prompt: Why is this a good answer?
+        options:
+        - id: report
+          text: It fits the report about a calm reply when someone is rude.
+          correct: true
+          feedback: Yes. The report gives just this kind of answer.
+        - id: win
+          text: It proves Zayd is better than his cousin.
+          feedback: The answer is not for showing who is better. It keeps the words calm.
+        unsure: Think about what the first report asks.
+        hint: Which report speaks about rude words?
+    - id: sharp
+      label: Call the cousin a rude name back
+      outcome: Now both are using rude words, and the game stops being fun.
+      follow:
+        type: choice
+        id: repair
+        prompt: What could Zayd do next?
+        options:
+        - id: sorry
+          text: Say he is sorry for the name, and speak calmly.
+          correct: true
+          feedback: Yes. A wrong word can be followed by a better one.
+        - id: hide
+          text: Say the other person started it, so it is fine.
+          feedback: Someone else starting it does not make a rude word good.
+        unsure: Which choice makes the words better from now on?
+        hint: Look for the choice that mends something.
+    - id: leave
+      label: Walk to another spot without a word
+      outcome: Zayd keeps his words clean. He can ask someone for help.
+      follow:
+        type: choice
+        id: later
+        prompt: When may someone who is hurt or worried ask for help?
+        options:
+        - id: 'yes'
+          text: Any time, even the first time.
+          correct: true
+          feedback: Yes. There is no need to wait.
+        - id: never
+          text: Never, because a fasting person must stay silent.
+          feedback: Fasting does not stop anyone asking for help.
+        unsure: Think of the safety card above.
+        hint: Staying calm and asking for help can go together.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Aunt Maryam is fasting. She cracked a plastic cup, and nobody saw. What fits the two reports?
+    options:
+    - id: 'true'
+      text: Say truthfully that she cracked it.
+      correct: true
+      feedback: Yes. A good fast includes true words and actions.
+    - id: blame
+      text: Say the cat did it, since she only needs to keep from food.
+      feedback: The second report speaks against false words. Fasting is not only about food.
+    - id: silent
+      text: Hide the cup and let others guess wrong.
+      feedback: Hiding it so others believe something untrue is also a false action.
+    unsure: Which choice keeps both her words and her actions true?
+    hint: Look for the answer that is true in word and deed.
+    reason:
+      prompt: What is the best reason?
+      options:
+      - id: both
+        text: A good fast cares about words and actions, not only food.
+        correct: true
+        feedback: Yes. That is what the second report shows.
+      - id: cup
+        text: A cracked cup stops a fast.
+        feedback: Neither report says anything like that.
+      - id: seen
+        text: Someone might find out later.
+        feedback: Truth is not only for when others may find out.
+    retry:
+      prompt: Another one. Uncle Idris is fasting. A friend asks him to tell a made-up story about someone to make others laugh. What fits best?
+      options:
+      - id: 'no'
+        text: Say no, and talk about something true.
+        correct: true
+        feedback: Yes. That keeps his words true and kind.
+      - id: once
+        text: Tell it once, since he is not eating anything.
+        feedback: The second report speaks of more than food and drink.
+      - id: whisper
+        text: Whisper it, so it is only a small story.
+        feedback: A whispered false story is still false.
+recall:
+- id: is-g05.u5.l19.r1
+  q: What two things, besides food, does a good fast care about?
+  a: 'Words and actions: a fasting person tries not to behave badly or use false words.'
+- id: is-g05.u5.l19.r2
+  q: What can a fasting person say when someone is rude to them?
+  a: In a calm voice, twice, that they are fasting. Anyone hurt or worried can tell a trusted adult at once.
+paper:
+  title: A calm answer card
+  text: Fold a small card. On the front draw a shield with nothing written on it. Inside write one calm sentence a fasting grown-up could say. Under it write one true thing you could talk about instead. Keep the card for yourself if you like.

@@ -1,0 +1,275 @@
+id: hd-g03.u5
+number: 5
+slug: unit-5
+title: Helping a brother or sister
+question: Why do Muslims help each other?
+intro: You meet a report about brothers. Abdullah ibn Umar told it. You choose help that fits a need. You also find safe ways to help.
+lessons:
+- hd-g03.u5.l17
+- hd-g03.u5.l18
+- hd-g03.u5.l19
+- hd-g03.u5.l20
+likely_error: Thinking helping means doing everything alone.
+repair: Ask a grown-up when help is too big.
+summary_points:
+- The report calls a Muslim a brother to a Muslim.
+- Abdullah ibn Umar told this report.
+- Good help fits what a person needs.
+- Ask a grown-up when a job is too big or unsafe.
+key_visual: hd-g03-u5-need-strip
+handout:
+  title: My helping chain
+  task: Draw three links of a chain. In each link write one safe way to help. Put a star by any that need a grown-up.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u5.inv
+  title: A helping chain
+  minutes: 15
+  brief: A helping chain has three links. Each link is one kind act.
+  steps:
+  - id: story
+    title: A small story
+    minutes: 4
+    blocks:
+    - type: story
+      text: Omar drops his papers in the hall. Dina helps him gather them. Omar then helps Dina carry a box of chalk. A teacher carries the heavy part.
+    - type: order
+      id: chain
+      evidence: guided
+      prompt: Put the helping in order.
+      items:
+      - id: drop
+        text: Omar drops his papers.
+      - id: dina
+        text: Dina helps gather them.
+      - id: carry
+        text: Omar helps Dina with the chalk.
+      orders:
+      - - drop
+        - dina
+        - carry
+      why: First the papers fall. Then Dina helps. Then Omar helps her.
+      hint: What happened first?
+  - id: make
+    title: Make your chain
+    minutes: 11
+    blocks:
+    - type: text
+      text: Now draw your own chain. Make three links. Write one kind act in each link.
+    - type: teachback
+      id: tell
+      prompt: Tell or write about one link in your chain.
+      model: 'My links say: I gather books. I lend a pencil. I see broken glass and tell a grown-up.'
+      criteria:
+      - It names one kind act.
+      - It says what need it meets.
+      - It is safe, with a grown-up where needed.
+  product: A drawing of a helping chain with three links.
+  self_check:
+  - My chain has three links.
+  - Each link shows one kind act.
+  - Every act is safe. A grown-up helps where needed.
+  paper: Draw the three links on paper and write one act in each.
+checks:
+  a:
+    id: hd-g03.u5.ca
+    title: Check A
+    items:
+    - id: hd-g03.u5.ca.1
+      goal: hd-g03.u5.o1
+      kind: recall
+      rationale: Recall of the word the report uses for a Muslim.
+      type: choice
+      prompt: What does the report call a Muslim?
+      options:
+      - id: bro
+        text: A brother to a Muslim
+        correct: true
+        feedback: Yes. That is the word in the report.
+      - id: king
+        text: A king over a Muslim
+        feedback: The report speaks of brothers, not kings.
+      - id: guest
+        text: A guest of a Muslim
+        feedback: Guests are kind to welcome. This report says brother.
+      unsure: Think of a family word.
+      hint: It is a word about family.
+    - id: hd-g03.u5.ca.2
+      goal: hd-g03.u5.o3
+      kind: meaning
+      rationale: Meaning of help that fits a need.
+      type: choice
+      prompt: What does it mean to meet a need?
+      options:
+      - id: fit
+        text: Give help that fits what someone needs.
+        correct: true
+        feedback: Yes. The help matches the need.
+      - id: any
+        text: Give anything, even if it does not help.
+        feedback: Then the need stays.
+      - id: own
+        text: Get what you want first.
+        feedback: A need belongs to the person you help.
+      unsure: Think of the thirsty girl.
+      hint: Water fits thirst.
+    - id: hd-g03.u5.ca.3
+      goal: hd-g03.u5.o2
+      kind: source
+      rationale: Naming the narrator shown with the report.
+      show: h:bukhari-2442-g03
+      type: choice
+      prompt: Who told this report?
+      options:
+      - id: abd
+        text: Abdullah ibn Umar
+        correct: true
+        feedback: Yes. He is the narrator.
+      - id: anas
+        text: Anas ibn Malik
+        feedback: Anas told other reports.
+      - id: umar
+        text: Umar ibn al-Khattab
+        feedback: He told the report about intentions.
+      unsure: Read the teller name on the report.
+      hint: Think of the report about brothers.
+    - id: hd-g03.u5.ca.4
+      goal: hd-g03.u5.o4
+      kind: apply
+      rationale: Choosing safe help.
+      type: choice
+      prompt: A stack of chairs might fall. What is safe?
+      options:
+      - id: tell
+        text: Tell a grown-up and stay back.
+        correct: true
+        feedback: Yes. That is safe help.
+      - id: fix
+        text: Climb up and fix them alone.
+        feedback: You could get hurt.
+      - id: hide
+        text: Say nothing and leave.
+        feedback: Someone could get hurt later.
+      unsure: Could this hurt you?
+      hint: Who can fix a big job?
+    - id: hd-g03.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new case of need.
+      type: choice
+      prompt: A new child cannot find the library. What fits?
+      options:
+      - id: show
+        text: Show the way, or ask a teacher.
+        correct: true
+        feedback: Yes. That meets the need safely.
+      - id: laugh
+        text: Laugh and say it is easy.
+        feedback: That wrongs the child and does not help.
+      - id: toy
+        text: Give the child a toy.
+        feedback: A toy does not help find the library.
+      unsure: What is the child missing?
+      hint: The child needs to find a place.
+  b:
+    id: hd-g03.u5.cb
+    title: Check B
+    items:
+    - id: hd-g03.u5.cb.1
+      goal: hd-g03.u5.o1
+      kind: recall
+      rationale: Recall that a brother does not wrong.
+      type: choice
+      prompt: What does a brother in the report not do?
+      options:
+      - id: wrong
+        text: Wrong his brother
+        correct: true
+        feedback: Yes. The report says he does not wrong him.
+      - id: help
+        text: Help his brother
+        feedback: Helping is something a brother does.
+      - id: see
+        text: Notice his need
+        feedback: Noticing a need is good.
+      unsure: One act is unkind.
+      hint: Which choice hurts?
+    - id: hd-g03.u5.cb.2
+      goal: hd-g03.u5.o2
+      kind: meaning
+      rationale: Meaning of narrator.
+      type: choice
+      prompt: A narrator is which of these?
+      options:
+      - id: told
+        text: A person who passes on a report
+        correct: true
+        feedback: Yes. The narrator passes it on.
+      - id: book
+        text: The book it is written in
+        feedback: The book keeps reports. A narrator is a person.
+      - id: lesson
+        text: The lesson it teaches
+        feedback: The lesson is the teaching.
+      unsure: Is a narrator a person or a thing?
+      hint: A narrator tells.
+    - id: hd-g03.u5.cb.3
+      goal: hd-g03.u5.o3
+      kind: source
+      rationale: Using the report to choose an example.
+      show: h:bukhari-2442-g03
+      type: choice
+      prompt: Which act follows the report?
+      options:
+      - id: lift
+        text: Helping a classmate find a lost glove
+        correct: true
+        feedback: Yes. That is helping a brother.
+      - id: tease
+        text: Teasing a classmate about a lost glove
+        feedback: Teasing wrongs him.
+      - id: take
+        text: Keeping the glove for yourself
+        feedback: That wrongs him too.
+      unsure: Find the act that helps.
+      hint: Which act does no wrong?
+    - id: hd-g03.u5.cb.4
+      goal: hd-g03.u5.o4
+      kind: apply
+      rationale: Choosing safe help in a new case.
+      type: choice
+      prompt: A dog you do not know looks lost. What is safe?
+      options:
+      - id: grown
+        text: Tell a grown-up about it.
+        correct: true
+        feedback: Yes. A grown-up can decide what to do.
+      - id: grab
+        text: Grab the dog and carry it.
+        feedback: A strange dog may bite.
+      - id: chase
+        text: Chase it down the road.
+        feedback: That is not safe.
+      unsure: Is it safe to go close?
+      hint: Who can help with a big job?
+    - id: hd-g03.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to help that fits.
+      type: choice
+      prompt: Your friend cannot see the board from the back. What fits?
+      options:
+      - id: move
+        text: Ask the teacher if your friend can sit closer.
+        correct: true
+        feedback: Yes. That fits the need.
+      - id: draw
+        text: Draw a pretty flower for them.
+        feedback: That is kind, but they still cannot see.
+      - id: shout
+        text: Shout the lesson at them.
+        feedback: That may upset others and does not fix the view.
+      unsure: What is the problem?
+      hint: The problem is seeing the board.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }

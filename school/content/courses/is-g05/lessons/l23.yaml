@@ -1,0 +1,185 @@
+id: is-g05.u6.l23
+unit: is-g05.u6
+number: 23
+slug: give-good-things
+title: Choose a good thing
+question: What kind of thing should we give?
+outcome:
+  id: is-g05.u6.o23
+  can: choose a good thing to give, not a spoiled one
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+- id: earn
+  term: earn
+  plain: to get something by working for it
+- id: spoiled
+  term: spoiled
+  plain: gone bad, so it is no longer good to use
+- id: disdain
+  term: disdain
+  plain: a feeling that something is not good enough
+sources:
+- q:2:267
+steps:
+- id: open
+  title: The apple box
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Rayan helps pack a box for a food bank. He finds two bags of apples. One bag is fresh and bright. The other is soft, brown and going bad.
+
+      His family would not eat the bad ones.
+  - type: figure
+    asset: is-g05-pic-good-fruit
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which bag should go into the box?
+    options:
+    - id: fresh
+      text: The fresh bag.
+      correct: true
+      feedback: That is where the lesson is going. A verse speaks about this.
+    - id: bruised
+      text: The bad bag, because nobody at home wants it.
+      feedback: Think how the person who gets the box would feel.
+    - id: none
+      text: No bag, since food is not a gift.
+      feedback: Food can be a very welcome gift. Which food would you like to get?
+    unsure: Would you like to be given apples that are going bad?
+    hint: Imagine opening the box yourself.
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: "In plain words: give from the good things you have. Do not pick out poor things to give away."
+  - type: source
+    ref: q:2:267
+    teach: This verse tells believers to give from the good things they earn and from what the earth brings out. It says not to pick the bad for giving. You would only take such things with disdain. It ends by saying Allah needs nothing from us, and all praise is his.
+    applies: The verse is about choosing what we give. It does not say how much.
+  - type: gloss
+    term: earn
+  - type: gloss
+    term: spoiled
+  - type: gloss
+    term: disdain
+  - type: text
+    text: |-
+      The test is kind and simple. Ask, "Would I be happy to receive this? Is it useful, respectful and safe for them?" A gift can be small and still be good. A clean, warm coat can be a fine gift. A torn coat with a broken zip is not the same.
+
+      Spoiled food can make people unwell. A grown-up checks what is safe to give. Do not taste or open doubtful food.
+
+      Before you pack a box, look at each thing very closely. Set aside anything that is broken or dirty.
+  - type: figure
+    asset: is-g05-u6-gift-check
+  - type: example
+    title: A worked example
+    setup: Sana checks a toy she wants to give away.
+    moves:
+    - label: Look
+      text: All the pieces are there.
+    - label: Try
+      text: It still works.
+    - label: Ask
+      text: Would someone be glad to get it? Yes, so she asks a grown-up, then gives it.
+- id: try
+  title: Sort the gifts
+  minutes: 3
+  blocks:
+  - type: sort
+    id: gifts
+    evidence: guided
+    prompt: Sort each thing for a giving box.
+    categories:
+    - id: give
+      label: Good to give
+    - id: not
+      label: Not good to give
+    items:
+    - id: t1
+      text: A sealed bag of rice that is still in date.
+      category: give
+      feedback: It is clean and useful.
+    - id: t2
+      text: Bread that has turned green with mould.
+      category: not
+      feedback: Spoiled food can make people unwell.
+    - id: t3
+      text: A warm coat that still zips up.
+      category: give
+      feedback: It is in good shape and useful.
+    - id: t4
+      text: A puzzle with half its pieces lost.
+      category: not
+      feedback: A broken puzzle would disappoint.
+    - id: t5
+      text: A clean book with all its pages.
+      category: give
+      feedback: It is whole and ready to read.
+    after: Good gifts are clean, whole and useful.
+    hint: 'Ask of each: would I be glad to get this?'
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why leave out the torn coat?
+    options:
+    - id: verse
+      text: The verse says not to choose bad things that you would not happily take.
+      correct: true
+      feedback: Yes. That is the idea in the verse.
+    - id: big
+      text: Only very large gifts are accepted.
+      feedback: The verse speaks of good things, not of size.
+    - id: old
+      text: Anything used can never be a gift.
+      feedback: A used thing can be good if it is still in fine shape.
+    unsure: What would you not be glad to take yourself?
+    hint: Think about the word good.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A school collects pencils. Hadi has a chewed, broken one and a sharp, whole one. Which fits the verse?
+    options:
+    - id: whole
+      text: Give the whole, sharp pencil.
+      correct: true
+      feedback: Yes. He chooses a good thing.
+    - id: chewed
+      text: Give the chewed one and keep the good one.
+      feedback: The verse says not to choose the bad to give.
+    - id: both
+      text: Give only the chewed one, because it still counts.
+      feedback: A pencil that nobody would choose is not a good gift.
+    unsure: Would Hadi be happy to get the chewed pencil?
+    hint: Choose the one he would not mind receiving.
+    retry:
+      prompt: Another one. A family has old jam with a broken lid and new sealed jam that is still in date. Which goes in the box?
+      options:
+      - id: new
+        text: The new, sealed jam that is in date.
+        correct: true
+        feedback: Yes. It is a good thing, and a grown-up still checks it.
+      - id: old
+        text: The old jam, because it is taking up room.
+        feedback: Making room is not the aim. The gift should be good.
+      - id: mix
+        text: Mix the old jam into the new one.
+        feedback: Mixing bad into good spoils both.
+recall:
+- id: is-g05.u6.l23.r1
+  q: What does verse 2:267 ask about what we give?
+  a: Give from good things, and do not choose bad things you would not happily take.
+- id: is-g05.u6.l23.r2
+  q: What question can help you check a gift?
+  a: Would I be glad to get this? Is it useful, respectful and safe for them?
+paper:
+  title: A gift check card
+  text: Draw a box. Inside draw two things that would be good to give. Beside the box draw one thing you would leave out. Under each, write one word why.

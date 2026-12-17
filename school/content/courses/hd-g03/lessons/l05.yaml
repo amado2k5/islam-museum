@@ -1,0 +1,155 @@
+id: hd-g03.u2.l5
+unit: hd-g03.u2
+number: 5
+slug: mixed-up-words
+title: The donkey message
+question: What happens when we mix up words?
+outcome:
+  id: hd-g03.u2.o1
+  can: choose the careful way to retell a message
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: retell
+  term: retell
+  plain: to say something again to someone else
+- id: careful
+  term: careful
+  plain: taking time to get things right
+sources:
+- h:bukhari-6018-g03
+steps:
+- id: open
+  title: A donkey with baskets
+  minutes: 2
+  blocks:
+  - type: story
+    text: A donkey stands on a path with two baskets. Dana hears that the donkey carries bread. She runs to tell Kareem. In a hurry, she says it carries beds. Kareem looks surprised. "Beds?" he asks. Dana stops and thinks. "No, I mixed it up," she says. "I will check the words first."
+  - type: figure
+    asset: hd-g03-donkey-load
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What went wrong when Dana told Kareem?
+    options:
+    - id: mix
+      text: She mixed up one word.
+      correct: true
+      feedback: Yes. Bread became beds.
+    - id: slow
+      text: She walked too slowly.
+      feedback: Her walking was not the problem.
+    - id: quiet
+      text: She said nothing.
+      feedback: She did speak. One word was wrong.
+    unsure: Compare bread and beds.
+    hint: Look at what Dana first heard.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'When we *retell* a message, we say it again. A *careful* teller takes time. Mixed words can change the meaning.
+
+
+      Sometimes we are not sure. Then it is fine to say, I am not sure. We can stop and check before we speak. That is better than guessing.
+
+
+      Read the message again in your head. Then say it in short, clear words.'
+  - type: source
+    ref: h:bukhari-6018-g03
+    teach_heading: Words that are good
+    teach: Abu Hurayrah told this report. Prophet Muhammad taught people who believe in Allah and the Last Day. They should say good things or stay quiet. They should not harm a neighbour. This is part of the report.
+    applies: The report teaches good speech. Our tip is to listen and check words. But speak up if someone is hurt or frightens you. Tell a grown-up you trust. Do this even if you are not sure.
+  - type: gloss
+    term: retell
+  - type: gloss
+    term: careful
+  - type: example
+    title: Watch how
+    setup: Nadia hears that the game starts at three.
+    moves:
+    - label: Stop
+      text: She thinks, did I hear three or two?
+    - label: Check
+      text: She asks again, then tells her friend.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows three steps of a careful retelling. Read them from left to right.
+  - type: figure
+    asset: hd-g03-u2-careful-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What does a careful teller do just before telling?
+    options:
+    - id: chk
+      text: Checks the words
+      correct: true
+      feedback: Yes. Check comes just before tell.
+    - id: rush
+      text: Runs very fast
+      feedback: Running can mix up words.
+    - id: add
+      text: Adds new words
+      feedback: Adding words changes the message.
+    unsure: Find the step before Tell.
+    hint: Think about what comes before telling.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Tom hears, "The bake sale is Monday." He is not sure. What can he do?
+    options:
+    - id: ask
+      text: Ask again before telling.
+      correct: true
+      feedback: Yes. He can check first.
+    - id: guess
+      text: Guess the day is Friday.
+      feedback: A guess can mix up the message.
+    - id: loud
+      text: Say it louder.
+      feedback: Loud words are not always right.
+    unsure: Tom is not sure. What helps then?
+    hint: Think of the middle step.
+    reason:
+      prompt: Why does asking help?
+      options:
+      - id: right
+        text: It helps keep the words right.
+        correct: true
+        feedback: Yes. Checking helps keep the words the same.
+      - id: fun
+        text: It makes the game longer.
+        feedback: The goal is to keep the message right.
+    retry:
+      prompt: Rita hears that the shop sells pens. She is not sure. What can she do?
+      options:
+      - id: check
+        text: Check before she tells.
+        correct: true
+        feedback: Yes. Careful tellers check.
+      - id: paint
+        text: Say it sells paint.
+        feedback: That changes the message.
+      - id: never
+        text: Say she heard nothing.
+        feedback: She did hear something. She can check it.
+recall:
+- id: hd-g03.u2.l5.r1
+  q: What does retell mean?
+  a: To say something again to someone else.
+- id: hd-g03.u2.l5.r2
+  q: What can you do when you are not sure?
+  a: Check before you tell.
+paper:
+  title: Careful steps
+  text: 'Write three words on paper: listen, check, tell. Draw one small thing for each.'

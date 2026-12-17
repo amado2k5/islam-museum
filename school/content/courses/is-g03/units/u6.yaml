@@ -1,0 +1,274 @@
+id: is-g03.u6
+number: 6
+slug: unit-6
+title: Gifts that help
+question: Why do Muslims give?
+intro: You meet two kinds of giving. You find gifts that need no money. You choose kind words.
+lessons:
+- is-g03.u6.l21
+- is-g03.u6.l22
+- is-g03.u6.l23
+- is-g03.u6.l24
+likely_error: Thinking only rich people can give.
+repair: A good word, help and time are gifts anyone can give.
+summary_points:
+- Zakat is required giving for Muslims who meet certain conditions.
+- Sadaqah is a good deed or gift for Allah.
+- A kind word is a gift.
+- With nothing to give, a person can still help or do good.
+key_visual: is-g03-u6-four-ways
+handout:
+  title: A kindness coupon
+  task: Make a coupon for a kind act that costs no money. Write the act. Draw a small picture. Give it to a grown-up
+    you trust, or keep it.
+  needs: Paper and crayons.
+investigation:
+  id: is-g03.u6.inv
+  title: Make a kindness coupon
+  minutes: 15
+  brief: Make a coupon for a kind act that costs no money.
+  steps:
+  - id: choose
+    title: Choose a free act
+    minutes: 5
+    blocks:
+    - type: text
+      text: A coupon is a small card with a promise. Your act should cost no money. It should be safe and easy to
+        do.
+    - type: figure
+      asset: is-g03-crayons
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which act can go on a coupon?
+      options:
+      - id: tidy
+        text: I will help tidy the books.
+        correct: true
+        feedback: Yes. It is safe and costs nothing.
+      - id: buy
+        text: I will buy you a big toy.
+        feedback: This needs money. Choose a free act.
+      unsure: Does the act need money?
+      hint: Think about help and time.
+  - id: make
+    title: Make your coupon
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: coupon
+      prompt: Write your coupon. Say why your act is a gift.
+      model: I will help set out the cups. It is a gift because it helps others and costs no money.
+      criteria:
+      - It names one kind act.
+      - The act costs no money.
+      - It gives one reason.
+  product: A coupon with one free kind act and one reason.
+  self_check:
+  - My act costs no money.
+  - My act is safe to do.
+  - I wrote one reason.
+  paper: Cut a small card. Write your act on the front and your reason on the back.
+checks:
+  a:
+    id: is-g03.u6.ca
+    title: Check A
+    items:
+    - id: is-g03.u6.ca.1
+      goal: is-g03.u6.o1
+      kind: recall
+      rationale: Recall of zakat as required giving.
+      type: choice
+      prompt: What is zakat?
+      options:
+      - id: share
+        text: Required giving when certain conditions are met.
+        correct: true
+        feedback: Yes. It is a pillar of Islam.
+      - id: all
+        text: All that a person owns.
+        feedback: Zakat is a share, not everything.
+      - id: word
+        text: A gentle word to a friend.
+        feedback: A kind word is a gift, but zakat is required giving.
+      unsure: Think of the word pillar.
+      hint: It has certain conditions.
+    - id: is-g03.u6.ca.2
+      goal: is-g03.u6.o2
+      kind: meaning
+      rationale: Meaning of sadaqah.
+      type: choice
+      prompt: What is sadaqah?
+      options:
+      - id: good
+        text: A good act or gift done as charity.
+        correct: true
+        feedback: Yes. It can be done with or without money.
+      - id: coins
+        text: Only coins in a box.
+        feedback: Coins can count, but other good deeds count too.
+      - id: game
+        text: A game with a winner.
+        feedback: Sadaqah is about doing good.
+      unsure: Think of the broom.
+      hint: It is bigger than coins.
+    - id: is-g03.u6.ca.3
+      goal: is-g03.u6.o3
+      kind: source
+      rationale: Reading the report on small good acts.
+      show: h:bukhari-2989-g03
+      type: choice
+      prompt: Read the report. Which of these counts as charity?
+      options:
+      - id: word
+        text: A good word.
+        correct: true
+        feedback: Yes. The report says a good word counts.
+      - id: shout
+        text: A shout at a child.
+        feedback: The report speaks of a good word.
+      - id: nothing
+        text: Walking past a person with a load.
+        feedback: The report speaks of helping with a load.
+      unsure: Which two acts are named?
+      hint: One act uses your voice.
+    - id: is-g03.u6.ca.4
+      goal: is-g03.u6.o4
+      kind: apply
+      rationale: Using the four ways with no money.
+      type: choice
+      prompt: Noah has no coins. Which is a way to give?
+      options:
+      - id: help
+        text: He helps a neighbour with a grown-up nearby.
+        correct: true
+        feedback: Yes. This helps someone in need.
+      - id: wait
+        text: He waits until he has money.
+        feedback: He can give now in other ways.
+      - id: none
+        text: He gives nothing, as he has no coins.
+        feedback: The report names things to do with nothing.
+      unsure: What can he do with his time?
+      hint: Think of the three cards.
+    - id: is-g03.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: giving is for everyone, not only the rich.'
+      type: choice
+      prompt: A child says, "Only rich people can give." What do you say?
+      options:
+      - id: 'no'
+        text: Anyone can give a kind word, help or time.
+        correct: true
+        feedback: Yes. Those gifts need no money.
+      - id: 'yes'
+        text: That is right, because giving means coins.
+        feedback: A good word and help count too.
+      - id: some
+        text: Only grown-ups can give anything.
+        feedback: Children can give kind words and help.
+      unsure: Think of the pencil and the broom stories.
+      hint: What gifts cost nothing?
+  b:
+    id: is-g03.u6.cb
+    title: Check B
+    items:
+    - id: is-g03.u6.cb.1
+      goal: is-g03.u6.o4
+      kind: recall
+      rationale: Recall of the report's steps.
+      type: choice
+      prompt: Which list comes from the report about having nothing?
+      options:
+      - id: four
+        text: Work and share, help, do good and avoid harm.
+        correct: true
+        feedback: Yes. Each next one is for when the last is not possible.
+      - id: buy
+        text: Buy, sell, count, save.
+        feedback: Those are not in the report. Think of the cards.
+      - id: rest
+        text: Sleep, play, eat, watch.
+        feedback: These are not the ways in the report.
+      unsure: Think of the three cards.
+      hint: One card says avoid harm.
+    - id: is-g03.u6.cb.2
+      goal: is-g03.u6.o1
+      kind: meaning
+      rationale: Meaning of zakat being required.
+      type: choice
+      prompt: Zakat is required. What does this mean?
+      options:
+      - id: part
+        text: A Muslim who meets the conditions gives it.
+        correct: true
+        feedback: Yes. It is a share, and it is required.
+      - id: all
+        text: Everyone gives all that they own.
+        feedback: Zakat is a share, and it has conditions.
+      - id: none
+        text: It is given only if someone feels like it.
+        feedback: Required means it is not just an extra.
+      unsure: What does required mean?
+      hint: Think of the word conditions.
+    - id: is-g03.u6.cb.3
+      goal: is-g03.u6.o2
+      kind: source
+      rationale: Using the report that every good deed is charity.
+      show: h:bukhari-6021-g03
+      type: choice
+      prompt: Read the report. What does it say about every good deed?
+      options:
+      - id: charity
+        text: It is charity.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: rich
+        text: It needs much money.
+        feedback: The report does not mention money.
+      - id: grown
+        text: It is only for grown-ups.
+        feedback: The report does not name an age.
+      unsure: Find the word after deed.
+      hint: Think of the word the report uses for giving.
+    - id: is-g03.u6.cb.4
+      goal: is-g03.u6.o3
+      kind: apply
+      rationale: Choosing a kind word in a new scene.
+      type: choice
+      prompt: Sami spills his water and looks upset. Which words are a gift?
+      options:
+      - id: help
+        text: It is all right. I will help you wipe it.
+        correct: true
+        feedback: Yes. These words comfort and help.
+      - id: messy
+        text: You are so messy.
+        feedback: These words could hurt. Find gentle ones.
+      - id: away
+        text: Do not sit near me.
+        feedback: These words push him away. Find gentle ones.
+      unsure: Which words would help him?
+      hint: Gentle words offer help.
+    - id: is-g03.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a good deed with no money in a new place.'
+      type: choice
+      prompt: Huda sees shoes scattered by the door. She lines them up. What is this?
+      options:
+      - id: sadaqah
+        text: A good deed, so it is charity.
+        correct: true
+        feedback: Yes. It helps others and needs no money.
+      - id: zakat
+        text: Zakat, because it is a share of money.
+        feedback: Zakat is required giving with conditions. Huda gave help.
+      - id: not
+        text: Not giving, because she used no coins.
+        feedback: Good deeds count without coins.
+      unsure: Did she use money? Did she help?
+      hint: Think of the report on good deeds.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }

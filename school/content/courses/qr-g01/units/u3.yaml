@@ -1,0 +1,257 @@
+id: qr-g01.u3
+number: 3
+slug: unit-3
+title: "Al-Fatihah: praise"
+question: Whom do we praise?
+intro: Al-Fatihah praises Allah. It tells of His mercy. He is Lord of all.
+lessons:
+  - qr-g01.u3.l1
+  - qr-g01.u3.l2
+  - qr-g01.u3.l3
+  - qr-g01.u3.l4
+likely_error: Praise is the same as asking.
+repair: Praise says how great Allah is.
+summary_points:
+  - Al-Fatihah praises Allah.
+  - It calls Allah Merciful.
+  - It calls Allah Lord of all worlds.
+key_visual: qr-g01-sky-sea
+handout:
+  title: A praise moment
+  task: Look at something lovely. Say or show one praise.
+  needs: Nothing is needed.
+investigation:
+  id: qr-g01.u3.inv
+  title: Notice and praise
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Look around or remember a place. Name one thing Muslims believe Allah made.
+        - type: figure
+          asset: qr-g01-sky-sea
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say or show a praise, if you like.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up what you did.
+          criteria:
+            - I joined in my own way.
+            - I showed or told one idea.
+  product: Something you made, said, signed or pointed to.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Talk, point or draw if you like.
+checks:
+  a:
+    id: qr-g01.u3.ca
+    title: Check A
+    items:
+      - id: qr-g01.u3.ca.1
+        goal: qr-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Whom does al-Fatihah praise?"
+        type: choice
+        prompt: Whom does al-Fatihah praise?
+        options:
+          - id: the-stars
+            text: The stars
+            feedback: Stars are part of creation.
+          - id: the-reader
+            text: The reader
+            feedback: A reader says the words.
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+        unsure: Hear the meaning again.
+        hint: Who is Lord of all?
+      - id: qr-g01.u3.ca.2
+        goal: qr-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does mercy mean?"
+        type: choice
+        prompt: What does mercy mean?
+        options:
+          - id: great-kindness-and-care
+            text: Great kindness and care
+            correct: true
+            feedback: Yes.
+          - id: a-loud-sound
+            text: A loud sound
+            feedback: That is noise.
+          - id: a-long-walk
+            text: A long walk
+            feedback: That is something else.
+        unsure: What did Sami do?
+        hint: Think of gentle care.
+      - id: qr-g01.u3.ca.3
+        goal: qr-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: This meaning calls Allah Lord of what?"
+        show: q:1:2
+        type: choice
+        prompt: This meaning calls Allah Lord of what?
+        options:
+          - id: only-one-home
+            text: Only one home
+            feedback: It says all worlds.
+          - id: all-the-worlds
+            text: All the worlds
+            correct: true
+            feedback: Yes.
+          - id: only-one-garden
+            text: Only one garden
+            feedback: It says all worlds.
+        unsure: Ask your grown-up to read.
+        hint: Listen for how much.
+      - id: qr-g01.u3.ca.4
+        goal: qr-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which words are praise?"
+        type: choice
+        prompt: Which words are praise?
+        options:
+          - id: please-pass-the-salt
+            text: Please pass the salt
+            feedback: That asks for salt.
+          - id: close-the-window
+            text: Close the window
+            feedback: That asks someone to act.
+          - id: allah-is-wonderful
+            text: Allah is wonderful
+            correct: true
+            feedback: Yes. That is praise.
+        unsure: Praise says who is great.
+        hint: Which speaks of Allah?
+      - id: qr-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend bakes a cake. Whom can we thank?"
+        type: choice
+        prompt: A friend bakes a cake. Whom can we thank?
+        options:
+          - id: the-friend-and-allah
+            text: The friend and Allah
+            correct: true
+            feedback: Yes. We can thank both.
+          - id: only-the-friend
+            text: Only the friend
+            feedback: Muslims also thank Allah for food.
+          - id: nobody
+            text: Nobody
+            feedback: Thanks are a kind gift.
+        unsure: Muslims believe Allah provides food.
+        hint: Who helped? Who gives food?
+  b:
+    id: qr-g01.u3.cb
+    title: Check B
+    items:
+      - id: qr-g01.u3.cb.1
+        goal: qr-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who does the praise in al-Fatihah belong to?"
+        type: choice
+        prompt: Who does the praise in al-Fatihah belong to?
+        options:
+          - id: gran
+            text: Gran
+            feedback: Gran reads the words.
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes.
+          - id: a-tree
+            text: A tree
+            feedback: A tree is part of creation.
+        unsure: Read the meaning once more.
+        hint: Think of all praise.
+      - id: qr-g01.u3.cb.2
+        goal: qr-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Lord of all worlds means Lord of what?"
+        type: choice
+        prompt: Lord of all worlds means Lord of what?
+        options:
+          - id: only-people
+            text: Only people
+            feedback: Much more than people.
+          - id: only-the-sea
+            text: Only the sea
+            feedback: Much more than sea.
+          - id: all-creation
+            text: All creation
+            correct: true
+            feedback: Yes. Everything He made.
+        unsure: What did Lina see?
+        hint: Think of the word all.
+      - id: qr-g01.u3.cb.3
+        goal: qr-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does this meaning tell about?"
+        show: q:1:3
+        type: choice
+        prompt: What does this meaning tell about?
+        options:
+          - id: allah-s-mercy
+            text: Allah's mercy
+            correct: true
+            feedback: Yes. He is Merciful.
+          - id: a-request-for-food
+            text: A request for food
+            feedback: Nothing is asked here.
+          - id: the-night-sky
+            text: The night sky
+            feedback: The line speaks of mercy.
+        unsure: Listen to it again.
+        hint: It means great kindness.
+      - id: qr-g01.u3.cb.4
+        goal: qr-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which words are thanks to Allah?"
+        type: choice
+        prompt: Which words are thanks to Allah?
+        options:
+          - id: where-is-the-water
+            text: Where is the water
+            feedback: That is a question.
+          - id: allah-thank-you-for-water
+            text: Allah, thank You for water
+            correct: true
+            feedback: Yes.
+          - id: water-is-in-the-cup
+            text: Water is in the cup
+            feedback: That only tells.
+        unsure: Which one speaks to Allah?
+        hint: Listen for thank You.
+      - id: qr-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami feels sad and sees stars. What is true?"
+        type: choice
+        prompt: Sami feels sad and sees stars. What is true?
+        options:
+          - id: he-must-only-smile
+            text: He must only smile
+            feedback: He need not pretend.
+          - id: sadness-is-his-fault
+            text: Sadness is his fault
+            feedback: Feeling sad is not a fault.
+          - id: he-may-tell-a-grown-up
+            text: He may tell a grown-up
+            correct: true
+            feedback: Yes. His feelings matter.
+        unsure: Think of kindness.
+        hint: Who can help him?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }

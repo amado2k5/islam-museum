@@ -1,0 +1,78 @@
+intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+cards:
+- id: hd-g04.bridge.report
+  title: What a report is
+  minutes: 2
+  idea: A *report* tells what Prophet Muhammad said or did. We use trusted collections. The narrator we name passed it on, and others after that.
+  question:
+    id: report
+    prompt: What does a report tell?
+    options:
+    - id: a
+      text: What Prophet Muhammad said or did.
+      correct: true
+      feedback: Yes. That is what a report is for.
+    - id: b
+      text: What a teacher today thinks is a good idea.
+      feedback: That is advice from today. A report passes on what someone saw or heard from Prophet Muhammad.
+    unsure: Think about who passed it on.
+    hint: 'Ask: where did these words or actions first come from?'
+  example: A report can tell that a man gave water to a dog.
+  used_in: Units 1 to 8.
+- id: hd-g04.bridge.narrator
+  title: Who is the narrator?
+  minutes: 2
+  idea: The *narrator* is the person who told the report.
+  question:
+    id: narrator
+    prompt: What is a narrator?
+    options:
+    - id: a
+      text: The person who told the report.
+      correct: true
+      feedback: Yes. The narrator passed it on.
+    - id: b
+      text: The person who gathered many reports into a book.
+      feedback: That is the collector. The narrator is the one who told this report.
+    unsure: To narrate means to tell.
+    hint: 'Ask: who saw or heard it, and passed it on?'
+  example: Aishah is a narrator of some reports.
+  used_in: Units 2, 3 and 8.
+- id: hd-g04.bridge.intention
+  title: Helping on purpose
+  minutes: 2
+  idea: What you *mean* to do matters. You can choose to help on purpose, and do it safely.
+  question:
+    id: intention
+    prompt: 'A made-up story: Sam carries a bag for his aunt because he wants to help. What did Sam do?'
+    options:
+    - id: a
+      text: He chose to help on purpose.
+      correct: true
+      feedback: Yes. He meant to help.
+    - id: b
+      text: He helped by accident, without meaning to.
+      feedback: The story says he wanted to help.
+    unsure: Why did Sam pick up the bag?
+    hint: 'Ask: did he mean to do it?'
+  example: A made-up child asks a grown-up how to help a thirsty animal safely.
+  used_in: Units 2, 6 and 7.
+- id: hd-g04.bridge.honest
+  title: Telling the truth
+  minutes: 2
+  idea: To be *honest* is to say what is true and not hide what matters. You may also say you do not want to answer, and tell a trusted adult.
+  question:
+    id: honest
+    prompt: Which is honest?
+    options:
+    - id: a
+      text: Saying the cup broke when you dropped it.
+      correct: true
+      feedback: Yes. That tells what happened.
+    - id: b
+      text: Saying you do not know it broke, when you saw it hit the floor and break.
+      feedback: You do know what happened. Honest words do not hide it.
+    unsure: Which sentence matches what happened?
+    hint: 'Ask: which words tell what you saw happen?'
+  example: A seller tells a buyer that a box has a dent.
+  used_in: Units 4 and 5.

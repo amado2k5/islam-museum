@@ -1,0 +1,143 @@
+id: is-g05.u1.l3
+unit: is-g05.u1
+number: 3
+slug: what-the-messengers-brought
+title: What the messengers brought
+question: What did prophets bring with them?
+outcome:
+  id: is-g05.u1.o3
+  can: say that messengers brought good news, a warning and a fair way to live
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: good-news, term: good news, plain: "happy news from Allah for those who do good" }
+  - { id: warning, term: warning, plain: "a message to take care and turn away from wrong" }
+  - { id: balance, term: Balance, plain: "a sign of justice, which means doing what is right and fair" }
+sources: ["q:4:165", "q:57:25"]
+
+steps:
+  - id: open
+    title: The new trail
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A guide welcomes a group to a new forest trail. She says, "There is a lovely lake at the end." Then she adds, "Stay on the path, because some stones are slippery."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why does the guide say both things?
+        options:
+          - { id: both, text: "One gives hope, and one helps people take care.", correct: true, feedback: "Yes. A helpful guide tells both the good part and what to watch for." }
+          - { id: scare, text: "She only wants to make people worried.", feedback: "She also speaks of the lake. Her warning helps people stay safe." }
+          - { id: fill, text: "She is filling time before the walk starts.", feedback: "Each sentence does a job. One cheers people and one helps them." }
+        unsure: "Think about what each sentence helps the walkers do."
+        hint: "What does the second sentence help you avoid?"
+
+  - id: read
+    title: Read what messengers brought
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Messengers did more than share an idea. They came with things to help people live well. Two verses tell us about this. Read what each one names.
+      - type: text
+        text: |
+          The first verse says messengers brought good news and warning. So people could not say later that nobody had told them.
+      - type: source
+        ref: "q:4:165"
+        teach_heading: What this verse says
+        teach: "This verse calls messengers bringers of good news and of warning. It explains why Allah sent them. We do not judge anyone here."
+        applies: "The word warning means a call to take care. The messengers told people clearly."
+      - type: gloss
+        term: good-news
+      - type: gloss
+        term: warning
+      - type: text
+        text: |
+          The next verse is long. It names clear proofs, the Scripture (a holy book) and the Balance. It says people should act with right measure, which means fairly.
+      - type: source
+        ref: "q:57:25"
+        teach_heading: What this verse says
+        teach: "This verse says Allah sent messengers with clear proofs. He gave them the Book and the Balance, so people would act with fairness."
+        applies: "The verse also speaks of iron and its uses. This lesson looks at the fair way of living."
+      - type: gloss
+        term: balance
+      - type: figure
+        asset: is-g05-pic-balance
+      - type: example
+        title: A worked example
+        setup: "A pupil asks, \"What did the messengers bring?\""
+        moves:
+          - { label: From 4:165, text: "Good news and a warning." }
+          - { label: From 57:25, text: "Clear proofs, the Book and the Balance." }
+          - { label: Why it matters, text: "So that people can live fairly." }
+
+  - id: try
+    title: Put them in place
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g05-u1-brought
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Is each sentence good news or a warning?
+        categories:
+          - { id: news, label: "Good news" }
+          - { id: warn, label: "A warning" }
+        items:
+          - { id: i1, text: "There is something lovely ahead for those who keep going.", category: news, feedback: "This gives hope. It is good news." }
+          - { id: i2, text: "Take care, because this way leads to trouble.", category: warn, feedback: "This asks someone to take care." }
+          - { id: i3, text: "Your kind work is worth something.", category: news, feedback: "This cheers a person on." }
+          - { id: i4, text: "Stop before you take more than your share.", category: warn, feedback: "This asks someone to think before acting." }
+        hint: "Ask if the sentence gives hope or asks you to take care."
+      - type: text
+        text: |
+          Now think of the Balance. It is linked with justice, not only with weighing things. Two friends share grapes. Each should get a fair amount, not just the one who grabs first.
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina reads verse 57:25. She wants to tell her little brother what messengers were given so that people act fairly.
+      - type: choice
+        id: given
+        evidence: independent
+        prompt: What should she say?
+        options:
+          - { id: right, text: "\"They were given the Book and the Balance, with clear proofs.\"", correct: true, feedback: "Yes. That is what the verse names." }
+          - { id: gold, text: "\"They were given gold and large houses.\"", feedback: "The verse names no gold or houses." }
+          - { id: none, text: "\"They came with no Book and nothing to guide them.\"", feedback: "Look again. The verse says a Book was sent down with them." }
+        reason:
+          prompt: Why does the Balance matter in that verse?
+          options:
+            - { id: fair, text: "It is linked to people acting with right measure, which means fairly.", correct: true, feedback: "Right. The verse says so." }
+            - { id: toy, text: "It is a game that children can play.", feedback: "The verse is about how people treat one another." }
+            - { id: size, text: "It tells which person is the tallest.", feedback: "The verse does not speak about height." }
+        unsure: "Find the words about measure in the verse."
+        hint: "Which idea in the verse is about treating others fairly?"
+        retry:
+          prompt: "Another one. A friend says, \"Messengers only brought good news.\" What do you add?"
+          options:
+            - { id: warn, text: "\"Verse 4:165 says they brought good news and warning.\"", correct: true, feedback: "Yes. It names both." }
+            - { id: only, text: "\"Yes, that is right. There was no warning at all.\"", feedback: "The verse names warning too." }
+            - { id: games, text: "\"They brought games for children.\"", feedback: "Neither verse says that. Look at what they name." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, draw three boxes: good news, warning and fairness. Add one small example in each."
+        criteria:
+          - "Each box has its own example."
+          - "My fairness example shows a fair share."
+
+recall:
+  - { id: is-g05.u1.l3.r1, q: "What two things does verse 4:165 say messengers brought?", a: "Good news and warning." }
+  - { id: is-g05.u1.l3.r2, q: "What does verse 57:25 say was sent so people act fairly?", a: "Clear proofs, with the Book and the Balance." }
+
+paper:
+  title: On paper
+  text: |
+    Fold a sheet into three. Write "Good news" on the first part, "Warning" on the second and "Fair way" on the third. Draw a small thing in each. Under the third, write why sharing fairly matters.

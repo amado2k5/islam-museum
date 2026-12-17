@@ -1,0 +1,136 @@
+id: qr-g01.u3.l1
+unit: qr-g01.u3
+number: 9
+slug: who-is-praised
+title: Praise to Allah
+question: Who is praised?
+outcome:
+  id: qr-g01.u3.o1
+  can: say al-Fatihah praises Allah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: praise
+    term: praise
+    plain: saying how wonderful and great Allah is
+sources:
+  - q:1:2
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor sees a wide sea and sky.
+      - type: figure
+        asset: qr-g01-sky-sea
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Whom does al-Fatihah praise?
+        options:
+          - id: a-reader
+            text: A reader
+            feedback: A reader says the words.
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. All praise is for Allah.
+          - id: the-sea
+            text: The sea
+            feedback: Muslims believe Allah made the sea.
+        unsure: It is okay not to know yet.
+        hint: Muslims believe He made the sea.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor likes the big blue sea. Muslims believe Allah made it. Gran reads a line of al-Fatihah. It gives all praise to Allah. Praise says how wonderful and great He is. We can thank people too. All praise in the surah is for Allah.
+      - type: gloss
+        term: praise
+      - type: source
+        ref: q:1:2
+        teach: All praise is for Allah, Lord of all worlds.
+      - type: example
+        title: Watch how Noor praises
+        setup: Noor sees a bright flower.
+        moves:
+          - label: See
+            text: She looks closely at it.
+          - label: Say
+            text: She says Allah is great.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which sentence is praise?
+        options:
+          - id: please-help-me
+            text: Please help me.
+            feedback: That asks for something.
+          - id: the-sea-is-wet
+            text: The sea is wet.
+            feedback: That tells about water.
+          - id: allah-is-great
+            text: Allah is great.
+            correct: true
+            feedback: Yes. It says how great He is.
+        unsure: Which one speaks of Allah?
+        hint: Praise says something great about Allah.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: "Gran says: all praise is for Allah. What is it?"
+        options:
+          - id: praise
+            text: Praise
+            correct: true
+            feedback: Yes. Those words praise.
+          - id: a-question
+            text: A question
+            feedback: These words do not ask anything.
+          - id: a-story-about-the-sea
+            text: A story about the sea
+            feedback: The words are about Allah.
+        unsure: Listen for the word praise.
+        hint: Do the words ask for anything?
+        retry:
+          prompt: Hana sees rain help a plant. What is praise?
+          options:
+            - id: the-plant-is-small
+              text: The plant is small.
+              feedback: That tells about the plant.
+            - id: allah-is-wonderful
+              text: Allah is wonderful.
+              correct: true
+              feedback: Yes. That praises Allah.
+            - id: i-want-an-umbrella
+              text: I want an umbrella.
+              feedback: That is a wish for a thing.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name something lovely. Praise Allah if you like.
+        criteria:
+          - I heard who is praised.
+          - I showed or said one idea.
+recall:
+  - id: qr-g01.u3.l1.r1
+    q: Whom does al-Fatihah praise?
+    a: Allah.
+  - id: qr-g01.u3.l1.r2
+    q: What is praise?
+    a: Saying how wonderful and great Allah is.
+paper:
+  title: On paper
+  text: Draw something lovely you noticed.
+band: 1-2
+adult_note: Read the meaning twice, slowly. A feeling of any kind is allowed.

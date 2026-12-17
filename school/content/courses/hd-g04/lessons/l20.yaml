@@ -1,0 +1,157 @@
+id: hd-g04.u5.l20
+unit: hd-g04.u5
+number: 20
+slug: the-extra-coin
+title: The extra coin
+question: How can a buyer be honest too?
+outcome:
+  id: hd-g04.u5.o4
+  can: choose honest words for a buyer who is given too much change
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: change
+  term: change
+  plain: money given back when you pay more than the price
+sources:
+- h:bukhari-2079
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend shop, Sami buys a cup for three play coins. He pays with five. The seller gives him back three coins by mistake.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Sami do?
+    options:
+    - id: back
+      text: Tell the seller and give back the extra coin.
+      correct: true
+      feedback: Keep this idea in mind. The report will help you check it.
+    - id: keep
+      text: Keep quiet and keep all three coins.
+      feedback: Then the seller does not know what happened. Think again.
+    - id: hide
+      text: Put the coins away fast and walk off.
+      feedback: Walking off leaves the mistake hidden.
+    unsure: How many coins should come back from five if the price is three?
+    hint: 'Count first: five take away three.'
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: hd-g04-pic-shop-counter
+    caption: A pretend sale.
+  - type: source
+    ref: h:bukhari-2079
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It speaks of both buyer and seller. It also has a point about cancelling, which scholars explain in different ways. This lesson is not about shop returns. If both are truthful and make things clear, their sale is blessed.
+    applies: If they hide something and lie, the blessing is lost. Sami's story is our example, not part of the report.
+  - type: gloss
+    term: change
+  - type: figure
+    asset: hd-g04-u5-change
+  - type: text
+    text: Honesty is not only for the person selling. A buyer can notice a mistake too. Making it clear means saying it out loud to the other person.
+  - type: example
+    title: A worked example
+    setup: A pretend buyer is given two apples but paid for one.
+    moves:
+    - label: Count
+      text: The buyer sees two apples in the bag.
+    - label: Speak
+      text: The buyer says, You gave me one extra.
+    - label: Return
+      text: The buyer hands one apple back.
+- id: try
+  title: Order the steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: Mistakes happen when people count quickly. Noticing one is the first step. Saying it kindly and clearly is the next. The other person can then put it right. A calm voice helps, and there is no need to blame anyone.
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put Sami's honest steps in order.
+    items:
+    - id: count
+      text: Sami counts the coins in his hand.
+    - id: see
+      text: He sees there is one coin too many.
+    - id: tell
+      text: He tells the seller about it.
+    - id: give
+      text: He hands the extra coin back.
+    orders:
+    - - count
+      - see
+      - tell
+      - give
+    - - count
+      - see
+      - give
+      - tell
+    why: In this story Sami counts first and sees the extra coin. Then he lets the seller know and gives it back.
+    hint: Which step must come before Sami knows anything?
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: ticket
+    evidence: independent
+    prompt: A pretend buyer pays for one ticket. The seller hands over two by mistake. Which words tell the truth and make the problem clear?
+    options:
+    - id: two
+      text: You gave me two. I paid for one.
+      correct: true
+      feedback: Yes. It is true and clear.
+    - id: thanks
+      text: Thank you, that is kind of you!
+      feedback: The second ticket was a mistake. Thanks does not make that clear.
+    - id: none
+      text: Nothing, and use the second ticket later.
+      feedback: Keeping quiet hides the mistake.
+    unsure: What does the seller not know yet?
+    hint: Look for words that tell the seller what happened.
+    reason:
+      prompt: Why say it?
+      options:
+      - id: clear
+        text: It tells the truth and makes the mistake clear.
+        correct: true
+        feedback: Yes. The report speaks of both.
+      - id: prize
+        text: The seller may give a prize for it.
+        feedback: The report does not speak of prizes.
+      - id: buyer
+        text: Only buyers need to be truthful.
+        feedback: The report speaks of buyer and seller together.
+    retry:
+      prompt: A pretend buyer pays for a small box. The seller adds up too little by mistake. What fits?
+      options:
+      - id: low
+        text: I think the price is higher. Please check.
+        correct: true
+        feedback: Yes. The buyer makes the mistake clear.
+      - id: quick
+        text: Pay the low price and leave quickly.
+        feedback: This keeps the mistake hidden.
+      - id: joke
+        text: Say nothing and laugh about it later.
+        feedback: The seller still does not know.
+recall:
+- id: hd-g04.u5.l20.r1
+  q: Who does the report say should be truthful?
+  a: The buyer and the seller.
+- id: hd-g04.u5.l20.r2
+  q: How can a buyer make a mistake clear?
+  a: By telling the seller what happened and putting it right.
+paper:
+  title: Play shop
+  text: Draw five small circles for coins. Cross out three for the price. Write what you would say if you got three back.

@@ -1,0 +1,140 @@
+id: qr-g01.u3.l2
+unit: qr-g01.u3
+number: 10
+slug: is-allah-kind
+title: Allah is Merciful
+question: What is mercy?
+outcome:
+  id: qr-g01.u3.o2
+  can: say al-Fatihah calls Allah Merciful
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g01/review-log.json" }
+terms:
+  - id: mercy
+    term: mercy
+    plain: great kindness and care
+sources:
+  - q:1:1
+  - q:1:3
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami helps in a garden with plants.
+      - type: figure
+        asset: qr-g01-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Guess. Which word means great kindness?
+        options:
+          - id: noise
+            text: Noise
+            feedback: Noise is a sound.
+          - id: mud
+            text: Mud
+            feedback: Mud is wet earth.
+          - id: mercy
+            text: Mercy
+            correct: true
+            feedback: Yes. Mercy is kindness and care.
+        unsure: It is okay not to know yet.
+        hint: It is a gentle word.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami waters a dry plant with care. That is a kind act. Muslims believe Allah's mercy is far greater. Al-Fatihah speaks of His mercy twice. We can ask Him for help. If something sad happens, it is not your fault.
+      - type: gloss
+        term: mercy
+      - type: source
+        ref: q:1:1
+        teach: In Allah's name, the Most Merciful, the Always Merciful.
+      - type: source
+        ref: q:1:3
+        teach: He is the Most Merciful, the Always Merciful.
+      - type: example
+        title: Watch how Sami cares
+        setup: A plant looks dry.
+        moves:
+          - label: Notice
+            text: Sami sees the dry soil.
+          - label: Care
+            text: He pours a little water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does mercy mean?
+        options:
+          - id: great-kindness-and-care
+            text: Great kindness and care
+            correct: true
+            feedback: Yes. That is mercy.
+          - id: a-loud-sound
+            text: A loud sound
+            feedback: That is noise.
+          - id: a-wet-path
+            text: A wet path
+            feedback: That is a puddle.
+        unsure: What did Sami show?
+        hint: Think of gentle care.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which line speaks of mercy?
+        options:
+          - id: we-ask-you-for-help
+            text: We ask You for help
+            feedback: That line asks for help.
+          - id: he-is-the-most-merciful
+            text: He is the Most Merciful
+            correct: true
+            feedback: Yes. It speaks of His mercy.
+          - id: guide-us
+            text: Guide us
+            feedback: That line asks for guidance.
+        unsure: Which line is about care?
+        hint: Listen for the word Merciful.
+        retry:
+          prompt: Maya feels sad. What may she do?
+          options:
+            - id: think-it-is-her-fault
+              text: Think it is her fault
+              feedback: A sad day is not her fault.
+            - id: keep-it-secret-for-ever
+              text: Keep it secret for ever
+              feedback: A trusted grown-up can help.
+            - id: tell-a-grown-up-and-ask-allah
+              text: Tell a grown-up and ask Allah
+              correct: true
+              feedback: Yes. Both are good.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Do one gentle thing with a grown-up.
+        criteria:
+          - I heard the word mercy.
+          - I showed one kind act.
+recall:
+  - id: qr-g01.u3.l2.r1
+    q: What is mercy?
+    a: Great kindness and care.
+  - id: qr-g01.u3.l2.r2
+    q: What does al-Fatihah call Allah?
+    a: The Merciful.
+paper:
+  title: On paper
+  text: Draw or tell a gentle act.
+band: 1-2
+adult_note: Allah's mercy does not mean nothing sad happens. Sad things are never a child's fault.

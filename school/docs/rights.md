@@ -281,6 +281,15 @@ exist); and that no picture resembles another person's work. This is not legal a
 ## Islamic History 1: First, then next (`ih-g01`), 17 December 2026
 
 21 pictures made with ChatGPT's image tool and 15 drawings written as code by an AI, each recorded in `assets/register.d/ih-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Qur'an 1: Listen and learn (`qr-g01`), 17 December 2026
+
+7 pictures made with ChatGPT's image tool and 14 drawings written as code by an AI, each recorded in `assets/register.d/qr-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
+## Arabic 1: My first letters (`ar-g01`), 17 December 2026
+
+1 pictures made with ChatGPT's image tool and 44 drawings written as code by an AI, each recorded in `assets/register.d/ar-g01.yaml`, on the terms recorded above. No third-party picture or recording.
+
 ## Islamic Studies 2 (`is-g02`), 17 December 2026
 
 - Pictures: 69 WebP pictures made with ChatGPT's image tool from the school's prompts (recorded word for word in `assets/register.d/is-g02.yaml`), on the terms of D43, converted by `tools/picture.mjs` settings; made-up children and adults appear only in present-day story scenes. 18 SVG drawings written by the AI as code. No third-party picture.
@@ -291,3 +300,17 @@ exist); and that no picture resembles another person's work. This is not legal a
 - 27 pictures made with ChatGPT on 16 December 2026 (WebP, `assets/register.d/is-g04-pics.yaml`, each with its exact prompt and who looked at it) and 31 SVG drawings written as code. Terms of the tool as recorded under D43. The pictures show no person, writing or real named place.
 - Verses added to the snapshot: 2:189, 3:97, 10:5, 14:1, 15:9, 17:106, 23:8, 97:1-5, with three corrections of the digital Pickthall (17:106, 97:1, 97:5) read on the page image.
 - Reports from the two Sahihs, numbers checked in the open dataset on 16 December 2026, restated, never quoted.
+
+## Hadith for Grade 4, "Sunnah, truth and care" (`hd-g04`)
+
+- 13 pictures made with ChatGPT on 16 and 17 December 2026 (WebP, `assets/register.d/hd-g04-pics.yaml`, each with its exact prompt and who looked at it), plus pictures shared with other Grade 4 courses, and 32 SVG drawings written as code. Terms of the tool as recorded under D43. No person, writing or real named place.
+- Reports from the two Sahihs, numbers checked in the open dataset, restated, never quoted.
+## Hadith 2 (`hd-g02`), 17 December 2026
+
+- Pictures: its own ChatGPT pictures (prompts in `assets/register.d/hd-g02.yaml`) and its own SVG drawings, on the terms of D43, together with pictures of `is-g02` shown again. No third-party picture.
+- Reports: cited by collection and number from the open dataset; no translation is reproduced; no scholar has checked them.
+
+## Islamic History for Grade 4, "Leading, asking and building" (`ih-g04`)
+
+- 14 pictures made with ChatGPT on 16 and 17 December 2026 (WebP, `assets/register.d/ih-g04-pics.yaml`, each with its exact prompt and who looked at it), plus pictures shared with other Grade 4 courses, and 32 SVG drawings written as code. Terms of the tool as recorded under D43. No person, writing or real named place.
+- Reports from the two Sahihs, numbers checked in the open dataset, restated, never quoted.

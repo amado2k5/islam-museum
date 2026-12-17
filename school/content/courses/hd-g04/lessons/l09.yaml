@@ -1,0 +1,139 @@
+id: hd-g04.u3.l9
+unit: hd-g04.u3
+number: 9
+slug: inside-a-report-card
+title: "The four parts"
+question: "What is inside a report card?"
+outcome:
+  id: hd-g04.u3.o1
+  can: "name the collection, number, narrator and meaning on a report card"
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+  - { id: card, term: "report card", plain: "a short card that helps you find and understand one report" }
+  - { id: collection, term: "collection", plain: "a book where someone gathered many reports" }
+  - { id: narrator, term: "narrator", plain: "the person who told what was said or done" }
+sources: ["h:bukhari-6094-g04"]
+
+steps:
+  - id: open
+    title: A card with gaps
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          This story is made up. Hana finds a card in the class box. It has four lines. Three lines have names or numbers. One line has a short idea.
+
+          Hana wonders what each line is for.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which line do you think tells who told the report?"
+        options:
+          - { id: narr, text: "The narrator line", correct: true, feedback: "Yes. The narrator is the person who told it." }
+          - { id: coll, text: "The collection line", feedback: "The collection is the book that holds the report. Look for the person." }
+          - { id: num, text: "The number line", feedback: "A number helps you find the report in the book. It is not a person." }
+        unsure: "Think about which line would name a person who speaks."
+        hint: "Who tells something? A book, a number or a person?"
+
+  - id: read
+    title: Read the card
+    minutes: 3
+    blocks:
+      - { type: figure, asset: is-g04-pic-library-shelf, caption: "Books on a shelf. A collection is a book of reports." }
+      - type: source
+        ref: "h:bukhari-6094-g04"
+        teach: |
+          A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. A person who keeps telling the truth becomes truthful. The report also warns against lying.
+        applies: |
+          We use this report to practise reading a card. The card gives its meaning in our own words.
+      - type: gloss
+        term: card
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: narrator
+      - type: figure
+        asset: hd-g04-u3-card-parts
+        caption: "The four lines of a report card."
+      - type: example
+        title: A worked example
+        setup: "Here is how to read the card for this report, one line at a time."
+        moves:
+          - { label: Collection, text: "Sahih al-Bukhari. This is the book." }
+          - { label: Number, text: "6094. This helps us find the report." }
+          - { label: Narrator, text: "Abdullah ibn Masud. He told it." }
+          - { label: Meaning, text: "Truthfulness leads to goodness." }
+      - type: text
+        text: |
+          A report card is a helper. It does not replace the report. It shows you where to look and what to look for.
+
+          The first three lines help you find the report. The last line helps you understand it. When you read a card, start at the top.
+
+          Read one line, then stop. Ask what kind of thing that line holds. Is it a book, a number, a person or an idea?
+
+          Then go to the next line. In a short time you can read any card.
+
+  - id: try
+    title: Sort the lines
+    minutes: 3
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: "Put each piece on its line of the card."
+        categories:
+          - { id: coll, label: "Collection" }
+          - { id: num, label: "Number" }
+          - { id: narr, label: "Narrator" }
+          - { id: mean, label: "Meaning" }
+        items:
+          - { id: a, text: "Abdullah ibn Masud", category: narr, feedback: "This is the person who told it." }
+          - { id: b, text: "Sahih al-Bukhari", category: coll, feedback: "This is the book of reports." }
+          - { id: c, text: "Truthfulness leads to goodness.", category: mean, feedback: "This is the idea, in our own words." }
+          - { id: d, text: "6094", category: num, feedback: "This is the number that helps us find it." }
+        hint: "Ask of each piece: is it a book, a number, a person or an idea?"
+      - type: choice
+        id: why-number
+        evidence: guided
+        prompt: "Why does a card show the number? Pick the best reason."
+        options:
+          - { id: find, text: "So a reader can find the same report in the book.", correct: true, feedback: "Yes. The number points to one report in the collection." }
+          - { id: age, text: "So a reader knows how old the narrator was.", feedback: "The number says nothing about anyone's age." }
+          - { id: rank, text: "So a reader knows it is the best report.", feedback: "A number is not a prize. It only helps you find the report." }
+        unsure: "Think about looking for one page in a big book. What helps you?"
+        hint: "A number is like a signpost."
+
+  - id: new
+    title: Try a new card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new card says: "Sahih al-Bukhari, 67, Abu Bakrah." The last line is about passing on a teaching.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Who told this report?"
+        options:
+          - { id: abu, text: "Abu Bakrah", correct: true, feedback: "Yes. His name is on the narrator line." }
+          - { id: buk, text: "Sahih al-Bukhari", feedback: "That is the collection, a book. A book is not the person who told it." }
+          - { id: n, text: "67", feedback: "That is the number. It helps you find the report." }
+        unsure: "Look for the name of a person, not a book."
+        hint: "Three things are on the card. Only one is a person who told."
+        retry:
+          prompt: "Another card says: \"Sahih al-Bukhari, 89, Umar ibn al-Khattab.\" What is 89?"
+          options:
+            - { id: num, text: "The number that helps you find the report.", correct: true, feedback: "Yes. It points to one report in the book." }
+            - { id: per, text: "The narrator of the report.", feedback: "The narrator is a person. 89 is a number." }
+            - { id: col, text: "The name of the book.", feedback: "The book is Sahih al-Bukhari." }
+
+recall:
+  - { id: hd-g04.u3.l9.r1, q: "What are the four parts of a report card?", a: "The collection, the number, the narrator and the meaning." }
+  - { id: hd-g04.u3.l9.r2, q: "What does the narrator do?", a: "The narrator tells what was said or done." }
+
+paper:
+  title: "Make a card"
+  text: |
+    Draw a card with four lines. Write Collection, Number, Narrator and Meaning. Copy the card for report 6094 from this lesson. Check each line with the example.

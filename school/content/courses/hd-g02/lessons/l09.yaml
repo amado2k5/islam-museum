@@ -1,0 +1,180 @@
+id: hd-g02.u3.l9
+unit: hd-g02.u3
+number: 9
+slug: greet-everyone
+title: Greet all
+question: Whom did Prophet Muhammad say to greet?
+outcome:
+  id: hd-g02.u3.o1
+  can: say whom the report speaks of greeting
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: greeting
+  term: greeting
+  plain: kind words said when you meet
+sources:
+- h:bukhari-12
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You meet Grandma's friend, with Grandma. What can you do?
+    options:
+    - id: a
+      text: Smile and say hello.
+      correct: true
+      feedback: Yes. A kind greeting.
+    - id: b
+      text: Ask for a sweet first.
+      feedback: That asks for something. A hello comes first.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-story-greet
+  - type: story
+    text: 'A man asked Prophet Muhammad what is good.
+
+
+      The answer spoke of giving food.
+
+
+      It also spoke of the greeting of peace.
+
+
+      It is for people you know and do not know.
+
+
+      Muslims say, "As-salamu alaykum."
+
+
+      It means, "Peace be upon you."
+
+
+      Sami and his mum meet a neighbour.
+
+
+      Sami stays close to his mum.
+
+
+      He says a kind hello.
+
+
+      The neighbour smiles and waves back.
+
+
+      Some children feel shy at first.
+
+
+      A wave or a smile is fine too.
+
+
+      If you feel worried, you do not have to greet.'
+  - type: gloss
+    term: greeting
+  - type: example
+    title: Watch how
+    setup: Watch how Sami greets.
+    moves:
+    - label: With Mum
+      text: Sami stands beside her.
+    - label: Greet
+      text: He says a kind hello.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-12
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which two groups did he speak of?
+    options:
+    - id: a
+      text: People you know and people you do not.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only family and friends.
+      feedback: The report also speaks of others.
+    - id: c
+      text: Only grown-ups you know.
+      feedback: The report is wider than that.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A new neighbour waves. You are with Dad. What is friendly?
+    options:
+    - id: a
+      text: Wave or say hello back.
+      correct: true
+      feedback: Yes. Kind and safe.
+    - id: b
+      text: Run off away from Dad.
+      feedback: Stay beside Dad. A wave is enough.
+    - id: c
+      text: Tell them your home address.
+      feedback: Your address stays private.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Someone you do not know says hello at the park. What is safe?
+      options:
+      - id: a
+        text: Stay by your grown-up.
+        correct: true
+        feedback: Yes. Your grown-up can answer.
+      - id: b
+        text: Go over alone to say hello.
+        feedback: Stay close to your grown-up.
+      - id: c
+        text: Tell them where you live.
+        feedback: Where you live stays private.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Greet one person with your grown-up, if you want to.
+  - type: safety
+    title: Stay safe
+    text: Stay with your grown-up when you meet new people. If worried, you need not greet.
+  - type: figure
+    asset: hd-g02-story-greet
+recall:
+- id: hd-g02.u3.l9.r1
+  q: Whom does the report speak of greeting?
+  a: Those we know and do not know.
+- id: hd-g02.u3.l9.r2
+  q: What does As-salamu alaykum mean?
+  a: Peace be upon you.
+paper:
+  title: Waving
+  text: Draw a hand waving hello.
+adult_note: Model a greeting yourself. Your child may wave, speak or stay quiet.

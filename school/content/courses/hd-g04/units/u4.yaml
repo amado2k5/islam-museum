@@ -1,0 +1,302 @@
+id: hd-g04.u4
+number: 4
+slug: unit-4
+title: Telling the truth
+question: What does truth lead to?
+intro: Truth is a habit that grows. You will follow a chain to goodness, find kind true words and practise honest words after a mistake.
+lessons:
+- hd-g04.u4.l13
+- hd-g04.u4.l14
+- hd-g04.u4.l15
+- hd-g04.u4.l16
+likely_error: A small lie does not matter.
+repair: Habits grow; the report speaks of a person keeping on.
+summary_points:
+- A report says truthfulness leads to goodness.
+- Words can be both kind and true.
+- A verse tells believers to stand for justice, even against themselves.
+- Honest words after a mistake say what happened and ask for help.
+key_visual: hd-g04-u4-chain
+handout:
+  title: My truth ladder
+  task: Draw a ladder with three rungs. Put a small truthful sentence on each rung, using made-up children.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u4.inv
+  title: Make a truth ladder
+  minutes: 15
+  brief: Build a ladder of small truthful steps. Start with a small one at the bottom.
+  steps:
+  - id: think
+    title: Choose the steps
+    minutes: 5
+    blocks:
+    - type: text
+      text: Here is a story. Amal tells a helper which book is hers. Next, she says she lost a marker. Then she says, "I took two turns by mistake."
+    - type: order
+      id: steps
+      evidence: guided
+      prompt: Put Amal's steps in the order they happened.
+      items:
+      - id: a
+        text: She says which book is hers.
+      - id: b
+        text: She says she lost a marker.
+      - id: c
+        text: She says she took two turns.
+      orders:
+      - - a
+        - b
+        - c
+      why: The story tells the book first, then the marker, then the turns.
+      hint: Look at the word Next and the word Then.
+  - id: make
+    title: Build your ladder
+    minutes: 10
+    blocks:
+    - type: choice
+      id: first
+      evidence: independent
+      retry:
+        prompt: Which step could come next on a ladder?
+        options:
+        - id: n
+          text: Say "I broke the pencil tip" when you did.
+          correct: true
+          feedback: Yes. It is another true step.
+        - id: f
+          text: Say "It was like that" when you broke it.
+          feedback: That is not true.
+        - id: q
+          text: Say nothing about it.
+          feedback: This step does not add truth. You may still choose not to answer and tell a trusted adult.
+      prompt: Which is the best first step for a truth ladder?
+      options:
+      - id: a
+        text: Say "I have not finished yet" when that is true.
+        correct: true
+        feedback: Yes. It is a small, honest step.
+      - id: b
+        text: Say "I never make mistakes."
+        feedback: That is not likely to be true.
+      - id: c
+        text: Say "I finished" when you have almost finished.
+        feedback: Almost is not all. Say what is done so far.
+      unsure: Which one is small and true?
+      hint: A ladder starts with a small step.
+    - type: selfcheck
+      id: check
+      prompt: Look at your ladder. Tick what is true.
+      criteria:
+      - My ladder has at least three steps.
+      - Each step says something true.
+      - No step blames another person.
+  product: A paper ladder with three small truthful sentences.
+  self_check:
+  - My ladder has three steps or more.
+  - Every step is a true sentence.
+  - My words are gentle.
+  paper: Draw a ladder with three rungs. Write one small truthful sentence on each. Use made-up children, not real people.
+checks:
+  a:
+    id: hd-g04.u4.ca
+    title: Check A
+    items:
+    - id: hd-g04.u4.ca.1
+      goal: hd-g04.u4.o1
+      kind: recall
+      rationale: Recall of report 6094 from lesson 13.
+      type: choice
+      prompt: What does report 6094 say truthfulness leads to?
+      options:
+      - id: a
+        text: Goodness
+        correct: true
+        feedback: Yes. Truthfulness leads to goodness.
+      - id: b
+        text: Getting what you want
+        feedback: The report does not promise that.
+      - id: c
+        text: Being praised by everyone
+        feedback: The shown words do not promise praise.
+      unsure: Think of the chain you drew.
+      hint: It is a word for doing what is good.
+    - id: hd-g04.u4.ca.2
+      goal: hd-g04.u4.o2
+      kind: meaning
+      rationale: Meaning of kind and true words, lesson 14.
+      type: choice
+      prompt: A friend asks about her model boat. You like the sail but not sure of the rest. Which words are kind and true?
+      options:
+      - id: a
+        text: I like the sail. How did you make this part?
+        correct: true
+        feedback: Yes. It is true and gentle.
+      - id: b
+        text: It is perfect in every way!
+        feedback: You are not sure, so this may not be true.
+      - id: c
+        text: The rest looks wrong.
+        feedback: This is not gentle, and you are not sure.
+      unsure: What do you know is true?
+      hint: Say what you like and ask about the rest.
+    - id: hd-g04.u4.ca.3
+      goal: hd-g04.u4.o3
+      kind: source
+      rationale: Verse 9:119 and being with the truthful.
+      show: q:9:119
+      type: choice
+      prompt: What does this verse tell believers to be?
+      options:
+      - id: a
+        text: With the truthful
+        correct: true
+        feedback: Yes. The verse says this.
+      - id: b
+        text: Louder than others
+        feedback: The verse says nothing about being loud.
+      - id: c
+        text: First in every game
+        feedback: The verse does not speak of games.
+      unsure: Read the verse shown.
+      hint: Look at its last words.
+    - id: hd-g04.u4.ca.4
+      goal: hd-g04.u4.o4
+      kind: apply
+      rationale: Honest words after a mistake, lesson 16.
+      type: choice
+      prompt: Rami knocked over a box of crayons. Which words are best?
+      options:
+      - id: a
+        text: I knocked them over. Can you help me pick them up?
+        correct: true
+        feedback: Yes. It tells what happened and asks for help.
+      - id: b
+        text: They were already on the floor.
+        feedback: Rami knocked them over, so this is not true.
+      - id: c
+        text: Someone should keep boxes on the floor.
+        feedback: This does not say what happened.
+      unsure: Which words say what Rami did?
+      hint: Look for the truth and a request.
+    - id: hd-g04.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: a small lie in a new setting.'
+      type: choice
+      prompt: Lina finishes half a page and says, "It is only small. I will say I did it all." What is better?
+      options:
+      - id: a
+        text: Say, "I did half. I will finish the rest."
+        correct: true
+        feedback: Yes. It is true, and habits grow from small choices.
+      - id: b
+        text: Say she did it all, because it is small.
+        feedback: Small untrue words still are not true. Habits grow.
+      - id: c
+        text: Say, "I did most of it."
+        feedback: Half is not most. Say what is true.
+      unsure: What is true about her page?
+      hint: Think about habits growing from small choices.
+  b:
+    id: hd-g04.u4.cb
+    title: Check B
+    items:
+    - id: hd-g04.u4.cb.1
+      goal: hd-g04.u4.o1
+      kind: recall
+      rationale: Recall of becoming truthful.
+      type: choice
+      prompt: What does a person who keeps telling the truth become?
+      options:
+      - id: a
+        text: Truthful
+        correct: true
+        feedback: Yes. Keeping on builds it.
+      - id: b
+        text: Famous
+        feedback: The report does not speak of fame.
+      - id: c
+        text: Silent
+        feedback: Telling the truth is not being silent.
+      unsure: Think about habits.
+      hint: The word is close to truth.
+    - id: hd-g04.u4.cb.2
+      goal: hd-g04.u4.o2
+      kind: meaning
+      rationale: Meaning of justice from lesson 15.
+      type: choice
+      prompt: What is justice in our lesson?
+      options:
+      - id: a
+        text: Being fair to everyone
+        correct: true
+        feedback: Yes. That is justice.
+      - id: b
+        text: Winning for your own side
+        feedback: Fairness is for all sides, not one.
+      - id: c
+        text: Being kind only to friends
+        feedback: Justice is not only for friends.
+      unsure: Think about the chalk line.
+      hint: The same rule counts for whom?
+    - id: hd-g04.u4.cb.3
+      goal: hd-g04.u4.o3
+      kind: source
+      rationale: Verse 4:135 covers oneself.
+      show: q:4:135
+      type: choice
+      prompt: What does this verse say about being fair?
+      options:
+      - id: a
+        text: Stand for justice even if it goes against yourself.
+        correct: true
+        feedback: Yes. The verse says this.
+      - id: b
+        text: Be fair only to rich people.
+        feedback: The verse speaks of rich and poor alike.
+      - id: c
+        text: Follow your own wishes first.
+        feedback: The verse says not to follow passion away from justice.
+      unsure: Read the verse shown.
+      hint: Look for the words about yourselves.
+    - id: hd-g04.u4.cb.4
+      goal: hd-g04.u4.o4
+      kind: apply
+      rationale: Chain of truth in a new scene.
+      type: order
+      prompt: Put the chain in order.
+      items:
+      - id: a
+        text: Noor says what is true.
+      - id: b
+        text: Noor keeps on doing this.
+      - id: c
+        text: Noor grows truthful.
+      orders:
+      - - a
+        - b
+        - c
+      why: One true word comes first, then keeping on, then growing truthful.
+      hint: A habit needs many turns.
+    - id: hd-g04.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Honest and kind in a new place.
+      type: choice
+      prompt: A player says, "I fibbed about one tiny point. It cannot matter." What is a fair reply?
+      options:
+      - id: a
+        text: Small choices can grow into habits. You could tell them now.
+        correct: true
+        feedback: Yes. It is gentle and true.
+      - id: b
+        text: Yes, small untrue words never matter.
+        feedback: Habits grow from small choices.
+      - id: c
+        text: Leave it, as one small point is too late to fix.
+        feedback: People sometimes make mistakes. We can put things right, and practice helps.
+      unsure: Do habits grow from small things?
+      hint: Pick the gentle reply that helps.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

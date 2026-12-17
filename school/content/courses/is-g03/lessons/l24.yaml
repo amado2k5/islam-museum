@@ -1,0 +1,157 @@
+id: is-g03.u6.l24
+unit: is-g03.u6
+number: 24
+slug: someone-with-nothing
+title: The basket and the empty pocket
+question: What did the report say to someone with nothing?
+outcome:
+  id: is-g03.u6.o4
+  can: retell what a person with nothing to give can do
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: need
+  term: in need
+  plain: without something a person needs
+- id: harm
+  term: harm
+  plain: hurt or damage
+sources:
+- h:bukhari-1445-g03
+steps:
+- id: open
+  title: An empty pocket
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ayah sees a basket of bread and fruit for a neighbour. She pats her pocket. It is empty. "I have no coins
+      today," she says. Her teacher, Mr Karim, shakes his head kindly. "Let us see what a report says."
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can Ayah still give?
+    options:
+    - id: 'yes'
+      text: Yes, she can give in other ways.
+      correct: true
+      feedback: Good guess. Read on to find the ways.
+    - id: 'no'
+      text: No, only coins and food can be given.
+      feedback: Read the report first. It speaks to someone with no money.
+    - id: later
+      text: Only when her pocket is full.
+      feedback: Read on. The report speaks about having no money.
+    unsure: Think of help, time and words.
+    hint: Can a person help with empty hands?
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Someone *in need* lacks something important. To do *harm* is to hurt.
+
+
+      A report says every Muslim has charity to give. Charity means helping by giving or doing good. It tells what
+      to do if someone has nothing.
+
+
+      These are choices in the report. It does not ask children to work for money. Nobody has to give coins they
+      do not have.'
+  - type: source
+    ref: h:bukhari-1445-g03
+    teach_heading: What the report tells us
+    teach: A person who can work may earn, use some and give some. If they cannot, they can help someone in need.
+      If they cannot, they can do good and avoid harm.
+  - type: gloss
+    term: need
+  - type: gloss
+    term: harm
+  - type: example
+    title: Watch how
+    setup: A story grown-up, Mr Dawud, has nothing to give.
+    moves:
+    - label: Can he work?
+      text: He works, earns and gives from what he earns.
+    - label: If he cannot
+      text: He helps someone who asks for help.
+    - label: If he cannot help
+      text: He does good and avoids harm.
+- id: picture
+  title: The report's steps
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Each next card is for when the one before is not possible.
+  - type: figure
+    asset: is-g03-u6-four-ways
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Zaid cannot work or help today. He does not push anyone. Which card fits?
+    options:
+    - id: keep
+      text: Do good, avoid harm
+      correct: true
+      feedback: Yes. Not pushing keeps others from harm.
+    - id: work
+      text: Work, earn and share
+      feedback: The story says Zaid cannot work today.
+    - id: help
+      text: Help someone in need
+      feedback: The story says he cannot help today. Look at the last card.
+    unsure: What is Zaid not doing?
+    hint: Pushing could hurt someone.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Maryam has no money and cannot work. Her friend cannot open a jar. What fits?
+    options:
+    - id: help
+      text: She helps her friend, with a grown-up if needed.
+      correct: true
+      feedback: Yes. This helps someone in need.
+    - id: buy
+      text: She waits until she can buy a new jar.
+      feedback: Maryam can help now. No money is needed.
+    - id: gone
+      text: She says it is only grown-ups who give.
+      feedback: The report says every Muslim has charity to give. She can help now.
+    reason:
+      prompt: Which way from the report did you choose?
+      options:
+      - id: need
+        text: Help someone in need.
+        correct: true
+        feedback: Yes. The friend needs help with the jar.
+      - id: money
+        text: Give money.
+        feedback: The story says Maryam has no money.
+    unsure: Which way helps the friend today?
+    hint: Look for a way that needs no coins.
+    retry:
+      prompt: Musa is cross and wants to shout. He stays calm instead. Which way is this?
+      options:
+      - id: harm
+        text: Do good, avoid harm.
+        correct: true
+        feedback: Yes. He holds back from hurting.
+      - id: buy
+        text: Give coins.
+        feedback: No coins are in this story.
+recall:
+- id: is-g03.u6.l24.r1
+  q: What can a person do if they have nothing to give?
+  a: Work and share. If not, help someone. If not, do good and avoid harm.
+- id: is-g03.u6.l24.r2
+  q: Who has charity to give?
+  a: Every Muslim.
+paper:
+  title: Three boxes
+  text: Draw three boxes. Write one step from the report in each. Or say them aloud.

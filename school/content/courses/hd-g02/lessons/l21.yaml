@@ -1,0 +1,187 @@
+id: hd-g02.u6.l21
+unit: hd-g02.u6
+number: 21
+slug: do-not-hurt
+title: Do not hurt
+question: What does the report say about neighbours?
+outcome:
+  id: hd-g02.u6.o1
+  can: choose actions that are careful with neighbours
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: neighbour
+  term: neighbour
+  plain: someone who lives near you
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A neighbour is resting. What is kind?
+    options:
+    - id: a
+      text: Play a quiet game.
+      correct: true
+      feedback: Yes. Let them rest.
+    - id: b
+      text: Play loudly, but only for a while.
+      feedback: Even a short noise can wake them.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-red-ball
+  - type: story
+    text: 'A neighbour is someone living near you.
+
+
+      A report speaks about neighbours.
+
+
+      It speaks to people who believe in Allah.
+
+
+      It says they should not hurt a neighbour.
+
+
+      Lina shows one way to take care.
+
+
+      She is playing ball near a window.
+
+
+      It is her neighbour''s window.
+
+
+      Lina moves away to a safer spot.
+
+
+      Her dad walks with her.
+
+
+      Accidents can still happen to anyone.
+
+
+      Then Lina tells a grown-up and says sorry.
+
+
+      Everyone makes mistakes.
+
+
+      We can say sorry and try again.'
+  - type: gloss
+    term: neighbour
+  - type: example
+    title: Watch how
+    setup: Watch how Lina is careful.
+    moves:
+    - label: See
+      text: A window is near.
+    - label: Move
+      text: She plays further away.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: kind
+      label: Careful with a neighbour
+    - id: hurt
+      label: Could hurt a neighbour
+    items:
+    - id: i1
+      text: Playing a quiet game
+      category: kind
+      feedback: Yes. Kind.
+      picture: is-g02-window-light
+    - id: i2
+      text: Kicking balls that could break their window
+      category: hurt
+      feedback: The glass could break.
+      picture: is-g02-broken-toy
+    - id: i3
+      text: Moving your ball away from their window
+      category: kind
+      feedback: Yes. Careful.
+      picture: hd-g02-red-ball
+    hint: How would the neighbour feel?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: The report speaks of neighbours. Which is careful?
+    options:
+    - id: a
+      text: Playing ball far from their window.
+      picture: hd-g02-red-ball
+      correct: true
+      feedback: Yes. That keeps them safe.
+    - id: b
+      text: Kicking balls that could break their window.
+      picture: is-g02-broken-toy
+      feedback: The glass could break.
+    - id: c
+      text: Racing a loud toy car by their door.
+      picture: is-g02-toy-car
+      feedback: The noise could bother them.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: Your ball lands in their garden. What is kind?
+      options:
+      - id: a
+        text: Ask them, with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Slip in and grab it quickly.
+        feedback: It is their garden. Ask first.
+      - id: c
+        text: Leave it and say nothing.
+        feedback: Ask a grown-up to help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I will take care near my neighbour."
+recall:
+- id: hd-g02.u6.l21.r1
+  q: What is a neighbour?
+  a: Someone who lives near.
+- id: hd-g02.u6.l21.r2
+  q: What does the report say?
+  a: Do not hurt a neighbour.
+paper:
+  title: Neighbour house
+  text: Draw two houses side by side.
+adult_note: The report speaks of belief in Allah and the Last Day. Explain gently if asked. Mistakes can be put right.
