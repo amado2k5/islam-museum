@@ -1,0 +1,138 @@
+id: ar-g06.u6.l21
+unit: ar-g06.u6
+number: 21
+slug: right-left-front-behind
+title: "Right, left, front, behind"
+question: "Where is it: right, left, in front or behind?"
+outcome:
+  id: ar-g06.u6.o21
+  can: "say that something is to the right or left, or in front of or behind something"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: position, term: position word, plain: "a word that says where something is" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A lost map
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A visitor in a paper museum cannot find the map. You know where it is. It stands in front of the door.
+
+          You want to say that in Arabic.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "You and your friend stand face to face. Is your right side also your friend's right side?"
+        options:
+          - { id: no, text: "No. Right and left depend on which way a person faces.", correct: true, feedback: "Yes. Your right is on your friend's left when you face each other." }
+          - { id: yes, text: "Yes. Right is the same side for everyone in a room.", feedback: "Picture two people face to face, each lifting the right hand. The hands are on opposite sides." }
+          - { id: door, text: "Only if both people are near the same door.", feedback: "A door does not change it. The way you face does." }
+        unsure: "Picture two people facing each other. Each lifts the right hand."
+        hint: "Think about which way each person is looking."
+  - id: read
+    title: Four words
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          In this unit you guide a visitor in a paper museum. You need only a few words, and each has its own job. Read them one at a time.
+      - type: figure
+        asset: ar-u6-cross
+      - type: text
+        text: |
+          Two words tell a walker which side. {w:yamin} means "to the right". {w:shimal} means "to the left".
+
+          Two **position words** go before a thing: {w:amama}, "in front of", and {w:khalfa}, "behind".
+
+          After amāma and khalfa, the noun is in the genitive, the form used after such words; the singular nouns in these exercises show it with -i after al-, or -in without it. So "the door", {w:al-bab}, ends in i here.
+      - type: gloss
+        term: position
+      - type: example
+        title: A worked example
+        setup: "Say: The map is in front of the door."
+        moves:
+          - { label: Thing, text: "Start with the thing: al-kharīṭatu, the map." }
+          - { label: Where, text: "Add the position word and the door: {w:u6-amama-bab}." }
+          - { label: Sentence, text: "{w:u6-kharita-amama}." }
+      - type: text
+        text: |
+          Right and left are the walker's. Say which way the walker faces before you use them.
+      - type: words
+        title: Words for this lesson
+        entries: [yamin, shimal, amama, khalfa, u6-amama-bab, u6-khalfa-bab, kharita, khazaf]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911) gives khalfa on page 300, amāma on page 301 and the words for to the right and to the left on page 310."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Use the words
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you say right or left, stop and ask one question. Which way is the walker facing? If the walker turns round, right and left change sides.
+
+          In front and behind are different. You can say them about a thing, such as a door. Then the sentence says where something is compared with that thing. The thing you compare with comes right after the position word.
+      - type: sort
+        id: meaning
+        evidence: guided
+        prompt: "You face up the direction cross. Where does each word point on the page?"
+        categories:
+          - { id: updown, label: "Up or down" }
+          - { id: sides, label: "To a side" }
+        items:
+          - { id: s1, text: "amāma", category: updown, feedback: "In front of you is up the page." }
+          - { id: s2, text: "shimālan", category: sides, feedback: "Your left side." }
+          - { id: s3, text: "khalfa", category: updown, feedback: "Behind you is down the page." }
+          - { id: s4, text: "yamīnan", category: sides, feedback: "Your right side." }
+        hint: "Picture yourself in the middle of the cross."
+      - type: choice
+        id: behind
+        evidence: guided
+        prompt: "The pottery is behind the door. Which sentence says this?"
+        options:
+          - { id: khalfa, text: "{w:u6-khazaf-khalfa}", correct: true, feedback: "Yes. It says the pottery is behind the door." }
+          - { id: amama, text: "{w:u6-kharita-amama}", feedback: "This is about the map, and it says in front of." }
+          - { id: phrase, text: "{w:u6-amama-bab}", feedback: "This means \"in front of the door\". It names no thing and gives the wrong side." }
+        unsure: "You need the word for pottery and the word for behind."
+        hint: "Check two things in each choice: what thing, and which side."
+  - id: transfer
+    title: A turn
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A guide helps a visitor by standing in the visitor's place, in the mind. Imagine looking the way the visitor looks. Then the visitor's right is your right too, and your words will help. If you are not sure, ask the visitor to face the same way as you do.
+      - type: choice
+        id: turn
+        evidence: independent
+        prompt: "A visitor faces up the page of a plan. A lamp is drawn on the left side of the visitor's arrow. Which word tells the visitor which way the lamp is?"
+        options:
+          - { id: left, text: "{w:shimal}", correct: true, feedback: "Yes. Facing up, the visitor's left is the left of the page." }
+          - { id: right, text: "{w:yamin}", feedback: "That is to the right. Picture the visitor facing up the page." }
+          - { id: back, text: "{w:khalfa}", feedback: "That means behind. The lamp is to the side." }
+        reason:
+          prompt: "What did you need to know before you chose?"
+          options:
+            - { id: face, text: "Which way the visitor faces.", correct: true, feedback: "Yes. Right and left depend on it." }
+            - { id: lamp, text: "How big the lamp is.", feedback: "Size does not change the side." }
+            - { id: door, text: "The word for door.", feedback: "No door is needed to say left." }
+        unsure: "Turn yourself to face the same way as the visitor."
+        hint: "Stand in the visitor's place."
+        retry:
+          prompt: "A new one. The visitor now faces down the page. The lamp is still on the left side of the page. Which way is it for the visitor?"
+          options:
+            - { id: right, text: "{w:yamin}", correct: true, feedback: "Yes. Facing down, the left of the page is on the visitor's right." }
+            - { id: left, text: "{w:shimal}", feedback: "That was true when the visitor faced up. Now the visitor has turned round." }
+            - { id: front, text: "{w:amama}", feedback: "That means in front of. The lamp is still to the side." }
+recall:
+  - { id: ar-g06.u6.l21.r1, q: "What do yamīnan and shimālan mean?", a: "To the right and to the left." }
+  - { id: ar-g06.u6.l21.r2, q: "How do you say \"behind the door\"?", a: "khalfa al-bābi." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a box marked "me" with four arrows. Label them amāma, khalfa, yamīnan and shimālan. Turn the paper so the front arrow points down and say each word again with a finger on its arrow. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

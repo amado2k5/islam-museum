@@ -1,0 +1,135 @@
+id: ar-g07.u4.l15
+unit: ar-g07.u4
+number: 15
+slug: the-ending-after-a-preposition
+title: The ending that changes
+question: What happens to the noun after a preposition?
+outcome:
+  id: ar-g07.u4.o3
+  can: give the noun the ending -i after a preposition
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: ending, term: ending, plain: "the sound at the end of a word, which can change with its job in the sentence" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two forms of one word
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Nur, labels a paper museum. One card says just *the museum*. Another card says *in the museum*. Nur notices that the word for museum does not look quite the same on the two cards.
+      - type: words
+        title: Compare the two cards
+        entries: [al-mathaf, fi-mathaf]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Compare the Latin letters of the two cards. Guess: what changed in the word for museum?"
+        options:
+          - { id: end, text: "Its last vowel: it was -u on its own and is -i after fī.", correct: true, feedback: "Yes. Only the ending of the noun differs." }
+          - { id: start, text: "Its first letters: the al- at the front was taken away.", feedback: "Both cards still have al-. Look at the other end of the word." }
+          - { id: word, text: "The whole word: Arabic uses another noun after fī.", feedback: "The letters m, t, h and f stay the same. It is the same noun with one change." }
+        unsure: "Write the two spellings one above the other and compare them letter by letter."
+        hint: "Look at the very end of each noun."
+
+  - id: read
+    title: After a preposition
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: ending
+      - type: text
+        text: |
+          When a noun comes after a preposition, it takes the ending **-i**. Arabic grammar calls this the *kasra* case.
+
+          On its own, a noun with *al-* in this course often ends in **-u**. Put a preposition before it and the -u becomes -i. The rest of the noun stays.
+      - type: text
+        text: |
+          Notice what stays the same. In *museum*, the letters m, t, h and f stay in place. The word *al-* stays too. Only the last short sound changes. That is why you can still recognise the noun.
+
+          The change does not depend on which preposition you use. After *in*, *on*, *to* or *from*, the same thing happens. It also does not depend on whether the noun is a room, a library or a market. Ask only one question: does a preposition stand before this noun? If yes, the noun takes -i. If no preposition stands before it, this rule does not apply.
+      - type: words
+        title: Before and after
+        entries: [al-ghurfa, fi-ghurfa, u5-al-maktaba, ila-maktaba, as-suq, ila-suq]
+      - type: figure
+        asset: ar-g07-u4-noun-ending
+      - type: example
+        title: A worked example
+        setup: "You know the word for the market on its own. You want to say: to the market."
+        moves:
+          - { label: Start with the noun, text: "On its own it is {w:as-suq}." }
+          - { label: Put the word in front, text: "The word for to is {w:ila}." }
+          - { label: Change the ending, text: "The -u becomes -i, so you say {w:ila-suq}." }
+      - type: more
+        title: Where this comes from
+        text: "The rule that a preposition is followed by the genitive case, which these nouns show with -i, is restated from Thatcher's grammar. This course practises it on nouns with al-."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Alone or after?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          To read an ending safely, look at the written letters, not only at how the word sounded when you heard it. In the Latin spelling, check the very last letter of the noun.
+      - type: sort
+        id: ends
+        evidence: guided
+        prompt: "Read the noun's last sound. Is it standing alone, or after a preposition?"
+        categories:
+          - { id: alone, label: "Alone: ends in -u" }
+          - { id: after, label: "After a preposition: ends in -i" }
+        items:
+          - { id: a, text: "{w:al-masjid}", category: alone, feedback: "No preposition comes before it, and it ends in -u." }
+          - { id: b, text: "{w:min-madrasa}", category: after, feedback: "The word for from comes first, and the noun ends in -i." }
+          - { id: c, text: "{w:al-hadiqa}", category: alone, feedback: "There is no preposition, and it ends in -u." }
+          - { id: d, text: "{w:ala-tawila}", category: after, feedback: "The word for on comes first, so the noun ends in -i." }
+        hint: "Look for a small word in front, then check the last sound."
+
+  - id: repair
+    title: Fix a common slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to add a preposition and leave the noun as it was. The fix is one small step: after you write the preposition, look back at the end of the noun and make it -i.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Nur puts {w:ila} before the word for the market, but copies the noun exactly as it looked on its own, as {w:as-suq}. What should Nur change?"
+        options:
+          - { id: i, text: "Change the last sound of the noun from -u to -i.", correct: true, feedback: "Yes. A noun after a preposition takes -i." }
+          - { id: prep, text: "Change the preposition and keep the noun's -u.", feedback: "The word for to is right for a goal. The noun is what needs to change." }
+          - { id: art, text: "Remove the al- and leave the rest of the word.", feedback: "The al- means the, and it can stay. The ending is what changes." }
+        reason:
+          prompt: "Why does the noun need that change?"
+          options:
+            - { id: rule, text: "A preposition stands before it, so it takes the genitive case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
+            - { id: place, text: "The noun is the name of a place people can walk to.", feedback: "The kind of noun does not matter. The preposition before it does." }
+            - { id: long, text: "The phrase is longer, so the noun needs a lighter end.", feedback: "Length does not choose the ending. The preposition does." }
+        unsure: "Which word comes in front of the noun?"
+        hint: "Ask what the small word in front does to the noun."
+        retry:
+          prompt: "Another one. A pupil has the word {w:al-ghurfa} and wants to say: in the room. Which phrase is right?"
+          options:
+            - { id: ok, text: "{w:fi-ghurfa}", correct: true, feedback: "Yes. The word for in comes first, and the noun ends in -i." }
+            - { id: on, text: "{w:ala-tawila}", feedback: "This says on the table. Look for in and for the room." }
+            - { id: alone, text: "{w:al-ghurfa}", feedback: "This is only the room. It has no preposition." }
+
+recall:
+  - { id: ar-g07.u4.l15.r1, q: "What ending does a noun take after a preposition?", a: "The ending -i on these nouns, which shows the genitive case." }
+  - { id: ar-g07.u4.l15.r2, q: "What happens to {w:al-mathaf} after the word for in?", a: "Its last -u becomes -i: {w:fi-mathaf}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On the left write {w:al-mathaf} and {w:as-suq}. On the right write the phrases with a preposition: {w:fi-mathaf} and {w:ila-suq}. Circle the last vowel of every noun. Say what changed, in your own words.

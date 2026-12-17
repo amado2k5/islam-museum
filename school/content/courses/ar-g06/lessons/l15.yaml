@@ -1,0 +1,146 @@
+id: ar-g06.u4.l15
+unit: ar-g06.u4
+number: 15
+slug: in-and-out
+title: In and out
+question: Which words grow from d-kh-l and kh-r-j?
+outcome:
+  id: ar-g06.u4.o15
+  can: link the words for enter and entrance, and for go out and exit
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms: []
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two doors
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A paper museum has two doors. Over one is {w:madkhal} and over the other is {w:makhraj}. A visitor asks which door to use to come in.
+      - type: words
+        title: Two verbs
+        entries: [dakhala, u4-kharaja]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "dakhala means he entered. Which door word looks like it belongs to the same family?"
+        options:
+          - { id: mad, text: "madkhal", correct: true, feedback: "Yes. madkhal has d, kh and l, like dakhala." }
+          - { id: mak, text: "makhraj", feedback: "makhraj has kh, r and j. Compare the letters of dakhala." }
+          - { id: both, text: "Both of them.", feedback: "Only one of them has d and l as well as kh." }
+        unsure: "Note the consonants of dakhala. Then check each door word."
+        hint: "Find the consonants and compare."
+
+  - id: read
+    title: Two small families
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The root d-kh-l is about entering. The root kh-r-j is about going out. The letters *kh* stand for one Arabic letter.
+
+          Putting *ma-* at the front of the root can make a word for a place. *Madkhal* is the place where you enter, an entrance. *Makhraj* is the place where you go out, an exit.
+      - type: words
+        title: The families
+        entries: [dakhala, enter-he, madkhal, u4-kharaja, exit-he, makhraj]
+      - type: text
+        text: |
+          A verb and a place word can look quite different at first. The way to link them is to find the three root letters in both.
+
+          Compare {w:enter-he} with {w:madkhal}. The verb begins with ya-. The place word begins with ma-. After that, both have d, kh and l.
+
+          Signs often use short words like these. A visitor can follow them without a whole sentence.
+
+          The same works for going out: {w:exit-he} and {w:makhraj} both have kh, r and j.
+      - type: example
+        title: A worked example
+        setup: "A friend asks what {w:makhraj} has to do with going out."
+        moves:
+          - { label: Find the root, text: "The consonants are kh, r and j, after the ma- at the front." }
+          - { label: Think of the verb, text: "{w:exit-he}: he goes out. It has the same three." }
+          - { label: Join them, text: "A makhraj is the place for going out: the exit." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar describes place words that begin with ma-. These two words are worked out from that rule."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which family?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: fams
+        evidence: guided
+        prompt: Put each word with its family.
+        categories:
+          - { id: d, label: "d-kh-l, entering" }
+          - { id: k, label: "kh-r-j, going out" }
+        items:
+          - { id: a, text: "{w:enter-n}", category: d, feedback: "nadkhulu holds d, kh and l." }
+          - { id: b, text: "{w:exit-n}", category: k, feedback: "nakhruju holds kh, r and j." }
+          - { id: c, text: "{w:madkhal}", category: d, feedback: "The entrance: d, kh, l." }
+          - { id: d, text: "{w:exit-t}", category: k, feedback: "They go out: kh, r, j." }
+          - { id: e, text: "{w:u3-sa-adkhulu}", category: d, feedback: "I will enter: d, kh, l after sa- and a-." }
+        after: "Extra letters sit at the front or end. The root stays."
+        hint: "Look past the start of each word."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A pupil puts the sign {w:makhraj} over the door where visitors come in. Both words begin with ma-, so they were mixed up. The letters after ma- tell them apart.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which sign belongs on the door where visitors come in?"
+        options:
+          - { id: in, text: "{w:madkhal}", correct: true, feedback: "Yes. d-kh-l is entering." }
+          - { id: out, text: "{w:makhraj}", feedback: "This is the exit. Its letters are kh, r and j." }
+          - { id: room, text: "{w:ghurfa}", feedback: "This means a room. It does not say in or out." }
+        unsure: "Which root means entering?"
+        hint: "Match the root after ma- with its verb."
+
+  - id: transfer
+    title: A visitor is leaving
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A visitor has seen every hall and now wants to leave. There are two signs ahead.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sign do you point to?
+        options:
+          - { id: out, text: "{w:makhraj}", correct: true, feedback: "Yes. It is the place for going out." }
+          - { id: in, text: "{w:madkhal}", feedback: "This is the way in." }
+          - { id: lib, text: "{w:maktaba}", feedback: "This is a library. It is built on k-t-b." }
+        reason:
+          prompt: Why this sign?
+          options:
+            - { id: verb, text: "Its root letters match the verb for going out.", correct: true, feedback: "Yes. kh-r-j links the sign to the verb." }
+            - { id: ma, text: "It begins with ma-, so it must be the exit.", feedback: "madkhal also begins with ma-. The root decides." }
+            - { id: longer, text: "It is the longer of the two words.", feedback: "Both words are about the same length, and length does not give meaning." }
+        unsure: "Think of the verb a guide uses when people leave."
+        hint: "Link the verb with the sign by the root."
+        retry:
+          prompt: "Another one. A new group stands outside and wants to come in. Which word do they need?"
+          options:
+            - { id: in, text: "{w:madkhal}", correct: true, feedback: "Yes. d-kh-l is entering." }
+            - { id: out, text: "{w:makhraj}", feedback: "This is the way out." }
+            - { id: verbout, text: "{w:u4-kharaja}", feedback: "This means he went out. It is a verb about leaving." }
+
+recall:
+  - { id: ar-g06.u4.l15.r1, q: "Which root is in the word for entrance?", a: "d-kh-l, the root of the verb for enter." }
+  - { id: ar-g06.u4.l15.r2, q: "What is the Arabic word for exit, and what root is in it?", a: "{w:makhraj}, with the root kh-r-j." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two doors. Write "in" under one and "out" under the other. Copy madkhal and makhraj in Latin letters above the right doors. Under each, write its root and its verb.

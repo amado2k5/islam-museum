@@ -1,0 +1,127 @@
+id: ih-g11.u4.l16
+unit: ih-g11.u4
+number: 16
+slug: is-reform-one-thing
+title: Many aims, many means
+question: Is "reform" one thing?
+outcome:
+  id: ih-g11.u4.o4
+  can: compare the aims and means of three reformers without calling any one the right one
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: aim, term: aim, plain: "what a person is trying to bring about" }
+  - { id: means, term: means, plain: "the ways a person uses to work towards an aim" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One word, many things
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up class, Rami writes, "Reformers all wanted the same thing: to be modern."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help you test Rami's sentence?
+        options:
+          - { id: each, text: "Look at what each reformer set out to do and how.", correct: true, feedback: "Yes. Only the separate cases can show whether the aims were the same." }
+          - { id: word, text: "Check that they are all called reformers.", feedback: "One label can cover very different aims." }
+          - { id: newest, text: "Choose the newest idea as the true reform.", feedback: "Being newer does not show that aims were the same." }
+        unsure: "Two people can use one word for two different things. How would you find out?"
+        hint: "Look past the label to what each one did."
+
+  - id: read
+    title: Three records
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Al-Tahtawi (1801 to 1873) worked through *translation*, a school of languages and a newspaper. His work carried knowledge into Arabic.
+
+          Khayr al-Din (1822 to 1890) wrote a book arguing for constitutional government, a parliament and modern education, and founded a college in 1875.
+
+          Gasprinsky (1851 to 1914) devised a "new method" for teaching children to read in their own language, and used a newspaper and a common Turkic language to reach readers.
+      - type: gloss
+        term: aim
+      - type: gloss
+        term: means
+      - type: text
+        text: |
+          Their *aims* overlap, for example in wanting more learning. They are not identical: one centred on translating knowledge, one on how a country is governed and taught, one on how children learn to read and how readers are linked.
+
+          Their *means* differ too: translation, books, colleges, newspapers, methods of teaching. They worked in different places and times. Calling them all "reform" is useful only if you then say which reform.
+
+          This course does not rank them. The records show what each did. They do not settle which was best, and they say little about how each plan turned out.
+      - type: more
+        title: Where these facts come from
+        text: |
+          These summaries come from museum records person/rifaa-al-tahtawi, person/khayr-al-din-al-tunisi and person/ismail-gasprinsky. They draw on al-Zirikli, TDV, The Oxford Dictionary of Islam and Wikipedia; the school did not open all of these. No historian has checked them for this course.
+        source: "w:museum-records"
+      - type: text
+        text: |
+          When you compare them, start with what each one did, then ask what that was for. Put a date and a place beside each name. A difference of place matters, because a plan made for one country or people may not have been meant for another.
+      - type: example
+        title: A worked example
+        setup: "Compare al-Tahtawi and Khayr al-Din."
+        moves:
+          - { label: Shared, text: "Both are linked with teaching and new learning." }
+          - { label: Different means, text: "Translation and a newspaper; a political book and a college." }
+          - { label: Limit, text: "Sharing a word like reform does not make their aims one." }
+
+  - id: try
+    title: Match means and person
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Whose means is each?
+        categories:
+          - { id: tah, label: "Al-Tahtawi" }
+          - { id: khayr, label: "Khayr al-Din" }
+          - { id: gas, label: "Gasprinsky" }
+        items:
+          - { id: i1, text: "A school of languages and translation work.", category: tah, feedback: "He directed the translation school." }
+          - { id: i2, text: "A book arguing for a parliament.", category: khayr, feedback: "His book argued for constitutional and parliamentary government." }
+          - { id: i3, text: "A new method for teaching children to read.", category: gas, feedback: "This is the method he devised." }
+          - { id: i4, text: "A college founded in 1875.", category: khayr, feedback: "This is the Sadiqi College." }
+          - { id: i5, text: "A newspaper in a common Turkic language.", category: gas, feedback: "Terciman served this aim." }
+        hint: "Recall each person's place and main work from the reading."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Two made-up reformers: Dalia builds libraries in small towns. Kamal rewrites school lessons in the local language.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which comparison is fairest?
+        options:
+          - { id: both, text: "Both aim at learning, but one works through places to read and one through the language of lessons.", correct: true, feedback: "Yes. It shows a shared part and a difference without ranking." }
+          - { id: same, text: "Both are reformers, so they have the same aim and the same means.", feedback: "The label hides real differences in how they work." }
+          - { id: better, text: "Kamal is the true reformer because changing lessons matters more.", feedback: "That ranks them with no evidence about results." }
+        unsure: "Find one thing they share and one thing that differs."
+        hint: "A fair comparison names both, and does not pick a winner."
+        retry:
+          prompt: "Another one. Sana starts a night school for workers. Yusri writes a plan to change town rules. Which comparison is fairest?"
+          options:
+            - { id: mix, text: "One works through teaching and one through rules. Both seek change in different ways.", correct: true, feedback: "Yes. It names means and keeps them apart." }
+            - { id: school, text: "Only Sana is a reformer, since only schools change anything.", feedback: "Nothing shows that rules cannot change things." }
+            - { id: one, text: "Their work is one thing, since both want change.", feedback: "Wanting change is very broad. Say what each one does." }
+
+recall:
+  - { id: ih-g11.u4.l16.r1, q: "Name one means used by each of al-Tahtawi, Khayr al-Din and Gasprinsky.", a: "Translation; a book and a college; a new method of teaching reading and a newspaper." }
+  - { id: ih-g11.u4.l16.r2, q: "Why is it risky to say reform is one thing?", a: "The one word can hide different aims, means, places and times." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with rows for the three people and columns for place, aim, means and what the record does not show. Fill it in your own words. Do not add a column for who was best.

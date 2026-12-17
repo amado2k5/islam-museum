@@ -1,0 +1,127 @@
+id: ih-g11.u8.l32
+unit: ih-g11.u8
+number: 32
+slug: check-and-revise
+title: Look again
+question: How do you check and revise it?
+outcome:
+  id: ih-g11.u8.o4
+  can: check a conclusion against a checklist and a model and revise one part of it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: revise, term: revise, plain: "to change a piece of work to make it better" }
+  - { id: model, term: model, plain: "a worked answer you can compare yours with" }
+  - { id: faithful, term: faithful, plain: "keeping to what a source says, with its conditions" }
+sources: ["w:proclamation-1858"]
+
+steps:
+  - id: open
+    title: A draft on the desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil writes, "The 1858 Proclamation gave everyone every office." She is about to hand it in.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you check first?
+        options:
+          - { id: source, text: "Whether the Proclamation says that, with its conditions.", correct: true, feedback: "Yes. Start with the source and see what it says and what it limits." }
+          - { id: neat, text: "Whether the writing looks neat.", feedback: "Neat writing does not show that a claim is faithful." }
+          - { id: long, text: "Whether the sentence is long enough.", feedback: "Length does not make a claim faithful." }
+        unsure: "Which check could show the sentence is wrong?"
+        hint: "Where does the claim come from, and can you look there?"
+
+  - id: read
+    title: Read, then check
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: model
+      - type: gloss
+        term: faithful
+      - type: text
+        text: |
+          On 1 November 1858 (in 1275 AH, converted), the Proclamation said that, so far as may be, subjects "of whatever race or creed" be "freely and impartially admitted to offices in our service". It added that they should be qualified for the work by education, ability and integrity. It also said all alike should enjoy the equal and impartial protection of the law.
+      - type: text
+        text: |
+          A faithful retelling keeps the words *so far as may be* and the condition about qualification. Saying it gave everyone every office drops both. It also turns a statement of what should happen into proof of what did.
+      - type: text
+        text: |
+          A checklist helps you look for one thing at a time. First, compare each claim with the source. Next, look for conditions that you dropped. Then look for words that turn a promise into an event. Last, check that your conclusion says what it cannot show. A model answer is one good example, not the only wording. Compare your work with it, choose one weakness, and change that sentence.
+      - type: more
+        title: The source
+        source: "w:proclamation-1858"
+        text: |
+          The course read an online copy of the Proclamation. No printed original was seen.
+      - type: example
+        title: A worked revision
+        setup: "Draft: \"The Proclamation gave everyone every office.\""
+        moves:
+          - { label: Check the source, text: "It speaks of admission so far as may be, for qualified people." }
+          - { label: Check the claim, text: "A promise is not proof of what happened." }
+          - { label: Revised, text: "The 1858 Proclamation said qualified subjects of any race or creed should be admitted to offices so far as may be; it does not show what followed." }
+
+  - id: try
+    title: Use the checklist
+    minutes: 4
+    blocks:
+      - type: sort
+        id: check
+        evidence: guided
+        prompt: A sentence reads, "In 1858 it was said that all subjects would enjoy equal protection of the law, and this happened." Sort its parts.
+        categories:
+          - { id: keep, label: "Keep: the source says it" }
+          - { id: fix, label: "Fix: the source does not show it" }
+        items:
+          - { id: s1, text: "In 1858 it was said.", category: keep, feedback: "The Proclamation is dated 1858." }
+          - { id: s2, text: "All alike should enjoy equal protection of the law.", category: keep, feedback: "The Proclamation says this." }
+          - { id: s3, text: "This happened.", category: fix, feedback: "A statement of intent does not show what followed." }
+        hint: "Ask which part is about words written and which about later events."
+      - type: selfcheck
+        id: list
+        prompt: Read your own unit conclusion, or write one now, and check it.
+        criteria:
+          - "It names the sources and their dates."
+          - "It keeps conditions and place."
+          - "It says what it cannot show."
+          - "No words are added to a quotation."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up rule says: "Members who have paid may borrow books, so far as copies allow." A pupil summarises it as: "Every member can borrow any book."
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: Which revision is faithful?
+        options:
+          - { id: full, text: "Members who have paid may borrow books as far as copies allow.", correct: true, feedback: "Yes. Both the condition of payment and the limit of copies are kept." }
+          - { id: paid, text: "Members who have paid can borrow any book at any time.", feedback: "It drops the limit of copies." }
+          - { id: copies, text: "Every member may borrow books while copies last.", feedback: "It drops the condition of having paid." }
+        unsure: "List the conditions in the rule, then count them in each option."
+        hint: "How many conditions does the rule set?"
+        retry:
+          prompt: "A made-up rule: \"Gardens open to residents on dry days.\" A pupil writes, \"Gardens are open to all.\" Which revision is faithful?"
+          options:
+            - { id: full, text: "Gardens are open to residents on dry days.", correct: true, feedback: "Yes. Both conditions are kept." }
+            - { id: dry, text: "Gardens are open to everyone on dry days.", feedback: "It drops the condition about residents." }
+            - { id: res, text: "Gardens are open to residents every day.", feedback: "It drops the condition about dry days." }
+
+recall:
+  - { id: ih-g11.u8.l32.r1, q: "What conditions did the Proclamation attach to admission to offices?", a: "So far as may be, and for people qualified by education, ability and integrity." }
+  - { id: ih-g11.u8.l32.r2, q: "Why is a promise not proof of what happened?", a: "It says what was to be; it does not show what was done afterwards." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take your conclusion and underline every claim. Beside each, write the source. Cross out or change any claim with none. Copy the revised sentence.

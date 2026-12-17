@@ -1,0 +1,21 @@
+# Unit 1 picture of ar-g06. Same fields as assets/register.yaml.
+assets:
+  - id: ar-u1-vowels
+    kind: diagram
+    file: ar-u1-vowels.svg
+    status: original
+    title: Three short vowel marks
+    concept: "A short vowel is a small mark above or below a letter, and Arabic is read from right to left."
+    alt_before: "A diagram headed: Three short vowel marks. Three squares stand for letters. The right square has a slanting stroke above it, labelled fatḥa: a. The middle square has a slanting stroke below it, labelled kasra: i. The left square has a small curl above it, labelled ḍamma: u. An arrow points from right to left."
+    text_equivalent:
+      - "The squares stand for letters. They are not real letters."
+      - "Right square: a stroke above, labelled fatḥa, sound a."
+      - "Middle square: a stroke below, labelled kasra, sound i."
+      - "Left square: a small curl above, labelled ḍamma, sound u."
+      - "An arrow points from right to left, with the words: Read from right to left."
+    caption: "A teaching diagram. The squares stand for letters."
+    misconception: "That these squares are Arabic letter shapes, or that every letter carries one of only three marks."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher of Arabic to check the mark positions."
+    used_in: [ar-g06.u1, ar-g06.u1.l1]

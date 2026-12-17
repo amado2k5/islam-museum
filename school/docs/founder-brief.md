@@ -53,6 +53,13 @@ label "Final exhibition: three things I can explain" is from the Grade 6 course 
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
 
+## Arabic 6, 16 December 2026
+
+`ar-g06` ("Guide a visitor", 32 lessons) is released in the repository: reviewed by ChatGPT (357 of 357 pages) and
+Gemini (three parts), 94 findings fixed, rejected or deferred; signed off by the AI. **No Arabic teacher has checked
+the language.** A teacher should look first at the verb forms and commands, the word-list sentences and the endings
+explanation in unit 1. With this, all five Grade 6 courses are released in the repository; deployment is yours.
+
 ## Qur'an 6, 16 December 2026
 
 `qr-g06` ("Listen, follow, understand", 32 lessons: al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns)
@@ -62,6 +69,9 @@ A qualified reciter should look first at unit 2 (lam and ghunnah), unit 3 lesson
 No recording exists. The page layout now puts a surah's opening line on its own line in every course.
 
 ## Hadith 7, 16 December 2026
+
+`ar-g07` ("Ask the way", 32 lessons) is released in the repository on the same route, so all five Grade 7 courses
+are. An Arabic teacher should read it before anyone relies on its forms. Deployment is yours.
 
 `qr-g07` ("Tag and explain", 32 lessons) is released in the repository on the same route. A reciter should read it
 before anyone relies on its tajwid statements.
@@ -221,3 +231,7 @@ and the lessons on other faiths. Going live is your deploy.
 ## Hadith 11, 16 December 2026
 
 The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.
+
+## Islamic History 11, 16 December 2026
+
+The third Grade 11 course, Islamic History 11 (32 lessons on colonial rule, reform and schooling and independence, to 1962, built around two documents and two later accounts), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher, historian or scholar has reviewed it. A historian should look first at the two documents and their later accounts, the dates of independence and the museum records it rests on. Going live is your deploy.

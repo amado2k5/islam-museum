@@ -1,0 +1,39 @@
+# Arabic 7, unit 5 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g07-u5-where-words
+    kind: diagram
+    file: ar-g07-u5-where-words.svg
+    status: original
+    title: Where is it
+    concept: "Front, behind and beside seen from above; above and under seen from the side."
+    alt_before: "Two teaching drawings. On the left, seen from above, a building has a door on its bottom edge. Spot A is below the door, spot B is above the building and spot C is to its right. On the right, seen from the side, a lamp hangs above a table and a box sits under it."
+    text_equivalent:
+      - "Seen from above: the building's door is on the bottom edge."
+      - "Spot A, outside the door side, is in front (amama)."
+      - "Spot B, on the side opposite the door, is behind (khalfa)."
+      - "Spot C, at one side, is beside (bi-janibi)."
+      - "Side view: a lamp is above the table (fawqa) and a box is under it (tahta)."
+    caption: "A teaching sketch, not to scale. Here the front of a building is its door side."
+    misconception: "That the bottom of a page is always the front. The door decides it."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [ar-g07.u5, ar-g07.u5.l17, ar-g07.u5.l18]
+  - id: ar-g07-u5-town-spots
+    kind: diagram
+    file: ar-g07-u5-town-spots.svg
+    status: original
+    title: A made-up town plan with six spots
+    concept: "Placing things on a plan from a place word and a name."
+    alt_before: "A made-up town plan seen from above. The museum is top left and the market top right, with spot 1 between them. The mosque is middle left with spot 2 above it and spot 3 below it, on its door side. The school is middle right with spot 4 above it and spot 5 below it, on its door side. The library is at the bottom with spot 6 to its right."
+    text_equivalent:
+      - "Spot 1 is between the museum and the market."
+      - "The mosque door faces down. Spot 2 is above the mosque and spot 3 is below it."
+      - "The school door faces down. Spot 4 is above the school and spot 5 is below it."
+      - "The library is at the bottom. Spot 6 is beside it."
+    caption: "A teaching sketch of a made-up town. Not a real map."
+    misconception: "That the nearest spot is always the right one. The side matters."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the spot numbers and doors can be seen at phone width."
+    used_in: [ar-g07.u5.l20, ar-g07.u5.inv]
