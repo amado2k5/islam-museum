@@ -1,0 +1,163 @@
+id: ih-g10.u2.l8
+unit: ih-g10.u2
+number: 8
+slug: telling-chaldiran-without-a-side
+title: Telling a battle fairly
+question: What happened at Chaldiran, and how do we tell it without taking a side?
+outcome:
+  id: ih-g10.u2.o4
+  can: write a neutral two-sentence account of Chaldiran
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+- id: neutral
+  term: neutral account
+  plain: a telling that reports what happened without cheering or blaming a side
+- id: loaded
+  term: loaded word
+  plain: a word that carries a judgement along with the fact
+- id: emphasis
+  term: emphasis
+  plain: what a writer chooses to stress or to put first
+sources:
+- q:17:36
+- w:museum-records
+steps:
+- id: open
+  title: Two headlines
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Two made-up headlines report the same ball game between two towns: "Brave Easton humbles Westby" and "Easton defeats Westby".'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which headline lets a reader decide about bravery for themselves?
+    options:
+    - id: plain
+      text: The second, which states the result only.
+      correct: true
+      feedback: Yes. It gives the outcome without praising or blaming.
+    - id: first
+      text: The first, which tells us more about the winners.
+      feedback: It adds praise and a word of insult. Those are judgements, not extra facts.
+    - id: both
+      text: Both equally, since both name the same winner.
+      feedback: They share a fact, but the first also pushes a reaction.
+    unsure: Which words could be removed without losing a fact?
+    hint: Look for words that praise or belittle.
+- id: read
+  title: August 1514
+  minutes: 9
+  blocks:
+  - type: source
+    ref: q:17:36
+    teach_heading: What this verse says
+    teach: This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+    applies: 'This course takes from it a habit for history too: say only what you know and can name a source for. The verse is not about this battle.'
+  - type: text
+    text: In August 1514 the army of the Ottoman sultan Selim I met the army of the Safavid Shah Isma'il at Chaldiran. The Safavid army was heavily defeated. Selim entered Tabriz.
+  - type: gloss
+    term: neutral
+  - type: gloss
+    term: loaded
+  - type: gloss
+    term: emphasis
+  - type: text
+    text: Two accounts in the museum stress different things. The Encyclopaedia of Islam says the Ottomans left Tabriz eight days later, when the Janissaries, their foot soldiers, refused to winter there. It also stresses the effect on Isma'il. Al-Sallabi's history of the Ottomans stresses the gains, including Kurdistan and Diyarbakir.
+  - type: example
+    title: Building two sentences
+    setup: A neutral account needs who, when and what, then an outcome and its source.
+    moves:
+    - label: Sentence one
+      text: '"In August 1514 the Ottomans under Selim I defeated the Safavids under Isma''il at Chaldiran."'
+    - label: Sentence two
+      text: '"According to the Encyclopaedia of Islam, the Ottomans entered Tabriz and left it eight days later."'
+    - label: Check
+      text: No side is praised, and the second claim names its holder.
+  - type: text
+    text: 'Both states were led by Muslims: the Ottoman dynasty supported Sunni scholars, and the Safavid state supported Twelver Shi''i Islam. That tells what each dynasty supported, not what all its people believed. A neutral telling does not decide who was in the right. It lets a reader of either background recognise the events.'
+  - type: more
+    title: About causes
+    text: The accounts also give reasons for the war and judge what decided the battle. Those are judgements of particular writers. If you report one, say whose it is.
+    source: w:museum-records
+- id: try
+  title: Report or judgement
+  minutes: 5
+  blocks:
+  - type: sort
+    id: words
+    evidence: guided
+    prompt: Sort these made-up sentences.
+    categories:
+    - id: neutral
+      label: Neutral report
+    - id: loaded
+      label: Carries a judgement
+    items:
+    - id: a
+      text: Selim's army met Isma'il's army at Chaldiran in 1514.
+      category: neutral
+      feedback: It says who, where and when.
+    - id: b
+      text: The glorious Ottomans swept away their foes.
+      category: loaded
+      feedback: '"Glorious" and "swept away" cheer for one side.'
+    - id: c
+      text: Selim entered Tabriz after the battle.
+      category: neutral
+      feedback: It states an event.
+    - id: d
+      text: The poor Safavids deserved better that day.
+      category: loaded
+      feedback: '"Poor" and "deserved" take a side.'
+    - id: e
+      text: One account says the Ottomans left Tabriz after eight days.
+      category: neutral
+      feedback: It names that this is one account and states what it says.
+    hint: Which words tell you how to feel?
+- id: new
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Two made-up towns fought over a well in a made-up year 200. Which opening sentence is fairest?
+    options:
+    - id: plain
+      text: In year 200, Rowan's fighters defeated Ash's at the well.
+      correct: true
+      feedback: Yes. It gives time, sides and result, with no praise or blame.
+    - id: hero
+      text: In year 200, heroic Rowan rightly took the well from Ash.
+      feedback: '"Heroic" and "rightly" decide who was in the right.'
+    - id: wrong
+      text: In year 200, greedy Ash lost the well that it had seized.
+      feedback: '"Greedy" and "seized" blame one side without a source.'
+    unsure: Would a person from either town accept the sentence?
+    hint: Test each sentence by swapping which town you come from.
+    retry:
+      prompt: A source says one town left the field after three days. Which sentence reports it fairly?
+      options:
+      - id: holds
+        text: One account says Rowan left the field after three days.
+        correct: true
+        feedback: Yes. It states the act and shows that one account says it.
+      - id: fled
+        text: Rowan fled in shame from the field after three days.
+        feedback: '"Fled" and "in shame" add a judgement.'
+      - id: all
+        text: Everyone agrees that Rowan lost all courage in three days.
+        feedback: Nothing shows that everyone agrees or how anyone felt.
+recall:
+- id: ih-g10.u2.l8.r1
+  q: What happened at Chaldiran?
+  a: In August 1514 the Ottoman army under Selim I heavily defeated the Safavid army under Isma'il, and Selim entered Tabriz.
+- id: ih-g10.u2.l8.r2
+  q: Name two ways to keep an account neutral.
+  a: Leave out praise and blame words, and name who says each judgement or disputed detail.
+paper:
+  title: Without a screen
+  text: Write the two sentences yourself without looking. Underline the date and the place. Circle any word that praises or blames, and replace it. Then write who says the second sentence.

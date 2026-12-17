@@ -18,6 +18,8 @@ below, the older way, is still accepted while the scripts that do so are moved o
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School has Islamic History 10 in the repository (32 lessons on Ottoman, Safavid and Mughal buildings and institutions, and on comparing who paid for them). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no historian or teacher has reviewed it. It is not live until the founder deploys the school.
+- Islam Museum School has its fourth Grade 12 course in the repository: Qur'an 12 (32 lessons following speech, justice and knowledge across passages, reading named commentators, and building a cited reading pathway). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released in the repository; no teacher, scholar or reciter has reviewed it. It goes live at the next school deploy.
 - Islam Museum School has another Grade 11 course in the repository: Qur'an 11 (32 lessons). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School, Grade 11 Qur'an has begun: a syllabus on passages about justice with what commentators said of them, and one spelling correction of the English meaning to match the 1930 printing. No lesson is published yet.
 - CANARY

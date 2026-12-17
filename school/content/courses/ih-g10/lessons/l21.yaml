@@ -1,0 +1,125 @@
+id: ih-g10.u6.l21
+unit: ih-g10.u6
+number: 21
+slug: waqf-yield-and-upkeep
+title: Property that keeps giving
+question: What is an endowment (waqf)?
+outcome:
+  id: ih-g10.u6.o21
+  can: explain how the yield of an endowment can pay for the upkeep of a building
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: waqf, term: waqf, plain: "property set aside for good, so that it, or what it earns, serves named people or purposes" }
+  - { id: yield, term: yield, plain: "what a property earns, such as rent or crops" }
+  - { id: upkeep, term: upkeep, plain: "the cost of keeping something repaired and running" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: The roof that leaks
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional town has a fine new fountain. Ten years later a pipe cracks. The person who paid for the fountain has gone. Who pays now? A pupil called Mariam thinks the answer should have been planned on the first day.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would let a building keep being repaired long after its founder?
+        options:
+          - { id: income, text: "Something set aside that keeps earning money for it.", correct: true, feedback: "Yes. Repairs come again and again, so a source of income that lasts is what helps." }
+          - { id: gift, text: "One very large gift of coins spent on opening day.", feedback: "Money spent on opening day is not there for a crack ten years later." }
+          - { id: strong, text: "Building it so strongly that it never needs repair.", feedback: "Strong building helps, but staff, water and repairs still cost money." }
+        unsure: "Which choice still has money in it after ten years?"
+        hint: "Repairs come more than once."
+
+  - id: read
+    title: Principal and yield
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: waqf
+      - type: gloss
+        term: yield
+      - type: gloss
+        term: upkeep
+      - type: text
+        text: |
+          In Islamic law, a waqf is the act of founding a charitable trust, and also the trust itself. The Encyclopaedia of Islam, as the museum reports it, describes it like this. A person, meaning it as a good deed, declares that part of their property may no longer be sold or given away. They name people or public services that benefit from it.
+
+          So the property itself stays. For mosques and public services, the article describes two kinds. One is the building itself given as waqf, such as a school or a fountain, which serves people directly. The other is property that earns income to maintain and run it. This lesson follows the second, in a simple case.
+      - type: text
+        text: |
+          Because a waqf is meant to last, its goods need upkeep. Where they are rented out, the article says, repairs are paid before the beneficiaries. The founder usually names a manager. The manager maintains the property, puts it to use and shares out the income, and a judge supervises. The schools of law differ on several details, including when damaged property may be replaced. Most allow some movable things, and some jurists even admit coins.
+      - type: example
+        title: A worked example
+        setup: "A fictional founder gives three shops for a fountain. The rent is 30 coins a year, and repairs to the shops cost 5."
+        moves:
+          - { label: Principal, text: "The three shops stay; they are not sold." }
+          - { label: Yield and first cost, text: "30 coins of rent, less 5 for keeping the shops sound." }
+          - { label: For the fountain, text: "25 coins remain for its water, cleaning and repairs." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's record of waqf is marked as a draft. This lesson uses its account of the article in the Encyclopaedia of Islam, second edition, volume 11. The school did not open the article. This lesson gives no ruling about any real endowment; ask a qualified scholar about one.
+
+  - id: try
+    title: Sort the parts
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: In the three-shop fountain, what is each thing?
+        categories:
+          - { id: kept, label: "The property that is kept" }
+          - { id: earned, label: "The yield" }
+          - { id: spent, label: "Something the yield pays for" }
+        items:
+          - { id: s1, text: "The three shops.", category: kept, feedback: "They are set aside and not sold." }
+          - { id: s2, text: "The yearly rent of 30 coins.", category: earned, feedback: "This is what the property earns." }
+          - { id: s3, text: "Mending the fountain's pipe.", category: spent, feedback: "This is upkeep of the service." }
+          - { id: s4, text: "Mending the roof of a rented shop.", category: spent, feedback: "Repairs to earning property come out of what it earns." }
+        hint: "Ask whether the thing stays, comes in, or goes out."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A fictional founder sets aside an orchard so that its fruit money keeps a small school running. One year a storm damages the orchard wall.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which plan keeps the endowment working?
+        options:
+          - { id: repair, text: "Mend the wall from the fruit money, then give what is left to the school.", correct: true, feedback: "Yes. The earning property is kept sound, so it can go on paying." }
+          - { id: sell, text: "Sell the orchard and hand all the money to the school in that one year.", feedback: "The property is meant to be kept. Selling it ends the yearly income." }
+          - { id: skip, text: "Pay the school in full as before and leave the orchard wall broken.", feedback: "A neglected orchard may earn less each year, and the school loses later." }
+        reason:
+          prompt: Why does the orchard come first here?
+          options:
+            - { id: source, text: "The school's income depends on the orchard going on.", correct: true, feedback: "Keeping the source protects the yield." }
+            - { id: value, text: "Walls matter more than pupils.", feedback: "The point is that pupils depend on the income." }
+            - { id: show, text: "A tidy orchard makes the founder look good.", feedback: "Appearance is not what keeps the income coming." }
+        retry:
+          prompt: "Another one. A rented bakery is endowed property and its rent pays for a well. The oven belongs to the endowed property, and the deed makes the manager repair it from the rent. The oven breaks. What should the manager do first?"
+          options:
+            - { id: oven, text: "Repair the oven from the income, so rent can continue.", correct: true, feedback: "Yes. In this deed, keeping the earning property sound comes first." }
+            - { id: well, text: "Spend it all on the well and hope the baker stays on.", feedback: "Without an oven the baker may not pay rent." }
+            - { id: mine, text: "Keep the rent for himself until someone complains.", feedback: "A manager maintains the property and shares the income as set." }
+        unsure: "Where will next year's money come from?"
+        hint: "Protect the thing that earns."
+
+recall:
+  - { id: ih-g10.u6.l21.r1, q: "In a waqf, what is kept and what is spent?", a: "In the lesson's case, rented property is kept and its yield is spent on the named purposes. A building given as waqf can also serve people directly." }
+  - { id: ih-g10.u6.l21.r2, q: "What does a waqf manager do?", a: "Maintains the property, puts it to use and shares out the income, under a judge's supervision." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a tree. Label the tree "property kept", the fruit "yield", and two baskets "repairs" and "purpose". Then write one sentence on why the tree is not cut down. Check: your sentence should say that cutting it ends the fruit.

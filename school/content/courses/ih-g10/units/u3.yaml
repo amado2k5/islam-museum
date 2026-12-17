@@ -1,0 +1,227 @@
+id: ih-g10.u3
+number: 3
+slug: unit-3
+title: Ottoman patrons and their buildings
+question: How did sultans build in their capitals?
+intro: |
+  You look at a palace that was also a government, a mosque complex with schools and a hospital, a much praised mosque at Edirne and a later one beside the old Hippodrome. Each time you ask who the patron was, what the work held and how you know.
+lessons: [ih-g10.u3.l9, ih-g10.u3.l10, ih-g10.u3.l11, ih-g10.u3.l12]
+likely_error: "Thinking that a sultan's mosque was only a hall for prayer, or that praise for it is a measured fact."
+repair: "A complex can gather buildings for study, health, travel and trade around its mosque. A word such as masterpiece is a judgement: say who holds it."
+summary_points:
+  - "Topkapı was the sultans' main residence and also held the highest council and a school for officials."
+  - "The Süleymaniye gathered colleges, a hospital, a library, shops, an inn, tombs and more around its mosque."
+  - "A judgement about a building keeps its holder and its limits. A measurement is a different kind of statement."
+  - "Dates let you order works: the Süleymaniye mosque (1550 to 1557), the Selimiye (finished about 1575), the Sultan Ahmed Mosque (begun 1609; the record gives 1616 as completion)."
+key_visual: ih-g10-u3-complex
+handout:
+  title: Parts map of a mosque complex
+  task: |
+    On one sheet, draw a court and write inside it the mosque, the two tombs and the tomb keeper's house. Outside, write the other parts of the Süleymaniye. Colour or mark them by purpose: learning, health, travel and trade, homes and hospitality. Add a key. Under the map write two sentences: who commissioned and who built it, and what your map cannot show.
+  needs: Paper and a pen; coloured pencils if you have them.
+investigation:
+  id: ih-g10.u3.inv
+  title: A parts map of a complex
+  minutes: 30
+  brief: "Make a map of the Süleymaniye complex that shows its parts by purpose, says who was behind it and admits what the map does not know."
+  steps:
+    - id: gather
+      title: Gather the parts
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The museum's record, resting on the Encyclopaedia of Islam, says Sultan Süleyman commissioned the complex and Sinan built it. The mosque was begun in 1550 and completed in 1557. Inside the court are the mosque, the tombs of Süleyman and Khurrem Sultan and the tomb keeper's house. Outside are four madrasas, a dar al-hadith, a hospital, a house of hospitality, a college for students preparing for a madrasa, a library, a pharmacy, a children's school, houses for teachers and servants, a khan and shops.
+        - type: figure
+          asset: ih-g10-u3-complex
+        - type: choice
+          id: inside
+          evidence: guided
+          prompt: Which of these does the record place inside the court?
+          options:
+            - { id: tombs, text: "The two tombs.", correct: true, feedback: "Yes, with the mosque and the tomb keeper's house." }
+            - { id: hospital, text: "The hospital.", feedback: "The record lists the hospital with the buildings outside the court." }
+            - { id: shops, text: "The market shops.", feedback: "The record lists the shops among the buildings around, not inside the court." }
+          unsure: "Read the second sentence about the court again."
+          hint: "Look for the list that begins with the court."
+    - id: group
+      title: Group by purpose
+      minutes: 8
+      blocks:
+        - type: sort
+          id: purpose
+          evidence: guided
+          prompt: Before drawing, give each part a purpose group.
+          categories:
+            - { id: learn, label: "Learning" }
+            - { id: care, label: "Health and hospitality" }
+            - { id: money, label: "Travel and trade" }
+          items:
+            - { id: hadith, text: "Dar al-hadith.", category: learn, feedback: "It is a school for hadith." }
+            - { id: library, text: "Library.", category: learn, feedback: "It serves study." }
+            - { id: pharmacy, text: "Pharmacy.", category: care, feedback: "It serves health." }
+            - { id: guests, text: "House of hospitality.", category: care, feedback: "It serves guests." }
+            - { id: khan, text: "Khan.", category: money, feedback: "It lodges travellers and goods." }
+            - { id: shops, text: "Shops.", category: money, feedback: "They are for trade." }
+          hint: "Ask who would use each place and why."
+    - id: draw
+      title: Draw and limit
+      minutes: 14
+      blocks:
+        - type: text
+          text: |
+            Draw your map on paper. Write "not to scale; positions outside the court are my own arrangement" under it. Then write one sentence saying who commissioned the complex and who built it, and one sentence saying what your map cannot tell a reader, for example how many people used the hospital or what each part cost.
+        - type: teachback
+          id: note
+          prompt: Now write or say your two sentences.
+          model: |
+            Sultan Süleyman commissioned the complex and Sinan built it, according to the museum's record. My map groups the parts by purpose, but it cannot show their true positions, their sizes or how many people used them.
+          criteria:
+            - "It names the patron and the architect."
+            - "It says where the information comes from."
+            - "It states at least one thing the map cannot show."
+  product: "A labelled parts map of the Süleymaniye with a key and two sentences under it."
+  self_check:
+    - "The mosque, tombs and tomb keeper's house are inside the court."
+    - "Every part has a purpose group shown in my key."
+    - "My map says it is not to scale."
+    - "I wrote one thing the map cannot tell."
+  paper: "Everything here can be done on paper. Copy the list of parts from the first step onto slips, move them around the court you draw, then fix them and write your two sentences."
+checks:
+  a:
+    id: ih-g10.u3.ca
+    title: Check A
+    items:
+      - id: ih-g10.u3.ca.1
+        goal: ih-g10.u3.o9
+        kind: recall
+        rationale: "Recall of the uses of Topkapı from lesson 9."
+        type: choice
+        prompt: "Which list names uses of Topkapı Palace that the museum's record gives?"
+        options:
+          - { id: right, text: "A sultan's residence, a highest council, a school for officials.", correct: true, feedback: "Yes. It was a home and also held government and training." }
+          - { id: fort, text: "A sultan's residence, a public hospital, a market for the city.", feedback: "A public hospital and a city market are not in the palace record. Think of what served government." }
+          - { id: tomb, text: "A royal tomb, a highest council, a mosque for the whole town.", feedback: "The record does not present it as a tomb or a town mosque." }
+        unsure: "Think of who lived there and what work of state was done there."
+        hint: "Ask who lived there, who decided things there and who was trained there."
+      - id: ih-g10.u3.ca.2
+        goal: ih-g10.u3.o10
+        kind: meaning
+        rationale: "Meaning of complex, from lesson 10."
+        type: choice
+        prompt: "What is meant by calling the Süleymaniye a complex?"
+        options:
+          - { id: group, text: "It is a group of buildings planned around a main one.", correct: true, feedback: "Yes. The mosque stands with colleges, a hospital and other parts." }
+          - { id: hard, text: "It is a building that is hard to understand from outside.", feedback: "That is another everyday meaning of complex. Here it is about buildings belonging together." }
+          - { id: dome, text: "It is one large hall roofed by many connected domes.", feedback: "A roof shape does not make a complex. Think about the other buildings named." }
+        unsure: "Think of everything listed around the mosque."
+        hint: "Is the word about one roof, or about several things together?"
+      - id: ih-g10.u3.ca.3
+        goal: ih-g10.u3.o11
+        kind: source
+        show: "q:49:6"
+        rationale: "The course's habit of checking news, applied to two statements in the museum's record of the Selimiye (lesson 11)."
+        type: choice
+        prompt: "This course borrows from the verse shown a habit of checking before passing news on. A message says experts find no weakness at all in the Selimiye. Your notes say one encyclopaedia article calls it a final masterpiece, and another finds the mihrab recess a drawback. What do you write?"
+        options:
+          - { id: both, text: "One article praises it as a masterpiece; another names a drawback.", correct: true, feedback: "Yes. Both statements stay, each with its holder, and the message is not passed on." }
+          - { id: all, text: "Experts agree it is flawless, since it is called a masterpiece.", feedback: "Praise in one article does not remove the drawback named in another." }
+          - { id: none, text: "The praise is mistaken, since another article finds a drawback.", feedback: "A work can be praised highly and still have a weak point named. One does not cancel the other." }
+        unsure: "What does each article say, taken separately?"
+        hint: "Ask whether the message matches what your named sources report."
+      - id: ih-g10.u3.ca.4
+        goal: ih-g10.u3.o12
+        kind: apply
+        rationale: "Application of date comparison from lesson 12."
+        type: choice
+        prompt: "The Süleymaniye mosque was completed in 1557. The Sultan Ahmed Mosque was begun in 1609. Which statement follows?"
+        options:
+          - { id: after, text: "Work on the second began about half a century after the first was done.", correct: true, feedback: "Yes. 1609 is fifty-two years after 1557." }
+          - { id: copy, text: "The second was a copy of the first, made by the same architect.", feedback: "The dates say nothing about copying, and lesson 12 gave a different architect." }
+          - { id: overlap, text: "Work on the second began while the first was still being built.", feedback: "1557 comes well before 1609, so they did not overlap." }
+        unsure: "Subtract one year from the other."
+        hint: "Work out the gap, and ask what a gap in years can show."
+      - id: ih-g10.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a complex is more than a prayer hall."
+        type: choice
+        prompt: "An invented governor's foundation has a mosque, a soup kitchen and a school. A plaque calls it \"a mosque\". What is the fairest description?"
+        options:
+          - { id: full, text: "A foundation with a mosque that also offers food and teaching.", correct: true, feedback: "Yes. It names each part and keeps the mosque at the centre." }
+          - { id: only, text: "A mosque, so the other two buildings are not worth listing.", feedback: "A short name can hide parts. The kitchen and school tell you what the founder provided." }
+          - { id: not, text: "A school and kitchen, so the plaque is wrong to say mosque.", feedback: "It has a mosque. The plaque is short, not false." }
+        unsure: "What would be lost if you listed only one part?"
+        hint: "Count the parts, then ask which name leaves something out."
+  b:
+    id: ih-g10.u3.cb
+    title: Check B
+    items:
+      - id: ih-g10.u3.cb.1
+        goal: ih-g10.u3.o10
+        kind: recall
+        rationale: "Recall of the parts of the Süleymaniye."
+        type: choice
+        prompt: "Which three were all parts of the Süleymaniye complex, according to the record?"
+        options:
+          - { id: right, text: "A hospital, a library and four madrasas.", correct: true, feedback: "Yes. All three are named." }
+          - { id: wrong1, text: "A hospital, a theatre and four madrasas.", feedback: "No theatre is named. Think of places of study and care." }
+          - { id: wrong2, text: "A palace, a library and a harbour wall.", feedback: "It overlooks the harbour, but the record names no palace or harbour wall as parts." }
+        unsure: "Think of learning, health and lodging."
+        hint: "Test each of the three items in a list, not only the first."
+      - id: ih-g10.u3.cb.2
+        goal: ih-g10.u3.o11
+        kind: meaning
+        rationale: "Meaning of a judgement and its holder."
+        type: choice
+        prompt: "What is the holder of a judgement?"
+        options:
+          - { id: who, text: "The person or work whose opinion it is.", correct: true, feedback: "Yes. Naming the holder shows where the opinion comes from." }
+          - { id: owner, text: "The person who owns the building that is judged.", feedback: "Owning a building is different from giving an opinion on it." }
+          - { id: proof, text: "The measurement that proves the opinion true.", feedback: "A measurement can support a point, but it is not who holds the view." }
+        unsure: "Think of the question: who says?"
+        hint: "Ask whose view it is, not whether it is right."
+      - id: ih-g10.u3.cb.3
+        goal: ih-g10.u3.o9
+        kind: source
+        show: "q:17:36"
+        rationale: "Checking before claiming, applied to the uses of a palace."
+        type: choice
+        prompt: "This course takes from the verse a habit of checking before claiming. The record names four main courtyards but your notes do not say what happened in each. What do you write?"
+        options:
+          - { id: gap, text: "That there were four main courtyards, without assigning uses to each.", correct: true, feedback: "Yes. You keep to what you know and leave the rest open." }
+          - { id: guess, text: "That the first held the council, the second the school, and so on.", feedback: "That gives each courtyard a use your notes do not give." }
+          - { id: skip, text: "That there were no courtyards, since their uses are not in your notes.", feedback: "The courtyards are in the record. Only the detail is missing from your notes." }
+        unsure: "Which part do you know, and which part would you be making up?"
+        hint: "Separate the number you were given from anything you would have to add."
+      - id: ih-g10.u3.cb.4
+        goal: ih-g10.u3.o12
+        kind: apply
+        rationale: "Comparing patrons and dates with new pairs."
+        type: sort
+        prompt: "Match each fact to the mosque it belongs to."
+        categories:
+          - { id: sul, label: "Süleymaniye" }
+          - { id: ahm, label: "Sultan Ahmed" }
+        items:
+          - { id: p1, text: "Patron: Süleyman.", category: sul, feedback: "He commissioned the Süleymaniye." }
+          - { id: p2, text: "Patron: Ahmed I.", category: ahm, feedback: "He founded it in 1609." }
+          - { id: p3, text: "Completed in 1616.", category: ahm, feedback: "This is the later completion." }
+          - { id: p4, text: "Begun in 1550.", category: sul, feedback: "This is the earlier start." }
+          - { id: p5, text: "Architect: Sinan.", category: sul, feedback: "Sinan built the Süleymaniye." }
+          - { id: p6, text: "Architect: Mehmet Ağa.", category: ahm, feedback: "He built the later mosque." }
+        hint: "Start with the patrons' names, then place the dates."
+      - id: ih-g10.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at praise read as measured fact."
+        type: choice
+        prompt: "An invented leaflet says: \"This fountain, two metres high, is the loveliest in the town.\" Which part can a measuring rod check?"
+        options:
+          - { id: height, text: "Only that it is two metres high.", correct: true, feedback: "Yes. Loveliness is a judgement and needs a holder." }
+          - { id: both, text: "Both the height and that it is the loveliest.", feedback: "A rod measures length, not loveliness." }
+          - { id: lovely, text: "Only that it is the loveliest in town.", feedback: "That is the part a rod cannot check." }
+        unsure: "Which words would still be agreed by someone who dislikes the fountain?"
+        hint: "Ask what a tool can read off."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

@@ -1,0 +1,144 @@
+id: qr-g12.u8.l32
+unit: qr-g12.u8
+number: 32
+slug: one-more-draft
+title: One more draft
+question: What did you change, and what comes next?
+outcome:
+  id: qr-g12.u8.o4
+  can: revise a pathway, record what changed and why, and plan further study
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: revision, term: revision, plain: "going back over your work and changing it for a reason" }
+  - { id: change-note, term: change note, plain: "a short line saying what you changed and why" }
+sources: ["q:20:114", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Already finished?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Jamila, 18, has finished her pathway. Then she reads one card again and sees that she wrote a commentator's point as if it were the verse. She is tempted to leave it, because the work is "done".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Jamila do?
+        options:
+          - { id: fix, text: "Correct the card and note what she changed and why.", correct: true, feedback: "Yes. The reader gets the truth, and she keeps a record of what she learned." }
+          - { id: leave, text: "Leave it, because a finished piece should not be reopened.", feedback: "The mistake would still mislead a reader." }
+          - { id: all, text: "Throw the pathway away and begin again on a new theme.", feedback: "One card needs repair. The rest of the work still stands." }
+        unsure: "Who might be misled by that card?"
+        hint: "Think about what the next reader will believe."
+
+  - id: read
+    title: Ask for more
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's meaning, the verse tells Prophet Muhammad not to hasten with the Qur'an before its revelation to him is complete, and to say, "My Lord, increase me in knowledge."
+        applies: |
+          The verse speaks to Prophet Muhammad. Taking from it a habit of patience and asking to know more is this lesson's step.
+      - type: text
+        text: |
+          Commentators read "do not hasten" in two ways. Ibn Kathir and Ma'arif al-Qur'an: do not recite along before the revelation ends. Al-Tabari, citing early scholars: do not pass it on before its meaning is made clear to you. Al-Sa'di says eagerness showed love of knowledge.
+      - type: more
+        title: Ibn Kathir on do not hasten
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir reads it as: do not recite along before the revelation ends.
+      - type: more
+        title: Ma'arif al-Qur'an on do not hasten
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an reads it in the same way, as not reciting along before the revelation ends.
+      - type: more
+        title: Al-Tabari on do not hasten
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari reads it, from early scholars, as: do not pass it on to others before its meaning has been made clear to you.
+      - type: more
+        title: Al-Sa'di on the prayer
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di says the eagerness showed love of knowledge, so Prophet Muhammad was told to ask God for more.
+      - type: gloss
+        term: revision
+      - type: gloss
+        term: change-note
+      - type: text
+        text: |
+          **What comes next.** In Open Islamic Education, a free programme of study that gives no degree, the first-year courses QUR101 and QUR102 take this further. Any undergraduate course will expect reading with notes, references, argument and honest work. Finishing this course gives no certificate and no place anywhere.
+      - type: example
+        title: A worked change note
+        setup: "Jamila records her repair."
+        moves:
+          - { label: Changed, text: "Card 3: moved a sentence from the verse box to the commentator box." }
+          - { label: Why, text: "It was al-Sa'di's point, not the verse's." }
+          - { label: Next, text: "Check the other cards for the same slip by Sunday." }
+
+  - id: try
+    title: Which note helps?
+    minutes: 4
+    blocks:
+      - type: choice
+        id: note
+        evidence: guided
+        prompt: "Which change note would help Jamila most in a month?"
+        options:
+          - { id: clear, text: "Card 5: added the verse checked; the reader could not find it.", correct: true, feedback: "Yes. It says where, what and why." }
+          - { id: vague, text: "Improved several parts of the pathway so that it is much better.", feedback: "It does not say what changed, so it cannot be checked." }
+          - { id: none, text: "No note needed, since the newest copy shows how it looks now.", feedback: "The newest copy does not show what changed or why." }
+        unsure: "Which one could you act on later?"
+        hint: "Look for where, what and why."
+
+  - id: repair
+    title: Plan the next weeks
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I have finished, so there is nothing to learn" is a mistake. Read the whole pathway once more as a stranger would. Are verse, commentator and your own words still apart? Then write one open question, one thing to read next, and a day each week for reading it. Keep the plan small. Check claims you take from an AI assistant against the source, and say how you used it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "After a friend's comment, Anas changes the order of two stops. What should he record?"
+        options:
+          - { id: both, text: "The new order, the reason, and that a friend raised it.", correct: true, feedback: "Yes. It records the change honestly, including where the idea came from." }
+          - { id: mine, text: "The new order, written as if he had planned it that way.", feedback: "That hides the help and the change." }
+          - { id: only, text: "Only the friend's comment, leaving the old order in place.", feedback: "He did change the order, so the record should say so." }
+        reason:
+          prompt: Why record it this way?
+          options:
+            - { id: trace, text: "A reader can see how and why the work developed.", correct: true, feedback: "Yes. It is also fair to the friend." }
+            - { id: long, text: "A longer record is always a better piece of work.", feedback: "Length is not the aim." }
+            - { id: blame, text: "The friend then answers for any fault in the order.", feedback: "Anas chose to make the change. It is his work." }
+        unsure: "What happened, step by step?"
+        hint: "Ask who suggested, who decided and why."
+        retry:
+          prompt: "Another one. Halima's open question is one that her reading has not settled. What should her last page say?"
+          options:
+            - { id: open, text: "State the question, what she read, and that it stays open.", correct: true, feedback: "Yes. An honest open question is a good ending and a next step." }
+            - { id: force, text: "Give an answer anyway, so that the pathway feels complete.", feedback: "That claims more than her reading shows." }
+            - { id: cut, text: "Remove the question, so that no reader notices the gap.", feedback: "The gap is useful for a reader to know." }
+
+recall:
+  - { id: qr-g12.u8.l32.r1, q: "What are the two readings of \"do not hasten\" in 20:114 given here?", a: "Do not recite along before the revelation ends (Ibn Kathir, Ma'arif al-Qur'an); do not pass it on before its meaning is clear to you (al-Tabari)." }
+  - { id: qr-g12.u8.l32.r2, q: "What three things does a change note say?", a: "Where the change was made, what changed and why." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take one card you made. Change one thing for a reason and write a change note under it: where, what, why. Then write one open question and a small four-week plan with one reading day a week.

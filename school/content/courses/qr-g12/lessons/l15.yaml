@@ -1,0 +1,179 @@
+id: qr-g12.u4.l15
+unit: qr-g12.u4
+number: 15
+slug: justice-and-goodness
+title: The debt and the extra
+question: How are justice and goodness different?
+outcome:
+  id: qr-g12.u4.o3
+  can: explain adl and ihsan from named commentators and read 60:8 with them
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms: []
+sources:
+- q:16:90
+- q:60:8
+
+
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-al-saadi
+- w:maarif-al-quran
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Jana, 18, borrowed notes from a classmate. She returns them on time. Then she notices a gap in them, fills
+      it neatly and tells her classmate.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is filling the gap the same kind of act as returning the notes?
+    options:
+    - id: two
+      text: No. One is owed; the other goes beyond.
+      correct: true
+      feedback: Hold that idea and compare it with what commentators say.
+    - id: same
+      text: Yes. Both are simply what was owed.
+      feedback: Was Jana asked to fill the gap? Read on.
+    - id: less
+      text: No. Only the return has any worth.
+      feedback: Going further is not worthless. The verse names more than one thing.
+    unsure: Ask which act her classmate could fairly demand.
+    hint: 'Test each act: could it be claimed as a right?'
+- id: read
+  title: Read the verses
+  minutes: 9
+  blocks:
+  - type: source
+    ref: q:16:90
+    teach_heading: The first verse
+    teach: Allah commands justice and kindness, and giving to relatives, and forbids lewdness, abomination and wickedness.
+      He advises you so that you may take heed.
+    applies: It names what is commanded and what is forbidden. This lesson stays with the first two words, justice
+      and kindness.
+  - type: text
+    text: |-
+      The Arabic words for justice and kindness are *adl* and *ihsan*. Al-Sa'di explains adl as giving every right in full, a duty. Ihsan goes beyond, with wealth, body or knowledge, even toward animals. Ma'arif says adl is literally making equal, and ihsan is doing a thing well and treating others kindly.
+
+      Al-Tabari reports another reading from Ibn Abbas: adl is the testimony of faith and ihsan is performing duties. Al-Qurtubi questions it and records others.
+  - type: source
+    ref: q:60:8
+    teach_heading: The second verse
+    teach: Allah does not forbid you to show kindness and deal justly with those who did not fight you over religion
+      or drive you from your homes. Allah loves those who deal justly.
+    applies: It gives a condition first and then a permission. Keep both when you restate it.
+  - type: more
+    title: How 60:8 is read
+    text: Al-Sa'di says believers felt uneasy about ties with relatives who did not share their faith. Al-Tabari
+      and al-Qurtubi report that Asma bint Abi Bakr asked about a visit from her mother; al-Qurtubi adds that the report is in al-Bukhari and Muslim; Asma narrates that the answer was to keep the tie (Sahih al-Bukhari 2620). Al-Tabari prefers that the verse covers all, of any religion, who did not fight the believers over religion or drive them from their homes; others limit it, for example Mujahid to believers who had not emigrated.
+    source: w:tafsir-al-tabari
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 16:90, 60:8. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1957), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 16:90, 60:8. The course read it
+      online on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+  - type: more
+    title: 'Reference: Ma''arif al-Qur''an'
+    text: Muhammad Shafi (died 1976), Ma'arif al-Qur'an, in English, on Qur'an 16:90, 60:8. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:maarif-al-quran
+- id: try
+  title: Sort owed and beyond
+  minutes: 4
+  blocks:
+  - type: sort
+    id: owed
+    evidence: guided
+    prompt: Using al-Sa'di's explanation, sort each made-up act.
+    categories:
+    - id: adl
+      label: A right given in full
+    - id: ihsan
+      label: Going beyond
+    items:
+    - id: pay
+      text: Returning a borrowed book when promised
+      category: adl
+      feedback: The owner has a right to it.
+    - id: teach
+      text: Spending a free hour helping someone revise, unasked
+      category: ihsan
+      feedback: It gives more than is due, with knowledge.
+    - id: share
+      text: Giving a partner the credit for the part they did
+      category: adl
+      feedback: The credit is theirs by right.
+    - id: note
+      text: Adding a kind note to a returned book
+      category: ihsan
+      feedback: Nobody could claim it as due.
+    hint: 'Ask: could the other person claim this as a right?'
+  - type: text
+    text: 'A right can be claimed. Kindness beyond it cannot, though it may be hoped for. The line is not always
+      sharp: Ma''arif also describes ihsan as doing a thing well, and a duty can be done well or badly.'
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Jana compares two readings of 60:8.
+    moves:
+    - label: Ma'arif
+      text: Justice is owed to all, so the point of the verse here is the added kindness.
+    - label: Al-Tabari
+      text: The verse reaches all who did not fight the believers over religion or drive them from their homes, whatever their religion.
+    - label: Her comment
+      text: '"I can be kind to a neighbour of another faith." That is her application.'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Omar says, "Kindness is extra, so I may skip justice if I am generous." What is wrong, on al-Sa'di's
+      account?
+    options:
+    - id: first
+      text: Justice is a duty; going beyond does not replace it.
+      correct: true
+      feedback: Yes. Ihsan goes past what is owed, so what is owed comes first.
+    - id: none
+      text: Nothing is wrong, as ihsan is the higher of the two.
+      feedback: Going beyond a duty is not a way of dropping it.
+    - id: same
+      text: They are one word, so he has already done both.
+      feedback: The explanation gives them different meanings.
+    unsure: 'What does beyond mean: instead of, or in addition to?'
+    hint: Ask what a word like beyond assumes.
+    retry:
+      prompt: Another one. Lama buys a treat for a friend but keeps money she owes him. What is fair to say?
+      options:
+      - id: owe
+        text: The treat is kind, but the debt is still his right.
+        correct: true
+        feedback: Yes. The gift does not pay the debt unless he agrees it does.
+      - id: even
+        text: The treat cancels the debt because it was generous.
+        feedback: A right is not cancelled by the giver's own choice to give something else.
+      - id: bad
+        text: The treat was wrong because it was not owed to him.
+        feedback: Giving more than is due is not wrong in itself.
+recall:
+- id: qr-g12.u4.l15.r1
+  q: How does al-Sa'di tell adl from ihsan?
+  a: Adl is giving every right in full; ihsan goes beyond that.
+- id: qr-g12.u4.l15.r2
+  q: What does 60:8 not forbid?
+  a: Kindness and just dealing toward those who did not fight you over religion or drive you out.
+paper:
+  title: Without a screen
+  text: Choose a made-up day in a household. Write three acts that give a right and three that go beyond. Under
+    one of them, note which commentator's wording you used.

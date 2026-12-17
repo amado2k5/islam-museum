@@ -1,0 +1,145 @@
+id: qr-g12.u1.l4
+unit: qr-g12.u1
+number: 4
+slug: what-the-page-leaves-out
+title: What the page leaves out
+question: "What can a theme study not show?"
+outcome:
+  id: qr-g12.u1.o4
+  can: name what translation, selection and context leave open in your own theme study
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: translation, term: translation, plain: "the meaning of a text put into another language by a translator, who makes choices" }
+  - { id: limit, term: limit, plain: "something your study cannot show, said openly" }
+sources: ["q:17:36", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: A confident ending
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kofi has gathered three verses about speech. He plans to end his talk like this: "So now you know the whole of what the Qur'an teaches about speaking." He used one English translation and read no verse with its neighbours.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which change would most improve his ending?
+        options:
+          - { id: scope, text: "Say what he read, how he chose, and what he did not look at.", correct: true, feedback: "Yes. Listeners can then judge how far his points reach." }
+          - { id: louder, text: "Repeat the ending twice, slowly, so that all his listeners remember it well.", feedback: "Repeating a claim that is too large does not make it smaller." }
+          - { id: drop, text: "Give up the theme, since no short study can say anything.", feedback: "A small study can say true things, if it says how small it is." }
+        unsure: "What would a careful listener need to know before believing him?"
+        hint: "Compare the size of his claim with the size of his reading."
+
+  - id: read
+    title: A verse about claiming to know
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          The verse says not to follow what you have no knowledge of, and that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          It does not speak about theme studies. This lesson takes its concern with knowing into the way you report your reading.
+      - type: text
+        text: |
+          Qatada, as reported by al-Tabari, al-Qurtubi and Ibn Kathir, explains the verse as this: do not claim to have seen, heard or known what you have not. Al-Sa'di takes it as a call to check everything you say and do.
+
+          A theme study has three limits worth saying aloud. *Translation*: Pickthall's English is one translator's meaning, not the Arabic itself. *Selection*: the verses you gathered are not all the verses. *Context*: a line read alone may lose what stands around it.
+      - type: gloss
+        term: translation
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          Look at "(O man)" in the translation. Brackets like these usually mark help that the translator has added, so do not build a point on them.
+      - type: text
+        text: |
+          Does this mean you may say nothing until you know everything? No. A limited claim can be made with confidence if it is exactly as wide as what you read. 'In these two verses I found this' can be checked. 'The Qur'an says, in all its parts' cannot be checked from two verses. The strongest reply to a theme study is often a verse it left out, so look for one that would change your point before you present it.
+      - type: figure
+        asset: qr-g12-u1-theme-map
+      - type: more
+        title: "A root sense"
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi and al-Tabari record that the root sense of the word is to slander. Reports speak of saying what you do not know, accusing others or false testimony, and they judge these close.
+      - type: more
+        title: "Al-Tabari and the reports"
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari passes on Qatada's explanation: do not claim to have seen, heard or known what you have not.
+      - type: more
+        title: "Hearing, sight, heart"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir notes that the hearing, the sight and the heart will be asked about.
+      - type: example
+        title: A worked example
+        setup: "Kofi writes a limits note under his theme."
+        moves:
+          - { label: Translation, text: "I read one English meaning, Pickthall's of 1930." }
+          - { label: Selection, text: "I chose three verses; there may be others." }
+          - { label: Context, text: "I have not yet read the verses around them, so my point is provisional." }
+      - type: more
+        title: How strict is knowing?
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an, explaining this verse, separates basic religious beliefs, which need full certainty, from subsidiary practical rulings, where strong likelihood is enough. It is not speaking about student research. This lesson's own step is that a learner should say how sure they are.
+
+  - id: try
+    title: Match the limit
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-limits
+        evidence: guided
+        prompt: "Which limit does each problem show?"
+        categories:
+          - { id: tr, label: Translation }
+          - { id: sel, label: Selection }
+          - { id: con, label: Context }
+        items:
+          - { id: word, text: "A point rests on one English word that another translator might render differently.", category: tr, feedback: "The point depends on a translator's choice." }
+          - { id: only, text: "Only the verses that agree with the speaker were gathered.", category: sel, feedback: "What was left out changes the picture." }
+          - { id: line, text: "Half a verse is used without the words before it.", category: con, feedback: "The surroundings were not read." }
+          - { id: few, text: "Two verses are presented as everything on the subject.", category: sel, feedback: "A few chosen verses are not the whole." }
+        hint: "Ask what would have to be checked to repair each one."
+      - type: more
+        title: "Check what you say and do"
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di takes the verse as a call to verify everything you say and do.
+
+  - id: transfer
+    title: A new claim
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Mei studied two verses on knowledge in English. Which closing line says only what she can support?"
+        options:
+          - { id: fair, text: "In these two verses, in one translation, I found a call to take care over knowing.", correct: true, feedback: "Yes. It names the verses, the translation and her own finding." }
+          - { id: whole, text: "The Qur'an's teaching on knowledge is simply that people should take care.", feedback: "Two verses in one translation cannot support a claim about the whole teaching." }
+          - { id: arabic, text: "The exact Arabic wording of both verses proves that care over knowing is their main point.", feedback: "She read English, so she has no ground for a claim about the Arabic wording." }
+        unsure: "What did she read, and in what language?"
+        hint: "Check each line for claims about more verses or another language than she read."
+        retry:
+          prompt: "Another one. Omar says, \"I found no verse on this in my list, so there is none.\" What is the best reply?"
+          options:
+            - { id: list, text: "Your list shows what you gathered, not all that there is.", correct: true, feedback: "Yes. Not finding something in a selection says little about what lies outside it." }
+            - { id: agree, text: "If you looked carefully at your list, that settles the question.", feedback: "Careful reading of a list cannot reach verses that are not on it." }
+            - { id: trans, text: "Use a different translation and your list will then be complete.", feedback: "Another translation changes wording, not which verses you picked." }
+
+recall:
+  - { id: qr-g12.u1.l4.r1, q: "What are the three limits of a theme study named here?", a: "Translation, selection and context." }
+  - { id: qr-g12.u1.l4.r2, q: "What explanation of 17:36 do the commentators report from Qatada?", a: "Do not claim to have seen, heard or known what you have not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Under a theme of your own, write three short lines beginning: In translation, In my choice, In context. Each says one thing your study cannot yet show.

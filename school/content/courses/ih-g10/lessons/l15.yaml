@@ -1,0 +1,133 @@
+id: ih-g10.u4.l15
+unit: ih-g10.u4
+number: 15
+slug: ali-qapu-in-stages
+title: One gate, more than one date
+question: How was Ali Qapu built in stages?
+outcome:
+  id: ih-g10.u4.o15
+  can: order the stages of Ali Qapu and give the evidence and the certainty for each
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: stage, term: stage, plain: "one part of building work, done at its own time" }
+  - { id: talar, term: talar, plain: "here, an open porch with a roof on columns, high up on the building" }
+  - { id: restoration, term: restoration, plain: "repair work that brings an old building back to better condition" }
+sources: ["w:museum-records", "w:iranica-ali-qapu"]
+
+steps:
+  - id: open
+    title: When was it built?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Dana, an invented student, is asked for "the date" of Ali Qapu, the tall building on the west side of Isfahan's great square. She wants to write a single year.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make one year the wrong answer?
+        options:
+          - { id: parts, text: "Parts of the building may have been added at different times.", correct: true, feedback: "Keep this in mind while you read how the building grew." }
+          - { id: old, text: "Old buildings can never be dated at all, not even roughly.", feedback: "Many can be dated with care. Read what the record says about this one." }
+          - { id: name, text: "A building with a name has a date already inside the name.", feedback: "A name may come later than the building. Watch for that below." }
+        unsure: "Think of a house that gained an extra room. Which year is the house?"
+        hint: "Think about whether all parts of a building must be the same age."
+
+  - id: read
+    title: Read the record
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: stage
+      - type: gloss
+        term: restoration
+      - type: text
+        text: |
+          Ali Qapu is five storeys high. Its name, which means lofty gateway, belongs to the passage through its centre that led to the Safavid palaces. The upper levels served for royal receptions and entertainments.
+
+          The museum's record cites an entry in the Encyclopaedia Iranica. It says *restoration* work showed that the building grew in stages. The central square block of five storeys is the earliest part, and it *probably* dates from the reign of Shah Abbas I, who died in 1629.
+      - type: gloss
+        term: talar
+      - type: text
+        text: |
+          The Encyclopaedia Iranica article says it seems likely that the *talar* and the structure under it date from 1643-44, under Shah Abbas II, and that a cistern to feed a fountain on the talar was probably added then. The traveller Chardin described an entertainment he watched from a seat on the talar on 16 July 1672.
+
+          Even the name may have become common only after the gateway and talar were added. Earlier travellers simply called it the king's palace or the king's door.
+
+          So one building can hold the choices of more than one ruler. Say which ruler belongs to which stage, and keep the record's careful words. This also shows why a single year on a sign can mislead a reader.
+      - type: figure
+        asset: ih-g10-u4-stages
+      - type: more
+        title: Where this comes from
+        text: "These points are from the museum's record of Ali Qapu, which cites the entry Ali Qapu by P. P. Soucek in Encyclopaedia Iranica. The museum's record is a draft."
+        source: "w:museum-records"
+      - type: more
+        title: The talar and the cistern
+        source: "w:iranica-ali-qapu"
+        text: "Their likely date follows the Encyclopaedia Iranica article itself, read by the AI that wrote this course. No historian has checked the restatement."
+      - type: example
+        title: A worked example
+        setup: "Write a certainty label for the central block."
+        moves:
+          - { label: Claim, text: "The central block dates from the reign of Abbas I." }
+          - { label: Certainty word in the record, text: "Probably." }
+          - { label: Sentence, text: "Restoration showed the central block is the earliest part; it probably dates from Abbas I's reign." }
+
+  - id: try
+    title: Put the stages in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: stages
+        evidence: guided
+        prompt: Put these in order, earliest first. Use the reign and the years in the lesson.
+        items:
+          - { id: block, text: "The central five-storey block, probably from the reign of Abbas I." }
+          - { id: talar, text: "The talar is added under Abbas II (probably 1643-44)." }
+          - { id: chardin, text: "Chardin watches an entertainment from the talar (1672)." }
+        orders:
+          - [block, talar, chardin]
+        why: "The record calls the central block the earliest part. The talar was probably added in 1643-44, and Chardin sat on it in 1672, so it was there by then."
+        hint: "A person cannot sit on a porch before it is added."
+      - type: choice
+        id: certain
+        evidence: guided
+        prompt: Which statement does the lesson give without the word probably?
+        options:
+          - { id: seen, text: "That Chardin watched from the talar on 16 July 1672.", correct: true, feedback: "Yes. It is given as a dated event that he described." }
+          - { id: block, text: "That the central block is from the reign of Abbas I.", feedback: "The record says probably. Keep that word." }
+          - { id: added, text: "That the talar was added in 1643-44 under Abbas II.", feedback: "The lesson says probably for this year too." }
+        unsure: "Look for the word probably beside each claim."
+        hint: "Which claim came with no careful word?"
+
+  - id: transfer
+    title: A new building in parts
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented study says a hall's main room is probably from about 1500, and its porch was added in 1540. Which label is best?"
+        options:
+          - { id: two, text: "Main room probably about 1500; porch added 1540.", correct: true, feedback: "Yes. Both stages and the doubt about the first are kept." }
+          - { id: one, text: "The hall was built in 1540, when the porch was finished.", feedback: "That gives the main room the porch's date." }
+          - { id: sure, text: "Main room built in 1500 exactly; porch added 1540.", feedback: "The study said probably and about. The label has removed both." }
+        unsure: "How many stages are there, and which date has doubt?"
+        hint: "Keep both parts, and keep any careful words."
+        retry:
+          prompt: "Another one. An invented note says a tower's base is older than its top, and only the top is dated, to 1610. What can you say about the base?"
+          options:
+            - { id: before, text: "It is older than the top, and its own year is not given.", correct: true, feedback: "Yes. You know the order but not the year." }
+            - { id: same, text: "It dates from 1610, like the top of the same tower.", feedback: "The note says the base is older, so it does not share that date." }
+            - { id: century, text: "It was built one hundred years before the top, in 1510.", feedback: "The note gives no gap in years. That number is invented." }
+
+recall:
+  - { id: ih-g10.u4.l15.r1, q: "Which part of Ali Qapu is the earliest, and how sure is its date?", a: "The central five-storey square block. It probably dates from the reign of Shah Abbas I." }
+  - { id: ih-g10.u4.l15.r2, q: "What was probably added in 1643-44, and under whom?", a: "The talar and the structure under it, with a cistern for its fountain, under Shah Abbas II." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a tall box and label it "central block, probably reign of Abbas I". Beside it add a porch on columns and label it "talar, probably added 1643-44, Abbas II". Below, draw a small line with 1672 and write "Chardin watched from the talar". Add "Not to scale; the shape is a sketch."

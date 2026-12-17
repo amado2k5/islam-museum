@@ -1,0 +1,142 @@
+id: qr-g12.u7.l27
+unit: qr-g12.u7
+number: 27
+slug: six-weeks-one-passage
+title: Six weeks, one passage
+question: How do you practise a passage over weeks?
+outcome:
+  id: qr-g12.u7.o3
+  can: make a practice plan with short sessions and review days, and adjust it honestly
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: review-day, term: review day, plain: "a planned day for going back over earlier work instead of adding new work" }
+  - { id: session, term: session, plain: "one sitting of practice" }
+sources: ["q:31:19", "q:96:1-5", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: One long evening
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaynab has a passage she would like to hold on to. She plans one long evening on it, once, and nothing after that. Her week is busy, and the following weeks are busier.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which change to her plan is most likely to keep the passage with her?
+        options:
+          - { id: spread, text: "Short sessions on many days, some for review.", correct: true, feedback: "Yes. Returning to the passage shows her what has stayed and what has not." }
+          - { id: longer, text: "An even longer evening, so that it is finished in one go.", feedback: "A single sitting gives no chance to find out later what has slipped." }
+          - { id: new, text: "A new passage each day, so that practice never gets dull.", feedback: "Then there is no time to return to the first one." }
+        unsure: "How would she know in two weeks whether she still has it?"
+        hint: "Think about what happens after the first evening in each plan."
+
+  - id: read
+    title: Plan the weeks
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:31:19"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's meaning, this verse says to be modest in bearing and to subdue the voice, and that the harshest of voices is the donkey's. It comes at the end of Luqman's counsel to his son.
+        applies: |
+          The verse is not a rule about practising recitation. It is a short passage you might plan around, and a reminder that practice need not be a show.
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: A longer passage
+        teach: |
+          In Pickthall's meaning, these five verses say to read in the name of the Lord who creates, and speak of the Lord teaching by the pen what the human being did not know.
+        applies: |
+          Daud, below, plans these verses and 31:19 side by side.
+      - type: more
+        title: What two commentators note
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains the walking as neither sluggish nor hurried, and lowering the voice as not raising it beyond need.
+      - type: more
+        title: Al-Qurtubi on this verse
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi also explains the walking as neither sluggish nor hurried, and lowering the voice as not raising it beyond need.
+      - type: gloss
+        term: session
+      - type: gloss
+        term: review-day
+      - type: text
+        text: |
+          A plan has a **passage**, **short sessions** on named days, **review days**, and a **check**: when a qualified person may hear you. Begin with less than you think you can do. If a week goes wrong, move the dates. Do not record sessions that did not happen.
+      - type: example
+        title: A worked example
+        setup: "Daud plans 96:1-5 and 31:19 over three weeks."
+        moves:
+          - { label: Week 1, text: "96:1-5 on Sunday, Tuesday and Thursday." }
+          - { label: Week 2, text: "31:19 on two days; go back to 96:1-5 on Friday." }
+          - { label: Week 3, text: "Review both. Ask a teacher to listen." }
+          - { label: If a day is lost, text: "Note it, and use Saturday, which he kept free." }
+
+  - id: try
+    title: Put the plan in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-plan
+        evidence: guided
+        prompt: "Put these steps of Rahma's plan in a sensible order."
+        items:
+          - { id: choose, text: "Choose a short passage and write its surah and verses." }
+          - { id: days, text: "Mark session days, review days and one spare day." }
+          - { id: practise, text: "Practise, writing a dated entry after each session." }
+          - { id: adjust, text: "Read the entries and move dates or shrink the plan." }
+        orders:
+          - [choose, days, practise, adjust]
+        why: "A passage comes first, then days, then practice with entries. The entries are what the adjustment is based on."
+        hint: "What does each step need from the one before it?"
+
+  - id: repair
+    title: A missed week
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I missed a week, so the plan has failed" is a common mistake. A plan is a tool you may change. Start again with a review day, see what has stayed, and set smaller sessions. Studying alone, this is the skill that matters: look at what happened, then plan the next step.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Bilal has planned five sessions a week and has managed two each week for a month. What is the best change?"
+        options:
+          - { id: fit, text: "Plan two or three sessions, and keep one day for review.", correct: true, feedback: "Yes. It matches what his entries show and still protects going back." }
+          - { id: push, text: "Keep five sessions, and add longer ones to catch up.", feedback: "A month of entries says five does not fit. Adding more makes the gap larger." }
+          - { id: stop, text: "Drop planning, and practise whenever he happens to think of it.", feedback: "Then there are no review days and nothing to compare." }
+        reason:
+          prompt: What should his change rest on?
+          options:
+            - { id: entries, text: "What the dated entries show he has really done.", correct: true, feedback: "Yes. That is evidence about his own weeks." }
+            - { id: hope, text: "What he very much hopes next month will be like.", feedback: "Hope is welcome, but it is not evidence about his time." }
+            - { id: others, text: "What a keen friend says they manage each week.", feedback: "A friend's week is not Bilal's week." }
+        unsure: "What do four weeks of entries tell him?"
+        hint: "Compare the plan with the record."
+        retry:
+          prompt: "Another one. Safiya finds on a review day that she has lost most of last week's verses. What now?"
+          options:
+            - { id: back, text: "Go back to them before adding new ones, and note this.", correct: true, feedback: "Yes. The review day did its work by showing her." }
+            - { id: on, text: "Add the next verses and hope that the old ones return.", feedback: "That leaves the gap and adds to the load." }
+            - { id: hide, text: "Leave the review out of her record to keep it encouraging.", feedback: "Then her next plan is built on a false picture." }
+
+recall:
+  - { id: qr-g12.u7.l27.r1, q: "What four things does a practice plan have in this lesson?", a: "A passage, short sessions on named days, review days, and a time when a qualified person may hear you." }
+  - { id: qr-g12.u7.l27.r2, q: "What should you do after a missed week?", a: "Note it, start with a review, and change the dates or the size of the plan." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a grid of three weeks. Mark session days with S, review days with R and one spare day with a circle each week. Write the passage above the grid. Cross out one session as if it were missed, and draw an arrow to show where it goes.

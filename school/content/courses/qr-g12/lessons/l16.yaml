@@ -1,0 +1,173 @@
+id: qr-g12.u4.l16
+unit: qr-g12.u4
+number: 16
+slug: the-balance
+title: The measure and the scale
+question: What does a balance teach?
+outcome:
+  id: qr-g12.u4.o4
+  can: report two readings of the balance in 55:7-9 and say what each includes
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms: []
+sources:
+- q:55:7-9
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-abridged
+- w:tafsir-al-saadi
+- w:maarif-al-quran
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: At a society sale, Adam, 17, weighs out bags of dates on a kitchen scale. Later he reads a passage that
+      speaks of the measure and asks, "Is this only about shop scales?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the measure in this passage include?
+    options:
+    - id: wide
+      text: Scales, and fairness more widely.
+      correct: true
+      feedback: You will find readers who take it widely, and others who stress the scale.
+    - id: shop
+      text: Shop scales, and certainly nothing else.
+      feedback: Some do speak of a literal scale. Is that the only reading?
+    - id: sky
+      text: Only the distances between stars and planets.
+      feedback: The sky is mentioned, but the next verses speak of observing the measure.
+    unsure: Think of what you can weigh, and what you can only judge.
+    hint: Ask what people are told to do with the measure.
+- id: read
+  title: Read the passage
+  minutes: 8
+  blocks:
+  - type: source
+    ref: q:55:7-9
+    teach_heading: What the verse says
+    teach: Allah raised the sky and set the measure, so that you do not exceed the measure. Observe the measure
+      strictly and do not fall short of it.
+    applies: The key word is *mizan*, balance. Pickthall renders it measure. The passage goes from the sky to the
+      measure and then to what people do with it.
+  - type: figure
+    asset: qr-g12-u4-balance
+  - type: text
+    text: |-
+      Al-Tabari, from Mujahid, and Ibn Kathir explain the balance as justice. Al-Sa'di says it is justice in words and deeds, including scales and measures.
+
+      Al-Qurtubi records other views too: the literal weighing scale (from al-Hasan, Qatadah and al-Dahhak), the Qur'an, or the scale of the hereafter. On verse 8 he says that if the balance means justice, exceeding it is oppression; if a scale, short weighing.
+  - type: text
+    text: 'Al-Tabari, on verse 8, says not to wrong or cheat in weighing, and passes on a saying from Qatadah: be
+      just, as you want justice done to you. Ma''arif explains that the balance is mentioned here because what follows
+      stresses fairness. Ibn Kathir adds that the heavens and earth were made in justice and truth.'
+  - type: more
+    title: Why limits are given
+    text: Al-Sa'di says the balance was given so that limits are not left to each person's own opinion, which would
+      bring disorder.
+    source: w:tafsir-al-saadi
+  - type: more
+    title: 'Reference: al-Tabari'
+    text: Al-Tabari (died 310 AH), his commentary, in Arabic, on Qur'an 55:7-9. The course read it online on 16
+      December 2026 and restates it without quoting.
+    source: w:tafsir-al-tabari
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 55:7-9. The course read it online on 16
+      December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: Ibn Kathir'
+    text: Ibn Kathir (died 774 AH), the abridged English edition of his commentary, on Qur'an 55:7-9. The course
+      read it online on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: more
+    title: 'Reference: Ma''arif al-Qur''an'
+    text: Muhammad Shafi (died 1976), Ma'arif al-Qur'an, in English, on Qur'an 55:7-9. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:maarif-al-quran
+- id: try
+  title: Match the readings
+  minutes: 5
+  blocks:
+  - type: choice
+    id: both
+    evidence: guided
+    prompt: Which note fairly reports two readings?
+    options:
+    - id: two
+      text: Some read justice; al-Qurtubi also records a scale.
+      correct: true
+      feedback: Yes. It gives each reading and names where it comes from.
+    - id: one
+      text: Everyone reads only a literal scale in a market.
+      feedback: Several read it as justice.
+    - id: mix
+      text: The verse itself says it means the scale of the hereafter.
+      feedback: That is a view al-Qurtubi records, not words of the verse.
+    unsure: Which note says whose view is whose?
+    hint: Check each note for names and for claims about everyone.
+  - type: text
+    text: 'Verse 9 has two sides: Ma''arif says to give fair weight and not to cheat. Al-Qurtubi records a further
+      reading: do not reduce your own balance of good deeds at the Resurrection. The other readings met here keep
+      it to weighing and dealings.'
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Adam writes three lines.
+    moves:
+    - label: Scale
+      text: He fills each bag to the weight written on it.
+    - label: Wider
+      text: On al-Sa'di's reading, he also describes the dates truthfully.
+    - label: Label
+      text: The sale and the bags are his application, not the verse's words.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Sara counts her team's points generously and the other team's strictly. Which reading of the balance
+      speaks most plainly to this?
+    options:
+    - id: justice
+      text: The balance as justice in words and deeds.
+      correct: true
+      feedback: Yes. It reaches judging and counting, not only goods on a scale.
+    - id: sky
+      text: The balance as the height at which the sky was set.
+      feedback: The raising of the sky is mentioned beside the measure, not as its meaning.
+    - id: goods
+      text: Only the market scale, so points do not count here.
+      feedback: On the narrow reading it may seem so, but other readings reach further, and they are named above.
+    unsure: Is anything being weighed on a scale here? What kind of fairness is at stake?
+    hint: Ask which reading covers acts with no physical scale.
+    retry:
+      prompt: Another one. A seller presses a thumb on the pan while weighing. Which readings speak to it?
+      options:
+      - id: all
+        text: Both the literal scale and justice more widely.
+        correct: true
+        feedback: Yes. Cheating at a scale falls under either.
+      - id: lit
+        text: Neither, since verses never concern daily trade.
+        feedback: Commentators here do speak of weighing.
+      - id: fig
+        text: Only the scale of the hereafter, not this one.
+        feedback: That is one recorded view; others speak of weighing now.
+recall:
+- id: qr-g12.u4.l16.r1
+  q: How does al-Sa'di explain the balance?
+  a: Justice in words and deeds, including scales and measures.
+- id: qr-g12.u4.l16.r2
+  q: Name two other views al-Qurtubi records.
+  a: 'Any two of: the literal weighing scale, the Qur''an, the scale of the hereafter.'
+paper:
+  title: Without a screen
+  text: Draw a balance with two pans. On one side write what it means to overstep, on the other what it means to
+    fall short, each with a made-up example. Below, name two readings of the word balance.

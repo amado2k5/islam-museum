@@ -1,0 +1,154 @@
+id: qr-g12.u6.l23
+unit: qr-g12.u6
+number: 23
+slug: a-summary-both-accept
+title: Both would agree
+question: What would a fair summary say?
+outcome:
+  id: qr-g12.u6.o3
+  can: write a summary of two readings that the holder of each could accept
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: fair, term: fair summary, plain: "a short account that each side would recognise as its own view" }
+  - { id: scope, term: scope, plain: "whom or what a statement covers" }
+sources: ["q:14:24-25", "q:60:8", "h:bukhari-2620", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq, a fictional student, sums up a difference in one line: "Some read it sensibly, and others force it to say less." He thinks this is balanced because it names two sides.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Would the second side accept his line?
+        options:
+          - { id: no, text: "No. The line judges them before saying what they hold.", correct: true, feedback: "Yes. Words like sensibly and force carry a verdict. Their view itself is missing." }
+          - { id: yes, text: "Yes. It mentions them, which is all that fairness asks of him.", feedback: "Being mentioned is not the same as being described." }
+          - { id: short, text: "Yes. It is short, so there is little in it to object to.", feedback: "A few words are enough to slip in a judgement." }
+        unsure: "Imagine you hold the second view. How does the line describe you?"
+        hint: "Look for words that praise or blame."
+
+  - id: read
+    title: Read two differences
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:14:24-25"
+        teach_heading: The good tree
+        teach: |
+          These verses compare a good word to a good tree, its root firm and its branches reaching into heaven, giving fruit at every season by its Lord's permission. God makes such comparisons so that people reflect.
+        applies: |
+          The words shown do not say which tree is meant, or which saying is the good word. Both points come from the commentaries, so both need a name.
+      - type: text
+        text: |
+          Which tree? Al-Tabari prefers the date palm to a tree in Paradise, because of a report he holds sound, and al-Sa'di takes it as the palm. What does it stand for? Al-Tabari and al-Qurtubi also pass on that it pictures the believer, which can go with the palm.
+      - type: source
+        ref: "q:60:8"
+        teach_heading: Kindness and justice
+        teach: |
+          This verse says that God does not forbid showing kindness and dealing justly with those who did not fight the believers over religion or drive them from their homes. God loves those who act justly.
+        applies: |
+          Read who is described before reading the commentators. The question below is how far that description reaches.
+      - type: gloss
+        term: scope
+      - type: text
+        text: |
+          On scope, al-Tabari prefers that it covers all such people, of any religion. Al-Qurtubi records limits with their holders: al-Hasan, allies and those with an unbroken agreement; Mujahid, believers who had not emigrated. He reports a women-and-children reading from some commentators, unnamed, and says most hold that the verse still applies.
+      - type: gloss
+        term: fair
+      - type: more
+        title: "Al-Tabari's reason"
+        source: "w:tafsir-al-tabari"
+        text: "On 14:25, al-Tabari prefers morning, evening and every hour, because the believer's good words and deeds rise daily."
+      - type: more
+        title: "Al-Sa'di on the parable"
+        source: "w:tafsir-al-saadi"
+        text: "Al-Sa'di draws out that faith rooted in the heart bears good words, deeds and manners that benefit the believer and others."
+      - type: more
+        title: "A report al-Qurtubi gives on 60:8"
+        source: "w:tafsir-al-qurtubi"
+        text: "Al-Qurtubi, like al-Tabari, reports that Asma bint Abi Bakr asked about her visiting mother, who was not a Muslim. He says al-Bukhari and Muslim record that she was told to keep the tie. In al-Bukhari it is report 2620, narrated by Asma."
+      - type: more
+        title: "The report from Asma"
+        source: "h:bukhari-2620"
+        text: >-
+          Sahih al-Bukhari 2620, narrated by Asma bint Abi Bakr: her mother, who did not share her faith, came to her, and Prophet Muhammad told her to keep good ties. Checked in the open hadith dataset.
+      - type: figure
+        asset: qr-g12-u6-weighing-table
+      - type: example
+        title: A worked example
+        setup: "Tariq rewrites his line on 60:8."
+        moves:
+          - { label: View one, text: "Al-Tabari prefers: all who did not fight the believers over religion or drive them from their homes." }
+          - { label: View two, text: "Al-Hasan, as al-Qurtubi records him, limits it to allies and those with an agreement." }
+          - { label: Shared, text: "The verse does not forbid kindness to those it is about." }
+
+  - id: try
+    title: Fair or not yet
+    minutes: 3
+    blocks:
+      - type: sort
+        id: summary-sort
+        evidence: guided
+        prompt: "Sort these lines about the good tree."
+        categories:
+          - { id: fair, label: Fair }
+          - { id: not, label: Not yet fair }
+        items:
+          - { id: two, text: "Al-Tabari prefers a palm to a tree in Paradise.", category: fair, feedback: "Both are stated plainly and can be traced." }
+          - { id: silly, text: "Clever readers see a palm; the rest just guess.", category: not, feedback: "It praises one side and blames the other." }
+          - { id: only, text: "The tree is the date palm, as all agree.", category: not, feedback: "It removes a recorded view: a tree in Paradise." }
+          - { id: pref, text: "The tree is a palm, and reports say it pictures the believer.", category: fair, feedback: "It keeps the two questions apart and says the second rests on reports." }
+        hint: "Ask whether each holder could sign the line."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Fair does not mean vague. "People say different things" is safe but empty. Name who holds what, keep words such as "prefers" or "records", and leave out your verdict.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line best sums up the difference about whom 60:8 covers?"
+        options:
+          - { id: fair, text: "Al-Tabari prefers a wide scope; others set limits.", correct: true, feedback: "Yes. It names the preference, keeps the other view and judges neither." }
+          - { id: proof, text: "Al-Tabari has proved it is wide, though some still resist.", feedback: "A preference has become a proof, and the others are painted as stubborn." }
+          - { id: vague, text: "There are many opinions, and it is hard to say anything.", feedback: "Neither side could find its view in this line." }
+          - { id: flat, text: "Everyone agrees it covers all people of every religion.", feedback: "Some readings limit it, so this is not so." }
+        reason:
+          prompt: What makes the line fair?
+          options:
+            - { id: own, text: "Each side can find its own view in it.", correct: true, feedback: "Yes. That is the test this lesson uses." }
+            - { id: equal, text: "Each side gets an equal number of words.", feedback: "Equal length does not show that either view is stated correctly." }
+            - { id: silent, text: "It keeps away from naming any person.", feedback: "Names help a reader check, and the best line here uses one." }
+        unsure: "Read each line as if you held the other view."
+        hint: "Check for verdict words and for missing views."
+        retry:
+          prompt: "Another one. On the fruit at every season, al-Tabari prefers morning, evening and every hour; al-Qurtubi says the Arabic word means a period, short or long. Which line is fair?"
+          options:
+            - { id: both, text: "Al-Tabari prefers every hour; al-Qurtubi notes the word is broad.", correct: true, feedback: "Yes. It gives each its own point." }
+            - { id: one, text: "The word can only mean every hour, whatever al-Qurtubi may have noted.", feedback: "This turns one preference into the meaning and waves the other away." }
+            - { id: year, text: "Both commentators fix the season at exactly one year.", feedback: "Neither point given here says that." }
+
+recall:
+  - { id: qr-g12.u6.l23.r1, q: "What is the test of a fair summary in this lesson?", a: "The holder of each view could recognise it and accept it as their own." }
+  - { id: qr-g12.u6.l23.r2, q: "Which scope does al-Tabari prefer for 60:8?", a: "All, of any religion, who did not fight the believers over religion or drive them from their homes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a summary of the answers on which tree is meant in no more than forty words. Read it twice, once as each holder. Change any word that either would refuse, and keep the paragraph for your essay.
