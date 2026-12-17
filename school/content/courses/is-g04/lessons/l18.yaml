@@ -1,0 +1,176 @@
+id: is-g04.u5.l18
+unit: is-g04.u5
+number: 18
+slug: the-eid-morning
+title: The Eid morning
+question: What did Prophet Muhammad do before the Eid prayer of Fitr?
+outcome:
+  id: is-g04.u5.o2
+  can: put the steps of Prophet Muhammad's Eid al-Fitr morning in order
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: prayer-place
+  term: prayer place
+  plain: the place where Prophet Muhammad went to pray on Eid
+- id: odd
+  term: odd number
+  plain: a number such as one, three or five
+sources:
+- h:bukhari-953
+- h:bukhari-956
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-dates-bowl, caption: "Three is an odd number." }
+  - type: story
+    text: A morning strip has four empty boxes. It is for the day of Eid al-Fitr. A pupil has picture cards to place. One shows a bowl of dates. One shows a walk to the prayer place. What goes first?
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you guess Prophet Muhammad did before he set out?
+    options:
+    - id: dates
+      text: He ate some dates.
+      correct: true
+      feedback: You will check this in the report. It is a good guess.
+    - id: nothing
+      text: He kept fasting until the afternoon.
+      feedback: 'Think: the fast of Ramadan has ended. Read the report and see.'
+    - id: speech
+      text: He spoke to the people first.
+      feedback: Speaking to people came later in the day. Read on to find the order.
+    unsure: The fast is over. What might someone do on that morning?
+    hint: Think about breaking a fast.
+- id: read
+  title: Read the reports
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-953
+    teach: A report in Sahih al-Bukhari (number 953), narrated by Anas ibn Malik, is about Eid al-Fitr. Prophet Muhammad did not set out for the prayer until he had eaten some dates. He ate an odd number of them.
+    applies: This report tells what he did before leaving home.
+  - type: source
+    ref: h:bukhari-956
+    teach: A report in Sahih al-Bukhari (number 956), narrated by Abu Said al-Khudri, says this. He went out to the prayer place. He began with the prayer. Then he stood and spoke to the people, who sat in rows.
+    applies: This report tells what came after he went out.
+  - type: gloss
+    term: prayer-place
+  - type: gloss
+    term: odd
+  - type: text
+    text: So the dates come first, then the prayer, then the speaking. We are putting one account in order. Muslims may gather to pray in different suitable places. Ask a parent what your family does.
+  - type: example
+    title: A worked example
+    setup: 'Two clues: he ate before going out. At the prayer place, prayer came first.'
+    moves:
+    - label: Find the first step
+      text: Eating dates happens before leaving.
+    - label: Find the next step
+      text: He went out to the prayer place.
+    - label: Finish the strip
+      text: He prayed, and then he spoke to the people.
+- id: try
+  title: Order the morning
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u5-morning
+    caption: The Eid morning as four steps, in the order the reports give.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Which of these came first that morning?
+    options:
+    - id: dates
+      text: Eating some dates.
+      correct: true
+      feedback: Yes. The report says he ate them before setting out.
+    - id: pray
+      text: The Eid prayer.
+      feedback: The prayer was at the prayer place. Something happened before he left.
+    - id: talk
+      text: Speaking to the people.
+      feedback: The report puts the speaking after the prayer.
+    unsure: Read what the first report says about setting out.
+    hint: Which step happened before he set out?
+    reason:
+      prompt: Which reason card fits your answer?
+      options:
+      - id: before
+        text: The report says he did not set out until he had eaten.
+        correct: true
+        feedback: Yes. The word until tells us eating came first.
+      - id: hungry
+        text: The walk to pray is long, so people need food.
+        feedback: The report does not say how long the walk is.
+      - id: rows
+        text: The people sat in rows.
+        feedback: The rows are from the speaking. They do not tell what came first.
+  - type: order
+    id: order
+    evidence: guided
+    prompt: Put the four steps of the morning in order.
+    items:
+    - id: dates
+      text: Eat an odd number of dates.
+    - id: walk
+      text: Go out to the prayer place.
+    - id: pray
+      text: Pray the Eid prayer.
+    - id: speak
+      text: Stand and speak to the people.
+    orders:
+    - - dates
+      - walk
+      - pray
+      - speak
+    why: The dates come before leaving. At the prayer place, the prayer is first and the speaking follows.
+    hint: Ask what he did before he set out.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A pupil''s strip shows: walk out, speak to the people, pray. Dates are missing. What should be fixed?'
+    options:
+    - id: fix
+      text: Add dates before walking out, and put the prayer before the speaking.
+      correct: true
+      feedback: 'Yes. Both reports are used: dates first, then prayer, then speaking.'
+    - id: dates
+      text: Add dates after walking out, just before the prayer.
+      feedback: The report says he ate them before he set out.
+    - id: keep
+      text: Keep the order and only add dates at the start.
+      feedback: The dates are now right. Check which comes first at the prayer place.
+    unsure: Check the start of the morning, then the prayer place.
+    hint: Ask what happens before leaving, and what begins at the prayer place.
+    retry:
+      prompt: 'A different strip shows: eat dates, pray, walk out, speak. Which change matches the reports?'
+      options:
+      - id: move
+        text: Move the walk before the prayer.
+        correct: true
+        feedback: Yes. In the report he went out first, and began with the prayer there.
+      - id: none
+        text: Change nothing, as all four steps are there.
+        feedback: All the steps are there, but the order differs. Check when he went out.
+      - id: drop
+        text: Remove the dates from the strip.
+        feedback: The dates belong. The report says he ate them before setting out.
+recall:
+- id: is-g04.u5.l18.r1
+  q: What did Prophet Muhammad eat before going out on Eid al-Fitr?
+  a: Some dates, an odd number of them.
+- id: is-g04.u5.l18.r2
+  q: At the prayer place, what came first?
+  a: The prayer. Then he stood and spoke to the people.
+paper:
+  title: My morning strip
+  text: Draw four boxes in a row. Draw dates, a path, a mat and a speech bubble. Do not draw any people. Write one word under each box.

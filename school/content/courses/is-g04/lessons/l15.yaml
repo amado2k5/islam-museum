@@ -1,0 +1,164 @@
+id: is-g04.u4.l15
+unit: is-g04.u4
+number: 15
+slug: generous-in-ramadan
+title: More generous still
+question: What was Prophet Muhammad like in Ramadan?
+outcome:
+  id: is-g04.u4.o3
+  can: choose a kind act a child can do and say why, using a report about Prophet Muhammad
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: generous
+  term: generous
+  plain: happy to give and share
+- id: jibril
+  term: Jibril
+  plain: an angel Muslims believe brought messages from Allah
+sources:
+- h:bukhari-1902
+steps:
+- id: open
+  title: A full basket
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-dates-bowl, caption: "A drawing of food ready to share." }
+  - type: story
+    text: Bilal has a basket of dates. A neighbour has just moved in. Ramadan has started.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Bilal do that fits this month?
+    options:
+    - id: share
+      text: 'Offer some dates, if a grown-up agrees.'
+      correct: true
+      feedback: 'A kind idea. Now see what the report says about giving.'
+    - id: hide
+      text: 'Wait until the neighbour asks for food.'
+      feedback: 'A gift can come first. Think about offering.'
+    - id: sell
+      text: 'Give away the family''s food without asking.'
+      feedback: 'Ask a grown-up before giving what the family shares.'
+    unsure: What would a friendly neighbour do?
+    hint: Think about giving.
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-1902
+    teach: This report says Prophet Muhammad was the most generous of people, and more so in Ramadan. Then Jibril met him every night, and they went over the Qur'an.
+    applies: We learn from it about giving and about the Qur'an. It does not tell each person what they must give.
+  - type: text
+    text: A report in Sahih al-Bukhari (number 1902), narrated by Abdullah ibn Abbas, says these things.
+  - type: gloss
+    term: generous
+  - type: gloss
+    term: jibril
+  - type: figure
+    asset: is-g04-u4-generous
+    caption: Two things the report links with Ramadan.
+  - type: text
+    text: Being generous can be small. You can give a kind word, share, help tidy, or make someone welcome. No money is needed. Share only what is yours to give, and ask a grown-up about food.
+  - type: text
+    text: 'The report talks about two things. The first is giving. The second is going over the Qur''an at night. Both belong to this month.
+
+
+      Jibril is named in the report. Muslims believe Jibril is an angel. We do not try to picture him.
+
+
+      To go over something means to say or hear it again. That helps a person keep it well.
+
+
+      Giving can cost nothing at all. A smile, a turn in a game, or a little help all count as gifts. A grown-up can help you choose one that is safe and easy to do.'
+  - type: example
+    title: A worked example
+    setup: Layla has no money. She wants to be generous.
+    moves:
+    - label: What can she give
+      text: Time and help.
+    - label: A small act
+      text: She helps lay the table and thanks the cook.
+    - label: Why it fits
+      text: Prophet Muhammad was generous, even more in Ramadan.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: kind
+    evidence: guided
+    prompt: Which act is generous?
+    options:
+    - id: help
+      text: 'Offering to set out spoons for someone busy.'
+      correct: true
+      feedback: 'Yes. You give your help and time.'
+    - id: boast
+      text: 'Helping only when others are watching.'
+      feedback: 'A generous act is for the other person, watched or not.'
+    - id: keep
+      text: 'Promising a big present you cannot give.'
+      feedback: 'A kind act can be small and real.'
+    unsure: Which act gives something to another person?
+    hint: Generous means happy to give.
+    reason:
+      prompt: Why is this a good act for Ramadan?
+      options:
+      - id: report
+        text: The report says Prophet Muhammad was even more generous then.
+        correct: true
+        feedback: Yes. It gives a reason to give more in this month.
+      - id: prize
+        text: 'A child must give a thing every day.'
+        feedback: 'The report does not set a rule about what you give.'
+      - id: only
+        text: 'Giving only matters in this one month.'
+        feedback: 'Kindness is good all year. Ramadan can bring even more.'
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A new child in class sits alone in Ramadan. Which is the generous choice?
+    options:
+    - id: welcome
+      text: Smile and ask the child to join your game.
+      correct: true
+      feedback: Yes. You give welcome and time.
+    - id: wait
+      text: 'Leave the child alone, as they did not ask.'
+      feedback: 'A welcome can come before anyone asks.'
+    - id: stare
+      text: 'Give the child your lunch without asking anyone.'
+      feedback: 'Some food is unsafe for some people. Offer a welcome, or ask a grown-up.'
+    unsure: Which choice gives something kind?
+    hint: Think about what a lonely child could use.
+    retry:
+      prompt: A grandparent is tired in Ramadan. What can a child give?
+      options:
+      - id: water
+        text: Help with a small job and speak gently.
+        correct: true
+        feedback: Yes. Help and gentle words are gifts.
+      - id: noise
+        text: 'Cook them a hot meal on your own.'
+        feedback: 'Hot food needs a grown-up. Choose a safe, small job.'
+      - id: ask
+        text: 'Wait until you have money for a present.'
+        feedback: 'No money is needed to give help.'
+recall:
+- id: is-g04.u4.l15.r1
+  q: What does the report say Prophet Muhammad was like in Ramadan?
+  a: The most generous of people, and more so in Ramadan.
+- id: is-g04.u4.l15.r2
+  q: Name one generous act that needs no money.
+  a: Sharing time, helping, or giving a kind word.
+paper:
+  title: A kindness slip
+  text: On a slip of paper, write one kind act you could give. Draw a small picture beside it. Keep it where you like.
