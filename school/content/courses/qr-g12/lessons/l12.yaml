@@ -1,0 +1,180 @@
+id: qr-g12.u3.l12
+unit: qr-g12.u3
+number: 12
+slug: talk-about-others
+title: The person who is not there
+question: What harm does talk about others do?
+outcome:
+  id: qr-g12.u3.o4
+  can: name the kinds of harmful talk in two verses and apply them safely to a made-up case
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms: []
+sources:
+- q:49:11-12
+- q:50:18
+
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-abridged
+- w:tafsir-al-saadi
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A group chat of students, all 17, has a nickname for a classmate who is not in it. He dislikes the name.
+      Sami says, "He will never see it, so it does no harm."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Does it matter that the classmate will never see it?
+    options:
+    - id: still
+      text: It can still be wrong, even if he never sees it.
+      correct: true
+      feedback: You will test this against the verses.
+    - id: unseen
+      text: It does no harm until he finds out about it.
+      feedback: The verses speak of talk behind a person's back too. Read them.
+    - id: 'true'
+      text: It is fine provided the nickname is accurate.
+      feedback: Accuracy is not the only test. Watch for what is said about disliked talk.
+    unsure: Think of who is able to answer in this chat.
+    hint: Ask what the absent person cannot do.
+- id: read
+  title: Read the verses
+  minutes: 8
+  blocks:
+  - type: source
+    ref: q:49:11-12
+    teach_heading: What the verses say
+    teach: Do not mock others, who may be better than you. Do not defame one another or insult with nicknames. Shun
+      much suspicion, do not spy and do not backbite. Backbiting is likened to eating the flesh of a dead brother.
+  - type: source
+    ref: q:50:18
+    teach_heading: A third verse
+    teach: No one utters a word without a ready watcher present.
+  - type: text
+    text: 'Al-Tabari explains the nickname as calling someone by a name or trait they dislike. Al-Sa''di says disliked
+      names are meant, and kindly titles are fine. Al-Sa''di, drawing on a report of Prophet Muhammad, explains backbiting as saying of your brother what he dislikes, even if it is true. The report, from Abu Hurayrah (Sahih Muslim 2589), adds that if it is not true, it is slander. Al-Qurtubi explains the image: the absent
+      person cannot know, like the dead.'
+  - type: text
+    text: 'The acts differ. Mockery and nicknames aim at a person. Suspicion starts in the mind, spying searches,
+      and backbiting spreads talk. One can lead to the next: a guess sends someone looking, and what is found gets
+      passed on. That chain is this lesson''s observation.'
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 49:11-12, 50:18. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: Ibn Kathir'
+    text: Ibn Kathir (died 774 AH), the abridged English edition of his commentary, on Qur'an 49:11-12, 50:18. The
+      course read it online on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1957), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 49:11-12, 50:18. The course read
+      it online on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+- id: try
+  title: Sort the talk
+  minutes: 5
+  blocks:
+  - type: sort
+    id: talk
+    evidence: guided
+    prompt: Which part of the verses does each act most directly show? One act can fall under more than one; a mocking name is also mockery.
+    categories:
+    - id: nick
+      label: Insulting by nickname
+    - id: spy
+      label: Spying
+    - id: back
+      label: Backbiting
+    items:
+    - id: name
+      text: Calling him by a name he dislikes
+      category: nick
+      feedback: A disliked name is what al-Tabari describes.
+    - id: phone
+      text: Reading his private messages to find a fault
+      category: spy
+      feedback: This is hunting for what is hidden.
+    - id: story
+      text: Telling others an embarrassing true story about him while he is away
+      category: back
+      feedback: True talk he dislikes, said in his absence.
+    - id: label
+      text: Using a mocking label for him in the chat
+      category: nick
+      feedback: It is a name meant to hurt.
+    hint: 'Ask what is being done: naming, searching or talking in absence.'
+  - type: safety
+    title: Reporting harm is not backbiting
+    text: >-
+      If someone threatens, harms or frightens you, tell a trusted adult promptly. If that adult does not help, tell another. If you are in immediate danger, contact local emergency services when safe to do so. You do not need proof before seeking help. Do not confront someone or collect evidence if doing so could put you at risk. If someone else may be hurt, tell an adult too: that is not spying or backbiting.
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: more
+    title: What is written?
+    text: >-
+      On verse 50:18, al-Tabari records a difference: al-Hasan and Qatada say every word is written; Ikrimah, only good and evil. Ibn Kathir says no word is left out.
+    source: w:tafsir-al-tabari
+  - type: example
+    title: A worked example
+    setup: Amal hears that a classmate copied an essay.
+    moves:
+    - label: Suspicion
+      text: She did not see it, so she does not repeat it.
+    - label: Spying
+      text: She does not search his things for proof.
+    - label: Talk
+      text: She does not pass it round. A real worry can go to a teacher.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Zayn says, "I only said what is true about her, so it is not backbiting." What fits the report al-Sa'di draws on?
+    options:
+    - id: dislike
+      text: If it is true and she would dislike its mention, it can be backbiting. If it is untrue, it is slander.
+      correct: true
+      feedback: Yes. The report al-Sa'di draws on keeps both cases apart, and truth does not remove the harm.
+    - id: truth
+      text: He is right, since only a false statement about her could be wrong.
+      feedback: True talk she dislikes is backbiting, and false talk is slander. Neither is cleared.
+    - id: absent
+      text: It counts only if someone later tells her what he said.
+      feedback: Her finding out is not what makes it backbiting.
+    unsure: Recall how al-Sa'di explains the word.
+    hint: Ask what the explanation says about true talk.
+    retry:
+      prompt: Another one. Huda tells a teacher that a classmate is being threatened. A friend calls this backbiting.
+        What is fair?
+      options:
+      - id: help
+        text: It is seeking help for someone at risk, not backbiting.
+        correct: true
+        feedback: Yes. The lesson keeps reporting harm apart.
+      - id: gossip
+        text: It is backbiting, since the threatened person was absent.
+        feedback: Absence alone does not turn a call for help into gossip.
+      - id: wait
+        text: It is allowed only after spying to collect full proof.
+        feedback: No searching is needed before asking an adult for help.
+recall:
+- id: qr-g12.u3.l12.r1
+  q: Name three things 49:12 says to avoid.
+  a: Much suspicion, spying and backbiting.
+- id: qr-g12.u3.l12.r2
+  q: How does al-Sa'di explain backbiting, citing a report?
+  a: Saying of your brother what he dislikes, even if it is true. The report in Sahih Muslim 2589 calls an untrue statement slander.
+paper:
+  title: Without a screen
+  text: Write four made-up lines from a chat. Mark each as nickname, suspicion, spying, backbiting or a fair request
+    for help. Rewrite one harmful line so that nobody is harmed.

@@ -1,0 +1,196 @@
+id: ar-g11.u5.l20
+unit: ar-g11.u5
+number: 20
+slug: hidden-if
+title: The hidden "if"
+question: Can a command have an "if" inside it?
+outcome:
+  id: ar-g11.u5.o4
+  can: read a command followed by a jussive result and unpack the condition it carries
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: imperative
+  term: imperative
+  plain: a command form, such as "read"
+- id: result
+  term: result
+  plain: what follows if the command is done
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A sticky note
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'On a shared desk someone has left a note: "Read carefully and you will understand the idea." There is no "if" anywhere in it.'
+  - type: text
+    text: Notes, signs and advice often use this shape, because it is short and direct. It tells the reader what to do and why it helps, in one line.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Does the note carry a condition?
+    options:
+    - id: 'yes'
+      text: 'Yes: if you read carefully, you will understand.'
+      correct: true
+      feedback: Yes. The command does the work of a condition.
+    - id: 'no'
+      text: No, because a condition must use the word "if".
+      feedback: English can hide a condition too. Think about what happens if the reader does not read carefully.
+    - id: only
+      text: No, it only tells the reader to read.
+      feedback: The second half is a result that depends on the first.
+    unsure: Ask whether the understanding comes without the careful reading.
+    hint: What does the second half depend on?
+- id: read
+  title: Command and result
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: imperative
+  - type: gloss
+    term: result
+  - type: text
+    text: 'Arabic can put a command first and then a jussive verb that gives the *result*. The two work like a condition and an answer: do the first, and the second follows. No {w:fa} stands between them.'
+  - type: words
+    title: Command and result
+    entries:
+    - s19
+    - u5-imp-help
+  - type: text
+    text: 'The command is the first verb. The result verb is jussive, the form you meet after {w:in}. You can unpack the pair with an "if" sentence: "If you read carefully, you understand the idea."'
+  - type: example
+    title: A worked example
+    setup: 'Take the note: {w:s19}'
+    moves:
+    - label: Command
+      text: 'iqra'': read.'
+    - label: Result
+      text: 'tafham: you will understand. It is jussive.'
+    - label: Unpacked
+      text: If you read carefully, you will understand.
+  - type: text
+    text: 'Compare a sentence that opens with {w:in} and ends in a command: {w:s4} There the command is the answer, so it takes {w:fa}. In the sticky note the command comes first and stands where the condition would be.'
+  - type: more
+    title: Two places for a command
+    text: A command that answers a condition takes fa. A command that comes first, followed by a jussive result, does not. The position tells you which job the command is doing.
+    source: w:wright-grammar-v2
+  - type: text
+    text: 'This shape is handy for advice and study tips. It does not promise more than the sentence says: the understanding follows from reading carefully, not from reading once or quickly. In {w:u5-imp-help} the thanks follow the help.'
+- id: try
+  title: Which job?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: jobs
+    evidence: guided
+    prompt: What job does the command do in each sentence?
+    categories:
+    - id: cond
+      label: It works as the condition
+    - id: ans
+      label: It is the answer
+    items:
+    - id: x1
+      text: '"{w:s19}"'
+      category: cond
+      feedback: Reading comes first and understanding follows.
+    - id: x2
+      text: '"{w:s4}"'
+      category: ans
+      feedback: The condition comes with in, and the command follows fa.
+    - id: x3
+      text: '"{w:u5-imp-help}"'
+      category: cond
+      feedback: Help first; the thanks follow.
+    - id: x4
+      text: '"{w:s9}"'
+      category: ans
+      feedback: The condition begins with idha, and the command follows fa.
+    hint: Ask whether the command comes first with a result after it, or comes after an opening word.
+- id: repair
+  title: Not every command hides an "if"
+  minutes: 3
+  blocks:
+  - type: text
+    text: A second verb after a command is not always a result. It must follow from the command. Mark the opening word and the verb form, then ask whether doing the first brings the second.
+  - type: text
+    text: If a sentence contains two commands joined by "and", as in "open the book and read", nothing is conditional. Both are simply orders. The result shape needs a second verb that says what happens, not what else to do.
+  - type: choice
+    id: repair-pair
+    evidence: guided
+    prompt: Which pair is a command with its result?
+    options:
+    - id: write
+      text: '"Set an alarm and you will wake on time."'
+      correct: true
+      feedback: Yes. Waking on time follows from setting the alarm.
+    - id: two
+      text: '"Sit down and be quiet."'
+      feedback: Both are commands. Neither is offered as the result of the other.
+    - id: after
+      text: '"When the lesson ends, leave quietly."'
+      feedback: This starts with a time word, and the command is the answer.
+    unsure: Test each pair with "if you ..., you will ...". Which one still makes sense?
+    hint: Does the second part describe something that follows?
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-club
+    evidence: independent
+    prompt: 'A gardening club writes on a seed box: "Water the pot every day and the plant will grow." Which Arabic shape matches it?'
+    options:
+    - id: shape
+      text: A command, then a jussive result, with no fa.
+      correct: true
+      feedback: Yes. The command carries the condition.
+    - id: fa
+      text: A command, then fa, then a second command.
+      feedback: The second part is a result, not an order.
+    - id: law
+      text: law, then a past form, then la-.
+      feedback: That says something did not happen. The plant can still grow.
+    unsure: What is the first verb doing, and what is the second doing?
+    hint: Is the second half an order or a result?
+    reason:
+      prompt: How can you unpack it?
+      options:
+      - id: if
+        text: '"If you water the pot every day, the plant will grow."'
+        correct: true
+        feedback: Right.
+      - id: had
+        text: '"If you had watered the pot, the plant would have grown."'
+        feedback: That speaks about the past. The note is about what can still happen.
+      - id: who
+        text: '"Whoever owns a plant has a pot."'
+        feedback: That is a different statement.
+    retry:
+      prompt: A poster says, "Ask your question early and you will get an answer." What is the hidden condition?
+      options:
+      - id: early
+        text: If you ask your question early.
+        correct: true
+        feedback: Yes.
+      - id: answer
+        text: If you get an answer.
+        feedback: That is the result, not the condition.
+      - id: none
+        text: There is none, because nobody says "if".
+        feedback: The command does the work of the "if".
+recall:
+- id: ar-g11.u5.l20.r1
+  q: What can a command followed by a jussive verb express?
+  a: 'A condition with its result: do this, and that follows.'
+- id: ar-g11.u5.l20.r2
+  q: When does a command take fa?
+  a: When it is the answer to a condition, as after in or idha.
+paper:
+  title: Without a screen
+  text: Write four short notes to yourself in the shape "do this and that will follow". Then rewrite each with "if". Cross out any note whose second half does not really follow from the first.

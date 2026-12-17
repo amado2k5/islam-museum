@@ -1,0 +1,124 @@
+id: ih-g10.u3.l11
+unit: ih-g10.u3
+number: 11
+slug: what-is-said-of-selimiye
+title: Who says it is the best?
+question: What is Selimiye said to be?
+outcome:
+  id: ih-g10.u3.o11
+  can: report a judgement about the Selimiye together with the person or work that holds it
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: judgement, term: judgement, plain: "an opinion about how good or important something is" }
+  - { id: holder, term: holder, plain: "the person or work that a judgement belongs to" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A sentence with no owner
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maryam, an invented student, writes on a card: "The Selimiye in Edirne is the greatest building ever made." Her study partner asks, "Who says?" Maryam is not sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the first thing her sentence needs?
+        options:
+          - { id: who, text: "The name of who holds that opinion, and a smaller, exact claim.", correct: true, feedback: "Keep that in mind and see how the sources word their praise." }
+          - { id: more, text: "Stronger words, so that readers feel how impressive the building is.", feedback: "Stronger words add feeling but no support. Read how the sources speak." }
+          - { id: size, text: "A photograph, so that readers can decide whether it is the greatest.", feedback: "A picture cannot compare every building ever made. Keep reading." }
+        unsure: "If a friend said this to you, what would you want to ask?"
+        hint: "An opinion comes from somewhere. Ask from where."
+
+  - id: read
+    title: Read who says what
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The Selimiye is the mosque complex that Sinan built at Edirne for Sultan Selim II. Here are judgements the museum's record reports.
+
+          An article on mosque design in the Encyclopaedia of Islam calls it Sinan's final masterpiece and the climax of mature Ottoman architecture. The same article says it has the largest Ottoman central dome, 31.28 metres across. The history by Freely says Sinan himself saw it as the crowning achievement of his career.
+
+          The encyclopaedia's article on Sinan also finds a drawback: the mihrab, the niche that shows the direction of prayer, sits in a deep recess with few windows, so it stays fairly dark.
+      - type: gloss
+        term: judgement
+      - type: gloss
+        term: holder
+      - type: text
+        text: |
+          Notice the difference. "31.28 metres across" is a measurement. "Masterpiece" is a *judgement*, and it needs a *holder*. "The largest Ottoman central dome" compares it with other Ottoman domes only, not with every dome in the world.
+
+          Dates differ too. One encyclopaedia article gives building work from 1564-5 to 1574-5. Freely gives 1569 to 1575. A careful note says who gives which.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A habit for claims
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It adds that hearing, sight and the heart will each be asked about.
+        applies: |
+          This course takes a habit from it: check what you know before you claim it. The verse is not about buildings or about how historians work.
+      - type: more
+        title: Where this comes from
+        text: "The reports here come from the museum's record of the Selimiye, which cites articles in the Encyclopaedia of Islam, second edition, and Freely, A History of Ottoman Architecture (2011). The school did not open them. The record is a draft."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Take the word \"masterpiece\"."
+        moves:
+          - { label: Holder, text: "The encyclopaedia's article on mosque design." }
+          - { label: Exact claim, text: "It is Sinan's final masterpiece and the climax of mature Ottoman architecture." }
+          - { label: What I write, text: "An Encyclopaedia of Islam article calls the Selimiye Sinan's final masterpiece." }
+
+  - id: try
+    title: Measurement or judgement
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Which of these is a measurement or count, and which is a judgement that needs a holder?
+        categories:
+          - { id: count, label: "Measurement or count" }
+          - { id: judge, label: "Judgement" }
+        items:
+          - { id: dome, text: "The dome is 31.28 metres across.", category: count, feedback: "A length can be measured again." }
+          - { id: min, text: "There are four minarets.", category: count, feedback: "Anyone can count them." }
+          - { id: climax, text: "It is the climax of mature Ottoman architecture.", category: judge, feedback: "Calling something a climax weighs it against other works." }
+          - { id: crown, text: "It is the architect's crowning achievement.", category: judge, feedback: "Even when the architect is said to have thought so, it is an opinion, and the report has a holder." }
+          - { id: dim, text: "The mihrab's recess is the one weak point.", category: judge, feedback: "Weak point is a verdict about quality." }
+          - { id: piers, text: "The dome rests on eight piers.", category: count, feedback: "Piers can be counted." }
+        hint: "Could two people who disagree about beauty still agree on it by measuring or counting?"
+
+  - id: transfer
+    title: Report a new judgement
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented note says: \"A traveller called the bridge of Qasr the finest she had seen.\" Which sentence reports this fairly?"
+        options:
+          - { id: fair, text: "One traveller judged it the finest bridge among those she had seen.", correct: true, feedback: "Yes. The holder is kept, and so is the limit: the bridges she had seen." }
+          - { id: world, text: "The bridge of Qasr is the finest bridge that has ever been built anywhere.", feedback: "The holder is gone and the claim now covers every bridge." }
+          - { id: fact, text: "Travellers agree that the bridge of Qasr is finer than all other bridges.", feedback: "One traveller has become all travellers. The note names only one." }
+        unsure: "Who spoke, and what group of bridges did she compare?"
+        hint: "Check two things: who holds it, and how far it reaches."
+        retry:
+          prompt: "Another one. An invented article says: \"This is the largest hall in the old town.\" Which sentence reports it fairly?"
+          options:
+            - { id: town, text: "An article says it is the largest hall in the old town.", correct: true, feedback: "Yes. The holder and the area compared are both kept." }
+            - { id: land, text: "The hall is the largest in the whole land, and nobody doubts it.", feedback: "The article compared halls in one old town only, and says nothing about doubt." }
+            - { id: best, text: "An article says it is the most beautiful hall in the old town.", feedback: "Largest is about size. Beautiful is a different judgement, and the article did not make it." }
+
+recall:
+  - { id: ih-g10.u3.l11.r1, q: "What does an Encyclopaedia of Islam article on mosque design say the Selimiye is?", a: "Sinan's final masterpiece and the climax of mature Ottoman architecture." }
+  - { id: ih-g10.u3.l11.r2, q: "What two things should a reported judgement keep?", a: "Who holds it, and how far it reaches, such as among Ottoman domes and not all domes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "measured or counted" and "judged". Place these: dome 31.28 metres across; four minarets; eight piers; final masterpiece; crowning achievement; dark mihrab recess as a drawback. Beside each judgement write its holder, using only what this lesson gives. Then rewrite Maryam's card in one fair sentence.

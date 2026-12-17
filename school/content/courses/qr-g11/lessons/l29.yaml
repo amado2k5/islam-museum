@@ -1,0 +1,148 @@
+id: qr-g11.u8.l29
+unit: qr-g11.u8
+number: 29
+slug: choose-a-reading
+title: Choose a reading to defend
+question: Which reading will you defend?
+outcome:
+  id: qr-g11.u8.o29
+  can: choose a passage and a named reading of it, and state the reading with its owner
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: defend, term: defend, plain: "to give reasons for a view and answer a fair objection" }
+  - { id: reading, term: reading, plain: "one way of understanding a passage, held by someone" }
+sources: ["q:4:58", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: "Where to start"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yara wants to defend something about a verse on trusts. Her first sentence is, "I think the verse is good." Her classmate Omid asks, "Good in what way? What are you saying it means?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which first sentence would give Yara something to defend?
+        options:
+          - id: named
+            text: A named commentator's view of whom the verse addresses.
+            correct: true
+            feedback: "Yes. A claim with an owner can be supported and questioned."
+          - id: praise
+            text: That the verse is beautiful and important.
+            feedback: "That may be true for a reader, but it does not say what the verse means."
+          - id: all
+            text: That every reading of the verse is equally right.
+            feedback: "Then there is nothing left to defend and nothing to weigh."
+        unsure: "Could someone reasonably disagree with her sentence?"
+        hint: "Think about what a second reader could check or question."
+
+  - id: read
+    title: One verse, two readings
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          This verse says Allah commands that trusts be returned to their owners, and that those who judge between people judge justly. It calls what Allah advises excellent, and ends by saying that Allah hears and sees all.
+        applies: |
+          The lesson uses the verse to choose a claim. It does not decide any real dispute.
+      - type: text
+        text: |
+          Two commentators answer the question of whom the verse addresses. *al-Tabari* reports several views and prefers that it addresses those in authority, about public funds, rights and fair judgement. *al-Qurtubi* finds it most evidently general, covering officials and ordinary people.
+
+          Choose one and write it as a *reading*: start with the name, then state the view. You are not choosing the winner for everyone. You are choosing what you will test with reasons.
+      - type: gloss
+        term: defend
+      - type: gloss
+        term: reading
+      - type: text
+        text: |
+          Notice what each sentence is. The verse gives two commands, about trusts and about judging between people. The reading says whom those commands reach. Keep them on separate lines, so that a reader can check the verse first and the view second.
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 4:58, volume 8, pages 492 to 493."
+      - type: more
+        title: "Where al-Qurtubi says this"
+        source: "w:tafsir-al-qurtubi"
+        text: "al-Qurtubi, al-Jami li-Ahkam al-Quran, on 4:58."
+
+  - id: try
+    title: Sharpen the sentence
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pupil's first try: \"The verse is about rulers.\""
+        moves:
+          - { label: Problem, text: "No name, and the word rulers is not the verse's own." }
+          - { label: Name it, text: "al-Tabari prefers that the verse addresses those in authority." }
+          - { label: Keep the verse apart, text: "The verse itself speaks of trusts and of judging between people." }
+      - type: choice
+        id: sharpen
+        evidence: guided
+        prompt: Which sentence states a reading with its owner correctly?
+        options:
+          - id: qur
+            text: "al-Qurtubi finds the verse most evidently general, covering officials and ordinary people."
+            correct: true
+            feedback: "Yes. The name and the view match."
+          - id: swap
+            text: "al-Qurtubi prefers that the verse addresses those in authority only."
+            feedback: "That preference belongs to al-Tabari, and al-Qurtubi finds it general."
+          - id: verse
+            text: "The verse says it speaks to officials and ordinary people alike."
+            feedback: "That is a commentator's reading, not the words of the verse."
+        unsure: "Which commentator found the address general?"
+        hint: "Match each name with its view before you judge the sentences."
+
+  - id: repair
+    title: A reading is not the verse
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Two mistakes are common here. One is to drop the name, so a view sounds like the verse. The other is to claim more than the commentator did. Keep the name, keep the view as given, and quote the verse separately.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil says, "I will defend that the verse bans all secrets." What is the best next step?
+        options:
+          - id: replace
+            text: Choose a claim the verse or a named commentator can support, such as one about trusts.
+            correct: true
+            feedback: "Yes. The verse speaks of returning trusts and judging justly, not of secrets as such."
+          - id: keep
+            text: Keep the claim and find any commentator's name to put beside it.
+            feedback: "A name only helps if that person said it."
+          - id: reasons
+            text: Keep the claim and add more reasons until it sounds strong.
+            feedback: "Reasons cannot make a verse say what it does not."
+        unsure: "Look at the verse: does it mention secrets?"
+        hint: "Test the claim against the words before you add support."
+        retry:
+          prompt: "Another one. A pupil writes, \"al-Tabari proves the verse is about public funds only.\" What is wrong?"
+          options:
+            - { id: pref, text: "It overstates: al-Tabari states a preference, and also speaks of rights and fair judgement.", correct: true, feedback: "Yes. A preference is not a proof, and the range is wider than funds." }
+            - { id: name, text: "al-Tabari never discussed the verse.", feedback: "He did, and reports several views on it." }
+            - { id: none, text: "Nothing: a commentator's preference settles the question.", feedback: "Other commentators read it differently." }
+
+recall:
+  - { id: qr-g11.u8.l29.r1, q: "What makes a claim something you can defend?", a: "It states a view with an owner that others can support or question." }
+  - { id: qr-g11.u8.l29.r2, q: "Who finds 4:58 most evidently general, and who prefers those in authority?", a: "al-Qurtubi finds it general; al-Tabari prefers those in authority." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one passage reference at the top of a page. Below it write "Reading:", a commentator's name and the view in one sentence. Underline the name.

@@ -17,3 +17,8 @@ merge of the pull request.
 
 Not checked by anyone: the tajwid statements, by a reciter; the teaching, by a teacher or a scholar; the pages, on
 a phone by a person; any recording, as none exists.
+
+## Run after the merge
+
+The automated accessibility check (axe, WCAG 2.2 AA, folded and unfolded) over all 406 Grade 7 pages, desktop only,
+passed on `main` on 16 December 2026. The phone size and the other browser tests were not run for this course.

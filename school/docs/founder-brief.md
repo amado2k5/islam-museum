@@ -14,6 +14,11 @@ first draft numbered several words wrongly; the reviewers caught it and the numb
 anyone's recitation and has no recording. It goes live only at your next school deploy.
 
 
+
+## Qur'an 12, 16 December 2026
+
+`qr-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher, scholar or reciter has reviewed it. A scholar should look first at the statements about the five commentaries (units 2, 3, 4 and 6): they were read on quran.com in excerpt, only partly rechecked after the review, and Ma'arif and al-Sa'di's year rest on web pages.
+
 ## Islamic History 12, 16 December 2026
 
 `ih-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at the migration figures and definitions in unit 2 and the population figures in unit 4; the pages of Pew, UNESCO, bpb and others were read on one day and can change.
@@ -119,6 +124,9 @@ No teacher or scholar has reviewed it. A scholar should look first at the unit o
 claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Islamic History 10 (`ih-g10`, "Who built it, and who paid?") is released the same way; its facts rest mostly on
+draft museum records and no historian has checked them.
 
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
@@ -252,3 +260,10 @@ route. ChatGPT reported 352 of 352 pages read; Gemini first reported 305 and the
 again, 352 of 352. No person has reviewed it. There is no recording and nobody qualified has checked what it says
 about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
 
+## Qur'an 11, 16 December 2026
+
+The fourth Grade 11 course, Qur'an 11 (32 lessons on passages about justice, their context reports and named commentaries, ending with a reading defended and a limitation named), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. Nobody qualified has checked its statements about meaning, and there is no recitation audio. A scholar should look first at what each commentator is said to hold. Going live is your deploy.
+
+## Arabic 11, 16 December 2026
+
+The fifth Grade 11 course, Arabic 11 (32 lessons on conditional sentences, register and short speeches, ending with one argument adapted for two audiences), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No Arabic teacher has checked the language. An Arabic teacher should look first at the vocabulary file and the grammar rules. Going live is your deploy.

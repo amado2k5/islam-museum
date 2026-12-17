@@ -1,0 +1,242 @@
+id: ih-g10.u6
+number: 6
+slug: unit-6
+title: What keeps a building going
+question: Who paid to keep it going?
+intro: |
+  Building is paid for once. Repairs, staff and water are paid for again and again. In this unit you follow an endowment, a market's profits and the services beside a mosque, and you see where a palace record says nothing about money.
+lessons: [ih-g10.u6.l21, ih-g10.u6.l22, ih-g10.u6.l23, ih-g10.u6.l24]
+likely_error: "Thinking a building pays for itself."
+repair: "A building needs a source of resources to cover costs that come again. Ask what that source is, who manages it and which record says so."
+summary_points:
+  - "A waqf sets property aside so that it, or what it earns, serves named people or purposes."
+  - "At Edirne a market hall's profits, part of a mosque's waqf, paid for its upkeep and staff."
+  - "Ottoman mosque complexes could include care for the sick, food, lodging and study."
+  - "Topkapı housed the Divan and the Palace School; the record used here does not say how they were paid for."
+key_visual: ih-g10-u6-money-path
+handout:
+  title: Income and spending
+  task: |
+    Invent one endowment. Draw the property, the yield, the repairs and the purpose as a diagram with arrows. Give invented numbers. Then answer: what happens in a year when the yield halves, and who decides?
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u6.inv
+  title: The fountain endowment
+  minutes: 30
+  brief: "An invented endowment keeps a school and a fountain. Read its deed, sort the money, draw income and spending, and test what happens when the income falls."
+  steps:
+    - id: deed
+      title: Read the deed
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            A fictional founder in a fictional town sets aside a bathhouse and three shops for a school and a fountain. Every number below is invented.
+        - type: inspect
+          id: cards
+          prompt: Open each line of the deed.
+          clues:
+            - { id: bath, label: "The bathhouse", reveal: "It is kept and rented for 60 coins a year." }
+            - { id: shops, label: "The shops", reveal: "Three shops are kept and rented for 30 coins a year in total." }
+            - { id: repair, label: "Repairs", reveal: "Repairs to the rented buildings come first: about 10 coins a year." }
+            - { id: share, label: "The rest", reveal: "Teacher 50 coins; fountain water and cleaning 20 coins." }
+            - { id: manager, label: "The manager", reveal: "A named manager collects the rent and keeps a list. A judge may inspect it." }
+    - id: sort
+      title: Income or spending
+      minutes: 6
+      blocks:
+        - type: sort
+          id: flows
+          evidence: guided
+          prompt: Sort each item of the deed.
+          categories:
+            - { id: kept, label: "Property that is kept" }
+            - { id: income, label: "Income" }
+            - { id: spend, label: "Spending" }
+          items:
+            - { id: s1, text: "The bathhouse building.", category: kept, feedback: "It is kept and earns rent." }
+            - { id: s2, text: "60 coins of bathhouse rent.", category: income, feedback: "This comes in." }
+            - { id: s3, text: "30 coins from the shops.", category: income, feedback: "This comes in too." }
+            - { id: s4, text: "10 coins for repairs.", category: spend, feedback: "This goes out to keep the earning buildings sound." }
+            - { id: s5, text: "50 coins for the teacher.", category: spend, feedback: "This goes out to the school." }
+          hint: "Does it stay, come in or go out?"
+    - id: diagram
+      title: Draw and test
+      minutes: 17
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A smaller case: one shop, rent 20 coins, repairs 4, lamp oil 10."
+          moves:
+            - { label: In, text: "20 coins of rent." }
+            - { label: Out, text: "4 for repairs, then 10 for oil." }
+            - { label: Left, text: "6 coins, which the deed must say how to use." }
+        - type: teachback
+          id: draw
+          prompt: "Draw the fountain endowment: income on the left, spending on the right, with totals. Then say in two sentences what keeps it going."
+          model: |
+            Income: 60 plus 30 is 90 coins. Spending: 10 repairs, 50 teacher, 20 water and cleaning, total 80, leaving 10. It keeps going because the buildings are kept, repaired and rented, and a manager shares the rent.
+          criteria:
+            - "The income and spending totals are right."
+            - "Repairs are shown before the other spending."
+            - "It says where the money comes from, not that the school pays for itself."
+        - type: choice
+          id: fall
+          evidence: independent
+          prompt: "A fire closes the bathhouse for a year. Its rent stops. What does the diagram show?"
+          options:
+            - { id: short, text: "Income falls to 30 coins, so the planned spending cannot all be met.", correct: true, feedback: "Yes. 30 is less than 80. The deed and those responsible must decide what happens; the deed shown does not say." }
+            - { id: same, text: "Nothing changes, because the school and fountain still stand.", feedback: "The buildings standing does not bring in rent." }
+            - { id: self, text: "The school will pay for itself until the bathhouse reopens.", feedback: "The deed names no income for the school apart from the rents." }
+          unsure: "Which money comes from the bathhouse?"
+          hint: "Take the bathhouse rent out of the total."
+          retry:
+            prompt: "Another one. The shops' rent rises to 40 coins. What changes?"
+            options:
+              - { id: more, text: "Income rises to 100 coins, leaving more after the 80 spent.", correct: true, feedback: "Yes. 60 plus 40 is 100." }
+              - { id: less, text: "Income stays at 90 coins, since shops are not buildings.", feedback: "Shops are part of the income." }
+              - { id: owner, text: "The founder takes back the extra 10 coins to spend as he likes.", feedback: "The deed shown names no such right." }
+  product: "An income-and-spending diagram with totals and two sentences."
+  self_check:
+    - "My totals add up."
+    - "Repairs appear before other spending."
+    - "I did not say the building pays for itself."
+    - "I wrote what happens when income falls."
+  paper: "Copy the five deed lines, draw two columns headed income and spending, and add them up."
+checks:
+  a:
+    id: ih-g10.u6.ca
+    title: Check A
+    items:
+      - id: ih-g10.u6.ca.1
+        goal: ih-g10.u6.o21
+        kind: recall
+        rationale: "Recall of kept property and spent yield, from lesson 21."
+        type: choice
+        prompt: "What happens to the property and the yield in a waqf of rented shops, as in lesson 21?"
+        options:
+          - { id: keep, text: "The property is kept; the yield is spent on the named purpose.", correct: true, feedback: "Yes." }
+          - { id: sell, text: "The property is sold, and the money is spent in one year.", feedback: "The property is meant to be kept." }
+          - { id: owner, text: "The property is kept, and the founder takes back the yield.", feedback: "The yield goes to the named people or purposes." }
+        unsure: "Which part is meant to last?"
+        hint: "Think of a tree and its fruit."
+      - id: ih-g10.u6.ca.2
+        goal: ih-g10.u6.o23
+        kind: meaning
+        rationale: "Meaning of imaret, from lesson 23."
+        type: choice
+        prompt: "What need did an imaret meet?"
+        options:
+          - { id: food, text: "Food for people.", correct: true, feedback: "Yes. It was a kitchen that gave out food." }
+          - { id: sick, text: "Treatment for the sick.", feedback: "That was the hospital." }
+          - { id: study, text: "A place to study.", feedback: "That was the medrese." }
+        unsure: "Think of what was cooked."
+        hint: "Ask what you would go there to receive."
+      - id: ih-g10.u6.ca.3
+        goal: ih-g10.u6.o22
+        kind: source
+        show: "q:17:36"
+        rationale: "The course's habit of claiming only what evidence supports, applied to the money links of lesson 22."
+        type: choice
+        prompt: "This course takes from the verse a habit: claim only what you have grounds for. A plan shows a shop beside a school and says nothing about money. Which fits?"
+        options:
+          - { id: near, text: "The shop is beside the school; its funding role is not shown.", correct: true, feedback: "Yes. It reports position and marks the gap." }
+          - { id: pays, text: "The shop paid for the school, as shops often did.", feedback: "A general habit is not a record about this shop." }
+          - { id: never, text: "The shop never gave the school a single coin.", feedback: "The plan cannot show that either." }
+        unsure: "What does a plan record, and what does it leave out?"
+        hint: "Do not let position stand for payment."
+      - id: ih-g10.u6.ca.4
+        goal: ih-g10.u6.o24
+        kind: apply
+        rationale: "Applying the description of the divan and school from lesson 24."
+        type: choice
+        prompt: "In a fictional palace, a council meets, and young people train as officials. Which Topkapı parts are they most like?"
+        options:
+          - { id: both, text: "The Divan and the Palace School.", correct: true, feedback: "Yes. A council and a training school." }
+          - { id: harem, text: "The Divan and the Harem.", feedback: "The Harem was family living quarters." }
+          - { id: kitchen, text: "The imaret and the hospice.", feedback: "Those give food and lodging in a mosque complex." }
+        unsure: "Match each activity to one part."
+        hint: "Ask where decisions were made and where staff learned."
+      - id: ih-g10.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "A fictional library was built with a large gift. There is no other money. Ten years later the roof leaks. Which explanation fits?"
+        options:
+          - { id: none, text: "Nothing was set up to earn for repairs, so money must be found.", correct: true, feedback: "Yes. A one-time gift does not repay itself." }
+          - { id: self, text: "A library built well earns its own repairs as it is used.", feedback: "Being used does not pay the workers who mend the roof." }
+          - { id: gift, text: "The first gift still pays, though it was spent on building.", feedback: "Money spent on building cannot be spent again." }
+        unsure: "Where would this year's money come from?"
+        hint: "Follow the money, not the walls."
+  b:
+    id: ih-g10.u6.cb
+    title: Check B
+    items:
+      - id: ih-g10.u6.cb.1
+        goal: ih-g10.u6.o22
+        kind: recall
+        rationale: "Recall of the Selimiye arasta, from lesson 22."
+        type: choice
+        prompt: "According to the museum's record, why was the arasta at Selimiye built?"
+        options:
+          - { id: revenue, text: "To provide revenue for the mosque.", correct: true, feedback: "Yes. Its income was meant for the mosque." }
+          - { id: house, text: "To house students of the medrese.", feedback: "An arasta is a row of shops, not lodging." }
+          - { id: prayer, text: "To give a second space for prayer.", feedback: "It was a market." }
+        unsure: "What does a row of shops bring in?"
+        hint: "Ask what the shops were for."
+      - id: ih-g10.u6.cb.2
+        goal: ih-g10.u6.o21
+        kind: meaning
+        rationale: "Meaning of yield and upkeep, from lesson 21."
+        type: choice
+        prompt: "In an endowment, which example is yield?"
+        options:
+          - { id: rent, text: "The rent a set-aside house brings in each year.", correct: true, feedback: "Yes. Yield is what the property earns." }
+          - { id: house, text: "The set-aside house that the founder gives.", feedback: "That is the property that is kept." }
+          - { id: mend, text: "The mending of the house when a wall cracks.", feedback: "That is upkeep, paid out of the yield." }
+        unsure: "Which one is money coming in?"
+        hint: "Yield comes from the property."
+      - id: ih-g10.u6.cb.3
+        goal: ih-g10.u6.o24
+        kind: source
+        show: "q:17:36"
+        rationale: "The course's habit applied to the silence about funding in lesson 24."
+        type: choice
+        prompt: "This course takes from the verse a habit: claim only what you have grounds for. A record names a school in a palace and no funding. Which fits?"
+        options:
+          - { id: silent, text: "The record names the school and does not say how it was funded.", correct: true, feedback: "Yes. It keeps to the record." }
+          - { id: waqf, text: "The school was surely funded by a waqf of rented shops.", feedback: "The record names no waqf." }
+          - { id: free, text: "The school cost nothing to run, since no cost appears.", feedback: "Not being mentioned is not the same as not existing." }
+        unsure: "What does the record say and not say?"
+        hint: "Mark what is missing."
+      - id: ih-g10.u6.cb.4
+        goal: ih-g10.u6.o23
+        kind: apply
+        rationale: "Applying the sort by need of lesson 23 to a new list."
+        type: sort
+        prompt: "Sort the parts of a fictional complex by the need each meets."
+        categories:
+          - { id: health, label: "Care for the sick" }
+          - { id: learn, label: "Learning" }
+          - { id: lodge, label: "Lodging and food" }
+        items:
+          - { id: i1, text: "A clinic.", category: health, feedback: "It treats the sick." }
+          - { id: i2, text: "A college.", category: learn, feedback: "It is for study." }
+          - { id: i3, text: "A guest house.", category: lodge, feedback: "Travellers stay there." }
+          - { id: i4, text: "A soup kitchen.", category: lodge, feedback: "It gives food." }
+        hint: "Ask what a person goes there to get."
+      - id: ih-g10.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a shrinking income."
+        type: choice
+        prompt: "A fictional bridge is kept by mill rent. The mill stops working and its rent stops. What follows?"
+        options:
+          - { id: risk, text: "The bridge's upkeep loses its income unless another is found.", correct: true, feedback: "Yes. The bridge does not earn by itself." }
+          - { id: self, text: "The bridge carries on paying for itself as before.", feedback: "The rent came from the mill, not the bridge." }
+          - { id: fine, text: "Nothing changes, since the founder set it up long ago.", feedback: "An arrangement still needs earnings each year." }
+        unsure: "What brought the money?"
+        hint: "Trace the income back to its source."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

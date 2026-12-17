@@ -16,3 +16,15 @@ merge of the pull request.
 | The museum's own `validate`, tests and build | not run: no file of the museum's site or records changed except `CANARY.md` |
 
 Not checked by anyone: the Arabic, by an Arabic teacher; the teaching; the pages, on a phone by a person.
+
+## Run after the merge
+
+The automated accessibility check (axe, WCAG 2.2 AA, folded and unfolded) over all 406 Grade 7 pages, desktop only,
+passed on `main` on 16 December 2026. The phone size and the other browser tests were not run for this course.
+
+## Corrected after release
+
+The word list's entry for "read!" from Qur'an 96:1 pointed at word 5 ("He created") instead of word 1: the writing AI
+counted the opening line, which the school's numbering leaves out. Found by the Grade 8 session, checked with the
+engine and corrected. The other ten verse words of the list were checked the same way and were right. ChatGPT had
+listed the numbering as a doubt (AR-G07-D04) and it was not checked then. The reviewers did not see the correction.

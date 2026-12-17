@@ -1,0 +1,122 @@
+id: ih-g10.u3.l12
+unit: ih-g10.u3
+number: 12
+slug: a-later-mosque-by-the-hippodrome
+title: A generation and more later
+question: How did the Sultan Ahmed Mosque come later?
+outcome:
+  id: ih-g10.u3.o12
+  can: compare the dates and patrons of the Sultan Ahmed Mosque and earlier imperial mosques
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
+terms:
+  - { id: found, term: to found, plain: "to start something and set it up, here by ordering and providing for a building" }
+  - { id: tradition, term: tradition, plain: "here, a story handed on, which may not be checked" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two domes on the skyline
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zayd, an invented student, looks at a list of Istanbul mosques and says, "The Sultan Ahmed Mosque has six minarets, so it must be the first and oldest of the great sultans' mosques."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could test Zayd's idea?
+        options:
+          - { id: dates, text: "The dates when each mosque was begun and finished.", correct: true, feedback: "Yes. Age is a question of dates. Look for them below." }
+          - { id: towers, text: "The number of minarets, since more of them means an older work.", feedback: "Keep this and test it. See whether the number of towers follows the dates." }
+          - { id: names, text: "The name of the mosque, since older mosques have shorter names.", feedback: "A name tells you who is honoured, not how old the building is." }
+        unsure: "Which fact about a building tells you directly how old it is?"
+        hint: "Age is about when. What would tell you when?"
+
+  - id: read
+    title: Read the record
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: found
+      - type: text
+        text: |
+          The museum's record, which rests on Freely's history, says Sultan Ahmed I *founded* the mosque in 1609. The architect Mehmet Ağa then began building on the eastern side of the ancient Hippodrome, a great racing ground of the older city. The record gives 1616 as its completion; it does not say whether every part of the complex was done by then. The sultan died the year after. It has six minarets: four at the corners of the building carry three balconies each, and two at the far corners of the courtyard carry two each. People call it the Blue Mosque.
+
+          Compare two earlier works from this unit. The Süleymaniye mosque, built by Sinan for Süleyman, was begun in 1550 and completed in 1557. The Selimiye at Edirne, built by Sinan for Selim II, was finished about 1575. So the Sultan Ahmed Mosque was completed more than fifty years after the Süleymaniye mosque.
+      - type: gloss
+        term: tradition
+      - type: text
+        text: |
+          The record also passes on a *tradition* that the young sultan sometimes joined in the work to hurry it. It calls this tradition, so do not report it as a proven fact.
+      - type: more
+        title: "Where this comes from"
+        text: "This lesson rests on the museum's record of the Sultan Ahmed Mosque, which follows Freely, A History of Ottoman Architecture (2011). The school did not open the book."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Compare the patrons and dates of the Süleymaniye and the Sultan Ahmed Mosque."
+        moves:
+          - { label: First, text: "Süleymaniye: patron Süleyman, architect Sinan, mosque 1550 to 1557." }
+          - { label: Second, text: "Sultan Ahmed: patron Ahmed I, architect Mehmet Ağa, 1609 to 1616." }
+          - { label: Comparison, text: "Different sultans and architects; the second came more than half a century after the first was finished." }
+
+  - id: try
+    title: Put them in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: line
+        evidence: guided
+        prompt: Put these events in order, earliest first. Use the years in the lesson.
+        items:
+          - { id: sul, text: "The Süleymaniye mosque is begun (1550)." }
+          - { id: suldone, text: "The Süleymaniye mosque is completed (1557)." }
+          - { id: sel, text: "The Selimiye at Edirne is finished (about 1575)." }
+          - { id: ahm, text: "Work begins on the Sultan Ahmed Mosque (1609)." }
+          - { id: ahmdone, text: "The Sultan Ahmed Mosque is completed (1616)." }
+        orders:
+          - [sul, suldone, sel, ahm, ahmdone]
+        why: "The years run 1550, 1557, about 1575, 1609 and 1616. So the Sultan Ahmed Mosque is the latest of the three."
+        hint: "Compare the numbers, not the number of minarets."
+      - type: choice
+        id: claim
+        evidence: guided
+        prompt: Zayd now wants to fix his sentence. Which is best?
+        options:
+          - { id: late, text: "It is the latest of these three, begun in 1609 by order of Ahmed I.", correct: true, feedback: "Yes. It states only what the dates show and names the patron." }
+          - { id: first, text: "It is the first of these three, because its six minarets show great age.", feedback: "The number of towers gives no date. The dates show it came last." }
+          - { id: better, text: "It is the finest of these three, because it was built after the others.", feedback: "A later date does not make a work finer. That would be a judgement, and no holder is given." }
+        unsure: "Which sentence can you support with a year?"
+        hint: "Keep to what a date can show."
+
+  - id: transfer
+    title: A new comparison
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented hall A was built 1420 to 1426 and has two towers. Hall B was built 1480 to 1491 and has one. A student says B is older because it has fewer towers. What is the best reply?"
+        options:
+          - { id: dates, text: "A is older: its dates come first, whatever the towers number.", correct: true, feedback: "Yes. Dates answer the question of age directly." }
+          - { id: towers, text: "B is older: simpler buildings usually come before richer ones.", feedback: "That is a guess about patterns. The given dates put A first." }
+          - { id: unknown, text: "Nobody can tell: the two halls have different numbers of towers.", feedback: "The difference in towers does not hide the dates. Both halls have them." }
+        unsure: "Which piece of information speaks about time?"
+        hint: "Set the towers aside for a moment and look again."
+        retry:
+          prompt: "Another one. An invented fountain X is dated 1530 and is small. Fountain Y is dated 1610 and is large. A student says X must be later because people built small things last. What is the best reply?"
+          options:
+            - { id: xfirst, text: "X is earlier: 1530 comes before 1610, whatever the size.", correct: true, feedback: "Yes. Size gives no date." }
+            - { id: xlater, text: "X is later: small works were added once the big ones were done.", feedback: "The dates given show the opposite for these two." }
+            - { id: size, text: "Y is earlier: large works take longer and so were started first.", feedback: "Y's date is 1610. How long it took would not move it before 1530." }
+
+recall:
+  - { id: ih-g10.u3.l12.r1, q: "Who was the patron and who was the architect of the Sultan Ahmed Mosque, and what are its dates?", a: "Sultan Ahmed I was the patron and Mehmet Ağa the architect. Building began in 1609 and was completed in 1616." }
+  - { id: ih-g10.u3.l12.r2, q: "Why should the story of the sultan joining in the work be worded with care?", a: "The record gives it as tradition, so it should be reported as a story handed on and not as a proven fact." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line across a page and mark 1550, 1557, 1575, 1609 and 1616, spacing them roughly by the number of years between them. Label each mark with the mosque, patron and architect where this lesson gives them. Write one sentence comparing the Süleymaniye and the Sultan Ahmed Mosque using only dates and names.

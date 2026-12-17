@@ -1,0 +1,364 @@
+id: ar-g11.u8
+number: 8
+slug: unit-8
+title: One argument, two audiences
+question: How do you adapt one argument?
+intro: One claim, one reason, two audiences. In this unit you keep the core of an argument, raise the register for
+  adults, speak more plainly to classmates, and check both versions. It leads to the final demonstration about a
+  fictional school library.
+lessons:
+- ar-g11.u8.l29
+- ar-g11.u8.l30
+- ar-g11.u8.l31
+- ar-g11.u8.l32
+likely_error: Changing the claim or dropping the reason when changing the style.
+repair: Write the claim and reason once, copy them into both versions, and change only the greeting, opening, connectors
+  and close.
+summary_points:
+- The claim and reason are the core, and stay in every version.
+- For adults the course suggests a formal greeting, opening, connector and close.
+- For classmates it suggests a plainer style that is still clear and correct.
+- Check claim, reason and style; a model is a guide, not the only answer.
+key_visual: ar-g11-u8-one-core-two-versions
+handout:
+  title: One core, two versions sheet
+  task: Draw a box and write a claim and a reason about a fictional community project in it. Draw two arrows from
+    the box. Label one Adults and one Classmates. Under each, write a greeting, one connector and a close. Then
+    tick claim, reason and style for each version.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u8.inv
+  title: One argument for two rooms
+  minutes: 30
+  brief: A fictional community garden asks for a tool shed. Keep one core, write it for the adult committee and
+    for young volunteers, then check both. This prepares you for the library demonstration.
+  steps:
+  - id: core
+    title: Fix the core
+    minutes: 8
+    blocks:
+    - type: story
+      text: 'Claim: the garden needs a tool shed. Reason: tools left outside rust.'
+    - type: sort
+      id: s
+      evidence: guided
+      prompt: Which lines belong to the core, and which may change?
+      categories:
+      - id: core
+        label: 'Core: keep'
+      - id: dress
+        label: 'Dress: may change'
+      items:
+      - id: i1
+        text: The garden needs a tool shed.
+        category: core
+        feedback: This is the claim.
+      - id: i2
+        text: Tools left outside rust.
+        category: core
+        feedback: This is the reason.
+      - id: i3
+        text: Honoured committee members,
+        category: dress
+        feedback: A greeting fits its audience.
+      - id: i4
+        text: Hi everyone,
+        category: dress
+        feedback: A plain greeting fits its audience.
+      - id: i5
+        text: Finally, thank you.
+        category: dress
+        feedback: A close may change.
+      hint: Ask which lines would change the argument if they changed.
+  - id: adults
+    title: Write for adults
+    minutes: 7
+    blocks:
+    - type: choice
+      id: c
+      evidence: guided
+      prompt: Which opening suits the committee?
+      options:
+      - id: formal
+        text: '{w:ayyuha}, {w:yasurruni}.'
+        correct: true
+        feedback: Yes. Both are formal.
+      - id: plain
+        text: '{w:zumala}, {w:sauhaddith}'
+        feedback: These suit classmates.
+      - id: none
+        text: Start with the reason and give no greeting.
+        feedback: The committee expects a polite opening.
+      unsure: Who is in the room?
+      hint: Pick the phrases the course labels formal.
+  - id: write
+    title: Write both and check
+    minutes: 15
+    blocks:
+    - type: teachback
+      id: t
+      prompt: 'Write or say two short versions of the shed argument: one for the committee and one for young volunteers.
+        Write greetings, connectors and closes in Arabic script, adapting the unit lines; the shed sentences may stay in English.'
+      model: 'Committee: {w:ayyuha}, the garden needs a tool shed. {w:ilawa}, tools left outside rust. {w:khitam},
+        thank you. Volunteers: {w:asdiqa}, the garden needs a tool shed. {w:aydan}, tools left outside rust. {w:akhiran},
+        thanks.'
+      criteria:
+      - Both versions give the same claim and the same reason.
+      - The greeting and close differ to fit each audience.
+      - No new claim was added for either group.
+    - type: choice
+      id: chk
+      evidence: independent
+      prompt: Your volunteer version says the shed will make gardening fun for everyone. What should you do?
+      options:
+      - id: cut
+        text: Remove it, or treat it as a hope, because it was not part of the core.
+        correct: true
+        feedback: Yes. It adds a claim the adults did not hear and you cannot know.
+      - id: keep
+        text: Keep it, because volunteers like fun.
+        feedback: It changes what one group is told.
+      - id: both
+        text: Add it to both versions as a certain fact.
+        feedback: Adding it to both still claims something unknown.
+      unsure: Was it in the core?
+      hint: Compare with the two lines you fixed at the start.
+      retry:
+        prompt: Your committee version says the shed will pay for itself within a month. No one has checked. What
+          do you do?
+        options:
+        - id: remove
+          text: Remove it, or say the cost and savings are not yet known.
+          correct: true
+          feedback: Yes. It is honest.
+        - id: stress
+          text: Stress it, because adults care about money.
+          feedback: It is unchecked.
+        - id: move
+          text: Move it to the volunteer version.
+          feedback: It is unchecked in any version.
+  product: Two versions of one argument, each with a greeting, claim, reason and close.
+  self_check:
+  - Both versions have the same claim and reason.
+  - Each greeting and close suits its audience.
+  - I added no claim that one group did not hear.
+  paper: Fold a sheet in half. Write the adult version on one side and the volunteer version on the other. Underline
+    the claim and reason in each and check they match.
+checks:
+  a:
+    id: ar-g11.u8.ca
+    title: Check A
+    items:
+    - id: ar-g11.u8.ca.1
+      goal: ar-g11.u8.o1
+      kind: recall
+      rationale: Recalls the core of an argument from lesson 29.
+      type: choice
+      prompt: Which parts of an argument stay the same in every version?
+      options:
+      - id: core
+        text: The claim and the reason.
+        correct: true
+        feedback: Yes. These are the core.
+      - id: greet
+        text: The greeting and the closing phrase.
+        feedback: These change with the listener.
+      - id: long
+        text: The number of sentences.
+        feedback: Length may differ.
+      unsure: What would change the meaning if it changed?
+      hint: Think of what an honest speaker tells both groups.
+    - id: ar-g11.u8.ca.2
+      goal: ar-g11.u8.o2
+      kind: meaning
+      rationale: Meaning of register from lesson 30.
+      type: choice
+      prompt: What does register mean?
+      options:
+      - id: level
+        text: The level of formality in how you speak or write.
+        correct: true
+        feedback: Yes.
+      - id: truth
+        text: Whether a claim is true.
+        feedback: A formal or plain style does not decide truth.
+      - id: list
+        text: A list of the speakers.
+        feedback: That is another meaning of the word, not the one in this unit.
+      unsure: What changes when you speak to a board instead of friends?
+      hint: Think about style rather than facts.
+    - id: ar-g11.u8.ca.3
+      goal: ar-g11.u8.o4
+      kind: source
+      rationale: Checks that a plainer restatement keeps a verse's parts and condition, as lesson 32 asks.
+      show: q:4:58
+      type: choice
+      prompt: Read the verse. Which plainer restatement keeps both parts and the condition?
+      options:
+      - id: keep
+        text: Give back what you hold in trust to its owners; and if you judge between people, judge fairly.
+        correct: true
+        feedback: Yes. Both parts and the condition are kept.
+      - id: drop
+        text: Give back what you hold in trust, and judge fairly all the time.
+        feedback: The condition about judging between people has been dropped.
+      - id: soft
+        text: Return things when you can, and try to be kind if you judge.
+        feedback: 'This softens both parts: the verse says to restore and to judge justly.'
+      unsure: Check each part of the verse against the restatement.
+      hint: Look for the word if, and the two things named.
+    - id: ar-g11.u8.ca.4
+      goal: ar-g11.u8.o3
+      kind: apply
+      rationale: Applies the plainer style from lesson 31.
+      type: choice
+      prompt: Which greeting and connector suit a talk to classmates?
+      options:
+      - id: plain
+        text: '{w:zumala} with {w:aydan}.'
+        correct: true
+        feedback: Yes. Both are plainer.
+      - id: mix
+        text: '{w:ayyuha} with {w:ilawa}.'
+        feedback: These are formal.
+      - id: half
+        text: '{w:sayyidat} with {w:khitam}.'
+        feedback: These are formal too.
+      unsure: Which phrases did the course call plainer?
+      hint: Match each phrase to the listeners.
+    - id: ar-g11.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: keeping claim and reason when the audience changes.'
+      type: choice
+      prompt: 'A speaker argues: "We should have a silent hour, because some pupils find noise hard." For parents
+        she says: "We should have a silent hour, because it will raise every mark." What happened?'
+      options:
+      - id: changed
+        text: The reason changed, so it is no longer the same argument.
+        correct: true
+        feedback: Yes. A new, unsupported reason replaced the first.
+      - id: fit
+        text: The register rose to fit the parents.
+        feedback: The greeting might rise, but here the reason changed.
+      - id: same
+        text: Nothing important changed.
+        feedback: The listeners are told a different reason.
+      unsure: Compare the words after because.
+      hint: Ask whether both groups are given the same support.
+  b:
+    id: ar-g11.u8.cb
+    title: Check B
+    items:
+    - id: ar-g11.u8.cb.1
+      goal: ar-g11.u8.o2
+      kind: recall
+      rationale: Recalls formal phrases from lesson 30.
+      type: choice
+      prompt: Which phrase announces the end in a formal speech?
+      options:
+      - id: khitam
+        text: '{w:khitam}'
+        correct: true
+        feedback: Yes. It means in closing.
+      - id: ayyuha
+        text: '{w:ayyuha}'
+        feedback: This greets the audience at the start.
+      - id: ilawa
+        text: '{w:ilawa}'
+        feedback: This adds a point.
+      unsure: Which phrase sounds like a finish?
+      hint: Recall where each phrase sat in the example.
+    - id: ar-g11.u8.cb.2
+      goal: ar-g11.u8.o3
+      kind: meaning
+      rationale: Meaning of plainer style, from lesson 31.
+      type: choice
+      prompt: What does a plainer style mean in this course?
+      options:
+      - id: simple
+        text: Simpler, less formal language that is still clear and correct.
+        correct: true
+        feedback: Yes.
+      - id: dialect
+        text: A local dialect.
+        feedback: No dialect is taught, and plainer here is still Modern Standard Arabic.
+      - id: careless
+        text: Careless language with mistakes.
+        feedback: Plainer does not mean careless.
+      unsure: What stays good when the style gets simpler?
+      hint: Think about clarity.
+    - id: ar-g11.u8.cb.3
+      goal: ar-g11.u8.o1
+      kind: source
+      rationale: Reads a verse shown whole and keeps its condition, as the core of a message must be kept.
+      show: q:2:280
+      type: choice
+      prompt: 'Read the verse. A speaker''s plain version says: "Every debtor gets more time." What has changed?'
+      options:
+      - id: cond
+        text: The condition that the debtor is in difficulty has been dropped.
+        correct: true
+        feedback: Yes. The verse ties postponement to that situation.
+      - id: charity
+        text: The verse says remitting the debt is worse than waiting.
+        feedback: 'The verse says the opposite about remitting: it would be better.'
+      - id: none
+        text: Nothing has changed.
+        feedback: The words "And if" begin a condition that the plain version lost.
+      unsure: Find the first condition in the verse.
+      hint: Read the first clause and ask whom it is about.
+    - id: ar-g11.u8.cb.4
+      goal: ar-g11.u8.o4
+      kind: apply
+      rationale: Applies the self-check from lesson 32.
+      type: sort
+      prompt: Which question does each problem fail?
+      categories:
+      - id: core
+        label: Claim or reason
+      - id: style
+        label: Style fit
+      items:
+      - id: i1
+        text: A friends' version drops the because-part.
+        category: core
+        feedback: The reason is gone.
+      - id: i2
+        text: A board version opens with a casual hi.
+        category: style
+        feedback: The greeting does not fit.
+      - id: i3
+        text: One version asks for a bench and the other for a tent.
+        category: core
+        feedback: The claim differs.
+      - id: i4
+        text: A friends' version ends with a very grand close.
+        category: style
+        feedback: The close does not fit.
+      hint: Would the listener learn something different, or only hear it differently?
+    - id: ar-g11.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: keeping the argument while adapting to a new audience.'
+      type: order
+      prompt: A fictional speaker will adapt one argument for young volunteers. Put the steps of the work in order.
+      items:
+      - id: core
+        text: Write the claim and reason down once.
+      - id: adapt
+        text: Using the lines you wrote down, choose a plain greeting and close for the volunteers.
+      - id: check
+        text: Compare the finished version with those lines.
+      - id: fix
+        text: Change whatever that comparison showed did not match.
+      orders:
+      - - core
+        - adapt
+        - check
+        - fix
+      why: The claim and reason must exist before they can be dressed. Comparison needs a finished version, and
+        fixing needs a comparison.
+      hint: Ask what each step needs to already exist.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

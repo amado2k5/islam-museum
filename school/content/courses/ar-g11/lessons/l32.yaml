@@ -1,0 +1,201 @@
+id: ar-g11.u8.l32
+unit: ar-g11.u8
+number: 32
+slug: check-both-versions
+title: Check both versions
+question: How do you check both versions?
+outcome:
+  id: ar-g11.u8.o4
+  can: check two versions of an argument against a model and fix what does not match
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: selfcheck
+  term: self-check
+  plain: looking over your own work against clear questions
+- id: model
+  term: model version
+  plain: a sample answer you compare yours with, not the only correct one
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: Two drafts
+  minutes: 3
+  blocks:
+  - type: story
+    text: A pupil has written an adult version and a classmate version of the library speech. In the classmate version,
+      the reason has vanished.
+  - type: text
+    text: Both drafts look finished, yet one of them no longer argues for anything.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should the pupil look at first?
+    options:
+    - id: core
+      text: Whether both versions have the same claim and reason.
+      correct: true
+      feedback: Yes. That is the heart of the argument.
+    - id: length
+      text: Whether both versions are the same length.
+      feedback: Length can differ while the argument stays whole.
+    - id: spell
+      text: Which greeting looks nicer on the page.
+      feedback: Looks do not tell you whether the argument is complete.
+    unsure: Which problem would change what listeners learn?
+    hint: Think about what must survive every version.
+- id: read
+  title: A three-question self-check
+  minutes: 7
+  blocks:
+  - type: text
+    text: 'A *self-check* asks: Is the claim the same? Is the reason there? Does the style fit the listener? A *model
+      version* shows one good answer, not the only one. There is no partner here; you read your own work slowly.'
+  - type: gloss
+    term: selfcheck
+  - type: gloss
+    term: model
+  - type: words
+    title: Words for this lesson
+    entries:
+    - s5
+    - s12
+    - u8-ask
+  - type: example
+    title: Using the questions
+    setup: A speaker reads a draft.
+    moves:
+    - label: Claim
+      text: Does it match {w:s5} in both versions?
+    - label: Reason
+      text: Is a true fact given in each?
+    - label: Style
+      text: Is the greeting and close right for the listener?
+  - type: text
+    text: A check also looks at honesty. {w:s12} is a wish about being head of the club. With {w:law} it is not
+      a promise, so keep it that way in each version. If a version turns it into a promise, the claim has changed.
+  - type: text
+    text: A self-check cannot replace a teacher. It helps you find gaps you can fix yourself. No Arabic teacher
+      has checked the language of this course.
+  - type: text
+    text: Work through one question at a time. First compare the claims word for word in your head. Then look for
+      the reason in each version. Last, read the greeting and close and imagine who would be listening. If one answer
+      is no, mark the line and rewrite it, then check again.
+  - type: more
+    title: A grammar check you can make
+    text: Look at the condition. If the answer is a nominal sentence or a command, it should begin with fa. The
+      course's grammar lists these cases.
+    source: w:wright-grammar-v2
+- id: try
+  title: Spot the problem
+  minutes: 4
+  blocks:
+  - type: sort
+    id: spot
+    evidence: guided
+    prompt: Which question does each problem fail?
+    categories:
+    - id: claim
+      label: Claim or reason
+    - id: fit
+      label: Style fit
+    items:
+    - id: i1
+      text: A classmate version has no reason.
+      category: claim
+      feedback: The argument is incomplete.
+    - id: i2
+      text: An adult version greets the board as classmates.
+      category: fit
+      feedback: The address does not suit the listeners.
+    - id: i3
+      text: The adult version asks for a pitch, not a library.
+      category: claim
+      feedback: The claim has been swapped.
+    - id: i4
+      text: A classmate version uses very formal closing words.
+      category: fit
+      feedback: The close is out of style.
+    - id: i5
+      text: A wish is turned into a promise.
+      category: claim
+      feedback: The claim is now stronger than it was.
+    hint: Ask whether the listener would learn something different, or only hear it differently.
+- id: repair
+  title: Compare with a model
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Here is a short model. For adults: {w:ayyuha}, {w:u6-open-formal} {w:s5} {w:ilawa}, {w:u7-reason} {w:khitam}, {w:u8-ask} For classmates: {w:zumala}, {w:u6-open-plain} {w:s5} {w:aydan}, {w:u7-reason} {w:akhiran}, {w:u8-ask}'
+  - type: text
+    text: When your version differs from the model, ask why. A good difference suits your listeners; a mistake changes
+      the meaning or loses the reason.
+  - type: choice
+    id: differ
+    evidence: guided
+    prompt: Your version uses a different connector from the model. What does that mean?
+    options:
+    - id: ok
+      text: It can still be good if it suits the listener and keeps the meaning.
+      correct: true
+      feedback: Yes. A model is a guide, not the only answer.
+    - id: fail
+      text: It is wrong, because it does not match the model word for word.
+      feedback: A model is one good answer. Others can be good.
+    - id: ignore
+      text: The connector does not matter at all.
+      feedback: It matters for fit and meaning, even though several can work.
+    unsure: Is a model the only answer?
+    hint: Recall what the lesson said about a model.
+- id: new
+  title: A new topic
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A pupil adapts: "We should add a bench, because visitors get tired." The adult version reads: "Honoured
+      board, we should add a bench."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the main fix?
+    options:
+    - id: reason
+      text: Put the reason about tired visitors back.
+      correct: true
+      feedback: Yes. The claim is there, but the reason is missing.
+    - id: plain
+      text: Make the greeting plain.
+      feedback: The board is an adult audience, so a formal greeting fits.
+    - id: claim
+      text: Change the claim to ask for a new room.
+      feedback: That would change the argument.
+    unsure: Run the three questions in turn.
+    hint: Check claim, then reason, then style.
+    retry:
+      prompt: Another one. A classmate version says, "Honoured audience, please water the plants, because they wilt."
+        What is the main fix?
+      options:
+      - id: greet
+        text: Use a plainer greeting for classmates.
+        correct: true
+        feedback: Yes. The claim and reason are there; the address does not fit.
+      - id: reason
+        text: Remove the reason to make it shorter.
+        feedback: The reason is needed.
+      - id: claim
+        text: Ask for a new pot instead.
+        feedback: That changes the claim.
+recall:
+- id: ar-g11.u8.l32.r1
+  q: What are the three self-check questions?
+  a: Is the claim the same, is the reason there, and does the style fit the listener?
+- id: ar-g11.u8.l32.r2
+  q: Is a model version the only correct answer?
+  a: No. It is one good answer to compare with.
+paper:
+  title: Check by hand
+  text: Write two short versions of one argument about a fictional school library. Put a tick by claim, reason and
+    style for each. Fix any line without a tick.

@@ -1,0 +1,197 @@
+id: ar-g11.u7.l26
+unit: ar-g11.u7
+number: 26
+slug: conditions-that-argue
+title: Conditions that argue
+question: How do conditionals carry an argument?
+outcome:
+  id: ar-g11.u7.o2
+  can: use in and law to argue, saying what may follow and what would have been different
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: argument
+  term: argument
+  plain: a point together with reasons that support it
+- id: unreal
+  term: unreal condition
+  plain: a condition about something that did not happen or is unlikely
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: Two kinds of if
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'At a fictional school meeting, a pupil says: "If we plant trees, the yard will have shade." Another says:
+      "If we had planted them years ago, we would have shade now."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How do the two sentences differ?
+    options:
+    - id: unreal
+      text: The second speaks of something that did not happen.
+      correct: true
+      feedback: Yes. It imagines a past that was different.
+    - id: same
+      text: Both speak of a plan that may still happen.
+      feedback: The words "had planted" and "years ago" point to a past that did not turn out that way.
+    - id: sure
+      text: The first is certain and the second is only a question.
+      feedback: The first is possible, not certain, and the second is not a question.
+    unsure: Look at the time words in each sentence.
+    hint: Compare the verb in the if-part of each sentence.
+- id: read
+  title: In and law
+  minutes: 7
+  blocks:
+  - type: text
+    text: 'An *argument* is a point with reasons. A condition can carry one, because it links a choice to a result.
+      In Arabic, {w:in} marks what is possible. {w:law} marks what did not happen, or is unlikely: an *unreal condition*.'
+  - type: gloss
+    term: argument
+  - type: gloss
+    term: unreal
+  - type: words
+    title: Words for this lesson
+    entries:
+    - s5
+    - s15
+    - in
+    - law
+  - type: example
+    title: Two moves in one speech
+    setup: A fictional speaker wants more shade in a school yard.
+    moves:
+    - label: A possible result
+      text: 'With {w:in}, the speaker can say: if the school plants trees, pupils may rest in the shade.'
+    - label: A lost chance
+      text: 'With {w:law}: {w:s15}'
+  - type: text
+    text: In the last sentence, {w:law} comes with *anna* before a noun clause. The answer starts with *la*, which
+      the course's grammar says is often found there. It shows what would be true if the past had been different.
+  - type: text
+    text: An argument from a lost chance can be fair, but it cannot prove what would have happened. It shows the
+      speaker's reasoning, not a tested result.
+  - type: text
+    text: 'Compare what each particle lets a speaker claim. With {w:in}, the result is open: it may follow if the
+      condition comes true. With {w:law}, the condition is already known not to have happened, or is unlikely. The
+      listener should hear the answer as imagined, not as a report of events.'
+  - type: more
+    title: About the answer of law
+    text: After law the past form is usual in both parts, and the answer often takes la. It never goes before lam.
+    source: w:wright-grammar-v2
+- id: try
+  title: Which particle fits?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: particle
+    evidence: guided
+    prompt: Choose the particle that fits each meaning.
+    categories:
+    - id: in
+      label: 'in: still possible'
+    - id: law
+      label: 'law: did not happen'
+    items:
+    - id: i1
+      text: A trip that may go ahead next month.
+      category: in
+      feedback: It is still open, so it is possible.
+    - id: i2
+      text: A road that was never built.
+      category: law
+      feedback: It did not happen.
+    - id: i3
+      text: A concert the choir might hold next term.
+      category: in
+      feedback: It may still happen.
+    - id: i4
+      text: A prize that nobody entered for last year.
+      category: law
+      feedback: That year is over, so this did not happen.
+    - id: i5
+      text: A garden we could start this spring.
+      category: in
+      feedback: It is still a possible plan.
+    hint: 'Ask: can it still happen?'
+- id: repair
+  title: Do not overstate
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A speaker may slip from possible to certain: "If we open the corner, everyone will read more." The condition
+      tells us what might follow. "Everyone" claims more than the speaker knows.'
+  - type: text
+    text: Before you use a conditional in a speech, ask two questions. Is the condition still possible? Is the answer
+      something you could defend if a listener asked why?
+  - type: choice
+    id: modest
+    evidence: guided
+    prompt: Which version argues honestly?
+    options:
+    - id: may
+      text: If we open the corner, more pupils may read.
+      correct: true
+      feedback: Yes. It links the step to a possible result without promising it.
+    - id: all
+      text: If we open the corner, every pupil will love reading.
+      feedback: No speaker can know this. It claims too much.
+    - id: done
+      text: The corner has already made everyone read more.
+      feedback: The corner is not open yet, so this claims something that has not happened.
+    unsure: Which sentence says only what the speaker could know?
+    hint: Look for words that promise something about everybody.
+- id: new
+  title: A new case
+  minutes: 3
+  blocks:
+  - type: story
+    text: A volunteer at a fictional museum regrets that no signs were put up last summer. Many visitors lost their
+      way.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which sentence carries the regret best?
+    options:
+    - id: unreal
+      text: If we had put up signs, fewer visitors might have lost their way.
+      correct: true
+      feedback: Yes. It speaks of a past that did not happen, which is the job of law.
+    - id: open
+      text: If we put up signs, fewer visitors will lose their way.
+      feedback: This speaks of the future, so it is a plan and not a regret.
+    - id: when
+      text: When we put up signs, visitors lose their way.
+      feedback: This says signs cause the problem, which is the opposite of the idea.
+    unsure: Is the speaker looking back or forward?
+    hint: Decide the time first, then pick the sentence that matches it.
+    retry:
+      prompt: Another one. A choir did not practise, and the concert went badly. Which sentence fits?
+      options:
+      - id: had
+        text: If we had practised, the concert might have gone better.
+        correct: true
+        feedback: Yes. It looks back at what did not happen.
+      - id: will
+        text: If we practise, the concert will go better.
+        feedback: This looks forward, so it is a plan.
+      - id: is
+        text: The concert is better because we practised.
+        feedback: It did not go better, and they did not practise.
+recall:
+- id: ar-g11.u7.l26.r1
+  q: What does in mark, and what does law mark?
+  a: In marks what is possible. Law marks what did not happen or is unlikely.
+- id: ar-g11.u7.l26.r2
+  q: Why is an argument from a lost chance limited?
+  a: It shows the speaker's reasoning, but it cannot prove what would have happened.
+paper:
+  title: Two columns
+  text: Draw two columns headed "May still happen" and "Did not happen". Write two ideas about a fictional school
+    yard in each. Then turn one idea from each column into a sentence with if.

@@ -1,0 +1,2 @@
+### Changed
+- The rules for every agent (`AGENTS.md`) now say what the tools already do: a change writes its release note as a new file of its own under `canary.d/`, no agent writes into another agent's note or opens a release block by hand, and the fold is never run inside the pull request of another change. The founder approved the wording on 16 December 2026; it is the text of section 7 of `docs/delegation/canary-fragments-proposal.md`, applied as written. He also decided who folds: the notes are moved into `CANARY.md` once a day, in a pull request of its own.

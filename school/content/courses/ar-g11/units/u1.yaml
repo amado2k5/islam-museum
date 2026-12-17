@@ -1,0 +1,255 @@
+id: ar-g11.u1
+number: 1
+slug: unit-1
+title: What a condition is
+question: How does a sentence say "if"?
+intro: |
+  A sentence with "if" has two parts that belong together. In this unit you name the parts, meet the Arabic word in, learn why a past-looking verb can speak of later, and find conditions in two verses of the Qur'an. No Arabic teacher has checked the language.
+lessons: [ar-g11.u1.l1, ar-g11.u1.l2, ar-g11.u1.l3, ar-g11.u1.l4]
+likely_error: "Reading every past form as past."
+repair: "Check which word opens the sentence before you read the verb. After in, a past form can speak of now or later, while kana with qad and a past form looks back."
+summary_points:
+  - "A conditional sentence has a condition (shart) and an answer (jawab)."
+  - "In introduces a condition that the speaker treats as possible."
+  - "After in, a past-form verb can have present or future sense; kana with qad and a past form can put the condition in the past."
+  - "In 2:280 and 31:15 the words wa-in open a condition, and the answer in each begins with fa-."
+key_visual: ar-g11-u1-two-parts
+handout:
+  title: The sentence map
+  task: |
+    Draw two boxes joined by an arrow and label them Condition and Answer. Copy the transliteration of the sentence "in darasta l-kharitata 'arafta t-tariqa" into them. Then make a second map for "in tas'al tata'allam". Under each map write whether the sentence says the condition happened, and which word told you.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g11.u1.inv
+  title: Map a sentence with two parts
+  minutes: 30
+  brief: "Four short notes lie on a table in a made-up club room. Find which ones are conditional, map their parts and say what time each one speaks of."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Each note is one sentence in Arabic, shown with its transliteration and meaning. Some have a condition. One does not.
+        - type: inspect
+          id: table
+          prompt: Open each note and read it.
+          clues:
+            - { id: a, label: Note A, reveal: "{w:u1-darasta} (you studied the map)" }
+            - { id: b, label: Note B, reveal: "{w:s2} (if you study the map, you will know the way)" }
+            - { id: c, label: Note C, reveal: "{w:u1-tasal} (if you ask, you learn)" }
+            - { id: d, label: Note D, reveal: "{w:u1-fatahta} (if you open the window, the air comes in)" }
+        - type: sort
+          id: kind
+          evidence: guided
+          prompt: Which notes have a condition and an answer?
+          categories:
+            - { id: cond, label: Condition and answer }
+            - { id: plain, label: Just a report }
+          items:
+            - { id: a, text: "Note A", category: plain, feedback: "Nothing opens a condition. It reports what happened." }
+            - { id: b, text: "Note B", category: cond, feedback: "It opens with in and has two parts." }
+            - { id: c, text: "Note C", category: cond, feedback: "It opens with in." }
+            - { id: d, text: "Note D", category: cond, feedback: "It opens with in." }
+          hint: "Look for the word that opens a condition."
+    - id: map
+      title: Map one note
+      minutes: 12
+      blocks:
+        - type: order
+          id: flow
+          evidence: guided
+          prompt: "Lay out note D. Put the pieces in order: it means, if you open the window, the air comes in."
+          items:
+            - { id: in, text: "in" }
+            - { id: cond, text: "fatahta n-nafidhata" }
+            - { id: ans, text: "dakhala l-hawa'u" }
+          orders:
+            - [in, cond, ans]
+          why: "The particle comes first, then the condition, then the answer."
+          hint: "Ask which word sets up the case."
+        - type: choice
+          id: time
+          evidence: guided
+          prompt: "Note B has two past forms. What time does it speak of?"
+          options:
+            - { id: later, text: "Now or later: it is a case that may come.", correct: true, feedback: "Yes. The past forms follow in." }
+            - { id: past, text: "The past: someone has studied the map.", feedback: "Check the opening word. After in, past forms can speak of later." }
+            - { id: never, text: "No time at all.", feedback: "The sentence does speak of a case that may come." }
+          unsure: "Look at the word at the front."
+          hint: "Ask what the opening word does to the verbs."
+    - id: report
+      title: Explain your map
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different sentence: {w:u1-in-wasala} It means: if the guests arrive, we will begin the show."
+          moves:
+            - { label: Condition, text: "In wasala d-duyufu (if the guests arrive)." }
+            - { label: Answer, text: "Bada'na l-'arda (we will begin the show)." }
+            - { label: Time, text: "Now or later, because in opens the sentence." }
+        - type: teachback
+          id: explain
+          prompt: "Explain note C in three short sentences: its condition, its answer, and what time it speaks of. Then, in Arabic script, turn the report {w:u1-c6} into a condition with in and give it an answer."
+          model: "The condition is in tas'al (if you ask). The answer is tata'allam (you learn). It speaks of now or later, because in leaves the case open. In Arabic: {w:u1-c1}"
+          criteria:
+            - "It names the condition and the answer."
+            - "It says what time the sentence speaks of."
+            - "It gives the opening word as the reason."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A new note says: {w:u1-zaraa} It means: if you plant the seed, it sprouts. A reader says the seed was already planted. What is your reply?"
+          options:
+            - { id: no, text: "The sentence opens with in, so the planting is only possible.", correct: true, feedback: "Yes. The past forms do not report anything done." }
+            - { id: yes, text: "Agreed, because the verbs are past forms.", feedback: "That is the likely error. Check the opening word first." }
+            - { id: maybe, text: "It was planted yesterday, but the sprouting is later.", feedback: "Nothing in the sentence dates the planting." }
+          unsure: "Look at the first word of the note."
+          hint: "Ask what opens the sentence."
+          retry:
+            prompt: "A card says: {w:u1-wasala} (the guests arrived). A reader says this is a condition. Is it?"
+            options:
+              - { id: no, text: "No. Nothing opens a condition; it reports what happened.", correct: true, feedback: "Yes. A past form alone reports the past." }
+              - { id: yes, text: "Yes, every past form sets up a condition.", feedback: "A condition needs a word that opens it, such as in." }
+              - { id: half, text: "Yes, but its answer is missing on purpose.", feedback: "There is no opening word, so there is no condition to answer." }
+  product: "Two sentence maps and a three-sentence explanation."
+  self_check:
+    - "My map shows a condition and an answer for each conditional sentence."
+    - "I checked the opening word before I decided the time."
+    - "I did not call a plain report a condition."
+  paper: "Copy the four transliterations on slips of paper. Put the plain report to one side, then draw the maps for the other three."
+checks:
+  a:
+    id: ar-g11.u1.ca
+    title: Check A
+    items:
+      - id: ar-g11.u1.ca.1
+        goal: ar-g11.u1.o2
+        kind: recall
+        rationale: "Recall of what in marks, from lesson 2."
+        type: choice
+        prompt: "What kind of condition does in introduce?"
+        options:
+          - { id: possible, text: "A possible one: it may happen or it may not.", correct: true, feedback: "Yes. The word leaves the condition open." }
+          - { id: certain, text: "One that is certain to happen.", feedback: "If it were certain, the sentence would not leave it open." }
+          - { id: done, text: "One that has already happened.", feedback: "A condition with in does not report a finished event." }
+        unsure: "Think about what if leaves open in English."
+        hint: "Ask whether the speaker claims the thing will happen."
+      - id: ar-g11.u1.ca.2
+        goal: ar-g11.u1.o3
+        kind: meaning
+        rationale: "Meaning of a past-form verb after in, from lesson 3."
+        type: choice
+        prompt: "In {w:u1-c2} (if you plant a tree, you will find shade), what does the sentence say about the planting?"
+        options:
+          - { id: may, text: "It may happen now or later.", correct: true, feedback: "Yes. It is a case set up, not a report." }
+          - { id: done, text: "It has happened already.", feedback: "Nothing reports the planting as done." }
+          - { id: never, text: "It will not happen.", feedback: "The sentence does not rule it out." }
+        unsure: "Look at the first word."
+        hint: "Ask what the opening word does to the first part."
+      - id: ar-g11.u1.ca.3
+        goal: ar-g11.u1.o4
+        kind: source
+        show: "q:49:6"
+        rationale: "Finding condition and answer in a verse's meaning, from lesson 4."
+        type: choice
+        prompt: "In the English meaning of the verse shown, which part is the answer to the condition?"
+        options:
+          - { id: verify, text: "Verify it.", correct: true, feedback: "Yes. It says what to do if the news is brought." }
+          - { id: tidings, text: "An evil-liver brings you tidings.", feedback: "That is the case set up, so it is the condition." }
+          - { id: lest, text: "Lest you smite some folk in ignorance.", feedback: "That gives the reason for checking, not what follows from the condition." }
+        unsure: "Find the word if, then look for what it asks of the people addressed."
+        hint: "Ask what is to be done in the case."
+      - id: ar-g11.u1.ca.4
+        goal: ar-g11.u1.o1
+        kind: apply
+        rationale: "Naming the condition in a new sentence, from lesson 1."
+        type: choice
+        prompt: "A card says: {w:u1-c1} It means: if you tidy your desk, you will find your papers. Which part is the condition?"
+        options:
+          - { id: read, text: "If you tidy your desk.", correct: true, feedback: "Yes. It opens with the word for if and sets up the case." }
+          - { id: improve, text: "You will find your papers.", feedback: "That says what follows, so it is the answer." }
+          - { id: whole, text: "The whole sentence.", feedback: "The sentence holds two parts." }
+        unsure: "Find the word in."
+        hint: "Ask which part sets up a case."
+      - id: ar-g11.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Applying the opening-word check to a new past form, from the whole unit."
+        type: choice
+        prompt: "A note says: {w:u1-c3} A pupil says, 'the exhibition has ended, because ntaha is past.' Which reply is best?"
+        options:
+          - { id: check, text: "The sentence opens with in, so the ending is only possible here.", correct: true, feedback: "Yes. Check the opening word before the verb." }
+          - { id: agree, text: "Yes: the verb shape settles the time.", feedback: "The shape alone does not settle it. After in, a past form can speak of later." }
+          - { id: deny, text: "The exhibition will never end.", feedback: "Nothing in the sentence says that." }
+        unsure: "Look at the word before the verb."
+        hint: "Ask what opens the sentence."
+  b:
+    id: ar-g11.u1.cb
+    title: Check B
+    items:
+      - id: ar-g11.u1.cb.1
+        goal: ar-g11.u1.o1
+        kind: recall
+        rationale: "Recall of the two names, from lesson 1."
+        type: choice
+        prompt: "What are shart and jawab?"
+        options:
+          - { id: parts, text: "The condition and the answer of a conditional sentence.", correct: true, feedback: "Yes. Shart is the condition and jawab the answer." }
+          - { id: verbs, text: "Two kinds of verb.", feedback: "They name parts of a sentence, not verb shapes." }
+          - { id: words, text: "Two words that both mean if.", feedback: "The word for if in this unit is in. These are names for the two parts." }
+        unsure: "Think of the two boxes of a sentence map."
+        hint: "Ask what each name labels."
+      - id: ar-g11.u1.cb.2
+        goal: ar-g11.u1.o2
+        kind: meaning
+        rationale: "Meaning of in, from lesson 2."
+        type: choice
+        prompt: "A sign says: {w:u1-c4} It means: if you draw the circle, the shape appears. Which reading fits in?"
+        options:
+          - { id: may, text: "Drawing may or may not happen; if it does, the shape follows.", correct: true, feedback: "Yes. The condition is left open." }
+          - { id: did, text: "Somebody drew a circle and the shape has appeared.", feedback: "The sentence does not report that." }
+          - { id: must, text: "You must draw the circle.", feedback: "It states what follows; it gives no order." }
+        unsure: "Ask what the word if leaves open."
+        hint: "Ask whether the sentence reports, orders or sets up a case."
+      - id: ar-g11.u1.cb.3
+        goal: ar-g11.u1.o4
+        kind: source
+        show: "q:2:271"
+        rationale: "Finding conditions in a verse's meaning, from lesson 4."
+        type: choice
+        prompt: "In the English meaning of the verse shown, what follows the condition 'if you hide it and give it to the poor'?"
+        options:
+          - { id: better, text: "It will be better for you.", correct: true, feedback: "Yes. That is what follows the second case in the meaning shown." }
+          - { id: well, text: "It is well.", feedback: "That follows the first case, publishing the alms." }
+          - { id: informed, text: "Allah is Informed of what you do.", feedback: "That closes the verse; it is not what follows that case." }
+        unsure: "Find the second if and read on."
+        hint: "Read what comes right after the second case."
+      - id: ar-g11.u1.cb.4
+        goal: ar-g11.u1.o3
+        kind: apply
+        rationale: "Using kana to decide time, from lesson 3."
+        type: choice
+        prompt: "A note says: {w:u1-c5} It means: if the museum has closed, let us come back tomorrow. What does the condition look at?"
+        options:
+          - { id: back, text: "Something that may already have happened.", correct: true, feedback: "Yes. Kana with qad and a past form looks back." }
+          - { id: later, text: "Something that will happen next week.", feedback: "Kana here keeps the meaning in the past." }
+          - { id: none, text: "No time at all.", feedback: "The question is whether the museum has closed, which has a time." }
+        unsure: "Look for kana in the sentence."
+        hint: "Ask what kana does to the time."
+      - id: ar-g11.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Applying the opening-word check to a plain report, from the whole unit."
+        type: choice
+        prompt: "A card says {w:u1-c6} (you tidied your desk). A pupil says it means 'you may tidy your desk later'. Which reply is best?"
+        options:
+          - { id: plain, text: "No word opens a condition, so it reports the past.", correct: true, feedback: "Yes. A past form alone reports what happened." }
+          - { id: agree, text: "Past forms often mean later, so the pupil is right.", feedback: "That happens after words such as in. There is none here." }
+          - { id: half, text: "It is half of a condition with the other half missing.", feedback: "Nothing opens a condition here." }
+        unsure: "Look for a word at the front that sets up a case."
+        hint: "Ask what opens the sentence."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }

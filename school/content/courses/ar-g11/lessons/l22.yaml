@@ -1,0 +1,194 @@
+id: ar-g11.u6.l22
+unit: ar-g11.u6
+number: 22
+slug: two-openings
+title: Two ways to begin
+question: How do openings differ?
+outcome:
+  id: ar-g11.u6.o2
+  can: choose between a formal and a plainer opening and say why
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: opening
+  term: opening
+  plain: the first sentence of a speech, which says hello or what is coming
+sources:
+- q:2:263
+steps:
+- id: open
+  title: The first ten seconds
+  minutes: 3
+  blocks:
+  - type: story
+    text: Omar is to speak about a fictional school library. He has written two first sentences. One says he is pleased to speak to the listeners. The other says he will talk to them about the library.
+  - type: text
+    text: A listener decides in the first moments whether the speech is meant for them. The opening is the place to show who you are talking to.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which of the two sounds more formal?
+    options:
+    - id: pleased
+      text: '"I am pleased to speak to you about our library."'
+      correct: true
+      feedback: Yes. In this course it is the formal opening.
+    - id: talk
+      text: '"I will talk to you about our library."'
+      feedback: This one goes straight to the topic. In this course it is the plainer opening.
+    - id: same
+      text: They are equally formal.
+      feedback: The course treats them as different layers. Look at how each begins.
+    unsure: Which one begins with the speaker's pleasure at speaking?
+    hint: Compare how each sentence starts.
+- id: read
+  title: Read the two openings
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: opening
+  - type: text
+    text: An *opening* tells listeners who you are speaking to and what is coming. A formal one often starts with courtesy. A plainer one goes to the topic.
+  - type: words
+    title: Two openings
+    entries:
+    - u6-open-formal
+    - u6-open-plain
+  - type: text
+    text: 'The formal sentence begins with a phrase that means "I am pleased". The plainer one begins "I will talk to you about". Both keep the same topic: our library. Which word is formal and which plainer is this course''s guidance, not a rule of grammar, and no Arabic teacher has checked it.'
+  - type: example
+    title: A worked example
+    setup: Omar chooses for a parents' evening.
+    moves:
+    - label: Listeners
+      text: Parents he does not know.
+    - label: Choice
+      text: The formal opening.
+    - label: Why
+      text: The courtesy fits a formal gathering.
+    - label: Check
+      text: The topic is still the library.
+  - type: text
+    text: For his own class, Omar chooses the plainer one. He is not rude, because the plainer sentence still tells them what is coming. In both settings he can add an address before the opening, chosen for the same listeners.
+  - type: text
+    text: Notice that neither opening makes a claim yet. The claim comes after. In a talk like Omar's, the claim might be that the library should open longer. An opening only prepares the listeners for it, so it should be short and should match the address that came just before.
+- id: try
+  title: Pick the opening
+  minutes: 4
+  blocks:
+  - type: sort
+    id: openings
+    evidence: guided
+    prompt: Which opening fits each audience?
+    categories:
+    - id: formal
+      label: The formal opening
+    - id: plain
+      label: The plainer opening
+    items:
+    - id: x1
+      text: A town museum's evening for invited guests
+      category: formal
+      feedback: Invited guests at an evening call for courtesy.
+    - id: x2
+      text: Your own project team on a Monday
+      category: plain
+      feedback: A familiar team can go straight to the topic.
+    - id: x3
+      text: A school assembly with visiting families
+      category: formal
+      feedback: Families who are guests make this a formal setting.
+    - id: x4
+      text: Two classmates who asked what you worked on
+      category: plain
+      feedback: A small, familiar group suits plain words.
+    hint: Ask how familiar the listeners are and how formal the event is.
+- id: repair
+  title: Courtesy without a topic
+  minutes: 3
+  blocks:
+  - type: text
+    text: A formal opening can be all courtesy. Listeners still need to know what you will talk about. Keep the topic.
+  - type: text
+    text: 'A useful check is to read your first two sentences aloud and ask: would a listener now know who I am speaking to and what I will discuss? If either answer is no, add what is missing.'
+  - type: choice
+    id: repair-topic
+    evidence: guided
+    prompt: A speaker says only "I am pleased to speak to you." and then stops to look at notes. What is missing?
+    options:
+    - id: topic
+      text: The topic of the speech.
+      correct: true
+      feedback: Yes. The listeners do not yet know what is coming.
+    - id: formal
+      text: A more formal word.
+      feedback: The sentence is already formal. More formality would not tell them the topic.
+    - id: end
+      text: A closing sentence.
+      feedback: A closing comes at the end. The listeners need the topic first.
+    unsure: What would a listener want to know next?
+    hint: Ask what the listeners still do not know.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-garden
+    evidence: independent
+    prompt: A pupil will tell the neighbours of a school, at a formal open evening, about a garden project. Which opening is best?
+    options:
+    - id: formal
+      text: A formal opening that says she is pleased to speak, and names the garden.
+      correct: true
+      feedback: Yes. It fits the evening and gives the topic.
+    - id: plain
+      text: A plainer opening that says she will talk about the garden.
+      feedback: It gives the topic, but a formal open evening with neighbours calls for the formal layer.
+    - id: bare
+      text: A formal opening with no topic.
+      feedback: The listeners still would not know what she will speak about.
+    unsure: Who is in the room, and what do they need to hear first?
+    hint: Name the listeners, then check the topic is there.
+    reason:
+      prompt: What two things does the best opening do?
+      options:
+      - id: both
+        text: It suits the listeners and names the topic.
+        correct: true
+        feedback: Right.
+      - id: long
+        text: It is long and uses rare words.
+        feedback: Length and rarity do not help a listener.
+      - id: apology
+        text: It apologises and tells a joke.
+        feedback: Neither is needed to fit listeners and topic.
+    retry:
+      prompt: Now she tells her own class about the same garden. Which fits?
+      options:
+      - id: plain
+        text: The plainer opening with the garden named.
+        correct: true
+        feedback: Yes.
+      - id: formal
+        text: The most formal opening she knows.
+        feedback: Her own class is a familiar audience.
+      - id: skip
+        text: No opening; start with the watering times.
+        feedback: Listeners still need to know what is coming.
+recall:
+- id: ar-g11.u6.l22.r1
+  q: How do the two openings differ?
+  a: The formal one begins with courtesy ("I am pleased to speak to you"); the plainer one says "I will talk to you about".
+- id: ar-g11.u6.l22.r2
+  q: What must either opening still tell the listeners?
+  a: What the speech is about.
+explore:
+- title: A kind word
+  text: Read this verse about a kind word and forgiveness. It is not a rule about openings. What might it say to a speaker who is choosing first words?
+  source: q:2:263
+  answer: It values a kind word with forgiveness over giving that is followed by injury. It suggests that how we speak to people matters. It does not name formal or plain openings.
+paper:
+  title: Without a screen
+  text: Write one English opening for a formal evening and one for your own class about a made-up school museum corner. Underline the topic in each. Then note which of the two Arabic openings from the lesson matches each.
