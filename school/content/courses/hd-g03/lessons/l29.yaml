@@ -9,10 +9,7 @@ outcome:
   can: mark the narrator on a report card
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: narrator
   term: narrator
@@ -56,7 +53,7 @@ steps:
     text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. The *teaching* is the message. To find the narrator, look for the words told it. Other names may be in a report.
 
 
-      A card can have two parts. One part shows a name. The other shows a message. Read both parts before you mark. The name may be long, so read it slowly. Take your time and look again.'
+      Our card has two main parts. One part shows a name. The other shows a message. Read both parts before you mark. The name may be long, so read it slowly. Take your time and look again.'
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: A report card
@@ -70,7 +67,7 @@ steps:
     title: Watch how
     setup: Iman looks at her card.
     moves:
-    - label: Look for a name
+    - label: Find the narrator label
       text: She finds Anas ibn Malik.
     - label: Mark it
       text: She colours the name and writes "teller".
@@ -79,7 +76,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: Look at the two cards. They show the two parts of a report.
+    text: Look at the two cards. They show two parts of our report card.
   - type: figure
     asset: hd-g03-u8-mark-cards
   - type: sort
@@ -139,7 +136,7 @@ steps:
         text: It is the longest part.
         feedback: Length does not tell you who spoke.
     unsure: Which part is a person?
-    hint: Look for a name.
+    hint: Look for the words told it.
     retry:
       prompt: 'A card says: "Jabir ibn Abdullah told it. Every good deed is charity." It is from Sahih al-Bukhari 6021. Who is the narrator?'
       options:
@@ -159,4 +156,4 @@ recall:
   a: Anas ibn Malik.
 paper:
   title: Mark a card
-  text: Copy the card about Anas ibn Malik. Circle the teller. Write "teller" beside it.
+  text: Copy the card about Anas ibn Malik. Add Sahih al-Bukhari 13. Circle the teller and write "teller".

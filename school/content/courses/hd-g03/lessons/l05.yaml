@@ -9,10 +9,7 @@ outcome:
   can: choose the careful way to retell a message
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: retell
   term: retell
@@ -64,7 +61,7 @@ steps:
     ref: h:bukhari-6018-g03
     teach_heading: Words that are good
     teach: Abu Hurayrah told this report. Prophet Muhammad taught people who believe in Allah and the Last Day. They should say good things or stay quiet. They should not harm a neighbour. This is part of the report.
-    applies: The report teaches good speech. Our tip is to listen and check words. If someone hurts, frightens or worries you, tell a grown-up you trust. Do this even if you are not sure.
+    applies: The report teaches good speech. Our tip is to listen and check words. But speak up if someone is hurt or frightens you. Tell a grown-up you trust. Do this even if you are not sure.
   - type: gloss
     term: retell
   - type: gloss

@@ -9,10 +9,7 @@ outcome:
   can: name a good deed and call it charity, using the report
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: charity
   term: charity
@@ -28,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A wooden bowl of dates sits on a cloth. Grandad says, "Would you like one?" Jana takes a date. Then she sees a chair out of place. She pushes it in. "Was that charity too?" she asks. Grandad says, "Let us look at a report."
+    text: A wooden bowl of dates sits on a cloth. Grandad knows dates are safe for Jana. "Would you like one?" he asks. Jana takes a date. Then she sees a chair out of place. She pushes it in. "Was that charity too?" she asks. Grandad says, "Let us look at a report."
   - type: figure
     asset: is-g03-dates-bowl
   - type: choice
@@ -61,7 +58,7 @@ steps:
     ref: h:bukhari-6021-g03
     teach_heading: Every good deed
     teach: Prophet Muhammad said that every good deed is charity. Jabir ibn Abdullah told this report.
-    applies: So a good deed counts, big or small. It can be quiet.
+    applies: So a good deed counts, big or small. Ask a grown-up before sharing food. Some food can make a person ill.
   - type: gloss
     term: charity
   - type: gloss
@@ -93,11 +90,11 @@ steps:
       label: Not a good deed
     items:
     - id: share
-      text: Share dates with a friend
+      text: Share crayons with a friend
       category: 'yes'
       feedback: Sharing is good for your friend.
     - id: grab
-      text: Grab all the dates
+      text: Grab all the crayons
       category: 'no'
       feedback: That leaves none for others.
     - id: door

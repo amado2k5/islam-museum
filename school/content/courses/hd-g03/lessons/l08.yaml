@@ -9,10 +9,7 @@ outcome:
   can: choose who to ask when a saying has no source
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: source
   term: source
@@ -56,7 +53,7 @@ steps:
     text: 'A *source* is the place where we can find a saying. To *check* a saying means to look for where it comes from.
 
 
-      A nice saying is not always a hadith. A teller, book and number help us look it up. They do not show by themselves that it is right. Scholars study that. When we are not sure, we can ask.
+      A nice saying is not always a hadith. A teller, book and number help us find it. Finding it is one step. Knowing it is sound is another. Scholars study that. When we are not sure, we can ask.
 
 
       Asking is not rude. It helps us be careful with words about Prophet Muhammad.'
@@ -95,17 +92,17 @@ steps:
       label: Ask a grown-up first
     items:
     - id: a
-      text: Umar told it. Al-Bukhari, report 1.
+      text: Umar told it. Sahih al-Bukhari, report 1.
       category: y
-      feedback: It has both things.
+      feedback: We can find it. Scholars study if it is sound.
     - id: b
       text: A nice line on a cup
       category: n
       feedback: No teller or place is given.
     - id: c
-      text: Anas told it. Al-Bukhari, report 13.
+      text: Anas told it. Sahih al-Bukhari, report 13.
       category: y
-      feedback: It has both things.
+      feedback: We can find it. Scholars study if it is sound.
     - id: d
       text: Someone said it once
       category: n

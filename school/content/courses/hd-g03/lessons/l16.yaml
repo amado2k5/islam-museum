@@ -9,10 +9,7 @@ outcome:
   can: say that we do not judge another person's reason
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: judge
   term: judge
@@ -29,7 +26,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: A basket holds bread, fruit and a jar. A girl carries it to a neighbour. Her classmate says, "She only wants to look good." Their teacher shakes her head gently. "We cannot see inside her heart," the teacher says. "We can choose our own reason."
+    text: A basket holds bread, fruit and a jar. A girl carries it to a neighbour. Her classmate says, "She only wants to look good." Their teacher shakes her head gently. "We cannot see inside her heart," the teacher says. "We can think about our reason and make safe choices."
   - type: figure
     asset: is-g03-food-basket
   - type: choice
@@ -92,18 +89,18 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which reason can you choose?
+    prompt: Which reason can you think about?
     options:
     - id: m
       text: My own reason
       correct: true
-      feedback: Yes. That one is mine to choose.
+      feedback: Yes. That one is mine to think about.
     - id: t
       text: Their reason
-      feedback: I cannot choose what another means.
+      feedback: I cannot know what another means.
     - id: n
       text: No reason at all
-      feedback: I can choose a kind reason.
+      feedback: I can think about my reason.
     unsure: Read the two cards.
     hint: One card is about you. Which one?
 - id: try
@@ -143,7 +140,7 @@ steps:
       - id: k
         text: We cannot know his reason.
         correct: true
-        feedback: Yes. We can choose our own.
+        feedback: Yes. We can think about our own.
       - id: y
         text: Yes, he wants a prize.
         feedback: We cannot see that.
@@ -155,7 +152,7 @@ recall:
   q: Can we see another person's reason?
   a: No, we can see actions but not reasons.
 - id: hd-g03.u4.l16.r2
-  q: What can we choose?
+  q: What can we think about?
   a: Our own reason.
 paper:
   title: My own reason

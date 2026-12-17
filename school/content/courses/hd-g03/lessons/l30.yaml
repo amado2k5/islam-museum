@@ -9,10 +9,7 @@ outcome:
   can: say the message of a report in your own words
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: teaching
   term: teaching
@@ -148,8 +145,8 @@ steps:
         correct: true
         feedback: Yes. It keeps the meaning.
       - id: 'no'
-        text: Only one deed a year counts.
-        feedback: That changes the meaning.
+        text: Only giving money counts as charity.
+        feedback: The report says every good deed.
 recall:
 - id: hd-g03.u8.l30.r1
   q: What is the teaching of a report?
@@ -159,4 +156,4 @@ recall:
   a: No. Keep the message in your own words.
 paper:
   title: Your own words
-  text: Write the teller name. Under it, write the teaching in one sentence. You may copy the sentence on the card.
+  text: Write the teller name. Under it, write the teaching in one sentence. Add Sahih al-Bukhari 2989. You may copy the card's sentence. A grown-up can check the meaning.

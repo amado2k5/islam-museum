@@ -9,10 +9,7 @@ outcome:
   can: name Abu Hurayrah as the narrator of the report about helping with a load
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: narrator
   term: narrator
@@ -53,7 +50,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. A Companion met Prophet Muhammad and believed in him. *Charity* is giving to help, or doing good. Today you learn who told about helping with a load.
+    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. A Companion met Prophet Muhammad, believed in him and stayed Muslim. *Charity* is giving to help, or doing good. Today you learn who told about helping with a load.
 
 
       The name Abu Hurayrah appears on the report card. Look for it, then read what he told. You will meet his name again in this course.'
@@ -137,11 +134,11 @@ steps:
         feedback: Yes. A narrator passes it on.
       - id: made
         text: He made up a new rule.
-        feedback: The narrator did not invent it. He told it.
+        feedback: A narrator's job is to pass it on.
     unsure: Which name was on the teller card?
     hint: Think of the report about small good acts.
     retry:
-      prompt: You see the words "Abu Hurayrah told it." What is Abu Hurayrah?
+      prompt: You see "Sahih al-Bukhari 2989. Abu Hurayrah told it." What is Abu Hurayrah?
       options:
       - id: nar
         text: The narrator
@@ -159,4 +156,4 @@ recall:
   a: Charity.
 paper:
   title: A load to share
-  text: Draw two light bags joined by an arrow. Write the narrator under them. Write one sentence about the teaching.
+  text: Draw two light bags joined by an arrow. Write the narrator under them. Write one sentence about the teaching. Add Sahih al-Bukhari 2989. You may copy the card's sentence. A grown-up can check the meaning.

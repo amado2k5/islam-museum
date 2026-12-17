@@ -9,10 +9,7 @@ outcome:
   can: name Abdullah ibn Umar as the narrator of the report about helping a brother
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: narrator
   term: narrator
@@ -53,10 +50,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A report also comes with a teller. A *narrator* is a person who passes on a report. In these lessons it is a Companion. A Companion met Prophet Muhammad and believed in him. A *report* passes on what was said or done. Today you find one narrator by name.
+    text: 'A report also comes with a teller. A *narrator* is a person who passes on a report. In these lessons it is a Companion. A Companion met Prophet Muhammad, believed in him and stayed Muslim. A *report* passes on what was said or done. Today you find one narrator by name.
 
 
-      You can find a narrator by looking for a name. The name tells who passed it on. Then read what he said.'
+      Look for the words told it. They show who passed it on. Then read what he said.'
   - type: source
     ref: h:bukhari-2442-g03
     teach_heading: Who told it
@@ -137,11 +134,11 @@ steps:
         feedback: Yes. The narrator passes it on.
       - id: make
         text: Makes up a new teaching.
-        feedback: The narrator did not invent it. He heard it and told it.
+        feedback: A narrator's job is to pass it on.
     unsure: Which name was on the teller card?
     hint: Think of the report about brothers.
     retry:
-      prompt: 'A card says: Abdullah ibn Umar told it. What is Abdullah ibn Umar?'
+      prompt: 'A card says: Abdullah ibn Umar told it. It is Sahih al-Bukhari 2442. What is Abdullah ibn Umar?'
       options:
       - id: nar
         text: The narrator
@@ -159,4 +156,4 @@ recall:
   a: A person who passes on a report.
 paper:
   title: Teller and teaching
-  text: Make two boxes on paper. Write the teller in one. Write the teaching in your own words in the other.
+  text: Make two boxes on paper. Write the teller in one. Write the teaching in your own words in the other. Add Sahih al-Bukhari 2442. You may copy the card's sentence. A grown-up can check the meaning.

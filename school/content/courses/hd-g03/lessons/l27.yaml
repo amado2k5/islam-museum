@@ -9,10 +9,7 @@ outcome:
   can: choose kind acts for a guest or a neighbour
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: neighbour
   term: neighbour
@@ -56,7 +53,7 @@ steps:
     text: 'A *neighbour* is a person who lives near you. A *guest* is a person who comes to visit. Abu Shurayh al-Adawi told a report. It tells what Prophet Muhammad taught.
 
 
-      Kindness has many forms. You may have practised greetings and neighbour care before. Kindness can be a greeting or a quiet voice. Greet only a visitor you know, with a grown-up near. You may step away if you feel unsure. Never open the door by yourself.'
+      Kindness has many forms. You may have practised greetings and neighbour care before. Kindness can be a greeting or a quiet voice. Greet only a visitor you know, with a grown-up near. You may step away if you feel unsure. Never open the door by yourself. If someone is hurt or frightens you, tell a grown-up.'
   - type: source
     ref: h:bukhari-6019-g03
     teach_heading: Kind to both

@@ -6,13 +6,10 @@ title: Share one teaching
 question: Can you share one teaching carefully?
 outcome:
   id: hd-g03.u8.o4
-  can: write two sentences that say who told a report and what it teaches
+  can: write who told a report, what it teaches and its number
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: teaching
   term: teaching
@@ -53,7 +50,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'To share carefully, give two things. First say the *narrator*, who told it. Then say the *teaching*, its message. If you are not sure, check the card or ask a grown-up.
+    text: 'To share carefully, give two things. First say the *narrator*, who told it. Then say the *teaching*, its message. Last, say the book and report number. If you are not sure, check the card or ask a grown-up.
 
 
       You can write on paper or say it aloud. Keep it short and true. A short note can still be careful. If a friend asks where it is from, say Sahih al-Bukhari 6021. You do not need to hurry. Read your note once. Check the teller name.'
@@ -61,7 +58,7 @@ steps:
     ref: h:bukhari-6021-g03
     teach_heading: The report to share
     teach: Jabir ibn Abdullah told that Prophet Muhammad said every good deed is charity.
-    applies: You could share this teaching in two short sentences.
+    applies: You could share this in three short sentences.
   - type: gloss
     term: teaching
   - type: gloss
@@ -74,12 +71,14 @@ steps:
       text: '"Jabir ibn Abdullah told this report."'
     - label: What it teaches
       text: '"Every good deed is charity."'
+    - label: Where it is
+      text: '"It is Sahih al-Bukhari 6021."'
 - id: picture
   title: Steps to follow
   minutes: 2
   blocks:
   - type: text
-    text: The picture shows what to do. There are two sentences and one check.
+    text: The picture shows what to do. Say three things, then check.
   - type: figure
     asset: hd-g03-u8-share-two-strip
   - type: order
@@ -93,14 +92,17 @@ steps:
       text: Say who told it.
     - id: what
       text: Say the teaching your way.
+    - id: number
+      text: Add the book and number.
     - id: check
       text: Read it back to check.
     orders:
     - - find
       - who
       - what
+      - number
       - check
-    why: You look first, then say the teller, the teaching, and check.
+    why: Look first. Say teller, teaching and number. Then check.
     hint: What do you need before you write?
 - id: try
   title: Try a new one
@@ -112,44 +114,44 @@ steps:
     prompt: Which note shares a teaching carefully?
     options:
     - id: full
-      text: '"Jabir ibn Abdullah told it. Every good deed is charity."'
+      text: '"Jabir ibn Abdullah told it. Every good deed is charity. Sahih al-Bukhari 6021."'
       correct: true
-      feedback: Yes. It names the teller and the teaching.
+      feedback: Yes. It has the teller, teaching and number.
     - id: noname
       text: '"Somebody said something nice once."'
       feedback: No teller and no clear message are given.
     - id: change
-      text: '"Jabir ibn Abdullah told it. Only coins are charity."'
+      text: '"Jabir ibn Abdullah told it. Only coins are charity. Sahih al-Bukhari 6021."'
       feedback: The name is right, but the message changed.
     reason:
       prompt: Why is it careful?
       options:
       - id: both
-        text: It has a teller and the true teaching.
+        text: It has teller, true teaching and number.
         correct: true
-        feedback: Yes. Both parts are there.
+        feedback: Yes. All three are there.
       - id: long
         text: It is the longest note.
         feedback: A short note can be careful too.
-    unsure: Does it name a teller and keep the message?
-    hint: Look for two parts.
+    unsure: Does it have all three things?
+    hint: Who, what and where.
     retry:
-      prompt: Which note is careful? Al-Numan's report is Sahih al-Bukhari 6011.
+      prompt: Which note is careful?
       options:
       - id: nu
-        text: '"Al-Numan ibn Bashir told it. Believers care like one body."'
+        text: '"Al-Numan ibn Bashir told it. Believers care like one body. Sahih al-Bukhari 6011."'
         correct: true
-        feedback: Yes. It has both parts.
+        feedback: Yes. It has all three things.
       - id: loud
         text: '"Everyone says be nice, so it is a report."'
         feedback: That has no teller and no place to find it.
 recall:
 - id: hd-g03.u8.l32.r1
-  q: What two things do you share?
-  a: Who told it and what it teaches.
+  q: What three things do you share?
+  a: Who told it, what it teaches, and the number.
 - id: hd-g03.u8.l32.r2
   q: What if you are unsure?
   a: Check, or ask a grown-up.
 paper:
-  title: My two sentences
-  text: Pick one report you know. Write who told it. Then write the teaching in your own words.
+  title: My careful note
+  text: Pick one report card. Write who told it and the teaching. Add Sahih al-Bukhari and the number. You may copy the card's sentence. A grown-up can check the meaning.

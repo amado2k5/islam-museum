@@ -9,10 +9,7 @@ outcome:
   can: retell ways to give that do not need money
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: charity
   term: charity
@@ -61,7 +58,7 @@ steps:
     ref: h:bukhari-1445-g03
     teach_heading: Ways to give
     teach: Prophet Muhammad said every Muslim has charity to give. With nothing to give, a person works with their hands. They earn, help themselves and give. If they cannot, they help someone in need. If they cannot do that, they do good and keep from harm.
-    applies: So there are many ways to do good. Keeping from harm counts too. A child does not need to earn money to be kind.
+    applies: So there are many ways to do good. Keeping from harm counts too. This lesson sets no money or work duty for children.
   - type: gloss
     term: charity
   - type: gloss

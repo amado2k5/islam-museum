@@ -9,10 +9,7 @@ outcome:
   can: sort two cards into who told and what was taught
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: teaching
   term: teaching
@@ -70,7 +67,7 @@ steps:
     term: narrator
   - type: example
     title: Watch how
-    setup: 'A card says: Abu Hurayrah. Al-Bukhari, report 6018. Say good words.'
+    setup: 'A card says: Abu Hurayrah. Sahih al-Bukhari, report 6018. Say good words.'
     moves:
     - label: Who told it
       text: Abu Hurayrah.
@@ -99,7 +96,7 @@ steps:
       category: who
       feedback: Anas is a person who told it.
     - id: want
-      text: Want for others what you want
+      text: Want for your brother what you want
       category: what
       feedback: This is the lesson to learn.
     - id: abu
@@ -118,7 +115,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Sami reads a card from Jabir, al-Bukhari report 6021. Which part is the teaching?
+    prompt: Sami reads a card from Jabir, Sahih al-Bukhari report 6021. Which part is the teaching?
     options:
     - id: good
       text: Every good deed is charity
@@ -143,7 +140,7 @@ steps:
         text: It is a person.
         feedback: Look again. It is not a name.
     retry:
-      prompt: A card says Umar told al-Bukhari report 1. Who is the narrator?
+      prompt: A card says Umar told Sahih al-Bukhari report 1. Who is the narrator?
       options:
       - id: umar
         text: Umar

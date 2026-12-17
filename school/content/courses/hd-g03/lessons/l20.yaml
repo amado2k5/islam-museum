@@ -9,14 +9,11 @@ outcome:
   can: choose help that is safe and ask a grown-up when the job is too big
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: need
   term: need
-  plain: something someone needs, or needs help with
+  plain: something a person lacks, like water when thirsty
 - id: report
   term: report
   plain: words passed on about what was said or done
@@ -53,7 +50,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *need* is something someone needs, or needs help with. Some needs are too big or unsafe for one child. A *report* about helping comes from Abdullah ibn Umar. He told what Prophet Muhammad said.
+    text: 'A thirsty child lacks water. That is a *need*. Some needs are too big or unsafe for one child. A *report* about helping comes from Abdullah ibn Umar. He told what Prophet Muhammad said.
 
 
       You can still help in a safe way. You can step back and tell a grown-up. A grown-up does anything sharp, hot or heavy.'
@@ -109,7 +106,7 @@ steps:
     - id: books
       text: Carry a big pile of books
       category: ask
-      feedback: A big pile may be too heavy. Check first.
+      feedback: A big pile may be too heavy. Ask a grown-up to split or carry it.
     - id: pan
       text: A hot pan on the cooker
       category: tell

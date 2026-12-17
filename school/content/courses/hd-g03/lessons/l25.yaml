@@ -9,10 +9,7 @@ outcome:
   can: say that believers care for each other like one body
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
 terms:
 - id: believer
   term: believer
@@ -28,7 +25,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Sana bumps her toe on a chair. Her hands hold the toe. Her eyes look down to check it. She hops to the quiet corner. She sits on a cushion by the window. "Ouch," she says. Her whole self is busy with one small toe.
+    text: Sana walks to a quiet corner by the window. She bumps her toe by the folded mat. "Ouch," she says. Her hands hold the toe. Her eyes look down to check it. She hops to the round cushion and sits. Her whole self is busy with one small toe.
   - type: figure
     asset: is-g03-quiet-corner
   - type: choice

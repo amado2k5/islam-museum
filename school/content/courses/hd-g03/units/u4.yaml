@@ -12,7 +12,7 @@ lessons:
 likely_error: Thinking we can tell what others mean inside.
 repair: We cannot know another's reason for sure.
 summary_points:
-- A kind reason can help others.
+- A kind reason can care for others or yourself.
 - Pause and think before a small job.
 - A quiet act can have a good reason.
 - We do not judge reasons, but we can tell about harm.
@@ -60,12 +60,12 @@ investigation:
       model: My chore is folding towels. My reason is so others have clean towels.
       criteria:
       - My card names one chore.
-      - My reason is kind.
+      - My reason is safe and kind, to others or me.
       - I picked the reason myself.
   product: A small card with a chore and a reason.
   self_check:
   - My card names a chore.
-  - My reason thinks of others.
+  - My reason cares for others or for me.
   - I picked a reason for my card.
   paper: Cut or draw a card. Write the chore and the reason on it.
 checks:
@@ -136,7 +136,7 @@ checks:
       kind: apply
       rationale: Choosing a kind reason.
       type: choice
-      prompt: Ben waters the garden. Which reason is kind?
+      prompt: Ben waters the garden. Which reason is about helping the plant?
       options:
       - id: g
         text: So the plants can grow
@@ -148,8 +148,8 @@ checks:
       - id: s
         text: So he can use the big can
         feedback: That is about the can.
-      unsure: Who or what is helped?
-      hint: Think of the plants.
+      unsure: Think about what water does.
+      hint: Read what each reason is about.
     - id: hd-g03.u4.ca.5
       goal: transfer
       kind: apply
@@ -160,7 +160,7 @@ checks:
       - id: c
         text: We cannot know her reason.
         correct: true
-        feedback: Yes. We choose only our own.
+        feedback: Yes. We can think about our own reason.
       - id: y
         text: Yes, that is certain.
         feedback: We cannot see inside her.
@@ -280,7 +280,4 @@ checks:
       why: Pause, choose, and then do it.
       hint: Thinking comes before doing.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }

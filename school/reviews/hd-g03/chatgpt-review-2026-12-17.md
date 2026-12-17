@@ -650,3 +650,44 @@ All external sources named in this table are references for the passages checked
 6. Rebuild the complete learner PDF with every panel open and conduct a fresh regression review against this register, including the source register, checks, refreshers, exhibition and updated podcast. Verify that each corrected key has one defensible answer and that safety applies across all modern examples. Human reviewers, not this AI report, make the release decision.
 
 **Final disposition: draft; not approved.**
+
+---
+
+## Follow-up in the same chat on the revised course
+
+Asked to check the fixes, it said: "I read 66 of the revised PDF's 320 pages in full and screened all 320 pages
+through a text comparison with the previous version. This was a targeted regression review, not a fresh full visual
+audit." The findings it listed as wholly or partly unresolved, copied from the page by the AI that maintains the
+course (tables laid out as lists):
+
+- H03, p27: "Want for others what you want." Distinguish the report's specific reference to fellow Muslims from its wider classroom application.
+- H04, pp265-275: "A report has a teller and a place." Some feedback still fails to distinguish locating a report from establishing its authenticity.
+- H05, p257: "To share carefully, give two things" and "If a friend asks where it is from…" The collection and report number should always accompany the teaching, not only when requested. Correct the associated exercises, answer keys, exhibition and podcast.
+- H06, p219: "Should say what is good or keep quiet." Repeat the immediate safeguarding exception here.
+- H09, p159: "Carry a big pile of books … Check first." Explicitly direct the child to ask an adult to divide or carry the load.
+- H11, p187: "Share dates with a friend … Sharing is good for your friend." Repeat the adult permission and food allergy precautions.
+- H12, p191: "Every Muslim has charity to give." Explicitly state that the lesson sets no money or work duty for children.
+- M02, pp48,148,181: "A Companion met Prophet Muhammad [honorific sign] and believed in him." Include remaining Muslim consistently.
+- M03, p273: "A report has two parts." Say our learning card shows two parts; a real report may have several narrators.
+- M12, p274: "It is in Sahih al-Bukhari." Add report number 13. Apply consistent local references.
+- M13, pp273,278: "The teller did not make up the teaching." Explain the narrator's role without a blanket guarantee of authenticity.
+- M14, p133: "Which reason is kind?" Ask which reason concerns helping the plant.
+- M16, p275: "You can choose your own reason." Teach reflection and safe choices rather than complete control.
+- M19, p153: "A need is something someone needs, or needs help with." Circular definition.
+- M24: "You can start here. Nothing is locked." Recommend prerequisite lessons or refreshers.
+- M25, p249: "Only one deed a year counts." Some distractors remain implausible.
+- M26, p133: "Think of the plants." The hint identifies the correct option.
+- M27, M49, p244: "Look for a name." Teach children to look for the narrator label.
+- M29: the quiet-corner picture with the sore-toe lesson remains poorly connected.
+- M31, source register: "A tag, not a pinned commit." Record an immutable dataset version.
+- M35, p277: "Pick a report, an object and a case." The next instruction makes the object optional.
+- M36, p260: "Write the teaching in your own words." Extend the copying option and adult-supported meaning check to all paraphrasing tasks.
+- M38, podcast pp279-281: "A report has a teller and a teaching." Retains the oversimplification.
+- M42, p129: "My reason thinks of others." The rubric should also accept self-care reasons.
+
+New findings introduced by the revision:
+
+- R2-H01, High, pp176,181,202,247: "Charity is due for each joint of the body every day" and "removing something harmful from the way." Explain that children are not being assigned these duties and must leave dangerous objects to adults.
+- R2-M01, Medium, p224: "They are from him and he is from them." Explain that it expresses closeness and approval, not literal family membership.
+
+It said it accepted the reason for rejecting M22. The course was not approved.

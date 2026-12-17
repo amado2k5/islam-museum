@@ -18,7 +18,7 @@ summary_points:
 key_visual: hd-g03-u1-narrator-strip
 handout:
   title: Two cards
-  task: Make two cards, a teller and a teaching. Add al-Bukhari and report 13. Say which is which.
+  task: Make two cards, a teller and a teaching. Add Sahih al-Bukhari, report 13. Say which is which.
   needs: Paper and a pencil.
 investigation:
   id: hd-g03.u1.inv
@@ -31,7 +31,7 @@ investigation:
     minutes: 6
     blocks:
     - type: text
-      text: A report has a teller and a teaching. Sort these lines first.
+      text: Our cards show a teller and a teaching. Sort these lines first.
     - type: sort
       id: lines
       evidence: guided
@@ -47,7 +47,7 @@ investigation:
         category: t
         feedback: Anas is a person who told it.
       - id: b
-        text: Want for others what you want
+        text: Want for your brother what you want
         category: m
         feedback: This is an idea to learn.
       - id: c
@@ -66,7 +66,7 @@ investigation:
     - type: teachback
       id: tell
       prompt: Make your two cards. Then say what each one holds.
-      model: 'One card says Anas ibn Malik, al-Bukhari, report 13. One card says, in our words: want for others what you want.'
+      model: 'One card says Anas ibn Malik, Sahih al-Bukhari, report 13. One card says, in our words: want for your brother what you want.'
       criteria:
       - One card names a teller, book and number.
       - One card holds a teaching.
@@ -130,7 +130,7 @@ checks:
       prompt: What is the teaching in this report?
       options:
       - id: w
-        text: Want good for others, as for yourself.
+        text: Want for your brother the good you want.
         correct: true
         feedback: Yes. That is the idea to learn.
       - id: a
@@ -290,7 +290,4 @@ checks:
       unsure: Which note is about him?
       hint: Look for who it speaks of.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }

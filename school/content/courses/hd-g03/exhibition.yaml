@@ -2,20 +2,20 @@ id: hd-g03.exhibition
 title: My three report cards
 minutes: 35
 intro: |
-  This is the last piece of the course. You make report cards for three reports. On each card, mark the narrator. Say the teaching in one sentence. Give one way to live it.
+  This is the last piece of the course. You make report cards for three reports. On each card, mark the narrator. Say the teaching in one sentence. Write Sahih al-Bukhari and the report number. Give one way to live it.
 
-  The page says "three things". There you pick a report, an object and a case. They help with your first card. Then make two more cards on paper.
+  The page shows reports, objects and cases. Pick a report and a case. You may skip the object. They help with your first card. Then make two more cards on paper.
 
   Nothing is typed or sent. Nobody has to mark it.
 steps:
-  - title: Pick your first three things.
+  - title: Pick your first report and case.
     text: "Pick a matching pair: a report and a case. An object is optional. The finished cards show three pairs. A grown-up you trust can read with you. About 5 minutes."
   - title: Make your first card.
-    text: "Write the narrator and draw a circle round the name. Write the teaching in one sentence. Write the report number. You may say it aloud first. About 8 minutes."
+    text: "Write the narrator and draw a circle round the name. Write the teaching in one sentence. Write Sahih al-Bukhari and the report number. You may copy the card sentence. A grown-up can check the meaning. About 8 minutes."
   - title: Say one way to live it.
     text: "Write one small, safe idea for your case. Name a grown-up job to ask, such as your teacher. It is only an idea. You do not have to do it. About 7 minutes."
   - title: Make two more cards.
-    text: "Choose two other reports. Do the same three parts on each card. About 10 minutes."
+    text: "Choose two other reports. Do the same parts on each card. About 10 minutes."
   - title: Check and keep.
     text: "Check each narrator name against its report. Change one sentence to make it clearer. Keep your cards somewhere safe. About 5 minutes."
 cards:
@@ -27,7 +27,7 @@ cards:
     - { id: src-body, label: "Like one body", ref: "h:bukhari-6011-g03", prompt: "Who told it? How do believers care?" }
     - { id: src-guest, label: "Neighbour and guest", ref: "h:bukhari-6019-g03", prompt: "Who told it? Whom should a believer honour?" }
     - { id: src-give, label: "Giving without money", ref: "h:bukhari-1445-g03", prompt: "Who told it? How can someone with no money give?" }
-    - { id: src-words, label: "Good words or quiet", ref: "h:bukhari-6018-g03", prompt: "Who told it? What does a believer say?" }
+    - { id: src-words, label: "Good words or quiet", ref: "h:bukhari-6018-g03", prompt: "Who told it? What does a believer say? Speak up if someone is hurt." }
   places:
     - { id: place-cloth, label: "A cloth for sharing", prompt: "A cloth where food can be put together.", caution: "The cloth is only a thing. The teaching is in the report." }
     - { id: place-shelf, label: "A shelf of books", prompt: "A shelf that holds many books.", caution: "A book on a shelf is not always a book of reports." }
@@ -54,9 +54,9 @@ models:
     comment: "Strong. The teaching keeps the report's meaning. It also shows which part is the writer's own idea."
 rubric:
   - criterion: The narrator
-    look: "No name, or a name from another report."
-    clear: "The right name is marked."
-    strong: "I can say the narrator told it and did not make it up."
+    look: "A wrong name or no report number."
+    clear: "The right name and Sahih al-Bukhari number."
+    strong: "I can say the narrator passed it on."
   - criterion: The teaching
     look: "My sentence adds things the report does not say."
     clear: "One sentence keeps the meaning."
@@ -69,6 +69,6 @@ rubric:
     look: "My card says everything is checked."
     clear: "My card says no scholar has checked these words."
     strong: "I can say these are the school's words, not the exact report."
-paper: "Fold one sheet into three cards. On each card write Narrator, Teaching, Report number and One safe way. Circle each narrator. At the bottom write: these are the school's words, and no scholar has checked them."
+paper: "Fold one sheet into three cards. On each card write Narrator, Teaching, Sahih al-Bukhari number, and One safe way. Circle each narrator. At the bottom write: these are the school's words, and no scholar has checked them."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
