@@ -1,0 +1,148 @@
+id: hd-g01.u5.l2
+unit: hd-g01.u5
+number: 18
+slug: when-i-am-cross
+title: When I am cross
+question: What if I am cross?
+outcome:
+  id: hd-g01.u5.o2
+  can: choose to stay quiet and breathe
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: cross
+    term: cross
+    plain: feeling a bit angry
+sources:
+  - h:bukhari-6018
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami is cross. His drawing tore.
+      - type: figure
+        asset: is-g01-paint
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can help Rami?
+        options:
+          - id: breathe-and-stay-quiet
+            text: Breathe and stay quiet
+            correct: true
+            feedback: Yes. A calm pause.
+            picture: hd-g01-quiet-bubble
+          - id: shout-at-a-friend
+            text: Shout at a friend
+            feedback: A pause helps more.
+            picture: is-g01-drum
+          - id: kick-the-chair
+            text: Kick the chair
+            feedback: A pause helps more.
+            picture: is-g01-shoes
+        unsure: What helps you calm down?
+        hint: He needs a moment.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Feeling cross happens to everyone. It is all right. Rami can be quiet a moment. He breathes slowly. In and out. Then he can find good words. A trusted grown-up can help. If someone hurts him, he tells.
+      - type: gloss
+        term: cross
+      - type: source
+        ref: h:bukhari-6018
+        teach: A report says Prophet Muhammad taught this. Say good things or keep quiet.
+      - type: example
+        title: Hear how Rami pauses
+        setup: His drawing tore.
+        moves:
+          - label: Stop
+            text: Rami closes his lips.
+          - label: Breathe
+            text: He takes two slow breaths.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What does Rami do first?
+        options:
+          - id: he-stays-quiet
+            text: He stays quiet
+            correct: true
+            feedback: Yes. A calm pause.
+            picture: hd-g01-quiet-bubble
+          - id: he-shouts
+            text: He shouts
+            feedback: He pauses first.
+            picture: is-g01-drum
+          - id: he-hits
+            text: He hits
+            feedback: He pauses first.
+            picture: is-g01-broken-cup
+        unsure: What did Rami do?
+        hint: Think of a pause.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Is it all right to feel cross?
+        options:
+          - id: yes-then-pause
+            text: Yes, then pause
+            correct: true
+            feedback: Yes. Feelings are all right.
+            picture: is-g01-heart-card
+          - id: no-never
+            text: No, never
+            feedback: Everyone feels cross sometimes.
+            picture: is-g01-closed-door
+          - id: only-on-birthdays
+            text: Only on birthdays
+            feedback: Any day is all right.
+            picture: is-g01-gift
+        unsure: Do grown-ups feel cross too?
+        hint: Think of everyone.
+        retry:
+          prompt: Maya is cross about a toy. What helps?
+          options:
+            - id: a-quiet-breath
+              text: A quiet breath
+              correct: true
+              feedback: Yes. A calm start.
+              picture: hd-g01-quiet-bubble
+            - id: a-loud-shout
+              text: A loud shout
+              feedback: A breath helps more.
+              picture: is-g01-drum
+            - id: a-thrown-cup
+              text: A thrown cup
+              feedback: A breath helps more.
+              picture: is-g01-cup
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Breathe in and out two times.
+        criteria:
+          - I tried a quiet breath.
+          - I know cross is all right.
+recall:
+  - id: hd-g01.u5.l2.r1
+    q: What if I am cross?
+    a: Stay quiet and breathe.
+  - id: hd-g01.u5.l2.r2
+    q: Who can help?
+    a: A trusted grown-up.
+paper:
+  title: On paper
+  text: Draw a quiet breath as a cloud. Or tell it.
+band: 1-2
+adult_note: Breathe together. Never scold a feeling. Quiet never means hiding hurt or worry.

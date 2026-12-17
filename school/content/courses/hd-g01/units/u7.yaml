@@ -1,0 +1,287 @@
+id: hd-g01.u7
+number: 7
+slug: unit-7
+title: What I like for you
+question: What can we wish for friends?
+intro: We like good things. We can want them for others too.
+lessons:
+  - hd-g01.u7.l1
+  - hd-g01.u7.l2
+  - hd-g01.u7.l3
+  - hd-g01.u7.l4
+likely_error: Some think friends like all we like.
+repair: Want good for others. Ask what helps them.
+summary_points:
+  - Think about what you like.
+  - Wish the same good for others.
+  - Fair sharing is kind.
+key_visual: hd-g01-fair-plates
+handout:
+  title: Two plates
+  task: Put the same number of counters on two.
+  needs: Paper and crayons.
+investigation:
+  id: hd-g01.u7.inv
+  title: Two fair plates
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Take two plates and four counters. Deal one to each until none remain.
+        - type: figure
+          asset: hd-g01-fair-plates
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Count each plate with a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: hd-g01.u7.ca
+    title: Check A
+    items:
+      - id: hd-g01.u7.ca.1
+        goal: hd-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What can we wish for friends?"
+        type: choice
+        prompt: What can we wish for friends?
+        options:
+          - id: good-things
+            text: Good things
+            correct: true
+            feedback: Yes. A good wish hopes for good.
+            picture: is-g01-heart-card
+          - id: bad-things
+            text: Bad things
+            feedback: Wishes are kind.
+            picture: is-g01-rain-cloud
+          - id: nothing
+            text: Nothing
+            feedback: Wishes are kind.
+            picture: is-g01-closed-door
+        unsure: What did Maya wish?
+        hint: Think of what you like.
+      - id: hd-g01.u7.ca.2
+        goal: hd-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a friend?"
+        type: choice
+        prompt: What is a friend?
+        options:
+          - id: someone-you-know-and-like
+            text: Someone you know and like
+            correct: true
+            feedback: Yes. We know and like our friends.
+            picture: is-g01-heart-card
+          - id: someone-never-met
+            text: Someone never met
+            feedback: A friend is someone you know.
+            picture: is-g01-suitcase
+          - id: only-a-toy
+            text: Only a toy
+            feedback: A friend is a person.
+            picture: is-g01-toys
+        unsure: Who did Noor share with?
+        hint: Think of playing.
+      - id: hd-g01.u7.ca.3
+        goal: hd-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: What does the report teach?"
+        show: h:bukhari-13
+        type: choice
+        prompt: What does the report teach?
+        options:
+          - id: want-good-for-others
+            text: Want good for others
+            correct: true
+            feedback: Yes. The report says to want others' good.
+            picture: hd-g01-fair-plates
+          - id: keep-all-for-me
+            text: Keep all for me
+            feedback: Think of others.
+            picture: hd-g01-unfair-plates
+          - id: just-say-goodbye
+            text: Just say goodbye
+            feedback: It speaks of wishing good.
+            picture: is-g01-shoes
+        unsure: What would you like?
+        hint: Think of both plates.
+      - id: hd-g01.u7.ca.4
+        goal: hd-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Two friends want dates. There are four."
+        type: choice
+        prompt: Two friends want dates. There are four.
+        options:
+          - id: two-each
+            text: Two each
+            correct: true
+            feedback: Yes. Two each gives both the same.
+            picture: hd-g01-fair-plates
+          - id: four-for-one
+            text: Four for one
+            feedback: Share them.
+            picture: hd-g01-unfair-plates
+          - id: hide-them
+            text: Hide them
+            feedback: Share them.
+            picture: is-g01-closed-door
+        unsure: Count both.
+        hint: Give one each time.
+      - id: hd-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You like a kind hello. Someone joins."
+        type: choice
+        prompt: You like a kind hello. Someone joins.
+        options:
+          - id: offer-them-one-too
+            text: Offer them one too
+            correct: true
+            feedback: Yes. A hello may please them too.
+            picture: is-g01-speech-bubble
+          - id: shut-them-out
+            text: Shut them out
+            feedback: They may like a hello too.
+            picture: is-g01-closed-door
+          - id: make-a-face
+            text: Make a face
+            feedback: Share the good.
+            picture: is-g01-rain-cloud
+        unsure: What do you wish for yourself?
+        hint: What would you like?
+  b:
+    id: hd-g01.u7.cb
+    title: Check B
+    items:
+      - id: hd-g01.u7.cb.1
+        goal: hd-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is equal?"
+        type: choice
+        prompt: What is equal?
+        options:
+          - id: the-same-for-each
+            text: The same for each
+            correct: true
+            feedback: Yes. Equal means the same for each.
+            picture: hd-g01-fair-plates
+          - id: more-for-me
+            text: More for me
+            feedback: Equal means the same.
+            picture: hd-g01-unfair-plates
+          - id: none-at-all
+            text: None at all
+            feedback: Equal means the same.
+            picture: is-g01-empty-plate
+        unsure: What did Sami do?
+        hint: Count both plates.
+      - id: hd-g01.u7.cb.2
+        goal: hd-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a good wish?"
+        type: choice
+        prompt: What is a good wish?
+        options:
+          - id: a-hope-for-good
+            text: A hope for good
+            correct: true
+            feedback: Yes. A good wish hopes for something good.
+            picture: is-g01-sun
+          - id: a-goodbye
+            text: A goodbye
+            feedback: A wish hopes for good.
+            picture: is-g01-shoes
+          - id: a-cross-word
+            text: A cross word
+            feedback: A wish hopes for good.
+            picture: is-g01-rain-cloud
+        unsure: What did Maya say?
+        hint: Remember the sleeping baby.
+      - id: hd-g01.u7.cb.3
+        goal: hd-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Who can we wish good things for?"
+        show: h:bukhari-13
+        type: choice
+        prompt: Who can we wish good things for?
+        options:
+          - id: others-too
+            text: Others too
+            correct: true
+            feedback: Yes. We can want good for others.
+            picture: hd-g01-fair-plates
+          - id: only-me
+            text: Only me
+            feedback: Think of others.
+            picture: hd-g01-unfair-plates
+          - id: nobody
+            text: Nobody
+            feedback: Wishes are for others too.
+            picture: is-g01-closed-door
+        unsure: Who got dates?
+        hint: Think of two plates.
+      - id: hd-g01.u7.cb.4
+        goal: hd-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You like stories. A friend is bored."
+        type: choice
+        prompt: You like stories. A friend is bored.
+        options:
+          - id: share-a-story
+            text: Share a story
+            correct: true
+            feedback: Yes. Your friend may enjoy a story too.
+            picture: is-g01-book
+          - id: hide-the-book
+            text: Hide the book
+            feedback: Share what you like.
+            picture: is-g01-closed-door
+          - id: tear-a-page
+            text: Tear a page
+            feedback: We care for books.
+            picture: is-g01-broken-cup
+        unsure: Would a friend like it?
+        hint: What do you enjoy?
+      - id: hd-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend needs dry shoes. What helps?"
+        type: choice
+        prompt: A friend needs dry shoes. What helps?
+        options:
+          - id: ask-a-trusted-grown-up-to-help
+            text: Ask a trusted grown-up to help
+            correct: true
+            feedback: Yes. A trusted grown-up can find safe shoes.
+            picture: is-g01-shoes
+          - id: laugh-at-them
+            text: Laugh at them
+            feedback: Wish them well.
+            picture: is-g01-drum
+          - id: hide-yours
+            text: Hide yours
+            feedback: Wish them well.
+            picture: is-g01-closed-door
+        unsure: What would you like?
+        hint: Who can help you?
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }

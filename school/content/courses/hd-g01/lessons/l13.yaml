@@ -1,0 +1,148 @@
+id: hd-g01.u4.l1
+unit: hd-g01.u4
+number: 13
+slug: who-do-we-greet
+title: Who do we greet?
+question: Who do we greet?
+outcome:
+  id: hd-g01.u4.o1
+  can: say we greet known and new people
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: greeting
+    term: greeting
+    plain: kind words we say when meeting
+sources:
+  - h:bukhari-12
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami has a ball. Two children come over.
+      - type: figure
+        asset: is-g01-ball
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who can Sami greet, with help?
+        options:
+          - id: both-of-them
+            text: Both of them
+            correct: true
+            feedback: Yes. Known and new.
+            picture: is-g01-heart-card
+          - id: only-his-friend
+            text: Only his friend
+            feedback: The new child can be greeted too.
+            picture: is-g01-ball
+          - id: nobody
+            text: Nobody
+            feedback: A greeting is kind.
+            picture: is-g01-closed-door
+        unsure: Who is there?
+        hint: His grown-up is beside him.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami knows one child well. The other child is new. His trusted grown-up stands beside him. Sami greets them both. A friendly hello can welcome anyone. Salam is the Muslim greeting of peace. It is good to greet a known friend too. Greet new people with your trusted grown-up beside you.
+      - type: gloss
+        term: greeting
+      - type: source
+        ref: h:bukhari-12
+        teach: A report says Prophet Muhammad taught this. Greet those you know and others.
+      - type: example
+        title: Hear how Sami greets
+        setup: Two children come to the park.
+        moves:
+          - label: Stay
+            text: Sami stays near his trusted grown-up.
+          - label: Greet
+            text: He greets both children.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which greeting is kind?
+        options:
+          - id: peace-be-with-you
+            text: Peace be with you
+            correct: true
+            feedback: Yes. A warm greeting.
+            picture: is-g01-speech-bubble
+          - id: go-away
+            text: Go away
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+          - id: a-loud-bang
+            text: A loud bang
+            feedback: A bang may startle them.
+            picture: is-g01-drum
+        unsure: What could Sami say?
+        hint: Which one welcomes?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A new girl arrives. What can he do?
+        options:
+          - id: greet-with-his-trusted-grown-u
+            text: Greet with his trusted grown-up
+            correct: true
+            feedback: Yes. Safe and kind.
+            picture: is-g01-heart-card
+          - id: run-off-alone
+            text: Run off alone
+            feedback: Stay near a trusted grown-up.
+            picture: is-g01-shoes
+          - id: turn-his-back
+            text: Turn his back
+            feedback: A greeting welcomes.
+            picture: is-g01-closed-door
+        unsure: Who helps him?
+        hint: Stay safe and be friendly.
+        retry:
+          prompt: Lina sees a known friend. What helps?
+          options:
+            - id: a-warm-hello
+              text: A warm hello
+              correct: true
+              feedback: Yes. Friends like hello.
+              picture: is-g01-speech-bubble
+            - id: a-frown
+              text: A frown
+              feedback: A hello is kinder.
+              picture: is-g01-rain-cloud
+            - id: hiding
+              text: Hiding
+              feedback: Greet them warmly.
+              picture: is-g01-closed-door
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Greet someone with a trusted grown-up.
+        criteria:
+          - I greeted with a trusted grown-up.
+          - I used kind words.
+recall:
+  - id: hd-g01.u4.l1.r1
+    q: Whom do we greet?
+    a: Known and new people.
+  - id: hd-g01.u4.l1.r2
+    q: Who stays beside you?
+    a: A trusted grown-up.
+paper:
+  title: On paper
+  text: Practise a hello with two toys.
+band: 1-2
+adult_note: A friendly hello can be for anyone. Salam is the Muslim greeting of peace. Saying salam to non-Muslims is debated. Ask someone trusted. A friendly hello is a kind choice too.
