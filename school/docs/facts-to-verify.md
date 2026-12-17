@@ -480,3 +480,13 @@ No person has checked any of these.
 - **Dates:** Hijri years are mostly the course's own conversions, marked converted; several museum records rest on
   Wikipedia and Wikidata, and the books they cite were not opened.
 - **Course framing:** the definitions of document, account and colonial rule; all fictional cases.
+
+## Qur'an 8 (`qr-g08`), 16 December 2026: for a reciter and a scholar
+
+1. The three kinds of stop, the poor stop and going back, restated from Ibn al-Jazari (unit 3).
+2. "No stop is obligatory or forbidden except for a reason", and what the two marks in 49:1 to 13 allow.
+3. The word numbers of the stop marks and the plain restatements of 49:1 to 13, above all 49:9 and 49:12.
+4. The commentary attributed to Ibn Kathir, read in an English abridgement only.
+5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
+6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.
+

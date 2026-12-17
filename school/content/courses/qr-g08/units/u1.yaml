@@ -1,0 +1,256 @@
+id: qr-g08.u1
+number: 1
+slug: unit-1
+title: Following the passage
+question: How can you find your way through thirteen verses?
+intro: |
+  Before you weigh what a verse says, you need to find it. In this unit you learn what this course can and cannot do, follow the topics of al-Hujurat 1 to 13 in order, point to a single word, and tell apart the two small stop marks printed in these verses.
+lessons: [qr-g08.u1.l1, qr-g08.u1.l2, qr-g08.u1.l3, qr-g08.u1.l4]
+likely_error: "Thinking a page can tell you whether your recitation is right."
+repair: "Ask what reaches the page. It shows words, numbers and marks; it hears nothing. Take questions about your voice to a qualified listener."
+summary_points:
+  - "This course helps you find places, restate meanings and read two stop marks. It cannot check your recitation."
+  - "The passage moves from manners with the messenger to checking news, making peace, speech about others, and words to all people."
+  - "A word reference gives surah, verse and word, counting from the right and leaving out the opening line and stop marks."
+  - "Sili says you may stop but continuing is preferred; jim says both are allowed."
+key_visual: qr-g08-u1-passage-map
+handout:
+  title: My passage card
+  task: |
+    List the five parts of the passage with their verse numbers. Point to two words with surah, verse and word number. Draw the two stop marks of verse 49:1 and write what each says. End with one question you would ask a qualified listener.
+  needs: Paper, a pen and a printed copy of verses 49:1 to 13.
+investigation:
+  id: qr-g08.u1.inv
+  title: A guide card for a new reader
+  minutes: 20
+  brief: "A new member of a study circle wants one card that helps them find their way through al-Hujurat 1 to 13, and that says honestly what a card cannot do."
+  steps:
+    - id: limits
+      title: What the card can promise
+      minutes: 4
+      blocks:
+        - type: sort
+          id: limits-sort
+          evidence: guided
+          prompt: Which lines may go on the card?
+          categories:
+            - { id: yes, label: "A card can do this" }
+            - { id: no, label: "A card cannot promise this" }
+          items:
+            - { id: a, text: "List which verses speak about checking news.", category: yes, feedback: "Verse numbers and topics can be written down." }
+            - { id: b, text: "Make sure the reader recites soundly.", category: no, feedback: "A card cannot hear anyone." }
+            - { id: c, text: "Suggest taking a question about reading aloud to a teacher.", category: yes, feedback: "A card can point to a person who can listen." }
+            - { id: d, text: "Tell whether the reader's last pause was good.", category: no, feedback: "Someone must hear the pause." }
+          hint: "Ask whether the line needs ears."
+    - id: parts
+      title: The route
+      minutes: 5
+      blocks:
+        - type: order
+          id: route
+          evidence: guided
+          prompt: "Arrange these lines in the order of the passage."
+          items:
+            - { id: voice, text: "Lowering voices before the messenger" }
+            - { id: news, text: "Checking a wrongdoer's news" }
+            - { id: brothers, text: "Believers are brothers" }
+            - { id: names, text: "No hurtful nicknames" }
+            - { id: nations, text: "Nations and tribes, to know one another" }
+          orders:
+            - [voice, news, brothers, names, nations]
+          why: "These belong to verses 2 and 3, 6, 10, 11 and 13."
+          hint: "Think of the five parts: which one holds each line?"
+    - id: match
+      title: Verse to topic
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "q:49:11"
+          teach: |
+            Do not mock other people, find fault with one another or use hurtful nicknames. Those who do not repent of this are wrongdoers.
+        - type: source
+          ref: "q:49:13"
+          teach: |
+            All people were made into nations and tribes to know one another. The most honoured with Allah is the one most mindful of Him.
+        - type: sort
+          id: match-sort
+          evidence: guided
+          prompt: Which verse would you write beside each need?
+          categories:
+            - { id: eleven, label: "Verse 11" }
+            - { id: thirteen, label: "Verse 13" }
+          items:
+            - { id: a, text: "A player is being given a mocking nickname.", category: eleven, feedback: "Verse 11 speaks of nicknames. Also tell a trusted adult." }
+            - { id: b, text: "Someone boasts that their family makes them better.", category: thirteen, feedback: "Verse 13 speaks of where honour with Allah lies." }
+            - { id: c, text: "A pupil laughs at how another group talks.", category: eleven, feedback: "Verse 11 forbids one group mocking another." }
+            - { id: d, text: "Pupils ask why peoples differ.", category: thirteen, feedback: "Verse 13 gives knowing one another as a purpose." }
+          hint: "Ask whether the need is about mocking or about peoples and honour."
+    - id: finish
+      title: Finish the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "Explain your card to the new reader in a few sentences: the order of topics, and what the card cannot do."
+          model: |
+            The passage starts with manners toward the messenger (verses 1 to 5), then checking news (6 to 8), making peace (9 and 10), speech about others (11 and 12), and words to all people (13). The card cannot hear you, so take questions about your reading to a qualified listener.
+          criteria:
+            - "The five topics are in order."
+            - "Verse numbers are given."
+            - "The card says it cannot check recitation."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A friend wants to add the line \"Follow this card and your pauses will be right\". What do you do?"
+          options:
+            - { id: change, text: "Replace it with a line to ask a listener.", correct: true, feedback: "Yes. A card cannot hear a pause." }
+            - { id: keep, text: "Keep it, as the card lists the stop marks.", feedback: "Listing marks does not show how someone reads aloud." }
+            - { id: bold, text: "Keep it, but print it in larger letters.", feedback: "Size does not make the promise true." }
+          unsure: "Can the card hear?"
+          hint: "Ask what the line promises and what a card can know."
+          retry:
+            prompt: "Another friend wants to add \"If the verse numbers are right, the reading is right\". What do you do?"
+            options:
+              - { id: cut, text: "Cut it: numbers do not check a voice.", correct: true, feedback: "Yes. Numbers locate places; they do not judge reading." }
+              - { id: allow, text: "Allow it, since numbers can be checked.", feedback: "The numbers can be checked, but the claim is about reading aloud." }
+              - { id: move, text: "Move it to the top of the card.", feedback: "Moving it does not make it true." }
+  product: "A guide card with the five parts and their verse numbers, and one honest line about what it cannot do."
+  self_check:
+    - "The five parts are in the order of the passage."
+    - "Each part has its verse numbers."
+    - "No line promises to check anyone's voice."
+    - "The card tells the reader whom to ask."
+  paper: "Do each step on one sheet: two columns for what a card can and cannot do, the five parts in order, then your final card."
+checks:
+  a:
+    id: qr-g08.u1.ca
+    title: Check A
+    items:
+      - id: qr-g08.u1.ca.1
+        goal: qr-g08.u1.o1
+        kind: recall
+        rationale: "Recall of the course's limits, from lesson 1."
+        type: choice
+        prompt: "Which of these can this course not do?"
+        options:
+          - { id: hear, text: "Judge your recitation.", correct: true, feedback: "Yes. It has no recording and cannot hear you." }
+          - { id: find, text: "Help you find a printed word.", feedback: "It can do that with numbers." }
+          - { id: mean, text: "Restate what a verse says.", feedback: "It does that in plain words." }
+        unsure: "Which one needs hearing?"
+        hint: "Ask what each task needs."
+      - id: qr-g08.u1.ca.2
+        goal: qr-g08.u1.o4
+        kind: meaning
+        rationale: "Meaning of jim, from lesson 4."
+        type: choice
+        prompt: "What does the mark jim say?"
+        options:
+          - { id: both, text: "Stop or go on: both are fine.", correct: true, feedback: "Yes. Neither is preferred." }
+          - { id: sili, text: "You may stop; continuing is better.", feedback: "That is what sili says." }
+          - { id: end, text: "The verse ends at this very place.", feedback: "A verse end is shown by its number." }
+        unsure: "Does jim prefer one of the two?"
+        hint: "Recall the two marks and compare them."
+      - id: qr-g08.u1.ca.3
+        goal: qr-g08.u1.o2
+        kind: source
+        show: "q:49:6"
+        rationale: "Placing a verse in the order of the passage, from lesson 2."
+        type: choice
+        prompt: "Read this verse. In the passage, which topic comes just before the part it begins?"
+        options:
+          - { id: manners, text: "The messenger and manners.", correct: true, feedback: "Yes. Verses 1 to 5 come before the news verses." }
+          - { id: peace, text: "Making peace between groups.", feedback: "Peace comes after news, in verses 9 and 10." }
+          - { id: speech, text: "Mocking and backbiting.", feedback: "Those come later, in verses 11 and 12." }
+        unsure: "What are verses 1 to 5 about?"
+        hint: "Find this verse's number, then think of what precedes it."
+      - id: qr-g08.u1.ca.4
+        goal: qr-g08.u1.o3
+        kind: apply
+        rationale: "Writing a word reference, from lesson 3."
+        type: choice
+        prompt: "A pupil means the third word of verse 7 in surah 49. Which reference is right?"
+        options:
+          - { id: right, text: "49:7, word 3", correct: true, feedback: "Yes. Surah, verse, then word." }
+          - { id: flip, text: "49:3, word 7", feedback: "That is verse 3, word 7." }
+          - { id: seven, text: "7:49, word 3", feedback: "The surah number comes first." }
+        unsure: "Which number names the surah?"
+        hint: "Recall the order of the three numbers."
+      - id: qr-g08.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: trusting a page to judge a reading."
+        type: choice
+        prompt: "A boy ticks every stop mark on a worksheet and then reads aloud alone. He says the worksheet proves he read well. What is the best reply?"
+        options:
+          - { id: ear, text: "Ticks show sight, so ask a listener.", correct: true, feedback: "Yes. The worksheet heard nothing." }
+          - { id: yes, text: "Full ticks mean his pauses were right.", feedback: "Ticking marks on paper is not hearing a pause." }
+          - { id: redo, text: "He should tick the marks a second time.", feedback: "A second tick still does not listen to him." }
+        unsure: "What did the worksheet record?"
+        hint: "Ask who or what heard him."
+  b:
+    id: qr-g08.u1.cb
+    title: Check B
+    items:
+      - id: qr-g08.u1.cb.1
+        goal: qr-g08.u1.o3
+        kind: recall
+        rationale: "Recall of how words are counted, from lesson 3."
+        type: choice
+        prompt: "When numbering the words of verse 49:1, where does word 1 begin?"
+        options:
+          - { id: after, text: "After the opening line.", correct: true, feedback: "Yes. The opening line is not counted." }
+          - { id: open, text: "With the first word of the opening line.", feedback: "The opening line is shown but not numbered in this surah." }
+          - { id: left, text: "At the far left of the first line.", feedback: "Arabic runs from right to left." }
+        unsure: "Think of what is printed in front of verse 1."
+        hint: "Recall what the count leaves out."
+      - id: qr-g08.u1.cb.2
+        goal: qr-g08.u1.o4
+        kind: meaning
+        rationale: "Meaning of sili, from lesson 4."
+        type: choice
+        prompt: "What does it mean that continuing is preferred at a sili mark?"
+        options:
+          - { id: may, text: "You may stop; going on is favoured.", correct: true, feedback: "Yes. A preference is not a ban." }
+          - { id: ban, text: "Stopping there is not allowed at all.", feedback: "Sili says you may stop." }
+          - { id: equal, text: "Neither stopping nor going on is favoured.", feedback: "That is the meaning of jim." }
+        unsure: "Is a preference the same as a ban?"
+        hint: "Recall both halves of what sili says."
+      - id: qr-g08.u1.cb.3
+        goal: qr-g08.u1.o2
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading verse 13 for its audience and place, from lesson 2."
+        type: choice
+        prompt: "Read this verse. What changes here compared with the opening of the passage?"
+        options:
+          - { id: all, text: "It speaks to all people.", correct: true, feedback: "Yes. Verse 1 speaks to believers; this one to all people." }
+          - { id: same, text: "It speaks to believers again.", feedback: "Look at how the verse begins." }
+          - { id: one, text: "It speaks to one person only.", feedback: "The words are to many: all people." }
+        unsure: "Who is addressed in the first words of the English?"
+        hint: "Compare who is being called."
+      - id: qr-g08.u1.cb.4
+        goal: qr-g08.u1.o1
+        kind: apply
+        rationale: "Applying the course's limits, from lesson 1."
+        type: choice
+        prompt: "A girl asks you whether the way she paused in verse 49:9 was good. What do you do?"
+        options:
+          - { id: send, text: "Suggest she reads it to a qualified teacher.", correct: true, feedback: "Yes. You can show printed marks, but a listener judges the reading." }
+          - { id: mark, text: "Tell her it was good if a mark is there.", feedback: "A mark in print does not show how she read." }
+          - { id: page, text: "Ask her to check the printed verse number again.", feedback: "The number locates the verse; it says nothing about her pause." }
+        unsure: "Who can judge a pause?"
+        hint: "Ask what you can see and what must be heard."
+      - id: qr-g08.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A reading chart says, \"Colour in each mark you pass, and your recitation is complete.\" What is wrong with it?"
+        options:
+          - { id: voice, text: "Colouring cannot show how a voice sounded.", correct: true, feedback: "Yes. Only someone who hears the reader can tell." }
+          - { id: few, text: "It should ask for more colours on each mark.", feedback: "More colours would still not hear anyone." }
+          - { id: marks, text: "Marks in print should be ignored entirely.", feedback: "Marks are useful guidance. The problem is the promise about recitation." }
+        unsure: "What would the chart know about your voice?"
+        hint: "Ask what the chart can record."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

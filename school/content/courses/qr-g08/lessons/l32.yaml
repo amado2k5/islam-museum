@@ -1,0 +1,139 @@
+id: qr-g08.u8.l32
+unit: qr-g08.u8
+number: 32
+slug: verse-twelve-in-its-place
+title: Unseen harm in its place
+question: How do you explain verse 12 in context?
+outcome:
+  id: qr-g08.u8.o4
+  can: explain verse 12 with its place, plain words, a commentary's explanation and one limit
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: suspicion, term: suspicion, plain: "thinking that someone has done wrong without being sure" }
+  - { id: backbiting, term: backbiting, plain: "saying about someone who is not there something true that they would dislike" }
+sources: ["q:49:12", "h:muslim-2589", "w:tafsir-ibn-kathir-abridged", "w:tanzil-pause-marks", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: A claim about the verse
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "Verse 12 forbids all suspicion, and it means you must never tell anyone about another person."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best first step with this claim?
+        options:
+          - { id: read, text: "Compare it with the verse's words.", correct: true, feedback: "Yes. Strong words such as all and never need to be checked." }
+          - { id: accept, text: "Accept it, since it sounds careful.", feedback: "Sounding careful does not make it what the verse says. Compare first." }
+          - { id: drop, text: "Drop the verse, since the claim is strict.", feedback: "The claim is the pupil's. Check the verse itself before judging anything." }
+        unsure: "Think about which words in the claim could be too wide."
+        hint: "Ask whether the verse uses words as wide as hers."
+
+  - id: read
+    title: Gather the four things
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          **Place.** Verse 11 forbids mocking, fault-finding and hurtful nicknames. Verse 12 goes on to harms that the other person may not see. Verse 13 then speaks to all people.
+      - type: source
+        ref: "q:49:12"
+        teach: |
+          This verse tells believers to avoid much suspicion, because some suspicion is a sin. It says not to spy and not to backbite one another. It pictures eating the flesh of a dead brother, which you would hate. It tells them to be mindful of God, who accepts repentance and is Merciful.
+      - type: gloss
+        term: suspicion
+      - type: gloss
+        term: backbiting
+      - type: source
+        ref: "h:muslim-2589"
+        teach: |
+          A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that backbiting is mentioning your brother in a way he dislikes. If what is said is true, it is backbiting; if it is not, it is a false accusation.
+      - type: text
+        text: |
+          **Commentary.** Ibn Kathir explains that the suspicion meant is suspicion without grounds about how others behave.
+
+          **Limit.** The verse says "much" and "some", so it does not call every suspicion a sin.
+      - type: verse
+        ref: "q:49:12"
+        marks:
+          - { words: [11], label: "The printed mark after this word: you may stop, but continuing is preferred." }
+          - { words: [17, 25, 27], label: "The printed mark after each of these words: stopping or continuing are both allowed." }
+        teach: |
+          The marks come from the printed text. This course cannot check your recitation; a qualified teacher can, arranged with a parent or trusted adult.
+      - type: more
+        title: Where the notes come from
+        text: "An AI read an English abridgement of Ibn Kathir's commentary for this course, and no scholar has checked how it is restated."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: Where the marks come from
+        text: "The two marks are explained on the Tanzil Project's page about pause marks. The school restates it in its own words."
+        source: "w:tanzil-pause-marks"
+      - type: safety
+        title: Telling to stop harm
+        text: "If someone is being hurt, threatened or bullied, tell a trusted adult straight away. You may report it even if it happened only once, without proof and without confronting anyone first. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult."
+      - type: more
+        title: Speaking up to stop harm
+        text: "This is from Al-Nawawi's Riyad al-Salihin, in the chapter on backbiting that is allowed (in Arabic). An AI read the start of it; no scholar has checked the restatement."
+        source: "w:nawawi-riyad-backbiting"
+      - type: example
+        title: A worked example
+        setup: "A pupil explains the part about backbiting."
+        moves:
+          - { label: Verse, text: "Believers are told not to backbite one another." }
+          - { label: Report, text: "A report says that even a true remark can be backbiting if the person would dislike it." }
+
+  - id: try
+    title: Which fits the verse?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: fits
+        evidence: guided
+        prompt: "Which sentence about verse 12 says neither more nor less than the verse does?"
+        options:
+          - { id: much, text: "Avoid much suspicion, as some of it is a sin.", correct: true, feedback: "Yes. It keeps the words much and some." }
+          - { id: all, text: "Every suspicion a person has is a sin.", feedback: "This widens some into every." }
+          - { id: spy, text: "Spying is allowed when your suspicion is true.", feedback: "The verse says not to spy and gives no such opening." }
+        unsure: "Look for the words about how much."
+        hint: "Ask which sentence keeps the verse's own amounts."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a group chat, friends share a true but embarrassing story about a teammate who is not in it. There is no safety concern that needs the story to be told. What fits the verse and the report?"
+        options:
+          - { id: not, text: "Do not add to it, because truth does not make it harmless.", correct: true, feedback: "Yes. The report counts a true remark as backbiting if the person would dislike it." }
+          - { id: true, text: "Share it, because only false stories are backbiting.", feedback: "A false story is named as an accusation. A true one can still be backbiting." }
+          - { id: dig, text: "Search the teammate's old messages to see what else is there.", feedback: "That is spying, which the verse tells believers not to do." }
+        unsure: "Think about what the report says when the words are true."
+        hint: "Ask whether being true changes what the teammate would feel."
+        reason:
+          prompt: "What supports this?"
+          options:
+            - { id: dislike, text: "The report asks if the person would dislike it.", correct: true, feedback: "Yes. That is how it describes backbiting." }
+            - { id: chat, text: "The verse's own words name group chats and school teams.", feedback: "It names neither. This is our use of it." }
+            - { id: silent, text: "Nobody may ever mention another person for any reason.", feedback: "That goes too far. Telling to stop harm is different." }
+        retry:
+          prompt: "A pupil sees a classmate leave early and thinks, \"She must be skipping.\" She has no other clue. What fits verse 12?"
+          options:
+            - { id: hold, text: "Do not build on it, as there are no grounds for it.", correct: true, feedback: "Yes. A thought can come unchosen; Ibn Kathir explains suspicion without grounds is meant." }
+            - { id: follow, text: "Follow her to find out whether the thought is right.", feedback: "That turns a guess into spying." }
+            - { id: tell, text: "Tell friends it is probably true, to see what they know.", feedback: "That spreads a guess about someone who is not there." }
+
+recall:
+  - { id: qr-g08.u8.l32.r1, q: "What three harms does verse 12 tell believers to keep away from?", a: "Much suspicion, spying and backbiting." }
+  - { id: qr-g08.u8.l32.r2, q: "According to the report in Sahih Muslim, is a true remark ever backbiting?", a: "Yes. Saying about someone who is not there something true that they would dislike is backbiting." }
+
+paper:
+  title: Without a screen
+  text: |
+    Explain verse 12 in four lines: place, plain words, commentary, limit. On a printed copy, circle the stop marks and write next to each one what it says. Write no names.

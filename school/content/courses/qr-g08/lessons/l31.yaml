@@ -1,0 +1,123 @@
+id: qr-g08.u8.l31
+unit: qr-g08.u8
+number: 31
+slug: verse-six-in-its-place
+title: News in its place
+question: How do you explain verse 6 in context?
+outcome:
+  id: qr-g08.u8.o3
+  can: explain verse 6 with its place, plain words, a commentary's explanation and one limit
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: fasiq, term: fasiq, plain: "the verse's word for the bringer of the news; scholars explain it as a sinful or wicked person" }
+  - { id: verify, term: verify, plain: "to check whether something is true before acting on it" }
+sources: ["q:49:6", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A quick summary
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is asked to explain verse 6. He says, "It tells us that everyone who brings news is lying, so believe nothing."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to find when you compare his summary with the verse?
+        options:
+          - { id: more, text: "It says more than the verse does.", correct: true, feedback: "Read on and check. The verse asks for checking and speaks of a particular kind of bringer." }
+          - { id: same, text: "It matches, only in shorter words.", feedback: "Compare carefully. Look for the words everyone, lying and nothing in the verse." }
+          - { id: less, text: "It leaves out nothing but the reason.", feedback: "A reason is one gap. Also check whether he has put in words of his own." }
+        unsure: "Watch for strong words such as everyone and nothing."
+        hint: "Ask which of his words you can find in the verse."
+
+  - id: read
+    title: Gather the four things
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          **Place.** The first five verses teach believers manners toward the messenger. Verse 6 then turns to news. Verses 7 and 8 remind the believers that the messenger is among them and that God has made faith dear to them. Verses 9 and 10 go on to making peace.
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse speaks to believers. If a wrongdoer (fasiq) brings news, they are to verify it, so that they do not harm people in ignorance and afterward repent of what they did.
+      - type: gloss
+        term: fasiq
+      - type: gloss
+        term: verify
+      - type: text
+        text: |
+          **Commentary.** Ibn Kathir explains that the news of sinful people is to be checked, to make sure it is sound, before a decision is built on it.
+
+          **Limit.** The verse does not say that all news is false, or that the news in this case must be a lie. It asks for checking. It gives you no permission to call a classmate a fasiq.
+
+          **Stops.** The printed text used here shows no stop mark inside verse 6. Its end is shown by its number. This course cannot check your recitation; a qualified teacher, arranged with a parent or trusted adult, can.
+      - type: more
+        title: Which commentary
+        text: "An AI read an English abridgement of Ibn Kathir's commentary for this course. It restates what it needs in its own words. No scholar has checked that."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil explains verse 6 aloud to a study partner."
+        moves:
+          - { label: Place, text: "It comes after manners with the messenger and before more words about him and about peace." }
+          - { label: Words, text: "Believers are told to check news from a wrongdoer, so that they do not harm people in ignorance and afterward repent of what they did." }
+          - { label: Scholar, text: "Ibn Kathir explains that such news is checked before a decision rests on it." }
+          - { label: Limit, text: "It does not say that every report is false." }
+
+  - id: try
+    title: Put the explanation in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the parts in the order of the four things: place, plain words, commentary, limit."
+        items:
+          - { id: lim, text: "It does not say that all news is false." }
+          - { id: place, text: "It follows verses on manners toward the messenger." }
+          - { id: comm, text: "Ibn Kathir explains that such news is checked before deciding." }
+          - { id: words, text: "Believers are told to verify news from a wrongdoer, so as not to harm people in ignorance and afterward repent." }
+        orders: [[place, words, comm, lim]]
+        why: "The place sets the scene, the plain words say what the verse says, the commentary is named as such, and the limit stops you adding to it."
+        hint: "Ask which line is about the neighbours, and which names a scholar."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A message says practice is cancelled. A pupil is about to tell the whole team. Which is a fair use of verse 6, marked as her own?"
+        options:
+          - { id: check, text: "\"I will check with the coach before I act on this.\"", correct: true, feedback: "Yes. It applies the idea of checking before acting, and it judges nobody." }
+          - { id: liar, text: "\"The sender is a fasiq, so practice is certainly on.\"", feedback: "That judges a person and treats the news as false. The verse gives her neither." }
+          - { id: fwd, text: "\"I will pass it on now and check if anyone complains.\"", feedback: "That acts first. Harm may already be done by then." }
+        unsure: "Think about what the verse asks for before any action."
+        hint: "Ask what she should find out before anyone is affected."
+        reason:
+          prompt: "Why is this a fair use?"
+          options:
+            - { id: harm, text: "Checking first helps avoid harm done in ignorance.", correct: true, feedback: "Yes. The verse gives harm in ignorance as its reason." }
+            - { id: rule, text: "The verse names practice messages and coaches directly.", feedback: "It names neither. This is our use of the verse's idea." }
+            - { id: never, text: "News sent by message is never to be believed at all.", feedback: "The verse asks for checking, not for refusing every message." }
+        retry:
+          prompt: "A boy hears that a classmate broke the class globe and wants to tell the teacher it is certain. Which fits verse 6?"
+          options:
+            - { id: find, text: "Find out what happened before saying it is so.", correct: true, feedback: "Yes. A claim that could harm someone is worth checking first." }
+            - { id: bad, text: "Decide the teller is sinful and drop the matter.", feedback: "He cannot judge the teller, and dropping it is not checking." }
+            - { id: say, text: "Say it at once, since someone else said it first.", feedback: "Hearing it from another does not make it checked." }
+
+recall:
+  - { id: qr-g08.u8.l31.r1, q: "What does verse 6 tell believers to do with news brought by a wrongdoer, and why?", a: "Verify it, so that they do not harm people in ignorance and afterward repent of what they did." }
+  - { id: qr-g08.u8.l31.r2, q: "Name one thing verse 6 does not say.", a: "It does not say that all news is false." }
+
+paper:
+  title: Without a screen
+  text: |
+    Explain verse 6 on paper in four short lines: place, plain words, commentary, limit. Then underline the line that comes from a scholar. Write no names.

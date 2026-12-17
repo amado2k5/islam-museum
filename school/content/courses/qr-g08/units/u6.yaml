@@ -1,0 +1,229 @@
+id: qr-g08.u6
+number: 6
+slug: unit-6
+title: Words that wound
+question: What does verse 11 forbid, and why?
+intro: |
+  Verse 11 of surah al-Hujurat speaks about mocking, finding fault and hurtful nicknames. In this unit you read why the person mocked may be better, weigh what makes a name hurt, tell fault-finding and searching for faults apart from stopping harm, and find the three stop marks in this long verse.
+lessons: [qr-g08.u6.l21, qr-g08.u6.l22, qr-g08.u6.l23, qr-g08.u6.l24]
+likely_error: "Thinking a joke cannot hurt if nobody complains."
+repair: "Separate what you see from what you guess. Silence or a smile does not show that someone likes a joke or a name. Verse 11 does not wait for a complaint before it forbids mocking."
+summary_points:
+  - "Verse 11 tells believers not to mock one another: those mocked, men or women, may be better than the mockers."
+  - "It forbids hurtful nicknames, which Ibn Kathir explains are names people dislike, and says those who do not repent are wrongdoers."
+  - "It forbids finding fault with one another (Ibn Kathir: with words). A report warns separately against searching for faults."
+  - "Al-Nawawi, in Riyad al-Salihin, writes that it is allowed to ask for help to stop a wrong; at school, tell a trusted adult."
+  - "The verse has sili after words 22 and 28 and jim after word 33. None of these orders a stop."
+key_visual: qr-g08-u6-verse-parts
+handout:
+  title: My verse 11 sheet
+  task: |
+    Make three rows headed mocking, finding fault and nicknames. In each, restate what verse 11 asks and give one made-up example from school or family life. Then write where the three stop marks are and what each says. Use no real names.
+  needs: Paper, a pen and a printed copy of verse 49:11.
+investigation:
+  id: qr-g08.u6.inv
+  title: The team messages
+  minutes: 20
+  brief: "A made-up team wants a short card for its group messages, built on verse 11. Test some messages, then write the card."
+  steps:
+    - id: mocking
+      title: Mocking
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:49:11"
+          teach: |
+            The verse tells believers not to mock one another, because those mocked may be better. It forbids finding fault with one another and calling one another by hurtful nicknames, and calls those who do not repent wrongdoers.
+        - type: choice
+          id: clip
+          evidence: guided
+          prompt: "A player posts a clip of a teammate falling, with laughing signs. Which note fits the card?"
+          options:
+            - { id: down, text: "Take it down. He may be better than us.", correct: true, feedback: "Yes. This uses the reason the verse gives." }
+            - { id: wait, text: "Leave it up unless he writes that he minds.", feedback: "The verse does not wait for a complaint." }
+            - { id: skill, text: "Leave it up if he is a weak player.", feedback: "Skill at a game does not show who is better." }
+          unsure: "What reason does the verse give?"
+          hint: "Ask what the laughing is doing to him."
+    - id: names
+      title: Names
+      minutes: 5
+      blocks:
+        - type: sort
+          id: names-sort
+          evidence: guided
+          prompt: What do you know about each made-up name?
+          categories:
+            - { id: stop, label: "Disliked: stop" }
+            - { id: unknown, label: "Not known: do not assume" }
+          items:
+            - { id: a, text: "A player has asked people not to call him \"Tiny\".", category: stop, feedback: "His dislike has been said aloud." }
+            - { id: b, text: "A player answers to \"Sparks\" and has said nothing about it.", category: unknown, feedback: "Answering does not show liking." }
+            - { id: c, text: "A player laughed once when called \"Wheels\".", category: unknown, feedback: "One laugh does not tell you what she thinks." }
+            - { id: d, text: "A player told the coach that \"Noodle\" upsets her.", category: stop, feedback: "She has said it upsets her." }
+          hint: "Ask whether the player has said anything about the name."
+    - id: faults
+      title: Faults and harm
+      minutes: 5
+      blocks:
+        - type: choice
+          id: harm
+          evidence: guided
+          prompt: "A player sees messages that threaten a teammate. What should the card say to do?"
+          options:
+            - { id: adult, text: "Tell a trusted adult.", correct: true, feedback: "Yes. This is to stop harm. Al-Nawawi writes that speaking up to get a wrong stopped is allowed." }
+            - { id: hide, text: "Say nothing, so as not to show the sender's fault.", feedback: "Not finding fault does not ask you to hide harm." }
+            - { id: post, text: "Post the messages for everyone to mock the sender.", feedback: "That spreads the harm and adds mocking." }
+          unsure: "Who can stop the harm?"
+          hint: "Ask what the action is for."
+    - id: finish
+      title: Write the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write three lines for the card: one on mocking, one on names, one on faults. Give the reason verse 11 offers for the first."
+          model: |
+            Do not mock a teammate: they may be better than you. Use no name a person dislikes, and if you do not know, use the name they ask others to use. Do not run anyone down, or search for their faults; if someone is being harmed, tell a trusted adult.
+          criteria:
+            - "The reason says may be better, not is better."
+            - "The line on names does not treat silence as agreement."
+            - "The card keeps harm separate from fault-finding."
+  product: "A three-line card for a made-up team, built on verse 11."
+  self_check:
+    - "No real person is named."
+    - "Silence is not treated as liking."
+    - "Telling an adult to stop harm is kept."
+  paper: "Write the three lines on paper. Beside each, note whether it comes from the verse, from a commentary or is your own advice."
+checks:
+  a:
+    id: qr-g08.u6.ca
+    title: Check A
+    items:
+      - id: qr-g08.u6.ca.1
+        goal: qr-g08.u6.o2
+        kind: recall
+        rationale: "Recall of the commentary on nicknames, from lesson 22."
+        type: choice
+        prompt: "Which nicknames does Ibn Kathir explain are meant in verse 11?"
+        options:
+          - { id: dislike, text: "Ones people dislike.", correct: true, feedback: "Yes. The one who carries the name matters." }
+          - { id: all, text: "Every extra name of any kind.", feedback: "His explanation is narrower: it looks at whether the name is disliked." }
+          - { id: meant, text: "Only ones said with an unkind aim.", feedback: "The explanation turns on dislike, not on the speaker's aim." }
+        unsure: "Think about whose view counts."
+        hint: "Ask who has to mind the name."
+      - id: qr-g08.u6.ca.2
+        goal: qr-g08.u6.o1
+        kind: meaning
+        rationale: "Meaning of the reason against mocking, from lesson 21."
+        type: choice
+        prompt: "What does it mean that the mocked may be better than the mockers?"
+        options:
+          - { id: unknown, text: "The mockers cannot assume they are above them.", correct: true, feedback: "Yes. It is a possibility the mockers cannot rule out." }
+          - { id: always, text: "Anyone who is mocked is certainly better.", feedback: "The verse says may be, not certainly." }
+          - { id: only, text: "Mocking is wrong only when the other is better.", feedback: "The verse forbids mocking; you do not test first who is better." }
+        unsure: "Look at the word may."
+        hint: "Ask how sure the word may lets you be."
+      - id: qr-g08.u6.ca.3
+        goal: qr-g08.u6.o4
+        kind: source
+        show: "q:49:11"
+        rationale: "Reading the printed marks in the verse, from lesson 24."
+        type: choice
+        prompt: "In the verse shown, the third printed stop mark is jim. What does it say?"
+        options:
+          - { id: either, text: "Stop or continue.", correct: true, feedback: "Yes. Both are allowed." }
+          - { id: must, text: "Stop and do not carry on.", feedback: "Jim does not order a stop." }
+          - { id: pref, text: "Carry on rather than stop.", feedback: "That leaning belongs to sili." }
+        unsure: "Recall the two marks."
+        hint: "Ask whether this mark leans to one side."
+      - id: qr-g08.u6.ca.4
+        goal: qr-g08.u6.o3
+        kind: apply
+        rationale: "Telling fault-finding from helping, from lesson 23."
+        type: choice
+        prompt: "Which action runs a person down with words?"
+        options:
+          - { id: search, text: "Telling others a rival's drawing is full of mistakes.", correct: true, feedback: "Yes. The words are used to run the rival down." }
+          - { id: tell, text: "Telling a partner quietly about a wrong sum in shared work.", feedback: "This goes to the one who can fix it, and puts nobody down." }
+          - { id: report, text: "Telling a teacher that a pupil is being hurt by others.", feedback: "This is to stop harm." }
+        unsure: "Ask what each action is for."
+        hint: "Ask what each action is for and who hears it."
+      - id: qr-g08.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: silence taken as consent."
+        type: choice
+        prompt: "Neighbours joke about a man's old car, and he says nothing. A child says, \"So it does not hurt him.\" What is the best reply?"
+        options:
+          - { id: cannot, text: "We cannot tell that from his silence.", correct: true, feedback: "Yes. Silence is seen; what he feels is a guess." }
+          - { id: sure, text: "Right, since grown people speak up when hurt.", feedback: "People often say nothing when something hurts." }
+          - { id: hurt, text: "Wrong, since silence proves that he is hurt.", feedback: "Silence does not prove that either." }
+        unsure: "What has actually been observed?"
+        hint: "Ask what was seen and what was guessed."
+  b:
+    id: qr-g08.u6.cb
+    title: Check B
+    items:
+      - id: qr-g08.u6.cb.1
+        goal: qr-g08.u6.o4
+        kind: recall
+        rationale: "Recall of which marks lean toward reading on, and where they are, from lesson 24."
+        type: choice
+        prompt: "A reader wants every place in verse 11 where the printed mark leans toward reading on. Which are they?"
+        options:
+          - { id: right, text: "After words 22 and 28.", correct: true, feedback: "Yes. Both are sili. The mark after word 33 leans neither way." }
+          - { id: jim, text: "After words 28 and 33.", feedback: "The mark after word 33 is jim, which leans neither way." }
+          - { id: first, text: "After words 22, 28 and 33.", feedback: "One of the three marks allows either choice without a preference." }
+        unsure: "Recall that only one of the two kinds of mark has a preference."
+        hint: "Think about which kind of mark has a leaning, then picture the verse."
+      - id: qr-g08.u6.cb.2
+        goal: qr-g08.u6.o3
+        kind: meaning
+        rationale: "Meaning of finding fault, from lesson 23."
+        type: choice
+        prompt: "In this unit, what does it mean to find fault with someone?"
+        options:
+          - { id: hold, text: "To say things that run them down.", correct: true, feedback: "Yes. Ibn Kathir explains that the verse means doing this with words." }
+          - { id: any, text: "To notice any mistake that anyone has made.", feedback: "Noticing a mistake is not yet using it against someone." }
+          - { id: search, text: "Only to search their things in private.", feedback: "Searching for faults is a related warning from a report. It is a separate thing." }
+        unsure: "Think about what is done with the mistake."
+        hint: "Ask what happens after the mistake is seen."
+      - id: qr-g08.u6.cb.3
+        goal: qr-g08.u6.o1
+        kind: source
+        show: "q:49:11"
+        rationale: "Finding the reason against mocking in the verse itself, from lesson 21."
+        type: choice
+        prompt: "A pupil says, \"Mocking is wrong only because people get upset.\" Which reason does the verse itself give against it?"
+        options:
+          - { id: better, text: "Those mocked may be better than the mockers.", correct: true, feedback: "Yes. The verse says this about men and about women." }
+          - { id: back, text: "The mockers will be mocked in return one day.", feedback: "Look for the words that explain why, just after the command." }
+          - { id: upset, text: "It is wrong once the other person complains.", feedback: "The verse does not wait for a complaint." }
+        unsure: "Read the opening part of the verse again."
+        hint: "Look for the words that follow each command about mocking."
+      - id: qr-g08.u6.cb.4
+        goal: qr-g08.u6.o2
+        kind: apply
+        rationale: "Applying the lesson on names, from lesson 22."
+        type: choice
+        prompt: "A new pupil is given a nickname on the first day and laughs. What should a classmate do?"
+        options:
+          - { id: own, text: "Use the pupil's own name.", correct: true, feedback: "Yes. A first-day laugh does not show that the name is welcome." }
+          - { id: join, text: "Use the nickname, since the laugh shows approval.", feedback: "A person can laugh while disliking something." }
+          - { id: new, text: "Make up a kinder nickname without asking.", feedback: "You would not know that the new one is liked either." }
+        unsure: "What does a laugh show?"
+        hint: "Ask what you know about the pupil's wishes."
+      - id: qr-g08.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, at a family gathering."
+        type: choice
+        prompt: "Cousins repeat an old story that makes one of them look foolish. She has never objected. Which plan is sound?"
+        options:
+          - { id: stop, text: "Stop using it to get laughs.", correct: true, feedback: "Yes. No complaint does not show that she enjoys it, and she may be better than those laughing." }
+          - { id: keep, text: "Keep telling it until she says that she minds.", feedback: "The verse does not wait for her to complain." }
+          - { id: old, text: "Keep telling it, since it is too old to hurt.", feedback: "Age of a story does not show how she takes it." }
+        unsure: "Is a complaint needed?"
+        hint: "Ask what the story is being used to do to her."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

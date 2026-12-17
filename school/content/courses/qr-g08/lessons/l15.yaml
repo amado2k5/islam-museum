@@ -1,0 +1,143 @@
+id: qr-g08.u4.l15
+unit: qr-g08.u4
+number: 15
+slug: what-they-were-given
+title: What they were given
+question: What do verses 7 and 8 say the believers were given?
+outcome:
+  id: qr-g08.u4.o3
+  can: restate what verses 7 and 8 say Allah made dear and hateful to the believers, and what verse 8 calls it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: bounty, term: bounty, plain: "a generous gift" }
+  - { id: grace, term: grace, plain: "a favour given out of kindness" }
+  - { id: hardship, term: hardship, plain: "serious trouble and difficulty" }
+sources: ["q:49:7", "q:49:8", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: If every wish were followed
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A group is planning a long walk. Each person wants the leader to follow their own wish: start late, carry no water, take an unknown path.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might happen if the leader followed every wish?
+        options:
+          - { id: trouble, text: "The group could end up in difficulty.", correct: true, feedback: "That is likely. A wish can feel good and still lead to trouble." }
+          - { id: happy, text: "Everyone would be content for the whole walk.", feedback: "People may like it at first. What happens when the water is needed?" }
+          - { id: same, text: "Nothing would change, whatever was chosen.", feedback: "The choices here change the walk a great deal. Look at each one." }
+        unsure: "Picture the walk without water."
+        hint: "Ask what each wish would lead to later."
+
+  - id: read
+    title: Verses 7 and 8
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:7"
+        teach: |
+          The verse tells the believers that the messenger of Allah is among them. If he followed them in much of their affairs, they would be in trouble. But Allah has made faith dear to them and beautiful in their hearts. He has made unbelief, wrongdoing and disobedience hateful to them. It calls such people the rightly guided.
+      - type: source
+        ref: "q:49:8"
+        teach: |
+          This verse calls it a bounty and a grace from Allah, and says that Allah is Knowing and Wise.
+      - type: gloss
+        term: bounty
+      - type: gloss
+        term: grace
+      - type: gloss
+        term: hardship
+      - type: text
+        text: |
+          Ibn Kathir explains that following all their opinions and wishes would have brought them trouble and **hardship**. He also explains that Allah knows who deserves guidance and is wise in what He says and does.
+
+          Notice what comes before this. Verse 6 speaks about checking news. Verse 7 then reminds the believers who is among them. The walk in the story is only our picture; the verse speaks of the messenger of Allah, not of any group leader.
+
+          When you restate these verses, keep two things apart. One is what the text says Allah did. The other is what you think follows for daily life. Say which is which.
+      - type: more
+        title: The commentary
+        text: "The two explanations above follow Ibn Kathir, in an English abridgement. The school restates them in its own words."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil is asked what the believers in these verses were given."
+        moves:
+          - { label: Find, text: "Look for what the verse says Allah did: He made faith dear and beautiful to them." }
+          - { label: Add, text: "He made unbelief, wrongdoing and disobedience hateful to them." }
+          - { label: Name, text: "Verse 8 calls this a bounty and a grace." }
+          - { label: Limit, text: "The verses do not list money, rank or an easy life here." }
+
+  - id: try
+    title: Dear or hateful?
+    minutes: 2
+    blocks:
+      - type: sort
+        id: dear
+        evidence: guided
+        prompt: According to verse 7, how has Allah made each one for the believers?
+        categories:
+          - { id: dear, label: "Made dear" }
+          - { id: hate, label: "Made hateful" }
+        items:
+          - { id: faith, text: "Faith", category: dear, feedback: "The verse says it was made dear and beautiful in their hearts." }
+          - { id: unbelief, text: "Unbelief", category: hate, feedback: "The verse names it among what was made hateful." }
+          - { id: wrong, text: "Wrongdoing", category: hate, feedback: "Pickthall's word here is lewdness. It is among what was made hateful." }
+          - { id: disobey, text: "Disobedience", category: hate, feedback: "Pickthall's word here is rebellion. It is among what was made hateful." }
+        hint: "Read the verse again and find where it turns from one kind to the other."
+
+  - id: repair
+    title: A tempting mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Verse 7 means a leader should never listen to anyone.\" What is wrong with that?"
+        options:
+          - { id: not, text: "It speaks of following, not of never listening.", correct: true, feedback: "Yes. It speaks of the messenger of Allah and of following, not of refusing to listen, and it gives no rule for every leader." }
+          - { id: all, text: "Nothing is wrong, since any wish leads to trouble.", feedback: "The verse does not say that any wish leads to trouble. Read its words about much of the affairs." }
+          - { id: some, text: "Only group leaders at school may ignore people.", feedback: "The verse does not speak of school leaders at all." }
+        unsure: "Compare the pupil's sentence with what the verse says."
+        hint: "Ask which words the pupil added."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil writes a note card on verses 7 and 8. Which line stays with what the verses say?"
+        options:
+          - { id: gift, text: "Faith made dear is called a gift from Allah.", correct: true, feedback: "Yes. Verse 8 calls it a bounty and a grace from Allah." }
+          - { id: earn, text: "The believers earned faith by being cleverer than others.", feedback: "The verses say Allah made it dear to them. They do not speak of cleverness." }
+          - { id: easy, text: "The believers were promised that life would never be hard.", feedback: "No such promise is in these verses." }
+        unsure: "Look at what verse 8 calls it."
+        hint: "Ask which line you can point to in the words of the verses."
+        reason:
+          prompt: "Why does that line fit?"
+          options:
+            - { id: words, text: "Verse 8 uses the words bounty and grace.", correct: true, feedback: "Yes. A restatement should be traceable to the text." }
+            - { id: nice, text: "It is the kindest-sounding line of the three.", feedback: "Sounding kind is not the test. Can you find it in the verses?" }
+            - { id: short, text: "A short line is safer than a long one.", feedback: "A short line can still add something the text does not say." }
+        retry:
+          prompt: "Another card is needed on what was made hateful. Which line stays with verse 7?"
+          options:
+            - { id: three, text: "Unbelief, wrongdoing and disobedience.", correct: true, feedback: "Yes. These are the three the verse names." }
+            - { id: people, text: "People who disagree with the believers.", feedback: "The verse names kinds of conduct and unbelief, not people." }
+            - { id: hard, text: "Hardship, effort and difficult choices.", feedback: "Hardship is what following their wishes would bring. It is not named as made hateful." }
+
+recall:
+  - { id: qr-g08.u4.l15.r1, q: "What was made dear to the believers, and what was made hateful?", a: "Faith was made dear and beautiful; unbelief, wrongdoing and disobedience were made hateful." }
+  - { id: qr-g08.u4.l15.r2, q: "What does verse 8 call this?", a: "A bounty and a grace from Allah, who is Knowing and Wise." }
+
+paper:
+  title: Two columns
+  text: |
+    Draw two columns headed dear and hateful. Fill them from verse 7. Under them, write the two words verse 8 uses for this gift.

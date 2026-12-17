@@ -171,3 +171,7 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
   `docs/evidence/2026-12-16/checks-ih-g11.md`. 
 
 - `ih-g12` **released in the repository** on its AI review; `reviews/ih-g12/`, `docs/evidence/2026-12-16/checks-ih-g12.md`.
+
+- Grade 8: `qr-g08` **released in the repository** on its AI review; `reviews/qr-g08/`,
+  `docs/evidence/2026-12-16/checks-qr-g08.md`. Next: `ar-g08`.
+
