@@ -1,0 +1,283 @@
+id: is-g04.u6
+number: 6
+slug: unit-6
+title: The days of Hajj
+question: Who goes on Hajj, and when?
+intro: Hajj is a journey of worship. In this unit you find who is asked to go. You read a day strip and a route. You choose ways to mark Eid at home.
+lessons:
+- is-g04.u6.l21
+- is-g04.u6.l22
+- is-g04.u6.l23
+- is-g04.u6.l24
+likely_error: Everyone must go every year.
+repair: Hajj is a duty once in a life, for those old enough and able.
+summary_points:
+- Hajj is a duty once in a life, for those old enough who can find a way.
+- Pilgrims go to Mina on the eighth, and to Arafah on the ninth.
+- Pilgrims spend the next night at Muzdalifah, then go to Mina. Hajj goes on after.
+- People at home can pray, share and be kind. This is not Hajj.
+key_visual: is-g04-u6-route
+handout:
+  title: My route stops
+  task: Draw Mina, Arafah, Muzdalifah and Mina on a strip. Join them with arrows. Add a key. Write not to scale.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u6.inv
+  title: My route strip
+  minutes: 15
+  brief: 'Draw part of the Hajj route: Mina, Arafah, Muzdalifah, then Mina. Add a key.'
+  steps:
+  - id: order
+    title: Put the stops in order
+    minutes: 5
+    blocks:
+    - type: story
+      text: A report in Sahih Muslim (number 1218) gives an order of places. Mina is on the eighth. Then come Arafah, Muzdalifah for the night, and Mina.
+    - type: order
+      id: stops
+      evidence: guided
+      prompt: Put the four stops in order.
+      items:
+      - id: mina
+        text: Mina, on the eighth.
+      - id: arafah
+        text: Arafah.
+      - id: muz
+        text: Muzdalifah.
+      - id: mina2
+        text: Mina, after the night.
+      orders:
+      - - mina
+        - arafah
+        - muz
+        - mina2
+      why: Mina is first, then Arafah, then Muzdalifah, then Mina again.
+      hint: Find the eighth day first.
+  - id: draw
+    title: Draw and add a key
+    minutes: 10
+    blocks:
+    - type: example
+      title: A sample key
+      setup: A pupil makes a key.
+      moves:
+      - label: Circle
+        text: A circle means a stop.
+      - label: Sun
+        text: A sun means the ninth day.
+    - type: selfcheck
+      id: route
+      prompt: Check your route.
+      criteria:
+      - It has Mina, Arafah, Muzdalifah and Mina in order.
+      - It has a key that explains each shape.
+      - It says not to scale, and that Hajj goes on.
+  product: A route strip with four stops and a key.
+  self_check:
+  - My stops are in the right order.
+  - My key explains each shape I used.
+  - I wrote not to scale on the page.
+  paper: Draw four dots and arrows on a long strip of paper. Label the dots and add a key.
+checks:
+  a:
+    id: is-g04.u6.ca
+    title: Check A
+    items:
+    - id: is-g04.u6.ca.1
+      goal: is-g04.u6.o1
+      kind: recall
+      rationale: Recall of who is asked.
+      type: choice
+      prompt: Who is asked to make Hajj in the verse?
+      options:
+      - id: a
+        text: Those who can find a way.
+        correct: true
+        feedback: Yes. The verse says that.
+      - id: b
+        text: Everyone, every year.
+        feedback: The verse gives a limit.
+      - id: c
+        text: Only people who live near Makkah.
+        feedback: People also come from far places.
+      unsure: Look for who the duty falls on.
+      hint: Ask whether the verse sets a limit.
+    - id: is-g04.u6.ca.2
+      goal: is-g04.u6.o2
+      kind: meaning
+      rationale: Meaning of the day strip.
+      type: choice
+      prompt: Which day is the day of Arafah?
+      options:
+      - id: a
+        text: The ninth.
+        correct: true
+        feedback: Yes. Pilgrims are at Arafah then.
+      - id: b
+        text: The eighth.
+        feedback: The eighth is for Mina.
+      - id: c
+        text: The tenth.
+        feedback: The tenth is back at Mina.
+      unsure: Picture the three-day strip.
+      hint: Ask which day is between the eighth and tenth.
+    - id: is-g04.u6.ca.3
+      goal: is-g04.u6.o3
+      kind: source
+      rationale: Use of the report on the route.
+      show: h:muslim-1218
+      type: choice
+      prompt: Read the report shown. Where do pilgrims go after Arafah?
+      options:
+      - id: a
+        text: To Muzdalifah for the night.
+        correct: true
+        feedback: Yes. That is the next place.
+      - id: b
+        text: To Mina on the eighth.
+        feedback: That came before Arafah.
+      - id: c
+        text: Straight home.
+        feedback: The report goes on to more places.
+      unsure: Find the place after the sunset.
+      hint: Ask what follows Arafah in the order.
+    - id: is-g04.u6.ca.4
+      goal: is-g04.u6.o4
+      kind: apply
+      rationale: Choosing a way to join in from home.
+      type: choice
+      prompt: A pretend girl is at home at Hajj time. Which act suits her?
+      options:
+      - id: a
+        text: Sharing a meal and being kind.
+        correct: true
+        feedback: Yes. This needs no journey.
+      - id: b
+        text: Waiting, because Eid is only for pilgrims.
+        feedback: Eid is for people at home too.
+      - id: c
+        text: Spending money on a big present first.
+        feedback: Kind acts need no money.
+      unsure: Think about what she can do at home.
+      hint: Ask which act needs no journey.
+    - id: is-g04.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Repairs the error that all must go every year.
+      type: choice
+      prompt: A friend says all people must go on Hajj each year. What is a fair reply?
+      options:
+      - id: a
+        text: It is asked once in a life, of grown-ups who can go.
+        correct: true
+        feedback: Yes. It is not yearly, and not for everyone.
+      - id: b
+        text: No one is asked to go at all.
+        feedback: The verse does speak of a duty.
+      - id: c
+        text: Everyone must go once, even if they cannot.
+        feedback: The verse speaks of those who can find a way.
+      unsure: Think about who the verse names.
+      hint: Ask how often, and of whom.
+  b:
+    id: is-g04.u6.cb
+    title: Check B
+    items:
+    - id: is-g04.u6.cb.1
+      goal: is-g04.u6.o1
+      kind: recall
+      rationale: Recall of the second verse.
+      type: choice
+      prompt: The verse says people come to the pilgrimage from where?
+      options:
+      - id: a
+        text: From far places.
+        correct: true
+        feedback: Yes. It speaks of deep and far ways.
+      - id: b
+        text: Only from places close enough to walk.
+        feedback: It speaks of far places, and of camels too.
+      - id: c
+        text: Only from the towns around Makkah.
+        feedback: The verse names far journeys.
+      unsure: Think about travel.
+      hint: Ask how far the travellers come.
+    - id: is-g04.u6.cb.2
+      goal: is-g04.u6.o2
+      kind: meaning
+      rationale: Meaning of a schematic with a key.
+      type: choice
+      prompt: A route says not to scale. What does that mean?
+      options:
+      - id: a
+        text: Line lengths do not show real distance.
+        correct: true
+        feedback: Yes. Only the order is shown.
+      - id: b
+        text: The stops are all the same distance apart.
+        feedback: Equal gaps on the page say nothing about real distance.
+      - id: c
+        text: The places can be read in any order.
+        feedback: The arrows still show order.
+      unsure: Think about length and distance.
+      hint: Ask what a line length can tell you.
+    - id: is-g04.u6.cb.3
+      goal: is-g04.u6.o3
+      kind: source
+      rationale: Use of the verse on finding a way.
+      show: q:3:97
+      type: choice
+      prompt: Read the verse shown. Which person is not asked to go now?
+      options:
+      - id: a
+        text: Someone who cannot find a way there.
+        correct: true
+        feedback: Yes. The verse speaks of those who can.
+      - id: b
+        text: Someone who has found a way.
+        feedback: That person is the one the verse speaks of.
+      - id: c
+        text: Someone who lives far but can travel.
+        feedback: Far people can still find a way.
+      unsure: Read who the duty is for.
+      hint: Ask which person the verse leaves out.
+    - id: is-g04.u6.cb.4
+      goal: is-g04.u6.o4
+      kind: apply
+      rationale: Choosing a kind act.
+      type: choice
+      prompt: A pupil says only pilgrims can do good on Eid al-Adha. What is a fair reply?
+      options:
+      - id: a
+        text: People at home can remember Allah and be kind.
+        correct: true
+        feedback: Yes. These are good, though they are not Hajj.
+      - id: b
+        text: Others should wait until they can travel.
+        feedback: Kindness and remembering Allah need no journey.
+      - id: c
+        text: Being kind at home is the same as Hajj.
+        feedback: Kindness is good, but Hajj is a different act.
+      unsure: Think about what needs no journey.
+      hint: Ask what someone far from Makkah can do.
+    - id: is-g04.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Orders places in a new case.
+      type: order
+      prompt: A story pilgrim tells her places. Put them in order.
+      items:
+      - id: mina
+        text: Mina, on the eighth.
+      - id: arafah
+        text: Arafah, on the ninth.
+      - id: muz
+        text: Muzdalifah, that night.
+      orders:
+      - - mina
+        - arafah
+        - muz
+      why: The report goes from Mina to Arafah, then to Muzdalifah.
+      hint: Ask which day each place belongs to.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }

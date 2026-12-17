@@ -1,0 +1,176 @@
+id: is-g04.u6.l22
+unit: is-g04.u6
+number: 22
+slug: the-days-of-hajj
+title: Three days of the journey
+question: Where are pilgrims on three days of Hajj?
+outcome:
+  id: is-g04.u6.o2
+  can: read a day strip for the eighth, ninth and tenth days of Hajj
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: mina
+  term: Mina
+  plain: a place near Makkah where pilgrims stay during Hajj
+- id: arafah
+  term: Arafah
+  plain: a place where pilgrims gather on the ninth day
+- id: muzdalifah
+  term: Muzdalifah
+  plain: a place where pilgrims spend the night after Arafah
+sources:
+- h:muslim-1218
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A pupil has a strip with three days on it: the eighth, ninth and tenth. There are cards with place names. The pupil is not sure which card goes where.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which place do you think pilgrims go to first?
+    options:
+    - id: mina
+      text: Mina.
+      correct: true
+      feedback: You will check this with the report.
+    - id: arafah
+      text: Arafah.
+      feedback: That is one of the places. Read to see when.
+    - id: muzdalifah
+      text: Muzdalifah.
+      feedback: That is where a night is spent. Read on for the start.
+    unsure: Think about the order you will read.
+    hint: Look for the first place named in the report.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-white-tents, caption: "A drawing of tents, not the real place. It is not Mina." }
+  - type: source
+    ref: h:muslim-1218
+    teach: A report in Sahih Muslim (number 1218), narrated by Jabir ibn Abdullah, is about one journey. It tells part of the pilgrimage of Prophet Muhammad. On the eighth of Dhul-Hijjah the pilgrims went to Mina. Then he went to Arafah and stayed until the sun set. He went to Muzdalifah for the night. Then he went on to Mina for more of the rites.
+    applies: This gives an order of places for part of Hajj.
+  - type: gloss
+    term: mina
+  - type: gloss
+    term: arafah
+  - type: gloss
+    term: muzdalifah
+  - type: text
+    text: In the Islamic calendar, the night after Arafah starts the tenth. The tenth is also Eid al-Adha. To read the strip, find the day first. Then look for its place. Pilgrims move on, so the place changes. The strip shows only three days. Hajj goes on after them, with more worship in Mina and Makkah.
+  - type: example
+    title: A worked example
+    setup: Where are pilgrims on the night after Arafah?
+    moves:
+    - label: Find Arafah
+      text: Arafah is on the ninth.
+    - label: Look at what follows
+      text: The report says Muzdalifah for the night.
+    - label: Answer
+      text: They are at Muzdalifah.
+- id: try
+  title: Read the strip
+  minutes: 3
+  blocks:
+  - type: figure
+    asset: is-g04-u6-days
+    caption: The strip of days. A teaching drawing.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Where are pilgrims on the eighth day?
+    options:
+    - id: mina
+      text: At Mina.
+      correct: true
+      feedback: Yes. The report says they went to Mina on the eighth.
+    - id: arafah
+      text: At Arafah.
+      feedback: Arafah is the ninth day.
+    - id: muzdalifah
+      text: At Muzdalifah.
+      feedback: Muzdalifah is the night after Arafah.
+    unsure: Look for the word eighth.
+    hint: Which place is next to the number eight?
+    reason:
+      prompt: Which reason card fits?
+      options:
+      - id: report
+        text: The report names Mina on the eighth.
+        correct: true
+        feedback: Yes. The reason is the report.
+      - id: big
+        text: Mina comes first in every list of places.
+        feedback: A list can start anywhere. The report gives the day.
+      - id: night
+        text: Pilgrims spend every night at Mina.
+        feedback: On one night they are at Muzdalifah.
+  - type: order
+    id: order
+    evidence: guided
+    prompt: Put the places in order.
+    items:
+    - id: mina1
+      text: Mina, on the eighth.
+    - id: arafah
+      text: Arafah, on the ninth.
+    - id: muzdalifah
+      text: Muzdalifah, that night.
+    - id: mina2
+      text: Mina again, after that night.
+    orders:
+    - - mina1
+      - arafah
+      - muzdalifah
+      - mina2
+    why: The report goes from Mina to Arafah, then Muzdalifah, then Mina again.
+    hint: Start with the eighth day.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A pupil''s strip shows: ninth day, Muzdalifah. Tenth day, Arafah. What is wrong?'
+    options:
+    - id: swap
+      text: Arafah is on the ninth. Muzdalifah is the night after it.
+      correct: true
+      feedback: Yes. The two places are mixed up.
+    - id: none
+      text: Nothing is wrong.
+      feedback: Check which place belongs to the ninth.
+    - id: mina
+      text: Mina should be on the ninth.
+      feedback: Mina is on the eighth and after Muzdalifah.
+    unsure: Which place belongs to the ninth?
+    hint: Think about what comes before the night.
+    retry:
+      prompt: 'A new strip says: eighth day, Arafah. Which card belongs there instead?'
+      options:
+      - id: mina
+        text: Mina.
+        correct: true
+        feedback: Yes. The eighth day is at Mina.
+      - id: muzdalifah
+        text: Muzdalifah.
+        feedback: That is a night after Arafah.
+      - id: arafah
+        text: Arafah, as it is written.
+        feedback: Arafah belongs to the ninth.
+recall:
+- id: is-g04.u6.l22.r1
+  q: Where do pilgrims go on the eighth?
+  a: To Mina.
+- id: is-g04.u6.l22.r2
+  q: Where do they spend the night after Arafah?
+  a: At Muzdalifah.
+paper:
+  title: Day cards
+  text: Fold paper into four strips. Write one place on each. Shuffle them and put them in order again.

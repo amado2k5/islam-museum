@@ -1,0 +1,118 @@
+id: is-g04.u1.l2
+unit: is-g04.u1
+number: 2
+slug: the-cave-of-hira
+title: A quiet cave
+question: Where was Prophet Muhammad when the first words came?
+outcome:
+  id: is-g04.u1.o2
+  can: follow the story from the cave to the words to home, in order
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+  - { id: cave, term: cave, plain: "a hollow space inside rock" }
+  - { id: worship, term: worship, plain: "what Muslims do for Allah, such as praying" }
+  - { id: angel, term: angel, plain: "a being Allah made, who obeys Him; some carry messages" }
+sources: ["h:bukhari-3-g04"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor likes a quiet corner when she wants to think. Today she will read about a quiet place. Prophet Muhammad went there.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where do you think Prophet Muhammad went to be alone and worship?
+        options:
+          - { id: cave, text: "A cave.", correct: true, feedback: "Yes. The report names the cave of Hira." }
+          - { id: market, text: "His home in the town.", feedback: "He did go home, but later. Read where he went to be alone." }
+          - { id: ship, text: "A quiet garden.", feedback: "A garden can be quiet. The report names another place." }
+        unsure: "Think of a place where one person could be alone and quiet."
+        hint: "Ask: where could someone be far from other people?"
+  - id: read
+    title: The report
+    minutes: 3
+    blocks:
+      - { type: figure, asset: is-g04-pic-cave, caption: "A drawing of a cave. It is not the cave of Hira." }
+      - type: source
+        ref: "h:bukhari-3-g04"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, tells how revelation began. First came good dreams that came true. Then Prophet Muhammad spent times alone in the cave of Hira to worship.
+        applies: |
+          The report names the place. It was the cave of Hira.
+      - type: gloss
+        term: cave
+      - type: gloss
+        term: worship
+      - type: text
+        text: |
+          There an *angel* came and told him to read. Muslims know this angel as Jibril. Then he heard the first words. They were about reading in the name of his Lord who created. It was new and very big. He was frightened and went home to his wife, Khadijah. She helped him feel safe.
+      - type: gloss
+        term: angel
+      - type: text
+        text: |
+          This lesson tells part of the report, in gentle words.
+
+          A story strip can show what came after the dreams: the cave, the words, then home.
+      - type: figure
+        asset: is-g04-u1-strip
+  - id: order
+    title: Put the story in order
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "You can find the order by looking for words like first and then."
+        moves:
+          - { label: Find the start, text: "The report says first came good dreams that came true." }
+          - { label: Find what follows, text: "The word then leads to the times alone in the cave." }
+      - type: order
+        id: story
+        evidence: guided
+        prompt: Put the four parts of the story in order.
+        items:
+          - { id: dreams, text: "Good dreams that came true." }
+          - { id: alone, text: "Times alone in the cave of Hira to worship." }
+          - { id: words, text: "The angel told him to read, and he heard the first words." }
+          - { id: home, text: "He went home to Khadijah." }
+        orders:
+          - [dreams, alone, words, home]
+        why: "The dreams came first. Then came the times in the cave. The words came in the cave. Then he went home."
+        hint: "Which part does the report call first?"
+  - id: new
+    title: Think it through
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Omar draws an empty busy shop to show where the first words came. What should he change?
+        options:
+          - { id: cave, text: "Draw an empty cave, with no person or angel.", correct: true, feedback: "Yes. The report says the words came in a cave." }
+          - { id: home, text: "Draw an empty home, because he went there.", feedback: "He went home after the words came. Check the order." }
+          - { id: none, text: "Draw the angel in the shop.", feedback: "We draw no angel or prophet. Also check the place." }
+        reason:
+          prompt: How do you know?
+          options:
+            - { id: report, text: "The report says he was in the cave of Hira.", correct: true, feedback: "Right. You used the report as your reason." }
+            - { id: quiet, text: "Any quiet place would do.", feedback: "The report names one place. Use what it says." }
+            - { id: guess, text: "A cave looks nicer in a drawing.", feedback: "How a drawing looks is not evidence about what happened." }
+        unsure: "Look at the report again. Where was he when the angel came?"
+        hint: "The report names one place."
+        retry:
+          prompt: "Sara says he went home first and then heard the words. What is the right order?"
+          options:
+            - { id: words, text: "He heard the words in the cave, then he went home.", correct: true, feedback: "Yes. The cave comes before home." }
+            - { id: home, text: "Sara is right. He heard them at home.", feedback: "The report puts the cave first and home after." }
+recall:
+  - { id: is-g04.u1.l2.r1, q: "What was the name of the cave?", a: "The cave of Hira." }
+  - { id: is-g04.u1.l2.r2, q: "Where did Prophet Muhammad go after he heard the first words?", a: "He went home to Khadijah." }
+paper:
+  title: A story strip in words
+  text: |
+    Fold a sheet into three parts for what came after the dreams. Write Cave in the first part. Write First words in the second. Write Home in the third. Add one short sentence under each. Do not draw any person.

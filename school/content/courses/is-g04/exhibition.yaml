@@ -1,0 +1,90 @@
+id: is-g04.exhibition
+title: My year on one sheet
+minutes: 30
+intro: This is the last piece of the course. You make one sheet about the year of worship and your own trust. You choose a source card, a place card and a case card. Each card gets its own label. The three do not need to match. You may stop and finish another day. Nobody collects your work.
+steps:
+- title: Draw the year
+  text: Draw a ring of twelve boxes, or use your ring from Unit 3. Number them. Mark Ramadan, the two Eids and Hajj. About 10 minutes.
+- title: Choose three cards
+  text: Pick one source card, one place card and one case card. About 5 minutes.
+- title: Label your cards
+  text: Write two short sentences for two of your cards. Say your third label aloud, or write it too. Spelling is not marked. About 10 minutes.
+- title: Check and keep
+  text: Compare with the two model labels. Does a sentence say too much? Change it, or keep it and say why. About 5 minutes.
+cards:
+  sources:
+  - id: src-first
+    label: The first words
+    ref: q:96:1-5
+    prompt: What three things can you point out in these verses?
+  - id: src-guide
+    label: A guide
+    ref: q:2:2
+    prompt: What does this verse call the book?
+  - id: src-moon
+    label: The new moons
+    ref: q:2:189
+    prompt: What does this verse say new moons are for?
+  - id: src-trust
+    label: Giving back
+    ref: q:4:58
+    prompt: What does this verse tell people to give back?
+  places:
+  - id: pl-cave
+    label: A quiet cave
+    prompt: A quiet place made of rock.
+    caution: This is only a drawing of a cave. It shows no real place.
+  - id: pl-prayer
+    label: A prayer mat
+    prompt: A clean mat for prayer.
+    caution: The mat is a thing. The worship is what people do.
+  - id: pl-calendar
+    label: A wall calendar
+    prompt: A calendar on a wall.
+    caution: A calendar helps us count. It does not decide when a month starts.
+  cases:
+  - id: case-book
+    label: The borrowed book
+    prompt: Yusra borrowed a book. She said she would give it back on Friday. She cannot find it.
+  - id: case-plant
+    label: The dry plant
+    prompt: Omar said he would water the class plant. He forgot for two days.
+  - id: case-moon
+    label: A cloudy evening
+    prompt: A family looks for the new moon. Clouds hide it.
+  - id: case-promise
+    label: Two promises
+    prompt: Hana promised to help with a poster. She also promised to tidy a shelf at the same time.
+example:
+  theme: Keeping what is given to us
+  source: Qur'an 4:58 tells people to give deposits back to their owners.
+  place: A wall calendar helps a family plan the days.
+  case: Yusra cannot find the book, so she says so early.
+  link: What have I been asked to look after?
+models:
+- level: clear
+  label: 'Source: Qur''an 4:58 says to give deposits back. A deposit is something left with you. Place: this is a wall calendar. It helps us count the days. Case: Yusra cannot find the book. She should tell the owner early.'
+  comment: Clear. Each card has two short sentences of its own.
+- level: strong
+  label: 'Source: Qur''an 4:58 says to give deposits back. Using it for a book is my own step. Place: a wall calendar helps us count. It does not decide when a month starts. Case: Yusra tells the owner early. She asks a grown-up to help put it right.'
+  comment: Strong. It says which step is the writer's own and offers a safe next action.
+rubric:
+- criterion: The year
+  look: My ring has no names or marks.
+  clear: My ring shows Ramadan, both Eids and Hajj.
+  strong: I can say why each mark is there.
+- criterion: The source
+  look: My label has no reference.
+  clear: My label names the source and says it simply.
+  strong: I show where the source stops and my idea starts.
+- criterion: The place
+  look: My label says the drawing is a real place.
+  clear: My label says what the card shows.
+  strong: I also say what the thing cannot tell us.
+- criterion: The case
+  look: My label blames someone.
+  clear: My label says what happened and what to do.
+  strong: I offer a safe next step with a grown-up.
+paper: Fold a sheet in two. Draw your month ring on one side. Write your labels on the other side. Keep it somewhere of your own.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
