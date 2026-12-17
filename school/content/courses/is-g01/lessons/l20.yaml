@@ -37,12 +37,15 @@ steps:
             text: The mat
             correct: true
             feedback: Yes. The mat.
+            picture: is-g01-prayer-mat
           - id: the-jar
             text: The jar
             feedback: The jar means giving.
+            picture: is-g01-coin-jar
           - id: the-bag
             text: The bag
             feedback: The bag means Hajj.
+            picture: is-g01-suitcase
         unsure: What lies flat?
         hint: Where might one pray?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: The jar
             correct: true
             feedback: Yes. The jar.
+            picture: is-g01-coin-jar
           - id: the-mat
             text: The mat
             feedback: The mat means prayer.
+            picture: is-g01-prayer-mat
           - id: the-dates
             text: The dates
             feedback: Dates mean fasting.
+            picture: is-g01-sunset-dates
         unsure: What holds money?
         hint: Think of coins.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Dates and water
             correct: true
             feedback: Yes. At sunset.
+            picture: is-g01-sunset-dates
           - id: the-bag
             text: The bag
             feedback: The bag means Hajj.
+            picture: is-g01-suitcase
           - id: the-words
             text: The words
             feedback: Words mean belief.
+            picture: is-g01-speech-bubble
         unsure: What do people eat?
         hint: Think of sunset.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: The packed bag
               correct: true
               feedback: Yes. The journey.
+              picture: is-g01-suitcase
             - id: the-jar
               text: The jar
               feedback: The jar means giving.
+              picture: is-g01-coin-jar
             - id: the-mat
               text: The mat
               feedback: The mat means prayer.
+              picture: is-g01-prayer-mat
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw lines from picture to name.
 band: 1-2
+adult_note: Say each name once, slowly.

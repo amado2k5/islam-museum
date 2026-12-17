@@ -37,12 +37,15 @@ steps:
             text: Five
             correct: true
             feedback: Yes. There are five.
+            picture: is-g01-five-dots
           - id: two
             text: Two
             feedback: Count again with a finger.
+            picture: is-g01-two-cups
           - id: ten
             text: Ten
             feedback: Count again slowly.
+            picture: is-g01-empty-plate
         unsure: Start at one end.
         hint: Point to each one.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A post
             correct: true
             feedback: Yes. A post holds up a roof.
+            picture: is-g01-pillars
           - id: a-ball
             text: A ball
             feedback: A ball rolls away.
+            picture: is-g01-ball
           - id: a-cloud
             text: A cloud
             feedback: A cloud floats.
+            picture: is-g01-rain-cloud
         unsure: What is strong?
         hint: Think of a house.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Five
             correct: true
             feedback: Yes. Five pillars.
+            picture: is-g01-five-dots
           - id: one
             text: One
             feedback: There are more than one.
+            picture: is-g01-apple
           - id: three
             text: Three
             feedback: Count the cards again.
+            picture: is-g01-dates
         unsure: How many fingers on a hand?
         hint: Use one hand.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Five
               correct: true
               feedback: Yes. Five cards.
+              picture: is-g01-five-dots
             - id: seven
               text: Seven
               feedback: There are five cards.
+              picture: is-g01-clock-face
             - id: nine
               text: Nine
               feedback: There are five cards.
+              picture: is-g01-empty-plate
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw five posts under a roof.
 band: 1-2
+adult_note: Count the five cards on fingers, without testing.

@@ -37,12 +37,15 @@ steps:
             text: Put bowls out
             correct: true
             feedback: Yes. Bowls first is good.
+            picture: is-g01-table
           - id: throw-spoons
             text: Throw spoons
             feedback: Spoons are placed.
+            picture: is-g01-broken-cup
           - id: hide-bowls
             text: Hide bowls
             feedback: Set them out.
+            picture: is-g01-closed-door
         unsure: What do we need?
         hint: What holds soup?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A spoon
             correct: true
             feedback: Yes. A spoon.
+            picture: is-g01-spoon
           - id: a-shoe
             text: A shoe
             feedback: Shoes stay on the floor.
+            picture: is-g01-shoes
           - id: a-book
             text: A book
             feedback: A book is not for soup.
+            picture: is-g01-book
         unsure: Think of soup.
         hint: What do you eat soup with?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Sit and share
             correct: true
             feedback: Yes. Sit together.
+            picture: is-g01-table
           - id: run-outside
             text: Run outside
             feedback: First we share food.
+            picture: is-g01-ball
           - id: sleep
             text: Sleep
             feedback: Food is waiting.
+            picture: is-g01-bed
         unsure: What comes after cups?
         hint: The food is ready.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Spoons
               correct: true
               feedback: Yes. After spoons.
+              picture: is-g01-spoon
             - id: sleep
               text: Sleep
               feedback: Sleep is later.
+              picture: is-g01-bed
             - id: play
               text: Play
               feedback: Cups follow spoons.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a table set for two.
 band: 1-2
+adult_note: Set the table together once.

@@ -68,12 +68,15 @@ checks:
             text: Well done
             correct: true
             feedback: Yes.
+            picture: is-g01-heart-card
           - id: go-away
             text: Go away
             feedback: Not kind.
+            picture: is-g01-closed-door
           - id: bad
             text: Bad
             feedback: Not kind.
+            picture: is-g01-broken-cup
         unsure: Think of praise.
         hint: Which makes glad?
       - id: is-g01.u7.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Soft and careful
             correct: true
             feedback: Yes.
+            picture: is-g01-pillow
           - id: very-loud
             text: Very loud
             feedback: Loud is not gentle.
+            picture: is-g01-drum
           - id: very-fast
             text: Very fast
             feedback: Fast is not gentle.
+            picture: is-g01-ball
         unsure: How do we stroke a cat?
         hint: Think of a feather.
       - id: is-g01.u7.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Good words
             correct: true
             feedback: Yes.
+            picture: is-g01-speech-bubble
           - id: no-words
             text: No words
             feedback: It asks for good words.
+            picture: is-g01-closed-door
           - id: loud-words
             text: Loud words
             feedback: It asks for good words.
+            picture: is-g01-drum
         unsure: Listen again.
         hint: Think of mouths.
       - id: is-g01.u7.ca.4
@@ -126,12 +135,15 @@ checks:
             text: Say sorry
             correct: true
             feedback: Yes.
+            picture: is-g01-suitcase
           - id: run
             text: Run
             feedback: Stay and help.
+            picture: is-g01-closed-door
           - id: blame-them
             text: Blame them
             feedback: Blame hurts.
+            picture: is-g01-broken-cup
         unsure: What did Rami say?
         hint: Mend it.
       - id: is-g01.u7.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Yes, every day
             correct: true
             feedback: Yes. Any day.
+            picture: is-g01-heart-card
           - id: only-at-a-party
             text: Only at a party
             feedback: Any day is good.
+            picture: is-g01-gift
           - id: only-at-night
             text: Only at night
             feedback: Any time is good.
+            picture: is-g01-moon-night
         unsure: When is kindness?
         hint: Do we need a party?
   b:
@@ -168,12 +183,15 @@ checks:
             text: Take turns
             correct: true
             feedback: Yes.
+            picture: is-g01-clock-face
           - id: grab-it
             text: Grab it
             feedback: Grabbing hurts.
+            picture: is-g01-broken-cup
           - id: hide-it
             text: Hide it
             feedback: Then none play.
+            picture: is-g01-closed-door
         unsure: What did Lina do?
         hint: Two children, one ball.
       - id: is-g01.u7.cb.2
@@ -187,12 +205,15 @@ checks:
             text: We did a harm
             correct: true
             feedback: Yes.
+            picture: is-g01-speech-bubble
           - id: it-rains
             text: It rains
             feedback: Rain is not our harm.
+            picture: is-g01-rain-cloud
           - id: we-eat
             text: We eat
             feedback: Eating is fine.
+            picture: is-g01-bread
         unsure: When did Rami say it?
         hint: Think of a bump.
       - id: is-g01.u7.cb.3
@@ -207,12 +228,15 @@ checks:
             text: People
             correct: true
             feedback: Yes. People.
+            picture: is-g01-two-cups
           - id: only-stones
             text: Only stones
             feedback: It is about people.
+            picture: is-g01-stone
           - id: only-toys
             text: Only toys
             feedback: It is about people.
+            picture: is-g01-ball
         unsure: Who do we speak to?
         hint: Who can hear words?
       - id: is-g01.u7.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Softly
             correct: true
             feedback: Yes.
+            picture: is-g01-bed
           - id: stomping
             text: Stomping
             feedback: Quiet is kind.
+            picture: is-g01-drum
           - id: jumping
             text: Jumping
             feedback: Quiet is kind.
+            picture: is-g01-ball
         unsure: Think of bedtime.
         hint: Loud or soft?
       - id: is-g01.u7.cb.5
@@ -245,12 +272,15 @@ checks:
             text: Take turns
             correct: true
             feedback: Yes.
+            picture: is-g01-book
           - id: pull-it
             text: Pull it
             feedback: Books could tear.
+            picture: is-g01-broken-cup
           - id: hide-it
             text: Hide it
             feedback: Then none read.
+            picture: is-g01-closed-door
         unsure: And then?
         hint: Who goes first?
 updated: 2026-12-16

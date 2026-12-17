@@ -37,12 +37,15 @@ steps:
             text: Sorry, I will help
             correct: true
             feedback: Yes. That mends it.
+            picture: is-g01-speech-bubble
           - id: not-me
             text: Not me
             feedback: A kind word helps.
+            picture: is-g01-closed-door
           - id: your-fault
             text: Your fault
             feedback: Blame does not help.
+            picture: is-g01-broken-cup
         unsure: Think of helping.
         hint: What mends a bump?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Sorry, I will wipe
             correct: true
             feedback: Yes. Kind.
+            picture: is-g01-cloth
           - id: hide-the-cup
             text: Hide the cup
             feedback: Telling is better.
+            picture: is-g01-closed-door
           - id: blame-the-cat
             text: Blame the cat
             feedback: Tell the truth.
+            picture: is-g01-cat-bowl
         unsure: What did Rami do?
         hint: Who can wipe it?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Say sorry and fix it
             correct: true
             feedback: Yes.
+            picture: is-g01-book
           - id: run-away
             text: Run away
             feedback: Stay and help.
+            picture: is-g01-closed-door
           - id: tear-it-more
             text: Tear it more
             feedback: That hurts more.
+            picture: is-g01-broken-cup
         unsure: Think of Rami.
         hint: Mend it.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Pick it up and help
               correct: true
               feedback: Yes. A mistake can be mended.
+              picture: is-g01-toys
             - id: cry-at-the-friend
               text: Cry at the friend
               feedback: A calm word helps.
+              picture: is-g01-drum
             - id: say-nothing
               text: Say nothing
               feedback: A sorry helps.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw two friends' blocks built again, no faces.
 band: 1-2
+adult_note: No shame. Bumps are ordinary.

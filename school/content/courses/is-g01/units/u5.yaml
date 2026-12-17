@@ -68,12 +68,15 @@ checks:
             text: A bag
             correct: true
             feedback: Yes.
+            picture: is-g01-suitcase
           - id: a-pond
             text: A pond
             feedback: A bag holds things.
+            picture: is-g01-tap
           - id: a-tree
             text: A tree
             feedback: A bag holds things.
+            picture: is-g01-plant
         unsure: Who packs?
         hint: What holds clothes?
       - id: is-g01.u5.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Those who are able
             correct: true
             feedback: Yes.
+            picture: is-g01-suitcase
           - id: every-baby-now
             text: Every baby now
             feedback: Babies are not asked.
+            picture: is-g01-bed
           - id: only-toys
             text: Only toys
             feedback: Toys do not travel.
+            picture: is-g01-ball
         unsure: Listen to the story.
         hint: Are all able now?
       - id: is-g01.u5.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Makkah
             correct: true
             feedback: Yes.
+            picture: is-g01-card-makkah
           - id: a-kitchen
             text: A kitchen
             feedback: It is Makkah.
+            picture: is-g01-soup
           - id: a-toy-box
             text: A toy box
             feedback: It is Makkah.
+            picture: is-g01-ball
         unsure: Which city?
         hint: Think of the card.
       - id: is-g01.u5.ca.4
@@ -126,12 +135,15 @@ checks:
             text: Saying belief
             correct: true
             feedback: Yes.
+            picture: is-g01-speech-bubble
           - id: hajj
             text: Hajj
             feedback: Hajj is last.
+            picture: is-g01-suitcase
           - id: fasting
             text: Fasting
             feedback: Fasting is fourth.
+            picture: is-g01-sunset-dates
         unsure: How does the list start?
         hint: Think of words.
       - id: is-g01.u5.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Yes
             correct: true
             feedback: Yes. It is for those able.
+            picture: is-g01-bed
           - id: no-never
             text: No, never
             feedback: Hajj is for those able.
+            picture: is-g01-closed-door
           - id: he-must-walk-far
             text: He must walk far
             feedback: Hajj is for those able.
+            picture: is-g01-ball
         unsure: What did we hear?
         hint: Is he able?
   b:
@@ -168,12 +183,15 @@ checks:
             text: Five
             correct: true
             feedback: Yes.
+            picture: is-g01-five-dots
           - id: two
             text: Two
             feedback: Count again.
+            picture: is-g01-two-cups
           - id: nine
             text: Nine
             feedback: Count again.
+            picture: is-g01-empty-plate
         unsure: How many fingers?
         hint: Use a hand.
       - id: is-g01.u5.cb.2
@@ -187,12 +205,15 @@ checks:
             text: Prayer
             correct: true
             feedback: Yes.
+            picture: is-g01-prayer-mat
           - id: giving
             text: Giving
             feedback: The jar means giving.
+            picture: is-g01-coin-jar
           - id: hajj
             text: Hajj
             feedback: The bag means Hajj.
+            picture: is-g01-suitcase
         unsure: What lies flat?
         hint: Where to pray?
       - id: is-g01.u5.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Five
             correct: true
             feedback: Yes.
+            picture: is-g01-five-pillars
           - id: one
             text: One
             feedback: It names five.
+            picture: is-g01-apple
           - id: ten
             text: Ten
             feedback: It names five.
+            picture: is-g01-empty-plate
         unsure: One hand.
         hint: Count the cards.
       - id: is-g01.u5.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Dates and water
             correct: true
             feedback: Yes.
+            picture: is-g01-sunset-dates
           - id: the-bus
             text: The bus
             feedback: A bus is not a pillar.
+            picture: is-g01-bus
           - id: the-pillow
             text: The pillow
             feedback: A pillow is not a pillar.
+            picture: is-g01-pillow
         unsure: What is eaten?
         hint: Think of sunset.
       - id: is-g01.u5.cb.5
@@ -245,12 +272,15 @@ checks:
             text: The jar
             correct: true
             feedback: Yes. It is giving.
+            picture: is-g01-coin-jar
           - id: the-bag
             text: The bag
             feedback: That is Hajj.
+            picture: is-g01-suitcase
           - id: the-words
             text: The words
             feedback: That is belief.
+            picture: is-g01-speech-bubble
         unsure: What holds coins?
         hint: Who needs help?
 updated: 2026-12-16

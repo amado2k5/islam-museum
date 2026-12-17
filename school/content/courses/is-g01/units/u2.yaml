@@ -68,12 +68,15 @@ checks:
             text: The helper and Allah
             correct: true
             feedback: Yes. Both are thanked.
+            picture: is-g01-heart-card
           - id: only-toys
             text: Only toys
             feedback: Toys did not help.
+            picture: is-g01-ball
           - id: nobody
             text: Nobody
             feedback: Helpers can be thanked.
+            picture: is-g01-closed-door
         unsure: Who washed them?
         hint: Think of clean socks.
       - id: is-g01.u2.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Looking after someone
             correct: true
             feedback: Yes. Care looks after.
+            picture: is-g01-soup
           - id: running-fast
             text: Running fast
             feedback: Running is not care.
+            picture: is-g01-ball
           - id: being-loud
             text: Being loud
             feedback: Loudness is not care.
+            picture: is-g01-drum
         unsure: What did the grown-up do?
         hint: Think of soup.
       - id: is-g01.u2.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Allah and parents
             correct: true
             feedback: Yes. It names both.
+            picture: is-g01-heart-card
           - id: only-the-sun
             text: Only the sun
             feedback: It names Allah and parents.
+            picture: is-g01-sun
           - id: only-a-book
             text: Only a book
             feedback: It names Allah and parents.
+            picture: is-g01-book
         unsure: Who is named first?
         hint: Listen to the line again.
       - id: is-g01.u2.ca.4
@@ -126,12 +135,15 @@ checks:
             text: Say thank you
             correct: true
             feedback: Yes. Good.
+            picture: is-g01-bread
           - id: hide-it
             text: Hide it
             feedback: A thank-you is better.
+            picture: is-g01-closed-door
           - id: drop-it
             text: Drop it
             feedback: Food is cared for.
+            picture: is-g01-spill
         unsure: Think of gifts.
         hint: Who made it?
       - id: is-g01.u2.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Say thank you
             correct: true
             feedback: Yes. Any caring grown-up can be thanked.
+            picture: is-g01-cup
           - id: do-not-thank-them
             text: Do not thank them
             feedback: Their help counts too.
+            picture: is-g01-closed-door
           - id: wait-for-your-dad
             text: Wait for your dad
             feedback: Thank the helper now.
+            picture: is-g01-clock-face
         unsure: What do we say?
         hint: Did they help?
   b:
@@ -168,12 +183,15 @@ checks:
             text: Clean clothes
             correct: true
             feedback: Yes. Someone washed them.
+            picture: is-g01-shirt
           - id: a-broken-toy
             text: A broken toy
             feedback: That is not help.
+            picture: is-g01-broken-cup
           - id: a-rock
             text: A rock
             feedback: A rock did not help.
+            picture: is-g01-stone
         unsure: Who washes?
         hint: Think of laundry.
       - id: is-g01.u2.cb.2
@@ -187,12 +205,15 @@ checks:
             text: Someone who lives near
             correct: true
             feedback: Yes. Near by.
+            picture: is-g01-closed-door
           - id: a-kind-of-fruit
             text: A kind of fruit
             feedback: A fruit is not a neighbour.
+            picture: is-g01-apple
           - id: a-bus
             text: A bus
             feedback: A bus is not a neighbour.
+            picture: is-g01-bus
         unsure: Who is near?
         hint: Think of next door.
       - id: is-g01.u2.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Thanks
             correct: true
             feedback: Yes. Thanks.
+            picture: is-g01-heart-card
           - id: noise
             text: Noise
             feedback: It is about thanks.
+            picture: is-g01-drum
           - id: toys
             text: Toys
             feedback: It is about thanks.
+            picture: is-g01-ball
         unsure: What did we hear?
         hint: Listen again.
       - id: is-g01.u2.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Water them
             correct: true
             feedback: Yes. Safe and kind.
+            picture: is-g01-plant
           - id: light-a-fire
             text: Light a fire
             feedback: Fire is for grown-ups.
+            picture: is-g01-lamp
           - id: pull-them-out
             text: Pull them out
             feedback: Plants are cared for.
+            picture: is-g01-broken-cup
         unsure: What did we water?
         hint: What do plants need?
       - id: is-g01.u2.cb.5
@@ -245,12 +272,15 @@ checks:
             text: Say thank you
             correct: true
             feedback: Yes. Thank any helper.
+            picture: is-g01-book
           - id: keep-it-secretly
             text: Keep it secretly
             feedback: We share and thank.
+            picture: is-g01-closed-door
           - id: tear-a-page
             text: Tear a page
             feedback: Books are cared for.
+            picture: is-g01-broken-cup
         unsure: What do we say?
         hint: Did someone help?
 updated: 2026-12-16

@@ -37,12 +37,15 @@ steps:
             text: The sun
             correct: true
             feedback: Yes. The sun gives light.
+            picture: is-g01-sun
           - id: a-spoon
             text: A spoon
             feedback: A spoon gives no light.
+            picture: is-g01-spoon
           - id: a-shoe
             text: A shoe
             feedback: A shoe gives no light.
+            picture: is-g01-shoes
         unsure: What is warm and bright?
         hint: Look up at the sky.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: The moon
             correct: true
             feedback: Yes. The moon shows at night.
+            picture: is-g01-moon-night
           - id: a-school-bus
             text: A school bus
             feedback: A bus is not in the sky.
+            picture: is-g01-bus
           - id: a-bowl
             text: A bowl
             feedback: A bowl is not in the sky.
+            picture: is-g01-empty-plate
         unsure: Think of bedtime.
         hint: Look at the dark sky.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Day
             correct: true
             feedback: Yes. Light means day.
+            picture: is-g01-window-morning
           - id: night
             text: Night
             feedback: Night is dark.
+            picture: is-g01-moon-night
           - id: dinner
             text: Dinner
             feedback: Dinner is food, not light.
+            picture: is-g01-table-food
         unsure: Think of the sun.
         hint: Is it light or dark?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Night
               correct: true
               feedback: Yes. Stars show at night.
+              picture: is-g01-moon-night
             - id: day
               text: Day
               feedback: Day has the sun.
+              picture: is-g01-sun
             - id: lunch
               text: Lunch
               feedback: Lunch is food.
+              picture: is-g01-rice
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Fold a paper in two. Draw day and night.
 band: 1-2
+adult_note: Look out of a window together before you start.

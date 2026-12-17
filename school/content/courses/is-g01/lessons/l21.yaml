@@ -37,12 +37,15 @@ steps:
             text: Put toys away
             correct: true
             feedback: Yes. That helps.
+            picture: is-g01-toys
           - id: step-on-them
             text: Step on them
             feedback: Toys could break.
+            picture: is-g01-broken-cup
           - id: hide-them
             text: Hide them
             feedback: They go in the box.
+            picture: is-g01-closed-door
         unsure: What makes a tidy floor?
         hint: Where do toys live?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A cloth
             correct: true
             feedback: Yes. A cloth wipes.
+            picture: is-g01-cloth
           - id: a-ball
             text: A ball
             feedback: A ball does not wipe.
+            picture: is-g01-ball
           - id: a-shoe
             text: A shoe
             feedback: A shoe does not wipe.
+            picture: is-g01-shoes
         unsure: What did Lina get?
         hint: What soaks up water?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Fold a towel
             correct: true
             feedback: Yes. That is safe.
+            picture: is-g01-towel
           - id: light-a-fire
             text: Light a fire
             feedback: Fire is for grown-ups.
+            picture: is-g01-lamp
           - id: climb-high
             text: Climb high
             feedback: Climbing is not safe.
+            picture: is-g01-shelf
         unsure: What can small hands do?
         hint: Is it safe?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Water a plant
               correct: true
               feedback: Yes. Safe and kind.
+              picture: is-g01-plant
             - id: cut-with-a-knife
               text: Cut with a knife
               feedback: Knives are for grown-ups.
+              picture: is-g01-soup
             - id: carry-a-hot-pot
               text: Carry a hot pot
               feedback: Hot pots are for grown-ups.
+              picture: is-g01-soup
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw your hands and a job.
 band: 1-2
+adult_note: Choose a job that fits your child.

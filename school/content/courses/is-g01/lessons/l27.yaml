@@ -37,12 +37,15 @@ steps:
             text: Take turns
             correct: true
             feedback: Yes. Both get a go.
+            picture: is-g01-clock-face
           - id: grab-it
             text: Grab it
             feedback: Grabbing hurts.
+            picture: is-g01-broken-cup
           - id: hide-it
             text: Hide it
             feedback: Then nobody plays.
+            picture: is-g01-closed-door
         unsure: One, then one.
         hint: How can both play?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: I go, then you
             correct: true
             feedback: Yes. Turns.
+            picture: is-g01-toys
           - id: mine-only
             text: Mine only
             feedback: Share the truck.
+            picture: is-g01-closed-door
           - id: break-it
             text: Break it
             feedback: Care for toys.
+            picture: is-g01-broken-cup
         unsure: And then?
         hint: Who goes first?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Ask and wait
             correct: true
             feedback: Yes. Kind.
+            picture: is-g01-speech-bubble
           - id: snatch-it
             text: Snatch it
             feedback: Ask first.
+            picture: is-g01-broken-cup
           - id: draw-on-maya
             text: Draw on Maya
             feedback: Never on people.
+            picture: is-g01-paint
         unsure: What can you say?
         hint: Ask with words.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Give the toy to a friend
               correct: true
               feedback: Yes.
+              picture: is-g01-ball
             - id: hide-the-toy
               text: Hide the toy
               feedback: It is their turn.
+              picture: is-g01-closed-door
             - id: keep-it-all-day
               text: Keep it all day
               feedback: Turns go round.
+              picture: is-g01-clock-face
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw two hands-free toys and a clock.
 band: 1-2
+adult_note: A kitchen timer helps with turns.

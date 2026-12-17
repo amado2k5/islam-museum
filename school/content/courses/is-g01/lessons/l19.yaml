@@ -37,12 +37,15 @@ steps:
             text: Five
             correct: true
             feedback: Yes. Five cards.
+            picture: is-g01-five-dots
           - id: four
             text: Four
             feedback: Count again.
+            picture: is-g01-dates
           - id: three
             text: Three
             feedback: Count again.
+            picture: is-g01-apple
         unsure: Use your fingers.
         hint: Point at each card.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Saying belief
             correct: true
             feedback: Yes. It is first.
+            picture: is-g01-speech-bubble
           - id: hajj
             text: Hajj
             feedback: Hajj is last.
+            picture: is-g01-suitcase
           - id: fasting
             text: Fasting
             feedback: Fasting is fourth.
+            picture: is-g01-sunset-dates
         unsure: What did we hear first?
         hint: Think of the start.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Hajj
             correct: true
             feedback: Yes. The journey is last.
+            picture: is-g01-suitcase
           - id: prayer
             text: Prayer
             feedback: Prayer is second.
+            picture: is-g01-prayer-mat
           - id: giving
             text: Giving
             feedback: Giving is third.
+            picture: is-g01-coin-jar
         unsure: Which ends the list?
         hint: Think of the bag.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Giving
               correct: true
               feedback: Yes. Giving is next.
+              picture: is-g01-coin-jar
             - id: hajj
               text: Hajj
               feedback: Hajj comes last.
+              picture: is-g01-suitcase
             - id: saying-belief
               text: Saying belief
               feedback: That is first.
+              picture: is-g01-speech-bubble
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Number five boxes, one to five.
 band: 1-2
+adult_note: Help your child keep the cards flat.

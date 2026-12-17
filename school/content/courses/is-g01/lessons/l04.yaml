@@ -37,12 +37,15 @@ steps:
             text: Say thank you
             correct: true
             feedback: Yes. That is a kind way.
+            picture: is-g01-heart-card
           - id: turn-away
             text: Turn away
             feedback: Gran made it with care.
+            picture: is-g01-closed-door
           - id: pull-the-bowl
             text: Pull the bowl
             feedback: Pulling could spill the soup.
+            picture: is-g01-spill
         unsure: What do you say for a gift?
         hint: Gran made it for him.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Clear your cup
             correct: true
             feedback: Yes. Helping can say thank you.
+            picture: is-g01-cup
           - id: break-a-cup
             text: Break a cup
             feedback: That would not be kind.
+            picture: is-g01-broken-cup
           - id: hide-a-cup
             text: Hide a cup
             feedback: Hiding it does not help.
+            picture: is-g01-closed-door
         unsure: What did Rami do?
         hint: Which one helps at home?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Say thank you
             correct: true
             feedback: Yes. She is glad and says so.
+            picture: is-g01-blanket
           - id: frown-and-go
             text: Frown and go
             feedback: A kind word is better.
+            picture: is-g01-closed-door
           - id: tear-it
             text: Tear it
             feedback: A gift is cared for.
+            picture: is-g01-broken-cup
         unsure: What did Rami say?
         hint: It keeps her warm.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Say thank you
               correct: true
               feedback: Yes. Helpers can be thanked.
+              picture: is-g01-shoes
             - id: kick-the-shoe
               text: Kick the shoe
               feedback: That is not kind.
+              picture: is-g01-ball
             - id: walk-away
               text: Walk away
               feedback: A thank-you is better.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Make a thank-you card for a trusted grown-up.
 band: 1-2
+adult_note: Model a thank-you once. Then let your child try it.

@@ -19,7 +19,6 @@ terms:
     plain: not having something you must have
 sources:
   - h:bukhari-8
-  - q:2:83
 steps:
   - id: home
     title: Home
@@ -38,12 +37,15 @@ steps:
             text: Someone has none
             correct: true
             feedback: Yes. Sharing helps them.
+            picture: is-g01-apple
           - id: to-make-noise
             text: To make noise
             feedback: Sharing is for help.
+            picture: is-g01-drum
           - id: to-lose-them
             text: To lose them
             feedback: Sharing helps others.
+            picture: is-g01-closed-door
         unsure: Think of kindness.
         hint: Who has no apple?
   - id: story
@@ -78,12 +80,15 @@ steps:
             text: Sami with no apple
             correct: true
             feedback: Yes. He has none.
+            picture: is-g01-empty-plate
           - id: a-full-basket
             text: A full basket
             feedback: A full basket has enough.
+            picture: is-g01-basket
           - id: a-shiny-spoon
             text: A shiny spoon
             feedback: A spoon needs nothing.
+            picture: is-g01-spoon
         unsure: Look at the plates.
         hint: Who has nothing?
       - type: choice
@@ -95,12 +100,15 @@ steps:
             text: To keep someone warm
             correct: true
             feedback: Yes. It helps them.
+            picture: is-g01-blanket
           - id: to-make-them-cold
             text: To make them cold
             feedback: A blanket warms.
+            picture: is-g01-coat
           - id: to-hide-it
             text: To hide it
             feedback: Giving is open help.
+            picture: is-g01-closed-door
         unsure: Think of a cold night.
         hint: What does a blanket do?
         retry:
@@ -110,12 +118,15 @@ steps:
               text: A friend is hungry
               correct: true
               feedback: Yes. It helps.
+              picture: is-g01-soup
             - id: she-likes-noise
               text: She likes noise
               feedback: That is not a reason.
+              picture: is-g01-drum
             - id: it-is-a-game
               text: It is a game
               feedback: Sharing is real help.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -137,3 +148,4 @@ paper:
   title: On paper
   text: Draw a full basket and an empty bowl.
 band: 1-2
+adult_note: Praise the idea, not the amount.

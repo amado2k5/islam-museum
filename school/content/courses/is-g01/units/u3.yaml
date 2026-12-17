@@ -68,12 +68,15 @@ checks:
             text: Five
             correct: true
             feedback: Yes.
+            picture: is-g01-five-dots
           - id: two
             text: Two
             feedback: Count again.
+            picture: is-g01-two-cups
           - id: ten
             text: Ten
             feedback: Count again.
+            picture: is-g01-empty-plate
         unsure: How many fingers?
         hint: Use one hand.
       - id: is-g01.u3.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Words aloud
             correct: true
             feedback: Yes.
+            picture: is-g01-speech-bubble
           - id: food
             text: Food
             feedback: Words are not food.
+            picture: is-g01-bread
           - id: shoes
             text: Shoes
             feedback: Words are spoken.
+            picture: is-g01-shoes
         unsure: How do we share words?
         hint: Think of your mouth.
       - id: is-g01.u3.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Things in Islam
             correct: true
             feedback: Yes.
+            picture: is-g01-pillars
           - id: fruits
             text: Fruits
             feedback: It names Islam.
+            picture: is-g01-apple
           - id: toys
             text: Toys
             feedback: It names Islam.
+            picture: is-g01-ball
         unsure: What is a pillar?
         hint: Listen again.
       - id: is-g01.u3.ca.4
@@ -126,12 +135,15 @@ checks:
             text: The mat
             correct: true
             feedback: Yes.
+            picture: is-g01-prayer-mat
           - id: the-bubble
             text: The bubble
             feedback: The bubble shows words.
+            picture: is-g01-speech-bubble
           - id: the-plate
             text: The plate
             feedback: A plate is for food.
+            picture: is-g01-empty-plate
         unsure: Where do people pray?
         hint: Think of the floor.
       - id: is-g01.u3.ca.5
@@ -145,12 +157,15 @@ checks:
             text: No, we say them
             correct: true
             feedback: Yes. We say them aloud.
+            picture: is-g01-speech-bubble
           - id: yes-on-a-wall
             text: Yes, on a wall
             feedback: The words are spoken.
+            picture: is-g01-closed-door
           - id: yes-on-a-toy
             text: Yes, on a toy
             feedback: The words are spoken.
+            picture: is-g01-ball
         unsure: Do we say or draw?
         hint: How are they shared?
   b:
@@ -168,12 +183,15 @@ checks:
             text: A strong post
             correct: true
             feedback: Yes.
+            picture: is-g01-pillars
           - id: a-soft-pillow
             text: A soft pillow
             feedback: A pillow is soft.
+            picture: is-g01-pillow
           - id: a-round-ball
             text: A round ball
             feedback: A ball rolls.
+            picture: is-g01-ball
         unsure: What is strong?
         hint: It holds a roof.
       - id: is-g01.u3.cb.2
@@ -187,12 +205,15 @@ checks:
             text: Worship of Allah
             correct: true
             feedback: Yes.
+            picture: is-g01-prayer-mat
           - id: cooking-soup
             text: Cooking soup
             feedback: Cooking is not prayer.
+            picture: is-g01-soup
           - id: riding-a-bus
             text: Riding a bus
             feedback: A ride is not prayer.
+            picture: is-g01-bus
         unsure: What is prayer?
         hint: Think of the mat.
       - id: is-g01.u3.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Prayer
             correct: true
             feedback: Yes.
+            picture: is-g01-prayer-mat
           - id: running
             text: Running
             feedback: The report names worship.
+            picture: is-g01-ball
           - id: sleeping
             text: Sleeping
             feedback: The report names worship.
+            picture: is-g01-bed
         unsure: What goes on the mat?
         hint: Think of the mat.
       - id: is-g01.u3.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Yes, a clean place
             correct: true
             feedback: Yes. A clean place is enough.
+            picture: is-g01-towel
           - id: no-never
             text: No, never
             feedback: A mat is one way.
+            picture: is-g01-closed-door
           - id: only-if-red
             text: Only if red
             feedback: Colour does not matter.
+            picture: is-g01-apple
         unsure: What did the story say?
         hint: Is it clean?
       - id: is-g01.u3.cb.5
@@ -245,12 +272,15 @@ checks:
             text: Yes, words are said
             correct: true
             feedback: Yes.
+            picture: is-g01-speech-bubble
           - id: no-belief-is-food
             text: No, belief is food
             feedback: Belief is said, not eaten.
+            picture: is-g01-bread
           - id: no-belief-is-a-ball
             text: No, belief is a ball
             feedback: Belief is said.
+            picture: is-g01-ball
         unsure: Said or thrown?
         hint: How are the words shared?
 updated: 2026-12-16

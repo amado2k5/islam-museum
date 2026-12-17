@@ -37,12 +37,15 @@ steps:
             text: So no one trips
             correct: true
             feedback: Yes. It keeps people safe.
+            picture: is-g01-toys
           - id: to-make-noise
             text: To make noise
             feedback: Tidying is for safety.
+            picture: is-g01-drum
           - id: to-lose-it
             text: To lose it
             feedback: We put it in its place.
+            picture: is-g01-closed-door
         unsure: What could happen?
         hint: Who walks by the door?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: In the box
             correct: true
             feedback: Yes. In the box.
+            picture: is-g01-toys
           - id: on-the-stairs
             text: On the stairs
             feedback: Stairs stay clear.
+            picture: is-g01-closed-door
           - id: in-the-soup
             text: In the soup
             feedback: Soup is food.
+            picture: is-g01-soup
         unsure: Think of the toy box.
         hint: Where are toys kept?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Pick it up
             correct: true
             feedback: Yes. The path is clear.
+            picture: is-g01-ball
           - id: kick-it-high
             text: Kick it high
             feedback: It could break things.
+            picture: is-g01-broken-cup
           - id: leave-it
             text: Leave it
             feedback: Someone may trip.
+            picture: is-g01-closed-door
         unsure: What did Rami do?
         hint: Who walks there?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Put it by the door
               correct: true
               feedback: Yes. Good place.
+              picture: is-g01-shoes
             - id: throw-it
               text: Throw it
               feedback: Shoes are placed.
+              picture: is-g01-broken-cup
             - id: hide-it
               text: Hide it
               feedback: Keep it where found.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a clear path.
 band: 1-2
+adult_note: Keep it playful, never a punishment.

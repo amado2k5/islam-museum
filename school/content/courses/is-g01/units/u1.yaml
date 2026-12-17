@@ -68,12 +68,15 @@ checks:
             text: Food and water
             correct: true
             feedback: Yes. Both are good gifts.
+            picture: is-g01-table-food
           - id: only-new-toys
             text: Only new toys
             feedback: We thank for more than toys.
+            picture: is-g01-ball
           - id: nothing
             text: Nothing
             feedback: There is much to be glad for.
+            picture: is-g01-empty-plate
         unsure: What is on the table?
         hint: Think of dinner.
       - id: is-g01.u1.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Helps plants grow
             correct: true
             feedback: Yes. Plants drink water.
+            picture: is-g01-plant
           - id: makes-books-dry
             text: Makes books dry
             feedback: Water makes books wet.
+            picture: is-g01-book
           - id: makes-noise
             text: Makes noise
             feedback: Water is for drink and wash.
+            picture: is-g01-drum
         unsure: What did Sami pour?
         hint: Think of a garden.
       - id: is-g01.u1.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Thanks
             correct: true
             feedback: Yes. The verse asks for thanks.
+            picture: is-g01-heart-card
           - id: toys
             text: Toys
             feedback: The verse is about food and thanks.
+            picture: is-g01-ball
           - id: shoes
             text: Shoes
             feedback: The verse is about thanks.
+            picture: is-g01-shoes
         unsure: What did the story say?
         hint: Listen to the meaning again.
       - id: is-g01.u1.ca.4
@@ -126,12 +135,15 @@ checks:
             text: Say thank you
             correct: true
             feedback: Yes. A glad word fits.
+            picture: is-g01-apple
           - id: hide-from-gran
             text: Hide from Gran
             feedback: A thank-you is better.
+            picture: is-g01-closed-door
           - id: throw-the-pear
             text: Throw the pear
             feedback: A pear is a gift.
+            picture: is-g01-spill
         unsure: What do we say for gifts?
         hint: It is a gift.
       - id: is-g01.u1.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Still say thank you
             correct: true
             feedback: Yes. Small gifts count too.
+            picture: is-g01-water-glass
           - id: wait-for-a-big-gift
             text: Wait for a big gift
             feedback: Small gifts count too.
+            picture: is-g01-gift
           - id: say-nothing
             text: Say nothing
             feedback: We can be glad for it.
+            picture: is-g01-closed-door
         unsure: Think of a thirsty day.
         hint: Is it too small to be glad?
   b:
@@ -168,12 +183,15 @@ checks:
             text: Dates
             correct: true
             feedback: Yes. Dates are good food.
+            picture: is-g01-dates
           - id: a-brush
             text: A brush
             feedback: A brush is not food.
+            picture: is-g01-socks
           - id: a-lamp
             text: A lamp
             feedback: A lamp is not food.
+            picture: is-g01-lamp
         unsure: Think of sweet fruit.
         hint: Which one can you eat?
       - id: is-g01.u1.cb.2
@@ -187,12 +205,15 @@ checks:
             text: To get clean
             correct: true
             feedback: Yes. Water cleans hands.
+            picture: is-g01-tap
           - id: to-get-muddy
             text: To get muddy
             feedback: Water helps wash mud off.
+            picture: is-g01-sand
           - id: to-make-noise
             text: To make noise
             feedback: We wash to be clean.
+            picture: is-g01-drum
         unsure: What did Hana use?
         hint: Look at muddy hands.
       - id: is-g01.u1.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Good food
             correct: true
             feedback: Yes. He gives good food.
+            picture: is-g01-table-food
           - id: old-shoes
             text: Old shoes
             feedback: The meaning is about food.
+            picture: is-g01-shoes
           - id: loud-drums
             text: Loud drums
             feedback: The meaning is about food.
+            picture: is-g01-drum
         unsure: Listen to the line again.
         hint: Think of lunch.
       - id: is-g01.u1.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Say thank you
             correct: true
             feedback: Yes. That is kind.
+            picture: is-g01-bread
           - id: grab-and-run
             text: Grab and run
             feedback: A thank-you is better.
+            picture: is-g01-closed-door
           - id: step-on-it
             text: Step on it
             feedback: Food is cared for.
+            picture: is-g01-spill
         unsure: What would Lina say?
         hint: A neighbour was kind.
       - id: is-g01.u1.cb.5
@@ -245,12 +272,15 @@ checks:
             text: Be thankful
             correct: true
             feedback: Yes. Small gifts count too.
+            picture: is-g01-sun
           - id: ignore-it
             text: Ignore it
             feedback: It is a gift too.
+            picture: is-g01-closed-door
           - id: block-it
             text: Block it
             feedback: Plants need light.
+            picture: is-g01-pillow
         unsure: Think of the morning.
         hint: Is light a gift?
 updated: 2026-12-16

@@ -37,12 +37,15 @@ steps:
             text: Some water
             correct: true
             feedback: Yes. A cup of water.
+            picture: is-g01-water-glass
           - id: a-rock
             text: A rock
             feedback: A rock is not a gift here.
+            picture: is-g01-stone
           - id: a-shout
             text: A shout
             feedback: Shouting is not a gift.
+            picture: is-g01-drum
         unsure: What is in the bottle?
         hint: Who is thirsty?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Lina had water
             correct: true
             feedback: Yes. That was first.
+            picture: is-g01-water-bottle
           - id: sami-drank
             text: Sami drank
             feedback: That came later.
+            picture: is-g01-water-glass
           - id: they-slept
             text: They slept
             feedback: Nobody slept.
+            picture: is-g01-bed
         unsure: What did she have?
         hint: Start the story.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: A cup of water
             correct: true
             feedback: Yes.
+            picture: is-g01-water-glass
           - id: a-shoe
             text: A shoe
             feedback: She gave water.
+            picture: is-g01-shoes
           - id: a-drum
             text: A drum
             feedback: She gave water.
+            picture: is-g01-drum
         unsure: What did she fill?
         hint: Sami was thirsty.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Giving it to Sami
               correct: true
               feedback: Yes.
+              picture: is-g01-two-cups
             - id: going-to-bed
               text: Going to bed
               feedback: No. She gave it.
+              picture: is-g01-bed
             - id: planting
               text: Planting
               feedback: She gave the cup.
+              picture: is-g01-plant
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw the cup and the bottle.
 band: 1-2
+adult_note: Point to each picture as you read.

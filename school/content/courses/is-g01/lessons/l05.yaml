@@ -37,12 +37,15 @@ steps:
             text: Thank you
             correct: true
             feedback: Yes. Someone helped her.
+            picture: is-g01-heart-card
           - id: not-mine
             text: Not mine
             feedback: The socks were made ready for her.
+            picture: is-g01-closed-door
           - id: go-away
             text: Go away
             feedback: A glad word is better.
+            picture: is-g01-empty-plate
         unsure: What do we say for help?
         hint: Someone got them ready.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A clean shirt
             correct: true
             feedback: Yes. Someone washed it.
+            picture: is-g01-shirt
           - id: a-broken-cup
             text: A broken cup
             feedback: That does not show help.
+            picture: is-g01-broken-cup
           - id: a-stone
             text: A stone
             feedback: A stone did not help anyone.
+            picture: is-g01-stone
         unsure: Think of laundry day.
         hint: Which one did someone get ready?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Thank you
             correct: true
             feedback: Yes. Someone filled it.
+            picture: is-g01-water-bottle
           - id: nothing
             text: Nothing
             feedback: A thank-you is kind.
+            picture: is-g01-closed-door
           - id: too-bad
             text: Too bad
             feedback: That is not a thank-you.
+            picture: is-g01-spill
         unsure: What did Noor say?
         hint: Who filled the jug?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Thank you
               correct: true
               feedback: Yes. Someone made it for her.
+              picture: is-g01-bed
             - id: i-am-cross
               text: I am cross
               feedback: Someone helped her.
+              picture: is-g01-closed-door
             - id: jump-on-it
               text: Jump on it
               feedback: A kind word is better.
+              picture: is-g01-pillow
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw one thing that shows help.
 band: 1-2
+adult_note: Point to real things at home. Any caring grown-up counts.

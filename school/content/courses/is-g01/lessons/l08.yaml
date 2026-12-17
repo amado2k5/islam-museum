@@ -37,12 +37,15 @@ steps:
             text: Put it on the table
             correct: true
             feedback: Yes. That is a safe help.
+            picture: is-g01-table
           - id: step-over-it
             text: Step over it
             feedback: The cup needs a home.
+            picture: is-g01-closed-door
           - id: throw-it
             text: Throw it
             feedback: A cup could break.
+            picture: is-g01-broken-cup
         unsure: Think of tidy floors.
         hint: Where does a cup belong?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Water a plant
             correct: true
             feedback: Yes. A child can do that.
+            picture: is-g01-plant
           - id: use-the-stove
             text: Use the stove
             feedback: A stove is for grown-ups.
+            picture: is-g01-soup
           - id: climb-high
             text: Climb high
             feedback: Climbing is not safe.
+            picture: is-g01-closed-door
         unsure: What can small hands do?
         hint: Choose a safe job.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Carry the spoons
             correct: true
             feedback: Yes. That is a safe help.
+            picture: is-g01-spoon
           - id: run-with-the-pot
             text: Run with the pot
             feedback: A hot pot is for grown-ups.
+            picture: is-g01-soup
           - id: hide-the-plates
             text: Hide the plates
             feedback: That would not help.
+            picture: is-g01-empty-plate
         unsure: What did Lina carry?
         hint: Small and safe.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Put them on the shelf
               correct: true
               feedback: Yes. That helps.
+              picture: is-g01-book
             - id: tear-a-page
               text: Tear a page
               feedback: Books are cared for.
+              picture: is-g01-broken-cup
             - id: kick-them
               text: Kick them
               feedback: Books are cared for.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw yourself helping with a thing.
 band: 1-2
+adult_note: Let the child pick one small job that is safe.

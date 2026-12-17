@@ -37,12 +37,15 @@ steps:
             text: Makkah
             correct: true
             feedback: Yes. It is Makkah.
+            picture: is-g01-card-makkah
           - id: a-farm
             text: A farm
             feedback: The card says Makkah.
+            picture: is-g01-plant
           - id: a-school
             text: A school
             feedback: The card says Makkah.
+            picture: is-g01-book
         unsure: Where do Muslims travel?
         hint: Read the card with a grown-up.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Hills
             correct: true
             feedback: Yes. There are hills.
+            picture: is-g01-card-makkah
           - id: a-boat
             text: A boat
             feedback: There is no boat.
+            picture: is-g01-tap
           - id: a-bus-stop
             text: A bus stop
             feedback: The card shows hills.
+            picture: is-g01-bus
         unsure: What rises up?
         hint: Look around the town.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: In Makkah
             correct: true
             feedback: Yes. It is Makkah.
+            picture: is-g01-card-makkah
           - id: in-the-kitchen
             text: In the kitchen
             feedback: Hajj is a journey.
+            picture: is-g01-soup
           - id: in-a-toy-box
             text: In a toy box
             feedback: Hajj is a journey.
+            picture: is-g01-ball
         unsure: What city did we name?
         hint: Think of the card.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: The Makkah card
               correct: true
               feedback: Yes.
+              picture: is-g01-card-makkah
             - id: the-bed-card
               text: The bed card
               feedback: That is for sleep.
+              picture: is-g01-bed
             - id: the-soup-card
               text: The soup card
               feedback: That is for food.
+              picture: is-g01-soup
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a simple place card.
 band: 1-2
+adult_note: Show the card as a drawing, not a map.

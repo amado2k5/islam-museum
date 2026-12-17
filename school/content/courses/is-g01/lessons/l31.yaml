@@ -37,12 +37,15 @@ steps:
             text: A turn or help
             correct: true
             feedback: Yes. Gifts can be actions.
+            picture: is-g01-toys
           - id: a-loud-bang
             text: A loud bang
             feedback: That is not a gift.
+            picture: is-g01-drum
           - id: a-broken-cup
             text: A broken cup
             feedback: That is not a gift.
+            picture: is-g01-broken-cup
         unsure: What did Lina give?
         hint: Is it kind?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Helping to carry
             correct: true
             feedback: Yes.
+            picture: is-g01-basket
           - id: buying-a-house
             text: Buying a house
             feedback: Gifts can be small.
+            picture: is-g01-coin-jar
           - id: nothing-at-all
             text: Nothing at all
             feedback: Help is a gift.
+            picture: is-g01-empty-plate
         unsure: What can you do free?
         hint: Your hands can help.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Your time
             correct: true
             feedback: Yes. Sit with them.
+            picture: is-g01-clock-face
           - id: a-push
             text: A push
             feedback: That is not kind.
+            picture: is-g01-closed-door
           - id: a-frown
             text: A frown
             feedback: That is not kind.
+            picture: is-g01-broken-cup
         unsure: Think of company.
         hint: Sit together.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: A helpful hand
               correct: true
               feedback: Yes.
+              picture: is-g01-cup
             - id: a-loud-drum
               text: A loud drum
               feedback: Quiet helps Gran.
+              picture: is-g01-drum
             - id: a-messy-room
               text: A messy room
               feedback: Tidying helps.
+              picture: is-g01-spill
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw your gift for someone.
 band: 1-2
+adult_note: Praise any idea that is safe.

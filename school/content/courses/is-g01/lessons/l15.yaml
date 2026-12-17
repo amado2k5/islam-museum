@@ -37,12 +37,15 @@ steps:
             text: Dates and water
             correct: true
             feedback: Yes. Many break a fast with them.
+            picture: is-g01-sunset-dates
           - id: a-shoe
             text: A shoe
             feedback: A shoe is not food.
+            picture: is-g01-shoes
           - id: a-book
             text: A book
             feedback: A book is not food.
+            picture: is-g01-book
         unsure: Look at the plate.
         hint: Can you eat them?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: At sunset
             correct: true
             feedback: Yes. When the sun goes down.
+            picture: is-g01-sunset-dates
           - id: in-the-middle-of-lunch
             text: In the middle of lunch
             feedback: A fast is kept in the day.
+            picture: is-g01-clock-face
           - id: never
             text: Never
             feedback: The fast ends at sunset.
+            picture: is-g01-empty-plate
         unsure: Where is the sun?
         hint: Look at the sky.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Breaking a fast
             correct: true
             feedback: Yes. It can be that.
+            picture: is-g01-sunset-dates
           - id: a-school-bus
             text: A school bus
             feedback: A bus is not food.
+            picture: is-g01-bus
           - id: a-garden
             text: A garden
             feedback: This is food and water.
+            picture: is-g01-plant
         unsure: What did the story say?
         hint: Think of sunset.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Many grown-ups
               correct: true
               feedback: Yes. Many grown-ups fast.
+              picture: is-g01-dates
             - id: every-baby
               text: Every baby
               feedback: Babies are not asked to fast.
+              picture: is-g01-bed
             - id: no-one
               text: No one
               feedback: Many people fast.
+              picture: is-g01-empty-plate
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a sunset scene with dates.
 band: 1-2
+adult_note: Fasting is for those who can. Children are not asked to fast here.

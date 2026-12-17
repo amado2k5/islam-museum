@@ -37,12 +37,15 @@ steps:
             text: Saying aloud
             correct: true
             feedback: Yes. Words are said.
+            picture: is-g01-speech-bubble
           - id: eating
             text: Eating
             feedback: We do not eat words.
+            picture: is-g01-apple
           - id: wearing
             text: Wearing
             feedback: We do not wear words.
+            picture: is-g01-shoes
         unsure: What do mouths do?
         hint: We hear them.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: They are said aloud
             correct: true
             feedback: Yes. We say and hear them.
+            picture: is-g01-speech-bubble
           - id: they-are-eaten
             text: They are eaten
             feedback: Words are not food.
+            picture: is-g01-bread
           - id: they-are-thrown
             text: They are thrown
             feedback: Words are not thrown.
+            picture: is-g01-ball
         unsure: How do we tell a story?
         hint: Think of your mouth.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Allah
             correct: true
             feedback: Yes. Muslims say Allah is one.
+            picture: is-g01-speech-bubble
           - id: a-toy
             text: A toy
             feedback: The words are about Allah.
+            picture: is-g01-ball
           - id: the-sun
             text: The sun
             feedback: The words are about Allah, not the sun.
+            picture: is-g01-sun
         unsure: What name did we hear?
         hint: Listen to the story.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Allah's messenger
               correct: true
               feedback: Yes. A messenger.
+              picture: is-g01-heart-card
             - id: a-baker
               text: A baker
               feedback: The words say messenger.
+              picture: is-g01-bread
             - id: a-bus-driver
               text: A bus driver
               feedback: The words say messenger.
+              picture: is-g01-bus
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw an open mouth and a listening ear.
 band: 1-2
+adult_note: Say the words for your child. Do not ask them to repeat.

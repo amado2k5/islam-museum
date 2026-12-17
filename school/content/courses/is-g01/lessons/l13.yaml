@@ -37,12 +37,15 @@ steps:
             text: Food for someone
             correct: true
             feedback: Yes. Giving can help with food.
+            picture: is-g01-bread
           - id: a-louder-drum
             text: A louder drum
             feedback: Giving helps people in need.
+            picture: is-g01-drum
           - id: hiding-away
             text: Hiding away
             feedback: Giving is shared.
+            picture: is-g01-closed-door
         unsure: Think of a hungry person.
         hint: Who needs food?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Bread for a neighbour
             correct: true
             feedback: Yes. That is giving.
+            picture: is-g01-bread
           - id: bread-hidden-away
             text: Bread hidden away
             feedback: Hiding is not giving.
+            picture: is-g01-closed-door
           - id: a-broken-jar
             text: A broken jar
             feedback: A broken jar gives nothing.
+            picture: is-g01-broken-cup
         unsure: Think of sharing.
         hint: Who gets the bread?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Give one
             correct: true
             feedback: Yes. That is giving.
+            picture: is-g01-dates
           - id: eat-both
             text: Eat both
             feedback: A friend has none.
+            picture: is-g01-empty-plate
           - id: hide-them
             text: Hide them
             feedback: Giving helps.
+            picture: is-g01-closed-door
         unsure: What helps both?
         hint: Think of the friend.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Share some food
               correct: true
               feedback: Yes. That is giving.
+              picture: is-g01-soup
             - id: close-the-door
               text: Close the door
               feedback: Sharing helps.
+              picture: is-g01-closed-door
             - id: ring-a-drum
               text: Ring a drum
               feedback: A drum does not feed.
+              picture: is-g01-drum
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a jar and a helped person's bread.
 band: 1-2
+adult_note: Do not ask your child about money at home.

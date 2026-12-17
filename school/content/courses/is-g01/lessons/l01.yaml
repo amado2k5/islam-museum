@@ -37,12 +37,15 @@ steps:
             text: Thank you
             correct: true
             feedback: Yes. A thank you shows she is glad.
+            picture: is-g01-heart-card
           - id: go-away
             text: Go away
             feedback: Those words are not glad. Try again.
+            picture: is-g01-closed-door
           - id: nothing-at-all
             text: Nothing at all
             feedback: Lina can say something glad. Look again.
+            picture: is-g01-empty-plate
         unsure: Imagine a friend gives you a pear.
         hint: Think of what we say for a gift.
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: An apple
             correct: true
             feedback: Yes. An apple is good food.
+            picture: is-g01-apple
           - id: a-shoe
             text: A shoe
             feedback: We wear a shoe. We do not eat it.
+            picture: is-g01-shoes
           - id: a-stone
             text: A stone
             feedback: A stone is not food.
+            picture: is-g01-stone
         unsure: Think of what is in a fruit bowl.
         hint: Which one can you eat?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Thank Allah
             correct: true
             feedback: Yes. Sami is glad for his milk.
+            picture: is-g01-milk
           - id: throw-it-away
             text: Throw it away
             feedback: Milk is a gift. We care for it.
+            picture: is-g01-spill
           - id: say-he-is-bored
             text: Say he is bored
             feedback: That is not a thank-you. Try again.
+            picture: is-g01-clock-face
         unsure: What did Lina do with her soup?
         hint: Milk is good to drink.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Thank Allah
               correct: true
               feedback: Yes. She is glad for her rice.
+              picture: is-g01-rice
             - id: kick-the-bowl
               text: Kick the bowl
               feedback: Food is a gift. We care for it.
+              picture: is-g01-spill
             - id: hide-the-spoon
               text: Hide the spoon
               feedback: That is not a thank-you.
+              picture: is-g01-spoon
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw one food. Colour it in. Say thank you to Allah.
 band: 1-2
+adult_note: Read the story aloud. Have a fruit or bread nearby to point at.

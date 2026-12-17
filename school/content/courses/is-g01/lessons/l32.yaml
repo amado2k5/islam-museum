@@ -37,12 +37,15 @@ steps:
             text: Lina has water
             correct: true
             feedback: Yes.
+            picture: is-g01-water-bottle
           - id: sami-drinks
             text: Sami drinks
             feedback: That comes later.
+            picture: is-g01-water-glass
           - id: night-time
             text: Night time
             feedback: Not in this story.
+            picture: is-g01-moon-night
         unsure: Who has water?
         hint: How does it start?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Lina gives a cup
             correct: true
             feedback: Yes.
+            picture: is-g01-two-cups
           - id: sami-sleeps
             text: Sami sleeps
             feedback: He drinks.
+            picture: is-g01-bed
           - id: lina-hides
             text: Lina hides
             feedback: She shares.
+            picture: is-g01-closed-door
         unsure: What did she do?
         hint: Between water and drinking.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Sami is glad
             correct: true
             feedback: Yes.
+            picture: is-g01-water-glass
           - id: lina-has-water
             text: Lina has water
             feedback: That is first.
+            picture: is-g01-water-bottle
           - id: a-bus-comes
             text: A bus comes
             feedback: No bus here.
+            picture: is-g01-bus
         unsure: How did it finish?
         hint: The end of the story.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Start with Lina's water
               correct: true
               feedback: Yes.
+              picture: is-g01-water-bottle
             - id: start-at-the-end
               text: Start at the end
               feedback: Stories start first.
+              picture: is-g01-water-glass
             - id: leave-parts-out
               text: Leave parts out
               feedback: Tell all three.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw your own story strip.
 band: 1-2
+adult_note: Let your child tell it their way.

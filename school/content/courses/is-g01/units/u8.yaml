@@ -68,12 +68,15 @@ checks:
             text: Water
             correct: true
             feedback: Yes.
+            picture: is-g01-water-bottle
           - id: a-drum
             text: A drum
             feedback: She had water.
+            picture: is-g01-drum
           - id: a-bus
             text: A bus
             feedback: She had water.
+            picture: is-g01-bus
         unsure: What was in it?
         hint: Think of the start.
       - id: is-g01.u8.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Happy
             correct: true
             feedback: Yes.
+            picture: is-g01-heart-card
           - id: sleepy
             text: Sleepy
             feedback: Glad means happy.
+            picture: is-g01-bed
           - id: lost
             text: Lost
             feedback: Glad means happy.
+            picture: is-g01-closed-door
         unsure: How did Sami feel?
         hint: Think of a smile.
       - id: is-g01.u8.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Good to people
             correct: true
             feedback: Yes.
+            picture: is-g01-two-cups
           - id: hide-things
             text: Hide things
             feedback: It asks goodness.
+            picture: is-g01-closed-door
           - id: be-loud
             text: Be loud
             feedback: It asks goodness.
+            picture: is-g01-drum
         unsure: What did Lina do?
         hint: Think of kindness.
       - id: is-g01.u8.ca.4
@@ -126,12 +135,15 @@ checks:
             text: Lend one
             correct: true
             feedback: Yes.
+            picture: is-g01-paint
           - id: laugh
             text: Laugh
             feedback: Sharing helps.
+            picture: is-g01-drum
           - id: hide-yours
             text: Hide yours
             feedback: Sharing helps.
+            picture: is-g01-closed-door
         unsure: What did Lina do?
         hint: Who needs it?
       - id: is-g01.u8.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Yes, help or time
             correct: true
             feedback: Yes.
+            picture: is-g01-basket
           - id: no-never
             text: No, never
             feedback: Help is a gift.
+            picture: is-g01-closed-door
           - id: only-a-car
             text: Only a car
             feedback: Gifts can be small.
+            picture: is-g01-bus
         unsure: What can you do?
         hint: Is a turn a gift?
   b:
@@ -168,12 +183,15 @@ checks:
             text: Sami
             correct: true
             feedback: Yes.
+            picture: is-g01-water-glass
           - id: lina
             text: Lina
             feedback: Lina had water.
+            picture: is-g01-water-bottle
           - id: a-bus
             text: A bus
             feedback: A bus is not thirsty.
+            picture: is-g01-bus
         unsure: Think of the story.
         hint: Who had none?
       - id: is-g01.u8.cb.2
@@ -187,12 +205,15 @@ checks:
             text: Something good given
             correct: true
             feedback: Yes.
+            picture: is-g01-gift
           - id: a-broken-thing
             text: A broken thing
             feedback: Gifts are good.
+            picture: is-g01-broken-cup
           - id: a-loud-noise
             text: A loud noise
             feedback: Gifts are good.
+            picture: is-g01-drum
         unsure: What did she give?
         hint: Think of Lina.
       - id: is-g01.u8.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Those in need
             correct: true
             feedback: Yes.
+            picture: is-g01-bread
           - id: only-kings
             text: Only kings
             feedback: It is for those in need.
+            picture: is-g01-gift
           - id: no-one
             text: No one
             feedback: It is for those in need.
+            picture: is-g01-closed-door
         unsure: Think of pillars.
         hint: Who is hungry?
       - id: is-g01.u8.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Sami is glad
             correct: true
             feedback: Yes.
+            picture: is-g01-water-glass
           - id: lina-fills-a-cup
             text: Lina fills a cup
             feedback: That is middle.
+            picture: is-g01-two-cups
           - id: lina-has-water
             text: Lina has water
             feedback: That is first.
+            picture: is-g01-water-bottle
         unsure: How did it finish?
         hint: The end.
       - id: is-g01.u8.cb.5
@@ -245,12 +272,15 @@ checks:
             text: A call and a smile
             correct: true
             feedback: Yes.
+            picture: is-g01-heart-card
           - id: nothing
             text: Nothing
             feedback: Time is a gift.
+            picture: is-g01-closed-door
           - id: a-rock
             text: A rock
             feedback: A kind gift helps.
+            picture: is-g01-stone
         unsure: Ask a grown-up.
         hint: Kind and safe.
 updated: 2026-12-16

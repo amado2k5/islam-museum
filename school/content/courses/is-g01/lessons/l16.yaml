@@ -37,12 +37,15 @@ steps:
             text: A grown-up you trust
             correct: true
             feedback: Yes. Ask them.
+            picture: is-g01-heart-card
           - id: a-ball
             text: A ball
             feedback: A ball cannot answer.
+            picture: is-g01-ball
           - id: a-spoon
             text: A spoon
             feedback: A spoon cannot answer.
+            picture: is-g01-spoon
         unsure: Think of someone trusted.
         hint: Who cares for you?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Ask a grown-up
             correct: true
             feedback: Yes. Ask a trusted grown-up.
+            picture: is-g01-speech-bubble
           - id: skip-all-food
             text: Skip all food
             feedback: A child asks first.
+            picture: is-g01-empty-plate
           - id: guess
             text: Guess
             feedback: It is better to ask.
+            picture: is-g01-closed-door
         unsure: Ask or guess?
         hint: Who knows him?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Different things
             correct: true
             feedback: Yes. They differ.
+            picture: is-g01-two-cups
           - id: the-same-thing-always
             text: The same thing always
             feedback: Families differ.
+            picture: is-g01-pillow
           - id: nothing
             text: Nothing
             feedback: Families help.
+            picture: is-g01-closed-door
         unsure: Are all homes alike?
         hint: Think of friends.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Asking her grown-up
               correct: true
               feedback: Yes. That helps.
+              picture: is-g01-speech-bubble
             - id: hiding
               text: Hiding
               feedback: Asking is better.
+              picture: is-g01-closed-door
             - id: hopping
               text: Hopping
               feedback: Hopping does not answer.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw yourself asking a question.
 band: 1-2
+adult_note: Say that your family decides what is right for your child.

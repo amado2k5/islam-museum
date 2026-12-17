@@ -37,12 +37,15 @@ steps:
             text: Someone cared for him
             correct: true
             feedback: Yes. Cooking is care.
+            picture: is-g01-heart-card
           - id: soup-is-a-toy
             text: Soup is a toy
             feedback: Soup is food, not a toy.
+            picture: is-g01-ball
           - id: it-is-night
             text: It is night
             feedback: A time of day is not a reason.
+            picture: is-g01-moon-night
         unsure: What did the grown-up do?
         hint: Who made the soup?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A warm coat for cold
             correct: true
             feedback: Yes. Someone thought of you.
+            picture: is-g01-coat
           - id: a-torn-page
             text: A torn page
             feedback: A torn page is not care.
+            picture: is-g01-book
           - id: an-empty-box
             text: An empty box
             feedback: An empty box shows nothing.
+            picture: is-g01-suitcase
         unsure: Think of a cold day.
         hint: Which one keeps you warm?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Thank you
             correct: true
             feedback: Yes. That was care.
+            picture: is-g01-lunchbox
           - id: too-slow
             text: Too slow
             feedback: That is not a thank-you.
+            picture: is-g01-clock-face
           - id: not-now
             text: Not now
             feedback: Say thank you instead.
+            picture: is-g01-closed-door
         unsure: Think of care.
         hint: The lunch is ready.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Thank you
               correct: true
               feedback: Yes. That was care.
+              picture: is-g01-plant
             - id: go-home
               text: Go home
               feedback: Kind words are better.
+              picture: is-g01-closed-door
             - id: i-forgot
               text: I forgot
               feedback: That is not a thank-you.
+              picture: is-g01-spill
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a care and a thank-you heart.
 band: 1-2
+adult_note: Use any grown-up your child trusts.

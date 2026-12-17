@@ -37,12 +37,15 @@ steps:
             text: Water and light
             correct: true
             feedback: Yes. Both help.
+            picture: is-g01-sun
           - id: a-sock
             text: A sock
             feedback: A sock does not help.
+            picture: is-g01-socks
           - id: a-drum
             text: A drum
             feedback: A drum does not help.
+            picture: is-g01-drum
         unsure: What did we learn about water?
         hint: What helps plants grow?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A little
             correct: true
             feedback: Yes. A little is enough.
+            picture: is-g01-water-glass
           - id: a-flood
             text: A flood
             feedback: Too much may harm it.
+            picture: is-g01-spill
           - id: none-ever
             text: None ever
             feedback: Plants need water.
+            picture: is-g01-sand
         unsure: Think of a sip.
         hint: Small or big?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: By the window
             correct: true
             feedback: Yes. It gets light.
+            picture: is-g01-window-morning
           - id: in-a-dark-box
             text: In a dark box
             feedback: Plants need light.
+            picture: is-g01-closed-door
           - id: in-the-soup
             text: In the soup
             feedback: Soup is food.
+            picture: is-g01-soup
         unsure: Think of sun.
         hint: Where is the light?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: A bit of water
               correct: true
               feedback: Yes. Water helps.
+              picture: is-g01-water-glass
             - id: shouting
               text: Shouting
               feedback: Shouting does not help.
+              picture: is-g01-drum
             - id: pulling-it
               text: Pulling it
               feedback: Gentle care is best.
+              picture: is-g01-broken-cup
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a plant with sun and a drop.
 band: 1-2
+adult_note: A cup with a bean is enough.

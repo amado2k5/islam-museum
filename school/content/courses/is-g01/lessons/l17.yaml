@@ -37,12 +37,15 @@ steps:
             text: A journey
             correct: true
             feedback: Yes. A bag goes on trips.
+            picture: is-g01-suitcase
           - id: a-soup-pot
             text: A soup pot
             feedback: Soup needs a pot.
+            picture: is-g01-soup
           - id: a-nap
             text: A nap
             feedback: A bed is for naps.
+            picture: is-g01-bed
         unsure: Who packs bags?
         hint: Where is it going?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Clothes
             correct: true
             feedback: Yes. We pack clothes.
+            picture: is-g01-shirt
           - id: a-big-rock
             text: A big rock
             feedback: A rock is too heavy.
+            picture: is-g01-stone
           - id: a-puddle
             text: A puddle
             feedback: Water goes in a bottle.
+            picture: is-g01-spill
         unsure: Think of a trip.
         hint: What do we wear?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Those who are able
             correct: true
             feedback: Yes. Those who are able.
+            picture: is-g01-suitcase
           - id: every-baby-now
             text: Every baby now
             feedback: Babies are not asked.
+            picture: is-g01-bed
           - id: a-toy-bear
             text: A toy bear
             feedback: A toy does not travel to Hajj.
+            picture: is-g01-ball
         unsure: Listen to the story.
         hint: Is everyone able now?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Yes, it depends
               correct: true
               feedback: Yes. Hajj is for those able.
+              picture: is-g01-bed
             - id: no-never
               text: No, never
               feedback: It is for those able.
+              picture: is-g01-closed-door
             - id: she-must-run
               text: She must run
               feedback: It is for those able.
+              picture: is-g01-ball
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a packed bag.
 band: 1-2
+adult_note: Pack a real small bag together if you like.

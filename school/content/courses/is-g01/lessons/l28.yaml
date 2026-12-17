@@ -37,12 +37,15 @@ steps:
             text: Softly
             correct: true
             feedback: Yes. Gently.
+            picture: is-g01-pillow
           - id: hard
             text: Hard
             feedback: Hard could hurt.
+            picture: is-g01-broken-cup
           - id: by-the-tail
             text: By the tail
             feedback: That could hurt.
+            picture: is-g01-closed-door
         unsure: Think of a feather.
         hint: Soft or hard?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Softly
             correct: true
             feedback: Yes. Gentle.
+            picture: is-g01-closed-door
           - id: with-a-bang
             text: With a bang
             feedback: A bang may frighten.
+            picture: is-g01-drum
           - id: with-a-kick
             text: With a kick
             feedback: A kick is rough.
+            picture: is-g01-broken-cup
         unsure: Think of a sleeping baby.
         hint: Quiet or loud?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: With care
             correct: true
             feedback: Yes. Gentle.
+            picture: is-g01-book
           - id: toss-it
             text: Toss it
             feedback: Pages may tear.
+            picture: is-g01-broken-cup
           - id: sit-on-it
             text: Sit on it
             feedback: It may bend.
+            picture: is-g01-pillow
         unsure: Soft hands.
         hint: Is it delicate?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: In a soft voice
               correct: true
               feedback: Yes.
+              picture: is-g01-speech-bubble
             - id: shout
               text: Shout
               feedback: Soft is kind.
+              picture: is-g01-drum
             - id: pull-their-sleeve
               text: Pull their sleeve
               feedback: Ask gently.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a sleeping cat on a mat.
 band: 1-2
+adult_note: Show a gentle touch on a plant.

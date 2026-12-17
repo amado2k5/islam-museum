@@ -37,12 +37,15 @@ steps:
             text: He got water
             correct: true
             feedback: Yes. He was thirsty.
+            picture: is-g01-water-glass
           - id: he-lost-a-toy
             text: He lost a toy
             feedback: That would not make him glad.
+            picture: is-g01-ball
           - id: it-is-bedtime
             text: It is bedtime
             feedback: He got water.
+            picture: is-g01-bed
         unsure: Think of the hot day.
         hint: What was he missing?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: Thirsty
             correct: true
             feedback: Yes. Thirsty.
+            picture: is-g01-sun
           - id: asleep
             text: Asleep
             feedback: He was thirsty.
+            picture: is-g01-bed
           - id: full
             text: Full
             feedback: He was thirsty.
+            picture: is-g01-table
         unsure: What did he need?
         hint: The day was hot.
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: To help Sami
             correct: true
             feedback: Yes. To help.
+            picture: is-g01-two-cups
           - id: to-lose-water
             text: To lose water
             feedback: She helped.
+            picture: is-g01-spill
           - id: to-make-noise
             text: To make noise
             feedback: She helped.
+            picture: is-g01-drum
         unsure: What did she see?
         hint: Sami had none.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: You share with them
               correct: true
               feedback: Yes.
+              picture: is-g01-basket
             - id: you-hide-food
               text: You hide food
               feedback: Sharing makes glad.
+              picture: is-g01-closed-door
             - id: you-shout
               text: You shout
               feedback: Sharing makes glad.
+              picture: is-g01-drum
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a glad sun above two cups.
 band: 1-2
+adult_note: Ask one why question, then wait.

@@ -37,12 +37,15 @@ steps:
             text: Well done
             correct: true
             feedback: Yes. That is kind.
+            picture: is-g01-heart-card
           - id: go-away
             text: Go away
             feedback: That is not kind.
+            picture: is-g01-closed-door
           - id: ugly
             text: Ugly
             feedback: That is not kind.
+            picture: is-g01-broken-cup
         unsure: Think of how you like to hear.
         hint: Which makes someone glad?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: It is nice
             correct: true
             feedback: Yes. Kind and true.
+            picture: is-g01-toys
           - id: it-is-bad
             text: It is bad
             feedback: That hurts.
+            picture: is-g01-closed-door
           - id: knock-it-over
             text: Knock it over
             feedback: That is not kind.
+            picture: is-g01-broken-cup
         unsure: What did Hana say?
         hint: Which word is glad?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: Thank you
             correct: true
             feedback: Yes. Kind.
+            picture: is-g01-dates
           - id: not-that-one
             text: Not that one
             feedback: Say thanks first.
+            picture: is-g01-closed-door
           - id: nothing
             text: Nothing
             feedback: A kind word helps.
+            picture: is-g01-empty-plate
         unsure: What do we say?
         hint: He shared with you.
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Hello Gran
               correct: true
               feedback: Yes. Kind.
+              picture: is-g01-heart-card
             - id: leave-me
               text: Leave me
               feedback: That is not kind.
+              picture: is-g01-closed-door
             - id: i-am-busy-now
               text: I am busy now
               feedback: Say hello first.
+              picture: is-g01-clock-face
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a smiling speech bubble.
 band: 1-2
+adult_note: Say the words together with a smile.

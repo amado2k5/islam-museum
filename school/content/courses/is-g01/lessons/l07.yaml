@@ -37,12 +37,15 @@ steps:
             text: A bus
             correct: true
             feedback: Yes. A bus carries us.
+            picture: is-g01-bus
           - id: a-spoon
             text: A spoon
             feedback: A spoon helps us eat.
+            picture: is-g01-spoon
           - id: a-blanket
             text: A blanket
             feedback: A blanket keeps us warm.
+            picture: is-g01-blanket
         unsure: Think of going to town.
         hint: Which one has wheels?
   - id: story
@@ -77,12 +80,15 @@ steps:
             text: A book
             correct: true
             feedback: Yes. Books help us learn.
+            picture: is-g01-book
           - id: a-shoe
             text: A shoe
             feedback: Shoes help us walk.
+            picture: is-g01-shoes
           - id: a-pillow
             text: A pillow
             feedback: A pillow helps us rest.
+            picture: is-g01-pillow
         unsure: Think of story time.
         hint: Which one has pages?
       - type: choice
@@ -94,12 +100,15 @@ steps:
             text: A baker
             correct: true
             feedback: Yes. A baker made it.
+            picture: is-g01-bread
           - id: a-ball
             text: A ball
             feedback: A ball did not bake it.
+            picture: is-g01-ball
           - id: a-cloud
             text: A cloud
             feedback: Bread is made by hands.
+            picture: is-g01-rain-cloud
         unsure: Think of an oven.
         hint: Who makes bread?
         retry:
@@ -109,12 +118,15 @@ steps:
               text: Thank Allah
               correct: true
               feedback: Yes. Rain is a gift.
+              picture: is-g01-rain-cloud
             - id: shout-at-it
               text: Shout at it
               feedback: Rain helps plants.
+              picture: is-g01-drum
             - id: hide-the-field
               text: Hide the field
               feedback: Plants need rain.
+              picture: is-g01-closed-door
   - id: my-work
     title: My work
     minutes: 1
@@ -136,3 +148,4 @@ paper:
   title: On paper
   text: Draw a loaf, a book or a bus.
 band: 1-2
+adult_note: Name helpers without asking about your child's family.

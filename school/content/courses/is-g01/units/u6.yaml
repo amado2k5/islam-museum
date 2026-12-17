@@ -68,12 +68,15 @@ checks:
             text: Fold a towel
             correct: true
             feedback: Yes.
+            picture: is-g01-towel
           - id: use-a-stove
             text: Use a stove
             feedback: Stoves are for grown-ups.
+            picture: is-g01-soup
           - id: climb-up
             text: Climb up
             feedback: Climbing is not safe.
+            picture: is-g01-shelf
         unsure: Think of small hands.
         hint: No heat.
       - id: is-g01.u6.ca.2
@@ -87,12 +90,15 @@ checks:
             text: Neat and clear
             correct: true
             feedback: Yes.
+            picture: is-g01-shelf
           - id: full-of-toys
             text: Full of toys
             feedback: That is not tidy.
+            picture: is-g01-toys
           - id: full-of-water
             text: Full of water
             feedback: That is not tidy.
+            picture: is-g01-spill
         unsure: Could you trip?
         hint: Think of walking.
       - id: is-g01.u6.ca.3
@@ -107,12 +113,15 @@ checks:
             text: Good to others
             correct: true
             feedback: Yes.
+            picture: is-g01-heart-card
           - id: loud
             text: Loud
             feedback: It asks for goodness.
+            picture: is-g01-drum
           - id: sleepy
             text: Sleepy
             feedback: It asks for goodness.
+            picture: is-g01-bed
         unsure: What did we hear?
         hint: Think of kindness.
       - id: is-g01.u6.ca.4
@@ -126,12 +135,15 @@ checks:
             text: A cloth
             correct: true
             feedback: Yes.
+            picture: is-g01-cloth
           - id: a-ball
             text: A ball
             feedback: A ball does not wipe.
+            picture: is-g01-ball
           - id: a-shoe
             text: A shoe
             feedback: A shoe does not wipe.
+            picture: is-g01-shoes
         unsure: Think of Lina.
         hint: What soaks?
       - id: is-g01.u6.ca.5
@@ -145,12 +157,15 @@ checks:
             text: Yes, a small job
             correct: true
             feedback: Yes. A safe job.
+            picture: is-g01-spoon
           - id: no-never
             text: No, never
             feedback: Small jobs help.
+            picture: is-g01-closed-door
           - id: yes-the-stove
             text: Yes, the stove
             feedback: Stoves are for grown-ups.
+            picture: is-g01-soup
         unsure: What can small hands do?
         hint: Is it safe?
   b:
@@ -168,12 +183,15 @@ checks:
             text: A spoon
             correct: true
             feedback: Yes.
+            picture: is-g01-spoon
           - id: a-sock
             text: A sock
             feedback: A sock is not for soup.
+            picture: is-g01-socks
           - id: a-ball
             text: A ball
             feedback: A ball is for play.
+            picture: is-g01-ball
         unsure: What do you eat with?
         hint: Think of soup.
       - id: is-g01.u6.cb.2
@@ -187,12 +205,15 @@ checks:
             text: Water and light
             correct: true
             feedback: Yes.
+            picture: is-g01-sun
           - id: noise
             text: Noise
             feedback: Plants need water.
+            picture: is-g01-drum
           - id: a-coat
             text: A coat
             feedback: Plants need water.
+            picture: is-g01-coat
         unsure: What grows plants?
         hint: Think of a garden.
       - id: is-g01.u6.cb.3
@@ -207,12 +228,15 @@ checks:
             text: Words
             correct: true
             feedback: Yes. Kind words.
+            picture: is-g01-speech-bubble
           - id: stones
             text: Stones
             feedback: It asks for kind words.
+            picture: is-g01-stone
           - id: toys
             text: Toys
             feedback: It asks for kind words.
+            picture: is-g01-ball
         unsure: Listen again.
         hint: What do mouths say?
       - id: is-g01.u6.cb.4
@@ -226,12 +250,15 @@ checks:
             text: Move them
             correct: true
             feedback: Yes. Stairs stay clear.
+            picture: is-g01-toys
           - id: leave-them
             text: Leave them
             feedback: Someone may trip.
+            picture: is-g01-closed-door
           - id: add-more
             text: Add more
             feedback: That makes it worse.
+            picture: is-g01-ball
         unsure: Could someone fall?
         hint: Who walks there?
       - id: is-g01.u6.cb.5
@@ -245,12 +272,15 @@ checks:
             text: Carry one for them
             correct: true
             feedback: Yes. A kind help.
+            picture: is-g01-basket
           - id: walk-away
             text: Walk away
             feedback: Help is kind.
+            picture: is-g01-closed-door
           - id: laugh
             text: Laugh
             feedback: Kindness helps.
+            picture: is-g01-drum
         unsure: Think of hands.
         hint: How can you help?
 updated: 2026-12-16
