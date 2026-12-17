@@ -1,0 +1,2 @@
+### Changed
+- `AGENTS.md` now says that nothing but the fold writes to `CANARY.md`, and that the lander writes every packet's release note as a file of its own under `canary.d/`. The two sentences it replaces described the changeover, which ended when the landers and the scripts were moved (pull request 11731). The wording was approved by the founder on 16 December 2026; nothing else in the file changed.

@@ -3,7 +3,9 @@
 Status: **scope approved by the founder on 16 December 2026.** The founder started this task that day, through
 the session that runs the school's course sessions, and the task brief states that his starting it is his
 approval of this scope. It is point 3 of section 8 of `docs/delegation/canary-fragments-proposal.md` ("moving the
-lander and the scripts over"). Built in the pull request that adds this file.
+lander and the scripts over"). Built in the pull request that adds this file (11731). **The two sentences of
+`AGENTS.md` proposed in section 7, point 1, were approved by the founder the same day, in chat ("Yes, change
+them"), and applied as written in a pull request of their own.** Points 2 to 4 of section 7 are still open.
 
 Risk rating: `non-impacting`. No submission document names `CANARY.md` (checked in the earlier proposal); the
 public changelog page keeps its address and shows the same entries, because it already reads `canary.d/`.
@@ -145,6 +147,9 @@ through `npx tsx scripts/canary.ts new`, by way of one shared helper, `scripts/l
    - In "Canary workflow": "the lander puts every packet's note into `CANARY.md` in the same pull request as the
      content". Proposed: "the lander writes every packet's note as a file of its own under `canary.d/` in the
      same pull request as the content".
+
+   *Approved by the founder on 16 December 2026, in chat, in the session that did this task ("Yes, change
+   them"), and applied as written. Nothing else in `AGENTS.md` was changed.*
 2. **Remove `CANARY.md merge=union` from `.gitattributes`: not yet.** With one writer the union merge has nothing
    left to do, and it hides a stray direct edit by merging it without a word. But direct edits are still
    arriving: after the first fold (pull request 11723, 16 December 2026, 19:44) three commits that edit

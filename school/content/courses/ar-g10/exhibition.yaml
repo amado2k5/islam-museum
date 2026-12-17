@@ -1,0 +1,105 @@
+id: ar-g10.exhibition
+title: Guide a visitor
+minutes: 60
+intro: 'This is the last piece of the course. You make a guide of four exhibit labels in Arabic and English
+  and a short note inviting a visitor. You work alone, on paper. Nothing is collected or uploaded. No
+  Arabic teacher has checked the course''s Arabic.
+
+  '
+steps:
+- title: Choose your cards.
+  text: Pick one object card, one layout card and one case card. About 5 minutes.
+- title: Write four labels.
+  text: For each label, copy a course sentence that describes an object and write its English beneath.
+    Use at least two relative clauses. In at least one label, change the object (for example a lamp to
+    a box) and then check the relative word and the endings yourself. About 20 minutes.
+- title: Mark the endings.
+  text: Under each of the four labels, circle one ending and name its case. Across the guide, show at
+    least three different cases or ending patterns. About 15 minutes.
+- title: Write an invitation.
+  text: 'Invite an invented visitor: copy an opening, an invitation sentence and a closing from the letter
+    lessons, and sign with an invented name. About 10 minutes.'
+- title: Compare and revise.
+  text: Check the models and the checklist, correct one line, then try your case card. About 10 minutes.
+cards:
+  sources:
+  - id: src-lamp
+    label: The lamp
+    ref: w:thatcher-arabic-grammar
+    prompt: 'Which noun does the clause describe? The sentence: {w:s1}'
+  - id: src-map
+    label: The map
+    ref: w:thatcher-arabic-grammar
+    prompt: 'Which pronoun points back to it? The sentence: {w:s2}'
+  - id: src-box
+    label: The box
+    ref: w:thatcher-arabic-grammar
+    prompt: 'What is in the box, and how is it said? The sentence: {w:s3}'
+  - id: src-clock
+    label: The sand clock
+    ref: w:thatcher-arabic-grammar
+    prompt: 'Who uses it? The sentence: {w:e1}'
+  places:
+  - id: two-columns
+    label: Two columns
+    prompt: Arabic on one side, English on the other.
+    caution: Columns do not show that the two say the same thing.
+  - id: stacked
+    label: Stacked
+    prompt: Arabic above, English below.
+    caution: Check the order of each line.
+  - id: numbered
+    label: Numbered route
+    prompt: Number the labels in the order a visitor walks.
+    caution: The order is yours, not a fact about the objects.
+  cases:
+  - id: case-agree
+    label: Wrong who
+    prompt: An invented label puts {w:alladhi}, the masculine relative pronoun, after al-kharīṭatu, the
+      definite map of {w:s2}. What is wrong, and how do you repair it?
+  - id: case-ending
+    label: Ending mix-up
+    prompt: An invented label puts the subject ending on the thing that receives. How do you repair it?
+  - id: case-english
+    label: English drifts
+    prompt: An invented label's English says more than the Arabic. What do you do?
+  - id: case-unknown
+    label: Unknown fact
+    prompt: A visitor asks who made the lamp. The label does not say. What do you write?
+example:
+  theme: What does a visitor see first?
+  source: '{w:s1}'
+  place: 'Two columns. Label: the lamp is first on the route.'
+  case: 'Unknown fact. Label: I write that the label does not say who made it.'
+  link: The clause describes the lamp; the noun before it takes its own ending from its job in the sentence.
+models:
+- level: clear
+  label: 'Four labels: {w:s1} {w:s2} {w:s3} {w:s10}, each with its English. Invitation: {w:l1} {w:l7}
+    {w:l6}, signed by an invented person.'
+  comment: 'Clear: four labels, three with relative clauses and one without a relative word.'
+- level: strong
+  label: 'Circled: al-miṣbāḥu (nominative), al-qāʿata (accusative), al-ṣundūqi in {w:e2} (genitive). One
+    label changed from the lamp to the box, its pronoun and endings checked. One line says what each label
+    does not tell. Then {w:l1} {w:l2} {w:l7} {w:l6}.'
+  comment: 'Strong: cases are named, one object is changed and checked, and the limits are stated.'
+rubric:
+- criterion: Relative clauses
+  look: Fewer than two.
+  clear: Two, matched to their nouns.
+  strong: I also say which noun each describes.
+- criterion: Endings
+  look: No ending explained.
+  clear: Three different endings marked.
+  strong: I name each case, and I changed an object and checked that its pronoun and endings are right.
+- criterion: Two languages
+  look: The English and Arabic differ.
+  clear: Both say the same.
+  strong: I checked line by line and fixed one.
+- criterion: Letter
+  look: No opening or close.
+  clear: Both are there.
+  strong: It names who it is from and asks or invites clearly.
+paper: Print this page or copy one card from each list by hand. Put four boxes on a sheet for the labels
+  and one for the note.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }

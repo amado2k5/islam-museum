@@ -1,0 +1,126 @@
+id: ar-g10.u5.l20
+unit: ar-g10.u5
+number: 20
+slug: check-a-label-word-by-word
+title: Check the label
+question: The word after and before?
+outcome:
+  id: ar-g10.u5.o4
+  can: check each noun on a label by looking at the word before it and its job
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: check, term: label check, plain: "asking which phrase a noun belongs to, what stands before it and which case its job needs, before you accept its ending" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A label by the box
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two cards stand in the invented exhibit. One says {w:e2} It means: the label beside the box is in Arabic. The other says {w:e3} It means: read the label before you ask. Hana will check both cards before a friend reads them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "In the second card, why does al-biṭāqata (the label) end in -a?"
+        options:
+          - { id: obj, text: "It is what you are to read.", correct: true, feedback: "Yes. It is the object of the command to read, so it is accusative." }
+          - { id: prep, text: "A preposition stands before it.", feedback: "The word before it is iqraʾi, read, which is a verb." }
+          - { id: pair, text: "It is the second noun of a pair.", feedback: "There is no noun before it to form a pair with." }
+        unsure: "Look at the word before it and ask what it does."
+        hint: "Ask what the word before it is doing."
+
+  - id: read
+    title: Look before the noun
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: check
+      - type: words
+        title: Words for this lesson
+        entries: [bitaqa, sunduq, e2, e3]
+      - type: text
+        text: |
+          Find the whole phrase a noun belongs to and its job in the sentence. The word just before is a clue, not the whole answer.
+
+          In the first card, bi-jānibi means beside: bi is a preposition joined to jānibi, side, so jānibi is genitive. It is also a first noun, so it has no al- and no tanwīn. al-ṣundūqi is the second noun of the pair, genitive too.
+
+          The last word, bi-al-ʿarabiyyati, means in Arabic, genitive after bi.
+
+          In the second card the command iqraʾ speaks to one male. The short i at the end only links it to al- in speech. It is not the long ī ending used for a female.
+
+      - type: example
+        title: A worked example
+        setup: "Check {w:e2} It means: the label beside the box is in Arabic."
+        moves:
+          - { label: First word, text: "al-biṭāqatu is the subject, so nominative, -u." }
+          - { label: After bi, text: "jānibi is genitive and has no al-." }
+          - { label: After jānibi, text: "al-ṣundūqi is the second noun, so -i." }
+          - { label: Last word, text: "bi-al-ʿarabiyyati follows bi, so -i." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher gives the rules for the three case endings, which this check uses. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          Keep the check in one order. First, find the prepositions and mark the noun after each as genitive. Second, find pairs of nouns and check the first noun for al- and tanwīn. Third, find any verb: its grammatical subject is nominative, even in the passive, as in {w:s27}, where the subject receives the action. Its object is accusative. Last, look at what is left: the subject and the predicate.
+
+  - id: try
+    title: Name the form
+    minutes: 5
+    blocks:
+      - type: sort
+        id: forms
+        evidence: guided
+        prompt: "Sort the words from the two cards by their form."
+        categories:
+          - { id: subj, label: "Nominative" }
+          - { id: obj, label: "Accusative" }
+          - { id: third, label: "Genitive" }
+        items:
+          - { id: a, text: "al-biṭāqatu (first card)", category: subj, feedback: "It begins the sentence as its subject." }
+          - { id: b, text: "al-biṭāqata (second card)", category: obj, feedback: "It is what is to be read." }
+          - { id: c, text: "al-ṣundūqi (first card)", category: third, feedback: "It is the second noun after jānibi." }
+          - { id: d, text: "bi-al-ʿarabiyyati (first card)", category: third, feedback: "It follows the preposition bi." }
+        hint: "For each word, look at the ending and then at what stands before it."
+
+  - id: repair
+    title: Two -i words, two reasons
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          In the first card two words in a row end in -i, but for different reasons. jānibi follows the preposition bi. al-ṣundūqi follows jānibi, a first noun. A check that only looks for -i can miss a mistake. Ask for the reason each time.
+
+          If a noun has no reason for -i, look again at what stands before it.
+
+  - id: elsewhere
+    title: A draft to check
+    minutes: 4
+    blocks:
+      - type: choice
+        id: draft
+        evidence: independent
+        prompt: "A draft label shows the words fī al-qāʿatu, meaning in the hall. What should the checker do?"
+        options:
+          - { id: i, text: "Change al-qāʿatu to al-qāʿati.", correct: true, feedback: "Yes. A noun after fī takes the genitive." }
+          - { id: a, text: "Change al-qāʿatu to al-qāʿata.", feedback: "-a is the accusative. After fī the noun takes -i." }
+          - { id: keep, text: "Keep al-qāʿatu as it is.", feedback: "-u is the nominative, and here fī stands before the noun." }
+        unsure: "Look at the word before the noun."
+        hint: "Ask what kind of word comes before the noun."
+        retry:
+          prompt: "A draft shows al-bābu al-matḥafi, meaning the door of the museum. What should change?"
+          options:
+            - { id: drop, text: "Take al- off the first noun.", correct: true, feedback: "Yes. The first noun of a pair has no al-." }
+            - { id: end, text: "Give the second noun -u.", feedback: "The second noun already has the right ending, -i." }
+            - { id: add, text: "Add tanwīn to the first noun.", feedback: "The first noun of a pair has no tanwīn." }
+
+recall:
+  - { id: ar-g10.u5.l20.r1, q: "Name two things that can give a noun the genitive.", a: "A preposition before it, or being the second noun of a possessive pair." }
+  - { id: ar-g10.u5.l20.r2, q: "What do you ask about a noun before you accept its ending?", a: "What stands before it, and what job it does." }
+paper:
+  title: A check sheet
+  text: "Copy the two cards in transliteration. Under each noun write the word before it and the job of the noun. Tick each ending once you can give its reason."

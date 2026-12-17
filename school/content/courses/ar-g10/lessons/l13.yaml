@@ -1,0 +1,146 @@
+id: ar-g10.u4.l13
+unit: ar-g10.u4
+number: 13
+slug: subject-endings-u-and-un
+title: The ending of the subject
+question: "Which ending does a subject take?"
+outcome:
+  id: ar-g10.u4.o13
+  can: "mark the nominative case in -u and -un"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: subject, term: nominative, plain: "the case of a subject, and of what is said about it" }
+  - { id: predicate, term: predicate, plain: "what the sentence says about the subject" }
+  - { id: doer, term: tanwīn, plain: "the n sound added after the last vowel of a noun" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card about a lamp
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On the made-up exhibit table, a small card says that the lamp is old. In Arabic the card reads {w:s14} The guide wants to know why the two words end differently from each other in one way and alike in another.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "In this card, al-miṣbāḥu ends in -u and qadīmun ends in -un. What do you expect they share?"
+        options:
+          - { id: form, text: "Both are nominative, one with al- and one with tanwīn.", correct: true, feedback: "Yes. The vowel marks the case, and tanwīn adds the n sound." }
+          - { id: obj, text: "Both show that something is being done to the lamp.", feedback: "Nothing is done to the lamp here. The card only says what it is like." }
+          - { id: num, text: "Both show that there is more than one lamp.", feedback: "The card speaks of one lamp. The vowels are not about number here." }
+        unsure: "Ask what the sentence is about and what it says about it."
+        hint: "Look at what the card does with the lamp: act on it, or describe it?"
+
+  - id: read
+    title: The nominative
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: subject
+      - type: gloss
+        term: predicate
+      - type: gloss
+        term: doer
+      - type: words
+        title: Words for this lesson
+        entries: [s14, s15, s17, s27, s28, zair]
+      - type: figure
+        asset: ar-g10-u4-ending-chart
+      - type: text
+        text: |
+          An Arabic noun changes its ending with its *case*. There are three: *nominative*, *accusative* and *genitive*. This unit's endings are for ordinary singular nouns that take all three; proper names and some nouns follow other patterns, which the course does not teach.
+
+          The nominative is -u when the noun is definite with al- or is the first noun of a construct, as bābu is in {w:s17} It is -un when the noun has *tanwīn*, the n sound, written as a doubled vowel mark rather than the letter nūn. Tanwīn usually goes with indefinite nouns, but it is not a sure sign of them.
+      - type: text
+        text: |
+          Nominative is the case of a subject and a single noun or adjective predicate in a sentence with no verb: al-miṣbāḥu qadīmun. A predicate made with a preposition is different: in {w:s28} al-matḥafi is genitive.
+
+          It is also the case of a verb's grammatical subject, as al-zāʾiru is in {w:s15} The subject is not always the one acting: in {w:s27} the letter receives the action, yet al-risālatu is nominative.
+      - type: example
+        title: A worked example
+        setup: "Take the card {w:s14} and mark the nominative."
+        moves:
+          - { label: Find the subject, text: "al-miṣbāḥu has al-, so it ends in -u." }
+          - { label: Find the predicate, text: "qadīmun has tanwīn, so it ends in -un." }
+          - { label: Check the role, text: "A sentence with no verb: both are nominative." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 sets out the case endings in lessons 6 and 7. This course restates the point in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Mark them
+    minutes: 5
+    blocks:
+      - type: sort
+        id: form
+        evidence: guided
+        prompt: "Sort these words from the lesson's sentences by case."
+        categories:
+          - { id: subj, label: "Nominative" }
+          - { id: other, label: "Another case" }
+        items:
+          - { id: i1, text: "al-miṣbāḥu (the lamp, in {w:s14})", category: subj, feedback: "It is the subject of a sentence with no verb." }
+          - { id: i2, text: "qadīmun (old, in {w:s14})", category: subj, feedback: "It is a single adjective predicate, so it is nominative." }
+          - { id: i3, text: "al-zāʾiru (the visitor, in {w:s15})", category: subj, feedback: "The visitor is the subject of the verb." }
+          - { id: i4, text: "al-biṭāqata (the label, in {w:s15})", category: other, feedback: "The label is the object, so it is accusative and ends in -a." }
+          - { id: i5, text: "al-risālatu (the letter, in {w:s27})", category: subj, feedback: "The subject of a passive verb is nominative." }
+          - { id: i6, text: "al-matḥafi (the museum, in {w:s28})", category: other, feedback: "It follows fī, so it is genitive." }
+        hint: "Look at the last vowel and ask what role the word has."
+      - type: order
+        id: parts
+        evidence: guided
+        prompt: "Rebuild the sentence: the visitor read the label."
+        items:
+          - { id: a, text: "qaraʾa (read)" }
+          - { id: b, text: "al-zāʾiru (the visitor)" }
+          - { id: c, text: "al-biṭāqata (the label)" }
+        orders:
+          - [a, b, c]
+        why: "The verb comes first, then the subject in -u, then the object."
+        hint: "Ask where the action word sits in this sentence."
+
+  - id: repair
+    title: -u or -un?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The slip here is to hear -un and think it means a different case from -u. It does not: both are nominative. The difference is definiteness and tanwīn.
+
+          Ask first what role the noun has, then whether it is definite.
+
+  - id: elsewhere
+    title: A new sentence
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Another card in the made-up exhibit reads {w:s2} A guide asks which word is the subject of the drawing.
+      - type: choice
+        id: drew
+        evidence: independent
+        prompt: "Which word is the subject of rasama, and so nominative?"
+        options:
+          - { id: talib, text: "ṭālibun, a student, ending in -un", correct: true, feedback: "Yes. The student is the subject, with tanwīn." }
+          - { id: map, text: "al-kharīṭatu, the map, although it is not the subject of drew", feedback: "The map is what the sentence is about, but the student is the subject of drew." }
+          - { id: ha, text: "the ending -hā on rasamahā", feedback: "That small ending points back to the map. It is the object of drew, not its subject." }
+        unsure: "Ask what the verb drew is about."
+        hint: "Find the verb, then ask what its subject is."
+        retry:
+          prompt: "Another sentence: {w:s13} Which word is the subject of katabahu?"
+          options:
+            - { id: mudir, text: "al-mudīru, the director, ending in -u", correct: true, feedback: "Yes. The director is the subject, and the noun has al-, so it ends in -u." }
+            - { id: hu, text: "the ending -hu on katabahu", feedback: "That ending points back to the thing written." }
+            - { id: ma, text: "mā, the word for what", feedback: "Mā stands for the thing written, not the writer." }
+
+recall:
+  - { id: ar-g10.u4.l13.r1, q: "Which endings mark the nominative of an ordinary singular noun?", a: "-u when definite or first noun of a construct, and -un with tanwīn." }
+  - { id: ar-g10.u4.l13.r2, q: "Is the grammatical subject of a passive verb nominative?", a: "Yes, although it receives the action." }
+paper:
+  title: Underline the nominative
+  text: "Copy the visitor sentence and the lamp card in Latin letters, or in Arabic script from their word entries. Underline each nominative word, and write S beside a subject and P beside a predicate."
