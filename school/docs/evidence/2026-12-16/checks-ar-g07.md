@@ -16,3 +16,8 @@ merge of the pull request.
 | The museum's own `validate`, tests and build | not run: no file of the museum's site or records changed except `CANARY.md` |
 
 Not checked by anyone: the Arabic, by an Arabic teacher; the teaching; the pages, on a phone by a person.
+
+## Run after the merge
+
+The automated accessibility check (axe, WCAG 2.2 AA, folded and unfolded) over all 406 Grade 7 pages, desktop only,
+passed on `main` on 16 December 2026. The phone size and the other browser tests were not run for this course.
