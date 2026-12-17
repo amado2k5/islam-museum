@@ -37,7 +37,7 @@ steps:
       picture: is-g02-muddy-shirt
       feedback: It needs washing first.
     unsure: That is fine. Look at the pictures again.
-    hint: Look for mud.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -46,6 +46,9 @@ steps:
     asset: is-g02-clean-shirt
   - type: story
     text: 'Lina has a clean shirt.
+
+
+      A verse tells Muslims to think of clean clothes.
 
 
       She plays in the garden.
@@ -85,7 +88,7 @@ steps:
   - type: source
     ref: q:74:4
     teach_heading: What it says
-    teach: This short verse tells Prophet Muhammad to keep clothes clean.
+    teach: One meaning of this verse is to keep clothes clean.
   - type: example
     title: Watch how
     setup: Watch how Lina helps.
@@ -119,11 +122,11 @@ steps:
       feedback: Yes. It needs washing.
       picture: is-g02-muddy-shirt
     - id: i3
-      text: A folded towel
+      text: A freshly washed towel
       category: clean
       feedback: Yes. It is clean.
       picture: is-g02-towel
-    hint: Look for mud.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -131,34 +134,28 @@ steps:
     options:
     - id: a
       text: Put it in the wash basket.
-      picture: is-g02-basket
       correct: true
       feedback: Yes. It can be washed.
     - id: b
       text: Hide it under the bed.
-      picture: is-g02-bed
       feedback: It stays muddy there.
     - id: c
       text: Wear it to bed.
-      picture: is-g02-muddy-shirt
       feedback: That is not clean.
     unsure: That is fine. Look at the pictures again.
-    hint: Where do dirty clothes go?
+    hint: Say the story again in your head.
     retry:
       prompt: A clean shirt fell in mud. What now?
       options:
       - id: a
         text: Put it in the basket.
-        picture: is-g02-basket
         correct: true
         feedback: Yes. Wash it again.
       - id: b
         text: Fold it with clean ones.
-        picture: is-g02-towel
         feedback: It will dirty the others.
       - id: c
         text: Throw it outside.
-        picture: is-g02-door
         feedback: Keep it for washing.
 - id: my-work
   title: My work

@@ -35,13 +35,13 @@ steps:
       text: Nobody at all.
       feedback: You can ask for help.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of who helps.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-story-books
+    asset: is-g02-kite
   - type: story
     text: 'Sami''s kite is stuck in a tree.
 
@@ -53,9 +53,6 @@ steps:
 
 
       The verse says, believers trust Allah.
-
-
-      Uncle gets a long stick.
 
 
       The kite comes down.
@@ -70,16 +67,16 @@ steps:
       He waits with his feet on the ground.
 
 
-      Uncle holds the stick very high.
-
-
-      The kite slides down.
-
-
       Sami says, "Thank you, Uncle."
 
 
-      He also thanks Allah.'
+      He also thanks Allah.
+
+
+      Uncle looks and says what is safe.
+
+
+      Sami stays back and waits.'
   - type: source
     ref: q:64:13
     teach_heading: What it says
@@ -103,28 +100,25 @@ steps:
     options:
     - id: a
       text: His uncle helped him.
-      picture: is-g02-kite
       correct: true
       feedback: Yes. A grown-up helped.
     - id: b
-      text: The lamp helped.
-      picture: is-g02-lamp
-      feedback: A lamp cannot get a kite.
+      text: Sami did it all alone.
+      feedback: Uncle helped him.
     - id: c
-      text: The bed helped.
-      picture: is-g02-bed
-      feedback: A bed cannot get a kite.
+      text: A dog helped.
+      feedback: Read the story again. Uncle helped.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the story.
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
     prompt: You are lost in a shop. What helps?
     options:
     - id: a
-      text: Trust Allah and ask a safe grown-up.
+      text: Stay in the shop and ask a shop worker.
       correct: true
-      feedback: Yes. Ask a shop helper or your adult.
+      feedback: Yes. A worker can find your grown-up.
     - id: b
       text: Hide alone somewhere.
       feedback: Never hide. Ask for help.
@@ -132,7 +126,7 @@ steps:
       text: Leave the shop alone.
       feedback: Stay where you are and ask.
     unsure: That is fine. Look at the pictures again.
-    hint: Think about safety.
+    hint: Think back to the story.
     retry:
       prompt: A heavy bag is too big. What can you do?
       options:
@@ -141,10 +135,10 @@ steps:
         correct: true
         feedback: Yes. Help is good.
       - id: b
-        text: Kick the bag.
-        feedback: That hurts your foot.
+        text: Drag it alone.
+        feedback: Ask for help with heavy things.
       - id: c
-        text: Pretend it is not there.
+        text: Leave it in the way.
         feedback: Ask someone to help.
 - id: my-work
   title: My work
@@ -155,6 +149,10 @@ steps:
   - type: safety
     title: Stay safe
     text: If you feel unsafe or lost, tell a trusted grown-up straight away.
+  - type: figure
+    asset: is-g02-shop
+  - type: figure
+    asset: is-g02-door
 recall:
 - id: is-g02.u2.l7.r1
   q: Whom do believers trust?

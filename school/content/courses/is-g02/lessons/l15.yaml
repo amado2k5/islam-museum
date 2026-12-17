@@ -17,6 +17,7 @@ band: 1-2
 terms: []
 sources:
 - h:bukhari-159
+- q:7:31
 steps:
 - id: home
   title: Home
@@ -29,15 +30,13 @@ steps:
     options:
     - id: a
       text: Water.
-      picture: is-g02-water-jug
       correct: true
       feedback: Yes. Water is what we use.
     - id: b
-      text: A toy car.
-      picture: is-g02-toy-car
-      feedback: A toy car cannot wash.
+      text: Only sand.
+      feedback: We use clean water.
     unsure: That is fine. Look at the pictures again.
-    hint: What makes things wet?
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
@@ -81,7 +80,16 @@ steps:
       His mother says, "Good care."
 
 
-      Now everything is ready.'
+      Now everything is ready.
+
+
+      A verse says not to waste.
+
+
+      This is a modern tap, as an example.
+
+
+      Use a step only with a grown-up helping.'
   - type: example
     title: Watch how
     setup: Watch how Sami saves water.
@@ -94,6 +102,10 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: h:bukhari-159
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:7:31
 - id: try
   title: Try
   minutes: 2
@@ -123,7 +135,7 @@ steps:
       category: not
       feedback: A car cannot help wash.
       picture: is-g02-toy-car
-    hint: What gives or dries water?
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
@@ -131,34 +143,28 @@ steps:
     options:
     - id: a
       text: Turn it off with a grown-up.
-      picture: is-g02-water-tap
       correct: true
       feedback: Yes. Save water.
     - id: b
       text: Let it run all day.
-      picture: is-g02-puddle
       feedback: That wastes water.
     - id: c
       text: Splash it on the floor.
-      picture: is-g02-puddle
       feedback: A wet floor is slippery.
     unsure: That is fine. Look at the pictures again.
-    hint: Water is a gift.
+    hint: Think back to the story.
     retry:
       prompt: You only need a little water. What is good?
       options:
       - id: a
         text: Use a little and close the tap.
-        picture: is-g02-water-tap
         correct: true
         feedback: Yes. Small and careful.
       - id: b
         text: Fill the whole room.
-        picture: is-g02-puddle
         feedback: That wastes water.
       - id: c
         text: Pour it on the mat.
-        picture: is-g02-prayer-mat
         feedback: The mat should stay dry.
 - id: my-work
   title: My work

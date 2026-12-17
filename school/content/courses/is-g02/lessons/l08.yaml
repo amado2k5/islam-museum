@@ -29,15 +29,13 @@ steps:
     options:
     - id: a
       text: Water it and wait.
-      picture: is-g02-watering-can
       correct: true
       feedback: Yes. Waiting is part of growing.
     - id: b
       text: Dig it up each hour.
-      picture: is-g02-pot-soil
       feedback: That stops it growing.
     unsure: That is fine. Look at the pictures again.
-    hint: Seeds need time.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -66,9 +64,6 @@ steps:
       Waiting can feel long.
 
 
-      Lina does not get cross.
-
-
       She draws the pot on day three.
 
 
@@ -87,7 +82,16 @@ steps:
       Every day she says, "I can wait."
 
 
-      The tip is small and green.'
+      The tip is small and green.
+
+
+      One other bean does not grow.
+
+
+      Lina did nothing wrong.
+
+
+      She can still trust Allah.'
   - type: example
     title: Watch how
     setup: Watch how Lina waits.
@@ -123,7 +127,7 @@ steps:
       - i2
       - i3
     why: A seed is planted before it grows.
-    hint: What comes first?
+    hint: Look at each answer slowly.
   - type: choice
     id: own
     evidence: independent
@@ -131,34 +135,28 @@ steps:
     options:
     - id: a
       text: Wait calmly and be kind.
-      picture: is-g02-clock-face
       correct: true
       feedback: Yes. Calm waiting is good.
     - id: b
-      text: Push in front.
-      picture: is-g02-broken-toy
-      feedback: Pushing is not fair.
+      text: Go to the front anyway.
+      feedback: Waiting is fair.
     - id: c
-      text: Shout until you get it.
-      picture: is-g02-drum
-      feedback: Shouting upsets people.
+      text: Grab the other child's turn.
+      feedback: Waiting is fair.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of Lina.
+    hint: Think about what the lesson said.
     retry:
       prompt: Bread is baking. What can you do?
       options:
       - id: a
         text: Wait with a grown-up.
-        picture: is-g02-bread
         correct: true
         feedback: Yes. Stay safe near the oven.
       - id: b
         text: Touch the hot oven.
-        picture: is-g02-oven
         feedback: Never touch it. It burns.
       - id: c
         text: Open the oven alone.
-        picture: is-g02-oven
         feedback: Ask a grown-up only.
 - id: my-work
   title: My work

@@ -37,7 +37,7 @@ steps:
       picture: is-g02-wudu-feet
       feedback: Feet come at the end.
     unsure: That is fine. Look at the pictures again.
-    hint: Look at card one.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -81,7 +81,10 @@ steps:
       Then she checks the order again.
 
 
-      She says, "I can do it."'
+      She says, "I can do it."
+
+
+      The head is wiped with wet hands.'
   - type: example
     title: Watch how
     setup: Watch the card order.
@@ -101,18 +104,24 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put the cards in order.
+    prompt: Put the washing cards in order.
     items:
     - id: i1
       text: Hands
       picture: is-g02-wudu-hands
     - id: i2
+      text: Mouth and nose
+      picture: is-g02-wudu-mouth
+    - id: i3
       text: Face
       picture: is-g02-wudu-face
-    - id: i3
+    - id: i4
       text: Arms
       picture: is-g02-wudu-arms
-    - id: i4
+    - id: i5
+      text: Wipe the head
+      picture: is-g02-wudu-head
+    - id: i6
       text: Feet
       picture: is-g02-wudu-feet
     orders:
@@ -120,8 +129,10 @@ steps:
       - i2
       - i3
       - i4
-    why: Many Muslims go hands, face, arms, then feet.
-    hint: Hands come early. Feet come last.
+      - i5
+      - i6
+    why: Hands, mouth and nose, face, arms, head, then feet.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -141,7 +152,7 @@ steps:
       picture: is-g02-wudu-hands
       feedback: Hands came first.
     unsure: That is fine. Look at the pictures again.
-    hint: Look at the card strip.
+    hint: Say the story again in your head.
     retry:
       prompt: Which card is last in our strip?
       options:

@@ -25,19 +25,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: What can we do to remember someone?
+    prompt: What can we do to remember Allah?
     options:
     - id: a
-      text: Think of them.
-      picture: is-g02-garden
+      text: Say words that praise Him
       correct: true
-      feedback: Yes. We think of them.
+      feedback: Yes. Praise is remembering.
     - id: b
       text: Forget them.
-      picture: is-g02-box
       feedback: That is not remembering.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of grandparents.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -45,28 +43,16 @@ steps:
   - type: figure
     asset: is-g02-prayer-mat
   - type: story
-    text: 'A verse says to remember Allah.
+    text: 'Salah is a special way to worship Allah.
 
 
-      Muslims remember Him in prayer.
+      Muslims remember Allah in salah.
 
 
-      They stand and speak to Him.
+      Many stand, bow and kneel.
 
 
-      Their hearts feel calm.
-
-
-      Omar watches quietly.
-
-
-      He knows prayer is special.
-
-
-      Prayer has words and quiet times.
-
-
-      Muslims turn their minds to Allah.
+      People who cannot do that pray in other ways.
 
 
       Omar does not talk loudly.
@@ -75,7 +61,7 @@ steps:
       He sits on a cushion and waits.
 
 
-      His grandmother rises and bows.
+      His grandmother prays.
 
 
       Then she sits with a smile.
@@ -84,10 +70,10 @@ steps:
       Omar smiles back.
 
 
-      He knows this time is special.
+      Quiet times can help us think.
 
 
-      He waits for her.'
+      Saying thank you is good.'
   - type: source
     ref: q:20:14
     teach_heading: What it says
@@ -120,7 +106,7 @@ steps:
       text: Sleep.
       feedback: Prayer is not sleep.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the verse.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -137,7 +123,7 @@ steps:
       text: To get lunch.
       feedback: No. It is not about food.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the story.
+    hint: Look at each answer slowly.
     retry:
       prompt: Lina is quiet while grandma prays. Why is that kind?
       options:
@@ -156,7 +142,11 @@ steps:
   minutes: 1
   blocks:
   - type: text
-    text: Say "Prayer remembers Allah."
+    text: Say "In prayer, Muslims remember Allah."
+  - type: figure
+    asset: is-g02-window-light
+  - type: figure
+    asset: is-g02-garden
 recall:
 - id: is-g02.u6.l21.r1
   q: What do Muslims remember in prayer?

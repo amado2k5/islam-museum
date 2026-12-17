@@ -17,9 +17,9 @@ band: 1-2
 terms:
 - id: mosque
   term: mosque
-  plain: a place where Muslims pray together
+  plain: a place for Muslims to pray, often together
 sources:
-- q:20:14
+- q:3:191
 steps:
 - id: home
   title: Home
@@ -32,15 +32,13 @@ steps:
     options:
     - id: a
       text: At home or anywhere.
-      picture: is-g02-home
       correct: true
       feedback: Yes. Muslims remember Allah anywhere.
     - id: b
-      text: Only in one tiny room.
-      picture: is-g02-box
-      feedback: No. They remember Him anywhere.
+      text: Only on one day.
+      feedback: No. Muslims remember Him on any day.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of home.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -84,11 +82,14 @@ steps:
       He does not need a special room.
 
 
-      A quiet heart can thank Allah.'
+      A quiet heart can thank Allah.
+
+
+      In a verse, people remember Allah standing, sitting and resting.'
   - type: source
-    ref: q:20:14
+    ref: q:3:191
     teach_heading: What it says
-    teach: This verse tells Prophet Musa to worship Allah and remember Him.
+    teach: This verse tells of people who remember Allah. They stand, sit and lie down.
   - type: gloss
     term: mosque
   - type: example
@@ -114,21 +115,21 @@ steps:
       label: Outdoors
     items:
     - id: i1
-      text: A kitchen table
+      text: A table in a kitchen
       category: in
       feedback: Yes. A table is indoors.
       picture: is-g02-table
     - id: i2
-      text: A flower bed
+      text: Flowers in a garden
       category: out
       feedback: Yes. Flowers grow outside.
       picture: is-g02-garden
     - id: i3
-      text: A prayer mat
+      text: A mat in a living room
       category: in
       feedback: Yes. Many mats are used indoors.
       picture: is-g02-prayer-mat
-    hint: Is there a roof?
+    hint: Look at each answer slowly.
   - type: choice
     id: own
     evidence: independent
@@ -142,10 +143,10 @@ steps:
       text: Wait until night only.
       feedback: No need to wait.
     - id: c
-      text: Draw Allah on the tree.
-      feedback: Muslims do not draw Allah.
+      text: Say nothing at all.
+      feedback: A quiet thank you is nice.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of Sami.
+    hint: Think about what the lesson said.
     retry:
       prompt: At bedtime, can Muslims remember Allah?
       options:
@@ -157,8 +158,8 @@ steps:
         text: No, only at noon.
         feedback: No. Any time is fine.
       - id: c
-        text: Only in a car.
-        feedback: No. Any place is fine.
+        text: Only in the morning.
+        feedback: No. Any time is fine.
 - id: my-work
   title: My work
   minutes: 1

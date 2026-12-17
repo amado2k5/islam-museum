@@ -38,7 +38,7 @@ steps:
       text: Nobody at all.
       feedback: Believers trust Allah.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the verse.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -82,7 +82,13 @@ steps:
       Trust means doing her part too.
 
 
-      Then she can feel calm.'
+      Then she can feel calm.
+
+
+      Some days trusting feels hard.
+
+
+      We can tell a grown-up how we feel.'
   - type: source
     ref: q:65:3
     teach_heading: What it says
@@ -108,19 +114,16 @@ steps:
     options:
     - id: a
       text: She planted a seed.
-      picture: is-g02-pot-soil
       correct: true
       feedback: Yes. Trying comes first.
     - id: b
       text: She waited for days only.
-      picture: is-g02-pot-sprout
       feedback: First she planted it.
     - id: c
       text: She threw the seed away.
-      picture: is-g02-broken-toy
       feedback: No. She planted it.
     unsure: That is fine. Look at the pictures again.
-    hint: Look at the story again.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -134,10 +137,10 @@ steps:
       text: He never practises.
       feedback: Trust goes with trying.
     - id: c
-      text: He tears up the page.
-      feedback: That does not help.
+      text: He hopes and does not practise.
+      feedback: Trying goes with trusting.
     unsure: That is fine. Look at the pictures again.
-    hint: Trying and trusting go together.
+    hint: Look at each answer slowly.
     retry:
       prompt: A girl wants her bean to grow. What shows trust?
       options:
@@ -149,14 +152,18 @@ steps:
         text: She never waters it.
         feedback: Plants need water.
       - id: c
-        text: She shouts at the soil.
-        feedback: Shouting does not help.
+        text: She waits and never waters.
+        feedback: She can do her part too.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say "I trust Allah and I try."
+  - type: figure
+    asset: is-g02-pot-sprout
+  - type: figure
+    asset: is-g02-watering-can
 recall:
 - id: is-g02.u2.l5.r1
   q: What is trust?

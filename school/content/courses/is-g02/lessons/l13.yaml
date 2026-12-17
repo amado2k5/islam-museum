@@ -28,19 +28,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A guest is coming. What do we do first?
+    prompt: Before prayer, Muslims do a special washing. What helps it?
     options:
     - id: a
       text: We get ready and clean.
-      picture: is-g02-soap
       correct: true
       feedback: Yes. Getting ready is good.
     - id: b
-      text: We hide the cups.
-      picture: is-g02-cup-water
-      feedback: That does not help.
+      text: We change nothing.
+      feedback: Getting ready is good.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of a visit.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -48,7 +46,10 @@ steps:
   - type: figure
     asset: is-g02-water-jug
   - type: story
-    text: 'Muslims wash before they pray.
+    text: 'Muslims do a special washing for prayer.
+
+
+      They can keep it and pray again.
 
 
       This washing is called wudu.
@@ -128,7 +129,7 @@ steps:
       picture: is-g02-bread
       feedback: A snack is food.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of water.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -136,34 +137,28 @@ steps:
     options:
     - id: a
       text: It gets them ready to pray.
-      picture: is-g02-water-jug
       correct: true
       feedback: Yes. It is a way to get ready.
     - id: b
-      text: It makes them taller.
-      picture: is-g02-blocks
-      feedback: No. Washing does not do that.
+      text: It is a game before lunch.
+      feedback: No. It is for prayer.
     - id: c
       text: It is a game.
-      picture: is-g02-blocks
       feedback: No. It is for prayer.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the story.
+    hint: Look at each answer slowly.
     retry:
       prompt: Lina sees a water jug by the mat. Why is it there?
       options:
       - id: a
         text: To wash before prayer.
-        picture: is-g02-water-jug
         correct: true
         feedback: Yes. Water helps with washing.
       - id: b
         text: To water the mat.
-        picture: is-g02-prayer-mat
         feedback: We keep the mat dry.
       - id: c
         text: To hide toys.
-        picture: is-g02-toy-box
         feedback: No. It is water.
 - id: my-work
   title: My work

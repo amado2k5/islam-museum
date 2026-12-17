@@ -29,15 +29,13 @@ steps:
     options:
     - id: a
       text: Carefully.
-      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. With care.
     - id: b
-      text: Toss it around.
-      picture: is-g02-broken-toy
-      feedback: We treat it with care.
+      text: Leave it on the floor.
+      feedback: Treat it with care.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of special things.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
@@ -45,49 +43,43 @@ steps:
   - type: figure
     asset: is-g02-closed-quran
   - type: story
-    text: 'The Qur''an is the holy book of Muslims.
+    text: 'The book sits on a wooden stand.
 
 
-      It was sent down in Ramadan.
+      This one is a copy of the Qur''an.
 
 
-      It guides people.
+      Qur''an copies have many colours.
 
 
-      Many Muslims read it then.
+      The Qur''an came down in Ramadan.
 
 
-      Families may listen together.
+      Prophet Muhammad received it over many years.
 
 
-      Omar listens quietly.
-
-
-      The book sits on a wooden stand.
-
-
-      Its cover is plain and green.
-
-
-      Grandma washes before she reads.
-
-
-      She reads with a soft voice.
+      Grandma reads with a soft voice.
 
 
       Omar sits close and listens.
 
 
-      He does not touch the pages.
-
-
       It is a quiet, special time.
 
 
-      Omar feels calm and glad.
+      Omar asks for a new verse.
 
 
-      He will ask to listen again.'
+      Grandma says, "Later, my dear."
+
+
+      They close the book gently.
+
+
+      Omar smiles and thinks about it.
+
+
+      He says, "Thank you, Grandma."'
   - type: example
     title: Watch how
     setup: Watch how Omar listens.
@@ -123,7 +115,7 @@ steps:
       picture: is-g02-lamp
       feedback: No. The Qur'an.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the holy book.
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
@@ -131,34 +123,28 @@ steps:
     options:
     - id: a
       text: Listen quietly.
-      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. Listening is good.
     - id: b
-      text: Bang a pot.
-      picture: is-g02-drum
-      feedback: That disturbs her.
+      text: Talk over her.
+      feedback: Listening is kind.
     - id: c
       text: Grab the book.
-      picture: is-g02-broken-toy
       feedback: Never grab it.
     unsure: That is fine. Look at the pictures again.
-    hint: Be calm.
+    hint: Think back to the story.
     retry:
       prompt: You want to see the Qur'an. What is good?
       options:
       - id: a
         text: Ask a grown-up first.
-        picture: is-g02-closed-quran
         correct: true
         feedback: Yes. Ask first.
       - id: b
-        text: Draw on it.
-        picture: is-g02-paper
-        feedback: Never draw on it.
+        text: Turn the pages fast.
+        feedback: Ask a grown-up first.
       - id: c
         text: Drop it on the floor.
-        picture: is-g02-bed
         feedback: Keep it clean and safe.
 - id: my-work
   title: My work
@@ -176,4 +162,4 @@ recall:
 paper:
   title: Quiet listening
   text: Draw a closed book on a stand.
-adult_note: Play no sound for this lesson. Read the verse if you can.
+adult_note: This lesson has no recorded recitation. An adult who recites well may read the verse.

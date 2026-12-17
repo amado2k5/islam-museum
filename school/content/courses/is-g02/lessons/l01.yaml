@@ -28,17 +28,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Look at the sunrise. Who do Muslims thank and believe in?
+    prompt: Who do Muslims believe in and worship?
     options:
     - id: a
       text: Allah
       correct: true
       feedback: Yes. Muslims believe in Allah.
     - id: b
-      text: A lamp
-      feedback: A lamp is a thing. Look again.
+      text: Nobody at all
+      feedback: The story says Muslims believe in Allah.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the name Muslims say.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -82,7 +82,10 @@ steps:
       Sami can say it again.
 
 
-      It is a happy thing to say.'
+      It is a happy thing to say.
+
+
+      Muslims worship Allah alone.'
   - type: source
     ref: q:64:13
     teach_heading: What it says
@@ -111,13 +114,13 @@ steps:
       correct: true
       feedback: Yes. Those are her words.
     - id: b
-      text: Muslims believe in a lamp.
-      feedback: Listen to the story again.
+      text: Muslims believe in many gods.
+      feedback: No. Muslims believe Allah is One.
     - id: c
-      text: Muslims believe in nothing.
+      text: Muslims believe in no one.
       feedback: No. She said they believe in Allah.
     unsure: That is fine. Look at the pictures again.
-    hint: Think about the morning.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -131,22 +134,22 @@ steps:
       text: Muslims believe in the sun.
       feedback: The sun is a thing. It is not Allah.
     - id: c
-      text: I will not say a word.
-      feedback: You can answer kindly.
+      text: Muslims believe in many gods.
+      feedback: No. Muslims believe Allah is One.
     unsure: That is fine. Look at the pictures again.
-    hint: Use the words from the story.
+    hint: Look at each answer slowly.
     retry:
       prompt: Your friend points at the sun. "Do Muslims pray to it?"
       options:
       - id: a
-        text: No. Muslims believe in Allah.
+        text: No. Muslims worship Allah alone.
         correct: true
-        feedback: Yes. The sun is not Allah.
+        feedback: Correct. Muslims worship Allah alone.
       - id: b
         text: Yes, they pray to the sun.
         feedback: No. Muslims worship Allah only.
       - id: c
-        text: They pray to the lamp.
+        text: Yes, they pray to the sky.
         feedback: No. Muslims worship Allah only.
 - id: my-work
   title: My work

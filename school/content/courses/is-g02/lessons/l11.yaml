@@ -17,6 +17,7 @@ band: 1-2
 terms: []
 sources:
 - h:muslim-223
+- h:bukhari-2989
 steps:
 - id: home
   title: Home
@@ -29,15 +30,13 @@ steps:
     options:
     - id: a
       text: Pick them up.
-      picture: is-g02-litter
       correct: true
       feedback: Yes. A clean floor is good.
     - id: b
       text: Add more paper.
-      picture: is-g02-litter
       feedback: That makes more mess.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of a clean room.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
@@ -57,7 +56,10 @@ steps:
       Now the room is tidy.
 
 
-      His sister can walk safely.
+      Now everyone can move safely.
+
+
+      That includes a friend in a wheelchair.
 
 
       Omar is glad he helped.
@@ -81,7 +83,13 @@ steps:
       His mother says, "Well done."
 
 
-      A tidy place feels calm.'
+      A tidy place feels calm.
+
+
+      Taking harm off a path is a kind deed.
+
+
+      A grown-up checks it is safe first.'
   - type: example
     title: Watch how
     setup: Watch how Omar tidies.
@@ -94,6 +102,10 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: h:muslim-223
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-2989
 - id: try
   title: Try
   minutes: 2
@@ -123,7 +135,7 @@ steps:
       category: box
       feedback: Yes. Toys go in the box.
       picture: is-g02-toy-car
-    hint: Is it a toy or rubbish?
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
@@ -131,35 +143,29 @@ steps:
     options:
     - id: a
       text: Put it in a bin, with your grown-up.
-      picture: is-g02-bin
       correct: true
       feedback: Yes. Clean paths are good.
     - id: b
       text: Kick it into the grass.
-      picture: is-g02-garden
       feedback: The grass gets messy.
     - id: c
       text: Pick up sharp glass alone.
-      picture: is-g02-litter
       feedback: Never touch glass. Tell a grown-up.
     unsure: That is fine. Look at the pictures again.
-    hint: Stay safe.
+    hint: Think back to the story.
     retry:
-      prompt: A cup spilled on the table. What helps?
+      prompt: Some cool water spills from a strong cup. What helps?
       options:
       - id: a
         text: Wipe it with a cloth.
-        picture: is-g02-towel
         correct: true
         feedback: Yes. Wipe it up.
       - id: b
-        text: Leave a puddle.
-        picture: is-g02-puddle
+        text: Leave the water there.
         feedback: People may slip.
       - id: c
-        text: Pour more on it.
-        picture: is-g02-cup-water
-        feedback: That makes it worse.
+        text: Walk through the water.
+        feedback: You may slip.
 - id: my-work
   title: My work
   minutes: 1

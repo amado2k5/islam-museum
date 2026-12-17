@@ -6,7 +6,7 @@ title: A clean quiet spot
 question: How can a place be ready to pray?
 outcome:
   id: is-g02.u6.o3
-  can: choose a clean quiet place to pray
+  can: choose a clean, safe place that can help someone pray
 minutes: 6
 updated: '2026-12-16'
 review:
@@ -30,15 +30,13 @@ steps:
     options:
     - id: a
       text: A clean quiet corner.
-      picture: is-g02-prayer-mat
       correct: true
       feedback: Yes. Clean and quiet.
     - id: b
       text: A muddy corner.
-      picture: is-g02-mud-boots
       feedback: That is not clean.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of clean.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
@@ -88,7 +86,10 @@ steps:
       The quiet corner feels nice and calm.
 
 
-      Omar wants to keep it so.'
+      Omar wants to keep it so.
+
+
+      A clean mat is nice, but not needed.'
   - type: example
     title: Watch how
     setup: Watch how Omar gets ready.
@@ -112,7 +113,7 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put these in order.
+    prompt: What did Omar do? Put it in order.
     items:
     - id: i1
       text: Sweep the floor
@@ -127,8 +128,8 @@ steps:
     - - i1
       - i2
       - i3
-    why: First clean, then clear, then the mat.
-    hint: Clean first.
+    why: Omar swept, moved the toys, then laid the mat.
+    hint: Think back.
   - type: choice
     id: own
     evidence: independent
@@ -136,34 +137,28 @@ steps:
     options:
     - id: a
       text: Turn it off gently.
-      picture: is-g02-toy-car
       correct: true
       feedback: Yes. Quiet helps.
     - id: b
-      text: Make it louder.
-      picture: is-g02-drum
-      feedback: Louder disturbs.
+      text: Play on the mat.
+      feedback: Quiet helps prayer.
     - id: c
       text: Jump on the mat.
-      picture: is-g02-prayer-mat
       feedback: Keep the mat clean.
     unsure: That is fine. Look at the pictures again.
-    hint: Think quiet.
+    hint: Think back to the story.
     retry:
       prompt: There are crumbs on the floor. What first?
       options:
       - id: a
         text: Clean them up.
-        picture: is-g02-broom
         correct: true
         feedback: Yes. Clean first.
       - id: b
         text: Put the mat on top.
-        picture: is-g02-prayer-mat
         feedback: The crumbs stay under.
       - id: c
         text: Leave them.
-        picture: is-g02-litter
         feedback: Clean is better.
 - id: my-work
   title: My work

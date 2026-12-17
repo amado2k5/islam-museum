@@ -14,7 +14,10 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 band: 1-2
-terms: []
+terms:
+- id: iftar
+  term: iftar
+  plain: the meal that ends a fast
 sources:
 - h:bukhari-1957
 steps:
@@ -29,15 +32,13 @@ steps:
     options:
     - id: a
       text: The evening meal.
-      picture: is-g02-meal
       correct: true
       feedback: Yes. Time to eat.
     - id: b
       text: A morning walk.
-      picture: is-g02-dawn
       feedback: That is in the morning.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of sunset.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -54,7 +55,7 @@ steps:
       They eat together.
 
 
-      The report says to eat soon then.
+      The report says fasting people eat soon then.
 
 
       Many eat dates and water.
@@ -84,7 +85,18 @@ steps:
       She shares the rest.
 
 
-      It is a happy evening meal.'
+      It is a happy evening meal.
+
+
+      Lina ate lunch as usual today.
+
+
+      She joins the family for iftar.
+
+
+      Many families eat dates.'
+  - type: gloss
+    term: iftar
   - type: example
     title: Watch how
     setup: Watch how Lina helps.
@@ -107,20 +119,17 @@ steps:
     prompt: Put the evening in order.
     items:
     - id: i1
-      text: The sun goes down
-      picture: is-g02-sunset
-    - id: i2
       text: The table is set
-      picture: is-g02-table
+    - id: i2
+      text: The sun sets
     - id: i3
       text: The family eats
-      picture: is-g02-meal
     orders:
     - - i1
       - i2
       - i3
-    why: The sun sets, the table is set, then they eat.
-    hint: What happens first?
+    why: The table is set, the sun sets, then they eat.
+    hint: Think back.
   - type: choice
     id: own
     evidence: independent
@@ -137,7 +146,7 @@ steps:
       text: Throw food away.
       feedback: Do not waste food.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of thanks.
+    hint: Look at each answer slowly.
     retry:
       prompt: Dinner is shared in Ramadan. What helps?
       options:
@@ -149,14 +158,18 @@ steps:
         text: Grab all of it.
         feedback: Others need some too.
       - id: c
-        text: Spill on purpose.
-        feedback: That wastes food.
+        text: Leave the food for others to clear.
+        feedback: Helping is kind.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say one food you like to share.
+  - type: figure
+    asset: is-g02-meal
+  - type: figure
+    asset: is-g02-dates
 recall:
 - id: is-g02.u8.l29.r1
   q: When does the meal come?

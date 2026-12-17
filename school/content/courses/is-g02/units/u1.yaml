@@ -3,7 +3,7 @@ number: 1
 slug: unit-1
 title: Believing in Allah
 question: What do Muslims believe about Allah?
-intro: Muslims believe in Allah. They do not see Him or draw Him. Kind actions can follow.
+intro: Muslims believe in Allah. In this life they do not see Him. They do not draw Him.
 lessons:
 - is-g02.u1.l1
 - is-g02.u1.l2
@@ -12,9 +12,9 @@ lessons:
 likely_error: Thinking Muslims must picture Allah.
 repair: Muslims do not draw or picture Allah.
 summary_points:
-- Muslims believe in Allah.
+- Muslims believe in Allah and worship Him alone.
 - Allah is One.
-- Muslims believe without seeing Him.
+- In this life Muslims do not see Allah.
 - Kind actions can follow believing.
 key_visual: is-g02-sunrise
 handout:
@@ -58,7 +58,7 @@ investigation:
         category: nat
         feedback: Yes. Flowers grow.
         picture: is-g02-garden
-      hint: Did people build it?
+      hint: Look at each answer slowly.
   - id: step2
     title: Try it
     minutes: 5
@@ -78,12 +78,12 @@ investigation:
         text: Nothing is good.
         feedback: There is much to be glad about.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of thanks.
+      hint: Think about what the lesson said.
   product: A drawing of three glad things.
   self_check:
   - I found three things.
   - I said thank you.
-  - I did not draw Allah.
+  - I drew three thankful things.
   paper: Draw three glad things on paper.
 checks:
   a:
@@ -108,25 +108,23 @@ checks:
         text: A toy.
         feedback: A toy is a thing.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of the sunrise.
+      hint: Think back to the story.
     - id: is-g02.u1.ca.2
       goal: is-g02.u1.o2
       kind: meaning
-      rationale: Checks say that Muslims believe in Allah without seeing Him.
+      rationale: Checks say that Muslims believe in Allah without seeing Him in this life.
       type: choice
       prompt: Do Muslims see Allah in this life?
       options:
       - id: a
         text: No, but they believe.
-        picture: is-g02-window-leaves
         correct: true
         feedback: Yes. Without seeing.
       - id: b
         text: Yes, on a poster.
-        picture: is-g02-paper
         feedback: Muslims do not draw Him.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of the wind.
+      hint: Say the story again in your head.
     - id: is-g02.u1.ca.3
       goal: is-g02.u1.o3
       kind: source
@@ -146,7 +144,7 @@ checks:
         text: A cloud.
         feedback: The verse says Allah.
       unsure: That is fine. Look at the pictures again.
-      hint: Listen to the verse.
+      hint: Look at each answer slowly.
     - id: is-g02.u1.ca.4
       goal: is-g02.u1.o4
       kind: apply
@@ -162,7 +160,7 @@ checks:
         text: Draw Allah there.
         feedback: No pictures of Allah.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of Sami.
+      hint: Think about what the lesson said.
     - id: is-g02.u1.ca.5
       goal: transfer
       kind: apply
@@ -172,15 +170,13 @@ checks:
       options:
       - id: a
         text: Muslims do not draw Him.
-        picture: is-g02-tree
         correct: true
         feedback: Yes.
       - id: b
         text: Here is a red one.
-        picture: is-g02-paper
         feedback: No pictures of Allah.
       unsure: That is fine. Look at the pictures again.
-      hint: No pictures.
+      hint: Think back to the story.
   b:
     id: is-g02.u1.cb
     title: Check B
@@ -194,37 +190,32 @@ checks:
       options:
       - id: a
         text: One.
-        picture: is-g02-sunrise
         correct: true
         feedback: Yes. Allah is One.
       - id: b
         text: Many.
-        picture: is-g02-many-stones
         feedback: Allah is One.
       - id: c
         text: Ten.
-        picture: is-g02-many-stones
         feedback: Allah is One.
       unsure: That is fine. Look at the pictures again.
-      hint: Listen to the grandmother.
+      hint: Say the story again in your head.
     - id: is-g02.u1.cb.2
       goal: is-g02.u1.o2
       kind: meaning
-      rationale: Checks say that Muslims believe in Allah without seeing Him.
+      rationale: Checks say that Muslims believe in Allah without seeing Him in this life.
       type: choice
       prompt: What can you not see but know about?
       options:
       - id: a
         text: The wind.
-        picture: is-g02-window-leaves
         correct: true
         feedback: Yes. Leaves show it.
       - id: b
         text: The table.
-        picture: is-g02-table
         feedback: You can see it.
       unsure: That is fine. Look at the pictures again.
-      hint: Look at leaves.
+      hint: Look at each answer slowly.
     - id: is-g02.u1.cb.3
       goal: is-g02.u1.o3
       kind: source
@@ -241,43 +232,39 @@ checks:
         text: Hide away.
         feedback: The verse says trust.
       unsure: That is fine. Look at the pictures again.
-      hint: Listen to the end.
+      hint: Think about what the lesson said.
     - id: is-g02.u1.cb.4
       goal: is-g02.u1.o4
       kind: apply
       rationale: Checks point to places where Muslims remember Allah.
       type: choice
-      prompt: A boy helps a small child. What could show?
+      prompt: A Muslim boy helps a small child because of his faith. What is he doing?
       options:
       - id: a
-        text: Kindness that follows belief.
-        picture: is-g02-cup-water
+        text: Doing a kind thing because of what he believes
         correct: true
         feedback: Yes.
       - id: b
-        text: That he wants to break things.
-        picture: is-g02-broken-toy
-        feedback: Helping is kind.
-      unsure: That is fine. Look at the pictures again.
-      hint: Actions show care.
+        text: Doing nothing
+        feedback: He is helping.
+      unsure: That is fine.
+      hint: Think of the story.
     - id: is-g02.u1.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: At breakfast, what can a Muslim do?
+      prompt: Must a Muslim wait until night to thank Allah?
       options:
       - id: a
-        text: Say a quiet thank you to Allah.
-        picture: is-g02-bread
+        text: No. Any time is fine.
         correct: true
         feedback: Yes. Any time.
       - id: b
-        text: Wait until night.
-        picture: is-g02-night
+        text: Yes, only at night.
         feedback: Any time is fine.
-      unsure: That is fine. Look at the pictures again.
-      hint: Any time.
+      unsure: That is fine.
+      hint: Think back to the story.
 updated: '2026-12-16'
 review:
   status: draft

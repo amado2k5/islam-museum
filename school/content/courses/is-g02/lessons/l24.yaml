@@ -29,15 +29,13 @@ steps:
     options:
     - id: a
       text: Whisper or wait.
-      picture: is-g02-prayer-mat
       correct: true
       feedback: Yes. Stay quiet.
     - id: b
-      text: Bang a drum.
-      picture: is-g02-drum
-      feedback: That disturbs.
+      text: Talk loudly.
+      feedback: Quiet helps.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of quiet.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -60,7 +58,7 @@ steps:
       When grandma finishes, Lina shows it.
 
 
-      Grandma hugs her.
+      Grandma thanks her.
 
 
       Lina holds her drawing tight.
@@ -87,7 +85,13 @@ steps:
       Lina feels warm and happy inside.
 
 
-      Waiting was a kind thing to do.'
+      Waiting was a kind thing to do.
+
+
+      If it is urgent, call a grown-up at once.
+
+
+      Lina may draw or wait in another room.'
   - type: example
     title: Watch how
     setup: Watch how Lina waits.
@@ -129,7 +133,7 @@ steps:
       category: quiet
       feedback: Yes. That is quiet.
       picture: is-g02-door
-    hint: Would it wake a baby?
+    hint: Look at each answer slowly.
   - type: choice
     id: own
     evidence: independent
@@ -137,35 +141,29 @@ steps:
     options:
     - id: a
       text: Wait until he finishes.
-      picture: is-g02-clock-face
       correct: true
       feedback: Yes. That is kind.
     - id: b
-      text: Pull his sleeve hard.
-      picture: is-g02-broken-toy
-      feedback: That disturbs him.
+      text: Interrupt him at once.
+      feedback: Wait unless it is urgent.
     - id: c
       text: Shout your question.
-      picture: is-g02-drum
       feedback: Shouting disturbs.
     unsure: That is fine. Look at the pictures again.
-    hint: Be patient.
+    hint: Think about what the lesson said.
     retry:
       prompt: Your baby sister cries near prayer. What helps?
       options:
       - id: a
         text: Tell a grown-up softly.
-        picture: is-g02-home
         correct: true
         feedback: Yes. Get help softly.
       - id: b
         text: Shake a rattle loudly.
-        picture: is-g02-drum
         feedback: That is loud.
       - id: c
-        text: Cover her face.
-        picture: is-g02-towel
-        feedback: Never cover a face. Get help.
+        text: Keep playing and say nothing.
+        feedback: Tell a grown-up.
 - id: my-work
   title: My work
   minutes: 1
@@ -174,7 +172,7 @@ steps:
     text: Practise waiting quietly for one minute.
   - type: safety
     title: Stay safe
-    text: If a baby needs help, call a grown-up at once.
+    text: If it is urgent, call a grown-up straight away, even during prayer.
 recall:
 - id: is-g02.u6.l24.r1
   q: What can you do while someone prays?

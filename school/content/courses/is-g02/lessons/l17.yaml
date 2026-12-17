@@ -16,8 +16,8 @@ review:
 band: 1-2
 terms: []
 sources:
-- q:30:17-18
 - h:muslim-612
+- q:30:17-18
 steps:
 - id: home
   title: Home
@@ -26,7 +26,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Count the fingers on one hand. How many?
+    prompt: Count five stones. How many?
     options:
     - id: a
       text: Five.
@@ -38,7 +38,7 @@ steps:
       picture: is-g02-two-stones
       feedback: Count again.
     unsure: That is fine. Look at the pictures again.
-    hint: Count slowly.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -82,7 +82,10 @@ steps:
       He points at each sun.
 
 
-      Five stops, five suns.'
+      Five stops, five suns.
+
+
+      These five are the daily prayers.'
   - type: source
     ref: q:30:17-18
     teach_heading: What it says
@@ -124,7 +127,7 @@ steps:
       picture: is-g02-many-stones
       feedback: There are five.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of one hand.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -144,22 +147,19 @@ steps:
       picture: is-g02-cup-water
       feedback: No. Think of prayer.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the story.
+    hint: Look at each answer slowly.
     retry:
-      prompt: A card shows three stops. What is missing?
+      prompt: A card shows three places. What is missing?
       options:
       - id: a
-        text: Two more stops.
-        picture: is-g02-day-wheel
+        text: Two more places.
         correct: true
         feedback: Yes. There are five.
       - id: b
         text: Nothing is missing.
-        picture: is-g02-day-wheel
         feedback: Count to five.
       - id: c
-        text: Ten more stops.
-        picture: is-g02-many-stones
+        text: Ten more places.
         feedback: Only two more.
 - id: my-work
   title: My work

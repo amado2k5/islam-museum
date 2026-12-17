@@ -17,7 +17,7 @@ band: 1-2
 terms:
 - id: crescent
   term: crescent
-  plain: a thin curved moon
+  plain: a thin curved moon shape
 sources:
 - h:bukhari-1909
 steps:
@@ -40,7 +40,7 @@ steps:
       picture: is-g02-moon-full
       feedback: That is round.
     unsure: That is fine. Look at the pictures again.
-    hint: Look at the shape.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -48,49 +48,46 @@ steps:
   - type: figure
     asset: is-g02-moon-crescent
   - type: story
-    text: 'The moon changes its shape.
+    text: 'The moon looks different on different nights.
 
 
-      At the start it is thin.
+      At the start it looks thin.
 
 
-      We call it a crescent.
+      We call it the new crescent.
 
 
-      Muslims watch for it.
+      Muslims look for it.
 
 
       Then Ramadan begins.
 
 
-      Sami looks with his father.
+      If it is hidden, they count days.
 
 
-      Sami and his father step outside.
+      Some communities start on different days.
 
 
-      The sky is dark blue.
+      Sami asks his family when theirs starts.
 
 
-      Low down there is a thin curve.
+      Each night looks a little new.
 
 
-      "Look," says his father.
+      Sami waits with his family.
 
 
-      Sami points and smiles.
+      They are glad to begin.
 
 
-      Each night the moon grows bigger.
+      He draws the thin moon.
 
 
-      Then it becomes round.
+      They wait for the sky to darken.
 
 
-      They say a happy greeting.
-
-
-      Ramadan has begun for them.'
+      It is a quiet, happy night.'
   - type: gloss
     term: crescent
   - type: example
@@ -128,7 +125,7 @@ steps:
       - i2
       - i3
     why: The moon grows from thin to round.
-    hint: Start with the thinnest.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -136,34 +133,28 @@ steps:
     options:
     - id: a
       text: The thin crescent.
-      picture: is-g02-moon-crescent
       correct: true
       feedback: Yes. The new moon.
     - id: b
       text: The full round moon.
-      picture: is-g02-moon-full
       feedback: That is the middle.
     - id: c
       text: No moon at all, ever.
-      picture: is-g02-night
       feedback: We look for the thin moon.
     unsure: That is fine. Look at the pictures again.
-    hint: Thin curve.
+    hint: Say the story again in your head.
     retry:
       prompt: A card shows a thin curve. What is it?
       options:
       - id: a
         text: A crescent moon.
-        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: A full moon.
-        picture: is-g02-moon-full
         feedback: A full moon is round.
       - id: c
         text: A bright sun.
-        picture: is-g02-sun
         feedback: The sun is not thin.
 - id: my-work
   title: My work
@@ -181,4 +172,4 @@ recall:
 paper:
   title: Moon shapes
   text: Draw a thin, half and full moon.
-adult_note: Look at the moon together after dark, from a safe place.
+adult_note: The report also says what to do when the moon is hidden. Communities may differ.

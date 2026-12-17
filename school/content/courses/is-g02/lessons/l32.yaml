@@ -17,7 +17,8 @@ band: 1-2
 terms: []
 sources:
 - q:30:17-18
-- h:bukhari-1957
+- h:muslim-612
+- h:bukhari-1902
 steps:
 - id: home
   title: Home
@@ -38,7 +39,7 @@ steps:
       picture: is-g02-night
       feedback: Night comes later.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of waking.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -46,34 +47,19 @@ steps:
   - type: figure
     asset: is-g02-day-wheel
   - type: story
-    text: 'Sami makes a paper wheel.
+    text: 'Sami draws a big circle.
 
 
-      He draws five sun places.
+      He starts with Fajr at dawn.
 
 
-      He adds a clean habit.
+      He draws five sky places.
 
 
-      He adds a kind Ramadan act.
+      He draws soap for a clean habit.
 
 
-      His mother helps him.
-
-
-      Then he says each one aloud.
-
-
-      Sami draws a big circle.
-
-
-      Five suns go around it.
-
-
-      A bar of soap goes near one.
-
-
-      A basket goes near the sunset.
+      He draws a basket for a kind act.
 
 
       His mother reads the names.
@@ -82,7 +68,22 @@ steps:
       Sami says, "My day wheel!"
 
 
-      He hangs it by his bed.'
+      He hangs it by his bed.
+
+
+      He points to each part.
+
+
+      He says each name aloud.
+
+
+      His mother claps with joy.
+
+
+      The wheel looks very bright.
+
+
+      He thinks about each kind act.'
   - type: example
     title: Watch how
     setup: Watch Sami build it.
@@ -98,7 +99,11 @@ steps:
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
-    source: h:bukhari-1957
+    source: h:muslim-612
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-1902
 - id: try
   title: Try
   minutes: 2
@@ -109,24 +114,28 @@ steps:
     prompt: Put the day in order.
     items:
     - id: i1
-      text: Dawn prayer
+      text: 'Dawn: Fajr'
       picture: is-g02-dawn
     - id: i2
-      text: Midday prayer
+      text: 'Midday: Dhuhr'
       picture: is-g02-midday
     - id: i3
-      text: Sunset prayer
-      picture: is-g02-sunset
+      text: 'Afternoon: Asr'
+      picture: is-g02-afternoon
     - id: i4
-      text: Night prayer
+      text: 'Sunset: Maghrib'
+      picture: is-g02-sunset
+    - id: i5
+      text: 'Night: Isha'
       picture: is-g02-night
     orders:
     - - i1
       - i2
       - i3
       - i4
-    why: Dawn, midday, sunset, night.
-    hint: Follow the sun.
+      - i5
+    why: Dawn, midday, afternoon, sunset, night.
+    hint: Think back.
   - type: choice
     id: own
     evidence: independent
@@ -134,34 +143,28 @@ steps:
     options:
     - id: a
       text: Sharing food.
-      picture: is-g02-food-basket
       correct: true
       feedback: Yes. A kind act.
     - id: b
       text: Wasting water.
-      picture: is-g02-puddle
       feedback: That is not kind.
     - id: c
-      text: Shouting.
-      picture: is-g02-drum
-      feedback: Shouting is not kind.
+      text: Arguing at the table.
+      feedback: Kindness is good.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of giving.
+    hint: Think about what the lesson said.
     retry:
       prompt: A day wheel needs a clean habit. Which fits?
       options:
       - id: a
         text: Washing hands before food.
-        picture: is-g02-soap
         correct: true
         feedback: Yes. Clean.
       - id: b
         text: Leaving mud on the floor.
-        picture: is-g02-mud-boots
         feedback: Not clean.
       - id: c
         text: Throwing paper down.
-        picture: is-g02-litter
         feedback: Not clean.
 - id: my-work
   title: My work

@@ -29,21 +29,19 @@ steps:
     options:
     - id: a
       text: A kind word.
-      picture: is-g02-window-light
       correct: true
       feedback: Yes. A kind word is free.
     - id: b
       text: Nothing at all.
-      picture: is-g02-box
       feedback: There is always something kind.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of words.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: is-g02-books
   - type: story
     text: 'Sharing is not only food.
 
@@ -75,9 +73,6 @@ steps:
       The baby claps his hands.
 
 
-      Then Omar lends his red car.
-
-
       No money is spent.
 
 
@@ -87,7 +82,16 @@ steps:
       Sharing made them laugh together.
 
 
-      That is a kind day.'
+      That is a kind day.
+
+
+      Omar lets his brother use a toy.
+
+
+      He shares time and a toy.
+
+
+      Give when you are able.'
   - type: example
     title: Watch how
     setup: Watch what Omar shares.
@@ -129,7 +133,7 @@ steps:
       category: thing
       feedback: Yes. You can hold it.
       picture: is-g02-dates
-    hint: Can you hold it?
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
@@ -137,34 +141,28 @@ steps:
     options:
     - id: a
       text: Your time and a kind word.
-      picture: is-g02-window-light
       correct: true
       feedback: Yes. That is a gift.
     - id: b
-      text: A mean joke.
-      picture: is-g02-drum
-      feedback: That hurts.
+      text: A mean word.
+      feedback: Kind words help.
     - id: c
       text: Nothing, ever.
-      picture: is-g02-box
       feedback: A word is easy to give.
     unsure: That is fine. Look at the pictures again.
-    hint: Kind words are gifts.
+    hint: Think back to the story.
     retry:
       prompt: You have no money. Can you still give?
       options:
       - id: a
         text: Yes, with help and kindness.
-        picture: is-g02-window-light
         correct: true
         feedback: Yes. Time and help count.
       - id: b
         text: No, never.
-        picture: is-g02-box
         feedback: Kind acts are gifts too.
       - id: c
         text: Only if you buy a toy.
-        picture: is-g02-toy-box
         feedback: Giving needs no money.
 - id: my-work
   title: My work

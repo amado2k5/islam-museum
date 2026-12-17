@@ -17,7 +17,6 @@ band: 1-2
 terms: []
 sources:
 - q:64:13
-- q:2:83
 steps:
 - id: home
   title: Home
@@ -30,15 +29,13 @@ steps:
     options:
     - id: a
       text: Fill the cup for him.
-      picture: is-g02-cup-water
       correct: true
       feedback: Yes. Kindness is a good action.
     - id: b
-      text: Hide the cup.
-      picture: is-g02-cup-water
-      feedback: That does not help.
+      text: Wait for someone else to do it.
+      feedback: He can help now.
     unsure: That is fine. Look at the pictures again.
-    hint: Think about thirst.
+    hint: Look at each answer slowly.
 - id: story
   title: Story
   minutes: 2
@@ -88,7 +85,10 @@ steps:
       Grandfather pats his head.
 
 
-      He says, "Kind boy."'
+      He says, "Kind boy."
+
+
+      Omar is Muslim, and he helps because of his faith.'
   - type: example
     title: Watch how
     setup: Watch how Omar helps.
@@ -101,10 +101,6 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: q:64:13
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:2:83
 - id: try
   title: Try
   minutes: 2
@@ -120,63 +116,58 @@ steps:
       label: Not kind
     items:
     - id: i1
-      text: Share a snack
+      text: Offer a snack when a grown-up says it is safe
       category: kind
       feedback: Yes. Sharing is kind.
-      picture: is-g02-share-plate
     - id: i2
-      text: Break a toy
+      text: Break someone's toy on purpose
       category: unkind
-      feedback: Breaking hurts feelings.
-      picture: is-g02-broken-toy
+      feedback: That is not kind. Accidents are different.
     - id: i3
       text: Help tidy up
       category: kind
       feedback: Yes. Tidying helps.
-      picture: is-g02-toy-box
-    hint: Would it make someone glad?
+    hint: Think about what the lesson said.
   - type: choice
     id: own
     evidence: independent
-    prompt: A friend drops books. What can you do?
+    prompt: Your friend drops books. What can you do?
     options:
     - id: a
       text: Help pick them up.
-      picture: is-g02-books
       correct: true
       feedback: Yes. That is a kind action.
     - id: b
-      text: Step on them.
-      picture: is-g02-books
-      feedback: That would damage the books.
+      text: Walk past them.
+      feedback: Your friend needs help.
     - id: c
-      text: Laugh at your friend.
-      picture: is-g02-drum
-      feedback: That would hurt.
+      text: Keep walking.
+      feedback: Your friend needs help.
     unsure: That is fine. Look at the pictures again.
-    hint: Think how you would feel.
+    hint: Think back to the story.
     retry:
       prompt: A neighbor spills beans. What helps?
       options:
       - id: a
         text: Help gather the beans.
-        picture: is-g02-seeds
         correct: true
         feedback: Yes. Helping is kind.
       - id: b
-        text: Kick the beans.
-        picture: is-g02-seeds
-        feedback: That makes a bigger mess.
+        text: Leave them for later.
+        feedback: Someone may slip. Help now.
       - id: c
-        text: Walk away laughing.
-        picture: is-g02-door
-        feedback: That is not kind.
+        text: Watch and do nothing.
+        feedback: You can help.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say one kind thing you can do today.
+  - type: figure
+    asset: is-g02-cup-water
+  - type: figure
+    asset: is-g02-grandfather-chair
 recall:
 - id: is-g02.u1.l3.r1
   q: What can show that you believe?

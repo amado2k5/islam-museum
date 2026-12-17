@@ -6,7 +6,7 @@ title: Believing without seeing
 question: Can we see Allah?
 outcome:
   id: is-g02.u1.o2
-  can: say that Muslims believe in Allah without seeing Him
+  can: say that Muslims believe in Allah without seeing Him in this life
 minutes: 6
 updated: '2026-12-16'
 review:
@@ -25,19 +25,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Look at the closed box. Can you know something is inside?
+    prompt: Lina hears a rattle in a closed box. Can something be inside?
     options:
     - id: a
       text: Yes, sometimes you can know.
-      picture: is-g02-box
       correct: true
       feedback: Yes. We can believe without seeing.
     - id: b
       text: No, never without seeing.
-      picture: is-g02-box
       feedback: Think of the wind. You cannot see it.
     unsure: That is fine. Look at the pictures again.
-    hint: Think about wind.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -51,34 +49,40 @@ steps:
       Leaves are moving.
 
 
-      She cannot see the wind.
+      She cannot see the wind, but she knows it.
 
 
-      Muslims believe in Allah without seeing Him.
+      Her father says, "Allah is not like the wind."
+
+
+      "Allah is not like anything."
+
+
+      In this life, Muslims do not see Allah.
+
+
+      They still believe in Him.
 
 
       Muslims do not draw Him.
 
 
-      They say kind words and trust Him.
+      They trust Him.
 
 
-      Lina can feel the wind on her cheek.
+      Lina says, "I believe."
 
 
-      She can hear the leaves.
+      Her father smiles at her.
 
 
-      She still cannot see the wind.
+      He is glad she asked.
 
 
-      Lina asks, "Is that like Allah?"
+      Questions are welcome.
 
 
-      Her father says, "Allah is not like anything."
-
-
-      We believe in Him. We do not picture Him.'
+      Grown-ups can help answer.'
   - type: example
     title: Watch how
     setup: Watch how Lina thinks.
@@ -104,19 +108,16 @@ steps:
     options:
     - id: a
       text: They do not draw Him.
-      picture: is-g02-garden
       correct: true
       feedback: Yes. Muslims do not draw Allah.
     - id: b
       text: They draw Him with crayons.
-      picture: is-g02-paper
       feedback: No. Muslims do not draw Allah.
     - id: c
       text: They paint Him on walls.
-      picture: is-g02-paper
       feedback: No. Muslims do not paint Him.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of what Lina heard.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -124,34 +125,28 @@ steps:
     options:
     - id: a
       text: We do not draw Him. Let us draw a tree.
-      picture: is-g02-tree
       correct: true
       feedback: Yes. That is kind and clear.
     - id: b
-      text: Draw Him with a big hat.
-      picture: is-g02-paper
-      feedback: Muslims do not draw Allah.
+      text: We draw Him very small.
+      feedback: Muslims do not draw Allah at all.
     - id: c
-      text: Shout at the child.
-      picture: is-g02-drum
-      feedback: Shouting is not kind.
+      text: Say nothing at all.
+      feedback: A kind answer can help.
     unsure: That is fine. Look at the pictures again.
-    hint: Be kind and clear.
+    hint: Say the story again in your head.
     retry:
       prompt: A child asks, "Where is His picture?" What do you say?
       options:
       - id: a
         text: Muslims do not make one.
-        picture: is-g02-garden
         correct: true
         feedback: Yes. Muslims believe without pictures.
       - id: b
-        text: It is on a poster.
-        picture: is-g02-paper
+        text: It is in a book.
         feedback: No. There is no picture.
       - id: c
         text: I will make one now.
-        picture: is-g02-paper
         feedback: No. Muslims do not draw Allah.
 - id: my-work
   title: My work
@@ -159,6 +154,10 @@ steps:
   blocks:
   - type: text
     text: Tell your grown-up, "We believe without seeing."
+  - type: figure
+    asset: is-g02-box
+  - type: figure
+    asset: is-g02-garden
 recall:
 - id: is-g02.u1.l2.r1
   q: Do Muslims see Allah in this life?

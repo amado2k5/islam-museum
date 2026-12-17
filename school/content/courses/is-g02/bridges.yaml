@@ -3,7 +3,7 @@ cards:
 - id: is-g02.bridge.allah
   title: Allah
   minutes: 2
-  idea: Muslims believe in one God. They call Him Allah.
+  idea: Muslims believe in one God, Allah. They worship Him alone.
   question:
     id: allah
     prompt: What do Muslims call God?
@@ -19,25 +19,25 @@ cards:
     hint: Think of the name.
   example: Sami says, "Muslims believe in Allah."
   used_in: Unit 1
-- id: is-g02.bridge.thank
-  title: Saying thank you
+- id: is-g02.bridge.pillars
+  title: Five pillars
   minutes: 2
-  idea: Muslims thank Allah for good things.
+  idea: Muslims have five pillars. Prayer and fasting are two.
   question:
-    id: thank
-    prompt: You get a snack. What can you say?
+    id: pillars
+    prompt: Which is one of the five pillars?
     options:
     - id: a
-      text: Thank you
+      text: Prayer
       correct: true
-      feedback: Yes. Thanks is good.
+      feedback: Yes. Prayer is a pillar.
     - id: b
-      text: Nothing
-      feedback: A thank you is kind.
+      text: Swimming
+      feedback: Swimming is not a pillar.
     unsure: Think of the picture.
-    hint: Think of manners.
-  example: Lina says thank you at lunch.
-  used_in: Units 1 and 8
+    hint: Think of praying.
+  example: You met these pillars before.
+  used_in: Units 4 to 8
 - id: is-g02.bridge.mosque
   title: A mosque
   minutes: 2
@@ -60,19 +60,19 @@ cards:
 - id: is-g02.bridge.day
   title: A day
   minutes: 2
-  idea: A day has morning, midday, evening and night.
+  idea: A day has dawn, midday, afternoon, sunset and night.
   question:
     id: day
-    prompt: When does the sun come up?
+    prompt: Which comes after midday?
     options:
     - id: a
-      text: Morning
+      text: Afternoon
       correct: true
       feedback: Yes.
     - id: b
-      text: Night
-      feedback: Night is dark.
+      text: Dawn
+      feedback: Dawn comes first.
     unsure: Think of the picture.
-    hint: Think of breakfast.
-  example: Omar wakes up in the morning.
+    hint: Think of the sun.
+  example: Omar sees the afternoon shadows.
   used_in: Unit 5

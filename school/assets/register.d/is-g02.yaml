@@ -866,23 +866,6 @@ assets:
     date: '2026-12-16'
     prompt: 'Draw one picture for a young children''s school lesson. Subject: a lower golden sun in the sky above a house casting a long shadow. Style: a flat, friendly children''s-book illustration with soft rounded shapes and clear dark outlines, on a warm cream paper background, in a small palette of teal, golden yellow, sand and dark blue-grey, with gentle even light. The subject is large and centred with empty space around it. Landscape, 3:2. It must not contain: any person, face, hand or body part; any letters, numbers, words, Arabic or other writing, or marks that look like writing; any logo, flag, map, border, frame or watermark; anything frightening. Animals, if any, are drawn simply and naturally, not as cartoon characters. It is a drawing, not a photograph. No prophet, angel or real person. No letters, numbers, writing, logo, flag, map or watermark.'
     checked_by: 'AI (Claude Sonnet 5.5): opened the picture; the thing named is there, no person; no writing, logo or flag.'
-- id: is-g02-sunset
-  kind: illustration
-  file: is-g02-sunset.webp
-  status: original
-  title: Sunset
-  concept: Sunset to name and point to.
-  alt_before: An orange and purple evening sky with the sun half below the hills.
-  text_equivalent:
-  - This is sunset.
-  rights: 'Made for this course with an AI image tool, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
-  provenance: Made with ChatGPT on 2026-12-16 from the prompt recorded here; converted to WebP by tools/picture.mjs.
-  reviewer: 'Pending: a teacher to confirm a child of this grade reads the picture as intended.'
-  generated:
-    tool: ChatGPT image tool
-    date: '2026-12-16'
-    prompt: 'Draw one picture for a young children''s school lesson. Subject: an orange and purple evening sky with the sun half below the hills. Style: a flat, friendly children''s-book illustration with soft rounded shapes and clear dark outlines, on a warm cream paper background, in a small palette of teal, golden yellow, sand and dark blue-grey, with gentle even light. The subject is large and centred with empty space around it. Landscape, 3:2. It must not contain: any person, face, hand or body part; any letters, numbers, words, Arabic or other writing, or marks that look like writing; any logo, flag, map, border, frame or watermark; anything frightening. Animals, if any, are drawn simply and naturally, not as cartoon characters. It is a drawing, not a photograph. No prophet, angel or real person. No letters, numbers, writing, logo, flag, map or watermark.'
-    checked_by: 'AI (Claude Sonnet 5.5): opened the picture; the thing named is there, no person; no writing, logo or flag.'
 - id: is-g02-window-light
   kind: illustration
   file: is-g02-window-light.webp
@@ -1196,16 +1179,69 @@ assets:
     date: '2026-12-16'
     prompt: 'Draw one picture for a young children''s school lesson. Subject: a family of different ages sitting on floor cushions sharing soup and bread in a home at evening. Style: a flat, friendly children''s-book illustration with soft rounded shapes and clear dark outlines, on a warm cream paper background, in a small palette of teal, golden yellow, sand and dark blue-grey, with gentle even light. The subject is large and centred with empty space around it. Landscape, 3:2. People are drawn simply, with friendly, calm faces, fully dressed in ordinary modest everyday clothes; they are part of the scene, not a portrait. It must not contain: any real or recognisable person; any letters, numbers, words, Arabic or other writing, or marks that look like writing; any logo, flag, map, border, frame or watermark; anything frightening. Animals, if any, are drawn simply and naturally, not as cartoon characters. It is a drawing, not a photograph. No prophet, angel or real person. No letters, numbers, writing, logo, flag, map or watermark.'
     checked_by: 'AI (Claude Sonnet 5.5): opened the picture; made-up people in a present-day scene, modestly dressed, nothing else of note; no writing, logo or flag.'
+- id: is-g02-wudu-mouth
+  kind: diagram
+  file: is-g02-wudu-mouth.svg
+  status: original
+  title: 'Step card: mouth and nose'
+  concept: A washing card.
+  alt_before: A card with the words Mouth, nose and water drops.
+  text_equivalent:
+  - The card says Mouth and nose.
+  caption: A drawing made for this course.
+  rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by the writing AI on 2026-12-16.
+  reviewer: 'Pending: a teacher to confirm a child of this grade reads the drawing as intended.'
+- id: is-g02-wudu-head
+  kind: diagram
+  file: is-g02-wudu-head.svg
+  status: original
+  title: 'Step card: head'
+  concept: The head is wiped.
+  alt_before: 'A card with the words Head: wipe and water drops.'
+  text_equivalent:
+  - The card says wipe the head.
+  caption: A drawing made for this course.
+  rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by the writing AI on 2026-12-16.
+  reviewer: 'Pending: a teacher to confirm a child of this grade reads the drawing as intended.'
+- id: is-g02-three-wheel
+  kind: diagram
+  file: is-g02-three-wheel.svg
+  status: original
+  title: A day wheel with gaps
+  concept: Two places are missing.
+  alt_before: A wheel showing Fajr, Dhuhr and Maghrib and two question marks.
+  text_equivalent:
+  - Three places are named.
+  - Two places are empty.
+  caption: A drawing made for this course.
+  rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by the writing AI on 2026-12-16.
+  reviewer: 'Pending: a teacher to confirm a child of this grade reads the drawing as intended.'
+- id: is-g02-sunset
+  kind: diagram
+  file: is-g02-sunset.svg
+  status: original
+  title: After sunset
+  concept: The sky just after the sun has gone.
+  alt_before: An orange and purple sky over dark hills, with no sun showing.
+  text_equivalent:
+  - The sun has gone down.
+  caption: A drawing made for this course.
+  rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by the writing AI on 2026-12-16.
+  reviewer: 'Pending: a teacher to confirm a child of this grade reads the drawing as intended.'
 - id: is-g02-day-wheel
   kind: diagram
   file: is-g02-day-wheel.svg
   status: original
   title: The day wheel
   concept: The five daily prayers placed around one day.
-  alt_before: A circle with five coloured places named Fajr, Dhuhr, Asr, Maghrib and Isha.
+  alt_before: 'A circle with a start arrow at Fajr and five places: Fajr, Dhuhr, Asr, Maghrib and Isha.'
   text_equivalent:
   - There are five places.
-  - Fajr is first, then Dhuhr, Asr, Maghrib and Isha.
+  - Start at Fajr and follow the arrow.
   caption: A drawing made for this course.
   rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
   provenance: Drawn as SVG code by the writing AI on 2026-12-16.
@@ -1214,11 +1250,11 @@ assets:
   kind: diagram
   file: is-g02-wudu-hands.svg
   status: original
-  title: Step card one
-  concept: The first washing card.
-  alt_before: A card with a big one, the word Hands and water drops.
+  title: 'Step card: hands'
+  concept: A washing card.
+  alt_before: A card with the word Hands and water drops.
   text_equivalent:
-  - Card one says Hands.
+  - The card says Hands.
   caption: A drawing made for this course.
   rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
   provenance: Drawn as SVG code by the writing AI on 2026-12-16.
@@ -1227,11 +1263,11 @@ assets:
   kind: diagram
   file: is-g02-wudu-face.svg
   status: original
-  title: Step card two
-  concept: The second washing card.
-  alt_before: A card with a big two, the word Face and water drops.
+  title: 'Step card: face'
+  concept: A washing card.
+  alt_before: A card with the word Face and water drops.
   text_equivalent:
-  - Card two says Face.
+  - The card says Face.
   caption: A drawing made for this course.
   rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
   provenance: Drawn as SVG code by the writing AI on 2026-12-16.
@@ -1240,11 +1276,11 @@ assets:
   kind: diagram
   file: is-g02-wudu-arms.svg
   status: original
-  title: Step card three
-  concept: The third washing card.
-  alt_before: A card with a big three, the word Arms and water drops.
+  title: 'Step card: arms'
+  concept: A washing card.
+  alt_before: A card with the word Arms and water drops.
   text_equivalent:
-  - Card three says Arms.
+  - The card says Arms.
   caption: A drawing made for this course.
   rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
   provenance: Drawn as SVG code by the writing AI on 2026-12-16.
@@ -1253,11 +1289,11 @@ assets:
   kind: diagram
   file: is-g02-wudu-feet.svg
   status: original
-  title: Step card four
-  concept: The fourth washing card.
-  alt_before: A card with a big four, the word Feet and water drops.
+  title: 'Step card: feet'
+  concept: A washing card.
+  alt_before: A card with the word Feet and water drops.
   text_equivalent:
-  - Card four says Feet.
+  - The card says Feet.
   caption: A drawing made for this course.
   rights: 'Original drawing made for this course by AI as SVG code. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
   provenance: Drawn as SVG code by the writing AI on 2026-12-16.

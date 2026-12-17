@@ -25,19 +25,19 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Look at the lantern. What might it mark?
+    prompt: This family hangs a lantern. What are they welcoming?
     options:
     - id: a
-      text: A special time.
+      text: Ramadan
       picture: is-g02-lantern
       correct: true
       feedback: Yes. A special month.
     - id: b
-      text: Only a lamp.
-      picture: is-g02-lamp
-      feedback: It can mark a special time.
+      text: A new school bag
+      picture: is-g02-bag
+      feedback: No. It is a month.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of a month.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -81,7 +81,13 @@ steps:
       He smells warm soup.
 
 
-      The house feels happy.'
+      The house feels happy.
+
+
+      Some families hang a lantern.
+
+
+      Muslims follow months that go with the moon.'
   - type: source
     ref: q:2:185
     teach_heading: What it says
@@ -105,19 +111,16 @@ steps:
     options:
     - id: a
       text: A month.
-      picture: is-g02-calendar
       correct: true
       feedback: Yes. A special month.
     - id: b
       text: A day.
-      picture: is-g02-sun
       feedback: It is longer than a day.
     - id: c
-      text: A food.
-      picture: is-g02-bread
-      feedback: No. It is a month.
+      text: A week.
+      feedback: Ramadan is a month.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of a calendar.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -125,35 +128,29 @@ steps:
     options:
     - id: a
       text: The Qur'an was sent down then.
-      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. The verse says so.
     - id: b
       text: It is when school ends.
-      picture: is-g02-bag
       feedback: That is not why.
     - id: c
       text: It has the most toys.
-      picture: is-g02-toy-box
       feedback: No. It is about the Qur'an.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the verse.
+    hint: Look at each answer slowly.
     retry:
       prompt: A card says "Ramadan". What is it?
       options:
       - id: a
         text: A month Muslims honour.
-        picture: is-g02-calendar
         correct: true
         feedback: Yes.
       - id: b
-        text: A kind of fruit.
-        picture: is-g02-bread
-        feedback: No. It is a month.
+        text: A kind of week.
+        feedback: Ramadan is a month.
       - id: c
-        text: A small toy.
-        picture: is-g02-toy-car
-        feedback: No. It is a month.
+        text: A kind of day.
+        feedback: Ramadan is a month.
 - id: my-work
   title: My work
   minutes: 1

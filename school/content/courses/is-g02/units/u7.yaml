@@ -10,12 +10,12 @@ lessons:
 - is-g02.u7.l27
 - is-g02.u7.l28
 likely_error: Thinking everyone must fast.
-repair: Some people do not fast. Ask a grown-up.
+repair: Children do not have to fast. Some grown-ups are excused.
 summary_points:
 - Ramadan is a month.
-- A thin crescent marks its start.
+- A thin crescent helps mark its start.
 - The Qur'an came down in Ramadan.
-- Some people fast. Some do not.
+- Children do not have to fast.
 key_visual: is-g02-moon-crescent
 handout:
   title: Moon drawing
@@ -52,7 +52,7 @@ investigation:
         - i2
         - i3
       why: Thin, half, full.
-      hint: Start thin.
+      hint: Look at each answer slowly.
   - id: step2
     title: Try it
     minutes: 5
@@ -74,7 +74,7 @@ investigation:
         picture: is-g02-moon-full
         feedback: Round is later.
       unsure: That is fine. Look at the pictures again.
-      hint: Thin.
+      hint: Think about what the lesson said.
   product: A moon strip.
   self_check:
   - I drew three moons.
@@ -95,19 +95,16 @@ checks:
       options:
       - id: a
         text: A month Muslims honour.
-        picture: is-g02-calendar
         correct: true
         feedback: Yes.
       - id: b
         text: A toy.
-        picture: is-g02-toy-car
         feedback: No.
       - id: c
         text: A fruit.
-        picture: is-g02-dates
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Months.
+      hint: Think back to the story.
     - id: is-g02.u7.ca.2
       goal: is-g02.u7.o2
       kind: meaning
@@ -125,7 +122,7 @@ checks:
         picture: is-g02-moon-full
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Thin.
+      hint: Say the story again in your head.
     - id: is-g02.u7.ca.3
       goal: is-g02.u7.o3
       kind: source
@@ -144,25 +141,23 @@ checks:
         picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Holy book.
+      hint: Look at each answer slowly.
     - id: is-g02.u7.ca.4
       goal: is-g02.u7.o4
       kind: apply
-      rationale: Checks say many adults do not eat in daylight.
+      rationale: Checks say that many grown-ups fast, and children do not have to.
       type: choice
       prompt: Grandma reads the Qur'an. What helps?
       options:
       - id: a
         text: Listen quietly.
-        picture: is-g02-closed-quran
         correct: true
         feedback: Yes.
       - id: b
-        text: Bang pots.
-        picture: is-g02-drum
-        feedback: Too loud.
+        text: Talk over her.
+        feedback: Listening is kind.
       unsure: That is fine. Look at the pictures again.
-      hint: Listen.
+      hint: Think about what the lesson said.
     - id: is-g02.u7.ca.5
       goal: transfer
       kind: apply
@@ -172,15 +167,13 @@ checks:
       options:
       - id: a
         text: Be kind, do not judge.
-        picture: is-g02-share-plate
         correct: true
         feedback: Yes.
       - id: b
         text: Say they are bad.
-        picture: is-g02-broken-toy
         feedback: Never.
       unsure: That is fine. Look at the pictures again.
-      hint: Kindness.
+      hint: Think back to the story.
   b:
     id: is-g02.u7.cb
     title: Check B
@@ -194,15 +187,13 @@ checks:
       options:
       - id: a
         text: When the thin moon shows.
-        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: When it rains.
-        picture: is-g02-puddle
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: The moon.
+      hint: Say the story again in your head.
     - id: is-g02.u7.cb.2
       goal: is-g02.u7.o2
       kind: meaning
@@ -211,16 +202,14 @@ checks:
       prompt: What does fasting mean?
       options:
       - id: a
-        text: No food or drink in daylight.
-        picture: is-g02-midday
+        text: No food or drink from dawn to sunset
         correct: true
         feedback: Yes.
       - id: b
         text: No toys all day.
-        picture: is-g02-toy-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Food.
+      hint: Look at each answer slowly.
     - id: is-g02.u7.cb.3
       goal: is-g02.u7.o3
       kind: source
@@ -239,43 +228,39 @@ checks:
         picture: is-g02-kite
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Sky.
+      hint: Think about what the lesson said.
     - id: is-g02.u7.cb.4
       goal: is-g02.u7.o4
       kind: apply
-      rationale: Checks say many adults do not eat in daylight.
+      rationale: Checks say that many grown-ups fast, and children do not have to.
       type: choice
       prompt: What do you do with the Qur'an?
       options:
       - id: a
         text: Treat it with care.
-        picture: is-g02-closed-quran
         correct: true
         feedback: Yes.
       - id: b
-        text: Toss it.
-        picture: is-g02-broken-toy
-        feedback: Never.
+        text: Leave it on the floor.
+        feedback: Treat it with care.
       unsure: That is fine. Look at the pictures again.
-      hint: Care.
+      hint: Think back to the story.
     - id: is-g02.u7.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: Should a child decide alone to fast?
+      prompt: Does a child have to fast?
       options:
       - id: a
-        text: Ask a grown-up first.
-        picture: is-g02-home
+        text: 'No'
         correct: true
-        feedback: Yes.
+        feedback: Yes. Children do not have to.
       - id: b
-        text: Decide alone in secret.
-        picture: is-g02-box
-        feedback: Always ask.
-      unsure: That is fine. Look at the pictures again.
-      hint: Ask.
+        text: Yes, every day
+        feedback: Children do not have to.
+      unsure: That is fine.
+      hint: Think back.
 updated: '2026-12-16'
 review:
   status: draft

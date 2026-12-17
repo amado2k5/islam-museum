@@ -29,15 +29,13 @@ steps:
     options:
     - id: a
       text: Share some with others.
-      picture: is-g02-food-basket
       correct: true
       feedback: Yes. Sharing is giving.
     - id: b
       text: Keep it all hidden.
-      picture: is-g02-box
       feedback: Sharing is kind.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of giving.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -81,7 +79,10 @@ steps:
       "This is for you," says Lina.
 
 
-      It is a small, kind gift.'
+      It is a small, kind gift.
+
+
+      A grown-up makes the gift safe and ready.'
   - type: example
     title: Watch how
     setup: Watch how Lina gives.
@@ -105,19 +106,16 @@ steps:
     options:
     - id: a
       text: Give generously.
-      picture: is-g02-food-basket
       correct: true
       feedback: Yes. He gave more.
     - id: b
       text: Sleep all day.
-      picture: is-g02-bed
       feedback: The report says he gave.
     - id: c
       text: Stay away from all.
-      picture: is-g02-door
       feedback: The report says he gave.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the basket.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -125,35 +123,29 @@ steps:
     options:
     - id: a
       text: Share some food.
-      picture: is-g02-food-basket
       correct: true
       feedback: Yes. That is giving.
     - id: b
       text: Say nothing and hide.
-      picture: is-g02-box
       feedback: Sharing helps.
     - id: c
       text: Go alone to a stranger.
-      picture: is-g02-door
       feedback: Always go with your grown-up.
     unsure: That is fine. Look at the pictures again.
-    hint: Go with a grown-up.
+    hint: Say the story again in your head.
     retry:
-      prompt: You have a small thing. What can you do?
+      prompt: A toy is yours and you want to give it. What helps?
       options:
       - id: a
-        text: Give it kindly.
-        picture: is-g02-present
+        text: Ask a grown-up, then give it.
         correct: true
-        feedback: Yes. Small gifts count.
+        feedback: Yes. Ask first.
       - id: b
-        text: Break it.
-        picture: is-g02-broken-toy
-        feedback: Do not break it.
+        text: Give it away in secret.
+        feedback: Ask first.
       - id: c
-        text: Keep it secret always.
-        picture: is-g02-box
-        feedback: Sharing is good.
+        text: Break it before giving.
+        feedback: Keep it safe.
 - id: my-work
   title: My work
   minutes: 1
@@ -163,6 +155,10 @@ steps:
   - type: safety
     title: Stay safe
     text: Visit a door only with a grown-up.
+  - type: figure
+    asset: is-g02-food-basket
+  - type: figure
+    asset: is-g02-door
 recall:
 - id: is-g02.u8.l30.r1
   q: Who gave generously?

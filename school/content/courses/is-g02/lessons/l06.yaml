@@ -17,6 +17,7 @@ band: 1-2
 terms: []
 sources:
 - q:65:3
+- q:3:159
 steps:
 - id: home
   title: Home
@@ -32,10 +33,10 @@ steps:
       correct: true
       feedback: Yes. Look and trust.
     - id: b
-      text: Sit still and do nothing.
-      feedback: Trusting does not mean stopping.
+      text: Wait and hope only.
+      feedback: She can look and ask too.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the seed story.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -61,9 +62,6 @@ steps:
       He found the glove in his bag.
 
 
-      Omar does not cry for long.
-
-
       He thinks, "Where did I go?"
 
 
@@ -79,7 +77,20 @@ steps:
       Trying is good.
 
 
-      Trusting Allah helps him stay calm.'
+      Trusting Allah helps him stay calm.
+
+
+      Omar feels upset, and that is all right.
+
+
+      He can still trust Allah.
+
+
+      A verse tells to trust Allah after deciding what to do.'
+  - type: source
+    ref: q:3:159
+    teach_heading: What it says
+    teach: This verse tells to make a choice, then trust Allah.
   - type: example
     title: Watch how
     setup: Watch how Omar does it.
@@ -103,19 +114,16 @@ steps:
     items:
     - id: i1
       text: He loses a glove
-      picture: is-g02-glove
     - id: i2
       text: He looks and asks
-      picture: is-g02-door
     - id: i3
       text: He finds it in his bag
-      picture: is-g02-bag
     orders:
     - - i1
       - i2
       - i3
     why: He looked before he found it.
-    hint: Which happened first?
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -129,10 +137,10 @@ steps:
       text: Run into the road.
       feedback: Never do that. Stay with a grown-up.
     - id: c
-      text: Cry and give up.
-      feedback: You can wait calmly.
+      text: Stop looking at once.
+      feedback: Look calmly and ask for help.
     unsure: That is fine. Look at the pictures again.
-    hint: Stay with your grown-up.
+    hint: Say the story again in your head.
     retry:
       prompt: A tower of blocks falls. What helps?
       options:
@@ -141,17 +149,21 @@ steps:
         correct: true
         feedback: Yes. Try again.
       - id: b
-        text: Throw the blocks.
-        feedback: Throwing may hurt.
+        text: Leave the tower fallen.
+        feedback: You can try again.
       - id: c
-        text: Say you are bad.
-        feedback: You are not bad. Try again.
+        text: Give up for good.
+        feedback: You can try again.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Tell a grown-up one thing you will try.
+  - type: figure
+    asset: is-g02-bag
+  - type: figure
+    asset: is-g02-door
 recall:
 - id: is-g02.u2.l6.r1
   q: Does trusting mean doing nothing?

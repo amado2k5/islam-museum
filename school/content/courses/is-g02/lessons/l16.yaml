@@ -17,6 +17,7 @@ band: 1-2
 terms: []
 sources:
 - h:bukhari-159
+- h:bukhari-157
 steps:
 - id: home
   title: Home
@@ -25,19 +26,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Two friends tie shoes two ways. Is that fine?
+    prompt: Two friends draw a house two ways. Is that fine?
     options:
     - id: a
       text: Yes, both can be fine.
-      picture: is-g02-shoes
       correct: true
       feedback: Yes. Some things can differ.
     - id: b
       text: No, one friend is bad.
-      picture: is-g02-shoes
       feedback: Differences are not bad.
     unsure: That is fine. Look at the pictures again.
-    hint: Think kindly.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -81,7 +80,13 @@ steps:
       Muslims can be kind to each other.
 
 
-      Lina still likes her friend.'
+      Lina still likes her friend.
+
+
+      Some wash each part once.
+
+
+      Both are known from Prophet Muhammad.'
   - type: example
     title: Watch how
     setup: Watch how Lina responds.
@@ -94,6 +99,10 @@ steps:
     title: Where this comes from
     text: A grown-up can open the source below.
     source: h:bukhari-159
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-157
 - id: try
   title: Try
   minutes: 2
@@ -105,19 +114,16 @@ steps:
     options:
     - id: a
       text: She asked her grown-up.
-      picture: is-g02-home
       correct: true
       feedback: Yes. That is a good step.
     - id: b
       text: She laughed at her friend.
-      picture: is-g02-drum
       feedback: Laughing would hurt.
     - id: c
       text: She hid the towel.
-      picture: is-g02-towel
       feedback: That is not kind.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the story.
+    hint: Look at each answer slowly.
   - type: choice
     id: own
     evidence: independent
@@ -125,34 +131,28 @@ steps:
     options:
     - id: a
       text: I will ask my grown-up.
-      picture: is-g02-home
       correct: true
       feedback: Yes. Ask and stay kind.
     - id: b
       text: You are wrong and bad.
-      picture: is-g02-broken-toy
       feedback: Do not say that.
     - id: c
       text: I will not play with you.
-      picture: is-g02-toy-box
       feedback: That is unkind.
     unsure: That is fine. Look at the pictures again.
-    hint: Stay kind.
+    hint: Think about what the lesson said.
     retry:
       prompt: A new friend does one step in another order. What helps?
       options:
       - id: a
         text: Be kind and ask your family.
-        picture: is-g02-home
         correct: true
         feedback: Yes. Stay kind.
       - id: b
         text: Tell your friend to stop.
-        picture: is-g02-drum
         feedback: That is not kind.
       - id: c
         text: Grab the jug away.
-        picture: is-g02-water-jug
         feedback: Never grab things.
 - id: my-work
   title: My work
@@ -160,6 +160,10 @@ steps:
   blocks:
   - type: text
     text: Say "We can be kind about small differences."
+  - type: figure
+    asset: is-g02-water-jug
+  - type: figure
+    asset: is-g02-home
 recall:
 - id: is-g02.u4.l16.r1
   q: Can Muslims differ in small ways?

@@ -17,7 +17,7 @@ band: 1-2
 terms:
 - id: faith
   term: faith
-  plain: believing in Allah
+  plain: believing in Allah is at the heart of it
 sources:
 - h:muslim-223
 steps:
@@ -28,19 +28,17 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Look at the clean room. What is good about it?
+    prompt: Look at the clean shelf. What is good about it?
     options:
     - id: a
       text: It is clean and fresh.
-      picture: is-g02-tidy-shelf
       correct: true
       feedback: Yes. Clean things feel fresh.
     - id: b
       text: It is full of litter.
-      picture: is-g02-litter
       feedback: Litter makes a place dirty.
     unsure: That is fine. Look at the pictures again.
-    hint: Look at the shelf.
+    hint: Think back to the story.
 - id: story
   title: Story
   minutes: 2
@@ -51,7 +49,10 @@ steps:
     text: 'Prophet Muhammad cared about clean things.
 
 
-      A report says cleanliness is half of faith.
+      A report says purification is half of faith.
+
+
+      Washing before prayer is one kind.
 
 
       Faith means believing in Allah.
@@ -84,7 +85,13 @@ steps:
       Sami wipes the table with a cloth.
 
 
-      Now the whole family can eat.'
+      Now the whole family can eat.
+
+
+      Muslims also like to be clean.
+
+
+      Getting muddy does not mean less faith.'
   - type: gloss
     term: faith
   - type: example
@@ -109,20 +116,17 @@ steps:
     prompt: What did the report say?
     options:
     - id: a
-      text: Cleanliness is half of faith.
-      picture: is-g02-soap
+      text: Purification is half of faith.
       correct: true
-      feedback: Yes. That is the report.
+      feedback: Yes. The report says that.
     - id: b
-      text: Dirt is half of faith.
-      picture: is-g02-mud-boots
-      feedback: No. It said cleanliness.
+      text: Sleeping is half of faith.
+      feedback: The report speaks of purification.
     - id: c
-      text: Toys are half of faith.
-      picture: is-g02-blocks
-      feedback: No. It said cleanliness.
+      text: Washing toys is half of faith.
+      feedback: The report speaks of purification.
     unsure: That is fine. Look at the pictures again.
-    hint: Think about soap.
+    hint: Say the story again in your head.
   - type: choice
     id: own
     evidence: independent
@@ -130,34 +134,28 @@ steps:
     options:
     - id: a
       text: Wash your hands.
-      picture: is-g02-soap
       correct: true
       feedback: Yes. Clean hands are good.
     - id: b
       text: Wipe them on the curtain.
-      picture: is-g02-towel
       feedback: That makes the curtain sticky.
     - id: c
       text: Leave them sticky.
-      picture: is-g02-bread
       feedback: Washing is better.
     unsure: That is fine. Look at the pictures again.
-    hint: Sticky hands need water.
+    hint: Look at each answer slowly.
     retry:
       prompt: Your boots are muddy. What is good?
       options:
       - id: a
         text: Take them off at the door.
-        picture: is-g02-mud-boots
         correct: true
         feedback: Yes. The floor stays clean.
       - id: b
         text: Walk on the rug.
-        picture: is-g02-rug
         feedback: That makes it muddy.
       - id: c
         text: Put them on the bed.
-        picture: is-g02-bed
         feedback: That makes the bed dirty.
 - id: my-work
   title: My work
@@ -165,10 +163,14 @@ steps:
   blocks:
   - type: text
     text: Tell a grown-up one clean habit.
+  - type: figure
+    asset: is-g02-soap
+  - type: figure
+    asset: is-g02-mud-boots
 recall:
 - id: is-g02.u3.l9.r1
-  q: What is half of faith?
-  a: Cleanliness.
+  q: What is half of faith, in the report?
+  a: Purification.
 - id: is-g02.u3.l9.r2
   q: What did Sami wash?
   a: His hands.

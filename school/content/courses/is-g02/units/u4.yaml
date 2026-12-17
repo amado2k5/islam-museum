@@ -14,7 +14,7 @@ repair: Many Muslims follow this order. Ask a grown-up.
 summary_points:
 - Wudu gets a person ready to pray.
 - Many wash hands first and feet last.
-- Water and a towel help.
+- The head is wiped, not washed.
 - Small details can differ.
 key_visual: is-g02-water-jug
 handout:
@@ -42,12 +42,18 @@ investigation:
         text: Hands
         picture: is-g02-wudu-hands
       - id: i2
+        text: Mouth and nose
+        picture: is-g02-wudu-mouth
+      - id: i3
         text: Face
         picture: is-g02-wudu-face
-      - id: i3
+      - id: i4
         text: Arms
         picture: is-g02-wudu-arms
-      - id: i4
+      - id: i5
+        text: Wipe the head
+        picture: is-g02-wudu-head
+      - id: i6
         text: Feet
         picture: is-g02-wudu-feet
       orders:
@@ -55,7 +61,9 @@ investigation:
         - i2
         - i3
         - i4
-      why: Hands, face, arms, feet.
+        - i5
+        - i6
+      why: Hands, mouth and nose, face, arms, head, feet.
       hint: Hands first.
   - id: step2
     title: Try it
@@ -70,15 +78,13 @@ investigation:
       options:
       - id: a
         text: Clean water.
-        picture: is-g02-water-jug
         correct: true
         feedback: Yes.
       - id: b
-        text: A drum.
-        picture: is-g02-drum
-        feedback: No.
+        text: A coat.
+        feedback: Water makes things wet.
       unsure: That is fine. Look at the pictures again.
-      hint: Wet.
+      hint: Think about what the lesson said.
   product: Four step cards in order.
   self_check:
   - I drew drops.
@@ -99,19 +105,16 @@ checks:
       options:
       - id: a
         text: Wudu.
-        picture: is-g02-water-jug
         correct: true
         feedback: Yes.
       - id: b
         text: A nap.
-        picture: is-g02-bed
         feedback: No.
       - id: c
         text: Lunch.
-        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Water.
+      hint: Think back to the story.
     - id: is-g02.u4.ca.2
       goal: is-g02.u4.o2
       kind: meaning
@@ -133,7 +136,7 @@ checks:
         picture: is-g02-wudu-face
         feedback: Face is early.
       unsure: That is fine. Look at the pictures again.
-      hint: The end of the strip.
+      hint: Say the story again in your head.
     - id: is-g02.u4.ca.3
       goal: is-g02.u4.o3
       kind: source
@@ -144,15 +147,13 @@ checks:
       options:
       - id: a
         text: Water.
-        picture: is-g02-water-jug
         correct: true
         feedback: Yes.
       - id: b
-        text: Sand toys.
-        picture: is-g02-blocks
-        feedback: No.
+        text: Only sand.
+        feedback: Water is used.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of the tumbler.
+      hint: Look at each answer slowly.
     - id: is-g02.u4.ca.4
       goal: is-g02.u4.o4
       kind: apply
@@ -162,15 +163,13 @@ checks:
       options:
       - id: a
         text: Be kind and ask your family.
-        picture: is-g02-home
         correct: true
         feedback: Yes.
       - id: b
         text: Say they are wrong.
-        picture: is-g02-broken-toy
         feedback: Not kind.
       unsure: That is fine. Look at the pictures again.
-      hint: Kind first.
+      hint: Think about what the lesson said.
     - id: is-g02.u4.ca.5
       goal: transfer
       kind: apply
@@ -180,15 +179,13 @@ checks:
       options:
       - id: a
         text: Close it with a grown-up.
-        picture: is-g02-water-tap
         correct: true
         feedback: Yes.
       - id: b
         text: Splash it.
-        picture: is-g02-puddle
         feedback: Saves no water.
       unsure: That is fine. Look at the pictures again.
-      hint: Water is a gift.
+      hint: Think back to the story.
   b:
     id: is-g02.u4.cb
     title: Check B
@@ -210,7 +207,7 @@ checks:
         picture: is-g02-bed
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Before prayer.
+      hint: Say the story again in your head.
     - id: is-g02.u4.cb.2
       goal: is-g02.u4.o2
       kind: meaning
@@ -228,7 +225,7 @@ checks:
         picture: is-g02-wudu-feet
         feedback: Feet are last.
       unsure: That is fine. Look at the pictures again.
-      hint: The start.
+      hint: Look at each answer slowly.
     - id: is-g02.u4.cb.3
       goal: is-g02.u4.o3
       kind: source
@@ -243,11 +240,11 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Riding a boat.
-        picture: is-g02-boat
-        feedback: No.
+        text: Sleeping.
+        picture: is-g02-bed
+        feedback: Uthman washed for prayer.
       unsure: That is fine. Look at the pictures again.
-      hint: Think of the tumbler.
+      hint: Think about what the lesson said.
     - id: is-g02.u4.cb.4
       goal: is-g02.u4.o4
       kind: apply
@@ -257,15 +254,13 @@ checks:
       options:
       - id: a
         text: A towel.
-        picture: is-g02-towel
         correct: true
         feedback: Yes.
       - id: b
-        text: A toy car.
-        picture: is-g02-toy-car
-        feedback: No.
+        text: Only sand.
+        feedback: We use clean water.
       unsure: That is fine. Look at the pictures again.
-      hint: Soft cloth.
+      hint: Think back to the story.
     - id: is-g02.u4.cb.5
       goal: transfer
       kind: apply
@@ -274,16 +269,14 @@ checks:
       prompt: A step is wet. What helps?
       options:
       - id: a
-        text: Walk slowly and tell a grown-up.
-        picture: is-g02-puddle
+        text: Stop before it and tell a grown-up
         correct: true
         feedback: Yes.
       - id: b
-        text: Run and slide.
-        picture: is-g02-shoes
-        feedback: That is not safe.
+        text: Keep walking on it
+        feedback: A wet step can be slippery.
       unsure: That is fine. Look at the pictures again.
-      hint: Be safe.
+      hint: Say the story again in your head.
 updated: '2026-12-16'
 review:
   status: draft

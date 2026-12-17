@@ -3,7 +3,7 @@ number: 6
 slug: unit-6
 title: What prayer is
 question: What is prayer for?
-intro: Prayer is remembering Allah. A quiet clean place helps.
+intro: Salah is a special way to worship Allah. Muslims remember Him in it.
 lessons:
 - is-g02.u6.l21
 - is-g02.u6.l22
@@ -52,7 +52,7 @@ investigation:
         - i2
         - i3
       why: Sweep, move, then mat.
-      hint: Clean first.
+      hint: Look at each answer slowly.
   - id: step2
     title: Try it
     minutes: 5
@@ -74,7 +74,7 @@ investigation:
         picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
-      hint: Quiet.
+      hint: Think about what the lesson said.
   product: A tidy quiet corner.
   self_check:
   - It is clean.
@@ -104,7 +104,7 @@ checks:
         text: Lunch.
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: The verse.
+      hint: Think back to the story.
     - id: is-g02.u6.ca.2
       goal: is-g02.u6.o2
       kind: meaning
@@ -114,19 +114,17 @@ checks:
       options:
       - id: a
         text: Five daily prayers.
-        picture: is-g02-river
         correct: true
         feedback: Yes.
       - id: b
         text: Five toys.
-        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Count five.
+      hint: Say the story again in your head.
     - id: is-g02.u6.ca.3
       goal: is-g02.u6.o3
       kind: source
-      rationale: Checks choose a clean quiet place to pray.
+      rationale: Checks choose a clean, safe place that can help someone pray.
       show: h:bukhari-528
       type: choice
       prompt: What does the report say the person does five times?
@@ -141,7 +139,7 @@ checks:
         picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Water at the door.
+      hint: Look at each answer slowly.
     - id: is-g02.u6.ca.4
       goal: is-g02.u6.o4
       kind: apply
@@ -151,15 +149,13 @@ checks:
       options:
       - id: a
         text: Clean and quiet.
-        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Muddy and loud.
-        picture: is-g02-mud-boots
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Two words.
+      hint: Think about what the lesson said.
     - id: is-g02.u6.ca.5
       goal: transfer
       kind: apply
@@ -177,7 +173,7 @@ checks:
         picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
-      hint: Quiet.
+      hint: Think back to the story.
   b:
     id: is-g02.u6.cb
     title: Check B
@@ -194,10 +190,10 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Winning games.
-        feedback: No.
+        text: Getting presents.
+        feedback: Prayer is remembering Allah.
       unsure: That is fine. Look at the pictures again.
-      hint: Remember.
+      hint: Say the story again in your head.
     - id: is-g02.u6.cb.2
       goal: is-g02.u6.o2
       kind: meaning
@@ -207,19 +203,17 @@ checks:
       options:
       - id: a
         text: By the door.
-        picture: is-g02-river
         correct: true
         feedback: Yes.
       - id: b
         text: In a box.
-        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Picture it.
+      hint: Look at each answer slowly.
     - id: is-g02.u6.cb.3
       goal: is-g02.u6.o3
       kind: source
-      rationale: Checks choose a clean quiet place to pray.
+      rationale: Checks choose a clean, safe place that can help someone pray.
       show: q:20:14
       type: choice
       prompt: This verse tells Musa to do what?
@@ -232,7 +226,7 @@ checks:
         text: Build a boat.
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Remember Me.
+      hint: Think about what the lesson said.
     - id: is-g02.u6.cb.4
       goal: is-g02.u6.o4
       kind: apply
@@ -242,15 +236,13 @@ checks:
       options:
       - id: a
         text: Clean them.
-        picture: is-g02-broom
         correct: true
         feedback: Yes.
       - id: b
         text: Cover them.
-        picture: is-g02-prayer-mat
         feedback: Clean first.
       unsure: That is fine. Look at the pictures again.
-      hint: Clean.
+      hint: Think back to the story.
     - id: is-g02.u6.cb.5
       goal: transfer
       kind: apply
@@ -260,15 +252,13 @@ checks:
       options:
       - id: a
         text: Wait, then show it.
-        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Tug her sleeve.
-        picture: is-g02-broken-toy
         feedback: Wait.
       unsure: That is fine. Look at the pictures again.
-      hint: Be patient.
+      hint: Say the story again in your head.
 updated: '2026-12-16'
 review:
   status: draft

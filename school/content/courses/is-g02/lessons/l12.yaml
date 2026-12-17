@@ -37,7 +37,7 @@ steps:
       picture: is-g02-bread
       feedback: Wash your hands first.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of germs.
+    hint: Say the story again in your head.
 - id: story
   title: Story
   minutes: 2
@@ -57,7 +57,7 @@ steps:
       Clean hands keep food clean.
 
 
-      So family and friends stay well.
+      This helps keep people well.
 
 
       That is a kind thing to do.
@@ -78,10 +78,10 @@ steps:
       He rubs soap between his fingers.
 
 
-      He counts to ten while washing.
+      Then he sits down to eat.
 
 
-      Then he sits down to eat.'
+      He counts slowly to twenty as he rubs.'
   - type: example
     title: Watch how
     setup: Watch how to wash.
@@ -107,19 +107,16 @@ steps:
     items:
     - id: i1
       text: Wet your hands
-      picture: is-g02-water-tap
     - id: i2
       text: Rub with soap
-      picture: is-g02-soap
     - id: i3
       text: Rinse and dry
-      picture: is-g02-towel
     orders:
     - - i1
       - i2
       - i3
     why: Water, then soap, then rinse and dry.
-    hint: Which comes first?
+    hint: Look at each answer slowly.
   - type: choice
     id: own
     evidence: independent
@@ -127,34 +124,28 @@ steps:
     options:
     - id: a
       text: Wash your hands first.
-      picture: is-g02-soap
       correct: true
       feedback: Yes. That keeps food clean.
     - id: b
       text: Eat at once.
-      picture: is-g02-bread
       feedback: Wash first.
     - id: c
       text: Wipe hands on your shirt.
-      picture: is-g02-muddy-shirt
       feedback: Water and soap work better.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of food.
+    hint: Think about what the lesson said.
     retry:
       prompt: You sneezed into your hand. What helps?
       options:
       - id: a
         text: Wash your hands.
-        picture: is-g02-soap
         correct: true
         feedback: Yes. It protects others.
       - id: b
         text: Touch the bread.
-        picture: is-g02-bread
         feedback: Germs go on the bread.
       - id: c
         text: Shake hands at once.
-        picture: is-g02-door
         feedback: Wash first.
 - id: my-work
   title: My work

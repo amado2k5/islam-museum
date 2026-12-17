@@ -58,7 +58,7 @@ investigation:
         category: thing
         feedback: Yes.
         picture: is-g02-bread
-      hint: Can you hold it?
+      hint: Look at each answer slowly.
   - id: step2
     title: Try it
     minutes: 5
@@ -72,15 +72,13 @@ investigation:
       options:
       - id: a
         text: Go with a grown-up.
-        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Go alone.
-        picture: is-g02-shoes
         feedback: Always together.
       unsure: That is fine. Look at the pictures again.
-      hint: Safety.
+      hint: Think about what the lesson said.
   product: A kind basket.
   self_check:
   - I chose a gift.
@@ -109,7 +107,7 @@ checks:
         picture: is-g02-midday
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Evening.
+      hint: Think back to the story.
     - id: is-g02.u8.ca.2
       goal: is-g02.u8.o2
       kind: meaning
@@ -119,15 +117,13 @@ checks:
       options:
       - id: a
         text: Helping to tidy.
-        picture: is-g02-toy-box
         correct: true
         feedback: Yes.
       - id: b
         text: Hiding food.
-        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Help.
+      hint: Say the story again in your head.
     - id: is-g02.u8.ca.3
       goal: is-g02.u8.o3
       kind: source
@@ -138,15 +134,13 @@ checks:
       options:
       - id: a
         text: Gave more.
-        picture: is-g02-food-basket
         correct: true
         feedback: Yes.
       - id: b
         text: Slept more.
-        picture: is-g02-bed
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Generous.
+      hint: Look at each answer slowly.
     - id: is-g02.u8.ca.4
       goal: is-g02.u8.o4
       kind: apply
@@ -156,15 +150,13 @@ checks:
       options:
       - id: a
         text: Yes, with time or help.
-        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: No.
-        picture: is-g02-box
         feedback: You can.
       unsure: That is fine. Look at the pictures again.
-      hint: Help.
+      hint: Think about what the lesson said.
     - id: is-g02.u8.ca.5
       goal: transfer
       kind: apply
@@ -174,15 +166,13 @@ checks:
       options:
       - id: a
         text: A kind word.
-        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
-        text: A mean joke.
-        picture: is-g02-drum
-        feedback: No.
+        text: A mean word.
+        feedback: Kind words help.
       unsure: That is fine. Look at the pictures again.
-      hint: Words.
+      hint: Think back to the story.
   b:
     id: is-g02.u8.cb
     title: Check B
@@ -196,15 +186,13 @@ checks:
       options:
       - id: a
         text: Dates and water.
-        picture: is-g02-dates
         correct: true
         feedback: Yes.
       - id: b
-        text: Mud.
-        picture: is-g02-mud-boots
-        feedback: No.
+        text: Only toys.
+        feedback: Many families eat dates and water.
       unsure: That is fine. Look at the pictures again.
-      hint: Sweet fruit.
+      hint: Say the story again in your head.
     - id: is-g02.u8.cb.2
       goal: is-g02.u8.o2
       kind: meaning
@@ -222,7 +210,7 @@ checks:
         picture: is-g02-night
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Morning.
+      hint: Look at each answer slowly.
     - id: is-g02.u8.cb.3
       goal: is-g02.u8.o3
       kind: source
@@ -233,15 +221,13 @@ checks:
       options:
       - id: a
         text: Break their fast.
-        picture: is-g02-meal
         correct: true
         feedback: Yes.
       - id: b
         text: Hide the plate.
-        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Food.
+      hint: Think about what the lesson said.
     - id: is-g02.u8.cb.4
       goal: is-g02.u8.o4
       kind: apply
@@ -251,15 +237,13 @@ checks:
       options:
       - id: a
         text: Passing a plate.
-        picture: is-g02-share-plate
         correct: true
         feedback: Yes.
       - id: b
         text: Grabbing all.
-        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
-      hint: Pass.
+      hint: Think back to the story.
     - id: is-g02.u8.cb.5
       goal: transfer
       kind: apply
@@ -269,15 +253,13 @@ checks:
       options:
       - id: a
         text: To a door with a grown-up.
-        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Alone to a stranger.
-        picture: is-g02-shoes
         feedback: Never alone.
       unsure: That is fine. Look at the pictures again.
-      hint: With a grown-up.
+      hint: Say the story again in your head.
 updated: '2026-12-16'
 review:
   status: draft

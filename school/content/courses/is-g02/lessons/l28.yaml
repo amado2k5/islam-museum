@@ -6,7 +6,7 @@ title: What fasting means
 question: What does fasting mean?
 outcome:
   id: is-g02.u7.o4
-  can: say many adults do not eat in daylight
+  can: say that many grown-ups fast, and children do not have to
 minutes: 6
 updated: '2026-12-16'
 review:
@@ -20,6 +20,7 @@ terms:
   plain: not eating or drinking for a time
 sources:
 - q:2:185
+- h:abudawud-4398
 steps:
 - id: home
   title: Home
@@ -31,15 +32,15 @@ steps:
     prompt: When do we usually eat lunch?
     options:
     - id: a
-      text: In the daytime.
+      text: In the daytime
       picture: is-g02-midday
       correct: true
-      feedback: Yes. In daylight.
+      feedback: Yes.
     - id: b
-      text: Only at night.
+      text: Only at night
       picture: is-g02-night
-      feedback: Lunch is in daytime.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Lunch is in the day.
+    unsure: That is fine.
     hint: Think of lunch.
 - id: story
   title: Story
@@ -48,49 +49,34 @@ steps:
   - type: figure
     asset: is-g02-midday
   - type: story
-    text: 'Many adult Muslims fast in Ramadan.
+    text: 'Many grown-up Muslims fast in Ramadan.
 
 
-      Fasting means no food or drink in daylight.
+      They do not eat or drink from dawn until sunset.
 
 
-      At sunset they eat.
+      Children do not have to fast.
 
 
-      Some people do not fast.
+      Some grown-ups who are sick or travelling are excused.
 
 
-      A grown-up will tell you about your family.
+      Sami eats his lunch as usual.
 
 
-      Kindness matters for everyone.
+      His aunt is fasting today.
 
 
-      Sami sees his aunt at lunch.
+      They are kind to each other.
 
 
-      She is not eating today.
+      At sunset she will eat.
 
 
-      She is fasting, she says.
+      Kindness matters in Ramadan.
 
 
-      Her cup waits for sunset.
-
-
-      Sami eats his own lunch kindly.
-
-
-      He does not wave his food.
-
-
-      Later they eat together.
-
-
-      His aunt smiles and thanks him.
-
-
-      Kindness matters for everyone.'
+      Grown-ups can explain more.'
   - type: source
     ref: q:2:185
     teach_heading: What it says
@@ -105,6 +91,10 @@ steps:
       text: No food in daylight.
     - label: Evening
       text: Then eat at sunset.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:abudawud-4398
 - id: try
   title: Try
   minutes: 2
@@ -112,59 +102,50 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: When do many adults eat in Ramadan?
+    prompt: When does the aunt finish her fast?
     options:
     - id: a
-      text: After the sun sets.
+      text: After sunset
       picture: is-g02-sunset
       correct: true
-      feedback: Yes. In the evening.
+      feedback: Yes.
     - id: b
-      text: Only at midday.
+      text: At midday
       picture: is-g02-midday
-      feedback: Not in daylight.
+      feedback: Not yet then.
     - id: c
-      text: Never at all.
-      picture: is-g02-bed
-      feedback: They eat in the evening.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think of sunset.
+      text: At dawn
+      picture: is-g02-dawn
+      feedback: The fast starts then.
+    unsure: That is fine.
+    hint: Think back.
   - type: choice
     id: own
     evidence: independent
-    prompt: A friend does not fast. What is kind?
+    prompt: A grown-up cannot fast because they are ill. What is kind?
     options:
     - id: a
-      text: Be kind and do not judge.
-      picture: is-g02-share-plate
+      text: Be kind and do not judge
       correct: true
-      feedback: Yes. Kindness.
+      feedback: Yes.
     - id: b
-      text: Say they are bad.
-      picture: is-g02-share-plate
-      feedback: Never say that.
-    - id: c
-      text: Take their food.
-      picture: is-g02-bread
-      feedback: That is not kind.
-    unsure: That is fine. Look at the pictures again.
-    hint: Stay kind.
+      text: Say they are doing wrong
+      feedback: Some people are excused.
+    unsure: That is fine.
+    hint: Think back.
     retry:
-      prompt: A grandpa fasts today. What can you do?
+      prompt: A friend your age eats lunch. What do you think?
       options:
       - id: a
-        text: Help set the table for later.
-        picture: is-g02-table
+        text: That is normal and fine.
         correct: true
-        feedback: Yes. Helping is kind.
+        feedback: Yes. Children do not have to fast.
       - id: b
-        text: Wave food at him.
-        picture: is-g02-bread
-        feedback: That is unkind.
+        text: They should stop eating.
+        feedback: Children do not have to fast.
       - id: c
-        text: Hide his plate.
-        picture: is-g02-share-plate
-        feedback: That is not helpful.
+        text: Tell them off.
+        feedback: Be kind.
 - id: my-work
   title: My work
   minutes: 1
@@ -173,11 +154,11 @@ steps:
     text: Say "Some people fast. Some do not."
 recall:
 - id: is-g02.u7.l28.r1
-  q: What does fasting mean?
-  a: No food or drink in daylight.
+  q: Do children have to fast?
+  a: No.
 - id: is-g02.u7.l28.r2
-  q: Does everyone fast?
-  a: No. Some do not.
+  q: When do fasting adults eat?
+  a: After sunset.
 paper:
   title: Sunset meal
   text: Draw a table and a low sun.

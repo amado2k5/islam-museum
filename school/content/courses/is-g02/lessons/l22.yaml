@@ -29,15 +29,13 @@ steps:
     options:
     - id: a
       text: Clean and fresh.
-      picture: is-g02-river
       correct: true
       feedback: Yes. Fresh.
     - id: b
       text: Muddy.
-      picture: is-g02-mud-boots
       feedback: Water cleans us.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of a bath.
+    hint: Think about what the lesson said.
 - id: story
   title: Story
   minutes: 2
@@ -45,10 +43,10 @@ steps:
   - type: figure
     asset: is-g02-river
   - type: story
-    text: 'Prophet Muhammad told a picture story.
+    text: 'Prophet Muhammad asked people to imagine a river.
 
 
-      A river runs by a door.
+      It runs by a door.
 
 
       Someone washes there five times a day.
@@ -57,31 +55,19 @@ steps:
       Would any dirt stay? No.
 
 
-      The five prayers are like that.
+      The five daily prayers are like that.
 
 
-      Allah washes away wrong things.
+      Allah forgives wrong things through them.
 
 
-      Think of muddy feet by a river.
+      If we hurt someone, we still put it right.
 
 
-      Splash, the mud goes away.
+      Think of a clear, bright river.
 
 
-      Do it again and again.
-
-
-      Soon nothing muddy is left.
-
-
-      The five prayers are like that.
-
-
-      It is a picture to help us.
-
-
-      Allah forgives, and that is good news.'
+      Each wash leaves a person clean.'
   - type: example
     title: Watch how
     setup: Watch how the picture works.
@@ -105,19 +91,16 @@ steps:
     options:
     - id: a
       text: Five times a day.
-      picture: is-g02-river
       correct: true
       feedback: Yes. Five.
     - id: b
       text: Once a year.
-      picture: is-g02-calendar
       feedback: No. Five each day.
     - id: c
       text: Never.
-      picture: is-g02-mud-boots
       feedback: The story says five times.
     unsure: That is fine. Look at the pictures again.
-    hint: Think of the five prayers.
+    hint: Think back to the story.
   - type: choice
     id: own
     evidence: independent
@@ -125,34 +108,28 @@ steps:
     options:
     - id: a
       text: The five daily prayers.
-      picture: is-g02-day-wheel
       correct: true
       feedback: Yes. The report compares them.
     - id: b
       text: Five meals.
-      picture: is-g02-bread
       feedback: No. It is about prayer.
     - id: c
       text: Five toys.
-      picture: is-g02-toy-box
       feedback: No. It is about prayer.
     unsure: That is fine. Look at the pictures again.
-    hint: Count to five.
+    hint: Say the story again in your head.
     retry:
       prompt: A child says, "Prayer is like a river." What do they mean?
       options:
       - id: a
         text: It helps wrong things go.
-        picture: is-g02-river
         correct: true
         feedback: Yes. Like clean water.
       - id: b
         text: Prayer is wet.
-        picture: is-g02-puddle
         feedback: It is a picture, not real water.
       - id: c
         text: We swim in prayer.
-        picture: is-g02-river
         feedback: No. It is a picture.
 - id: my-work
   title: My work
@@ -162,7 +139,11 @@ steps:
     text: Tell the river story in your words.
   - type: safety
     title: Stay safe
-    text: Never play in rivers without a grown-up.
+    text: This is only a word picture. Never go into a river to copy it.
+  - type: figure
+    asset: is-g02-door
+  - type: figure
+    asset: is-g02-mud-boots
 recall:
 - id: is-g02.u6.l22.r1
   q: What is by the door in the story?
@@ -173,4 +154,4 @@ recall:
 paper:
   title: River and door
   text: Draw a door beside a river.
-adult_note: Say it is a teaching picture, not a real river to wash in.
+adult_note: Say it is a teaching picture, not a river to wash in.
