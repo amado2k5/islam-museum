@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: حصار الزعاتشة سنة 1849م بين الجيش الفرنسي وحامية الزعاطشة; حصار سيفاستوبول سنة 1854م بين قوات عبد المجيد الأول وحامية سيفاستوبول; حصار قارص سنة 1855م بين قوات عبد المجيد الأول وحامية قارص; حصار بلفن سنة 1877م بين قوات عبد الحميد الثاني وحامية بلفن. Record regions for geographic spread: maghreb, anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

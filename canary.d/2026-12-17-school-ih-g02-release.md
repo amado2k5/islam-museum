@@ -1,2 +1,0 @@
-### Added
-- Islam Museum School: Islamic History for Grade 2, "From Makkah to Madinah", released in the repository: 32 short lessons in 8 units with pictures and sketch maps, for children of about seven or eight reading with a grown-up. Written and reviewed by AI (ChatGPT and Gemini); no teacher or scholar has reviewed it and no child has tried it. It goes live at the founder's next school deploy.
