@@ -1,0 +1,185 @@
+id: is-g05.u6.l24
+unit: is-g05.u6
+number: 24
+slug: food-they-loved
+title: Food they shared
+question: Why did the people in these verses feed others?
+outcome:
+  id: is-g05.u6.o24
+  can: restate what verses 76:8 and 76:9 say about feeding people and why
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+- id: orphan
+  term: orphan
+  plain: a child who has lost a parent
+- id: prisoner
+  term: prisoner
+  plain: a person who is held and not free to leave
+- id: reward
+  term: reward
+  plain: something given back for what you did
+sources:
+- q:76:8-9
+steps:
+- id: open
+  title: Soup and a knock
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Maryam and her dad have made warm soup. There is plenty for everyone. A neighbour comes to the door, tired and hungry.
+
+      Maryam looks at her dad. She has an idea.
+  - type: figure
+    asset: is-g05-pic-warm-bowls
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might someone share food they like?
+    options:
+    - id: god
+      text: To do good for Allah, without asking anything back.
+      correct: true
+      feedback: That is where the lesson is going. Read what the verses say.
+    - id: thanks
+      text: To make sure the guest thanks them many times.
+      feedback: Look at what the verses say about thanks.
+    - id: waste
+      text: Because the food will soon go bad.
+      feedback: The soup is fresh and good. Sharing is not about getting rid of it.
+    unsure: What might a kind person hope for?
+    hint: Think about why someone would give something good.
+- id: read
+  title: Read two verses
+  minutes: 3
+  blocks:
+  - type: text
+    text: "In plain words: some people feed others to please Allah. They ask for nothing back from them."
+  - type: source
+    ref: q:76:8-9
+    teach: These verses describe people who feed someone needy, an orphan and a prisoner, for love of Allah. Needy wretch means a poor person in need. They feed only for the sake of Allah. They want no reward or thanks from the people they feed.
+    applies: The verses do not tell you to go hungry. A kind gift does not mean missing food you need.
+  - type: gloss
+    term: orphan
+  - type: gloss
+    term: prisoner
+  - type: gloss
+    term: reward
+  - type: text
+    text: |-
+      The English here says they fed others for love of Him, that is, Allah. Some readers also understand that they gave food they themselves loved. Either way, the giving was not for praise.
+
+      The people in the verses did not ask to be paid back. A gift like that can be small. It still needs care, so ask a grown-up before sharing food.
+
+      The verses name people who may find it hard to get a meal. A kind family can notice who might be left out. Noticing is a good first step.
+  - type: figure
+    asset: is-g05-u6-three-fed
+  - type: example
+    title: A worked example
+    setup: A made-up family plans to share a meal.
+    moves:
+    - label: Who
+      text: A neighbour who has had a hard week.
+    - label: What
+      text: A dish that the family likes.
+    - label: Why
+      text: For the sake of Allah, not to be praised.
+- id: try
+  title: Match the reason
+  minutes: 3
+  blocks:
+  - type: sort
+    id: reasons
+    evidence: guided
+    prompt: Which reasons fit the verses?
+    categories:
+    - id: fit
+      label: Fits the verses
+    - id: not
+      label: Does not fit
+    items:
+    - id: r1
+      text: '"I feed you for the sake of Allah."'
+      category: fit
+      feedback: That matches what the verses say.
+    - id: r2
+      text: '"I feed you so you will praise me."'
+      category: not
+      feedback: The verses say they wish for no thanks from those they feed.
+    - id: r3
+      text: '"I want nothing back."'
+      category: fit
+      feedback: The verses say no reward is wished for.
+    - id: r4
+      text: '"I feed you so you must feed me next time."'
+      category: not
+      feedback: That asks for something back.
+    - id: r5
+      text: '"I feed you because I hope to please Allah."'
+      category: fit
+      feedback: The verses say they feed for the sake of Allah.
+    after: Giving like this asks for nothing back.
+    hint: Ask whether the reason asks for something back.
+  - type: choice
+    id: card
+    evidence: guided
+    prompt: Reason card. Why did the people in the verses feed others?
+    options:
+    - id: sake
+      text: For the sake of Allah, wishing for no reward or thanks from those fed.
+      correct: true
+      feedback: Yes. That is what the verses say.
+    - id: fame
+      text: So everyone would talk about them.
+      feedback: The verses say they wished for no thanks.
+    - id: trade
+      text: So they could get bigger food later.
+      feedback: The verses say they wished for no reward.
+    unsure: Read verse nine once more.
+    hint: Look for what they did not wish for.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Noor shares some of her favourite dates with a new neighbour. Which words fit the verses best?
+    options:
+    - id: kind
+      text: '"Please enjoy them. I do not want anything back."'
+      correct: true
+      feedback: Yes. She gives without asking for anything back.
+    - id: remember
+      text: '"Remember I gave you these when you have something."'
+      feedback: That asks to be paid back.
+    - id: tell
+      text: '"Tell everyone that I shared my favourite ones."'
+      feedback: That is wishing for praise.
+    unsure: Which words ask for nothing in return?
+    hint: Think about thanks and reward.
+    retry:
+      prompt: Another one. Omar shares an extra bowl of soup with a hungry guest. Which thought fits the verses?
+      options:
+      - id: god
+        text: I give this for Allah, not for praise.
+        correct: true
+        feedback: Yes. That matches the verses.
+      - id: debt
+        text: Now he owes me two bowls.
+        feedback: The verses say no reward is wished for.
+      - id: show
+        text: I hope my friends will see how kind I am.
+        feedback: The verses say no thanks is wished for.
+recall:
+- id: is-g05.u6.l24.r1
+  q: Which three people do the verses name as fed?
+  a: Someone needy, an orphan and a prisoner.
+- id: is-g05.u6.l24.r2
+  q: What did the givers not wish for?
+  a: No reward and no thanks from the people they fed.
+paper:
+  title: A sharing plan
+  text: Draw three bowls. Under each one write who might be fed in a made-up story. Beside them write one reason that asks for nothing back. Talk with a grown-up you trust before you share food.

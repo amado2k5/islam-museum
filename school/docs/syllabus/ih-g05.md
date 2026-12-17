@@ -10,7 +10,8 @@ No teacher or scholar has reviewed it and no child has tried the lessons.
 **Who it is for:** a child of ten or eleven who reads alone. Lessons take 8 to 12 minutes, with 200 to 340 core
 words, no sentence over 20 words, at most 3 new terms, and at least two pictures each.
 
-**Retrieval from Grade 4:** the first caliphs, consultation and new towns.
+**Retrieval from Grade 4:** the first four caliphs, consultation, how the Qur'an was gathered, the Hijrah year and why
+new towns were built.
 
 **Not pre-empted:** Grade 6 (released) covers late antique Arabia, the Hijrah, Madinah, treaties and early
 succession. Grade 7 (released) covers Umayyad regions, Abbasid networks and al-Andalus in depth. This course tells
@@ -57,7 +58,7 @@ and say when they are approximate. Real buildings are never drawn from imaginati
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 9 | What makes a town into a city? | Sort what a city needs | museum records |
-| 10 | What were Kufa and Basra? | Say they grew from new towns | museum records |
+| 10 | How did new towns grow into big cities? | Restate one Grade 4 idea, then follow one town growing | museum records |
 | 11 | How does water reach a city? | Follow water from river to house | museum records |
 | 12 | What happens in a market? | Say how goods and news meet | museum records |
 

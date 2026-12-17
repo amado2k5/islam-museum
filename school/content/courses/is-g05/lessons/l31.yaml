@@ -1,0 +1,144 @@
+id: is-g05.u8.l31
+unit: is-g05.u8
+number: 31
+slug: keeping-a-shared-rule
+title: Keeping the rule
+question: How do you keep a shared rule?
+outcome:
+  id: is-g05.u8.o31
+  can: plan a way to check a shared rule and change it kindly
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: witness, term: witness, plain: "a person who tells the truth about what they know" }
+  - { id: check, term: check, plain: "to look again and see if something is working" }
+sources: ["q:5:8"]
+
+steps:
+  - id: open
+    title: The shelf of games
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class agreed: each table may borrow one game a week. Now one table has had the same game for two weeks. Another table is waiting.
+      - type: text
+        text: |
+          Was the rule forgotten? Did someone miss a day? Nobody knows yet. A rule needs care after it is made. Someone has to look at it again.
+      - type: figure
+        asset: is-g05-u8-game-shelf
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help the class most?
+        options:
+          - { id: look, text: "Look at the rule together and see what happened.", correct: true, feedback: "Yes. Checking comes before changing." }
+          - { id: hide, text: Hide the games so nobody can borrow them., feedback: "Then nobody gets a turn. Think about the rule itself." }
+          - { id: blame, text: Say the first table is always unfair., feedback: "You do not know why the game stayed. Look first." }
+        unsure: Do you know why the game is still there?
+        hint: Think about what you need to find out before changing anything.
+
+  - id: read
+    title: Read about justice
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Here is the verse in plain words. Stand firm for Allah and be fair witnesses. Even strong dislike must not make you unfair.
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse says being just is closer to your duty to Allah. Allah knows what you do.
+        applies: |
+          A game shelf is small. The idea still fits: judge the rule fairly, even with people you do not get on with.
+      - type: gloss
+        term: witness
+      - type: gloss
+        term: check
+      - type: text
+        text: |
+          A shared rule lasts when people *check* it. Pick a day to look. Ask: Is the rule being followed? Is it fair to each? If not, change it together, in kind words. Use the same fair standard for friends and others.
+      - type: figure
+        asset: is-g05-u8-check-loop
+      - type: example
+        title: A worked example
+        setup: "A rule says each person waters the class plant one day."
+        moves:
+          - { label: Check, text: "On Friday the soil is dry. Wednesday has no tick." }
+          - { label: Ask, text: "Wednesday's helper says they were away." }
+          - { label: Change, text: "Add a backup helper for days when someone is away." }
+      - type: safety
+        title: If someone is hurt
+        text: |
+          If a sharing quarrel turns into someone being hurt or frightened, tell a grown-up you trust straight away.
+
+  - id: try
+    title: Order the plan
+    minutes: 3
+    blocks:
+      - type: order
+        id: plan
+        evidence: guided
+        prompt: Put the plan for the game shelf in order.
+        items:
+          - { id: agree, text: Agree the rule together. }
+          - { id: try, text: Try the rule for a while. }
+          - { id: check, text: Check if it is working for each table. }
+          - { id: change, text: "Change what does not work, kindly." }
+        orders:
+          - [agree, try, check, change]
+        why: "A rule is agreed, then tried. Only then can you check it and change it."
+        hint: You cannot check a rule before anyone has used it.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: "Table three keeps a game too long. They are your close friends. What is a fair check?"
+        options:
+          - { id: same, text: Check them the same way as any other table., correct: true, feedback: "Yes. Fairness does not change with friends." }
+          - { id: skip, text: "Skip them, because they are friends.", feedback: "Then the rule is not the same for everyone." }
+          - { id: strict, text: Check them harder to show you are not on their side., feedback: "Being harder on friends is not fair either." }
+        unsure: Would the rule be the same for a table you do not know?
+        hint: The verse asks for justice toward people you like less too.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: bikes
+        evidence: independent
+        prompt: "A group shares two easels with turns of five minutes. Some turns run long. What is a good next step?"
+        options:
+          - { id: timer, text: "Check together with a timer, then adjust the rule if needed.", correct: true, feedback: "Yes. It checks first and then changes together." }
+          - { id: ban, text: Stop all turns for good., feedback: "Then nobody gets a turn, and nothing is checked." }
+          - { id: one, text: One person decides secretly who paints., feedback: "A shared rule works best when people can see it." }
+        reason:
+          prompt: Why is that step a good one?
+          options:
+            - { id: fair, text: Everyone can see the problem and help fix it., correct: true, feedback: "Yes. It is fair and calm." }
+            - { id: loud, text: The loudest child gets their way., feedback: "Loudness is not a reason." }
+            - { id: same, text: It keeps the rule exactly as before forever., feedback: "A rule can change when it does not work." }
+        unsure: What would show you how long each turn really was?
+        hint: Think of checking first, then changing together.
+        retry:
+          prompt: "A new one. A reading corner rule says two at a time. Today four squeeze in. What is a good step?"
+          options:
+            - { id: talk, text: "Talk about the rule together and see why four came.", correct: true, feedback: "Yes. You learn the reason, then decide." }
+            - { id: shout, text: Shout at the two who came last., feedback: "Harsh words do not help anyone share." }
+            - { id: drop, text: Forget the rule without telling anyone., feedback: "Others may still expect it. Talk about it openly." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "Write your check on paper. Say when you will look and what you will ask."
+        criteria:
+          - My plan has a day or time to check.
+          - My plan includes a kind way to change.
+
+recall:
+  - { id: is-g05.u8.l31.r1, q: "What does verse 5:8 ask when you dislike some people?", a: "That you still deal justly with them." }
+  - { id: is-g05.u8.l31.r2, q: How do you keep a shared rule fair?, a: "Check it, and change it together and kindly when it does not work." }
+
+paper:
+  title: On paper
+  text: |
+    Draw a circle with four arrows. Write agree, try, check and change on it. Choose a day to check a pretend rule. Write it beside the circle.
