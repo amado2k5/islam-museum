@@ -308,3 +308,4 @@ warning, which is the course's own reading. Next: `ih-g05`.
 ## Grade 4, ar-g04 released, 17 December 2026
 
 - `ar-g04` **released in the repository** on its AI review; `reviews/ar-g04/`, `docs/evidence/2026-12-16/checks-ar-g04.md`. All five Grade 4 courses are now released.
+- Grade 2, 17 December 2026: pictures added so that every lesson of the Grade 2 courses has at least three different ones (`is-g02` one lesson, `hd-g02` 24, `ih-g02` 21; 13 new drawings, the rest shown again). Made after the two reviews: ChatGPT and Gemini did not see these additions.
