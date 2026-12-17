@@ -557,3 +557,4 @@ No person has checked any of these.
 3. 113:4 is now shown whole with Pickthall's words; whether a 7 year old should see that English line, and what an adult should say, for a scholar and a teacher.
 4. The safety lines, for a safeguarding reader.
 - `qr-g04` after review: the tajwid wording about sukun and shaddah (no reciter has checked it); the tribe, birth and Kaaba notes in unit 5; whether taming is explained well.
+- `ar-g04` after review: every Arabic word, vowel mark and grammar note (no Arabic teacher has checked them); the rule that some feminine words lack the round ta; how sentences are spoken when a speaker stops.

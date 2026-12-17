@@ -58,21 +58,21 @@ cards:
   example: A door, a garden and a teacher are nouns.
   used_in: Units 1 to 8.
 - id: ar-g04.bridge.helper
-  title: Asking a helper
+  title: Long vowels and this
   minutes: 2
-  idea: A grown-up who reads Arabic can *say the words* for you.
+  idea: You met *long vowels* before. In Latin letters a line shows one, as in {w:bab}.
   question:
     id: helper
-    prompt: Who can say a word aloud for you?
+    prompt: What does the line over a vowel show?
     options:
     - id: a
-      text: A teacher or a grown-up who reads Arabic.
+      text: A long sound.
       correct: true
-      feedback: Yes. Ask them.
+      feedback: Yes. Hold that vowel a little longer.
     - id: b
-      text: The page.
-      feedback: The page shows the word. It makes no sound.
-    unsure: Who has a voice?
-    hint: Think of a person.
-  example: You ask your teacher to say a new word.
+      text: A silent letter.
+      feedback: The line marks a long sound, not a silent one.
+    unsure: Look at the word for door.
+    hint: Think of how long the sound lasts.
+  example: The word for door, {w:bab}, has a long sound in the middle.
   used_in: Every unit.

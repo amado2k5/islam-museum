@@ -200,4 +200,4 @@ checks:
         unsure: "Use the drawing, not a rule."
         hint: "Where are the cups in this drawing?"
 updated: "2026-12-17"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

@@ -1,9 +1,6 @@
 id: ar-g04.vocabulary
 updated: '2026-12-17'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 17 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
 entries:
 - id: kitab
   ar: كِتَابٌ
@@ -530,3 +527,8 @@ entries:
   translit: -atun
   meaning: the round ta at the end of a word
   verified: Thatcher (1911), the feminine ending.
+- id: s-ma-hadha
+  ar: مَا هَذَا
+  translit: mā hādhā
+  meaning: what is this?
+  verified: Two checked words side by side, by the pattern in Thatcher (1911). AI-built; no Arabic teacher has checked it.

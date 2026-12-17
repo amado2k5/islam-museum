@@ -258,7 +258,7 @@ checks:
       rationale: Uses the word on from the English meaning shown to pick the course word for on, from lesson 26. It does not ask what the verse means.
       show: q:12:93
       type: choice
-      prompt: Joseph speaks here. Folk means family. The meaning has the words on my father's face. Which word of this course means on?
+      prompt: Joseph speaks here. Folk means family. A seer here is one who can see again. The meaning has the words on my father's face. Which word of this course means on?
       options:
       - id: ala
         text: '{w:ala}'
@@ -311,7 +311,4 @@ checks:
       unsure: Is the spoon inside or on top?
       hint: Ask if something is all around the spoon.
 updated: '2026-12-17'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 17 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

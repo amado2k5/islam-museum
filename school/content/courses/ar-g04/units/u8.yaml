@@ -72,9 +72,9 @@ investigation:
             - { label: Show a thing, text: "{w:s-al-waraqah-fi-l-haqibah}." }
         - type: teachback
           id: tour
-          prompt: "Write the word for entrance at stop 1. Write two lines for the library and two for the class. Then read them aloud."
+          prompt: "Write the word for entrance at stop 1. Write two lines for the library and two for the class."
           model: |
-            {w:s-hadhihi-maktabah}. {w:s-al-kitab-ala-t-tawilah}. {w:s-hadha-saff}. {w:s-al-qalam-ala-l-maktab}.
+            {w:s-hadha-madkhal}. {w:s-hadhihi-maktabah}. {w:s-al-kitab-ala-t-tawilah}. {w:s-hadha-saff}. {w:s-al-qalam-ala-l-maktab}.
           criteria:
             - "Each stop is named with the right word for this."
             - "Each stop says where one thing is."
@@ -217,4 +217,4 @@ checks:
         unsure: "Name the thing, then where it is."
         hint: "What is the thing, and where does it rest?"
 updated: "2026-12-17"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

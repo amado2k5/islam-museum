@@ -302,3 +302,7 @@ warning, which is the course's own reading. Next: `ih-g05`.
 ## Grade 4, qr-g04 released, 17 December 2026
 
 - `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.
+
+## Grade 4, ar-g04 released, 17 December 2026
+
+- `ar-g04` **released in the repository** on its AI review; `reviews/ar-g04/`, `docs/evidence/2026-12-16/checks-ar-g04.md`. All five Grade 4 courses are now released.

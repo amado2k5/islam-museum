@@ -186,7 +186,7 @@ checks:
         show: "q:88:20"
         rationale: "Uses the exceptions of lesson 7 on a word for something named in the verse shown."
         type: choice
-        prompt: "The verse's English names the earth. Its Arabic has our word {w:ard} with a small word for \"the\" added. Which box is right?"
+        prompt: "The verse's English names the earth. Its Arabic has our word {w:ard} in another form, with \"the\" added. Which box is right?"
         options:
           - { id: f, text: "Feminine, although it has no round ta.", correct: true, feedback: "Yes. Earth is one of the three special words." }
           - { id: m, text: "Masculine, because it has no round ta.", feedback: "The ending is only a clue. Think of the special words." }
@@ -220,4 +220,4 @@ checks:
         unsure: "Think about whether a window went in a box."
         hint: "Ask if both words are naming words."
 updated: "2026-12-17"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
