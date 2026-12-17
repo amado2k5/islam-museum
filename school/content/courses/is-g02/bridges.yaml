@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: is-g02.bridge.allah
+  title: Allah
+  minutes: 2
+  idea: Muslims believe in one God, Allah. They worship Him alone.
+  question:
+    id: allah
+    prompt: What do Muslims call God?
+    options:
+    - id: a
+      text: Allah
+      correct: true
+      feedback: Yes. Allah.
+    - id: b
+      text: A lamp
+      feedback: A lamp is a thing.
+    unsure: Think of the picture.
+    hint: Think of the name.
+  example: Sami says, "Muslims believe in Allah."
+  used_in: Unit 1
+- id: is-g02.bridge.pillars
+  title: Five pillars
+  minutes: 2
+  idea: Muslims have five pillars. Prayer and fasting are two.
+  question:
+    id: pillars
+    prompt: Which is one of the five pillars?
+    options:
+    - id: a
+      text: Prayer
+      correct: true
+      feedback: Yes. Prayer is a pillar.
+    - id: b
+      text: Swimming
+      feedback: Swimming is not a pillar.
+    unsure: Think of the picture.
+    hint: Think of praying.
+  example: You met these pillars before.
+  used_in: Units 4 to 8
+- id: is-g02.bridge.mosque
+  title: A mosque
+  minutes: 2
+  idea: A mosque is a place where Muslims pray.
+  question:
+    id: mosque
+    prompt: What is a mosque for?
+    options:
+    - id: a
+      text: Prayer
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Swimming
+      feedback: No. It is for prayer.
+    unsure: Think of the picture.
+    hint: Think of prayer.
+  example: Some families go to a mosque together.
+  used_in: Units 1 and 6
+- id: is-g02.bridge.day
+  title: A day
+  minutes: 2
+  idea: A day has dawn, midday, afternoon, sunset and night.
+  question:
+    id: day
+    prompt: Which comes after midday?
+    options:
+    - id: a
+      text: Afternoon
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Dawn
+      feedback: Dawn comes first.
+    unsure: Think of the picture.
+    hint: Think of the sun.
+  example: Omar sees the afternoon shadows.
+  used_in: Unit 5

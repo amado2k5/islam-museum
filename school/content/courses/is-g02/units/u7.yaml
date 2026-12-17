@@ -1,0 +1,276 @@
+id: is-g02.u7
+number: 7
+slug: unit-7
+title: Ramadan comes
+question: What is Ramadan?
+intro: Ramadan is a special month. The thin new moon helps mark it.
+lessons:
+- is-g02.u7.l25
+- is-g02.u7.l26
+- is-g02.u7.l27
+- is-g02.u7.l28
+likely_error: Thinking everyone must fast.
+repair: Children do not have to fast. Some grown-ups are excused.
+summary_points:
+- Ramadan is a month.
+- A thin crescent helps mark its start.
+- The Qur'an came down in Ramadan.
+- Children do not have to fast.
+key_visual: is-g02-moon-crescent
+handout:
+  title: Moon drawing
+  task: Draw a thin, half and full moon. These show the first half of a month.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u7.inv
+  title: The moon shapes
+  minutes: 10
+  brief: Draw three moon shapes and order them.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina watches the moon with her mother.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Order the moons.
+      items:
+      - id: i1
+        text: Thin curve
+        picture: is-g02-moon-crescent
+      - id: i2
+        text: Half
+        picture: is-g02-moon-half
+      - id: i3
+        text: Full
+        picture: is-g02-moon-full
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Thin, half, full.
+      hint: Look at each answer slowly.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She draws a lantern too.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which moon is a new start?
+      options:
+      - id: a
+        text: The thin curve.
+        picture: is-g02-moon-crescent
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The full circle.
+        picture: is-g02-moon-full
+        feedback: Round is later.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+  product: A moon strip.
+  self_check:
+  - I drew three moons.
+  - I put thin first.
+  - I said crescent.
+  paper: Draw the moons in a row.
+checks:
+  a:
+    id: is-g02.u7.ca
+    title: Check A
+    items:
+    - id: is-g02.u7.ca.1
+      goal: is-g02.u7.o1
+      kind: recall
+      rationale: Checks say that Ramadan is a month Muslims honour.
+      type: choice
+      prompt: What is Ramadan?
+      options:
+      - id: a
+        text: A month Muslims honour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A toy.
+        feedback: No.
+      - id: c
+        text: A fruit.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u7.ca.2
+      goal: is-g02.u7.o2
+      kind: meaning
+      rationale: Checks match the thin moon to the start of the month.
+      type: choice
+      prompt: Which moon is a crescent?
+      options:
+      - id: a
+        text: The thin curve.
+        picture: is-g02-moon-crescent
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The full circle.
+        picture: is-g02-moon-full
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u7.ca.3
+      goal: is-g02.u7.o3
+      kind: source
+      rationale: Checks say the Qur'an came down in Ramadan.
+      show: q:2:185
+      type: choice
+      prompt: What does this verse say came down?
+      options:
+      - id: a
+        text: The Qur'an.
+        picture: is-g02-closed-quran
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A boat.
+        picture: is-g02-boat
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at each answer slowly.
+    - id: is-g02.u7.ca.4
+      goal: is-g02.u7.o4
+      kind: apply
+      rationale: Checks say that many grown-ups fast, and children do not have to.
+      type: choice
+      prompt: Grandma reads the Qur'an. What helps?
+      options:
+      - id: a
+        text: Listen quietly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Talk over her.
+        feedback: Listening is kind.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A grown-up does not fast today. What is kind?
+      options:
+      - id: a
+        text: Be kind, do not judge
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say they are doing wrong
+        feedback: Some grown-ups are excused.
+      unsure: That is fine.
+      hint: Think about what the lesson said.
+  b:
+    id: is-g02.u7.cb
+    title: Check B
+    items:
+    - id: is-g02.u7.cb.1
+      goal: is-g02.u7.o1
+      kind: recall
+      rationale: Checks say that Ramadan is a month Muslims honour.
+      type: choice
+      prompt: When might the month start?
+      options:
+      - id: a
+        text: When the thin moon shows.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: When it rains.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u7.cb.2
+      goal: is-g02.u7.o2
+      kind: meaning
+      rationale: Checks match the thin moon to the start of the month.
+      type: choice
+      prompt: What does fasting mean?
+      options:
+      - id: a
+        text: No food or drink from dawn to sunset
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: No toys all day.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at each answer slowly.
+    - id: is-g02.u7.cb.3
+      goal: is-g02.u7.o3
+      kind: source
+      rationale: Checks say the Qur'an came down in Ramadan.
+      show: h:bukhari-1909-g02
+      type: choice
+      prompt: What does the report ask people to watch for?
+      options:
+      - id: a
+        text: The new moon.
+        picture: is-g02-moon-crescent
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A kite.
+        picture: is-g02-kite
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u7.cb.4
+      goal: is-g02.u7.o4
+      kind: apply
+      rationale: Checks say that many grown-ups fast, and children do not have to.
+      type: choice
+      prompt: What do you do with the Qur'an?
+      options:
+      - id: a
+        text: Treat it with care.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Leave it on the floor.
+        feedback: Treat it with care.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Does a child have to fast?
+      options:
+      - id: a
+        text: 'No'
+        correct: true
+        feedback: Yes. Children do not have to.
+      - id: b
+        text: Yes, every day
+        feedback: Children do not have to.
+      unsure: That is fine.
+      hint: Think back.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json

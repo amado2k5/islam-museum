@@ -1,0 +1,185 @@
+id: is-g02.u2.l8
+unit: is-g02.u2
+number: 8
+slug: waiting-and-trust
+title: Waiting with trust
+question: What can you do when you wait?
+outcome:
+  id: is-g02.u2.o4
+  can: choose calm things to do while waiting
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:65:3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A seed is in the pot. What now?
+    options:
+    - id: a
+      text: Check the soil and wait.
+      correct: true
+      feedback: Yes. Water it when it needs it.
+    - id: b
+      text: Dig it up each hour.
+      feedback: That stops it growing.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-story-plant
+  - type: story
+    text: 'Lina waits for her seed.
+
+
+      Day one, she waters it.
+
+
+      Day two, she waters it.
+
+
+      She stays calm and trusts Allah.
+
+
+      One day, a green tip pops up.
+
+
+      Lina says thank you.
+
+
+      Waiting can feel long.
+
+
+      She draws the pot on day three.
+
+
+      She draws it on day four.
+
+
+      Her grandmother waits with her.
+
+
+      They talk and sing together.
+
+
+      Waiting with someone is nicer.
+
+
+      Every day she says, "I can wait."
+
+
+      The tip is small and green.
+
+
+      One other bean does not grow.
+
+
+      Lina did nothing wrong.
+
+
+      She can still trust Allah.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina waits.
+    moves:
+    - label: Do
+      text: Water the pot.
+    - label: Wait
+      text: Trust Allah and be patient.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:65:3
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the seed story in order.
+    items:
+    - id: i1
+      text: A seed goes in
+      picture: is-g02-pot-soil
+    - id: i2
+      text: Water goes on
+      picture: is-g02-watering-can
+    - id: i3
+      text: A green tip pops up
+      picture: is-g02-pot-sprout
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: A seed is planted before it grows.
+    hint: Look at each answer slowly.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your turn comes later. What can you do?
+    options:
+    - id: a
+      text: Wait calmly and be kind.
+      correct: true
+      feedback: Yes. Calm waiting is good.
+    - id: b
+      text: Go to the front anyway.
+      feedback: Waiting is fair.
+    - id: c
+      text: Grab the other child's turn.
+      feedback: Waiting is fair.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about what the lesson said.
+    retry:
+      prompt: Bread is baking. What can you do?
+      options:
+      - id: a
+        text: Wait with a grown-up.
+        correct: true
+        feedback: Yes. Stay safe near the oven.
+      - id: b
+        text: Touch the hot oven.
+        feedback: Never touch it. It burns.
+      - id: c
+        text: Open the oven alone.
+        feedback: Ask a grown-up only.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I can wait calmly."
+recall:
+- id: is-g02.u2.l8.r1
+  q: What did Lina do while waiting?
+  a: She watered and waited.
+- id: is-g02.u2.l8.r2
+  q: What grew?
+  a: A green tip.
+paper:
+  title: Waiting chart
+  text: Draw the pot on three days.
+adult_note: Use a real waiting moment, such as bread or a bus.

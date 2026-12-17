@@ -1,0 +1,144 @@
+id: is-g01.u3.l3
+unit: is-g01.u3
+number: 11
+slug: the-prayer-mat
+title: The prayer mat
+question: What is salah, and why a mat?
+outcome:
+  id: is-g01.u3.o3
+  can: say salah is prayer to Allah
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: salah
+    term: salah
+    plain: a special prayer with words and movements
+  - id: worship
+    term: worship
+    plain: showing love and respect to Allah
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A small mat lies on a clean floor.
+      - type: figure
+        asset: is-g01-prayer-mat
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is this mat often used for?
+        options:
+          - id: prayer
+            text: Prayer
+            correct: true
+            feedback: Yes. Many Muslims pray on a mat.
+          - id: sleeping
+            text: Sleeping
+            feedback: A bed or mattress is for sleep.
+          - id: eating-lunch
+            text: Eating lunch
+            feedback: This mat is kept for prayer.
+        unsure: Think of the word salah.
+        hint: Many Muslims use it to worship.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Salah is a special prayer to Allah. It has words and movements. Many Muslims pray on a mat. A mat gives a clean place. Muslims can pray without one too.
+      - type: gloss
+        term: salah
+      - type: gloss
+        term: worship
+      - type: source
+        ref: h:bukhari-8
+        teach: Prayer is one of the five pillars.
+      - type: example
+        title: Try it together
+        setup: A grown-up shows you a mat.
+        moves:
+          - label: Look
+            text: See its shape and colours.
+          - label: Ask
+            text: Ask what it is used for.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a mat for prayer?
+        options:
+          - id: a-prayer-mat
+            text: A prayer mat
+            correct: true
+            feedback: Yes. Many Muslims use one.
+            picture: is-g01-prayer-mat
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket keeps us warm.
+            picture: is-g01-blanket
+        unsure: Think of the story.
+        hint: Look for the border pattern.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What is salah?
+        options:
+          - id: special-prayer-to-allah
+            text: Special prayer to Allah
+            correct: true
+            feedback: Yes. It is worship.
+          - id: only-the-mat-itself
+            text: Only the mat itself
+            feedback: The mat helps. Salah is prayer.
+          - id: a-clean-floor
+            text: A clean floor
+            feedback: A floor is a place. Salah is prayer.
+        unsure: Listen for the new word.
+        hint: It uses words and movements.
+        retry:
+          prompt: Hana has no mat. Can Muslims still pray?
+          options:
+            - id: yes-on-a-clean-place
+              text: Yes, on a clean place
+              correct: true
+              feedback: Yes. A mat is one way.
+            - id: no-never-without-a-mat
+              text: No, never without a mat
+              feedback: A mat is one way.
+            - id: only-on-a-red-mat
+              text: Only on a red mat
+              feedback: Colour does not matter.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a mat and tell its use.
+        criteria:
+          - I pointed to a mat.
+          - I said salah is prayer.
+recall:
+  - id: is-g01.u3.l3.r1
+    q: What is salah?
+    a: A special prayer to Allah.
+  - id: is-g01.u3.l3.r2
+    q: Why use a mat?
+    a: It gives a clean place.
+paper:
+  title: On paper
+  text: Draw a mat with a border.
+band: 1-2
+adult_note: Many families use mats. Others pray on a clean floor.

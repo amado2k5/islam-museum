@@ -1,0 +1,148 @@
+id: hd-g01.u7.l4
+unit: hd-g01.u7
+number: 28
+slug: a-good-wish
+title: A good wish
+question: Can I wish good for others?
+outcome:
+  id: hd-g01.u7.o4
+  can: say a good wish aloud
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: wish
+    term: good wish
+    plain: a hope for something good
+sources:
+  - h:bukhari-13
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Maya likes to feel well.
+      - type: figure
+        asset: is-g01-sun
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can she wish for Gran?
+        options:
+          - id: i-hope-you-feel-well
+            text: I hope you feel well
+            correct: true
+            feedback: Yes. A good wish.
+            picture: is-g01-heart-card
+          - id: i-hope-you-are-sad
+            text: I hope you are sad
+            feedback: A good wish hopes for good.
+            picture: is-g01-broken-cup
+          - id: go-far-away
+            text: Go far away
+            feedback: That does not wish her good.
+            picture: is-g01-closed-door
+        unsure: Wish Gran the same.
+        hint: What does Maya like?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Maya likes good sleep. She likes warm food. She can wish these for others. Sleep well, Gran. Enjoy your food, Sami. These are good wishes. A wish is free to give. Say one now. Sharing can feel hard. You have not lost faith.
+      - type: gloss
+        term: wish
+      - type: source
+        ref: h:bukhari-13
+        teach: A report says Prophet Muhammad taught this. Want good for others, as yourself.
+      - type: example
+        title: Hear how Maya wishes
+        setup: It is bedtime.
+        moves:
+          - label: Think
+            text: I like good sleep.
+          - label: Wish
+            text: Sleep well, Gran.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a good wish?
+        options:
+          - id: have-a-good-day
+            text: Have a good day
+            correct: true
+            feedback: Yes. A kind hope.
+            picture: is-g01-sun
+          - id: tidy-your-toys
+            text: Tidy your toys
+            feedback: That is a job, not wishing.
+            picture: is-g01-toys
+          - id: come-here-now
+            text: Come here now
+            feedback: That is not a wish.
+            picture: is-g01-shoes
+        unsure: What good wish could you say?
+        hint: Which one hopes well?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What wish fits bedtime?
+        options:
+          - id: sleep-well
+            text: Sleep well
+            correct: true
+            feedback: Yes. A calm wish.
+            picture: is-g01-bed
+          - id: good-morning
+            text: Good morning
+            feedback: That fits the morning.
+            picture: is-g01-sun
+          - id: enjoy-your-lunch
+            text: Enjoy your lunch
+            feedback: That fits lunch time.
+            picture: is-g01-lunchbox
+        unsure: What did Maya wish Gran?
+        hint: Think of night.
+        retry:
+          prompt: Your friend eats lunch. What wish fits?
+          options:
+            - id: enjoy-your-food
+              text: Enjoy your food
+              correct: true
+              feedback: Yes. A kind wish.
+              picture: is-g01-lunchbox
+            - id: sleep-well
+              text: Sleep well
+              feedback: That wish fits bedtime better.
+              picture: is-g01-broken-cup
+            - id: hurry-off
+              text: Hurry off
+              feedback: That does not wish them well.
+              picture: is-g01-clock-face
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say one good wish aloud.
+        criteria:
+          - I made a good wish.
+          - I said or showed it for someone else.
+recall:
+  - id: hd-g01.u7.l4.r1
+    q: What is a good wish?
+    a: A hope for something good.
+  - id: hd-g01.u7.l4.r2
+    q: Name a good wish.
+    a: Sleep well.
+paper:
+  title: On paper
+  text: Say a good wish to a toy.
+band: 1-2
+adult_note: A wish can be said, signed or shown. Finding sharing hard does not mean a child lost faith.
