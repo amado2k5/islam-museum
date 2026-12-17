@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: معركة سرخس سنة 1855م بين خانية خيوة وتركماني; فتح بتليس سنة 1855م بين قوات عبد المجيد الأول وحامية بتليس; الحرب المونتنيغرية العثمانية سنة 1876م بين الدولة العثمانية ومونتينيغرو; معركة غوته ديلي سنة 1888م بين الدولة المهدية والإمبراطورية الإثيوبية. Record regions for geographic spread: persia-central-asia, anatolia-balkans, east-africa. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
