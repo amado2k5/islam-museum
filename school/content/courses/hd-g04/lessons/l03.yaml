@@ -1,0 +1,161 @@
+id: hd-g04.u1.l3
+unit: hd-g04.u1
+number: 3
+slug: a-good-example
+title: A good example
+question: Why follow a good example?
+outcome:
+  id: hd-g04.u1.o3
+  can: give a reason from Qur'an 33:21 for learning from Prophet Muhammad
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: example
+  term: example
+  plain: someone or something that shows a good way to act
+- id: verse
+  term: verse
+  plain: one numbered part of the Qur'an
+sources:
+- q:33:21
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. Two children are planting bulbs. One asks, "Why copy the gardener? Why not guess?"
+  - type: text
+    text: The other child thinks for a moment. She says, "A good gardener can show us what works."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might someone copy a gardener who plants well?
+    options:
+    - id: good
+      text: The gardener shows a good way to do it.
+      correct: true
+      feedback: Yes. A good example shows the way. Keep this idea as you read.
+    - id: loud
+      text: The gardener is older than the children.
+      feedback: Age alone does not show how to plant.
+    - id: new
+      text: Copying anyone is better than thinking.
+      feedback: Not everyone shows a good way. What makes this gardener helpful?
+    unsure: What makes someone worth watching when you learn?
+    hint: 'Think about what the children need: a way to plant.'
+- id: read
+  title: Read the verse
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-lamp-path, caption: "A lamp helps us see a path, as a good example helps us. A picture idea only." }
+  - type: text
+    text: |-
+      In plain words first: the verse calls the messenger of Allah a good example. The Last Day is when Allah brings people back and judges fairly.
+
+      The English under the verse is old. "Looketh unto" means "looks to". "Ye" means "you".
+  - type: source
+    ref: q:33:21
+    teach_heading: What it says
+    teach: This verse says the messenger of Allah is a good example. It is for someone who looks to Allah and the Last Day. That person also remembers Allah much.
+    applies: 'The reason we use here: the verse calls him a good example. That is why Muslims learn from him.'
+  - type: gloss
+    term: verse
+  - type: gloss
+    term: example
+  - type: figure
+    asset: hd-g04-u1-signpost
+    caption: 'A teaching picture: the reason points the way.'
+  - type: text
+    text: The verse says he is a good example. It does not say that every old habit is good. It points to one person, Prophet Muhammad.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. A learner says, "I copy my swimming coach."
+    moves:
+    - label: Who
+      text: The coach.
+    - label: Why
+      text: The coach shows a good way to swim.
+    - label: Care
+      text: A coach is one example. The verse speaks about Prophet Muhammad.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: An example is something you can learn from. You look at it, and you try to act well. The verse also speaks of someone who remembers Allah much. It links the good example with that person. A careful reader keeps to what the verse says.
+  - type: choice
+    id: reason-pick
+    evidence: guided
+    prompt: Which reason does the verse give for learning from Prophet Muhammad?
+    options:
+    - id: good
+      text: He is a good example.
+      correct: true
+      feedback: Yes. The verse says this.
+    - id: old
+      text: His way is very old.
+      feedback: The verse does not give age as the reason.
+    - id: easy
+      text: Everything he did is easy to do.
+      feedback: The verse does not say that. Read what it calls him.
+    unsure: Read the verse again. What does it call him?
+    hint: Find the words that describe what he is for people.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: Ziad asks why Muslims learn how Prophet Muhammad treated others. What do you say?'
+    options:
+    - id: verse
+      text: The Qur'an calls him a good example.
+      correct: true
+      feedback: Yes. This is the reason from the verse.
+    - id: many
+      text: Kindness is a good idea, so people like to learn it.
+      feedback: This may be true. It does not say why they learn from him.
+    - id: all
+      text: The verse lists each kind thing he did.
+      feedback: The verse gives no list. Read it again.
+    unsure: Which answer keeps to the verse you read?
+    hint: Which answer could you point to in the verse?
+    reason:
+      prompt: Which words make your answer careful?
+      options:
+      - id: says
+        text: It says what the verse says and adds nothing.
+        correct: true
+        feedback: Yes. A careful reason stays with the source.
+      - id: long
+        text: It sounds kind and wise.
+        feedback: A kind sound does not show it is in the verse.
+      - id: guess
+        text: It tells what the person probably felt.
+        feedback: The verse does not tell us that. Do not add it.
+    retry:
+      prompt: A made-up friend says, "We should copy him because old things are best." What helps most?
+      options:
+      - id: fix
+        text: Say the verse calls him a good example, not just old.
+        correct: true
+        feedback: Yes. This gently gives the verse's reason.
+      - id: agree
+        text: Agree that anything old is a good guide.
+        feedback: Old things can be good or not. The verse gives another reason.
+      - id: quiet
+        text: Say the verse tells us to copy every old custom.
+        feedback: The verse speaks of one person, not of old customs.
+recall:
+- id: hd-g04.u1.l3.r1
+  q: What does Qur'an 33:21 call the messenger of Allah?
+  a: A good example.
+- id: hd-g04.u1.l3.r2
+  q: Does an old saying count as Sunnah just because it is old?
+  a: No. Sunnah is what Prophet Muhammad taught and did.
+paper:
+  title: Reason card
+  text: Draw a card with an arrow. On one side write "33:21 says". On the other write "a good example". Below, write one kind act you could try, and label it "my idea".

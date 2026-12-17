@@ -1,0 +1,166 @@
+id: hd-g04.u7.l28
+unit: hd-g04.u7
+number: 28
+slug: what-a-plant-needs
+title: What a plant needs
+question: What does a plant need from us?
+outcome:
+  id: hd-g04.u7.o4
+  can: plan a small care routine for a plant
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: routine
+  term: routine
+  plain: steps you do again and again, in order
+- id: soil
+  term: soil
+  plain: the earth a plant grows in
+- id: check
+  term: check
+  plain: to look closely to find out
+sources:
+- h:bukhari-2320
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-class-plant, caption: "A young plant needs care." }
+  - type: story
+    text: A teacher picks a young bean plant for the class. Its pot has holes underneath. Everyone wants to water it at once. The soil is already wet.
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: What should happen first?
+    options:
+    - id: look
+      text: Look and feel the soil before watering.
+      correct: true
+      feedback: Good. A check comes before pouring.
+    - id: pour
+      text: Pour lots of water so it cannot go dry.
+      feedback: Too much water can harm a young plant. Think again.
+    - id: hide
+      text: Put the pot in a closed cupboard.
+      feedback: This young bean plant needs light to grow well.
+    unsure: What would you want to know before you pour?
+    hint: Think about wet soil.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, is about planting. When a bird, a person or an animal eats from what a Muslim planted, it counts as charity.
+    applies: The report does not give watering steps. The steps below are ordinary plant care, not part of the report.
+  - type: gloss
+    term: routine
+  - type: gloss
+    term: soil
+  - type: gloss
+    term: check
+  - type: text
+    text: |-
+      A routine helps you remember. You do the same steps, in the same order. Checking first stops you from pouring too much.
+
+      Plants can be slow. You may not see a change for many days. That is why you write down what you do. Then you can look back and see it.
+  - type: figure
+    asset: hd-g04-u7-care-routine
+    caption: A teaching diagram of plant care. It is not from the report.
+  - type: text
+    text: This plan is for a young bean plant. Other plants and seeds may need other care. An adult picks safe soil and finds out. Do not eat seeds or soil. Wash your hands after.
+  - type: example
+    title: A worked example
+    setup: 'A made-up routine for a young bean plant:'
+    moves:
+    - label: Look
+      text: With an adult, feel just under the top of the soil.
+    - label: Water
+      text: If it is dry there, add a little water.
+    - label: Light
+      text: Keep the pot where light can reach it.
+    - label: Look again
+      text: Come back tomorrow and check.
+- id: try
+  title: Order the care
+  minutes: 2
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the care steps in order for a dry pot.
+    items:
+    - id: check
+      text: Check that the soil is dry.
+    - id: water
+      text: Add a little water.
+    - id: wait
+      text: Let the water sink in.
+    - id: note
+      text: Write down what you did.
+    orders:
+    - - check
+      - water
+      - wait
+      - note
+    why: Check first, then add water. It sinks in after. Then you write it down.
+    hint: You cannot write what you did before you do it.
+- id: new
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: wet
+    evidence: independent
+    prompt: 'A made-up story: Dana checks a pot. The soil feels wet. What should she do?'
+    options:
+    - id: wait
+      text: Wait and check again later.
+      correct: true
+      feedback: Yes. Wet soil means more water is not needed now.
+    - id: more
+      text: Add a full cup of water anyway.
+      feedback: The soil is already wet. More water may harm the plant.
+    - id: stop
+      text: Never look at the pot again.
+      feedback: A plant still needs checking later.
+    unsure: Think about what wet soil tells you.
+    hint: Does a wet pot need more water now?
+    reason:
+      prompt: Why wait?
+      options:
+      - id: enough
+        text: The soil already holds water.
+        correct: true
+        feedback: Right. Check again later.
+      - id: sleep
+        text: The plant wants to sleep in the daytime.
+        feedback: Nothing in this lesson says that.
+      - id: never
+        text: Plants never need water twice.
+        feedback: Many plants need water again later.
+    retry:
+      prompt: 'A made-up story: Kim checks a pot. The soil is dry and crumbly. What should Kim do?'
+      options:
+      - id: add
+        text: Add a little water with an adult's help.
+        correct: true
+        feedback: Yes. Dry soil is a sign to water a little.
+      - id: flood
+        text: Fill the pot until water covers everything.
+        feedback: A little is enough. Too much can harm roots.
+      - id: leave
+        text: Leave it, because water is only for wet soil.
+        feedback: It is the dry soil that needs water.
+recall:
+- id: hd-g04.u7.l28.r1
+  q: What should you do before you water a plant?
+  a: Check the soil.
+- id: hd-g04.u7.l28.r2
+  q: Does report 2320 give watering steps?
+  a: No. It speaks of eating from what is planted counting as charity.
+paper:
+  title: A care chart
+  text: 'Draw a chart with four boxes: Look, Water, Light, Look again. Under each, write one short note.'

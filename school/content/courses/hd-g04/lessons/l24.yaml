@@ -1,0 +1,171 @@
+id: hd-g04.u6.l24
+unit: hd-g04.u6
+number: 24
+slug: help-safely
+title: Help, and stay safe
+question: Is this an example we can copy safely?
+outcome:
+  id: hd-g04.u6.o4
+  can: choose a safe way to show kindness to an animal, with a grown-up
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: copy
+  term: copy
+  plain: to do something in the same spirit as another person
+- id: safe
+  term: safe
+  plain: kept away from harm
+- id: adult
+  term: grown-up
+  plain: an adult who can help you, such as a parent or teacher
+sources:
+- h:bukhari-2363-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hana sees a dog she does not know near the gate. It looks thirsty. She wants to help.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Hana do first?
+    options:
+    - id: ask
+      text: Tell a grown-up and ask for help.
+      correct: true
+      feedback: Keep this idea in mind. It helps Hana stay safe.
+    - id: run
+      text: Run up and hug the dog.
+      feedback: A dog she does not know may get scared.
+    - id: forget
+      text: Walk past and think about something else.
+      feedback: Then nobody knows the dog may need water.
+    unsure: Who can help Hana do this well?
+    hint: Think about a safe first step.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
+  - { type: figure, asset: hd-g04-pic-water-bowl, caption: "A grown-up put this water outside. We watch from far away." }
+  - type: source
+    ref: h:bukhari-2363-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It tells of a man who gave water to a thirsty dog. Prophet Muhammad said there is reward for helping every living creature.
+    applies: We copy the kindness. We do not need to copy every step of the story.
+  - type: gloss
+    term: copy
+  - type: gloss
+    term: safe
+  - type: gloss
+    term: adult
+  - type: figure
+    asset: hd-g04-u6-safe-steps
+  - type: text
+    text: The kindness is giving water to a creature that needs it. The safe way today is different for a child. A grown-up can set down water or call an animal helper.
+  - type: example
+    title: A worked example
+    setup: A child sees a thirsty cat by the door.
+    moves:
+    - label: Tell
+      text: The child tells a grown-up.
+    - label: Wait
+      text: The child stays back while the grown-up looks.
+    - label: Help
+      text: The grown-up sets down a bowl of water.
+- id: try
+  title: Sort the ways
+  minutes: 3
+  blocks:
+  - type: text
+    text: A story can teach us something without asking us to repeat each step. Here the man gave water. A child can care about that same need. The child also thinks about safety and asks for help first.
+  - type: sort
+    id: ways
+    evidence: guided
+    prompt: Which ways are safe ways to help?
+    categories:
+    - id: safe
+      label: Safe and kind
+    - id: not
+      label: Not a safe way
+    items:
+    - id: i1
+      text: Tell a grown-up about the thirsty animal.
+      category: safe
+      feedback: A grown-up can decide how to help.
+    - id: i2
+      text: Climb down somewhere deep to get water.
+      category: not
+      feedback: Deep places are not for children. Ask a grown-up.
+    - id: i3
+      text: Ask to refill your family pet's clean bowl.
+      category: safe
+      feedback: A grown-up says when and how it is safe.
+    - id: i4
+      text: Grab a strange animal to carry it home.
+      category: not
+      feedback: It may be scared or hurt you. Tell a grown-up.
+    hint: 'Ask: does a grown-up decide, and is the child out of harm?'
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: park
+    evidence: independent
+    prompt: In a park, you see a bird that looks weak. What is a safe, kind step?
+    options:
+    - id: tell
+      text: Tell a grown-up and stay back while they look.
+      correct: true
+      feedback: Yes. The bird gets help and you stay safe.
+    - id: pick
+      text: Pick it up at once and take it away.
+      feedback: A weak bird may be frightened. A grown-up should decide.
+    - id: leave
+      text: Say nothing, because birds look after themselves.
+      feedback: The bird may need help. Telling someone is easy and kind.
+    unsure: Which step brings help and keeps you safe?
+    hint: Look for the step with a grown-up.
+    reason:
+      prompt: Why is that the good choice?
+      options:
+      - id: both
+        text: It is kind to the bird and safe for you.
+        correct: true
+        feedback: Yes. Both matter.
+      - id: fast
+        text: It is the fastest way to end the matter.
+        feedback: Fast is not the aim. Think of kind and safe.
+      - id: show
+        text: People will see how helpful you are.
+        feedback: The aim is to help the bird.
+    retry:
+      prompt: A cat you do not know is mewing by an empty bowl. What fits?
+      options:
+      - id: adult
+        text: Stay back and tell a grown-up, who decides how to help.
+        correct: true
+        feedback: Yes. That is kind and safe.
+      - id: chase
+        text: Chase the cat to see where it lives.
+        feedback: Chasing may scare the cat.
+      - id: food
+        text: Feed it anything you find, all on your own.
+        feedback: Some food may not suit a cat. Ask a grown-up.
+recall:
+- id: hd-g04.u6.l24.r1
+  q: What do we copy from the report?
+  a: The kindness of giving water to a creature that needs it.
+- id: hd-g04.u6.l24.r2
+  q: Who should you ask before helping an animal?
+  a: A grown-up.
+paper:
+  title: My safe steps
+  text: 'Draw three boxes on paper. Write one step in each: stay back, tell a grown-up, the grown-up helps.'
