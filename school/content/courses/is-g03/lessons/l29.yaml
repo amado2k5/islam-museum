@@ -1,0 +1,160 @@
+id: is-g03.u8.l29
+unit: is-g03.u8
+number: 29
+slug: why-does-prayer-matter
+title: A quiet corner and a reason
+question: Why does prayer matter to a Muslim?
+outcome:
+  id: is-g03.u8.o1
+  can: give one reason why prayer matters, using a verse
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: reason
+  term: reason
+  plain: what you say after "because"
+sources:
+- q:20:14
+- q:2:152
+steps:
+- id: open
+  title: A question for Grandma
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      In a quiet corner, a folded mat waits by a window. Grandma sits there before she prays. Ibrahim asks her, "Why do you pray?"
+  - type: figure
+    asset: is-g03-quiet-corner
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Grandma say?
+    options:
+    - id: remember
+      text: To remember Allah.
+      correct: true
+      feedback: Yes. Remembering Allah is one reason Muslims pray.
+    - id: clean
+      text: To tidy the room.
+      feedback: Tidying is good, but it is not why people pray.
+    - id: show
+      text: To be seen by others.
+      feedback: Grandma sits quietly. Think about who prayer is for.
+    unsure: Think about what prayer does in the heart.
+    hint: It is about Allah.
+- id: read
+  title: Read about why prayer matters
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Muslims pray for reasons. A *reason* is what you say after "because".
+
+      One reason is remembering Allah. Another is thanking Allah. Muslims also ask Allah for help in prayer.
+
+      Think of the quiet corner. Grandma sits calmly there. A calm place can help a person remember.
+
+      When you tell a reason, keep it short. Say the action, then say because. Then give one thing that prayer helps with. One clear reason is quite enough.
+  - type: source
+    ref: q:20:14
+    teach_heading: What the first verse says
+    teach: |-
+      The verse says there is no god but Allah. It asks people to worship Him. It asks them to pray to remember Him.
+  - type: source
+    ref: q:2:152
+    teach_heading: What the second verse says
+    teach: |-
+      The verse says to remember Allah, and He will remember you. It also says to give thanks to Him.
+  - type: gloss
+    term: reason
+  - type: example
+    title: Watch how
+    setup: Sofia is asked why prayer matters to a Muslim.
+    moves:
+    - label: Name the action
+      text: Prayer matters.
+    - label: Give one reason
+      text: Because it helps a Muslim remember Allah.
+- id: picture
+  title: Three reasons
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The picture puts prayer in the middle. Around it are three reasons.
+  - type: figure
+    asset: is-g03-u8-prayer-reasons
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: A Muslim prays and says thank you to Allah. Which circle fits?
+    options:
+    - id: thank
+      text: To thank Allah
+      correct: true
+      feedback: Yes. Saying thank you is thanking.
+    - id: ask
+      text: To ask Allah
+      feedback: Asking means wanting something. Here the words are thanks.
+    - id: remember
+      text: To remember Allah
+      feedback: Prayer does help remember. The words here are about thanks.
+    unsure: Which circle uses a word like thank you?
+    hint: Match the word the person said.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Kareem says, "Prayer matters to a Muslim." Which reason fits the first verse?
+    options:
+    - id: remember
+      text: Because prayer is for remembering Allah.
+      correct: true
+      feedback: Yes. The verse joins prayer and remembering.
+    - id: win
+      text: Because it helps you win games.
+      feedback: Neither verse says that. Look for a word about Allah.
+    - id: quiet
+      text: Because rooms must stay silent.
+      feedback: A calm room can help, but the verse gives another reason.
+    unsure: What did the first verse ask people to do in prayer?
+    hint: Think of the word "remember".
+    reason:
+      prompt: Why is a verse a good support for a reason?
+      options:
+      - id: source
+        text: It shows where the idea comes from.
+        correct: true
+        feedback: Yes. Muslims can point to the verse.
+      - id: long
+        text: It makes the answer longer.
+        feedback: A short answer can be good. The verse shows where the idea comes from.
+    retry:
+      prompt: Dina wants a reason from the second verse. Which one fits?
+      options:
+      - id: thanks
+        text: Because Muslims want to give thanks to Allah.
+        correct: true
+        feedback: Yes. The verse says to give thanks to Him.
+      - id: sleep
+        text: Because it makes a child sleepy.
+        feedback: The verse says nothing about sleep.
+recall:
+- id: is-g03.u8.l29.r1
+  q: Give one reason why prayer matters.
+  a: It helps a Muslim remember Allah.
+- id: is-g03.u8.l29.r2
+  q: What two things does the second verse ask for?
+  a: Remembering Allah and giving thanks to Him.
+paper:
+  title: One reason card
+  text: |-
+    Draw a mat or a window. Under it write one sentence: Prayer matters because ...

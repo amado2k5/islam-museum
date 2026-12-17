@@ -1,0 +1,291 @@
+id: is-g03.u4
+number: 4
+slug: unit-4
+title: Prayer helps us remember
+question: Why do Muslims pray to remember Allah?
+intro: |
+  In this unit you think about remembering. You read one verse about prayer. Then you find helpers and plan a day.
+lessons:
+- is-g03.u4.l13
+- is-g03.u4.l14
+- is-g03.u4.l15
+- is-g03.u4.l16
+likely_error: Thinking prayer is only words said fast.
+repair: Muslims pray to remember Allah, calmly and with meaning.
+summary_points:
+- People remember those they love in small ways.
+- Qur'an 20:14 joins prayer and remembering.
+- A calm place or set time can help.
+- Remembering can lead to a kind next step.
+key_visual: is-g03-u4-verse
+handout:
+  title: A day strip
+  task: |
+    Draw a strip with three boxes. Show a moment to remember Allah in each.
+    Add one kind step.
+  needs: Paper and crayons or a pencil.
+investigation:
+  id: is-g03.u4.inv
+  title: A day with three moments
+  minutes: 15
+  brief: Make a day strip with three moments to remember Allah.
+  steps:
+  - id: story
+    title: Plan the day
+    minutes: 5
+    blocks:
+    - type: story
+      text: |
+        Pia wants to remember Allah during her day. She chooses three moments. She picks a calm place for each.
+    - type: choice
+      id: pia
+      evidence: guided
+      prompt: Which moment is a set time?
+      options:
+      - id: lunch
+        text: Just after lunch.
+        correct: true
+        feedback: Yes. It says when.
+      - id: someday
+        text: One day, perhaps.
+        feedback: That does not say when.
+      unsure: Which one tells you when?
+      hint: A set time answers when.
+  - id: draw
+    title: Draw the strip
+    minutes: 10
+    blocks:
+    - type: text
+      text: |
+        Draw three boxes in a row. Put a moment in each box. Add one small kind step.
+    - type: order
+      id: strip
+      evidence: guided
+      prompt: Put Pia's moments in order.
+      items:
+      - id: wake
+        text: She wakes and remembers Allah.
+      - id: noon
+        text: She gives thanks at lunch.
+      - id: eve
+        text: In the evening, she thinks about her day.
+      orders:
+      - - wake
+        - noon
+        - eve
+      why: Morning comes first, then lunch, then evening.
+      hint: Waking is first.
+      unsure: Which happens before lunch?
+  product: A day strip with three moments.
+  self_check:
+  - My strip has three moments.
+  - Each moment has a time or a place.
+  - I added one kind step.
+  - My sentences are my own.
+  paper: Fold a strip of paper into three parts. Draw one moment in each. Write one word under each.
+checks:
+  a:
+    id: is-g03.u4.ca
+    title: Check A
+    items:
+    - id: is-g03.u4.ca.1
+      goal: is-g03.u4.o2
+      kind: recall
+      rationale: Recall that 20:14 joins prayer and remembering.
+      type: choice
+      prompt: Which verse joins prayer and remembering?
+      options:
+      - id: v
+        text: Qur'an 20:14.
+        correct: true
+        feedback: Yes. It says to pray to remember Allah.
+      - id: v2
+        text: Qur'an 5:8.
+        feedback: That verse is about being fair.
+      - id: v3
+        text: Qur'an 6:59.
+        feedback: That verse is about what Allah knows.
+      unsure: Think of the lesson with the mat.
+      hint: It has a 20 in it.
+    - id: is-g03.u4.ca.2
+      goal: is-g03.u4.o1
+      kind: meaning
+      rationale: Meaning of remember from lesson 13.
+      type: choice
+      prompt: What does it mean to remember a friend?
+      options:
+      - id: mind
+        text: To bring the friend back to mind.
+        correct: true
+        feedback: Yes. That is what remembering means.
+      - id: lose
+        text: To lose their note.
+        feedback: Losing a note does not help.
+      - id: new
+        text: To find a new friend.
+        feedback: That is a different thing.
+      unsure: Think of the parcel.
+      hint: Remembering happens in your mind.
+    - id: is-g03.u4.ca.3
+      goal: is-g03.u4.o4
+      kind: source
+      show: q:2:152
+      rationale: Use of 2:152, taught in lesson 16.
+      type: choice
+      prompt: Which two asks are in this verse?
+      options:
+      - id: both
+        text: Remember Allah and give thanks.
+        correct: true
+        feedback: Yes. The verse asks both.
+      - id: run
+        text: Run fast and jump high.
+        feedback: These are not in the verse.
+      - id: sleep
+        text: Sleep early and eat bread.
+        feedback: These are not in the verse.
+      unsure: Read the verse shown with the question.
+      hint: Look for the word thanks.
+    - id: is-g03.u4.ca.4
+      goal: is-g03.u4.o3
+      kind: apply
+      rationale: Choosing a helper, from lesson 15.
+      type: choice
+      prompt: Omar wants a calm place to pray. Which fits best?
+      options:
+      - id: corner
+        text: A quiet corner.
+        correct: true
+        feedback: Yes. It has less noise.
+      - id: tv
+        text: Next to a loud show.
+        feedback: Noise makes it harder to think.
+      - id: ball
+        text: In the middle of a ball game.
+        feedback: The game keeps moving around him.
+      unsure: Which place is quiet?
+      hint: Calm means quiet.
+    - id: is-g03.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: remembering leading to a kind step.'
+      type: choice
+      prompt: A child remembers Allah before playtime. What fits next?
+      options:
+      - id: invite
+        text: Invite a child who is alone to play.
+        correct: true
+        feedback: Yes. That is a kind next step.
+      - id: push
+        text: Push ahead in the line.
+        feedback: That may upset others.
+      - id: hide
+        text: Hide the ball from everyone.
+        feedback: That stops others from playing.
+      unsure: Which act is kind?
+      hint: Think of others.
+  b:
+    id: is-g03.u4.cb
+    title: Check B
+    items:
+    - id: is-g03.u4.cb.1
+      goal: is-g03.u4.o1
+      kind: recall
+      rationale: Recall a way to remember someone.
+      type: choice
+      prompt: Which is one way to remember a friend?
+      options:
+      - id: note
+        text: Keep their note and read it.
+        correct: true
+        feedback: Yes. It brings them to mind.
+      - id: bin
+        text: Put the note in the bin.
+        feedback: Then it cannot remind you.
+      - id: shoe
+        text: Tie your shoe.
+        feedback: That is not about your friend.
+      unsure: Think of the parcel.
+      hint: The way should bring the friend to mind.
+    - id: is-g03.u4.cb.2
+      goal: is-g03.u4.o2
+      kind: source
+      show: q:20:14
+      rationale: Use of 20:14 to find the reason for prayer.
+      type: choice
+      prompt: This verse says to pray for which reason?
+      options:
+      - id: rem
+        text: To remember Allah.
+        correct: true
+        feedback: Yes. The verse says for remembrance.
+      - id: money
+        text: To get money.
+        feedback: The verse does not say that.
+      - id: fast
+        text: To say words quickly.
+        feedback: Speed is not in the verse.
+      unsure: Read the verse shown with the question.
+      hint: Look for the word remembrance.
+    - id: is-g03.u4.cb.3
+      goal: is-g03.u4.o3
+      kind: meaning
+      rationale: Meaning of set time from lesson 15.
+      type: choice
+      prompt: What is a set time?
+      options:
+      - id: chosen
+        text: A time chosen before.
+        correct: true
+        feedback: Yes. You know when it comes.
+      - id: any
+        text: Any time at all, by chance.
+        feedback: That is not chosen.
+      - id: place
+        text: A quiet room.
+        feedback: That is a place, not a time.
+      unsure: Set means chosen.
+      hint: Ask when.
+    - id: is-g03.u4.cb.4
+      goal: is-g03.u4.o4
+      kind: apply
+      rationale: Choosing a next step after remembering.
+      type: choice
+      prompt: Lee remembers Allah, then sees a friend with a heavy bag. What fits?
+      options:
+      - id: help
+        text: Offer to help carry it.
+        correct: true
+        feedback: Yes. It is a kind step.
+      - id: look
+        text: Look away and go.
+        feedback: The friend still needs help.
+      - id: tease
+        text: Tease the friend about the bag.
+        feedback: That is not kind.
+      unsure: What would help the friend?
+      hint: Think of a kind act.
+    - id: is-g03.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: prayer is more than fast words.'
+      type: choice
+      prompt: Who is using prayer to remember Allah?
+      options:
+      - id: slow
+        text: Ana prays calmly and thinks of Allah.
+        correct: true
+        feedback: Yes. She prays with care and meaning.
+      - id: rush
+        text: Bo hurries the words to finish first.
+        feedback: Rushing makes it hard to think.
+      - id: none
+        text: Cai only looks at his shoes and waits.
+        feedback: Prayer to remember needs thinking of Allah.
+      unsure: Which one is thinking of Allah?
+      hint: Think about calm and meaning.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

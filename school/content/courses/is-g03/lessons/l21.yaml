@@ -1,0 +1,169 @@
+id: is-g03.u6.l21
+unit: is-g03.u6
+number: 21
+slug: what-is-zakat
+title: Aunt Salma sets a share aside
+question: What is zakat?
+outcome:
+  id: is-g03.u6.o1
+  can: say zakat is a share some Muslims give, and sort given from kept
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: zakat
+  term: zakat
+  plain: a share that some Muslims give for people in need
+- id: share
+  term: share
+  plain: one part of something
+sources:
+- q:2:271
+steps:
+- id: open
+  title: Coins on a cloth
+  minutes: 2
+  blocks:
+  - type: story
+    text: Aunt Salma puts three coins on a cloth. She has enough for her home. "One part of what I have is for others,"
+      she says. She moves some coins to one side. Her nephew Idris watches closely.
+  - type: figure
+    asset: is-g03-coins
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Aunt Salma move coins aside?
+    options:
+    - id: give
+      text: To give them to people who need help.
+      correct: true
+      feedback: Yes. That is what her words point to.
+    - id: lose
+      text: To lose them on purpose.
+      feedback: She said one part is for others. Think about who those might be.
+    - id: count
+      text: Only to make a neat pile.
+      feedback: She said this part is for others. Think about what that means.
+    unsure: What did Aunt Salma say about one part?
+    hint: Find the words for others.
+- id: read
+  title: Read about zakat
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Zakat* is a share that some Muslims give. It goes to help people in need. A *share* is one part of something.
+
+
+      Some Muslims give it, when they have more than they need. The rest of what they have stays with them. Zakat
+      is not the whole of it. It is a part set aside.
+
+
+      A child does not need money to be kind. You will meet other ways to give soon.'
+  - type: source
+    ref: q:2:271
+    teach_heading: What the verse tells us
+    teach: This verse speaks about giving to the poor. It says giving quietly is better.
+    applies: Allah knows what people do, even when others do not see.
+  - type: gloss
+    term: zakat
+  - type: gloss
+    term: share
+  - type: example
+    title: Watch how
+    setup: Mr Nabil has saved more than his family needs.
+    moves:
+    - label: The share
+      text: He sets one part aside as zakat.
+    - label: The rest
+      text: He keeps the rest for his home.
+    - label: Who it helps
+      text: The share goes to people in need.
+- id: picture
+  title: How a share moves
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Follow the arrows.
+  - type: figure
+    asset: is-g03-u6-zakat
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: A story farmer gives a share of his grain. Where does each thing go?
+    categories:
+    - id: gift
+      label: Given away
+    - id: keep
+      label: Kept
+    items:
+    - id: share
+      text: The share set aside as zakat
+      category: gift
+      feedback: The share goes to someone in need.
+    - id: rest
+      text: The rest of the grain
+      category: keep
+      feedback: The farmer keeps the rest.
+    - id: bag
+      text: A bag handed to a family in need
+      category: gift
+      feedback: It is handed to others.
+    - id: home
+      text: The sacks left in his own store
+      category: keep
+      feedback: These stay with him.
+    hint: Ask who has it at the end.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence about zakat is right?
+    options:
+    - id: share
+      text: It is a share that some Muslims give.
+      correct: true
+      feedback: Yes. It is one part, given to help.
+    - id: all
+      text: A person gives away everything they own.
+      feedback: Zakat is one part. The rest stays with the person.
+    - id: every
+      text: Every child must pay it from pocket money.
+      feedback: The lesson says some Muslims give it. It does not ask this of a child.
+    reason:
+      prompt: Why does the giver keep the rest?
+      options:
+      - id: part
+        text: Zakat is only one share.
+        correct: true
+        feedback: Yes. A share is one part.
+      - id: none
+        text: Zakat takes everything.
+        feedback: Look at the cards. Only a share moves.
+    unsure: Is zakat all of something, or a part?
+    hint: Think about the word share.
+    retry:
+      prompt: Aunt Salma has ten dates. She shares out one for a neighbour. Which word fits that part?
+      options:
+      - id: share
+        text: A share.
+        correct: true
+        feedback: Yes. It is one part of what she has.
+      - id: all
+        text: All of it.
+        feedback: She gave only one of the ten. Think about one part.
+recall:
+- id: is-g03.u6.l21.r1
+  q: What is zakat?
+  a: A share that some Muslims give for people in need.
+- id: is-g03.u6.l21.r2
+  q: What is a share?
+  a: One part of something.
+paper:
+  title: A share in a picture
+  text: Draw ten small circles. Colour one circle. Write what that share is for.

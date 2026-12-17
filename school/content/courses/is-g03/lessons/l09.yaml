@@ -1,0 +1,171 @@
+id: is-g03.u3.l9
+unit: is-g03.u3
+number: 9
+slug: the-last-day
+title: A name to learn
+question: What do Muslims call the Last Day?
+outcome:
+  id: is-g03.u3.o1
+  can: name the Last Day and say Allah is fair to everyone
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: last-day
+  term: Last Day
+  plain: the name Muslims use for one of the six beliefs
+- id: fair
+  term: fair
+  plain: treating each one rightly
+sources:
+- h:muslim-8-g03
+steps:
+- id: open
+  title: A new morning
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Adam opens his window. The sun is coming up over the hills. "Today is the first day of my holiday," he says. His aunt smiles. "Days have names," she says. "Muslims have a name for a very special one. It is one of their six beliefs."
+  - type: figure
+    asset: is-g03-sunrise-window
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Adam learn next?
+    options:
+    - id: name
+      text: The name of that special day.
+      correct: true
+      feedback: Yes. His aunt says Muslims have a name for it.
+    - id: holiday
+      text: The name of his holiday.
+      feedback: His aunt speaks about a day Muslims believe in. Read her words again.
+    - id: hills
+      text: The names of the hills.
+      feedback: The hills are in the picture. His aunt is talking about a day.
+    unsure: What did his aunt say Muslims have a name for?
+    hint: Listen to the words about a special one.
+- id: read
+  title: Read about the Last Day
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims call it the *Last Day*. It is one of their six beliefs. Muslims believe Allah will be *fair* to everyone on that day.
+
+      To be fair is to treat each one rightly. We name this day. We do not try to picture it. We can say what Muslims believe, and stop there.
+
+      You can learn a new name like any other word. Say it slowly. Then say what it is part of.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: What the report tells us
+    teach: |
+      A visitor asked Prophet Muhammad what belief is. His answer names six things. The Last Day is one of them.
+  - type: gloss
+    term: last-day
+  - type: gloss
+    term: fair
+  - type: example
+    title: Watch how
+    setup: Hana wants to say the fifth belief in one sentence.
+    moves:
+    - label: Say the name
+      text: '"Muslims believe in the Last Day."'
+    - label: Add one thing
+      text: '"They believe Allah will be fair to everyone."'
+    - label: Stop there
+      text: She does not guess what the day looks like.
+- id: picture
+  title: Say only what we know
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture has Last Day in the middle. Three circles join it. Use them to sort the sentences.
+  - type: figure
+    asset: is-g03-u3-last-day
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which sentences match the picture?
+    categories:
+    - id: 'yes'
+      label: In the picture
+    - id: 'no'
+      label: Not in the picture
+    items:
+    - id: s1
+      text: It is one of six beliefs.
+      category: 'yes'
+      feedback: Yes, one circle says this.
+    - id: s2
+      text: Allah is fair.
+      category: 'yes'
+      feedback: Yes, one circle says this.
+    - id: s3
+      text: The day has a certain colour.
+      category: 'no'
+      feedback: No circle says that. We do not picture the day.
+    - id: s4
+      text: The day comes next week.
+      category: 'no'
+      feedback: No circle gives a date. We do not guess one.
+    after: Muslims name the day and do not picture it.
+    hint: Read each circle again.
+    unsure: Find each sentence in a circle. Is it there?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yusuf is asked, "What is the Last Day?" Which answer is best?
+    options:
+    - id: name
+      text: It is one of the six beliefs. Allah will be fair.
+      correct: true
+      feedback: Yes. He says what he learned and no more.
+    - id: draw
+      text: It looks just like my drawing.
+      feedback: Nobody in this lesson pictures the day. A drawing would be a guess.
+    - id: date
+      text: It is the last day of the school week.
+      feedback: The school week has its own last day. This is a belief.
+    reason:
+      prompt: Why is that answer best?
+      options:
+      - id: learned
+        text: It says only what Muslims believe.
+        correct: true
+        feedback: Yes. It does not add a guess.
+      - id: long
+        text: It is the longest answer.
+        feedback: A long answer can still be a guess. Look at what it says.
+    unsure: Think about what the lesson said, and what it did not say.
+    hint: The best answer uses the words from the reading.
+    retry:
+      prompt: Mina asks, "Can we say what that day looks like?" What can Yusuf say?
+      options:
+      - id: 'no'
+        text: We name it. We do not picture it.
+        correct: true
+        feedback: Yes. That is a calm, honest answer.
+      - id: 'yes'
+        text: Yes, I can make it up.
+        feedback: Making it up would be a guess. We stop at what Muslims believe.
+recall:
+- id: is-g03.u3.l9.r1
+  q: What do Muslims call the day in this lesson?
+  a: The Last Day.
+- id: is-g03.u3.l9.r2
+  q: What do Muslims believe about Allah on that day?
+  a: Allah will be fair to everyone.
+paper:
+  title: Write two sentences
+  text: |
+    Write the name of the belief. Then write one sentence with the word fair. Do not draw the day.

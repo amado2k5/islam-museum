@@ -1,0 +1,157 @@
+id: is-g03.u6.l22
+unit: is-g03.u6
+number: 22
+slug: what-is-sadaqah
+title: A broom by the floor
+question: What is sadaqah?
+outcome:
+  id: is-g03.u6.o2
+  can: name a kind act that counts as sadaqah
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sadaqah
+  term: sadaqah
+  plain: a good act or gift done as charity
+- id: charity
+  term: charity
+  plain: a good thing given or done to help
+sources:
+- h:bukhari-6021-g03
+steps:
+- id: open
+  title: Sweeping up
+  minutes: 2
+  blocks:
+  - type: story
+    text: Leaves and crumbs lie on the hall floor. Idris has no money at all. He takes the broom from the corner.
+      He sweeps the floor so that others can sit. His grandma smiles. "That is a good gift," she says.
+  - type: figure
+    asset: is-g03-broom
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Grandma calls it a gift. What did Idris give?
+    options:
+    - id: help
+      text: His help and his effort.
+      correct: true
+      feedback: Yes. He gave his work to help others.
+    - id: money
+      text: A bag of coins.
+      feedback: The story says Idris has no money.
+    - id: broom
+      text: A new broom for each person.
+      feedback: He used the broom. He did not give brooms away.
+    unsure: What did Idris do? Did he use money?
+    hint: Think about what his hands did.
+- id: read
+  title: Read about sadaqah
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Sadaqah* is a good act or gift done as charity. *Charity* means helping by giving or doing good.
+
+
+      Zakat is one kind of share. Sadaqah is wider. It can be a coin, but it does not have to be. It can be your
+      time or your help. It can be picking up litter.
+
+
+      A kind act can be done by a child. It can be done today, with no money.'
+  - type: source
+    ref: h:bukhari-6021-g03
+    teach_heading: What the report tells us
+    teach: Prophet Muhammad said that every good deed is charity.
+    applies: Sweeping a floor to help others is a good deed.
+  - type: gloss
+    term: sadaqah
+  - type: gloss
+    term: charity
+  - type: example
+    title: Watch how
+    setup: Mona sees her friend struggle with a zip.
+    moves:
+    - label: The good act
+      text: She helps to pull the zip up.
+    - label: Why it counts
+      text: It is a good deed, so it is charity.
+- id: picture
+  title: Good deeds with no money
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the picture. The middle says Good deeds. Each circle is a deed with no money.
+  - type: figure
+    asset: is-g03-u6-good-deeds
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which circle names something you could do with a broom?
+    options:
+    - id: sweep
+      text: Sweep a floor
+      correct: true
+      feedback: Yes. Sweeping uses a broom to help.
+    - id: door
+      text: Hold a door
+      feedback: Holding a door uses your hands. Which one needs a broom?
+    - id: crayon
+      text: Share a crayon
+      feedback: Sharing a crayon is kind too. Which one needs a broom?
+    unsure: What do you do with a broom?
+    hint: It keeps floors clean.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yara has no coins. Which of these is sadaqah?
+    options:
+    - id: help
+      text: She helps a classmate pick up fallen books.
+      correct: true
+      feedback: Yes. It is a good deed that helps.
+    - id: nothing
+      text: She cannot give, because she has no coins.
+      feedback: The report says every good deed is charity. Coins are not needed.
+    - id: hide
+      text: She hides the books for a joke.
+      feedback: That makes trouble. Find a good deed.
+    reason:
+      prompt: Why does it count without money?
+      options:
+      - id: deed
+        text: Every good deed is charity.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: rich
+        text: Only rich people can give.
+        feedback: The report speaks of good deeds, not of riches.
+    unsure: Is there a good deed here that needs no coins?
+    hint: Look for a choice that helps someone.
+    retry:
+      prompt: Sami sees an old neighbour with a heavy bag. What is sadaqah?
+      options:
+      - id: tell
+        text: He tells a grown-up so they can help carry it.
+        correct: true
+        feedback: Yes. Getting help is a good deed too.
+      - id: watch
+        text: He watches and says it is not his job.
+        feedback: Think about one good thing he could do.
+recall:
+- id: is-g03.u6.l22.r1
+  q: What did Prophet Muhammad say about good deeds?
+  a: Every good deed is charity.
+- id: is-g03.u6.l22.r2
+  q: Does sadaqah need money?
+  a: No. Time, help and kind words count.
+paper:
+  title: A good-deed card
+  text: Draw one good deed with no money. Write one sentence about who it helps.

@@ -1,0 +1,292 @@
+id: is-g03.u7
+number: 7
+slug: unit-7
+title: Giving with a good heart
+question: How should a gift be given?
+intro: |-
+  A gift can be small or large. In this unit you think about how to give it. You meet a quiet gift, kind words, a grain and safe help.
+lessons:
+- is-g03.u7.l25
+- is-g03.u7.l26
+- is-g03.u7.l27
+- is-g03.u7.l28
+likely_error: Thinking a gift should be shown off so others see.
+repair: Quiet giving keeps the other person's dignity.
+summary_points:
+- Giving openly is good. Giving quietly to the poor is better, the verse says.
+- A kind word is better than charity followed by hurt.
+- A small gift can grow into much good, like a grain.
+- Help with a grown-up you trust, in a safe way.
+key_visual: is-g03-u7-grain-growth
+handout:
+  title: Seed and many grains
+  task: |-
+    Draw one seed and many grains. Write one kind act on each grain. Ring the act you like best.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g03.u7.inv
+  title: Seeds of kindness
+  minutes: 15
+  brief: Think of small gifts. Then draw one seed growing into many grains.
+  steps:
+  - id: sort
+    title: Find the gentle gifts
+    minutes: 5
+    blocks:
+    - type: text
+      text: |-
+        Children give in many ways. Some ways keep the other person feeling respected.
+    - type: sort
+      id: gifts
+      evidence: guided
+      prompt: Sort these ways of giving.
+      categories:
+      - id: gentle
+        label: Gentle and kind
+      - id: hurt
+        label: Could hurt
+      items:
+      - id: s1
+        text: Sharing a snack quietly.
+        category: gentle
+        feedback: The other child gets food without an audience.
+      - id: s2
+        text: Telling everyone who got your old coat.
+        category: hurt
+        feedback: That can make the person feel small.
+      - id: s3
+        text: Saying "Glad to help" with a smile.
+        category: gentle
+        feedback: Kind words go well with a gift.
+      - id: s4
+        text: Saying "You owe me now."
+        category: hurt
+        feedback: This turns a gift into a price.
+      hint: Think how the other person would feel.
+  - id: draw
+    title: Draw your seed
+    minutes: 10
+    blocks:
+    - type: text
+      text: |-
+        Draw a seed at the bottom of your paper. Draw grains above it. Write a kind act on each grain.
+    - type: teachback
+      id: tell
+      prompt: Choose one act on your drawing. Say how to do it gently.
+      model: I can help tidy the books. I will do it calmly and not show off.
+      criteria:
+      - My act is kind and safe.
+      - It needs no money.
+      - I say how to do it gently.
+  product: A seed drawing with a kind act on each grain.
+  self_check:
+  - Each act needs no money.
+  - Each act is safe.
+  - My words are kind.
+  paper: Draw the seed and grains on one sheet. Write one kind act on each grain.
+checks:
+  a:
+    id: is-g03.u7.ca
+    title: Check A
+    items:
+    - id: is-g03.u7.ca.1
+      goal: is-g03.u7.o1
+      kind: recall
+      rationale: Recall of quiet giving.
+      type: choice
+      prompt: What is a quiet gift?
+      options:
+      - id: q
+        text: A gift given without showing off.
+        correct: true
+        feedback: Yes. It does not try to get attention.
+      - id: s
+        text: A gift that makes no sound.
+        feedback: Quiet here is about not showing off.
+      - id: n
+        text: A gift nobody ever gets.
+        feedback: A quiet gift still reaches someone.
+      unsure: Think about who is watching.
+      hint: It is about showing off.
+    - id: is-g03.u7.ca.2
+      goal: is-g03.u7.o2
+      kind: meaning
+      rationale: Meaning of hurting words.
+      type: choice
+      prompt: Which words would hurt after a gift?
+      options:
+      - id: h
+        text: '"Now you owe me."'
+        correct: true
+        feedback: Yes. These words ask for a price.
+      - id: k
+        text: '"I am glad to share."'
+        feedback: These words are kind.
+      - id: f
+        text: '"Enjoy it."'
+        feedback: These words are friendly.
+      unsure: Which words ask for something back?
+      hint: Look for a price.
+    - id: is-g03.u7.ca.3
+      goal: is-g03.u7.o3
+      kind: source
+      rationale: Source use of the grain verse.
+      show: q:2:261
+      type: choice
+      prompt: In the verse, how many ears does one grain grow?
+      options:
+      - id: '7'
+        text: Seven
+        correct: true
+        feedback: Yes. The verse says seven ears.
+      - id: '2'
+        text: Two
+        feedback: Look at the verse again for the number of ears.
+      - id: '100'
+        text: One hundred
+        feedback: A hundred is the number of grains in each ear.
+      unsure: Read the verse slowly.
+      hint: The number comes before the word "ears".
+    - id: is-g03.u7.ca.4
+      goal: is-g03.u7.o4
+      kind: apply
+      rationale: Applying safe help.
+      type: choice
+      prompt: A grown-up is nearby and a friend drops books. What do you do?
+      options:
+      - id: h
+        text: Help pick them up carefully.
+        correct: true
+        feedback: Yes. This is safe help.
+      - id: l
+        text: Laugh and walk away.
+        feedback: That does not help, and it may hurt.
+      - id: t
+        text: Throw the books to them.
+        feedback: Throwing could hurt someone.
+      unsure: Which choice is kind and safe?
+      hint: Think about careful hands.
+    - id: is-g03.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new setting.
+      type: choice
+      prompt: A child gives a drawing to a friend. Which way is gentle?
+      options:
+      - id: q
+        text: She hands it over calmly and says, "For you."
+        correct: true
+        feedback: Yes. It is calm and kind.
+      - id: b
+        text: She says, "Mine is better than yours could be."
+        feedback: These words can hurt.
+      - id: c
+        text: She asks for two toys back.
+        feedback: Then it is a swap, not a gift.
+      unsure: Which way keeps the friend feeling respected?
+      hint: Look for calm words and no price.
+  b:
+    id: is-g03.u7.cb
+    title: Check B
+    items:
+    - id: is-g03.u7.cb.1
+      goal: is-g03.u7.o2
+      kind: recall
+      rationale: Recall of the kind word verse.
+      type: choice
+      prompt: What does the verse say is better than charity followed by hurt?
+      options:
+      - id: k
+        text: A kind word with forgiveness.
+        correct: true
+        feedback: Yes. That is what the verse says.
+      - id: m
+        text: A bigger coin.
+        feedback: The verse speaks about words, not size.
+      - id: s
+        text: A long speech.
+        feedback: It is a kind word, not a long one.
+      unsure: Think about lesson two.
+      hint: It is something you say.
+    - id: is-g03.u7.cb.2
+      goal: is-g03.u7.o1
+      kind: meaning
+      rationale: Meaning of dignity.
+      type: choice
+      prompt: What does dignity mean here?
+      options:
+      - id: r
+        text: Feeling respected and not made small.
+        correct: true
+        feedback: Yes. That is what a quiet gift helps keep.
+      - id: w
+        text: Having lots of money.
+        feedback: Dignity is not about money.
+      - id: c
+        text: Being clapped for.
+        feedback: Clapping is praise. Dignity is about respect.
+      unsure: Think about the new boy and the crayons.
+      hint: It is about respect.
+    - id: is-g03.u7.cb.3
+      goal: is-g03.u7.o4
+      kind: source
+      rationale: Source use of the report on helping.
+      show: h:bukhari-2989-g03
+      type: choice
+      prompt: What counts as charity in this report?
+      options:
+      - id: a
+        text: Helping someone with their load.
+        correct: true
+        feedback: Yes. The report names this.
+      - id: b
+        text: Winning a race.
+        feedback: The report does not speak of races.
+      - id: c
+        text: Keeping every toy.
+        feedback: Keeping is not helping.
+      unsure: Read the report shown with the question.
+      hint: Which act helps another person?
+    - id: is-g03.u7.cb.4
+      goal: is-g03.u7.o3
+      kind: apply
+      rationale: Applying the grain picture.
+      type: choice
+      prompt: Sami teaches a friend one new word. What is true?
+      options:
+      - id: g
+        text: A small gift can do much good.
+        correct: true
+        feedback: Yes. The friend may use it many times.
+      - id: n
+        text: It is too small to count.
+        feedback: The grain was small too.
+      - id: m
+        text: Only food can be a gift.
+        feedback: Help and teaching can be gifts.
+      unsure: Think about the grain.
+      hint: Small things can grow.
+    - id: is-g03.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new setting.
+      type: choice
+      prompt: You want to help a neighbour with a garden. What first?
+      options:
+      - id: a
+        text: Ask a grown-up you trust.
+        correct: true
+        feedback: Yes. Ask first, then help safely.
+      - id: b
+        text: Go alone without telling anyone.
+        feedback: That is not safe. Ask a grown-up first.
+      - id: c
+        text: Tell the class how kind you are.
+        feedback: Helping does not need showing off.
+      unsure: What keeps you safe?
+      hint: Look for the first step on the strip.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

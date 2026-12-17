@@ -1,0 +1,156 @@
+id: is-g03.u7.l25
+unit: is-g03.u7
+number: 25
+slug: why-give-quietly
+title: The parcel on the step
+question: Why give quietly?
+outcome:
+  id: is-g03.u7.o1
+  can: choose a quiet gift and say that it protects the other person's feelings
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: quiet-gift
+  term: quiet gift
+  plain: a gift given without showing off
+- id: dignity
+  term: dignity
+  plain: feeling respected and not made small
+sources:
+- q:2:271
+steps:
+- id: open
+  title: A spare set of crayons
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Omar has a spare set of crayons. A new boy in class has none. Omar could hand them over in front of everyone. Or he could slip them into the boy's tray before lunch.
+  - type: figure
+    asset: is-g03-letters-parcel
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which way might feel kinder to the new boy?
+    options:
+    - id: quiet
+      text: Leaving them quietly in his tray.
+      correct: true
+      feedback: Yes. The boy gets the crayons, and nobody stares at him.
+    - id: loud
+      text: Holding them up so the whole class cheers.
+      feedback: Some children like cheers. A new boy might feel shy with everyone looking.
+    - id: keep
+      text: Keeping them safe at home.
+      feedback: Then the boy still has no crayons. Think how he can get them.
+    unsure: Imagine you are new. Would you like everyone watching?
+    hint: Think about who is looking at the boy.
+- id: read
+  title: Read about quiet giving
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Some gifts are given where people can see. Some are *quiet gifts*. A quiet gift is given without showing off.
+
+      When you give quietly, the other person keeps their *dignity*. That means they still feel respected. Nobody needs to know they needed help.
+
+      Think of the crayons again. Omar can give them without any fuss.
+  - type: source
+    ref: q:2:271
+    teach_heading: What the verse tells us
+    teach: |-
+      The verse says giving openly is good. It says giving quietly to the poor is better. It also says Allah knows what you do.
+    applies: |-
+      So a quiet gift is not wasted. Muslims believe Allah knows about it.
+  - type: gloss
+    term: quiet-gift
+  - type: gloss
+    term: dignity
+  - type: example
+    title: Watch how
+    setup: Hana sees that Adam forgot his snack. She wants to help.
+    moves:
+    - label: What Hana does
+      text: She offers him half of hers in a low voice.
+    - label: Why she does it
+      text: Adam can say yes without feeling shy.
+- id: picture
+  title: Two ways to give
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The picture shows two ways to give. Both give something. Look at who knows about each gift.
+  - type: figure
+    asset: is-g03-u7-two-gifts
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Sami puts a note and a pencil in a desk when nobody is looking. Which card is this?
+    options:
+    - id: quiet
+      text: 'Quiet gift: few know'
+      correct: true
+      feedback: Yes. Few people know, so it is a quiet gift.
+    - id: open
+      text: 'Open gift: others see'
+      feedback: Look again. Nobody was looking when Sami did it.
+    unsure: Did other people watch Sami?
+    hint: Read the small words on each card.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Mina wants to give her old storybook to a classmate. Which is the quiet way?
+    options:
+    - id: aside
+      text: She gives it to him after class, just the two of them.
+      correct: true
+      feedback: Yes. He gets the book without an audience.
+    - id: shout
+      text: She calls out, "Here, you need a book!"
+      feedback: Everyone turns to look. He might feel small.
+    - id: list
+      text: She tells her friends about it first.
+      feedback: Then others know before he even gets it.
+    unsure: Think about who hears and who sees.
+    hint: Which way has the fewest people watching?
+    reason:
+      prompt: Why can a quiet gift be kinder?
+      options:
+      - id: respect
+        text: It helps the other person feel respected.
+        correct: true
+        feedback: Yes. That is keeping their dignity.
+      - id: praise
+        text: It brings the giver more clapping.
+        feedback: A quiet gift brings less clapping. Think about the person receiving it.
+    retry:
+      prompt: Yusuf wants to help a friend who has no lunch money today. What is quiet?
+      options:
+      - id: low
+        text: Sharing his food quietly at the table.
+        correct: true
+        feedback: Yes. The friend eats and nobody is told.
+      - id: announce
+        text: Telling the class his friend has no money.
+        feedback: That shares something private. The friend might feel shy.
+recall:
+- id: is-g03.u7.l25.r1
+  q: What is a quiet gift?
+  a: A gift given without showing off.
+- id: is-g03.u7.l25.r2
+  q: What does the verse say about giving quietly to the poor?
+  a: It says this is better, though giving openly is good too.
+paper:
+  title: A quiet card
+  text: |-
+    Draw a small gift on your paper. Write one way to give it quietly. Add one sentence that begins with "Because".

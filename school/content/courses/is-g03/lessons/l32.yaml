@@ -1,0 +1,172 @@
+id: is-g03.u8.l32
+unit: is-g03.u8
+number: 32
+slug: can-you-tell-about-two-actions
+title: Make your two-part poster
+question: Can you tell someone about two actions?
+outcome:
+  id: is-g03.u8.o4
+  can: write two sentences that each give an action and one reason, and say them aloud
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: explain
+  term: explain
+  plain: to tell why in your own words
+sources:
+- h:bukhari-6021-g03
+- q:2:152
+steps:
+- id: open
+  title: A box of crayons
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Hamza opens his box of crayons. He will make a poster about two actions. He wants to tell why each one matters.
+  - type: figure
+    asset: is-g03-crayons
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should each part of his poster have?
+    options:
+    - id: both
+      text: An action and one reason.
+      correct: true
+      feedback: Yes. One clear reason for each action is enough.
+    - id: long
+      text: A very long story.
+      feedback: A reason can be short. One sentence works well.
+    - id: picture
+      text: Only a picture.
+      feedback: A picture helps, but it does not say why.
+    unsure: What helps someone understand why?
+    hint: Think about the word "because".
+- id: read
+  title: Read about explaining
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      To *explain* is to tell why in your own words. You can use the word because.
+
+      One reason is enough. It does not need to be long. It should be clear and true.
+
+      Think about the two actions you know best. One is prayer. The other is charity.
+
+      First name the action. Then say because. Then give your reason. Read it aloud and listen.
+  - type: source
+    ref: q:2:152
+    teach_heading: A reason for prayer
+    teach: |-
+      The verse says to remember Allah, and He will remember you. It also says to give thanks to Him.
+    applies: |-
+      So one reason for prayer is thanking Allah. Another is remembering Him.
+  - type: source
+    ref: h:bukhari-6021-g03
+    teach_heading: A reason for giving
+    teach: |-
+      Prophet Muhammad said that every good deed is charity.
+    applies: |-
+      So one reason for giving is that it does good. Money is not needed.
+  - type: gloss
+    term: explain
+  - type: example
+    title: Watch how
+    setup: Hamza writes two sentences.
+    moves:
+    - label: Prayer
+      text: Muslims pray because they want to thank Allah.
+    - label: Giving
+      text: Muslims give because a good deed is charity.
+- id: picture
+  title: Build a reason
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The strip shows how to make one reason. Follow it from left to right.
+  - type: figure
+    asset: is-g03-u8-reason-card
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the words in order to make one sentence.
+    items:
+    - id: r
+      text: they want to thank Allah.
+    - id: a
+      text: Muslims pray
+    - id: b
+      text: because
+    orders:
+    - - a
+      - b
+      - r
+    why: First the action, then because, then the reason.
+    hint: Start with the action.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: teachback
+    id: say
+    prompt: Write two sentences on paper. One is about prayer, one about charity. Say them aloud.
+    model: Muslims pray because they want to remember Allah. Muslims give charity because a good deed can help someone.
+    criteria:
+    - It names prayer and gives one reason.
+    - It names giving and gives one reason.
+    - Each reason uses my own words.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence explains why charity matters?
+    options:
+    - id: why
+      text: Charity matters because it helps someone and is a good deed.
+      correct: true
+      feedback: Yes. It names the action and says why.
+    - id: name
+      text: Charity is called charity.
+      feedback: This gives a name, not a reason.
+    - id: what
+      text: Charity can be a coin.
+      feedback: This tells what it can be. It does not say why.
+    unsure: Which one says why, not just what?
+    hint: Look for "because".
+    reason:
+      prompt: Is one reason enough?
+      options:
+      - id: 'yes'
+        text: Yes, if it is clear and true.
+        correct: true
+        feedback: Yes. A short clear reason works.
+      - id: 'no'
+        text: No, only a long list counts.
+        feedback: A long list is not needed. Clear words matter most.
+    retry:
+      prompt: Which sentence explains why prayer matters?
+      options:
+      - id: rem
+        text: Prayer matters because it helps a Muslim remember Allah.
+        correct: true
+        feedback: Yes. That gives a reason.
+      - id: just
+        text: Prayer is something people do.
+        feedback: This says what, not why.
+recall:
+- id: is-g03.u8.l32.r1
+  q: What does explain mean?
+  a: To tell why in your own words.
+- id: is-g03.u8.l32.r2
+  q: Give one reason each for prayer and charity.
+  a: Prayer helps remember Allah. Charity is a good deed that helps.
+paper:
+  title: My two actions poster
+  text: |-
+    Fold a paper in half. On each side draw one action. Write one reason under it. Tell a grown-up you trust, or say it to yourself.

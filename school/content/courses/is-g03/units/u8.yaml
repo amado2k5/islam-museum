@@ -1,0 +1,292 @@
+id: is-g03.u8
+number: 8
+slug: unit-8
+title: Why two actions matter
+question: Can you explain why prayer and charity matter?
+intro: |-
+  This is the last unit. You choose two actions, prayer and charity. You give one reason for each, in your own words.
+lessons:
+- is-g03.u8.l29
+- is-g03.u8.l30
+- is-g03.u8.l31
+- is-g03.u8.l32
+likely_error: Thinking one reason must be long.
+repair: One clear reason in your own words is enough.
+summary_points:
+- Muslims pray to remember, thank and ask Allah.
+- Every good deed is charity, a report says.
+- Belief in Allah links prayer and giving.
+- One clear reason is enough to explain an action.
+key_visual: is-g03-u8-three-links
+handout:
+  title: My two-part card
+  task: |-
+    Make a card with two parts. Draw an action on each part. Write one reason under each one. Say it aloud.
+  needs: Paper and crayons or a pencil.
+investigation:
+  id: is-g03.u8.inv
+  title: Two actions, two reasons
+  minutes: 15
+  brief: Make a poster about prayer and giving. Give one reason for each.
+  steps:
+  - id: match
+    title: Match actions and reasons
+    minutes: 5
+    blocks:
+    - type: text
+      text: |-
+        Some sentences are about prayer. Some are about giving.
+    - type: sort
+      id: match
+      evidence: guided
+      prompt: Sort each reason under its action.
+      categories:
+      - id: pray
+        label: Prayer
+      - id: give
+        label: Giving
+      items:
+      - id: r1
+        text: It helps a Muslim remember Allah.
+        category: pray
+        feedback: The verse joins prayer and remembering.
+      - id: r2
+        text: It is a good deed for someone else.
+        category: give
+        feedback: A good deed can be charity.
+      - id: r3
+        text: It is a way to thank Allah.
+        category: pray
+        feedback: Muslims thank Allah in prayer.
+      - id: r4
+        text: It can help a person with a load.
+        category: give
+        feedback: Helping with a load is one kind of charity.
+      hint: 'Ask who the sentence is about: Allah, or another person.'
+  - id: make
+    title: Make your poster
+    minutes: 10
+    blocks:
+    - type: text
+      text: |-
+        Draw two sides on your paper. Put one action on each side. Write one reason under each.
+    - type: teachback
+      id: say
+      prompt: Say your two sentences aloud.
+      model: Muslims pray because they remember Allah. Muslims give because it helps others.
+      criteria:
+      - I named two actions.
+      - I gave one reason for each.
+      - I used my own words.
+  product: A poster with two actions and one reason for each.
+  self_check:
+  - My poster shows two actions.
+  - Each action has one reason.
+  - I said it aloud.
+  paper: Fold a sheet in half. Draw and write one action and reason on each side.
+checks:
+  a:
+    id: is-g03.u8.ca
+    title: Check A
+    items:
+    - id: is-g03.u8.ca.1
+      goal: is-g03.u8.o1
+      kind: recall
+      rationale: Recall of a reason for prayer.
+      type: choice
+      prompt: Which is a reason Muslims pray?
+      options:
+      - id: r
+        text: To remember Allah.
+        correct: true
+        feedback: Yes. Remembering is one reason.
+      - id: g
+        text: To win a game.
+        feedback: Prayer is not a game.
+      - id: t
+        text: To tidy a room.
+        feedback: Tidying is a different job.
+      unsure: Think about the quiet corner lesson.
+      hint: It is about Allah.
+    - id: is-g03.u8.ca.2
+      goal: is-g03.u8.o3
+      kind: meaning
+      rationale: Meaning of the link.
+      type: choice
+      prompt: What links prayer and giving for a Muslim?
+      options:
+      - id: b
+        text: Belief in Allah.
+        correct: true
+        feedback: Yes. Both grow from belief.
+      - id: m
+        text: Money in a pocket.
+        feedback: Prayer needs no money, and giving may not either.
+      - id: w
+        text: The weather.
+        feedback: Weather does not join these two.
+      unsure: What was in the middle of the picture?
+      hint: Think about what Yusra thought first.
+    - id: is-g03.u8.ca.3
+      goal: is-g03.u8.o2
+      kind: source
+      rationale: Source use of the good deed report.
+      show: h:bukhari-6021-g03
+      type: choice
+      prompt: According to the report, what is charity?
+      options:
+      - id: d
+        text: Every good deed.
+        correct: true
+        feedback: Yes. The report says every good deed.
+      - id: c
+        text: Only coins.
+        feedback: The report says more than coins.
+      - id: b
+        text: Only bread.
+        feedback: Bread can be a gift, but the report says more.
+      unsure: Read the report shown.
+      hint: Look at the first word about deeds.
+    - id: is-g03.u8.ca.4
+      goal: is-g03.u8.o4
+      kind: apply
+      rationale: Applying how to explain.
+      type: choice
+      prompt: Which sentence gives an action and a reason?
+      options:
+      - id: r
+        text: Muslims give because it helps others.
+        correct: true
+        feedback: Yes. It has both parts.
+      - id: a
+        text: Muslims give.
+        feedback: This has an action but no reason.
+      - id: w
+        text: Because it is nice.
+        feedback: This has a reason but no action.
+      unsure: Look for two parts.
+      hint: Find "because" and an action before it.
+    - id: is-g03.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new action.
+      type: choice
+      prompt: Rana helps lay the table. Which sentence explains why it matters?
+      options:
+      - id: h
+        text: It matters because it helps the people eating.
+        correct: true
+        feedback: Yes. It gives a clear reason.
+      - id: n
+        text: It matters because it is laying the table.
+        feedback: That only says the action again.
+      - id: t
+        text: The table is brown.
+        feedback: This does not give a reason.
+      unsure: Which sentence says why?
+      hint: A reason says who or what it helps.
+  b:
+    id: is-g03.u8.cb
+    title: Check B
+    items:
+    - id: is-g03.u8.cb.1
+      goal: is-g03.u8.o2
+      kind: recall
+      rationale: Recall of the meaning of charity.
+      type: choice
+      prompt: What is charity?
+      options:
+      - id: g
+        text: A gift or good act without asking for pay.
+        correct: true
+        feedback: Yes. That is charity.
+      - id: s
+        text: A thing you sell.
+        feedback: Selling asks for pay.
+      - id: t
+        text: A school test.
+        feedback: A test is not a gift.
+      unsure: Think about the basket.
+      hint: It is about giving.
+    - id: is-g03.u8.cb.2
+      goal: is-g03.u8.o4
+      kind: meaning
+      rationale: Meaning of explain.
+      type: choice
+      prompt: What does explain mean?
+      options:
+      - id: w
+        text: To tell why in your own words.
+        correct: true
+        feedback: Yes. That is explaining.
+      - id: c
+        text: To copy a long page.
+        feedback: Copying does not show why.
+      - id: q
+        text: To stay quiet.
+        feedback: Explaining needs words, spoken or written.
+      unsure: Think about the poster lesson.
+      hint: It is about why.
+    - id: is-g03.u8.cb.3
+      goal: is-g03.u8.o1
+      kind: source
+      rationale: Source use of the prayer verse.
+      show: q:20:14
+      type: choice
+      prompt: What does this verse ask prayer to help with?
+      options:
+      - id: r
+        text: Remembering Allah.
+        correct: true
+        feedback: Yes. The verse joins prayer and remembering.
+      - id: p
+        text: Playing longer.
+        feedback: The verse does not speak of play.
+      - id: s
+        text: Selling things.
+        feedback: The verse does not speak of selling.
+      unsure: Read the end of the verse.
+      hint: Look for a word about remembering.
+    - id: is-g03.u8.cb.4
+      goal: is-g03.u8.o3
+      kind: apply
+      rationale: Applying the link.
+      type: choice
+      prompt: A Muslim prays in the morning and later shares lunch. What joins them?
+      options:
+      - id: b
+        text: Belief in Allah.
+        correct: true
+        feedback: Yes. Belief can lead to both.
+      - id: h
+        text: Being tired.
+        feedback: Being tired does not explain either action.
+      - id: r
+        text: The colour of the lunch box.
+        feedback: Colour has nothing to do with it.
+      unsure: What leads a Muslim to pray?
+      hint: Think of the middle of the picture.
+    - id: is-g03.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a likely error.
+      type: choice
+      prompt: Ali says, "My reason is too short to count." What can you say?
+      options:
+      - id: o
+        text: One clear reason is enough.
+        correct: true
+        feedback: Yes. Short and clear works well.
+      - id: l
+        text: You need a whole page.
+        feedback: A long page is not needed.
+      - id: n
+        text: Do not give any reason.
+        feedback: A reason helps others understand.
+      unsure: Does a reason need to be long?
+      hint: Think about the posters.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

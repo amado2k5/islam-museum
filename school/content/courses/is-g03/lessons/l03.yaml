@@ -1,0 +1,117 @@
+id: is-g03.u1.l3
+unit: is-g03.u1
+number: 3
+slug: who-is-allah
+title: Looking at the night sky
+question: Who is Allah, in one sentence?
+outcome:
+  id: is-g03.u1.o3
+  can: say that Allah is One and that nothing is like Allah
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: one, term: One, plain: "only one, with no partner" }
+  - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
+sources: ["q:112:1-4"]
+
+steps:
+  - id: open
+    title: A question at night
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf looks out at the night sky. He sees a thin moon and many small stars. "Is Allah like the moon?" he asks. His uncle sits down beside him. He is glad Yusuf asked a question. "No," he says. "Nothing is like Allah. Let us read what the Qur'an says."
+      - type: figure
+        asset: is-g03-night-sky
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Yusuf ask about?
+        options:
+          - { id: allah, text: Whether Allah is like the moon., correct: true, feedback: "Yes. That is Yusuf's question to his uncle." }
+          - { id: bed, text: Whether it is time for bed., feedback: "It is night, but Yusuf asks about something else." }
+          - { id: count, text: How many stars there are., feedback: "He sees many stars. His question is about Allah." }
+        unsure: "Read the words Yusuf says."
+        hint: "His question has the word like in it."
+
+  - id: read
+    title: Read Surah al-Ikhlas
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *surah* is a chapter of the Qur'an. This short surah is called al-Ikhlas. It tells us about Allah. It has only four lines. Many Muslims know it by heart.
+      - type: gloss
+        term: surah
+      - type: source
+        ref: "q:112:1-4"
+        teach_heading: What the surah tells us
+        teach: |
+          Allah is One. That means there is only one Allah, with no partner. Allah was not born and has no child. Nothing is like Allah.
+          These few lines are a clear answer to Yusuf.
+          You can read them with a grown-up.
+      - type: gloss
+        term: one
+      - type: text
+        text: |
+          Muslims do not draw Allah. No moon, star or person is like Allah. When we talk about Allah, we use words. The words of the surah are a good place to begin.
+      - type: example
+        title: Answer in one sentence
+        setup: "A friend asks Yusuf, \"Who is Allah?\""
+        moves:
+          - { label: Think of the surah, text: "Allah is One, and nothing is like Allah." }
+          - { label: Say it simply, text: "Yusuf says, \"Allah is One. Nothing is like Allah.\"" }
+
+  - id: picture
+    title: Three cards
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g03-u1-allah-cards
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card answers, "Is anything like Allah?"
+        options:
+          - { id: nothing, text: Nothing is like Allah, correct: true, feedback: "Yes. This card answers the question." }
+          - { id: born, text: Allah was not born, feedback: "This is true in the surah. It answers a different question." }
+          - { id: one, text: Allah is One, feedback: "This is true too. Find the card about being like Allah." }
+        unsure: "Look for the word like."
+        hint: "Read each card slowly."
+
+  - id: try
+    title: Help a friend
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya says, "I will draw Allah as a bright star." What can you say?
+        options:
+          - { id: nothing, text: Nothing is like Allah., correct: true, feedback: "Yes. A star is not like Allah." }
+          - { id: bigger, text: Draw a bigger star., feedback: "A bigger star is still a star. The surah says nothing compares with Allah." }
+          - { id: moon, text: Draw the moon instead., feedback: "The moon is not like Allah either. Read the last card again." }
+        reason:
+          prompt: Why is that the best answer?
+          options:
+            - { id: surah, text: The surah says none is like Allah., correct: true, feedback: "Yes. It is in the last line of the surah." }
+            - { id: hard, text: Stars are hard to draw., feedback: "A star may be easy to draw. Think about what the surah says." }
+        unsure: "Think about the surah's last line."
+        hint: "Can anything we draw be the same as Allah?"
+        retry:
+          prompt: A boy says, "There are many Allahs." What does the surah tell us?
+          options:
+            - { id: one, text: Allah is One., correct: true, feedback: "Yes. The surah begins by saying Allah is One." }
+            - { id: two, text: Allah has a partner., feedback: "The surah says Allah is One, with no partner." }
+            - { id: star, text: Allah is a star., feedback: "Nothing is like Allah. A star is a thing we can see." }
+
+recall:
+  - { id: is-g03.u1.l3.r1, q: "Who is Allah, in one sentence?", a: "Allah is One, and nothing is like Allah." }
+  - { id: is-g03.u1.l3.r2, q: "What is a surah?", a: "A chapter of the Qur'an." }
+
+paper:
+  title: My one sentence
+  text: |
+    Write the word One in big letters. Under it, write one sentence about Allah. Do not draw Allah. You may draw a simple border.

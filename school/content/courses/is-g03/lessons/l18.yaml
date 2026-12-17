@@ -1,0 +1,155 @@
+id: is-g03.u5.l18
+unit: is-g03.u5
+number: 18
+slug: which-verse-asks-thanks
+title: The open book
+question: Which verse asks us to give thanks?
+outcome:
+  id: is-g03.u5.o2
+  can: read verse 2:152 and find the two things it asks people to do
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: remember
+  term: remember
+  plain: to keep someone or something in mind
+- id: verse
+  term: verse
+  plain: a short part of the Qur'an
+sources:
+- q:2:152
+steps:
+- id: open
+  title: A page to read
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf sits at a low table with his aunt. A book lies open in front of them. His aunt says, "One short
+      verse asks us to give thanks." Yusuf leans in. "Just one verse?" he asks. "Let us read it," she says.
+  - type: figure
+    asset: is-g03-big-book
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the verse ask people to do?
+    options:
+    - id: thank
+      text: Give thanks to Allah.
+      correct: true
+      feedback: Yes, that is a good guess. Now read the verse and check.
+    - id: sleep
+      text: Go to sleep early.
+      feedback: Sleep is good, but the aunt spoke about thanks.
+    - id: paint
+      text: Paint a picture.
+      feedback: Painting is fun. Think about the word the aunt used.
+    unsure: What did the aunt say the verse asks for?
+    hint: Listen for the word thanks in the story.
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *verse* is a short part of the Qur''an. Muslims believe the Qur''an is the word of Allah.
+
+
+      This verse is number 152 in the second surah. A surah is a chapter of the Qur''an. Read the verse slowly.
+      You can read it twice. Find the two things to do.
+
+
+      The words *Me* and *I* here mean Allah. The English gives the meaning of the Arabic.'
+  - type: source
+    ref: q:2:152
+    teach_heading: What the verse asks
+    teach: First, remember Allah. Second, give thanks to Him.
+    applies: The verse also says that Allah will remember those who remember Him. It asks people not to reject Him.
+  - type: gloss
+    term: verse
+  - type: gloss
+    term: remember
+  - type: example
+    title: Watch how
+    setup: Zara reads the verse with her uncle.
+    moves:
+    - label: First ask
+      text: Zara finds the word remember.
+    - label: Second ask
+      text: She finds the words give thanks.
+    - label: Say it
+      text: She says, "Remember Allah and thank Him."
+- id: picture
+  title: Three short parts
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Each card shows one part of the verse.
+  - type: figure
+    asset: is-g03-u5-two-asks
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is each card something to do, or something not to do?
+    categories:
+    - id: do
+      label: To do
+    - id: not
+      label: Not to do
+    items:
+    - id: remember
+      text: Remember Allah
+      category: do
+      feedback: The verse asks people to remember Him.
+    - id: thank
+      text: Give thanks to Him
+      category: do
+      feedback: The verse asks people to give thanks.
+    - id: reject
+      text: Reject Him
+      category: not
+      feedback: The verse says not to reject Him.
+    hint: Find the word not in the verse.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina reads 2:152. Which pair shows the two things to do?
+    options:
+    - id: both
+      text: Remember Allah, and give thanks to Him.
+      correct: true
+      feedback: Yes. These are the two things the verse asks people to do.
+    - id: half
+      text: Remember Allah, and go to sleep.
+      feedback: The first part fits. Look for the second thing in the verse.
+    - id: other
+      text: Give thanks, and draw a picture.
+      feedback: Thanks fits. Drawing is not in the verse.
+    unsure: Read the verse again. Which two actions does it ask for?
+    hint: Both words are in the verse shown above.
+    retry:
+      prompt: Ilyas wants to do what the verse asks. Which choice fits?
+      options:
+      - id: fits
+        text: He remembers Allah and thanks Him for his lunch.
+        correct: true
+        feedback: Yes. He remembers and gives thanks.
+      - id: not
+        text: He eats and thinks only about his toys.
+        feedback: 'Think about the two words: remember and thanks.'
+recall:
+- id: is-g03.u5.l18.r1
+  q: Which two things does verse 2:152 ask people to do?
+  a: Remember Allah and give thanks to Him.
+- id: is-g03.u5.l18.r2
+  q: What is a verse?
+  a: A short part of the Qur'an.
+paper:
+  title: Two hands of words
+  text: Trace your two hands on paper. Write one ask from the verse in each hand. Say them aloud.

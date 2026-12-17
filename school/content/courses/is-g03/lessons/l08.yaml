@@ -1,0 +1,119 @@
+id: is-g03.u2.l8
+unit: is-g03.u2
+number: 8
+slug: respect-all-messengers
+title: A welcome at the door
+question: Why do Muslims respect all the messengers?
+outcome:
+  id: is-g03.u2.o4
+  can: give the reason Muslims respect all messengers, and say Prophet Muhammad is the last
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: respect, term: respect, plain: "to treat someone as important and good" }
+  - { id: last, term: last messenger, plain: "no new messenger comes after him" }
+sources: ["q:2:285", "q:33:40"]
+
+steps:
+  - id: open
+    title: Many shoes
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          There are many pairs of shoes by the door. Guests have come to share a meal. Hana stands near the door with her aunt. Hana greets the first guest kindly. She greets the next one kindly too. She does not skip anyone. "Each guest matters," says her aunt. "Muslims respect all of Allah's messengers."
+      - type: figure
+        asset: is-g03-shoes-door
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How does Hana greet the guests?
+        options:
+          - { id: all, text: She greets each one kindly., correct: true, feedback: "Yes. She is kind to each guest." }
+          - { id: first, text: She greets only the first one., feedback: "Look again. She greets the next one too." }
+          - { id: none, text: She hides by the door., feedback: "Hana comes to greet people." }
+        unsure: "Read what Hana does after the first guest."
+        hint: "Does the story stop at one guest?"
+
+  - id: read
+    title: Read about the messengers
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          To *respect* someone is to treat them as important and good. Muslims respect all the messengers. They believe each one taught people about Allah. Some came long ago. Their names are still said with care.
+      - type: gloss
+        term: respect
+      - type: source
+        ref: "q:2:285"
+        teach_heading: No difference in belief
+        teach: |
+          The verse says the believers believe in His messengers. It says they make no difference between them in belief.
+          Muslims accept them all as messengers.
+          That is why respect goes to each of them.
+      - type: source
+        ref: "q:33:40"
+        teach_heading: The last messenger
+        teach: |
+          This verse calls Muhammad the messenger of Allah. It calls him the seal of all prophets. A seal closes something. Muslims understand that he is the last.
+      - type: gloss
+        term: last
+      - type: example
+        title: Watch how
+        setup: "A friend asks, \"Do Muslims honour Prophet Musa?\""
+        moves:
+          - { label: The answer, text: "Yes. Muslims respect him." }
+          - { label: The reason, text: "He was a messenger who taught about Allah." }
+
+  - id: picture
+    title: Which is last?
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: is-g03-u2-last
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who is the last messenger on the strip?
+        options:
+          - { id: muhammad, text: Prophet Muhammad, correct: true, feedback: "Yes. Muslims believe he is the last." }
+          - { id: musa, text: Prophet Musa, feedback: "Prophet Musa is an earlier messenger. Muslims respect him too." }
+          - { id: isa, text: Prophet Isa, feedback: "Prophet Isa is an earlier messenger. Muslims respect him too." }
+        unsure: "Look at the card at the end of the strip."
+        hint: "Read the second card."
+
+  - id: try
+    title: A kind answer
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sam asks, "Do Muslims only care about one messenger?" What is true?
+        options:
+          - { id: all, text: Muslims believe in all of them., correct: true, feedback: "Yes. They respect every messenger." }
+          - { id: one, text: "Yes, only the last one matters.", feedback: "Prophet Muhammad is last, and Muslims respect the earlier ones too." }
+          - { id: some, text: They respect only the ones they like., feedback: "The verse says they make no difference between them in belief." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: taught, text: Each one taught people about Allah., correct: true, feedback: "Yes. That is why each one is respected." }
+            - { id: new, text: Newer is always the only thing that matters., feedback: "Earlier messengers still matter to Muslims." }
+        unsure: "Think about what the verse says about the messengers."
+        hint: "Did Hana greet only one guest?"
+        retry:
+          prompt: Which is a respectful thing to say about Prophet Isa?
+          options:
+            - { id: yes, text: He was a messenger of Allah., correct: true, feedback: "Yes. Muslims believe this and respect him." }
+            - { id: no, text: He does not matter to Muslims., feedback: "Muslims respect all the messengers." }
+            - { id: draw, text: Let us draw what he looked like., feedback: "Muslims do not draw the messengers." }
+
+recall:
+  - { id: is-g03.u2.l8.r1, q: "Why do Muslims respect all the messengers?", a: "Each one taught people about Allah." }
+  - { id: is-g03.u2.l8.r2, q: "Who is the last messenger?", a: "Prophet Muhammad." }
+
+paper:
+  title: A welcome page
+  text: |
+    Draw a door with a few pairs of shoes. Write: Muslims respect all the messengers. Add one reason in your own words.

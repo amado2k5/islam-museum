@@ -1,0 +1,157 @@
+id: is-g03.u5.l20
+unit: is-g03.u5
+number: 20
+slug: allah-is-near
+title: A sky full of stars
+question: What does 2:186 say about being near?
+outcome:
+  id: is-g03.u5.o4
+  can: say that verse 2:186 tells Muslims Allah is near and answers when a person calls
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: near
+  term: near
+  plain: close by, not far away
+- id: call
+  term: call on
+  plain: to speak to someone and ask them for help
+sources:
+- q:2:186
+steps:
+- id: open
+  title: The quiet night
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zayd looks out at the night sky. The moon is a thin curve. The stars look very far away. He whispers to
+      his grandpa, "Is Allah far away too?" Grandpa sits beside him. "There is a verse about that," he says.
+  - type: figure
+    asset: is-g03-night-sky
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the verse say?
+    options:
+    - id: near
+      text: That Allah is near.
+      correct: true
+      feedback: Good guess. Read the verse to check.
+    - id: stars
+      text: That only the stars can hear Zayd.
+      feedback: Grandpa is speaking about Allah. Think about who Zayd asked about.
+    - id: loud
+      text: That Zayd must shout very loud.
+      feedback: Zayd only whispered. Read the verse before you decide.
+    unsure: Zayd asks if Allah is far. What might the answer be?
+    hint: Think about the opposite of far.
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Near* means close by. To *call on* someone is to speak to them for help.
+
+
+      Muslims do not see Allah, and they do not draw Him. They trust what He has said.
+
+
+      This verse speaks about people who ask about Allah. It gives them an answer. You can read it with a grown-up.
+      It also says what Allah does when someone calls. Read the verse slowly, and listen for near.'
+  - type: source
+    ref: q:2:186
+    teach_heading: What the verse tells us
+    teach: Allah says He is near. He answers the one who calls on Him.
+    applies: A child or a grown-up can call on Allah. A quiet voice is welcome.
+  - type: gloss
+    term: near
+  - type: gloss
+    term: call
+  - type: example
+    title: Watch how
+    setup: Maya is new at swimming and feels unsure.
+    moves:
+    - label: She calls on Allah
+      text: She asks Him for help, in a quiet voice.
+    - label: What she trusts
+      text: The verse says He is near.
+- id: picture
+  title: Three steps in a row
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Read them in order.
+  - type: figure
+    asset: is-g03-u5-near
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card shows what the person does?
+    options:
+    - id: calls
+      text: A person calls
+      correct: true
+      feedback: Yes. Calling is what the person does.
+    - id: near
+      text: Allah is near
+      feedback: This card is about Allah. Find the card about the person.
+    - id: answers
+      text: Allah answers
+      feedback: This card tells what Allah does. Find the card about the person.
+    unsure: Find the word person.
+    hint: It is the first card.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sara thinks, "Allah only listens to grown-ups." What helps her?
+    options:
+    - id: verse
+      text: The verse speaks of the one who calls. It names no age.
+      correct: true
+      feedback: Yes. A child who calls on Allah is included.
+    - id: wait
+      text: She must wait until she is a grown-up.
+      feedback: The verse does not ask her to be grown. Read it again.
+    - id: shout
+      text: She should shout so grown-ups hear her.
+      feedback: The verse is about calling on Allah. It does not ask for shouting.
+    reason:
+      prompt: What does the verse say about Allah?
+      options:
+      - id: near
+        text: He is near.
+        correct: true
+        feedback: Yes. The verse says He is near.
+      - id: far
+        text: He is too far to hear.
+        feedback: The verse says the opposite. Find the word near or nigh.
+    unsure: Who does the verse say Allah answers?
+    hint: Look for any word about age.
+    retry:
+      prompt: Ali speaks very softly when he asks Allah. What fits the verse?
+      options:
+      - id: soft
+        text: Allah is near, so Ali may ask softly.
+        correct: true
+        feedback: Yes. The verse says He is near.
+      - id: loud
+        text: Ali is not heard unless he shouts.
+        feedback: The verse says He is near. It does not ask Ali to shout.
+recall:
+- id: is-g03.u5.l20.r1
+  q: What does verse 2:186 say about Allah?
+  a: He is near, and He answers the one who calls on Him.
+- id: is-g03.u5.l20.r2
+  q: What does near mean?
+  a: Close by, not far away.
+paper:
+  title: Near and far
+  text: Draw a star far away. Draw something close to you. Write one sentence about what the verse says.

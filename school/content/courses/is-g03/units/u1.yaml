@@ -1,0 +1,206 @@
+id: is-g03.u1
+number: 1
+slug: unit-1
+title: Six things Muslims believe
+question: What are the six things Muslims believe in?
+intro: |
+  Muslims believe six things. In this unit you name them. Then you look closely at Allah and angels.
+lessons: [is-g03.u1.l1, is-g03.u1.l2, is-g03.u1.l3, is-g03.u1.l4]
+likely_error: "Thinking belief means only things we can see."
+repair: "Belief also means trusting what Allah told, even when we cannot see it."
+summary_points:
+  - "To believe is to trust that something is true."
+  - "The six are Allah, angels, books, messengers, the Last Day and the decree."
+  - "Allah is One, and nothing is like Allah."
+  - "Angels are part of belief. We do not draw them."
+key_visual: is-g03-six-beliefs
+handout:
+  title: Six beliefs flower
+  task: |
+    Draw a flower with six petals. Write one belief on each petal. Write Belief in the middle. Say one sentence about your flower.
+  needs: Paper and a pencil. Colours are optional.
+investigation:
+  id: is-g03.u1.inv
+  title: Make a belief flower
+  minutes: 15
+  brief: "Make a paper flower with six petals. Put one belief on each petal."
+  steps:
+    - id: sort
+      title: Choose the petal words
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Each petal needs one word from the six beliefs. Sort the cards first.
+        - type: sort
+          id: petals
+          evidence: guided
+          prompt: Which words go on a petal?
+          categories:
+            - { id: yes, label: "On a petal" }
+            - { id: no, label: "Leave it off" }
+          items:
+            - { id: allah, text: "Allah", category: yes, feedback: "Belief in Allah is one of the six." }
+            - { id: books, text: "Books", category: yes, feedback: "His books are one of the six." }
+            - { id: decree, text: "Decree", category: yes, feedback: "The decree is one of the six." }
+            - { id: bread, text: "Bread", category: no, feedback: "Bread is good food. It is not one of the six." }
+            - { id: clouds, text: "Clouds", category: no, feedback: "We can see clouds. They are not on the list." }
+          hint: "Think of the circles around the word Belief."
+    - id: make
+      title: Make your flower
+      minutes: 10
+      blocks:
+        - type: figure
+          asset: is-g03-six-beliefs
+        - type: teachback
+          id: tell
+          prompt: Draw your flower. Then tell someone or yourself about two petals.
+          model: |
+            One petal says Allah. Allah is One. Another petal says angels. Angels are part of belief, and I do not draw them.
+          criteria:
+            - "There are six petals with six different beliefs."
+            - "Two petals are explained in your own words."
+            - "No picture of Allah or angels is drawn."
+  product: "A six-petal paper flower, with one belief on each petal."
+  self_check:
+    - "My flower has six petals."
+    - "Each petal has a different belief."
+    - "I wrote words, not pictures of angels."
+    - "I can say one thing about two petals."
+  paper: "Trace round a cup to make a middle. Draw six petals around it. Write the words with a pencil."
+checks:
+  a:
+    id: is-g03.u1.ca
+    title: Check A
+    items:
+      - id: is-g03.u1.ca.1
+        goal: is-g03.u1.o2
+        kind: recall
+        rationale: "Recall of the six beliefs from lesson 2."
+        type: choice
+        prompt: Which one is among the six beliefs?
+        options:
+          - { id: books, text: Books, correct: true, feedback: "Yes. Belief in Allah's books is one of the six." }
+          - { id: rain, text: Rain, feedback: "Rain is something we see. It is not on the list." }
+          - { id: shoes, text: Shoes, feedback: "Shoes are not one of the six beliefs." }
+        unsure: "Picture the circles around Belief."
+        hint: "It is something that can be read."
+      - id: is-g03.u1.ca.2
+        goal: is-g03.u1.o1
+        kind: meaning
+        rationale: "Meaning of belief from lesson 1."
+        type: choice
+        prompt: What does it mean to believe something?
+        options:
+          - { id: trust, text: To trust that it is true., correct: true, feedback: "Yes. Belief is trusting something is true." }
+          - { id: guess, text: To make a quick guess., feedback: "A guess changes easily. Belief is more than that." }
+          - { id: see, text: To see it with your eyes., feedback: "We can believe things we cannot see." }
+        unsure: "Think of Nora and the wind."
+        hint: "Which word goes with relying on someone?"
+      - id: is-g03.u1.ca.3
+        goal: is-g03.u1.o3
+        kind: source
+        show: "q:112:1-4"
+        rationale: "Using the surah from lesson 3."
+        type: choice
+        prompt: What does this surah say about Allah?
+        options:
+          - { id: one, text: "Allah is One, and nothing is like Allah.", correct: true, feedback: "Yes. The surah says both of these." }
+          - { id: sun, text: Allah is like the sun., feedback: "The surah says none is like Allah." }
+          - { id: many, text: Allah has many partners., feedback: "The surah says Allah is One." }
+        unsure: "Read the first line and the last line."
+        hint: "Look for words about one and about being like."
+      - id: is-g03.u1.ca.4
+        goal: is-g03.u1.o4
+        kind: apply
+        rationale: "Applying how we show angels."
+        type: choice
+        prompt: Rami makes a page about angels. What should he do?
+        options:
+          - { id: word, text: Write the word angels., correct: true, feedback: "Yes. A word shows the belief without drawing them." }
+          - { id: draw, text: Draw what an angel looks like., feedback: "We do not draw angels." }
+          - { id: skip, text: Say angels are not part of belief., feedback: "Angels are one of the six beliefs." }
+        unsure: "Think of Zara and her crayons."
+        hint: "What did Zara put in her box?"
+      - id: is-g03.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Addresses the likely error that belief needs seeing."
+        type: choice
+        prompt: Dina says, "I cannot see it, so nobody can believe it." What helps?
+        options:
+          - { id: trust, text: "We can trust what Allah told, without seeing.", correct: true, feedback: "Yes. Belief can rest on what we trust." }
+          - { id: agree, text: "Yes, we only believe what we see.", feedback: "Think of the wind. We trust it from what it does." }
+          - { id: never, text: Nothing unseen is ever true., feedback: "You cannot see the wind, yet it moves the leaves." }
+        unsure: "Think about things you trust but cannot see."
+        hint: "Remember the windy garden."
+  b:
+    id: is-g03.u1.cb
+    title: Check B
+    items:
+      - id: is-g03.u1.cb.1
+        goal: is-g03.u1.o3
+        kind: recall
+        rationale: "Recall of Allah is One from lesson 3."
+        type: choice
+        prompt: Which sentence is about Allah?
+        options:
+          - { id: one, text: Allah is One., correct: true, feedback: "Yes. The surah says Allah is One." }
+          - { id: child, text: Allah has a child., feedback: "The surah says Allah was not born and has no child." }
+          - { id: star, text: Allah is a star., feedback: "Nothing is like Allah." }
+        unsure: "Say the start of Surah al-Ikhlas in your own words."
+        hint: "Think about how many."
+      - id: is-g03.u1.cb.2
+        goal: is-g03.u1.o4
+        kind: meaning
+        rationale: "Meaning of angels from lesson 4."
+        type: choice
+        prompt: What do Muslims say angels are?
+        options:
+          - { id: beings, text: "Beings Allah made, which we do not see.", correct: true, feedback: "Yes. They are part of belief." }
+          - { id: people, text: People who live next door., feedback: "Angels are not neighbours we meet." }
+          - { id: books, text: A kind of holy book., feedback: "Books are a different one of the six." }
+        unsure: "Think about whether we can see them."
+        hint: "Allah made them."
+      - id: is-g03.u1.cb.3
+        goal: is-g03.u1.o2
+        kind: source
+        show: "h:muslim-8-g03"
+        rationale: "Using the report from lesson 2."
+        type: choice
+        prompt: Which belief does this report name?
+        options:
+          - { id: messengers, text: Belief in His messengers., correct: true, feedback: "Yes. The report names His messengers." }
+          - { id: games, text: Belief in games., feedback: "The report does not name games." }
+          - { id: stars, text: Belief in stars., feedback: "Stars are not in the report." }
+        unsure: "Read the list in the report again."
+        hint: "It is about people who brought Allah's message."
+      - id: is-g03.u1.cb.4
+        goal: is-g03.u1.o1
+        kind: apply
+        rationale: "Applying belief to a new scene."
+        type: choice
+        prompt: Lee's teacher says the trip is on Friday. Lee gets ready. Why?
+        options:
+          - { id: trust, text: Lee trusts the teacher's word., correct: true, feedback: "Yes. Lee relies on what was said." }
+          - { id: saw, text: Lee has already seen Friday happen., feedback: "Friday has not come yet." }
+          - { id: guess, text: Lee made it up., feedback: "The teacher said it. Lee did not make it up." }
+        unsure: "Who told Lee about the trip?"
+        hint: "Lee cannot see Friday yet."
+      - id: is-g03.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Sorting beliefs from everyday things."
+        type: sort
+        prompt: Sort these words.
+        categories:
+          - { id: yes, label: "One of the six beliefs" }
+          - { id: no, label: "Not one of the six" }
+        items:
+          - { id: angels, text: "Angels", category: yes, feedback: "Angels are one of the six." }
+          - { id: lastday, text: "Last Day", category: yes, feedback: "The Last Day is one of the six." }
+          - { id: chair, text: "Chair", category: no, feedback: "A chair is a thing we use." }
+          - { id: tree, text: "Tree", category: no, feedback: "A tree is something we see." }
+        hint: "Remember your flower petals."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

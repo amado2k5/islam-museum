@@ -1,0 +1,159 @@
+id: is-g03.u7.l27
+unit: is-g03.u7
+number: 27
+slug: what-can-a-small-gift-become
+title: One grain, many grains
+question: What can a small gift become?
+outcome:
+  id: is-g03.u7.o3
+  can: say how the verse pictures a gift growing, like one grain making many
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: grain
+  term: grain
+  plain: a small seed from a plant such as wheat
+- id: ear
+  term: ear
+  plain: the top of a grain stalk, full of grains
+sources:
+- q:2:261
+steps:
+- id: open
+  title: A tiny grain
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Grandpa shows Maryam one tiny grain in his hand. Then they look at tall golden stalks. "So much came from something so small," says Maryam.
+  - type: figure
+    asset: is-g03-grain
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could one small grain become if it grows well?
+    options:
+    - id: many
+      text: A plant with many grains.
+      correct: true
+      feedback: Yes. One grain can grow into many.
+    - id: same
+      text: Just the same one grain forever.
+      feedback: A grain that is planted can grow. Think of the tall stalks.
+    - id: stone
+      text: A small stone.
+      feedback: A grain is a seed. Seeds grow into plants.
+    unsure: Think about what seeds do in the soil.
+    hint: Look at the stalks in the picture.
+- id: read
+  title: Read about the grain
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *grain* is a small seed, such as a wheat seed. The top of a stalk is called an *ear*. It holds many grains.
+
+      One verse uses a grain as a picture. It helps us think about giving.
+
+      Maryam saw golden stalks. They did not grow in one day. Someone planted the grain, and it grew.
+  - type: source
+    ref: q:2:261
+    teach_heading: What the verse tells us
+    teach: |-
+      The verse is about people who spend their wealth for Allah. Their gift is like one grain. It grows seven ears. Each ear holds a hundred grains. Allah gives many times more to whom He wills.
+    applies: |-
+      Wealth means money and things. Muslims believe a gift for Allah can grow in good ways. This gives them hope when a gift is small.
+  - type: gloss
+    term: grain
+  - type: gloss
+    term: ear
+  - type: example
+    title: Watch how
+    setup: Layla reads a story to a small child. It seems a small thing.
+    moves:
+    - label: The small gift
+      text: Ten minutes of reading.
+    - label: How it might grow
+      text: The child may enjoy books and read to others.
+- id: picture
+  title: Follow the grain
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The strip shows the grain in the verse. Follow it from left to right.
+  - type: figure
+    asset: is-g03-u7-grain-growth
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the verse picture in order.
+    items:
+    - id: c
+      text: Each ear holds a hundred grains.
+    - id: a
+      text: There is one grain.
+    - id: b
+      text: The grain grows seven ears.
+    orders:
+    - - a
+      - b
+      - c
+    why: The verse starts with one grain. Then it grows ears. Then each ear is full of grains.
+    hint: Begin with the smallest thing.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Idris has no money. He waters his neighbour's plants. What is true?
+    options:
+    - id: gift
+      text: His small help is a real gift.
+      correct: true
+      feedback: Yes. Help counts as a gift, even without money.
+    - id: nothing
+      text: It is too small to matter.
+      feedback: The grain was small too. Small things can grow.
+    - id: money
+      text: Only money can be a gift.
+      feedback: Time and help are gifts as well.
+    unsure: Think about the tiny grain. Was it too small?
+    hint: What did Idris give if not money?
+    reason:
+      prompt: Why does the verse use a grain?
+      options:
+      - id: grow
+        text: To show a gift can grow into much good.
+        correct: true
+        feedback: Yes. One small grain becomes many.
+      - id: eat
+        text: To tell people to eat more bread.
+        feedback: The verse is about giving. It does not tell us what to eat.
+    retry:
+      prompt: Amina shows a younger child how to tie a lace. What is true?
+      options:
+      - id: helpful
+        text: A small lesson can do much good.
+        correct: true
+        feedback: Yes. The child may use it many times.
+      - id: useless
+        text: Teaching is never a gift.
+        feedback: Sharing what you know can help someone a lot.
+recall:
+- id: is-g03.u7.l27.r1
+  q: How many ears does the grain grow in the verse?
+  a: Seven ears.
+- id: is-g03.u7.l27.r2
+  q: What does the grain picture help us see?
+  a: A gift for Allah can grow into much good.
+paper:
+  title: Seed and grains
+  text: |-
+    Draw one seed. Draw many grains above it. Write one small kind act on your drawing.

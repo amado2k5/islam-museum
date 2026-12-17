@@ -1,0 +1,172 @@
+id: is-g03.u3.l10
+unit: is-g03.u3
+number: 10
+slug: why-fair-matters
+title: Dates for two
+question: Why does being fair matter?
+outcome:
+  id: is-g03.u3.o2
+  can: choose a fair act and say why it is fair
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: justly
+  term: justly
+  plain: in a fair way
+sources:
+- q:5:8
+- h:muslim-8-g03
+steps:
+- id: open
+  title: Six dates
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Lina and Sami find a bowl of dates. There are six dates and two children. Sami is very hungry. Lina likes dates too. "Let us count them," says Lina. Sami nods, and they sit down together.
+  - type: figure
+    asset: is-g03-dates-bowl
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which way of sharing seems fair?
+    options:
+    - id: three
+      text: Three dates each.
+      correct: true
+      feedback: Yes. Each child gets the same number.
+    - id: all
+      text: All six for Sami.
+      feedback: Then Lina gets none. Think about both children.
+    - id: five
+      text: Five for Lina and one for Sami.
+      feedback: Sami gets far less. Think about both children.
+    unsure: Try giving the dates out one at a time.
+    hint: Count what each child gets.
+- id: read
+  title: Read about being fair
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims believe Allah is fair to everyone. That is part of the belief in the Last Day. The Qur'an also asks believers to be fair.
+
+      Being fair helps both children feel safe. Each one knows they will not be pushed aside. You can be fair in small ways, like taking turns. Hearing both sides is another way. So is waiting while someone else has a go.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: Remember the report
+    teach: |
+      The Last Day is one of the six beliefs in this report.
+  - type: source
+    ref: q:5:8
+    teach_heading: What the verse says
+    teach: |
+      This verse speaks to people who believe. It tells them to deal *justly*. Justly means in a fair way.
+    applies: |
+      It says to be fair even with someone you do not like.
+  - type: gloss
+    term: justly
+  - type: example
+    title: Watch how
+    setup: Two friends both want the red crayon.
+    moves:
+    - label: Look at both
+      text: Each friend wants a turn.
+    - label: Choose a fair act
+      text: One draws first, then they swap.
+    - label: Say why
+      text: Both get to use it.
+- id: picture
+  title: Three fair acts
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows three fair acts. Think about who is left out in each case below.
+  - type: figure
+    asset: is-g03-u3-fair-acts
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort these acts.
+    categories:
+    - id: fair
+      label: Fair
+    - id: not
+      label: Not fair
+    items:
+    - id: s1
+      text: Sami and Lina share the dates equally.
+      category: fair
+      feedback: Both get the same.
+    - id: s2
+      text: One child keeps every turn.
+      category: not
+      feedback: The other child never gets a turn.
+    - id: s3
+      text: A helper hears both children.
+      category: fair
+      feedback: Each child can tell what happened.
+    - id: s4
+      text: A helper only listens to her best friend.
+      category: not
+      feedback: The other child is not heard.
+    after: A fair act gives each one a proper chance.
+    hint: Ask if anyone is left out.
+    unsure: Picture both children. Does each get a chance?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Three children want to water one young plant. There is one can. What is fair?
+    options:
+    - id: turns
+      text: Each child takes a turn.
+      correct: true
+      feedback: Yes. All three get to help.
+    - id: fast
+      text: The fastest child does it all.
+      feedback: The other two miss out. Think of all three.
+    - id: big
+      text: The biggest child keeps the can.
+      feedback: Being big does not make it fair. Think of all three.
+    reason:
+      prompt: Why is that fair?
+      options:
+      - id: chance
+        text: Each child gets a chance.
+        correct: true
+        feedback: Yes. Nobody is pushed aside.
+      - id: quick
+        text: The job gets done fastest.
+        feedback: Fast is not the same as fair. Think about each child.
+    unsure: Count the children. Does each one get a go?
+    hint: Look back at the word turns.
+    retry:
+      prompt: Two children disagree about a game. What is a fair start?
+      options:
+      - id: both
+        text: Listen to both of them.
+        correct: true
+        feedback: Yes. Each one gets to speak.
+      - id: one
+        text: Listen only to the older one.
+        feedback: The younger one is not heard. Fairness hears both.
+recall:
+- id: is-g03.u3.l10.r1
+  q: What does justly mean?
+  a: In a fair way.
+- id: is-g03.u3.l10.r2
+  q: Name one fair act.
+  a: Taking turns, or hearing both sides.
+paper:
+  title: Draw a fair share
+  text: |
+    Draw a plate with eight grapes. Share them fairly between two children. Write one reason.

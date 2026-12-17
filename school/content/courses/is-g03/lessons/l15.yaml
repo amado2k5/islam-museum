@@ -1,0 +1,169 @@
+id: is-g03.u4.l15
+unit: is-g03.u4
+number: 15
+slug: what-helps-us-remember
+title: A calm corner
+question: What can help a person remember?
+outcome:
+  id: is-g03.u4.o3
+  can: sort helpers such as a calm place and a set time
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: calm
+  term: calm
+  plain: quiet and not rushed
+- id: set-time
+  term: set time
+  plain: a time chosen before
+sources:
+- q:20:14
+steps:
+- id: open
+  title: Too much noise
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Dina wants to think about something that matters. The radio is loud and a ball bounces. She walks to a quiet corner. A cushion waits by the window. "Here I can think," she says, and she sits.
+  - type: figure
+    asset: is-g03-quiet-corner
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does Dina move to the corner?
+    options:
+    - id: think
+      text: It is easier to think there.
+      correct: true
+      feedback: Yes. It is quieter in the corner.
+    - id: ball
+      text: She wants to bounce the ball.
+      feedback: She moves away from the bouncing ball.
+    - id: radio
+      text: She wants the radio louder.
+      feedback: She walks away from the noise.
+    unsure: What was different in the corner?
+    hint: Read what Dina says.
+- id: read
+  title: Read about helpers
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims pray to remember Allah. A few things may help a person pay attention. A *calm* place has less noise. A *set time* is chosen before, like after breakfast.
+
+      These are helpers. They do not have to be big or cost money. A quiet step by a window can be enough. One child may like a corner. Another may like a time of day. Each person can find what helps. If one way does not work, try another. A grown-up you trust can help you choose one.
+  - type: source
+    ref: q:20:14
+    teach_heading: What the verse says
+    teach: |
+      The verse says to pray to remember Allah. A helper can make remembering easier.
+  - type: gloss
+    term: calm
+  - type: gloss
+    term: set-time
+  - type: example
+    title: Watch how
+    setup: Rami keeps forgetting to think about Allah.
+    moves:
+    - label: Pick a time
+      text: He chooses after breakfast.
+    - label: Pick a place
+      text: He sits by the window.
+    - label: See the help
+      text: Now he has a clear moment.
+- id: picture
+  title: Place or time?
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows helpers. Some are places. Some are times.
+  - type: figure
+    asset: is-g03-u4-helps
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is each helper a place or a time?
+    categories:
+    - id: place
+      label: A place
+    - id: time
+      label: A time
+    items:
+    - id: s1
+      text: A corner away from the radio.
+      category: place
+      feedback: It is somewhere you can go.
+    - id: s2
+      text: Right after breakfast.
+      category: time
+      feedback: It tells you when.
+    - id: s3
+      text: A step by the window.
+      category: place
+      feedback: It is somewhere you can sit.
+    - id: s4
+      text: Just before reading a story.
+      category: time
+      feedback: It tells you when.
+    after: Helpers can be a place or a time.
+    hint: Ask where, or ask when.
+    unsure: Does it say where, or does it say when?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ana wants to remember Allah at a set time. Which choice is a set time?
+    options:
+    - id: meal
+      text: Every day after lunch.
+      correct: true
+      feedback: Yes. She chooses when, before it comes.
+    - id: later
+      text: Sometime, maybe.
+      feedback: That does not say when. A set time is chosen.
+    - id: corner
+      text: In the quiet corner.
+      feedback: That is a place, not a time.
+    reason:
+      prompt: Why can it help?
+      options:
+      - id: known
+        text: She knows when the moment comes.
+        correct: true
+        feedback: Yes. A chosen time is easy to notice.
+      - id: loud
+        text: It makes the radio quieter.
+        feedback: A time does not change the noise.
+    unsure: Which one tells you when?
+    hint: A set time answers the question when.
+    retry:
+      prompt: Ben wants a calm place. Which one fits?
+      options:
+      - id: step
+        text: A quiet step by the window.
+        correct: true
+        feedback: Yes. It is quiet and easy to sit in.
+      - id: game
+        text: Beside a noisy game.
+        feedback: Noise makes it harder to think.
+recall:
+- id: is-g03.u4.l15.r1
+  q: What is a calm place?
+  a: A quiet place without a rush.
+- id: is-g03.u4.l15.r2
+  q: What is a set time?
+  a: A time chosen before.
+paper:
+  title: My helper plan
+  text: |
+    Make a plan for a pretend child. Draw one calm place. Write one set time.

@@ -1,0 +1,277 @@
+id: is-g03.u5
+number: 5
+slug: unit-5
+title: Thank you and please
+question: Why do Muslims thank and ask Allah?
+intro: You notice good things and say thank you. You read two verses. You find words for thanking and for asking.
+lessons:
+- is-g03.u5.l17
+- is-g03.u5.l18
+- is-g03.u5.l19
+- is-g03.u5.l20
+likely_error: Thinking Allah only listens to grown-ups.
+repair: The verse speaks to anyone who calls on Allah.
+summary_points:
+- Thanks starts with noticing something good.
+- Verse 2:152 asks people to remember Allah and thank Him.
+- A person may ask Allah for good things.
+- Verse 2:186 says Allah is near and answers those who call.
+key_visual: is-g03-u5-near
+handout:
+  title: My thank-you list
+  task: Write three good things you could thank Allah for. Draw a small picture beside each. Add one kind request
+    at the bottom.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g03.u5.inv
+  title: A thank-you list
+  minutes: 15
+  brief: Make a list on paper with three good things to give thanks for.
+  steps:
+  - id: look
+    title: Look and notice
+    minutes: 5
+    blocks:
+    - type: story
+      text: Story child Kareem looks around the room. He sees water in a jug. He sees a lamp that gives light. He
+        sees a clean floor.
+    - type: figure
+      asset: is-g03-water-jug
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which of these could Kareem give thanks for?
+      options:
+      - id: water
+        text: The water in the jug.
+        correct: true
+        feedback: Yes. It is a good thing he can notice.
+      - id: quarrel
+        text: A quarrel between two children.
+        feedback: A quarrel is not a good thing to thank for. Look for something helpful.
+      unsure: Which one helps him?
+      hint: Think of what is in the story.
+  - id: list
+    title: Make your list
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: list
+      prompt: Write three good things for a story child. Say why one of them is good.
+      model: Water to drink. A friend to play with. A warm bed. Water is good because it helps us when we are thirsty.
+      criteria:
+      - It has three good things.
+      - It gives one reason.
+      - It uses kind words.
+  product: A list of three things to give thanks for, with one reason.
+  self_check:
+  - My list has three things.
+  - I wrote one reason.
+  - I can read my list aloud.
+  paper: Fold a paper into three parts. Put one good thing in each part.
+checks:
+  a:
+    id: is-g03.u5.ca
+    title: Check A
+    items:
+    - id: is-g03.u5.ca.1
+      goal: is-g03.u5.o2
+      kind: recall
+      rationale: Recall of the two asks in 2:152.
+      type: choice
+      prompt: Which two things does verse 2:152 ask people to do?
+      options:
+      - id: two
+        text: Remember Allah and give thanks to Him.
+        correct: true
+        feedback: Yes. These are the two things.
+      - id: sleep
+        text: Remember Allah and go to bed early.
+        feedback: The first part fits. Look again for the second.
+      - id: game
+        text: Give thanks and win every game.
+        feedback: Thanks fits. Winning games is not in the verse.
+      unsure: Say the verse in your own words.
+      hint: One ask starts with the word remember.
+    - id: is-g03.u5.ca.2
+      goal: is-g03.u5.o4
+      kind: meaning
+      rationale: Meaning of near from lesson 20.
+      type: choice
+      prompt: Verse 2:186 says Allah is near. What does near mean?
+      options:
+      - id: close
+        text: Close by, not far.
+        correct: true
+        feedback: Yes. Near means close by.
+      - id: far
+        text: Very far away.
+        feedback: That is the opposite. Think about something close to you.
+      - id: tall
+        text: Very tall.
+        feedback: Tall is about height. Near is about how close.
+      unsure: Think of your desk and your chair.
+      hint: It is the opposite of far.
+    - id: is-g03.u5.ca.3
+      goal: is-g03.u5.o3
+      kind: source
+      rationale: Reading 2:186 to find who is answered.
+      show: q:2:186
+      type: choice
+      prompt: Read the verse. Who does Allah say He answers?
+      options:
+      - id: caller
+        text: The one who calls on Him.
+        correct: true
+        feedback: Yes. The verse speaks of the one who calls.
+      - id: rich
+        text: Only people with many things.
+        feedback: The verse does not speak about things people own.
+      - id: old
+        text: Only the oldest person.
+        feedback: The verse names no age.
+      unsure: Find the words about calling.
+      hint: Look for the word call or crieth.
+    - id: is-g03.u5.ca.4
+      goal: is-g03.u5.o1
+      kind: apply
+      rationale: Choosing a thank-you for a new act.
+      type: choice
+      prompt: A neighbour carries a box for Rayan. What can Rayan do?
+      options:
+      - id: thank
+        text: Say thank you to the neighbour.
+        correct: true
+        feedback: Yes. He noticed the help and showed it.
+      - id: ignore
+        text: Look away and say nothing.
+        feedback: He was helped. Think how he could show he noticed.
+      - id: take
+        text: Ask for a second box to be carried.
+        feedback: That asks for more. Think about what shows thanks.
+      unsure: What shows he saw the help?
+      hint: Think about words after a kind act.
+    - id: is-g03.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: the verse includes anyone who calls.'
+      type: choice
+      prompt: A small child says, "I am too little to ask Allah." What fits the verses?
+      options:
+      - id: 'yes'
+        text: Verse 2:186 speaks of the one who calls. Little ones can ask.
+        correct: true
+        feedback: Yes. No age is named.
+      - id: 'no'
+        text: The child must wait many years.
+        feedback: The verse does not ask anyone to wait.
+      - id: other
+        text: Only a grown-up can ask for the child.
+        feedback: A grown-up can help, but the child may call too.
+      unsure: Does the verse say how old a person must be?
+      hint: Think about who the verse names.
+  b:
+    id: is-g03.u5.cb
+    title: Check B
+    items:
+    - id: is-g03.u5.cb.1
+      goal: is-g03.u5.o3
+      kind: recall
+      rationale: Recall of a kind request.
+      type: choice
+      prompt: Which is a kind thing to ask Allah for?
+      options:
+      - id: help
+        text: Help for a friend who is sad.
+        correct: true
+        feedback: Yes. It wishes good for someone.
+      - id: trip
+        text: That a friend will trip and fall.
+        feedback: That wishes harm. Find a wish for good.
+      - id: laugh
+        text: That others will laugh at a child.
+        feedback: That would hurt a child. Find a wish for good.
+      unsure: Which one hopes for good?
+      hint: A kind request wishes well.
+    - id: is-g03.u5.cb.2
+      goal: is-g03.u5.o1
+      kind: meaning
+      rationale: Meaning of thanks from lesson 17.
+      type: choice
+      prompt: What does giving thanks mean?
+      options:
+      - id: show
+        text: Showing that you noticed something good.
+        correct: true
+        feedback: Yes. Words or acts can show it.
+      - id: ask
+        text: Asking for more of something.
+        feedback: That is asking. Thanks looks at what was given.
+      - id: hide
+        text: Keeping a good thing hidden.
+        feedback: Thanks shows that you noticed.
+      unsure: Think of the bowl of dates. What did Adam notice?
+      hint: It starts with noticing.
+    - id: is-g03.u5.cb.3
+      goal: is-g03.u5.o2
+      kind: source
+      rationale: 'Source use: what 2:152 says.'
+      show: q:2:152
+      type: choice
+      prompt: Read the verse. What does it say Allah will do?
+      options:
+      - id: remember
+        text: Remember those who remember Him.
+        correct: true
+        feedback: Yes. The verse says this.
+      - id: forget
+        text: Forget those who remember Him.
+        feedback: Read the first part again.
+      - id: send
+        text: Send dates to every table.
+        feedback: The verse does not speak of dates.
+      unsure: Read the first sentence slowly.
+      hint: Look for the word remember.
+    - id: is-g03.u5.cb.4
+      goal: is-g03.u5.o4
+      kind: apply
+      rationale: Applying nearness to a new child.
+      type: choice
+      prompt: Jana feels unsure on her first day. What can she trust from verse 2:186?
+      options:
+      - id: near
+        text: Allah is near when she calls on Him.
+        correct: true
+        feedback: Yes. That is what the verse says.
+      - id: none
+        text: Nobody can hear her.
+        feedback: The verse says He is near and answers.
+      - id: only
+        text: She is heard only at night.
+        feedback: The verse does not name a time of day.
+      unsure: What does the verse say about Allah?
+      hint: Think of the word near.
+    - id: is-g03.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: thanks and asking together.'
+      type: choice
+      prompt: Bilal enjoyed his lunch and hopes to read well. What fits?
+      options:
+      - id: both
+        text: He thanks Allah for lunch and asks for help to read.
+        correct: true
+        feedback: Yes. He thanks for one thing and asks for another.
+      - id: one
+        text: He asks for lunch he has already eaten.
+        feedback: The lunch was given. What could he say about it?
+      - id: none
+        text: He waits for a grown-up to thank and ask.
+        feedback: Bilal can thank and ask himself.
+      unsure: What has he had? What does he hope for?
+      hint: One thing calls for thanks, one for asking.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

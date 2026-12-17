@@ -1,0 +1,161 @@
+id: is-g03.u4.l16
+unit: is-g03.u4
+number: 16
+slug: remembering-changes-a-day
+title: A day with three moments
+question: How does remembering change a day?
+outcome:
+  id: is-g03.u4.o4
+  can: choose what a child does next after remembering Allah
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: thanks
+  term: give thanks
+  plain: to say you are grateful for something good
+sources:
+- q:20:14
+- q:2:152
+steps:
+- id: open
+  title: Morning at the window
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Hadi wakes and opens the window. The sun is rising. He stops for a moment and remembers Allah. Then he sees his sister looking for her shoe. Hadi can stay at the window, or he can help.
+  - type: figure
+    asset: is-g03-sunrise-window
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Hadi do next?
+    options:
+    - id: help
+      text: Help his sister find her shoe.
+      correct: true
+      feedback: Yes, he might. Remembering can lead to kindness.
+    - id: hide
+      text: Hide the other shoe.
+      feedback: That would not be kind. Think again.
+    - id: window
+      text: Close his eyes and not move at all.
+      feedback: He can think and then still act.
+    unsure: What problem does his sister have?
+    hint: Think about a kind next step.
+- id: read
+  title: Read about a day
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Remembering Allah is not only for the start of prayer. A person can carry it into the day. It may help them choose a kind next step.
+
+      A child might *give thanks* for breakfast. Then the child might share, help or speak kindly.
+
+      At lunch, a friend may need a spoon. At night, someone may want a kind word. Each moment gives a new chance. You can notice it and choose well.
+  - type: source
+    ref: q:2:152
+    teach_heading: What the verse says
+    teach: |
+      This verse has two asks. Remember Allah, and give thanks to Allah. It says Allah will remember those who remember.
+  - type: source
+    ref: q:20:14
+    teach_heading: Back to prayer
+    teach: |
+      This verse says to pray to remember Allah.
+  - type: gloss
+    term: thanks
+  - type: example
+    title: Watch how
+    setup: Maya thinks of Allah before lunch.
+    moves:
+    - label: Remember
+      text: She pauses and thinks of Allah.
+    - label: Give thanks
+      text: She says thank you for the food.
+    - label: Choose next
+      text: She offers to set the plates.
+- id: picture
+  title: Three moments
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows three moments. Put Hadi's day in the same order.
+  - type: figure
+    asset: is-g03-u4-day
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these moments in order, from morning to evening.
+    items:
+    - id: wake
+      text: Hadi sees the sunrise and remembers Allah.
+    - id: lunch
+      text: At midday, he thanks Allah for lunch.
+    - id: night
+      text: In the evening, he thinks about a kind act.
+    orders:
+    - - wake
+      - lunch
+      - night
+    why: Sunrise comes in the morning, lunch at midday, then evening.
+    hint: Look for the sunrise first.
+    unsure: Which moment happens when the sun comes up?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ella has just remembered Allah. A friend drops her books. What fits best next?
+    options:
+    - id: help
+      text: She helps to pick up the books.
+      correct: true
+      feedback: Yes. Remembering can lead to a kind act.
+    - id: laugh
+      text: She laughs at her friend.
+      feedback: Laughing may hurt. Think about a kind step.
+    - id: walk
+      text: She walks past quickly.
+      feedback: Her friend still needs help. Think again.
+    reason:
+      prompt: Why does that fit?
+      options:
+      - id: kind
+        text: Remembering can lead to a kind choice.
+        correct: true
+        feedback: Yes. That is how a day can change.
+      - id: books
+        text: Books must never touch the floor.
+        feedback: The reason is about kindness, not books.
+    unsure: What would help her friend?
+    hint: Look back at the word kindly.
+    retry:
+      prompt: Zain remembers Allah while eating. What fits best?
+      options:
+      - id: thank
+        text: He gives thanks for the food.
+        correct: true
+        feedback: Yes. Thanks is one of the two asks.
+      - id: grab
+        text: He grabs all the bread.
+        feedback: Others need bread too. Think of a thankful step.
+recall:
+- id: is-g03.u4.l16.r1
+  q: What two asks are in 2:152?
+  a: Remember Allah, and give thanks.
+- id: is-g03.u4.l16.r2
+  q: How can remembering change a day?
+  a: It can lead to a kind next step.
+paper:
+  title: My day strip
+  text: |
+    Draw a day strip with three moments. In each, a pretend child remembers Allah. Add one kind step.

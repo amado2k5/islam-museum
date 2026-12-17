@@ -1,0 +1,162 @@
+id: is-g03.u3.l12
+unit: is-g03.u3
+number: 12
+slug: do-choices-matter
+title: Two ways in the garden
+question: Do our choices still matter?
+outcome:
+  id: is-g03.u3.o4
+  can: choose a good act and give one reason it matters
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: choice
+  term: choice
+  plain: what a person picks to do
+sources:
+- h:muslim-8-g03
+steps:
+- id: open
+  title: The path splits
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Noor walks in the garden. The path splits into two ways. On one way, a small child has dropped her crayons. On the other way, there is a bench. Noor stops. She can choose which way to go.
+  - type: figure
+    asset: is-g03-garden-paths
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can Noor do here?
+    options:
+    - id: choose
+      text: She can choose what to do.
+      correct: true
+      feedback: Yes. There are two ways, and she picks.
+    - id: stuck
+      text: She must stand still all day.
+      feedback: The story says she can choose a way.
+    - id: nothing
+      text: Nothing she does makes a difference.
+      feedback: Think about the child with the crayons. Noor could help.
+    unsure: How many ways are there?
+    hint: Read the last sentence of the story.
+- id: read
+  title: Read about choosing
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Muslims believe Allah knows all things. They also believe people still make a *choice*. They try to choose what is good.
+
+      Knowing all things does not mean we stop trying. Noor can still help. Her kind act matters to the child on the path. A choice can be small, like picking up a crayon. Noor may choose well today. She can try again tomorrow. When a choice is hard, she can ask a grown-up she trusts. Then she can try her best.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: What the report tells us
+    teach: |
+      This report names six beliefs. The last one is called the decree. In this lesson, keep to one idea: Allah knows all things.
+  - type: gloss
+    term: choice
+  - type: example
+    title: Watch how
+    setup: Ben sees a spilled box of crayons.
+    moves:
+    - label: Think
+      text: Someone needs help.
+    - label: Choose
+      text: He picks them up with her.
+    - label: Say why
+      text: Helping is a good thing to do.
+- id: picture
+  title: Stop, think, choose
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows four steps. Noor uses them on the path.
+  - type: figure
+    asset: is-g03-u3-choose
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Noor has stopped and is thinking. What comes next?
+    options:
+    - id: choose
+      text: Choose what to do.
+      correct: true
+      feedback: Yes. After thinking, she chooses.
+    - id: stop
+      text: Stop again and wait all day.
+      feedback: She has already stopped. Look at the next card.
+    - id: forget
+      text: Forget about the crayons.
+      feedback: Forgetting is not a card in the picture. Look after Think.
+    reason:
+      prompt: Why does her choosing matter?
+      options:
+      - id: try
+        text: Muslims choose and try to do good.
+        correct: true
+        feedback: Yes. Her choice can help someone.
+      - id: 'no'
+        text: Choosing changes nothing at all.
+        feedback: Her help makes a difference to the child.
+    unsure: Find the card that says Think.
+    hint: Read the card just after Think.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ali says, "Allah knows all things, so I need not tidy." What can you tell him?
+    options:
+    - id: still
+      text: He can still choose to tidy.
+      correct: true
+      feedback: Yes. Muslims believe he still chooses.
+    - id: right
+      text: He is right, so he can stop trying.
+      feedback: The lesson says people still try to do good.
+    - id: know
+      text: He must first find out what Allah knows.
+      feedback: People cannot know all things. Ali can choose now.
+    reason:
+      prompt: Why can he still choose?
+      options:
+      - id: both
+        text: Allah knows all things, and people still choose.
+        correct: true
+        feedback: Yes. Both ideas are held together.
+      - id: tidy
+        text: Tidy rooms are the only good thing.
+        feedback: Many things are good. Think about why choosing matters.
+    unsure: Think about Noor on the path. Did she still choose?
+    hint: Look for the word try in the reading.
+    retry:
+      prompt: Mia says, "My kind word will not matter." What could you say?
+      options:
+      - id: try
+        text: You can still choose it and try.
+        correct: true
+        feedback: Yes. A kind word is a good choice.
+      - id: skip
+        text: Then do not say anything.
+        feedback: The lesson says to choose and try to do good.
+recall:
+- id: is-g03.u3.l12.r1
+  q: What do Muslims believe Allah knows?
+  a: Allah knows all things.
+- id: is-g03.u3.l12.r2
+  q: Do people still choose?
+  a: Yes, they choose and try to do good.
+paper:
+  title: Two paths
+  text: |
+    Draw two paths a pretend child could choose. Put a star on the kind one. Write one reason.

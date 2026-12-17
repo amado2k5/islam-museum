@@ -1,0 +1,298 @@
+id: is-g03.u3
+number: 3
+slug: unit-3
+title: The Last Day and Allah's knowing
+question: What more does a Muslim believe?
+intro: |
+  In this unit you learn a name: the Last Day. You think about fairness. You learn that Muslims believe Allah knows everything. People still choose.
+lessons:
+- is-g03.u3.l9
+- is-g03.u3.l10
+- is-g03.u3.l11
+- is-g03.u3.l12
+likely_error: Thinking that because Allah knows, choosing does not matter.
+repair: Allah knows all things, and Muslims still choose and try to do good.
+summary_points:
+- Muslims believe in the Last Day.
+- Muslims believe Allah is fair to everyone.
+- Muslims believe Allah knows seen and hidden things.
+- People still choose and try to do good.
+key_visual: is-g03-u3-last-day
+handout:
+  title: Two paths
+  task: |
+    Draw two paths a pretend child could choose. Put a star on the kind one.
+    Write one reason under it.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g03.u3.inv
+  title: Two paths
+  minutes: 15
+  brief: Draw two paths for a pretend child. Mark the kind one.
+  steps:
+  - id: story
+    title: Meet the child
+    minutes: 5
+    blocks:
+    - type: story
+      text: |
+        Juno walks to a place where the path splits. On one path, a friend carries a heavy basket of dates. On the other path, nobody is waiting.
+    - type: choice
+      id: juno
+      evidence: guided
+      prompt: What can Juno do?
+      options:
+      - id: choose
+        text: Choose a path and try to be kind.
+        correct: true
+        feedback: Yes. Juno can still choose.
+      - id: wait
+        text: Do nothing, because Allah knows.
+        feedback: Muslims believe people still choose.
+      unsure: Think about the friend with the basket.
+      hint: Look for the word choose.
+  - id: draw
+    title: Draw two paths
+    minutes: 10
+    blocks:
+    - type: text
+      text: |
+        Draw the two paths on paper. Put a small drawing on each one. Put a star on the kind path.
+    - type: sort
+      id: kind
+      evidence: guided
+      prompt: Sort each step.
+      categories:
+      - id: kind
+        label: A kind step
+      - id: not
+        label: Not a kind step
+      items:
+      - id: s1
+        text: Carry one side of the basket.
+        category: kind
+        feedback: It helps the friend.
+      - id: s2
+        text: Walk away without a word.
+        category: not
+        feedback: The friend still needs help.
+      - id: s3
+        text: Ask a grown-up to help lift it.
+        category: kind
+        feedback: That is a safe way to help.
+      after: A kind step helps and keeps people safe.
+      hint: Ask if it helps the friend.
+      unsure: Does the friend get help?
+  product: A drawing of two paths with a star on the kind one.
+  self_check:
+  - My drawing shows two paths.
+  - I put a star on the kind path.
+  - I wrote one reason for the star.
+  - I did not draw the Last Day.
+  paper: Fold a page into two halves. Draw one path on each half. Star the kind one. Write one reason.
+checks:
+  a:
+    id: is-g03.u3.ca
+    title: Check A
+    items:
+    - id: is-g03.u3.ca.1
+      goal: is-g03.u3.o3
+      kind: recall
+      rationale: Recall from lesson 11 that Allah knows all things.
+      type: choice
+      prompt: What do Muslims believe Allah knows?
+      options:
+      - id: all
+        text: All things, seen and hidden.
+        correct: true
+        feedback: Yes. Nothing is missed.
+      - id: seen
+        text: Only things people can see.
+        feedback: Think of the grain under the soil.
+      - id: loud
+        text: Only things people say aloud.
+        feedback: Think of the quiet gift.
+      unsure: Think of the grain in the soil.
+      hint: The lesson used the words seen and hidden.
+    - id: is-g03.u3.ca.2
+      goal: is-g03.u3.o1
+      kind: source
+      show: h:muslim-8-g03
+      rationale: Use of the report that names six beliefs, including the Last Day.
+      type: choice
+      prompt: This report names six beliefs. Which one is in it?
+      options:
+      - id: day
+        text: The Last Day.
+        correct: true
+        feedback: Yes. It is one of the six.
+      - id: garden
+        text: Having a big garden.
+        feedback: A garden is not a belief in the report.
+      - id: speed
+        text: Running very fast.
+        feedback: Running is not in the report.
+      unsure: Read the report shown with the question.
+      hint: Look for the word Day.
+    - id: is-g03.u3.ca.3
+      goal: is-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of justly from lesson 10.
+      type: choice
+      prompt: Which act is done in a fair way?
+      options:
+      - id: turns
+        text: Two friends take turns on the swing.
+        correct: true
+        feedback: Yes. Both get a go.
+      - id: grab
+        text: One friend keeps the swing all day.
+        feedback: The other friend gets no go.
+      - id: push
+        text: The quicker friend pushes in first.
+        feedback: Pushing in leaves the other friend out.
+      unsure: Who gets a go?
+      hint: Fair means each one gets a proper chance.
+    - id: is-g03.u3.ca.4
+      goal: is-g03.u3.o4
+      kind: apply
+      rationale: Choosing still matters, from lesson 12.
+      type: choice
+      prompt: Kit says, "Allah knows all, so sharing does not matter." What is best?
+      options:
+      - id: share
+        text: Kit can still choose to share.
+        correct: true
+        feedback: Yes. People still choose and try to do good.
+      - id: stop
+        text: Kit should stop choosing.
+        feedback: Muslims believe people still choose.
+      - id: wait
+        text: Kit must wait for a sign first.
+        feedback: Kit can choose a kind thing now.
+      unsure: Did Noor still choose on the path?
+      hint: Think about trying to do good.
+    - id: is-g03.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of fairness to a new classroom case.
+      type: choice
+      prompt: A group has one glue stick and three children. What is a fair plan?
+      options:
+      - id: rota
+        text: Pass it round so each gets a turn.
+        correct: true
+        feedback: Yes. Everyone gets to use it.
+      - id: one
+        text: One child keeps it until the end.
+        feedback: The others cannot use it.
+      - id: two
+        text: Two children use it and one watches.
+        feedback: One child is left out.
+      unsure: Count the children.
+      hint: Each child should get a go.
+  b:
+    id: is-g03.u3.cb
+    title: Check B
+    items:
+    - id: is-g03.u3.cb.1
+      goal: is-g03.u3.o1
+      kind: recall
+      rationale: Recall that the report with the Last Day names six beliefs.
+      type: choice
+      prompt: How many beliefs does the report name?
+      options:
+      - id: six
+        text: Six.
+        correct: true
+        feedback: Yes. The report names six.
+      - id: two
+        text: Two.
+        feedback: Count the list in the report again.
+      - id: ten
+        text: Ten.
+        feedback: The report names fewer than ten.
+      unsure: Picture the six circles.
+      hint: It is the same number as the circles in unit 1.
+    - id: is-g03.u3.cb.2
+      goal: is-g03.u3.o3
+      kind: source
+      show: q:6:59
+      rationale: Use of 6:59, taught in lesson 11.
+      type: choice
+      prompt: What does this verse say about a falling leaf?
+      options:
+      - id: knows
+        text: Allah knows it.
+        correct: true
+        feedback: Yes. Not a leaf falls without Allah knowing.
+      - id: lost
+        text: It gets lost for ever.
+        feedback: The verse says Allah knows it.
+      - id: friend
+        text: Only a friend can know it.
+        feedback: The verse says Allah knows it.
+      unsure: Read the verse shown with the question.
+      hint: Look for the word leaf.
+    - id: is-g03.u3.cb.3
+      goal: is-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of fair from lesson 10.
+      type: choice
+      prompt: What does being fair mean?
+      options:
+      - id: right
+        text: Treating each one rightly.
+        correct: true
+        feedback: Yes. Nobody is pushed aside.
+      - id: same
+        text: Always giving things to a friend.
+        feedback: Fair thinks about everyone, not only friends.
+      - id: fast
+        text: Finishing first.
+        feedback: Finishing first is not fairness.
+      unsure: Think of the dates.
+      hint: Think about both children.
+    - id: is-g03.u3.cb.4
+      goal: is-g03.u3.o4
+      kind: apply
+      rationale: Choosing a good act.
+      type: choice
+      prompt: Rosa sees a bin that has tipped over. What can she choose?
+      options:
+      - id: tidy
+        text: Tell a grown-up and help tidy safely.
+        correct: true
+        feedback: Yes. She chooses a good, safe act.
+      - id: leave
+        text: Leave it because choices do not matter.
+        feedback: Muslims believe choices still matter.
+      - id: kick
+        text: Kick the litter further away.
+        feedback: That does not help anyone.
+      unsure: Which act helps?
+      hint: Think about a safe way to help.
+    - id: is-g03.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of hidden things known to Allah.
+      type: choice
+      prompt: Tom helps a neighbour and tells nobody. What do Muslims say?
+      options:
+      - id: knows
+        text: Allah knows about it.
+        correct: true
+        feedback: Yes. Hidden acts are known to Allah.
+      - id: none
+        text: No one knows at all.
+        feedback: Muslims believe Allah knows.
+      - id: tell
+        text: It counts only if he tells.
+        feedback: The belief does not need him to tell.
+      unsure: Think of the grain under the soil.
+      hint: Who knows hidden things?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

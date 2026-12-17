@@ -1,0 +1,125 @@
+id: is-g03.u1.l4
+unit: is-g03.u1
+number: 4
+slug: what-about-angels
+title: The crayon box
+question: What do Muslims say about angels?
+outcome:
+  id: is-g03.u1.o4
+  can: say that angels are part of belief and that we do not draw them
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: angels, term: angels, plain: "beings Allah made, which we do not see" }
+  - { id: believers, term: believers, plain: "people who believe" }
+sources: ["h:muslim-8-g03", "q:2:285"]
+
+steps:
+  - id: open
+    title: A drawing day
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara opens a box of crayons. She is drawing the six beliefs. She draws a closed book for books. She likes to draw each one. Then she reaches "angels". She holds a yellow crayon and stops. Her mum says, "We believe in angels. We do not draw them. Write the word instead."
+      - type: figure
+        asset: is-g03-crayons
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Zara do for angels?
+        options:
+          - { id: word, text: Write the word angels., correct: true, feedback: "Yes. A word can stand for the belief. Zara does not need a picture." }
+          - { id: draw, text: Draw what she thinks angels look like., feedback: "Zara would be guessing. Her mum says to write the word." }
+          - { id: skip, text: Leave angels off her page., feedback: "Angels are one of the six beliefs. They stay on the page." }
+        unsure: "Listen to what her mum says at the end."
+        hint: "It uses letters, not shapes."
+
+  - id: read
+    title: Read about angels
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          *Angels* are beings Allah made, which we do not see. Muslims believe in them because Allah has told them so.
+      - type: gloss
+        term: angels
+      - type: source
+        ref: "h:muslim-8-g03"
+        teach_heading: What the report says
+        teach: |
+          A visitor asked Prophet Muhammad what belief is. The answer names angels, after Allah.
+      - type: source
+        ref: "q:2:285"
+        teach_heading: What the verse tells us
+        teach: |
+          The verse speaks of the messenger and the *believers*. Believers are people who believe. Each believes in Allah, His angels, His books and His messengers.
+      - type: gloss
+        term: believers
+      - type: text
+        text: |
+          Angels are part of belief. In this course we do not draw them. A word is enough.
+          We do not need to know how they look.
+          The word helps us remember the belief.
+      - type: example
+        title: Watch Zara
+        setup: "Zara wants to show angels on her page."
+        moves:
+          - { label: What she knows, text: "Angels are part of belief. She cannot see them." }
+          - { label: What she does, text: "She writes the word angels in a neat box." }
+
+  - id: picture
+    title: Two sentences
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g03-u1-angel-cards
+      - type: sort
+        id: guided
+        evidence: guided
+        prompt: Which things fit the two cards?
+        categories:
+          - { id: yes, label: "Fits the cards" }
+          - { id: no, label: "Does not fit" }
+        items:
+          - { id: say, text: "Saying, \"Angels are part of belief.\"", category: yes, feedback: "This matches the first card." }
+          - { id: word, text: "Writing the word angels.", category: yes, feedback: "A word is not a drawing of them." }
+          - { id: face, text: "Drawing an angel's face.", category: no, feedback: "The second card says we do not draw them." }
+          - { id: guess, text: "Guessing what angels look like.", category: no, feedback: "We do not see angels, so we do not describe them." }
+        hint: "Read both cards again before you sort."
+
+  - id: try
+    title: Make a kind choice
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Ali wants angels on his poster. Which helps him best?
+        options:
+          - { id: word, text: Write "Angels" in large letters., correct: true, feedback: "Yes. It shows the belief without drawing them." }
+          - { id: wings, text: Draw two white wings., feedback: "That is still a drawing of them. A word is better." }
+          - { id: none, text: Take angels off the poster., feedback: "Angels belong on the list of beliefs." }
+        reason:
+          prompt: Why does a word work well?
+          options:
+            - { id: see, text: We believe in angels but do not draw them., correct: true, feedback: "Yes. A word names them and draws nothing." }
+            - { id: fast, text: Writing is always quicker than drawing., feedback: "Speed is not the reason. Think about the two cards." }
+        unsure: "Which choice keeps angels on the poster without a picture?"
+        hint: "Look at the second card."
+        retry:
+          prompt: Noor makes a card for each belief. What goes on the angel card?
+          options:
+            - { id: word, text: The word angels., correct: true, feedback: "Yes. The word is enough." }
+            - { id: person, text: A drawing of a person with wings., feedback: "We do not draw angels, even as a guess." }
+            - { id: blank, text: Nothing at all., feedback: "A blank card would not show which belief it is." }
+
+recall:
+  - { id: is-g03.u1.l4.r1, q: "Are angels part of belief?", a: "Yes. They are one of the six beliefs." }
+  - { id: is-g03.u1.l4.r2, q: "How can we show angels on a page?", a: "Write the word. We do not draw them." }
+
+paper:
+  title: A word card
+  text: |
+    Make a card with the word Angels. Add a neat line around it. Write one sentence: Angels are part of belief.

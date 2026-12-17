@@ -1,0 +1,157 @@
+id: is-g03.u5.l19
+unit: is-g03.u5
+number: 19
+slug: what-may-a-person-ask
+title: Morning at the window
+question: What may a person ask Allah for?
+outcome:
+  id: is-g03.u5.o3
+  can: choose a kind request and say that asking Allah is welcome
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: ask
+  term: ask
+  plain: to say what you hope someone will give or do
+- id: request
+  term: request
+  plain: the thing a person asks for
+sources:
+- q:2:186
+steps:
+- id: open
+  title: A window at sunrise
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor opens the window early. The sun is coming up behind the hills. Her friend next door has a reading
+      test today. Noor wants it to go well. She cannot read the test for her friend. "What can I do?" she wonders.
+  - type: figure
+    asset: is-g03-sunrise-window
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Noor do for her friend?
+    options:
+    - id: ask
+      text: Ask Allah to help her friend.
+      correct: true
+      feedback: Yes, that is one kind thing Noor can do.
+    - id: test
+      text: Do the test in place of her friend.
+      feedback: The test is for her friend to do. Think of another way to care.
+    - id: shut
+      text: Shut the window and forget her.
+      feedback: Noor wants it to go well. She is still thinking of her friend.
+    unsure: Noor cannot do the test. What can she do with her words?
+    hint: Think about who Muslims turn to when they hope for good.
+- id: read
+  title: Read about asking
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *ask* is to say what you hope for. What you ask for is your *request*.
+
+
+      Muslims may ask Allah for good things. They can ask for help to learn. They can ask for good for someone else.
+
+
+      They can ask for help to be patient or gentle. A person does not need grand words. A short, honest request
+      is still asking. Asking is welcome, morning or night.'
+  - type: source
+    ref: q:2:186
+    teach_heading: What the verse tells us
+    teach: Allah says He is near. He answers the one who calls on Him.
+    applies: So a Muslim can ask Allah, for big things and small things.
+  - type: gloss
+    term: ask
+  - type: gloss
+    term: request
+  - type: example
+    title: Watch how
+    setup: Omar finds spelling hard today.
+    moves:
+    - label: His request
+      text: He asks Allah to help him learn.
+    - label: His next step
+      text: He also practises his words with a grown-up.
+- id: picture
+  title: Kind things to ask
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the picture. The middle says Asking Allah. The circles around it are examples.
+  - type: figure
+    asset: is-g03-u5-kind-asks
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which example is a request for someone else?
+    options:
+    - id: friend
+      text: Good for a friend
+      correct: true
+      feedback: Yes. This request is for a friend.
+    - id: learn
+      text: Help to learn
+      feedback: This one can be for the person asking. Find the word friend.
+    - id: kind
+      text: Help to be kind
+      feedback: This one helps the person asking to act well. Find the word friend.
+    unsure: Which circle names another person?
+    hint: Look for the word friend.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Hana wants to make a kind request. Which one is it?
+    options:
+    - id: sick
+      text: Please help my classmate feel better.
+      correct: true
+      feedback: Yes. It asks for good for someone else.
+    - id: lose
+      text: Please make my classmate lose the game.
+      feedback: This wishes something sad for a classmate. Find a request for good.
+    - id: brag
+      text: Please let everyone see that I am the best.
+      feedback: This is about looking better than others. Find a request for good.
+    reason:
+      prompt: Why can Hana ask Allah?
+      options:
+      - id: near
+        text: Verse 2:186 says He answers those who call.
+        correct: true
+        feedback: Yes. The verse welcomes the one who asks.
+      - id: grown
+        text: Only grown-ups are allowed to ask.
+        feedback: The verse speaks to those who call on Him. It names no age.
+    unsure: Which request wishes good for a person?
+    hint: A kind request does not hope for harm.
+    retry:
+      prompt: A new child joins the class. What is a kind request?
+      options:
+      - id: welcome
+        text: Please help the new child feel welcome.
+        correct: true
+        feedback: Yes. It wishes good for the new child.
+      - id: alone
+        text: Please keep the new child away from me.
+        feedback: This would leave the child alone. Find a wish for good.
+recall:
+- id: is-g03.u5.l19.r1
+  q: What is a request?
+  a: The thing a person asks for.
+- id: is-g03.u5.l19.r2
+  q: What is one kind thing to ask Allah for?
+  a: Help for a friend, or help to learn.
+paper:
+  title: A kind request
+  text: Think of a story child who needs help. Draw them. Write one kind request for them.
