@@ -1,0 +1,193 @@
+id: ar-g04.u3.l12
+unit: ar-g04.u3
+number: 12
+slug: what-is-this
+title: Ask and answer
+question: What is this?
+outcome:
+  id: ar-g04.u3.o4
+  can: ask {w:ma} and {w:hadha}, and answer with {w:hadha} and a masculine noun
+minutes: 11
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: question
+  term: question
+  plain: a sentence that asks for something you want to know
+- id: answer
+  term: answer
+  plain: the sentence that gives what the question asked for
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A mystery thing
+  minutes: 2
+  blocks:
+  - type: story
+    text: Huda holds up a thing in a made-up classroom. Her friend wants to know its name.
+  - type: text
+    text: The friend knows no Arabic word for the thing yet. A good question helps the friend learn it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the friend need to ask?
+    options:
+    - id: what
+      text: What is this?
+      correct: true
+      feedback: Yes. That asks for the name of the thing.
+    - id: where
+      text: Where is this?
+      feedback: That asks for a place, not a name.
+    - id: say
+      text: This is a pen.
+      feedback: That tells. It does not ask.
+    unsure: A question asks. Which one asks about the thing?
+    hint: Look for the choice that asks for a name.
+- id: read
+  title: Ask, then answer
+  minutes: 4
+  blocks:
+  - { type: figure, asset: ar-g04-pic-chair, caption: "Point and ask about it." }
+  - type: text
+    text: To ask what is this, say {w:ma} first. Then say {w:hadha}. The word {w:ma} means what.
+  - type: gloss
+    term: question
+  - type: text
+    text: To answer, keep {w:hadha} and add a noun. Ask with what. Answer with a name.
+  - type: gloss
+    term: answer
+  - type: text
+    text: The question starts with the word for what. The answer starts with {w:hadha} and then gives the noun. For a chair, the answer is {w:s-hadha-kursi}. Look at both lines. The word {w:hadha} is in the question and in the answer. Only the question has the word for what. In writing, the question ends with a question mark.
+  - type: words
+    title: Words for this lesson
+    entries:
+    - ma
+    - hadha
+    - kursi
+    - bab
+  - type: figure
+    asset: ar-g04-u3-ask
+  - type: example
+    title: A worked example
+    setup: Huda points at a chair.
+    moves:
+    - label: Ask
+      text: Her friend asks {w:s-ma-hadha}?
+    - label: Answer
+      text: Huda says {w:s-hadha-kursi}.
+    - label: Meaning
+      text: 'The answer means: this is a chair.'
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 lists the question word for what and the pointing words.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Match them
+  minutes: 3
+  blocks:
+  - type: text
+    text: Sort each line. Does it ask, or does it answer?
+  - type: text
+    text: Look for the word for what. A line with that word asks. A line with a name of a thing answers.
+  - type: sort
+    id: ask-or-tell
+    evidence: guided
+    prompt: Sort the lines.
+    categories:
+    - id: ask
+      label: Asks
+    - id: tell
+      label: Answers
+    items:
+    - id: s1
+      text: '{w:ma}, then {w:hadha}?'
+      category: ask
+      feedback: The word for what makes it ask.
+    - id: s2
+      text: '{w:hadha}, then {w:bab}.'
+      category: tell
+      feedback: 'It gives a name: a door.'
+    - id: s3
+      text: '{w:hadha}, then {w:kursi}.'
+      category: tell
+      feedback: 'It gives a name: a chair.'
+    hint: Which line has the word for what?
+  - type: choice
+    id: door
+    evidence: guided
+    prompt: Someone asks {w:s-ma-hadha} and points at a door. What is the answer?
+    options:
+    - id: 'yes'
+      text: '{w:hadha}, then {w:bab}.'
+      correct: true
+      feedback: Yes. It names the door.
+    - id: chair
+      text: '{w:hadha}, then {w:kursi}.'
+      feedback: That names a chair. Look at what is pointed at.
+    - id: again
+      text: '{w:ma}, then {w:hadha}.'
+      feedback: That repeats the question and gives no name.
+    unsure: Which thing is pointed at?
+    hint: The answer names the thing.
+- id: transfer
+  title: A new thing
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ar-g04-pic-cup, caption: "A new thing to name." }
+  - type: text
+    text: Read the question, then look at the thing. Name it with a noun you know.
+  - type: choice
+    id: cup
+    evidence: independent
+    prompt: Your friend asks {w:s-ma-hadha} and holds a cup. The cup word is {w:kub}, masculine. What do you answer?
+    options:
+    - id: 'yes'
+      text: '{w:hadha}, then {w:kub}.'
+      correct: true
+      feedback: Yes. You point and name the cup.
+    - id: ask
+      text: '{w:ma}, then {w:kub}.'
+      feedback: The word for what asks. An answer needs the pointing word.
+    - id: swap
+      text: '{w:kub}, then {w:hadha}.'
+      feedback: Put the pointing word first.
+    unsure: Which word points, and which names?
+    hint: An answer starts like the second word of the question.
+    reason:
+      prompt: What makes your sentence an answer?
+      options:
+      - id: name
+        text: It gives the name of the thing.
+        correct: true
+        feedback: Yes. The question asked for a name.
+      - id: what
+        text: It has the word for what.
+        feedback: The word for what belongs to the question.
+      - id: long
+        text: It has the pointing word.
+        feedback: The question has that word too.
+    retry:
+      prompt: Now it is a bed, {w:sarir}, masculine. What do you answer?
+      options:
+      - id: ok
+        text: '{w:hadha}, then {w:sarir}.'
+        correct: true
+        feedback: Yes. It names the bed.
+      - id: ask
+        text: '{w:ma}, then {w:hadha}.'
+        feedback: That asks again.
+      - id: swap
+        text: '{w:sarir}, then {w:hadha}.'
+        feedback: Start with the pointing word.
+recall:
+- id: ar-g04.u3.l12.r1
+  q: How do you ask what is this?
+  a: Say {w:ma}, then {w:hadha}.
+- id: ar-g04.u3.l12.r2
+  q: How do you answer about a chair?
+  a: Say {w:hadha}, then {w:kursi}.
+paper:
+  title: A question flap
+  text: Fold a sheet of paper. On the flap, write the Latin letters of {w:ma} and {w:hadha}. Under it, draw a door and write your answer.

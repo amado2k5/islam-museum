@@ -1,0 +1,187 @@
+id: ar-g04.u7.l25
+unit: ar-g04.u7
+number: 25
+slug: what-does-fi-mean
+title: Inside the bag
+question: What does {w:fi} mean?
+outcome:
+  id: ar-g04.u7.o1
+  can: use {w:fi} to say that something is in something else
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: inside
+  term: inside
+  plain: in the space of a thing, with its sides around it
+- id: phrase
+  term: phrase
+  plain: a few words that belong together
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: The missing pen
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ar-g04-pic-pen-in-bag, caption: "The pen is inside the bag." }
+  - type: story
+    text: 'Sami packs his school bag at home. He drops his pen into it and leaves the bag open.
+
+
+      Later his friend Lina asks about the pen. Sami wants to say that it is in the bag.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where is Sami's pen now?
+    options:
+    - id: in
+      text: Inside the bag.
+      correct: true
+      feedback: Yes. It went into the bag, and the bag is around it.
+    - id: 'on'
+      text: On top of the bag.
+      feedback: The pen did not stay on top. Sami dropped it into the bag.
+    - id: under
+      text: Under the bag.
+      feedback: Look at the story again. He dropped it into the bag.
+    unsure: Picture Sami dropping the pen. Where does it go?
+    hint: What did Sami do with the pen?
+- id: read
+  title: Meet the word for in
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      You met phrases with {w:fi} at home. Now look closely. The word {w:fi} means in. It comes before the thing that holds something. Here we use {w:fi} for things inside a bag, a room, a house or a garden.
+  - type: more
+    title: Where this comes from
+    text: "This rule follows Thatcher's Arabic grammar of 1911."
+    source: "w:thatcher-arabic-grammar"
+  - type: gloss
+    term: inside
+  - type: gloss
+    term: phrase
+  - type: words
+    title: Words for this lesson
+    entries:
+    - fi
+    - al-qalam
+    - al-haqibah
+    - fi-l-haqibah
+    - fi-l-ghurfah
+    - fi-l-matbakh
+  - type: text
+    text: 'The small part {w:fi-l-haqibah} is a phrase. It means in the bag. In these words, al or l means the. With it, the word loses its last n sound.
+
+
+      Say what is there first. Then say where it is. {w:s-al-qalam-fi-l-haqibah} means the pen is in the bag.
+
+
+      Arabic sometimes changes the little sound at the end of a word. You see it after {w:fi}. The round ta is still there.
+
+
+      A grown-up or teacher who reads Arabic can say the words for you.'
+  - type: figure
+    asset: ar-g04-u7-in
+    caption: Look at where the ball sits.
+- id: try
+  title: In or not?
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: A cup is inside a kitchen. How do we say where it is?
+    moves:
+    - label: Look
+      text: The kitchen is all around the cup, so the cup is inside.
+    - label: Choose
+      text: Inside takes {w:fi}.
+    - label: Say
+      text: '{w:s-al-kub-fi-l-matbakh} means the cup is in the kitchen.'
+  - type: sort
+    id: inside-or-not
+    evidence: guided
+    prompt: Which ones can take {w:fi}, because the thing is inside?
+    categories:
+    - id: in
+      label: Inside
+    - id: 'no'
+      label: Not inside
+    items:
+    - id: i1
+      text: A sheet of paper in a bag.
+      category: in
+      feedback: The bag is around the sheet.
+    - id: i2
+      text: A cup standing on top of a table.
+      category: 'no'
+      feedback: The table holds it up, but it is not around the cup.
+    - id: i3
+      text: A chair in a room.
+      category: in
+      feedback: The room is all around the chair.
+    - id: i4
+      text: A book lying on a chair seat.
+      category: 'no'
+      feedback: The book rests on top of the seat.
+    hint: 'Ask: does the other thing go all around it?'
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Now try a new place. Look for the thing that holds, and then choose.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Nur sits in the garden. Which words mean in the garden?
+    options:
+    - id: g
+      text: '{w:fi-l-hadiqah}'
+      correct: true
+      feedback: Yes. This phrase means in the garden.
+    - id: b
+      text: '{w:fi-l-bayt}'
+      feedback: This means in the house. Nur is in the garden.
+    - id: t
+      text: '{w:ala-t-tawilah}'
+      feedback: This means on the table. Nur is in the garden.
+    unsure: Read the meaning under each phrase in your mind.
+    hint: Which phrase names the garden?
+    reason:
+      prompt: Why does it take this little word first?
+      options:
+      - id: a
+        text: The garden is around Nur, so she is in it.
+        correct: true
+        feedback: Yes. Being inside takes the word for in.
+      - id: b
+        text: Gardens are always big places.
+        feedback: Size does not choose the word. Being inside does.
+      - id: c
+        text: Nur is a name, so any word works.
+        feedback: The name does not choose. Where she is does.
+    retry:
+      prompt: Omar is in his room. Which words mean in the room?
+      options:
+      - id: r
+        text: '{w:fi-l-ghurfah}'
+        correct: true
+        feedback: Yes. It means in the room.
+      - id: s
+        text: '{w:fi-s-saff}'
+        feedback: This means in the class. Omar is in his room.
+      - id: m
+        text: '{w:ala-l-maktab}'
+        feedback: This means on the desk, not in a room.
+recall:
+- id: ar-g04.u7.l25.r1
+  q: What does {w:fi} mean?
+  a: In.
+- id: ar-g04.u7.l25.r2
+  q: What does {w:fi-l-haqibah} mean?
+  a: In the bag.
+paper:
+  title: Inside drawing
+  text: Draw a bag and put three things inside it. Write in by each thing. You may copy the Latin letters of the phrase for in the bag.

@@ -332,3 +332,8 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 - Pictures: SVG drawings made for the course and its family pictures made with ChatGPT (`assets/register.d/ar-g02.yaml`, each with its exact prompt and who looked at it), with pictures of the other Grade 2 courses shown again. Any people are made up and of today. No third-party picture.
 - Arabic words were compared with the Grade 1 vocabulary where it has them; no dictionary page was opened for the others.
+
+## Arabic for Grade 4, "A tour of a school" (`ar-g04`)
+
+- 27 pictures made with ChatGPT on 16 and 17 December 2026 (WebP, `assets/register.d/ar-g04-pics.yaml`, each with its exact prompt and who looked at it), plus pictures shared with other Grade 4 courses, and 33 SVG drawings written as code. Terms of the tool as recorded under D43. No person, writing or real named place.
+- No report from the Sahih collections is used.

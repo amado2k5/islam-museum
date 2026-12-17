@@ -1,0 +1,220 @@
+id: ar-g04.u8
+number: 8
+slug: unit-8
+title: A labelled tour
+question: Can I write a labelled tour?
+intro: |
+  In this unit you guide a visitor round a made-up school. You put the stops in order. You name each place, say where one thing is, and write it down.
+lessons: [ar-g04.u8.l29, ar-g04.u8.l30, ar-g04.u8.l31, ar-g04.u8.l32]
+likely_error: "Thinking that a tour needs long sentences."
+repair: "Short correct sentences are enough. Name the stop, then say where one thing is."
+summary_points:
+  - "Our made-up school tour starts at the entrance, and arrows show the order of the stops."
+  - "For one thing, a masculine noun takes {w:hadha} and a feminine noun takes {w:hadhihi}."
+  - "The word {w:fi} means in, and {w:ala} means on."
+  - "Two short lines are enough for a stop."
+key_visual: ar-g04-u8-plan
+handout:
+  title: My tour plan
+  task: |
+    Draw a made-up school with five stops and arrows. At each stop, write a word for this and the place word. At three stops, add one thing and say where it is.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u8.inv
+  title: Write a labelled tour
+  minutes: 15
+  brief: "A visitor is coming to a made-up school. Put the stops in order, label them and write a short tour on a drawn plan."
+  steps:
+    - id: route
+      title: Plan the route
+      minutes: 4
+      blocks:
+        - type: figure
+          asset: ar-g04-u8-plan
+        - type: order
+          id: stops
+          evidence: guided
+          prompt: "Put the last three stops of the plan in order."
+          items:
+            - { id: garden, text: "{w:hadiqah}" }
+            - { id: library, text: "{w:maktabah}" }
+            - { id: yard, text: "{w:fina}" }
+          orders:
+            - [library, yard, garden]
+          why: "The arrows go from stop 3 to stop 4 and then to stop 5."
+          hint: "Read the numbers on the plan."
+    - id: label
+      title: Label the stops
+      minutes: 4
+      blocks:
+        - type: sort
+          id: labels
+          evidence: guided
+          prompt: "Which word for this goes on each label?"
+          categories:
+            - { id: m, label: "{w:hadha}" }
+            - { id: f, label: "{w:hadhihi}" }
+          items:
+            - { id: s1, text: "{w:madkhal}", category: m, feedback: "The entrance word is masculine." }
+            - { id: s2, text: "{w:saff}", category: m, feedback: "The class word is masculine." }
+            - { id: s3, text: "{w:maktabah}", category: f, feedback: "The library word is feminine." }
+            - { id: s4, text: "{w:hadiqah}", category: f, feedback: "The garden word is feminine." }
+          hint: "Think about the kind of each noun."
+    - id: write
+      title: Write the tour
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is one stop from another pupil's tour."
+          moves:
+            - { label: Name the stop, text: "{w:s-hadha-saff}." }
+            - { label: Show a thing, text: "{w:s-al-waraqah-fi-l-haqibah}." }
+        - type: teachback
+          id: tour
+          prompt: "Write the word for entrance at stop 1. Write two lines for the library and two for the class."
+          model: |
+            {w:s-hadha-madkhal}. {w:s-hadhihi-maktabah}. {w:s-al-kitab-ala-t-tawilah}. {w:s-hadha-saff}. {w:s-al-qalam-ala-l-maktab}.
+          criteria:
+            - "Each stop is named with the right word for this."
+            - "Each stop says where one thing is."
+            - "Each sentence is short."
+  product: "A plan of a made-up school with a labelled tour written on it."
+  self_check:
+    - "My tour starts at the entrance."
+    - "Each stop has the right word for this."
+    - "Each in or on phrase matches my drawing."
+  paper: "Draw the plan on a large sheet. Write your two lines beside each stop. Guide your finger along the arrows as you read."
+checks:
+  a:
+    id: ar-g04.u8.ca
+    title: Check A
+    items:
+      - id: ar-g04.u8.ca.1
+        goal: ar-g04.u8.o1
+        kind: recall
+        rationale: "Recall of where a tour begins."
+        type: choice
+        prompt: "On our made-up school tour plan, which stop comes first?"
+        options:
+          - { id: a, text: "{w:madkhal}", correct: true, feedback: "Yes. The visitor comes in there." }
+          - { id: b, text: "{w:hadiqah}", feedback: "The garden is a later stop on our plan." }
+          - { id: c, text: "{w:maktabah}", feedback: "The library comes after the class." }
+        unsure: "Where does the visitor come in?"
+        hint: "Which place is reached first?"
+      - id: ar-g04.u8.ca.2
+        goal: ar-g04.u8.o3
+        kind: meaning
+        rationale: "Meaning of the word for in."
+        type: choice
+        prompt: "A guide says a thing is {w:fi-l-haqibah}. What does that mean?"
+        options:
+          - { id: a, text: "It is inside the bag.", correct: true, feedback: "Yes. The first word means in." }
+          - { id: b, text: "It is on top of the bag.", feedback: "On top needs the word for on." }
+          - { id: c, text: "It is next to the bag.", feedback: "This phrase does not say next to." }
+        unsure: "Look at the first word."
+        hint: "Does the first word mean in or on?"
+      - id: ar-g04.u8.ca.3
+        goal: ar-g04.u8.o2
+        kind: source
+        show: "q:96:4"
+        rationale: "Reads the English meaning and names the thing with this."
+        type: choice
+        prompt: "Read the meaning of the verse. Teacheth means teaches. Which line names the thing it mentions?"
+        options:
+          - { id: a, text: "{w:s-hadha-qalam}", correct: true, feedback: "Yes. The verse has the same pen word in another form. The pen word is masculine." }
+          - { id: b, text: "{w:hadhihi} {w:qalam}", feedback: "The thing is right. The pen word takes the other word for this." }
+          - { id: c, text: "{w:s-hadha-kitab}", feedback: "That names a book. Read the last words again." }
+        unsure: "Which thing does the meaning name?"
+        hint: "Find the thing first. Then ask its kind."
+      - id: ar-g04.u8.ca.4
+        goal: ar-g04.u8.o4
+        kind: apply
+        rationale: "Choose a correct short tour stop."
+        type: choice
+        prompt: "At the yard, a cup is on a chair. Which two lines fit?"
+        options:
+          - { id: a, text: "{w:s-hadha-fina}. {w:s-al-kub-ala-l-kursi}.", correct: true, feedback: "Yes. The yard word is masculine, and the cup is on the chair." }
+          - { id: b, text: "{w:hadhihi} {w:fina}. {w:s-al-kub-ala-l-kursi}.", feedback: "The yard word is masculine. Check line one." }
+          - { id: c, text: "{w:s-hadha-fina}. {w:s-al-kub-ala-s-sarir}.", feedback: "The second line puts the cup on a bed." }
+        unsure: "Check line one, then line two."
+        hint: "Ask the kind of the place word, then what is under the cup."
+      - id: ar-g04.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a home tour; short sentences are enough."
+        type: choice
+        prompt: "You guide a friend round a made-up home. You reach a kitchen. What can you say?"
+        options:
+          - { id: a, text: "{w:s-hadha-matbakh}", correct: true, feedback: "Yes. A short line is enough, and the kitchen word is masculine." }
+          - { id: b, text: "{w:hadhihi} {w:matbakh}", feedback: "That word goes with feminine nouns. The kitchen word is masculine." }
+          - { id: c, text: "{w:ayna} {w:matbakh}", feedback: "That asks where. You are already there and telling." }
+        unsure: "Are you asking or telling?"
+        hint: "Ask the kind of the kitchen word."
+  b:
+    id: ar-g04.u8.cb
+    title: Check B
+    items:
+      - id: ar-g04.u8.cb.1
+        goal: ar-g04.u8.o3
+        kind: recall
+        rationale: "Recall of the word for on."
+        type: choice
+        prompt: "Which word means on?"
+        options:
+          - { id: a, text: "{w:ala}", correct: true, feedback: "Yes. It means on." }
+          - { id: b, text: "{w:fi}", feedback: "That means in." }
+          - { id: c, text: "{w:ayna}", feedback: "That asks where." }
+        unsure: "Think of a thing resting on top."
+        hint: "Which small word came before the table?"
+      - id: ar-g04.u8.cb.2
+        goal: ar-g04.u8.o2
+        kind: meaning
+        rationale: "Meaning of the feminine word for this."
+        type: choice
+        prompt: "A guide says {w:s-hadhihi-ghurfah}. What does it mean?"
+        options:
+          - { id: a, text: "This is a room.", correct: true, feedback: "Yes. The line points and names a room." }
+          - { id: b, text: "Where is a room?", feedback: "A where question uses another word." }
+          - { id: c, text: "This is a house.", feedback: "The noun names a room, not a house." }
+        unsure: "Look at each word in turn."
+        hint: "Is it telling or asking? Which place is named?"
+      - id: ar-g04.u8.cb.3
+        goal: ar-g04.u8.o4
+        kind: source
+        show: "q:106:3"
+        rationale: "Picks the course word for house from the English meaning shown. It does not ask what the verse means."
+        type: choice
+        prompt: "The words this House here mean the Sacred House in Makkah. Which word of this course means house?"
+        options:
+          - { id: a, text: "{w:bayt}", correct: true, feedback: "Yes. This is the course word for house." }
+          - { id: b, text: "{w:bab}", feedback: "That means a door. It looks a little alike." }
+          - { id: c, text: "{w:ghurfah}", feedback: "That means a room, one part inside a house." }
+        unsure: "Which word did you use for a home on your plan?"
+        hint: "Say each word and ask what it names."
+      - id: ar-g04.u8.cb.4
+        goal: ar-g04.u8.o1
+        kind: apply
+        rationale: "Orders stops along a new route."
+        type: choice
+        prompt: "A new tour goes: entrance, library, class, yard. Which stop follows the library?"
+        options:
+          - { id: a, text: "{w:saff}", correct: true, feedback: "Yes. This route puts the class after the library." }
+          - { id: b, text: "{w:fina}", feedback: "The yard comes one stop later." }
+          - { id: c, text: "{w:madkhal}", feedback: "That is where this route starts." }
+        unsure: "Say the route again, one stop at a time."
+        hint: "Read the new route, not the old plan."
+      - id: ar-g04.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a bedroom stop with a new phrase."
+        type: choice
+        prompt: "In a made-up home, a bag is on a bed. Which line says so?"
+        options:
+          - { id: a, text: "{w:s-al-haqibah-ala-s-sarir}", correct: true, feedback: "Yes. The bag is on top of the bed." }
+          - { id: b, text: "{w:s-al-haqibah-fi-l-bayt}", feedback: "That says in the house. It does not say on the bed." }
+          - { id: c, text: "{w:s-al-kitab-ala-s-sarir}", feedback: "That is about a book. Check the thing." }
+        unsure: "Name the thing, then where it is."
+        hint: "What is the thing, and where does it rest?"
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

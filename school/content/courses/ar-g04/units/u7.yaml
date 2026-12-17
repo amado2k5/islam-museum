@@ -1,0 +1,314 @@
+id: ar-g04.u7
+number: 7
+slug: unit-7
+title: In and on
+question: How do we say in and on?
+intro: A pen can be in a bag. A book can be on a table. In this unit you learn {w:fi} and {w:ala}. You build a short sentence and answer a where question.
+lessons:
+- ar-g04.u7.l25
+- ar-g04.u7.l26
+- ar-g04.u7.l27
+- ar-g04.u7.l28
+likely_error: Thinking that in and on are the same.
+repair: In means inside something. On means resting on top of it.
+summary_points:
+- '{w:fi} means in. Use it when something is around the thing.'
+- '{w:ala} means on. Use it when the thing rests on top.'
+- A short sentence names the thing first, then the place.
+- '{w:ayna} asks where. Answer with the thing and the place.'
+key_visual: ar-g04-u7-in-on
+handout:
+  title: Where are five things?
+  task: Draw a made-up room. Put five things in it, some inside and some on top. Label each with in or on. Say one short sentence for two of them.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g04.u7.inv
+  title: Five things
+  minutes: 15
+  brief: Draw a made-up room and show where five things are. Label each with in or on.
+  steps:
+  - id: sort
+    title: In or on
+    minutes: 4
+    blocks:
+    - type: story
+      text: A made-up room has a table, a bag, a chair and a bed.
+    - type: sort
+      id: place
+      evidence: guided
+      prompt: Which things are inside, and which are on top?
+      categories:
+      - id: in
+        label: In
+      - id: 'on'
+        label: 'On'
+      items:
+      - id: i1
+        text: A pen shut in the bag.
+        category: in
+        feedback: The bag is around it.
+      - id: i2
+        text: A cup on the table.
+        category: 'on'
+        feedback: It rests on top.
+      - id: i3
+        text: A book on the chair.
+        category: 'on'
+        feedback: It rests on the seat.
+      - id: i4
+        text: The table in the room.
+        category: in
+        feedback: The room is all around it.
+      hint: Is something all around it?
+  - id: make
+    title: Draw and label
+    minutes: 8
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A pupil draws a cup on a table.
+      moves:
+      - label: Draw
+        text: Draw the table, then the cup on top.
+      - label: Label
+        text: Write on beside the cup.
+      - label: Say
+        text: '{w:s-al-kub-ala-t-tawilah}.'
+    - type: teachback
+      id: draw
+      prompt: Draw five things in a made-up room. Say or write where two of them are.
+      model: The book is on the table, {w:s-al-kitab-ala-t-tawilah}. The pen is in the bag, {w:s-al-qalam-fi-l-haqibah}.
+      criteria:
+      - Five things are drawn.
+      - Each thing has in or on beside it.
+      - Two things have a short sentence.
+  - id: check
+    title: Look again
+    minutes: 3
+    blocks:
+    - type: choice
+      id: look
+      evidence: independent
+      prompt: You drew a pen inside a box. Which label is right?
+      options:
+      - id: in
+        text: In, because the box is around the pen.
+        correct: true
+        feedback: Yes. The pen is inside.
+      - id: 'on'
+        text: On, because the pen touches the box.
+        feedback: Touching is not enough. It is inside.
+      - id: 'no'
+        text: No label, because pens are small.
+        feedback: Every thing can have a place.
+      unsure: Look at your drawing.
+      hint: Is the pen inside or on top?
+  product: A labelled drawing of five things in a made-up room.
+  self_check:
+  - My drawing shows five things.
+  - Each has in or on beside it.
+  - I said where two things are.
+  paper: Draw the room on paper. Label five things with in or on. No printer is needed.
+checks:
+  a:
+    id: ar-g04.u7.ca
+    title: Check A
+    items:
+    - id: ar-g04.u7.ca.1
+      goal: ar-g04.u7.o4
+      kind: recall
+      rationale: Recall of the question word from lesson 28.
+      type: choice
+      prompt: What does {w:ayna} ask?
+      options:
+      - id: w
+        text: Where something is.
+        correct: true
+        feedback: Yes. It asks for a place.
+      - id: t
+        text: What a thing is called.
+        feedback: That asks for a name. This word asks for a place.
+      - id: n
+        text: How many things there are.
+        feedback: Counting is a different question.
+      unsure: Think of a lost book.
+      hint: What did the teacher want to know?
+    - id: ar-g04.u7.ca.2
+      goal: ar-g04.u7.o2
+      kind: meaning
+      rationale: Meaning of the on phrase, from lesson 26.
+      type: choice
+      prompt: What does {w:ala-l-kursi} mean?
+      options:
+      - id: 'on'
+        text: On the chair.
+        correct: true
+        feedback: Yes. It means resting on the chair.
+      - id: in
+        text: In the chair.
+        feedback: This little word means on, not in.
+      - id: table
+        text: On the table.
+        feedback: The place here is the chair.
+      unsure: Look at both parts.
+      hint: First ask what the little word means.
+    - id: ar-g04.u7.ca.3
+      goal: ar-g04.u7.o1
+      kind: source
+      rationale: Uses the word in from the English meaning shown to pick the course word for in, from lesson 25. It does not ask what the verse means.
+      show: q:30:18
+      type: choice
+      prompt: Unto Him means to God. Noonday means midday. The meaning has the words in the heavens. Which word of this course means in?
+      options:
+      - id: fi
+        text: '{w:fi}'
+        correct: true
+        feedback: Yes. This word has other uses too. This course practises the in of a place.
+      - id: ala
+        text: '{w:ala}'
+        feedback: This one means on.
+      - id: ayna
+        text: '{w:ayna}'
+        feedback: This one asks where.
+      unsure: Find the English word in.
+      hint: Which course word did you use for the bag?
+    - id: ar-g04.u7.ca.4
+      goal: ar-g04.u7.o3
+      kind: apply
+      rationale: Builds a sentence with a thing and a place, from lesson 27.
+      type: choice
+      prompt: The book is inside the bag. Which sentence fits?
+      options:
+      - id: g
+        text: '{w:s-al-kitab-fi-l-haqibah}'
+        correct: true
+        feedback: Yes. The book, then in the bag.
+      - id: t
+        text: '{w:s-al-kitab-ala-t-tawilah}'
+        feedback: This puts the book on the table.
+      - id: p
+        text: '{w:s-al-qalam-fi-l-haqibah}'
+        feedback: This names the pen.
+      unsure: Name the thing first.
+      hint: Which part names the thing, and which the place?
+    - id: ar-g04.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that in and on are the same.
+      type: choice
+      prompt: A cup rests on a table. The table is in a room. Which sentence about the table fits?
+      options:
+      - id: r
+        text: The table is in the room, so the room takes the word for in.
+        correct: true
+        feedback: Yes. The room is all around the table.
+      - id: s
+        text: The table is on the room, because the cup is on it.
+        feedback: The cup sits on the table. The table is inside the room.
+      - id: b
+        text: Either word works, because they mean the same.
+        feedback: They differ. One is inside, one is on top.
+      unsure: What is around the table?
+      hint: Ask if the table is inside something or on top.
+  b:
+    id: ar-g04.u7.cb
+    title: Check B
+    items:
+    - id: ar-g04.u7.cb.1
+      goal: ar-g04.u7.o1
+      kind: recall
+      rationale: Recall of the word for in, from lesson 25.
+      type: choice
+      prompt: Which word means in?
+      options:
+      - id: fi
+        text: '{w:fi}'
+        correct: true
+        feedback: Yes.
+      - id: ala
+        text: '{w:ala}'
+        feedback: That one means on.
+      - id: ayna
+        text: '{w:ayna}'
+        feedback: That one asks where.
+      unsure: Think of the bag lesson.
+      hint: Which word went before the bag?
+    - id: ar-g04.u7.cb.2
+      goal: ar-g04.u7.o3
+      kind: meaning
+      rationale: Meaning of a short sentence, from lesson 27.
+      type: choice
+      prompt: What does {w:s-al-qalam-fi-l-haqibah} mean?
+      options:
+      - id: g
+        text: The pen is in the bag.
+        correct: true
+        feedback: Yes. Thing, then place.
+      - id: o
+        text: The pen is on the bag.
+        feedback: The little word here means in.
+      - id: k
+        text: The book is in the bag.
+        feedback: The first part names the pen.
+      unsure: Read it part by part.
+      hint: Find the thing, then the place.
+    - id: ar-g04.u7.cb.3
+      goal: ar-g04.u7.o2
+      kind: source
+      rationale: Uses the word on from the English meaning shown to pick the course word for on, from lesson 26. It does not ask what the verse means.
+      show: q:12:93
+      type: choice
+      prompt: Joseph speaks here. Folk means family. A seer here is one who can see again. The meaning has the words on my father's face. Which word of this course means on?
+      options:
+      - id: ala
+        text: '{w:ala}'
+        correct: true
+        feedback: Yes. It is this course's word for on.
+      - id: fi
+        text: '{w:fi}'
+        feedback: This one means in.
+      - id: ma
+        text: '{w:ma}'
+        feedback: This one asks what.
+      unsure: Find the English word on.
+      hint: Which course word did you use for the table?
+    - id: ar-g04.u7.cb.4
+      goal: ar-g04.u7.o4
+      kind: apply
+      rationale: Answers a where question, from lesson 28.
+      type: choice
+      prompt: A sheet lies on a desk. {w:s-ayna-al-waraqah}?
+      options:
+      - id: g
+        text: '{w:s-al-waraqah-ala-l-maktab}'
+        correct: true
+        feedback: Yes. The sheet is on the desk.
+      - id: c
+        text: '{w:s-al-waraqah-ala-l-kursi}'
+        feedback: This puts it on the chair.
+      - id: b
+        text: '{w:s-al-waraqah-fi-l-haqibah}'
+        feedback: This puts it in the bag.
+      unsure: The question asks for a place.
+      hint: Where is the sheet resting?
+    - id: ar-g04.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that in and on are the same, in a new place.
+      type: choice
+      prompt: A spoon is inside a box. Which word fits, and why?
+      options:
+      - id: g
+        text: The word for in, because the box is around the spoon.
+        correct: true
+        feedback: Yes. The box holds it inside.
+      - id: o
+        text: The word for on, because the box is under it.
+        feedback: Only a thing resting on top takes on. This spoon is inside.
+      - id: e
+        text: Either word, since both tell a place.
+        feedback: Both tell a place, but not the same one.
+      unsure: Is the spoon inside or on top?
+      hint: Ask if something is all around the spoon.
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }

@@ -1,0 +1,189 @@
+id: ar-g04.u7.l28
+unit: ar-g04.u7
+number: 28
+slug: where-is-it
+title: Where is it?
+question: How do we answer {w:ayna}?
+outcome:
+  id: ar-g04.u7.o4
+  can: answer a question with {w:ayna} by looking at a picture
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: clue
+  term: clue
+  plain: something you see that helps you decide
+- id: answer
+  term: answer
+  plain: words that tell what a question asks
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A question in class
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A teacher shows a drawing of a room. She points and asks, {w:ayna} is the cup?
+
+
+      The pupils look at the drawing for clues.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does the teacher want to know?
+    options:
+    - id: where
+      text: The place of the cup.
+      correct: true
+      feedback: Yes. She asks where it is.
+    - id: name
+      text: The name of the cup.
+      feedback: She already said the cup. She wants its place.
+    - id: count
+      text: How many cups there are.
+      feedback: She did not ask for a number.
+    unsure: Think about what you say when something is lost.
+    hint: She pointed at a drawing. What would you look for?
+- id: read
+  title: Meet the question word
+  minutes: 3
+  blocks:
+  - { type: figure, asset: ar-g04-pic-find-room, caption: "Find the book, then say where it is." }
+  - type: text
+    text: |
+      The word {w:ayna} asks where. We answer with the thing and then the place.
+  - type: more
+    title: Where this comes from
+    text: "This rule follows Thatcher's Arabic grammar of 1911."
+    source: "w:thatcher-arabic-grammar"
+  - type: gloss
+    term: clue
+  - type: gloss
+    term: answer
+  - type: words
+    title: Words for this lesson
+    entries:
+    - ayna
+    - al-kitab
+    - al-qalam
+    - al-kub
+    - ala-t-tawilah
+    - fi-l-haqibah
+    - ala-l-kursi
+    - ala-s-sarir
+    - fi-l-matbakh
+  - type: text
+    text: 'A question may be {w:s-ayna-al-kitab}? It means where is the book?
+
+
+      In the bedroom picture, an answer is {w:s-al-kitab-ala-s-sarir}.
+
+
+      Look at the thing first. Then ask if it is on something or inside something.
+
+
+      Use only what you can see. The picture gives the clue.'
+  - type: text
+    text: 'A good answer is short. It names the thing and the place. You do not need extra words.
+
+
+      If two things are in the drawing, find the one the question names. The other things do not matter for that question.'
+  - type: figure
+    asset: ar-g04-u7-where
+    caption: A made-up room with three things to find.
+- id: try
+  title: Read the room
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: The question is {w:s-ayna-al-kub}? The drawing shows a cup on a table.
+    moves:
+    - label: Find
+      text: Look for the cup, {w:al-kub}.
+    - label: Clue
+      text: It rests on top of the table.
+    - label: Answer
+      text: '{w:s-al-kub-ala-t-tawilah}.'
+  - type: text
+    text: In the drawing, three things are waiting. A cup rests on a table. A pen sits in a bag. A sheet rests on a chair.
+  - type: choice
+    id: pen
+    evidence: guided
+    prompt: Look at the room drawing. {w:s-ayna-al-qalam}?
+    options:
+    - id: bag
+      text: '{w:s-al-qalam-fi-l-haqibah}'
+      correct: true
+      feedback: Yes. The pen sticks out of the bag, so it is inside.
+    - id: chair
+      text: '{w:s-al-qalam-ala-l-kursi}'
+      feedback: The chair holds a sheet, not the pen.
+    - id: table
+      text: '{w:s-al-qalam-ala-t-tawilah}'
+      feedback: The table holds the cup, not the pen.
+    unsure: Find the pen in the drawing.
+    hint: Look for the pen label. What is around it?
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Now a new picture is told in words. Picture it, then answer.
+  - type: text
+    text: Read the new words slowly. Then close your eyes and picture the place. Which part of the picture answers the question?
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A cup is left in a kitchen. {w:s-ayna-al-kub}?
+    options:
+    - id: kitchen
+      text: '{w:s-al-kub-fi-l-matbakh}'
+      correct: true
+      feedback: Yes. The cup is in the kitchen.
+    - id: table
+      text: '{w:s-al-kub-ala-t-tawilah}'
+      feedback: That puts the cup on a table. The words said kitchen.
+    - id: bed
+      text: '{w:s-al-kub-ala-s-sarir}'
+      feedback: That puts the cup on a bed. Read where it was left.
+    unsure: The question asks for a place.
+    hint: Which place was named, and is it around the cup?
+    reason:
+      prompt: Which clue gave your answer?
+      options:
+      - id: a
+        text: The kitchen is all around the cup.
+        correct: true
+        feedback: Yes. So the answer uses the word for in.
+      - id: b
+        text: A cup usually stands on a table.
+        feedback: That is a guess. Use what the words say.
+      - id: c
+        text: The cup is named first, so it must be on top.
+        feedback: The order of the words does not show where the cup is.
+    retry:
+      prompt: A sheet of paper is inside a bag. {w:s-ayna-al-waraqah}?
+      options:
+      - id: g
+        text: '{w:s-al-waraqah-fi-l-haqibah}'
+        correct: true
+        feedback: Yes. It is in the bag.
+      - id: c
+        text: '{w:s-al-waraqah-ala-l-kursi}'
+        feedback: That puts it on the chair.
+      - id: t
+        text: '{w:s-al-waraqah-ala-t-tawilah}'
+        feedback: That puts it on the table.
+recall:
+- id: ar-g04.u7.l28.r1
+  q: What does {w:ayna} ask?
+  a: It asks where.
+- id: ar-g04.u7.l28.r2
+  q: What do you say in an answer?
+  a: The thing, then where it is.
+paper:
+  title: Where is it
+  text: Draw a room with a cup on a table and a book on a chair. Write a question and its answer beside each.

@@ -1,0 +1,125 @@
+id: ar-g04.u8.l31
+unit: ar-g04.u8
+number: 31
+slug: where-things-are-at-each-stop
+title: "In it or on it?"
+question: "Where are things at each stop?"
+outcome:
+  id: ar-g04.u8.o3
+  can: "say where a thing is at a stop, using a phrase for in or on"
+minutes: 10
+updated: "2026-12-17"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+  - { id: phrase, term: phrase, plain: "a few words that go together" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A question at the library
+    minutes: 2
+    blocks:
+      - { type: figure, asset: ar-g04-pic-book-on-table, caption: "A book on a table. Where is the book?" }
+      - type: story
+        text: |
+          At the library stop, the visitor looks around. A book lies on top of a table. The visitor asks, where is the book?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The book lies on top of the table. Which small word do you guess fits?"
+        options:
+          - { id: on, text: "{w:ala}", correct: true, feedback: "Yes. It means on." }
+          - { id: in, text: "{w:fi}", feedback: "That means in. The book is not inside the table." }
+          - { id: what, text: "{w:ma}", feedback: "That asks what. The visitor wants to hear where the book is." }
+        unsure: "Is the book inside something, or resting on top?"
+        hint: "Ask: is something all around the book?"
+  - id: read
+    title: In and on
+    minutes: 4
+    blocks:
+      - { type: figure, asset: ar-g04-pic-cup-on-table, caption: "The cup is on the table." }
+      - type: text
+        text: |
+          The word {w:fi} means in. The word {w:ala} means on. In means inside. On means on top.
+
+          A phrase is a few words that go together. Each phrase here tells where a thing is.
+
+          Name the thing first. Then say where it is. The question word {w:ayna} asks where.
+      - type: text
+        text: |
+          Visitors often want to find things. You can answer with one short phrase. Look first at where the thing rests. Is it inside something? Or is it on top of something?
+
+          The picture of the stops shows four places. Each one has one thing to find. Point to it before you answer.
+      - type: gloss
+        term: phrase
+      - type: figure
+        asset: ar-g04-u8-places
+      - type: words
+        title: Things and places
+        entries: [al-kitab, al-qalam, al-haqibah, al-kub, ala-t-tawilah, ala-l-maktab, ala-l-kursi, fi-l-hadiqah]
+      - type: example
+        title: A worked example
+        setup: "{w:s-ayna-al-kitab}? The book is at the library stop."
+        moves:
+          - { label: Name it, text: "Say {w:al-kitab}, the book." }
+          - { label: In or on, text: "It rests on top, so choose on." }
+          - { label: Say it, text: "Say {w:s-al-kitab-ala-t-tawilah}." }
+      - type: more
+        title: Where this comes from
+        text: "The words and forms used here are checked against Thatcher's Arabic grammar of 1911."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: In or on
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Do not choose by the thing. The same book could be in a bag or on a table. Choose by where you see it. Then pick the word for in or the word for on. Then add the place.
+      - type: sort
+        id: inon
+        evidence: guided
+        prompt: "Does each phrase say in or on?"
+        categories:
+          - { id: in, label: "In" }
+          - { id: on, label: "On" }
+        items:
+          - { id: p1, text: "{w:fi-l-hadiqah}", category: in, feedback: "It starts with the word for in." }
+          - { id: p2, text: "{w:ala-l-maktab}", category: on, feedback: "It starts with the word for on." }
+          - { id: p3, text: "{w:ala-l-kursi}", category: on, feedback: "It starts with the word for on." }
+          - { id: p4, text: "{w:fi-s-saff}", category: in, feedback: "It starts with the word for in. It means in the class." }
+        hint: "Look at the first word of each phrase."
+  - id: own
+    title: At the class stop
+    minutes: 2
+    blocks:
+      - type: choice
+        id: pen
+        evidence: independent
+        prompt: "In the picture of the stops, where is the pen?"
+        options:
+          - { id: desk, text: "{w:ala-l-maktab}", correct: true, feedback: "Yes. The pen rests on the desk." }
+          - { id: table, text: "{w:ala-t-tawilah}", feedback: "That is where the book is. Find the pen." }
+          - { id: garden, text: "{w:fi-l-hadiqah}", feedback: "That is where the bag is. Find the pen." }
+        unsure: "Find the pen first. What is under it?"
+        hint: "Look at the class stop in the picture."
+        reason:
+          prompt: "Pick the reason card for your answer."
+          options:
+            - { id: top, text: "The pen is on top of the desk.", correct: true, feedback: "Yes. On top calls for the word for on." }
+            - { id: inside, text: "The pen is shut inside the desk.", feedback: "The picture shows the pen resting on top." }
+            - { id: always, text: "A pen always takes the word for in.", feedback: "No thing fixes the word. Where it is decides." }
+        retry:
+          prompt: "Now find the bag in the picture. Where is it?"
+          options:
+            - { id: g, text: "{w:fi-l-hadiqah}", correct: true, feedback: "Yes. The bag is inside the garden." }
+            - { id: c, text: "{w:ala-l-kursi}", feedback: "That is where the cup is. Find the bag." }
+            - { id: d, text: "{w:ala-l-maktab}", feedback: "That is where the pen is. Find the bag." }
+
+recall:
+  - { id: ar-g04.u8.l31.r1, q: "What does {w:fi} mean?", a: "In, or inside." }
+  - { id: ar-g04.u8.l31.r2, q: "Say that the book is on the table.", a: "{w:s-al-kitab-ala-t-tawilah}." }
+
+paper:
+  title: Draw and say
+  text: |
+    Draw a box and a table. Draw one small thing in the box. Draw another on the table. Write in under the box and on under the table.

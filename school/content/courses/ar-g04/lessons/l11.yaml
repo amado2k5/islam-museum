@@ -1,0 +1,196 @@
+id: ar-g04.u3.l11
+unit: ar-g04.u3
+number: 11
+slug: this-is-a-pen
+title: Change the noun
+question: Can I say this is a pen?
+outcome:
+  id: ar-g04.u3.o3
+  can: keep {w:hadha} and change the masculine noun to name another thing
+minutes: 11
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g04/review-log.json" }
+terms:
+- id: frame
+  term: frame
+  plain: the part of a sentence that stays while one word changes
+- id: slot
+  term: slot
+  plain: the empty place in a frame where a new word goes
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A box of things
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf opens a box in a made-up classroom. He finds a pen, a notebook and a cup.
+  - type: text
+    text: He wants to tell a friend about each thing, one at a time. He does not want to learn a new sentence each time.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: To name each thing, what do you think changes?
+    options:
+    - id: noun
+      text: Only the naming word.
+      correct: true
+      feedback: Yes. The pointing word can stay the same.
+    - id: both
+      text: Both words change every time.
+      feedback: The pointing word stays for masculine words.
+    - id: none
+      text: Only the pointing word.
+      feedback: Then the thing would have the same name each time.
+    unsure: Think about what is different between the things.
+    hint: Which part tells you which thing it is?
+- id: read
+  title: One frame
+  minutes: 4
+  blocks:
+  - { type: figure, asset: ar-g04-pic-cup, caption: "A cup." }
+  - type: text
+    text: A frame is {w:hadha} plus a slot. Put a masculine noun in the slot.
+  - type: gloss
+    term: frame
+  - type: gloss
+    term: slot
+  - type: text
+    text: The pen word is {w:qalam}. The notebook word is {w:daftar}. The cup word is {w:kub}. All three are masculine.
+  - type: text
+    text: A frame saves work. You learn it once, and then you only change one piece. The pointing word stays at the start. The noun at the end tells which thing you mean. Before you fill the slot, check that the noun is masculine. A feminine noun needs another pointing word.
+  - type: words
+    title: Words for this lesson
+    entries:
+    - hadha
+    - qalam
+    - daftar
+    - kub
+    - mistarah
+  - type: figure
+    asset: ar-g04-u3-slot
+  - { type: figure, asset: ar-g04-pic-notebook, caption: "A notebook, with a wire spiral." }
+  - type: example
+    title: A worked example
+    setup: You hold up a notebook.
+    moves:
+    - label: Keep
+      text: Keep the pointing word {w:hadha}.
+    - label: Fill
+      text: Put {w:daftar} in the slot.
+    - label: Say
+      text: 'It means: this is a notebook.'
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 sets out the pointing word for masculine nouns. It stays the same when the noun changes.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Fill the slot
+  minutes: 3
+  blocks:
+  - type: text
+    text: Fill the slot for each thing. Only the noun moves.
+  - type: text
+    text: Read the table again if you need to. Find the meaning first, then the word beside it. The frame does not change while you search for a noun.
+  - type: choice
+    id: cup
+    evidence: guided
+    prompt: 'You want to say: this is a cup. Which noun goes in the slot?'
+    options:
+    - id: kub
+      text: '{w:kub}'
+      correct: true
+      feedback: Yes. It means a cup.
+    - id: qalam
+      text: '{w:qalam}'
+      feedback: This means a pen. Check the word table.
+    - id: daftar
+      text: '{w:daftar}'
+      feedback: This means a notebook. Look for the cup.
+    unsure: Find the meaning a cup in the table.
+    hint: Read the meaning beside each word.
+  - type: sort
+    id: fits
+    evidence: guided
+    prompt: Which words fit the slot after {w:hadha}?
+    categories:
+    - id: 'yes'
+      label: Fits the slot
+    - id: 'no'
+      label: Does not fit
+    items:
+    - id: s1
+      text: '{w:qalam}, a pen'
+      category: 'yes'
+      feedback: Masculine, so it fits.
+    - id: s2
+      text: '{w:daftar}, a notebook'
+      category: 'yes'
+      feedback: Masculine, so it fits.
+    - id: s3
+      text: '{w:mistarah}, a ruler'
+      category: 'no'
+      feedback: The ruler word is feminine. It takes another pointing word.
+    hint: Which word in the table is the feminine one?
+- id: transfer
+  title: Another box
+  minutes: 2
+  blocks:
+  - type: text
+    text: A new box has new things. A frame helps, but check the kind first.
+  - type: text
+    text: Take your time with each card. A word can name a small thing or a big thing. Size does not tell you its kind.
+  - type: choice
+    id: plate
+    evidence: independent
+    prompt: A plate is {w:tabaq}, a masculine noun. A ruler is {w:mistarah}, feminine. Which sentence is right?
+    options:
+    - id: plate
+      text: '{w:hadha}, then {w:tabaq}.'
+      correct: true
+      feedback: Yes. The plate word is masculine.
+    - id: ruler
+      text: '{w:hadha}, then {w:mistarah}.'
+      feedback: The ruler word is feminine, so this pointing word does not fit.
+    - id: swap
+      text: '{w:tabaq}, then {w:hadha}.'
+      feedback: The pointing word goes first.
+    unsure: Which noun is masculine, and which word starts?
+    hint: Check the kind, then the order.
+    reason:
+      prompt: Why does {w:hadha} fit your choice?
+      options:
+      - id: masc
+        text: Its noun is masculine.
+        correct: true
+        feedback: Yes. That is what decides.
+      - id: round
+        text: '{w:hadha} fits every thing.'
+        feedback: It does not fit a feminine word, such as the ruler word.
+      - id: food
+        text: A plate is not a person.
+        feedback: Words for things have a grammar kind too.
+    retry:
+      prompt: A chair is {w:kursi}, masculine. A bag is {w:haqibah}, feminine. Which is right?
+      options:
+      - id: ok
+        text: '{w:hadha}, then {w:kursi}.'
+        correct: true
+        feedback: Yes. The chair word fits.
+      - id: bag
+        text: '{w:hadha}, then {w:haqibah}.'
+        feedback: The bag word is feminine.
+      - id: swap
+        text: '{w:kursi}, then {w:hadha}.'
+        feedback: Start with the pointing word.
+recall:
+- id: ar-g04.u3.l11.r1
+  q: In the frame with {w:hadha}, what changes?
+  a: The noun in the slot changes.
+- id: ar-g04.u3.l11.r2
+  q: How do you say this is a pen?
+  a: Say {w:hadha}, then {w:qalam}.
+paper:
+  title: A sliding frame
+  text: On paper, write the Latin letters of {w:hadha} and draw an empty box. On three scraps, draw a pen, a notebook and a cup. Lay each in the box and say the sentence.

@@ -564,3 +564,4 @@ No person has checked any of these.
 2. The rules about which letters join, and the drawings of joined shapes.
 3. Whether the short-vowel sounds as described suit an adult who does not read Arabic.
 4. The family words and pictures, for a safeguarding reader.
+- `ar-g04` after review: every Arabic word, vowel mark and grammar note (no Arabic teacher has checked them); the rule that some feminine words lack the round ta; how sentences are spoken when a speaker stops.
