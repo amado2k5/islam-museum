@@ -540,3 +540,12 @@ No person has checked any of these.
 2. The salam phrases and their meaning.
 3. The safety lines, for a safeguarding reader.
 - `ih-g04` after review: the Sunni and other accounts of the succession; dates of the first caliphs, approximate; map positions from museum records; the meaning of Companion.
+
+## Islamic History 2 (`ih-g02`), 17 December 2026: for a teacher, a historian and a scholar
+
+1. Sahih al-Bukhari 3, 2325, 3905, 3906 and 3932, read in an English dataset only.
+2. The museum records used (`sources/register.yaml`, ids ending `-ihg02`): no historian has checked them for the school.
+3. The mosque land: reports differ on whether it was offered or bought; the lesson says only that the price was asked about.
+4. The sketch maps: directions only, not a surveyed route.
+5. The older summary `bukhari-3932` (used by another course) says the mosque was built on offered land; report 3906 says it was bought.
+6. The safety lines, for a safeguarding reader.

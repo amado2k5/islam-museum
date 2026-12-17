@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: ih-g02.bridge.order
+  title: First, next, last
+  minutes: 2
+  idea: 'First, next and last tell a story in order. Say: first wake, next eat, last brush.'
+  question:
+    id: order
+    prompt: In that morning, which was first?
+    options:
+    - id: a
+      text: Wake
+      correct: true
+      feedback: Yes. Wake came first.
+    - id: b
+      text: Brush
+      feedback: Brushing came last.
+    unsure: That is fine. Read the idea again.
+    hint: Look at the word first.
+  example: Lina says, "First I wake."
+  used_in: Units 7 and 8
+- id: ih-g02.bridge.makkah
+  title: Makkah
+  minutes: 2
+  idea: Makkah is a town in Arabia where our story begins.
+  question:
+    id: makkah
+    prompt: Where does our story begin?
+    options:
+    - id: a
+      text: In Makkah
+      correct: true
+      feedback: Yes. It begins there.
+    - id: b
+      text: In Madinah
+      feedback: Madinah comes later.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the word begins.
+  example: Sami points to Makkah.
+  used_in: Units 1 to 4
+- id: ih-g02.bridge.madinah
+  title: Madinah
+  minutes: 2
+  idea: Madinah is a town north of Makkah. It has many date palms.
+  question:
+    id: madinah
+    prompt: Which town has many date palms in our story?
+    options:
+    - id: a
+      text: Madinah
+      correct: true
+      feedback: Yes. Madinah has palms.
+    - id: b
+      text: Makkah
+      feedback: The card names Madinah for palms.
+    unsure: That is fine. Read the idea again.
+    hint: Read the card again about palms.
+  example: Omar draws a palm.
+  used_in: Units 5 to 8
+- id: ih-g02.bridge.muhammad
+  title: Prophet Muhammad
+  minutes: 2
+  idea: Muslims follow Prophet Muhammad. He lived first in Makkah.
+  question:
+    id: muhammad
+    prompt: Whom do Muslims follow?
+    options:
+    - id: a
+      text: Prophet Muhammad
+      correct: true
+      feedback: Yes. They follow him.
+    - id: b
+      text: The king of Abyssinia
+      feedback: He was a king in another land.
+    unsure: That is fine. Read the idea again.
+    hint: Read the first line again.
+  example: Lina says, "Muslims follow Prophet Muhammad."
+  used_in: Units 2 to 8

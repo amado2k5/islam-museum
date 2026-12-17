@@ -1,0 +1,176 @@
+id: ih-g02.u2.l6
+unit: ih-g02.u2
+number: 6
+slug: traders-and-travel
+title: People who travelled
+question: What did people in Makkah do?
+outcome:
+  id: ih-g02.u2.o2
+  can: say many people in Makkah traded and travelled
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms:
+- id: trader
+  term: trader
+  plain: someone who buys and sells
+sources:
+- w:museum-mecca-ihg02
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A town grows little food. How can food come?
+    options:
+    - id: a
+      text: Traders bring it from far.
+      correct: true
+      feedback: Yes. Traders carry goods.
+    - id: b
+      text: Big fields grow it all.
+      feedback: Little food grew near Makkah.
+    unsure: That is fine. Hear the story again.
+    hint: Think how goods move from place to place.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-camel
+    caption: A picture of a camel.
+  - type: story
+    text: 'Makkah was a town known for trade.
+
+
+      A trader buys and sells things.
+
+
+      Some traders travelled far to buy and sell.
+
+
+      A long trip needs planning.
+
+
+      Travellers need food and water.
+
+
+      Now a made-up story of today.
+
+
+      Sami plays at being a trader.
+
+
+      He sets out toy fruit to sell.
+
+
+      Dad pretends to buy an apple.
+
+
+      Then Sami packs a small pretend bag.
+
+
+      He puts in dates, the fruit, and water.
+
+
+      He asks Dad what else to bring.'
+  - type: gloss
+    term: trader
+  - type: example
+    title: Watch how
+    setup: Watch how Sami packs today.
+    moves:
+    - label: Food
+      text: He adds some dates.
+    - label: Water
+      text: He adds a water jug.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-mecca-ihg02
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the things for a small bag.
+    categories:
+    - id: 'yes'
+      label: Fits in a small bag
+    - id: 'no'
+      label: Too big for a bag
+    items:
+    - id: i1
+      text: A water jug
+      category: 'yes'
+      feedback: Yes. A small jug fits.
+      picture: is-g02-water-jug
+    - id: i2
+      text: A big chair
+      category: 'no'
+      feedback: Yes. It is too big.
+      picture: is-g02-grandfather-chair
+    - id: i3
+      text: Some date fruit
+      category: 'yes'
+      feedback: Yes. Date fruit is small.
+      picture: is-g02-dates
+    hint: Think about the size of each thing.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did many people in Makkah do?
+    options:
+    - id: a
+      text: They traded and travelled.
+      correct: true
+      feedback: Yes. Trade was part of Makkah.
+    - id: b
+      text: They fished from boats.
+      feedback: Makkah was known for trade.
+    unsure: That is fine. Hear the story again.
+    hint: Think of buying and selling.
+    retry:
+      prompt: A made-up trader goes far. What helps?
+      options:
+      - id: a
+        text: Water to drink.
+        correct: true
+        feedback: Yes. People need water.
+      - id: b
+        text: Only toys.
+        feedback: A traveller needs food and water.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name two things for a long trip.
+recall:
+- id: ih-g02.u2.l6.r1
+  q: What does a trader do?
+  a: Buys and sells.
+- id: ih-g02.u2.l6.r2
+  q: What was Makkah known for?
+  a: Trade.
+paper:
+  title: Travel bag
+  text: Draw a bag with two small things.
+adult_note: Pack a small bag together for a short walk.

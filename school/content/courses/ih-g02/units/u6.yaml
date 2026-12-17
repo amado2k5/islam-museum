@@ -1,0 +1,269 @@
+id: ih-g02.u6
+number: 6
+slug: unit-6
+title: The journey
+question: How did the journey go?
+intro: Two men left Makkah. They waited in a cave and stayed at Quba.
+lessons:
+- ih-g02.u6.l21
+- ih-g02.u6.l22
+- ih-g02.u6.l23
+- ih-g02.u6.l24
+likely_error: Thinking the journey had no stops.
+repair: They stopped and waited on the way.
+summary_points:
+- Prophet Muhammad travelled with Abu Bakr.
+- A report says they waited three nights.
+- 'In easy words: do not be sad. Allah is with us.'
+- They stayed at Quba, near Madinah.
+key_visual: ih-g02-cave
+handout:
+  title: Journey cards
+  task: Point to four place cards in order.
+  needs: Paper and a pencil. An adult or helper. Pointing and speaking are fine.
+investigation:
+  id: ih-g02.u6.inv
+  title: Four cards
+  minutes: 10
+  brief: Use four paper cards. Draw Makkah, cave, Quba and Madinah.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina draws a dot on each card.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the cards in order.
+      items:
+      - id: i1
+        text: Makkah
+        picture: ih-g02-map-makkah
+      - id: i2
+        text: Cave
+        picture: ih-g02-cave
+      - id: i3
+        text: Quba
+        picture: ih-g02-map-quba
+      - id: i4
+        text: Madinah
+        picture: ih-g02-map-madinah
+      orders:
+      - - i1
+        - i2
+        - i3
+        - i4
+      why: Makkah, cave, Quba, Madinah.
+      hint: Think where they set out from.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar points to each card.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What helps the telling?
+      options:
+      - id: a
+        text: Cards in order
+        correct: true
+        feedback: Yes. Order helps.
+      - id: b
+        text: Cards all mixed up
+        feedback: Mixed cards can muddle it.
+      unsure: That is fine. Think about the story again.
+      hint: Think what keeps it clear.
+  product: Four cards in order.
+  self_check:
+  - I made four cards.
+  - I put them in order.
+  - I said the places.
+  paper: Draw the four cards.
+checks:
+  a:
+    id: ih-g02.u6.ca
+    title: Check A
+    items:
+    - id: ih-g02.u6.ca.1
+      goal: ih-g02.u6.o1
+      kind: recall
+      rationale: Checks choose Prophet Muhammad and say how Abu Bakr's family helped.
+      type: choice
+      prompt: Who travelled with Abu Bakr?
+      options:
+      - id: a
+        text: Prophet Muhammad
+        correct: true
+        feedback: Yes. They left together.
+      - id: b
+        text: A king
+        feedback: The king stayed at home.
+      unsure: That is fine. Think about the story again.
+      hint: Think who left Makkah with him.
+    - id: ih-g02.u6.ca.2
+      goal: ih-g02.u6.o2
+      kind: meaning
+      rationale: Checks say they waited three nights in the cave of Thawr.
+      type: choice
+      prompt: How long did they stay in the cave?
+      options:
+      - id: a
+        text: Three nights
+        correct: true
+        feedback: Yes. The report says so.
+      - id: b
+        text: One whole year
+        feedback: It was much shorter.
+      unsure: That is fine. Think about the story again.
+      hint: Think of a small number.
+    - id: ih-g02.u6.ca.3
+      goal: ih-g02.u6.o3
+      kind: source
+      rationale: 'Checks retell in easy words: do not be sad, Allah is with us.'
+      show: q:9:40
+      type: choice
+      prompt: 'In easy words: do not be sad. Point to that.'
+      options:
+      - id: a
+        text: Calm words
+        correct: true
+        feedback: Yes. Calm words.
+      - id: b
+        text: Run very fast
+        feedback: The words were calm.
+      unsure: That is fine. Think about the story again.
+      hint: Think of calm.
+    - id: ih-g02.u6.ca.4
+      goal: ih-g02.u6.o4
+      kind: apply
+      rationale: Checks say they stayed at Quba, near Madinah.
+      type: choice
+      prompt: On the way to Madinah, where did they stay?
+      options:
+      - id: a
+        text: At Quba
+        correct: true
+        feedback: Yes. Quba is near Madinah.
+      - id: b
+        text: At Abyssinia
+        feedback: That is across the sea.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the place near the town.
+    - id: ih-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Rain starts on a walk. What helps?
+      options:
+      - id: a
+        text: Wait with a grown-up
+        correct: true
+        feedback: Yes. Waiting can be wise.
+      - id: b
+        text: Run ahead alone
+        feedback: Stay with your grown-up.
+      unsure: That is fine. Think about the story again.
+      hint: Think who keeps you safe.
+  b:
+    id: ih-g02.u6.cb
+    title: Check B
+    items:
+    - id: ih-g02.u6.cb.1
+      goal: ih-g02.u6.o4
+      kind: recall
+      rationale: Checks say they stayed at Quba, near Madinah.
+      type: choice
+      prompt: Which place is near Madinah?
+      options:
+      - id: a
+        text: Quba
+        correct: true
+        feedback: Yes. Quba is near.
+      - id: b
+        text: Abyssinia
+        feedback: Abyssinia is over the sea.
+      unsure: That is fine. Think about the story again.
+      hint: Think of the last stop.
+    - id: ih-g02.u6.cb.2
+      goal: ih-g02.u6.o3
+      kind: meaning
+      rationale: 'Checks retell in easy words: do not be sad, Allah is with us.'
+      type: choice
+      prompt: What does Allah is with us mean here?
+      options:
+      - id: a
+        text: Allah knows and helps them
+        correct: true
+        feedback: Yes. That is the meaning.
+      - id: b
+        text: Allah is in one spot
+        feedback: It means He knows and helps.
+      unsure: That is fine. Think about the story again.
+      hint: Think of help.
+    - id: ih-g02.u6.cb.3
+      goal: ih-g02.u6.o2
+      kind: source
+      rationale: Checks say they waited three nights in the cave of Thawr.
+      show: h:bukhari-3905-ihg02
+      type: choice
+      prompt: This report is read aloud. How long did they wait?
+      options:
+      - id: a
+        text: Three nights
+        correct: true
+        feedback: Yes. Three nights.
+      - id: b
+        text: One whole year
+        feedback: The report says three nights.
+      unsure: That is fine. Think about the story again.
+      hint: Listen for the number.
+    - id: ih-g02.u6.cb.4
+      goal: ih-g02.u6.o1
+      kind: apply
+      rationale: Checks choose Prophet Muhammad and say how Abu Bakr's family helped.
+      type: choice
+      prompt: A friend asks who was in the cave. What fits?
+      options:
+      - id: a
+        text: Prophet Muhammad and Abu Bakr
+        correct: true
+        feedback: Yes. Those two waited.
+      - id: b
+        text: The king of Abyssinia
+        feedback: The king was far away.
+      unsure: That is fine. Think about the story again.
+      hint: Think who left Makkah together.
+    - id: ih-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend invites you far away. What first?
+      options:
+      - id: a
+        text: Ask your grown-up
+        correct: true
+        feedback: Yes. Ask first.
+      - id: b
+        text: Tell them after
+        feedback: Ask before you go.
+      unsure: That is fine. Think about the story again.
+      hint: Think who must know.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
