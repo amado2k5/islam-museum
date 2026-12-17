@@ -1,0 +1,207 @@
+id: qr-g04.u5
+number: 5
+slug: unit-5
+title: Quraysh
+question: What gifts does Quraysh name?
+intro: |
+  Surah Quraysh is short. You will meet the people it names, their two journeys, whom they are to worship, and two gifts.
+lessons: [qr-g04.u5.l17, qr-g04.u5.l18, qr-g04.u5.l19, qr-g04.u5.l20]
+likely_error: "The surah is about weather."
+repair: "Winter and summer mark journeys. The message is worship of the Lord and thanks for His gifts."
+summary_points:
+  - "Verse 1 names Quraysh. Explanations say they were a tribe in Makkah."
+  - "Verse 2 names journeys in winter and in summer."
+  - "Verse 3 says to worship the Lord of this House."
+  - "Verse 4 names two gifts: food and safety."
+key_visual: qr-g04-u5-two-seasons
+handout:
+  title: My surah strip
+  task: |
+    Fold a long strip into four boxes. In each box write one verse number. Under each number, write one thing that verse tells. Keep the strip in a safe place.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u5.inv
+  title: A thank-you list
+  minutes: 12
+  brief: "Verse 4 names food and safety. Make a thank-you list for these two kinds of good things. You choose whether to share it."
+  steps:
+    - id: read
+      title: Read the verse again
+      minutes: 3
+      blocks:
+        - type: source
+          ref: "q:106:4"
+          teach: |
+            The verse names food against hunger and safety from fear.
+    - id: list
+      title: Make two lists
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            Draw two columns. Write food at the top of one and safety at the top of the other. Add up to three things in each. You may use made-up things, such as bread and a warm home. Sharing your list is your choice.
+        - type: safety
+          title: If you need help
+          text: "If you feel hungry or unsafe, tell a trusted adult straight away. You do not need proof. If that person cannot help, tell another."
+        - type: selfcheck
+          id: check
+          prompt: Look at your list.
+          criteria:
+            - "I wrote food in one column and safety in the other."
+            - "I chose whether to share my list."
+    - id: finish
+      title: Finish with the verse
+      minutes: 3
+      blocks:
+        - type: choice
+          id: finish-choice
+          evidence: guided
+          prompt: Which line belongs at the bottom of your list?
+          options:
+            - { id: verse, text: "Verse 106:4 names food and safety.", correct: true, feedback: "Yes. It joins your list to the verse." }
+            - { id: weather, text: "Verse 106:4 is about the weather.", feedback: "The verse speaks of food and safety." }
+            - { id: count, text: "Verse 106:4 says to list ten things.", feedback: "The verse gives no number of things." }
+          unsure: "Which two good things does verse 4 name?"
+          hint: "Think of hunger and fear."
+  product: "A two-column thank-you list."
+  self_check:
+    - "My list has a food column and a safety column."
+    - "I wrote the verse number on it."
+    - "Each thing in my list is real or made up, as I chose."
+  paper: "Use one sheet folded in two. Label one side food and the other safety. Write the verse number at the bottom."
+checks:
+  a:
+    id: qr-g04.u5.ca
+    title: Check A
+    items:
+      - id: qr-g04.u5.ca.1
+        goal: qr-g04.u5.o2
+        kind: recall
+        rationale: "Recall of the two seasons from lesson 18."
+        type: choice
+        prompt: Which two seasons does the surah name?
+        options:
+          - { id: ws, text: "Winter and summer.", correct: true, feedback: "Yes. Both are in verse 2." }
+          - { id: sa, text: "Spring and autumn.", feedback: "These seasons are not named. Think of the two in verse 2." }
+          - { id: wa, text: "Winter and autumn.", feedback: "One is right. The other is not named." }
+        unsure: "Think of the journeys in verse 2."
+        hint: "Which seasons did the journeys use?"
+      - id: qr-g04.u5.ca.2
+        goal: qr-g04.u5.o1
+        kind: meaning
+        rationale: "Meaning of the word tribe and where it comes from, lesson 17."
+        type: choice
+        prompt: An explanation says Quraysh were a tribe. What does tribe mean?
+        options:
+          - { id: fam, text: "A large group of families who belong together.", correct: true, feedback: "Yes. A tribe is bigger than one family." }
+          - { id: town, text: "A town with a market.", feedback: "A town is a place. A tribe is people." }
+          - { id: trip, text: "A long journey.", feedback: "A journey is travel. A tribe is people." }
+        unsure: "Is a tribe people, a place or a trip?"
+        hint: "Think of many families."
+      - id: qr-g04.u5.ca.3
+        goal: qr-g04.u5.o3
+        kind: source
+        show: "q:106:3"
+        rationale: "Reading whom to worship from the verse, lesson 19."
+        type: choice
+        prompt: Read the verse. Whom does it say they should worship?
+        options:
+          - { id: lord, text: "The Lord of this House.", correct: true, feedback: "Yes. The verse says Lord of this House." }
+          - { id: house, text: "This House.", feedback: "Read the words Lord of. They worship the Lord." }
+          - { id: cara, text: "The caravans.", feedback: "The caravans are not named in this verse." }
+        unsure: "What word comes before the House?"
+        hint: "Find the One the House belongs to."
+      - id: qr-g04.u5.ca.4
+        goal: qr-g04.u5.o4
+        kind: apply
+        rationale: "Using verse 4 as a reason, lesson 20."
+        type: choice
+        prompt: "A card says: two gifts in Surah Quraysh are food and safety. Which reason supports it?"
+        options:
+          - { id: verse, text: "Verse 4 says fed them and made them safe.", correct: true, feedback: "Yes. That is the reason from the verse." }
+          - { id: nice, text: "Food and safety are pleasant.", feedback: "True, but it is not a reason from the surah." }
+          - { id: seasons, text: "Verse 2 names winter.", feedback: "That tells about journeys, not gifts." }
+        unsure: "Which verse speaks of hunger and fear?"
+        hint: "Look for a reason with words from the surah."
+      - id: qr-g04.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error that the surah is about weather."
+        type: choice
+        prompt: "A new friend says Surah Quraysh is a weather lesson. What is the best reply?"
+        options:
+          - { id: better, text: "It names two seasons for journeys, and tells us to worship.", correct: true, feedback: "Yes. The seasons mark journeys. The message is worship and gifts." }
+          - { id: agree, text: "Yes, it teaches about winter cold.", feedback: "The verses do not teach about weather." }
+          - { id: none, text: "It names no seasons at all.", feedback: "It does name winter and summer." }
+        unsure: "What do winter and summer tell about in the surah?"
+        hint: "Ask what the seasons are used for."
+  b:
+    id: qr-g04.u5.cb
+    title: Check B
+    items:
+      - id: qr-g04.u5.cb.1
+        goal: qr-g04.u5.o1
+        kind: recall
+        rationale: "Recall of where Quraysh is named, lesson 17."
+        type: choice
+        prompt: Where is the name Quraysh first seen in the surah?
+        options:
+          - { id: one, text: "In verse 1.", correct: true, feedback: "Yes. It is the first verse." }
+          - { id: three, text: "In verse 3.", feedback: "Verse 3 speaks of worship." }
+          - { id: four, text: "In verse 4.", feedback: "Verse 4 speaks of food and safety." }
+        unsure: "Think about how the surah starts."
+        hint: "Which verse comes first?"
+      - id: qr-g04.u5.cb.2
+        goal: qr-g04.u5.o2
+        kind: meaning
+        rationale: "Meaning of caravan, lesson 18."
+        type: choice
+        prompt: What is a caravan?
+        options:
+          - { id: group, text: "A group travelling together on a long journey.", correct: true, feedback: "Yes. That is a caravan." }
+          - { id: season, text: "A warm part of the year.", feedback: "That describes a season." }
+          - { id: meal, text: "A large meal.", feedback: "A meal is food, not travel." }
+        unsure: "Is it people travelling, weather or food?"
+        hint: "It moves from place to place."
+      - id: qr-g04.u5.cb.3
+        goal: qr-g04.u5.o4
+        kind: source
+        show: "q:106:4"
+        rationale: "Reading the two gifts from the verse, lesson 20."
+        type: choice
+        prompt: Read the verse. Which two things does it name?
+        options:
+          - { id: fs, text: "Being fed, and being kept safe.", correct: true, feedback: "Yes. Food and safety." }
+          - { id: sleep, text: "Food and money.", feedback: "Money is not named. Read the words about fear." }
+          - { id: trips, text: "Two journeys.", feedback: "Journeys are in verse 2, not here." }
+        unsure: "Find the words about hunger and fear."
+        hint: "Read the whole verse, both halves."
+      - id: qr-g04.u5.cb.4
+        goal: qr-g04.u5.o3
+        kind: apply
+        rationale: "Applying verse 3 to a new sentence, lesson 19."
+        type: sort
+        prompt: Which sentences match verse 3 and which do not?
+        categories:
+          - { id: match, label: "Matches verse 3" }
+          - { id: not, label: "Does not match" }
+        items:
+          - { id: a, text: "Let them worship the Lord.", category: match, feedback: "The verse says this." }
+          - { id: b, text: "He is the Lord of this House.", category: match, feedback: "The verse names Him this way." }
+          - { id: c, text: "They are to worship the House.", category: not, feedback: "Worship is for the Lord, not the House." }
+          - { id: d, text: "It names two seasons.", category: not, feedback: "Seasons are in verse 2." }
+        hint: "Ask who is worshipped in verse 3."
+      - id: qr-g04.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for keeping the verse's message in view, aimed at the weather mistake."
+        type: choice
+        prompt: "A poster shows a snowflake and a sun with the words Surah Quraysh. What should the next line say?"
+        options:
+          - { id: journeys, text: "These mark journeys. Worship the Lord of this House.", correct: true, feedback: "Yes. It shows what the seasons are for and the message." }
+          - { id: coat, text: "Wear a coat when it is cold.", feedback: "That is advice about weather, not the surah." }
+          - { id: best, text: "The surah is about travelling only when it is warm.", feedback: "Verse 2 names winter as well as summer." }
+        unsure: "What do the two seasons tell about?"
+        hint: "Think of journeys and of the Lord."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

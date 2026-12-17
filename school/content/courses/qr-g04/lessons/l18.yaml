@@ -1,0 +1,124 @@
+id: qr-g04.u5.l18
+unit: qr-g04.u5
+number: 18
+slug: two-journeys
+title: Winter and summer
+question: Which journeys does the surah name?
+outcome:
+  id: qr-g04.u5.o2
+  can: label the winter and summer journeys from verse 2
+minutes: 9
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
+terms:
+  - { id: caravan, term: caravan, plain: "a group that travels together on a long journey" }
+  - { id: season, term: season, plain: "a part of the year, such as winter or summer" }
+sources: ["q:106:2"]
+
+steps:
+  - id: open
+    title: A bag by the door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami sees a travel bag by the door. His grandfather is packing for a short visit. Sami asks if people in the surah travelled too.
+
+          His grandfather says, the verse will tell us when.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the verse will name?
+        options:
+          - { id: two, text: "Two seasons of the year.", correct: true, feedback: "Yes. Now find which two." }
+          - { id: day, text: "The towns they reached.", feedback: "Keep reading. The verse speaks about parts of the year." }
+          - { id: map, text: "How many caravans there were.", feedback: "The verse gives no number. Look for the time of year." }
+        unsure: "Travel can happen at different times of the year. Which times might the verse name?"
+        hint: "Think about parts of the year."
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - { type: figure, asset: qr-g04-pic-summer-field, caption: "A general summer picture. It does not show their journey." }
+      - { type: figure, asset: qr-g04-pic-winter-sky, caption: "A general winter picture. It does not show their journey." }
+      - type: source
+        ref: "q:106:2"
+        teach: |
+          This verse speaks about *caravans* that set out in winter and in summer. The English says We cause them to set out.
+        applies: |
+          The verse names two seasons. It does not name the places they went. We do not add places.
+      - type: gloss
+        term: caravan
+      - type: gloss
+        term: season
+      - type: text
+        text: |
+          Winter and summer are *seasons*. The surah uses them to tell when the journeys happened. The surah is not a weather lesson.
+      - type: figure
+        asset: qr-g04-u5-two-seasons
+      - type: example
+        title: A worked example
+        setup: "Sami fills a strip with two boxes, one for each season in the verse."
+        moves:
+          - { label: Box one, text: "He writes winter and draws a small snowflake." }
+          - { label: Box two, text: "He writes summer and draws a small sun." }
+          - { label: Both boxes, text: "He writes journeys under them, because the verse speaks of caravans." }
+      - type: text
+        text: |
+          Each journey in the verse is tied to a season. One is in winter and one is in summer.
+
+          Think of a family that plans a visit. They may pick a season that suits them. The verse does not say why these seasons were chosen.
+
+          So we hold on to what it does say. Two seasons, and caravans that set out.
+
+  - id: try
+    title: Fill the strip
+    minutes: 2
+    blocks:
+      - type: choice
+        id: strip
+        evidence: guided
+        prompt: Sami's strip has winter in one box. What goes in the other box?
+        options:
+          - { id: summer, text: "Summer", correct: true, feedback: "Yes. The verse names winter and summer." }
+          - { id: spring, text: "Spring", feedback: "Spring is a season, but this verse does not name it." }
+          - { id: autumn, text: "Autumn", feedback: "Autumn is a season too. Read the verse again for the other one." }
+        unsure: "Read the last words of the verse meaning."
+        hint: "The verse names two seasons together."
+
+  - id: transfer
+    title: Check a claim
+    minutes: 2
+    blocks:
+      - type: choice
+        id: claim
+        evidence: independent
+        prompt: Which sentence does the verse support?
+        options:
+          - { id: both, text: "There were caravan journeys in winter and in summer.", correct: true, feedback: "Yes. That is what the verse names." }
+          - { id: one, text: "There were caravan journeys only in summer.", feedback: "The verse also names winter." }
+          - { id: weather, text: "The verse teaches how to tell the weather in each season.", feedback: "The seasons show when the journeys happened. The verse does not teach weather." }
+        reason:
+          prompt: What is your reason?
+          options:
+            - { id: verse, text: "The verse names winter and summer with the caravans.", correct: true, feedback: "Right. Your reason comes from the verse." }
+            - { id: guess, text: "Summer is a good time for travel, I think.", feedback: "That is an idea of your own. Use what the verse says." }
+            - { id: snow, text: "Winter is cold in my home.", feedback: "Homes differ. The verse, not our weather, gives the answer." }
+        unsure: "Which two words about time are in the verse?"
+        hint: "Look for the sentence that says no more than the verse does."
+        retry:
+          prompt: "Hana draws one box only, and writes winter. What should she add?"
+          options:
+            - { id: add, text: "A second box for summer.", correct: true, feedback: "Yes. The verse names both." }
+            - { id: town, text: "A town the caravans reached.", feedback: "The verse names no town there. Keep to the verse." }
+            - { id: rain, text: "A drawing of rain.", feedback: "Rain is not named. The verse names two seasons." }
+
+recall:
+  - { id: qr-g04.u5.l18.r1, q: "Which two seasons does verse 2 name?", a: "Winter and summer." }
+  - { id: qr-g04.u5.l18.r2, q: "What travelled in those seasons?", a: "Caravans, which are groups travelling together." }
+
+paper:
+  title: A season strip
+  text: |
+    Fold a strip of paper in half. On one half write winter and draw a small snowflake. On the other write summer and draw a small sun. Under both write caravans. Colour it if you wish.
