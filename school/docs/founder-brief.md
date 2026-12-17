@@ -3,6 +3,15 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Qur'an 9, 16 December 2026
+
+`qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A scholar should look
+first at the points restated from the abridged English Ibn Kathir, the seven places in surah Yusuf where the digital copy
+of Pickthall differed from the 1930 printing, and the word numbers, transliterations and meanings in the word list (the
+first draft numbered several words wrongly; the reviewers caught it and the numbers were recomputed). It cannot check
+anyone's recitation and has no recording. It goes live only at your next school deploy.
 
 
 ## Islamic History 12, 16 December 2026

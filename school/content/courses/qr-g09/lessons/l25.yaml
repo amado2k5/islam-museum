@@ -1,0 +1,138 @@
+id: qr-g09.u7.l25
+unit: qr-g09.u7
+number: 25
+slug: a-second-loss
+title: A second loss
+question: What does the father say when a second loss comes?
+outcome:
+  id: qr-g09.u7.o25
+  can: "compare what the father says in verses 18 and 83, and keep a commentary point apart from both"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: comely, term: comely, plain: "an old word for beautiful or fitting" }
+  - { id: commentary, term: commentary, plain: "a scholar's book that explains the Qur'an" }
+sources: ["q:12:18", "q:12:83-84", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Words heard before
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf tells of the Prophet Yusuf and his father, the Prophet Yaqub. Pickthall's English calls them Joseph and Jacob.
+
+          Long before, the sons came home without Yusuf, with false blood on his shirt. Later they come home without their younger brother too. What will their father say now?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Make a first guess, to check against the verses: what might the father say when the second loss comes?"
+        options:
+          - { id: same, text: "Some words he used the first time, and something about hope.", correct: true, feedback: "A fair first guess. Check it against verses 18 and 83 and see how much is repeated." }
+          - { id: silent, text: "Nothing at all. He leaves without a word.", feedback: "He does turn away later, but first he speaks. Read verse 83." }
+          - { id: blame, text: "Only that the blame is theirs, with no word about what may happen next.", feedback: "Read on. The verses give other words, and he speaks to them again later." }
+        unsure: "Think about what a person might hold on to when a hard thing happens twice."
+        hint: "A second loss may bring back the first one. What did he say then?"
+
+  - id: read
+    title: Verses side by side
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:18"
+        teach: |
+          At the first loss the father does not accept the story. He says their minds have led them into something. His course is comely patience, and Allah is the One whose help is sought about what they describe.
+      - type: source
+        ref: "q:12:83-84"
+        teach: |
+          At the second loss he begins in the same way. Then he adds a hope: it may be that Allah will bring them all to him. Allah is the Knower, the Wise. He turns away, grieving for Yusuf, and his eyes are whitened by the sorrow he holds in.
+      - type: gloss
+        term: comely
+      - type: words
+        title: Words for this lesson
+        entries: [fasabrun, jamil, asa-83]
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          The abridged English Ibn Kathir explains that the new loss renewed the old sadness that the father had kept to himself, and that he lost his sight because of the sorrow he was holding in. That is the commentary speaking. The verse itself shows him turning away and naming his grief for Yusuf.
+      - type: more
+        title: The Knower, the Wise
+        text: "The abridged English Ibn Kathir explains these two names here: Allah knows the father's distress, and is wise in what He decides."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          When you compare two verses, list what is shared, then what only one of them has. Quote the shown English only where you copy it exactly. Otherwise say that the words are your restatement, and give the verse number with each point.
+      - type: example
+        title: A worked example
+        setup: "A learner writes: \"In verse 83 he says exactly what he said in verse 18.\""
+        moves:
+          - { label: Shared, text: "Their minds have led them into something, and comely patience." }
+          - { label: Only in 18, text: "Allah is the One whose help is sought about what they describe." }
+          - { label: Only in 83, text: "It may be that Allah will bring them all to him. Allah is the Knower, the Wise." }
+          - { label: Better sentence, text: "\"Verse 83 repeats the opening words and then adds a hope.\"" }
+      - type: figure
+        asset: qr-g09-u7-sorrow-and-hope
+
+  - id: try
+    title: Which verse?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Where do you find each point?
+        categories:
+          - { id: both, label: "Both 18 and 83" }
+          - { id: only18, label: "Verse 18 only" }
+          - { id: only83, label: "Verse 83 only" }
+        items:
+          - { id: i1, text: "Their minds have led them into something.", category: both, feedback: "Both verses give these words." }
+          - { id: i2, text: "His course is comely patience.", category: both, feedback: "He says it at both losses." }
+          - { id: i3, text: "Allah's help is sought about what they describe.", category: only18, feedback: "This ends verse 18." }
+          - { id: i4, text: "It may be that Allah will bring them all to him.", category: only83, feedback: "The hope of return is added in verse 83." }
+          - { id: i5, text: "Allah is the Knower, the Wise.", category: only83, feedback: "This closes verse 83." }
+        hint: "Read each verse again and put a finger on the words."
+
+  - id: repair
+    title: Patience and tears
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some people think patience means feeling no sorrow. Look again: verse 83 speaks of patience, and verse 84 shows deep grief. The passage puts both in the same father.
+      - type: safety
+        title: If sorrow is heavy
+        text: "If you are very sad or afraid, or the sadness does not lift: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented pupil, Sami, writes: \"The father was patient, so he did not feel sad.\" Which reply keeps to the verses?"
+        options:
+          - { id: both, text: "Verse 84 shows deep sorrow next to the patience of verse 83.", correct: true, feedback: "Yes. It answers from the verses and keeps both." }
+          - { id: agree, text: "Yes, because verse 83 speaks of patience, so by then his sorrow had already ended.", feedback: "The next verse speaks of grief and of whitened eyes." }
+          - { id: deny, text: "No, verse 84 shows that his patience had now stopped.", feedback: "The verses do not say his patience stopped." }
+        unsure: "Put verses 83 and 84 side by side. What does each say about him?"
+        hint: "Read the verse that comes straight after the word patience."
+        retry:
+          prompt: "Another pupil writes: \"In verse 83 the father gives up on seeing his sons.\" What is the best reply?"
+          options:
+            - { id: hope, text: "Verse 83 says it may be that Allah will bring them all to him.", correct: true, feedback: "Yes. The verse holds a hope." }
+            - { id: sure, text: "Verse 83 names the day on which they will all return.", feedback: "No day is named. The verse says it may be." }
+            - { id: yes, text: "That is right, because he speaks of patience and not of return.", feedback: "He speaks of both patience and a hoped-for return." }
+
+recall:
+  - { id: qr-g09.u7.l25.r1, q: "What does verse 83 add to the words of verse 18?", a: "A hope that Allah will bring them all to him, and that Allah is the Knower, the Wise." }
+  - { id: qr-g09.u7.l25.r2, q: "What does verse 84 show about the father?", a: "He turns away and grieves for Yusuf; his eyes are whitened by the sorrow he holds in." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed 12:18 and 12:83. Write in your own words what each says. Underline what is in both. Under the columns, add what verse 84 shows.

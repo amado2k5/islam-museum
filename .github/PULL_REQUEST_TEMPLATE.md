@@ -6,7 +6,7 @@
 
 ## Checklist
 - [ ] `npm run validate` finishes with **0 errors**, and `npm run cite-check` reports **0 fail**
-- [ ] CANARY.md entry added in this same commit, under the current version block, grouped by kind
+- [ ] Release note added in this same commit: a new file under `canary.d/`, grouped by kind (`canary.d/README.md`; editing `CANARY.md` directly, the older way, is still accepted)
 - [ ] Dates carry sources; nothing invented; contested topics use the `perspectives` block — each view cited and labelled, no verdict
 - [ ] Sensitivity check: no figurative depiction of prophets or Companions, no AI-generated portraits, media licences whitelisted
 - [ ] AI-assisted? Disclosed — content records carry a `provenance` block (`generated_by`), and commits carry the `AI-Agent:` / `AI-Model:` / `AI-Editor:` trailers

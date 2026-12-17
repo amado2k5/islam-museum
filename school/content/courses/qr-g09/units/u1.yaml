@@ -1,0 +1,238 @@
+id: qr-g09.u1
+number: 1
+slug: unit-1
+title: Reading a passage with care
+question: How do you read a passage without saying more than it says?
+intro: |
+  Surah Yusuf tells a long story. Before you follow it, you practise careful reading on its first verses: what the opening says, what Yusuf tells his father, how a translation differs from a restatement and a commentary, and how to start a theme map that anyone can check. The restatements are the school's own words, and no teacher or scholar has checked them.
+lessons: [qr-g09.u1.l1, qr-g09.u1.l2, qr-g09.u1.l3, qr-g09.u1.l4]
+likely_error: "My restatement is what the verse says."
+repair: "Keep the three layers apart: translation, restatement and commentary. Give the verse number, and name the commentary."
+summary_points:
+  - "Verses 12:1-3 speak of a Scripture that makes things plain, revealed in Arabic, and of the best of narratives."
+  - "In 12:4-5 Yusuf tells of his dream, and his father advises him not to tell his brothers."
+  - "A translation, a restatement and a commentary are different things. Label each."
+  - "Each entry on a theme map needs a verse number, and the verse must say the point."
+key_visual: qr-g09-u1-three-layers
+handout:
+  title: My three layers
+  task: |
+    Fold a sheet into three strips. Head them translation, restatement and commentary. For verse 12:4, copy a few of Pickthall's words in the first, write your own sentence in the second, and write one point from the abridged Ibn Kathir in the third, with its name.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u1.inv
+  title: A first theme map
+  minutes: 30
+  brief: "Make a first theme map with four branches: dream, family, trust and patience. Each entry gets a verse number and keeps your words apart from other words. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: gather
+      title: Gather from the opening
+      minutes: 9
+      blocks:
+        - type: source
+          ref: "q:12:4-6"
+          teach: |
+            Yusuf tells his dream, his father advises him, and verse 6 speaks of the Lord's choosing, teaching and grace.
+        - type: sort
+          id: branch
+          evidence: guided
+          prompt: Which branch does each point fit best?
+          categories:
+            - { id: dream, label: Dream }
+            - { id: family, label: Family }
+          items:
+            - { id: saw, text: "12:4: Yusuf says what he saw while dreaming.", category: dream, feedback: "The point is about the dream itself." }
+            - { id: brothers, text: "12:5: the father speaks of what the brothers may do.", category: family, also: [dream], feedback: "It concerns brothers, and it also follows from telling the dream." }
+            - { id: forefathers, text: "12:6: grace given before to the forefathers is named.", category: family, feedback: "Forefathers are family." }
+          hint: "Ask what each point is mainly about."
+    - id: patience
+      title: A verse for later
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:12:18"
+          teach: |
+            The sons bring a shirt with false blood on it. The father does not accept their account as it stands, speaks of beautiful patience, and says that Allah is the one whose help is to be sought.
+        - type: text
+          text: |
+            This verse comes later in the story. Use it for the patience branch. For trust, decide whether the words about seeking Allah's help belong there, and say why. If you are not sure, write *no verse yet*.
+        - type: safety
+          title: Hard moments
+          text: |
+            This verse comes from a painful family event. If it brings up something hurting you, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
+    - id: draw
+      title: Draw the map
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: map
+          prompt: "Draw your map with the four branches. Give each entry a verse number. Put the word translation, restatement or commentary beside each sentence."
+          model: |
+            Dream, 12:4, restatement: Yusuf tells his father he saw planets, sun and moon prostrating themselves before him. Family, 12:5, restatement: the father warns him not to tell his brothers. Patience, 12:18, translation: "comely patience". Trust, 12:18, restatement: the father turns to Allah for help; I chose to file this under trust. Dream, 12:4, commentary: Ibn Kathir reports the sun and moon as his parents.
+          criteria:
+            - "Every entry has a verse number."
+            - "Each sentence is labelled with its layer."
+            - "Any branch without support says so."
+    - id: check
+      title: Test one claim
+      minutes: 4
+      blocks:
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate's map says: Trust, 12:4, Yusuf says he trusts his father. What do you say?"
+          options:
+            - { id: not, text: "Verse 4 records him telling a dream, not saying that he trusts.", correct: true, feedback: "Yes. Telling may suggest trust, but the verse does not say it." }
+            - { id: yes, text: "It is right, since a son who tells must trust.", feedback: "That is a guess about what he felt. The verse does not state it." }
+            - { id: drop, text: "Trust can never be on a map of this surah.", feedback: "A trust branch can stay if a verse supports it." }
+          unsure: "Look for the word or a clear statement in verse 4."
+          hint: "Ask what the verse reports being said."
+          retry:
+            prompt: "Another map says: Family, 12:5, the brothers have already plotted. What do you say?"
+            options:
+              - { id: may, text: "Verse 5 speaks of what they may do if told.", correct: true, feedback: "Yes. It is a warning about something that might happen." }
+              - { id: yes, text: "Correct, the verse reports a finished plot.", feedback: "The words are about a plot they might make." }
+              - { id: none, text: "Verse 5 does not mention brothers.", feedback: "It does: look again." }
+  product: "A theme map with four branches and labelled entries with verse numbers."
+  self_check:
+    - "Each entry has a verse number I checked."
+    - "My own words are marked as mine."
+    - "Any commentary point names Ibn Kathir."
+    - "Empty or unsure branches are marked."
+  paper: "Draw the whole map on one sheet and keep it. You can add to it in later units."
+checks:
+  a:
+    id: qr-g09.u1.ca
+    title: Check A
+    items:
+      - id: qr-g09.u1.ca.1
+        goal: qr-g09.u1.o1
+        kind: recall
+        rationale: "Recall of the opening verses, lesson 1."
+        type: choice
+        prompt: According to verse 12:2, why was the revelation sent in Arabic?
+        options:
+          - { id: under, text: "So that you may understand.", correct: true, feedback: "Yes. Verse 2 gives this aim." }
+          - { id: easy, text: "So that you may learn it by heart.", feedback: "Learning by heart is not the aim that verse 2 names." }
+          - { id: keep, text: "So that you may be warned.", feedback: "A warning is not named in verse 2. Read its last words." }
+        unsure: "Think of the last words of verse 2."
+        hint: "Ask what aim verse 2 names."
+      - id: qr-g09.u1.ca.2
+        goal: qr-g09.u1.o2
+        kind: meaning
+        rationale: "Meaning of the father's advice, lesson 2."
+        type: choice
+        prompt: In verse 12:5, what is the reason given for not telling the brothers?
+        options:
+          - { id: plot, text: "They might plot against him.", correct: true, feedback: "Yes. This is the danger the verse gives after the advice." }
+          - { id: forget, text: "They might envy his dream.", feedback: "Ibn Kathir speaks of envy. The reason worded in verse 5 is a plot." }
+          - { id: false, text: "Satan might change his dream.", feedback: "Verse 5 calls Satan an open enemy to people. It says nothing about changing a dream." }
+        unsure: "Recall the words after the advice."
+        hint: "Ask what the word lest introduces."
+      - id: qr-g09.u1.ca.3
+        goal: qr-g09.u1.o3
+        kind: source
+        show: "q:12:4"
+        rationale: "Sorting layers of speech, lesson 3."
+        type: choice
+        prompt: With verse 12:4 shown, which sentence is a commentary point and not stated in it?
+        options:
+          - { id: parents, text: "The sun and moon stand for his father and mother.", correct: true, feedback: "Yes. The verse names them and does not say whom they stand for." }
+          - { id: speaks, text: "Yusuf spoke to his father.", feedback: "The verse says this." }
+          - { id: count, text: "Eleven planets were seen in the dream.", feedback: "The number is in the verse." }
+        unsure: "Which sentence explains what something stands for?"
+        hint: "Compare each sentence with the words shown."
+      - id: qr-g09.u1.ca.4
+        goal: qr-g09.u1.o4
+        kind: apply
+        rationale: "Applying the map rule, lesson 4."
+        type: choice
+        prompt: Which theme-map entry is ready to keep?
+        options:
+          - { id: good, text: "Signs, 12:7: there are signs for those who ask.", correct: true, feedback: "Yes. Theme, number and claim agree." }
+          - { id: nonum, text: "Signs: there are signs in Yusuf and his brothers.", feedback: "The point is near the text, but there is no verse number." }
+          - { id: wrong, text: "Signs, 12:7: the verse lists each sign to look for.", feedback: "Verse 7 says there are signs. It does not list them." }
+        unsure: "Check the number and the claim."
+        hint: "Ask whether the verse says it."
+      - id: qr-g09.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at treating a restatement as the verse."
+        type: choice
+        prompt: "An invented pupil restates a notice as: Everyone must come at nine. The notice says: Volunteers may come from nine. What happened?"
+        options:
+          - { id: changed, text: "The restatement changed who it is for and how strong it is.", correct: true, feedback: "Yes. Volunteers became everyone, and may became must." }
+          - { id: fine, text: "It is the same, since both speak of coming at nine.", feedback: "One shared detail does not make two sentences equal." }
+          - { id: quote, text: "It is a quotation, since the hour is the same.", feedback: "The words differ, so it is not a quotation." }
+        unsure: "Compare the two sentences one word at a time."
+        hint: "Ask who is spoken about, and whether it is a choice."
+  b:
+    id: qr-g09.u1.cb
+    title: Check B
+    items:
+      - id: qr-g09.u1.cb.1
+        goal: qr-g09.u1.o1
+        kind: recall
+        rationale: "Recall of verse 12:3, lesson 1."
+        type: choice
+        prompt: What does verse 12:3 call what is told to Prophet Muhammad?
+        options:
+          - { id: best, text: "The best of narratives.", correct: true, feedback: "Yes. These are Pickthall's words." }
+          - { id: long, text: "A Lecture in Arabic.", feedback: "Verse 2 uses these words for what was revealed. Verse 3 names the narratives differently." }
+          - { id: first, text: "The truest of narratives.", feedback: "It sounds close, but it is not the word verse 3 uses." }
+        unsure: "Recall how verse 3 describes it."
+        hint: "Ask which word describes the narratives."
+      - id: qr-g09.u1.cb.2
+        goal: qr-g09.u1.o2
+        kind: meaning
+        rationale: "Meaning of verse 12:6, lesson 2."
+        type: choice
+        prompt: Which things does verse 12:6 say the Lord will do for Yusuf?
+        options:
+          - { id: three, text: "Choose him, teach him to interpret events, and grace him and Yaqub's family.", correct: true, feedback: "Yes. Pickthall writes prefer for choose here." }
+          - { id: king, text: "Choose him, teach him to interpret events, and grace him but not Yaqub's family.", feedback: "Read verse 6 again: the family of Yaqub is included." }
+          - { id: brothers, text: "Choose him, teach him to interpret events, and set him over his brothers.", feedback: "Rule over his brothers is raised in commentary, not named in verse 6." }
+        unsure: "Think of the verbs in verse 6."
+        hint: "Ask what is promised about teaching."
+      - id: qr-g09.u1.cb.3
+        goal: qr-g09.u1.o3
+        kind: source
+        show: "q:12:5"
+        rationale: "Labelling layers with another verse, lesson 3."
+        type: sort
+        prompt: With verse 12:5 shown, label each sentence.
+        categories:
+          - { id: tr, label: Translation shown }
+          - { id: re, label: Restatement }
+          - { id: co, label: Commentary }
+        items:
+          - { id: a, text: "\"Tell not thy brethren of thy vision\"", category: tr, feedback: "These are Pickthall's words as shown." }
+          - { id: b, text: "The father told his son to keep the dream from his brothers.", category: re, feedback: "It is new wording of the advice." }
+          - { id: c, text: "Ibn Kathir explains that the father feared the brothers would envy Yusuf.", category: co, feedback: "It adds an explanation and names its source." }
+        hint: "Ask whose words each one is."
+      - id: qr-g09.u1.cb.4
+        goal: qr-g09.u1.o4
+        kind: apply
+        rationale: "Applying the empty-branch rule, lesson 4."
+        type: choice
+        prompt: You want a branch for friendship but have found no verse that supports it. What do you do?
+        options:
+          - { id: empty, text: "Mark the branch: no verse yet.", correct: true, feedback: "Yes. It shows honestly what you have found." }
+          - { id: borrow, text: "Put the number of the nearest verse beside it.", feedback: "A number that does not support the point misleads the reader." }
+          - { id: invent, text: "Write what you think the surah means about friends.", feedback: "Without a verse, that is your idea and cannot be checked." }
+        unsure: "What can a reader check?"
+        hint: "Ask how to show that something is still missing."
+      - id: qr-g09.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at keeping a source and an explanation apart."
+        type: choice
+        prompt: "A museum card shows a letter and, below it, a historian's note about what one phrase meant. A visitor says the letter itself explains the phrase. What do you say?"
+        options:
+          - { id: apart, text: "The explanation is the historian's, so name the historian.", correct: true, feedback: "Yes. The note and the letter are separate layers." }
+          - { id: same, text: "A note printed on the same museum card counts as part of the letter, so the letter explains itself.", feedback: "Being placed together does not make them one text." }
+          - { id: ignore, text: "The note must be wrong, so it should be ignored.", feedback: "A note can help. Say who wrote it, and check it where you can: a name alone proves nothing." }
+        unsure: "Who wrote which words?"
+        hint: "Ask where the explanation comes from."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

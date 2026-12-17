@@ -6,10 +6,12 @@ The site build reads the version and date from the top block below and shows the
 in the footer of every page and on the changelog page (`/{lang}/changelog/`).
 
 Rules for every agent and contributor (`docs/engineering/15-release-notes-and-versioning.md`):
-append your entry under the current version block, grouped by kind — Added, Changed,
-Fixed, Removed, Performance, Tests, Data, Breaking, Rolled back. Write what changed
-and why it matters, never a bare commit message. If your change bumps the version,
-open a new block on top with the new version and today's date.
+write your entry in a new file of your own under `canary.d/` (`canary.d/README.md`), grouped
+by kind — Added, Changed, Fixed, Removed, Performance, Tests, Data, Breaking, Rolled back.
+Write what changed and why it matters, never a bare commit message. If your change bumps
+the version, say so in your note (`bump:`); the fold (`npm run canary:fold`) moves the notes
+into this file and opens the new block. Appending straight to the current version block
+below, the older way, is still accepted while the scripts that do so are moved over.
 
 ---
 
@@ -32,6 +34,7 @@ open a new block on top with the new version and today's date.
 - Four event pages from the records' own sides and dates: معركة مغنيسية سنة 1416م بين الدولة العثمانية وتورلاك كمال; معركة بوزازين سنة 1460م بين مملكة المجر (1301-1526) والدولة العثمانية; معركة جاباني سنة 1500م بين مملكة شروان والطريقة الصفوية; وقعة ديار بكر سنة 1511م بين الجيش العثماني والجيش الصفوي. Record regions for geographic spread: anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - Islam Museum School has a fourth Grade 7 course in the repository: Qur'an 7 (32 lessons reading al-Mulk 15 to 30, tagging the four rules of nun sakinah and tanwin and explaining the passage; no recording). It was written by an AI and reviewed by two other AI systems; no teacher or reciter has reviewed it. It goes live at the founder's next school deploy.
 - CANARY
+- Islam Museum School has its Grade 9 Qur'an course in the repository: "Follow the story of Yusuf" (32 lessons on chosen passages of surah Yusuf, the small words that move the story, translation, restatement and commentary kept apart, and a theme map with references). ChatGPT and Gemini read all of it and it is signed off as an AI review; no teacher or scholar has reviewed it, and it cannot check anyone's recitation. Seven places where the digital copy of Pickthall's English differed from the 1930 printing now show the printed words. It goes live only when the school is next deployed.
 - Islam Museum School has its Grade 9 Islamic History course in the repository: "Many clocks, many places" (32 lessons on dates and calendars, Seljuks, Mamluks, Mongols, South and Southeast Asia, and a layered timeline). It was written by an AI from the museum's records, reviewed by ChatGPT and Gemini, corrected and released; no teacher or historian has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School has Qur'an for Grade 6 in the repository: "Listen, follow, understand" (32 lessons on al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns, with no recording). Written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, scholar or reciter has reviewed it. A surah's opening line now stands on its own line above verse 1 in every school course. Not live until the founder deploys the school.
 - Islam Museum School has its second Grade 11 course in the repository: Hadith (32 lessons on commentaries, reports that seem to disagree, and applying study with care). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
