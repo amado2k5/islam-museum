@@ -7,3 +7,4 @@
 ### Fixed
 - Travellers named on a journey are now linked to it, so a person's page, the API and the graph service show who travelled on it.
 - Three expeditions that the Prophet sent but did not join now name their commander as the traveller.
+- The build check no longer fails on every pull request: a style rule on the homepage banner held a placeholder address that the link checker read as a broken link.
