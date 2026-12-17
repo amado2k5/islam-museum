@@ -20,6 +20,7 @@ steps:
     title: Two paths
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-park-fork, caption: "Which way would you take?" }
       - type: story
         text: |
           Zara walks in a park. The path splits in two. A signpost says Pond this way. Now she knows which path to take.

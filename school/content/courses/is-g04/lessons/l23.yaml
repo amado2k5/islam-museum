@@ -116,6 +116,7 @@ steps:
   title: Try somewhere new
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-sunset-plain, caption: "The report says to stay until the sun sets." }
   - type: choice
     id: new
     evidence: independent

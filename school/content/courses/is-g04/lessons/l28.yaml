@@ -31,6 +31,7 @@ steps:
   title: The big poster
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-paint-box, caption: "Something promised that is not ready." }
   - type: story
     text: Layla promised to bring paints for a poster on Monday. On Sunday she finds the paint box is empty.
   - type: choice
