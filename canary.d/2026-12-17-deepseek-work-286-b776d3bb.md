@@ -1,0 +1,2 @@
+### Added
+- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: مسجد فردا في الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود; مسجد ناندويا في الصين وشرق آسيا، في عصر إمبراطوريات البارود; محمد نظام الدين باشا الوزير، من الأناضول والقوقاز والبلقان، في عصر الحروب الصليبية والأيوبيون والمماليك; سلطان محمد نور الخطّاط، من بلاد فارس وآسيا الوسطى، في عصر إمبراطوريات البارود. Buildings fall back to the region; persons use the primary occupation job label.
