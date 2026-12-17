@@ -1,0 +1,166 @@
+id: is-g04.u7.l26
+unit: is-g04.u7
+number: 26
+slug: a-promise-is-a-trust
+title: From promise to trust
+question: Why does keeping a promise matter?
+outcome:
+  id: is-g04.u7.o2
+  can: explain how a promise puts something in your care
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: promise
+  term: promise
+  plain: telling someone that you will do something
+- id: pledge
+  term: pledge
+  plain: a serious promise
+- id: covenant
+  term: covenant
+  plain: an important agreement that people promise to keep
+sources:
+- q:23:8
+steps:
+- id: open
+  title: The plant on the sill
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-class-plant, caption: "A job someone is counting on." }
+  - type: story
+    text: |-
+      Yusuf tells his teacher, I will water the class plant on Monday. The teacher nods and goes on with her day.
+
+      She does not ask anyone else.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What happens to the plant job when Yusuf says that?
+    options:
+    - id: his
+      text: It is now in his care, because someone is counting on him.
+      correct: true
+      feedback: Yes. His words handed the job to him.
+    - id: none
+      text: Nothing changes until Monday morning arrives.
+      feedback: Something has already changed. The teacher is counting on him now.
+    - id: all
+      text: It becomes everyone's job, so no one has to think about it.
+      feedback: Only Yusuf said he would. The teacher did not ask anyone else.
+    unsure: What did the teacher do after Yusuf spoke?
+    hint: Look at what the teacher did not do.
+- id: read
+  title: Read the verse
+  minutes: 2
+  blocks:
+  - type: source
+    ref: q:23:8
+    teach_heading: What this can teach us
+    teach: This verse describes people who look after what is trusted to them and keep their agreements. Pickthall calls them shepherds of these.
+    applies: A promise is one kind of pledge. We look after it, as we look after a thing left with us.
+  - type: gloss
+    term: promise
+  - type: gloss
+    term: pledge
+  - type: gloss
+    term: covenant
+  - type: figure
+    asset: is-g04-u7-promise-chain
+  - type: text
+    text: Here, shepherds is a picture for watching with care. A promise needs that care too. You keep it in mind until it is done.
+
+      Try to keep promises that are safe and fair. If one is unsafe, or plans change, tell a grown-up. Together, make a new plan.
+- id: chain
+  title: Follow the chain
+  minutes: 3
+  blocks:
+  - type: example
+    title: Two steps
+    setup: Maryam tells her brother she will return his scarf tonight.
+    moves:
+    - label: Step one
+      text: She makes a promise with her words.
+    - label: Step two
+      text: Her brother counts on it, so we picture the promise as a trust.
+    - label: Keeping it
+      text: She returns the scarf tonight.
+  - type: text
+    text: Think about the person waiting. They may have made a plan. If the promise is kept, their plan can happen.
+  - type: order
+    id: order
+    evidence: guided
+    prompt: Put the chain in order.
+    items:
+    - id: say
+      text: Ali says, I will bring the ball on Friday.
+    - id: count
+      text: His friends count on it and plan a game.
+    - id: keep
+      text: Ali brings the ball on Friday.
+    orders:
+    - - say
+      - count
+      - keep
+    why: The words come first. Then others count on them. Last, the promise is kept.
+    hint: Which one must happen before anyone can count on it?
+    unsure: Ask what the friends need to hear before they plan.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: text
+    text: Here is a new promise. Look for the words that were said, and the person who is counting on them.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Sara says she will feed the class fish on Tuesday. On Tuesday a new game starts. What is best?
+    options:
+    - id: feed
+      text: Feed the fish first, then join the game.
+      correct: true
+      feedback: Yes. She said she would, and the fish job is in her care.
+    - id: skip
+      text: Play now and hope someone else notices the fish.
+      feedback: The class is counting on her. Someone else may not know it was her job.
+    - id: later
+      text: Wait until next week, because it was only a few words.
+      feedback: Her words were a promise. Waiting leaves the job undone.
+    unsure: What did Sara say she would do, and when?
+    hint: Think about who is counting on her.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: count
+        text: Her words made others count on her.
+        correct: true
+        feedback: Yes. That is how a promise becomes a trust.
+      - id: game
+        text: The game is not fun enough.
+        feedback: The fun of the game is not the point.
+      - id: watch
+        text: Someone may be watching her.
+        feedback: A promise matters whether or not anyone watches.
+    retry:
+      prompt: The teacher says Adam may save one seat for Zain. Adam says he will. Another child asks for it. What is best?
+      options:
+      - id: keep
+        text: Say the seat is saved, and help find another one.
+        correct: true
+        feedback: Yes. Zain is counting on the promise.
+      - id: give
+        text: Give it away, because Zain is not there yet.
+        feedback: Zain has not arrived, but Adam's promise still stands.
+      - id: hide
+        text: Say nothing and let the other child choose.
+        feedback: Silence does not keep the promise. A kind word does.
+recall:
+- id: is-g04.u7.l26.r1
+  q: What two steps turn words into a trust?
+  a: You make a promise, and then someone counts on it.
+- id: is-g04.u7.l26.r2
+  q: What does Surah 23, verse 8, describe?
+  a: People who look after their pledges and their covenant.
+paper:
+  title: A promise card
+  text: Draw two boxes joined by an arrow. Write Promise in one and Trust in the other. Under them, draw a small promise from a story.

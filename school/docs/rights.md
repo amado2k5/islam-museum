@@ -273,3 +273,9 @@ exist); and that no picture resembles another person's work. This is not legal a
 ## Islamic Studies 1 (`is-g01`), 17 December 2026
 
 49 pictures made with ChatGPT's image tool (WebP, `assets/register.d/is-g01.yaml`, each with its exact prompt) on the terms recorded above; the other pictures are drawings written as code by an AI. No person, writing, logo or real building is shown, except one drawing of the Ka'bah made as code from the museum's records and labelled a drawing. No third-party picture or recording.
+
+## Islamic Studies 4 (`is-g04`)
+
+- 27 pictures made with ChatGPT on 16 December 2026 (WebP, `assets/register.d/is-g04-pics.yaml`, each with its exact prompt and who looked at it) and 31 SVG drawings written as code. Terms of the tool as recorded under D43. The pictures show no person, writing or real named place.
+- Verses added to the snapshot: 2:189, 3:97, 10:5, 14:1, 15:9, 17:106, 23:8, 97:1-5, with three corrections of the digital Pickthall (17:106, 97:1, 97:5) read on the page image.
+- Reports from the two Sahihs, numbers checked in the open dataset on 16 December 2026, restated, never quoted.
