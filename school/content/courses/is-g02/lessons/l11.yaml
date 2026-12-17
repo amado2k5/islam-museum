@@ -1,0 +1,196 @@
+id: is-g02.u3.l11
+unit: is-g02.u3
+number: 11
+slug: clean-places
+title: A clean place
+question: How do we keep a place clean?
+outcome:
+  id: is-g02.u3.o3
+  can: put things back and pick litter up
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:muslim-223
+- h:bukhari-2989
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: The floor has paper bits. What helps?
+    options:
+    - id: a
+      text: Pick them up.
+      correct: true
+      feedback: Yes. A clean floor is good.
+    - id: b
+      text: Add more paper.
+      feedback: That makes more mess.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-story-tidy
+  - type: story
+    text: 'Toys lie all over the floor.
+
+
+      Omar puts blocks in the box.
+
+
+      He puts paper in the bin.
+
+
+      Now the room is tidy.
+
+
+      Now everyone can move safely.
+
+
+      That includes a friend in a wheelchair.
+
+
+      Omar is glad he helped.
+
+
+      Paper can make people slip.
+
+
+      Toys can make people trip.
+
+
+      Omar looks at the floor.
+
+
+      He picks up one thing at a time.
+
+
+      He does not hurry.
+
+
+      His mother says, "Well done."
+
+
+      A tidy place feels calm.
+
+
+      Taking harm off a path is a kind deed.
+
+
+      A grown-up checks it is safe first.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar tidies.
+    moves:
+    - label: One
+      text: Blocks go in the box.
+    - label: Two
+      text: Paper goes in the bin.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:muslim-223
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-2989
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort where things go.
+    categories:
+    - id: box
+      label: Toy box
+    - id: bin
+      label: Bin
+    items:
+    - id: i1
+      text: A block
+      category: box
+      feedback: Yes. Blocks go in the box.
+      picture: is-g02-blocks
+    - id: i2
+      text: A torn wrapper
+      category: bin
+      feedback: Yes. Wrappers go in the bin.
+      picture: is-g02-litter
+    - id: i3
+      text: A toy car
+      category: box
+      feedback: Yes. Toys go in the box.
+      picture: is-g02-toy-car
+    hint: Think about what the lesson said.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You see a wrapper on the path. What helps?
+    options:
+    - id: a
+      text: Put it in a bin, with your grown-up.
+      correct: true
+      feedback: Yes. Clean paths are good.
+    - id: b
+      text: Kick it into the grass.
+      feedback: The grass gets messy.
+    - id: c
+      text: Pick up sharp glass alone.
+      feedback: Never touch glass. Tell a grown-up.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+    retry:
+      prompt: Some cool water spills from a strong cup. What helps?
+      options:
+      - id: a
+        text: Wipe it with a cloth.
+        correct: true
+        feedback: Yes. Wipe it up.
+      - id: b
+        text: Leave the water there.
+        feedback: People may slip.
+      - id: c
+        text: Walk through the water.
+        feedback: You may slip.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tidy one corner with your grown-up.
+  - type: safety
+    title: Stay safe
+    text: Never touch glass or sharp things. Tell a grown-up.
+recall:
+- id: is-g02.u3.l11.r1
+  q: Where do wrappers go?
+  a: In the bin.
+- id: is-g02.u3.l11.r2
+  q: Why tidy the floor?
+  a: So people walk safely.
+paper:
+  title: Tidy corner
+  text: Draw your tidy corner.
+adult_note: Never let your child pick up glass or sharp things.

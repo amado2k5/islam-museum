@@ -515,6 +515,13 @@ No person has checked any of these.
 4. Ibn Battuta: the dates, the departure from Tangier, and the wording on China.
 
 
+## Islamic Studies 2 (`is-g02`), 17 December 2026: for a teacher and a scholar
+
+1. The washing order and what differs between schools (lesson 14, lesson 16); the reports Sahih al-Bukhari 157 and 159 were read in an English dataset only.
+2. The fasting wording (lesson 28), and Sunan Abi Dawud 4398 for children.
+3. The five prayer times and the notes for adults on Asr, Isha and joining prayers.
+4. The general health facts about germs and washing (lesson 12) are not from a cited source.
+5. Whether a child of 7 reads the pictures as intended; no child has tried the course.
 ## Grade 4, Islamic Studies (`is-g04`): facts no cited source gives word for word (16 December 2026)
 
 - The names, order and numbers of the twelve lunar months; a lunar month of 29 or 30 days, a year of about 354 days against about 365 for the sun, so months move about 11 days a year.
