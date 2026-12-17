@@ -1022,3 +1022,58 @@ References generally point to the passage/report claimed. This is reference/cont
 4. Art and UX: resolve no-writing SVG constraint, replace mismatched assets and inspect high-resolution original art. Test site on desktop/mobile, keyboard and zoom; check Arabic and answer model render. PDF cannot prove data-handling assurances.
 5. G2 bridge: trust, cleanliness and prayer, Ramadan refreshers are a good start; connect them to actual new learning. G3 should teach meaning and reasons rather than mandate practice. G4 preview: revelation, worship throughout year and responsibility. Defer legal thresholds, detailed schedule or personal rulings. Full Grade 2 and 4 courses were not supplied; progression assessed against the user's summaries only.
 6. Repeat strict AI review after fixes, then independent human Sunni scholar and Grade 3 educator reviews and child trial. Keep draft label and publication hold. Do not approve or attest religious accuracy.
+
+---
+
+## Follow-up in the same chat on the revised course (337 pages)
+
+Asked to check the fixes and the revision, it said it compared extracted text across all 337 pages and read 36 of them in full: a targeted check, not a second full reading. Its answer, as downloaded from the chat:
+
+# IS-G03 — Revised course review
+
+I checked the changes against all 78 in-scope findings, excluding the four you rejected and the deferred low findings.
+
+**Coverage:** I compared extracted text across all 337 pages, read 36 of 337 pages in full, and inspected all 19 distinct AI-generated illustrations. This was a targeted revision review, not a second complete page-by-page reading.
+
+## 1. Earlier findings not fully resolved
+
+| Finding ID | Severity | Remaining problem and proposed fix |
+|---|---|---|
+| 002 | Medium | **Last Day — L9.** The main explanation is substantially improved, but the glossary still says “the day Muslims believe Allah will judge everyone fairly.” Include resurrection explicitly: people being brought back to life after death. |
+| 006 | High | **Allah's nearness — L20.** “Think about the opposite of far” retains the spatial comparison. “Word near means Allah hears us when we ask Him” reduces nearness to hearing. Remove the spatial hint and retain the verse's language with the non-physical qualification, subject to scholar review. |
+| 009 | Medium | **Salah — L13–16.** “Salah is the regular worship Muslims perform” is improved but still does not explicitly identify salah as prescribed worship and one of Islam's five pillars. |
+| 056 | Medium | **L23 picture.** “A drawing inside the notebook got torn.” The picture still shows an intact, closed notebook rather than the torn drawing. The revised title helps, but the central visual teaching opportunity remains missing. |
+| 071 | Medium | **Exhibition.** “Choose your three things” and “I name one source” conflict with the revised requirement for two actions, two reasons and two sources. Align the instructions and rubric. |
+| 078 | Medium | **Assessment hints.** Some answer-revealing hints remain, including “Look for the word like” in L3 and “Read the second card” in L8. Replace these with conceptual prompts. |
+| 088 | Medium | **SVG metadata.** Numerous entries still state “AI review by ChatGPT and Gemini, then release; no teacher has looked.” Others correctly state “Draft, not approved.” Apply the corrected status consistently. |
+
+## 2. New problems introduced by the revision
+
+| New ID | Severity | Location and finding |
+|---|---|---|
+| IS-G03-R2-001 | **High** | **`is-g03.u3.l11`, Step 2:** “You need not tell anyone a secret.” A child could interpret this as encouragement to conceal abuse or unsafe behaviour. Replace with: “You do not need to share private things in this lesson. If a secret worries you or someone hurts you, tell a trusted grown-up.” |
+| IS-G03-R2-002 | Medium | **`is-g03.u3.l12`, Step 2:** “An accident is not your fault.” This is too absolute. Children should learn that accidents need not cause shame, but sometimes their actions contribute to them. Distinguish blame, intention and making things right. |
+| IS-G03-R2-003 | Medium | **`is-g03.u8 check B`, Q1:** “Lending something for a price” receives the feedback “A price makes it a sale.” This is factually incorrect: charging for temporary use does not necessarily constitute a sale. Use a simpler commercial example. |
+
+## 3. Additional previously missed concern
+
+**IS-G03-R2-004 — High — Allah's visibility.**
+
+L1, L20 and the refreshers use unqualified statements such as “They cannot see Allah” and “Muslims do not see Allah.”
+
+These should be qualified as referring to ordinary human life in this world. Mainstream Sunni scholarship affirms believers seeing Allah in the Hereafter, without likening Him to creation, based on Qur'an 75:22–23 and authentic hadith. [Ibn Kathir (Abridged), Tafsir of Al-Qiyamah 75:22](https://quran.com/75%3A22/tafsirs/en-tafisr-ibn-kathir)
+
+This issue existed in the earlier draft; it is not a regression introduced by the revision.
+
+## 4. Priority-topic assessment
+
+| Topic | Revision assessment |
+|---|---|
+| Zakat | Earlier substantive findings addressed. |
+| Last Day | Substantially improved; glossary correction remains. |
+| Decree | Earlier substantive findings addressed. |
+| Allah's nearness | Partly resolved; theological precision remains necessary. |
+| Child safeguarding | Improved overall, but the newly introduced secret-keeping sentence requires urgent correction. |
+
+**The course remains a draft.** This review does not constitute religious approval, professional teaching validation or clearance for publication.
+

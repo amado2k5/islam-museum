@@ -80,7 +80,7 @@ steps:
           - { id: nothing, text: Nothing is like Allah, correct: true, feedback: "Yes. This card answers the question." }
           - { id: born, text: Allah was not born, feedback: "This is true in the surah. It answers a different question." }
           - { id: one, text: Allah is One, feedback: "This is true too. Find the card about being like Allah." }
-        unsure: "Look for the word like."
+        unsure: "Think about whether anything can be compared with Allah."
         hint: "Read each card slowly."
 
   - id: try

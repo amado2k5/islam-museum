@@ -204,8 +204,8 @@ checks:
         text: A thing you sell.
         feedback: Selling asks for pay.
       - id: t
-        text: Lending something for a price.
-        feedback: A price makes it a sale.
+        text: Selling a basket for coins.
+        feedback: A basket given for coins is a sale, not a gift.
       unsure: Think about the basket.
       hint: It is about giving.
     - id: is-g03.u8.cb.2
