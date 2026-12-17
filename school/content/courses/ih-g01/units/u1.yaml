@@ -1,0 +1,272 @@
+id: ih-g01.u1
+number: 1
+slug: unit-1
+title: Before and after
+question: What came before, and what after?
+intro: Some things happen before others. We start with little stories.
+lessons:
+  - ih-g01.u1.l1
+  - ih-g01.u1.l2
+  - ih-g01.u1.l3
+  - ih-g01.u1.l4
+likely_error: Before means after.
+repair: Before is earlier. After is later.
+summary_points:
+  - Before means earlier.
+  - After means later.
+  - We can say first, then next, then last.
+key_visual: ih-g01-order-morning
+handout:
+  title: My morning story
+  task: Tell three things from a story, in order.
+  needs: Paper and crayons, or just talk.
+investigation:
+  id: ih-g01.u1.inv
+  title: Tell a morning story
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Think of a morning with a grown-up. Pick three things that happened.
+        - type: figure
+          asset: ih-g01-order-morning
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw, point or say them in order.
+        - type: selfcheck
+          id: made
+          prompt: Show or tell a grown-up.
+          criteria:
+            - I picked three things.
+            - I told first, next and last.
+  product: Something you show, say or point to.
+  self_check:
+    - I did it with a grown-up.
+    - I picked three things.
+    - I told first, next and last.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u1.ca
+    title: Check A
+    items:
+      - id: ih-g01.u1.ca.1
+        goal: ih-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Ali woke, then ate. What came before eating?"
+        type: choice
+        prompt: Ali woke, then ate. What came before eating?
+        options:
+          - id: waking
+            text: Waking
+            correct: true
+            feedback: Yes. Waking was earlier in his story.
+            picture: is-g01-window-morning
+          - id: sleeping-at-night
+            text: Sleeping at night
+            feedback: His story did not tell of night.
+            picture: ih-g01-night-sky
+          - id: playing-ball
+            text: Playing ball
+            feedback: Ali did not play in this story.
+            picture: is-g01-ball
+        unsure: Which came first?
+        hint: Say Ali's story again.
+      - id: ih-g01.u1.ca.2
+        goal: ih-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does before mean?"
+        type: choice
+        prompt: What does before mean?
+        options:
+          - id: earlier
+            text: Earlier
+            correct: true
+            feedback: Yes. Before means earlier.
+          - id: later
+            text: Later
+            feedback: Later is what after means.
+          - id: faster
+            text: Faster
+            feedback: Before is about when, not speed.
+        unsure: Which came sooner?
+        hint: Think of Rami's story.
+      - id: ih-g01.u1.ca.3
+        goal: ih-g01.u1.o3
+        kind: source
+        rationale: "Reads the source shown: Two neighbours took turns. One went. Who went next?"
+        show: h:bukhari-89
+        type: choice
+        prompt: Two neighbours took turns. One went. Who went next?
+        options:
+          - id: o1
+            text: The other neighbour
+            correct: true
+            feedback: Yes. First one, then the other.
+          - id: o2
+            text: Nobody
+            feedback: They took turns, so both went.
+          - id: o3
+            text: Both at once
+            feedback: Taking turns means one, then another.
+        unsure: Think of sharing a swing.
+        hint: What does taking turns mean?
+      - id: ih-g01.u1.ca.4
+        goal: ih-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Mum wants to grow a bean. What comes before watering?"
+        type: choice
+        prompt: Mum wants to grow a bean. What comes before watering?
+        options:
+          - id: planting-the-seed
+            text: Planting the seed
+            correct: true
+            feedback: Yes. The seed goes in, then water.
+            picture: is-g01-sand
+          - id: seeing-the-plant
+            text: Seeing the plant
+            feedback: The plant comes after water.
+            picture: is-g01-plant
+          - id: eating-beans
+            text: Eating beans
+            feedback: Beans come much later.
+            picture: is-g01-soup
+        unsure: What do we water?
+        hint: Think of the soil.
+      - id: ih-g01.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A boy puts on socks, then shoes. Which is next?"
+        type: choice
+        prompt: A boy puts on socks, then shoes. Which is next?
+        options:
+          - id: shoes
+            text: Shoes
+            correct: true
+            feedback: Yes. Shoes came after socks.
+            picture: is-g01-shoes
+          - id: socks
+            text: Socks
+            feedback: Socks were first.
+            picture: is-g01-socks
+          - id: a-bed
+            text: A bed
+            feedback: The story has no bed.
+            picture: is-g01-bed
+        unsure: What came second?
+        hint: Say the story again.
+  b:
+    id: ih-g01.u1.cb
+    title: Check B
+    items:
+      - id: ih-g01.u1.cb.1
+        goal: ih-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Lina ate, then cleared up. What came after eating?"
+        type: choice
+        prompt: Lina ate, then cleared up. What came after eating?
+        options:
+          - id: clearing-up
+            text: Clearing up
+            correct: true
+            feedback: Yes. She cleared after she ate.
+            picture: is-g01-empty-plate
+          - id: eating
+            text: Eating
+            feedback: Eating came first.
+            picture: is-g01-table-food
+          - id: cooking
+            text: Cooking
+            feedback: Her story has no cooking.
+            picture: is-g01-soup
+        unsure: What did she do then?
+        hint: Listen for the second thing.
+      - id: ih-g01.u1.cb.2
+        goal: ih-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What does after mean?"
+        type: choice
+        prompt: What does after mean?
+        options:
+          - id: later
+            text: Later
+            correct: true
+            feedback: Yes. After means later.
+          - id: earlier
+            text: Earlier
+            feedback: Earlier is what before means.
+          - id: higher
+            text: Higher
+            feedback: After is about when, not height.
+        unsure: When did she tidy?
+        hint: Think of Hana's story.
+      - id: ih-g01.u1.cb.3
+        goal: ih-g01.u1.o3
+        kind: source
+        rationale: "Reads the source shown: One went out. What did he bring back after?"
+        show: h:bukhari-89
+        type: choice
+        prompt: One went out. What did he bring back after?
+        options:
+          - id: o1
+            text: News of that day
+            correct: true
+            feedback: Yes. He told the news after.
+          - id: o2
+            text: Food to share
+            feedback: The report tells of news.
+          - id: o3
+            text: A new coat
+            feedback: The report tells of news.
+        unsure: What happened that day?
+        hint: What can one neighbour tell another?
+      - id: ih-g01.u1.cb.4
+        goal: ih-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Zaid digs, plants, then waters. What was last?"
+        type: choice
+        prompt: Zaid digs, plants, then waters. What was last?
+        options:
+          - id: watering
+            text: Watering
+            correct: true
+            feedback: Yes. Watering came at the end.
+            picture: is-g01-water-glass
+          - id: digging
+            text: Digging
+            feedback: Digging was first.
+            picture: is-g01-sand
+          - id: planting
+            text: Planting
+            feedback: Planting was in the middle.
+            picture: is-g01-plant
+        unsure: What did he do at the end?
+        hint: Say all three slowly.
+      - id: ih-g01.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Which story has a before and an after?"
+        type: choice
+        prompt: Which story has a before and an after?
+        options:
+          - id: i-washed-then-i-dried
+            text: I washed, then I dried
+            correct: true
+            feedback: Yes. It tells two things in order.
+          - id: my-towel-is-blue
+            text: My towel is blue
+            feedback: That tells a colour, not an order.
+          - id: i-like-soup
+            text: I like soup
+            feedback: That tells a liking, not an order.
+        unsure: Which one has then in it?
+        hint: Look for two things that happen.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }

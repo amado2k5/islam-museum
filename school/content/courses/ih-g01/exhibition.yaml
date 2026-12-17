@@ -1,0 +1,88 @@
+id: ih-g01.exhibition
+title: Tell the story with three cards
+minutes: 15
+intro: Put three cards in order and tell the story. Do one part at a time. You may point, speak or sign.
+steps:
+  - title: Get three cards.
+    text: A grown-up gives you hills, a path and palms.
+  - title: Put them in order.
+    text: Mix the cards. Then put the start first.
+  - title: Tell the story.
+    text: Point and say first, next and last.
+cards:
+  sources:
+    - id: src-valley
+      label: A valley
+      ref: q:14:37
+      prompt: What did not grow in the valley?
+    - id: src-two
+      label: Two in a cave
+      ref: q:9:40
+      prompt: Who helped the two in the cave?
+    - id: src-welcome
+      label: Welcome
+      ref: q:59:9
+      prompt: How can we welcome, and keep what we need?
+    - id: src-palms
+      label: Palms
+      ref: h:bukhari-3622
+      prompt: What trees were in the dream?
+  places:
+    - id: place-makkah
+      label: Makkah
+      prompt: Hills and a valley.
+      caution: The card is one clue, not the whole city.
+    - id: place-madinah
+      label: Madinah
+      prompt: Date palms.
+      caution: Madinah has hills too.
+    - id: place-path
+      label: The path
+      prompt: A journey from one city to another.
+      caution: It is not the real route.
+  cases:
+    - id: case-new
+      label: A new classmate
+      prompt: Your teacher is near. How can you welcome?
+    - id: case-share
+      label: Sharing
+      prompt: A friend has no crayon. What can you do?
+    - id: case-morning
+      label: A morning
+      prompt: Tell what came first today.
+    - id: case-old
+      label: An old thing
+      prompt: Ask a grown-up how old it is.
+example:
+  theme: First, next, last
+  source: Qur'an 9:40 tells of two in a cave.
+  place: Hills, a path, then palms.
+  case: A new classmate, with a teacher near.
+  link: Helpers welcomed newcomers. We can be kind too.
+models:
+  - level: clear
+    label: First Makkah. Next the journey. Last Madinah.
+    comment: It puts the three cards in order.
+  - level: strong
+    label: First Makkah, where he was born. Next the journey with Abu Bakr. Last Madinah, where helpers welcomed them.
+    comment: It adds one fact to each card.
+rubric:
+  - criterion: Start
+    look: With help, I find the start card.
+    clear: I find the start card.
+    strong: I can say why it is first.
+  - criterion: Journey
+    look: With help, I find the path card.
+    clear: I put the path card in the middle.
+    strong: I can say who travelled.
+  - criterion: Arrival
+    look: With help, I find the last card.
+    clear: I put the palm card last.
+    strong: I can say what happened there.
+  - criterion: Telling
+    look: I point with help.
+    clear: I tell or point on my own.
+    strong: I tell one extra thing.
+paper: A grown-up folds paper in three. Show hills, a path and palms.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }

@@ -1,0 +1,145 @@
+id: ih-g01.u8.l1
+unit: ih-g01.u8
+number: 29
+slug: the-start
+title: The start
+question: Which card shows the start?
+outcome:
+  id: ih-g01.u8.o1
+  can: put the Makkah card first
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g01/review-log.json" }
+terms:
+  - id: start
+    term: start
+    plain: where something begins
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three cards lie mixed up.
+      - type: figure
+        asset: ih-g01-three-cards-mixed
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card shows the start?
+        options:
+          - id: the-hills-card
+            text: The hills card
+            correct: true
+            feedback: Yes. The story starts in Makkah.
+            picture: ih-g01-card-makkah
+          - id: the-path-card
+            text: The path card
+            feedback: The journey comes next.
+            picture: ih-g01-card-journey
+          - id: the-palm-card
+            text: The palm card
+            feedback: Madinah comes last.
+            picture: ih-g01-card-madinah
+        unsure: Where did he live first?
+        hint: Where was he born?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Our story has three cards. The first is Makkah. Prophet Muhammad was born there. He lived there first. So Makkah goes first. Say: first, Makkah. Find the hills card. Put it at the start. Then tell why it is first."
+      - type: gloss
+        term: start
+      - type: text
+        text: Museum records start the story in Makkah.
+      - type: more
+        title: For the grown-up
+        text: This comes from the museum records.
+        source: w:museum-records
+      - type: example
+        title: Watch how Maya starts
+        setup: Maya has three cards.
+        moves:
+          - label: Pick
+            text: She picks the hills card.
+          - label: Put
+            text: She puts it first.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Ali got dressed, then went out. What was first?
+        options:
+          - id: getting-dressed
+            text: Getting dressed
+            correct: true
+            feedback: Yes. That is where it began.
+            picture: is-g01-shirt
+          - id: going-out
+            text: Going out
+            feedback: Going out came after.
+            picture: ih-g01-road
+          - id: coming-home
+            text: Coming home
+            feedback: His story does not tell that.
+            picture: ih-g01-house
+        unsure: What did Ali do first?
+        hint: Listen for what began it.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Why does Makkah go first?
+        options:
+          - id: he-lived-there-first
+            text: He lived there first
+            correct: true
+            feedback: Yes. His life began there.
+          - id: it-has-palms
+            text: It has palms
+            feedback: Palms are our Madinah clue.
+          - id: the-move-ended-there
+            text: The move ended there
+            feedback: The move ended in Madinah.
+        unsure: What happened there first?
+        hint: Think of the story.
+        retry:
+          prompt: Which happened before the journey?
+          options:
+            - id: he-lived-in-makkah
+              text: He lived in Makkah
+              correct: true
+              feedback: Yes. That came before.
+            - id: a-mosque-was-built
+              text: A mosque was built
+              feedback: That came after, in Madinah.
+            - id: helpers-welcomed-him
+              text: Helpers welcomed him
+              feedback: That came after the journey.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put the Makkah card first.
+        criteria:
+          - I picked the first card.
+          - I said Makkah.
+recall:
+  - id: ih-g01.u8.l1.r1
+    q: Which card is first?
+    a: Makkah.
+  - id: ih-g01.u8.l1.r2
+    q: What is a start?
+    a: Where something begins.
+paper:
+  title: On paper
+  text: Draw the first card with hills.
+band: 1-2
+adult_note: "Make three cards: hills, a path, palms. Mix them."
