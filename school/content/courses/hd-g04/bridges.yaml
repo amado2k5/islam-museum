@@ -3,7 +3,7 @@ cards:
 - id: hd-g04.bridge.report
   title: What a report is
   minutes: 2
-  idea: A *report* tells what Prophet Muhammad said or did. Someone who saw or heard it passed it on.
+  idea: A *report* tells what Prophet Muhammad said or did. We use trusted collections. The narrator we name passed it on, and others after that.
   question:
     id: report
     prompt: What does a report tell?
@@ -13,10 +13,10 @@ cards:
       correct: true
       feedback: Yes. That is what a report is for.
     - id: b
-      text: A story anyone made up.
-      feedback: A made-up story is not a report. It did not come from someone who saw or heard.
+      text: What a teacher today thinks is a good idea.
+      feedback: That is advice from today. A report passes on what someone saw or heard from Prophet Muhammad.
     unsure: Think about who passed it on.
-    hint: It is about something that happened or was said.
+    hint: 'Ask: where did these words or actions first come from?'
   example: A report can tell that a man gave water to a dog.
   used_in: Units 1 to 8.
 - id: hd-g04.bridge.narrator
@@ -32,31 +32,31 @@ cards:
       correct: true
       feedback: Yes. The narrator passed it on.
     - id: b
-      text: The person who drew the picture.
-      feedback: A drawing is not how a report is passed on.
+      text: The person who gathered many reports into a book.
+      feedback: That is the collector. The narrator is the one who told this report.
     unsure: To narrate means to tell.
-    hint: Look at the word narrate.
+    hint: 'Ask: who saw or heard it, and passed it on?'
   example: Aishah is a narrator of some reports.
   used_in: Units 2, 3 and 8.
-- id: hd-g04.bridge.collection
-  title: What is a collection?
+- id: hd-g04.bridge.intention
+  title: Helping on purpose
   minutes: 2
-  idea: A *collection* is a book where reports are gathered. Each report has a number.
+  idea: What you *mean* to do matters. You can choose to help on purpose, and do it safely.
   question:
-    id: collection
-    prompt: What helps you find a report again?
+    id: intention
+    prompt: 'A made-up story: Sam carries a bag for his aunt because he wants to help. What did Sam do?'
     options:
     - id: a
-      text: The collection and its number.
+      text: He chose to help on purpose.
       correct: true
-      feedback: Yes. They work like an address.
+      feedback: Yes. He meant to help.
     - id: b
-      text: The colour of the book.
-      feedback: Colours change. A name and a number stay.
-    unsure: Think of a street and a house number.
-    hint: You need two things, a book and a number.
-  example: Sahih al-Bukhari, number 89.
-  used_in: Units 2 and 3.
+      text: He helped by accident, without meaning to.
+      feedback: The story says he wanted to help.
+    unsure: Why did Sam pick up the bag?
+    hint: 'Ask: did he mean to do it?'
+  example: A made-up child asks a grown-up how to help a thirsty animal safely.
+  used_in: Units 2, 6 and 7.
 - id: hd-g04.bridge.honest
   title: Telling the truth
   minutes: 2
@@ -70,9 +70,9 @@ cards:
       correct: true
       feedback: Yes. That tells what happened.
     - id: b
-      text: Saying the wind broke it, when you dropped it.
-      feedback: That hides what happened. Think about what you saw yourself do.
+      text: Saying you are not sure how it broke, when you saw it fall from your hand.
+      feedback: You do know what happened. Honest words do not hide it.
     unsure: Which sentence matches what happened?
-    hint: Honest words match what really happened.
+    hint: 'Ask: which words tell what you saw happen?'
   example: A seller tells a buyer that a box has a dent.
   used_in: Units 4 and 5.

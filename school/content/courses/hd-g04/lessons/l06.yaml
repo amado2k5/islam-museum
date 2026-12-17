@@ -21,7 +21,7 @@ terms:
   term: narrator
   plain: the person who tells what was said or done
 sources:
-- h:bukhari-1
+- h:bukhari-1-g04
 steps:
 - id: open
   title: Open the case
@@ -40,33 +40,35 @@ steps:
       text: The book name and the report number.
       correct: true
       feedback: Yes. They point to one report. Look for them below.
-    - id: colour
-      text: The colour of the cover.
-      feedback: A colour does not point to one report inside a book.
-    - id: wish
-      text: A wish to find it quickly.
-      feedback: Wishing does not tell anyone where to look.
+    - id: teller
+      text: Only the name of the teller.
+      feedback: One teller may tell many reports. What else is needed?
+    - id: number
+      text: Only a report number.
+      feedback: Many books have numbers. Which book is meant?
     unsure: Think about how you find a page in a book.
     hint: Which two clues lead to the right place?
 - id: read
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-library-shelf, caption: "A shelf of ordinary books. A collection is a book that gathers many reports." }
   - type: source
-    ref: h:bukhari-1
+    ref: h:bukhari-1-g04
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 1), narrated by Umar ibn al-Khattab, says this. Actions are judged by what people mean by them. Each person gets what they meant.
+    teach: A report in Sahih al-Bukhari (number 1), narrated by Umar ibn al-Khattab, says this. Deeds are judged by what a person means to do. Each person is rewarded for what they meant. This is only the first part.
     applies: 'For this lesson, look at its labels: Bukhari is the collection, 1 the number, Umar the narrator.'
+  - type: text
+    text: So what you mean matters, like choosing to help someone on purpose. Wishing for a thing does not mean you will get it.
   - type: gloss
     term: collection
   - type: gloss
     term: narrator
   - type: text
-    text: Al-Bukhari was a scholar who gathered reports into a book. The narrator told it. The collector gathered it later.
+    text: Al-Bukhari gathered reports into a book. Umar told this one. Other people passed it on until al-Bukhari gathered it.
   - type: figure
     asset: hd-g04-u2-two-jobs
-    caption: A teaching picture of two different jobs.
+    caption: A teaching picture. Other people passed the report on in between.
   - type: example
     title: A made-up example
     setup: This story is made up. Think of a recipe book.
@@ -82,7 +84,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: A collection keeps many reports together. The number helps you find one of them. The narrator's name tells you who told it. These three clues work together. Without the number, you might search for a long time. Without the book name, you might look in the wrong place.
+    text: A collection keeps many reports together. The number helps you find one of them. The narrator's name tells you who told it. These three clues work together. Without the number, you might search for a long time. Without the book name, you might look in the wrong place. Different printings may number reports differently. Ask an adult if numbers differ.
   - type: sort
     id: labels
     evidence: guided
@@ -122,11 +124,11 @@ steps:
       correct: true
       feedback: Yes. Telling and gathering are two jobs.
     - id: same
-      text: Umar and al-Bukhari are one person.
-      feedback: They are two people with two jobs.
+      text: Umar told it, so he also made the book.
+      feedback: Telling a report and gathering a book are two jobs.
     - id: none
-      text: No one told it before the book.
-      feedback: A narrator told it before it was gathered.
+      text: Al-Bukhari heard it straight from Umar.
+      feedback: No. Other people passed it on between them.
     unsure: Who told it, and who gathered it?
     hint: Think of the two jobs in the picture.
     reason:
@@ -136,12 +138,12 @@ steps:
         text: It gives the narrator and the collector their own jobs.
         correct: true
         feedback: Yes. That keeps the labels right.
-      - id: short
-        text: It is the shortest sentence.
-        feedback: Short is not the same as right.
-      - id: name
-        text: It uses the longest names.
-        feedback: Names alone do not fix the mistake.
+      - id: order
+        text: It says Umar's name first.
+        feedback: The order of names does not fix the jobs.
+      - id: book
+        text: It mentions a book.
+        feedback: The friend mentioned a book too. Look at the jobs.
     retry:
       prompt: A made-up classmate says, "Al-Bukhari is the narrator of report 1." What is better?
       options:
@@ -153,8 +155,8 @@ steps:
         text: Yes, because al-Bukhari names the book.
         feedback: Naming the book is not the same as telling this report.
       - id: num
-        text: No, the narrator is number 1.
-        feedback: A number is not a person.
+        text: Both told it in the same way.
+        feedback: Umar is its narrator. Al-Bukhari gathered it much later.
 recall:
 - id: hd-g04.u2.l6.r1
   q: What is a collection?

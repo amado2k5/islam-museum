@@ -3,10 +3,10 @@ unit: hd-g04.u8
 number: 31
 slug: is-it-said
 title: Is it said?
-question: Is this claim in the report?
+question: Is this claim in the part we read?
 outcome:
   id: hd-g04.u8.o3
-  can: say whether a claim is in the report or not said
+  can: say whether a claim is in the part we read or not said
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -22,16 +22,18 @@ terms:
   plain: someone who tells the truth
 - id: notsaid
   term: not said
-  plain: the report does not tell us this
+  plain: the part we read does not tell us this
 sources:
-- h:bukhari-6094
+- h:bukhari-6094-g04
 steps:
 - id: open
   title: Open the case
   minutes: 2
   blocks:
+  - type: text
+    text: "From lesson 30: my example is not part of the report."
   - type: story
-    text: 'Rami reads a report about truth. Then a friend says: Truth always makes you popular. Rami is not sure.'
+    text: 'This story is made up. Rami reads a report about truth. Then a friend says: Truth always makes you popular. Rami is not sure.'
   - type: choice
     id: guess
     evidence: predict
@@ -53,11 +55,11 @@ steps:
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-library-shelf, caption: "Check a claim against what you read." }
   - type: source
-    ref: h:bukhari-6094
-    teach: A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says this. Truthfulness leads to goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful.
-    applies: We check claims against these two sentences. Not said does not mean false.
+    ref: h:bukhari-6094-g04
+    teach: A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says this. Truthfulness leads to goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful. The report also warns against lying.
+    applies: We check claims against this part only. A teacher can check the rest. Not said does not mean false.
   - type: gloss
     term: claim
   - type: gloss
@@ -66,10 +68,10 @@ steps:
     term: notsaid
   - type: text
     text: |-
-      A careful reader checks each claim. Ask, does the report say this? If it does not, say that it is not said. That is honest too.
+      A careful reader checks each claim. Ask, does the part we read say this? If it does not, say that it is not said. That is honest too.
       To check a claim, read the report slowly. Look for the same idea, not just the same word. If you find the idea, answer yes. If you do not, answer not said.
 
-      A claim may sound nice and still be not said. Not said means this report is quiet about it. Another source might speak of it, or might not. So do not add it to this report. You can say, I do not see that here. That is a careful and honest answer.
+      A claim may sound nice and still be not said. Not said means the part we read is quiet about it. Another source might speak of it, or might not. So do not add it to this report. You can say, I do not see that here. That is a careful and honest answer.
   - type: figure
     asset: hd-g04-u8-check-claim
     caption: A teaching diagram for checking a claim.
@@ -90,10 +92,10 @@ steps:
   - type: sort
     id: three
     evidence: guided
-    prompt: Is each claim in the report?
+    prompt: Is each claim in the part we read?
     categories:
     - id: 'yes'
-      label: Yes, the report says it
+      label: Yes, it says it
     - id: not
       label: Not said
     items:
@@ -113,8 +115,8 @@ steps:
       text: Truth always makes work finish faster.
       category: not
       feedback: The report does not speak of work.
-    hint: Find each idea in the report's two sentences. What is missing?
-    after: Not said only means this report does not tell us.
+    hint: Ask of each claim, where do the shown words say it?
+    after: Not said only means the part we read does not tell us.
 - id: new
   title: Try somewhere new
   minutes: 2
@@ -122,10 +124,10 @@ steps:
   - type: choice
     id: claimtwo
     evidence: independent
-    prompt: 'A made-up story: Sana says the report says truthful people always win games. What is right?'
+    prompt: 'A made-up story: Sana says the part we read says truthful people always win games. What is right?'
     options:
     - id: not
-      text: Not said. The report does not speak of games.
+      text: Not said. Games are not in the part we read.
       correct: true
       feedback: Yes. That claim goes beyond the report.
     - id: 'yes'
@@ -135,12 +137,12 @@ steps:
       text: The report says truthful people lose games.
       feedback: The report does not speak of games at all.
     unsure: Which words in the report speak of games?
-    hint: Look for games in the report.
+    hint: Can you point to words about winning?
     reason:
       prompt: Why is it not said?
       options:
       - id: nogame
-        text: The report never mentions games or winning.
+        text: The part we read never mentions games or winning.
         correct: true
         feedback: Right. It speaks of goodness, Paradise and becoming truthful.
       - id: bad

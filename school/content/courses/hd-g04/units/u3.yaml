@@ -16,7 +16,7 @@ summary_points:
 - A report card shows the collection, number, narrator and meaning.
 - The meaning line is a summary in new words.
 - A made-up example helps you learn. It is not part of the report.
-- 'Start carefully: A report says.'
+- 'Start carefully: name the book and the report number.'
 key_visual: hd-g04-u3-card-parts
 handout:
   title: My report card
@@ -48,9 +48,9 @@ investigation:
       prompt: What kind of card is each one?
       categories:
       - id: rep
-        label: Report details
+        label: Reference details
       - id: mean
-        label: Meaning
+        label: Meaning from the report (our words)
       - id: ex
         label: Made-up example
       items:
@@ -152,7 +152,7 @@ checks:
         feedback: Yes. That is a summary.
       - id: b
         text: The report word for word
-        feedback: Word for word would be the own words, not a summary.
+        feedback: Word for word would be the exact words, not a summary.
       - id: c
         text: A story made up for fun
         feedback: A made-up story is an example, not a summary.
@@ -167,15 +167,15 @@ checks:
       prompt: Which idea is in this report?
       options:
       - id: a
-        text: Truthful buyers and sellers are blessed in their sale.
+        text: Buyers and sellers who are truthful and make things clear have a blessed sale.
         correct: true
-        feedback: Yes. The report says this.
+        feedback: Yes. The report teaches both, truth and making things clear.
       - id: b
         text: Every seller must give the first buyer a gift.
         feedback: The report does not speak of gifts.
       - id: c
-        text: A sale is best when it is very quick.
-        feedback: The report does not speak of speed.
+        text: A seller's true praise brings blessing, even while hiding a fault.
+        feedback: The report also asks them to make things clear, without hiding.
       unsure: Read the report shown. Which idea do you find in it?
       hint: Choose only what the report says.
     - id: hd-g04.u3.ca.4
@@ -186,17 +186,17 @@ checks:
       prompt: Which sentence is careful about report 67?
       options:
       - id: a
-        text: A report says Prophet Muhammad asked people to pass on his words.
+        text: Sahih al-Bukhari, report 67, teaches that Prophet Muhammad asked people to pass on his words.
         correct: true
-        feedback: Yes. It names a report and adds nothing.
+        feedback: Yes. It names the book and number, and adds nothing.
       - id: b
-        text: I know that everyone must tell everyone all day.
+        text: Sahih al-Bukhari, report 67, teaches that people must pass on everything they hear.
         feedback: This adds far more than the report says.
       - id: c
-        text: Some people say something about this.
+        text: I heard that Prophet Muhammad asked people to pass on his words.
         feedback: This does not tell where it comes from.
       unsure: Does the sentence name where it comes from?
-      hint: Look for the one that names a report and adds nothing.
+      hint: Ask whether you could find it, and whether anything is added.
     - id: hd-g04.u3.ca.5
       goal: transfer
       kind: apply
@@ -205,9 +205,9 @@ checks:
       prompt: A page tells a story about a girl named Ruba. Then it shows report 89. Is Ruba in the report?
       options:
       - id: a
-        text: No. The page made her up to help.
+        text: No. Report 89 does not speak of her.
         correct: true
-        feedback: Yes. A lesson story is not part of the report.
+        feedback: Yes. Being beside the report does not put her in it.
       - id: b
         text: Yes. She is on the same page.
         feedback: Being on one page does not make her part of the report.
@@ -235,14 +235,14 @@ checks:
         text: Count the narrators
         feedback: The number does not count people.
       - id: c
-        text: Guess the date of your lesson
-        feedback: It has nothing to do with your lesson.
+        text: Know who told the report
+        feedback: The narrator line tells that. The number finds the report.
       unsure: Think about looking up one report.
       hint: A number points to something.
     - id: hd-g04.u3.cb.2
       goal: hd-g04.u3.o2
       kind: meaning
-      rationale: Summary against the report own words.
+      rationale: Summary against the report's exact words.
       type: choice
       prompt: Which line is the school summary?
       options:
@@ -252,7 +252,7 @@ checks:
         feedback: Yes. The school wrote it.
       - id: b
         text: The words as the collection keeps them
-        feedback: Those are the report own words.
+        feedback: Those are the report's exact words.
       - id: c
         text: The number 89
         feedback: That is the number, not a summary.
@@ -283,25 +283,25 @@ checks:
       kind: apply
       rationale: Sorting report and example, lesson 11.
       type: sort
-      prompt: Report or made-up example?
+      prompt: Meaning from a report, or made-up example?
       categories:
       - id: rep
-        label: Report
+        label: Meaning from a report (our words)
       - id: ex
         label: Made-up example
       items:
       - id: i1
-        text: Buyer and seller may cancel while they have not parted.
+        text: If buyer and seller hide something and lie, the blessing is lost.
         category: rep
-        feedback: Report 2079 says this.
+        feedback: Report 2079 teaches this.
       - id: i2
         text: In our story, Dina sells a kite.
         category: ex
         feedback: Dina is invented.
       - id: i3
-        text: A truthful sale is blessed.
+        text: If they are truthful and make things clear, their sale is blessed.
         category: rep
-        feedback: Report 2079 says this.
+        feedback: Report 2079 teaches this.
       hint: Look for a story start.
     - id: hd-g04.u3.cb.5
       goal: transfer

@@ -20,6 +20,8 @@ steps:
     title: A story at a stall
     minutes: 2
     blocks:
+      - type: text
+        text: "From lesson 10: a summary retells a report in new words. A collection is a book of reports."
       - type: story
         text: |
           In our made-up story, Yara sells a toy car at a class fair. She says, "One wheel is loose."
@@ -40,13 +42,15 @@ steps:
     title: Read the report
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-food-sacks, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-food-sacks, caption: "Food sacks, like goods a seller might sell." }
       - type: source
         ref: "h:bukhari-2079"
         teach: |
           A report in Sahih al-Bukhari (number 2079), narrated by Hakim ibn Hizam, is about buying and selling. While buyer and seller have not parted, they may cancel. If they are truthful and make things clear, their sale is blessed. If they hide something and lie, the blessing is lost.
         applies: |
-          The report speaks of a buyer and a seller. It does not speak of Yara.
+          We use the part about truth. Scholars explain the part about cancelling in different ways. This is not a lesson on shop returns.
+
+          The report does not speak of Yara.
       - type: gloss
         term: blessed
       - type: gloss
@@ -58,7 +62,7 @@ steps:
         title: A worked example
         setup: "Here is how to label two cards."
         moves:
-          - { label: Report card, text: "A truthful buyer and seller are blessed in their sale." }
+          - { label: Meaning from report 2079, text: "If buyer and seller are truthful and make things clear, their sale is blessed." }
           - { label: Example card, text: "In our story, Yara says a wheel is loose." }
       - type: text
         text: |
@@ -77,14 +81,14 @@ steps:
       - type: sort
         id: cards
         evidence: guided
-        prompt: "Report or made-up example?"
+        prompt: "Meaning from a report, or made-up example?"
         categories:
-          - { id: rep, label: "Report" }
+          - { id: rep, label: "Meaning from a report (our words)" }
           - { id: ex, label: "Made-up example" }
         items:
-          - { id: a, text: "If buyer and seller are truthful, their sale is blessed.", category: rep, feedback: "Report 2079 says this." }
+          - { id: a, text: "If buyer and seller are truthful and make things clear, their sale is blessed.", category: rep, feedback: "Report 2079 teaches this. Both truth and clearness matter." }
           - { id: b, text: "In our story, Yara sells a toy car.", category: ex, feedback: "The lesson made up Yara." }
-          - { id: c, text: "Buyer and seller may cancel while they have not parted.", category: rep, feedback: "Report 2079 says this." }
+          - { id: c, text: "If buyer and seller hide something and lie, the blessing is lost.", category: rep, feedback: "Report 2079 teaches this. Hiding matters, as well as lying." }
           - { id: d, text: "In our story, Omar asks about the price of a pencil.", category: ex, feedback: "Omar is invented for practice." }
         hint: "Look for the words that start a made-up story."
       - type: choice
@@ -110,23 +114,23 @@ steps:
         evidence: independent
         prompt: "What label fits this card?"
         options:
-          - { id: ex, text: "Made-up example", correct: true, feedback: "Yes. Report 2079 does not speak of Lina or lemon juice." }
-          - { id: rep, text: "Report", feedback: "It fits the idea of being clear. Yet the report never mentions Lina or juice." }
+          - { id: ex, text: "Example, not from this report", correct: true, feedback: "Yes. Report 2079 does not speak of Lina or lemon juice." }
+          - { id: rep, text: "Meaning from report 2079", feedback: "It fits the idea of being clear. Yet the report never mentions Lina or juice." }
           - { id: narr, text: "Narrator", feedback: "A narrator is a person who tells a report. This is a whole card about a stall." }
         unsure: "Is Lina or her juice in report 2079?"
         hint: "Compare the card with what the report speaks about."
         retry:
-          prompt: "A card names report 2079. It says truthful buyers and sellers are blessed. What label fits?"
+          prompt: "A card names report 2079. It says: truthful, clear buyers and sellers have a blessed sale. What label fits?"
           options:
-            - { id: rep, text: "Report", correct: true, feedback: "Yes. This is what report 2079 says, in our words." }
-            - { id: ex, text: "Made-up example", feedback: "This one is not invented. Report 2079 says it." }
+            - { id: rep, text: "Meaning from the report", correct: true, feedback: "Yes. Report 2079 teaches this. It names truth and making things clear." }
+            - { id: ex, text: "Made-up example", feedback: "This one is not invented. Report 2079 teaches it." }
             - { id: num, text: "Number", feedback: "2079 is the number. The card's idea is from the report." }
 
 recall:
   - { id: hd-g04.u3.l11.r1, q: "What is a made-up example?", a: "A story invented to help you understand. It is not part of the report." }
-  - { id: hd-g04.u3.l11.r2, q: "What does report 2079 say about a truthful sale?", a: "It is blessed." }
+  - { id: hd-g04.u3.l11.r2, q: "What does report 2079 say about a truthful sale?", a: "It is blessed when buyer and seller are truthful and make things clear." }
 
 paper:
   title: "Label two cards"
   text: |
-    Draw two cards. Write one idea from report 2079 on the first. Make up a tiny stall story for the second. Write Report or Example on top of each.
+    Draw two cards. Write one idea from report 2079 on the first. Make up a tiny stall story for the second. Write Meaning from report 2079 or Example on top of each.

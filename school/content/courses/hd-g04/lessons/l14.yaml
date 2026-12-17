@@ -20,10 +20,10 @@ steps:
     title: A friend's drawing
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-paint-box, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-paint-box, caption: "Paints, like ones used for a drawing." }
       - type: story
         text: |
-          In our story, Maya shows Noor a drawing. Noor likes the colours. She is not sure what the big shape is.
+          This story is made up. Maya shows Noor a drawing. Noor likes the colours. She is not sure what the big shape is.
 
           Maya asks, "Is it perfect?" Noor wants to be kind.
       - type: choice
@@ -41,6 +41,8 @@ steps:
     title: Read the verse
     minutes: 3
     blocks:
+      - type: text
+        text: "In plain words first: the verse asks believers to obey Allah and stand with truthful people."
       - type: source
         ref: "q:9:119"
         teach: |
@@ -53,7 +55,7 @@ steps:
         term: kind
       - type: figure
         asset: hd-g04-u4-two-circles
-        caption: "Look for the words that are both kind and true."
+        caption: "Read the middle: kind and true. Say it when it is safe and helpful."
       - type: example
         title: A worked example
         setup: "Noor wants words that are both kind and true."
@@ -105,21 +107,21 @@ steps:
     blocks:
       - type: story
         text: |
-          Omar tasted a friend's cake at the class table. He likes the fruit but finds it very sweet. She asks what he thinks.
+          This story is made up. A teacher plans a class snack. Omar tastes a friend's cake. He likes the fruit, but it is too sweet for him. She asks what he thinks.
       - type: choice
         id: transfer
         evidence: independent
         prompt: "Which answer is kind and true?"
         options:
-          - { id: good, text: "I like the fruit. It is very sweet for me.", correct: true, feedback: "Yes. Both parts are true, and it is said gently." }
-          - { id: flat, text: "It is perfect! I love how sweet it is!", feedback: "It sounds kind, but Omar finds it very sweet." }
+          - { id: good, text: "I like the fruit. It is too sweet for me.", correct: true, feedback: "Yes. Both parts are true, and it is said gently." }
+          - { id: flat, text: "It is perfect! It is just sweet enough for me.", feedback: "It sounds kind, but it is too sweet for Omar." }
           - { id: rude, text: "Nobody could eat that.", feedback: "It is not kind, and it says more than Omar knows." }
         unsure: "What is true for Omar? Which answer says it gently?"
         hint: "Pick the one that keeps both the liking and the truth."
         retry:
-          prompt: "A friend asks about a song she made. Lina likes the tune but missed some words. What should she say?"
+          prompt: "A friend reads her new poem aloud. Lina likes the start but missed some words. What should she say?"
           options:
-            - { id: good, text: "I like the tune. Could you say the words again?", correct: true, feedback: "Yes. It is true and kind." }
+            - { id: good, text: "I like the start. Could you read the end again?", correct: true, feedback: "Yes. It is true and kind." }
             - { id: fake, text: "I heard every word. It was great!", feedback: "Lina missed some words, so this is not true." }
             - { id: cold, text: "Your words are too hard to follow.", feedback: "This is not gentle. A kind question works better." }
 

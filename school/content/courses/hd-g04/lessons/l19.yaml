@@ -54,7 +54,9 @@ steps:
   title: Read the verses
   minutes: 3
   blocks:
-  - { type: figure, asset: hd-g04-pic-scales, caption: "A balance is used for weighing." }
+  - { type: figure, asset: hd-g04-pic-scales, caption: "A balance has two pans." }
+  - type: text
+    text: "In plain words first: give the full amount and weigh fairly. Do no harm."
   - type: source
     ref: q:17:35
     teach_heading: What it says
@@ -73,6 +75,7 @@ steps:
     term: balance
   - type: figure
     asset: hd-g04-u5-scoops
+    caption: Two measuring cups. Look at the marked line.
   - type: example
     title: A worked example
     setup: A pretend buyer asks for a full cup of beans.
@@ -88,16 +91,16 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: A scoop can be full or only partly full. A balance can be level or tipped by something extra. In both cases the buyer trusts the seller. Full measure means the buyer receives the whole amount. This matters each time, for a small sale or a large one.
+    text: A scoop can be full or only partly full. Before weighing, check that the two empty pans are level. In both cases the buyer trusts the seller. Full measure means the buyer receives the whole amount. This matters each time, for a small sale or a large one.
   - type: sort
     id: scoops
     evidence: guided
-    prompt: Which acts give full measure?
+    prompt: Which acts help give the right amount?
     categories:
     - id: full
-      label: Full measure
+      label: Helps give the right amount
     - id: short
-      label: Less than due
+      label: Makes the measure misleading
     items:
     - id: i1
       text: Filling the cup up to the line.
@@ -108,14 +111,14 @@ steps:
       category: short
       feedback: The buyer gets less than was asked.
     - id: i3
-      text: Putting a small stone on the pan so it looks heavier.
+      text: Putting a stone in the bean pan in place of some beans.
       category: short
-      feedback: The weighing is no longer true.
+      feedback: The stone counts as weight, so the buyer gets fewer beans.
     - id: i4
-      text: Checking the balance is level before weighing.
+      text: Checking that both empty pans are level first.
       category: full
-      feedback: A level balance helps the weight to be true.
-    hint: 'Ask: does the buyer get the whole amount?'
+      feedback: This helps. The amount must still be right too.
+    hint: 'Ask: does this help the buyer get the whole amount?'
 - id: own
   title: Somewhere new
   minutes: 2

@@ -41,18 +41,18 @@ steps:
       correct: true
       feedback: Yes. Passing on helps people who were not there.
     - id: guess
-      text: She could guess what was said.
-      feedback: A guess may not match what was said.
+      text: She could ask a friend who was also away.
+      feedback: That friend did not hear it either.
     - id: wait
-      text: She could not learn it at all.
-      feedback: There is a way. Think about the person who heard it.
+      text: She could read a poster about another talk.
+      feedback: Another talk may say different things.
     unsure: Who heard the talk?
     hint: Think about how words can travel from one person to another.
 - id: read
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-library-shelf, caption: "Books on a shelf. Many reports are kept in books." }
   - type: source
     ref: h:bukhari-67
     teach_heading: What it says
@@ -66,7 +66,7 @@ steps:
     asset: hd-g04-u1-pass-on
     caption: 'A teaching picture: how a teaching can reach us.'
   - type: text
-    text: Reports tell us about the Sunnah. Many are kept in books. One book is called Sahih al-Bukhari.
+    text: Reports tell us about the Sunnah. Many are kept in books. One trusted book of reports is Sahih al-Bukhari. Just finding a saying is not enough.
   - type: example
     title: A made-up example
     setup: This story is made up. A student has a new report to share.
@@ -96,8 +96,8 @@ steps:
       text: To collect any old saying people like.
       feedback: A report is not just any saying. It tells about what he said or did.
     - id: game
-      text: To test who has the best memory.
-      feedback: Remembering helps, but the report asks people to tell those away.
+      text: To answer every question about your own life.
+      feedback: A report is not a personal answer. Ask a trusted adult about your own questions.
     unsure: What did he ask those present to do?
     hint: Think about who the message was meant to reach.
 - id: new
@@ -110,9 +110,9 @@ steps:
     prompt: 'A made-up story: Adam finds an old saying on a mug. Is it part of the Sunnah?'
     options:
     - id: check
-      text: We cannot tell. He needs a report that says Prophet Muhammad taught it.
+      text: We cannot tell yet. He needs a report from a trusted collection.
       correct: true
-      feedback: Yes. A saying needs a source before we call it Sunnah.
+      feedback: Yes. A saying needs a trusted report before we call it Sunnah.
     - id: old
       text: Yes, because the saying is very old.
       feedback: Old does not mean Sunnah. Ask who said or did it.
@@ -129,8 +129,8 @@ steps:
         correct: true
         feedback: Yes. The mug does not show a report.
       - id: mug
-        text: A mug cannot hold any true words.
-        feedback: A mug can show true words. The question is where they came from.
+        text: The words are not written in old-fashioned language.
+        feedback: The style of the words does not show where they came from.
       - id: many
         text: Lots of people own the mug.
         feedback: Many owners do not make a saying a report.

@@ -30,26 +30,28 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "Neighbours can share news and food." }
+  - type: text
+    text: "From lesson 9: a card shows collection, number, narrator and meaning."
   - type: story
-    text: Maya has a card about two neighbours. She wants to explain it to her grandmother.
+    text: This story is made up. Maya has a card about two neighbours. She wants to explain it to her grandmother.
   - type: choice
     id: guess
     evidence: predict
-    prompt: What should Maya say first?
+    prompt: What should Maya say near the start?
     options:
-    - id: who
-      text: Who told the report.
+    - id: where
+      text: The collection and number of the report.
       correct: true
-      feedback: Good. The narrator helps the listener follow.
+      feedback: Good. Then the listener knows where to look.
     - id: mine
       text: Her own example, with no label.
       feedback: The listener may mix it up with the report.
-    - id: colour
-      text: What colour her card is.
-      feedback: The colour does not tell about the report.
-    unsure: What does a listener need to know first?
-    hint: Who told this?
+    - id: meaning
+      text: Only the meaning, with no source.
+      feedback: The listener could not find the report.
+    unsure: What does a listener need to check the report?
+    hint: Ask how her grandmother could find the report.
 - id: read
   title: Read the report
   minutes: 4
@@ -76,14 +78,14 @@ steps:
     title: A worked card
     setup: 'Maya''s card has four lines:'
     moves:
+    - label: Source
+      text: Sahih al-Bukhari, number 89.
     - label: Narrator
       text: Umar ibn al-Khattab.
     - label: Meaning
       text: Two neighbours took turns and shared the news.
     - label: My example
       text: 'My example: Two friends take turns to share lesson notes.'
-    - label: Source
-      text: Sahih al-Bukhari, number 89.
 - id: try
   title: Put the talk in order
   minutes: 2

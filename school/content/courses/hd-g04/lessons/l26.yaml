@@ -16,7 +16,7 @@ review:
 terms:
 - id: charity
   term: charity
-  plain: a kind gift that helps others
+  plain: a gift or a good deed that helps others
 - id: reason
   term: reason
   plain: what shows why something is so
@@ -24,6 +24,7 @@ terms:
   term: report
   plain: a telling of something Prophet Muhammad said or did
 sources:
+- h:bukhari-2320
 - h:bukhari-6012
 steps:
 - id: open
@@ -32,7 +33,7 @@ steps:
   blocks:
   - { type: figure, asset: hd-g04-pic-bird-bean, caption: "Someone has planted, and a bird has come." }
   - type: story
-    text: Mira plants beans by a wall. Next week, a small bird eats a bean. Mira looks sad. Her uncle says the bean was not wasted.
+    text: Mira is a Muslim. She plants beans by a wall. Weeks later, beans grow, and a small bird pecks one. Mira looks sad. Her uncle says the bean was not wasted.
   - type: choice
     id: guess
     evidence: predict
@@ -55,9 +56,13 @@ steps:
   minutes: 4
   blocks:
   - type: source
+    ref: h:bukhari-2320
+    teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says this. A Muslim plants a tree or sows a crop. A bird, a person or an animal eats from it. It counts as charity for the planter.
+    applies: This report names a bird, so it helps Mira.
+  - type: source
     ref: h:bukhari-6012
-    teach: A report in Sahih al-Bukhari (number 6012), narrated by Anas ibn Malik, says this. A Muslim plants a plant. A person or an animal eats from it. It counts as charity for the planter.
-    applies: A bird is a kind of animal, so this report helps Mira. Another report, number 2320, names birds too.
+    teach: Report 6012 also tells of a Muslim's plant. A person or an animal eats from it.
+    applies: It does not name a bird, so we use report 2320 for Mira.
   - type: gloss
     term: report
   - type: gloss
@@ -68,7 +73,7 @@ steps:
     text: |-
       A reason answers the word why. A good reason points to where an idea comes from. Saying a thing loudly does not make it a reason. Saying a report's number helps a friend find it.
 
-      This report does not ask the planter to watch the eater. It does not ask for a thank you. It speaks of what is planted and who eats from it.
+      This report does not ask the planter to watch the eater. It does not ask for a thank you. It does not let anyone take from a plant without asking.
   - type: figure
     asset: hd-g04-u7-reason-chain
     caption: A teaching diagram. The report gives the last step.
@@ -79,9 +84,9 @@ steps:
     - label: Weak reason
       text: Because birds are nice. This does not show it.
     - label: Strong reason
-      text: A report says eating from a planted plant counts as charity.
+      text: A report says eating from a Muslim's plant counts as charity.
     - label: Name the report
-      text: It is in Sahih al-Bukhari, narrated by Anas ibn Malik.
+      text: It is in Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik.
 - id: try
   title: Pick the reason
   minutes: 2
@@ -138,7 +143,7 @@ steps:
         text: Leaves do not matter as much as fruit.
         feedback: The report does not rank leaves and fruit.
     retry:
-      prompt: 'A made-up story: Hana grows wheat. A man eats some. What can you say?'
+      prompt: 'A made-up story: Hana, a Muslim, grows wheat. A man eats some. What can you say?'
       options:
       - id: 'yes'
         text: A person eating from a Muslim's plant counts as charity.
@@ -148,14 +153,14 @@ steps:
         text: It counts only for animals.
         feedback: The report names a person too.
       - id: maybe
-        text: It counts only if the man asks first.
-        feedback: The report says nothing about asking.
+        text: It counts only if Hana hands him the wheat.
+        feedback: The report does not ask the planter to hand food over.
 recall:
 - id: hd-g04.u7.l26.r1
   q: Name a reason why a bird eating a bean can count as charity.
   a: A report says eating from a Muslim's plant counts as charity.
 - id: hd-g04.u7.l26.r2
-  q: Who narrated the report numbered 6012?
+  q: Who narrated the report numbered 2320?
   a: Anas ibn Malik.
 paper:
   title: A reason card

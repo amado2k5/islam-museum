@@ -30,9 +30,9 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-class-plant, caption: "A young plant needs care." }
   - type: story
-    text: A class has a pot with a new seed. Everyone wants to water it at once. The soil is already wet.
+    text: A teacher picks a young bean plant for the class. Its pot has holes underneath. Everyone wants to water it at once. The soil is already wet.
   - type: choice
     id: guess
     evidence: predict
@@ -44,10 +44,10 @@ steps:
       feedback: Good. A check comes before pouring.
     - id: pour
       text: Pour lots of water so it cannot go dry.
-      feedback: Too much water can harm a seed. Think again.
+      feedback: Too much water can harm a young plant. Think again.
     - id: hide
       text: Put the pot in a closed cupboard.
-      feedback: A plant needs light to grow well.
+      feedback: This young bean plant needs light to grow well.
     unsure: What would you want to know before you pour?
     hint: Think about wet soil.
 - id: read
@@ -73,15 +73,15 @@ steps:
     asset: hd-g04-u7-care-routine
     caption: A teaching diagram of plant care. It is not from the report.
   - type: text
-    text: Many young plants need light, some water and time. Different plants need different amounts. An adult can help you find out.
+    text: This plan is for a young bean plant. Other plants and seeds may need other care. An adult picks safe soil and finds out. Do not eat seeds or soil. Wash your hands after.
   - type: example
     title: A worked example
-    setup: 'A made-up routine for a bean in a pot:'
+    setup: 'A made-up routine for a young bean plant:'
     moves:
     - label: Look
-      text: Check the soil with a finger.
+      text: With an adult, feel just under the top of the soil.
     - label: Water
-      text: If the top is dry, add a little water.
+      text: If it is dry there, add a little water.
     - label: Light
       text: Keep the pot where light can reach it.
     - label: Look again

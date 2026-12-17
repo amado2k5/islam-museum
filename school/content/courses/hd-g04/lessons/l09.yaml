@@ -14,7 +14,7 @@ terms:
   - { id: card, term: "report card", plain: "a short card that helps you find and understand one report" }
   - { id: collection, term: "collection", plain: "a book where someone gathered many reports" }
   - { id: narrator, term: "narrator", plain: "the person who told what was said or done" }
-sources: ["h:bukhari-6094"]
+sources: ["h:bukhari-6094-g04"]
 
 steps:
   - id: open
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          In our story, Hana finds a card in the class box. It has four lines. Three lines have names or numbers. One line has a short idea.
+          This story is made up. Hana finds a card in the class box. It has four lines. Three lines have names or numbers. One line has a short idea.
 
           Hana wonders what each line is for.
       - type: choice
@@ -41,9 +41,9 @@ steps:
     title: Read the card
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-library-shelf, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-library-shelf, caption: "Books on a shelf. A collection is a book of reports." }
       - type: source
-        ref: "h:bukhari-6094"
+        ref: "h:bukhari-6094-g04"
         teach: |
           A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. A person who keeps telling the truth becomes truthful. The report also warns against lying.
         applies: |

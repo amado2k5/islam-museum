@@ -3,7 +3,7 @@ number: 6
 slug: unit-6
 title: The thirsty dog
 question: What did a man do for a thirsty dog?
-intro: A thirsty man meets a thirsty dog. In this unit you tell what happened, ask why, and choose a safe way to be kind.
+intro: A thirsty man meets a thirsty dog. In this unit you tell what happened, ask why, and choose a safe way to be kind. Never climb into or lean over a well.
 lessons:
 - hd-g04.u6.l21
 - hd-g04.u6.l22
@@ -14,12 +14,12 @@ repair: We copy the kindness, safely and with an adult.
 summary_points:
 - In the report, a thirsty man drank and then gave water to a thirsty dog.
 - He knew what thirst was like, and he saw the dog had it too.
-- Prophet Muhammad said there is reward for every living creature.
+- Prophet Muhammad said there is reward for helping every living creature.
 - We copy the kindness safely, with a grown-up's help.
 key_visual: hd-g04-u6-well
 handout:
   title: Four frames
-  task: 'Fold a sheet into four frames. Draw the well story in order. Draw things only: a well, water, a bowl. Do not draw any person.'
+  task: 'Fold a sheet into four frames. Draw the well story in order. Use simple signs, such as a drop of water and a well. Words are fine too. Do not draw any person.'
   needs: Paper and a pencil.
 investigation:
   id: hd-g04.u6.inv
@@ -31,34 +31,37 @@ investigation:
     title: Choose the frames
     minutes: 6
     blocks:
+    - type: safety
+      title: Stay safe
+      text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
     - type: story
-      text: You have four empty frames. Each frame will hold things from the story.
+      text: You have four empty frames. Use our own simple signs. The report's events go in your words.
     - type: order
       id: frames
       evidence: guided
       prompt: Put the frame ideas in order.
       items:
       - id: sun
-        text: A warm path, to show thirst.
+        text: 'Sign for the man: thirsty.'
       - id: well
-        text: A well with cool water.
+        text: 'Sign for the well: the man drinks.'
       - id: pant
-        text: An empty bowl, to show the thirsty dog.
+        text: 'Sign or word for the dog: thirsty.'
       - id: full
-        text: The bowl filled with water.
+        text: 'Sign for water: the man gives the dog a drink.'
       orders:
       - - sun
         - well
         - pant
         - full
-      why: Thirst comes first, then the drink from the well. Then the dog needs water, and the bowl is filled.
+      why: Thirst comes first, then the drink from the well. Then the man sees the thirsty dog and gives it water.
       hint: Think about who was thirsty first.
   - id: draw
     title: Draw and tell
     minutes: 10
     blocks:
     - type: text
-      text: Draw your four frames on paper. Add one short line under each. Keep to what the report says.
+      text: Make your four frames on paper. Add one short line under each. Your signs are not in the report. Keep your lines to what it says.
     - type: teachback
       id: retell
       prompt: Point to each frame and tell what happened.
@@ -125,11 +128,11 @@ checks:
       prompt: Read the report. What did Prophet Muhammad say?
       options:
       - id: every
-        text: There is reward for every living creature.
+        text: There is reward for helping every living creature.
         correct: true
         feedback: Yes. The report gives this answer.
       - id: dogs
-        text: Only dogs bring reward.
+        text: Only helping dogs brings reward.
         feedback: The report speaks more widely.
       - id: must
         text: Every home should keep a dog.
@@ -249,7 +252,7 @@ checks:
         feedback: Yes.
       - id: hold
         text: Hold it in your bare hands for a long time.
-        feedback: Animals may be scared or prickly. Ask first.
+        feedback: Do not hold wild animals. Tell a grown-up.
       - id: poke
         text: Poke it with a stick to see if it moves.
         feedback: Poking is not kind.

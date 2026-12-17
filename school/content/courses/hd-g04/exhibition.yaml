@@ -4,13 +4,13 @@ minutes: 30
 intro: This is the last piece of the course. You make one report card about a teaching and your own example. Nobody collects your work.
 steps:
 - title: Choose a report
-  text: Pick one source card. About 5 minutes.
+  text: Pick one source card. A place or a new case is extra help if you like. About 5 minutes.
 - title: Write the card
   text: Write the collection, the number, the narrator and the meaning in your own words. About 15 minutes.
 - title: Add your example
-  text: Write one example and label it my example. About 5 minutes.
+  text: Write or draw one example and label it my example. You may tell it aloud. About 5 minutes.
 - title: Check and keep
-  text: Compare with the two model cards. Fix one sentence that says more than the report. Keep the card. About 5 minutes.
+  text: Compare with the two model cards. If a sentence says more than the report, fix it. If not, say why it matches. About 5 minutes.
 cards:
   sources:
   - id: src-learn
@@ -19,24 +19,24 @@ cards:
     prompt: What did Prophet Muhammad tell the young men to do?
   - id: src-truth
     label: Truth and goodness
-    ref: h:bukhari-6094
+    ref: h:bukhari-6094-g04
     prompt: What does truthfulness lead to?
   - id: src-grain
-    label: The wet grain
-    ref: h:muslim-102
-    prompt: Where should the wet grain be?
+    label: The wet heap
+    ref: h:muslim-102-g04
+    prompt: Where did he ask why the wet food was not placed?
   - id: src-dog
     label: The thirsty dog
-    ref: h:bukhari-2363
+    ref: h:bukhari-2363-g04
     prompt: What did the man do for the dog?
   - id: src-tree
     label: A planted tree
     ref: h:bukhari-2320
-    prompt: Who may eat from what is planted?
+    prompt: When a Muslim plants, which eaters does the report name?
   places:
   - id: pl-stall
     label: A market stall
-    prompt: A table with bowls of grain.
+    prompt: A table with bowls of food.
     caution: The stall is a place. The teaching is about honesty.
   - id: pl-well
     label: A well
@@ -55,23 +55,23 @@ cards:
     prompt: A pupil lends a book with a torn page.
   - id: case-bird
     label: A thirsty bird
-    prompt: A bird is near an empty bowl on a hot day.
+    prompt: A bird is near an empty bowl on a hot day. Ask a grown-up to help.
   - id: case-plan
     label: A seed pot
     prompt: A class plants seeds and must share the care.
 example:
   theme: Honest at the stall
-  source: A report in Sahih Muslim says Prophet Muhammad asked for the wet grain to be on top.
+  source: 'Sahih Muslim, number 102, narrated by Abu Hurayrah. Prophet Muhammad asked why wet food was not on top, where people could see it.'
   place: A stall with two bowls.
   case: A seller shows the dent in a box.
-  link: How can people see what is true?
+  link: In both, the buyer can see the fault.
 models:
 - level: clear
-  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas. Meaning: planting that others eat from is counted as charity. My example: I plant a herb and share it.'
-  comment: Clear. The report is retold and the example is labelled.
+  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik. Meaning: a Muslim plants, and a person, bird or animal eats from it. This counts as charity. My made-up example: a Muslim gardener plants mint. A neighbour eats some.'
+  comment: Clear. It names the report and keeps both parts, the planting and the eating.
 - level: strong
-  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik. Meaning: a planted tree that a bird, person or animal eats from is counted as charity. My example, not part of the report: I water a plant with my aunt so bees can visit.'
-  comment: Strong. It keeps the report and the example apart.
+  label: 'Report: Sahih al-Bukhari, number 2320, narrated by Anas ibn Malik. Meaning: a Muslim plants. A person, bird or animal eats from it. This counts as charity. My made-up example, not from the report: a Muslim girl plants a bean. A bird eats from it. It fits because a creature ate from what she planted.'
+  comment: Strong. It keeps the report and the example apart, and says why the example fits.
 rubric:
 - criterion: The report
   look: My card has no collection or number.
@@ -87,7 +87,7 @@ rubric:
   strong: I say why it fits.
 - criterion: Checking
   look: I changed nothing.
-  clear: I fixed one sentence.
+  clear: I fixed a sentence, or checked that each one matches.
   strong: I can say why.
 paper: Fold a sheet in two. Write the report card on one side. Write your example on the other.
 updated: '2026-12-16'

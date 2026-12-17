@@ -8,6 +8,7 @@ outcome:
   id: hd-g04.u5.o1
   can: say why the wet part of the food should be on top, where buyers can see it
 minutes: 10
+adult_note: "The report's warning against cheating is strong. The lesson does not say that a child who cheated has left Islam. The card tells only part of the wording."
 updated: '2026-12-16'
 review:
   status: draft
@@ -24,7 +25,7 @@ terms:
   term: cheat
   plain: to trick someone so that they lose out
 sources:
-- h:muslim-102
+- h:muslim-102-g04
 steps:
 - id: open
   title: Open the case
@@ -55,10 +56,10 @@ steps:
   blocks:
   - { type: figure, asset: hd-g04-pic-grain-heap, caption: "A heap shows only its top." }
   - type: source
-    ref: h:muslim-102
+    ref: h:muslim-102-g04
     teach_heading: What it says
     teach: A report in Sahih Muslim (number 102) is narrated by Abu Hurayrah. It tells of a heap of food. Prophet Muhammad put his hand into it and found it wet underneath. The seller said rain had reached it.
-    applies: Prophet Muhammad asked why the wet part was not on top, where people could see it. He said that cheating is not his way.
+    applies: Prophet Muhammad asked why the wet part was not on top, where people could see it. He strongly warned against cheating. Cheating is not his teaching.
   - type: gloss
     term: seller
   - type: gloss
@@ -68,7 +69,7 @@ steps:
   - type: figure
     asset: hd-g04-u5-heap
   - type: text
-    text: The rain was not the seller's trick. The problem was where the wet part lay. Hidden underneath, it could fool a buyer. On top, a buyer could see it and decide.
+    text: The rain was not the seller's trick. The problem was where the wet part lay. Hidden underneath, it could fool a buyer. On top, a buyer could see it and decide. The lesson is not to hide a problem. If food might be spoiled, a grown-up decides if it is safe. Do not taste it or sell it.
   - type: example
     title: A worked example
     setup: A pretend seller has bread from yesterday next to fresh bread.

@@ -41,23 +41,23 @@ steps:
       correct: true
       feedback: Yes. Telling can help the cousin learn. Keep this in mind.
     - id: keep
-      text: Keep it to herself for ever.
-      feedback: Then her cousin cannot learn from it.
+      text: Say nothing, because her cousin was not there.
+      feedback: Being away does not stop her cousin learning.
     - id: change
-      text: Change it to make it more fun.
-      feedback: Changing it would not give her cousin the real teaching.
+      text: Tell it, and fill gaps with her own ideas.
+      feedback: Added ideas are not what was said.
     unsure: Who did not hear it?
     hint: Think about what helps the cousin.
 - id: read
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-travel-bag, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-travel-bag, caption: "Someone who is away misses a talk. A picture of today." }
   - type: source
     ref: h:bukhari-67
     teach_heading: What it says
     teach: A report in Sahih al-Bukhari (number 67), narrated by Abu Bakrah, says this. In a speech, Prophet Muhammad asked those present to tell those who were away. He said an absent person may understand it better than one who heard it.
-    applies: So telling others is worth doing. Tell it carefully and name the source.
+    applies: He said this to people at that speech. Today many Muslims share good teaching with care and name the source.
   - type: gloss
     term: present
   - type: gloss
@@ -66,7 +66,7 @@ steps:
     asset: hd-g04-u2-pass-further
     caption: 'A teaching picture: from the present to the absent.'
   - type: text
-    text: A new listener may think about it well. So the first listener should not keep it shut away.
+    text: A new listener may think about it well. You can share with someone who would like to hear. A grown-up can help.
   - type: example
     title: A made-up example
     setup: This story is made up. Ali hears a report in class.
@@ -86,14 +86,14 @@ steps:
   - type: choice
     id: listener
     evidence: guided
-    prompt: Which listener does what report 67 asks?
+    prompt: Which person acts in the way report 67 asks?
     options:
     - id: pass
-      text: One who tells an absent person the teaching.
+      text: One who carefully tells an absent person the teaching.
       correct: true
       feedback: Yes. That passes it on.
     - id: hold
-      text: One who keeps it secret.
+      text: One who says, "You had to be there."
       feedback: The report asks people to tell those who were away.
     - id: add
       text: One who adds new parts while telling.
@@ -110,27 +110,27 @@ steps:
     prompt: 'A made-up story: Ben thinks, "My brother was away, so it is not for him." What do you say?'
     options:
     - id: for
-      text: Tell him. Report 67 asks those present to tell those absent.
+      text: Share it carefully if he would like to hear, or ask a grown-up to help.
       correct: true
-      feedback: Yes. Being away is why someone needs to hear it.
+      feedback: Yes. Being away does not mean he cannot understand.
     - id: not
-      text: You are right. Only those there should know.
-      feedback: The report asks for the opposite.
+      text: Do not share it even if he asks, because he was not there.
+      feedback: The report speaks of passing teaching to those away.
     - id: late
-      text: Wait until he asks, and do not mention it.
-      feedback: The report asks those present to tell it.
+      text: Tell him at once, adding ideas so he likes it.
+      feedback: Added ideas change the teaching. Choose a good moment too.
     unsure: Who did the report want to reach?
     hint: Look at the word "absent" in the lesson.
     reason:
-      prompt: Why should Ben tell him?
+      prompt: Why can it be for Ben's brother too?
       options:
       - id: better
         text: An absent person may understand it better than one who heard it.
         correct: true
         feedback: Yes. That reason is in the report.
       - id: proud
-        text: Ben will look clever.
-        feedback: Looking clever is not the reason the report gives.
+        text: Everyone must repeat every talk all day.
+        feedback: The report does not say that. It speaks of one speech.
       - id: forget
         text: Ben will forget it unless he tells it.
         feedback: That may happen, but the report gives another reason.
@@ -145,8 +145,8 @@ steps:
         text: Skip it, since new people cannot understand.
         feedback: The report says an absent person may understand it better.
       - id: brag
-        text: Tell only the part that makes Zara look clever.
-        feedback: Pass on the teaching as it is.
+        text: Tell it, but swap hard parts for your own ideas.
+        feedback: Pass on the teaching as it is. Ask a grown-up about hard parts.
 recall:
 - id: hd-g04.u2.l8.r1
   q: What did Prophet Muhammad ask those present to do?
@@ -156,4 +156,4 @@ recall:
   a: An absent person may understand it better than one who heard it.
 paper:
   title: Pass it on note
-  text: Fold a sheet into a small letter. Write "report 67" and tell its meaning in two short sentences. Label it "my words".
+  text: Fold a sheet into a small letter. Write "Sahih al-Bukhari, 67" and tell its meaning in two short sentences. Label it "my words".

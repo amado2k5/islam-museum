@@ -34,7 +34,7 @@ steps:
 
       His teacher smiles and says, "Let us look for clues."
   - type: text
-    text: Sami wants to know more before he decides. He picks up a pencil. He will sort what he finds into two piles.
+    text: Sami will sort what he finds into two piles.
   - type: choice
     id: predict
     evidence: predict
@@ -51,19 +51,26 @@ steps:
       text: The name of one big book.
       feedback: Books can hold reports about the Sunnah. The word means something else.
     unsure: That is fine. Keep the question in your mind as you read.
-    hint: Think about whose words and actions the card could mean.
+    hint: Ask who has to say or do something for it to count.
 - id: read
   title: Read the clues
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A notebook, like one you could use for two piles: said and did." }
   - type: source
     ref: h:bukhari-631
     teach_heading: What it says
     teach: A report in Sahih al-Bukhari (number 631), narrated by Malik ibn al-Huwayrith, says this. Some young men stayed with Prophet Muhammad for twenty days. He was kind to them. He sent them home to teach their families. He told them to pray as they had seen him pray.
     applies: This report shows words he said and things he did. It does not tell us everything about him.
+  - type: text
+    text: In this course we study what he taught and what he did. Reports can also tell what he approved of. We use reports from trusted collections.
   - type: gloss
     term: report
+  - type: text
+    text: |-
+      In plain words first: the verse calls the messenger of Allah a good example. The Last Day is when Allah brings people back and judges fairly.
+
+      The English under the verse is old. "Looketh unto" means "looks to".
   - type: source
     ref: q:33:21
     teach_heading: What it says
@@ -87,7 +94,7 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: Clues can be of two kinds. Some are words someone spoke. Others are things someone did. A report can hold both. Sami reads each line and asks which kind it is. He does not add a line of his own.
+    text: Clues can be of two kinds. Some are words someone spoke. Others are things someone did. Speaking is something we do too. Here, "did" means actions besides the words. A report can hold both.
   - type: sort
     id: sorting
     evidence: guided
@@ -132,8 +139,8 @@ steps:
       text: The gardener says, "Water the roots."
       feedback: These are spoken words. They belong with "said".
     - id: think
-      text: The child thinks watering is fun.
-      feedback: That is a thought. The question asks what the gardener did.
+      text: The child holds the can and watches.
+      feedback: That is what the child does. The question asks about the gardener.
     unsure: Picture the garden. What could you watch without any sound?
     hint: Turn off the sound in your mind. What is still happening?
     reason:
@@ -146,9 +153,9 @@ steps:
       - id: words
         text: It is something the gardener says.
         feedback: Spoken words belong with "said", not "did".
-      - id: old
-        text: It is an old habit.
-        feedback: We do not know how old it is. Age does not make something an action.
+      - id: teach
+        text: It teaches the child something.
+        feedback: Words can teach too. Teaching alone does not make it an action.
     retry:
       prompt: 'A new made-up story: a baker says, "Wash your hands," and then kneads the dough. What did the baker do?'
       options:
@@ -159,9 +166,9 @@ steps:
       - id: wash
         text: Said, "Wash your hands."
         feedback: These are words the baker said. The question asks for an action.
-      - id: bread
-        text: Liked warm bread.
-        feedback: The story does not say what the baker liked.
+      - id: explain
+        text: Explained why clean hands matter.
+        feedback: Explaining uses words, and the story does not say the baker did it.
 recall:
 - id: hd-g04.u1.l1.r1
   q: What does Sunnah mean?

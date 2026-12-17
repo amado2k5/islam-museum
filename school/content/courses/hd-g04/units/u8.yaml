@@ -14,7 +14,7 @@ repair: Say my example before your own story.
 summary_points:
 - A report has its own meaning. Added stories are not part of it.
 - Put the words My example before your own story.
-- Check a claim against the report. Some claims are not said.
+- Check a claim against the part you read. Some claims are not said there.
 - A report card names the source, narrator, meaning and your example.
 key_visual: hd-g04-u8-report-card
 handout:
@@ -45,7 +45,7 @@ investigation:
       prompt: Which lines are from the report?
       categories:
       - id: report
-        label: From the report
+        label: Meaning from the report (our words)
       - id: mine
         label: My example
       items:
@@ -83,7 +83,7 @@ checks:
       kind: recall
       rationale: Recall of the reward line in report 2363, lesson 29.
       type: choice
-      prompt: In report 2363, Prophet Muhammad said there is reward for whom?
+      prompt: In report 2363, Prophet Muhammad said there is reward for helping whom?
       options:
       - id: every
         text: Every living creature.
@@ -120,20 +120,20 @@ checks:
       goal: hd-g04.u8.o3
       kind: source
       rationale: Source check of claims against report 6094, lesson 31.
-      show: h:bukhari-6094
+      show: h:bukhari-6094-g04
       type: choice
-      prompt: Which claim is in this report?
+      prompt: Which claim does the shown report make?
       options:
       - id: good
         text: Truthfulness leads to goodness.
         correct: true
         feedback: Yes. The report says this.
-      - id: rich
-        text: Truthfulness makes a person rich.
-        feedback: The report does not speak of riches.
-      - id: loud
-        text: A truthful person speaks loudly.
-        feedback: The report does not speak of how loud someone talks.
+      - id: once
+        text: Telling the truth once makes a person truthful.
+        feedback: The report speaks of a person who keeps telling the truth.
+      - id: trouble
+        text: A truthful person never gets into trouble.
+        feedback: The shown report does not say this.
       unsure: Read the shown report slowly.
       hint: Can you find the words in the report?
     - id: hd-g04.u8.ca.4
@@ -144,7 +144,7 @@ checks:
       prompt: Sort each line of a made-up card.
       categories:
       - id: report
-        label: From the report
+        label: Meaning from the report (our words)
       - id: mine
         label: My example
       items:
@@ -211,7 +211,7 @@ checks:
       prompt: A claim is marked Not said. What does that mean?
       options:
       - id: silent
-        text: This report does not tell us that.
+        text: The part we read does not tell us that.
         correct: true
         feedback: Yes. It does not show the claim is true or false.
       - id: 'false'

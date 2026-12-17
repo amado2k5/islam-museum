@@ -14,7 +14,7 @@ terms:
   - { id: habit, term: "habit", plain: "something you keep doing again and again" }
   - { id: truthful, term: "truthful", plain: "telling what is true" }
   - { id: goodness, term: "goodness", plain: "doing what is good" }
-sources: ["h:bukhari-6094"]
+sources: ["h:bukhari-6094-g04"]
 
 steps:
   - id: open
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          In our story, Aya finds a book on a library chair. She tells the helper it is not hers. The helper smiles.
+          This story is made up. Aya finds a book on a library chair. She tells the helper it is not hers. The helper smiles.
 
           Aya keeps doing this kind of thing, again and again.
       - type: choice
@@ -32,7 +32,7 @@ steps:
         prompt: "What might grow if Aya keeps telling the truth?"
         options:
           - { id: truth, text: "She becomes a truthful person.", correct: true, feedback: "Yes. Keeping on is what builds a habit." }
-          - { id: tall, text: "She grows taller.", feedback: "Telling the truth does not change your height." }
+          - { id: tall, text: "She will never need to try again.", feedback: "The report speaks of a person who keeps telling the truth." }
           - { id: none, text: "Nothing changes at all.", feedback: "Habits grow with practice. Think again about keeping on." }
         unsure: "Think about something you practise again and again. What happens to it?"
         hint: "Practising often changes what a person is like."
@@ -41,9 +41,9 @@ steps:
     title: Read the chain
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "Steps, one then the next. Never try this near water." }
       - type: source
-        ref: "h:bukhari-6094"
+        ref: "h:bukhari-6094-g04"
         teach: |
           A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. It says a person who keeps telling the truth becomes truthful. The report also warns against lying.
         applies: |
@@ -72,7 +72,7 @@ steps:
 
           A habit needs time. One true sentence is a start. Another one tomorrow adds to it.
 
-          Aya does not need to be perfect. She keeps trying to tell what is true.
+          Aya does not need to be perfect. A mistake is not a label. You can put things right and try again.
 
   - id: try
     title: Link the chain

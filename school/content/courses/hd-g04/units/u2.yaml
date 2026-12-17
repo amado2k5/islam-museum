@@ -10,16 +10,16 @@ lessons:
 - hd-g04.u2.l7
 - hd-g04.u2.l8
 likely_error: The narrator wrote the book.
-repair: The narrator told the report. A collector, such as al-Bukhari, gathered it into a book later.
+repair: The narrator told the report. Others passed it on. A collector, such as al-Bukhari, gathered it later.
 summary_points:
 - The narrator is the person who tells the report.
 - A collection is a book of gathered reports, such as Sahih al-Bukhari.
-- A number helps you find a report in its collection.
+- A number helps you find a report. Different printings may number differently.
 - Report 67 asks those present to tell those who were away.
 key_visual: hd-g04-u2-two-jobs
 handout:
   title: My report card
-  task: Draw a card with lines for collection, number, narrator and meaning. Fill it in for report 67. Write the meaning in your own words.
+  task: Draw a card with lines for collection, number, narrator and meaning. Fill it in for Sahih al-Bukhari, number 67. Write the meaning in your own words.
   needs: Paper and a pencil.
 investigation:
   id: hd-g04.u2.inv
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: A museum card has four blank lines. It is waiting for report number 89.
+      text: This story is made up. A museum card has four blank lines, waiting for report number 89.
     - type: source
       ref: h:bukhari-89
       teach_heading: What it says
@@ -126,7 +126,7 @@ checks:
       goal: hd-g04.u2.o2
       kind: source
       rationale: Matching labels to a report, from lesson 6.
-      show: h:bukhari-1
+      show: h:bukhari-1-g04
       type: choice
       prompt: Look at this report. Who is its narrator?
       options:
@@ -154,11 +154,11 @@ checks:
         correct: true
         feedback: Yes. Then the other friend takes a turn.
       - id: b
-        text: Mo goes again and tells no one.
-        feedback: The turns are for sharing news.
+        text: Mo waits until both friends can go together.
+        feedback: Taking turns means one goes at a time.
       - id: c
-        text: His friend guesses what Mo heard.
-        feedback: Guessing is not being told the news.
+        text: His friend tells Mo the news, though he stayed home.
+        feedback: Mo went, so Mo brings the news back.
       unsure: What does Umar do after his visit?
       hint: Think about what comes back with him.
     - id: hd-g04.u2.ca.5
@@ -266,17 +266,17 @@ checks:
       kind: apply
       rationale: Transfer of the narrator and collector jobs to a made-up book.
       type: choice
-      prompt: A made-up book gathers songs that many people sang. Who is like the narrator?
+      prompt: A made-up book gathers poems that many people said aloud. Who is like the narrator?
       options:
       - id: a
-        text: A person who passed on one song.
+        text: A person who passed on one poem.
         correct: true
         feedback: Yes. They told it, like a narrator.
       - id: b
-        text: The person who put all the songs in the book.
+        text: The person who put all the poems in the book.
         feedback: That is like the collector.
       - id: c
-        text: The page number of a song.
+        text: The page number of a poem.
         feedback: A number only helps you find it.
       unsure: Which person tells, and which person gathers?
       hint: Look for the teller, not the gatherer.

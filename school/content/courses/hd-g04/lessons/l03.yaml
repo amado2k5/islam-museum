@@ -41,18 +41,23 @@ steps:
       correct: true
       feedback: Yes. A good example shows the way. Keep this idea as you read.
     - id: loud
-      text: The gardener speaks in the loudest voice.
-      feedback: A loud voice does not show how to plant.
+      text: The gardener is older than the children.
+      feedback: Age alone does not show how to plant.
     - id: new
-      text: Anything new is always better than guessing.
-      feedback: New is not the same as good. What helps a learner most?
+      text: Copying anyone is better than thinking.
+      feedback: Not everyone shows a good way. What makes this gardener helpful?
     unsure: What makes someone worth watching when you learn?
     hint: 'Think about what the children need: a way to plant.'
 - id: read
   title: Read the verse
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-lamp-path, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-lamp-path, caption: "A lamp helps us see a path, as a good example helps us. A picture idea only." }
+  - type: text
+    text: |-
+      In plain words first: the verse calls the messenger of Allah a good example. The Last Day is when Allah brings people back and judges fairly.
+
+      The English under the verse is old. "Looketh unto" means "looks to". "Ye" means "you".
   - type: source
     ref: q:33:21
     teach_heading: What it says
@@ -114,13 +119,13 @@ steps:
       correct: true
       feedback: Yes. This is the reason from the verse.
     - id: many
-      text: Many sayings say kindness is nice.
-      feedback: Old sayings are not the verse. Ask what the Qur'an calls him.
+      text: Kindness is a good idea, so people like to learn it.
+      feedback: This may be true. It does not say why they learn from him.
     - id: all
-      text: Because he did everything people do.
-      feedback: The verse does not say this.
+      text: The verse lists each kind thing he did.
+      feedback: The verse gives no list. Read it again.
     unsure: Which answer keeps to the verse you read?
-    hint: Look for the answer that says only what the verse says.
+    hint: Which answer could you point to in the verse?
     reason:
       prompt: Which words make your answer careful?
       options:
@@ -129,8 +134,8 @@ steps:
         correct: true
         feedback: Yes. A careful reason stays with the source.
       - id: long
-        text: It uses many long words.
-        feedback: Long words do not make a reason true.
+        text: It sounds kind and wise.
+        feedback: A kind sound does not show it is in the verse.
       - id: guess
         text: It tells what the person probably felt.
         feedback: The verse does not tell us that. Do not add it.
@@ -145,8 +150,8 @@ steps:
         text: Agree that anything old is a good guide.
         feedback: Old things can be good or not. The verse gives another reason.
       - id: quiet
-        text: Say there is no reason at all.
-        feedback: The verse does give a reason. Look again.
+        text: Say the verse tells us to copy every old custom.
+        feedback: The verse speaks of one person, not of old customs.
 recall:
 - id: hd-g04.u1.l3.r1
   q: What does Qur'an 33:21 call the messenger of Allah?

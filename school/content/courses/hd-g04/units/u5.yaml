@@ -199,19 +199,19 @@ checks:
       kind: meaning
       rationale: Meaning of a fault, lesson 18.
       type: choice
-      prompt: Which of these is a fault in a lamp a seller knows about?
+      prompt: A seller knows about a fault in a notebook. Which is it?
       options:
-      - id: switch
-        text: The switch does not work.
+      - id: torn
+        text: Some pages are torn out.
         correct: true
-        feedback: Yes. Something is wrong with the lamp.
+        feedback: Yes. Something is wrong with the notebook.
       - id: blue
-        text: The lamp is blue.
+        text: The notebook is blue.
         feedback: A colour is not something wrong.
       - id: small
-        text: The buyer likes big lamps.
-        feedback: That is about the buyer, not a problem in the lamp.
-      unsure: What is broken or not working?
+        text: The buyer likes big notebooks.
+        feedback: That is about the buyer, not a problem in the notebook.
+      unsure: What is torn or missing?
       hint: A fault is something wrong in the thing itself.
     - id: hd-g04.u5.cb.3
       goal: hd-g04.u5.o3

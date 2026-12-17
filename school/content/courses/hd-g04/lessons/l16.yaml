@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: mistake, term: "mistake", plain: "something done wrong without meaning to" }
   - { id: help, term: "asking for help", plain: "telling someone you need a hand" }
-sources: ["h:bukhari-6094"]
+sources: ["h:bukhari-6094-g04"]
 
 steps:
   - id: open
@@ -23,7 +23,7 @@ steps:
       - { type: figure, asset: hd-g04-pic-tipped-cup, caption: "A spill can be told and wiped." }
       - type: story
         text: |
-          In our story, Huda's elbow tips a cup of water. It spreads across the art table.
+          This story is made up. Huda's elbow tips a cup of water. It spreads across the art table.
 
           Her teacher asks, "What happened?"
       - type: choice
@@ -42,7 +42,7 @@ steps:
     minutes: 3
     blocks:
       - type: source
-        ref: "h:bukhari-6094"
+        ref: "h:bukhari-6094-g04"
         teach: |
           A report in Sahih al-Bukhari (number 6094), narrated by Abdullah ibn Masud, says that truthfulness leads to goodness. It says a person who keeps telling the truth becomes truthful. The report also warns against lying.
         applies: |
@@ -64,7 +64,8 @@ steps:
       - type: safety
         title: Wet floors
         text: |
-          If water or broken things are on the floor, tell a grown-up straight away.
+          If water or broken things are on the floor, step back. Tell a grown-up first. Explain after.
+          Never keep a secret about being hurt or unsafe. Tell a trusted adult, and another if needed.
       - type: text
         text: |
           A mistake is not the same as a lie. A mistake happens without meaning to. A lie is saying what you know is not true.
@@ -75,6 +76,8 @@ steps:
 
           Huda can use this order. She says what her elbow did. Then she asks for a cloth.
 
+          A mistake does not give you a bad name. You can put things right and try again.
+
   - id: try
     title: Build the message
     minutes: 3
@@ -82,14 +85,14 @@ steps:
       - type: order
         id: build
         evidence: guided
-        prompt: "Put Huda's message in order."
+        prompt: "Put Huda's message in the order our example card uses."
         items:
           - { id: w, text: "I bumped the cup by mistake." }
           - { id: s, text: "Now water is on the table." }
           - { id: h, text: "Please can you help me wipe it?" }
         orders:
           - [w, s, h]
-        why: "First tell what happened. Then tell how things are now. Then ask for help."
+        why: "Our card tells what happened, then how things are, then asks. Other orders can work too."
         hint: "Start with what happened first."
       - type: choice
         id: why

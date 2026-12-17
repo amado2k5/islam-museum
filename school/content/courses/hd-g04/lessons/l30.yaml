@@ -30,8 +30,10 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
+  - type: text
+    text: "From lesson 29: keep the report and added parts apart."
   - type: story
-    text: Sami wants to explain report 2320 to a friend. He makes up a story about a plum tree. His friend thinks the plum tree is in the report.
+    text: This story is made up. Sami wants to explain report 2320 to a friend. He makes up a story about a plum tree. His friend thinks the plum tree is in the report.
   - type: choice
     id: guess
     evidence: predict
@@ -53,7 +55,7 @@ steps:
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "Tools for writing your own example." }
   - type: source
     ref: h:bukhari-2320
     teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says this. When a Muslim plants a tree or sows a crop, eating from it counts as charity. A bird, a person or an animal may eat.
@@ -83,7 +85,7 @@ steps:
     - label: Label
       text: 'My example:'
     - label: Story
-      text: A made-up plum tree feeds a bird.
+      text: A made-up Muslim gardener's plum tree feeds a bird.
 - id: try
   title: Choose the label
   minutes: 2
@@ -137,8 +139,8 @@ steps:
         text: The label makes the card shorter.
         feedback: Length is not the point.
       - id: tomato
-        text: Tomatoes are not allowed in examples.
-        feedback: Examples may use any safe plant.
+        text: The label shows the story really happened.
+        feedback: The label shows who made the story, not that it happened.
     retry:
       prompt: 'A made-up story: Adam says a fig tree fed a goat. He made it up. Which is careful?'
       options:

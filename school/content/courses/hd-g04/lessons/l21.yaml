@@ -31,9 +31,9 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: hd-g04-pic-dog-water, caption: "Water helps a thirsty animal." }
+  - { type: figure, asset: hd-g04-pic-dog-water, caption: "A modern picture, not the report: a dog drinks water." }
   - type: story
-    text: It is a warm day. A dog is panting beside an empty bowl. A grown-up fills the bowl with cool water.
+    text: Here is a story from today. It is a warm day. A dog is panting beside an empty bowl. A grown-up fills the bowl with cool water.
   - type: choice
     id: predict
     evidence: predict
@@ -55,6 +55,9 @@ steps:
   title: Read the report
   minutes: 3
   blocks:
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
   - { type: figure, asset: hd-g04-pic-well, caption: "A well holds water deep down." }
   - type: source
     ref: h:bukhari-2363-g04
@@ -64,8 +67,8 @@ steps:
   - type: source
     ref: h:muslim-2244
     teach_heading: What it says
-    teach: A report in Sahih Muslim (number 2244) is narrated by Abu Hurayrah. It tells of a traveller who gave water to a thirsty dog. Allah valued the deed.
-    applies: Both books carry the report about water for a thirsty dog.
+    teach: A report in Sahih Muslim (number 2244) is narrated by Abu Hurayrah. It tells of a traveller who gave water to a thirsty dog. Allah was pleased with this good act and forgave him.
+    applies: Both reports say that the man was forgiven.
   - type: gloss
     term: well
   - type: gloss
@@ -74,9 +77,6 @@ steps:
     term: forgive
   - type: figure
     asset: hd-g04-u6-well
-  - type: safety
-    title: Stay safe
-    text: Ask a grown-up before you go near, feed or touch any animal. Stay away from wells and deep water.
 - id: try
   title: Order the story
   minutes: 3
@@ -169,4 +169,4 @@ recall:
   a: Water.
 paper:
   title: Story strip
-  text: Fold a sheet into four boxes. Draw a well, a drink of water, a bowl and water in the bowl. Number the boxes in order.
+  text: Fold a sheet into four boxes. Show thirst, a drink, a thirsty dog and water for it. Use simple shapes or words. Number the boxes.

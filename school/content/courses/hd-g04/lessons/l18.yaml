@@ -3,7 +3,7 @@ unit: hd-g04.u5
 number: 18
 slug: say-the-fault
 title: Say the fault
-question: What should a seller say about a fault?
+question: Which words tell a buyer about a fault?
 outcome:
   id: hd-g04.u5.o2
   can: choose clear, true words for a seller who knows about a fault
@@ -57,7 +57,7 @@ steps:
   - type: source
     ref: h:bukhari-2079
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It is about a buyer and a seller. While they have not parted, each may still cancel. If they are truthful and make things clear, their sale is blessed.
+    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It is about a buyer and a seller. It also has a point about cancelling, which scholars explain in different ways. This lesson is not about shop returns. If they are truthful and make things clear, their sale is blessed.
     applies: If they hide something and lie, the blessing of the sale is lost. So in this lesson the seller says the fault.
   - type: gloss
     term: fault
@@ -84,33 +84,33 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: A fault does not always show from the front. It may be at the back, inside or under something. A careful seller thinks about what the buyer cannot see yet. Then the seller says it in plain words.
+    text: A fault does not always show from the front. It may be at the back, inside or under something. A careful seller thinks about what the buyer cannot see yet. Then the seller says it in plain words. If something broken might hurt someone, a grown-up checks it first. Do not use it or sell it if it is unsafe.
   - type: sort
     id: words
     evidence: guided
-    prompt: Which words make things clear, and which hide something?
+    prompt: The seller knows the ball loses air and a book page is torn. Which words name the fault?
     categories:
     - id: clear
-      label: Makes it clear
+      label: Names the known fault
     - id: hide
-      label: Hides something
+      label: Does not name the fault
     items:
     - id: i1
       text: This ball loses air after a day.
       category: clear
       feedback: It names the fault, so the buyer knows.
     - id: i2
-      text: It is the best ball you will ever find!
+      text: This ball is great fun to play with.
       category: hide
-      feedback: Big praise says nothing about a fault.
+      feedback: This may be true, but the buyer does not hear about the air.
     - id: i3
       text: One page of this book is torn.
       category: clear
       feedback: It tells the buyer exactly what is wrong.
     - id: i4
-      text: Buy now, you can look at it at home.
+      text: You can read this book at home.
       category: hide
-      feedback: This pushes the buyer past looking.
+      feedback: The buyer still does not hear about the torn page.
     hint: 'Ask: does the buyer learn what is wrong?'
 - id: own
   title: Somewhere new
@@ -119,18 +119,18 @@ steps:
   - type: choice
     id: bike
     evidence: independent
-    prompt: A pretend seller knows a toy bike has a loose wheel. What should the seller say?
+    prompt: A pretend seller knows some pages in a colouring book are already coloured. Which words tell the truth?
     options:
-    - id: wheel
-      text: One wheel is loose. Look here before you choose.
+    - id: pages
+      text: Some pages are already coloured. Look before you choose.
       correct: true
       feedback: Yes. It is true, and it shows the fault.
     - id: colour
-      text: Look at this bright red paint!
-      feedback: The paint may be true, but the loose wheel stays hidden.
+      text: Look at this bright cover!
+      feedback: The cover may be bright, but the used pages stay hidden.
     - id: fine
-      text: It works well for me.
-      feedback: That does not tell the buyer about the wheel.
+      text: I enjoyed this book.
+      feedback: That does not tell the buyer about the coloured pages.
     unsure: Which words let the buyer find the problem?
     hint: Look for the words that name what is wrong.
     reason:
@@ -147,15 +147,15 @@ steps:
         text: They sound cheerful and friendly.
         feedback: Cheerful words can still hide something.
     retry:
-      prompt: A pretend seller knows a jar lid does not close tightly. What fits?
+      prompt: A pretend seller knows a kite has a small tear. What fits?
       options:
-      - id: lid
-        text: The lid does not close tightly. Try it first.
+      - id: tear
+        text: The kite has a small tear. Look here.
         correct: true
         feedback: Yes. The buyer now knows the fault.
       - id: glass
-        text: The glass is very shiny.
-        feedback: This praises the jar and leaves out the lid.
+        text: The kite has lovely colours.
+        feedback: This praises the kite and leaves out the tear.
       - id: hush
         text: I will not mention it unless I am asked.
         feedback: The buyer may never think to ask. Make it clear.

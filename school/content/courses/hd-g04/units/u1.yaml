@@ -10,12 +10,13 @@ lessons:
 - hd-g04.u1.l3
 - hd-g04.u1.l4
 likely_error: Sunnah means any old saying.
-repair: Sunnah is what Prophet Muhammad taught and did. Reports tell us of it. A saying needs a report before we call it Sunnah.
+repair: Sunnah is what Prophet Muhammad taught and did. Reports tell us of it. A saying needs a trusted report before we call it Sunnah.
 summary_points:
 - Sunnah is what Prophet Muhammad taught and did.
 - He taught with words and also by what he did.
 - Qur'an 33:21 calls the messenger of Allah a good example.
 - Reports pass the teaching to people who were not there.
+- Reports can also tell what he approved of. We use trusted collections.
 key_visual: hd-g04-u1-said-did
 handout:
   title: My said and did card
@@ -32,7 +33,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: A museum helper has a report card to sort. It is about report number 631.
+      text: This story is made up. A museum helper has a card to sort about report number 631.
     - type: source
       ref: h:bukhari-631
       teach_heading: What it says
@@ -95,8 +96,8 @@ checks:
         text: Any saying that is very old.
         feedback: Age does not make a saying part of the Sunnah.
       - id: c
-        text: Only the things written on posters.
-        feedback: A poster can be about anything. Ask whose teaching and actions the word means.
+        text: Only the words he said, not what he did.
+        feedback: The word also covers what he did.
       unsure: 'Think of the two parts: said and did.'
       hint: Ask whose words and actions the word is about.
     - id: hd-g04.u1.ca.2
@@ -111,8 +112,8 @@ checks:
         correct: true
         feedback: Yes. A good example shows a way to follow.
       - id: b
-        text: Forget to think about their own actions.
-        feedback: An example helps people notice how to act.
+        text: Copy anything any good person has done.
+        feedback: The verse speaks of one person, the messenger of Allah.
       - id: c
         text: Call every old habit good.
         feedback: The verse points to one person, not to every habit.
@@ -134,8 +135,8 @@ checks:
         text: In any way they liked best.
         feedback: The report gives them a model to follow.
       - id: c
-        text: Only after reading a long book.
-        feedback: The report does not mention reading a book.
+        text: As their families at home already did.
+        feedback: The report gives what they had seen him do.
       unsure: Look for what they had seen.
       hint: Ask what the report says they watched.
     - id: hd-g04.u1.ca.4
@@ -195,7 +196,7 @@ checks:
         text: By guessing on their own at home.
         feedback: They had seen him pray. They did not need to guess.
       - id: c
-        text: By reading a sign on a wall.
+        text: By hearing about it, without watching.
         feedback: The report speaks of what they saw him do.
       unsure: What did they have in front of their eyes?
       hint: Think about the word "seen" in the lesson.
@@ -204,38 +205,38 @@ checks:
       kind: meaning
       rationale: Meaning of said and did, from lesson 1.
       type: choice
-      prompt: Which line is about something Prophet Muhammad did?
+      prompt: Speaking is something we do too. Which line is not about words he said?
       options:
       - id: a
-        text: He was kind to the young men.
+        text: The young men saw him pray.
         correct: true
-        feedback: Yes. Being kind is an action.
+        feedback: Yes. This is about an action they watched.
       - id: b
         text: He told them to teach their families.
-        feedback: This is something he said.
+        feedback: This line is about words he said.
       - id: c
         text: He told them to pray as they saw him.
-        feedback: These are his words.
-      unsure: Which line has no speaking in it?
-      hint: Ask which line could be watched, not heard.
+        feedback: This line gives his words. It mentions seeing, but he said it.
+      unsure: Which line could happen with no words at all?
+      hint: Ask which line tells what people watched.
     - id: hd-g04.u1.cb.3
       goal: hd-g04.u1.o3
       kind: source
       rationale: Reason from the verse, from lesson 3.
       show: q:33:21
       type: choice
-      prompt: Read the verse. Which sentence is in it?
+      prompt: Read the verse. "Looketh unto" means "looks to". Which sentence says what is in it?
       options:
       - id: a
         text: The messenger of Allah is a good example.
         correct: true
         feedback: Yes. The verse says so.
       - id: b
-        text: Every old saying should be followed.
-        feedback: The verse does not speak of old sayings.
+        text: The verse lists each thing he did.
+        feedback: The verse gives no list of his actions.
       - id: c
-        text: People should guess what to do.
-        feedback: The verse gives an example to learn from.
+        text: Every old custom is a good example.
+        feedback: The verse speaks of one person, not of old customs.
       unsure: Read the English under the verse slowly.
       hint: Ask which sentence you can point to in the verse.
     - id: hd-g04.u1.cb.4
@@ -250,11 +251,11 @@ checks:
         correct: true
         feedback: Yes. Reports tell us about the Sunnah.
       - id: b
-        text: On any mug with a short saying.
-        feedback: A saying on a mug does not show where it came from.
+        text: In the saying that most people around her know.
+        feedback: Being well known does not show where it came from.
       - id: c
-        text: In her own guess about it.
-        feedback: A guess is not a report.
+        text: In a made-up story from a lesson.
+        feedback: A made-up story helps learning. It is not a report.
       unsure: What carries his teaching to us?
       hint: Think about the word for passed-on words.
     - id: hd-g04.u1.cb.5

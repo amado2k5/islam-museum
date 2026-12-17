@@ -82,8 +82,8 @@ investigation:
         text: Say "I never make mistakes."
         feedback: That is not likely to be true.
       - id: c
-        text: Stay quiet so nobody asks.
-        feedback: Staying quiet does not practise telling the truth.
+        text: Say "I finished" when you have almost finished.
+        feedback: Almost is not all. Say what is done so far.
       unsure: Which one is small and true?
       hint: A ladder starts with a small step.
     - type: selfcheck
@@ -117,11 +117,11 @@ checks:
         correct: true
         feedback: Yes. Truthfulness leads to goodness.
       - id: b
-        text: Winning games
-        feedback: The report does not speak of games.
+        text: Getting what you want
+        feedback: The report does not promise that.
       - id: c
-        text: Being taller
-        feedback: The report says nothing about height.
+        text: Being praised by everyone
+        feedback: The shown words do not promise praise.
       unsure: Think of the chain you drew.
       hint: It is a word for doing what is good.
     - id: hd-g04.u4.ca.2
@@ -198,8 +198,8 @@ checks:
         text: Say she did it all, because it is small.
         feedback: Small untrue words still are not true. Habits grow.
       - id: c
-        text: Hide the page so nobody asks.
-        feedback: Hiding does not build a truthful habit.
+        text: Say, "I did most of it."
+        feedback: Half is not most. Say what is true.
       unsure: What is true about her page?
       hint: Think about habits growing from small choices.
   b:
@@ -298,8 +298,8 @@ checks:
         text: Yes, small untrue words never matter.
         feedback: Habits grow from small choices.
       - id: c
-        text: You are a bad person.
-        feedback: We do not call people names. We help them tell the truth.
+        text: Leave it, as one small point is too late to fix.
+        feedback: People sometimes make mistakes. We can put things right, and practice helps.
       unsure: Do habits grow from small things?
       hint: Pick the gentle reply that helps.
 updated: '2026-12-16'

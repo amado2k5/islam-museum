@@ -20,9 +20,11 @@ steps:
     title: Telling a friend
     minutes: 2
     blocks:
+      - type: text
+        text: "From lessons 10 and 11: our summary uses new words. A made-up example is not from the report."
       - type: story
         text: |
-          In our story, Adam was away when the class read a report. Mona wants to tell him about it.
+          This story is made up. Adam was away when the class read a report. Mona wants to tell him about it.
 
           She wonders how to begin.
       - type: choice
@@ -30,7 +32,7 @@ steps:
         evidence: predict
         prompt: "Which way of starting do you think is most careful?"
         options:
-          - { id: rep, text: "A report says...", correct: true, feedback: "Yes. It shows where the idea comes from." }
+          - { id: rep, text: "In Sahih al-Bukhari, report 67...", correct: true, feedback: "Yes. The book and number help Adam find it." }
           - { id: me, text: "Everyone knows that...", feedback: "This hides where the idea comes from. Adam cannot check it." }
           - { id: all, text: "I am sure every book says...", feedback: "This claims far more than one report can show." }
         unsure: "Which start helps Adam know where the idea comes from?"
@@ -40,7 +42,7 @@ steps:
     title: Read the report
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-travel-bag, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-travel-bag, caption: "A travel bag. Someone away can miss news." }
       - type: source
         ref: "h:bukhari-67"
         teach: |
@@ -58,7 +60,7 @@ steps:
         title: A worked example
         setup: "Mona tells Adam about report 67."
         moves:
-          - { label: Start, text: "A report in Sahih al-Bukhari says..." }
+          - { label: Start, text: "In Sahih al-Bukhari, report 67..." }
           - { label: Idea, text: "...Prophet Muhammad asked people to pass on what he said." }
           - { label: Stop, text: "I will not add things the report does not say." }
       - type: text
@@ -80,17 +82,17 @@ steps:
         evidence: guided
         prompt: "Put Mona's careful message in order."
         items:
-          - { id: s, text: "A report in Sahih al-Bukhari says" }
+          - { id: s, text: "Sahih al-Bukhari, report 67, teaches" }
           - { id: m, text: "that Prophet Muhammad asked those there" }
           - { id: e, text: "to pass on what he said." }
         orders:
           - [s, m, e]
-        why: "The sentence starts by naming the report. Then it names who asked. Then it tells what was asked."
+        why: "The sentence starts with the book and number. Then it names who asked and what was asked."
         hint: "A careful sentence begins by naming where it comes from."
       - type: choice
         id: why
         evidence: guided
-        prompt: "Why does Mona begin with 'A report in Sahih al-Bukhari says'?"
+        prompt: "Why does Mona begin with the book and the report number?"
         options:
           - { id: check, text: "So Adam knows where it comes from and can look.", correct: true, feedback: "Yes. Naming the source lets someone check." }
           - { id: win, text: "So Adam cannot ask any questions.", feedback: "A careful start welcomes questions. It gives a place to look." }
@@ -110,23 +112,23 @@ steps:
         evidence: independent
         prompt: "Which sentence is the most careful?"
         options:
-          - { id: good, text: "A report in Sahih al-Bukhari says truthfulness leads to goodness.", correct: true, feedback: "Yes. It names the source and says no more than the report." }
-          - { id: more, text: "A report says truthful people never make any mistakes.", feedback: "It begins well, but the report does not say this." }
-          - { id: none, text: "Truthful people always get good marks, as everyone says.", feedback: "The report says nothing about marks, and it is not named." }
+          - { id: good, text: "Sahih al-Bukhari, report 6094, teaches that truthfulness leads to goodness.", correct: true, feedback: "Yes. It names the source and says no more than the report." }
+          - { id: more, text: "Sahih al-Bukhari, report 6094, teaches that truthful people never make mistakes.", feedback: "It begins well, but the report does not say this." }
+          - { id: none, text: "I heard somewhere that truthfulness leads to goodness.", feedback: "Zain cannot find it. No book or number is named." }
         unsure: "Ask two things: is the source named, and is anything added?"
         hint: "The careful one names the source and adds nothing."
         retry:
           prompt: "Nora now tells Zain about report 89. Which is the most careful?"
           options:
-            - { id: good, text: "A report says Umar and a neighbour took turns and shared news.", correct: true, feedback: "Yes. It says where it comes from and only what it tells." }
-            - { id: add, text: "A report says Umar and a neighbour shared news every hour.", feedback: "The report tells of one day each, not every hour." }
-            - { id: sure, text: "I am sure everyone took turns like this.", feedback: "The report speaks of Umar and his neighbour, not everyone." }
+            - { id: good, text: "Sahih al-Bukhari, report 89, tells that Umar and a neighbour took turns.", correct: true, feedback: "Yes. It says where it comes from and only what it tells." }
+            - { id: add, text: "Sahih al-Bukhari, report 89, tells that they shared news every hour.", feedback: "The report tells of one day each, not every hour." }
+            - { id: sure, text: "Some report tells that two neighbours took turns.", feedback: "No book or number is named, so Zain cannot find it." }
 
 recall:
-  - { id: hd-g04.u3.l12.r1, q: "How can a careful sentence begin?", a: "By naming its source, such as: A report says." }
+  - { id: hd-g04.u3.l12.r1, q: "How can a careful sentence begin?", a: "By naming the book and number, such as: Sahih al-Bukhari, report 67." }
   - { id: hd-g04.u3.l12.r2, q: "What did Prophet Muhammad ask in report 67?", a: "That those there pass on what he said to those who were away." }
 
 paper:
   title: "Write one careful line"
   text: |
-    Write: A report in Sahih al-Bukhari says. Finish it with one idea from report 67. Read it out. Check that you added nothing.
+    Write: In Sahih al-Bukhari, report 67. Finish it with one idea from report 67. Read it out. Check that you added nothing.

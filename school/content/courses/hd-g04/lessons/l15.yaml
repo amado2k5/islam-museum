@@ -20,10 +20,10 @@ steps:
     title: The chalk line
     minutes: 2
     blocks:
-      - { type: figure, asset: hd-g04-pic-ball-line, caption: "Which side of the line is the ball?" }
+      - { type: figure, asset: hd-g04-pic-ball-line, caption: "Is the ball touching the line?" }
       - type: story
         text: |
-          In our story, a ball game has a chalk line. Ben's ball lands just outside it. Nobody else saw it.
+          This story is made up. A made-up game has a chalk line. A ball past the line is out. Ben's ball lands just past it. Nobody else saw it.
 
           Ben wants to win.
       - type: choice
@@ -41,6 +41,8 @@ steps:
     title: Read the verse
     minutes: 3
     blocks:
+      - type: text
+        text: "In plain words first: be fair when you tell what you saw, even if it costs you."
       - type: source
         ref: "q:4:135"
         teach: |
@@ -61,6 +63,11 @@ steps:
           - { label: Notice, text: "He would like the point." }
           - { label: Check, text: "What did he really see? It was outside." }
           - { label: Say, text: "My ball was out." }
+      - type: safety
+        title: You can get help
+        text: |
+          This game is made up. In real life, you may say, I do not want to answer. You can get away.
+          Never keep a secret about being hurt or unsafe. Tell a trusted adult. If they do not help, tell another.
       - type: text
         text: |
           Fairness can be easy when it helps you. It is harder when it costs you a point. That is when this verse gives a clear idea.
@@ -78,7 +85,7 @@ steps:
       - type: sort
         id: fair
         evidence: guided
-        prompt: "Which of these are fair and truthful?"
+        prompt: "In this game, stepping over the line cancels that turn. Which are fair and truthful?"
         categories:
           - { id: yes, label: "Fair and truthful" }
           - { id: not, label: "Not yet" }
@@ -105,19 +112,19 @@ steps:
     blocks:
       - type: story
         text: |
-          At a class stall, Lila finds that she gave herself two turns. Her friend had only one.
+          At a class stall game, both players must get the same number of turns. Lila finds she took two. Her friend had one.
       - type: choice
         id: transfer
         evidence: independent
         prompt: "What fits the verse best?"
         options:
-          - { id: say, text: "Say, 'I took an extra turn,' and give the friend one.", correct: true, feedback: "Yes. It is truthful about herself and fair to her friend." }
+          - { id: say, text: "Say, 'I took an extra turn,' and give the friend one.", correct: true, feedback: "Yes. It is truthful and fair. If unsure how to fix it, ask a teacher." }
           - { id: quiet, text: "Stay quiet, because her friend did not notice.", feedback: "Nobody noticing does not make it fair." }
           - { id: blame, text: "Say the friend counted the turns wrong.", feedback: "That moves the truth away from Lila's own extra turn." }
         unsure: "Whose extra turn was it? What would make things fair?"
         hint: "Fairness covers your own side too."
         retry:
-          prompt: "Sam sees that his team got a point that was not earned. What fits best?"
+          prompt: "In Sam's game, an out ball scores nothing. His team got a point for one. What fits best?"
           options:
             - { id: say, text: "Say that his team's point should not count.", correct: true, feedback: "Yes. He stands for what is fair, though it is his own team." }
             - { id: keep, text: "Keep the point, since it is his team's.", feedback: "Being on your own team does not change what is fair." }

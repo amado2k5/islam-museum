@@ -17,9 +17,6 @@ terms:
 - id: change
   term: change
   plain: money given back when you pay more than the price
-- id: parted
-  term: parted
-  plain: gone away from each other
 sources:
 - h:bukhari-2079
 steps:
@@ -54,12 +51,10 @@ steps:
   - type: source
     ref: h:bukhari-2079
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It speaks of both buyer and seller. While they have not parted, each may still cancel. If both are truthful and make things clear, their sale is blessed.
+    teach: A report in Sahih al-Bukhari (number 2079) is narrated by Hakim ibn Hizam. It speaks of both buyer and seller. It also has a point about cancelling, which scholars explain in different ways. This lesson is not about shop returns. If both are truthful and make things clear, their sale is blessed.
     applies: If they hide something and lie, the blessing is lost. Sami's story is our example, not part of the report.
   - type: gloss
     term: change
-  - type: gloss
-    term: parted
   - type: figure
     asset: hd-g04-u5-change
   - type: text
@@ -98,7 +93,11 @@ steps:
       - see
       - tell
       - give
-    why: He must count before he can see the mistake. He tells the seller and then returns the coin.
+    - - count
+      - see
+      - give
+      - tell
+    why: In this story Sami counts first and sees the extra coin. Then he lets the seller know and gives it back.
     hint: Which step must come before Sami knows anything?
 - id: own
   title: Somewhere new
@@ -107,7 +106,7 @@ steps:
   - type: choice
     id: ticket
     evidence: independent
-    prompt: A pretend buyer pays for one ticket. The seller hands over two by mistake. What should the buyer say?
+    prompt: A pretend buyer pays for one ticket. The seller hands over two by mistake. Which words tell the truth?
     options:
     - id: two
       text: You gave me two. I paid for one.

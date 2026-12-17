@@ -44,20 +44,22 @@ steps:
       text: Writes the whole book long after.
       feedback: Gathering a book is a different job. Keep this in mind.
     - id: read
-      text: Reads the card in the museum today.
-      feedback: A visitor can read the card, but is not the narrator.
+      text: Explains the report to a class today.
+      feedback: A teacher may explain it, but the card names an earlier teller.
     unsure: Think of someone telling what they know.
-    hint: The word starts like "narrate". What does a teller do?
+    hint: Ask which job in a report is about telling.
 - id: read
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-writing-tools, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-writing-tools, caption: "Tools you could use to write your own report card." }
   - type: source
     ref: h:bukhari-89
     teach_heading: What it says
     teach: A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, says this. Umar and a neighbour from the Ansar took turns to visit Prophet Muhammad. Each went one day. Each brought the other the news of that day.
     applies: Here Umar ibn al-Khattab is the narrator. He tells what he and his neighbour did.
+  - type: text
+    text: The named narrator here is a Companion of Prophet Muhammad. Other people passed his report on until a collector gathered it.
   - type: gloss
     term: report
   - type: gloss
@@ -97,7 +99,7 @@ steps:
       text: 'Number: 89'
       feedback: This helps you find the report in the book.
     unsure: Which line names a person who told something?
-    hint: Look for the word "Narrator" on the card.
+    hint: Which label is about a person?
 - id: new
   title: Somewhere new
   minutes: 2
@@ -118,7 +120,7 @@ steps:
       text: Number 67
       feedback: A number is not a person.
     unsure: Which part of the card names a teller?
-    hint: Read the words before each name.
+    hint: What do the small labels tell you?
     reason:
       prompt: How do you know?
       options:
@@ -127,8 +129,8 @@ steps:
         correct: true
         feedback: Yes. The label shows the teller.
       - id: long
-        text: It is the longest name on the card.
-        feedback: Length does not show who told it.
+        text: Abu Bakrah is a well-known name.
+        feedback: Knowing a name does not show his job here.
       - id: first
         text: It is written first.
         feedback: The order on a card can change. Read the label.

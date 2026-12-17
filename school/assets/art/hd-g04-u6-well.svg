@@ -1,16 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="system-ui, sans-serif">
 <rect x="0" y="0" width="600" height="360" fill="#fdfaf3"/>
-<rect x="70" y="170" width="170" height="110" fill="#cdbd9d" stroke="#1b2430" stroke-width="4"/>
-<ellipse cx="155" cy="170" rx="85" ry="24" fill="#0b6b63" stroke="#1b2430" stroke-width="4"/>
-<line x1="85" y1="170" x2="85" y2="80" stroke="#1b2430" stroke-width="8"/>
-<line x1="225" y1="170" x2="225" y2="80" stroke="#1b2430" stroke-width="8"/>
-<line x1="75" y1="80" x2="235" y2="80" stroke="#1b2430" stroke-width="8"/>
-<line x1="280" y1="200" x2="380" y2="230" stroke="#1b2430" stroke-width="4"/>
-<polygon points="380,230 369,219 364,233" fill="#1b2430"/>
-<text x="330" y="180" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">water</text>
-<path d="M390 225 L530 225 Q515 280 460 280 Q405 280 390 225 Z" fill="#e9b949" stroke="#1b2430" stroke-width="4"/>
-<line x1="405" y1="237" x2="515" y2="237" stroke="#0b6b63" stroke-width="10"/>
-<text x="155" y="325" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">Well</text>
-<text x="460" y="325" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">Bowl of water</text>
-
+<text x="300" y="55" font-size="30" font-weight="700" text-anchor="middle" fill="#1b2430">The story in order</text>
+<rect x="20" y="90" width="160" height="220" rx="10" fill="#ffffff" stroke="#0b6b63" stroke-width="4"/>
+<rect x="220" y="90" width="160" height="220" rx="10" fill="#ffffff" stroke="#0b6b63" stroke-width="4"/>
+<rect x="420" y="90" width="160" height="220" rx="10" fill="#ffffff" stroke="#0b6b63" stroke-width="4"/>
+<circle cx="100" cy="160" r="34" fill="#e9b949" stroke="#1b2430" stroke-width="4"/>
+<text x="100" y="250" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">1. Man</text>
+<text x="100" y="285" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">is thirsty</text>
+<rect x="255" y="160" width="90" height="55" fill="#cdbd9d" stroke="#1b2430" stroke-width="4"/>
+<ellipse cx="300" cy="160" rx="45" ry="14" fill="#0b6b63" stroke="#1b2430" stroke-width="4"/>
+<text x="300" y="250" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">2. He</text>
+<text x="300" y="285" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">drinks</text>
+<path d="M500 130 Q534 176 500 196 Q466 176 500 130 Z" fill="#0b6b63" stroke="#1b2430" stroke-width="4"/>
+<text x="500" y="250" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">3. Water</text>
+<text x="500" y="285" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2430">for the dog</text>
+<line x1="183" y1="200" x2="217" y2="200" stroke="#1b2430" stroke-width="4"/>
+<polygon points="217,200 203,192 203,208" fill="#1b2430"/>
+<line x1="383" y1="200" x2="417" y2="200" stroke="#1b2430" stroke-width="4"/>
+<polygon points="417,200 403,192 403,208" fill="#1b2430"/>
 </svg>

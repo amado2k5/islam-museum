@@ -53,11 +53,14 @@ steps:
   title: Read the report
   minutes: 3
   blocks:
-  - { type: figure, asset: hd-g04-pic-garden-bowl, caption: "Water set out for animals." }
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
+  - { type: figure, asset: hd-g04-pic-water-bowl, caption: "A grown-up put this water outside. We watch from far away." }
   - type: source
     ref: h:bukhari-2363-g04
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It tells of a man who gave water to a thirsty dog. Prophet Muhammad said there is reward for every living creature.
+    teach: A report in Sahih al-Bukhari (number 2363) is narrated by Abu Hurayrah. It tells of a man who gave water to a thirsty dog. Prophet Muhammad said there is reward for helping every living creature.
     applies: We copy the kindness. We do not need to copy every step of the story.
   - type: gloss
     term: copy
@@ -68,10 +71,7 @@ steps:
   - type: figure
     asset: hd-g04-u6-safe-steps
   - type: text
-    text: The kindness is giving water to a creature that needs it. The safe way today is different for a child. A grown-up can check the animal and set down a bowl.
-  - type: safety
-    title: Stay safe
-    text: Ask a grown-up before you go near, feed or touch any animal. Stay away from wells and deep water.
+    text: The kindness is giving water to a creature that needs it. The safe way today is different for a child. A grown-up can set down water or call an animal helper.
   - type: example
     title: A worked example
     setup: A child sees a thirsty cat by the door.
@@ -81,7 +81,7 @@ steps:
     - label: Wait
       text: The child stays back while the grown-up looks.
     - label: Help
-      text: Together they set a bowl of water down.
+      text: The grown-up sets down a bowl of water.
 - id: try
   title: Sort the ways
   minutes: 3
@@ -107,14 +107,14 @@ steps:
       category: not
       feedback: Deep places are not for children. Ask a grown-up.
     - id: i3
-      text: Help a grown-up fill a water bowl.
+      text: Ask to refill your family pet's clean bowl.
       category: safe
-      feedback: This shares the kindness safely.
+      feedback: A grown-up says when and how it is safe.
     - id: i4
       text: Grab a strange animal to carry it home.
       category: not
-      feedback: It may be scared. Let a grown-up help.
-    hint: 'Ask: is a grown-up there, and is the child out of harm?'
+      feedback: It may be scared or hurt you. Tell a grown-up.
+    hint: 'Ask: does a grown-up decide, and is the child out of harm?'
 - id: own
   title: Somewhere new
   minutes: 2
@@ -153,7 +153,7 @@ steps:
       prompt: A cat you do not know is mewing by an empty bowl. What fits?
       options:
       - id: adult
-        text: Ask a grown-up to check it and fill the bowl.
+        text: Stay back and tell a grown-up, who decides how to help.
         correct: true
         feedback: Yes. That is kind and safe.
       - id: chase
@@ -171,4 +171,4 @@ recall:
   a: A grown-up.
 paper:
   title: My safe steps
-  text: 'Draw three boxes on paper. Write one step in each: tell a grown-up, stay back, help with water.'
+  text: 'Draw three boxes on paper. Write one step in each: stay back, tell a grown-up, the grown-up helps.'

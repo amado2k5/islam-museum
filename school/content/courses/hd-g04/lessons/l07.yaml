@@ -41,18 +41,18 @@ steps:
       correct: true
       feedback: Yes. Turns and telling help both. Keep this in mind.
     - id: one
-      text: One waters it and tells nothing.
-      feedback: The other child would miss the news.
+      text: One goes each time and tells only at the end of term.
+      feedback: The other child would wait a long time for news.
     - id: guess
-      text: Both stay away and guess.
-      feedback: Guessing does not tell them what happened.
+      text: They take turns but keep their notes to themselves.
+      feedback: Turns alone do not share the news.
     unsure: How could each child hear about the other day?
     hint: Think about who can watch, and who can tell.
 - id: read
   title: Read the report
   minutes: 4
   blocks:
-  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A picture to look at." }
+  - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A doorstep, where neighbours meet today. The report is about sharing news, not food." }
   - type: source
     ref: h:bukhari-89
     teach_heading: What it says
@@ -115,11 +115,11 @@ steps:
       correct: true
       feedback: Yes. Each takes a turn and shares the news.
     - id: both
-      text: Both go every day and tell no one.
+      text: Both go every day, and each tells their own family.
       feedback: That is not taking turns.
     - id: one
-      text: Only Dana ever goes, and Leo never hears.
-      feedback: Then Leo gets no turn and no news.
+      text: Dana goes, then Leo, but neither tells the other.
+      feedback: They take turns, but no news is shared.
     unsure: Look for both turns and both tellings.
     hint: Think about what happens on the second day.
     reason:

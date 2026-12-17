@@ -27,31 +27,33 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
-  - { type: figure, asset: hd-g04-pic-dog-water, caption: "Water helps a thirsty animal." }
+  - { type: figure, asset: hd-g04-pic-dog-water, caption: "A modern picture, not the report: a dog drinks water." }
   - type: story
-    text: Noor has just had a drink on a hot day. Then she sees a plant drooping in dry soil.
+    text: Noor has just had a drink on a hot day. Then her little brother says he is thirsty.
   - type: choice
     id: predict
     evidence: predict
-    prompt: Why might Noor think of the plant?
+    prompt: Why might Noor want to help him?
     options:
     - id: know
-      text: She knows how good a drink is when you are dry.
+      text: She knows how it feels to need a drink.
       correct: true
       feedback: Keep this idea in mind. The report has something like it.
     - id: colour
-      text: The pot is her favourite colour.
-      feedback: A colour does not tell her the plant is dry.
+      text: His cup is her favourite colour.
+      feedback: A colour does not tell her he needs a drink.
     - id: noise
-      text: The plant made a loud noise.
-      feedback: Plants do not call out. What had Noor just felt?
+      text: Her brother is speaking loudly.
+      feedback: Listen to what he needs. What had Noor just felt?
     unsure: What had Noor just needed herself?
     hint: Link her drink with what she sees.
 - id: read
   title: Read the report
   minutes: 3
   blocks:
+  - type: safety
+    title: Stay safe
+    text: Never climb into a well, lean over it or draw water from it. Keep away from animals you do not know, or that are hurt or wild. Do not touch, feed or pick them up. Tell a trusted grown-up.
   - type: source
     ref: h:bukhari-2363-g04
     teach_heading: What it says
@@ -75,9 +77,6 @@ steps:
       text: His friend is struggling now.
     - label: Act
       text: So Zed offers to help.
-  - type: safety
-    title: Stay safe
-    text: Ask a grown-up before you go near, feed or touch any animal. Stay away from wells and deep water.
 - id: try
   title: Reason card
   minutes: 3

@@ -31,6 +31,8 @@ steps:
   minutes: 2
   blocks:
   - { type: figure, asset: hd-g04-pic-water-bowl, caption: "Water can help a thirsty animal." }
+  - type: text
+    text: "From lesson 10: a summary tells a report's meaning in our words."
   - type: story
     text: Dina tells her brother about kindness to animals. She says a report speaks of a dog. Then she adds that her cat likes cold water.
   - type: choice
@@ -56,7 +58,7 @@ steps:
   blocks:
   - type: source
     ref: h:bukhari-2363-g04
-    teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for every living creature.
+    teach: A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man. He gave water to a thirsty dog and was forgiven. People asked about reward in caring for animals. Prophet Muhammad said there is reward for helping every living creature.
     applies: This lesson helps you keep the report's ideas apart from added stories.
   - type: gloss
     term: report
@@ -92,7 +94,7 @@ steps:
     prompt: Is each sentence from the report, or added?
     categories:
     - id: report
-      label: From the report
+      label: Meaning from the report (our words)
     - id: added
       label: Added by someone
     items:
@@ -101,9 +103,9 @@ steps:
       category: report
       feedback: The report tells of this.
     - id: reward
-      text: There is reward for every living creature.
+      text: There is reward for helping every living creature.
       category: report
-      feedback: Prophet Muhammad said this, in the report.
+      feedback: The report teaches this. The words here are ours.
     - id: name
       text: The dog was called Scruff.
       category: added
@@ -148,22 +150,22 @@ steps:
         text: It is not interesting.
         feedback: How interesting it is does not matter here.
     retry:
-      prompt: 'A made-up retelling: People asked about animals. The man wore a red hat. What is added?'
+      prompt: 'A made-up retelling: People asked about animals. The man was a farmer. What is added?'
       options:
       - id: hat
-        text: The red hat.
+        text: The man was a farmer.
         correct: true
-        feedback: Yes. The report names no hat.
+        feedback: Yes. The report does not say what work he did.
       - id: ask
         text: People asking about animals.
         feedback: The report tells of people asking.
       - id: none
         text: Nothing is added.
-        feedback: The report does not speak of any hat.
+        feedback: Look at what the retelling says about the man's work.
 recall:
 - id: hd-g04.u8.l29.r1
   q: Name one thing the report says about living creatures.
-  a: There is reward for every living creature.
+  a: There is reward for helping every living creature.
 - id: hd-g04.u8.l29.r2
   q: How can you mark your own story?
   a: 'Say: This is my example.'
