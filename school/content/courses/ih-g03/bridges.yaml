@@ -1,0 +1,102 @@
+intro: Four short cards to remind you. Read one before a lesson or in the middle. Nothing is marked.
+cards:
+- id: ih-g03.bridge.two-groups
+  title: Ansar and Muhajirun
+  minutes: 2
+  idea: |-
+    Remember two names. The *Ansar* were Muslims of Madinah who helped.
+
+    The *Muhajirun* were Muslims who moved from Makkah to Madinah.
+  question:
+    id: groups
+    prompt: Who are the Muhajirun?
+    options:
+    - id: moved
+      text: The Muslims who moved from Makkah to Madinah
+      correct: true
+      feedback: Yes. They travelled to Madinah.
+    - id: helpers
+      text: The Muslim helpers who already lived there
+      feedback: Those are the Ansar.
+    - id: sellers
+      text: Only the people at a market
+      feedback: The name is about moving, not selling.
+    unsure: Think about which group travelled.
+    hint: One name means those who moved.
+  example: Zain moves to a new class. A classmate shows him around. His move helps us picture moving. Zain is not one of the Muhajirun.
+  used_in: Lessons 2, 3, and 17 to 20.
+- id: ih-g03.bridge.sharing
+  title: Sharing both ways
+  minutes: 2
+  idea: |-
+    The helpers asked to divide their palm trees. Prophet Muhammad said no.
+
+    Then the newcomers would care for the trees. Both would share the fruit.
+  question:
+    id: sharing
+    prompt: Who would care for the palm trees?
+    options:
+    - id: new
+      text: The newcomers
+      correct: true
+      feedback: Yes. They had a part too.
+    - id: nobody
+      text: Nobody at all
+      feedback: The report says someone would care for them.
+    - id: visit
+      text: Visitors from far away
+      feedback: The report names two groups.
+    unsure: Think about both groups.
+    hint: Who was asked to look after the trees?
+  example: One child brings paper. The other child folds it. Both share the model.
+  used_in: Lessons 5 to 8.
+- id: ih-g03.bridge.sure
+  title: Sure or not sure
+  minutes: 2
+  idea: |-
+    Some orders are told by records. The journey came before the mosque. Our records do not order everything.
+
+    Then we say, "We are not sure."
+  question:
+    id: sure
+    prompt: A record does not say which came first. What can you say?
+    options:
+    - id: unsure
+      text: I am not sure.
+      correct: true
+      feedback: Yes. That is honest.
+    - id: guess
+      text: The one I like came first.
+      feedback: Liking it does not show the order.
+    - id: none
+      text: Neither one happened.
+      feedback: Both can happen, even if the order is unknown.
+    unsure: Think about what is missing.
+    hint: A good answer does not invent.
+  example: Two drawings have no dates. We say we do not know the order.
+  used_in: Lessons 29 to 32.
+- id: ih-g03.bridge.agreement
+  title: What an agreement is
+  minutes: 2
+  idea: |-
+    An *agreement* is a promise two sides make together. In Madinah, Muslim and Jewish groups made one.
+
+    They would live together and help each other. Never keep an unsafe promise.
+  question:
+    id: agreement
+    prompt: Which one is an agreement?
+    options:
+    - id: both
+      text: Two teams promise each other to take turns.
+      correct: true
+      feedback: Yes. Both sides say yes.
+    - id: one
+      text: One child decides alone and tells nobody.
+      feedback: Only one side knows.
+    - id: wish
+      text: Someone hopes it will be sunny.
+      feedback: A hope is not a promise.
+    unsure: Count the sides.
+    hint: Both sides need to say yes.
+  example: Ella promises to water on Monday. Sam promises Friday. Both say yes.
+  used_in: Lessons 25 to 28.

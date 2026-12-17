@@ -1,0 +1,137 @@
+id: ih-g03.u2.l6
+unit: ih-g03.u2
+number: 6
+slug: the-offer-about-the-trees
+title: An offer about trees
+question: What did the Helpers ask about the palm trees?
+outcome:
+  id: ih-g03.u2.o2
+  can: put the request, the answer and the new plan in order
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: offer
+  term: offer
+  plain: saying you are ready to give or do something
+- id: plan
+  term: plan
+  plain: an idea for how to do something
+sources:
+- h:bukhari-2325-g03
+- w:museum-records
+steps:
+- id: open
+  title: One garden patch
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two friends find one garden patch at school. One wants to cut it in half. The other has a new idea. "What if we look after it together?" she says.
+  - type: figure
+    asset: ih-g03-tools
+    caption: Tools in a story. Ask a grown-up before using real tools.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could the two friends do?
+    options:
+    - id: a
+      text: Make a plan that helps them both
+      correct: true
+      feedback: Yes. A shared plan can help both.
+    - id: b
+      text: Leave the garden with no water
+      feedback: Plants need care, so this helps nobody.
+    - id: c
+      text: Hide all the tools
+      feedback: Then neither friend can do the work.
+    unsure: Think about what helps the plants and both friends.
+    hint: A good idea helps both sides.
+- id: read
+  title: Read about the plan
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Some Helpers had palm trees. Many newcomers needed help to get started. The Helpers asked Prophet Muhammad to divide, or split, the trees. He said no.
+
+
+      Then the Helpers made a new offer, or *plan*. The newcomers would care for the trees. Both groups would share the fruit. The newcomers agreed. To *offer* is to say you are ready to give something.
+
+
+      A plan can change when people talk. Here, the first idea did not happen. The new idea had work for one group. It had fruit for both groups.'
+  - type: more
+    title: From the museum record of the brotherhood
+    text: The record says the Helpers asked to have the palms divided. After the answer, they spoke of work and shared fruit.
+    source: w:museum-records
+  - type: source
+    ref: h:bukhari-2325-g03
+    teach_heading: What the report tells us
+    teach: Abu Hurayrah told this report. The Helpers then offered a plan. The newcomers would care for the trees. Both would share the fruit.
+  - type: gloss
+    term: offer
+  - type: gloss
+    term: plan
+  - type: example
+    title: Watch how
+    setup: Two children have one paint set.
+    moves:
+    - label: First idea
+      text: Cut the set into two parts.
+    - label: New plan
+      text: One sets up, one cleans, and both paint.
+- id: picture
+  title: Follow the strip
+  minutes: 2
+  blocks:
+  - type: text
+    text: This strip shows the talk in order. Read from left to right.
+  - type: figure
+    asset: ih-g03-u2-offer
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What came right after the first request?
+    options:
+    - id: a
+      text: The answer was no.
+      correct: true
+      feedback: Yes. Then a new plan followed.
+    - id: b
+      text: The trees were split in half.
+      feedback: The answer to that request was no.
+    - id: c
+      text: The newcomers bought the trees.
+      feedback: The report does not speak of buying.
+    unsure: Think about what comes after someone asks.
+    hint: Follow the arrow from the first card.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: order
+    id: own
+    evidence: independent
+    prompt: Ben asks to split the class garden. Put the story in order.
+    items:
+    - id: sa
+      text: Ben asks to split the garden.
+    - id: sb
+      text: The teacher says no.
+    - id: sc
+      text: They plan to care for it together.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: The request comes first, then the answer, then the plan.
+    hint: What happens before anyone can answer?
+recall:
+- id: ih-g03.u2.l6.r1
+  q: What did the Helpers ask to divide?
+  a: The palm trees.
+- id: ih-g03.u2.l6.r2
+  q: Who would care for the trees in the plan?
+  a: The newcomers.
+paper:
+  title: Offer and answer
+  text: Draw three boxes. Draw a question in the first. Draw a plan in the last. Say what came in the middle.

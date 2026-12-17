@@ -1,0 +1,157 @@
+id: ih-g03.u5.l18
+unit: ih-g03.u5
+number: 18
+slug: a-place-to-shelter
+title: A place to shelter
+question: Where could people with no home stay?
+outcome:
+  id: ih-g03.u5.o2
+  can: say that the record mentions shelter at the mosque
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: shelter
+  term: shelter
+  plain: a safe place to stay
+- id: muhajirun
+  term: Muhajirun
+  plain: Muslims who moved from Makkah to Madinah
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Bags by the wall
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sara sees a picture of travel bags by a wall. "These bags make me think of a long trip," she says. "Where would a newcomer sleep?" Her uncle says, "Good question. Some newcomers in Madinah had no home."
+  - type: figure
+    asset: ih-g03-bags
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where might a newcomer with no home find shelter?
+    options:
+    - id: mosque
+      text: At the mosque
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: road
+      text: On the empty road
+      feedback: A road gives no roof. Read on.
+    - id: tree
+      text: At a market stall
+      feedback: A stall is for buying and selling. Read on.
+    unsure: Think about a building that was shared.
+    hint: The story is about Madinah and its new building.
+- id: read
+  title: Read about shelter
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Some Muslims moved from Makkah to Madinah. They are called the *Muhajirun*. Some of them were poor and had no home.
+
+      The museum's records say Prophet Muhammad's Mosque gave them *shelter*. So the building helped people in another way too.
+
+      We only say what the record says. It does not tell us every name. It does not tell us how long each person stayed.
+
+      A shelter does not need to be big or grand. It needs to keep a person safe.
+
+      Today, not every mosque is a place to sleep. If someone needs a place, a grown-up can help.
+  - type: gloss
+    term: shelter
+  - type: gloss
+    term: muhajirun
+  - type: more
+    title: What the museum's records say
+    text: Prophet Muhammad's Mosque gave shelter to poor Muhajirun who had no homes. The record calls them the suffa community. Its summary cites a modern book about Prophet Muhammad's life.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Omar says, "Everyone in Madinah already had a house."
+    moves:
+    - label: Check it
+      text: The record says some Muhajirun had no homes.
+    - label: Better sentence
+      text: Some newcomers found shelter at the mosque.
+- id: picture
+  title: From arriving to shelter
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three cards. Follow them from left to right.
+  - type: figure
+    asset: ih-g03-u5-shelter
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why did some Muhajirun need shelter?
+    options:
+    - id: none
+      text: They had no home yet.
+      correct: true
+      feedback: Yes. The record says they had no homes.
+    - id: toy
+      text: They were only visiting for one day.
+      feedback: They had moved to Madinah. Some had no home there.
+    - id: far
+      text: Their old home was the mosque.
+      feedback: The mosque was in Madinah. They came from Makkah.
+    unsure: Look at the cards again.
+    hint: Think about what a person may lack after moving.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A new family has arrived in a made-up village. They have nowhere to stay. What fits the idea of shelter?
+    options:
+    - id: room
+      text: A safe room where they can rest
+      correct: true
+      feedback: Yes. Shelter is a safe place to stay.
+    - id: map
+      text: A map of the village
+      feedback: A map helps them find places. It is not a place to stay.
+    - id: song
+      text: A welcome song
+      feedback: A song is kind, but it is not a place to rest.
+    unsure: What does shelter give a person?
+    hint: Think about where someone can rest safely.
+    reason:
+      prompt: Why does it fit?
+      options:
+      - id: safe
+        text: It is a safe place to stay.
+        correct: true
+        feedback: Yes. That is what shelter means.
+      - id: loud
+        text: It makes a happy noise.
+        feedback: Noise does not give anyone a place to stay.
+    retry:
+      prompt: Rain starts at school. Your teacher is with you. Which gives shelter?
+      options:
+      - id: roof
+        text: A covered walkway at school
+        correct: true
+        feedback: Yes. Its roof keeps people safe from rain.
+      - id: yard
+        text: An open yard
+        feedback: An open yard has no roof.
+      - id: bench
+        text: A bench outside
+        feedback: A bench has no roof over it.
+recall:
+- id: ih-g03.u5.l18.r1
+  q: What did the mosque give some newcomers?
+  a: Shelter.
+- id: ih-g03.u5.l18.r2
+  q: Who are the Muhajirun?
+  a: Muslims who moved from Makkah to Madinah.
+paper:
+  title: A safe place
+  text: Draw a safe room with a roof and a door. Do not draw any people. Write one sentence about why shelter helps.

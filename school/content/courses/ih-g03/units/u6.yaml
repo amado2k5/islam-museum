@@ -1,0 +1,300 @@
+id: ih-g03.u6
+number: 6
+slug: unit-6
+title: Work and the market
+question: How did people earn and help each other?
+intro: People buy, sell and work. In this unit you read about a newcomer and about honest work. You choose fair ideas for a stall.
+lessons:
+- ih-g03.u6.l21
+- ih-g03.u6.l22
+- ih-g03.u6.l23
+- ih-g03.u6.l24
+likely_error: Thinking newcomers only waited for gifts.
+repair: One newcomer asked for the market and traded. Accepting safe help is good too.
+summary_points:
+- A market is a place to buy and sell.
+- Prophet Muhammad praised food earned by a person's own hands.
+- Abd al-Rahman asked Allah to bless Sa'd, then asked for the market.
+- A fair seller tells the truth.
+key_visual: ih-g03-u6-market
+handout:
+  title: A fair stall
+  task: Draw a market stall. Write three fair rules beside it. Say which rule you chose first.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g03.u6.inv
+  title: Make a fair stall
+  minutes: 15
+  brief: Draw a market stall with three fair rules.
+  steps:
+  - id: sort
+    title: Choose the rules
+    minutes: 5
+    blocks:
+    - type: text
+      text: Sort these ideas before you draw.
+    - type: sort
+      id: rules
+      evidence: guided
+      prompt: Which are fair rules?
+      categories:
+      - id: 'yes'
+        label: A fair rule
+      - id: 'no'
+        label: Not fair
+      items:
+      - id: truth
+        text: Tell the truth
+        category: 'yes'
+        feedback: The buyer learns what is true.
+      - id: full
+        text: Give the agreed amount
+        category: 'yes'
+        feedback: The buyer gets what was agreed.
+      - id: hide
+        text: Hide a torn part
+        category: 'no'
+        feedback: Hiding it tricks the buyer.
+      - id: pay
+        text: Pay what was agreed
+        category: 'yes'
+        feedback: The seller gets what was agreed.
+      - id: grab
+        text: Take without asking
+        category: 'no'
+        feedback: That is not fair to the owner.
+      hint: Ask who would be tricked.
+      unsure: Would both people feel fairly treated?
+  - id: make
+    title: Draw your stall
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: ih-g03-u6-fair
+    - type: teachback
+      id: tell
+      prompt: Draw your stall and three rules. Then tell someone or yourself about one rule.
+      model: My rules are tell the truth, give the agreed amount and pay the price. Truth matters because the buyer can then choose well.
+      criteria:
+      - There are three rules.
+      - One rule is explained in my own words.
+      - The rules are fair to buyer and seller.
+  product: A drawing of a stall with three fair rules.
+  self_check:
+  - My stall has three rules.
+  - Each rule is fair.
+  - I can say why one rule helps.
+  - I know these are my own rules.
+  paper: Draw a table and a basket. Write three rules under them. Circle the one you like best.
+checks:
+  a:
+    id: ih-g03.u6.ca
+    title: Check A
+    items:
+    - id: ih-g03.u6.ca.1
+      goal: ih-g03.u6.o1
+      kind: recall
+      rationale: What a market is, from lesson 21.
+      type: choice
+      prompt: What is a market?
+      options:
+      - id: trade
+        text: A place to buy and sell
+        correct: true
+        feedback: Yes. That is a market.
+      - id: bed
+        text: A place only to store things
+        feedback: A market is for buying and selling.
+      - id: pond
+        text: A place only for giving presents
+        feedback: A market is mainly for trading.
+      unsure: Think of the stall with baskets.
+      hint: Think about what the stall is for.
+    - id: ih-g03.u6.ca.2
+      goal: ih-g03.u6.o2
+      kind: meaning
+      rationale: Meaning of earn from lesson 22.
+      type: choice
+      prompt: What does earn mean?
+      options:
+      - id: work
+        text: Get something by doing work
+        correct: true
+        feedback: Yes. Work comes first.
+      - id: find
+        text: Get something as a present
+        feedback: A present is not earned.
+      - id: lose
+        text: Pay money for something
+        feedback: That is buying.
+      unsure: Think of the work strip.
+      hint: Think about what comes before being paid.
+    - id: ih-g03.u6.ca.3
+      goal: ih-g03.u6.o3
+      kind: source
+      rationale: The report from lesson 23.
+      show: h:bukhari-2049-g03
+      type: choice
+      prompt: Which claim can this report support?
+      options:
+      - id: market
+        text: The newcomer asked to be shown the market.
+        correct: true
+        feedback: Yes. The report says this.
+      - id: half
+        text: The newcomer took half of the wealth.
+        feedback: The report does not say he took it.
+      - id: nothing
+        text: We know how the market looked.
+        feedback: The report does not describe its look.
+      unsure: Read the report again.
+      hint: Check each claim against the report.
+    - id: ih-g03.u6.ca.4
+      goal: ih-g03.u6.o4
+      kind: apply
+      rationale: Fair choice from lesson 24.
+      type: choice
+      prompt: A sign says five pears are in a basket. There are four. What is fair?
+      options:
+      - id: fix
+        text: Add a pear, or tell the buyer and agree again
+        correct: true
+        feedback: Yes. The buyer knows the truth.
+      - id: keep
+        text: Keep the sign and say nothing
+        feedback: The buyer would be tricked.
+      - id: hide
+        text: Hide the sign
+        feedback: Hiding it does not make it fair.
+      unsure: Count the pears and read the sign.
+      hint: What should the buyer know?
+    - id: ih-g03.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the likely error.
+      type: choice
+      prompt: Ella says, "Newcomers only wait for presents." What can you say?
+      options:
+      - id: ask
+        text: The newcomer asked to be shown the market.
+        correct: true
+        feedback: Yes. He traded there too.
+      - id: agree
+        text: No newcomer should accept a present.
+        feedback: Accepting safe help is good.
+      - id: away
+        text: Newcomers can never work at a market.
+        feedback: The report tells of one who traded.
+      unsure: Think of the friend's offer.
+      hint: What did this newcomer ask?
+  b:
+    id: ih-g03.u6.cb
+    title: Check B
+    items:
+    - id: ih-g03.u6.cb.1
+      goal: ih-g03.u6.o4
+      kind: recall
+      rationale: A fair way to sell, from lesson 24.
+      type: choice
+      prompt: Which is a fair way to sell at a stall?
+      options:
+      - id: honest
+        text: Say what the goods really are.
+        correct: true
+        feedback: Yes. A fair seller tells the truth about what is sold.
+      - id: hide
+        text: Hide a broken side of a basket.
+        feedback: The buyer would not know. That is not fair.
+      - id: heavy
+        text: Say the basket weighs more than it does.
+        feedback: That tells the buyer something that is not true.
+      unsure: Think about what a buyer needs to know.
+      hint: A fair seller does not hide things.
+    - id: ih-g03.u6.cb.2
+      goal: ih-g03.u6.o3
+      kind: meaning
+      rationale: Meaning of newcomer from lesson 23.
+      type: choice
+      prompt: Who is a newcomer?
+      options:
+      - id: new
+        text: Someone who has just arrived
+        correct: true
+        feedback: Yes. That is a newcomer.
+      - id: old
+        text: Someone who has lived there for years
+        feedback: That person is not new.
+      - id: sell
+        text: A person who sells pots
+        feedback: Selling does not make someone new.
+      unsure: Think of the sandy road.
+      hint: Look at the word new.
+    - id: ih-g03.u6.cb.3
+      goal: ih-g03.u6.o2
+      kind: source
+      rationale: The report from lesson 22.
+      show: h:bukhari-2072-g03
+      type: choice
+      prompt: Which claim can this report support?
+      options:
+      - id: own
+        text: Food earned by your own hands is praised.
+        correct: true
+        feedback: Yes. The report praises it.
+      - id: gift
+        text: Food given as a present is bad.
+        feedback: The report does not say that.
+      - id: sleep
+        text: Children must work before they can eat.
+        feedback: The report does not say that. Children need care.
+      unsure: Read the report again.
+      hint: Check each claim against the report.
+    - id: ih-g03.u6.cb.4
+      goal: transfer
+      kind: apply
+      rationale: Fair words in a new case.
+      type: choice
+      prompt: A seller knows a toy car has a loose wheel. What should the seller do?
+      options:
+      - id: tell
+        text: Tell the buyer and fix it before play
+        correct: true
+        feedback: Yes. The buyer learns the truth, and it is safer.
+      - id: quick
+        text: Sell it fast without a word
+        feedback: The buyer would not know.
+      - id: glue
+        text: Say there is nothing wrong with it
+        feedback: That is not true.
+      unsure: Think of honest words.
+      hint: What should the buyer know first?
+    - id: ih-g03.u6.cb.5
+      goal: ih-g03.u6.o1
+      kind: apply
+      rationale: Sorting market actions.
+      type: sort
+      prompt: Sort what the first person is doing.
+      categories:
+      - id: buy
+        label: Buying
+      - id: sell
+        label: Selling
+      - id: share
+        label: Sharing
+      items:
+      - id: a
+        text: A girl pays for bread.
+        category: buy
+        feedback: The person pays to get it.
+      - id: b
+        text: A man gives cloth and gets coins.
+        category: sell
+        feedback: The seller gets coins.
+      - id: c
+        text: A boy lets a friend use his crayons.
+        category: share
+        feedback: No price is asked.
+      hint: Ask if anyone pays.
+      unsure: Who pays, who gets coins, and what is free?
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }

@@ -1,0 +1,155 @@
+id: ih-g03.u6.l22
+unit: ih-g03.u6
+number: 22
+slug: work-with-your-hands
+title: Work with your hands
+question: Why is honest work good?
+outcome:
+  id: ih-g03.u6.o2
+  can: say what a report tells about food earned by your own work
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: earn
+  term: earn
+  plain: get something by doing work
+- id: honest
+  term: honest
+  plain: true and fair, not tricking anyone
+sources:
+- h:bukhari-2072-g03
+steps:
+- id: open
+  title: Tools on the ground
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amira sees a picture of a hoe, a basket and a rope. "These are for work," she says. Her grandpa nods. "Grown-ups can use tools to grow food. I will tell you a report about work." Amira picks up her pencil to draw them.
+  - type: figure
+    asset: ih-g03-tools
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the report say about work?
+    options:
+    - id: good
+      text: Food earned by your own work is good.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: never
+      text: Only gifts make good food.
+      feedback: Gifts can be good too. Read what the report praises.
+    - id: trick
+      text: Only big jobs are worth praising.
+      feedback: Read on to see what kind of work it names.
+    unsure: Think about why people use tools.
+    hint: The story talks about working with tools.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      To *earn* means to get something by doing work. *Honest* work is true and fair.
+
+      Prophet Muhammad praised food a person earns with their own hands. He also spoke of Prophet Dawud. Prophet Dawud was an earlier prophet of Allah. He ate from his own work.
+
+      This report is about grown-up work. Children need food and care, whether or not they work. A child may choose a small, safe job, like tidying crayons.
+
+      Our own idea is this: honest work does not trick people.
+  - type: gloss
+    term: earn
+  - type: gloss
+    term: honest
+  - type: source
+    ref: h:bukhari-2072-g03
+    teach_heading: What the report tells us
+    teach: Prophet Muhammad praised food earned by working with your own hands. He said Prophet Dawud ate from his own work.
+  - type: example
+    title: Watch how
+    setup: A man grows beans and eats some of them.
+    moves:
+    - label: His work
+      text: He grew them with his own hands.
+    - label: The report
+      text: Food like this is praised.
+- id: picture
+  title: Work, earn, eat
+  minutes: 3
+  blocks:
+  - type: text
+    text: Follow the cards. A grown-up works and earns food. The report praises this.
+  - type: figure
+    asset: ih-g03-u6-work
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which food did someone earn by their own work?
+    options:
+    - id: grow
+      text: Bread a woman earned by weaving baskets
+      correct: true
+      feedback: Yes. She used her own hands.
+    - id: took
+      text: A fruit taken without asking
+      feedback: Taking without asking is not honest work.
+    - id: found
+      text: Dates a friend gave as a present
+      feedback: A present is good too. She did not earn it.
+    unsure: Look at the first card. What did the person do?
+    hint: Look for someone who did a job.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Mr Lee, a grown-up, mends a chair and is paid. Which is true?
+    options:
+    - id: earned
+      text: Mr Lee earned the money by working.
+      correct: true
+      feedback: Yes. He did a job and was paid.
+    - id: gift
+      text: The money was a present.
+      feedback: He was paid for mending the chair.
+    - id: took
+      text: Mr Lee took the money secretly.
+      feedback: The story does not say he hid anything.
+    unsure: What did Mr Lee do first?
+    hint: Earn means get by working.
+    reason:
+      prompt: Why is it earned?
+      options:
+      - id: work
+        text: He worked for it.
+        correct: true
+        feedback: Yes. Work came first.
+      - id: lucky
+        text: He was just lucky.
+        feedback: Luck is not the same as earning.
+    retry:
+      prompt: Rana, a grown-up, sews a bag and is paid. Which is true?
+      options:
+      - id: earned
+        text: She earned her pay.
+        correct: true
+        feedback: Yes. She did the work herself.
+      - id: free
+        text: She did nothing for it.
+        feedback: She sewed the bag.
+      - id: trick
+        text: The pay was only a present.
+        feedback: She was paid for her sewing.
+recall:
+- id: ih-g03.u6.l22.r1
+  q: What did Prophet Muhammad praise?
+  a: Food earned by working with your own hands.
+- id: ih-g03.u6.l22.r2
+  q: Which earlier prophet ate from his own work?
+  a: Prophet Dawud.
+paper:
+  title: My helping hands
+  text: Trace your hand on paper. Write one small, safe job inside it. Choose it with a grown-up. Say why doing it well matters.

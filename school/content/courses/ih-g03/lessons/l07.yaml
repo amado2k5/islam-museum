@@ -1,0 +1,154 @@
+id: ih-g03.u2.l7
+unit: ih-g03.u2
+number: 7
+slug: sharing-the-dates
+title: Work and fruit
+question: How did both groups share the dates?
+outcome:
+  id: ih-g03.u2.o3
+  can: choose a fair plan in which each side has a part
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: fair
+  term: fair
+  plain: right for each person in it
+- id: care-for
+  term: care for
+  plain: to look after someone or something
+sources:
+- h:bukhari-2325-g03
+steps:
+- id: open
+  title: A bowl of dates
+  minutes: 2
+  blocks:
+  - type: story
+    text: Aya brought a bowl of dates to share. A grown-up said it was safe. Tom washed the cups and set the table. "Who gets dates?" Tom asks.
+  - type: figure
+    asset: is-g03-dates-bowl
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What seems fair for Aya and Tom?
+    options:
+    - id: a
+      text: They both get some dates.
+      correct: true
+      feedback: Yes. Each of them did something.
+    - id: b
+      text: Only Aya gets dates.
+      feedback: Tom helped to get the table ready.
+    - id: c
+      text: Only Tom gets dates.
+      feedback: Aya brought the dates.
+    unsure: What did each child do?
+    hint: Both children helped with the snack.
+- id: read
+  title: Read about the work
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'In Madinah, each group had a part in this plan. The Helpers offered their trees. The newcomers would *care for* them.
+
+
+      Trees need water and care. Then dates can grow well. Both groups would share the fruit. A *fair* plan is right for each person in it.
+
+
+      People can share in other ways too. Sometimes a person needs help and cannot give back. That is fine. Accepting safe help is good.'
+  - type: source
+    ref: h:bukhari-2325-g03
+    teach_heading: What the report tells us
+    teach: Abu Hurayrah told this report. The Helpers offered their trees for a plan. The newcomers would do the work. Both would share the fruit.
+    applies: The report does not say how many dates each got. Fair does not always mean equal.
+  - type: gloss
+    term: fair
+  - type: gloss
+    term: care-for
+  - type: example
+    title: Watch how
+    setup: Sam has paper. Nia folds well.
+    moves:
+    - label: Sam gives
+      text: He gives the paper.
+    - label: Nia gives
+      text: She shows how to fold.
+    - label: Both enjoy
+      text: They fly the planes together.
+- id: picture
+  title: Who did what?
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show the part of each group in the plan.
+  - type: figure
+    asset: ih-g03-u2-both
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What part did the newcomers have in the plan?
+    options:
+    - id: a
+      text: Caring for the trees
+      correct: true
+      feedback: Yes. They would care for the trees.
+    - id: b
+      text: Offering their palm trees
+      feedback: The Helpers had the trees.
+    - id: c
+      text: Buying all the fruit
+      feedback: The report does not speak of buying fruit.
+    unsure: Look at the card about the newcomers.
+    hint: It is something you do with trees.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Kai has a ball. Jo knows a game. Both want to play. Which plan is fair?
+    options:
+    - id: a
+      text: Kai lends the ball, Jo teaches, both play.
+      correct: true
+      feedback: Yes. Each gives something and both enjoy.
+    - id: b
+      text: Kai plays alone with the ball.
+      feedback: Jo cannot take part.
+    - id: c
+      text: Jo takes the ball home to keep.
+      feedback: Kai would lose the ball and the game.
+    unsure: Who gives what, and who gets to play?
+    hint: Look for both giving and both enjoying.
+    reason:
+      prompt: Why is that plan fair?
+      options:
+      - id: a
+        text: Both give and both enjoy.
+        correct: true
+        feedback: Yes. It works for each of them.
+      - id: b
+        text: Kai owns the ball, so Kai decides all.
+        feedback: That leaves no say for Jo, who teaches the game.
+    retry:
+      prompt: Lulu has flour. Bo can mix. A grown-up bakes their rolls. What is fair?
+      options:
+      - id: a
+        text: Both eat some rolls.
+        correct: true
+        feedback: Yes. Both helped to make them.
+      - id: b
+        text: Only Lulu eats them all.
+        feedback: Bo helped too.
+recall:
+- id: ih-g03.u2.l7.r1
+  q: What did the Helpers offer?
+  a: Their palm trees, for a plan to share the fruit.
+- id: ih-g03.u2.l7.r2
+  q: What was the newcomers' part?
+  a: Caring for the trees.
+paper:
+  title: Both help
+  text: Draw a palm tree and a watering can. Do not draw people. Write one sentence about sharing.

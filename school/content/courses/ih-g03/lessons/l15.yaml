@@ -1,0 +1,129 @@
+id: ih-g03.u4.l15
+unit: ih-g03.u4
+number: 15
+slug: how-a-team-builds
+title: Many hands
+question: How does a team build?
+outcome:
+  id: ih-g03.u4.o3
+  can: put the jobs of a building team in a sensible order
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: team
+  term: team
+  plain: a group working together on one thing
+- id: job
+  term: job
+  plain: one piece of work
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Falling blocks
+  minutes: 2
+  blocks:
+  - type: story
+    text: Five children want to make a small wall from blocks. Everyone starts at once. Blocks fall down. "Let us give out jobs," says Lina.
+  - type: figure
+    asset: ih-g03-mud-bricks
+    caption: Mud bricks and a mould. A mould is a shape for making bricks.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help the team?
+    options:
+    - id: a
+      text: Each child takes a clear job.
+      correct: true
+      feedback: Yes. Jobs help a team work well.
+    - id: b
+      text: All children grab the same block.
+      feedback: Then the other jobs wait.
+    - id: c
+      text: The fastest child does every job.
+      feedback: Then the others get no part.
+    unsure: Why did the blocks fall?
+    hint: Think about who does what.
+- id: read
+  title: Read about the team
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *team* is a group working together on one thing. A *job* is one piece of work.
+
+
+      Prophet Muhammad and his companions built the mosque together. Companions are people who knew him and followed him. Bricks and stones were carried. Prophet Muhammad carried them too. The Helpers and the newcomers both worked.'
+  - type: more
+    title: From the museum's record of the mosque
+    text: It says old broken walls were made flat. The walls were mud brick. Palm trunks held a roof of palm leaves.
+    source: w:museum-records
+  - type: example
+    title: Our own team today
+    setup: A class plants a garden.
+    moves:
+    - label: First
+      text: Clear the ground.
+    - label: Next
+      text: Dig small holes.
+    - label: Then
+      text: Put in the seeds and water them.
+  - type: text
+    text: Here is our own idea about team jobs. One person can fetch, which means go and get. Another can stack. Another can check. A roof needs something to rest on. So walls and posts go up first.
+- id: picture
+  title: Order the jobs
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show jobs for a made-up team. Look for what must come first.
+  - type: figure
+    asset: ih-g03-u4-team
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the building jobs in order.
+    items:
+    - id: sa
+      text: Make the ground level.
+    - id: sb
+      text: Put up walls and posts.
+    - id: sc
+      text: Lay leaves on top for a roof.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: The ground comes first. Walls and posts come before the roof.
+    hint: What does a roof need under it?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: order
+    id: own
+    evidence: independent
+    prompt: A team makes a paper hut. Put the jobs in order.
+    items:
+    - id: sa
+      text: Cut out the walls.
+    - id: sb
+      text: Stand the walls up.
+    - id: sc
+      text: Put the roof on top.
+    orders:
+    - - sa
+      - sb
+      - sc
+    why: Cut first, then stand the walls, then add the roof.
+    hint: What must you do before you can stand a wall?
+recall:
+- id: ih-g03.u4.l15.r1
+  q: Who carried bricks and stones to build the mosque?
+  a: Prophet Muhammad and his companions.
+- id: ih-g03.u4.l15.r2
+  q: Why do walls come before a roof?
+  a: The roof needs something to rest on.
+paper:
+  title: Team jobs card
+  text: Draw three jobs for building a toy house. Do not draw people. Number the jobs in order.
