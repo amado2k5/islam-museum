@@ -1,0 +1,2 @@
+### Added
+- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: مسجد سيدي شبل الأسود في مصر ووادي النيل، في العصر الأموي; مدرسة ألجاي اليوسفي في مصر ووادي النيل، في عصر الحروب الصليبية والأيوبيون والمماليك; فاضل مصطفى باشا الكوبريللي الصدر الأعظم، من الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود; معمار داود آغا المعمار، من الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود. Buildings fall back to the region; persons use the primary occupation job label.

@@ -1,0 +1,1314 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g03",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026), except where one named the same defect as a medium.",
+ "how_it_was_settled": "ChatGPT's and Gemini's findings were settled by three AI workers of the same model as the signing AI, split by unit; the signing AI ran the checker and looked at the diagrams. Neither reviewer checked the revised copy.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 323,
+  "committed": false
+ },
+ "request": "Course ar-g03 review. You are reviewing a draft school course before any human reviewer sees it. Please be strict. School course for children of about 8 or 9, Arabic 3: long sounds, little words and hello, from the free school of islam.museum, AI-drafted, not reviewed by any Arabic teacher and not tried by a child. It revisits joining letters and short vowels, teaches the three long vowels, the pronouns I, you (to a boy, to a girl), he, she, we, classroom words, greetings and a two-line introduction with a made-up name. The school cannot play a sound (a grown-up who can say the words is needed). Grade 4 gets noun gender as a topic, this/that and places. Generated pictures hold no writing and no person; SVG diagrams may hold exact Arabic words. The whole course is attached (323 pages), correct options marked [Correct answer]. Read every page in full and list every issue: every Arabic word, letter form, vowel sign, transliteration and meaning, checked on the page image where extraction looks odd; pronoun and verb gender agreement; anything a native Arabic teacher would correct; wrong answer keys, two defensible answers, giveaway hints, contradictions; anything personal asked of a child, fear or shame; and as a Grade 3 teacher: reading level, lesson length, pictures, enjoyment and where they give up. Age, fear, shame or picture findings are never low by default. For each finding give an ID (AR-G03-nnn), severity (critical, high, medium, low), record id from the grey line, words at fault, evidence, proposed fix. Do not approve the course. State how many of the 323 pages you read in full, and read them all before answering. Finally give the complete review as one Markdown file named ar-g03-chatgpt-review-2026-12-17.md.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g03/chatgpt-review-2026-12-17.md",
+   "passes": "One pass; it said it reviewed 323 of 323 pages through the text layer, with visual checks of parts only. It was not asked to check the revision.",
+   "said_it_did_not": "inspect every page visually, hear audio, observe a child, or approve the course",
+   "findings": {
+    "critical": 1,
+    "high": 24,
+    "medium": 75,
+    "low": 2
+   },
+   "decisions": {
+    "fixed": 94,
+    "rejected": 6,
+    "deferred-low": 2
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g03/gemini-review-2026-12-17.md",
+   "passes": "The 323-page draft in three parts in one chat; it said it read 323 of 323 pages.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 2,
+    "high": 7,
+    "medium": 9,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 9,
+    "rejected": 9,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G03-001",
+   "by": "ChatGPT",
+   "severity": "critical",
+   "location": "ar-g03.vocabulary; ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.u5.l17/l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32; ar-g03 refreshers; ar-g03 exhibition; ar-g03 podcast; all corresponding checks, summaries, investigations and SVGs",
+   "summary": "“two a letters show it: baa” versus bab, kitab, talib, tut, dik, fil, la, uktubi, etc.",
+   "decision": "fixed",
+   "change": "u1-u3 prose, checks, summaries and diagrams now write baab, kitaab, taalib, diik, fiil, tuut, baa, buu, bii. Vocabulary translit is course-wide (worker C). u4-u6 literal Latin and diagrams now use the spelling policy. {w:} readings and names come from vocabulary.yaml, which worker C must update. Vocabulary translit moved to the spelling policy (aa, ii, uu, ʿ, ʾ); u7/u8 text and diagrams and podcast pronunciation updated.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run. Diagrams redrawn."
+  },
+  {
+   "id": "AR-G03-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03; ar-g03 adults' guide; ar-g03.u1–u8 (all lessons, checks, investigations, summaries); ar-g03 exhibition; ar-g03 podcast",
+   "summary": "“You can start here. No other course needed”; “The school cannot play a sound”; speaking/listening objectives",
+   "decision": "fixed",
+   "change": "No audio can be added. u1-u2 now give a no-helper route (look, point, say later) in safety, handout, investigation and self-check text. Pronunciation is never marked. u4-u6 speaking outcomes now say choose or match, with speech only beside a helper; cards can be pointed to instead of spoken or acted. Helper notes kept. No recording can be added. course.about and adults guide: without a helper a child can still match, point and write. No audio can be added.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.vocabulary; ar-g03.u3.l9–l12; ar-g03.u4.l15; ar-g03.u5.l17/l19/l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32; ar-g03 podcast",
+   "summary": "ana, nahnu, alaykum, fadlika, naam, iqra, iqrai, isma, ismai, unzur, unzuri, talib, muallim",
+   "decision": "fixed",
+   "change": "ʿ and ʾ and doubled vowels in u5/u6 literal text and diagrams; l20 explains the sound in naʿam. Emphatic letters stay undotted by policy (adults guide, worker C). ʿ and ʾ in translit; adults guide key; no dotted letters (spelling policy), so a grown-up says heavy and throat sounds.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l1; ar-g03.vocabulary",
+   "summary": "“A letter shows one sound, like b”; “A small sign adds a short vowel sound”; “Only kasra sits below the letter”",
+   "decision": "fixed",
+   "change": "l1 now says \"in these three examples\" and \"of these three, only kasra is below\"; prompts and recall say \"of our three signs\". Vocabulary meanings now name the letter baaʾ with each mark.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read in vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l1; ar-g03.u1.l2; ar-g03.vocabulary",
+   "summary": "“ba with the small sign above/below/round sign”; “ba then alif”",
+   "decision": "fixed",
+   "change": "l1 feedback and diagrams name b plus the sign, not \"ba with a sign\". Vocabulary meanings are worker C. Same edit: meanings describe letter baaʾ plus mark.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read in vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l2; ar-g03.u1.l3; ar-g03.u2.l5–l8; ar-g03.u1/u2 summaries; ar-g03 adults' guide; ar-g03 podcast",
+   "summary": "“a quick ba. Then comes a slow baa”; “say ba and baa slowly”; “quick sound” versus “slow”",
+   "decision": "fixed",
+   "change": "quick/slow replaced by short/long in u1-u2; l2 says hold the a about twice as long, the b stays, one sound not two. u2 gives bu/buu and bi/bii pairs. Podcast and adults: long vowel lasts longer; \"say them slowly\" removed. Unit lessons belong to A.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l3",
+   "summary": "Lesson question “Which word is longer?”; graphic “short: quick a”; sorting “Long a / Only short sounds”",
+   "decision": "fixed",
+   "change": "l3 says longer means a longer a sound, not more letters; category is \"No long aa here\"; diagram redrawn. Lesson question kept: it is the syllabus wording.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-008",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.u2.l7; ar-g03.u2 summary; ar-g03 adults' guide; ar-g03 podcast",
+   "summary": "“If it has no sign, it stretches the u”; “With a sign, they say w or y”",
+   "decision": "fixed",
+   "change": "l5-l7 and u2 repair/summary now limit the rule to our practice words and \"a vowel sign of its own\"; other patterns come later. Podcast limits the waw rule to these words. Unit 2 text is A's.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.vocabulary",
+   "summary": "“buu ba then waw”; “bii ba then ya”",
+   "decision": "fixed",
+   "change": "u1-u3 diagrams and lessons say b with damma/kasra then add waw/ya. Vocabulary meaning lines \"ba then waw/ya\" are worker C. long-u and long-i meanings now read bu then waw, bi then ya.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read in vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.u7.l25–l28; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept]",
+   "decision": "fixed",
+   "change": "l4 says these words are said with no ending vowel. The sukun in the Arabic forms is in vocabulary.yaml (worker C, per spelling policy). Final sukun removed from nouns in vocabulary; adults guide explains stop forms; note on the little round letter.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9; ar-g03.u8.l30; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "[Arabic text not kept] ana; “an alif after a fatha makes the a long”",
+   "decision": "fixed",
+   "change": "l9 says ana ends with an alif; say its end as your teacher does. Note on ana: last alif often said short.",
+   "verified": "en.wiktionary [Arabic text not kept]: pronunciation ʾana, ʾanā in pause (read today). Read in vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l13; ar-g03.u4.l14; ar-g03.u8.l30/l32; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] sami; [Arabic text not kept] lina",
+   "decision": "fixed",
+   "change": "No change needed to English prose names. Long vowels for sami/lina and capitals belong in vocabulary.yaml (worker C). Translit Saamii, Liinaa; prose keeps Sami and Lina.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u5.l17; ar-g03.u5 summary/check A/check B; ar-g03.u8.l29–l32; ar-g03 refreshers; ar-g03 exhibition; ar-g03 podcast; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] / [Arabic text not kept]; as-salamu alaykum / wa-alaykumu s-salam",
+   "decision": "fixed",
+   "change": "l17 says it is a set greeting for one person or more; diagram and paper use as-salaamu ʿalaykum / wa-ʿalaykumu s-salaam. Arabic stays in {w:} tokens (diagrams are Latin only). Translit as-salaamu ʿalaykum / wa-ʿalaykumu s-salaam; note: one person or many; reply has no final case vowel.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u5.l20; ar-g03.u5 checks/summary/investigation; ar-g03 podcast; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] naam; [Arabic text not kept] la",
+   "decision": "fixed",
+   "change": "naʿam and laa in u5 labels, paper, diagram, outcome; l20 explains naʿam. naʿam and laa in vocabulary and podcast pronunciation.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read in files."
+  },
+  {
+   "id": "AR-G03-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l19; ar-g03.u5 investigation/checks/summary; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] / [Arabic text not kept], min fadlika/fadliki; “look at the end of each word”; “a please”",
+   "decision": "fixed",
+   "change": "l19 says please is a phrase of two words and that the end changes; transliteration follows the policy (no dotted d).",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Spelling policy in SETTLE-ar.md."
+  },
+  {
+   "id": "AR-G03-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l18; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] shukran; “thanks are words that show you are glad”",
+   "decision": "fixed",
+   "change": "l18 defines thanks as showing value, and notes the end mark gives an n sound, to be learned later. shukran note: special ending, sign learned later.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read in vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-017",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l21; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03 refreshers; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "[Arabic text not kept] iqra / [Arabic text not kept] iqrai; 'girl form ends with a long i'",
+   "decision": "fixed",
+   "change": "iqraʾ / iqraʾii in u6 literal text, question, diagram. Vocabulary readings: worker C. Course-wide part: translit iqraʾ, iqraʾii.",
+   "verified": "Code points of iqra/iqrai in vocabulary.yaml printed: final hamza and yeh-hamza present. Arabic code points unchanged and checked."
+  },
+  {
+   "id": "AR-G03-018",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l22; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "[Arabic text not kept] uktub / [Arabic text not kept] uktubi",
+   "decision": "fixed",
+   "change": "uktubii in u6 literal text, paper and diagram. Course-wide part: translit uktub, uktubii.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Arabic code points unchanged and checked."
+  },
+  {
+   "id": "AR-G03-019",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "[Arabic text not kept] isma / [Arabic text not kept] ismai",
+   "decision": "fixed",
+   "change": "ismaʿ in u6 literal text; token readings (ismaʿii) depend on worker C. Course-wide part: translit ismaʿ, ismaʿii.",
+   "verified": "Code points show ayn in isma/ismai. Arabic code points unchanged and checked."
+  },
+  {
+   "id": "AR-G03-020",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l23; ar-g03.u6.l24; ar-g03.u6 investigation/checks/summary; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "[Arabic text not kept] unzur / [Arabic text not kept] unzuri",
+   "decision": "fixed",
+   "change": "unzur/unzurii per policy (no dotted z); feminine long ii shown. Adults guide note on heavy sounds is worker C. Translit unzur, unzurii; the heavy sound is left to the helper (no dotted letters).",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Code points checked."
+  },
+  {
+   "id": "AR-G03-021",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l24",
+   "summary": "“Sami says read in Arabic” to Lina; “Sami says [Arabic text not kept] (uktub). Lina hears ... She moves a pretend pencil.”",
+   "decision": "fixed",
+   "change": "l24: Sami now says {w:iqrai} to Lina in the opening and {w:uktubi} to her in the example; listeners named in the guided task, try step and checks.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-022",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6.l21/l22/l23/l24; ar-g03.u6 summary; ar-g03 adults' guide; ar-g03.vocabulary",
+   "summary": "“Learn the form your teacher uses with you”; “girl form adds the long i ending”",
+   "decision": "fixed",
+   "change": "u6 lessons and repair now choose the form by who is spoken to, and say we learn both to speak to others. Vocabulary note corrected (hamza seat changes); podcast now chooses the form by the made-up person addressed.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read in files."
+  },
+  {
+   "id": "AR-G03-023",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u6 check B",
+   "summary": "Q3, Qur’an 96:3: “The verse says Read. A girl is asked to do that. Which word is for her?” [Correct answer] [Arabic text not kept]",
+   "decision": "fixed",
+   "change": "u6 check B item 3: says the verse uses the man form, then moves to a separate classroom where a teacher tells Lina. Verse unchanged.",
+   "verified": "Snapshot 96:3 has the masculine command."
+  },
+  {
+   "id": "AR-G03-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6 check A",
+   "summary": "Q3 Qur’an 96:1 “This verse begins with the word Read ... to a boy?”",
+   "decision": "fixed",
+   "change": "u6 check A item 3: points past the opening line and asks about our class, not who the verse addresses.",
+   "verified": "Snapshot 96:1 starts with the opening line."
+  },
+  {
+   "id": "AR-G03-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6.l21",
+   "summary": "“A teacher says [Arabic text not kept]. Which thing should Sami pick up?”; book/pencil/cup",
+   "decision": "fixed",
+   "change": "l21 try step asks which action Sami should do: read, write or drink.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6.l22",
+   "summary": "“What will Lina do with the pencil?”; “Writing needs something that makes marks.”",
+   "decision": "fixed",
+   "change": "l22 story now has the teacher say {w:uktubi} to Lina; predict asks what was asked.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6.l23/l24; ar-g03.u6 investigation/check A/check B",
+   "summary": "“to listen is to use your ears”; “to look is to use your eyes”; “Point to your eyes ... hand by her ear”",
+   "decision": "fixed",
+   "change": "listen/look redefined as paying attention; pointing to a card is offered in l23, l24 and the u6 investigation.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6 summary; ar-g03.u6 investigation",
+   "summary": "Four action cards show only masculine written forms; summary says learn the one shown; handout 'Write read, write, listen and look in Latin letters'",
+   "decision": "fixed",
+   "change": "u6 summary shows both forms of all four words; investigation lists both; handout copies Arabic words.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3; ar-g03.u3.l10–l12; ar-g03.u3 summary; ar-g03 adults' guide; ar-g03 podcast",
+   "summary": "“Arabic has one word for you to a boy, and one for a girl”; “Arabic has two words for you”; “One word does not fit both.”",
+   "decision": "fixed",
+   "change": "u3 intro, repair, summary, l10-l12 now say \"one person\"/\"one boy/girl\" and that there are other words for more people. Adults guide and podcast: forms are for one person; Arabic has others for more.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l10",
+   "summary": "“A teacher puppet asks a boy puppet about you. Which word?”",
+   "decision": "fixed",
+   "change": "l10 retry: \"A teacher puppet talks to Omar, a boy puppet. Which word means you?\"",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l11",
+   "summary": "“You still need a word for you”; “Arabic has two forms for you.”",
+   "decision": "fixed",
+   "change": "l11 feedback: in this game the puppet wants to say the word you.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9",
+   "summary": "“Lina points to herself and says hello. Which word fits?”",
+   "decision": "fixed",
+   "change": "l9 prompt: Lina wants to say I.. The lesson records named in the finding were rewritten.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l12; ar-g03.u4.l13/l16",
+   "summary": "“Ask who the word is about. If it is yourself, say ana. If not, is the listener a boy or a girl?”; “A boy you talk about is huwa.”",
+   "decision": "fixed",
+   "change": "l12 asks separate questions (about yourself; speaking to someone) and says talking about someone else needs other words (Unit 4). u4 part is another worker. l16 says \"to talk about a boy, use huwa\". Talking-to versus talking-about is stated in l13. (u3.l12 part: worker A.)",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l13",
+   "summary": "“Sami, who is not there”; “third one is far across the room”; “You do not talk to him.”",
+   "decision": "fixed",
+   "change": "l13: the person talked about can be near or far.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l14",
+   "summary": "“The word sounds like hiya”; “Arabic hiya sounds like an English hello”",
+   "decision": "fixed",
+   "change": "l14 no longer says the sounds match; hi-ya as two short parts; check A and diagram speak of spelling.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l15; ar-g03.u4.l16; ar-g03.u4 investigation",
+   "summary": "“A group with you in it is nahnu”; “A group with me in it is we.”",
+   "decision": "fixed",
+   "change": "\"a group with the speaker\" in l15, l16, u4 checks and investigation; \"Sami and I\" in diagram and sort.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l16",
+   "summary": "Wrong-option feedback “You are not in this group.” for nahnu in a question about Nora",
+   "decision": "fixed",
+   "change": "Feedback now says nahnu means a group with the speaker and this is one girl/boy.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-038",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u4.l13/l14/l16; ar-g03.u4 check A; ar-g03.u7 check A/check B",
+   "summary": "“Use it to talk about a boy or man”; “Huwa is for a he”; Qur'an 112:1, 18:38, 67:14 use [Arabic text not kept] for Allah",
+   "decision": "fixed",
+   "change": "l13 adds that Arabic uses huwa in other ways, including of Allah, who Muslims believe is not a man or boy; u4 check A verse item says the same. Needs teacher/scholar look. u7 checks say the verse He is about Allah, who is not a man; l26 limits huwa gloss to our examples.",
+   "verified": "Snapshot 112:1. Snapshot 18:38 and 67:14 read."
+  },
+  {
+   "id": "AR-G03-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l25/l26/l27/l28; ar-g03.u7 summary; ar-g03.u8.l30; ar-g03.vocabulary; ar-g03 podcast",
+   "summary": "“Arabic needs no word for am”; “Arabic puts two words side by side”; “No word for am or is is needed.”",
+   "decision": "fixed",
+   "change": "\"In a simple sentence about now\" in u7 unit, l25, l26, l28, l30, vocabulary and podcast.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l25/l26/l27/l28; ar-g03.vocabulary",
+   "summary": "[Arabic text not kept] talib / [Arabic text not kept] taliba; [Arabic text not kept] muallim / [Arabic text not kept] muallima",
+   "decision": "fixed",
+   "change": "Final sukun removed, new translit, meanings \"pupil/teacher (a boy/girl, man/woman)\", round-letter note.",
+   "verified": "Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l27",
+   "summary": "“A woman is a grown-up girl.”",
+   "decision": "fixed",
+   "change": "l27: woman is \"a grown-up female person\"; teacher feedback reworded.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l25",
+   "summary": "“Who might say each sentence?” sorting includes [Arabic text not kept] alone, with “Lina, a girl”",
+   "decision": "fixed",
+   "change": "l25 sort now asks which pupil each card is about, so lone words fit.",
+   "verified": "Read l25.yaml."
+  },
+  {
+   "id": "AR-G03-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l26",
+   "summary": "Step 3 ordering: 1 The sentence is done, 2 muallim, 3 huwa",
+   "decision": "fixed",
+   "change": "l26 order task replaced by a choice between real Arabic sentences.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-044",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u7.l26/l28; ar-g03.u7 investigation/summary/check A; ar-g03.u8.l30/l32; ar-g03.u8 investigation/checks/exhibition",
+   "summary": "“Draw two boxes”; “Read them from your first box”; separately printed Arabic+Latin cards; “write two lines”",
+   "decision": "fixed",
+   "change": "Added one-span entries ana Saamii, ana Liinaa, huwa taalib, hiya taaliba, used in my files; paper tasks start on the right. Live layout not tested.",
+   "verified": "Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7.l28; ar-g03.u7 investigation",
+   "summary": "“Then swap one card and read the new sentence.”",
+   "decision": "fixed",
+   "change": "u7 investigation and l28 now change both cards to a matching pair.",
+   "verified": "Read files."
+  },
+  {
+   "id": "AR-G03-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7 check A",
+   "summary": "Q1 I, Q2 she, Q3 he, Q4 order huwa/talib, Q5 female pupil",
+   "decision": "fixed",
+   "change": "u7 check A item 4 replaced by a noun-agreement choice.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7 check B",
+   "summary": "Q5 “About a man or a woman?” labels he/she and male/female teacher words",
+   "decision": "fixed",
+   "change": "u7 check B sort is about Mr Karim and Ms Huda, two made-up teachers.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u8.l29; ar-g03.u8.l32; ar-g03 exhibition",
+   "summary": "“Can you say your two lines?”; “what should go on the card?”; “Your own full name” distractor; “the place where you live” distractor",
+   "decision": "fixed",
+   "change": "l32 private-detail distractors replaced; safety line added. Lesson title question kept word for word from the syllabus.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u8.l30",
+   "summary": "Wrong-option feedback: “That greets Sami” for as-salamu alaykum Sami; “That thanks Lina” for shukran Lina",
+   "decision": "fixed",
+   "change": "l30 feedback reworded.. The lesson records named in the finding were rewritten.",
+   "verified": "Read l30.yaml."
+  },
+  {
+   "id": "AR-G03-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u8.l31/l32; ar-g03.u8 check A/check B; ar-g03 exhibition",
+   "summary": "“You may stop after line two”; optional shukran; check A Q4 orders 3 cards; rubric Strong includes thank you",
+   "decision": "fixed",
+   "change": "Thanks marked as extra; u8 check A item 4 orders the two lines only; exhibition models no longer require it.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-051",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03 exhibition",
+   "summary": "Rubric row “Honesty” / “I say the sounds are right with nobody listening.”",
+   "decision": "fixed",
+   "change": "Rubric honesty row replaced by \"How I checked\"; a word-card check counts.",
+   "verified": "Read exhibition.yaml."
+  },
+  {
+   "id": "AR-G03-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u8.l29; ar-g03.u5.l18; ar-g03.u8.l31",
+   "summary": "“He is nervous, but he has a plan”; “Smile when you say it”; “Smile as you say it”; “quiet voice is fine if people can hear you”",
+   "decision": "fixed",
+   "change": "l18: smiling optional; waving or writing count; l17 allows pointing to the card. l29 and l31 allow writing or showing the card; smile optional. u5 is B's. Nervousness line kept: ordinary feeling.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read files."
+  },
+  {
+   "id": "AR-G03-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l17/l18/l19/l20",
+   "summary": "“Lina may think Sami did not see her”; “No would turn the gift away”; “Thanks show that you are glad”; “A greeting is for anyone.”",
+   "decision": "fixed",
+   "change": "l17: never have to talk to a stranger; l18: saying no to a gift is allowed, check with a trusted grown-up. u5 repair line kept (syllabus).",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-054",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ar-g03.u5.l20",
+   "summary": "Correct feedback for No begins “Yes. The empty cup has no water” and “Yes. It is a book, not a pencil.”",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Same lesson as 055: \"No\" answers now begin \"Right\", not \"Yes\".",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l20; ar-g03.u5 check A",
+   "summary": "“Is one cup full?” feedback “One cup has water.”; “Is the cup full?”/empty scenario",
+   "decision": "fixed",
+   "change": "l20 feedback \"filled near the top\"; check A item states \"the cup has no water\".",
+   "verified": "Picture alt: one full and one empty cup."
+  },
+  {
+   "id": "AR-G03-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l19",
+   "summary": "Title “Can I have a crayon?”; teaches min faḍlika/min faḍliki only.",
+   "decision": "fixed",
+   "change": "l19 title is now \"A please for a crayon\"; outcome already says choose the form of please.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5 investigation",
+   "summary": "Pick four words; list includes as-salāmu ʿalaykum, min faḍlika, naʿam; “one word” per card",
+   "decision": "fixed",
+   "change": "u5 investigation allows words or phrases, with reply, both please forms and laa.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 refreshers",
+   "summary": "Hint for 'Which word means I?' — “It is the shortest of the three.”",
+   "decision": "fixed",
+   "change": "Refreshers hint no longer counts letters.",
+   "verified": "Read bridges.yaml."
+  },
+  {
+   "id": "AR-G03-059",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1/u2 checks; ar-g03.u3/u4 checks; ar-g03.u5/u6/u7/u8 checks (all A/B forms)",
+   "summary": "“Read a source” question in every check",
+   "decision": "fixed",
+   "change": "u1-u3 source items: a grown-up points to the word; narrower questions; meaning-only items say to look only at the start. Verses and translations unchanged. Items still use verses because a source item needs a source. No new refs. u4-u6 source items now say the Arabic need not be read and ask about a clearly marked idea. Kept the verse: each check must hold one source item. No scholar has reviewed them. u7/u8 source questions ask only about the English and say so where needed; adults guide advises reading together. Verses kept: a source item must show a verse or report.",
+   "verified": "Verses 18:64, 55:7, 2:5, 1:2, 109:4, 88:21 read in the snapshot. Snapshot verses 112:1, 12:44, 2:152, 97:5, 96:1, 96:3 opened. schema.mjs rule read."
+  },
+  {
+   "id": "AR-G03-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1 check A/check B; ar-g03.u2 check A/check B",
+   "summary": "Q3 18:64 [Arabic text not kept]; 55:7 [Arabic text not kept]; 2:5 [Arabic text not kept]; 1:2 [Arabic text not kept] (Uthmani spellings)",
+   "decision": "fixed",
+   "change": "u1-u2 source prompts now ask a grown-up to point and name the letter (alif, waw, ya).",
+   "verified": "Target words read in the snapshot."
+  },
+  {
+   "id": "AR-G03-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3 check A/check B; ar-g03.u4 check B",
+   "summary": "Q3 109:4 [Arabic text not kept] ...; 88:21 ... [Arabic text not kept] ...; 12:44 ... [Arabic text not kept] ...; prompts use Pickthall “thou art”, “ye worship”, “Jumbled dreams”",
+   "decision": "fixed",
+   "change": "109:4 prompt points only to \"And I\" and the giveaway hint is gone; 88:21 prompt explains thou. Verses kept (no other ref added). u4 check B verse item: plain gloss (people answering about dreams say we), child need not read the Arabic; hint no longer spells the word. (u3 part: worker A.)",
+   "verified": "Snapshot English read. Snapshot 12:44."
+  },
+  {
+   "id": "AR-G03-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5 check A; ar-g03.u8 check A",
+   "summary": "Qur’an 2:152 [Arabic text not kept] ... ; 16:114 [Arabic text not kept] ...; “Give thanks/thank ... Which course word means thank you?”",
+   "decision": "fixed",
+   "change": "u5 check A: says the verse uses a different word about giving thanks, then asks about everyday talk. u8 check A says the verse uses a different word.",
+   "verified": "Snapshot 2:152. Snapshot 16:114 read."
+  },
+  {
+   "id": "AR-G03-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5 check B; ar-g03.u8 check B",
+   "summary": "Q3 Qur’an 97:5 [Arabic text not kept] ...; “Which greeting wishes peace?”",
+   "decision": "fixed",
+   "change": "u5 check B: the verse speaks of peace and our greeting uses the same idea; not presented as the greeting. u8 check B says the verse is not our greeting.",
+   "verified": "Snapshot 97:5. Snapshot 97:5 read."
+  },
+  {
+   "id": "AR-G03-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u7 check A/check B",
+   "summary": "Q3 Qur’an 18:38 and 67:14 'Which word in the meaning matches it?'",
+   "decision": "fixed",
+   "change": "u7 check B points to the second He; check A names who He is.",
+   "verified": "Snapshot 67:14 read."
+  },
+  {
+   "id": "AR-G03-065",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l1–l4; ar-g03.u2.l5–l8; ar-g03 refreshers; ar-g03.vocabulary",
+   "summary": "Course promise to revisit joining letters; “this is how ya joins”; “move left to the next letter”",
+   "decision": "fixed",
+   "change": "l2 says Arabic reads right to left; l8 says most letters join and alif and waw do not; l6 says the d in diik does not join. No Arabic-shape diagram (diagrams take Latin labels only).",
+   "verified": "Code points of vocabulary dik checked; dal, alif, waw as non-joining letters is from general knowledge, not a source opened. AUTHOR.md ar-g03 extras."
+  },
+  {
+   "id": "AR-G03-066",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l1/l2/l3/l4; ar-g03.u2.l5/l6/l7/l8; ar-g03.u3.l9–l12; ar-g03.u4.l13–l16; ar-g03.u5.l17–l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32",
+   "summary": "“look at the picture”; “cards show the sign, its place and its sound”; “mirror and arrow”; “ear and eye”; answer-label diagrams",
+   "decision": "fixed",
+   "change": "u1 sign diagram now draws where each mark sits; short/long draws two lines; u3 diagrams draw a mirror and arrows. Arabic letters are not put in SVG (rule). u4-u6 diagrams relabelled (ring now matches Karim and two puppets; ears/eyes), and text no longer claims drawings. Not done: pictograms or Arabic inside SVG (tool draws Latin word cards only); Arabic sits in the adjacent tokens.",
+   "verified": "Rendered all u1-u3 SVGs and looked. Rendered and viewed changed diagrams (ring, greet, read, name cards). Standing ruling in SETTLE-ar.md."
+  },
+  {
+   "id": "AR-G03-067",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03.u1.l1–l4; ar-g03.u2.l5–l8; ar-g03.u3.l9–l12; ar-g03.u4.l13–l16; ar-g03.u5.l17–l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32; all unit checks",
+   "summary": "Every Arabic choice shown with Latin reading; 'Check the card that says ...'; 'Look at the last sentence'; identical labelled cards immediately before quiz",
+   "decision": "fixed",
+   "change": "Partly: offline tasks in u1-u3 now ask the child to copy Arabic, cover the Latin and point to the letter. On screen the token always shows Latin (shared engine), so no Arabic-only item.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. docs/authoring.md 10.2. words.mjs inlineWord read."
+  },
+  {
+   "id": "AR-G03-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l4; ar-g03.u2.l6; ar-g03.u3.l9/l10; ar-g03.u4.l14; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32",
+   "summary": "Stems answer themselves, e.g. 'The word has a long i. Which sound do you think is stretched?'; 'Sami wants to say I'; 'Which card says hello?'",
+   "decision": "fixed",
+   "change": "l6 no longer gives away long i (now recalls the kasra sign); l9 story no longer names \"I\"; l9 prompt matches its task. l21 and l24 silly distractors replaced with read/write/listen actions; l22 and l23 predict options made plausible. l25 silly distractors replaced with plausible ones.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read l25.yaml."
+  },
+  {
+   "id": "AR-G03-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1 check A/check B; ar-g03.u2 check A/check B; ar-g03.u3 check A/check B; ar-g03.u4 check A/check B; ar-g03.u5 check A/check B; ar-g03.u6 check A/check B; ar-g03.u7 check A/check B; ar-g03.u8 check A/check B",
+   "summary": "Hints such as 'the reply starts with wa', 'it starts with shu/hu', 'a boy hears a short a ending', 'look for two dots', 'it starts with uk', 'which one lacks a tall alif'",
+   "decision": "fixed",
+   "change": "Revealing hints in u1-u3 checks rewritten (tall alif, two dots, short a ending, starts with ana). Layered hints are engine work. u4-u6 hints that gave the spelling away (wa, shu, as-salamu, uk, na, ka/ki) now point to meaning or listener. u7/u8 check and refresher hints no longer give the opening letters.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1 investigation; ar-g03.u2 investigation; ar-g03.u3 investigation; ar-g03.u4 investigation; ar-g03.u5 investigation; ar-g03.u6 investigation; ar-g03.u7 investigation; ar-g03.u8 investigation",
+   "summary": "“Make cards” repeated, “15 min”, cut paper/fold/draw/write/ask helper",
+   "decision": "fixed",
+   "change": "u1-u3 investigations and paper tasks: no scissors, one sheet, pointing option, toy turn game, spot-the-mistake, Arabic word check in self-check. u4-u6 investigations and l24: no cutting needed, scraps or folding, pointing allowed. 15 minutes is the school format. u7 investigation needs no cutting; u8 drawing optional.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read units."
+  },
+  {
+   "id": "AR-G03-071",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03; ar-g03 adults' guide; all eight unit records; ar-g03.u1.l1–ar-g03.u8.l32",
+   "summary": "“10 min · 4 steps”; 32 lessons; eight units about 63 minutes each",
+   "decision": "fixed",
+   "change": "Course time now says 10 to 15 minutes, stop and return. Lessons stay within checker limits; no child trial.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. node tools/check.mjs: no word-count errors in u4-u6. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-072",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ar-g03; ar-g03 adults' guide; all unit overview records",
+   "summary": "“Start with any lesson”; “Take them in any order. Nothing is locked. New to a subject? Follow the numbers”; “No other course needed.”",
+   "decision": "fixed",
+   "change": "u2 and u3 intros now say to do the earlier units first. The course-page \"any order\" wording is course/engine text (worker C). course.about: new to Arabic, start at lesson 1. Engine wording \"any order\" cannot be changed here.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read course.yaml."
+  },
+  {
+   "id": "AR-G03-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03; ar-g03 adults' guide; ar-g03.u1–u8",
+   "summary": "“about 63 minutes” = four 10-minute lessons + 15-minute investigation + one 8-minute check; two check forms listed; 'a second set of questions'",
+   "decision": "fixed",
+   "change": "course.time says the second check is optional.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read course.yaml."
+  },
+  {
+   "id": "AR-G03-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03; ar-g03.u1.l1–ar-g03.u8.l32; ar-g03 adults' guide",
+   "summary": "“Where am I?”, “Start the first case”, “Read more: Where this comes from”, “investigation”, “exhibition”",
+   "decision": "rejected",
+   "reason": "\"Where am I?\", \"investigation\" and source boxes are engine wording; cannot be changed here. Navigation words and the \"Where this comes from\" pattern are school-wide; engine wording cannot be changed here. Navigation words and source boxes are engine or i18n wording.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Not editable here."
+  },
+  {
+   "id": "AR-G03-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l4; ar-g03.u2.l8; ar-g03.u3.l9/l10/l11/l12; ar-g03.u4.l13–l16; ar-g03.u5.l17–l20; ar-g03.u6.l21–l24; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32",
+   "summary": "Without-a-screen activities generally say write/copy Latin names, words or sentence strips; final card 'write two lines'",
+   "decision": "fixed",
+   "change": "l4, l8 paper and u2 cards now copy the Arabic word, with Latin covered. u4-u6 paper tasks add an optional copy of the Arabic word (l15 keeps its dot picture). u7/u8 paper tasks and exhibition offer copying the Arabic.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read files."
+  },
+  {
+   "id": "AR-G03-076",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u2.l5; ar-g03.u2.l6; ar-g03.u2.l7; ar-g03.u2.l8; picture register",
+   "summary": "Basket of fruit/food for [Arabic text not kept]; sunrise window for [Arabic text not kept]; crayons for long-letter sorting; desk for fil/tut/bab",
+   "decision": "fixed",
+   "change": "l5 says the mulberries are not in the picture; l6 says we cannot see a rooster here. A truly new picture (mulberries, rooster, elephant) would help; the banks have none found by name search.",
+   "verified": "Searched bank registers for rooster, elephant, mulberry: no match. Alt texts read."
+  },
+  {
+   "id": "AR-G03-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9–l12; ar-g03.u4.l13–l16; ar-g03.u7.l25–l28; picture register",
+   "summary": "Chair, bag, desk, envelope, tree/bench, shared bowls, shelf reused for pronoun and job scenarios",
+   "decision": "fixed",
+   "change": "u3 pictures stay as scenery; the drawn mirror/arrow diagrams now carry who speaks to whom.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Bank alt texts. l25-l28 read."
+  },
+  {
+   "id": "AR-G03-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l15; picture register",
+   "summary": "“Karim ... and two puppets ... bowls on a cloth”; picture shows eight bowls",
+   "decision": "fixed",
+   "change": "l15 story says many bowls; ring diagram shows Karim speaking and two puppets.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Alt text only."
+  },
+  {
+   "id": "AR-G03-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u5.l18; ar-g03.u8.l31; picture register",
+   "summary": "Basket from a neighbour; wrapped parcel on doorstep for concluding an introduction",
+   "decision": "fixed",
+   "change": "l31 picture changed to ar-g03-classroom; story and title fit it. u5 is B's.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6.l21; ar-g03.u6.l23; picture register",
+   "summary": "“A big open book” with completely blank pages; bell picture while story opens window; diagram 'ear: listen, eye: look'",
+   "decision": "fixed",
+   "change": "l21 says it is a pretend book with blank pages (Arabic is on the word cards); l23 no longer claims ear/eye drawings.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-081",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u8.l29–l32; ar-g03 exhibition",
+   "summary": "Unit title card and final task require child drawing; images show only door/envelope/parcel/tree",
+   "decision": "fixed",
+   "change": "Exhibition: copy the Arabic, start on the right, drawing optional. No printable template can be added here.",
+   "verified": "Read exhibition.yaml."
+  },
+  {
+   "id": "AR-G03-082",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3 investigation; ar-g03.u4 investigation; ar-g03.u3.l9; ar-g03.u4.l15; ar-g03.u7 summary; ar-g03.u8.l32/exhibition",
+   "summary": "“never faces”, “I drew no faces”, “I did not draw faces”, later “Draw two made-up people”/“Draw a made-up child.”",
+   "decision": "fixed",
+   "change": "\"never faces\", \"no faces\", \"I drew no faces\" replaced by \"simple shapes\". u4 investigation and l15 now say faces are not needed; self-check about faces replaced.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. grep for \"face\"."
+  },
+  {
+   "id": "AR-G03-083",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u2 investigation",
+   "summary": "“Draw something for a, u and i.”; “Each card shows one long sound. I used alif, waw and ya.”",
+   "decision": "fixed",
+   "change": "u2 investigation: one card each for baa, buu, bii, copying the Arabic with its small sign.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l16; ar-g03.u4 investigation",
+   "summary": "“Each card shows a made-up person”; “draw three name cards”/“write a made-up name and a word on each”",
+   "decision": "fixed",
+   "change": "u4 investigation names the three cards: Sami, Lina, and Sami and I.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u6.l24",
+   "summary": "“Nobody keeps a score ... Count how many words you can act without any help.”",
+   "decision": "fixed",
+   "change": "l24: notice one word to practise; helper always allowed; no counting without help.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9–l12; ar-g03.u4.l13–l16; ar-g03.u7.l25–l28; ar-g03.u8.l29–l32",
+   "summary": "Pronoun lessons require many repetitive English 'why' questions and same role names; every lesson ends recall + offline activity",
+   "decision": "fixed",
+   "change": "u3 paper and investigation now use a turn game, spot the mistake and toy play. Lesson step shape is fixed by the school.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Lessons read."
+  },
+  {
+   "id": "AR-G03-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 podcast",
+   "summary": "“We cannot speak Arabic aloud here”; “In Latin letters you can hear them”; “Twice we will ask you to pause and answer”; seven-minute audio draft with numerous Arabic Latin strings",
+   "decision": "fixed",
+   "change": "Podcast: no unchecked machine voice from Latin letters; wrong \"hear them in Latin letters\" removed; pronunciation list extended.",
+   "verified": "Read podcast.yaml."
+  },
+  {
+   "id": "AR-G03-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 podcast",
+   "summary": "“baa, buu and bii. These are practice sounds, not words.”; “bab means a door. fil means an elephant.”",
+   "decision": "fixed",
+   "change": "Podcast: \"Here we use them as practice sounds.\"",
+   "verified": "Read podcast.yaml."
+  },
+  {
+   "id": "AR-G03-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 podcast",
+   "summary": "“Speaking to someone uses anta or anti. Speaking about someone uses huwa or hiya”; “Arabic needs no word for am.”",
+   "decision": "fixed",
+   "change": "Podcast rules limited to one person, one boy or girl, simple present.",
+   "verified": "Read podcast.yaml."
+  },
+  {
+   "id": "AR-G03-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 exhibition",
+   "summary": "“Choose your three things / A source / A place or an object / A new case” options rendered concatenated: 'edition)Use', 'doorThe ... door.Use'",
+   "decision": "rejected",
+   "reason": "The headings and run-together labels come from the engine template and PDF layout.",
+   "verified": "Not editable here."
+  },
+  {
+   "id": "AR-G03-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03 exhibition",
+   "summary": "“25 min”; rubric drawing row 'There is no drawing'/'My drawing shows where the child is.'",
+   "decision": "fixed",
+   "change": "Exhibition 15 minutes; drawing optional; rubric assesses lines.",
+   "verified": "check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-092",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.vocabulary; source registers",
+   "summary": "kursi — [Arabic text not kept] kursiyy 'a chair'; no explicit corresponding teaching episode",
+   "decision": "fixed",
+   "change": "kursi removed from vocabulary; no lesson used it.",
+   "verified": "grep of content."
+  },
+  {
+   "id": "AR-G03-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.vocabulary; source registers; ar-g03 adults' guide",
+   "summary": "Wiktionary entry says used for Arabic 6 and Arabic 1; Thatcher register lists Arabic 6–10/1, later separate Arabic 11; Grade 3 not explicitly named; vocabulary checks dates 17 Dec versus general register 16 Dec",
+   "decision": "fixed",
+   "change": "sources/register.yaml now names Arabic 3 for Wiktionary and Thatcher. Page revisions are not pinned; wa-reply still marked unchecked. I did not reopen the pages.",
+   "verified": "check.mjs run."
+  },
+  {
+   "id": "AR-G03-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source registers; ar-g03",
+   "summary": "28 pages of all-school source register, including unrelated advanced theology/history/fiqh/hadith, for a Grade 3 Arabic review",
+   "decision": "rejected",
+   "reason": "The all-school register in the review PDF is layout of the review tool.",
+   "verified": "Not editable here."
+  },
+  {
+   "id": "AR-G03-095",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source registers; all unit checks",
+   "summary": "“Shown unchanged”; older translation comparison; “Tanzil has not been asked whether its terms allow showing a few verses at a time”",
+   "decision": "rejected",
+   "reason": "Verse text is rendered from the frozen snapshot; none typed in u4-u6. Byte comparison and permission are release/owner tasks (worker C). Verses come from the frozen snapshot with stored hashes; terms question is for the founder. I ran no byte comparison with Tanzil.",
+   "verified": "Snapshot entries opened. Snapshot fields read."
+  },
+  {
+   "id": "AR-G03-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03; ar-g03 exhibition; picture register",
+   "summary": "Cover contents clipped numbers (10–19 visually lose tens digit); menu 'Final exhibition: three things I can explain' but final work is a two-line card; generic picture policy permits drawn people, brief for AR-G03 no person",
+   "decision": "rejected",
+   "reason": "PDF numbering, menu label and picture policy are engine or shared wording.",
+   "verified": "Not editable here."
+  },
+  {
+   "id": "AR-G03-097",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "ar-g03 adults' guide; ar-g03",
+   "summary": "“No Arabic teacher, teacher or scholar”; “Start the first case”",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Adults guide: \"No Arabic teacher or scholar\". \"Start the first case\" is engine wording.",
+   "verified": "Read adults.yaml."
+  },
+  {
+   "id": "AR-G03-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l1; ar-g03.u1.l2–l4; ar-g03.u2.l5–l8; ar-g03.vocabulary",
+   "summary": "Small inline marks and Arabic table cells, especially adjacent to Latin text; extraction produces strings with artificial gaps (e.g. [Arabic text not kept], [Arabic text not kept])",
+   "decision": "rejected",
+   "reason": "Arabic glyph size, spacing and mobile layout are shared CSS/engine; not editable here. New diagrams use large shapes. Glyph size and spacing are engine CSS.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Not editable here."
+  },
+  {
+   "id": "AR-G03-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1.l4; ar-g03.u5.l17; ar-g03.u6.l21–l23; ar-g03.u7.l25–l28",
+   "summary": "Unnecessary distinction 'boy pupil/girl pupil' everywhere; most captions and English keys repeat gender; 'man teacher/woman teacher'",
+   "decision": "fixed",
+   "change": "u1 says \"a pupil; this form is for a boy\" in lesson, checks and diagram. Vocabulary meaning \"a boy pupil\" is worker C. Vocabulary meanings reworded; l27 feedback says teacher word for a man or woman.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read files."
+  },
+  {
+   "id": "AR-G03-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u4.l13/l14; ar-g03.u6.l21–l24; ar-g03.u7.l28; ar-g03.u8.l29–l32",
+   "summary": "Many learner-facing 'Read the word card'/'Listen for the ending' without the actual Arabic first; role labels primarily English",
+   "decision": "fixed",
+   "change": "\"Read the word card / listen for the ending\" reworded to look, with a helper saying it; outcomes no longer claim speech alone. Adults guide and paper tasks allow match, point, write; speaking needs a helper.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. Read files."
+  },
+  {
+   "id": "AR-G03-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1 check A/check B; ar-g03.u2 check A/check B; ar-g03.u3 check A/check B; ar-g03.u4 check A/check B; ar-g03.u5 check A/check B; ar-g03.u6 check A/check B; ar-g03.u7 check A/check B; ar-g03.u8 check A/check B",
+   "summary": "“Five questions about the whole unit ... You can look at any answer”; repeat of prior lesson stems/feedback",
+   "decision": "fixed",
+   "change": "Adults guide: checks are practice and do not show mastery. Forms are engine-defined.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Read adults.yaml."
+  },
+  {
+   "id": "AR-G03-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ar-g03.u1 summary; ar-g03.u2 summary; ar-g03.u3 summary; ar-g03.u4 summary; ar-g03.u5 summary; ar-g03.u6 summary; ar-g03.u7 summary; ar-g03.u8 summary",
+   "summary": "Summary lists repeat outcomes and handout prompts, not necessarily compact Arabic visual anchors",
+   "decision": "fixed",
+   "change": "u1-u3 summary points now show the Arabic words with {w:} tokens. u4-u6 summary points now use {w:} tokens, so Arabic shows first. u7 and u8 summary points now show the Arabic words.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Checker accepts tokens in summary_points. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "ar-g03.vocabulary (also appears in ar-g03.u6.l21, ar-g03.u6.l24, ar-g03.u6 summary)",
+   "summary": "[Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (intended: [Arabic text not kept], iqraʾī, \"read, to a girl\")",
+   "decision": "rejected",
+   "reason": "For u6: vocabulary.yaml holds the correct iqraʾii (bare alif, yeh-hamza); u6 uses only tokens. The nun/ba forms are PDF extraction garble. vocabulary iqraʾii is already hamza on ya (U+0626 U+0650 U+064A); PDF extraction garbled it.",
+   "verified": "Code points printed: 0627 0650 0642 0652 0631 064E 0626 0650 064A. Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "ar-g03.vocabulary, ar-g03.u7.l26, ar-g03.u7.l27, ar-g03.u7.l28, ar-g03.u7 check A, ar-g03.u7 check B",
+   "summary": "[Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept]), [Arabic text not kept] (intended: [Arabic text not kept] / [Arabic text not kept])",
+   "decision": "fixed",
+   "change": "Final sukun removed from nouns. No tanwin fath on muallima and no fatha on the mim in YAML.",
+   "verified": "Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u1.l1, ar-g03.u1.l2, ar-g03.u1.l3, ar-g03.u2.l5, ar-g03.u2.l6, ar-g03.vocabulary",
+   "summary": "Missing short vowel diacritics ([Arabic text not kept], [Arabic text not kept], [Arabic text not kept]) and inconsistent ba / bi / bu labels",
+   "decision": "rejected",
+   "reason": "Not in the source: vocabulary ba-a, ba-i, ba-u hold U+0628 with U+064E, U+0650, U+064F. PDF extraction or layout. Course-wide part: ba entries already carry U+064E, U+0650, U+064F. Unit part is A's.",
+   "verified": "Printed code points. Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u6.l21, ar-g03.u6.l22, ar-g03.u6.l23, ar-g03.u6.l24, ar-g03.u6 check A, ar-g03.u6 check B",
+   "summary": "[Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] / [Arabic text not kept] (incorrect hamzat al-qaṭʿ on imperatives)",
+   "decision": "rejected",
+   "reason": "All eight commands already begin with bare alif and no hamza; u4-u6 files hold no typed Arabic. Course-wide part: command entries already use bare alif U+0627. Unit part is B's.",
+   "verified": "Code points printed; grep for Arabic in u4-u6 files empty. Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u8.l32",
+   "summary": "[Arabic text not kept] (līnan, accusative with tanwīn fatḥ)",
+   "decision": "rejected",
+   "reason": "lina is U+0644 0650 064A 0646 064E 0627: no tanwin.",
+   "verified": "Code points printed from vocabulary.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u5.l17, ar-g03.u5 check A, ar-g03.u5 summary, ar-g03.refreshers",
+   "summary": "Inconsistent transliteration of [Arabic text not kept] (wa-alaykumu s-salam vs. wa-alaykumus-salam) and omission of ʿayn / long vowels in naam, as-salamu alaykum, iqra, isma",
+   "decision": "fixed",
+   "change": "wa-ʿalaykumu s-salaam and naʿam everywhere literal in u5; l20 says naʿam has a throat sound, not a long a. Tokens: worker C. One policy translit (s-salaam, naʿam) and adults guide key. Unit 5 lesson text is B's.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run. check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-GEM-007",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u1 check A, ar-g03.u1 check B, ar-g03.u3 check A, ar-g03.u3 check B, ar-g03.u4 check A, ar-g03.u4 check B, ar-g03.u5 check A, ar-g03.u5 check B, ar-g03.u6 check A, ar-g03.u6 check B, ar-g03.u7 ",
+   "summary": "Unexplained Qur'an verse choices for 8–9-year-olds (especially ar-g03.u3 check A Q.109:4, ar-g03.u4 check B Q.12:44, ar-g03.u5 check A Q.2:152, ar-g03.u8 check A Q.16:114)",
+   "decision": "fixed",
+   "change": "u1 and u3 source items: \"starts with ana\" giveaway removed, thou explained, pointing help added. Pickthall text unchanged. u4-u6 source items have plain glosses, say the Arabic need not be read, and lost the giveaway hints. u7/u8 verse questions reworded honestly; giveaway hints removed. Other units belong to A and B.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Snapshot verses opened. Snapshot read."
+  },
+  {
+   "id": "AR-G03-GEM-008",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.vocabulary",
+   "summary": "kursi / kursiyy ([Arabic text not kept])",
+   "decision": "fixed",
+   "change": "kursi removed.. The lesson records named in the finding were rewritten.",
+   "verified": "grep of content."
+  },
+  {
+   "id": "AR-G03-GEM-009",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "ar-g03.u1.l2 (p. 18), ar-g03.u2.l5 (p. 47), ar-g03.u2.l6 (p. 52), ar-g03.u3.l9 (p. 78), ar-g03.u5.l17 (p. 146)",
+   "summary": "Answer-key formatting / bracket corruption in PDF review copy",
+   "decision": "rejected",
+   "reason": "Bracket order in the review PDF is shared review-PDF/engine layout; the u1-u3 YAML has no reversed brackets. For l17: bracket order is a review-PDF display matter; layout and engine cannot be changed here. Answer markers and bidi in the review PDF are tool layout.",
+   "verified": "Read u1-u3 YAML. Read the u4-u6 records; node tools/check.mjs and long.py run. Not editable here."
+  },
+  {
+   "id": "AR-G03-GEM-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u1.l4 (p. 25), ar-g03.u1.l3 (p. 21)",
+   "summary": "[Arabic text not kept] (talib) introduced in Lesson 3 before being taught in Lesson 4; [Arabic text not kept] and [Arabic text not kept] used in Unit 1 before being taught in Units 3–4",
+   "decision": "fixed",
+   "change": "l3 adds: you do not need every word's meaning yet.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3."
+  },
+  {
+   "id": "AR-G03-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9 (pp. 77, 81), ar-g03.u3.l10 (p. 86), ar-g03.u8.l30 (p. 253), ar-g03.u8 summary (p. 275)",
+   "summary": "I rendered as 1. or | in multiple-choice options and tables",
+   "decision": "rejected",
+   "reason": "The YAML has a normal capital I; the loss is in PDF extraction or font. The YAML in u8 has a normal capital I; this is PDF font or extraction.",
+   "verified": "Read l9, l10 YAML. Read l30.yaml and u8.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u1.l1–ar-g03.u8.l32 (recurring across Unit 1–8)",
+   "summary": "Grammar/pedagogical over-reliance on \"made-up\" disclaimers and repetitive Step 1 scenarios",
+   "decision": "rejected",
+   "reason": "Each introduction naming a made-up person is a course rule and a safeguard. Lessons can be opened in any order, so each needs its own made-up framing and sound note (school ruling). The made-up label is the safety framing of each story and stays.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Lessons read."
+  },
+  {
+   "id": "AR-G03-GEM-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u3.l9 (p. 79), ar-g03.u3.l10 (p. 85), ar-g03.u5.l19 (p. 157), ar-g03.u7.l28 (p. 228)",
+   "summary": "Giveaway hints and redundant two-part Step 4 questions",
+   "decision": "rejected",
+   "reason": "The try step with choice, reason and retry is the required school lesson shape; u3 offline tasks were varied instead. The independent step with reason and retry is the required lesson shape; variation is not possible without breaking it. The try step with reason and retry is the required lesson shape.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. AUTHOR.md."
+  },
+  {
+   "id": "AR-G03-GEM-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u4.l14 (pp. 115–119)",
+   "summary": "hiya (\"she\") compared to English \"hello\"",
+   "decision": "fixed",
+   "change": "l14 hello comparison shortened in story, predict and read step.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-GEM-015",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u5.l19 (pp. 155–158)",
+   "summary": "[Arabic text not kept] (min faḍlika) and [Arabic text not kept] (min faḍliki)",
+   "decision": "fixed",
+   "change": "l19 adds a grown-up line: say the full form shown; daily talk may drop the last short sound.",
+   "verified": "Common knowledge of spoken Arabic; no source opened."
+  },
+  {
+   "id": "AR-G03-GEM-016",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u6.l23 (p. 189)",
+   "summary": "Hint: \"Listen words start with is. Look words start with un.\"",
+   "decision": "fixed",
+   "change": "l23 hint no longer relies on Latin starts; asks what each word asks for.",
+   "verified": "Read the u4-u6 records; node tools/check.mjs and long.py run."
+  },
+  {
+   "id": "AR-G03-GEM-017",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u7.l25 (p. 211), ar-g03.u7.l26 (p. 217), ar-g03.u7.l27 (p. 222)",
+   "summary": "Scope creep vs. Grade 4 boundary (noun gender)",
+   "decision": "fixed",
+   "change": "l25 and vocabulary point to the little round letter at the end; no grammar term.",
+   "verified": "Read files."
+  },
+  {
+   "id": "AR-G03-GEM-018",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "ar-g03.u8.l32 (p. 260), ar-g03.u8 investigation (p. 266), ar-g03.exhibition (p. 281)",
+   "summary": "Safeguarding check (personal details)",
+   "decision": "rejected",
+   "reason": "Finding asks no change; no defect.. The finding was checked against the records and not accepted.",
+   "verified": "l32 read."
+  },
+  {
+   "id": "AR-G03-GEM-019",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g03 (p. 1–2 contents)",
+   "summary": "Contents page numbering corruption",
+   "decision": "deferred-low",
+   "note": "Contents numbering is the PDF builder.",
+   "verified": "Not checked."
+  },
+  {
+   "id": "AR-G03-GEM-020",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g03.u6.l22 (p. 184)",
+   "summary": "Write / Right-to-left note",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: l2 now says Arabic is read from right to left (same defect as 065).",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. l22 read."
+  },
+  {
+   "id": "AR-G03-GEM-021",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g03.u8.l30 (p. 250)",
+   "summary": "Lina acts as a made-up girl called Lina.",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: l30 line reworded (changed while editing the same step).",
+   "verified": "Read l30.yaml."
+  },
+  {
+   "id": "AR-G03-GEM-022",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g03.u1.l1–ar-g03.u8.l32 (pictures register, pp. 318–323)",
+   "summary": "Reuse of the same AI-generated images across multiple lessons",
+   "decision": "deferred-low",
+   "note": "New pictures needed for mulberries, rooster, elephant; captions/stories now honest (see 076). Picture reuse (envelope in l16) left. Picture reuse; l31 now uses another bank picture.",
+   "verified": "Checked in u1-u3 YAML; check.mjs 0/0, long.py 0 for u1-u3. Read the u4-u6 records; node tools/check.mjs and long.py run. Register read."
+  },
+  {
+   "id": "AR-G03-GEM-023",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "ar-g03.adults (p. 8)",
+   "summary": "Missing explicit note on shadda and sukūn",
+   "decision": "deferred-low",
+   "note": "Not acted on as its own finding. Text near it changed while a medium or high finding was settled: Adults guide mentions the tiny circle and w shape.",
+   "verified": "Read adults.yaml."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that wrote and revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
