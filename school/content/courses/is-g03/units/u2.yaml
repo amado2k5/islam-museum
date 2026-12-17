@@ -1,0 +1,214 @@
+id: is-g03.u2
+number: 2
+slug: unit-2
+title: Books and messengers
+question: How did Allah guide people?
+intro: |
+  Muslims believe Allah sent guidance. In this unit you meet holy books and messengers.
+lessons: [is-g03.u2.l5, is-g03.u2.l6, is-g03.u2.l7, is-g03.u2.l8]
+likely_error: "Thinking Muslims honour only one messenger."
+repair: "Muslims believe in all the messengers. Prophet Muhammad is the last prophet."
+summary_points:
+  - "Guidance is help to find the good way."
+  - "The Qur'an is Allah's last book, which Muslims follow."
+  - "A messenger brings Allah's message to people."
+  - "Muslims respect all messengers. Prophet Muhammad is the last prophet."
+key_visual: is-g03-u2-messengers
+handout:
+  title: My messenger book
+  task: |
+    Make four boxes. In box 1 write Messengers. In box 2 write one job.
+    In box 3 write two names. In box 4 write why Muslims respect them.
+    You may say your answers aloud instead.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g03.u2.inv
+  title: A small book about messengers
+  minutes: 15
+  brief: "Make a small book, or four boxes, about messengers."
+  steps:
+    - id: order
+      title: Put a message in order
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A messenger takes words from one to another. Put the steps in order.
+        - type: order
+          id: path
+          evidence: guided
+          prompt: Put these steps in order.
+          items:
+            - { id: give, text: "Allah gives a message." }
+            - { id: bring, text: "The messenger brings it to people." }
+            - { id: hear, text: "People hear the message." }
+          orders:
+            - [give, bring, hear]
+          why: "The message comes first. Then the messenger brings it. Then people can hear it."
+          hint: "Who has the message at the start?"
+    - id: book
+      title: Fill four boxes
+      minutes: 10
+      blocks:
+        - type: figure
+          asset: is-g03-u2-messengers
+        - type: text
+          text: |
+            Fold paper to make four pages, or draw four boxes.
+            Box 1: write Messengers and draw a small star.
+            Box 2: write one job: brings Allah's message.
+            Box 3: copy two names from the ring.
+            Box 4: finish: Muslims respect them because...
+            You may say the words aloud to a grown-up instead.
+        - type: teachback
+          id: tell
+          prompt: Fill your four boxes. Then tell what a messenger does.
+          model: |
+            A messenger brings Allah's message to people. Prophet Musa and Prophet Isa were messengers. Prophet Muhammad is the last prophet.
+          criteria:
+            - "It says what a messenger does."
+            - "It names at least two messengers."
+            - "It has no pictures of messengers."
+  product: "A small book or page with four filled boxes."
+  self_check:
+    - "I filled four boxes, or said them aloud."
+    - "It says a messenger brings a message."
+    - "It names two messengers."
+    - "I drew no pictures of messengers."
+  paper: "Box 1 is the title. Box 2 is the job. Box 3 has two names. Box 4 has the reason."
+checks:
+  a:
+    id: is-g03.u2.ca
+    title: Check A
+    items:
+      - id: is-g03.u2.ca.1
+        goal: is-g03.u2.o2
+        kind: recall
+        rationale: "Recall of the Qur'an from lesson 6."
+        type: choice
+        prompt: Which holy book do Muslims follow?
+        options:
+          - { id: q, text: The Qur'an, correct: true, feedback: "Yes. Muslims follow it as Allah's last book." }
+          - { id: story, text: A bedtime story book, feedback: "A story book is not a holy book." }
+          - { id: map, text: A map, feedback: "A map shows places." }
+        unsure: "Think of the book on the stand."
+        hint: "Grandpa named it."
+      - id: is-g03.u2.ca.2
+        goal: is-g03.u2.o1
+        kind: meaning
+        rationale: "Meaning of guidance from lesson 5."
+        type: choice
+        prompt: What is guidance?
+        options:
+          - { id: help, text: Help to find the good way., correct: true, feedback: "Yes. A guide shows a good way." }
+          - { id: noise, text: A very loud sound., feedback: "A sound does not show the way by itself." }
+          - { id: guess, text: A quick guess., feedback: "A guess is not the same as being shown the way." }
+        unsure: "Think of Sami's uncle."
+        hint: "It has to do with a path."
+      - id: is-g03.u2.ca.3
+        goal: is-g03.u2.o3
+        kind: source
+        show: "q:2:136"
+        rationale: "Using the verse from lesson 7."
+        type: choice
+        prompt: Which messenger is named in this verse?
+        options:
+          - { id: moses, text: "Moses, whom Muslims often call Musa", correct: true, feedback: "Yes. The verse names Moses." }
+          - { id: neighbour, text: A neighbour, feedback: "A neighbour is not named in the verse." }
+          - { id: grandpa, text: Grandpa, feedback: "Grandpa is in our story, not in the verse." }
+        unsure: "Look for a name in the verse."
+        hint: "It is one of the names from the lesson."
+      - id: is-g03.u2.ca.4
+        goal: is-g03.u2.o4
+        kind: apply
+        rationale: "Applying respect for all messengers."
+        type: choice
+        prompt: A classmate asks about Prophet Isa. What would a Muslim say?
+        options:
+          - { id: respect, text: We respect him as a messenger., correct: true, feedback: "Yes. Muslims respect all the messengers." }
+          - { id: ignore, text: He is not important to us., feedback: "Muslims believe in all the messengers." }
+          - { id: draw, text: We will draw him for you., feedback: "Muslims do not draw the messengers." }
+        unsure: "Think about all the messengers."
+        hint: "How did Hana greet each guest?"
+      - id: is-g03.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Addresses the likely error of honouring only one messenger."
+        type: choice
+        prompt: Pia says Muslims believe in only one messenger. Which answer helps?
+        options:
+          - { id: all, text: "They believe in all, and Muhammad is last.", correct: true, feedback: "Yes. Last does not mean only." }
+          - { id: one, text: "That is right, only the last one.", feedback: "Muslims believe in the earlier messengers too." }
+          - { id: none, text: Muslims believe in no messengers., feedback: "Messengers are one of the six beliefs." }
+        unsure: "Think of the ring of names."
+        hint: "Is last the same as only?"
+  b:
+    id: is-g03.u2.cb
+    title: Check B
+    items:
+      - id: is-g03.u2.cb.1
+        goal: is-g03.u2.o3
+        kind: recall
+        rationale: "Recall of a messenger's work from lesson 7."
+        type: choice
+        prompt: What does a messenger of Allah bring?
+        options:
+          - { id: msg, text: Allah's message., correct: true, feedback: "Yes. That is what a messenger brings." }
+          - { id: parcel, text: Only parcels., feedback: "A parcel was just our example." }
+          - { id: shoes, text: New shoes., feedback: "Shoes are not what a messenger of Allah brings." }
+        unsure: "Think about the word messenger."
+        hint: "It is something made of words."
+      - id: is-g03.u2.cb.2
+        goal: is-g03.u2.o4
+        kind: meaning
+        rationale: "Meaning of last prophet from lesson 8."
+        type: choice
+        prompt: What does "last prophet" mean?
+        options:
+          - { id: after, text: No new prophet comes after him., correct: true, feedback: "Yes. That is what last means here." }
+          - { id: first, text: He came before all others., feedback: "That would be first, not last." }
+          - { id: only, text: He is the only one who matters., feedback: "Muslims respect all the messengers." }
+        unsure: "Think about the end of a line."
+        hint: "What comes after the last one?"
+      - id: is-g03.u2.cb.3
+        goal: is-g03.u2.o2
+        kind: source
+        show: "q:3:3"
+        rationale: "Using the verse from lesson 6."
+        type: choice
+        prompt: Which other book does this verse name?
+        options:
+          - { id: torah, text: "The Torah, or Tawrat", correct: true, feedback: "Yes. The verse names the Torah." }
+          - { id: note, text: A school notebook, feedback: "A notebook is not named in the verse." }
+          - { id: atlas, text: An atlas, feedback: "An atlas is a book of maps. It is not named." }
+        unsure: "Read the end of the verse."
+        hint: "It is named with the Gospel."
+      - id: is-g03.u2.cb.4
+        goal: is-g03.u2.o1
+        kind: apply
+        rationale: "Applying guidance to a new scene."
+        type: choice
+        prompt: Kai wants to bake bread but does not know how. What helps?
+        options:
+          - { id: ask, text: Ask a grown-up who knows., correct: true, feedback: "Yes. A guide can show the good way." }
+          - { id: guess, text: Guess and tell nobody., feedback: "A guide could show him how." }
+          - { id: stop, text: Give up at once., feedback: "Help can show him the way." }
+        unsure: "Who could show Kai the way?"
+        hint: "Think of Sami and his uncle."
+      - id: is-g03.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Sorting books and messengers, a new task."
+        type: sort
+        prompt: Is it a book or a messenger?
+        categories:
+          - { id: book, label: "Holy book" }
+          - { id: man, label: "Messenger" }
+        items:
+          - { id: quran, text: "The Qur'an", category: book, feedback: "It is the book Muslims follow." }
+          - { id: torah, text: "The Tawrat (Torah)", category: book, feedback: "The Torah is a holy book." }
+          - { id: musa, text: "Prophet Musa", category: man, feedback: "He is a messenger." }
+          - { id: ibrahim, text: "Prophet Ibrahim", category: man, feedback: "Muslims believe he received Allah's message." }
+        hint: "Which ones are names of people?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }

@@ -1,0 +1,119 @@
+id: is-g03.u2.l5
+unit: is-g03.u2
+number: 5
+slug: why-guidance
+title: Two paths in the garden
+question: Why do people need guidance?
+outcome:
+  id: is-g03.u2.o1
+  can: say why a good guide helps, and name the Qur'an as guidance for Muslims
+minutes: 9
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+  - { id: guide, term: guide, plain: "someone or something that shows a good way" }
+  - { id: guidance, term: guidance, plain: "help to find the good way" }
+sources: ["q:2:2"]
+
+steps:
+  - id: open
+    title: Which way?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami walks with his uncle in a garden. The path splits into two ways. Flowers grow beside one way. Sami does not know which way to take. He could guess, but he stops to think. His uncle knows the garden. He says, "Take the way beside the flowers." Now Sami knows.
+      - type: figure
+        asset: is-g03-garden-paths
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What helps Sami choose a path?
+        options:
+          - { id: gardener, text: His uncle who knows the garden., correct: true, feedback: "Yes. Someone who knows the way can guide him." }
+          - { id: guess, text: A quick guess., feedback: "A guess may work, but Sami would not know." }
+          - { id: colour, text: His favourite colour., feedback: "A colour he likes does not tell him which way to take." }
+        unsure: "Who in the story knows the way?"
+        hint: "Think about who knows the garden."
+
+  - id: read
+    title: Read about guidance
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *guide* shows a good way. *Guidance* is help to find the good way. A map, a teacher or a friend can guide. A good guide knows the way. A good guide helps us choose. We can ask and listen.
+          On a real walk, stay with a grown-up you trust. Do not follow a stranger.
+
+          People also want to know how to live well. Muslims believe Allah gave guidance to help them.
+      - type: gloss
+        term: guide
+      - type: gloss
+        term: guidance
+      - type: source
+        ref: "q:2:2"
+        teach_heading: What the verse tells us
+        teach: |
+          This verse is about the Qur'an. It says there is no doubt in it.
+          It calls it a guide for people who are mindful of Allah.
+          Mindful means they remember Him and take care to do right.
+          Here we look at guidance.
+      - type: example
+        title: Watch how
+        setup: "Lina wants to know how to treat a new classmate."
+        moves:
+          - { label: What she needs, text: "Guidance, so she can choose a good way." }
+          - { label: What helps, text: "A trusted teacher shows her how to be kind." }
+          - { label: What she does, text: "She says hello and shows the new classmate a seat." }
+
+  - id: picture
+    title: Follow the strip
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g03-u2-guide-strip
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Sami is at two paths. What comes next on the strip?
+        options:
+          - { id: ask, text: Ask a guide., correct: true, feedback: "Yes. Asking comes before choosing well." }
+          - { id: choose, text: Choose well., feedback: "That comes last. Sami needs help before he chooses." }
+          - { id: stop, text: Go home at once., feedback: "The strip shows a way forward. Read the middle card." }
+        unsure: "Look at the card after the first one."
+        hint: "Sami does not know the way yet."
+
+  - id: try
+    title: Why is a guide useful?
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Nora wants to plant a seed. She does not know how. What can help?
+        options:
+          - { id: ask, text: Ask someone who knows about plants., correct: true, feedback: "Yes. That person can guide her." }
+          - { id: any, text: Do anything and hope., feedback: "Hoping does not show her how. A guide could." }
+          - { id: stop, text: Never plant anything., feedback: "She wants to plant. Help can show her the way." }
+        reason:
+          prompt: Why does a guide help?
+          options:
+            - { id: know, text: A guide knows a good way and shows it., correct: true, feedback: "Yes. Knowing the way is what helps." }
+            - { id: loud, text: A guide always speaks loudly., feedback: "A loud voice does not show the way." }
+        unsure: "Think about Sami and his uncle."
+        hint: "Who has something Nora does not know yet?"
+        retry:
+          prompt: A new pupil cannot find the library. What helps most?
+          options:
+            - { id: teacher, text: Asking a teacher the way., correct: true, feedback: "Yes. A teacher knows the school." }
+            - { id: wander, text: Walking round without asking., feedback: "That may take a long time. A guide can help." }
+            - { id: wait, text: Waiting until tomorrow., feedback: "Waiting does not show the way." }
+
+recall:
+  - { id: is-g03.u2.l5.r1, q: "What is guidance?", a: "Help to find the good way." }
+  - { id: is-g03.u2.l5.r2, q: "What does Qur'an 2:2 call the book?", a: "A guidance." }
+
+paper:
+  title: Draw two paths
+  text: |
+    Draw two paths. Draw an arrow to show the way to take. Write one sentence that says why a guide helps.

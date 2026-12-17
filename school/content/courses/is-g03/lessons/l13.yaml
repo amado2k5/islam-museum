@@ -1,0 +1,168 @@
+id: is-g03.u4.l13
+unit: is-g03.u4
+number: 13
+slug: remembering-someone
+title: A parcel for a friend
+question: Why do people remember someone they love?
+outcome:
+  id: is-g03.u4.o1
+  can: choose ways to remember and say why remembering matters
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: remember
+  term: remember
+  plain: to think about someone or something again
+- id: salah
+  term: salah
+  plain: the regular worship Muslims perform
+sources:
+- q:20:14
+steps:
+- id: open
+  title: A parcel
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Sara's friend moved to a town far away. Sara misses her. She draws a picture of their old game. She puts it in a small parcel. "This will help us remember," she says. She leaves the parcel by the door, ready to send.
+  - type: figure
+    asset: is-g03-letters-parcel
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does Sara make the parcel?
+    options:
+    - id: keep
+      text: She wants to keep her friend in mind.
+      correct: true
+      feedback: Yes. She wants them both to remember.
+    - id: throw
+      text: She wants to throw away old things.
+      feedback: She made something new to send. Read her words.
+    - id: door
+      text: She needs something by the door.
+      feedback: The door is only where the parcel waits.
+    unsure: What did Sara say the parcel would do?
+    hint: Read what Sara says.
+- id: read
+  title: Read about remembering
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      To *remember* a friend is to think about them again. A note can help.
+
+      Remembering Allah is worship. It does not mean picturing Allah. It does not mean Allah was away.
+
+      *Salah* is one of the five pillars of Islam. It is worship at appointed times. Du'a means asking Allah. Dhikr means remembering Allah, at any time.
+  - type: source
+    ref: q:20:14
+    teach_heading: What the verse says
+    teach: |
+      The verse says to serve Allah and pray to remember Allah. The English says "worship" for prayer.
+  - type: gloss
+    term: remember
+  - type: gloss
+    term: salah
+  - type: example
+    title: Watch how
+    setup: Jon wants to remember a kind teacher who left.
+    moves:
+    - label: Choose a way
+      text: He keeps her note in his book.
+    - label: Use it
+      text: He reads it now and then.
+    - label: Say why
+      text: It helps him think about her again.
+- id: picture
+  title: Ways to remember
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows three ways to remember a friend. Think about what helps you think of her.
+  - type: figure
+    asset: is-g03-u4-remember
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Does it help Sara remember her friend?
+    categories:
+    - id: 'yes'
+      label: Helps remember
+    - id: 'no'
+      label: Does not help
+    items:
+    - id: s1
+      text: She reads a note from her friend.
+      category: 'yes'
+      feedback: The note helps Sara think of her friend.
+    - id: s2
+      text: She draws their old game.
+      category: 'yes'
+      feedback: The drawing is about their time together.
+    - id: s3
+      text: She ties her shoe.
+      category: 'no'
+      feedback: Tying a shoe is not about her friend.
+    - id: s4
+      text: She hides the note and forgets it.
+      category: 'no'
+      feedback: A forgotten note cannot help Sara remember.
+    after: Remembering often needs a small act.
+    hint: Ask if it helps Sara think of her friend.
+    unsure: Would this make Sara think of her friend?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Leo wants to remember to return a library book. What helps most?
+    options:
+    - id: mark
+      text: He puts the book beside his school bag.
+      correct: true
+      feedback: Yes. He will see it when he gets ready.
+    - id: hope
+      text: He hopes it comes into his head.
+      feedback: Hoping may not work. Seeing the book gives a clue.
+    - id: run
+      text: He puts the book under his bed.
+      feedback: He may not see it there.
+    reason:
+      prompt: Why does that help?
+      options:
+      - id: again
+        text: He will see it and think of library day.
+        correct: true
+        feedback: Yes. Seeing it helps him remember.
+      - id: pretty
+        text: A school bag is big.
+        feedback: The size does not matter. Seeing the book helps.
+    unsure: Which act gives Leo a clue later?
+    hint: Think about seeing something again.
+    retry:
+      prompt: Aya wants to remember a kind word someone said. What helps?
+      options:
+      - id: write
+        text: She writes it in her notebook.
+        correct: true
+        feedback: Yes. She can read it again later.
+      - id: toss
+        text: She throws the notebook away.
+        feedback: Then she cannot read it again.
+recall:
+- id: is-g03.u4.l13.r1
+  q: What does it mean to remember?
+  a: To think about someone or something again.
+- id: is-g03.u4.l13.r2
+  q: What is salah?
+  a: The regular worship Muslims perform.
+paper:
+  title: A memory card
+  text: |
+    Draw something that helps a pretend child remember a friend. Write one reason it helps.

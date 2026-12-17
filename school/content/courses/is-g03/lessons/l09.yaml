@@ -1,0 +1,184 @@
+id: is-g03.u3.l9
+unit: is-g03.u3
+number: 9
+slug: the-last-day
+title: A name to learn
+question: What do Muslims call the Last Day?
+outcome:
+  id: is-g03.u3.o1
+  can: name the Last Day and say what Muslims believe about it
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: last-day
+  term: Last Day
+  plain: the day Allah will raise people to life and judge them fairly
+- id: fair
+  term: fair
+  plain: treating each one rightly
+- id: judge
+  term: judge
+  plain: to decide what is right and fair
+sources:
+- h:muslim-8-g03
+- h:bukhari-50-g03
+- q:1:4
+steps:
+- id: open
+  title: A new book
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Adam opens a new book. Its pages are still blank. "I want to write a new word," he says. His aunt smiles. "Here is a name," she says. "Muslims believe in a day called the Last Day."
+  - type: figure
+    asset: is-g03-big-book
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What will Adam learn about?
+    options:
+    - id: name
+      text: What Muslims believe about the Last Day.
+      correct: true
+      feedback: Yes. His aunt has just named it.
+    - id: holiday
+      text: A holiday that comes every year.
+      feedback: His aunt speaks about something Muslims believe. Read her words again.
+    - id: book
+      text: How a book is made.
+      feedback: The book is for writing. His aunt is talking about a day.
+    unsure: What did his aunt say Muslims believe in?
+    hint: Think about what the grown-up is explaining.
+- id: read
+  title: Read about the Last Day
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The *Last Day* is one of the six beliefs. Muslims believe Allah will bring people to life again. Then Allah will *judge* everyone. Allah will be perfectly *fair*, with mercy.
+
+      To be fair is to treat each one rightly. No person knows when that day will be. We do not guess, and we do not draw it.
+
+      You may have a question about this. You can ask a grown-up you trust. You can also skip it for now.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: What the report tells us
+    teach: |
+      A visitor asked Prophet Muhammad what belief is. His answer names six things. The Last Day is one of them.
+  - type: source
+    ref: h:bukhari-50-g03
+    teach_heading: Rising again
+    teach: Another report says Muslims believe they will rise again.
+  - type: source
+    ref: q:1:4
+    teach_heading: A verse about that day
+    teach: |
+      The verse calls Allah the Owner of the Day of Judgment. Judgment means judging.
+  - type: gloss
+    term: last-day
+  - type: gloss
+    term: fair
+  - type: gloss
+    term: judge
+  - type: example
+    title: Watch how
+    setup: Hana wants to say the fifth belief in one sentence.
+    moves:
+    - label: Say the name
+      text: '"Muslims believe in the Last Day."'
+    - label: Say what it means
+      text: '"Allah will judge everyone fairly, with mercy."'
+    - label: Stop there
+      text: She does not guess a date or draw it.
+- id: picture
+  title: Say only what we know
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture has Last Day in the middle. Four circles join it. Use them to sort.
+  - type: figure
+    asset: is-g03-u3-last-day
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which sentences match the picture?
+    categories:
+    - id: 'yes'
+      label: In the picture
+    - id: 'no'
+      label: Not in the picture
+    items:
+    - id: s1
+      text: It is one of six beliefs.
+      category: 'yes'
+      feedback: Yes, one circle says this.
+    - id: s2
+      text: Allah will judge fairly, with mercy.
+      category: 'yes'
+      feedback: Yes, one circle says this.
+    - id: s3
+      text: The day has a certain colour.
+      category: 'no'
+      feedback: No circle says that. We do not picture the day.
+    - id: s4
+      text: The day comes next week.
+      category: 'no'
+      feedback: A circle says no one knows when.
+    after: Muslims believe in the day, and nobody knows its date.
+    hint: Read each circle again.
+    unsure: Find each sentence in a circle. Is it there?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yusuf is asked, "What is the Last Day?" Which answer is best?
+    options:
+    - id: name
+      text: Allah gives new life and judges fairly, with mercy.
+      correct: true
+      feedback: Yes. He says what he learned and no more.
+    - id: draw
+      text: It looks just like my drawing.
+      feedback: Nobody in this lesson pictures the day. A drawing would be a guess.
+    - id: date
+      text: It is the day a school year ends.
+      feedback: A school year has its own last day. This is a belief.
+    reason:
+      prompt: Why is that answer best?
+      options:
+      - id: learned
+        text: It says what the belief means, with no guess.
+        correct: true
+        feedback: Yes. It does not add a guess.
+      - id: long
+        text: It is the longest answer.
+        feedback: A long answer can still be a guess. Look at what it says.
+    unsure: Think about what the lesson said, and what it did not say.
+    hint: Think about what Muslims believe happens then.
+    retry:
+      prompt: Mina asks, "Which date is the Last Day?" What can Yusuf say?
+      options:
+      - id: 'no'
+        text: No person knows when it will be.
+        correct: true
+        feedback: Yes. That is a calm, honest answer.
+      - id: 'yes'
+        text: It is next year, I think.
+        feedback: That would be a guess. Nobody knows the date.
+recall:
+- id: is-g03.u3.l9.r1
+  q: What do Muslims believe happens on the Last Day?
+  a: Allah gives new life and judges everyone.
+- id: is-g03.u3.l9.r2
+  q: How do Muslims believe Allah will judge?
+  a: Fairly, and with mercy.
+paper:
+  title: Write two sentences
+  text: |
+    Write the name of the belief. Then write what Muslims believe about it. Do not draw it.

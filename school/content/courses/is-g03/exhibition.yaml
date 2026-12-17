@@ -1,0 +1,66 @@
+id: is-g03.exhibition
+title: My two actions and my reasons
+minutes: 35
+intro: |
+  This is the last piece of the course. You pick prayer and one kind of giving. You give one reason for each. You can take two sittings.
+
+  A picture is extra. You may leave it out. Nothing is typed. Nobody collects your work, and there are no marks.
+steps:
+  - title: Pick two actions.
+    text: "Look at the case cards. Pick one about prayer and one about giving. First sitting, about 5 minutes."
+  - title: Find two reasons.
+    text: "Pick a source card for each action. A source shows where your reason comes from. Say its idea simply. About 15 minutes."
+  - title: Add pictures if you like.
+    text: "Pick a thing card for each action. A picture only reminds you. Second sitting, about 5 minutes."
+  - title: Say it or write it.
+    text: "Say or write: This action matters because... You may talk about a story child. About 5 minutes."
+  - title: Check and keep.
+    text: "Look at the checklist. Fix one sentence if you want. Keep your paper. About 5 minutes."
+cards:
+  sources:
+    - { id: src-remember, label: "Pray to remember", ref: "q:20:14", prompt: "What reason for prayer does this verse give?" }
+    - { id: src-thanks, label: "Remember and give thanks", ref: "q:2:152", prompt: "What two things does this verse ask people to do?" }
+    - { id: src-word, label: "A good word", ref: "h:bukhari-2989-g03", prompt: "Which small acts does this report count as charity?" }
+    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "What does this report call every good deed?" }
+  places:
+    - { id: place-corner, label: "A quiet corner", prompt: "A calm spot by a window.", caution: "The corner is only a place. Remembering Allah can happen elsewhere too." }
+    - { id: place-mat, label: "A prayer mat", prompt: "A folded mat waiting on the floor.", caution: "The mat is a thing. The reason to pray comes from the verse." }
+    - { id: place-basket, label: "A food basket", prompt: "A basket with bread and fruit for someone.", caution: "The basket is one way to give. Giving can happen with empty hands." }
+  cases:
+    - { id: case-load, label: "Dropped books", prompt: "A story friend drops some books. A story child picks up a few." }
+    - { id: case-sad, label: "A torn drawing", prompt: "A story friend is sad because a drawing tore. What could you say?" }
+    - { id: case-crayons, label: "No crayons", prompt: "A new pupil has no crayons. You have a spare set. How could you give?" }
+    - { id: case-busy, label: "A busy morning", prompt: "A story child wants to remember Allah on a busy day." }
+example:
+  theme: "Why do prayer and a kind word matter?"
+  source: "Qur'an 20:14 says to pray to remember Allah. Qur'an 2:263 praises a kind word with forgiveness."
+  place: "A prayer mat and a torn page. They only remind me."
+  case: "A busy morning, and a torn drawing."
+  link: "Prayer matters because it helps remember Allah. A kind word matters because it is better than hurting."
+models:
+  - level: clear
+    label: "Muslims pray to remember Allah, says Qur'an 20:14. A story child says kind words, as in 2:263."
+    comment: "Clear. There are two actions with sources. To make it strong, use your own because sentences."
+  - level: strong
+    label: "Prayer matters because it helps remember Allah, as 20:14 says. Picking up a few books matters too. It helps a friend. Sahih al-Bukhari 2989 calls helping with a load charity."
+    comment: "Strong. It names two actions and their sources. The reasons are in the child's own words. No picture is needed."
+rubric:
+  - criterion: The source
+    look: "I do not say where my idea comes from."
+    clear: "I name a source for each action."
+    strong: "I keep what the source says apart from what I think."
+  - criterion: The picture
+    look: "I think the picture is my proof."
+    clear: "My picture reminds me, or I left it out."
+    strong: "I can say the source gives the reason, not the picture."
+  - criterion: The action
+    look: "I have one action or none."
+    clear: "I say two actions: prayer and giving."
+    strong: "I say who giving helps, and what prayer remembers."
+  - criterion: The reason
+    look: "I have no because sentence."
+    clear: "I give one reason with because for each action."
+    strong: "Each reason matches its source, in my own words."
+paper: "Fold a paper in two. Use one side for each action. Write or draw. Add: because... No people are needed."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }

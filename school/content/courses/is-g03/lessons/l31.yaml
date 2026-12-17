@@ -1,0 +1,165 @@
+id: is-g03.u8.l31
+unit: is-g03.u8
+number: 31
+slug: how-do-belief-prayer-and-giving-fit
+title: Morning light and three steps
+question: How do belief, prayer and giving fit together?
+outcome:
+  id: is-g03.u8.o3
+  can: tell the order in one story, and say how belief links prayer and giving
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: link
+  term: link
+  plain: a way two things join together
+sources:
+- h:muslim-8-g03
+- q:20:14
+- h:bukhari-6021-g03
+steps:
+- id: open
+  title: Yusra's morning
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      It is early, before the sun is up. Yusra thinks, "I believe in Allah." Then she prays with her grandpa. Soon the sun comes up. Later she helps her friend find a lost glove.
+  - type: figure
+    asset: is-g03-sunrise-window
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which thing did Yusra do last?
+    options:
+    - id: help
+      text: She helped her friend.
+      correct: true
+      feedback: Yes. Helping came after the prayer.
+    - id: pray
+      text: She prayed.
+      feedback: Prayer came in the middle. Read the last sentence.
+    - id: think
+      text: She thought about belief.
+      feedback: That came first. Read the last sentence again.
+    unsure: Read the story from the start. What is at the end?
+    hint: Look for the word "later".
+- id: read
+  title: Read about the links
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *link* is a way two things join. Belief, prayer and giving have links.
+
+      Muslims believe in Allah. So they pray to Him. Their belief can also lead them to do good for others.
+
+      Think of Yusra's morning. First she thought about belief. Then she prayed. Then she helped her friend.
+
+      This is only the order in Yusra's story. Real days differ. Kindness can come before or after prayer. Belief can lead to both.
+  - type: source
+    ref: h:muslim-8-g03
+    teach_heading: Belief in the report
+    teach: |-
+      This report names six things Muslims believe. The first is belief in Allah. Other beliefs include His books and His messengers.
+  - type: source
+    ref: q:20:14
+    teach_heading: Prayer in the verse
+    teach: |-
+      The verse joins worship of Allah with prayer to remember Him. So prayer is a way to remember.
+  - type: source
+    ref: h:bukhari-6021-g03
+    teach_heading: Giving in the report
+    teach: |-
+      Prophet Muhammad said that every good deed is charity.
+    applies: |-
+      Helping to find a glove is a good deed. Yusra did that.
+  - type: gloss
+    term: link
+  - type: example
+    title: Watch how
+    setup: Adil thinks about how his actions join.
+    moves:
+    - label: Believe
+      text: He believes in Allah.
+    - label: Pray and help
+      text: He prays, and he shares his paints with a friend.
+- id: picture
+  title: How they join
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The picture puts belief in the middle. Prayer and giving join to it.
+  - type: figure
+    asset: is-g03-u8-three-links
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put Yusra's morning in order.
+    items:
+    - id: c
+      text: She helps her friend find a glove.
+    - id: a
+      text: She thinks, "I believe in Allah."
+    - id: b
+      text: She prays with her grandpa.
+    orders:
+    - - a
+      - b
+      - c
+    why: The story tells belief first, then prayer, then help.
+    hint: Think about the start of the story.
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Why might a Muslim both pray and give?
+    options:
+    - id: belief
+      text: Belief in Allah can lead to prayer and to good acts.
+      correct: true
+      feedback: Yes. Belief joins the two.
+    - id: apart
+      text: Prayer and giving have nothing to do with each other.
+      feedback: Look at the picture. Both join to belief.
+    - id: game
+      text: Prayer is for belief, but giving is only for thanks from people.
+      feedback: Belief can lead to giving too. Think of the middle circle.
+    unsure: What is in the middle of the picture?
+    hint: Find what both circles join to.
+    reason:
+      prompt: What is one link between belief and prayer?
+      options:
+      - id: to
+        text: A Muslim who believes in Allah prays to Him.
+        correct: true
+        feedback: Yes. Belief leads to prayer.
+      - id: before
+        text: Prayer must end before belief starts.
+        feedback: Belief does not wait for prayer. It is why a Muslim prays.
+    retry:
+      prompt: A Muslim says thank you to Allah, then shares food. What joins these?
+      options:
+      - id: faith
+        text: Belief in Allah.
+        correct: true
+        feedback: Yes. Belief is why both matter.
+      - id: food
+        text: Sharing food joins them, because food is needed.
+        feedback: Food does not explain the thank you to Allah.
+recall:
+- id: is-g03.u8.l31.r1
+  q: 'What comes first in the story: belief, prayer or help?'
+  a: Belief, then prayer, then help.
+- id: is-g03.u8.l31.r2
+  q: What joins prayer and giving?
+  a: Belief in Allah.
+paper:
+  title: Three joined circles
+  text: |-
+    Draw three circles. Write believe, pray and help. Join them with lines. Say one link aloud.
