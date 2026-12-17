@@ -13,7 +13,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SCHOOL } from "../src/lib/util.mjs";
-import { PICTURE_LIMITS, PROMPT_ENDING, GENERATED_KIND, webpSize } from "../src/lib/pictures.mjs";
+import { PICTURE_LIMITS, PROMPT_ENDING, FRAME_ENDING, GENERATED_KIND, webpSize } from "../src/lib/pictures.mjs";
 
 const MIME = { ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp" };
 
@@ -111,7 +111,12 @@ Then add this entry to your course's file under assets/register.d/ and fill in e
     generated:
       tool: ""
       date: "${today}"
-      prompt: "<the exact prompt, which ends with:> ${PROMPT_ENDING}"
+      prompt: "<the exact prompt sent, unchanged>"
       checked_by: ""    # who opened the finished picture and looked at it
+
+The prompt is the one you sent, word for word. It ends in one of two ways:
+  - as the school's picture frame does: "It must not contain:" (naming writing, and "any person" or, with
+    people in the scene, "any real or recognisable person"), ending "${FRAME_ENDING}"
+  - or with: "${PROMPT_ENDING}"
 `);
 }
