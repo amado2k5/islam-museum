@@ -1,0 +1,187 @@
+id: is-g02.u1.l4
+unit: is-g02.u1
+number: 4
+slug: remembering-places
+title: Remembering Allah anywhere
+question: Where do Muslims remember Allah?
+outcome:
+  id: is-g02.u1.o4
+  can: point to places where Muslims remember Allah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms:
+- id: mosque
+  term: mosque
+  plain: a place for Muslims to pray, often together
+sources:
+- q:3:191
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where can you say a quiet thank you to Allah?
+    options:
+    - id: a
+      text: At home or anywhere.
+      correct: true
+      feedback: Yes. Muslims remember Allah anywhere.
+    - id: b
+      text: Only on one day.
+      feedback: No. Muslims remember Him on any day.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-mosque
+  - type: story
+    text: 'Muslims remember Allah at home.
+
+
+      They remember Him in a garden.
+
+
+      They remember Him in a mosque.
+
+
+      A mosque is a place for prayer.
+
+
+      Sami says thank you at breakfast.
+
+
+      Then he plays in the garden.
+
+
+      Sami says thank you for bread.
+
+
+      He says thank you for the sun.
+
+
+      In the mosque, people sit quietly.
+
+
+      Sami sits beside his grown-up.
+
+
+      Sami can say thank you anywhere.
+
+
+      He does not need a special room.
+
+
+      A quiet heart can thank Allah.
+
+
+      In a verse, people remember Allah standing, sitting and resting.'
+  - type: source
+    ref: q:3:191
+    teach_heading: What it says
+    teach: This verse tells of people who remember Allah. They stand, sit and lie down.
+  - type: gloss
+    term: mosque
+  - type: example
+    title: Watch how
+    setup: Watch how Sami remembers.
+    moves:
+    - label: At home
+      text: He says thank you at breakfast.
+    - label: Outside
+      text: He sees flowers and feels glad.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort where each one is.
+    categories:
+    - id: in
+      label: Indoors
+    - id: out
+      label: Outdoors
+    items:
+    - id: i1
+      text: A table in a kitchen
+      category: in
+      feedback: Yes. A table is indoors.
+      picture: is-g02-table
+    - id: i2
+      text: Flowers in a garden
+      category: out
+      feedback: Yes. Flowers grow outside.
+      picture: is-g02-garden
+    - id: i3
+      text: A mat in a living room
+      category: in
+      feedback: Yes. Many mats are used indoors.
+      picture: is-g02-prayer-mat
+    hint: Look at each answer slowly.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You see a lovely tree. What could a Muslim do?
+    options:
+    - id: a
+      text: Remember Allah with a quiet thank you.
+      correct: true
+      feedback: Yes. Anywhere is fine.
+    - id: b
+      text: Wait until night only.
+      feedback: No need to wait.
+    - id: c
+      text: Say nothing at all.
+      feedback: A quiet thank you is nice.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about what the lesson said.
+    retry:
+      prompt: At bedtime, can Muslims remember Allah?
+      options:
+      - id: a
+        text: Yes, at any time.
+        correct: true
+        feedback: Yes. Any time is fine.
+      - id: b
+        text: No, only at noon.
+        feedback: No. Any time is fine.
+      - id: c
+        text: Only in the morning.
+        feedback: No. Any time is fine.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point at three places and say "thank you".
+recall:
+- id: is-g02.u1.l4.r1
+  q: Name one place.
+  a: Home, a garden or a mosque.
+- id: is-g02.u1.l4.r2
+  q: What is a mosque for?
+  a: It is a place for prayer.
+paper:
+  title: Three places
+  text: Draw your home, a garden and a mosque.
+adult_note: Walk around together. Stop at three places and say thank you.

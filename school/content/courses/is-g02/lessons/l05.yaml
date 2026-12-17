@@ -1,0 +1,185 @@
+id: is-g02.u2.l5
+unit: is-g02.u2
+number: 5
+slug: what-is-trust
+title: What is trust?
+question: What is trust?
+outcome:
+  id: is-g02.u2.o1
+  can: pick the picture of trusting
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
+band: 1-2
+terms:
+- id: trust
+  term: trust
+  plain: to feel sure someone will help you
+sources:
+- q:65:3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A child plants a seed. Who does the child trust?
+    options:
+    - id: a
+      text: Allah, while doing the work.
+      correct: true
+      feedback: Yes. Trust and work together.
+    - id: b
+      text: Nobody at all.
+      feedback: Believers trust Allah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think back to the story.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-pot-soil
+  - type: story
+    text: 'Lina puts a seed in the soil.
+
+
+      She gives it water.
+
+
+      She waits.
+
+
+      She says, "I trust Allah."
+
+
+      Muslims put their trust in Allah.
+
+
+      The seed may grow.
+
+
+      Lina looks at the dark soil.
+
+
+      The seed is hidden.
+
+
+      She cannot see it grow yet.
+
+
+      Still, she keeps giving water.
+
+
+      She does not dig it up.
+
+
+      Trust means doing her part too.
+
+
+      Then she can feel calm.
+
+
+      Some days trusting feels hard.
+
+
+      We can tell a grown-up how we feel.'
+  - type: source
+    ref: q:65:3
+    teach_heading: What it says
+    teach: This verse says Allah is enough for one who trusts Him.
+  - type: gloss
+    term: trust
+  - type: example
+    title: Watch how
+    setup: Watch how Lina trusts.
+    moves:
+    - label: She tries
+      text: She plants and waters.
+    - label: She trusts
+      text: She waits and trusts Allah.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did Lina do first?
+    options:
+    - id: a
+      text: She planted a seed.
+      correct: true
+      feedback: Yes. Trying comes first.
+    - id: b
+      text: She waited for days only.
+      feedback: First she planted it.
+    - id: c
+      text: She threw the seed away.
+      feedback: No. She planted it.
+    unsure: That is fine. Look at the pictures again.
+    hint: Say the story again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A boy has a spelling test. What shows trust?
+    options:
+    - id: a
+      text: He practises and trusts Allah.
+      correct: true
+      feedback: Yes. He tries and trusts.
+    - id: b
+      text: He never practises.
+      feedback: Trust goes with trying.
+    - id: c
+      text: He hopes and does not practise.
+      feedback: Trying goes with trusting.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at each answer slowly.
+    retry:
+      prompt: A girl wants her bean to grow. What shows trust?
+      options:
+      - id: a
+        text: She waters it and trusts Allah.
+        correct: true
+        feedback: Yes. She does her part.
+      - id: b
+        text: She never waters it.
+        feedback: Plants need water.
+      - id: c
+        text: She waits and never waters.
+        feedback: She can do her part too.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I trust Allah and I try."
+  - type: figure
+    asset: is-g02-pot-sprout
+  - type: figure
+    asset: is-g02-watering-can
+recall:
+- id: is-g02.u2.l5.r1
+  q: What is trust?
+  a: Relying on someone you believe in.
+- id: is-g02.u2.l5.r2
+  q: Whom do Muslims trust?
+  a: Allah.
+paper:
+  title: Bean in a pot
+  text: Plant a bean with a grown-up. Draw it each day.
+adult_note: Plant a bean together. Read the story while you water it.
