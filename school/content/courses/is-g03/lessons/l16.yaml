@@ -53,16 +53,16 @@ steps:
   blocks:
   - type: text
     text: |
-      Remembering Allah is not only for the start of prayer. A person can carry it into the day. It may help them choose a kind next step.
+      A person can remember Allah at any time. These extra moments are not prayer times. Remembering may help them choose a kind step.
 
-      A child might *give thanks* for breakfast. Then the child might share, help or speak kindly.
+      A child might *give thanks* for breakfast. Then the child might share or help.
 
-      At lunch, a friend may need a spoon. At night, someone may want a kind word. Each moment gives a new chance. You can notice it and choose well.
+      Allah never forgets. The verse promises that Allah will remember those who remember Him. This is not like our memory.
   - type: source
     ref: q:2:152
     teach_heading: What the verse says
     teach: |
-      This verse has two asks. Remember Allah, and give thanks to Allah. It says Allah will remember those who remember.
+      It asks for two good actions: remember Allah and give thanks. It also says not to reject Him.
   - type: source
     ref: q:20:14
     teach_heading: Back to prayer
@@ -97,15 +97,15 @@ steps:
     - id: wake
       text: Hadi sees the sunrise and remembers Allah.
     - id: lunch
-      text: At midday, he thanks Allah for lunch.
+      text: At lunch, he thanks Allah for his food.
     - id: night
       text: In the evening, he thinks about a kind act.
     orders:
     - - wake
       - lunch
       - night
-    why: Sunrise comes in the morning, lunch at midday, then evening.
-    hint: Look for the sunrise first.
+    why: Sunrise is in the morning, then lunch, then evening.
+    hint: Think about when the sun comes up.
     unsure: Which moment happens when the sun comes up?
 - id: try
   title: Try a new one
@@ -137,25 +137,25 @@ steps:
         text: Books must never touch the floor.
         feedback: The reason is about kindness, not books.
     unsure: What would help her friend?
-    hint: Look back at the word kindly.
+    hint: Think about what the friend needs.
     retry:
       prompt: Zain remembers Allah while eating. What fits best?
       options:
       - id: thank
         text: He gives thanks for the food.
         correct: true
-        feedback: Yes. Thanks is one of the two asks.
+        feedback: Yes. Thanks is one of the two good actions.
       - id: grab
         text: He grabs all the bread.
         feedback: Others need bread too. Think of a thankful step.
 recall:
 - id: is-g03.u4.l16.r1
-  q: What two asks are in 2:152?
-  a: Remember Allah, and give thanks.
+  q: Which two good actions does 2:152 ask for?
+  a: Remembering Allah and giving thanks.
 - id: is-g03.u4.l16.r2
   q: How can remembering change a day?
   a: It can lead to a kind next step.
 paper:
   title: My day strip
   text: |
-    Draw a day strip with three moments. In each, a pretend child remembers Allah. Add one kind step.
+    Draw three boxes: morning, lunch and evening. Draw one kind step. Say it aloud.

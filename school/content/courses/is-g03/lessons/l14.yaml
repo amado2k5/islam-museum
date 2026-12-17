@@ -16,7 +16,7 @@ review:
 terms:
 - id: worship
   term: worship
-  plain: to show love and honour to God, for example by praying
+  plain: acts and words offered to Allah alone, like salah
 sources:
 - q:20:14
 steps:
@@ -52,7 +52,9 @@ steps:
   blocks:
   - type: text
     text: |
-      Here is a verse from the Qur'an. It is shown with an English meaning. The English is old, so here is some help. "Save" means except. "Serve" means to *worship*.
+      In 20:14, 20 is the chapter and 14 is the verse. The English is old. "Save" means except. "Serve" means to *worship*.
+
+      Muslims believe Allah spoke these words to Prophet Musa. Muslims learn from them too.
   - type: source
     ref: q:20:14
     teach_heading: What the verse says
@@ -64,7 +66,9 @@ steps:
     term: worship
   - type: text
     text: |
-      Read it slowly. Look for the word remembrance. It means remembering. You may read it two times. Then say the two things in your own words. One thing is what to do. The other thing is why you do it.
+      Read it slowly. "Remembrance" means remembering. Say what to do. Then say why.
+
+      Worship also includes thanking Allah and asking Allah.
   - type: example
     title: Watch how
     setup: Tara wants to find why, in one verse.
@@ -110,7 +114,7 @@ steps:
         text: Sleeping.
         feedback: Remembering means keeping in mind, not sleeping.
     unsure: Look for the circle that says Pray.
-    hint: One circle gives the act. Another gives the why.
+    hint: Think about what to do, and why.
 - id: try
   title: Try a new one
   minutes: 2
@@ -141,7 +145,7 @@ steps:
         text: Lo, which means look.
         feedback: That word calls you to listen. It does not give the why.
     unsure: Think of the word remembrance. What does it ask?
-    hint: Look back at what the verse says.
+    hint: Think about the reason for the prayer.
     retry:
       prompt: Sana says prayer is only words said fast. What can you tell her?
       options:
@@ -154,8 +158,8 @@ steps:
         feedback: The verse says nothing about speed. It speaks of remembering.
 recall:
 - id: is-g03.u4.l14.r1
-  q: Which verse joins prayer and remembering?
-  a: Qur'an 20:14.
+  q: What does 20:14 join with prayer?
+  a: Remembering Allah.
 - id: is-g03.u4.l14.r2
   q: Why does the verse say to pray?
   a: To remember Allah.

@@ -4,31 +4,31 @@ slug: unit-3
 title: The Last Day and Allah's knowing
 question: What more does a Muslim believe?
 intro: |
-  In this unit you learn a name: the Last Day. You think about fairness. You learn that Muslims believe Allah knows everything. People still choose.
+  In this unit you learn about the Last Day. You think about fairness. You learn about Allah's knowing and will. People still choose.
 lessons:
 - is-g03.u3.l9
 - is-g03.u3.l10
 - is-g03.u3.l11
 - is-g03.u3.l12
 likely_error: Thinking that because Allah knows, choosing does not matter.
-repair: Allah knows all things, and Muslims still choose and try to do good.
+repair: Allah knows and wills all things, and people still choose.
 summary_points:
-- Muslims believe in the Last Day.
-- Muslims believe Allah is fair to everyone.
-- Muslims believe Allah knows seen and hidden things.
+- On the Last Day, Allah gives new life and judges fairly.
+- Muslims believe Allah judges with mercy.
+- The decree is what Allah knows and wills, good and bad.
 - People still choose and try to do good.
 key_visual: is-g03-u3-last-day
 handout:
   title: Two paths
   task: |
-    Draw two paths a pretend child could choose. Put a star on the kind one.
-    Write one reason under it.
+    Draw two safe paths for a pretend child. Put a star on one.
+    Write one reason under it. Say your reason aloud.
   needs: Paper and a pencil.
 investigation:
   id: is-g03.u3.inv
   title: Two paths
   minutes: 15
-  brief: Draw two paths for a pretend child. Mark the kind one.
+  brief: Draw two paths for a pretend child. Mark a good one.
   steps:
   - id: story
     title: Meet the child
@@ -36,60 +36,64 @@ investigation:
     blocks:
     - type: story
       text: |
-        Juno walks to a place where the path splits. On one path, a friend carries a heavy basket of dates. On the other path, nobody is waiting.
+        Juno walks to a place where the path splits. On one path, a friend carries a heavy basket. On the other path, there is a quiet bench.
     - type: choice
       id: juno
       evidence: guided
       prompt: What can Juno do?
       options:
       - id: choose
-        text: Choose a path and try to be kind.
+        text: Choose a safe, good way.
         correct: true
-        feedback: Yes. Juno can still choose.
+        feedback: Yes. Juno can help or rest safely.
       - id: wait
         text: Do nothing, because Allah knows.
         feedback: Muslims believe people still choose.
       unsure: Think about the friend with the basket.
-      hint: Look for the word choose.
+      hint: Think about what people can still do.
   - id: draw
     title: Draw two paths
     minutes: 10
     blocks:
     - type: text
       text: |
-        Draw the two paths on paper. Put a small drawing on each one. Put a star on the kind path.
+        Draw the two paths on paper. Put a small drawing on each one. Star one safe path.
     - type: sort
       id: kind
       evidence: guided
       prompt: Sort each step.
       categories:
       - id: kind
-        label: A kind step
+        label: Safe and good
       - id: not
-        label: Not a kind step
+        label: Not safe or kind
       items:
       - id: s1
-        text: Carry one side of the basket.
+        text: Hold the door for your friend, if a grown-up says yes.
         category: kind
-        feedback: It helps the friend.
+        feedback: It helps, and nothing heavy is lifted.
       - id: s2
-        text: Walk away without a word.
-        category: not
-        feedback: The friend still needs help.
+        text: Sit and rest on the bench.
+        category: kind
+        feedback: Resting safely is allowed.
       - id: s3
         text: Ask a grown-up to help lift it.
         category: kind
         feedback: That is a safe way to help.
-      after: A kind step helps and keeps people safe.
-      hint: Ask if it helps the friend.
-      unsure: Does the friend get help?
-  product: A drawing of two paths with a star on the kind one.
+      - id: s4
+        text: Run off alone to a busy road.
+        category: not
+        feedback: That is not safe. Stay near a grown-up.
+      after: There can be more than one good, safe choice.
+      hint: Ask if it is safe and does no harm.
+      unsure: Would anyone get hurt?
+  product: A drawing of two paths with a star and a reason.
   self_check:
   - My drawing shows two paths.
-  - I put a star on the kind path.
+  - I put a star on a safe path.
   - I wrote one reason for the star.
   - I did not draw the Last Day.
-  paper: Fold a page into two halves. Draw one path on each half. Star the kind one. Write one reason.
+  paper: Fold a page in two. Draw one path on each half. Star one. Say why.
 checks:
   a:
     id: is-g03.u3.ca
@@ -113,7 +117,7 @@ checks:
         text: Only things people say aloud.
         feedback: Think of the quiet gift.
       unsure: Think of the grain in the soil.
-      hint: The lesson used the words seen and hidden.
+      hint: Think about whether anything is left out.
     - id: is-g03.u3.ca.2
       goal: is-g03.u3.o1
       kind: source
@@ -127,13 +131,13 @@ checks:
         correct: true
         feedback: Yes. It is one of the six.
       - id: garden
-        text: Having a big garden.
-        feedback: A garden is not a belief in the report.
+        text: A belief in lucky days.
+        feedback: The report does not name lucky days.
       - id: speed
-        text: Running very fast.
-        feedback: Running is not in the report.
+        text: A yearly holiday.
+        feedback: A holiday is not one of the six in the report.
       unsure: Read the report shown with the question.
-      hint: Look for the word Day.
+      hint: Think about which one is a belief.
     - id: is-g03.u3.ca.3
       goal: is-g03.u3.o2
       kind: meaning
@@ -158,7 +162,7 @@ checks:
       kind: apply
       rationale: Choosing still matters, from lesson 12.
       type: choice
-      prompt: Kit says, "Allah knows all, so sharing does not matter." What is best?
+      prompt: Kit says, "Allah knows and wills all, so sharing does not matter." What now?
       options:
       - id: share
         text: Kit can still choose to share.
@@ -198,22 +202,22 @@ checks:
     - id: is-g03.u3.cb.1
       goal: is-g03.u3.o1
       kind: recall
-      rationale: Recall that the report with the Last Day names six beliefs.
+      rationale: Recall the meaning of the Last Day from lesson 9.
       type: choice
-      prompt: How many beliefs does the report name?
+      prompt: What do Muslims believe about the Last Day?
       options:
       - id: six
-        text: Six.
+        text: Allah gives new life and judges fairly.
         correct: true
-        feedback: Yes. The report names six.
+        feedback: Yes. Muslims also believe Allah is merciful.
       - id: two
-        text: Two.
-        feedback: Count the list in the report again.
+        text: It is a holiday that comes each year.
+        feedback: It is one of the six beliefs, not a holiday.
       - id: ten
-        text: Ten.
-        feedback: The report names fewer than ten.
-      unsure: Picture the six circles.
-      hint: It is the same number as the circles in unit 1.
+        text: People know its date already.
+        feedback: No person knows when it will be.
+      unsure: Think about who judges.
+      hint: Think about what Allah will do.
     - id: is-g03.u3.cb.2
       goal: is-g03.u3.o3
       kind: source
@@ -233,7 +237,7 @@ checks:
         text: Only a friend can know it.
         feedback: The verse says Allah knows it.
       unsure: Read the verse shown with the question.
-      hint: Look for the word leaf.
+      hint: Think about what Allah knows.
     - id: is-g03.u3.cb.3
       goal: is-g03.u3.o2
       kind: meaning

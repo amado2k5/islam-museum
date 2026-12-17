@@ -2,7 +2,7 @@ id: is-g03.u1.l2
 unit: is-g03.u1
 number: 2
 slug: six-beliefs-in-the-report
-title: Six cards for one bag
+title: Six word cards
 question: Which six beliefs does the report name?
 outcome:
   id: is-g03.u1.o2
@@ -12,28 +12,29 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: report, term: report, plain: "words passed on about what was said or done" }
-  - { id: angels, term: angels, plain: "beings Allah made, which we do not see" }
+  - { id: angels, term: angels, plain: "beings Allah made, which we usually do not see" }
+  - { id: decree, term: decree, plain: "what Allah knows and wills, good and bad" }
 sources: ["h:muslim-8-g03"]
 
 steps:
   - id: open
-    title: A bag with cards
+    title: Cards to make
     minutes: 2
     blocks:
       - type: story
         text: |
-          Omar opens his school bag. Inside are word cards from class. His aunt sits beside him. "Muslims believe six things," she says. "Let us find a card for each one." Omar wants to know where the six come from. He waits and listens. His aunt says, "They come from a report."
+          Omar puts his school bag down. He takes out a notebook and a pencil. His aunt sits beside him. "Muslims believe six things," she says. "Let us make a word card for each one." Omar wants to know where the six come from. His aunt says, "They come from a report."
       - type: figure
         asset: is-g03-school-bag
       - type: choice
         id: predict
         evidence: predict
-        prompt: What will Omar and his aunt look for?
+        prompt: What will Omar and his aunt make?
         options:
           - { id: cards, text: A word card for each belief., correct: true, feedback: "Yes. His aunt wants one card for each of the six things." }
-          - { id: pencil, text: A new pencil for his bag., feedback: "A pencil may be in the bag. His aunt talks about word cards." }
+          - { id: pencil, text: A new pencil for his bag., feedback: "Omar has a pencil already. His aunt talks about word cards." }
           - { id: lunch, text: Food for his lunch., feedback: "The story is about beliefs. Listen again to what his aunt says." }
-        unsure: "Think about what his aunt asks him to find."
+        unsure: "Think about what his aunt asks him to make."
         hint: "It is something with a word on it."
 
   - id: read
@@ -47,16 +48,25 @@ steps:
         ref: "h:muslim-8-g03"
         teach_heading: The six things
         teach: |
-          The answer names six things. They are Allah, His angels, His books and His messengers. Then come the Last Day and the decree.
-          Six words can help you remember them.
-          Say them slowly, one at a time.
+          The answer names six things. They are Allah, His angels, His books and His messengers.
+          Then come the Last Day and Allah's decree, called qadar.
+          The decree is about good and bad.
       - type: gloss
         term: report
       - type: text
         text: |
-          *Angels* are beings Allah made, which we do not see. The decree is about what Allah knows and decides. For now, remember that Allah knows all things.
+          Here are the six, one at a time. You can read them with a grown-up.
+          Allah is the only God.
+          *Angels* are beings Allah made, which we usually do not see.
+          Books means the books Allah sent.
+          Messengers are people Allah chose to bring His message.
+          On the Last Day, Allah gives new life and judges fairly.
+          The *decree* means Allah knows and wills all that happens.
+          People still make choices and try to do good.
       - type: gloss
         term: angels
+      - type: gloss
+        term: decree
       - type: example
         title: Make a card
         setup: "Omar picks up a blank card."
@@ -94,8 +104,8 @@ steps:
         evidence: independent
         prompt: Omar has Allah, angels, books, messengers and Last Day. Which is missing?
         options:
-          - { id: decree, text: Decree, correct: true, feedback: "Yes. The decree is the sixth thing in the report." }
-          - { id: bag, text: School bag, feedback: "The bag holds the cards. It is not one of the beliefs." }
+          - { id: decree, text: Decree, correct: true, feedback: "Yes. Allah's decree, or qadar, is the sixth thing." }
+          - { id: bag, text: School bag, feedback: "The bag belongs to Omar. It is not one of the beliefs." }
           - { id: books, text: Books, feedback: "Omar already has a card for books. Count what he has." }
         reason:
           prompt: Why is it one of the six?

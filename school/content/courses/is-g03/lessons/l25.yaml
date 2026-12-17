@@ -2,7 +2,7 @@ id: is-g03.u7.l25
 unit: is-g03.u7
 number: 25
 slug: why-give-quietly
-title: The parcel on the step
+title: A spare box of crayons
 question: Why give quietly?
 outcome:
   id: is-g03.u7.o1
@@ -29,18 +29,18 @@ steps:
   blocks:
   - type: story
     text: |-
-      Omar has a spare set of crayons. A new boy in class has none. Omar could hand them over in front of everyone. Or he could slip them into the boy's tray before lunch.
+      Omar has a spare box of crayons. A new boy in class has none. Omar could wave them in front of everyone. Or he could ask the teacher to offer them privately.
   - type: figure
-    asset: is-g03-letters-parcel
+    asset: is-g03-crayons
   - type: choice
     id: predict
     evidence: predict
     prompt: Which way might feel kinder to the new boy?
     options:
     - id: quiet
-      text: Leaving them quietly in his tray.
+      text: Asking the teacher to offer them privately.
       correct: true
-      feedback: Yes. The boy gets the crayons, and nobody stares at him.
+      feedback: Yes. The boy can say yes, and nobody stares at him.
     - id: loud
       text: Holding them up so the whole class cheers.
       feedback: Some children like cheers. A new boy might feel shy with everyone looking.
@@ -48,7 +48,7 @@ steps:
       text: Keeping them safe at home.
       feedback: Then the boy still has no crayons. Think how he can get them.
     unsure: Imagine you are new. Would you like everyone watching?
-    hint: Think about who is looking at the boy.
+    hint: Think about how the new boy would feel.
 - id: read
   title: Read about quiet giving
   minutes: 3
@@ -57,9 +57,11 @@ steps:
     text: |-
       Some gifts are given where people can see. Some are *quiet gifts*. A quiet gift is given without showing off.
 
-      When you give quietly, the other person keeps their *dignity*. That means they still feel respected. Nobody needs to know they needed help.
+      When you give quietly, the other person keeps their *dignity*. That means they still feel respected. The whole class does not need to know.
 
-      Think of the crayons again. Omar can give them without any fuss.
+      Quiet does not mean secret. Tell a grown-up you trust about any gift. Never look in another child's tray or desk.
+
+      The teacher can ask the new boy first. He may say yes or no.
   - type: source
     ref: q:2:271
     teach_heading: What the verse tells us
@@ -73,10 +75,10 @@ steps:
     term: dignity
   - type: example
     title: Watch how
-    setup: Hana sees that Adam forgot his snack. She wants to help.
+    setup: Hana sees that Adam forgot his pencil. She wants to help.
     moves:
     - label: What Hana does
-      text: She offers him half of hers in a low voice.
+      text: She offers him a spare one in a low voice.
     - label: Why she does it
       text: Adam can say yes without feeling shy.
 - id: picture
@@ -91,17 +93,17 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Sami puts a note and a pencil in a desk when nobody is looking. Which card is this?
+    prompt: Sami asks the teacher to offer his spare pencil privately. Which card is this?
     options:
     - id: quiet
       text: 'Quiet gift: few know'
       correct: true
-      feedback: Yes. Few people know, so it is a quiet gift.
+      feedback: Yes. The class does not watch, so it is quiet.
     - id: open
       text: 'Open gift: others see'
-      feedback: Look again. Nobody was looking when Sami did it.
-    unsure: Did other people watch Sami?
-    hint: Read the small words on each card.
+      feedback: Look again. Sami did not want the class to watch.
+    unsure: Who would know about the pencil?
+    hint: Think about how many people would watch.
 - id: try
   title: Try a new one
   minutes: 3
@@ -112,9 +114,9 @@ steps:
     prompt: Mina wants to give her old storybook to a classmate. Which is the quiet way?
     options:
     - id: aside
-      text: She gives it to him after class, just the two of them.
+      text: She asks her teacher to offer it to him privately.
       correct: true
-      feedback: Yes. He gets the book without an audience.
+      feedback: Yes. No class watches, and a grown-up knows.
     - id: shout
       text: She calls out, "Here, you need a book!"
       feedback: Everyone turns to look. He might feel small.
@@ -134,14 +136,14 @@ steps:
         text: It brings the giver more clapping.
         feedback: A quiet gift brings less clapping. Think about the person receiving it.
     retry:
-      prompt: Yusuf wants to help a friend who has no lunch money today. What is quiet?
+      prompt: Yusuf sees his friend has no lunch today. What is a quiet, safe help?
       options:
       - id: low
-        text: Sharing his food quietly at the table.
+        text: Quietly telling the teacher, who can help.
         correct: true
-        feedback: Yes. The friend eats and nobody is told.
+        feedback: Yes. A grown-up can check food rules and help.
       - id: announce
-        text: Telling the class his friend has no money.
+        text: Telling the whole class about it.
         feedback: That shares something private. The friend might feel shy.
 recall:
 - id: is-g03.u7.l25.r1

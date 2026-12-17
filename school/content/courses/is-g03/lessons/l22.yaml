@@ -16,7 +16,7 @@ review:
 terms:
 - id: sadaqah
   term: sadaqah
-  plain: a good act or gift done as charity
+  plain: a good deed or gift done for Allah
 - id: charity
   term: charity
   plain: a good thing given or done to help
@@ -28,8 +28,8 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Leaves and crumbs lie on the hall floor. Idris has no money at all. He takes the broom from the corner.
-      He sweeps the floor so that others can sit. His grandma smiles. "That is a good gift," she says.
+    text: Idris has no money at all. He has just used the broom. He swept the floor so that others can sit. Now
+      the floor is clean. His grandma smiles. "That is a good gift," she says.
   - type: figure
     asset: is-g03-broom
   - type: choice
@@ -38,7 +38,7 @@ steps:
     prompt: Grandma calls it a gift. What did Idris give?
     options:
     - id: help
-      text: His help and his effort.
+      text: His help and his work.
       correct: true
       feedback: Yes. He gave his work to help others.
     - id: money
@@ -54,10 +54,10 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: '*Sadaqah* is a good act or gift done as charity. *Charity* means helping by giving or doing good.
+    text: '*Sadaqah* is a good deed or gift done for Allah. *Charity* means helping by giving or doing good.
 
 
-      Zakat is one kind of share. Sadaqah is wider. It can be a coin, but it does not have to be. It can be your
+      Zakat is required giving with conditions. Sadaqah is wider. It can be a coin, but it does not have to be. It can be your
       time or your help. It can be picking up litter.
 
 
@@ -65,7 +65,7 @@ steps:
   - type: source
     ref: h:bukhari-6021-g03
     teach_heading: What the report tells us
-    teach: Prophet Muhammad said that every good deed is charity.
+    teach: Prophet Muhammad said that every good deed is charity. Muslims can do good deeds for Allah.
     applies: Sweeping a floor to help others is a good deed.
   - type: gloss
     term: sadaqah

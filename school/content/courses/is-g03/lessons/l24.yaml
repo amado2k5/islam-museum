@@ -6,7 +6,7 @@ title: The basket and the empty pocket
 question: What did the report say to someone with nothing?
 outcome:
   id: is-g03.u6.o4
-  can: retell four ways to give without money
+  can: retell what a person with nothing to give can do
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -28,8 +28,8 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Ayah sees a basket of bread and fruit for a neighbour. She pats her pocket. It is empty. "I have nothing
-      to put in," she says. Her mentor, Mr Karim, shakes his head kindly. "Let us see what a report says."
+    text: Ayah sees a basket of bread and fruit for a neighbour. She pats her pocket. It is empty. "I have no coins
+      today," she says. Her teacher, Mr Karim, shakes his head kindly. "Let us see what a report says."
   - type: figure
     asset: is-g03-food-basket
   - type: choice
@@ -57,55 +57,54 @@ steps:
     text: 'Someone *in need* lacks something important. To do *harm* is to hurt.
 
 
-      A report tells of charity for every Muslim. Charity means helping by giving or doing good. It also speaks
-      about having no money. It names other ways to give.
+      A report says every Muslim has charity to give. Charity means helping by giving or doing good. It tells what
+      to do if someone has nothing.
 
 
-      These ways use hands, time and good choices. Read the ways slowly. Count them on your fingers.'
+      These are choices in the report. It does not ask children to work for money. Nobody has to give coins they
+      do not have.'
   - type: source
     ref: h:bukhari-1445-g03
     teach_heading: What the report tells us
-    teach: Prophet Muhammad said every Muslim has charity to give. With no money, a person can work. They can help
-      someone in need. They can do good and keep from harm.
+    teach: A person who can work may earn, use some and give some. If they cannot, they can help someone in need.
+      If they cannot, they can do good and avoid harm.
   - type: gloss
     term: need
   - type: gloss
     term: harm
   - type: example
     title: Watch how
-    setup: Bilal has no money this week.
+    setup: A story grown-up, Mr Dawud, has nothing to give.
     moves:
-    - label: Work
-      text: He does a small job with effort.
-    - label: Help
-      text: He helps a child who cannot reach a shelf.
-    - label: Do good
-      text: He waters the class plant.
-    - label: Keep from harm
-      text: He does not push in the line.
+    - label: Can he work?
+      text: He works, earns and gives from what he earns.
+    - label: If he cannot
+      text: He helps someone who asks for help.
+    - label: If he cannot help
+      text: He does good and avoids harm.
 - id: picture
-  title: Four ways to give
+  title: The report's steps
   minutes: 2
   blocks:
   - type: text
-    text: Look at the four cards. Each one is a way from the report.
+    text: Look at the three cards. Each next card is for when the one before is not possible.
   - type: figure
     asset: is-g03-u6-four-ways
   - type: choice
     id: guided
     evidence: guided
-    prompt: Zaid does not push his friend. Which card fits best?
+    prompt: Zaid cannot work or help today. He does not push anyone. Which card fits?
     options:
     - id: keep
-      text: Keep from harm
+      text: Do good, avoid harm
       correct: true
       feedback: Yes. Not pushing keeps others from harm.
     - id: work
-      text: Work
-      feedback: Work is doing a job. Zaid is holding back from hurting.
+      text: Work, earn and share
+      feedback: The story says Zaid cannot work today.
     - id: help
       text: Help someone in need
-      feedback: Zaid is not helping with a need here. He is not hurting.
+      feedback: The story says he cannot help today. Look at the last card.
     unsure: What is Zaid not doing?
     hint: Pushing could hurt someone.
 - id: try
@@ -115,7 +114,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Maryam has no money. Her friend cannot open a jar. What fits the report?
+    prompt: Maryam has no money and cannot work. Her friend cannot open a jar. What fits?
     options:
     - id: help
       text: She helps her friend, with a grown-up if needed.
@@ -126,7 +125,7 @@ steps:
       feedback: Maryam can help now. No money is needed.
     - id: gone
       text: She says it is only grown-ups who give.
-      feedback: The report says every Muslim has charity to give.
+      feedback: The report says every Muslim has charity to give. She can help now.
     reason:
       prompt: Which way from the report did you choose?
       options:
@@ -143,7 +142,7 @@ steps:
       prompt: Musa is cross and wants to shout. He stays calm instead. Which way is this?
       options:
       - id: harm
-        text: Keep from harm.
+        text: Do good, avoid harm.
         correct: true
         feedback: Yes. He holds back from hurting.
       - id: buy
@@ -151,11 +150,11 @@ steps:
         feedback: No coins are in this story.
 recall:
 - id: is-g03.u6.l24.r1
-  q: What are four ways to give without money?
-  a: Work, help someone in need, do good, and keep from harm.
+  q: What can a person do if they have nothing to give?
+  a: Work and share. If not, help someone. If not, do good and avoid harm.
 - id: is-g03.u6.l24.r2
   q: Who has charity to give?
   a: Every Muslim.
 paper:
-  title: Four fingers
-  text: Trace four fingers. Write one way from the report on each finger.
+  title: Three boxes
+  text: Draw three boxes. Write one step from the report in each. Or say them aloud.

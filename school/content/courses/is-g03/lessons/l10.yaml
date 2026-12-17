@@ -27,7 +27,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Lina and Sami find a bowl of dates. There are six dates and two children. Sami is very hungry. Lina likes dates too. "Let us count them," says Lina. Sami nods, and they sit down together.
+      Lina and Sami see a bowl full of dates. Their aunt says, "Share six of them." Both children are just as hungry. "Let us count six," says Lina. Sami nods, and they agree to be fair.
   - type: figure
     asset: is-g03-dates-bowl
   - type: choice
@@ -46,16 +46,18 @@ steps:
       text: Five for Lina and one for Sami.
       feedback: Sami gets far less. Think about both children.
     unsure: Try giving the dates out one at a time.
-    hint: Count what each child gets.
+    hint: Think about what each child needs.
 - id: read
   title: Read about being fair
   minutes: 3
   blocks:
   - type: text
     text: |
-      Muslims believe Allah is fair to everyone. That is part of the belief in the Last Day. The Qur'an also asks believers to be fair.
+      Muslims believe Allah judges everyone fairly. That is part of the belief in the Last Day. The Qur'an also asks believers to be fair.
 
-      Being fair helps both children feel safe. Each one knows they will not be pushed aside. You can be fair in small ways, like taking turns. Hearing both sides is another way. So is waiting while someone else has a go.
+      Being fair helps each child feel safe. You can take turns or hear both sides.
+
+      Fair does not always mean the same. One child may need more time to finish. Giving that child extra time is fair.
   - type: source
     ref: h:muslim-8-g03
     teach_heading: Remember the report
@@ -148,7 +150,7 @@ steps:
         text: The job gets done fastest.
         feedback: Fast is not the same as fair. Think about each child.
     unsure: Count the children. Does each one get a go?
-    hint: Look back at the word turns.
+    hint: Think about who would miss out.
     retry:
       prompt: Two children disagree about a game. What is a fair start?
       options:

@@ -6,7 +6,7 @@ title: One grain, many grains
 question: What can a small gift become?
 outcome:
   id: is-g03.u7.o3
-  can: say how the verse pictures a gift growing, like one grain making many
+  can: say how the verse uses one grain to picture Allah growing a gift's reward
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -45,10 +45,10 @@ steps:
       text: Just the same one grain forever.
       feedback: A grain that is planted can grow. Think of the tall stalks.
     - id: stone
-      text: A small stone.
-      feedback: A grain is a seed. Seeds grow into plants.
+      text: A bigger single grain.
+      feedback: A seed does not just swell. It can grow into a plant.
     unsure: Think about what seeds do in the soil.
-    hint: Look at the stalks in the picture.
+    hint: Think about what happens after planting.
 - id: read
   title: Read about the grain
   minutes: 3
@@ -57,28 +57,30 @@ steps:
     text: |-
       A *grain* is a small seed, such as a wheat seed. The top of a stalk is called an *ear*. It holds many grains.
 
-      One verse uses a grain as a picture. It helps us think about giving.
+      One verse uses a grain as an example. It helps us think about giving.
 
-      Maryam saw golden stalks. They did not grow in one day. Someone planted the grain, and it grew.
+      The photo shows many stalks of wheat. Do not count them. The verse numbers are on the strip.
   - type: source
     ref: q:2:261
     teach_heading: What the verse tells us
     teach: |-
-      The verse is about people who spend their wealth for Allah. Their gift is like one grain. It grows seven ears. Each ear holds a hundred grains. Allah gives many times more to whom He wills.
+      The verse is about people who spend their wealth for Allah. Their gift is like one grain. It grows seven ears. Each ear holds a hundred grains. Allah gives many times more to whom He wills. Muslims call what Allah gives back the *reward*.
     applies: |-
-      Wealth means money and things. Muslims believe a gift for Allah can grow in good ways. This gives them hope when a gift is small.
+      Wealth means money and things. Muslims believe Allah can make the reward of a gift grow. It is not a promise of more money. Nobody needs to count points.
+
+      A kind act can also help other people. That is a separate idea.
   - type: gloss
     term: grain
   - type: gloss
     term: ear
   - type: example
     title: Watch how
-    setup: Layla reads a story to a small child. It seems a small thing.
+    setup: Layla gives one small coin to help others, for Allah.
     moves:
     - label: The small gift
-      text: Ten minutes of reading.
-    - label: How it might grow
-      text: The child may enjoy books and read to others.
+      text: One coin.
+    - label: What Muslims hope
+      text: Allah can make its reward grow.
 - id: picture
   title: Follow the grain
   minutes: 2
@@ -103,8 +105,8 @@ steps:
     - - a
       - b
       - c
-    why: The verse starts with one grain. Then it grows ears. Then each ear is full of grains.
-    hint: Begin with the smallest thing.
+    why: The verse starts with one grain. Then it grows ears. Then each ear holds many grains.
+    hint: Think about what comes before a plant grows.
 - id: try
   title: Try a new one
   minutes: 3
@@ -130,12 +132,12 @@ steps:
       prompt: Why does the verse use a grain?
       options:
       - id: grow
-        text: To show a gift can grow into much good.
+        text: To show Allah can make a reward grow.
         correct: true
-        feedback: Yes. One small grain becomes many.
+        feedback: Yes. One grain pictures a gift for Allah.
       - id: eat
-        text: To tell people to eat more bread.
-        feedback: The verse is about giving. It does not tell us what to eat.
+        text: To promise every giver more money.
+        feedback: The verse does not promise money. It speaks of what Allah gives.
     retry:
       prompt: Amina shows a younger child how to tie a lace. What is true?
       options:
@@ -152,7 +154,7 @@ recall:
   a: Seven ears.
 - id: is-g03.u7.l27.r2
   q: What does the grain picture help us see?
-  a: A gift for Allah can grow into much good.
+  a: Allah can make the reward of a gift grow.
 paper:
   title: Seed and grains
   text: |-

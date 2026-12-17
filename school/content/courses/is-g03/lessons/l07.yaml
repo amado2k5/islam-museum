@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: messenger, term: messenger, plain: "a person Allah chose to bring His message" }
   - { id: message, term: message, plain: "words sent to someone" }
-sources: ["q:2:136"]
+sources: ["q:2:136", "q:4:164"]
 
 steps:
   - id: open
@@ -22,19 +22,19 @@ steps:
     blocks:
       - type: story
         text: |
-          There is a knock at the door. Mina looks outside with her dad. A neighbour has left a parcel on the step. A note says, "From Grandma." Mina's dad says, "The neighbour brought it. She did not make it." Then he says, "A messenger brings a message from someone else."
+          There is a knock at the door. Mina looks outside with her dad. A neighbour has left a parcel on the step. Mina's dad says, "Grandma sent it. Our neighbour carried it here." Then he says, "A messenger brings a message from someone else."
       - type: figure
         asset: is-g03-letters-parcel
       - type: choice
         id: predict
         evidence: predict
-        prompt: Who did the parcel come from?
+        prompt: In the story, who sent the parcel?
         options:
-          - { id: grandma, text: Grandma., correct: true, feedback: "Yes. The note says it is from Grandma." }
-          - { id: neighbour, text: The neighbour., feedback: "The neighbour brought it. It is from someone else." }
-          - { id: mina, text: Mina., feedback: "Mina is at home. Read the note again." }
-        unsure: "Read what the note says."
-        hint: "The note names a person."
+          - { id: grandma, text: Grandma., correct: true, feedback: "Yes. Dad says Grandma sent it." }
+          - { id: neighbour, text: The neighbour., feedback: "The neighbour carried it. Someone else sent it." }
+          - { id: mina, text: Mina., feedback: "Mina is at home. Read what Dad says again." }
+        unsure: "Read what Mina's dad says."
+        hint: "Dad names a person."
 
   - id: read
     title: Read about messengers
@@ -43,16 +43,23 @@ steps:
       - type: text
         text: |
           A *messenger* brings a message from someone else. A *message* is words sent to someone. In Islam, a messenger is a person Allah chose. Muslims believe messengers brought His message to people. They taught people about Allah. The message did not begin with them. It came from Allah. A messenger passes it on faithfully.
+          The parcel is only a little example. Allah's message is not a parcel.
       - type: gloss
         term: messenger
       - type: gloss
         term: message
       - type: source
         ref: "q:2:136"
-        teach_heading: Names in the verse
+        teach_heading: Prophets and messengers
         teach: |
           The verse names Abraham, Ishmael, Isaac, Jacob, Moses and Jesus. Muslims often call them Ibrahim, Isma'il, Ishaq, Ya'qub, Musa and Isa. Muslims believe in what each one received.
           Received means it was given to him.
+          Allah sent prophets and messengers.
+      - type: source
+        ref: "q:4:164"
+        teach_heading: A verse about messengers
+        teach: |
+          This verse speaks of messengers. It says Allah spoke directly to Moses, or Musa.
       - type: text
         text: |
           Prophet Muhammad is a messenger of Allah too. Muslims do not draw the messengers. We can say their names with care instead.
@@ -64,7 +71,7 @@ steps:
           - { label: Two more, text: "Prophet Isa and Prophet Muhammad." }
 
   - id: picture
-    title: Messengers in a ring
+    title: Names in a ring
     minutes: 3
     blocks:
       - type: figure
@@ -72,14 +79,14 @@ steps:
       - type: sort
         id: guided
         evidence: guided
-        prompt: Is this name one of the messengers in the picture?
+        prompt: Is this name one of the names on the ring?
         categories:
           - { id: yes, label: "In the picture" }
           - { id: no, label: "Not in the picture" }
         items:
           - { id: musa, text: "Prophet Musa", category: yes, feedback: "His name is on the ring." }
           - { id: isa, text: "Prophet Isa", category: yes, feedback: "His name is on the ring." }
-          - { id: neighbour, text: "The neighbour", category: no, feedback: "She brought a parcel. She is not one of the messengers of Allah." }
+          - { id: neighbour, text: "The neighbour", category: no, feedback: "The neighbour carried a parcel. That is not Allah's message." }
           - { id: dad, text: "Mina's dad", category: no, feedback: "He explained the word. He is not on the ring." }
         hint: "Read each circle before you sort."
 
@@ -101,7 +108,7 @@ steps:
             - { id: from, text: A messenger brings what comes from someone else., correct: true, feedback: "Yes. The message is from Allah." }
             - { id: door, text: Every messenger knocks on doors., feedback: "The story used a door. The word means carrying a message." }
         unsure: "Think about who the parcel was really from."
-        hint: "Did the neighbour make the parcel?"
+        hint: "Did the neighbour send the parcel?"
         retry:
           prompt: Ali's friend says, "Muslims know of only one messenger." What do you say?
           options:

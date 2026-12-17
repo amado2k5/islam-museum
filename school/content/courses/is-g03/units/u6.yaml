@@ -12,10 +12,10 @@ lessons:
 likely_error: Thinking only rich people can give.
 repair: A good word, help and time are gifts anyone can give.
 summary_points:
-- Zakat is a share that some Muslims give.
-- Sadaqah can be any good deed.
+- Zakat is required giving for Muslims who meet certain conditions.
+- Sadaqah is a good deed or gift for Allah.
 - A kind word is a gift.
-- Someone with no money can still give.
+- With nothing to give, a person can still help or do good.
 key_visual: is-g03-u6-four-ways
 handout:
   title: A kindness coupon
@@ -77,22 +77,22 @@ checks:
     - id: is-g03.u6.ca.1
       goal: is-g03.u6.o1
       kind: recall
-      rationale: Recall of zakat as a share.
+      rationale: Recall of zakat as required giving.
       type: choice
       prompt: What is zakat?
       options:
       - id: share
-        text: A share that some Muslims give.
+        text: Required giving when certain conditions are met.
         correct: true
-        feedback: Yes. It is one part, given to help.
+        feedback: Yes. It is a pillar of Islam.
       - id: all
         text: All that a person owns.
-        feedback: Zakat is one part, not everything.
+        feedback: Zakat is a share, not everything.
       - id: word
         text: A gentle word to a friend.
-        feedback: A kind word is a gift, but zakat is a share.
-      unsure: Think of the word share.
-      hint: It is one part of something.
+        feedback: A kind word is a gift, but zakat is required giving.
+      unsure: Think of the word pillar.
+      hint: It has certain conditions.
     - id: is-g03.u6.ca.2
       goal: is-g03.u6.o2
       kind: meaning
@@ -148,9 +148,9 @@ checks:
         feedback: He can give now in other ways.
       - id: none
         text: He gives nothing, as he has no coins.
-        feedback: The report names ways with no money.
+        feedback: The report names things to do with nothing.
       unsure: What can he do with his time?
-      hint: Think of the four cards.
+      hint: Think of the three cards.
     - id: is-g03.u6.ca.5
       goal: transfer
       kind: apply
@@ -177,41 +177,41 @@ checks:
     - id: is-g03.u6.cb.1
       goal: is-g03.u6.o4
       kind: recall
-      rationale: Recall of the four ways.
+      rationale: Recall of the report's steps.
       type: choice
-      prompt: Which list holds ways to give without money?
+      prompt: Which list comes from the report about having nothing?
       options:
       - id: four
-        text: Work, help, do good, keep from harm.
+        text: Work and share, help, do good and avoid harm.
         correct: true
-        feedback: Yes. These are the four ways.
+        feedback: Yes. Each next one is for when the last is not possible.
       - id: buy
         text: Buy, sell, count, save.
-        feedback: Those are about money. Think of the four cards.
+        feedback: Those are not in the report. Think of the cards.
       - id: rest
         text: Sleep, play, eat, watch.
         feedback: These are not the ways in the report.
-      unsure: Think of the four cards.
-      hint: One way begins with keep.
+      unsure: Think of the three cards.
+      hint: One card says avoid harm.
     - id: is-g03.u6.cb.2
       goal: is-g03.u6.o1
       kind: meaning
-      rationale: Meaning of share.
+      rationale: Meaning of zakat being required.
       type: choice
-      prompt: A farmer gives a share of his grain. What happens?
+      prompt: Zakat is required. What does this mean?
       options:
       - id: part
-        text: He gives one part and keeps the rest.
+        text: A Muslim who meets the conditions gives it.
         correct: true
-        feedback: Yes. A share is one part.
+        feedback: Yes. It is a share, and it is required.
       - id: all
-        text: He gives every last grain.
-        feedback: A share is only one part.
+        text: Everyone gives all that they own.
+        feedback: Zakat is a share, and it has conditions.
       - id: none
-        text: He keeps every grain.
-        feedback: Then no share would be given.
-      unsure: What does share mean?
-      hint: Think of one part.
+        text: It is given only if someone feels like it.
+        feedback: Required means it is not just an extra.
+      unsure: What does required mean?
+      hint: Think of the word conditions.
     - id: is-g03.u6.cb.3
       goal: is-g03.u6.o2
       kind: source
@@ -264,7 +264,7 @@ checks:
         feedback: Yes. It helps others and needs no money.
       - id: zakat
         text: Zakat, because it is a share of money.
-        feedback: Zakat is a share that some give. Huda gave help.
+        feedback: Zakat is required giving with conditions. Huda gave help.
       - id: not
         text: Not giving, because she used no coins.
         feedback: Good deeds count without coins.

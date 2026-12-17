@@ -1,21 +1,21 @@
 id: is-g03.exhibition
-title: My action and my reason
+title: My two actions and my reasons
 minutes: 35
 intro: |
-  This is the last piece of the course. You pick one action and give one reason. You add a picture card. Then you say it aloud or write it.
+  This is the last piece of the course. You pick prayer and one kind of giving. You give one reason for each. You can take two sittings.
 
-  You work on paper. Nothing is typed. Nobody collects your work, and there are no marks.
+  A picture is extra. You may leave it out. Nothing is typed. Nobody collects your work, and there are no marks.
 steps:
-  - title: Pick an action.
-    text: "Look at the case cards. Pick one where you can help or remember Allah. Choose prayer or giving. About 5 minutes."
-  - title: Find a reason.
-    text: "Pick one source card. Read it with a grown-up if you like. Say its idea in your own words. About 10 minutes."
-  - title: Choose a picture card.
-    text: "Pick a place or object card. Draw it on your paper. It is only a thing. The reason comes from the source. About 10 minutes."
+  - title: Pick two actions.
+    text: "Look at the case cards. Pick one about prayer and one about giving. First sitting, about 5 minutes."
+  - title: Find two reasons.
+    text: "Pick a source card for each action. A source shows where your reason comes from. Say its idea simply. About 15 minutes."
+  - title: Add pictures if you like.
+    text: "Pick a thing card for each action. A picture only reminds you. Second sitting, about 5 minutes."
   - title: Say it or write it.
-    text: "Say or write: I choose this action because... Tell a grown-up you trust, or say it to yourself. About 5 minutes."
+    text: "Say or write: This action matters because... You may talk about a story child. About 5 minutes."
   - title: Check and keep.
-    text: "Look at the checklist. Fix one sentence. Keep your paper somewhere of your own. About 5 minutes."
+    text: "Look at the checklist. Fix one sentence if you want. Keep your paper. About 5 minutes."
 cards:
   sources:
     - { id: src-remember, label: "Pray to remember", ref: "q:20:14", prompt: "What reason for prayer does this verse give?" }
@@ -30,11 +30,13 @@ cards:
     - { id: place-corner, label: "A quiet corner", prompt: "A calm spot by a window.", caution: "The corner is only a place. Remembering Allah can happen elsewhere too." }
     - { id: place-mat, label: "A prayer mat", prompt: "A folded mat waiting on the floor.", caution: "The mat is a thing. The reason to pray comes from the verse." }
     - { id: place-basket, label: "A food basket", prompt: "A basket with bread and fruit for someone.", caution: "The basket is one way to give. Giving can happen with empty hands." }
-    - { id: place-broom, label: "A broom", prompt: "A broom beside a floor with crumbs.", caution: "The broom is a tool. The kind act is helping others." }
+    - { id: place-broom, label: "A broom", prompt: "A broom and a dustpan.", caution: "The broom is a tool. The kind act is helping others." }
     - { id: place-seed, label: "A grain", prompt: "One tiny seed in a hand.", caution: "The seed is a picture. It helps us think about a gift growing." }
+    - { id: place-page, label: "A blank torn page", prompt: "A torn sheet of paper.", caution: "The page only reminds you. Kind words come from a person." }
+    - { id: place-books, label: "A pile of books", prompt: "A few books stacked up.", caution: "The books are things. Helping is what a person does." }
     - { id: place-door, label: "A doorway", prompt: "A door where guests are welcomed.", caution: "The door is only a door. The welcome comes from people." }
   cases:
-    - { id: case-load, label: "A heavy bag", prompt: "A classmate drops books from a full bag. You can help pick them up." }
+    - { id: case-load, label: "Dropped books", prompt: "A story friend drops some books. A story child picks up a few." }
     - { id: case-sad, label: "A torn drawing", prompt: "A story friend is sad because a drawing tore. What could you say?" }
     - { id: case-crayons, label: "No crayons", prompt: "A new pupil has no crayons. You have a spare set. How could you give?" }
     - { id: case-busy, label: "A busy morning", prompt: "A story child wants to remember Allah on a busy day." }
@@ -42,35 +44,35 @@ cards:
     - { id: case-test, label: "A reading test", prompt: "A story friend has a test. You want to ask Allah for good things." }
     - { id: case-path, label: "Leaves on the path", prompt: "Leaves cover a path. You ask a grown-up before you sweep." }
 example:
-  theme: "Why is a kind word worth giving?"
-  source: "Qur'an 2:263. This verse says a kind word with forgiveness is better than a gift that hurts."
-  place: "A doorway. It is only a place. The welcome comes from people."
-  case: "A torn drawing. I would say, I am sorry it tore. Can I sit with you?"
-  link: "I choose a kind word because the verse says it is better than hurtful giving."
+  theme: "Why do prayer and a kind word matter?"
+  source: "Qur'an 20:14 says to pray to remember Allah. Qur'an 2:263 praises a kind word with forgiveness."
+  place: "A prayer mat and a torn page. They only remind me."
+  case: "A busy morning, and a torn drawing."
+  link: "Prayer matters because it helps remember Allah. A kind word matters because it is better than hurting."
 models:
   - level: clear
-    label: "I pray to remember Allah. My reason is Qur'an 20:14. My picture is a quiet corner."
-    comment: "Clear. There is an action, a reason and a picture. To make it strong, say more about the reason."
+    label: "Muslims pray to remember Allah, says Qur'an 20:14. A story child says kind words, as in 2:263."
+    comment: "Clear. There are two actions with sources. To make it strong, use your own because sentences."
   - level: strong
-    label: "I will help pick up books. The report in Sahih al-Bukhari 2989 says helping with a load is charity. My picture is a doorway, where I meet friends. Helping matters because it is a gift without money."
-    comment: "Strong. It names the action and the source. It gives the reason in the child's own words. It keeps the picture separate."
+    label: "Prayer matters because it helps remember Allah, as 20:14 says. Picking up a few books matters too. It helps a friend. Sahih al-Bukhari 2989 calls helping with a load charity."
+    comment: "Strong. It names two actions and their sources. The reasons are in the child's own words. No picture is needed."
 rubric:
   - criterion: The source
     look: "I do not say where my idea comes from."
     clear: "I name one source and say its idea simply."
     strong: "I keep what the source says apart from what I think."
   - criterion: The picture
-    look: "My picture does not go with my action."
-    clear: "My picture goes with my action."
-    strong: "I can say the picture is only a thing or place."
+    look: "I think the picture is my proof."
+    clear: "My picture reminds me, or I left it out."
+    strong: "I can say the source gives the reason, not the picture."
   - criterion: The action
-    look: "I have not picked one action yet."
-    clear: "I say one action I could do or a story child could do."
-    strong: "I say who the action helps, or what it helps remember."
+    look: "I have one action or none."
+    clear: "I say two actions: prayer and giving."
+    strong: "I say who giving helps, and what prayer remembers."
   - criterion: The reason
     look: "I have no because sentence."
-    clear: "I give one reason with because."
-    strong: "My reason matches my source, in my own words."
-paper: "Fold a paper in two. On one side, draw your picture card. On the other, write your action. Then write: because... Say it aloud."
+    clear: "I give one reason with because for each action."
+    strong: "Each reason matches its source, in my own words."
+paper: "Fold a paper in two. Use one side for each action. Write or draw. Add: because... No people are needed."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -2,7 +2,7 @@ id: is-g03.u5.l18
 unit: is-g03.u5
 number: 18
 slug: which-verse-asks-thanks
-title: The open book
+title: The book on the stand
 question: Which verse asks us to give thanks?
 outcome:
   id: is-g03.u5.o2
@@ -28,10 +28,10 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Yusuf sits at a low table with his aunt. A book lies open in front of them. His aunt says, "One short
-      verse asks us to give thanks." Yusuf leans in. "Just one verse?" he asks. "Let us read it," she says.
+    text: Yusuf sits at a low table with his aunt. A closed book with a plain cover rests on a stand. It is an ordinary book, like a sign for reading. His aunt says, "One short
+      verse asks us to give thanks." Yusuf leans in. "Just one verse?" he asks. "Let us read it," she says. The words of the verse are shown below.
   - type: figure
-    asset: is-g03-big-book
+    asset: is-g03-book-stand
   - type: choice
     id: predict
     evidence: predict
@@ -151,5 +151,5 @@ recall:
   q: What is a verse?
   a: A short part of the Qur'an.
 paper:
-  title: Two hands of words
-  text: Trace your two hands on paper. Write one ask from the verse in each hand. Say them aloud.
+  title: Two boxes of words
+  text: Draw two boxes. Write one ask from the verse in each. Or just say them aloud.

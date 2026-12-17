@@ -10,9 +10,10 @@ likely_error: "Thinking belief means only things we can see."
 repair: "Belief also means trusting what Allah told, even when we cannot see it."
 summary_points:
   - "To believe is to trust that something is true."
-  - "The six are Allah, angels, books, messengers, the Last Day and the decree."
-  - "Allah is One, and nothing is like Allah."
-  - "Angels are part of belief. We do not draw them."
+  - "The six are Allah, angels, books, messengers, the Last Day and decree."
+  - "Decree, or qadar, is what Allah knows and wills, good and bad."
+  - "Allah is the only God, and nothing is like Allah."
+  - "Angels are beings Allah made. Jibril is an angel."
 key_visual: is-g03-six-beliefs
 handout:
   title: Six beliefs flower
@@ -42,7 +43,7 @@ investigation:
           items:
             - { id: allah, text: "Allah", category: yes, feedback: "Belief in Allah is one of the six." }
             - { id: books, text: "Books", category: yes, feedback: "His books are one of the six." }
-            - { id: decree, text: "Decree", category: yes, feedback: "The decree is one of the six." }
+            - { id: decree, text: "Decree", category: yes, feedback: "Allah's decree, or qadar, is one of the six." }
             - { id: bread, text: "Bread", category: no, feedback: "Bread is good food. It is not one of the six." }
             - { id: clouds, text: "Clouds", category: no, feedback: "We can see clouds. They are not on the list." }
           hint: "Think of the circles around the word Belief."
@@ -56,16 +57,16 @@ investigation:
           id: tell
           prompt: Draw your flower. Then tell someone or yourself about two petals.
           model: |
-            One petal says Allah. Allah is One. Another petal says angels. Angels are part of belief, and I do not draw them.
+            One petal says Allah. Allah is the only God. Another petal says angels. Allah made the angels.
           criteria:
             - "There are six petals with six different beliefs."
             - "Two petals are explained in your own words."
-            - "No picture of Allah or angels is drawn."
+            - "The petals use words for the six beliefs."
   product: "A six-petal paper flower, with one belief on each petal."
   self_check:
     - "My flower has six petals."
     - "Each petal has a different belief."
-    - "I wrote words, not pictures of angels."
+    - "For this school flower, I wrote words."
     - "I can say one thing about two petals."
   paper: "Trace round a cup to make a middle. Draw six petals around it. Write the words with a pencil."
 checks:
@@ -96,7 +97,7 @@ checks:
           - { id: guess, text: To make a quick guess., feedback: "A guess changes easily. Belief is more than that." }
           - { id: see, text: To see it with your eyes., feedback: "We can believe things we cannot see." }
         unsure: "Think of Nora and the wind."
-        hint: "Which word goes with relying on someone?"
+        hint: "Think about what Grandma said."
       - id: is-g03.u1.ca.3
         goal: is-g03.u1.o3
         kind: source
@@ -107,21 +108,21 @@ checks:
         options:
           - { id: one, text: "Allah is One, and nothing is like Allah.", correct: true, feedback: "Yes. The surah says both of these." }
           - { id: sun, text: Allah is like the sun., feedback: "The surah says none is like Allah." }
-          - { id: many, text: Allah has many partners., feedback: "The surah says Allah is One." }
+          - { id: many, text: Allah has a partner., feedback: "The surah says Allah is One." }
         unsure: "Read the first line and the last line."
         hint: "Look for words about one and about being like."
       - id: is-g03.u1.ca.4
         goal: is-g03.u1.o4
         kind: apply
-        rationale: "Applying how we show angels."
+        rationale: "Applying why angels are on the list of beliefs."
         type: choice
-        prompt: Rami makes a page about angels. What should he do?
+        prompt: Rami asks why angels are on his belief page. What helps?
         options:
-          - { id: word, text: Write the word angels., correct: true, feedback: "Yes. A word shows the belief without drawing them." }
-          - { id: draw, text: Draw what an angel looks like., feedback: "We do not draw angels." }
-          - { id: skip, text: Say angels are not part of belief., feedback: "Angels are one of the six beliefs." }
-        unsure: "Think of Zara and her crayons."
-        hint: "What did Zara put in her box?"
+          - { id: report, text: The report about belief names angels., correct: true, feedback: "Yes. Angels come after Allah in the answer." }
+          - { id: like, text: Angels is Rami's favourite word., feedback: "A favourite word does not make a belief. Think of the report." }
+          - { id: not, text: Angels are not part of belief., feedback: "Angels are one of the six beliefs." }
+        unsure: "Think of the visitor's question."
+        hint: "Where did we read the six beliefs?"
       - id: is-g03.u1.ca.5
         goal: transfer
         kind: apply
@@ -157,8 +158,8 @@ checks:
         type: choice
         prompt: What do Muslims say angels are?
         options:
-          - { id: beings, text: "Beings Allah made, which we do not see.", correct: true, feedback: "Yes. They are part of belief." }
-          - { id: people, text: People who live next door., feedback: "Angels are not neighbours we meet." }
+          - { id: beings, text: "Beings Allah made, usually not seen.", correct: true, feedback: "Yes. They are part of belief." }
+          - { id: people, text: People who live next door., feedback: "Angels are not our neighbours." }
           - { id: books, text: A kind of holy book., feedback: "Books are a different one of the six." }
         unsure: "Think about whether we can see them."
         hint: "Allah made them."

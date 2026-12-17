@@ -17,6 +17,9 @@ terms:
 - id: choice
   term: choice
   plain: what a person picks to do
+- id: decree
+  term: decree
+  plain: what Allah knows and wills, good and bad
 sources:
 - h:muslim-8-g03
 steps:
@@ -26,7 +29,7 @@ steps:
   blocks:
   - type: story
     text: |
-      Noor walks in the garden. The path splits into two ways. On one way, a small child has dropped her crayons. On the other way, there is a bench. Noor stops. She can choose which way to go.
+      Noor walks in the garden. The path splits into two ways. On one way, a small child has dropped her crayons. On the other way, there is a bench. Noor is tired. Both paths are safe.
   - type: figure
     asset: is-g03-garden-paths
   - type: choice
@@ -37,29 +40,31 @@ steps:
     - id: choose
       text: She can choose what to do.
       correct: true
-      feedback: Yes. There are two ways, and she picks.
+      feedback: Yes. She can help, or she can rest safely.
     - id: stuck
       text: She must stand still all day.
-      feedback: The story says she can choose a way.
+      feedback: The path splits, so she has a choice.
     - id: nothing
       text: Nothing she does makes a difference.
       feedback: Think about the child with the crayons. Noor could help.
-    unsure: How many ways are there?
-    hint: Read the last sentence of the story.
+    unsure: Does Noor have more than one way?
+    hint: Think about what the split path gives her.
 - id: read
   title: Read about choosing
   minutes: 3
   blocks:
   - type: text
     text: |
-      Muslims believe Allah knows all things. They also believe people still make a *choice*. They try to choose what is good.
+      Muslims believe in Allah's *decree*. Nothing is outside what Allah knows and wills. People still make a *choice*. They answer for choices they can make.
 
-      Knowing all things does not mean we stop trying. Noor can still help. Her kind act matters to the child on the path. A choice can be small, like picking up a crayon. Noor may choose well today. She can try again tomorrow. When a choice is hard, she can ask a grown-up she trusts. Then she can try her best.
+      Noor can help with the crayons. She may also rest safely. Both are allowed. Flowers do not make one path better. An accident is not your fault. When a choice is hard, ask a grown-up you trust.
   - type: source
     ref: h:muslim-8-g03
     teach_heading: What the report tells us
     teach: |
-      This report names six beliefs. The last one is called the decree. In this lesson, keep to one idea: Allah knows all things.
+      This report names six beliefs. The last one is the decree, good and bad.
+  - type: gloss
+    term: decree
   - type: gloss
     term: choice
   - type: example
@@ -107,7 +112,7 @@ steps:
         text: Choosing changes nothing at all.
         feedback: Her help makes a difference to the child.
     unsure: Find the card that says Think.
-    hint: Read the card just after Think.
+    hint: Think about what thinking leads to.
 - id: try
   title: Try a new one
   minutes: 2
@@ -131,14 +136,14 @@ steps:
       prompt: Why can he still choose?
       options:
       - id: both
-        text: Allah knows all things, and people still choose.
+        text: Allah knows and wills, and people still choose.
         correct: true
         feedback: Yes. Both ideas are held together.
       - id: tidy
         text: Tidy rooms are the only good thing.
         feedback: Many things are good. Think about why choosing matters.
     unsure: Think about Noor on the path. Did she still choose?
-    hint: Look for the word try in the reading.
+    hint: Think about whether people stop trying.
     retry:
       prompt: Mia says, "My kind word will not matter." What could you say?
       options:
@@ -151,12 +156,12 @@ steps:
         feedback: The lesson says to choose and try to do good.
 recall:
 - id: is-g03.u3.l12.r1
-  q: What do Muslims believe Allah knows?
-  a: Allah knows all things.
+  q: What is the decree about?
+  a: What Allah knows and wills, good and bad.
 - id: is-g03.u3.l12.r2
   q: Do people still choose?
   a: Yes, they choose and try to do good.
 paper:
   title: Two paths
   text: |
-    Draw two paths a pretend child could choose. Put a star on the kind one. Write one reason.
+    Draw two safe paths for a pretend child. Put a star on one. Write why.
