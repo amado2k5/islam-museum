@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: حصار حيفا سنة 1100م بين الصليبيون وحامية حيفا الفاطمية; معركة يافا سنة 1102م بين الصليبيون بقيادة بلدوين الأول والجيش الفاطمي; حصار صيدا سنة 1110م بين الصليبيون وحامية صيدا الفاطمية; معركة يبنة سنة 1123م بين الصليبيون بقيادة بلدوين الثاني والجيش الفاطمي. Record regions for geographic spread: levant-iraq. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
