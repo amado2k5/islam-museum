@@ -32,8 +32,8 @@ Cite as `w:tafsir-al-tabari`, `w:tafsir-ibn-kathir-arabic`, `w:tafsir-al-qurtubi
 - Ibn Kathir and al-Zamakhshari: all trusts, for everyone; al-Zamakhshari also records the "officials" view.
 - Context: reports about the key of the Kaaba and Uthman ibn Talha. al-Razi, al-Zamakhshari and al-Jalalayn
   relate that Ali took the key by force and that Uthman accepted Islam on hearing the verse; Ibn Kathir says Uthman
-  had already become Muslim before the conquest; the account he takes from Ibn Ishaq mentions no struggle (it does
-  not deny one). (Say the accounts
+  had already become Muslim before the conquest; his tellings (Ibn Ishaq; Ibn Abbas) include
+  requests for charge of the Kaaba by Ali or al-Abbas. (Say the accounts
   differ; do not narrate force in detail; say "a disagreement over the key".)
 - Limit: the reports differ, and an occasion does not by itself settle how wide the address is.
 

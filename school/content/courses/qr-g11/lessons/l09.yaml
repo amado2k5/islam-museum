@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
 terms:
   - { id: witness, term: witness, plain: "a person who says what they know, so that a fair judgement can be made" }
   - { id: testimony, term: testimony, plain: "what a witness says they know" }
@@ -56,7 +56,7 @@ steps:
         asset: qr-g11-u3-pulls
       - type: text
         text: |
-          A commentator explains a verse; his words are not the verse. al-Tabari understands this one as asking for truthful testimony that favours neither the rich nor the poor. Where Pickthall writes that Allah is nearer unto both, al-Tabari explains that Allah has the greater claim on each and knows better than the witness what is good for them. It is not about distance.
+          A commentator explains a verse; his words are not the verse. al-Tabari understands this one as asking for truthful testimony that favours neither the rich nor the poor. Where Pickthall writes that Allah is nearer unto both, al-Tabari explains that Allah has the greater claim on each and knows better than the witness what is good for them. On his reading, then, the words speak of that greater claim and not of physical distance.
 
           He also reports readings of the words "lapse or fall away". In one, a witness twists the testimony, or holds it back. In another, the words speak to judges who lean towards one side.
       - type: more

@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
 terms:
   - { id: account, term: account, plain: "a telling of what happened, as someone passes it on" }
   - { id: differ, term: differ, plain: "not say the same thing" }
@@ -57,9 +57,9 @@ steps:
 
           al-Razi, al-Zamakhshari and al-Jalalayn relate a disagreement over the key between Ali and Uthman, and that Uthman accepted Islam on hearing the verse.
 
-          Ibn Kathir says Uthman had already become Muslim before the conquest of Makkah, and the account he takes from Ibn Ishaq mentions no struggle over the key.
+          Ibn Kathir says Uthman had already become Muslim before the conquest of Makkah, and he reports more than one telling. In the one from Ibn Ishaq, Prophet Muhammad takes the key; Ali, holding it, asks for his family to be given charge of the Ka'bah; Prophet Muhammad calls Uthman and gives it back. In another, from Ibn Abbas, al-Abbas asks for that charge and Uthman holds back before handing over the key.
 
-          So they differ on when Uthman became Muslim. On a struggle, one telling affirms it and the other says nothing. Silence is not a denial. This course does not judge how strong each report is.
+          So they differ on when Uthman became Muslim. They also tell the events around the key differently: the tellings read from Ibn Kathir include requests about it and no taking by force. This course does not judge how strong each report is.
       - type: more
         title: al-Razi
         source: "w:tafsir-al-razi"
@@ -79,13 +79,13 @@ steps:
         title: Ibn Kathir
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          His different account is given with Ibn Ishaq as the source.
+          He relates more than one telling, among them one from Ibn Ishaq and one from Ibn Abbas. He adds that the ruling of the verse is general in either case.
       - type: example
         title: A worked example
         setup: "A careful report of the difference:"
         moves:
           - { label: Who, text: "al-Razi and others relate a disagreement over the key." }
-          - { label: Other view, text: "The account Ibn Kathir takes from Ibn Ishaq mentions no struggle and does not deny one." }
+          - { label: Other view, text: "Ibn Kathir says Uthman was already Muslim, and his tellings include requests for charge of the Ka'bah." }
           - { label: Verse, text: "The verse itself mentions neither." }
 
   - id: try
@@ -104,7 +104,7 @@ steps:
           - { id: i1, text: "Uthman accepted Islam on hearing the verse.", category: razi, feedback: "This belongs to al-Razi's side of the accounts." }
           - { id: i2, text: "Uthman was already Muslim before the conquest of Makkah.", category: kathir, feedback: "This is Ibn Kathir's statement." }
           - { id: i3, text: "Give deposits back to their owners.", category: verse, feedback: "This is the verse's own request." }
-          - { id: i4, text: "The account from Ibn Ishaq mentions no struggle over the key.", category: kathir, feedback: "Ibn Kathir gives this account." }
+          - { id: i4, text: "In the telling from Ibn Ishaq, Ali holds the key and asks for his family to have charge of the Ka'bah.", category: kathir, feedback: "Ibn Kathir gives this account." }
         hint: "Ask whether each sentence is a telling or the verse's own words, and whose."
 
   - id: repair
@@ -161,7 +161,7 @@ steps:
 
 recall:
   - { id: qr-g11.u2.l7.r1, q: "What do al-Razi, al-Zamakhshari and al-Jalalayn relate?", a: "A disagreement over the key between Ali and Uthman ibn Talha, and that Uthman accepted Islam on hearing the verse." }
-  - { id: qr-g11.u2.l7.r2, q: "How does Ibn Kathir's account differ?", a: "He says Uthman was already Muslim before the conquest of Makkah, and the account he takes from Ibn Ishaq mentions no struggle." }
+  - { id: qr-g11.u2.l7.r2, q: "How does Ibn Kathir's account differ?", a: "He says Uthman was already Muslim before the conquest of Makkah, and his tellings include requests for charge of the Ka'bah rather than a taking by force." }
 
 explore:
   - title: A difference card

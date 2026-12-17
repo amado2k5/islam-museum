@@ -430,3 +430,14 @@ No person has checked any of these.
 - **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
   record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
 - **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
+
+## Qur'an 11 (`qr-g11`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Commentary:** all six commentaries were read in Arabic through quran.com or tafsir.app by an AI, without named
+  editions; every view and context report attributed to a commentator wants a scholar's check.
+- **Course framing:** the reasons offered for and against a reading, the bias check, the swap test and the fictional
+  cases are the course's own.
+- **Arabic:** the word numbers pointed at in verses were not checked by anyone qualified.

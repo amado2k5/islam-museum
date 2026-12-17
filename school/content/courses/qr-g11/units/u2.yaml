@@ -81,7 +81,7 @@ investigation:
           id: note
           prompt: "Write two or three sentences on the reports about the key: what they add and what they do not add."
           model: |
-            Commentators connect the verse with the key of the Ka'bah. Some relate a disagreement over it; another account does not mention one. The reports add an occasion. They do not by themselves show how wide the address is, and the verse itself names no key.
+            Commentators connect the verse with the key of the Ka'bah. Some relate that Ali took it and that Uthman then accepted Islam; Ibn Kathir says Uthman was already Muslim and relates requests about the key. The reports add an occasion. They do not by themselves show how wide the address is, and the verse itself names no key.
           criteria:
             - "It says the accounts differ."
             - "It says what the report adds."
@@ -159,7 +159,7 @@ checks:
         prompt: "Which sentence reports the accounts about the key fairly?"
         options:
           - { id: fair, text: "Some commentators relate a disagreement and a change of faith on hearing the verse; Ibn Kathir's account differs.", correct: true, feedback: "Yes. It reports both without choosing." }
-          - { id: one, text: "All commentators relate the same disagreement.", feedback: "Ibn Kathir says Uthman was already Muslim, and the account he takes from Ibn Ishaq mentions no struggle." }
+          - { id: one, text: "All commentators relate the same disagreement.", feedback: "Ibn Kathir says Uthman was already Muslim, so not all of them tell it that way." }
           - { id: verse, text: "The verse tells of a disagreement over the key.", feedback: "The verse names no key. The accounts are from commentators." }
         unsure: "Which sentence keeps the difference visible?"
         hint: "Check for words like all, and for who is speaking."
@@ -215,7 +215,7 @@ checks:
           - { id: owners, text: "Give deposits back to their owners.", feedback: "These words are in the verse." }
           - { id: judge, text: "If you judge between people, judge justly.", feedback: "These words are in the verse." }
         unsure: "Check each part against the sentence."
-        hint: "Look for something you cannot point to."
+        hint: "Set each restatement beside the verse and ask whether each part has a match in its words."
       - id: qr-g11.u2.cb.4
         goal: qr-g11.u2.o4
         kind: apply
@@ -241,4 +241,4 @@ checks:
         unsure: "Does the rule name anyone?"
         hint: "Compare the words of the rule with the story behind it."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

@@ -10,10 +10,7 @@ outcome:
 minutes: 20
 band: 9-12
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
 terms:
 - id: rival
   term: rival definitions
@@ -59,19 +56,17 @@ steps:
     teach: The verse names justice and kindness in few words. Here we ask how one commentator handles the different
       accounts of them.
   - type: text
-    text: '**al-Qurtubi** collects rival definitions of the words in this verse. He also questions one definition
-      that is attributed to Ibn Abbas.
+    text: '**al-Qurtubi** collects rival definitions of the words in this verse. One is attributed to Ibn Abbas: justice is testifying that there is no god but God, and excellence is carrying out the obligations. al-Qurtubi quotes another commentator, Ibn Atiyya, who questions it: carrying out obligations belongs to justice, he argues, while excellence is what completes them and goes further.
 
 
-      So he does two things: he gathers, and he tests. Gathering an account is not the same as accepting it. A name
+      So al-Qurtubi does two things: he gathers, and he passes on a test of one account. Gathering an account is not the same as accepting it. A name
       attached to a definition does not end the discussion.'
   - type: gloss
     term: rival
   - type: gloss
     term: attributed
   - type: text
-    text: 'What this lesson does not report: which definition he questions, or his argument. Without reading that,
-      we should not guess.
+    text: 'What this lesson does not report: whether al-Qurtubi himself agrees with that objection, or why the accounts came to differ. We should not guess.
 
 
       The course''s own suggestion, not al-Qurtubi''s: the verse''s words are short and general, so there is room
@@ -88,9 +83,9 @@ steps:
     - label: What is true
       text: A definition can be attributed to Ibn Abbas.
     - label: What does not follow
-      text: al-Qurtubi questions one such definition, so a name alone does not settle it.
+      text: al-Qurtubi quotes an objection to one such definition, so a name alone does not settle it.
     - label: Better note
-      text: '"This definition is attributed to Ibn Abbas; al-Qurtubi questions one that is." Then check which.'
+      text: '"This definition is attributed to Ibn Abbas; al-Qurtubi quotes Ibn Atiyya questioning it."'
 - id: try
   title: Sort what we know
   minutes: 4
@@ -114,17 +109,17 @@ steps:
       category: said
       feedback: This is reported.
     - id: i2
-      text: al-Qurtubi's reason for doubting the definition.
+      text: Why the accounts came to differ.
       category: not
-      feedback: The lesson gives no reason.
+      feedback: The lesson does not say.
     - id: i3
-      text: He questions one definition attributed to Ibn Abbas.
+      text: He quotes an objection to the definition attributed to Ibn Abbas.
       category: said
       feedback: This is reported.
     - id: i4
-      text: Which of the definitions he thinks is best.
+      text: Whether al-Qurtubi himself agrees with the objection.
       category: not
-      feedback: Nothing in the lesson says which he prefers.
+      feedback: The lesson does not say that he does.
     hint: Look back at the reading and ask of each sentence whether it is stated there.
 - id: repair
   title: Do not fill the gap
@@ -139,17 +134,17 @@ steps:
     prompt: 'A student writes: "al-Qurtubi doubts it because Ibn Abbas was not careful." What is the best repair?'
     options:
     - id: cut
-      text: 'Cut the reason: we were not told why he questions it.'
+      text: 'Correct it: the objection he quotes is about where duties belong, not about how careful anyone was.'
       correct: true
-      feedback: Yes. The sentence invented a reason and made a claim about a person.
+      feedback: Yes. The sentence invented a reason, made a claim about a person, and gave the doubt to al-Qurtubi himself.
     - id: soft
       text: Keep the reason but add "perhaps", so that it is safe.
       feedback: '"Perhaps" does not give a guess any support.'
     - id: all
       text: Say instead that al-Qurtubi rejects every definition from Ibn Abbas.
-      feedback: 'That is wider than what was reported: one definition is questioned.'
+      feedback: 'That is wider than what was reported: an objection to one definition is quoted.'
     unsure: Which part of the sentence came from the reading?
-    hint: Compare "one definition" and the word "because" with what you read.
+    hint: Compare the reason in the sentence with the reason you read.
 - id: transfer
   title: A new page
   minutes: 3
@@ -199,7 +194,7 @@ steps:
 recall:
 - id: qr-g11.u5.l19.r1
   q: What two things does al-Qurtubi do with definitions of 16:90's words?
-  a: He collects rival definitions and questions one attributed to Ibn Abbas.
+  a: He collects rival definitions and quotes Ibn Atiyya questioning one attributed to Ibn Abbas.
 - id: qr-g11.u5.l19.r2
   q: Why is a name not the end of the matter?
   a: A definition can be attributed to someone and still be questioned.

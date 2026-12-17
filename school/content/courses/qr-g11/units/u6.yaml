@@ -319,7 +319,7 @@ checks:
         text: The scale of the Last Day only.
         feedback: al-Qurtubi records that scale as one reading; it is not al-Tabari's.
       unsure: Recall which commentator gives which reading.
-      hint: 'Sort the three names by commentator: one of them belongs to the Mutazili scholar, one is only recorded.'
+      hint: Recall how al-Tabari treats the balance of verse 7 compared with the weighing in verses 8 and 9.
     - id: qr-g11.u6.cb.4
       goal: qr-g11.u6.o4
       kind: apply
@@ -360,7 +360,4 @@ checks:
       unsure: Which word in the claim is bigger than the verses?
       hint: Find what "covers every" does to the words.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

@@ -2,7 +2,7 @@
 # A line with `quote:` is not typed here: the build takes the exact English from the frozen snapshot.
 id: qr-g11.podcast
 episode: QR-G11-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "Four voices around one verse"
 language: en
 target_minutes: 3
@@ -89,4 +89,4 @@ prohibited:
 sources: ["q:4:58", "q:5:8", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-arabic"]
 disclosure: This episode was written by an AI system and checked by other AI systems. No teacher, scholar or reciter has reviewed it, and no recording exists yet.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

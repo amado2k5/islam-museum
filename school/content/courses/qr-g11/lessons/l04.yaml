@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
 terms:
   - { id: self-check, term: self-check, plain: "a test you can do yourself with what is in front of you" }
   - { id: scholarly, term: scholarly question, plain: "a question that needs training, more sources and careful weighing" }
@@ -57,7 +57,7 @@ steps:
         text: |
           You can check which words are in the English shown. You can check whether a note adds a word that is not there. You can check whether a note gives a commentator's name.
 
-          You cannot settle from this page what a particular word means in every case, or which definition of justice is best. al-Qurtubi collects rival definitions of justice and excellence for this verse and questions one attributed to Ibn Abbas. That shows the question is discussed. No scholar has checked this course.
+          You cannot settle from this page what a particular word means in every case, or which definition of justice is best. al-Qurtubi collects rival definitions of justice and excellence for this verse and quotes another commentator who questions one attributed to Ibn Abbas. That shows the question is discussed. No scholar has checked this course.
       - type: more
         title: Where this comes from
         source: "w:tafsir-al-qurtubi"

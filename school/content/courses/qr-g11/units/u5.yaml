@@ -14,8 +14,8 @@ likely_error: Treating one definition as if it were the meaning of the verse.
 repair: Name who says it. Keep the verse, each commentator's account and your own idea in separate sentences.
 summary_points:
 - The verse commands justice, kindness and giving to kinsfolk, and forbids lewdness, abomination and wickedness.
-- al-Tabari and al-Zamakhshari divide justice and excellence differently; al-Qurtubi and Ibn Kathir also speak of duty and what goes beyond it. No verdict.
-- al-Qurtubi collects rival definitions and questions one attributed to Ibn Abbas.
+- "al-Tabari and al-Zamakhshari divide justice and excellence differently. The obligatory and voluntary split is not special to the Mutazili school: al-Qurtubi records it too, and Ibn Kathir calls excellence encouraged. No verdict."
+- al-Qurtubi collects rival definitions and quotes Ibn Atiyya questioning one attributed to Ibn Abbas.
 - Stories of hearers moved by the verse tell how it was received, not why it came down.
 - The general words do not by themselves decide particular cases.
 key_visual: qr-g11-u5-definition-map
@@ -63,8 +63,7 @@ investigation:
     blocks:
     - type: text
       text: 'Two accounts for your branches. al-Tabari relates: justice is affirming that God is one; excellence
-        is doing the duties. al-Zamakhshari, a scholar of the Mutazili school: justice is what is obligatory; excellence
-        is the voluntary extra.'
+        is doing the duties. al-Zamakhshari, a scholar of the Mutazili school: justice is what is obligatory; excellence is the voluntary extra. This split is not special to his school: al-Qurtubi, a Sunni commentator, records it too.'
     - type: sort
       id: label
       evidence: guided
@@ -97,8 +96,7 @@ investigation:
     minutes: 15
     blocks:
     - type: text
-      text: Two more things for the edge of your map. al-Qurtubi collects rival definitions and questions one attributed
-        to Ibn Abbas. al-Qurtubi and Ibn Kathir relate stories of hearers moved by the verse; these are about how
+      text: Two more things for the edge of your map. al-Qurtubi collects rival definitions and quotes Ibn Atiyya questioning one attributed to Ibn Abbas. al-Qurtubi and Ibn Kathir relate stories of hearers moved by the verse; these are about how
         it was received.
     - type: teachback
       id: explain
@@ -179,7 +177,7 @@ checks:
       kind: meaning
       rationale: 'Lesson 18: two accounts and who gives them.'
       type: sort
-      prompt: Sort each account of excellence or justice under its source.
+      prompt: Sort each account of excellence or justice under its source. The obligatory and voluntary split is also recorded by Sunni writers; here it is sorted under al-Zamakhshari as he words it.
       categories:
       - id: tab
         label: al-Tabari relates
@@ -209,14 +207,14 @@ checks:
         words. Which note goes beyond what you were told?
       options:
       - id: a
-        text: al-Qurtubi questions a definition, so he rejects every one from Ibn Abbas.
+        text: al-Qurtubi quotes an objection to a definition, so he rejects every one from Ibn Abbas.
         correct: true
-        feedback: Yes. Questioning one attributed definition does not show that he rejects all of them.
+        feedback: Yes. An objection to one attributed definition does not show that he rejects all of them.
       - id: b
         text: al-Qurtubi collects rival definitions.
         feedback: This was reported.
       - id: c
-        text: al-Qurtubi questions one definition attributed to Ibn Abbas.
+        text: al-Qurtubi quotes an objection to one definition attributed to Ibn Abbas.
         feedback: This was reported.
       unsure: Which note is wider or stronger than the lesson's report?
       hint: 'Compare the size of each claim: how many definitions, and how strong a verdict.'
@@ -291,12 +289,12 @@ checks:
       prompt: What does al-Qurtubi do with definitions of the words in 16:90, as far as you were told?
       options:
       - id: a
-        text: He gathers rival ones and questions one attributed to Ibn Abbas.
+        text: He gathers rival ones and quotes an objection to one attributed to Ibn Abbas.
         correct: true
         feedback: Yes.
       - id: b
         text: He accepts every one that carries a famous name.
-        feedback: He questions one that is attributed to a famous name.
+        feedback: He passes on an objection to one that is attributed to a famous name.
       - id: c
         text: He gives one definition and hides the others.
         feedback: He collects rival definitions.
@@ -368,7 +366,4 @@ checks:
       unsure: What exactly do the rule's two words say?
       hint: Compare the words of the rule with what was added.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

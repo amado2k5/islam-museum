@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
 terms:
   - { id: revise, term: revise, plain: "to change your work for a reason after checking it" }
   - { id: model, term: model, plain: "a sample answer to compare with, not to copy" }
@@ -89,7 +89,7 @@ steps:
         moves:
           - { label: Verse, text: "Hatred of a people must not lead to unfairness." }
           - { label: My support, text: "My own reason, not al-Razi's: the words name any people and do not point to one event." }
-          - { label: Second view, text: "al-Zamakhshari, of the Mutazili school, explains the hatred here as hatred of those who worship others beside Allah, a narrower scope for those words." }
+          - { label: Second view, text: "al-Zamakhshari, of the Mutazili school, explains the hatred here as hatred of those who worship others beside Allah, and argues that justice is then owed all the more to believers: his focus is one group, not a limit on who is owed justice." }
           - { label: Limit, text: "It does not say how to check your own bias." }
       - type: choice
         id: gap
