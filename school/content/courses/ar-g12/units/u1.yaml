@@ -1,0 +1,231 @@
+id: ar-g12.u1
+number: 1
+slug: unit-1
+title: Reading at length
+question: How do you read a whole passage?
+intro: |
+  Eight short Arabic sentences make one passage about a reader and a library. In this unit you check your script, preview the passage, follow its joining words and test your own understanding by telling it back.
+lessons: [ar-g12.u1.l1, ar-g12.u1.l2, ar-g12.u1.l3, ar-g12.u1.l4]
+likely_error: "Reading the Latin letters instead of the Arabic script, and taking familiarity for understanding."
+repair: "Cover the Latin letters and meanings. Then retell in your own words and check every claim against the Arabic sentences."
+summary_points:
+  - "Test your reading with the Latin letters and meanings covered."
+  - "Preview first: count sentences, find names and known words, then give a probable topic."
+  - "wa and fa are attached to the next word; thumma and laakinna show a later step and a contrast."
+  - "Retell, then check what is found, missing or different."
+key_visual: ar-g12-u1-reading-loop
+handout:
+  title: A reading loop
+  task: |
+    Draw four boxes in a loop: check the script, preview, follow the links, retell and check. Under each, write one thing you will do with passage 1. After you finish, write one line on which box was hardest and what you will try next.
+  needs: Paper, a pen and the print pack.
+investigation:
+  id: ar-g12.u1.inv
+  title: The passage file
+  minutes: 30
+  brief: "Treat passage 1 as a case file. Preview it, then build a short account that you can defend sentence by sentence."
+  steps:
+    - id: preview
+      title: Preview with covered meanings
+      minutes: 10
+      blocks:
+        - type: words
+          title: Passage 1
+          entries: [p1s1, p1s2, p1s3, p1s4, p1s5, p1s6, p1s7, p1s8]
+        - type: sort
+          id: first-look
+          evidence: guided
+          prompt: "Which of these can you tell from a first look, before reading closely?"
+          categories:
+            - { id: now, label: From a first look }
+            - { id: later, label: After close reading }
+          items:
+            - { id: count, text: The number of sentences., category: now, feedback: "Count them." }
+            - { id: name, text: That a name appears., category: now, feedback: "Saliim is easy to notice." }
+            - { id: place, text: That a word for a library appears., category: now, feedback: "It is in sentence 1, if you know maktaba." }
+            - { id: timing, text: Which kind of reading came first., category: later, feedback: "You need the time words and connectors." }
+            - { id: limit, text: What he does not understand., category: later, feedback: "Sentence 6 must be read closely." }
+          hint: "Ask whether you could be right about it at a glance."
+    - id: checkscript
+      title: Check the script again
+      minutes: 5
+      blocks:
+        - type: choice
+          id: marks
+          evidence: guided
+          prompt: "You read a word as ending in -in but the mark shows -un. What do you do?"
+          options:
+            - { id: note, text: "Note the mark and re-read it.", correct: true, feedback: "Yes. A specific slip can be practised." }
+            - { id: skip, text: "Ignore it, as endings are never heard.", feedback: "Endings can matter for who did what. Do not skip them." }
+            - { id: restart, text: "Give up on the whole passage today.", feedback: "One slip is not a reason to stop." }
+          unsure: "What did the slip tell you about your reading?"
+          hint: "Think about what kind of slip it was."
+    - id: account
+      title: Write your account
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: retell
+          prompt: "Cover the passage and write five sentences or fewer telling it. Then number each claim with the sentence that supports it, and write one line that begins \"I think\" for any guess."
+          model: |
+            Salim goes to a large library in his city every week and reads quietly near the window (1, 2, 3). At first he read only short stories; then he began articles about history (4, 5). He does not understand every word but gets the general idea (6). He writes the new words in a small notebook (7). In the evening he goes over them (8).
+            I think he wants to read harder things (my guess from 4 and 5; the passage does not say so).
+          criteria:
+            - "Every claim has a sentence number."
+            - "It keeps the change from stories to articles."
+            - "Guesses are on a separate line."
+        - type: choice
+          id: check-account
+          evidence: independent
+          prompt: "An account says Salim stopped reading stories because he found them dull. Is that in the passage?"
+          options:
+            - { id: no, text: "No: it says what came next, not why.", correct: true, feedback: "Yes. thumma shows a later step and gives no reason." }
+            - { id: yes, text: "Yes: moving on to articles shows boredom.", feedback: "Moving on can have many causes. The passage gives none." }
+            - { id: partly, text: "Partly: it says the stories were short.", feedback: "Short is not dull, and no reason is given." }
+          unsure: "Look for a word that means because."
+          hint: "Separate what happened next from why."
+          retry:
+            prompt: "Another one. An account says Salim reads loudly in the library. What is right?"
+            options:
+              - { id: quiet, text: "Sentence 3 says he reads quietly.", correct: true, feedback: "Yes. fii huduu'in means quietly." }
+              - { id: silent, text: "The passage says nothing about sound.", feedback: "Sentence 3 does say how he reads." }
+              - { id: aloud, text: "It is true, as people read aloud.", feedback: "A general idea is not what this passage says." }
+  product: "A preview note and a numbered five-sentence account of passage 1."
+  self_check:
+    - "I read the Arabic with meanings covered before checking."
+    - "Each claim in my account points to a sentence."
+    - "My guesses are marked as guesses."
+  paper: "Use the print pack. Cover the meaning column with a strip of paper, preview, then write the account on a second sheet and number each claim."
+checks:
+  a:
+    id: ar-g12.u1.ca
+    title: Check A
+    items:
+      - id: ar-g12.u1.ca.1
+        goal: ar-g12.u1.o3
+        kind: recall
+        rationale: "Recall of the attached connectors, from lesson 3."
+        type: choice
+        prompt: "Which connector is written attached to the next word and adds something?"
+        options:
+          - { id: wa, text: "wa", correct: true, feedback: "Yes. It adds and is written joined." }
+          - { id: thumma, text: "thumma", feedback: "thumma stands alone and shows a later step." }
+          - { id: lakinna, text: "laakinna", feedback: "laakinna shows a contrast, and it stands as its own word." }
+        unsure: "Think of the word that means and."
+        hint: "Recall which one is a single letter."
+      - id: ar-g12.u1.ca.2
+        goal: ar-g12.u1.o2
+        kind: meaning
+        rationale: "Meaning of a preview, from lesson 2."
+        type: choice
+        prompt: "What is a preview of a passage?"
+        options:
+          - { id: look, text: "A quick first look for topic and shape.", correct: true, feedback: "Yes. Detail comes later." }
+          - { id: full, text: "A full translation made before any reading.", feedback: "That is the opposite of a quick look." }
+          - { id: list, text: "A list of every unknown word to learn.", feedback: "Looking up every word comes later, if needed." }
+        unsure: "Think of what you do before reading closely."
+        hint: "Ask how long it should take."
+      - id: ar-g12.u1.ca.3
+        goal: ar-g12.u1.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Checking a claim against a verse as given in Pickthall, from lesson 4."
+        type: choice
+        prompt: "Which statement keeps to what this verse, in the English shown, says?"
+        options:
+          - { id: ask, text: "Prophet Muhammad is told to ask for more knowledge.", correct: true, feedback: "Yes. The verse ends with that prayer." }
+          - { id: finished, text: "Prophet Muhammad is told that his knowledge is now complete.", feedback: "It tells him to ask for an increase." }
+          - { id: everyone, text: "Every reader is told to finish a passage before asking.", feedback: "The verse says nothing of readers or passages." }
+        unsure: "Find what he is told to say."
+        hint: "Test each claim against the words shown."
+      - id: ar-g12.u1.ca.4
+        goal: ar-g12.u1.o1
+        kind: apply
+        rationale: "Honest self-check of the script, from lesson 1."
+        type: choice
+        prompt: "Kenan reads ten words correctly while the Latin letters are showing. What can he fairly claim?"
+        options:
+          - { id: not, text: "He has not yet tested his script reading.", correct: true, feedback: "Yes. Cover the Latin letters first." }
+          - { id: all, text: "He can now read the Arabic script securely.", feedback: "The Latin letters may have done the work." }
+          - { id: none, text: "He cannot read the Arabic script at all.", feedback: "Nothing shows that. It is not tested." }
+        unsure: "What was visible while he read?"
+        hint: "Ask what else he could have been reading."
+      - id: ar-g12.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: the order joined by thumma."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u1a} Which English matches it?"
+        options:
+          - { id: right, text: "Salim read an article, then wrote a new word.", correct: true, feedback: "Yes. The order and the describing word both fit." }
+          - { id: one, text: "Salim wrote a new word, then read an article.", feedback: "thumma puts the reading first and the writing after it." }
+          - { id: two, text: "Salim read a new article, then wrote a word.", feedback: "jadiidatan follows kalimatan, so it is the word that is new." }
+        unsure: "Which action comes before thumma, and which after?"
+        hint: "Follow the small word between the two actions."
+  b:
+    id: ar-g12.u1.cb
+    title: Check B
+    items:
+      - id: ar-g12.u1.cb.1
+        goal: ar-g12.u1.o1
+        kind: recall
+        rationale: "Recall of sun letters, from lesson 1."
+        type: choice
+        prompt: "How is al- said before a sun letter?"
+        options:
+          - { id: silent, text: "The l is silent and the next letter is doubled.", correct: true, feedback: "Yes, as in ash-shamsu." }
+          - { id: heard, text: "The l is heard clearly, and then the next letter.", feedback: "That is so before moon letters, as in al-qamaru." }
+          - { id: dropped, text: "The whole word al is left out of the writing.", feedback: "It is still written; only the sound changes." }
+        unsure: "Think of the word for the sun."
+        hint: "Recall what happens in ash-shamsu."
+      - id: ar-g12.u1.cb.2
+        goal: ar-g12.u1.o3
+        kind: meaning
+        rationale: "Meaning of thumma and laakinna, from lesson 3."
+        type: choice
+        prompt: "What does thumma often show?"
+        options:
+          - { id: later, text: "A later step.", correct: true, feedback: "Yes. It means then or afterwards." }
+          - { id: clash, text: "A contrast of ideas.", feedback: "That is laakinna." }
+          - { id: cause, text: "A reason.", feedback: "That would be a word such as li'anna, because." }
+        unsure: "Think of the articles that came after the stories."
+        hint: "Recall how sentence 5 begins."
+      - id: ar-g12.u1.cb.3
+        goal: ar-g12.u1.o2
+        kind: source
+        show: "q:96:5"
+        rationale: "Reading a verse's English for what it says, from lesson 2."
+        type: choice
+        prompt: "Which statement keeps to what this verse, in the English shown, says?"
+        options:
+          - { id: taught, text: "Man is taught what he did not know.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: knew, text: "Man is reminded of what he already knew.", feedback: "The verse speaks of what he did not know." }
+          - { id: seeks, text: "Man teaches others what he has learned.", feedback: "Here man is the one taught." }
+        unsure: "Who teaches and who is taught?"
+        hint: "Check who receives the teaching."
+      - id: ar-g12.u1.cb.4
+        goal: ar-g12.u1.o4
+        kind: apply
+        rationale: "Checking a retelling against a passage sentence, from lesson 4."
+        type: choice
+        prompt: "A retelling says Salim goes to the library every month. {w:p1s2} has kulla usbuuʿin. What is right?"
+        options:
+          - { id: week, text: "Change it to every week.", correct: true, feedback: "Yes. usbuuʿ is a week." }
+          - { id: keep, text: "Keep it, as both mean often.", feedback: "A week and a month are different claims." }
+          - { id: drop, text: "Drop the sentence, since time does not matter.", feedback: "How often is part of the claim." }
+        unsure: "Look up sentence 2 in the passage table."
+        hint: "Check the time word against the table."
+      - id: ar-g12.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Independent reading of a sentence not taught elsewhere: which action goes with which place."
+        type: choice
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u1b} Which English matches it?"
+        options:
+          - { id: one, text: "Salim reads in the library, but he writes at home.", feedback: "The two places have changed over. Read each half with its own place." }
+          - { id: right, text: "Salim reads at home, but he writes in the library.", correct: true, feedback: "Yes. Each action keeps its place and time." }
+          - { id: two, text: "Salim read at home, but he wrote in the library.", feedback: "Both verbs have the present shape, with ya- in front." }
+        unsure: "Which place follows which verb?"
+        hint: "Cut at the word for but and read each half."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }

@@ -1,0 +1,132 @@
+id: ar-g12.u5.l19
+unit: ar-g12.u5
+number: 19
+slug: four-things-kept-apart
+title: Four things kept apart
+question: Why is an everyday meaning not enough?
+outcome:
+  id: ar-g12.u5.o3
+  can: keep a word's meaning, the verse, a commentator's explanation and their own comment apart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: everyday, term: everyday meaning, plain: "what a word usually means in ordinary speech or writing" }
+  - { id: commentary, term: commentary, plain: "a scholar's explanation of a verse" }
+  - { id: comment, term: your comment, plain: "what you yourself notice or ask, said as your own" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: A quick note
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Bilal has {w:ilm} in his list. Then he meets a form of the word in a verse. He writes, "It means knowledge, so this verse is about school subjects."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the weak step in Bilal's note?
+        options:
+          - { id: jump, text: "He moves from a word's usual meaning to a claim about what the verse is about.", correct: true, feedback: "Yes. The word list cannot say what the verse covers." }
+          - { id: list, text: "He should not have used a word list at all to learn any Arabic word he meets.", feedback: "A list is a fair start. The problem is what he claims next." }
+          - { id: word, text: "The word for knowledge cannot appear in a verse in any form.", feedback: "It can. The verse you will see uses one." }
+        unsure: "What did he learn from the list, and what did he add?"
+        hint: "Find where the list ends and his own claim starts."
+
+  - id: read
+    title: Read the word in the verse
+    minutes: 6
+    blocks:
+      - type: verse
+        ref: "q:20:114"
+        marks:
+          - { words: [16], label: "zidnii: increase me." }
+          - { words: [17], label: "ʿilman: in knowledge." }
+        teach: |
+          Near the end Pickthall has: My Lord! Increase me in knowledge. The word is in a request addressed to the Lord, at the end of a verse that also speaks of the Qur'an and its revelation. The verse does not list which subjects are meant.
+      - type: gloss
+        term: everyday
+      - type: gloss
+        term: commentary
+      - type: gloss
+        term: comment
+      - type: text
+        text: |
+          Keep four things apart. The *word*: ʿilm, knowledge. The *verse*: the whole text, with the English shown as a rendering. The *commentary*: what a named scholar explains; this course cites none here, so say that a scholar explains. Your *comment*: what you notice or ask.
+
+          The everyday meaning is a starting point. It does not tell you how the word is understood here.
+
+          A note that mixes these four can sound certain when it is only a guess. A reader cannot check it and may repeat your guess as if a scholar had said it. Labels help the reader and you. If you do not know, write *not checked*.
+
+          Try it with one word. Say aloud what you can read, then stop before you explain.
+
+          It is a small habit, and it saves trouble later, when someone asks where an idea came from.
+      - type: figure
+        asset: ar-g12-u5-four-boxes
+      - type: example
+        title: A worked example
+        setup: "Salma writes four lines about ʿilman."
+        moves:
+          - { label: Word, text: "A form of ʿilm, knowledge." }
+          - { label: Verse, text: "20:114, Pickthall 1930: a request to be increased in knowledge." }
+          - { label: Commentary, text: "Not checked. A scholar explains which knowledge." }
+          - { label: My comment, text: "I notice it is a request, so more is being asked for." }
+
+  - id: try
+    title: Put each line in its box
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-four
+        evidence: guided
+        prompt: "Sort Adam's lines."
+        categories:
+          - { id: word, label: About the word }
+          - { id: verse, label: About the verse }
+          - { id: mine, label: My comment }
+        items:
+          - { id: dict, text: "ʿilmun means knowledge.", category: word, feedback: "This is what the word list gives." }
+          - { id: req, text: "Pickthall's English of 20:114 holds a request to the Lord.", category: verse, feedback: "It reports what the shown rendering contains." }
+          - { id: ask, text: "I wonder why the request is for more, and will ask someone.", category: mine, feedback: "It is his own question, said as his own." }
+          - { id: place, text: "ʿilman is word 17 of 20:114.", category: verse, feedback: "This locates the word in the verse." }
+        hint: "Ask whose statement it is: the list's, the verse's or Adam's."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Readers often slide from "the word means" to "the verse means". Stop between them. Write the verse's number, show the English as Pickthall's, and leave the rest to a scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A post reads: \"nur means light, so wherever a text speaks of light it means a lamp.\" Which reply keeps things apart?"
+        options:
+          - { id: apart, text: "Light is the usual meaning; what a text means by it must be read there.", correct: true, feedback: "Yes. It keeps the word apart from the passage and does not guess." }
+          - { id: lamp, text: "A lamp gives light, so the post is right in every text that uses it.", feedback: "That adds an image the word does not give." }
+          - { id: no, text: "The word means nothing until a scholar has explained it in each case.", feedback: "The word has a usual meaning. A scholar is needed for what a verse means." }
+        unsure: "Which part of the claim is about the word, and which about texts?"
+        hint: "Test the word so and in the claim."
+        retry:
+          prompt: "Another one. Huda writes: \"A commentator says...\" but has read none. What is honest?"
+          options:
+            - { id: cut, text: "Remove the line, or write that a scholar explains and she has not checked.", correct: true, feedback: "Yes. It does not put words in anyone's mouth." }
+            - { id: keep, text: "Keep it, since most people will guess what a commentator would say.", feedback: "A guess presented as a scholar's view is not honest." }
+            - { id: mine, text: "Change the line to her own idea, but keep the commentator's name beside it.", feedback: "That gives her idea to someone else." }
+
+recall:
+  - { id: ar-g12.u5.l19.r1, q: "What four things should a note keep apart?", a: "The word, the verse, the commentary and your own comment." }
+  - { id: ar-g12.u5.l19.r2, q: "Where is ʿilman in 20:114?", a: "Word 17, after zidnii, increase me." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes: word, verse, commentary, my comment. Fill them for ʿilman. Where you have not checked something, write "not checked" in the box.

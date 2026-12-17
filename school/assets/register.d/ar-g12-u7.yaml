@@ -1,0 +1,20 @@
+# Unit 7 pictures for ar-g12. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g12-u7-glossary-card
+    kind: diagram
+    file: ar-g12-u7-glossary-card.svg
+    status: original
+    title: A glossary entry in four lines
+    concept: "A glossary entry records the word, a root only if sure, the meaning in its sentence and the source."
+    alt_before: "A diagram of four stacked cards under the heading A glossary entry: word as the sentence has it; root only if you are sure; meaning here in this sentence; source, where you met it."
+    text_equivalent:
+      - "Line 1, Word: as the sentence has it."
+      - "Line 2, Root: only if you are sure."
+      - "Line 3, Meaning here: in this sentence."
+      - "Line 4, Source: where you met it."
+    caption: "A teaching layout for notes. Other layouts are possible."
+    misconception: "That every entry must have a root, even a guessed one."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [ar-g12.u7, ar-g12.u7.l26]

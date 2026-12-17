@@ -1,0 +1,126 @@
+id: ar-g12.u8.l31
+unit: ar-g12.u8
+number: 31
+slug: a-question-you-cannot-answer
+title: A question you cannot answer
+question: How do you answer a question you cannot answer?
+outcome:
+  id: ar-g12.u8.o3
+  can: say that you do not know yet and how you would find out
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: yet, term: not yet, plain: "not so far, though it may be later" }
+  - { id: findout, term: find out, plain: "to look for an answer in a source or ask someone who knows" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          After a talk, a listener asks Kamal where one Arabic word comes from. Kamal does not know. He feels that he ought to say something, and a likely story comes to mind.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What serves the listener best?
+        options:
+          - { id: story, text: "Give the likely story in a confident voice, so as to keep the listeners' trust.", feedback: "If it is wrong, the listener carries it away as fact." }
+          - { id: honest, text: "Say he does not know yet, and how he would look into it.", correct: true, feedback: "Yes. It is true and it shows a way forward." }
+          - { id: other, text: "Talk about another word that he does know well.", feedback: "The question is left unanswered without saying so." }
+        unsure: "Which reply leaves the listener with nothing false?"
+        hint: "Ask what the listener will believe afterwards."
+
+  - id: read
+    title: Read the exchange
+    minutes: 7
+    blocks:
+      - type: words
+        title: A question and an honest reply
+        entries: [p8s5, p8s6]
+      - type: gloss
+        term: yet
+      - type: gloss
+        term: findout
+      - type: text
+        text: |
+          Cover the meaning column and read. *hal* at the start makes a question that can be answered yes or no. The *-kum* on *ʿindakum* normally addresses a group of men or a mixed group. In the reply, *laa* before the verb says not, and *baʿdu* at the end adds yet. After these two sentences, add one more line in English: where you will look and whom you might ask. Keep that line short enough to say in one breath.
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse declares Allah exalted, tells Prophet Muhammad not to hasten with the Qur'an before its revelation has been completed to him, and tells him to ask his Lord to increase him in knowledge.
+        applies: |
+          The verse addresses Prophet Muhammad; it does not give a script for talks. This lesson adds its own step: wanting more knowledge fits with saying what you do not have.
+      - type: example
+        title: A worked example
+        setup: "Salma is asked whether another word could replace one in her rendering."
+        moves:
+          - { label: Thank, text: "She says it is a good question." }
+          - { label: State, text: "She says she does not know yet." }
+          - { label: Plan, text: "She says she will look in a dictionary and ask a teacher." }
+
+  - id: try
+    title: Sort the questions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-questions
+        evidence: guided
+        prompt: "Salma's talk was on two renderings of one sentence. What can she answer from her own notes?"
+        categories:
+          - { id: now, label: Answer now from her notes }
+          - { id: later, label: Say not yet and name a check }
+        items:
+          - { id: chose, text: "Why did you prefer your first rendering?", category: now, feedback: "It is her own choice, and her notes record the reason." }
+          - { id: two, text: "What was your second rendering?", category: now, feedback: "She wrote it herself." }
+          - { id: history, text: "How old is this Arabic word?", category: later, feedback: "Her notes do not cover it, so she says so." }
+          - { id: ruling, text: "What does Islamic law say about my own situation?", category: later, feedback: "This is not hers to answer. The person should ask a qualified scholar." }
+        hint: "Ask whether the answer lies in work she did herself."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I do not know" can sound like the end. Add the next step and it becomes useful: "I do not know yet. I would check a dictionary." A promise should be one you can keep, so do not say you will send an answer unless you will. For a question about someone's own life or religious duty, point to a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Someone asks Mina whether her vowel marks are all correct. She copied a course sentence and no teacher has checked it. What should she say?"
+        options:
+          - { id: sure, text: "Yes, because she copied it exactly from a course that was made for learners.", feedback: "The course itself says no teacher of Arabic has checked its Arabic." }
+          - { id: limit, text: "I cannot confirm it; it is unchecked, and I would ask a teacher.", correct: true, feedback: "Yes. It states the limit and the way to settle it." }
+          - { id: doubt, text: "Probably not, since an AI wrote the sentence.", feedback: "Who wrote it does not show that it is wrong." }
+        reason:
+          prompt: Why is that the sound reply?
+          options:
+            - { id: know, text: "It claims only what she knows and says how to learn the rest.", correct: true, feedback: "Yes. Neither yes nor no is supported yet." }
+            - { id: modest, text: "A modest reply always pleases listeners more than a firm one.", feedback: "The aim is truth, not pleasing people." }
+            - { id: safe, text: "Never giving a firm answer is the safest habit in a talk.", feedback: "When you do know, say it plainly." }
+        unsure: "What does she actually know about the marks?"
+        hint: "Ask what has and has not been checked."
+        retry:
+          prompt: "Another one. A listener asks Bashir what his second rendering was. He has it on his card. What should he do?"
+          options:
+            - { id: give, text: "Read the rendering from his card and give his reason.", correct: true, feedback: "Yes. He knows this, so he answers it plainly." }
+            - { id: unsure, text: "Say he does not know yet, to be safe.", feedback: "He does know. Saying otherwise is not honest either." }
+            - { id: defer, text: "Tell the listener to ask a teacher of Arabic instead.", feedback: "It is his own rendering, and he can report it." }
+
+recall:
+  - { id: ar-g12.u8.l31.r1, q: "What two parts make an honest reply when you do not know?", a: "Say that you do not know yet, and say how you would find out." }
+  - { id: ar-g12.u8.l31.r2, q: "In p8s6, what does baʿdu at the end add?", a: "The sense of yet: I do not know the answer yet." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three questions a listener might ask about your talk. Beside each, write either the answer from your notes or "not yet" with the place you would check.

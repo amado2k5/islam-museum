@@ -1,0 +1,140 @@
+# The companion episode for Arabic 12: one episode for the whole course. A script only: no audio exists, and the
+# page says so.
+id: ar-g12.podcast
+episode: AR-G12-EN-01
+course_edition: "2026.12-ai.1"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+title: "Reading at length and saying it in English"
+language: en
+target_minutes: 8
+question: Can you read a whole passage and explain your choices?
+summary: |
+  Two voices walk through the course in about eight minutes: reading a whole passage, sentence shapes, word families, renderings, words inside verses, a short argument and a talk.
+key_ideas:
+  - Read for the topic before every word.
+  - A rendering is a choice; say what it loses.
+  - Say what you have not checked.
+pause_questions:
+  - Which word would you look up first?
+  - What would you tell a listener you do not know?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ar-g12.podcast.c1
+    start: "0:00"
+    title: "Before you read"
+    action: "Pause and test yourself on one word."
+    lessons: [ar-g12.u1.l1, ar-g12.u1.l2]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Arabic 12, Reading at length and saying it in English. It lasts about eight minutes. The course teaches from within mainstream Sunni Islam. It gives no rulings and plays no sound of Arabic for you: a teacher checks how you sound."
+      - who: learner
+        text: "I can sound out words slowly. Is this course for me?"
+      - who: guide
+        text: "If you can read the letters with their short vowel marks, yes. If not, begin with the letters first. Lesson one asks you to check honestly, and there is no shame in starting earlier."
+      - who: guide
+        text: "Then read a passage without the English. Find the words you know. Ask what the passage is about before you ask what every word means. In the first passage you meet a library, a young man named Salim, a window and a notebook."
+      - who: learner
+        text: "And the small words?"
+      - who: guide
+        text: "Words like thumma, then, and laakinna, but, show how one sentence leads to the next. Follow them and the passage keeps its shape."
+  - id: ar-g12.podcast.c2
+    start: "1:20"
+    title: "Who is doing what"
+    action: "Say whether your sentence starts with a thing or an action."
+    lessons: [ar-g12.u2.l5, ar-g12.u2.l6]
+    lines:
+      - who: guide
+        text: "Some Arabic sentences start with a noun: the museum is open today. Some start with a verb: visited Huda the museum. English usually puts the subject first, so your English moves the order while keeping the meaning."
+      - who: learner
+        text: "How do I know who did the action?"
+      - who: guide
+        text: "Look at the verb and the noun after it. A verb's form carries signs of who acts, and endings on nouns give clues. This course shows the clues it meets. It does not claim to teach all of grammar, and it says so when a rule is wider than the examples."
+      - who: guide
+        text: "When a sentence is long, split it at the connecting words and verbs. Read each piece, then join them again."
+  - id: ar-g12.podcast.c3
+    start: "2:40"
+    title: "Word families"
+    action: "Name the three letters behind a word you know."
+    lessons: [ar-g12.u3.l9, ar-g12.u3.l11, ar-g12.u3.l12]
+    lines:
+      - who: guide
+        text: "Many Arabic words share three letters called a root. Kataba, he wrote; kitaab, a book; kaatib, a writer; maktab, an office or desk. The shape around the letters changes the meaning."
+      - who: learner
+        text: "So if I know the root, I know the word?"
+      - who: guide
+        text: "You have a clue, not an answer. A root suggests a field of meaning. Guess, then look the word up or ask someone who knows. Keep your own word list with the word, the root only if you are sure, the sentence where you met it and the date."
+      - who: guide
+        text: "Say the word aloud as you write it, and come back to it after a few days. A list you revisit is worth more than a long list you never open."
+  - id: ar-g12.podcast.c4
+    start: "3:55"
+    title: "Why renderings differ"
+    action: "Pause and give two English versions of one idea."
+    lessons: [ar-g12.u4.l13, ar-g12.u4.l15, ar-g12.u4.l16]
+    lines:
+      - who: guide
+        text: "Arabic says of a question that it is with me; English says I have a question. Neither is the true shape of the other. A rendering is a choice."
+      - who: learner
+        text: "Should I translate word for word, to be safe?"
+      - who: guide
+        text: "Word for word can sound strange and even mislead. A natural rendering reads well but may lose an image. Say which you chose and what it loses. That note is part of honest translating, and it lets a reader judge."
+      - who: guide
+        text: "A saying such as patience is the key to relief can be kept literal, with the key, or made plain. Try both before you choose."
+  - id: ar-g12.podcast.c5
+    start: "5:00"
+    title: "Words inside a verse"
+    action: "Pause and say what you know and what you do not."
+    lessons: [ar-g12.u5.l17, ar-g12.u5.l19, ar-g12.u5.l20]
+    lines:
+      - who: guide
+        text: "The course also meets a few words of the Qur'an inside their whole verses, with Pickthall's 1930 English of the meaning. It never gives its own translation of a verse."
+      - who: guide
+        text: "A verse word may be close to an everyday word, yet the verse and those who explain it decide how it is read. Keep four things apart: the word, the verse, a commentator's explanation and your own comment. What needs a scholar, leave for a scholar."
+  - id: ar-g12.podcast.c6
+    start: "5:50"
+    title: "A short argument"
+    action: "Say one claim and one reason."
+    lessons: [ar-g12.u6.l21, ar-g12.u6.l23, ar-g12.u6.l24]
+    lines:
+      - who: guide
+        text: "In unit six you read a short argument for a daily reading habit. It states a claim, gives reasons first and second, meets the view that there is no time, answers it, and closes."
+      - who: learner
+        text: "May I use an assistant to write mine?"
+      - who: guide
+        text: "You may use one to question your draft, but it can be fluent and wrong. Where you are not sure, keep the course's sentences, remembering that they are unchecked too. Mark what you changed, and say what you checked and how."
+      - who: guide
+        text: "Meeting the other view fairly means stating it so that the person who holds it would agree that is what they think."
+  - id: ar-g12.podcast.c7
+    start: "6:50"
+    title: "Sharing what you read"
+    action: "Plan your first two sentences."
+    lessons: [ar-g12.u8.l29, ar-g12.u8.l31, ar-g12.u8.l32]
+    lines:
+      - who: guide
+        text: "In the last units you annotate a passage, make a glossary and present it. Greet your listeners, say your name and your subject, read the Arabic in short chunks and give your English."
+      - who: learner
+        text: "What if someone asks something I cannot answer?"
+      - who: guide
+        text: "Say that it is a good question, that you do not know yet, and say how you would find out. That is not failing. It is how careful readers speak."
+      - who: guide
+        text: "In Open Islamic Education, a free programme of study, the first-year Arabic courses start from the letters and go on to sentence analysis. This course cannot say you are ready for any course, but the habits here will help you in them."
+pronunciation:
+  - { term: thumma, say: "th as in thin, then um-ma" }
+  - { term: laakinna, say: "laa long, k-in-na" }
+  - { term: kitaab, say: "ki-taab, the second syllable long" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet or a Companion.
+  - No pronunciation judgement is given.
+  - No ruling is given.
+  - No request to comment, subscribe, sign in or send anything.
+sources:
+  - "q:20:114"
+  - "q:96:1-5"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.

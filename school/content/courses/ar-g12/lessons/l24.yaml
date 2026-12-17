@@ -1,0 +1,139 @@
+id: ar-g12.u6.l24
+unit: ar-g12.u6
+number: 24
+slug: close-and-check-your-draft
+title: Close and check
+question: How do you close, and check your draft?
+outcome:
+  id: ar-g12.u6.o4
+  can: close a short argument and check a draft against a written list
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: closing, term: closing, plain: "the last sentence, which returns to the claim or says what to do next" }
+  - { id: checklist, term: checklist, plain: "a written list of things to look for, one at a time" }
+  - { id: fluent, term: fluent, plain: "smooth and natural sounding, which is not the same as correct" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: A smooth draft
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Faisal asks an AI assistant to smooth his Arabic draft. The result reads easily. He says, "It flows, so it must be right."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Faisal think about that?
+        options:
+          - { id: check, text: "Smooth text can still hold mistakes, so someone who knows Arabic should check it.", correct: true, feedback: "Yes. Flow is not proof. Keep a record of what changed." }
+          - { id: trust, text: "Smooth text is correct text, since any mistake in a sentence would sound rough.", feedback: "A mistake can sound smooth to someone who cannot spot it." }
+          - { id: never, text: "He should never look at anything an assistant has said.", feedback: "He may use one to question a draft, but he must check what it says." }
+        unsure: "Can he tell from the sound whether an ending is right?"
+        hint: "Ask how he would know if something were wrong."
+
+  - id: read
+    title: Read the closing
+    minutes: 6
+    blocks:
+      - type: words
+        title: The whole argument (cover the meanings first)
+        entries: [p6s1, p6s2, p6s3, p6s4, p6s5, p6s6]
+      - type: gloss
+        term: closing
+      - type: gloss
+        term: checklist
+      - type: gloss
+        term: fluent
+      - type: text
+        text: |
+          The closing starts with fii l-khitaami, to finish. anṣaḥu is *I advise*. After bi-an, the verb takhtaara, you choose, is subjunctive, shown here by its final *-a*. kitaaban tuḥibbuhu is *a book you love*; the last *-hu* stands for the book.
+
+          The closing does not add a new reason. It turns the argument into one next step for the listener.
+
+          Say how you used help. If an AI assistant suggested a change, note what it suggested, what you checked and with whom. Keep the course's sentences where you are not sure, remembering that no teacher has checked those either.
+
+          In a short talk, read the Arabic in small chunks, then give your English, and leave time for one question. The school cannot hear you, so ask a teacher to check your sounds.
+
+          Plan to stop on the claim or the next step, not on an apology.
+      - type: text
+        text: |
+          Read the draft aloud once. Where you stumble, check the words. A stumble is a hint, not proof, so still ask a person who knows Arabic about any ending you changed.
+
+          Keep the list beside you each time, and do not trust your memory for a check you can see on paper. A careful last pass is worth the minutes it takes.
+      - type: example
+        title: A worked example
+        setup: "Faisal checks his draft, line by line."
+        moves:
+          - { label: Claim, text: "Is there one that could be disputed?" }
+          - { label: Reasons, text: "Are there two, different and in order?" }
+          - { label: Other view, text: "Is it fair, and answered?" }
+          - { label: Honesty, text: "Are changes marked, and help from an assistant stated?" }
+
+  - id: try
+    title: Order the talk
+    minutes: 5
+    blocks:
+      - type: order
+        id: order-talk
+        evidence: guided
+        prompt: "Order the parts of the argument."
+        items:
+          - { id: claim, text: "State the useful habit." }
+          - { id: reasons, text: "Give the first and second reason." }
+          - { id: view, text: "Meet the view that there is no time." }
+          - { id: close, text: "Close with a next step." }
+        orders: [[claim, reasons, view, close]]
+        why: "A listener needs the claim, then its support, then the doubt, then what to do."
+        hint: "Which part can only come after the reasons are heard?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Reading your draft once for everything misses things. Go through it once for each item of the list. Mark "not checked" beside any Arabic you changed and cannot confirm.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A talk argues that keeping a word list is useful. Which closing fits best?"
+        options:
+          - { id: step, text: "To finish: write down one new word today and look at it tomorrow.", correct: true, feedback: "Yes. It returns to the claim and gives a next step." }
+          - { id: new, text: "To finish: also, dictionaries are very old, which is another topic.", feedback: "A new subject at the end leaves the claim behind." }
+          - { id: vague, text: "To finish: that is everything, and there is not much else to say.", feedback: "It closes without returning to the claim or giving a step." }
+        reason:
+          prompt: What should a closing do?
+          options:
+            - { id: back, text: "Return to the claim or say what to do next.", correct: true, feedback: "Yes." }
+            - { id: add, text: "Introduce the best new reason saved for last.", feedback: "A new reason belongs with the reasons." }
+            - { id: repeat, text: "Read every sentence of the talk again.", feedback: "A closing is short." }
+        unsure: "Which closing sends the listener back to the claim?"
+        hint: "Compare each closing with the claim."
+        retry:
+          prompt: "Another one. You changed a course sentence and are not sure of the ending. What do you do?"
+          options:
+            - { id: mark, text: "Mark it not checked and ask a person who knows Arabic.", correct: true, feedback: "Yes. It is honest and it gets the check." }
+            - { id: hide, text: "Say nothing and hope no listener notices.", feedback: "That hides doubt from people who trust you." }
+            - { id: guess, text: "Keep whichever ending sounds smoothest to your own ear.", feedback: "Smooth is not the same as correct." }
+
+recall:
+  - { id: ar-g12.u6.l24.r1, q: "What does the closing sentence of the passage advise?", a: "To choose a book you love." }
+  - { id: ar-g12.u6.l24.r2, q: "Why is a smooth draft not enough?", a: "It can still hold mistakes; a knowledgeable reader must check the Arabic." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your checklist of five items on a card: claim, reasons, other view, closing, honesty. Go through a short draft once for each item and tick only what you have truly checked.
+explore:
+  - title: A verse about the pen
+    text: "Optional. 96:4 is shown with Pickthall's English of 1930. Read it, then say what the English says and nothing more. What it means is for a scholar to explain."
+    source: "q:96:4"

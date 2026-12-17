@@ -214,3 +214,7 @@ Same rules as above. Verses are shown from the frozen snapshot with Pickthall's 
   portrait or court painting.
 - **Sources:** the museum's records (CC0), which name works the school did not open; and, for a few points, TDV Islam
   Ansiklopedisi articles, one Encyclopaedia Iranica article and one Archnet page, all in copyright, restated only.
+
+## Arabic 12 (`ar-g12`), 16 December 2026
+
+Same rules as above. The Arabic passages are the course's own, written by an AI. Words of the Qur'an are shown inside whole verses from the frozen snapshot with Pickthall's 1930 meaning. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.

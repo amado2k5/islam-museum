@@ -59,7 +59,8 @@ when your entries simply join the current release.
   folded or not.
 - The fold (`npm run canary:fold`) moves the notes into `CANARY.md`, each entry under its subhead, deletes the
   folded files and, when a note asks for it, opens the new release block. It is run by one writer at a time, in a
-  pull request of its own, before a release. Do not run it inside the pull request of another change.
+  pull request of its own, before a release. Do not run it inside the pull request of another change. The founder
+  can also start it from the Actions tab ("Fold release notes"), which opens that pull request for him.
 - A change that still edits `CANARY.md` directly is accepted while the scripts that write to it are moved over.
 
 Never edit or rename a note that is already on `main`: to correct one, add a new note.

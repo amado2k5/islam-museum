@@ -1,0 +1,133 @@
+id: ar-g12.u5.l18
+unit: ar-g12.u5
+number: 18
+slug: taught-by-the-pen
+title: Taught, and the pen
+question: What do taught and pen look like in 96:4?
+outcome:
+  id: ar-g12.u5.o2
+  can: find the verb and the noun in 96:4 and link them to a word family and a word already known
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: verb, term: verb, plain: "a word for an action or an event" }
+  - { id: noun, term: noun, plain: "a word for a person, place, thing or idea" }
+  - { id: root, term: root, plain: "a set of letters, often three, shared by a family of words" }
+sources: ["q:96:4", "q:96:5"]
+
+steps:
+  - id: open
+    title: Two words to find
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris knows that {w:qalam} is a pen. He opens 96:4 and looks for that word. He expects to find it standing alone, exactly as in his list.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make the word in the verse look a little different?
+        options:
+          - { id: added, text: "Small words and endings can be joined to it, so it is written with more than the list word.", correct: true, feedback: "Yes. Arabic often writes a short word and the word for the in front of a noun." }
+          - { id: new, text: "Every verse makes new words that no dictionary or list could hold.", feedback: "The pen is still the pen. Look for joined parts and endings." }
+          - { id: none, text: "Nothing: an Arabic word in your list is written in exactly the same way in every sentence.", feedback: "Endings and joined words change how it looks, as in al-matḥafu and al-matḥafa." }
+        unsure: "Think of the word for the and how it is written."
+        hint: "Think of what Arabic writes on the front of a word."
+
+  - id: read
+    title: Read the two verses
+    minutes: 6
+    blocks:
+      - type: verse
+        ref: "q:96:4"
+        marks:
+          - { words: [2], label: "ʿallama: the course's word list gives taught. A verb." }
+          - { words: [3], label: "bi-l-qalam: by the pen. A noun with bi, by, and al, the." }
+        teach: |
+          Word 2 is a verb; word 3 holds a noun. In bi-l-qalami you can see *bi*, by, *al*, the, and *qalam*, pen, ending in i as nouns often do after bi. A reader who stops drops that last vowel. Pickthall writes *teacheth*; the list says *taught*. These are two English renderings, and a scholar explains the verse.
+      - type: verse
+        ref: "q:96:5"
+        marks:
+          - { words: [1], label: "ʿallama again: taught." }
+          - { words: [2], label: "al-insaana: the human being." }
+          - { words: [5], label: "yaʿlam: know." }
+        teach: |
+          Here al-insaana ends in a, as a noun that receives an action often does. The word lam before yaʿlam gives the sense of did not; Pickthall writes *knew not*.
+      - type: gloss
+        term: verb
+      - type: gloss
+        term: noun
+      - type: gloss
+        term: root
+      - type: text
+        text: |
+          The verb ʿallama shares the letters ʿ-l-m with {w:alim} and {w:muallim}. A shared root suggests a field of meaning, here knowing and teaching. It does not fix what a verse means. The small mark that doubles the l in ʿallama is worth seeing: ʿalima is he knew.
+
+          Try this order when you meet a word in a verse. First, look for joined parts at the front, such as *bi* and *al*. Second, look at the end. Third, ask whether it names a thing or an action. Last, check your guess in the word list or a dictionary, and mark any doubt.
+
+          Keep your own notes apart from the page. What you read off the verse and what you guess from a root are two different things, so label them.
+      - type: example
+        title: A worked example
+        setup: "Samira takes word 3 of 96:4 apart."
+        moves:
+          - { label: Front, text: "bi, by." }
+          - { label: Middle, text: "al, the, then qalam, pen." }
+          - { label: Whole, text: "by the pen, the same words Pickthall uses." }
+
+  - id: try
+    title: Sort the pieces
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-words
+        evidence: guided
+        prompt: "Sort these words from the verses and your word list."
+        categories:
+          - { id: act, label: A verb }
+          - { id: thing, label: A noun }
+        items:
+          - { id: allama, text: "ʿallama, taught", category: act, feedback: "It names an action." }
+          - { id: yalam, text: "yaʿlam, know", category: act, feedback: "It names knowing, something one does." }
+          - { id: qalam, text: "qalamun, a pen", category: thing, feedback: "It names a thing." }
+          - { id: insan, text: "al-insaana, the human being", category: thing, feedback: "It names a being." }
+          - { id: alim, text: "ʿaalimun, a scholar", category: thing, feedback: "It names a person, even though it shares letters with verbs." }
+        hint: "Is it something done, or someone or something?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sharing ʿ-l-m does not make two words the same. ʿaalim is a noun for a person; ʿallama is a verb, taught. Read the shape and the place in the verse, not only the three letters.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A learner meets {w:taallama} and writes \"it must mean the same as ʿallama, taught\". What is the best check?"
+        options:
+          - { id: look, text: "Treat the shared letters as a clue, then look the word up: the shape differs.", correct: true, feedback: "Yes. The word list gives taʿallama as he learned, not taught." }
+          - { id: same, text: "Accept it, since words with the same three letters always mean the same.", feedback: "The pattern changes the meaning: learning and teaching are different acts." }
+          - { id: drop, text: "Ignore the letters, since a root never tells anything about a word.", feedback: "A root is a useful clue. It just is not the whole answer." }
+        unsure: "What does the extra t- at the front do to the shape?"
+        hint: "Compare the shapes before you decide."
+        retry:
+          prompt: "Another one. In bi-l-qalam, a friend says the whole thing is one word for pen. What would you say?"
+          options:
+            - { id: parts, text: "It joins by, the and pen, written as one word.", correct: true, feedback: "Yes. Take the joined parts off and qalam is left." }
+            - { id: one, text: "Yes: it is simply a longer word for a kind of pen.", feedback: "The first parts are bi and al; neither is part of the word for pen." }
+            - { id: verb, text: "No: it is a verb meaning to write with a pen.", feedback: "It names a thing, with by and the in front." }
+
+recall:
+  - { id: ar-g12.u5.l18.r1, q: "What are the three parts in bi-l-qalam?", a: "bi, by; al, the; qalam, pen." }
+  - { id: ar-g12.u5.l18.r2, q: "What does a shared root such as ʿ-l-m give you?", a: "A clue to a field of meaning, not the full meaning of a word in its place." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write ʿ-l-m at the top of a page. Under it list ʿalima, ʿilm, ʿaalim, muʿallim and taʿallama with their meanings from memory, then check. Mark which are verbs.
