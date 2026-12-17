@@ -302,3 +302,4 @@ warning, which is the course's own reading. Next: `ih-g05`.
 ## Grade 4, qr-g04 released, 17 December 2026
 
 - `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.
+- Grade 2, 17 December 2026: Arabic 2 (`ar-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 333 pages; Gemini after being given its last twelve pages as a second file); `reviews/ar-g02/`. 126 findings: 108 fixed, 15 rejected with reasons, 3 low ones deferred. No Arabic teacher or scholar has reviewed it and no child has tried it. All five Grade 2 courses are now released in the repository; nothing is live until the founder deploys.

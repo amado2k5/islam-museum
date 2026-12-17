@@ -557,3 +557,10 @@ No person has checked any of these.
 3. 113:4 is now shown whole with Pickthall's words; whether a 7 year old should see that English line, and what an adult should say, for a scholar and a teacher.
 4. The safety lines, for a safeguarding reader.
 - `qr-g04` after review: the tajwid wording about sukun and shaddah (no reciter has checked it); the tribe, birth and Kaaba notes in unit 5; whether taming is explained well.
+
+## Arabic 2 (`ar-g02`), 17 December 2026: for an Arabic teacher
+
+1. Every word, its vowel marks, its pause form and its Latin spelling.
+2. The rules about which letters join, and the drawings of joined shapes.
+3. Whether the short-vowel sounds as described suit an adult who does not read Arabic.
+4. The family words and pictures, for a safeguarding reader.

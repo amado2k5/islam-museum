@@ -1,0 +1,263 @@
+id: ar-g02.u1
+number: 1
+slug: unit-1
+title: Letters hold hands
+question: How do Arabic letters join?
+intro: Arabic runs right to left. Letters can join and change shape a little.
+lessons:
+- ar-g02.u1.l1
+- ar-g02.u1.l2
+- ar-g02.u1.l3
+- ar-g02.u1.l4
+likely_error: Thinking joined letters are new letters.
+repair: They are the same letters, joined.
+summary_points:
+- Arabic runs right to left.
+- Joined letters change shape a bit.
+- Ba keeps its dot.
+- Shapes change with who joins.
+key_visual: ar-g02-ba-join
+handout:
+  title: Shape cards
+  task: Join letter cards with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ar-g02.u1.inv
+  title: Join shapes
+  minutes: 10
+  brief: Join two shapes with cards.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina lays two cards on a table.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Ba is first. Which side gets it?
+      options:
+      - id: a
+        text: The right side
+        correct: true
+        feedback: Yes. Arabic starts there.
+      - id: b
+        text: The left side
+        feedback: The first letter goes on the right.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where does Arabic begin?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She finds the dot.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Where is ba's dot?
+      options:
+      - id: a
+        text: Below
+        correct: true
+        feedback: Yes. Look under the line of the letter.
+      - id: b
+        text: Above
+        feedback: Look again. It does not sit above.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the ba card.
+  product: Two joined cards.
+  self_check:
+  - I started on the right.
+  - I joined two cards.
+  - I found the dot.
+  paper: Draw two joined shapes.
+checks:
+  a:
+    id: ar-g02.u1.ca
+    title: Check A
+    items:
+    - id: ar-g02.u1.ca.1
+      goal: ar-g02.u1.o1
+      kind: recall
+      rationale: Checks follow Arabic from right to left.
+      type: choice
+      prompt: Which way does Arabic go?
+      options:
+      - id: a
+        text: Right to left
+        picture: ar-g02-arrow-right-left
+        correct: true
+        feedback: Yes. Arabic runs from right to left.
+      - id: b
+        text: Left to right
+        picture: ar-g02-arrow-left-right
+        feedback: English runs that way. Arabic runs right to left.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Sami's finger.
+    - id: ar-g02.u1.ca.2
+      goal: ar-g02.u1.o2
+      kind: meaning
+      rationale: Checks match a letter to its joined shape.
+      type: choice
+      prompt: Do letters change shape when joined?
+      options:
+      - id: a
+        text: A little
+        correct: true
+        feedback: Yes. The shape changes a little.
+      - id: b
+        text: Never
+        feedback: Joined shapes look a little different.
+      unsure: That is fine. Look at the pictures again.
+      hint: Compare the ba cards.
+    - id: ar-g02.u1.ca.3
+      goal: ar-g02.u1.o3
+      kind: source
+      rationale: Checks choose the start shape of ba.
+      show: q:1:1
+      type: choice
+      prompt: Which letter comes first in this line?
+      options:
+      - id: a
+        text: ba
+        picture: ar-g02-letter-ba
+        correct: true
+        feedback: Yes. You looked closely.
+      - id: b
+        text: alif
+        picture: ar-g02-letter-alif
+        feedback: Look at the line again with your grown-up.
+      unsure: That is fine. Look at the pictures again.
+      hint: Start on the right.
+    - id: ar-g02.u1.ca.4
+      goal: ar-g02.u1.o4
+      kind: apply
+      rationale: Checks find ba joined at the end.
+      type: choice
+      prompt: Which ba joins the letter before it?
+      options:
+      - id: a
+        text: '{w:ba-end}'
+        correct: true
+        feedback: Yes. That is ba joined on its right.
+      - id: b
+        text: '{w:ba-start}'
+        feedback: That is ba joining on its left. Read the question again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which has a line on its right?
+    - id: ar-g02.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Ba joins another letter. What stays the same?
+      options:
+      - id: a
+        text: Its dot
+        correct: true
+        feedback: Yes. Ba keeps one dot below.
+      - id: b
+        text: Its long boat shape
+        feedback: Joined ba becomes a small bump. Look for the dot.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the dot.
+  b:
+    id: ar-g02.u1.cb
+    title: Check B
+    items:
+    - id: ar-g02.u1.cb.1
+      goal: ar-g02.u1.o1
+      kind: recall
+      rationale: Checks follow Arabic from right to left.
+      type: choice
+      prompt: Reading Arabic, where does your finger start?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes. Arabic starts on the right.
+      - id: b
+        text: On the left
+        feedback: The left is not right for this one. Think which way we read.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Sami.
+    - id: ar-g02.u1.cb.2
+      goal: ar-g02.u1.o2
+      kind: meaning
+      rationale: Checks match a letter to its joined shape.
+      type: choice
+      prompt: Are joined letters new letters?
+      options:
+      - id: a
+        text: No, the same ones
+        correct: true
+        feedback: Yes. Joined letters are the same letters.
+      - id: b
+        text: Yes, new ones
+        feedback: The dots show they are the same letters.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the dot.
+    - id: ar-g02.u1.cb.3
+      goal: ar-g02.u1.o3
+      kind: source
+      rationale: Checks choose the start shape of ba.
+      show: q:1:1
+      type: choice
+      prompt: Where do you start reading this line?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes. You looked closely.
+      - id: b
+        text: On the left
+        feedback: Look at the line again with your grown-up.
+      unsure: That is fine. Look at the pictures again.
+      hint: This is Arabic writing.
+    - id: ar-g02.u1.cb.4
+      goal: ar-g02.u1.o4
+      kind: apply
+      rationale: Checks find ba joined at the end.
+      type: choice
+      prompt: Which start shape has two dots?
+      options:
+      - id: a
+        text: '{w:ta-start}'
+        correct: true
+        feedback: Yes. That is ta joining on its left.
+      - id: b
+        text: '{w:ba-start}'
+        feedback: That is ba joining on its left. Read the question again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Count the dots.
+    - id: ar-g02.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Ta is on the right of ba. Which is first?
+      options:
+      - id: a
+        text: ta
+        correct: true
+        feedback: Yes. Ta has two dots above.
+      - id: b
+        text: ba
+        feedback: Count the dots and check the letter shape.
+      unsure: That is fine. Look at the pictures again.
+      hint: Read from the right.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json

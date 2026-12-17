@@ -1,0 +1,198 @@
+id: ar-g02.u6.l22
+unit: ar-g02.u6
+number: 22
+slug: word-mother
+title: The word for mother
+question: What is the word for mother?
+outcome:
+  id: ar-g02.u6.o2
+  can: match the word to the mother in a story
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a mother?
+    options:
+    - id: a
+      text: '{w:umm}'
+      correct: true
+      feedback: Yes. That is the word for mother.
+    - id: b
+      text: '{w:ab}'
+      feedback: That is the word for father. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Sami's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-mum
+  - type: story
+    text: 'This is a made-up story about Sami.
+
+
+      The woman reading is his mother.
+
+
+      The word for mother is umm.
+
+
+      It starts with alif and a hamza.
+
+
+      There is a small curl on top.
+
+
+      Then comes mim on the left.
+
+
+      The word has one more small mark.
+
+
+      You will learn that mark later.
+
+
+      Sami points to his mother in the story.
+
+
+      He says umm.
+
+
+      A grown-up says it slowly first.
+
+
+      Sami says it after them.
+
+
+      Every family is different.
+
+
+      Some children have a grown-up like a mum.
+
+
+      Every family is welcome.
+
+
+      Sami draws a box for the word.'
+  - type: figure
+    asset: ar-g02-wc-umm
+  - type: figure
+    asset: ar-g02-tree-mother
+  - type: words
+    title: Words to see
+    entries:
+    - umm
+    - ab
+    - akh
+    - bint
+  - type: example
+    title: Watch how
+    setup: Watch how Sami says it.
+    moves:
+    - label: Picture
+      text: A mother.
+    - label: Card
+      text: '{w:umm}'
+    - label: Say
+      text: umm
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: mum
+      label: Mother
+    - id: dad
+      label: Father
+    items:
+    - id: i1
+      text: '{w:umm}'
+      category: mum
+      feedback: Yes. That is the word for mother.
+    - id: i2
+      text: '{w:ab}'
+      category: dad
+      feedback: Yes. That is the word for father.
+    - id: i3
+      text: Sami's mother, who reads
+      category: mum
+      feedback: Yes. You matched it.
+    hint: Who is each word for?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means mother?
+    options:
+    - id: a
+      text: '{w:umm}'
+      correct: true
+      feedback: Yes. That is the word for mother.
+    - id: b
+      text: '{w:akh}'
+      feedback: That is the word for brother. Read the question again.
+    - id: c
+      text: '{w:ab}'
+      feedback: That is the word for father. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Sami's card.
+    retry:
+      prompt: A story shows Sami's mother. Which word?
+      options:
+      - id: a
+        text: '{w:umm}'
+        correct: true
+        feedback: Yes. That is the word for mother.
+      - id: b
+        text: '{w:bint}'
+        feedback: That is the word for daughter. Read the question again.
+      - id: c
+        text: '{w:ab}'
+        feedback: That is the word for father. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for mother.
+recall:
+- id: ar-g02.u6.l22.r1
+  q: What is the word for mother?
+  a: '{w:umm}'
+- id: ar-g02.u6.l22.r2
+  q: Who can care for you?
+  a: A kind grown-up.
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Keep it gentle. Families differ.

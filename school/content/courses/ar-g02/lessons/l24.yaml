@@ -1,0 +1,198 @@
+id: ar-g02.u6.l24
+unit: ar-g02.u6
+number: 24
+slug: word-sister
+title: The word for sister
+question: What is the word for sister?
+outcome:
+  id: ar-g02.u6.o4
+  can: match the word to the sister in a story
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a sister?
+    options:
+    - id: a
+      text: '{w:ukht}'
+      correct: true
+      feedback: Yes. That is the word for sister.
+    - id: b
+      text: '{w:akh}'
+      feedback: That is the word for brother. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Omar's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-sister
+  - type: story
+    text: 'This is a made-up story about Omar.
+
+
+      The girl painting is his sister.
+
+
+      The word for sister is ukht.
+
+
+      It starts with alif and a hamza.
+
+
+      A small curl sits on top.
+
+
+      Next comes kha, with one dot above.
+
+
+      Last comes ta, with two dots.
+
+
+      A grown-up says it first.
+
+
+      Omar says it after them.
+
+
+      He counts the dots with his aunt.
+
+
+      A girl is not always a sister.
+
+
+      Here the story says she is Omar''s sister.
+
+
+      Some children have many sisters.
+
+
+      Some have none.
+
+
+      Omar draws a box for the word.
+
+
+      His aunt claps.'
+  - type: figure
+    asset: ar-g02-wc-ukht
+  - type: figure
+    asset: ar-g02-tree-sister
+  - type: words
+    title: Words to see
+    entries:
+    - ukht
+    - akh
+    - ab
+    - umm
+  - type: example
+    title: Watch how
+    setup: Watch how Omar says it.
+    moves:
+    - label: Picture
+      text: A sister.
+    - label: Card
+      text: '{w:ukht}'
+    - label: Say
+      text: ukht
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: sis
+      label: Sister
+    - id: bro
+      label: Brother
+    items:
+    - id: i1
+      text: '{w:ukht}'
+      category: sis
+      feedback: Yes. That is the word for sister.
+    - id: i2
+      text: '{w:akh}'
+      category: bro
+      feedback: Yes. That is the word for brother.
+    - id: i3
+      text: Omar's sister, who paints
+      category: sis
+      feedback: Yes. You matched it.
+    hint: Who is each word for?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means sister?
+    options:
+    - id: a
+      text: '{w:ukht}'
+      correct: true
+      feedback: Yes. That is the word for sister.
+    - id: b
+      text: '{w:akh}'
+      feedback: That is the word for brother. Read the question again.
+    - id: c
+      text: '{w:umm}'
+      feedback: That is the word for mother. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think how the word ends.
+    retry:
+      prompt: A story shows Omar's sister. Which word?
+      options:
+      - id: a
+        text: '{w:ukht}'
+        correct: true
+        feedback: Yes. That is the word for sister.
+      - id: b
+        text: '{w:ab}'
+        feedback: That is the word for father. Read the question again.
+      - id: c
+        text: '{w:akh}'
+        feedback: That is the word for brother. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for sister.
+recall:
+- id: ar-g02.u6.l24.r1
+  q: What is the word for sister?
+  a: '{w:ukht}'
+- id: ar-g02.u6.l24.r2
+  q: Which letter ends {w:ukht}?
+  a: Ta.
+paper:
+  title: Word box
+  text: Draw a box and the word.
+adult_note: Keep it gentle.

@@ -1,0 +1,198 @@
+id: ar-g02.u6.l21
+unit: ar-g02.u6
+number: 21
+slug: word-father
+title: The word for father
+question: What is the word for father?
+outcome:
+  id: ar-g02.u6.o1
+  can: match the word to the father in a story
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ar-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- w:school-course
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which word names a father?
+    options:
+    - id: a
+      text: '{w:ab}'
+      correct: true
+      feedback: Yes. That is the word for father.
+    - id: b
+      text: '{w:umm}'
+      feedback: That is the word for mother. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's word.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ar-g02-story-family-dad
+  - type: story
+    text: 'This is a made-up story about Lina.
+
+
+      The man cooking is her father.
+
+
+      The word for father is ab.
+
+
+      It starts with alif and a small hamza.
+
+
+      Ba comes after alif, on the left.
+
+
+      Alif does not join ba.
+
+
+      So there is a small gap.
+
+
+      Lina points to her father in the story.
+
+
+      She says ab.
+
+
+      A grown-up says the word first.
+
+
+      The line on top of the alif helps.
+
+
+      Every family is different.
+
+
+      Some children live with one parent.
+
+
+      Some live with other kind grown-ups.
+
+
+      All families are welcome.
+
+
+      Lina draws a box for the word.'
+  - type: figure
+    asset: ar-g02-wc-ab
+  - type: figure
+    asset: ar-g02-tree-father
+  - type: words
+    title: Words to see
+    entries:
+    - ab
+    - umm
+    - akh
+    - ukht
+  - type: example
+    title: Watch how
+    setup: Watch how Lina says it.
+    moves:
+    - label: Picture
+      text: A father.
+    - label: Card
+      text: '{w:ab}'
+    - label: Say
+      text: ab
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:school-course
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the words.
+    categories:
+    - id: dad
+      label: Father
+    - id: mum
+      label: Mother
+    items:
+    - id: i1
+      text: '{w:ab}'
+      category: dad
+      feedback: Yes. That is the word for father.
+    - id: i2
+      text: '{w:umm}'
+      category: mum
+      feedback: Yes. That is the word for mother.
+    - id: i3
+      text: Lina's father, who cooks
+      category: dad
+      feedback: Yes. You matched it.
+    hint: Who is each word for?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word means father?
+    options:
+    - id: a
+      text: '{w:ab}'
+      correct: true
+      feedback: Yes. That is the word for father.
+    - id: b
+      text: '{w:umm}'
+      feedback: That is the word for mother. Read the question again.
+    - id: c
+      text: '{w:akh}'
+      feedback: That is the word for brother. Read the question again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of Lina's card.
+    retry:
+      prompt: A story shows Lina's father. Which word?
+      options:
+      - id: a
+        text: '{w:ab}'
+        correct: true
+        feedback: Yes. That is the word for father.
+      - id: b
+        text: '{w:ukht}'
+        feedback: That is the word for sister. Read the question again.
+      - id: c
+        text: '{w:umm}'
+        feedback: That is the word for mother. Read the question again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the word for father.
+recall:
+- id: ar-g02.u6.l21.r1
+  q: What is the word for father?
+  a: '{w:ab}'
+- id: ar-g02.u6.l21.r2
+  q: Do all families look the same?
+  a: No.
+paper:
+  title: Word box
+  text: Draw a box and write the word.
+adult_note: Use the picture. Never ask about your child's family.
