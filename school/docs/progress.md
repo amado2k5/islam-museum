@@ -195,3 +195,7 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Grade 8: `ar-g08` **released in the repository** on its AI review; `reviews/ar-g08/`,
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
+
+## Grade 4, 16 December 2026
+
+- Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
