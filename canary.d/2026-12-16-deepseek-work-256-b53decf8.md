@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: الحرب القرمية الشركسية سنة 1569م بين خانية القرم وقبارديا; حصار فاماغوستا سنة 1570م بين قوات سليم الثاني وحامية فاماغوستا; فتح تيميشوارا سنة 1552م بين قوات سليمان القانوني وحامية تيميشوارا; حصار وان سنة 1548م بين قوات سليمان القانوني وحامية وان. Record regions for geographic spread: persia-central-asia, levant-iraq, anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
