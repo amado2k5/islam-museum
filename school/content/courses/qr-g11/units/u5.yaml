@@ -1,0 +1,369 @@
+id: qr-g11.u5
+number: 5
+slug: unit-5
+title: Justice and excellence
+question: Is justice enough?
+intro: Qur'an 16:90 names justice and kindness together. In this unit you restate the verse, compare two accounts
+  of the words, watch a commentator weigh rival definitions, and read accounts of how hearers received the verse.
+lessons:
+- qr-g11.u5.l17
+- qr-g11.u5.l18
+- qr-g11.u5.l19
+- qr-g11.u5.l20
+likely_error: Treating one definition as if it were the meaning of the verse.
+repair: Name who says it. Keep the verse, each commentator's account and your own idea in separate sentences.
+summary_points:
+- The verse commands justice, kindness and giving to kinsfolk, and forbids lewdness, abomination and wickedness.
+- "al-Tabari and al-Zamakhshari divide justice and excellence differently. The obligatory and voluntary split is not special to the Mutazili school: al-Qurtubi records it too, and Ibn Kathir calls excellence encouraged. No verdict."
+- al-Qurtubi collects rival definitions and quotes Ibn Atiyya questioning one attributed to Ibn Abbas.
+- Stories of hearers moved by the verse tell how it was received, not why it came down.
+- The general words do not by themselves decide particular cases.
+key_visual: qr-g11-u5-definition-map
+handout:
+  title: A definition map
+  task: Write "16:90" in the middle of a page. Around it, add justice and excellence. For each account you read,
+    draw a line and write the account with the name of the commentator beside it. Add one line in a different style
+    for your own idea, labelled as yours.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u5.inv
+  title: Build a definition map
+  minutes: 30
+  brief: A made-up study group wants one poster about 16:90. Build a map that shows the verse, the accounts and
+    whose each one is.
+  steps:
+  - id: verse
+    title: Start from the words
+    minutes: 7
+    blocks:
+    - type: source
+      ref: q:16:90
+      teach: The centre of your map. The verse commands justice, kindness and giving to kinsfolk, and forbids lewdness,
+        abomination and wickedness.
+    - type: choice
+      id: centre
+      evidence: guided
+      prompt: Which should go at the centre of the map?
+      options:
+      - id: verse
+        text: The verse itself.
+        correct: true
+        feedback: Yes. Every other line on the map points back to it.
+      - id: def
+        text: The definition you like best.
+        feedback: A definition is someone's account of the words. It belongs on a branch.
+      - id: name
+        text: The most famous commentator's name.
+        feedback: The names label the branches. The words come first.
+      unsure: What are all the accounts about?
+      hint: Ask which thing the others are explaining.
+  - id: branches
+    title: Add the accounts
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Two accounts for your branches. al-Tabari relates: justice is affirming that God is one; excellence
+        is doing the duties. al-Zamakhshari, a scholar of the Mutazili school: justice is what is obligatory; excellence is the voluntary extra. This split is not special to his school: al-Qurtubi, a Sunni commentator, records it too.'
+    - type: sort
+      id: label
+      evidence: guided
+      prompt: Which branch does each line go on?
+      categories:
+      - id: tab
+        label: al-Tabari relates
+      - id: zam
+        label: al-Zamakhshari
+      items:
+      - id: i1
+        text: 'excellence: the voluntary extra'
+        category: zam
+        feedback: His account of going beyond what is owed.
+      - id: i2
+        text: 'excellence: doing the duties'
+        category: tab
+        feedback: The account al-Tabari relates.
+      - id: i3
+        text: 'justice: affirming God''s oneness'
+        category: tab
+        feedback: The account al-Tabari relates.
+      - id: i4
+        text: 'justice: what is obligatory'
+        category: zam
+        feedback: His account of what is owed.
+      hint: Read the two accounts above again before placing each line.
+  - id: finish
+    title: Weigh and finish
+    minutes: 15
+    blocks:
+    - type: text
+      text: Two more things for the edge of your map. al-Qurtubi collects rival definitions and quotes Ibn Atiyya questioning one attributed to Ibn Abbas. al-Qurtubi and Ibn Kathir relate stories of hearers moved by the verse; these are about how
+        it was received.
+    - type: teachback
+      id: explain
+      prompt: 'Explain your map in three sentences: what the verse says, how two accounts differ, and what stays
+        open.'
+      model: The verse commands justice, kindness and giving to kinsfolk, and forbids three things. al-Tabari relates
+        that justice is affirming God's oneness and excellence is doing duties, while al-Zamakhshari explains justice
+        as what is obligatory and excellence as the voluntary extra. The general words do not by themselves decide
+        a particular case.
+      criteria:
+      - It states the verse without adding to it.
+      - It names who gives each account.
+      - It says one thing the words or accounts leave open.
+    - type: choice
+      id: poster
+      evidence: independent
+      prompt: The group wants the headline "Excellence means voluntary extras." What do you advise?
+      options:
+      - id: named
+        text: Put al-Zamakhshari's name in it and keep the other account on the poster.
+        correct: true
+        feedback: Yes. The reader can see that it is one account.
+      - id: keep
+        text: Keep it as it is, because a headline needs one meaning.
+        feedback: A headline with no name turns one account into the meaning.
+      - id: none
+        text: Remove every account and print only your own idea.
+        feedback: That hides what commentators say and shows only your voice.
+      unsure: Would a reader know whose sentence this is?
+      hint: Ask what a reader would think the headline is quoting.
+      retry:
+        prompt: 'They then suggest: "Stories show that the verse came down because hearers wept." What do you advise?'
+        options:
+        - id: recv
+          text: Say instead that commentators relate stories of hearers being moved.
+          correct: true
+          feedback: Yes. Reception is not a cause.
+        - id: keep
+          text: Keep it, because commentators tell the stories.
+          feedback: The stories are told as reception, not as why the verse came down.
+        - id: meaning
+          text: Change "came down" to "means".
+          feedback: A hearer's response does not fix the meaning either.
+  product: A one-page definition map of 16:90 with every account labelled.
+  self_check:
+  - The verse is at the centre and nothing has been added to it.
+  - Each account carries the name of who relates or gives it.
+  - My own idea, if any, is marked as mine.
+  - Stories about hearers are not labelled as causes.
+  paper: Draw the verse in the middle and two branches for the two accounts. Add notes on al-Qurtubi and on the
+    stories of hearers at the edge. Then write your three sentences underneath.
+checks:
+  a:
+    id: qr-g11.u5.ca
+    title: Check A
+    items:
+    - id: qr-g11.u5.ca.1
+      goal: qr-g11.u5.o1
+      kind: recall
+      rationale: 'Lesson 17: the three commands.'
+      type: choice
+      prompt: Which list gives the three things that 16:90 commands?
+      options:
+      - id: a
+        text: Justice, kindness and giving to kinsfolk.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Justice, fasting and giving to kinsfolk.
+        feedback: Fasting is not named in this verse.
+      - id: c
+        text: Justice, kindness and honesty in trade.
+        feedback: Trade is not named in this verse.
+      unsure: Recall the verse in order.
+      hint: There are three, and one of them concerns particular people.
+    - id: qr-g11.u5.ca.2
+      goal: qr-g11.u5.o2
+      kind: meaning
+      rationale: 'Lesson 18: two accounts and who gives them.'
+      type: sort
+      prompt: Sort each account of excellence or justice under its source. The obligatory and voluntary split is also recorded by Sunni writers; here it is sorted under al-Zamakhshari as he words it.
+      categories:
+      - id: tab
+        label: al-Tabari relates
+      - id: zam
+        label: al-Zamakhshari
+      items:
+      - id: i1
+        text: Justice is what is owed.
+        category: zam
+        feedback: 'His word is obligatory: what is owed.'
+      - id: i2
+        text: Excellence is carrying out the duties.
+        category: tab
+        feedback: The account al-Tabari relates.
+      - id: i3
+        text: Excellence goes beyond what is required.
+        category: zam
+        feedback: The voluntary extra.
+      hint: Ask which account puts required things under excellence.
+    - id: qr-g11.u5.ca.3
+      goal: qr-g11.u5.o3
+      kind: source
+      rationale: 'Lesson 19: what was reported about al-Qurtubi.'
+      show: q:16:90
+      type: choice
+      prompt: The verse shown names justice and kindness. You were told how al-Qurtubi handles definitions of such
+        words. Which note goes beyond what you were told?
+      options:
+      - id: a
+        text: al-Qurtubi quotes an objection to a definition, so he rejects every one from Ibn Abbas.
+        correct: true
+        feedback: Yes. An objection to one attributed definition does not show that he rejects all of them.
+      - id: b
+        text: al-Qurtubi collects rival definitions.
+        feedback: This was reported.
+      - id: c
+        text: al-Qurtubi quotes an objection to one definition attributed to Ibn Abbas.
+        feedback: This was reported.
+      unsure: Which note is wider or stronger than the lesson's report?
+      hint: 'Compare the size of each claim: how many definitions, and how strong a verdict.'
+    - id: qr-g11.u5.ca.4
+      goal: qr-g11.u5.o4
+      kind: apply
+      rationale: 'Lesson 20: an account of reception.'
+      type: choice
+      prompt: A made-up booklet says a gardener was so struck by a verse that he planted a tree. What does this
+        show on its own?
+      options:
+      - id: a
+        text: That the booklet relates one person's response.
+        correct: true
+        feedback: Yes. It is an account of reception.
+      - id: b
+        text: That the verse came down because of a garden.
+        feedback: A response does not give a cause.
+      - id: c
+        text: That the verse is mainly about planting.
+        feedback: One response does not give the subject.
+      unsure: 'What came first: the words or the response?'
+      hint: Ask what kind of thing the story reports.
+    - id: qr-g11.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the unit's likely error, in a new setting.
+      type: choice
+      prompt: A made-up dictionary page gives two accounts of "loyalty". A student writes one of them as "the meaning".
+        What is the best repair?
+      options:
+      - id: a
+        text: Say who gives that account and note that there is another.
+        correct: true
+        feedback: Yes. Name the voice.
+      - id: b
+        text: Choose the longer account as the meaning.
+        feedback: Length does not decide.
+      - id: c
+        text: Say the word has no meaning because accounts differ.
+        feedback: Differing accounts do not empty a word.
+      unsure: What does the student's sentence hide?
+      hint: Ask what a reader of the sentence would not learn.
+  b:
+    id: qr-g11.u5.cb
+    title: Check B
+    items:
+    - id: qr-g11.u5.cb.1
+      goal: qr-g11.u5.o1
+      kind: recall
+      rationale: 'Lesson 17: the things forbidden.'
+      type: choice
+      prompt: Which list gives the three things that 16:90 forbids?
+      options:
+      - id: a
+        text: Lewdness, abomination and wickedness.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Lying, theft and wickedness.
+        feedback: Lying and theft are not named in this verse.
+      - id: c
+        text: Greed, abomination and anger.
+        feedback: Greed and anger are not named here.
+      unsure: Recall the second half of the verse.
+      hint: They follow the word for forbids.
+    - id: qr-g11.u5.cb.2
+      goal: qr-g11.u5.o3
+      kind: meaning
+      rationale: 'Lesson 19: what al-Qurtubi does.'
+      type: choice
+      prompt: What does al-Qurtubi do with definitions of the words in 16:90, as far as you were told?
+      options:
+      - id: a
+        text: He gathers rival ones and quotes an objection to one attributed to Ibn Abbas.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: He accepts every one that carries a famous name.
+        feedback: He passes on an objection to one that is attributed to a famous name.
+      - id: c
+        text: He gives one definition and hides the others.
+        feedback: He collects rival definitions.
+      unsure: 'Remember two verbs: what he does with many, and with one.'
+      hint: A name on a definition is one thing; acceptance is another.
+    - id: qr-g11.u5.cb.3
+      goal: qr-g11.u5.o2
+      kind: source
+      rationale: 'Lesson 18: verse against account.'
+      show: q:16:90
+      type: choice
+      prompt: Look at the verse shown. Which sentence about it is correct?
+      options:
+      - id: a
+        text: It names justice and kindness but gives no definition of them in this sentence.
+        correct: true
+        feedback: Yes. Definitions come from those who explain it.
+      - id: b
+        text: It defines justice as what is obligatory.
+        feedback: That is al-Zamakhshari's explanation, not the verse.
+      - id: c
+        text: It defines excellence as doing duties.
+        feedback: That is in the account al-Tabari relates, not the verse.
+      unsure: Which statement can you find in the words themselves?
+      hint: Separate the words shown from explanations you have read.
+    - id: qr-g11.u5.cb.4
+      goal: qr-g11.u5.o4
+      kind: apply
+      rationale: 'Lesson 20: kinds of statement.'
+      type: sort
+      prompt: These notes are about a made-up saying. Sort each one.
+      categories:
+      - id: recv
+        label: A response to it
+      - id: why
+        label: An occasion for first saying it
+      items:
+      - id: i1
+        text: A weaver heard it and put down her work to think.
+        category: recv
+        feedback: A response.
+      - id: i2
+        text: It was first said when two neighbours quarrelled over a well.
+        category: why
+        feedback: An origin.
+      - id: i3
+        text: A judge repeated it with tears.
+        category: recv
+        feedback: A later response.
+      hint: Ask whether each note concerns the start of the saying or someone's reaction.
+    - id: qr-g11.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: The unit's likely error in a new setting.
+      type: choice
+      prompt: A made-up club rule says "Be generous." One member says generosity means giving money. Which reply
+        is most careful?
+      options:
+      - id: a
+        text: '"That is your account of the word; the rule itself does not say money."'
+        correct: true
+        feedback: Yes. It separates the words from one account.
+      - id: b
+        text: '"Yes, that is what the rule says."'
+        feedback: The rule does not mention money.
+      - id: c
+        text: '"No account of a word can ever be given."'
+        feedback: Accounts can be given; they need an owner.
+      unsure: What exactly do the rule's two words say?
+      hint: Compare the words of the rule with what was added.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

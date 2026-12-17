@@ -490,3 +490,10 @@ No person has checked any of these.
 5. Al-Nawawi's chapter on speech about a person that is allowed (the start of the Arabic was read on Wikisource).
 6. The reports Muslim 2564 and 2589 and Bukhari 5269, 6018 and 6064, read in an open dataset only.
 
+## Qur'an 11 (`qr-g11`), 16 December 2026
+
+- **Commentary:** all six commentaries were read in Arabic through quran.com or tafsir.app by an AI, without named
+  editions; every view and context report attributed to a commentator wants a scholar's check.
+- **Course framing:** the reasons offered for and against a reading, the bias check, the swap test and the fictional
+  cases are the course's own.
+- **Arabic:** the word numbers pointed at in verses were not checked by anyone qualified.

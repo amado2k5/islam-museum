@@ -32,9 +32,13 @@ test("the English meaning is shown as the printed book has it, and the snapshot 
   assert.deepEqual(site.problems, []);
   const corrections = readYaml(root, CORRECTIONS).corrections;
 <<<<<<< HEAD
+<<<<<<< HEAD
   assert.equal(corrections.length, 28, "each correction was read on the page image of the 1930 printing");
 =======
   assert.equal(corrections.length, 34, "each correction was read on the page image of the 1930 printing");
+>>>>>>> origin/main
+=======
+  assert.equal(corrections.length, 37, "each correction was read on the page image of the 1930 printing");
 >>>>>>> origin/main
   for (const c of corrections) {
     const v = site.quran.verses[c.ref];

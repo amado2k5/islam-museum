@@ -1,0 +1,139 @@
+id: qr-g11.u7.l28
+unit: qr-g11.u7
+number: 28
+slug: no-procedure-given
+title: What the verses leave out
+question: What do the verses not give?
+outcome:
+  id: qr-g11.u7.o28
+  can: say that Qur'an 21:78-79 and 38:26 give no procedure for judging, and label their own suggested steps as their own
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: procedure, term: procedure, plain: "a set of steps for doing something" }
+  - { id: limit, term: limit, plain: "what a passage does not settle" }
+sources: ["q:38:26", "q:21:78-79", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: A list of steps
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Leo makes a card for a made-up club judge. It says, "The Qur'an says: first hear each side, then check two facts, then decide in a day." Hana asks, "Where is that in the verses?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with Leo's card, if anything?
+        options:
+          - id: own
+            text: The steps may be sensible, but the card presents them as the Qur'an's words.
+            correct: true
+            feedback: "Yes. A sensible step is not thereby a step a verse gives."
+          - id: fine
+            text: Nothing, because fair steps are always part of any verse about judging.
+            feedback: "A verse can ask for truth without listing how to reach it."
+          - id: never
+            text: A judge must never write down steps of any kind.
+            feedback: "A person may write steps. They should say whose steps they are."
+        unsure: "Who wrote the list of steps?"
+        hint: "Ask whether the words of a verse could carry each part of the card."
+
+  - id: read
+    title: What the verses do give
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:38:26"
+        teach: |
+          David is told that he has been set as a viceroy in the earth, to judge between people with truth and not to follow desire, which would mislead him from Allah's way. Those who stray from that way are warned of a severe doom, because they forgot the Day of Reckoning.
+      - type: source
+        ref: "q:21:78-79"
+        teach: |
+          David and Solomon gave judgement about a field where sheep had browsed by night, with Allah as witness. Solomon was made to understand the case, and each was given judgement and knowledge. The hills and birds praised Allah with David.
+      - type: gloss
+        term: procedure
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          The first verse gives an aim, truth, and a warning against desire. The other two tell of a case and of what both men were given. Neither passage lists how to hear a case, how to test evidence or how long to take.
+
+          That is a *limit*, and saying it is part of reading well. The details of the field case also come from reports, not from the verses. al-Tabari, for one, says it is not settled whether the crop was grain or vines.
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 21:78-79."
+
+  - id: try
+    title: Label each line
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A judge's card."
+        moves:
+          - { label: From the verse, text: "Judge with truth and do not follow desire (38:26)." }
+          - { label: My own step, text: "Hear both sides before deciding." }
+          - { label: Limit, text: "The verses give no order of steps." }
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: Is each line from the verses, or the card writer's own?
+        categories:
+          - { id: verse, label: "Said in the verses" }
+          - { id: own, label: "The writer's own" }
+        items:
+          - { id: c1, text: "Do not follow desire.", category: verse, feedback: "38:26 says this." }
+          - { id: c2, text: "Write the decision down.", category: own, feedback: "Neither passage mentions writing." }
+          - { id: c3, text: "Each of the two was given knowledge.", category: verse, feedback: "21:79 says so." }
+          - { id: c4, text: "Wait one night before deciding.", category: own, feedback: "Neither passage sets any time." }
+        hint: "Look for words in the passages that could carry each line."
+
+  - id: repair
+    title: Your steps are welcome
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          You do not have to drop a good step. Label it as your own, and it stays honest. A list of steps also does not turn anyone into a judge of real cases. Real legal questions belong to qualified people.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up library club wants to quote 38:26 beside its complaint steps. What is the best layout?
+        options:
+          - id: split
+            text: Quote the aim of judging with truth, and head the steps "Our own steps".
+            correct: true
+            feedback: "Yes. A reader can see which part comes from the verse."
+          - id: under
+            text: List the steps straight under the verse with no heading.
+            feedback: "A reader would think the verse gives the steps."
+          - id: rewrite
+            text: Add the steps into the restatement of the verse, so it reads as one.
+            feedback: "That changes what the verse says."
+        unsure: "How could a new member tell who wrote each line?"
+        hint: "Think about what a heading can tell a reader."
+        retry:
+          prompt: "Another one. Someone says the field verses show how to work out a payment. What is fair?"
+          options:
+            - { id: none, text: "The verses name no payment and no method, so any method is from elsewhere.", correct: true, feedback: "Yes. The verses give no calculation." }
+            - { id: half, text: "The verses show that a payment is always split in half.", feedback: "Nothing in them speaks of halves." }
+            - { id: none2, text: "The verses forbid any payment for damaged crops.", feedback: "They say nothing of the kind." }
+
+recall:
+  - { id: qr-g11.u7.l28.r1, q: "What do 38:26 and 21:78-79 not give?", a: "A procedure for judging." }
+  - { id: qr-g11.u7.l28.r2, q: "What should you do with a step you suggest yourself?", a: "Label it as your own, not as the verse's." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with two parts, "The verses" and "Our own steps". Put one line from a verse in the first and two steps of your own in the second. Write one limit underneath.

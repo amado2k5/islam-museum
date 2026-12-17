@@ -1,0 +1,123 @@
+id: qr-g11.u3.l9
+unit: qr-g11.u3
+number: 9
+slug: what-the-witness-verse-asks
+title: "Firm in justice"
+question: "What does the verse ask?"
+outcome:
+  id: qr-g11.u3.o1
+  can: "restate what Qur'an 4:135 asks of witnesses, with its conditions and without adding to it"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: witness, term: witness, plain: "a person who says what they know, so that a fair judgement can be made" }
+  - { id: testimony, term: testimony, plain: "what a witness says they know" }
+  - { id: passion, term: passion, plain: "here, a pull of liking or wanting that can bend what a person says" }
+sources: ["q:4:135", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: A question after practice
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At the fictional Fernhill boat club, an oar is found cracked. The coach asks Nadia what she saw. Nadia saw her own brother drop it on the stones. She thinks, "If it were a stranger I would say so at once. But he is my brother."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you expect a verse about witnesses to say about family?
+        options:
+          - { id: same, text: "That justice holds even when the witness counts against family.", correct: true, feedback: "The verse you are about to read names this. Look for who else it names." }
+          - { id: spare, text: "That family members are left out of the duty to be truthful.", feedback: "Protecting family is a natural wish. Read the verse and see whether it makes this exception." }
+          - { id: strangers, text: "That it speaks mainly of witnesses about strangers.", feedback: "Check the list of people the verse names. It reaches closer than strangers." }
+        unsure: "Ask who is hardest to speak truthfully about, and whether a verse on justice would skip them."
+        hint: "Think about which cases test a witness most."
+
+  - id: read
+    title: The verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          The verse speaks to believers. It asks them to be firm in justice, as witnesses for Allah, even if this counts against themselves, their parents or their relatives. Whether the case concerns a rich person or a poor one, Allah has a greater claim on both than the witnesses have. So they are told not to follow passion, in case they lapse from truth. If they lapse or fall away, Allah knows what they do.
+        applies: |
+          Keep the conditions together. The witness stands for Allah, not for a side, and closeness, wealth and poverty are all named.
+      - type: gloss
+        term: witness
+      - type: gloss
+        term: testimony
+      - type: gloss
+        term: passion
+      - type: figure
+        asset: qr-g11-u3-pulls
+      - type: text
+        text: |
+          A commentator explains a verse; his words are not the verse. al-Tabari understands this one as asking for truthful testimony that favours neither the rich nor the poor. Where Pickthall writes that Allah is nearer unto both, al-Tabari explains that Allah has the greater claim on each and knows better than the witness what is good for them. On his reading, then, the words speak of that greater claim and not of physical distance.
+
+          He also reports readings of the words "lapse or fall away". In one, a witness twists the testimony, or holds it back. In another, the words speak to judges who lean towards one side.
+      - type: more
+        title: About this reading
+        source: "w:tafsir-al-tabari"
+        text: |
+          This is al-Tabari's commentary on Qur'an 4:135, reported here in the course's own words. No scholar has checked the course's reading of it.
+      - type: text
+        text: |
+          Notice the order of the words. The verse first asks for firmness in justice, then names the cases that could test it, and only then warns against passion. So the warning is tied to real pressures: your own interest, your family, and a person's wealth or need. Keeping these together stops a restatement from turning the verse into a general remark about being nice or honest.
+      - type: example
+        title: A worked example
+        setup: "A fictional restatement: \"The verse says to tell the truth about people you do not like.\""
+        moves:
+          - { label: Check the words, text: "Who is named? Oneself, parents, relatives, the rich and the poor." }
+          - { label: Spot the change, text: "Disliked people are not in this list. The restatement has swapped in another group." }
+          - { label: Repair it, text: "Say: justice as witnesses for Allah, even against oneself, parents or relatives, for rich or poor." }
+
+  - id: try
+    title: Sort the restatements
+    minutes: 5
+    blocks:
+      - type: sort
+        id: restate
+        evidence: guided
+        prompt: Which sentences restate the verse, and which change it?
+        categories:
+          - { id: yes, label: Restates it }
+          - { id: no, label: Changes it }
+        items:
+          - { id: a, text: "Justice still holds when it counts against the witness.", category: yes, feedback: "The verse names this case." }
+          - { id: b, text: "A poor person should be favoured, out of pity.", category: no, feedback: "The verse names rich and poor and warns against following passion. It gives neither one a favour." }
+          - { id: c, text: "Parents and relatives are included.", category: yes, feedback: "They are named." }
+          - { id: d, text: "A witness who is unsure should guess in a fair way.", category: no, feedback: "The verse says nothing of guessing. It warns against lapsing from truth." }
+        hint: "For each sentence, look for the words of the verse that would carry it."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: At a fictional baking contest, a helper saw that a wealthy sponsor's own entry was late. A friend says, "Stay quiet. Upsetting a rich person costs too much." What answer keeps to the verse?
+        options:
+          - { id: both, text: "The verse names rich and poor alike, so wealth is no reason to bend what you saw.", correct: true, feedback: "Yes. This keeps to what the verse names." }
+          - { id: poor, text: "The verse tells witnesses to side with whoever has less money.", feedback: "Check what the verse says about rich and poor. It gives neither one a side." }
+          - { id: kin, text: "The verse is about relatives, so a sponsor is outside it.", feedback: "Relatives are one of the cases named. The verse also names rich and poor, and asks for firmness in justice." }
+        unsure: "Which words of the verse speak about money?"
+        hint: "Ask what the verse does with the difference between rich and poor."
+        retry:
+          prompt: "A new example. A pupil saw that her own team stepped over the starting line in a fictional race. A friend says her own side does not need to hear it. What answer keeps to the verse?"
+          options:
+            - { id: self, text: "The verse reaches even testimony against oneself, so belonging to the team is no reason to deny what she saw.", correct: true, feedback: "Yes. A team is not named, but the course reads this from the harder case the verse does name: oneself." }
+            - { id: none, text: "The verse does not name teams, so nothing in it bears on this case.", feedback: "Teams are not named, yet the verse reaches as far as testimony against oneself. That bears on your own side." }
+            - { id: all, text: "The verse says to report every small thing anyone does, at once.", feedback: "The verse gives no such rule. It asks witnesses to be just and truthful." }
+
+recall:
+  - { id: qr-g11.u3.l9.r1, q: "Against whom does Qur'an 4:135 say justice still holds?", a: "Against yourselves, your parents and your relatives." }
+  - { id: qr-g11.u3.l9.r2, q: "What does the verse warn against, and why?", a: "Against following passion, in case the witness lapses from truth." }
+paper:
+  title: Without a screen
+  text: |
+    Copy the list of people and cases the verse names: yourselves, parents, relatives, rich, poor. Beside each, write one short fictional case where a witness might be tempted to bend. Then write the verse's request in one sentence of your own. Check that your sentence adds no new group and drops none.
