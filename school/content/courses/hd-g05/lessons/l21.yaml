@@ -9,7 +9,7 @@ outcome:
   can: tell a promise apart from a wish
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - {id: promise, term: promise, plain: your word that you will do something}
 - {id: wish, term: wish, plain: a hope that something will happen}
@@ -49,10 +49,10 @@ steps:
   blocks:
   - type: source
     ref: q:17:34
-    teach: This verse first speaks about looking after the money of an orphan. An orphan is a child who has lost a parent. Then it says to keep the covenant, which means a serious promise. It says people will be asked about it.
+    teach: This verse first protects the money of an orphan until the child is grown up. An orphan is a child whose father or parents have died. Then it says to keep the covenant, which means a serious promise. It says people will be asked about it.
   - type: source
     ref: q:16:91
-    teach: This verse tells people to keep their covenant with Allah when they have made one. It says not to break promises they have sworn. It says Allah knows what you do.
+    teach: In plain words, keep your covenant, your serious promise, with Allah. An oath is a very serious promise that calls on Allah. Do not break your oaths after making them firm. Allah knows what you do.
   - type: gloss
     term: promise
   - type: gloss
@@ -67,7 +67,12 @@ steps:
 
       A good promise is about something you are able to do. A clear one says what, and often when.
 
-      Saying "I will try" is honest when you are not sure. It does not say the job is certain.
+      Saying "I will try" is honest when you are not sure. "I will probably see rain" is only a guess.
+  - type: text
+    text: Those verses speak of serious promises and oaths. Our everyday cases are our own examples.
+  - type: safety
+    title: Safe promises only
+    text: Never keep a promise that could hurt someone. No promise should hide harm. Tell a grown-up you trust.
   - type: example
     title: A worked example
     setup: Huda tests the sentence, "I will bring your book on Sunday."
@@ -98,7 +103,7 @@ steps:
     - {id: b, text: I will put the chairs away after lunch., category: promise, feedback: It says what will be done and when.}
     - {id: c, text: I hope you feel better soon., category: wish, feedback: 'It is a kind hope, not a job.'}
     - {id: d, text: I will lend you my ruler tomorrow., category: promise, feedback: The speaker takes on something they can do.}
-    hint: Look for the words I hope and I will.
+    hint: Ask whether the speaker takes on a job.
 - id: transfer
   title: Try somewhere new
   minutes: 2

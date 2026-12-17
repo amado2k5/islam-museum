@@ -14,7 +14,7 @@ likely_error: Thinking a number alone is enough.
 repair: Give the collection and the number.
 summary_points:
 - A reference names the collection and gives the number.
-- To find a report, choose the collection, use an index, then check the narrator.
+- To find a report, choose the collection and use an index. Then check number, narrator and subject.
 - Two numbers can hold a similar idea. Keep their words apart.
 - Write a reference so another reader can find the report.
 key_visual: hd-g05-u2-find-path
@@ -126,7 +126,7 @@ checks:
         text: The day and the reader.
         feedback: These do not point to a report.
       unsure: Think of a street and a house number.
-      hint: One part names a work.
+      hint: Picture a friend looking for the report.
     - id: hd-g05.u2.ca.2
       goal: hd-g05.u2.o6
       kind: meaning
@@ -226,7 +226,7 @@ checks:
         text: The price.
         feedback: Price does not point to a report.
       unsure: Think of Book 78.
-      hint: It is a part inside the work.
+      hint: Think how a very long work is arranged.
     - id: hd-g05.u2.cb.2
       goal: hd-g05.u2.o6
       kind: meaning
@@ -235,7 +235,7 @@ checks:
       prompt: You find a number. Why check the narrator too?
       options:
       - id: ok
-        text: To make sure you found the report you wanted.
+        text: As one more check, along with the number and subject.
         correct: true
         feedback: Yes.
       - id: age
@@ -305,7 +305,4 @@ checks:
       unsure: Is one number enough?
       hint: A number lives inside a larger thing.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

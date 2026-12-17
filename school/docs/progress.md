@@ -271,3 +271,10 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 - `hd-g04` **released in the repository** on its AI review; `reviews/hd-g04/`, `docs/evidence/2026-12-16/checks-hd-g04.md`. Next: `ih-g04` (in review), `qr-g04`, `ar-g04`.
 
 **Grade 3, Hadith (`hd-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/hd-g03/`). No teacher or scholar has reviewed it and no child has tried it. Not deployed.
+
+## Grade 5, `hd-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Hadith 5: 32 lessons, AI-made pictures and SVG diagrams; reviewed by ChatGPT and Gemini (whole PDF, then a
+confirmation pass), signed off by an AI. No teacher or scholar has reviewed it and no child has tried it. For a
+person to look at: the wording about mercy and the report of al-Bukhari 5998, and Qur'an 39:53 applied to the
+warning, which is the course's own reading. Next: `ih-g05`.

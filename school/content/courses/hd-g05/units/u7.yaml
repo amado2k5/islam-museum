@@ -48,9 +48,9 @@ investigation:
       minutes: 5
       blocks:
         - type: source
-          ref: "h:bukhari-5997"
+          ref: "h:bukhari-2296"
           teach: |
-            Abu Hurayrah narrated this in Sahih al-Bukhari, number 5997. A man said he had never kissed his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+            Jabir ibn Abdullah narrated this in Sahih al-Bukhari, number 2296. Prophet Muhammad promised Jabir money if it came from Bahrain. Prophet Muhammad died before it came. Later Abu Bakr asked those promised or owed to come, and paid Jabir.
         - type: sort
           id: parts
           evidence: guided
@@ -59,10 +59,10 @@ investigation:
             - { id: in, label: In the report }
             - { id: added, label: Added }
           items:
-            - { id: a1, text: "A man had ten children.", category: in, feedback: "The report says this." }
-            - { id: a2, text: "He was too tired to kiss them.", category: added, feedback: "No reason is given." }
-            - { id: a3, text: "He had never kissed them.", category: in, feedback: "This is part of the report." }
-            - { id: a4, text: "Everyone who saw it cried.", category: added, feedback: "The report says nothing about this." }
+            - { id: a1, text: "Jabir was promised money.", category: in, feedback: "The report says this." }
+            - { id: a2, text: "Jabir needed it to buy a house.", category: added, feedback: "The report gives no such use." }
+            - { id: a3, text: "Abu Bakr gave it later.", category: in, feedback: "This is part of the report." }
+            - { id: a4, text: "Everyone who saw it cheered.", category: added, feedback: "The report says nothing about this." }
           hint: Look for each sentence in the report above.
     - id: fix
       title: Fix and write
@@ -160,7 +160,7 @@ checks:
           - { id: time, text: "The time four.", feedback: "The time is on the card." }
           - { id: start, text: "The word starts.", feedback: "The card says it starts." }
         unsure: Which words are not on the card?
-        hint: Look for words that explain why.
+        hint: Match the sentence against the card, word group by word group.
       - id: hd-g05.u7.ca.5
         goal: transfer
         kind: apply
@@ -172,7 +172,7 @@ checks:
           - { id: ill, text: "Today Ana stayed home because she was ill.", feedback: "The note gives no reason." }
           - { id: fun, text: "Today Ana enjoyed a day at home.", feedback: "The note does not say how she felt." }
         unsure: Does the note say why?
-        hint: Look for a why or a feeling that the note does not give.
+        hint: Match each retelling against the note, one idea at a time.
   b:
     id: hd-g05.u7.cb
     title: Check B
@@ -219,7 +219,7 @@ checks:
         kind: apply
         rationale: "Applying lesson 28's checks to a fresh sentence."
         type: sort
-        prompt: "A sign says: People who do not water the plant will see it droop. Sort the retellings."
+        prompt: "A sign says: A plant that gets no water will droop. Sort the retellings."
         categories:
           - { id: pass, label: Passes the check }
           - { id: fail, label: Fails the check }
@@ -227,7 +227,7 @@ checks:
           - { id: p1, text: "If the plant gets no water, it droops.", category: pass, feedback: "The cause and the result are kept." }
           - { id: p2, text: "The plant droops because it is sad.", category: fail, feedback: "A feeling was added." }
           - { id: p3, text: "Plants are green.", category: fail, feedback: "Both parts are gone." }
-          - { id: p4, text: "Without water from people, the plant droops.", category: pass, feedback: "Both parts stay, in new words." }
+          - { id: p4, text: "Without water, the plant droops.", category: pass, feedback: "Both parts stay, in new words." }
         hint: Ask if each retelling keeps the cause and the result, and nothing more.
       - id: hd-g05.u7.cb.5
         goal: transfer
@@ -242,4 +242,4 @@ checks:
         unsure: What exactly is written on the sign?
         hint: Compare the friend's words with the sign's words.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

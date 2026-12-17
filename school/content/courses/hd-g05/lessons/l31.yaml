@@ -9,7 +9,7 @@ outcome:
   can: apply mercy from a report to a new case
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
   - { id: apply, term: apply, plain: "to use an idea in a new situation" }
   - { id: case, term: case, plain: "a small story about a situation to think through" }
@@ -73,7 +73,7 @@ steps:
       - type: safety
         title: If someone is being hurt
         text: |
-          If a child is being hurt or feels unsafe, tell a trusted adult straight away. Kindness does not mean you must handle it alone.
+          If a child is being hurt or feels unsafe, tell a trusted adult straight away. Kindness does not mean you must handle it alone. You may step away and say no.
 
   - id: try
     title: Sort the choices
@@ -93,7 +93,7 @@ steps:
           - { id: i1, text: "Holding the door for someone carrying a big box.", category: mercy, feedback: "It meets a need with care." }
           - { id: i2, text: "Laughing when a friend gets a sum wrong.", category: not, feedback: "Laughing at a slip hurts. A kind word helps." }
           - { id: i3, text: "Waiting while a slow walker catches up.", category: mercy, feedback: "Waiting gives the person room." }
-          - { id: i4, text: "Keeping the only spare pencil hidden.", category: not, feedback: "Someone else still has no pencil." }
+          - { id: i4, text: "Hiding the class spare pencils from a pupil who has none.", category: not, feedback: "Those pencils are there for anyone who needs one." }
         hint: Ask whether the choice helps the other person or leaves them alone.
       - type: choice
         id: claim
@@ -115,21 +115,21 @@ steps:
         evidence: independent
         prompt: "A visitor looks lost in the school hall. Which choice applies mercy well?"
         options:
-          - { id: help, text: "Kindly offer to take them to a teacher.", correct: true, feedback: "Yes. It helps and keeps you safe with a grown-up." }
+          - { id: help, text: "Stay where grown-ups can see you, and tell a teacher.", correct: true, feedback: "Yes. It helps, and a grown-up takes over." }
           - { id: walk, text: "Walk past quickly, since it is not your job.", feedback: "Mercy notices. A teacher can help even if you are busy." }
           - { id: laugh, text: "Point and laugh that they are lost.", feedback: "That would hurt. Think about how they feel." }
         reason:
           prompt: How does your choice use the report?
           options:
             - { id: idea, text: "It takes the idea of mercy into a new place.", correct: true, feedback: "Yes. That is what applying means." }
-            - { id: said, text: "The report tells us to walk visitors to a teacher.", feedback: "The report says nothing about visitors." }
+            - { id: said, text: "The report tells us to fetch teachers for visitors.", feedback: "The report says nothing about visitors." }
             - { id: win, text: "It makes you look good.", feedback: "Looking good is not what the report speaks about." }
         unsure: What is the visitor's trouble?
         hint: Find the person who needs something, then think of a safe help.
         retry:
           prompt: "A new one. A child in a wheelchair cannot reach a book on a high shelf. What applies mercy?"
           options:
-            - { id: ask, text: "Ask which book, and get it or a grown-up.", correct: true, feedback: "Yes. It asks first and then helps." }
+            - { id: ask, text: "Ask which book, then ask a grown-up to reach it.", correct: true, feedback: "Yes. It asks first and then helps." }
             - { id: take, text: "Choose a book for them without asking.", feedback: "They know which book they want. Ask first." }
             - { id: leave, text: "Leave them to manage alone.", feedback: "Help offered kindly is a way to show mercy." }
 

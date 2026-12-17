@@ -9,10 +9,7 @@ outcome:
   can: follow three steps to find a report by its number
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: index
   term: index
@@ -54,11 +51,11 @@ steps:
   blocks:
   - type: text
     text: |
-      To find a report, follow three steps. First, choose the collection. Second, use an *index* to see which part holds the number. Third, find the number and check the narrator.
+      To find a report, follow three steps. First, choose the collection. Second, use an *index* to see which part holds the number. Third, find the number. Check the narrator and what the report is about.
 
       The small index below was made for this lesson. A real index is much longer.
   - type: text
-    text: An index saves you from turning every page. It is a list that points to the right place. You look for your number in the list. Then you go to that part of the collection. Checking the narrator tells you that you have arrived.
+    text: An index saves you from turning every page. It is a list that points to the right place. You look for your number in the list. Then you go to that part of the collection. Then check the narrator and the subject. The narrator alone is not enough, because one person narrated many reports.
   - type: gloss
     term: index
   - type: figure
@@ -96,7 +93,7 @@ steps:
     - id: o2
       text: Use the index to find the part that holds number 5997.
     - id: o3
-      text: Find number 5997 and check the narrator.
+      text: Find number 5997. Check the narrator and subject.
     orders:
     - - o1
       - o2
@@ -161,7 +158,7 @@ steps:
 recall:
 - id: hd-g05.u2.l6.r1
   q: Name the three steps to find a report.
-  a: Choose the collection, use an index, then find the number and check the narrator.
+  a: Choose the collection, use an index, then find the number. Check the narrator and subject.
 - id: hd-g05.u2.l6.r2
   q: Who narrated report 5997?
   a: Abu Hurayrah.

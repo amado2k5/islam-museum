@@ -13,7 +13,8 @@ likely_error: Promising what you cannot do.
 repair: Promise only what you can, and tell the truth when something changes.
 summary_points:
 - A promise says what you will do. A wish says what you hope for.
-- Reports 2296 and 2683 in Sahih al-Bukhari tell how Abu Bakr gave Jabir what Prophet Muhammad had promised.
+- Reports 2296 and 2683 in Sahih al-Bukhari tell how Abu Bakr gave Jabir promised money after it arrived.
+- Never keep a promise that could hurt someone. Tell a grown-up you trust.
 - Jabir narrates the report and is also the one who was promised.
 - When there is a delay, tell early, say what is true and offer a time you can keep.
 key_visual: hd-g05-u6-unit-map
@@ -32,7 +33,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: Three notes are on the desk. They are about a reading morning in a made-up hall.
+      text: Four notes are on the desk. They are about a reading morning in a made-up hall.
     - type: inspect
       id: file
       prompt: Open each note and read it slowly.
@@ -40,6 +41,7 @@ investigation:
       - {id: ask, label: The first note, reveal: The leader asks who can set out chairs before nine.}
       - {id: say, label: The second note, reveal: Idris writes that he will set out ten chairs before nine.}
       - {id: time, label: The third note, reveal: Idris writes that his bus is late. He will arrive just after nine.}
+      - {id: done, label: 'The fourth note, written later', reveal: 'Later, Lina writes that she and a grown-up set out all ten chairs before nine.'}
   - id: sort
     title: Find the promise
     minutes: 7
@@ -61,7 +63,7 @@ investigation:
     - type: choice
       id: message
       evidence: guided
-      prompt: Which message should Idris send now?
+      prompt: His bus is late and Lina has not helped yet. Which message should Idris send?
       options:
       - id: 'true'
         text: My bus is late. I will be there after nine. Can someone start the chairs?
@@ -69,7 +71,7 @@ investigation:
         feedback: Yes. It is early, true and clear.
       - id: fine
         text: All is well. The chairs will be ready before nine.
-        feedback: He cannot know that, and it is not true.
+        feedback: Idris does not know that yet. He should tell about the delay and ask for help.
       - id: none
         text: Send nothing, and set out the chairs when he arrives.
         feedback: The leader would not know to ask for help.
@@ -82,7 +84,7 @@ investigation:
     - type: teachback
       id: strip
       prompt: Draw a strip of four boxes, without people, showing how the promise is kept. Say each box aloud.
-      model: 'One: Idris says he will set out ten chairs. Two: his bus is late. Three: he sends a true message early. Four: the ten chairs are set out in the hall.'
+      model: 'One: Idris says he will set out ten chairs. Two: his bus is late. Three: he sends a true message early. Four: later, Lina and a grown-up set out ten chairs.'
       criteria:
       - The first box shows what was promised.
       - One box shows an honest message.
@@ -93,7 +95,7 @@ investigation:
   - It has an honest message in it.
   - It ends with the chairs set out.
   - I drew objects and words, not people.
-  paper: Copy the three notes onto slips of paper. Put them in order. Draw four boxes and fill them in from left to right.
+  paper: Copy the four notes onto slips of paper. Put them in order. Draw four boxes and fill them in from left to right.
 checks:
   a:
     id: hd-g05.u6.ca
@@ -117,7 +119,7 @@ checks:
         text: Nobody, because the money never came.
         feedback: The report says the money did come.
       unsure: Think of who made the call.
-      hint: It was the person who announced it.
+      hint: Read the report again and follow who does what.
     - id: hd-g05.u6.ca.2
       goal: hd-g05.u6.o21
       kind: meaning
@@ -156,13 +158,13 @@ checks:
         text: Al-Bukhari.
         feedback: He collected it into his book. He is not the narrator in the report.
       unsure: Who tells the story of going to ask?
-      hint: The narrator here was also promised money.
+      hint: Look for the name of the person who tells it.
     - id: hd-g05.u6.ca.4
       goal: hd-g05.u6.o24
       kind: apply
       rationale: An honest message in a new case.
       type: choice
-      prompt: You said you would bring glue today, but your tube is empty. What is a good message?
+      prompt: You said you would bring glue today, but your tube is empty. You can buy more tonight. What is a good message?
       options:
       - id: 'true'
         text: My glue has run out. I can bring some tomorrow. Is that all right?
@@ -216,8 +218,8 @@ checks:
       - id: ask
         text: A question about what someone else will do.
         feedback: Asking is not giving your word.
-      unsure: Compare the words I will and I hope.
-      hint: It begins with I will.
+      unsure: Think about hoping and about doing.
+      hint: Think about who has to do something.
     - id: hd-g05.u6.cb.2
       goal: hd-g05.u6.o24
       kind: meaning
@@ -278,7 +280,7 @@ checks:
       kind: apply
       rationale: Transfer aimed at promising what you cannot do.
       type: choice
-      prompt: Nour has one free evening. Three friends each ask for help that same evening. What should Nour say?
+      prompt: Nour has one free evening. Three friends each ask for help that would take the whole evening. What should Nour say?
       options:
       - id: one
         text: I can help one of you this evening. Can another day work for the others?
@@ -293,4 +295,4 @@ checks:
       unsure: What can one person really do in one evening?
       hint: Promise only what you can.
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

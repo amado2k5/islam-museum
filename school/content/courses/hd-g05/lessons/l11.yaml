@@ -9,17 +9,14 @@ outcome:
   can: say a plain fact about Aishah and name her as a narrator
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: narrator
   term: narrator
   plain: the person named as passing a report on to others
 - id: companion
   term: Companion
-  plain: a person who met Prophet Muhammad and believed in him
+  plain: a person who met Prophet Muhammad, believed in him and stayed a Muslim
 sources:
 - h:bukhari-5998
 - w:museum-records
@@ -145,8 +142,8 @@ steps:
       text: Aishah always wore bright clothes while teaching.
       feedback: The lesson gives no facts about her looks or clothes.
     - id: book
-      text: Aishah was the man who collected the reports.
-      feedback: This mixes her up with a collector.
+      text: Aishah put her reports into Sahih al-Bukhari as its collector.
+      feedback: She was a narrator. The collector of that book is al-Bukhari.
     unsure: Which label could you defend with the lesson?
     hint: Watch for looks, and for a change of role.
     reason:

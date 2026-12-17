@@ -4,7 +4,7 @@ cards:
     title: How to find a report
     minutes: 2
     idea: |
-      A *report*, or *hadith*, tells what Prophet Muhammad said or did. Scholars wrote reports into books. A reference names the book and a number.
+      A *report*, or *hadith*, tells what Prophet Muhammad said, did or approved. Scholars wrote reports into books. A reference names the book and a number.
     question:
       id: reference
       prompt: "Which tells you where a report is?"
@@ -21,7 +21,7 @@ cards:
     title: Speaker, narrator, collector
     minutes: 2
     idea: |
-      The *speaker* said the words. The *narrator* told others what they heard. The *collector* put reports in a book. They are different jobs.
+      The *speaker* is the person whose words or actions are told. The *narrator* told others what they heard or saw. The *collector* put reports in a book. They are different jobs, and one person can sometimes do two. Our cards name one Companion as narrator. Others passed reports on too.
     question:
       id: roles
       prompt: "Who wrote a report down in a book called a collection?"
@@ -41,15 +41,15 @@ cards:
       To *paraphrase* is to say something in your own words. Keep every main part. Add nothing new. Do not use quotation marks, because the words are yours.
     question:
       id: own-words
-      prompt: "Which is a fair paraphrase of a report that says mercy is shown to the merciful?"
+      prompt: "A report says a person who shows no mercy will not be shown mercy. Which is a fair paraphrase?"
       options:
-        - { id: right, text: "People who show mercy are shown mercy.", correct: true, feedback: "Yes. It keeps the main point and adds nothing." }
-        - { id: add, text: "People who show mercy get presents.", feedback: "Presents are not in the report. That adds something new." }
-        - { id: cut, text: "People should be quiet.", feedback: "Mercy is missing, so the main point is lost." }
+        - { id: right, text: "Someone who gives no mercy will not receive it.", correct: true, feedback: "Yes. It keeps both parts and adds nothing." }
+        - { id: add, text: "Someone who gives no mercy gets no presents.", feedback: "Presents are not in the report. That adds something new." }
+        - { id: cut, text: "People should be quiet.", feedback: "Mercy is missing, so both parts are lost." }
       unsure: "Check for the main words and for new ideas."
-      hint: "Keep mercy. Add nothing."
+      hint: "Check each part of the report, then look for extras."
     example: |
-      A report about mercy can be said as: Be merciful, so that mercy is shown to you.
+      Report 6013 can be said as: Whoever is not merciful will not receive mercy. It asks us to be kind. We do not use it to judge a person. One unkind moment does not mean you are shut out of Allah's mercy. You can say sorry, make amends and ask Allah to forgive you.
     used_in: "Units 7 and 8."
   - id: hd-g05.bridge.qref
     title: How to read a Qur'an reference
@@ -62,9 +62,9 @@ cards:
       options:
         - { id: right, text: "Surah 17, ayah 34.", correct: true, feedback: "Yes. The surah comes first." }
         - { id: swap, text: "Surah 34, ayah 17.", feedback: "The surah comes first. Swapping sends you elsewhere." }
-        - { id: page, text: "Page 17, line 34.", feedback: "A reference does not use pages." }
+        - { id: page, text: "Page 17, line 34.", feedback: "A Qur'an reference names a surah and an ayah, not a page." }
       unsure: "Look at the colon. Which number comes first?"
-      hint: "The bigger part is named first."
+      hint: "The surah number comes first, then the ayah number."
     example: |
       16:91 is surah 16, ayah 91.
     used_in: "Lessons with verses."

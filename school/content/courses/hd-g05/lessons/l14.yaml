@@ -9,16 +9,14 @@ outcome:
   can: retell report 5998 truthfully and gently, without judging any family
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: mercy
   term: mercy
   plain: kind care for someone, shown in what you do
 sources:
 - h:bukhari-5998
+- q:39:53
 steps:
 - id: open
   title: Open the case
@@ -57,8 +55,12 @@ steps:
   - type: source
     ref: h:bukhari-5998
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari, number 5998, is narrated by Aishah. A desert Arab said that his people did not kiss their children. Prophet Muhammad answered that he could not put mercy back into a heart. This was a heart from which Allah had removed mercy.
+    teach: A report in Sahih al-Bukhari, number 5998, is narrated by Aishah. A desert Arab said that they did not kiss children. Prophet Muhammad answered that he could not put mercy back into a heart. This was a heart from which Allah had removed mercy.
     applies: A desert Arab means an Arab who lived out in the desert. The answer was strong. It shows that mercy matters greatly.
+  - type: source
+    ref: q:39:53
+    teach: In plain words, this verse tells people not to give up hope of Allah's mercy.
+    applies: So we do not read the report to mean that one unkind moment shuts you out. You can say sorry, make amends and ask Allah to forgive you.
   - type: gloss
     term: mercy
   - type: text
@@ -73,12 +75,12 @@ steps:
     - label: Who?
       text: A desert Arab.
     - label: What did he say?
-      text: His people did not kiss their children.
+      text: That they did not kiss children.
     - label: Check
       text: Do not add that he was cruel. The report does not use that word.
   - type: safety
     title: If home feels unsafe
-    text: Every child should be safe and cared for. If someone hurts or frightens you, tell a grown-up you trust. You do not need proof.
+    text: Nobody has to hug or kiss. You may move away. If someone hurts or frightens you, tell a grown-up you trust. You do not need proof.
 - id: try
   title: Try it together
   minutes: 3
@@ -93,7 +95,7 @@ steps:
     - id: i1
       text: A desert Arab spoke to Prophet Muhammad.
     - id: i2
-      text: He said that his people did not kiss their children.
+      text: He said that they did not kiss children.
     - id: i3
       text: Prophet Muhammad answered that he could not put mercy back into such a heart.
     orders:
@@ -114,17 +116,17 @@ steps:
     prompt: Which should Mariam say?
     options:
     - id: 'true'
-      text: A man spoke about not kissing children. Prophet Muhammad answered strongly about mercy in the heart.
+      text: A man said they did not kiss children. Prophet Muhammad said he could not put back mercy Allah had removed.
       correct: true
-      feedback: Yes. It is true, short and blames no one listening.
-    - id: blame
-      text: If your family does not kiss you, they have no mercy.
-      feedback: The report does not say this about your family. No one should be judged so.
+      feedback: Yes. It keeps the man's words and the answer, and blames no listener.
+    - id: swap
+      text: Aishah said she did not kiss children, and Prophet Muhammad agreed with her.
+      feedback: Aishah tells the report. A desert Arab spoke the words about kissing.
     - id: soft
       text: Prophet Muhammad said mercy does not matter much.
       feedback: This changes the answer. The report shows that mercy matters.
     unsure: Choose words that are true and that fit any home.
-    hint: One choice judges families. One changes the answer.
+    hint: Check who said what, and what the answer was.
     reason:
       prompt: Why is that the best way?
       options:
@@ -133,11 +135,11 @@ steps:
         correct: true
         feedback: Right. Truth and gentleness can go together.
       - id: hide
-        text: It hides the strong answer so nobody hears it.
-        feedback: The answer is still there. It is told with care.
+        text: It leaves out the answer, so it is shorter.
+        feedback: The answer is an important part. It stays in.
       - id: guess
-        text: It lets us guess which homes lack mercy.
-        feedback: We cannot see into hearts, and we should not guess.
+        text: It adds what the man did later.
+        feedback: The report does not say what he did later.
     retry:
       prompt: A pupil says, "Hugging is the only mercy." What is a careful reply?
       options:
@@ -146,8 +148,8 @@ steps:
         correct: true
         feedback: Yes. The report does not name one only way.
       - id: 'yes'
-        text: Yes, anyone who does not hug is unkind.
-        feedback: That judges people. The report does not say it.
+        text: The report says hugging is the one way to care.
+        feedback: The report speaks of kissing and mercy. It gives no such rule.
       - id: 'no'
         text: Mercy is only a feeling that nobody can see.
         feedback: Mercy can be seen in what a person does.
@@ -163,7 +165,7 @@ recall:
   a: Aishah.
 - id: hd-g05.u4.l14.r2
   q: What did the desert Arab say?
-  a: His people did not kiss their children.
+  a: That they did not kiss children.
 paper:
   title: Without a screen
   text: Draw a large heart shape on paper. Inside it, write three kind actions that a made-up person could do.

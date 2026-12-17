@@ -9,10 +9,7 @@ outcome:
   can: tell the collector of a book apart from the person whose words or actions a report tells
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: collector
   term: collector
@@ -62,7 +59,7 @@ steps:
 
       He travelled far to hear reports from many teachers. Then he gathered reports into Sahih al-Bukhari. Gathering them took him about sixteen years.
   - type: text
-    text: A report is like a message that has been passed along. The collector writes it into his work. The narrator is named as telling it. The words and actions belong to someone else. Keeping these apart is fair to each person. It also helps a reader check the card.
+    text: A report is like a message that has been passed along. The collector writes it into his work. Many people passed it on. Our cards name one narrator, a Companion. The words and actions belong to someone else. Keeping these apart is fair to each person. It also helps a reader check the card.
   - type: gloss
     term: collector
   - type: gloss
@@ -77,7 +74,7 @@ steps:
   - type: more
     title: From the museum records
     source: w:museum-records
-    text: The records say al-Bukhari travelled from Khurasan to Egypt. He said he had heard reports from more than a thousand teachers. They give his birth as 194 after the Hijrah.
+    text: The records say al-Bukhari travelled from Khurasan to Egypt. He said he had heard reports from more than a thousand teachers. They give his birth as 194 after the Hijrah, which is about 810. Hijrah years count from Prophet Muhammad's move to Madinah.
   - type: example
     title: A worked example
     setup: A card says, "Sahih al-Bukhari, narrated by Jarir ibn Abdullah."

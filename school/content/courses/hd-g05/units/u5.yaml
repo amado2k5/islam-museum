@@ -12,7 +12,7 @@ lessons:
 likely_error: Leaving others out of a kind wish.
 repair: Mercy is wide. A kind wish can have room for other people as well as yourself.
 summary_points:
-- 'Report 6010: Prophet Muhammad told a man he had narrowed something very wide, meaning Allah''s mercy.'
+- 'Report 6010: a man prayed for mercy for himself and Prophet Muhammad only. After the prayer, Prophet Muhammad said he had narrowed Allah''s very wide mercy.'
 - 'Report 6000: mercy was made in one hundred parts. One part came to the earth.'
 - A generous wish has room for other people.
 - Verse 90 of surah 16 names justice and kindness together.
@@ -38,7 +38,7 @@ investigation:
       prompt: Open each card. Who might the draft leave out?
       clues:
       - {id: new, label: The new pupil, reveal: The new pupil sits at the back and knows nobody yet.}
-      - {id: chair, label: The pupil with a wheelchair, reveal: 'This pupil sits beside the door, not in the front row.'}
+      - {id: chair, label: The pupil with a wheelchair, reveal: 'This pupil chose a seat with friends near the door, not in the front row.'}
       - {id: helper, label: The Friday helper, reveal: 'The helper is not a pupil, but spends Fridays with the class.'}
   - id: widen
     title: Widen the draft
@@ -104,8 +104,8 @@ checks:
       - id: all
         text: All of the hundred parts.
         feedback: The report says most were kept with Allah.
-      unsure: Think of the one coloured square.
-      hint: There were ninety-nine of one kind and only a few of the other.
+      unsure: Think about what the report says came to the earth.
+      hint: Read what the report says happens to the hundred parts.
     - id: hd-g05.u5.ca.2
       goal: hd-g05.u5.o17
       kind: meaning
@@ -284,4 +284,4 @@ checks:
       unsure: Which tables are not in the wish?
       hint: Make room for the whole class.
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

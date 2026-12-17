@@ -9,7 +9,7 @@ outcome:
   can: say what a report teaches without stretching it
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
   - { id: teaching, term: teaching, plain: "the main thing a report wants us to learn" }
   - { id: stretch, term: stretch, plain: "to make something say more than it does" }
@@ -52,6 +52,12 @@ steps:
           A report often has a moment and a *teaching*. The moment is what happened. The teaching is what was said about it.
 
           Say both, in that order. Do not *stretch* the teaching into a rule about every family.
+
+          A short summary may pick one part. A full retelling keeps every part.
+      - type: safety
+        title: A kind reminder
+        text: |
+          This report asks us to be kind. It is not for judging a family. You may say no to a kiss or a hug.
       - type: gloss
         term: teaching
       - type: gloss
@@ -66,7 +72,7 @@ steps:
         setup: "Kareem tells his friend about report 5997."
         moves:
           - { label: Who and where, text: "Abu Hurayrah narrated it, in Sahih al-Bukhari 5997." }
-          - { label: What happened, text: "A man said he had never kissed his children." }
+          - { label: What happened, text: "Prophet Muhammad kissed al-Hasan ibn Ali. A man said he had never kissed his ten children." }
           - { label: The teaching, text: "Prophet Muhammad said that whoever shows no mercy is shown none." }
 
   - id: try
@@ -85,16 +91,16 @@ steps:
           - { id: stretch, label: Stretched }
         items:
           - { id: i1, text: "The report links showing mercy with being shown mercy.", category: careful, feedback: "That is what the report says." }
-          - { id: i2, text: "Every parent must kiss every child each day.", category: stretch, feedback: "The report gives no daily rule." }
+          - { id: i2, text: "The report sets a time each day for kissing.", category: stretch, feedback: "The report gives no daily rule." }
           - { id: i3, text: "A man said he had never kissed his ten children.", category: careful, feedback: "This is part of the moment." }
-          - { id: i4, text: "People who do not kiss are not kind at all.", category: stretch, feedback: "The report does not judge all people that way." }
+          - { id: i4, text: "The report is about every kind of hug.", category: stretch, feedback: "Hugs are not named. Every kind goes too far." }
         hint: Look for words like every, all and always. Then check the report.
       - type: choice
         id: best
         evidence: guided
         prompt: Which answer is the best one for a friend?
         options:
-          - { id: both, text: "A man said he never kissed his children. Prophet Muhammad linked showing mercy with receiving it.", correct: true, feedback: "Yes. It gives the moment and then the teaching." }
+          - { id: both, text: "Prophet Muhammad kissed al-Hasan. A man said he never kissed his ten children. Prophet Muhammad said whoever shows no mercy is shown none.", correct: true, feedback: "Yes. It gives the moment and then the teaching." }
           - { id: only, text: "It is about a man.", feedback: "Too thin. The teaching has gone." }
           - { id: rule, text: "It says families must always be the same.", feedback: "The report says nothing like that." }
         unsure: Which answer has a moment and a teaching?

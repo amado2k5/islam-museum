@@ -9,7 +9,7 @@ outcome:
   can: paraphrase a short report and keep every part of it
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
   - { id: paraphrase, term: paraphrase, plain: "to say the meaning of something in your own words" }
   - { id: part, term: part, plain: "one piece of the meaning that the whole needs" }
@@ -55,6 +55,10 @@ steps:
           This short report has two parts. One part is about the person who does not show mercy. The other part is about what that person does not receive.
       - type: gloss
         term: part
+      - type: safety
+        title: A kind reminder
+        text: |
+          This report asks us to be kind. We do not use it to judge a person. If someone hurts you, it is not your fault. Tell a grown-up you trust.
       - type: text
         text: |
           Why keep both parts? A friend who hears only one part may think the report says something else. A paraphrase can be short, but it cannot lose a part.
@@ -93,7 +97,7 @@ steps:
         evidence: guided
         prompt: "Lina writes: people should be merciful. What is missing from her paraphrase?"
         options:
-          - { id: result, text: "What the report says happens to a person without mercy.", correct: true, feedback: "Yes. Her sentence drops the second part of the report." }
+          - { id: result, text: "Both parts: not showing mercy, and not being shown it.", correct: true, feedback: "Yes. Her line is advice. It drops both parts of the report." }
           - { id: name, text: "The names of all her classmates.", feedback: "The report names no classmates. Look at the two parts again." }
           - { id: nothing, text: "Nothing, because her sentence is about mercy.", feedback: "Being on the same topic is not enough. A paraphrase keeps the same meaning." }
         unsure: Compare her sentence with the two boxes in the diagram.
@@ -110,7 +114,7 @@ steps:
         options:
           - { id: both, text: "When the ball is not brought back, the group after you misses their game.", correct: true, feedback: "Yes. It keeps the action and what follows from it." }
           - { id: ball, text: "The ball is important to the class.", feedback: "This drops the action and what happens next." }
-          - { id: half, text: "Someone might forget to return the ball.", feedback: "This keeps the first part only. The next group has gone missing." }
+          - { id: half, text: "Someone does not return the ball.", feedback: "This keeps the first part only. The next group has gone missing." }
         reason:
           prompt: Why is your choice a good paraphrase?
           options:

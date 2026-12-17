@@ -44,7 +44,7 @@ chapters:
       - who: learner
         text: "And if she does not know?"
       - who: guide
-        text: "Then you can keep it as something she said, and check before you pass it on as a report."
+        text: "Then you can keep it as something she said, and check before you pass it on as a report. A grown-up you trust can help you look."
       - who: learner
         text: "Why does a number matter so much?"
       - who: guide
@@ -62,7 +62,7 @@ chapters:
     lessons: [hd-g05.u3.l9, hd-g05.u3.l12]
     lines:
       - who: guide
-        text: "A report has people behind it. The speaker said the words. A narrator told others. A collector put reports into a book."
+        text: "A report has people behind it. The speaker is the person whose words or actions are told. A narrator told others. A collector put reports into a book."
       - who: learner
         text: "Is Al-Bukhari the speaker?"
       - who: guide
@@ -70,7 +70,7 @@ chapters:
       - who: learner
         text: "So three jobs, three people."
       - who: guide
-        text: "Yes. Saying which is which helps you be fair to the words."
+        text: "In these examples, yes. The jobs differ, but one person may have more than one."
       - who: learner
         text: "What does a narrator do, exactly?"
       - who: guide
@@ -78,7 +78,7 @@ chapters:
       - who: learner
         text: "Can a narrator and a collector be the same person?"
       - who: guide
-        text: "They are different jobs in our lessons. The narrator tells. The collector gathers. Ask who did which."
+        text: "Yes, sometimes. Our cards name one Companion as narrator. Others also passed the report on."
   - id: hd-g05.podcast.c3
     start: "2:15"
     title: "Mercy"
@@ -86,17 +86,17 @@ chapters:
     lessons: [hd-g05.u4.l13, hd-g05.u5.l19]
     lines:
       - who: guide
-        text: "One report tells of a man who had never kissed his children. Prophet Muhammad said that whoever shows no mercy is shown none."
+        text: "Sahih al-Bukhari 5997 tells how Prophet Muhammad kissed al-Hasan ibn Ali. A man said he had never kissed his ten children. Prophet Muhammad said that whoever shows no mercy is shown none."
       - who: learner
         text: "Does that mean everyone must kiss?"
       - who: guide
-        text: "The lesson says families show care in many ways. The point is mercy, which is kindness with care."
+        text: "The lesson says families show care in many ways, and you may say no to a hug. The report asks us to be kind. It is not for judging a person. If someone hurts you, it is not your fault, so tell a grown-up you trust."
       - who: learner
         text: "What about mercy for other people?"
       - who: guide
-        text: "Another report tells of a man who asked mercy for only two people. He was told he had narrowed something very wide. So a kind wish can include others too."
+        text: "Report 6010 tells of a man who prayed for mercy for only himself and Prophet Muhammad. After the prayer, he was told he had narrowed something very wide, Allah's mercy. Wishing a friend well is fine. A kind wish need not shut others out."
       - who: guide
-        text: "A report also says Allah made mercy in one hundred parts and sent one part to the earth. By that part, creatures show mercy to each other."
+        text: "Report 6000 also says Allah made mercy in one hundred parts and sent one part to the earth. By that part, creatures show mercy to each other. We do not try to measure Allah's mercy. The report shows that it is very great."
       - who: learner
         text: "Even animals?"
       - who: guide
@@ -112,11 +112,11 @@ chapters:
     lessons: [hd-g05.u6.l21, hd-g05.u6.l22]
     lines:
       - who: guide
-        text: "A verse tells believers to keep the covenant. A promise says what you will do."
+        text: "Verse 34 of surah 17 says to keep the covenant. A covenant is a serious agreement. A promise says what you will do. Never keep a promise that would hurt someone, and never keep harm secret."
       - who: learner
         text: "A report says Abu Bakr kept a promise for Prophet Muhammad."
       - who: guide
-        text: "Yes. Jabir said he had been promised money, and Abu Bakr gave it to him. A promise was remembered and kept."
+        text: "Yes. In report 2296, Prophet Muhammad promised Jabir money if it came from Bahrain. Prophet Muhammad died before the money came. Later Abu Bakr asked those promised or owed to come. Jabir came and received it. Report 2683 also tells of it."
       - who: learner
         text: "What if I cannot keep my promise in time?"
       - who: guide
@@ -152,11 +152,11 @@ chapters:
       - who: guide
         text: "Pause now. Choose one report, find it and say it your way. Thank you for listening."
       - who: guide
-        text: "Try it. The report says that whoever shows no mercy is shown none. Say it your way."
+        text: "Try it. Report 6013 says that whoever shows no mercy is shown none. Say it your way."
       - who: learner
-        text: "If you are kind to others, kindness comes to you."
+        text: "If you are kind, people will always be kind back."
       - who: guide
-        text: "Keep the word mercy, or a word very close to it, and check nothing new slipped in."
+        text: "Check it. The report says what happens without mercy. It does not promise that people will be kind back."
       - who: learner
         text: "Whoever is not merciful does not receive mercy."
       - who: guide
@@ -171,7 +171,7 @@ prohibited:
   - "No Qur'an recitation by a machine voice."
   - "No voice speaks as a prophet or a Companion."
   - "No music."
-sources: ["q:17:34", "h:bukhari-5997", "h:bukhari-6010", "h:bukhari-2296"]
+sources: ["q:17:34", "h:bukhari-5997", "h:bukhari-6000", "h:bukhari-6010", "h:bukhari-6013", "h:bukhari-2296", "h:bukhari-2683"]
 disclosure: "This script was written by AI and checked by AI. No teacher or scholar has reviewed it, and no recording exists."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: find a report by its reference, paraphrase it and use it in a new case
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
   - { id: collector, term: collector, plain: "the person who gathered reports into a book" }
   - { id: exhibit, term: exhibit, plain: "something set out for others to look at" }
@@ -48,7 +48,7 @@ steps:
       - type: source
         ref: "h:bukhari-2296"
         teach: |
-          Jabir ibn Abdullah narrated this in Sahih al-Bukhari, number 2296. Prophet Muhammad had promised Jabir money when it came from Bahrain. It had not come while Prophet Muhammad was alive. Later, Abu Bakr asked anyone with a promise to come, and gave Jabir what was promised.
+          Jabir ibn Abdullah narrated this in Sahih al-Bukhari, number 2296. Prophet Muhammad promised Jabir money if it came from Bahrain. Prophet Muhammad died before it came. Later, Abu Bakr asked anyone promised or owed by him to come. Jabir came, and Abu Bakr gave him the money.
       - type: source
         ref: "h:bukhari-6010"
         teach: |
@@ -60,6 +60,8 @@ steps:
         term: collector
       - type: text
         text: |
+          The report does not ask you to keep another person's promise. Our use is about your own.
+
           One report is about a promise that was kept. The other is about mercy that should not be made narrow. Both can be found again by their numbers.
       - type: figure
         asset: hd-g05-u8-four-jobs
@@ -67,8 +69,8 @@ steps:
         title: A worked example
         setup: "Amal does the whole task with report 2296."
         moves:
-          - { label: Find, text: "Sahih al-Bukhari, number 2296, narrated by Jabir." }
-          - { label: Say, text: "A promise made by Prophet Muhammad was kept later by Abu Bakr." }
+          - { label: Find, text: "Sahih al-Bukhari, number 2296, collected by al-Bukhari and narrated by Jabir." }
+          - { label: Say, text: "In short: Jabir was promised money if it came from Bahrain. Abu Bakr gave it later." }
           - { label: Use, text: "I said I would lend a book, so I remember and do it." }
 
   - id: try
@@ -87,8 +89,8 @@ steps:
           - { id: say, label: Says it }
           - { id: use, label: Uses it }
         items:
-          - { id: i1, text: "Sahih al-Bukhari, number 6010.", category: find, feedback: "This is the reference." }
-          - { id: i2, text: "A man asked mercy for two only, and was told it was too narrow.", category: say, feedback: "This is a paraphrase of the report." }
+          - { id: i1, text: "Sahih al-Bukhari, number 6010, collected by al-Bukhari.", category: find, feedback: "This is the reference." }
+          - { id: i2, text: "A man prayed for mercy for himself and Prophet Muhammad only, and nobody else. After the prayer, Prophet Muhammad told him he had narrowed something very wide: Allah's mercy.", category: say, feedback: "This is a paraphrase of the report." }
           - { id: i3, text: "I hope good things for the whole class, not just my friend.", category: use, feedback: "This puts the idea into a new case." }
           - { id: i4, text: "Narrated by Abu Hurayrah.", category: find, feedback: "The narrator helps you confirm you found it." }
         hint: Ask whether the line points, retells or acts.
@@ -113,7 +115,7 @@ steps:
         prompt: "A card says: Sahih al-Bukhari, number 6010, narrated by Abu Hurayrah. Which new case uses it well?"
         options:
           - { id: wide, text: "Hoping every team does well, not only your own.", correct: true, feedback: "Yes. The report is about mercy that should not be made narrow." }
-          - { id: mine, text: "Hoping only your best friend does well.", feedback: "That makes a kind wish narrow." }
+          - { id: mine, text: "Hoping your best friend does well and nobody else.", feedback: "Wishing a friend well is fine. Shutting others out is narrow." }
           - { id: coin, text: "Counting coins before you give them out.", feedback: "That fits a promise case better than this one." }
         reason:
           prompt: Why does it fit?
@@ -137,4 +139,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make one exhibit card. Write the collection, number and narrator of report 6010. Add your own words for it. At the bottom, draw one new case where you use it.
+    Make one exhibit card. Write the collection, number, narrator and collector of report 6010. Add your own words for it. At the bottom, draw one new case where you use it.

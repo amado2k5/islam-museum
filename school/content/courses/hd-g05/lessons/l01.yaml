@@ -9,10 +9,7 @@ outcome:
   can: tell a report about Prophet Muhammad from a verse of the Qur'an
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: hadith
   term: hadith
@@ -22,6 +19,7 @@ terms:
   plain: one numbered part of the Qur'an
 sources:
 - q:33:21
+- h:bukhari-2363-g04
 - h:bukhari-6013
 steps:
 - id: open
@@ -35,6 +33,17 @@ steps:
       She wonders, are these the same kind of writing?
   - type: figure
     asset: hd-g05-pic-shelf
+  - type: more
+    title: 'Before you start: three reminders'
+    source: h:bukhari-2363-g04
+    text: |-
+      The Sunnah means the way of Prophet Muhammad. A report is one telling that helps us learn about it.
+
+      Honesty means saying what is true. Suppose Omar spills water and says, "I did it." That is our own example.
+
+      A report tells of a thirsty man who gave a thirsty dog water, and Allah forgave him. It teaches care for animals. It is Sahih al-Bukhari, number 2363.
+
+      If these feel new, ask a grown-up you trust to read them with you.
   - type: choice
     id: predict
     evidence: predict
@@ -63,16 +72,18 @@ steps:
       A *hadith* is different. It is a report about something Prophet Muhammad said, did or accepted. People passed reports on, and scholars gathered them into written collections.
   - type: text
     text: Both cards can be read with care. They are not named in the same way. A verse is found by its surah and verse number. A report is found by its collection and number.
+  - type: text
+    text: The next verse uses old English. In plain words, Allah's messenger is a good example. That is for people who hope in Allah and the Last Day.
   - type: source
     ref: q:33:21
     teach_heading: What this verse says
-    teach: This verse says there is a good example in the messenger of Allah. It is for those who hope for Allah and the Last Day.
+    teach: The messenger here is Prophet Muhammad. The verse also speaks of remembering Allah much.
     applies: So Muslims care about reports of what Prophet Muhammad did. The verse itself is part of the Qur'an, not a hadith.
   - type: source
     ref: h:bukhari-6013
     teach_heading: A report in a collection
     teach: This report is in Sahih al-Bukhari, number 6013. Jarir ibn Abdullah narrated it. It says that whoever does not show mercy will not be shown mercy.
-    applies: Mercy means caring and being kind. This card tells us a collection and a number.
+    applies: Mercy means caring and being kind. These words ask us to be kind, and we do not use them to judge a person. This card tells us a collection and a number.
   - type: gloss
     term: hadith
   - type: gloss

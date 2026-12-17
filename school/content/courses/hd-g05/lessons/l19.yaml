@@ -9,7 +9,7 @@ outcome:
   can: choose a generous wish and link it to a report and a verse
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - {id: generous, term: generous, plain: glad to give or share widely}
 - {id: wish, term: wish, plain: a hope that something good will happen}
@@ -49,9 +49,11 @@ steps:
   - type: source
     ref: h:bukhari-6010
     teach: A report in Sahih al-Bukhari (number 6010), narrated by Abu Hurayrah, tells of a man. He prayed for two people only. After the prayer, Prophet Muhammad told him he had narrowed something very wide.
+  - type: text
+    text: The next verse uses old words. In plain words, Allah sent Prophet Muhammad as a mercy to all the worlds.
   - type: source
     ref: q:21:107
-    teach: In this verse, Allah speaks to Prophet Muhammad. It says that Allah sent him only as a mercy for the peoples.
+    teach: In this verse, Allah says He sent Prophet Muhammad as nothing but a mercy. The old words the peoples mean all the worlds.
     applies: The verse is about why Prophet Muhammad was sent. We notice one thing here. It speaks of mercy for peoples, many and not just a few.
   - type: gloss
     term: wish
@@ -78,7 +80,7 @@ steps:
     text: |-
       Think about Yusra and her cards. She can name one person, or she can write words that reach the whole class.
 
-      A card to one friend is not wrong. A wish for a whole group is different, because it should not shut anyone out. Before she writes, Yusra can ask who will read it.
+      A card to one friend is not wrong. The man in the report asked that nobody else get mercy. Before she writes, Yusra can ask who will read it.
 - id: try
   title: Widen the wish
   minutes: 2

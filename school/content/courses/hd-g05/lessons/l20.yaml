@@ -9,7 +9,7 @@ outcome:
   can: solve a made-up case with a choice that is both kind and fair
 minutes: 10
 updated: '2026-12-16'
-review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - {id: justice, term: justice, plain: 'being fair, so that each person gets what is right'}
 - {id: kindness, term: kindness, plain: doing good to someone with care}
@@ -48,7 +48,7 @@ steps:
   blocks:
   - type: source
     ref: q:16:90
-    teach: This verse says that Allah commands justice and kindness. It also speaks of giving to family, and of things Allah forbids. Our lesson looks at justice and kindness.
+    teach: This verse says Allah commands fairness, doing good and giving to family. He forbids shameful acts, wrong acts and treating people badly. Our lesson looks at fairness and kindness.
     applies: The verse names the two together. It does not tell us how to share paints. That part is our own careful thinking.
   - type: source
     ref: h:bukhari-6013
@@ -71,11 +71,11 @@ steps:
     - label: Fair question
       text: Has each one had a turn? No, only one has.
     - label: Kind question
-      text: Does one need help? One reads with large print and needs longer.
+      text: Does one need help? One has asked for large print and more time.
     - label: Plan
       text: Each gets a turn, and the slower reader gets enough time.
   - type: text
-    text: Think about the paints again. A fair plan gives Adam and Mina a turn each. A kind plan notices that Mina's wrist is sore and lets her take longer.
+    text: Think about the paints again. A fair plan gives Adam and Mina a turn each. A kind plan asks Mina what would help. She may want longer, or a rest.
 - id: try
   title: Test two questions
   minutes: 2
@@ -83,16 +83,18 @@ steps:
   - type: sort
     id: two
     evidence: guided
-    prompt: Which question does each step answer best?
+    prompt: What does each step show? Some show both.
     categories:
     - {id: fair, label: 'Is it fair?'}
     - {id: kind, label: 'Is it kind?'}
+    - {id: both, label: Both}
     items:
-    - {id: a, text: Each pupil gets a turn., category: fair, feedback: Turns make sure nobody is skipped.}
+    - {id: a, text: Each pupil gets a turn., category: both, feedback: 'Turns are fair. They also care, because nobody is left out.'}
+    - {id: e, text: Check how many turns each one has had., category: fair, feedback: This helps each one get a right share.}
     - {id: b, text: Ask gently whether Mina would like help., category: kind, feedback: This shows care for her.}
-    - {id: c, text: Use the same rule for both friends., category: fair, feedback: One rule for both is part of fairness.}
-    - {id: d, text: Speak softly and do not tease the slow worker., category: kind, feedback: Gentle words are a way of showing mercy.}
-    hint: One group is about shares and rules. The other is about care.
+    - {id: c, text: Give Mina more time on her turn because she asked., category: both, feedback: It cares for her and gives her a real share.}
+    - {id: d, text: Say something cheering to the slow worker., category: kind, feedback: Gentle words are a way of showing mercy.}
+    hint: Look for a share, for care, or for the two together.
 - id: transfer
   title: Try somewhere new
   minutes: 2
@@ -143,7 +145,7 @@ steps:
         text: The corner is shut to everyone, so that nobody can argue.
         feedback: Nobody gets care or a share that way.
 recall:
-- {id: hd-g05.u5.l20.r1, q: 'Which two good things does verse 90 of surah 16 name that this lesson used?', a: Justice and kindness.}
+- {id: hd-g05.u5.l20.r1, q: 'Which two things from verse 90 of surah 16 did this lesson use?', a: Fairness and kindness.}
 - {id: hd-g05.u5.l20.r2, q: 'What does report 6013 in Sahih al-Bukhari say?', a: Whoever does not show mercy will not be shown mercy.}
 paper:
   title: Without a screen

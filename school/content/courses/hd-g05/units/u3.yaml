@@ -134,7 +134,7 @@ checks:
       prompt: Abu Hurayrah was a Companion. What does Companion mean here?
       options:
       - id: met
-        text: A person who met Prophet Muhammad and believed in him.
+        text: A person who met Prophet Muhammad, believed in him and stayed a Muslim.
         correct: true
         feedback: Yes. That is what Companion means here.
       - id: travel
@@ -144,7 +144,7 @@ checks:
         text: A person who makes a book of reports.
         feedback: That is a collector.
       unsure: Think about whom a Companion knew.
-      hint: It is about a link with Prophet Muhammad.
+      hint: Think about the people you met in this unit.
     - id: hd-g05.u3.ca.3
       goal: hd-g05.u3.o11
       kind: source
@@ -183,7 +183,7 @@ checks:
         text: Prophet Muhammad
         feedback: He is the speaker of the teaching.
       unsure: Ask who made the book.
-      hint: Sahih al-Bukhari carries a name.
+      hint: Take each name and ask what job it had.
     - id: hd-g05.u3.ca.5
       goal: transfer
       kind: apply
@@ -225,7 +225,7 @@ checks:
         text: The title of the topic
         feedback: A topic says what a report is about.
       unsure: Look for words about telling.
-      hint: It is a word close to narrator.
+      hint: Think how the card told you who passed it on.
     - id: hd-g05.u3.cb.2
       goal: hd-g05.u3.o10
       kind: meaning
@@ -244,7 +244,7 @@ checks:
         text: He put them into Sahih al-Bukhari himself.
         feedback: That is the work of a collector.
       unsure: Think about what a narrator does.
-      hint: Passing on is different from making up.
+      hint: Think about the job this word names.
     - id: hd-g05.u3.cb.3
       goal: hd-g05.u3.o11
       kind: source
@@ -258,13 +258,13 @@ checks:
         correct: true
         feedback: Yes. The report names her and speaks of mercy.
       - id: born
-        text: Aishah was born on a Friday.
-        feedback: The report says nothing about her birthday.
+        text: Aishah spoke the answer about mercy.
+        feedback: The answer is from Prophet Muhammad. Aishah narrated it.
       - id: ten
-        text: Aishah had ten children.
-        feedback: No report here says that about her.
+        text: Aishah collected this report into Sahih al-Bukhari.
+        feedback: The collector of that book is al-Bukhari.
       unsure: Keep to what the report gives.
-      hint: Which choice is about the report itself?
+      hint: Check each choice against the report box.
     - id: hd-g05.u3.cb.4
       goal: hd-g05.u3.o12
       kind: apply
@@ -304,7 +304,4 @@ checks:
       unsure: Whose words were they at the start?
       hint: Keep the speaker and the passer apart.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }

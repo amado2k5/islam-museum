@@ -9,10 +9,7 @@ outcome:
   can: choose a kind act in a made-up home and give a reason from a report
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
 - id: mercy
   term: mercy
@@ -54,7 +51,7 @@ steps:
   - type: source
     ref: h:bukhari-5997
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. Prophet Muhammad kissed al-Hasan ibn Ali. When a man said he never kissed his children, Prophet Muhammad spoke about mercy.
+    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. Prophet Muhammad kissed al-Hasan ibn Ali. A man said he never kissed his children. Prophet Muhammad said whoever shows no mercy is shown none.
     applies: Use the idea of showing mercy. Homes differ, so the act may be a kind word, help or patient listening.
   - type: gloss
     term: mercy
@@ -72,7 +69,7 @@ steps:
     title: Kind does not mean unsafe
     text: Mercy never means keeping a harmful secret. If someone is hurt or unsafe, tell a grown-up you trust straight away.
   - type: text
-    text: Help only with things that are safe for you. For heavy or hot things, call a grown-up.
+    text: Never climb. For glass, wet floors, heat or heavy things, call a grown-up. Stepping away to get help is fine.
 - id: try
   title: Try it together
   minutes: 3
@@ -116,21 +113,21 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: In another made-up home, Aunt Sana is tired and the baby is asleep. Older sister Hana wants loud music.
+    text: In another made-up home, Aunt Sana is tired and the baby is asleep. Older sister Hana wants to play a loud game.
   - type: choice
-    id: music
+    id: noise
     evidence: independent
     prompt: What is a merciful choice for Hana?
     options:
     - id: quiet
-      text: Play music quietly, or later.
+      text: Play quietly, or play later.
       correct: true
       feedback: Yes. It cares for the sleeping baby and the tired aunt.
     - id: loud
-      text: Play it loudly, because she likes it.
+      text: Play it loudly, because she likes it that way.
       feedback: This forgets the others in the home.
     - id: wake
-      text: Wake the baby to ask if the music is all right.
+      text: Wake the baby to ask if the game is all right.
       feedback: A sleeping baby cannot choose. Let the baby rest.
     unsure: Who might be disturbed?
     hint: Think of the two people who are resting.
@@ -145,8 +142,8 @@ steps:
         text: She should do it only to avoid being told off.
         feedback: Mercy is care for others, not only avoiding trouble.
       - id: never
-        text: Music is never allowed in a home.
-        feedback: No report here says that.
+        text: Nobody may ever play at home.
+        feedback: No report here says that. The point is the sleeping baby.
     retry:
       prompt: A made-up cousin cannot find a shoe before going out. What is a merciful act?
       options:

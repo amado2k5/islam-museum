@@ -9,7 +9,7 @@ outcome:
   can: use a reference card to find a report by collection and number
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g05/review-log.json" }
 terms:
   - { id: reference, term: reference, plain: "the details that lead a reader to one report" }
   - { id: collection, term: collection, plain: "a book where many reports are gathered and written down" }
@@ -71,7 +71,7 @@ steps:
         setup: "Zaid uses the card to find report 6013."
         moves:
           - { label: Pick the book, text: "The card names Sahih al-Bukhari." }
-          - { label: Find the number, text: "He turns to number 6013. Numbers go up as the pages turn." }
+          - { label: Find the number, text: "He looks for number 6013. Printed books may number reports differently." }
           - { label: Confirm, text: "The narrator is Jarir ibn Abdullah, and the report is about mercy." }
 
   - id: try
@@ -104,6 +104,29 @@ steps:
           - { id: guess, text: "Cross out the narrator on his card.", feedback: "Changing the card to fit would hide the mistake." }
         unsure: What might be different about the book in his hand?
         hint: Ask what else on the card he can compare.
+
+      - type: text
+        text: |
+          A small practice shelf follows. The reports are retold in our words and are out of order. All are from Sahih al-Bukhari.
+
+          Number 6010: A man prayed for mercy for two only. He was told he had narrowed something very wide.
+
+          Number 5997: A man had never kissed his ten children. Whoever shows no mercy is shown none.
+
+          Number 2296: Jabir was promised money if it came. Abu Bakr gave it later.
+
+          Number 6013: Whoever does not show mercy will not be shown mercy.
+
+      - type: choice
+        id: shelf
+        evidence: guided
+        prompt: "Use the number 2296 on the practice shelf. What is that report about?"
+        options:
+          - { id: promise, text: "A promise of money that was kept.", correct: true, feedback: "Yes. You matched the number to its report." }
+          - { id: kiss, text: "A man who had never kissed his children.", feedback: "Look again. That is at another number." }
+          - { id: prayer, text: "A man's narrow prayer.", feedback: "Look again. That is at another number." }
+        unsure: Which line begins with the number you need?
+        hint: Read the numbers first, not the stories.
 
   - id: transfer
     title: Try somewhere new
@@ -139,4 +162,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make a card with four lines: collection, number, narrator and about. Fill it in for Sahih al-Bukhari 6013. Ask a grown-up you trust if they can use your card.
+    Make a card with four lines: collection, number, narrator and about. Fill it in for Sahih al-Bukhari 6013. Later, use your card to find 6013 on the practice shelf. Compare the narrator and subject.
