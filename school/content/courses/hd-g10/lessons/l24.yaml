@@ -1,0 +1,138 @@
+id: hd-g10.u6.l24
+unit: hd-g10.u6
+number: 24
+slug: reporting-two-assessments-fairly
+title: Two assessments, one account
+question: How do you report a difference between scholars fairly?
+outcome:
+  id: hd-g10.u6.o4
+  can: write two scholars' assessments accurately, say what was not doubted, and name no winner
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: fair, term: fair report, plain: "one each side would recognise as what they said, with no winner added" }
+sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up poster says: "A scholar doubted this report, so it is false." It does not name the scholar or say what was doubted.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the first repair the poster needs?
+        options:
+          - id: what
+            text: Say who doubted, what was doubted, and what was not.
+            correct: true
+            feedback: "Yes. A doubt has an owner and a size. Without them a reader cannot judge it."
+          - id: flip
+            text: Say the opposite instead, that the report is surely true.
+            feedback: "That swaps one unsupported claim for another."
+          - id: hide
+            text: Remove any mention of doubt, so that nobody gets confused.
+            feedback: "A real question can be reported. It needs to be reported exactly."
+        unsure: "What would you need to know to check the poster?"
+        hint: "Ask what is missing from the words \"a scholar\" and \"doubted\"."
+
+  - id: read
+    title: Put the two side by side
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-1987"
+        teach_heading: The first assessment
+        teach: |
+          The report advises being mindful of God, following a bad deed with a good one that wipes it out, and showing good character. In the edition read, al-Tirmidhi grades it hasan sahih.
+      - type: text
+        text: |
+          Ibn Rajab al-Hanbali says al-Tirmidhi called it hasan, with hasan sahih in some copies, and does not challenge the grading of good there. He finds the grading of sound far-fetched. He records that the chain was also narrated in a sent form, which al-Daraqutni preferred. He calls al-Hakim's grading of sound, on the conditions of al-Bukhari and Muslim, a mistake: al-Bukhari's Sahih does not use Maymun, Muslim uses him only in his introduction, and his hearing from any companion is not established.
+
+          Ibn Rajab does not say the report is false. He also cites other routes with related words.
+      - type: gloss
+        term: fair
+      - type: example
+        title: A worked example
+        setup: "A fair account in three sentences."
+        moves:
+          - { label: One side, text: "Al-Tirmidhi graded the report; the edition read says hasan sahih, and some copies differ." }
+          - { label: Other side, text: "Ibn Rajab recorded good, found sound far-fetched and raised difficulties about the chain." }
+          - { label: Not doubted, text: "He did not call the report false, or challenge the good grading there." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-rajab-jami"
+        text: |
+          The course restates Ibn Rajab's discussion, pages 394 to 396 of the first volume of the edition used. It quotes nothing and names no winner.
+      - type: text
+        text: |
+          Read the two assessments as two records. Each has an owner. Say where they meet: the grading good is al-Tirmidhi's own, and Ibn Rajab records it without challenging it there. Where they differ, say which word is in question and the reason given. You do not need to choose between them.
+
+  - id: try
+    title: Spot the overreach
+    minutes: 4
+    blocks:
+      - type: choice
+        id: overreach
+        evidence: guided
+        prompt: Which sentence reports Ibn Rajab's position accurately?
+        options:
+          - id: ok
+            text: He recorded the good grading without challenge and found sound far-fetched.
+            correct: true
+            feedback: "Yes. It keeps both halves of what he said."
+          - id: false
+            text: He judged the report to be false and told readers to leave it aside.
+            feedback: "He does not say it is false. That goes far beyond his question."
+          - id: same
+            text: He agreed with every grading that had been given to this report.
+            feedback: "He disputes the grading of sound and calls al-Hakim's grading a mistake."
+        unsure: "He treats two grading words differently. Which does he question?"
+        hint: "Look for what he says about each grading word."
+      - type: text
+        text: |
+          Before you finish, test your account. Would each scholar recognise his own words in it? Does it say what was not doubted? Has any sentence of yours slipped in a verdict of your own?
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          Two made-up judges of a baking contest disagree. Judge Omar wrote "very good". Judge Leila wrote "good, but not excellent: the base was underbaked."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which account is fair?
+        options:
+          - id: fair
+            text: "Omar called it very good; Leila called it good, but not excellent, because of its base."
+            correct: true
+            feedback: "Yes. Each judgement is given with its owner, and the reason for the limit is included."
+          - id: bad
+            text: "Leila found a fault in the base, so the cake was bad and Omar was plainly mistaken."
+            feedback: "Leila said good. Finding a fault is not calling it bad, and no winner was decided."
+          - id: blur
+            text: "The judges liked it, although someone somewhere had a small complaint about something."
+            feedback: "The complaint, its owner and its target have all vanished."
+        unsure: "Does your account say what each judge accepted as well as what each doubted?"
+        hint: "Keep names, words and reasons together."
+        retry:
+          prompt: "Another one. Reviewer Dan wrote \"clear\". Reviewer Mei wrote \"clear, but the ending is unsupported\". Which is fair?"
+          options:
+            - { id: ok, text: "Dan called it clear; Mei agreed, but said the ending lacks support.", correct: true, feedback: "Yes. Agreement and objection are both recorded." }
+            - { id: a, text: "Mei rejected the essay, while Dan did not notice its main weakness.", feedback: "Mei called it clear. Nothing shows she rejected it." }
+            - { id: b, text: "Both reviewers found the essay weak, mainly because of its ending.", feedback: "Neither called it weak. Mei doubted one part." }
+
+recall:
+  - { id: hd-g10.u6.l24.r1, q: "What three things should a fair report of a doubt say?", a: "Who doubted, what was doubted, and what was not doubted." }
+  - { id: hd-g10.u6.l24.r2, q: "Does Ibn Rajab say this report is false?", a: "No. He questions the grading of sound and records that of good without challenging it there." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, "al-Tirmidhi" and "Ibn Rajab". Write each assessment in your own words. Under both, write one line starting "Neither column says that...". Check that it names no winner.

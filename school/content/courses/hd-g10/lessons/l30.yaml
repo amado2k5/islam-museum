@@ -1,0 +1,138 @@
+id: hd-g10.u8.l30
+unit: hd-g10.u8
+number: 30
+slug: restate-what-ibn-rajab-said
+title: In plain words
+question: How do you set out what the scholar said?
+outcome:
+  id: hd-g10.u8.o2
+  can: restate a scholar's assessment in plain words, with his name on every claim and nothing added
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: restate, term: restate, plain: "to say what someone said in your own words, keeping its meaning" }
+  - { id: sent, term: sent report, plain: "one a successor, who met a companion as a Muslim, gives from Prophet Muhammad, naming no source" }
+sources: ["w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Too short and too loud
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Lama, writes: "Ibn Rajab rejected this report." She has in front of her a page saying that he called one of its grading words far-fetched.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with Lama's sentence, if her page is right?
+        options:
+          - id: more
+            text: It says more than the page says.
+            correct: true
+            feedback: "Read on and see how much he actually says."
+          - id: less
+            text: It only leaves out the date on which he wrote.
+            feedback: "Keep this guess, and ask whether rejected matches doubting one grading word."
+          - id: name
+            text: It should not name him in a sentence about a report.
+            feedback: "Keep this guess, and see how the course treats naming a scholar."
+        unsure: "Compare the word rejected with what the page reports."
+        hint: "Ask what her verb claims that the page does not."
+
+  - id: read
+    title: What Ibn Rajab said
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: sent
+      - type: more
+        title: The points, in order
+        text: |
+          Ibn Rajab records that al-Tirmidhi graded it *hasan*, does not challenge that there, and calls the grading *sound*, found in some copies, far-fetched. He says the chain was narrated in different ways, some from Maymun straight from Prophet Muhammad, and that al-Daraqutni preferred that sent form. He says Maymun's hearing from any companion is not established. He calls al-Hakim's grading of it as sound on the conditions of al-Bukhari and Muslim a mistake: al-Bukhari did not use Maymun in his Sahih, and Muslim used him only in his introduction.
+        source: "w:ibn-rajab-jami"
+      - type: text
+        text: |
+          Set it out in three parts.
+
+          His judgement: Ibn Rajab holds that calling the report *sound* is far-fetched. He records al-Tirmidhi's *hasan* without challenging it there.
+
+          His reasons about the chain: it was narrated in different ways, including a sent form; and Maymun's hearing from any companion is not established.
+
+          What else he reports: related advice comes by other routes.
+
+          Each sentence carries his name or says "he". None says the report is false.
+
+          Keep the strength of his words. *Far-fetched* is his view of one grading word; it is not the same as *impossible*. *Not established* means he does not find that the hearing has been shown; it is not the same as *never happened*.
+      - type: text
+        text: |
+          Keep other scholars separate too. He says al-Daraqutni preferred the sent form, so write that as his report of al-Daraqutni, not as your own finding. He also says that al-Hakim graded it sound on the conditions of al-Bukhari and Muslim, and that this is a mistake. If you include it, say who graded and who disagreed.
+      - type: example
+        title: A worked example
+        setup: "Draft: the chain is broken."
+        moves:
+          - { label: Add the name, text: "Ibn Rajab says the hearing of Maymun from any companion is not established." }
+          - { label: Keep his strength, text: "Not established is what he says; do not change it to disproved." }
+          - { label: Keep it narrow, text: "This concerns a link in the chain, not the advice itself." }
+
+  - id: try
+    title: Faithful or changed?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which restatements keep what Ibn Rajab said, and which change it?
+        categories:
+          - { id: keep, label: "Keeps it" }
+          - { id: change, label: "Changes it" }
+        items:
+          - { id: i1, text: "He records that al-Tirmidhi graded it hasan.", category: keep, feedback: "This matches, and claims no more." }
+          - { id: i2, text: "He proves the report was invented.", category: change, feedback: "He does not say this at all." }
+          - { id: i3, text: "He finds the grading of sound far-fetched.", category: keep, feedback: "This keeps his strength of language." }
+          - { id: i4, text: "He says Maymun never met any companion.", category: change, feedback: "Not established is weaker than never. The sentence hardens his claim." }
+          - { id: i5, text: "He says al-Daraqutni preferred the sent form.", category: keep, feedback: "This reports another scholar through him, and says so." }
+        hint: "Ask whether the sentence is stronger, weaker or the same as his."
+
+  - id: transfer
+    title: A different assessment
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented note about an invented scholar, Yusuf al-Katib: "He says one link is not established. He accepts the report by another route."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which restatement is faithful?
+        options:
+          - id: faithful
+            text: Yusuf al-Katib says one link is not established, but accepts another route.
+            correct: true
+            feedback: "Yes. It keeps both parts, the strength of his words and his name."
+          - id: hard
+            text: Yusuf al-Katib says one link is false, and so rejects the other route too.
+            feedback: "False is stronger than not established, and he accepts the other route."
+          - id: soft
+            text: It is widely thought that the report may have a small weakness somewhere.
+            feedback: "His name and his precise point have gone, and widely thought was never said."
+        unsure: "Check each part of the note against each part of the sentence."
+        hint: "Ask who is said to hold it, and how strongly."
+        retry:
+          prompt: "Another invented note: \"Umm Salim the teacher says she prefers the longer wording, but does not call the shorter one wrong.\" Which is faithful?"
+          options:
+            - { id: ok, text: "Umm Salim says she prefers the longer wording and does not call the shorter wrong.", correct: true, feedback: "Yes. Both the preference and its limit are kept." }
+            - { id: wrong, text: "Umm Salim says the longer wording is right and the shorter one is mistaken.", feedback: "A preference is not a finding that the other is wrong." }
+            - { id: vague, text: "Some people like the longer wording of this report better than the other one.", feedback: "Her name is lost, and others are added who were not mentioned." }
+
+recall:
+  - { id: hd-g10.u8.l30.r1, q: "What does Ibn Rajab say about the two grading words?", a: "He records al-Tirmidhi's hasan without challenging it there, and finds sound, in some copies, far-fetched." }
+  - { id: hd-g10.u8.l30.r2, q: "Why keep not established rather than writing false?", a: "False is a stronger claim than he made. A restatement keeps the strength of the original." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three lines headed His judgement, His reasons, What else he reports. Fill them from memory, with his name in the first. Then check against the lesson. Cross out any word stronger than his, such as false or never.

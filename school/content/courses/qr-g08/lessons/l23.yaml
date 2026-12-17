@@ -1,0 +1,131 @@
+id: qr-g08.u6.l23
+unit: qr-g08.u6
+number: 23
+slug: do-not-find-fault
+title: Running people down
+question: What does "do not find fault with one another" ask?
+outcome:
+  id: qr-g08.u6.o3
+  can: tell apart finding fault with words, searching for faults and acting to stop harm, using made-up cases
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: fault, term: fault, plain: "something wrong or weak in what a person is or does" }
+  - { id: find-fault, term: find fault, plain: "here, to say things that run someone down; Ibn Kathir explains it is done with words" }
+sources: ["q:49:11", "h:bukhari-6064", "w:tafsir-ibn-kathir-abridged", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: A slide with a mistake
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          After a group talk, one pupil opens the shared slides again and searches each page made by a teammate. He finds a spelling mistake, circles it, and gets ready to send it to the class with a note calling the teammate careless.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect verse 11 to say about this?
+        options:
+          - { id: against, text: "Do not find fault with one another.", correct: true, feedback: "Yes. The verse asks this of believers toward one another." }
+          - { id: true, text: "A fault may be shown if it is really there.", feedback: "Look for any such exception in the verse. A true fault can still be held against someone." }
+          - { id: group, text: "Faults may be shown to the class but not to outsiders.", feedback: "Read the verse: it speaks of how believers treat one another." }
+        unsure: "Think about the words find fault."
+        hint: "Ask whether the verse looks at whether the mistake is real, or at what is done with it."
+
+  - id: read
+    title: Three words in verse 11
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:49:11"
+        marks:
+          - { words: [23, 24, 25], label: "And do not find fault with one another." }
+        teach: |
+          Verse 11 tells believers not to find fault with one another. Ibn Kathir explains that this is done with words. It comes after the words about mocking and before the words about nicknames.
+      - type: more
+        title: The commentary
+        text: "An AI read an English abridgement of Ibn Kathir's commentary for this course. It restates that the verse means defaming by words. No scholar has checked that."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: gloss
+        term: fault
+      - type: gloss
+        term: find-fault
+      - type: source
+        ref: "h:bukhari-6064"
+        teach: |
+          A report in Sahih al-Bukhari (number 6064), narrated by Abu Hurayrah, includes this: do not search for faults and do not spy, and be brothers, servants of Allah.
+        applies: |
+          This is a related but separate warning. The verse forbids running one another down; the report warns against searching for faults. It is its own source, not part of the verse.
+      - type: text
+        text: |
+          Ask two things about an action. What is it for? Who needs to hear it? Searching a teammate's work to make him look bad is searching for faults. Saying what you found to run him down is finding fault. We cannot see into anyone's heart, so judge your own aim, and judge others only by what they do and say.
+      - type: example
+        title: A worked example
+        setup: "A pupil notices that a friend's poster has a wrong date, an hour before it goes on the wall."
+        moves:
+          - { label: Aim, text: "To get the date right, not to make the friend look careless." }
+          - { label: Who, text: "The friend needs to know. The whole class does not." }
+          - { label: Act, text: "Tell the friend quietly, and offer to check it together." }
+
+  - id: try
+    title: Which is which?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: actions
+        evidence: guided
+        prompt: Sort each action.
+        categories:
+          - { id: fault, label: "Searching for faults, or running someone down" }
+          - { id: help, label: "Helping, or stopping harm" }
+        items:
+          - { id: a, text: "Scrolling through old messages to find something to laugh at.", category: fault, feedback: "This is searching for faults, which the report warns against." }
+          - { id: b, text: "Telling a teacher that a pupil is being pushed in the corridor.", category: help, feedback: "The aim is to stop harm. Al-Nawawi writes that speaking up to get a wrong stopped is allowed." }
+          - { id: c, text: "Listing a player's misses aloud so that others will laugh.", category: fault, feedback: "These words run the player down, which the verse forbids." }
+          - { id: d, text: "Quietly telling a partner that a sum in your shared work is wrong.", category: help, feedback: "The person who can fix it is told, and nobody is put down." }
+        hint: "Ask what the action is for and who hears it."
+
+  - id: repair
+    title: Keeping quiet about harm?
+    minutes: 2
+    blocks:
+      - type: safety
+        title: Harm is not a fault to hide
+        text: |
+          "Do not find fault" does not ask anyone to hide that a person is being hurt, threatened or made to feel unsafe. Tell a trusted adult. You may report it even if it happened only once, without proof and without confronting anyone first. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. Al-Nawawi writes that asking for help to stop a wrong is allowed.
+      - type: more
+        title: Speaking up to stop harm
+        text: "Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult. This is from Al-Nawawi's Riyad al-Salihin, in the chapter on backbiting that is allowed (in Arabic). An AI read the start of it; no scholar has checked the restatement."
+        source: "w:nawawi-riyad-backbiting"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "At a family meal, a boy wants to list every mistake his sister made while cooking, to win an argument. What fits the verse?"
+        options:
+          - { id: drop, text: "Leave the list unsaid.", correct: true, feedback: "Yes. Saying the list would run her down." }
+          - { id: true, text: "Say it all, since each mistake on the list really happened.", feedback: "The verse does not say that true faults may be used to put someone down." }
+          - { id: half, text: "Say half the list, so that she is not too upset by it.", feedback: "A shorter list with the same aim is still finding fault." }
+        unsure: "What is the list for?"
+        hint: "Ask what the boy wants the mistakes to do."
+        retry:
+          prompt: "A girl sees that a younger boy has left a hot pan where a small child can reach it. What should she do?"
+          options:
+            - { id: now, text: "Warn others away and tell an adult at once.", correct: true, feedback: "Yes. This stops harm without touching the pan. It is not a search for faults." }
+            - { id: quiet, text: "Say nothing, so that she does not point out his mistake.", feedback: "A child could be hurt. Stopping harm is not finding fault to put someone down." }
+            - { id: shame, text: "Tell the whole family later how careless the boy is.", feedback: "That leaves the danger in place and then puts him down." }
+
+recall:
+  - { id: qr-g08.u6.l23.r1, q: "What two questions help you tell finding fault from helping?", a: "What is it for, and who needs to hear it? These are the lesson's own questions." }
+  - { id: qr-g08.u6.l23.r2, q: "Which report did the lesson use about searching for faults?", a: "Sahih al-Bukhari 6064, narrated by Abu Hurayrah. It says not to search for faults or spy." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two made-up actions: one that looks for faults to put someone down, and one that stops harm. Under each, answer: what is it for, and who needs to hear it? Use no real names.

@@ -1,0 +1,67 @@
+id: ar-g07.exhibition
+title: A directions dialogue
+minutes: 45
+intro: |
+  This is the last piece of the course. You write a short dialogue in which one person asks the way and another answers, using words from this course.
+
+  Nobody collects your work and there is nothing to upload. At the end you compare it with two models and improve one line.
+steps:
+  - title: Choose your places.
+    text: "Draw a made-up street with a museum, a library and a market. About 5 minutes."
+  - title: Choose your people.
+    text: "Decide who asks and who answers. Choose one boy or one girl as the listener, since the course has few forms for a group. About 5 minutes."
+  - title: Write the question.
+    text: "Greet, then ask where one place is. About 10 minutes."
+  - title: Write the answer.
+    text: "Give at least two directions and one place word. About 15 minutes."
+  - title: Check and revise.
+    text: "Check each form against the person, then read the models and the checklist. About 10 minutes."
+cards:
+  sources:
+    - { id: src-greet, label: "Greeting", ref: "w:thatcher-arabic-grammar", prompt: "Which greeting and reply will you use?" }
+    - { id: src-ask, label: "Asking", ref: "w:thatcher-arabic-grammar", prompt: "How will you ask where a place is?" }
+    - { id: src-tell, label: "Telling the way", ref: "w:thatcher-arabic-grammar", prompt: "Which command form fits the person asking?" }
+    - { id: src-place, label: "Where exactly", ref: "w:thatcher-arabic-grammar", prompt: "Which place word will help the listener?" }
+  places:
+    - { id: place-museum, label: "The museum", prompt: "What is beside it on your map?", caution: "Keep it made up." }
+    - { id: place-library, label: "The library", prompt: "Is it in front of or behind something?", caution: "One place word is enough." }
+    - { id: place-market, label: "The market", prompt: "Is it right or left from the start?", caution: "Check your map's left and right." }
+    - { id: place-school, label: "The school", prompt: "Between which two places is it?", caution: "Name both places." }
+  cases:
+    - { id: case-girl, label: "A girl asks", prompt: "Which command forms and please form fit?" }
+    - { id: case-boy, label: "A boy asks", prompt: "Which command and please forms fit one boy?" }
+    - { id: case-mistake, label: "A wrong turn", prompt: "Your listener says left when you meant right. What do you change?" }
+    - { id: case-short, label: "Too short", prompt: "Your answer has one direction. What would help the listener?" }
+example:
+  theme: "How can two people share a way through a made-up town?"
+  source: "The grammar book gives the command forms the course uses."
+  place: "A museum with a library beside it."
+  case: "A girl asks, so the command and please forms are the girl's."
+  link: "The dialogue is useful when each line fits the person and the map."
+models:
+  - level: clear
+    label: "{w:ayna-mathaf} / {w:go-forward}. / {w:turn-right}. / {w:it-is-beside}. / {w:shukran}."
+    comment: "Clear. A question, two directions, one place word and thanks. To make it strong, greet first and add a second place word that matches your map."
+  - level: strong
+    label: "{w:salam} / {w:u8-wa-alaykum} / {w:ayna-mathaf} / {w:go-forward} / {w:turn-right} / {w:it-is-beside} / {w:it-f-behind} / {w:shukran}"
+    comment: "Strong. A greeting and reply, the question, two directions in the boy form, two place words and thanks. The speakers are a visitor and a guide who speaks to a boy. The map shows the library beside the museum, and the last line tells of a feminine place behind the mosque."
+rubric:
+  - criterion: Question
+    look: "No clear question yet."
+    clear: "I ask where a place is."
+    strong: "I greet, then ask."
+  - criterion: Forms
+    look: "My commands do not match the listener."
+    clear: "Each command fits the listener."
+    strong: "I keep one listener form all the way."
+  - criterion: Places
+    look: "No place word."
+    clear: "One place word, used correctly."
+    strong: "Two place words that match my map."
+  - criterion: Honesty
+    look: "I present it as certainly correct."
+    clear: "I know a speaker should check it."
+    strong: "I mark the line I am least sure of."
+paper: "Draw your made-up street, then write the dialogue line by line in Arabic or in Latin letters underneath."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }

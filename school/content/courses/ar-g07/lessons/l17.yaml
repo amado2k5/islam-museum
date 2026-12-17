@@ -1,0 +1,143 @@
+id: ar-g07.u5.l17
+unit: ar-g07.u5
+number: 17
+slug: the-mosque-door-and-the-bench
+title: The mosque door and the bench
+question: What is in front and what is behind?
+outcome:
+  id: ar-g07.u5.o1
+  can: tell in front of from behind and place a thing using either word
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: place-word, term: place word, plain: "a word that says where something is, such as in front of" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A note about a bench
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You are helping to set up a made-up town square on paper. A note says: the bench goes in front of the mosque. Your sketch shows the mosque from above. It has one door, on the bottom edge.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where do you guess the bench should go?
+        options:
+          - { id: door, text: "Outside the wall that has the door in it.", correct: true, feedback: "Yes. In these sketches the front of a building is its door side. Real speakers can also speak of front and back from where they stand." }
+          - { id: far, text: "Outside the wall that is opposite the door.", feedback: "That side is the back in these sketches. Think about which side people walk up to." }
+          - { id: left, text: "Outside the wall on the left of the door.", feedback: "That is a side of the building. A front is usually where you go in." }
+        unsure: "Picture arriving at a building. Which side do you see first as you go to the door?"
+        hint: "Ask which side of a building you use to go in."
+
+  - id: read
+    title: Front and back
+    minutes: 4
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [amama, khalfa, amama-masjid, khalfa-madrasa]
+      - type: gloss
+        term: place-word
+      - type: text
+        text: |
+          {w:amama} means in front of. {w:khalfa} means behind. Each is a place word, and it stands before the name of the place.
+
+          The name after it ends in **-i**. Look at the end of {w:amama-masjid} and {w:khalfa-madrasa}.
+
+          In this course's sketches, the front of a building is the side with its door. Behind is the opposite side.
+
+          Imagine walking up to a building to go in. You meet the front first. To reach the back, you would have to go round to the other side. So the two words point to opposite sides of one building.
+
+          You can read each phrase in two parts. The first word says where. The second word says which place: {w:al-masjid} is the mosque and {w:al-madrasa} is the school. Inside a place phrase, the end of the name changes to -i, as the two phrases above show.
+      - type: figure
+        asset: ar-g07-u5-where-words
+      - type: example
+        title: A worked example
+        setup: "A note says a tree is {w:khalfa-madrasa}. The school has its door on the left."
+        moves:
+          - { label: Read the place word, text: "{w:khalfa} means behind." }
+          - { label: Find the front, text: "The door is on the left, so the left is the front." }
+          - { label: Go to the opposite side, text: "The tree goes to the right of the school, on the side without the door." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of written Arabic explains that a noun after a place word takes the -i ending. This course uses that rule with the words in this unit."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Front or behind?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: front-back
+        evidence: guided
+        prompt: "The mosque door is at the bottom of the sketch. The school door is at the top. Is each spot where the phrase says, or not?"
+        categories:
+          - { id: yes, label: The spot matches }
+          - { id: no, label: The spot does not match }
+        items:
+          - { id: a, text: "{w:amama-masjid}: a spot below the mosque", category: "yes", feedback: "The mosque door is at the bottom, so below is in front." }
+          - { id: b, text: "{w:amama-masjid}: a spot above the mosque", category: "no", feedback: "Above is opposite the door, which is behind the mosque." }
+          - { id: c, text: "{w:khalfa-madrasa}: a spot below the school", category: "yes", feedback: "The school door is at the top, so below is behind it." }
+          - { id: d, text: "{w:khalfa-madrasa}: a spot above the school", category: "no", feedback: "Above is the door side here, so it is in front." }
+        after: "The same side of the page can be front for one building and behind for another."
+        hint: "For each building, find its door first."
+
+  - id: repair
+    title: When the two get swapped
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to swap {w:amama} and {w:khalfa}. Before you place anything, do two things: say the place word in English, then find the door.
+
+          The page does not decide it. A door can face up, down, left or right, so the same word can point to a different side on a different plan.
+      - type: choice
+        id: swapped
+        evidence: guided
+        prompt: "A friend put a lamp on the door side of the school for {w:khalfa-madrasa}. What needs to change?"
+        options:
+          - { id: move, text: "Move the lamp to the side opposite the door.", correct: true, feedback: "Yes. khalfa means behind, and behind is opposite the door." }
+          - { id: keep, text: "Keep it there, since khalfa is the door side.", feedback: "The door side is in front, which is amāma. Check what khalfa means." }
+          - { id: side, text: "Move the lamp to a side wall beside the door.", feedback: "A side wall is beside the school, not behind it." }
+        unsure: "What does khalfa mean in English?"
+        hint: "Translate the place word before you look at the sketch."
+
+  - id: transfer
+    title: A different building
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A library has its door on the right side of the sketch. A note says a bike stand goes behind it. Which word and which side?"
+        options:
+          - { id: kl, text: "{w:khalfa}, on the left side of the library.", correct: true, feedback: "Yes. The door is on the right, so behind is on the left." }
+          - { id: kr, text: "{w:khalfa}, on the right side of the library.", feedback: "The word is right, but the right side holds the door, so it is the front." }
+          - { id: al, text: "{w:amama}, on the left side of the library.", feedback: "The side is opposite the door, but this word means in front of." }
+        reason:
+          prompt: How did you decide the side?
+          options:
+            - { id: door, text: "Behind is the side opposite the door.", correct: true, feedback: "Yes. You found the door and went across to the other side." }
+            - { id: bottom, text: "Behind is always the top of a sketch.", feedback: "The top is behind only when the door is at the bottom." }
+            - { id: left, text: "Behind always means the reader's left.", feedback: "Left is correct here only because this door is on the right." }
+        unsure: "Where is the door? Which side is across from it?"
+        hint: "Start from the door, not from the edge of the page."
+        retry:
+          prompt: "Another one. A museum has its door at the top of the sketch. A note says a flag pole stands in front of it. Which word and which side?"
+          options:
+            - { id: at, text: "{w:amama}, above the museum.", correct: true, feedback: "Yes. The door is at the top, so the front is above." }
+            - { id: ab, text: "{w:amama}, below the museum.", feedback: "Below is opposite the door here, which is the back." }
+            - { id: kt, text: "{w:khalfa}, above the museum.", feedback: "The side is the door side, but this word means behind." }
+
+recall:
+  - { id: ar-g07.u5.l17.r1, q: "What do amāma and khalfa mean?", a: "amāma means in front of. khalfa means behind." }
+  - { id: ar-g07.u5.l17.r2, q: "In this course's sketches, how do you find the front of a building?", a: "Find the door. The door side is the front, and behind is opposite." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a box and mark a door on one side. Write {w:amama} outside the door side and {w:khalfa} on the opposite side. Turn the paper a quarter turn and check that each word still sits correctly. Then draw a second box with its door somewhere else and try again.

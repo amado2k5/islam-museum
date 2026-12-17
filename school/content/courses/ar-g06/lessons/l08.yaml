@@ -1,0 +1,160 @@
+id: ar-g06.u2.l8
+unit: ar-g06.u2
+number: 8
+slug: he-and-she
+title: He and she
+question: How do you say "he" and "she"?
+outcome:
+  id: ar-g06.u2.o8
+  can: say what he or she is doing with a present verb
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: ya, term: ya-, plain: "a beginning used for he in the verbs taught here" }
+  - { id: ta-she, term: ta-, plain: "a beginning used for she and also for you (to a boy); the surrounding words tell which" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Telling a friend
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now you are talking about other people, not to them. You need a word for he and a word for she.
+      - type: story
+        text: |
+          Two children are in the paper museum, a boy and a girl. You whisper to your friend what each one is doing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The boy writes: {w:u2-huwa-yaktubu}. The girl writes: {w:u2-hiya-taktubu}. Which letter at the front of the verb shows she?"
+        options:
+          - id: t
+            text: ta, at the front of the verb.
+            correct: true
+            feedback: "Yes. taktubu means she writes, and yaktubu means he writes."
+          - id: y
+            text: ya, at the front of the verb.
+            feedback: "Look at which verb goes with huwa, which means he."
+          - id: end
+            text: An ending at the back of the verb.
+            feedback: "Both verbs end in u. Look at the front."
+        unsure: "huwa means he and hiya means she. Which verb comes after hiya?"
+        hint: "Find the word after hiya and look at its front."
+
+  - id: read
+    title: ya- and ta-
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: ya
+      - type: gloss
+        term: ta-she
+      - type: text
+        text: |
+          For he, the present starts with ya: yaktubu. For she, it starts with ta: taktubu. The words {w:huwa} and {w:hiya} make it clear who you mean.
+
+          Look at taktubu again. It is also the form for you to a boy. The words around it tell which one is meant: anta taktubu or hiya taktubu.
+      - type: words
+        title: He and she
+        entries: [enter-he, enter-she, look-he, look-she, write-he, write-she, read-he, read-she]
+      - type: example
+        title: A worked example
+        setup: "A girl is reading a card. How do you say it?"
+        moves:
+          - { label: Who, text: "She, so the pronoun is hiya." }
+          - { label: Prefix, text: "she takes ta." }
+          - { label: Verb, text: "{w:read-she}: she reads." }
+      - type: text
+        text: |
+          Add a thing to make a short sentence: {w:u2-yaqrau-al-kitab} says he reads the book. {w:u2-yanzuru-ila-al-qalam} says he looks at the pen.
+      - type: more
+        title: Where this comes from
+        text: "The forms for he and she are in Thatcher's Arabic grammar of 1911, page 72, and the pronouns on page 31."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: He or she?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The beginning and ending give clues, but tanẓuru can mean 'you look' (to a boy) or 'she looks'; the surrounding words tell you which. In the verbs taught here, ya- is used for he in this unit. Look at the pronoun or think about who is being spoken to.
+
+          huwa goes with ya-, and hiya goes with ta-. A pair that matches is a good check.
+      - type: sort
+        id: hs
+        evidence: guided
+        prompt: "Each verb is said about another person. He or she?"
+        categories:
+          - { id: he, label: "He" }
+          - { id: she, label: "She" }
+        items:
+          - { id: v1, text: "{w:go-she}", category: she, feedback: "ta- in front: she goes." }
+          - { id: v2, text: "{w:sit-he}", category: he, feedback: "ya- in front: he sits." }
+          - { id: v3, text: "{w:draw-she}", category: she, feedback: "ta- in front: she draws." }
+          - { id: v4, text: "{w:stop-he}", category: he, feedback: "ya- in front: he stops." }
+          - { id: v5, text: "{w:exit-he}", category: he, feedback: "ya- in front: he goes out." }
+        hint: "Look at the first sound."
+      - type: choice
+        id: both
+        evidence: guided
+        prompt: "You see only the word tadkhulu. What can it mean?"
+        options:
+          - id: two
+            text: You (a boy) enter, or she enters.
+            correct: true
+            feedback: "Yes. The same form serves both. The pronoun or the talk around it shows which."
+          - id: only
+            text: Only she enters, never anything else.
+            feedback: "The same ta- form is also said to a boy. What word would show which?"
+          - id: he
+            text: He enters.
+            feedback: "He enters is yadkhulu, with ya in front."
+        unsure: "Think about which lessons used a ta- prefix."
+        hint: "Which persons start with ta in this unit?"
+
+  - id: transfer
+    title: A new scene
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Speaking to someone is different from speaking about them. To a girl, you use the you form with -īna. About a girl, you use she, with ta-.
+      - type: story
+        text: |
+          Your friend asks what the girl at the window is doing. She is looking. You want to tell your friend about her, not speak to her.
+      - type: choice
+        id: scene
+        evidence: independent
+        prompt: "What do you say?"
+        options:
+          - id: she
+            text: hiya tanẓuru
+            correct: true
+            feedback: "Yes. hiya shows you mean she, and tanẓuru starts with ta."
+          - id: you
+            text: anti tanẓurīna
+            feedback: "That speaks to the girl. Here you are talking about her to someone else."
+          - id: he
+            text: hiya yanẓuru
+            feedback: "ya- belongs with he. The pronoun and the prefix should match."
+        unsure: "Ask who you are talking to and who you are talking about."
+        hint: "Is the girl the listener or the topic?"
+        retry:
+          prompt: "A boy is writing. You tell your friend about him. What do you say?"
+          options:
+            - { id: he, text: "huwa yaktubu", correct: true, feedback: "Yes. huwa and ya- both mean he." }
+            - { id: you, text: "anta taktubu", feedback: "That speaks to the boy. You are telling someone else about him." }
+            - { id: mix, text: "huwa taktubu", feedback: "ta- does not go with huwa. Which prefix goes with he?" }
+
+recall:
+  - { id: ar-g06.u2.l8.r1, q: "Which prefix means he, and which she?", a: "ya- means he. ta- means she." }
+  - { id: ar-g06.u2.l8.r2, q: "What two things can taktubu mean?", a: "You write, said to a boy, or she writes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed huwa and hiya. In each, write the forms for enter, look and write. Then write one short sentence about a boy and one about a girl. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check them.

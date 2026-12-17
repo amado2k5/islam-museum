@@ -1,0 +1,231 @@
+id: hd-g12.u8
+number: 8
+slug: unit-8
+title: The dossier
+question: Can you show your work?
+intro: |
+  A folder of pasted sayings, a note that says too much, a talk that runs over, a friend's sharp question. In this unit you plan an annotated report dossier, write its notes, give a short talk about it and revise it when a careful reader asks you to show your work.
+lessons: [hd-g12.u8.l29, hd-g12.u8.l30, hd-g12.u8.l31, hd-g12.u8.l32]
+likely_error: "Thinking that a dossier is a list of quotations."
+repair: "A dossier is a traced, annotated account: each line has a place and a note, and it says what was not checked."
+summary_points:
+  - "Trace first, then write, speak and revise."
+  - "Keep quotation, paraphrase and comment apart; your summary is never inside quotation marks."
+  - "Give collection, number, narrator and what you read, and name whose grading you report."
+  - "Say what you did not check, meet the best other view and revise openly."
+key_visual: hd-g12-u8-dossier-parts
+handout:
+  title: My dossier page
+  task: |
+    Rule five headings: Reference table, Chain sketch, Wordings, Gradings and limits, Reader's question. Under each, write one line for a report of your choice from the course. Label any chain sketch as a sketch of names and not a judgement of the chain.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u8.inv
+  title: A small dossier on good will
+  minutes: 30
+  brief: "Build a short practice dossier on the report that religion is sincere good will, using two versions, and then face a question about it."
+  steps:
+    - id: table
+      title: Set up the table
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "h:muslim-55"
+          teach: |
+            A report in Sahih Muslim (number 55), narrated by Tamim al-Dari, says that religion is sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.
+        - type: source
+          ref: "h:tirmidhi-1926"
+          teach: |
+            A report in Jami al-Tirmidhi (number 1926), narrated by Abu Hurayrah, says it three times and names Allah, His Book, the leaders of the Muslims and their people in general, without mentioning His Messenger. Al-Tirmidhi calls it fair and sound.
+        - type: sort
+          id: columns
+          evidence: guided
+          prompt: "Where does each entry go in your table?"
+          categories:
+            - { id: narr, label: Narrator }
+            - { id: num, label: Collection and number }
+            - { id: grade, label: Named grading }
+          items:
+            - { id: tamim, text: "Tamim al-Dari", category: narr, feedback: "He narrates the version in Muslim." }
+            - { id: muslim, text: "Sahih Muslim 55", category: num, feedback: "This locates one version." }
+            - { id: hurayrah, text: "Abu Hurayrah", category: narr, feedback: "He narrates the version in al-Tirmidhi." }
+            - { id: fair, text: "Fair and sound, says al-Tirmidhi", category: grade, feedback: "A judgement, with its author." }
+          hint: "Ask whether it names a person who reports, a place or a judgement."
+    - id: compare
+      title: Compare and annotate
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: notes
+          prompt: "Write tracing notes on the two versions: what agrees, what differs, one limit and one comment marked as yours."
+          model: |
+            Agree: religion is sincere good will, owed to Allah, His Book, the leaders of the Muslims and their people. Differ: Muslim 55 (Tamim al-Dari) also names His Messenger; al-Tirmidhi 1926 (Abu Hurayrah) does not. Limit: I read both descriptions in this course and checked no printed edition. My comment: I do not know why one list is shorter.
+          criteria:
+            - "Each version has its narrator and number."
+            - "The difference is stated without saying which is right."
+            - "A limit and a labelled comment are present."
+    - id: challenge
+      title: Face a question
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Bilal reads your notes and says, "The Messenger is missing from one, so that one must be corrupted."
+        - type: choice
+          id: reply
+          evidence: independent
+          prompt: Which reply keeps to what you have read?
+          options:
+            - { id: diff, text: "The lists differ; that alone does not show one is corrupted.", correct: true, feedback: "Yes. It states the difference and no more. Al-Tirmidhi even calls 1926 fair and sound." }
+            - { id: agree, text: "You are right, so I will delete al-Tirmidhi 1926 from the table.", feedback: "A difference is not proof of corruption, and you should not drop it." }
+            - { id: same, text: "They are identical in meaning, so there is nothing to record.", feedback: "The lists do differ, and a dossier says so." }
+          unsure: "What did you read, and what would you need to show corruption?"
+          hint: "Separate what differs from why it differs."
+          retry:
+            prompt: "Another one. Bilal says, \"One has it three times, so it is stronger.\" Which reply keeps to what you read?"
+            options:
+              - { id: note, text: "Saying it three times does not settle strength.", correct: true, feedback: "Yes. Repetition in a wording is not a grading." }
+              - { id: yes, text: "Yes, repeated words make a chain more reliable than another.", feedback: "Nothing you read says that." }
+              - { id: no, text: "No, a repeated phrase shows the wording was added later.", feedback: "That claim has no support in what you read." }
+  product: "A one-page practice dossier: a table, a comparison in your own words, a limit and an answered question."
+  self_check:
+    - "Each version has collection, number and narrator."
+    - "No summary of mine is inside quotation marks."
+    - "I stated a limit and marked my own comment."
+  paper: "Draw the table and the two columns of the comparison on one sheet, then write the question and your reply at the foot."
+checks:
+  a:
+    id: hd-g12.u8.ca
+    title: Check A
+    items:
+      - id: hd-g12.u8.ca.1
+        goal: hd-g12.u8.o1
+        kind: recall
+        rationale: "Recall of the parts of a dossier, from lesson 29."
+        type: choice
+        prompt: "Which set belongs in an annotated report dossier?"
+        options:
+          - { id: set, text: "References, wording differences, limits and a revision.", correct: true, feedback: "Yes. Each shows part of the work." }
+          - { id: quotes, text: "Many sayings, a cover page and a list of favourite lines.", feedback: "That is a folder of quotations." }
+          - { id: grade, text: "Your own grade for each chain and a ranking of narrators.", feedback: "A learner reports gradings by named people and does not grade." }
+        unsure: "Which list would let a reader check your work?"
+        hint: "Look for the parts that show tracing and honesty."
+      - id: hd-g12.u8.ca.2
+        goal: hd-g12.u8.o2
+        kind: meaning
+        rationale: "Meaning of paraphrase, from lesson 30."
+        type: choice
+        prompt: "What is a paraphrase?"
+        options:
+          - { id: own, text: "The source's point in your own words, with nothing added.", correct: true, feedback: "Yes. It carries no quotation marks." }
+          - { id: exact, text: "The source's words copied exactly and placed in quotation marks.", feedback: "That is a quotation." }
+          - { id: view, text: "Your own opinion of whether the source is a good one.", feedback: "That is a comment." }
+        unsure: "Whose words, and whose idea?"
+        hint: "Compare it with a quotation and a comment."
+      - id: hd-g12.u8.ca.3
+        goal: hd-g12.u8.o3
+        kind: source
+        show: "q:33:70-71"
+        rationale: "Reading 33:70-71, from lesson 31."
+        type: choice
+        prompt: "Which statement keeps to these verses?"
+        options:
+          - { id: straight, text: "Believers should speak straight to the point.", correct: true, feedback: "Yes. This is in the first verse." }
+          - { id: short, text: "Believers are told to keep every speech very short.", feedback: "Length is not mentioned." }
+          - { id: record, text: "Believers are told to write down each thing they say.", feedback: "Nothing about writing appears." }
+        unsure: "What kind of words are asked for?"
+        hint: "Check each option against the first verse."
+      - id: hd-g12.u8.ca.4
+        goal: hd-g12.u8.o4
+        kind: apply
+        rationale: "Revising after a challenge, from lesson 32."
+        type: choice
+        prompt: "A reader asks Sami which edition he used. Sami used only a website. What should his dossier say?"
+        options:
+          - { id: web, text: "The site, its address and date read, with no edition claimed.", correct: true, feedback: "Yes. It says honestly what he used." }
+          - { id: print, text: "A well-known printed edition, since the website surely copied it.", feedback: "He did not see it, so he cannot cite it." }
+          - { id: none, text: "Nothing, because only scholars need to say where they read.", feedback: "Anyone who cites should say what they read." }
+        unsure: "What did Sami actually open?"
+        hint: "Ask what a reader needs to follow him."
+      - id: hd-g12.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: a dossier as a list of quotations."
+        type: choice
+        prompt: "A biology student's friend offers a file of twenty copied sentences as \"research\" on birds. What would make it a dossier?"
+        options:
+          - { id: trace, text: "A source and a checked or unchecked note on each line.", correct: true, feedback: "Yes. The same habits work in other subjects." }
+          - { id: more, text: "Twenty more sentences from more places, placed in neat order.", feedback: "More copying adds no tracing." }
+          - { id: cover, text: "A contents page and headings in bold for each group of lines.", feedback: "Headings organise, but do not show where lines came from." }
+        unsure: "What can a second reader check?"
+        hint: "Think about what was lacking in the pasted folder."
+  b:
+    id: hd-g12.u8.cb
+    title: Check B
+    items:
+      - id: hd-g12.u8.cb.1
+        goal: hd-g12.u8.o3
+        kind: recall
+        rationale: "Recall of the parts of a short talk, from lesson 31."
+        type: choice
+        prompt: "Which part should a short talk about a report include?"
+        options:
+          - { id: gap, text: "What you did not check.", correct: true, feedback: "Yes. Listeners then know how far your claim goes." }
+          - { id: all, text: "Every line of your essay.", feedback: "A talk selects a few points." }
+          - { id: grade, text: "Your own ruling on the chain.", feedback: "A learner does not grade a chain." }
+        unsure: "What helps listeners judge how far to trust you?"
+        hint: "Think about the four parts in the outline."
+      - id: hd-g12.u8.cb.2
+        goal: hd-g12.u8.o4
+        kind: meaning
+        rationale: "Meaning of revise, from lesson 32."
+        type: choice
+        prompt: "What does it mean to revise a dossier?"
+        options:
+          - { id: check, text: "Check again, change what needs changing and say what changed.", correct: true, feedback: "Yes. The change is open to a reader." }
+          - { id: polish, text: "Make the sentences sound more confident before handing it on.", feedback: "Sounding surer is not the same as being better supported." }
+          - { id: agree, text: "Change every point that any reader disagrees with at once.", feedback: "Weigh each point; you may keep one with a reason." }
+        unsure: "What must a second reader be able to see?"
+        hint: "Ask what happens before and after a change."
+      - id: hd-g12.u8.cb.3
+        goal: hd-g12.u8.o1
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Reading al-Bukhari 13 for a reference table, from lesson 29."
+        type: choice
+        prompt: "Which entry belongs in the reference row for this report?"
+        options:
+          - { id: row, text: "Sahih al-Bukhari 13, Anas ibn Malik, and where you read it.", correct: true, feedback: "Yes. It gives collection, number, narrator and what was read." }
+          - { id: name, text: "A well-known saying about brotherhood, from a famous book.", feedback: "That gives a reader nothing to open." }
+          - { id: verdict, text: "Sahih al-Bukhari 13, chain checked by me and found to be sound.", feedback: "The learner does not judge a chain." }
+        unsure: "What would a reader need to find it?"
+        hint: "Check each option for collection, number and narrator."
+      - id: hd-g12.u8.cb.4
+        goal: hd-g12.u8.o2
+        kind: apply
+        rationale: "Keeping quotation, paraphrase and comment apart, from lesson 30."
+        type: sort
+        prompt: "A leaflet says on page 3: \"Water the plants before noon.\" Sort these lines from Amina's notes."
+        categories:
+          - { id: q, label: Quotation }
+          - { id: p, label: Paraphrase }
+          - { id: c, label: Comment }
+        items:
+          - { id: exact, text: "\"Water the plants before noon\" (p. 3).", category: q, feedback: "Exact words, in marks, with a page." }
+          - { id: own, text: "The leaflet advises watering in the morning (p. 3).", category: p, feedback: "Her words for its point." }
+          - { id: mine, text: "I wonder whether this holds in winter.", category: c, feedback: "Her own question." }
+        hint: "Ask whose words and whose idea each line carries."
+      - id: hd-g12.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A history club member shows a poster made only of old quotations and asks for a tip. Which is best?"
+        options:
+          - { id: note, text: "Give each a source and a note on what you could not check.", correct: true, feedback: "Yes. It turns copied lines into a traced account." }
+          - { id: big, text: "Print the quotations larger, so that they make more impact.", feedback: "Size does nothing for tracing." }
+          - { id: drop, text: "Remove every quotation and give only your own opinion.", feedback: "Sources are still needed; they need tracing, not deletion." }
+        unsure: "What would let a visitor check the poster?"
+        hint: "Think about what a dossier adds to quotations."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }

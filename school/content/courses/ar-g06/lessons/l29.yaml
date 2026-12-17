@@ -1,0 +1,144 @@
+id: ar-g06.u8.l29
+unit: ar-g06.u8
+number: 29
+slug: welcome-a-visitor
+title: Welcome your visitor
+question: How do you greet a visitor?
+outcome:
+  id: ar-g06.u8.o29
+  can: greet a visitor, answer a greeting and give a welcome that fits a boy, a girl or three or more boys or men, or a mixed group of three or more people
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: greeting, term: greeting, plain: "the words you say when you meet someone" }
+  - { id: reply, term: reply, plain: "what you say back" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: At the door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your paper museum opens today. A pupil from another class walks to the door with your teacher. You are the guide. You have not said a word yet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should a guide do first?
+        options:
+          - { id: greet, text: "Greet the visitor and make them welcome.", correct: true, feedback: "Yes. A greeting shows the visitor that you have seen them and are glad to help." }
+          - { id: direct, text: "Tell the visitor which way to walk.", feedback: "Directions are useful soon. What would you want to hear before anyone tells you where to go?" }
+          - { id: name, text: "Name every object in the first room.", feedback: "That can wait until you are both inside. Think about the very first moment." }
+        unsure: "Think of the last time you arrived somewhere new."
+        hint: "What comes before a tour begins?"
+
+  - id: phrases
+    title: Greeting and welcome
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: greeting
+      - type: gloss
+        term: reply
+      - type: words
+        title: Words at the door
+        entries: [salam, u8-wa-alaykum, ahlan, marhaban, hayya]
+      - type: text
+        text: |
+          The grammar book calls {w:salam} the greeting of Muslims to one another. The reply turns it round: {w:u8-wa-alaykum}.
+
+          {w:marhaban} and {w:ahlan} both say welcome. {w:hayya} means let us go, and it is friendly and informal.
+
+          To welcome one boy, one girl, or three or more boys or men, or a mixed group of three or more people, add a little word after marḥaban. Read the three forms below. Practise with someone you know. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.
+      - type: text
+        text: |
+          A greeting comes first. A welcome follows it. Then you can invite the visitor to walk with you. Keep each part short, so that the visitor has time to answer.
+
+          Arabic is spoken by people of many faiths and none. A welcome such as marḥaban suits any visitor.
+      - type: words
+        title: Welcome, to whom?
+        entries: [u8-marhaban-bika, u8-marhaban-biki, u8-marhaban-bikum]
+      - type: example
+        title: A worked example
+        setup: "A girl arrives at the museum door and greets you with the greeting of peace."
+        moves:
+          - { label: Reply, text: "{w:u8-wa-alaykum}" }
+          - { label: Welcome her, text: "{w:u8-marhaban-biki}" }
+          - { label: Set off, text: "{w:hayya}" }
+      - type: text
+        text: |
+          The last letters of bika, biki and bikum change with the person you speak to. You do not choose by how friendly you feel. You choose by who is in front of you: one boy, one girl, or three or more boys or men, or a mixed group of three or more people. Two people, and a group of women or girls, have other forms not learned here.
+
+          A visitor may greet you in another way, or in another language. Smile, answer kindly and welcome them. You do not have to be perfect. A warm face matters too, and a teacher can help you with the rest.
+      - type: more
+        title: Where these phrases come from
+        text: |
+          The greeting, its reply and the welcome words are in this grammar book.
+        source: "w:thatcher-arabic-grammar"
+
+  - id: practise
+    title: Sort the phrases
+    minutes: 4
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: What job does each phrase do in this lesson?
+        categories:
+          - { id: welcome, label: "Says welcome" }
+          - { id: answer, label: "Answers a greeting" }
+          - { id: go, label: "Invites to set off" }
+        items:
+          - { id: i1, text: "{w:ahlan}", category: welcome, feedback: "ahlan wa-sahlan is a warm welcome." }
+          - { id: i2, text: "{w:u8-wa-alaykum}", category: answer, feedback: "It starts with wa, and, and gives the peace back." }
+          - { id: i3, text: "{w:hayya}", category: go, feedback: "hayyā binā means let us go." }
+          - { id: i4, text: "{w:marhaban}", category: welcome, feedback: "marḥaban means welcome." }
+        hint: "Look at the meaning of each phrase in the table."
+      - type: choice
+        id: group
+        evidence: guided
+        prompt: Three boys arrive together. Which welcome is meant for them?
+        options:
+          - { id: kum, text: "{w:u8-marhaban-bikum}", correct: true, feedback: "Yes. bikum is for three or more boys or men, or a mixed group of three or more people." }
+          - { id: ka, text: "{w:u8-marhaban-bika}", feedback: "bika speaks to one boy or man." }
+          - { id: ki, text: "{w:u8-marhaban-biki}", feedback: "biki speaks to one girl or woman." }
+        unsure: "Look at the three forms in the table and their meanings."
+        hint: "Find the meaning that says more than one person."
+
+  - id: transfer
+    title: A new arrival
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Before you speak, count the visitors. Then notice whether the person is a boy or a girl. Those two facts choose the ending.
+      - type: story
+        text: |
+          Later, one boy arrives on his own. He smiles and waits. You want a welcome that is meant for him.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which welcome fits him?
+        options:
+          - { id: ka, text: "{w:u8-marhaban-bika}", correct: true, feedback: "Yes. bika is for one boy or man." }
+          - { id: ki, text: "{w:u8-marhaban-biki}", feedback: "biki is the form for one girl or woman." }
+          - { id: kum, text: "{w:u8-marhaban-bikum}", feedback: "bikum is for three or more boys or men, or a mixed group of three or more people. He is one person." }
+        unsure: "Count the visitors, then ask whether it is a boy or a girl."
+        hint: "The ending after marḥaban shows who is spoken to."
+        retry:
+          prompt: "A girl arrives next, on her own. Which welcome fits?"
+          options:
+            - { id: ki, text: "{w:u8-marhaban-biki}", correct: true, feedback: "Yes. biki is for one girl or woman." }
+            - { id: ka, text: "{w:u8-marhaban-bika}", feedback: "bika is the form for one boy or man." }
+            - { id: kum, text: "{w:u8-marhaban-bikum}", feedback: "bikum is for three or more boys or men, or a mixed group of three or more people. She is one person." }
+
+recall:
+  - { id: ar-g06.u8.l29.r1, q: "What is the reply to as-salāmu ʿalaykum?", a: "{w:u8-wa-alaykum}" }
+  - { id: ar-g06.u8.l29.r2, q: "Which welcome is for one girl, and which for three or more boys or men, or a mixed group of three or more people?", a: "marḥaban biki is for one girl. marḥaban bikum is for three or more boys or men, or a mixed group of three or more people." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards: one boy, one girl, a mixed group of three people. Write marḥaban bika, marḥaban biki and marḥaban bikum on three slips and match them. Then, with a partner, take turns: one says as-salāmu ʿalaykum, the other replies wa-ʿalaykumu as-salāmu and adds a welcome.

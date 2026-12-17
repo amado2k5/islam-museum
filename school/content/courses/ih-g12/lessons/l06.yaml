@@ -1,0 +1,158 @@
+id: ih-g12.u2.l6
+unit: ih-g12.u2
+number: 6
+slug: the-temporary-job
+title: The temporary job
+question: What happens when temporary work lasts?
+outcome:
+  id: ih-g12.u2.o2
+  can: follow events from 1961 to 1980 step by step without guessing anyone's mind
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: stop, term: recruitment stop, plain: "the end of new hiring under the arrangement" }
+  - { id: joining, term: family joining, plain: "relatives coming to live with someone who has already moved" }
+  - { id: inference, term: inference, plain: "something worked out from clues and not stated by the source" }
+sources: ["w:ih12-bpb-recruitment", "w:ih12-aa-1964"]
+
+steps:
+  - id: open
+    title: A plan and what followed
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia reads that work under the 1961 agreement between West Germany and Turkey was meant to be time-limited. "So everyone went home," she says. Her classmate Adam asks what happened, not what was meant.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a plan for time-limited work tell you about what people later did?
+        options:
+          - id: record
+            text: Only what was planned; what happened needs its own record.
+            correct: true
+            feedback: "Yes. A plan and an outcome are two claims."
+          - id: home
+            text: That all of them went home once their time was finished.
+            feedback: "This reads the plan as if it were the result."
+          - id: stay
+            text: That plans never work out, so most of them must have stayed.
+            feedback: "That is another guess. Look for what was recorded."
+        unsure: "Think of a plan you might make for a week. Does the plan show what happened?"
+        hint: "Ask whether a sentence about an aim is also a sentence about a result."
+
+  - id: read
+    title: From 1961 to 1980
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          According to bpb, a German federal agency, about 870,000 workers came from Turkey to West Germany before recruitment stopped in 1973. In the same period about half a million people went back.
+
+          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. The German Foreign Office says that the two-year limit first planned was set aside in 1964. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-bpb-recruitment"
+        text: "A bpb page on the 1961 agreement and what followed, restated in the school's words."
+      - type: more
+        title: A second official account
+        source: "w:ih12-aa-1964"
+        text: "A German Foreign Office page on the agreement, restated in the school's words."
+      - type: gloss
+        term: stop
+      - type: gloss
+        term: joining
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          Both things happened: many returned, and later many relatives came. Do not take one figure from the other to get "how many stayed". The facts given here do not show that the two figures count the same people, and they give no total of those who stayed.
+      - type: text
+        text: |
+          Read the numbers with their words. "About" means they are rounded. They are for workers who came from Turkey, and for people who went back, in the time before 1973. They do not tell us about workers from other places, or about Belgium, or about what happened to any one family.
+      - type: sequence
+        title: Four steps
+        items:
+          - { label: "1961", text: "A recruitment agreement for time-limited work." }
+          - { label: "Until 1973", text: "About 870,000 workers come from Turkey; about half a million people go back." }
+          - { label: "1973", text: "Recruitment stops." }
+          - { label: "1974 to 1980", text: "Many family members join workers." }
+      - type: example
+        title: A worked example
+        setup: "Check the sentence \"The stop made families move.\""
+        moves:
+          - { label: Stated, text: "Recruitment stopped in 1973. Later many family members joined workers." }
+          - { label: Not stated here, text: "Why each family moved." }
+          - { label: Safer, text: "After the stop, many family members joined workers, mainly women and children." }
+
+  - id: try
+    title: Stated or worked out?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-stated
+        evidence: guided
+        prompt: "Sort each line. Does the account of bpb above state it, or is it guessed?"
+        categories:
+          - { id: stated, label: Stated }
+          - { id: guess, label: Guessed }
+        items:
+          - { id: back, text: "About half a million people went back before 1973 ended recruitment.", category: stated, feedback: "The account gives this for the same period." }
+          - { id: family, text: "Many family members joined workers after the stop.", category: stated, feedback: "It gives 1974 to 1980." }
+          - { id: sad, text: "Those who went back were unhappy.", category: guess, feedback: "The account says nothing about feelings." }
+          - { id: intend, text: "Every worker first meant to leave.", category: guess, feedback: "The agreement was for time-limited work. That is not each person's mind." }
+        hint: "Could you point to the words that say it?"
+
+  - id: repair
+    title: Plans can change
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is a mistake to think a temporary plan stays temporary. Record what happened, step by step. Then say where the record stops: it gives numbers and dates, not what each person wanted or why they chose.
+
+          The strongest other view deserves a fair hearing. Someone may say that the plan largely worked, since many people did go back. The returns support part of that. The later family movement shows it is not the whole account.
+
+  - id: transfer
+    title: A made-up scheme
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up scheme offered one-year posts in 1990. A record shows that in 1995 some of those hired still lived in the town. What is fair?"
+        options:
+          - id: both
+            text: The posts were for one year, and some of those hired were there in 1995.
+            correct: true
+            feedback: "Yes. It states the plan and the later record, with nothing added."
+          - id: meant
+            text: Those people had always meant to stay, whatever the posts said.
+            feedback: "That is a claim about their minds, which no record here gives."
+          - id: failed
+            text: The scheme failed, because a post offered for one year ought to have ended after one year.
+            feedback: "This is a verdict. The record does not say what the scheme aimed at for people's homes."
+        reason:
+          prompt: Why?
+          options:
+            - { id: two, text: "A plan and a later fact are different claims and need their own support.", correct: true, feedback: "Yes. Hold them side by side." }
+            - { id: five, text: "A record made five years after a plan is made too late for anyone to trust it.", feedback: "Nothing shows that. The question is what the record says." }
+            - { id: town, text: "Towns do not keep records of where people live.", feedback: "The case gives a record, and you have no source for that claim." }
+        unsure: "Which part was planned in 1990, and which part was noted in 1995?"
+        hint: "Give each year its own sentence."
+        retry:
+          prompt: "Another one. A made-up club planned to run for one term. It is still meeting three years later. What can you write?"
+          options:
+            - { id: state, text: "It was planned for one term and still meets three years later.", correct: true, feedback: "Yes. Plan and result, side by side." }
+            - { id: love, text: "It still meets because its members love it so much.", feedback: "That may be so, but nothing here says why." }
+            - { id: never, text: "Its organisers never truly intended it to stop after one term, whatever they said.", feedback: "The plan says one term. You cannot rewrite it from the result." }
+
+recall:
+  - { id: ih-g12.u2.l6.r1, q: "According to bpb, what happened between 1974 and 1980?", a: "Many family members, mainly women and children, joined workers who had come from Turkey." }
+  - { id: ih-g12.u2.l6.r2, q: "Why should you not subtract half a million from 870,000 to say how many stayed?", a: "The page gives two figures for the period and no total of who stayed; they are not shown to be the same people." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "planned" and "happened". Fill them from the four steps of the lesson. Under them, write one thing you would like to know that neither column says.
