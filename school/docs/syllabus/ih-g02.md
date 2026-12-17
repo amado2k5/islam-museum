@@ -114,11 +114,11 @@ Verses: 2:127, 9:40, 14:37, 59:9. Reports: B3, B3905, B3932. Museum records: eve
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 25 | Where did they stop near Madinah? | Put Quba before Madinah | event/hijra-journey-to-medina |
-| 26 | Who came to greet them? | Choose welcomers | 59:9; event/hijra |
-| 27 | Where was a mosque built? | Say on land the owners offered | B3932 |
-| 28 | Why is this journey remembered? | Say Muslims count years from it | event/hijra |
+| 26 | What did people do when he came? | Choose a welcome | 59:9; museum journey record; B3932 |
+| 27 | What was built in Madinah? | Say a mosque; he asked the owners about the price of the land | B3932; museum mosque record |
+| 28 | What is this journey called? | Say it is called the Hijrah and years are counted from it | museum Hijri calendar record |
 
-**Investigation (with a grown-up, 10 minutes):** draw a welcome door. **Check:** A and B, picture or short-phrase choices.
+**Investigation (with a grown-up, 10 minutes):** draw a welcome picture. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking Madinah was the start of the story.
 **Repair:** the story began in Makkah.
 
@@ -140,3 +140,5 @@ Verses: 2:127, 9:40, 14:37, 59:9. Reports: B3, B3905, B3932. Museum records: eve
 ## Final exhibition
 
 "My journey": the child moves a marker on a picture map from Makkah to Madinah and says one thing at each place.
+
+After the reviews of 17 December 2026 some lessons changed (no den play, no door greeting by a child, Uthman, Ruqayya and Umar no longer named, three nights in the cave); the lesson records are the current text.

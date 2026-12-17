@@ -1,0 +1,174 @@
+id: ih-g02.u1.l4
+unit: ih-g02.u1
+number: 4
+slug: dry-valley
+title: What grows in a dry valley?
+question: What grows in a dry valley?
+outcome:
+  id: ih-g02.u1.o4
+  can: draw a dry valley with few plants and no crops
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/ih-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:14:37
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which drawing looks more like the dry valley in our story?
+    options:
+    - id: a
+      text: Rocks and dry sand.
+      correct: true
+      feedback: Yes. It looks dry.
+    - id: b
+      text: Rows of fruit trees.
+      feedback: Those are crops that need water.
+    unsure: That is fine. Hear the story again.
+    hint: Think of what the verse says about crops.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-dry-valley
+    caption: A made-up dry valley, not Makkah itself.
+  - type: story
+    text: 'The verse speaks of a valley without crops.
+
+
+      Crops are food plants grown in fields.
+
+
+      Plants need water to grow.
+
+
+      Where there is little water, fields are hard.
+
+
+      Prophet Ibrahim asked Allah to give fruit.
+
+
+      Now a made-up story of today.
+
+
+      Omar draws a made-up dry valley.
+
+
+      He colours the sand yellow.
+
+
+      He adds some grey rocks.
+
+
+      He adds one small bush.
+
+
+      He leaves out fields of crops.
+
+
+      Then he tells Mum what the verse says.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar draws today.
+    moves:
+    - label: Sand
+      text: He draws yellow sand.
+    - label: Bush
+      text: He adds one small bush.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:14:37
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which drawing is it most like?
+    categories:
+    - id: dry
+      label: Dry valley
+    - id: farm
+      label: Green farm
+    items:
+    - id: i1
+      text: Rocks and sand
+      category: dry
+      feedback: Yes. It looks dry.
+    - id: i2
+      text: Rows of fruit trees
+      category: farm
+      feedback: Yes. It looks like a farm.
+    - id: i3
+      text: One small bush on sand
+      category: dry
+      feedback: Yes. Only little grows.
+    hint: Look for how much water each one needs.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the verse say about that valley?
+    options:
+    - id: a
+      text: It had no crops.
+      correct: true
+      feedback: Yes. That is what the verse says.
+    - id: b
+      text: It had many big farms.
+      feedback: The verse says it had no crops.
+    unsure: That is fine. Hear the story again.
+    hint: Think of the word crops in the verse.
+    retry:
+      prompt: A made-up garden gets no water. What may happen?
+      options:
+      - id: a
+        text: Plants find it hard to grow.
+        correct: true
+        feedback: Yes. Plants need water.
+      - id: b
+        text: Plants grow bigger and bigger.
+        feedback: Without water, plants struggle.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Little grows without water."
+  - type: figure
+    asset: ih-g02-small-bush
+    caption: A made-up bush.
+  - type: figure
+    asset: ih-g02-dry-valley
+    caption: A made-up dry valley, not Makkah itself.
+recall:
+- id: ih-g02.u1.l4.r1
+  q: Did the verse say the valley had crops?
+  a: No. It had none.
+- id: ih-g02.u1.l4.r2
+  q: What did Prophet Ibrahim ask Allah to give?
+  a: Fruit.
+paper:
+  title: One bush
+  text: Draw one bush on the sand.
+adult_note: Look at a potted plant and talk about water.
