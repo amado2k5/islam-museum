@@ -1,0 +1,143 @@
+id: is-g05.u8.l32
+unit: is-g05.u8
+number: 32
+slug: a-new-sharing-case
+title: A case you have not seen
+question: Can you solve a new shared-resource case?
+outcome:
+  id: is-g05.u8.o32
+  can: solve a new sharing case and explain how to check it
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: explain, term: explain, plain: "to say what you chose and why" }
+sources: ["q:4:58", "q:5:8"]
+
+steps:
+  - id: open
+    title: The reading corner
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A library has one quiet corner with two cushions. Today four children want it. Maryam has a book to finish for a talk. Two friends want to read a joke book together. Tariq feels tired and wants to rest now.
+      - type: text
+        text: |
+          You have not seen this case before. You do have tools. You can name things, ask questions, choose a rule and check it. Take them one at a time.
+      - type: figure
+        asset: is-g05-pic-reading-corner
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should you find out first?
+        options:
+          - { id: need, text: What each child needs and by when., correct: true, feedback: "Yes. You learn the needs before you choose a rule." }
+          - { id: seat, text: Which child sat down first., feedback: "Arriving first does not show who needs the corner." }
+          - { id: pick, text: Which child you like best., feedback: "Liking someone is not a fair reason." }
+        unsure: What do you not yet know about each child?
+        hint: Think about why each child has come.
+
+  - id: read
+    title: Four steps
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          In plain words, the first verse says to return trusts and judge justly. The second says strong dislike must not make you unfair.
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          The verse ends by saying that Allah hears and sees.
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse also asks people to stand firm for Allah.
+        applies: |
+          These verses do not speak about cushions. They ask for justice. The steps below are one way to try.
+      - type: text
+        text: |
+          Solve a new case in four steps. Name the shared thing and the people. Ask what each needs. Choose a rule and give a reason. Then say how you will check it. You can *explain* your choice to everyone.
+      - type: gloss
+        term: explain
+      - type: figure
+        asset: is-g05-u8-solve-steps
+      - type: example
+        title: A worked example
+        setup: "Two children share one easel for twenty minutes."
+        moves:
+          - { label: Needs, text: "Both want to finish a painting." }
+          - { label: Rule and reason, text: "Take turns, so both get the easel." }
+          - { label: Check, text: "Ask if each finished. If not, change the turns." }
+
+  - id: try
+    title: Build a solution
+    minutes: 3
+    blocks:
+      - type: order
+        id: solve
+        evidence: guided
+        prompt: Put the four steps in order for the reading corner.
+        items:
+          - { id: name, text: Name the corner and the four children. }
+          - { id: ask, text: Ask what each child needs. }
+          - { id: rule, text: Choose a rule and give a reason. }
+          - { id: check, text: Check if the rule worked. }
+        orders:
+          - [name, ask, rule, check]
+        why: "You name the case, learn the needs, choose a rule and then check it."
+        hint: A rule comes after you know the needs.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: "Maryam has a talk soon. Tariq needs rest now. The friends can wait. There are two cushions. Which plan fits?"
+        options:
+          - { id: maryam, text: "Maryam and Tariq sit quietly first. Then the friends have a turn.", correct: true, feedback: "Yes. It uses both cushions and everyone gets a turn." }
+          - { id: keep, text: "Maryam keeps both cushions until her talk.", feedback: "Her need is real, but one cushion would do." }
+          - { id: none, text: "Each child has the corner alone, one at a time.", feedback: "That leaves a cushion empty while others wait." }
+        unsure: How many children can sit at once?
+        hint: Check each need, and count the seats.
+
+  - id: transfer
+    title: A new case
+    minutes: 2
+    blocks:
+      - type: choice
+        id: bench
+        evidence: independent
+        prompt: "Two clubs want the big work table at lunch. Painting is allowed there. One must finish a sign today. One meets to chat. What is fair?"
+        options:
+          - { id: paint, text: "Ask both, give painters today, agree a chat time, and check.", correct: true, feedback: "Yes. It hears both, fits the need and plans a check." }
+          - { id: chat, text: "Give the table to the chat club, because they meet often.", feedback: "Meeting often does not show who needs it today." }
+          - { id: fast, text: Whoever runs there first keeps it., feedback: "Running fast is not a reason." }
+        reason:
+          prompt: What makes that choice fair?
+          options:
+            - { id: need, text: "It listens, fits today's need and can be changed.", correct: true, feedback: "Yes. All three help." }
+            - { id: rule, text: It never needs to be checked., feedback: "A fair rule can be checked." }
+            - { id: more, text: It favours the club with more people., feedback: "The case did not say how many there are." }
+        unsure: Which club has something that must happen today?
+        hint: Look for the word that shows which club cannot wait.
+        retry:
+          prompt: "Another. Two children share one paint tray. One paints a big sea. One paints one small shell. What is fair?"
+          options:
+            - { id: fit, text: "Ask both, give the sea more blue, then check they have enough.", correct: true, feedback: "Yes. It hears, fits the need and checks." }
+            - { id: split, text: Split every colour in half and do not ask., feedback: "Equal halves may not suit different pictures." }
+            - { id: grab, text: Let each one grab what they can., feedback: "Grabbing leaves the slower child with less." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "For the work table, write four lines: Name it. Ask. Choose. Check."
+        criteria:
+          - I named the thing and the people.
+          - I wrote what each club needs, or what to ask.
+          - I gave a rule with a reason.
+          - I said how to check it.
+
+recall:
+  - { id: is-g05.u8.l32.r1, q: What are the four steps for a sharing case?, a: "Name it, ask the needs, choose a rule with a reason, and check it." }
+  - { id: is-g05.u8.l32.r2, q: "What do verses 4:58 and 5:8 both ask for?", a: Justice. }
+
+paper:
+  title: On paper
+  text: |
+    Invent a small case about one shared thing and two people. Write four lines: Name, Ask, Choose, Check. If you like, swap the needs and try again.

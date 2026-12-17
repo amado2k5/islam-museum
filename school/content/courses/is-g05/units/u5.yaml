@@ -1,0 +1,314 @@
+id: is-g05.u5
+number: 5
+slug: unit-5
+title: A good fast
+question: What makes a fast a good fast?
+intro: Grade 4 showed that Ramadan is a month of fasting. In this unit you follow a fasting day from before dawn to sunset. You also think about words and getting ready. Fasting is a duty only after religious maturity, for people who can meet its conditions.
+lessons:
+- is-g05.u5.l17
+- is-g05.u5.l18
+- is-g05.u5.l19
+- is-g05.u5.l20
+likely_error: Thinking a fast is only about food.
+repair: The reports ask for good speech too.
+summary_points:
+- Suhur is the meal before dawn. A report says there is a blessing in it.
+- The daily fasting period ends at sunset, when the fast is broken with iftar. A report says not to delay.
+- A good fast takes care of words and actions, not only food.
+- Families get ready together, with ease for those who are ill or travelling.
+key_visual: is-g05-u5-day-line
+handout:
+  title: My fasting day line
+  task: Draw a long line. Mark dawn near the left and sunset near the right. Put suhur left of dawn and iftar at sunset. Between dawn and sunset write two calm sentences.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g05.u5.inv
+  title: A day line from dawn to sunset
+  minutes: 20
+  brief: Make a day line for a made-up family. Put their meals in the right places, then add the words a good fast needs.
+  steps:
+  - id: meals
+    title: Place the meals
+    minutes: 9
+    blocks:
+    - type: story
+      text: The grown-ups in the Rahman family are fasting today. You have four cards. Put them in order, then copy them onto a line.
+    - type: safety
+      title: Who fasts?
+      text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
+    - type: order
+      id: day
+      evidence: guided
+      prompt: Put the day in order.
+      items:
+      - id: suhur
+        text: The grown-ups eat suhur.
+      - id: dawn
+        text: Dawn comes.
+      - id: day
+        text: The fasting day goes on.
+      - id: iftar
+        text: The sun sets and they eat iftar.
+      orders:
+      - - suhur
+        - dawn
+        - day
+        - iftar
+      why: Suhur comes before dawn. Iftar comes when the sun sets.
+      hint: Which card happens while it is still dark?
+  - id: draw
+    title: Draw the line
+    minutes: 6
+    blocks:
+    - type: text
+      text: 'Draw one long line with space at both ends. Write dawn near the left and sunset near the right. Put suhur left of dawn. Put iftar at sunset. In order it reads: suhur, dawn, the day, sunset and iftar.'
+    - type: selfcheck
+      id: line
+      prompt: Check your line.
+      criteria:
+      - Suhur is before dawn.
+      - Iftar is at sunset.
+      - No person or face is drawn.
+  - id: words
+    title: Add good words
+    minutes: 5
+    blocks:
+    - type: choice
+      id: middle
+      evidence: independent
+      prompt: In the middle of the day, someone says something rude to Mr Idris. What goes on the line?
+      options:
+      - id: calm
+        text: '"I am fasting," said calmly, twice.'
+        correct: true
+        feedback: Yes. That is the answer the report gives.
+      - id: back
+        text: A rude name back.
+        feedback: The report says a fasting person should not behave badly.
+      - id: hide
+        text: He stays upset and never asks anyone for help.
+        feedback: Anyone who is hurt or worried can ask for help.
+      unsure: What does the first report about insults say?
+      hint: Look for the calm answer.
+      retry:
+        prompt: Another one. Someone asks Mr Idris to say something false to get a turn. What goes on the line?
+        options:
+        - id: truth
+          text: He tells the truth and waits his turn.
+          correct: true
+          feedback: Yes. Words should be true.
+        - id: fib
+          text: A small fib, since it is not food.
+          feedback: A fib is false speech.
+        - id: push
+          text: He pushes in.
+          feedback: That is behaving badly.
+  product: A day line with dawn, sunset, suhur, iftar and two good sentences.
+  self_check:
+  - Suhur sits before dawn on my line.
+  - Iftar sits at sunset.
+  - I added two calm or true sentences.
+  paper: Draw the line on paper. Write the four events under it in order. Add your two good sentences in the middle.
+checks:
+  a:
+    id: is-g05.u5.ca
+    title: Check A
+    items:
+    - id: is-g05.u5.ca.1
+      goal: is-g05.u5.o17
+      kind: recall
+      rationale: Recall of suhur from lesson 17.
+      type: choice
+      prompt: Which meal is suhur?
+      options:
+      - id: a
+        text: The meal before dawn.
+        correct: true
+        feedback: Yes. It is eaten before the fast begins.
+      - id: b
+        text: The meal at sunset.
+        feedback: That meal ends the fast. It has another name.
+      - id: c
+        text: The meal in the middle of the day.
+        feedback: A fasting person does not eat then.
+      unsure: Think about the time of day when the sky is still dark.
+      hint: Is it before or after the fast?
+    - id: is-g05.u5.ca.2
+      goal: is-g05.u5.o18
+      kind: meaning
+      rationale: Meaning of not delaying iftar, from lesson 18.
+      type: choice
+      prompt: What does it mean not to delay breaking the fast?
+      options:
+      - id: a
+        text: To break the fast when its time comes, without putting it off.
+        correct: true
+        feedback: Yes. Delay means putting something off.
+      - id: b
+        text: To break the fast before the sun sets.
+        feedback: That ends the fast too soon.
+      - id: c
+        text: To eat as fast as you can.
+        feedback: Speed of eating is not what the report is about.
+      unsure: What does the word delay mean?
+      hint: Think about when the eating starts, not how quickly.
+    - id: is-g05.u5.ca.3
+      goal: is-g05.u5.o19
+      kind: source
+      rationale: Source use from lesson 19.
+      type: choice
+      show: h:bukhari-1894
+      prompt: Read the report. What does it say a fasting person should say twice if insulted?
+      options:
+      - id: a
+        text: That they are fasting.
+        correct: true
+        feedback: Yes. That is the calm answer in the report.
+      - id: b
+        text: A sharper insult.
+        feedback: The report says a fasting person should not behave badly.
+      - id: c
+        text: That they will answer after the fast has ended.
+        feedback: The report does not say that.
+      unsure: Read the report again, to the end.
+      hint: Look for the words the person says about themselves.
+    - id: is-g05.u5.ca.4
+      goal: is-g05.u5.o20
+      kind: apply
+      rationale: Planning with the verse, from lesson 20.
+      type: choice
+      prompt: A family is planning for Ramadan. One grown-up will be travelling. What fits the verse they read?
+      options:
+      - id: a
+        text: Plan with the grown-ups for the travel days, since the verse names travellers.
+        correct: true
+        feedback: Yes. The verse names people on a journey.
+      - id: b
+        text: Say the traveller must do the same as everyone.
+        feedback: The verse gives travellers a different way.
+      - id: c
+        text: Stop all plans until the travel is over.
+        feedback: The family can still get ready for the other days.
+      unsure: Who does the verse name besides the ill?
+      hint: Think about people on a journey.
+    - id: is-g05.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at the error that a fast is only about food.
+      type: choice
+      prompt: During a fast, Uncle Hamid tells an untrue story about a friend. Someone says, "It is fine. You did not eat anything." What is the best reply?
+      options:
+      - id: a
+        text: A good fast cares about true words too, not only food.
+        correct: true
+        feedback: Yes. The reports ask for good speech.
+      - id: b
+        text: Right. Words have nothing to do with fasting.
+        feedback: The report about false speech says more than that.
+      - id: c
+        text: Only if the story was told loudly.
+        feedback: A quiet false story is still false.
+      unsure: What did the two reports in this unit ask besides leaving food?
+      hint: Think about words as well as food.
+  b:
+    id: is-g05.u5.cb
+    title: Check B
+    items:
+    - id: is-g05.u5.cb.1
+      goal: is-g05.u5.o18
+      kind: recall
+      rationale: Recall of iftar from lesson 18.
+      type: choice
+      prompt: When does iftar happen?
+      options:
+      - id: a
+        text: When the sun has set.
+        correct: true
+        feedback: Yes. The daily fasting period ends at sunset, and iftar breaks the fast.
+      - id: b
+        text: At dawn.
+        feedback: Dawn is when the fast starts.
+      - id: c
+        text: In the middle of the day.
+        feedback: The fast is still going then.
+      unsure: Where is the sun when the fast ends?
+      hint: It is the end of the fasting day.
+    - id: is-g05.u5.cb.2
+      goal: is-g05.u5.o19
+      kind: meaning
+      rationale: Meaning of a good fast, from lesson 19.
+      type: choice
+      prompt: Which picture of a good fast is closest?
+      options:
+      - id: a
+        text: No food or drink, for Allah, with true words and fair actions.
+        correct: true
+        feedback: Yes. Words and actions matter too.
+      - id: b
+        text: No food or drink, with any words at all.
+        feedback: The reports ask for more than that.
+      - id: c
+        text: Never speaking all day.
+        feedback: Kind and true words are good. Silence is not the aim.
+      unsure: Think about the report on false speech.
+      hint: Which answer has more than food in it?
+    - id: is-g05.u5.cb.3
+      goal: is-g05.u5.o17
+      kind: source
+      rationale: Source use from lesson 17.
+      type: choice
+      show: h:bukhari-1923
+      prompt: Read the report. What reason does it give for suhur?
+      options:
+      - id: a
+        text: There is a blessing in it.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: b
+        text: It gives strength, so nobody feels hungry all day.
+        feedback: An early meal may help, but the report gives a different reason.
+      - id: c
+        text: It must be a large meal.
+        feedback: The report does not say how much to eat.
+      unsure: Read the report again. What is in suhur?
+      hint: Look for what the report says the meal holds.
+    - id: is-g05.u5.cb.4
+      goal: is-g05.u5.o20
+      kind: apply
+      rationale: Planning with the sources, from lesson 20.
+      type: choice
+      prompt: Which job belongs on a ready for Ramadan list?
+      options:
+      - id: a
+        text: Choose simple suhur food with a grown-up.
+        correct: true
+        feedback: Yes. It helps the early meal go well.
+      - id: b
+        text: Plan to skip rest every night.
+        feedback: Tired people may find the morning hard.
+      - id: c
+        text: Decide which friends must fast.
+        feedback: Nobody should press a friend to fast. Fasting is not required before maturity.
+      unsure: Think about the early meal and about kindness.
+      hint: Which job helps the family and is its own to do?
+    - id: is-g05.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at the error that a fast is only about food.
+      type: choice
+      prompt: Mr Hadi is fasting. He finds a coin and knows it belongs to his sister. What fits a good fast?
+      options:
+      - id: a
+        text: Give it back to her and say where he found it.
+        correct: true
+        feedback: Yes. A good fast includes honest actions.
+      - id: b
+        text: Keep it, because keeping money is not eating.
+        feedback: Acting falsely is named in the report, besides food.
+      - id: c
+        text: Keep it until iftar, then it is fine.
+        feedback: The time of day does not change whose coin it is.
+      unsure: Which choice is true in action?
+      hint: Ask who the coin belongs to.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }

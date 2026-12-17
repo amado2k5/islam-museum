@@ -1,0 +1,179 @@
+id: hd-g02.u1.l1
+unit: hd-g02.u1
+number: 1
+slug: say-it-three-times
+title: Say it three times
+question: How did Prophet Muhammad help people understand?
+outcome:
+  id: hd-g02.u1.o1
+  can: retell that he often said things three times so people understood
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: report
+  term: report
+  plain: words that tell what someone said or did
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend did not hear you. What helps?
+    options:
+    - id: a
+      text: Say it again slowly.
+      correct: true
+      feedback: Yes. A second try helps.
+    - id: b
+      text: Say it faster this time.
+      feedback: Fast words are harder to catch.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'Lina tells Sami a game rule.
+
+
+      Sami did not hear it.
+
+
+      Lina says it again slowly.
+
+
+      Then Sami understands.
+
+
+      Anas told us about Prophet Muhammad.
+
+
+      Often he said a thing three times.
+
+
+      He did this so people understood.
+
+
+      His listeners had more chances to hear.
+
+
+      Not everyone hears the first time.
+
+
+      That is fine for all of us.
+
+
+      Today we can say it again as often as needed.
+
+
+      Lina stays kind and says it again.
+
+
+      Sami is glad that she waited.'
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Watch how Lina helps.
+    moves:
+    - label: Say
+      text: Lina says the rule.
+    - label: Again
+      text: She says it once more, slowly.
+    - label: Check
+      text: Sami says the rule back.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: In Anas's report, how many times did he say things?
+    options:
+    - id: a
+      text: Three times.
+      correct: true
+      feedback: Yes. Three times, so people understood.
+    - id: b
+      text: Only once.
+      feedback: Anas told us he repeated words.
+    - id: c
+      text: Two times.
+      feedback: Close. Anas told us one more.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A small child does not catch your words. What helps?
+    options:
+    - id: a
+      text: Say them again, slowly.
+      correct: true
+      feedback: Yes. That is patient.
+    - id: b
+      text: Say them much faster.
+      feedback: Fast words are hard to follow.
+    - id: c
+      text: Use longer words this time.
+      feedback: Longer words can be harder.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Your friend asks, "What did you say?"
+      options:
+      - id: a
+        text: Say it again kindly.
+        correct: true
+        feedback: Yes. Kind and clear.
+      - id: b
+        text: Say, "Never mind."
+        feedback: Your friend still wants to hear.
+      - id: c
+        text: Say, "You should have listened."
+        feedback: Anyone can miss words. Try again kindly.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Ask your grown-up for a short message. Say it back or show it.
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u1.l1.r1
+  q: Why did he often say things three times?
+  a: So people understood.
+- id: hd-g02.u1.l1.r2
+  q: Who told us about it?
+  a: Anas.
+paper:
+  title: Say it back
+  text: Your grown-up says a short message. Say it back, then draw it.
+adult_note: Say one short instruction. Let your child say it back or show it.

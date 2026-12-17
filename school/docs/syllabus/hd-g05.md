@@ -10,7 +10,8 @@ No teacher or scholar has reviewed it and no child has tried the lessons.
 **Who it is for:** a child of ten or eleven who reads alone. Lessons take 8 to 12 minutes, with 200 to 340 core
 words, no sentence over 20 words, at most 3 new terms, and at least two pictures each.
 
-**Retrieval from Grade 4:** Sunnah and reports, honesty, care for animals. Each unit restates one idea.
+**Retrieval from Grade 4:** what the Sunnah and a report are, honesty, care for animals; Grade 4 also teaches telling a
+report from what a person adds, so this course takes it further, to finding it and paraphrasing it. Each unit restates one idea.
 
 **Not pre-empted (Grade 6, released):** the hadith of Jibril, intentions and speech, chains of narrators. Grade 6's
 reports (al-Bukhari 1, 3, 10, 50, 54, 107, 3461, 6018, 6094, 6491; Muslim 8, 2564, 2589) are not taught here. No chain

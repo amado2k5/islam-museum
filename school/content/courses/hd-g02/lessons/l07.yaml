@@ -1,0 +1,184 @@
+id: hd-g02.u2.l7
+unit: hd-g02.u2
+number: 7
+slug: keep-words
+title: Keep the words
+question: Can we change the words?
+outcome:
+  id: hd-g02.u2.o3
+  can: choose the message that was not changed
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A message says "two apples." What do you tell?
+    options:
+    - id: a
+      text: Two apples.
+      picture: hd-g02-apple
+      correct: true
+      feedback: Yes. Keep it the same.
+    - id: b
+      text: Some apples from the basket.
+      picture: is-g02-food-basket
+      feedback: That drops the number.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-apple
+  - type: story
+    text: 'Omar hears, "Buy two apples."
+
+
+      He goes to tell his sister.
+
+
+      He could say, "Buy many apples."
+
+
+      That would change the message.
+
+
+      He could say, "Get two apples, please."
+
+
+      The words are a little different.
+
+
+      The message is still the same.
+
+
+      A careful teller adds nothing new.
+
+
+      A careful teller drops nothing.
+
+
+      We tell reports about Prophet Muhammad with this care.
+
+
+      If Omar forgets, he can ask again.
+
+
+      Forgetting happens to everyone.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar tells it.
+    moves:
+    - label: Hear
+      text: Buy two apples.
+    - label: Tell
+      text: Get two apples, please.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the tellings.
+    categories:
+    - id: same
+      label: Kept the same
+    - id: changed
+      label: Changed
+    items:
+    - id: i1
+      text: Mum says one. You say one.
+      category: same
+      feedback: Yes. The same.
+      picture: is-g02-one-stone
+    - id: i2
+      text: Mum says one. You say five.
+      category: changed
+      feedback: The number changed.
+      picture: is-g02-five-stones
+    - id: i3
+      text: Mum says a quiet game. You say a quiet game.
+      category: same
+      feedback: Yes. The same.
+      picture: is-g02-window-light
+    hint: Check the words side by side.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Dad says, "Bring two cups." What do you tell Sami?
+    options:
+    - id: a
+      text: Bring two cups.
+      picture: hd-g02-two-cups
+      correct: true
+      feedback: Yes. Kept the same.
+    - id: b
+      text: Bring some cups.
+      picture: hd-g02-many-cups
+      feedback: That drops the number.
+    - id: c
+      text: Bring three cups.
+      picture: hd-g02-three-cups
+      feedback: That adds one more.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Grandma says, "Put the toy car in the box." What do you tell?
+      options:
+      - id: a
+        text: Put the toy car in the box.
+        picture: is-g02-toy-car
+        correct: true
+        feedback: Yes. The same.
+      - id: b
+        text: Put all the toys in the box.
+        picture: is-g02-toy-box
+        feedback: That adds more toys.
+      - id: c
+        text: Put the blocks in the box.
+        picture: is-g02-blocks
+        feedback: That changes what to put away.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell a short message without changing it.
+recall:
+- id: hd-g02.u2.l7.r1
+  q: What does a careful teller add?
+  a: Nothing new.
+- id: hd-g02.u2.l7.r2
+  q: What did Omar keep?
+  a: The message.
+paper:
+  title: Two apples
+  text: Draw two apples.
+adult_note: Play a message game. Check the meaning stayed the same.

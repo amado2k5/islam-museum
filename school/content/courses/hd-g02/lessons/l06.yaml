@@ -1,0 +1,174 @@
+id: hd-g02.u2.l6
+unit: hd-g02.u2
+number: 6
+slug: who-told-us
+title: Who told us?
+question: Who told us about three times?
+outcome:
+  id: hd-g02.u2.o2
+  can: say that Anas told us about three times
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: source
+  term: source
+  plain: where words came from
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone tells you some news. What can you ask?
+    options:
+    - id: a
+      text: Who told you this?
+      correct: true
+      feedback: Yes. Then you know where it came from.
+    - id: b
+      text: Is it a funny story?
+      feedback: You may ask that. It does not say who told it.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A report has a teller.
+
+
+      This one was told by Anas.
+
+
+      Anas told what Prophet Muhammad used to do.
+
+
+      He said words were repeated three times.
+
+
+      So we can say, "Anas told us."
+
+
+      Then we know where the words came from.
+
+
+      That place is called the source.
+
+
+      Lina tells Dad about the three times.
+
+
+      Dad asks, "Who told us this?"
+
+
+      Lina says, "Anas told us."
+
+
+      Dad smiles. Now he knows too.
+
+
+      Later you will learn more about tellers.'
+  - type: gloss
+    term: source
+  - type: example
+    title: Watch how
+    setup: Watch how to name the teller.
+    moves:
+    - label: Say
+      text: Anas told us.
+    - label: Then
+      text: Prophet Muhammad often said things three times.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who told this report?
+    options:
+    - id: a
+      text: Anas.
+      correct: true
+      feedback: Yes. Anas.
+    - id: b
+      text: Lina.
+      feedback: Lina is in our story. She did not tell it.
+    - id: c
+      text: Abdullah.
+      feedback: Abdullah is in another lesson's report.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend says, "Anas told us." What is Anas?
+    options:
+    - id: a
+      text: The person who told it.
+      correct: true
+      feedback: Yes. The teller.
+    - id: b
+      text: The person who hears it now.
+      feedback: We are the ones hearing it.
+    - id: c
+      text: The name of the lesson.
+      feedback: It is the name of a person.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: A new story starts, "Sami said..." What is Sami?
+      options:
+      - id: a
+        text: The teller.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The listener.
+        feedback: Sami is the one saying it.
+      - id: c
+        text: The place.
+        feedback: Sami is a person who speaks.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Anas told us."
+  - type: figure
+    asset: hd-g02-chat-bubbles
+recall:
+- id: hd-g02.u2.l6.r1
+  q: Who told this report?
+  a: Anas.
+- id: hd-g02.u2.l6.r2
+  q: What is a source?
+  a: Where words came from.
+paper:
+  title: Two bubbles
+  text: Draw two speech bubbles. Say who told the news.
+adult_note: Ask, "Who told you?" about a toy or game message.

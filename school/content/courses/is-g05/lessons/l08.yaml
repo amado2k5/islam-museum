@@ -1,0 +1,143 @@
+id: is-g05.u2.l8
+unit: is-g05.u2
+number: 8
+slug: thank-you-for-a-favour
+title: Thank you for a favour
+question: How did Prophet Sulayman answer a gift of understanding?
+outcome:
+  id: is-g05.u2.o8
+  can: say that Prophet Sulayman asked to be thankful for Allah's favour
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: favour, term: favour, plain: "a kind gift that someone gives you" }
+  - { id: thankful, term: thankful, plain: "glad for a gift and ready to say thank you" }
+sources: ["q:27:18-19"]
+
+steps:
+  - id: open
+    title: A new skill
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rami learns to read a whole page by himself for the first time. He feels proud and happy.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good way to answer a new gift like this?
+        options:
+          - { id: thank, text: "Be thankful and use it to do something good.", correct: true, feedback: "Yes. A gift can lead to thanks and to kind use." }
+          - { id: boast, text: "Tell others that they are not as good as him.", feedback: "That could hurt others. A gift is not for looking down." }
+          - { id: hide, text: "Never use it, in case it goes away.", feedback: "Using a gift well is a good way to care for it." }
+        unsure: "Think about what makes a gift grow."
+        hint: "What can a gift do for other people?"
+
+  - id: read
+    title: Read about Prophet Sulayman
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The Qur'an tells how Prophet Sulayman understood an ant. The ant told the other ants to go into their homes. That way Sulayman and his armies would not step on them without knowing.
+
+          An ant is very small. Sulayman understood what it said. In the next verse he answers with a request to his Lord.
+
+          Sulayman asks to thank Allah for favour to him and his parents. He asks to do good that pleases Allah. He asks to join Allah's good servants. The Arabic adds: by Your mercy.
+
+          In the old English, slaves means devoted servants.
+
+          Think about what a person might do after receiving a kind favour.
+
+          Some people say thank you with words. Others also say it by doing something good with what they got.
+      - type: figure
+        asset: is-g05-pic-ant-path
+      - type: figure
+        asset: is-g05-u2-three-asks
+      - type: text
+        text: "In plain words: Sulayman smiled at the ant's words and asked his Lord to help him be thankful."
+      - type: source
+        ref: "q:27:19"
+        teach_heading: What this verse says
+        teach: "Sulayman smiled and laughed at what the ant said. He asked his Lord to help him be thankful for favour to him and his parents."
+        applies: "He asked to do good that pleases Allah. He also asked, by Allah's mercy, to be among His good servants."
+      - type: more
+        title: Where the ant story comes from
+        source: "q:27:18-19"
+        text: "The ant speaks in verse 18 of Surah An-Naml. This lesson tells it in our own words. Verse 19 is shown above."
+      - type: gloss
+        term: favour
+      - type: gloss
+        term: thankful
+      - type: example
+        title: A worked example
+        setup: "A pupil retells what Sulayman asked."
+        moves:
+          - { label: First, text: "To be thankful for Allah's favour to him and his parents." }
+          - { label: Second, text: "To do good that pleases Allah." }
+          - { label: Third, text: "By Allah's mercy, to be among His good servants." }
+
+  - id: try
+    title: What did he ask?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which did Sulayman ask for in verse 27:19?
+        categories:
+          - { id: asked, label: "He asked this" }
+          - { id: not, label: "Not in this verse" }
+        items:
+          - { id: i1, text: "To be thankful for Allah's favour.", category: asked, feedback: "This is the first thing in the verse." }
+          - { id: i2, text: "To do good that pleases Allah.", category: asked, feedback: "This is in the verse too." }
+          - { id: i3, text: "To have a larger palace.", category: not, feedback: "The verse says nothing about a palace." }
+          - { id: i4, text: "To be among Allah's good servants.", category: asked, feedback: "This is the last thing he asks." }
+          - { id: i5, text: "To be the richest of all people.", category: not, feedback: "Riches are not in this verse." }
+        hint: "Read the end of the verse once more."
+
+  - id: use
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Aya finds that she is good at explaining maths. A classmate is stuck on a sum.
+      - type: choice
+        id: maths
+        evidence: independent
+        prompt: Which answer is closest to Sulayman's way?
+        options:
+          - { id: help, text: "Be thankful for the skill and help patiently.", correct: true, feedback: "Yes. She is grateful and uses the gift to do good." }
+          - { id: show, text: "Solve it fast to show how clever she is.", feedback: "That shows off the gift and does not help much." }
+          - { id: keep, text: "Keep the skill to herself.", feedback: "Sulayman also asked to do good. Sharing is a way to do that." }
+        reason:
+          prompt: Why is this close to Sulayman's way?
+          options:
+            - { id: two, text: "He asked to be thankful and to do good.", correct: true, feedback: "Right. Those two ideas are in the verse." }
+            - { id: win, text: "He asked to win every contest.", feedback: "The verse says nothing about contests." }
+            - { id: quiet, text: "He asked to stay silent.", feedback: "The verse says he spoke to his Lord." }
+        unsure: "What did he ask to do after being thankful?"
+        hint: "Think about two things in the verse, one about thanks and one about action."
+        retry:
+          prompt: "Another one. Ben finds he can fix a broken book cover. What is closest to Sulayman's way?"
+          options:
+            - { id: fix, text: "Be glad for the skill and mend a book that someone needs.", correct: true, feedback: "Yes. Thanks and good use together." }
+            - { id: sell, text: "Keep the skill only for his own books.", feedback: "Sulayman asked to do good. Mending for others is a way to do that." }
+            - { id: mock, text: "Laugh at people who cannot do it.", feedback: "That is not using a gift for good." }
+      - type: selfcheck
+        id: card
+        prompt: "On paper, write one thing to be thankful for and one good thing to do with it."
+        criteria:
+          - "I wrote something I am glad for."
+          - "I wrote a good way to use it."
+
+recall:
+  - { id: is-g05.u2.l8.r1, q: "What did Sulayman ask to be when he spoke in verse 27:19?", a: "Thankful for favour to him and his parents, doing good, and among Allah's good servants by His mercy." }
+  - { id: is-g05.u2.l8.r2, q: "Why did Sulayman smile in the verse?", a: "He smiled and laughed at what the ant said." }
+
+paper:
+  title: On paper
+  text: |
+    Draw three cards: thank, do good, be good. Under each, write one thing a pupil in a story could do, such as helping to tidy.

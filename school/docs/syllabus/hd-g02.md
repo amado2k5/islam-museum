@@ -26,7 +26,7 @@ Reports, Sahih al-Bukhari or Sahih Muslim only: B12, B95, B5049, B6018, B6017, B
 | 1 | How did Prophet Muhammad help people understand? | Retell: he said things three times | B95 |
 | 2 | What does a listener do? | Choose looking, waiting and being quiet | B95 |
 | 3 | What happens when we rush? | Match a rushed message to a mix-up | B95 |
-| 4 | Why did Prophet Muhammad like to hear Qur'an? | Retell the report of Ibn Masud | B5049 |
+| 4 | How did Prophet Muhammad like to hear the Qur'an? | Retell the report of Ibn Masud | B5049 |
 
 **Investigation (with a grown-up, 10 minutes):** say a short message and pass it back. **Check:** A and B, picture or short-phrase choices.
 **Likely error:** thinking listening means only staying still.
@@ -113,7 +113,7 @@ Reports, Sahih al-Bukhari or Sahih Muslim only: B12, B95, B5049, B6018, B6017, B
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 25 | Which neighbour do you give to first? | Point to the nearest door on a picture | B6020 |
+| 25 | In the report, which neighbour gets the gift? | Point to the nearest door on a picture | B6020 |
 | 26 | Is a tiny gift still a gift? | Retell not looking down on a small gift | B6017 |
 | 27 | Why add water to the soup? | Retell the soup report | M2625 |
 | 28 | What can we share when we have little? | Choose a little share | B6017; M2625 |

@@ -10,7 +10,7 @@ No teacher or scholar has reviewed it and no child has tried the lessons.
 **Who it is for:** a child of ten or eleven who reads alone. Lessons take 8 to 12 minutes, with 200 to 340 core
 words, no sentence over 20 words, at most 3 new terms, and at least two pictures each.
 
-**Retrieval from Grade 4:** nouns and gender, this (masculine and feminine), places.
+**Retrieval from Grade 4:** school and home nouns, gender, hadha and hadhihi, fi (in) and ala (on).
 
 **Not pre-empted (Grade 6, released):** the present tense, roots and patterns, directions, the museum guide.
 Case endings are shown where they are read and not tested.
@@ -72,8 +72,8 @@ A small Qur'anic strand shows one verse whole. No Arabic teacher has checked the
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 13 | How do you say in? | Use fi | Thatcher |
-| 14 | How do you say on? | Use ala | Thatcher |
+| 13 | How do you make a sentence about a place? | Recall fi and ala, then say the thing first | Thatcher; Grade 4 |
+| 14 | How do you say behind and in front? | Use two new words | Thatcher |
 | 15 | How do you say under and beside? | Use two new words | Thatcher |
 | 16 | How do you describe a room? | Three sentences about a picture | Thatcher |
 
