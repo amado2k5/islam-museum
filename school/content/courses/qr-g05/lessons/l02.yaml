@@ -1,0 +1,134 @@
+id: qr-g05.u1.l2
+unit: qr-g05.u1
+number: 2
+slug: why-stop-at-the-end
+title: A breath and a thought
+question: Why do readers stop at a verse end?
+outcome:
+  id: qr-g05.u1.o2
+  can: say that a stop gives time to breathe and to think about the meaning
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: stop, term: stop, plain: "a short rest in reading, before going on" }
+  - { id: meaning, term: meaning, plain: "what the words are saying" }
+sources: ["q:94:1-4", "q:94:5-8", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Out of breath
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Adam reads a long list of sentences without any rest. Soon he runs short of breath. His cousin asks, "What did the last part say?" Adam is not sure.
+      - type: figure
+        asset: qr-g05-pic-garden-bench
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might help Adam?
+        options:
+          - { id: stop, text: "A short stop, to breathe and think.", correct: true, feedback: "Yes. A rest gives time for breath and for the meaning." }
+          - { id: fast, text: "Reading faster, so he finishes first.", feedback: "Rushing leaves even less time to think about the words." }
+          - { id: loud, text: "Reading louder than before.", feedback: "A louder voice does not give breath or time to think." }
+        unsure: "Think about what people do when they need air."
+        hint: "Ask what a runner does between two laps."
+      - type: text
+        text: |
+          Reading is not a race. A reader who can breathe can think about each part.
+          That is why readers plan where to rest.
+
+  - id: read
+    title: Read with rests
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: stop
+      - type: gloss
+        term: meaning
+      - type: text
+        text: |
+          A verse end is a good place to rest. Many readers stop there. A rest gives time to breathe. It also gives time to think about the meaning.
+
+          You will read eight verses of surah 94, in two parts. In these verses, Allah speaks to Prophet Muhammad.
+      - type: source
+        ref: "q:94:1-4"
+        teach_heading: The first half
+        teach: |
+          These verses tell of an opened heart, a heavy load taken away and a name raised high.
+      - type: source
+        ref: "q:94:5-8"
+        teach_heading: The second half
+        teach: |
+          Verses 5 and 6 say that ease comes with hardship. Verse 7 asks him to keep working hard. Verse 8 asks him to turn to his Lord.
+      - type: figure
+        asset: qr-g05-u1-stop-breath
+      - type: more
+        title: Is a stop ever a must?
+        text: "A well-known poem on recitation by Ibn al-Jazari says no stop is required or forbidden by itself. There must be a reason."
+        source: "w:muqaddima-jazariyya"
+
+  - id: try
+    title: Try it aloud
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Read this in English: \"With hardship comes ease. Again, with hardship comes ease.\""
+        moves:
+          - { label: Read, text: "Say the first sentence." }
+          - { label: Rest, text: "Stop and take a breath." }
+          - { label: Think, text: "Ask what the sentence told you." }
+          - { label: Go on, text: "Then read the next one." }
+      - type: sort
+        id: gifts
+        evidence: guided
+        prompt: What can a stop give you? Sort each idea.
+        categories:
+          - { id: yes, label: "A stop can give this" }
+          - { id: no, label: "A stop does not give this" }
+        items:
+          - { id: i1, text: "Time to take a breath.", category: yes, feedback: "Yes. A rest gives you air." }
+          - { id: i2, text: "Time to think about what you just read.", category: yes, feedback: "Yes. The meaning has a moment to settle." }
+          - { id: i3, text: "A new word added to the verse.", category: no, feedback: "Stopping adds nothing to the words." }
+          - { id: i4, text: "A score for how you sound.", category: no, feedback: "A stop is a rest, not a score. A teacher checks sound." }
+        hint: "Think about what happens in the quiet moment."
+      - type: text
+        text: |
+          No sound rule is taught in this unit. A teacher or reciter checks how you sound.
+      - type: text
+        text: |
+          A rest is short. You breathe, you think, and you carry on.
+          Listen to a reciter and notice the quiet moments between verses.
+
+  - id: use
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: poem
+        evidence: independent
+        prompt: Maya reads her own short poem aloud. She wants listeners to follow it. What should she do?
+        options:
+          - { id: rest, text: "Rest at the end of each idea, to breathe and let it land.", correct: true, feedback: "Yes. A rest helps the reader and the listener." }
+          - { id: run, text: "Join all the ideas with no rest at all.", feedback: "Without rests, breath runs short and ideas blur together." }
+          - { id: odd, text: "Stop after every single word.", feedback: "That breaks each idea into pieces." }
+        unsure: "Think about where a listener needs time."
+        hint: "Ask where one idea has just finished."
+        retry:
+          prompt: "Another one. Sam reads a recipe to a grown-up in the kitchen. Where should he rest?"
+          options:
+            - { id: a, text: "After each step, so it can be done.", correct: true, feedback: "Yes. The rest gives time to act and think." }
+            - { id: b, text: "After every letter.", feedback: "That would hide the meaning of the step." }
+            - { id: c, text: "Nowhere until the very end.", feedback: "The listener would miss steps." }
+
+recall:
+  - { id: qr-g05.u1.l2.r1, q: "What two things can a stop give a reader?", a: "Time to breathe and time to think about the meaning." }
+  - { id: qr-g05.u1.l2.r2, q: "Where do many readers stop?", a: "At the end of a verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a row of three boxes for three sentences. Draw a small resting chair between each pair. Under each chair write "breathe" and "think".

@@ -1,0 +1,133 @@
+id: qr-g05.u2.l5
+unit: qr-g05.u2
+number: 5
+slug: find-a-small-sign
+title: A tiny mark
+question: What are the small signs above a line?
+outcome:
+  id: qr-g05.u2.o5
+  can: find a pause sign in a verse and say it guides a stop
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pause-sign, term: pause sign, plain: "a small mark between words that guides a reader about stopping" }
+  - { id: pause, term: pause, plain: "a short stop before reading on" }
+sources: ["q:31:19", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: What is that mark?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia spots a tiny raised mark in the middle of a verse. She has not seen it before. "Do I say it?" she asks.
+      - type: figure
+        asset: qr-g05-pic-magnifier
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might a tiny mark between two words do?
+        options:
+          - { id: guide, text: "Help a reader decide about stopping.", correct: true, feedback: "Yes. Pause signs guide where to rest." }
+          - { id: word, text: "Add one more word to say aloud.", feedback: "A sign is not a word. You do not say it." }
+          - { id: none, text: "Nothing at all. It is only decoration.", feedback: "These marks carry a message about stopping." }
+        unsure: "Think about signs on a road. Are they words you say?"
+        hint: "Ask what a mark can tell a reader to do."
+      - type: text
+        text: |
+          Look at the mark, then look around it. It sits high, between two words, and takes no space in the sentence.
+          A new reader can miss it easily.
+
+  - id: read
+    title: Look closely
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: pause
+      - type: gloss
+        term: pause-sign
+      - type: text
+        text: |
+          Some verses carry small signs above the line. Not every small mark is a pause sign. Some marks help you say a word. A pause sign stands between two words.
+
+          You will find one in verse 19 of surah 31. The verse is advice to be calm and gentle.
+      - type: verse
+        ref: "q:31:19"
+        marks:
+          - { words: [6], label: "A pause sign stands just after this word." }
+        teach: |
+          This verse says to walk in a modest way and lower your voice. It says the harshest of voices is the donkey's.
+      - type: figure
+        asset: qr-g05-u2-sign-spot
+      - type: more
+        title: Where the meanings come from
+        text: "The Tanzil Project supplies the text shown here. It lists what each pause sign means."
+        source: "w:tanzil-pause-marks"
+      - type: text
+        text: |
+          Pause signs are not the same in every verse. Some verses have none at all, and some have several.
+          Each sign has its own name and meaning. You will meet three of them in the next lessons.
+
+  - id: try
+    title: Hunt for the sign
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "You want to find the sign in verse 19."
+        moves:
+          - { label: Start, text: "Start at the right, at word 1." }
+          - { label: Move, text: "Move left, one word at a time." }
+          - { label: Spot, text: "After word 6, look for a tiny mark on its own." }
+      - type: verse
+        ref: "q:31:19"
+        numbered: true
+      - type: choice
+        id: where
+        evidence: guided
+        prompt: Between which words does the sign stand?
+        options:
+          - { id: six, text: "Between word 6 and word 7.", correct: true, feedback: "Yes. It comes just after word 6." }
+          - { id: one, text: "Between word 1 and word 2.", feedback: "Look further to the left in the verse." }
+          - { id: end, text: "After the very last word.", feedback: "That is where the verse ends. Look inside the verse." }
+        unsure: "Compare with the marked verse above."
+        hint: "Count words from the right until you meet the mark."
+      - type: text
+        text: |
+          No sound rule is taught in this unit. A teacher or reciter checks how you sound.
+      - type: text
+        text: |
+          When you find a sign, do not hurry past it. Notice where it stands, and remember the two words around it.
+          That helps you find it again.
+
+  - id: use
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: new-mark
+        evidence: independent
+        prompt: A friend finds a tiny mark between two words in another verse. What is a careful first step?
+        options:
+          - { id: check, text: "Check what the mark means, or ask a teacher.", correct: true, feedback: "Yes. Each sign has a set meaning, so check it." }
+          - { id: say, text: "Say the mark as if it were a letter.", feedback: "A pause sign is not a letter you read out." }
+          - { id: guess, text: "Make up a meaning from its shape.", feedback: "A guess can become a habit. Look it up." }
+        unsure: "Who or what can tell you the meaning for sure?"
+        hint: "Think about where you can check instead of guessing."
+        retry:
+          prompt: "Another one. A mark stands between two words. Is it read aloud?"
+          options:
+            - { id: no, text: "No. It guides the reader about stopping.", correct: true, feedback: "Yes. You do not say it." }
+            - { id: yes, text: "Yes. It is the longest word in the verse.", feedback: "It is a mark, not a word." }
+            - { id: always, text: "Yes, at the end of every verse.", feedback: "It is a sign between words, not something you say." }
+
+recall:
+  - { id: qr-g05.u2.l5.r1, q: "What does a pause sign guide a reader about?", a: "About stopping, between two words." }
+  - { id: qr-g05.u2.l5.r2, q: "Do you say a pause sign aloud?", a: "No. It is a sign, not a word." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw five boxes in a row for words. Draw a tiny star between box 3 and box 4. Say what the star could remind a reader to think about.

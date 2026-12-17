@@ -1,0 +1,366 @@
+id: qr-g05.u8
+number: 8
+slug: unit-8
+title: Explain a repeated idea
+question: How do you explain an idea that returns?
+intro: Now you explain one idea that returns. You choose ease or care, show two references and add nothing. Then
+  you check your own words.
+lessons:
+- qr-g05.u8.l29
+- qr-g05.u8.l30
+- qr-g05.u8.l31
+- qr-g05.u8.l32
+likely_error: Adding a feeling the verses do not give.
+repair: Restate the verses only.
+summary_points:
+- Ease returns in 94:5 and 94:6.
+- Care for an orphan returns in 93:6 and 93:9.
+- Restate the verse first, then mark your own thought.
+- Check your explanation before you share it.
+- A teacher or reciter checks how you sound, not this course.
+key_visual: qr-g05-u8-guide-page
+handout:
+  title: My guide page
+  task: Write your idea at the top. Add two references and a restatement. Then write I think, followed by one line.
+    Tick the four checks.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u8.inv
+  title: Make your own guide page
+  minutes: 20
+  brief: Make one page that helps another reader find a repeated idea. Choose ease or care.
+  steps:
+  - id: choose
+    title: Choose and find
+    minutes: 7
+    blocks:
+    - type: source
+      ref: q:94:5-6
+      teach: With hardship comes ease. The verses say it twice.
+    - type: source
+      ref: q:93:9
+      teach: Allah asks Prophet Muhammad not to treat an orphan harshly.
+    - type: choice
+      prompt: A page is about care. Which second verse helps?
+      options:
+      - id: six
+        text: 93:6, about shelter for an orphan.
+        feedback: Yes. It is another place about care.
+        correct: true
+      - id: five
+        text: 94:5, about ease.
+        feedback: That is about ease.
+      - id: one
+        text: 93:1, about the morning.
+        feedback: That names a time of day.
+      unsure: Which verse speaks of an orphan too?
+      hint: Find the other orphan verse.
+      id: second
+      evidence: guided
+  - id: write
+    title: Restate and mark
+    minutes: 6
+    blocks:
+    - type: example
+      title: A worked example
+      setup: One page was about ease.
+      moves:
+      - label: References
+        text: 94:5 and 94:6.
+      - label: Restate
+        text: With hardship comes ease.
+      - label: Mine
+        text: I think this can help someone keep trying.
+    - type: sort
+      prompt: Sort these lines for a guide page.
+      categories:
+      - id: keep
+        label: Keep
+      - id: cut
+        label: Cut
+      items:
+      - id: i1
+        text: With hardship comes ease.
+        category: keep
+        feedback: This restates the verses.
+      - id: i2
+        text: Ease comes on Monday.
+        category: cut
+        feedback: No date is given.
+      - id: i3
+        text: I think this can give courage.
+        category: keep
+        feedback: It is marked as your own thought.
+      - id: i4
+        text: The orphan felt scared.
+        category: cut
+        feedback: No verse here says that.
+      hint: Look for added details.
+      id: keep-cut
+      evidence: guided
+  - id: test
+    title: Test your page
+    minutes: 7
+    blocks:
+    - type: teachback
+      id: explain
+      prompt: Explain your idea aloud or on paper. Give two references and one thought of your own.
+      model: Ease with hardship returns in 94:5 and 94:6. With hardship comes ease. I think this can help someone
+        keep trying.
+      criteria:
+      - I gave two references.
+      - I restated without adding.
+      - I marked my own thought.
+    - type: choice
+      prompt: A friend adds that the verses promise quick ease. What do you say?
+      options:
+      - id: cut
+        text: The verses give no date, so cut quick.
+        feedback: Yes. Keep to the verses.
+        correct: true
+      - id: keep
+        text: Keep quick to cheer people up.
+        feedback: A kind aim does not make it the verses.
+      - id: more
+        text: Add the word very quick.
+        feedback: That adds even more.
+      unsure: Do the verses name a time?
+      hint: Compare with the verses.
+      retry:
+        prompt: A new one. A friend adds that the verses say every hard thing is easy. What do you say?
+        options:
+        - id: cut
+          text: The verses say with hardship, not that it is easy.
+          feedback: Yes. Keep what they say.
+          correct: true
+        - id: 'yes'
+          text: Agree, because ease is named.
+          feedback: Ease named does not mean a hard thing is easy.
+        - id: half
+          text: Say half of hard things are easy.
+          feedback: That adds a number.
+      id: quick
+      evidence: independent
+  product: A guide page with an idea, two references, a restatement and your own thought.
+  self_check:
+  - I named one idea.
+  - I gave two references.
+  - I added no feeling or date.
+  - My own thought is marked.
+  paper: 'Draw four boxes on a sheet: idea, references, restatement and my thought. Fill each box.'
+checks:
+  a:
+    id: qr-g05.u8.ca
+    title: Check A
+    items:
+    - id: qr-g05.u8.ca.1
+      goal: qr-g05.u8.o29
+      kind: recall
+      rationale: Recall from lesson 29.
+      type: choice
+      prompt: Where does ease return?
+      options:
+      - id: sharh
+        text: In al-Sharh, verses 5 and 6.
+        feedback: Yes.
+        correct: true
+      - id: duha
+        text: In al-Duha, verses 9 and 10.
+        feedback: Those ask for care.
+      - id: both
+        text: Once in each surah.
+        feedback: Ease is named only in al-Sharh.
+      unsure: Think of the two boxes.
+      hint: It is in one surah.
+    - id: qr-g05.u8.ca.2
+      goal: qr-g05.u8.o31
+      kind: meaning
+      rationale: Meaning of restating, from lesson 31.
+      type: choice
+      prompt: To restate a verse means to
+      options:
+      - id: own
+        text: say its meaning in your own words, adding nothing.
+        feedback: Yes.
+        correct: true
+      - id: story
+        text: turn it into a new story.
+        feedback: A story adds details.
+      - id: copy
+        text: copy it letter by letter.
+        feedback: That is copying.
+      unsure: Think of the glass of water.
+      hint: Keep meaning, change words.
+    - id: qr-g05.u8.ca.3
+      goal: qr-g05.u8.o30
+      kind: source
+      rationale: Source use from lesson 30.
+      show: q:94:5
+      type: choice
+      prompt: Which reference names the verse shown?
+      options:
+      - id: five
+        text: '94:5.'
+        feedback: Yes. Surah 94, verse 5.
+        correct: true
+      - id: swap
+        text: 5:94.
+        feedback: The surah comes first.
+      - id: nine
+        text: '93:9.'
+        feedback: That verse speaks of an orphan.
+      unsure: Surah first, then verse.
+      hint: Find the surah number.
+    - id: qr-g05.u8.ca.4
+      goal: qr-g05.u8.o32
+      kind: apply
+      rationale: Applying lesson 32's checks.
+      type: choice
+      prompt: A card says care returns, gives 93:6 and 93:9, and says the orphan laughed. What is wrong?
+      options:
+      - id: added
+        text: A detail was added.
+        feedback: Yes. The verses give no laugh.
+        correct: true
+      - id: refs
+        text: There are too many references.
+        feedback: Two references are right.
+      - id: idea
+        text: There is no idea.
+        feedback: Care is named.
+      unsure: Run the four checks.
+      hint: Look for what the verses do not say.
+    - id: qr-g05.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at adding a feeling.
+      type: choice
+      prompt: 'A sign says: Wait here. Which retelling adds nothing?'
+      options:
+      - id: plain
+        text: Please stay in this spot until it is time.
+        feedback: Please stay is fair, but until it is time was added.
+      - id: same
+        text: Stay in this spot.
+        feedback: Yes. It keeps the request and adds nothing.
+        correct: true
+      - id: calm
+        text: Stay in this spot and feel calm.
+        feedback: A feeling was added.
+      unsure: Does the sign name a time or a feeling?
+      hint: Keep only what is there.
+  b:
+    id: qr-g05.u8.cb
+    title: Check B
+    items:
+    - id: qr-g05.u8.cb.1
+      goal: qr-g05.u8.o30
+      kind: recall
+      rationale: Recall from lesson 30.
+      type: choice
+      prompt: Give the two references for ease with hardship.
+      options:
+      - id: right
+        text: 94:5 and 94:6.
+        feedback: Yes.
+        correct: true
+      - id: orph
+        text: 93:6 and 93:9.
+        feedback: Those are about an orphan.
+      - id: lord
+        text: 93:11 and 94:8.
+        feedback: Those speak of your Lord.
+      unsure: Think of the ribbons.
+      hint: Both are in al-Sharh.
+    - id: qr-g05.u8.cb.2
+      goal: qr-g05.u8.o29
+      kind: meaning
+      rationale: Meaning of returning, from lesson 29.
+      type: choice
+      prompt: What does it mean that an idea returns?
+      options:
+      - id: again
+        text: It comes again in another place.
+        feedback: Yes.
+        correct: true
+      - id: leave
+        text: It goes away for good.
+        feedback: Returning is coming back.
+      - id: long
+        text: It is a long word.
+        feedback: Length is not the point.
+      unsure: Think of the split path.
+      hint: Think of seeing something twice.
+    - id: qr-g05.u8.cb.3
+      goal: qr-g05.u8.o31
+      kind: source
+      rationale: Source use from lesson 31.
+      show: q:93:9-10
+      type: choice
+      prompt: Which line restates the verses shown?
+      options:
+      - id: fair
+        text: Do not treat an orphan harshly or drive away someone who asks.
+        feedback: Yes. It keeps both and adds nothing.
+        correct: true
+      - id: cry
+        text: Comfort a crying orphan and someone hungry.
+        feedback: Crying and hunger were added.
+      - id: half
+        text: Do not treat an orphan harshly.
+        feedback: The part about the one who asks is missing.
+      unsure: Check both verses.
+      hint: Keep both parts.
+    - id: qr-g05.u8.cb.4
+      goal: qr-g05.u8.o32
+      kind: apply
+      rationale: Applying lesson 32's checks to lines.
+      type: sort
+      prompt: Which lines pass?
+      categories:
+      - id: pass
+        label: Passes
+      - id: fix
+        label: Needs fixing
+      items:
+      - id: i1
+        text: Care returns in 93:6 and 93:9.
+        category: pass
+        feedback: Idea and two references.
+      - id: i2
+        text: Care is in the Qur'an somewhere.
+        category: fix
+        feedback: No references.
+      - id: i3
+        text: I think care matters.
+        category: pass
+        feedback: It is marked as your own thought.
+      - id: i4
+        text: The verses promise a gift today.
+        category: fix
+        feedback: A time was added.
+      hint: Ask what each line adds or misses.
+    - id: qr-g05.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer task aimed at adding a feeling.
+      type: choice
+      prompt: A note says Ali returned a book. Which retelling adds nothing?
+      options:
+      - id: plain
+        text: Ali brought the book back.
+        feedback: Yes. Same fact, new words.
+        correct: true
+      - id: glad
+        text: Ali happily brought the book back.
+        feedback: A feeling was added.
+      - id: late
+        text: Ali brought the book back late.
+        feedback: The note says nothing about late.
+      unsure: What is in the note?
+      hint: No new feeling or time.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

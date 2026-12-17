@@ -45,7 +45,7 @@ Meanings restate Pickthall's verses plainly.
 | --- | --- | --- | --- |
 | 5 | What are the small signs above a line? | Find a sign in a verse | 31:19 |
 | 6 | Which sign allows either way? | Recognise the sign jim | 31:19; 17:35 |
-| 7 | Which sign says stopping is better? | Recognise the sign for stopping | 2:111 |
+| 7 | Which sign says stopping is better? | Recognise the sign for stopping | 2:263 |
 | 8 | Which sign says going on is better? | Recognise the sign for going on | 28:11 |
 
 **Investigation:** match signs to cards. **Check:** A and B, five items each.
@@ -59,7 +59,7 @@ Meanings restate Pickthall's verses plainly.
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 9 | What two times does the surah name? | Restate 93:1-2 | 93:1-2 |
-| 10 | What is said next? | Restate 93:3 and say what it answers | 93:3 |
+| 10 | What does verse 3 tell Prophet Muhammad? | Restate 93:3 and say what it answers | 93:3 |
 | 11 | What is promised? | Restate 93:4-5 | 93:4-5 |
 | 12 | How do verses 1 to 5 fit together? | Retell the five verses | 93:1-5 |
 
@@ -91,7 +91,7 @@ Meanings restate Pickthall's verses plainly.
 | 17 | What does verse 1 ask? | Restate it | 94:1 |
 | 18 | What was lifted? | Restate verses 2 and 3 | 94:2-3 |
 | 19 | What was raised? | Restate verse 4 | 94:4 |
-| 20 | What comes after hardship? | Restate verses 5 and 6 | 94:5-6 |
+| 20 | What goes with hardship? | Restate verses 5 and 6 | 94:5-6 |
 
 **Investigation:** make a pair of picture cards. **Check:** A and B, five items each.
 **Likely error:** dropping the word with from the verses.
@@ -133,7 +133,7 @@ Meanings restate Pickthall's verses plainly.
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 29 | How do you choose a repeated idea? | Pick ease or care | 93; 94 |
+| 29 | How do you choose an idea that returns? | Pick ease or care | 93; 94 |
 | 30 | How do you show it in two verses? | Give two references | 94:5-6 |
 | 31 | How do you explain it without adding? | Restate, then say why it matters | 93:9-10 |
 | 32 | Can you explain a repeated idea? | Explain and check | 93; 94 |

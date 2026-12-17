@@ -1,0 +1,226 @@
+id: qr-g05.u3
+number: 3
+slug: unit-3
+title: Morning and night
+question: What does al-Duha begin with?
+intro: |
+  Surah al-Duha opens with two times of day. You read verses 1 to 5, restate them and keep their order. To hear the words, ask a teacher or reciter. There is no recording here.
+lessons: [qr-g05.u3.l9, qr-g05.u3.l10, qr-g05.u3.l11, qr-g05.u3.l12]
+likely_error: "Adding a story that is not in the verses."
+repair: "Restate only the verses. A teacher can tell you more."
+summary_points:
+  - "Verses 1 and 2 swear by the morning hours and the still night."
+  - "Verse 3 tells Prophet Muhammad that his Lord has not forsaken or hated him."
+  - "Verses 4 and 5 promise him that later is better, and that he will be content."
+  - "To retell the verses, keep their order and add nothing."
+key_visual: qr-g05-u3-five-verses
+handout:
+  title: My morning and night page
+  task: |
+    Fold a page into five boxes, one for each verse. Draw a small sign in each box, with no words. Write the verse number under each box.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u3.inv
+  title: Morning and night drawings
+  minutes: 20
+  brief: "You make two pictures with no writing, one for the morning and one for the night. Then you add the thought that follows."
+  steps:
+    - id: morning
+      title: Morning
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:93:1"
+          teach: This verse swears by the morning hours.
+        - type: choice
+          id: draw-morning
+          evidence: guided
+          prompt: "Which drawing fits verse 1 and adds no story?"
+          options:
+            - { id: sun, text: "A rising light over a field, with no people or words.", correct: true, feedback: "Yes. It shows the morning." }
+            - { id: trip, text: "A traveller starting a long trip.", feedback: "That adds a story that is not in the verse." }
+            - { id: night, text: "A moon over hills.", feedback: "That is the night, which verse 2 names." }
+          unsure: "Which time does verse 1 name?"
+          hint: "Look at the time named in verse 1."
+    - id: night
+      title: Night
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:93:2"
+          teach: This verse swears by the night when it is stillest.
+        - type: teachback
+          id: tell-night
+          prompt: "Draw a still night with no writing. Then say in one sentence what verse 2 names."
+          model: |
+            Verse 2 swears by the night when it is stillest.
+          criteria:
+            - "The sentence names the night."
+            - "The sentence says it is still or quiet."
+            - "The sentence adds no person or event."
+    - id: join
+      title: What follows
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "q:93:3"
+          teach: Verse 3 answers the oath. His Lord has not forsaken or hated Prophet Muhammad.
+        - type: choice
+          id: join-up
+          evidence: independent
+          prompt: "Which line goes under your two drawings?"
+          options:
+            - { id: right, text: "Then: your Lord has not forsaken you or hated you.", correct: true, feedback: "Yes. It follows the two times in the surah." }
+            - { id: story, text: "Then a traveller reached home.", feedback: "No traveller is in these verses." }
+            - { id: end, text: "Then the surah ends.", feedback: "More verses follow." }
+          unsure: "Read verse 3 again."
+          hint: "Ask what verse 3 says is not so."
+          retry:
+            prompt: "Which line fits under the drawings with nothing added?"
+            options:
+              - { id: keep, text: "His Lord has not left Prophet Muhammad.", correct: true, feedback: "Yes. It keeps to verse 3." }
+              - { id: rain, text: "It rained all night.", feedback: "No rain is named." }
+              - { id: gone, text: "Everyone went away.", feedback: "No one is said to go away." }
+  product: "A morning drawing and a night drawing with no writing, and one line under them."
+  self_check:
+    - "My first drawing shows the morning."
+    - "My second drawing shows a still night."
+    - "I added no story to the drawings."
+  paper: "Draw both pictures on one folded page. Write the line under them. Show a grown-up you trust if you like."
+checks:
+  a:
+    id: qr-g05.u3.ca
+    title: Check A
+    items:
+      - id: qr-g05.u3.ca.1
+        goal: qr-g05.u3.o9
+        kind: recall
+        rationale: "The two times named in verses 1 and 2, lesson 9."
+        type: choice
+        prompt: "What two times open al-Duha?"
+        options:
+          - { id: right, text: "The morning and the still night.", correct: true, feedback: "Yes." }
+          - { id: meal, text: "Noon and evening.", feedback: "Read verses 1 and 2 again." }
+          - { id: week, text: "The first day and the last day.", feedback: "The verses name times of day and night." }
+        unsure: "Think of the first two verses."
+        hint: "Both are times within a day and night."
+      - id: qr-g05.u3.ca.2
+        goal: qr-g05.u3.o10
+        kind: meaning
+        rationale: "What verse 3 says and to whom, lesson 10."
+        type: choice
+        prompt: "Which sentence restates verse 3?"
+        options:
+          - { id: right, text: "His Lord has not forsaken or hated Prophet Muhammad.", correct: true, feedback: "Yes." }
+          - { id: gift, text: "His Lord will give him a gift.", feedback: "That is closer to verse 5." }
+          - { id: night, text: "The night is long and dark.", feedback: "Verse 3 is not about the length of night." }
+        unsure: "What two things does verse 3 say are not so?"
+        hint: "Verse 3 names two things that are not true."
+      - id: qr-g05.u3.ca.3
+        goal: qr-g05.u3.o11
+        kind: source
+        show: "q:93:5"
+        rationale: "Reading the promise in verse 5, lesson 11."
+        type: choice
+        prompt: "With the verse shown, what follows the giving?"
+        options:
+          - { id: content, text: "He will be content.", correct: true, feedback: "Yes. The verse says so." }
+          - { id: rich, text: "He will have a big house.", feedback: "No house is named." }
+          - { id: sleep, text: "He will sleep.", feedback: "Sleep is not named." }
+        unsure: "Read the last words of the English meaning."
+        hint: "Look at the end of the verse."
+      - id: qr-g05.u3.ca.4
+        goal: qr-g05.u3.o12
+        kind: apply
+        rationale: "Retelling in order, lesson 12."
+        type: order
+        prompt: "Put these in the order of al-Duha."
+        items:
+          - { id: m, text: "Morning." }
+          - { id: c, text: "Not forsaken." }
+          - { id: g, text: "A gift that brings content." }
+        orders: [[m, c, g]]
+        why: "Morning is verse 1, not forsaken is verse 3, and the gift is verse 5."
+        hint: "Which idea is in the first verse?"
+      - id: qr-g05.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for the likely error: adding a story."
+        type: choice
+        prompt: "A younger pupil retells verses 1 and 2 and adds that a bird sang. What do you say?"
+        options:
+          - { id: keep, text: "Keep to the morning and the night. No bird is named.", correct: true, feedback: "Yes." }
+          - { id: add, text: "Add a cat too, so it is more fun.", feedback: "That adds more that is not there." }
+          - { id: stop, text: "Say nothing about the verses at all.", feedback: "The verses can be restated, just without extras." }
+        unsure: "Check the verses for a bird."
+        hint: "Compare the retelling with the two verses."
+  b:
+    id: qr-g05.u3.cb
+    title: Check B
+    items:
+      - id: qr-g05.u3.cb.1
+        goal: qr-g05.u3.o9
+        kind: recall
+        rationale: "Verse number of the night, lesson 9."
+        type: choice
+        prompt: "Which verse names the still night?"
+        options:
+          - { id: two, text: "Verse 2.", correct: true, feedback: "Yes." }
+          - { id: one, text: "Verse 1.", feedback: "Verse 1 names the morning." }
+          - { id: five, text: "Verse 5.", feedback: "Verse 5 speaks of giving." }
+        unsure: "Which comes after the morning?"
+        hint: "It comes right after the morning."
+      - id: qr-g05.u3.cb.2
+        goal: qr-g05.u3.o10
+        kind: meaning
+        rationale: "Who verse 3 speaks to, lesson 10."
+        type: choice
+        prompt: "In verse 3, who is the word you about?"
+        options:
+          - { id: pm, text: "Prophet Muhammad.", correct: true, feedback: "Yes." }
+          - { id: all, text: "Each pupil in your class.", feedback: "The verse speaks to him. Readers can learn from it." }
+          - { id: night, text: "The night.", feedback: "The night is sworn by, not spoken to." }
+        unsure: "Think about who Allah is speaking to."
+        hint: "Commentators name one person."
+      - id: qr-g05.u3.cb.3
+        goal: qr-g05.u3.o11
+        kind: source
+        show: "q:93:4"
+        rationale: "Reading the first promise, lesson 11."
+        type: choice
+        prompt: "With the verse shown, what is better?"
+        options:
+          - { id: later, text: "The later part.", correct: true, feedback: "Yes. It is better than the former." }
+          - { id: former, text: "The former part.", feedback: "The verse says the other one is better." }
+          - { id: same, text: "Both are the same.", feedback: "The verse compares them." }
+        unsure: "Find the words better than."
+        hint: "Look at which comes before the word than."
+      - id: qr-g05.u3.cb.4
+        goal: qr-g05.u3.o12
+        kind: apply
+        rationale: "Sorting verses into retelling, lesson 12."
+        type: sort
+        prompt: "Which verses do these ideas come from?"
+        categories:
+          - { id: open, label: "The opening oath (1-2)" }
+          - { id: after, label: "What follows (3-5)" }
+        items:
+          - { id: a, text: "By the morning hours.", category: open, feedback: "Part of the oath." }
+          - { id: b, text: "Your Lord has not forsaken you.", category: after, feedback: "This is verse 3." }
+          - { id: c, text: "By the night when it is stillest.", category: open, feedback: "Part of the oath." }
+          - { id: d, text: "Your Lord will give to you.", category: after, feedback: "This is verse 5." }
+        hint: "Which ideas start with By?"
+      - id: qr-g05.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for adding a story."
+        type: choice
+        prompt: "A class poster shows verse 3 with a picture of a lost child in a forest. What fits better?"
+        options:
+          - { id: words, text: "Use only the verse's two points, and no story picture.", correct: true, feedback: "Yes. The verse names no child in a forest." }
+          - { id: bigger, text: "Add a wolf to the picture.", feedback: "That adds even more to the verse." }
+          - { id: date, text: "Write a date for the story.", feedback: "No date or story is given." }
+        unsure: "Ask what the verse actually says."
+        hint: "Does the verse name a forest?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

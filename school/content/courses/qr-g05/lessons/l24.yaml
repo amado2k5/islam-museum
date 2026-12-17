@@ -1,0 +1,133 @@
+id: qr-g05.u6.l24
+unit: qr-g05.u6
+number: 24
+slug: ease-in-another-verse
+title: Ease in another verse
+question: Where else do ease and hardship meet?
+outcome:
+  id: qr-g05.u6.o24
+  can: read verse 185 of surah 2 beside al-Sharh and say what is alike and what differs
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ramadan, term: Ramadan, plain: "a month of the Muslim year when many Muslims fast" }
+  - { id: fasting, term: fasting, plain: "going without food and drink for a set time" }
+sources: ["q:2:185", "q:94:5-6"]
+
+steps:
+  - id: open
+    title: Sick or travelling
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: qr-g05-pic-bag-and-water
+      - type: story
+        text: |
+          In one home, a packed bag waits by the door. A glass of water stands by a bed. One person is about to travel. Another is unwell.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A verse speaks of fasting. What might it say about someone who is sick or travelling?
+        options:
+          - { id: care, text: "There is room for them, without hardship being the aim.", correct: true, feedback: "Read the verse and check." }
+          - { id: same, text: "Nothing at all about them.", feedback: "Look for the words sick and journey as you read." }
+          - { id: harsh, text: "They must take on extra hardship.", feedback: "Read the verse for the word ease." }
+        unsure: "Think what might make a hard time easier for them."
+        hint: "Think about how people treat someone who is ill."
+
+  - id: read
+    title: Verse 185
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: ramadan
+      - type: gloss
+        term: fasting
+      - type: text
+        text: |
+          You have read in al-Sharh that ease goes with hardship. Now you will find ease in a longer verse of another surah.
+      - type: source
+        ref: "q:94:5-6"
+        teach: "Verses 5 and 6 of al-Sharh say that with hardship comes ease, and say it again."
+      - type: verse
+        ref: "q:2:185"
+        marks:
+          - { words: [31], label: "The word for ease." }
+          - { words: [35], label: "The word for hardship." }
+        teach: |
+          This long verse speaks of Ramadan, the month the Qur'an was revealed. It tells of fasting. A person who is sick or travelling may make up the days later. Then it says Allah wants ease for you, not hardship.
+      - type: text
+        text: |
+          Now set it beside al-Sharh. Verses 5 and 6 say that with hardship comes ease. Verse 185 says Allah wants ease for you.
+
+          They share the ideas of ease and hardship. The words are related, but their endings differ. The settings differ too: one is about fasting, travel and illness.
+
+          This lesson gives no rule for you. Ask a grown-up you trust about your own fasting and health.
+      - type: text
+        text: |
+          A longer verse has many parts. Read it in pieces. First, the month and the Qur'an. Next, who may make up days later. Last, the line about ease.
+
+          Compare only what you see. Do not add a reason that is not there.
+      - type: figure
+        asset: qr-g05-u6-two-places
+      - type: example
+        title: A worked example
+        setup: "You compare the two places."
+        moves:
+          - { label: Alike, text: "Both speak of ease and hardship." }
+          - { label: Differ, text: "Verse 185 speaks of fasting, illness and travel." }
+          - { label: Care, text: "Neither one says that hard things never happen." }
+
+  - id: try
+    title: Alike or different
+    minutes: 3
+    blocks:
+      - type: sort
+        id: compare
+        evidence: guided
+        prompt: Sort each sentence.
+        categories:
+          - { id: both, label: "Fits both places" }
+          - { id: one, label: "Only verse 185" }
+        items:
+          - { id: i1, text: "It speaks of ease.", category: both, feedback: "Both places use the idea of ease." }
+          - { id: i2, text: "It speaks of fasting in Ramadan.", category: one, feedback: "Only verse 185 speaks of Ramadan." }
+          - { id: i3, text: "It speaks of hardship.", category: both, feedback: "Both places mention it." }
+          - { id: i4, text: "It speaks of a person who is travelling.", category: one, feedback: "Travel is in verse 185." }
+        hint: "Ask which idea you would find in al-Sharh."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil says, "Both places say the same thing in the same words." What is the best reply?
+        options:
+          - { id: care, text: "They share the ideas, but the words and settings are not identical.", correct: true, feedback: "Yes. You kept what is alike and what differs." }
+          - { id: agree, text: "Yes, they are copies of one another.", feedback: "Verse 185 is longer and speaks of fasting." }
+          - { id: none, text: "They have nothing to do with each other.", feedback: "Both speak of ease and hardship." }
+        reason:
+          prompt: Why check the setting?
+          options:
+            - { id: context, text: "The words around an idea show what it is about.", correct: true, feedback: "Yes. Verse 185 speaks about fasting." }
+            - { id: length, text: "A longer verse is always more important.", feedback: "Length does not decide that. Look at the subject." }
+        unsure: "What is the subject of verse 185?"
+        hint: "Read the start of verse 185 again."
+        retry:
+          prompt: "Two notes both say \"take it easy\". One is about a sore foot and one about a test. What is careful?"
+          options:
+            - { id: care, text: "The words match, but each note has its own subject.", correct: true, feedback: "Yes. The setting tells what each means." }
+            - { id: same, text: "Both notes are about a foot.", feedback: "Only one note speaks of a foot." }
+            - { id: none, text: "Neither note means anything.", feedback: "Each note has a clear meaning in its setting." }
+
+recall:
+  - { id: qr-g05.u6.l24.r1, q: "What does verse 185 of surah 2 say Allah wants for you?", a: "Ease, and not hardship." }
+  - { id: qr-g05.u6.l24.r2, q: "How does verse 185 differ from verses 5 and 6 of al-Sharh?", a: "It speaks about fasting in Ramadan, illness and travel, in different words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. Write "al-Sharh 5 and 6" on one and "verse 185" on the other. Write "ease" and "hardship" in both. Add "fasting, travel, illness" only to the second.

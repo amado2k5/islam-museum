@@ -1,0 +1,212 @@
+id: qr-g05.u1
+number: 1
+slug: unit-1
+title: Where to stop
+question: Where do you stop when you read?
+intro: |
+  In this unit you find where a verse ends. You learn why a rest helps, how to begin again and what a whole thought is. There is no recording here. A teacher or reciter checks how you sound.
+lessons: [qr-g05.u1.l1, qr-g05.u1.l2, qr-g05.u1.l3, qr-g05.u1.l4]
+likely_error: "Stopping wherever breath runs out."
+repair: "Try to stop where the meaning is whole, and ask a teacher."
+summary_points:
+  - "A verse ends after its last word, at its number."
+  - "A rest gives time to breathe and to think about the meaning."
+  - "After a rest at a verse end, begin at the next word."
+  - "A thought can carry on past a verse end, as in verses 1 to 3 of surah 93."
+key_visual: qr-g05-u1-map
+handout:
+  title: My stopping card
+  task: |
+    Fold a sheet into four boxes. In box 1 draw where a verse ends. In box 2 write why a rest helps. In box 3 write where to begin again. In box 4 write one whole thought of your own.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g05.u1.inv
+  title: Mark the rests
+  minutes: 15
+  brief: "Make a paper map of al-Sharh, surah 94, with eight verses. Mark where a reader can rest. No Arabic writing is needed."
+  steps:
+    - id: draw
+      title: Eight boxes
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:94:1-8"
+          teach_heading: The surah
+          teach: |
+            Here are the eight verses of surah 94. In them, Allah speaks to Prophet Muhammad.
+        - type: choice
+          id: how-many
+          evidence: guided
+          prompt: How many boxes do you need, one for each verse?
+          options:
+            - { id: eight, text: "Eight.", correct: true, feedback: "Yes. Surah 94 has eight verses." }
+            - { id: four, text: "Four.", feedback: "That is only the first half of the surah." }
+            - { id: one, text: "One.", feedback: "One box would hide where the verses end." }
+          unsure: "Count the verse numbers."
+          hint: "Look at the last verse number."
+    - id: rests
+      title: Mark the rests
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: rests
+          prompt: "On your eight boxes, put a small circle at each verse end. Say what a rest gives you."
+          model: |
+            I put eight circles, one after each verse. A rest at a verse end gives me time to breathe. It also gives me time to think about what the verse said.
+          criteria:
+            - "There is a circle after each of the eight boxes."
+            - "I named breath."
+            - "I named meaning."
+    - id: thought
+      title: Where does a thought carry on?
+      minutes: 5
+      blocks:
+        - type: choice
+          id: carry
+          evidence: guided
+          prompt: Which two verses make one thought about a load?
+          options:
+            - { id: two-three, text: "Verses 2 and 3.", correct: true, feedback: "Yes. Verse 3 tells which load verse 2 speaks of." }
+            - { id: one-eight, text: "Verses 1 and 8.", feedback: "Those are at the two ends of the surah." }
+            - { id: four-five, text: "Verses 4 and 5.", feedback: "Verse 4 speaks of a name, and verse 5 of ease." }
+          unsure: "Which verse begins with a word that points back?"
+          hint: "Find the verse that says more about a load."
+  product: "A paper map of surah 94 with rests marked."
+  self_check:
+    - "My map has eight boxes."
+    - "Each box has a circle at its end."
+    - "I drew a line joining verses 2 and 3."
+  paper: "Draw eight boxes on paper, number them, mark each end with a circle and join boxes 2 and 3."
+checks:
+  a:
+    id: qr-g05.u1.ca
+    title: Check A
+    items:
+      - id: qr-g05.u1.ca.1
+        goal: qr-g05.u1.o1
+        kind: recall
+        rationale: "Recall of the verse end from lesson 1."
+        type: choice
+        prompt: What marks the end of a verse?
+        options:
+          - { id: number, text: "Its number, after the last word.", correct: true, feedback: "Yes. The number stands after the last word." }
+          - { id: line, text: "The end of a line on the screen.", feedback: "A line can break inside a verse." }
+          - { id: mark, text: "The first word of the verse.", feedback: "That is where it begins." }
+        unsure: "Think of verse 1 of al-Sharh."
+        hint: "Ask what counts the verses."
+      - id: qr-g05.u1.ca.2
+        goal: qr-g05.u1.o2
+        kind: meaning
+        rationale: "Meaning of a stop, from lesson 2."
+        type: choice
+        prompt: What does a stop give a reader?
+        options:
+          - { id: time, text: "Time to breathe and think about the meaning.", correct: true, feedback: "Yes. That is what a rest is for." }
+          - { id: word, text: "An extra word to read.", feedback: "A stop adds no words." }
+          - { id: score, text: "A score for the reading.", feedback: "A stop is a rest, not a score." }
+        unsure: "Think about what a runner does."
+        hint: "Ask what happens in the quiet."
+      - id: qr-g05.u1.ca.3
+        goal: qr-g05.u1.o3
+        kind: source
+        show: "q:94:5-8"
+        rationale: "Finding the next word with the verses shown, from lesson 3."
+        type: choice
+        prompt: A reader stops at the end of verse 6. Where does the reader begin?
+        options:
+          - { id: seven, text: "At word 1 of verse 7.", correct: true, feedback: "Yes. Verse 7 comes next." }
+          - { id: five, text: "At word 1 of verse 5.", feedback: "Verse 5 comes before verse 6." }
+          - { id: eight, text: "At word 1 of verse 8.", feedback: "That skips verse 7." }
+        unsure: "Which number comes after 6?"
+        hint: "Follow the numbers in order."
+      - id: qr-g05.u1.ca.4
+        goal: qr-g05.u1.o4
+        kind: apply
+        rationale: "Telling a half thought, from lesson 4."
+        type: choice
+        prompt: Which of these is a half thought?
+        options:
+          - { id: half, text: "\"After we have eaten lunch...\"", correct: true, feedback: "Yes. You wait to hear what comes after." }
+          - { id: whole, text: "\"We have eaten lunch.\"", feedback: "This says something complete." }
+          - { id: other, text: "\"The door is shut.\"", feedback: "You know what this means." }
+        unsure: "Which one leaves you waiting?"
+        hint: "Ask if you still need to know more."
+      - id: qr-g05.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at stopping only where breath runs out."
+        type: choice
+        prompt: A pupil always stops in the middle of an idea when breath runs out. What helps?
+        options:
+          - { id: plan, text: "Breathe earlier, where an idea is complete, and ask a teacher.", correct: true, feedback: "Yes. Planning a rest keeps the meaning clear." }
+          - { id: push, text: "Never breathe until the page ends.", feedback: "Nobody needs to go without breath." }
+          - { id: rush, text: "Read faster so no breath is needed.", feedback: "Rushing hides the meaning." }
+        unsure: "Where does the meaning feel complete?"
+        hint: "Think about meaning, not only breath."
+  b:
+    id: qr-g05.u1.cb
+    title: Check B
+    items:
+      - id: qr-g05.u1.cb.1
+        goal: qr-g05.u1.o1
+        kind: recall
+        rationale: "Recall of verse ends from lesson 1."
+        type: choice
+        prompt: In surah 94, where does verse 4 end?
+        options:
+          - { id: last, text: "After its last word.", correct: true, feedback: "Yes. Every verse ends after its last word." }
+          - { id: first, text: "After its first word.", feedback: "Other words still follow." }
+          - { id: start, text: "Before its first word.", feedback: "That is where it starts." }
+        unsure: "Look for the number 4."
+        hint: "Think about the end, not the start."
+      - id: qr-g05.u1.cb.2
+        goal: qr-g05.u1.o2
+        kind: meaning
+        rationale: "Meaning of a stop in a new setting, lesson 2."
+        type: choice
+        prompt: Why might a reader rest at a verse end?
+        options:
+          - { id: both, text: "To breathe and think about what was said.", correct: true, feedback: "Yes. A rest helps with both." }
+          - { id: hide, text: "To hide from the listener.", feedback: "A rest is for breath and meaning." }
+          - { id: drop, text: "To leave out the next verse.", feedback: "A rest does not drop any words." }
+        unsure: "What two things need a moment?"
+        hint: "Ask what a quiet moment allows."
+      - id: qr-g05.u1.cb.3
+        goal: qr-g05.u1.o3
+        kind: source
+        show: "q:94:2-3"
+        rationale: "Using the next word with the verses shown, lesson 3."
+        type: choice
+        prompt: A reader stops at the end of verse 2. What is the next word?
+        options:
+          - { id: next, text: "Word 1 of verse 3.", correct: true, feedback: "Yes. It follows verse 2." }
+          - { id: same, text: "Word 1 of verse 2.", feedback: "That word has been read already." }
+          - { id: last, text: "The last word of verse 3.", feedback: "Verse 3 starts at word 1." }
+        unsure: "Which verse comes after verse 2?"
+        hint: "Move to the next number, then start at its first word."
+      - id: qr-g05.u1.cb.4
+        goal: qr-g05.u1.o4
+        kind: apply
+        rationale: "Thought across verses, lesson 4."
+        type: choice
+        prompt: Verses 1 and 2 of surah 93 name morning and night. Where is the thought completed?
+        options:
+          - { id: three, text: "In verse 3.", correct: true, feedback: "Yes. Verse 3 gives what the oath leads to." }
+          - { id: one, text: "Already in verse 1.", feedback: "Verse 1 only begins the oath." }
+          - { id: never, text: "Nowhere.", feedback: "Verse 3 finishes it." }
+        unsure: "Which verse says something about the Lord?"
+        hint: "Read on past the verse end."
+      - id: qr-g05.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at stopping where breath runs out, in a story."
+        type: choice
+        prompt: "A boy reads a story and stops after \"The little boat that\". What should he try?"
+        options:
+          - { id: on, text: "Rest where the idea is whole, not in the middle of it.", correct: true, feedback: "Yes. Choose a rest by meaning." }
+          - { id: stay, text: "Stop there, because he is tired.", feedback: "The listener is left waiting." }
+          - { id: quit, text: "Stop reading stories aloud.", feedback: "A small change in where he rests is enough." }
+        unsure: "Do you know what the boat did?"
+        hint: "Listen for whether the thought is finished."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

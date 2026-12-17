@@ -1,0 +1,337 @@
+id: qr-g05.u5
+number: 5
+slug: unit-5
+title: A heart made wide
+question: What does al-Sharh begin with?
+intro: Surah al-Sharh opens with questions about gifts to Prophet Muhammad. In this unit you restate a wide heart, a load taken off and a raised name. Then you read about ease with hardship.
+lessons:
+- qr-g05.u5.l17
+- qr-g05.u5.l18
+- qr-g05.u5.l19
+- qr-g05.u5.l20
+likely_error: Dropping the word with from the verses about hardship and ease.
+repair: The verses say that with hardship comes ease. Keep the word with, and give no date.
+summary_points:
+- Verse 1 asks a question that means Allah opened the heart of Prophet Muhammad wide.
+- 'Verses 2 and 3 form one thought: a heavy load was lifted.'
+- Verse 4 says his fame was raised high.
+- Verses 5 and 6 say that with hardship comes ease.
+key_visual: qr-g05-u5-four-gifts
+handout:
+  title: The opening of al-Sharh
+  task: Draw four boxes. Label them "wide heart", "load lifted", "name raised" and "ease with hardship". Under each, write one sentence in your own words. Underline the word with in the last box.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g05.u5.inv
+  title: Picture cards in pairs
+  minutes: 20
+  brief: Make cards that show the start of al-Sharh, with a few words of your own on each back. No verse is written out.
+  steps:
+  - id: one
+    title: The wide heart
+    minutes: 7
+    blocks:
+    - type: story
+      text: Verse 1 asks a question that means Allah did open the heart of Prophet Muhammad wide. Draw an open window as a sign for a wide, easy place.
+    - type: sort
+      id: pair
+      evidence: guided
+      prompt: Which sentence belongs on the back of the card?
+      categories:
+      - id: keep
+        label: Belongs
+      - id: add
+        label: Adds too much
+      items:
+      - id: i1
+        text: Allah opened his heart wide.
+        category: keep
+        feedback: It keeps to verse 1.
+      - id: i2
+        text: He heard a voice at dawn.
+        category: add
+        feedback: Verse 1 gives no such story.
+      - id: i3
+        text: The question means that Allah did it.
+        category: keep
+        feedback: Yes. It expects yes.
+      hint: Check for a story that is not in the verse.
+  - id: two
+    title: The load set down
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Now make a pair: a bag on a back, and the bag on the ground. This stands for verses 2 and 3, read together. Write one sentence on the back.'
+    - type: order
+      id: o
+      evidence: guided
+      prompt: Put the card steps in order.
+      items:
+      - id: a
+        text: Draw a bag on a back.
+      - id: b
+        text: Draw the bag set down.
+      - id: c
+        text: Write what verses 2 and 3 say in your own words.
+      orders:
+      - - a
+        - b
+        - c
+      - - b
+        - a
+        - c
+      why: Either drawing can come first. The sentence comes after the drawings.
+      hint: You need the pictures before you write under them.
+  - id: three
+    title: Name and ease
+    minutes: 5
+    blocks:
+    - type: choice
+      id: last
+      evidence: independent
+      prompt: Your last card pairs a raised lamp and a steep path with a bench. Which words go under the path?
+      options:
+      - id: with
+        text: With hardship comes ease.
+        correct: true
+        feedback: Yes. It keeps the word with.
+      - id: after
+        text: Ease comes after everything hard ends.
+        feedback: This drops the word with.
+      - id: none
+        text: Hard things never happen.
+        feedback: The verses speak of hardship.
+      unsure: Think of the bench on the hill.
+      hint: Keep the small word that joins hardship and ease.
+      retry:
+        prompt: Which words go under the raised lamp?
+        options:
+        - id: fame
+          text: Allah raised high his fame.
+          correct: true
+          feedback: Yes. This is verse 4.
+        - id: lamp
+          text: Allah gave him a lamp.
+          feedback: The lamp is only your picture sign.
+        - id: all
+          text: Everyone became famous.
+          feedback: Verse 4 speaks about Prophet Muhammad.
+  product: A set of picture cards, each with a picture on the front and your own words on the back.
+  self_check:
+  - My words add no story, date or place.
+  - Verses 2 and 3 are on one card pair.
+  - I kept the word with for verses 5 and 6.
+  - I drew no people.
+  paper: Fold paper into cards. Draw on one side and write on the other. Keep the drawings to objects and places.
+checks:
+  a:
+    id: qr-g05.u5.ca
+    title: Check A
+    items:
+    - id: qr-g05.u5.ca.1
+      goal: qr-g05.u5.o17
+      kind: recall
+      rationale: Recall of verse 1 from lesson 17.
+      type: choice
+      prompt: Verse 1 of al-Sharh asks about something Allah did for Prophet Muhammad. What was it?
+      options:
+      - id: wide
+        text: He opened his heart wide.
+        correct: true
+        feedback: Yes. The question means that Allah did this.
+      - id: house
+        text: He built him a wide house.
+        feedback: The verse speaks of the chest, or heart, not a house.
+      - id: road
+        text: He made a road wide for him.
+        feedback: The verse is about the heart. Think of the lesson picture.
+      unsure: Which word in the verse means chest?
+      hint: Think about what "bosom" means.
+    - id: qr-g05.u5.ca.2
+      goal: qr-g05.u5.o18
+      kind: meaning
+      rationale: Meaning of verses 2 and 3 as one thought, from lesson 18.
+      type: choice
+      prompt: What do verses 2 and 3 say together?
+      options:
+      - id: lift
+        text: Allah lifted a heavy load that had weighed on his back.
+        correct: true
+        feedback: Yes. Verse 2 lifts it and verse 3 describes it.
+      - id: name
+        text: Allah gave the load a new name.
+        feedback: The verses speak of taking the load away, not naming it.
+      - id: carry
+        text: Allah asked him to carry more.
+        feedback: The verses speak of easing, not adding.
+      unsure: What happened to the burden?
+      hint: Verse 2 uses the word eased.
+    - id: qr-g05.u5.ca.3
+      goal: qr-g05.u5.o19
+      kind: source
+      show: q:94:4
+      rationale: Reading verse 4 and keeping to it, from lesson 19.
+      type: choice
+      prompt: Read verse 4. Which sentence does it support?
+      options:
+      - id: fame
+        text: Allah raised high the fame of Prophet Muhammad.
+        correct: true
+        feedback: Yes. The verse says who and what.
+      - id: night
+        text: Allah raised his fame on one special night.
+        feedback: The verse names no night.
+      - id: all
+        text: Allah made everyone equally famous.
+        feedback: The verse speaks about one person.
+      unsure: Which words in the verse name whose fame?
+      hint: Check each sentence for something extra.
+    - id: qr-g05.u5.ca.4
+      goal: qr-g05.u5.o20
+      kind: apply
+      rationale: Keeping the word with, from lesson 20, in a new setting.
+      type: choice
+      prompt: A child finds a long walk hard. Which sentence fits verses 5 and 6?
+      options:
+      - id: with
+        text: The walk may stay hard, and some ease can come along with it.
+        correct: true
+        feedback: Yes. It keeps "with".
+      - id: over
+        text: Ease can only come after the walk is over.
+        feedback: This drops the word "with".
+      - id: now
+        text: The walk will stop being hard in one minute.
+        feedback: The verses give no time.
+      unsure: Picture the bench on the steep path.
+      hint: Look for the word with.
+    - id: qr-g05.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the unit likely error: dropping the word with.'
+      type: choice
+      prompt: A poster says, "After all the hardship is finished, ease begins." It says this is from al-Sharh. What should you say?
+      options:
+      - id: with
+        text: Al-Sharh says ease goes with hardship, so the poster changes it.
+        correct: true
+        feedback: Yes. You noticed the missing "with".
+      - id: same
+        text: It is the same, so keep it.
+        feedback: '"After all is finished" is not "with". Read verse 5.'
+      - id: gone
+        text: Al-Sharh says nothing about ease.
+        feedback: It speaks of ease twice.
+      unsure: Read verse 5 and find the word before hardship.
+      hint: Compare the word with and the word after.
+  b:
+    id: qr-g05.u5.cb
+    title: Check B
+    items:
+    - id: qr-g05.u5.cb.1
+      goal: qr-g05.u5.o17
+      kind: recall
+      rationale: Recall of whom verse 1 speaks to.
+      type: choice
+      prompt: Whom does verse 1 of al-Sharh speak to?
+      options:
+      - id: pm
+        text: Prophet Muhammad.
+        correct: true
+        feedback: Yes. Allah speaks to him.
+      - id: crowd
+        text: A crowd at a market.
+        feedback: The verse uses "thy" for one person, Prophet Muhammad.
+      - id: child
+        text: Every child who reads it, alone.
+        feedback: Readers learn from it, but the verse speaks to Prophet Muhammad.
+      unsure: Think about whose chest is meant.
+      hint: The lesson named one person.
+    - id: qr-g05.u5.cb.2
+      goal: qr-g05.u5.o18
+      kind: meaning
+      rationale: Meaning of the word burden in verses 2 and 3.
+      type: choice
+      prompt: In verses 2 and 3, what does "burden" mean?
+      options:
+      - id: load
+        text: A heavy load that someone has to carry.
+        correct: true
+        feedback: Yes. The verses say it weighed on the back.
+      - id: gift
+        text: A small present.
+        feedback: A present does not weigh down a back like this.
+      - id: road
+        text: A long road.
+        feedback: A road is not something you carry on your back.
+      unsure: What weighed on his back?
+      hint: Think of the sack in the lesson.
+    - id: qr-g05.u5.cb.3
+      goal: qr-g05.u5.o19
+      kind: source
+      show: q:94:4
+      rationale: Source reading of verse 4.
+      type: choice
+      prompt: Read verse 4. What is raised?
+      options:
+      - id: fame
+        text: The fame of Prophet Muhammad.
+        correct: true
+        feedback: Yes. Pickthall says "exalted thy fame".
+      - id: house
+        text: A tall house.
+        feedback: No building is in this verse.
+      - id: load
+        text: The burden from verse 2.
+        feedback: The burden was taken off, not raised.
+      unsure: Look at the last word in the English.
+      hint: Think about what "fame" means.
+    - id: qr-g05.u5.cb.4
+      goal: qr-g05.u5.o20
+      kind: apply
+      rationale: Sorting statements that keep or change verses 5 and 6.
+      type: sort
+      prompt: Sort each sentence about a tricky puzzle.
+      categories:
+      - id: keep
+        label: Fits with hardship, ease
+      - id: change
+        label: Changes it
+      items:
+      - id: p1
+        text: The puzzle is hard, and a hint brings some ease with it.
+        category: keep
+        feedback: Ease goes along with the hard part.
+      - id: p2
+        text: The puzzle will be easy tomorrow.
+        category: change
+        feedback: The verses give no date.
+      - id: p3
+        text: No ease is possible until the last piece fits.
+        category: change
+        feedback: This drops "with".
+      hint: Ask whether ease is along with the hard part.
+    - id: qr-g05.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the unit likely error in a new retelling.
+      type: choice
+      prompt: Which retelling of verses 5 and 6 is careful?
+      options:
+      - id: with
+        text: Along with hardship there is ease.
+        correct: true
+        feedback: Yes. It keeps the meaning of "with".
+      - id: after
+        text: After hardship there is ease, and not before.
+        feedback: It changes "with" and adds "not before".
+      - id: never
+        text: Ease means there will be no hardship.
+        feedback: The verses speak of hardship, so it does happen.
+      unsure: Which keeps the word with?
+      hint: Watch for words that the verses do not use.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

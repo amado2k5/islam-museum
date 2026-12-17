@@ -1,0 +1,131 @@
+id: qr-g05.u5.l17
+unit: qr-g05.u5
+number: 17
+slug: a-question-that-gives
+title: A question that says yes
+question: What does verse 1 ask?
+outcome:
+  id: qr-g05.u5.o17
+  can: restate verse 1 of al-Sharh and say whom it speaks to, without adding a story
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: restate, term: restate, plain: "to say the meaning again in your own words, adding nothing" }
+  - { id: commentator, term: commentator, plain: "a scholar who writes to explain the Qur'an" }
+sources: ["q:94:1", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A question with an answer
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: qr-g05-pic-open-window
+      - type: story
+        text: |
+          Lina opens a window after a long, stuffy night. Fresh air and light come in. Her aunt smiles and asks, "Did I not tell you it would help?"
+
+          Her aunt is not waiting to find out. Her question is a way of saying, "I did tell you."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Some questions expect the answer yes. What might verse 1 of al-Sharh be doing?
+        options:
+          - { id: tell, text: "Reminding the listener of something that was done.", correct: true, feedback: "Good thought. Read the verse and see." }
+          - { id: ask, text: "Asking for news that nobody has yet.", feedback: "Some questions do that. Read the verse and check how this one sounds." }
+          - { id: test, text: "Setting a quiz with several answers.", feedback: "Look at how the question begins. It points to something already done." }
+        unsure: "Think of the aunt. Did she need an answer?"
+        hint: "Think about why someone asks a question they already know the answer to."
+
+  - id: read
+    title: Read verse 1
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:94:1"
+        teach: |
+          This surah is called al-Sharh. In verse 1, Allah speaks to Prophet Muhammad. The question means that Allah did open his chest wide. Here the chest stands for the heart. Pickthall writes "bosom" and "dilate". "Bosom" means chest, and "dilate" means to open wide.
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: commentator
+      - type: text
+        text: |
+          Commentators explain that Allah made the heart of Prophet Muhammad open and at ease. A wide heart, in this way of speaking, is not a tight or crowded one.
+
+          The verse does not say how or when this happened. So a careful reader does not add a story.
+      - type: text
+        text: |
+          When you restate, ask three things. Who is speaking? Who is spoken to? What is being said?
+
+          Here, Allah speaks. Prophet Muhammad is spoken to. The matter is a heart opened wide.
+      - type: figure
+        asset: qr-g05-u5-wide-heart
+      - type: example
+        title: A worked example
+        setup: "You want to restate verse 1."
+        moves:
+          - { label: Who, text: "Allah speaks to Prophet Muhammad." }
+          - { label: What, text: "He asks, in effect, whether He did not open his heart wide." }
+          - { label: Meaning, text: "The answer is yes. Allah did this for him." }
+      - type: more
+        title: What a commentator writes
+        text: "The commentary of Ibn Kathir, in its English abridgement, explains that Allah filled the chest with light. He made it spacious."
+        source: "w:tafsir-ibn-kathir-abridged"
+
+  - id: try
+    title: Keep or leave out
+    minutes: 3
+    blocks:
+      - type: sort
+        id: keep
+        evidence: guided
+        prompt: Which sentences restate verse 1, and which add something new?
+        categories:
+          - { id: keep, label: "Restates the verse" }
+          - { id: add, label: "Adds something" }
+        items:
+          - { id: i1, text: "Allah opened the heart of Prophet Muhammad wide.", category: keep, feedback: "This keeps to what the verse says." }
+          - { id: i2, text: "It happened on a certain night.", category: add, feedback: "Verse 1 names no night and no time." }
+          - { id: i3, text: "The verse asks a question that means He did.", category: keep, feedback: "Yes. The question expects the answer yes." }
+          - { id: i4, text: "Someone was standing beside him.", category: add, feedback: "Verse 1 speaks of nobody standing beside him." }
+        hint: "Ask of each sentence: can I find this in the verse?"
+      - type: text
+        text: |
+          The sound of the verse is learned from a teacher or a reciter. This lesson teaches meaning only.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A friend says, \"Verse 1 asks whether the heart was made wide, because nobody knows.\" What is the best reply?"
+        options:
+          - { id: yes, text: "The question means that Allah did it. It is not looking for news.", correct: true, feedback: "Yes. This question states something strongly." }
+          - { id: maybe, text: "You are right. The verse leaves it open.", feedback: "The question begins as if to say: did We not? It expects yes." }
+          - { id: child, text: "It asks each reader to guess how it happened.", feedback: "The verse speaks to Prophet Muhammad and does not ask anyone to guess how." }
+        reason:
+          prompt: Why is that the better reply?
+          options:
+            - { id: form, text: "A question that starts with \"did not\" can remind someone of what was done.", correct: true, feedback: "Yes. The form of the question shows it." }
+            - { id: long, text: "Short verses never ask real questions.", feedback: "Length does not decide this. Look at how the question begins." }
+        unsure: "Say the question aloud, then answer it."
+        hint: "Listen for the words that begin the question."
+        retry:
+          prompt: "A helper says, \"Did I not save you a seat?\" What does the helper mean?"
+          options:
+            - { id: saved, text: "The helper did save a seat.", correct: true, feedback: "Yes. It reminds you of what was done." }
+            - { id: forgot, text: "The helper cannot remember and wants to know.", feedback: "Hear the words \"did I not\". The speaker is sure." }
+            - { id: later, text: "The helper will save one next week.", feedback: "The words point back to something done already." }
+
+recall:
+  - { id: qr-g05.u5.l17.r1, q: "What does verse 1 of al-Sharh say Allah did, and for whom?", a: "Allah opened the heart of Prophet Muhammad wide and put it at ease." }
+  - { id: qr-g05.u5.l17.r2, q: "What does it mean to restate a verse?", a: "To say its meaning again in your own words, adding nothing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a window that is wide open. Under it, write one sentence that restates verse 1. Then check: does your sentence add a time, a place or a person? If so, cross it out.

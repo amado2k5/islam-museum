@@ -1,0 +1,140 @@
+id: qr-g05.u6.l22
+unit: qr-g05.u6
+number: 22
+slug: why-say-it-twice
+title: Why say it twice
+question: What does saying it twice do?
+outcome:
+  id: qr-g05.u6.o22
+  can: give a reason an idea is said twice, without promising when hardship will end
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: confirm, term: confirm, plain: "to make something firm and sure" }
+  - { id: reason, term: reason, plain: "what explains why" }
+sources: ["q:94:5-6", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Saying it again
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: qr-g05-pic-two-lamps
+      - type: story
+        text: |
+          Dad says, "The door will be open. The door will be open." Hana hears it the second time and stops worrying about her key.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might someone say the same thing twice?
+        options:
+          - { id: sure, text: "To make it firm, so the listener holds on to it.", correct: true, feedback: "Yes. Keep this idea as you read." }
+          - { id: forgot, text: "Always because the speaker forgot.", feedback: "Sometimes a person repeats on purpose." }
+          - { id: fill, text: "Only to fill up time.", feedback: "A repeat can do a job. Think what Dad's repeat did." }
+        unsure: "What changed for Hana the second time?"
+        hint: "Think about how the second saying helped Hana."
+
+  - id: read
+    title: The repeat in verses 5 and 6
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:94:5-6"
+        teach: |
+          Verse 5 says that with hardship comes ease, and verse 6 says it again. The idea comes twice.
+      - type: gloss
+        term: confirm
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          Commentators, such as Ibn Kathir, explain that the repeat confirms the idea. It makes it firm.
+
+          A repeat can also help a listener remember. When words come back, you have a second chance to catch them.
+
+          A firm promise of ease is not a date. The verses do not say which day a hard thing will end.
+      - type: text
+        text: |
+          Think of how you listen. The first time, you may be looking elsewhere. The second time, you turn and hear it.
+
+          A repeat can be like a gentle hand on the shoulder. It says, "This matters. Hold on to it."
+
+          The words stay the same, so the idea stays the same. Nothing new about time is added.
+
+          So the repeat gives weight, not a timetable.
+      - type: figure
+        asset: qr-g05-u6-once-and-again
+      - type: example
+        title: A worked example
+        setup: "Someone asks why al-Sharh says it twice."
+        moves:
+          - { label: Point, text: "Verses 5 and 6 share with, hardship and ease." }
+          - { label: Reason, text: "Commentators say the repeat makes it sure." }
+          - { label: Limit, text: "It does not tell us when." }
+      - type: safety
+        title: Help is allowed
+        text: |
+          If something hard is hurting you or frightening you, tell a grown-up you trust straight away. Asking for help is a good step.
+      - type: more
+        title: One or two?
+        text: "Ma'arif al-Qur'an points out that the Arabic word for hardship has \"the\" both times. The word for ease does not. It reads this as one hardship and two eases."
+        source: "w:maarif-al-quran"
+      - type: more
+        title: Ibn Kathir on the repeat
+        text: "Ibn Kathir explains that verse 6 is said to confirm verse 5."
+        source: "w:tafsir-ibn-kathir-abridged"
+
+  - id: try
+    title: Good reason or too much
+    minutes: 3
+    blocks:
+      - type: sort
+        id: reasons
+        evidence: guided
+        prompt: Which are good reasons, and which say too much?
+        categories:
+          - { id: good, label: "A fair reason" }
+          - { id: much, label: "Says too much" }
+        items:
+          - { id: i1, text: "It makes the idea firm.", category: good, feedback: "Commentators give this reason." }
+          - { id: i2, text: "It means the hardship ends tonight.", category: much, feedback: "Nothing in the verses names a night." }
+          - { id: i3, text: "It gives a second chance to hear the idea.", category: good, feedback: "A repeat can help you remember." }
+          - { id: i4, text: "It means no hard thing can happen.", category: much, feedback: "The verses speak of hardship, so hard things do happen." }
+        hint: "Ask whether the sentence adds a time or removes hardship."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A poster says "Be kind" at the top and again at the bottom. Which is the best reason?
+        options:
+          - { id: firm, text: "It wants readers to hold on to the idea.", correct: true, feedback: "Yes. A repeat can make a point firm." }
+          - { id: error, text: "The maker must have made a mistake.", feedback: "It could be on purpose. A repeat can do a job." }
+          - { id: stop, text: "It means nobody is ever unkind there.", feedback: "A repeat does not tell you that. It only presses the idea." }
+        reason:
+          prompt: What does a repeat not tell you?
+          options:
+            - { id: when, text: "When or whether everything will go well.", correct: true, feedback: "Yes. A repeat adds firmness, not a date." }
+            - { id: idea, text: "What idea the writer cares about.", feedback: "It does tell you that. Think about what it leaves out." }
+        unsure: "Think of Dad and the door."
+        hint: "Ask what a second saying adds, and what it cannot add."
+        retry:
+          prompt: "A song says \"Come home safe\" twice. Which is the best reason?"
+          options:
+            - { id: firm, text: "The singer wants the wish to be noticed and remembered.", correct: true, feedback: "Yes. The repeat presses the wish." }
+            - { id: sure, text: "The singer knows the exact time of arrival.", feedback: "A repeat does not give a time." }
+            - { id: oops, text: "The singer forgot the next line.", feedback: "Maybe, but songs often repeat on purpose." }
+
+recall:
+  - { id: qr-g05.u6.l22.r1, q: "What do commentators say the repeat in verses 5 and 6 does?", a: "It confirms the idea and makes it firm." }
+  - { id: qr-g05.u6.l22.r2, q: "What does the repeat not give?", a: "A date for when a hard thing will end." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card that says "with hardship comes ease" twice. On the back, write one reason a repeat helps. Add the words "no date given".

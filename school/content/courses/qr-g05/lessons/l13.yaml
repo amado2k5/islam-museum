@@ -1,0 +1,138 @@
+id: qr-g05.u4.l13
+unit: qr-g05.u4
+number: 13
+slug: three-gifts-remembered
+title: "Three gifts"
+question: "What is remembered in verses 6 to 8?"
+outcome:
+  id: qr-g05.u4.o13
+  can: restate the three gifts remembered in verses 93:6 to 93:8
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
+  - { id: destitute, term: destitute, plain: "very poor" }
+sources: ["q:93:6-8", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Aya finds an old drawing in a drawer. She made it long ago. It helps her remember a day when a friend helped her tidy.
+      - type: figure
+        asset: qr-g05-pic-lamp-window
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verses 6 to 8 look back. What might they remember?"
+        options:
+          - { id: gifts, text: "Good things that Allah had already given.", correct: true, feedback: "Yes. Each verse remembers one kindness." }
+          - { id: games, text: "Favourite games.", feedback: "Remembering games is nice. These verses speak of Allah's care." }
+          - { id: plans, text: "Plans for next year.", feedback: "Looking back is not the same as planning ahead." }
+        unsure: "Think about what remembering means."
+        hint: "These verses look back, not forward."
+  - id: read
+    title: Read three verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:93:6-8"
+        teach_heading: What these verses say
+        teach: |
+          Each verse asks a question whose answer is yes. Allah found Prophet Muhammad an *orphan* and gave him shelter. He found him not knowing the way and guided him. He found him poor and gave him enough.
+        applies: |
+          These gifts are spoken of to him. A teacher or reciter can help you with how the words sound.
+      - type: gloss
+        term: orphan
+      - type: gloss
+        term: destitute
+      - type: text
+        text: |
+          Verse 7 uses the word wandering. Ibn Kathir and Ma'arif al-Qur'an explain that he did not yet know the revealed teaching. Then Allah guided him. It does not say he did wrong.
+      - type: more
+        title: Who cared for him
+        text: "Ibn Kathir says that after he lost his parents, his grandfather and later his uncle cared for him."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          The three verses have the same shape. Each asks whether he was found in a certain need. Then each says what was given.
+          So you can restate each one as before, and then after.
+      - type: more
+        title: What scholars explain
+        text: "Ma'arif al-Qur'an takes the word wandering to mean unaware of the revealed teaching."
+        source: "w:maarif-al-quran"
+      - type: more
+        title: What Ibn Kathir explains
+        text: "Ibn Kathir explains that Allah then guided him."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: figure
+        asset: qr-g05-u4-three-gifts
+      - type: example
+        title: A worked example
+        setup: "Zara restates verse 8."
+        moves:
+          - { label: Before, text: "He was very poor." }
+          - { label: Gift, text: "He was given enough." }
+          - { label: Say it, text: "Allah found him poor and gave him enough." }
+  - id: try
+    title: Match each gift
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Make two columns in your head. In the first, put the need. In the second, put the gift. Check the need and the gift against the verse, one at a time.
+      - type: sort
+        id: gifts
+        evidence: guided
+        prompt: "Match each gift to its verse."
+        categories:
+          - { id: six, label: "Verse 6" }
+          - { id: seven, label: "Verse 7" }
+          - { id: eight, label: "Verse 8" }
+        items:
+          - { id: a, text: "Shelter for an orphan.", category: six, feedback: "Verse 6 speaks of an orphan who was protected." }
+          - { id: b, text: "Guidance for one who did not know the way.", category: seven, feedback: "Verse 7 speaks of being directed." }
+          - { id: c, text: "Enough for one who was very poor.", category: eight, feedback: "Verse 8 speaks of being given enough." }
+        hint: "Look at the first key word of each verse."
+      - type: text
+        text: |
+          Read the three verses once more. Say each gift slowly, one at a time.
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now pick the card that names all the gifts. Look back at the three verses if you need to. Take your time with each one.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: "Which card names the three gifts?"
+        options:
+          - { id: right, text: "Shelter, guidance and enough.", correct: true, feedback: "Yes. One gift comes from each of verses 6, 7 and 8." }
+          - { id: toys, text: "A house full of toys, a map and gold.", feedback: "Those are not named. Keep to the verses." }
+          - { id: two, text: "Shelter and enough only.", feedback: "Verse 7 has a gift too." }
+        unsure: "Count one gift for each verse."
+        hint: "There are three verses."
+        reason:
+          prompt: "Why is that your card?"
+          options:
+            - { id: each, text: "Each verse gives one gift.", correct: true, feedback: "Yes. Three verses, three gifts." }
+            - { id: rich, text: "It sounds the richest.", feedback: "Richness is not the test." }
+            - { id: short, text: "It is the shortest.", feedback: "A short card may leave a gift out." }
+        retry:
+          prompt: "A friend says verse 7 is about finding lost keys. Which reply fits?"
+          options:
+            - { id: guide, text: "No. It speaks of Allah guiding Prophet Muhammad.", correct: true, feedback: "Yes. It is about guidance." }
+            - { id: keys, text: "Yes, it is about keys.", feedback: "No keys are in the verse." }
+            - { id: food, text: "No. It speaks of food.", feedback: "Verse 7 does not speak of food." }
+recall:
+  - { id: qr-g05.u4.l13.r1, q: "What three gifts do verses 93:6 to 93:8 remember?", a: "Shelter, guidance and being given enough." }
+  - { id: qr-g05.u4.l13.r2, q: "What does wandering mean here, as the commentaries explain?", a: "He did not yet know the revealed teaching, and Allah guided him." }
+paper:
+  title: Without a screen
+  text: |
+    Draw three gift boxes. Label them shelter, guidance and enough. Write the verse number under each box.

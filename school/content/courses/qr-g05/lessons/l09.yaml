@@ -1,0 +1,134 @@
+id: qr-g05.u3.l9
+unit: qr-g05.u3
+number: 9
+slug: morning-and-night
+title: "Morning and night"
+question: "What two times does the surah name?"
+outcome:
+  id: qr-g05.u3.o9
+  can: name the two times in verses 93:1 and 93:2 and say each in your own words
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: oath, term: oath, plain: "words that show something is surely true, such as words that begin with By" }
+  - { id: stillest, term: stillest, plain: "the most quiet and calm" }
+sources: ["q:93:1-2", "w:tafsir-ibn-kathir-abridged"]
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana wakes early. Light comes through her window and the room looks bright. Much later she looks out again. Now the street is dark and quiet.
+      - type: figure
+        asset: qr-g05-pic-morning-window
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Surah al-Duha begins by naming times. Which two do you expect?"
+        options:
+          - { id: day-night, text: "A bright time and a dark, quiet time.", correct: true, feedback: "Yes. You will see both in the first two verses." }
+          - { id: seasons, text: "Summer and winter.", feedback: "That is a fair pair. These verses name times within one day and night." }
+          - { id: meals, text: "Breakfast and supper.", feedback: "Meals happen at times of day. The verses name the times themselves." }
+        unsure: "Think about the two times Hana saw from her window."
+        hint: "Look at how the story changes from start to end."
+  - id: read
+    title: Read two verses
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:93:1-2"
+        teach_heading: What these verses say
+        teach: |
+          Verse 1 swears by the morning hours. Verse 2 swears by the night when it is stillest. These are the two times. Ibn Kathir's commentary says the night settles and grows dark.
+        applies: |
+          Restate only what you read: morning, then the still night. Do not add a story. To hear how the words sound, ask a teacher or reciter.
+      - type: gloss
+        term: oath
+      - type: gloss
+        term: stillest
+      - type: text
+        text: |
+          The end of a verse is not always the end of a thought. These two verses open with an *oath*. The thought goes on into verse 3.
+      - type: text
+        text: |
+          Think of a day. It begins with light and ends in quiet dark. The surah names both ends.
+          A reader can picture each time and keep the order. Morning is first. Night is second.
+      - type: more
+        title: What scholars explain
+        text: "Ibn Kathir explains that the night is when it has settled and grown dark. Pickthall says it is stillest."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: figure
+        asset: qr-g05-u3-two-times
+      - type: example
+        title: A worked example
+        setup: "Adam wants to say verse 1 in his own words."
+        moves:
+          - { label: Read, text: "He reads the English meaning slowly." }
+          - { label: Find the time, text: "The time named is the morning." }
+          - { label: Say it, text: "He says: the verse swears by the morning hours." }
+  - id: try
+    title: Sort the words
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Before you sort, say each verse to yourself in your own words. Then ask one question about every card. Is this in the verse, or did somebody add it? Cards that add something go in the last box.
+      - type: sort
+        id: times
+        evidence: guided
+        prompt: "Which verse does each idea belong to?"
+        categories:
+          - { id: one, label: "Verse 1" }
+          - { id: two, label: "Verse 2" }
+          - { id: none, label: "Not in these verses" }
+        items:
+          - { id: a, text: "The morning hours.", category: one, feedback: "Verse 1 names the morning." }
+          - { id: b, text: "The night.", category: two, feedback: "Verse 2 names the night." }
+          - { id: c, text: "At its most still.", category: two, feedback: "This is said about the night." }
+          - { id: d, text: "A busy market.", category: none, feedback: "No market is named. Adding it would add to the verses." }
+        hint: "Check each idea against the two verses above."
+  - id: use
+    title: Try it yourself
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now try a new card. Read it slowly and compare it with both verses.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: "Which card restates verses 1 and 2 and adds nothing?"
+        options:
+          - { id: plain, text: "By the morning hours, and by the night when it is most still.", correct: true, feedback: "Yes. It keeps to the two times." }
+          - { id: story, text: "One morning a traveller woke, then walked all night.", feedback: "No traveller is in these verses. This adds a story." }
+          - { id: half, text: "By the morning hours only.", feedback: "Verse 2 names a second time. Read both." }
+        unsure: "Count the times on each card."
+        hint: "Compare each card with the two verses, one part at a time."
+        reason:
+          prompt: "Why does your card fit?"
+          options:
+            - { id: both, text: "It has both times and nothing extra.", correct: true, feedback: "Yes. That is a good restatement." }
+            - { id: long, text: "It is the longest card.", feedback: "Length does not show that a card fits." }
+            - { id: lively, text: "It tells the most exciting story.", feedback: "A story that is not there does not fit." }
+        retry:
+          prompt: "A second pupil writes about verse 2. Which card fits?"
+          options:
+            - { id: still, text: "The verse swears by the night when it is still.", correct: true, feedback: "Yes. This says what verse 2 says." }
+            - { id: stars, text: "The verse counts the stars at night.", feedback: "No stars are counted in this verse." }
+            - { id: noon, text: "The verse swears by noon.", feedback: "Verse 2 speaks of the night." }
+      - type: selfcheck
+        id: draw
+        prompt: "On paper, draw one morning picture and one night picture. Use no words."
+        criteria:
+          - "One drawing shows a bright time."
+          - "One drawing shows a dark, quiet time."
+recall:
+  - { id: qr-g05.u3.l9.r1, q: "Which two times do verses 93:1 and 93:2 name?", a: "The morning hours and the night when it is stillest." }
+  - { id: qr-g05.u3.l9.r2, q: "Does the thought stop at the end of verse 2?", a: "No. The oath goes on into verse 3." }
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in two. Draw morning on one half and a still night on the other. Under each drawing, write the verse number.

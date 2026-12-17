@@ -1,0 +1,135 @@
+id: qr-g05.u6.l21
+unit: qr-g05.u6
+number: 21
+slug: words-that-come-twice
+title: Words that come twice
+question: Which words repeat in verses 5 and 6?
+outcome:
+  id: qr-g05.u6.o21
+  can: point to the words that verses 5 and 6 of al-Sharh share and say how the two differ
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: repeat, term: repeat, plain: "to say or do the same thing again" }
+  - { id: compare, term: compare, plain: "to set two things side by side and look for what matches and what differs" }
+sources: ["q:94:5", "q:94:6"]
+
+steps:
+  - id: open
+    title: Two lamps
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: qr-g05-pic-two-lamps
+      - type: story
+        text: |
+          On a table stand two lamps that look alike. Mira looks closely. One has a small mark on its base.
+
+          Alike is not always the same in every detail.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verses 5 and 6 sound alike. What will you find when you compare them?
+        options:
+          - { id: most, text: "Shared words, with a small difference.", correct: true, feedback: "Let us check, word by word." }
+          - { id: none, text: "No words in common.", feedback: "You read them before as a pair. Look again." }
+          - { id: same, text: "Every letter is the same.", feedback: "Look at how each verse begins before you decide." }
+        unsure: "Think of the two lamps. What might be a little different?"
+        hint: "Look at the first word of each verse."
+
+  - id: read
+    title: Side by side
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: repeat
+      - type: gloss
+        term: compare
+      - type: verse
+        ref: "q:94:5"
+        marks:
+          - { words: [2, 3, 4], label: "The words for with, hardship and ease." }
+        teach: |
+          Verse 5 says that with hardship comes ease. The first word begins the sentence with a small "so" sound joined on. Pickthall writes "But lo".
+      - type: verse
+        ref: "q:94:6"
+        marks:
+          - { words: [2, 3, 4], label: "The words for with, hardship and ease again." }
+        teach: |
+          Verse 6 says the same three words: with, hardship, ease. Pickthall writes "Lo" without "But".
+      - type: text
+        text: |
+          To compare, go slowly. Take one word from the first verse. Find its partner in the second. Then take the next one.
+
+          The three marked words make the same pattern in both verses. First comes with, then hardship, then ease. Arabic is read from right to left, so the numbers start on the right.
+
+          The small difference is at the very start. Notice it, and then keep it in mind.
+      - type: figure
+        asset: qr-g05-u6-word-rows
+      - type: example
+        title: A worked example
+        setup: "You compare the two verses."
+        moves:
+          - { label: Same, text: "Words 2, 3 and 4 carry with, hardship and ease." }
+          - { label: Different, text: "Word 1 differs a little. Only verse 5 has the joined \"so\"." }
+          - { label: Say it, text: "The idea comes twice, but the verses are not identical." }
+      - type: text
+        text: |
+          Why notice this? When you know which words repeat, you can tell a friend what the two verses share. You can also say where they differ.
+      - type: text
+        text: |
+          A teacher or reciter can help you hear the sound. Here we look only at which words come back.
+
+  - id: try
+    title: Same or different
+    minutes: 3
+    blocks:
+      - type: sort
+        id: samediff
+        evidence: guided
+        prompt: Sort each idea.
+        categories:
+          - { id: both, label: "In both verses" }
+          - { id: one, label: "Only in verse 5" }
+        items:
+          - { id: i1, text: "The word for with.", category: both, feedback: "It is word 2 in each verse." }
+          - { id: i2, text: "The word for ease.", category: both, feedback: "It is word 4 in each verse." }
+          - { id: i3, text: "The joined \"so\" at the start.", category: one, feedback: "Only verse 5 begins with it." }
+          - { id: i4, text: "The word for hardship.", category: both, feedback: "It is word 3 in each verse." }
+        hint: "Use the marks on the verses above. Check the first word too."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two lines read \"So the door is open\" and \"The door is open\". What is the careful thing to say?"
+        options:
+          - { id: most, text: "They share words, but the first begins with an extra word.", correct: true, feedback: "Yes. You named what matches and what differs." }
+          - { id: copy, text: "They are exactly the same.", feedback: "Read the first word of each line again." }
+          - { id: none, text: "They share nothing at all.", feedback: "Both speak of an open door." }
+        reason:
+          prompt: How did you find the difference?
+          options:
+            - { id: side, text: "I set the lines side by side and checked word by word.", correct: true, feedback: "Yes. That is how to compare." }
+            - { id: feel, text: "They felt different when I heard them.", feedback: "A feeling can help, but check the words." }
+        unsure: "Point to each word in turn."
+        hint: "Start with the first word of each line."
+        retry:
+          prompt: "Two lines read \"With care we build\" and \"Then with care we build\". What is careful?"
+          options:
+            - { id: most, text: "They share words, and only the second begins with \"Then\".", correct: true, feedback: "Yes. You spotted the one extra word." }
+            - { id: copy, text: "They are the same in every way.", feedback: "Look at the very first word." }
+            - { id: none, text: "They have no words in common.", feedback: "Look for \"care\" and \"build\"." }
+
+recall:
+  - { id: qr-g05.u6.l21.r1, q: "Which three ideas come in both verse 5 and verse 6?", a: "With, hardship and ease." }
+  - { id: qr-g05.u6.l21.r2, q: "Are verses 5 and 6 exactly the same?", a: "No. Verse 5 begins with a joined \"so\" that verse 6 does not have." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two rows of four cards. Leave the first card of each row for the opening. Write "with", "hardship" and "ease" on the others. Draw a line between each matching pair.

@@ -1,0 +1,143 @@
+id: qr-g05.u2.l6
+unit: qr-g05.u2
+number: 6
+slug: either-way-sign
+title: Either way
+question: Which sign allows either way?
+outcome:
+  id: qr-g05.u2.o6
+  can: recognise the jim sign and say that stopping or going on are equally good
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: jim-sign, term: jim sign, plain: "a pause sign that lets a reader stop or go on, equally" }
+  - { id: equal, term: equal, plain: "neither choice is better than the other" }
+sources: ["q:31:19", "q:17:35", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Two good doors
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          There are two open doors into the same garden. Hasan asks which one he must use. His mum says, "Either one is fine."
+      - type: figure
+        asset: qr-g05-pic-two-doors
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A pause sign might allow two choices equally. What could they be?
+        options:
+          - { id: two, text: "Stop, or keep reading.", correct: true, feedback: "Yes. Some signs let a reader choose either one." }
+          - { id: skip, text: "Read the word, or skip it.", feedback: "A sign never lets a reader leave words out." }
+          - { id: loud, text: "Read loudly, or read quietly.", feedback: "A pause sign is about stopping, not about how loud to be." }
+        unsure: "Think about what a pause sign is for."
+        hint: "A pause sign is about one kind of action."
+      - type: text
+        text: |
+          A choice can be free. When two ways are equal, nobody is wrong for picking one.
+          Some pause signs work like that.
+
+  - id: read
+    title: The jim sign
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: jim-sign
+      - type: gloss
+        term: equal
+      - type: text
+        text: |
+          The first sign is called jim. At this sign you may stop or go on. Both are equally good. Look at it in two verses.
+      - type: verse
+        ref: "q:31:19"
+        marks:
+          - { words: [6], label: "A jim sign comes just after this word." }
+        teach: |
+          The verse says to walk modestly and lower your voice.
+      - type: verse
+        ref: "q:17:35"
+        marks:
+          - { words: [7], label: "Another jim sign comes just after this word." }
+        teach: |
+          This verse says to give a full measure and weigh with a true balance. It says this is good, and better in the end.
+      - type: figure
+        asset: qr-g05-u2-jim
+      - type: more
+        title: Where this meaning comes from
+        text: "The Tanzil list says this sign allows a stop, and stopping or going on are equal."
+        source: "w:tanzil-pause-marks"
+      - type: text
+        text: |
+          Both verses tell people how to behave. One is about walking and speaking gently. The other is about measuring and weighing fairly.
+          The same sign stands in both.
+
+  - id: try
+    title: Match the two
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "You meet a jim sign while reading."
+        moves:
+          - { label: Spot, text: "A small mark stands between two words." }
+          - { label: Match, text: "Its shape matches the sign in 31:19." }
+          - { label: Choose, text: "You may stop, or you may go on." }
+      - type: sort
+        id: meaning
+        evidence: guided
+        prompt: At a jim sign, which choices are allowed?
+        categories:
+          - { id: ok, label: "Allowed at jim" }
+          - { id: no, label: "Not what jim means" }
+        items:
+          - { id: i1, text: "Stop and rest, then go on.", category: ok, feedback: "Yes. A stop is fine here." }
+          - { id: i2, text: "Read straight on without stopping.", category: ok, feedback: "Yes. Going on is just as good." }
+          - { id: i3, text: "Stopping is always better than going on.", category: no, feedback: "At jim neither choice is better." }
+          - { id: i4, text: "Skip the next word.", category: no, feedback: "No sign tells a reader to leave a word out." }
+        hint: "Ask if the sign prefers one choice."
+      - type: text
+        text: |
+          No sound rule is taught here. A teacher or reciter checks how you sound.
+      - type: text
+        text: |
+          The jim sign does not tell you which to choose. You may stop if you need breath. You may go on if the words flow well.
+          Either way, keep the meaning in mind. Try reading the verse once with the stop, and once without it.
+
+  - id: use
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: busy
+        evidence: independent
+        prompt: A reader is short of breath at a jim sign. What can the reader do?
+        options:
+          - { id: stop, text: "Stop there, since a stop is fully allowed.", correct: true, feedback: "Yes. Either choice is fine, so a rest is fine." }
+          - { id: must, text: "Keep going, because stopping is worse.", feedback: "At jim neither choice is better." }
+          - { id: wait, text: "Keep holding the breath until the verse ends.", feedback: "The jim sign allows a rest here." }
+        reason:
+          prompt: Why is that right?
+          options:
+            - { id: eq, text: "Jim treats stopping and going on as equal.", correct: true, feedback: "Right. That is its meaning." }
+            - { id: must, text: "Jim says a reader must stop.", feedback: "It allows a stop, but does not require it." }
+            - { id: any, text: "Any sign means the same thing.", feedback: "Different signs have different meanings." }
+        unsure: "Which two choices did jim treat as equal?"
+        hint: "Think about what the sign allows."
+        retry:
+          prompt: "Another one. A reader has plenty of breath at a jim sign. What can the reader do?"
+          options:
+            - { id: a, text: "Go on, or stop. Both are fine.", correct: true, feedback: "Yes. The choice stays equal." }
+            - { id: b, text: "Only stop.", feedback: "Going on is allowed too." }
+            - { id: c, text: "Only go on.", feedback: "Stopping is allowed too." }
+
+recall:
+  - { id: qr-g05.u2.l6.r1, q: "What does the jim sign allow?", a: "Stopping or going on, equally." }
+  - { id: qr-g05.u2.l6.r2, q: "Name one verse with a jim sign.", a: "Verse 19 of surah 31, or verse 35 of surah 17." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card with "jim" on the top. Below it draw two doors of the same size. Write "stop" under one and "go on" under the other.

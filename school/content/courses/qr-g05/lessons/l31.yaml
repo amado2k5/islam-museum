@@ -1,0 +1,143 @@
+id: qr-g05.u8.l31
+unit: qr-g05.u8
+number: 31
+slug: without-adding
+title: Keep it clear
+question: How do you explain it without adding?
+outcome:
+  id: qr-g05.u8.o31
+  can: restate a verse, then mark your own thought about why it matters
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: restate, term: restate, plain: "to say the meaning again in your own words" }
+  - { id: my-idea, term: my own idea, plain: "a thought that is yours, not said by the verse" }
+sources: ["q:93:9-10", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Nothing added
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor pours clear water into a glass. She can see right through it. A spoon of juice would change the colour at once. Extra words change a verse's meaning too.
+      - type: figure
+        asset: qr-g05-pic-clear-glass
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You restate a verse and add a feeling it does not name. What happens?
+        options:
+          - { id: change, text: "You say more than the verse says.", correct: true, feedback: "Yes. The extra part is not from the verse." }
+          - { id: better, text: "The verse becomes clearer for everyone.", feedback: "It may sound lively, but it is not what the verse says." }
+          - { id: same, text: "Nothing changes.", feedback: "Listeners may think the verse said the feeling." }
+        unsure: Think of the juice in the water.
+        hint: What goes in that was not there?
+
+  - id: read
+    title: Two verses, two parts
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: restate
+      - type: source
+        ref: "q:93:9-10"
+        teach: |
+          Allah speaks to Prophet Muhammad. Do not treat an orphan harshly. Do not drive away someone who asks.
+      - type: text
+        text: |
+          Commentators differ about the one who asks. Some say it means someone who asks to learn. Others mean someone poor who asks for help. You can say someone who asks for help or asks a question.
+
+          After you *restate*, you may say why it matters. Mark that part as your own thought.
+      - type: gloss
+        term: my-idea
+      - type: figure
+        asset: qr-g05-u8-three-parts
+      - type: safety
+        title: Stay safe
+        text: |
+          Being gentle does not mean giving things to strangers or going with them. Ask a grown-up you trust.
+      - type: text
+        text: |
+          Restating comes first and your thought comes second. Keep them in separate sentences. A reader can then tell which part is from the verses.
+
+          Start your own part with I think or my own idea is. Those words are a small, clear flag.
+
+          Do not guess what the orphan felt or what the person wanted. The verses do not tell us. Saying less is often the fairest way.
+
+          Then read your lines again and compare them with the verses.
+      - type: example
+        title: A worked example
+        setup: "Eli explains 93:10."
+        moves:
+          - { label: Restate, text: "Do not drive away someone who asks." }
+          - { label: Mine, text: "My own idea: a kind answer may help someone feel welcome." }
+          - { label: Check, text: "The word welcome is mine, not the verse's." }
+      - type: more
+        title: Who the commentaries mean
+        text: "Ibn Kathir reads it as someone asking to learn, and reports other views too."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: A second commentary
+        text: "Ma'arif al-Qur'an includes both the one asking for help and the one asking a question."
+        source: "w:maarif-al-quran"
+
+  - id: try
+    title: Verse or mine?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sort-parts
+        evidence: guided
+        prompt: Is each line from the verses, or added?
+        categories:
+          - { id: verse, label: In the verses }
+          - { id: added, label: Added }
+        items:
+          - { id: i1, text: "Do not treat an orphan harshly.", category: verse, feedback: "This is 93:9." }
+          - { id: i2, text: "The orphan was crying.", category: added, feedback: "The verse says nothing about crying." }
+          - { id: i3, text: "Do not drive away someone who asks.", category: verse, feedback: "This is 93:10." }
+          - { id: i4, text: "The one who asks was hungry and tired.", category: added, feedback: "The verse gives no such detail." }
+        hint: Look for each detail in the verses above.
+      - type: choice
+        id: mine
+        evidence: guided
+        prompt: "Which line marks a thought as your own?"
+        options:
+          - { id: mine, text: "I think this matters because people can feel left out.", correct: true, feedback: "Yes. The words I think show it is yours." }
+          - { id: says, text: "The verse says people feel left out.", feedback: "The verse does not say that." }
+          - { id: all, text: "Everyone who asks feels left out.", feedback: "This adds a claim and hides that it is yours." }
+        unsure: Which line says whose thought it is?
+        hint: Look for words that show the speaker.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: "A sign says: Please close the gate. Which explains it without adding?"
+        options:
+          - { id: plain, text: "The sign asks us to shut the gate. I think this may keep things safe.", correct: true, feedback: "Yes. The request stays plain and your thought is marked." }
+          - { id: dog, text: "The sign asks us to shut the gate because a dog will run out.", feedback: "The sign names no dog." }
+          - { id: angry, text: "The sign asks us to shut the gate or someone gets cross.", feedback: "The sign names no feeling." }
+        unsure: What is written, and what is guessed?
+        hint: Keep the sign's request, and label your own thought.
+        retry:
+          prompt: "A new one. A label says: Keep in a cool place. Which explains it fairly?"
+          options:
+            - { id: fair, text: "It says to keep it cool. My guess is that this keeps it fresh.", correct: true, feedback: "Yes. The guess is marked as yours." }
+            - { id: milk, text: "It says the milk will go bad today.", feedback: "Today is not on the label." }
+            - { id: sad, text: "It says the maker is worried.", feedback: "No feeling is written there." }
+
+recall:
+  - { id: qr-g05.u8.l31.r1, q: "What do you do after you restate a verse?", a: "You may say why it matters, and mark that part as your own thought." }
+  - { id: qr-g05.u8.l31.r2, q: "What can the one who asks mean?", a: "Someone who asks for help, or someone who asks a question." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. In one, restate 93:9 or 93:10. In the other, write I think, then one line about why it matters.

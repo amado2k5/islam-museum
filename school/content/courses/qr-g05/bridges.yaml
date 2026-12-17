@@ -1,0 +1,70 @@
+intro: "Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked."
+cards:
+  - id: qr-g05.bridge.reference
+    title: How to find a verse
+    minutes: 2
+    idea: |
+      The Qur'an has chapters called *surahs*. A verse is called an *ayah*. A reference gives the surah, a colon, then the ayah.
+    question:
+      id: reference
+      prompt: "Where is Qur'an 94:5?"
+      options:
+        - { id: right, text: "Surah 94, ayah 5.", correct: true, feedback: "Yes. The surah comes first." }
+        - { id: swap, text: "Surah 5, ayah 94.", feedback: "The surah comes first. Swapping sends you elsewhere." }
+        - { id: page, text: "Page 94, line 5.", feedback: "A Qur'an reference names a surah and an ayah, not a page." }
+      unsure: "Look at the colon. Which number comes first?"
+      hint: "The surah number comes first, then the ayah number."
+    example: |
+      93:6 is surah 93, ayah 6. Surah 93 is al-Duha and surah 94 is al-Sharh.
+    used_in: "Every unit."
+  - id: qr-g05.bridge.marks
+    title: Two marks on a letter
+    minutes: 2
+    idea: |
+      A *sukun* shows that a letter has no vowel. A *shaddah* shows that a letter is doubled. Both are marks you may see above letters.
+    question:
+      id: marks
+      prompt: "Which mark shows that a letter is doubled?"
+      options:
+        - { id: shaddah, text: "Shaddah.", correct: true, feedback: "Yes. It tells you the letter is doubled." }
+        - { id: sukun, text: "Sukun.", feedback: "Sukun shows that a letter has no vowel." }
+        - { id: number, text: "A verse number.", feedback: "A verse number tells where you are, not how a letter sounds." }
+      unsure: "One mark means no vowel. Which does the other mean?"
+      hint: "Think about which one makes a letter count twice."
+    example: |
+      A teacher can point to both marks in a verse and let you hear them.
+    used_in: "Reading with a teacher, in any unit."
+  - id: qr-g05.bridge.own-words
+    title: Restate without adding
+    minutes: 2
+    idea: |
+      To *restate* is to say a meaning in your own words. Keep every main part. Add nothing. Do not use quotation marks, because the words are yours.
+    question:
+      id: own-words
+      prompt: "A verse says, in meaning, not to drive away someone who asks. Which restating is fair?"
+      options:
+        - { id: right, text: "Do not send away a person who asks.", correct: true, feedback: "Yes. It keeps the meaning and adds nothing." }
+        - { id: add, text: "Do not send away a hungry child who asks.", feedback: "Hungry and child were added." }
+        - { id: cut, text: "Be quiet.", feedback: "The meaning is missing." }
+      unsure: "Check for new words that change the meaning."
+      hint: "Compare each option with the meaning, part by part."
+    example: |
+      With hardship comes ease can be said as: ease goes with what is hard.
+    used_in: "Units 3 to 8."
+  - id: qr-g05.bridge.check
+    title: What a page can check
+    minutes: 2
+    idea: |
+      A page can show a verse, a reference and a sign. It cannot hear you. A teacher or reciter checks how you sound. The school has no recording.
+    question:
+      id: ears
+      prompt: "Which of these needs someone to hear you?"
+      options:
+        - { id: sound, text: "Whether your reading sounded right.", correct: true, feedback: "Yes. Only someone who hears you can check it." }
+        - { id: number, text: "Whether you found verse 6.", feedback: "You can check this on the page." }
+        - { id: sign, text: "Whether a small sign is there.", feedback: "You can see a sign yourself." }
+      unsure: "Which one happens with your voice?"
+      hint: "Ask if a silent page could settle it."
+    example: |
+      I found 94:5. A teacher has not yet heard me read it.
+    used_in: "Every unit."

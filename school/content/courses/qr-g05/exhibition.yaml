@@ -1,0 +1,57 @@
+id: qr-g05.exhibition
+title: An idea that comes back
+minutes: 40
+intro: |
+  This is your last task. You explain an idea that returns. Pick ease with hardship, or care for an orphan and someone who asks. Give two verse references, restate them and add one action.
+
+  You work on paper. Nobody collects it. You can ask a grown-up you trust to read it with you. A teacher or reciter is the one to check how you sound.
+steps:
+  - title: Choose your cards.
+    text: "Pick two verse cards for one idea, one object card and one case card. About 5 minutes."
+  - title: Write your references.
+    text: "Write the surah and verse numbers for both places. Open each verse and read its meaning. About 10 minutes."
+  - title: Restate it.
+    text: "Write the meaning of each verse in your own words. Add nothing. About 10 minutes."
+  - title: Add one action.
+    text: "Write one action you could take in your case. Start it with I think or I could. About 5 minutes."
+  - title: Check and improve.
+    text: "Use the four checks: idea, two references, nothing added, your own part marked. Read the model answers. Change one sentence. About 10 minutes."
+cards:
+  sources:
+    - { id: src-ease-5, label: "Ease with hardship, first", ref: "q:94:5", prompt: "What goes with hardship in this verse?" }
+    - { id: src-ease-6, label: "Ease with hardship, again", ref: "q:94:6", prompt: "What does this verse say again?" }
+    - { id: src-shelter, label: "Shelter for an orphan", ref: "q:93:6", prompt: "What was given to Prophet Muhammad as an orphan?" }
+    - { id: src-orphan, label: "Be kind to an orphan", ref: "q:93:9", prompt: "What does this verse ask not to do?" }
+    - { id: src-asks, label: "Someone who asks", ref: "q:93:10", prompt: "What does this verse ask not to do?" }
+  places:
+    - { id: place-window, label: "A window", prompt: "A window where morning light comes in.", caution: "Light is not the meaning. The verse is." }
+    - { id: place-path, label: "A garden path", prompt: "A path that leads onward.", caution: "A path does not say when ease comes." }
+    - { id: place-table, label: "A kitchen table", prompt: "A table with room for one more.", caution: "Sharing food needs a grown-up and care about allergies." }
+    - { id: place-book, label: "A closed book with ribbons", prompt: "Two ribbons mark two places.", caution: "A ribbon only marks. You still read the verse." }
+  cases:
+    - { id: case-newcomer, label: "A newcomer", prompt: "A new pupil asks where to sit." }
+    - { id: case-hard, label: "A hard page", prompt: "A page of work feels difficult today." }
+    - { id: case-friend, label: "A friend who waits", prompt: "A friend asks you to explain a game rule." }
+    - { id: case-small, label: "A younger child", prompt: "A small child cannot reach a shelf at the library." }
+    - { id: case-job, label: "A finished job", prompt: "You have finished tidying. What good thing comes next?" }
+example:
+  theme: "Where does care return?"
+  source: "93:6 says shelter was given to an orphan. 93:9 asks not to treat an orphan harshly."
+  place: "A kitchen table. Label: there is room to welcome someone."
+  case: "A newcomer. Label: I could show them an empty seat and ask a grown-up if they need more help."
+  link: "Both verses speak of care for an orphan. The action is my own idea."
+models:
+  - level: clear
+    label: "Ease returns in 94:5 and 94:6. With hardship comes ease. I could keep trying a hard page."
+    comment: "A clear answer with two references and one action. It does not say which part is the writer's own."
+  - level: strong
+    label: "Care for an orphan returns in 93:6 and 93:9. Shelter was given to Prophet Muhammad as an orphan. He was asked not to treat an orphan harshly. I think I could speak gently to someone who is new."
+    comment: "It gives the idea, both references, a plain restatement and a marked action."
+rubric:
+  - { criterion: "Idea", look: "Is one repeated idea named?", clear: "Names it.", strong: "Says in which surah it returns." }
+  - { criterion: "References", look: "Are there two verses?", clear: "Two references.", strong: "Each matches the idea." }
+  - { criterion: "Restating", look: "Is it fair to the verses?", clear: "Says the main point.", strong: "Keeps every part and adds nothing." }
+  - { criterion: "Action", look: "Is there one kind or steady act?", clear: "Names an act.", strong: "Marks it as the writer's own idea." }
+paper: "Fold a sheet into four boxes. Write the idea, two references, your restatement and one action."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

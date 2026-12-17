@@ -1,0 +1,135 @@
+id: qr-g05.u2.l8
+unit: qr-g05.u2
+number: 8
+slug: going-on-is-better
+title: Better to keep going
+question: Which sign says going on is better?
+outcome:
+  id: qr-g05.u2.o8
+  can: recognise the sli sign and say that going on is better
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sli-sign, term: sli sign, plain: "a pause sign that allows a stop, but going on is better" }
+  - { id: preferred, term: preferred, plain: "chosen as the better one" }
+sources: ["q:28:10", "q:28:11", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Keep walking
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara walks by a river with her dad. There is a place to rest. Her dad says, "We may stop, but it is better to go on."
+      - type: figure
+        asset: qr-g05-pic-river-reeds
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might a sign like that say to a reader?
+        options:
+          - { id: on, text: "A stop is allowed, but going on is better.", correct: true, feedback: "Yes. It is the reverse of the stop-is-better sign." }
+          - { id: never, text: "A reader must never stop here.", feedback: "A sign can prefer going on and still allow a stop." }
+          - { id: same, text: "Stop and go on are equal.", feedback: "Equal is what jim says. This one prefers going on." }
+        unsure: "Think about which choice Zara's dad favoured."
+        hint: "Look at the words allowed and better."
+      - type: text
+        text: |
+          Sometimes the best choice is to keep moving, though a rest is still allowed.
+          The last of the three signs says just that.
+
+  - id: read
+    title: The sli sign
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: sli-sign
+      - type: gloss
+        term: preferred
+      - type: text
+        text: |
+          This sign is called sli. A stop is allowed, but going on is preferred. Look at verse 11 of surah 28. It is about Prophet Musa when he was small.
+      - type: verse
+        ref: "q:28:11"
+        marks:
+          - { words: [3], label: "A sli sign comes just after this word." }
+        teach: |
+          Musa's mother tells his sister to follow him. She watches him from far away, and the others do not notice.
+      - type: figure
+        asset: qr-g05-u2-go-better
+      - type: more
+        title: Who is "she"?
+        text: "The verse just before this one speaks of the mother of Musa."
+        source: "q:28:10"
+      - type: more
+        title: Where this meaning comes from
+        text: "The Tanzil list says this sign allows a stop, and going on is preferred."
+        source: "w:tanzil-pause-marks"
+      - type: text
+        text: |
+          In this verse, a mother asks her daughter to follow the baby. The sister watches from a distance.
+          The story carries on after the sign, so going on keeps it flowing.
+
+  - id: try
+    title: Three signs
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "You reach the sign after word 3 of verse 28:11."
+        moves:
+          - { label: Spot, text: "A small mark stands after word 3." }
+          - { label: Name, text: "It is the sli sign." }
+          - { label: Act, text: "Going on is better, though you may stop." }
+      - type: sort
+        id: three
+        evidence: guided
+        prompt: Put each meaning with its sign.
+        categories:
+          - { id: jim, label: "jim" }
+          - { id: qli, label: "qli" }
+          - { id: sli, label: "sli" }
+        items:
+          - { id: i1, text: "Either choice is equally good.", category: jim, feedback: "Yes. That is jim." }
+          - { id: i2, text: "Stopping is better.", category: qli, feedback: "Yes. That is qli." }
+          - { id: i3, text: "Going on is better.", category: sli, feedback: "Yes. That is sli." }
+        hint: "Think of each story: two doors, a bench and a river walk."
+      - type: text
+        text: |
+          There are other signs too. If a mark is new to you, ask. No sound rule is taught here. A teacher or reciter checks how you sound.
+      - type: text
+        text: |
+          Think of the river walk. A bench is there, and you may sit. Yet it is better to keep going.
+          The sli sign asks a reader for the same choice. Keep reading, and let the verse flow.
+
+  - id: use
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: sli-choose
+        evidence: independent
+        prompt: A reader can easily reach the end of the line past a sli sign. What is best?
+        options:
+          - { id: on, text: "Go on, because going on is preferred.", correct: true, feedback: "Yes. The reader has breath, and the sign prefers going on." }
+          - { id: stop, text: "Stop, because every sign means stop.", feedback: "Signs have different meanings." }
+          - { id: skip, text: "Jump over the next word.", feedback: "Going on means reading every word in turn." }
+        unsure: "Which choice does sli favour?"
+        hint: "Remember which way the river walk went."
+        retry:
+          prompt: "Another one. A reader is out of breath at a sli sign. What is true?"
+          options:
+            - { id: a, text: "A stop is allowed there, though going on is better.", correct: true, feedback: "Yes. The rest is allowed." }
+            - { id: b, text: "A stop is forbidden.", feedback: "Sli allows a stop." }
+            - { id: c, text: "Stopping is better than going on.", feedback: "That is qli. Sli prefers going on." }
+
+recall:
+  - { id: qr-g05.u2.l8.r1, q: "What does the sli sign say?", a: "A stop is allowed, but going on is better." }
+  - { id: qr-g05.u2.l8.r2, q: "What do the three signs have in common?", a: "Each guides a reader about stopping." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card with "sli" on the top. Draw a long path with an arrow going on. Under it write "stop allowed, go on better".
