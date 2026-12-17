@@ -1,0 +1,154 @@
+id: ar-g09.u1.l1
+unit: ar-g09.u1
+number: 1
+slug: three-letters-many-words
+title: "Three letters, many words"
+question: "What is a root, and what is the simple verb?"
+outcome:
+  id: ar-g09.u1.o1
+  can: pick out the root letters that related words share and name the simple verb among them
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: root, term: root, plain: "the letters that a family of words is built on, usually three" }
+  - { id: simple-verb, term: simple verb (form I), plain: "a verb made from the root without extra letters added" }
+  - { id: added, term: added letter, plain: "a letter that is in a word but is not part of its root" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A shelf of cards
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim is a made-up helper at an invented school library. He finds four cards on a shelf. One says "he wrote", one "a book", one "a desk or an office" and one "a library". The words look different, yet Karim notices that some letters keep coming back. He wants to know why.
+      - type: words
+        title: Karim's cards
+        entries: [kataba, kitab, maktab, maktaba]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Read the Latin spellings. What do you guess all four words share?"
+        options:
+          - { id: ktb, text: "The letters k, t and b, in that order.", correct: true, feedback: "Yes. Each word holds k, then t, then b, with other letters around them." }
+          - { id: start, text: "The same first letter at the front.", feedback: "Look at the fronts: two start with k and two with m." }
+          - { id: end, text: "The same last sound at the end.", feedback: "The endings differ. Look for letters that stay inside all four." }
+        unsure: "Write the four Latin spellings under each other and circle letters that appear in every one."
+        hint: "Compare the letters one word at a time."
+
+  - id: read
+    title: The root
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Many Arabic words come in families. A family is built on a **root**, which is usually three letters in a fixed order. Some roots have four; this course mainly studies roots of three. The root k-t-b is about writing. You can see it in all four of Karim's words. Other letters and vowels are placed around or between the root letters, and they shape the meaning.
+      - type: gloss
+        term: root
+      - type: figure
+        asset: ar-g09-u1-root-split
+      - type: text
+        text: |
+          A verb built straight from the root, with no extra letters, is the **simple verb**, called **form I**. {w:kataba} is form I of k-t-b. Its present is {w:write-he}, where ya- at the front is added to show the present.
+
+          Other forms of a verb add one or more letters to the three root letters, and this changes the meaning. A root seldom has every form, so a dictionary shows which ones exist.
+      - type: gloss
+        term: simple-verb
+      - type: gloss
+        term: added
+      - type: words
+        title: Two more simple verbs and two nouns
+        entries: [jalasa, muallim, u1-walad, u1-s-walad-kataba]
+      - type: example
+        title: A worked example
+        setup: "You meet {w:jalasa} and want its root."
+        moves:
+          - { label: Look for added letters, text: "It is a plain past verb, so no extra letters stand out." }
+          - { label: Read the consonants, text: "They are j, l and s, in that order." }
+          - { label: Name the family, text: "The root is j-l-s, and this verb is its simple form, meaning he sat." }
+      - type: more
+        title: Where this comes from
+        text: "The account of roots and derived forms follows Thatcher's Arabic grammar, a book from 1911, restated in the course's own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the words
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-family
+        evidence: guided
+        prompt: "Which words belong to the k-t-b family, and which do not?"
+        categories:
+          - { id: ktb, label: Root k-t-b }
+          - { id: other, label: Another root }
+        items:
+          - { id: a, text: "{w:write-he}", category: ktb, feedback: "After ya- you can read k, t and b." }
+          - { id: b, text: "{w:jalasa}", category: other, feedback: "Its letters are j, l and s." }
+          - { id: c, text: "{w:maktaba}", category: ktb, feedback: "The m- and the ending are added. k, t and b remain." }
+          - { id: d, text: "{w:muallim}", category: other, feedback: "Its root letters are different: it belongs to ʿ-l-m." }
+          - { id: e, text: "{w:u1-walad}", category: other, feedback: "Its letters are w, l and d." }
+          - { id: f, text: "{w:kitab}", category: ktb, feedback: "k, t and b are all there, with a long vowel between t and b." }
+        after: "The vowels and added letters changed, while the three root letters held the family together."
+        hint: "Look only for k, then t, then b."
+
+  - id: repair
+    title: Same root, different meaning
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Huda says, "These words share a root, so they all mean writing." A root links words to one area of meaning, but it does not make them equal. {w:kataba} is an action. {w:maktaba} is a place. Read the whole word, not only its root.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Huda reads {w:maktaba} as \"he wrote\". What is the best correction?"
+        options:
+          - { id: place, text: "It names a library, though it shares the root.", correct: true, feedback: "Yes. The family is shared, but this word names a place." }
+          - { id: desk, text: "It names a desk, since all m- words do.", feedback: "The word on the card means a library. Check the whole word." }
+          - { id: none, text: "It has no link with writing at all.", feedback: "It does share k-t-b. The mistake is in the meaning, not in the family." }
+        unsure: "Look at the card for this word. What does it name?"
+        hint: "Check the meaning of the whole word."
+
+  - id: transfer
+    title: A new family
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A new note shows {w:jalasa}. A friend says it belongs with Karim's cards because it is also a past verb. Are they right?"
+        options:
+          - { id: no, text: "No. Its root letters are j, l and s.", correct: true, feedback: "Yes. A family is set by the root letters, not by being a verb." }
+          - { id: yes, text: "Yes. Past verbs all share one root.", feedback: "Being a past verb says nothing about the root." }
+          - { id: end, text: "Yes. It ends in the same vowel as kataba.", feedback: "Many past verbs end that way. The root is in the consonants." }
+        reason:
+          prompt: How did you decide?
+          options:
+            - { id: letters, text: "I compared the root letters in order.", correct: true, feedback: "Yes. That is what places a word in a family." }
+            - { id: tense, text: "I compared the time each verb shows.", feedback: "Past or present does not set the family." }
+            - { id: length, text: "I compared how long each word is.", feedback: "Length does not show which root a word comes from." }
+        unsure: "Which letters would a word need to be in the k-t-b family?"
+        hint: "Set aside what kind of word it is."
+        retry:
+          prompt: "Another friend says {w:muallim} belongs with {w:u1-walad} because both name people. Are they right?"
+          options:
+            - { id: no, text: "No. Their root letters do not match.", correct: true, feedback: "Yes. Both name people, yet they come from different letters." }
+            - { id: yes, text: "Yes. Words for people share a root.", feedback: "A shared kind of meaning is not a shared root." }
+            - { id: end, text: "Yes. Both end with the same sound.", feedback: "The ending is not part of a root." }
+
+recall:
+  - { id: ar-g09.u1.l1.r1, q: "What is a root in Arabic?", a: "Usually three letters in a fixed order that a family of words is built on, such as k-t-b." }
+  - { id: ar-g09.u1.l1.r2, q: "What is the simple verb?", a: "Form I: the verb built from the root with no extra letters, such as {w:kataba}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:kataba}, {w:kitab}, {w:maktaba}, {w:jalasa} in Latin letters. Circle the root letters of each. Draw a line between words with the same root, and write one sentence saying why sharing a root does not make two words mean the same thing.
+
+explore:
+  - title: Read a sentence
+    text: "Find the simple verb in {w:u1-s-walad-kataba} and write its root."
+    answer: "The verb is kataba, form I, from the root k-t-b."

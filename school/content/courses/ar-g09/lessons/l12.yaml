@@ -1,0 +1,149 @@
+id: ar-g09.u3.l12
+unit: ar-g09.u3
+number: 12
+slug: choose-the-form
+title: "Choose the right shape"
+question: "Can you choose the form a sentence needs?"
+outcome:
+  id: ar-g09.u3.o12
+  can: "choose between forms II, V and VI for a sentence by asking who acts and who receives"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: doer, term: doer, plain: "the one who does the action" }
+  - { id: receiver, term: receiver, plain: "the one the action reaches" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Three captions, one choice each
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A helper at an invented school is labelling three photos of a study day. In one, a teacher speaks to Huda. In another, Huda speaks with the teacher. In a third, students chat with each other. The helper wants the right verb for each.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "For the photo of students chatting with each other, which verb would you try first?"
+        options:
+          - { id: six, text: "{w:tahaadatha}", correct: true, feedback: "Yes. The talk is shared among them." }
+          - { id: five, text: "{w:takallama}", feedback: "Form V: spoke. It does not itself say they spoke to each other." }
+          - { id: two, text: "{w:allama}", feedback: "This means taught. Chatting is not teaching." }
+        unsure: "Which verb means talking together?"
+        hint: "Think about who speaks and who listens."
+
+  - id: read
+    title: Ask who acts and who receives
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Before you choose a form, ask two questions. Who is the **doer**? Who is the **receiver**?
+
+          If the doer passes the action to someone else, form II often fits, as in {w:allama}. If the action comes back to the doer, form V often fits, as in {w:taallama}. If two or more act on one another, form VI often fits, as in {w:takaataba}.
+
+          These are usual meanings, so check the verb's own meaning too. A verb can have ta- and still take a second person with it, and that does not change its form.
+      - type: gloss
+        term: doer
+      - type: gloss
+        term: receiver
+      - type: words
+        title: Sentences to compare
+        entries: [u3-s-kallama, u3-s-takallama, u3-s-tahaadatha]
+      - type: example
+        title: A worked example
+        setup: "The helper compares {w:u3-s-kallama} with {w:u3-s-takallama}"
+        moves:
+          - { label: First sentence, text: "The teacher is the doer and Huda is the receiver. The verb has a doubled l and no ta-: form II." }
+          - { label: Second sentence, text: "Huda is the doer. The verb has ta- and the doubled l: form V." }
+          - { label: Notice, text: "The teacher comes in after maʿa, with. A second person does not by itself make it form VI." }
+      - type: text
+        text: |
+          A form VI verb often describes an action shared between people. They need not all be its subject, since one side can follow maʿa, with. In {w:u3-s-tahaadatha} the students are one subject and they talk among themselves.
+      - type: words
+        title: More form V sentences
+        entries: [u3-s-taqaddama, u3-s-tadhakkara, u3-s-tafarraqa]
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives these as the meanings of the derived forms. Dictionaries show which forms a root really has."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Check before you choose
+    minutes: 4
+    blocks:
+      - type: order
+        id: checking
+        evidence: guided
+        prompt: "Put these checks in a sensible order for choosing a verb."
+        items:
+          - { id: who, text: "Find out who does the action." }
+          - { id: whom, text: "Find out who or what receives it." }
+          - { id: form, text: "Pick the form that usually says that." }
+          - { id: meaning, text: "Check the meaning of the verb you picked." }
+        orders:
+          - [who, whom, form, meaning]
+          - [whom, who, form, meaning]
+        why: "You need to know the people before you can pick a form, and the last check catches a verb whose own meaning differs."
+        hint: "Ask what you need to know before you can pick anything."
+      - type: sort
+        id: captions
+        evidence: guided
+        prompt: "Sort the sentences by the form of the verb."
+        categories:
+          - { id: two, label: Form II }
+          - { id: five, label: Form V }
+          - { id: six, label: Form VI }
+        items:
+          - { id: a, text: "{w:u3-s-kallama}", category: two, feedback: "A doubled l and no ta-." }
+          - { id: b, text: "{w:u3-s-taqaddama}", category: five, feedback: "ta- and a doubled d." }
+          - { id: c, text: "{w:u3-s-tahaadatha}", category: six, feedback: "ta- and a long ā." }
+          - { id: d, text: "{w:u1-s-allama}", category: two, feedback: "The teacher passes reading on to the boy." }
+          - { id: e, text: "{w:u3-s-tafarraqa}", category: five, feedback: "ta- and a doubled r. Here the children part from each other, yet the shape is V." }
+        hint: "Look at the verb itself first, then at the people."
+
+  - id: repair
+    title: A warning about two people
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to use form V because a verb starts with ta-, when two people act on each other. For that shared action look for a form VI verb, with the long ā. And do not switch to VI just because a second person appears.
+
+  - id: transfer
+    title: A new photo
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented photo shows two cousins who wrote letters to each other all summer. Which verb goes in front of the caption?"
+        options:
+          - { id: six, text: "{w:takaataba}", correct: true, feedback: "Yes. Both write and both receive." }
+          - { id: three, text: "{w:kaataba}", feedback: "Form III aims writing at someone. It does not say the letters went both ways." }
+          - { id: five, text: "{w:tasallama}", feedback: "This means received. It leaves out the writing both ways." }
+        reason:
+          prompt: "Which question settled it?"
+          options:
+            - { id: both, text: "Whether each person both does and receives the action.", correct: true, feedback: "Yes. That is the sign of a shared action." }
+            - { id: count, text: "Whether the caption mentions more than one person at all.", feedback: "A second person can also be the receiver of a form II or III verb." }
+            - { id: letter, text: "Whether the thing in the photo is a letter or a book.", feedback: "The object does not decide the form." }
+        unsure: "Who writes, and who gets the letters?"
+        hint: "Follow the letters: in which direction do they travel?"
+        retry:
+          prompt: "Another one. A male student steps forward on his own. The caption uses {w:taqaddama}. Which reason names its form?"
+          options:
+            - { id: five, text: "Form V: the doer moves himself, and no partner is needed.", correct: true, feedback: "Yes. ta- and the doubled d give form V." }
+            - { id: six, text: "Form VI: other people are watching the student move.", feedback: "Watchers do not share the action." }
+            - { id: two, text: "Form II: the student is making someone else move on.", feedback: "No one else is moved, and the verb has ta- in front." }
+
+recall:
+  - { id: ar-g09.u3.l12.r1, q: "Which two questions help you choose a form?", a: "Who does the action, and who or what receives it." }
+  - { id: ar-g09.u3.l12.r2, q: "Why is {w:takallama} not form VI even when someone else is there?", a: "Its shape has a doubled middle letter and no long ā. The other person can simply follow maʿa, with." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short captions in Latin letters, one with a form II, one with a form V and one with a form VI sentence from this lesson. Beside each, write the doer and the receiver. The page cannot check your Arabic, so compare each caption with the model sentences.

@@ -1,0 +1,158 @@
+id: ar-g09.u6.l22
+unit: ar-g09.u6
+number: 22
+slug: who-did-what
+title: "Who did what"
+question: "How do I report who did what?"
+outcome:
+  id: ar-g09.u6.o22
+  can: pick out who did an action and what was done in a news sentence
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g09/review-log.json" }
+terms:
+  - { id: doer, term: doer, plain: "the person or thing that does the action" }
+  - { id: action, term: action, plain: "what is done, told by the verb" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A mix-up on the board
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salma and Tariq are two made-up helpers on the school news board. Tariq reads this sentence about the new garden: {w:u6-a-2} He says it means the students helped the teachers. Salma is not sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before you read on: who did the helping?"
+        options:
+          - { id: teach, text: "The teachers helped the students.", correct: true, feedback: "Good guess. The lesson shows how to see it in the sentence." }
+          - { id: stud, text: "The students helped the teachers.", feedback: "This is what Tariq said. Keep your guess and test it against the worked example." }
+          - { id: both, text: "Each group helped the other one.", feedback: "A sentence can show help both ways, but look for how many helping verbs it has." }
+        unsure: "There is no need to know yet. Which word might be the helping?"
+        hint: "Find the helping part and ask who is behind it."
+
+  - id: read
+    title: Action first, then the doer
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          To report who did what, find the **action** first, which is the verb. Then ask who did it. That is the **doer**. Then ask what it was done to.
+
+          Word endings can help. In this lesson's sentences the doer often ends in -u, as in al-murshidu, the guide. Some plurals for people, such as the teachers, end in -ūna instead.
+
+          Do not decide by the order of the English words. Decide by what each Arabic word does in the sentence, and check against the meaning.
+
+          A sentence can hold two actions joined by {w:wa}. It often means *and*. Take each half on its own, with its own doer.
+      - type: gloss
+        term: doer
+      - type: gloss
+        term: action
+      - type: words
+        title: The garden sentence
+        entries: [u6-a-2]
+      - type: example
+        title: A worked example
+        setup: "Read the garden sentence in two halves."
+        moves:
+          - { label: First action, text: "The first verb means planted. The doer is the students. The thing planted is the trees." }
+          - { label: Join, text: "Wa joins the second half to the first." }
+          - { label: Second action, text: "The second verb means helped. It carries -hum, which means them, the students." }
+          - { label: Second doer, text: "The teachers come last, yet they are the ones who helped." }
+      - type: text
+        text: |
+          In the news, people say things too. {w:qaala} is used when a man or boy speaks. {w:qaalat} is used when a woman or girl speaks. {w:wajada} is another useful news verb: it means he found.
+
+          Another verb to watch: {w:akhbara} means he informed or told. After it you can ask two things: who was told, and what they were told.
+
+          This is a method for reading these short sentences. Longer sentences can be harder, so read the meaning and check.
+
+      - type: more
+        title: Where this comes from
+        text: "The meaning of wa as a joining word follows Thatcher's Arabic grammar, a book from 1911. The method of asking what, who and to whom is the course's own."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: The search
+    minutes: 4
+    blocks:
+      - type: words
+        title: From the lost-cat story
+        entries: [u6-c-1, u6-c-2]
+      - type: sort
+        id: sort-who
+        evidence: guided
+        prompt: "In these two sentences, which one is each piece: a doer, an action, or a place?"
+        categories:
+          - { id: doer, label: Doer }
+          - { id: action, label: Action }
+          - { id: place, label: Place }
+        items:
+          - { id: a, text: "Salma's cat (in the first sentence)", category: doer, feedback: "The cat is the one that went out." }
+          - { id: b, text: "went out", category: action, feedback: "This is what the cat did." }
+          - { id: c, text: "Salma (in the second sentence)", category: doer, feedback: "Salma is the one who searched." }
+          - { id: d, text: "searched", category: action, feedback: "This is what Salma did." }
+          - { id: e, text: "in the market", category: place, feedback: "It says where she searched, not who or what was done." }
+        hint: "Ask: who, did what, where?"
+
+  - id: repair
+    title: Last is not always done to
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Tariq thought the last word must be the one receiving the action. The garden sentence shows why that fails: the teachers come at the end and they are the doers. Ask who did it, not who is last.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which report of the garden sentence is faithful?"
+        options:
+          - { id: ok, text: "Students planted trees and teachers helped them.", correct: true, feedback: "Yes. Each action has its own doer." }
+          - { id: swap, text: "Teachers planted trees and students helped them.", feedback: "The two groups have swapped actions." }
+          - { id: add, text: "Students planted trees and parents helped them.", feedback: "Parents are not in the sentence." }
+        unsure: "Match each verb to its group."
+        hint: "Check the two halves one at a time."
+
+  - id: transfer
+    title: At the museum door
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Read {w:u6-b-2} Here al-murshidu is the guide, al-madkhali the entrance, and {w:istaqbala} means he welcomed. Which report is right?"
+        options:
+          - { id: guide, text: "The guide welcomed them at the entrance.", correct: true, feedback: "Yes. The guide is the doer, and the ones called them are welcomed." }
+          - { id: rev, text: "They welcomed the guide at the entrance.", feedback: "This turns the doer and the receiver round." }
+          - { id: meet, text: "The guide and they welcomed someone else.", feedback: "No third person appears in the sentence." }
+        reason:
+          prompt: "What shows who was welcomed?"
+          options:
+            - { id: hum, text: "The -hum joined to the verb means them.", correct: true, feedback: "Yes. It stands for those welcomed, and the guide is named as doer." }
+            - { id: end, text: "The last word of the sentence names them.", feedback: "The last word tells the place, the entrance." }
+            - { id: first, text: "The first word names the guide as welcomed.", feedback: "The first word is the verb, the welcoming itself." }
+        unsure: "Who is doing the welcoming, and who receives it?"
+        hint: "Find the verb first, then the person doing it."
+        retry:
+          prompt: "Read {w:u6-b-3} Here awāniya means vessels, kharāʾiṭa maps, and {w:shaahada} means saw or watched. Which report is right?"
+          options:
+            - { id: saw, text: "The students saw old vessels and lovely maps.", correct: true, feedback: "Yes. The students did the seeing." }
+            - { id: made, text: "The students made old vessels and lovely maps.", feedback: "The verb is about seeing, not making." }
+            - { id: maps, text: "The maps and vessels saw the students outside.", feedback: "The students are the doers, and nothing is said about outside." }
+
+recall:
+  - { id: ar-g09.u6.l22.r1, q: "What three questions help you report who did what?", a: "What was done, who did it, and what or whom it was done to." }
+  - { id: ar-g09.u6.l22.r2, q: "Which words mean he said and she said?", a: "{w:qaala} and {w:qaalat}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the Latin spelling of {w:u6-a-2}. Draw a line under each verb and a box round each doer. Then write in English who did each action.
+
+explore:
+  - title: Two pairs for the board
+    text: "For the cat story, write two pairs in English: doer and action. Use only what the two sentences say."
+    answer: "Salma's cat went out; Salma searched. Where and when are extra pieces, not doers or actions."
