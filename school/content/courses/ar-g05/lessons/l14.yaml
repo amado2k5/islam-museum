@@ -1,0 +1,141 @@
+id: ar-g05.u4.l14
+unit: ar-g05.u4
+number: 14
+slug: behind-and-in-front
+title: "Behind and in front"
+question: "How do you say behind and in front?"
+outcome:
+  id: ar-g05.u4.o14
+  can: use khalfa and amāma to say where a thing is
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: front, term: in front of, plain: "nearer to you, on the side you see first" }
+  - { id: back, term: behind, plain: "on the far side, partly hidden" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A garden out of sight
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hind is a made-up girl. She stands in the street. The garden is behind her house, so the house hides part of it.
+      - type: figure
+        asset: ar-g05-pic-garden-house
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: a chair stands nearer to you than a table. How would you say where it is?"
+        options:
+          - { id: front, text: "It is in front of the table.", correct: true, feedback: "Yes. The nearer thing is in front." }
+          - { id: behind, text: "It is behind the table.", feedback: "Behind is the far side. The chair is nearer to you." }
+          - { id: under, text: "It is under the table.", feedback: "Under means below the top. The question is about near and far." }
+        unsure: "Think about which thing you would see first."
+        hint: "Which side is nearer to you?"
+
+  - id: read
+    title: Two new place words
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [amama, khalfa, hadiqa, kursi]
+      - type: gloss
+        term: front
+      - type: gloss
+        term: back
+      - type: text
+        text: |
+          {w:amama} means in front of. {w:khalfa} means behind.
+
+          {w:s-chair-table}. It means the chair is in front of the table. {w:s-garden-house}. It means the garden is behind the house.
+
+          Both sentences start with the thing. Then comes the place word, then the place. The place ends in -i again.
+      - type: figure
+        asset: ar-g05-u4-front-behind
+      - type: text
+        text: |
+          Look at a picture like this. The nearer thing hides part of the farther thing. That tells you which is in front.
+      - type: example
+        title: A worked example
+        setup: "Where is the garden in the story?"
+        moves:
+          - { label: Start with the thing, text: "The thing is the garden." }
+          - { label: Choose the place word, text: "The garden is on the far side of the house, so choose {w:khalfa}." }
+          - { label: Say it, text: "{w:s-garden-house}." }
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 299 to 301. It is used for the place words amāma and khalfa. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Front or behind?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: fb
+        evidence: guided
+        prompt: "Which place word fits each made-up scene?"
+        categories:
+          - { id: front, label: "amāma" }
+          - { id: behind, label: "khalfa" }
+        items:
+          - { id: a, text: "A bench stands nearer to you than the door.", category: front, feedback: "The bench is in front of the door." }
+          - { id: b, text: "A tree is hidden by the wall.", category: behind, feedback: "The wall hides the tree, so the tree is behind it." }
+          - { id: c, text: "A bag sits nearer to you than a chair.", category: front, feedback: "The nearer thing is in front." }
+          - { id: d, text: "A broom leans on the far side of a cupboard.", category: behind, feedback: "The far side means behind." }
+        after: "Ask which thing you see first."
+        hint: "Nearer is amāma. Hidden on the far side is khalfa."
+
+      - type: text
+        text: |
+          Now turn it around. If the chair is in front of the table, the table is behind the chair.
+
+          The two words are a pair. When you learn one, you can check it against the other.
+
+          Say which thing you start with. Then pick the place word. Last, name the place that the thing is near.
+
+          In the model sentences, the thing is first and the place comes last. The place word sits in the middle.
+
+  - id: transfer
+    title: A new scene
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up school, a boy's bike stands on the far side of the building. The building hides it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which place word does the boy need for the bike?"
+        options:
+          - { id: ok, text: "{w:khalfa}", correct: true, feedback: "Yes. The bike is behind the building." }
+          - { id: am, text: "{w:amama}", feedback: "That means in front of. The bike is hidden on the far side." }
+          - { id: ala, text: "{w:ala}", feedback: "That means on. The bike is not on top of the building." }
+        reason:
+          prompt: "Why does that word fit?"
+          options:
+            - { id: hid, text: "The building stands between you and the bike.", correct: true, feedback: "Yes. That is what behind means here." }
+            - { id: small, text: "A bike is smaller than a building.", feedback: "Size does not choose the place word." }
+            - { id: boy, text: "The bike belongs to a boy.", feedback: "Who owns it does not change where it is." }
+        unsure: "Think about which thing you would see first."
+        hint: "Is the bike nearer, or hidden on the far side?"
+        retry:
+          prompt: "Another one. A ball lies nearer to you than a gate. Which word?"
+          options:
+            - { id: ok, text: "{w:amama}", correct: true, feedback: "Yes. The ball is in front of the gate." }
+            - { id: kh, text: "{w:khalfa}", feedback: "That means behind. The ball is nearer." }
+            - { id: fi, text: "{w:fi}", feedback: "That means in. The ball is not inside the gate." }
+
+recall:
+  - { id: ar-g05.u4.l14.r1, q: "What do amāma and khalfa mean?", a: "{w:amama} means in front of. {w:khalfa} means behind." }
+  - { id: ar-g05.u4.l14.r2, q: "How do you say the garden is behind the house?", a: "{w:s-garden-house}." }
+
+paper:
+  title: A street picture
+  text: |
+    Draw a made-up house. Draw a garden behind it and a bench in front of it. Label the garden khalfa and the bench amāma. Under the drawing, write the Latin line al-ḥadīqatu khalfa al-bayti.

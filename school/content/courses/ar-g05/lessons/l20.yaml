@@ -1,0 +1,156 @@
+id: ar-g05.u5.l20
+unit: ar-g05.u5
+number: 20
+slug: two-sentences
+title: Two sentences
+question: How do you say what a made-up boy did?
+outcome:
+  id: ar-g05.u5.o20
+  can: say two sentences about a made-up boy with a past verb in each
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: doer, term: doer, plain: the person who does the action}
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Off to school
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd is a made-up boy with a blue bag. He is walking to a school building. At home he ate some bread.
+  - type: figure
+    asset: ar-g05-pic-walk
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: A sentence says {w:s-then-bread}. What do you guess it tells?
+    options:
+    - id: ate
+      text: Then he ate the bread.
+      correct: true
+      feedback: Yes. The sentence starts with then, and its verb is a past one.
+    - id: will
+      text: He will eat the bread.
+      feedback: This verb is a past one, so it tells what happened.
+    - id: slept
+      text: Then he woke up.
+      feedback: Look at the last word. It names a food.
+    unsure: Find the word for bread near the end.
+    hint: Which food did he have at home?
+- id: read
+  title: Verb first
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: doer
+  - type: text
+    text: |
+      In these sentences the verb comes first. Then comes the *doer*, such as a name. The doer's name ends in -u. You can see it in Zaydun, with the sounds -un. You do not need to choose these endings yet.
+
+      If the sentence has no name, the -a on the verb still says he.
+  - type: words
+    title: Words for two sentences
+    entries:
+    - went-he
+    - ate-he
+    - zayd
+    - thumma
+  - type: figure
+    asset: ar-g05-u5-doer
+  - type: example
+    title: A worked example
+    setup: Say two things about Zayd.
+    moves:
+    - label: First
+      text: 'Name the action and the doer: {w:s-zayd-woke}.'
+    - label: Link
+      text: Begin the second with thumma, then.
+    - label: Second
+      text: 'Say what he did next: {w:s-then-bread}.'
+  - type: text
+    text: |
+      Two sentences make a tiny story. A teacher or a fluent speaker can help you say it. There is no recording.
+  - type: text
+    text: |
+      A sentence about a boy can be very short. The verb names the action, and the next word names him. Then a second sentence can add the next action.
+
+      Begin the second sentence with thumma. The reader then knows it happened after the first one.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911, page 279, shows that the doer of an action ends in -u.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Choose why
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the verb, and then at the link word.
+  - type: text
+    text: |
+      Check each sentence in two steps. First ask what the verb tells. Next ask who the doer is. A made-up boy such as Zayd is enough for practice.
+  - type: choice
+    id: why-then
+    evidence: guided
+    prompt: Why does the second sentence start with {w:thumma}?
+    options:
+    - id: after
+      text: To show that it happened after the first one.
+      correct: true
+      feedback: Yes. Thumma means then.
+    - id: she
+      text: To show that a girl did it.
+      feedback: The verb ending shows who did it, not thumma.
+    - id: ask
+      text: To ask a question.
+      feedback: It is not a question word.
+    unsure: Think about what the word means in English.
+    hint: The word links two actions in time.
+- id: use
+  title: Build a pair
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A card about a made-up boy must say two things. He woke up, and then he ate the bread.
+  - type: choice
+    id: pair
+    evidence: independent
+    prompt: Which pair of sentences says that?
+    options:
+    - id: good
+      text: istayqaẓa Zaydun. thumma akala al-khubza.
+      correct: true
+      feedback: Yes. Both verbs end in -a, and thumma links them.
+    - id: she
+      text: istayqaẓat Zaydun. thumma akalat al-khubza.
+      feedback: Those endings are for she. Zayd is a boy.
+    - id: swap
+      text: akala al-khubza. thumma istayqaẓa Zaydun.
+      feedback: This has him eat before he wakes.
+    unsure: Check the order, then the endings.
+    hint: Which ending is for a boy?
+    retry:
+      prompt: 'Another card: a made-up boy ate, and then he wrote. Which pair says that?'
+      options:
+      - id: good
+        text: akala Zaydun. thumma kataba.
+        correct: true
+        feedback: Yes. He ate, then he wrote.
+      - id: swap
+        text: kataba Zaydun. thumma akala.
+        feedback: This puts the writing first.
+      - id: she
+        text: akalat Zaydun. thumma katabat.
+        feedback: The -at endings are for she.
+recall:
+- {id: ar-g05.u5.l20.r1, q: 'Where does the verb go in these sentences?', a: 'First, before the name of the doer.'}
+- {id: ar-g05.u5.l20.r2, q: 'Which word means then?', a: thumma.}
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes side by side with an arrow between. In the first write istayqaẓa Zaydun. In the second write thumma akala al-khubza.

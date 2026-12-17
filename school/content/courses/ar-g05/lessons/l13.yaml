@@ -1,0 +1,137 @@
+id: ar-g05.u4.l13
+unit: ar-g05.u4
+number: 13
+slug: where-the-pen-is
+title: "Where the pen is"
+question: "How do you make a sentence about a place?"
+outcome:
+  id: ar-g05.u4.o13
+  can: make a place sentence with fī or ʿalā, starting with the thing or the place
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: placeword, term: place word, plain: "a small word that tells where, such as in or on" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Where did it go?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up boy named Zayd has a tidy room. A pen lies on his table. A grown-up asks him to tell where the pen is.
+      - type: figure
+        asset: ar-g05-pic-bedroom
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which Arabic word could mean on?"
+        options:
+          - { id: ala, text: "{w:ala}", correct: true, feedback: "Yes. It means on." }
+          - { id: fi, text: "{w:fi}", feedback: "This word means in. The pen is not inside the table." }
+          - { id: huwa, text: "{w:huwa}", feedback: "This means he. It does not tell where." }
+        unsure: "Think of a pen lying on top of a table."
+        hint: "A place word tells where something is."
+
+  - id: read
+    title: Thing and place
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [fi, ala, tawila, qalam, sarir, ghurfa]
+      - type: gloss
+        term: placeword
+      - type: text
+        text: |
+          {w:fi} means in, and {w:ala} means on. You can start with the thing. {w:s-pen-table}. It means the pen is on the table.
+
+          You can also start with the place. {w:s-in-room-bed}. It means in the room there is a bed.
+
+          After fī or ʿalā, the word for the place ends in -i. You can see it in the sentences. You do not need to be tested on it.
+      - type: figure
+        asset: ar-g05-u4-order
+      - type: text
+        text: |
+          Think of a thing and a place. The thing is what you look for. The place is where you find it.
+      - type: example
+        title: A worked example
+        setup: "Zayd wants to say that his pen is on the table."
+        moves:
+          - { label: Find the thing, text: "The thing is the pen. Start with it." }
+          - { label: Add the place word, text: "The pen is on top, so choose {w:ala}." }
+          - { label: Finish with the place, text: "Put the table after it: {w:s-pen-table}." }
+      - type: text
+        text: |
+          There is no recording here. A teacher or a fluent speaker can help you hear these sentences.
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 41. It is used for the endings after fī and ʿalā. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put it in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Build the sentence the pen is on the table. Start with the thing."
+        items:
+          - { id: pen, text: "al-qalamu (the pen)" }
+          - { id: on, text: "ʿalā (on)" }
+          - { id: table, text: "aṭ-ṭāwilati (the table)" }
+        orders:
+          - [pen, on, table]
+        why: "The thing comes first, then the place word, then the place."
+        hint: "The thing that moves about goes first here."
+
+      - type: text
+        text: |
+          In the first sentence the thing leads. In the second sentence the place leads. Both tell where something is.
+
+          A common slip is to swap them. A table on a pen is not the same as a pen on a table. Check your picture.
+
+          Say the sentence, then look at the picture again. Does the thing really sit in that place?
+
+  - id: transfer
+    title: Start with the place
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up girl named Hind draws a small bedroom. She wants her sentence to start with the place.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which sentence starts with the place and says there is a bed in the room?"
+        options:
+          - { id: ok, text: "{w:s-in-room-bed}", correct: true, feedback: "Yes. It begins with fī and the room, then names the bed." }
+          - { id: pen, text: "{w:s-pen-table}", feedback: "This starts with the thing, and it is about a pen." }
+          - { id: q, text: "{w:s-where-pen}", feedback: "This asks where the pen is. It does not tell about a bed." }
+        reason:
+          prompt: "Why does that sentence fit Hind's plan?"
+          options:
+            - { id: place, text: "It starts with in the room, then says what is there.", correct: true, feedback: "Yes. The place leads this sentence." }
+            - { id: long, text: "It is the longest sentence, so it must be right.", feedback: "Length does not decide. Look at what comes first." }
+            - { id: pen, text: "All sentences about places must mention a pen.", feedback: "A place sentence can be about any thing." }
+        unsure: "Find the sentence that begins with a place word."
+        hint: "Look at the very first Arabic word."
+        retry:
+          prompt: "Another one. Zayd wants to start with the thing and say the pen is on the table. Which sentence?"
+          options:
+            - { id: ok, text: "{w:s-pen-table}", correct: true, feedback: "Yes. The pen leads, then on, then the table." }
+            - { id: bed, text: "{w:s-in-room-bed}", feedback: "This starts with the place and is about a bed." }
+            - { id: q, text: "{w:s-where-pen}", feedback: "This is a question." }
+
+recall:
+  - { id: ar-g05.u4.l13.r1, q: "What do fī and ʿalā mean?", a: "{w:fi} means in. {w:ala} means on." }
+  - { id: ar-g05.u4.l13.r2, q: "Can a place sentence start with the place?", a: "Yes. {w:s-in-room-bed} starts with the place." }
+
+paper:
+  title: Make a room map card
+  text: |
+    Draw a square room on paper. Put a small table and a bed inside. Draw a pen on the table. Write the Latin letters al-qalamu ʿalā aṭ-ṭāwilati under the table. Write fī al-ghurfati sarīrun under the bed. Draw an arrow from each sentence to the thing it speaks about.

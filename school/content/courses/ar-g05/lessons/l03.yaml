@@ -1,0 +1,137 @@
+id: ar-g05.u1.l3
+unit: ar-g05.u1
+number: 3
+slug: the-with-al
+title: The word for the
+question: How do you say a thing with al-?
+outcome:
+  id: ar-g05.u1.o3
+  can: read a noun with al- and hear whether the l is heard or joined
+minutes: 10
+terms:
+  - { id: article, term: al-, plain: "the Arabic word for the, joined to the front of a noun" }
+  - { id: sun, term: sun letter, plain: "a letter that the l of al- joins, so the l is not heard" }
+  - { id: moon, term: moon letter, plain: "a letter before which the l of al- is heard" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A museum of the sky
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina makes a paper museum about the sky. She has two cards, one for the sun and one for the moon. In English both begin with the same word: the. In Arabic both are written with al- at the front. Lina wonders if they sound the same.
+      - type: figure
+        asset: ar-g05-pic-sun-moon
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might change when you say al- before the sun word?"
+        options:
+          - { id: join, text: "The l may not be heard.", correct: true, feedback: "Yes. With some letters the l joins the next sound." }
+          - { id: gone, text: "The whole al- is left out.", feedback: "The al- is still written. Only part of its sound changes." }
+          - { id: same, text: "Nothing can ever change.", feedback: "A fair guess. But some letters do change the sound." }
+        unsure: "Think about saying a word quickly."
+        hint: "Which part of al- might run into the next sound?"
+  - id: read
+    title: Join al- to a noun
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Arabic has a little word for the. It is al-. It joins the front of the noun, so the two are written as one word.
+
+          With some letters you hear the l. Those are moon letters. With other letters the l joins the next sound. Those are sun letters. You write al- in both cases.
+
+          In Latin letters this course shows the change. So the sun word begins ash, not al.
+      - type: text
+        text: |
+          Try the two words aloud: the sun and the moon. Listen to the first sounds.
+      - type: gloss
+        term: article
+      - type: gloss
+        term: sun
+      - type: gloss
+        term: moon
+      - type: words
+        title: Words for this lesson
+        entries: [al-bayt, al-bab, ash-shams, al-qamar]
+      - type: figure
+        asset: ar-g05-u1-al-join
+      - type: example
+        title: A worked example
+        setup: "Lina wants to say the house. A house is {w:bayt}."
+        moves:
+          - { label: Add, text: "Put al- in front. The word becomes {w:al-bayt}." }
+          - { label: Listen, text: "b is a moon letter, so you hear the l." }
+          - { label: Look, text: "The ending changes too. You do not need to learn it here." }
+      - type: more
+        title: Where this comes from
+        text: "Source: Thatcher's grammar of 1911, pages 5 and 8. It covers al- and the sun and moon letters."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Heard or joined
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Say each word to yourself. Then decide what happens to the l.
+      - type: sort
+        id: sounds
+        evidence: guided
+        prompt: "Is the l heard?"
+        categories:
+          - { id: heard, label: "The l is heard" }
+          - { id: joined, label: "The l is not heard" }
+        items:
+          - { id: s1, text: "{w:al-qamar}", category: heard, feedback: "You hear al before the q. It means the moon." }
+          - { id: s2, text: "{w:ash-shams}", category: joined, feedback: "The l joins the sh. It means the sun." }
+          - { id: s3, text: "{w:al-bab}", category: heard, feedback: "You hear al before the b. It means the door." }
+          - { id: s4, text: "{w:al-bayt}", category: heard, feedback: "You hear al before the b. It means the house." }
+        hint: "Read the Latin letters and look for the l."
+  - id: use
+    title: A new card
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Lina adds another card. When a noun gets al-, it means the, not a. So a book and the book are different cards. Both are masculine. The group of a noun does not change when you add al-.
+      - type: choice
+        id: book
+        evidence: independent
+        prompt: "Which card says the book?"
+        options:
+          - { id: ok, text: "{w:al-kitab}", correct: true, feedback: "Yes. al- joins the front of the word and means the." }
+          - { id: bare, text: "{w:kitab}", feedback: "That card means a book. There is no al- on it." }
+          - { id: this, text: "{w:hadha}", feedback: "That word means this, not the book." }
+        unsure: "Which card has al- at the front?"
+        hint: "The word for the is joined to the noun."
+        reason:
+          prompt: "Why is that the right card?"
+          options:
+            - { id: al, text: "al- on the front means the.", correct: true, feedback: "Yes. al- is the word for the." }
+            - { id: long, text: "The longer word is always the right one.", feedback: "Length does not decide meaning. Look for al-." }
+            - { id: fem, text: "al- makes a word feminine.", feedback: "al- does not change the group of a noun." }
+        retry:
+          prompt: "Which card says the room?"
+          options:
+            - { id: ok, text: "{w:al-ghurfa}", correct: true, feedback: "Yes. al- is on the front of the word for room." }
+            - { id: bare, text: "{w:ghurfa}", feedback: "That card means a room. It has no al-." }
+            - { id: other, text: "{w:al-bayt}", feedback: "That card has al-, but it means the house." }
+      - type: teachback
+        id: sky
+        prompt: "On paper, draw the sun and the moon. Label each with the."
+        model: "The sun is {w:ash-shams}. The moon is {w:al-qamar}."
+        criteria:
+          - "Both labels mean the sun or the moon, with the."
+          - "The sun label begins ash."
+          - "The moon label begins al."
+recall:
+  - { id: ar-g05.u1.l3.r1, q: "What does al- mean?", a: "It means the. It joins the front of a noun." }
+  - { id: ar-g05.u1.l3.r2, q: "What happens to the l before a sun letter?", a: "It is not heard, and the sun letter is said more strongly." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a sun and a moon on a sheet. Under the sun write ash-shamsu. Under the moon write al-qamaru. Draw a small arrow where the l joins the next sound.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

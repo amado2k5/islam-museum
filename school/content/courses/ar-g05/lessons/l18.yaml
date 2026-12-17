@@ -1,0 +1,154 @@
+id: ar-g05.u5.l18
+unit: ar-g05.u5
+number: 18
+slug: she-did
+title: She did it
+question: How do you say she did?
+outcome:
+  id: ar-g05.u5.o18
+  can: change a he verb into a she verb by using the ending -at
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: she-ending, term: she ending, plain: 'the sound -at at the end of a past verb, used for a woman or girl'}
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A glass is empty
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Hind is a made-up girl. She sits at the kitchen table. Her glass is now empty. She has finished her milk.
+  - type: figure
+    asset: ar-g05-pic-milk
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: The word for he drank is shariba. What do you guess happens to it for she?
+    options:
+    - id: end
+      text: The ending changes a little.
+      correct: true
+      feedback: Yes. A small change at the end shows that she did it.
+    - id: new
+      text: A completely different word is used.
+      feedback: The word keeps its main sounds. Only the end changes.
+    - id: same
+      text: Nothing changes at all.
+      feedback: Arabic marks who did it, so the word does change.
+    unsure: Think about how the ending told you it was he.
+    hint: Where did the word show he?
+- id: read
+  title: Add -at
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      In Arabic the past verb for she ends in -at. Take the last -a off the he word. Put -at in its place.
+
+      The t has no vowel after it. So you hear a sharp stop at the end.
+  - type: gloss
+    term: she-ending
+  - type: words
+    title: He and she
+    entries:
+    - drank-he
+    - drank-she
+    - wrote-he
+    - wrote-she
+  - type: figure
+    asset: ar-g05-u5-heshe
+  - type: example
+    title: A worked example
+    setup: Change shariba, he drank, into she drank.
+    moves:
+    - label: Keep
+      text: 'Keep the start of the word: sharib.'
+    - label: Add
+      text: Add -at at the end.
+    - label: Result
+      text: The new word is sharibat. It means she drank.
+  - type: text
+    text: |
+      Here is a whole sentence about Hind: {w:s-hind-milk}. The verb comes first and ends in -at. Then comes her name.
+
+      A teacher or a fluent speaker can help you say the ending. There is no recording.
+  - type: text
+    text: |
+      The person who did the action matters. For Zayd we use the he form. For Hind we use the she form. Both actions can be finished, but the endings differ.
+
+      A common slip is to use the he word for a girl. Stop and ask who did it. If it was a girl or a woman, add -at.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911 gives the endings -a and -at on page 62. It prints sharibat on page 63.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Sort the verbs
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the end of each word. Then put it with he or with she.
+  - type: text
+    text: |
+      Read each pair slowly, one word under the other. Say what stays the same at the start. Then point to what changes at the end.
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Who did it?
+    categories:
+    - {id: he, label: He did it}
+    - {id: she, label: She did it}
+    items:
+    - {id: a, text: shariba, category: he, feedback: It ends in -a.}
+    - {id: b, text: sharibat, category: she, feedback: It ends in -at.}
+    - {id: c, text: '{w:read-she}', category: she, feedback: The ending -at shows she.}
+    - {id: d, text: '{w:sat-he}', category: he, feedback: The ending -a shows he.}
+    hint: Look at the last two letters in Latin.
+- id: use
+  title: A new girl
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Another made-up girl drew a picture. A card must say so.
+  - type: choice
+    id: card
+    evidence: independent
+    prompt: The he word is {w:drew-he}. Which word says she drew?
+    options:
+    - id: t
+      text: rasamat
+      correct: true
+      feedback: Yes. The -a becomes -at.
+    - id: a
+      text: rasama
+      feedback: That still says he drew. Which ending is for she?
+    - id: tu
+      text: rasamtu
+      feedback: That ending is for I, not for she.
+    unsure: Find the she ending.
+    hint: Which ending has a t with no vowel?
+    retry:
+      prompt: The word {w:wrote-he} says he wrote. Which word says she wrote?
+      options:
+      - id: t
+        text: katabat
+        correct: true
+        feedback: Yes. It ends in -at.
+      - id: a
+        text: kataba
+        feedback: That is the he word.
+      - id: ta
+        text: katabta
+        feedback: That ending speaks to a boy. She needs -at.
+recall:
+- {id: ar-g05.u5.l18.r1, q: 'Which ending says she did it?', a: 'The ending -at, as in sharibat.'}
+- {id: ar-g05.u5.l18.r2, q: 'How do you make she drank from shariba?', a: Take off the last -a and add -at. It gives sharibat.}
+paper:
+  title: Without a screen
+  text: |
+    Write shariba on a strip of paper. Fold back the last a. Write at on the fold. Read the new word and write she drank under it.

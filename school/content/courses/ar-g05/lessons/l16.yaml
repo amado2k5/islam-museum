@@ -1,0 +1,138 @@
+id: ar-g05.u4.l16
+unit: ar-g05.u4
+number: 16
+slug: describe-a-room
+title: "Describe a room"
+question: "How do you describe a room?"
+outcome:
+  id: ar-g05.u4.o16
+  can: write three sentences about a picture of a room, using place words
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: describe, term: describe, plain: "to tell what something is like and where things are" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A picture of a room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hind is a made-up girl. She has drawn a picture of a room. Now she wants to describe it in three sentences.
+      - type: figure
+        asset: ar-g05-u4-room
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at the drawing. Which thing is under the bed?"
+        options:
+          - { id: ball, text: "The ball.", correct: true, feedback: "Yes. Look below the bed." }
+          - { id: bag, text: "The bag.", feedback: "The bag stands by the door." }
+          - { id: chair, text: "The chair.", feedback: "The chair stands by the table." }
+        unsure: "Find the bed first, then look below it."
+        hint: "Follow the bed legs down to the floor."
+
+  - id: read
+    title: Three sentences
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: describe
+      - type: figure
+        asset: ar-g05-pic-bedroom
+      - type: text
+        text: |
+          To describe a room, pick one thing at a time. Say the thing, then the place word, then the place.
+
+          {w:s-pen-table}. It means the pen is on the table. {w:s-ball-bed}. It means the ball is under the bed.
+
+          {w:s-bag-door}. It means the bag is beside the door. You now have three sentences about one room.
+      - type: text
+        text: |
+          Before you write, look at the whole picture. Pick the things you can name. Then pick where each one is.
+      - type: example
+        title: A worked example
+        setup: "Hind starts with the chair in her picture."
+        moves:
+          - { label: Pick the thing, text: "The thing is the chair." }
+          - { label: Look at the picture, text: "The chair stands in front of the table." }
+          - { label: Say it, text: "{w:s-chair-table}." }
+      - type: text
+        text: |
+          There is no recording. A teacher or a fluent speaker can tell you how the sentences sound.
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 41 and 299 to 301. It is used for the way place words change the ending of the noun. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which place word?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: room
+        evidence: guided
+        prompt: "Look at the drawing of the room. Which word tells where each thing is?"
+        categories:
+          - { id: ala, label: "ʿalā (on)" }
+          - { id: tahta, label: "taḥta (under)" }
+          - { id: amama, label: "amāma (in front)" }
+          - { id: beside, label: "bi-jānibi (beside)" }
+        items:
+          - { id: pen, text: "The pen and the table", category: ala, feedback: "The pen lies on top of the table." }
+          - { id: ball, text: "The ball and the bed", category: tahta, feedback: "The ball lies below the bed." }
+          - { id: chair, text: "The chair and the table", category: amama, feedback: "The chair stands in front of the table." }
+          - { id: bag, text: "The bag and the door", category: beside, feedback: "The bag stands next to the door." }
+        after: "Choose the word from what you see, not from what you expect."
+        hint: "Look at the two things together."
+
+      - type: text
+        text: |
+          A good description has one sentence for each thing. It does not mix up the thing and the place.
+
+          If a sentence does not match the picture, change the sentence or the drawing. Then check again.
+
+          You can look at the room from left to right. That way you will not miss a thing.
+
+  - id: transfer
+    title: Another room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up second room, a ball rests below the bed. A bag stands at the side of the door. A pen lies on the table.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which sentence tells where the ball is in this room?"
+        options:
+          - { id: ok, text: "{w:s-ball-bed}", correct: true, feedback: "Yes. The ball is under the bed." }
+          - { id: pen, text: "{w:s-pen-table}", feedback: "This tells about the pen, not the ball." }
+          - { id: bag, text: "{w:s-bag-door}", feedback: "This tells about the bag." }
+        reason:
+          prompt: "Why does that sentence fit?"
+          options:
+            - { id: match, text: "It names the ball, under and the bed.", correct: true, feedback: "Yes. Thing, place word and place all match." }
+            - { id: first, text: "The first sentence is always right.", feedback: "Order in a list does not decide. Check the words." }
+            - { id: room, text: "Any sentence about a room will do.", feedback: "Each sentence speaks of one thing. It must match." }
+        unsure: "Find the word for the ball."
+        hint: "The first Arabic word names the thing."
+        retry:
+          prompt: "Another one. Which sentence tells where the bag is in this room?"
+          options:
+            - { id: ok, text: "{w:s-bag-door}", correct: true, feedback: "Yes. The bag is beside the door." }
+            - { id: ball, text: "{w:s-ball-bed}", feedback: "This is about the ball." }
+            - { id: chair, text: "{w:s-chair-table}", feedback: "This is about a chair." }
+
+recall:
+  - { id: ar-g05.u4.l16.r1, q: "What are the three parts of a place sentence that starts with the thing?", a: "The thing, then the place word, then the place." }
+  - { id: ar-g05.u4.l16.r2, q: "Which sentence says the pen is on the table?", a: "{w:s-pen-table}." }
+
+paper:
+  title: My room picture
+  text: |
+    Draw a made-up room on paper with a table, a bed, a door, a pen, a ball and a bag. Put the pen on the table, the ball under the bed and the bag beside the door. Then write three Latin sentences under the picture that match it.

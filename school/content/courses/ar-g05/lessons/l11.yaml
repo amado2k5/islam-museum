@@ -1,0 +1,136 @@
+id: ar-g05.u3.l11
+unit: ar-g05.u3
+number: 11
+slug: you-are
+title: "You are"
+question: "How do you say you are?"
+outcome:
+  id: ar-g05.u3.o11
+  can: choose anta or anti by who is being spoken to
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: listener, term: listener, plain: "the person you are speaking to" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A cheer in the garden
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up garden, Hind runs to water the plants. Zayd wants to tell her that she is a lively girl.
+      - type: figure
+        asset: ar-g05-pic-two-friends
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Zayd talks to Hind. Guess what decides the word for you."
+        options:
+          - { id: l, text: "Who is being spoken to.", correct: true, feedback: "Yes. Hind is the listener, so the word fits a girl." }
+          - { id: s, text: "Who is speaking.", feedback: "Zayd speaks, but the word for you points at the listener." }
+          - { id: g, text: "What the plants are.", feedback: "The plants are not spoken to. Look for the listener." }
+        unsure: "Think about who the word points at."
+        hint: "The word means you. Who is that?"
+
+  - id: read
+    title: anta and anti
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [anta, anti, nashit, nashita]
+      - type: gloss
+        term: listener
+      - type: text
+        text: |
+          Arabic has two words for you here. Use {w:anta} when you speak to a boy or a man. Use {w:anti} when you speak to a girl or a woman.
+
+          The only mark that differs is the last one. anta ends in a, and anti ends in i.
+
+          {w:s-anta}. It means you are a lively boy. {w:s-anti}. It means you are a lively girl. There is no word for are.
+      - type: figure
+        asset: ar-g05-u3-you
+      - type: text
+        text: |
+          The two words look almost the same. Look closely at the small mark at the end. It tells you who is listening.
+      - type: example
+        title: A worked example
+        setup: "A made-up girl speaks to a made-up boy who is running a race."
+        moves:
+          - { label: Who listens, text: "The listener is a boy, so choose {w:anta}." }
+          - { label: Describe him, text: "He is lively. The word for a boy is {w:nashit}." }
+          - { label: Say it, text: "{w:anta} {w:nashit}. It means you are lively." }
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 31. It is used for the two words for you. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Who is listening?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: you
+        evidence: guided
+        prompt: "Which word for you do you need?"
+        categories:
+          - { id: ta, label: anta }
+          - { id: ti, label: anti }
+        items:
+          - { id: a, text: "A girl asks a boy to be her partner.", category: ta, feedback: "The listener is a boy." }
+          - { id: b, text: "A boy thanks a woman who teaches.", category: ti, feedback: "The listener is a woman." }
+          - { id: c, text: "A woman praises a girl's drawing.", category: ti, feedback: "The listener is a girl." }
+          - { id: d, text: "A grown-up man praises a boy.", category: ta, feedback: "The listener is a boy." }
+        after: "Look for the listener in each line. The speaker does not decide."
+        hint: "Find the person who hears the words."
+
+      - type: text
+        text: |
+          A made-up friend may speak to many different people in one day. Each time, he looks at the person in front of him.
+
+          The speaker can be a boy or a girl. It makes no difference. Only the listener decides between anta and anti.
+
+          To check yourself, point to the listener first. Then say the word for that listener. Then finish your line.
+
+  - id: transfer
+    title: A new listener
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up swimming pool, a boy named Zayd tells a girl named Hind that she is lively.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line does Zayd say to Hind?"
+        options:
+          - { id: ok, text: "{w:s-anti}", correct: true, feedback: "Yes. Hind is the listener and a girl." }
+          - { id: m, text: "{w:s-anta}", feedback: "This speaks to a boy. Zayd is a boy, but Hind is the listener." }
+          - { id: he, text: "{w:huwa} {w:walad} {w:nashit}", feedback: "This talks about a boy. Zayd speaks to Hind." }
+        reason:
+          prompt: "Why does that line fit?"
+          options:
+            - { id: hears, text: "Hind hears it and Hind is a girl.", correct: true, feedback: "Yes. The listener decides." }
+            - { id: says, text: "Zayd is a boy, so he uses the boy word.", feedback: "The speaker does not decide. Ask who hears it." }
+            - { id: pool, text: "A swimming pool always needs anti.", feedback: "The place does not choose the word." }
+        unsure: "Ask who is spoken to."
+        hint: "Point at the listener in the story."
+        retry:
+          prompt: "Another one. Now Hind tells Zayd that he is a lively boy. Which line?"
+          options:
+            - { id: ok, text: "{w:s-anta}", correct: true, feedback: "Yes. Zayd is now the listener." }
+            - { id: f, text: "{w:s-anti}", feedback: "This speaks to a girl. Zayd is the listener." }
+            - { id: i, text: "{w:s-ana-m}", feedback: "This is about the speaker. Hind is talking to Zayd." }
+
+recall:
+  - { id: ar-g05.u3.l11.r1, q: "When do you say anta and when anti?", a: "Say {w:anta} to a boy or man. Say {w:anti} to a girl or woman." }
+  - { id: ar-g05.u3.l11.r2, q: "Does the speaker or the listener decide which word for you to use?", a: "The listener decides it." }
+
+paper:
+  title: Two speech bubbles
+  text: |
+    Draw two speech bubbles on paper. Under one, draw a circle and write boy. Under the other, draw a circle and write girl. Write the Latin letters of the right line in each bubble: anta waladun nashīṭun and anti bintun nashīṭatun. Read them out and check which listener each one is for.

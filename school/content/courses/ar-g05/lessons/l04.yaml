@@ -1,0 +1,130 @@
+id: ar-g05.u1.l4
+unit: ar-g05.u1
+number: 4
+slug: this-is-a-book
+title: A sentence with no verb
+question: What makes a sentence with no verb?
+outcome:
+  id: ar-g05.u1.o4
+  can: read a short sentence that says what something is, with no word for is
+minutes: 10
+terms:
+  - { id: verb, term: verb, plain: "a word for an action or a happening, such as ran or ate" }
+  - { id: nominal, term: nominal sentence, plain: "a sentence that starts with a noun or this and needs no verb" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A missing word
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusef reads a museum label in Arabic with his friend. The label says this, then a book. Yusef counts the words. There are two. In English there would be four. He asks, where did the word is go?
+      - type: figure
+        asset: ar-g05-pic-classroom-things
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you guess happened to is?"
+        options:
+          - { id: none, text: "Arabic does not need a word there.", correct: true, feedback: "Yes. The two parts sit side by side and the meaning is clear." }
+          - { id: lost, text: "Someone forgot to write it.", feedback: "Nothing is missing. This label is complete." }
+          - { id: end, text: "It hides at the end of the last word.", feedback: "The ending shows the job of the word, but it does not mean is." }
+        unsure: "Think about what a label needs to say."
+        hint: "Two words can still make a full thought."
+  - id: read
+    title: Two parts, one sentence
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Here is a rule that helps a lot. Arabic has no word for is or are in a sentence like this. You put the two parts side by side.
+
+          The first part can be this. The second part says what it is. Such a sentence is called a nominal sentence. It has no verb.
+
+          So do not hunt for is. Read the two parts, and add is in your own head.
+      - type: text
+        text: |
+          English needs a helper word here. Arabic does not. That is why two Arabic words can give four English words.
+          This is one of the first things a reader of Arabic learns.
+      - type: gloss
+        term: verb
+      - type: gloss
+        term: nominal
+      - type: words
+        title: Two sentences
+        entries: [s-this-book, s-this-bag]
+      - type: figure
+        asset: ar-g05-u1-no-is
+      - type: example
+        title: A worked example
+        setup: "Yusef sees a pen. A pen is {w:qalam}."
+        moves:
+          - { label: First part, text: "A pen is masculine, so start with {w:hadha}." }
+          - { label: Second part, text: "Add the thing: {w:qalam}." }
+          - { label: Read it, text: "The two words mean this is a pen. There is no word for is." }
+      - type: more
+        title: Where this comes from
+        text: "Source: Thatcher's grammar of 1911, page 24. It says Arabic uses no word for is here."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Put the parts in order
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sentence parts are on two slips. Put them in the order you say them. Then check the English.
+      - type: case
+        id: bag-slips
+        evidence: guided
+        prompt: "Yusef wants to say this is a bag. What should he do?"
+        branches:
+          - { id: two, label: "Say hādhihi, then ḥaqībatun.", outcome: "That gives a full sentence. A bag is feminine, and no word for is goes between." }
+          - { id: add, label: "Look for an Arabic word meaning is.", outcome: "There is no such word to find here. Two parts side by side already say it." }
+          - { id: other, label: "Say hādhā, then ḥaqībatun.", outcome: "A bag is feminine, so the first part should be hādhihi." }
+  - id: use
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now write a label for something you have not labelled. Find the group of the noun. Choose this. Put the noun after it. Then stop: the sentence is complete.
+      - type: choice
+        id: window
+        evidence: independent
+        prompt: "A window is {w:shubbak}, a masculine noun. Which label says this is a window?"
+        options:
+          - { id: ok, text: "hādhā shubbākun", correct: true, feedback: "Yes. Two parts, no word for is, and the right word for this." }
+          - { id: fem, text: "hādhihi shubbākun", feedback: "A window is masculine, so it takes the other word for this." }
+          - { id: order, text: "shubbākun hādhā", feedback: "The first part here is this, then the thing." }
+        unsure: "Find the group, then put this first."
+        hint: "A window is in the masculine group."
+        reason:
+          prompt: "Why is there no word for is?"
+          options:
+            - { id: rule, text: "Arabic puts the two parts side by side.", correct: true, feedback: "Yes. That is how this sentence works." }
+            - { id: short, text: "The label is too small to fit it.", feedback: "Size does not matter. The grammar needs no word there." }
+            - { id: book, text: "Only books need the word is.", feedback: "No noun needs it in this kind of sentence." }
+        retry:
+          prompt: "A room is {w:ghurfa}. Which label says this is a room?"
+          options:
+            - { id: ok, text: "hādhihi ghurfatun", correct: true, feedback: "Yes. A room is feminine, and the two parts make the sentence." }
+            - { id: masc, text: "hādhā ghurfatun", feedback: "A room ends in a round ta, so it is feminine here." }
+            - { id: word, text: "ghurfatun hādhā", feedback: "Start with the word for this." }
+      - type: teachback
+        id: museum
+        prompt: "On paper, make a label for a book in your pretend museum."
+        model: "{w:s-this-book}."
+        criteria:
+          - "The first part is the word for this."
+          - "The second part is the thing."
+          - "No word for is is added."
+recall:
+  - { id: ar-g05.u1.l4.r1, q: "What word does Arabic use for is in this is a book?", a: "None. The two parts sit side by side." }
+  - { id: ar-g05.u1.l4.r2, q: "Say this is a bag in Arabic.", a: "hādhihi ḥaqībatun." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a book, a bag and a room. Under each, write a two-part label: hādhā kitābun, hādhihi ḥaqībatun, hādhihi ghurfatun. Cover the labels and say them again.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,235 @@
+id: ar-g05.u2
+number: 2
+slug: unit-2
+title: The thing is
+question: How do you say what the thing is like?
+intro: |
+  Now you say what a thing is like, ask what it is and ask where it is. You match the describing word to the thing. No recording comes with the course. A grown-up you trust can help you find a teacher or fluent speaker.
+lessons: [ar-g05.u2.l5, ar-g05.u2.l6, ar-g05.u2.l7, ar-g05.u2.l8]
+likely_error: "Matching the wrong form of a describing word."
+repair: "Feminine thing, feminine word. Check the thing first, then pick the word."
+summary_points:
+  - "al- on the thing, but not on the describing word, makes a sentence: al-baytu kabīrun."
+  - "A feminine thing takes the feminine word, often with a round ta."
+  - "mā hādhā asks what this is. Answer with this and the thing."
+  - "ayna asks where. Answer with the thing, a place word and the place."
+key_visual: ar-g05-u2-match-table
+handout:
+  title: My two-column match
+  task: |
+    Draw two columns. Head one masculine and one feminine. Write four describing words in each column, in pairs. Below, write one question with mā or ayna and its answer.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g05.u2.inv
+  title: A two-column match
+  minutes: 20
+  brief: "A classroom shelf has a new book, an old bag, a clean room and a big house. Make a two-column match of the words that describe them."
+  steps:
+    - id: look
+      title: Look and read
+      minutes: 8
+      blocks:
+        - type: figure
+          asset: ar-g05-pic-new-old
+        - type: words
+          title: Pairs to match
+          entries: [kabir, kabira, saghir, saghira, jadid, jadida, qadim, qadima]
+        - type: text
+          text: |
+            In each pair, one word is for a masculine thing and one for a feminine thing. Look at the ending.
+        - type: choice
+          id: pair
+          evidence: guided
+          prompt: "Which is the feminine word for old?"
+          options:
+            - { id: f, text: "{w:qadima}", correct: true, feedback: "Yes. It has the round ta." }
+            - { id: m, text: "{w:qadim}", feedback: "This one has no round ta, so it is the masculine form." }
+          unsure: "Look for atun."
+          hint: "The feminine form ends in a round ta."
+    - id: columns
+      title: Fill the columns
+      minutes: 7
+      blocks:
+        - type: sort
+          id: column
+          evidence: guided
+          prompt: "Put each word in its column."
+          categories:
+            - { id: m, label: "Masculine column" }
+            - { id: f, label: "Feminine column" }
+          items:
+            - { id: s1, text: "{w:kabir}", category: m, feedback: "No round ta." }
+            - { id: s2, text: "{w:saghira}", category: f, feedback: "It has the round ta." }
+            - { id: s3, text: "{w:jadida}", category: f, feedback: "It has the round ta." }
+            - { id: s4, text: "{w:qadim}", category: m, feedback: "No round ta." }
+          hint: "Look at the ending."
+    - id: sentences
+      title: Write two sentences
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: two
+          prompt: "Write two sentences, one about a book and one about a bag."
+          model: "al-kitābu jadīdun. al-ḥaqībatu qadīmatun."
+          criteria:
+            - "Each thing has al-."
+            - "The describing word matches the thing."
+            - "No word for is is added."
+        - type: choice
+          id: fresh
+          evidence: independent
+          prompt: "A room is feminine. Which sentence says the room is small?"
+          options:
+            - { id: ok, text: "al-ghurfatu ṣaghīratun", correct: true, feedback: "Yes. A feminine thing takes a feminine word." }
+            - { id: masc, text: "al-ghurfatu ṣaghīrun", feedback: "A room is feminine here." }
+            - { id: both, text: "al-ghurfatu aṣ-ṣaghīratu", feedback: "That means the small room, not a full sentence." }
+          unsure: "Check the group of the room first."
+          hint: "Which form has the round ta?"
+          retry:
+            prompt: "A door is masculine. Which sentence says the door is big?"
+            options:
+              - { id: ok, text: "al-bābu kabīrun", correct: true, feedback: "Yes. A masculine thing takes the masculine word." }
+              - { id: fem, text: "al-bābu kabīratun", feedback: "A door is masculine." }
+              - { id: both, text: "al-bābu al-kabīru", feedback: "That means the big door." }
+  product: "A chart of word pairs and two sentences."
+  self_check:
+    - "Each pair has a masculine and a feminine word."
+    - "My sentences have al- on the thing only."
+    - "The describing word matches the thing."
+  paper: "Draw two columns on paper. Write the pairs in them, then two sentences under the chart."
+checks:
+  a:
+    id: ar-g05.u2.ca
+    title: Check A
+    items:
+      - id: ar-g05.u2.ca.1
+        goal: ar-g05.u2.o7
+        kind: recall
+        rationale: "Recall of the question word from lesson 7."
+        type: choice
+        prompt: "What does mā mean?"
+        options:
+          - { id: what, text: "What.", correct: true, feedback: "Yes. It starts the question." }
+          - { id: where, text: "Where.", feedback: "That is ayna." }
+          - { id: this, text: "This.", feedback: "That is hādhā or hādhihi." }
+        unsure: "Think of the mystery object game."
+        hint: "It starts the question about a held-up thing."
+      - id: ar-g05.u2.ca.2
+        goal: ar-g05.u2.o6
+        kind: meaning
+        rationale: "Meaning of matching from lesson 6."
+        type: choice
+        prompt: "What does it mean for a describing word to match?"
+        options:
+          - { id: group, text: "It is in the same group as the thing.", correct: true, feedback: "Yes. Feminine thing, feminine word." }
+          - { id: speaker, text: "It fits the person speaking.", feedback: "The thing decides it, not the speaker." }
+          - { id: len, text: "It is as long as the noun.", feedback: "Length does not matter." }
+        unsure: "Think of a bag and the word for new."
+        hint: "Which two words must agree?"
+      - id: ar-g05.u2.ca.3
+        goal: ar-g05.u2.o5
+        kind: source
+        show: "q:1:6"
+        rationale: "Uses al- on the thing and the describing word, from lesson 5."
+        type: choice
+        prompt: "The verse's spelling has extra marks. The last two words are path and straight. Which begin with al-?"
+        options:
+          - { id: both, text: "Both of them.", correct: true, feedback: "Yes. So it means the straight path, a thing." }
+          - { id: first, text: "Only the word for path.", feedback: "Look at the front of the last word too." }
+          - { id: last, text: "Only the word for straight.", feedback: "Look at the front of the word for path too." }
+        unsure: "Look at the front of each word."
+        hint: "al- joins the right end of a word."
+      - id: ar-g05.u2.ca.4
+        goal: ar-g05.u2.o8
+        kind: apply
+        rationale: "Asks and answers about a new thing."
+        type: choice
+        prompt: "A lamp is {w:misbah}. Which question asks where the lamp is?"
+        options:
+          - { id: ok, text: "ayna al-miṣbāḥu?", correct: true, feedback: "Yes. ayna, then the lamp with al-." }
+          - { id: what, text: "mā al-miṣbāḥu?", feedback: "mā asks what." }
+          - { id: end, text: "al-miṣbāḥu ayna?", feedback: "The question word comes first." }
+        unsure: "Which word means where?"
+        hint: "Start with the question word."
+      - id: ar-g05.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at matching the wrong form."
+        type: choice
+        prompt: "A school is feminine. Which sentence says the school is clean?"
+        options:
+          - { id: ok, text: "al-madrasatu naẓīfatun", correct: true, feedback: "Yes. A feminine thing takes the feminine word." }
+          - { id: masc, text: "al-madrasatu naẓīfun", feedback: "The school is feminine here." }
+          - { id: both, text: "al-madrasatu an-naẓīfatu", feedback: "That means the clean school." }
+        unsure: "Check the group first."
+        hint: "Which ending goes with a feminine thing?"
+  b:
+    id: ar-g05.u2.cb
+    title: Check B
+    items:
+      - id: ar-g05.u2.cb.1
+        goal: ar-g05.u2.o8
+        kind: recall
+        rationale: "Recall of ayna from lesson 8."
+        type: choice
+        prompt: "Which word asks where?"
+        options:
+          - { id: ayna, text: "ayna", correct: true, feedback: "Yes." }
+          - { id: ma, text: "mā", feedback: "mā asks what." }
+          - { id: ala, text: "ʿalā", feedback: "That means on." }
+        unsure: "Think of the lost pen."
+        hint: "It starts the question about a lost thing."
+      - id: ar-g05.u2.cb.2
+        goal: ar-g05.u2.o7
+        kind: meaning
+        rationale: "Meaning of the answer pattern."
+        type: choice
+        prompt: "Someone asks mā hādhā and holds up a book. Which answer fits?"
+        options:
+          - { id: ok, text: "hādhā kitābun", correct: true, feedback: "Yes. This is a book." }
+          - { id: where, text: "al-kitābu ʿalā aṭ-ṭāwilati", feedback: "That answers where." }
+          - { id: ask, text: "ayna al-kitābu?", feedback: "That asks where." }
+        unsure: "An answer starts with this."
+        hint: "The question asked what, not where."
+      - id: ar-g05.u2.cb.3
+        goal: ar-g05.u2.o5
+        kind: source
+        show: "q:1:2"
+        rationale: "Uses al- in a verse to read which words carry it."
+        type: choice
+        prompt: "The verse's spelling has extra marks. Counting from the right, which two words begin with al-?"
+        options:
+          - { id: ok, text: "Word 1 and word 4.", correct: true, feedback: "Yes. They start with al-." }
+          - { id: two, text: "Word 1 and word 3.", feedback: "Word 3 starts with a different letter." }
+          - { id: three, text: "Word 2 and word 3.", feedback: "Look for an alif then a lam at the front." }
+        unsure: "Count from the right and check each front."
+        hint: "Look for an alif followed by a lam."
+      - id: ar-g05.u2.cb.4
+        goal: ar-g05.u2.o6
+        kind: apply
+        rationale: "Matches forms of new describing words."
+        type: sort
+        prompt: "Which thing can each word describe?"
+        categories:
+          - { id: m, label: "A book" }
+          - { id: f, label: "A bag" }
+        items:
+          - { id: s1, text: "{w:tawil}", category: m, feedback: "No round ta, so it goes with a book." }
+          - { id: s2, text: "{w:qasira}", category: f, feedback: "It has the round ta, so it goes with a bag." }
+          - { id: s3, text: "{w:jamil}", category: m, feedback: "No round ta, so it goes with a book." }
+          - { id: s4, text: "{w:jamila}", category: f, feedback: "It has the round ta, so it goes with a bag." }
+        hint: "Look at the ending."
+      - id: ar-g05.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error."
+        type: choice
+        prompt: "A boy has a new bag. He writes al-ḥaqībatu jadīdun. What should he change?"
+        options:
+          - { id: word, text: "Use jadīdatun, because a bag is feminine.", correct: true, feedback: "Yes. The thing decides, not the boy." }
+          - { id: boy, text: "Nothing, because he is a boy.", feedback: "The owner does not change the word." }
+          - { id: al, text: "Add al- to jadīdun.", feedback: "That would not fix the form." }
+        unsure: "Look at the thing, not the person."
+        hint: "Which group is a bag in?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

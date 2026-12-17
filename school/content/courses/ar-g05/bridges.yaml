@@ -1,0 +1,94 @@
+intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes. Nothing is marked.
+cards:
+- id: ar-g05.bridge.this
+  title: This, two ways
+  minutes: 2
+  idea: |
+    {w:hadha} points to a masculine word. {w:hadhihi} points to a feminine word.
+  question:
+    id: this
+    prompt: Which word goes before {w:haqiba}, a bag?
+    options:
+    - id: f
+      text: '{w:hadhihi}'
+      correct: true
+      feedback: Yes. A bag is a feminine word.
+    - id: m
+      text: '{w:hadha}'
+      feedback: That goes with a masculine word.
+    - id: w
+      text: '{w:ma}'
+      feedback: That means what.
+    unsure: Look at the end of the word for bag.
+    hint: The round ta at the end is a clue.
+  example: '{w:s-this-book}. {w:s-this-bag}.'
+  used_in: Units 1 to 3.
+- id: ar-g05.bridge.article
+  title: The word al-
+  minutes: 2
+  idea: |
+    al- means the. Before some letters its l is heard. Before others it is not.
+  question:
+    id: article
+    prompt: Which shows the house, not a house?
+    options:
+    - id: t
+      text: '{w:al-bayt}'
+      correct: true
+      feedback: Yes. It starts with al-.
+    - id: a
+      text: '{w:bayt}'
+      feedback: That is a house.
+    - id: k
+      text: '{w:kitab}'
+      feedback: That is a book.
+    unsure: Look for al- at the start.
+    hint: One of these begins with the part that means the.
+  example: '{w:al-qamar}, the moon. {w:ash-shams}, the sun.'
+  used_in: Units 1, 2, 4 and 8.
+- id: ar-g05.bridge.past
+  title: Who did it
+  minutes: 2
+  idea: |
+    A past verb ends in -a for he, -at for she and -tu for I.
+  question:
+    id: past
+    prompt: Which form means she wrote?
+    options:
+    - id: s
+      text: '{w:wrote-she}'
+      correct: true
+      feedback: Yes. It ends in -at.
+    - id: h
+      text: '{w:wrote-he}'
+      feedback: That is he.
+    - id: i
+      text: '{w:wrote-i}'
+      feedback: That is I.
+    unsure: Look at the ending.
+    hint: Which ending did the idea give for she?
+  example: '{w:drank-he} is he drank. {w:drank-she} is she drank.'
+  used_in: Units 5 to 8.
+- id: ar-g05.bridge.then
+  title: Then and yesterday
+  minutes: 2
+  idea: |
+    {w:thumma} means then. {w:amsi} means yesterday.
+  question:
+    id: then
+    prompt: Which word shows the next step?
+    options:
+    - id: t
+      text: '{w:thumma}'
+      correct: true
+      feedback: Yes. It means then.
+    - id: a
+      text: '{w:amsi}'
+      feedback: That means yesterday.
+    - id: w
+      text: '{w:ayna}'
+      feedback: That means where.
+    unsure: One of these means then.
+    hint: It joins one action to the one after it.
+  example: '{w:s-then-face}.'
+  used_in: Units 7 and 8.

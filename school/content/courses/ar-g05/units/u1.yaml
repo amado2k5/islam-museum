@@ -1,0 +1,233 @@
+id: ar-g05.u1
+number: 1
+slug: unit-1
+title: This is
+question: How do you say what something is?
+intro: |
+  A museum needs labels. In this unit you learn to say what something is. You choose the word for this and spot a clue in the ending. You use the and read a sentence with no verb. No recording comes with the course. A grown-up you trust can help you find a teacher or fluent speaker.
+lessons: [ar-g05.u1.l1, ar-g05.u1.l2, ar-g05.u1.l3, ar-g05.u1.l4]
+likely_error: "Looking for a word for is."
+repair: "Arabic can say is without a word. Put the two parts side by side and add is in your own head."
+summary_points:
+  - "hādhā goes with a masculine noun and hādhihi with a feminine noun."
+  - "Many feminine words end in a round ta, written atun in Latin letters. Some feminine words do not."
+  - "al- means the. With moon letters you hear the l; with sun letters it joins the next sound."
+  - "A sentence such as hādhā kitābun has no word for is."
+key_visual: ar-g05-u1-two-this
+handout:
+  title: My museum labels
+  task: |
+    Fold a sheet into four boxes. Box 1: write hādhā and draw a masculine thing. Box 2: write hādhihi and draw a feminine thing. Box 3: draw the sun and the moon with al-. Box 4: write one sentence that says what something is.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g05.u1.inv
+  title: Six labels for a classroom
+  minutes: 20
+  brief: "A classroom has six things with no labels. They are a door, a window, a table, a book, a pen and a bag. Make a label for each one."
+  steps:
+    - id: read-words
+      title: Read the six words
+      minutes: 8
+      blocks:
+        - type: figure
+          asset: ar-g05-pic-classroom-things
+        - type: words
+          title: The six things
+          entries: [bab, shubbak, tawila, kitab, qalam, haqiba]
+        - type: text
+          text: |
+            Find each thing in the picture. Read the Arabic and its Latin letters. Say the word quietly.
+        - type: choice
+          id: first
+          evidence: guided
+          prompt: "Which of these two words ends in a round ta?"
+          options:
+            - { id: ta, text: "{w:tawila}", correct: true, feedback: "Yes. A table ends in atun, so it is feminine." }
+            - { id: kit, text: "{w:kitab}", feedback: "This word ends in bun. It has no round ta." }
+          unsure: "Look at the end of each word."
+          hint: "Look for atun."
+    - id: groups
+      title: Sort by group
+      minutes: 7
+      blocks:
+        - type: sort
+          id: group
+          evidence: guided
+          prompt: "Which word for this does each thing take?"
+          categories:
+            - { id: m, label: "hādhā" }
+            - { id: f, label: "hādhihi" }
+          items:
+            - { id: s1, text: "{w:bab}", category: m, feedback: "A door is masculine." }
+            - { id: s2, text: "{w:shubbak}", category: m, feedback: "A window is masculine." }
+            - { id: s3, text: "{w:tawila}", category: f, feedback: "A table ends in a round ta." }
+            - { id: s4, text: "{w:haqiba}", category: f, feedback: "A bag ends in a round ta." }
+          hint: "Check the ending of each word."
+    - id: labels
+      title: Write the labels
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: six
+          prompt: "Write six labels in Latin letters, one for each thing. Each starts with this."
+          model: "hādhā bābun. hādhā shubbākun. hādhihi ṭāwilatun. hādhā kitābun. hādhā qalamun. hādhihi ḥaqībatun."
+          criteria:
+            - "All six things have a label."
+            - "The table and the bag have hādhihi."
+            - "No word for is is added."
+        - type: choice
+          id: seventh
+          evidence: independent
+          prompt: "A seventh thing is a chair, {w:kursi}, a masculine noun. Which label fits?"
+          options:
+            - { id: ok, text: "hādhā kursiyyun", correct: true, feedback: "Yes. A masculine noun takes hādhā." }
+            - { id: fem, text: "hādhihi kursiyyun", feedback: "A chair is masculine here." }
+            - { id: flip, text: "kursiyyun hādhā", feedback: "The word for this comes first." }
+          unsure: "Check the group, then the order."
+          hint: "Which word goes with a masculine noun?"
+          retry:
+            prompt: "An eighth thing is a room, {w:ghurfa}. Which label fits?"
+            options:
+              - { id: ok, text: "hādhihi ghurfatun", correct: true, feedback: "Yes. A room ends in a round ta." }
+              - { id: masc, text: "hādhā ghurfatun", feedback: "A room is feminine here." }
+              - { id: flip, text: "ghurfatun hādhihi", feedback: "Start with the word for this." }
+  product: "Six labels, each with a word for this and a noun."
+  self_check:
+    - "Each label starts with a word for this."
+    - "I checked the ending of each noun."
+    - "I did not add a word for is."
+  paper: "Draw the six things on a sheet. Write one label beside each."
+checks:
+  a:
+    id: ar-g05.u1.ca
+    title: Check A
+    items:
+      - id: ar-g05.u1.ca.1
+        goal: ar-g05.u1.o1
+        kind: recall
+        rationale: "Recall of the word for this from lesson 1."
+        type: choice
+        prompt: "Which word for this goes with a masculine noun?"
+        options:
+          - { id: m, text: "hādhā", correct: true, feedback: "Yes. Masculine nouns take hādhā." }
+          - { id: f, text: "hādhihi", feedback: "That one goes with feminine nouns." }
+          - { id: e, text: "Either one, the noun does not matter.", feedback: "The group of the noun decides it." }
+        unsure: "Think about a book."
+        hint: "Two words mean this. Which was for a book?"
+      - id: ar-g05.u1.ca.2
+        goal: ar-g05.u1.o2
+        kind: meaning
+        rationale: "What the round ta tells, from lesson 2."
+        type: choice
+        prompt: "What does a round ta at the end often tell you?"
+        options:
+          - { id: fem, text: "The word is feminine.", correct: true, feedback: "Yes. It is a clue, though not every feminine word has it." }
+          - { id: the, text: "The word means the.", feedback: "The is said with al- at the front." }
+          - { id: many, text: "There are many of the thing.", feedback: "The round ta here is about the group, not the number." }
+        unsure: "Think of the word for a bag."
+        hint: "It is about one of the two groups."
+      - id: ar-g05.u1.ca.3
+        goal: ar-g05.u1.o3
+        kind: source
+        show: "q:2:2"
+        rationale: "Finds al- on a word of a verse. No other meaning is asked."
+        type: choice
+        prompt: "The verse's spelling has extra marks. Counting from the right, which of its first two words begins with al-?"
+        options:
+          - { id: two, text: "The second word.", correct: true, feedback: "Yes. The second word starts with al-." }
+          - { id: one, text: "The first word.", feedback: "Look at the front, at the right end of each word." }
+          - { id: neither, text: "Neither of them.", feedback: "Look for an alif and then a lam at the start of a word." }
+        unsure: "Start at the right and check the front of each word."
+        hint: "al- joins the front of a word, at its right end."
+      - id: ar-g05.u1.ca.4
+        goal: ar-g05.u1.o4
+        kind: apply
+        rationale: "Reads a new two-part sentence."
+        type: choice
+        prompt: "A card says hādhā {w:kursi}. A chair is masculine. What does it mean?"
+        options:
+          - { id: ok, text: "This is a chair.", correct: true, feedback: "Yes. Add is in your head." }
+          - { id: the, text: "The chair is this.", feedback: "The word for this comes first, and there is no al- here." }
+          - { id: ask, text: "What is a chair?", feedback: "There is no word for what." }
+        unsure: "Say the two parts and add is."
+        hint: "Which part means this?"
+      - id: ar-g05.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of looking for a word for is."
+        type: choice
+        prompt: "A friend says this label is wrong: hādhihi {w:madrasa}. She says is is missing. What is the best reply?"
+        options:
+          - { id: ok, text: "Arabic needs no word for is here.", correct: true, feedback: "Yes. The two parts say it." }
+          - { id: add, text: "Add a word for is between them.", feedback: "No such word is needed between these parts." }
+          - { id: flip, text: "Put madrasatun first, and then add is.", feedback: "The order is fine and no word is added." }
+        unsure: "Think about the sentence with a book."
+        hint: "Is anything really missing?"
+  b:
+    id: ar-g05.u1.cb
+    title: Check B
+    items:
+      - id: ar-g05.u1.cb.1
+        goal: ar-g05.u1.o2
+        kind: recall
+        rationale: "Recall that some feminine words have no round ta."
+        type: choice
+        prompt: "Which of these is feminine but has no round ta?"
+        options:
+          - { id: yad, text: "{w:yad}", correct: true, feedback: "Yes. A hand is feminine without the ending." }
+          - { id: bag, text: "{w:haqiba}", feedback: "This one has the round ta." }
+          - { id: book, text: "{w:kitab}", feedback: "A book is masculine." }
+        unsure: "Think of a part of the body from lesson 2."
+        hint: "Look for a word that does not end in atun."
+      - id: ar-g05.u1.cb.2
+        goal: ar-g05.u1.o1
+        kind: meaning
+        rationale: "Meaning of hādhihi."
+        type: choice
+        prompt: "What does hādhihi mean?"
+        options:
+          - { id: this, text: "This, for a feminine word.", correct: true, feedback: "Yes." }
+          - { id: that, text: "This, for a masculine word.", feedback: "That is hādhā." }
+          - { id: the, text: "The, for any word.", feedback: "The is al-." }
+        unsure: "Think of the label on a bag."
+        hint: "It points at a thing."
+      - id: ar-g05.u1.cb.3
+        goal: ar-g05.u1.o3
+        kind: source
+        show: "q:1:2"
+        rationale: "Finds al- at the front of a word in a verse."
+        type: choice
+        prompt: "The verse's spelling has extra marks. Counting from the right, does word 1 or word 3 begin with al-?"
+        options:
+          - { id: one, text: "Word 1.", correct: true, feedback: "Yes. The first word starts with al-." }
+          - { id: three, text: "Word 3.", feedback: "Word 3 begins with a different letter. Check word 1." }
+          - { id: both, text: "Both of them.", feedback: "Look at the front of word 3 again." }
+        unsure: "Start at the right and count."
+        hint: "Look for an alif and a lam at the front."
+      - id: ar-g05.u1.cb.4
+        goal: ar-g05.u1.o4
+        kind: apply
+        rationale: "Builds a new two-part sentence with a feminine noun."
+        type: order
+        prompt: "Put the parts in order to say this is a room."
+        items:
+          - { id: this, text: "hādhihi (this)" }
+          - { id: room, text: "ghurfatun (a room)" }
+          - { id: dot, text: "a full stop" }
+        orders: [[this, room, dot]]
+        why: "The word for this comes first, then the thing."
+        hint: "What comes first in hādhā kitābun?"
+      - id: ar-g05.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error."
+        type: choice
+        prompt: "A new museum label says al-ghurfatu. Does it have a word for is?"
+        options:
+          - { id: no, text: "No. It just says the room.", correct: true, feedback: "Yes. al- means the, and there is no is." }
+          - { id: yes, text: "Yes. al- means is.", feedback: "al- means the." }
+          - { id: end, text: "Yes. The ending means is.", feedback: "The ending does not mean is." }
+        unsure: "Think about what al- means."
+        hint: "Which part is the word for the?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

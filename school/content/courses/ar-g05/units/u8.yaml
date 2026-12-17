@@ -1,0 +1,308 @@
+id: ar-g05.u8
+number: 8
+slug: unit-8
+title: Yesterday in four sentences
+question: Can you describe yesterday in four sentences?
+intro: This is the last unit. You plan four sentences about a made-up child, check each verb ending, meet two words
+  in one verse, and write. A teacher or fluent speaker is needed to hear how the words sound.
+lessons:
+- ar-g05.u8.l29
+- ar-g05.u8.l30
+- ar-g05.u8.l31
+- ar-g05.u8.l32
+likely_error: Changing person in the middle of the story.
+repair: Choose one made-up child first, then check every verb ending against that child.
+summary_points:
+- A plan has four lines, each with one past verb, and then on lines two to four.
+- -a is for he, -at for she, -tu for I, -ta and -ti for you.
+- al-ḥamdu means praise and rabbi means Lord, met in the whole verse.
+- Other correct sentences than the model are fine.
+key_visual: ar-g05-u8-four-plan
+handout:
+  title: My checking card
+  task: 'On a small card write four checks. They are: past verb, ending fits the child, then on lines two to four,
+    made-up child. Use it while you write.'
+  needs: Card or paper and a pencil.
+investigation:
+  id: ar-g05.u8.inv
+  title: Write a made-up child's yesterday
+  minutes: 20
+  brief: Choose a made-up child. Write four sentences about the child's yesterday on paper, and check them.
+  steps:
+  - id: plan
+    title: Plan the four lines
+    minutes: 7
+    blocks:
+    - type: text
+      text: Draw four boxes. Write the child's name at the top. In each box, write one past verb you have met.
+    - type: choice
+      id: first
+      evidence: guided
+      prompt: Where does the word amsi go?
+      options:
+      - id: t
+        text: With line one, to set the day.
+        correct: true
+        feedback: Yes. It tells which day.
+      - id: n
+        text: Nowhere.
+        feedback: Line one needs a day.
+      - id: o
+        text: Only after line four.
+        feedback: It sets the day at the start.
+      unsure: When does a story say which day it is?
+      hint: Which line sets the day?
+  - id: check
+    title: Check the endings
+    minutes: 8
+    blocks:
+    - type: text
+      text: Read each verb and ask who did it. A boy takes -a. A girl takes -at.
+    - type: sort
+      id: fit
+      evidence: guided
+      prompt: The child is Zayd, a boy. Which verbs fit him?
+      categories:
+      - id: 'yes'
+        label: Fits
+      - id: 'no'
+        label: Does not fit
+      items:
+      - id: fit1
+        text: '{w:sat-he}'
+        category: 'yes'
+        feedback: It ends in -a.
+      - id: fit2
+        text: '{w:ate-she}'
+        category: 'no'
+        feedback: It ends in -at, for a girl.
+      - id: fit3
+        text: '{w:read-he}'
+        category: 'yes'
+        feedback: It ends in -a.
+      hint: Look at the end of each word.
+  - id: write
+    title: Write and compare
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: write4
+      prompt: Write your four sentences in order. Compare them with the model.
+      model: '{w:amsi} {w:woke-he} {w:zayd}. {w:thumma} {w:ate-he}. {w:thumma} {w:sat-he}. {w:thumma} {w:played-he}.'
+      criteria:
+      - Four sentences, each with a past verb.
+      - The same child all the way.
+      - Lines two to four start with then.
+  product: Four sentences on paper about a made-up child's yesterday.
+  self_check:
+  - My child is made up.
+  - Every verb ending fits the child.
+  - Lines two to four start with then.
+  paper: Write on lined paper, one sentence on each line. Number the lines one to four. Tick the card checks when
+    done.
+checks:
+  a:
+    id: ar-g05.u8.ca
+    title: Check A
+    items:
+    - id: ar-g05.u8.ca.1
+      goal: ar-g05.u8.o29
+      kind: recall
+      rationale: Recall of the parts of a plan from lesson 1.
+      type: choice
+      prompt: What starts lines two to four?
+      options:
+      - id: t
+        text: thumma, then.
+        correct: true
+        feedback: Yes.
+      - id: a
+        text: amsi, yesterday.
+        feedback: That belongs with line one.
+      - id: g
+        text: ghadan, tomorrow.
+        feedback: The story is about yesterday.
+      unsure: Which word shows the next step?
+      hint: Think of an order word.
+    - id: ar-g05.u8.ca.2
+      goal: ar-g05.u8.o30
+      kind: meaning
+      rationale: Meaning of an ending from lesson 2.
+      type: choice
+      prompt: What does the ending -at show in a past verb?
+      options:
+      - id: s
+        text: She did it.
+        correct: true
+        feedback: Yes.
+      - id: h
+        text: He did it.
+        feedback: He is -a.
+      - id: i
+        text: I did it.
+        feedback: I is -tu.
+      unsure: Think of katabat.
+      hint: Compare the endings you learned.
+    - id: ar-g05.u8.ca.3
+      goal: ar-g05.u8.o31
+      kind: source
+      rationale: Reads the verse of lesson 3.
+      show: q:1:2
+      type: choice
+      prompt: Which word, counting from the right, is rabbi, Lord?
+      options:
+      - id: '3'
+        text: Word 3.
+        correct: true
+        feedback: Yes.
+      - id: '1'
+        text: Word 1.
+        feedback: That is al-ḥamdu.
+      - id: '4'
+        text: Word 4.
+        feedback: That is at the far end.
+      unsure: Count from the right end.
+      hint: It is not at either end.
+    - id: ar-g05.u8.ca.4
+      goal: ar-g05.u8.o32
+      kind: apply
+      rationale: Applies the last task to a new child.
+      type: choice
+      prompt: Hind played yesterday. Which sentence fits?
+      options:
+      - id: a
+        text: amsi laʿibat Hindun.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: amsi laʿiba Hindun.
+        feedback: That ending is for he.
+      - id: c
+        text: ghadan laʿibat Hindun.
+        feedback: ghadan means tomorrow.
+      unsure: Which ending, and which day?
+      hint: Check the day word and the ending.
+    - id: ar-g05.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at changing person mid-story.
+      type: choice
+      prompt: A story starts with a made-up boy, then says she ate. What is the trouble?
+      options:
+      - id: p
+        text: The person changed in the middle.
+        correct: true
+        feedback: Yes. Keep one person.
+      - id: l
+        text: The story is too short.
+        feedback: Length is not the trouble.
+      - id: d
+        text: The day word is missing.
+        feedback: The trouble is who the verb speaks of.
+      unsure: Who was the story about at first?
+      hint: Look at the two doers.
+  b:
+    id: ar-g05.u8.cb
+    title: Check B
+    items:
+    - id: ar-g05.u8.cb.1
+      goal: ar-g05.u8.o29
+      kind: recall
+      rationale: Recall of the plan from lesson 1.
+      type: choice
+      prompt: How many past verbs do four sentences need?
+      options:
+      - id: '4'
+        text: Four, one in each.
+        correct: true
+        feedback: Yes.
+      - id: '1'
+        text: One for the whole story.
+        feedback: Each sentence needs its own.
+      - id: '0'
+        text: None.
+        feedback: The task asks for finished actions.
+      unsure: Think of the plan boxes.
+      hint: Count the sentences.
+    - id: ar-g05.u8.cb.2
+      goal: ar-g05.u8.o30
+      kind: meaning
+      rationale: Meaning of -tu from lesson 2.
+      type: choice
+      prompt: What does the ending -tu show?
+      options:
+      - id: i
+        text: I did it.
+        correct: true
+        feedback: Yes.
+      - id: h
+        text: He did it.
+        feedback: He is -a.
+      - id: s
+        text: She did it.
+        feedback: She is -at.
+      unsure: Think of katabtu.
+      hint: It is the speaker.
+    - id: ar-g05.u8.cb.3
+      goal: ar-g05.u8.o31
+      kind: source
+      rationale: Reads the verse of lesson 3.
+      show: q:1:2
+      type: choice
+      prompt: Which word, counting from the right, means praise?
+      options:
+      - id: '1'
+        text: Word 1.
+        correct: true
+        feedback: Yes.
+      - id: '3'
+        text: Word 3.
+        feedback: That is rabbi, Lord.
+      - id: '4'
+        text: Word 4.
+        feedback: That is at the far end.
+      unsure: Praise comes first in the English too.
+      hint: Start at the right.
+    - id: ar-g05.u8.cb.4
+      goal: ar-g05.u8.o32
+      kind: apply
+      rationale: Applies the checks.
+      type: choice
+      prompt: A line about Zayd says thumma akalat. Which fix is right?
+      options:
+      - id: a
+        text: thumma akala.
+        correct: true
+        feedback: Yes.
+      - id: s
+        text: thumma akaltu.
+        feedback: That means I ate.
+      - id: g
+        text: ghadan akalat.
+        feedback: That keeps the wrong ending.
+      unsure: Who is the line about?
+      hint: Look at the end of the verb.
+    - id: ar-g05.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: keeping one person in a new setting.'
+      type: choice
+      prompt: You tell about a made-up gardener, a woman. Which keeps one person?
+      options:
+      - id: s
+        text: Use the she ending in every line.
+        correct: true
+        feedback: Yes.
+      - id: m
+        text: Switch endings each line.
+        feedback: That changes who did it.
+      - id: n
+        text: Use no verbs.
+        feedback: A finished action needs a verb.
+      unsure: What did you learn about one child?
+      hint: Keep the doer the same.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

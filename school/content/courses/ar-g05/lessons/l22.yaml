@@ -1,0 +1,155 @@
+id: ar-g05.u6.l22
+unit: ar-g05.u6
+number: 22
+slug: you-did
+title: You did it
+question: How do you say you did to a boy and to a girl?
+outcome:
+  id: ar-g05.u6.o22
+  can: choose -ta for a boy and -ti for a girl when saying you did
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: listener, term: listener, plain: the person who is being spoken to}
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Two friends talk
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd and Hind are made-up friends. They sit in a garden. Hind tells Zayd that he wrote a kind note.
+  - type: figure
+    asset: ar-g05-pic-friends
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: Hind talks to Zayd about what he did. What do you guess the verb ending shows?
+    options:
+    - id: you
+      text: That she speaks to him.
+      correct: true
+      feedback: Yes. A special ending speaks to the listener.
+    - id: self
+      text: That she did it herself.
+      feedback: She is talking about his action, not hers.
+    - id: third
+      text: That he is not there.
+      feedback: He is right there, listening.
+    unsure: Think about who is being spoken to.
+    hint: Who hears the sentence?
+- id: read
+  title: Boy and girl
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: listener
+  - type: text
+    text: |
+      A sentence that speaks to a *listener* uses an ending for you. To a boy, the past verb ends in -ta. To a girl, it ends in -ti.
+
+      The only difference is the last vowel. Read it slowly in the Latin letters.
+  - type: words
+    title: You did
+    entries:
+    - wrote-m
+    - wrote-f
+    - ate-m
+    - ate-f
+  - type: figure
+    asset: ar-g05-u6-you
+  - type: text
+    text: |
+      The words for you match too: {w:anta} for a boy and {w:anti} for a girl.
+  - type: example
+    title: A worked example
+    setup: Say you wrote to Zayd, then to Hind.
+    moves:
+    - label: Listener
+      text: 'First see who hears it: Zayd, a boy.'
+    - label: Ending
+      text: 'For a boy, use -ta: katabta.'
+    - label: Girl
+      text: 'For Hind, use -ti: katabti.'
+  - type: text
+    text: |
+      A teacher or fluent speaker can help you hear -ta and -ti. There is no recording.
+  - type: text
+    text: |
+      A boy and a girl can hear the same news. The action is the same, but the ending changes with the listener. Look at who is being spoken to before you choose.
+
+      The speaker does not choose the ending here. A girl speaking to a boy still says -ta.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911, page 62, prints katabta and katabti with their meanings.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Match the listener
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the last vowel: a for a boy, i for a girl.
+  - type: text
+    text: |
+      Read the two forms side by side in your mind. The first ends with the sound a. The second ends with the sound i. Point to each one.
+  - type: sort
+    id: boy-girl
+    evidence: guided
+    prompt: Who is being spoken to?
+    categories:
+    - {id: boy, label: A boy}
+    - {id: girl, label: A girl}
+    items:
+    - {id: a, text: katabta, category: boy, feedback: It ends in -ta.}
+    - {id: b, text: katabti, category: girl, feedback: It ends in -ti.}
+    - {id: c, text: '{w:drank-m}', category: boy, feedback: The -ta speaks to a boy.}
+    - {id: d, text: '{w:drank-f}', category: girl, feedback: The -ti speaks to a girl.}
+    hint: Look at the last letter in Latin.
+- id: use
+  title: Speak to Hind
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd saw Hind's finished drawing. He wants to say you drew, to her.
+  - type: choice
+    id: drew
+    evidence: independent
+    prompt: The he word is rasama. Which word does Zayd say to Hind?
+    options:
+    - id: ti
+      text: rasamti
+      correct: true
+      feedback: Yes. Hind is the listener and a girl, so -ti.
+    - id: ta
+      text: rasamta
+      feedback: That is for a boy listener.
+    - id: tu
+      text: rasamtu
+      feedback: That means I drew. Zayd did not draw it.
+    unsure: First ask who hears it.
+    hint: Is the listener a boy or a girl?
+    retry:
+      prompt: Now Hind tells Zayd that he played. Which word is it?
+      options:
+      - id: ta
+        text: laʿibta
+        correct: true
+        feedback: Yes. The listener is a boy.
+      - id: ti
+        text: laʿibti
+        feedback: That speaks to a girl.
+      - id: tu
+        text: laʿibtu
+        feedback: That means I played.
+recall:
+- {id: ar-g05.u6.l22.r1, q: 'Which ending speaks to a boy?', a: '-ta, as in katabta.'}
+- {id: ar-g05.u6.l22.r2, q: 'Which ending speaks to a girl?', a: '-ti, as in katabti.'}
+paper:
+  title: Without a screen
+  text: |
+    Cut two cards. Write katabta on one and katabti on the other. Draw a boy card and a girl card, and match each word.

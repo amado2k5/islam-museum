@@ -1,0 +1,132 @@
+id: ar-g05.u2.l6
+unit: ar-g05.u2
+number: 6
+slug: feminine-thing-feminine-word
+title: Matching pairs
+question: How does the describing word match?
+outcome:
+  id: ar-g05.u2.o6
+  can: choose the masculine or feminine form of a describing word to match the thing
+minutes: 10
+terms:
+  - { id: match, term: match, plain: "when the describing word belongs to the same group as the thing" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A shelf of old and new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Ravi sorts a shelf in the classroom. There is a new book and an old bag. He lines them up side by side. He wants labels that say the thing is new, or the thing is old. He knows the word for new. But one label looks wrong to him.
+      - type: figure
+        asset: ar-g05-pic-new-old
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Ravi's bag is feminine. What may need to change in the word for new?"
+        options:
+          - { id: ending, text: "Its ending may change to match.", correct: true, feedback: "Yes. A feminine thing gets a feminine word." }
+          - { id: first, text: "Its first letter may change.", feedback: "Think of the round ta. It sits at the end, not the start." }
+          - { id: none, text: "Nothing changes.", feedback: "A good guess, but Arabic words about a thing follow its group." }
+        unsure: "Remember the round ta on feminine nouns."
+        hint: "Where does the round ta sit?"
+  - id: read
+    title: Feminine thing, feminine word
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The describing word matches the thing. A masculine thing takes the masculine word. A feminine thing takes the feminine word.
+
+          The feminine word often has a round ta at the end, before the final sound un. So new becomes jadīdatun.
+
+          The rule is short: feminine thing, feminine word. It follows the thing, not the person who is speaking.
+      - type: text
+        text: |
+          Ravi checks the thing before he writes. A bag is feminine, so he needs the feminine word. A book is masculine, so he needs the masculine word.
+          He can read the ending to test his choice.
+      - type: gloss
+        term: match
+      - type: words
+        title: Matching pairs
+        entries: [jadid, jadida, nazif, nazifa, s-room-clean]
+      - type: figure
+        asset: ar-g05-u2-match-table
+      - type: example
+        title: A worked example
+        setup: "Ravi wants to say the room is clean. A room is {w:ghurfa}, a feminine noun."
+        moves:
+          - { label: Thing, text: "Add al- to make the room: {w:al-ghurfa}." }
+          - { label: Match, text: "The room is feminine, so use the feminine word: {w:nazifa}." }
+          - { label: Read, text: "Together they say the room is clean." }
+      - type: more
+        title: Where this comes from
+        text: "That the describing word matches the thing is set out in Thatcher's Arabic grammar of 1911, page 26."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Join the pairs
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Help Ravi. Choose the group of each word about a thing. Look at the end of each word.
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: "Which thing can each word describe?"
+        categories:
+          - { id: m, label: "A masculine thing, such as a book" }
+          - { id: f, label: "A feminine thing, such as a bag" }
+        items:
+          - { id: s1, text: "{w:jadid}", category: m, feedback: "No round ta, so it goes with a masculine thing." }
+          - { id: s2, text: "{w:jadida}", category: f, feedback: "It has the round ta, so it goes with a feminine thing." }
+          - { id: s3, text: "{w:saghira}", category: f, feedback: "The round ta shows the feminine form." }
+          - { id: s4, text: "{w:nazif}", category: m, feedback: "This form has no round ta." }
+        hint: "Look for atun at the end."
+  - id: use
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now label a thing from the shelf. First find the group of the thing. Then pick the matching word.
+      - type: choice
+        id: bag
+        evidence: independent
+        prompt: "A bag is feminine. Which sentence says the bag is new?"
+        options:
+          - { id: ok, text: "al-ḥaqībatu jadīdatun", correct: true, feedback: "Yes. A feminine thing takes a feminine word." }
+          - { id: masc, text: "al-ḥaqībatu jadīdun", feedback: "The bag is feminine, but this word is the masculine form." }
+          - { id: both, text: "al-ḥaqībatu al-jadīdatu", feedback: "With al- on both, it means the new bag, not a sentence." }
+        unsure: "First name the group of the bag."
+        hint: "Which ending does a word for a feminine thing need?"
+        reason:
+          prompt: "What told you the form to use?"
+          options:
+            - { id: thing, text: "The bag is a feminine noun.", correct: true, feedback: "Yes. The thing decides the form." }
+            - { id: owner, text: "A girl owns the bag.", feedback: "The owner does not change it. The thing does." }
+            - { id: new, text: "New things are feminine.", feedback: "New does not decide the group. The noun does." }
+        retry:
+          prompt: "A pen is masculine. Which sentence says the pen is clean?"
+          options:
+            - { id: ok, text: "al-qalamu naẓīfun", correct: true, feedback: "Yes. A masculine thing takes the masculine word." }
+            - { id: fem, text: "al-qalamu naẓīfatun", feedback: "A pen is masculine, so it needs the form without the round ta." }
+            - { id: this, text: "hādhā naẓīfun", feedback: "This does not name the pen. Start with al-qalamu." }
+      - type: teachback
+        id: shelf
+        prompt: "On paper, draw one new thing and one clean thing. Write a sentence under each."
+        model: "al-kitābu jadīdun. al-ḥaqībatu naẓīfatun."
+        criteria:
+          - "The thing starts with al-."
+          - "The word about it matches the thing."
+          - "No word for is is added."
+recall:
+  - { id: ar-g05.u2.l6.r1, q: "What form does a feminine thing take?", a: "The feminine form, often ending in a round ta: jadīdatun." }
+  - { id: ar-g05.u2.l6.r2, q: "Say the room is clean.", a: "al-ghurfatu naẓīfatun." }
+paper:
+  title: Without a screen
+  text: |
+    Make two columns. Write masculine words on the left and feminine words on the right. Draw a line from each masculine word to its partner.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

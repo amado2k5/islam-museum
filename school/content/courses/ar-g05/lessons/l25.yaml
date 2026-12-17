@@ -1,0 +1,201 @@
+id: ar-g05.u7.l25
+unit: ar-g05.u7
+number: 25
+slug: yesterday-today-tomorrow
+title: Yesterday, today, tomorrow
+question: Which words mean yesterday, today and tomorrow?
+outcome:
+  id: ar-g05.u7.o25
+  can: choose the Arabic word for yesterday, today or tomorrow
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: time-word
+  term: time word
+  plain: a word that tells when something happens
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A morning story
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zayd is a made-up boy. One morning he sits up in bed and looks at the sun. He wants to tell his sister
+      about the day before. He also has a plan for the day after. He needs three words for three different days.
+  - type: figure
+    asset: ar-g05-pic-day-waking
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Zayd wants to talk about the day that is over. Which kind of word does he need?
+    options:
+    - id: when
+      text: A word that tells when, such as yesterday.
+      correct: true
+      feedback: Yes. A time word tells which day he means.
+    - id: who
+      text: A word that tells who, such as he.
+      feedback: A word for who does not tell which day. Think about what changes between the days.
+    - id: where
+      text: A word that tells where, such as in.
+      feedback: A place word does not tell which day. Think about time.
+    unsure: Ask what is different about the day that is over.
+    hint: He already knows who and where. What does he still need to say?
+- id: read
+  title: Three days
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: time-word
+  - type: text
+    text: Arabic has a word for each of the three days. {w:amsi} means yesterday. {w:al-yawm} means today. {w:ghadan}
+      means tomorrow. Each is a time word.
+  - type: words
+    title: The three day words
+    entries:
+    - amsi
+    - al-yawm
+    - ghadan
+  - type: figure
+    asset: ar-g05-u7-three-days
+  - type: text
+    text: Read the Latin letters first, then look at the Arabic. A finished action goes with yesterday, because
+      it is over. A teacher or a fluent speaker is needed to hear how each word sounds. There is no recording here.
+  - type: text
+    text: Notice that the three day words do not change to match a boy or a girl. Zayd and Hind would both use the
+      same word for yesterday. Only the verb changes to show who did the action.
+  - type: example
+    title: A worked example
+    setup: Zayd says {w:s-zayd-woke}. He wants to add that it was yesterday.
+    moves:
+    - label: Find the day
+      text: The day is over, so the word is {w:amsi}.
+    - label: Add it
+      text: 'Put it at the start: {w:amsi} {w:s-zayd-woke}.'
+    - label: Check
+      text: The sentence now says when, who woke and what time of day.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 gives amsi on page 383. It gives al-yawma and ghadan on page 279.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Match the day
+  minutes: 2
+  blocks:
+  - type: sort
+    id: days
+    evidence: guided
+    prompt: Which day does each sentence talk about?
+    categories:
+    - id: past
+      label: Yesterday
+    - id: now
+      label: Today
+    - id: next
+      label: Tomorrow
+    items:
+    - id: days1
+      text: '{w:amsi} {w:s-zayd-woke}'
+      category: past
+      feedback: amsi means yesterday.
+    - id: days2
+      text: A plan that uses {w:ghadan}.
+      category: next
+      feedback: ghadan means tomorrow.
+    - id: days3
+      text: A note that uses {w:al-yawm}.
+      category: now
+      feedback: al-yawm means today.
+    - id: days4
+      text: A story that uses {w:amsi}.
+      category: past
+      feedback: amsi means yesterday.
+    hint: Look for the time word in each line.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Zayd says he woke up, and the day is over. Which word fits?
+    options:
+    - id: a
+      text: '{w:amsi}'
+      correct: true
+      feedback: Yes. It means yesterday.
+    - id: g
+      text: '{w:ghadan}'
+      feedback: That means tomorrow, a day that has not come.
+    - id: y
+      text: '{w:al-yawm}'
+      feedback: That means today.
+    unsure: Think about which day is over.
+    hint: The action is finished, on an earlier day.
+    reason:
+      prompt: Why does that word fit?
+      options:
+      - id: over
+        text: The action happened on the day before this one.
+        correct: true
+        feedback: Yes. That is what yesterday means.
+      - id: soon
+        text: The action will happen later.
+        feedback: He says it is over, so it cannot be later.
+      - id: far
+        text: The word is used for any far place.
+        feedback: These words are about days, not places.
+  - type: text
+    text: Before you choose, find the day first. Ask whether the action is over, happening now, or still to come.
+      Then pick the time word that matches.
+- id: new
+  title: A new note
+  minutes: 3
+  blocks:
+  - type: story
+    text: Hind is a made-up girl. Her note says she drew a picture. The day she means is the one before today.
+  - type: choice
+    id: which
+    evidence: independent
+    prompt: Which word should Hind put at the start of her note?
+    options:
+    - id: a
+      text: '{w:amsi}'
+      correct: true
+      feedback: Yes. The day before today is yesterday.
+    - id: g
+      text: '{w:ghadan}'
+      feedback: That is the day after today.
+    - id: y
+      text: '{w:al-yawm}'
+      feedback: That is this day, not the one before.
+    unsure: Count back one day from today.
+    hint: Which of the three days comes before today?
+    retry:
+      prompt: A second note says Hind plans to play after this day ends. Which day word fits?
+      options:
+      - id: g
+        text: '{w:ghadan}'
+        correct: true
+        feedback: Yes. That is tomorrow.
+      - id: a
+        text: '{w:amsi}'
+        feedback: That is the day before today.
+      - id: y
+        text: '{w:al-yawm}'
+        feedback: That is this day.
+  - type: text
+    text: You have met three time words. The yesterday word is the one you will use most in this course's last task.
+      You write about a made-up child, never about your own day.
+recall:
+- id: ar-g05.u7.l25.r1
+  q: What does amsi mean?
+  a: Yesterday.
+- id: ar-g05.u7.l25.r2
+  q: Which word means today, and which means tomorrow?
+  a: al-yawma means today, and ghadan means tomorrow.
+paper:
+  title: Three day cards
+  text: Cut a sheet into three cards. Write amsi, al-yawma and ghadan on them, one on each. Draw one object on the
+    back for each day. Put them in order from yesterday to tomorrow.

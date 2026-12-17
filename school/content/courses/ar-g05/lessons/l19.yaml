@@ -1,0 +1,159 @@
+id: ar-g05.u5.l19
+unit: ar-g05.u5
+number: 19
+slug: morning-verbs
+title: Morning actions
+question: Which verbs fill a morning?
+outcome:
+  id: ar-g05.u5.o19
+  can: read the past verbs woke, washed and ate, and put them in a morning order
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: routine, term: routine, plain: 'things done in the same order again and again, such as a morning'}
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A quiet morning
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Zayd is a made-up boy. Sun comes through his window. The bed is empty and neatly made.
+  - type: figure
+    asset: ar-g05-pic-morning
+  - type: choice
+    id: guess
+    evidence: predict
+    prompt: Which action most likely came first in Zayd's morning?
+    options:
+    - id: woke
+      text: He woke up.
+      correct: true
+      feedback: Yes. Waking comes before the other actions of a morning.
+    - id: bread
+      text: He ate bread at school.
+      feedback: He has to wake up before he can do anything.
+    - id: sat
+      text: He sat down in class.
+      feedback: Class comes later than waking up.
+    unsure: Think of what must happen before anything else.
+    hint: What do people do when they open their eyes?
+- id: read
+  title: Three verbs
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: routine
+  - type: text
+    text: |
+      A morning *routine* can be told with past verbs. Here are three: woke, washed and ate. Each one ends in -a, so he did it.
+
+      The word {w:thumma} means then. The word {w:sabahan} means in the morning.
+  - type: figure
+    asset: ar-g05-pic-basin
+  - type: words
+    title: Morning words
+    entries:
+    - woke-he
+    - washed-he
+    - ate-he
+    - thumma
+    - sabahan
+  - type: figure
+    asset: ar-g05-u5-morning
+  - type: example
+    title: A worked example
+    setup: Read {w:s-zayd-woke}.
+    moves:
+    - label: Verb
+      text: The first word is the verb. It says he woke up.
+    - label: Who
+      text: The next word is Zayd. He did it.
+    - label: When
+      text: The last word says in the morning.
+  - type: text
+    text: |
+      Next come two more sentences: {w:s-then-face}. Then {w:s-then-bread}.
+
+      The face word means the face. Here it is Zayd's face. A teacher or fluent speaker can help you hear the words.
+  - type: text
+    text: |
+      Zayd's morning has a simple order. First he wakes. Then he washes. Then he eats. The order is one example, not a rule for every family.
+
+      Each verb tells one finished action. The words for when and then help the reader follow the day.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911 gives the word sabahan on page 279 and the past endings on page 62.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Put the morning in order
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Put the three actions in an order that fits a morning. Then check the ending of each verb.
+  - type: text
+    text: |
+      Read the sentences slowly from the verb. Ask what happened, then who did it. A picture of a room or a table can help you remember each action.
+  - type: order
+    id: strip
+    evidence: guided
+    prompt: Put the morning in order, first to last.
+    items:
+    - {id: w, text: '{w:woke-he}'}
+    - {id: f, text: '{w:washed-he}'}
+    - {id: b, text: '{w:ate-he}'}
+    orders:
+    - - w
+      - f
+      - b
+    why: He wakes up first. Then he washes, and then he eats, as in the models.
+    hint: What must happen before washing or eating?
+    unsure: Start with the action that begins a day.
+- id: use
+  title: A new morning
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A card about another made-up boy says that he washed. A friend reads it aloud.
+  - type: choice
+    id: card
+    evidence: independent
+    prompt: Which word on the card means he washed?
+    options:
+    - id: g
+      text: ghasala
+      correct: true
+      feedback: Yes. It ends in -a, for he.
+    - id: a
+      text: akala
+      feedback: That means he ate.
+    - id: s
+      text: istayqaẓa
+      feedback: That means he woke up.
+    unsure: Think of the washing word from the list.
+    hint: Which word goes with water and soap?
+    retry:
+      prompt: Now the card says that he woke up. Which word is it?
+      options:
+      - id: s
+        text: istayqaẓa
+        correct: true
+        feedback: Yes. It means he woke up.
+      - id: a
+        text: akala
+        feedback: That means he ate.
+      - id: g
+        text: ghasala
+        feedback: That means he washed.
+recall:
+- {id: ar-g05.u5.l19.r1, q: 'Which verb means he woke up?', a: istayqaẓa.}
+- {id: ar-g05.u5.l19.r2, q: 'What does thumma mean?', a: Then. It links one action to the next.}
+paper:
+  title: Without a screen
+  text: |
+    Fold a strip of paper into three boxes. Draw a sun, a tap and a piece of bread. Under them write istayqaẓa, ghasala and akala.

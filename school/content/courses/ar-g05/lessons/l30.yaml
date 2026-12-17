@@ -1,0 +1,206 @@
+id: ar-g05.u8.l30
+unit: ar-g05.u8
+number: 30
+slug: check-the-ending
+title: Check the ending
+question: How do you check the verb ending?
+outcome:
+  id: ar-g05.u8.o30
+  can: check each past verb ending against who did the action
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: ending
+  term: ending
+  plain: the last part of a word, which can change to show who did it
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Who did it?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hind is a made-up girl. A pupil writes that she drew a picture, but uses the form for he. A friend notices.
+      The fix is small, because only the end of the word has to change.
+  - type: figure
+    asset: ar-g05-pic-day-drawing
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which part of a past verb most likely shows who did it?
+    options:
+    - id: e
+      text: The end of the word.
+      correct: true
+      feedback: Yes. The ending changes with the doer.
+    - id: s
+      text: The first letter.
+      feedback: The start of these past verbs stays the same.
+    - id: n
+      text: Nothing in the word shows it.
+      feedback: These verbs do carry a clue about the doer.
+    unsure: Compare the words for he drew and she drew.
+    hint: Look for the part that is not the same.
+- id: read
+  title: The five endings
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: ending
+  - type: text
+    text: A past verb has a small ending. It shows who did the action. -a is for he. -at is for she. -tu is for
+      I. -ta is you, to a boy. -ti is you, to a girl.
+  - type: words
+    title: Drew, five ways
+    entries:
+    - drew-he
+    - drew-she
+    - drew-i
+  - type: figure
+    asset: ar-g05-u8-endings
+  - type: text
+    text: In writing without vowel marks, several of these look alike. Look at the marks and the Latin letters.
+      A teacher or fluent speaker is needed to hear the difference.
+  - type: text
+    text: The beginning of the word stays the same in these forms. Only the end changes. That is why it helps to
+      look at the last part of each word.
+  - type: example
+    title: A worked example
+    setup: 'The sentence is about Hind: she drew.'
+    moves:
+    - label: Who?
+      text: Hind, a girl, so the doer is she.
+    - label: Which ending?
+      text: The ending for she is -at.
+    - label: Write it
+      text: '{w:drew-she}.'
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 shows the past endings on page 62.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Match ending and doer
+  minutes: 2
+  blocks:
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Who did each action?
+    categories:
+    - id: he
+      label: He
+    - id: she
+      label: She
+    - id: me
+      label: I
+    items:
+    - id: who1
+      text: '{w:washed-she}'
+      category: she
+      feedback: It ends in -at.
+    - id: who2
+      text: '{w:ate-he}'
+      category: he
+      feedback: It ends in -a.
+    - id: who3
+      text: '{w:sat-i}'
+      category: me
+      feedback: It ends in -tu.
+    - id: who4
+      text: '{w:drank-she}'
+      category: she
+      feedback: It ends in -at.
+    hint: Say the Latin letters and listen for the last sound.
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Zayd read. Which form is right?
+    options:
+    - id: a
+      text: '{w:read-he}'
+      correct: true
+      feedback: Yes. A boy, so the he form.
+    - id: b
+      text: '{w:read-she}'
+      feedback: That is the she form.
+    - id: c
+      text: '{w:read-i}'
+      feedback: That is what a speaker says of himself or herself.
+    unsure: Who is the sentence about?
+    hint: Zayd is a made-up boy, and someone else is telling.
+    reason:
+      prompt: Why?
+      options:
+      - id: h
+        text: Zayd is talked about, and he is a boy.
+        correct: true
+        feedback: Yes. Then the ending is -a.
+      - id: i
+        text: Zayd is the one speaking.
+        feedback: The sentence talks about him, so it is not I.
+      - id: f
+        text: All verbs end this way.
+        feedback: The ending changes with the doer.
+  - type: text
+    text: First find out who the sentence is about. Then look at the ending. Last, check that the two agree. Do
+      this for one sentence at a time.
+- id: new
+  title: Fix a note
+  minutes: 3
+  blocks:
+  - type: story
+    text: A note about Hind says {w:woke-she} {w:hind}. The next line says {w:thumma} {w:washed-he}. Something does
+      not fit.
+  - type: choice
+    id: fix
+    evidence: independent
+    prompt: Which line should replace the second line?
+    options:
+    - id: a
+      text: '{w:thumma} {w:washed-she}.'
+      correct: true
+      feedback: Yes. Hind is she, so the ending is -at.
+    - id: b
+      text: '{w:thumma} {w:washed-he}.'
+      feedback: That keeps the form for he.
+    - id: c
+      text: '{w:thumma} {w:washed-i}.'
+      feedback: That would mean I washed.
+    unsure: Keep to one person all the way through.
+    hint: Who is line one about?
+    retry:
+      prompt: Another note about Zayd says {w:woke-he} {w:zayd}. The next says {w:thumma} {w:played-she}. Which
+        line should replace it?
+      options:
+      - id: a
+        text: '{w:thumma} {w:played-he}.'
+        correct: true
+        feedback: Yes. Zayd is he, so the ending is -a.
+      - id: b
+        text: '{w:thumma} {w:played-she}.'
+        feedback: That is for a girl.
+      - id: c
+        text: '{w:thumma} {w:played-m}.'
+        feedback: That speaks to a boy, not about him.
+  - type: text
+    text: A story that keeps changing person is hard to follow. Choose the child first. Then check every verb against
+      that child, one at a time.
+  - type: text
+    text: One wrong ending can make a reader think a new person has arrived. A quick check before you finish can
+      stop that.
+recall:
+- id: ar-g05.u8.l30.r1
+  q: Which ending is for she?
+  a: -at, as in rasamat, she drew.
+- id: ar-g05.u8.l30.r2
+  q: What do you check in every sentence?
+  a: That the verb ending matches who did it.
+paper:
+  title: Ending cards
+  text: Make five small cards with -a, -at, -tu, -ta and -ti. Write who each is for on the back. Test yourself by
+    turning them over.

@@ -1,0 +1,98 @@
+id: ar-g05.exhibition
+title: A made-up child's yesterday
+minutes: 30
+intro: |
+  This is your last task. You describe a made-up child's yesterday in four Arabic sentences. Use a past verb in each one. Use then to link them.
+
+  Work on paper with the course words beside you. Nobody collects your work. Write about a made-up child, never about yourself. A teacher or fluent speaker is needed to hear how the words sound.
+steps:
+- title: Choose your cards.
+  text: Pick a child card, a place card and a case card. About 3 minutes.
+- title: Plan four lines.
+  text: Write one action in each of four boxes. Put yesterday with line one. About 7 minutes.
+- title: Write the sentences.
+  text: Use a past verb in each line. Start lines two to four with then. About 12 minutes.
+- title: Check and compare.
+  text: Check every ending against your child. Read the two models. Change one line if you need to. About 8 minutes.
+cards:
+  sources:
+  - id: src-zayd
+    label: Zayd, a made-up boy
+    ref: w:thatcher-arabic-grammar
+    prompt: Use the he ending, -a, for every verb about him.
+  - id: src-hind
+    label: Hind, a made-up girl
+    ref: w:thatcher-arabic-grammar
+    prompt: Use the she ending, -at, for every verb about her.
+  - id: src-morning
+    label: A morning start
+    ref: w:thatcher-arabic-grammar
+    prompt: Begin with waking up, then add the word for in the morning.
+  - id: src-evening
+    label: An evening end
+    ref: w:thatcher-arabic-grammar
+    prompt: End with something done in the evening.
+  places:
+  - id: place-house
+    label: At home
+    prompt: '{w:bayt}, a house, can be where the day happens.'
+    caution: Do not write about your own home.
+  - id: place-school
+    label: At school
+    prompt: '{w:madrasa}, a school, can be where the child goes.'
+    caution: Do not use a real school or a real pupil.
+  - id: place-garden
+    label: In a garden
+    prompt: '{w:hadiqa}, a garden, can be where the child plays.'
+    caution: Keep it a made-up garden.
+  cases:
+  - id: case-read
+    label: A reading day
+    prompt: The child read and drew. Choose two more actions.
+  - id: case-play
+    label: A playing day
+    prompt: The child played. What happened before and after?
+  - id: case-home
+    label: A day with a return
+    prompt: The child went out and came back. Tell it in order.
+  - id: case-quiet
+    label: A quiet day
+    prompt: The child sat, wrote and drew. Add one more action.
+example:
+  theme: A made-up girl's yesterday in four sentences.
+  source: The child is {w:hind}, so every verb takes the she ending.
+  place: The place is a garden, {w:hadiqa}. The caution is to keep it made up.
+  case: 'A playing day: {w:thumma} {w:played-she}.'
+  link: '{w:amsi} sets the day. {w:thumma} links one action to the next.'
+models:
+- level: clear
+  label: '{w:amsi} {w:s-zayd-woke}. {w:s-then-face}. {w:s-then-bread}. {w:thumma} {w:sat-he}.'
+  comment: Four past verbs about one boy, linked by then, with yesterday at the start.
+- level: strong
+  label: '{w:amsi} {w:woke-she} {w:hind} {w:sabahan}. {w:thumma} {w:s-hind-milk}. {w:thumma} {w:played-she}. {w:thumma}
+    {w:drew-she}.'
+  comment: One girl all the way, she endings, the time of day and then on each later line.
+rubric:
+- criterion: Four sentences
+  look: Are there four?
+  clear: Four sentences, each with a past verb.
+  strong: Each one adds a new action in order.
+- criterion: Endings
+  look: Does each ending fit the child?
+  clear: Every verb fits the same child.
+  strong: I can say why each ending is right.
+- criterion: Order
+  look: Can a reader follow it?
+  clear: Lines two to four start with then.
+  strong: Yesterday and the time of day are clear.
+- criterion: Honesty
+  look: Who is it about, and who checked the sound?
+  clear: The child is made up.
+  strong: I say a teacher or fluent speaker is needed to check how I say it.
+paper: Draw four boxes on a sheet. Write one sentence in each, in order. Copy the four checks and tick them. Other
+  correct sentences than the models are fine.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

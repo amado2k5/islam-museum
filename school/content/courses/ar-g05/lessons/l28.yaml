@@ -1,0 +1,204 @@
+id: ar-g05.u7.l28
+unit: ar-g05.u7
+number: 28
+slug: read-a-short-day
+title: A short day
+question: Can you read a short day?
+outcome:
+  id: ar-g05.u7.o28
+  can: read four sentences about a made-up child and say what happened in order
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: past-verb
+  term: past verb
+  plain: a doing word for an action that is finished
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A card with four lines
+  minutes: 2
+  blocks:
+  - type: story
+    text: A card sits on a table. It holds four lines about Zayd, a made-up boy. Each line tells one thing he did.
+      You do not need to read the script yet, because Latin letters sit beside it.
+  - type: figure
+    asset: ar-g05-pic-day-breakfast
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading, how can you tell what happens first?
+    options:
+    - id: o
+      text: Look for the line that does not begin with then.
+      correct: true
+      feedback: Yes. Then points back to something earlier.
+    - id: l
+      text: Pick the longest line.
+      feedback: Length does not show order.
+    - id: e
+      text: Pick the line about bread.
+      feedback: Bread can come at any point in a day.
+    unsure: Think about what then needs before it.
+    hint: The word then can only follow something.
+- id: read
+  title: Zayd's four lines
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: past-verb
+  - type: text
+    text: Each sentence has a past verb, a doing word for a finished action. Read the four lines slowly, one at
+      a time.
+  - type: words
+    title: The four lines
+    entries:
+    - s-zayd-woke
+    - s-then-face
+    - s-then-bread
+    - sat-he
+  - type: figure
+    asset: ar-g05-u7-four-lines
+  - type: text
+    text: Line one names Zayd. In the other lines the Arabic does not name him again, because the verb already points
+      to him. A teacher or fluent speaker is needed to hear the sounds.
+  - type: text
+    text: The word for then starts lines two, three and four. That is a helpful clue when the lines are mixed up.
+      The first line also tells you the time of day, in the morning.
+  - type: example
+    title: A worked example
+    setup: 'Read line two: {w:s-then-face}.'
+    moves:
+    - label: First word
+      text: '{w:thumma} means then.'
+    - label: Second word
+      text: '{w:washed-he} means he washed.'
+    - label: Last word
+      text: It means the face. In English we say his face.
+  - type: more
+    title: Where this comes from
+    text: Thatcher's grammar of 1911, page 63, shows the he form of the verb when one man is the doer.
+    source: w:thatcher-arabic-grammar
+- id: try
+  title: Ask the card
+  minutes: 2
+  blocks:
+  - type: choice
+    id: second
+    evidence: guided
+    prompt: What did Zayd do right after he washed?
+    options:
+    - id: ate
+      text: He ate the bread.
+      correct: true
+      feedback: Yes. Line three comes after line two.
+    - id: sat
+      text: He sat down.
+      feedback: That is the last line.
+    - id: woke
+      text: He woke up.
+      feedback: That came before he washed.
+    unsure: Find line two, then look at the next one.
+    hint: Count the lines in order.
+    reason:
+      prompt: How do you know the order?
+      options:
+      - id: t
+        text: Each line after the first starts with then.
+        correct: true
+        feedback: Yes. Then shows what comes next.
+      - id: n
+        text: The lines are in alphabetical order.
+        feedback: Letters do not set the order of a day.
+      - id: s
+        text: Zayd is named in every line.
+        feedback: He is named only in line one.
+  - type: order
+    id: lines
+    evidence: guided
+    prompt: Put the four English meanings in the order of the card.
+    items:
+    - id: lines2
+      text: Then he washed his face.
+    - id: lines4
+      text: Then he sat down.
+    - id: lines1
+      text: Zayd woke up in the morning.
+    - id: lines3
+      text: Then he ate the bread.
+    orders:
+    - - lines1
+      - lines2
+      - lines3
+      - lines4
+    why: The card begins with waking and ends with sitting down.
+    hint: Which line has no then?
+  - type: text
+    text: Go back to the card if you need to. Reading twice is a good habit. You can point to each line as you say
+      its meaning.
+- id: new
+  title: Hind reads
+  minutes: 3
+  blocks:
+  - type: story
+    text: Hind, a made-up girl, has a shorter card. It says {w:s-hind-milk}. It says next {w:thumma} {w:sat-she}.
+  - type: choice
+    id: hind
+    evidence: independent
+    prompt: What did Hind do after drinking the milk?
+    options:
+    - id: s
+      text: She sat down.
+      correct: true
+      feedback: Yes. The word then points to the sitting.
+    - id: r
+      text: She read.
+      feedback: No line on the card says she read.
+    - id: w
+      text: She woke up.
+      feedback: That is not on the card.
+    unsure: Which word follows then?
+    hint: Look for the verb after thumma.
+    retry:
+      prompt: Hind's next card says {w:thumma} {w:drew-she}. What did she do then?
+      options:
+      - id: d
+        text: She drew.
+        correct: true
+        feedback: Yes. That verb means she drew.
+      - id: p
+        text: She played.
+        feedback: A different verb means she played.
+      - id: g
+        text: He drew.
+        feedback: The ending shows she, not he.
+  - type: teachback
+    id: tell
+    prompt: Tell a friend what Zayd did, in order, in your own words.
+    model: Zayd woke up in the morning. Then he washed his face. Then he ate the bread. Then he sat down.
+    criteria:
+    - I said four things in the right order.
+    - I used then to link them.
+    - I added nothing that is not on the card.
+  - type: text
+    text: Hind's card is shorter than Zayd's, but it works the same way. The first line tells an action. The line
+      with then tells what happened after it. Look for the verb in each line, and ask who did it.
+  - type: text
+    text: You can read a day without knowing every letter yet. Use the Latin letters, and look back at the word
+      table when you forget a meaning.
+recall:
+- id: ar-g05.u7.l28.r1
+  q: Which word means then?
+  a: thumma.
+- id: ar-g05.u7.l28.r2
+  q: What did Zayd do first on the card?
+  a: He woke up in the morning.
+paper:
+  title: Four strips
+  text: Copy the four English meanings onto four strips of paper. Mix them. Put them back in order without looking
+    at the card. Then check.

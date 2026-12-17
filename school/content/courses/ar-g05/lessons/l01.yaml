@@ -1,0 +1,133 @@
+id: ar-g05.u1.l1
+unit: ar-g05.u1
+number: 1
+slug: two-words-for-this
+title: Two labels for this
+question: What do hadha and hadhihi point to?
+outcome:
+  id: ar-g05.u1.o1
+  can: say this for a masculine word and for a feminine word
+minutes: 10
+terms:
+  - { id: masculine, term: masculine, plain: "one of the two groups of Arabic nouns, such as the word for door" }
+  - { id: feminine, term: feminine, plain: "the other group of Arabic nouns, such as the word for bag" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Sticky labels
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dana helps to set up a new classroom. She has a stack of sticky labels. She wants one label on the door and one on the bag. Each label must say "this is" in Arabic. But Dana has two words for this, and she does not know which goes where.
+      - type: figure
+        asset: ar-g05-pic-classroom-things
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Why do you think Arabic has two words for this? Make a guess."
+        options:
+          - { id: groups, text: "The word depends on the group of the thing.", correct: true, feedback: "Yes. Arabic nouns fall into two groups, and this follows the group." }
+          - { id: size, text: "One word is for big things and one for small things.", feedback: "A good guess, but size does not decide it. Something about the noun itself does." }
+          - { id: near, text: "One word is for things in front and one for things behind.", feedback: "Both words point at something near. Look at the noun for the clue." }
+        unsure: "Think about a door and a bag. What might be different about their words?"
+        hint: "Look at the words, not at the things."
+  - id: read
+    title: Read the rule
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Arabic nouns belong to one of two groups. The groups are called masculine and feminine. A noun is a word for a thing, a place or a person. The groups are about words. A door is not a boy, and a bag is not a girl.
+
+          To say this, use one word for masculine nouns. Use another word for feminine nouns. You will read the Arabic and its Latin letters together.
+
+          No recording comes with this course. To hear how words sound, ask a grown-up you trust to find a teacher or a fluent speaker.
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: words
+        title: Words for this lesson
+        entries: [hadha, hadhihi, bab, kitab, haqiba, tawila]
+      - type: figure
+        asset: ar-g05-u1-two-this
+      - type: example
+        title: A worked example
+        setup: "Dana looks at the book on the table. A book is {w:kitab}, a masculine noun."
+        moves:
+          - { label: Group, text: "Look at the word for book. It is masculine." }
+          - { label: Choose, text: "Masculine takes {w:hadha}." }
+          - { label: Say it, text: "Say this, then the thing: {w:s-this-book}." }
+      - type: more
+        title: Where this comes from
+        text: "The two words for this are set out in Thatcher's Arabic grammar of 1911, page 53."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the labels
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Help Dana. Put each noun with the right word for this. Read the Arabic first, then check the Latin letters.
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: "Which word for this goes with each noun?"
+        categories:
+          - { id: m, label: "hādhā" }
+          - { id: f, label: "hādhihi" }
+        items:
+          - { id: s1, text: "{w:bab}", category: m, feedback: "A door is a masculine noun, so it takes hādhā." }
+          - { id: s2, text: "{w:haqiba}", category: f, feedback: "A bag is a feminine noun, so it takes hādhihi." }
+          - { id: s3, text: "{w:tawila}", category: f, feedback: "A table is a feminine noun, so it takes hādhihi." }
+          - { id: s4, text: "{w:kitab}", category: m, feedback: "A book is a masculine noun, so it takes hādhā." }
+        hint: "Check which group each noun is in. The chart shows it."
+  - id: use
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now try a word you have not labelled yet. First find its group. Then choose the word for this, and check that this word comes first.
+
+          Notice where this word sits. It comes before the noun, as it does in English.
+      - type: choice
+        id: pen
+        evidence: independent
+        prompt: "A pen is {w:qalam}, a masculine noun. Which label is right?"
+        options:
+          - { id: ok, text: "hādhā qalamun", correct: true, feedback: "Yes. A masculine noun takes hādhā, and this word comes first." }
+          - { id: fem, text: "hādhihi qalamun", feedback: "That word goes with feminine nouns. The pen's word is masculine." }
+          - { id: order, text: "qalamun hādhā", feedback: "The word for this comes before the noun." }
+        unsure: "Start with the group of the noun. Then think about the order."
+        hint: "Two checks: which group, and which word comes first?"
+        reason:
+          prompt: "Why did that word go with the pen?"
+          options:
+            - { id: group, text: "Because the noun is masculine.", correct: true, feedback: "Yes. The group of the noun decides." }
+            - { id: who, text: "Because a boy is speaking.", feedback: "Who is speaking does not change this. Look at the noun." }
+            - { id: thin, text: "Because a pen is thin.", feedback: "Shape and size do not decide it." }
+        retry:
+          prompt: "A room is {w:ghurfa}, a feminine noun. Which label is right?"
+          options:
+            - { id: ok, text: "hādhihi ghurfatun", correct: true, feedback: "Yes. A feminine noun takes hādhihi." }
+            - { id: masc, text: "hādhā ghurfatun", feedback: "That word goes with masculine nouns." }
+            - { id: order, text: "ghurfatun hādhihi", feedback: "Put the word for this first." }
+      - type: teachback
+        id: cards
+        prompt: "On paper, make two cards. Write a masculine label on one and a feminine label on the other."
+        model: "{w:s-this-book} and {w:s-this-bag}."
+        criteria:
+          - "Each card starts with a word for this."
+          - "One noun is masculine and one is feminine."
+          - "The word for this matches the group."
+recall:
+  - { id: ar-g05.u1.l1.r1, q: "Which word for this goes with a masculine noun?", a: "hādhā. It goes with words such as book, door and pen." }
+  - { id: ar-g05.u1.l1.r2, q: "Does the word for this come before or after the noun?", a: "Before. It is first, as in this is a book." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. Label one masculine and one feminine. Draw a door and a book in the first box. Draw a bag and a table in the second. Write hādhā or hādhihi under each box.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

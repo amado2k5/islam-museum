@@ -1,0 +1,336 @@
+id: ar-g05.u5
+number: 5
+slug: unit-5
+title: He did
+question: How do you say what happened?
+intro: |
+  A past verb tells a finished action. In this unit you meet one for him and one for her. You also read a short morning. There is no recording, so ask a teacher or a fluent speaker to help you hear the words.
+lessons:
+- ar-g05.u5.l17
+- ar-g05.u5.l18
+- ar-g05.u5.l19
+- ar-g05.u5.l20
+likely_error: Using the he form for she.
+repair: Look at who did it. For she, add the ending -at.
+summary_points:
+- A past verb tells an action that is finished.
+- The ending -a says he did it. The ending -at says she did it.
+- A morning can be told with past verbs, linked by thumma, then.
+key_visual: ar-g05-u5-key
+handout:
+  title: My morning strip
+  task: Fold a strip into three boxes. In each box write one past verb about a made-up boy, in order. Write what each means. Below, write one of them again for a made-up girl.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g05.u5.inv
+  title: Order a morning strip
+  minutes: 20
+  brief: A made-up boy, Zayd, has a morning to tell. Put his actions in order, then change them for a made-up girl.
+  steps:
+  - id: read
+    title: Read the endings
+    minutes: 8
+    blocks:
+    - type: text
+      text: |
+        Read each word in Latin letters. Look for -a and -at at the end.
+    - type: words
+      title: Verbs for he and she
+      entries:
+      - woke-he
+      - woke-she
+      - washed-he
+      - washed-she
+      - ate-he
+      - ate-she
+    - type: example
+      title: A worked example
+      setup: Find out who washed in ghasalat.
+      moves:
+      - label: End
+        text: The word ends in -at.
+      - label: Meaning
+        text: It says she washed.
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which word says he ate?
+      options:
+      - id: a
+        text: akala
+        correct: true
+        feedback: Yes. It ends in -a.
+      - id: at
+        text: akalat
+        feedback: That says she ate.
+      unsure: Look at the end.
+      hint: Which ending is for he?
+  - id: order
+    title: Order the strip
+    minutes: 7
+    blocks:
+    - type: text
+      text: |
+        Cut three boxes. Put the actions in an order that fits a morning.
+    - type: order
+      id: strip
+      evidence: guided
+      prompt: Put Zayd's morning in order.
+      items:
+      - {id: w, text: '{w:woke-he}'}
+      - {id: g, text: '{w:washed-he}'}
+      - {id: a, text: '{w:ate-he}'}
+      orders:
+      - - w
+        - g
+        - a
+      why: He wakes, then washes, then eats, as in the models.
+      hint: Start with waking.
+  - id: girl
+    title: Tell it for her
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: hind
+      prompt: Write the same three actions for Hind. Then read them.
+      model: |
+        istayqaẓat Hindun. thumma ghasalat. thumma akalat.
+      criteria:
+      - All three verbs end in -at.
+      - The actions are in the same order.
+      - thumma links the second and third.
+    - type: choice
+      id: new
+      evidence: independent
+      prompt: A made-up girl drank water. Which word says so?
+      options:
+      - id: s
+        text: sharibat
+        correct: true
+        feedback: Yes. She drank ends in -at.
+      - id: h
+        text: shariba
+        feedback: That says he drank.
+      - id: i
+        text: sharibtu
+        feedback: That says I drank.
+      unsure: Look for the she ending.
+      hint: Think of -at.
+      retry:
+        prompt: A made-up girl wrote a note. Which word says so?
+        options:
+        - id: s
+          text: katabat
+          correct: true
+          feedback: Yes. It ends in -at.
+        - id: h
+          text: kataba
+          feedback: That says he wrote.
+        - id: i
+          text: katabtu
+          feedback: That says I wrote.
+  product: A morning strip of three actions for a boy, and the same strip for a girl.
+  self_check:
+  - My first verb is about waking.
+  - Every verb for Zayd ends in -a.
+  - Every verb for Hind ends in -at.
+  paper: Draw three boxes. Write istayqaẓa, ghasala and akala. Then write the three words for Hind under them.
+checks:
+  a:
+    id: ar-g05.u5.ca
+    title: Check A
+    items:
+    - id: ar-g05.u5.ca.1
+      goal: ar-g05.u5.o20
+      kind: recall
+      rationale: Recall of how two sentences about a boy are built, from lesson 4.
+      type: choice
+      prompt: Which pair says two things a made-up boy did, one after the other?
+      options:
+      - id: a
+        text: '{w:s-zayd-woke}. {w:s-then-face}.'
+        correct: true
+        feedback: Yes. Each sentence has a past verb for him, and the second follows.
+      - id: b
+        text: '{w:s-hind-milk}. {w:s-then-face}.'
+        feedback: The first sentence is about Hind, who is a made-up girl.
+      - id: c
+        text: '{w:zayd}. {w:s-then-bread}.'
+        feedback: The first part is only a name. It has no verb.
+      unsure: Check each sentence for an action.
+      hint: Look for a verb in both parts, and ask who did each one.
+    - id: ar-g05.u5.ca.2
+      goal: ar-g05.u5.o18
+      kind: meaning
+      rationale: The she ending, from lesson 2.
+      type: choice
+      prompt: A verb ends in -at. What does that tell you?
+      options:
+      - id: a
+        text: She did it.
+        correct: true
+        feedback: Yes. -at is the she ending.
+      - id: b
+        text: He did it.
+        feedback: He uses -a.
+      - id: c
+        text: I did it.
+        feedback: I uses -tu.
+      unsure: Think of sharibat.
+      hint: Which person had a t with no vowel?
+    - id: ar-g05.u5.ca.3
+      goal: ar-g05.u5.o17
+      kind: source
+      rationale: Finding finished actions in a verse's English, after lesson 1.
+      show: q:55:7
+      type: choice
+      prompt: In the English of this verse, which words tell actions already done?
+      options:
+      - id: a
+        text: uplifted and set
+        correct: true
+        feedback: Yes. Both are finished actions.
+      - id: b
+        text: sky and measure
+        feedback: Those are things, not actions.
+      - id: c
+        text: And and the
+        feedback: Those are small joining words.
+      unsure: Look for words that tell what was done.
+      hint: Find the words after He hath.
+    - id: ar-g05.u5.ca.4
+      goal: ar-g05.u5.o19
+      kind: apply
+      rationale: Applying the morning verbs from lesson 3.
+      type: choice
+      prompt: A made-up boy ate. Which word says so?
+      options:
+      - id: a
+        text: akala
+        correct: true
+        feedback: Yes. It means he ate.
+      - id: b
+        text: ghasala
+        feedback: That means he washed.
+      - id: c
+        text: istayqaẓa
+        feedback: That means he woke up.
+      unsure: Think of bread at the table.
+      hint: Which word went with bread?
+    - id: ar-g05.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer on the unit's likely error, with a new verb.
+      type: choice
+      prompt: Hind came back. The he word is rajaʿa. Which word says she came back?
+      options:
+      - id: a
+        text: rajaʿat
+        correct: true
+        feedback: Yes. She needs -at.
+      - id: b
+        text: rajaʿa
+        feedback: That still says he came back.
+      - id: c
+        text: rajaʿtu
+        feedback: That says I came back.
+      unsure: Who did it?
+      hint: Change the ending for a girl.
+  b:
+    id: ar-g05.u5.cb
+    title: Check B
+    items:
+    - id: ar-g05.u5.cb.1
+      goal: ar-g05.u5.o18
+      kind: recall
+      rationale: Recall of the she ending, from lesson 2.
+      type: choice
+      prompt: Which ending do you put on a past verb for she?
+      options:
+      - id: a
+        text: -at
+        correct: true
+        feedback: Yes. As in katabat.
+      - id: b
+        text: -a
+        feedback: That is for he.
+      - id: c
+        text: -tu
+        feedback: That is for I.
+      unsure: Think of Hind and her milk.
+      hint: She drank was sharibat.
+    - id: ar-g05.u5.cb.2
+      goal: ar-g05.u5.o19
+      kind: meaning
+      rationale: Reading the three morning verbs and their order, from lesson 3.
+      type: choice
+      prompt: A made-up boy woke up, washed and then ate. Which line says that?
+      options:
+      - id: a
+        text: '{w:woke-he}, {w:washed-he}, {w:ate-he}'
+        correct: true
+        feedback: Yes. He woke up, he washed and he ate, in that order.
+      - id: b
+        text: '{w:washed-he}, {w:woke-he}, {w:ate-he}'
+        feedback: This line has him wash before he wakes up.
+      - id: c
+        text: '{w:woke-he}, {w:ate-he}, {w:washed-he}'
+        feedback: This line has him eat before he washes.
+      unsure: Read one word at a time.
+      hint: Say the meaning of each word, then compare the order with the card.
+    - id: ar-g05.u5.cb.3
+      goal: ar-g05.u5.o17
+      kind: source
+      rationale: Finding the finished action in a verse's English.
+      show: q:18:85
+      type: choice
+      prompt: In this verse, which English word tells what he already did?
+      options:
+      - id: a
+        text: followed
+        correct: true
+        feedback: Yes. It is a finished action.
+      - id: b
+        text: road
+        feedback: A road is a thing.
+      - id: c
+        text: And
+        feedback: It is a joining word.
+      unsure: Look for what he did.
+      hint: Which word is an action?
+    - id: ar-g05.u5.cb.4
+      goal: ar-g05.u5.o20
+      kind: apply
+      rationale: Building two sentences about a made-up boy, from lesson 4.
+      type: choice
+      prompt: 'A card says: Zayd woke up, then he ate the bread. Which pair says that?'
+      options:
+      - id: a
+        text: istayqaẓa Zaydun. thumma akala al-khubza.
+        correct: true
+        feedback: Yes. Both verbs are for he and in order.
+      - id: b
+        text: akala al-khubza. thumma istayqaẓa Zaydun.
+        feedback: This puts eating first.
+      - id: c
+        text: istayqaẓat Zaydun. thumma akalat al-khubza.
+        feedback: Those endings are for she.
+      unsure: Check order and endings.
+      hint: Zayd is a boy.
+    - id: ar-g05.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer on the likely error.
+      type: sort
+      prompt: Sort these words by who did it.
+      categories:
+      - {id: he, label: He}
+      - {id: she, label: She}
+      items:
+      - {id: a, text: rasama, category: he, feedback: It ends in -a.}
+      - {id: b, text: rasamat, category: she, feedback: It ends in -at.}
+      - {id: c, text: labisat, category: she, feedback: It ends in -at.}
+      - {id: d, text: jalasa, category: he, feedback: It ends in -a.}
+      hint: Read the last two letters.
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}

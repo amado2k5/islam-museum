@@ -1,0 +1,140 @@
+id: ar-g05.u3.l12
+unit: ar-g05.u3
+number: 12
+slug: meet-a-made-up-child
+title: "Meet a made-up child"
+question: "How do you introduce a made-up child?"
+outcome:
+  id: ar-g05.u3.o12
+  can: introduce a made-up child in two sentences
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: introduce, term: introduce, plain: "to tell others who someone is" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new pupil in a story
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up class, a new boy stands at the door. His name is Zayd. A classmate will introduce him.
+      - type: figure
+        asset: ar-g05-pic-welcome
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The classmate has two short sentences. Guess what goes first."
+        options:
+          - { id: name, text: "A sentence that names the new boy.", correct: true, feedback: "Yes. Name the person first, then say what he is." }
+          - { id: end, text: "A sentence that says goodbye.", feedback: "Goodbye comes at the end of a talk, not at the start of an introduction." }
+          - { id: ask, text: "A question about a pen.", feedback: "A pen does not tell us who Zayd is. Start with his name." }
+        unsure: "What must the class learn first about a new person?"
+        hint: "How do you begin when you show someone to a group?"
+
+  - id: read
+    title: Name, then role
+    minutes: 3
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [hadha, hadhihi, zayd, hind]
+      - type: gloss
+        term: introduce
+      - type: text
+        text: |
+          First, point to the person and say the name. For a boy, use {w:hadha}. {w:s-this-zayd}. It means this is Zayd.
+
+          For a girl, use {w:hadhihi}. You can say {w:hadhihi} {w:hind}, this is Hind.
+
+          Next, say what the person is. For Zayd: {w:huwa} {w:tilmidh}. For Hind: {w:hiya} {w:tilmidha}.
+
+          Keep one person in both sentences. If you start with a boy, stay with the boy words.
+      - type: figure
+        asset: ar-g05-u3-name-card
+      - type: text
+        text: |
+          A good introduction is short. It gives the name first and then the role. The listener learns who the person is.
+      - type: example
+        title: A worked example
+        setup: "You introduce a made-up girl called Hind."
+        moves:
+          - { label: Point and name, text: "{w:hadhihi} {w:hind}." }
+          - { label: Say what she is, text: "{w:hiya} {w:tilmidha}." }
+          - { label: Check, text: "Both lines use the words for a girl." }
+
+      - type: more
+        title: Where this comes from
+        text: "This lesson follows Thatcher's Arabic grammar of 1911, pages 24 and 53. It is used for the words that point, this. No Arabic teacher has checked this course yet."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Build two lines
+    minutes: 3
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Put the parts of Zayd's introduction in order. Start with the two parts of the name sentence."
+        items:
+          - { id: a, text: "{w:hadha}" }
+          - { id: b, text: "{w:zayd}" }
+          - { id: c, text: "{w:huwa}" }
+          - { id: d, text: "{w:tilmidh}" }
+        orders:
+          - [a, b, c, d]
+        why: "First this is Zayd. Then he is a pupil."
+        hint: "The name sentence starts with the word that points."
+      - type: text
+        text: |
+          Cover the English and read the two sentences again. Which word points, and which word says he?
+
+      - type: text
+        text: |
+          The words travel in pairs. A boy gets hādhā and then huwa. A girl gets hādhihi and then hiya.
+
+          Try not to switch in the middle. A sentence about a boy, then a sentence with girl words, confuses the listener.
+
+          You can introduce anyone you make up. Keep the child made up, and use only words you have met.
+
+  - id: transfer
+    title: A new child
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up girl named Hind joins a made-up art club. Her teacher is a woman. Now you introduce the teacher, not Hind.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which pair of sentences introduces the teacher?"
+        options:
+          - { id: ok, text: "{w:hadhihi} {w:muallima}. {w:hiya} {w:muallima}.", correct: true, feedback: "Yes. Both lines use the words for a woman." }
+          - { id: m, text: "{w:hadha} {w:muallim}. {w:huwa} {w:muallim}.", feedback: "These words are for a man. The teacher is a woman." }
+          - { id: mix, text: "{w:hadhihi} {w:muallima}. {w:huwa} {w:muallim}.", feedback: "The second line changes to a man. Keep one person in both lines." }
+        reason:
+          prompt: "Why does that pair fit?"
+          options:
+            - { id: same, text: "Both sentences speak of one woman.", correct: true, feedback: "Yes. One person, one set of words." }
+            - { id: name, text: "An introduction must always use the word Hind.", feedback: "The teacher is not Hind. The words follow the person you introduce." }
+            - { id: art, text: "An art club needs feminine words for everything.", feedback: "The club does not choose the words. The person does." }
+        unsure: "Who is being introduced? Check each line against her."
+        hint: "Both lines must speak of the same person."
+        retry:
+          prompt: "Another one. A man teaches the club. Which pair introduces him?"
+          options:
+            - { id: ok, text: "{w:hadha} {w:muallim}. {w:huwa} {w:muallim}.", correct: true, feedback: "Yes. Both lines use the words for a man." }
+            - { id: f, text: "{w:hadhihi} {w:muallima}. {w:hiya} {w:muallima}.", feedback: "These words are for a woman." }
+            - { id: mix, text: "{w:hadha} {w:muallim}. {w:hiya} {w:muallima}.", feedback: "The second line changes to a woman. Keep one person." }
+
+recall:
+  - { id: ar-g05.u3.l12.r1, q: "Which two sentences introduce a made-up boy called Zayd as a pupil?", a: "{w:s-this-zayd}. {w:huwa} {w:tilmidh}." }
+  - { id: ar-g05.u3.l12.r2, q: "What must stay the same in both sentences?", a: "The person. If it is a girl, keep the words for a girl." }
+
+paper:
+  title: A name card
+  text: |
+    Fold a card in half. On the front, draw a made-up child's school bag. Inside, write two Latin lines that introduce the child, such as hādhā Zaydun and huwa tilmīdhun. If you choose Hind, use hādhihi and hiya. Keep the child made up.
