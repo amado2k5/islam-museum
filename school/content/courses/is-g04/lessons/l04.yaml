@@ -26,7 +26,7 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you think could help a frightened person first?
+        prompt: A friend says, "I am scared. Please stay with me." What could help first?
         options:
           - { id: khadijah, text: "Stay close and speak kindly.", correct: true, feedback: "Yes. Now read what the report says Khadijah did." }
           - { id: trader, text: "Say there is nothing to fear, and walk off.", feedback: "Kind words help more when someone stays to listen." }
