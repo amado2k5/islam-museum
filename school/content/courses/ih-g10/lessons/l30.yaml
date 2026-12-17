@@ -6,12 +6,12 @@ title: Set out what you see
 question: What does each object show?
 outcome:
   id: ih-g10.u8.o2
-  can: set out observations about two works, each with its source, and keep interpretations apart
+  can: set out direct and reported observations about two works, with sources, and keep interpretations apart
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
-  - { id: observation, term: observation, plain: "a statement of what is there or what a source reports, without saying what it means" }
+  - { id: observation, term: observation, plain: "a statement of what is there, without saying what it means: direct if you see or measure it yourself, reported if a source says it" }
   - { id: interpretation, term: interpretation, plain: "an idea about what the observations mean or why they are so" }
 sources: ["w:museum-records"]
 
@@ -47,7 +47,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Here the object is a building. An *observation* reports what is there, or what a source says is there. Give each one its source, so that a reader can go and check it. Read the two below and ask what each could be used to answer.
+          Here the object is a building. An *observation* says what is there. It is direct when you see or measure it yourself, and reported when a source says it. You have not measured these two buildings, so what follows is reported. Give each observation its source, so that a reader can go and check it. Read the two below and ask what each could be used to answer.
 
           Süleymaniye, from Freely in the museum's record: the mosque stands in a large outer courtyard measuring 216 by 144 metres. Around it are schools, a hospital, a kitchen for the poor, a caravanserai and a bathhouse.
 
@@ -79,11 +79,13 @@ steps:
       - type: sort
         id: notes
         evidence: guided
-        prompt: Observation or interpretation?
+        prompt: Direct observation, reported observation or interpretation?
         categories:
-          - { id: obs, label: Observation }
+          - { id: direct, label: Direct observation }
+          - { id: obs, label: Reported observation }
           - { id: interp, label: Interpretation }
         items:
+          - { id: own, text: "Standing in an invented hall, you count six windows.", category: direct, feedback: "You counted them yourself." }
           - { id: yard, text: "The outer courtyard measures 216 by 144 metres.", category: obs, feedback: "A measurement reported by a named source." }
           - { id: names, text: "Inscriptions on the Shah Mosque name an engineer.", category: obs, feedback: "It reports what the writing on the building says, through Archnet." }
           - { id: care, text: "Süleyman cared about the sick more than other rulers did.", category: interp, feedback: "A claim about feeling and rank, which no listed observation shows." }
@@ -139,8 +141,8 @@ steps:
 
 recall:
   - id: ih-g10.u8.l30.r1
-    q: "What is the difference between an observation and an interpretation?"
-    a: "An observation says what is there or what a source reports. An interpretation says what it means or why."
+    q: "What is the difference between a direct observation, a reported observation and an interpretation?"
+    a: "A direct observation is what you see or measure yourself. A reported one is what a source says is there. An interpretation says what it means or why."
   - id: ih-g10.u8.l30.r2
     q: "Why can the two measurements in this lesson not be compared directly?"
     a: "One is the outer courtyard of the Süleymaniye; the other is the whole Shah Mosque building."
@@ -148,4 +150,4 @@ recall:
 paper:
   title: Two columns
   text: |
-    For each of your two works, list three observations with a source beside each. Under a line, write one interpretation for each, beginning with "This may suggest". Check: could someone test every item above the line?
+    For each of your two works, list three observations with a source beside each, and mark each as direct or reported. Under a line, write one interpretation for each, beginning with "This may suggest". Check: could someone test every item above the line?

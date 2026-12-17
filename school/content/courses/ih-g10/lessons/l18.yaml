@@ -9,7 +9,7 @@ outcome:
   can: tell the story of Fatehpur Sikri from its record, keeping reported reasons as reports
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: capital, term: capital, plain: "the city from which a ruler's court and government work" }
   - { id: abandon, term: abandon, plain: "to leave a place and stop using it as before" }
@@ -49,7 +49,7 @@ steps:
           In 1571 thousands of craftsmen began work on palaces and gardens. The great mosque has a large red sandstone arch inlaid with marble, and a marble tomb of Shaykh Salim stands in its courtyard. Near the mosque is Akbar's palace with water channels and a great tank.
       - type: text
         text: |
-          Akbar lived there no more than fourteen years. Brookes gives reasons that have been offered: the site may have been unhealthy, or the water supply may not have been enough. It is also said that the dam of the lake gave way while the emperor and his friends were on the bank. In 1585 Akbar moved his court to the Punjab.
+          Akbar lived there no more than fourteen years. Brookes gives reasons that have been offered: the site may have been unhealthy, or the water supply may not have been enough. It is also said that the dam of the lake gave way while the emperor and his friends were on the bank. In 1585 Akbar moved his court to the Punjab. These are only the reasons Brookes offers; the museum records used here report no others.
       - type: example
         title: A worked example
         setup: "A claim: \"The city was left because the dam broke.\""

@@ -9,15 +9,15 @@ lessons: [ih-g10.u4.l13, ih-g10.u4.l14, ih-g10.u4.l15, ih-g10.u4.l16]
 likely_error: "Thinking that one year dates the whole of a building, or that the shah made it with his own hands."
 repair: "A patron orders and provides; named and unnamed people do the work. Parts can be added at different times, so date each stage and keep words such as probably."
 summary_points:
-  - "Shah Abbas I planned a square 510 by 165 metres, with the Shah Mosque on the south and Ali Qapu on the west."
+  - "Shah Abbas I planned a square of about 510 by 165 metres, with the Shah Mosque on the south and Ali Qapu on the west."
   - "Inscriptions on the Shah Mosque name makers for its plans, its engineering and its contracting."
-  - "Ali Qapu grew in stages: a central block, probably under Abbas I, then a talar added in 1643-44 under Abbas II."
-  - "For the Shaykh Lutfallah Mosque, the records give two years and name no maker, so some things stay open."
+  - "Ali Qapu grew in stages: a central block, probably under Abbas I, then a talar, probably added in 1643-44 under Abbas II."
+  - "Archnet puts the Shaykh Lutfallah Mosque on the east side, built in 1617-18; the museum's short record of it is incomplete and names no maker."
 key_visual: ih-g10-u4-square
 handout:
   title: A walk round the square, on paper
   task: |
-    Draw the square with north at the top. Mark the portal to the bazaar, the Shah Mosque and Ali Qapu on their sides, and write the Shaykh Lutfallah Mosque in a note, since its side is not given here. At each stop write one dated fact and where it comes from, then one thing still unknown.
+    Draw the square with north at the top. Mark the portal to the bazaar, the Shah Mosque, Ali Qapu and the Shaykh Lutfallah Mosque on their sides. At each stop write one dated fact and where it comes from, then one thing still unknown.
   needs: Paper and a pen.
 investigation:
   id: ih-g10.u4.inv
@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            Shah Abbas I planned the square, 510 metres by 165. The Shah Mosque stands on its south side and faces the northern portal that links the square to the old bazaar. Ali Qapu overlooks it from the west. The Shaykh Lutfallah Mosque is also on the square, but these records do not say on which side.
+            Shah Abbas I planned the square, about 510 metres by 165. The Shah Mosque stands on its south side and faces the northern portal that links the square to the old bazaar. Ali Qapu overlooks it from the west. The Shaykh Lutfallah Mosque stands at the centre of the east side, according to Archnet.
         - type: figure
           asset: ih-g10-u4-square
         - type: choice
@@ -58,7 +58,7 @@ investigation:
             - { id: lutf, label: "Shaykh Lutfallah" }
           items:
             - { id: f1, text: "An inscription names Ali Akbar Isfahani as engineer.", category: shah, feedback: "This is one of the three named makers." }
-            - { id: f2, text: "The talar was added in 1643-44.", category: ali, feedback: "This is a later stage of the gate building." }
+            - { id: f2, text: "The talar was probably added in 1643-44.", category: ali, feedback: "This is a later stage of the gate building." }
             - { id: f3, text: "No minaret; a private royal prayer hall, says a short record.", category: lutf, feedback: "That is the short record of this mosque." }
             - { id: f4, text: "Work began in 1611 and ended around 1630.", category: shah, feedback: "This is the record citing Archnet." }
             - { id: f5, text: "Chardin watched an entertainment from its porch in 1672.", category: ali, feedback: "He sat on the talar." }
@@ -74,15 +74,15 @@ investigation:
           id: stop
           prompt: Write or say your stop at Ali Qapu.
           model: |
-            According to the museum's record citing Encyclopaedia Iranica, the talar was added in 1643-44 under Abbas II, and the central block is probably from the reign of Abbas I. These lessons do not tell me the exact year the central block was begun.
+            According to the museum's record citing Encyclopaedia Iranica, the talar was probably added in 1643-44 under Abbas II, and the central block is probably from the reign of Abbas I. These lessons do not tell me the exact year the central block was begun.
           criteria:
             - "It gives a fact and names where it comes from."
             - "It keeps any careful word, such as probably."
             - "It names one thing that is not known."
   product: "A plan of the square and four short stops, each with a sourced fact and an open question."
   self_check:
-    - "My plan has north, south and west in the right places."
-    - "I did not place the Shaykh Lutfallah Mosque on a side."
+    - "My plan has north, south, east and west in the right places."
+    - "I placed the Shaykh Lutfallah Mosque on the east and named Archnet for it."
     - "Each stop names where its fact comes from."
     - "Each stop says one thing that is not known."
   paper: "Do the whole walk on paper: draw the square, number four stops and write two sentences for each."
@@ -136,11 +136,11 @@ checks:
         prompt: "Put these in order, earliest first."
         items:
           - { id: a, text: "Work on the central block, probably under Abbas I, who died in 1629." }
-          - { id: b, text: "The talar is added (1643-44)." }
+          - { id: b, text: "The talar is added (probably 1643-44)." }
           - { id: c, text: "Chardin watches from the talar (1672)." }
         orders:
           - [a, b, c]
-        why: "Abbas I's reign ended in 1629, before the talar of 1643-44, and Chardin's visit to the talar came after it was there."
+        why: "Abbas I's reign ended in 1629, before the talar, probably of 1643-44, and Chardin's visit to the talar came after it was there."
         hint: "Use the years, and ask what had to exist before someone could sit there."
       - id: ih-g10.u4.ca.5
         goal: transfer
@@ -205,9 +205,9 @@ checks:
           - { id: yes, label: "Supported" }
           - { id: no, label: "Not supported" }
         items:
-          - { id: s1, text: "The square is longer than it is wide.", category: yes, feedback: "510 metres by 165 metres." }
+          - { id: s1, text: "The square is longer than it is wide.", category: yes, feedback: "About 510 by 165 metres; another record gives about 507 by 158. Both are longer than wide." }
           - { id: s2, text: "The bazaar portal is on the north.", category: yes, feedback: "The Shah Mosque record calls it the northern portal." }
-          - { id: s3, text: "The Shaykh Lutfallah Mosque is on the east.", category: no, feedback: "The records used here do not give its side." }
+          - { id: s3, text: "The Shaykh Lutfallah Mosque is on the east side.", category: yes, feedback: "Archnet puts it at the centre of the east side." }
           - { id: s4, text: "Ali Qapu is in the middle of the square.", category: no, feedback: "It overlooks the square from the west." }
         hint: "For each line, find the words that say it."
       - id: ih-g10.u4.cb.5
@@ -223,4 +223,4 @@ checks:
         unsure: "Who is said to have made the roof?"
         hint: "Match each person with the action given."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

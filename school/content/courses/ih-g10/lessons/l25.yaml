@@ -6,14 +6,14 @@ title: The builder and the levy
 question: Who was Sinan, and how did he come to build?
 outcome:
   id: ih-g10.u7.o1
-  can: say what the record states about how Sinan came to build, and what historians dispute about the levy
+  can: say what the record states about how Sinan came to build, and describe the levy called devshirme
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
-  - { id: devshirme, term: devshirme, plain: "the name for an Ottoman levy that took Christian boys into military and palace service; historians dispute it" }
-  - { id: disputed, term: disputed, plain: "when writers give accounts that cannot all be right, and the matter is not settled" }
-sources: ["q:49:6", "w:museum-records"]
+  - { id: devshirme, term: devshirme, plain: "a generally compulsory Ottoman levy that took boys, mainly of Christian subjects, converted them to Islam and put them in the sultan's service" }
+  - { id: janissaries, term: Janissaries, plain: "foot soldiers in the Ottoman sultan's own army" }
+sources: ["q:49:6", "w:museum-records", "w:tdv-devsirme"]
 
 steps:
   - id: open
@@ -47,14 +47,20 @@ steps:
     blocks:
       - type: text
         text: |
-          The museum's record of Sinan rests here on the Encyclopaedia of Islam. It says he was of Christian Greek origin and was taken in the devshirme levy in the reign of Sultan Selim I. He first went on campaign at Belgrade in 1521, and served at Vienna in 1529 and Baghdad in 1535. The author of the article supposes that he learned building by repairing and raising military works such as bridges, and by building mosques in Istanbul between campaigns. He was chief court architect from 1538 until his death in 1588.
+          The museum's record of Sinan rests here on the Encyclopaedia of Islam. It says he was of Christian background and was taken in the devshirme levy in the reign of Sultan Selim I. He first went on campaign at Belgrade in 1521, and served at Vienna in 1529 and Baghdad in 1535. The author supposes that he learned building by repairing and raising military works such as bridges, and by building mosques in Istanbul between campaigns. He was chief court architect from 1538 until his death in 1588.
+      - type: safety
+        title: A hard subject
+        text: |
+          Next: boys taken from their families. You may skip it. If it troubles you, talk to an adult you already know and trust.
       - type: gloss
         term: devshirme
+      - type: gloss
+        term: janissaries
       - type: text
         text: |
-          The levy itself is *disputed*. The museum's record of it, a draft, reports that the writer Ali al-Salabi rejects the accounts of it as an invention. European historians, and some Muslim historians too, describe a levy that took boys from Christian villages and towns. The museum gives no ruling between them.
-      - type: gloss
-        term: disputed
+          The *devshirme* is documented history. It was a generally compulsory Ottoman levy that took boys, mainly of Christian subjects, aged about 8 to 20 and mostly 14 to 18, into the *Janissaries* and palace service. When a levy was held, it usually took one boy from every forty households. Officials sent from the centre gathered the boys with their baptism registers, were converted to Islam and served the sultan. The levy appears under Mehmed I (1413 to 1421) and was put into law under Murad II.
+
+          Historians discuss how it worked and how to judge it.
       - type: source
         ref: "q:49:6"
         teach_heading: A habit for this course
@@ -63,10 +69,15 @@ steps:
         applies: |
           No historian here is being called a wrongdoer. This course borrows one habit, checking before you repeat a claim.
       - type: more
-        title: About this record
+        title: About the record of Sinan
         source: "w:museum-records"
         text: |
-          The record of Sinan and the record of the devshirme are both drafts in the museum. The second says that the subject needs a further source from Ottoman studies. Treat the dispute as open.
+          The museum's records of Sinan and of the devshirme are drafts. The second rests on one book, al-Salabi's, and says itself that the subject needs a further source from Ottoman studies. That writer, al-Salabi, rejects the accounts of the levy. This course does not treat that as equal to the evidence of documents.
+      - type: more
+        title: Where the facts about the levy come from
+        source: "w:tdv-devsirme"
+        text: |
+          They are from the article Devşirme by Abdülkadir Özcan in the TDV Islam Ansiklopedisi, read in Turkish by the AI that wrote this course. No historian has checked this lesson.
       - type: example
         title: A worked example
         setup: "Claim on a card: \"Sinan learned building at a famous school of architecture.\""
@@ -76,7 +87,7 @@ steps:
           - { label: Rewrite, text: "The author of the article supposes that Sinan learned by building, on campaign and in Istanbul." }
 
   - id: try
-    title: Recorded, supposed or disputed
+    title: Recorded, supposed or discussed
     minutes: 4
     blocks:
       - type: sort
@@ -86,27 +97,22 @@ steps:
         categories:
           - { id: stated, label: Stated as record }
           - { id: supposed, label: An author supposes it }
-          - { id: disputed, label: Writers disagree }
+          - { id: discussed, label: Historians discuss it }
         items:
           - { id: belgrade, text: "Sinan went on campaign at Belgrade in 1521.", category: stated, feedback: "The article states this as part of his life, with a date." }
           - { id: chief, text: "He was chief court architect from 1538 until 1588.", category: stated, feedback: "The record states the office and both years." }
           - { id: learned, text: "He learned his craft by repairing and raising bridges and citadels.", category: supposed, feedback: "The author puts this forward as what he supposes." }
-          - { id: levy, text: "The Ottoman state ran a levy of boys called devshirme.", category: disputed, feedback: "Al-Salabi rejects the accounts of it; other writers describe it." }
+          - { id: levy, text: "How the levy of boys should be judged.", category: discussed, feedback: "That the levy took place is documented. How to judge it is what historians discuss." }
         after: "Three kinds of sentence, and three different wordings for your own writing."
-        hint: "Look back for the words supposes and disputed. Which statement does each belong to?"
+        hint: "Look back for the words supposes and discuss. Which statement does each belong to?"
 
   - id: repair
-    title: Do not settle it by wording
+    title: Say what was done
     minutes: 2
     blocks:
       - type: text
         text: |
-          "Sinan was taken by force, as every historian knows" settles a dispute without saying so. "Sinan was never taken at all" does the same from the other side. A fair card says what one source states, then says that the levy is disputed.
-      - type: safety
-        title: A hard subject
-        text: |
-          Accounts of children being taken from their families can be hard to read. If this troubles you, talk it over with a parent, a teacher or another adult you trust.
-
+          "Sinan chose to join the sultan's school" hides that he was taken in a levy. "Nothing is really known about the levy" throws away the documents. A fair card says plainly what was done, names the source, and keeps judgements with the people who hold them.
   - id: somewhere
     title: A new card
     minutes: 4
@@ -150,10 +156,10 @@ recall:
     q: "According to the museum's record, when did Sinan serve as chief court architect?"
     a: "From 1538 until his death in 1588."
   - id: ih-g10.u7.l25.r2
-    q: "What is disputed about the devshirme levy?"
-    a: "Whether accounts of it are true. Al-Salabi rejects them as an invention; other writers describe a levy of Christian boys. The museum gives no ruling."
+    q: "What was the devshirme?"
+    a: "A generally compulsory Ottoman levy, mainly of Christian boys, who were converted to Islam and served the sultan."
 
 paper:
   title: Three kinds of sentence
   text: |
-    Draw three columns: stated as record, supposed by an author, disputed. Put these in the right columns: the campaign at Belgrade, the way Sinan learned to build, the devshirme levy. Then write a two-sentence card about Sinan that keeps the three apart. Check: does your card decide the dispute? If it does, rewrite it.
+    Draw three columns: stated as record, supposed by an author, discussed by historians. Put these in the right columns: the campaign at Belgrade, the way Sinan learned to build, how to judge the devshirme levy. Then write a two-sentence card about Sinan. Check: does it say plainly that he was taken in the levy, and keep any judgement with a named holder?

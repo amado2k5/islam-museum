@@ -7,9 +7,9 @@ intro: |
   Building is paid for once. Repairs, staff and water are paid for again and again. In this unit you follow an endowment, a market's profits and the services beside a mosque, and you see where a palace record says nothing about money.
 lessons: [ih-g10.u6.l21, ih-g10.u6.l22, ih-g10.u6.l23, ih-g10.u6.l24]
 likely_error: "Thinking a building pays for itself."
-repair: "A building does not earn its own repairs. Look for a named income outside it, a manager and a record that links the two."
+repair: "A building needs a source of resources to cover costs that come again. Ask what that source is, who manages it and which record says so."
 summary_points:
-  - "In a waqf, property is kept and its yield is spent on named people or purposes."
+  - "A waqf sets property aside so that it, or what it earns, serves named people or purposes."
   - "At Edirne a market hall's profits, part of a mosque's waqf, paid for its upkeep and staff."
   - "Ottoman mosque complexes could include care for the sick, food, lodging and study."
   - "Topkapı housed the Divan and the Palace School; the record used here does not say how they were paid for."
@@ -113,7 +113,7 @@ checks:
         kind: recall
         rationale: "Recall of kept property and spent yield, from lesson 21."
         type: choice
-        prompt: "What happens to the property and the yield in a waqf?"
+        prompt: "What happens to the property and the yield in a waqf of rented shops, as in lesson 21?"
         options:
           - { id: keep, text: "The property is kept; the yield is spent on the named purpose.", correct: true, feedback: "Yes." }
           - { id: sell, text: "The property is sold, and the money is spent in one year.", feedback: "The property is meant to be kept." }
@@ -178,7 +178,7 @@ checks:
         kind: recall
         rationale: "Recall of the Selimiye arasta, from lesson 22."
         type: choice
-        prompt: "According to the Encyclopaedia of Islam, why was the arasta at Selimiye built?"
+        prompt: "According to the museum's record, why was the arasta at Selimiye built?"
         options:
           - { id: revenue, text: "To provide revenue for the mosque.", correct: true, feedback: "Yes. Its income was meant for the mosque." }
           - { id: house, text: "To house students of the medrese.", feedback: "An arasta is a row of shops, not lodging." }
@@ -231,7 +231,7 @@ checks:
         kind: apply
         rationale: "Transfer aimed at the likely error, with a shrinking income."
         type: choice
-        prompt: "A fictional bridge is kept by mill rent. The mill stops working. What follows?"
+        prompt: "A fictional bridge is kept by mill rent. The mill stops working and its rent stops. What follows?"
         options:
           - { id: risk, text: "The bridge's upkeep loses its income unless another is found.", correct: true, feedback: "Yes. The bridge does not earn by itself." }
           - { id: self, text: "The bridge carries on paying for itself as before.", feedback: "The rent came from the mill, not the bridge." }
@@ -239,4 +239,4 @@ checks:
         unsure: "What brought the money?"
         hint: "Trace the income back to its source."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

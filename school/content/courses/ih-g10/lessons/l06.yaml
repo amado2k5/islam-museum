@@ -9,10 +9,7 @@ outcome:
   can: describe how the Safavid state was founded and name its Twelver Shi'i identity respectfully
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
 - id: sufiorder
   term: Sufi order
@@ -22,9 +19,11 @@ terms:
   plain: Shi'i Muslims who follow a line of twelve Imams, beginning with Ali ibn Abi Talib
 - id: imam
   term: Imam
-  plain: for Shi'i Muslims, a leader of the community in the line that followed Prophet Muhammad
+  plain: for Twelver Shi'i Muslims, a guide appointed by explicit designation, held to be by God's command, who is protected from sin and is not a prophet
 sources:
 - w:museum-records
+- w:tdv-imamiyye
+- w:tdv-safeviler
 steps:
 - id: open
   title: A name in a title
@@ -54,17 +53,17 @@ steps:
   minutes: 9
   blocks:
   - type: text
-    text: In 1301 Safi al-Din took the leadership of a local *Sufi order* at Ardabil. It grew into a religious movement. In the fifteenth century later heads of the order also sought worldly power.
+    text: In 1301 Safi al-Din took the leadership of a local *Sufi order* at Ardabil. It grew into a religious movement. In the fifteenth century later heads of the order also sought political power.
   - type: gloss
     term: sufiorder
   - type: text
-    text: In 1501 the young Isma'il, barely fourteen, entered Tabriz. The Encyclopaedia of Islam says the Friday sermon was read there in the name of the Twelve Imams. He declared *Twelver Shi'i* Islam the official religion of the state.
+    text: In 1501 the young Isma'il, barely fourteen, entered Tabriz. The Encyclopaedia of Islam says the Friday sermon was read there in the name of the Twelve Imams. He declared *Twelver Shi'i* Islam the official religion of the state. The state then followed a rapid policy of making the country Shi'i. A state's policy is not the same thing as changes in people's religion, and those changes did not all happen at once.
   - type: gloss
     term: twelver
   - type: gloss
     term: imam
   - type: text
-    text: Twelver Shi'i Muslims hold that the line of Imams runs from Ali ibn Abi Talib to Muhammad ibn al-Hasan, the Mahdi, and that the twelfth Imam is hidden from sight. Sunni Muslims do not share this belief about the Imamate. This lesson reports it as its followers hold it, and gives no verdict.
+    text: Twelver Shi'i Muslims hold that each Imam is appointed by explicit designation, which they hold is by God's command. They hold that he is protected from sin and is not a prophet. Their line of Imams runs from Ali ibn Abi Talib to Muhammad ibn al-Hasan, the Mahdi. They hold that this twelfth Imam is in occultation, hidden from sight. Sunni Muslims do not share this belief about the Imamate. This lesson reports it as its followers hold it, and gives no verdict.
   - type: example
     title: Say it respectfully
     setup: A pupil first wrote a sentence with a judging word in it.
@@ -76,13 +75,21 @@ steps:
     - label: Revision
       text: '"In 1501 Isma''il declared Twelver Shi''i Islam the official religion of his state."'
   - type: text
-    text: Later, in 1598, Shah Abbas I moved the capital to Isfahan and laid out a new city round a great square. The Safavids ruled as sovereigns until 1722, and in name only until 1736.
+    text: Later, about 1597 to 1598, Shah Abbas I moved the capital to Isfahan and laid out a new city round a great square. In 1722 Afghan forces took Isfahan and Sultan Husayn surrendered. His son proclaimed himself Tahmasp II. In 1729 Nadir recovered Isfahan for Tahmasp II. In 1732 he deposed him for the child Abbas III, and in 1736 Nadir took the throne. So Isfahan fell in 1722 and was recovered in 1729, and Safavid rulers continued, in name, until 1736.
   - type: text
     text: Describe a tradition as its followers would recognise it. Name it, say what they hold, and keep your own judgement out. You can still say plainly that other Muslims believe otherwise.
   - type: more
     title: Where this comes from
     text: The museum's record of the Safavid state follows the Encyclopaedia of Islam. Its notes on the twelve Imams rest on al-Sallabi and Ahmad Amin, Sunni writers who report Shi'i belief and answer it. Those records are drafts.
     source: w:museum-records
+  - type: more
+    title: Who says what about the Imams
+    text: The description of the Imam here follows the article on the Twelver Shi'is in the TDV Islam Ansiklopedisi, read by the AI that wrote this course. It is an encyclopaedia's account, not a Twelver author's own, and no scholar has checked the wording.
+    source: w:tdv-imamiyye
+  - type: more
+    title: The end of the state
+    text: The steps from 1722 to 1736 follow the TDV Islam Ansiklopedisi article on the Safavids, which also says the state followed a rapid policy of making the country Shi'i. No historian has checked this lesson.
+    source: w:tdv-safeviler
 - id: try
   title: Founding steps
   minutes: 5
@@ -95,17 +102,17 @@ steps:
     - id: o
       text: Safi al-Din takes the leadership of an order at Ardabil (1301).
     - id: p
-      text: Later heads of the order seek worldly power (fifteenth century).
+      text: Later heads of the order seek political power (fifteenth century).
     - id: t
       text: Isma'il enters Tabriz (1501).
     - id: i
-      text: Abbas I moves the capital to Isfahan (1598).
+      text: Abbas I moves the capital to Isfahan (about 1597 to 1598).
     orders:
     - - o
       - p
       - t
       - i
-    why: 1301, then the 1400s, then 1501, then 1598.
+    why: 1301, then the 1400s, then 1501, then about 1598.
     hint: The fifteenth century means the years 1401 to 1500.
 - id: new
   title: Try somewhere new
@@ -150,4 +157,4 @@ recall:
   a: That Twelver Shi'i Islam was the official religion of the state.
 paper:
   title: Without a screen
-  text: 'Draw four boxes joined by arrows: Ardabil order (1301), heads seek power (1400s), Tabriz (1501), Isfahan (1598). Write one plain sentence about the state''s religion that a Twelver Shi''i Muslim could accept as a fair description.'
+  text: 'Draw four boxes joined by arrows: Ardabil order (1301), heads seek power (1400s), Tabriz (1501), Isfahan (about 1598). Write one plain sentence about the state''s religion that a Twelver Shi''i Muslim could accept as a fair description.'

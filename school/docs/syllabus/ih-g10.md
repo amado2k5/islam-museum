@@ -71,7 +71,7 @@ Iranica, Archnet, Brookes 1987, Rezavi 2002). No Qur'an or hadith anchor is need
 
 ## Unit 7. Many hands, many patrons
 **Unit question:** Who made these works, and who is left out?
-| 25 | Who was Sinan, and how did he come to build? | Say what is recorded and what is disputed about the levy |
+| 25 | Who was Sinan, and how did he come to build? | Say what is recorded about Sinan and describe the levy |
 | 26 | Who wrote on the walls? | Name a calligrapher from the record |
 | 27 | Which women appear as patrons? | State the evidence for one |
 | 28 | Why are so many workers unnamed? | Say what mason marks can show |

@@ -9,7 +9,7 @@ outcome:
   can: say who had Humayun's tomb built and describe its design, showing where writers differ
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: patron, term: patron, plain: "the person who orders a work and pays for it or arranges the payment" }
   - { id: chaharbagh, term: chaharbagh, plain: "a garden divided into four parts" }
@@ -49,10 +49,10 @@ steps:
         text: |
           Humayun was the second Mughal emperor. His tomb stands at Delhi. The Encyclopaedia of Islam calls it the first major Mughal building in the city. It says his widow commissioned it and employed a Persian architect, Ghiyath. So the patron was not the man it remembers.
 
-          Writers differ on which widow. John Brookes names Hamida Banu Begum and says she supervised the work. R. Nath says Haji Begum, also called Bega Begum, built it. They also differ on dates. Brookes has it begun around 1560 and completed in 1573. Nath dates it from about 1558 to about 1570. The encyclopaedia gives two dates for the foundations, 1565 and 1568 to 1569.
+          Writers link two widows to the work. John Brookes says Hamida Banu Begum, mother of Akbar, supervised the work. R. Nath says Haji Begum, also called Bega Begum, whom he calls Humayun's chief queen, built it. Supervising and commissioning or building differ, so these claims need not conflict. Dates differ. Brookes has building begun around 1560 and completed in 1573. Nath dates the work from about 1558 to about 1570. The encyclopaedia reports two years for laying the foundations: 1565 in one account and 1568 to 1569 in another.
       - type: text
         text: |
-          The design is easier to agree on. The tomb stands in a square chaharbagh garden, 340 metres on each side. The building is square, 47.5 metres on a side, on a platform 95 metres square. It is red sandstone with much white and coloured marble, under a double dome: an inner dome with a taller outer one above it. The cenotaph is inside; the true grave is directly below, in the platform.
+          The design is easier to agree on. The tomb stands in a square chaharbagh garden, 340 metres on each side. The encyclopaedia gives the mausoleum as 47.5 metres square. Its corner wings project, so the outline is not a plain square. It stands on a platform 95 metres square. It is red sandstone with much white and coloured marble, under a double dome: an inner dome with a taller outer one above it. The cenotaph is inside; the true grave is directly below, in the platform.
       - type: example
         title: A worked example
         setup: "A fictional card says: \"Built by the queen in 1570.\""
@@ -75,16 +75,17 @@ steps:
         evidence: guided
         prompt: Using what you just read, sort each statement.
         categories:
-          - { id: agree, label: "The reading gives this without a dispute" }
-          - { id: differ, label: "The reading says writers differ" }
+          - { id: shared, label: "Reported, with no competing account" }
+          - { id: differ, label: "Competing accounts" }
+          - { id: none, label: "Not reported" }
         items:
-          - { id: s1, text: "The tomb is at Delhi.", category: agree, feedback: "No writer in the reading says otherwise." }
-          - { id: s2, text: "Which widow built it.", category: differ, feedback: "Brookes names Hamida Banu Begum; Nath names Haji Begum." }
-          - { id: s3, text: "The year the work began.", category: differ, feedback: "The reading gives about 1558, around 1560, 1565 and 1568 to 1569." }
-          - { id: s4, text: "The tomb is red sandstone with marble.", category: agree, feedback: "This is described without any disagreement." }
+          - { id: s1, text: "The tomb is at Delhi.", category: shared, feedback: "No writer in the reading says otherwise." }
+          - { id: s2, text: "What the work cost.", category: none, feedback: "The reading gives no cost." }
+          - { id: s3, text: "The year the work started.", category: differ, feedback: "Nath and Brookes give different starting years, and the encyclopaedia reports two years for the foundations." }
+          - { id: s4, text: "The tomb is red sandstone with marble.", category: shared, feedback: "This is described without any disagreement." }
           - { id: s5, text: "The year the work was finished.", category: differ, feedback: "Brookes gives 1573 and Nath about 1570." }
-          - { id: s6, text: "The garden is a square divided into four.", category: agree, feedback: "The reading calls it a square chaharbagh and reports no dispute." }
-        after: "A dispute about one fact does not make every fact doubtful."
+          - { id: s6, text: "The garden is a square divided into four.", category: shared, feedback: "The reading calls it a square chaharbagh and reports no dispute." }
+        after: "A dispute about one fact does not make every fact doubtful. Two different roles, such as supervising and building, need not be a dispute."
         hint: "Look for two names or two numbers for the same thing."
 
   - id: repair
@@ -93,14 +94,14 @@ steps:
     blocks:
       - type: text
         text: |
-          Sami's first fix was: "Nobody knows anything about who built the tomb, because the writers disagree." That goes too far. The encyclopaedia and Brookes both say a widow of Humayun was behind it, and Nath also names a queen of his. What they dispute is which one, and when.
+          Sami's first fix was: "Nobody knows anything about who built the tomb, because the writers disagree." That goes too far. The encyclopaedia and Brookes both say a widow of Humayun was behind it, and Nath also names a queen of his. Their words about who did what need not conflict. Their dates do differ.
       - type: choice
         id: fix
         evidence: guided
         prompt: Which rewrite of Sami's sentence is fair?
         options:
-          - { id: fair, text: "A widow of Humayun had it built; writers differ on which one and on the dates.", correct: true, feedback: "Yes. It keeps what is shared and names what is disputed." }
-          - { id: pick, text: "Hamida Banu Begum had it built, and that settles the matter for good.", feedback: "That is Brookes's account. Nath names a different woman, so it is not settled." }
+          - { id: fair, text: "A widow of Humayun was behind it; writers give two widows different roles, and their dates differ.", correct: true, feedback: "Yes. It keeps what is shared, keeps the roles apart and flags the dates." }
+          - { id: pick, text: "Hamida Banu Begum had it built, and that settles the matter for good.", feedback: "Brookes says she supervised, which is not the same as having it built. Nath says another widow built it." }
           - { id: none, text: "No source says anything useful about who had the tomb built.", feedback: "The sources agree on a widow of the emperor. That is useful." }
         unsure: "Which part do the writers share, and which part do they argue about?"
         hint: "A fair sentence keeps the shared part and flags the rest."
@@ -130,10 +131,10 @@ steps:
         hint: "Separate the shared facts from the disputed one."
 
 recall:
-  - { id: ih-g10.u5.l17.r1, q: "Who had Humayun's tomb built?", a: "A widow of Humayun. Brookes names Hamida Banu Begum and Nath names Haji (Bega) Begum." }
+  - { id: ih-g10.u5.l17.r1, q: "Who had Humayun's tomb built?", a: "A widow of Humayun. Brookes says Hamida Banu Begum supervised; Nath says Haji (Bega) Begum built it. These need not conflict, since supervising and building differ." }
   - { id: ih-g10.u5.l17.r2, q: "Name two features of its design.", a: "For example: a square chaharbagh garden, a high platform, red sandstone with marble, a double dome, or a cenotaph above the true grave." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two columns headed "Shared" and "Disputed". Put these in: a widow had it built; which widow; the start year; the end year; it is at Delhi; red sandstone with marble. Then write two sentences that use one item from each column. Check: the widow, the city and the stone are shared; the name and the years are disputed.
+    Draw three columns headed "Shared", "Competing" and "Not reported". Put these in: a widow was behind it; the start year; the end year; the cost; it is at Delhi; red sandstone with marble. Then write two sentences that use items from different columns. Check: the widow, the city and the stone are shared; the years are competing; the cost is not reported.

@@ -12,7 +12,7 @@ summary_points:
   - "Topkapı was the sultans' main residence and also held the highest council and a school for officials."
   - "The Süleymaniye gathered colleges, a hospital, a library, shops, an inn, tombs and more around its mosque."
   - "A judgement about a building keeps its holder and its limits. A measurement is a different kind of statement."
-  - "Dates let you order works: the Süleymaniye mosque (1550 to 1557), the Selimiye (finished about 1575), the Sultan Ahmed Mosque (1609 to 1616)."
+  - "Dates let you order works: the Süleymaniye mosque (1550 to 1557), the Selimiye (finished about 1575), the Sultan Ahmed Mosque (begun 1609; the record gives 1616 as completion)."
 key_visual: ih-g10-u3-complex
 handout:
   title: Parts map of a mosque complex
@@ -119,16 +119,16 @@ checks:
       - id: ih-g10.u3.ca.3
         goal: ih-g10.u3.o11
         kind: source
-        show: "q:17:36"
-        rationale: "The course's habit of checking before claiming, applied to a judgement."
+        show: "q:49:6"
+        rationale: "The course's habit of checking news, applied to two statements in the museum's record of the Selimiye (lesson 11)."
         type: choice
-        prompt: "This course takes from the verse a habit of checking before claiming. You read one article that calls a mosque a masterpiece. What follows that habit?"
+        prompt: "This course borrows from the verse shown a habit of checking before passing news on. A message says experts find no weakness at all in the Selimiye. Your notes say one encyclopaedia article calls it a final masterpiece, and another finds the mihrab recess a drawback. What do you write?"
         options:
-          - { id: say, text: "Say that the article calls it that, since that is what you know.", correct: true, feedback: "Yes. You state what you actually read and who said it." }
-          - { id: all, text: "Say that everyone agrees, since a serious work has said it.", feedback: "You read one article. You do not know what everyone thinks." }
-          - { id: none, text: "Say that it is untrue, since you have not measured it yourself.", feedback: "Not having checked a judgement does not show it is false." }
-        unsure: "What exactly do you know after reading one article?"
-        hint: "Ask what you have knowledge of, and what you would only be passing on."
+          - { id: both, text: "One article praises it as a masterpiece; another names a drawback.", correct: true, feedback: "Yes. Both statements stay, each with its holder, and the message is not passed on." }
+          - { id: all, text: "Experts agree it is flawless, since it is called a masterpiece.", feedback: "Praise in one article does not remove the drawback named in another." }
+          - { id: none, text: "The praise is mistaken, since another article finds a drawback.", feedback: "A work can be praised highly and still have a weak point named. One does not cancel the other." }
+        unsure: "What does each article say, taken separately?"
+        hint: "Ask whether the message matches what your named sources report."
       - id: ih-g10.u3.ca.4
         goal: ih-g10.u3.o12
         kind: apply
@@ -224,4 +224,4 @@ checks:
         unsure: "Which words would still be agreed by someone who dislikes the fountain?"
         hint: "Ask what a tool can read off."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

@@ -180,3 +180,10 @@ recording is used or made.
   Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam, Tafsir Ibn Kathir): public domain works read as OpenITI digital texts of
   named editions and restated; nothing is quoted.
 - **Qur'an:** whole verses from the frozen records; Pickthall 1930.
+
+## Islamic History 10 (`ih-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No photograph,
+  portrait or court painting.
+- **Sources:** the museum's records (CC0), which name works the school did not open; and, for a few points, TDV Islam
+  Ansiklopedisi articles, one Encyclopaedia Iranica article and one Archnet page, all in copyright, restated only.

@@ -9,10 +9,7 @@ outcome:
   can: tell a begun date, a completed date and a reported date apart
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
 - id: begun
   term: begun date
@@ -76,7 +73,7 @@ steps:
     - label: Still being decorated
       text: An inscription on the main gateway shows work going on until at least 1647.
     - label: A later writer
-      text: Brookes writes that it was completed in 1654.
+      text: Brookes writes that it was completed in 1654. The museum's own short summary, resting on several works, gives 1632 to 1653.
   - type: text
     text: 'So a careful sentence names the stage and the holder: "Inscriptions date the main tomb to 1638 to 1639." A careless sentence says only "it was built in 1639" and hides what is still unfinished.'
   - type: text

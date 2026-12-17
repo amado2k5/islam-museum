@@ -9,12 +9,12 @@ outcome:
   can: describe the divan and the palace school at Topkapi and say what the record leaves out
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: divan, term: Divan, plain: "the top Ottoman council, which dealt with government and judging" }
   - { id: school, term: Palace School, plain: "a school inside the palace that trained people for the state's service" }
   - { id: court, term: courtyard, plain: "an open space with buildings around it" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:tdv-devsirme"]
 
 steps:
   - id: open
@@ -49,12 +49,19 @@ steps:
         text: |
           Topkapı Palace stands on a hill in Istanbul. Mehmed II, the Conqueror, built it after 1459, and it stayed the main imperial home until 1855. The museum's record follows Freely. It says the palace was far more than the sultan's home.
 
-          It housed the Divan, the empire's highest council for government and judging. It also housed the Palace School, the largest and most select training school of the imperial civil service. Its institutions were arranged around four main courtyards.
+          It housed the Divan, the empire's highest council for government and judging. It also housed the Palace School, which the record, following Freely, calls the largest and most select training school of the imperial civil service. Service there was not all voluntary: some palace servants were boys taken in the levy called devshirme. It was generally compulsory: boys, mainly from Christian families, were taken, converted to Islam and served the sultan. Its institutions were arranged around four main courtyards.
       - type: text
         text: |
           Living quarters ran along the west side of the inner courts, with the family's private quarters, the Harem, to the south, and the sultan's and princes' rooms to the north. Freely says the Harem was not part of the first design, because Mehmed saw the palace first as a centre of administration.
 
           The record does not say how the council or the school were paid for. This unit's question stays open here.
+      - type: safety
+        title: A hard subject
+        text: "Boys were taken from their families. You may skip this, or talk about it with an adult you already know and trust."
+      - type: more
+        title: About the levy
+        text: "That some palace servants were taken in the devshirme levy follows the TDV Islam Ansiklopedisi article on it. Unit 7 says more."
+        source: "w:tdv-devsirme"
       - type: example
         title: A worked example
         setup: "A claim: \"The Palace School was a waqf paid for by market rents.\""

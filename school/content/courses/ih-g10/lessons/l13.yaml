@@ -9,12 +9,12 @@ outcome:
   can: place the Shah Mosque, the Ali Qapu gate and the bazaar around the square, and say what the records leave open
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: maydan, term: maydan, plain: "a large open square" }
   - { id: iwan, term: iwan, plain: "a tall arched space, closed on three sides and open on the fourth, often used as an entrance" }
   - { id: replan, term: replan, plain: "to lay out a town or part of it in a new way" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:archnet-lutfallah"]
 
 steps:
   - id: open
@@ -45,22 +45,26 @@ steps:
         term: replan
       - type: text
         text: |
-          Shah Abbas I ruled the Safavid state from 1587 or 1588 to 1629. He made Isfahan his capital in the 1590s: the museum's record of the city, resting on the Encyclopaedia of Islam, gives 1596-7, and its record of Abbas says 1598. He *replanned* and largely rebuilt the city. He planned the *Maydan*-i Shah, a square 510 metres long and 165 metres wide.
+          Shah Abbas I ruled the Safavid state from 1587 or 1588 to 1629. He made Isfahan his capital in the 1590s: the museum's record of the city, resting on the Encyclopaedia of Islam, gives 1596-7, and its record of Abbas says 1598. He *replanned* and largely rebuilt the city. He planned the *Maydan*-i Shah, a square about 510 metres long and 165 metres wide, in the figures of that article. The museum's record of the Safavid state reports about 507 by 158, so say about and name your source.
 
           The record also says a great avenue, the Chahar Bagh, was begun in 1598. This unit asks how a ruler shaped a city. Planning a large open space, and deciding what stands on its edges, is one way to do it.
       - type: gloss
         term: iwan
       - type: text
         text: |
-          Around it stand works the records name. The Shah Mosque is on the south side. It faces the square's northern portal *iwan*, which links the square to the old bazaar. The Ali Qapu building overlooks the square from the west, and its lower passage was a gateway to the Safavid palaces behind it. The Shaykh Lutfallah Mosque is also on the square. The records used here do not say which side it is on, so this course does not place it.
+          Around it stand works the records name. The Shah Mosque is on the south side. It faces the square's northern portal *iwan*, which links the square to the old bazaar. The Ali Qapu building overlooks the square from the west, and its lower passage was a gateway to the Safavid palaces behind it. The Shaykh Lutfallah Mosque stands at the centre of the east side, according to Archnet.
 
           Notice that worship, the way to the palace and the way to the market meet at one space. That is a reading of the plan. These records do not report why the shah chose it.
       - type: figure
         asset: ih-g10-u4-square
       - type: more
         title: Where this comes from
-        text: "The square's size and the list of works come from the museum's record of Isfahan, which cites the Encyclopaedia of Islam. The sides come from its records of the Shah Mosque (citing Archnet) and of Ali Qapu (citing Encyclopaedia Iranica). The school did not open these works. The building records are drafts."
+        text: "The square's size and the list of works come from the museum's record of Isfahan, which cites the Encyclopaedia of Islam. The sides come from its records of the Shah Mosque (citing Archnet) and of Ali Qapu (citing Encyclopaedia Iranica). The school did not open the works behind these museum records. The side of the Shaykh Lutfallah Mosque follows Archnet's page on it, read by the AI that wrote this course. The building records are drafts."
         source: "w:museum-records"
+      - type: more
+        title: Archnet on the mosque
+        source: "w:archnet-lutfallah"
+        text: "Archnet site 1623, read by the AI that wrote this course. No historian has checked the restatement."
       - type: example
         title: A worked example
         setup: "Place one building on a sketch of the square."
@@ -81,12 +85,12 @@ steps:
           - { id: south, label: "South side" }
           - { id: west, label: "West side" }
           - { id: north, label: "North side" }
-          - { id: none, label: "Side not given" }
+          - { id: east, label: "East side" }
         items:
           - { id: shah, text: "The Shah Mosque.", category: south, feedback: "The record says it stands on the south side." }
           - { id: ali, text: "Ali Qapu.", category: west, feedback: "It overlooks the square from the west." }
           - { id: portal, text: "The portal iwan to the old bazaar.", category: north, feedback: "The record calls it the square's northern portal iwan." }
-          - { id: lutf, text: "The Shaykh Lutfallah Mosque.", category: none, feedback: "It is on the square, but the records used here do not say which side. Leaving it unplaced is the honest answer." }
+          - { id: lutf, text: "The Shaykh Lutfallah Mosque.", category: east, feedback: "Archnet puts it at the centre of the east side." }
         hint: "Sort by what the lesson says, not by what you would guess from a neat plan."
       - type: choice
         id: why
@@ -122,9 +126,9 @@ steps:
 
 recall:
   - { id: ih-g10.u4.l13.r1, q: "Which side of the great square holds the Shah Mosque, and which building overlooks it from the west?", a: "The Shah Mosque is on the south side. Ali Qapu overlooks the square from the west." }
-  - { id: ih-g10.u4.l13.r2, q: "How large was the square, and who planned it?", a: "510 metres long and 165 metres wide. Shah Abbas I planned it." }
+  - { id: ih-g10.u4.l13.r2, q: "How large was the square, and who planned it?", a: "About 510 metres long and 165 metres wide, according to the record of Isfahan. Shah Abbas I planned it." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a long rectangle and mark north, south and west. Write "Shah Mosque" on the south edge, "portal to the bazaar" on the north edge and "Ali Qapu" on the west edge. Beside the drawing write "Shaykh Lutfallah Mosque: on the square, side not given here". Add: "Not to scale. The shape and the direction of the long side are choices of the drawing."
+    Draw a long rectangle and mark north, south, east and west. Write "Shah Mosque" on the south edge, "portal to the bazaar" on the north edge and "Ali Qapu" on the west edge. Write "Shaykh Lutfallah Mosque" at the centre of the east edge. Add: "Not to scale. The shape and the direction of the long side are choices of the drawing."

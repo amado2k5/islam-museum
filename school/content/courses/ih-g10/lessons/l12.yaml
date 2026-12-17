@@ -9,7 +9,7 @@ outcome:
   can: compare the dates and patrons of the Sultan Ahmed Mosque and earlier imperial mosques
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: found, term: to found, plain: "to start something and set it up, here by ordering and providing for a building" }
   - { id: tradition, term: tradition, plain: "here, a story handed on, which may not be checked" }
@@ -42,7 +42,7 @@ steps:
         term: found
       - type: text
         text: |
-          The museum's record, which rests on Freely's history, says Sultan Ahmed I *founded* the mosque in 1609. The architect Mehmet Ağa then began building on the eastern side of the ancient Hippodrome, a great racing ground of the older city, whose last remains were pulled down for it. It was completed in 1616. The sultan died the year after. It has six minarets: four at the corners of the building carry three balconies each, and two at the far corners of the courtyard carry two each. People call it the Blue Mosque.
+          The museum's record, which rests on Freely's history, says Sultan Ahmed I *founded* the mosque in 1609. The architect Mehmet Ağa then began building on the eastern side of the ancient Hippodrome, a great racing ground of the older city. The record gives 1616 as its completion; it does not say whether every part of the complex was done by then. The sultan died the year after. It has six minarets: four at the corners of the building carry three balconies each, and two at the far corners of the courtyard carry two each. People call it the Blue Mosque.
 
           Compare two earlier works from this unit. The Süleymaniye mosque, built by Sinan for Süleyman, was begun in 1550 and completed in 1557. The Selimiye at Edirne, built by Sinan for Selim II, was finished about 1575. So the Sultan Ahmed Mosque was completed more than fifty years after the Süleymaniye mosque.
       - type: gloss
@@ -51,8 +51,8 @@ steps:
         text: |
           The record also passes on a *tradition* that the young sultan sometimes joined in the work to hurry it. It calls this tradition, so do not report it as a proven fact.
       - type: more
-        title: A witness's family
-        text: "The record adds that Joseph von Hammer notes what the traveller Evliya Çelebi records: the mosque was begun when Evliya was six years old, and its gate was made under the supervision of Evliya's father, chief of the goldsmiths. The school did not open Freely, Hammer or Evliya's book."
+        title: "Where this comes from"
+        text: "This lesson rests on the museum's record of the Sultan Ahmed Mosque, which follows Freely, A History of Ottoman Architecture (2011). The school did not open the book."
         source: "w:museum-records"
       - type: example
         title: A worked example

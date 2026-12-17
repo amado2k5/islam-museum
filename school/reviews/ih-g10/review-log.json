@@ -1,0 +1,937 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "ih-g10",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No historian, teacher or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding, read for itself the TDV encyclopaedia articles, the Encyclopaedia Iranica article and the Archnet page a fix rests on, had AI workers of the same model apply the decided fixes, and sent the changed text back to both reviewers. Gemini found nothing of medium severity or worse; ChatGPT raised sixteen (C2), of which thirteen were fixed and three rejected. The last fixes were not sent back again. The checker and the tests were then run.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 309,
+    "committed": false
+  },
+  "request": "Course ih-g10. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 10 (ages 15 to 16), \"Who built it, and who paid?\": Ottoman, Safavid and Mughal buildings and institutions, about the fourteenth to eighteenth centuries, comparing patronage using objects. It has 8 units and 32 lessons of about 20 minutes, a 30-minute project and two check forms per unit, refresher cards, a final exhibition, a podcast script and a guide for adults. It teaches from within mainstream Sunni Islam; the Safavids' Twelver Shi'i faith is to be described in terms its followers would recognise; no modern state, group, conflict or present-day dispute over a site may appear; no portraits or court painting. The facts rest on the museum's own records, many of them drafts, which cite works such as the Encyclopaedia of Islam, Freely, Encyclopaedia Iranica, Archnet, Brookes and Rezavi. The lessons were drafted by an AI model. No historian or teacher has reviewed them. The attached PDF is the whole course as a learner can read it (309 pages), every hint, answer and feedback open; the right option is marked [Correct answer]; the grey line above each page gives address, record id and file. Please read every one of the 309 pages in full and list every issue you find: (1) wrong or unsupported historical facts, dates, names, measurements, attributions of patrons and makers; (2) statements stronger than evidence; contradictions between lessons; (3) unfair or sectarian framing of the Safavids, Ottomans or Mughals; any modern political reference; (4) Qur'an verses misused; (5) age-fit and safeguarding; (6) wrong answer keys, keys the stimulus does not settle, two defensible answers, unhelpful feedback, giveaway hints or options, repetition, gaps. For each finding give: an ID (C-H01, C-M01, C-L01); severity (critical, high, medium, low); location with record id and quoted words; evidence, saying when you are unsure; and a proposed fix. Do not approve the course. Start with a table of counts by severity, then state how many of the 309 pages you read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g10/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over the whole PDF (it said 309 of 309 pages), then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course or verify every underlying book, inscription or measurement",
+      "findings": {
+        "critical": 0,
+        "high": 5,
+        "medium": 54,
+        "low": 12
+      },
+      "decisions": {
+        "fixed": 55,
+        "rejected": 4,
+        "deferred-low": 12
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/ih-g10/gemini-review-2026-12-16.md",
+      "passes": "The course in three PDF parts in one chat (97, 101 and 115 pages, 313 in all); it said it read all. Then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 3,
+        "medium": 11,
+        "low": 15
+      },
+      "decisions": {
+        "fixed": 13,
+        "rejected": 1,
+        "deferred-low": 15
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "C-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g10.u7.l25, pp. 218–221; ih-g10.u7 check A, p. 243; ih-g10.u7 check B, p. 247; ih-g10.u7 summary, pp. 251–252.",
+      "summary": "False balance concerning the devshirme",
+      "decision": "fixed",
+      "change": "The devshirme is now stated as documented history from TDV, with a safety note; the tasks that taught it was unsettled are removed."
+    },
+    {
+      "id": "C-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g10.u2.l7, pp. 53–56; timeline in ih-g10.u2 and ih-g10.u2.l5; ih-g10.u2 investigation, p. 63; ih-g10.u2 summary, p. 73.",
+      "summary": "Incorrect reign dates for Shah Jahan",
+      "decision": "fixed",
+      "change": "Shah Jahan's reign is 1628 to 1658 throughout. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g10.u2, p. 42; ih-g10.u2.l7, p. 53; ih-g10.u2 investigation, p. 63; ih-g10 refreshers, pp. 289–290.",
+      "summary": "Mughal chronology conceals the Sur interruption",
+      "decision": "fixed",
+      "change": "The timeline and lessons now show the Sur interruption of 1540 to 1555."
+    },
+    {
+      "id": "C-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g10.u2.l6, p. 49; ih-g10.u2 investigation, p. 63; ih-g10 refreshers, pp. 289–290.",
+      "summary": "Contradictory and oversimplified Safavid ending",
+      "decision": "fixed",
+      "change": "Isfahan's fall in 1722 and nominal claimants to 1736 are stated consistently."
+    },
+    {
+      "id": "C-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "ih-g10.u6.l22, pp. 188, 191; ih-g10.u6 summary, p. 215.",
+      "summary": "Incorrect or disputed attribution of the Selimiye arasta",
+      "decision": "fixed",
+      "change": "Sinan is no longer named as the builder of the covered market."
+    },
+    {
+      "id": "C-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source registers, pp. 298–299; course-wide",
+      "summary": "Claims are not traceable to a page of the underlying works",
+      "decision": "rejected",
+      "reason": "The register names the works each museum record rests on and lessons name the record; page-level checking is a historian's task."
+    },
+    {
+      "id": "C-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u2.l6, pp. 49, 51; ih-g10.u2 summary, p. 72",
+      "summary": "On the words “A leader of the community in the line that followed Prophet Muhammad.”",
+      "decision": "fixed",
+      "change": "The Imam definition now follows the TDV article on Imamiyya."
+    },
+    {
+      "id": "C-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u2.l6, p. 49",
+      "summary": "On the words “Isma’il declared Twelver Shi’i Islam the official religion of his state.”",
+      "decision": "fixed",
+      "change": "The lesson says the state followed a rapid policy and that not everyone changed at once."
+    },
+    {
+      "id": "C-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u2.l6, pp. 49–51; ih-g10.u2 investigation, p. 63",
+      "summary": "On the words “Sought worldly power”; “the Ottomans are linked in the record with Sunni scholars.”",
+      "decision": "fixed",
+      "change": "Neutral wording is used for both dynasties. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u2.l6, pp. 49–51; ih-g10.u4.l13, p. 110",
+      "summary": "On the words “In 1598, Shah Abbas I moved the capital to Isfahan.”",
+      "decision": "fixed",
+      "change": "The move is now about 1597 to 1598. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u7.l25, p. 218; ih-g10.u7 check A, p. 243",
+      "summary": "On the words “Of Christian Greek origin.”",
+      "decision": "fixed",
+      "change": "Only the Christian background is kept. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l12, p. 91",
+      "summary": "On the words “Whose last remains were pulled down for it.”",
+      "decision": "fixed",
+      "change": "The claim about the Hippodrome is removed. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l12, p. 91",
+      "summary": "On the words “The mosque was begun when Evliya was six years old.”",
+      "decision": "fixed",
+      "change": "The anecdote about Evliya's age is removed. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l12, pp. 91–94; ih-g10.u3 check B; ih-g10.u3 summary",
+      "summary": "On the words “Completed in 1616.”",
+      "decision": "fixed",
+      "change": "1616 is given as the record's completion date. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l10, p. 82",
+      "summary": "On the words “Apparently only a reigning sultan could build more than one.”",
+      "decision": "fixed",
+      "change": "The claim about minarets is softened. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l9, pp. 76–77; ih-g10.u6.l24, p. 198",
+      "summary": "On the words “The largest and most select school.”",
+      "decision": "fixed",
+      "change": "The judgement is attributed to Freely. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u3.l9, pp. 76–79; ih-g10.u6.l24, pp. 198–201",
+      "summary": "On the words “Training officials”; “the family’s private quarters.”",
+      "decision": "fixed",
+      "change": "Service through the levy is added, with a safety note. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5.l17, pp. 147–150; ih-g10.u7.l27, pp. 229–232",
+      "summary": "On the words “Writers differ on which widow.”",
+      "decision": "fixed",
+      "change": "The two women and what each writer claims are now set out. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5.l17, pp. 147–148; ih-g10.u5 investigation, pp. 167–168",
+      "summary": "On the words “About 1558, around 1560, 1565 and 1568 to 1569.”",
+      "decision": "fixed",
+      "change": "Each date is tied to its event. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u1.l3, p. 20; ih-g10.u5.l17, p. 147",
+      "summary": "On the words “The building is square, 47.5 metres on a side.”",
+      "decision": "fixed",
+      "change": "The square outline is qualified. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u1.l4, pp. 26–29; ih-g10.u5.l20, pp. 163–166; ih-g10 exhibition, p. 293; ih-g10 podcast, p. 295",
+      "summary": "On the words “Main tomb completed 1638 to 1639”; “whole complex finished in 1643.”",
+      "decision": "fixed",
+      "change": "Dates are reported as each source's statement. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5.l20, p. 163; ih-g10.u7 investigation, pp. 239–240",
+      "summary": "On the words “Ustad Ahmad Lahori is reported to have been connected with it.”",
+      "decision": "fixed",
+      "change": "Lahori is now said to be widely described as the architect, identity not definitely known."
+    },
+    {
+      "id": "C-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u4, p. 108; ih-g10.u4.l13, pp. 110–114; ih-g10.u4 investigation, pp. 131–133; ih-g10.u4 check B, p. 140",
+      "summary": "On the words “Side not given here.”",
+      "decision": "fixed",
+      "change": "The mosque was removed from the diagram where the records did not place it; it is placed in the second round."
+    },
+    {
+      "id": "C-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u4.l13, p. 110; ih-g10.u4 summary, pp. 142–143",
+      "summary": "On the words “510 metres long and 165 metres wide.”",
+      "decision": "fixed",
+      "change": "Sizes are given as about, with both records' figures. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u4.l16, pp. 126–130; ih-g10.u4 summary, p. 143",
+      "summary": "On the words “Its only source is Wikidata”; “The records used here name no architect.”",
+      "decision": "fixed",
+      "change": "The gaps are now described as the records being short. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u4.l15, pp. 121–123; ih-g10.u4 check A, p. 136",
+      "summary": "On the words “The record gives this year directly, without a word of doubt.”",
+      "decision": "fixed",
+      "change": "The qualification 'probably' is restored. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5.l18, pp. 153–156",
+      "summary": "On the words “The site may have been unhealthy, or the water supply may not have been enough.”",
+      "decision": "fixed",
+      "change": "Only Brookes's reasons are given and said to be his. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5.l19, p. 158",
+      "summary": "On the words “Put up white marble ones”; inclusion of “the Diwan-i Amm”.",
+      "decision": "fixed",
+      "change": "The lesson no longer says all the new buildings were marble."
+    },
+    {
+      "id": "C-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u6.l21, pp. 183–186; ih-g10.u6 summary; ih-g10 refreshers",
+      "summary": "On the words “Property set aside for good, so that what it earns goes to named people or purposes.”",
+      "decision": "fixed",
+      "change": "Direct-use endowments are included. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u6.l21, pp. 183–185; ih-g10.u6 summary, pp. 214–215",
+      "summary": "On the words “The property is kept and not sold”; “The earning property comes first.”",
+      "decision": "fixed",
+      "change": "The fictional case is said to assume a particular deed. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10 adults' guide, p. 7; ih-g10.u6, p. 181; ih-g10.u6 summary, p. 214",
+      "summary": "On the words “A building does not earn its own repairs”; “No yield, no payment.”",
+      "decision": "fixed",
+      "change": "Now 'a building needs a source of resources'. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u6 check B, pp. 212–213",
+      "summary": "On the words “The mill stops working”; “The bridge’s upkeep loses its income.”",
+      "decision": "fixed",
+      "change": "The stimulus says the mill's rent stops. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u6.l21, p. 185",
+      "summary": "On the words “The bakery oven breaks. What should the manager do first?”",
+      "decision": "fixed",
+      "change": "The oven is said to be endowed and the manager's duty. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u7.l27, pp. 229–232",
+      "summary": "On the words “This lesson does not count it as proof that she was the patron”; “Choose Nur Jahan, Mihrimah or Nurbanu.”",
+      "decision": "fixed",
+      "change": "Both are said to be 'built for' only, as the records report."
+    },
+    {
+      "id": "C-M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u7.l28, pp. 234–237; ih-g10.u7 investigation, pp. 239–240",
+      "summary": "On the words “The marks are traces of craftsmen’s work that have yet to be studied.”",
+      "decision": "fixed",
+      "change": "The article is said to have reported the marks unstudied when written."
+    },
+    {
+      "id": "C-M31",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u7 investigation, pp. 239–240",
+      "summary": "On the words “Connected with the design.”",
+      "decision": "fixed",
+      "change": "Categories and model answer rewritten. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M32",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5 investigation, pp. 167–168",
+      "summary": "On the words “The cards agree”; “Card D says red sandstone with marble, and no card disagrees.”",
+      "decision": "fixed",
+      "change": "Unit 5 now separates competing accounts from silence. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M33",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u5 investigation, p. 168",
+      "summary": "On the words “Start: between about 1558 and 1569 (disputed).”",
+      "decision": "fixed",
+      "change": "The model answer is rewritten with attribution. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M34",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u1.l3, pp. 21–22",
+      "summary": "On the words “The basin stands in the middle of the hall.”",
+      "decision": "fixed",
+      "change": "The basin's position is stated. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C-M35",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10.u8.l30, pp. 260–263; ih-g10.u8 summary, p. 286",
+      "summary": "On the words “An observation reports what is there, or what a source says is there.”",
+      "decision": "fixed",
+      "change": "Direct observation, reported observation and interpretation are now separated."
+    },
+    {
+      "id": "C-M36",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "The final exhibition's “Strong” model does not meet its own requirements",
+      "summary": "On the words Location: ih-g10 exhibition, pp. 292–293.",
+      "decision": "fixed",
+      "change": "The strong model now names patrons, works, dates and a revised claim."
+    },
+    {
+      "id": "C-M37",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Insufficient historical challenge for Grade 10",
+      "summary": "On the words Location: Course-wide, especially ih-g10.u1.l1, ih-g10.u6.l23, ih-g10.u8.l32 and the unit checks.",
+      "decision": "fixed",
+      "change": "Source comparisons are added to the exhibition, the unit 8 project and two checks; absurd options replaced."
+    },
+    {
+      "id": "C-M38",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Safeguarding instructions need clearer boundaries",
+      "summary": "On the words Location: ih-g10.u7.l25, p. 219; recurring Qur'an recitation instructions, beginning on p. 15; ih-g10 adults' guide, p. 6.",
+      "decision": "fixed",
+      "change": "'You may skip it' is added; the recitation note shared by all courses is left unchanged."
+    },
+    {
+      "id": "C-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10, p. 3 — “16 hours 45 minutes.”",
+      "summary": "The estimate excludes the optional eight minutes of refreshers and the second check form if completed. Distinguish core and optional study time.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u2.l6, p. 50 — “1301, then the 1400s.”",
+      "summary": "The same lesson correctly defines the fifteenth century as 1401–1500. Use consistent century notation.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u1 investigation, p. 30 — “A clue states this / This is a guess.”",
+      "summary": "These categories overlap: the later writer explicitly states the proposed motive, even though it is an unsupported inference. Use “Directly reported fact” and “Unsupported interpretation”.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u1.l2, p. 17 — “It still shows what was said to a visitor.”",
+      "summary": "The account establishes that the visitor reported the guard's words, not conclusively that the guard spoke them. Preserve the distinction.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10 refreshers, p. 288 — “Which of these was written on the building by those who made it?”",
+      "summary": "An inscription might have been added later by someone unrelated to its original construction. Ask which source is physically inscribed on the building.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u3.l9, pp. 76, 79; ih-g10.u5.l17, p. 147 — “Orders a building and pays for it.”",
+      "summary": "Other definitions correctly use “or”. A patron need not personally perform both functions. Standardise the definitions.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u1.l3, p. 21 — “A measurement someone took.”",
+      "summary": "A number on a drawing may instead be a proposed or designed dimension. Say that a dimension can show the intended or recorded size, depending on the plan.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u2.l8, p. 60 — “‘Greedy’ and ‘seized’ blame one side.”",
+      "summary": "Seized and fled can describe documented events neutrally. Explain that their appropriateness depends on evidence and context, unlike explicitly evaluative words such as greedy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L09",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u2.l7, p. 55 — “There were five years between the two reigns.”",
+      "summary": "Subtracting calendar years gives a five-year difference, but exact elapsed time depends on dates within those years. Say “The stated years differ by five.”",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L10",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u5.l18, p. 153 — “An hour’s journey from Agra.”",
+      "summary": "Travel time depends on transport and circumstances; it is inappropriate as a stable historical geographical measurement. Use “near Agra” or a verified approximate distance.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L11",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10.u7.l28, p. 237 — “Unmarked stones had makers too.”",
+      "summary": "The invented stimulus does not establish the presence of unmarked stones. Use “Other stones may have been unmarked.”",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L12",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "ih-g10 exhibition, p. 292 — “The Süleymaniye in IstanbulWho was it for”; recurring “Without a screen: Without a screen.”",
+      "summary": "Missing separators and duplicated labels reduce readability. Correct the formatting and check the learner-facing website and print version.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C2-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "the Safavid restoration of 1729 is omitted",
+      "decision": "fixed",
+      "change": "Added that Nadir recovered Isfahan in 1729 for Tahmasp II before deposing him."
+    },
+    {
+      "id": "C2-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Twelver doctrine needs divine appointment",
+      "decision": "fixed",
+      "change": "Now designation held to be by God's command; protected from sin, not a prophet."
+    },
+    {
+      "id": "C2-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "State policy and conversion are run together",
+      "decision": "fixed",
+      "change": "The lesson separates the state's policy from changes in people's religion, with no further coercion claim."
+    },
+    {
+      "id": "C2-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Compulsion and conversion in the levy are understated",
+      "decision": "fixed",
+      "change": "Now compulsory, mainly Christian, converted and serving the sultan, with the safety note kept."
+    },
+    {
+      "id": "C2-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Supervising and commissioning are treated as rival claims",
+      "decision": "fixed",
+      "change": "The two claims are now said not to conflict. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C2-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Taj Mahal chronology is incomplete",
+      "decision": "fixed",
+      "change": "The exhibition now adds work to at least 1647 and the 1654 report."
+    },
+    {
+      "id": "C2-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "The Lutfallah mosque is left unplaced",
+      "decision": "fixed",
+      "change": "Archnet was read: east side, built 1617-18, named 1622. Its page names no architect, so none is added."
+    },
+    {
+      "id": "C2-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Ali Qapu dating uncertainty is from the original article",
+      "decision": "fixed",
+      "change": "Encyclopaedia Iranica was read and is cited for the likely date."
+    },
+    {
+      "id": "C2-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Fatehpur Sikri lacks political reasons",
+      "decision": "rejected",
+      "reason": "No museum record and no source opened by this course gives political or military reasons; the lesson says these are only Brookes's."
+    },
+    {
+      "id": "C2-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Agra Fort materials are misleading",
+      "decision": "fixed",
+      "change": "No material is assigned to the listed buildings as a group. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C2-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "The bakery oven case is underspecified",
+      "decision": "fixed",
+      "change": "The deed now covers the oven and the rent. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C2-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Women patrons are under-represented",
+      "decision": "rejected",
+      "reason": "The endowment deeds the reviewer points to were not opened; the lesson keeps to what the records report."
+    },
+    {
+      "id": "C2-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "An older mason-mark statement survives",
+      "decision": "fixed",
+      "change": "Both places now date the observation to the article. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "C2-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Agreement categories only partly corrected",
+      "decision": "fixed",
+      "change": "Lesson 17 now uses the same three categories as the unit 5 investigation."
+    },
+    {
+      "id": "C2-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Selimiye market attribution removed rather than investigated",
+      "decision": "rejected",
+      "reason": "The article proposing a two-stage attribution was not opened; the lesson names no architect for the market."
+    },
+    {
+      "id": "C2-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "ih-g10, changed text",
+      "summary": "Grade 10 challenge and Safavid financing",
+      "decision": "fixed",
+      "change": "A comparison task weighing documented upkeep income is added; no new Safavid financing source was opened."
+    },
+    {
+      "id": "G-H01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g10.u2.l6",
+      "summary": "Imam doctrine sourced only from Sunni writers",
+      "decision": "fixed",
+      "change": "The Imam definition now follows the TDV article on Imamiyya."
+    },
+    {
+      "id": "G-H02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g10.u1.l1",
+      "summary": "The covered market's attribution needs checking",
+      "decision": "fixed",
+      "change": "Sinan is no longer named as the builder of the covered market."
+    },
+    {
+      "id": "G-H03",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "ih-g10.u3.l10",
+      "summary": "Two different counts of the complex's parts",
+      "decision": "fixed",
+      "change": "The lesson now says why the two counts differ. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "G-M01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u2.l7",
+      "summary": "'He built' against the course's own patron rule",
+      "decision": "fixed",
+      "change": "Now says Shah Jahan commissioned it. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "G-M02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u2.l7",
+      "summary": "Reign dates without the usual alternative",
+      "decision": "fixed",
+      "change": "Shah Jahan's reign is 1628 to 1658 throughout. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "G-M03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Units 1 to 3 checks",
+      "summary": "The same verse is used in many checks",
+      "decision": "fixed",
+      "change": "Unit 2 and 3 form A checks now use 49:6 instead. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "G-M04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Several checks",
+      "summary": "Absurd options give answers away",
+      "decision": "fixed",
+      "change": "Three absurd options are replaced with plausible ones. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "G-M05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u3.l11",
+      "summary": "Primary source of a judgement not named",
+      "decision": "rejected",
+      "reason": "The primary source Gemini names was not seen by this course; the judgement stays attributed to Freely."
+    },
+    {
+      "id": "IH10-M01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u4.l13",
+      "summary": "Lutfallah placement leaves a right fact marked unsupported",
+      "decision": "fixed",
+      "change": "The mosque was removed from the diagram where the records did not place it; it is placed in the second round. It is now drawn on the east from Archnet."
+    },
+    {
+      "id": "IH10-M02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u5.l17",
+      "summary": "The two widows are not told apart",
+      "decision": "fixed",
+      "change": "The two women and what each writer claims are now set out. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "IH10-M03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u6.l21",
+      "summary": "Endowments of movables are omitted",
+      "decision": "fixed",
+      "change": "One sentence from the museum's endowment record adds that forms differ, including money."
+    },
+    {
+      "id": "IH10-M04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u7.l25",
+      "summary": "False balance on the levy",
+      "decision": "fixed",
+      "change": "The devshirme is now stated as documented history from TDV, with a safety note; the tasks that taught it was unsettled are removed."
+    },
+    {
+      "id": "IH10-M05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u7.l27",
+      "summary": "The two widows are not told apart in lesson 27",
+      "decision": "fixed",
+      "change": "The two women and what each writer claims are now set out. Changed wherever the same statement occurs."
+    },
+    {
+      "id": "IH10-M06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "ih-g10.u8.l30",
+      "summary": "madrasa and medrese are not linked",
+      "decision": "fixed",
+      "change": "Lesson 23 now says medrese is the Turkish spelling of madrasa."
+    },
+    {
+      "id": "IH10-L01",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L02",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L10",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IH10-L11",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "see the findings file",
+      "summary": "Low finding on presentation, variety or the review copy",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L01",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Contents and lessons",
+      "summary": "Contents numbering in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L02",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "ih-g10.u3",
+      "summary": "Spelling of Hurrem",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "ih-g10.u1 summary",
+      "summary": "A stray formatting mark in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Investigations",
+      "summary": "Tasks read as younger than Grade 10",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

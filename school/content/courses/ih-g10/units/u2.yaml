@@ -14,7 +14,7 @@ repair: Give each state its own row, start, capital and sources. Join rows only 
 summary_points:
 - The Ottoman state arose around 1299 and took Constantinople in 1453.
 - The Safavid state began in 1501 and made Twelver Shi'i Islam its official religion.
-- Babur's victory at Panipat in 1526 began Mughal rule; Akbar and Shah Jahan came later.
+- Babur's victory at Panipat in 1526 began Mughal rule, which was broken in Delhi from about 1540 to 1555; Akbar and Shah Jahan came later.
 - A neutral account of Chaldiran names who, when and what happened, and whose judgement any judgement is.
 key_visual: ih-g10-u2-three-rows
 handout:
@@ -65,7 +65,7 @@ investigation:
     minutes: 15
     blocks:
     - type: text
-      text: 'Draw a scale from 1250 to 1750. Make three rows. Ottoman: around 1299 begins; 1453 Constantinople; 1516 and 1517 Syria and Egypt; rule continues past 1750. Safavid: 1501 Tabriz; 1598 capital to Isfahan; 1722 end of sovereign rule. Mughal: 1526 Panipat; 1556 Akbar; 1627 Shah Jahan; rule continues past 1750. Draw a dashed line at 1514 joining the Ottoman and Safavid rows.'
+      text: 'Draw a scale from 1250 to 1750. Make three rows. Ottoman: around 1299 begins; 1453 Constantinople; 1516 and 1517 Syria and Egypt; rule continues past 1750. Safavid: 1501 Tabriz; about 1598 capital to Isfahan; 1722 the government at Isfahan falls (the city is recovered in 1729, and Safavid rulers continue, in name, until 1736). Mughal: 1526 Panipat; a gap from 1540 to 1555, when the Surs ruled Delhi; 1556 Akbar; 1628 Shah Jahan; rule continues past 1750. Draw a dashed line at 1514 joining the Ottoman and Safavid rows.'
     - type: selfcheck
       id: rows
       prompt: Check your timeline.
@@ -80,7 +80,7 @@ investigation:
     - type: teachback
       id: overlap
       prompt: 'Write three sentences: one about a time when all three states existed, one about a way they differ, one about something your timeline does not show.'
-      model: From 1526 to 1722 all three states existed. The Safavid state made Twelver Shi'i Islam its official religion, while the Ottomans are linked in the record with Sunni scholars. The timeline does not show how large each state was or how people lived.
+      model: All three ruled at the same time from 1526 to 1540 and again from 1555 to 1722, counting the Safavid state until its government at Isfahan fell in 1722 (rulers continued in name until 1736) and leaving out the years when the Surs ruled Delhi. The Safavid state made Twelver Shi'i Islam its official religion, while the Ottoman dynasty supported Sunni scholars. The timeline does not show how large each state was or how people lived.
       criteria:
       - The years of overlap are correct.
       - The difference is stated without ranking the states.
@@ -113,7 +113,7 @@ checks:
         feedback: Tabriz is the city Isma'il entered in 1501.
       - id: isf
         text: Isfahan
-        feedback: Isfahan became a Safavid capital in 1598.
+        feedback: Isfahan became a Safavid capital about 1597 to 1598.
       unsure: Think about which state each city belongs to in these lessons.
       hint: Which city became Mehmed's capital?
     - id: ih-g10.u2.ca.2
@@ -138,23 +138,23 @@ checks:
     - id: ih-g10.u2.ca.3
       goal: ih-g10.u2.o4
       kind: source
-      show: q:17:36
-      rationale: 'Source use: the habit of claiming only what is known, applied to an account of a battle.'
+      show: q:49:6
+      rationale: 'Source use: the course''s habit of checking news before passing it on, applied to two statements about Chaldiran (lesson 8).'
       type: choice
-      prompt: Read the verse. You want to say how Isma'il felt after Chaldiran, but your notes hold nothing on it. What fits the habit drawn from this verse?
+      prompt: This course borrows from the verse shown a habit of checking news before passing it on. A message says the Ottomans stayed in Tabriz all winter after Chaldiran. The account in your notes says they left after eight days. What fits?
       options:
-      - id: leave
-        text: Leave it out, or find a source that reports it.
+      - id: check
+        text: Check the message, and meanwhile report what your named source says.
         correct: true
-        feedback: Yes. State what you know, and check before adding more.
-      - id: imagine
-        text: Describe the feeling vividly to make the account lively.
-        feedback: That states as known something you have no knowledge of.
-      - id: assume
-        text: Assume he was angry, as most people would be.
-        feedback: An assumption about another person is not knowledge of what happened.
-      unsure: Do your notes give you this knowledge?
-      hint: Separate what you know from what you imagine.
+        feedback: Yes. You know where one statement comes from and not yet the other.
+      - id: newer
+        text: Take the message, since a newer account corrects an older one.
+        feedback: Being heard later does not show that it is better founded.
+      - id: between
+        text: Write that they stayed some weeks, which lies between the two.
+        feedback: No source says that. Splitting the difference invents a third account.
+      unsure: Which of the two statements can you trace to a source?
+      hint: Ask where each one comes from before choosing.
     - id: ih-g10.u2.ca.4
       goal: ih-g10.u2.o3
       kind: apply
@@ -171,7 +171,7 @@ checks:
         feedback: It was built by Shah Jahan, who came later.
       - id: shah
         text: The start of Shah Jahan's reign.
-        feedback: That was 1627, after 1556.
+        feedback: That was 1628, after 1556.
       unsure: Which of these carries an earlier year?
       hint: Recall each year and compare with 1556.
     - id: ih-g10.u2.ca.5
@@ -294,7 +294,4 @@ checks:
       unsure: Who ruled the city when the square was laid out?
       hint: Think about the lesson on the Safavids.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

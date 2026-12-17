@@ -9,9 +9,9 @@ outcome:
   can: explain how the yield of an endowment can pay for the upkeep of a building
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
-  - { id: waqf, term: waqf, plain: "property set aside for good, so that what it earns goes to named people or purposes" }
+  - { id: waqf, term: waqf, plain: "property set aside for good, so that it, or what it earns, serves named people or purposes" }
   - { id: yield, term: yield, plain: "what a property earns, such as rent or crops" }
   - { id: upkeep, term: upkeep, plain: "the cost of keeping something repaired and running" }
 sources: ["w:museum-records"]
@@ -47,12 +47,12 @@ steps:
         term: upkeep
       - type: text
         text: |
-          In Islamic law, a waqf is the act of founding a charitable trust, and also the trust itself. The Encyclopaedia of Islam, as the museum reports it, describes it like this. A person, meaning it as a good deed, declares that part of their property may no longer be sold or given away. They name people or public services that receive what it earns.
+          In Islamic law, a waqf is the act of founding a charitable trust, and also the trust itself. The Encyclopaedia of Islam, as the museum reports it, describes it like this. A person, meaning it as a good deed, declares that part of their property may no longer be sold or given away. They name people or public services that benefit from it.
 
-          So the property itself stays, and its yield is spent. For mosques and public services, the article describes two kinds. One is the building itself given as waqf, such as a school or a fountain. The other is property that earns income to maintain and run it.
+          So the property itself stays. For mosques and public services, the article describes two kinds. One is the building itself given as waqf, such as a school or a fountain, which serves people directly. The other is property that earns income to maintain and run it. This lesson follows the second, in a simple case.
       - type: text
         text: |
-          Because a waqf is meant to last, its goods need upkeep. Where they are rented out, the article says, repairs are paid before the beneficiaries. The founder usually names a manager. The manager maintains the property, puts it to use and shares out the income, and a judge supervises. The schools of law differ on several details.
+          Because a waqf is meant to last, its goods need upkeep. Where they are rented out, the article says, repairs are paid before the beneficiaries. The founder usually names a manager. The manager maintains the property, puts it to use and shares out the income, and a judge supervises. The schools of law differ on several details, including when damaged property may be replaced. Most allow some movable things, and some jurists even admit coins.
       - type: example
         title: A worked example
         setup: "A fictional founder gives three shops for a fountain. The rent is 30 coins a year, and repairs to the shops cost 5."
@@ -107,16 +107,16 @@ steps:
             - { id: value, text: "Walls matter more than pupils.", feedback: "The point is that pupils depend on the income." }
             - { id: show, text: "A tidy orchard makes the founder look good.", feedback: "Appearance is not what keeps the income coming." }
         retry:
-          prompt: "Another one. A rented bakery pays for a well. The bakery oven breaks. What should the manager do first?"
+          prompt: "Another one. A rented bakery is endowed property and its rent pays for a well. The oven belongs to the endowed property, and the deed makes the manager repair it from the rent. The oven breaks. What should the manager do first?"
           options:
-            - { id: oven, text: "Repair the oven from the income, so rent can continue.", correct: true, feedback: "Yes. The earning property comes first." }
+            - { id: oven, text: "Repair the oven from the income, so rent can continue.", correct: true, feedback: "Yes. In this deed, keeping the earning property sound comes first." }
             - { id: well, text: "Spend it all on the well and hope the baker stays on.", feedback: "Without an oven the baker may not pay rent." }
             - { id: mine, text: "Keep the rent for himself until someone complains.", feedback: "A manager maintains the property and shares the income as set." }
         unsure: "Where will next year's money come from?"
         hint: "Protect the thing that earns."
 
 recall:
-  - { id: ih-g10.u6.l21.r1, q: "In a waqf, what is kept and what is spent?", a: "The property is kept and not sold; its yield is spent on the named people or purposes." }
+  - { id: ih-g10.u6.l21.r1, q: "In a waqf, what is kept and what is spent?", a: "In the lesson's case, rented property is kept and its yield is spent on the named purposes. A building given as waqf can also serve people directly." }
   - { id: ih-g10.u6.l21.r2, q: "What does a waqf manager do?", a: "Maintains the property, puts it to use and shares out the income, under a judge's supervision." }
 
 paper:

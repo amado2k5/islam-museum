@@ -163,3 +163,5 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - 16 Dec, two-digit grades: nothing more is needed for `g10`, `g11` or `g12` than amado2k5/islam-museum#11670 (decision
   D29 gives the band; routes, checker and fixtures already take any grade number). The Grade 11 and 12 sessions can
   write with `main` as it is.
+- Islamic History 10 (`ih-g10`): **released in the repository** on its AI review; `reviews/ih-g10/`,
+  `docs/evidence/2026-12-16/checks-ih-g10.md`. Next: Qur'an (`qr-g10`).

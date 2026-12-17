@@ -16,11 +16,10 @@ likely_error: Thinking that the person a building is named for, or built for, is
 repair: Ask for the verb. Did this person order it, pay for it, plan it, letter it or receive it? Each needs its
   own evidence, and many who worked have no name in the record.
 summary_points:
-- The record says Sinan was taken in the devshirme levy and became chief court architect; the levy itself is disputed
-  by writers.
+- Sinan was taken in the devshirme, a generally compulsory levy, mainly of Christian boys, who were converted to Islam and served the sultan, and became chief court architect.
 - An inscription can name a planner or an engineer. That is not the same as naming who wrote the letters.
-- Built by and built for are different claims. Accounts can differ on which widow of Humayun built his tomb.
-- Mason marks are traces of craftsmen's work. In the record used here they still await study and give no names.
+- Built by and built for are different claims. One writer can say a widow of Humayun supervised his tomb and another that a different widow built it; these need not conflict.
+- Mason marks are traces of craftsmen's work. The article used here reported that they awaited systematic study when it was written, and it gives no names from them.
 key_visual: ih-g10-u7-credit-board
 handout:
   title: A credits sheet
@@ -41,9 +40,7 @@ investigation:
     blocks:
     - type: text
       text: 'From the museum''s record of the Taj Mahal: Shah Jahan built it for Mumtaz Mahal. The identity of the
-        architect is not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named in connection
-        with the work. Amanat Khan designed the Qur''anic inscriptions. Craftsmen left many mason marks that await
-        study.'
+        architect is not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named in connection with the work. The museum''s record of Lahori says he is widely described as the architect, but that the identity is not definitely known. Amanat Khan designed the Qur''anic inscriptions. Craftsmen left many mason marks; the article reported that the mason marks awaited systematic study when it was written.'
     - type: sort
       id: roles
       evidence: guided
@@ -52,7 +49,7 @@ investigation:
       - id: patron
         label: Caused it
       - id: connected
-        label: Connected with the design
+        label: Connected with the work; precise role to be checked
       - id: letters
         label: Designed the writing
       - id: trace
@@ -65,7 +62,7 @@ investigation:
       - id: lahori
         text: Ustad Ahmad Lahori
         category: connected
-        feedback: He is reported to have been connected with the work. That is weaker than saying he was the architect.
+        feedback: He is reported to have been connected with the work, and many describe him as the architect. These pages do not settle his exact role.
       - id: ak
         text: Amanat Khan
         category: letters
@@ -90,9 +87,8 @@ investigation:
     - type: teachback
       id: page
       prompt: 'Write your credits page: a line for each role, with its source, and a closing note about who is missing.'
-      model: 'Caused it: Shah Jahan, for Mumtaz Mahal (Encyclopaedia of Islam, in the museum''s record). Design:
-        identity of the architect not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named
-        in connection. Inscriptions: Amanat Khan. Also: many craftsmen, who left mason marks still to be studied;
+      model: 'Caused it: Shah Jahan, for Mumtaz Mahal (Encyclopaedia of Islam, in the museum''s record). Work, precise roles to be checked: identity of the architect not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named
+        in connection. Inscriptions: Amanat Khan. Also: many craftsmen, who left mason marks (the article reported that the mason marks awaited systematic study when it was written);
         their names are not given here.'
       criteria:
       - Each name has a job that the source gives.
@@ -165,13 +161,13 @@ checks:
       - id: levy
         text: He was taken in a levy and later became chief court architect.
         correct: true
-        feedback: Yes. The record gives both, and the levy itself is a matter historians dispute.
+        feedback: Yes. The record gives both.
       - id: school
         text: He was trained at a court school and then became chief architect.
         feedback: The record does not mention a school. It speaks of campaigns, military works and mosques.
       - id: born
         text: He was born to a family of court architects and took over their office.
-        feedback: Nothing in the record says so. It says he was of Christian Greek origin and was taken in the levy.
+        feedback: Nothing in the record says so. It says he was of Christian background and was taken in the levy.
       unsure: Think about how the record says he came into the sultan's service.
       hint: Ask what the record says happened to him before he held the office.
     - id: ih-g10.u7.ca.2
@@ -261,22 +257,22 @@ checks:
     - id: ih-g10.u7.cb.1
       goal: ih-g10.u7.o1
       kind: recall
-      rationale: Recall of the disputed levy, from lesson 25.
+      rationale: Recall of what the devshirme was, from lesson 25.
       type: choice
-      prompt: What does the course say about the devshirme levy?
+      prompt: What was the devshirme?
       options:
-      - id: disp
-        text: Writers disagree about it, and the museum gives no ruling.
+      - id: levy
+        text: A generally compulsory levy, mainly of Christian boys, who were converted to Islam and served the sultan.
         correct: true
-        feedback: Yes. One writer rejects the accounts; others describe a levy.
-      - id: agreed
-        text: All writers accept it and agree on how it worked.
-        feedback: The museum's record reports a writer who rejects the accounts.
-      - id: 'false'
-        text: The museum has shown that it never happened at all.
-        feedback: The museum does not rule. It reports the disagreement.
-      unsure: Was one view declared the winner?
-      hint: Ask whether the course reports one account or more than one.
+        feedback: Yes. Officials gathered the boys, and they were brought up as Muslims.
+      - id: school
+        text: A court school that families chose for their sons' training.
+        feedback: The boys were gathered in a levy by officials. It was not a school that families chose.
+      - id: tax
+        text: A yearly payment in coins made by each Christian household.
+        feedback: The levy took boys, not coins.
+      unsure: What was taken, and who did the taking?
+      hint: Think about how Sinan came into the sultan's service.
     - id: ih-g10.u7.cb.2
       goal: ih-g10.u7.o2
       kind: meaning
@@ -374,7 +370,4 @@ checks:
         feedback: The town built the stage, even though no single builder is named.
       hint: Which verb goes with each name?
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

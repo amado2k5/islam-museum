@@ -9,9 +9,9 @@ lessons: [ih-g10.u5.l17, ih-g10.u5.l18, ih-g10.u5.l19, ih-g10.u5.l20]
 likely_error: "Thinking every famous building has one patron and one date that all sources agree on."
 repair: "Keep each date with what it describes and who says it. Where writers differ, show both; where a source is silent, say so."
 summary_points:
-  - "Humayun's tomb was commissioned by his widow; writers differ on which widow and on the dates."
+  - "Humayun's tomb was commissioned by his widow; writers give two widows different roles and differ on the dates."
   - "Akbar moved his capital to Sikri after his son's birth and left it by 1585; the reasons for leaving are only offered."
-  - "Shah Jahan replaced many of Akbar's red buildings at Agra Fort with marble ones; these records name no change by him at Akbar's tomb."
+  - "Shah Jahan replaced many of Akbar's red buildings at Agra Fort with new ones, and white marble buildings are described there; these records name no change by him at Akbar's tomb."
   - "The Taj Mahal's inscriptions and histories give different dates for different stages, and the architect is not fully settled."
 key_visual: ih-g10-u5-mughal-dates
 handout:
@@ -36,10 +36,10 @@ investigation:
           id: cards
           prompt: Open each card and read it slowly.
           clues:
-            - { id: brookes, label: "Card A · Brookes", reveal: "Hamida Banu Begum, a widow of Humayun, supervised the work, begun around 1560 and completed in 1573. Elsewhere in the same book: 1564." }
+            - { id: brookes, label: "Card A · Brookes", reveal: "Hamida Banu Begum, a widow of Humayun and mother of Akbar, supervised the work, begun around 1560 and completed in 1573. Elsewhere in the same book: 1564." }
             - { id: nath, label: "Card B · Nath", reveal: "Haji Begum, Humayun's chief queen, built it, beginning about 1558. Nath dates it about 1558 to 1570." }
             - { id: eoi, label: "Card C · Encyclopaedia", reveal: "Humayun's widow commissioned it and employed the Persian architect Ghiyath. Foundations: 1568 to 1569 by one account, 1565 by another." }
-            - { id: plan, label: "Card D · the building", reveal: "A square garden enclosure 340 metres on a side; a double dome; red sandstone with white and coloured marble." }
+            - { id: plan, label: "Card D · the museum record", reveal: "A square garden enclosure 340 metres on a side; a double dome; red sandstone with white and coloured marble." }
             - { id: graves, label: "Card E · the graves", reveal: "Nath says neither of Humayun's tombstones is dated." }
     - id: sort
       title: Shared, disputed or missing
@@ -50,15 +50,15 @@ investigation:
           evidence: guided
           prompt: Sort each question using only the cards.
           categories:
-            - { id: shared, label: "The cards agree" }
-            - { id: differ, label: "The cards differ" }
-            - { id: none, label: "The cards give nothing" }
+            - { id: shared, label: "Reported, with no competing account" }
+            - { id: differ, label: "Competing accounts" }
+            - { id: none, label: "Not reported" }
           items:
             - { id: s1, text: "Was a widow or queen of Humayun behind the tomb?", category: shared, feedback: "Cards A, B and C all name a woman of his household." }
             - { id: s2, text: "In what year did work begin?", category: differ, feedback: "About 1558, around 1560, 1565 and 1568 to 1569 all appear." }
             - { id: s3, text: "What did the work cost?", category: none, feedback: "No card gives a cost." }
-            - { id: s4, text: "What stone is it built of?", category: shared, feedback: "Card D says red sandstone with marble, and no card disagrees." }
-            - { id: s5, text: "Who exactly was the patron?", category: differ, feedback: "Card A names Hamida Banu Begum and card B names Haji Begum." }
+            - { id: s4, text: "What stone is it built of?", category: shared, feedback: "Only card D gives the stone. No card disputes it, which is not the same as several cards agreeing." }
+            - { id: s5, text: "In what year was the work finished?", category: differ, feedback: "Card A gives 1573 and card B about 1570." }
           hint: "Compare the cards one question at a time."
     - id: write
       title: Write the file
@@ -69,13 +69,13 @@ investigation:
           setup: "An entry for the garden:"
           moves:
             - { label: Claim, text: "The tomb stands in a square garden 340 metres on a side." }
-            - { label: Who says, text: "The Encyclopaedia of Islam, as the museum reports it (card D)." }
+            - { label: Who says, text: "The museum's record (card D), which takes this figure from the Encyclopaedia of Islam." }
             - { label: How sure, text: "Stated, with no disagreement on the cards." }
         - type: teachback
           id: file
           prompt: "Now write four entries: patron, start date, design and one gap. For each, give who says it and how sure you are."
           model: |
-            Patron: a widow or queen of Humayun; Brookes names Hamida Banu Begum, Nath Haji Begum (disputed). Start: between about 1558 and 1569 (disputed). Design: chaharbagh garden, double dome, red sandstone and marble (stated). Gap: the cards give no cost.
+            Patron: a widow of Humayun (encyclopaedia, card C). Brookes says Hamida Banu Begum supervised; Nath says Haji Begum built it (cards A and B; different roles, which need not conflict). Start: Nath, about 1558; Brookes, around 1560; foundations, 1565 or 1568 to 1569 by two accounts in the encyclopaedia (cards A to C; competing). Design: square garden, double dome, red sandstone and marble (card D, the museum record; no competing account). Gap: the cards report no cost.
           criteria:
             - "Each entry names who says it."
             - "Disagreements are shown, not averaged."
@@ -115,7 +115,7 @@ checks:
         type: choice
         prompt: "Who had Humayun's tomb built?"
         options:
-          - { id: widow, text: "His widow; writers differ on which woman.", correct: true, feedback: "Yes. Brookes and Nath name different women." }
+          - { id: widow, text: "His widow; writers link two widows to the work.", correct: true, feedback: "Yes. Brookes says one supervised; Nath says another built it." }
           - { id: self, text: "Humayun himself, before he died.", feedback: "The record says it was built after him, by his widow." }
           - { id: taj, text: "Shah Jahan, for his wife Mumtaz Mahal.", feedback: "That is the Taj Mahal." }
         unsure: "Was the man remembered also the one who ordered the work?"
@@ -235,4 +235,4 @@ checks:
         unsure: "Which date belongs to which part?"
         hint: "Do not fold stages into one year."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }

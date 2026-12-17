@@ -9,7 +9,7 @@ outcome:
   can: trace money from a market to a building, using only the links a source gives
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: bedesten, term: bedesten, plain: "a strong, domed Ottoman market hall for valuable goods" }
   - { id: arasta, term: arasta, plain: "a covered row of shops" }
@@ -49,7 +49,7 @@ steps:
         text: |
           At Edirne, Mehmet I built a bedesten beside the Eski Cami mosque right after finishing the mosque. It has 36 strongrooms under 14 domes, for dealers such as goldsmiths and jewellers. The museum's record, which follows Freely, says it was part of the mosque's waqf: its profits paid for the mosque's upkeep and staff.
 
-          The Selimiye Mosque, also at Edirne, had an arasta. The Encyclopaedia of Islam says Sinan built this covered market, with 73 arches and 124 shops, under Murad III, to provide revenue for the mosque.
+          The Selimiye Mosque, also at Edirne, had an arasta. The museum's record says this covered market, with 73 arches and 124 shops, was built under Murad III to bring income for the mosque. The record also names an architect for it, which this course does not rely on.
       - type: text
         text: |
           Markets could support other buildings too. For the Taj Mahal at Agra, the encyclopaedia says the income of bazaars and caravanserais (lodgings for travellers) in the complex, with that of thirty villages, was assigned by imperial order to the mausoleum's upkeep.
@@ -123,7 +123,7 @@ steps:
 
 recall:
   - { id: ih-g10.u6.l22.r1, q: "What did the profits of the Edirne bedesten pay for?", a: "The upkeep and staff of the Eski Cami mosque, as part of its waqf." }
-  - { id: ih-g10.u6.l22.r2, q: "Why did Sinan build the arasta at Selimiye, according to the Encyclopaedia of Islam?", a: "To provide revenue for the mosque." }
+  - { id: ih-g10.u6.l22.r2, q: "Why was the arasta at Selimiye built, according to the museum's record?", a: "To provide revenue for the mosque." }
 
 paper:
   title: Without a screen

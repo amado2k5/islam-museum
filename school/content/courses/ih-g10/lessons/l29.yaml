@@ -9,7 +9,7 @@ outcome:
   can: choose two works from two of the three worlds and justify the choice with a shared question
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: criterion, term: criterion, plain: "a test you decide on before choosing, so that the choice is not just liking" }
   - { id: shared-question, term: shared question, plain: "one question that you can ask of both works" }

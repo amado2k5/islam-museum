@@ -9,7 +9,7 @@ outcome:
   can: compare what the records say about change at Agra Fort and at Akbar's tomb, without adding changes they do not name
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: fort, term: fort, plain: "a walled, defended place" }
   - { id: demolish, term: demolish, plain: "to pull a building down on purpose" }
@@ -44,7 +44,7 @@ steps:
         term: demolish
       - type: text
         text: |
-          At Agra, Akbar built the fort's great red sandstone wall, twenty metres high, shaped like a bow with its straight side facing the river Yamuna. His palace ran along the top. Shah Jahan pulled down buildings there and put up white marble ones. The Encyclopaedia of Islam names among them the Khass Mahal, the Shish Mahal, the Diwan-i Amm, the Diwan-i Khass and the Moti Masjid, a mosque.
+          At Agra, Akbar built the fort's great red sandstone wall, twenty metres high, shaped like a bow with its straight side facing the river Yamuna. His palace ran along the top. Shah Jahan pulled down buildings there to make room for new ones. The record names these buildings and describes white marble buildings, without assigning a material to each. From the Encyclopaedia of Islam it names among them the Khass Mahal, the Shish Mahal, the Diwan-i Amm, the Diwan-i Khass and the Moti Masjid, a mosque.
 
           The writers do not quite agree on what survived. Brookes says that of Akbar's palace only the Jahangiri Mahal remains. The encyclopaedia says the Akbari and Bangali Mahals survive as well as the Jahangiri Mahal.
       - type: text
@@ -55,8 +55,8 @@ steps:
         setup: "A draft sentence: \"Shah Jahan rebuilt Akbar's tomb in white marble.\""
         moves:
           - { label: Check the source, text: "The records say the tomb is red sandstone inlaid with marble, finished by Akbar's son." }
-          - { label: The fault, text: "The draft carries the marble rebuilding at the fort over to the tomb." }
-          - { label: Better, text: "Shah Jahan rebuilt parts of the fort in marble; these records name no change by him at the tomb." }
+          - { label: The fault, text: "The draft carries the building work at the fort over to the tomb." }
+          - { label: Better, text: "Shah Jahan put up new buildings at the fort, and white marble buildings are described there; these records name no change by him at the tomb." }
       - type: more
         title: Where this comes from
         source: "w:museum-records"
@@ -75,7 +75,7 @@ steps:
           - { id: fort, label: "Agra Fort" }
           - { id: tomb, label: "Akbar's tomb at Sikandra" }
         items:
-          - { id: s1, text: "Shah Jahan pulled down older buildings and raised marble ones.", category: fort, feedback: "This is said about the fort." }
+          - { id: s1, text: "Shah Jahan pulled down older buildings and raised new ones.", category: fort, feedback: "This is said about the fort." }
           - { id: s2, text: "It was finished by Akbar's son.", category: tomb, feedback: "The tomb was begun in Akbar's lifetime and finished by Jahangir." }
           - { id: s3, text: "Its great wall is shaped like a bow.", category: fort, feedback: "This is the wall Akbar built by the river." }
           - { id: s4, text: "It stands in a garden divided into four.", category: tomb, feedback: "This describes the tomb's setting." }
@@ -113,10 +113,10 @@ steps:
         hint: "Treat the two buildings separately."
 
 recall:
-  - { id: ih-g10.u5.l19.r1, q: "What did Shah Jahan change at Agra Fort?", a: "He pulled down many of Akbar's red sandstone buildings and put up white marble ones, such as the Khass Mahal and the Moti Masjid." }
+  - { id: ih-g10.u5.l19.r1, q: "What did Shah Jahan change at Agra Fort?", a: "He pulled down many of Akbar's red sandstone buildings for new ones, such as the Khass Mahal and the Moti Masjid. White marble buildings are described there, without a material for each." }
   - { id: ih-g10.u5.l19.r2, q: "What do the records used here say he changed at Akbar's tomb?", a: "They name no change by him. Akbar began it and his son Jahangir finished it." }
 
 paper:
   title: Without a screen
   text: |
-    Make two boxes: "Fort" and "Tomb". In each, write the stone, who built or finished it, and what changed later. Write "no change named" where the reading names none. Check: the fort has Shah Jahan's marble; the tomb box has no change named.
+    Make two boxes: "Fort" and "Tomb". In each, write the stone, who built or finished it, and what changed later. Write "no change named" where the reading names none. Check: the fort has Shah Jahan's new buildings; the tomb box has no change named.

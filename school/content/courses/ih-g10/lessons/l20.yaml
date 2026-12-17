@@ -9,7 +9,7 @@ outcome:
   can: separate what inscriptions and histories report about the Taj Mahal from what is not settled
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: inscription, term: inscription, plain: "words cut or set into a building" }
   - { id: history, term: history, plain: "here, a written account of events made by a historian of the time" }
@@ -49,7 +49,7 @@ steps:
           Two inscriptions inside the tomb and one on the west portal give the year 1638 to 1639 for finishing the main mausoleum. Histories report the whole complex finished in 1643. Yet an inscription on the main gateway shows that decoration went on until at least 1647. John Brookes gives 1654 as the completion.
       - type: text
         text: |
-          On makers: Amanat Khan al-Shirazi designed the Qur'anic inscriptions. The architect is not fully settled, the encyclopaedia says, because writers of the time stressed the patron. Mir Abd al-Karim and Makramat are named with the work, and Ustad Ahmad Lahori is reported to have been connected with it. Craftsmen left many mason marks that have not yet been studied in an orderly way.
+          On makers: Amanat Khan al-Shirazi designed the Qur'anic inscriptions. The architect is not fully settled, the encyclopaedia says, because writers of the time stressed the patron. Mir Abd al-Karim and Makramat are named with the work, and Ustad Ahmad Lahori is reported to have been connected with it. The museum's record of Lahori says he is widely described as the architect, but that the identity is not definitely known. Craftsmen left many mason marks. The article reported that the mason marks awaited systematic study when it was written.
       - type: source
         ref: "q:17:36"
         teach_heading: A habit for this course

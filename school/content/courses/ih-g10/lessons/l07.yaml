@@ -9,10 +9,7 @@ outcome:
   can: place Babur, Akbar and Shah Jahan in order with their dates
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
 - id: reign
   term: reign
@@ -25,6 +22,7 @@ terms:
   plain: a period of a hundred years; the sixteenth century is 1501 to 1600
 sources:
 - w:museum-records
+- w:tdv-sah-cihan
 steps:
 - id: open
   title: Which came first?
@@ -54,7 +52,7 @@ steps:
   minutes: 9
   blocks:
   - type: text
-    text: The museum uses the name Mughal for a dynasty that began with Babur and ruled most of the Indian subcontinent. Babur was descended from Timur. He defeated the army of Ibrahim Lodi, the sultan of Delhi, at Panipat in April 1526, and took Delhi and Agra. He died in 1530.
+    text: The museum uses the name Mughal for a dynasty that began with Babur and ruled most of the Indian subcontinent. Babur was descended from Timur. He defeated the army of Ibrahim Lodi, the sultan of Delhi, at Panipat in April 1526, and took Delhi and Agra. He died in 1530. Mughal rule in Delhi was broken from about 1540 to 1555, when the Sur family ruled there, until Humayun returned.
   - type: gloss
     term: descent
   - type: gloss
@@ -64,7 +62,7 @@ steps:
   - type: text
     text: His grandson Akbar, born in 1542, reigned from 1556 to 1605. The Encyclopaedia of Islam judges that before Akbar there was no Mughal empire, only an attempt to create one. That is the article's judgement, and you can report it as such.
   - type: text
-    text: Shah Jahan reigned from 1627 to 1657, in the dates of the Oxford Dictionary of Islam. He built the Taj Mahal at Agra. The dynasty went on for a long time after him.
+    text: Shah Jahan reigned from 1628 to 1658. He commissioned the Taj Mahal at Agra. The dynasty went on for a long time after him.
   - type: figure
     asset: ih-g10-u2-three-rows
   - type: example
@@ -85,6 +83,10 @@ steps:
     title: Different accounts, different years
     text: Books sometimes give slightly different years for reigns. The dates here are the ones in the museum's records and the works they name. No historian has checked them for this course.
     source: w:museum-records
+  - type: more
+    title: Shah Jahan's years
+    text: The years 1628 to 1658 follow the TDV Islam Ansiklopedisi article on Shah Jahan.
+    source: w:tdv-sah-cihan
 - id: try
   title: Line them up
   minutes: 5
@@ -101,13 +103,13 @@ steps:
     - id: a
       text: Akbar's reign begins (1556).
     - id: s
-      text: Shah Jahan's reign begins (1627).
+      text: Shah Jahan's reign begins (1628).
     orders:
     - - b
       - d
       - a
       - s
-    why: 1526, 1530, 1556, 1627.
+    why: 1526, 1530, 1556, 1628.
     hint: The four years are all different. Compare them.
 - id: new
   title: Try somewhere new
@@ -121,13 +123,13 @@ steps:
     - id: after
       text: Shah Jahan's reign began after Akbar's had ended.
       correct: true
-      feedback: Yes. Akbar's ended in 1605 and Shah Jahan's began in 1627.
+      feedback: Yes. Akbar's ended in 1605 and Shah Jahan's began in 1628.
     - id: same
       text: Both reigns began within the same year of the calendar.
-      feedback: Akbar's began in 1556 and Shah Jahan's in 1627.
+      feedback: Akbar's began in 1556 and Shah Jahan's in 1628.
     - id: before
       text: Shah Jahan's reign ended before Akbar's had started.
-      feedback: Shah Jahan reigned from 1627 to 1657, later than Akbar.
+      feedback: Shah Jahan reigned from 1628 to 1658, later than Akbar.
     unsure: Put the four years on a line.
     hint: Compare the end of one reign with the start of the other.
     retry:
@@ -149,7 +151,7 @@ recall:
   a: A descendant of Timur who defeated Ibrahim Lodi at Panipat and took Delhi and Agra, starting Mughal rule in India.
 - id: ih-g10.u2.l7.r2
   q: Give Akbar's and Shah Jahan's reigns.
-  a: Akbar 1556 to 1605. Shah Jahan 1627 to 1657.
+  a: Akbar 1556 to 1605. Shah Jahan 1628 to 1658.
 paper:
   title: Without a screen
   text: On a strip of paper mark 1500 to 1700. Shade Akbar's reign and Shah Jahan's reign in two different patterns and mark 1526. Write the number of years between Akbar's last year and Shah Jahan's first.

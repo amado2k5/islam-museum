@@ -9,7 +9,7 @@ outcome:
   can: state the evidence that a woman was a patron, and tell a work she caused from one made for her
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: patron, term: patron, plain: "the person who causes a work to be made, by ordering it or paying for it" }
   - { id: commission, term: commission, plain: "to order a work and have others make it" }
@@ -55,7 +55,9 @@ steps:
 
           Nurbanu, mother of an Ottoman sultan: Sinan built the Atik Valide mosque complex for her, and its dedicatory inscription dates it.
 
-          Humayun's tomb at Delhi: the Encyclopaedia of Islam says his widow *commissioned* it. Which widow? Brookes says Hamida Banu Begum supervised the building. Another historian, R. Nath, says Bega Begum built it.
+      - type: text
+        text: |
+          Humayun's tomb at Delhi: the Encyclopaedia of Islam says his widow *commissioned* it. Which widow? The museum's report of it names none. Brookes says Hamida Banu Begum, mother of Akbar, supervised the building. Another historian, R. Nath, says Bega Begum, whom he calls Humayun's chief queen, built it. These were two different women. Supervising a work and commissioning or building it are different things, so these two claims need not conflict.
       - type: gloss
         term: patron
       - type: gloss
@@ -64,7 +66,7 @@ steps:
         title: How strong is each case?
         source: "w:museum-records"
         text: |
-          The same records say Sinan built a mosque complex for Hürrem, wife of Süleyman. What is read here does not say whether she ordered or paid for it, so this lesson does not count it as proof that she was the patron. The inscription of the Atik Valide is reported for its dates; its wording is not given here.
+          The same records say Sinan built a mosque complex for Hürrem, wife of Süleyman, and the encyclopaedia's Istanbul article says Süleyman had it built in her name. These records do not say that she ordered or paid for it, so this lesson does not count it as proof that she was the patron. The same limit applies to Nurbanu: built for her is what is reported here. The inscription of the Atik Valide is reported for its dates; its wording is not given here.
       - type: example
         title: A worked example
         setup: "Claim: \"Nur Jahan was a patron of building.\""
@@ -85,10 +87,10 @@ steps:
         branches:
           - id: hurrem
             label: "\"Hürrem paid for a mosque complex.\""
-            outcome: "The reading says the complex was built for her. It does not say who paid."
+            outcome: "The records say the complex was built for her, in her name, by order of Süleyman. They do not say that she paid."
           - id: humayun
             label: "\"A widow of Humayun commissioned his tomb.\""
-            outcome: "The Encyclopaedia of Islam says this. The name of the widow differs between accounts, so name the difference if you name her."
+            outcome: "The Encyclopaedia of Islam says this. Other writers link two widows to it in different roles, so give each role if you name them."
           - id: mihrimah
             label: "\"Mihrimah commissioned a mosque from Sinan.\""
             outcome: "Freely speaks of the mosque she commissioned from him. You can write this and say that Freely is your source."
@@ -99,7 +101,7 @@ steps:
     blocks:
       - type: text
         text: |
-          When accounts name different women, do not pick the one you like and hide the other. "Commissioned by Humayun's widow; accounts differ on which widow had the main part" is a stronger sentence than a confident single name.
+          When accounts name different women, do not pick the one you like and hide the other. "Commissioned by Humayun's widow; Brookes says Hamida Banu Begum supervised and Nath says Bega Begum built it" is a stronger sentence than a confident single name.
 
   - id: somewhere
     title: A bridge and a bathhouse
@@ -145,9 +147,9 @@ recall:
     a: "The tomb of I'timad al-Dawla at Agra, for her parents."
   - id: ih-g10.u7.l27.r2
     q: "What do accounts agree on, and differ on, about Humayun's tomb?"
-    a: "The Encyclopaedia of Islam says his widow commissioned it. Accounts differ on which widow: Brookes names Hamida Banu Begum as supervising, Nath says Bega Begum built it."
+    a: "The Encyclopaedia of Islam says his widow commissioned it. Brookes says Hamida Banu Begum supervised; Nath says Bega Begum built it. These need not conflict, since supervising and commissioning or building differ."
 
 paper:
   title: Evidence for one patron
   text: |
-    Choose Nur Jahan, Mihrimah or Nurbanu. Write three lines: the work, the evidence, and one thing the evidence does not show. Check: does your second line name a source, and does your first say whether the work was by her or for her?
+    Choose Nur Jahan or Mihrimah. Write three lines: the work, the evidence, and one thing the evidence does not show. Check: does your second line name a source, and does your first say whether the work was by her or for her?

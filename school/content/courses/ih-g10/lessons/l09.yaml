@@ -9,11 +9,11 @@ outcome:
   can: list the uses of Topkapı Palace that the record names, and say which evidence dates its building
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
 terms:
   - { id: patron, term: patron, plain: "the person who orders a building and pays for it or provides for it" }
   - { id: divan, term: divan, plain: "here, the top council of the Ottoman state, which governed and judged" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:tdv-devsirme"]
 
 steps:
   - id: open
@@ -49,13 +49,20 @@ steps:
         term: divan
       - type: text
         text: |
-          It was far more than a home. It held the *Divan*, the highest council of the empire, which both governed and judged. It held the Palace School, the largest and most select school for training the sultan's officials. These and other institutions were arranged around four main courtyards. There were living quarters for the sultan, the princes and the household. In the empire's great days between three and four thousand people lived there.
+          It was far more than a home. It held the *Divan*, the highest council of the empire, which both governed and judged. It held the Palace School, which the record, following Freely, calls the largest and most select school for training the sultan's officials. Service there was not all voluntary: some palace servants were boys taken in the levy called devshirme. It was generally compulsory: mainly Christian boys, converted to Islam to serve him. These stood around four main courtyards. The sultan, princes and household had living quarters there. In the empire's great days between three and four thousand people lived there.
 
           According to the same record, Mehmed first thought of the palace as a centre of government. The harem, the private household quarter, was not part of his first design. A high wall with towers closed off the grounds on the land side, and gardens ran down to the shore.
       - type: more
         title: How the record knows
         text: "This lesson rests on the museum's record of Topkapı Palace, which cites Freely, A History of Ottoman Architecture (2011). The school did not open the book. The date of 1459 and the description of 1465 are what the record reports from Kritovoulos."
         source: "w:museum-records"
+      - type: safety
+        title: A hard subject
+        text: "Boys were taken from their families. You may skip this, or talk about it with an adult you already know and trust."
+      - type: more
+        title: About the levy
+        text: "That some palace servants were taken in the devshirme levy follows the TDV Islam Ansiklopedisi article on it. Unit 7 says more."
+        source: "w:tdv-devsirme"
       - type: example
         title: A worked example
         setup: "Take the claim: Topkapı was a place of government."
@@ -105,7 +112,7 @@ steps:
         prompt: "An invented record says a ruler's palace held a court of judges, a school for clerks and rooms for the family. A student writes: \"It was the ruler's home.\" What is the best correction?"
         options:
           - { id: add, text: "It was a home, and it also held judging and the training of clerks.", correct: true, feedback: "Yes. You keep what is true and add the other uses the record names." }
-          - { id: swap, text: "It was not a home at all, because judges and clerks were working there.", feedback: "The record names family rooms, so it was a home too. One use does not cancel another." }
+          - { id: swap, text: "It was mainly a court and a school, and the family rooms were a small part.", feedback: "The invented record names the uses but does not say which was the larger part." }
           - { id: size, text: "It was the largest home in the land, since it needed so many kinds of room.", feedback: "The record says nothing about other homes, so nothing shows it was the largest." }
         unsure: "List the uses the invented record gives. Has the student left any out, or said anything false?"
         hint: "Count the uses in the record, then count them in the sentence."

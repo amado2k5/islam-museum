@@ -91,6 +91,9 @@ claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
 
+Islamic History 10 (`ih-g10`, "Who built it, and who paid?") is released the same way; its facts rest mostly on
+draft museum records and no historian has checked them.
+
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,

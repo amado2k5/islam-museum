@@ -161,8 +161,8 @@ checks:
         text: Repeat the rumour, since others have heard it too.
         feedback: Hearing something is not the same as knowing it, and the verse says hearing will be asked about.
       - id: never
-        text: Say nothing about any old building, ever, to anyone.
-        feedback: The verse is against following what one does not know. It does not forbid stating what one has checked.
+        text: Write it with the word probably, so it is not a firm claim.
+        feedback: A softer word does not give knowledge the pupil lacks. Check first.
       unsure: What does the verse say about what a person has no knowledge of?
       hint: Ask what the pupil actually knows.
     - id: ih-g10.u1.ca.4
@@ -304,7 +304,4 @@ checks:
       unsure: What is missing from the name itself?
       hint: Ask about the vizier's role, not the bridge's size.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g10/review-log.json" }
