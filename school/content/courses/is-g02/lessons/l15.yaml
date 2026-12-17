@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Water.
+      picture: is-g02-water-jug
       correct: true
       feedback: Yes. Water is what we use.
     - id: b
       text: A toy car.
+      picture: is-g02-toy-car
       feedback: A toy car cannot wash.
     unsure: That is fine. Look at the pictures again.
     hint: What makes things wet?
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-water-jug
   - type: story
     text: 'To wash, we need clean water.
 
@@ -108,14 +112,17 @@ steps:
       text: A water jug
       category: help
       feedback: Yes. It holds water.
+      picture: is-g02-water-jug
     - id: i2
       text: A towel
       category: help
       feedback: Yes. It dries us.
+      picture: is-g02-towel
     - id: i3
       text: A toy car
       category: not
       feedback: A car cannot help wash.
+      picture: is-g02-toy-car
     hint: What gives or dries water?
   - type: choice
     id: own
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: Turn it off with a grown-up.
+      picture: is-g02-water-tap
       correct: true
       feedback: Yes. Save water.
     - id: b
       text: Let it run all day.
+      picture: is-g02-puddle
       feedback: That wastes water.
     - id: c
       text: Splash it on the floor.
+      picture: is-g02-puddle
       feedback: A wet floor is slippery.
     unsure: That is fine. Look at the pictures again.
     hint: Water is a gift.
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Use a little and close the tap.
+        picture: is-g02-water-tap
         correct: true
         feedback: Yes. Small and careful.
       - id: b
         text: Fill the whole room.
+        picture: is-g02-puddle
         feedback: That wastes water.
       - id: c
         text: Pour it on the mat.
+        picture: is-g02-prayer-mat
         feedback: The mat should stay dry.
 - id: my-work
   title: My work
@@ -166,3 +179,4 @@ recall:
 paper:
   title: Washing things
   text: Draw a jug, a towel and a tap.
+adult_note: Let your child turn a tap off after washing.

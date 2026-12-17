@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: A special time.
+      picture: is-g02-lantern
       correct: true
       feedback: Yes. A special month.
     - id: b
       text: Only a lamp.
+      picture: is-g02-lamp
       feedback: It can mark a special time.
     unsure: That is fine. Look at the pictures again.
     hint: Think of a month.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-lantern
   - type: story
     text: 'A year has months.
 
@@ -101,13 +105,16 @@ steps:
     options:
     - id: a
       text: A month.
+      picture: is-g02-calendar
       correct: true
       feedback: Yes. A special month.
     - id: b
       text: A day.
+      picture: is-g02-sun
       feedback: It is longer than a day.
     - id: c
       text: A food.
+      picture: is-g02-bread
       feedback: No. It is a month.
     unsure: That is fine. Look at the pictures again.
     hint: Think of a calendar.
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: The Qur'an was sent down then.
+      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. The verse says so.
     - id: b
       text: It is when school ends.
+      picture: is-g02-bag
       feedback: That is not why.
     - id: c
       text: It has the most toys.
+      picture: is-g02-toy-box
       feedback: No. It is about the Qur'an.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the verse.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: A month Muslims honour.
+        picture: is-g02-calendar
         correct: true
         feedback: Yes.
       - id: b
         text: A kind of fruit.
+        picture: is-g02-bread
         feedback: No. It is a month.
       - id: c
         text: A small toy.
+        picture: is-g02-toy-car
         feedback: No. It is a month.
 - id: my-work
   title: My work
@@ -157,3 +170,4 @@ recall:
 paper:
   title: Lantern drawing
   text: Draw a lantern and a thin moon.
+adult_note: Say the word Ramadan together. Ask nothing about your child's own fasting.

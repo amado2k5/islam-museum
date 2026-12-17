@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Yes, both can be fine.
+      picture: is-g02-shoes
       correct: true
       feedback: Yes. Some things can differ.
     - id: b
       text: No, one friend is bad.
+      picture: is-g02-shoes
       feedback: Differences are not bad.
     unsure: That is fine. Look at the pictures again.
     hint: Think kindly.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-shoes
   - type: story
     text: 'Lina and Sami visit a friend.
 
@@ -101,13 +105,16 @@ steps:
     options:
     - id: a
       text: She asked her grown-up.
+      picture: is-g02-home
       correct: true
       feedback: Yes. That is a good step.
     - id: b
       text: She laughed at her friend.
+      picture: is-g02-drum
       feedback: Laughing would hurt.
     - id: c
       text: She hid the towel.
+      picture: is-g02-towel
       feedback: That is not kind.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the story.
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: I will ask my grown-up.
+      picture: is-g02-home
       correct: true
       feedback: Yes. Ask and stay kind.
     - id: b
       text: You are wrong and bad.
+      picture: is-g02-broken-toy
       feedback: Do not say that.
     - id: c
       text: I will not play with you.
+      picture: is-g02-toy-box
       feedback: That is unkind.
     unsure: That is fine. Look at the pictures again.
     hint: Stay kind.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: Be kind and ask your family.
+        picture: is-g02-home
         correct: true
         feedback: Yes. Stay kind.
       - id: b
         text: Tell your friend to stop.
+        picture: is-g02-drum
         feedback: That is not kind.
       - id: c
         text: Grab the jug away.
+        picture: is-g02-water-jug
         feedback: Never grab things.
 - id: my-work
   title: My work
@@ -157,3 +170,4 @@ recall:
 paper:
   title: Two ways
   text: Draw two cups, both holding water.
+adult_note: Say "our family does it this way". Never call others wrong.

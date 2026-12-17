@@ -47,14 +47,17 @@ investigation:
         text: A block
         category: box
         feedback: Yes.
+        picture: is-g02-blocks
       - id: i2
         text: A torn wrapper
         category: bin
         feedback: Yes.
+        picture: is-g02-litter
       - id: i3
         text: A toy car
         category: box
         feedback: Yes.
+        picture: is-g02-toy-car
       hint: Toy or rubbish?
   - id: step2
     title: Try it
@@ -69,10 +72,13 @@ investigation:
       items:
       - id: i1
         text: Wet hands
+        picture: is-g02-water-tap
       - id: i2
         text: Rub with soap
+        picture: is-g02-soap
       - id: i3
         text: Dry hands
+        picture: is-g02-towel
       orders:
       - - i1
         - i2
@@ -99,13 +105,16 @@ checks:
       options:
       - id: a
         text: Half of faith.
+        picture: is-g02-soap
         correct: true
         feedback: Yes.
       - id: b
         text: Half of lunch.
+        picture: is-g02-bread
         feedback: No.
       - id: c
         text: Half a toy.
+        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the report.
@@ -118,10 +127,12 @@ checks:
       options:
       - id: a
         text: The fresh shirt.
+        picture: is-g02-clean-shirt
         correct: true
         feedback: Yes.
       - id: b
         text: The muddy shirt.
+        picture: is-g02-muddy-shirt
         feedback: That needs washing.
       unsure: That is fine. Look at the pictures again.
       hint: No mud.
@@ -135,10 +146,12 @@ checks:
       options:
       - id: a
         text: Prophet Muhammad.
+        picture: is-g02-clean-shirt
         correct: true
         feedback: Yes.
       - id: b
         text: A toy.
+        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the Messenger of Allah.
@@ -151,10 +164,12 @@ checks:
       options:
       - id: a
         text: Wash your hands.
+        picture: is-g02-soap
         correct: true
         feedback: Yes.
       - id: b
         text: Rub the curtain.
+        picture: is-g02-towel
         feedback: Not the curtain.
       unsure: That is fine. Look at the pictures again.
       hint: Use water.
@@ -167,10 +182,12 @@ checks:
       options:
       - id: a
         text: Take them off at the door.
+        picture: is-g02-mud-boots
         correct: true
         feedback: Yes.
       - id: b
         text: Walk on the rug.
+        picture: is-g02-rug
         feedback: The rug gets muddy.
       unsure: That is fine. Look at the pictures again.
       hint: Keep floors clean.
@@ -187,10 +204,12 @@ checks:
       options:
       - id: a
         text: In the bin.
+        picture: is-g02-bin
         correct: true
         feedback: Yes.
       - id: b
         text: In the bed.
+        picture: is-g02-bed
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Rubbish.
@@ -203,10 +222,12 @@ checks:
       options:
       - id: a
         text: Folded and ready.
+        picture: is-g02-towel
         correct: true
         feedback: Yes.
       - id: b
         text: In the mud.
+        picture: is-g02-muddy-shirt
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Keep them clean.
@@ -220,10 +241,12 @@ checks:
       options:
       - id: a
         text: Faith.
+        picture: is-g02-soap
         correct: true
         feedback: Yes.
       - id: b
         text: Noise.
+        picture: is-g02-drum
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The report about half.
@@ -236,10 +259,12 @@ checks:
       options:
       - id: a
         text: Wipe it up.
+        picture: is-g02-towel
         correct: true
         feedback: Yes.
       - id: b
         text: Leave a puddle.
+        picture: is-g02-puddle
         feedback: People may slip.
       unsure: That is fine. Look at the pictures again.
       hint: Dry it.
@@ -252,10 +277,12 @@ checks:
       options:
       - id: a
         text: Wash hands.
+        picture: is-g02-soap
         correct: true
         feedback: Yes.
       - id: b
         text: Grab bread.
+        picture: is-g02-bread
         feedback: Wash first.
       unsure: That is fine. Look at the pictures again.
       hint: Clean hands.

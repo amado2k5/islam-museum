@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: A kind word.
+      picture: is-g02-window-light
       correct: true
       feedback: Yes. A kind word is free.
     - id: b
       text: Nothing at all.
+      picture: is-g02-box
       feedback: There is always something kind.
     unsure: That is fine. Look at the pictures again.
     hint: Think of words.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-window-light
   - type: story
     text: 'Sharing is not only food.
 
@@ -108,14 +112,17 @@ steps:
       text: A toy
       category: thing
       feedback: Yes. You can hold it.
+      picture: is-g02-toy-car
     - id: i2
       text: Helping tidy
       category: kind
       feedback: Yes. It is an act.
+      picture: is-g02-toy-box
     - id: i3
       text: A date
       category: thing
       feedback: Yes. You can hold it.
+      picture: is-g02-dates
     hint: Can you hold it?
   - type: choice
     id: own
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: Your time and a kind word.
+      picture: is-g02-window-light
       correct: true
       feedback: Yes. That is a gift.
     - id: b
       text: A mean joke.
+      picture: is-g02-drum
       feedback: That hurts.
     - id: c
       text: Nothing, ever.
+      picture: is-g02-box
       feedback: A word is easy to give.
     unsure: That is fine. Look at the pictures again.
     hint: Kind words are gifts.
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Yes, with help and kindness.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes. Time and help count.
       - id: b
         text: No, never.
+        picture: is-g02-box
         feedback: Kind acts are gifts too.
       - id: c
         text: Only if you buy a toy.
+        picture: is-g02-toy-box
         feedback: Giving needs no money.
 - id: my-work
   title: My work
@@ -163,3 +176,4 @@ recall:
 paper:
   title: Gift tags
   text: 'Draw two tags: a thing and a kind act.'
+adult_note: Say that giving needs no money. Praise small acts.

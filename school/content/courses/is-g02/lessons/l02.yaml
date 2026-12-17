@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Yes, sometimes you can know.
+      picture: is-g02-box
       correct: true
       feedback: Yes. We can believe without seeing.
     - id: b
       text: No, never without seeing.
+      picture: is-g02-box
       feedback: Think of the wind. You cannot see it.
     unsure: That is fine. Look at the pictures again.
     hint: Think about wind.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-window-leaves
   - type: story
     text: 'Lina sits by the window.
 
@@ -100,13 +104,16 @@ steps:
     options:
     - id: a
       text: They do not draw Him.
+      picture: is-g02-garden
       correct: true
       feedback: Yes. Muslims do not draw Allah.
     - id: b
       text: They draw Him with crayons.
+      picture: is-g02-paper
       feedback: No. Muslims do not draw Allah.
     - id: c
       text: They paint Him on walls.
+      picture: is-g02-paper
       feedback: No. Muslims do not paint Him.
     unsure: That is fine. Look at the pictures again.
     hint: Think of what Lina heard.
@@ -117,13 +124,16 @@ steps:
     options:
     - id: a
       text: We do not draw Him. Let us draw a tree.
+      picture: is-g02-tree
       correct: true
       feedback: Yes. That is kind and clear.
     - id: b
       text: Draw Him with a big hat.
+      picture: is-g02-paper
       feedback: Muslims do not draw Allah.
     - id: c
       text: Shout at the child.
+      picture: is-g02-drum
       feedback: Shouting is not kind.
     unsure: That is fine. Look at the pictures again.
     hint: Be kind and clear.
@@ -132,13 +142,16 @@ steps:
       options:
       - id: a
         text: Muslims do not make one.
+        picture: is-g02-garden
         correct: true
         feedback: Yes. Muslims believe without pictures.
       - id: b
         text: It is on a poster.
+        picture: is-g02-paper
         feedback: No. There is no picture.
       - id: c
         text: I will make one now.
+        picture: is-g02-paper
         feedback: No. Muslims do not draw Allah.
 - id: my-work
   title: My work
@@ -156,3 +169,4 @@ recall:
 paper:
   title: Draw what you can see
   text: Draw a tree or a garden you like. Do not draw Allah.
+adult_note: Keep it simple. Do not describe the unseen. Answer "we do not know" when unsure.

@@ -217,3 +217,5 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, 16 December 2026
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
+
+- Grade 2, 16 December 2026: the engine for Grades 1 to 5 is on `main` and merged into `school/grade2-islamic-studies`. `is-g02` records are written (32 lessons, 8 units) and check clean except for pictures not yet registered. Picture bank for `is-g02`: 70 pictures from ChatGPT plus 14 SVG drawings (made-up people appear in present-day story scenes only). ChatGPT asked the account to slow down once ("try again in 2 minutes"), so generation now runs in one chat with pauses. Next: convert, register, check, review, sign off `is-g02`.

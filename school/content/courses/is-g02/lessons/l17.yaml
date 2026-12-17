@@ -30,10 +30,12 @@ steps:
     options:
     - id: a
       text: Five.
+      picture: is-g02-five-stones
       correct: true
       feedback: Yes. Five.
     - id: b
       text: Two.
+      picture: is-g02-two-stones
       feedback: Count again.
     unsure: That is fine. Look at the pictures again.
     hint: Count slowly.
@@ -41,6 +43,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-day-wheel
   - type: story
     text: 'Muslims pray five times a day.
 
@@ -108,13 +112,16 @@ steps:
     options:
     - id: a
       text: Five.
+      picture: is-g02-five-stones
       correct: true
       feedback: Yes. Five each day.
     - id: b
       text: One.
+      picture: is-g02-one-stone
       feedback: There are more than one.
     - id: c
       text: Nine.
+      picture: is-g02-many-stones
       feedback: There are five.
     unsure: That is fine. Look at the pictures again.
     hint: Think of one hand.
@@ -125,13 +132,16 @@ steps:
     options:
     - id: a
       text: Five prayer times.
+      picture: is-g02-day-wheel
       correct: true
       feedback: Yes. Five times.
     - id: b
       text: Five toys.
+      picture: is-g02-toy-box
       feedback: No. Think of prayer.
     - id: c
       text: Five cups.
+      picture: is-g02-cup
       feedback: No. Think of prayer.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the story.
@@ -140,13 +150,16 @@ steps:
       options:
       - id: a
         text: Two more stops.
+        picture: is-g02-day-wheel
         correct: true
         feedback: Yes. There are five.
       - id: b
         text: Nothing is missing.
+        picture: is-g02-day-wheel
         feedback: Count to five.
       - id: c
         text: Ten more stops.
+        picture: is-g02-many-stones
         feedback: Only two more.
 - id: my-work
   title: My work
@@ -164,3 +177,4 @@ recall:
 paper:
   title: Five stones
   text: Put five small stones in a row. Count.
+adult_note: Count five things together. Do not check your child's own prayers.

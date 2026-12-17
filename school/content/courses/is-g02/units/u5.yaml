@@ -40,12 +40,16 @@ investigation:
       items:
       - id: i1
         text: Dawn
+        picture: is-g02-dawn
       - id: i2
         text: Midday
+        picture: is-g02-midday
       - id: i3
         text: Sunset
+        picture: is-g02-sunset
       - id: i4
         text: Night
+        picture: is-g02-night
       orders:
       - - i1
         - i2
@@ -66,10 +70,12 @@ investigation:
       options:
       - id: a
         text: Fajr.
+        picture: is-g02-dawn
         correct: true
         feedback: Yes.
       - id: b
         text: Isha.
+        picture: is-g02-night
         feedback: Isha is at night.
       unsure: That is fine. Look at the pictures again.
       hint: Early light.
@@ -93,13 +99,16 @@ checks:
       options:
       - id: a
         text: Five.
+        picture: is-g02-five-stones
         correct: true
         feedback: Yes.
       - id: b
         text: Two.
+        picture: is-g02-two-stones
         feedback: Count again.
       - id: c
         text: One.
+        picture: is-g02-one-stone
         feedback: Count again.
       unsure: That is fine. Look at the pictures again.
       hint: One hand.
@@ -112,10 +121,12 @@ checks:
       options:
       - id: a
         text: At dawn.
+        picture: is-g02-dawn
         correct: true
         feedback: Yes.
       - id: b
         text: At night.
+        picture: is-g02-night
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Early.
@@ -129,10 +140,12 @@ checks:
       options:
       - id: a
         text: Night, morning, afternoon, noon.
+        picture: is-g02-day-wheel
         correct: true
         feedback: Yes.
       - id: b
         text: Only on holidays.
+        picture: is-g02-calendar
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the times.
@@ -145,10 +158,12 @@ checks:
       options:
       - id: a
         text: Maghrib.
+        picture: is-g02-sunset
         correct: true
         feedback: Yes.
       - id: b
         text: Fajr.
+        picture: is-g02-dawn
         feedback: Fajr is at dawn.
       unsure: That is fine. Look at the pictures again.
       hint: Evening.
@@ -161,10 +176,12 @@ checks:
       options:
       - id: a
         text: Show the five times.
+        picture: is-g02-day-wheel
         correct: true
         feedback: Yes.
       - id: b
         text: Agree with them.
+        picture: is-g02-box
         feedback: Each has its time.
       unsure: That is fine. Look at the pictures again.
       hint: Count five.
@@ -181,10 +198,12 @@ checks:
       options:
       - id: a
         text: Isha.
+        picture: is-g02-night
         correct: true
         feedback: Yes.
       - id: b
         text: Fajr.
+        picture: is-g02-dawn
         feedback: Fajr is first.
       unsure: That is fine. Look at the pictures again.
       hint: At night.
@@ -197,10 +216,12 @@ checks:
       options:
       - id: a
         text: Asr.
+        picture: is-g02-afternoon
         correct: true
         feedback: Yes.
       - id: b
         text: Fajr.
+        picture: is-g02-dawn
         feedback: Fajr comes first.
       unsure: That is fine. Look at the pictures again.
       hint: Lower sun.
@@ -214,10 +235,12 @@ checks:
       options:
       - id: a
         text: Reciting and prayer.
+        picture: is-g02-dawn
         correct: true
         feedback: Yes.
       - id: b
         text: Eating fruit.
+        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to dawn.
@@ -230,10 +253,12 @@ checks:
       options:
       - id: a
         text: Dhuhr.
+        picture: is-g02-midday
         correct: true
         feedback: Yes.
       - id: b
         text: Isha.
+        picture: is-g02-night
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Noon.
@@ -246,10 +271,12 @@ checks:
       options:
       - id: a
         text: Two more times.
+        picture: is-g02-day-wheel
         correct: true
         feedback: Yes.
       - id: b
         text: Nothing.
+        picture: is-g02-box
         feedback: There are five.
       unsure: That is fine. Look at the pictures again.
       hint: Count to five.

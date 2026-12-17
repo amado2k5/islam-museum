@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Water it and wait.
+      picture: is-g02-watering-can
       correct: true
       feedback: Yes. Waiting is part of growing.
     - id: b
       text: Dig it up each hour.
+      picture: is-g02-pot-soil
       feedback: That stops it growing.
     unsure: That is fine. Look at the pictures again.
     hint: Seeds need time.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-story-plant
   - type: story
     text: 'Lina waits for her seed.
 
@@ -107,10 +111,13 @@ steps:
     items:
     - id: i1
       text: A seed goes in
+      picture: is-g02-pot-soil
     - id: i2
       text: Water goes on
+      picture: is-g02-watering-can
     - id: i3
       text: A green tip pops up
+      picture: is-g02-pot-sprout
     orders:
     - - i1
       - i2
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: Wait calmly and be kind.
+      picture: is-g02-clock-face
       correct: true
       feedback: Yes. Calm waiting is good.
     - id: b
       text: Push in front.
+      picture: is-g02-broken-toy
       feedback: Pushing is not fair.
     - id: c
       text: Shout until you get it.
+      picture: is-g02-drum
       feedback: Shouting upsets people.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Lina.
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Wait with a grown-up.
+        picture: is-g02-bread
         correct: true
         feedback: Yes. Stay safe near the oven.
       - id: b
         text: Touch the hot oven.
+        picture: is-g02-oven
         feedback: Never touch it. It burns.
       - id: c
         text: Open the oven alone.
+        picture: is-g02-oven
         feedback: Ask a grown-up only.
 - id: my-work
   title: My work
@@ -163,3 +176,4 @@ recall:
 paper:
   title: Waiting chart
   text: Draw the pot on three days.
+adult_note: Use a real waiting moment, such as bread or a bus.

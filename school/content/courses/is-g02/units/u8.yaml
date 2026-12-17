@@ -47,14 +47,17 @@ investigation:
         text: Dates
         category: thing
         feedback: Yes.
+        picture: is-g02-dates
       - id: i2
         text: Helping tidy
         category: act
         feedback: Yes.
+        picture: is-g02-toy-box
       - id: i3
         text: Bread
         category: thing
         feedback: Yes.
+        picture: is-g02-bread
       hint: Can you hold it?
   - id: step2
     title: Try it
@@ -69,10 +72,12 @@ investigation:
       options:
       - id: a
         text: Go with a grown-up.
+        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Go alone.
+        picture: is-g02-shoes
         feedback: Always together.
       unsure: That is fine. Look at the pictures again.
       hint: Safety.
@@ -96,10 +101,12 @@ checks:
       options:
       - id: a
         text: After sunset.
+        picture: is-g02-sunset
         correct: true
         feedback: Yes.
       - id: b
         text: At midday.
+        picture: is-g02-midday
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Evening.
@@ -112,10 +119,12 @@ checks:
       options:
       - id: a
         text: Helping to tidy.
+        picture: is-g02-toy-box
         correct: true
         feedback: Yes.
       - id: b
         text: Hiding food.
+        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Help.
@@ -129,10 +138,12 @@ checks:
       options:
       - id: a
         text: Gave more.
+        picture: is-g02-food-basket
         correct: true
         feedback: Yes.
       - id: b
         text: Slept more.
+        picture: is-g02-bed
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Generous.
@@ -145,10 +156,12 @@ checks:
       options:
       - id: a
         text: Yes, with time or help.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: No.
+        picture: is-g02-box
         feedback: You can.
       unsure: That is fine. Look at the pictures again.
       hint: Help.
@@ -161,10 +174,12 @@ checks:
       options:
       - id: a
         text: A kind word.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: A mean joke.
+        picture: is-g02-drum
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Words.
@@ -181,10 +196,12 @@ checks:
       options:
       - id: a
         text: Dates and water.
+        picture: is-g02-dates
         correct: true
         feedback: Yes.
       - id: b
         text: Mud.
+        picture: is-g02-mud-boots
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Sweet fruit.
@@ -197,10 +214,12 @@ checks:
       options:
       - id: a
         text: At dawn.
+        picture: is-g02-dawn
         correct: true
         feedback: Yes.
       - id: b
         text: At night.
+        picture: is-g02-night
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Morning.
@@ -214,10 +233,12 @@ checks:
       options:
       - id: a
         text: Break their fast.
+        picture: is-g02-meal
         correct: true
         feedback: Yes.
       - id: b
         text: Hide the plate.
+        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Food.
@@ -230,10 +251,12 @@ checks:
       options:
       - id: a
         text: Passing a plate.
+        picture: is-g02-share-plate
         correct: true
         feedback: Yes.
       - id: b
         text: Grabbing all.
+        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Pass.
@@ -246,10 +269,12 @@ checks:
       options:
       - id: a
         text: To a door with a grown-up.
+        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Alone to a stranger.
+        picture: is-g02-shoes
         feedback: Never alone.
       unsure: That is fine. Look at the pictures again.
       hint: With a grown-up.

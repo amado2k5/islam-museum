@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Whisper or wait.
+      picture: is-g02-prayer-mat
       correct: true
       feedback: Yes. Stay quiet.
     - id: b
       text: Bang a drum.
+      picture: is-g02-drum
       feedback: That disturbs.
     unsure: That is fine. Look at the pictures again.
     hint: Think of quiet.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-door
   - type: story
     text: 'Grandma is praying.
 
@@ -114,14 +118,17 @@ steps:
       text: A whisper
       category: quiet
       feedback: Yes. It is soft.
+      picture: is-g02-window-light
     - id: i2
       text: A drum
       category: loud
       feedback: Yes. That is loud.
+      picture: is-g02-drum
     - id: i3
       text: Waiting at the door
       category: quiet
       feedback: Yes. That is quiet.
+      picture: is-g02-door
     hint: Would it wake a baby?
   - type: choice
     id: own
@@ -130,13 +137,16 @@ steps:
     options:
     - id: a
       text: Wait until he finishes.
+      picture: is-g02-clock-face
       correct: true
       feedback: Yes. That is kind.
     - id: b
       text: Pull his sleeve hard.
+      picture: is-g02-broken-toy
       feedback: That disturbs him.
     - id: c
       text: Shout your question.
+      picture: is-g02-drum
       feedback: Shouting disturbs.
     unsure: That is fine. Look at the pictures again.
     hint: Be patient.
@@ -145,13 +155,16 @@ steps:
       options:
       - id: a
         text: Tell a grown-up softly.
+        picture: is-g02-home
         correct: true
         feedback: Yes. Get help softly.
       - id: b
         text: Shake a rattle loudly.
+        picture: is-g02-drum
         feedback: That is loud.
       - id: c
         text: Cover her face.
+        picture: is-g02-towel
         feedback: Never cover a face. Get help.
 - id: my-work
   title: My work
@@ -172,3 +185,4 @@ recall:
 paper:
   title: Waiting picture
   text: Draw a closed door and a small drawing.
+adult_note: Praise your child for waiting.

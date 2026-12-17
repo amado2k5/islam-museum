@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Think of them.
+      picture: is-g02-garden
       correct: true
       feedback: Yes. We think of them.
     - id: b
       text: Forget them.
+      picture: is-g02-box
       feedback: That is not remembering.
     unsure: That is fine. Look at the pictures again.
     hint: Think of grandparents.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-prayer-mat
   - type: story
     text: 'A verse says to remember Allah.
 
@@ -107,13 +111,16 @@ steps:
     options:
     - id: a
       text: Remember Allah.
+      picture: is-g02-prayer-mat
       correct: true
       feedback: Yes. They remember Him.
     - id: b
       text: Play with toys.
+      picture: is-g02-toy-box
       feedback: Prayer is for remembering.
     - id: c
       text: Sleep.
+      picture: is-g02-bed
       feedback: Prayer is not sleep.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the verse.
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: To remember Allah.
+      picture: is-g02-prayer-mat
       correct: true
       feedback: Yes. To remember and worship.
     - id: b
       text: To win a prize.
+      picture: is-g02-present
       feedback: No. It is not a game.
     - id: c
       text: To get lunch.
+      picture: is-g02-bread
       feedback: No. It is not about food.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the story.
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Grandma is remembering Allah.
+        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes. Quiet is kind.
       - id: b
         text: Grandma is sleeping.
+        picture: is-g02-bed
         feedback: She is praying, not sleeping.
       - id: c
         text: Grandma is hiding.
+        picture: is-g02-box
         feedback: She is praying.
 - id: my-work
   title: My work
@@ -163,3 +176,4 @@ recall:
 paper:
   title: Quiet time
   text: Draw a quiet room with a mat.
+adult_note: Show quiet respect when someone prays.

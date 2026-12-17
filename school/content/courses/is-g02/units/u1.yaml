@@ -47,14 +47,17 @@ investigation:
         text: A tree
         category: nat
         feedback: Yes. A tree grows.
+        picture: is-g02-tree
       - id: i2
         text: A toy car
         category: made
         feedback: Yes. People make cars.
+        picture: is-g02-toy-car
       - id: i3
         text: A flower
         category: nat
         feedback: Yes. Flowers grow.
+        picture: is-g02-garden
       hint: Did people build it?
   - id: step2
     title: Try it
@@ -69,10 +72,12 @@ investigation:
       options:
       - id: a
         text: Thank you, Allah.
+        picture: is-g02-garden
         correct: true
         feedback: Yes. A glad word.
       - id: b
         text: Nothing is good.
+        picture: is-g02-box
         feedback: There is much to be glad about.
       unsure: That is fine. Look at the pictures again.
       hint: Think of thanks.
@@ -96,13 +101,16 @@ checks:
       options:
       - id: a
         text: Allah.
+        picture: is-g02-sunrise
         correct: true
         feedback: Yes. Allah.
       - id: b
         text: A lamp.
+        picture: is-g02-lamp
         feedback: A lamp is a thing.
       - id: c
         text: A toy.
+        picture: is-g02-blocks
         feedback: A toy is a thing.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the sunrise.
@@ -115,10 +123,12 @@ checks:
       options:
       - id: a
         text: No, but they believe.
+        picture: is-g02-window-leaves
         correct: true
         feedback: Yes. Without seeing.
       - id: b
         text: Yes, on a poster.
+        picture: is-g02-paper
         feedback: Muslims do not draw Him.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the wind.
@@ -132,13 +142,16 @@ checks:
       options:
       - id: a
         text: Allah.
+        picture: is-g02-sunrise
         correct: true
         feedback: Yes.
       - id: b
         text: The sun.
+        picture: is-g02-sun
         feedback: The verse says Allah.
       - id: c
         text: A cloud.
+        picture: is-g02-window-leaves
         feedback: The verse says Allah.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the verse.
@@ -151,10 +164,12 @@ checks:
       options:
       - id: a
         text: Say a quiet thank you to Allah.
+        picture: is-g02-garden
         correct: true
         feedback: Yes.
       - id: b
         text: Draw Allah there.
+        picture: is-g02-paper
         feedback: No pictures of Allah.
       unsure: That is fine. Look at the pictures again.
       hint: Think of Sami.
@@ -167,10 +182,12 @@ checks:
       options:
       - id: a
         text: Muslims do not draw Him.
+        picture: is-g02-tree
         correct: true
         feedback: Yes.
       - id: b
         text: Here is a red one.
+        picture: is-g02-paper
         feedback: No pictures of Allah.
       unsure: That is fine. Look at the pictures again.
       hint: No pictures.
@@ -187,13 +204,16 @@ checks:
       options:
       - id: a
         text: One.
+        picture: is-g02-sunrise
         correct: true
         feedback: Yes. Allah is One.
       - id: b
         text: Many.
+        picture: is-g02-many-stones
         feedback: Allah is One.
       - id: c
         text: Ten.
+        picture: is-g02-many-stones
         feedback: Allah is One.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the grandmother.
@@ -206,10 +226,12 @@ checks:
       options:
       - id: a
         text: The wind.
+        picture: is-g02-window-leaves
         correct: true
         feedback: Yes. Leaves show it.
       - id: b
         text: The table.
+        picture: is-g02-table
         feedback: You can see it.
       unsure: That is fine. Look at the pictures again.
       hint: Look at leaves.
@@ -223,10 +245,12 @@ checks:
       options:
       - id: a
         text: Trust Allah.
+        picture: is-g02-pot-sprout
         correct: true
         feedback: Yes. Trust.
       - id: b
         text: Hide away.
+        picture: is-g02-box
         feedback: The verse says trust.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the end.
@@ -239,10 +263,12 @@ checks:
       options:
       - id: a
         text: Kindness that follows belief.
+        picture: is-g02-cup-water
         correct: true
         feedback: Yes.
       - id: b
         text: That he wants to break things.
+        picture: is-g02-broken-toy
         feedback: Helping is kind.
       unsure: That is fine. Look at the pictures again.
       hint: Actions show care.
@@ -255,10 +281,12 @@ checks:
       options:
       - id: a
         text: Say a quiet thank you to Allah.
+        picture: is-g02-bread
         correct: true
         feedback: Yes. Any time.
       - id: b
         text: Wait until night.
+        picture: is-g02-night
         feedback: Any time is fine.
       unsure: That is fine. Look at the pictures again.
       hint: Any time.

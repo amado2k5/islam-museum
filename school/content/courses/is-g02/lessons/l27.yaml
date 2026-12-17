@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Carefully.
+      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. With care.
     - id: b
       text: Toss it around.
+      picture: is-g02-broken-toy
       feedback: We treat it with care.
     unsure: That is fine. Look at the pictures again.
     hint: Think of special things.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-closed-quran
   - type: story
     text: 'The Qur''an is the holy book of Muslims.
 
@@ -101,13 +105,16 @@ steps:
     options:
     - id: a
       text: The Qur'an.
+      picture: is-g02-closed-quran
       correct: true
       feedback: Yes.
     - id: b
       text: A boat.
+      picture: is-g02-boat
       feedback: No. The Qur'an.
     - id: c
       text: A lamp.
+      picture: is-g02-lamp
       feedback: No. The Qur'an.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the holy book.
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: Listen quietly.
+      picture: is-g02-closed-quran
       correct: true
       feedback: Yes. Listening is good.
     - id: b
       text: Bang a pot.
+      picture: is-g02-drum
       feedback: That disturbs her.
     - id: c
       text: Grab the book.
+      picture: is-g02-broken-toy
       feedback: Never grab it.
     unsure: That is fine. Look at the pictures again.
     hint: Be calm.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: Ask a grown-up first.
+        picture: is-g02-closed-quran
         correct: true
         feedback: Yes. Ask first.
       - id: b
         text: Draw on it.
+        picture: is-g02-paper
         feedback: Never draw on it.
       - id: c
         text: Drop it on the floor.
+        picture: is-g02-bed
         feedback: Keep it clean and safe.
 - id: my-work
   title: My work
@@ -157,3 +170,4 @@ recall:
 paper:
   title: Quiet listening
   text: Draw a closed book on a stand.
+adult_note: Play no sound for this lesson. Read the verse if you can.

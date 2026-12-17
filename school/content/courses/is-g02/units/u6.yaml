@@ -40,10 +40,13 @@ investigation:
       items:
       - id: i1
         text: Sweep
+        picture: is-g02-broom
       - id: i2
         text: Move toys
+        picture: is-g02-toy-box
       - id: i3
         text: Lay a mat
+        picture: is-g02-prayer-mat
       orders:
       - - i1
         - i2
@@ -63,10 +66,12 @@ investigation:
       options:
       - id: a
         text: Being quiet.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: Banging a drum.
+        picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
       hint: Quiet.
@@ -90,13 +95,16 @@ checks:
       options:
       - id: a
         text: Allah.
+        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Toys.
+        picture: is-g02-toy-box
         feedback: No.
       - id: c
         text: Lunch.
+        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The verse.
@@ -109,10 +117,12 @@ checks:
       options:
       - id: a
         text: Five daily prayers.
+        picture: is-g02-river
         correct: true
         feedback: Yes.
       - id: b
         text: Five toys.
+        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Count five.
@@ -126,10 +136,12 @@ checks:
       options:
       - id: a
         text: Washes in a river.
+        picture: is-g02-river
         correct: true
         feedback: Yes.
       - id: b
         text: Sleeps in a boat.
+        picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Water at the door.
@@ -142,10 +154,12 @@ checks:
       options:
       - id: a
         text: Clean and quiet.
+        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Muddy and loud.
+        picture: is-g02-mud-boots
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Two words.
@@ -158,10 +172,12 @@ checks:
       options:
       - id: a
         text: Whisper or wait.
+        picture: is-g02-window-light
         correct: true
         feedback: Yes.
       - id: b
         text: Shout.
+        picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
       hint: Quiet.
@@ -178,10 +194,12 @@ checks:
       options:
       - id: a
         text: Remembering Allah.
+        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Winning games.
+        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Remember.
@@ -194,10 +212,12 @@ checks:
       options:
       - id: a
         text: By the door.
+        picture: is-g02-river
         correct: true
         feedback: Yes.
       - id: b
         text: In a box.
+        picture: is-g02-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Picture it.
@@ -211,10 +231,12 @@ checks:
       options:
       - id: a
         text: Worship and remember Allah.
+        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Build a boat.
+        picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Remember Me.
@@ -227,10 +249,12 @@ checks:
       options:
       - id: a
         text: Clean them.
+        picture: is-g02-broom
         correct: true
         feedback: Yes.
       - id: b
         text: Cover them.
+        picture: is-g02-prayer-mat
         feedback: Clean first.
       unsure: That is fine. Look at the pictures again.
       hint: Clean.
@@ -243,10 +267,12 @@ checks:
       options:
       - id: a
         text: Wait, then show it.
+        picture: is-g02-door
         correct: true
         feedback: Yes.
       - id: b
         text: Tug her sleeve.
+        picture: is-g02-broken-toy
         feedback: Wait.
       unsure: That is fine. Look at the pictures again.
       hint: Be patient.

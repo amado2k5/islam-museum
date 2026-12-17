@@ -40,10 +40,13 @@ investigation:
       items:
       - id: i1
         text: Fill the pot
+        picture: is-g02-pot-soil
       - id: i2
         text: Add the seed
+        picture: is-g02-seeds
       - id: i3
         text: Add water
+        picture: is-g02-watering-can
       orders:
       - - i1
         - i2
@@ -63,10 +66,12 @@ investigation:
       options:
       - id: a
         text: Water it and wait.
+        picture: is-g02-watering-can
         correct: true
         feedback: Yes.
       - id: b
         text: Pull it up.
+        picture: is-g02-broken-toy
         feedback: That stops it growing.
       unsure: That is fine. Look at the pictures again.
       hint: Think of waiting.
@@ -90,13 +95,16 @@ checks:
       options:
       - id: a
         text: Relying on someone.
+        picture: is-g02-pot-sprout
         correct: true
         feedback: Yes.
       - id: b
         text: Running away.
+        picture: is-g02-door
         feedback: Not running away.
       - id: c
         text: Breaking things.
+        picture: is-g02-broken-toy
         feedback: Not that.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the seed.
@@ -109,10 +117,12 @@ checks:
       options:
       - id: a
         text: He studies and trusts Allah.
+        picture: is-g02-books
         correct: true
         feedback: Yes.
       - id: b
         text: He sleeps only.
+        picture: is-g02-bed
         feedback: Trying comes too.
       unsure: That is fine. Look at the pictures again.
       hint: Two things together.
@@ -126,10 +136,12 @@ checks:
       options:
       - id: a
         text: One who trusts Him.
+        picture: is-g02-pot-sprout
         correct: true
         feedback: Yes.
       - id: b
         text: One who naps all day.
+        picture: is-g02-bed
         feedback: The verse says trust.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the word trust.
@@ -142,10 +154,12 @@ checks:
       options:
       - id: a
         text: Wait calmly.
+        picture: is-g02-clock-face
         correct: true
         feedback: Yes.
       - id: b
         text: Push ahead.
+        picture: is-g02-broken-toy
         feedback: Not fair.
       unsure: That is fine. Look at the pictures again.
       hint: Stay calm.
@@ -158,10 +172,12 @@ checks:
       options:
       - id: a
         text: Build again and trust.
+        picture: is-g02-blocks
         correct: true
         feedback: Yes.
       - id: b
         text: Stop forever.
+        picture: is-g02-box
         feedback: Try again.
       unsure: That is fine. Look at the pictures again.
       hint: Trust and try.
@@ -178,13 +194,16 @@ checks:
       options:
       - id: a
         text: Allah.
+        picture: is-g02-sunrise
         correct: true
         feedback: Yes.
       - id: b
         text: A lamp.
+        picture: is-g02-lamp
         feedback: No.
       - id: c
         text: A shoe.
+        picture: is-g02-shoes
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The verse names Him.
@@ -197,10 +216,12 @@ checks:
       options:
       - id: a
         text: Looking for a glove calmly.
+        picture: is-g02-glove
         correct: true
         feedback: Yes.
       - id: b
         text: Giving up at once.
+        picture: is-g02-box
         feedback: Try first.
       unsure: That is fine. Look at the pictures again.
       hint: Two parts.
@@ -214,10 +235,12 @@ checks:
       options:
       - id: a
         text: Put their trust.
+        picture: is-g02-pot-sprout
         correct: true
         feedback: Yes.
       - id: b
         text: Put their toys.
+        picture: is-g02-toy-box
         feedback: Not toys.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the end.
@@ -230,10 +253,12 @@ checks:
       options:
       - id: a
         text: Ask a grown-up and trust.
+        picture: is-g02-bag
         correct: true
         feedback: Yes.
       - id: b
         text: Kick the bag.
+        picture: is-g02-bag
         feedback: That hurts.
       unsure: That is fine. Look at the pictures again.
       hint: Ask for help.
@@ -246,10 +271,12 @@ checks:
       options:
       - id: a
         text: Keep watering and wait.
+        picture: is-g02-watering-can
         correct: true
         feedback: Yes.
       - id: b
         text: Throw the pot.
+        picture: is-g02-broken-toy
         feedback: Wait calmly.
       unsure: That is fine. Look at the pictures again.
       hint: Seeds take time.

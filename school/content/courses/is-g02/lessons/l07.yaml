@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Allah, and a grown-up too.
+      picture: is-g02-kite
       correct: true
       feedback: Yes. Ask Allah and ask a grown-up.
     - id: b
       text: Nobody at all.
+      picture: is-g02-door
       feedback: You can ask for help.
     unsure: That is fine. Look at the pictures again.
     hint: Think of who helps.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-story-books
   - type: story
     text: 'Sami''s kite is stuck in a tree.
 
@@ -101,13 +105,16 @@ steps:
     options:
     - id: a
       text: His uncle helped him.
+      picture: is-g02-kite
       correct: true
       feedback: Yes. A grown-up helped.
     - id: b
       text: The lamp helped.
+      picture: is-g02-lamp
       feedback: A lamp cannot get a kite.
     - id: c
       text: The bed helped.
+      picture: is-g02-bed
       feedback: A bed cannot get a kite.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the story.
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: Trust Allah and ask a safe grown-up.
+      picture: is-g02-shop
       correct: true
       feedback: Yes. Ask a shop helper or your adult.
     - id: b
       text: Hide alone somewhere.
+      picture: is-g02-box
       feedback: Never hide. Ask for help.
     - id: c
       text: Leave the shop alone.
+      picture: is-g02-door
       feedback: Stay where you are and ask.
     unsure: That is fine. Look at the pictures again.
     hint: Think about safety.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: Trust Allah and ask for help.
+        picture: is-g02-bag
         correct: true
         feedback: Yes. Help is good.
       - id: b
         text: Kick the bag.
+        picture: is-g02-bag
         feedback: That hurts your foot.
       - id: c
         text: Pretend it is not there.
+        picture: is-g02-box
         feedback: Ask someone to help.
 - id: my-work
   title: My work
@@ -160,3 +173,4 @@ recall:
 paper:
   title: My helpers
   text: Draw two things you ask a grown-up to help with.
+adult_note: Talk about safe grown-ups. Tell your child to ask when unsure.

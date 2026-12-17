@@ -40,10 +40,13 @@ investigation:
       items:
       - id: i1
         text: Thin curve
+        picture: is-g02-moon-crescent
       - id: i2
         text: Half
+        picture: is-g02-moon-half
       - id: i3
         text: Full
+        picture: is-g02-moon-full
       orders:
       - - i1
         - i2
@@ -63,10 +66,12 @@ investigation:
       options:
       - id: a
         text: The thin curve.
+        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: The full circle.
+        picture: is-g02-moon-full
         feedback: Round is later.
       unsure: That is fine. Look at the pictures again.
       hint: Thin.
@@ -90,13 +95,16 @@ checks:
       options:
       - id: a
         text: A month Muslims honour.
+        picture: is-g02-calendar
         correct: true
         feedback: Yes.
       - id: b
         text: A toy.
+        picture: is-g02-toy-car
         feedback: No.
       - id: c
         text: A fruit.
+        picture: is-g02-dates
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Months.
@@ -109,10 +117,12 @@ checks:
       options:
       - id: a
         text: The thin curve.
+        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: The full circle.
+        picture: is-g02-moon-full
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Thin.
@@ -126,10 +136,12 @@ checks:
       options:
       - id: a
         text: The Qur'an.
+        picture: is-g02-closed-quran
         correct: true
         feedback: Yes.
       - id: b
         text: A boat.
+        picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Holy book.
@@ -142,10 +154,12 @@ checks:
       options:
       - id: a
         text: Listen quietly.
+        picture: is-g02-closed-quran
         correct: true
         feedback: Yes.
       - id: b
         text: Bang pots.
+        picture: is-g02-drum
         feedback: Too loud.
       unsure: That is fine. Look at the pictures again.
       hint: Listen.
@@ -158,10 +172,12 @@ checks:
       options:
       - id: a
         text: Be kind, do not judge.
+        picture: is-g02-share-plate
         correct: true
         feedback: Yes.
       - id: b
         text: Say they are bad.
+        picture: is-g02-broken-toy
         feedback: Never.
       unsure: That is fine. Look at the pictures again.
       hint: Kindness.
@@ -178,10 +194,12 @@ checks:
       options:
       - id: a
         text: When the thin moon shows.
+        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: When it rains.
+        picture: is-g02-puddle
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The moon.
@@ -194,10 +212,12 @@ checks:
       options:
       - id: a
         text: No food or drink in daylight.
+        picture: is-g02-midday
         correct: true
         feedback: Yes.
       - id: b
         text: No toys all day.
+        picture: is-g02-toy-box
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Food.
@@ -211,10 +231,12 @@ checks:
       options:
       - id: a
         text: The new moon.
+        picture: is-g02-moon-crescent
         correct: true
         feedback: Yes.
       - id: b
         text: A kite.
+        picture: is-g02-kite
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Sky.
@@ -227,10 +249,12 @@ checks:
       options:
       - id: a
         text: Treat it with care.
+        picture: is-g02-closed-quran
         correct: true
         feedback: Yes.
       - id: b
         text: Toss it.
+        picture: is-g02-broken-toy
         feedback: Never.
       unsure: That is fine. Look at the pictures again.
       hint: Care.
@@ -243,10 +267,12 @@ checks:
       options:
       - id: a
         text: Ask a grown-up first.
+        picture: is-g02-home
         correct: true
         feedback: Yes.
       - id: b
         text: Decide alone in secret.
+        picture: is-g02-box
         feedback: Always ask.
       unsure: That is fine. Look at the pictures again.
       hint: Ask.

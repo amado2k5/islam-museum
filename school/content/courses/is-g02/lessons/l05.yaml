@@ -32,10 +32,12 @@ steps:
     options:
     - id: a
       text: Allah, while doing the work.
+      picture: is-g02-pot-soil
       correct: true
       feedback: Yes. Trust and work together.
     - id: b
       text: Nobody at all.
+      picture: is-g02-door
       feedback: Believers trust Allah.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the verse.
@@ -43,6 +45,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-pot-soil
   - type: story
     text: 'Lina puts a seed in the soil.
 
@@ -106,13 +110,16 @@ steps:
     options:
     - id: a
       text: She planted a seed.
+      picture: is-g02-pot-soil
       correct: true
       feedback: Yes. Trying comes first.
     - id: b
       text: She waited for days only.
+      picture: is-g02-pot-sprout
       feedback: First she planted it.
     - id: c
       text: She threw the seed away.
+      picture: is-g02-broken-toy
       feedback: No. She planted it.
     unsure: That is fine. Look at the pictures again.
     hint: Look at the story again.
@@ -123,13 +130,16 @@ steps:
     options:
     - id: a
       text: He practises and trusts Allah.
+      picture: is-g02-books
       correct: true
       feedback: Yes. He tries and trusts.
     - id: b
       text: He never practises.
+      picture: is-g02-bed
       feedback: Trust goes with trying.
     - id: c
       text: He tears up the page.
+      picture: is-g02-paper
       feedback: That does not help.
     unsure: That is fine. Look at the pictures again.
     hint: Trying and trusting go together.
@@ -138,13 +148,16 @@ steps:
       options:
       - id: a
         text: She waters it and trusts Allah.
+        picture: is-g02-watering-can
         correct: true
         feedback: Yes. She does her part.
       - id: b
         text: She never waters it.
+        picture: is-g02-pot-soil
         feedback: Plants need water.
       - id: c
         text: She shouts at the soil.
+        picture: is-g02-pot-soil
         feedback: Shouting does not help.
 - id: my-work
   title: My work
@@ -162,3 +175,4 @@ recall:
 paper:
   title: Bean in a pot
   text: Plant a bean with a grown-up. Draw it each day.
+adult_note: Plant a bean together. Read the story while you water it.

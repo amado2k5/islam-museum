@@ -30,10 +30,12 @@ steps:
     options:
     - id: a
       text: Low and going down.
+      picture: is-g02-sunset
       correct: true
       feedback: Yes. It sets low.
     - id: b
       text: High above.
+      picture: is-g02-midday
       feedback: That is midday.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the evening.
@@ -41,6 +43,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-sunset
   - type: story
     text: 'The sun goes down.
 
@@ -119,14 +123,17 @@ steps:
       text: A high sun
       category: sun
       feedback: Yes. Daytime.
+      picture: is-g02-midday
     - id: i2
       text: Stars
       category: dark
       feedback: Yes. Night.
+      picture: is-g02-night
     - id: i3
       text: A lower sun
       category: sun
       feedback: Yes. Still day.
+      picture: is-g02-afternoon
     hint: Can you see the sun?
   - type: choice
     id: own
@@ -135,13 +142,16 @@ steps:
     options:
     - id: a
       text: Maghrib.
+      picture: is-g02-sunset
       correct: true
       feedback: Yes. Maghrib.
     - id: b
       text: Fajr.
+      picture: is-g02-dawn
       feedback: Fajr is at dawn.
     - id: c
       text: Dhuhr.
+      picture: is-g02-midday
       feedback: Dhuhr is midday.
     unsure: That is fine. Look at the pictures again.
     hint: Orange sky.
@@ -150,13 +160,16 @@ steps:
       options:
       - id: a
         text: Isha.
+        picture: is-g02-night
         correct: true
         feedback: Yes. Isha is at night.
       - id: b
         text: Asr.
+        picture: is-g02-afternoon
         feedback: Asr is earlier.
       - id: c
         text: Fajr.
+        picture: is-g02-dawn
         feedback: Fajr is at dawn.
 - id: my-work
   title: My work
@@ -174,3 +187,4 @@ recall:
 paper:
   title: My evening sky
   text: Draw an orange sky and then stars.
+adult_note: Say the five names together, in order.

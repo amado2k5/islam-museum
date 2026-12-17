@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: The clean shirt.
+      picture: is-g02-clean-shirt
       correct: true
       feedback: Yes. It is fresh.
     - id: b
       text: The muddy shirt.
+      picture: is-g02-muddy-shirt
       feedback: It needs washing first.
     unsure: That is fine. Look at the pictures again.
     hint: Look for mud.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-clean-shirt
   - type: story
     text: 'Lina has a clean shirt.
 
@@ -108,14 +112,17 @@ steps:
       text: A fresh shirt
       category: clean
       feedback: Yes. It is clean.
+      picture: is-g02-clean-shirt
     - id: i2
       text: A muddy shirt
       category: muddy
       feedback: Yes. It needs washing.
+      picture: is-g02-muddy-shirt
     - id: i3
       text: A folded towel
       category: clean
       feedback: Yes. It is clean.
+      picture: is-g02-towel
     hint: Look for mud.
   - type: choice
     id: own
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: Put it in the wash basket.
+      picture: is-g02-basket
       correct: true
       feedback: Yes. It can be washed.
     - id: b
       text: Hide it under the bed.
+      picture: is-g02-bed
       feedback: It stays muddy there.
     - id: c
       text: Wear it to bed.
+      picture: is-g02-muddy-shirt
       feedback: That is not clean.
     unsure: That is fine. Look at the pictures again.
     hint: Where do dirty clothes go?
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Put it in the basket.
+        picture: is-g02-basket
         correct: true
         feedback: Yes. Wash it again.
       - id: b
         text: Fold it with clean ones.
+        picture: is-g02-towel
         feedback: It will dirty the others.
       - id: c
         text: Throw it outside.
+        picture: is-g02-door
         feedback: Keep it for washing.
 - id: my-work
   title: My work
@@ -163,3 +176,4 @@ recall:
 paper:
   title: My basket
   text: Draw a basket and two clothes to wash.
+adult_note: Let your child put one item in the wash basket.

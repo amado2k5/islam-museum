@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: The evening meal.
+      picture: is-g02-meal
       correct: true
       feedback: Yes. Time to eat.
     - id: b
       text: A morning walk.
+      picture: is-g02-dawn
       feedback: That is in the morning.
     unsure: That is fine. Look at the pictures again.
     hint: Think of sunset.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-story-meal
   - type: story
     text: 'The sun goes down.
 
@@ -101,10 +105,13 @@ steps:
     items:
     - id: i1
       text: The sun goes down
+      picture: is-g02-sunset
     - id: i2
       text: The table is set
+      picture: is-g02-table
     - id: i3
       text: The family eats
+      picture: is-g02-meal
     orders:
     - - i1
       - i2
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: Eat and thank Allah.
+      picture: is-g02-meal
       correct: true
       feedback: Yes. Thankful eating.
     - id: b
       text: Wait until tomorrow.
+      picture: is-g02-clock-face
       feedback: The fast ends at sunset.
     - id: c
       text: Throw food away.
+      picture: is-g02-bin
       feedback: Do not waste food.
     unsure: That is fine. Look at the pictures again.
     hint: Think of thanks.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: Pass food to others.
+        picture: is-g02-share-plate
         correct: true
         feedback: Yes. Sharing is kind.
       - id: b
         text: Grab all of it.
+        picture: is-g02-bread
         feedback: Others need some too.
       - id: c
         text: Spill on purpose.
+        picture: is-g02-puddle
         feedback: That wastes food.
 - id: my-work
   title: My work
@@ -157,3 +170,4 @@ recall:
 paper:
   title: My table
   text: Draw a plate of dates and a cup.
+adult_note: Share a small evening snack, if your family wishes.

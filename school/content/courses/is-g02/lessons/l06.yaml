@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Look for it and trust Allah.
+      picture: is-g02-glove
       correct: true
       feedback: Yes. Look and trust.
     - id: b
       text: Sit still and do nothing.
+      picture: is-g02-bed
       feedback: Trusting does not mean stopping.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the seed story.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-glove
   - type: story
     text: 'Omar loses his glove.
 
@@ -101,10 +105,13 @@ steps:
     items:
     - id: i1
       text: He loses a glove
+      picture: is-g02-glove
     - id: i2
       text: He looks and asks
+      picture: is-g02-door
     - id: i3
       text: He finds it in his bag
+      picture: is-g02-bag
     orders:
     - - i1
       - i2
@@ -118,13 +125,16 @@ steps:
     options:
     - id: a
       text: Wait calmly and trust Allah.
+      picture: is-g02-clock-face
       correct: true
       feedback: Yes. Stay calm and safe.
     - id: b
       text: Run into the road.
+      picture: is-g02-door
       feedback: Never do that. Stay with a grown-up.
     - id: c
       text: Cry and give up.
+      picture: is-g02-puddle
       feedback: You can wait calmly.
     unsure: That is fine. Look at the pictures again.
     hint: Stay with your grown-up.
@@ -133,13 +143,16 @@ steps:
       options:
       - id: a
         text: Build again and trust Allah.
+        picture: is-g02-blocks
         correct: true
         feedback: Yes. Try again.
       - id: b
         text: Throw the blocks.
+        picture: is-g02-broken-toy
         feedback: Throwing may hurt.
       - id: c
         text: Say you are bad.
+        picture: is-g02-broken-toy
         feedback: You are not bad. Try again.
 - id: my-work
   title: My work
@@ -157,3 +170,4 @@ recall:
 paper:
   title: Look and trust
   text: Draw Omar looking for the glove.
+adult_note: Praise the trying. Never say a mistake makes a child bad.

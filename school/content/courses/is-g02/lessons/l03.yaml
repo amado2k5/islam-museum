@@ -30,10 +30,12 @@ steps:
     options:
     - id: a
       text: Fill the cup for him.
+      picture: is-g02-cup-water
       correct: true
       feedback: Yes. Kindness is a good action.
     - id: b
       text: Hide the cup.
+      picture: is-g02-cup
       feedback: That does not help.
     unsure: That is fine. Look at the pictures again.
     hint: Think about thirst.
@@ -41,6 +43,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-story-pour
   - type: story
     text: 'Muslims believe in Allah.
 
@@ -119,14 +123,17 @@ steps:
       text: Share a snack
       category: kind
       feedback: Yes. Sharing is kind.
+      picture: is-g02-share-plate
     - id: i2
       text: Break a toy
       category: unkind
       feedback: Breaking hurts feelings.
+      picture: is-g02-broken-toy
     - id: i3
       text: Help tidy up
       category: kind
       feedback: Yes. Tidying helps.
+      picture: is-g02-toy-box
     hint: Would it make someone glad?
   - type: choice
     id: own
@@ -135,13 +142,16 @@ steps:
     options:
     - id: a
       text: Help pick them up.
+      picture: is-g02-books
       correct: true
       feedback: Yes. That is a kind action.
     - id: b
       text: Step on them.
+      picture: is-g02-books
       feedback: That would damage the books.
     - id: c
       text: Laugh at your friend.
+      picture: is-g02-drum
       feedback: That would hurt.
     unsure: That is fine. Look at the pictures again.
     hint: Think how you would feel.
@@ -150,13 +160,16 @@ steps:
       options:
       - id: a
         text: Help gather the beans.
+        picture: is-g02-seeds
         correct: true
         feedback: Yes. Helping is kind.
       - id: b
         text: Kick the beans.
+        picture: is-g02-seeds
         feedback: That makes a bigger mess.
       - id: c
         text: Walk away laughing.
+        picture: is-g02-door
         feedback: That is not kind.
 - id: my-work
   title: My work
@@ -174,3 +187,4 @@ recall:
 paper:
   title: My kind thing
   text: Draw one kind thing you can do at home.
+adult_note: Ask your child to act the cup story with a real cup.

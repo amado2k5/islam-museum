@@ -32,10 +32,12 @@ steps:
     options:
     - id: a
       text: We get ready and clean.
+      picture: is-g02-soap
       correct: true
       feedback: Yes. Getting ready is good.
     - id: b
       text: We hide the cups.
+      picture: is-g02-cup
       feedback: That does not help.
     unsure: That is fine. Look at the pictures again.
     hint: Think of a visit.
@@ -43,6 +45,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-water-jug
   - type: story
     text: 'Muslims wash before they pray.
 
@@ -112,13 +116,16 @@ steps:
     options:
     - id: a
       text: Wudu.
+      picture: is-g02-water-jug
       correct: true
       feedback: Yes. It is wudu.
     - id: b
       text: A nap.
+      picture: is-g02-bed
       feedback: A nap is sleep.
     - id: c
       text: A snack.
+      picture: is-g02-bread
       feedback: A snack is food.
     unsure: That is fine. Look at the pictures again.
     hint: Think of water.
@@ -129,13 +136,16 @@ steps:
     options:
     - id: a
       text: It gets them ready to pray.
+      picture: is-g02-water-jug
       correct: true
       feedback: Yes. It is a way to get ready.
     - id: b
       text: It makes them taller.
+      picture: is-g02-blocks
       feedback: No. Washing does not do that.
     - id: c
       text: It is a game.
+      picture: is-g02-blocks
       feedback: No. It is for prayer.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the story.
@@ -144,13 +154,16 @@ steps:
       options:
       - id: a
         text: To wash before prayer.
+        picture: is-g02-water-jug
         correct: true
         feedback: Yes. Water helps with washing.
       - id: b
         text: To water the mat.
+        picture: is-g02-prayer-mat
         feedback: We keep the mat dry.
       - id: c
         text: To hide toys.
+        picture: is-g02-toy-box
         feedback: No. It is water.
 - id: my-work
   title: My work
@@ -168,3 +181,4 @@ recall:
 paper:
   title: Water for wudu
   text: Draw a jug of water and a towel.
+adult_note: Show your child a jug and a towel. Say what each is for.

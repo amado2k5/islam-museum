@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Pick them up.
+      picture: is-g02-litter
       correct: true
       feedback: Yes. A clean floor is good.
     - id: b
       text: Add more paper.
+      picture: is-g02-litter
       feedback: That makes more mess.
     unsure: That is fine. Look at the pictures again.
     hint: Think of a clean room.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-story-tidy
   - type: story
     text: 'Toys lie all over the floor.
 
@@ -108,14 +112,17 @@ steps:
       text: A block
       category: box
       feedback: Yes. Blocks go in the box.
+      picture: is-g02-blocks
     - id: i2
       text: A torn wrapper
       category: bin
       feedback: Yes. Wrappers go in the bin.
+      picture: is-g02-litter
     - id: i3
       text: A toy car
       category: box
       feedback: Yes. Toys go in the box.
+      picture: is-g02-toy-car
     hint: Is it a toy or rubbish?
   - type: choice
     id: own
@@ -124,13 +131,16 @@ steps:
     options:
     - id: a
       text: Put it in a bin, with your grown-up.
+      picture: is-g02-bin
       correct: true
       feedback: Yes. Clean paths are good.
     - id: b
       text: Kick it into the grass.
+      picture: is-g02-garden
       feedback: The grass gets messy.
     - id: c
       text: Pick up sharp glass alone.
+      picture: is-g02-litter
       feedback: Never touch glass. Tell a grown-up.
     unsure: That is fine. Look at the pictures again.
     hint: Stay safe.
@@ -139,13 +149,16 @@ steps:
       options:
       - id: a
         text: Wipe it with a cloth.
+        picture: is-g02-towel
         correct: true
         feedback: Yes. Wipe it up.
       - id: b
         text: Leave a puddle.
+        picture: is-g02-puddle
         feedback: People may slip.
       - id: c
         text: Pour more on it.
+        picture: is-g02-cup-water
         feedback: That makes it worse.
 - id: my-work
   title: My work
@@ -166,3 +179,4 @@ recall:
 paper:
   title: Tidy corner
   text: Draw your tidy corner.
+adult_note: Never let your child pick up glass or sharp things.

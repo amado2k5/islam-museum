@@ -29,10 +29,12 @@ steps:
     options:
     - id: a
       text: Washing the hands.
+      picture: is-g02-wudu-hands
       correct: true
       feedback: Yes. Hands come early.
     - id: b
       text: Washing the feet.
+      picture: is-g02-wudu-feet
       feedback: Feet come at the end.
     unsure: That is fine. Look at the pictures again.
     hint: Look at card one.
@@ -40,6 +42,8 @@ steps:
   title: Story
   minutes: 2
   blocks:
+  - type: figure
+    asset: is-g02-wudu-hands
   - type: story
     text: 'Many Muslims wash in this order.
 
@@ -101,12 +105,16 @@ steps:
     items:
     - id: i1
       text: Hands
+      picture: is-g02-wudu-hands
     - id: i2
       text: Face
+      picture: is-g02-wudu-face
     - id: i3
       text: Arms
+      picture: is-g02-wudu-arms
     - id: i4
       text: Feet
+      picture: is-g02-wudu-feet
     orders:
     - - i1
       - i2
@@ -121,13 +129,16 @@ steps:
     options:
     - id: a
       text: Arms.
+      picture: is-g02-wudu-arms
       correct: true
       feedback: Yes. Arms come next.
     - id: b
       text: Feet.
+      picture: is-g02-wudu-feet
       feedback: Feet come last.
     - id: c
       text: Hands again.
+      picture: is-g02-wudu-hands
       feedback: Hands came first.
     unsure: That is fine. Look at the pictures again.
     hint: Look at the card strip.
@@ -136,13 +147,16 @@ steps:
       options:
       - id: a
         text: Feet.
+        picture: is-g02-wudu-feet
         correct: true
         feedback: Yes. Feet are last.
       - id: b
         text: Face.
+        picture: is-g02-wudu-face
         feedback: The face comes earlier.
       - id: c
         text: Hands.
+        picture: is-g02-wudu-hands
         feedback: Hands come first.
 - id: my-work
   title: My work
@@ -160,3 +174,4 @@ recall:
 paper:
   title: My step strip
   text: Draw four water drops in a row. Number them.
+adult_note: Say the order slowly. Say that families may differ in small ways.
