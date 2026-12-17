@@ -105,7 +105,7 @@ Details that differ between families or schools of law are called different.
 | 21 | What is zakat? | Say that it is a yearly share some Muslims give | B8; 9:60 |
 | 22 | What is sadaqah? | Say that it is a free gift; kind acts count | B6021 |
 | 23 | What kind of thing should we give? | Choose a good thing, not a spoiled one | 2:267 |
-| 24 | Why did some give food they loved? | Restate 76:8-9 | 76:8-9 |
+| 24 | Why did the people in these verses feed others? | Restate 76:8-9 | 76:8-9 |
 
 **Investigation:** make a giving list with no money: time, help, a smile. **Check:** A and B, five items each.
 **Likely error:** thinking giving needs money.
