@@ -1,0 +1,177 @@
+id: hd-g02.u5.l18
+unit: hd-g02.u5
+number: 18
+slug: go-back
+title: Three tries
+question: What if no one answers?
+outcome:
+  id: hd-g02.u5.o2
+  can: choose going back when no yes comes
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6245
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You knock and ask. Nobody says yes. What is kind?
+    options:
+    - id: a
+      text: Go back politely with your grown-up.
+      correct: true
+      feedback: Yes. Respect their space.
+    - id: b
+      text: Open the door a little.
+      feedback: Stay out until someone says yes.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'A report tells about asking to come in.
+
+
+      Ask up to three times.
+
+
+      If no yes comes, go back.
+
+
+      If someone says no, go back at once.
+
+
+      Maybe the people are busy or resting.
+
+
+      We do not know, and that is all right.
+
+
+      Sami visits his friend with his dad.
+
+
+      Sami knocks and asks, then waits.
+
+
+      He asks again and waits.
+
+
+      Still no answer comes.
+
+
+      Dad says, "Let us go home."
+
+
+      Sami feels a little sad, and that is all right.
+
+
+      They walk home together and try another day.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami goes back.
+    moves:
+    - label: Ask
+      text: He knocks and asks.
+    - label: No answer
+      text: Nobody says yes.
+    - label: Go
+      text: He goes home with Dad.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6245
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Knock and ask
+    - id: i2
+      text: Nobody says yes
+    - id: i3
+      text: Go back home with Dad
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Ask, no yes, go back.
+    hint: Think of Sami's visit.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: After three asks with no yes, what?
+    options:
+    - id: a
+      text: Go back.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Knock one more time, louder.
+      feedback: Three asks are the most.
+    - id: c
+      text: Look in through the window.
+      feedback: That is their private space.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: A neighbour says, "Not today." What helps?
+      options:
+      - id: a
+        text: Go home with your grown-up.
+        correct: true
+        feedback: Yes. They said no.
+      - id: b
+        text: Wait on the step until they change.
+        feedback: They said no. Go home.
+      - id: c
+        text: Call through the window.
+        feedback: Leave them in peace.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: 'Practise: knock, ask, and go back if no yes.'
+  - type: safety
+    title: Stay safe
+    text: Visit only with your grown-up. Go back together.
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: hd-g02.u5.l18.r1
+  q: In the report, how many asks at most?
+  a: Three.
+- id: hd-g02.u5.l18.r2
+  q: What if they say no?
+  a: Go back at once.
+paper:
+  title: Go back
+  text: Draw a door and a path home.
+adult_note: Explain that privacy means people have their own space.

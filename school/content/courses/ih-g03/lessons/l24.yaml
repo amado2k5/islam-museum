@@ -1,0 +1,157 @@
+id: ih-g03.u6.l24
+unit: ih-g03.u6
+number: 24
+slug: a-fair-market
+title: A fair market
+question: How can a market be fair?
+outcome:
+  id: ih-g03.u6.o4
+  can: choose a fair choice at a stall and say why
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: fair
+  term: fair
+  plain: treating each person rightly
+- id: price
+  term: price
+  plain: what you pay for something
+sources:
+- h:bukhari-2072-g03
+steps:
+- id: open
+  title: Three coins
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hana is playing shop with three pretend coins. She wants a small bag of dates. "What if the bag is not full?" she asks. Her dad says, "Let us think about a fair shop."
+  - type: figure
+    asset: is-g03-coins
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Hana get for the agreed price?
+    options:
+    - id: full
+      text: The amount she and the seller agreed on
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: half
+      text: Less than agreed, without being told
+      feedback: Then she would not get what was agreed.
+    - id: none
+      text: Any amount the seller likes
+      feedback: Then what they agreed is not kept.
+    unsure: Think about what she gives.
+    hint: She gives coins for a bag.
+- id: read
+  title: Read about fairness
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *price* is what you pay for something. *Fair* means each person is treated rightly.
+
+      Prophet Muhammad praised food earned by working with your own hands. That is honest work.
+
+      Now we add our own idea about a stall. A fair seller tells the truth about the goods. A fair buyer pays what was agreed.
+
+      Think about a stall with a small scale. The buyer wants the amount that was agreed. The seller wants the right price.
+
+      When both are honest, trust can grow. These ideas are our own. They help us practise.
+  - type: gloss
+    term: fair
+  - type: gloss
+    term: price
+  - type: source
+    ref: h:bukhari-2072-g03
+    teach_heading: What the report tells us
+    teach: Prophet Muhammad praised food earned by working with your own hands. The stall ideas in this lesson are our own.
+  - type: example
+    title: Watch how
+    setup: A seller sees one date in the bag is squashed.
+    moves:
+    - label: Honest words
+      text: '"One date is squashed. Here is a good one."'
+    - label: Why fair
+      text: The buyer knows the truth.
+- id: picture
+  title: Ideas for a fair stall
+  minutes: 3
+  blocks:
+  - type: text
+    text: The circle shows ideas for a fair market. These are our ideas.
+  - type: figure
+    asset: ih-g03-u6-fair
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: A seller says, "This cloth has a small tear." Which idea is this?
+    options:
+    - id: words
+      text: Honest words
+      correct: true
+      feedback: Yes. The seller tells the truth.
+    - id: full
+      text: Full amount
+      feedback: This is about telling, not about how much.
+    - id: own
+      text: Agreed price
+      feedback: This is about telling, not about paying.
+    unsure: What did the seller do with words?
+    hint: Think about what the seller did.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Karim sells pretend juice. A buyer agreed to pay for a full cup. It is half full. What is fair?
+    options:
+    - id: fill
+      text: Fill it, or tell the buyer and agree again
+      correct: true
+      feedback: Yes. The buyer knows and can choose.
+    - id: hide
+      text: Hide it behind the others
+      feedback: Hiding it would trick the buyer.
+    - id: same
+      text: Sell it as full
+      feedback: That is not true and not fair.
+    unsure: What should the buyer know?
+    hint: Think about what was agreed.
+    reason:
+      prompt: Why is that fair?
+      options:
+      - id: truth
+        text: The buyer knows the truth and can choose.
+        correct: true
+        feedback: Yes. No one is tricked.
+      - id: fast
+        text: It makes the sale quicker.
+        feedback: Being quick does not make it fair.
+    retry:
+      prompt: A buyer agreed to pay two coins for a pear. She takes it. What is fair?
+      options:
+      - id: two
+        text: Pay the two coins
+        correct: true
+        feedback: Yes. The buyer keeps the deal.
+      - id: one
+        text: Slip the seller one coin only
+        feedback: That breaks the deal.
+      - id: later
+        text: Walk away without paying
+        feedback: The seller has not been paid.
+recall:
+- id: ih-g03.u6.l24.r1
+  q: What is a price?
+  a: What you pay for something.
+- id: ih-g03.u6.l24.r2
+  q: Name one fair thing a seller can do.
+  a: Tell the truth about the goods.
+paper:
+  title: A fair sign
+  text: Draw a sign for a stall. Write one fair rule on it. Say why you chose that rule.

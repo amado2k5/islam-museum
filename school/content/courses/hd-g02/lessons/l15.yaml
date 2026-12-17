@@ -1,0 +1,179 @@
+id: hd-g02.u4.l15
+unit: hd-g02.u4
+number: 15
+slug: few-and-many
+title: Few and many
+question: 'Few people or many: who greets first?'
+outcome:
+  id: hd-g02.u4.o3
+  can: say that in the report the smaller group greets first
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms:
+- id: group
+  term: group
+  plain: people or things together
+sources:
+- h:bukhari-6232
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Two children and six children. Which group is smaller?
+    options:
+    - id: a
+      text: The two children.
+      correct: true
+      feedback: Yes. Two is fewer.
+    - id: b
+      text: The six children.
+      feedback: Six is more than two.
+    unsure: That is fine. The story will help you.
+    hint: Count each group in your head.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-two-cups
+  - type: story
+    text: 'The report also speaks of groups.
+
+
+      The smaller group greets the bigger group.
+
+
+      Few means a small number.
+
+
+      Fewer means a smaller number than the other group.
+
+
+      Many means a big number.
+
+
+      Two children come to a family meal with their mum.
+
+
+      That makes three people.
+
+
+      Six people sit at the table.
+
+
+      Three is fewer than six.
+
+
+      So the three say hello first.
+
+
+      The six smile and greet them back.
+
+
+      The children can say hello together.
+
+
+      Their mum can help them start.'
+  - type: gloss
+    term: group
+  - type: example
+    title: Watch how
+    setup: Watch the groups.
+    moves:
+    - label: Few
+      text: Two children and Mum.
+    - label: Many
+      text: Six at the table.
+    - label: First
+      text: The three greet first.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6232
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: In the report, which group greets first?
+    options:
+    - id: a
+      text: The small group.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The big group.
+      feedback: The big group may answer. The report asks the small group.
+    - id: c
+      text: The group with the oldest person.
+      feedback: This report speaks of group size.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Three friends meet a family of six. In the report, who greets first?
+    options:
+    - id: a
+      text: The three friends.
+      correct: true
+      feedback: Yes. Three is fewer.
+    - id: b
+      text: The family of six.
+      feedback: Six is more than three.
+    - id: c
+      text: The family, because it is at home.
+      feedback: Count the people in each group.
+    unsure: That is fine. Listen to the story again.
+    hint: Count each group.
+    retry:
+      prompt: One child meets four friends. In the report, who starts?
+      options:
+      - id: a
+        text: The one child.
+        correct: true
+        feedback: Yes. One is fewer.
+      - id: b
+        text: The four friends.
+        feedback: Four is more than one.
+      - id: c
+        text: The tallest child.
+        feedback: Height does not count here.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "The small group says hello first."
+  - type: figure
+    asset: hd-g02-two-cups
+recall:
+- id: hd-g02.u4.l15.r1
+  q: What does few mean?
+  a: A small number.
+- id: hd-g02.u4.l15.r2
+  q: 'In the report, who greets first: few or many?'
+  a: The few.
+paper:
+  title: Cups
+  text: Draw two cups and six cups.
+adult_note: Count cups together. A greeting is welcome from anyone.

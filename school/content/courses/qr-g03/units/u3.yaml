@@ -1,0 +1,297 @@
+id: qr-g03.u3
+number: 3
+slug: unit-3
+title: Long sounds
+question: What shows that a sound is longer?
+intro: |
+  Do Unit 2 first. Some sounds are held a bit longer.
+  You learn how alif, waw and ya can help. You sort short and long shapes.
+lessons:
+- qr-g03.u3.l9
+- qr-g03.u3.l10
+- qr-g03.u3.l11
+- qr-g03.u3.l12
+likely_error: Thinking a child must measure the length alone.
+repair: A teacher or reciter shows how long to hold it.
+summary_points:
+- In our examples, alif after a fatha makes a long aa.
+- In our examples, waw after a damma makes a long oo.
+- In our examples, ya after a kasra makes a long ee.
+- A reciter shows how long to hold a sound.
+key_visual: qr-g03-u3-short-long
+handout:
+  title: Short and long lines
+  task: |
+    Draw a short line and a long line. Write a short shape by the short line. Write a long shape by the long line.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u3.inv
+  title: Short and long pairs
+  minutes: 15
+  brief: Show short and long with a short line and a long line.
+  steps:
+  - id: sorting
+    title: Sort the helpers
+    minutes: 5
+    blocks:
+    - type: sort
+      id: pairs
+      evidence: guided
+      prompt: Which helper goes with each sign?
+      categories:
+      - id: alif
+        label: Alif
+      - id: waw
+        label: Waw
+      - id: ya
+        label: Ya
+      items:
+      - id: f
+        text: Fatha
+        category: alif
+        feedback: Alif follows a fatha.
+      - id: d
+        text: Damma
+        category: waw
+        feedback: Waw follows a damma.
+      - id: k
+        text: Kasra
+        category: ya
+        feedback: Ya follows a kasra.
+      hint: Remember each long sound lesson.
+  - id: draw
+    title: Draw your two lines
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u3-short-long
+    - type: text
+      text: |
+        Copy {w:ba-a} by a short line. Copy {w:long-a} by a long line.
+        Do the same with {w:ba-i} and {w:long-i}. Circle each helper letter.
+    - type: teachback
+      id: tell
+      prompt: Show your lines and tell what makes a sound long.
+      model: |
+        The alif makes baa longer than ba. The ya makes bii longer than bi.
+        A reciter shows how long.
+      criteria:
+      - Each long shape is by a long line.
+      - It circles the helper letters.
+      - It says a reciter can show the length.
+  product: A page with two short shapes and two long shapes.
+  self_check:
+  - I matched short and long lines.
+  - I circled the helper letters.
+  - I asked a reciter, or saved the sound for later.
+  - I did not have to time it alone.
+  paper: Copy {w:ba-u} and {w:long-u}. Circle the waw.
+checks:
+  a:
+    id: qr-g03.u3.ca
+    title: Check A
+    items:
+    - id: qr-g03.u3.ca.1
+      goal: qr-g03.u3.o1
+      kind: recall
+      rationale: Recall of the long aa helper.
+      type: choice
+      prompt: Which helper follows a fatha for a long aa?
+      options:
+      - id: a
+        text: Alif.
+        correct: true
+        feedback: Yes. Alif.
+      - id: w
+        text: Waw.
+        feedback: Waw goes with damma.
+      - id: y
+        text: Ya.
+        feedback: Ya goes with kasra.
+      unsure: Think of the tall letter.
+      hint: It stands straight.
+    - id: qr-g03.u3.ca.2
+      goal: qr-g03.u3.o3
+      kind: meaning
+      rationale: Meaning of the long sound made by ya.
+      type: choice
+      prompt: What does a ya after a kasra make?
+      options:
+      - id: ee
+        text: A long ee.
+        correct: true
+        feedback: Yes. A long ee.
+      - id: oo
+        text: A long oo.
+        feedback: That comes from waw.
+      - id: aa
+        text: A long aa.
+        feedback: That comes from alif.
+      unsure: Kasra is the i sound.
+      hint: Which long sound is like i?
+    - id: qr-g03.u3.ca.3
+      goal: qr-g03.u3.o2
+      kind: source
+      show: q:107:5
+      rationale: Finding the long oo in a verse.
+      type: choice
+      prompt: Find sahun, the last word. Which letter comes just before its last letter?
+      options:
+      - id: w
+        text: Waw.
+        correct: true
+        feedback: Yes. A waw follows the damma.
+      - id: a
+        text: Alif.
+        feedback: The alif in this word holds a long aa.
+      - id: n
+        text: Noon at the end.
+        feedback: The last letter is not a helper.
+      unsure: Which helper goes with a curl?
+      hint: It has a round head.
+    - id: qr-g03.u3.ca.4
+      goal: qr-g03.u3.o4
+      kind: apply
+      rationale: Sorting a new pair.
+      type: choice
+      prompt: Which shape is long?
+      options:
+      - id: l
+        text: '{w:long-i}'
+        correct: true
+        feedback: Yes. It has the helper ya.
+      - id: s
+        text: '{w:ba-i}'
+        feedback: It has only the kasra.
+      - id: t
+        text: '{w:ba-u}'
+        feedback: It has only the damma.
+      unsure: Look for two letters.
+      hint: A helper follows the sign.
+    - id: qr-g03.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the error of measuring alone.
+      type: choice
+      prompt: Sami is unsure how long to hold a sound. What helps?
+      options:
+      - id: t
+        text: Ask a teacher or reciter to show him.
+        correct: true
+        feedback: Yes. They can show the length.
+      - id: c
+        text: Guess a number of seconds alone.
+        feedback: He does not need to measure alone.
+      - id: k
+        text: Always hold it as long as he can.
+        feedback: Holding too long is not the way. A reciter shows.
+      unsure: Who knows the sound well?
+      hint: Think about a grown-up who recites.
+  b:
+    id: qr-g03.u3.cb
+    title: Check B
+    items:
+    - id: qr-g03.u3.cb.1
+      goal: qr-g03.u3.o2
+      kind: recall
+      rationale: Recall of the waw helper.
+      type: choice
+      prompt: Which letter goes with a damma for a long oo?
+      options:
+      - id: w
+        text: Waw.
+        correct: true
+        feedback: Yes. Waw.
+      - id: a
+        text: Alif.
+        feedback: Alif goes with fatha.
+      - id: y
+        text: Ya.
+        feedback: Ya goes with kasra.
+      unsure: Think of the water jug.
+      hint: It has a tail.
+    - id: qr-g03.u3.cb.2
+      goal: qr-g03.u3.o1
+      kind: meaning
+      rationale: Meaning of long sound.
+      type: choice
+      prompt: What is a long sound?
+      options:
+      - id: l
+        text: A sound held a bit longer.
+        correct: true
+        feedback: Yes. It lasts longer.
+      - id: h
+        text: A sound that is very high.
+        feedback: High is about pitch, not length.
+      - id: n
+        text: A sound that is not said.
+        feedback: A long sound is said and held.
+      unsure: Think about two paths.
+      hint: It is about time.
+    - id: qr-g03.u3.cb.3
+      goal: qr-g03.u3.o4
+      kind: source
+      show: q:107:2
+      rationale: Spotting a long sound in a given verse.
+      type: choice
+      prompt: Find al-yatim, the last word. Which letter comes just before its last letter?
+      options:
+      - id: y
+        text: Ya.
+        correct: true
+        feedback: Yes. It follows a kasra.
+      - id: t
+        text: Ta.
+        feedback: Ta carries the kasra. The helper comes after.
+      - id: m
+        text: Meem at the end.
+        feedback: The last letter is not the helper.
+      unsure: Which letter follows the line below?
+      hint: We learned it with kasra.
+    - id: qr-g03.u3.cb.4
+      goal: qr-g03.u3.o3
+      kind: apply
+      rationale: Sorting a new written shape.
+      type: sort
+      prompt: Short or long?
+      categories:
+      - id: s
+        label: Short
+      - id: l
+        label: Long
+      items:
+      - id: a
+        text: '{w:long-u}'
+        category: l
+        feedback: A waw helps the damma.
+      - id: b
+        text: '{w:ba-a}'
+        category: s
+        feedback: A fatha only.
+      - id: c
+        text: '{w:long-a}'
+        category: l
+        feedback: An alif helps the fatha.
+      hint: Look for a second letter.
+    - id: qr-g03.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of the rule to a friend.
+      type: choice
+      prompt: A friend sees {w:ba-i}. No ya follows. What fits?
+      options:
+      - id: n
+        text: It is our short shape.
+        correct: true
+        feedback: Yes. Our long shape has a ya after it.
+      - id: y
+        text: It is long, because the line is below.
+        feedback: The line gives a short i. Look for a ya.
+      - id: m
+        text: It is long, because ba is always long.
+        feedback: Ba can be short or long. Look for a helper.
+      unsure: What made the long ee?
+      hint: Look for a second letter.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g03/review-log.json" }

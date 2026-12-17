@@ -1,0 +1,160 @@
+id: ih-g03.u1.l1
+unit: ih-g03.u1
+number: 1
+slug: where-the-travellers-went
+title: The road to Madinah
+question: Where did the travellers go?
+outcome:
+  id: ih-g03.u1.o1
+  can: put Makkah and then Madinah in order on a road
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: journey
+  term: journey
+  plain: going from one place to another
+- id: madinah
+  term: Madinah
+  plain: the city where the travellers arrived
+- id: hijrah
+  term: Hijrah
+  plain: the move from Makkah to Madinah
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Think back
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami has a picture of a sandy road. His teacher reminds him of an old story. Early Muslims lived in the city of Makkah. Later they moved to the city of Madinah.
+  - type: figure
+    asset: ih-g03-road
+    caption: An imagined road. It does not show a real place.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Think back. Which city did the travellers leave behind?
+    options:
+    - id: a
+      text: Makkah
+      correct: true
+      feedback: Yes. They left Makkah and went to Madinah.
+    - id: b
+      text: Madinah
+      feedback: Madinah is where the road ends. Which city came first?
+    - id: c
+      text: Quba
+      feedback: Quba is a place near Madinah. It comes later on the road.
+    unsure: Think of the city where the early Muslims lived first.
+    hint: It is where the road begins.
+- id: read
+  title: Read about the road
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *journey* is going from one place to another. Life in Makkah had become hard for the Muslims. They needed a safe place.
+
+
+      Prophet Muhammad made a journey with his friend Abu Bakr. Others helped them on the way. They left Makkah and travelled to *Madinah*.
+
+
+      This move is called the *Hijrah*. Many Muslims had already moved before them.
+
+
+      A road has a start and an end. The start is where you leave. The end is where you arrive.'
+  - type: more
+    title: From the museum record of the journey
+    text: The travellers stopped at Quba, near Madinah. Later they went into the city. People there welcomed Prophet Muhammad with joy.
+    source: w:museum-records
+  - type: gloss
+    term: journey
+  - type: gloss
+    term: madinah
+  - type: gloss
+    term: hijrah
+  - type: example
+    title: Watch how
+    setup: Huda walks from the library to the park.
+    moves:
+    - label: Start
+      text: She starts at the library.
+    - label: End
+      text: She ends at the park. The library comes first.
+- id: picture
+  title: Follow the road
+  minutes: 2
+  blocks:
+  - type: text
+    text: These cards show three places we remember, in order. Not every stop is shown.
+  - type: figure
+    asset: ih-g03-u1-road
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which place is shown next after Makkah on these cards?
+    options:
+    - id: a
+      text: Quba
+      correct: true
+      feedback: Yes. Quba comes next, near Madinah.
+    - id: b
+      text: Madinah
+      feedback: Madinah is the last card. Look just after the first card.
+    - id: c
+      text: Makkah
+      feedback: Makkah is the start. Look for the next card.
+    unsure: Put your finger on the first card. Follow the arrow.
+    hint: Read the cards from left to right.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lena draws the road. Which city does she draw at the start?
+    options:
+    - id: a
+      text: Makkah
+      correct: true
+      feedback: Yes. The travellers started in Makkah.
+    - id: b
+      text: Madinah
+      feedback: Madinah is where they arrived. It goes at the end.
+    - id: c
+      text: Quba
+      feedback: Quba is on the way, close to Madinah.
+    unsure: Where did the journey begin?
+    hint: The start is the place they left.
+    reason:
+      prompt: Why does that city go first?
+      options:
+      - id: a
+        text: They left from there.
+        correct: true
+        feedback: Yes. A journey starts where you leave from.
+      - id: b
+        text: That is where they arrived.
+        feedback: The place where you arrive goes at the end.
+    retry:
+      prompt: Omar draws a walk from his class to the hall. What goes first?
+      options:
+      - id: a
+        text: The class
+        correct: true
+        feedback: Yes. He leaves from the class.
+      - id: b
+        text: The hall
+        feedback: The hall is where he arrives.
+recall:
+- id: ih-g03.u1.l1.r1
+  q: Which city did the travellers leave?
+  a: Makkah.
+- id: ih-g03.u1.l1.r2
+  q: Where did they arrive?
+  a: In Madinah.
+paper:
+  title: My picture road
+  text: Draw a road. Write Makkah at one end. Write Madinah at the other. Add an arrow. Say why the arrow points that way.

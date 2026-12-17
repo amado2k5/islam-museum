@@ -1,0 +1,151 @@
+id: ih-g04.u6.l22
+unit: ih-g04.u6
+number: 22
+slug: the-chosen-start
+title: The chosen start
+question: Which start did the Companions choose?
+outcome:
+  id: ih-g04.u6.o2
+  can: give the report's answer about where the count began
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: companions
+  term: Companions
+  plain: people who met Prophet Muhammad while believing in him, and died as Muslims
+- id: arrival
+  term: arrival
+  plain: the time when someone reaches a place
+- id: hijrah
+  term: Hijrah
+  plain: the move of Prophet Muhammad from Makkah to Madinah
+sources:
+- h:bukhari-3934
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - { type: figure, asset: is-g04-pic-travel-bag, caption: "A picture to look at." }
+  - type: story
+    text: Three pupils guess where the Muslim count of years begins. Each pupil names a different moment. Their teacher says, "Let us look for a source."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which guess do you make?
+    options:
+    - id: arrive
+      text: The arrival of Prophet Muhammad in Madinah.
+      correct: true
+      feedback: Yes. Read on to see the report.
+    - id: sent
+      text: The day Prophet Muhammad was sent.
+      feedback: The report names this day, and says it was not chosen.
+    - id: death
+      text: The time Prophet Muhammad passed away.
+      feedback: The report names this time, and says it was not chosen.
+    unsure: Which moment might people choose to begin from?
+    hint: Read the report to find out.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - { type: figure, asset: ih-g04-pic-oasis-palms, caption: "A pretend view, not a picture of Madinah." }
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions did not start from the day he was sent. They did not start from his passing away. They chose the year he arrived in Madinah as year 1.
+    applies: This answers our question. The report does not say why, so we do not add a reason.
+  - type: gloss
+    term: companions
+  - type: gloss
+    term: arrival
+  - type: gloss
+    term: hijrah
+  - type: text
+    text: Here, sent means sent by Allah as a prophet. The journey to Madinah is called the Hijrah. So Muslim years are often called Hijri years. Year 1 begins with the month Muharram. That was before he arrived, in the same year.
+  - type: text
+    text: 'The report names three moments. Two were not chosen. One was chosen. Reading all three helps us avoid a mix-up. Remember the middle one: the arrival in Madinah. So if someone names another start, you can check it. You can point to the report and its narrator.'
+  - type: figure
+    asset: ih-g04-u6-three-starts
+  - type: example
+    title: A worked example
+    setup: A pupil says, "They counted from the day he was sent."
+    moves:
+    - label: Check the report
+      text: It says they did not start from that day.
+    - label: Correct it
+      text: Their year 1 is the year he arrived in Madinah.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: How do we know which event's year was chosen as year 1?
+    options:
+    - id: report
+      text: The report in al-Bukhari says so.
+      correct: true
+      feedback: Yes. It names the arrival, and year 1 is that year.
+    - id: guess
+      text: It is the guess most pupils make.
+      feedback: A popular guess is not a source.
+    - id: oldest
+      text: A poster on a wall says so.
+      feedback: A poster may repeat a guess. Check where the answer comes from.
+    unsure: What did you read?
+    hint: Look for where the answer was written.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A poster says, "The Muslim count began from the birth of Prophet Muhammad." What do you answer?
+    options:
+    - id: arrive
+      text: The report says year 1 is the year he arrived in Madinah.
+      correct: true
+      feedback: Yes. That is the start the report gives.
+    - id: 'yes'
+      text: Yes, every count begins with a birth.
+      feedback: Some counts may, but this report names the arrival.
+    - id: sent
+      text: No, it began from the day he was sent.
+      feedback: The report says they did not start from that day.
+    unsure: What did the report name as the start?
+    hint: Ask what the report names, and what it leaves out.
+    reason:
+      prompt: What supports your answer?
+      options:
+      - id: src
+        text: A report in Sahih al-Bukhari, narrated by Sahl ibn Sad.
+        correct: true
+        feedback: Yes. It names a book and a narrator.
+      - id: feel
+        text: It feels right to me.
+        feedback: A feeling cannot be checked. A source can.
+    retry:
+      prompt: A card says the count began when Prophet Muhammad passed away. What is right?
+      options:
+      - id: arr
+        text: Year 1 is the year he arrived in Madinah.
+        correct: true
+        feedback: Yes. The report says the passing away was not chosen.
+      - id: same
+        text: The card is right.
+        feedback: The report says that time was not chosen.
+recall:
+- id: ih-g04.u6.l22.r1
+  q: Which event's year did the Companions choose as year 1?
+  a: Prophet Muhammad's arrival in Madinah. Year 1 is that year.
+- id: ih-g04.u6.l22.r2
+  q: Name one start that was not chosen.
+  a: The day he was sent, or the time he passed away.
+paper:
+  title: Make three cards
+  text: Write one start on each of three cards. Circle the card the report gives.

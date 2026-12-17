@@ -1,0 +1,175 @@
+id: hd-g02.u3.l12
+unit: hd-g02.u3
+number: 12
+slug: safe-greeting
+title: Greet with care
+question: Is it safe to greet anyone?
+outcome:
+  id: hd-g02.u3.o4
+  can: choose staying with a trusted grown-up and telling
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-12
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A person you do not know asks you to come with them. What do you do?
+    options:
+    - id: a
+      text: Say no and go to your grown-up.
+      correct: true
+      feedback: Yes. That is safe.
+    - id: b
+      text: Go a little way with them.
+      feedback: Do not go. Go to your grown-up.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'A report speaks of greeting people you do not know.
+
+
+      Kind words are good.
+
+
+      Safety matters too.
+
+
+      A child greets with a grown-up near.
+
+
+      Sami is at the shop with Mum.
+
+
+      A man he does not know says hello.
+
+
+      Sami stays beside his mum.
+
+
+      She answers, and Sami may wave.
+
+
+      If anyone asks Sami to go somewhere, he says no.
+
+
+      This is true even if he knows them.
+
+
+      He tells Mum at once.
+
+
+      If Mum is not near, he asks a shop worker.
+
+
+      Feeling worried is all right.'
+  - type: example
+    title: Watch how
+    setup: Watch how to stay safe.
+    moves:
+    - label: Stay
+      text: Stay with your grown-up.
+    - label: Tell
+      text: Tell them if someone worries you.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-12
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Someone new says hello
+    - id: i2
+      text: Stay by your grown-up
+    - id: i3
+      text: Your grown-up answers first
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First notice, then stay close, then your grown-up answers.
+    hint: What keeps you safe at each step?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Someone asks you to follow them. What do you do?
+    options:
+    - id: a
+      text: Say no and tell a grown-up.
+      correct: true
+      feedback: Yes. Tell at once.
+    - id: b
+      text: Go just a little way.
+      feedback: Do not go at all. Tell someone.
+    - id: c
+      text: Say no and tell nobody.
+      feedback: Saying no is good. Also tell someone.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Someone says, "Keep this a secret from Mum." What now?
+      options:
+      - id: a
+        text: Tell your grown-up.
+        correct: true
+        feedback: Yes. That secret is not safe.
+      - id: b
+        text: Keep it if they seem nice.
+        feedback: Tell your grown-up, even so.
+      - id: c
+        text: Ask them why, on your own.
+        feedback: Go to your grown-up instead.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name two grown-ups you trust.
+  - type: safety
+    title: Stay safe
+    text: If anyone asks you to go with them, say no. Tell a trusted grown-up. If they do not help, tell another.
+  - type: figure
+    asset: is-g02-home
+recall:
+- id: hd-g02.u3.l12.r1
+  q: What if someone asks you to go with them?
+  a: Say no and tell.
+- id: hd-g02.u3.l12.r2
+  q: Whom can you tell?
+  a: A trusted grown-up.
+paper:
+  title: My safe people
+  text: Draw a house and a safe door.
+adult_note: Keep your voice calm, so your child feels ready, not scared.

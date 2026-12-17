@@ -1,0 +1,172 @@
+id: ih-g04.u3.l12
+unit: ih-g04.u3
+number: 12
+slug: fair-leading
+title: A fair step
+question: What can a leader do to be fair?
+outcome:
+  id: ih-g04.u3.o4
+  can: choose a fair step a leader can take before deciding
+minutes: 11
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g04/review-log.json" }
+terms:
+- id: fair
+  term: fair
+  plain: treating people in a just way, without favouring some
+- id: counsel
+  term: counsel
+  plain: talking together and listening before deciding
+sources:
+- q:42:38
+steps:
+- id: open
+  title: Only one swing
+  minutes: 2
+  blocks:
+  - { type: figure, asset: ih-g04-pic-idea-basket, caption: "Many ideas gathered in one place." }
+  - type: story
+    text: |-
+      A pretend club leader must pick a new meeting time.
+
+      Some members can come on Monday. Others can come only on Tuesday.
+
+      The leader likes Monday best. But the club belongs to all of its members.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the leader do first?
+    options:
+    - id: ask
+      text: Ask the members and listen to them.
+      correct: true
+      feedback: Yes. Listening comes first. Now read the verse.
+    - id: pick
+      text: Pick the leader's own favourite day.
+      feedback: Then some members may be left out.
+    - id: friend
+      text: Pick the day most of them liked last year.
+      feedback: Needs may have changed. Ask the members now.
+    unsure: Who is changed by the choice?
+    hint: Think about who knows which days work.
+- id: read
+  title: Read the verse
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:42:38
+    teach: This verse describes people who answer the call of their Lord. It says they keep up prayer and spend from what they are given. It also says their affairs are a matter of counsel.
+    applies: In this lesson we use the part about counsel. We talk and listen before we decide.
+  - type: text
+    text: |-
+      Being fair does not mean that everyone gets the same answer they wanted. It means each person is treated in a just way.
+
+      A leader can listen to all, think, and then decide. After that, the leader can tell the group why.
+
+      Sometimes two needs clash. A fair leader looks for a plan that helps both, if one can be found.
+
+      An open reason helps others trust the choice.
+  - type: gloss
+    term: counsel
+  - type: gloss
+    term: fair
+  - type: figure
+    asset: ih-g04-u3-fair
+  - type: example
+    title: A worked example
+    setup: A leader must share out turns with a ball.
+    moves:
+    - label: Ask
+      text: What does each player need?
+    - label: Listen
+      text: Hear every answer, not only the loud ones.
+    - label: Decide
+      text: Make turns so everyone gets one.
+- id: try
+  title: Fair or not?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: fairsort
+    evidence: guided
+    prompt: Is each step fair?
+    categories:
+    - id: fair
+      label: A fair step
+    - id: not
+      label: Not a fair step
+    items:
+    - id: i1
+      text: Ask every member which days work.
+      category: fair
+      feedback: Everyone gets to speak.
+    - id: i2
+      text: Listen only to the leader's friends.
+      category: not
+      feedback: Some members are left out.
+    - id: i3
+      text: Say the plan and why, so members understand.
+      category: fair
+      feedback: Members can see how it was decided.
+    - id: i4
+      text: Decide before anyone speaks.
+      category: not
+      feedback: Nobody's ideas are heard.
+    hint: Ask who gets to speak in each step.
+- id: new
+  title: A garden leader
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend garden leader must share out watering days. What is fair?
+    options:
+    - id: ask
+      text: Ask every helper, then share the days with care.
+      correct: true
+      feedback: Yes. Listening first helps the sharing be fair.
+    - id: own
+      text: Keep the easy days for the leader.
+      feedback: That favours one person.
+    - id: first
+      text: Give every helper the same day, without asking.
+      feedback: It looks equal, but some helpers may not be free then.
+    unsure: Think about every helper.
+    hint: A fair step gives each person a chance to speak.
+    reason:
+      prompt: Why is that fair?
+      options:
+      - id: heard
+        text: Every helper is heard before the days are shared.
+        correct: true
+        feedback: Yes. Counsel means talking and listening.
+      - id: fast
+        text: Every helper gets exactly the day they want.
+        feedback: Sometimes needs clash, so not everyone gets their wish.
+      - id: rule
+        text: The leader has already decided, and then tells them.
+        feedback: Then listening could not change anything.
+    retry:
+      prompt: Another one. A leader must choose a class trip. What is fair?
+      options:
+      - id: hear
+        text: Hear the class, think, then tell why.
+        correct: true
+        feedback: Yes. This is listening before deciding.
+      - id: hide
+        text: Choose alone and keep the reason secret.
+        feedback: Nobody is heard.
+      - id: loud
+        text: Ask one pupil to speak for everyone.
+        feedback: One pupil may not know what others need.
+recall:
+- id: ih-g04.u3.l12.r1
+  q: What does counsel mean?
+  a: Talking together and listening before deciding.
+- id: ih-g04.u3.l12.r2
+  q: What is one fair step for a leader?
+  a: Ask and listen to the people the choice changes.
+paper:
+  title: Three fair steps
+  text: Fold a paper into three parts. Write ask, listen and decide, one in each part. Draw a small sign under each.

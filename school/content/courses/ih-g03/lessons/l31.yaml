@@ -1,0 +1,157 @@
+id: ih-g03.u8.l31
+unit: ih-g03.u8
+number: 31
+slug: when-we-are-not-sure
+title: When we are not sure
+question: When are we not sure of the order?
+outcome:
+  id: ih-g03.u8.o3
+  can: say we are not sure when sources do not settle an order
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: brotherhood
+  term: brotherhood bond
+  plain: a pairing of two people as brothers
+- id: source
+  term: source
+  plain: something we use to learn about the past
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A missing number
+  minutes: 2
+  blocks:
+  - type: story
+    text: Reem sees a picture of two garden paths. She walked both on a trip. "Which did we walk first?" she asks. Nobody remembers, and there is no note. Her dad says, "Then we say we are not sure."
+  - type: figure
+    asset: is-g03-garden-paths
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Reem say if nobody knows?
+    options:
+    - id: unsure
+      text: I am not sure which came first.
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: gate
+      text: The path with flowers, because I like flowers.
+      feedback: Liking something does not tell the order.
+    - id: make
+      text: I will make up an order.
+      feedback: A made-up order may be wrong.
+    unsure: Think about what she knows.
+    hint: What does Reem have to go on?
+- id: read
+  title: Read about two events
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *source* is something we use to learn about the past. In Madinah, newcomers and helpers were paired. This was a *brotherhood bond*. An agreement was also made with neighbours.
+
+      The mosque was built in Madinah too. All three came after the Hijrah. Our records do not put all three in order.
+
+      So we say, "We are not sure which came first." That is an honest answer. Other books may say more.
+
+      It is fine not to know something. A careful reader says so. A guess can sound certain and still be wrong.
+
+      On a strip, you can place a question mark between two cards. It shows your doubt clearly. We do not fill a gap with a guess. We can say what we know.
+  - type: gloss
+    term: brotherhood
+  - type: gloss
+    term: source
+  - type: more
+    title: What the museum's records say
+    text: Newcomers and helpers were paired as brothers. An agreement was also made among Muslims and Jewish neighbours.
+    source: w:museum-records
+  - type: example
+    title: Watch how
+    setup: Kai has two dry leaves and no dates.
+    moves:
+    - label: What he knows
+      text: Both leaves fell.
+    - label: What he says
+      text: I am not sure which fell first.
+- id: picture
+  title: Two cards with no order
+  minutes: 3
+  blocks:
+  - type: text
+    text: These cards sit side by side. No arrow joins them.
+  - type: figure
+    asset: ih-g03-u8-unsure
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What can we say about these two cards?
+    options:
+    - id: unsure
+      text: We are not sure which came first.
+      correct: true
+      feedback: Yes. Our records do not settle it.
+    - id: pair
+      text: The pairing surely came first.
+      feedback: Our records do not say that.
+    - id: agree
+      text: The agreement surely came first.
+      feedback: Our records do not say that either.
+    unsure: Look for an arrow. Is there one?
+    hint: Ask what our records tell us about these two.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Two drawings have no dates. Nobody remembers which was made first. What do you say?
+    options:
+    - id: unsure
+      text: I am not sure.
+      correct: true
+      feedback: Yes. That is honest.
+    - id: big
+      text: The bigger one was first.
+      feedback: Size does not show when it was made.
+    - id: red
+      text: The red one was first.
+      feedback: A colour does not show the order.
+    unsure: What would tell you the order?
+    hint: Without a date or a memory, can you know?
+    reason:
+      prompt: Why?
+      options:
+      - id: know
+        text: Nothing tells us the order.
+        correct: true
+        feedback: Yes. So we do not guess.
+      - id: bore
+        text: We can tell by looking.
+        feedback: Looking at drawings does not show when they were made.
+    retry:
+      prompt: A note says the seed was planted, then watered. What do you say?
+      options:
+      - id: know
+        text: Planting came first.
+        correct: true
+        feedback: Yes. The note tells the order.
+      - id: unsure
+        text: Nobody can know.
+        feedback: This note does tell the order.
+      - id: water
+        text: Watering came first.
+        feedback: Read the word then in the note.
+recall:
+- id: ih-g03.u8.l31.r1
+  q: Which came first, the pairing or the agreement?
+  a: We are not sure.
+- id: ih-g03.u8.l31.r2
+  q: What is a source?
+  a: Where we find out what happened.
+paper:
+  title: Honest labels
+  text: Draw two cards with a question mark between them. Write Not sure under them. Say why in one sentence.
