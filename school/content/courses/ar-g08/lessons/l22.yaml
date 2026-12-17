@@ -1,0 +1,155 @@
+id: ar-g08.u6.l22
+unit: ar-g08.u6
+number: 22
+slug: the-tied-ta-opens
+title: "The tied ta opens"
+question: "What happens to a tied ta?"
+outcome:
+  id: ar-g08.u6.o2
+  can: write a feminine noun with an open ta before an attached ending
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: tied, term: tied ta, plain: "the rounded t letter at the end of many feminine words" }
+  - { id: open, term: open ta, plain: "the ordinary t letter" }
+  - { id: ending, term: attached ending, plain: "a small ending joined to a word to show the owner" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card that looks odd
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina, a made-up museum helper, has two cards. One says a city. The other says his city. She holds them side by side and sees that more than an ending has been added: one letter in the middle of the second card no longer looks as it did at the end of the first.
+      - type: words
+        title: The two cards
+        entries: [madina, madina-hu]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Compare the Arabic on the two cards. Guess: what happened to the last letter of the first word?"
+        options:
+          - { id: shape, text: "It changed its shape.", correct: true, feedback: "Yes. The t is still there, written in another way, with the ending after it." }
+          - { id: gone, text: "It was dropped.", feedback: "The t sound is still heard in the second word, and a letter for it is still written." }
+          - { id: end, text: "It moved to the very end.", feedback: "The end of the second word is the new ending. Look just before it." }
+        unsure: "Find the letter for t in each word."
+        hint: "Ask which sound of the first word you still hear in the second."
+
+  - id: read
+    title: From tied to open
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Many feminine words end with a **tied ta**: a rounded letter with two dots that stands only at the end of a word. In the dictionary forms you hear it as -atun. It is a common clue to a feminine word, not a test that always works.
+
+          An **attached ending** such as -hu (his) or -hā (her) is joined to the noun. Then the t is no longer at the end. So it is written as an **open ta**, the ordinary t letter, and you go on hearing it.
+      - type: gloss
+        term: tied
+      - type: gloss
+        term: open
+      - type: gloss
+        term: ending
+      - type: figure
+        asset: ar-g08-u6-three-changes
+      - type: text
+        text: |
+          The steps are the same as for any noun. The ending -un loses its n, and the noun does not take al-. The one extra step is in the spelling: the tied ta opens.
+
+          Your ear may not warn you about this. The t was already heard in {w:madina}, so check the page as well as the sound.
+      - type: words
+        title: Picture and journey
+        entries: [sura, sura-ha, rihla, rihla-hu]
+      - type: example
+        title: A worked example
+        setup: "You want to write our city, starting from the word for a city."
+        moves:
+          - { label: Start, text: "{w:madina} ends in a tied ta." }
+          - { label: Open it, text: "An ending will follow, so write the t as an open ta and keep its sound." }
+          - { label: Add the ending, text: "Join -nā for our: {w:madina-na}." }
+
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar, a book from 1911, explains the tied ta and prints a word where it opens before an ending. The course restates this and uses its own words."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Which words had a tied ta?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-ta
+        evidence: guided
+        prompt: "Each word has an ending. Did the noun have a tied ta before the ending was added, or not?"
+        categories:
+          - { id: yes, label: It had a tied ta }
+          - { id: no, label: It had no tied ta }
+        items:
+          - { id: a, text: "{w:sura-hu}", category: yes, feedback: "The noun is {w:sura}, which ends in a tied ta." }
+          - { id: b, text: "{w:bayt-hu}", category: no, feedback: "The noun is {w:bayt}. Its t is an ordinary letter that belongs to the word, with no tied ta." }
+          - { id: c, text: "{w:rihla-ha}", category: yes, feedback: "The noun is {w:rihla}, which ends in a tied ta." }
+          - { id: d, text: "{w:kitab-ha}", category: no, feedback: "The noun is {w:kitab}. It has no t at all." }
+          - { id: e, text: "{w:madina-hum}", category: yes, feedback: "The noun is {w:madina}, which ends in a tied ta." }
+          - { id: f, text: "{w:qalam-ha}", category: no, feedback: "The noun is {w:qalam}. It ends in m." }
+        after: "A t before an ending is not proof by itself. Ask how the noun is written when it stands alone."
+        hint: "Take the ending off and ask what the word is when it stands alone."
+
+  - id: repair
+    title: Right sound, wrong spelling
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Omar, another made-up helper, writes his city by putting -hu straight after the word as it stands alone. Read aloud, it sounds correct. On the page it is wrong, because a tied ta can stand only at the end of a word.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Two cards sound alike. Which one is spelled correctly for his city?"
+        options:
+          - { id: open, text: "{w:madina-hu}", correct: true, feedback: "Yes. The t is written open because the ending follows it." }
+          - { id: tied, text: "{w:x-tied-ta}", feedback: "This spelling is a mistake: the tied ta has been kept in front of the ending. It must open." }
+        unsure: "Look at the Arabic. Which letter comes just before the ending in each card?"
+        hint: "Ask whether the t in each card is at the end of its word."
+
+  - id: transfer
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label about a woman's picture must say her picture, from {w:sura}. Which plan gives the right word?"
+        options:
+          - { id: open, text: "Open the tied ta, then add -hā.", correct: true, feedback: "Yes. It gives {w:sura-ha}." }
+          - { id: keep, text: "Keep the tied ta, then add -hā.", feedback: "A tied ta cannot have an ending after it." }
+          - { id: drop, text: "Take the t away, then add -hā.", feedback: "The t is part of the word and is still heard." }
+        reason:
+          prompt: Why is that the plan?
+          options:
+            - { id: place, text: "With an ending, the t is not last.", correct: true, feedback: "Yes. A tied ta is only for the end of a word." }
+            - { id: woman, text: "The owner of the picture is a woman.", feedback: "The owner sets the ending, -hā. The t opens before any attached ending." }
+            - { id: long, text: "A long word cannot use a tied ta.", feedback: "Length does not matter. The place of the letter does." }
+        unsure: "Where does the t stand once the ending is on?"
+        hint: "Ask what comes after the t in the new word."
+        retry:
+          prompt: "Another label must say his journey, from {w:rihla}. Which plan?"
+          options:
+            - { id: open, text: "Open the tied ta, then add -hu.", correct: true, feedback: "Yes. It gives {w:rihla-hu}." }
+            - { id: keep, text: "Keep the tied ta, then add -hu.", feedback: "The ending would follow a letter that can only stand last." }
+            - { id: al, text: "Put al- first, then add -hu.", feedback: "A noun with an attached ending does not take al-." }
+
+recall:
+  - { id: ar-g08.u6.l22.r1, q: "What happens to a tied ta when an ending is added?", a: "It is written as an open ta, the ordinary t letter, and it is heard." }
+  - { id: ar-g08.u6.l22.r2, q: "How do you say: his city?", a: "{w:madina-hu}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the Arabic for a city and for his city from the screen or a printed copy. Circle the t in each. Under the circles write tied and open. In one sentence, say why the two shapes differ.
+
+explore:
+  - title: Three nouns, one change
+    text: "Take {w:madina}, {w:sura} and {w:rihla}. Write each with the ending for her. What stays the same in all three?"
+    answer: "{w:madina-ha}, {w:sura-ha} and {w:rihla-ha}. In each the tied ta opens and -hā follows."

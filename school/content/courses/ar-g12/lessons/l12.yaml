@@ -1,0 +1,127 @@
+id: ar-g12.u3.l12
+unit: ar-g12.u3
+number: 12
+slug: a-word-list-that-lasts
+title: A word list that lasts
+question: How do you keep your own word list?
+outcome:
+  id: ar-g12.u3.o4
+  can: record a word with its root if sure, its sentence, its meaning there, a source and a date
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: entry, term: entry, plain: "one record in your list, about one word" }
+  - { id: review, term: spaced review, plain: "going back to a word after a gap, and again after a longer gap" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: The list that stopped working
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salma has a notebook with sixty Arabic words in two columns: word, English. Three weeks later she remembers few of them. Some have two meanings written and she cannot tell which belonged to which text.
+
+          She decides to rebuild her list so that a word keeps its home.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which one addition would help Salma most to know which meaning belongs where?
+        options:
+          - { id: sentence, text: "The sentence in which she met the word", correct: true, feedback: "Yes. A meaning belongs to a use, and the sentence shows the use." }
+          - { id: colour, text: "A different coloured pen for each week", feedback: "Colour can help you find things, but it does not show how the word was used." }
+          - { id: more, text: "Every meaning a dictionary lists for it", feedback: "A long list makes it harder to see which one fits her sentence." }
+        unsure: "What was around the word when she first understood it?"
+        hint: "Ask where a meaning comes from."
+
+  - id: read
+    title: Build an entry
+    minutes: 6
+    blocks:
+      - type: words
+        title: Passage 3. Cover the meaning column first
+        entries: [p3s1, p3s2, p3s3, p3s4]
+      - type: gloss
+        term: entry
+      - type: gloss
+        term: review
+      - type: text
+        text: |
+          An **entry** can hold six things: the word as you met it; its root, only if you are sure; its meaning *here*; the sentence; where you found it; and the date. Say which of three it is: **compared** with the course meaning; **independently checked**, naming the dictionary, grammar book or person and the date; or **not independently checked**. The course meanings are unchecked AI drafts.
+
+          Your list is yours to keep. Write it in a notebook or on slips, and leave space for a meaning you may need to correct later.
+
+          Plan the reviews when you write the entry. One plan: the next day, three days later, then a week later. At each review, cover the English and read the sentence first. This plan is a suggestion, not a rule.
+
+          Over several weeks, keep a short list you can finish. Ten words you review are worth more than a hundred you only copied.
+      - type: source
+        ref: "q:20:114"
+        teach_heading: A verse that asks for knowledge
+        teach: |
+          In Pickthall's English, the verse ends with a prayer to be increased in knowledge.
+        applies: |
+          To record a word from a verse, give the reference and translator: Qur'an 20:114, Pickthall, 1930. Copy his English as a quotation and keep your own note apart. This method is the lesson's step, not the verse's.
+      - type: example
+        title: A worked entry
+        setup: "The word diraasatihi, met in passage 3."
+        moves:
+          - { label: Word and root, text: "diraasatihi; d, r, s." }
+          - { label: Meaning here, text: "his studies (diraasa is study; the ending -hi is his)." }
+          - { label: Source and date, text: "Course passage 3, sentence 3; written today; next review tomorrow." }
+
+  - id: try
+    title: Order the work
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-entry
+        evidence: guided
+        prompt: "Put these in a sensible order for a new word."
+        items:
+          - { id: read, text: "Read the whole sentence and guess the word's meaning." }
+          - { id: check, text: "Check the guess in a word list or with a person." }
+          - { id: write, text: "Write the entry with the sentence, the meaning here and the source." }
+          - { id: review, text: "Come back to it on a later day with the English covered." }
+        orders: [[read, check, write, review]]
+        why: "You meet the word in its sentence, check before recording it as known, and review after a gap."
+        hint: "Which step needs another step to have happened first?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Write a root for every word, to be complete." A wrong root can send you into the wrong family for months. Leave the box empty, or write "not checked". An honest gap is better than a confident error.
+
+  - id: transfer
+    title: Judge an entry
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rami writes: \"maktuubatun = written. Root: k-t-b. Passage 3, today.\" What would make the entry more useful?"
+        options:
+          - { id: sent, text: "Add the sentence, so the meaning stays tied to its use.", correct: true, feedback: "Yes. Source and date are there; the use is missing." }
+          - { id: drop, text: "Remove the root, since roots have no place in a word list.", feedback: "He can keep a root he is sure of. This one is shared with other words in the passage." }
+          - { id: ten, text: "Add ten other k-t-b words to the same entry at once.", feedback: "That makes a long entry and hides the word he met." }
+        unsure: "Compare his entry with the six things an entry can hold."
+        hint: "Which of the six is missing?"
+        retry:
+          prompt: "Another one. Dina writes a word, its sentence and the date, with a meaning she guessed. What should she add?"
+          options:
+            - { id: mark, text: "A mark that the meaning is not checked, and then a check.", correct: true, feedback: "Yes. A guess must look like a guess until it is checked." }
+            - { id: root, text: "A root chosen by picking any three consonants she sees.", feedback: "A root written without being sure can mislead." }
+            - { id: none, text: "Nothing, since having the sentence proves the meaning is right.", feedback: "A sentence helps you guess but does not prove the guess." }
+
+recall:
+  - { id: ar-g12.u3.l12.r1, q: "What six things can an entry hold?", a: "Word, root if sure, meaning here, sentence, where found, date." }
+  - { id: ar-g12.u3.l12.r2, q: "Why leave a root empty when unsure?", a: "A wrong root puts the word in the wrong family. An honest gap can be filled later." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make five entries from passage 3 on slips of paper, one word on each. Put the English on the back. Write three review days at the top of each slip, and tick each when done.

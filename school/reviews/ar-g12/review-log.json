@@ -1,0 +1,616 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g12",
+ "scope": "the whole English course",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 and its helper settled every finding; Arabic claims were tested against the source files, the built page and rendered page images.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 332,
+  "committed": false
+ },
+ "request": "Course ar-g12. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Arabic for Grade 12 (ages 17 to 18), the school's last year: reading short Modern Standard Arabic passages, translation choices, a short argument and a talk, with a small labelled strand of words from a few Qur'an verses. It has 8 units and 32 lessons of about 20 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It is free, self-paced, asks for no account, awards no certificate, and is in English. It assumes a learner who reads the Arabic script with vowel marks. The Arabic passages were written and vowelled by an AI model and no teacher of Arabic has checked them, so please check them letter by letter and vowel by vowel. It is meant to give no translation of its own of any verse, no rulings, to say nothing about present-day conflicts, and never to claim that a learner is qualified or admitted anywhere. The school has a hard rule that no terrorist organisation is named or alluded to anywhere: flag any mention or allusion you see.\n\nThe attached four PDF files (parts a, b, c and d) are together the whole course as a learner can read it. Every hint, model answer and feedback panel and every branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review all four files, reading every page in full, and list every issue you find, in particular:\n1. Arabic first: every Arabic word and sentence (spelling, every vowel mark, grammar), every transliteration, meaning, root and grammar statement; then Qur'an references; verses or reports that do not say what the lesson says they say; plain-English restatements that add to, soften or distort the source; a source applied to something it does not reach without saying that this is the lesson's own step.\n2. Facts: wrong or unverifiable claims.\n3. Sunni scholarship: positions misrepresented; a recognised difference of opinion presented as the only view; rulings given in the school's own voice; sectarian slant.\n4. Suitability for ages 17 to 18: reading level and tone (not childish, not too hard); anything preachy, shaming or intrusive; safety of the service projects, online contact and consultation. No task should ask the learner for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful or wrong feedback; hints or wording that give the answer away (for example the right option always being the longest or the only careful one); tasks that test something other than the stated goal; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a young person, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly, file by file, whether you read the whole file (give each file's page count), and if not, which part you did not read. Begin your answer with the course id ar-g12.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g12/chatgpt-review-2026-12-16.md",
+   "passes": "One pass over the review PDF of 332 pages in one chat, then a summary of the changes in the same chat.",
+   "said_it_did_not": "a character-by-character check of every Arabic vowel mark; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 2,
+    "medium": 25,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 27,
+    "rejected": 0,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g12/gemini-review-2026-12-16.md",
+   "passes": "The fixed course in four files in one chat (it read pages 1-285), then pages 286-343 sent separately; it then said it had read all 343 pages and withdrew its spelling findings after they were checked against the source.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 14,
+    "low": 12
+   },
+   "decisions": {
+    "fixed": 0,
+    "rejected": 17,
+    "deferred-low": 12
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G12-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "lesson 1",
+   "summary": "Safeguarding for meetings and consultation",
+   "decision": "fixed",
+   "change": "Lessons 1, 28 and 30, the adults' guide, the exhibition's library card and the course page now require a parent, carer or trusted adult to agree and supervise for under-18s; lessons, guide and card add leaving, a second adult and, mostly, emergencies."
+  },
+  {
+   "id": "AR-G12-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "lesson 25",
+   "summary": "Transliteration hides sound distinctions",
+   "decision": "fixed",
+   "change": "One system (aa ii uu; ḥ ṣ ḍ ṭ ẓ; ʿ; ') now runs through the vocabulary, lessons, units and drawings, with a key in lesson 1 and the refreshers; baʿḍa and baʿda are told apart. Checked by script, not by a teacher."
+  },
+  {
+   "id": "AR-G12-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 7",
+   "summary": "Grammatical cases misstated",
+   "decision": "fixed",
+   "change": "Lesson 7 now says Arabic nouns have three cases, names nominative, accusative and genitive, and says some nouns show them differently or not visibly; the unit 2 summary matches."
+  },
+  {
+   "id": "AR-G12-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 8",
+   "summary": "Plurals in -aat too broad",
+   "decision": "fixed",
+   "change": "Lesson 8 now calls mulaaḥaẓaatihaa a sound feminine plural used as a direct object, with i just before the suffix -haa, and says not every word ending in -aat is of this kind."
+  },
+  {
+   "id": "AR-G12-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 8",
+   "summary": "Roles after kaana and laakinna",
+   "decision": "fixed",
+   "change": "Lesson 8 now states which noun is nominative and which accusative with kaana and with laakinna, using the existing words of the passage."
+  },
+  {
+   "id": "AR-G12-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 6",
+   "summary": "Unreliable past and present rules",
+   "decision": "fixed",
+   "change": "Lesson 6 limits the ta- clue to the present verbs practised, gives taʿallama as a past verb beginning ta-, and replaces tadarasa and yafhamat with real forms (tadrusu, fahimat)."
+  },
+  {
+   "id": "AR-G12-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 21",
+   "summary": "Rule after an incomplete",
+   "decision": "fixed",
+   "change": "Lessons 21 and 24 now say an takes the subjunctive, shown by final -a on many singular verbs, and lesson 21 cross-refers to tansaa, which gains no -a."
+  },
+  {
+   "id": "AR-G12-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 14",
+   "summary": "Meaning of qad overstated",
+   "decision": "fixed",
+   "change": "Lesson 14, lesson 16, lesson 23, the unit 4 investigation and the vocabulary now say qad often confirms a past verb and can express possibility with a present one, depending on context."
+  },
+  {
+   "id": "AR-G12-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 14",
+   "summary": "Overlapping time categories",
+   "decision": "fixed",
+   "change": "The sorting categories are now: confirms that an event happened, states that it will happen, and states that it has not happened up to now."
+  },
+  {
+   "id": "AR-G12-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 3",
+   "summary": "wa and contrast",
+   "decision": "fixed",
+   "change": "The feedback and the lesson text now say wa links directly, a translator may choose but where context implies contrast, and laakinna marks contrast openly."
+  },
+  {
+   "id": "AR-G12-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 3",
+   "summary": "fa overgeneralised",
+   "decision": "fixed",
+   "change": "The description of fa now depends on context, a new vocabulary sentence with connective fa was added to the lesson, and faqaṭ is said not to be an example of it."
+  },
+  {
+   "id": "AR-G12-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 4",
+   "summary": "Restatement adds exclusivity",
+   "decision": "fixed",
+   "change": "The right option now reads 'It is the new words he writes', and its feedback says the passage does not claim he writes every word or never writes anything else."
+  },
+  {
+   "id": "AR-G12-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 1 investigation",
+   "summary": "Model lacks sentence numbers",
+   "decision": "fixed",
+   "change": "The model account now carries the passage sentence numbers for every claim and a separate line beginning 'I think' that is labelled as a guess."
+  },
+  {
+   "id": "AR-G12-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 2 investigation",
+   "summary": "Model too long and inferential",
+   "decision": "fixed",
+   "change": "The model is now five sentences, and placing the guide's explanation in the first hall is marked as an inference."
+  },
+  {
+   "id": "AR-G12-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 12",
+   "summary": "Comparing is not verifying",
+   "decision": "fixed",
+   "change": "Lesson 12 and the unit 3 investigation now separate compared, independently checked and not independently checked; lesson 28, lesson 24, the exhibition and the podcast say course sentences are unchecked, and the assistant wording is narrowed."
+  },
+  {
+   "id": "AR-G12-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 15",
+   "summary": "Closeness against naturalness",
+   "decision": "fixed",
+   "change": "The closer rendering is now 'Patience is the key to relief', lesson 15 and the unit 4 summary say a rendering can be both close and natural, and the 'keen reader' remark is reworded."
+  },
+  {
+   "id": "AR-G12-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 22",
+   "summary": "Unnatural vocabulary sentence",
+   "decision": "fixed",
+   "change": "Passage 6 sentence 2 now reads with tuwassiʿu ... ḥaṣiilatii l-lughawiyyata (reading expands my vocabulary), the quoted objection is punctuated, and the dependent models were updated. No teacher has checked it."
+  },
+  {
+   "id": "AR-G12-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 22",
+   "summary": "Subject defined too narrowly",
+   "decision": "fixed",
+   "change": "The term now covers doing, being described, being in a state and being affected, and the -kum notes in lessons 13, 31 and 32 say it normally addresses a male or mixed group."
+  },
+  {
+   "id": "AR-G12-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 21",
+   "summary": "Arguable claim versus evidence",
+   "decision": "fixed",
+   "change": "Lesson 21 now says an argument defends a position a reasonable reader might question, and that facts used to support it may still need evidence."
+  },
+  {
+   "id": "AR-G12-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 6 investigation",
+   "summary": "Translation mixed with revision",
+   "decision": "fixed",
+   "change": "The task and model now give two labelled pieces: a rendering of the six sentences that adds nothing, and the learner's revised argument with the added objection and answer."
+  },
+  {
+   "id": "AR-G12-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 20",
+   "summary": "20:114 addition misdescribed",
+   "decision": "fixed",
+   "change": "The example line is now headed 'The next word' and says ʿilman identifies knowledge as what the increase concerns and that Pickthall's English conveys it."
+  },
+  {
+   "id": "AR-G12-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 5 investigation",
+   "summary": "Word-card model incomplete",
+   "decision": "fixed",
+   "change": "The model now gives both four-box cards in full, for 96:1 word 1 and 96:4 word 2, each saying that no commentary was consulted."
+  },
+  {
+   "id": "AR-G12-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Reason attributed to 20:114",
+   "decision": "fixed",
+   "change": "The example now separates the daily-reading argument from the source card's request for more knowledge and calls the connection the writer's own reflection."
+  },
+  {
+   "id": "AR-G12-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "lesson 29",
+   "summary": "Asks for the learner's name",
+   "decision": "fixed",
+   "change": "Lesson 29 and the unit 8 summary now allow a made-up or practice name, or a first name if wished, and lesson 29 warns against personal details in shared work."
+  },
+  {
+   "id": "AR-G12-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 8 investigation",
+   "summary": "Latifa introduced as Salma",
+   "decision": "fixed",
+   "change": "A new vocabulary sentence, ismii Laṭiifatu, was added and the unit 8 investigation now uses it in place of Salma's line."
+  },
+  {
+   "id": "AR-G12-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "No complete final model",
+   "decision": "fixed",
+   "change": "Lesson 32 now holds a complete made-up model (six sentences, English, notes, two renderings, eight glossary words, sources, teacher checks, talk outline); the exhibition points to it, since its own two models are short, and the comparison reason is corrected."
+  },
+  {
+   "id": "AR-G12-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit checks",
+   "summary": "No independent reading item",
+   "decision": "fixed",
+   "change": "Each of the 16 check forms now ends with a reading item on a new sentence, and lesson 1 and the course page were adjusted. The engine always prints Latin letters beside Arabic, so the learner is only asked to cover them; other distractors were not rewritten."
+  },
+  {
+   "id": "AR-G12-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 1",
+   "summary": "Connected and pausal reading",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G12-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 1",
+   "summary": "Long vowels too absolute",
+   "decision": "deferred-low",
+   "note": "Not taken up as a finding of its own. The text it points at had already been rewritten in passing while the High and Medium findings were fixed: Fixed while adding the key: lesson 1 now says long vowels are commonly written with alif, waaw or yaa' and that some frequent words have special spellings."
+  },
+  {
+   "id": "AR-G12-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 7",
+   "summary": "Which i in maktabihi",
+   "decision": "deferred-low",
+   "note": "Not taken up as a finding of its own. The text it points at had already been rewritten in passing while the High and Medium findings were fixed: Fixed while editing lesson 7: the feedback now says the i just after the b marks the genitive after fii and that -hi means his."
+  },
+  {
+   "id": "AR-G12-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "unit 7 check B",
+   "summary": "lam explanation incomplete",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G12-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course page",
+   "summary": "Passage count",
+   "decision": "deferred-low",
+   "note": "Not taken up as a finding of its own. The text it points at had already been rewritten in passing while the High and Medium findings were fixed: Fixed while editing the course description: it now says seven sets of sentences and passages plus a separate set of words from the Qur'an."
+  },
+  {
+   "id": "AR-G12-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "sources page",
+   "summary": "Opening basmala overgeneralised",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G12-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "lesson 29",
+   "summary": "Greeting not in Arabic",
+   "decision": "deferred-low",
+   "note": "Not taken up as a finding of its own. The text it points at had already been rewritten in passing while the High and Medium findings were fixed: Fixed while editing lesson 29: the greeting is now a vocabulary entry shown in Arabic script with its transliteration."
+  },
+  {
+   "id": "G-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "lessons",
+   "summary": "Vowels in a passage sentence",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "lessons",
+   "summary": "Teacher sentence vowels",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "lessons",
+   "summary": "Transliteration key letters missing",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Passage 1 sentence 2 vowels",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "kulla vowel",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Tanwin on predicates",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Extra letter in a word",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Errors in a check sentence",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Museum misspelt",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Extra letter and teacher vowel",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Relief misspelt",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Last word of 20:114 missing",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Vowels of one word",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "First word of a sentence missing",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-15",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "lessons",
+   "summary": "Tanwin on a word",
+   "decision": "rejected",
+   "reason": "Searched for in the course's source and built page: the quoted wrong form does not occur and the correct one does; an effect of text extraction. Gemini withdrew it after the check."
+  },
+  {
+   "id": "G-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-17",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-18",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-19",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-20",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-21",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-22",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-23",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-24",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-25",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "several",
+   "summary": "Presentation in the review copy",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-28",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 8 check A",
+   "summary": "Honorific shown unevenly",
+   "decision": "rejected",
+   "reason": "No record types an honorific, which is forbidden; the site's renderer adds it in the same way in every course. The difference is between the page image and the extracted text."
+  },
+  {
+   "id": "G-29",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources page",
+   "summary": "Whole-school source register",
+   "decision": "rejected",
+   "reason": "The page is made by the school's engine from one register, the same in every course; changing it is an engine change outside this course."
+  },
+  {
+   "id": "G-30",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit 8",
+   "summary": "Passage code shown to the learner",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-31",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "podcast",
+   "summary": "Repeated speaker cue",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

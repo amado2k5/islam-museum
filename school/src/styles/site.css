@@ -390,6 +390,8 @@ html.js .lesson-bar { display: flex; }
 .q-list a, .src-list a { display: inline-block; padding-block: 0.2rem; }
 .src-list { padding-inline-start: 1.2em; }
 .register > div { border-block-end: 1px solid var(--line); padding-block-end: 0.6rem; }
+.register dt, .register dd, .register p { overflow-wrap: anywhere; min-inline-size: 0; }
+.register > div { min-inline-size: 0; }
 .open-q { color: var(--try); }
 .work-unit { border-block-start: 1px solid var(--line); }
 .work-lessons li { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: baseline; padding-block: 0.35rem; }

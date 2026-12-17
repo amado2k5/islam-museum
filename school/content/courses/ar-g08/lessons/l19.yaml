@@ -1,0 +1,158 @@
+id: ar-g08.u5.l19
+unit: ar-g08.u5
+number: 19
+slug: the-card-with-too-much
+title: "The card with too much"
+question: "What happens to the noun's ending?"
+outcome:
+  id: ar-g08.u5.o3
+  can: take the n off the ending -un and leave out al- before adding an attached ending
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: n-sound, term: final n sound, plain: "the n of the ending -un, as in kitābun; an n that belongs to the word itself stays, as in as-sulṭānu" }
+  - { id: definite, term: definite, plain: "meaning a particular one, like a word with the in English" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A card to check
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up helper must write a card saying his book. She has three drafts on her desk. Two have a mistake.
+      - type: words
+        title: Three drafts
+        entries: [kitab-hu, x-al-pronoun, x-n-pronoun]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: which draft is right?"
+        options:
+          - { id: first, text: "{w:kitab-hu}", correct: true, feedback: "Yes. It has the noun and the ending, with nothing extra. Now find out why." }
+          - { id: al, text: "{w:x-al-pronoun}", feedback: "This one has al- at the front as well as an ending. The lesson shows why that is wrong." }
+          - { id: n, text: "{w:x-n-pronoun}", feedback: "This one keeps the n of -un before the ending. The lesson shows why that is wrong." }
+        unsure: "Look for anything added at the front or left in the middle."
+        hint: "Compare each draft with the plain word for a book."
+
+  - id: read
+    title: Take off, then add
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An attached ending is a short piece joined to a noun. It shows whose the thing is: -hu says his and -hā says her. Joining it takes one small change to the noun.
+
+          The word {w:kitab} ends with a **final n sound**. Before an attached ending, the ending -un loses its n: kitābun, then kitābu-, then kitābuhu.
+
+          A noun with an attached ending is already **definite**. It means a particular book, his. So it does not also take al-, the Arabic the. {w:x-al-pronoun} is wrong because it marks the noun twice. {w:x-n-pronoun} is wrong because the n of -un stayed.
+
+          Being definite also matters for a describing word. A describing word for a definite noun takes al-. That is why his new book has al- on new, but none on book.
+      - type: text
+        text: |
+          So a useful check has two parts. Look at the front: is there an al- that should not be there? Then look just before the ending: has the ending -un lost its n? Each question has its own rule, so you can explain any change you make.
+
+          Both rules concern the noun that carries the ending. The describing word after it is a separate word. In a phrase it takes al-, so do not remove that one.
+      - type: gloss
+        term: n-sound
+      - type: gloss
+        term: definite
+      - type: figure
+        asset: ar-g08-u5-build
+      - type: example
+        title: A worked example
+        setup: "You want to write his new book, and then the sentence his book is new."
+        moves:
+          - { label: Build his book, text: "Take the n off the ending -un and add -hu: {w:kitab-hu}." }
+          - { label: Describe it, text: "Add new with al-: {w:p-his-new-book}." }
+          - { label: Say it is new, text: "Leave al- off new: {w:s-his-book-new}. Arabic writes no word for is here." }
+      - type: more
+        title: Where these rules come from
+        text: "The endings follow Thatcher's grammar, a book from 1911."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Why the noun counts as definite
+        text: "Thornton's short grammar, built on Wright's, treats a noun with an attached ending as definite. The course restates it."
+        source: "w:thornton-elementary-arabic"
+      - type: more
+        title: A word with a tied ta
+        text: "Some nouns end in a tied ta, as in {w:rihla}. Before an ending it is written as an ordinary open ta and is heard: {w:rihla-hu}, his journey."
+
+  - id: try
+    title: Build the word
+    minutes: 4
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the stages in order, from a pen to her pen."
+        items:
+          - { id: whole, text: "qalamun: a pen" }
+          - { id: cut, text: "qalamu-: the ending -un has lost its n" }
+          - { id: done, text: "qalamuhā: the ending has joined" }
+        orders: [[whole, cut, done]]
+        why: "The ending -un has to lose its n before the new ending can join."
+        hint: "Which stage still has the whole plain word?"
+      - type: choice
+        id: phrase
+        evidence: guided
+        prompt: "Which one says her old city, as a phrase?"
+        options:
+          - { id: al, text: "{w:p-her-old-city}", correct: true, feedback: "Yes. The noun has the ending and no al-; old has al-." }
+          - { id: none, text: "{w:p-old-city}", feedback: "This says an old city. Nothing shows whose it is." }
+          - { id: the, text: "{w:p-the-old-city}", feedback: "This says the old city. It has no ending for her." }
+        unsure: "Look for the ending first."
+        hint: "Which part would tell you the city is hers?"
+
+  - id: repair
+    title: Fix the draft
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A draft reads {w:x-al-pronoun} and should mean his book. What is the fix?"
+        options:
+          - { id: drop, text: "Take away al-.", correct: true, feedback: "Yes. The ending already makes the noun definite." }
+          - { id: end, text: "Take away -hu.", feedback: "That leaves the book, and nothing says it is his." }
+          - { id: n, text: "Put the n of -un back.", feedback: "The ending -un also loses its n before an attached ending." }
+        unsure: "Which part shows whose, and which part is extra?"
+        hint: "Keep what says his."
+
+  - id: transfer
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A label in a made-up museum must say her house. Which rule builds it?"
+        options:
+          - { id: right, text: "Take the n off -un; add -hā; no al-.", correct: true, feedback: "Yes. That gives baytuhā." }
+          - { id: al, text: "Take the n off -un; add -hā and al-.", feedback: "al- is not used on a noun that has an attached ending." }
+          - { id: keep, text: "Keep the n of -un; add -hā; no al-.", feedback: "The ending -un loses its n before an ending is added." }
+        reason:
+          prompt: Why is there no al-?
+          options:
+            - { id: def, text: "The ending already makes it definite.", correct: true, feedback: "Yes. It is her house, a particular one." }
+            - { id: she, text: "A she ending never allows al- nearby.", feedback: "A describing word after baytuhā would take al-." }
+            - { id: small, text: "Labels are short and save letters.", feedback: "The reason is grammar, not space." }
+        unsure: "What has to come off the noun, and what must not be added?"
+        hint: "Think about what the ending already tells you."
+        retry:
+          prompt: "Now the label needs his new pen. Which words are on it?"
+          options:
+            - { id: right, text: "qalamuhu l-jadīdu", correct: true, feedback: "Yes. No al- on pen; al- on new, written l- here as in the other phrases." }
+            - { id: none, text: "qalamuhu jadīdun", feedback: "This says his pen is new: a sentence, not a phrase." }
+            - { id: two, text: "al-qalamuhu l-jadīdu", feedback: "The noun must not have al- as well as an ending." }
+
+recall:
+  - { id: ar-g08.u5.l19.r1, q: "What two things do you check on a noun with an attached ending?", a: "The ending -un has lost its n, and the noun has no al-." }
+  - { id: ar-g08.u5.l19.r2, q: "How do you say his new book?", a: "{w:p-his-new-book}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the Latin spelling qalamun. Cross out the n of the ending -un and add an ending. Then write one line saying why you did not put al- in front.

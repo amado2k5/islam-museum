@@ -1,0 +1,233 @@
+id: ar-g08.u4
+number: 4
+slug: unit-4
+title: More than one
+question: "How does an adjective follow number?"
+intro: |
+  A sign about teachers, a drawer of cards, a shelf of old books and a draft label. In this unit you meet two kinds of Arabic plural, find the adjective that goes with plural things, and fix labels while giving the rule. Plural here means three or more; two have their own forms, which this course does not teach.
+lessons: [ar-g08.u4.l13, ar-g08.u4.l14, ar-g08.u4.l15, ar-g08.u4.l16]
+likely_error: "Giving a plural of things a plural adjective."
+repair: "Ask whether the plural names people or things. A plural of things takes a feminine singular adjective."
+summary_points:
+  - "For men or a mixed group, a sound plural ends in -ūna for the subject and -īna elsewhere. For women the subject form practised here is -ātun; elsewhere it is -ātin."
+  - "A broken plural changes inside the word. Learn each noun with its plural."
+  - "In the Modern Standard Arabic taught here, a plural of things takes a feminine singular adjective."
+  - "If the noun has al-, its describing adjective has al- too."
+key_visual: ar-g08-u4-plural-paths
+handout:
+  title: Shelf cards
+  task: |
+    Make four shelf cards for made-up displays: {w:kutub}, {w:sufun}, {w:abwab} and {w:masabih}. Add an adjective after each noun. Under each card write the English meaning and the rule you used.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u4.inv
+  title: The storeroom list
+  minutes: 20
+  brief: "A made-up museum storeroom needs a new list. Sort who and what is in it, pair each noun with its plural, then write description cards."
+  steps:
+    - id: people
+      title: The people on the list
+      minutes: 5
+      blocks:
+        - type: sort
+          id: groups
+          evidence: guided
+          prompt: "Which group does each word name?"
+          categories:
+            - { id: mixed, label: Men or a mixed group }
+            - { id: women, label: Women }
+          items:
+            - { id: a, text: "{w:muallimun}", category: mixed, feedback: "-ūna: men or a mixed group." }
+            - { id: b, text: "{w:muallimat}", category: women, feedback: "-ātun: women." }
+            - { id: c, text: "{w:muallimin}", category: mixed, feedback: "-īna: men or a mixed group, when the word is not the subject, for example after min." }
+          hint: "Look at the ending."
+    - id: pairs
+      title: One and many
+      minutes: 5
+      blocks:
+        - type: sort
+          id: one-many
+          evidence: guided
+          prompt: "Sort the storeroom words: one thing, or three or more?"
+          categories:
+            - { id: one, label: One }
+            - { id: many, label: Three or more }
+          items:
+            - { id: a, text: "{w:bab}", category: one, feedback: "A door." }
+            - { id: b, text: "{w:abwab}", category: many, feedback: "Doors: changed inside." }
+            - { id: c, text: "{w:misbah}", category: one, feedback: "A lamp." }
+            - { id: d, text: "{w:masabih}", category: many, feedback: "Lamps: changed inside." }
+            - { id: e, text: "{w:kutub}", category: many, feedback: "Books: changed inside." }
+          hint: "Compare words that share consonants."
+    - id: match
+      title: Check one card
+      minutes: 5
+      blocks:
+        - type: text
+          text: "A describing adjective comes after its noun. When the noun is a plural of things, use the feminine singular adjective."
+        - type: choice
+          id: card
+          evidence: guided
+          prompt: "Which card for old books is right?"
+          options:
+            - { id: right, text: "{w:p-old-books}", correct: true, feedback: "Yes. Feminine singular after a plural of things." }
+            - { id: plural, text: "{w:x-books-plural}", feedback: "This is wrong: a plural adjective does not go with a plural of things." }
+            - { id: masc, text: "{w:x-books-masc}", feedback: "This is wrong: the masculine singular does not fit plural things." }
+          unsure: "Are books people or things?"
+          hint: "Look at the form of the adjective."
+    - id: write
+      title: Write the cards
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "Write three cards about plural things, each a noun with an adjective. Make one of them a phrase with the. Give the meaning and the rule."
+          model: |
+            {w:p-big-doors}: big doors.
+            {w:p-old-lamps}: old lamps.
+            {w:p-the-old-books}: the old books.
+            Rule: a plural of things takes a feminine singular adjective. With the, both words have al-. Other correct cards are possible.
+          criteria:
+            - "Each noun comes first and is a plural of things."
+            - "Each adjective is feminine singular."
+            - "The phrase with the has al- on both words."
+  product: "Three description cards, each with its English meaning and a rule."
+  self_check:
+    - "Each of my nouns means three or more things."
+    - "Each adjective comes after its noun and is feminine singular."
+    - "My phrase with the has al- twice."
+    - "I wrote the rule beside the cards."
+  paper: "Write each card on its own strip with the English meaning on the back. Turn the strips over and test whether you can say the rule for each."
+checks:
+  a:
+    id: ar-g08.u4.ca
+    title: Check A
+    items:
+      - id: ar-g08.u4.ca.1
+        goal: ar-g08.u4.o2
+        kind: recall
+        rationale: "Recall of what a broken plural is, from lesson 14."
+        type: choice
+        prompt: "What makes a plural broken?"
+        options:
+          - { id: inside, text: "The word changes inside.", correct: true, feedback: "Yes. Vowels change and sometimes a sound is added." }
+          - { id: end, text: "A group ending is added.", feedback: "That describes a sound plural." }
+          - { id: wrong, text: "The word has a mistake.", feedback: "Broken is the name of a pattern, not of an error." }
+        unsure: "Think of the words for a book and for books."
+        hint: "Picture a noun and its plural side by side."
+      - id: ar-g08.u4.ca.2
+        goal: ar-g08.u4.o1
+        kind: meaning
+        rationale: "Meaning of the long -ātun ending, from lesson 13."
+        type: choice
+        prompt: "A list is headed {w:muallimat}. Who is on it?"
+        options:
+          - { id: women, text: "Several women who teach.", correct: true, feedback: "Yes. The long -ātun is the plural for women." }
+          - { id: one, text: "One woman who teaches.", feedback: "One woman is muʿallimatun, with a short a." }
+          - { id: mixed, text: "Men and women who teach.", feedback: "A mixed group takes -ūna or -īna." }
+        unsure: "Is the a before the t long or short?"
+        hint: "Look at the length of the vowel in the ending."
+      - id: ar-g08.u4.ca.3
+        goal: ar-g08.u4.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Uses the plural paths in the English meaning to apply the rule for plural things, from lesson 15. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning uses the plural word paths. In your own Arabic phrase about several things, which form would a describing adjective take?"
+        options:
+          - { id: fs, text: "Feminine singular.", correct: true, feedback: "Yes. That is the rule for a plural of things." }
+          - { id: ms, text: "Masculine singular.", feedback: "That fits one masculine thing, not several things." }
+          - { id: mp, text: "A plural ending in -ūna.", feedback: "That ending is for people, not things." }
+        unsure: "Are paths people or things?"
+        hint: "First decide what kind of plural it is."
+      - id: ar-g08.u4.ca.4
+        goal: ar-g08.u4.o4
+        kind: apply
+        rationale: "Correcting a plural phrase, from lesson 16."
+        type: choice
+        prompt: "A draft meant to say big cities reads {w:mudun} {w:kabir}. It is wrong. Which is the correction?"
+        options:
+          - { id: right, text: "{w:p-big-cities}", correct: true, feedback: "Yes. Cities are a plural here, so big is feminine singular." }
+          - { id: order, text: "{w:kabira} {w:mudun}", feedback: "This is wrong: the adjective comes after the noun." }
+          - { id: one, text: "{w:madina} {w:kabira}", feedback: "This is good Arabic for a big city, but the draft is about several." }
+        unsure: "What kind of plural is the noun?"
+        hint: "Check number, then the adjective."
+      - id: ar-g08.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a plural adjective for plural things, in a new setting."
+        type: choice
+        prompt: "A library poster must say new books. A pupil suggests putting the ending -ūna on the adjective, because there are many books. What do you write?"
+        options:
+          - { id: right, text: "{w:kutub} {w:jadida}", correct: true, feedback: "Yes. Books are things, so the adjective is feminine singular." }
+          - { id: masc, text: "{w:kutub} {w:jadid}", feedback: "This is wrong: the masculine singular does not fit a plural of things." }
+          - { id: one, text: "{w:p-new-book}", feedback: "This means a new book, only one." }
+        unsure: "Do books take the endings used for people?"
+        hint: "Ask whether the nouns are people or things."
+  b:
+    id: ar-g08.u4.cb
+    title: Check B
+    items:
+      - id: ar-g08.u4.cb.1
+        goal: ar-g08.u4.o1
+        kind: recall
+        rationale: "Recall of the plural endings for people, from lesson 13."
+        type: choice
+        prompt: "Which ending marks a plural of men or a mixed group when they are the subject, what the sentence is about?"
+        options:
+          - { id: una, text: "-ūna", correct: true, feedback: "Yes. -ūna is the form for the subject." }
+          - { id: ina, text: "-īna", feedback: "This form is used elsewhere, for example after min." }
+          - { id: atun, text: "-ātun", feedback: "This is the plural for women." }
+        unsure: "Think of a heading where the teachers are what the line is about."
+        hint: "Ask whether the word is the subject."
+      - id: ar-g08.u4.cb.2
+        goal: ar-g08.u4.o2
+        kind: meaning
+        rationale: "Meaning of a broken plural, from lesson 14."
+        type: choice
+        prompt: "A card reads {w:sufun}. What is on it?"
+        options:
+          - { id: ships, text: "Several ships.", correct: true, feedback: "Yes. It is the plural of safīnatun." }
+          - { id: one, text: "One ship.", feedback: "One ship is safīnatun." }
+          - { id: cities, text: "Several cities.", feedback: "Cities is mudunun." }
+        unsure: "Which singular shares the consonants s, f and n?"
+        hint: "Find the singular with the same consonants."
+      - id: ar-g08.u4.cb.3
+        goal: ar-g08.u4.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Uses the plural paths in the English meaning to pick a course phrase with the same adjective pattern, from lesson 15. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning uses the word paths, which names things. A phrase of your own about several paths would follow the pattern of which course phrase? (None of these is a quotation of the verse.)"
+        options:
+          - { id: right, text: "{w:p-old-books}", correct: true, feedback: "Yes. Books are things, like paths, so the describing word is feminine singular." }
+          - { id: masc, text: "{w:x-books-masc}", feedback: "This is wrong: the masculine singular does not fit a plural of things." }
+          - { id: one, text: "{w:p-new-book}", feedback: "This means one new book, so it is not the pattern for several things." }
+        unsure: "Are paths people or things, and are there one or several?"
+        hint: "Check the noun's number first."
+      - id: ar-g08.u4.cb.4
+        goal: ar-g08.u4.o4
+        kind: apply
+        rationale: "Keeping al- on both words, from lesson 16."
+        type: choice
+        prompt: "A label needs the phrase: the open doors. Which is right?"
+        options:
+          - { id: right, text: "{w:al-abwab} {w:al-maftuh-f}", correct: true, feedback: "Yes. al- on both, and feminine singular." }
+          - { id: sent, text: "{w:al-abwab} {w:maftuha}", feedback: "This says the doors are open. It is a sentence." }
+          - { id: masc, text: "{w:al-abwab} {w:al-maftuh}", feedback: "This is wrong: the masculine adjective does not fit plural things." }
+        unsure: "Does each word need al-?"
+        hint: "Check al- and the adjective form."
+      - id: ar-g08.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a plural adjective for plural things."
+        type: choice
+        prompt: "A friend writes an adjective ending in -ūna after the word for houses, because there are many. What is the best advice?"
+        options:
+          - { id: fs, text: "Use feminine singular: houses are things.", correct: true, feedback: "Yes. That gives the change and the rule." }
+          - { id: ms, text: "Use the masculine form, as for a single house.", feedback: "A plural of things does not take the masculine singular." }
+          - { id: keep, text: "Keep -ūna, since there are many houses.", feedback: "That ending is for people, not for things." }
+        unsure: "Are houses people or things?"
+        hint: "Ask what kind of plural the noun is."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

@@ -16,7 +16,9 @@ The public version of this record is the Sources page of the school (`sources/re
 | English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
 | Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
 | Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
-| 333 drawings (`assets/art/*.svg`: 11 in Arabic 6, 16 in Hadith 6, 16 in Islamic History 6, 15 in Islamic Studies 6, 12 in Qur'an 6, 14 in Arabic 7, 16 in Hadith 7, 16 in Islamic History 7, 13 in Islamic Studies 7, 14 in Qur'an 7, 13 in Hadith 8, 10 in Islamic History 8, 15 in Islamic Studies 8, 8 in Qur'an 8, 13 in Hadith 9, 15 in Islamic History 9, 12 in Islamic Studies 9, 8 in Qur'an 9, 10 in Hadith 10, 10 in Islamic Studies 10, 8 in Hadith 11, 8 in Islamic History 11, 8 in Islamic Studies 11, 12 in Hadith 12, 16 in Islamic History 12, 16 in Islamic Studies 12, 8 in Qur'an 11) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| 382 drawings (`assets/art/*.svg`: 16 in Hadith 6, 15 in Islamic Studies 6, 14 in Arabic 7, 16 in Hadith 7, 16 in Islamic History 7, 13 in Islamic Studies 7, 14 in Qur'an 7, 10 in Arabic 8, 13 in Hadith 8, 10 in Islamic History 8, 15 in Islamic Studies 8, 8 in Qur'an 8, 13 in Hadith 9, 15 in Islamic History 9, 12 in Islamic Studies 9, 8 in Qur'an 9, 10 in Hadith 10, 10 in Islamic History 10, 10 in Islamic Studies 10, 8 in Arabic 11, 8 in Hadith 11, 8 in Islamic History 11, 8 in Islamic Studies 11, 8 in Qur'an 11, 8 in Arabic 12, 12 in Hadith 12, 16 in Islamic History 12, 16 in Islamic Studies 12, 13 in Qur'an 12) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+
+
 
 
 
@@ -214,3 +216,15 @@ Same rules as above. Verses are shown from the frozen snapshot with Pickthall's 
   portrait or court painting.
 - **Sources:** the museum's records (CC0), which name works the school did not open; and, for a few points, TDV Islam
   Ansiklopedisi articles, one Encyclopaedia Iranica article and one Archnet page, all in copyright, restated only.
+
+## Arabic 12 (`ar-g12`), 16 December 2026
+
+Same rules as above. The Arabic passages are the course's own, written by an AI. Words of the Qur'an are shown inside whole verses from the frozen snapshot with Pickthall's 1930 meaning. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Qur'an 10 (`qr-g10`), 16 December 2026
+
+The school's own text and drawings (CC BY-SA 4.0), drawn or written by AI for this course. Arabic: the frozen Tanzil
+text, shown unchanged. English: Pickthall, 1930, with eight corrections from the printed page. Al-Tabari and Ibn
+Kathir were read in Arabic in OpenITI digital texts and are restated, never quoted. No recording exists, and no
+person of any story is pictured.
+

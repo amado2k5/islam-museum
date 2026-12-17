@@ -1,0 +1,144 @@
+id: ar-g08.u4.l14
+unit: ar-g08.u4
+number: 14
+slug: the-word-changes-inside
+title: "The word changes inside"
+question: "What is a broken plural?"
+outcome:
+  id: ar-g08.u4.o2
+  can: match a singular noun with its broken plural by looking inside the word
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: broken, term: broken plural, plain: "a plural (three or more) made by changing the word inside" }
+  - { id: singular, term: singular, plain: "the form of a word for one" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card with two words
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, a made-up helper, finds two cards in a drawer. One shows one book. The other shows a shelf of books. The words on them share letters, but no ending like the ones for teachers has been added. Lina wants to know what changed.
+      - type: words
+        title: The two cards
+        entries: [kitab, kutub]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: how is the word for books made from the word for a book?"
+        options:
+          - { id: inside, text: "The sounds inside the word change.", correct: true, feedback: "Yes. k, t and b stay in order, and the vowels between them change." }
+          - { id: ending, text: "An ending for a group is added.", feedback: "Both words end in -un. Look between the consonants instead." }
+          - { id: new, text: "A completely different word is used.", feedback: "Both words hold k, t and b in the same order, so they are linked." }
+        unsure: "Write the two Latin spellings one above the other."
+        hint: "Compare the consonants first, then the vowels."
+
+  - id: read
+    title: Broken, not damaged
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The **singular** is the form for one. In a **broken plural**, the word changes inside to mean three or more. Two have their own forms, which this course does not teach. The name does not mean a mistake. It means the shape of the word is broken up and rebuilt.
+
+          The main consonants usually stay, while vowels change and sometimes a sound is added. There are several patterns, so learn each noun together with its plural.
+
+          When you meet a new pair, say both words, then write them side by side. Mark the consonants they share. That is what you observe. The meaning comes from the word list, not from the shape alone. If you are not sure, leave the question open and check.
+      - type: gloss
+        term: singular
+      - type: gloss
+        term: broken
+      - type: words
+        title: One and many
+        entries: [bab, abwab, bayt, buyut]
+      - type: words
+        title: More pairs
+        entries: [madina, mudun, nahr, anhur, safina, sufun, misbah, masabih]
+      - type: example
+        title: A worked example
+        setup: "You meet the word for houses and want to find the word for one house."
+        moves:
+          - { label: Read the plural, text: "{w:buyut} has the consonants b, y and t, with two u sounds." }
+          - { label: Keep the consonants, text: "Look for a known word with b, y and t in the same order." }
+          - { label: Match, text: "{w:bayt} is one house. Keep the two words together as a pair." }
+      - type: more
+        title: Where this comes from
+        text: "The course takes these plurals from Thatcher's grammar, a book from 1911. The plural of the word for lamp is built from a pattern in that book, not printed there. Its last sound is -u with no n. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Two ways to say many
+    minutes: 3
+    blocks:
+      - type: sort
+        id: sound-broken
+        evidence: guided
+        prompt: "Each word means three or more. Did it add a group ending, or change inside?"
+        categories:
+          - { id: sound, label: Added a group ending }
+          - { id: broken, label: Changed inside }
+        items:
+          - { id: a, text: "{w:buyut}", category: broken, feedback: "Compare it with baytun: the vowels inside have changed." }
+          - { id: b, text: "{w:muallimun}", category: sound, feedback: "The word for teacher is whole, with -ūna added." }
+          - { id: c, text: "{w:sufun}", category: broken, feedback: "Compare it with safīnatun: the inside is rebuilt." }
+          - { id: d, text: "{w:muallimat}", category: sound, feedback: "The long -ātun is a group ending." }
+          - { id: e, text: "{w:anhur}", category: broken, feedback: "Compare it with nahrun: a sound is added in front and the vowels move." }
+        hint: "Find the word for one, then see whether it is still whole."
+
+  - id: repair
+    title: No teacher ending for a book
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami, another made-up helper, wants to say books and puts the teachers' ending on {w:kitab}. That is wrong: this noun does not make its plural that way. Its plural is {w:kutub}. Do not guess a plural; check it in a word list.
+      - type: choice
+        id: check
+        evidence: guided
+        prompt: "You meet a new noun and need its plural. What is a safe next step?"
+        options:
+          - { id: look, text: "Look up the plural listed with that noun.", correct: true, feedback: "Yes. A dictionary or course list gives the pair." }
+          - { id: copy, text: "Copy the pattern of the last noun you learned.", feedback: "There are several patterns, so the last one may not fit." }
+          - { id: ina, text: "Add the ending -īna, as you would for teachers.", feedback: "That ending is not a plural for every noun." }
+        unsure: "Can the singular alone tell you the pattern for certain?"
+        hint: "Ask what you can check, instead of what you can guess."
+
+  - id: transfer
+    title: A new label
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A display holds several ships. The label has {w:safina} for one. Which word should the new label use?"
+        options:
+          - { id: sufun, text: "{w:sufun}", correct: true, feedback: "Yes. It is the broken plural of ship." }
+          - { id: one, text: "{w:safina}", feedback: "This is still one ship." }
+          - { id: cities, text: "{w:mudun}", feedback: "A similar shape, but it means cities." }
+        reason:
+          prompt: What shows that your word belongs with ship?
+          options:
+            - { id: root, text: "It keeps s, f and n, with new vowels inside.", correct: true, feedback: "Yes. The main consonants link the pair." }
+            - { id: end, text: "It ends in -un, as the singular does.", feedback: "Many unrelated nouns end in -un, so that does not link them." }
+            - { id: rhyme, text: "It sounds like the word for cities.", feedback: "A shared pattern does not give the meaning. The consonants do." }
+        unsure: "Which choice shares its main consonants with safīnatun?"
+        hint: "Compare the consonants with the singular."
+        retry:
+          prompt: "Another display holds several lamps. One is {w:misbah}. Which word names them all?"
+          options:
+            - { id: masabih, text: "{w:masabih}", correct: true, feedback: "Yes. The consonants of lamp stay, inside a new shape." }
+            - { id: one, text: "{w:misbah}", feedback: "This is one lamp." }
+            - { id: doors, text: "{w:abwab}", feedback: "This means doors." }
+
+recall:
+  - { id: ar-g08.u4.l14.r1, q: "What happens to a word in a broken plural?", a: "It changes inside: vowels change and sometimes a sound is added." }
+  - { id: ar-g08.u4.l14.r2, q: "What is the plural of kitābun?", a: "{w:kutub}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make cards in pairs: {w:kitab} and {w:kutub}, {w:bab} and {w:abwab}, {w:madina} and {w:mudun}, {w:nahr} and {w:anhur}. Mix them, match them again, and circle the consonants each pair shares.

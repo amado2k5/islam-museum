@@ -1,0 +1,234 @@
+id: ar-g08.u3
+number: 3
+slug: unit-3
+title: The or a
+question: "How does an adjective follow \"the\"?"
+intro: |
+  A small part, al-, can turn a title into a fact. In this unit you find when a describing word takes al-, how Arabic says is without writing it, and how to repair a card that says the wrong thing.
+lessons: [ar-g08.u3.l9, ar-g08.u3.l10, ar-g08.u3.l11, ar-g08.u3.l12]
+likely_error: "Dropping al- from the adjective of a definite noun."
+repair: "Decide what the card should mean. To name a thing with the, put al- on both words. To say the thing is old or big, leave al- off the adjective."
+summary_points:
+  - "The adjective comes after its noun."
+  - "In a phrase a describing word matches its noun in being definite (a known one). For an ordinary noun that means al- on both or on neither."
+  - "In the two-word patterns practised here, noun with al- and adjective without it make a sentence with is. No word for is is written."
+  - "To repair a card, find the meaning first, then check order, al- and gender."
+key_visual: ar-g08-u3-two-als
+handout:
+  title: The al- chart
+  task: |
+    Draw three rows headed a, the and is. Fill them with {w:p-a-old-house}, {w:p-old-house} and {w:s-house-old} in Latin letters. Circle each al- or l-. Under the chart, write the rule for al- in your own words.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g08.u3.inv
+  title: The room cards
+  minutes: 20
+  brief: "A made-up school museum has a box of cards. Some name a thing, some state a fact and one is wrong. Sort them, repair one, then write your own."
+  steps:
+    - id: names
+      title: The or a
+      minutes: 5
+      blocks:
+        - type: sort
+          id: the-a
+          evidence: guided
+          prompt: "These cards name things. Which say the, and which say a?"
+          categories:
+            - { id: the, label: "Says the" }
+            - { id: a, label: "Says a or an" }
+          items:
+            - { id: one, text: "{w:p-old-house}", category: the, feedback: "al- is on both words." }
+            - { id: two, text: "{w:p-old-picture}", category: a, feedback: "Neither word has al-." }
+            - { id: three, text: "{w:p-the-old-city}", category: the, feedback: "al- is on both words." }
+            - { id: four, text: "{w:p-old-lamp}", category: a, feedback: "Neither word has al-." }
+          hint: "Check both words for al-."
+    - id: facts
+      title: Title or fact
+      minutes: 5
+      blocks:
+        - type: sort
+          id: title-fact
+          evidence: guided
+          prompt: "Which cards are titles that only name, and which state a fact?"
+          categories:
+            - { id: title, label: Names a thing }
+            - { id: fact, label: Says is }
+          items:
+            - { id: one, text: "{w:p-the-river-wide}", category: title, feedback: "al- on both words: the wide river." }
+            - { id: two, text: "{w:s-river-wide}", category: fact, feedback: "al- on the noun only: the river is wide." }
+            - { id: three, text: "{w:s-book-new}", category: fact, feedback: "al- on the noun only: the book is new." }
+            - { id: four, text: "{w:p-old-house}", category: title, feedback: "al- on both words: the old house." }
+          hint: "Look at the start of the second word."
+    - id: fix
+      title: The faulty card
+      minutes: 5
+      blocks:
+        - type: choice
+          id: fault
+          evidence: guided
+          prompt: "A card meant to say an old lamp reads {w:x-extra-al}. What is wrong?"
+          options:
+            - { id: al, text: "Only the adjective has al-.", correct: true, feedback: "Yes. That is a mistake: they must agree. The repair is {w:p-old-lamp}." }
+            - { id: order, text: "The adjective is before the noun.", feedback: "Read the order: the lamp comes first." }
+            - { id: gender, text: "The adjective is in the feminine form.", feedback: "It has no feminine ending." }
+          unsure: "Which of the two words has al-?"
+          hint: "Check order, al- and ending one at a time."
+    - id: write
+      title: Write your cards
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "Write four cards in Latin letters: a phrase with a, a phrase with the, and two sentences with is. Give the English for each."
+          model: |
+            {w:p-a-old-house}: an old house (phrase with a).
+            {w:p-old-house}: the old house (phrase with the).
+            {w:s-house-old}: the house is old (sentence).
+            {w:s-city-old}: the city is old (sentence).
+          criteria:
+            - "The phrase with a has no al- and the phrase with the has al- on both words."
+            - "In each sentence only the noun has al-."
+            - "Each card has its English meaning beside it."
+  product: "Four cards with their English meanings, and one repaired card with the rule named."
+  self_check:
+    - "In my phrases both words agree in being definite: with these ordinary nouns, al- on both or on neither."
+    - "In my sentences only the noun has al-."
+    - "I put each adjective after its noun."
+    - "I named the rule I used to repair the faulty card."
+  paper: "Put each card on a strip of paper. Turn the strips over, mix them, then sort them into names and facts and check each against its English."
+checks:
+  a:
+    id: ar-g08.u3.ca
+    title: Check A
+    items:
+      - id: ar-g08.u3.ca.1
+        goal: ar-g08.u3.o1
+        kind: recall
+        rationale: "Recall of how the adjective follows al-, from lesson 9."
+        type: choice
+        prompt: "A noun has al-. You add an adjective to name the thing. What does the adjective do?"
+        options:
+          - { id: al, text: "It takes al- too.", correct: true, feedback: "Yes. In a phrase the adjective copies al-." }
+          - { id: bare, text: "It goes without al-.", feedback: "Without al- the words would say that the thing is something." }
+          - { id: front, text: "It moves to the front.", feedback: "The adjective stays after its noun." }
+        unsure: "Think of the card for the old house."
+        hint: "Ask what a phrase with the looks like."
+      - id: ar-g08.u3.ca.2
+        goal: ar-g08.u3.o2
+        kind: meaning
+        rationale: "Meaning of the sentence pattern, from lesson 10."
+        type: choice
+        prompt: "What does {w:s-river-wide} mean?"
+        options:
+          - { id: s, text: "The river is wide.", correct: true, feedback: "Yes. al- is on the noun only." }
+          - { id: the, text: "Only the wide river.", feedback: "That would need al- on the word for wide." }
+          - { id: a, text: "Only some wide river.", feedback: "The noun has al-, so it is the river, and the pattern says is." }
+        unsure: "Which word has al-?"
+        hint: "Check al- word by word."
+      - id: ar-g08.u3.ca.3
+        goal: ar-g08.u3.o3
+        kind: source
+        show: "q:1:6"
+        rationale: "Tells a phrase from a sentence in words the verse shows, from lesson 11. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The Arabic words for the path, aṣ-ṣirāṭa, and straight, al-mustaqīma, both have al-. What do these two words do together?"
+        options:
+          - { id: name, text: "Name the straight path.", correct: true, feedback: "Yes. al- on both words makes a phrase, as the English shows." }
+          - { id: say, text: "State that the path is straight.", feedback: "A statement of that kind would have no al- on straight." }
+          - { id: a, text: "Name one of several straight paths.", feedback: "Both words have al-, which means the, not a." }
+        unsure: "Do both words carry al-?"
+        hint: "Compare with the card for the old house."
+      - id: ar-g08.u3.ca.4
+        goal: ar-g08.u3.o4
+        kind: apply
+        rationale: "Repair of a gender mistake, from lesson 12."
+        type: choice
+        prompt: "A card meant to say an old picture reads {w:x-sura-masc}. What is the repair?"
+        options:
+          - { id: fem, text: "Make old feminine.", correct: true, feedback: "Yes. The card was wrong in gender. The right form is {w:p-old-picture}." }
+          - { id: al, text: "Put al- on old only.", feedback: "That would add a second mistake: the noun has no al-." }
+          - { id: front, text: "Put old before picture.", feedback: "The adjective comes after its noun." }
+        unsure: "How does the word for picture end?"
+        hint: "Run the checks in order."
+      - id: ar-g08.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: dropping al- from the adjective of a definite noun."
+        type: sort
+        prompt: "A pupil wants to name four things in titles, each with the. Which titles are right, and which do not do the job?"
+        categories:
+          - { id: ok, label: Names the thing }
+          - { id: no, label: Does not name it with the }
+        items:
+          - { id: one, text: "Meant as the old house: {w:p-old-house}", category: ok, feedback: "al- on both words." }
+          - { id: two, text: "Meant as the old house: {w:s-house-old}", category: no, feedback: "old has lost al-, so it says the house is old." }
+          - { id: three, text: "Meant as the old city: {w:p-the-old-city}", category: ok, feedback: "al- on both words, with the feminine ending." }
+          - { id: four, text: "Meant as the wide river: {w:s-river-wide}", category: no, feedback: "wide has no al-, so it says the river is wide." }
+        hint: "Look for al- on the second word."
+  b:
+    id: ar-g08.u3.cb
+    title: Check B
+    items:
+      - id: ar-g08.u3.cb.1
+        goal: ar-g08.u3.o2
+        kind: recall
+        rationale: "Recall of how is is said, from lesson 10."
+        type: choice
+        prompt: "In a present sentence such as the book is new, how does Arabic write the English word is?"
+        options:
+          - { id: none, text: "No word is written for it.", correct: true, feedback: "Yes. The pattern carries it: al- on the noun, none on the adjective." }
+          - { id: al, text: "The al- on the noun is the word for is.", feedback: "al- means the. It is the difference between the two words that shows is." }
+          - { id: extra, text: "A short word goes between the two.", feedback: "This pattern adds no word." }
+        unsure: "Think of the card for the house is old."
+        hint: "Ask what you see on the page."
+      - id: ar-g08.u3.cb.2
+        goal: ar-g08.u3.o3
+        kind: meaning
+        rationale: "Meaning of a phrase with no al-, from lesson 11."
+        type: choice
+        prompt: "What is {w:p-a-old-house}?"
+        options:
+          - { id: a, text: "An old house.", correct: true, feedback: "Yes. No al- on either word." }
+          - { id: the, text: "The old house.", feedback: "For the, both words need al-." }
+          - { id: is, text: "The house is old.", feedback: "For that, the word for house needs al-." }
+        unsure: "Look for al- on each word."
+        hint: "Arabic has no word for a."
+      - id: ar-g08.u3.cb.3
+        goal: ar-g08.u3.o1
+        kind: source
+        show: "q:1:6"
+        rationale: "Matches the al- pattern of words the verse shows to a course phrase, from lesson 9."
+        type: choice
+        prompt: "In this verse the word for path and the word describing it, al-mustaqīma, both have al-. Which card follows the same pattern?"
+        options:
+          - { id: both, text: "{w:p-the-river-wide}", correct: true, feedback: "Yes. al- is on the noun and on the adjective." }
+          - { id: one, text: "{w:s-city-old}", feedback: "Only the noun has al-, so this is a sentence with is." }
+          - { id: none, text: "{w:p-a-old-house}", feedback: "Neither word has al-, so it says a, not the." }
+        unsure: "Which words in each card begin with al-?"
+        hint: "Check the two words one at a time, allowing for an l that is not heard."
+      - id: ar-g08.u3.cb.4
+        goal: ar-g08.u3.o4
+        kind: apply
+        rationale: "Repair guided by the intended meaning, from lesson 12."
+        type: choice
+        prompt: "A card meant to say the book is new reads: {w:al-kitab}, then {w:al-jadid}. Which should replace the second word?"
+        options:
+          - { id: bare, text: "{w:jadid}", correct: true, feedback: "Yes. The card said the new book. Without al- on new it says the book is new." }
+          - { id: fem, text: "{w:jadida}", feedback: "The word for book here is masculine." }
+          - { id: alfem, text: "{w:al-jadid-f}", feedback: "This keeps al- and is feminine." }
+        unsure: "What does the card say now?"
+        hint: "Compare the meaning wanted with the pattern for is."
+      - id: ar-g08.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error in a new setting: a shelf label."
+        type: choice
+        prompt: "A shelf label must name the useful book. It reads: {w:al-kitab}, then {w:nafi}. A pupil says it is fine. What is your judgement?"
+        options:
+          - { id: no, text: "Add al- to the second word.", correct: true, feedback: "Yes. As it stands it says the book is useful. With {w:al-nafi} it names the useful book." }
+          - { id: yes, text: "Keep it, since the noun has al-.", feedback: "al- on the noun alone gives a sentence with is, not a name." }
+          - { id: off, text: "Remove al- from the first word.", feedback: "Then it would not say the useful book." }
+        unsure: "Does the label name the book, or say something about it?"
+        hint: "Look at what the second word is missing."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

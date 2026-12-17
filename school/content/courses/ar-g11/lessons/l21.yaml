@@ -1,0 +1,196 @@
+id: ar-g11.u6.l21
+unit: ar-g11.u6
+number: 21
+slug: register-and-listener
+title: Who is listening?
+question: What is register?
+outcome:
+  id: ar-g11.u6.o1
+  can: compare a formal and a plainer way of addressing listeners and choose one to fit them
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g11/review-log.json" }
+terms:
+- id: register
+  term: register
+  plain: how formal or plain your language is, chosen for the listener
+- id: audience
+  term: audience
+  plain: the people you are speaking to
+sources:
+- q:16:125
+steps:
+- id: open
+  title: Two rooms
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Lina has one message: her school library needs more evening hours. On Tuesday she will speak to parents and staff at a meeting. On Wednesday she will tell her own class. Both talks are about the same library.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should change between the two talks?
+    options:
+    - id: words
+      text: The way she addresses the listeners and links her ideas.
+      correct: true
+      feedback: Yes. The message stays; the words adapt to the listeners.
+    - id: message
+      text: The claim about the library's hours.
+      feedback: The message is the same on both days. Changing it would be a different speech.
+    - id: nothing
+      text: Nothing at all, since it is one message.
+      feedback: One message can be said in different words for different people.
+    unsure: Who is in each room, and what stays the same?
+    hint: Separate what she says from how she says it.
+- id: read
+  title: Read two addresses
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: register
+  - type: gloss
+    term: audience
+  - type: text
+    text: '*Register* is the level of formality you choose. In this course two layers of Modern Standard Arabic are compared: a formal one and a plainer one. Both are Standard Arabic. Neither is a dialect. They differ in how you address listeners and link ideas.'
+  - type: words
+    title: Ways to address listeners
+    entries:
+    - ayyuha
+    - sayyidat
+    - zumala
+  - type: text
+    text: The first two phrases address an audience in a formal way. The third speaks to classmates in a plainer way. Which word is formal and which plainer is this course's guidance, not a rule of grammar, and no Arabic teacher has checked it.
+  - type: example
+    title: A worked example
+    setup: Lina writes her two openings of address.
+    moves:
+    - label: Who listens
+      text: Parents and staff on Tuesday.
+    - label: Choose
+      text: A formal address, for example the first phrase.
+    - label: Who listens next
+      text: Her classmates on Wednesday.
+    - label: Choose
+      text: A plainer address, the one that names classmates.
+  - type: text
+    text: Plainer does not mean careless. Lina still speaks Standard Arabic, keeps her claim and speaks politely to her class. Formal does not mean longer or harder either. It is a choice that shows care for a room where you do not know the listeners as well.
+  - type: text
+    text: The same speaker may move between layers many times in one day. What changes the layer is the listener and the occasion, not the importance of the message. A library's hours matter just as much to classmates as to parents.
+- id: try
+  title: Match the listener
+  minutes: 4
+  blocks:
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Which address fits each meeting best?
+    categories:
+    - id: formal
+      label: Formal
+    - id: plain
+      label: Plainer
+    items:
+    - id: x1
+      text: A talk to a museum's visiting guests
+      category: formal
+      feedback: Guests you do not know are usually addressed formally.
+    - id: x2
+      text: A quick report to your own study group
+      category: plain
+      feedback: Your own group is a familiar audience.
+    - id: x3
+      text: A speech at a school's prize evening, with parents
+      category: formal
+      feedback: A large formal gathering calls for the formal layer.
+    - id: x4
+      text: Reminding classmates about a shared project
+      category: plain
+      feedback: Classmates you work with are a plainer setting.
+    hint: For each one, ask how familiar the listeners are and how formal the occasion is.
+- id: repair
+  title: Formal is not always better
+  minutes: 3
+  blocks:
+  - type: text
+    text: A common mistake is to think the formal layer is always better. A very formal address to close friends can sound distant. A plain one to a formal gathering can sound too casual. Match the listener.
+  - type: choice
+    id: repair-best
+    evidence: guided
+    prompt: A pupil uses the most formal address for two friends at lunch. What is the best advice?
+    options:
+    - id: match
+      text: Use the plainer layer; it fits two friends.
+      correct: true
+      feedback: Yes. The listeners decide, not the sound of the words.
+    - id: keep
+      text: 'Keep it: formal language is always the best choice.'
+      feedback: Formal words can feel distant when the listeners are friends.
+    - id: dialect
+      text: Switch to a dialect, which is the plainer layer.
+      feedback: The plainer layer here is still Standard Arabic. No dialect is taught.
+    unsure: Who is listening, and how well do they know the speaker?
+    hint: Ask what the listeners need, not which words sound grander.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-museum
+    evidence: independent
+    prompt: A pupil will explain an exhibit of old maps to a group of visiting adults she has never met. Which address fits best?
+    options:
+    - id: formal
+      text: '{w:sayyidat}'
+      correct: true
+      feedback: Yes. It is a formal address for adults she does not know.
+    - id: plain
+      text: '{w:zumala}'
+      feedback: These visitors are not her classmates.
+    - id: none
+      text: No address at all, to keep it short.
+      feedback: A short greeting to visitors is part of speaking to them.
+    unsure: Who are the listeners? Are they classmates?
+    hint: Ask who is in the room.
+    reason:
+      prompt: Why?
+      options:
+      - id: people
+        text: The listeners are adults she does not know.
+        correct: true
+        feedback: Right.
+      - id: topic
+        text: Maps are a serious topic.
+        feedback: The listeners, not the topic alone, decide the register.
+      - id: length
+        text: Formal words make a talk longer.
+        feedback: Length is not the reason to choose.
+    retry:
+      prompt: Now she shows the same maps to her own class. Which address fits?
+      options:
+      - id: plain
+        text: '{w:zumala}'
+        correct: true
+        feedback: Yes. They are her classmates.
+      - id: formal
+        text: '{w:sayyidat}'
+        feedback: This formal address fits strangers or a formal evening more than her own class.
+      - id: honour
+        text: '{w:ayyuha}'
+        feedback: This honoured-audience address is formal for her own class.
+recall:
+- id: ar-g11.u6.l21.r1
+  q: What is register?
+  a: How formal or plain your language is, chosen to suit the listener.
+- id: ar-g11.u6.l21.r2
+  q: Is the formal layer always better?
+  a: No. The layer should match the listener and the occasion.
+explore:
+- title: A verse about how to call others
+  text: This verse speaks of calling people to the way of the Lord with wisdom and good advice, and of reasoning with them in a better way. It does not speak about formal or plain Arabic. What does it add to Lina's question about listeners?
+  source: q:16:125
+  answer: It points to care in how something is said, not only to what is said. Which Arabic words to use is not something the verse settles.
+paper:
+  title: Without a screen
+  text: Write down three different listeners you might have at an imaginary school event. Beside each, write "formal" or "plainer" and one reason. Then say which of the two address phrases you would copy from your notes for each.

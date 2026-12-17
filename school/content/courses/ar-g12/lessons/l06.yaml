@@ -1,0 +1,146 @@
+id: ar-g12.u2.l6
+unit: ar-g12.u2
+number: 6
+slug: who-did-it
+title: Who did it
+question: How does a verb show who did it?
+outcome:
+  id: ar-g12.u2.o2
+  can: read the he and she markers on the past and present verbs you have met
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g12/review-log.json" }
+terms:
+  - { id: past, term: past verb, plain: "a verb form that often tells of something already done" }
+  - { id: present, term: present verb, plain: "a verb form that often tells of something happening now or regularly" }
+sources: ["q:96:5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ilyas reads a verb in the middle of a passage and cannot tell whether a man or a woman did it. The name is two sentences back. He notices that two verbs about the same person both end in -at.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the matching -at at the end of two past verbs be telling him?
+        options:
+          - id: she
+            text: "Something about the doer, carried inside the verb itself."
+            correct: true
+            feedback: "Yes. Arabic verbs carry information about the doer in their ends or beginnings."
+          - id: plural
+            text: "That the actions happened more than once in the same week or month."
+            feedback: "The ending does not count how often. It points to the doer."
+          - id: noun
+            text: "That both words are really nouns and so no one performed them at all."
+            feedback: "They are actions. The matching end belongs to the verb form."
+        unsure: "Think about how the two sentences are alike."
+        hint: "Ask what the two verbs might share besides their meaning."
+
+  - id: read
+    title: Ends and beginnings
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:5"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse speaks of teaching man what he did not know.
+        applies: |
+          Keep the verse apart from the grammar below, which is drawn from the course's own sentences.
+      - type: gloss
+        term: past
+      - type: gloss
+        term: present
+      - type: text
+        text: |
+          In the past verbs of these sentences, *he* shows no added ending: sharaḥa, "he explained". *She* adds -at: sharaḥa would become sharaḥat.
+
+          Present verbs mark the doer at the front. ya- marks *he*: yaktubu, "he writes". ta- marks *she*, and can also mean *you* said to one man. This is about the regular present verbs practised here: a ta- alone does not prove the present, as taʿallama, he learned, is a past verb. The whole stem, its vowels and the context decide. In sentence 7, tansaa is about Huda: "she forgets", here "she could forget".
+
+          Read the verb before you read the name. A he-form and a she-form tell you whom to look for in the sentences around it. Then check: does the name you find fit the marker? If the passage speaks of Huda, a she-form agrees. If it speaks of Saliim, a he-form agrees. When they do not agree, look again for another doer. Do this for every verb you meet.
+      - type: words
+        title: Sentences to read
+        entries: [p2s2, p2s7, p2s4, p1s7]
+      - type: example
+        title: A worked example
+        setup: "Ilyas reads sentences 2 and 7."
+        moves:
+          - { label: zaarat, text: "Past verb ending -at: she visited." }
+          - { label: katabat, text: "Past verb ending -at: she wrote." }
+          - { label: tansaa, text: "Present verb with ta-: here, she forgets." }
+
+  - id: try
+    title: Sort the verbs
+    minutes: 4
+    blocks:
+      - type: sort
+        id: verb-sort
+        evidence: guided
+        prompt: "Sort each verb. All are from passages 1 and 2."
+        categories:
+          - { id: pasthe, label: "Past, he" }
+          - { id: pastshe, label: "Past, she" }
+          - { id: preshe, label: "Present, he" }
+        items:
+          - { id: bada, text: "bada'a", category: pasthe, feedback: "Past with no added ending: he began." }
+          - { id: asked, text: "sa'alat", category: pastshe, feedback: "Past with -at: she asked." }
+          - { id: writes, text: "yaktubu", category: preshe, feedback: "Present with ya-: he writes." }
+          - { id: sharaḥa, text: "sharaḥa", category: pasthe, feedback: "Past with no added ending: he explained." }
+          - { id: goes, text: "yadhhabu", category: preshe, feedback: "Present with ya-: he goes." }
+        hint: "Look at the start for ya-, and at the end for -at."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          These are only two doers. Arabic has more forms, for I, we, they and others, which this lesson does not teach. Do not read every t as "she": in katabat the t in the middle belongs to the word for writing, and only the final -at is the marker.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "{w:darasa} means he studied. Using the pattern in this lesson, how would \"she studied\" be said?"
+        options:
+          - id: at
+            text: "darasat"
+            correct: true
+            feedback: "Yes. The past she-form adds -at."
+          - id: ya
+            text: "yadrusu"
+            feedback: "That has the present he-marker ya-, not the past she-form."
+          - id: ta
+            text: "tadrusu"
+            feedback: "That is a present form, she studies. The past she-form is marked at the end."
+        reason:
+          prompt: Where does the past she-marker go?
+          options:
+            - { id: end, text: "At the end of the verb.", correct: true, feedback: "Yes, as -at." }
+            - { id: start, text: "At the start of the verb.", feedback: "The start is where present markers go." }
+            - { id: name, text: "Only on the name of the woman.", feedback: "The verb itself changes." }
+        unsure: "Was it the start or the end that changed in zaarat and katabat?"
+        hint: "Recall where the past verbs in the examples changed."
+        retry:
+          prompt: "Another one. {w:p1s6} has yafhamu, he understands. How would \"she understands\" be said?"
+          options:
+            - { id: ta, text: "With ta-: tafhamu.", correct: true, feedback: "Yes. The present she-form changes the front." }
+            - { id: at, text: "With a past form: fahimat.", feedback: "fahimat means she understood. The question asks for the present." }
+            - { id: ya, text: "It stays yafhamu.", feedback: "ya- marks he in these sentences." }
+
+recall:
+  - { id: ar-g12.u2.l6.r1, q: "What ending marks she on the past verbs in this lesson?", a: "-at, as in zaarat and katabat." }
+  - { id: ar-g12.u2.l6.r2, q: "What can the front ta- mean on a present verb?", a: "She, or you said to one man." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: past he, past she, present he. Put in each verb from passages 1 and 2 that you can place. Then write two more past she-forms from he-forms, in Latin letters, and mark them "to be checked by a teacher".

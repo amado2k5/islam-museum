@@ -1,0 +1,143 @@
+id: ar-g08.u8.l30
+unit: ar-g08.u8
+number: 30
+slug: the-three-faulty-cards
+title: "Three faulty cards"
+question: "How do you fix agreement?"
+outcome:
+  id: ar-g08.u8.o2
+  can: correct a describing word for gender, al- or a plural of things, and name the rule
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: agree, term: agree, plain: "to match another word, for example in gender" }
+  - { id: phrase, term: phrase, plain: "words that name something together, such as the old city, without saying that it is" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: The city card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, a card beside a painting of a town is meant to say the old city. A helper has typed {w:x-city-masc}. The noun is there, the describing word comes after it, and both have al-. Something still does not match.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you think does not match?"
+        options:
+          - { id: gender, text: "The gender of the two words.", correct: true, feedback: "Yes. The noun is feminine, but the describing word is in its masculine shape." }
+          - { id: al, text: "Whether the two words have al-.", feedback: "Both words begin with al-. Look at the endings instead." }
+          - { id: place, text: "The order of the two words.", feedback: "The describing word is after the noun, where it belongs." }
+        unsure: "Compare the end of the noun with the end of the describing word."
+        hint: "Run through place, al- and gender one at a time."
+
+  - id: read
+    title: Matching rules
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Words **agree** when they match. Use four questions.
+
+          **Gender.** A feminine noun takes a feminine describing word. A tied ta, heard -atun in the dictionary form, is a common clue, not a sure test.
+
+          **Definite.** In a **phrase**, a describing word matches its noun in being definite, a known one. For an ordinary noun that means al- on both or neither. A noun with a joined ending is already definite, so its describing word takes al- while the noun has none.
+
+          **Plural of things.** In the Modern Standard Arabic pattern taught here, a plural such as books or lamps takes a feminine singular describing word, even if one of them is a masculine word.
+
+          **Case.** A describing word takes the same case form as its noun. In {w:p-in-old-city} both words end in -i.
+      - type: gloss
+        term: agree
+      - type: gloss
+        term: phrase
+      - type: text
+        text: |
+          Change as little as you can. The noun tells you what the object is, so keep it, and reshape the describing word. Then check the new pair against all four questions, because fixing one thing can upset another. For example, a feminine shape with no al- may suit the gender and still break the definite rule.
+
+          Be careful with al-. In the two-word patterns practised here, a noun with al- followed by a describing word without it is not always wrong. It can make a sentence, because Arabic does not write *is* here. {w:s-city-old} means the city is old. So ask what the card is meant to say.
+      - type: example
+        title: A worked example
+        setup: "The card is meant to say the old city: {w:x-city-masc}."
+        moves:
+          - { label: Find the noun, text: "{w:al-madina} is the noun. It is feminine." }
+          - { label: Check al-, text: "Both words have al-, so that rule is kept." }
+          - { label: Change the gender, text: "Use {w:al-qadim-f} instead. The card now reads {w:p-the-old-city}." }
+          - { label: Name the rule, text: "A feminine noun takes a feminine describing word." }
+      - type: more
+        title: Where these rules come from
+        text: "The rules are restated from two old grammar books. Arabic has further patterns for plurals of people, which this unit does not practise with describing words."
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: Matching al-
+        text: "A describing word agrees with its noun in being definite, that is, in having al- when the noun has it."
+        source: "w:thornton-elementary-arabic"
+
+      - type: text
+        text: A note such as this lets another person test your change. It names what was there, what is there now, and why. Without the why, a partner can only agree or disagree by taste.
+
+  - id: try
+    title: Which rule?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which-rule
+        evidence: guided
+        prompt: "Each card shows what it is meant to say. Which rule does it break, if any? Choose the most exact rule."
+        categories:
+          - { id: gender, label: Gender }
+          - { id: al, label: Definite does not match }
+          - { id: things, label: Plural of things }
+          - { id: none, label: Nothing to fix }
+        items:
+          - { id: a, text: "Meant: an old picture. {w:x-sura-masc}", category: gender, feedback: "The noun is feminine, so use {w:qadima}." }
+          - { id: b, text: "Meant: an old lamp. {w:x-lamp-fem}", category: gender, feedback: "The noun is masculine, so use {w:qadim}." }
+          - { id: c, text: "Meant: old books. {w:x-books-plural}", category: things, feedback: "The most exact rule is the one for plural things, which take the feminine singular: {w:p-old-books}." }
+          - { id: d, text: "Meant: an old lamp. {w:x-extra-al}", category: al, feedback: "The noun has no al-, so the describing word drops it too." }
+          - { id: e, text: "Meant: the city is old. {w:s-city-old}", category: none, feedback: "This is a correct sentence. In this two-word pattern, the missing al- on the second word makes the meaning is." }
+          - { id: f, text: "Meant: old lamps. {w:p-old-lamps}", category: none, feedback: "A plural of things with a feminine singular describing word is right." }
+        after: "Read what the card is meant to say before you call anything a mistake."
+        hint: "First ask whether the noun is a plural of things, then check gender and whether the two are definite."
+
+  - id: transfer
+    title: The picture card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card meant to say the old picture reads {w:al-sura} {w:al-qadim}. Which word should replace the second one?"
+        options:
+          - { id: fem, text: "{w:al-qadim-f}", correct: true, feedback: "Yes. It is feminine and keeps al-, so it matches the noun." }
+          - { id: bare, text: "{w:qadima}", feedback: "This is feminine, but without al- the card would say the picture is old." }
+          - { id: same, text: "{w:al-qadim}", feedback: "Leaving it keeps a masculine word beside a feminine noun." }
+        reason:
+          prompt: "Which reason fits the change?"
+          options:
+            - { id: both, text: "The noun is feminine and has al-.", correct: true, feedback: "Yes. The describing word follows both facts." }
+            - { id: place, text: "The describing word is in the wrong place.", feedback: "It already stands after the noun." }
+            - { id: plural, text: "The noun is a plural of things.", feedback: "The noun names one picture." }
+        unsure: "Check the noun's gender, then whether it has al-."
+        hint: "A good replacement has to pass two checks."
+        retry:
+          prompt: "Another card is meant to say old lamps: {w:masabih} {w:qadim}. Which word should replace the second one?"
+          options:
+            - { id: fs, text: "{w:qadima}", correct: true, feedback: "Yes. Lamps are things, so their plural takes the feminine singular." }
+            - { id: m, text: "{w:qadim}", feedback: "One lamp is a masculine word, but the plural of things takes the feminine singular." }
+            - { id: alf, text: "{w:al-qadim-f}", feedback: "The noun has no al-, so the describing word must not have it." }
+
+recall:
+  - { id: ar-g08.u8.l30.r1, q: "Which describing word does a plural of things take?", a: "A feminine singular one, as in {w:p-old-books}." }
+  - { id: ar-g08.u8.l30.r2, q: "Is a noun with al- followed by a describing word without al- always a mistake?", a: "No. It can be a sentence with is, such as {w:s-city-old}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the Latin spellings of {w:x-city-masc}, {w:x-lamp-fem} and {w:x-books-masc}. The first is meant to say the old city, the second an old lamp, the third old books. Under each, write the corrected form and one line with the rule. Then check: all three are wrong. A feminine noun needs {w:al-qadim-f}, a masculine noun needs {w:qadim}, and a plural of things needs {w:qadima}.
+
+explore:
+  - title: One card, two meanings
+    text: "Write {w:p-the-old-city} and {w:s-city-old} side by side. Circle what differs and write what each one means."
+    answer: "The phrase, the old city, has al- on both words. The sentence, the city is old, has al- on the noun only."
