@@ -738,3 +738,12 @@ Additional doubts and verification gaps
 353 of 353 pages read in full as extracted text. No pages remain unread in that format.
 
 This review does not constitute course approval or confirmation of religious accuracy. Independent scholarly, recitation, safeguarding and educational review remains necessary.
+
+---
+
+## Follow-up on the changes (same chat)
+
+Sent a description of the changes, not a new copy of the course. Its answer, read from the chat: "No. I found no new
+medium-, high-, or critical-severity problem in the changes as described." It added that the second half of M24, on
+when inner attitudes become morally wrong, might not be settled by using made-up people; lesson 14 now speaks only
+of the judgement. It said it had assessed the descriptions only and did not approve the course.
