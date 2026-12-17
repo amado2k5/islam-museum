@@ -75,7 +75,7 @@ export async function buildSite(opts = {}) {
   // Only a school with a vocabulary or a verse pointed at is sent their messages and styles.
   const hasWords = courses.some((c) => c.vocabulary || JSON.stringify([c.lessonRecords, c.unitRecords]).includes('"type":"verse"'));
   // The same for a course of Grades 1 to 5 (its pages carry a band and their own stylesheet) and for pictures
-  // beside options or made with an AI image tool (decision D43): a school without them is sent nothing new.
+  // beside options or made with an AI image tool (decision D44): a school without them is sent nothing new.
   const hasYoung = courses.some((c) => limitsOf(site, c).band);
   const hasPictures = site.assets.assets.some((a) => a?.kind !== "audio" && isRasterName(a?.file)) || courses.some((c) => JSON.stringify([c.lessonRecords, c.unitRecords, c.bridges ?? null, c.exhibition ?? null]).includes('"picture":'));
   const hasAdults = listed.some((c) => c.adults);

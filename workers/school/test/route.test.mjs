@@ -30,7 +30,7 @@ test("a file's type comes from its name; an unknown kind is never served as a pa
   assert.equal(contentType("site.webmanifest"), "application/manifest+json");
   assert.equal(contentType("assets/audio/l1.ABCDEFGH.mp3"), "audio/mpeg");
   assert.equal(contentType("assets/audio/l1.ABCDEFGH.M4A"), "audio/mp4");
-  // A picture made with an AI image tool is a WebP file (school decision D43). Served as anything else, with
+  // A picture made with an AI image tool is a WebP file (school decision D44). Served as anything else, with
   // "nosniff" on every answer, a browser would refuse to show it.
   assert.equal(contentType("assets/art/is-g01-u1-three-dates.0a1b2c3d4e.webp"), "image/webp");
   assert.equal(contentType("assets/art/PICTURE.WEBP"), "image/webp");

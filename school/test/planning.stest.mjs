@@ -39,7 +39,7 @@ test("nothing reads the plan: no source file of the build, the checker or the Wo
 // Example courses, each made from the finished Unit 1 with every id renamed. All fictional, none published.
 // Together they cover the brief's list: Grade 1, Grade 12, Arabic, Qur'an and an elective.
 // The examples of Grades 1 and 4 are not copies of a Grade 6 unit: a lesson of those grades is shorter and its
-// sentences are shorter (decision D43), so they are the small young-grade unit of test/young.mjs, which has the
+// sentences are shorter (decision D44), so they are the small young-grade unit of test/young.mjs, which has the
 // same shape, the same addresses and its own ids.
 const FIXTURES = [
   { id: "qr-g04", grade: "g04", n: 4, subject: "quran", slug: "quran", band: "3-5" },

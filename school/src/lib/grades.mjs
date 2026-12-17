@@ -1,4 +1,4 @@
-// What a lesson may ask of a child, by grade (decision D43). This is the ONE table: the checker, the pages and
+// What a lesson may ask of a child, by grade (decision D44). This is the ONE table: the checker, the pages and
 // the test of docs/authoring.md all read it, so a later change is one row here and nothing else.
 //
 // Grades 6 to 12 keep the rules they have had since the pilot (the OLDER row). Grades 1 to 5 have a row each.

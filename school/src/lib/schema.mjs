@@ -357,7 +357,8 @@ export function checkSite(site, opts = {}) {
         if (id !== `${form.id}.${i + 1}`) E(`${ww}.id`, `must be "${form.id}.${i + 1}"`);
         if (!CHECK_KINDS.includes(kind)) E(`${ww}.kind`, `"${kind}" is not one of ${CHECK_KINDS.join(", ")}`); else kinds.push(kind);
         if (goal !== "transfer" && !outcomeIds.includes(goal)) soft(`${ww}.goal`, `"${goal}" is not one of this unit's four lesson outcomes or "transfer"`); else goals.push(goal);
-        text(rationale, `${ww}.rationale`, { max: 420 });
+        // Why the item is there is shown with the answers, to the adult or the older learner, not in the question.
+        forAdult({ check: (v, w3) => text(v, w3, { max: 420 }) }).check(rationale, `${ww}.rationale`);
         if (!["choice", "sort", "order"].includes(blk.type)) E(`${ww}.type`, "a check item is a choice, sort or order");
         else block({ ...blk, id: `i${i + 1}` }, ww, { ...newCtx(), inner: true });
         stats.checkItems++;

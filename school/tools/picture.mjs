@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Turn a picture downloaded from an AI image tool into a file the school can show (decision D43).
+// Turn a picture downloaded from an AI image tool into a file the school can show (decision D44).
 //
 //   node tools/picture.mjs <downloaded picture: .png, .jpg or .webp> <picture id> [--replace]
 //

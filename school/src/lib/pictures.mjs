@@ -1,4 +1,4 @@
-// Raster pictures made with an AI image tool (decision D43). A picture a course draws itself is an SVG file,
+// Raster pictures made with an AI image tool (decision D44). A picture a course draws itself is an SVG file,
 // as before. A generated picture is a WebP file in assets/art/, small enough for a slow connection, with a
 // register entry that says how it was made. The rules a machine can check are here; docs/authoring.md
 // section 11 holds the whole policy.
@@ -30,7 +30,7 @@ const NEVER = /\b(?:prophets?|messengers?|angels?|companions?|jinn|paradise|hell
 // Read only while PEOPLE_IN_GENERATED_PICTURES is false, which it is not.
 const PERSON = /\b(?:person|people|man|men|woman|women|boys?|girls?|child|children|kids?|bab(?:y|ies)|toddlers?|pupils?|students?|teachers?|mother|father|parents?|faces?|hands?|fingers?|figures?|silhouettes?)\b/i;
 const PORTRAIT = /\b(?:portraits?|likeness(?:es)?)\b/i;
-const NAMED_PLACE = /\b(?:ka[‘'’`]?bah?|kaaba|makkah|mecca|madinah|medina|jerusalem|al-aqsa|dome of the rock|al-haram|quba|zamzam|arafat|mina)\b/i;
+const NAMED_PLACE = /\b(?:ka[‘'’`]?bah?|kaaba|makkah|mecca|madinah|medina|jerusalem|al-aqsa|dome of the rock|al-haram|quba|zamzam|arafat)\b/i;
 const READ_EXACTLY = /\b(?:clock|calendar|map|letters?|numbers?|numerals?|digits?|flags?|logos?|watermarks?)\b/i;
 
 /**

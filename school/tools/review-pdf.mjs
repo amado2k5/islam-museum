@@ -13,7 +13,7 @@
 // and feedback panel, marks the correct options in words, and prints the lot to <id>-review.pdf with the Chrome
 // that Playwright drives. It also writes <id>-review.html beside it.
 //
-// A picture made with an AI image tool (decision D43) is shown small beside the words that say what it shows, and
+// A picture made with an AI image tool (decision D44) is shown small beside the words that say what it shows, and
 // a last section lists every such picture of the course with its tool, date, prompt and who looked at it, so a
 // reviewer sees what a child sees. Each is put into the copy as a small JPEG: a full-size WebP is stored in a
 // PDF without its compression, and sixty of them would make a file too large to upload.
