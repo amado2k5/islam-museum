@@ -89,6 +89,10 @@ steps:
 
 
       A small line can tell us much.'
+  - type: figure
+    asset: ar-g02-wc-bab
+  - type: figure
+    asset: ar-g02-wc-ab
   - type: words
     title: Words to see
     entries:
@@ -173,8 +177,6 @@ steps:
   blocks:
   - type: text
     text: Find the tiny line in {w:bab}.
-  - type: figure
-    asset: is-g02-door
 recall:
 - id: ar-g02.u3.l12.r1
   q: Which word means a door?

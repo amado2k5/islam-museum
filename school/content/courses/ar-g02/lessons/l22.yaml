@@ -95,6 +95,10 @@ steps:
 
 
       He takes his time.'
+  - type: figure
+    asset: ar-g02-wc-umm
+  - type: figure
+    asset: ar-g02-tree-mother
   - type: words
     title: Words to see
     entries:
@@ -173,8 +177,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for mother.
-  - type: figure
-    asset: ar-g02-story-family-mum
 recall:
 - id: ar-g02.u6.l22.r1
   q: What is the word for mother?

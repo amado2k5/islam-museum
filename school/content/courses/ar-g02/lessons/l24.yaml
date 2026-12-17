@@ -95,6 +95,10 @@ steps:
 
 
       He looks at each letter slowly.'
+  - type: figure
+    asset: ar-g02-wc-ukht
+  - type: figure
+    asset: ar-g02-tree-sister
   - type: words
     title: Words to see
     entries:
@@ -173,8 +177,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for sister.
-  - type: figure
-    asset: ar-g02-story-family-sister
 recall:
 - id: ar-g02.u6.l24.r1
   q: What is the word for sister?

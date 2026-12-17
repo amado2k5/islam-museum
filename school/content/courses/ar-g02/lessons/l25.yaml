@@ -95,6 +95,10 @@ steps:
 
 
       Then she draws a box for it.'
+  - type: figure
+    asset: ar-g02-wc-jadd
+  - type: figure
+    asset: ar-g02-tree-grandfather
   - type: words
     title: Words to see
     entries:
@@ -179,8 +183,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for grandfather.
-  - type: figure
-    asset: ar-g02-story-family-grandpa
 recall:
 - id: ar-g02.u7.l25.r1
   q: What is the word for grandfather?

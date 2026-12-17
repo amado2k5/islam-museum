@@ -92,6 +92,10 @@ steps:
 
 
       Then he finds the gap again.'
+  - type: figure
+    asset: ar-g02-wc-bab
+  - type: figure
+    asset: ar-g02-letter-alif
   - type: words
     title: Words to see
     entries:
@@ -172,8 +176,6 @@ steps:
   blocks:
   - type: text
     text: Say "{w:bab} means a door."
-  - type: figure
-    asset: is-g02-door
 recall:
 - id: ar-g02.u2.l7.r1
   q: What word is it?

@@ -41,7 +41,7 @@ steps:
   minutes: 2
   blocks:
   - type: figure
-    asset: ar-g02-story-family-grandpa
+    asset: ar-g02-story-family-boy
   - type: story
     text: 'The word for son is ibn.
 
@@ -95,6 +95,10 @@ steps:
 
 
       Then he draws a box for it.'
+  - type: figure
+    asset: ar-g02-wc-ibn
+  - type: figure
+    asset: ar-g02-tree-son
   - type: words
     title: Words to see
     entries:
@@ -179,8 +183,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for son.
-  - type: figure
-    asset: ar-g02-story-family-grandpa
 recall:
 - id: ar-g02.u7.l27.r1
   q: What is the word for son?

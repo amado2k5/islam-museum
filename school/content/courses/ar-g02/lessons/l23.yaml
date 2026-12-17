@@ -95,6 +95,10 @@ steps:
 
 
       Then she looks at the card again.'
+  - type: figure
+    asset: ar-g02-wc-akh
+  - type: figure
+    asset: ar-g02-tree-brother
   - type: words
     title: Words to see
     entries:
@@ -179,8 +183,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for brother.
-  - type: figure
-    asset: ar-g02-story-family-brother
 recall:
 - id: ar-g02.u6.l23.r1
   q: What is the word for brother?

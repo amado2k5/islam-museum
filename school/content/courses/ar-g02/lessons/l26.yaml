@@ -41,7 +41,7 @@ steps:
   minutes: 2
   blocks:
   - type: figure
-    asset: ar-g02-story-family-grandpa
+    asset: ar-g02-story-family-grandma
   - type: story
     text: 'The word for grandmother is jaddah.
 
@@ -95,6 +95,10 @@ steps:
 
 
       Then he draws a box.'
+  - type: figure
+    asset: ar-g02-wc-jaddah
+  - type: figure
+    asset: ar-g02-tree-grandmother
   - type: words
     title: Words to see
     entries:
@@ -173,8 +177,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for grandmother.
-  - type: figure
-    asset: ar-g02-story-family-grandpa
 recall:
 - id: ar-g02.u7.l26.r1
   q: What is the word for grandmother?

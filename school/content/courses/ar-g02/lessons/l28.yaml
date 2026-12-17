@@ -41,7 +41,7 @@ steps:
   minutes: 2
   blocks:
   - type: figure
-    asset: ar-g02-story-family-grandpa
+    asset: ar-g02-story-family-girl
   - type: story
     text: 'The word for daughter is bint.
 
@@ -95,6 +95,10 @@ steps:
 
 
       Then she draws a box.'
+  - type: figure
+    asset: ar-g02-wc-bint
+  - type: figure
+    asset: ar-g02-tree-daughter
   - type: words
     title: Words to see
     entries:
@@ -173,8 +177,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for daughter.
-  - type: figure
-    asset: ar-g02-story-family-grandpa
 recall:
 - id: ar-g02.u7.l28.r1
   q: What is the word for daughter?

@@ -92,6 +92,10 @@ steps:
 
 
       Now both of them follow together.'
+  - type: figure
+    asset: ar-g02-two-starts
+  - type: figure
+    asset: ar-g02-finger-end
   - type: example
     title: Watch how
     setup: Watch how Sami follows.
@@ -161,8 +165,6 @@ steps:
   blocks:
   - type: text
     text: Trace an arrow to the left.
-  - type: figure
-    asset: ar-g02-arrow-right-left
 recall:
 - id: ar-g02.u1.l1.r1
   q: Which way does Arabic go?

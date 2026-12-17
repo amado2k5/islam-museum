@@ -95,6 +95,10 @@ steps:
 
 
       Lina sees the small gap.'
+  - type: figure
+    asset: ar-g02-wc-ab
+  - type: figure
+    asset: ar-g02-tree-father
   - type: words
     title: Words to see
     entries:
@@ -179,8 +183,6 @@ steps:
   blocks:
   - type: text
     text: Say the word for father.
-  - type: figure
-    asset: ar-g02-story-family-dad
 recall:
 - id: ar-g02.u6.l21.r1
   q: What is the word for father?
