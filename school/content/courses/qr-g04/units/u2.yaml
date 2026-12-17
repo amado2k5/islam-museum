@@ -58,7 +58,7 @@ investigation:
             - "I copied, traced or pointed from right to left."
             - "I found the small circle above the right letter."
             - "I can hear the words now, or later from someone who recites well."
-  product: "Two words, copied or traced, with their sukun circled."
+  product: "Two words with a sukun, copied, traced or pointed to."
   self_check:
     - "I found the sukun in each word."
     - "I took care with my paper."
@@ -198,4 +198,4 @@ checks:
         unsure: "Which job did the sukun have?"
         hint: "Remember the difference between a stroke and a circle."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }

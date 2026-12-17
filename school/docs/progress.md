@@ -282,3 +282,7 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 ## Grade 4, ih-g04 released, 17 December 2026
 
 - `ih-g04` **released in the repository** on its AI review; `reviews/ih-g04/`, `docs/evidence/2026-12-16/checks-ih-g04.md`. Next: `qr-g04` (drafted), `ar-g04`.
+
+## Grade 4, qr-g04 released, 17 December 2026
+
+- `qr-g04` **released in the repository** on its AI review; `reviews/qr-g04/`, `docs/evidence/2026-12-16/checks-qr-g04.md`. Next: `ar-g04`.

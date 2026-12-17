@@ -540,3 +540,4 @@ No person has checked any of these.
 2. The salam phrases and their meaning.
 3. The safety lines, for a safeguarding reader.
 - `ih-g04` after review: the Sunni and other accounts of the succession; dates of the first caliphs, approximate; map positions from museum records; the meaning of Companion.
+- `qr-g04` after review: the tajwid wording about sukun and shaddah (no reciter has checked it); the tribe, birth and Kaaba notes in unit 5; whether taming is explained well.

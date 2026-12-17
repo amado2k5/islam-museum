@@ -9,7 +9,7 @@ outcome:
   can: fill a table with the signs in verses 3 and 4
 minutes: 11
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/qr-g04/review-log.json" }
 terms:
   - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w; the letter is doubled" }
   - { id: sukun, term: sukun, plain: "a small circle above a letter that has no vowel" }
