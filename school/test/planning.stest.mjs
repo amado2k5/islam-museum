@@ -10,6 +10,7 @@ import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { buildSite } from "../src/build.mjs";
 import { makeRoot, tempDir, readYaml, writeYaml, approveEverything, htmlPages } from "./helpers.mjs";
+import { addYoungCourse } from "./young.mjs";
 
 const plan = YAML.parse(readFileSync(join(SCHOOL, "planning/courses.yaml"), "utf8"));
 const catalog = YAML.parse(readFileSync(join(SCHOOL, "content/catalog.yaml"), "utf8"));
@@ -37,6 +38,9 @@ test("nothing reads the plan: no source file of the build, the checker or the Wo
 
 // Example courses, each made from the finished Unit 1 with every id renamed. All fictional, none published.
 // Together they cover the brief's list: Grade 1, Grade 12, Arabic, Qur'an and an elective.
+// The examples of Grades 1 and 4 are not copies of a Grade 6 unit: a lesson of those grades is shorter and its
+// sentences are shorter (decision D44), so they are the small young-grade unit of test/young.mjs, which has the
+// same shape, the same addresses and its own ids.
 const FIXTURES = [
   { id: "qr-g04", grade: "g04", n: 4, subject: "quran", slug: "quran", band: "3-5" },
   { id: "is-g01", grade: "g01", n: 1, subject: "islamic-studies", slug: "islamic-studies", band: "1-2" },
@@ -45,6 +49,7 @@ const FIXTURES = [
   { id: "hd-g12", grade: "g12", n: 12, subject: "hadith", slug: "hadith", band: "9-12" },
 ];
 function addFixtureCourse(root, f = FIXTURES[0]) {
+  if (f.n <= 5) return addYoungCourse(root, f);
   const from = "content/courses/is-g06", to = `fixtures/${f.id}`;
   const rename = (rel) => YAML.parse(readFileSync(join(root, from, rel), "utf8").replaceAll("is-g06", f.id));
   const course = rename("course.yaml");

@@ -1,0 +1,43 @@
+# Arabic 10, Unit 5 pictures. Same fields as assets/register.yaml.
+assets:
+- id: ar-g10-u5-two-reasons
+  kind: diagram
+  file: ar-g10-u5-two-reasons.svg
+  status: original
+  title: Two reasons for -i
+  concept: A noun is genitive after a preposition and as the second noun of a pair.
+  alt_before: 'A diagram headed Two reasons for -i. A first box says: 1 After a preposition, fī al-matḥafi, in the museum. A second box says: 2 Second noun of a pair, bābu al-matḥafi, the door of the museum. A line below says: first noun of a pair, no al-, no tanwin.'
+  text_equivalent:
+  - 'The heading says: Two reasons for -i.'
+  - 'Box 1, after a preposition: fī al-matḥafi, in the museum.'
+  - 'Box 2, second noun of a pair: bābu al-matḥafi, the door of the museum.'
+  - The first noun of a pair has no al- and no tanwin.
+  caption: A teaching diagram of the two reasons used in this unit.
+  misconception: 'That -i always means a preposition: the second noun of a pair takes it too.'
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material.
+  reviewer: 'No scholar or teacher has checked it. Pending: an Arabic teacher.'
+  needs_human: An Arabic teacher to confirm the forms, and a check at phone width.
+  used_in:
+  - ar-g10.u5
+- id: ar-g10-u5-chain
+  kind: diagram
+  file: ar-g10-u5-chain.svg
+  status: original
+  title: A chain of three nouns
+  concept: A middle noun in a chain is second in one pair and first in the next.
+  alt_before: 'A diagram headed A chain of three nouns: three boxes joined by short lines, miftāḥu (the key), ṣundūqi (of the box) and al-mudīri (of the director). Below: the box is the link, and in this chain only the last noun has al-.'
+  text_equivalent:
+  - 'The heading says: A chain of three nouns.'
+  - 'First box: miftāḥu, the key.'
+  - 'Second box: ṣundūqi, of the box, the link.'
+  - 'Third box: al-mudīri, of the director.'
+  - In this chain only the last noun has al-.
+  caption: A teaching diagram. The boxes follow the reading order of the transliteration.
+  misconception: That every noun in a chain takes al-.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material.
+  reviewer: 'No scholar or teacher has checked it. Pending: an Arabic teacher.'
+  needs_human: An Arabic teacher to confirm the forms, and a check at phone width.
+  used_in:
+  - ar-g10.u5.l19

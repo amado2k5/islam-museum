@@ -1,0 +1,21 @@
+# Arabic 10, Unit 2 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g10-u2-points-back
+    kind: diagram
+    file: ar-g10-u2-points-back.svg
+    status: original
+    title: A pronoun that points back
+    concept: "Inside a relative clause, a pronoun stands for the noun before it."
+    alt_before: "A diagram headed A pronoun points back. Three boxes in a row read: the map, allatī, rasamahā ṭālibun. A curved arrow runs from the ending -ha in the third box back to the first box."
+    text_equivalent:
+      - "The heading says: A pronoun points back."
+      - "Three boxes stand in a row: the noun, the map; the relative pronoun, allatī; and the clause, rasama plus ha, ṭālibun."
+      - "The ending inside the clause is written in capitals, HA."
+      - "A curved arrow runs from the ending -ha back to the box for the map."
+    caption: "A teaching diagram of the map card: a student drew it."
+    misconception: "That the ending is an extra word that could be left out, or that it names a second object."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material."
+    reviewer: "No scholar or teacher has checked it. Pending: a teacher to check it at phone width."
+    needs_human: "An Arabic teacher to confirm the labels and the grammar it shows."
+    used_in: [ar-g10.u2, ar-g10.u2.l5]
