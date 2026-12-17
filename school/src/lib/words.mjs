@@ -105,13 +105,21 @@ const HONORIFIC_SIGN = /[ؐ-ؔﷰ-﷿]/;
 const HONORIFIC_WORDS = /صلي الله علي|علي(?:ه|ها|هم|هما) (?:الصلاه و)?السلام|علي(?:ه|ها|هم) الصلاه|رضي الله (?:تعالي )?عن(?:ه|ها|هم|هما)(?: |$)|رحم(?:ه|ها|هم) الله|كرم الله وجهه|قدس (?:الله )?سره/;
 const ARABIC_ONLY = /^[ء-ٟ٠-٩ٰٱ\s.،؛؟!:«»()⁦⁩-]+$/u;
 
-/** What is wrong with the typed Arabic of one entry, apart from repeating a verse. */
-export function arabicProblems(ar) {
+// One letter of the alphabet: alone, or with the joining line (tatweel) before or after it to show the shape it
+// takes at the start, in the middle or at the end of a word, with at most one vowel mark.
+const ONE_LETTER = /^ـ?[ء-ؿف-ي][ً-ْ]?ـ?$/u;
+
+/**
+ * What is wrong with the typed Arabic of one entry, apart from repeating a verse. An entry marked as a letter
+ * holds exactly one letter and needs no vowel mark; no word, and so no verse, can be typed through it.
+ */
+export function arabicProblems(ar, { letter = false } = {}) {
   const out = [];
   if (/[﴾﴿]/.test(ar)) out.push("holds a Qur'an bracket. Qur'an text is never typed");
   const plainAr = String(ar).normalize("NFC").replace(/[ً-ٰٟـ]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/[^\p{Lo} ]+/gu, " ").replace(/\s+/g, " ");
   if (HONORIFIC_SIGN.test(ar) || HONORIFIC_WORDS.test(plainAr)) out.push("contains a typed honorific. Honorifics are added by the renderer");
   if (!ARABIC_ONLY.test(ar.replace(/[﴾﴿ؐ-ؔﷰ-﷿]/g, ""))) out.push("may hold only Arabic letters, vowel marks and simple punctuation");
+  if (letter) { if (!ONE_LETTER.test(String(ar).normalize("NFC"))) out.push("a letter entry holds one Arabic letter, alone or with the joining line before or after it, and at most one vowel mark. A word is an ordinary entry, with its vowel marks"); return out; }
   const unmarked = String(ar).split(/[^\p{L}\p{M}]+/u).find((w) => /\p{Lo}/u.test(w) && !/[ً-ْٰ]/.test(w));
   if (unmarked) out.push(`"${unmarked}" has no vowel marks`);
   if (/(?<!⁦)\([^)]*\p{Script=Arabic}[^)]*\)|\([^)]*\p{Script=Arabic}[^)]*\)(?!⁩)/u.test(ar)) out.push("wrap the Arabic-script parenthesis in U+2066 and U+2069");

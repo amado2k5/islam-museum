@@ -1,0 +1,127 @@
+id: ar-g10.u2.l7
+unit: ar-g10.u2
+number: 7
+slug: fihi-in-which
+title: "In which the keys are"
+question: "How does it follow a preposition?"
+outcome:
+  id: ar-g10.u2.o7
+  can: "build a clause with fīhi to say what is in a thing"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: preposition, term: "preposition", plain: "a small word such as in or on that comes before a noun or pronoun" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The keys again
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A card must say: "The box in which the keys are is old." Karim tries an English word-for-word version first: "the box which in it the keys". It sounds odd in English.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "In that odd version, what does the word 'it' stand for?"
+        options:
+          - { id: box, text: "The box, which holds the keys.", correct: true, feedback: "Yes. The clause says that the keys are in it, the box." }
+          - { id: keys, text: "The keys, which are inside.", feedback: "The keys are named in full. Ask what they are inside." }
+          - { id: card, text: "The card, which tells the reader.", feedback: "The card is not part of the sentence." }
+        unsure: "Ask where the keys are."
+        hint: "Read 'in it the keys' and fill in what 'it' is."
+
+  - id: read
+    title: In plus it
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: preposition
+      - type: words
+        title: Words for this lesson
+        entries: [fi, sunduq, s3, s11]
+      - type: text
+        text: |
+          The word {w:fi} means in. It is a *preposition*. When the pronoun for one masculine thing is joined to it, you get fīhi, in it.
+
+          In {w:s3} (The box in which the keys are is old.) the clause is fīhi al-mafātīḥu: in it are the keys. The hi stands for the box, the noun before alladhī.
+
+          The English has in which. Arabic keeps the order: the noun, then alladhī, then a clause that says in it. The pronoun is how the clause points back.
+
+          A second card says {w:s11} (In the museum is a box that has pens in it.) It is 'a' box, so there is no relative pronoun, but fīhi still points back to the box.
+      - type: example
+        title: A worked example
+        setup: "Say: the box in which the keys are."
+        moves:
+          - { label: Name the noun, text: "al-ṣundūqu, the box, with 'the'." }
+          - { label: Add the relative pronoun, text: "It is one masculine thing, so alladhī." }
+          - { label: Add the clause, text: "fīhi al-mafātīḥu: in it are the keys." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Build the sentence
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Build the card from its five pieces. The meaning you want is: The box in which the keys are is old.
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Order the pieces: the box, which, in it, the keys, is old."
+        items:
+          - { id: old, text: "qadīmun (old)" }
+          - { id: box, text: "al-ṣundūqu (the box)" }
+          - { id: keys, text: "al-mafātīḥu (the keys)" }
+          - { id: rel, text: "alladhī (which)" }
+          - { id: in-it, text: "fīhi (in it)" }
+        orders:
+          - [box, rel, in-it, keys, old]
+        why: "The box comes first, then the relative pronoun, then the clause in it the keys, and last what the card says about the box."
+        hint: "Start with the thing the card is about and end with what it says about it."
+
+  - id: repair
+    title: Keep the hi
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to write in which as two Arabic words, in and which, with nothing to stand for the box. The clause needs its own pronoun. Ask what inside the clause stands for the noun: here it is the hi in fīhi.
+
+          Also keep the noun before the relative pronoun: it is the box, not the keys, that the clause describes.
+
+  - id: elsewhere
+    title: A box in the hall
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A visitor reads this card: {w:s11} It means: In the museum is a box that has pens in it.
+      - type: choice
+        id: pens
+        evidence: independent
+        prompt: "What does fīhi stand for in this card?"
+        options:
+          - { id: box, text: "In it, meaning inside the box.", correct: true, feedback: "Yes. It is the box that holds the pens." }
+          - { id: museum, text: "In it, meaning inside the museum.", feedback: "The museum is named with fī at the start. The later fīhi belongs to the box." }
+          - { id: pens, text: "In it, meaning inside the pens.", feedback: "The pens are what is inside. Ask where they are." }
+        unsure: "Ask where the pens are."
+        hint: "Find the noun that comes just before fīhi."
+        retry:
+          prompt: "Think of {w:s3} (The box in which the keys are is old.) What would be lost if fīhi were left out?"
+          options:
+            - { id: link, text: "The words saying the keys are in the box.", correct: true, feedback: "Yes. fīhi says in it, and the hi stands for the box." }
+            - { id: age, text: "The words saying that the box is old.", feedback: "Old is carried by qadīmun, a different word." }
+            - { id: keys, text: "The words naming the keys themselves.", feedback: "The keys are named by al-mafātīḥu, which would still be there." }
+
+recall:
+  - { id: ar-g10.u2.l7.r1, q: "What does fīhi mean?", a: "In it, the pronoun pointing back to a masculine noun." }
+  - { id: ar-g10.u2.l7.r2, q: "In the box card, which word points back to the box?", a: "The ending in fīhi, the pronoun after the preposition fī." }
+paper:
+  title: "Five slips"
+  text: "Cut five slips: al-ṣundūqu, alladhī, fīhi, al-mafātīḥu, qadīmun. Shuffle them, lay them in order, and check against the sentence in the lesson. Then point to the slip that stands for the box."

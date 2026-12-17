@@ -1,0 +1,123 @@
+id: ar-g10.u6.l23
+unit: ar-g10.u6
+number: 23
+slug: teachers-as-doers-and-receivers
+title: Teachers who do and teachers thanked
+question: The plural in -ūna and -īna?
+outcome:
+  id: ar-g10.u6.o3
+  can: choose -ūna or -īna for a sound masculine plural by asking what job the word does
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: sound-plural, term: sound masculine plural, plain: "a plural made by adding an ending, with the word itself unchanged" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: One word, two endings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Adam reads two notes about the teachers of the invented museum. The first says {w:s22} It means: the teachers work in the museum. The second says {w:s23} It means: I thanked the teachers. The word for teachers ends differently in the two notes.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: In which note are the teachers the ones doing the action?
+        options:
+          - { id: first, text: "The first note", correct: true, feedback: "Yes. They are the ones who work." }
+          - { id: second, text: "The second note", feedback: "There the speaker does the thanking and the teachers receive it." }
+          - { id: both, text: "Both notes", feedback: "Read the second note again: who thanked whom?" }
+        unsure: "Ask who does something in each note."
+        hint: "Ask who acts in each note."
+
+  - id: read
+    title: Two endings for a plural
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: sound-plural
+      - type: words
+        title: Words for this lesson
+        entries: [muallim, s22, s23]
+      - type: text
+        text: |
+          The word for a teacher is {w:muallim}. For more than two, the sound masculine plural has two endings.
+
+          -ūna is the nominative: the grammatical subject of a verb, or the subject or predicate of a sentence without a verb. -īna is the accusative and the genitive: the object of a verb, after a preposition, or the second noun of a construct. The case decides, so after inna the subject takes -īna.
+
+          As a first noun the plural drops its final n, as in {w:s30}. The sound feminine plural has other endings, -ātu or -ātun in the nominative and -āti or -ātin otherwise. This lesson practises the masculine one.
+
+      - type: example
+        title: A worked example
+        setup: "Read {w:s23} It means: I thanked the teachers."
+        moves:
+          - { label: Who acts, text: "The speaker, shown inside shakartu." }
+          - { label: Who receives, text: "The teachers, so they are accusative." }
+          - { label: Ending, text: "al-muʿallimīna, with -īna." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher gives the sound plural endings used here. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          The sound plural is called sound because the word itself stays and an ending is added after it: muʿallim is still there in both forms. Read the ending before you translate. When a note names teachers, find the verb and its subject, and check what stands before the word.
+
+  - id: try
+    title: Sort by job
+    minutes: 5
+    blocks:
+      - type: sort
+        id: ends
+        evidence: guided
+        prompt: "Which ending do the teachers need in each case?"
+        categories:
+          - { id: una, label: "-ūna" }
+          - { id: ina, label: "-īna" }
+        items:
+          - { id: a, text: "The teachers work.", category: una, feedback: "They do the action." }
+          - { id: b, text: "I thanked the teachers.", category: ina, feedback: "They receive the thanking." }
+          - { id: c, text: "A letter to the teachers", category: ina, feedback: "They come after the preposition ilā, to." }
+          - { id: d, text: "The teachers read the label.", category: una, feedback: "They do the reading." }
+          - { id: e, text: "The visitor saw the teachers.", category: ina, feedback: "They are the ones seen." }
+        hint: "For each, ask whether the teachers act or something else happens to them or around them."
+
+  - id: repair
+    title: Ask whether it is the subject
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is mixing -ūna and -īna, often because the word for teachers is at the start of one English sentence and at the end of another. Position does not decide. The job, and so the case, does.
+
+          So ask which case the word needs. Nominative takes -ūna; accusative or genitive takes -īna. Then say why.
+
+  - id: elsewhere
+    title: A letter and a list
+    minutes: 4
+    blocks:
+      - type: choice
+        id: to-teachers
+        evidence: independent
+        prompt: "A heading needs the words 'to the teachers'. Which is right?"
+        options:
+          - { id: ina, text: "ilā al-muʿallimīna", correct: true, feedback: "Yes. After a preposition the plural takes -īna." }
+          - { id: una, text: "ilā al-muʿallimūna", feedback: "-ūna is nominative. Here ilā stands before the word." }
+          - { id: sing, text: "ilā al-muʿallimi", feedback: "That is one teacher. The heading is about the teachers as a group." }
+        unsure: "Look for the word in front of the noun."
+        hint: "Ask what stands before the noun."
+        retry:
+          prompt: "In another sentence the teachers are the ones who open the door. Which form do you write?"
+          options:
+            - { id: una, text: "al-muʿallimūna", correct: true, feedback: "Yes. They are the grammatical subjects, so they are nominative." }
+            - { id: ina, text: "al-muʿallimīna", feedback: "-īna is for the other jobs. Here they act." }
+            - { id: sing, text: "al-muʿallimu", feedback: "That is one teacher, and the clues name the teachers as a group." }
+
+recall:
+  - { id: ar-g10.u6.l23.r1, q: "When does a sound masculine plural end in -ūna?", a: "In the nominative, for instance as the grammatical subject of a verb." }
+  - { id: ar-g10.u6.l23.r2, q: "When does it end in -īna?", a: "In the accusative or genitive: as an object, after a preposition, or as the second noun of a construct." }
+paper:
+  title: Teachers chart
+  text: "Write al-muʿallimūna and al-muʿallimīna at the top of two columns. Under each, list in English two jobs that call for that ending."

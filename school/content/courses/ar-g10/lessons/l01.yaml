@@ -1,0 +1,130 @@
+id: ar-g10.u1.l1
+unit: ar-g10.u1
+number: 1
+slug: alladhi-joins-two-reports
+title: "Two sentences, one lamp"
+question: "What does alladhī do?"
+outcome:
+  id: ar-g10.u1.o1
+  can: "join two statements about one masculine thing into one sentence with alladhī"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: relative-word, term: "relative pronoun", plain: "a word such as who or which that ties a description to a noun; in Arabic, ism mawṣūl" }
+  - { id: clause, term: "relative clause", plain: "the small sentence after the relative pronoun; in Arabic, ṣilat al-mawṣūl" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A card with two lines
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum has a small exhibit: a lamp, a box, a map, a key, a pen, a book and a sand clock. A draft card beside the lamp says in English: "This is the lamp. The lamp lights the hall." Nadia, who is writing the guide, wants one sentence instead of two.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Nadia writes one English sentence. Which word can take the place of the second 'the lamp'?"
+        options:
+          - { id: which, text: "which: This is the lamp which lights the hall.", correct: true, feedback: "Yes. The word which stands for the lamp and hooks the second report to the first." }
+          - { id: and, text: "and: This is the lamp and lights the hall.", feedback: "And only adds another report. It does not say which lamp is meant." }
+          - { id: where, text: "where: This is the lamp where lights the hall.", feedback: "Where asks for a place. The second report is about what the lamp does." }
+        unsure: "Say the two reports aloud and see which word would not repeat the lamp."
+        hint: "Ask which word can point back to a thing you have just named."
+
+  - id: read
+    title: The word in the middle
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: relative-word
+      - type: gloss
+        term: clause
+      - type: words
+        title: Words for this lesson
+        entries: [alladhi, misbah, s1]
+      - type: text
+        text: |
+          Here is Nadia's sentence in Arabic: {w:s1} It means: This is the lamp that lights the hall.
+
+          The word in the middle is {w:alladhi}, a *relative pronoun* for one masculine noun. {w:misbah} is such a noun.
+
+          What follows alladhī is the *relative clause*: a small sentence of its own, saying that something lights the hall. The pronoun ties that clause to the lamp before it. A relative clause may pick out which one is meant, or simply add a description. Here it picks out the lamp.
+
+          The course writes al- as it is spelled. In connected speech its a is dropped after a vowel (a joining sound called hamzat al-waṣl), and its l takes the sound of some letters, such as ṣ.
+      - type: figure
+        asset: ar-g10-u1-choose
+      - type: example
+        title: A worked example
+        setup: "Two reports: I saw the man. The man wrote the letter. Join them."
+        moves:
+          - { label: Find the shared noun, text: "Both reports speak of the man, who is one masculine person." }
+          - { label: Choose the word, text: "One masculine noun takes alladhī." }
+          - { label: Put it after the noun, text: "{w:s4} It means: I saw the man who wrote the letter." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 teaches these words in its lesson 31. The explanation here is our own short restatement, and no Arabic teacher has checked it."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Build the card
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Here are the three pieces of Nadia's sentence, out of order. The finished card must say: This is the lamp that lights the hall.
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the pieces in order to make: This is the lamp that lights the hall."
+        items:
+          - { id: lights, text: "yuḍīʾu al-qāʿata (lights the hall)" }
+          - { id: head, text: "hādhā huwa al-miṣbāḥu (this is the lamp)" }
+          - { id: rel, text: "alladhī (that)" }
+        orders:
+          - [head, rel, lights]
+        why: "First name the lamp, then the relative pronoun, then the clause that says which lamp."
+        hint: "Ask which piece names the thing and which piece describes it."
+
+  - id: repair
+    title: Not the same as and
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to use a joining word such as and. "This is the lamp and it lights the hall" gives two facts side by side. A relative pronoun does more: it ties the second fact to the noun, here to say which lamp is meant.
+
+          A second slip is to put the relative pronoun first. The noun comes first, then alladhī, then the clause. In {w:s1} you meet the lamp before you learn what it does.
+
+  - id: elsewhere
+    title: A new card
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A second draft card, by a letter in a glass case, has this sentence: {w:s4}
+      - type: choice
+        id: join
+        evidence: independent
+        prompt: "Which two reports does this one sentence join?"
+        options:
+          - { id: right, text: "I saw the man. The man wrote the letter.", correct: true, feedback: "Yes. The man is named once, and alladhī ties the writing to him." }
+          - { id: letter, text: "I saw the letter. The letter named the man.", feedback: "Here the man is the one seen. Look at what stands before the relative pronoun." }
+          - { id: swap, text: "The man saw me. He read my letter.", feedback: "The sentence says who saw: it begins with I saw. Check the start again." }
+        unsure: "Split the sentence at the relative pronoun and read each half."
+        hint: "Ask who does the seeing and who does the writing."
+        retry:
+          prompt: "Another card says: {w:s5} Which two reports does it join?"
+          options:
+            - { id: right, text: "This is the book. I read it yesterday.", correct: true, feedback: "Yes. The book is named once, and the clause says which book." }
+            - { id: other, text: "This is the book. It was written yesterday.", feedback: "The verb is about reading, and the reader is I." }
+            - { id: man, text: "This is the man. He read a book yesterday.", feedback: "The noun before the relative pronoun is the book, not a man." }
+
+recall:
+  - { id: ar-g10.u1.l1.r1, q: "What kind of noun takes alladhī?", a: "One masculine noun." }
+  - { id: ar-g10.u1.l1.r2, q: "What comes after alladhī?", a: "A relative clause: a small sentence that picks out or describes the noun." }
+paper:
+  title: "Cut and join"
+  text: "Write on two slips: This is the lamp. The lamp lights the hall. Put a third slip with alladhī between them and cross out the second 'the lamp'. Then copy the transliteration of the finished sentence, hādhā huwa al-miṣbāḥu alladhī yuḍīʾu al-qāʿata, and underline the noun and the relative pronoun."

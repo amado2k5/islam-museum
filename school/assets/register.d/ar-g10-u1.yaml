@@ -1,0 +1,21 @@
+# Arabic 10, Unit 1 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g10-u1-choose
+    kind: diagram
+    file: ar-g10-u1-choose.svg
+    status: original
+    title: Noun first, then alladhī or allatī
+    concept: "The noun before decides which relative pronoun follows."
+    alt_before: "A diagram headed Noun first. A top box says: look at the noun. Two arrows lead down. The left box, with a solid border, says: one masculine, alladhī, the lamp. The right box, with a dashed border, says: one feminine or things, allatī, the map."
+    text_equivalent:
+      - "The heading says: Noun first, then the pronoun."
+      - "The top box says: look at the noun before."
+      - "One path goes to a box for one masculine noun: alladhī, for example the lamp."
+      - "The other path goes to a box for one feminine noun or a plural of things: allatī, for example the map."
+    caption: "A teaching diagram. It shows only one thing, not two or many."
+    misconception: "That the person who made or used a thing decides the word, or that these two words are the only ones Arabic has."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material."
+    reviewer: "No scholar or teacher has checked it. Pending: a teacher to check it at phone width."
+    needs_human: "An Arabic teacher to confirm the labels and the grammar it shows."
+    used_in: [ar-g10.u1, ar-g10.u1.l1]
