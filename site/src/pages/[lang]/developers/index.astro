@@ -3,6 +3,8 @@
 // responses, sample code, and starter prompts for AI coding agents. Prose from i18n;
 // code, URLs and JSON are language-neutral literals, shown LTR on every edition.
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { publisherLd } from "../../../lib/structured-data";
+import { SITE } from "../../../lib/graph";
 import PageHeader from "../../../components/PageHeader.astro";
 import { ui, fmt, LANGS, type Lang } from "../../../lib/i18n";
 
@@ -184,8 +186,30 @@ region and century, in Arabic and English. Every result links back to the
 record's canonical page on islam.museum. The site must work offline once
 the data file is downloaded, use no tracking, and credit
 "Data: islam.museum (CC0)" in the footer.`;
+
+// The open-data page as a schema.org DataCatalog; the Dataset's full record is on the cite page.
+const catalogLd = {
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  name: D.title,
+  description: D.lede,
+  url: `${SITE}/${lang}/developers/`,
+  inLanguage: lang,
+  isAccessibleForFree: true,
+  license: "https://creativecommons.org/publicdomain/zero/1.0/",
+  publisher: publisherLd(SITE, lang),
+  dataset: {
+    "@type": "Dataset",
+    name: "islam.museum dataset",
+    description: D.lede,
+    url: `${SITE}/${lang}/cite/`,
+    sameAs: "https://doi.org/10.5281/zenodo.23692511",
+    license: "https://creativecommons.org/publicdomain/zero/1.0/",
+    creator: publisherLd(SITE, lang),
+  },
+};
 ---
-<BaseLayout lang={lang} title={D.title} description={D.lede} path={`/${lang}/developers/`}>
+<BaseLayout lang={lang} title={D.title} description={D.lede} path={`/${lang}/developers/`} jsonld={catalogLd}>
   <PageHeader title={D.title} lede={D.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: D.title }]} crumbsLabel={T.entity.breadcrumb} />
 
   <div class="wrap" style="padding-block:40px 20px">
