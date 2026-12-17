@@ -196,4 +196,10 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
 
+## Grade 5, 16 December 2026 (Claude Sonnet 5.5)
+
+Baseline on `origin/main` at the start: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Written first: the
+grade map (`syllabus/g05-overview.md`) and the five syllabi (`is`, `hd`, `ih`, `qr`, `ar`). Next: `is-g05`. The lessons
+wait for the young-grades engine only for pictures and the Grade 5 limits.
+
 - Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.
