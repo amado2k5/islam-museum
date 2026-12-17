@@ -1,0 +1,134 @@
+id: hd-g05.u7.l27
+unit: hd-g05.u7
+number: 27
+slug: no-quotation-marks
+title: A leaf and its drawing
+question: Why leave out quotation marks?
+outcome:
+  id: hd-g05.u7.o27
+  can: say how your own words differ from exact words
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: exact, term: exact words, plain: "the very same words, in the same order" }
+  - { id: marks, term: quotation marks, plain: "small signs that say these are the exact words" }
+sources: ["h:bukhari-6013"]
+
+steps:
+  - id: open
+    title: Leaf and drawing
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mina finds a leaf in the garden. She sets it on the table and draws it. Her drawing shows the shape and the stem. It is a good drawing, but it is not the leaf. A friend can learn about the leaf from it, but cannot pick that leaf off the paper.
+      - type: figure
+        asset: hd-g05-pic-leaf-and-drawing
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Your own words are like Mina's drawing. What does that mean?
+        options:
+          - { id: close, text: "They show the meaning but are not the original.", correct: true, feedback: "Yes. A careful drawing shows the leaf, and it is still a drawing." }
+          - { id: same, text: "They are exactly the same as the original.", feedback: "Look again. Paper and crayon are not a leaf." }
+          - { id: wrong, text: "They are always wrong.", feedback: "A drawing can be very good. It just is not the leaf itself." }
+        unsure: Ask yourself whether you could pick up the drawn leaf.
+        hint: Think about what is on the table and what is on the paper.
+
+  - id: read
+    title: Signs for exact words
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          When a writer puts *quotation marks* around words, the reader thinks these are the *exact words*. Here is one made-up example. The coach said, "Bring your own water bottle."
+
+          A paraphrase has no quotation marks. It can say: The coach asked us to carry our own water.
+      - type: gloss
+        term: marks
+      - type: gloss
+        term: exact
+      - type: source
+        ref: "h:bukhari-6013"
+        teach: |
+          Jarir ibn Abdullah narrated this report. It is in Sahih al-Bukhari, number 6013. In our own words, a person who does not show mercy will not be shown mercy. These are our words, so we put no quotation marks around them.
+      - type: text
+        text: |
+          Marks matter because readers trust them. If the words inside are not exact, the reader is misled. So a careful writer keeps them for true copies only.
+      - type: figure
+        asset: hd-g05-u7-two-kinds
+      - type: example
+        title: A worked example
+        setup: "Adam wants to share report 6013 on a poster."
+        moves:
+          - { label: Problem, text: "He puts marks around his own words. Readers think they are exact." }
+          - { label: Fix, text: "He takes the marks away." }
+          - { label: Label, text: "He writes: in my own words. Then he adds Sahih al-Bukhari 6013." }
+
+  - id: try
+    title: Marks or no marks
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Think about where each line came from. Was it copied from a page? Or did you make the words from what you remember?
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Should each line have quotation marks?
+        categories:
+          - { id: yes, label: Exact words }
+          - { id: no, label: Own words }
+        items:
+          - { id: i1, text: "You copy a shop sign, letter by letter.", category: yes, feedback: "A true copy of the words may have marks." }
+          - { id: i2, text: "You tell what a story was about.", category: no, feedback: "This is your retelling, so no marks." }
+          - { id: i3, text: "You say a report's meaning from memory, in new words.", category: no, feedback: "New words are yours. Leave the marks out." }
+          - { id: i4, text: "You copy your friend's note word for word.", category: yes, feedback: "These are the friend's very words." }
+        hint: Ask whether the words are copied or newly made.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why should Adam's own words have no quotation marks?
+        options:
+          - { id: mislead, text: "Readers would think they are the exact words of the report.", correct: true, feedback: "Yes. Marks make a promise that the words are exact." }
+          - { id: ugly, text: "The marks make a poster look untidy.", feedback: "Looks are not the reason. Think about what the reader believes." }
+          - { id: short, text: "His words are too short for marks.", feedback: "Short lines can have marks. The point is whether they are exact." }
+        unsure: What does a reader believe when they see the marks?
+        hint: Think about the coach example at the start.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: rule
+        evidence: independent
+        prompt: "Ben heard a rule from a teacher. He remembers the idea, not the words. What should he write?"
+        options:
+          - { id: own, text: "The teacher asked us to walk in the hall.", correct: true, feedback: "Yes. He gives the idea in his words, with no marks." }
+          - { id: fake, text: "The teacher said, \"Please walk slowly in the hall.\"", feedback: "The marks claim exact words, and Ben does not remember them." }
+          - { id: none, text: "Nothing, because he forgot the exact words.", feedback: "He can still share the idea, as his own words." }
+        reason:
+          prompt: Why is this honest?
+          options:
+            - { id: claim, text: "It does not claim to know the exact words.", correct: true, feedback: "Yes. It says only what he knows." }
+            - { id: kind, text: "It sounds polite.", feedback: "Polite is nice. Honesty here is about the words." }
+            - { id: brief, text: "It is brief.", feedback: "Length does not make it honest." }
+        unsure: What does Ben really remember?
+        hint: Ask which sentence would mislead a reader.
+        retry:
+          prompt: "A new one. Nora copies a poem line from the page, word for word. What should she do?"
+          options:
+            - { id: marks, text: "Put quotation marks around it and say where it is from.", correct: true, feedback: "Yes. These are exact words, so marks fit." }
+            - { id: mine, text: "Write it with no marks, as if she made it up.", feedback: "Then readers think it is hers." }
+            - { id: change, text: "Change some words and keep the marks.", feedback: "Changed words are no longer exact." }
+
+recall:
+  - { id: hd-g05.u7.l27.r1, q: "What do quotation marks tell a reader?", a: "That the words inside are the exact words." }
+  - { id: hd-g05.u7.l27.r2, q: "Why does a paraphrase have no quotation marks?", a: "Because it is in your own words, not the exact words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On one side, copy a line from any book and add quotation marks. On the other side, say the same idea in your own words with no marks.

@@ -1,0 +1,182 @@
+id: hd-g05.u2.l5
+unit: hd-g05.u2
+number: 5
+slug: the-two-part-address
+title: The two-part address
+question: What does a reference tell you?
+outcome:
+  id: hd-g05.u2.o5
+  can: read a reference and say which part names the collection and which gives the number
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: reference
+  term: reference
+  plain: words and a number that show where a report is written
+sources:
+- h:bukhari-6013
+steps:
+- id: open
+  title: A parcel
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      A parcel has a house number but no street name. The delivery helper stops and looks puzzled.
+
+      Yusra says, the number alone is not enough. Which street is it on?
+  - type: figure
+    asset: hd-g05-pic-street-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: A card says only "number 6013". What is missing?
+    options:
+    - id: coll
+      text: The name of the collection.
+      correct: true
+      feedback: Yes. A number is a place inside one collection.
+    - id: colour
+      text: The colour of the book.
+      feedback: Colour does not help you find a report.
+    - id: day
+      text: The day it was read.
+      feedback: A day does not show where it is written.
+    unsure: Think about the parcel. What else did the helper need?
+    hint: A number is a place inside something.
+- id: read
+  title: Two parts
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      A *reference* shows where a report is written. It has two main parts. The first names the collection. The second gives the number.
+
+      Many books of reports use numbers. So the same number can appear in two different collections. That is why both parts matter.
+  - type: text
+    text: Think of a street with many homes. Each home has a number, and another street can have the same number. Say the street, and the helper knows where to go. A report works much like that. The collection is the street, and the number is the house.
+  - type: gloss
+    term: reference
+  - type: figure
+    asset: hd-g05-u2-reference-parts
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: Read this reference
+    teach: The reference is Sahih al-Bukhari, number 6013. Jarir ibn Abdullah narrated the report. It says that whoever does not show mercy will not be shown mercy.
+    applies: Read the collection name first. Then read the number.
+  - type: text
+    text: A reference can also name a part of the collection, called a book. Here it is the book about good manners. That is an extra clue, not the number.
+  - type: example
+    title: A worked example
+    setup: Look at "Sahih al-Bukhari, number 6013".
+    moves:
+    - label: Collection
+      text: Sahih al-Bukhari tells which work to open.
+    - label: Number
+      text: 6013 tells the place inside it.
+    - label: Check
+      text: Open that place and look for the narrator.
+- id: try
+  title: Which part?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusra writes the pieces of a reference on small cards. She mixes them up on the table.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Sort each piece of a reference.
+    categories:
+    - id: coll
+      label: Collection
+    - id: num
+      label: Number
+    - id: extra
+      label: Extra clue
+    items:
+    - id: s1
+      text: Sahih al-Bukhari
+      category: coll
+      feedback: It names the work.
+    - id: s2
+      text: '6013'
+      category: num
+      feedback: It is the place inside the work.
+    - id: s3
+      text: Book about good manners
+      category: extra
+      feedback: It is a part of the collection.
+    - id: s4
+      text: '7376'
+      category: num
+      feedback: This is another report number.
+    hint: Which piece tells the work, and which tells the place?
+- id: use
+  title: Fix a note
+  minutes: 2
+  blocks:
+  - type: story
+    text: Later, Ben finds a short note in his bag. He wants a classmate to find the report.
+  - type: choice
+    id: note
+    evidence: independent
+    prompt: Ben writes "6013, narrated by Jarir" for a classmate. What should he add?
+    options:
+    - id: coll
+      text: 'The collection: Sahih al-Bukhari.'
+      correct: true
+      feedback: Yes. Now the classmate knows which work to open.
+    - id: date
+      text: The date he wrote the note.
+      feedback: That does not show where the report is.
+    - id: more
+      text: A longer story about mercy.
+      feedback: A story does not help find the report.
+    reason:
+      prompt: Why does that help?
+      options:
+      - id: which
+        text: The same number can be in another collection.
+        correct: true
+        feedback: Right. The name picks the work.
+      - id: long
+        text: A longer note looks more serious.
+        feedback: Looking serious does not help find it.
+      - id: narr
+        text: A narrator name is never useful.
+        feedback: A narrator helps you check. It is just not enough alone.
+    unsure: Which work should the classmate open?
+    hint: The note has a number but no work.
+    retry:
+      prompt: A slip says "Sahih al-Bukhari, about manners". What should be added?
+      options:
+      - id: num
+        text: The report number.
+        correct: true
+        feedback: Yes. The part is large, so a number is needed.
+      - id: coll
+        text: Another collection name.
+        feedback: One collection is already named.
+      - id: nar
+        text: The reader's name.
+        feedback: A reader's name does not point to a report.
+  - type: selfcheck
+    id: card
+    prompt: Write a reference on paper for the mercy report.
+    criteria:
+    - I wrote the collection name.
+    - I wrote the number 6013.
+recall:
+- id: hd-g05.u2.l5.r1
+  q: What are the two main parts of a reference?
+  a: The collection name and the number.
+- id: hd-g05.u2.l5.r2
+  q: Why is a number alone not enough?
+  a: The same number can be in another collection.
+paper:
+  title: Without a screen
+  text: Draw a label with two boxes. Put Sahih al-Bukhari in one and 6013 in the other. Under each box, write what it tells a reader.

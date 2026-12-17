@@ -1,0 +1,167 @@
+id: hd-g05.u2.l8
+unit: hd-g05.u2
+number: 8
+slug: write-it-so-others-find-it
+title: Write it so others find it
+question: How do you write a reference so another reader finds it?
+outcome:
+  id: hd-g05.u2.o8
+  can: write a reference with the collection and number so another reader can find the report
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- h:bukhari-5997
+steps:
+- id: open
+  title: The class card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Layla's class is making a board of mercy cards. Her first card says, a report about kissing children.
+
+      A classmate asks, where can I read it?
+  - type: figure
+    asset: hd-g05-pic-writing-card
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Layla add first?
+    options:
+    - id: ref
+      text: The collection and the number.
+      correct: true
+      feedback: Yes. That shows where to read it.
+    - id: pic
+      text: A nicer border around the card.
+      feedback: A border does not show where to look.
+    - id: often
+      text: That she has heard it often.
+      feedback: Hearing it often does not show where it is written.
+    unsure: What does a reader need to open the right place?
+    hint: Think of the two parts of a reference.
+- id: read
+  title: Write it clearly
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      A good reference lets another reader find the report. Write the collection name in full. Then write the number.
+
+      You may add the narrator as a check. You may add the book, or part, as an extra clue.
+  - type: text
+    text: Imagine a friend who was not in the room. Your card should be clear to that friend. Full names help more than short ones. A number with no collection leaves the friend guessing. Check each line before you pin it up.
+  - type: figure
+    asset: hd-g05-u2-ticket
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: The report to write down
+    teach: This report is Sahih al-Bukhari, number 5997, narrated by Abu Hurayrah. It tells of a man who had never kissed any of his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+    applies: A card can give the reference and say this in your own words.
+  - type: text
+    text: Your own words are not the report's exact words. So do not put quotation marks around them. Say that you are retelling.
+  - type: example
+    title: A worked example
+    setup: Layla writes the reference for this report.
+    moves:
+    - label: Start
+      text: Sahih al-Bukhari, number 5997.
+    - label: Add
+      text: Narrated by Abu Hurayrah.
+    - label: Check
+      text: Another reader can find it from these lines.
+- id: try
+  title: Reason cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: Layla lays her cards on a desk. She asks a classmate to say which card she could follow.
+  - type: choice
+    id: reason
+    evidence: guided
+    prompt: Two cards are shown. Card A says "Bukhari says be kind." Card B says "Sahih al-Bukhari, number 5997." Which helps a reader more, and why?
+    options:
+    - id: b
+      text: Card B, because it names the collection and the number.
+      correct: true
+      feedback: Yes. A reader can go straight to the report.
+    - id: a
+      text: Card A, because it is easier to say.
+      feedback: Easy to say does not mean easy to find.
+    - id: aa
+      text: Card A, because al-Bukhari spoke it.
+      feedback: Al-Bukhari gathered it. Card A also gives no number.
+    unsure: Which card could you follow in a library?
+    hint: Look for the number.
+- id: use
+  title: Your reference
+  minutes: 2
+  blocks:
+  - type: story
+    text: Now Layla needs a card for the second mercy report, number 6013.
+  - type: choice
+    id: write
+    evidence: independent
+    prompt: Which line is the best reference for report 6013?
+    options:
+    - id: full
+      text: Sahih al-Bukhari, number 6013.
+      correct: true
+      feedback: Yes. The collection and number are both there.
+    - id: num
+      text: Number 6013.
+      feedback: A reader does not know which collection to open.
+    - id: name
+      text: Narrated by Jarir ibn Abdullah.
+      feedback: He narrated many reports. Which one is meant?
+    reason:
+      prompt: Why does that line work?
+      options:
+      - id: two
+        text: It gives a reader the work and the place.
+        correct: true
+        feedback: Right.
+      - id: nice
+        text: It sounds important.
+        feedback: Sounding important does not help find it.
+      - id: longest
+        text: It is the longest line.
+        feedback: Check the parts, not the length.
+    unsure: Which line has two main parts?
+    hint: Think collection and number.
+    retry:
+      prompt: A card says "Sahih al-Bukhari, the report about kissing". What is missing?
+      options:
+      - id: n
+        text: The number 5997.
+        correct: true
+        feedback: Yes. The subject alone is not enough.
+      - id: c
+        text: The collection.
+        feedback: The collection is already there.
+      - id: t
+        text: A title for the card.
+        feedback: A title does not point to the report.
+  - type: teachback
+    id: make
+    prompt: 'Write a card: the reference, the narrator and one retelling line.'
+    model: 'Sahih al-Bukhari, number 5997, narrated by Abu Hurayrah. Retold: Prophet Muhammad taught that those who show no mercy receive none.'
+    criteria:
+    - My card has the collection and number.
+    - I named the narrator.
+    - My retelling has no quotation marks.
+recall:
+- id: hd-g05.u2.l8.r1
+  q: What must a reference have?
+  a: The collection name and the number.
+- id: hd-g05.u2.l8.r2
+  q: Why not use quotation marks in a retelling?
+  a: Your own words are not the exact words of the report.
+paper:
+  title: Without a screen
+  text: Cut a card. Write Sahih al-Bukhari, number 5997, at the top. Add the narrator. Then retell the report in one line without quotation marks.

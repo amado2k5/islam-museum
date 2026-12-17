@@ -1,0 +1,193 @@
+id: hd-g05.u3.l11
+unit: hd-g05.u3
+number: 11
+slug: aishah
+title: A narrator who was asked questions
+question: Who was Aishah?
+outcome:
+  id: hd-g05.u3.o11
+  can: say a plain fact about Aishah and name her as a narrator
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the person named as passing a report on to others
+- id: companion
+  term: Companion
+  plain: a person who met Prophet Muhammad and believed in him
+sources:
+- h:bukhari-5998
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Mariam sees the name Aishah on a report card. She asks, "Who was she?"
+
+      Her uncle says, "Start with what a good record tells us."
+  - type: figure
+    asset: hd-g05-pic-question-room
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Mariam do first?
+    options:
+    - id: read
+      text: Read facts that come with their source.
+      correct: true
+      feedback: Yes. Then she can tell what is known and where it came from.
+    - id: picture
+      text: Draw what she thinks Aishah looked like.
+      feedback: We do not draw or guess her looks. Facts about her life are what help.
+    - id: story
+      text: Invent a talk Aishah might have had.
+      feedback: Invented talk is not a fact about a real person.
+    unsure: Which choice gives her something she can check?
+    hint: Look for a choice with a source.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Aishah was the daughter of Abu Bakr. She was a wife of Prophet Muhammad. Later she lived in Madinah.
+
+      She is known for a strong memory. Other *Companions* asked her questions about the faith. She passed on many reports, so she is often a *narrator*.
+  - type: source
+    ref: h:bukhari-5998
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5998, is narrated by Aishah. A desert Arab spoke to Prophet Muhammad about kissing children. Prophet Muhammad answered him about mercy in the heart.
+    applies: This report shows Aishah as a narrator. You will read more about the answer in another lesson.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: companion
+  - type: more
+    title: Where these facts come from
+    source: w:museum-records
+    text: The facts about Aishah come from the museum records. They name older books about her life. No historian has checked this lesson.
+  - type: example
+    title: A worked example
+    setup: 'A pupil says: "Aishah was the speaker in report 5998."'
+    moves:
+    - label: Find her job
+      text: The report is narrated by Aishah.
+    - label: Fix the word
+      text: She is the narrator, the one who passed it on.
+    - label: Find the teaching
+      text: The answer about mercy is from Prophet Muhammad.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A careful fact card has a few short lines. Each line should be something you can point to in a record.
+
+      We do not draw Aishah or describe her looks. We do not make up talks for her. What she passed on is the part that helps us here. Her role is our clue.
+  - type: figure
+    asset: hd-g05-u3-aishah-card
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: 'yes'
+      label: In the lesson
+    - id: 'no'
+      label: Not in the lesson
+    items:
+    - id: i1
+      text: She was the daughter of Abu Bakr.
+      category: 'yes'
+      feedback: The lesson says this.
+    - id: i2
+      text: Companions asked her questions about the faith.
+      category: 'yes'
+      feedback: This is why many remember her as a teacher.
+    - id: i3
+      text: Her favourite food was honey cake.
+      category: 'no'
+      feedback: Nothing in the lesson says this.
+    - id: i4
+      text: She is the narrator of report 5998.
+      category: 'yes'
+      feedback: The report names her.
+    - id: i5
+      text: She put reports into Sahih al-Bukhari as its collector.
+      category: 'no'
+      feedback: She narrated. The collector was al-Bukhari.
+    hint: Check each sentence against the two short paragraphs.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zayd is writing a label for a museum shelf. It needs one true sentence about Aishah.
+  - type: choice
+    id: label
+    evidence: independent
+    prompt: Which label is best?
+    options:
+    - id: good
+      text: Aishah passed on many reports and was asked about the faith.
+      correct: true
+      feedback: Yes. Both parts are in the lesson.
+    - id: looks
+      text: Aishah always wore bright clothes while teaching.
+      feedback: The lesson gives no facts about her looks or clothes.
+    - id: book
+      text: Aishah was the man who collected the reports.
+      feedback: This mixes her up with a collector.
+    unsure: Which label could you defend with the lesson?
+    hint: Watch for looks, and for a change of role.
+    reason:
+      prompt: What makes your label careful?
+      options:
+      - id: source
+        text: Each part comes from what the lesson read.
+        correct: true
+        feedback: Right. Nothing has been added.
+      - id: guess
+        text: It guesses what she must have felt.
+        feedback: A guess about feelings is not careful.
+      - id: short
+        text: Short labels are always correct.
+        feedback: A short label can still be wrong.
+    retry:
+      prompt: A label says, "Aishah is the narrator of report 5998." What should you do?
+      options:
+      - id: keep
+        text: Keep it, because the report names her as narrator.
+        correct: true
+        feedback: Yes. The report says who passed it on.
+      - id: speaker
+        text: Change narrator to speaker of the mercy answer.
+        feedback: The answer about mercy is from Prophet Muhammad.
+      - id: collector
+        text: Change narrator to collector.
+        feedback: The collector of this book is al-Bukhari.
+  - type: selfcheck
+    id: write
+    prompt: Write your own one-sentence label about Aishah on paper.
+    criteria:
+    - It uses a fact from the lesson.
+    - It says nothing about how she looked.
+recall:
+- id: hd-g05.u3.l11.r1
+  q: Give one plain fact about Aishah.
+  a: She was the daughter of Abu Bakr, or she passed on many reports.
+- id: hd-g05.u3.l11.r2
+  q: What is her role in report 5998?
+  a: She is the narrator.
+paper:
+  title: Without a screen
+  text: Make a shelf label from a strip of paper. Write her name, one fact and her role in report 5998.

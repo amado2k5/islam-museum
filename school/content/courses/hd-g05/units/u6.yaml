@@ -1,0 +1,296 @@
+id: hd-g05.u6
+number: 6
+slug: unit-6
+title: Promises
+question: What does it mean to keep a promise?
+intro: In this unit you tell a promise from a wish. You follow a promise that Abu Bakr carried out, name who tells the report, and write an honest message.
+lessons:
+- hd-g05.u6.l21
+- hd-g05.u6.l22
+- hd-g05.u6.l23
+- hd-g05.u6.l24
+likely_error: Promising what you cannot do.
+repair: Promise only what you can, and tell the truth when something changes.
+summary_points:
+- A promise says what you will do. A wish says what you hope for.
+- Reports 2296 and 2683 in Sahih al-Bukhari tell how Abu Bakr gave Jabir what Prophet Muhammad had promised.
+- Jabir narrates the report and is also the one who was promised.
+- When there is a delay, tell early, say what is true and offer a time you can keep.
+key_visual: hd-g05-u6-unit-map
+handout:
+  title: My promise strip
+  task: Draw three boxes in a row. Label them Say it, Do it and Tell if late. Think of a made-up promise about a plant, a book or a chair. Write one short line in each box. Under the strip, write one wish that is not a promise.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u6.inv
+  title: A strip of a promise kept
+  minutes: 20
+  brief: A made-up helper has promised to set out chairs. Check what was promised, then draw a strip that shows the promise kept.
+  steps:
+  - id: notes
+    title: Read the notes
+    minutes: 5
+    blocks:
+    - type: story
+      text: Three notes are on the desk. They are about a reading morning in a made-up hall.
+    - type: inspect
+      id: file
+      prompt: Open each note and read it slowly.
+      clues:
+      - {id: ask, label: The first note, reveal: The leader asks who can set out chairs before nine.}
+      - {id: say, label: The second note, reveal: Idris writes that he will set out ten chairs before nine.}
+      - {id: time, label: The third note, reveal: Idris writes that his bus is late. He will arrive just after nine.}
+  - id: sort
+    title: Find the promise
+    minutes: 7
+    blocks:
+    - type: sort
+      id: find
+      evidence: guided
+      prompt: What is each sentence?
+      categories:
+      - {id: promise, label: A promise}
+      - {id: news, label: News}
+      - {id: wish, label: A wish}
+      items:
+      - {id: a, text: I will set out ten chairs before nine., category: promise, feedback: Idris gives his word about a job.}
+      - {id: b, text: My bus is late this morning., category: news, feedback: It tells what is happening.}
+      - {id: c, text: I hope the reading morning goes well., category: wish, feedback: 'It is a hope, and no job is taken on.'}
+      - {id: d, text: I will ask Lina to start the chairs., category: promise, feedback: He says what he will do.}
+      hint: Look for the words I will and I hope.
+    - type: choice
+      id: message
+      evidence: guided
+      prompt: Which message should Idris send now?
+      options:
+      - id: 'true'
+        text: My bus is late. I will be there after nine. Can someone start the chairs?
+        correct: true
+        feedback: Yes. It is early, true and clear.
+      - id: fine
+        text: All is well. The chairs will be ready before nine.
+        feedback: He cannot know that, and it is not true.
+      - id: none
+        text: Send nothing, and set out the chairs when he arrives.
+        feedback: The leader would not know to ask for help.
+      unsure: What does the third note say?
+      hint: The leader needs to plan.
+  - id: draw
+    title: Draw the strip
+    minutes: 8
+    blocks:
+    - type: teachback
+      id: strip
+      prompt: Draw a strip of four boxes, without people, showing how the promise is kept. Say each box aloud.
+      model: 'One: Idris says he will set out ten chairs. Two: his bus is late. Three: he sends a true message early. Four: the ten chairs are set out in the hall.'
+      criteria:
+      - The first box shows what was promised.
+      - One box shows an honest message.
+      - The last box shows the job done.
+  product: A four-box strip of a promise kept.
+  self_check:
+  - My strip starts with the promise.
+  - It has an honest message in it.
+  - It ends with the chairs set out.
+  - I drew objects and words, not people.
+  paper: Copy the three notes onto slips of paper. Put them in order. Draw four boxes and fill them in from left to right.
+checks:
+  a:
+    id: hd-g05.u6.ca
+    title: Check A
+    items:
+    - id: hd-g05.u6.ca.1
+      goal: hd-g05.u6.o22
+      kind: recall
+      rationale: Recall of who kept the promise, lesson 22.
+      type: choice
+      prompt: In the report, who gave Jabir the money that Prophet Muhammad had promised?
+      options:
+      - id: bakr
+        text: Abu Bakr.
+        correct: true
+        feedback: Yes. He asked people to come, and he gave it.
+      - id: jabir
+        text: Jabir himself, from his own money.
+        feedback: Jabir was the one who received it.
+      - id: none
+        text: Nobody, because the money never came.
+        feedback: The report says the money did come.
+      unsure: Think of who made the call.
+      hint: It was the person who announced it.
+    - id: hd-g05.u6.ca.2
+      goal: hd-g05.u6.o21
+      kind: meaning
+      rationale: Meaning of promise against wish, lesson 21.
+      type: choice
+      prompt: Which sentence is a promise?
+      options:
+      - id: do
+        text: I will feed our class plant on Monday.
+        correct: true
+        feedback: Yes. It says what the speaker will do.
+      - id: hope
+        text: I hope our class plant grows tall.
+        feedback: This is a wish. No job is taken on.
+      - id: think
+        text: I think our class plant looks healthy.
+        feedback: This is what someone thinks, not a promise.
+      unsure: Look for a job that the speaker takes on.
+      hint: Which starts with words about what will be done?
+    - id: hd-g05.u6.ca.3
+      goal: hd-g05.u6.o23
+      kind: source
+      show: h:bukhari-2683
+      rationale: Naming the narrator from report 2683.
+      type: choice
+      prompt: Read report 2683. Who is its narrator?
+      options:
+      - id: jabir
+        text: Jabir ibn Abdullah.
+        correct: true
+        feedback: Yes. He tells what happened to him.
+      - id: bakr
+        text: Abu Bakr.
+        feedback: He is in the report, but Jabir narrates it.
+      - id: buk
+        text: Al-Bukhari.
+        feedback: He collected it into his book. He is not the narrator in the report.
+      unsure: Who tells the story of going to ask?
+      hint: The narrator here was also promised money.
+    - id: hd-g05.u6.ca.4
+      goal: hd-g05.u6.o24
+      kind: apply
+      rationale: An honest message in a new case.
+      type: choice
+      prompt: You said you would bring glue today, but your tube is empty. What is a good message?
+      options:
+      - id: 'true'
+        text: My glue has run out. I can bring some tomorrow. Is that all right?
+        correct: true
+        feedback: Yes. It is true and gives a next step.
+      - id: lie
+        text: I have the glue, but I will not get it out yet.
+        feedback: This is not true.
+      - id: quiet
+        text: Say nothing and hope nobody needs glue today.
+        feedback: The others cannot plan if they do not know.
+      unsure: What is true, and what happens next?
+      hint: Think about the person waiting for glue.
+    - id: hd-g05.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at promising what you cannot do.
+      type: choice
+      prompt: A friend asks you to promise it will not rain at the picnic. What can you say?
+      options:
+      - id: hope
+        text: I cannot promise that. I hope it stays dry, and I will bring a rug.
+        correct: true
+        feedback: Yes. You promise only what you can do.
+      - id: 'yes'
+        text: I promise it will not rain, so there is no need to worry.
+        feedback: Nobody can promise the weather.
+      - id: 'no'
+        text: I will never promise anything to anyone again.
+        feedback: Many promises can be kept. This one is about weather.
+      unsure: Which part is in your power?
+      hint: Sort the hope from the job.
+  b:
+    id: hd-g05.u6.cb
+    title: Check B
+    items:
+    - id: hd-g05.u6.cb.1
+      goal: hd-g05.u6.o21
+      kind: recall
+      rationale: Recall of what a promise is.
+      type: choice
+      prompt: What is a promise?
+      options:
+      - id: word
+        text: Your word that you will do something.
+        correct: true
+        feedback: Yes. It is about what you will do.
+      - id: hope
+        text: A hope that something nice will happen.
+        feedback: That is a wish.
+      - id: ask
+        text: A question about what someone else will do.
+        feedback: Asking is not giving your word.
+      unsure: Compare the words I will and I hope.
+      hint: It begins with I will.
+    - id: hd-g05.u6.cb.2
+      goal: hd-g05.u6.o24
+      kind: meaning
+      rationale: Meaning of an honest message, lesson 24.
+      type: choice
+      prompt: What makes a message about a delay honest?
+      options:
+      - id: 'true'
+        text: It tells what is true, even when the news is not welcome.
+        correct: true
+        feedback: Yes. Truth helps the other person plan.
+      - id: nice
+        text: It sounds cheerful, even if some of it is made up.
+        feedback: A cheerful tone cannot replace the truth.
+      - id: late
+        text: It is sent after the day, so that it is complete.
+        feedback: Early is better. A late message leaves no time to plan.
+      unsure: Think about what the word honest means.
+      hint: Honest is about what is true.
+    - id: hd-g05.u6.cb.3
+      goal: hd-g05.u6.o22
+      kind: source
+      show: h:bukhari-2296
+      rationale: Ordering report 2296.
+      type: order
+      prompt: Read report 2296. Put these in order.
+      items:
+      - {id: m, text: The money from Bahrain arrives.}
+      - {id: g, text: Abu Bakr gives Jabir coins.}
+      - {id: p, text: A promise of money is made to Jabir.}
+      orders:
+      - - p
+        - m
+        - g
+      why: The promise came before the money, and the gift came last.
+      hint: What had to arrive before coins could be given?
+    - id: hd-g05.u6.cb.4
+      goal: hd-g05.u6.o23
+      kind: apply
+      rationale: Telling narrator from receiver in a new case.
+      type: choice
+      prompt: Aya says, "My uncle promised me a kite, and I am telling you." What parts does Aya have?
+      options:
+      - id: both
+        text: She tells it, and she is the one who was promised.
+        correct: true
+        feedback: Yes. Jabir had both parts too.
+      - id: uncle
+        text: She made the promise and tells about it.
+        feedback: Her uncle made the promise, not Aya.
+      - id: only
+        text: She only tells it, and the kite is for her uncle.
+        feedback: The kite was promised to her.
+      unsure: Who speaks now, and who was offered the kite?
+      hint: One person can have two parts.
+    - id: hd-g05.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at promising what you cannot do.
+      type: choice
+      prompt: Nour has one free evening. Three friends each ask for help that same evening. What should Nour say?
+      options:
+      - id: one
+        text: I can help one of you this evening. Can another day work for the others?
+        correct: true
+        feedback: Yes. She offers only what she can do.
+      - id: all
+        text: I promise to help all three of you this evening.
+        feedback: She has one evening. She may not be able to keep all three.
+      - id: maybe
+        text: Yes to everyone, and she can decide later whom to skip.
+        feedback: Two friends would plan on help that does not come.
+      unsure: What can one person really do in one evening?
+      hint: Promise only what you can.
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}

@@ -1,0 +1,149 @@
+id: hd-g05.u5.l18
+unit: hd-g05.u5
+number: 18
+slug: one-hundred-parts
+title: One hundred parts
+question: What does the report about one hundred parts say?
+outcome:
+  id: hd-g05.u5.o18
+  can: retell simply the report that mercy was made in one hundred parts
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: part, term: part, plain: one share of a whole thing}
+- {id: creature, term: creature, plain: 'anything living that Allah made, such as a person or an animal'}
+sources:
+- h:bukhari-6000
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor counts a jar of one hundred beads. She takes one bead out and puts it on the table. She looks at the one, and then at the jar.
+  - type: figure
+    asset: hd-g05-pic-mare-foal
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: A report speaks of mercy in one hundred parts. How many parts do you think came to the earth?
+    options:
+    - id: one
+      text: One part.
+      correct: true
+      feedback: Read on and check your idea.
+    - id: half
+      text: Fifty parts, which is half.
+      feedback: That is a fair guess. The report gives a different number.
+    - id: all
+      text: All one hundred parts.
+      feedback: The report says some were kept. Read and see how many.
+    unsure: Any guess is fine here. The reading will tell you.
+    hint: Think of the one bead on the table.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-6000
+    teach: A report in Sahih al-Bukhari (number 6000), narrated by Abu Hurayrah, speaks of mercy. Abu Hurayrah says he heard Prophet Muhammad say it. Allah made mercy in one hundred parts. He kept ninety-nine parts with Him and sent one part down to the earth.
+  - type: gloss
+    term: part
+  - type: gloss
+    term: creature
+  - type: figure
+    asset: hd-g05-u5-hundred-parts
+  - type: text
+    text: |-
+      The report goes on. Because of that one part, creatures show mercy to each other. It gives an example. A mare, which is a mother horse, lifts her hoof away from her young. In this way she does not step on it.
+
+      So the report starts with a very big idea and then shows a small, clear one. You can picture a mare being careful with her feet.
+  - type: example
+    title: A worked example
+    setup: Lina retells the report with her fingers.
+    moves:
+    - label: First finger
+      text: Allah made mercy in one hundred parts.
+    - label: Second finger
+      text: He kept ninety-nine and sent one to the earth.
+    - label: Third finger
+      text: Creatures are kind to each other by that one part.
+    - label: Fourth finger
+      text: A mare lifts her hoof away from her young.
+  - type: text
+    text: Lina does not say what the other parts look like. The report does not describe them.
+- id: try
+  title: Sort what it says
+  minutes: 2
+  blocks:
+  - type: text
+    text: Now check what you heard. A careful retelling keeps the numbers the right way round. It also keeps the example, and it does not add a new one. Sort each sentence below.
+  - type: sort
+    id: says
+    evidence: guided
+    prompt: Does the report say this, or not?
+    categories:
+    - {id: says, label: The report says it}
+    - {id: not, label: The report does not say it}
+    items:
+    - {id: a, text: Mercy was made in one hundred parts., category: says, feedback: This is where the report starts.}
+    - {id: b, text: Ninety-nine parts came to the earth., category: not, feedback: It is the other way. One part came to the earth.}
+    - {id: c, text: A mare lifts her hoof away from her young., category: says, feedback: This is the example in the report.}
+    - {id: d, text: Each animal gets the same amount of mercy., category: not, feedback: The report does not share it out like that.}
+    hint: Look at the four fingers in the worked example.
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: A younger cousin asks you why the report speaks about a horse.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the best simple answer?
+    options:
+    - id: example
+      text: It is an example of the mercy that creatures show because of the one part.
+      correct: true
+      feedback: Yes. The mare shows mercy to her young.
+    - id: only
+      text: Only horses were given the one part of mercy that came to the earth.
+      feedback: The report speaks of creatures, not of horses only.
+    - id: ninety
+      text: The horse is where the ninety-nine other parts of mercy are kept.
+      feedback: The report says Allah kept those parts with Him.
+    unsure: Think about what an example is for.
+    hint: Read what comes just before the mare in the report.
+    reason:
+      prompt: Why is that answer careful?
+      options:
+      - id: after
+        text: The report names creatures first, and then gives the mare.
+        correct: true
+        feedback: Yes. The mare is one example of creatures.
+      - id: like
+        text: Most people like horses, so the answer is easy to remember.
+        feedback: Liking horses does not show what the report says.
+      - id: big
+        text: A horse is big, so it needs the most mercy.
+        feedback: The report says nothing about size.
+    retry:
+      prompt: Another one. A card says, "Allah kept one part and sent ninety-nine to the earth." How would you fix it?
+      options:
+      - id: swap
+        text: 'Swap the numbers: ninety-nine kept, one sent to the earth.'
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: half
+        text: Change both numbers to fifty.
+        feedback: The report does not divide the parts into two halves.
+      - id: keep
+        text: Leave it, because the numbers add up to one hundred.
+        feedback: They add up, but each number is in the wrong place.
+recall:
+- {id: hd-g05.u5.l18.r1, q: 'How many parts did Allah keep, and how many did He send to the earth?', a: He kept ninety-nine with Him and sent one to the earth.}
+- {id: hd-g05.u5.l18.r2, q: 'What example of mercy does the report give?', a: 'A mare lifts her hoof away from her young, so that she does not step on it.'}
+paper:
+  title: Without a screen
+  text: Draw ten rows of ten small squares. Colour just one square. Write "one part on the earth" beside it. Write "ninety-nine kept" beside the rest. Then tell the report aloud to the page.

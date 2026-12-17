@@ -1,0 +1,186 @@
+id: hd-g05.u2.l7
+unit: hd-g05.u2
+number: 7
+slug: two-places-one-idea
+title: Two places, one idea
+question: What if two books carry a similar report?
+outcome:
+  id: hd-g05.u2.o7
+  can: notice that two references can hold a similar idea, and keep each one separate
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: similar
+  term: similar report
+  plain: a report with much the same idea, though the words differ
+sources:
+- h:bukhari-6013
+- h:bukhari-7376
+steps:
+- id: open
+  title: Twin cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Tala finds two mercy cards. Both say Sahih al-Bukhari. Both name Jarir ibn Abdullah. The numbers are different.
+
+      She wonders whether one card is a mistake.
+  - type: figure
+    asset: hd-g05-pic-two-windows
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could two different numbers mean?
+    options:
+    - id: two
+      text: Two places may hold a similar report.
+      correct: true
+      feedback: Yes. An idea can appear in more than one place.
+    - id: wrong
+      text: One of the numbers must be wrong.
+      feedback: A second number is not proof of a mistake. Check both.
+    - id: one
+      text: They are one place written two ways.
+      feedback: Different numbers point to different places.
+    unsure: Look at the numbers. Do they match?
+    hint: Check each card before judging it.
+- id: read
+  title: Two references
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Sahih al-Bukhari has many books, or parts. A similar report can appear in two of them. Each one keeps its own number.
+
+      Read both. Notice what is the same. Notice what is different. Do not mix their words together.
+  - type: text
+    text: Two cards can feel alike, so read slowly. Ask who narrated each one. Ask what each one says about mercy. Keeping two references is honest, because readers can check both. You do not need to choose a winner.
+  - type: gloss
+    term: similar
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: Book 78, number 6013
+    teach: This says that whoever does not show mercy will not be shown mercy. Jarir ibn Abdullah narrated it.
+    applies: It does not name who the mercy is for.
+  - type: source
+    ref: h:bukhari-7376
+    teach_heading: Book 97, number 7376
+    teach: This says Allah does not show mercy to someone who does not show mercy to people. Jarir ibn Abdullah narrated it.
+    applies: This one names Allah and people.
+  - type: figure
+    asset: hd-g05-u2-two-places
+  - type: example
+    title: A worked example
+    setup: Compare the two cards.
+    moves:
+    - label: Same
+      text: Both speak about mercy and have the same narrator.
+    - label: Different
+      text: Number 7376 names Allah and people.
+    - label: Keep
+      text: Write both numbers, each with its own words.
+- id: try
+  title: Same or different?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Tala puts the two cards side by side. She takes a pencil and marks what she sees in each.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: What does each line describe?
+    categories:
+    - id: both
+      label: Both reports
+    - id: n6013
+      label: Only 6013
+    - id: n7376
+      label: Only 7376
+    items:
+    - id: s1
+      text: It is about mercy.
+      category: both
+      feedback: Each card speaks of mercy.
+    - id: s2
+      text: Jarir ibn Abdullah narrated it.
+      category: both
+      feedback: Both cards name him.
+    - id: s3
+      text: Its number is 6013.
+      category: n6013
+      feedback: Only this card has that number.
+    - id: s4
+      text: It names people.
+      category: n7376
+      feedback: Only this card says to people.
+    hint: Look at what each source box says.
+- id: use
+  title: A card to share
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami wants to put both cards on a class board. He asks how to show them fairly.
+  - type: choice
+    id: share
+    evidence: independent
+    prompt: Sami wants to share both reports. What is the best way?
+    options:
+    - id: both
+      text: Give both numbers and say what each one adds.
+      correct: true
+      feedback: Yes. Readers can check both places.
+    - id: mix
+      text: Mix the words into one report with one number.
+      feedback: Mixing hides which words belong where.
+    - id: one
+      text: Keep one and say the other does not exist.
+      feedback: The other card is also real and checkable.
+    reason:
+      prompt: Why is this a fair choice?
+      options:
+      - id: find
+        text: Each reference leads to its own report.
+        correct: true
+        feedback: Right.
+      - id: short
+        text: One short card is easier to read.
+        feedback: Short is nice, but it must still be true.
+      - id: same
+        text: The reports must have the same words.
+        feedback: Similar does not mean the same words.
+    unsure: Can a reader check each one?
+    hint: Keep two places apart.
+    retry:
+      prompt: A leaflet says "Number 6013 names people". What should change?
+      options:
+      - id: fix
+        text: Use 7376 for the words about people.
+        correct: true
+        feedback: Yes. That detail belongs to 7376.
+      - id: keep
+        text: Keep it, since the ideas are similar.
+        feedback: Similar reports can still differ in details.
+      - id: drop
+        text: Remove both numbers.
+        feedback: Numbers help readers check.
+  - type: selfcheck
+    id: pair
+    prompt: Write two cards, one for 6013 and one for 7376.
+    criteria:
+    - Each card has its own number.
+    - I did not mix their words.
+recall:
+- id: hd-g05.u2.l7.r1
+  q: Can two numbers hold a similar idea?
+  a: Yes. Reports 6013 and 7376 both speak about mercy.
+- id: hd-g05.u2.l7.r2
+  q: What does 7376 name that 6013 does not?
+  a: It names Allah and people.
+paper:
+  title: Without a screen
+  text: Make two columns, one for 6013 and one for 7376. Under each, write one thing it says. Draw a ring round what they share.

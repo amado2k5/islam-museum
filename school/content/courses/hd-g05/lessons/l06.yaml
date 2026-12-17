@@ -1,0 +1,170 @@
+id: hd-g05.u2.l6
+unit: hd-g05.u2
+number: 6
+slug: follow-the-numbers
+title: Follow the numbers
+question: How do you find a report by its number?
+outcome:
+  id: hd-g05.u2.o6
+  can: follow three steps to find a report by its number
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: index
+  term: index
+  plain: a list that shows where to look
+sources:
+- h:bukhari-5997
+steps:
+- id: open
+  title: A lost card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Rafi has a slip that says Sahih al-Bukhari, number 5997. The collection is very large. He opens it at any page and hopes.
+
+      After many pages, he asks for a better way.
+  - type: figure
+    asset: hd-g05-pic-drawers
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is a good first step for Rafi?
+    options:
+    - id: coll
+      text: Make sure he has Sahih al-Bukhari open.
+      correct: true
+      feedback: Yes. A number only works inside the right collection.
+    - id: flip
+      text: Keep turning pages until a mercy word appears.
+      feedback: Many reports mention mercy. This is slow and can mislead.
+    - id: ask
+      text: Ask which report his friend likes best.
+      feedback: A favourite report may not be number 5997.
+    unsure: Which part of his slip comes first?
+    hint: Start with the collection.
+- id: read
+  title: Three steps
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      To find a report, follow three steps. First, choose the collection. Second, use an *index* to see which part holds the number. Third, find the number and check the narrator.
+
+      The small index below was made for this lesson. A real index is much longer.
+  - type: text
+    text: An index saves you from turning every page. It is a list that points to the right place. You look for your number in the list. Then you go to that part of the collection. Checking the narrator tells you that you have arrived.
+  - type: gloss
+    term: index
+  - type: figure
+    asset: hd-g05-u2-practice-index
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: The report at this number
+    teach: Sahih al-Bukhari, number 5997, was narrated by Abu Hurayrah. A man said he had never kissed any of his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+    applies: The number brings you to this report. The narrator helps you check that you found it.
+  - type: text
+    text: Different printed books can number reports in different ways. If the narrator or subject does not match, check the reference again.
+  - type: example
+    title: A worked example
+    setup: The slip says "Sahih al-Bukhari, number 6013".
+    moves:
+    - label: Collection
+      text: Choose Sahih al-Bukhari.
+    - label: Index
+      text: The practice index says good manners, Book 78.
+    - label: Check
+      text: Jarir ibn Abdullah narrated it, and it is about mercy.
+- id: try
+  title: Put them in order
+  minutes: 2
+  blocks:
+  - type: story
+    text: Rafi writes the three steps on three cards. He drops them, and they land in a mixed pile.
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the three steps in order.
+    items:
+    - id: o1
+      text: Choose Sahih al-Bukhari.
+    - id: o2
+      text: Use the index to find the part that holds number 5997.
+    - id: o3
+      text: Find number 5997 and check the narrator.
+    orders:
+    - - o1
+      - o2
+      - o3
+    why: The collection comes first. The index leads to a part. Then you check the report.
+    hint: Ask which step you cannot skip first.
+- id: use
+  title: A new slip
+  minutes: 2
+  blocks:
+  - type: story
+    text: Rafi's friend hands him another slip. This time, he wants to find it without guessing.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A slip says "Sahih al-Bukhari, number 7376". Using the practice index, where do you look?
+    options:
+    - id: b97
+      text: Book 97, then report 6 inside it.
+      correct: true
+      feedback: Yes. The index lists 7376 there.
+    - id: b78
+      text: Book 78, because it has other mercy reports.
+      feedback: The index gives a different book for 7376.
+    - id: b39
+      text: Book 39, because it has a number too.
+      feedback: Every book has numbers. Check which row says 7376.
+    reason:
+      prompt: Why is that the right place?
+      options:
+      - id: row
+        text: The index row for 7376 names that book.
+        correct: true
+        feedback: Right.
+      - id: big
+        text: It is the biggest book number.
+        feedback: A big number does not make it right.
+      - id: mercy
+        text: Every mercy report is in Book 97.
+        feedback: Report 6013 is in Book 78.
+    unsure: Find 7376 in the first column.
+    hint: Read along the same row.
+    retry:
+      prompt: A slip says "Sahih al-Bukhari, number 6013". Where do you look?
+      options:
+      - id: b78
+        text: Book 78, then report 44.
+        correct: true
+        feedback: Yes.
+      - id: b97
+        text: Book 97, then report 6.
+        feedback: That row belongs to 7376.
+      - id: b39
+        text: Book 39, then report 7.
+        feedback: That row belongs to 2296.
+  - type: selfcheck
+    id: mine
+    prompt: On paper, copy the practice index. Find number 5997 with your finger.
+    criteria:
+    - I chose the collection first.
+    - I found the row for my number.
+recall:
+- id: hd-g05.u2.l6.r1
+  q: Name the three steps to find a report.
+  a: Choose the collection, use an index, then find the number and check the narrator.
+- id: hd-g05.u2.l6.r2
+  q: Who narrated report 5997?
+  a: Abu Hurayrah.
+paper:
+  title: Without a screen
+  text: 'Copy a table with two columns: number and book. Add 5997, book 78; 6013, book 78; and 7376, book 97. Ask a grown-up you trust to call a number.'

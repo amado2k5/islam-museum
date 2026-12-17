@@ -1,0 +1,168 @@
+id: hd-g05.u4.l13
+unit: hd-g05.u4
+number: 13
+slug: never-kissed
+title: The man with ten children
+question: What did a man say about never kissing his children?
+outcome:
+  id: hd-g05.u4.o13
+  can: retell report 5997 in order without adding to it
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: mercy
+  term: mercy
+  plain: kind care for someone, shown in what you do
+sources:
+- h:bukhari-5997
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: At breakfast, Sami tells a story he read. He mixes up who did what. His cousin asks him to tell it again, in order.
+  - type: figure
+    asset: hd-g05-pic-family-doorway
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What helps Sami most when he retells a report?
+    options:
+    - id: order
+      text: Keep each part in order, with the right person.
+      correct: true
+      feedback: Yes. Then a listener hears what the report says.
+    - id: add
+      text: Add an exciting talk to make it fun.
+      feedback: Added talk changes the report. Keep to what it says.
+    - id: end
+      text: Say only the last line and skip the rest.
+      feedback: Without the start, a listener cannot tell why it was said.
+    unsure: Think about what a listener needs to follow it.
+    hint: A retelling should not change the story.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Mercy* is kind care, shown in what we do. This report speaks about it.'
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. Prophet Muhammad kissed al-Hasan ibn Ali. A man sitting with him said he had ten children and had never kissed one. Prophet Muhammad said that whoever shows no mercy is shown none.
+    applies: The report links the mercy a person shows with the mercy a person is shown. It does not tell us the man's name or what he did next.
+  - type: gloss
+    term: mercy
+  - type: text
+    text: Here, the kiss was one way of showing care to a child. Families show care in many ways. You can retell the report without judging any family.
+  - type: example
+    title: A worked example
+    setup: Retell the start of the report in your own words.
+    moves:
+    - label: Who?
+      text: Prophet Muhammad and a child, al-Hasan ibn Ali.
+    - label: What happened?
+      text: Prophet Muhammad kissed him.
+    - label: Stop there
+      text: Do not add what anyone felt or where they sat.
+  - type: safety
+    title: Your body, your choice
+    text: You may say no to a kiss or a hug. Mercy also listens to a no. If anyone makes you feel unsafe, tell a grown-up you trust.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A good retelling has three checks. Are the people right? Is the order right? Did you add anything?
+
+      If you are not sure about a part, look at the report again. Leaving out a guess is a careful thing to do.
+  - type: figure
+    asset: hd-g05-u4-retell-strip
+  - type: order
+    id: retell
+    evidence: guided
+    prompt: Put the parts of the report in order.
+    items:
+    - id: i1
+      text: Prophet Muhammad kissed al-Hasan ibn Ali.
+    - id: i2
+      text: A man said he had ten children and had never kissed one.
+    - id: i3
+      text: Prophet Muhammad said that whoever shows no mercy is shown none.
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: The kiss comes first. The man then speaks about his children. The teaching about mercy answers him.
+    hint: Which part must happen before the man can speak about it?
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina retells the report to her friend. She wants it short and true.
+  - type: choice
+    id: retell-check
+    evidence: independent
+    prompt: Which retelling is best?
+    options:
+    - id: 'true'
+      text: A man said he had never kissed his ten children. Prophet Muhammad said those who show no mercy get none.
+      correct: true
+      feedback: Yes. It keeps the two main parts and adds nothing.
+    - id: angry
+      text: Prophet Muhammad shouted at the man and sent him away.
+      feedback: The report says nothing about shouting or sending him away.
+    - id: all
+      text: Everyone must kiss every child, or they are unkind.
+      feedback: The report does not give that order. It speaks about mercy.
+    unsure: Compare each choice with the report, line by line.
+    hint: Which one adds nothing?
+    reason:
+      prompt: Why is it the best?
+      options:
+      - id: keeps
+        text: It keeps what the report says and leaves out guesses.
+        correct: true
+        feedback: Right. That is careful retelling.
+      - id: drama
+        text: It is the most exciting to hear.
+        feedback: Excitement often comes from added details.
+      - id: rule
+        text: It turns the report into a rule for every home.
+        feedback: A retelling says what the report says. It does not add rules.
+    retry:
+      prompt: Omar says, "The man had two children." What should you tell him?
+      options:
+      - id: ten
+        text: The report says the man had ten children.
+        correct: true
+        feedback: Yes. Numbers in a report should be kept.
+      - id: same
+        text: Two or ten, it does not matter at all.
+        feedback: A careful retelling keeps the detail the report gives.
+      - id: none
+        text: The report says the man had no children.
+        feedback: The man spoke about his own children.
+  - type: selfcheck
+    id: strip
+    prompt: Draw three boxes and retell the report, one part in each box.
+    criteria:
+    - My three parts are in order.
+    - I added no talk, feelings or places.
+recall:
+- id: hd-g05.u4.l13.r1
+  q: What did the man say in report 5997?
+  a: He had ten children and had never kissed one.
+- id: hd-g05.u4.l13.r2
+  q: What did Prophet Muhammad answer?
+  a: Whoever shows no mercy is shown none.
+paper:
+  title: Without a screen
+  text: Fold a strip of paper into three parts. Write one part of the report in each. Read it aloud to check the order.
