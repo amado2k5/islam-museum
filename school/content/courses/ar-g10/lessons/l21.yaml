@@ -1,0 +1,129 @@
+id: ar-g10.u6.l21
+unit: ar-g10.u6
+number: 21
+slug: what-inna-does-to-a-sentence
+title: A word at the front
+question: What does inna change?
+outcome:
+  id: ar-g10.u6.o1
+  can: add inna to a sentence and give the subject the accusative
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: inna, term: inna, plain: "a word meaning truly, put before a sentence; its subject is then accusative" }
+  - { id: subject, term: subject, plain: "the noun a sentence is about" }
+  - { id: predicate, term: predicate, plain: "what the sentence says about the subject" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two cards, one difference
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two cards in the invented exhibit look almost alike. One reads {w:s14} It means: the lamp is old. The other reads {w:s20} It means: truly, the lamp is old. Yusuf puts them side by side and looks for every letter that is not the same.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Apart from the new word at the front, which word has a different ending in the second card?
+        options:
+          - { id: lamp, text: "The word for the lamp", correct: true, feedback: "Yes. al-miṣbāḥu becomes al-miṣbāḥa." }
+          - { id: old, text: "The word for old", feedback: "Compare qadīmun in both cards: it is the same." }
+          - { id: none, text: "No word changes.", feedback: "Read the end of the word for lamp in both cards." }
+        unsure: "Compare the two cards one word at a time."
+        hint: "Compare the endings word by word."
+
+  - id: read
+    title: What inna does
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: inna
+      - type: gloss
+        term: subject
+      - type: gloss
+        term: predicate
+      - type: words
+        title: Words for this lesson
+        entries: [inna, misbah, qadim, s14, s20]
+      - type: text
+        text: |
+          Without {w:inna}, the subject and the predicate are both nominative.
+
+          With inna in front, the subject is accusative, -a or -an for an ordinary singular noun, although it is not an object. The predicate stays nominative, -u or -un. inna governs the whole subject phrase, not merely the word next to it.
+
+          The meaning shown is truly, the lamp is old.
+
+      - type: example
+        title: A worked example
+        setup: "Compare {w:s14} (the lamp is old) with {w:s20} (truly, the lamp is old)."
+        moves:
+          - { label: Add inna, text: "It goes at the front." }
+          - { label: Subject, text: "al-miṣbāḥu becomes al-miṣbāḥa, accusative." }
+          - { label: Predicate, text: "qadīmun stays nominative." }
+      - type: more
+        title: Where this comes from
+        text: "A grammar of 1911 by G. W. Thatcher sets out what inna does to the sentence after it. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+      - type: text
+        text: |
+          Why should one word at the front matter? In Arabic the ending shows the job, so a change at the front can change how a noun is marked while the meaning of who and what stays clear. The lamp is still the thing spoken about. When you write your own card, copy the pattern from the course sentence and then replace nothing but what you mean to change.
+
+          If you are unsure whether a word is the subject or the predicate, ask which word names the thing and which word says something about it. The thing named is the subject. Then check what stands at the front.
+
+  - id: try
+    title: Put it in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Build the card: truly, the lamp is old. Inna comes first and the predicate comes last."
+        items:
+          - { id: old, text: "qadīmun (old)" }
+          - { id: inna, text: "inna (truly)" }
+          - { id: lamp, text: "al-miṣbāḥa (the lamp)" }
+        orders:
+          - [inna, lamp, old]
+        why: "inna opens the sentence, the subject follows it, and the predicate ends it."
+        hint: "Ask which word must stand at the front."
+
+  - id: repair
+    title: Only one word changes
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to make both words accusative, as if inna changed the predicate too. It puts only the subject in the accusative. The predicate stays nominative, as it was without inna.
+
+          To check a sentence with inna, find the subject first and look for -a or -an. Then find the predicate and look for -u or -un.
+
+  - id: elsewhere
+    title: A new front word
+    minutes: 4
+    blocks:
+      - type: choice
+        id: door
+        evidence: independent
+        prompt: "Take {w:s17} (the door of the museum is open) and put inna in front. Which word changes its ending?"
+        options:
+          - { id: babu, text: "bābu becomes bāba.", correct: true, feedback: "Yes. The door is the subject, so it takes the accusative." }
+          - { id: mathaf, text: "al-matḥafi becomes al-matḥafa.", feedback: "The museum is the second noun of a pair and keeps the genitive." }
+          - { id: open, text: "maftūḥun becomes maftūḥan.", feedback: "That is the predicate, which keeps the nominative after inna." }
+        unsure: "Find which noun the sentence is about."
+        hint: "Ask which word is the subject."
+        retry:
+          prompt: "Take {w:s3} (the box in which the keys are is old) and put inna in front. Which word changes its ending?"
+          options:
+            - { id: box, text: "al-ṣundūqu becomes al-ṣundūqa.", correct: true, feedback: "Yes. The box is the subject of the whole sentence." }
+            - { id: old, text: "qadīmun becomes qadīman.", feedback: "The predicate keeps the nominative after inna." }
+            - { id: keys, text: "al-mafātīḥu becomes al-mafātīḥa.", feedback: "The keys are inside the relative clause, not the subject of the whole sentence." }
+
+recall:
+  - { id: ar-g10.u6.l21.r1, q: "What form does the subject take after inna?", a: "The accusative: -a or -an for an ordinary singular noun." }
+  - { id: ar-g10.u6.l21.r2, q: "What form does the predicate take after inna?", a: "The nominative: -u or -un for an ordinary singular noun." }
+paper:
+  title: Before and after
+  text: "Write al-miṣbāḥu qadīmun on one line. Below it, write inna al-miṣbāḥa qadīmun. Circle the one ending that changed and write why next to it."

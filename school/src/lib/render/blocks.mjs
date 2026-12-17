@@ -78,11 +78,28 @@ ${b.applies ? `<div class="applies"><${H(ctx, 1)}>${U("source.applies")}</${H(ct
 /** The source a check question asks about: the verses or the report, with no teaching note. */
 export function shownSource(ref, ctx) { return ref.startsWith("q:") ? sourceQuran({ ref }, ctx) : sourceHadith({ ref }, ctx); }
 
+// ---- pictures ---------------------------------------------------------------------------------
+/**
+ * A registered picture beside the words of an option or an item, or "" when there is none. The words are its
+ * name, so the picture itself says nothing to a screen reader, and "Listen" reads the words alone.
+ * A WebP picture is an <img> with its real width and height; a drawing is the SVG itself.
+ * On a screen page the picture loads only when the reader comes near it. The print pack passes `eager`,
+ * because not every browser fetches a waiting picture when a page is printed.
+ */
+export function pictureHtml(ctx, id, { eager = false } = {}) {
+  if (!id) return "";
+  const pic = ctx.picture(id);
+  if (pic) return `<img class="pic" src="${pic.src}" width="${pic.width}" height="${pic.height}" alt=""${eager ? "" : ' loading="lazy"'} decoding="async"> `;
+  return `<span class="pic pic-svg" aria-hidden="true">${ctx.svg(id)}</span> `;
+}
+/** One line under an activity whose options show a generated picture: made with an AI tool, not a photograph. */
+const picturesCredit = (ctx, list) => (list.some((x) => x?.picture && ctx.asset(x.picture)?.generated) ? `\n<p class="credit pic-credit">${ctx.U("pic.creditMany")}</p>` : "");
+
 // ---- shared pieces of an activity ---------------------------------------------------------------
 function optionRows(options, name, ctx, /** @type {{ unsure?: string }} */ { unsure } = {}) {
   const { U } = ctx;
   const rows = options.map((o) => `<div class="opt" data-opt="${esc(o.id)}"${o.correct ? " data-correct" : ""}>
-<label><input type="radio" name="${name}" value="${esc(o.id)}"> <span class="opt-t">${inline(o.text)}</span></label>
+<label${o.picture ? ' class="opt-pic"' : ""}><input type="radio" name="${name}" value="${esc(o.id)}"> ${pictureHtml(ctx, o.picture)}<span class="opt-t">${inline(o.text)}</span></label>
 <details class="fb"><summary>${U("act.ifChosen")}</summary><p class="fb-t">${inline(o.feedback)}</p></details>
 </div>`);
   if (unsure) rows.push(`<div class="opt opt-unsure" data-opt="unsure">
@@ -100,7 +117,7 @@ function choiceForm(b, dom, ctx, /** @type {{ stage?: string, prompt?: string, o
   const { U } = ctx;
   const name = `${dom}-${stage}`;
   return `<form class="act-form" data-stage="${stage}">
-<fieldset class="opts" aria-labelledby="${name}-q ${name}-how"><legend class="vh" id="${name}-how">${U("act.chooseOne")}</legend>
+<fieldset class="opts${options.some((o) => o.picture) ? " opts-pics" : ""}" aria-labelledby="${name}-q ${name}-how"><legend class="vh" id="${name}-how">${U("act.chooseOne")}</legend>
 ${optionRows(options, name, ctx, { unsure })}
 </fieldset>
 ${checkBtn(ctx)}
@@ -124,11 +141,18 @@ const RENDER = {
     const a = ctx.site.assets.assets.find((x) => x.id === b.asset);
     const state = b.state ?? "before";
     const alt = state === "after" ? a.alt_after : a.alt_before;
-    return `<figure class="fig" data-asset="${esc(a.id)}" data-state="${state}">
-<div class="fig-art" role="img" aria-label="${esc(alt)}">${ctx.svg(a.id)}</div>
+    const pic = ctx.picture(a.id);
+    // A generated picture is an image with its real size (no jump while it loads), fetched only when it comes
+    // near the screen. The words that say what it shows stay beside it, for a reader who has pictures off.
+    const art = pic
+      ? `<div class="fig-art"><img class="pic" src="${pic.src}" width="${pic.width}" height="${pic.height}" alt="${esc(alt)}" loading="lazy" decoding="async"></div>
+<div class="pic-alt">${ctx.U("fig.pictureSays")} ${inline(alt)}</div>`
+      : `<div class="fig-art" role="img" aria-label="${esc(alt)}">${ctx.svg(a.id)}</div>`;
+    return `<figure class="fig${pic ? " fig-pic" : ""}" data-asset="${esc(a.id)}" data-state="${state}">
+${art}
 ${state === "after" && a.note ? `<aside class="paper-note"><p class="paper-note-h">${inline(a.note.heading)}</p><p>${inline(a.note.text)}</p><p class="paper-note-s">${inline(a.note.signed)}</p></aside>` : ""}
 <figcaption>${inline(b.caption ?? a.caption ?? a.title)}</figcaption>
-<details class="fig-desc"><summary>${ctx.U("fig.describe")}</summary>${state === "after" ? `<p>${inline(a.alt_after)}</p>` : `<ul>${a.text_equivalent.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>`}</details>
+${pic && a.generated ? `<p class="credit pic-credit">${ctx.U("pic.credit")}</p>\n` : ""}<details class="fig-desc"><summary>${ctx.U("fig.describe")}</summary>${state === "after" ? `<p>${inline(a.alt_after)}</p>` : `<ul>${a.text_equivalent.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>`}</details>
 </figure>`;
   },
   example: (b, ctx) => `<section class="example"><${H(ctx)}>${inline(b.title)}</${H(ctx)}>
@@ -192,7 +216,7 @@ ${choiceForm(b, dom, ctx, { stage: "retry", options: b.retry.options })}</detail
 <${H(ctx)} class="act-q" id="${dom}-main-q">${inline(b.prompt)}</${H(ctx)}>
 ${choiceForm(b, dom, ctx, { stage: "main", options: b.options, unsure: b.unsure, hint: b.hint })}
 ${reason}
-${retry}
+${retry}${picturesCredit(ctx, [...b.options, ...(b.reason?.options ?? []), ...(b.retry?.options ?? [])])}
 </section>`;
   },
 
@@ -203,7 +227,7 @@ ${retry}
     // An item with `also` has more than one right place: the model answer names every one of them.
     const labels = (it) => [it.category, ...(it.also ?? [])].map(label).join(" / ");
     const items = b.items.map((it) => `<fieldset class="sort-item" data-item="${esc(it.id)}" data-answer="${esc([it.category, ...(it.also ?? [])].join(" "))}">
-<legend>${inline(it.text)}</legend>
+<legend>${pictureHtml(ctx, it.picture)}${inline(it.text)}</legend>
 <div class="sort-cats">${b.categories.map((c) => `<label><input type="radio" name="${dom}-${esc(it.id)}" value="${esc(c.id)}"> <span>${inline(c.label)}</span></label>`).join("")}</div>
 <details class="fb"><summary>${U("act.whereGoes")}</summary><p class="fb-t"><strong>${inline(labels(it))}</strong> ${inline(it.feedback)}</p></details>
 <p class="item-out" hidden></p>
@@ -216,7 +240,7 @@ ${checkBtn(ctx)}
 ${outBox()}
 ${hintBox(b.hint, ctx)}
 </form>
-${b.after ? `<p class="act-after">${inline(b.after)}</p>` : ""}
+${b.after ? `<p class="act-after">${inline(b.after)}</p>` : ""}${picturesCredit(ctx, b.items)}
 </section>`;
   },
 
@@ -225,7 +249,7 @@ ${b.after ? `<p class="act-after">${inline(b.after)}</p>` : ""}
     const { U, A } = ctx;
     const text = (id) => b.items.find((i) => i.id === id).text;
     // Shown in the order written in the record, which authors keep different from the model order.
-    const items = b.items.map((it) => `<li class="order-item" data-item="${esc(it.id)}"><span class="order-t">${inline(it.text)}</span>
+    const items = b.items.map((it) => `<li class="order-item${it.picture ? " order-pic" : ""}" data-item="${esc(it.id)}">${pictureHtml(ctx, it.picture)}<span class="order-t">${inline(it.text)}</span>
 <span class="order-btns js-only"><button type="button" class="btn-icon" data-move="up" ${A("aria-label", "act.moveUp")}><span aria-hidden="true">↑</span></button><button type="button" class="btn-icon" data-move="down" ${A("aria-label", "act.moveDown")}><span aria-hidden="true">↓</span></button></span></li>`).join("\n");
     return `<section class="act act-order" role="group" ${attrs} data-orders="${esc(JSON.stringify(b.orders))}" aria-labelledby="${dom}-q">
 <${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
@@ -236,7 +260,7 @@ ${checkBtn(ctx)}
 ${outBox()}
 ${hintBox(b.hint, ctx)}
 <details class="answer"><summary>${U("act.showOrder")}</summary><ol>${b.orders[0].map((id) => `<li>${inline(text(id))}</li>`).join("")}</ol><p>${inline(b.why)}</p>${b.orders.length > 1 ? `<p>${U("act.otherOrders")}</p>` : ""}</details>
-</form>
+</form>${picturesCredit(ctx, b.items)}
 </section>`;
   },
 

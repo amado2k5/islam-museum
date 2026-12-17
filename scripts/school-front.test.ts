@@ -5,7 +5,7 @@
 // The school itself is built, tested and deployed apart from the website (the school/ workspace and its own
 // workflows), on a host of its own. This file guards the website's side: the banner and the links each stand behind
 // one switch, so no page offers a door to an address that is not there; the banner fetches nothing and moves only for
-// a reader who has not asked for stillness; its strings exist in seven languages and say the course is in English;
+// a reader who has not asked for stillness; its strings exist in seven languages and say the courses are in English;
 // and the website imports nothing from the school's workspace.
 import { describe, expect, it } from "vitest";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
@@ -16,7 +16,7 @@ const root = join(import.meta.dirname, "..");
 const read = (path: string) => readFileSync(join(root, path), "utf8");
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
 const KEYS = ["eyebrow", "title", "lede", "go", "note"];
-// How each language names English, to check that every lede says which language the course is in.
+// How each language names English, to check that every lede says which language the courses are in.
 const ENGLISH: Record<string, RegExp> = { ar: /الإنجليزية/, en: /English/, ur: /انگریزی/, fr: /anglais/, es: /inglés/, tr: /İngilizce/, id: /Inggris/ };
 
 describe("the school banner and links on the museum", () => {
@@ -135,7 +135,7 @@ describe("the school banner and links on the museum", () => {
     for (const rule of css.match(/\.scf-box:hover[^{]*\{[^}]*\}/g) ?? []) expect(rule).not.toMatch(/\b(width|height|padding|margin|font-size|gap|inset|top|bottom)\s*:/);
   });
 
-  it("has its five strings and its link label in all seven languages, and says the course is in English", () => {
+  it("has its five strings and its link label in all seven languages, and says the courses are in English", () => {
     for (const lang of LANGS) {
       const dict = parse(read(`i18n/${lang}.yaml`)) as Record<string, Record<string, unknown>>;
       const block = dict.school;
@@ -143,7 +143,7 @@ describe("the school banner and links on the museum", () => {
       expect(Object.keys(block!).sort(), lang).toEqual([...KEYS].sort());
       for (const key of KEYS) expect(typeof block![key] === "string" && (block![key] as string).trim().length > 3, `${lang}.school.${key}`).toBe(true);
       expect(block!.note as string, lang).toContain("islam.museum");
-      // A visitor reading the museum in another language is told, before the link, that the course is in English.
+      // A visitor reading the museum in another language is told, before the link, that the courses are in English.
       expect(block!.lede as string, `${lang}.school.lede`).toMatch(ENGLISH[lang]!);
       expect(block!.note as string, `${lang}.school.note`).toMatch(ENGLISH[lang]!);
       // The School link has a label of its own, different from the University's.
@@ -155,9 +155,14 @@ describe("the school banner and links on the museum", () => {
     const en = (parse(read("i18n/en.yaml")) as Record<string, Record<string, string>>).school!;
     expect(en.title).toBe("Explore Islam at school");
     expect(en.go).toBe("Explore the school");
-    expect(en.lede).toMatch(/Grade 6 Islamic Studies\. The course is in English\.$/);
-    // The note says what the school is not, and promises nothing a draft cannot keep: no approval, accreditation or
-    // review is claimed, and there is no audio to promise.
+    // The lede names the five subjects and no grade, so it stays true as grades are added; the note says which
+    // grades there are on the day it was written.
+    expect(en.lede).toMatch(/Islamic Studies, Qur'an, Hadith, Islamic History and Arabic\. The courses are in English\.$/);
+    expect(en.note).toMatch(/Courses for Grades \d+ to \d+ so far, in English/);
+    // The note says what the school is not, and promises nothing it cannot keep: it says the courses are written by
+    // AI and that no teacher or scholar has checked them; no approval, accreditation or review is claimed, and
+    // there is no audio to promise.
+    expect(en.note).toMatch(/written by AI and checked by no teacher or scholar/);
     expect(en.note).toMatch(/awards no certificate or school credit and asks for no account/);
     expect(`${en.eyebrow} ${en.title} ${en.lede} ${en.go} ${en.note}`).not.toMatch(/accredit|approved|certified|reviewed by|endorsed|listen|official/i);
   });

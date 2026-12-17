@@ -8,6 +8,27 @@ the founder approves them by merging them. Nothing here is committed, pushed or 
 The change adds no cookie, form, script, network call or analytics to any page, on or off.
 Turning a switch on is a separate, visible change that the founder makes (see "Turning it on").
 
+**Update, 16 December 2026: the banner's switch is on in the repository.** The founder asked for it in chat that
+day ("add the banner on islam.museum main landing page for the school as requested and discussed before. toggle
+it to show and mark the school as ready."). `SCHOOL_IS_LIVE` is `true` in `Landing.astro`; `SCHOOL_LINKS_ARE_LIVE`
+stays `false`, because it rewrites every page. Risk rating of that change: seven landing pages change at the
+museum's next deploy, and no other page. Nothing is live until the founder deploys the museum.
+
+- **The banner's words changed in the same pull request, in all seven languages,** because they still said the
+  school had one course. The lede now names the five subjects and no grade. The note says there are courses for
+  Grades 6 to 12 so far, in English, written by AI and checked by no teacher or scholar. The last clause is new:
+  the school's own pages say it, and an invitation on the museum should say it too. When Grades 1 to 5 are
+  released, the note's grade range needs one more seven-page change.
+- **What the banner leads to.** A release build from `main` at `e8cbdedbc22` on 16 December 2026 lists 34 courses
+  on the school's home page: five for each of Grades 6, 7, 8, 9, 11 and 12 and four for Grade 10 (Arabic 10 was
+  not released yet). The live host showed one course that day, from the first deploy. **The school must be
+  deployed before the museum,** or the banner promises more than the address shows.
+- **Step 2 below was not done.** No native speaker has read the six translations; the new sentences are the AI's
+  too.
+- **Checked:** `scripts/school-front.test.ts` (11) and `scripts/university-front.test.ts` (9) pass. **Not
+  checked:** `npm run validate`, the full `npm test` and `npm run build` for the museum (this checkout has no
+  `content/` and only two folders of `data/`), and the banner inside a real museum landing page.
+
 ## Files and intent
 
 | File | Change | Why |
@@ -73,6 +94,8 @@ Not checked here (the checkout has no `data/` or `content/`, so the museum canno
    (`school/docs/cloudflare-runbook.md`).
 2. Have a native speaker read the `school:` block and `nav.school` in the six translated dictionaries.
 3. In `site/src/components/Landing.astro` set `SCHOOL_IS_LIVE = true`. Seven pages change. Publish as usual.
+   **Done in the repository on 16 December 2026** at the founder's instruction (see the update at the top); the
+   publish is still the founder's.
 4. When a full-site publish is planned anyway, set `SCHOOL_LINKS_ARE_LIVE = true` in
    `site/src/layouts/BaseLayout.astro`. Every page changes.
 

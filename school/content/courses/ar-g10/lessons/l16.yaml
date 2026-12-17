@@ -1,0 +1,144 @@
+id: ar-g10.u4.l16
+unit: ar-g10.u4
+number: 16
+slug: find-the-job-of-a-word
+title: The role behind the ending
+question: "How do I find the job of a word?"
+outcome:
+  id: ar-g10.u4.o16
+  can: "diagnose the grammatical role of each noun in a short sentence"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g10/review-log.json" }
+terms:
+  - { id: job, term: grammatical role, plain: "the part a noun plays, such as subject or object" }
+  - { id: form, term: case, plain: "nominative, accusative or genitive, shown here by the ending" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Three cards to check
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Three cards lie on the made-up exhibit table. One says the lamp is old, one that the visitor read the label, and one that somebody saw a visitor in the hall. A guide must say what role each noun has.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should the guide ask first about a sentence?"
+        options:
+          - { id: action, text: "Is there a verb, and if so what are its subject and object?", correct: true, feedback: "Yes. The roles come from the sentence, and the ending confirms them." }
+          - { id: first, text: "Which word comes first, since the first word is the subject?", feedback: "The order alone does not decide. In the visitor card the verb comes first." }
+          - { id: long, text: "Which word comes first, since the first word is always the subject?", feedback: "Order alone does not fix the role. Look at the ending and the sentence." }
+        unsure: "Think about what helped you tell the visitor from the label."
+        hint: "Ask what the sentence is about before you look at endings."
+
+  - id: read
+    title: A way to diagnose
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: job
+      - type: gloss
+        term: form
+      - type: words
+        title: Words for this lesson
+        entries: [s14, s15, s19, s27, s28]
+      - type: text
+        text: |
+          To find a noun's *role*, work in order. First, is there a verb? If there is none, the sentence has a subject and a predicate: the subject and a single noun or adjective predicate are nominative, but a predicate made with a preposition keeps its noun genitive, as in {w:s28}
+
+          If there is a verb, find its grammatical subject: it is nominative, even when the verb is passive, as in {w:s27} Then find the object: it is accusative. A noun after fī or ʿalā, or second in a construct, is genitive.
+
+          Only then look at the ending. It should match the role. If it does not, check your answer.
+      - type: text
+        text: |
+          Nouns that are neither subject nor object have a case too. In the card about the visitor in the hall, al-qāʿati is genitive because it follows fī, however the English words it.
+      - type: example
+        title: A worked example
+        setup: "Diagnose {w:s15}"
+        moves:
+          - { label: Verb, text: "Qaraʾa, read: there is an action." }
+          - { label: Subject, text: "al-zāʾiru, nominative, ending in -u." }
+          - { label: Object, text: "al-biṭāqata, accusative, ending in -a." }
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar of 1911 treats the case endings in lessons 6 and 7 and has a lesson on the use of the cases. This course restates the point in its own words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the roles
+    minutes: 5
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: "Give each word its role in its own sentence."
+        categories:
+          - { id: subj, label: "Subject of a sentence with no verb" }
+          - { id: pred, label: "Predicate" }
+          - { id: doer, label: "Subject of a verb" }
+          - { id: obj, label: "Object" }
+        items:
+          - { id: i1, text: "al-miṣbāḥu (in: the lamp is old)", category: subj, feedback: "The card is about the lamp." }
+          - { id: i2, text: "qadīmun (in: the lamp is old)", category: pred, feedback: "It is what is said about the lamp." }
+          - { id: i3, text: "al-zāʾiru (in: the visitor read the label)", category: doer, feedback: "It is the subject of read." }
+          - { id: i4, text: "al-biṭāqata (in: the visitor read the label)", category: obj, feedback: "The label is read." }
+          - { id: i5, text: "zāʾiran (in: I saw a visitor)", category: obj, feedback: "It is the object of saw." }
+          - { id: i6, text: "al-risālatu (in: the letter was written)", category: doer, feedback: "The subject of a passive verb is nominative." }
+        hint: "For each, ask first whether its sentence has a verb."
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put the diagnosis in order, using the method in the lesson."
+        items:
+          - { id: a, text: "Look for a verb." }
+          - { id: b, text: "Find its grammatical subject." }
+          - { id: c, text: "Find its object." }
+          - { id: d, text: "Check that each ending matches." }
+        orders:
+          - [a, b, c, d]
+        why: "The lesson's order: verb first, then subject, then object, then the check."
+        hint: "Which step does the lesson leave until last?"
+
+  - id: repair
+    title: Endings confirm, they do not start
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to read the last vowel first and guess. An ending can match more than one role: -u may be the subject of a sentence without a verb, or the subject of a verb.
+
+          So work from the sentence to the ending. If subject and object seem swapped, ask again which the verb is about.
+
+  - id: elsewhere
+    title: A sentence you have not diagnosed
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          The guide meets a longer card: {w:s16} It means that the worker put the lamp on the table.
+      - type: choice
+        id: lamp
+        evidence: independent
+        prompt: "What role does al-miṣbāḥa have in this card?"
+        options:
+          - { id: obj, text: "It is the object: it is what gets put.", correct: true, feedback: "Yes. The lamp receives the putting, and ends in -a." }
+          - { id: doer, text: "It is the subject: it is the thing on the table.", feedback: "Being on the table is the result. The worker is the subject." }
+          - { id: place, text: "It is the place: it shows where something goes.", feedback: "The place is al-ṭāwilati, genitive after ʿalā. The lamp is what is moved." }
+        unsure: "Find the verb first, then its subject and object."
+        hint: "Ask: what did the worker put?"
+        retry:
+          prompt: "Now read {w:s13} What role does al-mudīru have?"
+          options:
+            - { id: doer, text: "It is the subject of the writing.", correct: true, feedback: "Yes. The director is the subject, so the noun ends in -u." }
+            - { id: obj, text: "It is the object that gets read.", feedback: "What is read is the thing written, mā. The director wrote it." }
+            - { id: after, text: "It is genitive, after a word like fī.", feedback: "No such word stands before it, and it does not end in -i." }
+
+recall:
+  - { id: ar-g10.u4.l16.r1, q: "What do you ask first when you find the role of a noun?", a: "Whether there is a verb, and if so what are its subject and object." }
+  - { id: ar-g10.u4.l16.r2, q: "What case are a subject and a single noun or adjective predicate in a sentence with no verb?", a: "Nominative." }
+paper:
+  title: A diagnosis sheet
+  text: "Choose the three cards of this lesson. For each, write the verb or no verb, then each noun with its role, case and last vowel, and check that they agree. Then copy one card in Arabic script from its word entry, if you can."
