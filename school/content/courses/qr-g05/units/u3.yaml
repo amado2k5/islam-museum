@@ -11,13 +11,14 @@ repair: "Restate only the verses. A teacher can tell you more."
 summary_points:
   - "Verses 1 and 2 swear by the morning hours and the still night."
   - "Verse 3 tells Prophet Muhammad that his Lord has not forsaken or hated him."
-  - "Verses 4 and 5 promise him that later is better, and that he will be content."
+  - "Verses 4 and 5 promise him that later is better. Ibn Kathir reads this as the life to come."
+  - "His Lord will give to him, so that he is content."
   - "To retell the verses, keep their order and add nothing."
 key_visual: qr-g05-u3-five-verses
 handout:
   title: My morning and night page
   task: |
-    Fold a page into five boxes, one for each verse. Draw a small sign in each box, with no words. Write the verse number under each box.
+    Fold a page into five boxes, one for each verse. Draw the morning and the night in two boxes. Write a few words in the other three. Do not draw Allah or any person.
   needs: Paper and a pencil.
 investigation:
   id: qr-g05.u3.inv
@@ -35,9 +36,9 @@ investigation:
         - type: choice
           id: draw-morning
           evidence: guided
-          prompt: "Which drawing fits verse 1 and adds no story?"
+          prompt: "Which drawing fits verse 1 and adds no story? Then draw it, with no words."
           options:
-            - { id: sun, text: "A rising light over a field, with no people or words.", correct: true, feedback: "Yes. It shows the morning." }
+            - { id: sun, text: "A bright sun in the sky, with no people or words.", correct: true, feedback: "Yes. It is your own picture of morning light." }
             - { id: trip, text: "A traveller starting a long trip.", feedback: "That adds a story that is not in the verse." }
             - { id: night, text: "A moon over hills.", feedback: "That is the night, which verse 2 names." }
           unsure: "Which time does verse 1 name?"
@@ -70,7 +71,7 @@ investigation:
           evidence: independent
           prompt: "Which line goes under your two drawings?"
           options:
-            - { id: right, text: "Then: your Lord has not forsaken you or hated you.", correct: true, feedback: "Yes. It follows the two times in the surah." }
+            - { id: right, text: "To Prophet Muhammad: your Lord has not forsaken you or hated you.", correct: true, feedback: "Yes. It follows the two times in the surah." }
             - { id: story, text: "Then a traveller reached home.", feedback: "No traveller is in these verses." }
             - { id: end, text: "Then the surah ends.", feedback: "More verses follow." }
           unsure: "Read verse 3 again."
@@ -78,7 +79,7 @@ investigation:
           retry:
             prompt: "Which line fits under the drawings with nothing added?"
             options:
-              - { id: keep, text: "His Lord has not left Prophet Muhammad.", correct: true, feedback: "Yes. It keeps to verse 3." }
+              - { id: keep, text: "His Lord has not forsaken or hated Prophet Muhammad.", correct: true, feedback: "Yes. It keeps to verse 3." }
               - { id: rain, text: "It rained all night.", feedback: "No rain is named." }
               - { id: gone, text: "Everyone went away.", feedback: "No one is said to go away." }
   product: "A morning drawing and a night drawing with no writing, and one line under them."
@@ -134,13 +135,13 @@ checks:
         kind: apply
         rationale: "Retelling in order, lesson 12."
         type: order
-        prompt: "Put these in the order of al-Duha."
+        prompt: "Put three of the ideas in the order of al-Duha."
         items:
           - { id: m, text: "Morning." }
-          - { id: c, text: "Not forsaken." }
-          - { id: g, text: "A gift that brings content." }
+          - { id: c, text: "Not forsaken or hated." }
+          - { id: g, text: "Your Lord will give, and you will be content." }
         orders: [[m, c, g]]
-        why: "Morning is verse 1, not forsaken is verse 3, and the gift is verse 5."
+        why: "Morning is verse 1, care is verse 3, and the gift is verse 5."
         hint: "Which idea is in the first verse?"
       - id: qr-g05.u3.ca.5
         goal: transfer
@@ -190,7 +191,7 @@ checks:
         type: choice
         prompt: "With the verse shown, what is better?"
         options:
-          - { id: later, text: "The later part.", correct: true, feedback: "Yes. It is better than the former." }
+          - { id: later, text: "The later part.", correct: true, feedback: "Yes. Ibn Kathir reads it as the life to come." }
           - { id: former, text: "The former part.", feedback: "The verse says the other one is better." }
           - { id: same, text: "Both are the same.", feedback: "The verse compares them." }
         unsure: "Find the words better than."
@@ -215,12 +216,12 @@ checks:
         kind: apply
         rationale: "A new setting for adding a story."
         type: choice
-        prompt: "A class poster shows verse 3 with a picture of a lost child in a forest. What fits better?"
+        prompt: "A class poster shows verse 3 beside a long tale about a kite. What fits better?"
         options:
-          - { id: words, text: "Use only the verse's two points, and no story picture.", correct: true, feedback: "Yes. The verse names no child in a forest." }
-          - { id: bigger, text: "Add a wolf to the picture.", feedback: "That adds even more to the verse." }
-          - { id: date, text: "Write a date for the story.", feedback: "No date or story is given." }
+          - { id: words, text: "Show both points of the verse, to Prophet Muhammad, with no tale.", correct: true, feedback: "Yes. The verse tells no tale about a kite." }
+          - { id: bigger, text: "Keep the tale but make it shorter.", feedback: "A short added tale is still not in the verse." }
+          - { id: date, text: "Keep only the first point and drop the tale.", feedback: "The verse has a second point too." }
         unsure: "Ask what the verse actually says."
-        hint: "Does the verse name a forest?"
+        hint: "Does the verse name a kite?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

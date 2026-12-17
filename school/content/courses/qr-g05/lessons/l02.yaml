@@ -9,7 +9,7 @@ outcome:
   can: say that a stop gives time to breathe and to think about the meaning
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: stop, term: stop, plain: "a short rest in reading, before going on" }
   - { id: meaning, term: meaning, plain: "what the words are saying" }
@@ -62,7 +62,7 @@ steps:
         ref: "q:94:5-8"
         teach_heading: The second half
         teach: |
-          Verses 5 and 6 say that ease comes with hardship. Verse 7 asks him to keep working hard. Verse 8 asks him to turn to his Lord.
+          Verses 5 and 6 say that ease comes with hardship. Verse 7 asks him to keep working hard when a task is done. Verse 8 asks him to turn to his Lord with hope. Toil means work hard.
       - type: figure
         asset: qr-g05-u1-stop-breath
       - type: more
@@ -100,7 +100,7 @@ steps:
           No sound rule is taught in this unit. A teacher or reciter checks how you sound.
       - type: text
         text: |
-          A rest is short. You breathe, you think, and you carry on.
+          You may always stop when you need breath. A rest is short. You breathe, you think, and you carry on.
           Listen to a reciter and notice the quiet moments between verses.
 
   - id: use

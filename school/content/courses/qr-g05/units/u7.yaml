@@ -14,7 +14,7 @@ likely_error: Matching by one word only.
 repair: Match by meaning and check the verse.
 summary_points:
 - Both surahs remember gifts, though the gifts differ.
-- Al-Duha speaks much of care and thanks. Al-Sharh asks for effort.
+- Al-Duha speaks much of care and thanks. Al-Sharh asks for effort and turning to the Lord.
 - The words your Lord return in 93:3, 93:5, 93:11 and 94:8.
 - A theme is a big idea, so check the meaning and not only a word.
 key_visual: qr-g05-u7-circles
@@ -27,7 +27,7 @@ investigation:
   id: qr-g05.u7.inv
   title: Draw two circles that overlap
   minutes: 20
-  brief: Sort ideas from both surahs into two overlapping circles. Then check each one against its verse.
+  brief: Sort ideas from both surahs into two overlapping circles. The circles make three places. You may say or point to answers.
   steps:
   - id: gifts
     title: Find the gifts
@@ -46,6 +46,8 @@ investigation:
         label: Al-Duha only
       - id: both
         label: Both surahs
+      - id: sharh
+        label: Al-Sharh only
       items:
       - id: i1
         text: Shelter for an orphan.
@@ -59,7 +61,11 @@ investigation:
         text: Being given enough.
         category: duha
         feedback: This is 93:8.
-      hint: Ask whether al-Sharh also says it.
+      - id: i4
+        text: A name is raised.
+        category: sharh
+        feedback: This is 94:4.
+      hint: Ask whether the other surah also says it.
       id: gift-circles
       evidence: guided
   - id: lord
@@ -217,7 +223,7 @@ checks:
       kind: apply
       rationale: Applying lesson 28 on themes.
       type: choice
-      prompt: A verse tells of care for an orphan. Which other verse shares that theme?
+      prompt: 93:9 asks not to treat an orphan harshly. Which other verse remembers care for an orphan?
       options:
       - id: six
         text: 93:6, shelter given to an orphan.
@@ -361,7 +367,4 @@ checks:
       unsure: What is each poster for?
       hint: Compare the aims.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

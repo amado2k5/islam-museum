@@ -17,7 +17,7 @@ key_visual: qr-g05-u4-care-three
 handout:
   title: My three reason cards
   task: |
-    Make three small cards. On each write one caring action for a made-up story, and one reason it fits verse 9, 10 or 11.
+    Make three small cards. On each write one caring action for a made-up story, and one reason it fits verse 6, 9 or 10.
   needs: Paper and a pencil.
 investigation:
   id: qr-g05.u4.inv
@@ -35,13 +35,15 @@ investigation:
         - type: choice
           id: card-one
           evidence: guided
-          prompt: "Card 1: a child is new and has no seat. Which action fits care for the vulnerable?"
+          prompt: "Card 1: a child is new and has no seat. Which action fits the shelter of verse 6?"
           options:
             - { id: seat, text: "Make room and say hello.", correct: true, feedback: "Yes. It is gentle." }
             - { id: stare, text: "Stare and whisper.", feedback: "That can hurt." }
             - { id: wait, text: "Wait for someone else to notice.", feedback: "A small kind act helps now." }
           unsure: "Which action helps the child feel welcome?"
           hint: "Think about what shelter gives."
+        - type: text
+          text: Now write card 1. Put your kind action on it. Add one reason that points to verse 6.
     - id: orphan
       title: Card 2, the orphan
       minutes: 7
@@ -49,6 +51,8 @@ investigation:
         - type: source
           ref: "q:93:9"
           teach: The orphan is not to be treated harshly.
+        - type: text
+          text: If thinking about losing a parent feels hard, you can skip this card or talk with a grown-up you trust.
         - type: teachback
           id: reason
           prompt: "Write one card: a kind action for a made-up orphan in a story, and a reason."
@@ -81,6 +85,8 @@ investigation:
               - { id: show, text: "Show one step in a calm voice.", correct: true, feedback: "Yes. It is gentle." }
               - { id: no, text: "Say: not you.", feedback: "That shuts the child out." }
               - { id: walk, text: "Walk off.", feedback: "That leaves the child alone." }
+        - type: text
+          text: Now write card 3. Put your kind reply on it. Add one reason that points to verse 10.
   product: "Three reason cards on paper."
   self_check:
     - "Each card shows one kind action."
@@ -122,13 +128,13 @@ checks:
         show: "q:93:10"
         rationale: "Reading verse 10, lesson 15."
         type: choice
-        prompt: "With the verse shown, what is not to be done?"
+        prompt: "With the verse shown, which sentence says what it teaches?"
         options:
-          - { id: drive, text: "Drive the one who asks away.", correct: true, feedback: "Yes." }
-          - { id: answer, text: "Answer the one who asks.", feedback: "Answering is welcome. The verse speaks against driving away." }
-          - { id: listen, text: "Listen to the one who asks.", feedback: "Listening is welcome." }
-        unsure: "Find the words not away."
-        hint: "Read what comes after the word beggar."
+          - { id: drive, text: "Do not drive the one who asks away.", correct: true, feedback: "Yes. Do not drive that person away." }
+          - { id: answer, text: "Drive the one who asks away.", feedback: "Look for the word not in the English." }
+          - { id: listen, text: "Answer only the people you like.", feedback: "The verse names no such limit." }
+        unsure: "Does the verse say to do it, or not to?"
+        hint: "Check each sentence against the word not in the English."
       - id: qr-g05.u4.ca.4
         goal: qr-g05.u4.o16
         kind: apply
@@ -187,13 +193,13 @@ checks:
         show: "q:93:10"
         rationale: "Who counts as one who asks, lesson 15."
         type: sort
-        prompt: "With the verse shown, is each action fitting?"
+        prompt: "With the verse shown, sort these replies to a classmate."
         categories:
           - { id: fits, label: "Fits the verse" }
           - { id: not, label: "Does not fit" }
         items:
-          - { id: a, text: "Answer a learner's question calmly.", category: fits, feedback: "Asking to learn counts, as commentators say." }
-          - { id: b, text: "Tell a person who asks to go away.", category: not, feedback: "That drives them away." }
+          - { id: a, text: "Answer a classmate's question calmly.", category: fits, feedback: "Asking to learn counts, as commentators say." }
+          - { id: b, text: "Tell a classmate with a question to go away.", category: not, feedback: "That drives them away." }
           - { id: c, text: "Say kindly when you can help.", category: fits, feedback: "This does not drive them away." }
         hint: "Ask: does this push the person away?"
       - id: qr-g05.u4.cb.4
@@ -203,7 +209,7 @@ checks:
         type: choice
         prompt: "A pupil is pleased with a new plant. Which words are thankful, not boasting?"
         options:
-          - { id: thanks, text: "I am grateful this plant grew.", correct: true, feedback: "Yes." }
+          - { id: thanks, text: "I thank Allah that this plant grew.", correct: true, feedback: "Yes." }
           - { id: boast, text: "My plant is better than all of yours.", feedback: "This compares to win." }
           - { id: scorn, text: "Your plants are silly.", feedback: "This mocks others." }
         unsure: "Who does each sentence praise?"
@@ -221,4 +227,4 @@ checks:
         unsure: "Think about what a reader can do with them."
         hint: "Ask who might learn from these verses now."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

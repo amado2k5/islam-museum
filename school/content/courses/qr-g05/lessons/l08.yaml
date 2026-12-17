@@ -9,7 +9,7 @@ outcome:
   can: recognise the sli sign and say that going on is better
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: sli-sign, term: sli sign, plain: "a pause sign that allows a stop, but going on is better" }
   - { id: preferred, term: preferred, plain: "chosen as the better one" }
@@ -57,6 +57,8 @@ steps:
           - { words: [3], label: "A sli sign comes just after this word." }
         teach: |
           Musa's mother tells his sister to follow him. She watches him from far away, and the others do not notice.
+
+          Copy the tiny sign above word 3. It is the sli sign.
       - type: figure
         asset: qr-g05-u2-go-better
       - type: more
@@ -70,7 +72,7 @@ steps:
       - type: text
         text: |
           In this verse, a mother asks her daughter to follow the baby. The sister watches from a distance.
-          The story carries on after the sign, so going on keeps it flowing.
+          Both parts tell one account. Here the sign prefers going on. Other stories may have other signs.
 
   - id: try
     title: Three signs
@@ -101,8 +103,8 @@ steps:
           There are other signs too. If a mark is new to you, ask. No sound rule is taught here. A teacher or reciter checks how you sound.
       - type: text
         text: |
-          Think of the river walk. A bench is there, and you may sit. Yet it is better to keep going.
-          The sli sign asks a reader for the same choice. Keep reading, and let the verse flow.
+          Think of the river walk. There is a place where you could rest. Yet it is better to keep going.
+          The sli sign asks a reader for the same choice. Keep reading if you can. If you need breath, stop.
 
   - id: use
     title: Somewhere new
@@ -111,7 +113,7 @@ steps:
       - type: choice
         id: sli-choose
         evidence: independent
-        prompt: A reader can easily reach the end of the line past a sli sign. What is best?
+        prompt: A reader has plenty of breath to read on past a sli sign. What is best?
         options:
           - { id: on, text: "Go on, because going on is preferred.", correct: true, feedback: "Yes. The reader has breath, and the sign prefers going on." }
           - { id: stop, text: "Stop, because every sign means stop.", feedback: "Signs have different meanings." }

@@ -14,7 +14,7 @@ repair: The verse speaks of ease with hardship. It gives no date. A grown-up you
 summary_points:
 - Verses 5 and 6 share the ideas of with, hardship and ease.
 - Commentators explain that the repeat confirms the idea.
-- Verses 7 and 8 speak of effort after a task and turning to the Lord.
+- Verses 7 and 8 speak to Prophet Muhammad about effort after a task and turning to his Lord.
 - Verse 185 of surah 2 also speaks of ease and hardship, in a different setting.
 key_visual: qr-g05-u6-overview
 handout:
@@ -32,7 +32,7 @@ investigation:
     minutes: 8
     blocks:
     - type: story
-      text: Verses 5 and 6 of al-Sharh say that with hardship comes ease, twice. Take a sheet of paper and make two rows.
+      text: Verses 5 and 6 of al-Sharh say that with hardship comes ease, twice. Take a sheet of paper and make two rows. As you sort, write each shared word on both rows.
     - type: sort
       id: m
       evidence: guided
@@ -65,7 +65,7 @@ investigation:
     minutes: 7
     blocks:
     - type: text
-      text: Under the two rows, write one reason a repeat can help. Commentators say it makes the idea firm.
+      text: Under the two rows, write one reason a repeat can help. Commentators say it makes the idea firm. Then write the words no date given.
     - type: choice
       id: r
       evidence: guided
@@ -90,7 +90,7 @@ investigation:
     - type: choice
       id: t
       evidence: independent
-      prompt: On the back, you write what to do after a task. Which fits verses 7 and 8?
+      prompt: Choose a line about verses 7 and 8, then copy it on the back. Which fits? It is not a rule for your day.
       options:
       - id: next
         text: Put effort into a next good thing and turn to my Lord.
@@ -320,9 +320,9 @@ checks:
       prompt: A card says, "With hardship comes ease, so your hard day will end at lunch." What should change?
       options:
       - id: cut
-        text: Cut "end at lunch", because the verses give no time.
+        text: Cut all of "so your hard day will end at lunch".
         correct: true
-        feedback: Yes. The first part can stay.
+        feedback: Yes. The verses give no end time for your day.
       - id: keep
         text: Keep all of it.
         feedback: '"At lunch" is a promise the verses do not make.'
@@ -332,7 +332,4 @@ checks:
       unsure: Which part is in the verses?
       hint: Find the part that names a time.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: restate verse 4 of al-Sharh, saying what was raised and whose it was
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: fame, term: fame, plain: "being known and spoken of by many people" }
   - { id: exalt, term: exalt, plain: "to raise up with honour" }
@@ -45,7 +45,7 @@ steps:
       - type: source
         ref: "q:94:4"
         teach: |
-          This verse also speaks to Prophet Muhammad. Allah says that He raised high his fame. Pickthall writes "exalted thy fame". The question mark shows that the question started in verse 1 reaches this line.
+          This verse also speaks to Prophet Muhammad. Allah says that He raised high his fame. Pickthall writes "exalted thy fame". Pickthall puts a question mark here, as he reads verses 1 to 4 as linked.
       - type: gloss
         term: exalt
       - type: gloss

@@ -9,7 +9,7 @@ outcome:
   can: say what verse 93:11 asks to be told of and give one gift to be thankful for
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: bounty, term: bounty, plain: "a generous gift or kindness" }
   - { id: discourse, term: discourse, plain: "talk" }
@@ -90,7 +90,7 @@ steps:
         items:
           - { id: a, text: "I am thankful to Allah for clean water.", category: thanks, feedback: "It points to the gift and gives thanks." }
           - { id: b, text: "My drawing is the best, so yours is poor.", category: boast, feedback: "It lifts one person by putting another down." }
-          - { id: c, text: "What a kind gift this shade is on a hot day.", category: thanks, feedback: "It notices a good thing." }
+          - { id: c, text: "Thank You, Allah, for this shade on a hot day.", category: thanks, feedback: "It gives thanks to the giver." }
           - { id: d, text: "Only I deserve good things.", category: boast, feedback: "This points to me, not to the giver." }
         hint: "Ask who the sentence praises."
       - type: text
@@ -122,7 +122,7 @@ steps:
         retry:
           prompt: "A poster for the garden is being made. Which line fits thankful talk?"
           options:
-            - { id: shade, text: "We are thankful for trees that give shade.", correct: true, feedback: "Yes. It names a gift with thanks." }
+            - { id: shade, text: "We thank Allah for trees that give shade.", correct: true, feedback: "Yes. It names a gift with thanks." }
             - { id: ours, text: "Our trees beat everyone else's trees.", feedback: "Comparing to win is boasting." }
             - { id: sign, text: "Keep out of our garden.", feedback: "This tells of no gift." }
       - type: selfcheck

@@ -2,14 +2,14 @@ id: qr-g05.u3.l10
 unit: qr-g05.u3
 number: 10
 slug: what-verse-3-says
-title: "Not left alone"
+title: "Two things that are not so"
 question: "What does verse 3 tell Prophet Muhammad?"
 outcome:
   id: qr-g05.u3.o10
   can: restate verse 93:3 and say who it speaks to
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: lord, term: Lord, plain: "here it means Allah, who made all things and cares for them" }
   - { id: forsaken, term: forsaken, plain: "left behind, without care" }
@@ -21,19 +21,19 @@ steps:
     blocks:
       - type: story
         text: |
-          Sami builds a model with his aunt. She goes to another room to find glue. The room is quiet for a while, and Sami keeps building.
+          One evening, Sami reads a note with two short lines. He reads the first and puts it down. His aunt asks, "Did you read both?"
       - type: figure
         asset: qr-g05-pic-lamp-window
       - type: choice
         id: predict
         evidence: predict
-        prompt: "Verses 1 and 2 swear by morning and night. What might verse 3 be about?"
+        prompt: "Verses 1 and 2 swear by morning and night. What might follow an oath?"
         options:
-          - { id: care, text: "That someone is not left alone.", correct: true, feedback: "Yes. Now read the verse to see who is meant." }
-          - { id: glue, text: "How to build things.", feedback: "The story is about a model. The verse speaks about Allah and His care." }
-          - { id: weather, text: "Tomorrow's weather.", feedback: "The verses before name times, but verse 3 is not a weather report." }
+          - { id: care, text: "Something important that Allah wants known.", correct: true, feedback: "Yes. Now read the verse to see what it is." }
+          - { id: glue, text: "A list of things to buy.", feedback: "An oath leads to something serious, not a list." }
+          - { id: weather, text: "Nothing more at all.", feedback: "An oath leads on to something. Read the next verse." }
         unsure: "Make any guess. Then read and check."
-        hint: "Think about how quiet times can feel."
+        hint: "Think about why someone stresses their words."
   - id: read
     title: Read verse 3
     minutes: 4
@@ -42,6 +42,8 @@ steps:
         ref: "q:93:3"
         marks:
           - { words: [3], label: "The word for your Lord." }
+        teach: |
+          The letter A is added by this course. It is not part of the Qur'an.
       - type: source
         ref: "q:93:3"
         teach_heading: What this verse says
@@ -60,6 +62,7 @@ steps:
         text: |
           A *verse* can be short and still say a lot. This one has two parts. First, his Lord has not left him. Second, his Lord does not hate him.
           Both parts speak of care. Keep both when you restate it.
+          Anyone can feel lonely sometimes. You can tell a grown-up you trust.
       - type: more
         title: What scholars explain
         text: "Ibn Kathir reads this verse as spoken to Prophet Muhammad. It tells him that Allah has not left him."

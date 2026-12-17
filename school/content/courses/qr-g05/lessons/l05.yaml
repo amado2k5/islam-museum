@@ -9,7 +9,7 @@ outcome:
   can: find a pause sign in a verse and say it guides a stop
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: pause-sign, term: pause sign, plain: "a small mark between words that guides a reader about stopping" }
   - { id: pause, term: pause, plain: "a short stop before reading on" }
@@ -58,7 +58,7 @@ steps:
         marks:
           - { words: [6], label: "A pause sign stands just after this word." }
         teach: |
-          This verse says to walk in a modest way and lower your voice. It says the harshest of voices is the donkey's.
+          This verse says to walk in a modest way and lower your voice. It says the harshest of voices is the donkey's. "Ass" is an old word for donkey, not a name for people. The letter A and small numbers are added by this course. They are not Qur'an text, so do not read them aloud.
       - type: figure
         asset: qr-g05-u2-sign-spot
       - type: more
@@ -117,7 +117,7 @@ steps:
         unsure: "Who or what can tell you the meaning for sure?"
         hint: "Think about where you can check instead of guessing."
         retry:
-          prompt: "Another one. A mark stands between two words. Is it read aloud?"
+          prompt: "Another one. A pause sign stands between two words. Is it read aloud?"
           options:
             - { id: no, text: "No. It guides the reader about stopping.", correct: true, feedback: "Yes. You do not say it." }
             - { id: yes, text: "Yes. It is the longest word in the verse.", feedback: "It is a mark, not a word." }

@@ -9,7 +9,7 @@ outcome:
   can: restate verse 1 of al-Sharh and say whom it speaks to, without adding a story
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: restate, term: restate, plain: "to say the meaning again in your own words, adding nothing" }
   - { id: commentator, term: commentator, plain: "a scholar who writes to explain the Qur'an" }
@@ -45,7 +45,7 @@ steps:
       - type: source
         ref: "q:94:1"
         teach: |
-          This surah is called al-Sharh. In verse 1, Allah speaks to Prophet Muhammad. The question means that Allah did open his chest wide. Here the chest stands for the heart. Pickthall writes "bosom" and "dilate". "Bosom" means chest, and "dilate" means to open wide.
+          This surah is called al-Sharh. In verse 1, Allah speaks to Prophet Muhammad. The question means that Allah did open his chest wide. Ibn Kathir explains that Allah filled it with light and made it spacious. We use heart and a wide window as pictures. Pickthall writes "bosom" and "dilate". "Bosom" means chest, and "dilate" means to open wide.
       - type: gloss
         term: restate
       - type: gloss
@@ -115,7 +115,7 @@ steps:
         unsure: "Say the question aloud, then answer it."
         hint: "Listen for the words that begin the question."
         retry:
-          prompt: "A helper says, \"Did I not save you a seat?\" What does the helper mean?"
+          prompt: "A helper smiles and points to a saved seat. They say, \"Did I not save you a seat?\" What do they mean?"
           options:
             - { id: saved, text: "The helper did save a seat.", correct: true, feedback: "Yes. It reminds you of what was done." }
             - { id: forgot, text: "The helper cannot remember and wants to know.", feedback: "Hear the words \"did I not\". The speaker is sure." }

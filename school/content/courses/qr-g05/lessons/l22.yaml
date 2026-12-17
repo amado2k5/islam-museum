@@ -9,7 +9,7 @@ outcome:
   can: give a reason an idea is said twice, without promising when hardship will end
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: confirm, term: confirm, plain: "to make something firm and sure" }
   - { id: reason, term: reason, plain: "what explains why" }
@@ -61,7 +61,7 @@ steps:
 
           A repeat can be like a gentle hand on the shoulder. It says, "This matters. Hold on to it."
 
-          The words stay the same, so the idea stays the same. Nothing new about time is added.
+          The main words stay the same, so the idea does too. Nothing new about time is added.
 
           So the repeat gives weight, not a timetable.
       - type: figure
@@ -79,7 +79,7 @@ steps:
           If something hard is hurting you or frightening you, tell a grown-up you trust straight away. Asking for help is a good step.
       - type: more
         title: One or two?
-        text: "Ma'arif al-Qur'an points out that the Arabic word for hardship has \"the\" both times. The word for ease does not. It reads this as one hardship and two eases."
+        text: "Ma'arif al-Qur'an points out that the Arabic word for hardship has \"the\" both times. The word for ease does not. It reads this as one hardship and many kinds of ease. It is not a promise of exactly two events, or a date."
         source: "w:maarif-al-quran"
       - type: more
         title: Ibn Kathir on the repeat
@@ -124,11 +124,11 @@ steps:
         unsure: "Think of Dad and the door."
         hint: "Ask what a second saying adds, and what it cannot add."
         retry:
-          prompt: "A song says \"Come home safe\" twice. Which is the best reason?"
+          prompt: "A writer puts \"Come home safe\" at the start and end of a note on purpose. Why?"
           options:
-            - { id: firm, text: "The singer wants the wish to be noticed and remembered.", correct: true, feedback: "Yes. The repeat presses the wish." }
-            - { id: sure, text: "The singer knows the exact time of arrival.", feedback: "A repeat does not give a time." }
-            - { id: oops, text: "The singer forgot the next line.", feedback: "Maybe, but songs often repeat on purpose." }
+            - { id: firm, text: "The writer wants the wish to be noticed and remembered.", correct: true, feedback: "Yes. The repeat presses the wish." }
+            - { id: sure, text: "The writer knows the exact time you will arrive.", feedback: "A repeat does not give a time." }
+            - { id: oops, text: "The writer wants you to skip the wish.", feedback: "Saying it twice makes it harder to skip." }
 
 recall:
   - { id: qr-g05.u6.l22.r1, q: "What do commentators say the repeat in verses 5 and 6 does?", a: "It confirms the idea and makes it firm." }

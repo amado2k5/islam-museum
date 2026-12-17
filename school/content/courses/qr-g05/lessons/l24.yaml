@@ -9,11 +9,11 @@ outcome:
   can: read verse 185 of surah 2 beside al-Sharh and say what is alike and what differs
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: ramadan, term: Ramadan, plain: "a month of the Muslim year when many Muslims fast" }
   - { id: fasting, term: fasting, plain: "going without food and drink for a set time" }
-sources: ["q:2:185", "q:94:5-6"]
+sources: ["q:2:185", "q:94:5-6", "h:bukhari-1919", "h:bukhari-1954"]
 
 steps:
   - id: open
@@ -44,6 +44,14 @@ steps:
         term: ramadan
       - type: gloss
         term: fasting
+      - type: more
+        title: When the Ramadan fast starts
+        text: "In Ramadan, the fast starts at dawn."
+        source: "h:bukhari-1919"
+      - type: more
+        title: When the Ramadan fast ends
+        text: "The fast ends when the sun has set."
+        source: "h:bukhari-1954"
       - type: text
         text: |
           You have read in al-Sharh that ease goes with hardship. Now you will find ease in a longer verse of another surah.
@@ -56,17 +64,17 @@ steps:
           - { words: [31], label: "The word for ease." }
           - { words: [35], label: "The word for hardship." }
         teach: |
-          This long verse speaks of Ramadan, the month the Qur'an was revealed. It tells of fasting. A person who is sick or travelling may make up the days later. Then it says Allah wants ease for you, not hardship.
+          This long verse speaks of Ramadan, the month the Qur'an was revealed. It tells of fasting. You need not read it all alone. A person who is sick or travelling may make up the days later. Then it says Allah wants ease for you, not hardship.
       - type: text
         text: |
           Now set it beside al-Sharh. Verses 5 and 6 say that with hardship comes ease. Verse 185 says Allah wants ease for you.
 
-          They share the ideas of ease and hardship. The words are related, but their endings differ. The settings differ too: one is about fasting, travel and illness.
+          They share the ideas of ease and hardship. The words are related, but they are not written exactly the same. The settings differ too: one is about fasting, travel and illness.
 
-          This lesson gives no rule for you. Ask a grown-up you trust about your own fasting and health.
+          This lesson compares words. It is not telling you to fast. Ask a parent or carer and a religious teacher your questions. Ask a health worker about health.
       - type: text
         text: |
-          A longer verse has many parts. Read it in pieces. First, the month and the Qur'an. Next, who may make up days later. Last, the line about ease.
+          We look at one short part, about ease and hardship. The whole verse also speaks of guidance, completing the days, praising Allah and thanks.
 
           Compare only what you see. Do not add a reason that is not there.
       - type: figure

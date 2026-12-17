@@ -9,7 +9,7 @@ outcome:
   can: restate verse 93:9 and choose a kind action that fits it
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
   - { id: oppress, term: oppress, plain: "to treat someone harshly or unfairly" }
@@ -19,6 +19,9 @@ steps:
     title: Before you read
     minutes: 2
     blocks:
+      - type: text
+        text: |
+          This lesson speaks about losing a parent. If that feels hard today, you can stop, or talk with a grown-up you trust.
       - type: story
         text: |
           A new child joins a club. The others have their seats already. Bilal pulls a chair to the table and makes room.
@@ -73,10 +76,10 @@ steps:
         moves:
           - { label: Notice, text: "Laughing at her would be harsh." }
           - { label: Choose, text: "Helping to pick up the books is kind." }
-          - { label: Connect, text: "Kindness like this fits the care the verse asks for." }
+          - { label: Connect, text: "She may not be an orphan. Kindness to anyone fits the care asked for." }
       - type: safety
         title: If something is wrong
-        text: "If any child is treated harshly, or you feel unsafe, tell a grown-up you trust. You do not need to be sure first."
+        text: "If any child is treated harshly, or you feel unsafe, tell a grown-up you trust. You do not need to be sure first. If they cannot help, tell another. If someone is in danger now, call for help at once."
   - id: try
     title: Gentle or harsh
     minutes: 2
@@ -87,13 +90,13 @@ steps:
       - type: sort
         id: ways
         evidence: guided
-        prompt: "Sort these actions toward a child who has lost a parent."
+        prompt: "Sort these actions toward a made-up child who has lost a parent."
         categories:
           - { id: gentle, label: "Gentle" }
           - { id: harsh, label: "Harsh" }
         items:
           - { id: a, text: "Making room for them in a game.", category: gentle, feedback: "This welcomes them." }
-          - { id: b, text: "Taking their pencil and saying they cannot complain.", category: harsh, feedback: "This treats them unfairly." }
+          - { id: b, text: "Taking their pencil without asking.", category: harsh, feedback: "This treats them unfairly." }
           - { id: c, text: "Speaking to them in a calm voice.", category: gentle, feedback: "A calm voice shows care." }
           - { id: d, text: "Making fun of their old bag.", category: harsh, feedback: "Mocking them hurts." }
         hint: "Ask how the action would feel to the child."

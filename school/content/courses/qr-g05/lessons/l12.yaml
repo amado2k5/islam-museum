@@ -9,7 +9,7 @@ outcome:
   can: retell verses 93:1 to 93:5 in order
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: retell, term: retell, plain: "tell the meaning again, in order, in your own words" }
 sources: ["q:93:1-5", "w:tafsir-ibn-kathir-abridged"]
@@ -41,7 +41,7 @@ steps:
         ref: "q:93:1-5"
         teach_heading: The five verses
         teach: |
-          First, Allah swears by the morning and the still night. Next, He tells Prophet Muhammad that he is not forsaken or hated. Then He tells him that later is better. Last, He will give until he is content.
+          First, Allah swears by the morning and the still night. Next, He tells Prophet Muhammad that he is not forsaken or hated. Then He tells him that later is better for him. Last, He will give to him so that he is content.
         applies: |
           To *retell*, keep this order. Add no people, places or times. A teacher can tell you more about the surah.
       - type: gloss
@@ -72,7 +72,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A good retelling is short and clear. Use your own words, but keep the meaning. If a word is not in the verses, leave it out. Then check each idea against the five verses above.
+          A good retelling is short and clear. You may use other words for the same meaning. Do not add a new claim, event or person. Then check each idea against the five verses.
       - type: order
         id: order
         evidence: guided
@@ -101,9 +101,9 @@ steps:
         evidence: independent
         prompt: "Which retelling is in order and adds nothing?"
         options:
-          - { id: right, text: "Morning, night, not forsaken, later is better, a gift that brings peace.", correct: true, feedback: "Yes. All five are there in order." }
-          - { id: mixed, text: "A gift that brings peace, morning, night, later is better, not forsaken.", feedback: "The ideas are right, but the order is not." }
-          - { id: extra, text: "Morning, night, a long journey, later is better, a gift that brings peace.", feedback: "No journey is in these verses, and the care of verse 3 is missing." }
+          - { id: right, text: "To Prophet Muhammad: morning, still night, not forsaken or hated, later better, then contentment.", correct: true, feedback: "Yes. All five are there in order." }
+          - { id: mixed, text: "Contentment, morning, still night, later better, not forsaken or hated.", feedback: "The ideas are right, but the order is not." }
+          - { id: extra, text: "Morning, still night, a long journey, later better, contentment.", feedback: "No journey is in these verses, and the care of verse 3 is missing." }
         unsure: "Point to each idea and give it a verse number."
         hint: "Give each idea a number from 1 to 5."
         reason:
@@ -120,7 +120,7 @@ steps:
             - { id: nothing, text: "Nothing is wrong.", feedback: "Check which idea comes from verse 1." }
       - type: selfcheck
         id: strip
-        prompt: "Make a strip of five boxes on paper. Draw one small sign in each box, with no words."
+        prompt: "Make five boxes on paper. Draw morning and night in two. Write a few words in three. Do not draw Allah or any person."
         criteria:
           - "There are five boxes in order."
           - "The first two show morning and night."

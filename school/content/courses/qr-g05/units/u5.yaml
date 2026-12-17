@@ -61,16 +61,16 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: 'Now make a pair: a bag on a back, and the bag on the ground. This stands for verses 2 and 3, read together. Write one sentence on the back.'
+      text: 'Now make a pair: a full sack on a stool, and the sack set down. These are only signs for verses 2 and 3. Draw no people. Write one sentence on each back.'
     - type: order
       id: o
       evidence: guided
       prompt: Put the card steps in order.
       items:
       - id: a
-        text: Draw a bag on a back.
+        text: Draw a full sack on a stool.
       - id: b
-        text: Draw the bag set down.
+        text: Draw the sack set down.
       - id: c
         text: Write what verses 2 and 3 say in your own words.
       orders:
@@ -241,7 +241,7 @@ checks:
         feedback: Yes. Allah speaks to him.
       - id: crowd
         text: A crowd at a market.
-        feedback: The verse uses "thy" for one person, Prophet Muhammad.
+        feedback: Thy is old English for your. The commentaries say it means Prophet Muhammad.
       - id: child
         text: Every child who reads it, alone.
         feedback: Readers learn from it, but the verse speaks to Prophet Muhammad.
@@ -259,8 +259,8 @@ checks:
         correct: true
         feedback: Yes. The verses say it weighed on the back.
       - id: gift
-        text: A small present.
-        feedback: A present does not weigh down a back like this.
+        text: A kind greeting.
+        feedback: A greeting does not weigh on a back. Read verse 3.
       - id: road
         text: A long road.
         feedback: A road is not something you carry on your back.
@@ -331,7 +331,4 @@ checks:
       unsure: Which keeps the word with?
       hint: Watch for words that the verses do not use.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

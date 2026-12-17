@@ -9,7 +9,7 @@ outcome:
   can: restate verses 7 and 8 of al-Sharh and name a next step that fits them
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: toil, term: toil, plain: "to keep working with effort" }
   - { id: strive, term: strive, plain: "to try hard" }
@@ -30,7 +30,7 @@ steps:
         evidence: predict
         prompt: Verses 7 and 8 speak of what comes when work is done. What might they say?
         options:
-          - { id: next, text: "Put effort into the next good thing, and turn to Allah.", correct: true, feedback: "Read on and check." }
+          - { id: next, text: "Put effort into worship, and turn to Allah.", correct: true, feedback: "Read on and check." }
           - { id: idle, text: "Stop trying at anything for ever.", feedback: "Think about the word effort. Then read the verses." }
           - { id: boast, text: "Tell everyone how well you did.", feedback: "Read the verses and see where they point." }
         unsure: "When one good task ends, what else could be good?"
@@ -43,7 +43,7 @@ steps:
       - type: source
         ref: "q:94:7-8"
         teach: |
-          These verses speak to Prophet Muhammad. When he is free from a task, he is to keep working hard. And he is to turn to his Lord, trying to please Him.
+          These verses speak to Prophet Muhammad. When he is free from a task, he is to keep working hard. Both commentaries here explain this as worship. And he is to turn to his Lord, trying to please Him.
       - type: gloss
         term: toil
       - type: gloss
@@ -52,14 +52,14 @@ steps:
         text: |
           Commentators explain the work in verse 7 in different ways. Ibn Kathir says that after worldly work, one stands up to worship. Ma'arif al-Qur'an speaks of turning to worship after the work of teaching people.
 
-          Many readers also take these verses as a help for themselves. When one good task is done, give effort to the next good thing, such as worship. Rest is also a normal part of a day.
+          Many readers also take these verses as a help for themselves. Rest is also a normal part of a day.
       - type: text
         text: |
           Notice the order. Verse 7 speaks of effort. Verse 8 speaks of turning to the Lord. The two go together, so the effort has a good aim.
 
-          A next step need not be big. You might water a plant, help to clear a table, or read a page.
+          One example of our own, not a rule: after one job, you might water a plant or clear a table.
 
-          These are only examples. They are not new rules.
+          This is not part of the verses, and it is not a timetable for you.
 
           The choice of a next step is yours and your family's.
       - type: figure
@@ -68,12 +68,12 @@ steps:
         title: A worked example
         setup: "You restate verses 7 and 8."
         moves:
-          - { label: Verse 7, text: "When free from one task, keep putting in effort." }
+          - { label: Verse 7, text: "After other work, put effort into worship, as commentators explain." }
           - { label: Verse 8, text: "Turn to your Lord and try to please Him." }
           - { label: Care, text: "These words were spoken to Prophet Muhammad first." }
       - type: more
         title: Where the commentaries differ
-        text: "Ma'arif al-Qur'an notes that some scholars read verse 7 in another way."
+        text: "Ma'arif al-Qur'an says some scholars read verse 7 differently. It does not set out their view."
         source: "w:maarif-al-quran"
       - type: more
         title: Ibn Kathir's reading
@@ -89,7 +89,7 @@ steps:
         evidence: guided
         prompt: A pupil has finished a drawing. Which next step fits verses 7 and 8 best?
         options:
-          - { id: help, text: "Put effort into another good job, and remember Allah.", correct: true, feedback: "Yes. It keeps effort and turning to Allah together." }
+          - { id: help, text: "Give time and effort to worship, remembering Allah.", correct: true, feedback: "Yes. Commentators explain the effort as worship." }
           - { id: brag, text: "Show the drawing off to make others feel small.", feedback: "That does not turn towards pleasing Allah." }
           - { id: quit, text: "Decide that no other task is worth doing.", feedback: "Verse 7 speaks of going on with effort." }
         unsure: "Which choice has both effort and a good aim?"
@@ -122,10 +122,10 @@ steps:
             - { id: skip, text: "Verse 8 is about a sports day.", feedback: "Read verse 8 again. It speaks of the Lord." }
 
 recall:
-  - { id: qr-g05.u6.l23.r1, q: "What do verses 7 and 8 of al-Sharh ask after a task?", a: "To keep putting in effort, and to turn to the Lord and try to please Him." }
+  - { id: qr-g05.u6.l23.r1, q: "What do verses 7 and 8 of al-Sharh ask after a task?", a: "To put effort into worship, as commentators explain, and to turn to the Lord." }
   - { id: qr-g05.u6.l23.r2, q: "Do all commentators explain verse 7 the same way?", a: "No. They explain the work in different ways." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three boxes in a line. Write "task done", "next good effort" and "turn to my Lord". Join them with arrows.
+    Draw three boxes in a line. Write "task done", "effort in worship" and "turn to my Lord". Join them with arrows.

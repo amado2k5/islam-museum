@@ -9,7 +9,7 @@ outcome:
   can: restate verses 5 and 6 of al-Sharh and keep the word with
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: hardship, term: hardship, plain: "something hard to go through" }
   - { id: ease, term: ease, plain: "relief, or something that makes things easier" }
@@ -59,7 +59,7 @@ steps:
         text: |
           Think of the steep path again. The bench does not wait at the very top. It sits on the way up, beside the climb.
 
-          That is a picture to help you think, not a claim about every hard day. Some days bring a small relief. Some bring a helper.
+          That is a picture to help you think, not a claim about every hard day. The verses give no timetable. You may not notice relief straight away.
 
           When you restate, say ease and hardship in the same breath. Say "with". Do not say when.
       - type: figure
@@ -74,7 +74,7 @@ steps:
       - type: safety
         title: You do not wait alone
         text: |
-          If something is hard or makes you feel unsafe, tell a grown-up you trust straight away. You do not need to wait for it to get better by itself.
+          If something is hard or makes you feel unsafe, tell a grown-up you trust straight away. You do not need to wait for it to get better by itself. If they cannot help, tell another. If someone is in danger now, call for help at once.
       - type: more
         title: A commentator on the repeat
         text: "Ibn Kathir explains that verse 6 says it again to make it sure."
@@ -118,15 +118,15 @@ steps:
         unsure: "Look for a sentence with no date in it."
         hint: "Check each sentence against the word with."
         retry:
-          prompt: "A friend is waiting for a broken arm to heal. Which sentence fits best?"
+          prompt: "A friend is learning to tie a knot and finds it hard. Which sentence fits best?"
           options:
-            - { id: with, text: "Healing takes time, and a kind visit can bring some ease with it.", correct: true, feedback: "Yes. It names ease along the way and no date." }
-            - { id: friday, text: "Your arm will be fine by Friday.", feedback: "Nobody can promise a day from these verses." }
-            - { id: none, text: "Nothing can help until it is healed.", feedback: "The verses speak of ease with hardship, not only afterwards." }
+            - { id: with, text: "Learning takes time, and a kind helper can bring some ease with it.", correct: true, feedback: "Yes. It names ease along the way and no date." }
+            - { id: friday, text: "You will tie it easily by Friday.", feedback: "Nobody can promise a day from these verses." }
+            - { id: none, text: "Nothing can help until you can do it.", feedback: "The verses speak of ease with hardship, not only afterwards." }
 
 recall:
   - { id: qr-g05.u5.l20.r1, q: "What goes with hardship in verses 5 and 6?", a: "Ease. The verses say it twice." }
-  - { id: qr-g05.u5.l20.r2, q: "Why keep the word with?", a: "It shows ease can be there along the way, not only after everything is over." }
+  - { id: qr-g05.u5.l20.r2, q: "Why keep the word with?", a: "The verses say ease goes with hardship. They give no time for it." }
 
 paper:
   title: Without a screen

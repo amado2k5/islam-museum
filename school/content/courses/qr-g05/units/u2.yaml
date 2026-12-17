@@ -23,7 +23,7 @@ investigation:
   id: qr-g05.u2.inv
   title: Match the signs
   minutes: 15
-  brief: "Make cards for the pause signs and match each to what it says."
+  brief: "Copy the pause signs onto cards and match each to what it says."
   steps:
     - id: find
       title: Find a sign
@@ -65,19 +65,19 @@ investigation:
       blocks:
         - type: teachback
           id: cards
-          prompt: "Make a card for jim, qli and sli. On each write what it says about stopping."
+          prompt: "Make three sign cards and three meaning cards. Copy each sign from its verse: 31:19, 2:263 and 28:11."
           model: |
             The jim card says stop or go on, equally. The qli card says going on is allowed, but stopping is better. The sli card says a stop is allowed, but going on is better.
           criteria:
-            - "There are three cards."
-            - "Each card gives its own meaning."
-            - "No two cards say the same."
-  product: "Three small sign cards."
+            - "There are three sign cards and three meaning cards."
+            - "Each meaning card says something different."
+            - "Each sign card shows a shape copied from its verse."
+  product: "Three sign cards and three meaning cards."
   self_check:
     - "My jim card says either choice is equal."
     - "My qli card says stopping is better."
     - "My sli card says going on is better."
-  paper: "Cut three small cards from paper. Write one name and meaning on each. Mix them, then match them again."
+  paper: "Cut six small cards. Copy a sign onto three. Write meanings on three. Mix and match."
 checks:
   a:
     id: qr-g05.u2.ca
@@ -113,13 +113,13 @@ checks:
         show: "q:2:263"
         rationale: "Using the qli sign with the verse shown, lesson 7."
         type: choice
-        prompt: A qli sign stands after word 8 of this verse. What is best at it?
+        prompt: A pause sign stands after word 8 of this verse. What is best at it?
         options:
           - { id: stop, text: "To stop there.", correct: true, feedback: "Yes. Qli prefers the stop." }
           - { id: on, text: "To go straight on.", feedback: "Going on is allowed, but not preferred." }
           - { id: skip, text: "To leave out the rest of the verse.", feedback: "Every word is read." }
         unsure: "Which choice does qli prefer?"
-        hint: "Recall the bench on the walk."
+        hint: "Compare its shape with your sign cards."
       - id: qr-g05.u2.ca.4
         goal: qr-g05.u2.o8
         kind: apply
@@ -178,11 +178,11 @@ checks:
         show: "q:31:19"
         rationale: "Telling jim from qli with a verse shown, lesson 7."
         type: choice
-        prompt: The sign after word 6 is jim. How is a qli sign different?
+        prompt: Look at the sign after word 6. How is a qli sign different from it?
         options:
-          - { id: better, text: "Qli says stopping is better. Jim says both are equal.", correct: true, feedback: "Yes. Only qli has a favourite." }
-          - { id: same, text: "They mean the same.", feedback: "Their meanings differ." }
-          - { id: swap, text: "Qli says going on is better.", feedback: "That is sli." }
+          - { id: better, text: "This is jim, both equal. Qli prefers stopping.", correct: true, feedback: "Yes. Only qli has a favourite." }
+          - { id: same, text: "This is sli. Qli means the same as it.", feedback: "Compare the shape with your cards. Their meanings differ." }
+          - { id: swap, text: "This is jim, both equal. Qli prefers going on.", feedback: "Going on is what sli prefers." }
         unsure: "Which sign has a favourite?"
         hint: "Compare what each sign prefers."
       - id: qr-g05.u2.cb.4
@@ -210,4 +210,4 @@ checks:
         unsure: "How can you be sure?"
         hint: "Ask what can be checked."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

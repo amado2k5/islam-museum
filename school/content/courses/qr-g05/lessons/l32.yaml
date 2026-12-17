@@ -9,7 +9,7 @@ outcome:
   can: explain a repeated idea with two references and check it
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: check, term: check, plain: "to look again to make sure something is right" }
 sources: ["q:94:5-6", "q:93:6", "q:93:9"]
@@ -21,7 +21,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Rami packs his bag and then looks inside once more. He finds that one thing is missing. A second look helps. Your explanation gets one too.
+          Rami puts two ribbons in his book. He looks again before showing a friend. One ribbon is in the wrong place. A second look helps.
       - type: figure
         asset: qr-g05-pic-book-ribbons
       - type: choice
@@ -32,7 +32,7 @@ steps:
           - { id: find, text: "To find anything missing or added.", correct: true, feedback: "Yes. A second look catches both." }
           - { id: longer, text: "To make it longer.", feedback: "Longer is not the aim. Right is the aim." }
           - { id: hide, text: "To hide the references.", feedback: "References help others check, so keep them." }
-        unsure: Think of the bag.
+        unsure: Think of the ribbons.
         hint: What can a second look find?
 
   - id: read
@@ -83,7 +83,7 @@ steps:
       - type: choice
         id: card
         evidence: guided
-        prompt: "A card says: Care returns. See 93:9. What is missing?"
+        prompt: "Check only the references. A card says: Care returns. See 93:9. What is missing?"
         options:
           - { id: second, text: "A second reference.", correct: true, feedback: "Yes. Add 93:6 to show it returns." }
           - { id: idea, text: "An idea.", feedback: "The card already names care." }
@@ -93,15 +93,15 @@ steps:
       - type: sort
         id: lines
         evidence: guided
-        prompt: Which lines pass the check, and which need fixing?
+        prompt: Each line starts with one check. Does the line pass that check?
         categories:
           - { id: pass, label: Passes }
           - { id: fix, label: Needs fixing }
         items:
-          - { id: i1, text: "Ease with hardship is in 94:5 and 94:6.", category: pass, feedback: "Idea and two references." }
-          - { id: i2, text: "Ease comes by the weekend.", category: fix, feedback: "No date is given." }
-          - { id: i3, text: "I think this can help me keep trying.", category: pass, feedback: "It is marked as your own thought." }
-          - { id: i4, text: "The verses say the hard thing is small.", category: fix, feedback: "The verses do not say that." }
+          - { id: i1, text: "Two references: ease with hardship is in 94:5 and 94:6.", category: pass, feedback: "There are two references." }
+          - { id: i2, text: "Nothing added: ease comes by the weekend.", category: fix, feedback: "No date is given." }
+          - { id: i3, text: "Own thought marked: I think this can help me keep trying.", category: pass, feedback: "It is marked as your own thought." }
+          - { id: i4, text: "Nothing added: the verses say the hard thing is small.", category: fix, feedback: "The verses do not say that." }
         hint: Look for what is added.
 
   - id: transfer
@@ -113,7 +113,7 @@ steps:
         evidence: independent
         prompt: "Which explanation of care is complete and adds nothing?"
         options:
-          - { id: full, text: "Care returns in 93:6 and 93:9. One gives shelter; one forbids harshness. I think care matters.", correct: true, feedback: "Yes. Idea, two references, fair restating and a marked thought." }
+          - { id: full, text: "Care returns in 93:6 and 93:9. Allah gave Prophet Muhammad shelter as an orphan. Allah tells him not to treat an orphan harshly. I think care matters.", correct: true, feedback: "Yes. Idea, two references, fair restating and a marked thought." }
           - { id: one, text: "Care is in 93:9. It is nice.", feedback: "There is only one reference, and no restating." }
           - { id: extra, text: "Care returns in 93:6 and 93:9. The orphan was smiling.", feedback: "A smile is added. The verses do not say it." }
         unsure: Run the four checks on each.

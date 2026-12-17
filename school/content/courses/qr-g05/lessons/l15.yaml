@@ -9,9 +9,9 @@ outcome:
   can: restate verse 93:10 and choose a gentle answer
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
-  - { id: beggar, term: beggar, plain: "here it means a person who asks, for help or to learn" }
+  - { id: beggar, term: beggar, plain: "in older English, a person asking for money or food because of need" }
 sources: ["q:93:10", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
 steps:
   - id: open
@@ -23,6 +23,9 @@ steps:
           Nadia is busy tidying. Her little cousin keeps asking how to fold a paper boat. Nadia can snap at him, or she can answer gently.
       - type: figure
         asset: qr-g05-pic-open-door
+      - type: text
+        text: |
+          The door here is a sign for a welcome. It is not a rule about real doors.
       - type: choice
         id: predict
         evidence: predict
@@ -41,18 +44,21 @@ steps:
         ref: "q:93:10"
         marks:
           - { words: [2], label: "The word for one who asks." }
+      - type: text
+        text: |
+          Above is a study copy of verse 10. Below is the same verse 10 again, for reading.
       - type: source
         ref: "q:93:10"
         teach_heading: What this verse says
         teach: |
-          The verse tells Prophet Muhammad not to drive away the one who asks. The English meaning uses the word *beggar*.
+          The verse tells Prophet Muhammad not to drive away the one who asks. Pickthall's older English uses the word *beggar*. The Arabic word means someone who asks.
         applies: |
           Commentators explain who is meant in different ways. Some say a person who asks to learn. Some say a person in need. Ma'arif al-Qur'an includes both.
       - type: gloss
         term: beggar
       - type: text
         text: |
-          So a child can say: someone who asks for help or asks a question. Many Muslims take this gentleness as something to do too. Ibn Kathir reports an early scholar, Qatadah. He taught that the poor are answered with mercy and gentleness.
+          Beggar is not a name to call anyone. Say: a person who asks for help or asks a question. Many Muslims take this gentleness as something to do too. Ibn Kathir reports an early scholar, Qatadah. He taught that the poor are answered with mercy and gentleness.
       - type: text
         text: |
           The one who asks may want many things. It could be help with a job, or an answer to a question. In both cases, the verse says not to push them away.
@@ -75,7 +81,7 @@ steps:
           - { label: Answer, text: "Help, or say kindly when you can help." }
       - type: safety
         title: Stay safe
-        text: "Never go up to a stranger or give money to one on your own. If a stranger asks you for something, go to a grown-up you trust."
+        text: "Never go up to a stranger or give money to one on your own. If a stranger asks you for something, go to a grown-up you trust. Do not open the door to a stranger on your own. If anyone makes you feel unsafe, you may say no firmly and move away."
   - id: try
     title: Which answer?
     minutes: 2
@@ -107,7 +113,7 @@ steps:
           - { id: sigh, text: "Sigh loudly and say: not again.", feedback: "That can make the person feel unwelcome." }
           - { id: turn, text: "Turn your back and say nothing.", feedback: "That leaves the person shut out." }
         unsure: "Ask how each answer would feel."
-        hint: "Which answer keeps the door open?"
+        hint: "Which answer keeps the classmate welcome?"
         reason:
           prompt: "Why did you choose it?"
           options:

@@ -9,7 +9,7 @@ outcome:
   can: sort the actions in the two passages into care and effort
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: action, term: action, plain: "something a person does" }
   - { id: effort, term: effort, plain: "trying hard at something good" }
@@ -65,9 +65,9 @@ steps:
           Being gentle never means going to a stranger alone or giving money on your own. Ask a grown-up you trust to help.
       - type: text
         text: |
-          Look at how the two lists differ. A care action has another person in it. An effort action has a task in it. Some actions have both.
+          Look at how the two lists differ. A care action has another person in it. An effort action has a task in it. Some actions have both. Turning to your Lord is worship, not just a job.
 
-          Read each line slowly before you sort it. Ask who it is about and what is being asked.
+          Ibn Kathir reads verse 94:7 as turning to worship when worldly work is done. This is not a timetable for you. Rest is a normal part of a day.
       - type: example
         title: A worked example
         setup: "Yusuf sorts one action."
@@ -91,16 +91,16 @@ steps:
       - type: sort
         id: sort-actions
         evidence: guided
-        prompt: Put each action in care and thanks, or effort. Use the diagram.
+        prompt: Which passage asks for each action? Use the diagram.
         categories:
-          - { id: care, label: Care and thanks }
-          - { id: effort, label: Effort }
+          - { id: care, label: "Care and thanks, 93:9 to 11" }
+          - { id: effort, label: "Effort, 94:7 to 8" }
         items:
           - { id: i1, text: "Do not treat the orphan harshly.", category: care, feedback: "This is about how you treat a person, in 93:9." }
           - { id: i2, text: "When one task is done, keep working.", category: effort, feedback: "This is in 94:7." }
           - { id: i3, text: "Do not drive away the one who asks.", category: care, feedback: "This is in 93:10." }
-          - { id: i4, text: "Try to please your Lord.", category: effort, feedback: "This is in 94:8, and it asks for effort." }
-        hint: Ask whether the line is about a person or about working.
+          - { id: i4, text: "Try to please your Lord.", category: effort, feedback: "This is in 94:8. It is about turning to Allah." }
+        hint: Al-Duha tells of people and thanks. Al-Sharh ends with working and turning.
       - type: choice
         id: thanks
         evidence: guided
@@ -140,4 +140,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make two piles from scraps of paper. Label one Care and one Effort. Write one action from the verses on each scrap and place it.
+    Make two piles from scraps of paper. Label one Care and thanks, and one Effort. Write one action from the verses on each scrap and place it.

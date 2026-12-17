@@ -9,7 +9,7 @@ outcome:
   can: recognise the jim sign and say that stopping or going on are equally good
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: jim-sign, term: jim sign, plain: "a pause sign that lets a reader stop or go on, equally" }
   - { id: equal, term: equal, plain: "neither choice is better than the other" }
@@ -56,13 +56,16 @@ steps:
         marks:
           - { words: [6], label: "A jim sign comes just after this word." }
         teach: |
-          The verse says to walk modestly and lower your voice.
+          The verse says to walk modestly and lower your voice. "Ass" is an old word for donkey.
       - type: verse
         ref: "q:17:35"
         marks:
           - { words: [7], label: "Another jim sign comes just after this word." }
         teach: |
-          This verse says to give a full measure and weigh with a true balance. It says this is good, and better in the end.
+          This verse says to give the full amount and use a fair scale. It says this is good, and better in the end. "Meet" is an old word for right.
+      - type: text
+        text: |
+          Look above word 6 in 31:19. Copy that tiny shape on paper. It is the jim sign.
       - type: figure
         asset: qr-g05-u2-jim
       - type: more
@@ -104,7 +107,7 @@ steps:
       - type: text
         text: |
           The jim sign does not tell you which to choose. You may stop if you need breath. You may go on if the words flow well.
-          Either way, keep the meaning in mind. Try reading the verse once with the stop, and once without it.
+          Either way, keep the meaning in mind. A teacher or reciter can read the verse with a stop and without one.
 
   - id: use
     title: Somewhere new

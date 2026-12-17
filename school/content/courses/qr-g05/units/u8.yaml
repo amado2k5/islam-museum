@@ -28,7 +28,7 @@ investigation:
   id: qr-g05.u8.inv
   title: Make your own guide page
   minutes: 20
-  brief: Make one page that helps another reader find a repeated idea. Choose ease or care.
+  brief: Make one page that helps another reader find a repeated idea. Choose only ease or care. You may say it aloud.
   steps:
   - id: choose
     title: Choose and find
@@ -38,8 +38,11 @@ investigation:
       ref: q:94:5-6
       teach: With hardship comes ease. The verses say it twice.
     - type: source
+      ref: q:93:6
+      teach: Allah reminds Prophet Muhammad of shelter given to him as an orphan.
+    - type: source
       ref: q:93:9
-      teach: Allah asks Prophet Muhammad not to treat an orphan harshly.
+      teach: Allah asks him not to treat an orphan harshly.
     - type: choice
       prompt: A page is about care. Which second verse helps?
       options:
@@ -71,6 +74,16 @@ investigation:
         text: With hardship comes ease.
       - label: Mine
         text: I think this can help someone keep trying.
+    - type: example
+      title: A second example
+      setup: One page was about care.
+      moves:
+      - label: References
+        text: 93:6 and 93:9.
+      - label: Restate
+        text: Shelter was given to Prophet Muhammad as an orphan. He is asked not to treat orphans harshly.
+      - label: Mine
+        text: I think I could be gentle.
     - type: sort
       prompt: Sort these lines for a guide page.
       categories:
@@ -108,7 +121,7 @@ investigation:
       model: Ease with hardship returns in 94:5 and 94:6. With hardship comes ease. I think this can help someone
         keep trying.
       criteria:
-      - I gave two references.
+      - I named the idea that comes back and gave two references.
       - I restated without adding.
       - I marked my own thought.
     - type: choice
@@ -316,7 +329,7 @@ checks:
       kind: apply
       rationale: Applying lesson 32's checks to lines.
       type: sort
-      prompt: Which lines pass?
+      prompt: Each line starts with one check. Does it pass that check?
       categories:
       - id: pass
         label: Passes
@@ -324,19 +337,19 @@ checks:
         label: Needs fixing
       items:
       - id: i1
-        text: Care returns in 93:6 and 93:9.
+        text: 'Two references: care returns in 93:6 and 93:9.'
         category: pass
-        feedback: Idea and two references.
+        feedback: There are two references.
       - id: i2
-        text: Care is in the Qur'an somewhere.
+        text: 'Two references: care is in the Qur''an somewhere.'
         category: fix
         feedback: No references.
       - id: i3
-        text: I think care matters.
+        text: 'Own thought marked: I think care matters.'
         category: pass
         feedback: It is marked as your own thought.
       - id: i4
-        text: The verses promise a gift today.
+        text: 'Nothing added: the verses promise a gift today.'
         category: fix
         feedback: A time was added.
       hint: Ask what each line adds or misses.
@@ -360,7 +373,4 @@ checks:
       unsure: What is in the note?
       hint: No new feeling or time.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }

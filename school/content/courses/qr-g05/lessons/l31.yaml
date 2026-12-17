@@ -9,7 +9,7 @@ outcome:
   can: restate a verse, then mark your own thought about why it matters
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g05/review-log.json" }
 terms:
   - { id: restate, term: restate, plain: "to say the meaning again in your own words" }
   - { id: my-idea, term: my own idea, plain: "a thought that is yours, not said by the verse" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Noor pours clear water into a glass. She can see right through it. A spoon of juice would change the colour at once. Extra words change a verse's meaning too.
+          Noor pours clear water into a glass. She can see right through it. A spoon of juice would change the colour at once. A new claim changes what a verse says.
       - type: figure
         asset: qr-g05-pic-clear-glass
       - type: choice
@@ -63,7 +63,7 @@ steps:
         text: |
           Restating comes first and your thought comes second. Keep them in separate sentences. A reader can then tell which part is from the verses.
 
-          Start your own part with I think or my own idea is. Those words are a small, clear flag.
+          Start your own part with I think or my own idea is. Those words are a small, clear flag. Your thought must not add claims about Allah or Prophet Muhammad.
 
           Do not guess what the orphan felt or what the person wanted. The verses do not tell us. Saying less is often the fairest way.
 
@@ -119,7 +119,7 @@ steps:
       - type: choice
         id: sign
         evidence: independent
-        prompt: "A sign says: Please close the gate. Which explains it without adding?"
+        prompt: "A sign says: Please close the gate. Which keeps the request apart from a guess?"
         options:
           - { id: plain, text: "The sign asks us to shut the gate. I think this may keep things safe.", correct: true, feedback: "Yes. The request stays plain and your thought is marked." }
           - { id: dog, text: "The sign asks us to shut the gate because a dog will run out.", feedback: "The sign names no dog." }
