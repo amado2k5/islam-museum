@@ -38,10 +38,21 @@ one-line version.
   When a change warrants a version bump, its note says so (`bump:`), and the fold
   opens the new block on top (new version, the day of the fold) and puts the
   folded entries there. No agent opens a release block by hand any more.
-- The older way, appending straight to the current version block of `CANARY.md`,
-  is still accepted while the scripts that do so are moved over (the lander of
-  the packet pipeline and the harvest and translation scripts among them). New
-  work does not use it.
+- The programs that used to append to `CANARY.md` were moved over on 16 December
+  2026 (`docs/delegation/canary-writers-proposal.md`): the lander of the packet
+  pipeline (`scripts/research/land_train.py`) writes one note per packet,
+  `canary.d/<date>-<packet id>-<8 hex digits>.md`, and reads its notes back before
+  it copies a packet's files; `scripts/research/pr_land.py` checks the folder
+  before every push and stops on a note that cannot be read or is in no commit; the translation ship scripts (`scripts/local-mt/ship.sh`,
+  `ship_gt.sh`) write one note per shipment. The Python writer the landers share,
+  `scripts/research/canary_note.py`, is held to the format by
+  `scripts/canary-writers.test.ts` (the same bytes as `renderNote`, no problem
+  from `parseNote`). The fold is the only program in the repository that writes
+  `CANARY.md`.
+- The older way, a direct edit of `CANARY.md`, is still accepted by the checks: a
+  lander that runs from an older checkout still makes one, and the wording of
+  `AGENTS.md` and the union merge in `.gitattributes` are the founder's to
+  change. New work does not use it.
 
 ## Notes as separate files (`canary.d/`)
 

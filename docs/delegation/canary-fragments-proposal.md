@@ -140,6 +140,10 @@ top with the new version and today's date." with:
 2. **The wording of section 7.** Approved and applied on 16 December 2026.
 3. **Moving the lander and the scripts over** (still open), so that `CANARY.md` has one writer, the fold. After that the
    union merge can be removed from `.gitattributes`.
+   *16 December 2026: done for every program in the repository, in the change recorded in
+   `docs/delegation/canary-writers-proposal.md` (the founder started that task the same day). Removing the union
+   merge and the sentence of `AGENTS.md` that accepts direct edits is proposed there, section 7, and waits for the
+   founder.*
 
 ## 8a. The fold as a workflow the founder starts (approved 16 December 2026)
 
