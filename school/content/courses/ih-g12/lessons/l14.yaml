@@ -1,0 +1,145 @@
+id: ih-g12.u4.l14
+unit: ih-g12.u4
+number: 14
+slug: share-and-number
+title: Share and number
+question: Is a majority the same as a large number?
+outcome:
+  id: ih-g12.u4.o2
+  can: tell a share of a region's people from a number of people, and use each correctly
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: majority, term: majority, plain: "more than half of a group" }
+  - { id: number, term: number, plain: "how many there are, counted or estimated" }
+  - { id: whole, term: the whole, plain: "the group a percentage is taken from" }
+sources: ["w:ih12-pew-change"]
+
+steps:
+  - id: open
+    title: Two posters
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two made-up students make posters. Ben's says, "The Middle East and North Africa is where the most Muslims are, because nearly everyone there is Muslim." Aya says the second half is about right but the first half does not follow.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If nearly everyone in one region is Muslim, must it have the most Muslims?
+        options:
+          - id: no
+            text: No. A much bigger region can have more at a lower share.
+            correct: true
+            feedback: "Yes. A percentage and a count answer different questions."
+          - id: yes
+            text: Yes. A very high percentage means a very high number of people.
+            feedback: "Think of 9 people out of 10, and 30 out of 100. Which group is larger?"
+          - id: same
+            text: Yes. Percentage and number are two ways of writing one figure.
+            feedback: "A percentage depends on the size of the whole. A number does not."
+        unsure: "Compare a nearly full small room with a half empty stadium."
+        hint: "Ask how big each whole is."
+
+  - id: read
+    title: Read two columns
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Pew Research Center's figures for 2020, published in 2025, give two things for each region: how many Muslims lived there and what share of the region's people they were. The Middle East and North Africa had 414,110,000, which was 94.2% of its people. Asia-Pacific had 1,187,660,000, which was only 26.1% of its people. That is almost three times as many Muslims at a much lower share.
+      - type: figure
+        asset: ih-g12-u4-share-count
+      - type: more
+        title: The source
+        text: "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, June 2025. The school states the figures in its own words."
+        source: w:ih12-pew-change
+      - type: gloss
+        term: majority
+      - type: gloss
+        term: number
+      - type: gloss
+        term: whole
+      - type: text
+        text: |
+          Always ask what the percentage is *of*. Asia-Pacific's 26.1% is a share of everyone in that region. The figure of 59% from the same report is Asia-Pacific's share of the world's Muslims. Both are true, and they have different wholes. A sentence that drops the whole can sound like either one.
+      - type: example
+        title: A worked example
+        setup: "Aya writes one careful sentence about sub-Saharan Africa."
+        moves:
+          - { label: Number, text: "368,640,000 Muslims in 2020." }
+          - { label: Share, text: "32.8% of the region's people, so not a majority." }
+          - { label: Contrast, text: "Nearly as many as the Middle East and North Africa, at a far lower share." }
+
+  - id: try
+    title: Which question does it answer?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-measure
+        evidence: guided
+        prompt: Does each question ask for a number or for a share?
+        categories:
+          - { id: count, label: A number answers it }
+          - { id: share, label: A share answers it }
+        items:
+          - { id: many, text: "How many Muslims lived in Europe in 2020?", category: count, feedback: "Pew gives 45,510,000." }
+          - { id: part, text: "What part of Europe's people were Muslim?", category: share, feedback: "Pew gives 6.0%." }
+          - { id: majority, text: "Were Muslims a majority in a region?", category: share, feedback: "Majority means more than half, so you need a share of the whole." }
+          - { id: bigger, text: "How many Muslims lived in the largest region?", category: count, feedback: "Compare the counts: Asia-Pacific had the most." }
+        hint: "Ask whether the size of the whole group matters to the answer."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Ben says, "Europe has 45,510,000 Muslims and North America 5,910,000, so Muslims are a large share of Europe." The count is larger in Europe, but the share there was 6.0%, far below half. The strongest reply to Aya is that a large number can matter even where it is a small share: many people are still many people. Use the measure that fits your question.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up school: in Hall A, 45 of 50 pupils walk to school. In Hall B, 200 of 800 pupils walk.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement is right?
+        options:
+          - id: both
+            text: "Hall B has more walkers, though Hall A has the higher share."
+            correct: true
+            feedback: "Yes. 200 is more than 45, while 90% is more than 25%."
+          - id: a
+            text: "Hall A has more walkers, since most of its pupils walk to school."
+            feedback: "Most of a small hall can be fewer people than a quarter of a large one."
+          - id: b
+            text: "Hall B has the higher share, since it has many more walkers."
+            feedback: "Divide each count by its own hall. 200 of 800 is a quarter."
+        reason:
+          prompt: Why?
+          options:
+            - { id: wholes, text: "The two halls are different sizes, so count and share can point apart.", correct: true, feedback: "Yes. Each percentage has its own whole." }
+            - { id: walk, text: "Walking is common in small halls and uncommon in large ones everywhere.", feedback: "Two made-up halls cannot show a rule for everywhere." }
+            - { id: round, text: "Percentages of small groups are less exact than those of large groups.", feedback: "45 of 50 is exactly 90%. Exactness is not the issue here." }
+        unsure: "Work out each hall on its own first."
+        hint: "Ask for the count and then the share of each."
+        retry:
+          prompt: "Another one. In a made-up club, 8 of 10 juniors and 30 of 100 seniors like chess. Which is right?"
+          options:
+            - { id: seniors, text: "More seniors like chess, though a larger share of juniors do.", correct: true, feedback: "Yes. 30 is more than 8, and 80% is more than 30%." }
+            - { id: juniors, text: "More juniors like chess, because nearly all of the juniors do.", feedback: "Nearly all of ten is still only eight." }
+            - { id: equal, text: "The two are equal, since both groups are part of one club.", feedback: "Being in one club does not make the figures equal." }
+
+recall:
+  - { id: ih-g12.u4.l14.r1, q: "Give the 2020 figures for the Middle East and North Africa and for Asia-Pacific: the share of each region's people.", a: "94.2% in the Middle East and North Africa and 26.1% in Asia-Pacific, according to Pew." }
+  - { id: ih-g12.u4.l14.r2, q: "What question should you ask about any percentage?", a: "What is it a percentage of?" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with two columns, "Number of Muslims" and "Share of the region", for the Middle East and North Africa, Asia-Pacific and Europe. Below it, write one sentence that uses a number and one that uses a share.

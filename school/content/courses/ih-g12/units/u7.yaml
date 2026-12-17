@@ -1,0 +1,237 @@
+id: ih-g12.u7
+number: 7
+slug: unit-7
+title: Who decides what is remembered
+question: Who decides what is remembered?
+intro: |
+  A museum page, a list of heritage, a register of documents and a digital library all keep something and leave something out. In this unit you ask who chose, what their own account says, and what it cannot tell you.
+lessons: [ih-g12.u7.l25, ih-g12.u7.l26, ih-g12.u7.l27, ih-g12.u7.l28]
+likely_error: "Thinking that a museum, list or library shows all that happened."
+repair: "Each one chooses. Say who chose, what their account says, and what you still do not know."
+summary_points:
+  - "A museum's account of itself shows what it chose to tell, not everything it holds or everything that happened."
+  - "UNESCO ties practised heritage to recognition by the communities who practise it."
+  - "In a register entry, keep the listing apart from the claims the page makes about age or origin."
+  - "Online copies widen who can look; a copy does not do the work that keeps an original sound."
+key_visual: ih-g12-u7-who-chooses
+handout:
+  title: A who-chose table
+  task: |
+    Draw four rows: a museum, a heritage list, a document register and a digital library. Add columns "Who chooses or records", "What it tells" and "What I still do not know". Fill it with one example from this unit in each row, with its year.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u7.inv
+  title: A memory room with four cards
+  minutes: 30
+  brief: "A fictional learner has four cards for a room on public memory. Test what each card claims, then write an honest text for the room and say it aloud."
+  steps:
+    - id: museums
+      title: The museum and heritage cards
+      minutes: 15
+      blocks:
+        - type: story
+          text: |
+            Card one: "The museum in Doha was founded in 2008 and reopened on 5 October 2022, by its own account." Card two: "Arabic calligraphy was inscribed on UNESCO's list in 2021, put forward by sixteen states." Hasan writes above them: "These show everything that Muslims remember, and all Muslims agree on them."
+        - type: sort
+          id: support-sort
+          evidence: guided
+          prompt: Which statements do the two cards support?
+          categories:
+            - { id: yes, label: Supported by a card }
+            - { id: no, label: Not supported }
+          items:
+            - { id: founded, text: The Doha museum's account gives 2008 as its founding year., category: yes, feedback: "Card one says so, and names it as the museum's account." }
+            - { id: states, text: States put calligraphy forward for the list., category: yes, feedback: "Card two says sixteen states did." }
+            - { id: agree, text: Every Muslim agrees with both cards., category: no, feedback: "Neither card says anything about what every person thinks." }
+            - { id: all, text: The two cards show all that is remembered., category: no, feedback: "Two chosen cards are a small selection." }
+          hint: "Look for the exact words on the cards."
+        - type: choice
+          id: rule-step
+          evidence: guided
+          prompt: "According to UNESCO, what decides whether a practised custom counts as heritage?"
+          options:
+            - { id: comm, text: "Recognition by the communities who practise it.", correct: true, feedback: "Yes. A list entry does not replace this." }
+            - { id: age, text: "How many centuries it can be shown to go back.", feedback: "The rule given in this unit does not rest on age." }
+            - { id: museum, text: "Whether a museum has objects connected with it.", feedback: "Museums do not decide this under the rule." }
+          unsure: "Who does the practising?"
+          hint: "Think of the people the rule names."
+    - id: records
+      title: The register and library cards
+      minutes: 15
+      blocks:
+        - type: story
+          text: |
+            Card three: "UNESCO's register entered the Basagic collection in Bratislava in 1997: 284 volumes, 589 works." Card four: "The Qatar Digital Library, a partnership of Qatar Foundation, Qatar National Library and the British Library, agreed in 2012, had 1.5 million images online by October 2018."
+        - type: example
+          title: A worked example
+          setup: "A different card: \"A made-up club listed 30 posters in 2001.\""
+          moves:
+            - { label: Tells, text: "That the club listed 30 posters in 2001." }
+            - { label: Does not tell, text: "When the posters were made, or which ones were left off." }
+        - type: teachback
+          id: room-text
+          prompt: "Write four to six sentences for the room's wall, replacing Hasan's line. Use at least three cards, and say who chose and what is not shown. Then say it aloud in about one minute."
+          model: |
+            This room shows a few chosen acts of keeping. The Doha museum dates its founding to 2008 in its own account. In 2021 UNESCO inscribed Arabic calligraphy, put forward by sixteen states. In 1997 its register entered the Basagic collection. These cards do not show what was left out, or what each community or visitor thinks.
+          criteria:
+            - "Each fact keeps its year and, where needed, its speaker."
+            - "It says that the cards are a selection."
+            - "It claims nothing about what everyone thinks."
+        - type: choice
+          id: check-images
+          evidence: independent
+          prompt: "A friend reads card four and says, \"So the library has 1.5 million books today.\" What is the best reply?"
+          options:
+            - { id: img, text: "It counted images, and the figure is for October 2018.", correct: true, feedback: "Yes. Both the unit and the date matter." }
+            - { id: more, text: "It is surely a great many more books than that by the present day.", feedback: "Images are not books, and no later figure is given." }
+            - { id: ok, text: "That is right, since each image stands for one book.", feedback: "Nothing says so. One book has many pages." }
+          unsure: "What was counted, and when?"
+          hint: "Read the noun and the date in the card."
+          retry:
+            prompt: "Another one. \"The collection in Bratislava has 589 volumes.\" What is the best reply?"
+            options:
+              - { id: swap, text: "The entry gives 284 volumes, holding 589 works.", correct: true, feedback: "Yes. Volumes and works are different counts." }
+              - { id: same, text: "Right, since a work and a volume are one thing.", feedback: "One volume can hold several works." }
+              - { id: sum, text: "It has 873 volumes, adding the two numbers.", feedback: "The two numbers count different things and cannot be added." }
+  product: "A wall text of four to six sentences for a memory room, and a one-minute spoken version of it."
+  self_check:
+    - "My text uses at least three cards with their years."
+    - "I named whose account or list each fact comes from."
+    - "I said what the room does not show."
+  paper: "Copy the four cards onto slips. Mark on each who chose or recorded. Write your wall text on a fifth slip."
+checks:
+  a:
+    id: ih-g12.u7.ca
+    title: Check A
+    items:
+      - id: ih-g12.u7.ca.1
+        goal: ih-g12.u7.o2
+        kind: recall
+        rationale: "Recall of UNESCO's community rule, lesson 26."
+        type: choice
+        prompt: "According to UNESCO, when does practised heritage count as heritage?"
+        options:
+          - { id: comm, text: "When the communities who practise it recognise it.", correct: true, feedback: "Yes. This is the condition." }
+          - { id: states, text: "When a group of states has put it forward to a list.", feedback: "States put practices forward, but that is a different step." }
+          - { id: list, text: "When it has been entered on one of UNESCO's lists.", feedback: "Listing records a practice; the rule rests on recognition." }
+        unsure: "Think of who does the practising."
+        hint: "Ask whose practice the rule is about."
+      - id: ih-g12.u7.ca.2
+        goal: ih-g12.u7.o1
+        kind: meaning
+        rationale: "Meaning of an institution's own account, lesson 25."
+        type: choice
+        prompt: "What is a museum's own account?"
+        options:
+          - { id: self, text: "What the museum says about itself.", correct: true, feedback: "Yes. It is evidence of what it says, and should be named as such." }
+          - { id: list, text: "A full list of everything the museum holds.", feedback: "That would be a catalogue of holdings, and an account need not give it." }
+          - { id: review, text: "What an outside judge has found about the museum.", feedback: "An outside judgement is not the museum's own." }
+        unsure: "Think about the word own."
+        hint: "Ask who is speaking."
+      - id: ih-g12.u7.ca.3
+        goal: ih-g12.u7.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading a shown verse for what it says before using it on a register claim, as lesson 27 does with a page's claims."
+        type: choice
+        prompt: "A learner copies this verse beside a note on register claims. Which statement keeps to what the verse says?"
+        options:
+          - { id: know, text: "It says not to follow that of which you have no knowledge.", correct: true, feedback: "Yes. The verse opens with this." }
+          - { id: register, text: "It says that written registers are the surest kind of knowledge.", feedback: "The verse names no register or writing." }
+          - { id: hear, text: "It says that whatever a person has heard may safely be followed.", feedback: "It says hearing will be asked about, not that all that is heard may be followed." }
+        unsure: "Read the first sentence of the verse again."
+        hint: "Check each statement against the words shown."
+      - id: ih-g12.u7.ca.4
+        goal: ih-g12.u7.o4
+        kind: apply
+        rationale: "Weighing gain and limit of copies, lesson 28."
+        type: choice
+        prompt: "A made-up club scans its old song sheets and puts them online. What is a fair judgement?"
+        options:
+          - { id: both, text: "More people can see the sheets; singing them still needs singers.", correct: true, feedback: "Yes. A gain and a limit." }
+          - { id: done, text: "The songs are now kept safe for good, so the members can stop practising them.", feedback: "An image of a sheet is not singing." }
+          - { id: no, text: "Nothing is gained, since only the paper sheets are of any use.", feedback: "Wider access is a real gain." }
+        unsure: "What can a scan do, and what can it not do?"
+        hint: "Ask about looking and about doing."
+      - id: ih-g12.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: that a museum shows all that happened."
+        type: choice
+        prompt: "A visitor says, \"The sports museum has no room on netball, so nobody in the town played it.\" What is the best reply?"
+        options:
+          - { id: choose, text: "A museum chooses, so a missing room does not show that nobody played.", correct: true, feedback: "Yes. Look for other evidence before saying either way." }
+          - { id: agree, text: "That follows, because a museum in a town shows each sport that the town ever played.", feedback: "No museum shows all. It selects." }
+          - { id: hid, text: "It shows that the museum's staff wished to hide netball from people.", feedback: "A missing room gives no evidence of anyone's motive." }
+        unsure: "What else could explain a missing room?"
+        hint: "Ask what absence from a display can show."
+  b:
+    id: ih-g12.u7.cb
+    title: Check B
+    items:
+      - id: ih-g12.u7.cb.1
+        goal: ih-g12.u7.o3
+        kind: recall
+        rationale: "Recall of a register entry, lesson 27."
+        type: choice
+        prompt: "What did UNESCO's Memory of the World register enter in 2003?"
+        options:
+          - { id: sina, text: "Works of Ibn Sina in a library in Istanbul.", correct: true, feedback: "Yes. The Suleymaniye library." }
+          - { id: bas, text: "The Basagic collection of manuscripts held in Bratislava.", feedback: "That was entered in 1997." }
+          - { id: quran, text: "A Qur'an manuscript kept in Tashkent.", feedback: "That was entered in 1997." }
+        unsure: "Two entries share one year. Which is the other?"
+        hint: "Ask which entry has its own year among the three."
+      - id: ih-g12.u7.cb.2
+        goal: ih-g12.u7.o4
+        kind: meaning
+        rationale: "Meaning of digitise, lesson 28."
+        type: choice
+        prompt: "What does it mean to digitise a manuscript?"
+        options:
+          - { id: img, text: "To make computer images or files of it.", correct: true, feedback: "Yes. The manuscript itself stays a separate thing." }
+          - { id: repair, text: "To repair its pages so that they last longer.", feedback: "That is care of the original." }
+          - { id: list, text: "To enter its name in an official register.", feedback: "That is registering it." }
+        unsure: "Think of what a screen can show."
+        hint: "Ask what is new after the work is done."
+      - id: ih-g12.u7.cb.3
+        goal: ih-g12.u7.o1
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading a shown verse for what it says, to practise keeping a claim no larger than its source, as in lesson 25."
+        type: choice
+        prompt: "A learner places this verse near two museums from two countries. Which statement keeps to what the verse says?"
+        options:
+          - { id: know, text: "People were made nations and tribes so that they may know one another.", correct: true, feedback: "Yes. This is in the verse shown." }
+          - { id: museum, text: "Every nation and tribe should build a museum so that the others may come to know it.", feedback: "The verse does not mention museums." }
+          - { id: rank, text: "The noblest people are those whose nation has kept the most history.", feedback: "The verse ties nobility in the sight of Allah to conduct." }
+        unsure: "Read the verse again, one sentence at a time."
+        hint: "See which statement adds something that is not there."
+      - id: ih-g12.u7.cb.4
+        goal: ih-g12.u7.o2
+        kind: apply
+        rationale: "Applying the community rule and keeping roles apart, lesson 26."
+        type: sort
+        prompt: "A made-up weaving custom: sort each act by the role it plays."
+        categories:
+          - { id: rec, label: Recognising by those who practise }
+          - { id: other, label: A step by others }
+        items:
+          - { id: w, text: "The weavers say the custom is part of their heritage.", category: rec, feedback: "Those who practise it recognise it." }
+          - { id: s, text: "Two states send in a form proposing it for a list.", category: other, feedback: "Proposing is a different role." }
+          - { id: u, text: "A body enters it on its list.", category: other, feedback: "Recording is a different role." }
+          - { id: c, text: "A visitor writes that he finds it beautiful.", category: other, feedback: "Admiring is not the same as holding it as heritage." }
+        hint: "Ask whether the person or body practises the custom."
+      - id: ih-g12.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error in a new setting: an archive list read as complete."
+        type: choice
+        prompt: "A made-up city archive's list of notable buildings names twelve. What may a learner say?"
+        options:
+          - { id: twelve, text: "The archive's list names twelve; others may exist that it did not include.", correct: true, feedback: "Yes. It reports the list and allows for what was left off." }
+          - { id: only, text: "The city has twelve notable buildings and there are no others.", feedback: "A list is a choice, not a proof that nothing else exists." }
+          - { id: judge, text: "Any buildings that were left off the list are of no value at all to the people who live in the city.", feedback: "The list gives no evidence about that." }
+        unsure: "Who made the list, and what could they leave off?"
+        hint: "Ask what a list proves about things that are not on it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }

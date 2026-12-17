@@ -1,0 +1,129 @@
+id: ih-g11.u8.l29
+unit: ih-g11.u8
+number: 29
+slug: choose-your-pair
+title: Choose your pair
+question: Which document and account will you use?
+outcome:
+  id: ih-g11.u8.o1
+  can: choose a document and a later account on one matter and record who made each, when and why
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: document, term: document, plain: "a text made at the time of the matter, such as an agreement" }
+  - { id: account, term: later account, plain: "what a writer says afterwards about a matter" }
+  - { id: purpose, term: purpose, plain: "what a text was made to do" }
+sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847"]
+
+steps:
+  - id: open
+    title: Two cards on a table
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil preparing a final display picks two texts because they sound most exciting. His partner asks, "Do they speak about the same matter?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What makes a good pair for comparison?
+        options:
+          - { id: matter, text: "They speak about the same matter, and each can be placed in time.", correct: true, feedback: "Yes. A shared matter lets you compare; dates let you place them." }
+          - { id: agree, text: "They agree with each other on every point.", feedback: "Agreement is not required. A difference can be the most useful part." }
+          - { id: length, text: "They are the same length.", feedback: "Length does not decide whether two texts can be compared." }
+        unsure: "Ask what you would compare if the two texts had different subjects."
+        hint: "What has to be shared before two claims can be set side by side?"
+
+  - id: read
+    title: Read the pair
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: document
+      - type: gloss
+        term: account
+      - type: gloss
+        term: purpose
+      - type: text
+        text: |
+          **The document.** On 5 July 1830 (in 1246 AH, converted), the capitulation of Algiers set out terms between the French command and the Dey of Algiers. In the school's translation it says:
+
+          > "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+
+          It concerns the city of Algiers.
+      - type: text
+        text: |
+          **The account.** In 1847 (about 1263 AH, converted), Alexis de Tocqueville, a French deputy who supported French rule, presented a commission's report to the Chamber of Deputies. He says the French took over the revenues of charitable and teaching foundations, partly turning them from old uses, reduced charities, let schools fall and dispersed seminaries. His report covers Algeria, not only the city.
+      - type: text
+        text: |
+          A pair is useful when the two texts speak about a shared matter. The convention names religion, property, trade and industry. The report speaks of foundations for charity and teaching, their revenues, and schools. So some matters can be set side by side, and others cannot. A source card also records purpose, because a text made to settle terms and a text made to report to the Chamber are doing different work. Neither card tells you the text is true or false.
+      - type: more
+        title: Where these texts come from
+        source: "w:capitulation-algiers-1830"
+        text: |
+          The convention was read as printed online from an 1830 review, in French; the translation here is the school's. No printed page was seen.
+      - type: more
+        title: About the report
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          The first part of the report was read in a French online edition of Tocqueville's works. The printed volume was not seen.
+      - type: example
+        title: A worked source card
+        setup: "Fill a card for the report."
+        moves:
+          - { label: Who, text: "Alexis de Tocqueville, a supporter of French rule." }
+          - { label: When and where, text: "1847, a commission's report to the French Chamber of Deputies, about Algeria." }
+          - { label: Purpose, text: "To report on Algerian affairs." }
+
+  - id: try
+    title: Fill the other card
+    minutes: 4
+    blocks:
+      - type: sort
+        id: cards
+        evidence: guided
+        prompt: Which text does each card line describe?
+        categories:
+          - { id: cap, label: "Convention, 1830" }
+          - { id: toc, label: "Report, 1847" }
+        items:
+          - { id: s1, text: "Made between the French command and the Dey.", category: cap, feedback: "The convention set terms between these two." }
+          - { id: s2, text: "Written by one French supporter of French rule.", category: toc, feedback: "That is Tocqueville." }
+          - { id: s3, text: "Concerns the city of Algiers.", category: cap, feedback: "The convention is about the city." }
+          - { id: s4, text: "Covers Algeria more widely.", category: toc, feedback: "The report is not limited to the city." }
+        hint: "Look at the two paragraphs and match each line to a date."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up town has a 1902 agreement saying a market will stay open to all traders. A writer's account of 1920 says the town's traders paid new fees. A second account of 1920 is about the town's new bridge.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: Which pair should you choose to compare a promise with a later account?
+        options:
+          - { id: fees, text: "The agreement and the account of traders' fees.", correct: true, feedback: "Yes. Both concern the market and its traders, and one comes after the other." }
+          - { id: bridge, text: "The agreement and the account of the bridge.", feedback: "The bridge account does not speak to the market, so there is little to compare." }
+          - { id: two, text: "The two accounts of 1920.", feedback: "Neither is the document of the promise." }
+        unsure: "Which account speaks about the same thing as the agreement?"
+        hint: "Find the subject of each text before you pair them."
+        retry:
+          prompt: "A made-up school has a 1950 rule about a free library and two later texts: a letter about library hours and a poem about autumn. Which one pairs with the rule?"
+          options:
+            - { id: hours, text: "The letter about library hours.", correct: true, feedback: "Yes. It speaks about the library." }
+            - { id: poem, text: "The poem about autumn.", feedback: "It does not speak about the library." }
+            - { id: none, text: "Neither, because neither is as old as the rule.", feedback: "A later account is meant to be later." }
+
+recall:
+  - { id: ih-g11.u8.l29.r1, q: "What did the 1830 convention say would not be harmed?", a: "In the school's translation, the liberty of inhabitants of all classes, their religion, property, trade and industry; the practice of the Muslim religion shall remain free." }
+  - { id: ih-g11.u8.l29.r2, q: "Who wrote the 1847 report, and what was his position?", a: "Alexis de Tocqueville, a deputy who supported French rule, presenting a commission's report to the Chamber." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two source cards. On each write who, when, where, purpose and subject. Draw a line between the cards only if the two share a subject.

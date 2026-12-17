@@ -1,0 +1,131 @@
+id: ar-g07.u4.l16
+unit: ar-g07.u4
+number: 16
+slug: pen-student-and-guide
+title: A pen, a student and a guide
+question: How do bi, li and maʿa work?
+outcome:
+  id: ar-g07.u4.o4
+  can: choose bi, li or maʿa for with a tool, for someone or together with someone
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: joined, term: joined word, plain: "a small word written stuck to the front of the next word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: At the museum desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum desk, a pupil draws a map using a pen. A guide holds a sheet ready for a student. Then the pupil walks round the hall together with the guide. Three English phrases need three Arabic small words.
+      - type: words
+        title: Three small words
+        entries: [bi, li, maa]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The pupil walks round together with the guide. Guess which word fits."
+        options:
+          - { id: maa, text: "{w:maa}, because the guide is walking along with the pupil.", correct: true, feedback: "Yes. {w:maa} means together with." }
+          - { id: bi, text: "{w:bi}, because the pupil uses the guide to get round.", feedback: "A guide is a person going along, not a tool in your hand. Read the meaning of each word again." }
+          - { id: li, text: "{w:li}, because the guide gives the walk to the pupil.", feedback: "This word means to or for. The sentence is about going together." }
+        unsure: "Ask: is this a tool, a receiver, or a companion?"
+        hint: "Is the guide something you hold, or someone beside you?"
+
+  - id: read
+    title: Three small words
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: joined
+      - type: text
+        text: |
+          {w:maa} means **with**, in the sense of together with someone. It stands as its own word.
+
+          {w:bi} means **in, by or with**. In this lesson it points to the thing you use. {w:li} means **to or for**. In this lesson it says who something is for. Both are written joined to the next word.
+
+          All three put the noun after them in the genitive case, shown here by -i. bi and li are prepositions written joined; maʿa works the same way here. Notice the writing: bi keeps the a-shaped letter of al- (bil-qalami), while li drops it (liṭ-ṭālibi).
+      - type: text
+        text: |
+          English often says *with* for two different ideas. You can write with a pen, and you can walk with a friend. Arabic does not treat these two as the same here. Ask what the second thing is doing. If it is a thing in your hand that you use, choose {w:bi}. If it is a person who goes along beside you, choose {w:maa}.
+
+          A third idea is different again. If something is meant for a person, such as a book kept for a student, choose {w:li}. The person does not need to be there yet. Read the sentence and find who receives, and do not guess from who happens to stand nearby.
+      - type: words
+        title: Three phrases
+        entries: [bil-qalam, lit-talib, maa-murshid]
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to say: with the pen."
+        moves:
+          - { label: Ask what kind of with, text: "The pen is a thing the pupil uses." }
+          - { label: Choose the word, text: "For a tool, use {w:bi}, joined to the next word." }
+          - { label: Read the phrase, text: "{w:bil-qalam}. The noun ends in -i." }
+      - type: more
+        title: Where this comes from
+        text: "These prepositions, and the fact that bi and li are written joined, are restated from Thatcher's grammar."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Tool, receiver or companion?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          In each sentence, decide one thing at a time. First find the two things that the sentence connects. Then ask which of the three ideas joins them: a tool, a receiver, or a companion.
+
+          Look at the joined words too. In *bil-qalami* and *liṭ-ṭālibi* you will not find a space after the small word. In *maʿa l-murshidi* you will.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Which word would each sentence need?"
+        categories:
+          - { id: bi, label: "A thing used: {w:bi}" }
+          - { id: li, label: "Who it is for: {w:li}" }
+          - { id: maa, label: "Going together: {w:maa}" }
+        items:
+          - { id: a, text: "She writes her name using a pen.", category: bi, feedback: "The pen is the tool." }
+          - { id: b, text: "This map is for the student.", category: li, feedback: "The student is the one it is for." }
+          - { id: c, text: "He sits in the hall together with his teacher.", category: maa, feedback: "The teacher is a companion." }
+          - { id: d, text: "A visitor sees the display together with a guide.", category: maa, feedback: "The visitor and guide are together." }
+          - { id: e, text: "The book on the desk is a present for a pupil.", category: li, feedback: "A present goes to someone, so it is for them." }
+        hint: "Ask: what is used, who receives, or who comes along?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A library card says that a new book is for the student. Which phrase fits?"
+        options:
+          - { id: li, text: "{w:lit-talib}", correct: true, feedback: "Yes. The student is the one the book is for." }
+          - { id: maa, text: "{w:maa-murshid}", feedback: "This says with the guide. The card is about who the book is for." }
+          - { id: bi, text: "{w:bil-qalam}", feedback: "This says with the pen. Nothing in the card is about a tool." }
+        reason:
+          prompt: "Why does that phrase fit?"
+          options:
+            - { id: for, text: "The word li tells who something is meant to go to.", correct: true, feedback: "Yes. li means to or for." }
+            - { id: together, text: "The student and the book are both in the library.", feedback: "Being in the same place is not what the card says." }
+            - { id: tool, text: "The student will use the book to learn new things.", feedback: "The book may be used later, but the card says who it is for." }
+        unsure: "Is the student a tool, a companion, or the one receiving?"
+        hint: "Ask who is receiving."
+        retry:
+          prompt: "Another one. A child walks through the museum together with a guide. Which phrase fits?"
+          options:
+            - { id: maa, text: "{w:maa-murshid}", correct: true, feedback: "Yes. The guide goes along with the child." }
+            - { id: li, text: "{w:lit-talib}", feedback: "This says for the student. The child is going with someone." }
+            - { id: bi, text: "{w:bil-qalam}", feedback: "This says with the pen. A guide is a person, and the phrase should name the guide." }
+
+recall:
+  - { id: ar-g07.u4.l16.r1, q: "Which two of bi, li and maʿa are written joined to the next word?", a: "bi and li." }
+  - { id: ar-g07.u4.l16.r2, q: "How do you say: with the guide?", a: "{w:maa-murshid}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a pen, a gift box and two dots side by side. Under the pen write {w:bi}. Under the box write {w:li}. Under the two dots write {w:maa}. Then say one English sentence for each and point to the right word.

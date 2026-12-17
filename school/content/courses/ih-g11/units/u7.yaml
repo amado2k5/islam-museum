@@ -1,0 +1,334 @@
+id: ih-g11.u7
+number: 7
+slug: unit-7
+title: Resistance and independence
+question: How did colonial rule end in some places?
+intro: Records tell of people who opposed colonial rule and of dates when countries became independent. Here you read them side by side, set the dates in order, and ask what a single date can and cannot tell you. The unit stops in 1962.
+lessons:
+- ih-g11.u7.l25
+- ih-g11.u7.l26
+- ih-g11.u7.l27
+- ih-g11.u7.l28
+likely_error: Thinking that one date equals one story.
+repair: Say what the date marks, such as a proclamation, an agreement or a recognition, and name what it does not tell you.
+summary_points:
+- People opposed colonial rule in different ways; a comparison states what each did without ranking them.
+- 'Independence dates in this unit: 1945, 1951, 1956, 1960 and 1962, each marking a particular step.'
+- A chronology gives the order of events; it does not by itself give causes or feelings.
+- An honest label says what the date marks and what it leaves out.
+key_visual: ih-g11-u7-independence-dates
+handout:
+  title: My dated sketch
+  task: On a sheet, write "Not to scale" at the top. Draw five boxes, one for each place in this unit, with no borders and no routes. In each box write the year and what it marks. Under the boxes, write one thing that none of your boxes tells you.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u7.inv
+  title: A dated sketch of five places
+  minutes: 30
+  brief: Make a sketch with five places and their dates that says what each date marks, and one label that admits a limit.
+  steps:
+  - id: gather
+    title: Gather the facts
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Here are the five facts. Indonesia: independence proclaimed 1945 (in 1364 AH, converted), recognised by the Netherlands 1949 (about 1369). Libya: independence proclaimed and a king named 1951 (in 1371). Morocco: independence negotiated 1956 (about 1375). Nigeria: independence 1960 (in 1380). Algeria: independence 1962 (about 1382). Hijri years are converted.'
+    - type: more
+      title: Where these facts come from
+      source: w:museum-records
+      text: The museum's records of Sukarno, Idris of Libya, Mohammed V, Nigeria's first prime minister and Algeria. All are drafts; no historian has checked these lessons.
+    - type: sort
+      id: kinds
+      evidence: guided
+      prompt: What does each date mark, on the facts above?
+      categories:
+      - id: ann
+        label: A proclamation
+      - id: neg
+        label: A negotiation
+      - id: rec
+        label: A recognition
+      items:
+      - id: k1
+        text: Indonesia, 1945.
+        category: ann
+        feedback: The fact says independence was proclaimed.
+      - id: k2
+        text: Indonesia, 1949.
+        category: rec
+        feedback: The fact says it was recognised.
+      - id: k3
+        text: Libya, 1951.
+        category: ann
+        feedback: Independence was proclaimed, and a king named.
+      - id: k4
+        text: Morocco, 1956.
+        category: neg
+        feedback: Independence was negotiated.
+      hint: Find the verb in each fact.
+  - id: draw
+    title: Draw the sketch
+    minutes: 14
+    blocks:
+    - type: teachback
+      id: sketch
+      prompt: On paper, make five boxes marked "Not to scale", with no borders or routes. In each write place, year and what the date marks. Then write one box label in words.
+      model: 'Box: "Morocco, 1956 (about 1375 AH, converted): independence negotiated with France and Spain." The other boxes follow the same pattern: place, year, step.'
+      criteria:
+      - Each box has a place and a year.
+      - Each says what the date marks.
+      - There are no invented borders or routes.
+  - id: limit
+    title: Name one limit
+    minutes: 8
+    blocks:
+    - type: choice
+      id: limit-pick
+      evidence: independent
+      prompt: Which note under your sketch is honest?
+      options:
+      - id: gap
+        text: These dates mark particular steps; they do not show how people lived or everything that changed.
+        correct: true
+        feedback: Yes. It says what the sketch cannot show.
+      - id: all
+        text: These dates show that every part of life changed at once.
+        feedback: Nothing in the facts shows that.
+      - id: none
+        text: These dates have no meaning, so no note is needed.
+        feedback: Each date marks a step; say which and name the limit.
+      unsure: What would a visitor still not know after reading your sketch?
+      hint: Think about what a date is, and what it is not.
+      retry:
+        prompt: 'A made-up sketch shows one box, "Tarn, 1961: agreement". Which note is honest?'
+        options:
+        - id: one
+          text: It marks an agreement; it does not show what happened before or after.
+          correct: true
+          feedback: Yes.
+        - id: full
+          text: It shows the whole history of Tarn.
+          feedback: One box cannot.
+        - id: felt
+          text: It shows everyone in Tarn was content.
+          feedback: No feelings are recorded.
+  product: A sketch with five dated boxes and one limit note.
+  self_check:
+  - Each box has a place, a year and what it marks.
+  - Converted Hijri years are marked converted.
+  - No borders or routes are invented.
+  - My note names something the sketch does not show.
+  paper: This task is done on paper. Copy the five facts first, then draw.
+checks:
+  a:
+    id: ih-g11.u7.ca
+    title: Check A
+    items:
+    - id: ih-g11.u7.ca.1
+      goal: ih-g11.u7.o2
+      kind: recall
+      rationale: Recall of the dates and places of lesson 26.
+      type: choice
+      prompt: Which place has its independence proclaimed on 17 August 1945?
+      options:
+      - id: ind
+        text: Indonesia
+        correct: true
+        feedback: Yes. The lesson gives this date to Indonesia.
+      - id: lib
+        text: Libya
+        feedback: Libya's date in the lesson is 24 December 1951.
+      - id: mor
+        text: Morocco
+        feedback: Morocco's date in the lesson is 1956.
+      unsure: Think of the earliest of the five dates.
+      hint: Picture the diagram of dates in lesson 26.
+    - id: ih-g11.u7.ca.2
+      goal: ih-g11.u7.o3
+      kind: meaning
+      rationale: Meaning of depose, from lesson 27.
+      type: choice
+      prompt: A record says a ruler was deposed. What does that mean?
+      options:
+      - id: rem
+        text: The ruler was removed from the throne.
+        correct: true
+        feedback: Yes. That is what depose means.
+      - id: die
+        text: The ruler died while still on the throne.
+        feedback: Removing and dying are different things.
+      - id: trav
+        text: The ruler left on a journey and kept the throne.
+        feedback: A deposed ruler does not keep the throne.
+      unsure: Think what happened to Mohammed V in 1953.
+      hint: Does the word say something about the throne?
+    - id: ih-g11.u7.ca.3
+      goal: ih-g11.u7.o4
+      kind: source
+      rationale: Reading 49:6 for what it says about reports, linked to the habit of not stretching a date or a report.
+      type: choice
+      prompt: The verse speaks of news brought by an evil-liver, a wrongdoer. What does it tell believers to do?
+      options:
+      - id: ver
+        text: Verify it, so that they do not harm people in ignorance and then regret it.
+        correct: true
+        feedback: Yes. The verse gives the step and the reason.
+      - id: acc
+        text: Accept it at once if it is exact about dates and places.
+        feedback: The verse does not say this.
+      - id: ign
+        text: Refuse to listen to any news at all.
+        feedback: The verse says to verify it, not to refuse all news.
+      unsure: Read the verse shown with the question one part at a time.
+      hint: Which verb comes after the condition about the person bringing news?
+      show: q:49:6
+    - id: ih-g11.u7.ca.4
+      goal: ih-g11.u7.o1
+      kind: apply
+      rationale: Applying the comparison of two ways of opposing a rule, lesson 25.
+      type: choice
+      prompt: 'Made-up records: one says a man led a town in refusing a new tax for ten years; another says a woman wrote letters against it. Which sentence compares them fairly?'
+      options:
+      - id: fair
+        text: Both opposed the tax, one by leading a refusal and one by writing; the records do not rank them.
+        correct: true
+        feedback: Yes. It states what each did without ranking.
+      - id: rank
+        text: The man did more, because ten years is longer than a few letters.
+        feedback: The records do not measure which did more.
+      - id: same
+        text: They did the same thing, since both opposed the tax.
+        feedback: A shared aim is not a shared method.
+      unsure: What did each person do?
+      hint: Look back at how lesson 25 set two actions side by side.
+    - id: ih-g11.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the likely error that one date equals one story.
+      type: choice
+      prompt: 'A made-up museum card says only "Vale, 1959: independent." What is the best next step before writing about Vale''s history?'
+      options:
+      - id: ask
+        text: Find what the year marks and what happened before and after it.
+        correct: true
+        feedback: Yes. One date is a point; the story needs more.
+      - id: copy
+        text: Copy the card, since a year tells the whole story.
+        feedback: A year does not tell how or what next.
+      - id: guess
+        text: Add that everyone celebrated that day.
+        feedback: The card says nothing about how people felt.
+      unsure: What does one year leave out?
+      hint: Think about the steps before and after.
+  b:
+    id: ih-g11.u7.cb
+    title: Check B
+    items:
+    - id: ih-g11.u7.cb.1
+      goal: ih-g11.u7.o1
+      kind: recall
+      rationale: Recall from lesson 25 of how the record describes Amadou Bamba's struggle.
+      type: choice
+      prompt: How does the lesson say the record describes Amadou Bamba's struggle against French colonialism?
+      options:
+      - id: peace
+        text: A peaceful spiritual struggle, not armed war.
+        correct: true
+        feedback: Yes. That is how the record puts it.
+      - id: letters
+        text: A struggle fought only in printed letters.
+        feedback: The lesson does not say this.
+      - id: none
+        text: No opposition of any kind.
+        feedback: The record says he led a struggle.
+      unsure: Think of the word the lesson uses beside struggle.
+      hint: What did the record say it was not?
+    - id: ih-g11.u7.cb.2
+      goal: ih-g11.u7.o3
+      kind: meaning
+      rationale: Meaning of chronology, lesson 27.
+      type: choice
+      prompt: What is a chronology?
+      options:
+      - id: order
+        text: Events set out in the order of their dates.
+        correct: true
+        feedback: Yes. It gives order, not causes by itself.
+      - id: cause
+        text: A list of causes of one event.
+        feedback: Order is not the same as cause.
+      - id: opin
+        text: A writer's opinion about an event.
+        feedback: A chronology arranges dates; it does not judge.
+      unsure: Think of the line you drew with 1947, 1953 and 1955.
+      hint: Does the word concern order or reasons?
+    - id: ih-g11.u7.cb.3
+      goal: ih-g11.u7.o2
+      kind: source
+      rationale: Reading 17:36 for what it says; linked to saying only what you know about a date.
+      type: choice
+      prompt: What does the verse say about following what you have no knowledge of?
+      options:
+      - id: not
+        text: Do not follow it; hearing, sight and heart will each be asked about.
+        correct: true
+        feedback: Yes. It keeps both parts.
+      - id: follow
+        text: Follow it if many people say it.
+        feedback: The verse says not to follow what you have no knowledge of.
+      - id: only
+        text: Only sight will be asked about.
+        feedback: The verse names hearing, sight and heart.
+      unsure: Read the whole verse, both parts.
+      hint: Which things does the verse say will be asked about?
+      show: q:17:36
+    - id: ih-g11.u7.cb.4
+      goal: ih-g11.u7.o4
+      kind: apply
+      rationale: 'Applying lesson 28: separating what a label states from what it leaves out.'
+      type: sort
+      prompt: 'A made-up label reads "Sell, 1958: a new government." Sort each point.'
+      categories:
+      - id: 'yes'
+        label: The label states it
+      - id: 'no'
+        label: The label leaves it out
+      items:
+      - id: s1
+        text: The year 1958.
+        category: 'yes'
+        feedback: The year is on the label.
+      - id: s2
+        text: The place, Sell.
+        category: 'yes'
+        feedback: The place is on the label.
+      - id: s3
+        text: Who took part.
+        category: 'no'
+        feedback: The label names nobody.
+      - id: s4
+        text: Whether daily life changed.
+        category: 'no'
+        feedback: The label says nothing about daily life.
+      hint: Point to the words on the label.
+    - id: ih-g11.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: reading a date that marks only one step.'
+      type: choice
+      prompt: 'One writer says Indonesia became independent in 1945, another says 1949. Which judgement is best?'
+      options:
+      - id: two
+        text: Each can be defended if it says what it dates, the proclamation of 1945 or the Dutch acceptance at the end of 1949.
+        correct: true
+        feedback: Yes. The two years mark different steps, so say which one you mean.
+      - id: later
+        text: Only 1949 is right, since a state is not independent until its former ruler agrees that it is.
+        feedback: That is one position on what counts. It needs to be argued, not assumed from the date.
+      - id: first
+        text: Only 1945 is right, since what a people declare settles the matter and later steps add nothing to it.
+        feedback: That also takes a position without arguing it, and leaves out what followed.
+      unsure: What happened in each of the two years?
+      hint: Ask what kind of step each year marks.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }

@@ -1,0 +1,153 @@
+id: ih-g12.u2.l7
+unit: ih-g12.u2
+number: 7
+slug: three-doors-out
+title: Three reasons, three counts
+question: Why else do people move?
+outcome:
+  id: ih-g12.u2.o3
+  can: separate moving for work, study and family and say what each figure counts
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: reason, term: reason for moving, plain: "what leads a person to go and live elsewhere, such as a job, study or family" }
+  - { id: abroad, term: studying abroad, plain: "studying in a country other than your own home country" }
+  - { id: counted, term: what is counted, plain: "the exact group a figure is about" }
+sources: ["w:ih12-pew-migrants", "w:ih12-unesco-students"]
+
+steps:
+  - id: open
+    title: Three made-up travellers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Three made-up people move abroad. Leyla takes a job as a lab technician. Bilal enrols for a course. Ines goes to live with her husband. A display calls all three "workers who emigrated".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with the display's label?
+        options:
+          - id: lump
+            text: It gives all three one reason, though their reasons differ.
+            correct: true
+            feedback: "Yes. A label should not add a reason that was not there."
+          - id: number
+            text: It has no number, so a reader cannot tell how many moved.
+            feedback: "A number would help for a total, but this label is about these three people."
+          - id: long
+            text: It is too long for a display label and should be cut down to a single word.
+            feedback: "Length is not the trouble."
+        unsure: "Take each person in turn and ask why each one moved."
+        hint: "Compare the label with each person's line."
+
+  - id: read
+    title: Reasons and counts
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Pew Research Center, a research institute, says that people move for jobs, for education or for family, among other reasons.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-pew-migrants"
+        text: "From Pew Research Center, Muslim migrants around the world, 2024."
+      - type: text
+        text: |
+          UNESCO, a United Nations body, reported in 2025 that about 6.9 million higher-education students study outside their home country. That is three times the number in 2000. The figure covers students of all religions. The article does not say which year the figure describes.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-unesco-students"
+        text: "A UNESCO article of 2025 on record numbers of higher education students, restated in the school's words."
+      - type: text
+        text: |
+          Why does this matter? A label such as "workers" fits one reason only. If it is stretched over students and relatives, a reader learns something false about them. Before writing about movers, ask what the source says each group went to do.
+      - type: gloss
+        term: reason
+      - type: gloss
+        term: abroad
+      - type: gloss
+        term: counted
+      - type: text
+        text: |
+          Each figure has its own group. Students abroad are not the same group as workers, and the facts given here do not say how students are counted among migrants. So do not add the student figure to a migrant total, or take it away.
+      - type: example
+        title: A worked example
+        setup: "Read the UNESCO line."
+        moves:
+          - { label: Counted, text: "Students studying outside their home country, all religions." }
+          - { label: Compared with, text: "2000: the figure is now three times as large." }
+          - { label: Not shown, text: "How many are Muslim, or why each one chose to study abroad." }
+
+  - id: try
+    title: Sort the travellers
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-reasons
+        evidence: guided
+        prompt: "Each made-up line states a main reason. Sort them."
+        categories:
+          - { id: work, label: Work }
+          - { id: study, label: Study }
+          - { id: family, label: Family }
+        items:
+          - { id: nurse, text: "She moved to take a post at a clinic.", category: work, feedback: "The line gives a post as the reason." }
+          - { id: degree, text: "He moved to begin a degree.", category: study, feedback: "The line gives study as the reason." }
+          - { id: parents, text: "She moved to live near her grown-up son.", category: family, feedback: "The line gives a relative as the reason." }
+          - { id: chef, text: "He moved to cook in a hotel kitchen.", category: work, feedback: "A job is named." }
+        hint: "Ask what the line says the person went to do."
+
+  - id: repair
+    title: More than one
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          One person can have several reasons, and they can change. A figure about one reason does not tell you the whole of any life. And "among other reasons" means these three are not a complete list.
+
+          So when a source gives a reason, copy it with care. Where it gives none, write "reason not stated". Do not choose the reason that seems most likely to you, and do not give one person's reason to a whole group.
+
+  - id: transfer
+    title: Read a claim
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A speaker says, \"6.9 million students abroad, so 6.9 million Muslims moved to study.\" What is the best reply?"
+        options:
+          - id: all
+            text: The figure covers students of all religions, so it cannot show that.
+            correct: true
+            feedback: "Yes. The group counted is not the group in the claim."
+          - id: old
+            text: The figure is by now too old to be used for any claim at all about students.
+            feedback: "It is reported in 2025. Age is not the fault here."
+          - id: half
+            text: The figure should be halved, since half the students are Muslim.
+            feedback: "No source gives such a share. Halving invents one."
+        reason:
+          prompt: Why?
+          options:
+            - { id: group, text: "A figure only speaks about the group it counted.", correct: true, feedback: "Yes. Check the group first." }
+            - { id: unesco, text: "UNESCO does not count students of any faith.", feedback: "It counts students of all religions together." }
+            - { id: big, text: "Figures in the millions are too big to use in a talk.", feedback: "Large figures can be used when they are labelled." }
+        unsure: "Who is inside the 6.9 million?"
+        hint: "Set the words of the figure beside the words of the claim."
+        retry:
+          prompt: "Another one. A made-up report counts 40,000 adults who moved to a city for work. A poster says it counts 40,000 families. What is wrong?"
+          options:
+            - { id: group, text: "Adults who moved for work are not the same as families.", correct: true, feedback: "Yes. The group was swapped." }
+            - { id: round, text: "40,000 is a very round number, so it must have been made up.", feedback: "Rounding does not make a figure false." }
+            - { id: city, text: "A city cannot count people who arrive from elsewhere.", feedback: "Nothing shows that." }
+
+recall:
+  - { id: ih-g12.u2.l7.r1, q: "Which three reasons for moving does Pew name?", a: "Jobs, education and family, among other reasons." }
+  - { id: ih-g12.u2.l7.r2, q: "What does UNESCO's figure of about 6.9 million count?", a: "Students studying outside their home country, of all religions; three times the number in 2000." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent four made-up movers with different reasons, one of whom has two. Write a fair label for each. Then write one sentence on why a total of them all would hide their reasons.

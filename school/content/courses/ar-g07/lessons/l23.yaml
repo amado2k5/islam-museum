@@ -1,0 +1,140 @@
+id: ar-g07.u6.l23
+unit: ar-g07.u6
+number: 23
+slug: calling-a-whole-group-into-the-hall
+title: Everyone into the hall
+question: How do I ask a whole group?
+outcome:
+  id: ar-g07.u6.o3
+  can: choose the command form that asks a group to do something
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: group-form, term: group form, plain: "the form used when you ask more than one person, here a group of boys or men, or a mixed group" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, a guide has a group of boys and girls waiting at the door. She wants to ask all of them to come in together.
+      - type: words
+        title: To one, and to one
+        entries: [udkhul, udkhuli]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess: how will the word for enter end when the guide asks the whole group?"
+        options:
+          - { id: u, text: "With a new ending of its own, added to the same word.", correct: true, feedback: "Good guess. The group form adds -u: udkhulū." }
+          - { id: m, text: "With no ending, as when one boy is asked to enter.", feedback: "That form speaks to one person. Several people take their own ending." }
+          - { id: f, text: "With -i, as when one girl is asked to enter.", feedback: "-i is for one girl or woman. A group has its own ending." }
+        unsure: "The two forms you see differ only at the end. What might a third form do there?"
+        hint: "Think about what tells the two words apart."
+
+  - id: read
+    title: The group form
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: group-form
+      - type: text
+        text: |
+          For a group, the command ends in -u: {w:udkhulu}, {w:ijlisu}, {w:idhhabu}. This course teaches that **group form** for a group of boys or men, or for a mixed group. A group of only girls or women takes another form, which this course does not practise.
+
+          So there are now three choices for one action: no added ending for one boy or man, -i for one girl or woman, and -u for a group. The action stays the same; only the listener changes the ending.
+      - type: figure
+        asset: ar-g07-u6-three-cards
+      - type: example
+        title: A worked example
+        setup: "The guide wants the whole group to sit."
+        moves:
+          - { label: Who is asked, text: "A mixed group." }
+          - { label: Start from the verb, text: "{w:ijlis}" }
+          - { label: Add the ending, text: "{w:ijlisu}" }
+      - type: text
+        text: |
+          **In the Qur'an.** The verse below has two words that are commands to a group. Look at the end of each.
+      - type: verse
+        ref: "q:67:15"
+        marks:
+          - { words: [7], label: "fa-mshū, \"so walk!\", to a group" }
+          - { words: [10], label: "wa-kulū, \"and eat!\", to a group" }
+        teach: "In the English shown, these are Walk and eat. Both words end in -u, the sign of a command to a group. The fa- at the front of the first means so, and the wa- of the second means and."
+      - type: more
+        title: Where this comes from
+        text: "The command pattern is described in Thatcher's grammar. The forms in the word lists are built from it. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: One or many?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Who is each command for?"
+        categories:
+          - { id: boy, label: One boy or man }
+          - { id: girl, label: One girl or woman }
+          - { id: many, label: A group }
+        items:
+          - { id: a, text: "{w:idhhabu}", category: many, feedback: "It ends in -u: a group." }
+          - { id: b, text: "{w:ijlisi}", category: girl, feedback: "It ends in -i: a girl or woman." }
+          - { id: c, text: "{w:udkhul}", category: boy, feedback: "No added ending: one boy or man." }
+          - { id: d, text: "{w:ijlisu}", category: many, feedback: "It ends in -u: a group." }
+          - { id: e, text: "{w:idhhabi}", category: girl, feedback: "It ends in -i: a girl or woman." }
+        hint: "Read each word to its last sound."
+
+  - id: repair
+    title: Look at the whole word
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An ending alone can mislead. {w:write-he} also ends in -u, but it begins with ya-: it says that he writes. The commands practised here do not begin with ya- or ta-.
+
+          If the guide says {w:udkhul} to the whole group, one person might think it is only for him. Say {w:udkhulu}.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a market, a stallholder calls to a group of men and women: it is time to go to the far stall.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which word asks the whole group to go?"
+        options:
+          - { id: g, text: "{w:idhhabu}", correct: true, feedback: "Yes. It is the command to a group, ending in -u." }
+          - { id: s, text: "{w:you-p-go}", feedback: "This says that you, a group, go. It begins with ta- and tells; it does not ask." }
+          - { id: f, text: "{w:idhhabi}", feedback: "This asks one girl or woman. Several people are being called." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: group, text: "It is a command and the ending -u shows that a group is asked.", correct: true, feedback: "Yes. It asks, and it fits the listeners." }
+            - { id: mixed, text: "There are women in the group, so the word ends like the one for a woman.", feedback: "A mixed group takes the group form, ending in -u." }
+            - { id: one, text: "One stallholder is speaking, so the word matches the one person who speaks.", feedback: "The speaker does not set the form. The listeners do." }
+        unsure: "Is the word asking or telling? How many listeners are there?"
+        hint: "Check the front first, then the ending."
+        retry:
+          prompt: "Another one. A librarian asks a mixed class to sit. Which word?"
+          options:
+            - { id: g, text: "{w:ijlisu}", correct: true, feedback: "Yes. ijlis with -u added." }
+            - { id: m, text: "{w:ijlis}", feedback: "This asks one boy or man." }
+            - { id: f, text: "{w:ijlisi}", feedback: "This asks one girl or woman." }
+
+recall:
+  - { id: ar-g07.u6.l23.r1, q: "What ending does a command to a group take in this course?", a: "-u, for a group of boys or men, or a mixed group." }
+  - { id: ar-g07.u6.l23.r2, q: "How do you ask a mixed group to enter?", a: "{w:udkhulu}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three circles: one dot in the first (a boy), one dot with a small square in the second (a girl), and four dots in the third (a mixed group). Under each write the word for enter: udkhul, udkhulī, udkhulū. Underline what is added.

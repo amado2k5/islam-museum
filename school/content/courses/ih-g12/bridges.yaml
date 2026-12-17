@@ -1,0 +1,70 @@
+intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked."
+cards:
+  - id: ih-g12.bridge.figure
+    title: Reading a figure
+    minutes: 2
+    idea: |
+      A figure needs company. Ask who published it, which year it is about, and what was counted. A number without these cannot be checked or compared.
+    question:
+      id: need
+      prompt: "A poster says \"2 million came\". What is most needed before using it?"
+      options:
+        - { id: who, text: "Who published it, for which year, and what was counted.", correct: true, feedback: "Yes. These three let a reader check and compare it." }
+        - { id: round, text: "Whether the number is rounded up or rounded down.", feedback: "Rounding matters less than knowing what was counted and by whom." }
+        - { id: big, text: "Whether it is bigger than other numbers you have seen.", feedback: "Size alone tells nothing about where it came from." }
+      unsure: "Could you find this figure again from the poster?"
+      hint: "Ask what a stranger would need to check it."
+    example: |
+      "About 304 million international migrants in 2024, according to Germany's statistics office, citing the United Nations." A reader can see who, when and what.
+    used_in: "Every unit."
+  - id: ih-g12.bridge.kinds
+    title: Kinds of source
+    minutes: 2
+    idea: |
+      A **statistic** counts something. An **official or institutional page** is an organisation's account of itself. A **register or list** records what a body has chosen to include. A **memory** is what one person recalls. Each can help, and each has limits.
+    question:
+      id: self
+      prompt: "A museum's own website says when it opened. What kind of source is it?"
+      options:
+        - { id: inst, text: "An institution's account of itself.", correct: true, feedback: "Yes. It is usually good for its own dates, and it is the institution speaking." }
+        - { id: stat, text: "A statistic made by counting people.", feedback: "No one is being counted here." }
+        - { id: memory, text: "One person's memory of an event.", feedback: "A website page is not one person's recollection." }
+      unsure: "Who is speaking on the page?"
+      hint: "Ask whose page it is."
+    example: |
+      For a museum's opening year, its own page is a sensible start. For how visitors felt, it is not enough.
+    used_in: "Units 1, 6 and 7."
+  - id: ih-g12.bridge.calendars
+    title: Two calendars
+    minutes: 2
+    idea: |
+      The **CE** calendar is the common one used in this course for recent events. The **Hijri** calendar counts from the Hijrah and follows the moon, so its year is shorter. A Hijri year and a CE year do not line up neatly, so a source that gives both is worth noting.
+    question:
+      id: why
+      prompt: "Why might one Hijri year fall across two CE years?"
+      options:
+        - { id: moon, text: "The Hijri year is lunar and shorter than the CE year.", correct: true, feedback: "Yes. It drifts against the CE calendar." }
+        - { id: same, text: "The two calendars always start on the same day.", feedback: "They do not. That is why the years overlap unevenly." }
+        - { id: news, text: "News reports often mix the two calendars up.", feedback: "Mixing happens, but the reason is the length of the years." }
+      unsure: "Compare the length of the two years."
+      hint: "Think about the moon."
+    example: |
+      A statistics page may label a pilgrimage year with both numbers. Write both if it does.
+    used_in: "Unit 6."
+  - id: ih-g12.bridge.percent
+    title: Totals and shares
+    minutes: 2
+    idea: |
+      A **total** is how many. A **share** is how many out of each hundred. A place can have a large total and a small share, or a small total and a large share.
+    question:
+      id: share
+      prompt: "Region A has 100 of its 1,000 people in a group; region B has 40 of its 50. Which has the larger share?"
+      options:
+        - { id: b, text: "Region B, with 80 in each hundred.", correct: true, feedback: "Yes. 40 out of 50 is 80 per cent, against 10 per cent in A." }
+        - { id: a, text: "Region A, because 100 is more than 40.", feedback: "That compares totals. The share divides by the region's people." }
+        - { id: eq, text: "Neither, because the regions differ in size.", feedback: "Shares let us compare places of different sizes." }
+      unsure: "How many out of each hundred is each?"
+      hint: "Divide by the region's people."
+    example: |
+      40 of 50 is 80 per cent. 100 of 1,000 is 10 per cent.
+    used_in: "Units 2 and 4."

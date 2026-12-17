@@ -1,0 +1,146 @@
+id: ar-g06.u7.l26
+unit: ar-g06.u7
+number: 26
+slug: where-is-it
+title: Where is it?
+question: How do you say where an object is?
+outcome:
+  id: ar-g06.u7.o26
+  can: say in one short sentence that an object is in, on, under or beside a place
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: place-word, term: place word, plain: "a small word that tells where, such as in or on" }
+  - { id: article, term: al-, plain: "the Arabic word for the, joined to the front of a word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A visitor is looking
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In your paper museum, a visitor looks round and cannot find the book. She asks you a question in Arabic: {w:u7-ayna-kitab}
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The first word of her question is ayna, which means where. What kind of answer does she need?
+        options:
+          - { id: place, text: "An answer that says the place of the book.", correct: true, feedback: "Yes. A question with where asks for a place." }
+          - { id: size, text: "An answer that says how big the book is.", feedback: "Size answers a different question. Look again at the meaning of the first word." }
+          - { id: name, text: "An answer that says the name of the book again.", feedback: "She already knows she wants the book. She does not know where it is." }
+        unsure: "Think of what you would say in English if a friend asked: where is it?"
+        hint: "The meaning of ayna is given in the question."
+
+  - id: shape
+    title: Three parts
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: place-word
+      - type: gloss
+        term: article
+      - type: words
+        title: Place words
+        entries: [fi, ala, bijanibi, tahta]
+      - type: text
+        text: |
+          A short answer has three parts, in this order. First the object, with *al-* for the. Next the place word. Last the place, also with *al-*.
+
+          After a place word, the noun is in the genitive; the singular nouns in these exercises show it with *-i* after al-, or *-in* without it. You do not need to learn the endings here. Just notice them.
+
+          Before some letters the *l* of al- is not heard, and the next letter is doubled. So you read *aṭ-ṭāwilati*, the table.
+      - type: text
+        text: |
+          In the sentence about a book, al-kitābu names the thing the visitor is asking about. Then the place word says how it sits. Last comes the thing that it is in, on, under or beside.
+
+          You can answer with one sentence. You do not need to say please or thank you in Arabic here, because you have not learned those words yet. A clear short answer is enough.
+      - type: example
+        title: A worked example
+        setup: "The visitor asks where the pottery is. It is in the room."
+        moves:
+          - { label: Object, text: "al-khazafu, the pottery" }
+          - { label: Place word, text: "fī, in" }
+          - { label: Place, text: "al-ghurfati, the room" }
+          - { label: The sentence, text: "{w:u7-pottery-in-room}" }
+      - type: more
+        title: Where this comes from
+        text: |
+          The place words and the rule for al- are in this grammar book.
+        source: "w:thatcher-arabic-grammar"
+
+  - id: room
+    title: Read the room
+    minutes: 5
+    blocks:
+      - type: figure
+        asset: ar-u7-where
+      - type: text
+        text: |
+          Look at the drawing before you answer. Find the object first. Then ask what it touches: is it on something, under something or next to something? A picture can help you choose the place word, but the words must say what is really there.
+      - type: order
+        id: build
+        evidence: guided
+        prompt: Build the sentence that says the book is on the table, in the order this lesson uses.
+        items:
+          - { id: place, text: "{w:u7-at-tawilati}" }
+          - { id: object, text: "{w:u7-al-kitab}" }
+          - { id: word, text: "{w:ala}" }
+        orders:
+          - [object, word, place]
+        why: "The object comes first, then the place word, then the place: al-kitābu ʿalā aṭ-ṭāwilati."
+        hint: "Use the three parts: object, place word, place."
+      - type: choice
+        id: lamp
+        evidence: guided
+        prompt: Look at the drawing. Which sentence is true about the lamp?
+        options:
+          - { id: beside, text: "al-miṣbāḥu bi-jānibi al-bābi", correct: true, feedback: "Yes. The lamp stands next to the door, and bi-jānibi means beside." }
+          - { id: table, text: "al-miṣbāḥu ʿalā aṭ-ṭāwilati", feedback: "This says the lamp is on the table. In the drawing the book is on the table." }
+          - { id: under, text: "al-miṣbāḥu taḥta aṭ-ṭāwilati", feedback: "This says the lamp is under the table. What is under the table in the drawing?" }
+        unsure: "Find the lamp in the drawing. What is it next to?"
+        hint: "Check where the lamp is, then find the place word with that meaning."
+
+  - id: transfer
+    title: A new room
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          When you change the object, keep the order of the three parts. Change only the words that need to change. This lets you make many new sentences from a few words.
+      - type: story
+        text: |
+          Now you guide a visitor in a different room. A large carpet lies on the floor, under a table. A picture hangs in the hall next door.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: The visitor asks where the carpet is. What do you say?
+        options:
+          - { id: under, text: "al-bisāṭu taḥta aṭ-ṭāwilati", correct: true, feedback: "Yes. taḥta means under, and the carpet is under the table." }
+          - { id: on, text: "al-bisāṭu ʿalā aṭ-ṭāwilati", feedback: "This puts the carpet on top of the table. Read the story again." }
+          - { id: in, text: "al-bisāṭu fī aṭ-ṭāwilati", feedback: "This puts the carpet inside the table. Which place word means under?" }
+        unsure: "First find the English place word in the story. Then find the Arabic one."
+        hint: "Only the place word changes between these answers."
+        retry:
+          prompt: "Next the visitor asks about the picture. It is in the hall. Which sentence fits?"
+          options:
+            - { id: hall, text: "aṣ-ṣūratu fī al-qāʿati", correct: true, feedback: "Yes. fī means in, and al-qāʿati is the hall." }
+            - { id: room, text: "aṣ-ṣūratu fī al-ghurfati", feedback: "This says the picture is in the room. The story puts it in the hall." }
+            - { id: onhall, text: "aṣ-ṣūratu taḥta al-qāʿati", feedback: "This says the picture is under the hall. Which place word means in?" }
+
+recall:
+  - { id: ar-g06.u7.l26.r1, q: "What do ayna, fī, ʿalā and bi-jānibi mean?", a: "Where, in, on and beside." }
+  - { id: ar-g06.u7.l26.r2, q: "In what order do you say the object, the place and the place word?", a: "The object first, then the place word, then the place." }
+
+explore:
+  - title: A map by the window
+    text: |
+      Read this sentence: {w:u7-map-beside-window}. Draw what it says.
+    answer: "A map next to a window. bi-jānibi means beside."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a room with a door, a table, a book on the table, a large carpet under the table and a lamp beside the door. Write three sentences in Latin letters, one for the book, one for the carpet and one for the lamp. Use ʿalā for on, taḥta for under and bi-jānibi for beside. Start each sentence with the object.

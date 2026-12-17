@@ -1,0 +1,134 @@
+id: ih-g11.u6.l22
+unit: ih-g11.u6
+number: 22
+slug: a-school-with-five-pupils
+title: A school with five pupils
+question: What did Rokeya Sakhawat Hossain open?
+outcome:
+  id: ih-g11.u6.o2
+  can: place Rokeya Sakhawat Hossain's school and association in time and say what each did
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: purdah, term: purdah, plain: "a custom of keeping women screened from men outside the family" }
+  - { id: association, term: association, plain: "a group formed to work together for a purpose" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: An empty classroom
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up new school has a room, a teacher and only a few pupils. Some parents are unsure about sending their daughters. The teacher could close the room, or find out what worries them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which step is most likely to help the school grow?
+        options:
+          - id: visit
+            text: Visit families, listen to their worries and answer them.
+            correct: true
+            feedback: "Yes. It meets the reason people hold back."
+          - id: close
+            text: Close until enough parents ask for a school.
+            feedback: "If the worry stays, the request may never come."
+          - id: sign
+            text: Put up a larger sign with the school's name.
+            feedback: "A sign tells people the school exists. It does not answer a worry."
+        unsure: "What is stopping the families, according to the story?"
+        hint: "Match the step to the reason for holding back."
+
+  - id: read
+    title: Read what the record says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          According to the museum's draft record, Rokeya Sakhawat Hossain (1880 to 1932, about 1298 to 1351 AH, converted) was a Bengali writer and educator in British India. As a girl she was not sent to school, and she learnt Bengali and English at home. She held that women and men are equally rational beings, and that education was the first condition of women's independence. She also wrote against extreme forms of purdah.
+
+          In 1909 (about 1327 AH, converted) she started a girls' school at Bhagalpur with five pupils. In 1911 (about 1329 AH, converted) it opened in Calcutta with eight.
+      - type: text
+        text: |
+          She went from house to house to persuade parents. She told them *purdah* would be kept at the school, an arrangement of that time and place, not a rule for learners today, and arranged horse-carriages. She trained the teachers herself. The school taught languages, home nursing, first aid, cooking, sewing, physical exercise and music. It became a high school in 1931 (about 1350 AH, converted).
+
+          In 1916 (about 1334 AH, converted) she founded an *association* of Muslim women that worked for education, employment and rights.
+      - type: text
+        text: "Notice how the steps fit together. A school needs pupils, and pupils need permission from families. Her aim was girls' education, and she answered the worries that stood in its way: the journey, seclusion and teachers. The subjects mix reading and languages with practical skills. The record says she faced criticism and social obstacles while running the school for twenty-four years. It does not tell you what each family decided or why."
+      - type: gloss
+        term: purdah
+      - type: gloss
+        term: association
+      - type: more
+        title: What the museum records say
+        text: "Museum record person/rokeya-sakhawat-hossain draws on Banglapedia, the English Wikipedia article and Wikidata. It notes that her birth date is partly conjecture."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Say what she opened in one checkable sentence."
+        moves:
+          - { label: What, text: "A girls' school, named the Sakhawat Memorial Girls' School." }
+          - { label: Where and when, text: "Begun at Bhagalpur in 1909; in Calcutta from 1911." }
+          - { label: Also, text: "A women's association in 1916." }
+          - { label: Limit, text: "The record gives the first pupil numbers, not all later ones." }
+
+  - id: try
+    title: Put the dates in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: timeline
+        evidence: guided
+        prompt: Put these in the order they happened.
+        items:
+          - { id: assoc, text: "The women's association is founded." }
+          - { id: calcutta, text: "The school opens in Calcutta." }
+          - { id: high, text: "The school becomes a high school." }
+          - { id: bhagalpur, text: "The school starts at Bhagalpur." }
+        orders:
+          - [bhagalpur, calcutta, assoc, high]
+        why: "Bhagalpur was 1909, Calcutta 1911, the association 1916 and the high school 1931."
+        hint: "Recall the year next to each place or step in the reading."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up club says it began in 2004 with six members and has a second group, for parents, begun in 2009.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Someone writes, "In 2004 there was a parents' group with six members." What is wrong?
+        options:
+          - id: mix
+            text: "It joins two facts: six members belong to the club in 2004, and the parents' group began in 2009."
+            correct: true
+            feedback: "Yes. Each year keeps its own event."
+          - id: six
+            text: "Only the number six is wrong, because parents' groups are larger."
+            feedback: "Nothing shows the size of the parents' group."
+          - id: fine
+            text: "Nothing is wrong, since both groups belong to the same club."
+            feedback: "One club can have groups begun in different years."
+        unsure: "Which fact has 2004 next to it?"
+        hint: "Check the year against each thing it is attached to."
+        retry:
+          prompt: "Another one. \"The bakery began in 1995 with two ovens and added a delivery van in 2001.\" Someone writes, \"In 1995 the bakery delivered by van.\" What is fair?"
+          options:
+            - { id: no, text: "The van is dated 2001; the record does not show deliveries in 1995.", correct: true, feedback: "Yes. 1995 has the two ovens." }
+            - { id: yes, text: "That is right: the bakery began in 1995 and had a van.", feedback: "It had a van later. The years are different." }
+            - { id: never, text: "The bakery could not deliver anything before 2001.", feedback: "It may have delivered another way. The note does not say." }
+
+recall:
+  - { id: ih-g11.u6.l22.r1, q: "Where and when did Rokeya Sakhawat Hossain start her girls' school?", a: "At Bhagalpur in 1909, with five pupils; it opened in Calcutta in 1911." }
+  - { id: ih-g11.u6.l22.r2, q: "What did she found in 1916?", a: "An association of Muslim women working for education, employment and rights." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with the years 1909, 1911, 1916 and 1931. Write one event at each. Under the line write two things she did to answer families' worries.

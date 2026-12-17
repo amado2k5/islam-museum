@@ -1,0 +1,54 @@
+id: ih-g11.exhibition
+title: A document and a later account
+minutes: 45
+intro: |
+  This is the last piece of the course. You choose a historical document and a later account, set them side by side and write a conclusion that says only what they can show.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in your own examples.
+steps:
+  - title: Choose a pair.
+    text: "Choose one source card. It sets your pair: Algiers 1830 goes with Tocqueville 1847, and the Proclamation 1858 goes with Naoroji 1896. Then choose one place for your reader and one made-up case to test your conclusion against. Note who made each source, when and why. About 8 minutes."
+  - title: Retell each fairly.
+    text: "Write one or two sentences for each, adding nothing. Keep any quotation short. About 10 minutes."
+  - title: Compare.
+    text: "Write where they meet, where they differ and what neither says. About 10 minutes."
+  - title: State a limited conclusion.
+    text: "Write one sentence that goes only as far as the evidence, and name its limit. About 7 minutes."
+  - title: Check and revise.
+    text: "Read the two models and the checklist. Change one sentence, then keep your page somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-cap, label: "Algiers, 1830 (with 1847)", ref: "w:capitulation-algiers-1830", prompt: "What did the convention say about religion, property, trade and industry?" }
+    - { id: src-toc, label: "Tocqueville, 1847 (with 1830)", ref: "w:tocqueville-rapport-1847", prompt: "What did he say happened to charitable and teaching foundations?" }
+    - { id: src-proc, label: "Proclamation, 1858 (with 1896)", ref: "w:proclamation-1858", prompt: "What did it say about faith, law and offices?" }
+    - { id: src-nao, label: "Naoroji, 1896 (with 1858)", ref: "w:naoroji-poverty-1901", prompt: "What did he say happened to a pledge of equal citizenship?" }
+  places:
+    - { id: place-archive, label: "An archive", prompt: "A place where documents are kept.", caution: "Keeping a document does not make its promises true." }
+    - { id: place-reading, label: "A reading room", prompt: "Where later accounts are read.", caution: "A book on a shelf has not been checked until you read the passage." }
+    - { id: place-museum, label: "A museum gallery", prompt: "Where a label sums up sources.", caution: "A label is a summary. Ask what it rests on." }
+  cases:
+    - { id: case-post, label: "A confident post", prompt: "A made-up post says one document proves what happened afterwards." }
+    - { id: case-talk, label: "A school talk", prompt: "A made-up speaker quotes a later writer as the only truth." }
+    - { id: case-map, label: "A map with borders", prompt: "A made-up poster shows borders nobody cited." }
+    - { id: case-date, label: "A single date", prompt: "A made-up label gives one date as the whole story of independence." }
+example:
+  theme: A promise about religion and property
+  source: "The Algiers convention of 1830."
+  place: A made-up reading room.
+  case: A friend says the promise proves nothing went wrong.
+  link: The document records a promise; Tocqueville's report of 1847 says foundation revenues were taken over and schools let fall.
+models:
+  - level: clear
+    label: "The 1858 Proclamation said qualified people of any race or creed should be admitted to offices, so far as may be. Naoroji, writing for India's claims in 1896, said pledges of equal British citizenship were flagrantly broken. Limit: his words are one writer's case and do not show who was appointed."
+    comment: "Clear: two sources, faithfully retold with conditions, one meeting point and one limit."
+  - level: strong
+    label: "1830 terms of surrender for Algiers: religion and property not harmed. In 1847 Tocqueville, a deputy backing French rule, reporting to the Chamber, said foundation revenues were partly diverted and schools let fall across Algeria. Silent: trade. This may bear on property, but does not show each clause broken in the city. Needed: records of particular foundations."
+    comment: "Strong: purposes, places, dates, a silence, a limit and the further evidence needed are all visible."
+rubric:
+  - { criterion: Sources, look: Are both placed?, clear: "Names maker and date.", strong: "Adds purpose and position." }
+  - { criterion: Retelling, look: Is it faithful?, clear: "Nothing added.", strong: "Keeps conditions and place." }
+  - { criterion: Comparison, look: Are meeting and difference shown?, clear: "One of each.", strong: "Also names a silence." }
+  - { criterion: Conclusion, look: Does it go only as far as evidence?, clear: "States a limit.", strong: "Says what else would be needed." }
+paper: "Fold a sheet into three: Document, Account, Conclusion. Fill each and underline the limit."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
