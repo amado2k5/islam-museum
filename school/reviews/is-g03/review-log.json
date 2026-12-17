@@ -29,9 +29,9 @@
     "low": 6
    },
    "decisions": {
-    "fixed": 84,
+    "fixed": 83,
     "rejected": 4,
-    "deferred-low": 4
+    "deferred-low": 5
    }
   },
   {
@@ -896,9 +896,9 @@
    "severity": "low",
    "location": "is-g03.u6.l23, u7.l26 and u8.l32 vocabulary",
    "summary": "These definitions are grammatically/formally narrow: reasons can precede because, and explaining can tell how or what too. Not a religious error, but may limit literacy transfer.",
-   "decision": "fixed",
-   "change": "l23 kind word definition is now 'something gentle and helpful you say' (l23 part only; u7/u8 parts not mine).",
-   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0"
+   "decision": "deferred-low",
+   "verified": "Re-read record; check.mjs 0 errors 0 warnings, long.py 0",
+   "note": "Not acted on as its own finding. The definition of a kind word in lesson 23 had already changed while that lesson was revised for a medium finding."
   },
   {
    "id": "IS-G03-R1-086",
@@ -907,7 +907,7 @@
    "location": "is-g03.u1 check A Q4 hint",
    "summary": "In l4 Zara writes angels in a neat box on paper; crayon box also appears. Hint confusingly suggests she placed a word/item in a physical box.",
    "decision": "fixed",
-   "change": "Same item as 023: check A Q4 was rewritten, so the box hint is gone.",
+   "change": "Same defect as ChatGPT's M023 (medium): the same check question was rewritten, so the hint about a box is gone.",
    "verified": "Checker clean."
   },
   {
@@ -953,7 +953,7 @@
    "location": "is-g03.u8 check B Q1",
    "summary": "Lending for a price was called a sale.",
    "decision": "fixed",
-   "change": "Replaced by selling a basket for coins."
+   "change": "Replaced by selling a basket for coins. Changed in is-g03.u8 check B Q1."
   },
   {
    "id": "IS-G03-R2-004",
@@ -1028,7 +1028,7 @@
    "location": "is-g03.u3.l10",
    "summary": "\"Hatred\" and \"seduce\" in the old translation are not glossed.",
    "decision": "fixed",
-   "change": "Plain note says what seduce means here."
+   "change": "Plain note says what seduce means here. Changed in is-g03.u3.l10."
   },
   {
    "id": "IS-G03-GEMINI-08",
@@ -1037,7 +1037,7 @@
    "location": "is-g03.u6.l23, u7.l26",
    "summary": "\"Absolute\" and \"Clement\" are not glossed.",
    "decision": "fixed",
-   "change": "Plain note glosses both words."
+   "change": "Plain note glosses both words. Changed in is-g03.u6.l23, u7.l26."
   },
   {
    "id": "IS-G03-GEMINI-09",
@@ -1101,7 +1101,7 @@
    "location": "picture register",
    "summary": "Two wordings of the review status on diagrams.",
    "decision": "fixed",
-   "change": "One wording now used."
+   "change": "Same defect as ChatGPT's M088 (medium): one review-status wording is now used on every diagram."
   },
   {
    "id": "IS-G03-GEMINI-16",
