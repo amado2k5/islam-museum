@@ -1,0 +1,280 @@
+id: hd-g04.u7
+number: 7
+slug: unit-7
+title: Care for living things
+question: Who eats from what we plant?
+intro: A seed can feed more than one eater. In this unit you read what reports say about planting and animals. Then you plan gentle care.
+lessons:
+- hd-g04.u7.l25
+- hd-g04.u7.l26
+- hd-g04.u7.l27
+- hd-g04.u7.l28
+likely_error: Thinking that only giving money is charity.
+repair: The report counts what birds, animals and people eat.
+summary_points:
+- A report says eating from a Muslim's plant counts as charity for the planter.
+- Birds, people and animals are named as eaters.
+- A report says there is reward for helping every living creature.
+- Care is gentle. Ask an adult before you touch an animal.
+key_visual: hd-g04-u7-who-eats
+handout:
+  title: My bean plan
+  task: Draw a pot with a young bean plant. Draw who might eat from the plant when it grows. Write four care steps. Then write one sentence about report 2320.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g04.u7.inv
+  title: The bean plan
+  minutes: 15
+  brief: Plan how a young bean plant could grow and who could eat from it. With an adult, care for a young bean plant, or draw the plan. Do not eat seeds or soil. Wash your hands after.
+  steps:
+  - id: look
+    title: Read the report
+    minutes: 5
+    blocks:
+    - type: source
+      ref: h:bukhari-2320
+      teach: A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, is about planting. A Muslim plants. A bird, a person or an animal eats from it. It counts as charity for the planter.
+      applies: Use it to choose who to draw as eaters.
+  - id: plan
+    title: Plan the care
+    minutes: 10
+    blocks:
+    - type: sort
+      id: plan
+      evidence: guided
+      prompt: An adult picks a young bean plant in a pot with holes. What would help it?
+      categories:
+      - id: help
+        label: Helps the bean plant
+      - id: harm
+        label: Harms the bean plant
+      items:
+      - id: light
+        text: Putting it where light reaches
+        category: help
+        feedback: This young bean plant needs light.
+      - id: little
+        text: Giving a little water when dry
+        category: help
+        feedback: A little water helps.
+      - id: flood
+        text: Filling the pot with water daily
+        category: harm
+        feedback: Too much water can harm it.
+      - id: dark
+        text: Keeping it in a closed box
+        category: harm
+        feedback: This young bean plant needs light.
+      hint: Ask what a young plant needs.
+  product: A drawn bean plan, or a care note for a young bean plant.
+  self_check:
+  - My plan shows at least one eater.
+  - My plan has four care steps.
+  - I wrote what report 2320 says in my own words.
+  paper: 'Draw four boxes: bean plant, care, growing, eaters. Write one short line in each box.'
+checks:
+  a:
+    id: hd-g04.u7.ca
+    title: Check A
+    items:
+    - id: hd-g04.u7.ca.1
+      goal: hd-g04.u7.o1
+      kind: recall
+      rationale: Recall of who eats, from lesson 25.
+      type: choice
+      prompt: Which group does report 2320 name as eating from a Muslim's tree or crop?
+      options:
+      - id: three
+        text: A bird, a person or an animal.
+        correct: true
+        feedback: Yes. The report names all three.
+      - id: two
+        text: Only the planter and the planter's family.
+        feedback: The report speaks of a bird, a person or an animal.
+      - id: fish
+        text: A fish, a cloud or a stone.
+        feedback: These are not named in the report.
+      unsure: Picture who could reach the fruit.
+      hint: Which three eaters did the report list?
+    - id: hd-g04.u7.ca.2
+      goal: hd-g04.u7.o2
+      kind: meaning
+      rationale: Meaning of charity in the report, lesson 26.
+      type: choice
+      prompt: In the report, what does it mean that eating from a plant counts as charity?
+      options:
+      - id: gift
+        text: It counts as charity for the planter, even with no food handed over.
+        correct: true
+        feedback: Yes. The planter need not give the food by hand.
+      - id: hand
+        text: It counts only if the planter hands the food to the eater.
+        feedback: The report does not ask the planter to hand food over.
+      - id: seen
+        text: It counts only if the planter sees the eating.
+        feedback: The report does not ask the planter to watch.
+      unsure: Did the report ask the planter to do anything more?
+      hint: Ask what the planter did, and what happened next.
+    - id: hd-g04.u7.ca.3
+      goal: hd-g04.u7.o3
+      kind: source
+      rationale: Source reading on care for creatures, lesson 27.
+      show: h:bukhari-2363-g04
+      type: choice
+      prompt: A report says there is reward for helping every living creature. Which question led to that answer?
+      options:
+      - id: animals
+        text: Is there reward in caring for animals?
+        correct: true
+        feedback: Yes. People asked this after the story of the dog.
+      - id: price
+        text: How much does an animal cost?
+        feedback: The report does not speak of prices.
+      - id: name
+        text: What should a dog be named?
+        feedback: The report does not speak of names.
+      unsure: Read the shown report again.
+      hint: What did the people ask about?
+    - id: hd-g04.u7.ca.4
+      goal: hd-g04.u7.o4
+      kind: apply
+      rationale: Apply the care routine, lesson 28.
+      type: choice
+      prompt: 'A made-up story: Sara''s pot soil feels dry. What is a careful next step?'
+      options:
+      - id: little
+        text: Add a little water, with an adult.
+        correct: true
+        feedback: Yes. Dry soil is a sign to water a little.
+      - id: lots
+        text: Pour in as much water as the pot can hold.
+        feedback: Too much water can harm a plant.
+      - id: shade
+        text: Move it into a dark box and wait.
+        feedback: A plant needs light, and dry soil needs water.
+      unsure: What does dry soil need?
+      hint: Does the plant need a little or a flood?
+    - id: hd-g04.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that only money is charity.
+      type: choice
+      prompt: 'A made-up story: Lea has no money. She plants herbs that a neighbour picks to cook. She is a Muslim. What fits the report?'
+      options:
+      - id: counts
+        text: What the neighbour eats counts as charity for her.
+        correct: true
+        feedback: Yes. The report counts what a person eats, not only money.
+      - id: money
+        text: Only money can be charity, so this is not.
+        feedback: The report speaks of eating from a plant, not of money.
+      - id: sold
+        text: It counts only if she sells the herbs.
+        feedback: The report does not ask for selling.
+      unsure: Does the report speak of money?
+      hint: What did the planter give, and who ate?
+  b:
+    id: hd-g04.u7.cb
+    title: Check B
+    items:
+    - id: hd-g04.u7.cb.1
+      goal: hd-g04.u7.o1
+      kind: recall
+      rationale: Recall of the planter in report 2320.
+      type: choice
+      prompt: Report 2320 says the eating counts as charity for whom?
+      options:
+      - id: planter
+        text: The Muslim who planted.
+        correct: true
+        feedback: Yes. It counts for the planter.
+      - id: bird
+        text: The bird that ate.
+        feedback: The bird eats. The charity counts for the planter.
+      - id: seller
+        text: Whoever sells the seeds.
+        feedback: The report does not speak of a seller.
+      unsure: Who did the planting?
+      hint: Is the charity for the eater or the planter?
+    - id: hd-g04.u7.cb.2
+      goal: hd-g04.u7.o2
+      kind: meaning
+      rationale: What giving a reason means, lesson 26.
+      type: choice
+      prompt: Which is a strong reason for why a bird eating can count as charity?
+      options:
+      - id: report
+        text: A report says eating from a Muslim's plant counts as charity.
+        correct: true
+        feedback: Yes. It points to a source.
+      - id: cute
+        text: Birds are cheerful, so it must be good.
+        feedback: How a bird sounds or looks is not the report's reason.
+      - id: guess
+        text: I just think it sounds right.
+        feedback: A feeling does not show where the idea comes from.
+      unsure: Which choice tells where the idea comes from?
+      hint: Can you point to a source?
+    - id: hd-g04.u7.cb.3
+      goal: hd-g04.u7.o3
+      kind: source
+      rationale: Source use with report 6012.
+      show: h:bukhari-6012
+      type: choice
+      prompt: Read the report. Who does it name as eating from the plant?
+      options:
+      - id: both
+        text: A person or an animal.
+        correct: true
+        feedback: Yes. These are the eaters named here.
+      - id: tree
+        text: Another plant growing nearby.
+        feedback: The report does not say a plant eats.
+      - id: shop
+        text: A basket that holds fruit.
+        feedback: A basket does not eat. The report names a bird, a person or an animal.
+      unsure: Read the shown words slowly.
+      hint: Which words tell you who eats?
+    - id: hd-g04.u7.cb.4
+      goal: hd-g04.u7.o4
+      kind: apply
+      rationale: Apply the care check, lesson 28.
+      type: order
+      prompt: 'A made-up story: a pot is dry. Order the care.'
+      items:
+      - id: check
+        text: Check the soil.
+      - id: water
+        text: Add a little water.
+      - id: wait
+        text: Let it sink in.
+      - id: again
+        text: Check again another day.
+      orders:
+      - - check
+        - water
+        - wait
+        - again
+      why: Look first, then water, let it sink, and come back later.
+      hint: Which step tells you whether water is needed?
+    - id: hd-g04.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a gift of food from a garden without money.'
+      type: choice
+      prompt: 'A made-up story: Musa, a Muslim, sows seeds. A passing animal eats a shoot. A friend says that is only loss. What do you say?'
+      options:
+      - id: charity
+        text: A report says this counts as charity for Musa.
+        correct: true
+        feedback: Yes. An animal eating from the planted seeds is named.
+      - id: loss
+        text: The friend is right, because no money was given.
+        feedback: The report does not require money.
+      - id: only
+        text: It counts only if a person eats it.
+        feedback: The report names animals too.
+      unsure: Did the report speak only of people?
+      hint: Who does the report name as eaters?
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }

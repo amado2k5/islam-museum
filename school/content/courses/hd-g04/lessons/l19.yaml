@@ -1,0 +1,175 @@
+id: hd-g04.u5.l19
+unit: hd-g04.u5
+number: 19
+slug: full-measure
+title: Full measure
+question: What is full measure?
+outcome:
+  id: hd-g04.u5.o3
+  can: tell a full measure from a short one and say what the verses ask
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: measure
+  term: measure
+  plain: to find how much of something there is
+- id: full
+  term: full measure
+  plain: the whole amount that was promised
+- id: balance
+  term: balance
+  plain: a tool with two pans used for weighing
+sources:
+- q:17:35
+- q:26:181-183
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend shop sells rice by the scoop. A buyer asks for one full scoop. The seller's scoop is filled only part of the way.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Has the buyer received what was asked for?
+    options:
+    - id: 'no'
+      text: No. The scoop is not full.
+      correct: true
+      feedback: Keep this idea in mind. The verses will help you check it.
+    - id: 'yes'
+      text: Yes. There is some rice in the scoop.
+      feedback: Some rice is not the same as a full scoop. Look again.
+    - id: same
+      text: It does not matter if the bag looks large.
+      feedback: A large bag does not fill the scoop. Think about what was asked.
+    unsure: What exactly did the buyer ask for?
+    hint: Compare what was asked with what was given.
+- id: read
+  title: Read the verses
+  minutes: 3
+  blocks:
+  - { type: figure, asset: hd-g04-pic-scales, caption: "A balance has two pans." }
+  - type: text
+    text: "In plain words first: give the full amount and weigh fairly. Do no harm."
+  - type: source
+    ref: q:17:35
+    teach_heading: What it says
+    teach: This verse says to give full measure when you measure. It says to weigh with a right balance. That is fitting, and better in the end.
+    applies: 'We use it for the rice scoop: a full scoop means full.'
+  - type: source
+    ref: q:26:181-183
+    teach_heading: What it says
+    teach: 'These verses say: give full measure and do not give less than is due. Weigh with a true balance. Do not wrong people in their goods or do harm in the land.'
+    applies: Giving a little less is taking something that belongs to the buyer.
+  - type: gloss
+    term: measure
+  - type: gloss
+    term: full
+  - type: gloss
+    term: balance
+  - type: figure
+    asset: hd-g04-u5-scoops
+    caption: Two measuring cups. Look at the marked line.
+  - type: example
+    title: A worked example
+    setup: A pretend buyer asks for a full cup of beans.
+    moves:
+    - label: Fill
+      text: The seller fills the cup up to the line.
+    - label: Show
+      text: The seller lets the buyer watch.
+    - label: Check
+      text: The amount matches what was asked.
+- id: try
+  title: Compare two scoops
+  minutes: 3
+  blocks:
+  - type: text
+    text: A scoop can be full or only partly full. Before weighing, check that the two empty pans are level. In both cases the buyer trusts the seller. Full measure means the buyer receives the whole amount. This matters each time, for a small sale or a large one.
+  - type: sort
+    id: scoops
+    evidence: guided
+    prompt: Which acts help give the right amount?
+    categories:
+    - id: full
+      label: Helps give the right amount
+    - id: short
+      label: Makes the measure misleading
+    items:
+    - id: i1
+      text: Filling the cup up to the line.
+      category: full
+      feedback: The buyer gets the whole amount.
+    - id: i2
+      text: Leaving a gap at the top and hiding it with a hand.
+      category: short
+      feedback: The buyer gets less than was asked.
+    - id: i3
+      text: Putting a stone in the bean pan in place of some beans.
+      category: short
+      feedback: The stone counts as weight, so the buyer gets fewer beans.
+    - id: i4
+      text: Checking that both empty pans are level first.
+      category: full
+      feedback: This helps. The amount must still be right too.
+    hint: 'Ask: does this help the buyer get the whole amount?'
+- id: own
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: ribbon
+    evidence: independent
+    prompt: A pretend seller cuts ribbon. The buyer pays for one long stick's length. What fits the verses?
+    options:
+    - id: match
+      text: Cut the ribbon to the whole length of the stick.
+      correct: true
+      feedback: Yes. The buyer gets the full amount.
+    - id: short
+      text: Cut it a little short, since nobody will check.
+      feedback: That gives less than is due, even if nobody sees.
+    - id: guess
+      text: Cut it by eye and call it the right length.
+      feedback: A guess may come out short. The seller can use the stick.
+    unsure: How can the seller be sure of the length?
+    hint: Think about what the stick is for.
+    reason:
+      prompt: Why is that right?
+      options:
+      - id: due
+        text: The buyer gets all that is due.
+        correct: true
+        feedback: Yes. The verses say not to give less.
+      - id: fast
+        text: It is the quickest way to cut.
+        feedback: The verses are about full measure, not speed.
+      - id: neat
+        text: A neat cut looks good on the table.
+        feedback: A neat piece can still be too short.
+    retry:
+      prompt: A pretend seller fills a jug of juice for a buyer who paid for a full jug. What fits?
+      options:
+      - id: top
+        text: Fill the jug to its full mark.
+        correct: true
+        feedback: Yes. That is full measure.
+      - id: ice
+        text: Fill it mostly with ice so it looks full.
+        feedback: It looks full, but the juice is less than due.
+      - id: less
+        text: Stop halfway and smile.
+        feedback: A smile does not add the missing juice.
+recall:
+- id: hd-g04.u5.l19.r1
+  q: What do the verses say about measure?
+  a: Give full measure and do not give less than is due.
+- id: hd-g04.u5.l19.r2
+  q: What kind of balance should be used for weighing?
+  a: A right and true balance.
+paper:
+  title: Two scoops
+  text: Draw two scoops side by side. Fill one to the top and one part of the way. Label each one full or short.

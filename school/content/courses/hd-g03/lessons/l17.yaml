@@ -1,0 +1,159 @@
+id: hd-g03.u5.l17
+unit: hd-g03.u5
+number: 17
+slug: brother-to-a-muslim
+title: A dropped bag
+question: What does this report call a Muslim?
+outcome:
+  id: hd-g03.u5.o1
+  can: say what the report calls a Muslim, and give one way a brother acts
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+- id: brother
+  term: brother
+  plain: here, a fellow Muslim
+sources:
+- h:bukhari-2442-g03
+steps:
+- id: open
+  title: A bag on the floor
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf walks into class. A boy from another group trips by the door. His school bag falls. A pencil and a notebook slide out. Some children keep walking. Yusuf stops and bends down. He picks up the notebook. "Here you are," he says.
+  - type: figure
+    asset: is-g03-school-bag
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think Yusuf does next?
+    options:
+    - id: help
+      text: He helps pick up the other things.
+      correct: true
+      feedback: Yes. He has already stopped to help. He can finish the job.
+    - id: laugh
+      text: He laughs and walks away.
+      feedback: Look again. Yusuf stopped and bent down to help.
+    - id: keep
+      text: He keeps the pencil for himself.
+      feedback: The pencil is not his. Think about what he says as he gives.
+    unsure: Look at the last two things Yusuf does.
+    hint: He has just given back the notebook.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *report* is words passed on about what was said or done. This one tells what Prophet Muhammad said. It uses the word *brother*. Here it does not only mean a brother in one home. It means a fellow Muslim too. We can be kind to everyone.
+
+
+      Read the report slowly. Look for two ways a brother acts.'
+  - type: source
+    ref: h:bukhari-2442-g03
+    teach_heading: What the report says
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. A brother does not wrong him. Whoever helps his brother in need, Allah helps him. This is part of a longer report.
+    applies: So the report gives two ideas. Do not wrong him. Help him.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: brother
+  - type: example
+    title: Watch how
+    setup: Maryam sees a girl drop her crayons.
+    moves:
+    - label: Do no wrong
+      text: Maryam does not tease her or grab a crayon.
+    - label: Help
+      text: Maryam kneels and helps gather them up.
+- id: picture
+  title: Two ideas in a picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the picture. The word brother is in the middle. Around it are ideas from the report.
+  - type: figure
+    asset: hd-g03-u5-brother-ring
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each act. Is it like a brother in the report?
+    categories:
+    - id: 'yes'
+      label: Like a brother
+    - id: 'no'
+      label: Not like a brother
+    items:
+    - id: share
+      text: Lend a pencil
+      category: 'yes'
+      feedback: Lending helps someone who needs a pencil.
+    - id: hide
+      text: Hide his shoe
+      category: 'no'
+      feedback: Hiding a shoe wrongs him. The report says not to.
+    - id: carry
+      text: Ask to help carry books
+      category: 'yes'
+      feedback: Asking first is a kind way to help.
+    - id: mock
+      text: Laugh when he falls
+      category: 'no'
+      feedback: Laughing at him does him wrong. It does not help.
+    hint: 'Ask: does this help him, or wrong him?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ali cannot open his lunch box. What would a brother in the report do?
+    options:
+    - id: offer
+      text: Offer to help him open it.
+      correct: true
+      feedback: Yes. Offering help is kind and fits the report.
+    - id: grab
+      text: Grab the box and take his food.
+      feedback: Taking his food wrongs him. The report says not to.
+    - id: tell
+      text: Tell others that Ali is weak.
+      feedback: That hurts Ali and does not open the box.
+    reason:
+      prompt: Why does this fit the report?
+      options:
+      - id: both
+        text: It helps him and does him no wrong.
+        correct: true
+        feedback: Yes. That matches both ideas.
+      - id: win
+        text: It makes the helper look the best.
+        feedback: The report is about the brother being helped, not showing off.
+    unsure: Which choice helps Ali with his problem?
+    hint: 'Think of the two ideas: no wrong, and help.'
+    retry:
+      prompt: Hana cannot reach her coat. What fits the report?
+      options:
+      - id: reach
+        text: Ask if she would like help, or find a grown-up.
+        correct: true
+        feedback: Yes. That helps her safely and kindly.
+      - id: push
+        text: Push past her to get your own coat.
+        feedback: That leaves her without help and may knock her.
+recall:
+- id: hd-g03.u5.l17.r1
+  q: What does the report call a Muslim?
+  a: A brother to a Muslim.
+- id: hd-g03.u5.l17.r2
+  q: Name one thing a brother does not do.
+  a: He does not wrong him.
+paper:
+  title: Two hands
+  text: Draw a thing a friend may need, such as a book. Write how a helper asks first. Say why it fits the report.

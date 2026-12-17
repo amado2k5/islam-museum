@@ -1,0 +1,156 @@
+id: hd-g04.u1.l4
+unit: hd-g04.u1
+number: 4
+slug: where-the-sunnah-is-found
+title: Where is it found?
+question: Where is the Sunnah found?
+outcome:
+  id: hd-g04.u1.o4
+  can: say what a report is for when we learn the Sunnah
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: sunnah
+  term: Sunnah
+  plain: what Prophet Muhammad taught and did
+- id: report
+  term: report
+  plain: words passed on to tell what Prophet Muhammad said or did
+sources:
+- h:bukhari-67
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. Noor was not at the class talk. Her friend was there and heard it.
+  - type: text
+    text: Noor does not want to guess. She wants to know what was really said. She also wants to know where it came from.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How could Noor learn what was taught?
+    options:
+    - id: pass
+      text: Someone who heard it could tell her carefully.
+      correct: true
+      feedback: Yes. Passing on helps people who were not there.
+    - id: guess
+      text: She could ask a friend who was also away.
+      feedback: That friend did not hear it either.
+    - id: wait
+      text: She could read a poster about another talk.
+      feedback: Another talk may say different things.
+    unsure: Who heard the talk?
+    hint: Think about how words can travel from one person to another.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-library-shelf, caption: "Books on a shelf. Many reports are kept in books." }
+  - type: source
+    ref: h:bukhari-67
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 67), narrated by Abu Bakrah, says this. In a speech, Prophet Muhammad asked those present to tell those who were away. An absent person may understand it better than one who heard it.
+    applies: This is why passing on matters. We still pass it on carefully, and say where it comes from.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: sunnah
+  - type: figure
+    asset: hd-g04-u1-pass-on
+    caption: 'A teaching picture: how a teaching can reach us.'
+  - type: text
+    text: Reports tell us about the Sunnah. Many are kept in books. One trusted book of reports is Sahih al-Bukhari. Just finding a saying is not enough.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. A student has a new report to share.
+    moves:
+    - label: Say where
+      text: She says, "A report in Sahih al-Bukhari, number 67, says this."
+    - label: Say it carefully
+      text: She tells the meaning in her own words.
+    - label: Say no more
+      text: She does not add new things.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: A report has a job. It passes on what Prophet Muhammad said or did. When you share one, say where it is from. You might give the book and the number. Then another person can check it. That is careful, and it is kind to the listener.
+  - type: choice
+    id: purpose
+    evidence: guided
+    prompt: What is a report like number 67 for?
+    options:
+    - id: learn
+      text: To pass on what Prophet Muhammad taught, so others learn.
+      correct: true
+      feedback: Yes. It carries the teaching to people who were not there.
+    - id: saying
+      text: To collect any old saying people like.
+      feedback: A report is not just any saying. It tells about what he said or did.
+    - id: game
+      text: To answer every question about your own life.
+      feedback: A report is not a personal answer. Ask a trusted adult about your own questions.
+    unsure: What did he ask those present to do?
+    hint: Think about who the message was meant to reach.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: Adam finds an old saying on a mug. Is it part of the Sunnah?'
+    options:
+    - id: check
+      text: We cannot tell yet. He needs a report from a trusted collection.
+      correct: true
+      feedback: Yes. A saying needs a trusted report before we call it Sunnah.
+    - id: old
+      text: Yes, because the saying is very old.
+      feedback: Old does not mean Sunnah. Ask who said or did it.
+    - id: nice
+      text: Yes, because it sounds kind.
+      feedback: A kind sound does not show where it came from.
+    unsure: What makes something part of the Sunnah?
+    hint: Ask where the words came from.
+    reason:
+      prompt: What is the best reason?
+      options:
+      - id: source
+        text: Sunnah is what Prophet Muhammad taught and did, and reports tell us.
+        correct: true
+        feedback: Yes. The mug does not show a report.
+      - id: mug
+        text: The words are not written in old-fashioned language.
+        feedback: The style of the words does not show where they came from.
+      - id: many
+        text: Lots of people own the mug.
+        feedback: Many owners do not make a saying a report.
+    retry:
+      prompt: A made-up poster says, "Early birds catch worms." What should you say?
+      options:
+      - id: notsunnah
+        text: It is a saying. I need a report before I call it Sunnah.
+        correct: true
+        feedback: Yes. A saying is not Sunnah just because people know it.
+      - id: 'yes'
+        text: It is Sunnah, because grown-ups say it.
+        feedback: Grown-ups say many things. Sunnah is about Prophet Muhammad.
+      - id: old
+        text: It is Sunnah, because it is old.
+        feedback: Old is not the test. Look for what he taught or did.
+recall:
+- id: hd-g04.u1.l4.r1
+  q: What did Prophet Muhammad ask those present to do, in report number 67?
+  a: To tell what he said to those who were away.
+- id: hd-g04.u1.l4.r2
+  q: Where can reports about the Sunnah be found?
+  a: In books of reports, such as Sahih al-Bukhari.
+paper:
+  title: Where it is found
+  text: 'Draw three boxes joined by arrows: "what he taught", "report" and "book". Write "Sahih al-Bukhari" by the book box.'

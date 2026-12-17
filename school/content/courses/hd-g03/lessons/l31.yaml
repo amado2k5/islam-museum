@@ -1,0 +1,166 @@
+id: hd-g03.u8.l31
+unit: hd-g03.u8
+number: 31
+slug: who-reported-each
+title: Three teachings, three tellers
+question: Who reported each of these?
+outcome:
+  id: hd-g03.u8.o3
+  can: match three narrators to three teachings
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: narrator
+  term: narrator
+  plain: a person who passes on a report
+- id: teaching
+  term: teaching
+  plain: the message the report teaches
+sources:
+- h:bukhari-1-g03
+- h:bukhari-13-g03
+- h:bukhari-6021-g03-hd
+steps:
+- id: open
+  title: Three cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: Books sit on a small shelf. Each book has a plain cover. Samira has three cards. Each card shows one teaching. Three names lie beside them. "I must match each name to its card," she says. She reads slowly.
+  - type: figure
+    asset: hd-g03-bookshelf
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What will Samira do?
+    options:
+    - id: match
+      text: Match each name to a teaching.
+      correct: true
+      feedback: Yes. That is what she says.
+    - id: paint
+      text: Copy the longest card.
+      feedback: Her job is about cards and names.
+    - id: count
+      text: Put the cards in size order.
+      feedback: Look again at what she must match.
+    unsure: Read what she says aloud.
+    hint: It is about names and cards.
+- id: read
+  title: Read three reports
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. A *teaching* is its message. Each report here is in al-Bukhari''s book. Read all three before you match.
+
+
+      Read slowly and match one at a time. Each name goes with only one teaching here. If you are not sure, look back at the report. You can point to each name.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: First report
+    teach: Umar ibn al-Khattab told it. Prophet Muhammad taught that actions go by their intentions.
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: Second report
+    teach: Anas ibn Malik told it. Prophet Muhammad taught that full faith includes this. You want for your brother what you want for yourself.
+  - type: source
+    ref: h:bukhari-6021-g03-hd
+    teach_heading: Third report
+    teach: Jabir ibn Abdullah told it. Prophet Muhammad said that every good deed is charity.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: teaching
+  - type: example
+    title: Watch how
+    setup: Samira takes the first card.
+    moves:
+    - label: Read the teaching
+      text: '"Actions go by their intentions."'
+    - label: Find the narrator
+      text: She finds Umar ibn al-Khattab.
+- id: picture
+  title: Three names
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows three names. Each one told one of the reports.
+  - type: figure
+    asset: hd-g03-u8-match-ring
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match each teaching to who told it.
+    categories:
+    - id: umar
+      label: Umar ibn al-Khattab
+    - id: anas
+      label: Anas ibn Malik
+    - id: jabir
+      label: Jabir ibn Abdullah
+    items:
+    - id: int
+      text: Actions go by intentions
+      category: umar
+      feedback: Umar told this one.
+    - id: bro
+      text: Want for your brother what you want for yourself
+      category: anas
+      feedback: Anas told this one.
+    - id: deed
+      text: Every good deed is charity
+      category: jabir
+      feedback: Jabir told this one.
+    hint: Look back at each report above.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who told that actions go by their intentions?
+    options:
+    - id: umar
+      text: Umar ibn al-Khattab
+      correct: true
+      feedback: Yes. He told this report.
+    - id: anas
+      text: Anas ibn Malik
+      feedback: Anas told about wanting for your brother what you want.
+    - id: jabir
+      text: Jabir ibn Abdullah
+      feedback: Jabir told that every good deed is charity.
+    reason:
+      prompt: How can you be sure?
+      options:
+      - id: card
+        text: The report names him as its teller.
+        correct: true
+        feedback: Yes. The name is on the report.
+      - id: guess
+        text: It was the first name I read.
+        feedback: Reading it first does not show who told it.
+    unsure: Which report speaks of this teaching?
+    hint: Match the teaching with its own report.
+    retry:
+      prompt: Who told that every good deed is charity?
+      options:
+      - id: jab
+        text: Jabir ibn Abdullah
+        correct: true
+        feedback: Yes. He told it.
+      - id: um
+        text: Umar ibn al-Khattab
+        feedback: He told about intentions.
+recall:
+- id: hd-g03.u8.l31.r1
+  q: Who told about intentions?
+  a: Umar ibn al-Khattab.
+- id: hd-g03.u8.l31.r2
+  q: Who told about every good deed?
+  a: Jabir ibn Abdullah.
+paper:
+  title: Three lines
+  text: Draw three boxes with teachings. Draw three name cards. Join each name to its box.

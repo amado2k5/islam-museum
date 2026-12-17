@@ -532,3 +532,4 @@ No person has checked any of these.
 - Applying 4:58 (deposits) to promises, and 8:27 to telling early; the advice never to keep an unsafe secret.
 - The moon-shape order as seen from the north.
 - `is-g04` after review: that the Prophet\'s night-of-first-revelation fear is told calmly; the statement that children who are not old enough need not fast; the Zakat al-Fitr differences (timing, money); Hajj once in a life for those able; the meaning of Eid al-Adha is left out because no source in the course states it.
+- `hd-g04` after review: the chain of al-Bukhari 6094 names only Abdullah; "cheating is not his way" is a restatement of Muslim 102; safety wording for animals and wells; the Qur'an plain-English notes.

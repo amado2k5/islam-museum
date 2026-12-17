@@ -1,0 +1,156 @@
+id: hd-g04.u2.l8
+unit: hd-g04.u2
+number: 8
+slug: tell-those-away
+title: Tell those away
+question: Why tell people who were not there?
+outcome:
+  id: hd-g04.u2.o4
+  can: choose what a listener should do with a teaching, and say why
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/hd-g04/review-log.json" }
+terms:
+- id: present
+  term: present
+  plain: there when something happens
+- id: absent
+  term: absent
+  plain: not there when something happens
+sources:
+- h:bukhari-67
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: This story is made up. Maya hears a talk about kindness. Her cousin was not there.
+  - type: text
+    text: Maya thinks about the part she understood well. She wants to tell it just as she heard it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Maya do with what she heard?
+    options:
+    - id: tell
+      text: Tell her cousin, as carefully as she can.
+      correct: true
+      feedback: Yes. Telling can help the cousin learn. Keep this in mind.
+    - id: keep
+      text: Say nothing, because her cousin was not there.
+      feedback: Being away does not stop her cousin learning.
+    - id: change
+      text: Tell it, and fill gaps with her own ideas.
+      feedback: Added ideas are not what was said.
+    unsure: Who did not hear it?
+    hint: Think about what helps the cousin.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-travel-bag, caption: "Someone who is away misses a talk. A picture of today." }
+  - type: source
+    ref: h:bukhari-67
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 67), narrated by Abu Bakrah, says this. In a speech, Prophet Muhammad asked those present to tell those who were away. He said an absent person may understand it better than one who heard it.
+    applies: He said this to people at that speech. Today many Muslims share good teaching with care and name the source.
+  - type: gloss
+    term: present
+  - type: gloss
+    term: absent
+  - type: figure
+    asset: hd-g04-u2-pass-further
+    caption: 'A teaching picture: from the present to the absent.'
+  - type: text
+    text: A new listener may think about it well. You can share with someone who would like to hear. A grown-up can help.
+  - type: example
+    title: A made-up example
+    setup: This story is made up. Ali hears a report in class.
+    moves:
+    - label: Listen
+      text: He listens with care.
+    - label: Check
+      text: He asks the teacher to say the number again.
+    - label: Tell
+      text: He tells his aunt and names the source.
+- id: try
+  title: Try it
+  minutes: 2
+  blocks:
+  - type: text
+    text: Prophet Muhammad gave a reason. A person who was away may understand it better than one who heard it. So do not decide that a new listener cannot understand. Tell it with care, and say where it is from. Do not add your own parts to it.
+  - type: choice
+    id: listener
+    evidence: guided
+    prompt: Which person acts in the way report 67 asks?
+    options:
+    - id: pass
+      text: One who carefully tells an absent person the teaching.
+      correct: true
+      feedback: Yes. That passes it on.
+    - id: hold
+      text: One who says, "You had to be there."
+      feedback: The report asks people to tell those who were away.
+    - id: add
+      text: One who adds new parts while telling.
+      feedback: Adding parts changes the teaching.
+    unsure: What did he ask those present to do?
+    hint: Think about who should hear it next.
+- id: new
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: new-case
+    evidence: independent
+    prompt: 'A made-up story: Ben thinks, "My brother was away, so it is not for him." What do you say?'
+    options:
+    - id: for
+      text: Share it carefully if he would like to hear, or ask a grown-up to help.
+      correct: true
+      feedback: Yes. Being away does not mean he cannot understand.
+    - id: not
+      text: Do not share it even if he asks, because he was not there.
+      feedback: The report speaks of passing teaching to those away.
+    - id: late
+      text: Tell him at once, adding ideas so he likes it.
+      feedback: Added ideas change the teaching. Choose a good moment too.
+    unsure: Who did the report want to reach?
+    hint: Look at the word "absent" in the lesson.
+    reason:
+      prompt: Why can it be for Ben's brother too?
+      options:
+      - id: better
+        text: An absent person may understand it better than one who heard it.
+        correct: true
+        feedback: Yes. That reason is in the report.
+      - id: proud
+        text: Everyone must repeat every talk all day.
+        feedback: The report does not say that. It speaks of one speech.
+      - id: forget
+        text: Ben will forget it unless he tells it.
+        feedback: That may happen, but the report gives another reason.
+    retry:
+      prompt: 'A made-up story: Zara thinks her friend is too new to need it. What is best?'
+      options:
+      - id: tell
+        text: Tell her carefully. A new listener may understand it well.
+        correct: true
+        feedback: Yes. Do not decide for her that she cannot.
+      - id: skip
+        text: Skip it, since new people cannot understand.
+        feedback: The report says an absent person may understand it better.
+      - id: brag
+        text: Tell it, but swap hard parts for your own ideas.
+        feedback: Pass on the teaching as it is. Ask a grown-up about hard parts.
+recall:
+- id: hd-g04.u2.l8.r1
+  q: What did Prophet Muhammad ask those present to do?
+  a: To tell those who were absent.
+- id: hd-g04.u2.l8.r2
+  q: Why might that help?
+  a: An absent person may understand it better than one who heard it.
+paper:
+  title: Pass it on note
+  text: Fold a sheet into a small letter. Write "Sahih al-Bukhari, 67" and tell its meaning in two short sentences. Label it "my words".
