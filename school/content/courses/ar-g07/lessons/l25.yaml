@@ -1,0 +1,137 @@
+id: ar-g07.u7.l25
+unit: ar-g07.u7
+number: 25
+slug: asking-where-the-mosque-is
+title: Asking where a place is
+question: How do I ask where something is?
+outcome:
+  id: ar-g07.u7.o1
+  can: ask where a place is and match the answer to the question
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: qword, term: question word, plain: "a word such as where that turns a sentence into a question" }
+  - { id: placeword, term: place word, plain: "a word such as behind or beside that says where one thing is from another" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A visitor at the desk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia works at the information desk of a made-up library. A visitor comes up with a paper map. He wants the museum, and he asks in Arabic: {w:ayna-mathaf}
+      - type: choice
+        id: predict-ayna
+        evidence: predict
+        prompt: "The second word, al-matḥafu, means the museum. What do you think the first word, ayna, asks?"
+        options:
+          - { id: where, text: "Where something is, so he wants to know the place.", correct: true, feedback: "Yes. A person holding a map and naming a place is asking where it is." }
+          - { id: when, text: "When something opens, so he wants to know the time.", feedback: "He could want that too, but he holds a map and looks for the place. Read on to check ayna." }
+          - { id: cost, text: "How much something costs, so he wants to know the price.", feedback: "Nothing in the scene is about money. He is looking for a place." }
+        unsure: "Think about what a person with a map most likely needs to find out."
+        hint: "Ask what a map helps you learn."
+
+  - id: read
+    title: Where, and how to answer
+    minutes: 5
+    blocks:
+      - type: words
+        title: Questions and answers
+        entries: [ayna-mathaf, ayna-masjid, ayna-madrasa, it-is-beside, it-f-behind]
+      - type: gloss
+        term: qword
+      - type: text
+        text: |
+          {w:ayna} is the question word. Put it first, then name the place. The place ends in -u: al-matḥafu, al-masjidu. You can tell a question apart from an answer by this first word.
+
+          An answer can begin with {w:huwa} for a masculine thing or {w:hiya} for a feminine thing. In this course the mosque and the museum take huwa, and the school takes hiya.
+
+          So an answer names the thing with huwa or hiya, then says where it is.
+      - type: gloss
+        term: placeword
+      - type: text
+        text: |
+          After the place word comes the place you measure from, with the ending -i: behind the mosque is {w:khalfa} al-masjidi. Listen for the place word. It tells you where to look.
+
+          The landmark is the place you already know. The place you are asking for is the one huwa or hiya points back to.
+      - type: example
+        title: A worked example
+        setup: "A visitor wants the mosque. It stands next to the library."
+        moves:
+          - { label: Ask, text: "Start with ayna, then name what you want: {w:ayna-masjid}" }
+          - { label: Choose it, text: "The mosque takes huwa in this course." }
+          - { label: Answer, text: "Name the place word and the landmark: {w:it-is-beside}." }
+      - type: more
+        title: Where this comes from
+        text: "The patterns for place words and the ending after them follow Thatcher's grammar, restated in simple words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Put the talk in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: desk-talk
+        evidence: guided
+        prompt: "These five lines make one short talk at the desk. Put them in order."
+        items:
+          - { id: hello, text: "Greet: {w:salam}" }
+          - { id: ask, text: "Ask: {w:ayna-masjid}" }
+          - { id: tell, text: "Answer: {w:it-is-beside}" }
+          - { id: thanks, text: "Thank: {w:shukran}" }
+          - { id: welcome, text: "Reply to the thanks: {w:afwan}" }
+        orders:
+          - [hello, ask, tell, thanks, welcome]
+        why: "A greeting opens the talk. The answer needs a question before it, and the reply to thanks comes after the thanks."
+        hint: "Each line's label says what it does. Which one needs another before it?"
+
+  - id: repair
+    title: Check before you walk
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A visitor hears {w:it-f-behind} and walks to the front of the mosque. He heard the word mosque and stopped listening before the rest of the answer. Fix it: find the place word first. {w:khalfa} means behind, so he goes to the back.
+      - type: safety
+        title: Asking for the way safely
+        text: |
+          If you need the way, ask a staff member or go with a trusted adult. Never follow a stranger somewhere. If anyone makes you feel unsafe or afraid, tell a trusted adult straight away. If that person does not help, ask another; in immediate danger, contact emergency services.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: school-answer
+        evidence: independent
+        prompt: "At a made-up community centre someone asks {w:ayna-madrasa} The school is at the back of the mosque. Which line answers?"
+        options:
+          - { id: behind, text: "{w:it-f-behind}", correct: true, feedback: "Yes. hiya points to the school, and khalfa al-masjidi says behind the mosque." }
+          - { id: beside, text: "{w:it-is-beside}", feedback: "This says a masculine thing is beside the library. The school is feminine here, and no library was named." }
+          - { id: landmark, text: "{w:khalfa-madrasa}", feedback: "This says behind the school. The school is what the visitor wants, not the landmark." }
+        reason:
+          prompt: Why does that line answer the question?
+          options:
+            - { id: fit, text: "It uses hiya for the school, then says behind the mosque.", correct: true, feedback: "Yes. Both the thing and the landmark are right." }
+            - { id: first, text: "It names the mosque, and the mosque was asked about first.", feedback: "Nobody asked about the mosque. It is only the landmark." }
+            - { id: huwa, text: "It uses huwa for the school, then says behind the mosque.", feedback: "Read the first word again: it is hiya, not huwa." }
+        unsure: "Which place was asked about, and which place helps you find it?"
+        hint: "Check the first word and the landmark."
+        retry:
+          prompt: "Another one. Someone asks {w:ayna-masjid} The mosque is next to the library. Which line answers?"
+          options:
+            - { id: ok, text: "{w:it-is-beside}", correct: true, feedback: "Yes. huwa for the mosque, then beside the library." }
+            - { id: f, text: "{w:it-f-behind}", feedback: "This uses hiya and talks about behind the mosque. The mosque is the thing asked about." }
+            - { id: bare, text: "{w:bijanib-maktaba}", feedback: "This says beside the library but leaves out the word for it, so it is not a full answer here." }
+
+recall:
+  - { id: ar-g07.u7.l25.r1, q: "Which question word means where, and where does it go?", a: "{w:ayna} means where. It goes first, before the place." }
+  - { id: ar-g07.u7.l25.r2, q: "How do you ask where the mosque is?", a: "{w:ayna-masjid}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a mosque and a library as two labelled boxes side by side. Copy {w:ayna-masjid} above them. Under it, copy the answer {w:it-is-beside}. Circle the place word. Then swap the boxes so that the school is behind the mosque, and copy {w:ayna-madrasa} and {w:it-f-behind}.

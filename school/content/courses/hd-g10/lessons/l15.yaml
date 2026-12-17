@@ -1,0 +1,180 @@
+id: hd-g10.u4.l15
+unit: hd-g10.u4
+number: 15
+slug: hidden-defect-or-irregular
+title: Problems that do not show at a glance
+question: What are a hidden defect and an irregular report?
+outcome:
+  id: hd-g10.u4.o15
+  can: sort invented cases into hidden defect, irregular, or neither
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: defect
+  term: hidden defect
+  plain: a concealed flaw in a report that harms it
+- id: irregular
+  term: irregular report
+  plain: an accepted narrator goes against one to be preferred; there are other definitions
+- id: stronger
+  term: stronger narrator
+  plain: one whom scholars rely on more than the other in the comparison
+sources:
+- w:ibn-hajar-nuzha
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Two invented reports look tidy. Every name is in place. A specialist studies the first and finds a flaw nobody saw at once. In the second, an accepted narrator says something that cannot be squared with what a more reliable one says.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can a chain that looks complete still have a problem?
+    options:
+    - id: 'yes'
+      text: Yes. Some problems appear only after closer study or comparison.
+      correct: true
+      feedback: Yes. That is why the definition of a sound report mentions them.
+    - id: 'no'
+      text: No. A complete list of names proves that the report is right.
+      feedback: A list of names can look complete and still have a flaw.
+    - id: maybe
+      text: Only if the last name on the list belongs to someone unfamiliar.
+      feedback: An unfamiliar name is not what the lesson's two problems are about.
+    unsure: Think of a tidy sum with a wrong step in it. How would you find the mistake?
+    hint: Ask what a second look or a comparison could show.
+- id: read
+  title: Read the two terms
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: defect
+  - type: gloss
+    term: irregular
+  - type: gloss
+    term: stronger
+  - type: text
+    text: Ibn Hajar describes two problems. A report with a *hidden defect* carries a flaw that is not on the surface, and the flaw harms the report. An *irregular* report is one in which a narrator whom scholars accept goes against someone *stronger*, meaning more to be preferred. He also notes that another definition is used.
+  - type: text
+    text: 'The two can be easy to mix up, since both are problems a tidy list of names may not show. For sorting here, ask: does the case speak of a concealed flaw, or of an accepted narrator against a stronger one, where both cannot be right? Real cases need specialists; yours are invented and state their clue.'
+  - type: text
+    text: 'Neither definition says that anyone lied. An accurate person can still make a slip. The words name what was found: a concealed harmful flaw, or a disagreement with someone stronger. When you read such a word, ask who said it, about which report, and what problem the word points to. Keep your sentence to that problem and no further. That is a sentence you can defend. If you do not know, say so.'
+  - type: example
+    title: A worked example
+    setup: 'Invented case: "Narrator A, whom scholars accept, says the only meeting was on the first day. Narrator B, relied on more, says the second."'
+    moves:
+    - label: Look for a clue
+      text: An accepted narrator and a stronger one cannot both be right.
+    - label: Name the term
+      text: A's report is irregular, on the definition given.
+    - label: Say the limit
+      text: It does not show that A lied.
+  - type: more
+    title: Where this comes from
+    text: The two terms are explained in Ibn Hajar's Nuzhat al-Nazar. The other definition he notes is not part of this lesson.
+    source: w:ibn-hajar-nuzha
+- id: try
+  title: Sort the cases
+  minutes: 5
+  blocks:
+  - type: sort
+    id: cases
+    evidence: guided
+    prompt: Sort these invented cases.
+    categories:
+    - id: hidden
+      label: Hidden defect
+    - id: irr
+      label: Irregular
+    - id: neither
+      label: Neither shown
+    items:
+    - id: i1
+      text: The names look joined, but long study uncovers a concealed flaw that harms it.
+      category: hidden
+      feedback: The flaw is concealed and harmful.
+    - id: i2
+      text: A trusted narrator says the only meeting was on Monday; a stronger one says it was on Friday.
+      category: irr
+      feedback: He disagrees with someone stronger.
+    - id: i3
+      text: One link is plainly left empty on the page.
+      category: neither
+      feedback: A gap you can see at once is neither of these two.
+    - id: i4
+      text: A careful reader finds no fault and no disagreement to report.
+      category: neither
+      feedback: Nothing in the case shows either problem.
+    - id: i5
+      text: Narrator C, usually accepted, gives a number that cannot be squared with a more reliable narrator's.
+      category: irr
+      feedback: A disagreement with a stronger narrator is the clue.
+    hint: Is there a clue about concealment, about a disagreement with someone stronger, or about neither?
+- id: repair
+  title: Meet the mistake
+  minutes: 3
+  blocks:
+  - type: choice
+    id: repair-liar
+    evidence: guided
+    prompt: 'A note says: "Irregular means that the narrator lied." Which correction is best?'
+    options:
+    - id: diff
+      text: It means an accepted narrator went against a stronger one; that alone does not show lying.
+      correct: true
+      feedback: Yes. A mistake and a lie are different things.
+    - id: same
+      text: It means he copied someone else exactly, without any change.
+      feedback: An irregular report differs from a stronger one.
+    - id: short
+      text: It means the report is shorter than other reports of its kind.
+      feedback: Length is not part of the definition.
+    unsure: 'What does the definition speak about: honesty or disagreement?'
+    hint: Read the definition again and keep to its words.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: An invented score sheet looks complete and neat. A judge studying the originals finds that one number was quietly moved from another player's line, which spoils the total. Which term is the nearest comparison?
+    options:
+    - id: hidden
+      text: 'Hidden defect: a concealed flaw that harms what looked complete.'
+      correct: true
+      feedback: Yes. The flaw was not visible on the surface.
+    - id: irr
+      text: 'Irregular: a weaker scorer disagrees with a stronger one.'
+      feedback: No second scorer is mentioned.
+    - id: gap
+      text: 'A sent report: a link is missing on the sheet.'
+      feedback: Nothing is missing that anyone could see.
+    unsure: Did the case speak of two people disagreeing, or of something concealed?
+    hint: Look for the words that describe how the problem was found.
+    retry:
+      prompt: 'Invented: an accepted scorer writes 12 as a match total; a scorer the club relies on more writes 15 for the same match. Which term is nearest?'
+      options:
+      - id: irr
+        text: 'Irregular: one disagrees with someone relied on more.'
+        correct: true
+        feedback: Yes. There is a disagreement with a stronger source.
+      - id: hidden
+        text: 'Hidden defect: something concealed spoils the sheet.'
+        feedback: Nothing concealed is described here.
+      - id: sent
+        text: 'Sent: a successor has left out who told him.'
+        feedback: No missing link is described.
+recall:
+- id: hd-g10.u4.l15.r1
+  q: What is a hidden defect?
+  a: A concealed flaw in a report that harms it.
+- id: hd-g10.u4.l15.r2
+  q: What makes a report irregular in Ibn Hajar's main definition?
+  a: An accepted narrator goes against someone stronger. He also notes another definition.
+paper:
+  title: Without a screen
+  text: 'Write six invented cases on slips: two with a concealed flaw, two where an accepted narrator clashes with a stronger one, and two with neither. Shuffle, sort them into three piles and check each pile against the two definitions.'

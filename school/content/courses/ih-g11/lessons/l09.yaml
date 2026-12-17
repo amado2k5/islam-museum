@@ -1,0 +1,133 @@
+id: ih-g11.u3.l9
+unit: ih-g11.u3
+number: 9
+slug: what-the-proclamation-promised
+title: The words of 1858
+question: What did the 1858 Proclamation promise?
+outcome:
+  id: ih-g11.u3.o1
+  can: restate two clauses of the 1858 Proclamation without dropping their conditions
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: proclamation, term: proclamation, plain: "a public announcement made in the name of a ruler or government" }
+  - { id: clause, term: clause, plain: "one part of a document that makes its own point" }
+sources: ["w:proclamation-1858", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A short retelling
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Larkfield, a student called Nadia writes a note for a history talk: "In 1858 the British Crown promised every Indian any government job they wanted." She has heard this from someone and has not yet read the document.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Nadia check before she keeps her note?
+        options:
+          - { id: words, text: "What the document's own words say, including any conditions.", correct: true, feedback: "Yes. A retelling can grow wider than the text. The words and their conditions show how far the promise goes." }
+          - { id: popular, text: "Whether other students have also heard the same sentence.", feedback: "Many people can repeat one retelling. Repeating it does not show what the document says." }
+          - { id: length, text: "Whether the document is long enough to hold a big promise.", feedback: "Length tells you nothing about what a promise covers. Only the words can." }
+        unsure: "Think about where the promise is written down, and what could be added in a retelling."
+        hint: "Ask what could make the note wider than the source."
+
+  - id: read
+    title: Read two clauses
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Until 1858 the East India Company, a British trading company, governed large parts of India. In 1857 there was a large uprising against that rule. In 1858 the British Parliament moved the government to the Crown.
+
+          On 1 November 1858 (in 1275 AH, converted), the Crown issued a *proclamation* to the princes, chiefs and people of India to announce this change.
+      - type: gloss
+        term: proclamation
+      - type: gloss
+        term: clause
+      - type: text
+        text: |
+          The first *clause* we read is about religion. It says that none should be "molested or disquieted, by reason of their religious faith or observances, but that all alike shall enjoy the equal and impartial protection of the law". The same passage also says that no one is to be favoured for their faith. "Impartial" means not taking sides.
+
+          The second clause is about public posts. It says that subjects "of whatever race or creed" be "freely and impartially admitted to offices in our service". "Creed" means religious belief. The document limits this: it applies so far as may be, and to posts whose duties people are qualified to carry out by their education, ability and integrity.
+      - type: more
+        title: Where these words come from
+        text: |
+          The short quotations are from the Proclamation by the Queen in Council, 1 November 1858, as printed on English Wikisource. The two conditions on public posts are put in the school's own words.
+        source: "w:proclamation-1858"
+      - type: more
+        title: The year of the uprising
+        text: |
+          The year 1857 is taken from the museum's records, such as event/sepoy-revolt-at-meerut-1857. The transfer of government from the Company is stated in the Proclamation itself.
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "A retelling: \"The Proclamation said the law would protect Hindus only.\""
+        moves:
+          - { label: Find the words, text: "The clause says all alike shall enjoy the equal and impartial protection of the law." }
+          - { label: Compare, text: "The retelling names one group. The clause does not." }
+          - { label: Repair, text: "\"It promised equal legal protection to all alike.\"" }
+      - type: text
+        text: |
+          A promise states what its maker says will happen. These clauses do not show how officials acted afterwards.
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: shelf
+        evidence: guided
+        prompt: Which sentences keep to the two clauses?
+        categories:
+          - { id: keeps, label: "Keeps to the clauses" }
+          - { id: adds, label: "Goes further than the clauses" }
+        items:
+          - { id: i1, text: "No one was to be troubled because of their faith.", category: keeps, feedback: "This restates the first clause." }
+          - { id: i2, text: "Every applicant would receive a post.", category: adds, feedback: "The clause speaks of admission for people qualified for the duties, and only so far as may be." }
+          - { id: i3, text: "Race or creed was not to bar a qualified person from public service, so far as may be.", category: keeps, feedback: "This keeps both conditions." }
+          - { id: i4, text: "Courts afterwards treated everyone equally.", category: adds, feedback: "A promise does not report what happened later." }
+          - { id: i5, text: "All alike were to have equal protection of the law.", category: keeps, feedback: "These words follow the clause closely." }
+        hint: "For each sentence, look for words in the clauses that cover all of it, and check for missing limits."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a made-up archive, an old notice from a fictional ruler says: "Anyone who has passed the reading test may, so far as places allow, apply to work in the record office, whatever their village."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which retelling is faithful?
+        options:
+          - { id: kept, text: "Those who passed the reading test could apply, from any village, so far as places allowed.", correct: true, feedback: "Yes. It keeps the condition, the limit and the reach of the promise." }
+          - { id: all, text: "People from every village would get work in the record office.", feedback: "Applying is not getting work, and the reading test and the limit of places have gone." }
+          - { id: done, text: "The record office then took people from every village.", feedback: "The notice is a promise. It does not report what the office did." }
+        reason:
+          prompt: What did the faithful retelling protect?
+          options:
+            - { id: cond, text: "The conditions written into the promise.", correct: true, feedback: "Yes. Conditions are part of what was promised." }
+            - { id: style, text: "The old style of the notice.", feedback: "The style can change. The meaning and limits must stay." }
+            - { id: size, text: "The number of villages in the story.", feedback: "No number is given. Look at what limits the offer." }
+        unsure: "Look for the two limits in the notice, then check each retelling for them."
+        hint: "A faithful retelling is neither wider nor narrower than the words."
+        retry:
+          prompt: "Another one. A made-up notice says: \"Traders of any faith may use the market, if they keep its rules.\" Which retelling is faithful?"
+          options:
+            - { id: rules, text: "Faith was not to bar a trader who kept the market's rules.", correct: true, feedback: "Yes. It keeps the reach and the condition." }
+            - { id: any, text: "Any trader could use the market however they liked.", feedback: "This drops the condition about rules." }
+            - { id: happy, text: "Traders of all faiths were happy at the market.", feedback: "The notice says nothing about how anyone felt." }
+
+recall:
+  - { id: ih-g11.u3.l9.r1, q: "What were the two subjects of the clauses you read from 1858?", a: "Religion and equal protection of the law, and admission to public posts for subjects of any race or creed, so far as may be and where they are qualified." }
+  - { id: ih-g11.u3.l9.r2, q: "What limited the promise about public posts?", a: "It applied so far as may be, and to duties that people were qualified to carry out by education, ability and integrity." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. On one write "equal and impartial protection of the law". On the other write "admitted to offices in our service". Under each, write in your own words what was promised, and under the second add its two conditions. Then write one sentence about what neither card can show.

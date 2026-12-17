@@ -1,0 +1,70 @@
+intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked."
+cards:
+  - id: hd-g12.bridge.reference
+    title: The parts of a reference
+    minutes: 2
+    idea: |
+      A report is cited by its **collection**, its **number** and the Companion or other person it is **narrated** from, with the edition or website you read. A number alone is not enough, because collections number their reports separately.
+    question:
+      id: number
+      prompt: "A note says only \"number 45\". What is the first thing missing?"
+      options:
+        - { id: collection, text: "The name of the collection the number belongs to.", correct: true, feedback: "Yes. Many collections have a report numbered 45." }
+        - { id: meaning, text: "A summary of what the report teaches the reader.", feedback: "A summary helps understanding. It does not say where to look." }
+        - { id: praise, text: "A remark that the report is well known to many.", feedback: "That does not point to any one place." }
+      unsure: "In which books could a number 45 be found?"
+      hint: "Ask what the number counts within."
+    example: |
+      "Sahih Muslim 45, narrated by Anas ibn Malik, read in the fawazahmed0 hadith-api dataset, commit df57907, 16 December 2026."
+    used_in: "Units 1, 2 and 8."
+  - id: hd-g12.bridge.voices
+    title: Quotation, paraphrase, comment
+    minutes: 2
+    idea: |
+      A **quotation** is a source's own words, marked as copied. A **paraphrase** is its meaning in your words. A **comment** is what you think about it. This course describes reports in the school's own words, so what you read here is paraphrase.
+    question:
+      id: kind
+      prompt: "\"I think this is the report people forget most.\" What is this sentence?"
+      options:
+        - { id: comment, text: A comment., correct: true, feedback: "Yes. It gives the writer's judgement, not what the report says." }
+        - { id: paraphrase, text: A paraphrase., feedback: "A paraphrase reports the source's meaning." }
+        - { id: quotation, text: A quotation., feedback: "Nothing marks these as a source's words." }
+      unsure: "Whose thought is the sentence?"
+      hint: "Ask who is speaking."
+    example: |
+      For a made-up leaflet: quotation, "Bring a bottle of water." Paraphrase: the leaflet asks visitors to carry water. Comment: the hall could offer a tap.
+    used_in: "Units 3, 6 and 8."
+  - id: hd-g12.bridge.chain
+    title: Chain and text
+    minutes: 2
+    idea: |
+      The **chain** (isnad) is the list of people who passed a report on, each naming the one they had it from. The **text** (matn) is what the report says. Scholars of hadith study both. A list of names does not by itself show that a chain is sound.
+    question:
+      id: part
+      prompt: "In \"A told B that C said: do good\", which part is the chain?"
+      options:
+        - { id: names, text: "The people who passed the words from one to another.", correct: true, feedback: "Yes. The chain is who told whom." }
+        - { id: words, text: "The instruction to do good that the report contains.", feedback: "That is the text." }
+        - { id: book, text: "The book in which somebody later wrote it down.", feedback: "That is the collection, which records chain and text." }
+      unsure: "Which part tells you the route the words took?"
+      hint: "Think of passing a message along."
+    example: |
+      A chain may be long. Following it upward leads to the person the words are reported from.
+    used_in: "Units 2 and 4."
+  - id: hd-g12.bridge.grading
+    title: What a grading is
+    minutes: 2
+    idea: |
+      A **grading** is a scholar's judgement of how reliably a report has reached us, such as sound (sahih), fair (hasan) or weak (daif). You may also meet da'if written for weak, gharib (unusual: known by one route), hasan sahih (al-Tirmidhi's own double label, whose meaning scholars discuss) and sahih li-ghayrihi (sound because of other supporting reports). A grading belongs to the scholar who gave it. Two scholars may judge one chain differently. A learner reports gradings and does not give them.
+    question:
+      id: whose
+      prompt: "Which sentence reports a grading honestly?"
+      options:
+        - { id: named, text: "\"Zubayr Ali Zai grades Tirmidhi 2317 weak; I read that in the open hadith dataset.\"", correct: true, feedback: "Yes. It says who judged and where you read it." }
+        - { id: mine, text: "\"This chain looks weak to me, since it is rather long.\"", feedback: "Length does not show weakness, and judging a chain needs training." }
+        - { id: all, text: "\"Everyone knows this report is weak, so do not use it.\"", feedback: "No scholar is named, so the claim cannot be checked." }
+      unsure: "Whose judgement is each sentence?"
+      hint: "Look for a name and a place."
+    example: |
+      "Al-Albani calls it sound, as recorded in the open dataset" tells a reader whose judgement it is and where to check.
+    used_in: "Units 4, 5 and 8."

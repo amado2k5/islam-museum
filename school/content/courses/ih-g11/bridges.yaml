@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ih-g11.bridge.dates
+    title: Two calendars
+    minutes: 2
+    idea: |
+      This course writes a *CE* year first, then the *Hijri* year of the Islamic calendar, marked as converted: "1830 (about 1246 AH, converted)". A converted year can be off by one, because the two calendars start their years on different days.
+    question:
+      id: converted
+      prompt: Why is a Hijri year marked "converted" in this course?
+      options:
+        - id: calc
+          text: It was worked out from the CE date and may not be exact.
+          correct: true
+          feedback: "Yes. The mark tells you how the year was found."
+        - id: wrong
+          text: It is certainly wrong.
+          feedback: "It is a careful calculation, not a mistake. It may be off by one."
+        - id: other
+          text: The Islamic calendar is a kind of map.
+          feedback: "It is a calendar, a way of counting years."
+      unsure: "Ask where a number came from before trusting its last digit."
+      hint: "Think about two calendars whose years begin on different days."
+    example: |
+      "1858 (about 1275 AH, converted)" means the event is dated 1858, and 1275 is worked out from it.
+    used_in: "Every lesson with a date."
+  - id: ih-g11.bridge.institutions
+    title: Institutions before colonial rule
+    minutes: 2
+    idea: |
+      An *institution* is a lasting arrangement, such as a school, a court or a charity, that goes on after its founders. Muslim societies had many, including pious foundations that paid for schools and help for the poor.
+    question:
+      id: kind
+      prompt: Which of these is an institution in the sense used here?
+      options:
+        - id: school
+          text: A school that keeps teaching after its founder dies.
+          correct: true
+          feedback: "Yes. It lasts beyond one person."
+        - id: visit
+          text: One visit by a friend.
+          feedback: "A single event is not a lasting arrangement."
+        - id: idea
+          text: A private wish.
+          feedback: "A wish has no structure that carries on."
+      unsure: "Ask which one keeps working after the person who began it."
+      hint: "Look for something that lasts."
+    example: |
+      A made-up reading hall with a small fund that pays its keeper each year is an institution.
+    used_in: "Units 2, 4 and 5."
+  - id: ih-g11.bridge.sources
+    title: Kinds of source
+    minutes: 2
+    idea: |
+      A *contemporary document*, made at the time, such as an agreement, shows what was set down. A *later account* shows what a writer saw or judged. A *museum record* sums up sources. Each can be useful, and each has limits.
+    question:
+      id: show
+      prompt: What can a signed agreement show best?
+      options:
+        - id: agreed
+          text: What the signers set down that they agreed.
+          correct: true
+          feedback: "Yes. It shows the promise, not whether it was kept."
+        - id: kept
+          text: That everything in it was carried out.
+          feedback: "An agreement records a promise. Later evidence shows what happened."
+        - id: feel
+          text: How every person felt.
+          feedback: "It does not record everyone's feelings."
+      unsure: "Think about a promise made on paper. What happens after?"
+      hint: "A promise is not the same as its keeping."
+    example: |
+      A made-up rule signed on Monday says the hall opens at five. A diary on Friday says it opened late. Each shows something different.
+    used_in: "Every unit and the final demonstration."
+  - id: ih-g11.bridge.judgement
+    title: Claim and judgement
+    minutes: 2
+    idea: |
+      A *claim* says something is the case. A *judgement* says how good or bad it was. Both can be attributed to a writer. A careful reader asks what evidence each rests on.
+    question:
+      id: judge
+      prompt: "\"Naoroji wrote that a pledge was flagrantly broken.\" What is this sentence?"
+      options:
+        - id: attrib
+          text: A report of one writer's judgement, named as his.
+          correct: true
+          feedback: "Yes. It says who judged, and leaves the question of proof open."
+        - id: proof
+          text: Proof that the pledge was broken.
+          feedback: "It reports a judgement. Proof needs evidence."
+        - id: course
+          text: The course's own verdict.
+          feedback: "The sentence names Naoroji, not the course."
+      unsure: "Who is speaking inside the sentence?"
+      hint: "Find the name and ask what it is attached to."
+    example: |
+      "A made-up visitor wrote that the market was unfair" reports a judgement. A list of prices could help test it.
+    used_in: "Units 3 and 8."

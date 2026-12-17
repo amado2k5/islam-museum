@@ -1,0 +1,138 @@
+id: ih-g11.u5.l17
+unit: ih-g11.u5
+number: 17
+slug: the-college-at-aligarh
+title: The college at Aligarh
+question: What did Sir Sayyid Ahmad Khan set up?
+outcome:
+  id: ih-g11.u5.o1
+  can: say what Sir Sayyid Ahmad Khan set up and when, and report a difference between two records honestly
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: periodical, term: periodical, plain: "a journal or magazine that comes out again and again" }
+  - { id: converted, term: converted date, plain: "a year worked out from one calendar into another, so it can be a year out" }
+sources: ["w:museum-records", "w:amu-history"]
+
+steps:
+  - id: open
+    title: Two dates for one college
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farida is writing a wall card about a college. One reference card says it was founded in 1875. Another says 1878. Her partner says, "One of them must be a lie. Pick the earlier one and move on."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might explain the two years?
+        options:
+          - id: stages
+            text: The two cards may be marking different stages of the same project.
+            correct: true
+            feedback: "That is a good possibility. One project can open in one year and change its rank in another. The next step is to look."
+          - id: lie
+            text: One writer must have invented a year on purpose.
+            feedback: "A difference does not show anyone's purpose. Writers may count different events, or one may be mistaken."
+          - id: early
+            text: The earlier year is always right, because it is closer to the start.
+            feedback: "Earlier is not the same as better. First ask what each year is the year of."
+        unsure: "Think of a school that opens small and later adds higher classes. How many starting years could it have?"
+        hint: "Ask what event each year is attached to."
+
+  - id: read
+    title: Read what the records say
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Sir Sayyid Ahmad Khan was born in Delhi in 1817 (1232 AH) and died in 1898 (about 1315 AH, converted). He was an educational reformer in India.
+
+          In 1864 (about 1281 AH, converted) he founded a Scientific Society to translate Western knowledge into Urdu. He also published a *periodical* called Tahdhib al-Akhlaq.
+      - type: text
+        text: |
+          At Aligarh, in northern India, he set up the Muhammadan Anglo-Oriental College. A high school opened in 1875 (about 1292 AH, converted). The university's own history says he founded the college on 7 January 1877 (in 1293 AH, converted), while a museum record dates the college to 1878 (about 1295 AH, converted). So this course says: in the 1870s. The college became a university in 1920 (about 1338 AH, converted). In 1886 (about 1303 AH, converted) he also founded an educational conference.
+      - type: text
+        text: "When you read two years like these, do not choose by habit. Ask what each year belongs to: an idea, a collection of money, an opening or a new rank. Then write which you mean. If you cannot tell, say that the records differ. A reader can then check for themselves, and nobody is misled by a confident single number. The same care applies to any project that grows in stages."
+      - type: gloss
+        term: periodical
+      - type: gloss
+        term: converted
+      - type: more
+        title: What the museum records say
+        text: "These facts come from Islam Museum records person/sir-sayyid-ahmad-khan and place/aligarh, which cite the Encyclopaedia of Islam (vol. 1, pp. 309-310 and 425-426). The school did not open that work."
+        source: w:museum-records
+      - type: more
+        title: The university's own history
+        text: "Aligarh Muslim University's history page gives 7 January 1877 as the day the college was founded."
+        source: w:amu-history
+      - type: example
+        title: A worked example
+        setup: "Turn \"He built a college in 1875\" into a sentence that is honest about the records."
+        moves:
+          - { label: What, text: "The Muhammadan Anglo-Oriental College at Aligarh." }
+          - { label: When, text: "In the 1870s. The university's history gives 1877, a museum record 1878; a school opened in 1875." }
+          - { label: Why two, text: "A school and a college are different stages, and records mark them differently." }
+          - { label: Limit, text: "Neither year says who studied there." }
+
+  - id: try
+    title: What kind of thing is it
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Sort each of Sir Sayyid's projects by what it was.
+        categories:
+          - { id: place, label: A place of study }
+          - { id: print, label: Something printed }
+          - { id: group, label: A society or meeting }
+        items:
+          - { id: college, text: "The Muhammadan Anglo-Oriental College", category: place, feedback: "Students studied there." }
+          - { id: school, text: "The high school of 1875", category: place, feedback: "It was a place for teaching." }
+          - { id: journal, text: "Tahdhib al-Akhlaq", category: print, feedback: "It was a periodical, read on paper." }
+          - { id: society, text: "The Scientific Society", category: group, feedback: "People joined it to work on translation." }
+          - { id: conference, text: "The educational conference of 1886", category: group, feedback: "A conference brings people together to discuss." }
+        hint: "Ask of each: would a person study there, read it, or join it?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Two notes about a made-up observatory: "It opened its doors in 1902." "It was founded in 1906, when it was given the rank of institute."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence for a wall card is the most honest?
+        options:
+          - id: both
+            text: "It opened in 1902; one note dates its founding as an institute to 1906."
+            correct: true
+            feedback: "Yes. It keeps each year with its own event and hides nothing."
+          - id: split
+            text: "It was founded in 1904, the year halfway between the two notes."
+            feedback: "Neither note says 1904. An average makes a new date that no source gives."
+          - id: first
+            text: "It was founded as an institute in 1902, the earlier of the two years."
+            feedback: "1902 is the year it opened its doors. The rank of institute is given for 1906."
+        unsure: "Which event does each note attach its year to?"
+        hint: "Check whether the two notes describe the same event."
+        retry:
+          prompt: "Another one. Note A: \"The library began lending in 1910.\" Note B: \"The library building was finished in 1913.\" What is fair to write?"
+          options:
+            - { id: two, text: "Lending began in 1910, and the building was finished in 1913.", correct: true, feedback: "Yes. Two events, two years, both kept." }
+            - { id: wrong, text: "Note A must be mistaken, since books cannot be lent without a building.", feedback: "A library can lend from another room first. The notes do not clash." }
+            - { id: one, text: "The library began in 1913, when it had a proper building.", feedback: "That drops note A and changes what began." }
+
+recall:
+  - { id: ih-g11.u5.l17.r1, q: "What did Sir Sayyid Ahmad Khan set up at Aligarh, and in which decade?", a: "The Muhammadan Anglo-Oriental College, in the 1870s. A school opened in 1875; sources give 1877 or 1878 for the college." }
+  - { id: ih-g11.u5.l17.r2, q: "What should you do when two records give different years?", a: "Find out what event each year belongs to, and say openly that they differ." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark 1864, 1875, 1877, 1878, 1886 and 1920. Write one project next to each. Put a circle round the three years that belong to the college question, and write one sentence that explains them. Add the word "converted" next to any AH year you write.

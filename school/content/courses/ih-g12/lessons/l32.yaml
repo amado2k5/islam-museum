@@ -1,0 +1,139 @@
+id: ih-g12.u8.l32
+unit: ih-g12.u8
+number: 32
+slug: what-you-changed
+title: What you changed
+question: What did you change, and what comes next?
+outcome:
+  id: ih-g12.u8.o4
+  can: revise work against a checklist, record what you changed and why, and plan further study
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: revise, term: revise, plain: "to check your work against a standard and change what falls short" }
+  - { id: checklist, term: checklist, plain: "a short list of things your work must do" }
+  - { id: log, term: change note, plain: "a line saying what you changed and why" }
+sources: ["w:ih12-pew-change", "q:17:36"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Karim's draft label reads: "Muslims are a quarter of the world." He reads it again and says, "It sounds right. I will leave it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Karim's sentence most need?
+        options:
+          - { id: who, text: "Who counted, and for which year.", correct: true, feedback: "Yes. A share needs a publisher and a year." }
+          - { id: round, text: "A rounder number that visitors will remember.", feedback: "It is already rounded. The trouble is that nobody can trace it." }
+          - { id: praise, text: "A remark saying why the number is good news.", feedback: "History here gives no praise or blame, and a remark adds no support." }
+        unsure: "If a visitor asked how you know, what would you say?"
+        hint: "Ask what a figure needs before it can be checked."
+
+  - id: read
+    title: Check before you claim
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: "This verse says not to follow that of which you have no knowledge. It says that the hearing, the sight and the heart will each be asked about."
+        applies: "The verse does not mention exhibitions. Using it as a reason to check each claim before showing it is this lesson's step."
+      - type: more
+        title: The figure Karim needs
+        source: w:ih12-pew-change
+        text: According to Pew Research Center (2025), there were about 1.68 billion Muslims in 2010, 23.9% of the world's people, and about 2.02 billion in 2020, 25.6%. Its 2024 report on migrants, used earlier in this course, gives the 2020 share as about 25%.
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: checklist
+      - type: gloss
+        term: log
+      - type: text
+        text: |
+          Revise with a list. Does each figure have publisher, year and meaning? Does each item have a record and a job? Are quotation, paraphrase and comment apart? Is the strongest other view stated, and the gap named? Can you say it all in a two-minute talk?
+
+          Then write a change note. If an AI assistant helped, say how, and check its claims against a source.
+      - type: example
+        title: A worked example
+        setup: "Karim revises his label."
+        moves:
+          - { label: Before, text: "Muslims are a quarter of the world." }
+          - { label: After, text: "According to Pew Research Center (2025), 25.6% of the world's people were Muslim in 2020." }
+          - { label: Change note, text: "Added publisher and year, so a visitor can check the share." }
+
+  - id: try
+    title: Plan the revision
+    minutes: 5
+    blocks:
+      - type: order
+        id: order-revise
+        evidence: guided
+        prompt: "Put a sensible revision session in order."
+        items:
+          - { id: read, text: "Read the whole draft once against the checklist and mark weak places." }
+          - { id: check, text: "Open the sources again and check the marked claims." }
+          - { id: change, text: "Change what the sources do not support." }
+          - { id: note, text: "Write the change note saying what changed and why." }
+        orders:
+          - [read, check, change, note]
+        why: "You find the weak places, check them, fix them and then record the fix. A note written before the change has nothing to report."
+        hint: "Ask which step needs the result of another."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Revising means fixing spelling." Spelling matters, but the larger test is whether each claim stands on its source. Removing a claim you cannot support is a good revision, not a loss.
+      - type: more
+        title: What comes next
+        text: |
+          Open Islamic Education is a free, non-degree programme of study. Its first-year courses SIR101 and SIR102 practise dating and source kinds further, on an earlier period. Any undergraduate course will expect reading with notes, references, argument and honest work. A way to plan alone: choose two days a week, name one small task for each, and keep your notes with their sources.
+      - type: text
+        text: |
+          Give your talk once aloud and time it. If it runs past two minutes, cut detail, not the sources. If you stumble on a sentence, the claim may be unclear to you too.
+
+          Revising also means letting time pass when you can. Read the draft the next day as a doubtful visitor would. Ask of every line: how do you know? Where you cannot answer, narrow the line or take it out.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Mina's draft says a made-up town's library \"changed everyone's lives\". Her only source is the library's list of loans. What is the best revision?"
+        options:
+          - { id: loans, text: "State what the list records, with its dates, and drop the claim about lives.", correct: true, feedback: "Yes. The claim now matches what the source can show." }
+          - { id: soft, text: "Write that it probably changed almost everyone's lives, to be careful.", feedback: "\"Probably\" does not supply evidence that loans changed lives." }
+          - { id: keep, text: "Keep the claim as it stands, and place the full list of loans beside it to serve as proof.", feedback: "A list of loans shows borrowing, not what it did to people." }
+        reason:
+          prompt: What rule of revision is at work?
+          options:
+            - { id: size, text: "A claim should be no larger than its evidence.", correct: true, feedback: "Yes. Cut or narrow what you cannot support." }
+            - { id: hedge, text: "A hedging word makes any claim acceptable.", feedback: "A hedge can hide a guess." }
+            - { id: cite, text: "Any claim is supported once a source sits next to it.", feedback: "The source has to speak to the claim." }
+        unsure: "What can a list of loans show?"
+        hint: "Compare what the sentence claims with what the list writes down."
+        retry:
+          prompt: "Another one. Theo writes that a festival is \"the oldest anywhere\". His source gives only its first recorded year, 1962. What is the best revision?"
+          options:
+            - { id: year, text: "Say the source first records it in 1962.", correct: true, feedback: "Yes. That is what he has." }
+            - { id: old, text: "Say it is surely one of the very oldest.", feedback: "One year for one festival compares it with nothing." }
+            - { id: began, text: "Say it certainly began in 1962.", feedback: "A first record is not proof of the beginning." }
+
+recall:
+  - { id: ih-g12.u8.l32.r1, q: "According to Pew Research Center (2025), what share of the world's people were Muslim in 2020?", a: "25.6%, about 2.02 billion." }
+  - { id: ih-g12.u8.l32.r2, q: "What goes in a change note?", a: "What you changed and why." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the checklist from this lesson onto a sheet. Test one label or paragraph of your own against it. Write one change note. Then write a two-week study plan with four small tasks, each with a day.

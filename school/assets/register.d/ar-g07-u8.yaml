@@ -1,0 +1,38 @@
+# Arabic 7, unit 8 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g07-u8-dialogue-shape
+    kind: diagram
+    file: ar-g07-u8-dialogue-shape.svg
+    status: original
+    title: The shape of a directions dialogue
+    concept: "A directions dialogue opens with a greeting, asks a question, gives steps and a landmark, and closes with thanks."
+    alt_before: "A diagram of four boxes joined by arrows from top to bottom: 1 Greeting and answer; 2 Question: where is it?; 3 Steps, then a landmark; 4 Thanks and answer."
+    text_equivalent:
+      - "Box 1: greeting and answer."
+      - "Box 2: the question, where is it?"
+      - "Box 3: the steps to walk, then a landmark."
+      - "Box 4: thanks and the answer to them."
+    caption: "A teaching sketch of one common shape, not a rule for every talk."
+    misconception: "That every real conversation must follow exactly these four parts."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [ar-g07.u8, ar-g07.u8.l29]
+  - id: ar-g07-u8-street-map
+    kind: map
+    file: ar-g07-u8-street-map.svg
+    status: original
+    title: A made-up street with a corner
+    concept: "A walker at the museum door goes straight up to a corner; the mosque is to the left and the market is to the right."
+    alt_before: "A simple map of a made-up place. The museum door is at the bottom, marked Start, facing up the page. A street goes straight up to a corner. From the corner one street goes left to the mosque and one goes right to the market."
+    text_equivalent:
+      - "Start is at the museum door, at the bottom, facing up the page."
+      - "A street goes straight up to a corner."
+      - "At the corner, the mosque is to the left."
+      - "At the corner, the market is to the right."
+    caption: "A teaching sketch of a made-up place. Not a real map."
+    misconception: "That left and right on a map stay the same when the walker faces another way."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. The place is invented."
+    reviewer: "Pending: a teacher to confirm a 12-year-old reads the facing direction correctly."
+    used_in: [ar-g07.u8.inv]

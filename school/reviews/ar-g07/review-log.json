@@ -1,0 +1,812 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g07",
+ "scope": "The whole course: 8 units, 32 lessons, investigations, checks, refreshers, exhibition, podcast script and adults' guide.",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 settled every finding itself against the course files, the word list and the grammar rules of its syllabus. After the changes each reviewer was sent a summary in the same chat on 16 December 2026. ChatGPT reported no new problem of medium severity or worse. Gemini also asked for the spelling of li before the article to be checked (AR-G07-R2-N1); it is correct and was kept.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 353,
+  "committed": false
+ },
+ "request": "Course ar-g07. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Arabic for Grade 7 (ages 12 to 13), \"Ask the way, give the way\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It teaches verb agreement, prepositions and requests, and ends with a written directions dialogue. Arabic is Modern Standard Arabic with a small strand of words shown inside whole Qur'an verses. Every Arabic word comes from the course vocabulary list (printed in the PDF with a note on how each was checked). There is no recording. It is free, self-paced, asks for no account, awards no certificate, and is in English. The lessons were drafted by an AI model. No Arabic teacher or scholar has reviewed them.\n\nThe attached PDF is the course as a learner can read it. Every hint, model answer, feedback panel and branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by its feedback. The grey line above each page gives its address, record id and file. The Sources appendix is the school's one shared Sources page, so it also lists works of other courses.\n\nPlease read every page in full and list every issue you find, in particular:\n1. Arabic: EVERY form, vowel mark, ending, transliteration and meaning; verb agreement; case endings after prepositions and place words; hamzat al-wasl and connecting vowels; unnatural or wrong phrases.\n2. Grammar explanations: wrong, over-general or missing an important condition.\n3. Qur'an strand: the word, its meaning, and nothing claimed beyond it.\n4. Suitability for ages 12 to 13: reading level, tone, safety around directions and strangers; no task asks for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful feedback; hints that give the answer away; tasks that need reading Arabic script without help; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a child, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Judge Arabic only from the page images, not the extracted text layer. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly how many pages you read in full. If anything was cut off, say which pages.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g07/chatgpt-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 20,
+    "low": 12
+   },
+   "decisions": {
+    "fixed": 23,
+    "rejected": 1,
+    "deferred-low": 12
+   },
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "passes": "One pass in one chat over all 353 pages, then one check of the summary of changes.",
+   "said_it_did_not": "check every item against a modern dictionary; it did not approve the course",
+   "verdict_on_the_draft_it_read": "It listed corrections needed before release."
+  },
+  {
+   "by": "Gemini",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g07/gemini-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 15,
+    "medium": 18,
+    "low": 14
+   },
+   "decisions": {
+    "fixed": 8,
+    "rejected": 25,
+    "deferred-low": 14
+   },
+   "model": "as shown in the model picker: \"Auto\"",
+   "passes": "The PDF in two parts, one per message; it said it had read every page of each part. Then one check of the summary of changes.",
+   "said_it_did_not": "approve the course or confirm religious accuracy"
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G07-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u1.l3, u1.l4",
+   "summary": "Scenarios did not settle which meaning a ta- verb had",
+   "decision": "fixed",
+   "change": "The scenarios now say whose action is told: the listener's own, or an absent girl's."
+  },
+  {
+   "id": "AR-G07-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "whole course",
+   "summary": "Latin letters did not show long vowels",
+   "decision": "fixed",
+   "change": "Every transliteration was regenerated by script from the vowelled Arabic, with long vowels, dotted letters, hamza, ayn and connected reading."
+  },
+  {
+   "id": "AR-G07-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u5.l19, unit 5",
+   "summary": "\"between\" said to need two places",
+   "decision": "fixed",
+   "change": "The lessons now say this course names two places, and that the word can also take a plural noun or a pronoun."
+  },
+  {
+   "id": "AR-G07-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u6.l22",
+   "summary": "taktubina explained as \"she writes\"",
+   "decision": "fixed",
+   "change": "Both passages now say it means \"you write\", said to one girl or woman."
+  },
+  {
+   "id": "AR-G07-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course page",
+   "summary": "\"Take them in any order\" conflicts with prerequisites",
+   "decision": "rejected",
+   "reason": "This is the school-wide design: each lesson stands with refresher cards and nothing is locked. The units are numbered in the order to follow."
+  },
+  {
+   "id": "AR-G07-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4",
+   "summary": "Genitive case called the kasra case",
+   "decision": "fixed",
+   "change": "Lessons, unit and word list now say genitive case, shown on these nouns by -i."
+  },
+  {
+   "id": "AR-G07-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3",
+   "summary": "Agreement rule stated without its conditions",
+   "decision": "fixed",
+   "change": "Unit 3 now limits the rule to named people and says plurals of things follow another rule."
+  },
+  {
+   "id": "AR-G07-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1",
+   "summary": "Present prefixes taught as universal",
+   "decision": "fixed",
+   "change": "Lesson 1 now says these are the regular patterns practised here and other verbs differ."
+  },
+  {
+   "id": "AR-G07-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1, u2 investigations",
+   "summary": "Models lacked meanings and persons",
+   "decision": "fixed",
+   "change": "Each model line now gives the meaning and who is meant."
+  },
+  {
+   "id": "AR-G07-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "verse check items",
+   "summary": "Verse items did not ask about words in the verse",
+   "decision": "fixed",
+   "change": "The unit 1 items now say the word asked for is the course's own and is not in the verse."
+  },
+  {
+   "id": "AR-G07-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2, word list",
+   "summary": "Group forms not marked by gender",
+   "decision": "fixed",
+   "change": "The word list now labels them as for a group of males or a mixed group."
+  },
+  {
+   "id": "AR-G07-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l6",
+   "summary": "Past-tense strategy overstated",
+   "decision": "fixed",
+   "change": "The sentence is limited to the verbs practised and now includes the vowel marks."
+  },
+  {
+   "id": "AR-G07-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3, u4",
+   "summary": "Connected reading not shown in Latin letters",
+   "decision": "fixed",
+   "change": "The new transliteration shows it, and lesson 9 explains why the a of al- drops."
+  },
+  {
+   "id": "AR-G07-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Place words explained as particles like fi",
+   "decision": "fixed",
+   "change": "The lesson now separates the joined prepositions from maʿa and says each takes the genitive."
+  },
+  {
+   "id": "AR-G07-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4 investigation",
+   "summary": "A repair missed the joining vowel of min",
+   "decision": "fixed",
+   "change": "The task now says that before al-, min is read mina."
+  },
+  {
+   "id": "AR-G07-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "bi- and li- with al- not shown",
+   "decision": "fixed",
+   "change": "The lesson now shows that bi keeps the alif sound in writing and li drops it."
+  },
+  {
+   "id": "AR-G07-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6",
+   "summary": "Command endings taught as universal",
+   "decision": "fixed",
+   "change": "Lessons now call it the pattern of the regular verbs practised here."
+  },
+  {
+   "id": "AR-G07-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24",
+   "summary": "Negative command explained incompletely",
+   "decision": "fixed",
+   "change": "The lesson now says the verb changes shape too: udkhul, but la tadkhul."
+  },
+  {
+   "id": "AR-G07-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7.l28",
+   "summary": "The map explanation named the wrong turn",
+   "decision": "fixed",
+   "change": "The explanation now speaks of the walker's own right and left against the page's sides."
+  },
+  {
+   "id": "AR-G07-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l30, u8.l32",
+   "summary": "Directions left the turning point unsaid",
+   "decision": "fixed",
+   "change": "The models now say to go to the corner, turn there and go on."
+  },
+  {
+   "id": "AR-G07-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8 investigation",
+   "summary": "The model dialogue did not mark speakers",
+   "decision": "fixed",
+   "change": "Each line of the model now names who speaks."
+  },
+  {
+   "id": "AR-G07-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7, u8, guide",
+   "summary": "Safety note stopped at one adult",
+   "decision": "fixed",
+   "change": "The notes now say to ask another if the first cannot help, and emergency services in immediate danger."
+  },
+  {
+   "id": "AR-G07-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Models did not meet the rubric",
+   "decision": "fixed",
+   "change": "The clear model now has two directions and a place word; the strong model has two place words and named speakers."
+  },
+  {
+   "id": "AR-G07-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "Too few group forms for a group dialogue",
+   "decision": "fixed",
+   "change": "The exhibition now asks for one boy or one girl as the listener."
+  },
+  {
+   "id": "AR-G07-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L09",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L10",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L11",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-L12",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-001",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u1.l1",
+   "summary": "A garbled word in a worked example",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-002",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u1.l3",
+   "summary": "A missing Arabic word for anti",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-003",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u2 check B",
+   "summary": "Garbled answer options",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u3.l11-l12",
+   "summary": "Arabic and Latin scrambled",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u3 checks",
+   "summary": "Forms mangled in options",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-006",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "course",
+   "summary": "Latin letters without audio",
+   "decision": "rejected",
+   "reason": "The course says on its pages that no recording exists and that a speaker of Arabic should be asked; no recording is licensed."
+  },
+  {
+   "id": "AR-G07-P1-007",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1",
+   "summary": "The -u ending called plain",
+   "decision": "fixed",
+   "change": "Lesson 1 now says -u is the regular ending of these forms."
+  },
+  {
+   "id": "AR-G07-P1-008",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1, u2",
+   "summary": "Group gender not always said",
+   "decision": "fixed",
+   "change": "The word list now says which group each plural form speaks to."
+  },
+  {
+   "id": "AR-G07-P1-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u2.l5",
+   "summary": "A command form beside a present form",
+   "decision": "fixed",
+   "change": "The lesson now says commands come in Unit 6."
+  },
+  {
+   "id": "AR-G07-P1-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3",
+   "summary": "The linking -i of dhahabati not explained",
+   "decision": "fixed",
+   "change": "Lesson 10 now says the extra i only joins the word to the al- that follows."
+  },
+  {
+   "id": "AR-G07-P1-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "units 3-5",
+   "summary": "Scrambled Arabic and Latin",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P1-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4",
+   "summary": "The same verse repeated with word numbers",
+   "decision": "rejected",
+   "reason": "The verse is shown whole by the school's rule and the target word is marked in it; the number only repeats the mark."
+  },
+  {
+   "id": "AR-G07-P1-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l15",
+   "summary": "The -i rule not scoped",
+   "decision": "fixed",
+   "change": "The rule is now limited to nouns like those of the unit."
+  },
+  {
+   "id": "AR-G07-P1-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "bi-, li- and ma'a grouped loosely",
+   "decision": "fixed",
+   "change": "The lesson now separates the joined prepositions from maʿa."
+  },
+  {
+   "id": "AR-G07-P1-015",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u5.l17",
+   "summary": "Front and behind given by the door",
+   "decision": "fixed",
+   "change": "The lesson now says this is the sketches' convention and speakers can also go by where they stand."
+  },
+  {
+   "id": "AR-G07-P1-016",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u5.l18",
+   "summary": "bijanibi not shown as a built phrase",
+   "decision": "fixed",
+   "change": "The lesson now says to learn it as one phrase."
+  },
+  {
+   "id": "AR-G07-P1-017",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "all lessons",
+   "summary": "The same five steps in every lesson",
+   "decision": "rejected",
+   "reason": "It is the school's lesson design for this age band; activity types already vary inside the steps."
+  },
+  {
+   "id": "AR-G07-P1-018",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-019",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-020",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-021",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-022",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-023",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P1-024",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-08",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-10",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-12",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-13",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-16",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-18",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "AR-G07-P2-19",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-20",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-21",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-P2-22",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "part 2, see the findings file",
+   "summary": "Garbled, clipped or misspelled text quoted from the PDF",
+   "decision": "rejected",
+   "reason": "The quoted wording is not in the course files; the reviewer read the scrambled text layer of the PDF, and the page shows the text correctly."
+  },
+  {
+   "id": "AR-G07-R2-N1",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Asked that the spelling bil- and lit- be checked",
+   "decision": "rejected",
+   "reason": "Both are correct: li before the article drops its alif and the sun letter doubles, giving lit-talibi with a dotted t; bi keeps it."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

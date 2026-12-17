@@ -1,0 +1,138 @@
+id: ar-g07.u3.l12
+unit: ar-g07.u3
+number: 12
+slug: swap-the-order
+title: Swap the order
+question: Can you turn one order into the other?
+outcome:
+  id: ar-g07.u3.o4
+  can: turn a verb-first sentence into a subject-first one, and back, changing the verb where needed
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms: []
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The captions are redone
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up library is redoing its caption cards. The new cards must start with the people. The old cards started with the action. The helper moves the subject to the front and then stops. Is moving the word enough?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "An old card reads {w:v-writes-tullab}. The subject moves to the front. What else must the helper do?"
+        options:
+          - { id: verb, text: "Change the verb so that it shows a group.", correct: true, feedback: "Yes. When the subject leads, the verb agrees in number too." }
+          - { id: none, text: "Nothing else, since the meaning stays the same.", feedback: "The meaning does stay the same, but the verb's form depends on the order." }
+          - { id: noun, text: "Change the word for students to the word for one.", feedback: "The number of students has not changed. Think about the verb instead." }
+        unsure: "Who leads in the new card? What does a leading subject do to the verb?"
+        hint: "Ask what changes when the subject leads."
+
+  - id: read
+    title: Two moves, then a check
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          To turn a sentence round, make two moves. First, move the subject. Second, look at the verb.
+
+          **Verb first to subject first:** put the subject in front. The verb must now agree in number too, so a plural subject gets a plural verb.
+
+          **Subject first to verb first:** put the verb in front. It goes back to the singular: the he form before {w:at-tullab}, the she form before {w:at-talibat}.
+
+          If there is only one person, the verb stays singular in both orders.
+      - type: words
+        title: Pairs to compare
+        entries: [v-went-tullab, s-tullab-went, v-writes-tullab, s-tullab-writes, v-enters-talibat, s-talibat-enter]
+      - type: figure
+        asset: ar-g07-u3-two-orders
+      - type: example
+        title: A worked example
+        setup: "Turn {w:v-enters-talibat} into subject first."
+        moves:
+          - { label: Move the subject, text: "{w:at-talibat} goes to the front." }
+          - { label: Check the verb, text: "It now follows female students, so it must be plural, beginning ya- and ending -na." }
+          - { label: Result, text: "{w:s-talibat-enter}" }
+      - type: text
+        text: |
+          Then check what you can see. Point at the first word. Is it the action or the people? Point at the verb. Does its form match that order? These are things you can observe. Do not guess from the English.
+
+          Here is why that works. The English meaning of both orders can be the same, "the students went". Only the Arabic words, in their own order, show which way the sentence was built.
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives the rules of agreement between verb and subject. This course teaches only the patterns shown here."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Not sure? Choose a check
+    minutes: 3
+    blocks:
+      - type: case
+        id: checking
+        evidence: guided
+        prompt: "The helper turns a card round and is not sure the verb is right. What could she do?"
+        branches:
+          - { id: look, label: "Compare it with a pair from the lesson.", outcome: "A good check. Put her card beside a pair with the same kind of subject and see whether the verb changes the same way." }
+          - { id: ask, label: "Ask a teacher or a fluent speaker to read it.", outcome: "A good check. A person who knows the language can spot a form that this course has not taught." }
+          - { id: guess, label: "Keep whichever form sounds nicer.", outcome: "A sound can feel right and still not fit the rule. Go back and find the first word, then the number of the subject." }
+      - type: order
+        id: steps-order
+        evidence: guided
+        prompt: "Put the steps for turning a verb-first card into subject first in a sensible order."
+        items:
+          - { id: find, text: "Find the word that names the people." }
+          - { id: move, text: "Put that word at the front." }
+          - { id: match, text: "Change the verb to match its number." }
+          - { id: check, text: "Read the new card and check both words." }
+        orders:
+          - [find, move, match, check]
+        why: "You find the subject before you can move it, and you move it before you match the verb to the new order. Checking comes last."
+        hint: "Ask what you need to know before you can move anything."
+
+  - id: repair
+    title: Meet a half-turn
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          A half-turn moves the subject but leaves the verb alone. A second slip goes the other way: it moves the verb to the front and keeps it plural. Both moves matter. After you move the word, always look at the verb.
+
+  - id: transfer
+    title: Turn a new one
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Turn {w:s-tullab-went} into verb first. Which verb goes in front of {w:at-tullab}?"
+        options:
+          - { id: he, text: "{w:dhahaba}", correct: true, feedback: "Yes. The verb now leads, so it goes back to the singular he form." }
+          - { id: they, text: "{w:dhahabu}", feedback: "This keeps the plural from the old order. A verb that leads stays singular." }
+          - { id: she, text: "{w:dhahabat}", feedback: "This is the she form. at-tullab is a group with males." }
+        reason:
+          prompt: Why does the verb change like this?
+          options:
+            - { id: place, text: "It now stands before its subject, so it stays singular.", correct: true, feedback: "Yes. The place of the verb decides it." }
+            - { id: fewer, text: "Turning the sentence round leaves fewer students in it.", feedback: "The same students are named. Only the order changes." }
+            - { id: past, text: "A past verb is always singular when it is written down.", feedback: "A past verb can be plural, as it is when the subject leads." }
+        unsure: "Where will the verb stand in your new sentence?"
+        hint: "Ask where the verb stands now."
+        retry:
+          prompt: "Another one. Turn {w:v-went-talib} into subject first. Which verb follows {w:at-talib}?"
+          options:
+            - { id: same, text: "{w:dhahaba}", correct: true, feedback: "Yes. There is one student, so the verb stays singular in both orders." }
+            - { id: they, text: "{w:dhahabu}", feedback: "This is the form for a group. There is only one student." }
+            - { id: she, text: "{w:dhahabat}", feedback: "This is the she form. at-talib is a male student." }
+
+recall:
+  - { id: ar-g07.u3.l12.r1, q: "What two moves turn a verb-first sentence into subject first?", a: "Move the subject to the front, then make the verb agree with it in number." }
+  - { id: ar-g07.u3.l12.r2, q: "What happens to a plural verb when it moves back in front of its subject?", a: "It goes back to the singular: the he form for a group with males, the she form for female students." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut a paper card into two slips for each pair: a verb and a subject. Use {w:dhahaba}, {w:dhahabu} and {w:at-tullab}. Lay out the verb-first card, then swap the slips to make it subject first and change the verb slip. Compare with {w:v-went-tullab} and {w:s-tullab-went}.
