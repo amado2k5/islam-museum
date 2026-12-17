@@ -1,0 +1,154 @@
+id: is-g04.u4.l14
+unit: is-g04.u4
+number: 14
+slug: month-of-the-quran
+title: The month of the Qur'an
+question: Which month did the Qur'an come down in?
+outcome:
+  id: is-g04.u4.o2
+  can: name the month in which the Qur'an was revealed and give the verse as the reason
+minutes: 11
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+- id: revealed
+  term: revealed
+  plain: sent down by Allah
+- id: guidance
+  term: guidance
+  plain: help to find the right way
+- id: verse
+  term: verse
+  plain: one numbered part of the Qur'an
+sources:
+- q:2:185
+steps:
+- id: open
+  title: A question at the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf hears that Ramadan is special. He asks, "Is it only about not eating?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What else might make Ramadan special?
+    options:
+    - id: quran
+      text: It is linked with the Qur'an.
+      correct: true
+      feedback: Good idea. Let us check the verse.
+    - id: toys
+      text: 'It is the first month of the year.'
+      feedback: 'Muharram is the first month. Look for something about guidance.'
+    - id: sleep
+      text: 'It is the month of Hajj.'
+      feedback: 'Hajj is in Dhul-Hijjah. Think about a book.'
+    unsure: What book do Muslims read and listen to?
+    hint: Is there something Muslims read and listen to?
+- id: read
+  title: Read and see
+  minutes: 4
+  blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A drawing of a quiet place for reading." }
+  - type: source
+    ref: q:2:185
+    teach: This verse says the month of Ramadan is when the Qur'an was revealed, as guidance for people. It speaks about fasting that month. Those who are sick or travelling make up days later. It says Allah wants ease for you.
+    applies: We use the start of the verse to answer our question.
+  - type: gloss
+    term: revealed
+  - type: gloss
+    term: guidance
+  - type: gloss
+    term: verse
+  - type: figure
+    asset: is-g04-u4-month-strip
+    caption: Ramadan is the ninth month.
+  - type: text
+    text: So Ramadan is not only about food. It is also the month of the Qur'an. You learned that the Qur'an came in parts, over years. This verse links it with Ramadan. A teacher can tell you how scholars explain both.
+  - type: text
+    text: 'The verse calls the Qur''an a guidance. A guide helps a person find the way. It does not only give a date. It helps people know what is good.
+
+
+      Ramadan also has prayer and helping others.
+
+
+      In Sunni teaching, Muslims who are old enough and able must fast Ramadan. Children who are not yet old enough do not have to. Some grown-ups have reasons not to fast. This course never asks you to skip food or drink. Ask a parent about your own questions.
+
+
+      Everyone can take part in some way. A child might listen to a reading, or say something kind.'
+  - type: example
+    title: A worked example
+    setup: Which month is named in this verse?
+    moves:
+    - label: Read
+      text: The verse names the month of Ramadan.
+    - label: Link
+      text: It says the Qur'an was revealed in it.
+    - label: Answer
+      text: Ramadan, because the verse says so.
+- id: try
+  title: Give a reason
+  minutes: 3
+  blocks:
+  - type: choice
+    id: why
+    evidence: guided
+    prompt: Which month did the Qur'an come down in, and why can we say so?
+    options:
+    - id: ram
+      text: Ramadan, because verse 2:185 says so.
+      correct: true
+      feedback: Yes. A clear reason comes from the source.
+    - id: muh
+      text: Muharram, because it is the first month.
+      feedback: Being first does not show this. The verse names another month.
+    - id: shaw
+      text: Shawwal, because it comes after Ramadan.
+      feedback: The verse names Ramadan, not the month after it.
+    unsure: Find the month named at the start of the verse.
+    hint: The reason should come from the verse.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: join
+    evidence: independent
+    prompt: Adam does not fast. He wants to join in Ramadan. Which idea fits what you read?
+    options:
+    - id: listen
+      text: Listen to some of the Qur'an and be kind.
+      correct: true
+      feedback: Yes. Ramadan is also the month of the Qur'an.
+    - id: nothing
+      text: There is nothing at all he can do.
+      feedback: There are other ways to join, such as listening and kindness.
+    - id: mock
+      text: 'Skip meals without telling anyone.'
+      feedback: 'That is not safe, and he does not need to. There are other ways to join.'
+    unsure: What is Ramadan about besides food?
+    hint: Think about the book.
+    retry:
+      prompt: Sana says, "Ramadan is just a month of being hungry." What is the best reply?
+      options:
+      - id: more
+        text: It is also the month when the Qur'an was revealed.
+        correct: true
+        feedback: Yes. That comes from verse 2:185.
+      - id: 'yes'
+        text: Yes, that is the only thing in it.
+        feedback: The verse gives the Qur'an as part of this month.
+      - id: 'no'
+        text: No, the verse never mentions fasting.
+        feedback: The verse does speak about fasting. It says more too.
+recall:
+- id: is-g04.u4.l14.r1
+  q: Which month does verse 2:185 name?
+  a: Ramadan.
+- id: is-g04.u4.l14.r2
+  q: What does the verse call the Qur'an?
+  a: A guidance for people.
+paper:
+  title: A month and a reason
+  text: On a page, write Ramadan in big letters. Under it, draw an open book. Write one reason from the verse.

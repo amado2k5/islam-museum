@@ -1,0 +1,319 @@
+id: is-g04.u8
+number: 8
+slug: unit-8
+title: My year, annotated
+question: How can I show the year and keep my task?
+intro: |
+  A calendar can show the year of worship. An annotated calendar has short notes on it. In this unit you label the months and choose a small deed. You also think about good work. You finish by giving reasons for your marks.
+lessons:
+- is-g04.u8.l29
+- is-g04.u8.l30
+- is-g04.u8.l31
+- is-g04.u8.l32
+likely_error: Thinking that only big deeds count.
+repair: A report says the deed Allah loves most is the one kept up, even if it is small.
+summary_points:
+- The lunar months include Ramadan, Shawwal with Eid al-Fitr, and Dhul-Hijjah with Hajj and Eid al-Adha.
+- A report prefers a deed that is kept up, even if it is small.
+- A verse says Allah does not let the reward of believers' good work be lost.
+- A good reason for a calendar mark can be checked against a source.
+key_visual: is-g04-u8-moon-year
+handout:
+  title: My annotated year
+  task: Draw twelve boxes and number them. Label Ramadan, Eid al-Fitr, Hajj and Eid al-Adha. Under two labels, write one reason each from a source. Add one small deed you could keep up.
+  needs: Paper and a pencil.
+investigation:
+  id: is-g04.u8.inv
+  title: Finish the wall calendar
+  minutes: 18
+  brief: Finish an annotated wall calendar. Add the marks, a reason and one small deed. You may add a second reason for another mark.
+  steps:
+  - id: order
+    title: Put the months in place
+    minutes: 6
+    blocks:
+    - type: story
+      text: A wall calendar is half finished. Some labels are on the floor.
+    - type: order
+      id: order
+      evidence: guided
+      prompt: Put these in the order they begin.
+      items:
+      - id: ram
+        text: Ramadan
+      - id: fitr
+        text: Eid al-Fitr, day 1 of Shawwal
+      - id: hajj
+        text: The Hajj days begin, in Dhul-Hijjah
+      - id: adha
+        text: Eid al-Adha, day 10, during the Hajj days
+      orders:
+      - - ram
+        - fitr
+        - hajj
+        - adha
+      why: Ramadan is month nine, then Shawwal. The Hajj days begin before day ten. Eid comes during them.
+      hint: Start with the fasting month.
+      unsure: Think about which month comes first.
+  - id: reason
+    title: Add reasons
+    minutes: 8
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A pupil labels the Ramadan box.
+      moves:
+      - label: Label
+        text: Ramadan, month nine.
+      - label: Reason
+        text: Surah 2, verse 185, says the Qur'an was revealed in it.
+      - label: Join them
+        text: I marked Ramadan because the Qur'an was revealed in it.
+    - type: teachback
+      id: reasons
+      prompt: Write or say one reason from a source for one mark on your calendar.
+      model: I marked Hajj because new moons mark pilgrimage times, and Hajj is in Dhul-Hijjah.
+      criteria:
+      - It names one mark.
+      - It gives a reason from a source.
+      - It joins them with because.
+  - id: deed
+    title: Add a small deed
+    minutes: 4
+    blocks:
+    - type: choice
+      id: deed
+      evidence: independent
+      prompt: Which small deed fits beside your calendar?
+      options:
+      - id: daily
+        text: Put your books away each day.
+        correct: true
+        feedback: Yes. It is small and can be kept up.
+      - id: once
+        text: Tidy your whole home in one day, then stop.
+        feedback: It is too large to repeat.
+      - id: never
+        text: Do nothing until a big day comes.
+        feedback: A kept up small deed matters.
+      unsure: Which choice can happen again tomorrow?
+      hint: Which one could you still do on a busy day?
+  product: An annotated calendar with a reason and one small deed.
+  self_check:
+  - I labelled Ramadan, both Eids and Hajj.
+  - I gave a reason from a source for one mark.
+  - I chose a small deed I could keep up.
+  paper: Draw twelve boxes on paper. Add your labels, reason and deed beside them. You may say them aloud.
+checks:
+  a:
+    id: is-g04.u8.ca
+    title: Check A
+    items:
+    - id: is-g04.u8.ca.1
+      goal: is-g04.u8.o1
+      kind: recall
+      rationale: Recall of the month of each festival and Hajj, lesson 29.
+      type: choice
+      prompt: Which month holds Eid al-Adha?
+      options:
+      - id: dhu
+        text: Dhul-Hijjah, month twelve.
+        correct: true
+        feedback: Yes. It is the month of Hajj.
+      - id: ram
+        text: Ramadan, month nine.
+        feedback: Ramadan is the fasting month.
+      - id: shaw
+        text: Shawwal, month ten.
+        feedback: Shawwal has Eid al-Fitr.
+      unsure: Think of the month of Hajj.
+      hint: Which mark sits beside Hajj?
+    - id: is-g04.u8.ca.2
+      goal: is-g04.u8.o2
+      kind: meaning
+      rationale: Meaning of a regular deed, lesson 30.
+      type: choice
+      prompt: What does a regular deed mean?
+      options:
+      - id: again
+        text: Something done again and again.
+        correct: true
+        feedback: Yes. Regular means it keeps coming back.
+      - id: huge
+        text: Something very large done once.
+        feedback: Once is not regular.
+      - id: secret
+        text: Something hidden from everyone.
+        feedback: Regular is about how often, not about hiding.
+      unsure: Picture a deed you might do each day.
+      hint: Think about how often it happens.
+    - id: is-g04.u8.ca.3
+      goal: is-g04.u8.o3
+      kind: source
+      rationale: 'Source use: what Qur''an 18:30 says about good work.'
+      show: q:18:30
+      type: choice
+      prompt: Which sentence does the verse shown here support?
+      options:
+      - id: lost
+        text: Allah does not lose the reward of believers' good work.
+        correct: true
+        feedback: Yes. The verse speaks of reward not being lost.
+      - id: praise
+        text: People always praise good workers.
+        feedback: The verse does not speak of praise from people.
+      - id: undone
+        text: Nobody can ever undo good work.
+        feedback: The verse speaks of reward, not of work staying as it is.
+      unsure: Read the verse again and match each sentence to it.
+      hint: Look for what is not lost.
+    - id: is-g04.u8.ca.4
+      goal: is-g04.u8.o4
+      kind: apply
+      rationale: Giving a source reason for a calendar mark.
+      type: choice
+      prompt: Iman marks Ramadan. Which reason uses the verse about Ramadan?
+      options:
+      - id: quran
+        text: The Qur'an was revealed in that month.
+        correct: true
+        feedback: Yes. The verse says so.
+      - id: hajj
+        text: It is the month of Hajj.
+        feedback: Hajj is in Dhul-Hijjah.
+      - id: after
+        text: It is the month after Shawwal.
+        feedback: Ramadan comes before Shawwal, not after it.
+      unsure: Read the verse again. What does it tell first?
+      hint: Find what the verse says happened in that month.
+    - id: is-g04.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the error that only big deeds count.
+      type: choice
+      prompt: A class thinks only big deeds count. Which answer fits the report about deeds?
+      options:
+      - id: small
+        text: A small deed kept up is loved by Allah most.
+        correct: true
+        feedback: Yes. The report speaks of the kept up deed, even if small.
+      - id: big
+        text: Only a deed that takes all day counts.
+        feedback: The report speaks well of small deeds kept up.
+      - id: once
+        text: One great deed a year is enough for everyone.
+        feedback: The report speaks of a deed that is kept up.
+      unsure: What words does the report use about size?
+      hint: Ask which answer matches the report on size.
+  b:
+    id: is-g04.u8.cb
+    title: Check B
+    items:
+    - id: is-g04.u8.cb.1
+      goal: is-g04.u8.o2
+      kind: recall
+      rationale: Recall of the report about deeds, lesson 30.
+      type: choice
+      prompt: Which deed does the report in lesson 30 say Allah loves most?
+      options:
+      - id: kept
+        text: The one kept up, even if it is small.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: huge
+        text: The biggest one, done once.
+        feedback: The report does not say this.
+      - id: hard
+        text: The hardest one, even if done only once.
+        feedback: The report speaks of a deed that is kept up.
+      unsure: Think of the small drops picture.
+      hint: Think back to the report about deeds.
+    - id: is-g04.u8.cb.2
+      goal: is-g04.u8.o1
+      kind: meaning
+      rationale: Meaning of annotate and what belongs on a lunar calendar.
+      type: choice
+      prompt: What does it mean to annotate a calendar?
+      options:
+      - id: notes
+        text: Add short labels or notes to it.
+        correct: true
+        feedback: Yes. The labels explain the marks.
+      - id: copy
+        text: Copy the month names and add nothing else.
+        feedback: Names alone do not say what happens in a month.
+      - id: colour
+        text: Colour some months without saying why.
+        feedback: Colour alone does not explain a mark.
+      unsure: What did you add to Dina's blank months?
+      hint: Think of words beside a mark.
+    - id: is-g04.u8.cb.3
+      goal: is-g04.u8.o4
+      kind: source
+      rationale: 'Source use: what Qur''an 2:189 says about new moons.'
+      show: q:2:189
+      type: choice
+      prompt: Which mark does the verse shown here help explain?
+      options:
+      - id: hajj
+        text: The Hajj mark, because new moons mark times for pilgrimage.
+        correct: true
+        feedback: Yes. The verse names the pilgrimage.
+      - id: fitr
+        text: A mark giving the day of Eid al-Fitr.
+        feedback: The verse does not name Eid al-Fitr or its day.
+      - id: days
+        text: A mark giving each Hajj day its number.
+        feedback: The verse names the pilgrimage, but no day numbers.
+      unsure: Read the verse again. What are new moons for?
+      hint: Look for a journey of worship.
+    - id: is-g04.u8.cb.4
+      goal: is-g04.u8.o3
+      kind: apply
+      rationale: Applying 18:30 to good work nobody sees.
+      type: sort
+      prompt: Sort what fits the verse about good work.
+      categories:
+      - id: 'yes'
+        label: Fits the verse
+      - id: 'no'
+        label: Goes beyond it
+      items:
+      - id: i1
+        text: Allah keeps the reward for believers who do good.
+        category: 'yes'
+        feedback: That is the verse.
+      - id: i2
+        text: Someone will always clap for you.
+        category: 'no'
+        feedback: The verse does not say that.
+      - id: i3
+        text: The verse speaks of reward.
+        category: 'yes'
+        feedback: It does.
+      - id: i4
+        text: Good work can never be spoiled by anyone.
+        category: 'no'
+        feedback: The verse does not promise that.
+      hint: Ask whether the verse really says it.
+    - id: is-g04.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a deed plan for a new case, aimed at only big deeds counting.'
+      type: choice
+      prompt: Ali wants a way to help his friends. Which plan is most likely to last?
+      options:
+      - id: share
+        text: Share one kind word each school day.
+        correct: true
+        feedback: Yes. It is small and regular.
+      - id: feast
+        text: Make one giant feast and do nothing else.
+        feedback: A single large plan is hard to repeat.
+      - id: wait
+        text: Wait for a huge chance before doing anything.
+        feedback: Small deeds need not wait.
+      unsure: Which plan can be done again next week?
+      hint: Which plan would be easy on an ordinary day?
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
