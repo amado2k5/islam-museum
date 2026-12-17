@@ -30,13 +30,17 @@ test("a file's type comes from its name; an unknown kind is never served as a pa
   assert.equal(contentType("site.webmanifest"), "application/manifest+json");
   assert.equal(contentType("assets/audio/l1.ABCDEFGH.mp3"), "audio/mpeg");
   assert.equal(contentType("assets/audio/l1.ABCDEFGH.M4A"), "audio/mp4");
+  // A picture made with an AI image tool is a WebP file (school decision D44). Served as anything else, with
+  // "nosniff" on every answer, a browser would refuse to show it.
+  assert.equal(contentType("assets/art/is-g01-u1-three-dates.0a1b2c3d4e.webp"), "image/webp");
+  assert.equal(contentType("assets/art/PICTURE.WEBP"), "image/webp");
   assert.equal(contentType("x.exe"), "application/octet-stream");
   assert.equal(contentType("no-extension"), "application/octet-stream");
   assert.ok(isAudio("a/b.mp3") && isAudio("b.m4a") && !isAudio("b.mp3.html") && !isAudio("b.vtt"));
 });
 
 test("only a file named by the hash of its content is kept for a year; everything else is checked every time", () => {
-  for (const hashed of ["assets/app.EHJJNAOS.js", "assets/site.VB2UAZBR.css", "assets/fonts/atkinson-hyperlegible-next-latin-400-normal.XD2DM5SQ.woff2", "assets/outline.5ca52bac67.json", "assets/i18n.ar.0f3b5ca52b.json", "assets/audio/lesson-1.K7Q2M4XA.mp3"]) {
+  for (const hashed of ["assets/app.EHJJNAOS.js", "assets/site.VB2UAZBR.css", "assets/fonts/atkinson-hyperlegible-next-latin-400-normal.XD2DM5SQ.woff2", "assets/outline.5ca52bac67.json", "assets/i18n.ar.0f3b5ca52b.json", "assets/audio/lesson-1.K7Q2M4XA.mp3", "assets/art/is-g01-u1-three-dates.0a1b2c3d4e.webp"]) {
     assert.ok(isHashedAsset(hashed), hashed);
     assert.equal(cacheControl(hashed), IMMUTABLE, hashed);
   }
@@ -45,7 +49,7 @@ test("only a file named by the hash of its content is kept for a year; everythin
     assert.equal(cacheControl(fresh), NO_CACHE, fresh);
   }
   // Under assets/ but with no hash in the name (or a date that only looks like one): never kept for a year.
-  for (const unhashed of ["assets/site.css", "assets/art/unit1.overview.svg", "assets/report.20261216.json", "assets/log.1765843200.json", "assets/app.EHJJNAOS.js.map.txt", "en/assets/app.EHJJNAOS.js", "assets/../app.EHJJNAOS.js"]) {
+  for (const unhashed of ["assets/site.css", "assets/art/unit1.overview.svg", "assets/art/is-g01-u1-three-dates.webp", "assets/report.20261216.json", "assets/log.1765843200.json", "assets/app.EHJJNAOS.js.map.txt", "en/assets/app.EHJJNAOS.js", "assets/../app.EHJJNAOS.js"]) {
     assert.ok(!isHashedAsset(unhashed), unhashed);
     assert.equal(cacheControl(unhashed), NO_CACHE, unhashed);
   }

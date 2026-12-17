@@ -1,0 +1,2 @@
+### Added
+- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: جامع الشيخ رجب في بلاد الشام والعراق، في عصر الحروب الصليبية والأيوبيون والمماليك; مسجد الطرشيش في المغرب العربي، في عصر إمبراطوريات البارود; قره داوود باشا الوزير، من الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود; أبو إسحاق القهستاني الداعي، من بلاد فارس وآسيا الوسطى، في العصر المغولي وما بعده. Buildings fall back to the region; persons use the primary occupation job label.
