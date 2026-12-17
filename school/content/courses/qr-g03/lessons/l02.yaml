@@ -1,0 +1,174 @@
+id: qr-g03.u1.l2
+unit: qr-g03.u1
+number: 2
+slug: good-listening
+title: Quiet ears
+question: What do we do while a person recites?
+outcome:
+  id: qr-g03.u1.o2
+  can: choose good ways to listen while a person recites
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: recite
+  term: recite
+  plain: to say the words of the Qur'an aloud
+- id: listening
+  term: listening
+  plain: giving your ears and attention to a sound
+sources:
+- q:108:1
+steps:
+- id: open
+  title: Before the reciting
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Sara sits in a quiet corner on a soft cushion. Her teacher is about to recite. Sara has a question about her drawing. She also wants to hear every word. She thinks about what to do first.
+  - type: figure
+    asset: is-g03-quiet-corner
+    caption: A quiet corner with a mat and a cushion.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could help Sara while her teacher recites?
+    options:
+    - id: wait
+      text: Listen now and ask after.
+      correct: true
+      feedback: Yes. Waiting lets her hear, and her question stays safe.
+    - id: talk
+      text: Ask about the drawing right away.
+      feedback: Her question is fine. Talking over the words makes hearing hard.
+    - id: away
+      text: Turn away and draw.
+      feedback: Then her attention goes to the drawing.
+    unsure: Think about what helps you hear someone.
+    hint: Sara can do both, but one can wait.
+- id: read
+  title: Read about listening
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      To *recite* is to say the words of the Qur'an aloud. *Listening* means giving your ears and attention.
+
+      Many Muslims listen quietly when the Qur'an is recited. You do not have to say every word to take part. Listening well is a real way to start.
+
+      If you miss a word, you can ask afterwards. A grown-up or teacher can say it again.
+  - type: gloss
+    term: recite
+  - type: gloss
+    term: listening
+  - type: source
+    ref: q:108:1
+    teach_heading: A short line to hear
+    teach: |
+      This is verse 1 of al-Kawthar. It tells of a gift of Abundance. A teacher can recite it for you. Listen to the sound.
+  - type: text
+    text: |
+      You can listen with your eyes too. Keep them near the line, if a page is there.
+  - type: example
+    title: Watch how
+    setup: Omar hears a line and wonders what one word means.
+    moves:
+    - label: While it is recited
+      text: He listens and keeps a quiet voice.
+    - label: Afterwards
+      text: He asks his teacher about the word.
+- id: picture
+  title: What helps
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows things that help. Each one joins the words Good listening.
+  - type: figure
+    asset: qr-g03-u1-listening
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Does it help listening, or make it harder?
+    categories:
+    - id: helps
+      label: Helps listening
+    - id: hard
+      label: Makes it harder
+    items:
+    - id: quiet
+      text: Keeping a quiet voice
+      category: helps
+      feedback: A quiet voice lets the words be heard.
+    - id: chat
+      text: Chatting about a game
+      category: hard
+      feedback: Chatting covers the words.
+    - id: look
+      text: Looking at the place
+      category: helps
+      feedback: Looking keeps your attention on the line.
+    - id: tap
+      text: Banging a pencil on the desk
+      category: hard
+      feedback: Loud tapping can hide the sound.
+    hint: Which actions let you hear the words?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yusuf wants to say the line but does not know it yet. His uncle is reciting. What can he do?
+    options:
+    - id: listen
+      text: Listen, and try a little later.
+      correct: true
+      feedback: Yes. Listening is a real way to start.
+    - id: shout
+      text: Say made-up words loudly.
+      feedback: That would cover the recitation. He can listen first.
+    - id: leave
+      text: Stop trying, because he cannot say it.
+      feedback: Not knowing yet is fine. He can begin by listening.
+    reason:
+      prompt: Why is this a good choice?
+      options:
+      - id: real
+        text: Listening is a real way to begin.
+        correct: true
+        feedback: Yes. Learning can start with your ears.
+      - id: rule
+        text: Only loud voices count.
+        feedback: Loudness is not the point. Listening counts too.
+    unsure: Do you have to know every word to join in?
+    hint: Think about what Sara could do first.
+    retry:
+      prompt: Noor hears a recitation and has a question. When could she ask?
+      options:
+      - id: after
+        text: When the reciting stops.
+        correct: true
+        feedback: Yes. She can hear the words first.
+      - id: middle
+        text: Over the top of the words.
+        feedback: Then both are hard to hear. A pause is better.
+      - id: never
+        text: Never, because questions are not allowed.
+        feedback: Questions are welcome. She just chooses a good moment.
+recall:
+- id: qr-g03.u1.l2.r1
+  q: What does recite mean?
+  a: To say the words of the Qur'an aloud.
+- id: qr-g03.u1.l2.r2
+  q: Name one thing that helps listening.
+  a: A quiet voice, or looking at the place.
+paper:
+  title: Your listening card
+  text: |
+    Draw an ear on a card. Under it, write one thing that helps you listen. Say why in one sentence.

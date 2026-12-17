@@ -1,0 +1,286 @@
+id: qr-g03.u1
+number: 1
+slug: unit-1
+title: Listening and following
+question: How do we follow a line of the Qur'an?
+intro: |
+  You learn where an Arabic line starts. You practise good listening. You find a surah and its verses. You recall how al-Fatihah begins.
+lessons:
+- qr-g03.u1.l1
+- qr-g03.u1.l2
+- qr-g03.u1.l3
+- qr-g03.u1.l4
+likely_error: Thinking you must say it alone to belong.
+repair: Listening well is a real way to start.
+summary_points:
+- An Arabic line starts on the right.
+- Listen quietly while a person recites.
+- A surah is a chapter. An ayah is one verse.
+- Al-Fatihah begins with the name of Allah.
+key_visual: qr-g03-u1-verses
+handout:
+  title: My following card
+  task: |
+    Draw a card with three parts. Write listen, follow and ask. Draw a small arrow from right to left. Say what you do in each part.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g03.u1.inv
+  title: A listen, follow, ask card
+  minutes: 15
+  brief: Make a card that helps you join in with recitation.
+  steps:
+  - id: order
+    title: Put the card in order
+    minutes: 5
+    blocks:
+    - type: text
+      text: |
+        The card has three parts. Put them in a sensible order.
+    - type: order
+      id: path
+      evidence: guided
+      prompt: Put these steps in order.
+      items:
+      - id: listen
+        text: Listen to a reciter.
+      - id: follow
+        text: Follow with your finger.
+      - id: ask
+        text: Ask about one thing.
+      orders:
+      - - listen
+        - follow
+        - ask
+      why: First you hear. Then you follow. Then you ask.
+      hint: Which step needs a sound first?
+  - id: make
+    title: Draw your card
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u1-opening-steps
+    - type: text
+      text: |
+        Fold a paper into three parts. Write listen, follow and ask. Add a small picture to each part, without people.
+    - type: teachback
+      id: tell
+      prompt: Draw the card. Then say what you do in each part.
+      model: |
+        I listen to the reciter. I follow from right to left. I ask a grown-up about one thing.
+      criteria:
+      - It has three parts.
+      - It shows right to left.
+      - It says listening is part of joining in.
+  product: A three-part card.
+  self_check:
+  - My card has three parts.
+  - My arrow goes from right to left.
+  - I wrote one thing to ask.
+  - I know listening is a real start.
+  paper: Draw three boxes. Write listen, follow and ask, one word in each.
+checks:
+  a:
+    id: qr-g03.u1.ca
+    title: Check A
+    items:
+    - id: qr-g03.u1.ca.1
+      goal: qr-g03.u1.o1
+      kind: recall
+      rationale: Recall of where a line starts, from lesson 1.
+      type: choice
+      prompt: Which side does an Arabic line start on?
+      options:
+      - id: r
+        text: The right side.
+        correct: true
+        feedback: Yes. Arabic starts on the right.
+      - id: l
+        text: The left side.
+        feedback: English starts there. Arabic does not.
+      - id: m
+        text: The middle.
+        feedback: A line starts at one end.
+      unsure: Think about Adam and his finger.
+      hint: He moved to the other side.
+    - id: qr-g03.u1.ca.2
+      goal: qr-g03.u1.o3
+      kind: meaning
+      rationale: Meaning of ayah from lesson 3.
+      type: choice
+      prompt: What is an ayah?
+      options:
+      - id: v
+        text: One numbered verse of a surah.
+        correct: true
+        feedback: Yes. It is one small part.
+      - id: s
+        text: A whole book of stories.
+        feedback: An ayah is a small part, not a whole book.
+      - id: n
+        text: The name of a surah.
+        feedback: A name is for a surah. An ayah has a number.
+      unsure: Think about the small numbered parts.
+      hint: It has a number.
+    - id: qr-g03.u1.ca.3
+      goal: qr-g03.u1.o4
+      kind: source
+      show: q:108:1-3
+      rationale: Counting verses from the passage.
+      type: choice
+      prompt: How many verses does this passage show?
+      options:
+      - id: t
+        text: Three.
+        correct: true
+        feedback: Yes. Verses 1, 2 and 3.
+      - id: o
+        text: One.
+        feedback: The passage shows more than one verse.
+      - id: f
+        text: Four.
+        feedback: Count the verse numbers again.
+      unsure: Look at each numbered verse.
+      hint: Count them one at a time.
+    - id: qr-g03.u1.ca.4
+      goal: qr-g03.u1.o2
+      kind: apply
+      rationale: Applying good listening to a new scene.
+      type: choice
+      prompt: Rami hears a teacher recite. His friend whispers a joke. What helps Rami?
+      options:
+      - id: q
+        text: Look at the place and listen.
+        correct: true
+        feedback: Yes. His attention stays with the words.
+      - id: j
+        text: Whisper a joke back.
+        feedback: Then both of them miss the words.
+      - id: s
+        text: Tap loudly on the table.
+        feedback: Tapping hides the sound.
+      unsure: What keeps your ears on the words?
+      hint: Think about quiet and looking.
+    - id: qr-g03.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Addresses the error that one must say it alone to belong.
+      type: choice
+      prompt: Huda cannot say a line yet. Can she join in?
+      options:
+      - id: y
+        text: Yes, listening well is a real way to start.
+        correct: true
+        feedback: Yes. She can listen and learn.
+      - id: n
+        text: No, she must say it alone first.
+        feedback: Listening counts too.
+      - id: w
+        text: Only when she is older than her teacher.
+        feedback: There is no such rule in our lessons.
+      unsure: Think about Yusuf and his uncle.
+      hint: What can her ears do?
+  b:
+    id: qr-g03.u1.cb
+    title: Check B
+    items:
+    - id: qr-g03.u1.cb.1
+      goal: qr-g03.u1.o1
+      kind: recall
+      rationale: Recall of lesson 1 on the Arabic direction.
+      type: choice
+      prompt: After the right side, which way does a finger move?
+      options:
+      - id: l
+        text: Toward the left.
+        correct: true
+        feedback: Yes. Right to left.
+      - id: r
+        text: Farther right.
+        feedback: The line starts at the right.
+      - id: u
+        text: Up to the top.
+        feedback: First it moves along the line.
+      unsure: Think of the two cards.
+      hint: It goes the other way from English.
+    - id: qr-g03.u1.cb.2
+      goal: qr-g03.u1.o2
+      kind: meaning
+      rationale: Meaning of recite from lesson 2.
+      type: choice
+      prompt: What does recite mean?
+      options:
+      - id: s
+        text: To say the words of the Qur'an aloud.
+        correct: true
+        feedback: Yes. It is said out loud.
+      - id: h
+        text: To hide a book.
+        feedback: Hiding a book is not reciting.
+      - id: d
+        text: To draw a line.
+        feedback: Drawing is not saying words aloud.
+      unsure: Think of a teacher speaking.
+      hint: It uses the voice.
+    - id: qr-g03.u1.cb.3
+      goal: qr-g03.u1.o4
+      kind: source
+      show: q:1:1
+      rationale: Using verse 1 of al-Fatihah.
+      type: choice
+      prompt: Which words does this verse begin with?
+      options:
+      - id: n
+        text: The name of Allah.
+        correct: true
+        feedback: Yes. It begins with that.
+      - id: p
+        text: Praise for Allah.
+        feedback: Praise comes in the next verse.
+      - id: g
+        text: A garden story.
+        feedback: There is no garden story in this verse.
+      unsure: Read the start of the verse.
+      hint: It is about who we begin with.
+    - id: qr-g03.u1.cb.4
+      goal: qr-g03.u1.o3
+      kind: apply
+      rationale: Finding one verse in a surah.
+      type: choice
+      prompt: 'A teacher says: find verse 3 of al-Kawthar. What do you do first?'
+      options:
+      - id: n
+        text: Find the surah by its name.
+        correct: true
+        feedback: Yes. Then look for number 3.
+      - id: r
+        text: Read any surah at random.
+        feedback: Random reading will not find the right one.
+      - id: c
+        text: Count the pages of the whole book.
+        feedback: Pages do not tell you which verse it is.
+      unsure: Where does the verse live?
+      hint: A verse belongs to a chapter.
+    - id: qr-g03.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of good listening to a family setting.
+      type: choice
+      prompt: A grandpa recites at home. Lina is not sure of the words. What can she do?
+      options:
+      - id: l
+        text: Listen and ask about one word later.
+        correct: true
+        feedback: Yes. She takes part by listening.
+      - id: m
+        text: Make up words loudly.
+        feedback: That would cover the recitation.
+      - id: x
+        text: Say she is not allowed to listen.
+        feedback: Listening is a good way to join in.
+      unsure: What did Omar do with his word?
+      hint: Listen first, ask after.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

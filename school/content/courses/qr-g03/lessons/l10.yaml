@@ -1,0 +1,163 @@
+id: qr-g03.u3.l10
+unit: qr-g03.u3
+number: 10
+slug: the-long-oo
+title: Waw holds it
+question: What can a waw do after a damma?
+outcome:
+  id: qr-g03.u3.o2
+  can: spot a waw after a damma and say it makes a long oo
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: waw
+  term: waw
+  plain: an Arabic letter with a round head and a tail
+sources:
+- q:107:5
+- q:107:7
+steps:
+- id: open
+  title: A slow pour
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Grandpa pours water slowly from a clay jug. The sound goes on and on. Hadi says some sounds in words go on too. Grandpa asks him to find a waw.
+  - type: figure
+    asset: is-g03-water-jug
+    caption: A jug and cup for pouring.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which letter might help a u sound go longer?
+    options:
+    - id: waw
+      text: A waw after a damma.
+      correct: true
+      feedback: Yes. That is the pair to look for.
+    - id: alif
+      text: An alif after a damma.
+      feedback: Alif helps the aa sound. A different letter helps oo.
+    - id: none
+      text: No letter helps at all.
+      feedback: Some letters do make a sound longer.
+    unsure: Think about the sound oo.
+    hint: One letter goes with the curl.
+- id: read
+  title: Read about the long oo
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *waw* is a letter with a round head: {w:waw}. When a waw follows a damma, we hear a long oo.
+
+      Here is ba with that shape: {w:long-u}. Compare it with ba with just a damma: {w:ba-u}.
+
+      The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+  - type: gloss
+    term: waw
+  - type: words
+    title: Words with a long oo
+    entries:
+    - sahun
+    - maun
+  - type: text
+    text: |
+      Sahun ends with a long oo. Al-ma'un has one in the middle. Both are in al-Ma'un. A reciter can hold the sound for you.
+  - type: text
+    text: |
+      The letter and the sign work as a team. The curl starts the sound. The waw lets it last. Listen to your reciter, then copy the sound. Start slowly. There is no rush when you learn a new sound.
+  - type: example
+    title: Watch how
+    setup: Zara sees a damma and then a waw.
+    moves:
+    - label: What she notices
+      text: The curl is followed by a waw.
+    - label: What she says
+      text: This should be a long oo.
+- id: picture
+  title: The pieces
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows the pieces of a long oo.
+  - type: figure
+    asset: qr-g03-u3-long-u
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which letter comes after the damma?
+    options:
+    - id: waw
+      text: Waw
+      correct: true
+      feedback: Yes. It comes second on the strip.
+    - id: alif
+      text: Alif
+      feedback: Alif goes with the fatha.
+    - id: ya
+      text: Ya
+      feedback: Ya goes with the kasra.
+    unsure: Look at the middle card.
+    hint: It has a round head.
+- id: try
+  title: Which lasts longer?
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Hiba sees {w:long-u} and {w:ba-u}. Which has the long oo?
+    options:
+    - id: long
+      text: The one with the waw.
+      correct: true
+      feedback: Yes. The waw makes it long.
+    - id: short
+      text: The one with only the curl.
+      feedback: That sound is short.
+    - id: both
+      text: Both are long.
+      feedback: Only one has a waw after the damma.
+    reason:
+      prompt: What is the clue?
+      options:
+      - id: waw
+        text: A waw follows the damma.
+        correct: true
+        feedback: Yes. That gives the long oo.
+      - id: curl
+        text: Any curl means a long sound.
+        feedback: A damma alone is short. The waw adds length.
+    unsure: Count the letters in each.
+    hint: Which one has a second letter?
+    retry:
+      prompt: After a damma comes a waw. What happens to the sound?
+      options:
+      - id: long
+        text: It becomes a long oo.
+        correct: true
+        feedback: Yes. A reciter shows how long.
+      - id: gone
+        text: It becomes silent.
+        feedback: The sound stays and lasts longer.
+      - id: aa
+        text: It becomes a long aa.
+        feedback: Long aa comes from a fatha and alif.
+recall:
+- id: qr-g03.u3.l10.r1
+  q: Which letter makes a long oo after a damma?
+  a: Waw.
+- id: qr-g03.u3.l10.r2
+  q: Name a word with a long oo.
+  a: Sahun or al-ma'un.
+paper:
+  title: Waw card
+  text: |
+    Draw a curl, then a waw. Write long oo under them.

@@ -1,0 +1,189 @@
+id: qr-g03.u1.l3
+unit: qr-g03.u1
+number: 3
+slug: one-surah-and-one-ayah
+title: Chapter and verse
+question: Where is one surah and one ayah?
+outcome:
+  id: qr-g03.u1.o3
+  can: say what a surah and an ayah are, and count the verses of al-Kawthar
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: surah
+  term: surah
+  plain: a chapter of the Qur'an, with its own name
+- id: ayah
+  term: ayah
+  plain: one numbered verse of a surah
+sources:
+- q:108:1-3
+steps:
+- id: open
+  title: A chapter to count
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Hana sees a closed book on a wooden stand. Her teacher says the book has many chapters. Each chapter has small numbered parts. Hana wants to find the parts of one short chapter.
+  - type: figure
+    asset: is-g03-book-stand
+    caption: A closed book on a wooden stand.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Hana count in one short chapter?
+    options:
+    - id: parts
+      text: Its numbered verses.
+      correct: true
+      feedback: Yes. Each small part has its own number.
+    - id: stands
+      text: The stands in the room.
+      feedback: The stand holds the book. The parts are inside.
+    - id: pages
+      text: All the pages of the book.
+      feedback: She wants one short chapter, not the whole book.
+    unsure: Read the story again. What has a number?
+    hint: Look for the small parts.
+- id: read
+  title: Read about parts
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *surah* is a chapter of the Qur'an. It has its own name. One numbered verse is an *ayah*.
+
+      The surah al-Kawthar is very short. Each verse has a number, so people can find it.
+  - type: gloss
+    term: surah
+  - type: source
+    ref: q:108:1-3
+    teach_heading: The whole surah
+    teach: |
+      Here are all the verses of al-Kawthar. There are three of them. The first speaks of a gift. The second says to pray and give. The third answers unkind words.
+  - type: gloss
+    term: ayah
+  - type: text
+    text: |
+      Think of a building with rooms. The surah is like the building. Each ayah is like one room. Three rooms make this one small building. You can find the surah first. Then you look for the number. Point to the number with care.
+  - type: example
+    title: Watch how
+    setup: A teacher asks Bilal to find verse 2.
+    moves:
+    - label: First
+      text: He finds the surah by its name.
+    - label: Then
+      text: He finds the ayah with number 2.
+- id: picture
+  title: Count the parts
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows the parts of the surah, in order.
+  - type: figure
+    asset: qr-g03-u1-verses
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: How many ayahs does al-Kawthar have?
+    options:
+    - id: three
+      text: Three.
+      correct: true
+      feedback: Yes. The strip and the verses both show three.
+    - id: one
+      text: One.
+      feedback: There is one surah, and it has more than one ayah.
+    - id: two
+      text: Two.
+      feedback: Count the cards again, one at a time.
+    unsure: Count the cards in the strip.
+    hint: Point to each card as you count.
+- id: try
+  title: Sort and tell
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided2
+    evidence: guided
+    prompt: Is each one a surah or an ayah?
+    categories:
+    - id: surah
+      label: A surah
+    - id: ayah
+      label: An ayah
+    items:
+    - id: kawthar
+      text: Al-Kawthar, the whole chapter
+      category: surah
+      feedback: It is a chapter with a name.
+    - id: two
+      text: Verse 2 of al-Kawthar
+      category: ayah
+      feedback: It is one numbered part.
+    - id: fatihah
+      text: Al-Fatihah, the whole chapter
+      category: surah
+      feedback: It is a chapter with a name.
+    - id: one
+      text: Verse 1 of al-Fatihah
+      category: ayah
+      feedback: It is one numbered part.
+    hint: A chapter has a name. A part has a number.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend says each verse of al-Kawthar is a surah. What helps?
+    options:
+    - id: parts
+      text: The verses are parts of one surah.
+      correct: true
+      feedback: Yes. One surah, three ayahs.
+    - id: three
+      text: There are three surahs here.
+      feedback: All three verses belong to one chapter.
+    - id: book
+      text: Each verse is a whole book.
+      feedback: A verse is a small part, not a book.
+    reason:
+      prompt: How can you tell?
+      options:
+      - id: name
+        text: One name covers all the verses.
+        correct: true
+        feedback: Yes. Al-Kawthar names the whole chapter.
+      - id: long
+        text: Short lines are always surahs.
+        feedback: Length is not the test. Look for the name.
+    unsure: Think about the word chapter.
+    hint: Which is bigger, a surah or an ayah?
+    retry:
+      prompt: Which of these is one ayah?
+      options:
+      - id: v
+        text: Verse 3 of al-Kawthar.
+        correct: true
+        feedback: Yes. It is one numbered part.
+      - id: w
+        text: All of al-Kawthar.
+        feedback: That is the whole surah.
+      - id: x
+        text: The whole Qur'an.
+        feedback: That has many surahs.
+recall:
+- id: qr-g03.u1.l3.r1
+  q: What is a surah?
+  a: A chapter of the Qur'an with its own name.
+- id: qr-g03.u1.l3.r2
+  q: How many ayahs are in al-Kawthar?
+  a: Three.
+paper:
+  title: Three little boxes
+  text: |
+    Draw three boxes in a row. Number them 1, 2 and 3. Write al-Kawthar above them. Say what one box stands for.

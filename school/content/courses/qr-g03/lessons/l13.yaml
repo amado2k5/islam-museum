@@ -1,0 +1,163 @@
+id: qr-g03.u4.l13
+unit: qr-g03.u4
+number: 13
+slug: what-is-al-kawthar
+title: A word for plenty
+question: What is al-Kawthar?
+outcome:
+  id: qr-g03.u4.o1
+  can: say that al-Kawthar means abundance, which is much good
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: abundance
+  term: abundance
+  plain: much good, more than a little
+sources:
+- q:108:1
+steps:
+- id: open
+  title: Full ears of grain
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Farah looks at golden stalks of wheat. Each head is full of grains. She says it is a lot. Her aunt says there is a word for much good.
+  - type: figure
+    asset: is-g03-grain
+    caption: Full heads of grain.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the word for much good mean?
+    options:
+    - id: plenty
+      text: A great deal of good.
+      correct: true
+      feedback: Yes. It speaks of plenty.
+    - id: one
+      text: Only one small thing.
+      feedback: Much good is more than one small thing.
+    - id: gold
+      text: Only gold coins.
+      feedback: Good can be of many kinds, not only coins.
+    unsure: Look at the wheat in the picture.
+    hint: Is it a little or a lot?
+- id: read
+  title: Read about plenty
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      *Abundance* means much good, more than a little. In al-Kawthar, verse 1 speaks of this.
+
+      The English meaning uses the word Abundance. It does not list the things inside it.
+
+      A person might think a gift must be money. Good can be of many kinds.
+  - type: gloss
+    term: abundance
+  - type: source
+    ref: q:108:1
+    teach_heading: What the verse says
+    teach: |
+      The verse says that We have given you Abundance. The gift is al-kawthar. It is a word for much good.
+  - type: words
+    title: The word
+    entries:
+    - kawthar
+  - type: text
+    text: |
+      A full basket has many things in it. So does abundance. You can think of good things you notice. Those are examples, not words from the verse. The word al-kawthar is short. Its meaning is big. Read the meaning once more.
+  - type: example
+    title: Watch how
+    setup: Sami says the gift must be money.
+    moves:
+    - label: What the verse says
+      text: Abundance, which is much good.
+    - label: A careful answer
+      text: Much good can be of many kinds, not only money.
+- id: picture
+  title: Good things
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows some good things people can have. These are examples, not words of the verse.
+  - type: figure
+    asset: qr-g03-u4-much-good
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What does the middle of the picture say?
+    options:
+    - id: much
+      text: Much good
+      correct: true
+      feedback: Yes. Good things gather around it.
+    - id: money
+      text: Only money
+      feedback: No card says only money.
+    - id: one
+      text: One toy
+      feedback: The picture shows many kinds of good.
+    unsure: Look at the centre circle.
+    hint: Read the middle words.
+- id: try
+  title: Say it in your words
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lama says al-Kawthar means one coin. What can you say?
+    options:
+    - id: much
+      text: It means much good, of many kinds.
+      correct: true
+      feedback: Yes. Abundance is more than one coin.
+    - id: coin
+      text: It means one very big coin.
+      feedback: The verse uses a word for plenty, not one coin.
+    - id: nothing
+      text: It has no meaning at all.
+      feedback: It has a meaning. It is about plenty.
+    reason:
+      prompt: Why?
+      options:
+      - id: word
+        text: Abundance means much good.
+        correct: true
+        feedback: Yes. That is the meaning of the word.
+      - id: size
+        text: Big coins are called abundance.
+        feedback: Abundance is about much good, not the size of a coin.
+    unsure: Think about the English word in the verse.
+    hint: Is it about a little or a lot?
+    retry:
+      prompt: Which best matches abundance?
+      options:
+      - id: m
+        text: Lots of good things.
+        correct: true
+        feedback: Yes. Plenty of good.
+      - id: n
+        text: Nothing at all.
+        feedback: That is the opposite of much good.
+      - id: o
+        text: A single crumb.
+        feedback: A crumb is very little.
+recall:
+- id: qr-g03.u4.l13.r1
+  q: What does al-Kawthar mean?
+  a: Abundance, much good.
+- id: qr-g03.u4.l13.r2
+  q: Is it only money?
+  a: No, good can be of many kinds.
+paper:
+  title: A plenty picture
+  text: |
+    Draw many good things on a page. No people or faces needed. Write much good on top.

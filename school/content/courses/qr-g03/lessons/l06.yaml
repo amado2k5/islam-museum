@@ -1,0 +1,190 @@
+id: qr-g03.u2.l6
+unit: qr-g03.u2
+number: 6
+slug: the-small-sign-below
+title: The sign underneath
+question: What is the small sign below?
+outcome:
+  id: qr-g03.u2.o2
+  can: recognise the kasra, the small sign below a letter, in al-Kawthar
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: kasra
+  term: kasra
+  plain: a small slanted line under a letter, for a short i
+- id: below
+  term: below
+  plain: under, or lower than, something
+sources:
+- q:108:2
+steps:
+- id: open
+  title: A line underneath
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Maryam's folded mat rests on the floor. The floor is below the mat. Her teacher draws a letter with a tiny line under it. Maryam wonders if the line is a new sound.
+  - type: figure
+    asset: is-g03-prayer-mat
+    caption: A folded mat rests on the floor.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: A line sits under the letter. What might it show?
+    options:
+    - id: sound
+      text: A different short sound.
+      correct: true
+      feedback: Yes. The place of a sign changes the sound.
+    - id: mistake
+      text: A printing mistake.
+      feedback: The line is there on purpose.
+    - id: end
+      text: The end of the book.
+      feedback: A book does not end at one letter.
+    unsure: Think about a line above and a line below.
+    hint: Signs help a reader make sounds.
+- id: read
+  title: Read about the kasra
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The *kasra* is a small slanted line *below* a letter. It gives a short i sound.
+
+      Here is the letter ba with a kasra: {w:ba-i}. A teacher or reciter can show the sound.
+
+      The kasra looks a bit like a fatha. The place tells them apart.
+  - type: gloss
+    term: kasra
+  - type: gloss
+    term: below
+  - type: verse
+    ref: q:108:2
+    marks:
+    - words:
+      - 2
+      label: The word li-rabbika. Look under its first letter on the right.
+    teach: |
+      The marked word means to your Lord. A small line sits under its first letter.
+  - type: text
+    text: |
+      A sign is small, so look closely. First find the letter. Then look under it. If a line is there, think of a short i. A reciter can say it again for you. Take your time with each letter. Looking carefully is a good skill. You can try it again.
+  - type: example
+    title: Watch how
+    setup: Idris finds a line under a letter.
+    moves:
+    - label: What he notices
+      text: The line is underneath.
+    - label: What he says
+      text: This is a kasra, for a short i.
+- id: picture
+  title: Place and sound
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the two cards about the kasra.
+  - type: figure
+    asset: qr-g03-u2-kasra-place
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card tells where the kasra sits?
+    options:
+    - id: below
+      text: Kasra sits below.
+      correct: true
+      feedback: Yes. Under the letter.
+    - id: sound
+      text: It says a short i.
+      feedback: That card tells the sound, not the place.
+    - id: above
+      text: Kasra sits above.
+      feedback: The card says below.
+    unsure: Find the card about place.
+    hint: Which card has the word sits?
+- id: try
+  title: Sort and tell
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided2
+    evidence: guided
+    prompt: Sort each letter by its sign.
+    categories:
+    - id: fatha
+      label: 'Fatha: above'
+    - id: kasra
+      label: 'Kasra: below'
+    items:
+    - id: a1
+      text: '{w:ba-a}'
+      category: fatha
+      feedback: The line is on top.
+    - id: i1
+      text: '{w:ba-i}'
+      category: kasra
+      feedback: The line is underneath.
+    - id: r1
+      text: The first sign in li-rabbika
+      category: kasra
+      feedback: It sits under the first letter.
+    hint: Look at the top and the bottom of each letter.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Leen says {w:ba-i} is ba with a short a. What is better?
+    options:
+    - id: i
+      text: It has a short i sound.
+      correct: true
+      feedback: Yes. The line below is a kasra.
+    - id: a
+      text: It has a short a sound, as she says.
+      feedback: A short a comes with a line above.
+    - id: u
+      text: It has a short u sound.
+      feedback: A short u has a round sign, not a line below.
+    reason:
+      prompt: Why?
+      options:
+      - id: under
+        text: The sign sits under the letter.
+        correct: true
+        feedback: Yes. That makes it a kasra.
+      - id: shape
+        text: The letter shape is different.
+        feedback: The letter is the same ba. The sign moved.
+    unsure: Where is the line on that letter?
+    hint: Under means kasra.
+    retry:
+      prompt: A line sits under a letter. Which sign is it?
+      options:
+      - id: k
+        text: A kasra.
+        correct: true
+        feedback: Yes. Under the letter means kasra.
+      - id: f
+        text: A fatha.
+        feedback: A fatha sits above.
+      - id: n
+        text: No sign at all.
+        feedback: A small line under a letter is a sign.
+recall:
+- id: qr-g03.u2.l6.r1
+  q: Where does the kasra sit?
+  a: Below a letter.
+- id: qr-g03.u2.l6.r2
+  q: What sound does it give?
+  a: A short i.
+paper:
+  title: Above or below
+  text: |
+    Draw two boxes. Put a line above one and below the other. Label each with fatha or kasra.

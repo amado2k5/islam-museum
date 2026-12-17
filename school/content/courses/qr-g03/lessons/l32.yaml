@@ -1,0 +1,160 @@
+id: qr-g03.u8.l32
+unit: qr-g03.u8
+number: 32
+slug: make-a-care-card
+title: Your care card
+question: Can you make a care card?
+outcome:
+  id: qr-g03.u8.o4
+  can: write two sentences that join a surah theme with a kind act
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: safe
+  term: safe person
+  plain: a grown-up you trust who can help you
+sources:
+- q:107:7
+- q:108:2
+steps:
+- id: open
+  title: Crayons and paper
+  minutes: 2
+  blocks:
+  - type: story
+    text: Iman has paper and an open box of crayons. She wants to make a care card. Her teacher says, "Choose a theme. Then choose one act." Iman also thinks of a safe person to do it with. She starts to write two short sentences.
+  - type: figure
+    asset: is-g03-crayons
+    caption: An open box of crayons.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Iman choose first?
+    options:
+    - id: theme
+      text: A surah theme.
+      correct: true
+      feedback: Yes. A theme gives her card a reason.
+    - id: stick
+      text: The colour of the paper.
+      feedback: Colour is nice, but the card needs an idea first.
+    - id: price
+      text: How much it cost.
+      feedback: A care card does not need money.
+    unsure: What did the teacher say first?
+    hint: Think about the main idea.
+- id: read
+  title: Plan your card
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A care card has two sentences. The first names a surah theme. The second names one act.
+
+      Also think of a *safe person*. This is a grown-up you trust. They can help you do the act. You do not have to tell their name.
+
+      Keep your card somewhere you can see it. Read it again in a few days. Did you do your act? If not, try again with a grown-up's help.
+  - type: source
+    ref: q:108:2
+    teach_heading: A theme from al-Kawthar
+    teach: Pray to your Lord and give.
+  - type: source
+    ref: q:107:7
+    teach_heading: A theme from al-Ma'un
+    teach: Some people refuse small kindnesses.
+  - type: gloss
+    term: safe
+  - type: example
+    title: Watch how
+    setup: Iman writes her card.
+    moves:
+    - label: Theme
+      text: Al-Ma'un warns about refusing small kindnesses.
+    - label: Act
+      text: I will lend my crayons.
+    - label: Safe person
+      text: I will ask a grown-up first.
+- id: picture
+  title: Three parts
+  minutes: 3
+  blocks:
+  - type: text
+    text: The strip shows the parts of a card, in order.
+  - type: figure
+    asset: qr-g03-u8-card
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the parts of a care card in order.
+    items:
+    - id: t
+      text: Name the surah theme
+    - id: a
+      text: Name one act of care
+    - id: p
+      text: Think of a safe person
+    orders:
+    - - t
+      - a
+      - p
+    why: The theme gives the reason. Then comes the act. Then a safe person to help.
+    hint: Start with the idea.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which card is the best care card?
+    options:
+    - id: good
+      text: Al-Kawthar asks us to give. I will share fruit with a grown-up.
+      correct: true
+      feedback: Yes. It has a theme, an act and a safe person.
+    - id: noact
+      text: Al-Kawthar is a short surah.
+      feedback: It tells about the surah, but names no act.
+    - id: nosafe
+      text: Al-Kawthar asks us to give. I will give away my aunt's things.
+      feedback: Those things are not yours to give. Ask a grown-up first.
+    unsure: Which card has all three parts?
+    hint: Look for an idea, an act and a safe helper.
+    reason:
+      prompt: Why is it the best?
+      options:
+      - id: parts
+        text: It joins an idea to a safe act.
+        correct: true
+        feedback: Yes. That is what a care card does.
+      - id: long
+        text: It is the longest card.
+        feedback: Long does not mean good.
+    retry:
+      prompt: Which card joins al-Ma'un to an act?
+      options:
+      - id: 'yes'
+        text: Al-Ma'un warns against refusing. I will lend a pencil.
+        correct: true
+        feedback: Yes. It names a theme and an act.
+      - id: 'no'
+        text: Al-Ma'un has seven verses.
+        feedback: That is true, but there is no act.
+  - type: safety
+    title: Choose safe help
+    text: Only do your act with a grown-up you trust. Never go alone to a stranger.
+adult_note: Help the child choose a small, safe act. Do not ask for names or family details.
+recall:
+- id: qr-g03.u8.l32.r1
+  q: What two sentences go on a care card?
+  a: A surah theme, and one act of care.
+- id: qr-g03.u8.l32.r2
+  q: Who is a safe person?
+  a: A grown-up you trust.
+paper:
+  title: My care card
+  text: 'Fold a card. Write two sentences: a surah theme and one act. Draw something small beside them.'

@@ -1,0 +1,102 @@
+intro: Four short cards to help you remember. Read one before a lesson. Skip it if you like. Nothing is marked.
+cards:
+- id: qr-g03.bridge.direction
+  title: Right to left
+  minutes: 2
+  idea: |
+    Arabic is read from right to left. Put your finger at the right end of a line.
+
+    Then move it towards the left.
+  question:
+    id: direction
+    prompt: Where do you start an Arabic line?
+    options:
+    - id: r
+      text: At the right end.
+      correct: true
+      feedback: Yes. Arabic lines begin on the right.
+    - id: l
+      text: At the left end.
+      feedback: English begins there. Arabic begins on the other side.
+    - id: m
+      text: In the middle.
+      feedback: Start at one end of the line.
+    unsure: Think about which side Arabic begins on.
+    hint: It is not the same side as English.
+  example: A pretend pupil points at the right end and says, "Start here."
+  used_in: Unit 1, which begins with following a line.
+- id: qr-g03.bridge.signs
+  title: Three small signs
+  minutes: 2
+  idea: |
+    A small sign above a letter is *fatha*. A small sign below is *kasra*. A small round sign above is *damma*.
+
+    They show short sounds. A grown-up who recites helps with the sound.
+  question:
+    id: signs
+    prompt: Which sign goes below a letter?
+    options:
+    - id: k
+      text: Kasra.
+      correct: true
+      feedback: Yes. Kasra sits under the letter.
+    - id: f
+      text: Fatha.
+      feedback: Fatha sits above the letter.
+    - id: d
+      text: Damma.
+      feedback: Damma is the small round sign above.
+    unsure: Read the card again, one sign at a time.
+    hint: Only one sign sits under the letter.
+  example: Look at {w:ba-a}, then {w:ba-i}, then {w:ba-u}. Ask a grown-up to say them.
+  used_in: Unit 2, about the three short signs.
+- id: qr-g03.bridge.long
+  title: Longer sounds
+  minutes: 2
+  idea: |
+    An alif after a fatha can make a long aa. A waw after a damma can make a long oo.
+
+    A ya after a kasra can make a long ee. A reciter shows how long.
+  question:
+    id: long
+    prompt: Which letter can follow a kasra to make a long ee?
+    options:
+    - id: ya
+      text: Ya.
+      correct: true
+      feedback: Yes. A ya can lengthen the sound after a kasra.
+    - id: waw
+      text: Waw.
+      feedback: Waw goes with damma, for long oo.
+    - id: alif
+      text: Alif.
+      feedback: Alif goes with fatha, for long aa.
+    unsure: Think of the three pairs on the card.
+    hint: Match kasra to its letter.
+  example: See {w:long-i} and hear a grown-up say it slowly.
+  used_in: Unit 3, about long sounds.
+- id: qr-g03.bridge.two-surahs
+  title: Two short surahs
+  minutes: 2
+  idea: |
+    Al-Kawthar tells of a gift of much good. Al-Ma'un asks about care.
+
+    You can say each one's big idea in a few words.
+  question:
+    id: two-surahs
+    prompt: Which surah speaks of small kindnesses?
+    options:
+    - id: m
+      text: Al-Ma'un.
+      correct: true
+      feedback: Yes. Its last verse speaks of small kindnesses.
+    - id: k
+      text: Al-Kawthar.
+      feedback: Al-Kawthar tells of much good. Think of the other one.
+    - id: f
+      text: Al-Fatihah.
+      feedback: Al-Fatihah opens the Qur'an. Look at the two surahs on the card.
+    unsure: Think about which surah speaks of helping.
+    hint: It is the one with seven verses.
+  example: Rami says, "Al-Ma'un reminds me to share."
+  used_in: Units 4 to 8.

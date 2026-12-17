@@ -1,0 +1,184 @@
+id: qr-g03.u2.l8
+unit: qr-g03.u2
+number: 8
+slug: find-all-three-signs
+title: Sign hunting
+question: Where can you find all three?
+outcome:
+  id: qr-g03.u2.o4
+  can: find fatha, kasra and damma in the words of al-Kawthar
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: short
+  term: short sound
+  plain: a sound that is not held long
+sources:
+- q:108:1
+- q:108:2
+- q:108:3
+steps:
+- id: open
+  title: A hunt begins
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Yusuf has an open box of crayons. He wants to make three sign cards. First he needs to find each sign. His teacher says al-Kawthar has all three.
+  - type: figure
+    asset: is-g03-crayons
+    caption: Crayons ready for sign cards.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where could Yusuf find all three signs?
+    options:
+    - id: surah
+      text: Across the words of al-Kawthar.
+      correct: true
+      feedback: Yes. Look across its verses.
+    - id: box
+      text: Inside the crayon box.
+      feedback: The box has crayons. The signs are in words.
+    - id: numbers
+      text: Only in the verse numbers.
+      feedback: Numbers are not letter signs.
+    unsure: Think about where signs sit.
+    hint: Signs sit on letters in words.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *short sound* is not held long. Three signs give short sounds: fatha, kasra and damma.
+
+      You can find one on each marked word below.
+  - type: gloss
+    term: short
+  - type: verse
+    ref: q:108:1
+    marks:
+    - words:
+      - 3
+      label: Fathas sit above letters here.
+    teach: |
+      Start with verse 1. Look on top of the letters for little lines.
+  - type: verse
+    ref: q:108:2
+    marks:
+    - words:
+      - 2
+      label: A kasra sits under the first letter.
+    teach: |
+      Now verse 2. Look under the first letter of the marked word.
+  - type: verse
+    ref: q:108:3
+    marks:
+    - words:
+      - 3
+      label: A damma sits on the first letter.
+    teach: |
+      Last, verse 3. Look for a little curl on top.
+  - type: text
+    text: |
+      You do not need to find each sign at once. Look for one sign at a time. First look on top for lines. Then look underneath. Then look for curls. Take your time and ask for help. You can point to each sign you find. Tell its name to a grown-up. That is good work.
+  - type: example
+    title: Watch how
+    setup: Huda wants to find a damma.
+    moves:
+    - label: What she looks for
+      text: A tiny curl above a letter.
+    - label: Where she finds it
+      text: In a short word of verse 3.
+- id: picture
+  title: Where signs sit
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture sums up the three signs around one letter.
+  - type: figure
+    asset: qr-g03-u2-three-signs
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Where does each sign sit?
+    categories:
+    - id: top
+      label: Above the letter
+    - id: low
+      label: Below the letter
+    items:
+    - id: f
+      text: Fatha
+      category: top
+      feedback: It is a line on top.
+    - id: k
+      text: Kasra
+      category: low
+      feedback: It is a line underneath.
+    - id: d
+      text: Damma
+      category: top
+      feedback: It is a curl on top.
+    hint: Use the ring picture.
+- id: try
+  title: One below
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Karim wants a sign that sits below. Which does he need?
+    options:
+    - id: k
+      text: Kasra
+      correct: true
+      feedback: Yes. Kasra sits below.
+    - id: f
+      text: Fatha
+      feedback: Fatha sits above.
+    - id: d
+      text: Damma
+      feedback: Damma sits above, with a curl.
+    reason:
+      prompt: Which clue helped?
+      options:
+      - id: place
+        text: Where the sign sits.
+        correct: true
+        feedback: Yes. Place tells the kasra apart.
+      - id: word
+        text: The longest word.
+        feedback: Word length does not tell the sign.
+    unsure: Look at the ring picture again.
+    hint: Find the word below.
+    retry:
+      prompt: Which two signs sit above a letter?
+      options:
+      - id: fd
+        text: Fatha and damma.
+        correct: true
+        feedback: Yes. Both sit on top.
+      - id: fk
+        text: Fatha and kasra.
+        feedback: A kasra sits below.
+      - id: kd
+        text: Kasra and damma.
+        feedback: A kasra sits below.
+recall:
+- id: qr-g03.u2.l8.r1
+  q: Name the three short signs.
+  a: Fatha, kasra and damma.
+- id: qr-g03.u2.l8.r2
+  q: Which one sits below?
+  a: Kasra.
+paper:
+  title: Three sign cards
+  text: |
+    Make three small cards. Draw one sign on each. Write its name underneath.

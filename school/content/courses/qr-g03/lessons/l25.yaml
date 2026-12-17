@@ -1,0 +1,163 @@
+id: qr-g03.u7.l25
+unit: qr-g03.u7
+number: 25
+slug: what-does-the-surah-warn-about
+title: A plain warning
+question: What does the surah warn about?
+outcome:
+  id: qr-g03.u7.o1
+  can: say that the surah warns against praying only for show
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: show
+  term: for show
+  plain: done so that people will look and praise
+- id: heedless
+  term: heedless
+  plain: not paying attention to what you are doing
+sources:
+- q:107:4-6
+steps:
+- id: open
+  title: Before the prayer
+  minutes: 2
+  blocks:
+  - type: story
+    text: A folded prayer mat waits on the floor. Kamal's uncle unrolls it gently. "Prayer is for Allah," he says. Kamal asks, "What if someone prays so others will clap?" His uncle reads a short part of al-Ma'un. It speaks about that very thing.
+  - type: figure
+    asset: is-g03-prayer-mat
+    caption: A folded prayer mat.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the verses say about praying just to be seen?
+    options:
+    - id: warn
+      text: That it is not a good aim.
+      correct: true
+      feedback: Yes. The surah warns about praying for show.
+    - id: best
+      text: That it is the best way.
+      feedback: His uncle said prayer is for Allah.
+    - id: none
+      text: That prayer does not matter.
+      feedback: The surah cares about how people pray.
+    unsure: Who did his uncle say prayer is for?
+    hint: Think about the word just.
+- id: read
+  title: Read verses 4 to 6
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      These three verses are a warning. It is about some people who pray. They are *heedless*, which means they do not pay attention. They want to be seen. To do something *for show* is to want people to look and praise.
+
+      We do not point at anyone. Only Allah knows what is in a heart.
+
+      The warning is not for you to use on others. It helps each person think about their own aim. Prayer is a time to turn your mind to Allah.
+  - type: source
+    ref: q:107:4-6
+    teach_heading: What the verse says
+    teach: These verses warn those who pray without minding their prayer. They want to be seen.
+  - type: gloss
+    term: show
+  - type: gloss
+    term: heedless
+  - type: words
+    title: Words from the surah
+    entries:
+    - musallin
+    - sahun
+    - yuraun
+  - type: example
+    title: Watch how
+    setup: Rana checks her own aim.
+    moves:
+    - label: Question
+      text: Why am I doing this?
+    - label: For show
+      text: So people will praise me.
+    - label: Better
+      text: To turn to Allah with attention.
+- id: picture
+  title: Two aims
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show two aims. Only one is what prayer is for.
+  - type: figure
+    asset: qr-g03-u7-show
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What does the surah warn about?
+    options:
+    - id: show
+      text: Praying only for show.
+      correct: true
+      feedback: Yes. It warns about wanting to be seen.
+    - id: quiet
+      text: Praying in a quiet room.
+      feedback: A quiet room is fine. Look at the second card.
+    - id: short
+      text: Praying with a short surah.
+      feedback: The surah does not warn about short surahs.
+    unsure: Which card is about being looked at?
+    hint: Think about wanting praise.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which child is checking their own heart well?
+    options:
+    - id: own
+      text: Sami asks himself why he is praying.
+      correct: true
+      feedback: Yes. He looks at his own aim.
+    - id: judge
+      text: Lea says another child prays for show.
+      feedback: We cannot see inside another person. Keep to yourself.
+    - id: loud
+      text: Adam prays loudly so all will praise him.
+      feedback: Wanting praise is what the surah warns about.
+    unsure: Whose heart can a person think about?
+    hint: We do not judge other people.
+    reason:
+      prompt: Why is that wise?
+      options:
+      - id: cannot
+        text: We cannot see why another person prays.
+        correct: true
+        feedback: Yes. We can only check our own aim.
+      - id: easy
+        text: It is easy to know why others pray.
+        feedback: We cannot see into hearts.
+    retry:
+      prompt: You feel sure a classmate shows off at prayer. What is best?
+      options:
+      - id: self
+        text: Think about your own aim, and do not judge.
+        correct: true
+        feedback: Yes. That keeps your attention where it belongs.
+      - id: tell
+        text: Tell everyone they are showing off.
+        feedback: We cannot know that. It could hurt them.
+adult_note: This warning is stated once, plainly. Do not use it to judge the child or anyone else.
+recall:
+- id: qr-g03.u7.l25.r1
+  q: What does the surah warn about?
+  a: Praying only for show, without paying attention.
+- id: qr-g03.u7.l25.r2
+  q: Can we tell who prays for show?
+  a: No. We check our own heart.
+paper:
+  title: My aim
+  text: Draw a small heart. Write beside it what prayer is for. Use your own words.

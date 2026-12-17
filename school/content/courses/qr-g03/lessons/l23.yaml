@@ -1,0 +1,160 @@
+id: qr-g03.u6.l23
+unit: qr-g03.u6
+number: 23
+slug: why-feed-the-needy
+title: Food for someone in need
+question: Why feed someone who is poor?
+outcome:
+  id: qr-g03.u6.o3
+  can: give a reason for feeding a person in need
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: needy
+  term: needy
+  plain: not having enough of what a person needs
+- id: urge
+  term: urge
+  plain: to ask others warmly to do something good
+sources:
+- q:107:3
+steps:
+- id: open
+  title: A bowl of dates
+  minutes: 2
+  blocks:
+  - type: story
+    text: A wooden bowl of dates sits on a cloth. Salma picks one up. Her aunt says a neighbour may not have enough food this week. "Can we share these?" asks Salma. "Let us fill a small plate," says her aunt. Salma washes her hands first.
+  - type: figure
+    asset: is-g03-dates-bowl
+    caption: A bowl of dates on a cloth.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Salma want to share food?
+    options:
+    - id: need
+      text: Someone may not have enough.
+      correct: true
+      feedback: Yes. Food helps a person who needs it.
+    - id: tidy
+      text: To tidy the table.
+      feedback: Think about the neighbour, not the table.
+    - id: show
+      text: So others praise her.
+      feedback: Think about what the neighbour needs.
+    unsure: What did her aunt say about the neighbour?
+    hint: Think about an empty plate.
+- id: read
+  title: Read the third verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      *Needy* means not having enough of what a person needs. To *urge* is to ask others warmly to do good.
+
+      Verse 3 says the one who denies does not urge others to feed the needy. So care can be more than giving food yourself. You can also remind others kindly.
+
+      Food helps a person grow, learn and play. That is why feeding matters. You may not have food to give. You can still ask a grown-up to help.
+  - type: source
+    ref: q:107:3
+    teach_heading: What the verse says
+    teach: This verse says that person does not urge others to feed the needy.
+  - type: gloss
+    term: needy
+  - type: gloss
+    term: urge
+  - type: words
+    title: Words from the surah
+    entries:
+    - miskin
+  - type: example
+    title: Watch how
+    setup: Ilyas has no food to give. He can still care.
+    moves:
+    - label: Notice
+      text: A child has no snack.
+    - label: Urge
+      text: He asks a teacher to help.
+    - label: Reason
+      text: Everyone needs food.
+- id: picture
+  title: Steps to help
+  minutes: 3
+  blocks:
+  - type: text
+    text: The strip shows one safe way. A grown-up helps with food.
+  - type: figure
+    asset: qr-g03-u6-feeding
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the helping steps in order.
+    items:
+    - id: see
+      text: Notice that someone needs food
+    - id: tell
+      text: Tell a grown-up you trust
+    - id: share
+      text: Share food with their help
+    orders:
+    - - see
+      - tell
+      - share
+    why: First you notice. Then a grown-up helps. Then food is shared safely.
+    hint: What must happen before you can help?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You have nothing to give. A classmate is hungry. What can you still do?
+    options:
+    - id: urge
+      text: Ask a teacher to help them.
+      correct: true
+      feedback: Yes. You urge others to help, as the surah speaks of.
+    - id: wait
+      text: Do nothing, since you have no food.
+      feedback: You can still ask someone who can help.
+    - id: laugh
+      text: Point and laugh about it.
+      feedback: That would hurt them. Think of kindness.
+    unsure: Who could help if you cannot?
+    hint: Think about the word urge.
+    reason:
+      prompt: Why does this help?
+      options:
+      - id: others
+        text: Someone else may be able to give food.
+        correct: true
+        feedback: Yes. Urging others can bring help.
+      - id: famous
+        text: It makes you well known.
+        feedback: The aim is that the child is fed.
+    retry:
+      prompt: A food drive is on at school. You have no spare food. What can you do?
+      options:
+      - id: remind
+        text: Kindly remind a grown-up about it.
+        correct: true
+        feedback: Yes. You help others to care.
+      - id: stop
+        text: Say it is not your matter.
+        feedback: The surah speaks of urging others. Try again.
+recall:
+- id: qr-g03.u6.l23.r1
+  q: What does needy mean?
+  a: Not having enough of what a person needs.
+- id: qr-g03.u6.l23.r2
+  q: How can you help if you have no food?
+  a: Ask others to help.
+paper:
+  title: A shared plate
+  text: 'Draw a plate with food on it. Write: I can help feed someone because...'

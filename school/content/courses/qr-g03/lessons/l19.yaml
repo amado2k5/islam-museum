@@ -1,0 +1,169 @@
+id: qr-g03.u5.l19
+unit: qr-g03.u5
+number: 19
+slug: how-does-verse-three-answer
+title: An answer to unkind words
+question: How does verse 3 answer unkind words?
+outcome:
+  id: qr-g03.u5.o3
+  can: say that verse 3 answers unkind words, and that the unkind talk would not last
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: insult
+  term: insult
+  plain: an unkind word meant to hurt
+sources:
+- q:108:3
+steps:
+- id: open
+  title: A quiet corner
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nabil sits in a quiet corner on a round cushion. A classmate said something unkind about his drawing. Nabil feels sad. His grandpa sits down beside him. "Unkind words do not make a thing true," says Grandpa. Then he reads the last verse of al-Kawthar.
+  - type: figure
+    asset: is-g03-quiet-corner
+    caption: A quiet corner with a cushion.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Grandpa will read an answer to unkind words. What might it show?
+    options:
+    - id: not
+      text: Unkind words are not always true.
+      correct: true
+      feedback: Yes. Read the verse to see the answer.
+    - id: 'true'
+      text: Every unkind word is true.
+      feedback: Grandpa said words do not make a thing true.
+    - id: shout
+      text: Shouting back is best.
+      feedback: Grandpa is calm. Think about a calm answer.
+    unsure: What did Grandpa say about unkind words?
+    hint: Read his words in the story again.
+- id: read
+  title: Read the last verse
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Some people spoke unkindly about Prophet Muhammad. An *insult* is an unkind word meant to hurt. The surah answers. It says their words would not last.
+
+      The old English says that the insulter is the one cut off. It is not about you or your friends.
+
+      The surah does not ask you to argue back. Its answer is short and calm. A calm answer can help you feel steady. You can also walk away and find help.
+  - type: source
+    ref: q:108:3
+    teach_heading: What the verse says
+    teach: This verse says the one who insults Prophet Muhammad is the one cut off.
+  - type: gloss
+    term: insult
+  - type: words
+    title: Words from the surah
+    entries:
+    - shani
+    - abtar
+  - type: example
+    title: Watch how
+    setup: Lina wants to explain the verse calmly.
+    moves:
+    - label: What happened
+      text: Unkind words were said.
+    - label: The answer
+      text: The surah stood by Prophet Muhammad.
+    - label: What we learn
+      text: Those words would not last.
+- id: picture
+  title: Words and an answer
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards show what happened. The last card shows what the surah says.
+  - type: figure
+    asset: qr-g03-u5-words
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: unkind
+      label: An unkind word
+    - id: answer
+      label: A calm answer
+    items:
+    - id: a
+      text: You cannot do anything right.
+      category: unkind
+      feedback: This is meant to hurt.
+    - id: b
+      text: Those words will not last.
+      category: answer
+      feedback: This is calm, like the surah's answer.
+    - id: c
+      text: I will ask a grown-up to help.
+      category: answer
+      feedback: Asking for help is calm and wise.
+    - id: d
+      text: Nobody likes your work.
+      category: unkind
+      feedback: This is meant to hurt, and it may not be true.
+    hint: Which sentences try to hurt?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A child hears, "Your work is no good." What can help most?
+    options:
+    - id: tell
+      text: Know it may not be true, and tell a grown-up.
+      correct: true
+      feedback: Yes. Unkind words may be wrong, and help is near.
+    - id: believe
+      text: Believe it and stop trying.
+      feedback: An unkind word is not proof. Think about the surah.
+    - id: back
+      text: Say something even more unkind.
+      feedback: That adds more hurt. A calm way is better.
+    unsure: Is an unkind word always true?
+    hint: Think about calm help.
+    reason:
+      prompt: Why is that wise?
+      options:
+      - id: proof
+        text: An unkind word does not prove anything.
+        correct: true
+        feedback: Yes. You can check, and you can ask for help.
+      - id: loud
+        text: The loudest words are always right.
+        feedback: Loud words can still be wrong.
+    retry:
+      prompt: Someone says, "No one will ever remember you." What can you think?
+      options:
+      - id: may
+        text: That is unkind, and it may not be true.
+        correct: true
+        feedback: Yes. You can tell a grown-up you trust.
+      - id: 'yes'
+        text: It must be true because they said it.
+        feedback: Saying a thing does not make it so.
+  - type: safety
+    title: If words hurt
+    text: Unkind words can hurt. You can tell a grown-up you trust. You do not need to fix it alone.
+recall:
+- id: qr-g03.u5.l19.r1
+  q: Who were the unkind words about?
+  a: Prophet Muhammad.
+- id: qr-g03.u5.l19.r2
+  q: What does the surah say about those words?
+  a: They would not last.
+paper:
+  title: A calm sentence
+  text: 'Write one calm sentence to say when words are unkind. Then write whom you could tell: a grown-up.'

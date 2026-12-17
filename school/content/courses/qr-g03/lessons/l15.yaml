@@ -1,0 +1,163 @@
+id: qr-g03.u4.l15
+unit: qr-g03.u4
+number: 15
+slug: what-can-we-be-thankful-for
+title: Noticing good
+question: What can we be thankful for?
+outcome:
+  id: qr-g03.u4.o3
+  can: choose a good thing to be thankful for and give a reason
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: thankful
+  term: thankful
+  plain: glad for something good and wanting to say so
+sources:
+- q:108:1
+steps:
+- id: open
+  title: A cup of water
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Two cups sit on a small table. One is full of water and one is empty. Mona is thirsty. She sees the full cup and feels glad. She wants to say thank you.
+  - type: figure
+    asset: is-g03-two-cups
+    caption: A full cup and an empty cup.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might make Mona feel thankful?
+    options:
+    - id: water
+      text: Water in the full cup.
+      correct: true
+      feedback: Yes. It is a good thing she can notice.
+    - id: empty
+      text: An empty cup with nothing in it.
+      feedback: Nothing to drink is not what made her glad.
+    - id: loud
+      text: A loud noise far away.
+      feedback: The story shows something she can drink.
+    unsure: Look at the two cups.
+    hint: Which one can quench thirst?
+- id: read
+  title: Read about thanks
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      To be *thankful* is to be glad for something good. You want to say so.
+
+      Al-Kawthar speaks of much good. Muslims may remember to thank Allah for good things.
+
+      Good things can be small. A drink of water can be one.
+  - type: gloss
+    term: thankful
+  - type: source
+    ref: q:108:1
+    teach_heading: Much good
+    teach: |
+      The verse speaks of Abundance given to Prophet Muhammad. It reminds us that good can be plentiful. Noticing good can help us say thank you.
+  - type: words
+    title: The word for much good
+    entries:
+    - kawthar
+  - type: text
+    text: |
+      Look around you today in your mind. Is there a tree, a book or a warm drink? Pick one. You can say thank you for it. You can also tell why it is good. Saying why makes your thanks clear. Try one short reason.
+  - type: example
+    title: Watch how
+    setup: Kamal has had a bright morning and wants to give thanks.
+    moves:
+    - label: What he notices
+      text: The sun came up and warmed the room.
+    - label: What he does
+      text: He says thank you and tells why.
+- id: picture
+  title: Three steps
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows one way to be thankful.
+  - type: figure
+    asset: qr-g03-u4-thanks-steps
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What comes first on the strip?
+    options:
+    - id: notice
+      text: Notice a good thing.
+      correct: true
+      feedback: Yes. Then you can say thank you.
+    - id: share
+      text: Share if you can.
+      feedback: Sharing is the last card.
+    - id: say
+      text: Say thank you.
+      feedback: That is the second card. Look for number 1.
+    unsure: Find the card numbered 1.
+    hint: Start at the left.
+- id: try
+  title: Choose thanks
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ayan has a book he likes. Which shows thanks?
+    options:
+    - id: glad
+      text: Say he is glad and look after it.
+      correct: true
+      feedback: Yes. He notices good and cares for it.
+    - id: tear
+      text: Toss it on the floor.
+      feedback: Careless treatment does not show thanks.
+    - id: hide
+      text: Forget he has it.
+      feedback: Forgetting means he does not notice it.
+    reason:
+      prompt: Why is that thankful?
+      options:
+      - id: notice
+        text: He notices something good.
+        correct: true
+        feedback: Yes. Noticing leads to thanks.
+      - id: big
+        text: It is a big book.
+        feedback: Size is not the reason. Noticing good is.
+    unsure: What does thankful mean?
+    hint: Which choice notices the good?
+    retry:
+      prompt: Which is a good thing someone can thank for?
+      options:
+      - id: meal
+        text: A warm meal.
+        correct: true
+        feedback: Yes. A meal is a good thing.
+      - id: spill
+        text: A spilled drink on the floor.
+        feedback: A spill is a mess, not a good thing.
+      - id: wait
+        text: Nothing at all.
+        feedback: You can look for something good.
+recall:
+- id: qr-g03.u4.l15.r1
+  q: What does thankful mean?
+  a: Glad for something good and saying so.
+- id: qr-g03.u4.l15.r2
+  q: Name one good thing.
+  a: For example, water, food or a friend.
+paper:
+  title: A thank you drawing
+  text: |
+    Draw one good thing. Write one sentence saying why you are thankful for it.

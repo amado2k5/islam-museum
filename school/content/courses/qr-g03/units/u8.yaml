@@ -1,0 +1,289 @@
+id: qr-g03.u8
+number: 8
+slug: unit-8
+title: Recitation that cares
+question: What can what we recite change?
+intro: Al-Kawthar and al-Ma'un can shape small acts. In this unit you make a care card.
+lessons:
+- qr-g03.u8.l29
+- qr-g03.u8.l30
+- qr-g03.u8.l31
+- qr-g03.u8.l32
+likely_error: Thinking reciting is separate from how we act.
+repair: What we recite asks something of what we do.
+summary_points:
+- Al-Kawthar teaches us to thank and pray.
+- Al-Ma'un teaches us to care and to help.
+- A verse can guide one kind act.
+- A care card joins a theme, an act and a safe person.
+key_visual: qr-g03-u8-card
+handout:
+  title: Care card
+  task: Fold a card in half. Write a surah theme and one act of care. Think of a safe person.
+  needs: Paper and a pencil. Colours are optional.
+investigation:
+  id: qr-g03.u8.inv
+  title: Make your care card
+  minutes: 15
+  brief: Make a care card with a surah theme and one act. Think of a safe helper.
+  steps:
+  - id: pick
+    title: Pick a theme
+    minutes: 5
+    blocks:
+    - type: text
+      text: Choose one theme. Match it to an act.
+    - type: sort
+      id: themes
+      evidence: guided
+      prompt: Which surah does each idea come from?
+      categories:
+      - id: k
+        label: Al-Kawthar
+      - id: m
+        label: Al-Ma'un
+      items:
+      - id: a
+        text: Give thanks and pray.
+        category: k
+        feedback: Verses 1 and 2 of al-Kawthar.
+      - id: b
+        text: Share small things.
+        category: m
+        feedback: The end of al-Ma'un.
+      - id: c
+        text: Make room for an orphan.
+        category: m
+        feedback: Al-Ma'un speaks of the orphan.
+      - id: d
+        text: A gift of much good.
+        category: k
+        feedback: Verse 1 of al-Kawthar.
+      hint: Think about the two surahs and their ideas.
+  - id: card
+    title: Write the card
+    minutes: 10
+    blocks:
+    - type: figure
+      asset: qr-g03-u8-card
+    - type: teachback
+      id: card
+      prompt: Write two sentences for your care card. Name the safe person only if you like.
+      model: Al-Ma'un warns against refusing small kindnesses. I will lend a crayon with a grown-up's help.
+      criteria:
+      - The card names a surah theme.
+      - The card names one act of care.
+      - A safe grown-up is part of the plan.
+  product: A care card with two sentences.
+  self_check:
+  - My card has a surah theme.
+  - My card has one act of care.
+  - My act is safe.
+  - I thought of a grown-up I trust.
+  paper: Fold a paper. Write the theme on one side. Write the act on the other.
+checks:
+  a:
+    id: qr-g03.u8.ca
+    title: Check A
+    items:
+    - id: qr-g03.u8.ca.1
+      goal: qr-g03.u8.o1
+      kind: recall
+      rationale: Recall of al-Kawthar theme.
+      type: choice
+      prompt: What does al-Kawthar teach us?
+      options:
+      - id: tp
+        text: To thank and pray.
+        correct: true
+        feedback: Yes. Good was given, so pray.
+      - id: keep
+        text: To keep everything.
+        feedback: The surah speaks of giving.
+      - id: shout
+        text: To shout at others.
+        feedback: The surah is calm.
+      unsure: Think of the gift.
+      hint: Then comes a call to pray.
+    - id: qr-g03.u8.ca.2
+      goal: qr-g03.u8.o2
+      kind: meaning
+      rationale: Meaning of care in al-Ma'un.
+      type: choice
+      prompt: What does care mean in al-Ma'un?
+      options:
+      - id: help
+        text: Welcoming and helping others.
+        correct: true
+        feedback: Yes. It is the opposite of pushing away.
+      - id: praise
+        text: Doing things for praise.
+        feedback: The surah warns against that.
+      - id: me
+        text: Thinking only of yourself.
+        feedback: The surah speaks of others in need.
+      unsure: Who needs help in verses 2 and 3?
+      hint: Think of the orphan.
+    - id: qr-g03.u8.ca.3
+      goal: qr-g03.u8.o3
+      kind: source
+      rationale: Verse to act matching.
+      show: q:107:7
+      type: choice
+      prompt: Read the verse. Which act does it guide?
+      options:
+      - id: lend
+        text: Lending a small, safe thing.
+        correct: true
+        feedback: Yes. It is a small kindness.
+      - id: boast
+        text: Praying so people praise you.
+        feedback: That is warned about.
+      - id: keep
+        text: Keeping all your crayons hidden.
+        feedback: The verse speaks against refusing.
+      unsure: Think of small kindnesses.
+      hint: What can neighbours share?
+    - id: qr-g03.u8.ca.4
+      goal: qr-g03.u8.o4
+      kind: apply
+      rationale: Care card parts.
+      type: choice
+      prompt: Which sentence is an act of care?
+      options:
+      - id: act
+        text: I will help tidy the books.
+        correct: true
+        feedback: Yes. It says what you will do.
+      - id: fact
+        text: Al-Ma'un has seven verses.
+        feedback: That is a fact, not an act.
+      - id: wish
+        text: I like the colour blue.
+        feedback: That is not care.
+      unsure: Which one does something for others?
+      hint: Look for an action.
+    - id: qr-g03.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: reciting apart from acting.'
+      type: choice
+      prompt: A child says reciting has nothing to do with kindness. What can you say?
+      options:
+      - id: link
+        text: The surahs ask for acts, such as sharing.
+        correct: true
+        feedback: Yes. Words and acts go together.
+      - id: 'no'
+        text: That is right, they never meet.
+        feedback: Al-Ma'un speaks about acts.
+      - id: only
+        text: Only loud reciting changes things.
+        feedback: Loudness is not the point.
+      unsure: What did al-Ma'un say to share?
+      hint: Think about acts in the surah.
+  b:
+    id: qr-g03.u8.cb
+    title: Check B
+    items:
+    - id: qr-g03.u8.cb.1
+      goal: qr-g03.u8.o1
+      kind: recall
+      rationale: Recall of the al-Kawthar theme.
+      type: choice
+      prompt: After the gift in al-Kawthar, what is asked?
+      options:
+      - id: pg
+        text: Pray and give.
+        correct: true
+        feedback: Yes. Verse 2 asks both.
+      - id: sleep
+        text: Sleep.
+        feedback: Sleep is not asked.
+      - id: run
+        text: Run.
+        feedback: Running is not asked.
+      unsure: Think of verse 2.
+      hint: It has two actions.
+    - id: qr-g03.u8.cb.2
+      goal: qr-g03.u8.o2
+      kind: meaning
+      rationale: Meaning of al-Ma'un theme.
+      type: choice
+      prompt: Which idea belongs to al-Ma'un?
+      options:
+      - id: need
+        text: Caring for people in need.
+        correct: true
+        feedback: Yes. It speaks of the orphan and the needy.
+      - id: gift
+        text: A gift of much good.
+        feedback: That is al-Kawthar.
+      - id: night
+        text: Watching the stars.
+        feedback: Stars are not in the surah.
+      unsure: Think of the seven verses.
+      hint: Who is named in them?
+    - id: qr-g03.u8.cb.3
+      goal: qr-g03.u8.o3
+      kind: source
+      rationale: Matching another verse.
+      show: q:108:2
+      type: choice
+      prompt: Read the verse. Which act fits?
+      options:
+      - id: pray
+        text: Praying and giving to your Lord.
+        correct: true
+        feedback: Yes. The verse asks both.
+      - id: hide
+        text: Hiding good things.
+        feedback: The verse asks to give.
+      - id: fight
+        text: Arguing with a friend.
+        feedback: Arguing is not in the verse.
+      unsure: Look for two actions.
+      hint: One is prayer.
+    - id: qr-g03.u8.cb.4
+      goal: qr-g03.u8.o4
+      kind: apply
+      rationale: Choosing a safe helper.
+      type: choice
+      prompt: Who is a safe person to help with a care act?
+      options:
+      - id: adult
+        text: A grown-up you trust.
+        correct: true
+        feedback: Yes. They can help you stay safe.
+      - id: stranger
+        text: A stranger on the street.
+        feedback: Do not go with strangers.
+      - id: nobody
+        text: Nobody at all.
+        feedback: It is wise to have a helper.
+      unsure: Who keeps you safe?
+      hint: Think of a grown-up.
+    - id: qr-g03.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Likely error in a new setting.
+      type: choice
+      prompt: A child recites a surah and then refuses to share a crayon. What might help?
+      options:
+      - id: think
+        text: Think of the surah and share the crayon.
+        correct: true
+        feedback: Yes. Words can guide an act.
+      - id: forget
+        text: Forget the surah at playtime.
+        feedback: The surah can stay with us.
+      - id: boast
+        text: Tell others how well they recited.
+        feedback: Boasting is not the point.
+      unsure: What does al-Ma'un say about small things?
+      hint: Recitation can guide acts.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null

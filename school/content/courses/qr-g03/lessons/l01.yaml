@@ -1,0 +1,164 @@
+id: qr-g03.u1.l1
+unit: qr-g03.u1
+number: 1
+slug: which-way-arabic-goes
+title: Start on the right
+question: Which way does Arabic go?
+outcome:
+  id: qr-g03.u1.o1
+  can: point from right to left along a line of Arabic
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: arabic
+  term: Arabic
+  plain: the language of the Qur'an
+- id: follow
+  term: follow
+  plain: to keep your finger or eyes with the words
+sources:
+- q:108:1
+steps:
+- id: open
+  title: A finger at the start
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Adam sits beside Grandma with a big open book. He wants to find a line of the Qur'an. He puts his finger on the left side. Grandma smiles. She says Arabic goes the other way. Adam moves his finger to the right side.
+  - type: figure
+    asset: is-g03-big-book
+    caption: A big book lies open on the table.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where will Adam start the Arabic line?
+    options:
+    - id: right
+      text: On the right side.
+      correct: true
+      feedback: Yes. An Arabic line starts on the right.
+    - id: left
+      text: On the left side.
+      feedback: English starts on the left. Arabic goes the other way.
+    - id: middle
+      text: In the middle.
+      feedback: A line has a start at one end. Try the two sides.
+    unsure: Think about what Grandma told Adam.
+    hint: She said Arabic goes the other way from English.
+- id: read
+  title: Read about the direction
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The Qur'an is written in *Arabic*. An Arabic line starts on the right. It moves toward the left.
+
+      To *follow* is to keep your finger with the words. You do not need to read every word yet.
+
+      A grown-up or teacher who recites can help you. The school cannot play the sound.
+  - type: source
+    ref: q:108:1
+    teach_heading: Your first line
+    teach: |
+      This is verse 1 of al-Kawthar. It says Allah has given Abundance. Look at where the Arabic starts. The first word is on the right.
+  - type: gloss
+    term: arabic
+  - type: gloss
+    term: follow
+  - type: text
+    text: |
+      Try it with your finger on a table. Start on the right. Move slowly toward the left.
+  - type: example
+    title: Watch how
+    setup: Lina wants to follow this line while her aunt recites.
+    moves:
+    - label: Where her finger starts
+      text: On the right side of the line.
+    - label: Which way it moves
+      text: Toward the left, slowly.
+- id: picture
+  title: Two sides
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the two cards. One side is where a line starts. The other side is where it ends.
+  - type: figure
+    asset: qr-g03-u1-direction
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Look at the cards. Which side does an Arabic line start on?
+    options:
+    - id: right
+      text: The right side.
+      correct: true
+      feedback: Yes. The right card says the line starts there.
+    - id: left
+      text: The left side.
+      feedback: The left card says the line ends there.
+    - id: both
+      text: Both sides at once.
+      feedback: A finger starts in one place. Read the two cards.
+    unsure: Read the words on each card.
+    hint: Find the card that says starts.
+- id: try
+  title: Try a new line
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami has a new line of Arabic. His finger is on the left end. What should he do?
+    options:
+    - id: move
+      text: Move his finger to the right end.
+      correct: true
+      feedback: Yes. Then he can follow toward the left.
+    - id: stay
+      text: Start reading from the left end.
+      feedback: That is how English goes. Arabic starts on the right.
+    - id: turn
+      text: Turn the page upside down.
+      feedback: The page stays as it is. Only the starting side changes.
+    reason:
+      prompt: Why does he move it?
+      options:
+      - id: start
+        text: An Arabic line starts on the right.
+        correct: true
+        feedback: Yes. That is the reason.
+      - id: pretty
+        text: The right side is prettier.
+        feedback: How it looks is not the reason. Think about where lines start.
+    unsure: Think about where Adam moved his finger.
+    hint: Which side does an Arabic line start on?
+    retry:
+      prompt: Mina points to the right end of an Arabic line. Which way next?
+      options:
+      - id: left
+        text: Toward the left.
+        correct: true
+        feedback: Yes. Arabic moves from right to left.
+      - id: right
+        text: Farther to the right.
+        feedback: The line begins at the right, so she goes the other way.
+      - id: down
+        text: Straight down the page.
+        feedback: First she goes along the line, toward the left.
+recall:
+- id: qr-g03.u1.l1.r1
+  q: Where does an Arabic line start?
+  a: On the right side.
+- id: qr-g03.u1.l1.r2
+  q: What does follow mean here?
+  a: Keeping your finger or eyes with the words.
+paper:
+  title: Draw a finger path
+  text: |
+    Draw a long line on paper. Put a dot on the right end. Draw an arrow to the left. Write one sentence about where you start.

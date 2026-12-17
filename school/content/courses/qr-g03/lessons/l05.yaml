@@ -1,0 +1,167 @@
+id: qr-g03.u2.l5
+unit: qr-g03.u2
+number: 5
+slug: the-small-sign-above
+title: The sign on top
+question: What is the small sign above?
+outcome:
+  id: qr-g03.u2.o1
+  can: recognise the fatha, the small sign above a letter, in al-Kawthar
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sign
+  term: sign
+  plain: a small mark that tells how to say a letter
+- id: fatha
+  term: fatha
+  plain: a small slanted line above a letter, for a short a
+sources:
+- q:108:1
+steps:
+- id: open
+  title: A mark on top
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Rami rests on a bench under a leafy tree. The leaves are above his head. His teacher shows him a letter. A tiny line sits above it. Rami asks what the little line is for.
+  - type: figure
+    asset: is-g03-shade-tree
+    caption: Leaves above the bench.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think the tiny line above does?
+    options:
+    - id: sound
+      text: It helps tell the sound.
+      correct: true
+      feedback: Yes. It tells a reader which sound to make.
+    - id: decor
+      text: It only makes the page pretty.
+      feedback: The mark does a job. Read on to see it.
+    - id: count
+      text: It counts the lines.
+      feedback: Numbers count verses. This mark is about sound.
+    unsure: Why would a mark sit on one letter?
+    hint: Think about saying a letter aloud.
+- id: read
+  title: Read about the fatha
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *sign* is a small mark near a letter. The signs tell a reader which short sound to make.
+
+      The *fatha* is a small slanted line above a letter. It gives a short a sound.
+
+      Here is the letter ba with a fatha: {w:ba-a}. A teacher or reciter shows you the sound.
+  - type: gloss
+    term: sign
+  - type: gloss
+    term: fatha
+  - type: verse
+    ref: q:108:1
+    marks:
+    - words:
+      - 3
+      label: The word al-kawthar. It has fathas above letters.
+    teach: |
+      Look at the marked word. Small lines sit above some letters. A reciter can say the word for you.
+  - type: text
+    text: |
+      Fathas are very common. You may see many of them in one line. Look for the little line on top. Then listen to your reciter. Do not guess a sound alone. Point to it gently with your eyes.
+  - type: example
+    title: Watch how
+    setup: Nadia sees a small line above a letter.
+    moves:
+    - label: What she notices
+      text: The line is on top.
+    - label: What she says
+      text: This sign is a fatha, for a short a.
+- id: picture
+  title: Cards to read
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      Look at the two cards about the fatha.
+  - type: figure
+    asset: qr-g03-u2-fatha-place
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Where does the fatha sit, and what does it say?
+    options:
+    - id: above
+      text: Above a letter, a short a.
+      correct: true
+      feedback: Yes. Both cards say so.
+    - id: below
+      text: Below a letter, a short a.
+      feedback: The first card says it sits above.
+    - id: long
+      text: Above a letter, a long sound.
+      feedback: The fatha is for a short sound.
+    unsure: Read both cards again.
+    hint: One card tells the place. One tells the sound.
+- id: try
+  title: Which one?
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Tariq sees {w:ba-a} and {w:ba-i}. Which one has the fatha?
+    options:
+    - id: first
+      text: The one with the line above.
+      correct: true
+      feedback: Yes. A fatha sits on top.
+    - id: second
+      text: The one with the line below.
+      feedback: That line is underneath, so it is not a fatha.
+    - id: neither
+      text: Neither has any sign.
+      feedback: Both have a small line. Look where each line sits.
+    reason:
+      prompt: Why is that one a fatha?
+      options:
+      - id: top
+        text: Its line sits above the letter.
+        correct: true
+        feedback: Yes. That is the clue.
+      - id: left
+        text: It is written second.
+        feedback: The order does not decide it. Look above and below.
+    unsure: Look at the top of each letter.
+    hint: The fatha is the line on top.
+    retry:
+      prompt: A letter has a small line above it. What short sound goes with it?
+      options:
+      - id: a
+        text: A short a.
+        correct: true
+        feedback: Yes. That is the fatha sound.
+      - id: none
+        text: No sound at all.
+        feedback: The signs tell a reader which sound to make.
+      - id: oo
+        text: A long oo.
+        feedback: A fatha gives a short sound, and it is an a sound.
+recall:
+- id: qr-g03.u2.l5.r1
+  q: Where does the fatha sit?
+  a: Above a letter.
+- id: qr-g03.u2.l5.r2
+  q: What sound does it give?
+  a: A short a.
+paper:
+  title: A fatha card
+  text: |
+    Draw a box for a letter. Draw a small slanted line above the box. Write fatha under it.

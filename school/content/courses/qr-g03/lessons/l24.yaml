@@ -1,0 +1,161 @@
+id: qr-g03.u6.l24
+unit: qr-g03.u6
+number: 24
+slug: what-does-care-look-like-at-school
+title: Care you can see
+question: What does care look like at school?
+outcome:
+  id: qr-g03.u6.o4
+  can: choose a kind act that fits al-Ma'un verses 1 to 3
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: care
+  term: care
+  plain: noticing what someone needs and helping kindly
+sources:
+- q:107:1-3
+steps:
+- id: open
+  title: A box of crayons
+  minutes: 2
+  blocks:
+  - type: story
+    text: The class is drawing. Amir has a box of crayons. The girl beside him has none. She looks at her blank page. Amir moves the box to the middle of the table. "We can both use these," he says.
+  - type: figure
+    asset: is-g03-crayons
+    caption: An open box of crayons.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Amir's act show?
+    options:
+    - id: care
+      text: Care for someone who needed something.
+      correct: true
+      feedback: Yes. He noticed and helped.
+    - id: rush
+      text: That he wanted to finish fast.
+      feedback: Think about the girl and her blank page.
+    - id: prize
+      text: That he wanted a prize.
+      feedback: No prize is in the story. Think about the girl.
+    unsure: What did the girl not have?
+    hint: Look at where Amir put the box.
+- id: read
+  title: Look at three verses
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      The first three verses of al-Ma'un speak about the religion and about others. One person pushes away an orphan. That person does not urge others to feed the needy.
+
+      Care means noticing a need and helping kindly. Children can care in small ways. You do not need to be grown up.
+
+      Care often starts with your eyes. You look and notice what is missing. Then you choose a small, safe act. A teacher can help you decide what to do.
+  - type: source
+    ref: q:107:1-3
+    teach_heading: What the verses say
+    teach: These verses ask about a person who denies the religion. That person pushes orphans away and does not urge feeding.
+  - type: gloss
+    term: care
+  - type: example
+    title: Watch how
+    setup: Noor wants to turn a verse into an act.
+    moves:
+    - label: Verse idea
+      text: Do not push people away.
+    - label: School act
+      text: Make room in the line.
+    - label: Result
+      text: Nobody is left out.
+- id: picture
+  title: Small acts in a ring
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the ring. Each small oval is one way to care.
+  - type: figure
+    asset: qr-g03-u6-school
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which acts are care?
+    categories:
+    - id: 'yes'
+      label: Care
+    - id: 'no'
+      label: Not care
+    items:
+    - id: a
+      text: Make room on the mat.
+      category: 'yes'
+      feedback: This welcomes someone.
+    - id: b
+      text: Ask a teacher to help a sad friend.
+      category: 'yes'
+      feedback: Asking for help is care.
+    - id: c
+      text: Hide a classmate's pencil.
+      category: 'no'
+      feedback: Hiding it can upset them.
+    - id: d
+      text: Say, you can have a turn.
+      category: 'yes'
+      feedback: Sharing a turn helps someone join.
+    hint: Does the act help the other child?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A child drops all their books. Which act fits these verses?
+    options:
+    - id: help
+      text: Help pick up the books.
+      correct: true
+      feedback: Yes. You notice a need and help.
+    - id: laugh
+      text: Laugh and walk on.
+      feedback: Laughing can make them feel small.
+    - id: watch
+      text: Watch and say nothing.
+      feedback: Looking is a start, but the child needs a hand.
+    unsure: What does the child need right now?
+    hint: Think about care as noticing and helping.
+    reason:
+      prompt: Why is it care?
+      options:
+      - id: need
+        text: It meets a need kindly.
+        correct: true
+        feedback: Yes. That is what care means here.
+      - id: big
+        text: Only big acts count as care.
+        feedback: Small acts count too.
+    retry:
+      prompt: A new pupil cannot find the hall. What can you do?
+      options:
+      - id: show
+        text: Show them the way with a teacher's permission.
+        correct: true
+        feedback: Yes. You helped with a real need.
+      - id: leave
+        text: Say nothing and hurry ahead.
+        feedback: They may still be lost. Think of care.
+recall:
+- id: qr-g03.u6.l24.r1
+  q: What is care?
+  a: Noticing a need and helping kindly.
+- id: qr-g03.u6.l24.r2
+  q: Is care only for grown-ups?
+  a: No. Children can be kind in small ways.
+paper:
+  title: One kind act
+  text: Draw one kind act you could do at school. No people are needed. Write why it helps.

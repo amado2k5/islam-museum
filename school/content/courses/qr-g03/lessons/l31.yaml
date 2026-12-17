@@ -1,0 +1,166 @@
+id: qr-g03.u8.l31
+unit: qr-g03.u8
+number: 31
+slug: one-verse-one-act
+title: A verse for an act
+question: How can one verse guide one act?
+outcome:
+  id: qr-g03.u8.o3
+  can: match a verse to a kind act
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: guide
+  term: guide
+  plain: to help show the way
+sources:
+- q:108:2
+- q:107:7
+steps:
+- id: open
+  title: Two cups
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two cups stand on a small table. One is full and one is empty. Salim pours half of his water into the empty cup. "Now my sister has some," he says. His aunt asks which verse this act makes him think of.
+  - type: figure
+    asset: is-g03-two-cups
+    caption: Two cups on a table, one full and one empty.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which idea does Salim's act show?
+    options:
+    - id: share
+      text: Sharing a small thing.
+      correct: true
+      feedback: Yes. Sharing water is a small kindness.
+    - id: hide
+      text: Hiding what you have.
+      feedback: Salim gave some away.
+    - id: spill
+      text: Making a mess.
+      feedback: He poured with care, to share.
+    unsure: What happened to the empty cup?
+    hint: Think about his sister.
+- id: read
+  title: Two verses that guide
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A verse can *guide* an act. That means it helps show what to do.
+
+      Verse 108:2 asks us to pray and give to our Lord. Verse 107:7 speaks against refusing small kindnesses. Each one can lead to an action you can see.
+
+      Read the verse first and notice what it asks. Then pick one act you can really do. Keep the act small and safe. A grown-up can help you choose it. You can talk about your choice with a grown-up you trust. Then try it.
+  - type: source
+    ref: q:108:2
+    teach_heading: Verse 108:2
+    teach: Pray to your Lord and give.
+  - type: source
+    ref: q:107:7
+    teach_heading: Verse 107:7
+    teach: Some people refuse small kindnesses.
+  - type: gloss
+    term: guide
+  - type: example
+    title: Watch how
+    setup: Hiba matches a verse to an act.
+    moves:
+    - label: Verse
+      text: Refusing small kindnesses is warned about.
+    - label: Idea
+      text: Share small things.
+    - label: Act
+      text: She lends a ruler.
+- id: picture
+  title: Match them
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards name the two verses. Match each act to one card.
+  - type: figure
+    asset: qr-g03-u8-match
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which verse guides each act best?
+    categories:
+    - id: k
+      label: 108:2 pray and give
+    - id: m
+      label: 107:7 small kindness
+    items:
+    - id: a
+      text: Lend your eraser to a classmate.
+      category: m
+      feedback: This is a small thing shared.
+    - id: b
+      text: Join a time of prayer to thank Allah.
+      category: k
+      feedback: Verse 108:2 asks for prayer.
+    - id: c
+      text: Give water to a thirsty friend.
+      category: m
+      feedback: A cup of water is a small kindness.
+    - id: d
+      text: Pray and give thanks for good food.
+      category: k
+      feedback: This follows the ask to pray and give.
+    hint: Is it about prayer and giving to Allah, or a small share?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A neighbour needs a chair for a guest. Which verse guides you best?
+    options:
+    - id: m
+      text: 107:7, about small kindnesses.
+      correct: true
+      feedback: Yes. Lending a chair is a kind help.
+    - id: one
+      text: 108:1, about a gift of much good.
+      feedback: That verse tells of a gift. Which verse speaks of small help?
+    - id: three
+      text: 108:3, about unkind words.
+      feedback: That verse answers insults.
+    unsure: Which verse speaks about things we share?
+    hint: Look for the word small.
+    reason:
+      prompt: Why that verse?
+      options:
+      - id: help
+        text: It speaks of not refusing small help.
+        correct: true
+        feedback: Yes. A chair is a small help to lend.
+      - id: near
+        text: It is the longest verse.
+        feedback: Length is not why. Look at what it says.
+    retry:
+      prompt: A friend lost their pencil. Which verse fits best?
+      options:
+      - id: m
+        text: 107:7, about small kindnesses.
+        correct: true
+        feedback: Yes. Lending a pencil is a small kindness.
+      - id: three
+        text: 108:3, about unkind words.
+        feedback: That verse is not about lending.
+recall:
+- id: qr-g03.u8.l31.r1
+  q: What can a verse do for an act?
+  a: It can guide it, or help show what to do.
+- id: qr-g03.u8.l31.r2
+  q: Which verse speaks of small kindnesses?
+  a: Verse 107:7.
+paper:
+  title: Verse and act
+  text: Write 107:7 on a card. Under it, draw one small kindness you could do.

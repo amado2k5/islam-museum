@@ -1,0 +1,168 @@
+id: qr-g03.u3.l9
+unit: qr-g03.u3
+number: 9
+slug: the-long-aa
+title: Alif holds it
+question: What can an alif do after a sign?
+outcome:
+  id: qr-g03.u3.o1
+  can: spot an alif after a fatha and say it makes a long aa
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: long
+  term: long sound
+  plain: a sound held a bit longer
+- id: alif
+  term: alif
+  plain: a tall straight Arabic letter
+sources:
+- q:108:3
+- q:107:5
+steps:
+- id: open
+  title: Two paths
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Dina walks on a garden path. One way is short and one way is long. Her teacher says some sounds are short and some are long. Dina asks how a page can show that.
+  - type: figure
+    asset: is-g03-garden-paths
+    caption: A path that splits into two ways.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How might a page show a longer sound?
+    options:
+    - id: letter
+      text: With an extra letter after the sign.
+      correct: true
+      feedback: Yes. Another letter can follow the sign.
+    - id: big
+      text: By printing the word huge.
+      feedback: Size does not show length. Look at the letters.
+    - id: colour
+      text: By using a new colour.
+      feedback: Colour is not the clue. Look at what comes next.
+    unsure: What could come after a sign?
+    hint: Think about adding something to the word.
+- id: read
+  title: Read about the long aa
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *long sound* is held a bit longer. An *alif* is a tall straight letter: {w:alif}.
+
+      When alif follows a fatha, we hear a long aa. Here is ba with that shape: {w:long-a}.
+
+      The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+  - type: gloss
+    term: long
+  - type: gloss
+    term: alif
+  - type: words
+    title: Two words with a long aa
+    entries:
+    - shani
+    - salatihim
+  - type: text
+    text: |
+      Shani'aka is in al-Kawthar. Salatihim is in al-Ma'un. In both, an alif follows a fatha.
+  - type: text
+    text: |
+      Do not try to measure it alone. Listen to your reciter first. Then try to copy what you heard. It is fine to try more than once. Listen for how long the sound goes. Then say the word slowly.
+  - type: example
+    title: Watch how
+    setup: Fadi sees an alif after a letter with fatha.
+    moves:
+    - label: What he notices
+      text: The fatha is followed by an alif.
+    - label: What he says
+      text: This should be a long aa.
+- id: picture
+  title: The pieces
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The strip shows the pieces that make a long aa.
+  - type: figure
+    asset: qr-g03-u3-long-a
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What comes after the fatha to make a long aa?
+    options:
+    - id: alif
+      text: An alif.
+      correct: true
+      feedback: Yes. The strip shows it second.
+    - id: kasra
+      text: A kasra.
+      feedback: A kasra is a sign below, not a letter.
+    - id: curl
+      text: A damma.
+      feedback: A damma is a sign, not the letter we need.
+    unsure: Look at the second card.
+    hint: It is a tall letter.
+- id: try
+  title: Which is longer?
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Rana compares {w:ba-a} and {w:long-a}. Which is held longer?
+    options:
+    - id: long
+      text: The one with the alif.
+      correct: true
+      feedback: Yes. The alif makes it longer.
+    - id: short
+      text: The one without the alif.
+      feedback: That one has only the fatha, so it is short.
+    - id: same
+      text: Both are the same length.
+      feedback: One has an extra letter. Think about what it does.
+    reason:
+      prompt: Why is it longer?
+      options:
+      - id: alif
+        text: An alif follows the fatha.
+        correct: true
+        feedback: Yes. That makes a long aa.
+      - id: two
+        text: It is written in two colours.
+        feedback: Colour is not used to show length.
+    unsure: Look for the tall letter.
+    hint: Which one has an alif after the sign?
+    retry:
+      prompt: A letter has a fatha, then an alif. What do you hear?
+      options:
+      - id: aa
+        text: A long aa.
+        correct: true
+        feedback: Yes. Ask a reciter to say it.
+      - id: a
+        text: A short a.
+        feedback: A short a has no alif after it.
+      - id: i
+        text: A long ee.
+        feedback: Long ee comes with a kasra and a ya.
+recall:
+- id: qr-g03.u3.l9.r1
+  q: What does an alif do after a fatha?
+  a: It makes a long aa.
+- id: qr-g03.u3.l9.r2
+  q: Who can show how long to hold it?
+  a: A teacher or reciter.
+paper:
+  title: Short line, long line
+  text: |
+    Draw a short line and write ba. Draw a long line and write baa.

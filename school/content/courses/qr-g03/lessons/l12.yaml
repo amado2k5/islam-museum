@@ -1,0 +1,182 @@
+id: qr-g03.u3.l12
+unit: qr-g03.u3
+number: 12
+slug: short-or-long
+title: Short or long
+question: Short or long?
+outcome:
+  id: qr-g03.u3.o4
+  can: sort written shapes into short and long, and ask a reciter for the sound
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: helper
+  term: helper letter
+  plain: alif, waw or ya after a matching sign
+sources:
+- q:107:5
+- q:107:2
+steps:
+- id: open
+  title: A page to sort
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Nour opens a big book at the table. She points to letters with signs. Some have another letter after them. Her teacher will say the sounds. Nour wants to guess first which are long.
+  - type: figure
+    asset: is-g03-big-book
+    caption: An open book for practising.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which clue shows that a sound may be long?
+    options:
+    - id: help
+      text: A helper letter after a sign.
+      correct: true
+      feedback: Yes. Look for alif, waw or ya.
+    - id: end
+      text: The end of the line.
+      feedback: Where the word sits does not show length.
+    - id: dot
+      text: A dot above any letter.
+      feedback: Dots help name letters. They are not the clue here.
+    unsure: Think of the last three lessons.
+    hint: Each long sound had a partner letter.
+- id: read
+  title: Read the rule
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      A *helper letter* follows a matching sign. Alif goes with fatha. Waw goes with damma. Ya goes with kasra.
+
+      The sign alone is short. The sign with its helper is long.
+
+      You do not have to measure the length alone. The school cannot play the sound. A grown-up or teacher who recites shows how long to hold it.
+  - type: gloss
+    term: helper
+  - type: words
+    title: Short and long pairs
+    entries:
+    - ba-a
+    - long-a
+    - ba-u
+    - long-u
+    - ba-i
+    - long-i
+  - type: words
+    title: Two words to hear
+    entries:
+    - sahun
+    - yatim
+  - type: text
+    text: |
+      Ask your reciter to say each word. Listen for the parts that last longer.
+  - type: text
+    text: |
+      Look for the sign first. Then look at the letter after it. Is it a matching helper? If yes, call the sound long. If not, call it short. Then ask a reciter.
+  - type: example
+    title: Watch how
+    setup: Jad sorts a shape with a kasra and a ya.
+    moves:
+    - label: First
+      text: He finds the sign, a kasra.
+    - label: Then
+      text: He finds its helper, ya, so it is long.
+- id: picture
+  title: Sort the shapes
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The cards give the rule for short and long.
+  - type: figure
+    asset: qr-g03-u3-short-long
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Short or long?
+    categories:
+    - id: s
+      label: Short
+    - id: l
+      label: Long
+    items:
+    - id: a1
+      text: '{w:ba-a}'
+      category: s
+      feedback: A fatha only, so it is short.
+    - id: a2
+      text: '{w:long-a}'
+      category: l
+      feedback: An alif helps the fatha.
+    - id: u1
+      text: '{w:ba-u}'
+      category: s
+      feedback: A damma only, so it is short.
+    - id: i2
+      text: '{w:long-i}'
+      category: l
+      feedback: A ya helps the kasra.
+    hint: Look for a second letter.
+- id: try
+  title: Ask a reciter
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Maya sees a damma followed by a waw. What should she do?
+    options:
+    - id: ask
+      text: Call it long, then listen to a reciter.
+      correct: true
+      feedback: Yes. The reciter shows how long to hold it.
+    - id: guess
+      text: Count seconds on her own for the answer.
+      feedback: She does not need to measure alone. A reciter can show her.
+    - id: short
+      text: Call it short because it has a damma.
+      feedback: The waw after it changes that.
+    reason:
+      prompt: Why ask a reciter?
+      options:
+      - id: show
+        text: A reciter shows how long to hold it.
+        correct: true
+        feedback: Yes. The page cannot play the sound.
+      - id: rule
+        text: The page shows the exact seconds.
+        feedback: The page shows letters and signs, not seconds.
+    unsure: Is there a helper letter?
+    hint: Who can show the length?
+    retry:
+      prompt: A letter has a fatha and no helper. Short or long?
+      options:
+      - id: s
+        text: Short.
+        correct: true
+        feedback: Yes. The sign is alone.
+      - id: l
+        text: Long.
+        feedback: A long sound needs a helper letter.
+      - id: x
+        text: No sound.
+        feedback: The fatha still gives a short a.
+recall:
+- id: qr-g03.u3.l12.r1
+  q: What makes a sound long here?
+  a: A matching helper letter after a sign.
+- id: qr-g03.u3.l12.r2
+  q: Which helper goes with damma?
+  a: Waw.
+paper:
+  title: Two lines
+  text: |
+    Draw a short line and a long line. Beside each, write a shape you know: short or long.

@@ -1,0 +1,165 @@
+id: qr-g03.u7.l28
+unit: qr-g03.u7
+number: 28
+slug: what-is-safe-to-lend
+title: Lend with care
+question: Can you lend something?
+outcome:
+  id: qr-g03.u7.o4
+  can: choose something that is safe to lend and ask first
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: null
+terms:
+- id: lend
+  term: lend
+  plain: to let someone use a thing and give it back
+sources:
+- q:107:7
+steps:
+- id: open
+  title: Before lending
+  minutes: 2
+  blocks:
+  - type: story
+    text: Ranya has a school bag with a pencil and a notebook. Her friend needs something to write with. Ranya's dad says, "Ask two questions first. Is it safe? Is it yours to lend?" Ranya takes out the pencil. It is hers, and it is safe.
+  - type: figure
+    asset: is-g03-school-bag
+    caption: A school bag with a pencil and notebook.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which thing could Ranya lend?
+    options:
+    - id: pencil
+      text: Her own pencil.
+      correct: true
+      feedback: Yes. It is safe and it is hers.
+    - id: knife
+      text: A sharp knife.
+      feedback: Sharp things are not safe for children to lend.
+    - id: other
+      text: A friend's toy, without asking.
+      feedback: It is not hers to lend.
+    unsure: Remember her dad's two questions.
+    hint: Think about safety and whose it is.
+- id: read
+  title: Think about verse 7
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      Verse 7 speaks against refusing small kindnesses. To *lend* is to let someone use a thing and give it back.
+
+      Kindness should also be safe. Do not lend medicine, sharp tools or things that are not yours. You can always ask a grown-up. Saying no to something unsafe is wise.
+
+      A good lender is careful and kind. Check the thing, then check who owns it. Ask a grown-up if you are not sure. Then lend it with a kind face.
+  - type: source
+    ref: q:107:7
+    teach_heading: What the verse says
+    teach: This verse says those people refuse small kindnesses.
+    applies: You can share small, safe things. This verse does not ask you to lend unsafe things.
+  - type: gloss
+    term: lend
+  - type: example
+    title: Watch how
+    setup: Yusra checks a thing before she lends it.
+    moves:
+    - label: Safe?
+      text: A crayon is safe.
+    - label: Mine?
+      text: It is from her own box.
+    - label: Act
+      text: She lends it.
+- id: picture
+  title: Three checks
+  minutes: 3
+  blocks:
+  - type: text
+    text: The strip shows the order of the checks.
+  - type: figure
+    asset: qr-g03-u7-safe
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Can a child lend it?
+    categories:
+    - id: ok
+      label: Safe to lend
+    - id: 'no'
+      label: Do not lend it
+    items:
+    - id: a
+      text: Your own crayon
+      category: ok
+      feedback: It is small, safe and yours.
+    - id: b
+      text: Medicine
+      category: 'no'
+      feedback: Only a grown-up handles medicine.
+    - id: c
+      text: Sharp scissors to a toddler
+      category: 'no'
+      feedback: Sharp things can hurt a small child.
+    - id: d
+      text: Your own book
+      category: ok
+      feedback: It is yours and safe to share.
+    hint: Ask if it is safe, and if it is yours.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks to borrow your aunt's phone. What should you do?
+    options:
+    - id: ask
+      text: Ask your aunt first.
+      correct: true
+      feedback: Yes. It is not yours to lend.
+    - id: give
+      text: Hand it over at once.
+      feedback: It belongs to your aunt. She should decide.
+    - id: hide
+      text: Hide it and say nothing.
+      feedback: You can answer kindly and ask.
+    unsure: Whose thing is it?
+    hint: Think about the second check.
+    reason:
+      prompt: Why ask first?
+      options:
+      - id: owner
+        text: It belongs to someone else.
+        correct: true
+        feedback: Yes. Only the owner can say yes.
+      - id: slow
+        text: Asking makes things slower.
+        feedback: Slower is fine when the thing is not yours.
+    retry:
+      prompt: A child asks for your cough sweets. What is safe?
+      options:
+      - id: grown
+        text: Ask a grown-up to decide.
+        correct: true
+        feedback: Yes. A grown-up knows what is safe.
+      - id: share
+        text: Give a handful at once.
+        feedback: Sweets like these can be medicine. Ask first.
+  - type: safety
+    title: Stay safe
+    text: If anything feels unsafe, do not lend it. Tell a grown-up you trust.
+recall:
+- id: qr-g03.u7.l28.r1
+  q: What does lend mean?
+  a: To let someone use a thing and give it back.
+- id: qr-g03.u7.l28.r2
+  q: What two things should you check?
+  a: Is it safe, and is it yours to lend?
+paper:
+  title: My lending list
+  text: Draw two things you could lend safely. Put a tick beside each one.
