@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: حصار كاندية سنة 1648م بين قوات إبراهيم الأول وحامية كاندية; أخذ مسقط سنة 1649م بين قوات محمد الرابع وحامية مسقط; معركة ديوراي سنة 1659م بين أورنكزيب عالمكير ودارا شكوه; حصار كامينيتس سنة 1651م بين قوات محمد الرابع وحامية كامينيتس. Record regions for geographic spread: anatolia-balkans, arabia, south-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
