@@ -1,0 +1,177 @@
+id: ih-g04.u7.l28
+unit: ih-g04.u7
+number: 28
+slug: what-a-new-town-needs
+title: What a town needs
+question: What does a new town need?
+outcome:
+  id: ih-g04.u7.o4
+  can: sort the needs of a new town into water, mosque, market and homes
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: need
+  term: need
+  plain: something people would find it very hard to live without
+- id: plan
+  term: plan
+  plain: a drawing or list made before building
+sources:
+- w:ih04-towns
+steps:
+- id: open
+  title: An empty field
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend story, fifty families will move to an empty field. Their helper, Yusra, has paper and a pencil.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is a wise first step for Yusra?
+    options:
+    - id: plan
+      text: List what the families will need
+      correct: true
+      feedback: Yes. Thinking about needs comes before building.
+    - id: wait
+      text: Wait for the town to grow by itself
+      feedback: People plan water, roads and places to meet.
+    - id: paint
+      text: Choose a paint colour for the doors
+      feedback: Colour can come later. There are no homes yet.
+    unsure: What would the families miss on the first day?
+    hint: Think about living there, not about how it looks.
+- id: read
+  title: Read and look
+  minutes: 3
+  blocks:
+  - type: text
+    text: A town does not grow by itself. People make choices about it. Each of these three old towns was near water. Basra, Kufa and Fustat each had a river close by.
+  - type: text
+    text: Madinah has the mosque of Prophet Muhammad. A mosque is a place to pray and meet. The record about Basra says people traded there. So a town also needs a place to buy and sell. People need homes too.
+  - type: more
+    title: Where this comes from
+    text: The river and trade facts come from Islam Museum's town records. The list of needs is this course's way to plan.
+    source: w:ih04-towns
+  - type: gloss
+    term: need
+  - type: gloss
+    term: plan
+  - type: text
+    text: These are ideas for a plan, not a rule for every town. A planner can ask about each need. Where will water come from? Where will people pray? Where will they buy food? Where will they sleep at night? Then the plan can give each need its own mark on the key.
+  - type: figure
+    asset: ih-g04-u7-plan
+    caption: A plan of a pretend town. Not to scale.
+  - type: example
+    title: Think of one need
+    setup: Yusra thinks about drinking.
+    moves:
+    - label: The need
+      text: People need water every day.
+    - label: The plan
+      text: She draws the homes near the water.
+    - label: The key
+      text: She gives water its own mark.
+- id: try
+  title: Sort the needs
+  minutes: 3
+  blocks:
+  - type: sort
+    id: needs
+    evidence: guided
+    prompt: Which need does each thing serve?
+    categories:
+    - id: water
+      label: Water
+    - id: mosque
+      label: Mosque
+    - id: market
+      label: Market
+    - id: homes
+      label: Homes
+    items:
+    - id: i1
+      text: A channel that brings water from the river
+      category: water
+      feedback: It serves drinking and washing.
+    - id: i2
+      text: A hall where people gather to pray
+      category: mosque
+      feedback: A mosque is a place to pray and meet.
+    - id: i3
+      text: Stalls where bread and cloth are sold
+      category: market
+      feedback: A market is for buying and selling.
+    - id: i4
+      text: Rooms where a family sleeps
+      category: homes
+      feedback: Homes give shelter and rest.
+    - id: i5
+      text: A well in the yard
+      category: water
+      feedback: A well is another way to get water.
+    hint: Ask what people would do there.
+- id: new
+  title: What is missing?
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend plan shows homes, a mosque and a market. It shows no river, well or channel.
+  - type: choice
+    id: missing
+    evidence: independent
+    prompt: Which mark is still needed on this plan?
+    options:
+    - id: water
+      text: A water mark
+      correct: true
+      feedback: Yes. Nothing on the plan brings water.
+    - id: market
+      text: Another market
+      feedback: One market is already shown.
+    - id: flower
+      text: A flower bed
+      feedback: Flowers are pleasant, but something more basic is missing.
+    unsure: Check the four needs one by one.
+    hint: Tick off water, mosque, market and homes.
+    reason:
+      prompt: Why is that needed?
+      options:
+      - id: daily
+        text: People use water every day, and the plan shows none.
+        correct: true
+        feedback: Yes. That links the need to the gap.
+      - id: pretty
+        text: It would make the plan look full.
+        feedback: A plan is for living, not for filling paper.
+      - id: rule
+        text: Every town must be built on a river.
+        feedback: A town can get water in other ways, such as a well.
+    retry:
+      prompt: Another plan shows water, homes and a mosque. People must walk far to buy food. What is missing?
+      options:
+      - id: market
+        text: A market
+        correct: true
+        feedback: Yes. A market gives a place to buy and sell.
+      - id: well
+        text: A second well
+        feedback: The plan already has water.
+      - id: homes
+        text: More homes
+        feedback: Homes are shown. The trouble is buying food.
+recall:
+- id: ih-g04.u7.l28.r1
+  q: Name four things a new town can plan for.
+  a: Water, a mosque, a market and homes.
+- id: ih-g04.u7.l28.r2
+  q: Does a town grow by itself?
+  a: No. People plan water, roads and places to meet.
+paper:
+  title: A town plan
+  text: Draw a pretend town. Add water, a mosque, a market and homes. Draw a key. Under the plan, say why you put the homes where you did.

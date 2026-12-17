@@ -1,0 +1,172 @@
+id: ih-g04.u8.l29
+unit: ih-g04.u8
+number: 29
+slug: the-two-decisions
+title: Two decisions in a table
+question: What were the two decisions?
+outcome:
+  id: ih-g04.u8.o1
+  can: fill a table that shows who, why and what for two decisions
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: decision
+  term: decision
+  plain: a choice about what to do
+- id: companion
+  term: Companion
+  plain: a person who met Prophet Muhammad and believed in him
+sources:
+- h:bukhari-3934
+- h:bukhari-4986-g04
+steps:
+- id: open
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend club, Maryam has two cards about long ago. She wants to set them side by side.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which questions would help her set out each card?
+    options:
+    - id: wwq
+      text: Who chose, why, and what was done?
+      correct: true
+      feedback: Yes. The same questions for both cards make them easy to compare.
+    - id: long
+      text: Which card is longer and which is shorter?
+      feedback: The length of a card says little about the choice.
+    - id: fav
+      text: Which card do I like best today?
+      feedback: Liking a card does not show what happened.
+    unsure: Think about what you would want to know about any choice.
+    hint: Good questions work for both cards.
+- id: read
+  title: Read two reports
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: decision
+  - type: gloss
+    term: companion
+  - type: text
+    text: A report passes on what was said or done. These two reports are in the same collection. Each tells about a choice. We only say what each one tells.
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+    applies: 'This is the first decision: to gather the Qur''an into pages.'
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
+    applies: 'This is the second decision: where to start counting the years. This report does not say why.'
+  - type: figure
+    asset: ih-g04-u8-table
+    caption: An empty table with three questions for two decisions.
+  - type: example
+    title: Fill one row
+    setup: Maryam fills the row called What.
+    moves:
+    - label: Gathering
+      text: Zayd collected the Qur'an into pages.
+    - label: Counting
+      text: The count began from the arrival in Madinah.
+    - label: Check
+      text: Each box comes from its own report.
+- id: try
+  title: Put facts in their column
+  minutes: 3
+  blocks:
+  - type: sort
+    id: facts
+    evidence: guided
+    prompt: Which decision is each fact about?
+    categories:
+    - id: book
+      label: Gathering the Qur'an
+    - id: count
+      label: Starting the count
+    items:
+    - id: i1
+      text: Umar was worried that parts might be lost.
+      category: book
+      feedback: This comes from report 4986.
+    - id: i2
+      text: The count starts from the arrival in Madinah.
+      category: count
+      feedback: This comes from report 3934.
+    - id: i3
+      text: Abu Bakr asked Zayd to do the work.
+      category: book
+      feedback: This comes from report 4986.
+    - id: i4
+      text: The Companions did not count from when Prophet Muhammad passed away.
+      category: count
+      feedback: This comes from report 3934.
+    hint: Ask whether the fact is about pages or about years.
+- id: new
+  title: A new small decision
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend garden club, Ben made one list of plant names. Sara had asked him to. The old labels were fading.
+  - type: choice
+    id: why
+    evidence: independent
+    prompt: Which words tell WHY the list was made?
+    options:
+    - id: labels
+      text: The old labels were fading.
+      correct: true
+      feedback: Yes. It gives the reason for the choice.
+    - id: who
+      text: Sara asked Ben to do it.
+      feedback: That tells who asked.
+    - id: what
+      text: Ben made one list of names.
+      feedback: That tells what was done.
+    unsure: Say the question Why, then find the answer.
+    hint: A reason explains what led to the choice.
+    reason:
+      prompt: How do you know it is the why?
+      options:
+      - id: led
+        text: It says what led Sara to ask.
+        correct: true
+        feedback: Yes. A why is what leads to a choice.
+      - id: name
+        text: It has a person's name in it.
+        feedback: It has no name. Think about what a why does.
+      - id: last
+        text: It comes last in the story.
+        feedback: Place in a story does not make something a reason.
+    retry:
+      prompt: Ali moved the class chairs into a ring, because some pupils could not see. Which words tell WHAT he did?
+      options:
+      - id: ring
+        text: He moved the chairs into a ring.
+        correct: true
+        feedback: Yes. That is the action.
+      - id: see
+        text: Some pupils could not see.
+        feedback: That is why he did it.
+      - id: ali
+        text: Ali
+        feedback: That is who did it.
+recall:
+- id: ih-g04.u8.l29.r1
+  q: Who asked Zayd to gather the Qur'an, in report 4986?
+  a: Abu Bakr.
+- id: ih-g04.u8.l29.r2
+  q: Where does the count of years start, in report 3934?
+  a: From when Prophet Muhammad arrived in Madinah.
+paper:
+  title: Your own table
+  text: Draw a table with two columns and three rows. Label the rows who, why and what. Fill it in for the two decisions. Write not said where a report gives no answer.

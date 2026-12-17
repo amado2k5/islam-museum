@@ -1,0 +1,157 @@
+id: ih-g04.u6.l23
+unit: ih-g04.u6
+number: 23
+slug: two-labels-for-a-year
+title: Two labels
+question: How is a Hijri year written?
+outcome:
+  id: ih-g04.u6.o3
+  can: read a timeline that has a Hijri label and another year label
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: ah
+  term: AH
+  plain: short for after the Hijrah, written beside a Hijri year
+- id: timeline
+  term: timeline
+  plain: a line that shows events in order
+- id: about
+  term: about
+  plain: near a number, not exact
+sources:
+- w:ih04-caliphs
+- h:bukhari-3934
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A museum card in a pretend hall shows "11 AH" and "about 632". Yusuf wonders why there are two numbers. He reads the small print under the case.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the two numbers be?
+    options:
+    - id: two
+      text: The same time, written in two ways of counting.
+      correct: true
+      feedback: Yes. Each way has its own start.
+    - id: diff
+      text: Two different events, years apart.
+      feedback: On this card they sit together, for one time.
+    - id: age
+      text: The ages of two people.
+      feedback: The card gives years, not ages.
+    unsure: Think of two calendars.
+    hint: Can one time have two year numbers?
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. It says the count began from his arrival in Madinah.
+    applies: So AH, after the Hijrah, counts from that move.
+  - type: more
+    title: Where the leaders come from
+    text: The order and years of the four leaders come from the museum's records. Turning a Hijri year into another year gives only an estimate.
+    source: w:ih04-caliphs
+  - type: gloss
+    term: ah
+  - type: gloss
+    term: timeline
+  - type: gloss
+    term: about
+  - type: text
+    text: The line shows who began to lead, one after another. This course gives the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
+  - type: text
+    text: Each year on the line has two labels. One counts from the Hijrah. The other is an about year from another count. Read the AH number first. Then read the about number. The Hijri year stays the same on every copy of the line. The about year also helps readers who use another calendar. Both labels point to one time. You can read either one first, but keep the two labels together.
+  - type: figure
+    asset: ih-g04-u6-two-labels
+  - type: example
+    title: A worked example
+    setup: Find Umar on the line.
+    moves:
+    - label: The Hijri label
+      text: Umar began in 13 AH.
+    - label: The other label
+      text: The same time is about 634.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why does the line say "about" 632? Pick the reason.
+    options:
+    - id: est
+      text: Turning a Hijri year into the other count gives an estimate.
+      correct: true
+      feedback: Yes. The converted year is near, not exact.
+    - id: wrong
+      text: Nobody knows if Abu Bakr led at all.
+      feedback: The line shows that he did. Only the converted year is approximate.
+    - id: round
+      text: Years must always be written with about.
+      feedback: Only estimates need it.
+    unsure: What happens when we change one count into another?
+    hint: About means near a number.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Look at the line. Who began to lead in 13 AH?
+    options:
+    - id: umar
+      text: Umar, about 634.
+      correct: true
+      feedback: Yes. Find 13 AH and read the name.
+    - id: abu
+      text: Abu Bakr, about 632.
+      feedback: Abu Bakr is at 11 AH. Check the label.
+    - id: uth
+      text: Uthman, about 644.
+      feedback: Uthman is at 23 or 24 AH.
+    unsure: Find the number 13 on the line.
+    hint: Read the name above or below the dot.
+    reason:
+      prompt: What does AH tell you?
+      options:
+      - id: after
+        text: The year is counted from the Hijrah.
+        correct: true
+        feedback: Yes. AH means after the Hijrah.
+      - id: age
+        text: The year tells a person's age.
+        feedback: AH is about a count of years, not an age.
+    retry:
+      prompt: Look at the line. Who began to lead in 35 AH?
+      options:
+      - id: ali
+        text: Ali, about 656.
+        correct: true
+        feedback: Yes. Ali is at 35 AH.
+      - id: umar2
+        text: Umar, about 634.
+        feedback: Umar is at 13 AH.
+recall:
+- id: ih-g04.u6.l23.r1
+  q: What does AH mean?
+  a: After the Hijrah.
+- id: ih-g04.u6.l23.r2
+  q: Why do we write "about" before the other year?
+  a: Because changing one count into another gives an estimate.
+paper:
+  title: Draw your own line
+  text: Draw a line with a dot for 1 AH and one for 11 AH. Under each, write the about year.

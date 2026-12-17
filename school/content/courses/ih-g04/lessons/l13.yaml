@@ -1,0 +1,165 @@
+id: ih-g04.u4.l13
+unit: ih-g04.u4
+number: 13
+slug: choosing-uthman
+title: Steps to a choice
+question: How was Uthman chosen?
+outcome:
+  id: ih-g04.u4.o1
+  can: put the steps of choosing Uthman in order
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: step
+  term: step
+  plain: one thing that happens in a set of things, in order
+- id: pledge
+  term: pledge
+  plain: a promise to accept and follow a leader
+sources:
+- h:bukhari-3700-g04
+steps:
+- id: open
+  title: Mixed cards
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      A pretend club has cards that show how its helper was chosen. The cards fell on the floor, all mixed up.
+
+      To tell the story well, the pupils must find the order again.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help put the cards back?
+    options:
+    - id: clue
+      text: Look for what had to happen first.
+      correct: true
+      feedback: Yes. One thing must often come before another.
+    - id: colour
+      text: Sort the cards by colour.
+      feedback: Colours do not show what happened first.
+    - id: any
+      text: Put them in any order.
+      feedback: Then the story may not make sense.
+    unsure: What must happen before a talk can start?
+    hint: Think about what comes first.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-3700-g04
+    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, says Umar named six men. They talked and gave up places to one another. One, Abd al-Rahman, was asked to choose between the last two. He chose Uthman, and Ali pledged to him too.
+    applies: Uthman became the third caliph, after Umar. Other Muslims understand who should have led differently, and older grades explain it.
+  - type: text
+    text: |-
+      Order matters when we tell what happened. First came the naming, because without six men there was no group.
+
+      Then came the talking. Some gave up their places, so fewer were left to choose from.
+
+      Last came the choice. Abd al-Rahman had been asked to make it, between the last two.
+
+      You can check each step against the report. Do not add steps it does not tell.
+  - type: gloss
+    term: step
+  - type: gloss
+    term: pledge
+  - type: figure
+    asset: ih-g04-u4-funnel
+  - type: example
+    title: A worked example
+    setup: A team picks a captain. Names are written, then talked about.
+    moves:
+    - label: First
+      text: The names must be written.
+    - label: Next
+      text: The team talks about them.
+    - label: Last
+      text: The team chooses one.
+- id: try
+  title: Put them in order
+  minutes: 3
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the report's steps in order.
+    items:
+    - id: named
+      text: Umar names six men.
+    - id: talk
+      text: The six talk and give up places.
+    - id: asked
+      text: One is asked to choose between the last two.
+    - id: chose
+      text: He chooses Uthman.
+    orders:
+    - - named
+      - talk
+      - asked
+      - chose
+    why: The six must be named before they talk. The talk comes before the last choice.
+    hint: Start with the plan that Umar made.
+- id: new
+  title: A club plan
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend club names helpers to choose a leader. Which order makes sense?
+    options:
+    - id: good
+      text: Name the helpers, then they talk, then one is chosen.
+      correct: true
+      feedback: Yes. Each step needs the one before it.
+    - id: back
+      text: Choose first, then name the helpers, then talk.
+      feedback: The helpers cannot talk after the choice is made.
+    - id: skip
+      text: Talk, then choose, then name the helpers.
+      feedback: The helpers must be named to talk.
+    unsure: Which step must come first?
+    hint: Think about who does the talking.
+    reason:
+      prompt: Why is that order right?
+      options:
+      - id: need
+        text: Each step needs the step before it.
+        correct: true
+        feedback: Yes. You cannot talk before you are named to talk.
+      - id: long
+        text: Longest sentences go first.
+        feedback: Length does not set the order.
+      - id: like
+        text: I like that order.
+        feedback: Liking it is not a reason.
+    retry:
+      prompt: Another one. A class picks a reader. Which order makes sense?
+      options:
+      - id: ask
+        text: Say the job, hear volunteers, then choose.
+        correct: true
+        feedback: Yes. You know the job before you choose.
+      - id: choose
+        text: Choose a reader, then say the job.
+        feedback: Then nobody knew the job.
+      - id: end
+        text: Thank the reader, then choose.
+        feedback: The thanks comes after.
+recall:
+- id: ih-g04.u4.l13.r1
+  q: What did the six do before the final choice?
+  a: They talked and gave up places to one another.
+- id: ih-g04.u4.l13.r2
+  q: Who was chosen at the end?
+  a: Uthman. Ali pledged to him too.
+paper:
+  title: Order strip
+  text: Draw a long strip of paper with four boxes. Write one step in each box, in order. Draw no person.

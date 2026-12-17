@@ -1,0 +1,152 @@
+id: ih-g04.u5.l19
+unit: ih-g04.u5
+number: 19
+slug: copies-for-the-provinces
+title: Copies for many places
+question: Why were copies made?
+outcome:
+  id: ih-g04.u5.o3
+  can: choose the reason for the copies from the report
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: copy
+  term: copy
+  plain: a new writing that matches an earlier one
+- id: province
+  term: province
+  plain: a large part of a land that has its own place in it
+- id: borrow
+  term: borrow
+  plain: to take something for a while and then give it back
+sources:
+- h:bukhari-4987-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two pretend schools sing the same song. Each learned it by ear, and some words sound different. A teacher has one written page. The teacher wants both schools to sing together next month.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help both schools sing the same words?
+    options:
+    - id: copy
+      text: Make copies of the one page and send them to each school.
+      correct: true
+      feedback: Yes. Both schools can then read the same words.
+    - id: loud
+      text: Ask each school to sing louder.
+      feedback: Louder singing does not change which words are sung.
+    - id: keep
+      text: Keep the page hidden in one room.
+      feedback: A hidden page cannot help the other school.
+    unsure: How can two far places see the same words?
+    hint: A page can be copied.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-4987-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, says that some people worried. Muslims in different lands might read differently. Uthman borrowed Hafsah's pages. A team including Zayd wrote copies. Uthman returned the pages and sent a copy to each province.
+    applies: 'The reason is in the worry: reading differently in different lands. We do not add other reasons.'
+  - type: gloss
+    term: copy
+  - type: gloss
+    term: borrow
+  - type: gloss
+    term: province
+  - type: text
+    text: Uthman was the caliph then. The first pages went back to Hafsah. The copies travelled to the provinces.
+  - type: text
+    text: Think about the order in the report. First came the worry. Then Uthman borrowed the pages. Next a team wrote copies. Last, the pages went back and copies were sent out. The worry, the step and the sending all come in order.
+  - type: figure
+    asset: ih-g04-u5-copies
+  - type: example
+    title: A worked example
+    setup: A pretend club has one rule list. Two groups meet in different rooms.
+    moves:
+    - label: The worry
+      text: The groups might follow different rules.
+    - label: The step
+      text: Write copies from the one list and give one to each group.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Why did Uthman have copies made? Pick the reason in the report.
+    options:
+    - id: same
+      text: Some worried that people in different lands might read differently.
+      correct: true
+      feedback: Yes. That is the worry the report gives.
+    - id: sell
+      text: He wanted to sell them in the markets.
+      feedback: The report says nothing about selling.
+    - id: lose
+      text: Hafsah's pages had been lost.
+      feedback: They were not lost. Uthman borrowed them and returned them.
+    unsure: What worry came first in the report?
+    hint: Think about people who live far apart.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend club has two teams in two towns. Each plays a game by slightly different rules. What helps them most?
+    options:
+    - id: one
+      text: Make copies of one written set of rules for both towns.
+      correct: true
+      feedback: Yes. Both teams can read the same words.
+    - id: each
+      text: Let each team write its own new rules.
+      feedback: Then the differences would stay, or grow.
+    - id: tell
+      text: Have one player tell the rules once, from memory.
+      feedback: Memory alone can change. A written copy stays the same.
+    unsure: What did the copies help people do?
+    hint: 'Think about the worry: reading differently.'
+    reason:
+      prompt: Why do copies help here?
+      options:
+      - id: match
+        text: Each place gets words that match.
+        correct: true
+        feedback: Yes. Matching copies help people read the same.
+      - id: new
+        text: Each place gets new words.
+        feedback: A copy matches the first one. It does not make new words.
+    retry:
+      prompt: Two pretend libraries have different versions of a tale. What helps readers in both?
+      options:
+      - id: print
+        text: Give each library a copy of one agreed text.
+        correct: true
+        feedback: Yes. Readers then see the same words.
+      - id: hide
+        text: Hide one version and say nothing.
+        feedback: Readers elsewhere would still have different words.
+recall:
+- id: ih-g04.u5.l19.r1
+  q: What worry led Uthman to have copies made?
+  a: That Muslims in different lands might read differently.
+- id: ih-g04.u5.l19.r2
+  q: What happened to Hafsah's pages?
+  a: Uthman borrowed them and returned them after the copies were written.
+paper:
+  title: Make two matching copies
+  text: Write three lines of a pretend club rule. Copy them onto a second sheet. Check that every word matches.

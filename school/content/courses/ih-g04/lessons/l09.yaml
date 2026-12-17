@@ -1,0 +1,186 @@
+id: ih-g04.u3.l9
+unit: ih-g04.u3
+number: 9
+slug: who-was-umar
+title: A card about Umar
+question: Who was Umar?
+outcome:
+  id: ih-g04.u3.o1
+  can: say who Umar was and name one thing he set up
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: caliph
+  term: caliph
+  plain: the leader of the Muslim community after Prophet Muhammad
+- id: record
+  term: record
+  plain: facts that have been written down and kept
+- id: register
+  term: register
+  plain: a written list, such as a list of people and payments
+sources:
+- w:ih04-caliphs
+steps:
+- id: open
+  title: A blank card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Sami finds a card in a box of class projects. It says only one word: Umar.
+
+      Sami wants to fill the card with true things.
+
+      His teacher says, a card is only as good as its facts.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help Sami fill the card well?
+    options:
+    - id: check
+      text: Look for facts that have been written down.
+      correct: true
+      feedback: Yes. A written record gives Sami something to check.
+    - id: guess
+      text: Write what he thinks Umar was probably like.
+      feedback: A guess is not a fact. A card needs things someone can check.
+    - id: copy
+      text: Copy a made-up story that sounds nice.
+      feedback: A made-up story may be fun, but it tells nothing true about Umar.
+    unsure: Think about where true facts could come from.
+    hint: A card should hold things someone can check.
+- id: read
+  title: Read the card
+  minutes: 4
+  blocks:
+  - type: text
+    text: |-
+      Umar was from a family of the Quraysh, a tribe of Makkah. He moved to Madinah at the Hijrah.
+
+      His daughter Hafsah was married to Prophet Muhammad.
+
+      Umar was the second caliph. He led after Abu Bakr. Other Muslims understand who should have led differently, and older grades explain it.
+
+      The museum record says Umar set up registers and new army towns. It also says he set up judges and officials.
+  - type: text
+    text: |-
+      A caliph led the community after Prophet Muhammad. Abu Bakr was the first caliph. Umar came next.
+
+      A register helps a leader remember names and payments. It is one way to run a big community with care.
+
+      When you read about long ago, ask where each fact comes from. A card with a source is easier to trust.
+  - type: gloss
+    term: caliph
+  - type: gloss
+    term: record
+  - type: gloss
+    term: register
+  - type: figure
+    asset: ih-g04-u3-timeline
+  - type: more
+    title: Where this card comes from
+    text: These facts are restated from the Islam Museum's records about the four first caliphs.
+    source: w:ih04-caliphs
+  - type: example
+    title: A worked example
+    setup: 'Sami writes: Umar was the second caliph.'
+    moves:
+    - label: Ask
+      text: Is this in the record?
+    - label: Look
+      text: The record says he led after Abu Bakr.
+    - label: Keep
+      text: Yes, it can go on the card.
+- id: try
+  title: Sort Sami's lines
+  minutes: 3
+  blocks:
+  - type: sort
+    id: cardlines
+    evidence: guided
+    prompt: Which lines belong on the card?
+    categories:
+    - id: 'yes'
+      label: On the card
+    - id: 'no'
+      label: Not on the card
+    items:
+    - id: i1
+      text: Umar was the second caliph.
+      category: 'yes'
+      feedback: The record says this.
+    - id: i2
+      text: Umar set up registers.
+      category: 'yes'
+      feedback: The record says this.
+    - id: i3
+      text: Umar liked the colour green best.
+      category: 'no'
+      feedback: The card you read says nothing about colours.
+    - id: i4
+      text: Umar's daughter Hafsah was married to Prophet Muhammad.
+      category: 'yes'
+      feedback: The card says this.
+    hint: Point to the sentence on the card that says each line.
+- id: new
+  title: A new card
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Lina makes a card about a made-up club leader. Which line is a fact she can check?
+    options:
+    - id: minutes
+      text: The club notes show that he started a book list.
+      correct: true
+      feedback: Yes. The notes are written down and can be checked.
+    - id: feel
+      text: He was surely happy every single day.
+      feedback: Nobody can check this. It is a guess about feelings.
+    - id: best
+      text: He was the nicest leader anywhere.
+      feedback: This is an opinion. It cannot be checked in the notes.
+    unsure: Which line points to something written?
+    hint: Look for a line that says where you can look.
+    reason:
+      prompt: Why is that line a good fact?
+      options:
+      - id: written
+        text: It points to something written that others can read.
+        correct: true
+        feedback: Yes. Others can look and agree.
+      - id: kind
+        text: It sounds kind and friendly.
+        feedback: Kind words are nice, but they are not proof.
+      - id: short
+        text: It is short and easy to read.
+        feedback: Short lines can still be wrong.
+    retry:
+      prompt: Another one. Which line could go on a card about a made-up gardener?
+      options:
+      - id: log
+        text: The garden book says she planted beans.
+        correct: true
+        feedback: Yes. The garden book is a record.
+      - id: love
+        text: She must have loved beans most.
+        feedback: This guesses a feeling.
+      - id: tall
+        text: She was probably very tall.
+        feedback: The word probably shows a guess.
+recall:
+- id: ih-g04.u3.l9.r1
+  q: Who was Umar?
+  a: The second caliph. He led after Abu Bakr.
+- id: ih-g04.u3.l9.r2
+  q: Name one thing the record says Umar set up.
+  a: Registers, new army towns, or judges and officials.
+paper:
+  title: Make your own card
+  text: 'Draw a card on paper. Write three facts from this lesson about Umar. Under each fact, write: in the record. Draw no person.'

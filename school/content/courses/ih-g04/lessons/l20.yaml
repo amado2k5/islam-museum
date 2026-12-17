@@ -1,0 +1,156 @@
+id: ih-g04.u5.l20
+unit: ih-g04.u5
+number: 20
+slug: how-we-know-gathering
+title: Who tells us?
+question: How do we know this?
+outcome:
+  id: ih-g04.u5.o4
+  can: name the collection and the narrator of a report
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: collection
+  term: collection
+  plain: a book where many reports are kept together
+- id: narrator
+  term: narrator
+  plain: the person the report is told by
+- id: number
+  term: report number
+  plain: the number that helps you find one report in a collection
+sources:
+- h:bukhari-4986-g04
+- h:bukhari-4987-g04
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A friend says, "I heard the story of the pages." Another friend asks, "Who told it, and where is it kept?" The first friend is not sure how to answer yet.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which answer helps most to check a story?
+    options:
+    - id: book
+      text: It is in a named book, and a named person tells it.
+      correct: true
+      feedback: Yes. Then someone can look it up.
+    - id: heard
+      text: Lots of people have heard it.
+      feedback: Many people can repeat the same mistake.
+    - id: sure
+      text: The person telling it sounds very sure.
+      feedback: Sounding sure is not a place to check.
+    unsure: What could you look up?
+    hint: Think about a book and a name.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Abu Bakr asked him. He was to gather the Qur'an.
+    applies: Zayd took part, and he is the narrator.
+  - type: source
+    ref: h:bukhari-4987-g04
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells how Uthman had copies written.
+    applies: This report tells about the copies.
+  - type: gloss
+    term: collection
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: number
+  - type: text
+    text: We know about the gathering from reports. A report names who told it. A collection keeps it where people can find it. Both help you check what you hear. This is better than saying that someone once said it. In the report notes, the number helps you find the right one. The narrator tells you who passed it on. The collection tells you which book to open.
+  - type: figure
+    asset: ih-g04-u5-two-reports
+  - type: example
+    title: A worked example
+    setup: 'A card says: "Report 4987, al-Bukhari, narrated by Anas ibn Malik."'
+    moves:
+    - label: The collection
+      text: Sahih al-Bukhari is the book where it is kept.
+    - label: The narrator
+      text: Anas ibn Malik is the person who tells it.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Report 4986 tells of the gathering. Who is its narrator?
+    options:
+    - id: zayd
+      text: Zayd ibn Thabit.
+      correct: true
+      feedback: Yes. He is the narrator of 4986.
+    - id: anas
+      text: Anas ibn Malik.
+      feedback: He is the narrator of 4987, the report about copies.
+    - id: buk
+      text: Sahih al-Bukhari.
+      feedback: That is the collection, the book. It is not the narrator.
+    unsure: Which name is beside 4986?
+    hint: A narrator is a person, not a book.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which sentence names both a collection and a narrator?
+    options:
+    - id: full
+      text: Anas ibn Malik narrates report 4987 in Sahih al-Bukhari.
+      correct: true
+      feedback: Yes. It gives the person and the book.
+    - id: some
+      text: Someone said that copies were made long ago.
+      feedback: It names no person and no book.
+    - id: half
+      text: Sahih al-Bukhari has many reports.
+      feedback: It names a book, but no narrator.
+    unsure: Look for a person and a book.
+    hint: You need two things in one sentence.
+    reason:
+      prompt: Why is it useful to name both?
+      options:
+      - id: check
+        text: Others can find the report and see who tells it.
+        correct: true
+        feedback: Yes. That is how a claim can be checked.
+      - id: long
+        text: It makes a sentence sound longer and grander.
+        feedback: The aim is checking, not sounding grand.
+    retry:
+      prompt: Which note helps a reader check a claim?
+      options:
+      - id: note
+        text: '"Report 4986, al-Bukhari, narrated by Zayd ibn Thabit."'
+        correct: true
+        feedback: Yes. It gives the number, book and narrator.
+      - id: vague
+        text: '"An old book says it, I think."'
+        feedback: It gives no book, number or name.
+recall:
+- id: ih-g04.u5.l20.r1
+  q: What collection holds reports 4986 and 4987?
+  a: Sahih al-Bukhari.
+- id: ih-g04.u5.l20.r2
+  q: Who narrates the report about copies?
+  a: Anas ibn Malik.
+paper:
+  title: Make two source cards
+  text: On two small pieces of paper, write each report number, its narrator and what it is about.

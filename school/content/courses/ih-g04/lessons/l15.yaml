@@ -1,0 +1,186 @@
+id: ih-g04.u4.l15
+unit: ih-g04.u4
+number: 15
+slug: who-was-ali
+title: A card about Ali
+question: Who was Ali?
+outcome:
+  id: ih-g04.u4.o3
+  can: say three facts about Ali from a short card
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: cousin
+  term: cousin
+  plain: the child of your aunt or uncle
+- id: seat
+  term: seat
+  plain: the main place where a leader works
+sources:
+- w:ih04-caliphs
+- w:ih04-towns
+steps:
+- id: open
+  title: An empty card
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Maya has a blank card for a class display. On top she writes: Ali ibn Abi Talib.
+
+      She wants each line to be something she can check.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help Maya fill the card?
+    options:
+    - id: facts
+      text: Facts from a written record.
+      correct: true
+      feedback: Yes. Others can check a written record.
+    - id: face
+      text: A drawing of what she thinks he looked like.
+      feedback: This course draws no Companion. A face would be a guess.
+    - id: made
+      text: A story she makes up.
+      feedback: A made-up story is not a fact.
+    unsure: What can others check?
+    hint: A card should hold true things.
+- id: read
+  title: Read the card
+  minutes: 4
+  blocks:
+  - type: text
+    text: |-
+      Ali was the cousin of Prophet Muhammad. He was raised in Prophet Muhammad's house and was one of the first to accept Islam.
+
+      He married Fatimah, the daughter of Prophet Muhammad.
+
+      Ali was the fourth caliph. He led after Uthman. Other Muslims understand who should have led differently, and older grades explain it.
+
+      The town of Kufa was the seat of Ali's time as caliph.
+  - type: text
+    text: |-
+      Ali is called the fourth because three caliphs led before him: Abu Bakr, Umar and Uthman. The four led one after another.
+
+      A seat is the main place where a leader works. For Ali's time as caliph, that place was Kufa.
+
+      Maya now has facts she can check. She can say where each one came from.
+
+      She leaves out anything she only guesses.
+  - type: gloss
+    term: cousin
+  - type: gloss
+    term: seat
+  - type: figure
+    asset: ih-g04-u4-ali-card
+  - type: more
+    title: Where this card comes from
+    text: These facts are restated from the Islam Museum's records about Ali and about Kufa.
+    source: w:ih04-caliphs
+  - type: more
+    title: About the town
+    text: The Islam Museum's place record says Kufa was the seat of Ali's time as caliph.
+    source: w:ih04-towns
+  - type: example
+    title: A worked example
+    setup: 'Maya writes: Ali was the fourth caliph.'
+    moves:
+    - label: Ask
+      text: Is this on the card?
+    - label: Look
+      text: The card says he led after Uthman.
+    - label: Keep
+      text: Yes, it is a fact to keep.
+- id: try
+  title: Sort the lines
+  minutes: 3
+  blocks:
+  - type: sort
+    id: alisort
+    evidence: guided
+    prompt: Which lines belong on Maya's card?
+    categories:
+    - id: 'yes'
+      label: On the card
+    - id: 'no'
+      label: Not on the card
+    items:
+    - id: i1
+      text: Ali was the cousin of Prophet Muhammad.
+      category: 'yes'
+      feedback: The card says this.
+    - id: i2
+      text: Ali married Fatimah.
+      category: 'yes'
+      feedback: The card says this.
+    - id: i3
+      text: Ali was the second caliph.
+      category: 'no'
+      feedback: The card says he was the fourth.
+    - id: i4
+      text: Ali's favourite food was bread.
+      category: 'no'
+      feedback: The card says nothing about food.
+    hint: Find each line in the card you read.
+- id: new
+  title: Another card
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A card says a made-up helper was the fourth to look after the class plant. What can you say?
+    options:
+    - id: after
+      text: Three helpers looked after the plant before her.
+      correct: true
+      feedback: Yes. Fourth means three came before.
+    - id: first
+      text: She was the first helper.
+      feedback: Fourth is not first.
+    - id: same
+      text: All four helpers started together.
+      feedback: Fourth means they came one after another.
+    unsure: What does fourth mean?
+    hint: Count the places before fourth.
+    reason:
+      prompt: Why is that right?
+      options:
+      - id: order
+        text: Fourth means three others came before.
+        correct: true
+        feedback: Yes. That is what order means.
+      - id: four
+        text: Four is a nice number.
+        feedback: The number's look does not matter.
+      - id: plant
+        text: Plants like four people.
+        feedback: This has nothing to do with order.
+    retry:
+      prompt: Another one. Ali was the fourth caliph. Which line is right?
+      options:
+      - id: three
+        text: Three caliphs led before him.
+        correct: true
+        feedback: Yes. Abu Bakr, Umar and Uthman led before.
+      - id: alone
+        text: No one led before him.
+        feedback: Three led before him.
+      - id: two
+        text: Only one led before him.
+        feedback: Then he would be second.
+recall:
+- id: ih-g04.u4.l15.r1
+  q: Who was Ali?
+  a: Cousin of Prophet Muhammad, husband of Fatimah, and the fourth caliph.
+- id: ih-g04.u4.l15.r2
+  q: What town was the seat of Ali's time as caliph?
+  a: Kufa.
+paper:
+  title: Make an Ali card
+  text: Write three facts from this lesson on a card. Decorate the edge with shapes. Draw no person.

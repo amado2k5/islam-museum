@@ -1,0 +1,289 @@
+id: ih-g04.u6
+number: 6
+slug: unit-6
+title: Counting the years
+question: Why do Muslims count from the Hijrah?
+intro: In this unit you find where a count of years begins. You read a report about the choice. Then you read a line with two year labels.
+lessons:
+- ih-g04.u6.l21
+- ih-g04.u6.l22
+- ih-g04.u6.l23
+- ih-g04.u6.l24
+likely_error: Thinking that the count began at the birth of Prophet Muhammad.
+repair: The report says the count began from his arrival in Madinah.
+summary_points:
+- A count of years needs a chosen start.
+- The report says the Companions counted from the arrival of Prophet Muhammad in Madinah.
+- AH means after the Hijrah, and converted years are approximate.
+- A shared start makes numbers match, so events can be put in order.
+key_visual: ih-g04-u6-two-labels
+handout:
+  title: A line with a Hijri start
+  task: Draw a line. Mark 1 AH and write Hijrah under it. Add one dot for 11 AH and write Abu Bakr. Write about 632 beside it.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u6.inv
+  title: Make a timeline
+  minutes: 15
+  brief: Draw a timeline with a Hijri start and one event.
+  steps:
+  - id: order
+    title: Put events in order
+    minutes: 7
+    blocks:
+    - type: figure
+      asset: ih-g04-u6-two-labels
+    - type: order
+      id: line
+      evidence: guided
+      prompt: Use the line. Put these in order, earliest first.
+      items:
+      - id: hij
+        text: The Hijrah
+      - id: abu
+        text: Abu Bakr begins to lead
+      - id: umar
+        text: Umar begins to lead
+      - id: ali
+        text: Ali begins to lead
+      orders:
+      - - hij
+        - abu
+        - umar
+        - ali
+      why: The line gives 1 AH, then 11, 13 and 35.
+      hint: Smaller AH numbers come first.
+  - id: draw
+    title: Draw your line
+    minutes: 8
+    blocks:
+    - type: teachback
+      id: draw
+      prompt: Draw your timeline on paper. Then say where the count starts and why you chose your event.
+      model: My line starts at 1 AH, the Hijrah. The count began from the arrival in Madinah. My event is Abu Bakr beginning to lead in 11 AH, about 632.
+      criteria:
+      - It starts at 1 AH.
+      - It has one more event with an AH year.
+      - It says the converted year is about.
+  product: A timeline with a Hijri start and one event.
+  self_check:
+  - My line starts at the Hijrah.
+  - My event has an AH year.
+  - I wrote about before the other year.
+  paper: Use one long strip of paper. Put the start on the left and your event further right.
+checks:
+  a:
+    id: ih-g04.u6.ca
+    title: Check A
+    items:
+    - id: ih-g04.u6.ca.1
+      goal: ih-g04.u6.o2
+      kind: recall
+      rationale: Recall of the report, lesson 22.
+      type: choice
+      prompt: From what did the Companions start the count?
+      options:
+      - id: arr
+        text: The arrival of Prophet Muhammad in Madinah.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: birth
+        text: The birth of Prophet Muhammad.
+        feedback: The report names his arrival, not his birth.
+      - id: sent
+        text: The day he was sent.
+        feedback: The report says that day was not chosen.
+      unsure: Think of the report.
+      hint: It is linked to a journey.
+    - id: ih-g04.u6.ca.2
+      goal: ih-g04.u6.o3
+      kind: meaning
+      rationale: Meaning of AH, lesson 23.
+      type: choice
+      prompt: What does "11 AH" mean?
+      options:
+      - id: after
+        text: The year 11, counted after the Hijrah.
+        correct: true
+        feedback: Yes. AH means after the Hijrah.
+      - id: age
+        text: A person is 11 years old.
+        feedback: AH marks a year count, not an age.
+      - id: page
+        text: Page 11 of a book.
+        feedback: It is a year, not a page.
+      unsure: What is H short for?
+      hint: H is for Hijrah.
+    - id: ih-g04.u6.ca.3
+      goal: ih-g04.u6.o4
+      kind: source
+      rationale: Source use, lessons 22 and 24.
+      show: h:bukhari-3934
+      type: choice
+      prompt: Read the report shown. What does it not tell us?
+      options:
+      - id: why
+        text: Why the Companions chose that start.
+        correct: true
+        feedback: Yes. It names the start, but not a reason.
+      - id: start
+        text: Which start was chosen.
+        feedback: 'It does tell this: the arrival.'
+      - id: not
+        text: That the day he was sent was not chosen.
+        feedback: The report does say this.
+      unsure: Check each sentence against the report.
+      hint: Which answer is missing from it?
+    - id: ih-g04.u6.ca.4
+      goal: ih-g04.u6.o1
+      kind: apply
+      rationale: Applying the need for a start, lesson 21.
+      type: choice
+      prompt: A pretend team writes "year 4" but never says year 1 of what. What is missing?
+      options:
+      - id: start
+        text: A starting point.
+        correct: true
+        feedback: Yes. Year 4 counts from somewhere.
+      - id: name
+        text: A name for the year.
+        feedback: A name would not show where counting began.
+      - id: day
+        text: The day of the week.
+        feedback: That does not help to number years.
+      unsure: Year 4 counted from what?
+      hint: Every count begins somewhere.
+    - id: ih-g04.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error about birth.
+      type: choice
+      prompt: A pupil says, "Every calendar starts at a birth, so this one does too." What is the best reply?
+      options:
+      - id: check
+        text: Check the source. The report names the arrival in Madinah.
+        correct: true
+        feedback: Yes. A source settles what this count began from.
+      - id: agree
+        text: Agree, because it sounds likely.
+        feedback: Sounding likely is not the same as checked.
+      - id: none
+        text: Say that this count has no start.
+        feedback: It does have one, named in the report.
+      unsure: Where can you check?
+      hint: Think of the report about the calendar.
+  b:
+    id: ih-g04.u6.cb
+    title: Check B
+    items:
+    - id: ih-g04.u6.cb.1
+      goal: ih-g04.u6.o3
+      kind: recall
+      rationale: Recall of the label, lesson 23.
+      type: choice
+      prompt: What does AH stand for?
+      options:
+      - id: h
+        text: After the Hijrah.
+        correct: true
+        feedback: Yes. It counts from the Hijrah.
+      - id: ah
+        text: After the Harvest.
+        feedback: AH is about the Hijrah, not a harvest.
+      - id: at
+        text: At Home.
+        feedback: It is a label for years.
+      unsure: Which journey starts the count?
+      hint: H is for a journey.
+    - id: ih-g04.u6.cb.2
+      goal: ih-g04.u6.o1
+      kind: meaning
+      rationale: Meaning of starting point, lesson 21.
+      type: choice
+      prompt: What is a starting point of a calendar?
+      options:
+      - id: m
+        text: The moment years are counted from.
+        correct: true
+        feedback: Yes. That is the meaning.
+      - id: l
+        text: The last year on the list.
+        feedback: The start is where counting begins.
+      - id: n
+        text: The name of a month.
+        feedback: A month name is not where counting begins.
+      unsure: Where does counting begin?
+      hint: Think of year 1.
+    - id: ih-g04.u6.cb.3
+      goal: ih-g04.u6.o2
+      kind: source
+      rationale: Source use, lesson 22.
+      show: h:bukhari-3934
+      type: choice
+      prompt: Read the report shown. Which sentence matches it?
+      options:
+      - id: a
+        text: The count began from the arrival in Madinah, not from the day he was sent.
+        correct: true
+        feedback: Yes. The report says both.
+      - id: b
+        text: The count began from the day he was sent.
+        feedback: The report says the opposite.
+      - id: c
+        text: The count began from his passing away.
+        feedback: The report says that was not chosen.
+      unsure: Keep to the report.
+      hint: Which start does it name?
+    - id: ih-g04.u6.cb.4
+      goal: ih-g04.u6.o4
+      kind: apply
+      rationale: Applying two linked reasons, lesson 24.
+      type: sort
+      prompt: A pretend club picks one start. Sort each sentence.
+      categories:
+      - id: good
+        label: A reason it helps
+      - id: 'no'
+        label: Not a reason
+      items:
+      - id: a
+        text: Everyone's year numbers match.
+        category: good
+        feedback: This is the first reason.
+      - id: b
+        text: We can tell which event came first.
+        category: good
+        feedback: This is the linked second reason.
+      - id: c
+        text: The club gets a bigger room.
+        category: 'no'
+        feedback: A start does not change rooms.
+      - id: d
+        text: The years get shorter.
+        category: 'no'
+        feedback: A start does not change time.
+      hint: Ask what one shared start can change.
+    - id: ih-g04.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error in a new setting.
+      type: choice
+      prompt: A card says, "Our count begins at the founder's birth." The club's rule book says it began at its first meeting. What do you do?
+      options:
+      - id: book
+        text: Trust the rule book, and fix the card.
+        correct: true
+        feedback: Yes. The record tells where the count began.
+      - id: card
+        text: Trust the card, because births are important.
+        feedback: Importance does not tell where a count began. Check the record.
+      - id: both
+        text: Keep two starts for one count.
+        feedback: One count needs one start.
+      unsure: Which one records the choice?
+      hint: Look for where the choice was written.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

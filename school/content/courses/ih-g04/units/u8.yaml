@@ -1,0 +1,320 @@
+id: ih-g04.u8
+number: 8
+slug: unit-8
+title: Comparing decisions
+question: How are two community decisions alike and different?
+intro: In this unit you set two decisions side by side. You ask who, why and what. Then you find what is shared and what differs.
+lessons:
+- ih-g04.u8.l29
+- ih-g04.u8.l30
+- ih-g04.u8.l31
+- ih-g04.u8.l32
+likely_error: Both decisions solved the same problem.
+repair: One kept a text safe. One helped people count time.
+summary_points:
+- One decision gathered the Qur'an into pages.
+- One decision chose where to start counting the years.
+- Companions took part in both.
+- The two decisions did different jobs.
+key_visual: ih-g04-u8-table
+handout:
+  title: Side by side
+  task: Draw two columns. Write who, why and what for each decision. Circle one shared thing. Underline one difference.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u8.inv
+  title: Write a short comparison
+  minutes: 15
+  brief: 'Write a short paragraph on paper. Compare the two decisions: gathering the Qur''an and starting the count of years.'
+  steps:
+  - id: gather
+    title: Gather the facts
+    minutes: 5
+    blocks:
+    - type: source
+      ref: h:bukhari-4986-g04
+      teach_heading: What it says
+      teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+      applies: Use this for the first decision.
+    - type: source
+      ref: h:bukhari-3934
+      teach_heading: What it says
+      teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
+      applies: Use this for the second decision.
+    - type: sort
+      id: facts
+      evidence: guided
+      prompt: Which report does each fact come from?
+      categories:
+      - id: a
+        label: Report 4986
+      - id: b
+        label: Report 3934
+      items:
+      - id: i1
+        text: Zayd was asked to gather the Qur'an.
+        category: a
+        feedback: Report 4986 tells this.
+      - id: i2
+        text: The count starts from the arrival in Madinah.
+        category: b
+        feedback: Report 3934 tells this.
+      - id: i3
+        text: Umar was worried that parts might be lost.
+        category: a
+        feedback: Report 4986 tells this.
+      hint: Ask if it is about pages or years.
+  - id: write
+    title: Write three sentences
+    minutes: 10
+    blocks:
+    - type: text
+      text: Write one sentence that says what both share. Write one that says how they differ. Write one that says why it matters to check.
+    - type: choice
+      id: best
+      evidence: independent
+      prompt: Which sentence belongs in a fair comparison?
+      options:
+      - id: f
+        text: Companions made both, but one kept a text safe and one helped count years.
+        correct: true
+        feedback: Yes. It tells what is shared and what differs.
+      - id: s
+        text: Both solved the same problem.
+        feedback: One dealt with a text and one with years.
+      - id: o
+        text: The count of years gathered the pages.
+        feedback: These were two separate decisions.
+      unsure: Check each part against the reports.
+      hint: A fair sentence matches both reports.
+      retry:
+        prompt: 'Two pretend friends chose: one a poster colour, one a meeting day. Which sentence is fair?'
+        options:
+        - id: y
+          text: Each made a choice, but about different things.
+          correct: true
+          feedback: Yes. It matches the story.
+        - id: n
+          text: Both chose a colour.
+          feedback: One chose a day.
+        - id: m
+          text: Only one made a choice.
+          feedback: Each friend chose something.
+  product: A three-sentence comparison paragraph.
+  self_check:
+  - I said one thing the two decisions share.
+  - I said one way they differ.
+  - I did not add a reason that no report gives.
+  paper: Use one sheet. Write the two names at the top. Write your three sentences below.
+checks:
+  a:
+    id: ih-g04.u8.ca
+    title: Check A
+    items:
+    - id: ih-g04.u8.ca.1
+      goal: ih-g04.u8.o1
+      kind: recall
+      rationale: Recall of the table, lesson 29.
+      type: choice
+      prompt: In report 4986, who asked Zayd to gather the Qur'an?
+      options:
+      - id: a
+        text: Abu Bakr
+        correct: true
+        feedback: Yes.
+      - id: u
+        text: Umar
+        feedback: Umar was worried. Another man asked Zayd.
+      - id: h
+        text: Hafsah
+        feedback: The report does not say she asked.
+      unsure: Think of who led then.
+      hint: He is not the one who worried.
+    - id: ih-g04.u8.ca.2
+      goal: ih-g04.u8.o2
+      kind: meaning
+      rationale: Meaning of in common, lesson 30.
+      type: choice
+      prompt: What does it mean if two decisions have something in common?
+      options:
+      - id: b
+        text: Both have that thing
+        correct: true
+        feedback: Yes.
+      - id: o
+        text: One has it and the other does not
+        feedback: That would be a difference.
+      - id: n
+        text: Neither has it
+        feedback: Something must be there to be shared.
+      unsure: Think of shared things.
+      hint: It is about both.
+    - id: ih-g04.u8.ca.3
+      goal: ih-g04.u8.o3
+      kind: source
+      rationale: Reading report 3934, lesson 31.
+      show: h:bukhari-3934
+      type: choice
+      prompt: This report is about counting years. How is that different from keeping a text safe?
+      options:
+      - id: s
+        text: It sets where the count begins
+        correct: true
+        feedback: Yes. It is about counting time.
+      - id: p
+        text: It gathers pages
+        feedback: The report shown is not about pages.
+      - id: c
+        text: It sends copies to other places
+        feedback: The report says nothing about copies.
+      unsure: Look for what the report starts.
+      hint: Read the words about the calendar.
+    - id: ih-g04.u8.ca.4
+      goal: ih-g04.u8.o4
+      kind: apply
+      rationale: Comparing club choices, lesson 32.
+      type: choice
+      prompt: A pretend club picked a song. Then it picked a day. Everyone voted both times. Which comparison is fair?
+      options:
+      - id: f
+        text: Everyone voted both times, but the things chosen differed.
+        correct: true
+        feedback: Yes.
+      - id: s
+        text: Both times they picked a song.
+        feedback: The second choice was a day.
+      - id: o
+        text: One person picked both.
+        feedback: Everyone voted.
+      unsure: Check each choice in turn.
+      hint: Look for one same thing and one different thing.
+    - id: ih-g04.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: both solved the same problem.'
+      type: sort
+      prompt: A pretend school made two choices. Sort each sentence.
+      categories:
+      - id: same
+        label: Shared
+      - id: diff
+        label: Different
+      items:
+      - id: i1
+        text: Each was chosen by the pupils.
+        category: same
+        feedback: Pupils chose both.
+      - id: i2
+        text: One was to save paper.
+        category: diff
+        feedback: Only one aimed at paper.
+      - id: i3
+        text: One was to welcome new pupils.
+        category: diff
+        feedback: Only one aimed at welcome.
+      hint: Ask whether each sentence is true of both choices.
+  b:
+    id: ih-g04.u8.cb
+    title: Check B
+    items:
+    - id: ih-g04.u8.cb.1
+      goal: ih-g04.u8.o1
+      kind: recall
+      rationale: Recall of report 3934, lesson 29.
+      type: choice
+      prompt: From what did the Companions start counting the years?
+      options:
+      - id: m
+        text: Prophet Muhammad's arrival in Madinah
+        correct: true
+        feedback: Yes.
+      - id: s
+        text: When Prophet Muhammad was sent
+        feedback: The report says they did not.
+      - id: d
+        text: When Prophet Muhammad passed away
+        feedback: The report says they did not.
+      unsure: Think of the report about the calendar.
+      hint: It is an arrival.
+    - id: ih-g04.u8.cb.2
+      goal: ih-g04.u8.o3
+      kind: meaning
+      rationale: Meaning of difference, lesson 31.
+      type: choice
+      prompt: What is a difference between two choices?
+      options:
+      - id: n
+        text: A way they are not the same
+        correct: true
+        feedback: Yes.
+      - id: s
+        text: A thing that both of them have
+        feedback: That is in common.
+      - id: l
+        text: The longer of the two
+        feedback: Length is not what difference means.
+      unsure: Think of same and not same.
+      hint: It is the opposite of shared.
+    - id: ih-g04.u8.cb.3
+      goal: ih-g04.u8.o2
+      kind: source
+      rationale: Finding a shared feature, lesson 30.
+      show: h:bukhari-4986-g04
+      type: choice
+      prompt: The report shown is about the Qur'an. Which idea also fits the calendar decision?
+      options:
+      - id: c
+        text: Companions took part
+        correct: true
+        feedback: Yes. Companions chose the start of the calendar too.
+      - id: z
+        text: Zayd was asked to write
+        feedback: The calendar report does not say this.
+      - id: w
+        text: Pages were kept
+        feedback: The calendar report is not about pages.
+      unsure: Test each idea on the calendar.
+      hint: Think of who made each choice.
+    - id: ih-g04.u8.cb.4
+      goal: ih-g04.u8.o4
+      kind: apply
+      rationale: Comparing two pretend choices, lesson 32.
+      type: choice
+      prompt: A pretend pupil asks, "Why?" about two choices. What should the answer give?
+      options:
+      - id: r
+        text: What led to each choice
+        correct: true
+        feedback: Yes.
+      - id: w
+        text: Only the names of the choosers
+        feedback: That answers who.
+      - id: t
+        text: Only the things chosen
+        feedback: That answers what.
+      unsure: Think about the question why.
+      hint: It asks for a reason.
+    - id: ih-g04.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Likely error: both solved the same problem.'
+      type: choice
+      prompt: A pretend class chose to label shelves and chose a quiet time. Lee says both solved one problem. What should you check?
+      options:
+      - id: p
+        text: What each choice was for
+        correct: true
+        feedback: Yes. The aims may differ.
+      - id: d
+        text: Which was chosen on a sunnier day
+        feedback: The weather tells nothing about the aim.
+      - id: n
+        text: Which has the longer name
+        feedback: A name's length tells nothing.
+      unsure: Think about why each was chosen.
+      hint: Ask what problem each one met.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

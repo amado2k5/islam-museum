@@ -1,0 +1,97 @@
+id: ih-g04.exhibition
+title: Two decisions on one sheet
+minutes: 30
+intro: This is the last piece of the course. You compare two community decisions on one sheet. Nobody collects your work.
+steps:
+- title: Choose two decisions
+  text: Choose the gathering of the Qur'an and the start of the years. About 5 minutes.
+- title: Fill a table
+  text: Write who, why and what for each. About 15 minutes.
+- title: Say one thing alike
+  text: Write one thing they share and one difference. About 5 minutes.
+- title: Check and keep
+  text: Compare with the two models. Change one sentence that says too much. Keep your sheet. About 5 minutes.
+cards:
+  sources:
+  - id: src-consult
+    label: Deciding together
+    ref: q:42:38
+    prompt: What does this verse say believers do with their affairs?
+  - id: src-plan
+    label: Six to choose
+    ref: h:bukhari-3700-g04
+    prompt: Whom did Umar name to choose?
+  - id: src-book
+    label: One book
+    ref: h:bukhari-4986-g04
+    prompt: Why did they gather the Qur'an?
+  - id: src-copies
+    label: Copies
+    ref: h:bukhari-4987-g04
+    prompt: Why were copies sent?
+  - id: src-year
+    label: A start for years
+    ref: h:bukhari-3934
+    prompt: Which day did the Companions choose to count from?
+  places:
+  - id: pl-madinah
+    label: Madinah
+    prompt: A town where the community lived.
+    caution: The dot shows only a place.
+  - id: pl-kufa
+    label: Kufa
+    prompt: A town by a river.
+    caution: The map is not to scale.
+  - id: pl-basra
+    label: Basra
+    prompt: A town in the south of Iraq.
+    caution: The map shows no borders.
+  cases:
+  - id: case-club
+    label: Choosing a club leader
+    prompt: A pretend club has to choose who leads.
+  - id: case-trip
+    label: Picking a day
+    prompt: A pretend class must choose a day to plant seeds.
+  - id: case-rules
+    label: New rules
+    prompt: A pretend team wants new rules for a game.
+  - id: case-book
+    label: A shared list
+    prompt: A family keeps recipes on many loose pages.
+example:
+  theme: Deciding together
+  source: Qur'an 42:38 says believers manage their affairs by consulting.
+  place: A town where people meet.
+  case: A club asks everyone before choosing.
+  link: Who should be heard before we decide?
+models:
+- level: clear
+  label: 'Gathering the Qur''an: Abu Bakr asked Zayd, so that it would not be lost. Counting years: the Companions chose the arrival in Madinah, so people could count the same way.'
+  comment: Clear. Who and why are there for both.
+- level: strong
+  label: Both solved a shared problem after people asked each other. One kept words safe. One helped people count time. I know this from reports in Sahih al-Bukhari. I do not know what each person said.
+  comment: Strong. It names the likeness, the difference and what the sources do not say.
+rubric:
+- criterion: Who and why
+  look: One decision has no reason.
+  clear: Both have who and why.
+  strong: I name the source for each.
+- criterion: Alike
+  look: I say they are the same.
+  clear: I name one likeness.
+  strong: I give a reason for it.
+- criterion: Different
+  look: I name no difference.
+  clear: I name one difference.
+  strong: I say why it matters.
+- criterion: Care
+  look: I guessed what people felt.
+  clear: I kept to the sources.
+  strong: I say what we do not know.
+paper: 'Draw a table with two columns and three rows: who, why, what.'
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

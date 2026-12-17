@@ -1,0 +1,165 @@
+id: ih-g04.u8.l32
+unit: ih-g04.u8
+number: 32
+slug: compare-club-choices
+title: Compare two club choices
+question: Can I compare two decisions of my own?
+outcome:
+  id: ih-g04.u8.o4
+  can: compare two choices of a pretend club by who, why and what
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: counsel
+  term: counsel
+  plain: talking together before deciding
+sources:
+- q:42:38
+steps:
+- id: open
+  title: A pretend club
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend nature club made two choices. You will set them side by side, as you might with any two choices.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What will help you compare them fairly?
+    options:
+    - id: same
+      text: Ask the same questions about each choice
+      correct: true
+      feedback: Yes. Then you can match the answers.
+    - id: one
+      text: Ask many questions about only one choice
+      feedback: The other choice would be left out.
+    - id: vote
+      text: Pick the winner before reading them
+      feedback: Deciding first stops you looking with care.
+    unsure: What would make the two answers easy to set side by side?
+    hint: Think about treating both choices in one way.
+- id: read
+  title: Read and look
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:42:38
+    teach_heading: What it says
+    teach: This verse speaks of people who answer their Lord and pray. Their affairs are a matter of counsel. They also give from what they have.
+    applies: 'We use one idea here: people talk together about shared matters. The verse does not speak of clubs.'
+  - type: gloss
+    term: counsel
+  - type: text
+    text: A fair comparison treats both choices the same way. Ask who, then why, then what. Write only what the story says. If it gives no reason, say that it gives none. Then check each line with the story again.
+  - type: story
+    text: First, the club talked and chose Sunday to water the beans, because the soil was dry. Second, Nadia alone chose a blue cover for the club book. She had blue paper.
+  - type: figure
+    asset: ih-g04-u8-steps
+    caption: Three questions, then look for same and different.
+  - type: example
+    title: Ask who
+    setup: Kareem compares who chose.
+    moves:
+    - label: Beans
+      text: The whole club chose after talking.
+    - label: Cover
+      text: Nadia chose alone.
+    - label: So
+      text: The choosers are different.
+- id: try
+  title: Sort the answers
+  minutes: 3
+  blocks:
+  - type: sort
+    id: wwq
+    evidence: guided
+    prompt: Which question does each answer go with?
+    categories:
+    - id: who
+      label: Who?
+    - id: why
+      label: Why?
+    - id: what
+      label: What?
+    items:
+    - id: i1
+      text: The whole club
+      category: who
+      feedback: This names the ones who chose.
+    - id: i2
+      text: The soil was dry
+      category: why
+      feedback: This gives a reason.
+    - id: i3
+      text: Water the beans on Sunday
+      category: what
+      feedback: This is the choice.
+    - id: i4
+      text: Nadia had blue paper
+      category: why
+      feedback: This says what led to the blue cover.
+    hint: Match each answer to a question word.
+- id: new
+  title: Your comparison
+  minutes: 2
+  blocks:
+  - type: story
+    text: The same club made two more choices. All talked and chose a path to walk, to see birds. All talked and chose a box for seeds, to keep them dry.
+  - type: choice
+    id: mine
+    evidence: independent
+    prompt: Which is a fair comparison of these two choices?
+    options:
+    - id: both
+      text: All talked both times, but the reasons were different.
+      correct: true
+      feedback: Yes. It gives something shared and something different.
+    - id: reason
+      text: Both were made to keep the seeds dry.
+      feedback: Only the box was about dry seeds.
+    - id: alone
+      text: One was talked over and one was not.
+      feedback: The story says all talked both times.
+    unsure: Check who chose, then why, for each one.
+    hint: Read the story once for each question.
+    reason:
+      prompt: Why is it fair?
+      options:
+      - id: facts
+        text: Each part matches what the story says about both choices.
+        correct: true
+        feedback: Yes. A fair comparison sticks to what is known.
+      - id: like
+        text: It praises the club.
+        feedback: Praise is not a comparison.
+      - id: short
+        text: It is easy to say quickly.
+        feedback: Speed does not show that it is right.
+    retry:
+      prompt: Two pupils each chose a book. Ana chose hers for the pictures. Tom chose his for the maps. Which comparison is fair?
+      options:
+      - id: f
+        text: Each chose a book, but for different reasons.
+        correct: true
+        feedback: Yes. It keeps to the story.
+      - id: s
+        text: Each chose a book because of its maps.
+        feedback: Only Tom chose for maps.
+      - id: o
+        text: Only Ana chose a book.
+        feedback: Both pupils chose one.
+recall:
+- id: ih-g04.u8.l32.r1
+  q: Which three questions can you ask about a choice?
+  a: Who chose, why, and what was done.
+- id: ih-g04.u8.l32.r2
+  q: What does the verse in this lesson say about people's affairs?
+  a: That they are a matter of counsel.
+paper:
+  title: Compare two pretend choices
+  text: Make up two choices for a pretend club. Draw a table with who, why and what. Circle one thing that is the same. Underline one that differs.

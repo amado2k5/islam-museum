@@ -1,0 +1,288 @@
+id: ih-g04.u1
+number: 1
+slug: unit-1
+title: After Prophet Muhammad
+question: Who led the community after Prophet Muhammad?
+intro: This unit meets the first caliphs. It reads one calm report about Abu Bakr. It also asks how we know things
+  about long ago. Other Muslims understand who should have led differently, and older grades explain it.
+lessons:
+- ih-g04.u1.l1
+- ih-g04.u1.l2
+- ih-g04.u1.l3
+- ih-g04.u1.l4
+likely_error: Thinking that all Muslims understand the choice of a leader the same way.
+repair: This course tells the Sunni account. Other Muslims understand who should have led differently, and older
+  grades explain it.
+summary_points:
+- A caliph led the Muslim community after Prophet Muhammad.
+- Abu Bakr was chosen first, then came Umar, Uthman and Ali.
+- Abu Bakr asked for help when right and correction when wrong.
+- A record, a report and a guess are different.
+key_visual: ih-g04-u1-four-leaders
+handout:
+  title: My leaders strip
+  task: Draw a line. Mark four dots. Write Abu Bakr, Umar, Uthman and Ali in order. Add about before each year.
+    Draw no people.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u1.inv
+  title: The four caliphs strip
+  minutes: 12
+  brief: Make an event strip for the four first caliphs. Keep them in order and mark the years as about.
+  steps:
+  - id: look
+    title: Read the clues
+    minutes: 4
+    blocks:
+    - type: text
+      text: The strip has four dots. Abu Bakr was about 632. Umar was about 634. Uthman was about 644. Ali was about
+        656. The years are changed from the Muslim calendar, so they are approximate.
+    - type: figure
+      asset: ih-g04-u1-four-leaders
+  - id: order
+    title: Put them in order
+    minutes: 4
+    blocks:
+    - type: order
+      id: strip
+      evidence: guided
+      prompt: Put the four caliphs in order.
+      items:
+      - id: ali
+        text: Ali
+      - id: uthman
+        text: Uthman
+      - id: abu
+        text: Abu Bakr
+      - id: umar
+        text: Umar
+      orders:
+      - - abu
+        - umar
+        - uthman
+        - ali
+      why: The line shows about 632, 634, 644 and 656.
+      hint: Start with the smallest year.
+  - id: draw
+    title: Draw your strip
+    minutes: 4
+    blocks:
+    - type: selfcheck
+      id: mine
+      prompt: Draw your strip, then check it.
+      criteria:
+      - Four names are in order.
+      - Each year says about.
+      - No person is drawn.
+  product: A drawn strip with four names and years marked as about.
+  self_check:
+  - The names are in order.
+  - The years say about.
+  - The caliphs are shown one after another.
+  paper: Fold a long strip of paper into four parts. Write one name and year in each.
+checks:
+  a:
+    id: ih-g04.u1.ca
+    title: Check A
+    items:
+    - id: ih-g04.u1.ca.1
+      goal: ih-g04.u1.o1
+      kind: recall
+      rationale: Recall of the word caliph.
+      type: choice
+      prompt: Which word means a leader of the Muslim community after Prophet Muhammad?
+      options:
+      - id: c
+        text: Caliph.
+        feedback: Yes. A caliph led the community.
+        correct: true
+      - id: p
+        text: Prophet.
+        feedback: A caliph was not a new prophet.
+      - id: n
+        text: Narrator.
+        feedback: A narrator is the person who tells a report.
+      unsure: Remember the first lesson word.
+      hint: Which word is a role of leading?
+    - id: ih-g04.u1.ca.2
+      goal: ih-g04.u1.o2
+      kind: meaning
+      rationale: Meaning of the calm response.
+      type: choice
+      prompt: In the report, how did Abu Bakr speak to the upset people?
+      options:
+      - id: calm
+        text: Calmly.
+        feedback: Yes. He spoke calmly.
+        correct: true
+      - id: sharp
+        text: Sharply, to make them stop.
+        feedback: The report says he spoke calmly.
+      - id: not
+        text: He did not speak at all.
+        feedback: He did speak and reminded them about Allah.
+      unsure: Think of the hard day.
+      hint: What kind of voice helps people think?
+    - id: ih-g04.u1.ca.3
+      goal: ih-g04.u1.o4
+      kind: source
+      rationale: Reading a report and keeping to it.
+      show: h:bukhari-3668-g04
+      type: choice
+      prompt: Read the report. What did Abu Bakr remind people of?
+      options:
+      - id: live
+        text: That Allah is ever living.
+        feedback: Yes. That is in the report.
+        correct: true
+      - id: town
+        text: That they should build a town.
+        feedback: The report does not say that.
+      - id: book
+        text: That they must copy a book.
+        feedback: The report does not say that.
+      unsure: Look at the report again.
+      hint: Find what he said about Allah.
+    - id: ih-g04.u1.ca.4
+      goal: ih-g04.u1.o3
+      kind: apply
+      rationale: Applying the request for help and correction.
+      type: choice
+      prompt: A pretend club leader hears, "You forgot the water." What helps?
+      options:
+      - id: fix
+        text: Thank the speaker and fix the mistake.
+        feedback: Yes. A leader listens to warnings.
+        correct: true
+      - id: ignore
+        text: Ignore it, because leaders are never wrong.
+        feedback: Abu Bakr asked to be set straight.
+      - id: cross
+        text: Get cross at the speaker.
+        feedback: Cross words stop people helping.
+      unsure: What did Abu Bakr ask of people?
+      hint: Think about set straight.
+    - id: ih-g04.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Telling a guess from a sourced statement.
+      type: choice
+      prompt: '"Maybe the meeting was in a big garden." What is this sentence?'
+      options:
+      - id: guess
+        text: A guess.
+        feedback: Yes. Maybe shows it is not checked.
+        correct: true
+      - id: report
+        text: A report.
+        feedback: No narrator or collection is named.
+      - id: record
+        text: A museum record.
+        feedback: It is not a written museum entry.
+      unsure: Look for a clue word.
+      hint: Does it name a source?
+  b:
+    id: ih-g04.u1.cb
+    title: Check B
+    items:
+    - id: ih-g04.u1.cb.1
+      goal: ih-g04.u1.o1
+      kind: recall
+      rationale: Recall of the order.
+      type: choice
+      prompt: Who was the first caliph?
+      options:
+      - id: abu
+        text: Abu Bakr.
+        feedback: Yes. He was first.
+        correct: true
+      - id: umar
+        text: Umar.
+        feedback: Umar came after Abu Bakr.
+      - id: ali
+        text: Ali.
+        feedback: Ali was the fourth.
+      unsure: Look back at the time line idea.
+      hint: Which name is first?
+    - id: ih-g04.u1.cb.2
+      goal: ih-g04.u1.o3
+      kind: meaning
+      rationale: Meaning of correction.
+      type: choice
+      prompt: What does it mean to set someone straight?
+      options:
+      - id: fix
+        text: To help them see and fix a mistake.
+        feedback: Yes. It helps them.
+        correct: true
+      - id: line
+        text: To make them stand in a line.
+        feedback: Here it is about mistakes.
+      - id: agree
+        text: To agree with everything they do.
+        feedback: Agreeing cannot fix a mistake.
+      unsure: Think of the two-path card.
+      hint: It is used when something goes wrong.
+    - id: ih-g04.u1.cb.3
+      goal: ih-g04.u1.o2
+      kind: source
+      rationale: Order of events from the report.
+      show: h:bukhari-3668-g04
+      type: choice
+      prompt: Read the report. Which step comes before the choosing of a leader?
+      options:
+      - id: talk
+        text: People gathered to talk about a leader.
+        feedback: Yes. The report says they gathered.
+        correct: true
+      - id: after
+        text: The new leader chose a helper.
+        feedback: The report does not say that.
+      - id: none
+        text: Nobody ever spoke about a leader.
+        feedback: The report says people gathered to talk.
+      unsure: Read it step by step.
+      hint: Who came together?
+    - id: ih-g04.u1.cb.4
+      goal: ih-g04.u1.o4
+      kind: apply
+      rationale: Telling a report apart.
+      type: choice
+      prompt: Which sentence about the past is a report?
+      options:
+      - id: n
+        text: A named narrator tells it, in a collection.
+        feedback: Yes. That is a report.
+        correct: true
+      - id: g
+        text: Someone thinks it might be so.
+        feedback: That is a guess.
+      - id: s
+        text: Many people like the story.
+        feedback: Liking a story does not make it a report.
+      unsure: Think about who told it.
+      hint: Look for a name and a place to check.
+    - id: ih-g04.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of the leader role.
+      type: choice
+      prompt: A pretend team has a new captain. What is the captain's job?
+      options:
+      - id: all
+        text: Look after the whole team.
+        feedback: Yes. A leader serves the group.
+        correct: true
+      - id: self
+        text: Keep every turn for the captain.
+        feedback: A leader thinks of everyone.
+      - id: silent
+        text: Stop the team from sharing ideas.
+        feedback: A leader needs to hear ideas.
+      unsure: Who is the leader for?
+      hint: Think of the garden club.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

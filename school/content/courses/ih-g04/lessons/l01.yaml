@@ -1,0 +1,109 @@
+id: ih-g04.u1.l1
+unit: ih-g04.u1
+number: 1
+slug: what-is-a-caliph
+title: A leader after Prophet Muhammad
+question: What is a caliph?
+outcome:
+  id: ih-g04.u1.o1
+  can: say what a caliph is and choose jobs a community leader has to do
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: community, term: community, plain: "people who belong together and share their life" }
+  - { id: caliph, term: caliph, plain: "a leader of the Muslim community after Prophet Muhammad" }
+sources: ["w:ih04-caliphs"]
+steps:
+  - id: open
+    title: A club needs a leader
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Here is a pretend story. A garden club has many members. Their leader moves to another town. The plants still need water. Members have different ideas about what to do next.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the club most need from a new leader?
+        options:
+          - { id: care, text: "To look after the club and help it work together.", correct: true, feedback: "Yes. A leader serves the whole group and helps it carry on." }
+          - { id: best, text: "To take the best jobs and the best tools first.", feedback: "That helps one person only. A leader has the whole group to think about." }
+          - { id: quiet, text: "To stop anyone from sharing a different idea.", feedback: "Other ideas can be useful. A leader needs to hear them." }
+        unsure: "Think about the plants and the members. Who needs help?"
+        hint: "Ask who a leader is there for."
+  - id: read
+    title: Who led next?
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "w:ih04-caliphs"
+        teach: |
+          Muslims formed a community around Prophet Muhammad. After he passed away, the community needed a leader. Abu Bakr became that leader. He is called the first caliph. Then came Umar, Uthman and Ali, one after another.
+      - type: gloss
+        term: community
+      - type: gloss
+        term: caliph
+      - type: text
+        text: |
+          This course tells the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
+
+          A caliph was not a new prophet. He was a leader who looked after the community. The years on the line are changed from the Muslim calendar, so they are about right.
+      - type: figure
+        asset: ih-g04-u1-four-leaders
+      - type: text
+        text: |
+          A leader has many jobs. A leader looks after people, listens to them and helps them decide. A leader also tries to fix problems that hurt everyone. The first caliphs led a growing community. Leading is a job of service, not a prize.
+  - id: think
+    title: Think like a leader
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "In a pretend village, the shared well has a broken bucket."
+        moves:
+          - { label: Notice, text: "The whole village needs water, so this matters to everyone." }
+          - { label: Ask, text: "The leader asks people who know how to fix buckets." }
+          - { label: Act, text: "The leader makes sure the bucket is mended for all." }
+      - type: choice
+        id: job
+        evidence: guided
+        prompt: A pretend village path is blocked. What is the leader's job?
+        options:
+          - { id: help, text: "Get people to help clear the path for everyone.", correct: true, feedback: "Yes. The path belongs to all, so the leader helps all." }
+          - { id: own, text: "Clear only the piece near the leader's own door.", feedback: "Others still cannot pass. A leader thinks of the whole community." }
+          - { id: wait, text: "Say nothing until somebody else notices the problem.", feedback: "People may stay stuck. A leader pays attention to needs." }
+        reason:
+          prompt: Why is that the leader's job?
+          options:
+            - { id: all, text: "A leader looks after the whole community.", correct: true, feedback: "Yes. That is what the role is for." }
+            - { id: praise, text: "A leader wants to be praised for hard work.", feedback: "Praise is not the point. The people's need is the point." }
+        unsure: "Who uses the path? Think about all of them."
+        hint: "Look back at the three moves in the example."
+  - id: try
+    title: Your turn
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: Which sentence about a caliph is right?
+        options:
+          - { id: lead, text: "A caliph led the Muslim community after Prophet Muhammad.", correct: true, feedback: "Yes. That is what the word means here." }
+          - { id: prophet, text: "A caliph was a new prophet who came next.", feedback: "A caliph was a leader, not a new prophet." }
+          - { id: same, text: "A caliph was one of four leaders ruling together.", feedback: "The four led one after another, not together." }
+        unsure: "Look at the glossary word and the time line."
+        hint: "What is the job, and when did it happen?"
+        retry:
+          prompt: "Another one. Which list shows the first four caliphs in order?"
+          options:
+            - { id: right, text: "Abu Bakr, Umar, Uthman, Ali.", correct: true, feedback: "Yes. That is the order on the line." }
+            - { id: two, text: "Umar, Abu Bakr, Uthman, Ali.", feedback: "Abu Bakr was first. Check dot number one." }
+            - { id: three, text: "Abu Bakr, Ali, Umar, Uthman.", feedback: "Ali is the fourth dot on the line." }
+recall:
+  - { id: ih-g04.u1.l1.r1, q: "What is a caliph?", a: "A leader of the Muslim community after Prophet Muhammad. A caliph was not a new prophet." }
+  - { id: ih-g04.u1.l1.r2, q: "Who were the first four caliphs, in order?", a: "Abu Bakr, then Umar, then Uthman, then Ali." }
+paper:
+  title: My leader's card
+  text: |
+    Draw a card with three boxes: Notice, Ask, Act. Choose a pretend club. Write or draw one thing its leader does in each box. Do not draw a person.

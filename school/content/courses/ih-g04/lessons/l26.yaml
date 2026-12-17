@@ -1,0 +1,174 @@
+id: ih-g04.u7.l26
+unit: ih-g04.u7
+number: 26
+slug: where-is-kufa
+title: Two towns side by side
+question: Where is Kufa?
+outcome:
+  id: ih-g04.u7.o2
+  can: compare where Kufa and Basra are on a drawn map
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: compare
+  term: compare
+  plain: to look for what is the same and what is different
+- id: bank
+  term: bank
+  plain: the land along the side of a river
+sources:
+- w:ih04-towns
+steps:
+- id: open
+  title: Two dots
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend club, Adam looks at two dots on a map. One says Kufa. The other says Basra.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Adam wants to compare the two towns. What should he do?
+    options:
+    - id: both
+      text: Look for what is the same and what is different
+      correct: true
+      feedback: Yes. To compare is to do both.
+    - id: one
+      text: Read all about Kufa and leave out Basra
+      feedback: Then there is nothing to set beside Kufa.
+    - id: pick
+      text: Choose which name sounds nicer
+      feedback: A name's sound tells us little about a town.
+    unsure: Comparing needs two things side by side.
+    hint: Think about both dots, not only one.
+- id: read
+  title: Read about Kufa
+  minutes: 3
+  blocks:
+  - type: text
+    text: Kufa is in Iraq, like Basra. It stands on a *bank* of the Euphrates river, near a place called al-Hira.
+  - type: gloss
+    term: bank
+  - type: text
+    text: The museum record says Sa'd ibn Abi Waqqas set up Kufa. Later, it was where Ali led from. It also had a well-known school of Arabic grammar.
+  - type: more
+    title: Where this comes from
+    text: The town facts in this lesson come from Islam Museum's records about Kufa and Basra.
+    source: w:ih04-towns
+  - type: text
+    text: The line below shows when Kufa began. AH means years counted from the Hijrah. The other year is worked out from it, so we say about.
+  - type: figure
+    asset: ih-g04-u7-kufa-line
+    caption: Kufa's start on a line. The second year is approximate.
+  - type: gloss
+    term: compare
+  - type: text
+    text: Utba ibn Ghazwan set up the camp at Basra, so different people began the two towns. Basra is by the Shatt al-Arab. On the map, Kufa is north and west of Basra. Look for both on the map.
+  - type: figure
+    asset: ih-g04-u7-map
+    caption: A drawn map. Not to scale. It has no coasts or borders.
+  - type: example
+    title: Compare one thing
+    setup: Lina compares the water beside each town.
+    moves:
+    - label: Kufa
+      text: It is on a bank of the Euphrates.
+    - label: Basra
+      text: It is by the Shatt al-Arab.
+    - label: Same and different
+      text: Both are by a river. The rivers have different names.
+- id: try
+  title: Same or different?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: pairs
+    evidence: guided
+    prompt: Is each sentence about something the same or something different?
+    categories:
+    - id: same
+      label: The same for both
+    - id: diff
+      label: Different
+    items:
+    - id: i1
+      text: Each town is in Iraq.
+      category: same
+      feedback: The lesson puts both towns in Iraq.
+    - id: i2
+      text: The name of the river beside the town.
+      category: diff
+      feedback: One is the Euphrates. The other is the Shatt al-Arab.
+    - id: i3
+      text: The person who set up the town.
+      category: diff
+      feedback: The records name Sa'd for Kufa and Utba for Basra.
+    - id: i4
+      text: A river runs beside the town.
+      category: same
+      feedback: Each town stands by a river.
+    hint: Check Kufa first, then check Basra.
+- id: new
+  title: Compare two new places
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend map shows Reed Village and Hill Village. Both have a well. Reed Village has a market. Hill Village has none.
+  - type: choice
+    id: villages
+    evidence: independent
+    prompt: Which sentence compares the two villages well?
+    options:
+    - id: both
+      text: Both have a well, but only Reed Village has a market.
+      correct: true
+      feedback: Yes. It gives one thing that is the same and one that differs.
+    - id: one
+      text: Reed Village has a well and also a busy market.
+      feedback: This tells about one village only.
+    - id: allsame
+      text: Both villages have a well and a market.
+      feedback: Hill Village has no market. Read the story again.
+    unsure: A good comparison speaks about both villages.
+    hint: Check each village for the well and the market.
+    reason:
+      prompt: Why is that a good comparison?
+      options:
+      - id: sd
+        text: It tells something the same and something different about both.
+        correct: true
+        feedback: Yes. That is what comparing does.
+      - id: long
+        text: It is the longest of the sentences.
+        feedback: Length does not make a comparison.
+      - id: first
+        text: It names Reed Village first.
+        feedback: The order of names does not matter.
+    retry:
+      prompt: Green Town has trees and a school. Sand Town has a school but no trees. Which sentence compares them?
+      options:
+      - id: g
+        text: Both have a school, but only Green Town has trees.
+        correct: true
+        feedback: Yes. It speaks about both towns.
+      - id: s
+        text: Sand Town has a school near its middle.
+        feedback: This is about one town only.
+      - id: t
+        text: Both towns have a school and trees.
+        feedback: Sand Town has no trees.
+recall:
+- id: ih-g04.u7.l26.r1
+  q: What do you do when you compare two towns?
+  a: You look for what is the same and what is different.
+- id: ih-g04.u7.l26.r2
+  q: Name one thing Kufa and Basra share.
+  a: Both are in Iraq, and both stand by a river.
+paper:
+  title: Two towns, two columns
+  text: Fold a sheet in half. Write Kufa on one side and Basra on the other. Draw a river on each side. Write one thing that is the same and one that differs.

@@ -1,0 +1,171 @@
+id: ih-g04.u7.l27
+unit: ih-g04.u7
+number: 27
+slug: what-was-fustat
+title: A town card for Fustat
+question: What was Fustat?
+outcome:
+  id: ih-g04.u7.o3
+  can: read a town card and say where and how Fustat began
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: delta
+  term: delta
+  plain: the land where a river splits into branches near the sea
+- id: card
+  term: town card
+  plain: a short list of facts about one town
+sources:
+- w:ih04-towns
+steps:
+- id: open
+  title: A blank card
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend museum club, Zara has a blank card. She wants it to help a friend learn about one old town.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which would be most useful to write on the card?
+    options:
+    - id: facts
+      text: Where the town is and how it began
+      correct: true
+      feedback: Yes. Short clear facts help a reader.
+    - id: like
+      text: Which town Zara likes best of all
+      feedback: That tells about Zara, not about the town.
+    - id: guess
+      text: A guess about what people ate there
+      feedback: A guess is not a fact from a record.
+    unsure: Think about what a friend needs to learn.
+    hint: A card about a town should tell about the town.
+- id: read
+  title: Read the card
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: card
+  - type: figure
+    asset: ih-g04-u7-fustat-card
+    caption: A town card for Fustat, made for this course.
+  - type: text
+    text: Fustat was a town in Egypt. It began when Muslims came to Egypt. It stood at the head of the Nile *delta*.
+  - type: gloss
+    term: delta
+  - type: text
+    text: A town card is short. Each line answers one question, so a reader can find a fact fast. This card does not say what the houses looked like. It does not say how many people lived there. We do not add what a record does not say. That keeps a card fair.
+  - type: text
+    text: Later, the city of Cairo grew beside it. Today the place of Fustat is inside the old part of Cairo. Much later than its start, a scholar called Ibn Hisham worked in Egypt.
+  - type: more
+    title: Where this comes from
+    text: The facts on this card come from Islam Museum's record about al-Fustat.
+    source: w:ih04-towns
+  - type: example
+    title: Read one line of a card
+    setup: Omar wants to know where Fustat was.
+    moves:
+    - label: Find the line
+      text: He looks for the line that begins with Where.
+    - label: Read it
+      text: It says Egypt, at the head of the Nile delta.
+    - label: Say it
+      text: Fustat was in Egypt, where the river starts to split.
+- id: try
+  title: Which line of the card?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: lines
+    evidence: guided
+    prompt: Which line of the card does each fact belong on?
+    categories:
+    - id: where
+      label: Where
+    - id: began
+      label: How it began
+    - id: now
+      label: Today
+    items:
+    - id: i1
+      text: At the head of the Nile delta.
+      category: where
+      feedback: This tells the place.
+    - id: i2
+      text: It started when Muslims came to Egypt.
+      category: began
+      feedback: This tells the start.
+    - id: i3
+      text: Its place is inside old Cairo.
+      category: now
+      feedback: This tells about the place today.
+    - id: i4
+      text: It was in Egypt.
+      category: where
+      feedback: Egypt is where it was.
+    hint: Ask what question each fact answers.
+- id: new
+  title: A new town card
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'A pretend card says this. Name: Palm Town. Where: beside a lake. How it began: fishers set up huts.'
+  - type: choice
+    id: palm
+    evidence: independent
+    prompt: A friend asks how Palm Town began. What do you answer?
+    options:
+    - id: huts
+      text: Fishers set up huts there.
+      correct: true
+      feedback: Yes. That is on the line about its start.
+    - id: lake
+      text: It is beside a lake.
+      feedback: That is true, but it says where the town is.
+    - id: name
+      text: It is called Palm Town.
+      feedback: That is the name, not the start.
+    unsure: Find the line that answers a question about the start.
+    hint: Match the question to the heading of one line.
+    reason:
+      prompt: Why did you choose that line?
+      options:
+      - id: start
+        text: Its heading asks about how the town began.
+        correct: true
+        feedback: Yes. The heading tells what the line answers.
+      - id: short
+        text: It has the fewest words on the card.
+        feedback: A short line can answer another question.
+      - id: top
+        text: It is at the top of the card.
+        feedback: The top line gives the name.
+    retry:
+      prompt: 'Another card says: Where: on a hill. How it began: farmers built a mill. Where is this town?'
+      options:
+      - id: hill
+        text: On a hill
+        correct: true
+        feedback: Yes. You read the line headed Where.
+      - id: mill
+        text: Farmers built a mill
+        feedback: That line tells how it began.
+      - id: farm
+        text: Among the farmers
+        feedback: The card does not say this for where. Read the Where line.
+recall:
+- id: ih-g04.u7.l27.r1
+  q: Where was Fustat?
+  a: In Egypt, at the head of the Nile delta. Its place is now inside old Cairo.
+- id: ih-g04.u7.l27.r2
+  q: When did Fustat begin?
+  a: When Muslims came to Egypt.
+paper:
+  title: Make a town card
+  text: 'Make a card for a pretend town. Give it four lines: name, where, how it began, and today. Read it to yourself and check each line.'

@@ -1,0 +1,289 @@
+id: ih-g04.u4
+number: 4
+slug: unit-4
+title: Uthman and Ali
+question: What did Uthman and Ali do?
+intro: Uthman was the third caliph and Ali the fourth. In this unit you read about how each led. Other Muslims understand who should have led differently, and older grades explain it.
+lessons:
+- ih-g04.u4.l13
+- ih-g04.u4.l14
+- ih-g04.u4.l15
+- ih-g04.u4.l16
+likely_error: The four caliphs ruled at the same time.
+repair: 'They led one after another: Abu Bakr, Umar, Uthman, then Ali.'
+summary_points:
+- A report says the six talked, and Uthman was chosen.
+- A report says Uthman had copies of the Qur'an made and sent out.
+- Ali was the cousin of Prophet Muhammad and the fourth caliph.
+- The four led one after another, each serving in different ways.
+key_visual: ih-g04-u4-four-in-row
+handout:
+  title: Four leader cards
+  task: Make four cards with each leader's name, place in order and one fact. Draw no person.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u4.inv
+  title: Four leader cards
+  minutes: 15
+  brief: Make four cards, one for each of the first four caliphs. Cards have no picture of a person.
+  steps:
+  - id: read
+    title: Gather the facts
+    minutes: 5
+    blocks:
+    - type: text
+      text: 'The four led one after another: Abu Bakr, Umar, Uthman, then Ali. Other Muslims understand who should have led differently, and older grades explain it.'
+    - type: order
+      id: lead
+      evidence: guided
+      prompt: Put the four in the order they led.
+      items:
+      - id: ab
+        text: Abu Bakr
+      - id: um
+        text: Umar
+      - id: ut
+        text: Uthman
+      - id: al
+        text: Ali
+      orders:
+      - - ab
+        - um
+        - ut
+        - al
+      why: 'They led one after another: Abu Bakr, Umar, Uthman, then Ali.'
+      hint: The report about Umar's six came before Uthman led.
+  - id: make
+    title: Make the cards
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A card for Umar.
+      moves:
+      - label: Name
+        text: Umar, the second caliph.
+      - label: Job
+        text: He set up registers.
+      - label: Order
+        text: He led after Abu Bakr.
+    - type: teachback
+      id: cards
+      prompt: Write the name, the place in order and one fact on each of four cards.
+      model: Abu Bakr, first. Umar, second, set up registers. Uthman, third, had copies written. Ali, fourth, cousin of Prophet Muhammad.
+      criteria:
+      - There are four cards.
+      - Each card shows the order.
+      - No card has a picture of a person.
+  product: Four leader cards, in order, with no picture of a person.
+  self_check:
+  - I made four cards.
+  - Each card shows its place in order.
+  - No card has a picture of a person.
+  paper: Fold one sheet into four parts. Write one leader in each part. Put them in order.
+checks:
+  a:
+    id: ih-g04.u4.ca
+    title: Check A
+    items:
+    - id: ih-g04.u4.ca.1
+      goal: ih-g04.u4.o1
+      kind: recall
+      rationale: 'Lesson 13: the last step.'
+      type: choice
+      prompt: Who was chosen after the six talked?
+      options:
+      - id: uth
+        text: Uthman.
+        correct: true
+        feedback: Yes. Uthman was chosen.
+      - id: ali
+        text: Ali.
+        feedback: Ali pledged to Uthman.
+      - id: umar
+        text: Umar.
+        feedback: Umar made the plan before this choice.
+      unsure: Think about what the lesson says.
+      hint: Who did Abd al-Rahman choose?
+    - id: ih-g04.u4.ca.2
+      goal: ih-g04.u4.o3
+      kind: meaning
+      rationale: 'Lesson 15: meaning of fourth.'
+      type: choice
+      prompt: Ali was the fourth caliph. What does fourth tell you?
+      options:
+      - id: after
+        text: Three led before him.
+        correct: true
+        feedback: Yes. He came after three others.
+      - id: four
+        text: He led four towns.
+        feedback: Fourth is about order.
+      - id: one
+        text: He led alongside three others.
+        feedback: They led one after another.
+      unsure: Think about what the lesson says.
+      hint: Think about order.
+    - id: ih-g04.u4.ca.3
+      goal: ih-g04.u4.o2
+      kind: source
+      rationale: 'Lesson 14: the report on the copies.'
+      show: h:bukhari-4987-g04
+      type: choice
+      prompt: Why did Uthman have copies made?
+      options:
+      - id: alike
+        text: So people would read the Qur'an alike.
+        correct: true
+        feedback: Yes. The report names this worry.
+      - id: gift
+        text: To give gifts to friends.
+        feedback: The report does not say that.
+      - id: lose
+        text: Because the first pages were thrown away.
+        feedback: The pages were returned to Hafsah.
+      unsure: What worry does the report name?
+      hint: Read what worried people.
+    - id: ih-g04.u4.ca.4
+      goal: ih-g04.u4.o4
+      kind: apply
+      rationale: 'Lesson 16: compare two jobs.'
+      type: choice
+      prompt: A pretend club has a door helper and a snack helper. Which is a comparison?
+      options:
+      - id: both
+        text: Both help the club, but their tasks differ.
+        correct: true
+        feedback: Yes. Alike and different.
+      - id: door
+        text: The door helper is the best.
+        feedback: That only praises one.
+      - id: snack
+        text: The snack helper carries snacks.
+        feedback: This describes one job only.
+      unsure: Think about what the lesson says.
+      hint: Look for two sides.
+    - id: ih-g04.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'The likely error: the four ruled at once.'
+      type: choice
+      prompt: A classmate draws four caliphs ruling together. What should the drawing show?
+      options:
+      - id: row
+        text: Four names in a row, one after another.
+        correct: true
+        feedback: Yes. They led one after another.
+      - id: ring
+        text: Four names in one circle at once.
+        feedback: They did not lead at once.
+      - id: one
+        text: Only one name.
+        feedback: There were four.
+      unsure: Think about what the lesson says.
+      hint: Think about the order.
+  b:
+    id: ih-g04.u4.cb
+    title: Check B
+    items:
+    - id: ih-g04.u4.cb.1
+      goal: ih-g04.u4.o2
+      kind: recall
+      rationale: 'Lesson 14: the pages.'
+      type: choice
+      prompt: Whose pages did Uthman borrow?
+      options:
+      - id: haf
+        text: Hafsah's.
+        correct: true
+        feedback: Yes. He borrowed and returned them.
+      - id: fat
+        text: Fatimah's.
+        feedback: The report names Hafsah.
+      - id: zay
+        text: Zayd's.
+        feedback: Zayd was on the team that wrote copies.
+      unsure: Think about what the lesson says.
+      hint: Look for the name of the owner.
+    - id: ih-g04.u4.cb.2
+      goal: ih-g04.u4.o1
+      kind: meaning
+      rationale: 'Lesson 13: meaning of pledge.'
+      type: choice
+      prompt: Ali pledged to Uthman. What does pledge mean here?
+      options:
+      - id: promise
+        text: A promise to accept him as leader.
+        correct: true
+        feedback: Yes. That is a pledge.
+      - id: race
+        text: A race between them.
+        feedback: A pledge is not a race.
+      - id: list
+        text: A list of names.
+        feedback: A list is a register.
+      unsure: Think about what the lesson says.
+      hint: Think about a promise.
+    - id: ih-g04.u4.cb.3
+      goal: ih-g04.u4.o4
+      kind: source
+      rationale: 'Lesson 16: the report on the copying job.'
+      show: h:bukhari-4987-g04
+      type: choice
+      prompt: What job does this report say Uthman did?
+      options:
+      - id: copies
+        text: He had copies of the Qur'an written and sent.
+        correct: true
+        feedback: Yes. That is the job in the report.
+      - id: regs
+        text: He set up registers of payments.
+        feedback: That was Umar's job.
+      - id: choose
+        text: He named six men.
+        feedback: That was Umar, in another report.
+      unsure: What happened to the pages?
+      hint: Read what he did with the pages.
+    - id: ih-g04.u4.cb.4
+      goal: ih-g04.u4.o3
+      kind: apply
+      rationale: 'Lesson 15: a card from facts.'
+      type: choice
+      prompt: Which line should go on a card about Ali?
+      options:
+      - id: cousin
+        text: Cousin of Prophet Muhammad.
+        correct: true
+        feedback: Yes. The card says this.
+      - id: second
+        text: The second caliph.
+        feedback: He was the fourth.
+      - id: tall
+        text: He was very tall.
+        feedback: The lesson does not say that.
+      unsure: Think about what the lesson says.
+      hint: Pick a line the card says.
+    - id: ih-g04.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: The likely error in a new setting.
+      type: choice
+      prompt: A pretend club had four leaders, one after another. Who led together?
+      options:
+      - id: none
+        text: None of them. Each led in turn.
+        correct: true
+        feedback: Yes. In turn means one at a time.
+      - id: all
+        text: All four together.
+        feedback: One after another is not together.
+      - id: two
+        text: The first and last together.
+        feedback: They did not lead at once.
+      unsure: Think about what the lesson says.
+      hint: Think about the words one after another.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

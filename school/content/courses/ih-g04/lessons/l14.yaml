@@ -1,0 +1,165 @@
+id: ih-g04.u4.l14
+unit: ih-g04.u4
+number: 14
+slug: same-reading
+title: One reading for all
+question: What did Uthman care for?
+outcome:
+  id: ih-g04.u4.o2
+  can: say that Uthman had copies of the Qur'an made so people would read alike
+minutes: 11
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: copy
+  term: copy
+  plain: something written again to be the same as the first
+- id: province
+  term: province
+  plain: a large part of a land with its own towns
+sources:
+- h:bukhari-4987-g04
+steps:
+- id: open
+  title: Two song sheets
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Two classes learn one poem. Their sheets have some lines written differently. The teacher wants everyone to read the same words.
+
+      Nobody is in trouble. The class just needs one careful plan.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help them read alike?
+    options:
+    - id: copy
+      text: Make careful copies of one trusted sheet.
+      correct: true
+      feedback: Yes. Then everyone starts from the same words.
+    - id: own
+      text: Let each child write lines from memory.
+      feedback: Memory can differ from child to child.
+    - id: hide
+      text: Hide all the sheets.
+      feedback: Then nobody can read the poem.
+    unsure: Where should everyone's words come from?
+    hint: Think about one trusted sheet.
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-4987-g04
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of a worry. Some thought Muslims might read differently. Uthman borrowed Hafsah's pages and had copies written by a team that included Zayd. He returned the pages and sent a copy to each province.
+    applies: In this course, Uthman is remembered for this care. He wanted the Qur'an to be read alike.
+  - type: text
+    text: |-
+      Think about why this mattered. A province is a large part of a land. There were several provinces to think about.
+
+      So one trusted set of pages was used to make copies. Zayd was on the team that wrote them.
+
+      The pages went back to Hafsah. Each province then had a copy to read from.
+
+      Careful work like this needs patience and more than one person.
+  - type: gloss
+    term: copy
+  - type: gloss
+    term: province
+  - type: figure
+    asset: ih-g04-u4-copies
+  - type: example
+    title: A worked example
+    setup: A school wants one timetable in every room.
+    moves:
+    - label: Source
+      text: Take the trusted timetable.
+    - label: Copy
+      text: Write careful copies.
+    - label: Send
+      text: Put one in each room.
+- id: try
+  title: What was done?
+  minutes: 3
+  blocks:
+  - type: order
+    id: copying
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: worry
+      text: Some worry about different reading.
+    - id: borrow
+      text: Uthman borrows Hafsah's pages.
+    - id: write
+      text: A team writes copies.
+    - id: send
+      text: A copy goes to each province.
+    orders:
+    - - worry
+      - borrow
+      - write
+      - send
+    why: The worry comes first. The pages are borrowed before copies are written. Copies are written before they are sent.
+    hint: A copy cannot be sent before it is written.
+- id: new
+  title: A class rule
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend club has one rule sheet. New rooms need it too. What is best?
+    options:
+    - id: same
+      text: Make careful copies of the trusted sheet for each room.
+      correct: true
+      feedback: Yes. Each room reads the same rules.
+    - id: guess
+      text: Ask each room to guess the rules.
+      feedback: Guesses will differ.
+    - id: one
+      text: Keep the only sheet in one room.
+      feedback: Other rooms cannot read it.
+    unsure: How can all rooms read the same words?
+    hint: Think about what the team did with the pages.
+    reason:
+      prompt: Why were copies made in the report?
+      options:
+      - id: alike
+        text: So that Muslims would read the Qur'an alike.
+        correct: true
+        feedback: Yes. That is the worry the report names.
+      - id: pretty
+        text: So the pages would look pretty.
+        feedback: The report does not say that.
+      - id: sell
+        text: So the copies could be sold.
+        feedback: The report does not say that.
+    retry:
+      prompt: Another one. A library has one recipe list. Two kitchens need it. What is best?
+      options:
+      - id: copy
+        text: Copy the list carefully for both kitchens.
+        correct: true
+        feedback: Yes. Both kitchens read the same words.
+      - id: memory
+        text: Let each cook write it from memory.
+        feedback: Memory may differ.
+      - id: cut
+        text: Cut the list in half for each kitchen.
+        feedback: Each kitchen would miss part.
+recall:
+- id: ih-g04.u4.l14.r1
+  q: Why did Uthman have copies made?
+  a: So that Muslims would not read the Qur'an differently.
+- id: ih-g04.u4.l14.r2
+  q: Whose pages did he borrow?
+  a: Hafsah's pages. He returned them afterwards.
+paper:
+  title: Copy with care
+  text: Write one short line about sharing. Copy it twice, slowly. Check that all three lines match.

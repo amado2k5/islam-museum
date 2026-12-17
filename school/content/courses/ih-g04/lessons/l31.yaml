@@ -1,0 +1,167 @@
+id: ih-g04.u8.l31
+unit: ih-g04.u8
+number: 31
+slug: how-the-two-differed
+title: Where they differed
+question: How did they differ?
+outcome:
+  id: ih-g04.u8.o3
+  can: choose a difference between the two decisions and give the reason
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: difference
+  term: difference
+  plain: a way in which two things are not the same
+sources:
+- h:bukhari-3934
+- h:bukhari-4986-g04
+steps:
+- id: open
+  title: Not quite the same
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a pretend club, Salma says, "Both decisions solved the same problem." Her friend wants to check.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How can they check what Salma said?
+    options:
+    - id: read
+      text: Read what each report says the choice was about
+      correct: true
+      feedback: Yes. The reports show what each one dealt with.
+    - id: loud
+      text: Ask who can say it the loudest
+      feedback: A loud voice does not show what a report says.
+    - id: trust
+      text: Accept it, since both are about long ago
+      feedback: Being long ago does not make two things the same.
+    unsure: Where could you look to see what each choice was about?
+    hint: Go back to what each report tells.
+- id: read
+  title: Read with care
+  minutes: 3
+  blocks:
+  - type: gloss
+    term: difference
+  - type: source
+    ref: h:bukhari-4986-g04
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+    applies: This choice dealt with keeping the words of the Qur'an safe.
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What it says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
+    applies: This choice dealt with how to count the years.
+  - type: figure
+    asset: ih-g04-u8-two-jobs
+    caption: One choice dealt with a text. One dealt with years.
+  - type: text
+    text: So the two did not solve the same problem. One kept a text safe. The other helped people count time.
+  - type: example
+    title: State a difference
+    setup: Salma writes one full sentence.
+    moves:
+    - label: First
+      text: One choice kept the Qur'an safe.
+    - label: Second
+      text: The other set a start for counting years.
+    - label: Join them
+      text: She joins the two with the word but.
+- id: try
+  title: Which one?
+  minutes: 3
+  blocks:
+  - type: sort
+    id: which
+    evidence: guided
+    prompt: Which decision does each sentence fit?
+    categories:
+    - id: text
+      label: Keeping a text safe
+    - id: time
+      label: Counting time
+    items:
+    - id: i1
+      text: It gathered writing into pages.
+      category: text
+      feedback: The gathering did this.
+    - id: i2
+      text: It chose a first point for the years.
+      category: time
+      feedback: A calendar count needs a start.
+    - id: i3
+      text: A worry about loss is given.
+      category: text
+      feedback: Report 4986 gives Umar's worry.
+    - id: i4
+      text: The arrival in Madinah matters.
+      category: time
+      feedback: Report 3934 counts from that arrival.
+    hint: 'Think: pages or years?'
+- id: new
+  title: Two new jobs
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pretend class made two choices. It put lids on the paint pots to stop them drying. It chose Monday to start its reading chart.
+  - type: choice
+    id: diff
+    evidence: independent
+    prompt: Which sentence tells a real difference?
+    options:
+    - id: jobs
+      text: One kept paint safe, but one set a starting day.
+      correct: true
+      feedback: Yes. It tells what each choice did.
+    - id: class
+      text: One was made by the class, and so was the other.
+      feedback: That is something they share.
+    - id: same
+      text: Both choices were about stopping paint drying.
+      feedback: Only the lids were about paint.
+    unsure: Ask what each choice was for.
+    hint: A difference sentence gives one thing for each choice.
+    reason:
+      prompt: Why is that a difference?
+      options:
+      - id: for
+        text: The two choices were made for different jobs.
+        correct: true
+        feedback: Yes. Their purposes are not the same.
+      - id: words
+        text: The sentence about them has many words.
+        feedback: Word count does not make a difference.
+      - id: day
+        text: One of them happened on a Monday.
+        feedback: We are not told the day the lids went on.
+    retry:
+      prompt: A club fixed a torn book. It also picked a day to meet. Which sentence tells a difference?
+      options:
+      - id: d
+        text: One cared for a book, but one set a meeting day.
+        correct: true
+        feedback: Yes. Each choice had its own job.
+      - id: c
+        text: Both were choices that the club made.
+        feedback: That is what they share.
+      - id: b
+        text: Both choices were about mending books.
+        feedback: Only the first was about a book.
+recall:
+- id: ih-g04.u8.l31.r1
+  q: What did the gathering of the Qur'an keep safe?
+  a: The words of the Qur'an.
+- id: ih-g04.u8.l31.r2
+  q: What did the start of the calendar help with?
+  a: Counting the years.
+paper:
+  title: Two signs
+  text: Make two small signs. On one, draw pages. On the other, draw a calendar. Under each, write what that decision did. Add the word but between them.

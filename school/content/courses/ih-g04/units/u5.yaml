@@ -1,0 +1,289 @@
+id: ih-g04.u5
+number: 5
+slug: unit-5
+title: One book
+question: How did the Qur'an come to be gathered into one book?
+intro: In this unit you follow two steps. First the Qur'an was gathered. Later, copies were written and sent out. You also learn who tells us.
+lessons:
+- ih-g04.u5.l17
+- ih-g04.u5.l18
+- ih-g04.u5.l19
+- ih-g04.u5.l20
+likely_error: Thinking that the Qur'an was written only years later.
+repair: Parts were written and also remembered. Then they were gathered, and later copied.
+summary_points:
+- Umar worried that parts might be lost, and Abu Bakr asked Zayd to gather it.
+- Zayd collected from writing and from people who knew it by heart.
+- Uthman had copies written so different lands would not read differently.
+- A report has a collection, a number and a narrator.
+key_visual: ih-g04-u5-three-places
+handout:
+  title: The flow strip
+  task: Draw four boxes in a row. Write memory, pages, one book and copies. Draw an arrow between each. Under each box, write one short sentence.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g04.u5.inv
+  title: Make a flow strip
+  minutes: 15
+  brief: Show how the words went from memory and writing to many copies.
+  steps:
+  - id: sort
+    title: Put the steps in order
+    minutes: 7
+    blocks:
+    - type: text
+      text: Read the steps. Then put them in the order the two reports give.
+    - type: order
+      id: flow
+      evidence: guided
+      prompt: Put the steps in order.
+      items:
+      - id: have
+        text: Parts are written and remembered.
+      - id: gather
+        text: Zayd gathers them into pages.
+      - id: keep
+        text: The pages stay with Hafsah.
+      - id: copies
+        text: A team writes copies for the provinces.
+      orders:
+      - - have
+        - gather
+        - keep
+        - copies
+      why: Zayd collected what was already there. The pages later reached Hafsah. Uthman borrowed them for the copies.
+      hint: Ask which step needs the one before it.
+  - id: make
+    title: Draw your strip
+    minutes: 8
+    blocks:
+    - type: teachback
+      id: strip
+      prompt: Draw your strip on paper. Then say what each box shows.
+      model: Parts were in memory and in writing. Zayd gathered them into pages. The pages stayed safe and reached Hafsah. Later, copies were written and sent out.
+      criteria:
+      - It shows memory and writing at the start.
+      - It shows gathering before copying.
+      - It gives one reason for one step.
+  product: A flow strip with four boxes.
+  self_check:
+  - My strip starts with memory and writing.
+  - Gathering comes before copying.
+  - I gave one reason from a report.
+  paper: Use one sheet folded into four parts. Write one word and one short sentence in each part.
+checks:
+  a:
+    id: ih-g04.u5.ca
+    title: Check A
+    items:
+    - id: ih-g04.u5.ca.1
+      goal: ih-g04.u5.o1
+      kind: recall
+      rationale: Recall of the worry, from lesson 17.
+      type: choice
+      prompt: What did Umar worry about?
+      options:
+      - id: lost
+        text: Parts of the Qur'an might be lost.
+        correct: true
+        feedback: Yes. Many who knew it by heart had passed away.
+      - id: price
+        text: Pages would cost too much to buy.
+        feedback: The report says nothing about a price.
+      - id: none
+        text: Nothing at all had ever been written down.
+        feedback: Some was written already, on palm stalks and flat stones.
+      unsure: Think about people who knew it by heart.
+      hint: The worry is about losing something.
+    - id: ih-g04.u5.ca.2
+      goal: ih-g04.u5.o2
+      kind: meaning
+      rationale: Meaning of care in lesson 18.
+      type: choice
+      prompt: Zayd collected from writing and from memory. What does this show?
+      options:
+      - id: care
+        text: He used more than one source.
+        correct: true
+        feedback: Yes. That is careful work.
+      - id: speed
+        text: He wanted to finish quickly.
+        feedback: The report does not speak of speed.
+      - id: doubt
+        text: He would not listen to anyone.
+        feedback: He did listen. He collected from people who knew it by heart.
+      unsure: How many kinds of places did he use?
+      hint: Count the kinds of places.
+    - id: ih-g04.u5.ca.3
+      goal: ih-g04.u5.o4
+      kind: source
+      rationale: Source use from lesson 20.
+      show: h:bukhari-4987-g04
+      type: choice
+      prompt: Read the report shown. Who is its narrator?
+      options:
+      - id: anas
+        text: Anas ibn Malik.
+        correct: true
+        feedback: Yes. He tells the report about the copies.
+      - id: uth
+        text: Uthman.
+        feedback: Uthman is in the story, but he is not the narrator named here.
+      - id: bk
+        text: Al-Bukhari, the book.
+        feedback: That is the collection, not the narrator.
+      unsure: A narrator is the person who tells it.
+      hint: Look for the person the report is told by.
+    - id: ih-g04.u5.ca.4
+      goal: ih-g04.u5.o3
+      kind: apply
+      rationale: Applying the reason for copies.
+      type: choice
+      prompt: A pretend town has two halls. Each reads a notice a little differently. What helps?
+      options:
+      - id: copy
+        text: Give both halls copies of one written notice.
+        correct: true
+        feedback: Yes. Then both read the same words.
+      - id: shout
+        text: Ask one hall to read louder.
+        feedback: Loudness does not change the words.
+      - id: one
+        text: Let only one hall keep a notice.
+        feedback: Then the other hall has nothing to read.
+      unsure: What did copies help with?
+      hint: Think about matching words.
+    - id: ih-g04.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error that nothing was written until years later.
+      type: choice
+      prompt: A pupil says, "Nothing was written until many years later." What can you answer?
+      options:
+      - id: parts
+        text: Parts were written already, and people also remembered them.
+        correct: true
+        feedback: Yes. Zayd found writing on palm stalks and flat stones.
+      - id: 'yes'
+        text: That is right. It was only remembered.
+        feedback: Look at where Zayd collected from. Some was in writing.
+      - id: copies
+        text: Only the copies made by Uthman were written.
+        feedback: The pages gathered before the copies were written too.
+      unsure: Where did Zayd collect from?
+      hint: Think of palm stalks and flat stones.
+  b:
+    id: ih-g04.u5.cb
+    title: Check B
+    items:
+    - id: ih-g04.u5.cb.1
+      goal: ih-g04.u5.o3
+      kind: recall
+      rationale: Recall of the reason for copies.
+      type: choice
+      prompt: Why did Uthman have copies made?
+      options:
+      - id: same
+        text: Some worried that different lands might read differently.
+        correct: true
+        feedback: Yes. That is the reason in the report.
+      - id: gift
+        text: He wanted a present for Hafsah.
+        feedback: He borrowed her pages and returned them. No present is told.
+      - id: lost
+        text: The pages had gone missing.
+        feedback: The pages were with Hafsah. He borrowed them.
+      unsure: Think about people far apart.
+      hint: The reason is a worry about reading.
+    - id: ih-g04.u5.cb.2
+      goal: ih-g04.u5.o1
+      kind: meaning
+      rationale: Meaning of by heart, used in lesson 17.
+      type: choice
+      prompt: '"She knows the poem by heart." What does it mean?'
+      options:
+      - id: mem
+        text: She can say it from memory.
+        correct: true
+        feedback: Yes. That is what by heart means.
+      - id: love
+        text: She has never read it, but likes it.
+        feedback: By heart is about memory, not only liking.
+      - id: book
+        text: She keeps it in a book.
+        feedback: A book is writing. By heart is memory.
+      unsure: Can she say it without looking?
+      hint: Think about memory.
+    - id: ih-g04.u5.cb.3
+      goal: ih-g04.u5.o2
+      kind: source
+      rationale: Source use from lesson 18.
+      show: h:bukhari-4986-g04
+      type: choice
+      prompt: Read the report shown. Which sentence does it support?
+      options:
+      - id: two
+        text: Zayd collected from writing and from people who knew it by heart.
+        correct: true
+        feedback: Yes. The report says both.
+      - id: day
+        text: Zayd finished the work in one day.
+        feedback: The report gives no length of time.
+      - id: one
+        text: Zayd used only his own memory.
+        feedback: The report names writing and other people too.
+      unsure: Keep to what the report says.
+      hint: Which sentence names what the report names?
+    - id: ih-g04.u5.cb.4
+      goal: ih-g04.u5.o4
+      kind: apply
+      rationale: Applying source naming.
+      type: sort
+      prompt: Sort each note.
+      categories:
+      - id: good
+        label: Helps you check
+      - id: weak
+        label: Too vague
+      items:
+      - id: a
+        text: '"Sahih al-Bukhari 4986, narrated by Zayd ibn Thabit."'
+        category: good
+        feedback: It names a book, a number and a person.
+      - id: b
+        text: '"People say this happened."'
+        category: weak
+        feedback: No book and no name.
+      - id: c
+        text: '"Sahih al-Bukhari 4987, narrated by Anas ibn Malik."'
+        category: good
+        feedback: It names a book, a number and a person.
+      - id: d
+        text: '"I am very sure of it."'
+        category: weak
+        feedback: Being sure gives nothing to look up.
+      hint: Ask whether you could find the report from the note.
+    - id: ih-g04.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error in a new setting.
+      type: choice
+      prompt: A pretend club made a clean book of its old songs. A member says, "So no song was written before." Is that right?
+      options:
+      - id: 'no'
+        text: Not always. Some songs may have been on cards before the book was made.
+        correct: true
+        feedback: Yes. Making one book does not mean nothing was written earlier.
+      - id: 'yes'
+        text: Yes. A new book means nothing was written before.
+        feedback: A new book can gather older writing.
+      - id: never
+        text: Yes, because songs can only be remembered.
+        feedback: Songs can be written too.
+      unsure: Can a book be made from older notes?
+      hint: Think about what Zayd gathered from.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

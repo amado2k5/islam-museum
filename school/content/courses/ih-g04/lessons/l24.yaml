@@ -1,0 +1,152 @@
+id: ih-g04.u6.l24
+unit: ih-g04.u6
+number: 24
+slug: why-a-start-matters
+title: A shared start
+question: Why does a start matter?
+outcome:
+  id: ih-g04.u6.o4
+  can: give two linked reasons why a shared start helps
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: shared
+  term: shared
+  plain: used by many people together
+- id: order
+  term: order
+  plain: which thing came first, next and last
+- id: match
+  term: match
+  plain: to be the same as each other
+sources:
+- h:bukhari-3934
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two pretend friends count the years of their club. Hana starts from the first meeting. Omar starts from the first trip. Their numbers differ. They want to make one list of their club's events.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why are their numbers different?
+    options:
+    - id: start
+      text: They chose different starting points.
+      correct: true
+      feedback: Yes. Each count begins at a different moment.
+    - id: count
+      text: One of them cannot count.
+      feedback: Both can count well. They began at different points.
+    - id: year
+      text: The years are not the same length.
+      feedback: Nothing in the story says that.
+    unsure: Where does each friend begin?
+    hint: Read who starts from what.
+- id: read
+  title: Read and look
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-3934
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions chose the arrival in Madinah as the start.
+    applies: They chose one shared start. The report does not say why, so the reasons below are our own thinking.
+  - type: gloss
+    term: shared
+  - type: gloss
+    term: match
+  - type: gloss
+    term: order
+  - type: text
+    text: A shared start helps in two ways. First, numbers match for everyone. Then, we can tell the order of events. The second reason grows from the first.
+  - type: text
+    text: Imagine a list with two starts. One event says year 2. Another says year 2 as well. They may not be the same time. One shared start takes away this puzzle. Our reasons are not from the report. They are ideas you can test. Ask whether each reason would work for any count.
+  - type: figure
+    asset: ih-g04-u6-same-start
+  - type: example
+    title: A worked example
+    setup: A pretend club agrees to count from its first meeting.
+    moves:
+    - label: Reason one
+      text: Everyone writes the same year number.
+    - label: Reason two
+      text: So they can tell which event came first.
+- id: try
+  title: Pick the reason
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which pair gives two linked reasons?
+    options:
+    - id: both
+      text: Everyone's numbers match, so we can tell which event came first.
+      correct: true
+      feedback: Yes. The second reason builds on the first.
+    - id: nice
+      text: The number looks nice, and it is short.
+      feedback: These say nothing about using one start.
+    - id: old
+      text: It makes the past older, and the future longer.
+      feedback: A start does not change time itself.
+    unsure: Find the pair where one helps the other.
+    hint: Think of matching numbers first.
+- id: own
+  title: On your own
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A pretend town has a fair each year. Two neighbours count the fairs from different starts. What helps?
+    options:
+    - id: one
+      text: Agree on one start for counting the fairs.
+      correct: true
+      feedback: Yes. Then the numbers match.
+    - id: two
+      text: Keep two starts, and write no numbers.
+      feedback: Then nobody can say which fair was which.
+    - id: new
+      text: Start a new count each week.
+      feedback: A count that keeps restarting cannot show order well.
+    unsure: What did a shared start do?
+    hint: Think about matching numbers.
+    reason:
+      prompt: Why does one start help?
+      options:
+      - id: match
+        text: The numbers match, so events can be put in order.
+        correct: true
+        feedback: Yes. Those are the two linked reasons.
+      - id: loud
+        text: It makes the fair louder.
+        feedback: A start has nothing to do with noise.
+    retry:
+      prompt: Two pretend librarians number books by years since different days. What helps them?
+      options:
+      - id: agree
+        text: Choose one shared day to count from.
+        correct: true
+        feedback: Yes. Their numbers will match.
+      - id: more
+        text: Add a third day to count from.
+        feedback: More starts make more confusion.
+recall:
+- id: ih-g04.u6.l24.r1
+  q: Give the first reason a shared start helps.
+  a: Numbers match for everyone.
+- id: ih-g04.u6.l24.r2
+  q: Give the second, linked reason.
+  a: Then we can tell which event came first.
+paper:
+  title: Draw two reasons
+  text: Draw two boxes joined by an arrow. Write numbers match in the first. Write we can tell order in the second.
