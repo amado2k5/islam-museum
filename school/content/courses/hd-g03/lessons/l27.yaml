@@ -1,0 +1,159 @@
+id: hd-g03.u7.l27
+unit: hd-g03.u7
+number: 27
+slug: kind-to-guest-and-neighbour
+title: Two doors
+question: How can we care for a guest or neighbour?
+outcome:
+  id: hd-g03.u7.o3
+  can: choose kind acts for a guest or a neighbour
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: neighbour
+  term: neighbour
+  plain: a person who lives near you
+- id: guest
+  term: guest
+  plain: a person who comes to visit
+sources:
+- h:bukhari-6019-g03
+steps:
+- id: open
+  title: Two doors
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two wooden doors stand side by side. A small pot of flowers sits between them. Behind one door lives Mrs Karim. Behind the other lives Noor. A cousin comes to visit Noor today. Noor wonders, "How can I be kind to both?"
+  - type: figure
+    asset: hd-g03-two-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who does Noor want to be kind to?
+    options:
+    - id: both
+      text: Her neighbour and her visitor.
+      correct: true
+      feedback: Yes. Mrs Karim lives next door and her cousin visits.
+    - id: pot
+      text: Only the flower pot.
+      feedback: The pot is between the doors. Think of the people.
+    - id: self
+      text: Only herself.
+      feedback: She asks about others.
+    unsure: Who lives next door, and who visits?
+    hint: There are two people.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *neighbour* is a person who lives near you. A *guest* is a person who comes to visit. Abu Shurayh al-Adawi told a report. It tells what Prophet Muhammad taught.
+
+
+      Kindness has many forms. You may have practised greetings and neighbour care before. Kindness can be a greeting or a quiet voice. Greet only a visitor you know, with a grown-up near. You may step away if you feel unsure. Never open the door by yourself. If someone is hurt or frightens you, tell a grown-up.'
+  - type: source
+    ref: h:bukhari-6019-g03
+    teach_heading: Kind to both
+    teach: This is part of a report. Prophet Muhammad taught about people who believe in Allah and the Last Day. They should honour their neighbours and guests. To honour means to show respect and care.
+    applies: Kindness can be small. A warm hello or a kind card can help.
+  - type: gloss
+    term: neighbour
+  - type: gloss
+    term: guest
+  - type: example
+    title: Watch how
+    setup: Noor thinks what she can do.
+    moves:
+    - label: For the guest
+      text: She offers her cousin a seat.
+    - label: For the neighbour
+      text: With a grown-up, she gives Mrs Karim a kind card.
+- id: picture
+  title: Kind acts
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the cards. Each shows one kind act. There are many more.
+  - type: figure
+    asset: hd-g03-u7-kind-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each act. Is it kind to a guest or neighbour?
+    categories:
+    - id: kind
+      label: Kind
+    - id: unkind
+      label: Not kind
+    items:
+    - id: seat
+      text: Offer your guest a seat
+      category: kind
+      feedback: A seat helps them rest.
+    - id: loud
+      text: Bang on the neighbour's wall
+      category: unkind
+      feedback: Noise can upset a neighbour.
+    - id: hello
+      text: Wave to your neighbour beside your grown-up
+      category: kind
+      feedback: A wave is friendly. Your grown-up is with you.
+    - id: rude
+      text: Say unkind words about your guest
+      category: unkind
+      feedback: Unkind words do not show respect.
+    hint: 'Ask: would this make them feel cared for?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A cousin you know visits. Your grown-up is with you. What is kind?
+    options:
+    - id: greet
+      text: Say hello and offer a seat.
+      correct: true
+      feedback: Yes. It helps them feel welcome.
+    - id: ignore
+      text: Make fun of your cousin's bag.
+      feedback: That may upset your cousin.
+    - id: toys
+      text: Ask them what they brought you.
+      feedback: That is about what you get, not about kindness.
+    reason:
+      prompt: Why is this kind?
+      options:
+      - id: welcome
+        text: It makes the guest feel cared for.
+        correct: true
+        feedback: Yes. Kindness looks after others.
+      - id: pay
+        text: The guest must give you something.
+        feedback: Kindness does not ask for payment.
+    unsure: What helps a visitor feel welcome?
+    hint: Start with a greeting.
+    retry:
+      prompt: Your neighbour is resting. You play at home. What is kind?
+      options:
+      - id: quiet
+        text: Play quietly in your own home.
+        correct: true
+        feedback: Yes. It lets them rest.
+      - id: drum
+        text: Play the drums by their wall.
+        feedback: That may wake them.
+recall:
+- id: hd-g03.u7.l27.r1
+  q: Who does the report say a believer should honour?
+  a: Neighbours and guests.
+- id: hd-g03.u7.l27.r2
+  q: Name one kind act.
+  a: Offer a seat or play quietly.
+paper:
+  title: Two kind acts
+  text: Write or draw one thing for a neighbour, such as a card. Do the same for a guest, such as a chair. You do not need to draw people.

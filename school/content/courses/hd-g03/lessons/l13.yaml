@@ -1,0 +1,154 @@
+id: hd-g03.u4.l13
+unit: hd-g03.u4
+number: 13
+slug: why-help-at-home
+title: The swept floor
+question: Why do you help at home?
+outcome:
+  id: hd-g03.u4.o1
+  can: choose a kind reason before helping at home
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: chore
+  term: chore
+  plain: a small job done to help at home
+- id: intention
+  term: intention
+  plain: the reason you mean to do something
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: A broom by the floor
+  minutes: 2
+  blocks:
+  - type: story
+    text: A broom and a dustpan stand by a clean floor. Hadi has just swept it. His aunt asks, "Why did you sweep?" Hadi thinks for a moment. "So no one steps on crumbs," he says. His aunt smiles. "You had a kind reason." Hadi puts the broom away.
+  - type: figure
+    asset: is-g03-broom
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why did Hadi sweep the floor?
+    options:
+    - id: k
+      text: So no one steps on crumbs
+      correct: true
+      feedback: Yes. He cared about others.
+    - id: b
+      text: So he can play with the broom
+      feedback: He said it was about crumbs.
+    - id: n
+      text: He did not know why
+      feedback: Hadi gave a clear reason.
+    unsure: Think about what Hadi told his aunt.
+    hint: He said what he wanted to stop.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *chore* is a small job that helps at home. An *intention* is why you do it.
+
+
+      The same chore can have many reasons. You may want a treat and also want others safe. Liking a treat or kind words is not bad.
+
+
+      A grown-up may ask you to help with a chore. You can think about who the help will serve. Then you can choose a kind reason. You can say no to a job that is not safe.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: Reasons and actions
+    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. So why we do a chore matters.
+  - type: gloss
+    term: chore
+  - type: gloss
+    term: intention
+  - type: example
+    title: Watch how
+    setup: Lina folds towels.
+    moves:
+    - label: A reason
+      text: She wants others to have clean towels.
+    - label: Another reason
+      text: She wants to finish fast.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows two reasons for one chore. A child can have both.
+  - type: figure
+    asset: hd-g03-u4-home-cards
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card shows a reason that cares for others?
+    options:
+    - id: h
+      text: To help others
+      correct: true
+      feedback: Yes. It thinks of others.
+    - id: t
+      text: To get a treat
+      feedback: That reason thinks about a treat.
+    - id: n
+      text: Neither card
+      feedback: One card talks of others.
+    unsure: Find the word others.
+    hint: Read both cards.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Rami sets the table. Which reason is kind?
+    options:
+    - id: k
+      text: So everyone can eat together.
+      correct: true
+      feedback: Yes. It thinks of others.
+    - id: p
+      text: So people will say he is best.
+      feedback: That reason is about praise.
+    - id: f
+      text: So he can use a big spoon.
+      feedback: That reason is about him.
+    unsure: Who does the kind reason help?
+    hint: Think of others.
+    reason:
+      prompt: Why is it kind?
+      options:
+      - id: o
+        text: It thinks of other people.
+        correct: true
+        feedback: Yes. Others are helped.
+      - id: l
+        text: It gets the job done fastest.
+        feedback: Speed is not the same as kindness.
+    retry:
+      prompt: Sana feeds the fish. Which reason is kind?
+      options:
+      - id: k
+        text: So the fish are not hungry.
+        correct: true
+        feedback: Yes. It cares for the fish.
+      - id: p
+        text: So she gets a gift.
+        feedback: A gift is nice. This one does not help the fish.
+      - id: s
+        text: So she can splash water.
+        feedback: Splashing does not care for the fish.
+recall:
+- id: hd-g03.u4.l13.r1
+  q: What is a chore?
+  a: A small job done to help at home.
+- id: hd-g03.u4.l13.r2
+  q: Can one chore have different reasons?
+  a: Yes, and you can choose a kind one.
+paper:
+  title: Chore card
+  text: Draw a thing used in a small chore. Write one kind reason under it.

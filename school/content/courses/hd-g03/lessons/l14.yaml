@@ -1,0 +1,154 @@
+id: hd-g03.u4.l14
+unit: hd-g03.u4
+number: 14
+slug: small-job-done-well
+title: The crayon box
+question: Can a small job be done well?
+outcome:
+  id: hd-g03.u4.o2
+  can: think of a reason before starting a small job
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g03/review-log.json" }
+terms:
+- id: pause
+  term: pause
+  plain: to stop for a short moment
+- id: intention
+  term: intention
+  plain: the reason you mean to do something
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: Crayons on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: A box of crayons lies open on the table. Two crayons are outside it. Yara looks at them. "I could just shove them in," she says. Then she stops. "I want them ready for the next person." She puts each crayon back gently.
+  - type: figure
+    asset: is-g03-crayons
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Yara do before putting the crayons back?
+    options:
+    - id: t
+      text: She stopped and thought of a reason.
+      correct: true
+      feedback: Yes. Then she did the job gently.
+    - id: h
+      text: She hid the crayons.
+      feedback: She put them back.
+    - id: b
+      text: She drew on the table.
+      feedback: The story does not say that.
+    unsure: Think about the word stops.
+    hint: What did she say next?
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *pause* means to stop for a short moment. In that moment you can think. Ask, why am I doing this?
+
+
+      That answer is your *intention*. You may not be sure, and that is fine. A small job can still be done with care. A kind reason can come first.
+
+
+      A small job might be folding one cloth. It might be putting away one book. You can do it with care. Your reason can help you stay gentle. Then you can begin when you are ready.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: Think of why
+    teach: You met this report in Unit 3. Umar ibn al-Khattab told it. Today you try it with a small job.
+  - type: gloss
+    term: pause
+  - type: gloss
+    term: intention
+  - type: example
+    title: Watch how
+    setup: Noah must water one small plant.
+    moves:
+    - label: Pause
+      text: He thinks, I want the plant to live.
+    - label: Do
+      text: He pours the water slowly.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows three steps for a small job.
+  - type: figure
+    asset: hd-g03-u4-job-strip
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which step comes just after Pause?
+    options:
+    - id: r
+      text: Choose a reason
+      correct: true
+      feedback: Yes. It is step two.
+    - id: d
+      text: Do the job
+      feedback: That is step three.
+    - id: n
+      text: Put the crayons back
+      feedback: That is the job itself. It is the last step.
+    unsure: Look at the number on each card.
+    hint: Find Pause first. Then follow the arrow.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Kim is about to tidy the books. What can she do first?
+    options:
+    - id: p
+      text: Pause and think of a kind reason.
+      correct: true
+      feedback: Yes. Then she can begin.
+    - id: r
+      text: Rush and pile them up.
+      feedback: Rushing skips the thinking.
+    - id: w
+      text: Wait until tomorrow.
+      feedback: Waiting does not choose a reason.
+    unsure: Think of Yara.
+    hint: Read the story again. What happened first?
+    reason:
+      prompt: Why pause first?
+      options:
+      - id: why
+        text: It helps her choose a reason.
+        correct: true
+        feedback: Yes. The reason comes before.
+      - id: slow
+        text: Slow jobs are always better.
+        feedback: The point is the reason.
+    retry:
+      prompt: Theo is about to wash a cup. What can he do first?
+      options:
+      - id: p
+        text: Think, why am I washing it?
+        correct: true
+        feedback: Yes. That is a pause.
+      - id: s
+        text: Splash the water.
+        feedback: Splashing skips the thinking.
+      - id: h
+        text: Hide the cup.
+        feedback: Hiding is not the job.
+recall:
+- id: hd-g03.u4.l14.r1
+  q: What does pause mean?
+  a: To stop for a short moment.
+- id: hd-g03.u4.l14.r2
+  q: What can you ask before a job?
+  a: Why am I doing this?
+paper:
+  title: Before I start
+  text: 'Write the three steps: pause, reason, do. Draw a thing for a small job next to them.'
