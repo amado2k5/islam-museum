@@ -2312,3 +2312,10 @@ No approval is granted. A revised draft needs a focused re-review and independen
 ## Supplement: confirmation after the revision
 
 It called the changes sound in principle and raised IH-G01-140 to 142, all fixed (see the log).
+
+### Findings raised at confirmation
+
+Recorded by the signing AI from the reviewer's answer in the same chat; these lines are its summaries, not the reviewer's words.
+
+- **IH-G01-141** (medium): Cite Qur'an 2:144 and say Muslims worship Allah facing the Ka'bah
+- **IH-G01-142** (medium): Do not say sadness is wrong or children must give up needs

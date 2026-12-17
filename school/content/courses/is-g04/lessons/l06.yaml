@@ -1,0 +1,124 @@
+id: is-g04.u2.l6
+unit: is-g04.u2
+number: 6
+slug: part-by-part
+title: Part by part
+question: Did it all come on one day?
+outcome:
+  id: is-g04.u2.o2
+  can: compare a book read in one go with one given in parts
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
+terms:
+  - { id: interval, term: interval, plain: "a space of time between two things" }
+  - { id: recite, term: recite, plain: "to say words aloud from memory or from a book" }
+  - { id: part, term: part, plain: "one piece of a whole thing" }
+sources: ["q:17:106"]
+steps:
+  - id: open
+    title: Two ways to get a story
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia gets a whole letter in one day. Karim gets small pieces of a letter at different times. They arrive differently.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How do you think the Qur'an came to Prophet Muhammad?
+        options:
+          - { id: parts, text: "In parts, over time.", correct: true, feedback: "Yes. It came part by part, not all at once." }
+          - { id: once, text: "All on one night, as one whole book.", feedback: "Many people think of a whole book. The verse you will read says more." }
+          - { id: printed, text: "A new part every day, always the same size.", feedback: "It did come in parts. The lesson gives no fixed day or size." }
+        unsure: "Think about Karim's story. Which way does it remind you of?"
+        hint: "Ask: must a long message arrive all together?"
+  - id: read
+    title: The verse
+    minutes: 3
+    blocks:
+      - { type: figure, asset: is-g04-pic-stepping-stones, caption: "Crossing one step at a time, with spaces between." }
+      - type: source
+        ref: "q:17:106"
+        teach_heading: What this verse tells
+        teach: |
+          This verse says Allah divided the Qur'an into parts. Prophet Muhammad was to recite it to people at intervals. Allah sent it down by revelation, part after part.
+        applies: |
+          So it did not all arrive on one day.
+      - type: gloss
+        term: part
+      - type: gloss
+        term: recite
+      - type: gloss
+        term: interval
+      - type: text
+        text: |
+          Muslims say it came over years. While Prophet Muhammad lived, people learned parts by heart and wrote them down. Muslims say that after he died, the written parts were gathered into one book.
+      - type: text
+        text: |
+          Picture two messages. One arrives all at once. The other arrives in small pieces at different times.
+
+          The picture shows five boxes only as an example. The verse gives no number, size or order of parts.
+
+          Verse 17:106 speaks of parts and intervals. An interval is a space of time between two things.
+
+          To recite is to say words aloud. Prophet Muhammad recited the parts to people.
+
+          Parts can be learned one at a time. People have time to think about each one.
+      - type: figure
+        asset: is-g04-u2-parts
+  - id: try
+    title: Compare the two
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Is a song learned in one morning the same as a song learned over weeks?"
+        moves:
+          - { label: One go, text: "All the lines come together." }
+          - { label: In parts, text: "One line at a time, with space between. There is time to learn each." }
+      - type: sort
+        id: compare
+        evidence: guided
+        prompt: Put each sentence in the right box.
+        categories:
+          - { id: one, label: In one go }
+          - { id: parts, label: In parts }
+        items:
+          - { id: i1, text: "The whole box arrives on Monday.", category: one, feedback: "Everything comes at once." }
+          - { id: i2, text: "One page arrives, then another later.", category: parts, feedback: "There is a space between them." }
+          - { id: i3, text: "The verses were recited at intervals.", category: parts, feedback: "Verse 17:106 speaks of intervals." }
+          - { id: i4, text: "A film is shown from start to end.", category: one, feedback: "It is all given in one sitting." }
+        hint: "Ask: is there a space of time between the pieces?"
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Sam says the Qur'an fell as one printed book. What should he change?
+        options:
+          - { id: parts, text: "It came in parts and was later gathered into a book.", correct: true, feedback: "Yes. The verse tells of parts. Muslims tell how they were gathered." }
+          - { id: day, text: "It came all at once and was copied later.", feedback: "Copying came into it, but the verse says it came at intervals." }
+          - { id: nothing, text: "Nothing was written until it was all one book.", feedback: "Muslims say people wrote parts down before they were gathered." }
+        reason:
+          prompt: Which words in the lesson show this?
+          options:
+            - { id: intervals, text: "The verse speaks of parts and intervals.", correct: true, feedback: "Right. That is your evidence." }
+            - { id: thick, text: "The verse says to recite it to people.", feedback: "It does. Which word tells about time?" }
+            - { id: old, text: "The verse calls it a Qur'an.", feedback: "That is its name. Look for a word about time." }
+        unsure: "What did verse 17:106 say about how it came?"
+        hint: "Ask which word in the verse tells about time."
+        retry:
+          prompt: "A club gets one new badge each month. Is that in one go, or in parts?"
+          options:
+            - { id: parts, text: "In parts, with time between.", correct: true, feedback: "Yes. There is a space between each badge." }
+            - { id: one, text: "In one go, since they are all badges.", feedback: "Being the same kind of thing does not mean they arrive together." }
+recall:
+  - { id: is-g04.u2.l6.r1, q: "What does verse 17:106 say about how the Qur'an came?", a: "Allah divided it into parts and sent it at intervals." }
+  - { id: is-g04.u2.l6.r2, q: "What happened to the parts later?", a: "People learned and wrote them. Muslims say they were gathered into one book later." }
+paper:
+  title: A line of parts
+  text: |
+    Draw a long line. Draw five small boxes on it with spaces between. Write Parts over time above the line.

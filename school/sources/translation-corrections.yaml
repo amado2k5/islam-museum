@@ -23,6 +23,7 @@ method: >-
   and each was then read on the page image itself. Capital letters and punctuation were not compared
   and are shown as the digital file has them.
 also_checked:
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), Grade 2. No person has repeated this check.", verses: "1:1-7, 2:83, 2:127, 2:185, 2:2, 4:86, 9:40, 14:37, 14:41, 17:78, 20:14, 30:17-18, 59:9, 64:13, 65:3, 74:4, 113:1-5, 114:1-6", how: "Compared with the text layer of the same scan. 20:14 and 64:13 differed and were read on the page images; other differences were errors of the text layer." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "18:1-98, 18:102-110", how: "Compared word by word with the text layer of the same scan, ignoring capital letters and punctuation. Where a difference remained, the page image was read. Eight verses differed: 18:7, 8, 14, 31, 37, 55, 57 and 110." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "67:6-11, 104:1-9", how: "Compared with the text layer of the same scan; the segments that did not match were errors of the text layer." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "33:40, 60:10", how: "Compared with the text layer of the same scan; segments that did not match are page breaks or footnote marks." }
@@ -39,6 +40,7 @@ also_checked:
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), writing Qur'an 9. No person has repeated this check.", verses: "12:1-22, 12:36-49, 12:54-88, 12:93-101, 12:111", how: "Compared word by word with the text layer of the same scan, then each difference read on the page image. 12:1, 12:13, 12:22, 12:69, 12:78 and 12:101 differed." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "21:78-79, 38:26", how: "Added for Qur'an 11. Compared with the text layer of the scan; 21:78 and 21:79 differ in the spelling of judgement and were read on the page image (page 334). 38:26 matched." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), Grade 12. No person has repeated this check.", verses: "2:83, 14:24-25, 17:53, 31:19, 41:33-34, 16:90, 35:28, 58:11, 96:1-5", how: "Compared word by word with the text layer of the same scan; 41:33 and 58:11 differed, were read on the page images and are corrected below." }
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:189, 3:97, 10:5, 14:1, 15:9, 17:106, 23:8, 97:1-5 (added for Islamic Studies 4)", how: "Compared word by word with the text layer of the same scan, ignoring capital letters and punctuation. Where a difference remained, the page image was read. Three verses differed: 17:106, 97:1 and 97:5." }
 corrections:
   - { ref: "67:22", file: "on a straight road", print: "on a beaten road", page: 600, leaf: 612 }
   - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
@@ -86,6 +88,11 @@ corrections:
   - { ref: "18:55", file: "that the judgment of", print: "that the judgement of", page: 301, leaf: 313 }
   - { ref: "18:57", file: "(to the Judgment)", print: "(to the Judgement)", page: 301, leaf: 313 }
   - { ref: "18:110", file: "your Allah is only One Allah", print: "your God is only One God", page: 306, leaf: 318 }
+  - { ref: "20:14", file: "There is no Allah save Me", print: "There is no God save Me", page: 318, leaf: 330 }
+  - { ref: "64:13", file: "There is no Allah save Him", print: "There is no God save Him", page: 589, leaf: 601 }
+  - { ref: "17:106", file: "that thou mayst recite", print: "that thou mayest recite", page: 292, leaf: 304 }
+  - { ref: "97:1", file: "on the Night of Predestination", print: "on the Night of Power", page: 661, leaf: 673 }
+  - { ref: "97:5", file: "(The night is)", print: "(That night is)", page: 661, leaf: 673 }
 # Read on the page and left as the digital file has it.
 not_changed:
   - { ref: "2:129", page: 40, note: "The printed page repeats \"the\" across a line break (\"art the / the Mighty, Wise\"), a slip of the printer. The digital file's single \"the\" is kept." }

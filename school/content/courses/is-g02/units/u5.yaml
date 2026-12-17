@@ -1,0 +1,291 @@
+id: is-g02.u5
+number: 5
+slug: unit-5
+title: Five times a day
+question: When do Muslims pray?
+intro: Muslims pray five times a day. The sun helps us see the times.
+lessons:
+- is-g02.u5.l17
+- is-g02.u5.l18
+- is-g02.u5.l19
+- is-g02.u5.l20
+likely_error: Thinking all prayers happen at the same time.
+repair: Each has its own time of day.
+summary_points:
+- There are five daily prayers.
+- Fajr comes at dawn.
+- Dhuhr and Asr come in the day.
+- Maghrib and Isha come at sunset and night.
+key_visual: is-g02-day-wheel
+handout:
+  title: Day wheel
+  task: Draw five sky places in a circle with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: is-g02.u5.inv
+  title: A paper day wheel
+  minutes: 10
+  brief: Make a wheel of five times.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami cuts a paper circle.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the five prayer times in order.
+      items:
+      - id: i1
+        text: Dawn
+        picture: is-g02-dawn
+      - id: i2
+        text: Midday
+        picture: is-g02-midday
+      - id: i3
+        text: Afternoon
+        picture: is-g02-afternoon
+      - id: i4
+        text: Sunset
+        picture: is-g02-sunset
+      - id: i5
+        text: Night
+        picture: is-g02-night
+      orders:
+      - - i1
+        - i2
+        - i3
+        - i4
+        - i5
+      why: Dawn, midday, afternoon, sunset, night.
+      hint: Follow the sun.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He puts a card on each time.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which card is for dawn?
+      options:
+      - id: a
+        text: Fajr.
+        picture: is-g02-dawn
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Isha.
+        picture: is-g02-night
+        feedback: Isha is at night.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+  product: A day wheel with five cards.
+  self_check:
+  - I drew five places.
+  - I named Fajr first.
+  - I named Isha last.
+  paper: Make the wheel on paper.
+checks:
+  a:
+    id: is-g02.u5.ca
+    title: Check A
+    items:
+    - id: is-g02.u5.ca.1
+      goal: is-g02.u5.o1
+      kind: recall
+      rationale: Checks count five stops across a day.
+      type: choice
+      prompt: How many daily prayers are there?
+      options:
+      - id: a
+        text: Five.
+        picture: is-g02-five-stones
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Two.
+        picture: is-g02-two-stones
+        feedback: Count again.
+      - id: c
+        text: One.
+        picture: is-g02-one-stone
+        feedback: Count again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u5.ca.2
+      goal: is-g02.u5.o2
+      kind: meaning
+      rationale: Checks place the dawn card on the day wheel.
+      type: choice
+      prompt: When is Fajr?
+      options:
+      - id: a
+        text: At dawn.
+        picture: is-g02-dawn
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At night.
+        picture: is-g02-night
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u5.ca.3
+      goal: is-g02.u5.o3
+      kind: source
+      rationale: Checks place the midday and afternoon cards.
+      show: q:30:17-18
+      type: choice
+      prompt: When does this verse speak of praise?
+      options:
+      - id: a
+        text: Night, morning, afternoon, noon.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only on holidays.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at each answer slowly.
+    - id: is-g02.u5.ca.4
+      goal: is-g02.u5.o4
+      kind: apply
+      rationale: Checks place the sunset and night cards.
+      type: choice
+      prompt: The sun is low and going down. Which prayer?
+      options:
+      - id: a
+        text: Maghrib.
+        picture: is-g02-sunset
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        picture: is-g02-dawn
+        feedback: Fajr is at dawn.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend says all prayers are at once. What helps?
+      options:
+      - id: a
+        text: Show the five times.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Agree with them.
+        feedback: Each has its time.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+  b:
+    id: is-g02.u5.cb
+    title: Check B
+    items:
+    - id: is-g02.u5.cb.1
+      goal: is-g02.u5.o1
+      kind: recall
+      rationale: Checks count five stops across a day.
+      type: choice
+      prompt: Which is the last daily prayer?
+      options:
+      - id: a
+        text: Isha.
+        picture: is-g02-night
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        picture: is-g02-dawn
+        feedback: Fajr is first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+    - id: is-g02.u5.cb.2
+      goal: is-g02.u5.o2
+      kind: meaning
+      rationale: Checks place the dawn card on the day wheel.
+      type: choice
+      prompt: Which daily prayer comes after Dhuhr?
+      options:
+      - id: a
+        text: Asr.
+        picture: is-g02-afternoon
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Fajr.
+        picture: is-g02-dawn
+        feedback: Fajr comes first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at each answer slowly.
+    - id: is-g02.u5.cb.3
+      goal: is-g02.u5.o3
+      kind: source
+      rationale: Checks place the midday and afternoon cards.
+      show: q:17:78
+      type: choice
+      prompt: What does this verse speak of at dawn?
+      options:
+      - id: a
+        text: Reciting and prayer.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Eating fruit.
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about what the lesson said.
+    - id: is-g02.u5.cb.4
+      goal: is-g02.u5.o4
+      kind: apply
+      rationale: Checks place the sunset and night cards.
+      type: choice
+      prompt: The sun has passed its highest point. Which prayer?
+      options:
+      - id: a
+        text: Dhuhr.
+        picture: is-g02-midday
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Isha.
+        picture: is-g02-night
+        feedback: No.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think back to the story.
+    - id: is-g02.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: 'A card with three places: what is missing?'
+      options:
+      - id: a
+        text: Two more places
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Nothing.
+        feedback: There are five.
+      unsure: That is fine. Look at the pictures again.
+      hint: Say the story again in your head.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/is-g02/review-log.json
