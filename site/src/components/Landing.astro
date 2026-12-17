@@ -16,6 +16,7 @@ import FutureStrip from "./FutureStrip.astro";
 import WorldStrip from "./WorldStrip.astro";
 import { viewpointPath } from "../lib/viewpoints";
 import { INTRO } from "../lib/islam-guide";
+import HomeAnswers from "./HomeAnswers.astro";
 import { ALL_LANGS, ui, fmt, WINGS, wingHref, NUM_LOCALE, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
 import { SITE, byId, href, graph, labelOf, summaryOf, realNodes } from "../lib/graph";
 import { wingCountLabel, explorePages, num } from "../lib/nav";
@@ -106,6 +107,7 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
       <p class="eyebrow">{T.landing.eyebrow}</p>
       <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>
       <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
+      <HomeAnswers lang={lang} />
       {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
       {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       <ViewpointArcade lang={lang} />

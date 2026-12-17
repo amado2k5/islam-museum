@@ -114,7 +114,7 @@ The static JSON API repeats the licence of each record in a `license` field. Att
    | `https://api.islam.museum/api/v1/khulafa.json` | Khulafa Browser: every caliph person record with roles and story_roles reigns |
    | `https://api.islam.museum/api/v1/khulafa/chains.json` | Khulafa Browser: the ordered succession chain of each caliphate, computed from story_roles reigns |
    | `https://api.islam.museum/api/v1/time-browser/index.json` | Time Browser: the subject index (id, kind, titles, node count, journey flag, span) |
-   | `https://islam.museum/llms.txt` | Plain-text index of every entry with its URL, for language models and crawlers |
+   | `https://islam.museum/llms.txt` | Short plain-text guide for language models and crawlers: where to start, the datasets and where every entry is listed |
    | `https://islam.museum/sitemap-index.xml` | Sitemap of every page in every language |
 3. **Build the API yourself** from a clone, which also gives you the derived files the site uses:
    ```bash
