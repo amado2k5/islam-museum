@@ -218,6 +218,14 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
 
+## Grade 5, `is-g05` released in the repository (17 December 2026, Claude Sonnet 5.5)
+
+Islamic Studies 5: 8 units, 32 lessons, 29 AI-made pictures and its own SVG diagrams. ChatGPT and Gemini read the
+whole review PDF (379 pages) and then a confirmation pass on the changed units; 228 findings are settled in
+`reviews/is-g05/review-log.json`. Signed off by an AI; no teacher or scholar has reviewed it and no child has tried
+it. Open points for a person: the fasting wording about maturity, "suhur is encouraged", the Ramadan start-date
+note, and the wrong options in Unit 4. A site-wide string ("Try the second set" also after form B) is a defect
+outside this course. Next: `hd-g05` (drafted on `school/grade5-wip`).
 ## Grade 1, 16 December 2026 (Claude Sonnet 5.5)
 
 - Grade 1 map and the five syllabi merged (amado2k5/islam-museum#11738).
@@ -263,3 +271,6 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 - `hd-g04` **released in the repository** on its AI review; `reviews/hd-g04/`, `docs/evidence/2026-12-16/checks-hd-g04.md`. Next: `ih-g04` (in review), `qr-g04`, `ar-g04`.
 
 **Grade 3, Hadith (`hd-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/hd-g03/`). No teacher or scholar has reviewed it and no child has tried it. Not deployed.
+- Grade 2, 17 December 2026: Hadith 2 (`hd-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 311 pages); `reviews/hd-g02/`. 95 findings: 84 fixed, 5 rejected with reasons, 6 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Islamic History (`ih-g02`).
+
+**Grade 3, Islamic History (`ih-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/ih-g03/`); ChatGPT did not check the revised copy. No teacher or scholar has reviewed it and no child has tried it. Not deployed.

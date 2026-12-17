@@ -1,0 +1,181 @@
+id: hd-g02.u8.l30
+unit: hd-g02.u8
+number: 30
+slug: scene-greeting
+title: Which scene greets?
+question: Which scene shows a good greeting?
+outcome:
+  id: hd-g02.u8.o2
+  can: match the greeting teaching to a reminder picture
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-12
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which picture can remind us of a hello?
+    options:
+    - id: a
+      text: Two speech bubbles.
+      picture: hd-g02-chat-bubbles
+      correct: true
+      feedback: Yes. Words that answer each other.
+    - id: b
+      text: A pot of soup.
+      picture: hd-g02-soup-pot
+      feedback: That reminds us of sharing.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-chat-bubbles
+  - type: story
+    text: 'A greeting can be shown in a picture.
+
+
+      Speech bubbles can show kind words.
+
+
+      One bubble greets and one answers.
+
+
+      A bicycle and shoes remind us who greets first.
+
+
+      A report speaks of greeting known and unknown people.
+
+
+      With new people, a grown-up stays beside us.
+
+
+      A door can be shut, and a home can still be kind.
+
+
+      Only your grown-up opens the outside door.
+
+
+      Sami chooses the two bubbles.
+
+
+      Lina chooses the bicycle and shoes.
+
+
+      Both can remind us of greeting.
+
+
+      Tell your grown-up why it fits.'
+  - type: example
+    title: Watch how
+    setup: Watch how to match.
+    moves:
+    - label: Teaching
+      text: Answer a greeting kindly.
+    - label: Picture
+      text: Two bubbles that answer.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-12
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the pictures.
+    categories:
+    - id: 'yes'
+      label: Reminds us of greeting
+    - id: 'no'
+      label: Reminds us of something else
+    items:
+    - id: i1
+      text: Two speech bubbles
+      category: 'yes'
+      feedback: Yes.
+      picture: hd-g02-chat-bubbles
+    - id: i2
+      text: A bicycle beside shoes
+      category: 'yes'
+      feedback: Yes. Who greets first.
+      picture: hd-g02-bicycle
+    - id: i3
+      text: A pot of soup
+      category: 'no'
+      feedback: This reminds us of sharing.
+      picture: hd-g02-soup-pot
+    hint: Which lesson does each one remind you of?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which picture fits "greet back"?
+    options:
+    - id: a
+      text: Two speech bubbles, one answering.
+      picture: hd-g02-chat-bubbles
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A pot of soup.
+      picture: hd-g02-soup-pot
+      feedback: This reminds us of sharing.
+    - id: c
+      text: Two cups on a table.
+      picture: hd-g02-two-cups
+      feedback: This does not show an answer.
+    unsure: That is fine. Listen to the story again.
+    hint: Think back to the story.
+    retry:
+      prompt: A scene shows a bike beside walking shoes. Which teaching?
+      options:
+      - id: a
+        text: The rider greets the walker.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Share soup with neighbours.
+        feedback: The scene has no food.
+      - id: c
+        text: Ask three times at a door.
+        feedback: The scene has no door.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say why the picture reminds you of greeting.
+recall:
+- id: hd-g02.u8.l30.r1
+  q: What picture reminds us of a hello?
+  a: Two speech bubbles.
+- id: hd-g02.u8.l30.r2
+  q: In the report, who greets first, rider or walker?
+  a: The rider.
+paper:
+  title: Greeting picture
+  text: 'Draw two speech bubbles: a hello and an answer.'
+adult_note: Praise your child for a reason, not just a pick.

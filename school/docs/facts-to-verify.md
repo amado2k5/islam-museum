@@ -533,3 +533,9 @@ No person has checked any of these.
 - The moon-shape order as seen from the north.
 - `is-g04` after review: that the Prophet\'s night-of-first-revelation fear is told calmly; the statement that children who are not old enough need not fast; the Zakat al-Fitr differences (timing, money); Hajj once in a life for those able; the meaning of Eid al-Adha is left out because no source in the course states it.
 - `hd-g04` after review: the chain of al-Bukhari 6094 names only Abdullah; "cheating is not his way" is a restatement of Muslim 102; safety wording for animals and wells; the Qur'an plain-English notes.
+
+## Hadith 2 (`hd-g02`), 17 December 2026: for a teacher and a scholar
+
+1. Sahih al-Bukhari 95, 5049, 6232, 6247, read in an English dataset only; whether the door clause of 95 and 6245 are kept apart enough.
+2. The salam phrases and their meaning.
+3. The safety lines, for a safeguarding reader.

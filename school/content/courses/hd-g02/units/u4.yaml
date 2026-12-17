@@ -1,0 +1,259 @@
+id: hd-g02.u4
+number: 4
+slug: unit-4
+title: Who says hello first
+question: Who greets first in the report?
+intro: In the report, the rider greets the walker. The walker greets the one sitting. The few greet the many.
+lessons:
+- hd-g02.u4.l13
+- hd-g02.u4.l14
+- hd-g02.u4.l15
+- hd-g02.u4.l16
+likely_error: Thinking only one person is allowed to start.
+repair: The report shows who starts. Anyone may still greet.
+summary_points:
+- The rider greets the walker.
+- The walker greets the one sitting.
+- The smaller group greets first.
+- Anyone may start a kind hello.
+key_visual: hd-g02-bicycle
+handout:
+  title: Act it out
+  task: Act a rider, a walker and a sitter with toys.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: hd-g02.u4.inv
+  title: Who goes first
+  minutes: 10
+  brief: Act out who says hello first.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar rides his toy cart past Sami, who walks.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: In the report, who speaks first?
+      options:
+      - id: a
+        text: The rider
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The one walking
+        feedback: The walker may answer. The report asks the rider.
+      unsure: That is fine. Read the step above again.
+      hint: Think back to the report.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami walks past Grandpa, who sits in a chair.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: In the report, who speaks first?
+      options:
+      - id: a
+        text: The walker
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The one sitting
+        feedback: Grandpa may answer. The report asks the walker.
+      unsure: That is fine. Read the step above again.
+      hint: Think back to the report.
+  product: A little act.
+  self_check:
+  - I showed the rider.
+  - I showed the walker.
+  - I showed the one sitting.
+  paper: Draw a bike and shoes.
+checks:
+  a:
+    id: hd-g02.u4.ca
+    title: Check A
+    items:
+    - id: hd-g02.u4.ca.1
+      goal: hd-g02.u4.o1
+      kind: recall
+      rationale: Checks say that in the report the rider greets the walker.
+      type: choice
+      prompt: In the report, who greets first, rider or walker?
+      options:
+      - id: a
+        text: The rider
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The walker
+        feedback: The walker may answer. The report asks the rider.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Think back to the lessons.
+    - id: hd-g02.u4.ca.2
+      goal: hd-g02.u4.o2
+      kind: meaning
+      rationale: Checks say that in the report the walker greets the one sitting.
+      type: choice
+      prompt: In the report, who greets first, walker or sitter?
+      options:
+      - id: a
+        text: The walker
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The sitter
+        feedback: The sitter may answer. The report asks the walker.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Think back to the lessons.
+    - id: hd-g02.u4.ca.3
+      goal: hd-g02.u4.o3
+      kind: source
+      rationale: Checks say that in the report the smaller group greets first.
+      show: h:bukhari-6232
+      type: choice
+      prompt: This report says who greets the big group?
+      options:
+      - id: a
+        text: The small group
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Another big group
+        feedback: The report speaks of the fewer ones.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Think back to the lessons.
+    - id: hd-g02.u4.ca.4
+      goal: hd-g02.u4.o4
+      kind: apply
+      rationale: Checks choose a kind way to start a hello.
+      type: choice
+      prompt: You walk past Grandpa, who is awake. What is kind?
+      options:
+      - id: a
+        text: Say hello first
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Run past and make him jump
+        feedback: That could startle him.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Picture yourself there.
+    - id: hd-g02.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Nobody speaks first. What helps?
+      options:
+      - id: a
+        text: Say hello kindly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Make a rude face
+        feedback: That may upset them. A hello is kinder.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Picture yourself there.
+  b:
+    id: hd-g02.u4.cb
+    title: Check B
+    items:
+    - id: hd-g02.u4.cb.1
+      goal: hd-g02.u4.o1
+      kind: recall
+      rationale: Checks say that in the report the rider greets the walker.
+      type: choice
+      prompt: Two friends meet five. In the report, who greets first?
+      options:
+      - id: a
+        text: The two friends
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The five
+        feedback: Five is more than two.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Count each group.
+    - id: hd-g02.u4.cb.2
+      goal: hd-g02.u4.o2
+      kind: meaning
+      rationale: Checks say that in the report the walker greets the one sitting.
+      type: choice
+      prompt: What does few mean?
+      options:
+      - id: a
+        text: A small number
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A big number
+        feedback: A big number is called many.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Think back to the lessons.
+    - id: hd-g02.u4.cb.3
+      goal: hd-g02.u4.o3
+      kind: source
+      rationale: Checks say that in the report the smaller group greets first.
+      show: h:bukhari-6232
+      type: choice
+      prompt: Whose greeting does this report speak of?
+      options:
+      - id: a
+        text: Riders, walkers and groups
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only people at home
+        feedback: It speaks of riders, walkers and groups.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Think back to the lessons.
+    - id: hd-g02.u4.cb.4
+      goal: hd-g02.u4.o4
+      kind: apply
+      rationale: Checks choose a kind way to start a hello.
+      type: choice
+      prompt: You ride past your friend, who walks. Who starts?
+      options:
+      - id: a
+        text: You, the rider
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Your friend
+        feedback: Your friend may answer. The report asks the rider.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Picture yourself there.
+    - id: hd-g02.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new girl is alone and Mum is near. What?
+      options:
+      - id: a
+        text: Say hello, if you want
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tell her to go away
+        feedback: That may hurt her. A hello is kinder.
+      unsure: That is fine. Ask your grown-up to read it with you.
+      hint: Picture yourself there.
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json

@@ -1,0 +1,136 @@
+id: is-g05.u4.l15
+unit: is-g05.u4
+number: 15
+slug: ease-not-hardship
+title: Ease, not hardship
+question: How does the passage speak of ease?
+outcome:
+  id: is-g05.u4.o15
+  can: restate that Qur'an 2:185 says Allah desires ease and not hardship
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: ease, term: ease, plain: "something being easier and not too hard to bear" }
+  - { id: hardship, term: hardship, plain: "something very hard to go through" }
+  - { id: ramadan, term: Ramadan, plain: "a month in the Muslim year when many Muslims fast" }
+sources: ["q:2:185"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sana sees two ways up to a garden door. One has steep steps. One has a gentle slope. Her grandmother takes the slope.
+      - type: figure
+        asset: is-g05-pic-ramp-and-steps
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A passage about fasting speaks of ease. What might it say?
+        options:
+          - { id: ease, text: "That Allah wants ease for people, not hardship.", correct: true, feedback: "Yes. You will find these words in the passage." }
+          - { id: hard, text: "That the harder a thing is, the better it always is.", feedback: "Some good things take effort. Read what this passage says about ease." }
+          - { id: none, text: "That fasting has nothing to do with ease.", feedback: "The passage speaks about both fasting and ease." }
+        unsure: "Think about the slope and the steps. Which one is easier?"
+        hint: "The word ease is the clue."
+
+  - id: read
+    title: Read the passage
+    minutes: 4
+    blocks:
+      - type: text
+        text: "In plain words: the Qur'an came in Ramadan. Sick people and travellers may fast later, because Allah wants ease."
+      - type: source
+        ref: "q:2:185"
+        teach_heading: What the passage says
+        teach: "The passage also says those present for the month are to fast it. Other conditions still apply."
+        applies: |
+          Being present is not enough on its own. Other conditions, such as maturity, still apply. Our question is about ease.
+      - type: gloss
+        term: ramadan
+      - type: gloss
+        term: ease
+      - type: gloss
+        term: hardship
+      - type: figure
+        asset: is-g05-u4-passage-parts
+      - type: text
+        text: |
+          Here ease is given as a reason. The sick and the traveller may do the days later. Some people cannot make up days. Grown-ups ask a scholar about that.
+
+          Ease does not mean that fasting takes no effort.
+      - type: text
+        text: |
+          Think of the garden door with two ways up. Both reach the door. Some people need the ramp, because steps would stop them. The picture only helps us think about ease.
+
+          When you restate, keep both halves of the line. Say what Allah desires, and say what Allah does not desire.
+      - type: safety
+        title: Who fasts?
+        text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
+      - type: example
+        title: A worked example
+        setup: "Owais restates the line about ease."
+        moves:
+          - { label: Who wants it, text: "Allah." }
+          - { label: What Allah wants, text: "Ease for you." }
+          - { label: What Allah does not want, text: "Hardship for you." }
+
+  - id: try
+    title: Sort the parts
+    minutes: 2
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which sentences does the passage say?
+        categories:
+          - { id: says, label: The passage says it }
+          - { id: no, label: The passage does not say it }
+        items:
+          - { id: s1, text: "Allah desires ease for you.", category: says, feedback: "Yes. These words are in the verse." }
+          - { id: s2, text: "A traveller fasts the same number of other days.", category: says, feedback: "Yes. The verse says this about a journey." }
+          - { id: s3, text: "Fasting is never an effort.", category: no, feedback: "The verse speaks of ease, but does not say there is no effort." }
+          - { id: s4, text: "Hardship is what Allah wants.", category: no, feedback: "The verse says the opposite." }
+        hint: "Look for each sentence in the verse or its plain meaning."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hamza's friend says, "If it is hard, it must be what Allah wants for me."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer keeps to the passage?
+        options:
+          - { id: ease, text: "The passage says Allah desires ease, not hardship, for you.", correct: true, feedback: "Yes. It gently sets the passage's own words against the claim." }
+          - { id: agree, text: "Yes, the passage says Allah wants hard things.", feedback: "Read the line about ease again." }
+          - { id: none, text: "The passage says nothing about hard things.", feedback: "It does. It names hardship." }
+        reason:
+          prompt: Which reason is from the passage?
+          options:
+            - { id: words, text: "It says ease is desired and hardship is not.", correct: true, feedback: "Yes. That is the reason the verse gives." }
+            - { id: skip, text: "It says nobody needs to fast.", feedback: "The verse does not say this." }
+            - { id: kids, text: "It tells the age when children must fast.", feedback: "No age is given here." }
+        unsure: "What did the verse say Allah desires?"
+        hint: "Find the two words that are opposites."
+        retry:
+          prompt: "Another one. A card says, \"Allah desires ease, so every rule is gone.\" What is wrong?"
+          options:
+            - { id: more, text: "The verse also tells those present to fast the month.", correct: true, feedback: "Yes. Ease does not remove the whole passage." }
+            - { id: ease, text: "The verse does not mention ease at all.", feedback: "It does mention ease." }
+            - { id: right, text: "Nothing is wrong with the card.", feedback: "Read the start of the passage again." }
+
+recall:
+  - { id: is-g05.u4.l15.r1, q: "What does Qur'an 2:185 say Allah desires for you?", a: "Ease, and not hardship." }
+  - { id: is-g05.u4.l15.r2, q: "What does the passage say a sick person or traveller does?", a: "Fasts the same number of other days." }
+
+paper:
+  title: On paper
+  text: |
+    Draw a reason card with two halves. Write Ease on one half and Hardship on the other. Under Ease, write what the passage says in your own words.

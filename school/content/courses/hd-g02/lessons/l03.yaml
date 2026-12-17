@@ -1,0 +1,174 @@
+id: hd-g02.u1.l3
+unit: hd-g02.u1
+number: 3
+slug: rushed-message
+title: When we rush
+question: What happens when we rush?
+outcome:
+  id: hd-g02.u1.o3
+  can: match a rushed message to a mix-up
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-95
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend hears only half a rule. What may happen?
+    options:
+    - id: a
+      text: A mix-up.
+      correct: true
+      feedback: Yes. Words get missed.
+    - id: b
+      text: The game goes just as planned.
+      feedback: A missing half can change the game.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-red-ball
+  - type: story
+    text: 'Lina is in a hurry.
+
+
+      She runs past and says, "Bring the red ball."
+
+
+      Sami hears only, "Bring the ball."
+
+
+      He brings the blue ball.
+
+
+      Rushing made a mix-up.
+
+
+      Nobody is in trouble.
+
+
+      Lina says it slowly this time.
+
+
+      "Please bring the red ball."
+
+
+      Now Sami brings the right one.
+
+
+      Prophet Muhammad repeated words so people understood.
+
+
+      Lina remembers that and takes her time.
+
+
+      Slow and clear words can help.
+
+
+      Sami is happy to try again.'
+  - type: example
+    title: Watch how
+    setup: Watch the mix-up.
+    moves:
+    - label: Rush
+      text: Lina speaks fast.
+    - label: Mix-up
+      text: Sami brings the blue ball.
+    - label: Fix
+      text: Lina says it slowly.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-95
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the story in order.
+    items:
+    - id: i1
+      text: Lina rushes
+    - id: i2
+      text: Sami brings the blue ball
+    - id: i3
+      text: Lina says it slowly
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First the rush, then the mix-up, then the fix.
+    hint: Tell the story again in your head.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You must tell Mum a message. What helps?
+    options:
+    - id: a
+      text: Speak slowly and clearly.
+      correct: true
+      feedback: Yes. Clear words help.
+    - id: b
+      text: Say it fast before you forget.
+      feedback: Fast words can get mixed up.
+    - id: c
+      text: Say only the last word.
+      feedback: Mum needs the whole message.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: A message was mixed up. What can you do?
+      options:
+      - id: a
+        text: Ask to hear it again.
+        correct: true
+        feedback: Yes. Asking is good.
+      - id: b
+        text: Guess what was meant and go.
+        feedback: A guess may be wrong.
+      - id: c
+        text: Say it was your friend's mistake.
+        feedback: Blame does not fix the message.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one message slowly.
+  - type: figure
+    asset: hd-g02-red-ball
+recall:
+- id: hd-g02.u1.l3.r1
+  q: What did Sami bring?
+  a: The blue ball.
+- id: hd-g02.u1.l3.r2
+  q: What helps?
+  a: Slow, clear words.
+paper:
+  title: Two balls
+  text: Draw a red ball and a blue ball.
+adult_note: Play the mix-up with two toys. Nobody is to blame.

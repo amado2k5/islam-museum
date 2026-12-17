@@ -1,0 +1,181 @@
+id: hd-g02.u8.l31
+unit: hd-g02.u8
+number: 31
+slug: scene-neighbour
+title: Which scene cares?
+question: Which scene shows care for a neighbour?
+outcome:
+  id: hd-g02.u8.o3
+  can: match the neighbour teaching to a picture
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/hd-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- h:bukhari-6018
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Mum hands a neighbour a covered pot of soup. What does it show?
+    options:
+    - id: a
+      text: Sharing a pot of soup with care.
+      picture: hd-g02-soup-pot
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Leaving a mess by their door.
+      picture: is-g02-door
+      feedback: Mum is giving, not leaving a mess.
+    unsure: That is fine. The story will help you.
+    hint: Picture yourself there. What would you try?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-soup-pot
+  - type: story
+    text: 'A report says not to hurt a neighbour.
+
+
+      A picture can help us remember that.
+
+
+      A pot of soup can show sharing.
+
+
+      Mum carries it and hands it over.
+
+
+      A quiet game can show care too.
+
+
+      Neighbours may be resting.
+
+
+      Everyday sounds are fine.
+
+
+      Shouting by their window on purpose is not.
+
+
+      Omar sees a picture of a soup pot.
+
+
+      He says, "Someone shared."
+
+
+      Lina sees a quiet corner.
+
+
+      "We can play quietly," she says.
+
+
+      Every home shows care in its own way.'
+  - type: example
+    title: Watch how
+    setup: Watch how to read a picture.
+    moves:
+    - label: See
+      text: A pot of soup.
+    - label: Say
+      text: It shows sharing.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-6018
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the scenes.
+    categories:
+    - id: 'yes'
+      label: Care
+    - id: 'no'
+      label: Could disturb
+    items:
+    - id: i1
+      text: A pot of soup for next door
+      category: 'yes'
+      feedback: Yes.
+      picture: hd-g02-soup-pot
+    - id: i2
+      text: A quiet game at bedtime
+      category: 'yes'
+      feedback: Yes. Others can rest.
+      picture: is-g02-window-light
+    - id: i3
+      text: A ball that could break their window
+      category: 'no'
+      feedback: The glass could break.
+      picture: is-g02-broken-toy
+    hint: Imagine living next to it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which fits "let neighbours rest"?
+    options:
+    - id: a
+      text: A quiet game at night.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A ball thumping on their wall.
+      feedback: The thumps may bother them.
+    - id: c
+      text: A noisy game by their window.
+      feedback: Noise by a window can disturb.
+    unsure: That is fine. Listen to the story again.
+    hint: Picture yourself there. What would you try?
+    retry:
+      prompt: Mum hands soup to a neighbour. Which teaching?
+      options:
+      - id: a
+        text: Share a pot of soup with a neighbour.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Greet three times.
+        feedback: The soup shows food, not words.
+      - id: c
+        text: The rider greets first.
+        feedback: There is no rider here.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say why the soup pot shows care.
+recall:
+- id: hd-g02.u8.l31.r1
+  q: What can a soup pot remind us of?
+  a: Sharing with care.
+- id: hd-g02.u8.l31.r2
+  q: How can we let neighbours rest?
+  a: Play quietly when they sleep.
+paper:
+  title: Soup scene
+  text: Draw a soup pot and two bowls.
+adult_note: Everyday noise is fine. Care is about the choices we make.

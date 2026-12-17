@@ -1,0 +1,140 @@
+id: is-g05.u8.l29
+unit: is-g05.u8
+number: 29
+slug: what-is-shared
+title: Name what is shared
+question: What is shared in your case?
+outcome:
+  id: is-g05.u8.o29
+  can: name the shared thing, the people and what each one needs
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: resource, term: resource, plain: "something people use, such as water, time, space or tools" }
+  - { id: case, term: case, plain: "a small story with a problem to think about" }
+sources: ["q:4:58"]
+
+steps:
+  - id: open
+    title: A crowded art table
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The art club has one long table. Today three pupils want it. Hana has a wide poster to paint. Bilal wants to cut small paper shapes. Zaid has a small clay pot to dry.
+      - type: text
+        text: |
+          Everyone begins to talk at once. Hana spreads out her paper. Bilal reaches for the scissors. Zaid holds his pot and looks for a safe spot. How can you sort this out? Start by naming what you can see. Keep the choosing for later. A clear list helps everyone. Read the story once more if you need to.
+      - type: figure
+        asset: is-g05-pic-art-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is being shared here?
+        options:
+          - { id: table, text: The space on the table., correct: true, feedback: "Yes. All three want room on the same table." }
+          - { id: pupils, text: The three pupils., feedback: "The pupils are the ones sharing. Think about what they all want." }
+          - { id: poster, text: "Hana's poster.", feedback: "The poster belongs to Hana's work. Look for what all three want." }
+        unsure: Which one thing do all three want to use?
+        hint: Think about what the three pupils all want.
+
+  - id: read
+    title: Read about a trust
+    minutes: 3
+    blocks:
+      - type: text
+        text: "In plain words: give back what was trusted to you, and judge between people justly."
+      - type: source
+        ref: "q:4:58"
+        teach: "Look for two duties in this verse: one about trusts and one about judging."
+        applies: |
+          A club table is looked after together. The verse does not speak about art tables. It does ask for justice.
+      - type: text
+        text: |
+          Start a sharing *case* with three questions. What is the *resource*? Who wants to use it? What does each one need? A need helps someone do their task. A wish is something nice to have. Also ask about deadlines and rules already agreed. Do not choose a rule yet.
+      - type: gloss
+        term: case
+      - type: gloss
+        term: resource
+      - type: figure
+        asset: is-g05-u8-case-map
+      - type: example
+        title: A worked example
+        setup: "Two classes use one small patch of grass at break."
+        moves:
+          - { label: Resource, text: "The patch of grass." }
+          - { label: People, text: "The younger class and the older class." }
+          - { label: Needs, text: "One needs open space for a team task. One needs a still spot." }
+
+  - id: try
+    title: Sort the facts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Put each card in the right group.
+        categories:
+          - { id: thing, label: Shared thing }
+          - { id: people, label: People }
+          - { id: need, label: A need }
+        items:
+          - { id: i1, text: The long art table, category: thing, feedback: "It is the thing all three want." }
+          - { id: i2, text: "Hana, Bilal and Zaid", category: people, feedback: "They are the ones sharing." }
+          - { id: i3, text: Hana needs a wide space for her poster., category: need, feedback: "This says what Hana must have to work." }
+          - { id: i4, text: Zaid needs a still corner for his clay pot., category: need, feedback: "This says what Zaid must have." }
+          - { id: i5, text: Bilal needs a small space to cut paper safely., category: need, feedback: "This says what Bilal must have to work." }
+        hint: Ask whether the card names a thing, a person or what someone must have.
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Why learn the needs before choosing a rule?
+        options:
+          - { id: fit, text: A rule should fit what people must have., correct: true, feedback: "Yes. A rule made too early may not fit." }
+          - { id: long, text: It makes the job take longer., feedback: "It may take a minute, but that is not the reason." }
+          - { id: same, text: So everyone gets exactly the same space., feedback: "Equal space may not suit different jobs." }
+        unsure: What might go wrong if Hana got a tiny corner?
+        hint: Think about a rule that ignores the wide poster.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: hose
+        evidence: independent
+        prompt: "Two neighbours use one garden hose. One has a few pots. One has a long vegetable bed. Which list names the case correctly?"
+        options:
+          - { id: right, text: "Resource: the hose. People: the two neighbours. Needs: water for pots and for a long bed.", correct: true, feedback: "Yes. It names the thing, the people and the needs." }
+          - { id: rule, text: "Resource: the hose. People: the neighbours. Needs: take turns.", feedback: "Taking turns is a rule, not a need." }
+          - { id: swap, text: "Resource: the pots. People: the bed. Needs: the hose.", feedback: "The pots and the bed are not the people. Check each part." }
+        reason:
+          prompt: Why is that list useful?
+          options:
+            - { id: know, text: It shows what you must know before choosing., correct: true, feedback: "Yes. Now a fair rule can be chosen." }
+            - { id: end, text: It ends the problem at once., feedback: "Naming the parts is only the start." }
+            - { id: blame, text: It shows who is wrong., feedback: "Nobody in this case has to be wrong." }
+        unsure: Look for the thing that both people want to use.
+        hint: A need is what someone must have. A rule says what to do.
+        retry:
+          prompt: "A new one. Two children want one skipping rope. One must practise today for a show. One would like to play. Which is a need?"
+          options:
+            - { id: need, text: One child needs time today to practise., correct: true, feedback: "Yes. It says what the child must have." }
+            - { id: rope, text: The skipping rope., feedback: "The rope is the shared thing, not a need." }
+            - { id: turns, text: Ten minutes each., feedback: "That is a rule. First name the needs." }
+      - type: selfcheck
+        id: paper-card
+        prompt: "Make a case card on paper. Write the resource, the people and each need."
+        criteria:
+          - My card names one shared thing.
+          - Each person has a need written beside them.
+
+recall:
+  - { id: is-g05.u8.l29.r1, q: What three things do you name first in a sharing case?, a: "The resource, the people and each person's need." }
+  - { id: is-g05.u8.l29.r2, q: What is a resource?, a: "Something people use, such as water, time, space or tools." }
+
+paper:
+  title: On paper
+  text: |
+    Think of a pretend table with three jobs on it. Draw the table from above. Draw each job as a shape. Write what each job needs beside it.

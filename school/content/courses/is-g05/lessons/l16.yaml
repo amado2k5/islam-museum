@@ -1,0 +1,163 @@
+id: is-g05.u4.l16
+unit: is-g05.u4
+number: 16
+slug: who-can-wait
+title: Who may fast later?
+question: Which people do these verses mention?
+outcome:
+  id: is-g05.u4.o16
+  can: say that Qur'an 2:184-185 names the sick and the traveller, and that fasting is not required before maturity
+minutes: 10
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g05/review-log.json" }
+terms:
+  - { id: excused, term: excused, plain: "allowed not to do something at that time" }
+  - { id: traveller, term: traveller, plain: "a person on a journey" }
+  - { id: guide, term: guide, plain: "to show or help someone find a good way" }
+sources: ["q:2:184-185", "h:abudawud-4398", "h:bukhari-4505-is-g05", "h:bukhari-4507"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          It is Ramadan in a made-up family. Uncle Bilal is packing for a long journey. Little Huda wants to know if everyone must fast.
+      - type: figure
+        asset: is-g05-pic-suitcase
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do you think everyone, of any age and health, must fast?
+        options:
+          - { id: not, text: "No. The passage names some people who may fast later.", correct: true, feedback: "Yes. Read who is named." }
+          - { id: all, text: "Yes. Every single person, whatever their health.", feedback: "Read on. The passage names people who may fast on other days." }
+          - { id: none, text: "No one has to fast at all.", feedback: "The passage speaks of fasting. It also names exceptions." }
+        unsure: "Think of someone who is ill in bed. Would the passage speak of them?"
+        hint: "Uncle Bilal's suitcase is a clue."
+
+  - id: read
+    title: Read the passage
+    minutes: 4
+    blocks:
+      - type: text
+        text: "In plain words: someone sick or travelling may fast the same number of days later. Allah wants ease."
+      - type: source
+        ref: "q:2:184-185"
+        teach_heading: Who is named
+        teach: "The passage also speaks of feeding a person in need in some cases."
+      - type: source
+        ref: "h:bukhari-4505-is-g05"
+        teach: |
+          Ata heard Ibn Abbas, a Companion, explain the feeding words. He said they help an old person who cannot fast.
+      - type: source
+        ref: "h:bukhari-4507"
+        teach: |
+          Salamah tells of an early time when people could choose to feed instead. The next verse ended that open choice.
+      - type: source
+        ref: "h:abudawud-4398"
+        teach: |
+          A report in Sunan Abi Dawud (number 4398) says a child is not held to account before puberty. Several scholars grade it sound.
+      - type: gloss
+        term: excused
+      - type: gloss
+        term: traveller
+      - type: figure
+        asset: is-g05-u4-named-people
+      - type: text
+        text: |
+          The sick and the traveller may wait. Some people cannot make up days, and there are other provisions for them.
+
+          Other health and body reasons exist too. A trusted adult can explain them privately.
+
+          The verses give no age for children. Families help them learn. This lesson does not decide what any person should do.
+      - type: gloss
+        term: guide
+      - type: safety
+        title: Who fasts?
+        text: Fasting Ramadan is a duty only once a person has reached maturity, grown up in the religious sense. The person must also be able to meet its conditions. Before then it is not required. Nobody should press a child to fast. If unsure, a family asks someone knowledgeable. If you feel unwell, hungry or thirsty, tell a trusted adult straight away.
+      - type: text
+        text: |
+          Being excused is not being left out. When you read a passage, look for the people it names. Do not add names to the verse.
+
+  - id: try
+    title: Help Huda
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Uncle Bilal is on a journey."
+        moves:
+          - { label: Find the person, text: "The passage names a person on a journey." }
+          - { label: Find what it says, text: "The same number of days may be fasted later." }
+          - { label: Keep to it, text: "Say only that, and ask about details." }
+      - type: case
+        id: huda
+        evidence: guided
+        prompt: Huda asks her mother if she must fast today. What is a good answer?
+        note: You can open both choices and change your mind.
+        branches:
+          - id: guide
+            label: Her mother says they will talk about it together
+            outcome: "Huda listens. Her mother says fasting is not required before maturity."
+            follow:
+              type: choice
+              id: after
+              prompt: Which sentence fits the passage?
+              options:
+                - { id: age, text: "The passage does not give children an age.", correct: true, feedback: "Yes. The verses give no number of years." }
+                - { id: seven, text: "The passage says children start at seven.", feedback: "No age is given in the passage." }
+              unsure: "Did the verses give an age?"
+              hint: "Look for a number of years. Is there one?"
+          - id: rule
+            label: Her mother says the passage orders every child
+            outcome: "Huda feels unsure. Fasting is not required before maturity, and the verses give no such order."
+            follow:
+              type: choice
+              id: fix
+              prompt: What could her mother say instead?
+              options:
+                - { id: talk, text: "Let us read it together and see whom it names.", correct: true, feedback: "Yes. This goes back to the passage." }
+                - { id: same, text: "Just do what I said and do not ask.", feedback: "Asking is how we learn. Go back to the passage." }
+              unsure: "Which answer invites Huda to look?"
+              hint: "Which answer checks the source?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A teacher tells of a made-up grown-up, Mr Jamal, who has a fever in Ramadan.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What does the passage say about someone who is sick?
+        options:
+          - { id: later, text: "They may fast the same number of days another time.", correct: true, feedback: "Yes. The verse names the sick." }
+          - { id: now, text: "They must fast today, however ill they are.", feedback: "The verse names the sick as people who may fast later." }
+          - { id: never, text: "They are never asked to fast again.", feedback: "The verse speaks of other days." }
+        reason:
+          prompt: Why does this answer fit?
+          options:
+            - { id: named, text: "The passage names the sick and says other days.", correct: true, feedback: "Yes. It comes straight from the passage." }
+            - { id: easy, text: "Because it sounds the easiest.", feedback: "A good answer comes from the passage, not from what sounds easy." }
+            - { id: friend, text: "Because a friend said so.", feedback: "Check the passage rather than what someone said." }
+        unsure: "Find the word sick in the passage."
+        hint: "What does the passage say happens on other days?"
+        retry:
+          prompt: "Another one. A woman is on a long journey in Ramadan. Which sentence fits the passage?"
+          options:
+            - { id: trav, text: "She may fast the same number of days at another time.", correct: true, feedback: "Yes. A journey is named." }
+            - { id: ignore, text: "A journey is not mentioned at all.", feedback: "Look again for the word journey." }
+            - { id: must, text: "She must fast while travelling, with no other choice.", feedback: "The verse speaks of other days for travellers." }
+
+recall:
+  - { id: is-g05.u4.l16.r1, q: "Which two people does Qur'an 2:184-185 name as able to fast on other days?", a: "A sick person and a person on a journey." }
+  - { id: is-g05.u4.l16.r2, q: "Does the passage give an age for children?", a: "No. General teaching says fasting is not required before maturity. Families help children learn." }
+
+paper:
+  title: On paper
+  text: |
+    Make two cards, one marked Sick and one marked Journey. On each, write what the passage says. Make a third card marked Not mature, and write Not required yet.
