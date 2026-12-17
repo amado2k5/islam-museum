@@ -9,7 +9,7 @@ outcome:
   can: state Yusuf's request to the king and the two qualities he names, keeping his words apart from the verses that follow
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
 terms:
   - { id: storehouses, term: storehouses, plain: "buildings where food and goods are kept" }
   - { id: custodian, term: custodian, plain: "a person who keeps something safe and looks after it" }

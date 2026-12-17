@@ -118,7 +118,8 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 - 16 Dec: **`is-g09` released** in the repository on its AI review (`reviews/is-g09/`, `docs/evidence/2026-12-16/checks-is-g09.md`). ChatGPT 6.2 Sol High and Gemini Hydrogen read all of it; 94 log entries, none medium or worse left open. No teacher or scholar reviewed it.
 - 16 Dec: **`hd-g09` released** in the repository on its AI review (`reviews/hd-g09/`). ChatGPT and Gemini read all of it; no medium or worse finding left open.
 - 16 Dec: **`ih-g09` released** in the repository on its AI review (`reviews/ih-g09/`).
-- Next: `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
+- 16 Dec: **`qr-g09` released** in the repository on its AI review (`reviews/qr-g09/`); 97 log entries, none medium or worse left open. One line of the site's interface text changed: the advice for a page with no recording now names a parent, carer or teacher the learner already knows.
+- Next: `ar-g09`.
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)

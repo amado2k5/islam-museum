@@ -9,7 +9,7 @@ outcome:
   can: mark a jump in time or place in 12:19-22 as not told here, without filling it with invention
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
 terms:
   - { id: jump, term: time jump, plain: "a move in a story from one time to a later one, without telling what came between" }
   - { id: invention, term: invention, plain: "a detail that a reader makes up and the passage does not give" }

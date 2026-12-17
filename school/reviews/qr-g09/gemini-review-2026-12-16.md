@@ -662,3 +662,9 @@ Updated Verdict
 
 Not approved. All 352 of 352 pages are now read. With F-02 and F-03 withdrawn (PDF text-extraction artefacts, not wrong Qur'anic letters), there are no Critical or High confirmed Qur'anic-text defects remaining. Before human sign-off, the course still needs: (1) cleanup of the inline RTL verse layout and duplicate tables/paragraphs (F-01, F-07, F-25, F-26), (2) balancing of check distractors and minor consistency fixes (F-05, F-08, F-27, F-28), and (3) human scholar/reviewer verification of the Ibn Kathir paraphrases and the six Pickthall 1930 printing differences (D-01 to D-08).
 
+
+## Confirmation of the changed points (same chat)
+
+Summarised from the reviewer's later answer in the same chat, given on a list of the changes, without a new PDF.
+
+It accepted all 22 points (F-01 to F-16 and F-25 to F-30) and reported no new problem of medium severity or worse in the changed points. It said this was not approval, and that a scholar's check of the commentary points and of the six places where the printed translation differs was still open.

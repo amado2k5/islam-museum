@@ -9,7 +9,7 @@ outcome:
   can: label a sentence about verse 12:4 as translation, restatement or commentary and say how you know
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
 terms:
   - { id: translation, term: translation, plain: "a passage put into another language by a translator" }
   - { id: restatement, term: restatement, plain: "your own words for what a passage says" }

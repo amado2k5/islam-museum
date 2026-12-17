@@ -958,3 +958,11 @@ Separate verification doubts
 
 This review does not constitute approval of QR-G09 for publication.
 
+
+## Confirmation of the changed points (same chat)
+
+Summarised from the reviewer's two later answers in the same chat; its new points are copied closely.
+
+First confirmation, with the revised PDF (348 pages): it accepted H02 to H13 and M01 to M25 and reported that it had checked 78 highlighted Arabic word occurrences and the 25 word-list entries, all matching. It kept two points open, H01 (the recitation line and some safety blocks without the emergency sentence) and M26 (two application questions), and reported three new medium findings: R2-M01 (the restatement of 12:90 added "is not forgotten"), R2-M02 (the restatement of 12:81 had lost that the brothers could not guard against the unseen) and R2-M03 (a check answer said "teach him about events" instead of interpreting events). It said it had compared the text of all pages and had not read every unchanged passage again, and that this was not approval.
+
+Second confirmation, with the PDF after those changes: it accepted H01, M26, R2-M01, R2-M02, R2-M03 and the changes made after the other review, reported no new critical, high or medium finding in the changed material, and noted one minor leftover of "Joseph" for "Yusuf" (low, not acted on). Again it said this was not approval.
