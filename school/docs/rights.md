@@ -235,3 +235,30 @@ text, shown unchanged. English: Pickthall, 1930, with eight corrections from the
 Kathir were read in Arabic in OpenITI digital texts and are restated, never quoted. No recording exists, and no
 person of any story is pictured.
 
+## Pictures made with ChatGPT's image tool (Grades 1 to 5), terms read 16 December 2026
+
+**What was read**, by an AI (Claude Sonnet 5.5) in a browser, on 16 December 2026:
+
+- OpenAI's Terms of Use, effective 1 January 2026, at https://openai.com/policies/row-terms-of-use/ (the address the
+  browser was served; OpenAI has a separate text for the European Economic Area, Switzerland and the United Kingdom).
+- OpenAI's Usage Policies, effective 20 November 2026, at https://openai.com/policies/usage-policies/.
+
+**In this record's own words, what they say that matters here:**
+
+- As between the user and OpenAI, and as far as law allows, the user keeps the rights in what they put in and owns
+  what comes out; OpenAI assigns to the user any right it has in the output.
+- Output may not be unique: other people may get a similar picture, and the assignment does not cover theirs.
+- Output must not be presented as made by a person. Data or output must not be extracted automatically or by program.
+- The user must judge whether output is accurate and suitable before using or sharing it.
+- A user must be at least 13 (under 18 with a parent's permission). Content that harms or is unsuitable for children,
+  and infringing others' rights, are forbidden.
+
+**What the school does:** an AI session writes the request in the founder's own ChatGPT account, one picture at a
+time, saves it with the page's own download button, looks at it, and records the tool, the date and the exact
+request. Every page credits the pictures as made with an AI tool and not photographs. No person, prophet, writing,
+logo or real place is asked for.
+
+**Assumed, not verified:** that these terms apply to the founder's account and country; that copyright exists in a
+generated picture at all (in some countries it may not, so the school's CC BY-SA licence covers only whatever rights
+exist); and that no picture resembles another person's work. This is not legal advice.
+
