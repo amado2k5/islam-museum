@@ -67,7 +67,7 @@ steps:
   - type: source
     ref: h:bukhari-3934
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from Prophet Muhammad's arrival in Madinah. They did not count from when he was sent or passed away.
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from the year Prophet Muhammad arrived in Madinah. They did not choose when he was sent or passed away.
     applies: 'This is the second decision. Year 1 begins with Muharram, before the arrival. The report does not say why.'
   - type: figure
     asset: ih-g04-u8-table
@@ -79,7 +79,7 @@ steps:
     - label: Gathering
       text: Zayd collected the Qur'an into pages.
     - label: Counting
-      text: The count began from the arrival in Madinah.
+      text: Year 1 is the year of the arrival in Madinah.
     - label: Check
       text: Each box comes from its own report.
 - id: try
@@ -101,7 +101,7 @@ steps:
       category: book
       feedback: This comes from report 4986.
     - id: i2
-      text: The count starts from the arrival in Madinah.
+      text: Year 1 is the year of the arrival in Madinah.
       category: count
       feedback: This comes from report 3934.
     - id: i3
@@ -168,7 +168,7 @@ recall:
   a: Abu Bakr.
 - id: ih-g04.u8.l29.r2
   q: Where does the count of years start, in report 3934?
-  a: From Prophet Muhammad's arrival in Madinah.
+  a: Prophet Muhammad's arrival in Madinah. Year 1 is that year.
 paper:
   title: Your own table
   text: Draw three columns headed Question, Gathering and Counting. Add rows for who, why and what. Copy the What row from the example. Fill the others. Where a report gives no answer, write not said.

@@ -6,7 +6,7 @@ title: A shared start
 question: Why does a start matter?
 outcome:
   id: ih-g04.u6.o4
-  can: give two linked reasons why a shared start helps
+  can: give a reason why a shared start helps, and its result
 minutes: 10
 updated: '2026-12-16'
 review:
@@ -57,7 +57,7 @@ steps:
   - type: source
     ref: h:bukhari-3934
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions chose the arrival in Madinah as the start.
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. As year 1, the Companions chose the year of the arrival in Madinah.
     applies: They chose one shared start. The report does not say why, so the reasons below are our own thinking.
   - type: gloss
     term: shared
@@ -66,7 +66,7 @@ steps:
   - type: gloss
     term: order
   - type: text
-    text: With one start and one way of counting, year numbers match. Then we can tell which year came first. The second reason grows from the first. Two events in one year also need months or days.
+    text: With one start and one way of counting, year numbers match. Then we can tell which year came first. That is a reason and its result. Two events in one year also need months or days.
   - type: text
     text: Imagine a list with two starts. One event says year 2. Another says year 2 as well. They may not be the same time. One shared start takes away this puzzle. Our reasons are not from the report. They are ideas you can test. Ask whether each reason would work for any count.
   - type: figure
@@ -75,9 +75,9 @@ steps:
     title: A worked example
     setup: A pretend club agrees to count from its first meeting.
     moves:
-    - label: Reason one
+    - label: Reason
       text: Everyone writes the same year number.
-    - label: Reason two
+    - label: Result
       text: So they can tell which event came first.
 - id: try
   title: Pick the reason
@@ -86,19 +86,19 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: Which pair gives two linked reasons?
+    prompt: Which sentence gives a reason and its result?
     options:
     - id: both
       text: Everyone's numbers match, so we can tell which event came first.
       correct: true
-      feedback: Yes. The second reason builds on the first.
+      feedback: Yes. Matching numbers is the reason. Order is the result.
     - id: nice
       text: The numbers match, so all the events happened together.
       feedback: Matching numbers do not move events. They help us compare them.
     - id: old
       text: The oldest start is used, so every event is older.
       feedback: A start does not change when things happened.
-    unsure: Find the pair where one helps the other.
+    unsure: Find the sentence where one part leads to the other.
     hint: Think of matching numbers first.
 - id: own
   title: On your own
@@ -127,7 +127,7 @@ steps:
       - id: match
         text: The numbers match, so events can be put in order.
         correct: true
-        feedback: Yes. Those are the two linked reasons.
+        feedback: Yes. That is the reason and its result.
       - id: loud
         text: The fair will be on the same day each year.
         feedback: A start numbers the years. It does not set the day.
@@ -143,11 +143,11 @@ steps:
         feedback: More starts make more confusion.
 recall:
 - id: ih-g04.u6.l24.r1
-  q: Give the first reason a shared start helps.
+  q: Give a reason a shared start helps.
   a: With one start and one way of counting, year numbers match.
 - id: ih-g04.u6.l24.r2
-  q: Give the second, linked reason.
+  q: What is the result of matching numbers?
   a: Then we can tell which event came first.
 paper:
-  title: Draw two reasons
+  title: Draw a reason and its result
   text: Draw two boxes joined by an arrow. Write numbers match in the first. Write we can tell order in the second.

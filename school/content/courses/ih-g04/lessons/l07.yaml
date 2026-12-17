@@ -92,7 +92,7 @@ steps:
   - type: choice
     id: counting
     evidence: guided
-    prompt: In a vote, one pupil puts up both hands. What is fair?
+    prompt: The class agreed on one vote each. One pupil raises both hands. What is fair?
     options:
     - id: one
       text: Count that pupil once.
@@ -102,8 +102,8 @@ steps:
       text: Count two votes, because two hands went up.
       feedback: Then one person counts more than others.
     - id: none
-      text: Let everyone else raise two hands as well.
-      feedback: Then the count gets muddled. One each is simpler.
+      text: Leave that pupil out of the count.
+      feedback: That pupil still has one vote, the same as everyone.
     reason:
       prompt: Why is that fair?
       options:

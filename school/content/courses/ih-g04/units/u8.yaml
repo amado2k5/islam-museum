@@ -40,7 +40,7 @@ investigation:
     - type: source
       ref: h:bukhari-3934
       teach_heading: What it says
-      teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from Prophet Muhammad's arrival in Madinah. They did not count from when he was sent or passed away.
+      teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from the year Prophet Muhammad arrived in Madinah. They did not choose when he was sent or passed away.
       applies: Use this for the second decision.
     - type: sort
       id: facts
@@ -57,7 +57,7 @@ investigation:
         category: a
         feedback: Report 4986 tells this.
       - id: i2
-        text: The count starts from the arrival in Madinah.
+        text: Year 1 is the year of the arrival in Madinah.
         category: b
         feedback: Report 3934 tells this.
       - id: i3
@@ -223,7 +223,7 @@ checks:
       kind: recall
       rationale: Recall of report 3934, lesson 29.
       type: choice
-      prompt: From what did the Companions start counting the years?
+      prompt: Which event's year did the Companions choose as year 1?
       options:
       - id: m
         text: Prophet Muhammad's arrival in Madinah
@@ -236,7 +236,7 @@ checks:
         text: When Prophet Muhammad passed away
         feedback: The report says they did not.
       unsure: Think of the report about the calendar.
-      hint: "Ask: which day does the report say they chose?"
+      hint: "Ask: which event's year does the report say they chose?"
     - id: ih-g04.u8.cb.2
       goal: ih-g04.u8.o3
       kind: meaning

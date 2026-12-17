@@ -19,7 +19,7 @@ terms:
   plain: the leader of the Muslim community after Prophet Muhammad
 - id: record
   term: record
-  plain: facts that have been written down and kept
+  plain: information written down and kept, so people can check it
 - id: register
   term: register
   plain: a written list, such as a list of people and payments
@@ -45,7 +45,7 @@ steps:
     prompt: What would help Sami fill the card well?
     options:
     - id: check
-      text: Look for facts that have been written down.
+      text: Look for written information that he can check.
       correct: true
       feedback: Yes. A written record gives Sami something to check.
     - id: guess
@@ -76,7 +76,7 @@ steps:
 
       A register helps a leader remember names and payments. It is one way to run a big community with care.
 
-      When you read about long ago, ask where each fact comes from. A card with a source is easier to trust.
+      When you read about long ago, ask where each fact comes from. A card with a source is easier to check.
   - type: gloss
     term: caliph
   - type: gloss
@@ -176,7 +176,7 @@ steps:
         feedback: This guesses a feeling.
       - id: tall
         text: She was probably very tall.
-        feedback: The word probably shows a guess.
+        feedback: Probably means not sure. The garden book does not say how tall she was.
 recall:
 - id: ih-g04.u3.l9.r1
   q: Who was Umar?

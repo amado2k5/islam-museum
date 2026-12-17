@@ -259,9 +259,9 @@ checks:
       prompt: A pretend class chooses a story to read. Why ask several pupils?
       options:
       - id: know
-        text: Each knows different stories, so fewer good ones are missed.
+        text: Each knows different stories, and others can catch mistakes.
         correct: true
-        feedback: Yes. One reason leads to the next.
+        feedback: Yes. These are two different reasons that help the same choice.
       - id: loud
         text: If most pupils like a story, everyone will like it.
         feedback: Some pupils may still like a different story.

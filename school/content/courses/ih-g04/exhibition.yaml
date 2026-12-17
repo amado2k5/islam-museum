@@ -8,7 +8,7 @@ steps:
 - title: Write three labels
   text: Say what the source says, what the place is and what happens in the case. About 15 minutes.
 - title: Say how they connect
-  text: Write one sentence that links them. Write one thing your source does not say. About 5 minutes.
+  text: Write one or two sentences that link all three. Write one thing your source does not say. About 5 minutes.
 - title: Check and keep
   text: Compare with the two models. Change one sentence that says too much. Keep your sheet. About 5 minutes.
 cards:
@@ -32,7 +32,7 @@ cards:
   - id: src-year
     label: A start for years
     ref: h:bukhari-3934
-    prompt: What event did the Companions count from?
+    prompt: Which event's year was chosen as year 1?
   places:
   - id: pl-madinah
     label: Madinah
@@ -62,15 +62,15 @@ cards:
 example:
   theme: Who should be heard before we decide?
   source: Qur'an 42:38 speaks of believers whose affairs are a matter of counsel.
-  place: Madinah, a town where many Muslims lived together.
+  place: Madinah, where the early Muslim community lived together.
   case: A pretend club has to choose who leads, so it asks its members first.
-  link: The verse speaks of talking together. The club can try that. The verse does not speak of clubs.
+  link: Madinah's early community lived together, and the verse speaks of counsel. A pretend club can practise counsel too. The verse does not speak of clubs.
 models:
 - level: clear
-  label: 'Source: report 4986 says Abu Bakr asked Zayd to gather the Qur''an. Place: Madinah. Case: a family puts loose recipes in one book.'
-  comment: Clear. The source, the place and the case are all there.
+  label: 'Source: report 4986 says Abu Bakr asked Zayd to gather the Qur''an. Place: Madinah. Case: a family puts loose recipes in one book. Link: Madinah''s community kept the Qur''an together, and a family keeps recipes together.'
+  comment: Clear. The source, the place and the case are linked.
 - level: strong
-  label: The report and the family both bring loose pieces together. But recipes are not the Qur'an. The report does not say what Zayd felt.
+  label: Abu Bakr led from Madinah. The report and the family both bring loose pieces together. But recipes are not the Qur'an. The report does not say what Zayd felt.
   comment: Strong. It names a likeness, a difference and something the source does not say.
 rubric:
 - criterion: Source
@@ -87,7 +87,7 @@ rubric:
   strong: I name a likeness and a difference.
 - criterion: Link
   look: My three things stay apart.
-  clear: I link them in one sentence.
+  clear: I link all three in one or two sentences.
   strong: I say where the link stops.
 paper: Draw three boxes called source, place and new case. Write in each. Add your linking sentence below.
 updated: '2026-12-16'

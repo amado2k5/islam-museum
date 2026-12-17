@@ -16,7 +16,7 @@ review:
 terms:
 - id: companions
   term: Companions
-  plain: people who met Prophet Muhammad, believed in him and stayed Muslim all their lives
+  plain: people who met Prophet Muhammad while believing in him, and died as Muslims
 - id: arrival
   term: arrival
   plain: the time when someone reaches a place
@@ -58,7 +58,7 @@ steps:
   - type: source
     ref: h:bukhari-3934
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions did not start from the day he was sent. They did not start from his passing away. They started from his arrival in Madinah.
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions did not start from the day he was sent. They did not start from his passing away. They chose the year he arrived in Madinah as year 1.
     applies: This answers our question. The report does not say why, so we do not add a reason.
   - type: gloss
     term: companions
@@ -79,7 +79,7 @@ steps:
     - label: Check the report
       text: It says they did not start from that day.
     - label: Correct it
-      text: They counted from his arrival in Madinah.
+      text: Their year 1 is the year he arrived in Madinah.
 - id: try
   title: Pick the reason
   minutes: 2
@@ -87,12 +87,12 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: How do we know the count began from the arrival? Pick the reason.
+    prompt: How do we know which event's year was chosen as year 1?
     options:
     - id: report
       text: The report in al-Bukhari says so.
       correct: true
-      feedback: Yes. It names the arrival as the start.
+      feedback: Yes. It names the arrival, and year 1 is that year.
     - id: guess
       text: It is the guess most pupils make.
       feedback: A popular guess is not a source.
@@ -111,7 +111,7 @@ steps:
     prompt: A poster says, "The Muslim count began from the birth of Prophet Muhammad." What do you answer?
     options:
     - id: arrive
-      text: The report says it began from his arrival in Madinah.
+      text: The report says year 1 is the year he arrived in Madinah.
       correct: true
       feedback: Yes. That is the start the report gives.
     - id: 'yes'
@@ -136,7 +136,7 @@ steps:
       prompt: A card says the count began when Prophet Muhammad passed away. What is right?
       options:
       - id: arr
-        text: The count began from his arrival in Madinah.
+        text: Year 1 is the year he arrived in Madinah.
         correct: true
         feedback: Yes. The report says the passing away was not chosen.
       - id: same
@@ -144,8 +144,8 @@ steps:
         feedback: The report says that time was not chosen.
 recall:
 - id: ih-g04.u6.l22.r1
-  q: From which event did the Companions start the count?
-  a: From the arrival of Prophet Muhammad in Madinah.
+  q: Which event's year did the Companions choose as year 1?
+  a: Prophet Muhammad's arrival in Madinah. Year 1 is that year.
 - id: ih-g04.u6.l22.r2
   q: Name one start that was not chosen.
   a: The day he was sent, or the time he passed away.

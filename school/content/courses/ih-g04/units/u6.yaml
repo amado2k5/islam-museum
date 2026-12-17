@@ -10,10 +10,10 @@ lessons:
 - ih-g04.u6.l23
 - ih-g04.u6.l24
 likely_error: Thinking that the count began at the birth of Prophet Muhammad.
-repair: The report says the count began from his arrival in Madinah.
+repair: The report says year 1 is the year he arrived in Madinah.
 summary_points:
 - A count of years needs a chosen start.
-- The report says the Companions counted from the arrival of Prophet Muhammad in Madinah.
+- The report says year 1 is the year Prophet Muhammad arrived in Madinah.
 - AH marks a Hijri year, and converted years are approximate.
 - One start and one way of counting make year numbers match, so years can be ordered.
 key_visual: ih-g04-u6-two-labels
@@ -60,7 +60,7 @@ investigation:
     - type: teachback
       id: draw
       prompt: Draw your timeline on paper. Then say where the count starts and why you chose your event.
-      model: My line starts at 1 AH, the year of the Hijrah. The count is from the arrival in Madinah. My event is Abu Bakr beginning to lead in 11 AH, about 632. I chose it because he was the first caliph.
+      model: My line starts at 1 AH, the year of the Hijrah. Year 1 is the year of the arrival in Madinah. My event is Abu Bakr beginning to lead in 11 AH, about 632. I chose it because he was the first caliph.
       criteria:
       - It starts at 1 AH.
       - It has one more event with an AH year.
@@ -81,7 +81,7 @@ checks:
       kind: recall
       rationale: Recall of the report, lesson 22.
       type: choice
-      prompt: From what did the Companions start the count?
+      prompt: Which event's year did the Companions choose as year 1?
       options:
       - id: arr
         text: The arrival of Prophet Muhammad in Madinah.
@@ -161,9 +161,9 @@ checks:
       prompt: A pupil says, "Every calendar starts at a birth, so this one does too." What is the best reply?
       options:
       - id: check
-        text: Check the source. The report names the arrival in Madinah.
+        text: Check the source. The report names the year of the arrival in Madinah.
         correct: true
-        feedback: Yes. A source settles what this count began from.
+        feedback: Yes. You can check the report, and compare other sources too.
       - id: agree
         text: Agree, because it sounds likely.
         feedback: Sounding likely is not the same as checked.
@@ -223,7 +223,7 @@ checks:
       prompt: Read the report shown. Which sentence matches it?
       options:
       - id: a
-        text: The count began from the arrival in Madinah, not from the day he was sent.
+        text: Year 1 is the year of the arrival in Madinah, not of his sending.
         correct: true
         feedback: Yes. The report says both.
       - id: b
@@ -237,12 +237,12 @@ checks:
     - id: ih-g04.u6.cb.4
       goal: ih-g04.u6.o4
       kind: apply
-      rationale: Applying two linked reasons, lesson 24.
+      rationale: Applying a reason and its result, lesson 24.
       type: sort
       prompt: A pretend club picks one start. Sort each sentence.
       categories:
       - id: good
-        label: A reason it helps
+        label: How it helps
       - id: 'no'
         label: Not a reason
       items:
@@ -253,7 +253,7 @@ checks:
       - id: b
         text: We can tell which event came first.
         category: good
-        feedback: This is the linked second reason.
+        feedback: This is the result of matching numbers.
       - id: c
         text: Every event happens in year 1.
         category: 'no'
@@ -271,17 +271,17 @@ checks:
       prompt: A card says, "Our count begins at the founder's birth." The club's rule book says it began at its first meeting. What do you do?
       options:
       - id: book
-        text: Trust the rule book, and fix the card.
+        text: Compare both with other club notes, then fix what is wrong.
         correct: true
-        feedback: Yes. The record tells where the count began.
+        feedback: Yes. A rule book is useful evidence, but any record can be mistaken.
       - id: card
         text: Trust the card, because births are important.
-        feedback: Importance does not tell where a count began. Check the record.
+        feedback: Importance does not tell where a count began. Check the evidence.
       - id: both
         text: Keep two starts for one count.
         feedback: One count needs one start.
       unsure: Which one records the choice?
-      hint: Look for where the choice was written.
+      hint: How could you find out which one is right?
 updated: '2026-12-16'
 review:
   status: draft
