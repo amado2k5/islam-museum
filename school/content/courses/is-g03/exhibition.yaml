@@ -1,0 +1,76 @@
+id: is-g03.exhibition
+title: My action and my reason
+minutes: 35
+intro: |
+  This is the last piece of the course. You pick one action and give one reason. You add a picture card. Then you say it aloud or write it.
+
+  You work on paper. Nothing is typed. Nobody collects your work, and there are no marks.
+steps:
+  - title: Pick an action.
+    text: "Look at the case cards. Pick one where you can help or remember Allah. Choose prayer or giving. About 5 minutes."
+  - title: Find a reason.
+    text: "Pick one source card. Read it with a grown-up if you like. Say its idea in your own words. About 10 minutes."
+  - title: Choose a picture card.
+    text: "Pick a place or object card. Draw it on your paper. It is only a thing. The reason comes from the source. About 10 minutes."
+  - title: Say it or write it.
+    text: "Say or write: I choose this action because... Tell a grown-up you trust, or say it to yourself. About 5 minutes."
+  - title: Check and keep.
+    text: "Look at the checklist. Fix one sentence. Keep your paper somewhere of your own. About 5 minutes."
+cards:
+  sources:
+    - { id: src-remember, label: "Pray to remember", ref: "q:20:14", prompt: "What reason for prayer does this verse give?" }
+    - { id: src-thanks, label: "Remember and give thanks", ref: "q:2:152", prompt: "What two things does this verse ask people to do?" }
+    - { id: src-near, label: "Allah is near", ref: "q:2:186", prompt: "What does this verse say about calling on Allah?" }
+    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "What does this report call every good deed?" }
+    - { id: src-word, label: "A good word", ref: "h:bukhari-2989-g03", prompt: "Which small acts does this report count as charity?" }
+    - { id: src-nomoney, label: "Giving without money", ref: "h:bukhari-1445-g03", prompt: "What can a person with no money do?" }
+    - { id: src-gentle, label: "Gentle words", ref: "q:2:263", prompt: "What is better than a gift that hurts?" }
+    - { id: src-quiet, label: "Quiet giving", ref: "q:2:271", prompt: "What does this verse say about giving quietly to the poor?" }
+  places:
+    - { id: place-corner, label: "A quiet corner", prompt: "A calm spot by a window.", caution: "The corner is only a place. Remembering Allah can happen elsewhere too." }
+    - { id: place-mat, label: "A prayer mat", prompt: "A folded mat waiting on the floor.", caution: "The mat is a thing. The reason to pray comes from the verse." }
+    - { id: place-basket, label: "A food basket", prompt: "A basket with bread and fruit for someone.", caution: "The basket is one way to give. Giving can happen with empty hands." }
+    - { id: place-broom, label: "A broom", prompt: "A broom beside a floor with crumbs.", caution: "The broom is a tool. The kind act is helping others." }
+    - { id: place-seed, label: "A grain", prompt: "One tiny seed in a hand.", caution: "The seed is a picture. It helps us think about a gift growing." }
+    - { id: place-door, label: "A doorway", prompt: "A door where guests are welcomed.", caution: "The door is only a door. The welcome comes from people." }
+  cases:
+    - { id: case-load, label: "A heavy bag", prompt: "A classmate drops books from a full bag. You can help pick them up." }
+    - { id: case-sad, label: "A torn drawing", prompt: "A story friend is sad because a drawing tore. What could you say?" }
+    - { id: case-crayons, label: "No crayons", prompt: "A new pupil has no crayons. You have a spare set. How could you give?" }
+    - { id: case-busy, label: "A busy morning", prompt: "A story child wants to remember Allah on a busy day." }
+    - { id: case-thanks, label: "A clean cup", prompt: "Someone washed your cup. You want to give thanks." }
+    - { id: case-test, label: "A reading test", prompt: "A story friend has a test. You want to ask Allah for good things." }
+    - { id: case-path, label: "Leaves on the path", prompt: "Leaves cover a path. You ask a grown-up before you sweep." }
+example:
+  theme: "Why is a kind word worth giving?"
+  source: "Qur'an 2:263. This verse says a kind word with forgiveness is better than a gift that hurts."
+  place: "A doorway. It is only a place. The welcome comes from people."
+  case: "A torn drawing. I would say, I am sorry it tore. Can I sit with you?"
+  link: "I choose a kind word because the verse says it is better than hurtful giving."
+models:
+  - level: clear
+    label: "I pray to remember Allah. My reason is Qur'an 20:14. My picture is a quiet corner."
+    comment: "Clear. There is an action, a reason and a picture. To make it strong, say more about the reason."
+  - level: strong
+    label: "I will help pick up books. The report in Sahih al-Bukhari 2989 says helping with a load is charity. My picture is a doorway, where I meet friends. Helping matters because it is a gift without money."
+    comment: "Strong. It names the action and the source. It gives the reason in the child's own words. It keeps the picture separate."
+rubric:
+  - criterion: The source
+    look: "I do not say where my idea comes from."
+    clear: "I name one source and say its idea simply."
+    strong: "I keep what the source says apart from what I think."
+  - criterion: The picture
+    look: "My picture does not go with my action."
+    clear: "My picture goes with my action."
+    strong: "I can say the picture is only a thing or place."
+  - criterion: The action
+    look: "I have not picked one action yet."
+    clear: "I say one action I could do or a story child could do."
+    strong: "I say who the action helps, or what it helps remember."
+  - criterion: The reason
+    look: "I have no because sentence."
+    clear: "I give one reason with because."
+    strong: "My reason matches my source, in my own words."
+paper: "Fold a paper in two. On one side, draw your picture card. On the other, write your action. Then write: because... Say it aloud."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
