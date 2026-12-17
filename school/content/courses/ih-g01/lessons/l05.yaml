@@ -1,0 +1,151 @@
+id: ih-g01.u2.l1
+unit: ih-g01.u2
+number: 5
+slug: new-and-old
+title: New and old
+question: What is new and what is old?
+outcome:
+  id: ih-g01.u2.o1
+  can: sort an old thing from a new thing
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: old
+    term: old
+    plain: from a time before now
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A new shoe and an old shoe.
+      - type: figure
+        asset: ih-g01-old-shoe
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which shoe looks old?
+        options:
+          - id: the-worn-shoe
+            text: The worn shoe
+            correct: true
+            feedback: Yes. It has been worn.
+            picture: ih-g01-old-shoe
+          - id: the-new-shoe
+            text: The new shoe
+            feedback: It looks fresh and new.
+            picture: is-g01-shoes
+          - id: the-shiny-apple
+            text: The shiny apple
+            feedback: An apple is not a shoe.
+            picture: is-g01-apple
+        unsure: Which shoe was used a lot?
+        hint: Look for scuffs and marks.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Some things are new. Some things are old. A new book is crisp and clean. An old book has soft, worn pages. Long ago was before you were born. Museums keep old things.
+      - type: gloss
+        term: old
+      - type: source
+        ref: w:museum-records
+        teach: A museum keeps old things to learn from.
+      - type: example
+        title: Watch how Sami sorts
+        setup: Sami has two books.
+        moves:
+          - label: Old
+            text: The worn book goes here.
+          - label: New
+            text: The crisp book goes there.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is old?
+        options:
+          - id: a-worn-old-book
+            text: A worn old book
+            correct: true
+            feedback: Yes. It is worn and old.
+            picture: ih-g01-old-book
+          - id: a-new-book
+            text: A new book
+            feedback: This one looks new.
+            picture: is-g01-book
+          - id: a-fresh-apple
+            text: A fresh apple
+            feedback: A fresh apple is not old.
+            picture: is-g01-apple
+        unsure: Which one was used a long time?
+        hint: Look for worn edges.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which one is new?
+        options:
+          - id: a-clean-new-toy
+            text: A clean new toy
+            correct: true
+            feedback: Yes. It looks new.
+            picture: is-g01-toys
+          - id: a-worn-old-toy
+            text: A worn old toy
+            feedback: This one looks old.
+            picture: ih-g01-old-toy
+          - id: an-old-book
+            text: An old book
+            feedback: An old book is not new.
+            picture: ih-g01-old-book
+        unsure: What looks fresh?
+        hint: Which one has no marks?
+        retry:
+          prompt: Long ago is when?
+          options:
+            - id: before-we-were-born
+              text: Before we were born
+              correct: true
+              feedback: Yes. A very long time back.
+              picture: ih-g01-old-book
+            - id: this-morning
+              text: This morning
+              feedback: That was not long ago.
+              picture: is-g01-window-morning
+            - id: after-bedtime
+              text: After bedtime
+              feedback: That is later, not long ago.
+              picture: is-g01-bed
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find one old and one new thing at home.
+        criteria:
+          - I found an old thing.
+          - I found a new thing.
+recall:
+  - id: ih-g01.u2.l1.r1
+    q: What is old?
+    a: From a time before now.
+  - id: ih-g01.u2.l1.r2
+    q: What keeps old things?
+    a: A museum.
+paper:
+  title: On paper
+  text: Draw an old thing and a new thing.
+band: 1-2
+adult_note: Show one old and one new thing at home.

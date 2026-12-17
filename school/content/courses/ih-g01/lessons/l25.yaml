@@ -1,0 +1,151 @@
+id: ih-g01.u7.l1
+unit: ih-g01.u7
+number: 25
+slug: a-warm-welcome
+title: A warm welcome
+question: Who welcomed the travellers?
+outcome:
+  id: ih-g01.u7.o1
+  can: say people in Madinah welcomed them
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: welcome
+    term: welcome
+    plain: to greet someone gladly
+sources:
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A door stands open.
+      - type: figure
+        asset: ih-g01-open-door
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does an open door say?
+        options:
+          - id: come-in
+            text: Come in
+            correct: true
+            feedback: Yes. It says welcome.
+            picture: ih-g01-open-door
+          - id: go-away
+            text: Go away
+            feedback: A closed door says that.
+            picture: is-g01-closed-door
+          - id: go-to-sleep
+            text: Go to sleep
+            feedback: A door does not say that.
+            picture: is-g01-bed
+        unsure: What do you say to a guest?
+        hint: Is it open or closed?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "New people came to Madinah. People there welcomed them. They gave homes and food. They were glad to help. We can welcome people too. Say: come in, welcome. A warm welcome can start with a smile. Try one now."
+      - type: gloss
+        term: welcome
+      - type: source
+        ref: q:59:9
+        teach: A verse praises people who welcomed newcomers.
+      - type: example
+        title: Watch how Hana welcomes
+        setup: A new child comes to play.
+        moves:
+          - label: Smile
+            text: Hana smiles.
+          - label: Say
+            text: She says welcome.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who welcomed the travellers?
+        options:
+          - id: people-in-madinah
+            text: People in Madinah
+            correct: true
+            feedback: Yes. They welcomed them.
+            picture: ih-g01-open-door
+          - id: the-camels
+            text: The camels
+            feedback: Camels do not welcome.
+            picture: ih-g01-camel
+          - id: no-one
+            text: No one
+            feedback: People welcomed them.
+            picture: is-g01-closed-door
+        unsure: Whose home had doors?
+        hint: Think of the new city.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which shows welcome?
+        options:
+          - id: an-open-door
+            text: An open door
+            correct: true
+            feedback: Yes. It welcomes.
+            picture: ih-g01-open-door
+          - id: a-shut-door
+            text: A shut door
+            feedback: A shut door does not.
+            picture: is-g01-closed-door
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That does not welcome.
+            picture: is-g01-broken-cup
+        unsure: Which lets you in?
+        hint: Look at the doors.
+        retry:
+          prompt: A new child arrives. What can you say?
+          options:
+            - id: come-and-play
+              text: Come and play
+              correct: true
+              feedback: Yes. That is welcoming.
+              picture: is-g01-toys
+            - id: go-away
+              text: Go away
+              feedback: Welcome is kinder.
+              picture: is-g01-closed-door
+            - id: say-nothing
+              text: Say nothing
+              feedback: A kind word helps.
+              picture: is-g01-stone
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise saying welcome with a grown-up.
+        criteria:
+          - I said welcome.
+          - I showed an open door.
+recall:
+  - id: ih-g01.u7.l1.r1
+    q: Who welcomed the travellers?
+    a: People in Madinah.
+  - id: ih-g01.u7.l1.r2
+    q: What is welcome?
+    a: Greeting someone gladly.
+paper:
+  title: On paper
+  text: Draw an open door.
+band: 1-2
+adult_note: Act out opening a door with a smile.

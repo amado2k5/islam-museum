@@ -1,0 +1,151 @@
+id: ih-g01.u4.l4
+unit: ih-g01.u4
+number: 16
+slug: what-people-did
+title: People at work
+question: What did people do in Makkah?
+outcome:
+  id: ih-g01.u4.o4
+  can: name trading as one job in Makkah
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: trade
+    term: trade
+    plain: to swap or sell things
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Bags of goods sit on sand.
+      - type: figure
+        asset: ih-g01-goods
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might carry the bags?
+        options:
+          - id: camels
+            text: Camels
+            correct: true
+            feedback: Yes. Camels carried loads.
+            picture: ih-g01-camel
+          - id: a-toy-car
+            text: A toy car
+            feedback: Long ago there were no cars.
+            picture: ih-g01-car
+          - id: a-cat
+            text: A cat
+            feedback: A cat is too small.
+            picture: is-g01-cat-bowl
+        unsure: What is big and strong?
+        hint: Think of the desert.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Many people in Makkah traded. To trade is to swap or sell. Camels carried goods on long trips. Traders went to other lands. They brought food back home. Point to the bags a camel could carry.
+      - type: gloss
+        term: trade
+      - type: source
+        ref: w:museum-records
+        teach: Museum records say Makkah was a trade town.
+      - type: example
+        title: Watch how Lina trades
+        setup: Lina plays a shop game.
+        moves:
+          - label: Give
+            text: She gives a cup.
+          - label: Get
+            text: She gets some bread.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What did many people do there?
+        options:
+          - id: trade-goods
+            text: Trade goods
+            correct: true
+            feedback: Yes. They traded.
+            picture: ih-g01-goods
+          - id: grow-big-farms
+            text: Grow big farms
+            feedback: The land was too dry.
+            picture: ih-g01-farm
+          - id: catch-snow
+            text: Catch snow
+            feedback: There was no snow.
+            picture: ih-g01-snow-hill
+        unsure: How did food come in?
+        hint: The land was dry.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which carried goods on long trips?
+        options:
+          - id: camels
+            text: Camels
+            correct: true
+            feedback: Yes. Camels carried them.
+            picture: ih-g01-camel
+          - id: buses
+            text: Buses
+            feedback: Buses came much later.
+            picture: is-g01-bus
+          - id: fish
+            text: Fish
+            feedback: Fish cannot carry bags.
+            picture: is-g01-water-glass
+        unsure: What did we meet before?
+        hint: Which lives in dry land?
+        retry:
+          prompt: Hana swaps a book for a ball. What is it?
+          options:
+            - id: a-trade
+              text: A trade
+              correct: true
+              feedback: Yes. That is trading.
+              picture: ih-g01-goods
+            - id: a-sleep
+              text: A sleep
+              feedback: Sleeping is not swapping.
+              picture: is-g01-bed
+            - id: a-wash
+              text: A wash
+              feedback: Washing is not swapping.
+              picture: is-g01-tap
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Play a trade game with a grown-up.
+        criteria:
+          - I swapped something.
+          - I said trade.
+recall:
+  - id: ih-g01.u4.l4.r1
+    q: What does trade mean?
+    a: To swap or sell things.
+  - id: ih-g01.u4.l4.r2
+    q: What carried goods?
+    a: Camels.
+paper:
+  title: On paper
+  text: Draw a camel with bags.
+band: 1-2
+adult_note: Play shop with two spoons and a cup.

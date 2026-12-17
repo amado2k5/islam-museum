@@ -1,0 +1,90 @@
+intro: Four short cards to read with a grown-up. Nothing is marked.
+cards:
+  - id: ih-g01.bridge.before
+    title: Before and after
+    minutes: 2
+    idea: Before means earlier. After means later. We wake before we eat.
+    question:
+      id: first
+      prompt: Which comes first?
+      options:
+        - id: wake
+          text: Wake up
+          feedback: Yes. We wake first.
+          correct: true
+        - id: sleep
+          text: Sleep at night
+          feedback: That comes later.
+        - id: supper
+          text: Eat supper
+          feedback: Supper comes later.
+      unsure: What happens when light comes in?
+      hint: Think of the morning.
+    example: A child wakes, then eats bread.
+    used_in: Units 1 and 8.
+  - id: ih-g01.bridge.muhammad
+    title: Who is Prophet Muhammad?
+    minutes: 2
+    idea: Muslims believe Prophet Muhammad is Allah's messenger. We do not draw him. We tell of the places.
+    question:
+      id: place
+      prompt: What do we show for him?
+      options:
+        - id: place
+          text: The places
+          feedback: Yes. We show the places.
+          correct: true
+        - id: picture
+          text: His picture
+          feedback: We do not draw him.
+        - id: toy
+          text: A toy
+          feedback: We do not use a toy.
+      unsure: What do the cards show?
+      hint: Think of the cards.
+    example: A card shows hills, with no people.
+    used_in: Units 4 and 6.
+  - id: ih-g01.bridge.card
+    title: What is a place card?
+    minutes: 2
+    idea: A place card is a small drawing. It helps us remember a place. It is not a map.
+    question:
+      id: no
+      prompt: Is a place card a map?
+      options:
+        - id: no
+          text: No, a drawing
+          feedback: Yes. It is a drawing.
+          correct: true
+        - id: yes
+          text: Yes, a map
+          feedback: It is only a drawing.
+        - id: food
+          text: It is food
+          feedback: It is a picture.
+      unsure: What did we call it?
+      hint: Is it to scale?
+    example: A card with palms stands for Madinah.
+    used_in: Units 3 to 8.
+  - id: ih-g01.bridge.long
+    title: What is long ago?
+    minutes: 2
+    idea: Long ago is a very old time. It was before we were born.
+    question:
+      id: old
+      prompt: When is long ago?
+      options:
+        - id: old
+          text: Before we were born
+          feedback: Yes. Very long back.
+          correct: true
+        - id: today
+          text: This morning
+          feedback: That is not long ago.
+        - id: soon
+          text: Next week
+          feedback: That is later.
+      unsure: Were we born then?
+      hint: Is it far back?
+    example: An old lamp sits on a shelf.
+    used_in: Unit 2 and more.

@@ -1,0 +1,151 @@
+id: ih-g01.u3.l1
+unit: ih-g01.u3
+number: 9
+slug: what-makes-a-place
+title: What makes a place
+question: What makes a place?
+outcome:
+  id: ih-g01.u3.o1
+  can: point to a house, tree and road
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: place
+    term: place
+    plain: somewhere we can be
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A house, a tree and a road.
+      - type: figure
+        asset: ih-g01-place-scene
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which one is a house?
+        options:
+          - id: the-home-with-a-door
+            text: The home with a door
+            correct: true
+            feedback: Yes. A house has a door.
+            picture: ih-g01-house
+          - id: the-tree
+            text: The tree
+            feedback: A tree has leaves.
+            picture: ih-g01-tree
+          - id: the-road
+            text: The road
+            feedback: A road is for walking.
+            picture: ih-g01-road
+        unsure: What has a door?
+        hint: Where do people sleep?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A place is somewhere you can be. A home is a place. A garden is a place. Places have things in them. We see houses, trees and roads. We can draw a place. Point to one place near you.
+      - type: gloss
+        term: place
+      - type: source
+        ref: w:museum-records
+        teach: A museum writes down places people lived.
+      - type: example
+        title: Watch how Lina looks
+        setup: Lina looks outside.
+        moves:
+          - label: See
+            text: She sees a tree.
+          - label: Name
+            text: She sees a road.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can you walk on?
+        options:
+          - id: the-road
+            text: The road
+            correct: true
+            feedback: Yes. A road is for going.
+            picture: ih-g01-road
+          - id: the-tree
+            text: The tree
+            feedback: We do not walk on trees.
+            picture: ih-g01-tree
+          - id: the-house-roof
+            text: The house roof
+            feedback: Roofs are not for walking.
+            picture: ih-g01-house
+        unsure: What leads to a shop?
+        hint: Think of your feet.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which one has leaves?
+        options:
+          - id: the-tree
+            text: The tree
+            correct: true
+            feedback: Yes. A tree has leaves.
+            picture: ih-g01-tree
+          - id: the-road
+            text: The road
+            feedback: A road has no leaves.
+            picture: ih-g01-road
+          - id: the-house
+            text: The house
+            feedback: A house has walls.
+            picture: ih-g01-house
+        unsure: What gives shade?
+        hint: Which is alive and green?
+        retry:
+          prompt: Which one is a place?
+          options:
+            - id: a-garden
+              text: A garden
+              correct: true
+              feedback: Yes. We can be in a garden.
+              picture: ih-g01-place-garden
+            - id: a-spoon
+              text: A spoon
+              feedback: A spoon is a thing.
+              picture: is-g01-spoon
+            - id: a-sock
+              text: A sock
+              feedback: A sock is a thing.
+              picture: is-g01-socks
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to two places you know.
+        criteria:
+          - I pointed to a place.
+          - I named things in it.
+recall:
+  - id: ih-g01.u3.l1.r1
+    q: What is a place?
+    a: Somewhere we can be.
+  - id: ih-g01.u3.l1.r2
+    q: Name three things in a place.
+    a: A house, a tree, a road.
+paper:
+  title: On paper
+  text: Draw a house, a tree and a road.
+band: 1-2
+adult_note: Look out of a window and name things.

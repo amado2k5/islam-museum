@@ -1,0 +1,91 @@
+id: ih-g01.exhibition
+title: My three-card museum
+minutes: 20
+intro: Make three cards to show. One card for the start. One for the journey. One for the end. Tell a grown-up about each.
+steps:
+  - title: Choose three cards.
+    text: Pick the start, journey and end cards with a grown-up.
+  - title: Draw each card.
+    text: Draw hills, a path and palm trees. Draw no people.
+  - title: Tell the story.
+    text: Point and say first, next and last.
+cards:
+  sources:
+    - id: src-valley
+      label: A dry valley
+      ref: q:14:37
+      prompt: What did the valley grow little of?
+    - id: src-two
+      label: Two travellers
+      ref: q:9:40
+      prompt: Who was with the two travellers?
+    - id: src-welcome
+      label: Welcome
+      ref: q:59:9
+      prompt: What did the people give?
+    - id: src-palms
+      label: Palms
+      ref: h:bukhari-3622
+      prompt: What trees grew in Madinah?
+  places:
+    - id: place-makkah
+      label: Makkah
+      prompt: Hills and a dry valley.
+      caution: The card is a drawing, not a map.
+    - id: place-madinah
+      label: Madinah
+      prompt: Gardens and date palms.
+      caution: The card is a drawing, not a map.
+    - id: place-path
+      label: The path
+      prompt: A way from one city to another.
+      caution: We do not draw the travellers.
+  cases:
+    - id: case-new
+      label: A new child
+      prompt: A new child comes to play.
+    - id: case-guest
+      label: A guest
+      prompt: A guest is thirsty.
+    - id: case-morning
+      label: A morning
+      prompt: Tell what came first today.
+    - id: case-old
+      label: An old thing
+      prompt: An old pot sits on a shelf.
+example:
+  theme: First, next, last
+  source: Qur'an 9:40 tells of two travellers.
+  place: Hills, a path, then palms.
+  case: A new child at the door.
+  link: People welcomed them. We can welcome too.
+models:
+  - level: clear
+    label: First Makkah. Next the journey. Last Madinah.
+    comment: It puts the cards in order.
+  - level: strong
+    label: First Makkah, where he was born. Next the journey. Last Madinah.
+    comment: It adds one fact about the start.
+rubric:
+  - criterion: Order
+    look: I mixed the cards.
+    clear: I put three in order.
+    strong: I said first, next, last.
+  - criterion: Places
+    look: I named no place.
+    clear: I named one place.
+    strong: I named both places.
+  - criterion: Telling
+    look: I did not tell.
+    clear: I told it.
+    strong: I told it and pointed.
+  - criterion: Care
+    look: I rushed.
+    clear: I took care.
+    strong: I fixed one card.
+paper: Fold a paper in three. Draw hills, path, palms. Say each one.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

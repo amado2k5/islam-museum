@@ -1,0 +1,151 @@
+id: ih-g01.u2.l2
+unit: ih-g01.u2
+number: 6
+slug: how-people-travelled
+title: How people travelled
+question: How did people travel long ago?
+outcome:
+  id: ih-g01.u2.o2
+  can: point to walking and camels
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: camel
+    term: camel
+    plain: a big animal that can carry people
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A camel stands on the sand.
+      - type: figure
+        asset: ih-g01-camel
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could carry a person long ago?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. A camel can carry people.
+            picture: ih-g01-camel
+          - id: a-bus
+            text: A bus
+            feedback: Buses came much later.
+            picture: is-g01-bus
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow cannot walk.
+            picture: is-g01-pillow
+        unsure: What has four long legs?
+        hint: Which one is an animal?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Long ago there were no buses. Many people walked. Some rode camels. A camel is strong. It can carry people and bags. It walks on sand. Walking takes a long time. Point to the camel's long legs.
+      - type: gloss
+        term: camel
+      - type: source
+        ref: w:museum-records
+        teach: Old stories tell of journeys on camels.
+      - type: example
+        title: Watch how Maya thinks
+        setup: Maya looks at two pictures.
+        moves:
+          - label: Then
+            text: Long ago, people walked.
+          - label: Now
+            text: Today, some ride buses.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which way is from long ago?
+        options:
+          - id: walking-on-a-path
+            text: Walking on a path
+            correct: true
+            feedback: Yes. People walked long ago.
+            picture: ih-g01-sandals-path
+          - id: riding-a-bus
+            text: Riding a bus
+            feedback: Buses are from today.
+            picture: is-g01-bus
+          - id: riding-in-a-car
+            text: Riding in a car
+            feedback: Cars are from today.
+            picture: ih-g01-car
+        unsure: Think of a long time back.
+        hint: Which needs only feet?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which animal carried people and bags?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes. Camels carry loads.
+            picture: ih-g01-camel
+          - id: a-cat
+            text: A cat
+            feedback: A cat is too small.
+            picture: is-g01-cat-bowl
+          - id: a-fish
+            text: A fish
+            feedback: A fish lives in water.
+            picture: is-g01-water-glass
+        unsure: Which one is very big?
+        hint: Think of the desert.
+        retry:
+          prompt: Which is a way we travel today?
+          options:
+            - id: a-bus
+              text: A bus
+              correct: true
+              feedback: Yes. Buses are from today.
+              picture: is-g01-bus
+            - id: a-clay-pot
+              text: A clay pot
+              feedback: A pot holds water.
+              picture: ih-g01-old-pot
+            - id: a-candle
+              text: A candle
+              feedback: A lamp gives light.
+              picture: ih-g01-oil-lamp
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Walk slowly like a camel with your grown-up.
+        criteria:
+          - I pointed to a camel.
+          - I named one way to travel.
+recall:
+  - id: ih-g01.u2.l2.r1
+    q: What carried people long ago?
+    a: Camels.
+  - id: ih-g01.u2.l2.r2
+    q: How else did people travel?
+    a: They walked.
+paper:
+  title: On paper
+  text: Draw a camel on sand.
+band: 1-2
+adult_note: Talk about how you travel today.

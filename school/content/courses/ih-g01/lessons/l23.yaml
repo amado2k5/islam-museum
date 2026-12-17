@@ -1,0 +1,156 @@
+id: ih-g01.u6.l3
+unit: ih-g01.u6
+number: 23
+slug: who-went-with-him
+title: Who went with him
+question: Who went with him?
+outcome:
+  id: ih-g01.u6.o3
+  can: say Abu Bakr went with him
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: friend
+    term: friend
+    plain: someone who cares and stays near
+sources:
+  - q:9:40
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A path goes over the sand.
+      - type: figure
+        asset: ih-g01-path-sand
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a friend do on a trip?
+        options:
+          - id: stay-close
+            text: Stay close
+            correct: true
+            feedback: Yes. A friend stays close.
+            picture: is-g01-two-cups
+          - id: run-away
+            text: Run away
+            feedback: A friend stays near.
+            picture: is-g01-closed-door
+          - id: take-the-bags-and-hide
+            text: Take the bags and hide
+            feedback: A friend helps.
+            picture: is-g01-broken-cup
+        unsure: What would you like a friend to do?
+        hint: Think of a good friend.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Abu Bakr went with Prophet Muhammad. Abu Bakr was a close friend. They travelled together. A guide showed them the way. Prophet Muhammad told his friend not to be sad. Allah was with them.
+      - type: gloss
+        term: friend
+      - type: source
+        ref: q:9:40
+        teach: A verse tells of the two travelling together.
+      - type: example
+        title: Watch how Noor tells
+        setup: Noor thinks of the trip.
+        moves:
+          - label: Who
+            text: Abu Bakr was with him.
+          - label: Where
+            text: They went to Madinah.
+      - type: more
+        title: For the grown-up
+        text: This fact rests on this source.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Who went with Prophet Muhammad?
+        options:
+          - id: abu-bakr
+            text: Abu Bakr
+            correct: true
+            feedback: Yes. Abu Bakr went.
+            picture: ih-g01-path-sand
+          - id: a-toy-camel
+            text: A toy camel
+            feedback: A friend went with him.
+            picture: is-g01-toys
+          - id: no-one
+            text: No one
+            feedback: A friend was with him.
+            picture: is-g01-closed-door
+        unsure: Whose name did we hear?
+        hint: Think of the close friend.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What did Prophet Muhammad tell his friend?
+        options:
+          - id: do-not-be-sad
+            text: Do not be sad
+            correct: true
+            feedback: Yes. He comforted him.
+            picture: ih-g01-path-sand
+          - id: go-away
+            text: Go away
+            feedback: He was kind to him.
+            picture: is-g01-closed-door
+          - id: eat-the-sand
+            text: Eat the sand
+            feedback: That is not in the story.
+            picture: is-g01-sand
+        unsure: What helps a sad friend?
+        hint: Think of being kind.
+        retry:
+          prompt: What might a good friend do?
+          options:
+            - id: walk-with-you
+              text: Walk with you
+              correct: true
+              feedback: Yes. Friends walk together.
+              picture: ih-g01-sandals-path
+            - id: break-your-cup
+              text: Break your cup
+              feedback: That is not friendly.
+              picture: is-g01-broken-cup
+            - id: hide-your-shoes
+              text: Hide your shoes
+              feedback: That is not friendly.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Think of a kind thing for a friend.
+        criteria:
+          - I named Abu Bakr.
+          - I named one kind thing.
+recall:
+  - id: ih-g01.u6.l3.r1
+    q: Who went with him?
+    a: Abu Bakr.
+  - id: ih-g01.u6.l3.r2
+    q: What was Abu Bakr told?
+    a: Do not be sad.
+paper:
+  title: On paper
+  text: Draw a path with two sets of prints.
+band: 1-2
+adult_note: Do not draw people. Show the path only.

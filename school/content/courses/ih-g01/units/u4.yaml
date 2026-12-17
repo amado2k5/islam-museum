@@ -1,0 +1,290 @@
+id: ih-g01.u4
+number: 4
+slug: unit-4
+title: Makkah
+question: What was Makkah like?
+intro: Makkah sat in a valley among hills. We see what was there.
+lessons:
+  - ih-g01.u4.l1
+  - ih-g01.u4.l2
+  - ih-g01.u4.l3
+  - ih-g01.u4.l4
+likely_error: Makkah had big farms.
+repair: The valley grew little. Food came in.
+summary_points:
+  - Makkah was in a dry valley.
+  - The Ka'bah is in Makkah.
+  - Prophet Muhammad was born there.
+key_visual: ih-g01-valley
+handout:
+  title: My valley picture
+  task: Draw hills and a low valley. Add a camel.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g01.u4.inv
+  title: A sand and blocks valley
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: With a grown-up, find a tray or cloth. Talk about hills and a low place.
+        - type: figure
+          asset: ih-g01-valley
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Build hills with blocks. Leave a low valley.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u4.ca
+    title: Check A
+    items:
+      - id: ih-g01.u4.ca.1
+        goal: ih-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a valley?"
+        type: choice
+        prompt: What is a valley?
+        options:
+          - id: low-ground-between-hills
+            text: Low ground between hills
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-valley
+          - id: a-high-roof
+            text: A high roof
+            feedback: A roof is on a house.
+            picture: ih-g01-house
+          - id: a-big-sea
+            text: A big sea
+            feedback: A sea is water.
+            picture: ih-g01-boat
+        unsure: Is it low?
+        hint: Think of the middle.
+      - id: ih-g01.u4.ca.2
+        goal: ih-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is the Ka'bah?"
+        type: choice
+        prompt: What is the Ka'bah?
+        options:
+          - id: a-special-house
+            text: A special house
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-kaaba
+          - id: a-palm-tree
+            text: A palm tree
+            feedback: A palm is a tree.
+            picture: ih-g01-palm
+          - id: a-camel
+            text: A camel
+            feedback: A camel is an animal.
+            picture: ih-g01-camel
+        unsure: Where do Muslims turn?
+        hint: Think of the square card.
+      - id: ih-g01.u4.ca.3
+        goal: ih-g01.u4.o3
+        kind: source
+        rationale: "Checks the source the unit reads: What was the valley not good for?"
+        show: q:14:37
+        type: choice
+        prompt: What was the valley not good for?
+        options:
+          - id: o1
+            text: Growing crops
+            correct: true
+            feedback: Yes. Little could grow there.
+            picture: is-g01-plant
+          - id: o2
+            text: Sleeping
+            feedback: The verse speaks of growing.
+            picture: is-g01-bed
+          - id: o3
+            text: Singing
+            feedback: The verse speaks of growing.
+            picture: is-g01-drum
+        unsure: What needs water to grow?
+        hint: Think of farms.
+      - id: ih-g01.u4.ca.4
+        goal: ih-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Who was born in Makkah?"
+        type: choice
+        prompt: Who was born in Makkah?
+        options:
+          - id: prophet-muhammad
+            text: Prophet Muhammad
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-makkah
+          - id: a-toy
+            text: A toy
+            feedback: Toys are not born.
+            picture: is-g01-toys
+          - id: a-stone
+            text: A stone
+            feedback: Stones are not born.
+            picture: is-g01-stone
+        unsure: Whose name did we hear?
+        hint: Think of the story.
+      - id: ih-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Little grows on dry land. How can people get food?"
+        type: choice
+        prompt: Little grows on dry land. How can people get food?
+        options:
+          - id: trade-for-it
+            text: Trade for it
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-goods
+          - id: wait-for-snow
+            text: Wait for snow
+            feedback: There is no snow.
+            picture: ih-g01-snow-hill
+          - id: play-ball
+            text: Play ball
+            feedback: Play brings no food.
+            picture: is-g01-ball
+        unsure: How did food come in?
+        hint: What did Makkah do?
+  b:
+    id: ih-g01.u4.cb
+    title: Check B
+    items:
+      - id: ih-g01.u4.cb.1
+        goal: ih-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What stood around Makkah?"
+        type: choice
+        prompt: What stood around Makkah?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-hills
+          - id: snow
+            text: Snow
+            feedback: No snow there.
+            picture: ih-g01-snow-hill
+          - id: sea
+            text: Sea
+            feedback: No sea on the card.
+            picture: ih-g01-boat
+        unsure: Is it flat?
+        hint: Think of the card.
+      - id: ih-g01.u4.cb.2
+        goal: ih-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Trade means what?"
+        type: choice
+        prompt: Trade means what?
+        options:
+          - id: swap-or-sell
+            text: Swap or sell
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-goods
+          - id: sleep-a-lot
+            text: Sleep a lot
+            feedback: That is not trade.
+            picture: is-g01-bed
+          - id: draw-a-picture
+            text: Draw a picture
+            feedback: That is not trade.
+            picture: is-g01-paint
+        unsure: What did Lina give?
+        hint: Think of the shop game.
+      - id: ih-g01.u4.cb.3
+        goal: ih-g01.u4.o3
+        kind: source
+        rationale: "Checks the source the unit reads: What was the valley not good for?"
+        show: q:14:37
+        type: choice
+        prompt: What was the valley not good for?
+        options:
+          - id: o1
+            text: Growing crops
+            correct: true
+            feedback: Yes. Little could grow there.
+            picture: is-g01-plant
+          - id: o2
+            text: Sleeping
+            feedback: The verse speaks of growing.
+            picture: is-g01-bed
+          - id: o3
+            text: Singing
+            feedback: The verse speaks of growing.
+            picture: is-g01-drum
+        unsure: What needs water to grow?
+        hint: Think of farms.
+      - id: ih-g01.u4.cb.4
+        goal: ih-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which carries bags over sand?"
+        type: choice
+        prompt: Which carries bags over sand?
+        options:
+          - id: a-camel
+            text: A camel
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-camel
+          - id: a-sock
+            text: A sock
+            feedback: A sock cannot walk.
+            picture: is-g01-socks
+          - id: a-bed
+            text: A bed
+            feedback: A bed stays put.
+            picture: is-g01-bed
+        unsure: Think of the desert.
+        hint: It has long legs.
+      - id: ih-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Where do Muslims turn to pray?"
+        type: choice
+        prompt: Where do Muslims turn to pray?
+        options:
+          - id: towards-the-ka-bah
+            text: Towards the Ka'bah
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-kaaba
+          - id: towards-a-toy
+            text: Towards a toy
+            feedback: Muslims turn to the Ka'bah.
+            picture: is-g01-toys
+          - id: towards-a-bus
+            text: Towards a bus
+            feedback: Muslims turn to the Ka'bah.
+            picture: is-g01-bus
+        unsure: Where is it?
+        hint: Think of the special house.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

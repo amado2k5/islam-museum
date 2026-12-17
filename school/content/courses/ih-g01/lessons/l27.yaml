@@ -1,0 +1,151 @@
+id: ih-g01.u7.l3
+unit: ih-g01.u7
+number: 27
+slug: a-mosque-is-built
+title: A mosque is built
+question: What was built?
+outcome:
+  id: ih-g01.u7.o3
+  can: point to a simple mosque drawing
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: mosque
+    term: mosque
+    plain: a place where Muslims pray
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A simple mosque drawing stands.
+      - type: figure
+        asset: ih-g01-mosque-card
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a mosque for?
+        options:
+          - id: prayer
+            text: Prayer
+            correct: true
+            feedback: Yes. A place to pray.
+            picture: is-g01-prayer-mat
+          - id: selling-toys
+            text: Selling toys
+            feedback: It is a place to pray.
+            picture: is-g01-toys
+          - id: washing-cars
+            text: Washing cars
+            feedback: It is a place to pray.
+            picture: ih-g01-car
+        unsure: What do Muslims do there?
+        hint: Think of a mat.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: In Madinah, a mosque was built. His camel stopped, and there it rose. A mosque is for prayer. People gathered there to pray. Our picture is only a drawing. Point to the doorway in the drawing.
+      - type: gloss
+        term: mosque
+      - type: source
+        ref: w:museum-records
+        teach: Museum records say he had a mosque built.
+      - type: example
+        title: Watch how Lina finds it
+        setup: Lina sees three pictures.
+        moves:
+          - label: Look
+            text: A house, a tree, a mosque.
+          - label: Point
+            text: She points to the mosque.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a mosque drawing?
+        options:
+          - id: the-mosque-card
+            text: The mosque card
+            correct: true
+            feedback: Yes. That is the mosque.
+            picture: ih-g01-mosque-card
+          - id: the-tree
+            text: The tree
+            feedback: That is a tree.
+            picture: ih-g01-tree
+          - id: the-boat
+            text: The boat
+            feedback: That is a boat.
+            picture: ih-g01-boat
+        unsure: Which has a doorway and arches?
+        hint: Think of a place to pray.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What was built in Madinah?
+        options:
+          - id: a-mosque
+            text: A mosque
+            correct: true
+            feedback: Yes. A mosque.
+            picture: ih-g01-mosque-card
+          - id: a-boat
+            text: A boat
+            feedback: A boat is not it.
+            picture: ih-g01-boat
+          - id: a-farm-tower
+            text: A farm tower
+            feedback: The story says a mosque.
+            picture: ih-g01-farm
+        unsure: What did we hear?
+        hint: Think of praying.
+        retry:
+          prompt: What did people do there?
+          options:
+            - id: pray-together
+              text: Pray together
+              correct: true
+              feedback: Yes. They prayed there.
+              picture: is-g01-prayer-mat
+            - id: swim
+              text: Swim
+              feedback: A mosque is not a pool.
+              picture: ih-g01-boat
+            - id: play-ball-games
+              text: Play ball games
+              feedback: It is a place of prayer.
+              picture: is-g01-ball
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to the mosque drawing and say mosque.
+        criteria:
+          - I found the mosque.
+          - I said what it is for.
+recall:
+  - id: ih-g01.u7.l3.r1
+    q: What was built?
+    a: A mosque.
+  - id: ih-g01.u7.l3.r2
+    q: What is it for?
+    a: Prayer.
+paper:
+  title: On paper
+  text: Draw a small building with an arch.
+band: 1-2
+adult_note: This drawing is not the real building.

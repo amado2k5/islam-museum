@@ -1,0 +1,151 @@
+id: ih-g01.u1.l2
+unit: ih-g01.u1
+number: 2
+slug: after-playing
+title: After playing
+question: What comes after playing?
+outcome:
+  id: ih-g01.u1.o2
+  can: say what comes after playing
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: after
+    term: after
+    plain: later than something else
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Toys are all over the rug.
+      - type: figure
+        asset: is-g01-toys
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can come after playing?
+        options:
+          - id: tidy-the-toys
+            text: Tidy the toys
+            correct: true
+            feedback: Yes. Tidying comes after.
+            picture: is-g01-shelf
+          - id: throw-the-toys
+            text: Throw the toys
+            feedback: Toys could break.
+            picture: is-g01-broken-cup
+          - id: hide-the-floor
+            text: Hide the floor
+            feedback: The toys are still there.
+            picture: is-g01-blanket
+        unsure: What happens when play ends?
+        hint: The toys need a home.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Hana plays with her blocks. Then play time ends. After playing, she tidies up. She puts blocks in a box. Play is before. Tidying is after. Now the floor is clear. Then she smiles. She can play again later.
+      - type: gloss
+        term: after
+      - type: source
+        ref: w:museum-records
+        teach: Stories have a before and an after.
+      - type: example
+        title: Watch how Hana tidies
+        setup: Hana has finished playing.
+        moves:
+          - label: First
+            text: She plays with blocks.
+          - label: After
+            text: Then she puts them away.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which comes after play?
+        options:
+          - id: tidy-up
+            text: Tidy up
+            correct: true
+            feedback: Yes. Tidy up comes after.
+            picture: is-g01-shelf
+          - id: play-before-it
+            text: Play before it
+            feedback: That is still playing.
+            picture: is-g01-ball
+          - id: wake-up
+            text: Wake up
+            feedback: Waking comes first in the day.
+            picture: is-g01-window-morning
+        unsure: What did Hana do?
+        hint: The game is over.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: After you eat, what comes next?
+        options:
+          - id: clear-the-plate
+            text: Clear the plate
+            correct: true
+            feedback: Yes. Clearing comes after eating.
+            picture: is-g01-empty-plate
+          - id: cook-the-soup
+            text: Cook the soup
+            feedback: Cooking comes before eating.
+            picture: is-g01-soup
+          - id: set-the-table
+            text: Set the table
+            feedback: The table is set before.
+            picture: is-g01-table
+        unsure: What do we do with the plate?
+        hint: The food is all gone.
+        retry:
+          prompt: After you wash your hands, what helps?
+          options:
+            - id: dry-them
+              text: Dry them
+              correct: true
+              feedback: Yes. Drying comes after washing.
+              picture: is-g01-towel
+            - id: turn-on-the-tap
+              text: Turn on the tap
+              feedback: The tap comes before.
+              picture: is-g01-tap
+            - id: play-in-mud
+              text: Play in mud
+              feedback: Then they get dirty again.
+              picture: is-g01-sand
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put one toy away after you play.
+        criteria:
+          - I put a toy away.
+          - I said it came after.
+recall:
+  - id: ih-g01.u1.l2.r1
+    q: What does after mean?
+    a: Later than something else.
+  - id: ih-g01.u1.l2.r2
+    q: What comes after play?
+    a: Tidying up.
+paper:
+  title: On paper
+  text: Draw play, then tidy.
+band: 1-2
+adult_note: Keep tidying light and friendly.

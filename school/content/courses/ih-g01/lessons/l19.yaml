@@ -1,0 +1,151 @@
+id: ih-g01.u5.l3
+unit: ih-g01.u5
+number: 19
+slug: the-old-name
+title: The old name
+question: What was the old name?
+outcome:
+  id: ih-g01.u5.o3
+  can: say Yathrib and Madinah
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: yathrib
+    term: Yathrib
+    plain: an old name for Madinah
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The palm card waits.
+      - type: figure
+        asset: ih-g01-card-madinah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which city has many palms?
+        options:
+          - id: madinah
+            text: Madinah
+            correct: true
+            feedback: Yes. That is Madinah.
+            picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: Makkah has hills.
+            picture: ih-g01-card-makkah
+          - id: a-boat
+            text: A boat
+            feedback: A boat is not a city.
+            picture: ih-g01-boat
+        unsure: Which card is green?
+        hint: Look at the card.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Madinah had an old name. It was Yathrib. Later people called it Madinah. Madinah means the town. Two names, one place. Say them: Yathrib, Madinah. Old names help us know a place. Point to the palms. Say both names again."
+      - type: gloss
+        term: yathrib
+      - type: source
+        ref: w:museum-records
+        teach: Museum records say Yathrib was an older name.
+      - type: example
+        title: Watch how Hana says both
+        setup: Hana has one card.
+        moves:
+          - label: Old
+            text: She says Yathrib.
+          - label: Now
+            text: She says Madinah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What was Madinah's old name?
+        options:
+          - id: yathrib
+            text: Yathrib
+            correct: true
+            feedback: Yes. Yathrib was older.
+            picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: Makkah is another city.
+            picture: ih-g01-card-makkah
+          - id: palm
+            text: Palm
+            feedback: A palm is a tree.
+            picture: ih-g01-palm
+        unsure: What did the story say?
+        hint: It starts like Yath.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Yathrib and Madinah are what?
+        options:
+          - id: one-place
+            text: One place
+            correct: true
+            feedback: Yes. Two names, one place.
+            picture: ih-g01-card-madinah
+          - id: two-places
+            text: Two places
+            feedback: The names mean one place.
+            picture: ih-g01-two-cards
+          - id: two-toys
+            text: Two toys
+            feedback: They are names of a city.
+            picture: is-g01-toys
+        unsure: Think of two names.
+        hint: One card or two?
+        retry:
+          prompt: Which card shows Yathrib?
+          options:
+            - id: the-palm-card
+              text: The palm card
+              correct: true
+              feedback: Yes. That is the same city.
+              picture: ih-g01-card-madinah
+            - id: the-hills-card
+              text: The hills card
+              feedback: That is Makkah.
+              picture: ih-g01-card-makkah
+            - id: the-boat
+              text: The boat
+              feedback: No boat is in this story.
+              picture: ih-g01-boat
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say both names to a grown-up.
+        criteria:
+          - I said Yathrib.
+          - I said Madinah.
+recall:
+  - id: ih-g01.u5.l3.r1
+    q: What is the old name?
+    a: Yathrib.
+  - id: ih-g01.u5.l3.r2
+    q: Is it one place or two?
+    a: One place.
+paper:
+  title: On paper
+  text: Draw palms. Say the two names.
+band: 1-2
+adult_note: "Say Yathrib slowly: YATH-rib."

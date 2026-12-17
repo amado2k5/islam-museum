@@ -1,0 +1,151 @@
+id: ih-g01.u2.l4
+unit: ih-g01.u2
+number: 8
+slug: how-we-know
+title: How we know
+question: How do we know about long ago?
+outcome:
+  id: ih-g01.u2.o4
+  can: name one way to learn about long ago
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: museum
+    term: museum
+    plain: a place that keeps old things
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: An old pot sits on a shelf.
+      - type: figure
+        asset: ih-g01-old-pot
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can tell us about long ago?
+        options:
+          - id: an-old-pot
+            text: An old pot
+            correct: true
+            feedback: Yes. Old things can tell us.
+            picture: ih-g01-old-pot
+          - id: a-new-ball
+            text: A new ball
+            feedback: A new ball is from today.
+            picture: is-g01-ball
+          - id: a-bowl-of-rice
+            text: A bowl of rice
+            feedback: Rice is food for today.
+            picture: is-g01-rice
+        unsure: What would a museum keep?
+        hint: Which one is very old?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: No one living saw long ago. We learn from old things. We learn from books too. Grown-ups tell stories they know. Museums keep old things safe. We look and ask questions. Looking closely helps us learn.
+      - type: gloss
+        term: museum
+      - type: source
+        ref: w:museum-records
+        teach: Old things and books help us know.
+      - type: example
+        title: Watch how Hana finds out
+        setup: Hana wants to know.
+        moves:
+          - label: Ask
+            text: She asks a grown-up.
+          - label: Look
+            text: She looks at an old pot.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can Hana use to learn?
+        options:
+          - id: a-book
+            text: A book
+            correct: true
+            feedback: Yes. Books hold old stories.
+            picture: is-g01-book
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow tells nothing.
+            picture: is-g01-pillow
+          - id: a-shoe
+            text: A shoe
+            feedback: A new shoe tells little.
+            picture: is-g01-shoes
+        unsure: What holds stories?
+        hint: Which one has pages?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where are old things kept safe?
+        options:
+          - id: in-a-museum
+            text: In a museum
+            correct: true
+            feedback: Yes. Museums keep them safe.
+            picture: ih-g01-museum-shelf
+          - id: in-the-sand
+            text: In the sand
+            feedback: Sand is not a safe home.
+            picture: is-g01-sand
+          - id: in-a-soup
+            text: In a soup
+            feedback: Soup is food.
+            picture: is-g01-soup
+        unsure: Which keeps things safe?
+        hint: Think of a shelf.
+        retry:
+          prompt: Who can tell Sami a story?
+          options:
+            - id: a-grown-up
+              text: A grown-up
+              correct: true
+              feedback: Yes. Grown-ups can tell stories.
+              picture: is-g01-book
+            - id: a-stone
+              text: A stone
+              feedback: A stone cannot speak.
+              picture: is-g01-stone
+            - id: a-spoon
+              text: A spoon
+              feedback: A spoon cannot speak.
+              picture: is-g01-spoon
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Ask a grown-up about one old thing.
+        criteria:
+          - I asked a question.
+          - I named a way to learn.
+recall:
+  - id: ih-g01.u2.l4.r1
+    q: Name one way to learn.
+    a: A book, a grown-up or a thing.
+  - id: ih-g01.u2.l4.r2
+    q: What is a museum?
+    a: A place that keeps old things.
+paper:
+  title: On paper
+  text: Draw a shelf with one old thing.
+band: 1-2
+adult_note: Tell a short memory of your own, if you like.

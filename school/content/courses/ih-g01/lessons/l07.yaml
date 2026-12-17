@@ -1,0 +1,151 @@
+id: ih-g01.u2.l3
+unit: ih-g01.u2
+number: 7
+slug: lighting-the-dark
+title: Light in the dark
+question: How did people light the dark?
+outcome:
+  id: ih-g01.u2.o3
+  can: choose an old lamp
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: lamp
+    term: lamp
+    plain: something that gives light
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: It is night. The room is dark.
+      - type: figure
+        asset: ih-g01-night-sky
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can help us see?
+        options:
+          - id: a-lamp
+            text: A lamp
+            correct: true
+            feedback: Yes. A lamp gives light.
+            picture: is-g01-lamp
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon gives no light.
+            picture: is-g01-spoon
+          - id: a-sock
+            text: A sock
+            feedback: A sock gives no light.
+            picture: is-g01-socks
+        unsure: What do you turn on at night?
+        hint: Which one shines?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Today we press a switch. Long ago there was no switch. People used oil lamps. A small flame gave a soft light. Museums keep very old lamps. A lamp helped people see at night.
+      - type: gloss
+        term: lamp
+      - type: source
+        ref: w:museum-records
+        teach: Museum records show very old lamps.
+      - type: example
+        title: Watch how Rami compares
+        setup: Rami sees two lamps.
+        moves:
+          - label: Old
+            text: An oil lamp from long ago.
+          - label: New
+            text: A lamp with a switch.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is the old lamp?
+        options:
+          - id: the-small-oil-lamp
+            text: The small oil lamp
+            correct: true
+            feedback: Yes. It is an old kind of lamp.
+            picture: ih-g01-oil-lamp
+          - id: the-lamp-with-a-shade
+            text: The lamp with a shade
+            feedback: That is a lamp of today.
+            picture: is-g01-lamp
+          - id: the-sun
+            text: The sun
+            feedback: The sun is not a lamp.
+            picture: is-g01-sun
+        unsure: Which one is like a little pot?
+        hint: Look for the small spout.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: How did old lamps make light?
+        options:
+          - id: with-oil-and-a-flame
+            text: With oil and a flame
+            correct: true
+            feedback: Yes. Oil fed a small flame.
+            picture: ih-g01-oil-lamp
+          - id: with-a-switch
+            text: With a switch
+            feedback: Old lamps had no switch.
+            picture: is-g01-lamp
+          - id: with-water
+            text: With water
+            feedback: Water cannot make light.
+            picture: is-g01-water-glass
+        unsure: Think of the little spout.
+        hint: What burns in the lamp?
+        retry:
+          prompt: Who may light a flame?
+          options:
+            - id: a-grown-up-only
+              text: A grown-up only
+              correct: true
+              feedback: Yes. Flames are for grown-ups.
+              picture: ih-g01-oil-lamp
+            - id: a-small-child
+              text: A small child
+              feedback: Fire is for grown-ups.
+              picture: is-g01-toys
+            - id: the-cat
+              text: The cat
+              feedback: A cat cannot light it.
+              picture: is-g01-cat-bowl
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to a light at home.
+        criteria:
+          - I named a lamp.
+          - I named an old lamp.
+recall:
+  - id: ih-g01.u2.l3.r1
+    q: What lit rooms long ago?
+    a: Oil lamps.
+  - id: ih-g01.u2.l3.r2
+    q: Who lights a flame?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw an oil lamp and a lamp of today.
+band: 1-2
+adult_note: Look at a lamp at home. Do not use fire.

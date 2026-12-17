@@ -1,0 +1,153 @@
+id: ih-g01.u8.l4
+unit: ih-g01.u8
+number: 32
+slug: tell-all-three
+title: Tell all three
+question: Can I say all three?
+outcome:
+  id: ih-g01.u8.o4
+  can: retell first, next and last
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: retell
+    term: retell
+    plain: to tell a story again
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three cards sit in a row.
+      - type: figure
+        asset: ih-g01-three-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which word goes with card one?
+        options:
+          - id: first
+            text: First
+            correct: true
+            feedback: Yes. First.
+            picture: ih-g01-card-first
+          - id: last
+            text: Last
+            feedback: Last is card three.
+            picture: ih-g01-card-last
+          - id: next
+            text: Next
+            feedback: Next is card two.
+            picture: ih-g01-card-next
+        unsure: Which is at the start?
+        hint: Count the dots.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: First, Makkah. Prophet Muhammad was born there. Next, the journey with Abu Bakr. Last, Madinah. People welcomed them there. That is our whole story. Now you can tell it. Point to each card as you speak. Take your time.
+      - type: gloss
+        term: retell
+      - type: source
+        ref: w:museum-records
+        teach: Museum records hold this story in order.
+      - type: example
+        title: Watch how Hana retells
+        setup: Hana points to the cards.
+        moves:
+          - label: First
+            text: Makkah.
+          - label: Next
+            text: The journey.
+          - label: Last
+            text: Madinah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What do we say after first?
+        options:
+          - id: next
+            text: Next
+            correct: true
+            feedback: Yes. Next.
+            picture: ih-g01-card-next
+          - id: last
+            text: Last
+            feedback: Last comes at the end.
+            picture: ih-g01-card-last
+          - id: never
+            text: Never
+            feedback: Never is not order.
+            picture: is-g01-closed-door
+        unsure: First, then...
+        hint: Think of three words.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which story is in order?
+        options:
+          - id: makkah-journey-madinah
+            text: Makkah, journey, Madinah
+            correct: true
+            feedback: Yes. That is right.
+            picture: ih-g01-three-cards
+          - id: madinah-journey-makkah
+            text: Madinah, journey, Makkah
+            feedback: The story starts in Makkah.
+            picture: ih-g01-card-madinah
+          - id: journey-makkah-madinah
+            text: Journey, Makkah, Madinah
+            feedback: First came Makkah.
+            picture: ih-g01-card-journey
+        unsure: Say each card slowly.
+        hint: Where was he born?
+        retry:
+          prompt: You want to tell the story again. What helps?
+          options:
+            - id: the-three-cards
+              text: The three cards
+              correct: true
+              feedback: Yes. They help you.
+              picture: ih-g01-three-cards
+            - id: a-spoon
+              text: A spoon
+              feedback: A spoon tells no story.
+              picture: is-g01-spoon
+            - id: a-shoe
+              text: A shoe
+              feedback: A shoe tells no story.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell the story to a grown-up with cards.
+        criteria:
+          - I said first, next, last.
+          - I told it in order.
+recall:
+  - id: ih-g01.u8.l4.r1
+    q: What are the three cards?
+    a: Makkah, journey, Madinah.
+  - id: ih-g01.u8.l4.r2
+    q: What is retell?
+    a: To tell a story again.
+paper:
+  title: On paper
+  text: Draw the three cards and tell them.
+band: 1-2
+adult_note: Let the child tell it in any simple words.

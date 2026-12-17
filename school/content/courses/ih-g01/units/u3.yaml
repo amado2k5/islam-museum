@@ -1,0 +1,290 @@
+id: ih-g01.u3
+number: 3
+slug: unit-3
+title: Two places
+question: What is a place?
+intro: A place is somewhere we can be. We meet two drawn place cards.
+lessons:
+  - ih-g01.u3.l1
+  - ih-g01.u3.l2
+  - ih-g01.u3.l3
+  - ih-g01.u3.l4
+likely_error: The card is a real map.
+repair: It is a drawing to help us. It is not a map.
+summary_points:
+  - A place is somewhere we can be.
+  - Makkah and Madinah are two places.
+  - The cards are drawings, not maps.
+key_visual: ih-g01-two-cards
+handout:
+  title: Two place cards
+  task: Draw a Makkah card and a Madinah card.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g01.u3.inv
+  title: Make two cards
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Fold a paper in two with a grown-up. Talk about the two places.
+        - type: figure
+          asset: ih-g01-two-cards
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw a box on each side.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u3.ca
+    title: Check A
+    items:
+      - id: ih-g01.u3.ca.1
+        goal: ih-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is a place?"
+        type: choice
+        prompt: What is a place?
+        options:
+          - id: somewhere-we-can-be
+            text: Somewhere we can be
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-place-garden
+          - id: a-thing-to-eat
+            text: A thing to eat
+            feedback: An apple is food.
+            picture: is-g01-apple
+          - id: a-thing-to-wear
+            text: A thing to wear
+            feedback: A shirt is clothing.
+            picture: is-g01-shirt
+        unsure: Where can you stand?
+        hint: Think of a garden.
+      - id: ih-g01.u3.ca.2
+        goal: ih-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What stands around Makkah?"
+        type: choice
+        prompt: What stands around Makkah?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-hills
+          - id: snow
+            text: Snow
+            feedback: The card shows no snow.
+            picture: ih-g01-snow-hill
+          - id: sea
+            text: Sea
+            feedback: The card shows no sea.
+            picture: ih-g01-boat
+        unsure: Is it flat?
+        hint: Think of high ground.
+      - id: ih-g01.u3.ca.3
+        goal: ih-g01.u3.o3
+        kind: source
+        rationale: "Checks the source the unit reads: The verse asks for people to get what?"
+        show: q:14:37
+        type: choice
+        prompt: The verse asks for people to get what?
+        options:
+          - id: o1
+            text: Fruits
+            correct: true
+            feedback: Yes. Fruits are asked for.
+            picture: is-g01-apple
+          - id: o2
+            text: A bus
+            feedback: The verse speaks of fruits.
+            picture: is-g01-bus
+          - id: o3
+            text: A drum
+            feedback: The verse speaks of fruits.
+            picture: is-g01-drum
+        unsure: Think of a fruit bowl.
+        hint: It is something to eat.
+      - id: ih-g01.u3.ca.4
+        goal: ih-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card comes first?"
+        type: choice
+        prompt: Which card comes first?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-makkah
+          - id: madinah
+            text: Madinah
+            feedback: Madinah is next.
+            picture: ih-g01-card-madinah
+          - id: boat
+            text: Boat
+            feedback: The boat is not in it.
+            picture: ih-g01-boat
+        unsure: Where did it start?
+        hint: Which has hills?
+      - id: ih-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Is a place card a map?"
+        type: choice
+        prompt: Is a place card a map?
+        options:
+          - id: no-a-drawing
+            text: No, a drawing
+            correct: true
+            feedback: Yes. It helps us.
+            picture: ih-g01-two-cards
+          - id: yes-a-map
+            text: Yes, a map
+            feedback: It is only a drawing.
+            picture: ih-g01-road
+          - id: yes-a-toy
+            text: Yes, a toy
+            feedback: It is a picture.
+            picture: is-g01-toys
+        unsure: Who drew it?
+        hint: Is it to scale?
+  b:
+    id: ih-g01.u3.cb
+    title: Check B
+    items:
+      - id: ih-g01.u3.cb.1
+        goal: ih-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which one is a road?"
+        type: choice
+        prompt: Which one is a road?
+        options:
+          - id: the-long-path
+            text: The long path
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-road
+          - id: the-house
+            text: The house
+            feedback: A house has a door.
+            picture: ih-g01-house
+          - id: the-tree
+            text: The tree
+            feedback: A tree has leaves.
+            picture: ih-g01-tree
+        unsure: What goes far?
+        hint: Which can you walk on?
+      - id: ih-g01.u3.cb.2
+        goal: ih-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Makkah is a what?"
+        type: choice
+        prompt: Makkah is a what?
+        options:
+          - id: a-city
+            text: A city
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-makkah
+          - id: a-fruit
+            text: A fruit
+            feedback: Dates are a fruit.
+            picture: is-g01-dates
+          - id: a-cup
+            text: A cup
+            feedback: A cup is a thing.
+            picture: is-g01-cup
+        unsure: Do people live there?
+        hint: Think of a town.
+      - id: ih-g01.u3.cb.3
+        goal: ih-g01.u3.o3
+        kind: source
+        rationale: "Checks the source the unit reads: The verse asks for people to get what?"
+        show: q:14:37
+        type: choice
+        prompt: The verse asks for people to get what?
+        options:
+          - id: o1
+            text: Fruits
+            correct: true
+            feedback: Yes. Fruits are asked for.
+            picture: is-g01-apple
+          - id: o2
+            text: A bus
+            feedback: The verse speaks of fruits.
+            picture: is-g01-bus
+          - id: o3
+            text: A drum
+            feedback: The verse speaks of fruits.
+            picture: is-g01-drum
+        unsure: Think of a fruit bowl.
+        hint: It is something to eat.
+      - id: ih-g01.u3.cb.4
+        goal: ih-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: What comes after Makkah?"
+        type: choice
+        prompt: What comes after Makkah?
+        options:
+          - id: madinah
+            text: Madinah
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-madinah
+          - id: makkah-again
+            text: Makkah again
+            feedback: Makkah was first.
+            picture: ih-g01-card-makkah
+          - id: breakfast
+            text: Breakfast
+            feedback: That is your day.
+            picture: is-g01-table-food
+        unsure: Say first, then...
+        hint: Think of the palms.
+      - id: ih-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Sami draws hills. Which place might it be?"
+        type: choice
+        prompt: Sami draws hills. Which place might it be?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-makkah
+          - id: madinah
+            text: Madinah
+            feedback: Madinah has palms.
+            picture: ih-g01-card-madinah
+          - id: a-shop
+            text: A shop
+            feedback: A shop is not on our cards.
+            picture: is-g01-coin-jar
+        unsure: Think of the first card.
+        hint: Which card had hills?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

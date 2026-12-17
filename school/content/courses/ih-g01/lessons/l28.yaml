@@ -1,0 +1,151 @@
+id: ih-g01.u7.l4
+unit: ih-g01.u7
+number: 28
+slug: why-welcome-is-kind
+title: Welcome is kind
+question: Why is welcome kind?
+outcome:
+  id: ih-g01.u7.o4
+  can: pick a welcome and say why
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: kind
+    term: kind
+    plain: gentle and helpful to others
+sources:
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A new child stands at a door.
+      - type: figure
+        asset: ih-g01-welcome-children
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How might a new child feel?
+        options:
+          - id: a-bit-shy
+            text: A bit shy
+            correct: true
+            feedback: Yes. New places can feel strange.
+            picture: is-g01-closed-door
+          - id: like-a-stone
+            text: Like a stone
+            feedback: A child is not a stone.
+            picture: is-g01-stone
+          - id: very-hungry-for-toys
+            text: Very hungry for toys
+            feedback: Think of how new feels.
+            picture: is-g01-toys
+        unsure: Think of a first day.
+        hint: Have you been new somewhere?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Being new can feel shy. A welcome helps. A smile can help. A turn to play can help. A welcome is a kind gift. People new to us need it. Point to the open door. Smile as you point.
+      - type: gloss
+        term: kind
+      - type: source
+        ref: q:59:9
+        teach: The verse praises love for those who came.
+      - type: example
+        title: Watch how Sami welcomes
+        setup: A new neighbour arrives.
+        moves:
+          - label: See
+            text: Sami sees someone new.
+          - label: Give
+            text: He offers a smile.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a welcome?
+        options:
+          - id: a-smile-and-hello
+            text: A smile and hello
+            correct: true
+            feedback: Yes. That welcomes.
+            picture: ih-g01-welcome-children
+          - id: turning-away
+            text: Turning away
+            feedback: That is not welcome.
+            picture: is-g01-closed-door
+          - id: grabbing-their-bag
+            text: Grabbing their bag
+            feedback: That is not welcome.
+            picture: is-g01-broken-cup
+        unsure: What would you like?
+        hint: Think of being kind.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who can get a welcome?
+        options:
+          - id: people-new-to-us-too
+            text: People new to us too
+            correct: true
+            feedback: Yes. New people too.
+            picture: ih-g01-open-door
+          - id: only-old-friends
+            text: Only old friends
+            feedback: New people can be welcomed.
+            picture: is-g01-two-cups
+          - id: only-toys
+            text: Only toys
+            feedback: Welcome is for people.
+            picture: is-g01-toys
+        unsure: Were they new?
+        hint: Think of the travellers.
+        retry:
+          prompt: A new child cannot find a chair. What helps?
+          options:
+            - id: offer-a-seat
+              text: Offer a seat
+              correct: true
+              feedback: Yes. That is kind.
+              picture: is-g01-table
+            - id: sit-on-two
+              text: Sit on two
+              feedback: That does not help.
+              picture: is-g01-shelf
+            - id: laugh
+              text: Laugh
+              feedback: Laughing is not kind.
+              picture: is-g01-drum
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell one way to welcome someone.
+        criteria:
+          - I picked a welcome.
+          - I said why it helps.
+recall:
+  - id: ih-g01.u7.l4.r1
+    q: Why is welcome kind?
+    a: It helps new people.
+  - id: ih-g01.u7.l4.r2
+    q: Name one welcome.
+    a: A smile and a hello.
+paper:
+  title: On paper
+  text: Draw a smile and an open door.
+band: 1-2
+adult_note: Ask what helps when someone is new.

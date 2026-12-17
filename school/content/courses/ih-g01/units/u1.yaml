@@ -1,0 +1,290 @@
+id: ih-g01.u1
+number: 1
+slug: unit-1
+title: Before and after
+question: What came before, and what after?
+intro: Some things happen before others. We start with our own day.
+lessons:
+  - ih-g01.u1.l1
+  - ih-g01.u1.l2
+  - ih-g01.u1.l3
+  - ih-g01.u1.l4
+likely_error: Before means after.
+repair: Before is earlier. After is later.
+summary_points:
+  - Before means earlier.
+  - After means later.
+  - We can say first, then next, then last.
+key_visual: ih-g01-order-morning
+handout:
+  title: My morning strip
+  task: Draw three morning things in order. Tell them aloud.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g01.u1.inv
+  title: Three morning drawings
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Think of a morning with a grown-up. Talk about what comes first.
+        - type: figure
+          asset: ih-g01-order-morning
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw three things from a morning, in order.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u1.ca
+    title: Check A
+    items:
+      - id: ih-g01.u1.ca.1
+        goal: ih-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Before means what?"
+        type: choice
+        prompt: Before means what?
+        options:
+          - id: earlier
+            text: Earlier
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-order-morning
+          - id: later
+            text: Later
+            feedback: Later is after.
+            picture: ih-g01-night-sky
+          - id: never
+            text: Never
+            feedback: Before is a real time.
+            picture: is-g01-closed-door
+        unsure: Which comes sooner?
+        hint: Think of waking and eating.
+      - id: ih-g01.u1.ca.2
+        goal: ih-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which comes after play?"
+        type: choice
+        prompt: Which comes after play?
+        options:
+          - id: tidying-up
+            text: Tidying up
+            correct: true
+            feedback: Yes.
+            picture: is-g01-shelf
+          - id: waking-up
+            text: Waking up
+            feedback: Waking comes before.
+            picture: is-g01-window-morning
+          - id: going-to-school-first
+            text: Going to school first
+            feedback: That is not after play.
+            picture: is-g01-bus
+        unsure: What do we do with toys?
+        hint: The toys are out.
+      - id: ih-g01.u1.ca.3
+        goal: ih-g01.u1.o3
+        kind: source
+        rationale: "Checks the source the unit reads: How did the two neighbours share the days?"
+        show: h:bukhari-89
+        type: choice
+        prompt: How did the two neighbours share the days?
+        options:
+          - id: o1
+            text: They took turns
+            correct: true
+            feedback: Yes. One day each.
+            picture: is-g01-two-cups
+          - id: o2
+            text: They both slept
+            feedback: The report says they took turns.
+            picture: is-g01-bed
+          - id: o3
+            text: They never went
+            feedback: They did go.
+            picture: is-g01-closed-door
+        unsure: Think of two friends and one swing.
+        hint: One day, then the next.
+      - id: ih-g01.u1.ca.4
+        goal: ih-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which comes first?"
+        type: choice
+        prompt: Which comes first?
+        options:
+          - id: wake-up
+            text: Wake up
+            correct: true
+            feedback: Yes.
+            picture: is-g01-window-morning
+          - id: sleep-again
+            text: Sleep again
+            feedback: Sleep comes later.
+            picture: is-g01-bed
+          - id: wash-the-plate
+            text: Wash the plate
+            feedback: Plates come after food.
+            picture: is-g01-tap
+        unsure: What happens in the morning?
+        hint: Think of the start of day.
+      - id: ih-g01.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Mum plants a seed, then waters. What is first?"
+        type: choice
+        prompt: Mum plants a seed, then waters. What is first?
+        options:
+          - id: plant-the-seed
+            text: Plant the seed
+            correct: true
+            feedback: Yes. Seed first.
+            picture: is-g01-sand
+          - id: water-the-seed
+            text: Water the seed
+            feedback: Water comes next.
+            picture: is-g01-water-glass
+          - id: see-the-flower
+            text: See the flower
+            feedback: The plant comes last.
+            picture: is-g01-plant
+        unsure: Say the story again.
+        hint: What happens first?
+  b:
+    id: ih-g01.u1.cb
+    title: Check B
+    items:
+      - id: ih-g01.u1.cb.1
+        goal: ih-g01.u1.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which word means later?"
+        type: choice
+        prompt: Which word means later?
+        options:
+          - id: after
+            text: After
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-order-morning
+          - id: before
+            text: Before
+            feedback: Before is earlier.
+            picture: is-g01-window-morning
+          - id: first
+            text: First
+            feedback: First is the start.
+            picture: ih-g01-card-first
+        unsure: Say wake, then eat.
+        hint: Think of tidy after play.
+      - id: ih-g01.u1.cb.2
+        goal: ih-g01.u1.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Lina eats and then clears. What is after?"
+        type: choice
+        prompt: Lina eats and then clears. What is after?
+        options:
+          - id: clearing
+            text: Clearing
+            correct: true
+            feedback: Yes.
+            picture: is-g01-empty-plate
+          - id: eating
+            text: Eating
+            feedback: Eating is before.
+            picture: is-g01-table-food
+          - id: cooking
+            text: Cooking
+            feedback: Cooking is even earlier.
+            picture: is-g01-soup
+        unsure: Look for the empty plate.
+        hint: What happens last?
+      - id: ih-g01.u1.cb.3
+        goal: ih-g01.u1.o3
+        kind: source
+        rationale: "Checks the source the unit reads: How did the two neighbours share the days?"
+        show: h:bukhari-89
+        type: choice
+        prompt: How did the two neighbours share the days?
+        options:
+          - id: o1
+            text: They took turns
+            correct: true
+            feedback: Yes. One day each.
+            picture: is-g01-two-cups
+          - id: o2
+            text: They both slept
+            feedback: The report says they took turns.
+            picture: is-g01-bed
+          - id: o3
+            text: They never went
+            feedback: They did go.
+            picture: is-g01-closed-door
+        unsure: Think of two friends and one swing.
+        hint: One day, then the next.
+      - id: ih-g01.u1.cb.4
+        goal: ih-g01.u1.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card is last?"
+        type: choice
+        prompt: Which card is last?
+        options:
+          - id: three-dots
+            text: Three dots
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-card-last
+          - id: one-dot
+            text: One dot
+            feedback: One dot is first.
+            picture: ih-g01-card-first
+          - id: two-dots
+            text: Two dots
+            feedback: Two dots is next.
+            picture: ih-g01-card-next
+        unsure: Which number is biggest?
+        hint: Count the dots.
+      - id: ih-g01.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: After washing hands, what helps?"
+        type: choice
+        prompt: After washing hands, what helps?
+        options:
+          - id: a-towel
+            text: A towel
+            correct: true
+            feedback: Yes. Dry them.
+            picture: is-g01-towel
+          - id: the-tap
+            text: The tap
+            feedback: The tap is before.
+            picture: is-g01-tap
+          - id: the-sand
+            text: The sand
+            feedback: Sand makes hands dirty.
+            picture: is-g01-sand
+        unsure: What dries hands?
+        hint: Hands are wet.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

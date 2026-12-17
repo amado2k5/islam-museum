@@ -1,0 +1,156 @@
+id: ih-g01.u5.l4
+unit: ih-g01.u5
+number: 20
+slug: two-places-differ
+title: Two different places
+question: How were the two places different?
+outcome:
+  id: ih-g01.u5.o4
+  can: sort hills and palms
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: different
+    term: different
+    plain: not the same
+sources:
+  - q:14:37
+  - h:bukhari-3622
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two cards sit side by side.
+      - type: figure
+        asset: ih-g01-two-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Are the two cards the same?
+        options:
+          - id: no-they-differ
+            text: No, they differ
+            correct: true
+            feedback: Yes. They are different.
+            picture: ih-g01-two-cards
+          - id: yes-the-same
+            text: Yes, the same
+            feedback: Look at both again.
+            picture: ih-g01-card-makkah
+          - id: both-are-blank
+            text: Both are blank
+            feedback: Both cards have pictures.
+            picture: is-g01-closed-door
+        unsure: What is on each card?
+        hint: Look for trees and hills.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Makkah had a dry valley. Hills stood around it. Madinah had gardens and palms. The two places were different. Each place was special. Say: hills here, palms there. Point to one card, then the other. Tell what you see."
+      - type: gloss
+        term: different
+      - type: source
+        ref: q:14:37
+        teach: One was dry. The other had palms.
+      - type: example
+        title: Watch how Sami sorts
+        setup: Sami has two piles.
+        moves:
+          - label: Makkah
+            text: Dry hills go here.
+          - label: Madinah
+            text: Palm trees go there.
+      - type: more
+        title: For the grown-up
+        text: This fact rests on this source.
+        source: h:bukhari-3622
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which belongs to Makkah?
+        options:
+          - id: dry-hills
+            text: Dry hills
+            correct: true
+            feedback: Yes. Makkah had dry hills.
+            picture: ih-g01-hills
+          - id: palm-gardens
+            text: Palm gardens
+            feedback: That belongs to Madinah.
+            picture: ih-g01-palm-garden
+          - id: snow
+            text: Snow
+            feedback: Neither had snow here.
+            picture: ih-g01-snow-hill
+        unsure: Which grew little?
+        hint: Think of the valley.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which belongs to Madinah?
+        options:
+          - id: palm-gardens
+            text: Palm gardens
+            correct: true
+            feedback: Yes. Madinah had palms.
+            picture: ih-g01-palm-garden
+          - id: dry-valley
+            text: Dry valley
+            feedback: That belongs to Makkah.
+            picture: ih-g01-valley
+          - id: a-boat
+            text: A boat
+            feedback: No boat in this story.
+            picture: ih-g01-boat
+        unsure: Where was it green?
+        hint: Think of dates.
+        retry:
+          prompt: Where did more plants grow?
+          options:
+            - id: madinah
+              text: Madinah
+              correct: true
+              feedback: Yes. It had gardens.
+              picture: ih-g01-card-madinah
+            - id: makkah
+              text: Makkah
+              feedback: Its valley was dry.
+              picture: ih-g01-card-makkah
+            - id: a-shoe
+              text: A shoe
+              feedback: A shoe is not a place.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell one way the places differ.
+        criteria:
+          - I named Makkah.
+          - I named Madinah.
+recall:
+  - id: ih-g01.u5.l4.r1
+    q: How was Makkah?
+    a: Dry, with hills.
+  - id: ih-g01.u5.l4.r2
+    q: How was Madinah?
+    a: It had gardens and palms.
+paper:
+  title: On paper
+  text: Draw hills on one side, palms on other.
+band: 1-2
+adult_note: Lay the two cards side by side.

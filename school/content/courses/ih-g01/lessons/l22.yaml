@@ -1,0 +1,151 @@
+id: ih-g01.u6.l2
+unit: ih-g01.u6
+number: 22
+slug: where-next
+title: Where he went next
+question: Where did he go next?
+outcome:
+  id: ih-g01.u6.o2
+  can: choose Madinah as the next place
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: hijrah
+    term: Hijrah
+    plain: the move from Makkah to Madinah
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: An arrow points to palms.
+      - type: figure
+        asset: ih-g01-card-journey
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where does the arrow go?
+        options:
+          - id: to-madinah
+            text: To Madinah
+            correct: true
+            feedback: Yes. To the palm card.
+            picture: ih-g01-card-madinah
+          - id: to-the-sea
+            text: To the sea
+            feedback: The arrow goes to palms.
+            picture: ih-g01-boat
+          - id: to-bed
+            text: To bed
+            feedback: The arrow shows a city.
+            picture: is-g01-bed
+        unsure: Which card has palms?
+        hint: Look where it points.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Prophet Muhammad moved to Madinah. He travelled from Makkah. It was a long way. Madinah had palm gardens. This move is called the Hijrah. Trace the path with your finger. Start at the hills. End at the palms.
+      - type: gloss
+        term: hijrah
+      - type: source
+        ref: w:museum-records
+        teach: Museum records call this move the Hijrah.
+      - type: example
+        title: Watch how Maya traces
+        setup: Maya has two cards.
+        moves:
+          - label: Start
+            text: Her finger sits on Makkah.
+          - label: Go
+            text: It moves to Madinah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where did he go next?
+        options:
+          - id: madinah
+            text: Madinah
+            correct: true
+            feedback: Yes. He went there.
+            picture: ih-g01-card-madinah
+          - id: makkah
+            text: Makkah
+            feedback: He left Makkah.
+            picture: ih-g01-card-makkah
+          - id: a-boat
+            text: A boat
+            feedback: A boat is not the place.
+            picture: ih-g01-boat
+        unsure: What came after Makkah?
+        hint: Think of palms.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which shows a move?
+        options:
+          - id: going-from-here-to-there
+            text: Going from here to there
+            correct: true
+            feedback: Yes. That is a move.
+            picture: ih-g01-card-journey
+          - id: sleeping-all-day
+            text: Sleeping all day
+            feedback: Sleeping is not moving.
+            picture: is-g01-bed
+          - id: washing-a-cup
+            text: Washing a cup
+            feedback: Washing is not moving.
+            picture: is-g01-tap
+        unsure: Do you go somewhere?
+        hint: Think of a new home.
+        retry:
+          prompt: Which is the right order?
+          options:
+            - id: makkah-then-madinah
+              text: Makkah, then Madinah
+              correct: true
+              feedback: Yes. First Makkah.
+              picture: ih-g01-card-journey
+            - id: madinah-then-makkah
+              text: Madinah, then Makkah
+              feedback: It was the other way.
+              picture: ih-g01-card-madinah
+            - id: boat-then-makkah
+              text: Boat, then Makkah
+              feedback: No boat in this story.
+              picture: ih-g01-boat
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Walk your finger along the path.
+        criteria:
+          - I started at Makkah.
+          - I ended at Madinah.
+recall:
+  - id: ih-g01.u6.l2.r1
+    q: Where did he go next?
+    a: Madinah.
+  - id: ih-g01.u6.l2.r2
+    q: What is this move called?
+    a: The Hijrah.
+paper:
+  title: On paper
+  text: Draw a path from hills to palms.
+band: 1-2
+adult_note: Talk about moving only if your child wishes.

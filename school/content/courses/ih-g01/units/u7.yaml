@@ -1,0 +1,290 @@
+id: ih-g01.u7
+number: 7
+slug: unit-7
+title: A new start
+question: What happened in Madinah?
+intro: People in Madinah welcomed those who came. A new start began.
+lessons:
+  - ih-g01.u7.l1
+  - ih-g01.u7.l2
+  - ih-g01.u7.l3
+  - ih-g01.u7.l4
+likely_error: Welcome is only for friends.
+repair: A welcome can be for people new to us.
+summary_points:
+  - People welcomed the newcomers.
+  - They shared food and homes.
+  - A mosque was built.
+key_visual: ih-g01-open-door
+handout:
+  title: My welcome picture
+  task: Draw an open door and something to share.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g01.u7.inv
+  title: A welcome tray
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: With a grown-up, find a tray or plate. Talk about how to welcome someone.
+        - type: figure
+          asset: ih-g01-open-door
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Set a cup and a snack to share.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u7.ca
+    title: Check A
+    items:
+      - id: ih-g01.u7.ca.1
+        goal: ih-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who welcomed the travellers?"
+        type: choice
+        prompt: Who welcomed the travellers?
+        options:
+          - id: people-of-madinah
+            text: People of Madinah
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-open-door
+          - id: the-camels
+            text: The camels
+            feedback: Camels do not welcome.
+            picture: ih-g01-camel
+          - id: no-one
+            text: No one
+            feedback: People did.
+            picture: is-g01-closed-door
+        unsure: Who had homes there?
+        hint: Think of the new city.
+      - id: ih-g01.u7.ca.2
+        goal: ih-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: To share means what?"
+        type: choice
+        prompt: To share means what?
+        options:
+          - id: give-part-to-others
+            text: Give part to others
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-tray
+          - id: hide-it-all
+            text: Hide it all
+            feedback: Hiding is not sharing.
+            picture: is-g01-closed-door
+          - id: drop-it
+            text: Drop it
+            feedback: Dropping is not sharing.
+            picture: is-g01-spill
+        unsure: Who else gets some?
+        hint: Think of two dates.
+      - id: ih-g01.u7.ca.3
+        goal: ih-g01.u7.o3
+        kind: source
+        rationale: "Checks the source the unit reads: How did people treat those who came?"
+        show: q:59:9
+        type: choice
+        prompt: How did people treat those who came?
+        options:
+          - id: o1
+            text: They loved and shared
+            correct: true
+            feedback: Yes. They shared.
+            picture: is-g01-basket
+          - id: o2
+            text: They shut the door
+            feedback: They welcomed them.
+            picture: is-g01-closed-door
+          - id: o3
+            text: They hid the food
+            feedback: They shared their food.
+            picture: is-g01-empty-plate
+        unsure: What do you do for a guest?
+        hint: Think of a warm welcome.
+      - id: ih-g01.u7.ca.4
+        goal: ih-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: What was built in Madinah?"
+        type: choice
+        prompt: What was built in Madinah?
+        options:
+          - id: a-mosque
+            text: A mosque
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-mosque-card
+          - id: a-boat
+            text: A boat
+            feedback: A boat is not it.
+            picture: ih-g01-boat
+          - id: a-palm
+            text: A palm
+            feedback: A palm grows.
+            picture: ih-g01-palm
+        unsure: What did we point to?
+        hint: Think of praying.
+      - id: ih-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A new neighbour moves in. What can you do?"
+        type: choice
+        prompt: A new neighbour moves in. What can you do?
+        options:
+          - id: welcome-them
+            text: Welcome them
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-open-door
+          - id: close-the-door
+            text: Close the door
+            feedback: Welcome is kind.
+            picture: is-g01-closed-door
+          - id: hide
+            text: Hide
+            feedback: A greeting is kinder.
+            picture: is-g01-blanket
+        unsure: What would you like?
+        hint: Think of the travellers.
+  b:
+    id: ih-g01.u7.cb
+    title: Check B
+    items:
+      - id: ih-g01.u7.cb.1
+        goal: ih-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What did they give the newcomers?"
+        type: choice
+        prompt: What did they give the newcomers?
+        options:
+          - id: food-and-homes
+            text: Food and homes
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-tray
+          - id: only-stones
+            text: Only stones
+            feedback: Stones are not food.
+            picture: is-g01-stone
+          - id: nothing
+            text: Nothing
+            feedback: They gave.
+            picture: is-g01-empty-plate
+        unsure: What do guests need?
+        hint: Think of the tray.
+      - id: ih-g01.u7.cb.2
+        goal: ih-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A mosque is what?"
+        type: choice
+        prompt: A mosque is what?
+        options:
+          - id: a-place-for-prayer
+            text: A place for prayer
+            correct: true
+            feedback: Yes.
+            picture: is-g01-prayer-mat
+          - id: a-place-for-boats
+            text: A place for boats
+            feedback: Boats are on water.
+            picture: ih-g01-boat
+          - id: a-place-for-cars
+            text: A place for cars
+            feedback: Cars park elsewhere.
+            picture: ih-g01-car
+        unsure: What do people do there?
+        hint: Think of a mat.
+      - id: ih-g01.u7.cb.3
+        goal: ih-g01.u7.o3
+        kind: source
+        rationale: "Checks the source the unit reads: How did people treat those who came?"
+        show: q:59:9
+        type: choice
+        prompt: How did people treat those who came?
+        options:
+          - id: o1
+            text: They loved and shared
+            correct: true
+            feedback: Yes. They shared.
+            picture: is-g01-basket
+          - id: o2
+            text: They shut the door
+            feedback: They welcomed them.
+            picture: is-g01-closed-door
+          - id: o3
+            text: They hid the food
+            feedback: They shared their food.
+            picture: is-g01-empty-plate
+        unsure: What do you do for a guest?
+        hint: Think of a warm welcome.
+      - id: ih-g01.u7.cb.4
+        goal: ih-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Can welcome be for strangers to us?"
+        type: choice
+        prompt: Can welcome be for strangers to us?
+        options:
+          - id: yes-new-people-too
+            text: Yes, new people too
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-open-door
+          - id: no-only-friends
+            text: No, only friends
+            feedback: New people too.
+            picture: is-g01-two-cups
+          - id: no-never
+            text: No, never
+            feedback: Welcome is kind.
+            picture: is-g01-closed-door
+        unsure: What did the city do?
+        hint: Were the travellers new?
+      - id: ih-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: At home a guest comes. What is a kind start?"
+        type: choice
+        prompt: At home a guest comes. What is a kind start?
+        options:
+          - id: offer-water
+            text: Offer water
+            correct: true
+            feedback: Yes.
+            picture: is-g01-water-glass
+          - id: turn-off-the-light
+            text: Turn off the light
+            feedback: That is not welcoming.
+            picture: ih-g01-night-sky
+          - id: hide-the-cups
+            text: Hide the cups
+            feedback: Guests need cups.
+            picture: is-g01-closed-door
+        unsure: Think of a tray.
+        hint: What do guests like?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

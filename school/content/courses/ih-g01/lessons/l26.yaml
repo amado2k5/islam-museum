@@ -1,0 +1,151 @@
+id: ih-g01.u7.l2
+unit: ih-g01.u7
+number: 26
+slug: sharing-food-and-homes
+title: Sharing
+question: What did they share?
+outcome:
+  id: ih-g01.u7.o2
+  can: name food and homes as shared
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: share
+    term: share
+    plain: to give part to others
+sources:
+  - q:59:9
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Bread and dates sit on a tray.
+      - type: figure
+        asset: ih-g01-tray
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is on the tray?
+        options:
+          - id: food-to-share
+            text: Food to share
+            correct: true
+            feedback: Yes. Bread and dates.
+            picture: ih-g01-tray
+          - id: muddy-stones
+            text: Muddy stones
+            feedback: Stones are not food.
+            picture: is-g01-stone
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe is not food.
+            picture: is-g01-shoes
+        unsure: What would a guest eat?
+        hint: Is it food?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "The people of Madinah shared. They shared their food. They shared their homes. Even with little, they gave. Sharing is a kind thing. Say: here, have some. Picture a tray with bread and dates. Who could share them?"
+      - type: gloss
+        term: share
+      - type: source
+        ref: q:59:9
+        teach: The verse says they put others first.
+      - type: example
+        title: Watch how Rami shares
+        setup: Rami has two dates.
+        moves:
+          - label: Give
+            text: He gives one away.
+          - label: Keep
+            text: He keeps one.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What did they share?
+        options:
+          - id: food-and-homes
+            text: Food and homes
+            correct: true
+            feedback: Yes. Both.
+            picture: ih-g01-tray
+          - id: only-toys
+            text: Only toys
+            feedback: They shared food and homes.
+            picture: is-g01-toys
+          - id: nothing
+            text: Nothing
+            feedback: They did share.
+            picture: is-g01-empty-plate
+        unsure: What does a guest need?
+        hint: Think of the tray.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which shows sharing?
+        options:
+          - id: giving-some-bread
+            text: Giving some bread
+            correct: true
+            feedback: Yes. That is sharing.
+            picture: is-g01-bread
+          - id: hiding-the-bread
+            text: Hiding the bread
+            feedback: Hiding is not sharing.
+            picture: is-g01-closed-door
+          - id: dropping-bread
+            text: Dropping bread
+            feedback: Dropping is not sharing.
+            picture: is-g01-spill
+        unsure: Think of two children.
+        hint: Who gets some?
+        retry:
+          prompt: A friend has no cup. What can you do?
+          options:
+            - id: share-a-cup
+              text: Share a cup
+              correct: true
+              feedback: Yes. That is kind.
+              picture: is-g01-two-cups
+            - id: keep-both
+              text: Keep both
+              feedback: Sharing is kinder.
+              picture: is-g01-cup
+            - id: break-one
+              text: Break one
+              feedback: That helps no one.
+              picture: is-g01-broken-cup
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Share one small thing with a grown-up.
+        criteria:
+          - I shared something.
+          - I said here you are.
+recall:
+  - id: ih-g01.u7.l2.r1
+    q: What did they share?
+    a: Food and homes.
+  - id: ih-g01.u7.l2.r2
+    q: What is share?
+    a: To give part to others.
+paper:
+  title: On paper
+  text: Draw a tray with two cups.
+band: 1-2
+adult_note: Share a small snack together.

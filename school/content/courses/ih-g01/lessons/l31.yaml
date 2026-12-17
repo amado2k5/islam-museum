@@ -1,0 +1,151 @@
+id: ih-g01.u8.l3
+unit: ih-g01.u8
+number: 31
+slug: the-end
+title: The end
+question: Which card shows the end?
+outcome:
+  id: ih-g01.u8.o3
+  can: put the Madinah card last
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: end
+    term: end
+    plain: where something finishes
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two cards are in place.
+      - type: figure
+        asset: ih-g01-two-cards
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card is left?
+        options:
+          - id: the-madinah-card
+            text: The Madinah card
+            correct: true
+            feedback: Yes. It comes last.
+            picture: ih-g01-card-madinah
+          - id: the-makkah-card
+            text: The Makkah card
+            feedback: Makkah is already first.
+            picture: ih-g01-card-makkah
+          - id: the-boat-card
+            text: The boat card
+            feedback: No boat in this story.
+            picture: ih-g01-boat
+        unsure: Think of palms.
+        hint: Which city is new?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "The last card is Madinah. Prophet Muhammad came there. People welcomed him. A mosque was built. This card ends our story. Say: last, Madinah. Find the palm card. Put it after the path. Say all three cards aloud."
+      - type: gloss
+        term: end
+      - type: source
+        ref: w:museum-records
+        teach: Museum records tell of the move to Madinah.
+      - type: example
+        title: Watch how Noor finishes
+        setup: Noor has one card left.
+        moves:
+          - label: Look
+            text: It shows palm trees.
+          - label: Put
+            text: She puts it last.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card goes at the end?
+        options:
+          - id: palms-of-madinah
+            text: Palms of Madinah
+            correct: true
+            feedback: Yes. That is the end.
+            picture: ih-g01-card-madinah
+          - id: hills-of-makkah
+            text: Hills of Makkah
+            feedback: That is the start.
+            picture: ih-g01-card-makkah
+          - id: the-path
+            text: The path
+            feedback: That is the middle.
+            picture: ih-g01-card-journey
+        unsure: Which has palms?
+        hint: Where did the trip end?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What happened in Madinah?
+        options:
+          - id: people-welcomed-him
+            text: People welcomed him
+            correct: true
+            feedback: Yes. They welcomed him.
+            picture: ih-g01-open-door
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: Much happened there.
+            picture: is-g01-closed-door
+          - id: a-boat-came
+            text: A boat came
+            feedback: No boat in this story.
+            picture: ih-g01-boat
+        unsure: How did people greet him?
+        hint: Think of the doors.
+        retry:
+          prompt: Which is the right last card?
+          options:
+            - id: madinah
+              text: Madinah
+              correct: true
+              feedback: Yes.
+              picture: ih-g01-card-madinah
+            - id: makkah
+              text: Makkah
+              feedback: Makkah comes first.
+              picture: ih-g01-card-makkah
+            - id: journey
+              text: Journey
+              feedback: The journey is in the middle.
+              picture: ih-g01-card-journey
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put all three cards in a row.
+        criteria:
+          - I put Madinah last.
+          - I pointed to each card.
+recall:
+  - id: ih-g01.u8.l3.r1
+    q: Which card is last?
+    a: Madinah.
+  - id: ih-g01.u8.l3.r2
+    q: What is an end?
+    a: Where something finishes.
+paper:
+  title: On paper
+  text: Draw three cards in a row.
+band: 1-2
+adult_note: Praise the order, not speed.

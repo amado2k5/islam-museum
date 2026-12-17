@@ -1,0 +1,156 @@
+id: ih-g01.u5.l1
+unit: ih-g01.u5
+number: 17
+slug: gardens-of-madinah
+title: Palms and gardens
+question: What grew in Madinah?
+outcome:
+  id: ih-g01.u5.o1
+  can: point to date palms and gardens
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: palm
+    term: palm
+    plain: a tall tree with long leaves
+sources:
+  - h:bukhari-3622
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Tall green palms stand in rows.
+      - type: figure
+        asset: ih-g01-palm-garden
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What kind of trees are these?
+        options:
+          - id: date-palms
+            text: Date palms
+            correct: true
+            feedback: Yes. They are date palms.
+            picture: ih-g01-palm
+          - id: snowy-pines
+            text: Snowy pines
+            feedback: No snow here.
+            picture: ih-g01-snow-hill
+          - id: apple-trees
+            text: Apple trees
+            feedback: These trees have long leaves.
+            picture: is-g01-apple
+        unsure: What grows dates?
+        hint: Look at the long leaves.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Madinah had many gardens. Tall date palms grew there. Prophet Muhammad spoke of a land with palms. It was Madinah. Water helped the palms grow. Say: date palms. Look up at the long green leaves. Dates hang there."
+      - type: gloss
+        term: palm
+      - type: source
+        ref: h:bukhari-3622
+        teach: A report says he would move where palms grew.
+      - type: example
+        title: Watch how Noor looks
+        setup: Noor sees a garden.
+        moves:
+          - label: See
+            text: Tall palm trees.
+          - label: Name
+            text: Dates hang high.
+      - type: more
+        title: For the grown-up
+        text: This fact rests on this source.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one grew in Madinah?
+        options:
+          - id: date-palms
+            text: Date palms
+            correct: true
+            feedback: Yes. Many palms grew there.
+            picture: ih-g01-palm
+          - id: snow-hills
+            text: Snow hills
+            feedback: No snow grew there.
+            picture: ih-g01-snow-hill
+          - id: a-boat
+            text: A boat
+            feedback: A boat does not grow.
+            picture: ih-g01-boat
+        unsure: Which has dates?
+        hint: Think of the second card.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What helps a palm grow?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Water helps it grow.
+            picture: ih-g01-well
+          - id: paint
+            text: Paint
+            feedback: Paint does not help.
+            picture: is-g01-paint
+          - id: a-sock
+            text: A sock
+            feedback: A sock does not help.
+            picture: is-g01-socks
+        unsure: What helps all plants?
+        hint: Plants need a drink.
+        retry:
+          prompt: Where did palms grow in rows?
+          options:
+            - id: in-gardens
+              text: In gardens
+              correct: true
+              feedback: Yes. In gardens.
+              picture: ih-g01-palm-garden
+            - id: in-a-bed
+              text: In a bed
+              feedback: Beds are for sleep.
+              picture: is-g01-bed
+            - id: in-a-shoe
+              text: In a shoe
+              feedback: A shoe is too small.
+              picture: is-g01-shoes
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw a palm and point to the leaves.
+        criteria:
+          - I pointed to a palm.
+          - I named a garden.
+recall:
+  - id: ih-g01.u5.l1.r1
+    q: What grew in Madinah?
+    a: Date palms.
+  - id: ih-g01.u5.l1.r2
+    q: What do palms need?
+    a: Water.
+paper:
+  title: On paper
+  text: Draw three palm trees in a row.
+band: 1-2
+adult_note: Show a date, if you have one.

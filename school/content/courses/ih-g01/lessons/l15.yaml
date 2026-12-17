@@ -1,0 +1,151 @@
+id: ih-g01.u4.l3
+unit: ih-g01.u4
+number: 15
+slug: born-in-makkah
+title: Born in Makkah
+question: Who was born in Makkah?
+outcome:
+  id: ih-g01.u4.o3
+  can: say that Prophet Muhammad was born there
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: born
+    term: born
+    plain: when a baby's life begins
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The card with hills waits.
+      - type: figure
+        asset: ih-g01-card-makkah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which city is on the card?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes. These hills show Makkah.
+            picture: ih-g01-card-makkah
+          - id: madinah
+            text: Madinah
+            feedback: Madinah has palms.
+            picture: ih-g01-card-madinah
+          - id: the-sea
+            text: The sea
+            feedback: No sea is on this card.
+            picture: ih-g01-boat
+        unsure: Which city has hills?
+        hint: Look for the hills.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Prophet Muhammad was born in Makkah. He grew up there. Muslims love Prophet Muhammad very much. We do not draw him. We show the place instead. Say: born in Makkah. His life began among those hills."
+      - type: gloss
+        term: born
+      - type: source
+        ref: w:museum-records
+        teach: Museum records say he was born in Makkah.
+      - type: example
+        title: Watch how Sami says it
+        setup: Sami looks at the card.
+        moves:
+          - label: Point
+            text: He points to the hills.
+          - label: Say
+            text: Born in Makkah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where was Prophet Muhammad born?
+        options:
+          - id: in-makkah
+            text: In Makkah
+            correct: true
+            feedback: Yes. He was born there.
+            picture: ih-g01-card-makkah
+          - id: in-madinah
+            text: In Madinah
+            feedback: He moved there later.
+            picture: ih-g01-card-madinah
+          - id: on-a-boat
+            text: On a boat
+            feedback: He was born in Makkah.
+            picture: ih-g01-boat
+        unsure: Which city came first?
+        hint: Think of the hills card.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What do we show for him?
+        options:
+          - id: the-place-not-him
+            text: The place, not him
+            correct: true
+            feedback: Yes. We show the place.
+            picture: ih-g01-card-makkah
+          - id: a-picture-of-him
+            text: A picture of him
+            feedback: We do not draw him.
+            picture: is-g01-paint
+          - id: a-toy-of-him
+            text: A toy of him
+            feedback: We do not make a toy.
+            picture: is-g01-toys
+        unsure: What is on the card?
+        hint: Do we draw him?
+        retry:
+          prompt: Which card shows where he was born?
+          options:
+            - id: hills-card
+              text: Hills card
+              correct: true
+              feedback: Yes. Makkah.
+              picture: ih-g01-card-makkah
+            - id: palm-card
+              text: Palm card
+              feedback: That is Madinah.
+              picture: ih-g01-card-madinah
+            - id: snow-card
+              text: Snow card
+              feedback: That is not our story.
+              picture: ih-g01-snow-hill
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up where he was born.
+        criteria:
+          - I named the city.
+          - I showed the card.
+recall:
+  - id: ih-g01.u4.l3.r1
+    q: Who was born in Makkah?
+    a: Prophet Muhammad.
+  - id: ih-g01.u4.l3.r2
+    q: Do we draw him?
+    a: No, we show the place.
+paper:
+  title: On paper
+  text: Draw hills and a town for Makkah.
+band: 1-2
+adult_note: Say Prophet Muhammad gently. Draw no people.

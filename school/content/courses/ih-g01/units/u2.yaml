@@ -1,0 +1,290 @@
+id: ih-g01.u2
+number: 2
+slug: unit-2
+title: Long ago
+question: What is long ago?
+intro: Long ago is before any of us were born. We look at old things.
+lessons:
+  - ih-g01.u2.l1
+  - ih-g01.u2.l2
+  - ih-g01.u2.l3
+  - ih-g01.u2.l4
+likely_error: Long ago means yesterday.
+repair: Long ago is before any of us were born.
+summary_points:
+  - Long ago is a very old time.
+  - People walked, or rode camels.
+  - Old things help us learn.
+key_visual: ih-g01-oil-lamp
+handout:
+  title: Old and new
+  task: Draw one old thing and one new thing.
+  needs: Paper and crayons.
+investigation:
+  id: ih-g01.u2.inv
+  title: Find one old thing
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Look around home with a grown-up. Ask which thing is old.
+        - type: figure
+          asset: ih-g01-oil-lamp
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw that old thing with a grown-up's help.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ih-g01.u2.ca
+    title: Check A
+    items:
+      - id: ih-g01.u2.ca.1
+        goal: ih-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which one is old?"
+        type: choice
+        prompt: Which one is old?
+        options:
+          - id: a-worn-old-book
+            text: A worn old book
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-old-book
+          - id: a-new-book
+            text: A new book
+            feedback: That looks new.
+            picture: is-g01-book
+          - id: a-fresh-apple
+            text: A fresh apple
+            feedback: That is not old.
+            picture: is-g01-apple
+        unsure: Which was used a lot?
+        hint: Look for worn edges.
+      - id: ih-g01.u2.ca.2
+        goal: ih-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A camel is what?"
+        type: choice
+        prompt: A camel is what?
+        options:
+          - id: a-big-animal
+            text: A big animal
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-camel
+          - id: a-kind-of-lamp
+            text: A kind of lamp
+            feedback: A lamp gives light.
+            picture: ih-g01-oil-lamp
+          - id: a-kind-of-pot
+            text: A kind of pot
+            feedback: A pot holds things.
+            picture: ih-g01-old-pot
+        unsure: Has it got legs?
+        hint: It can carry bags.
+      - id: ih-g01.u2.ca.3
+        goal: ih-g01.u2.o3
+        kind: source
+        rationale: "Checks the source the unit reads: The report is long ago. What did they pass on?"
+        show: h:bukhari-89
+        type: choice
+        prompt: The report is long ago. What did they pass on?
+        options:
+          - id: o1
+            text: News they heard
+            correct: true
+            feedback: Yes. They told the news.
+            picture: is-g01-speech-bubble
+          - id: o2
+            text: A toy bus
+            feedback: They passed on news.
+            picture: is-g01-bus
+          - id: o3
+            text: A pillow
+            feedback: They passed on news.
+            picture: is-g01-pillow
+        unsure: Think of telling a friend.
+        hint: What did each one bring back?
+      - id: ih-g01.u2.ca.4
+        goal: ih-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Where do we keep old things safe?"
+        type: choice
+        prompt: Where do we keep old things safe?
+        options:
+          - id: in-a-museum
+            text: In a museum
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-museum-shelf
+          - id: in-the-sand
+            text: In the sand
+            feedback: That is not safe.
+            picture: is-g01-sand
+          - id: in-soup
+            text: In soup
+            feedback: Soup is food.
+            picture: is-g01-soup
+        unsure: Who keeps old things?
+        hint: Think of a shelf.
+      - id: ih-g01.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran tells a story of long ago. Does it help?"
+        type: choice
+        prompt: Gran tells a story of long ago. Does it help?
+        options:
+          - id: yes-we-can-listen
+            text: Yes, we can listen
+            correct: true
+            feedback: Yes. Grown-ups can tell us.
+            picture: is-g01-book
+          - id: no-only-shoes-help
+            text: No, only shoes help
+            feedback: Shoes tell little.
+            picture: is-g01-shoes
+          - id: no-only-balls-help
+            text: No, only balls help
+            feedback: A ball tells nothing.
+            picture: is-g01-ball
+        unsure: What helps us learn?
+        hint: Who can talk?
+  b:
+    id: ih-g01.u2.cb
+    title: Check B
+    items:
+      - id: ih-g01.u2.cb.1
+        goal: ih-g01.u2.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which is a way from long ago?"
+        type: choice
+        prompt: Which is a way from long ago?
+        options:
+          - id: walking
+            text: Walking
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-sandals-path
+          - id: car
+            text: Car
+            feedback: Cars are from today.
+            picture: ih-g01-car
+          - id: bus
+            text: Bus
+            feedback: Buses are from today.
+            picture: is-g01-bus
+        unsure: Which needs no wheels?
+        hint: Think of feet.
+      - id: ih-g01.u2.cb.2
+        goal: ih-g01.u2.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Long ago means what?"
+        type: choice
+        prompt: Long ago means what?
+        options:
+          - id: very-old-time
+            text: Very old time
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-old-book
+          - id: just-now
+            text: Just now
+            feedback: Just now is not long ago.
+            picture: ih-g01-clock-sun
+          - id: next-week
+            text: Next week
+            feedback: That is later.
+            picture: ih-g01-my-day
+        unsure: Were we born yet?
+        hint: Is it far back?
+      - id: ih-g01.u2.cb.3
+        goal: ih-g01.u2.o3
+        kind: source
+        rationale: "Checks the source the unit reads: The report is long ago. What did they pass on?"
+        show: h:bukhari-89
+        type: choice
+        prompt: The report is long ago. What did they pass on?
+        options:
+          - id: o1
+            text: News they heard
+            correct: true
+            feedback: Yes. They told the news.
+            picture: is-g01-speech-bubble
+          - id: o2
+            text: A toy bus
+            feedback: They passed on news.
+            picture: is-g01-bus
+          - id: o3
+            text: A pillow
+            feedback: They passed on news.
+            picture: is-g01-pillow
+        unsure: Think of telling a friend.
+        hint: What did each one bring back?
+      - id: ih-g01.u2.cb.4
+        goal: ih-g01.u2.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: It is dark long ago. What helps?"
+        type: choice
+        prompt: It is dark long ago. What helps?
+        options:
+          - id: an-oil-lamp
+            text: An oil lamp
+            correct: true
+            feedback: Yes.
+            picture: ih-g01-oil-lamp
+          - id: a-switch
+            text: A switch
+            feedback: Old homes had no switch.
+            picture: is-g01-lamp
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon gives no light.
+            picture: is-g01-spoon
+        unsure: Think of the small spout.
+        hint: Which one has a flame?
+      - id: ih-g01.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You find an old cup. What can you do?"
+        type: choice
+        prompt: You find an old cup. What can you do?
+        options:
+          - id: ask-a-grown-up
+            text: Ask a grown-up
+            correct: true
+            feedback: Yes. They may know.
+            picture: ih-g01-old-pot
+          - id: throw-it
+            text: Throw it
+            feedback: Old things are cared for.
+            picture: is-g01-broken-cup
+          - id: hide-it
+            text: Hide it
+            feedback: Asking helps us learn.
+            picture: is-g01-closed-door
+        unsure: How do we find out?
+        hint: Who might know?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

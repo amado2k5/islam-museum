@@ -1,0 +1,151 @@
+id: ih-g01.u1.l4
+unit: ih-g01.u1
+number: 4
+slug: my-own-day
+title: My own day
+question: Can I tell my own day?
+outcome:
+  id: ih-g01.u1.o4
+  can: say first and then about a day
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: then
+    term: then
+    plain: what comes next in a story
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor draws her day in small boxes.
+      - type: figure
+        asset: ih-g01-my-day
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What comes first in a day?
+        options:
+          - id: morning-light
+            text: Morning light
+            correct: true
+            feedback: Yes. Morning comes first.
+            picture: is-g01-window-morning
+          - id: a-dark-sky
+            text: A dark sky
+            feedback: Dark sky comes at night.
+            picture: ih-g01-night-sky
+          - id: a-soft-pillow
+            text: A soft pillow
+            feedback: Pillows come at bedtime.
+            picture: is-g01-pillow
+        unsure: Think of the sun.
+        hint: When do we wake?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor wakes up first. Then she eats breakfast. Then she plays in the garden. After that she rests. Last she sleeps. You can tell a day like that. Use first and then. Count her parts on your fingers.
+      - type: gloss
+        term: then
+      - type: source
+        ref: w:museum-records
+        teach: A story is easier with first and then.
+      - type: example
+        title: Watch how Noor tells
+        setup: Noor tells her day.
+        moves:
+          - label: First
+            text: She wakes up.
+          - label: Then
+            text: She eats breakfast.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which comes at the end of a day?
+        options:
+          - id: sleep
+            text: Sleep
+            correct: true
+            feedback: Yes. Sleep comes at the end.
+            picture: is-g01-bed
+          - id: breakfast
+            text: Breakfast
+            feedback: Breakfast is near the start.
+            picture: is-g01-table-food
+          - id: waking-up
+            text: Waking up
+            feedback: Waking is at the start.
+            picture: is-g01-window-morning
+        unsure: What do you do at night?
+        hint: The sky is dark.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: First Rami wakes. Then what?
+        options:
+          - id: he-eats
+            text: He eats
+            correct: true
+            feedback: Yes. Eating can come next.
+            picture: is-g01-table-food
+          - id: he-sleeps
+            text: He sleeps
+            feedback: He just woke up.
+            picture: is-g01-bed
+          - id: it-is-night
+            text: It is night
+            feedback: It is morning.
+            picture: ih-g01-night-sky
+        unsure: What did Noor do next?
+        hint: He is hungry.
+        retry:
+          prompt: Which sentence has the right order?
+          options:
+            - id: wake-then-eat-then-play
+              text: Wake, then eat, then play
+              correct: true
+              feedback: Yes. That is a good order.
+              picture: ih-g01-order-morning
+            - id: sleep-then-wake-then-night
+              text: Sleep, then wake, then night
+              feedback: Try saying it again slowly.
+              picture: is-g01-bed
+            - id: play-then-wake-up
+              text: Play, then wake up
+              feedback: We wake before we play.
+              picture: is-g01-toys
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up your day with first and then.
+        criteria:
+          - I said first.
+          - I said then.
+recall:
+  - id: ih-g01.u1.l4.r1
+    q: Which word starts a story?
+    a: First.
+  - id: ih-g01.u1.l4.r2
+    q: Which word comes next?
+    a: Then.
+paper:
+  title: On paper
+  text: Draw two boxes. Show first and then.
+band: 1-2
+adult_note: Let your child choose a made-up or real day.

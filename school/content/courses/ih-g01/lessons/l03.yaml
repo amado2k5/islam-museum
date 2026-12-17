@@ -1,0 +1,153 @@
+id: ih-g01.u1.l3
+unit: ih-g01.u1
+number: 3
+slug: first-next-last
+title: First, next, last
+question: What is first, next, last?
+outcome:
+  id: ih-g01.u1.o3
+  can: put three pictures in order
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: last
+    term: last
+    plain: the one that comes at the end
+sources:
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three picture cards lie in a row.
+      - type: figure
+        asset: ih-g01-order-three
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card is first?
+        options:
+          - id: the-card-with-one-dot
+            text: The card with one dot
+            correct: true
+            feedback: Yes. One dot comes first.
+            picture: ih-g01-card-first
+          - id: the-card-with-two-dots
+            text: The card with two dots
+            feedback: Two dots comes next.
+            picture: ih-g01-card-next
+          - id: the-card-with-three-dots
+            text: The card with three dots
+            feedback: Three dots comes last.
+            picture: ih-g01-card-last
+        unsure: What number do we start with?
+        hint: Count the dots.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina grows a bean. First she puts it in soil. Next she gives it water. Last a small plant grows. First, next, last. Say the three words. Point as you say them.
+      - type: gloss
+        term: last
+      - type: source
+        ref: w:museum-records
+        teach: Order helps us tell what happened.
+      - type: example
+        title: Watch how Lina orders
+        setup: Lina has three cards.
+        moves:
+          - label: First
+            text: Soil and a seed.
+          - label: Next
+            text: Water on the soil.
+          - label: Last
+            text: A green plant.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What comes last in Lina's story?
+        options:
+          - id: the-green-plant
+            text: The green plant
+            correct: true
+            feedback: Yes. The plant comes last.
+            picture: is-g01-plant
+          - id: the-soil
+            text: The soil
+            feedback: Soil is first.
+            picture: is-g01-sand
+          - id: the-water
+            text: The water
+            feedback: Water is next.
+            picture: is-g01-water-glass
+        unsure: Think of the end of the story.
+        hint: What grows at the end?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami makes a sandwich. What is first?
+        options:
+          - id: take-the-bread
+            text: Take the bread
+            correct: true
+            feedback: Yes. Bread comes first.
+            picture: is-g01-bread
+          - id: eat-it-all
+            text: Eat it all
+            feedback: Eating comes last.
+            picture: is-g01-empty-plate
+          - id: wash-the-plate
+            text: Wash the plate
+            feedback: Washing comes after eating.
+            picture: is-g01-tap
+        unsure: Where do you start?
+        hint: What holds the filling?
+        retry:
+          prompt: Hana gets a drink. What is last?
+          options:
+            - id: she-drinks
+              text: She drinks
+              correct: true
+              feedback: Yes. Drinking is last.
+              picture: is-g01-water-glass
+            - id: she-takes-a-cup
+              text: She takes a cup
+              feedback: Taking a cup is first.
+              picture: is-g01-cup
+            - id: she-turns-the-tap
+              text: She turns the tap
+              feedback: The tap comes next.
+              picture: is-g01-tap
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to three cards and say their order.
+        criteria:
+          - I said first, next and last.
+          - I pointed to each card.
+recall:
+  - id: ih-g01.u1.l3.r1
+    q: What are the three order words?
+    a: First, next and last.
+  - id: ih-g01.u1.l3.r2
+    q: What is last?
+    a: The one at the end.
+paper:
+  title: On paper
+  text: Draw three boxes. Draw a seed, water, plant.
+band: 1-2
+adult_note: Lay three small drawings in a row.

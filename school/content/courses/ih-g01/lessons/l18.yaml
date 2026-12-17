@@ -1,0 +1,156 @@
+id: ih-g01.u5.l2
+unit: ih-g01.u5
+number: 18
+slug: dates-and-water
+title: Dates and water
+question: What did people grow?
+outcome:
+  id: ih-g01.u5.o2
+  can: choose dates and water
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: date
+    term: date
+    plain: a sweet fruit from a palm
+sources:
+  - h:bukhari-3622
+  - w:museum-records
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A bowl of dates waits.
+      - type: figure
+        asset: is-g01-dates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is in the bowl?
+        options:
+          - id: dates
+            text: Dates
+            correct: true
+            feedback: Yes. Sweet dates.
+            picture: is-g01-dates
+          - id: stones
+            text: Stones
+            feedback: Stones are not food.
+            picture: is-g01-stone
+          - id: buttons
+            text: Buttons
+            feedback: These are not food.
+            picture: is-g01-toys
+        unsure: What grows on a palm?
+        hint: They are brown and sweet.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: In Madinah, people grew dates. Dates are sweet and brown. Palms need water. Wells gave water from under ground. People also grew grain. It gave food for bread. A date palm gives fruit we can share.
+      - type: gloss
+        term: date
+      - type: source
+        ref: h:bukhari-3622
+        teach: A report names a land with many date palms.
+      - type: example
+        title: Watch how Rami finds water
+        setup: A garden looks dry.
+        moves:
+          - label: Look
+            text: The palms need water.
+          - label: Get
+            text: Water comes from a well.
+      - type: more
+        title: For the grown-up
+        text: This fact rests on this source.
+        source: w:museum-records
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a date?
+        options:
+          - id: the-sweet-brown-fruit
+            text: The sweet brown fruit
+            correct: true
+            feedback: Yes. That is a date.
+            picture: is-g01-dates
+          - id: the-red-apple
+            text: The red apple
+            feedback: That is an apple.
+            picture: is-g01-apple
+          - id: the-bread
+            text: The bread
+            feedback: That is bread.
+            picture: is-g01-bread
+        unsure: Which is small and brown?
+        hint: It grows on palms.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where did water come from?
+        options:
+          - id: from-a-well
+            text: From a well
+            correct: true
+            feedback: Yes. A well gave water.
+            picture: ih-g01-well
+          - id: from-a-toy
+            text: From a toy
+            feedback: A toy gives no water.
+            picture: is-g01-toys
+          - id: from-a-shoe
+            text: From a shoe
+            feedback: A shoe gives no water.
+            picture: is-g01-shoes
+        unsure: What holds water under ground?
+        hint: Think of digging down.
+        retry:
+          prompt: Which goes with bread?
+          options:
+            - id: grain
+              text: Grain
+              correct: true
+              feedback: Yes. Bread is made from grain.
+              picture: ih-g01-grain
+            - id: sand
+              text: Sand
+              feedback: Sand is not food.
+              picture: is-g01-sand
+            - id: paint
+              text: Paint
+              feedback: Paint is not food.
+              picture: is-g01-paint
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Name one food from a plant.
+        criteria:
+          - I named dates.
+          - I named water.
+recall:
+  - id: ih-g01.u5.l2.r1
+    q: What fruit grows on palms?
+    a: Dates.
+  - id: ih-g01.u5.l2.r2
+    q: Where did water come from?
+    a: Wells.
+paper:
+  title: On paper
+  text: Draw a date and a blue drop.
+band: 1-2
+adult_note: Offer a date only if safe for your child.
