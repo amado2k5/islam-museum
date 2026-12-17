@@ -14,6 +14,7 @@ import GiftShop from "./GiftShop.astro";
 import ArtStrip from "./ArtStrip.astro";
 import FutureStrip from "./FutureStrip.astro";
 import WorldStrip from "./WorldStrip.astro";
+import { publisherLd } from "../lib/structured-data";
 import { viewpointPath } from "../lib/viewpoints";
 import { INTRO } from "../lib/islam-guide";
 import { ALL_LANGS, ui, fmt, WINGS, wingHref, NUM_LOCALE, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
@@ -53,11 +54,7 @@ const UNIVERSITY_IS_LIVE = true;
 const SCHOOL_IS_LIVE = true;
 const T = ui(lang);
 const intro = byId.get(INTRO)!;
-const publisher = {
-  "@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#organization",
-  name: "Islam Museum", alternateName: ["islam.museum", "متحف الإسلام"],
-  url: SITE + "/", logo: SITE + "/brand/mark-512.png",
-};
+const publisher = { "@context": "https://schema.org", ...publisherLd(SITE, lang), logo: SITE + "/brand/mark-512.png" };
 const website = {
   "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website",
   name: "Islam Museum", alternateName: ["islam.museum", "متحف الإسلام"],
