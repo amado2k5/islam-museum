@@ -1,0 +1,132 @@
+id: qr-g10.u3.l12
+unit: qr-g10.u3
+number: 12
+slug: whose-words-is-three-hundred-and-nine
+title: Three hundred years and nine
+question: Whose words is 18:25?
+outcome:
+  id: qr-g10.u3.o12
+  can: compare what al-Tabari and Ibn Kathir say about 18:25, with citations, and say what the verse does not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: cite, term: citation, plain: "a note of where a statement can be found: the work, the volume and the pages" }
+  - { id: prefer, term: prefer, plain: "to choose one view over another and give it as the one to accept" }
+sources: ["q:18:25-26", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Who is speaking?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil reads a sentence, "They stayed a long time," and asks, "Is this the storyteller telling us, or repeating what other people say?" The answer changes what she may report.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: Pickthall begins verse 25 with \"And (it is said)\". What might those bracketed words suggest?"
+        options:
+          - { id: others, text: "The number could be what other people say.", correct: true, feedback: "That is one way to read the bracket. Commentators did not all agree, as you will see." }
+          - { id: sure, text: "The number was counted by the translator.", feedback: "The words point to someone saying something. They do not report a count by the translator." }
+          - { id: false, text: "The number is certainly wrong.", feedback: "\"It is said\" tells you about who speaks, not about truth." }
+        unsure: "Think about how you use \"it is said\" in everyday speech."
+        hint: "Ask who is doing the saying."
+
+  - id: read
+    title: Two explanations
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:18:25-26"
+        teach: |
+          Verse 25 says they stayed in their Cave three hundred years and add nine, with Pickthall's bracket "it is said" before it. Verse 26 tells the listener to say that Allah is best aware how long they stayed, and that the unseen of the heavens and the earth is His.
+      - type: verse
+        ref: "q:18:25"
+        marks:
+          - { words: [4, 5, 6], label: "Three hundred years." }
+          - { words: [7, 8], label: "And add nine." }
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: prefer
+      - type: more
+        title: Al-Tabari
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          Al-Tabari, Jami al-Bayan, vol. 17, pp. 646-648, Shakir edition. Qatada said the number was what the People of the Book said; Mujahid and others took it as Allah's own statement. Al-Tabari prefers this: Allah states how long they stayed until He raised them, and verse 26's "Allah is Best Aware how long" concerns the time after they died, up to when this was revealed.
+      - type: more
+        title: Ibn Kathir
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 149-150, Salama edition. He takes the number as Allah's own statement. In this passage he explains the nine years as about the difference between lunar and solar counting. Ibn Kathir gives that explanation; it is not in the verse, and the match is approximate.
+      - type: compare
+        title: Side by side
+        columns: [Al-Tabari, Ibn Kathir]
+        rows:
+          - { label: Whose statement, cells: ["Allah's own statement", "Allah's own statement"] }
+          - { label: Extra explanation of the nine, cells: ["None is reported in this lesson", "The difference between lunar and solar counting"] }
+      - type: example
+        title: A worked example
+        setup: "Write one careful sentence about the number."
+        moves:
+          - { label: The verse, text: "The verse gives three hundred years and nine more." }
+          - { label: The views, text: "Qatada said it was what the People of the Book said. Al-Tabari and Ibn Kathir take it as Allah's statement." }
+          - { label: The limit, text: "The verse itself does not say anything about lunar or solar counting." }
+      - type: text
+        text: |
+          The Arabic of 18:25 has no words for "(it is said)": that bracket is Pickthall's. It reads like the first view, which is this course's observation. Both commentators take the second; do not rule between translator and commentators.
+      - type: text
+        text: |
+          Why does it matter who speaks? If the number is only what other people say, a reader should report it as their saying. If it is Allah's own statement, a reader reports it as the passage's telling. The words of the verse are the same in both readings. What changes is whose claim they are taken to be.
+
+          Read verse 26 with verse 25, as al-Tabari does above; this lesson does not report how Ibn Kathir joins them. When you write, name the views and cite volume and pages.
+
+  - id: try
+    title: Attribute each point
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who is the source of each point, as this lesson reports them?
+        categories:
+          - { id: verse, label: "The verse's words" }
+          - { id: both, label: "Both commentators" }
+          - { id: ibn, label: "Ibn Kathir only" }
+        items:
+          - { id: i1, text: "The nine years reflect lunar and solar counting.", category: ibn, feedback: "Ibn Kathir adds this explanation. It is not in the verse." }
+          - { id: i2, text: "They stayed three hundred years and add nine.", category: verse, feedback: "These are Pickthall's words for the verse itself." }
+          - { id: i3, text: "The number is to be taken as Allah's own statement.", category: both, feedback: "Both al-Tabari and Ibn Kathir take this view." }
+        hint: "Ask whether the point is in the verse, in both commentaries or only one."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented summary says, \"The Qur'an explains that nine years come from lunar counting.\" How should it be corrected?"
+        options:
+          - { id: attr, text: "Say that Ibn Kathir explains the nine years by lunar and solar counting.", correct: true, feedback: "Yes. The explanation belongs to Ibn Kathir, and the verse only gives the number." }
+          - { id: both, text: "Say that al-Tabari and Ibn Kathir both explain the nine years that way.", feedback: "Only Ibn Kathir is reported here as giving that explanation." }
+          - { id: drop, text: "Say that the verse gives only three hundred years, leaving out the nine.", feedback: "The verse does say and add nine. The problem is who gave the explanation." }
+        unsure: "Find the words about counting. Are they in the verse or in a commentary?"
+        hint: "Ask who first says the thing in the summary."
+        retry:
+          prompt: "Another one. \"Every commentator says 18:25 is only other people's talk.\" Which correction is right?"
+          options:
+            - { id: fix, text: "Qatada gave it as the People of the Book's saying; the two commentators do not.", correct: true, feedback: "Yes. It gives both views and names who holds the second." }
+            - { id: flip, text: "Every commentator says it is Allah's statement, without any other view.", feedback: "Qatada's view, as al-Tabari reports it, was different." }
+            - { id: mute, text: "No commentator says anything about who speaks in the verse.", feedback: "Both commentaries discuss the question." }
+
+recall:
+  - { id: qr-g10.u3.l12.r1, q: "Which view of 18:25 do al-Tabari and Ibn Kathir take?", a: "That it is Allah's own statement; al-Tabari, vol. 17, pp. 646-648, and Ibn Kathir, vol. 5, pp. 149-150." }
+  - { id: qr-g10.u3.l12.r2, q: "What explanation of the nine years belongs to Ibn Kathir?", a: "That they are about the difference between lunar and solar counting, approximately. The verse does not say this." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two cards, one for al-Tabari and one for Ibn Kathir. Put the volume and pages on each. Under both, write one sentence on what the verse itself does not say.

@@ -1,0 +1,132 @@
+id: qr-g10.u3.l9
+unit: qr-g10.u3
+number: 9
+slug: how-long-did-you-stay
+title: How long did you stay?
+question: How long have ye tarried?
+outcome:
+  id: qr-g10.u3.o9
+  can: tell a question that asks for information from one that presses a point, using the replies around it
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: information, term: a question for information, plain: "a question asked to find something out" }
+  - { id: pressed, term: a pressed point, plain: "a question whose main purpose is to push an idea, not to get information" }
+sources: ["q:18:17-20", "q:18:19", "q:18:15"]
+
+steps:
+  - id: open
+    title: A question at waking
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented scene, two people wake on a long train ride. One asks, "What time is it?" Later the same person asks, "Who would miss such a view?" The words of both are questions. Only one is really looking for a fact.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: when sleepers ask one another how long they stayed, what do you expect to follow?"
+        options:
+          - { id: answers, text: "Someone tries to answer.", correct: true, feedback: "A good first guess. Read verse 19 and see whether anyone does." }
+          - { id: silence, text: "Nobody is meant to answer.", feedback: "That can happen with a pressed question. Check what comes after this one." }
+          - { id: order, text: "Someone gives an order instead.", feedback: "An order does follow later. Look first at what comes straight after the question." }
+        unsure: "Think of the last time you lost track of time. What did you ask, and what did you want?"
+        hint: "Ask what the speaker needs when they do not know something."
+
+  - id: read
+    title: Verses 17 to 20
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:17-20"
+        teach: |
+          Verse 19: Allah wakes them to question one another. One asks how long they stayed; replies follow. Then come instructions, not yet actions: send one to the city with a silver coin for the purest food, let him be courteous, and let no one know of them. Verse 20 gives the reason: if their people found them, they would stone them or force them back to their religion, and then they would never prosper. In verse 18 Allah says He caused the sleepers to turn over to the right and the left.
+      - type: text
+        text: |
+          Before that, verse 17 tells how the sun passes their cave on the right and left as they lie in its hollow, one of Allah's signs: whom He guides is led aright, and whom He sends astray finds no guiding friend. In verse 18 they seem awake though asleep and are turned over, their dog at the threshold; an onlooker would have fled in awe.
+      - type: safety
+        title: A threat, not a rule for secrets
+        text: |
+          The sleepers faced a threat of stoning or being forced back. This is no advice to hide danger from people who can protect you. If anyone threatens you, tell a trusted adult, then another if needed; in immediate danger call emergency services.
+      - type: words
+        title: The words of the question
+        entries: [kam, labithtum]
+      - type: verse
+        ref: "q:18:19"
+        marks:
+          - { words: [8, 9], label: "The question, how long they stayed." }
+          - { words: [17, 18, 19, 20], label: "The reply that their Lord knows best how long it was." }
+      - type: gloss
+        term: information
+      - type: gloss
+        term: pressed
+      - type: text
+        text: |
+          Look at what follows the question. Two replies answer it: a guess of a day or less, and then a handing of the knowledge to their Lord. That is how this course reads it as a question for information. The second reply also shows where their knowledge stops.
+      - type: example
+        title: A worked example
+        setup: "Test another question from the same story, in verse 15."
+        moves:
+          - { label: The words, text: "The youths ask who does greater wrong than one who invents a lie concerning Allah." }
+          - { label: The replies, text: "No one answers. The youths are speaking about their own people and what they chose." }
+          - { label: Judgement, text: "This course reads it as a pressed point. The reading rests on the verses around it, and it is a judgement." }
+      - type: source
+        ref: "q:18:15"
+        teach: |
+          The youths say that their people have taken gods beside Allah without clear proof. They then ask who does greater wrong than one who invents a lie about Allah.
+
+  - id: try
+    title: Sort what you know
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each sentence from the story a guess, a handing over of knowledge, or an instruction?
+        categories:
+          - { id: guess, label: "A guess" }
+          - { id: handover, label: "Knowledge left with their Lord" }
+          - { id: order, label: "An instruction" }
+        items:
+          - { id: i1, text: "They have stayed a day or some part of a day.", category: guess, feedback: "This is their estimate. The passage does not confirm it." }
+          - { id: i2, text: "Their Lord knows best how long they stayed.", category: handover, feedback: "This reply does not give a number. It leaves the knowledge with their Lord." }
+          - { id: i3, text: "Send one of you with the silver coin to the city.", category: order, feedback: "This tells someone what to do." }
+          - { id: i4, text: "Let the one sent be courteous.", category: order, feedback: "This is part of the same instruction." }
+        hint: "Ask whether the sentence offers a number, gives up on a number, or asks for an action."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In an invented story, a traveller asks, \"Where are we?\" A companion replies, \"Near the river, I think.\" What kind of question was it?"
+        options:
+          - { id: info, text: "For information, because the reply tries to say where they are.", correct: true, feedback: "Yes. The reply treats it as a request for a fact." }
+          - { id: press, text: "A pressed point, because the reply includes the words \"I think\".", feedback: "\"I think\" shows the answer is unsure. It does not turn the question into a push for an idea." }
+          - { id: request, text: "A request for permission, because it was asked by a traveller.", feedback: "Nobody asks to be allowed to do anything here." }
+        reason:
+          prompt: What did you use to decide?
+          options:
+            - { id: reply, text: "What happens after the question.", correct: true, feedback: "Yes. The reply shows how the question was taken." }
+            - { id: mark, text: "The question mark on its own.", feedback: "A question mark is used for both kinds, so it cannot decide." }
+            - { id: first, text: "The first word of the question alone.", feedback: "One word can open either kind. Look further." }
+        unsure: "Cover the question and read only the reply. What did the speaker think was being asked?"
+        hint: "Ask what the next speaker does with the question."
+        retry:
+          prompt: "Another one. An invented speaker says to a friend who has broken a promise: \"Is this how a friend behaves?\" and walks away. What kind of question is it?"
+          options:
+            - { id: press, text: "A pressed point, because its purpose is to complain, not to learn.", correct: true, feedback: "Yes. The speaker states a complaint in question form. This is a judgement from the scene." }
+            - { id: info, text: "For information, because it asks about how friends act.", feedback: "The speaker walks away. Nothing shows a wish to learn." }
+            - { id: help, text: "A request for help, because a promise was broken.", feedback: "Nothing is asked to be done." }
+
+recall:
+  - { id: qr-g10.u3.l9.r1, q: "What replies follow the question in 18:19?", a: "They stayed a day or some part of a day; others said their Lord knows best how long." }
+  - { id: qr-g10.u3.l9.r2, q: "How can you tell whether a question wants information or presses a point?", a: "Look at what follows and who is spoken to. Say when your reading is a judgement." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "wants to know" and "presses a point". Under each, write one question from this lesson with its verse number and the clue that helped you place it.

@@ -1,0 +1,240 @@
+id: qr-g10.u6
+number: 6
+slug: unit-6
+title: The life of this world and the record
+question: Which things last, in the passage's words?
+intro: |
+  In 18:45-59 a comparison about water and plants is followed by wealth, children and deeds that endure, then by a Day, a Book and two more questions. You follow the picture, set two commentators side by side and read the questions in their places.
+lessons: [qr-g10.u6.l21, qr-g10.u6.l22, qr-g10.u6.l23, qr-g10.u6.l24]
+likely_error: "Treating one commentator's explanation as the only one."
+repair: "Give each recorded view and say what each commentator does with them. Keep the verse's own words apart from the explanations."
+summary_points:
+  - "18:45 compares the life of the world to water, plants, dry twigs and winds."
+  - "18:46 says the enduring good deeds are better; it does not list them. Al-Tabari chooses all good deeds, and Ibn Kathir lists the views and reports that choice."
+  - "In 18:49 the guilty cry woe to themselves at a Book that leaves nothing small or great uncounted; the Lord wrongs no one."
+  - "18:50 asks whether listeners will take an enemy as protector, and 18:54-59 join warning with mercy."
+key_visual: qr-g10-u6-water-picture
+handout:
+  title: A two-explanation card
+  task: |
+    At the top, restate 18:46 in your own words. Make a separate section for al-Tabari (Jami al-Bayan, vol. 18, pp. 31-35) and for Ibn Kathir (Tafsir al-Quran al-Azim, vol. 5, pp. 161-163). In each, write what he reports and then what he concludes or adds. At the bottom, write what the verse itself does not say.
+  needs: A card or half sheet and a pen.
+investigation:
+  id: qr-g10.u6.inv
+  title: Two explanations of the enduring deeds
+  minutes: 30
+  brief: "Make a card for 18:46 that keeps the verse, the recorded views, each commentator's part and your citations apart."
+  steps:
+    - id: verse
+      title: Start from the verse
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:18:46"
+          teach: "Wealth and children are an ornament of the life of the world; the enduring good deeds are better in your Lord's sight for reward and for hope."
+        - type: choice
+          id: lists
+          evidence: guided
+          prompt: "Does the verse itself list which deeds endure?"
+          options:
+            - { id: "no", text: "No, it names them only as enduring good deeds.", correct: true, feedback: "Right. The lists come from the commentaries." }
+            - { id: "yes", text: "Yes, it lists the five prayers and words of praise.", feedback: "Those are recorded explanations, not words of the verse." }
+          unsure: "Read the verse again and look for a list."
+          hint: "Cover everything except the verse and look again."
+    - id: views
+      title: Sort what you know
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            The views on the phrase that this course has read are the five prayers, words of praise, good speech and all good deeds. The first three are kinds of good deed, so the widest view includes them.
+
+            Al-Tabari (vol. 18, pp. 31-35): he reports the views and concludes that all good deeds are meant.
+
+            Ibn Kathir (vol. 5, pp. 161-163): he reports the list of views, then reports al-Tabari's choice.
+        - type: sort
+          id: where
+          evidence: guided
+          prompt: "Where does each statement belong?"
+          categories:
+            - { id: verse, label: From the verse }
+            - { id: tab, label: About al-Tabari }
+            - { id: ik, label: About Ibn Kathir }
+          items:
+            - { id: i1, text: "The deeds are better for hope.", category: verse, feedback: "Verse 46 says it." }
+            - { id: i2, text: "He chooses all good deeds, in vol. 18.", category: tab, feedback: "That is al-Tabari's choice." }
+            - { id: i3, text: "He lists the views and reports al-Tabari's choice.", category: ik, feedback: "That is Ibn Kathir's part." }
+          hint: "Ask who does the choosing and who does the reporting."
+    - id: card
+      title: Write the card
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write the card: the verse in your words, the recorded views, what al-Tabari does and what Ibn Kathir does, each with volume and page, and what the verse does not say."
+          model: |
+            The verse says that wealth and children adorn the life of the world, and that enduring good deeds are better for reward and hope.
+            Al-Tabari, Jami al-Bayan, vol. 18, pp. 31-35. Reports: views such as the five prayers, words of praise and good speech. Concludes: all good deeds, which takes in the others.
+            Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 161-163. Reports: the list of views. Then: reports al-Tabari's choice.
+            The verse itself does not name which deeds.
+          criteria:
+            - "The verse and the explanations are kept apart."
+            - "Each commentator has a volume and page."
+            - "More than one view appears, with no verdict of your own in their place."
+        - type: choice
+          id: fair
+          evidence: independent
+          prompt: "A friend's card says only, 'The verse means all good deeds.' What is the best change?"
+          options:
+            - { id: attribute, text: "Say that al-Tabari chooses this, and give the other views too.", correct: true, feedback: "Yes. The choice is attributed and the others stay visible." }
+            - { id: replace, text: "Say instead that the verse means the five prayers.", feedback: "That swaps one view for another and still hides the rest." }
+            - { id: drop, text: "Remove every explanation and keep only the friend's title.", feedback: "The card is meant to show the explanations." }
+          unsure: "Whose judgement is the sentence on the friend's card?"
+          hint: "Ask who made the choice and what else was recorded."
+          retry:
+            prompt: "Another. A card says, 'The invented old rule means only the morning.' Writers record morning, evening and all day, and one writer picks all day. What change is best?"
+            options:
+              - { id: attribute, text: "Name who picks all day and show the other readings.", correct: true, feedback: "Yes. The choice is attributed and the others stay." }
+              - { id: replace, text: "Change the card to say only the evening.", feedback: "This still hides the rest." }
+              - { id: drop, text: "Erase the rule and leave the card blank.", feedback: "The readings are what the card should show." }
+  product: "A card for 18:46 with the verse, the views, each commentator's part and citations."
+  self_check:
+    - "My card keeps the verse apart from the explanations."
+    - "Both commentators have a volume and page."
+    - "I did not present one view as the only one."
+  paper: "Use the unit handout. Write the verse in your own words first, then the two lines with citations, then what the verse does not say."
+checks:
+  a:
+    id: qr-g10.u6.ca
+    title: Check A
+    items:
+      - id: qr-g10.u6.ca.1
+        goal: qr-g10.u6.o2
+        kind: recall
+        rationale: "Lesson 22: al-Tabari's choice."
+        type: choice
+        prompt: "Which does al-Tabari choose for the enduring good deeds?"
+        options:
+          - { id: all, text: "All good deeds.", correct: true, feedback: "Yes; vol. 18, pp. 31-35." }
+          - { id: five, text: "The five prayers only.", feedback: "That is one recorded view, not his choice." }
+          - { id: speech, text: "Good speech only.", feedback: "That is one recorded view, not his choice." }
+        unsure: "Which of the views is the widest?"
+        hint: "Ask which of the recorded views he is reported to prefer."
+      - id: qr-g10.u6.ca.2
+        goal: qr-g10.u6.o1
+        kind: meaning
+        rationale: "Lesson 21: the point of the comparison."
+        type: choice
+        prompt: "What does the water comparison of 18:45 bring out about the life of the world?"
+        options:
+          - { id: pass, text: "What grows with the water later dries and scatters.", correct: true, feedback: "Yes. The picture moves towards passing." }
+          - { id: grow, text: "What grows with the water goes on growing for ever.", feedback: "The plants become dry twigs." }
+          - { id: value, text: "What grows with the water has no worth at all.", feedback: "The verse does not say that." }
+        unsure: "Follow the plants to the end of the verse."
+        hint: "Ask what happens last in the picture."
+      - id: qr-g10.u6.ca.3
+        goal: qr-g10.u6.o3
+        kind: source
+        show: "q:18:49"
+        rationale: "Lesson 23: the question in its place."
+        type: choice
+        prompt: "In the verse shown, why does 'What kind of a Book is this' read as alarm rather than a request for facts?"
+        options:
+          - { id: fear, text: "The speakers are fearful, and the words after it say what the Book has done.", correct: true, feedback: "Yes. The context answers it; this remains a reading." }
+          - { id: title, text: "The speakers ask for the Book's title and are told it in the same verse.", feedback: "No title is asked for or given." }
+          - { id: read, text: "The speakers ask to have the Book read to them because they cannot see it.", feedback: "No such request appears." }
+        unsure: "Look at the words before and after the question."
+        hint: "Ask what the speakers already know and how they are described."
+      - id: qr-g10.u6.ca.4
+        goal: qr-g10.u6.o4
+        kind: apply
+        rationale: "Lesson 24 applied to a new question."
+        type: choice
+        prompt: "Invented: 'Will you give your money to the one who robbed you?' What is the question doing?"
+        options:
+          - { id: press, text: "Urging a no, and giving the reason inside it.", correct: true, feedback: "Yes. The reason is carried in the words." }
+          - { id: ask, text: "Asking how much money the listener has now.", feedback: "No amount is asked for." }
+          - { id: allow, text: "Giving the listener leave to hand over the money.", feedback: "The words about robbery speak against it." }
+        unsure: "What reason is built into the question?"
+        hint: "Ask which answer the words lean towards."
+      - id: qr-g10.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: keeping several readings visible."
+        type: choice
+        prompt: "Invented: three scholars' notes on a phrase in an old letter give three readings; one note says that scholar A prefers the second. Which report is fair?"
+        options:
+          - { id: all, text: "Three readings are recorded, and A prefers the second.", correct: true, feedback: "Yes. All readings stay and the preference is attributed." }
+          - { id: one, text: "The letter means the second reading, as the notes show.", feedback: "A's preference is turned into the meaning." }
+          - { id: none, text: "Nothing can be said, since the readings differ from each other.", feedback: "You can still report what each note says." }
+        unsure: "Keep track of who prefers what."
+        hint: "Ask whether the report says whose choice it is."
+  b:
+    id: qr-g10.u6.cb
+    title: Check B
+    items:
+      - id: qr-g10.u6.cb.1
+        goal: qr-g10.u6.o1
+        kind: recall
+        rationale: "Lesson 21: the order of the picture."
+        type: order
+        prompt: "Put the steps of the comparison of 18:45 in order."
+        items:
+          - { id: a, text: "Water is sent from the sky." }
+          - { id: b, text: "Plants mingle with it." }
+          - { id: c, text: "They become dry twigs." }
+          - { id: d, text: "Winds scatter them." }
+        orders: [[a, b, c, d]]
+        why: "This is the order of verse 45."
+        hint: "Ask which step needs the one before it."
+      - id: qr-g10.u6.cb.2
+        goal: qr-g10.u6.o4
+        kind: meaning
+        rationale: "Lesson 24: messengers in 18:56."
+        type: choice
+        prompt: "What two tasks does 18:56 give to the messengers?"
+        options:
+          - { id: both, text: "Bearing good news and giving warning.", correct: true, feedback: "Yes." }
+          - { id: rule, text: "Ruling the townships and fixing times.", feedback: "Verse 59 speaks of a fixed time, but not as the messengers' task." }
+          - { id: punish, text: "Punishing people and placing coverings.", feedback: "Verse 57 speaks of coverings placed by Allah, not of the messengers." }
+        unsure: "Think of both sides: hope and danger."
+        hint: "Ask what a messenger is said to bring."
+      - id: qr-g10.u6.cb.3
+        goal: qr-g10.u6.o2
+        kind: source
+        show: "q:18:46"
+        rationale: "Lesson 22: verse against commentary."
+        type: choice
+        prompt: "Which statement comes from the verse shown and not from a commentary?"
+        options:
+          - { id: hope, text: "The enduring good deeds are better in respect of hope.", correct: true, feedback: "Yes, it is in the verse." }
+          - { id: five, text: "The enduring good deeds are the five daily prayers.", feedback: "That is a recorded view." }
+          - { id: all, text: "The enduring good deeds are all good deeds.", feedback: "That is al-Tabari's choice." }
+        unsure: "Which statement could you check with only the verse?"
+        hint: "Ask which words you can find in the verse itself."
+      - id: qr-g10.u6.cb.4
+        goal: qr-g10.u6.o3
+        kind: apply
+        rationale: "Lesson 23 applied to a new cry."
+        type: choice
+        prompt: "Invented: a player sees the score sheet and cries, 'What kind of sheet is this, that missed not one of my slips!' What is this question doing?"
+        options:
+          - { id: shock, text: "Showing shock at a complete record.", correct: true, feedback: "Yes. The second half says what startles." }
+          - { id: shop, text: "Asking where to buy such a sheet.", feedback: "No shop is mentioned." }
+          - { id: more, text: "Asking for more slips to be added.", feedback: "Nothing is requested." }
+        unsure: "What does the speaker already know about the sheet?"
+        hint: "Ask what the rest of the sentence reports."
+      - id: qr-g10.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: not presenting one reading as the only one."
+        type: choice
+        prompt: "Invented: a pupil reads one helper's explanation of a proverb and writes, 'This is what the proverb means.' Two other explanations exist. What should be added?"
+        options:
+          - { id: others, text: "Whose explanation it is, and that other explanations exist.", correct: true, feedback: "Yes. The claim is attributed and the others are not hidden." }
+          - { id: louder, text: "More confidence that this explanation is the true one.", feedback: "Confidence does not show that others do not exist." }
+          - { id: new, text: "A fourth explanation of the pupil's own, stated as fact.", feedback: "Adding your own as fact does not repair the problem." }
+        unsure: "Whose explanation is it?"
+        hint: "Ask what a reader of the pupil's note would not know."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

@@ -1,0 +1,134 @@
+id: qr-g10.u6.l22
+unit: qr-g10.u6
+number: 22
+slug: two-readings-of-the-enduring-deeds
+title: Deeds that last
+question: Which deeds endure?
+outcome:
+  id: qr-g10.u6.o2
+  can: compare al-Tabari and Ibn Kathir on the enduring good deeds of 18:46, with volume and page citations
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: commentator, term: commentator, plain: "a scholar who writes explanations of a text" }
+  - { id: view, term: view, plain: "one explanation that has been offered" }
+  - { id: citation, term: citation, plain: "a note of where something can be found, such as volume and page" }
+sources: ["q:18:46", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: A phrase that needs explaining
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Verse 46 speaks of good deeds which endure. It does not list them. Readers have asked which deeds are meant, and two commentators record the answers they knew.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: when a verse gives a phrase without a list, what should a careful reader expect to find in commentaries?"
+        options:
+          - { id: some, text: "Possibly more than one explanation.", correct: true, feedback: "A careful expectation. Then you check what each commentator says." }
+          - { id: one, text: "Only ever a single fixed answer.", feedback: "Sometimes there is one; you cannot know before you look." }
+          - { id: none, text: "No explanation at all.", feedback: "Commentators often take up exactly such phrases." }
+        unsure: "Think of a general phrase such as 'good things'. Could people fill it in differently?"
+        hint: "Ask whether the wording itself settles the question."
+
+  - id: read
+    title: The verse and the two commentaries
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:18:46"
+        teach: |
+          The verse says that wealth and children are an ornament of the life of the world, while the enduring good deeds are better in the sight of your Lord for reward and better for hope.
+        applies: |
+          The verse compares the two. It does not call wealth or children bad, and it does not name which deeds are meant. To learn what readers have understood by the phrase, you have to go to commentaries, and then keep clear which words are the verse's and which are theirs.
+      - type: verse
+        ref: "q:18:46"
+        marks:
+          - { words: [6, 7], label: "The phrase the commentators explain: the enduring good deeds." }
+      - type: text
+        text: |
+          The explanations recorded are these: the five prayers; words of praise; good speech; or all good deeds. They overlap, because prayers, praise and good speech are themselves good deeds, so the widest view takes the others in. Each commentator is reported separately below. These are this course's restatements of the Arabic commentaries, not quotations. A choice by one scholar is not a sentence of the Qur'an, so it is written with his name, volume and page.
+      - type: more
+        title: Al-Tabari
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          In Jami al-Bayan, vol. 18, pp. 31-35. What he reports: views including the five prayers, words of praise and good speech. What he concludes: all good deeds are meant.
+      - type: more
+        title: Ibn Kathir
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          In Tafsir al-Quran al-Azim, vol. 5, pp. 161-163. What he reports: the list of views. What he adds at the end: al-Tabari's choice of all good deeds.
+      - type: gloss
+        term: commentator
+      - type: gloss
+        term: view
+      - type: gloss
+        term: citation
+      - type: example
+        title: A worked example
+        setup: "Write one fair line about one commentator."
+        moves:
+          - { label: Who, text: "Al-Tabari" }
+          - { label: What he chooses, text: "All good deeds" }
+          - { label: Where, text: "Jami al-Bayan, vol. 18, pp. 31-35" }
+          - { label: What it is not, text: "The wording of the verse itself" }
+
+  - id: try
+    title: Who says what
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Sort each statement by where it comes from, using only this lesson."
+        categories:
+          - { id: verse, label: Said by the verse }
+          - { id: comm, label: Said about the commentaries }
+        items:
+          - { id: i1, text: "The enduring good deeds are better for reward.", category: verse, feedback: "This is in verse 46." }
+          - { id: i2, text: "Al-Tabari chooses all good deeds.", category: comm, feedback: "This reports al-Tabari's choice." }
+          - { id: i3, text: "Words of praise are one of the recorded views.", category: comm, feedback: "The verse does not mention praise; the commentaries record the view." }
+          - { id: i4, text: "Wealth and children are an ornament of the life of the world.", category: verse, feedback: "Verse 46 says so." }
+        hint: "Cover the commentaries and ask what is still there."
+
+  - id: repair
+    title: One view is not the only one
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to read one explanation and repeat it as if it were the verse. A fair card gives each view, says who chose what, and keeps the verse's words apart. A commentator's choice is his judgement about the meaning. This course reports it and gives no verdict of its own.
+
+  - id: transfer
+    title: A new card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: "An invented class handbook says 'helpful tasks' are better than idle talk. Writer A lists tidying, carrying or any helpful act, and picks any helpful act. Writer B lists the same three and notes A's choice. Which summary is fair?"
+        options:
+          - { id: fair, text: "Three suggestions are recorded; A picks the widest, and B reports it.", correct: true, feedback: "Yes. It keeps the suggestions, the choice and the report apart." }
+          - { id: only, text: "The handbook says that helpful tasks mean every helpful act.", feedback: "That gives one writer's choice as the handbook's own wording." }
+          - { id: clash, text: "A and B disagree completely about what the handbook means.", feedback: "Nothing shows that B disagrees; B records A's choice." }
+        unsure: "Ask who chose and who only reported."
+        hint: "Keep each sentence with the person or text that said it."
+        retry:
+          prompt: "Another. A recipe book says 'fresh things' are best. Cook A chooses all fresh food. Cook B lists fruit, herbs and all fresh food, and reports A's choice. Which is fair?"
+          options:
+            - { id: fair, text: "Several meanings are listed, and A's choice is reported by B.", correct: true, feedback: "Yes. It is the same careful shape." }
+            - { id: book, text: "The book says fresh things means fruit only.", feedback: "Neither cook says that, and the book does not list anything." }
+            - { id: bbb, text: "B chose herbs and rejected all other views.", feedback: "B reports A's choice; nothing says B rejected the others." }
+
+recall:
+  - { id: qr-g10.u6.l22.r1, q: "Name two of the recorded explanations of the enduring good deeds.", a: "Any two of: the five prayers, words of praise, good speech, all good deeds." }
+  - { id: qr-g10.u6.l22.r2, q: "What does al-Tabari choose, and where?", a: "All good deeds; Jami al-Bayan, vol. 18, pp. 31-35." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a card, copy the verse's subject in your own words at the top. Below, make a line for al-Tabari (vol. 18, pp. 31-35) and a line for Ibn Kathir (vol. 5, pp. 161-163), saying what each does. At the bottom write "The verse itself does not name the deeds." Check: each line has a volume and page.

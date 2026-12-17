@@ -1,0 +1,119 @@
+id: qr-g10.u4.l13
+unit: qr-g10.u4
+number: 13
+slug: recite-and-hold-to-the-company
+title: Recite and stay with them
+question: What is the Messenger told to recite and hold to?
+outcome:
+  id: qr-g10.u4.o13
+  can: restate 18:27-28 in your own words and keep apart what is told to do and what is told to avoid
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: recite, term: recite, plain: "to read or say aloud words that were given" }
+  - { id: heedless, term: heedless, plain: "Pickthall's word for a heart that pays no attention" }
+  - { id: abandoned, term: case abandoned, plain: "Pickthall's words: the person's affairs are left in neglect" }
+sources: ["q:18:27-28"]
+
+steps:
+  - id: open
+    title: Company to keep
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented story, a new worker is told two things on the first day: "Read the instructions you were given," and "Stay close to the people who do the job with care, even if others look more impressive."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: a passage says to stay with people who call on their Lord. What might it warn against?"
+        options:
+          - { id: showy, text: "Looking past them toward the showiness of worldly life.", correct: true, feedback: "A good guess. Read verse 28 and check." }
+          - { id: travel, text: "Travelling far away from one's own city.", feedback: "Nothing in the story or the question is about distance. Check the verse." }
+          - { id: study, text: "Reading anything written by other people.", feedback: "That is a wide claim. See what the verse actually names." }
+        unsure: "What might pull someone's eyes away from modest company?"
+        hint: "Ask what could tempt a person to overlook quiet people."
+
+  - id: read
+    title: Verses 27 and 28
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:27-28"
+        teach: |
+          Verse 27 tells the listener to recite what has been revealed to him of the Scripture of his Lord. None can change His words, and there is no refuge beside Him. Verse 28 tells him to hold himself with those who call on their Lord morning and evening, seeking His face, and not to overlook them, desiring the pomp of the world. He is not to obey one whose heart, Allah says, We have made heedless of remembering Us, who follows his own lust and whose case has been abandoned.
+        applies: |
+          The passage speaks to Prophet Muhammad. A reader can notice what it asks of him. It does not give you a list of your classmates to avoid.
+      - type: gloss
+        term: recite
+      - type: gloss
+        term: heedless
+      - type: gloss
+        term: abandoned
+      - type: verse
+        ref: "q:18:28"
+        marks:
+          - { words: [1, 2, 3, 4, 5, 6, 7, 8], label: "Stay with those who call on their Lord morning and evening." }
+          - { words: [19, 20], label: "The words telling him not to obey." }
+      - type: text
+        text: |
+          Two movements stand in verse 28. One is toward a group: keep yourself with them. The other is away from two things: from overlooking them, and from obeying the person described. The words We have made heedless keep Allah as the one who acts. Pickthall writes "Countenance" for what the callers seek.
+      - type: example
+        title: A worked example
+        setup: "Restate one part of verse 28 without adding anything."
+        moves:
+          - { label: The words, text: "\"Obey not him whose heart We have made heedless of Our remembrance, who followeth his own lust and whose case hath been abandoned.\"" }
+          - { label: A restatement, text: "Do not follow one whose heart Allah says He has made heedless of remembering Him, who follows his own desire and whose affairs are left in neglect." }
+          - { label: Check, text: "The restatement names no real person and adds no punishment." }
+      - type: text
+        text: |
+          Verse 27 gives a reason for steadiness: the words cannot be changed, and there is nowhere else to find refuge. Verse 28 then turns to people. It describes the company to keep by what they do, calling on their Lord morning and evening, and by what they seek. It does not describe them by their rank or their money.
+
+  - id: try
+    title: Do or avoid
+    minutes: 5
+    blocks:
+      - type: sort
+        id: doavoid
+        evidence: guided
+        prompt: Is each instruction about something to do or something to avoid?
+        categories:
+          - { id: do, label: "To do" }
+          - { id: avoid, label: "To avoid" }
+        items:
+          - { id: i1, text: "Recite what has been revealed.", category: do, feedback: "Verse 27 opens with this." }
+          - { id: i2, text: "Keep yourself with those who call on their Lord, seeking His Countenance.", category: do, feedback: "This opens verse 28." }
+          - { id: i3, text: "Overlook those callers for worldly pomp.", category: avoid, feedback: "The verse says not to let the eyes overlook them." }
+          - { id: i4, text: "Obey one whose heart Allah made heedless.", category: avoid, feedback: "The verse says not to obey him." }
+        hint: "Look for the words not, or the positive command."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented reader says, \"Verse 28 means poor people are always right.\" Which reply keeps to the verse?"
+        options:
+          - { id: callers, text: "It speaks of those who call on their Lord, and says nothing about wealth making them right.", correct: true, feedback: "Yes. The group is described by calling on their Lord and seeking His face." }
+          - { id: rich, text: "It says rich people may never be among the callers, because pomp is named.", feedback: "The verse warns against desiring pomp. It does not shut anyone out." }
+          - { id: quiet, text: "It says quiet people are always more sincere than confident people.", feedback: "Quiet and confident are not named." }
+        unsure: "How does the verse describe the people to stay with?"
+        hint: "Ask which quality the verse names, and whether it names any other."
+        retry:
+          prompt: "Another one. A summary says, \"Verse 27 says readers may improve the words.\" What should change?"
+          options:
+            - { id: fix, text: "It says none can change His words.", correct: true, feedback: "Yes. That is the statement in the verse." }
+            - { id: some, text: "It says only scholars may change His words.", feedback: "The verse names no one who can." }
+            - { id: skip, text: "It says nothing at all about His words.", feedback: "Verse 27 does speak of them." }
+
+recall:
+  - { id: qr-g10.u4.l13.r1, q: "What is the listener told to recite in 18:27?", a: "What has been revealed to him of the Scripture of his Lord." }
+  - { id: qr-g10.u4.l13.r2, q: "Whom is he told to stay with in 18:28?", a: "Those who call on their Lord morning and evening, seeking His face." }
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into "do" and "avoid". Put each part of verses 27 and 28 in a column, in your own words. Leave out any person's name.

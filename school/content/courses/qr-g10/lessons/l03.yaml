@@ -1,0 +1,139 @@
+id: qr-g10.u1.l3
+unit: qr-g10.u1
+number: 3
+slug: why-the-earth-is-adorned
+title: An adorned earth
+question: Why is the earth adorned?
+outcome:
+  id: qr-g10.u1.o3
+  can: state the purpose 18:7 gives for the earth's ornament and what 18:8 adds
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: ornament, term: ornament, plain: "something that makes a thing look beautiful" }
+  - { id: try-them, term: try them, plain: "put people to the test, to show which of them is best in conduct" }
+  - { id: barren, term: barren, plain: "bare, with nothing growing on it" }
+sources: ["q:18:7-8"]
+
+steps:
+  - id: open
+    title: A garden with a purpose
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Lina, sees a room made ready for a competition. It has fresh paint, flowers and bright tables. She asks: is the decoration the point, or is it the setting for something else?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verse 7 speaks of an ornament placed in the earth. What do you guess the verse gives as its purpose?
+        options:
+          - { id: test, text: "That people may be tried by how they act.", correct: true, feedback: "A guess worth keeping. Check it against the words of verse 7." }
+          - { id: keep, text: "That people may keep it for themselves for ever.", feedback: "Read on: verse 8 speaks of what will happen to what is on the earth." }
+          - { id: none, text: "That the verse gives no purpose at all.", feedback: "Look for the words that begin with that We may." }
+        unsure: "When something is set up beautifully, what might it be set up for?"
+        hint: "Think about why a setting might be made before an event."
+
+  - id: read
+    title: Verses 7 and 8
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:7-8"
+        teach: |
+          Verse 7 says that Allah has placed all that is in the earth as an ornament for it, so that He may try them and see which of them is best in conduct. Verse 8 adds that He will make all that is therein a barren mound.
+      - type: gloss
+        term: ornament
+      - type: gloss
+        term: try-them
+      - type: gloss
+        term: barren
+      - type: text
+        text: |
+          The purpose is stated with the words that We may. The ornament is not given as an end in itself. It is linked to a test, and the test is about conduct: which of them is best in it.
+
+          The verse says best in conduct. It does not say richest, or the one with the most beautiful things.
+
+          Verse 8 sets a limit. The ornament does not last: what is in the earth will become a barren mound. The passage gives no date and no description of how.
+
+          Read the two verses together. One tells what the ornament is for. The other tells that it ends. Neither verse tells anyone to hate beautiful things or to leave the world.
+      - type: example
+        title: A worked example
+        setup: "Turn the two verses into three short notes."
+        moves:
+          - { label: What is placed, text: "All that is in the earth, as an ornament of it." }
+          - { label: What it is for, text: "To try people: which is best in conduct." }
+          - { label: What follows, text: "It will be made a barren mound." }
+
+  - id: try
+    title: What the verses say
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Decide which statements verses 7 and 8 make and which they do not.
+        categories:
+          - { id: said, label: "The verses say this" }
+          - { id: not, label: "The verses do not say this" }
+        items:
+          - { id: i1, text: "What is in the earth is an ornament for it.", category: said, feedback: "Verse 7 says this." }
+          - { id: i2, text: "The test concerns which people are best in conduct.", category: said, feedback: "Verse 7 names conduct." }
+          - { id: i3, text: "Enjoying a flower is wrong.", category: not, feedback: "Neither verse forbids enjoying anything." }
+          - { id: i4, text: "All that is therein will become barren.", category: said, feedback: "Verse 8 says so." }
+          - { id: i5, text: "The wealthiest person passes the test.", category: not, feedback: "The verse speaks of conduct, not wealth." }
+        hint: "Ask for each one whether you can point to words that carry it."
+
+  - id: repair
+    title: Ornament and worth
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader might think: beautiful things do not last, so they do not matter. The passage does not say that. It says the ornament serves a test of conduct. What a person does with what is around them is the thing being asked about.
+
+          This also means that you cannot read a person's standing from what they own.
+      - type: selfcheck
+        id: link
+        prompt: Check that your retelling links the two verses.
+        criteria:
+          - "I named the purpose in verse 7."
+          - "I named what verse 8 adds."
+          - "I did not add a command that neither verse gives."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented speaker says: verse 7 shows that whoever has the loveliest home has done best. Which reply keeps to the passage?"
+        options:
+          - { id: conduct, text: "The test in verse 7 is about conduct, not about how much one has.", correct: true, feedback: "Yes. The verse names which of them is best in conduct." }
+          - { id: none, text: "The test in verse 7 is about who can give up every single thing.", feedback: "The verse does not say that anyone must give up everything." }
+          - { id: later, text: "The test in verse 7 is about who keeps an ornament the longest.", feedback: "Verse 8 says what is in the earth becomes barren. Keeping it longest is not named." }
+        reason:
+          prompt: Which words settle it?
+          options:
+            - { id: best, text: "Which of them is best in conduct.", correct: true, feedback: "Yes. Conduct is what is compared." }
+            - { id: orn, text: "All that is in the earth, as an ornament.", feedback: "This names what is placed, not how people are compared." }
+            - { id: mound, text: "All that is therein a barren mound.", feedback: "This tells what follows, not what is tested." }
+        unsure: "Find the part of verse 7 that compares people. What does it compare?"
+        hint: "Ask what, exactly, the verse compares between one person and another."
+        retry:
+          prompt: "Another one. An invented blog says verse 8 means nothing anyone does matters, because all will be barren. Which reply fits?"
+          options:
+            - { id: both, text: "Verse 7 ties the world's ornament to a test of conduct, so conduct is asked about.", correct: true, feedback: "Yes. Verse 8 ends the ornament; it does not cancel the test in verse 7." }
+            - { id: skip, text: "Verse 8 does not mention the earth at all, so the claim has nothing to rest on.", feedback: "Verse 8 speaks of all that is therein, referring back to the earth." }
+            - { id: agree, text: "The claim is right, because a place that will be barren can hold no purpose now.", feedback: "The passage gives a purpose in verse 7. A later ending does not remove it." }
+
+recall:
+  - { id: qr-g10.u1.l3.r1, q: "What purpose does 18:7 give for the ornament in the earth?", a: "That Allah may try people, to show which of them is best in conduct." }
+  - { id: qr-g10.u1.l3.r2, q: "What does 18:8 add?", a: "That He will make all that is therein a barren mound." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a tree and a bare mound side by side. Under the tree write the purpose verse 7 gives. Under the mound write what verse 8 says. Then write one sentence that joins the two without adding a new rule.

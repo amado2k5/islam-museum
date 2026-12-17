@@ -135,6 +135,10 @@ draft museum records and no historian has checked them.
 
 Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
+Qur'an 10 (`qr-g10`, "Read the questions of surah al-Kahf") is released the same way. It compares al-Tabari and Ibn
+Kathir on four verses. What a scholar should look at first: those restatements and page references, the Arabic glosses
+of single words, and the reading of which questions are rhetorical.
+
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
 the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar
 has reviewed it; the classical Arabic passages it restates were read in digital texts, not in the printed books, and

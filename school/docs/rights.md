@@ -220,3 +220,11 @@ Same rules as above. Verses are shown from the frozen snapshot with Pickthall's 
 ## Arabic 12 (`ar-g12`), 16 December 2026
 
 Same rules as above. The Arabic passages are the course's own, written by an AI. Words of the Qur'an are shown inside whole verses from the frozen snapshot with Pickthall's 1930 meaning. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Qur'an 10 (`qr-g10`), 16 December 2026
+
+The school's own text and drawings (CC BY-SA 4.0), drawn or written by AI for this course. Arabic: the frozen Tanzil
+text, shown unchanged. English: Pickthall, 1930, with eight corrections from the printed page. Al-Tabari and Ibn
+Kathir were read in Arabic in OpenITI digital texts and are restated, never quoted. No recording exists, and no
+person of any story is pictured.
+

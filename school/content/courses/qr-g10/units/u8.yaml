@@ -1,0 +1,229 @@
+id: qr-g10.u8
+number: 8
+slug: unit-8
+title: Dhu'l-Qarneyn and the closing questions
+question: How does the surah end its questions?
+intro: |
+  A question is asked about Dhu'l-Qarneyn, a barrier is requested, and the surah offers to tell who loses most. It closes with words to be said. In this unit you order events, name only what the verses name, and map the surah's questions.
+lessons: [qr-g10.u8.l29, qr-g10.u8.l30, qr-g10.u8.l31, qr-g10.u8.l32]
+likely_error: "Guessing who the people in the story were or where it took place."
+repair: "Name only what the verses name. Where they do not say who or where, write that they do not say."
+summary_points:
+  - "The account of Dhu'l-Qarneyn follows roads; the verses give no dates or place names for them."
+  - "A people offer tribute for a barrier; he asks for their strength and calls the barrier a mercy from his Lord."
+  - "\"Shall We inform you?\" in 18:103 is answered at once: verse 104 begins the answer, and 105-106 add disbelief in the revelations and the meeting with Allah, and mockery."
+  - "The surah closes with a plain request: righteous work, and no one sharing in the worship due to the Lord."
+key_visual: qr-g10-u8-question-map
+handout:
+  title: A question map
+  task: |
+    Put the surah's name in the middle of a sheet. Around it, write verse numbers 19, 37, 66, 68, 94 and 103. For each, write who asks, whom, and what kind of question: information, request, pressing a point or announcing news. Join each to the verse that follows it with an arrow that says what happens next.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g10.u8.inv
+  title: A final question map
+  minutes: 30
+  brief: "Map questions from across the surah, saying who asks, whom, and what each one does."
+  steps:
+    - id: early
+      title: Three earlier questions
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:18:19"
+          teach: |
+            The youths wake, and one asks the others how long they have stayed. Others answer.
+        - type: source
+          ref: "q:18:37"
+          teach: |
+            A companion asks the owner of the gardens whether he disbelieves in the One who made him.
+        - type: source
+          ref: "q:18:66"
+          teach: |
+            Moses asks whether he may follow the servant to be taught.
+    - id: late
+      title: Three later questions
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:18:94"
+          teach: |
+            A people ask whether they may pay tribute for a barrier.
+        - type: source
+          ref: "q:18:103"
+          teach: |
+            The order is to say: shall we tell you who the greatest losers are?
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Sort these questions by what they mainly do. Judge from the verses around them.
+          categories:
+            - { id: info, label: Asks for information }
+            - { id: request, label: Makes a request }
+            - { id: point, label: Presses or announces a point }
+          items:
+            - { id: q19, text: "How long have you stayed? (18:19)", category: info, feedback: "The others reply with a guess, so an answer is wanted." }
+            - { id: q66, text: "May I follow you? (18:66)", category: request, feedback: "Moses seeks permission to learn." }
+            - { id: q94, text: "May we pay you to set a barrier? (18:94)", category: request, feedback: "It offers payment and asks for help." }
+            - { id: q103, text: "Shall We inform you? (18:103)", category: point, feedback: "The answer is given at once." }
+          hint: "Look at what happens straight after each question."
+    - id: map
+      title: Draw the map
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "The question of 18:37."
+          moves:
+            - { label: Who and whom, text: "A companion, to the owner of the gardens." }
+            - { label: Kind, text: "Presses a point: it goes on to speak of the One who made him. A judgement from context." }
+            - { label: What follows, text: "The speaker states his own belief in Allah as his Lord." }
+        - type: teachback
+          id: map
+          prompt: "Make your map of at least five questions, each with who, whom, kind and what follows. Then write two sentences on how the surah closes."
+          model: |
+            18:19, one youth to the others, information, a guess in reply. 18:37, a companion to the owner, presses a point, he states his belief. 18:66, Moses to the servant, request, a warning. 18:94, a people to Dhu'l-Qarneyn, request, he asks for strength. 18:103, the Messenger is told to ask it of those addressed; it announces news, and the answer follows in 18:104-106, including disbelief and mockery. The surah closes with words to be said. They ask whoever hopes to meet the Lord to do righteous work and to give worship to the Lord alone.
+          criteria:
+            - "Each question has a speaker, a listener, a kind and what follows."
+            - "I marked my judgements as judgements."
+            - "I named only people and places the verses name."
+  product: "A question map with at least five questions and two sentences on the ending."
+  self_check:
+    - "Every verse number on my map is right."
+    - "I said where a kind of question is my judgement."
+    - "I did not guess who or where."
+  paper: "Draw the map on a large sheet, using the verse restatements here and in your lessons."
+checks:
+  a:
+    id: qr-g10.u8.ca
+    title: Check A
+    items:
+      - id: qr-g10.u8.ca.1
+        goal: qr-g10.u8.o1
+        kind: recall
+        rationale: "Recall of the order of events, from lesson 29."
+        type: order
+        prompt: "Put these in the order verses 83 to 92 tell them. The asking in verse 83 comes after the journeys in time."
+        items:
+          - { id: a, text: "People ask about Dhu'l-Qarneyn." }
+          - { id: b, text: "He reaches the setting-place of the sun." }
+          - { id: c, text: "He reaches the rising-place of the sun." }
+        orders: [[a, b, c]]
+        why: "Verse 83 speaks of the asking, verse 86 of the setting-place and verse 90 of the rising-place."
+        hint: "Follow the verse numbers, not the order in which things happened."
+      - id: qr-g10.u8.ca.2
+        goal: qr-g10.u8.o2
+        kind: meaning
+        rationale: "Meaning of tribute in 18:94, from lesson 30."
+        type: choice
+        prompt: "In the story, what is the tribute the people offer?"
+        options:
+          - { id: pay, text: "A payment in return for his help.", correct: true, feedback: "Yes. It is offered for setting a barrier." }
+          - { id: praise, text: "A speech praising his strength.", feedback: "Praise is not what they offer." }
+          - { id: land, text: "A share of their land for him to keep.", feedback: "The verse speaks of payment, not of giving land." }
+        unsure: "What do people usually offer when they ask for a job to be done?"
+        hint: "Ask what the offer is in return for."
+      - id: qr-g10.u8.ca.3
+        goal: qr-g10.u8.o3
+        kind: source
+        show: "q:18:103-104"
+        rationale: "Reading the announcing question, from lesson 31."
+        type: choice
+        prompt: "Read the two verses. Where does the answer to the question come from?"
+        options:
+          - { id: next, text: "The next verse begins it straight away.", correct: true, feedback: "Yes. No reply from listeners is reported." }
+          - { id: listen, text: "The listeners give it in their own words.", feedback: "No words of theirs appear here." }
+          - { id: none, text: "It is left without any answer at all.", feedback: "Verse 104 begins to describe who is meant, and verses 105-106 go on." }
+        unsure: "Who is speaking in the second verse shown?"
+        hint: "Ask what follows the question and who supplies it."
+      - id: qr-g10.u8.ca.4
+        goal: qr-g10.u8.o4
+        kind: apply
+        rationale: "Applying the reading of 18:110 from lesson 32."
+        type: choice
+        prompt: "An invented summary of 18:110 lists \"righteous work\". What else does the verse ask of the one who hopes to meet the Lord?"
+        options:
+          - { id: none, text: "To let nobody share in the worship due to the Lord.", correct: true, feedback: "Yes. These are the two things asked." }
+          - { id: count, text: "To count and record each good deed that is done.", feedback: "The verse asks no counting." }
+          - { id: travel, text: "To set out on a long journey in search of knowledge.", feedback: "A journey is in the story of Moses, not in this verse." }
+        unsure: "The verse joins two requests. The second concerns worship."
+        hint: "Ask what the last part of the verse says about worship."
+      - id: qr-g10.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error of guessing who or where."
+        type: choice
+        prompt: "A video in an invented story claims to know the exact mountains of verse 93. What should you write?"
+        options:
+          - { id: not, text: "The verses name no place, so the claim goes beyond them.", correct: true, feedback: "Yes. Keep the claim apart from the passage." }
+          - { id: map, text: "A map makes it certain, so write the name as fact.", feedback: "A map someone drew does not add a name to the verse." }
+          - { id: many, text: "If many repeat it, the verses must mean that place.", feedback: "Repetition does not change what the verses say." }
+        unsure: "Does verse 93 give any name for the mountains?"
+        hint: "Ask what words in the verse support the claim."
+  b:
+    id: qr-g10.u8.cb
+    title: Check B
+    items:
+      - id: qr-g10.u8.cb.1
+        goal: qr-g10.u8.o2
+        kind: recall
+        rationale: "Recall of the building, from lesson 30."
+        type: choice
+        prompt: "What are the materials named for the barrier in verse 96?"
+        options:
+          - { id: iron, text: "Iron and molten copper.", correct: true, feedback: "Yes. Verse 96 names both." }
+          - { id: stone, text: "Stone and cut timber.", feedback: "Verse 96 names metals." }
+          - { id: clay, text: "Clay and woven reeds.", feedback: "Verse 96 names metals." }
+        unsure: "Think of what is heated in the fire in the story."
+        hint: "Ask what he asks them to bring."
+      - id: qr-g10.u8.cb.2
+        goal: qr-g10.u8.o1
+        kind: meaning
+        rationale: "Meaning of what a passage does not tell, from lesson 29."
+        type: choice
+        prompt: "What does it mean to say the verses leave a gap about the people at the rising-place?"
+        options:
+          - { id: untold, text: "Something, such as their name, is not told.", correct: true, feedback: "Yes. A gap is what the passage does not say." }
+          - { id: wrong, text: "Something in the verse is mistaken and must be fixed.", feedback: "Not saying is not being wrong." }
+          - { id: empty, text: "Nothing at all is said about those people.", feedback: "The verse says they had no shelter from the sun." }
+        unsure: "Compare what verse 90 tells with what you might wish to know."
+        hint: "Ask the difference between saying something false and not saying something."
+      - id: qr-g10.u8.cb.3
+        goal: qr-g10.u8.o4
+        kind: source
+        show: "q:18:109"
+        rationale: "Reading 18:109, from lesson 32."
+        type: choice
+        prompt: "Read verse 109. What is the comparison with the sea used to say?"
+        options:
+          - { id: words, text: "The words of the Lord would not be exhausted.", correct: true, feedback: "Yes. The sea would run out first." }
+          - { id: ink, text: "Ink should be made from the water of the sea.", feedback: "It is a comparison, not a recipe." }
+          - { id: deep, text: "The sea is deeper than anyone can measure.", feedback: "The verse compares it with the words; it says it would run out." }
+        unsure: "Which of the two would run out first, according to the verse?"
+        hint: "Ask what is compared with what."
+      - id: qr-g10.u8.cb.4
+        goal: qr-g10.u8.o3
+        kind: apply
+        rationale: "Reading a new announcing question, from lesson 31."
+        type: choice
+        prompt: "An invented speaker says, \"Shall I tell you the safest path? Keep by the river.\" What is the question doing?"
+        options:
+          - { id: announce, text: "Preparing the listener for the news that follows.", correct: true, feedback: "Yes. The speaker answers at once." }
+          - { id: seek, text: "Seeking the path from the listener who knows it.", feedback: "The speaker gives the path himself." }
+          - { id: doubt, text: "Showing that the speaker has no idea where to go.", feedback: "The speaker states a path." }
+        unsure: "Who gives the answer here?"
+        hint: "Ask who supplies the answer."
+      - id: qr-g10.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A second setting for the likely error of guessing who or where."
+        type: choice
+        prompt: "A friend says, \"Gog and Magog in verse 94 must be a people I can name today.\" What is the careful answer?"
+        options:
+          - { id: stop, text: "The passage does not say that, so I name nobody.", correct: true, feedback: "Yes. Naming people from a guess can also harm them." }
+          - { id: pick, text: "Name the group whose name sounds most like theirs.", feedback: "A similar sound shows nothing, and the guess may harm people." }
+          - { id: vote, text: "Ask friends, and write down the commonest answer.", feedback: "Agreement among friends adds nothing to the verse." }
+        unsure: "What does the verse actually say about them?"
+        hint: "Ask what the passage names and what it leaves unsaid."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

@@ -1,0 +1,127 @@
+id: qr-g10.u4.l14
+unit: qr-g10.u4
+number: 14
+slug: whosoever-will-and-what-follows
+title: Whoever will
+question: Whoever will?
+outcome:
+  id: qr-g10.u4.o14
+  can: say what 18:29 says about belief and about what follows, keeping the two sentences together
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: context, term: context, plain: "the sentences around a phrase, which help you read it" }
+  - { id: warning, term: warning, plain: "words that tell of a harm ahead" }
+sources: ["q:18:29", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Half a sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented sign by a cliff reads: "Walk wherever you like. The edge is loose and many have fallen." A passer-by copies only the first four words and hands them to a friend.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: a verse says whoever will, let him believe or disbelieve. What would you check before quoting that alone?"
+        options:
+          - { id: next, text: "What the verse says straight after.", correct: true, feedback: "A good habit. Now read verse 29 and see." }
+          - { id: length, text: "How long the verse is compared with others.", feedback: "Length does not tell you what the words mean. Read on." }
+          - { id: place, text: "Which page the verse is printed on.", feedback: "A page number tells you where, not what. Read the next sentence." }
+        unsure: "Think about the sign. What did the copy leave out?"
+        hint: "Ask what the sign's second sentence did to the first."
+
+  - id: read
+    title: Verse 29
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:29"
+        teach: |
+          The listener is told to say that the truth is from the Lord of you all; then whoever will, let him believe, and whoever will, let him disbelieve. At once comes the warning: Fire is prepared for wrongdoers (Pickthall: disbelievers), and its tent encloses them. If they cry for relief, they are given water like molten lead that burns faces. The drink is called calamitous and the resting-place ill.
+        applies: |
+          The verse speaks to its hearers. This lesson reports it as the passage says it and does not apply it to anyone you know.
+      - type: gloss
+        term: context
+      - type: gloss
+        term: warning
+      - type: safety
+        title: Not a judgement about people
+        text: |
+          Do not use this verse to judge a classmate, a neighbour or any group. If a verse about punishment worries you, talk with a parent or a trusted adult.
+      - type: verse
+        ref: "q:18:29"
+        marks:
+          - { words: [1, 2, 3, 4], label: "The truth is from your Lord." }
+          - { words: [5, 6, 7, 8, 9, 10], label: "Whoever will, believe or disbelieve." }
+          - { words: [11, 12, 13, 14], label: "The warning that Fire has been prepared." }
+      - type: text
+        text: |
+          Read the parts as one run: first the truth is stated, then the choice is named, then the warning follows. Quoting the middle words alone loses both ends.
+
+          The words are shaped as a choice, but their job here is to warn, not to permit or approve. The Arabic word Pickthall gives as disbelievers means wrongdoers.
+      - type: more
+        title: "Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, p. 154"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir reads the words about whoever will as a threat and a stern warning.
+      - type: text
+        text: |
+          Keep two things apart. The grammar of a sentence is its shape: here, let him. Its job is what it does in this place, which the next words help you see. Ibn Kathir's reading is his, and you name him when you report it. The verse tells of those who cry for relief and receive what gives none; restate that calmly, without adding to it.
+      - type: example
+        title: A worked example
+        setup: "Summarise verse 29 in two sentences."
+        moves:
+          - { label: Choice, text: "The truth is from the Lord; let whoever will believe or disbelieve, said as a stern warning." }
+          - { label: What follows, text: "Fire is prepared for wrongdoers, whose plea for relief brings water that burns faces." }
+          - { label: Check, text: "Neither sentence is dropped, and no present person is named." }
+
+  - id: try
+    title: Order the parts
+    minutes: 5
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Put the parts of verse 29 in the order the verse gives them.
+        items:
+          - { id: truth, text: "The truth is from the Lord of you all." }
+          - { id: choice, text: "Whoever will, let him believe or disbelieve." }
+          - { id: fire, text: "Fire has been prepared for wrongdoers." }
+          - { id: ill, text: "The drink is calamitous and the resting-place ill." }
+        orders: [[truth, choice, fire, ill]]
+        why: "The verse opens with the truth, then the choice, then the warning, and ends by judging the drink and the resting-place."
+        hint: "Begin with where the truth is from, and end with the closing exclamation."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented post quotes only \"whosoever will, let him disbelieve\" and says it means every choice is equally fine. What is the best reply?"
+        options:
+          - { id: whole, text: "Read on: a stern warning of Fire follows straight after.", correct: true, feedback: "Yes. The warning is part of the same verse and changes how the words read." }
+          - { id: deny, text: "Those words are not in the verse, so the post has made them up.", feedback: "They are in Pickthall's English of the verse. The problem is what was left out." }
+          - { id: later, text: "The words are about something other than belief and disbelief.", feedback: "The verse speaks of exactly those two." }
+        unsure: "What did the post cut away from the sentence?"
+        hint: "Ask what a reader would miss by stopping where the post stops."
+        retry:
+          prompt: "Another one. An invented leaflet quotes only \"Lo! We have prepared for disbelievers Fire\" and leaves out the rest. What does it drop?"
+          options:
+            - { id: both, text: "The statement that the truth is from the Lord, and the hearer's choice.", correct: true, feedback: "Yes. The warning follows these words in the verse." }
+            - { id: names, text: "A list of the particular people who are warned about.", feedback: "The verse names no particular people." }
+            - { id: place, text: "A description of the city in which the warning was given.", feedback: "The verse mentions no city." }
+
+recall:
+  - { id: qr-g10.u4.l14.r1, q: "What three parts does 18:29 have?", a: "The truth is from the Lord; words of choice that warn; then Fire prepared for wrongdoers." }
+  - { id: qr-g10.u4.l14.r2, q: "Why should the middle words not be quoted alone?", a: "Because the warning that follows at once is part of the same verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the three parts of verse 29 on three strips of paper. Read one strip alone, then all three. Note in one sentence what the whole adds.

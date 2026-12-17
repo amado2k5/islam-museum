@@ -1,0 +1,121 @@
+id: qr-g10.u6.l21
+unit: qr-g10.u6
+number: 21
+slug: rain-plants-and-scattered-twigs
+title: The water and the dry twigs
+question: What is the life of the world like?
+outcome:
+  id: qr-g10.u6.o1
+  can: explain the water comparison of 18:45 step by step and say what it does not claim
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: similitude, term: similitude, plain: "a comparison that helps you understand one thing through another" }
+  - { id: vegetation, term: vegetation, plain: "plants that grow from the earth" }
+sources: ["q:18:45"]
+
+steps:
+  - id: open
+    title: A picture in words
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          After the story of the gardens, the surah asks the Messenger to give another comparison. It is not a question this time. A statement can also make you think, by placing a picture beside a big subject.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess: the life of the world is compared to water from the sky. What is the comparison likely to bring out?"
+        options:
+          - { id: change, text: "That what flourishes can pass.", correct: true, feedback: "A good guess to test. Check how the verse ends the picture." }
+          - { id: deep, text: "That life is as deep as a sea.", feedback: "The verse speaks of water sent down and of plants, not a sea. Follow what happens to them." }
+          - { id: clean, text: "That life is as clean as rain.", feedback: "Cleanness is not the point of the verse. Watch what the plants become." }
+        unsure: "Think about what happens to plants over a season."
+        hint: "Ask what changes between the start of the picture and the end."
+
+  - id: read
+    title: Read 18:45
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:45"
+        teach: |
+          The verse tells the Messenger to give them a comparison for the life of the world: it is like water that Allah sends down from the sky; the plants of the earth mingle with it, then become dry twigs that the winds scatter. The verse ends by saying that Allah is able to do all things.
+        applies: |
+          The comparison concerns the life of the world. The verse does not say that the world has no value or that people should do nothing in it, and this course does not add that. Notice the order of the picture: the water, then the plants, then the dry twigs, then the winds. The last sentence turns from the picture to the power of Allah.
+      - type: gloss
+        term: similitude
+      - type: gloss
+        term: vegetation
+      - type: figure
+        asset: qr-g10-u6-water-picture
+      - type: verse
+        ref: "q:18:45"
+        marks:
+          - { words: [6, 7, 8, 9], label: "The start of the picture: water sent down from the sky." }
+          - { words: [15, 16, 17], label: "The end of the picture: dry twigs that the winds scatter." }
+      - type: example
+        title: A worked example
+        setup: "Unpack a comparison into what is pictured and what it helps us see."
+        moves:
+          - { label: Water comes, text: "Sent down from the sky." }
+          - { label: Plants, text: "Mingle with the water." }
+          - { label: Then, text: "Become dry twigs." }
+          - { label: Winds, text: "Scatter them." }
+          - { label: Point, text: "What looks full can pass; the verse ends by speaking of Allah's power." }
+
+  - id: try
+    title: Put the picture in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: picture
+        evidence: guided
+        prompt: "Order the steps of the picture as verse 45 gives them."
+        items:
+          - { id: s1, text: "Water is sent down from the sky." }
+          - { id: s2, text: "The plants of the earth mingle with it." }
+          - { id: s3, text: "They become dry twigs." }
+          - { id: s4, text: "The winds scatter them." }
+        orders: [[s1, s2, s3, s4]]
+        why: "The verse runs from the water, to the plants, to the dry twigs, to the scattering."
+        hint: "Which step needs the one before it to have happened?"
+
+  - id: repair
+    title: Do not stretch the picture
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A comparison lights up one side of a thing. It does not say that the two are the same in every way. From this verse we can say that the life of the world is pictured as passing. We cannot say from it how long any person will live, or that enjoying a meal or a garden is wrong. In the next verse the passage goes on to speak of wealth, children and deeds that endure.
+
+  - id: transfer
+    title: A new comparison
+    minutes: 3
+    blocks:
+      - type: choice
+        id: candle
+        evidence: independent
+        prompt: "An invented poem says, 'Fame is like a candle: it shines, grows short, and goes out.' What does the comparison claim?"
+        options:
+          - { id: pass, text: "Fame shines for a time and then ends.", correct: true, feedback: "Yes. You kept the whole movement of the picture." }
+          - { id: wax, text: "Fame is made of wax and a wick.", feedback: "That takes the picture literally. Ask which feature it shares with fame." }
+          - { id: evil, text: "Anyone who is famous does wrong.", feedback: "The picture is about lasting, not about right and wrong." }
+        unsure: "Which part of the candle's story does the poem list?"
+        hint: "Ask what the two things are said to share."
+        retry:
+          prompt: "Another. An invented line says, 'A rumour is like smoke: it rises, spreads and thins away.' What does it claim?"
+          options:
+            - { id: fades, text: "A rumour spreads and then fades.", correct: true, feedback: "Yes. It keeps the movement of the picture." }
+            - { id: fire, text: "Every rumour starts from a fire.", feedback: "This takes smoke literally." }
+            - { id: true, text: "A rumour is always true.", feedback: "Nothing in the line speaks about truth." }
+
+recall:
+  - { id: qr-g10.u6.l21.r1, q: "What becomes of the plants in the comparison of 18:45?", a: "They become dry twigs that the winds scatter." }
+  - { id: qr-g10.u6.l21.r2, q: "What does the verse say at its end?", a: "That Allah is able to do all things." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the picture as four small frames with arrows: water, plants, dry twigs, wind. Under it write one sentence on what the picture helps you see and one sentence beginning "The verse does not say...". Check: your second sentence should not contradict anything in verse 45.

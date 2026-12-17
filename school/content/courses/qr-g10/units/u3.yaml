@@ -1,0 +1,230 @@
+id: qr-g10.u3
+number: 3
+slug: unit-3
+title: Sleep, waking and what is known
+question: Where does the passage say knowledge stops?
+intro: |
+  The sleepers wake and ask how long they stayed. Others argue about their number. Again and again the passage says who knows best. In this unit you mark who speaks, what is said and where knowledge stops.
+lessons: [qr-g10.u3.l9, qr-g10.u3.l10, qr-g10.u3.l11, qr-g10.u3.l12]
+likely_error: "Treating a reported guess as the verse's answer."
+repair: "Mark who speaks before deciding. Ask whether the words are the passage's telling, a saying of people inside it, or what the listener is told to say."
+summary_points:
+  - "The sleepers ask how long they stayed; the replies show a guess and a handing of the knowledge to their Lord."
+  - "18:21 gives a purpose for disclosing them and reports a dispute; it does not give a city name, a year or a number."
+  - "18:22 reports three sayings about number and tells the listener to say that his Lord is best aware."
+  - "Al-Tabari and Ibn Kathir take 18:25 as Allah's statement; al-Tabari reports that Qatada said it was what the People of the Book said."
+key_visual: qr-g10-u3-who-speaks
+handout:
+  title: Who speaks?
+  task: |
+    Draw three columns headed "told by the passage", "said by people" and "told to say". Place one sentence from each of verses 19, 21, 22 and 26 in a column. Under the table, write one thing the verses leave unsaid.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g10.u3.inv
+  title: A chart of verse and voice
+  minutes: 30
+  brief: "Make a chart of what the verse says and what people say in the verse, for 18:19, 21 and 22. Mark who speaks before you decide what anything shows."
+  steps:
+    - id: read
+      title: Read and label
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:18:19"
+          teach: |
+            A speaker asks how long they stayed. Some reply a day or part of a day, and others that their Lord knows best.
+        - type: source
+          ref: "q:18:22"
+          teach: |
+            Three sayings about number are reported. The listener is told to say that his Lord is best aware of it.
+        - type: sort
+          id: voices
+          evidence: guided
+          prompt: Where does each sentence belong on the chart?
+          categories:
+            - { id: verse, label: "What the passage tells" }
+            - { id: people, label: "What people say in the verse" }
+            - { id: told, label: "What the listener is told to say" }
+          items:
+            - { id: i1, text: "Allah awakened them that they might question one another.", category: verse, feedback: "This is the passage's own telling, not a saying of the sleepers." }
+            - { id: i2, text: "We have stayed a day or some part of a day.", category: people, feedback: "This is a reply given by sleepers inside the story." }
+            - { id: i3, text: "My Lord is best aware of their number.", category: told, feedback: "Verse 22 puts this after the word Say." }
+            - { id: i4, text: "Some say five, and their dog the sixth.", category: people, feedback: "This is one of the reported sayings." }
+          hint: "Ask who is speaking the words, and whether a command to say comes first."
+    - id: add
+      title: Add the disclosure
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:18:21"
+          teach: |
+            The sleepers are made known so that people might know Allah's promise is true. The people dispute, and some say what to build over them.
+        - type: order
+          id: flow
+          evidence: guided
+          prompt: Put these events of verse 21 in the order the verse tells them.
+          items:
+            - { id: made, text: "The sleepers are made known." }
+            - { id: disputed, text: "People dispute their case." }
+            - { id: proposed, text: "Some say to build a building over them." }
+            - { id: won, text: "Those who won their point say they will build a place of worship." }
+          orders: [[made, disputed, proposed, won]]
+          why: "The verse tells the disclosure, then the dispute, then one saying, then the saying of those who won."
+          hint: "Follow the sentences as they stand in the verse."
+    - id: chart
+      title: Finish your chart
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One row of a chart."
+          moves:
+            - { label: Verse, text: "18:19" }
+            - { label: Who says it, text: "Some of the sleepers." }
+            - { label: What it shows, text: "They guess a day or less. The passage does not confirm the guess." }
+        - type: selfcheck
+          id: chartcheck
+          prompt: Check your chart.
+          criteria:
+            - "Every row names who says the words."
+            - "No saying of people is written as the passage's answer."
+            - "One thing the verses leave unsaid is written."
+  product: "A chart of at least six rows with the columns verse, who speaks and what is said, and one line on what the verses leave unsaid."
+  self_check:
+    - "Each row has a verse number and a speaker."
+    - "Guesses are marked as guesses."
+    - "I did not add a number, a name or a place that the verses do not give."
+  paper: "Rule three columns on a sheet. Use verses 19, 21 and 22. Read each sentence aloud and decide who says it before writing it down."
+checks:
+  a:
+    id: qr-g10.u3.ca
+    title: Check A
+    items:
+      - id: qr-g10.u3.ca.1
+        goal: qr-g10.u3.o9
+        kind: recall
+        rationale: "Recall of the replies to the question, lesson 9."
+        type: choice
+        prompt: "How do the sleepers reply when asked how long they stayed?"
+        options:
+          - { id: guess, text: "A day or part of a day, and their Lord knows best.", correct: true, feedback: "Yes. A guess and then a handing of the knowledge to their Lord." }
+          - { id: count, text: "Three hundred years and nine, as each had counted.", feedback: "That number comes later in verse 25, not in the sleepers' replies." }
+          - { id: none, text: "No one replies, and they go to the city at once.", feedback: "Replies are given before anyone is sent." }
+        unsure: "Think of what follows the question, before the coin is mentioned."
+        hint: "Ask what was said before anyone went anywhere."
+      - id: qr-g10.u3.ca.2
+        goal: qr-g10.u3.o10
+        kind: meaning
+        rationale: "Meaning of the purpose in 18:21, lesson 10."
+        type: choice
+        prompt: "What does 18:21 give as the purpose of disclosing the sleepers?"
+        options:
+          - { id: know, text: "That people might know Allah's promise is true.", correct: true, feedback: "Yes, together with there being no doubt about the Hour." }
+          - { id: fame, text: "That people might honour the sleepers by name.", feedback: "The verse names no sleeper and gives no such purpose." }
+          - { id: count, text: "That people might learn exactly how many they were.", feedback: "Number is taken up in verse 22, not given as a purpose here." }
+        unsure: "Recall the words that begin with that they might know."
+        hint: "Ask what the verse says people might come to know."
+      - id: qr-g10.u3.ca.3
+        goal: qr-g10.u3.o11
+        kind: source
+        show: "q:18:22"
+        rationale: "Reading the reply in 18:22, lesson 11."
+        type: choice
+        prompt: "What is the listener told to say after the sayings about number?"
+        options:
+          - { id: lord, text: "My Lord is best aware of their number.", correct: true, feedback: "Yes. These are the words that follow Say." }
+          - { id: seven, text: "They were seven and their dog the eighth.", feedback: "That is one of the sayings some will give, placed before the word Say." }
+          - { id: few, text: "I am among the few who know them.", feedback: "The verse says few know them, but does not tell the listener to claim to be one." }
+        unsure: "Look for the word Say and read what follows it."
+        hint: "Ask which sentence is introduced by an instruction."
+      - id: qr-g10.u3.ca.4
+        goal: qr-g10.u3.o12
+        kind: apply
+        rationale: "Attribution of a commentator's explanation, lesson 12."
+        type: choice
+        prompt: "A pupil writes, \"Al-Tabari explains the nine years by lunar counting.\" What should be changed?"
+        options:
+          - { id: ibn, text: "That explanation is given by Ibn Kathir, not al-Tabari.", correct: true, feedback: "Yes. Ibn Kathir gives it, vol. 5, pp. 149-150." }
+          - { id: verse, text: "That explanation is written in the verse, not by any commentator.", feedback: "The verse gives only the number." }
+          - { id: drop, text: "Nobody gives it, so the whole sentence should be removed.", feedback: "Ibn Kathir does give it, so the problem is the name." }
+        unsure: "Which of the two commentators gives an explanation of the nine?"
+        hint: "Ask whose view it is, as you learned to attribute."
+      - id: qr-g10.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Keeping reported guesses apart from the answer, the unit's likely error."
+        type: choice
+        prompt: "In an invented story, a child guesses the bridge has ten arches, and the narrator writes, \"Ask the builder, who knows.\" What may you report?"
+        options:
+          - { id: guess, text: "Someone guessed ten; the narrator points to the builder.", correct: true, feedback: "Yes. You keep the guess as a guess and report where the answer is said to lie." }
+          - { id: ten, text: "The bridge has ten arches, according to the narrator.", feedback: "The narrator does not confirm the child's guess." }
+          - { id: none, text: "The bridge has no arches, since the guess was not confirmed.", feedback: "Not being confirmed does not make the number zero." }
+        unsure: "Who speaks the number, and who speaks of the builder?"
+        hint: "Ask which speaker says the number and whether anyone confirms it."
+  b:
+    id: qr-g10.u3.cb
+    title: Check B
+    items:
+      - id: qr-g10.u3.cb.1
+        goal: qr-g10.u3.o11
+        kind: recall
+        rationale: "Recall of the sayings about number, lesson 11."
+        type: choice
+        prompt: "Which list gives the numbers some will say in 18:22, in order?"
+        options:
+          - { id: right, text: "Three, then five, then seven.", correct: true, feedback: "Yes, each with their dog as the next in count." }
+          - { id: two, text: "Two, then four, then six.", feedback: "These numbers are not in the verse." }
+          - { id: four, text: "Four, then six, then eight.", feedback: "Those are the places given to the dog, not the numbers of sleepers." }
+        unsure: "Remember where the dog is counted."
+        hint: "Ask which numbers are said of the sleepers and which of the dog."
+      - id: qr-g10.u3.cb.2
+        goal: qr-g10.u3.o9
+        kind: meaning
+        rationale: "Telling a real question from a pressed one, lesson 9."
+        type: choice
+        prompt: "Which best shows that a question is asked for information?"
+        options:
+          - { id: replies, text: "Someone replies with a fact or an estimate.", correct: true, feedback: "Yes. The reply shows how the question was taken." }
+          - { id: mark, text: "It ends with a question mark in the English.", feedback: "Pressed questions have question marks too." }
+          - { id: long, text: "It is longer than the sentences around it.", feedback: "Length does not tell you the purpose." }
+        unsure: "Compare the question in verse 19 with the one in verse 15."
+        hint: "Ask what the words after the question do."
+      - id: qr-g10.u3.cb.3
+        goal: qr-g10.u3.o10
+        kind: source
+        show: "q:18:21"
+        rationale: "Naming what 18:21 does not say, lesson 10."
+        type: choice
+        prompt: "Which of these does 18:21 not give?"
+        options:
+          - { id: name, text: "The name of the city.", correct: true, feedback: "Yes. A city is mentioned in brackets, with no name." }
+          - { id: dispute, text: "A dispute among people.", feedback: "The verse reports a dispute." }
+          - { id: build, text: "A proposal to build over them.", feedback: "The verse reports a proposal to build." }
+        unsure: "Read the verse again and tick each option you find."
+        hint: "Ask which option you cannot put your finger on."
+      - id: qr-g10.u3.cb.4
+        goal: qr-g10.u3.o12
+        kind: apply
+        rationale: "Citation and attribution for 18:25, lesson 12."
+        type: choice
+        prompt: "You write that al-Tabari and Ibn Kathir take 18:25 as Allah's own statement. Which citation supports al-Tabari?"
+        options:
+          - { id: tab, text: "Jami al-Bayan, vol. 17, pp. 646-648.", correct: true, feedback: "Yes. That is al-Tabari's discussion in the Shakir edition." }
+          - { id: ibn, text: "Tafsir al-Quran al-Azim, vol. 5, pp. 149-150.", feedback: "That is Ibn Kathir's work, which supports the other half." }
+          - { id: verse, text: "The verse number, 18:25, on its own.", feedback: "The verse number cites the verse, not the commentator's choice." }
+        unsure: "Which work did al-Tabari write?"
+        hint: "Ask whose work each citation belongs to."
+      - id: qr-g10.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Keeping reported speech apart, the unit's likely error."
+        type: choice
+        prompt: "An invented report: \"Some say the painting is by a student. The curator says, 'Only the records can tell.'\" Which sentence is fair?"
+        options:
+          - { id: fair, text: "Some say it is by a student, and the curator points to the records.", correct: true, feedback: "Yes. Each voice stays in its place." }
+          - { id: student, text: "The painting is by a student, as the curator has confirmed it.", feedback: "The curator does not confirm the guess." }
+          - { id: not, text: "The painting is not by a student, as the curator disagreed.", feedback: "The curator neither agrees nor disagrees." }
+        unsure: "What does the curator actually say?"
+        hint: "Ask whether anyone has confirmed the first claim."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

@@ -1,0 +1,137 @@
+id: qr-g10.u2.l6
+unit: qr-g10.u2
+number: 6
+slug: the-youths-pray-and-declare
+title: Asking and declaring
+question: What did the youths ask for and declare?
+outcome:
+  id: qr-g10.u2.o6
+  can: order what 18:10 and 13-14 tell, and keep a request apart from a declaration
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
+terms:
+  - { id: declare, term: declare, plain: "to say openly and firmly what you hold" }
+  - { id: plight, term: plight, plain: "a hard situation" }
+sources: ["q:18:10", "q:18:13-14", "q:18:16"]
+
+steps:
+  - id: open
+    title: Two kinds of saying
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented climber on a ledge says two things. "Please send a rope." And: "I will not give up." The first asks. The second states where she stands.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of the climber's sentences asks for something?
+        options:
+          - { id: rope, text: "The one about the rope.", correct: true, feedback: "Yes. It asks for help." }
+          - { id: up, text: "The one about not giving up.", feedback: "That states her own resolve. It asks nothing." }
+          - { id: both, text: "Both, because both are spoken aloud.", feedback: "Speaking aloud is not the same as asking." }
+        unsure: "Which sentence needs someone else to act?"
+        hint: "Ask which sentence could be granted or refused."
+
+  - id: read
+    title: The prayer and the declaration
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:18:10"
+        teach: |
+          The young men flee to the Cave and say: Lord, give us mercy from Your presence, and shape for us right conduct in our plight. Right conduct here means right guidance through their situation.
+      - type: source
+        ref: "q:18:13-14"
+        teach: |
+          Allah says He tells their story with truth: they were young men who believed in their Lord, and He increased them in guidance. He made their hearts firm when they stood and said that their Lord is the Lord of the heavens and the earth, and that they call on no god beside Him, for that would be to say something enormous and wrong.
+      - type: gloss
+        term: declare
+      - type: gloss
+        term: plight
+      - type: text
+        text: |
+          Verse 10 is a request. It asks for two things: mercy, and guidance through their difficulty. Notice that they do not ask for power.
+
+          Verse 14 is a declaration. It says who their Lord is and what they will not do. Verse 13 is Allah's own description of them.
+
+          A passage tells things in an order. That order is not always the order in which they happened. Verse 10 is told before verses 13 and 14, and verse 13 announces that the story will be told. So ask: what does each verse say, and what clues about time does it give?
+      - type: example
+        title: A worked example
+        setup: "Separate the voices in verses 13 and 14."
+        moves:
+          - { label: Allah tells, text: "They believed, were guided further and their hearts were made firm." }
+          - { label: The youths say, text: "Our Lord is Lord of the heavens and the earth." }
+          - { label: And, text: "We cry unto no god beside Him." }
+
+  - id: try
+    title: Order the telling
+    minutes: 4
+    blocks:
+      - type: order
+        id: tell
+        evidence: guided
+        prompt: Put these in the order in which verses 10, 13 and 14 tell them.
+        items:
+          - { id: ask, text: "The youths ask for mercy and right conduct." }
+          - { id: narrate, text: "The story is introduced: young men who believed." }
+          - { id: firm, text: "Their hearts are made firm as they stand and speak." }
+        orders: [[ask, narrate, firm]]
+        why: "Verse 10 comes before verse 13, and verse 14 follows verse 13. This is the order of telling, not a claim that the prayer happened before the declaration."
+        hint: "Find which statement is about starting the story over, and which is about a moment of standing up."
+
+  - id: repair
+    title: Telling order and event order
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Because the prayer in the Cave is told first, a reader may think it came first in time. The verses do not have to mean that. Verse 16, shown below, speaks of withdrawing from the people and seeking refuge in the Cave. That suggests the standing and speaking came before the flight. Say suggests, not proves.
+      - type: source
+        ref: "q:18:16"
+        teach: |
+          These words speak of withdrawing from the people and what they worship apart from Allah, and seeking refuge in the Cave, where their Lord will spread mercy for them and give them help and ease in their situation.
+      - type: selfcheck
+        id: sorted
+        prompt: Check your reading of the prayer and the declaration.
+        criteria:
+          - "I named two things asked for in verse 10."
+          - "I named one thing declared in verse 14."
+          - "I did not treat order of telling as proof of order in time."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented diary entry reads: I asked my aunt for advice. Earlier that day I had told the club that I would not cheat. Which came first in time?"
+        options:
+          - { id: told, text: "Telling the club, although it is written second.", correct: true, feedback: "Yes. The word earlier gives the time order, which differs from the order on the page." }
+          - { id: asked, text: "Asking the aunt, because it is written first.", feedback: "Order on the page is not always order in time. Look for a time word." }
+          - { id: cannot, text: "Neither can be placed, because diaries are never in order.", feedback: "This entry gives a clue with the word earlier." }
+        reason:
+          prompt: What helps you decide?
+          options:
+            - { id: word, text: "A word about time in the sentence itself.", correct: true, feedback: "Yes. A clue about time is what you need." }
+            - { id: first, text: "Which sentence the writer put first.", feedback: "That gives the telling order only." }
+            - { id: long, text: "Which sentence is the longer one.", feedback: "Length says nothing about time." }
+        unsure: "Look for a word that places one event before another."
+        hint: "Ask whether the entry tells you when, or only which it mentions first."
+        retry:
+          prompt: "Another one. A report says: The hall is full now. The doors were opened at noon. Which event is earlier?"
+          options:
+            - { id: open, text: "The opening of the doors.", correct: true, feedback: "Yes. It happened at noon, before now." }
+            - { id: full, text: "The hall being full.", feedback: "It is full now, which is later than noon." }
+            - { id: same, text: "Both happened at exactly the same moment.", feedback: "The words now and at noon point to different moments." }
+
+recall:
+  - { id: qr-g10.u2.l6.r1, q: "What two things do the young men ask for in 18:10?", a: "Mercy from their Lord's presence, and right conduct, meaning guidance through their plight." }
+  - { id: qr-g10.u2.l6.r2, q: "What do they declare in 18:14?", a: "That their Lord is the Lord of the heavens and the earth, and that they call on no god beside Him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, asked for and declared. Write on each what verses 10 and 14 say. On a third card write Allah's description of the youths from verse 13. Lay the cards in the order the passage tells them.
