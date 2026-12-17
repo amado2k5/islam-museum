@@ -1,0 +1,126 @@
+id: qr-g08.u8.l29
+unit: qr-g08.u8
+number: 29
+slug: a-verse-for-all-people
+title: A verse for all people
+question: What does verse 13 say to all people?
+outcome:
+  id: qr-g08.u8.o1
+  can: restate what verse 13 says to all people and where it places honour with God
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: nations, term: nations and tribes, plain: "larger and smaller groups of people who see themselves as belonging together" }
+  - { id: honoured, term: honoured, plain: "held in high regard; the verse speaks of honour with God" }
+  - { id: taqwa, term: taqwa, plain: "being mindful of God, so that it shapes what you do" }
+sources: ["q:49:13", "h:muslim-2564", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Who is being spoken to?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A study group has read several verses of al-Hujurat that begin by calling the believers. Then they reach verse 13. One pupil says, "This one must be for the believers only, like the others."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best way to find out whether she is right?
+        options:
+          - { id: look, text: "Read how verse 13 itself begins.", correct: true, feedback: "Yes. A verse can show whom it addresses, so look before you carry over an idea from its neighbours." }
+          - { id: same, text: "Assume it matches the verses just before it.", feedback: "Neighbouring verses matter, but each one has its own words. Check the opening of this one." }
+          - { id: vote, text: "Ask which answer most of the group prefers.", feedback: "A vote shows what people think, not what the verse says. Look at its words." }
+        unsure: "Think about where a speaker usually says whom the words are for."
+        hint: "Ask what you could check on the page before deciding."
+
+  - id: read
+    title: Read verse 13
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:13"
+        teach: |
+          This verse speaks to all people. It says that God created you from a male and a female, and made you into nations and tribes so that you may know one another. It says that the most honoured of you with God is the most mindful of Him, and that God is Knowing and Aware.
+        applies: |
+          The English shown here says "best in conduct" for the person who is most honoured. We explain it with the word taqwa: mindfulness of God.
+      - type: gloss
+        term: nations
+      - type: gloss
+        term: honoured
+      - type: gloss
+        term: taqwa
+      - type: source
+        ref: "h:muslim-2564"
+        teach: |
+          A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that God does not look at your appearance or your wealth, but looks at your hearts and your deeds.
+        applies: |
+          We set it beside verse 13 because both turn attention away from outward things. It does not give anyone a way to see another person's heart.
+      - type: text
+        text: |
+          Ibn Kathir explains that honour with God is gained through taqwa, not through family line. His commentary also links this verse to the ones before it: after forbidding backbiting and looking down on others, it reminds people that they are equal as human beings.
+      - type: more
+        title: Where the commentary comes from
+        text: "An AI read an English abridgement of Ibn Kathir's commentary for this course. It restates what it needs in its own words. No scholar has checked that."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes, \"Verse 13 says that nations and tribes are bad, because they divide people.\""
+        moves:
+          - { label: Find, text: "Look for what the verse says about them. It says people were made into nations and tribes so that they may know one another." }
+          - { label: Repair, text: "Write instead: nations and tribes are for knowing one another, and they do not decide who is most honoured with God." }
+
+  - id: try
+    title: Said or not said?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Does verse 13 say this?
+        categories:
+          - { id: yes, label: "The verse says it" }
+          - { id: no, label: "The verse does not say it" }
+        items:
+          - { id: a, text: "People were made into nations and tribes to know one another.", category: yes, feedback: "That is the purpose the verse gives." }
+          - { id: b, text: "The most honoured with God is the most mindful of Him.", category: yes, feedback: "The verse says this about honour with God." }
+          - { id: c, text: "One tribe is more honoured than the others because of its name.", category: no, feedback: "Honour with God is placed in mindfulness, not in belonging to a group." }
+          - { id: d, text: "You can tell from someone's clothes how mindful they are.", category: no, feedback: "The verse gives no outward test. It says God is Knowing and Aware." }
+        hint: "Ask which words of the English meaning you could point to."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two school teams argue. One says, \"Our year group is the oldest at this school, so we matter most with God.\" Which reply follows verse 13?"
+        options:
+          - { id: mind, text: "Honour with God rests on mindfulness of Him, not on your group.", correct: true, feedback: "Yes. A year group is not what the verse names." }
+          - { id: other, text: "The younger year group is the one that matters most with God.", feedback: "That swaps one group for another. The verse does not rank groups." }
+          - { id: none, text: "Groups are forbidden, so neither team should use its year name.", feedback: "The verse speaks of nations and tribes as a way to know one another. It forbids no group name." }
+        unsure: "Find the words in the verse about who is most honoured."
+        hint: "Ask what the verse names as the ground of honour."
+        reason:
+          prompt: "What in the verse supports your reply?"
+          options:
+            - { id: words, text: "It joins honour with God to being mindful of Him.", correct: true, feedback: "Yes. You can point to those words." }
+            - { id: age, text: "It says older people and younger people are alike in age.", feedback: "The verse says nothing about age." }
+            - { id: know, text: "It says people who know each other are the most honoured.", feedback: "Knowing one another is the purpose of nations and tribes. Honour is a separate statement." }
+        retry:
+          prompt: "A pupil says, \"My family name is well known, so I am more honoured with God than my classmate.\" Which reply follows verse 13?"
+          options:
+            - { id: taqwa, text: "A name does not settle it; mindfulness does.", correct: true, feedback: "Yes. And no pupil can see how mindful another is." }
+            - { id: hide, text: "You should hide your family name, as the verse forbids it.", feedback: "The verse does not forbid names. It says where honour with God lies." }
+            - { id: your, text: "Your classmate must be the more honoured one of the two.", feedback: "That judges who is more mindful, which the pupil cannot see." }
+
+recall:
+  - { id: qr-g08.u8.l29.r1, q: "Why does verse 13 say people were made into nations and tribes?", a: "So that they may know one another." }
+  - { id: qr-g08.u8.l29.r2, q: "According to verse 13, who is the most honoured with God?", a: "The one most mindful of Him, which is called taqwa." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "Verse 13 says" and "Verse 13 does not say". Put two sentences in each. Under them, write one question you still have. Write no names of real people or groups.

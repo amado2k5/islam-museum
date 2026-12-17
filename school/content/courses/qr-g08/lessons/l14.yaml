@@ -1,0 +1,142 @@
+id: qr-g08.u4.l14
+unit: qr-g08.u4
+number: 14
+slug: why-check-first
+title: Why check first?
+question: Why does the verse give a reason to check?
+outcome:
+  id: qr-g08.u4.o2
+  can: explain the reason verse 6 gives for checking, and trace how unchecked news could harm someone
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: ignorance, term: ignorance, plain: "not knowing the facts" }
+  - { id: regret, term: regret, plain: "being sorry afterwards for what you did" }
+  - { id: inference, term: inference, plain: "something you work out or guess, not something you saw" }
+sources: ["q:49:6", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: The empty seat
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil hears, "Your partner is not coming to do the project." He did not check. He crosses his partner's name off the plan and gives the part to someone else. Later the partner arrives, with the work done.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main trouble here?
+        options:
+          - { id: acted, text: "He acted on news before he knew whether it was true.", correct: true, feedback: "Yes. The action came first, and it affected another person." }
+          - { id: late, text: "The partner should have arrived earlier than the others.", feedback: "The story does not say the partner was late. Look at what the pupil did, and when." }
+          - { id: plan, text: "Project plans should never be changed after they are made.", feedback: "Plans can change for good reasons. What did this change rest on?" }
+        unsure: "Look at the order of what happened."
+        hint: "Ask what the pupil knew at the moment he changed the plan."
+
+  - id: read
+    title: The reason in the verse
+    minutes: 6
+    blocks:
+      - type: verse
+        ref: "q:49:6"
+        marks:
+          - { words: [8], label: "The instruction: verify it." }
+          - { words: [12], label: "Ignorance: acting without knowing." }
+          - { words: [17], label: "Regret: what can follow." }
+        teach: |
+          The verse tells believers to verify news that a wrongdoer brings. It then says why: so that they do not harm people in ignorance, and afterwards regret what they did.
+      - type: gloss
+        term: ignorance
+      - type: gloss
+        term: regret
+      - type: text
+        text: |
+          The reason looks ahead to two things. First, other people may be harmed. Second, the one who acted may be sorry. A check comes before both.
+
+          Ibn Kathir explains that the point is to make sure the news is true before a decision rests on it.
+
+          The verse speaks of a wrongdoer's news. We use its reason as a question for other news too: who could be hurt if this is mistaken?
+
+          Keep what you saw apart from your **inference**. "His seat is empty" is something seen. "He has given up" is an inference. An inference may turn out right, but it still needs a check before anyone is blamed or left out because of it.
+      - type: gloss
+        term: inference
+      - type: more
+        title: The commentary
+        text: "The point about checking before a decision follows Ibn Kathir, in an English abridgement. The school restates it in its own words."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "Someone says, \"She took your pencil case.\""
+        moves:
+          - { label: Seen, text: "You see that your pencil case is not on the desk." }
+          - { label: Claimed, text: "Someone else says who took it. You did not see that." }
+          - { label: Risk, text: "If you accuse her and it is mistaken, she is hurt and you may regret it." }
+          - { label: Check, text: "Look around first, and ask calmly, with an adult's help if needed." }
+
+  - id: try
+    title: Seen or only claimed?
+    minutes: 2
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: "A pupil walks past a classroom and sees, inside it, a chair lying on its side. Sort each sentence."
+        categories:
+          - { id: saw, label: "The pupil saw this" }
+          - { id: inf, label: "This is an inference" }
+        items:
+          - { id: chair, text: "A chair is lying on its side.", category: saw, feedback: "This is what was in front of the pupil." }
+          - { id: push, text: "Someone pushed the chair over.", category: inf, feedback: "Nobody saw it happen. There could be other causes." }
+          - { id: angry, text: "Somebody in that room was angry.", category: inf, feedback: "A fallen chair shows nothing about how anyone felt." }
+          - { id: room, text: "The chair is inside the classroom.", category: saw, feedback: "The pupil could see where it was." }
+        hint: "Ask whether the pupil's eyes alone could tell it."
+
+  - id: repair
+    title: A tempting mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"It is such surprising news that I must act now.\" What is a good reply?"
+        options:
+          - { id: pause, text: "\"Surprise is not proof. Check before acting.\"", correct: true, feedback: "Yes. How exciting news feels tells you nothing about whether it is true." }
+          - { id: false, text: "\"Surprising news is always false, so just ignore it.\"", feedback: "Surprising things can be true. The answer is to find out." }
+          - { id: fast, text: "\"Act on it now, and then apologise later if it was mistaken.\"", feedback: "The verse gives its reason so that harm and regret are avoided, not repaired later." }
+        unsure: "Does a strong feeling about news show that it is true?"
+        hint: "Ask what the excitement can and cannot show."
+      - type: safety
+        title: Do not wait when someone may be unsafe
+        text: "Checking is no reason to keep quiet about danger. If someone may be hurt or unsafe, tell a trusted adult straight away. You do not need proof. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. You may report even one incident, without proof and without confronting anyone first."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A girl is told that a younger pupil broke the class model. She is about to say so in front of everyone. Which is the best use of the verse's reason?"
+        options:
+          - { id: hold, text: "Wait, and ask the teacher to find out.", correct: true, feedback: "Yes. The younger pupil is not blamed on the strength of an unchecked claim." }
+          - { id: soft, text: "Say it to everyone, but in a gentle and friendly voice.", feedback: "A gentle voice still spreads an unchecked claim. Who could be hurt?" }
+          - { id: look, text: "Watch whether the younger pupil looks guilty, then say it.", feedback: "A look is not proof, and it would be judging from the outside." }
+        unsure: "Think about who is harmed if the claim is mistaken."
+        hint: "Ask what she actually knows, and who carries the risk."
+        retry:
+          prompt: "A boy is told his teammate has left the team, so he wants to give her shirt to another player. What fits the verse's reason?"
+          options:
+            - { id: ask, text: "Ask the coach before moving the shirt.", correct: true, feedback: "Yes. He checks before acting in a way that affects her." }
+            - { id: give, text: "Give the shirt away now and take it back if needed.", feedback: "That acts first. She could be hurt before it is put right." }
+            - { id: guess, text: "Decide she has left because she missed one practice.", feedback: "Missing one practice is seen. Leaving is an inference." }
+
+recall:
+  - { id: qr-g08.u4.l14.r1, q: "What reason does verse 6 give for checking?", a: "So that believers do not harm people in ignorance and afterwards regret what they did." }
+  - { id: qr-g08.u4.l14.r2, q: "What is the difference between what you saw and an inference?", a: "What you saw was in front of you. An inference is what you work out or guess from it." }
+
+paper:
+  title: Three boxes
+  text: |
+    Draw three boxes joined by arrows: unchecked news, what someone does, who is hurt. Fill them with an invented example. Then add a fourth box before the action and write how you would check.

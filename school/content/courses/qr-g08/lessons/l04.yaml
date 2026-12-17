@@ -1,0 +1,147 @@
+id: qr-g08.u1.l4
+unit: qr-g08.u1
+number: 4
+slug: two-small-marks
+title: "Two small marks"
+question: "What are the two small marks in this passage?"
+outcome:
+  id: qr-g08.u1.o4
+  can: tell the two stop marks of this passage apart and say what each one says
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: sili, term: sili, plain: "the mark that says you may stop but continuing is preferred" }
+  - { id: jim, term: jim, plain: "the mark that says stopping and continuing are both allowed" }
+sources: ["q:49:1", "q:49:13", "q:49:9", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Small signs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil notices tiny signs above the line in verse 1. Her brother says, "They must mean you have to stop there."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think a small sign like this might do?
+        options:
+          - { id: guide, text: "Guide a reader about pausing, in different ways.", correct: true, feedback: "Yes. In this passage two signs give two different pieces of guidance." }
+          - { id: order, text: "Order every reader to stop at that exact place.", feedback: "Not the signs in this passage. Read what each one says." }
+          - { id: count, text: "Show where one verse ends and the next one begins.", feedback: "Verse ends are shown by the verse number. These signs sit inside verses." }
+        unsure: "Notice whether the signs are at the end of a verse or inside it."
+        hint: "Look at where the sign sits."
+
+  - id: read
+    title: What each mark says
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The text used in this course comes from the Tanzil Project. Its page on pause marks explains them. In verses 1 to 13 only two occur.
+
+          The first, which Tanzil calls **sili**, says that you may stop, but continuing is preferred. The second, **jim**, says that stopping and continuing are both allowed. Tanzil lists other marks that occur elsewhere, but none of them is in these thirteen verses. The end of a verse is shown by its number.
+      - type: gloss
+        term: sili
+      - type: gloss
+        term: jim
+      - type: verse
+        ref: "q:49:1"
+        numbered: true
+        marks:
+          - { words: [9], label: "The sign after this word is sili." }
+          - { words: [11], label: "The sign after this word is jim." }
+        teach: |
+          The verse tells believers not to put themselves forward before Allah and His messenger, and to be mindful of their duty to Allah. Allah hears and knows.
+      - type: text
+        text: |
+          Look at the two shapes side by side until you can tell them apart. A mark is not counted as a word, so we say a stop is "after word 9".
+
+          A mark is guidance in print. This lesson does not say how your pause sounds. Take that question to a qualified listener.
+      - type: more
+        title: Where this comes from
+        text: "The names and meanings of the two marks are restated from the Tanzil Project's page on pause marks. No reciter or teacher has checked how the school restates it."
+        source: "w:tanzil-pause-marks"
+      - type: example
+        title: A worked example
+        setup: "You meet the sign after word 9 of verse 49:1 and want to say what it tells you."
+        moves:
+          - { label: Name, text: "It is the sign Tanzil calls sili." }
+          - { label: Say, text: "You may stop here, but continuing is preferred." }
+
+  - id: try
+    title: Match the meaning
+    minutes: 2
+    blocks:
+      - type: sort
+        id: meanings
+        evidence: guided
+        prompt: Which mark does each sentence describe?
+        categories:
+          - { id: sili, label: "sili" }
+          - { id: jim, label: "jim" }
+        items:
+          - { id: a, text: "You may stop here, though going on is preferred.", category: sili, feedback: "A preference for continuing belongs to sili." }
+          - { id: b, text: "Pausing and going on are both open to you.", category: jim, feedback: "Jim does not prefer one over the other." }
+          - { id: c, text: "It comes after word 11 of verse 49:1.", category: jim, feedback: "Look back: the second marked place is jim." }
+          - { id: d, text: "It comes after word 9 of verse 49:1.", category: sili, feedback: "Look back: the first marked place is sili." }
+        hint: "Ask whether one choice is preferred, and look back at the numbered verse."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "The brother says, \"Sili means you must not stop.\" Which reply matches what Tanzil says?"
+        options:
+          - { id: may, text: "You may stop; going on is preferred.", correct: true, feedback: "Yes. A preference is not a ban." }
+          - { id: must, text: "You must stop, then start the verse again.", feedback: "Sili gives no such instruction. It says stopping is allowed and continuing preferred." }
+          - { id: same, text: "It says the same as jim, so choose freely.", feedback: "Jim gives no preference. Sili does prefer continuing." }
+        unsure: "Read the two meanings again."
+        hint: "Separate what is allowed from what is preferred."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:13"
+        numbered: true
+        marks:
+          - { words: [11], label: "The sign after this word has the same shape as the sign after word 11 of verse 49:1." }
+        teach: |
+          This verse speaks to all people: they were created from a male and a female and made into nations and tribes to know one another. The most honoured with Allah is the one most mindful of Him.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What does the sign after word 11 of verse 49:13 tell a reader?"
+        options:
+          - { id: either, text: "Stopping or continuing is allowed.", correct: true, feedback: "Yes. It has the shape of jim." }
+          - { id: prefer, text: "Stopping is allowed, going on is better.", feedback: "That is sili. Compare the shape with the marks in verse 49:1." }
+          - { id: end, text: "The verse is finished at this word.", feedback: "The verse goes on to word 20. A verse end is shown by its number." }
+        unsure: "Find the matching sign in verse 49:1."
+        hint: "Compare it with a sign whose name you know."
+        retry:
+          prompt: "In verse 49:9, the sign after word 7 has the same shape as the sign after word 9 of verse 49:1. What does it tell a reader?"
+          options:
+            - { id: prefer, text: "You may stop, but going on is preferred.", correct: true, feedback: "Yes. It has the shape of sili." }
+            - { id: either, text: "Stopping or going on, with no preference.", feedback: "That is jim. The shape here matches sili." }
+            - { id: must, text: "You have to stop before reading further.", feedback: "Neither mark in this passage says that." }
+      - type: verse
+        ref: "q:49:9"
+        numbered: true
+        marks:
+          - { words: [7], label: "The sign after this word, for the second question if you try it." }
+
+recall:
+  - { id: qr-g08.u1.l4.r1, q: "What does the mark sili say?", a: "You may stop, but continuing is preferred." }
+  - { id: qr-g08.u1.l4.r2, q: "What does the mark jim say?", a: "Stopping and continuing are both allowed." }
+
+paper:
+  title: Without a screen
+  text: |
+    From a printed copy of verse 49:1, copy the two small signs large on a card. On the back of each, write its name and what it says in your own words. Shuffle and test yourself.
