@@ -1,0 +1,139 @@
+id: is-g01.u1.l4
+unit: is-g01.u1
+number: 4
+slug: say-thank-you
+title: Say thank you
+question: How can we show thanks?
+outcome:
+  id: is-g01.u1.o4
+  can: show thanks with words or a kind act
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: kind
+    term: kind
+    plain: gentle and helpful to others
+sources:
+  - q:16:114
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami gets a bowl of soup from Gran.
+      - type: figure
+        asset: is-g01-soup
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Rami do?
+        options:
+          - id: thank-gran
+            text: Thank Gran
+            correct: true
+            feedback: Yes. Gran made it for him.
+          - id: eat-and-say-nothing
+            text: Eat and say nothing
+            feedback: He could also tell Gran thanks.
+          - id: ask-for-another-bowl-first
+            text: Ask for another bowl first
+            feedback: First he can thank her.
+        unsure: What do we say for help?
+        hint: Think about who made it.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gran made soup for Rami. Rami thanks her. Then he sets out the spoons. Helping can show thanks. We can say, sign or think thanks. Muslims thank Allah for good food. A polite no thank you is fine too.
+      - type: gloss
+        term: kind
+      - type: source
+        ref: q:16:114
+        teach: Allah says to thank Him for good food.
+      - type: example
+        title: Try it like Rami
+        setup: Gran has made lunch.
+        moves:
+          - label: Say
+            text: Thank you, Gran.
+          - label: Do
+            text: Rami sets out the spoons.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can Rami use to help set?
+        options:
+          - id: a-spoon
+            text: A spoon
+            correct: true
+            feedback: Yes. Spoons go on the table.
+            picture: is-g01-spoon
+          - id: a-closed-book
+            text: A closed book
+            feedback: A book does not go by soup.
+            picture: is-g01-book
+          - id: a-towel
+            text: A towel
+            feedback: A towel dries our hands.
+            picture: is-g01-towel
+        unsure: Think of Gran's lunch.
+        hint: What do we eat soup with?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya gets a blanket. How can she show thanks?
+        options:
+          - id: say-thanks-or-smile-and-hold-i
+            text: Say thanks, or smile and hold it
+            correct: true
+            feedback: Yes. There are many ways.
+          - id: put-it-away-and-walk-off
+            text: Put it away and walk off
+            feedback: Gran would not know Maya was glad.
+          - id: ask-for-a-different-colour-fir
+            text: Ask for a different colour first
+            feedback: Thanks can come first.
+        unsure: What did Rami do?
+        hint: Show the giver you noticed.
+        retry:
+          prompt: Sami is shy. He cannot speak loudly. What can he do?
+          options:
+            - id: sign-point-or-smile
+              text: Sign, point or smile
+              correct: true
+              feedback: Yes. Thanks can be shown.
+            - id: shout-it-very-loudly
+              text: Shout it very loudly
+              feedback: Thanks need not be loud.
+            - id: thanks-are-only-for-talkers
+              text: Thanks are only for talkers
+              feedback: Everyone can show thanks.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Show thanks to a grown-up you trust.
+        criteria:
+          - I showed thanks.
+          - I chose my own way.
+recall:
+  - id: is-g01.u1.l4.r1
+    q: Name two ways to thank.
+    a: Words and a kind act.
+  - id: is-g01.u1.l4.r2
+    q: What is kind?
+    a: Gentle and helpful to others.
+paper:
+  title: On paper
+  text: Make a thank-you picture, if you like.
+band: 1-2
+adult_note: Words, signs or pointing all count. Never force a thank-you.

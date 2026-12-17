@@ -1,0 +1,1666 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "is-g01",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed.",
+ "how_it_was_settled": "ChatGPT reviewed the first draft; its findings were settled by AI workers of the same model as the signing AI. Gemini reviewed the revised text; its findings were settled the same way. Both were then told what had changed and asked to confirm. The signing AI checked a sample of the changes against the records and sources.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 315,
+  "committed": false,
+  "note": "ChatGPT read the 334-page draft before revision."
+ },
+ "request": "(see reviews/is-g01: the request to each reviewer asked it to be strict, to read the whole PDF, to judge Qur'an, hadith, facts, Sunni scholarship and teaching, to review it as a teacher of children of 6 to 7 lesson by lesson, including every picture and the boundary with Grade 2, to give every finding an id, severity, location, words at fault, evidence and fix, and not to approve the course)",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g01/chatgpt-review-2026-12-16.md",
+   "passes": "One pass of 334 pages (\"334 of 334 pages read in full\"), then a confirmation of the changes in the same chat.",
+   "said_it_did_not": "test the live site, the Listen button, timings or children's responses, check the Arabic character by character, or approve the course",
+   "verdict_on_the_draft_it_read": "\"NOT APPROVED, major revision required\"",
+   "findings": {
+    "critical": 0,
+    "high": 39,
+    "medium": 104,
+    "low": 2
+   },
+   "decisions": {
+    "fixed": 137,
+    "rejected": 6,
+    "deferred-low": 2
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g01/gemini-review-2026-12-16.md",
+   "passes": "Pages 1 to 286 of 315, then 287 to 315 in the same chat (\"315 of 315 pages\"), then a confirmation of the changes.",
+   "said_it_did_not": "approve the course",
+   "verdict_on_the_draft_it_read": "\"Not Approved\"",
+   "findings": {
+    "critical": 3,
+    "high": 6,
+    "medium": 15,
+    "low": 10
+   },
+   "decisions": {
+    "fixed": 16,
+    "rejected": 8,
+    "deferred-low": 10
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IS-G01-R1-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 1; record `No grey-line record ID`; Contents items 10–19.",
+   "summary": "Contents numbering clipped in the review PDF",
+   "decision": "rejected",
+   "reason": "Review-copy rendering, not course data; no file in this folder produces it."
+  },
+  {
+   "id": "IS-G01-R1-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 3; record `is-g01`; Before you start / take them in any order.",
+   "summary": "Prerequisite ideas arrive only in optional refreshers; order not advised",
+   "decision": "fixed",
+   "change": "Course about text and refresher intro now say read the four welcome cards first, start at lesson 1, units best in order. Cards rewritten. They are not enforced as mandatory (engine)."
+  },
+  {
+   "id": "IS-G01-R1-003",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 3; record `is-g01`; Course introduction and glossary throughout.",
+   "summary": "Adult labels such as investigation and rubric shown to the child",
+   "decision": "rejected",
+   "reason": "These labels come from the school engine and page templates, not from this course data."
+  },
+  {
+   "id": "IS-G01-R1-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 6; record `is-g01 adults' guide`; Sound and listening / all lessons.",
+   "summary": "Listen cannot model recitation or Arabic terms",
+   "decision": "fixed",
+   "change": "Adults guide: say the shahada meaning yourself, no testing or required recitation. Whether Listen reads options and hints is an engine matter not changed here."
+  },
+  {
+   "id": "IS-G01-R1-005",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 6; record `is-g01 adults' guide`; Care and adult guide.",
+   "summary": "No concrete safeguarding guidance",
+   "decision": "fixed",
+   "change": "Adults guide care section: never force thanks, touch, giving, fasting or obedience; child may say no; no family/money/food questions; safeguarding rules."
+  },
+  {
+   "id": "IS-G01-R1-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 8; record `is-g01.u1`; Unit overview (all 8 units).",
+   "summary": "Unit time omits second check form and extras",
+   "decision": "fixed",
+   "change": "Course time text says Check B is an optional second try and times are planned. The engine-computed 39-minute figure is unchanged."
+  },
+  {
+   "id": "IS-G01-R1-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 9; record `is-g01.u1.l1`; Course template, all 32 lessons and 16 checks.",
+   "summary": "Six-minute lesson length unvalidated",
+   "decision": "fixed",
+   "change": "Course time text now says planned, not measured, never rush. Lesson structure and engine minutes unchanged; a child pilot is still needed."
+  },
+  {
+   "id": "IS-G01-R1-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 9; record `is-g01.u1.l1`; Home/Story headings, all units.",
+   "summary": "Watch-how headings imply animation",
+   "decision": "fixed",
+   "change": "Example titles renamed to Try it / Look / Pretend; steps spell out the action."
+  },
+  {
+   "id": "IS-G01-R1-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 9; record `is-g01.u1.l1`; What can Lina say? / p11–12 “Thank Allah” image / p13 activity.",
+   "summary": "Whom to thank is ambiguous; Allah not introduced",
+   "decision": "fixed",
+   "change": "Lesson 1 introduces Allah (new term), thanks both Allah and the cook, mentions Alhamdulillah; question names whom Muslims believe gives good things."
+  },
+  {
+   "id": "IS-G01-R1-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 10; record `is-g01.u1.l1`; Step 2 and all source panels; checks A/B Q3.",
+   "summary": "Archaic verse and report wording is shown in source panels",
+   "decision": "rejected",
+   "reason": "The school shows the frozen Pickthall text and the report account; not paraphrasable here. Added adults-guide note that a child needs only the plain line; check questions use plain English."
+  },
+  {
+   "id": "IS-G01-R1-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10; record `is-g01.u1.l1`; Hint/uncertainty pattern in 32 lessons and 16 checks.",
+   "summary": "Hints give answers or are meaningless",
+   "decision": "fixed",
+   "change": "All lesson and check hints rewritten as one-step-back cues."
+  },
+  {
+   "id": "IS-G01-R1-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 10; record `is-g01.u1.l1`; Food is a gift, “Who gives us food?” / restatement.",
+   "summary": "Eat it reads as a command to eat anything",
+   "decision": "fixed",
+   "change": "Lesson 1 teach line is now about thanking Him; story says a grown-up picks safe food; Eat it removed."
+  },
+  {
+   "id": "IS-G01-R1-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10; record `is-g01.u1.l1`; Definition / p13 recall / p40 summary / refresher p283.",
+   "summary": "Thankful defined as glad and saying thank you",
+   "decision": "fixed",
+   "change": "Now noticing something good and valuing it; signing and thinking thanks accepted."
+  },
+  {
+   "id": "IS-G01-R1-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 11; record `is-g01.u1.l1`; All MCQs, “Try” and both check forms.",
+   "summary": "Absurd distractors",
+   "decision": "fixed",
+   "change": "All questions rewritten with plausible mistakes; some concrete object-picture questions keep clearly different objects by design."
+  },
+  {
+   "id": "IS-G01-R1-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 11; record `is-g01.u1.l1`; Which one is food?; p12 rice example.",
+   "summary": "Images mismatch actions (shoes, spill)",
+   "decision": "fixed",
+   "change": "Action options no longer carry pictures; pictures only where the option is the object."
+  },
+  {
+   "id": "IS-G01-R1-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 12; record `is-g01.u1.l1`; Picture-option convention across units and checks.",
+   "summary": "Pictures cannot express action or idea options; repeated door cue",
+   "decision": "fixed",
+   "change": "Every question now has either literal object pictures on all options or none; door, empty-plate and cracked-cup proxies removed."
+  },
+  {
+   "id": "IS-G01-R1-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 12; record `is-g01.u1.l1`; Lesson-template feedback and check forms.",
+   "summary": "Feedback repeats key or says only Yes",
+   "decision": "fixed",
+   "change": "Feedback rewritten with a short reason for right and wrong choices."
+  },
+  {
+   "id": "IS-G01-R1-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 13; record `is-g01.u1.l1`; Step 4 / I did… / without a screen across course.",
+   "summary": "Self-check needs drawing or speech",
+   "decision": "fixed",
+   "change": "Adults guide allows pointing, sign, talking device, acting; drawing optional; self-check criteria accept showing."
+  },
+  {
+   "id": "IS-G01-R1-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 15; record `is-g01.u1.l2`; Water is a gift, Step 2 / source.",
+   "summary": "16:114 is about lawful good food, not water",
+   "decision": "fixed",
+   "change": "Teach line now says eat good, allowed food and give thanks; water is stated as Muslim belief in the story."
+  },
+  {
+   "id": "IS-G01-R1-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 16; record `is-g01.u1.l2`; Which one can water help? / feedback.",
+   "summary": "Water-helps question overbroad",
+   "decision": "fixed",
+   "change": "Now asks which living thing needs water to grow."
+  },
+  {
+   "id": "IS-G01-R1-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 17; record `is-g01.u1.l2`; Hana has muddy hands / cat / p18 activity.",
+   "summary": "Sand, cat and sock water options; hands need soap",
+   "decision": "fixed",
+   "change": "Water and soap; unsuitable options and pictures replaced; grown-up asked before watering."
+  },
+  {
+   "id": "IS-G01-R1-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 18; record `is-g01.u1.l2`; Learning goal and self-check.",
+   "summary": "Goal says two uses, task shows one",
+   "decision": "fixed",
+   "change": "Task, self-check and recall now ask for two uses."
+  },
+  {
+   "id": "IS-G01-R1-023",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 20; record `is-g01.u1.l3`; Day and night, story; p22 MCQ feedback; p40 summary.",
+   "summary": "Absolute claims about moon and light",
+   "decision": "fixed",
+   "change": "Story says sky usually dark, moon sometimes in day; questions reworded."
+  },
+  {
+   "id": "IS-G01-R1-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 20; record `is-g01.u1.l3`; Day and night source.",
+   "summary": "Food verse used for day and night",
+   "decision": "fixed",
+   "change": "Lesson 3 now cites q:10:67 (listed in needs_is-g01.txt)."
+  },
+  {
+   "id": "IS-G01-R1-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 21; record `is-g01.u1.l3`; Which one do we see at night? / p22 night example.",
+   "summary": "Bowl and bus visible at night",
+   "decision": "fixed",
+   "change": "Question now asks which is in the night sky."
+  },
+  {
+   "id": "IS-G01-R1-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 25; record `is-g01.u1.l4`; Say thank you story.",
+   "summary": "Thanks requires smile or soft voice",
+   "decision": "fixed",
+   "change": "Removed; say, sign, think or point; polite no is fine."
+  },
+  {
+   "id": "IS-G01-R1-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 25; record `is-g01.u1.l4`; Say thank you, source panel.",
+   "summary": "16:114 does not mention helping",
+   "decision": "fixed",
+   "change": "Teach line limited to thanking for good food; helping is the story application."
+  },
+  {
+   "id": "IS-G01-R1-028",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 26; record `is-g01.u1.l4`; Which is a thank-you act? / p27 examples.",
+   "summary": "Clear your cup idiom and mismatched pictures",
+   "decision": "fixed",
+   "change": "Item replaced by a spoon-for-setting question with literal pictures."
+  },
+  {
+   "id": "IS-G01-R1-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 28; record `is-g01.u1.l4`; My work / paper.",
+   "summary": "Card task assumes adult and craft",
+   "decision": "fixed",
+   "change": "Work is show thanks to a trusted grown-up; drawing optional (if you like)."
+  },
+  {
+   "id": "IS-G01-R1-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 29; record `is-g01.u1 investigation`; Unit 1 investigation.",
+   "summary": "Unit 1 investigation too long, needs supplies",
+   "decision": "fixed",
+   "change": "Look and point to two things; drawing one is optional."
+  },
+  {
+   "id": "IS-G01-R1-031",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 30; record `is-g01.u1 check A`; Unit 1 check A Q1 and p33 Q5.",
+   "summary": "Only new toys and say nothing items",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Items replaced with plausible choices."
+  },
+  {
+   "id": "IS-G01-R1-032",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 31; record `is-g01.u1 check A`; Unit 1 check A Q2.",
+   "summary": "Makes noise marked wrong though true",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Item now asks how water helps a plant."
+  },
+  {
+   "id": "IS-G01-R1-033",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 34; record `is-g01.u1 check A`; Check A feedback and p39 check B.",
+   "summary": "Rhetorical cues",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Cues rewritten to prompt reasoning."
+  },
+  {
+   "id": "IS-G01-R1-034",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 35; record `is-g01.u1 check B`; Unit 1 check B Q1 image.",
+   "summary": "Brush shown as socks",
+   "decision": "fixed",
+   "change": "Option set is now Dates, A lamp, Socks with matching pictures."
+  },
+  {
+   "id": "IS-G01-R1-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 37; record `is-g01.u1 check B`; Unit 1 check B Q4.",
+   "summary": "Accepting food from neighbour without adult approval",
+   "decision": "fixed",
+   "change": "Stem says your grown-up says yes; silly options removed."
+  },
+  {
+   "id": "IS-G01-R1-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 38; record `is-g01.u1 check B`; Unit 1 check B Q5.",
+   "summary": "Shade and ignoring sunshine judged wrong",
+   "decision": "fixed",
+   "change": "Item now asks what we could thank Allah for when a plant grows."
+  },
+  {
+   "id": "IS-G01-R1-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 42; record `is-g01.u2`; Unit 2 overview.",
+   "summary": "Unnatural phrase many hands help our days",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Now People help us every day."
+  },
+  {
+   "id": "IS-G01-R1-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 44; record `is-g01.u2.l1`; Helpers at home, story.",
+   "summary": "31:14 names parents, not all helpers; assumes parents",
+   "decision": "fixed",
+   "change": "Teach line says parents; other safe helpers added as separate application; uncle or real or made-up helper."
+  },
+  {
+   "id": "IS-G01-R1-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 45; record `is-g01.u2.l1`; Which one shows help? / p69 check B Q1.",
+   "summary": "Static objects do not show help",
+   "decision": "fixed",
+   "change": "Story names who washed; question asks which can be washed for you; check asks which was looked after."
+  },
+  {
+   "id": "IS-G01-R1-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 46; record `is-g01.u2.l1`; Rami full jug / Maya bed.",
+   "summary": "Ordinary objects do not establish a helper or feeling",
+   "decision": "fixed",
+   "change": "Stem names who filled the jug; no judging of feelings."
+  },
+  {
+   "id": "IS-G01-R1-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 49; record `is-g01.u2.l2`; Thank a grown-up vocabulary and p52.",
+   "summary": "Name one care is unidiomatic",
+   "decision": "fixed",
+   "change": "Now name one way someone looks after you."
+  },
+  {
+   "id": "IS-G01-R1-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 50; record `is-g01.u2.l2`; Which shows care?.",
+   "summary": "Picture labels mismatch (torn page, empty box)",
+   "decision": "fixed",
+   "change": "Replaced by object question with literal pictures; unnatural phrase removed."
+  },
+  {
+   "id": "IS-G01-R1-043",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 54; record `is-g01.u2.l3`; More helpers: Q31:14 application; p58–59 Help back.",
+   "summary": "Carers substituted for parents in the verse",
+   "decision": "fixed",
+   "change": "Teach line says parents; other helpers stated as ours, not the verse."
+  },
+  {
+   "id": "IS-G01-R1-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 54; record `is-g01.u2.l3`; Neighbour definition / p57 / U2 B Q2 p70.",
+   "summary": "Neighbour not in story",
+   "decision": "fixed",
+   "change": "Neighbour lends Lina a book; defined as a person who lives near us."
+  },
+  {
+   "id": "IS-G01-R1-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 55; record `is-g01.u2.l3`; Who helped? / rain example.",
+   "summary": "Bread example and nonsense options",
+   "decision": "fixed",
+   "change": "Asks who turned dough into bread; other helpers acknowledged; rain item removed."
+  },
+  {
+   "id": "IS-G01-R1-046",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 58; record `is-g01.u2.l4`; Help back, Step 1.",
+   "summary": "Mug on saucer, heavy ceramic, table risk",
+   "decision": "fixed",
+   "change": "Lesson 8 opens with a fallen light towel, ask a grown-up first; report is now bukhari-2989."
+  },
+  {
+   "id": "IS-G01-R1-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 61; record `is-g01.u2.l4`; Gran sets table / p62 definition.",
+   "summary": "Hint mismatched; share defined without story; high shelf",
+   "decision": "fixed",
+   "change": "Share term removed (now safe); low shelf; hints match options."
+  },
+  {
+   "id": "IS-G01-R1-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 63; record `is-g01.u2 investigation`; Unit 2 investigation.",
+   "summary": "Investigation says I made it with nothing made",
+   "decision": "fixed",
+   "change": "Unit 2 investigation text now asks to point and say who might have helped. The engine-added made-it checklist remains."
+  },
+  {
+   "id": "IS-G01-R1-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 64; record `is-g01.u2 check A`; Unit 2 check A Q1–2.",
+   "summary": "Combined Allah-and-helper option unpictured; soup as caregiving",
+   "decision": "fixed",
+   "change": "Items are words only, read aloud; care item no longer relies on a soup picture."
+  },
+  {
+   "id": "IS-G01-R1-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 67; record `is-g01.u2 check A`; Unit 2 check A Q5.",
+   "summary": "Assumes dad or parent; any adult",
+   "decision": "fixed",
+   "change": "Stem says a safe helper; no dad distractor."
+  },
+  {
+   "id": "IS-G01-R1-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 72; record `is-g01.u2 check B`; Unit 2 check B Q5.",
+   "summary": "Lent book must be returned",
+   "decision": "fixed",
+   "change": "Answer is thank them and return it later."
+  },
+  {
+   "id": "IS-G01-R1-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 77; record `is-g01.u3.l1`; Five posts picture / count distractors p78,80, p98, p171–173.",
+   "summary": "Count options show wrong quantities",
+   "decision": "fixed",
+   "change": "Number options are words only; post counting no longer relies on fingers."
+  },
+  {
+   "id": "IS-G01-R1-053",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 78; record `is-g01.u3.l1`; Five pillars, Step 2; p76 overview and p81 recall.",
+   "summary": "One is saying, pillars not named",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Lesson 9 names all five in plain words."
+  },
+  {
+   "id": "IS-G01-R1-054",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 83; record `is-g01.u3.l2`; The words we say / Step 2 / p92–109 / p155–177.",
+   "summary": "Testimony reduced to one Allah said aloud",
+   "decision": "fixed",
+   "change": "Lesson 10 teaches shahada: only Allah worshipped, Muhammad His messenger, believed in hearts and said."
+  },
+  {
+   "id": "IS-G01-R1-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 83; record `is-g01.u3.l2`; What are words for? / p84 how shared / p99 A Q2.",
+   "summary": "Words only spoken and heard",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Story says speak, sign or write."
+  },
+  {
+   "id": "IS-G01-R1-056",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 84; record `is-g01.u3.l2`; Keep / p86 / Unit 3 A Q5 pp101–102, B Q5 pp106–107 / summary p108 / guide p6.",
+   "summary": "False dichotomy drawing versus saying",
+   "decision": "fixed",
+   "change": "Removed everywhere; unit 3 likely error replaced with a mat one."
+  },
+  {
+   "id": "IS-G01-R1-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 84; record `is-g01.u3.l2`; The words we say, Who do Muslims say is one? / refresher p283.",
+   "summary": "Who is one as counting",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Now who alone do Muslims worship."
+  },
+  {
+   "id": "IS-G01-R1-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 85; record `is-g01.u3.l2`; Who is Prophet Muhammad?.",
+   "summary": "Messenger unexplained",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Messenger is now a glossed term."
+  },
+  {
+   "id": "IS-G01-R1-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 86; record `is-g01.u3.l2`; Lesson 10 end goal and recall.",
+   "summary": "Two meanings not checked",
+   "decision": "fixed",
+   "change": "Lesson questions and recall check Allah alone and Muhammad messenger."
+  },
+  {
+   "id": "IS-G01-R1-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 88; record `is-g01.u3.l3`; Word pray / p91 / Unit 3 B Q2.",
+   "summary": "Pray defined as salah only; worship unexplained",
+   "decision": "fixed",
+   "change": "Salah and worship glossed; dua mentioned."
+  },
+  {
+   "id": "IS-G01-R1-061",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 89; record `is-g01.u3.l3`; Prayer mat Step 3 and practice/p91 / p94, p104–106, p160–164.",
+   "summary": "Mat and towel validity ruling; border cue",
+   "decision": "fixed",
+   "change": "Lesson says a mat gives a clean place and Muslims can pray without one; no validity rulings; border cue gone."
+  },
+  {
+   "id": "IS-G01-R1-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 91; record `is-g01.u3.l3`; My work / p96 / Unit 3 investigation p97 and handout p109.",
+   "summary": "Mouth and ear drawings, towel rolling, numbering",
+   "decision": "fixed",
+   "change": "Replaced with cards, pointing and speaking."
+  },
+  {
+   "id": "IS-G01-R1-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 95; record `is-g01.u3.l4`; Which card comes first? / p96 objective.",
+   "summary": "Ordering cards measures icons not meaning",
+   "decision": "fixed",
+   "change": "Questions ask names and meaning; order is stated as our list."
+  },
+  {
+   "id": "IS-G01-R1-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 98; record `is-g01.u3 check A`; Unit 3 check A Q3 and B Q1 p103.",
+   "summary": "Five main what and literal post items",
+   "decision": "fixed",
+   "change": "Check items ask about shahada, salah and named pillars."
+  },
+  {
+   "id": "IS-G01-R1-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 110; record `is-g01.u4`; Unit 4 and Grade 2 boundary.",
+   "summary": "Fasting lessons thin; child exemption untaught",
+   "decision": "fixed",
+   "change": "Lessons 15-16 now give Ramadan, dawn to sunset, children not obliged, excused people and a safe way to join."
+  },
+  {
+   "id": "IS-G01-R1-066",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 111; record `is-g01.u4.l1`; What can coins help with? / p112 source paraphrase.",
+   "summary": "Coins can also buy a drum; generic giving cited to zakat",
+   "decision": "fixed",
+   "change": "Question asks which use helps a hungry person; teach line says zakat is one of five."
+  },
+  {
+   "id": "IS-G01-R1-067",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 112; record `is-g01.u4.l1`; Giving for others, story/definition; p115 / p142–143, p156, p161–164, p174.",
+   "summary": "Zakat conflated with charity",
+   "decision": "fixed",
+   "change": "Zakat and charity are two glossed terms; sharing is charity, not zakat; adult note on differing rules."
+  },
+  {
+   "id": "IS-G01-R1-068",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 113; record `is-g01.u4.l1`; Which picture shows giving? / Rami dates; p114 / U4 check A Q4 pp134–135; p260 snack sharing.",
+   "summary": "Four dates versus two; forced food sharing",
+   "decision": "fixed",
+   "change": "Object pictures only for literal items; example asks a grown-up first; sharing permission shown."
+  },
+  {
+   "id": "IS-G01-R1-069",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 116; record `is-g01.u4.l2`; Why share the apples? / p118 need, images.",
+   "summary": "Apple picture for none; abstract need",
+   "decision": "fixed",
+   "change": "Sami hungry with no snack; need glossed as something important we do not have."
+  },
+  {
+   "id": "IS-G01-R1-070",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 117; record `is-g01.u4.l2`; Why people give, source panel.",
+   "summary": "Qur'an meaning shown under unrelated hadith",
+   "decision": "fixed",
+   "change": "Lesson 14 now cites q:76:8 with a matching teach line."
+  },
+  {
+   "id": "IS-G01-R1-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 119; record `is-g01.u4.l2`; Why does Maya share her soup? / p120.",
+   "summary": "Giving must be open; soup safety",
+   "decision": "fixed",
+   "change": "Story says helping can happen quietly; soup removed; grown-up asked."
+  },
+  {
+   "id": "IS-G01-R1-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 121; record `is-g01.u4.l3`; What is on the plate? / p123, p132.",
+   "summary": "Plate question and sunset snack as fasting",
+   "decision": "fixed",
+   "change": "Story frames Ramadan first; question asks what is waiting at sunset."
+  },
+  {
+   "id": "IS-G01-R1-073",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 122; record `is-g01.u4.l3`; What is fasting; p125 definition/recall; U4 B Q2/3 pp138–139; p143 summary.",
+   "summary": "Fast definition lacks dawn, sunset, Ramadan",
+   "decision": "fixed",
+   "change": "Ramadan and fast glossed: dawn to sunset; sources bukhari-8, 1919, 1954; children do not have to."
+  },
+  {
+   "id": "IS-G01-R1-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 124; record `is-g01.u4.l3`; Who fasts / picture feedback.",
+   "summary": "Pictures cannot show who fasts",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Those options are words only."
+  },
+  {
+   "id": "IS-G01-R1-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 126; record `is-g01.u4.l4`; Who fasts, night sky / p129.",
+   "summary": "Moon shown as a talk; identical cups as different",
+   "decision": "fixed",
+   "change": "Lesson 16 rewritten; those options removed."
+  },
+  {
+   "id": "IS-G01-R1-076",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 127; record `is-g01.u4.l4`; Who fasts, Step 2 / adult guide p6 / Unit 4 overview p110 / p135, p140, p142.",
+   "summary": "No exemption for children; family decides",
+   "decision": "fixed",
+   "change": "States children your age do not have to fast, excused adults from q:2:185, no fasting task, adult note."
+  },
+  {
+   "id": "IS-G01-R1-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 131; record `is-g01.u4 investigation`; Unit 4 investigation/summary.",
+   "summary": "Coin jar investigation and money disclosure",
+   "decision": "fixed",
+   "change": "Kindness jar with pictures of kind help."
+  },
+  {
+   "id": "IS-G01-R1-078",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 140; record `is-g01.u4 check B`; Unit 4 check B Q5.",
+   "summary": "Families differ non-answer",
+   "decision": "fixed",
+   "change": "Item replaced (ill Gran may be excused)."
+  },
+  {
+   "id": "IS-G01-R1-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 144; record `is-g01.u5`; Unit 5 and grade progression.",
+   "summary": "Unit 5 is packing and counting",
+   "decision": "fixed",
+   "change": "Lessons 17-18 teach Hajj as worship, Makkah and Kaaba; lesson 19-20 tie cards to meanings."
+  },
+  {
+   "id": "IS-G01-R1-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 145; record `is-g01.u5.l1`; A packed bag opener / p147–148 / p166.",
+   "summary": "Closed bag contents; odd distractors",
+   "decision": "fixed",
+   "change": "Question asks why the bag is packed; object question for what could go in."
+  },
+  {
+   "id": "IS-G01-R1-081",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 146; record `is-g01.u5.l1`; A packed bag, story / p149 definition, p176 summary.",
+   "summary": "Hajj equated with any journey; Kaaba missing",
+   "decision": "fixed",
+   "change": "Hajj glossed as special worship journey; Kaaba named (w:museum-records); able grown-ups. No once-in-life claim in lessons."
+  },
+  {
+   "id": "IS-G01-R1-082",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 148; record `is-g01.u5.l1`; Gran cannot travel yet; p169 A Q5.",
+   "summary": "Rami and Gran travel ruling",
+   "decision": "fixed",
+   "change": "Now general: Hajj is for those who are able."
+  },
+  {
+   "id": "IS-G01-R1-083",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 150; record `is-g01.u5.l2`; The place, Step 1 / hints p151 / read card p152 / p153.",
+   "summary": "Card has no writing to read; house shape",
+   "decision": "fixed",
+   "change": "Adult names it; text says the drawing shows the Kaaba; no read-the-card task. SVG unchanged."
+  },
+  {
+   "id": "IS-G01-R1-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 151; record `is-g01.u5.l2`; Story and source p152–153; U5 A Q3 pp167–168.",
+   "summary": "Report does not say Makkah",
+   "decision": "fixed",
+   "change": "Teach line says report names Hajj; Makkah cited to museum records."
+  },
+  {
+   "id": "IS-G01-R1-085",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 152; record `is-g01.u5.l2`; What is near the city on the card?.",
+   "summary": "Card options contradict pictures",
+   "decision": "fixed",
+   "change": "Options changed to words or literal pictures."
+  },
+  {
+   "id": "IS-G01-R1-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 155; record `is-g01.u5.l3`; Count to five: number choice p156 “Three”.",
+   "summary": "Wrong counts in number pictures",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Number options are words only."
+  },
+  {
+   "id": "IS-G01-R1-087",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 156; record `is-g01.u5.l3`; Count to five story and Try pp157–159 / U5 A Q4 p168–169 / summary p177.",
+   "summary": "Fasting/Hajj order presented as fixed",
+   "decision": "fixed",
+   "change": "Story says another report lists Hajj first; muslim-16 added; order said to be our row."
+  },
+  {
+   "id": "IS-G01-R1-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 159; record `is-g01.u5.l3`; My work / without screen / p165 investigation.",
+   "summary": "Numbering and drawing five cards",
+   "decision": "fixed",
+   "change": "Small cards drawn by a grown-up; point while hearing; investigation pre-drawn."
+  },
+  {
+   "id": "IS-G01-R1-089",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 161; record `is-g01.u5.l4`; Match the five story, questions and p164 recap.",
+   "summary": "Props stand in for concepts",
+   "decision": "fixed",
+   "change": "Cards called reminders (glossed); names and meanings said."
+  },
+  {
+   "id": "IS-G01-R1-090",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 164; record `is-g01.u5.l4`; Match the five / paper task.",
+   "summary": "Matching written names assumes reading",
+   "decision": "fixed",
+   "change": "Work is pointing to a card when its name is heard."
+  },
+  {
+   "id": "IS-G01-R1-091",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 172; record `is-g01.u5 check B`; Unit 5 check B Q2/4/5.",
+   "summary": "Prop recognition in check B",
+   "decision": "fixed",
+   "change": "Items ask what salah means, when a fast ends and charity versus zakat."
+  },
+  {
+   "id": "IS-G01-R1-092",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 178; record `is-g01.u6`; Unit 6 objective and context.",
+   "summary": "Unit 6 repeats chores and one verse",
+   "decision": "fixed",
+   "change": "Unit 6 now uses bukhari-6021, 2989 and 2320 with safety choices. No Bismillah term added."
+  },
+  {
+   "id": "IS-G01-R1-093",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 180; record `is-g01.u6.l1`; Little hands source; pp185,190,195,214–215,220,225,230,250,255,266 and U6/7 Q3.",
+   "summary": "2:83 applied to plants and tidying",
+   "decision": "fixed",
+   "change": "2:83 is now used only for kind speech; other lessons use matching reports."
+  },
+  {
+   "id": "IS-G01-R1-094",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 180; record `is-g01.u6.l1`; Little hands spill / p181–183 / p202–204 U6 check A.",
+   "summary": "Wipe any spill",
+   "decision": "fixed",
+   "change": "Cool water, tell a grown-up first; hot tea: stay back."
+  },
+  {
+   "id": "IS-G01-R1-095",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 181; record `is-g01.u6.l1`; Which is a safe job? / p182 / p200.",
+   "summary": "Lamp as fire, soup as knife",
+   "decision": "fixed",
+   "change": "Danger options are words only; no fire or knife."
+  },
+  {
+   "id": "IS-G01-R1-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184; record `is-g01.u6.l2`; At the table opener / p185 story / p187–188 recall; p210 summary.",
+   "summary": "Invented fixed table order",
+   "decision": "fixed",
+   "change": "Framed as Sami's way today; homes differ."
+  },
+  {
+   "id": "IS-G01-R1-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 188; record `is-g01.u6.l2`; My work / definition.",
+   "summary": "Tables and spoons assumed; one action",
+   "decision": "fixed",
+   "change": "Note says any safe way; some eat at a mat; glossed term is set."
+  },
+  {
+   "id": "IS-G01-R1-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 189; record `is-g01.u6.l3`; Tidy toys / p191–193 / U6 B Q4 p207–208.",
+   "summary": "Toys images do not show hazard; stairs risk",
+   "decision": "fixed",
+   "change": "Toys on the walking path told in story; stairs: tell a grown-up."
+  },
+  {
+   "id": "IS-G01-R1-099",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 192; record `is-g01.u6.l3`; A ball on path / shoe example feedback.",
+   "summary": "Feedback says leave shoe; kicking",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Rewritten."
+  },
+  {
+   "id": "IS-G01-R1-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 194; record `is-g01.u6.l4`; Adult prep / p198.",
+   "summary": "Bean in empty cup",
+   "decision": "fixed",
+   "change": "Use a plant you already have; check soil before watering."
+  },
+  {
+   "id": "IS-G01-R1-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 195; record `is-g01.u6.l4`; Care for a plant, source / p196–198; p206.",
+   "summary": "Plant advice and source mismatch",
+   "decision": "fixed",
+   "change": "Cites bukhari-2320; soil check; too much water can harm."
+  },
+  {
+   "id": "IS-G01-R1-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 199; record `is-g01.u6 investigation`; Unit 6 investigation.",
+   "summary": "Fragile props and long task",
+   "decision": "fixed",
+   "change": "Adult sets out light props; no drawing required."
+  },
+  {
+   "id": "IS-G01-R1-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 208; record `is-g01.u6 check B`; U6 B Q5.",
+   "summary": "Carry for a friend without consent",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Ask if they want help first."
+  },
+  {
+   "id": "IS-G01-R1-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 212; record `is-g01.u7`; Unit 7 scope / p246 handout.",
+   "summary": "No greeting of peace",
+   "decision": "fixed",
+   "change": "Salam glossed as an optional greeting that wishes peace."
+  },
+  {
+   "id": "IS-G01-R1-105",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 213; record `is-g01.u7.l1`; Which word is kind? / p216–217 / U7 A Q1 p236.",
+   "summary": "Refusals marked unkind",
+   "decision": "fixed",
+   "change": "Polite no is taught as fine; go away and busy options removed."
+  },
+  {
+   "id": "IS-G01-R1-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 213; record `is-g01.u7.l1`; Picture shows heart not drawing / p215.",
+   "summary": "Picture does not show utterance",
+   "decision": "fixed",
+   "change": "Utterance options are words only; heart card matches the story."
+  },
+  {
+   "id": "IS-G01-R1-107",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 214; record `is-g01.u7.l1`; A kind word, story/definition / p215–217, p236, p246.",
+   "summary": "Kindness measured by making others glad",
+   "decision": "fixed",
+   "change": "Kind words defined as care and respect, honest and gentle."
+  },
+  {
+   "id": "IS-G01-R1-108",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF p. 218; record `is-g01.u7.l1`; PDF pagination (also p269).",
+   "summary": "Near-empty PDF overflow pages",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-R1-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 219; record `is-g01.u7.l2`; Tower of blocks / p221 / p223.",
+   "summary": "No falling tower visible; game piece apology",
+   "decision": "fixed",
+   "change": "Story and questions describe the fall; game-piece item removed. No new before/after pictures were made."
+  },
+  {
+   "id": "IS-G01-R1-110",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 220; record `is-g01.u7.l2`; When we bump, story / p221–223.",
+   "summary": "Crying judged; bumps bad people",
+   "decision": "fixed",
+   "change": "Check for hurt, adult help, upset is all right; accident does not make a person bad."
+  },
+  {
+   "id": "IS-G01-R1-111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 223; record `is-g01.u7.l2`; Sorry definition / p242 U7 B Q2.",
+   "summary": "Harm is unidiomatic",
+   "decision": "fixed",
+   "change": "Sorry is what we say after an accidental hurt."
+  },
+  {
+   "id": "IS-G01-R1-112",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 225; record `is-g01.u7.l3`; Taking turns story / p226–228 / p241, p244–245.",
+   "summary": "Private toys and consent",
+   "decision": "fixed",
+   "change": "Shared ball agreed; ask before using personal items; a no is fine; clock removed."
+  },
+  {
+   "id": "IS-G01-R1-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 226; record `is-g01.u7.l3`; One truck / p227.",
+   "summary": "Painting on a person distractor",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Replaced with plausible choices."
+  },
+  {
+   "id": "IS-G01-R1-114",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 229; record `is-g01.u7.l4`; Gentle ways, opener and p230 story; p237 hint.",
+   "summary": "Touching a sleeping cat",
+   "decision": "fixed",
+   "change": "Let it rest; ask a grown-up before touching animals."
+  },
+  {
+   "id": "IS-G01-R1-115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 230; record `is-g01.u7.l4`; Gentle definition / p231–233.",
+   "summary": "Cheek analogy; delicate unfamiliar",
+   "decision": "fixed",
+   "change": "Gentle means moving and speaking with care; bukhari-6024 cited; object demonstration."
+  },
+  {
+   "id": "IS-G01-R1-116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 234; record `is-g01.u7 investigation`; Unit 7 investigation and p247 handout.",
+   "summary": "Face drawing and puppet inconsistency",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Toy or plain sock, no face drawing."
+  },
+  {
+   "id": "IS-G01-R1-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 248; record `is-g01.u8`; Unit 8 overview / p270 investigation.",
+   "summary": "Gift box primes material gift",
+   "decision": "fixed",
+   "change": "Unit 8 key picture is now the three story cards."
+  },
+  {
+   "id": "IS-G01-R1-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 249; record `is-g01.u8.l1`; Unit 8 giving story start.",
+   "summary": "Story not flagged as made up",
+   "decision": "fixed",
+   "change": "Lessons 29-30 and 32 say made-up story; adult note too."
+  },
+  {
+   "id": "IS-G01-R1-119",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 250; record `is-g01.u8.l1`; The water story / worked example p250–251.",
+   "summary": "No three-card strip in lesson 29",
+   "decision": "fixed",
+   "change": "Lesson 29 opens with the story-three drawing."
+  },
+  {
+   "id": "IS-G01-R1-120",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 252; record `is-g01.u8.l1`; What cup? / sharing story and p254–258 / exhibition p287–288.",
+   "summary": "Sharing one cup",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Clean cup of his own, grown-up asked."
+  },
+  {
+   "id": "IS-G01-R1-121",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 254; record `is-g01.u8.l2`; Why is he glad? / p256.",
+   "summary": "Cup cannot show gladness; sun as thirsty",
+   "decision": "fixed",
+   "change": "Story replayed; only literal water pictures; words for thirst."
+  },
+  {
+   "id": "IS-G01-R1-122",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 255; record `is-g01.u8.l2`; Story / p258.",
+   "summary": "Forced praise and glad sun face",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Removed; draw a cup and a sun."
+  },
+  {
+   "id": "IS-G01-R1-123",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 259; record `is-g01.u8.l3`; Which can be a gift? / p261–262.",
+   "summary": "Proxy pictures and abstract time",
+   "decision": "fixed",
+   "change": "Time explained as sitting or playing; action options have no pictures."
+  },
+  {
+   "id": "IS-G01-R1-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 260; record `is-g01.u8.l3`; My own gift / source; p263 / pp277–278 check B.",
+   "summary": "Zakat conflated with gifts in my own gift",
+   "decision": "fixed",
+   "change": "Lesson 31 cites bukhari-2989 (good word as charity); poor/need item removed."
+  },
+  {
+   "id": "IS-G01-R1-125",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 262; record `is-g01.u8.l3`; Gran is tired / p279–280 check B Q5.",
+   "summary": "Messy room and phone call assumptions",
+   "decision": "fixed",
+   "change": "A trusted grown-up is resting or away; adult-assisted choices."
+  },
+  {
+   "id": "IS-G01-R1-126",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 264; record `is-g01.u8.l4`; Tell it, three story cards / p265–268.",
+   "summary": "Heart and cups ambiguous",
+   "decision": "fixed",
+   "change": "Heart explained as glad in story and question; two cups filled explained. SVG unchanged."
+  },
+  {
+   "id": "IS-G01-R1-127",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 266; record `is-g01.u8.l4`; Tell it, source lesson.",
+   "summary": "2:83 said to encourage retelling",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Teach line says speak kindly to people."
+  },
+  {
+   "id": "IS-G01-R1-128",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 270; record `is-g01.u8 investigation`; Unit 8 investigation and summary p282.",
+   "summary": "Drawing named people; gift box",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Act the story with bottle and cups."
+  },
+  {
+   "id": "IS-G01-R1-129",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 272; record `is-g01.u8 check A`; Unit 8 check A Q3.",
+   "summary": "Unit 8 A item 3 not in shown report",
+   "decision": "fixed",
+   "change": "Item asks which the report counts as charity: a good word."
+  },
+  {
+   "id": "IS-G01-R1-130",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 277; record `is-g01.u8 check B`; Unit 8 check B Q3.",
+   "summary": "Unit 8 B item 3 recipients not in report",
+   "decision": "fixed",
+   "change": "Item asks what helping lift luggage is called (bukhari-2989)."
+  },
+  {
+   "id": "IS-G01-R1-131",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 282; record `is-g01.u8 summary`; Unit 8 summary and all summary flashbacks.",
+   "summary": "Unit summary repeats; free gift wording",
+   "decision": "fixed",
+   "change": "Summary points and recall reworded (gift with no money). Summary page format is engine-generated and unchanged."
+  },
+  {
+   "id": "IS-G01-R1-132",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 283; record `is-g01 refreshers`; Refreshers 1, 3, 4.",
+   "summary": "Refresher terms abstract; report definition",
+   "decision": "fixed",
+   "change": "Welcome cards rewritten (Allah alone, Qur'an revealed words, report said, did or allowed, scholars check)."
+  },
+  {
+   "id": "IS-G01-R1-133",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 284; record `is-g01 refreshers`; Qur’an refresher question.",
+   "summary": "Qur'an question invites disrespect",
+   "decision": "fixed",
+   "change": "Now what to do if a Qur'an is on the floor."
+  },
+  {
+   "id": "IS-G01-R1-134",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 287; record `is-g01 exhibition`; Final exhibition: How it works / choices / rubric.",
+   "summary": "Exhibition too abstract",
+   "decision": "fixed",
+   "change": "Three stations, point or say one sentence; rubric and prompts simplified. Card structure kept as the engine requires."
+  },
+  {
+   "id": "IS-G01-R1-135",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 287; record `is-g01 exhibition`; Exhibition worked example / source card.",
+   "summary": "Exhibition example links and cup hygiene",
+   "decision": "fixed",
+   "change": "Clean cup; thanks to Allah and help stated separately."
+  },
+  {
+   "id": "IS-G01-R1-136",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 288; record `is-g01 exhibition`; Exhibition rubric.",
+   "summary": "Deficit rubric",
+   "decision": "fixed",
+   "change": "Rubric starts with we can try together; strong says how it helps."
+  },
+  {
+   "id": "IS-G01-R1-137",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 289; record `is-g01 podcast`; Podcast script all sections.",
+   "summary": "Podcast lacks pauses",
+   "decision": "fixed",
+   "change": "Explicit pause prompts and family-context wording added. No recording or timing test."
+  },
+  {
+   "id": "IS-G01-R1-138",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 290; record `is-g01 podcast`; Podcast, plant exchange.",
+   "summary": "A plant cannot hear",
+   "decision": "fixed",
+   "change": "Plants do not understand words as people do."
+  },
+  {
+   "id": "IS-G01-R1-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 291; record `is-g01 podcast`; Podcast final section.",
+   "summary": "Share my time abstract",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: I will sit and play with my friend."
+  },
+  {
+   "id": "IS-G01-R1-140",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 292; record `source registers`; Source register and p293–311.",
+   "summary": "Source register lists unrelated courses",
+   "decision": "rejected",
+   "reason": "The register is generated school-wide by the engine; not course data. The 2:83 mismatch in lesson 14 is removed."
+  },
+  {
+   "id": "IS-G01-R1-141",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF p. 312; record `source registers`; Sources/Picture register.",
+   "summary": "Double period in provenance",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-R1-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 316; record `source registers`; Picture register / actual options p147, p239, p243.",
+   "summary": "Pictures used as non-literal answers",
+   "decision": "fixed",
+   "change": "All-or-none literal picture rule applied to every question."
+  },
+  {
+   "id": "IS-G01-R1-143",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 318; record `picture register`; Picture register standard / p6 adult guide.",
+   "summary": "Kaaba symbol versus no-real-building rule",
+   "decision": "rejected",
+   "reason": "The shared brief allows SVG diagrams of the Kaaba from cited facts; lesson now cites museum records. Adults guide adds that families may skip animal or drum pictures."
+  },
+  {
+   "id": "IS-G01-R1-144",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 318; record `picture register`; Picture register prompt vs resulting assets.",
+   "summary": "Prompt wording and asset usage register",
+   "decision": "rejected",
+   "reason": "Asset register and prompts are not part of these unit files; per-use pictures were tightened under 016/142."
+  },
+  {
+   "id": "IS-G01-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u4.l2, u4.l4, u7, u8 verse blocks",
+   "summary": "Qur'an Arabic looks garbled",
+   "decision": "rejected",
+   "reason": "Checked by the lead: page renders of the PDF show the Arabic correct; the garbling comes from the reviewer's text extraction. The frozen text is not touched."
+  },
+  {
+   "id": "IS-G01-GEM-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u3.l2 and other uses of Bukhari 8",
+   "summary": "'worship only Allah' not in the summary; one report used for everything",
+   "decision": "rejected",
+   "reason": "The dataset text of Bukhari 8 (report 8) does say none has the right to be worshipped but Allah and Muhammad is His messenger, so the line is faithful; the registry summary says 'testimony of faith'. Lessons 17-18 also cite museum records."
+  },
+  {
+   "id": "IS-G01-GEM-003",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "u1, u3",
+   "summary": "Honorific missing or inconsistent",
+   "decision": "rejected",
+   "reason": "The page renderer adds the honorific after 'Prophet Muhammad' (school/src/lib/text.mjs); it is never typed. No typed or bare 'the Prophet' case found in the course files. The renderer leaves it off the possessive form by design."
+  },
+  {
+   "id": "IS-G01-GEM-004",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u4.l1, u4 and u5 checks",
+   "summary": "Zakat wording unclear for a child",
+   "decision": "fixed",
+   "change": "Lesson 13 now says grown-ups who have enough give it to help people in need; 'rules apply' and 'It has rules' removed; adult source line added (Bukhari 1395, new entry in hadith_is-g01.yaml). Not added: 'each year' and 'children do not pay', which are not settled across schools (children's wealth)."
+  },
+  {
+   "id": "IS-G01-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u4.l3",
+   "summary": "Adult note on the start of the fast",
+   "decision": "fixed",
+   "change": "For the grown-up: eating stops at dawn, at the call to prayer (Bukhari 1919)."
+  },
+  {
+   "id": "IS-G01-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "u7, u8",
+   "summary": "2:83 used for unrelated lessons",
+   "decision": "fixed",
+   "change": "2:83 removed from the course: lessons 25, 26, 30 cite Bukhari 6018, lesson 27 Bukhari 2989, lesson 32 Bukhari 6021; unit 7 source check items rewritten. The syllabus anchors in the repository still list 2:83."
+  },
+  {
+   "id": "IS-G01-GEM-007",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "toy drum distractor",
+   "summary": "Toy drum may trouble some families",
+   "decision": "fixed",
+   "change": "No lesson or check uses the drum now; adults guide no longer mentions it. Left: the is-g01-drum picture is still in pics_is.py/register and is now unused."
+  },
+  {
+   "id": "IS-G01-GEM-008",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "picture slots",
+   "summary": "Missing or mismatched pictures",
+   "decision": "fixed",
+   "change": "Speech bubble now has lines and the five posts have a roof. Rejected part: pages 19, 73, 78, 120, 142, 200, 201, 233 were rendered and every picture is there; the morning window picture matches its text."
+  },
+  {
+   "id": "IS-G01-GEM-009",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "all verse panels",
+   "summary": "Pickthall too archaic for a child",
+   "decision": "fixed",
+   "change": "Verse text is the frozen snapshot and stays. Adults guide now says to say the lesson's plain line first when a check shows a verse or report. Unit 7 verse checks replaced. Left: verse checks elsewhere still show Pickthall."
+  },
+  {
+   "id": "IS-G01-GEM-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "many Try questions",
+   "summary": "Silly distractors",
+   "decision": "fixed",
+   "change": "Obviously absurd options replaced lesson by lesson with plausible mistakes; picture options use pictures that show them. Some simple picture choices remain by design for age 6."
+  },
+  {
+   "id": "IS-G01-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l3 and others",
+   "summary": "Hints give the answer away",
+   "decision": "fixed",
+   "change": "Rewrote the night-sky, apple, zakat and coin-jar hints."
+  },
+  {
+   "id": "IS-G01-GEM-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u1.l3",
+   "summary": "Moon question has two readings",
+   "decision": "fixed",
+   "change": "Prompt is now 'Which one can shine in the night sky?'."
+  },
+  {
+   "id": "IS-G01-GEM-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3.l3, unit 3 check B",
+   "summary": "Dua tested but not taught",
+   "decision": "fixed",
+   "change": "Removed the dua sentence from lesson 11 and replaced check B item 4 with a question on the mat card."
+  },
+  {
+   "id": "IS-G01-GEM-014",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4.l2",
+   "summary": "Orphan and prisoner unexplained",
+   "decision": "fixed",
+   "change": "Adult note on lesson 14 explains both words."
+  },
+  {
+   "id": "IS-G01-GEM-015",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u7.l4",
+   "summary": "Cat picture notice",
+   "decision": "fixed",
+   "change": "Lesson 28 adult note says it shows a drawn cat."
+  },
+  {
+   "id": "IS-G01-GEM-016",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "whole course",
+   "summary": "Repetitive format and story",
+   "decision": "rejected",
+   "reason": "The four-step shape and the unit 8 story are set by the brief and syllabus; no new activity types or condensing in this pass. Source variety in units 7 and 8 changed (see 006)."
+  },
+  {
+   "id": "IS-G01-GEM-017",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "whole course",
+   "summary": "No audio for Arabic words",
+   "decision": "rejected",
+   "reason": "The school has no Arabic audio (brief, Sound); the adults guide says so. Cannot be produced here."
+  },
+  {
+   "id": "IS-G01-GEM-018",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u5.l3",
+   "summary": "Second order of pillars burdens the child",
+   "decision": "fixed",
+   "change": "Removed from the child's story and teach line; kept in the adult panel and note."
+  },
+  {
+   "id": "IS-G01-GEM-019",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u4",
+   "summary": "Overlap with Grade 2 on Ramadan",
+   "decision": "fixed",
+   "change": "Adults guide: Grade 1 only meets Ramadan as a family time; Grade 2 returns to it."
+  },
+  {
+   "id": "IS-G01-GEM-020",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u8.l3",
+   "summary": "No-forcing note missing",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Added to lesson 31 adult note."
+  },
+  {
+   "id": "IS-G01-GEM-021",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "whole course",
+   "summary": "No child testing or timing",
+   "decision": "rejected",
+   "reason": "Cannot be done by an AI; course and guide already say lengths are not measured and no child has tried it."
+  },
+  {
+   "id": "IS-G01-GEM-022",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "contents pages",
+   "summary": "Page numbering glyphs",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-023",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "record ids",
+   "summary": "l shown as 1 in grey line",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-024",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit summaries",
+   "summary": "Stray wrapped text",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-025",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "spelling",
+   "summary": "British spelling consistency",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-026",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "unit covers",
+   "summary": "Mug cover for helpers unit",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-027",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "podcast",
+   "summary": "Stiff dialogue",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-028",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "refresher 1",
+   "summary": "Wording about drawing Allah",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-029",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "review PDF sources register",
+   "summary": "Other courses' sources bundled",
+   "decision": "rejected",
+   "reason": "Comes from the school's review-PDF tool, not this course's files; noted for the lead."
+  },
+  {
+   "id": "IS-G01-GEM-030",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "picture register",
+   "summary": "No human check of pictures",
+   "decision": "rejected",
+   "reason": "A teacher sign-off cannot be given by an AI; the register already says it is pending."
+  },
+  {
+   "id": "IS-G01-GEM-031",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "drum and cat thumbnails",
+   "summary": "Drum is a two-stick musical drum; keep cat with note",
+   "decision": "fixed",
+   "change": "Drum no longer used (see 007); cat kept with its note."
+  },
+  {
+   "id": "IS-G01-GEM-032",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Layout glitches",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-GEM-033",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "picture register",
+   "summary": "Thumbnails missing",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IS-G01-R2-001",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g01.u4.l1",
+   "summary": "'Grown-ups who have enough give it' risks implying a child's wealth is exempt; Sunni schools differ.",
+   "decision": "fixed",
+   "change": "The lesson now says zakat has rules and grown-ups take care of it; the adult note says the schools differ on a child's own wealth."
+  },
+  {
+   "id": "IS-G01-GEM-034",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "is-g01 adult note",
+   "summary": "Say that missed fasting days are made up later.",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person."
+ }
+}

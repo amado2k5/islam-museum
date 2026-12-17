@@ -1,0 +1,142 @@
+id: is-g01.u1.l3
+unit: is-g01.u1
+number: 3
+slug: the-day-and-night
+title: Day and night
+question: What can we see in the sky?
+outcome:
+  id: is-g01.u1.o3
+  can: name a day gift and a night gift
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: day
+    term: day
+    plain: the light time, when the sun is up
+sources:
+  - q:10:67
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana opens the curtain. It is morning.
+      - type: figure
+        asset: is-g01-window-morning
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What makes daytime bright?
+        options:
+          - id: the-sun
+            text: The sun
+            correct: true
+            feedback: Yes. The sun makes the day bright.
+            picture: is-g01-sun
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp helps indoors. Day has the sun.
+            picture: is-g01-lamp
+          - id: a-window
+            text: A window
+            feedback: A window only lets the light in.
+            picture: is-g01-window-morning
+        unsure: What feels warm on your face?
+        hint: It is up in the sky.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The sun makes daytime bright. At night the sky is usually dark. Stars are easy to see then. Sometimes the moon shows in the day too. Muslims believe Allah made day and night. Hana thanks Allah for both.
+      - type: gloss
+        term: day
+      - type: source
+        ref: q:10:67
+        teach: Allah gave night for rest and day for seeing.
+      - type: example
+        title: Try it like Hana
+        setup: Hana looks out at night.
+        moves:
+          - label: Look
+            text: She sees stars in the dark sky.
+          - label: Thank
+            text: She thanks Allah for night.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can shine in the night sky?
+        options:
+          - id: the-moon
+            text: The moon
+            correct: true
+            feedback: Yes. The moon can shine at night.
+            picture: is-g01-moon-night
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp shines in a room.
+            picture: is-g01-lamp
+          - id: a-rain-cloud
+            text: A rain cloud
+            feedback: A cloud does not shine.
+            picture: is-g01-rain-cloud
+        unsure: Think of the story.
+        hint: Remember what Hana saw outside.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami sleeps when it is dark. What can night give?
+        options:
+          - id: time-to-rest
+            text: Time to rest
+            correct: true
+            feedback: Yes. Night is a good time to rest.
+          - id: time-to-see-best
+            text: Time to see best
+            feedback: We see best in the day.
+          - id: time-for-the-bright-sun
+            text: Time for the bright sun
+            feedback: The sun is up in the day.
+        unsure: What do we do at night?
+        hint: Think of bedtime.
+        retry:
+          prompt: Maya can see to play outside. Which gift helps?
+          options:
+            - id: daylight
+              text: Daylight
+              correct: true
+              feedback: Yes. Day helps us see.
+            - id: the-dark
+              text: The dark
+              feedback: Dark makes it harder to see.
+            - id: her-pillow
+              text: Her pillow
+              feedback: A pillow is for resting.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Show a day thing and a night thing.
+        criteria:
+          - I named a day thing.
+          - I named a night thing.
+recall:
+  - id: is-g01.u1.l3.r1
+    q: What makes day bright?
+    a: The sun.
+  - id: is-g01.u1.l3.r2
+    q: What is night good for?
+    a: Rest.
+paper:
+  title: On paper
+  text: Fold a paper. Draw day and night.
+band: 1-2
+adult_note: Look out of a window together, if you can.

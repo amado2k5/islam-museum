@@ -1,0 +1,139 @@
+id: is-g01.u2.l3
+unit: is-g01.u2
+number: 7
+slug: more-helpers
+title: More helpers
+question: Who else helps us?
+outcome:
+  id: is-g01.u2.o3
+  can: match a helper to what they did
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: neighbour
+    term: neighbour
+    plain: a person who lives near us
+sources:
+  - q:31:14
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A neighbour brings Lina a book.
+      - type: figure
+        asset: is-g01-book
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who is a neighbour?
+        options:
+          - id: a-person-who-lives-near-us
+            text: A person who lives near us
+            correct: true
+            feedback: Yes. Neighbours live close by.
+          - id: a-person-in-our-own-room
+            text: A person in our own room
+            feedback: That person lives with us.
+          - id: a-person-from-far-away
+            text: A person from far away
+            feedback: A neighbour is near.
+        unsure: Where do they live?
+        hint: Think of next door.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina's neighbour lends her a book. A baker makes bread. A driver drives the bus. Many people help us. The verse names parents. We can thank other helpers too. Lina says, thank you for the book.
+      - type: gloss
+        term: neighbour
+      - type: source
+        ref: q:31:14
+        teach: "Allah says: give thanks to Me and your parents."
+      - type: example
+        title: Try it like Lina
+        setup: Lina holds a fresh loaf.
+        moves:
+          - label: Think
+            text: A baker made this bread.
+          - label: Thank
+            text: She says thank you.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can take us to town?
+        options:
+          - id: a-bus
+            text: A bus
+            correct: true
+            feedback: Yes. A driver drives it.
+            picture: is-g01-bus
+          - id: a-packed-bag
+            text: A packed bag
+            feedback: A bag does not take us.
+            picture: is-g01-suitcase
+          - id: a-pair-of-shoes
+            text: A pair of shoes
+            feedback: Shoes help us walk. No driver.
+            picture: is-g01-shoes
+        unsure: Think of a ride.
+        hint: Which one has wheels?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who turned the dough into bread?
+        options:
+          - id: a-baker
+            text: A baker
+            correct: true
+            feedback: Yes. Farmers and others helped too.
+          - id: a-bus-driver
+            text: A bus driver
+            feedback: A driver drives the bus.
+          - id: the-shop-shelf
+            text: The shop shelf
+            feedback: A shelf only holds the bread.
+        unsure: Who works in a bakery?
+        hint: Think of an oven.
+        retry:
+          prompt: Rami's neighbour carried his bag. What now?
+          options:
+            - id: thank-the-neighbour
+              text: Thank the neighbour
+              correct: true
+              feedback: Yes. The neighbour helped.
+            - id: thank-only-the-bag
+              text: Thank only the bag
+              feedback: A bag cannot help.
+            - id: say-the-bag-was-light
+              text: Say the bag was light
+              feedback: A thank-you still fits.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to something a helper made.
+        criteria:
+          - I matched a helper to a thing.
+          - I showed thanks.
+recall:
+  - id: is-g01.u2.l3.r1
+    q: Who is a neighbour?
+    a: A person who lives near us.
+  - id: is-g01.u2.l3.r2
+    q: Name one helper.
+    a: A baker or a driver.
+paper:
+  title: On paper
+  text: Draw a loaf, a book or a bus.
+band: 1-2
+adult_note: Do not ask your child for names or addresses.

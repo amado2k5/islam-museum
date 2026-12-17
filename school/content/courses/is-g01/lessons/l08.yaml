@@ -1,0 +1,139 @@
+id: is-g01.u2.l4
+unit: is-g01.u2
+number: 8
+slug: help-back
+title: Help back
+question: Can we help back?
+outcome:
+  id: is-g01.u2.o4
+  can: choose a small safe help
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: safe
+    term: safe
+    plain: not likely to hurt anyone
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A light towel has fallen on the floor.
+      - type: figure
+        asset: is-g01-towel
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina do first?
+        options:
+          - id: ask-a-grown-up-then-help
+            text: Ask a grown-up, then help
+            correct: true
+            feedback: Yes. Asking keeps her safe.
+          - id: kick-it-under-the-chair
+            text: Kick it under the chair
+            feedback: Then someone may step on it.
+          - id: wait-until-it-breaks
+            text: Wait until it breaks
+            feedback: Helping early is better.
+        unsure: Who can help her choose?
+        hint: Think about staying safe.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A towel is on the floor. Lina asks her grown-up. Then she folds it on a low chair. Helping is a good act. Small jobs matter. Telling a grown-up is help too.
+      - type: gloss
+        term: safe
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says helping someone with luggage is charity.
+      - type: example
+        title: Try it like Lina
+        setup: A light book is on the floor.
+        moves:
+          - label: Ask
+            text: Lina asks if she may.
+          - label: Put
+            text: Then she puts it on a shelf.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is light enough to carry?
+        options:
+          - id: a-spoon
+            text: A spoon
+            correct: true
+            feedback: Yes. A child can carry it.
+            picture: is-g01-spoon
+          - id: a-full-soup-bowl
+            text: A full soup bowl
+            feedback: Hot soup is for grown-ups.
+            picture: is-g01-soup
+          - id: a-glass-of-water
+            text: A glass of water
+            feedback: A full glass can spill or break.
+            picture: is-g01-water-glass
+        unsure: Think of setting the table.
+        hint: Which one is small?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Gran has a heavy bag. How can Sami help?
+        options:
+          - id: carry-a-light-thing-if-she-say
+            text: Carry a light thing if she says yes
+            correct: true
+            feedback: Yes. Ask first, then help.
+          - id: pull-the-heavy-bag-alone
+            text: Pull the heavy bag alone
+            feedback: It may be too heavy.
+          - id: take-the-bag-without-asking
+            text: Take the bag without asking
+            feedback: Ask Gran first.
+        unsure: What did Lina do first?
+        hint: Think of weight and asking.
+        retry:
+          prompt: Books are on the floor. How can Maya help?
+          options:
+            - id: put-them-on-a-low-shelf
+              text: Put them on a low shelf
+              correct: true
+              feedback: Yes. That is safe help.
+            - id: stack-them-by-the-door
+              text: Stack them by the door
+              feedback: Someone could trip there.
+            - id: climb-to-the-top-shelf
+              text: Climb to the top shelf
+              feedback: A low shelf is safer.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Choose one safe job with a grown-up.
+        criteria:
+          - I chose a safe job.
+          - I asked first.
+recall:
+  - id: is-g01.u2.l4.r1
+    q: Name a small help.
+    a: Folding a light towel.
+  - id: is-g01.u2.l4.r2
+    q: Who do you ask first?
+    a: A grown-up.
+paper:
+  title: On paper
+  text: Draw one small job.
+band: 1-2
+adult_note: Choose light, unbreakable things. Stay close.
