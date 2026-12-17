@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- CANARY
 - Four event pages from the records' own sides and dates: الحرب المجرية العثمانية سنة 1426م بين الدولة العثمانية ومملكة المجر; معركة موش سنة 1467م بين الدولة الآق قويونلو والدولة القره قويونلو; حصار الموصل سنة 1517م بين قوات سليم الأول وحامية الموصل; حصار غوا سنة 1517م بين عادلشاهيون والإمبراطورية البرتغالية. Record regions for geographic spread: anatolia-balkans, levant-iraq, south-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - Islam Museum School has its second Grade 12 course in the repository: Hadith 12 (32 lessons on finding, checking and reporting a report, chains and gradings, comparing wordings, and building a dossier). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released in the repository; no teacher or scholar has reviewed it. It goes live at the next school deploy.
 - Islam Museum School has Hadith 10 in the repository (32 lessons on how compilers chose reports, how scholars classify them, whose words they give, and one grading a later scholar questioned). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
