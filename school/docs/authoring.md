@@ -378,8 +378,12 @@ assets:
       checked_by: "AI (model name): opened the picture; three dates, nothing else"
 ```
 
-- The prompt is the exact one used, and **ends word for word** with: "No prophet, angel or real person. No
-  letters, numbers, writing, logo, flag, map or watermark."
+- The prompt is **the exact one sent**: never edit it to satisfy the checker. It may end in either of two ways
+  (line breaks count as spaces):
+  - as the school's picture frame does, with an "It must not contain:" list that names writing and either "any
+    person" (a picture without people) or "any real or recognisable person" (with people), and the last sentence
+    "It is a drawing, not a photograph.";
+  - or with: "No prophet, angel or real person. No letters, numbers, writing, logo, flag, map or watermark."
 - `checked_by` says who opened the finished picture and what was seen.
 - The checker also reads the words that describe the picture and stops on a prophet, angel or Companion, a
   portrait or likeness, a named holy place, or a clock, map, letters or numbers. It cannot see the picture.
