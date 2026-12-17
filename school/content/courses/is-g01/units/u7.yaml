@@ -2,8 +2,8 @@ id: is-g01.u7
 number: 7
 slug: unit-7
 title: Kind words
-question: What words make a home glad?
-intro: Kind words help a home. We choose them and try them.
+question: What makes words kind?
+intro: Kind words help at home. We try them.
 lessons:
   - is-g01.u7.l1
   - is-g01.u7.l2
@@ -12,17 +12,17 @@ lessons:
 likely_error: Kind words are only for big days.
 repair: Kind words fit every ordinary day.
 summary_points:
-  - We can speak kindly to people.
-  - Sorry and help mend a bump.
-  - Taking turns is a gentle way to share.
+  - Kind words can be gentle and honest.
+  - Sorry helps after an accident.
+  - We can ask and take turns.
 key_visual: is-g01-speech-bubble
 handout:
-  title: Kind words puppet
-  task: Make a puppet from a sock. Give it kind words.
-  needs: An old sock or paper bag.
+  title: My kind words
+  task: Show one kind thing to say.
+  needs: Cards, or just talking.
 investigation:
   id: is-g01.u7.inv
-  title: Kind words puppet
+  title: Kind words play
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw a face on a paper bag. Let the puppet say a kind word.
+          text: Choose a toy or a plain sock. Let it say one kind word.
         - type: figure
           asset: is-g01-speech-bubble
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Use it with a grown-up.
+          text: Play a greeting with a grown-up.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,114 +60,99 @@ checks:
       - id: is-g01.u7.ca.1
         goal: is-g01.u7.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which is a kind word?"
+        rationale: "Lesson 1 of this unit: Which words are kind?"
         type: choice
-        prompt: Which is a kind word?
+        prompt: Which words are kind?
         options:
-          - id: well-done
-            text: Well done
+          - id: thank-you-for-showing-me
+            text: Thank you for showing me
             correct: true
-            feedback: Yes.
-            picture: is-g01-heart-card
-          - id: go-away
-            text: Go away
-            feedback: Not kind.
-            picture: is-g01-closed-door
-          - id: bad
-            text: Bad
-            feedback: Not kind.
-            picture: is-g01-broken-cup
-        unsure: Think of praise.
-        hint: Which makes glad?
+            feedback: Yes. Kind and true.
+          - id: your-card-is-silly
+            text: Your card is silly
+            feedback: That can hurt.
+          - id: move-i-am-first
+            text: Move, I am first
+            feedback: That is not kind.
+        unsure: Think of Hana.
+        hint: Which shows respect?
       - id: is-g01.u7.ca.2
         goal: is-g01.u7.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Gentle means what?"
+        rationale: "Lesson 2 of this unit: What does gentle mean?"
         type: choice
-        prompt: Gentle means what?
+        prompt: What does gentle mean?
         options:
-          - id: soft-and-careful
-            text: Soft and careful
+          - id: with-care
+            text: With care
             correct: true
-            feedback: Yes.
-            picture: is-g01-pillow
-          - id: very-loud
-            text: Very loud
-            feedback: Loud is not gentle.
-            picture: is-g01-drum
-          - id: very-fast
-            text: Very fast
-            feedback: Fast is not gentle.
-            picture: is-g01-ball
-        unsure: How do we stroke a cat?
-        hint: Think of a feather.
+            feedback: Yes. Soft and careful.
+          - id: with-a-loud-bang
+            text: With a loud bang
+            feedback: A bang is not gentle.
+          - id: very-fast-and-rough
+            text: Very fast and rough
+            feedback: Rough is not gentle.
+        unsure: How did Noor move?
+        hint: Think of the cat.
       - id: is-g01.u7.ca.3
         goal: is-g01.u7.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The meaning asks us to speak what?"
+        rationale: "Lesson 3 of this unit: Allah says, in the verse: speak how?"
         show: q:2:83
         type: choice
-        prompt: The meaning asks us to speak what?
+        prompt: "Allah says, in the verse: speak how?"
         options:
-          - id: good-words
-            text: Good words
+          - id: kindly-to-people
+            text: Kindly to people
             correct: true
-            feedback: Yes.
-            picture: is-g01-speech-bubble
-          - id: no-words
-            text: No words
-            feedback: It asks for good words.
-            picture: is-g01-closed-door
-          - id: loud-words
-            text: Loud words
-            feedback: It asks for good words.
-            picture: is-g01-drum
+            feedback: Yes. Kindly.
+          - id: as-loudly-as-you-can
+            text: As loudly as you can
+            feedback: It says kindly.
+          - id: only-to-yourself
+            text: Only to yourself
+            feedback: It says to people.
         unsure: Listen again.
-        hint: Think of mouths.
+        hint: What does kindness sound like?
       - id: is-g01.u7.ca.4
         goal: is-g01.u7.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: You bump a friend's bag. What now?"
+        rationale: "Lesson 4 of this unit: You knock a friend's bag over."
         type: choice
-        prompt: You bump a friend's bag. What now?
+        prompt: You knock a friend's bag over.
         options:
-          - id: say-sorry
-            text: Say sorry
+          - id: say-sorry-and-help
+            text: Say sorry and help
             correct: true
-            feedback: Yes.
-            picture: is-g01-suitcase
-          - id: run
-            text: Run
+            feedback: Yes. Check, then help.
+          - id: say-they-left-it-there
+            text: Say they left it there
+            feedback: Honest words are kinder.
+          - id: run-away
+            text: Run away
             feedback: Stay and help.
-            picture: is-g01-closed-door
-          - id: blame-them
-            text: Blame them
-            feedback: Blame hurts.
-            picture: is-g01-broken-cup
-        unsure: What did Rami say?
-        hint: Mend it.
+        unsure: What did Rami do?
+        hint: Who can help?
       - id: is-g01.u7.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: It is an ordinary Tuesday. Can we be kind?"
+        rationale: "Lesson mixed of this unit: It is an ordinary day. Can we be kind?"
         type: choice
-        prompt: It is an ordinary Tuesday. Can we be kind?
+        prompt: It is an ordinary day. Can we be kind?
         options:
-          - id: yes-every-day
-            text: Yes, every day
+          - id: yes-any-day
+            text: Yes, any day
             correct: true
-            feedback: Yes. Any day.
-            picture: is-g01-heart-card
+            feedback: Yes. Every day.
           - id: only-at-a-party
             text: Only at a party
             feedback: Any day is good.
-            picture: is-g01-gift
-          - id: only-at-night
-            text: Only at night
-            feedback: Any time is good.
-            picture: is-g01-moon-night
+          - id: only-when-asked
+            text: Only when asked
+            feedback: We can start it ourselves.
         unsure: When is kindness?
-        hint: Do we need a party?
+        hint: Is a party needed?
   b:
     id: is-g01.u7.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: is-g01.u7.cb.1
         goal: is-g01.u7.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What is fair with one ball?"
+        rationale: "Lesson 1 of this unit: What is a fair way with one shared ball?"
         type: choice
-        prompt: What is fair with one ball?
+        prompt: What is a fair way with one shared ball?
         options:
-          - id: take-turns
-            text: Take turns
+          - id: ask-and-take-turns
+            text: Ask and take turns
             correct: true
-            feedback: Yes.
-            picture: is-g01-clock-face
-          - id: grab-it
-            text: Grab it
-            feedback: Grabbing hurts.
-            picture: is-g01-broken-cup
-          - id: hide-it
-            text: Hide it
+            feedback: Yes. Both get a go.
+          - id: one-keeps-it-all-day
+            text: One keeps it all day
+            feedback: Turns are fairer.
+          - id: hide-it-from-both
+            text: Hide it from both
             feedback: Then none play.
-            picture: is-g01-closed-door
         unsure: What did Lina do?
         hint: Two children, one ball.
       - id: is-g01.u7.cb.2
         goal: is-g01.u7.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Sorry is for when?"
+        rationale: "Lesson 2 of this unit: When can we say sorry?"
         type: choice
-        prompt: Sorry is for when?
+        prompt: When can we say sorry?
         options:
-          - id: we-did-a-harm
-            text: We did a harm
+          - id: after-we-accidentally-hurt-som
+            text: After we accidentally hurt someone
             correct: true
-            feedback: Yes.
-            picture: is-g01-speech-bubble
-          - id: it-rains
-            text: It rains
-            feedback: Rain is not our harm.
-            picture: is-g01-rain-cloud
-          - id: we-eat
-            text: We eat
-            feedback: Eating is fine.
-            picture: is-g01-bread
+            feedback: Yes. Or damage things.
+          - id: only-when-it-rains
+            text: Only when it rains
+            feedback: Rain is not our doing.
+          - id: only-after-a-meal
+            text: Only after a meal
+            feedback: Sorry helps after a bump.
         unsure: When did Rami say it?
-        hint: Think of a bump.
+        hint: Think of the tower.
       - id: is-g01.u7.cb.3
         goal: is-g01.u7.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The meaning asks goodness toward whom?"
+        rationale: "Lesson 3 of this unit: The verse says to speak kindly to whom?"
         show: q:2:83
         type: choice
-        prompt: The meaning asks goodness toward whom?
+        prompt: The verse says to speak kindly to whom?
         options:
-          - id: people
-            text: People
+          - id: to-people
+            text: To people
             correct: true
-            feedback: Yes. People.
-            picture: is-g01-two-cups
-          - id: only-stones
-            text: Only stones
-            feedback: It is about people.
-            picture: is-g01-stone
-          - id: only-toys
-            text: Only toys
-            feedback: It is about people.
-            picture: is-g01-ball
-        unsure: Who do we speak to?
-        hint: Who can hear words?
+            feedback: Yes. To people.
+          - id: only-to-toys
+            text: Only to toys
+            feedback: It says to people.
+          - id: only-to-ourselves
+            text: Only to ourselves
+            feedback: It says to people.
+        unsure: Listen to the line.
+        hint: Who can hear us?
       - id: is-g01.u7.cb.4
         goal: is-g01.u7.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: A baby sleeps. How do we walk?"
+        rationale: "Lesson 4 of this unit: A baby is asleep. How do we walk?"
         type: choice
-        prompt: A baby sleeps. How do we walk?
+        prompt: A baby is asleep. How do we walk?
         options:
-          - id: softly
-            text: Softly
+          - id: softly-and-slowly
+            text: Softly and slowly
             correct: true
-            feedback: Yes.
-            picture: is-g01-bed
-          - id: stomping
-            text: Stomping
-            feedback: Quiet is kind.
-            picture: is-g01-drum
-          - id: jumping
-            text: Jumping
-            feedback: Quiet is kind.
-            picture: is-g01-ball
-        unsure: Think of bedtime.
+            feedback: Yes. Quiet helps.
+          - id: stamping
+            text: Stamping
+            feedback: Stamping wakes.
+          - id: jumping-beside-the-cot
+            text: Jumping beside the cot
+            feedback: That wakes and may bump.
+        unsure: Think of the cat.
         hint: Loud or soft?
       - id: is-g01.u7.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: You both want the same book. What now?"
+        rationale: "Lesson mixed of this unit: Your friend says no to lending a toy."
         type: choice
-        prompt: You both want the same book. What now?
+        prompt: Your friend says no to lending a toy.
         options:
-          - id: take-turns
-            text: Take turns
+          - id: say-all-right
+            text: Say all right
             correct: true
-            feedback: Yes.
-            picture: is-g01-book
-          - id: pull-it
-            text: Pull it
-            feedback: Books could tear.
-            picture: is-g01-broken-cup
-          - id: hide-it
-            text: Hide it
-            feedback: Then none read.
-            picture: is-g01-closed-door
-        unsure: And then?
-        hint: Who goes first?
+            feedback: Yes. It is theirs.
+          - id: take-it-anyway
+            text: Take it anyway
+            feedback: It is theirs.
+          - id: say-you-will-never-play
+            text: Say you will never play
+            feedback: A no is allowed.
+        unsure: Is a no allowed?
+        hint: Whose toy is it?
 updated: 2026-12-16
 review:
   status: draft

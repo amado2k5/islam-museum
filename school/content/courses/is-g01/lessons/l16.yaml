@@ -3,10 +3,10 @@ unit: is-g01.u4
 number: 16
 slug: who-fasts
 title: Who fasts
-question: Who fasts?
+question: Who fasts in Ramadan?
 outcome:
   id: is-g01.u4.o4
-  can: say that children ask a grown-up about fasting
+  can: say children do not have to fast
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,59 +14,56 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: family
-    term: family
-    plain: the people who care for each other
+  - id: excused
+    term: excused
+    plain: allowed not to do it now
 sources:
-  - h:bukhari-8
+  - q:2:185
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A child and a grown-up talk about Ramadan.
+        text: A moon shines in the night sky.
       - type: figure
         asset: is-g01-moon-night
       - type: choice
         id: predict
         evidence: predict
-        prompt: Who helps you decide about fasting?
+        prompt: Who can tell you more about Ramadan?
         options:
           - id: a-grown-up-you-trust
             text: A grown-up you trust
             correct: true
             feedback: Yes. Ask them.
-            picture: is-g01-heart-card
-          - id: a-ball
-            text: A ball
-            feedback: A ball cannot answer.
-            picture: is-g01-ball
-          - id: a-spoon
-            text: A spoon
-            feedback: A spoon cannot answer.
-            picture: is-g01-spoon
-        unsure: Think of someone trusted.
-        hint: Who cares for you?
+          - id: the-moon-itself
+            text: The moon itself
+            feedback: The moon cannot talk.
+          - id: your-spoon
+            text: Your spoon
+            feedback: A spoon cannot talk.
+        unsure: Think of someone kind.
+        hint: Who can answer questions?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Fasting is for people who are able. Families do different things. A child asks a grown-up. That is a wise question. Grown-ups help children understand. Your family chooses what is right.
+        text: Some grown-ups fast in Ramadan. Sick people may be excused. Some travellers may be excused too. Children your age do not have to fast. Everyone can still be part of Ramadan. You can help set a sunset table.
       - type: gloss
-        term: family
+        term: excused
       - type: source
-        ref: h:bukhari-8
-        teach: A report names fasting as a main thing. Families help children.
+        ref: q:2:185
+        teach: A verse says sick people may fast later.
       - type: example
-        title: Watch how Rami asks
-        setup: Rami wonders about fasting.
+        title: Join in a safe way
+        setup: Rami helps at sunset.
         moves:
           - label: Ask
-            text: He asks a grown-up he trusts.
-          - label: Listen
-            text: He listens to the answer.
+            text: He asks what job is safe.
+          - label: Help
+            text: He puts out light napkins.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Rami wonders. What should he do?
+        prompt: Which can Rami help set out?
         options:
-          - id: ask-a-grown-up
-            text: Ask a grown-up
+          - id: dates
+            text: Dates
             correct: true
-            feedback: Yes. Ask a trusted grown-up.
-            picture: is-g01-speech-bubble
-          - id: skip-all-food
-            text: Skip all food
-            feedback: A child asks first.
-            picture: is-g01-empty-plate
-          - id: guess
-            text: Guess
-            feedback: It is better to ask.
-            picture: is-g01-closed-door
-        unsure: Ask or guess?
-        hint: Who knows him?
+            feedback: Yes. A light, safe job.
+            picture: is-g01-dates
+          - id: a-hot-soup-pot
+            text: A hot soup pot
+            feedback: Hot things are for grown-ups.
+            picture: is-g01-soup
+          - id: a-big-rock
+            text: A big rock
+            feedback: A rock is not on the table.
+            picture: is-g01-stone
+        unsure: Think of the sunset table.
+        hint: Which is light and safe?
       - type: choice
         id: own
         evidence: independent
-        prompt: Families do what?
+        prompt: Gran is ill in Ramadan. Must she fast now?
         options:
-          - id: different-things
-            text: Different things
+          - id: no-she-may-be-excused
+            text: No, she may be excused
             correct: true
-            feedback: Yes. They differ.
-            picture: is-g01-two-cups
-          - id: the-same-thing-always
-            text: The same thing always
-            feedback: Families differ.
-            picture: is-g01-pillow
-          - id: nothing
-            text: Nothing
-            feedback: Families help.
-            picture: is-g01-closed-door
-        unsure: Are all homes alike?
-        hint: Think of friends.
+            feedback: Yes. The verse makes it easy.
+          - id: yes-always-even-when-ill
+            text: Yes, always, even when ill
+            feedback: Sick people may be excused.
+          - id: only-children-may-skip
+            text: Only children may skip
+            feedback: Ill people may be excused too.
+        unsure: Is Gran well?
+        hint: Think of what the verse says.
         retry:
-          prompt: Maya is unsure about Ramadan. What helps?
+          prompt: Do children your age have to fast?
           options:
-            - id: asking-her-grown-up
-              text: Asking her grown-up
+            - id: no-they-do-not
+              text: No, they do not
               correct: true
-              feedback: Yes. That helps.
-              picture: is-g01-speech-bubble
-            - id: hiding
-              text: Hiding
-              feedback: Asking is better.
-              picture: is-g01-closed-door
-            - id: hopping
-              text: Hopping
-              feedback: Hopping does not answer.
-              picture: is-g01-ball
+              feedback: Yes. Eat and drink when needed.
+            - id: yes-all-day
+              text: Yes, all day
+              feedback: Children do not have to.
+            - id: yes-only-at-night
+              text: Yes, only at night
+              feedback: Children do not have to.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Ask a grown-up one question about Ramadan.
+        prompt: Name one safe way to join in.
         criteria:
-          - I know to ask a grown-up.
-          - I asked or thought of a question.
+          - I named a safe way.
+          - I know I may eat.
 recall:
   - id: is-g01.u4.l4.r1
-    q: Who do you ask?
-    a: A grown-up you trust.
+    q: Who may be excused?
+    a: Sick people, for example.
   - id: is-g01.u4.l4.r2
-    q: Do all families do the same?
-    a: No. They differ.
+    q: Do children your age have to fast?
+    a: No.
 paper:
   title: On paper
-  text: Draw yourself asking a question.
+  text: Draw a lantern or a sunset.
 band: 1-2
-adult_note: Say that your family decides what is right for your child.
+adult_note: No fasting task here. Food and water stay free.

@@ -3,7 +3,7 @@ number: 1
 slug: unit-1
 title: Thank you for food
 question: What can we thank Allah for?
-intro: Food and water are gifts. In this unit we notice them. We learn to say thank you.
+intro: Muslims thank Allah for good things. We notice some of them.
 lessons:
   - is-g01.u1.l1
   - is-g01.u1.l2
@@ -12,17 +12,17 @@ lessons:
 likely_error: Thank you is only for big presents.
 repair: We can thank for small things too. A cup of water is one.
 summary_points:
-  - Food is a gift we can thank Allah for.
-  - Water helps us drink, wash and grow plants.
-  - A thank-you can be words or a kind act.
+  - Muslims believe Allah gives us good things.
+  - We can think, say or show our thanks.
+  - We can thank Allah and thank helpers too.
 key_visual: is-g01-table-food
 handout:
   title: My thank-you strip
-  task: Draw three things you can thank Allah for. Say each one aloud.
-  needs: Paper and crayons.
+  task: Show three things you can thank Allah for.
+  needs: Paper and crayons, or just pointing.
 investigation:
   id: is-g01.u1.inv
-  title: A thank-you walk
+  title: A thank-you look
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Walk with a grown-up at home. Point to three things you are glad to have.
+          text: Look around you with a grown-up. Point to two things you are glad about.
         - type: figure
           asset: is-g01-table-food
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw them in a row on paper.
+          text: Say why, or draw one of them.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,114 +60,102 @@ checks:
       - id: is-g01.u1.ca.1
         goal: is-g01.u1.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What can we thank Allah for?"
+        rationale: "Lesson 1 of this unit: Which of these is a gift of food?"
         type: choice
-        prompt: What can we thank Allah for?
+        prompt: Which of these is a gift of food?
         options:
-          - id: food-and-water
-            text: Food and water
+          - id: dates
+            text: Dates
             correct: true
-            feedback: Yes. Both are good gifts.
-            picture: is-g01-table-food
-          - id: only-new-toys
-            text: Only new toys
-            feedback: We thank for more than toys.
-            picture: is-g01-ball
-          - id: nothing
-            text: Nothing
-            feedback: There is much to be glad for.
-            picture: is-g01-empty-plate
-        unsure: What is on the table?
-        hint: Think of dinner.
+            feedback: Yes. Dates are a fruit we eat.
+            picture: is-g01-dates
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp gives light.
+            picture: is-g01-lamp
+          - id: socks
+            text: Socks
+            feedback: Socks are for wearing.
+            picture: is-g01-socks
+        unsure: Think of sweet fruit.
+        hint: Which one can you eat?
       - id: is-g01.u1.ca.2
         goal: is-g01.u1.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: What does water do?"
+        rationale: "Lesson 2 of this unit: How does water help a plant?"
         type: choice
-        prompt: What does water do?
+        prompt: How does water help a plant?
         options:
-          - id: helps-plants-grow
-            text: Helps plants grow
+          - id: it-helps-the-plant-grow
+            text: It helps the plant grow
             correct: true
-            feedback: Yes. Plants drink water.
-            picture: is-g01-plant
-          - id: makes-books-dry
-            text: Makes books dry
-            feedback: Water makes books wet.
-            picture: is-g01-book
-          - id: makes-noise
-            text: Makes noise
-            feedback: Water is for drink and wash.
-            picture: is-g01-drum
+            feedback: Yes. Plants take in water.
+          - id: it-makes-the-plant-sleep
+            text: It makes the plant sleep
+            feedback: Water does not put plants to sleep.
+          - id: it-turns-the-plant-to-stone
+            text: It turns the plant to stone
+            feedback: Water helps plants live.
         unsure: What did Sami pour?
-        hint: Think of a garden.
+        hint: Think of dry soil.
       - id: is-g01.u1.ca.3
         goal: is-g01.u1.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The verse asks us to give what?"
-        show: q:2:172
+        rationale: "Lesson 3 of this unit: The verse says night is for what?"
+        show: q:10:67
         type: choice
-        prompt: The verse asks us to give what?
+        prompt: The verse says night is for what?
         options:
-          - id: thanks
-            text: Thanks
+          - id: rest
+            text: Rest
             correct: true
-            feedback: Yes. The verse asks for thanks.
-            picture: is-g01-heart-card
-          - id: toys
-            text: Toys
-            feedback: The verse is about food and thanks.
-            picture: is-g01-ball
-          - id: shoes
-            text: Shoes
-            feedback: The verse is about thanks.
-            picture: is-g01-shoes
-        unsure: What did the story say?
-        hint: Listen to the meaning again.
+            feedback: Yes. Night is given for rest.
+          - id: cooking
+            text: Cooking
+            feedback: The verse speaks of rest.
+          - id: running
+            text: Running
+            feedback: The verse speaks of rest.
+        unsure: Hear the line again.
+        hint: Think of bedtime.
       - id: is-g01.u1.ca.4
         goal: is-g01.u1.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Gran gives Noor a pear. What can Noor do?"
+        rationale: "Lesson 4 of this unit: Gran gives Noor a pear. What fits?"
         type: choice
-        prompt: Gran gives Noor a pear. What can Noor do?
+        prompt: Gran gives Noor a pear. What fits?
         options:
-          - id: say-thank-you
-            text: Say thank you
+          - id: thank-allah-and-gran
+            text: Thank Allah and Gran
             correct: true
-            feedback: Yes. A glad word fits.
-            picture: is-g01-apple
-          - id: hide-from-gran
-            text: Hide from Gran
-            feedback: A thank-you is better.
-            picture: is-g01-closed-door
-          - id: throw-the-pear
-            text: Throw the pear
-            feedback: A pear is a gift.
-            picture: is-g01-spill
-        unsure: What do we say for gifts?
-        hint: It is a gift.
+            feedback: Yes. Both can be thanked.
+          - id: keep-it-and-say-nothing-to-gra
+            text: Keep it and say nothing to Gran
+            feedback: Gran would like to be thanked.
+          - id: thank-only-the-pear
+            text: Thank only the pear
+            feedback: A pear cannot hear thanks.
+        unsure: What did Lina do?
+        hint: Who gave it?
       - id: is-g01.u1.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: It is a small cup of water. What can we do?"
+        rationale: "Lesson mixed of this unit: It is just a small cup of water. Then what?"
         type: choice
-        prompt: It is a small cup of water. What can we do?
+        prompt: It is just a small cup of water. Then what?
         options:
-          - id: still-say-thank-you
-            text: Still say thank you
+          - id: it-is-still-worth-thanks
+            text: It is still worth thanks
             correct: true
             feedback: Yes. Small gifts count too.
-            picture: is-g01-water-glass
-          - id: wait-for-a-big-gift
-            text: Wait for a big gift
-            feedback: Small gifts count too.
-            picture: is-g01-gift
-          - id: say-nothing
-            text: Say nothing
-            feedback: We can be glad for it.
-            picture: is-g01-closed-door
+          - id: only-big-gifts-get-thanks
+            text: Only big gifts get thanks
+            feedback: Small ones count too.
+          - id: thank-only-on-party-days
+            text: Thank only on party days
+            feedback: Any day is good.
         unsure: Think of a thirsty day.
-        hint: Is it too small to be glad?
+        hint: Small things can be good things.
   b:
     id: is-g01.u1.cb
     title: Check B
@@ -175,114 +163,99 @@ checks:
       - id: is-g01.u1.cb.1
         goal: is-g01.u1.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: Which is a gift of food?"
+        rationale: "Lesson 1 of this unit: What can we thank Allah for at lunch?"
         type: choice
-        prompt: Which is a gift of food?
+        prompt: What can we thank Allah for at lunch?
         options:
-          - id: dates
-            text: Dates
+          - id: good-food-and-water
+            text: Good food and water
             correct: true
-            feedback: Yes. Dates are good food.
-            picture: is-g01-dates
-          - id: a-brush
-            text: A brush
-            feedback: A brush is not food.
-            picture: is-g01-socks
-          - id: a-lamp
-            text: A lamp
-            feedback: A lamp is not food.
-            picture: is-g01-lamp
-        unsure: Think of sweet fruit.
-        hint: Which one can you eat?
+            feedback: Yes. Both are good gifts.
+          - id: only-new-toys
+            text: Only new toys
+            feedback: Food and water count too.
+          - id: only-parties
+            text: Only parties
+            feedback: Ordinary lunches count too.
+        unsure: What did Lina see?
+        hint: Think of the table.
       - id: is-g01.u1.cb.2
         goal: is-g01.u1.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Why do we wash with water?"
+        rationale: "Lesson 2 of this unit: Why do people wash muddy hands?"
         type: choice
-        prompt: Why do we wash with water?
+        prompt: Why do people wash muddy hands?
         options:
-          - id: to-get-clean
-            text: To get clean
+          - id: to-get-them-clean
+            text: To get them clean
             correct: true
-            feedback: Yes. Water cleans hands.
-            picture: is-g01-tap
-          - id: to-get-muddy
-            text: To get muddy
-            feedback: Water helps wash mud off.
-            picture: is-g01-sand
-          - id: to-make-noise
-            text: To make noise
-            feedback: We wash to be clean.
-            picture: is-g01-drum
-        unsure: What did Hana use?
+            feedback: Yes. Water and soap help.
+          - id: to-make-them-muddy
+            text: To make them muddy
+            feedback: Washing takes mud off.
+          - id: to-make-them-sleepy
+            text: To make them sleepy
+            feedback: Washing is for cleaning.
+        unsure: What does soap do?
         hint: Look at muddy hands.
       - id: is-g01.u1.cb.3
         goal: is-g01.u1.o3
         kind: source
-        rationale: "Lesson 3 of this unit: What does Allah give, the meaning says?"
-        show: q:2:172
+        rationale: "Lesson 3 of this unit: The verse says day is for what?"
+        show: q:10:67
         type: choice
-        prompt: What does Allah give, the meaning says?
+        prompt: The verse says day is for what?
         options:
-          - id: good-food
-            text: Good food
+          - id: seeing
+            text: Seeing
             correct: true
-            feedback: Yes. He gives good food.
-            picture: is-g01-table-food
-          - id: old-shoes
-            text: Old shoes
-            feedback: The meaning is about food.
-            picture: is-g01-shoes
-          - id: loud-drums
-            text: Loud drums
-            feedback: The meaning is about food.
-            picture: is-g01-drum
-        unsure: Listen to the line again.
-        hint: Think of lunch.
+            feedback: Yes. Day gives us sight.
+          - id: sleeping-at-night
+            text: Sleeping at night
+            feedback: Night is named for rest.
+          - id: cooking-soup
+            text: Cooking soup
+            feedback: The verse speaks of seeing.
+        unsure: Hear the line again.
+        hint: What do our eyes do?
       - id: is-g01.u1.cb.4
         goal: is-g01.u1.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: A neighbour gives Rami bread. What can he do?"
+        rationale: "Lesson 4 of this unit: A neighbour brings bread. Your grown-up says yes."
         type: choice
-        prompt: A neighbour gives Rami bread. What can he do?
+        prompt: A neighbour brings bread. Your grown-up says yes.
         options:
-          - id: say-thank-you
-            text: Say thank you
+          - id: thank-the-neighbour-kindly
+            text: Thank the neighbour kindly
             correct: true
-            feedback: Yes. That is kind.
-            picture: is-g01-bread
-          - id: grab-and-run
-            text: Grab and run
-            feedback: A thank-you is better.
-            picture: is-g01-closed-door
-          - id: step-on-it
-            text: Step on it
-            feedback: Food is cared for.
-            picture: is-g01-spill
-        unsure: What would Lina say?
-        hint: A neighbour was kind.
+            feedback: Yes. Kind words or signs.
+          - id: take-it-and-walk-off
+            text: Take it and walk off
+            feedback: The neighbour would like thanks.
+          - id: say-it-is-the-wrong-bread
+            text: Say it is the wrong bread
+            feedback: Thank first, then ask kindly.
+        unsure: What did Rami do?
+        hint: Someone did a kind thing.
       - id: is-g01.u1.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Sunshine on a plant. What can we do?"
+        rationale: "Lesson mixed of this unit: A plant is growing in the sun. What could we do?"
         type: choice
-        prompt: Sunshine on a plant. What can we do?
+        prompt: A plant is growing in the sun. What could we do?
         options:
-          - id: be-thankful
-            text: Be thankful
+          - id: thank-allah-for-sun-and-water
+            text: Thank Allah for sun and water
             correct: true
-            feedback: Yes. Small gifts count too.
-            picture: is-g01-sun
-          - id: ignore-it
-            text: Ignore it
-            feedback: It is a gift too.
-            picture: is-g01-closed-door
-          - id: block-it
-            text: Block it
-            feedback: Plants need light.
-            picture: is-g01-pillow
-        unsure: Think of the morning.
-        hint: Is light a gift?
+            feedback: Yes. Both help it grow.
+          - id: thank-only-the-pot
+            text: Thank only the pot
+            feedback: The pot just holds the soil.
+          - id: say-plants-need-nothing
+            text: Say plants need nothing
+            feedback: Plants need sun and water.
+        unsure: Think of the sky.
+        hint: What helps a plant grow?
 updated: 2026-12-16
 review:
   status: draft

@@ -3,10 +3,10 @@ unit: is-g01.u5
 number: 19
 slug: count-to-five
 title: Count to five
-question: Can I count to five?
+question: Can I hear all five?
 outcome:
   id: is-g01.u5.o3
-  can: order the five pillar pictures with help
+  can: name the five pillars with help
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,9 +16,10 @@ review:
 terms:
   - id: order
     term: order
-    plain: putting things first, next and last
+    plain: which comes first, next and last
 sources:
   - h:bukhari-8
+  - h:muslim-16
 steps:
   - id: home
     title: Home
@@ -31,42 +32,43 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: How many cards are there?
+        prompt: How many cards can you count?
         options:
           - id: five
             text: Five
             correct: true
-            feedback: Yes. Five cards.
-            picture: is-g01-five-dots
+            feedback: Yes. One for each pillar.
           - id: four
             text: Four
-            feedback: Count again.
-            picture: is-g01-dates
+            feedback: Count again, one by one.
           - id: three
             text: Three
-            feedback: Count again.
-            picture: is-g01-apple
-        unsure: Use your fingers.
+            feedback: Count again, one by one.
+        unsure: Start at one end.
         hint: Point at each card.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: First is saying what we believe. Next is prayer. Then giving. Then fasting. Last is Hajj. Count with your fingers. One, two, three, four, five. Look at the picture again with your grown-up.
+        text: Our cards show five pillars. First is the shahada. Next is salah. Then zakat. In our row, fasting comes next. Then Hajj. Another report lists Hajj before fasting. Both are among the five.
       - type: gloss
         term: order
       - type: source
         ref: h:bukhari-8
-        teach: A report lists five main things in Islam.
+        teach: Reports list these five, in two orders.
       - type: example
-        title: Watch how we order
-        setup: Five cards lie mixed up.
+        title: Try it together
+        setup: Five cards are mixed up.
         moves:
           - label: Find
-            text: Find the word card.
+            text: Pick the shahada card first.
           - label: Line
-            text: Place the others after it.
+            text: Add the other four with help.
+      - type: more
+        title: For the grown-up
+        text: Another report lists Hajj before fasting.
+        source: h:muslim-16
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +76,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which is first?
+        prompt: Which card reminds us of zakat?
         options:
-          - id: saying-belief
-            text: Saying belief
+          - id: a-coin-jar
+            text: A coin jar
             correct: true
-            feedback: Yes. It is first.
-            picture: is-g01-speech-bubble
-          - id: hajj
-            text: Hajj
-            feedback: Hajj is last.
-            picture: is-g01-suitcase
-          - id: fasting
-            text: Fasting
-            feedback: Fasting is fourth.
-            picture: is-g01-sunset-dates
-        unsure: What did we hear first?
-        hint: Think of the start.
+            feedback: Yes. The jar reminds us.
+            picture: is-g01-coin-jar
+          - id: a-ball
+            text: A ball
+            feedback: A ball is a toy.
+            picture: is-g01-ball
+          - id: a-bed
+            text: A bed
+            feedback: A bed is for sleep.
+            picture: is-g01-bed
+        unsure: Think of special giving.
+        hint: Which holds coins?
       - type: choice
         id: own
         evidence: independent
-        prompt: Which is last?
+        prompt: In our row, what comes first?
         options:
+          - id: the-shahada
+            text: The shahada
+            correct: true
+            feedback: Yes. Testimony comes first.
           - id: hajj
             text: Hajj
-            correct: true
-            feedback: Yes. The journey is last.
-            picture: is-g01-suitcase
-          - id: prayer
-            text: Prayer
-            feedback: Prayer is second.
-            picture: is-g01-prayer-mat
-          - id: giving
-            text: Giving
-            feedback: Giving is third.
-            picture: is-g01-coin-jar
-        unsure: Which ends the list?
-        hint: Think of the bag.
+            feedback: Hajj is near the end.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is third.
+        unsure: What did we say first?
+        hint: It is about belief.
         retry:
-          prompt: What comes after prayer?
+          prompt: Which is one of the five pillars?
           options:
-            - id: giving
-              text: Giving
+            - id: salah-the-prayer
+              text: Salah, the prayer
               correct: true
-              feedback: Yes. Giving is next.
-              picture: is-g01-coin-jar
-            - id: hajj
-              text: Hajj
-              feedback: Hajj comes last.
-              picture: is-g01-suitcase
-            - id: saying-belief
-              text: Saying belief
-              feedback: That is first.
-              picture: is-g01-speech-bubble
+              feedback: Yes. Salah is one.
+            - id: packing-a-bag
+              text: Packing a bag
+              feedback: Packing only gets ready.
+            - id: eating-a-date
+              text: Eating a date
+              feedback: A date is just food.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Point at five cards in order.
+        prompt: Say or point to the five cards.
         criteria:
           - I counted five.
-          - I named the last one.
+          - I named one pillar.
 recall:
   - id: is-g01.u5.l3.r1
-    q: What is first?
-    a: Saying what Muslims believe.
+    q: How many pillars?
+    a: Five.
   - id: is-g01.u5.l3.r2
-    q: What is last?
-    a: Hajj.
+    q: What comes first?
+    a: The shahada.
 paper:
   title: On paper
-  text: Number five boxes, one to five.
+  text: Draw five small boxes.
 band: 1-2
-adult_note: Help your child keep the cards flat.
+adult_note: Reports list fasting and Hajj in both orders.

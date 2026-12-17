@@ -1,24 +1,24 @@
 id: is-g01.exhibition
 title: My thank-you museum
 minutes: 20
-intro: Make three small things to show. One for thanks. One for help. One for a gift. Tell a grown-up about each.
+intro: Three little stations, over one or more short sittings. One for thanks. One for help. One for a giving story. Point, say or sign one sentence at each.
 steps:
-  - title: Choose three cards.
-    text: Pick a thanks card with a grown-up. Then pick a place card. Then pick a story card.
-  - title: Draw one picture each.
-    text: Draw the thing. Say what it shows.
-  - title: Tell your giving story.
-    text: Tell how Lina gave water. Then tell your own made-up gift.
+  - title: Thanks station.
+    text: Choose one thing to thank Allah for.
+  - title: Help station.
+    text: Choose one safe help. Act it or point.
+  - title: Story station.
+    text: Tell how Lina shared water, with objects.
 cards:
   sources:
     - id: src-good-food
       label: Good food
       ref: q:2:172
-      prompt: What can we give for good food?
+      prompt: Who do we thank for good food?
     - id: src-thanks
       label: Thank Him
       ref: q:16:114
-      prompt: Who do we thank for gifts?
+      prompt: Name one good food to thank for.
     - id: src-parents
       label: Parents
       ref: q:31:14
@@ -26,7 +26,7 @@ cards:
     - id: src-five
       label: Five things
       ref: h:bukhari-8
-      prompt: Can you name one of the five?
+      prompt: Name or point to one of the five.
   places:
     - id: place-table
       label: A table
@@ -46,44 +46,44 @@ cards:
       prompt: A friend is hot and has no water.
     - id: case-spill
       label: A spilled cup
-      prompt: Water is on the table.
+      prompt: Cool water is on the table.
     - id: case-toy
-      label: One toy
-      prompt: Two children want one toy.
+      label: One ball
+      prompt: Two children want one shared ball.
     - id: case-help
       label: A heavy bag
-      prompt: Someone carries a heavy bag.
+      prompt: Someone has a heavy bag and wants help.
 example:
   theme: Thank you
   source: Qur'an 16:114 asks us to thank Allah.
   place: A table where food is shared.
-  case: A friend with no water.
-  link: A thank you and a shared cup both show care.
+  case: A thirsty friend.
+  link: We thank Allah. We help our friend drink.
 models:
   - level: clear
-    label: I thank Allah for water. My friend is thirsty. I share my cup.
-    comment: It says what to thank and what to do.
+    label: I thank Allah for water. My friend is thirsty.
+    comment: It names a gift and a need.
   - level: strong
-    label: I thank Allah for water. I share a cup with a thirsty friend. A small gift still counts.
-    comment: It adds why a small gift matters.
+    label: I thank Allah for water. I ask for a clean cup. My friend can drink too.
+    comment: It shows how the help makes a difference.
 rubric:
   - criterion: Thanks
-    look: I named nothing.
-    clear: I named one gift.
-    strong: I named a gift and who to thank.
+    look: We can think of a gift together.
+    clear: I named or pointed to a gift.
+    strong: I said who I thank for it.
   - criterion: Kind act
-    look: I gave no act.
-    clear: I named one kind act.
-    strong: I said how it helps.
+    look: We can try one with help.
+    clear: I showed one kind act.
+    strong: I said how it helps someone.
   - criterion: Telling
-    look: I did not tell.
-    clear: I told it.
-    strong: I told it in order.
-  - criterion: Care
-    look: I rushed.
-    clear: I took care.
-    strong: I fixed one thing I said.
-paper: Fold a paper in three. Draw thanks, a place and a gift. Say each one.
+    look: We can tell it together.
+    clear: I told one part.
+    strong: I told it first, next, last.
+  - criterion: Trying
+    look: We can try another day.
+    clear: I had a go.
+    strong: I tried again in my way.
+paper: Draw, point or act out. Show thanks, help and the story. Writing is not needed.
 updated: 2026-12-16
 review:
   status: draft

@@ -6,7 +6,7 @@ title: Tell it
 question: Can I tell it myself?
 outcome:
   id: is-g01.u8.o4
-  can: retell the story from three pictures
+  can: retell the story in three parts
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: story
     term: story
-    plain: a tale with a start and an end
+    plain: a tale with parts in order
 sources:
   - q:2:83
 steps:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Three pictures are on the floor.
+        text: Three story cards wait to be told.
       - type: figure
         asset: is-g01-story-three
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which picture comes first?
+        prompt: What does the heart card show?
         options:
-          - id: lina-has-water
-            text: Lina has water
+          - id: sami-is-glad
+            text: Sami is glad
             correct: true
-            feedback: Yes.
-            picture: is-g01-water-bottle
-          - id: sami-drinks
-            text: Sami drinks
-            feedback: That comes later.
-            picture: is-g01-water-glass
-          - id: night-time
-            text: Night time
-            feedback: Not in this story.
-            picture: is-g01-moon-night
-        unsure: Who has water?
-        hint: How does it start?
+            feedback: Yes. The heart means glad.
+          - id: sami-is-asleep
+            text: Sami is asleep
+            feedback: The heart means glad.
+          - id: lina-has-a-bus
+            text: Lina has a bus
+            feedback: The heart means glad.
+        unsure: How did Sami feel?
+        hint: A heart shows good feeling.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: First Lina has water. Next she gives a cup. Last Sami drinks and is glad. Now you can tell it. Say each picture out loud. Your story is good. Look at the picture again with your grown-up.
+        text: Here is the made-up story. First, Lina has water. Next, she fills two cups. Sami takes one and drinks. Last, Sami is glad. The heart shows he is glad. Now you tell it.
       - type: gloss
         term: story
       - type: source
         ref: q:2:83
-        teach: Good acts can be told so others learn them.
+        teach: "A verse says: speak kindly to people."
       - type: example
-        title: Watch how to tell
-        setup: Three pictures lie in a row.
+        title: Try telling it
+        setup: Three cards lie in a row.
         moves:
           - label: Point
-            text: Point at picture one.
-          - label: Speak
-            text: Say one sentence.
+            text: Point to the first card.
+          - label: Say
+            text: Lina has water.
   - id: try
     title: Try
     minutes: 2
@@ -74,69 +71,63 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What is in the middle?
+        prompt: Which holds Lina's water at the start?
         options:
-          - id: lina-gives-a-cup
-            text: Lina gives a cup
+          - id: a-bottle
+            text: A bottle
             correct: true
-            feedback: Yes.
-            picture: is-g01-two-cups
-          - id: sami-sleeps
-            text: Sami sleeps
-            feedback: He drinks.
-            picture: is-g01-bed
-          - id: lina-hides
-            text: Lina hides
-            feedback: She shares.
-            picture: is-g01-closed-door
-        unsure: What did she do?
-        hint: Between water and drinking.
+            feedback: Yes. A full bottle.
+            picture: is-g01-water-bottle
+          - id: a-drum
+            text: A drum
+            feedback: A drum holds no water.
+            picture: is-g01-drum
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe holds no water.
+            picture: is-g01-shoes
+        unsure: Think of the first card.
+        hint: Which holds water?
       - type: choice
         id: own
         evidence: independent
-        prompt: What is last?
+        prompt: What happens in the middle?
         options:
-          - id: sami-is-glad
-            text: Sami is glad
+          - id: lina-fills-cups-and-gives-one
+            text: Lina fills cups and gives one
             correct: true
-            feedback: Yes.
-            picture: is-g01-water-glass
-          - id: lina-has-water
-            text: Lina has water
-            feedback: That is first.
-            picture: is-g01-water-bottle
-          - id: a-bus-comes
-            text: A bus comes
-            feedback: No bus here.
-            picture: is-g01-bus
-        unsure: How did it finish?
-        hint: The end of the story.
+            feedback: Yes. That is next.
+          - id: sami-goes-to-sleep
+            text: Sami goes to sleep
+            feedback: He drinks.
+          - id: lina-hides-the-bottle
+            text: Lina hides the bottle
+            feedback: She shares.
+        unsure: Think of the two cups.
+        hint: What came after the bottle?
         retry:
-          prompt: Hana tells it backwards. What helps?
+          prompt: Hana starts with Sami being glad. What helps?
           options:
             - id: start-with-lina-s-water
               text: Start with Lina's water
               correct: true
-              feedback: Yes.
-              picture: is-g01-water-bottle
-            - id: start-at-the-end
-              text: Start at the end
-              feedback: Stories start first.
-              picture: is-g01-water-glass
-            - id: leave-parts-out
-              text: Leave parts out
-              feedback: Tell all three.
-              picture: is-g01-closed-door
+              feedback: Yes. Then the rest follows.
+            - id: stop-telling-it
+              text: Stop telling it
+              feedback: She can try again.
+            - id: skip-to-the-end-again
+              text: Skip to the end again
+              feedback: Tell the start first.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell the whole story to a grown-up.
+        prompt: Tell the story in your own way.
         criteria:
           - I told the story.
-          - I used all three pictures.
+          - I used three parts.
 recall:
   - id: is-g01.u8.l4.r1
     q: What is first?
@@ -146,6 +137,6 @@ recall:
     a: Sami is glad.
 paper:
   title: On paper
-  text: Draw your own story strip.
+  text: Make your own three cards.
 band: 1-2
-adult_note: Let your child tell it their way.
+adult_note: Speech, signs or pointing are all fine.

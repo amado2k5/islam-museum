@@ -3,10 +3,10 @@ unit: is-g01.u5
 number: 18
 slug: the-place
 title: The place
-question: Where is the journey to?
+question: Where is Hajj?
 outcome:
   id: is-g01.u5.o2
-  can: say the journey is to Makkah
+  can: say Hajj is in Makkah
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,57 +16,64 @@ review:
 terms:
   - id: makkah
     term: Makkah
-    plain: the city Muslims travel to for Hajj
+    plain: the city where Muslims go for Hajj
+  - id: kaaba
+    term: Kaaba
+    plain: the house Muslims face when they pray
 sources:
   - h:bukhari-8
+  - w:museum-records
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A card shows a place with hills.
+        text: A drawing shows the Kaaba between hills.
       - type: figure
         asset: is-g01-card-makkah
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which city is it?
+        prompt: This drawing shows Makkah. What is in it?
         options:
-          - id: makkah
-            text: Makkah
+          - id: hills-and-the-kaaba
+            text: Hills and the Kaaba
             correct: true
-            feedback: Yes. It is Makkah.
-            picture: is-g01-card-makkah
-          - id: a-farm
-            text: A farm
-            feedback: The card says Makkah.
-            picture: is-g01-plant
-          - id: a-school
-            text: A school
-            feedback: The card says Makkah.
-            picture: is-g01-book
-        unsure: Where do Muslims travel?
-        hint: Read the card with a grown-up.
+            feedback: Yes. The Kaaba is in Makkah.
+          - id: a-boat-and-a-whale
+            text: A boat and a whale
+            feedback: Look for hills.
+          - id: a-bus-stop
+            text: A bus stop
+            feedback: Look for hills.
+        unsure: Point to the middle.
+        hint: Look at the tall shapes.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: The journey goes to Makkah. Makkah is a city among hills. The card is a drawing. It is not a real map. Point at the hills. Say the word Makkah with me.
+        text: Hajj is in Makkah. The Kaaba is in Makkah. It is a house of worship. Muslims face it when they pray. This picture is a drawing. It is not a map. Say Makkah and Kaaba with me.
       - type: gloss
         term: makkah
+      - type: gloss
+        term: kaaba
       - type: source
         ref: h:bukhari-8
-        teach: A report names Hajj, the journey to Makkah.
+        teach: The report names Hajj, the special journey.
       - type: example
-        title: Watch how we point
-        setup: A card shows hills and a city.
+        title: Look together
+        setup: A grown-up points at the drawing.
         moves:
           - label: Point
-            text: Touch the hills.
+            text: Touch the hills gently.
           - label: Say
-            text: This card says Makkah.
+            text: The Kaaba is in Makkah.
+      - type: more
+        title: For the grown-up
+        text: The museum records describe Makkah and Hajj.
+        source: w:museum-records
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +81,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What is near the city on the card?
+        prompt: Which one is a hill town with the Kaaba?
         options:
-          - id: hills
-            text: Hills
+          - id: makkah-drawing
+            text: Makkah drawing
             correct: true
-            feedback: Yes. There are hills.
+            feedback: Yes. That shows Makkah.
             picture: is-g01-card-makkah
-          - id: a-boat
-            text: A boat
-            feedback: There is no boat.
-            picture: is-g01-tap
-          - id: a-bus-stop
-            text: A bus stop
-            feedback: The card shows hills.
-            picture: is-g01-bus
-        unsure: What rises up?
-        hint: Look around the town.
+          - id: a-bed
+            text: A bed
+            feedback: A bed is for sleep.
+            picture: is-g01-bed
+          - id: a-soup-bowl
+            text: A soup bowl
+            feedback: Soup is food.
+            picture: is-g01-soup
+        unsure: Which has hills?
+        hint: Look for hills.
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami asks, where is Hajj?
+        prompt: Where do Muslims go for Hajj?
         options:
-          - id: in-makkah
-            text: In Makkah
+          - id: to-makkah
+            text: To Makkah
             correct: true
-            feedback: Yes. It is Makkah.
-            picture: is-g01-card-makkah
-          - id: in-the-kitchen
-            text: In the kitchen
+            feedback: Yes. The Kaaba is there.
+          - id: to-the-kitchen
+            text: To the kitchen
             feedback: Hajj is a journey.
-            picture: is-g01-soup
-          - id: in-a-toy-box
-            text: In a toy box
-            feedback: Hajj is a journey.
-            picture: is-g01-ball
+          - id: to-the-moon
+            text: To the moon
+            feedback: Hajj is in Makkah.
         unsure: What city did we name?
-        hint: Think of the card.
+        hint: Think of the drawing.
         retry:
-          prompt: Which card shows the journey's city?
+          prompt: What do Muslims face when they pray?
           options:
-            - id: the-makkah-card
-              text: The Makkah card
+            - id: the-kaaba
+              text: The Kaaba
               correct: true
-              feedback: Yes.
-              picture: is-g01-card-makkah
-            - id: the-bed-card
-              text: The bed card
-              feedback: That is for sleep.
-              picture: is-g01-bed
-            - id: the-soup-card
-              text: The soup card
-              feedback: That is for food.
-              picture: is-g01-soup
+              feedback: Yes. It is in Makkah.
+            - id: the-sun
+              text: The sun
+              feedback: They face the Kaaba.
+            - id: a-shop
+              text: A shop
+              feedback: They face the Kaaba.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Draw hills and a city. Say Makkah.
+        prompt: Point to the drawing and say Makkah.
         criteria:
-          - I found the card.
           - I said Makkah.
+          - I said Kaaba.
 recall:
   - id: is-g01.u5.l2.r1
-    q: What city is Hajj to?
+    q: What city is Hajj in?
     a: Makkah.
   - id: is-g01.u5.l2.r2
-    q: Is the card a map?
-    a: No. It is a drawing.
+    q: What do Muslims face in prayer?
+    a: The Kaaba.
 paper:
   title: On paper
-  text: Draw a simple place card.
+  text: Draw hills and a square house.
 band: 1-2
-adult_note: Show the card as a drawing, not a map.
+adult_note: Say the names for your child. No reading needed.

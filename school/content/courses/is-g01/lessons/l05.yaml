@@ -6,7 +6,7 @@ title: Helpers at home
 question: Who helps us at home?
 outcome:
   id: is-g01.u2.o1
-  can: name one help at home and thank for it
+  can: name one help and thank for it
 minutes: 6
 updated: 2026-12-16
 review:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Noor finds warm socks by her bed.
+        text: Noor finds clean socks by her bed.
       - type: figure
         asset: is-g01-socks
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Noor say?
+        prompt: What can Noor do?
         options:
-          - id: thank-you
-            text: Thank you
+          - id: ask-who-washed-them-and-thank
+            text: Ask who washed them and thank them
             correct: true
             feedback: Yes. Someone helped her.
-            picture: is-g01-heart-card
-          - id: not-mine
-            text: Not mine
-            feedback: The socks were made ready for her.
-            picture: is-g01-closed-door
-          - id: go-away
-            text: Go away
-            feedback: A glad word is better.
-            picture: is-g01-empty-plate
-        unsure: What do we say for help?
-        hint: Someone got them ready.
+          - id: think-they-washed-themselves
+            text: Think they washed themselves
+            feedback: A person washed them.
+          - id: wait-for-new-socks-instead
+            text: Wait for new socks instead
+            feedback: These socks were a help.
+        unsure: Who might have helped?
+        hint: Clothes do not wash themselves.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Noor's socks are clean and warm. A grown-up washed them for her. Noor feels thankful. Muslims thank Allah and thank helpers. Who washed them? Think of a kind grown-up. Say thank you to them.
+        text: Noor's socks are clean and warm. Her uncle washed them. Noor says, thank you, Uncle. The verse speaks of thanking Allah and parents. We can thank other safe helpers too. Think of a helper, real or made-up.
       - type: gloss
         term: help
       - type: source
         ref: q:31:14
-        teach: Allah asks people to thank Him and their parents.
+        teach: "Allah says: give thanks to Me and your parents."
       - type: example
-        title: Watch how Noor thanks
+        title: Try it like Noor
         setup: Noor sees her clean socks.
         moves:
           - label: Notice
-            text: Someone washed them.
+            text: Uncle washed them for her.
           - label: Thank
-            text: She says thank you.
+            text: She says thank you, Uncle.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one shows help?
+        prompt: Which one can be washed for you?
         options:
-          - id: a-clean-shirt
-            text: A clean shirt
+          - id: a-shirt
+            text: A shirt
             correct: true
-            feedback: Yes. Someone washed it.
+            feedback: Yes. Shirts get washed.
             picture: is-g01-shirt
-          - id: a-broken-cup
-            text: A broken cup
-            feedback: That does not show help.
-            picture: is-g01-broken-cup
           - id: a-stone
             text: A stone
-            feedback: A stone did not help anyone.
+            feedback: Stones are not laundry.
             picture: is-g01-stone
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp is not washed with clothes.
+            picture: is-g01-lamp
         unsure: Think of laundry day.
-        hint: Which one did someone get ready?
+        hint: Which one do you wear?
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami finds a full water jug. What can he say?
+        prompt: Rami finds a full water jug. His sister filled it.
         options:
-          - id: thank-you
-            text: Thank you
+          - id: thank-his-sister
+            text: Thank his sister
             correct: true
-            feedback: Yes. Someone filled it.
-            picture: is-g01-water-bottle
-          - id: nothing
-            text: Nothing
-            feedback: A thank-you is kind.
-            picture: is-g01-closed-door
-          - id: too-bad
-            text: Too bad
-            feedback: That is not a thank-you.
-            picture: is-g01-spill
+            feedback: Yes. She did the work.
+          - id: thank-the-jug
+            text: Thank the jug
+            feedback: A jug cannot fill itself.
+          - id: only-drink-and-walk-away
+            text: Only drink and walk away
+            feedback: He can also tell her thanks.
         unsure: What did Noor say?
-        hint: Who filled the jug?
+        hint: Who did the work?
         retry:
-          prompt: Maya finds a made bed. What can she say?
+          prompt: Maya finds her bed made. Who can she thank?
           options:
-            - id: thank-you
-              text: Thank you
+            - id: the-person-who-made-it
+              text: The person who made it
               correct: true
-              feedback: Yes. Someone made it for her.
-              picture: is-g01-bed
-            - id: i-am-cross
-              text: I am cross
-              feedback: Someone helped her.
-              picture: is-g01-closed-door
-            - id: jump-on-it
-              text: Jump on it
-              feedback: A kind word is better.
-              picture: is-g01-pillow
+              feedback: Yes. They helped her.
+            - id: the-pillow
+              text: The pillow
+              feedback: A pillow did not make the bed.
+            - id: no-one-beds-are-easy
+              text: No one, beds are easy
+              feedback: Easy jobs still help.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Find one thing someone did for you. Say thank you.
+        prompt: Think of one thing someone did for you.
         criteria:
-          - I found a help.
-          - I said thank you.
+          - I thought of a help.
+          - I showed thanks.
 recall:
   - id: is-g01.u2.l1.r1
     q: What is help?
     a: Doing something useful for someone.
   - id: is-g01.u2.l1.r2
-    q: Who can we thank?
-    a: Allah and the people who help.
+    q: Who does the verse say to thank?
+    a: Allah and parents.
 paper:
   title: On paper
-  text: Draw one thing that shows help.
+  text: Draw one thing a helper did.
 band: 1-2
-adult_note: Point to real things at home. Any caring grown-up counts.
+adult_note: Any safe helper counts, real or made-up.

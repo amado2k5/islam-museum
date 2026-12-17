@@ -3,10 +3,10 @@ unit: is-g01.u7
 number: 26
 slug: when-we-bump
 title: When we bump
-question: What can we say when we bump?
+question: What can we do after a bump?
 outcome:
   id: is-g01.u7.o2
-  can: choose sorry and help
+  can: check, say sorry and help
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,7 @@ review:
 terms:
   - id: sorry
     term: sorry
-    plain: a word for when we did harm
+    plain: what we say after an accidental hurt
 sources:
   - q:2:83
 steps:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Rami bumps into a tower of blocks.
+        text: Rami bumps into some blocks.
       - type: figure
         asset: is-g01-toys
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Rami say?
+        prompt: His friend's tower fell. What first?
         options:
-          - id: sorry-i-will-help
-            text: Sorry, I will help
+          - id: check-if-anyone-is-hurt
+            text: Check if anyone is hurt
             correct: true
-            feedback: Yes. That mends it.
-            picture: is-g01-speech-bubble
-          - id: not-me
-            text: Not me
-            feedback: A kind word helps.
-            picture: is-g01-closed-door
-          - id: your-fault
-            text: Your fault
-            feedback: Blame does not help.
-            picture: is-g01-broken-cup
-        unsure: Think of helping.
-        hint: What mends a bump?
+            feedback: Yes. People first.
+          - id: say-it-was-the-floor
+            text: Say it was the floor
+            feedback: Honest words are better.
+          - id: walk-off-to-play
+            text: Walk off to play
+            feedback: He can help first.
+        unsure: Is everyone okay?
+        hint: People come before blocks.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Rami says sorry. He helps build the tower again. Sorry and help are kind. Anyone can bump by mistake. A mistake can be mended. Try again together. Look at the picture again with your grown-up.
+        text: Accidents happen. Rami checks his friend is okay. He says, sorry I bumped it. He asks to help rebuild. His friend may feel upset. That is all right. An adult can help with hurts. Then they can build again together.
       - type: gloss
         term: sorry
       - type: source
         ref: q:2:83
-        teach: Good words help when something goes wrong.
+        teach: "A verse says: speak kindly to people."
       - type: example
-        title: Watch how Rami mends
-        setup: The blocks fall.
+        title: Try it like Rami
+        setup: The blocks fell down.
         moves:
           - label: Say
             text: Sorry, I bumped it.
-          - label: Help
-            text: He builds it again.
+          - label: Ask
+            text: May I help build again?
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Lina spills water. What helps?
+        prompt: Which one can Rami help rebuild?
         options:
-          - id: sorry-i-will-wipe
-            text: Sorry, I will wipe
+          - id: a-block-tower
+            text: A block tower
             correct: true
-            feedback: Yes. Kind.
-            picture: is-g01-cloth
-          - id: hide-the-cup
-            text: Hide the cup
-            feedback: Telling is better.
-            picture: is-g01-closed-door
-          - id: blame-the-cat
-            text: Blame the cat
-            feedback: Tell the truth.
-            picture: is-g01-cat-bowl
-        unsure: What did Rami do?
-        hint: Who can wipe it?
+            feedback: Yes. They can build again.
+            picture: is-g01-toys
+          - id: the-moon
+            text: The moon
+            feedback: Nobody builds the moon.
+            picture: is-g01-moon-night
+          - id: the-sun
+            text: The sun
+            feedback: Nobody builds the sun.
+            picture: is-g01-sun
+        unsure: Think of Rami.
+        hint: What fell down?
       - type: choice
         id: own
         evidence: independent
-        prompt: You step on a friend's paper. What can you do?
+        prompt: Lina spills water on a friend's page.
         options:
-          - id: say-sorry-and-fix-it
-            text: Say sorry and fix it
+          - id: say-sorry-and-help-dry-it
+            text: Say sorry and help dry it
             correct: true
-            feedback: Yes.
-            picture: is-g01-book
-          - id: run-away
-            text: Run away
-            feedback: Stay and help.
-            picture: is-g01-closed-door
-          - id: tear-it-more
-            text: Tear it more
-            feedback: That hurts more.
-            picture: is-g01-broken-cup
-        unsure: Think of Rami.
-        hint: Mend it.
+            feedback: Yes. That helps.
+          - id: blame-the-cat
+            text: Blame the cat
+            feedback: Honest words are better.
+          - id: hide-the-wet-page
+            text: Hide the wet page
+            feedback: Telling is better.
+        unsure: What did Rami say?
+        hint: Who did it, and what helps?
         retry:
-          prompt: A game piece drops. What now?
+          prompt: Does an accident make you a bad person?
           options:
-            - id: pick-it-up-and-help
-              text: Pick it up and help
+            - id: no-accidents-happen
+              text: No, accidents happen
               correct: true
-              feedback: Yes. A mistake can be mended.
-              picture: is-g01-toys
-            - id: cry-at-the-friend
-              text: Cry at the friend
-              feedback: A calm word helps.
-              picture: is-g01-drum
-            - id: say-nothing
-              text: Say nothing
-              feedback: A sorry helps.
-              picture: is-g01-closed-door
+              feedback: Yes. We can help fix it.
+            - id: yes-very-bad
+              text: Yes, very bad
+              feedback: Everyone has accidents.
+            - id: only-on-mondays
+              text: Only on Mondays
+              feedback: Everyone has accidents.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Practise saying sorry with a toy.
+        prompt: Practise sorry with a toy.
         criteria:
           - I said sorry.
-          - I offered help.
+          - I asked to help.
 recall:
   - id: is-g01.u7.l2.r1
-    q: What do we say after a bump?
-    a: Sorry, and we help.
+    q: What do we check first?
+    a: That everyone is okay.
   - id: is-g01.u7.l2.r2
-    q: Are bumps bad people?
-    a: No. Everyone bumps.
+    q: What can we say?
+    a: Sorry, and offer help.
 paper:
   title: On paper
-  text: Draw two friends' blocks built again, no faces.
+  text: Draw a tower built again.
 band: 1-2
-adult_note: No shame. Bumps are ordinary.
+adult_note: No shame. Accidents happen.

@@ -6,7 +6,7 @@ title: Giving for others
 question: What is giving for others?
 outcome:
   id: is-g01.u4.o1
-  can: say that Muslims give to help others
+  can: tell zakat and charity apart simply
 minutes: 6
 updated: 2026-12-16
 review:
@@ -16,7 +16,10 @@ review:
 terms:
   - id: zakat
     term: zakat
-    plain: giving a set share to those in need
+    plain: a special giving Muslims must give when rules apply
+  - id: charity
+    term: charity
+    plain: a kind gift or help to others
 sources:
   - h:bukhari-8
 steps:
@@ -31,42 +34,41 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can coins help with?
+        prompt: Which use of coins helps a hungry person?
         options:
-          - id: food-for-someone
-            text: Food for someone
+          - id: buying-them-some-food
+            text: Buying them some food
             correct: true
-            feedback: Yes. Giving can help with food.
-            picture: is-g01-bread
-          - id: a-louder-drum
-            text: A louder drum
-            feedback: Giving helps people in need.
-            picture: is-g01-drum
-          - id: hiding-away
-            text: Hiding away
-            feedback: Giving is shared.
-            picture: is-g01-closed-door
-        unsure: Think of a hungry person.
-        hint: Who needs food?
+            feedback: Yes. That helps someone hungry.
+          - id: buying-a-new-toy-for-yourself
+            text: Buying a new toy for yourself
+            feedback: A toy does not feed them.
+          - id: saving-them-all-in-the-jar
+            text: Saving them all in the jar
+            feedback: Saving is fine, but does not feed yet.
+        unsure: Who needs food?
+        hint: Think what a hungry person needs.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Muslims give to help people in need. This giving is called zakat. It is a pillar. Grown-ups look after it. Some people give food. Some give clothes. Some give coins.
+        text: Zakat is a special giving. It is one of the five pillars. Muslims must give it when rules apply. Grown-ups learn those rules. People also give extra help. That is called charity. Sharing is charity, not zakat.
       - type: gloss
         term: zakat
+      - type: gloss
+        term: charity
       - type: source
         ref: h:bukhari-8
-        teach: Giving to those in need is a main thing.
+        teach: The report names zakat as one of five.
       - type: example
-        title: Watch how giving helps
-        setup: A jar has coins.
+        title: Try it together
+        setup: Put two dates on a plate.
         moves:
+          - label: Ask
+            text: Ask a grown-up if you may share.
           - label: Give
-            text: Coins go to someone in need.
-          - label: Help
-            text: Now they can buy bread.
+            text: Put one on a second plate.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +76,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which picture shows giving?
+        prompt: Which one could be a gift of food?
         options:
-          - id: bread-for-a-neighbour
-            text: Bread for a neighbour
+          - id: bread
+            text: Bread
             correct: true
-            feedback: Yes. That is giving.
+            feedback: Yes. Bread can feed someone.
             picture: is-g01-bread
-          - id: bread-hidden-away
-            text: Bread hidden away
-            feedback: Hiding is not giving.
-            picture: is-g01-closed-door
-          - id: a-broken-jar
-            text: A broken jar
-            feedback: A broken jar gives nothing.
-            picture: is-g01-broken-cup
-        unsure: Think of sharing.
-        hint: Who gets the bread?
+          - id: a-drum
+            text: A drum
+            feedback: A drum is not food.
+            picture: is-g01-drum
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp is not food.
+            picture: is-g01-lamp
+        unsure: Think of a hungry friend.
+        hint: Which one can you eat?
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami has two dates. A friend has none.
+        prompt: Rami carries Gran's light bag. What is this?
         options:
-          - id: give-one
-            text: Give one
+          - id: a-kind-help-called-charity
+            text: A kind help, called charity
             correct: true
-            feedback: Yes. That is giving.
-            picture: is-g01-dates
-          - id: eat-both
-            text: Eat both
-            feedback: A friend has none.
-            picture: is-g01-empty-plate
-          - id: hide-them
-            text: Hide them
-            feedback: Giving helps.
-            picture: is-g01-closed-door
-        unsure: What helps both?
-        hint: Think of the friend.
+            feedback: Yes. Kind help counts.
+          - id: zakat-the-pillar
+            text: Zakat, the pillar
+            feedback: Zakat is a special required giving.
+          - id: fasting
+            text: Fasting
+            feedback: Fasting is about food times.
+        unsure: What is the word for kind help?
+        hint: Is it a special required giving?
         retry:
-          prompt: A neighbour is hungry. What can a family do?
+          prompt: Which pillar is the special required giving?
           options:
-            - id: share-some-food
-              text: Share some food
+            - id: zakat
+              text: Zakat
               correct: true
-              feedback: Yes. That is giving.
-              picture: is-g01-soup
-            - id: close-the-door
-              text: Close the door
-              feedback: Sharing helps.
-              picture: is-g01-closed-door
-            - id: ring-a-drum
-              text: Ring a drum
-              feedback: A drum does not feed.
-              picture: is-g01-drum
+              feedback: Yes. Zakat is that pillar.
+            - id: charity-of-any-kind
+              text: Charity of any kind
+              feedback: Charity is extra kind help.
+            - id: hajj
+              text: Hajj
+              feedback: Hajj is a journey.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Share one small thing with a grown-up's help.
+        prompt: Choose a kind help with a grown-up.
         criteria:
-          - I chose a giving act.
-          - I said why it helps.
+          - I chose a kind help.
+          - I said who it helps.
 recall:
   - id: is-g01.u4.l1.r1
-    q: What is giving for?
-    a: To help people in need.
-  - id: is-g01.u4.l1.r2
     q: What is zakat?
-    a: Giving a set share to those in need.
+    a: A special required giving.
+  - id: is-g01.u4.l1.r2
+    q: What is charity?
+    a: A kind gift or help.
 paper:
   title: On paper
-  text: Draw a jar and a helped person's bread.
+  text: Draw a jar with a kind help.
 band: 1-2
-adult_note: Do not ask your child about money at home.
+adult_note: Do not ask about money at home.

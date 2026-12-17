@@ -3,26 +3,26 @@ number: 4
 slug: unit-4
 title: Giving and fasting
 question: What are the next two?
-intro: We meet giving for others and fasting. Grown-ups and families decide what children do.
+intro: We meet zakat and fasting. Children your age do not fast.
 lessons:
   - is-g01.u4.l1
   - is-g01.u4.l2
   - is-g01.u4.l3
   - is-g01.u4.l4
 likely_error: A little child must fast.
-repair: A child asks a grown-up. This course gives no duty.
+repair: Children your age do not have to fast.
 summary_points:
-  - Giving helps others.
-  - Fasting is one of the five pillars.
-  - Ask a grown-up about your own situation.
+  - Zakat is one special required giving.
+  - Charity is any kind gift or help.
+  - Fasting in Ramadan is from dawn to sunset.
 key_visual: is-g01-coin-jar
 handout:
-  title: My giving jar
-  task: Draw a jar. Draw one thing you can give.
+  title: My kindness jar
+  task: Show one kind help you could give.
   needs: Paper and crayons.
 investigation:
   id: is-g01.u4.inv
-  title: The giving jar
+  title: The kindness jar
   minutes: 10
   brief: Do this with a grown-up. It takes about ten minutes.
   steps:
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw a jar on paper. Draw coins or gifts inside.
+          text: Draw a jar with a grown-up. Put in pictures of kind help.
         - type: figure
           asset: is-g01-coin-jar
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Say who it can help.
+          text: Say who one help is for.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,114 +60,99 @@ checks:
       - id: is-g01.u4.ca.1
         goal: is-g01.u4.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What is in the sunset picture?"
+        rationale: "Lesson 1 of this unit: Which giving is a pillar?"
         type: choice
-        prompt: What is in the sunset picture?
+        prompt: Which giving is a pillar?
         options:
-          - id: dates-and-water
-            text: Dates and water
+          - id: zakat
+            text: Zakat
             correct: true
-            feedback: Yes.
-            picture: is-g01-sunset-dates
-          - id: a-shoe
-            text: A shoe
-            feedback: No food there.
-            picture: is-g01-shoes
-          - id: a-ball
-            text: A ball
-            feedback: No food there.
-            picture: is-g01-ball
-        unsure: What can you eat?
-        hint: Look for food.
+            feedback: Yes. A special required giving.
+          - id: sharing-a-toy
+            text: Sharing a toy
+            feedback: That is kind charity.
+          - id: giving-a-hug
+            text: Giving a hug
+            feedback: That is not the pillar.
+        unsure: Which has rules?
+        hint: Listen for the Z word.
       - id: is-g01.u4.ca.2
         goal: is-g01.u4.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Giving for others does what?"
+        rationale: "Lesson 2 of this unit: Why feed a hungry friend?"
         type: choice
-        prompt: Giving for others does what?
+        prompt: Why feed a hungry friend?
         options:
-          - id: helps-someone-in-need
-            text: Helps someone in need
+          - id: they-need-food
+            text: They need food
             correct: true
-            feedback: Yes.
-            picture: is-g01-bread
-          - id: makes-a-mess
-            text: Makes a mess
-            feedback: Giving helps.
-            picture: is-g01-spill
-          - id: hides-food
-            text: Hides food
-            feedback: Giving helps.
-            picture: is-g01-closed-door
-        unsure: What does sharing do?
-        hint: Think of a hungry friend.
+            feedback: Yes. Feeding meets a need.
+          - id: they-need-noise
+            text: They need noise
+            feedback: Hunger needs food.
+          - id: they-need-a-drum
+            text: They need a drum
+            feedback: Hunger needs food.
+        unsure: Think of Sami's plate.
+        hint: What does hunger ask for?
       - id: is-g01.u4.ca.3
         goal: is-g01.u4.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The report names fasting and giving as what?"
+        rationale: "Lesson 3 of this unit: The report names which fast?"
         show: h:bukhari-8
         type: choice
-        prompt: The report names fasting and giving as what?
+        prompt: The report names which fast?
         options:
-          - id: main-things
-            text: Main things
+          - id: fasting-in-ramadan
+            text: Fasting in Ramadan
             correct: true
-            feedback: Yes.
-            picture: is-g01-pillars
-          - id: games
-            text: Games
-            feedback: They are main things.
-            picture: is-g01-ball
-          - id: songs
-            text: Songs
-            feedback: They are main things.
-            picture: is-g01-drum
-        unsure: What holds a roof?
-        hint: Think of pillars.
+            feedback: Yes. That is a pillar.
+          - id: fasting-at-every-lunch
+            text: Fasting at every lunch
+            feedback: It names Ramadan.
+          - id: no-water-ever
+            text: No water ever
+            feedback: Water is needed.
+        unsure: Think of the special month.
+        hint: Which month?
       - id: is-g01.u4.ca.4
         goal: is-g01.u4.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: A friend has no lunch. What can you do?"
+        rationale: "Lesson 4 of this unit: Lina is six and wants to join Ramadan."
         type: choice
-        prompt: A friend has no lunch. What can you do?
+        prompt: Lina is six and wants to join Ramadan.
         options:
-          - id: share-some-food
-            text: Share some food
+          - id: help-set-the-sunset-table
+            text: Help set the sunset table
             correct: true
-            feedback: Yes.
-            picture: is-g01-basket
-          - id: eat-it-all
-            text: Eat it all
-            feedback: Sharing helps.
-            picture: is-g01-empty-plate
-          - id: run-off
-            text: Run off
-            feedback: Sharing helps.
-            picture: is-g01-closed-door
-        unsure: What did Lina do?
-        hint: Who is hungry?
+            feedback: Yes. A safe way to join.
+          - id: skip-water-all-day
+            text: Skip water all day
+            feedback: Children need water.
+          - id: keep-it-a-secret
+            text: Keep it a secret
+            feedback: Ask a grown-up, never hide.
+        unsure: What did Rami do?
+        hint: Think of safe jobs.
       - id: is-g01.u4.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: A small child wants to fast all day. What first?"
+        rationale: "Lesson mixed of this unit: A friend gives her snack with adult permission."
         type: choice
-        prompt: A small child wants to fast all day. What first?
+        prompt: A friend gives her snack with adult permission.
         options:
-          - id: ask-a-grown-up
-            text: Ask a grown-up
+          - id: that-is-charity
+            text: That is charity
             correct: true
-            feedback: Yes. Ask first.
-            picture: is-g01-speech-bubble
-          - id: stop-all-food
-            text: Stop all food
-            feedback: A child asks first.
-            picture: is-g01-empty-plate
-          - id: tell-no-one
-            text: Tell no one
-            feedback: Never keep it secret.
-            picture: is-g01-closed-door
-        unsure: Ask or guess?
-        hint: Who cares for the child?
+            feedback: Yes. A kind gift.
+          - id: that-is-zakat
+            text: That is zakat
+            feedback: Zakat is a special required giving.
+          - id: that-is-fasting
+            text: That is fasting
+            feedback: Fasting is not eating.
+        unsure: What is kind help?
+        hint: Is it a special required giving?
   b:
     id: is-g01.u4.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: is-g01.u4.cb.1
         goal: is-g01.u4.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What does a giving jar hold?"
+        rationale: "Lesson 1 of this unit: What is zakat?"
         type: choice
-        prompt: What does a giving jar hold?
+        prompt: What is zakat?
         options:
-          - id: coins-or-gifts
-            text: Coins or gifts
+          - id: a-special-required-giving
+            text: A special required giving
             correct: true
-            feedback: Yes.
-            picture: is-g01-coin-jar
-          - id: sand-only
-            text: Sand only
-            feedback: A giving jar holds gifts.
-            picture: is-g01-sand
-          - id: stones-only
-            text: Stones only
-            feedback: A giving jar holds gifts.
-            picture: is-g01-stone
-        unsure: What helps people?
-        hint: Look at the jar.
+            feedback: Yes. It has rules.
+          - id: any-toy-game
+            text: Any toy game
+            feedback: It is a giving.
+          - id: a-bedtime
+            text: A bedtime
+            feedback: It is a giving.
+        unsure: Think of the jar.
+        hint: It is one of five.
       - id: is-g01.u4.cb.2
         goal: is-g01.u4.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: When do people eat again?"
+        rationale: "Lesson 2 of this unit: When do people break a Ramadan fast?"
         type: choice
-        prompt: When do people eat again?
+        prompt: When do people break a Ramadan fast?
         options:
           - id: at-sunset
             text: At sunset
             correct: true
-            feedback: Yes.
-            picture: is-g01-sunset-dates
-          - id: never
-            text: Never
-            feedback: They eat at sunset.
-            picture: is-g01-empty-plate
-          - id: at-noon
-            text: At noon
-            feedback: The fast ends at sunset.
-            picture: is-g01-sun
-        unsure: Where is it going?
-        hint: Think of the sun.
+            feedback: Yes. When the sun sets.
+          - id: at-dawn
+            text: At dawn
+            feedback: At dawn it begins.
+          - id: at-midnight-only
+            text: At midnight only
+            feedback: It ends at sunset.
+        unsure: Where does the sun go?
+        hint: Think of the evening sky.
       - id: is-g01.u4.cb.3
         goal: is-g01.u4.o3
         kind: source
-        rationale: "Lesson 3 of this unit: Which pillar is in Ramadan?"
+        rationale: "Lesson 3 of this unit: Which month did the report name?"
         show: h:bukhari-8
         type: choice
-        prompt: Which pillar is in Ramadan?
+        prompt: Which month did the report name?
         options:
-          - id: fasting
-            text: Fasting
+          - id: ramadan
+            text: Ramadan
             correct: true
-            feedback: Yes.
-            picture: is-g01-sunset-dates
-          - id: running
-            text: Running
-            feedback: It is fasting.
-            picture: is-g01-ball
-          - id: painting
-            text: Painting
-            feedback: It is fasting.
-            picture: is-g01-paint
-        unsure: What do many do?
-        hint: Think of the month.
+            feedback: Yes. Ramadan.
+          - id: a-week-in-summer
+            text: A week in summer
+            feedback: It names Ramadan.
+          - id: a-school-day
+            text: A school day
+            feedback: It names Ramadan.
+        unsure: Listen again.
+        hint: A special month.
       - id: is-g01.u4.cb.4
         goal: is-g01.u4.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Why give a warm coat?"
+        rationale: "Lesson 4 of this unit: A warm coat is given to a cold person."
         type: choice
-        prompt: Why give a warm coat?
+        prompt: A warm coat is given to a cold person.
         options:
-          - id: to-help-with-cold
-            text: To help with cold
+          - id: it-meets-a-need
+            text: It meets a need
             correct: true
-            feedback: Yes.
-            picture: is-g01-coat
-          - id: to-make-noise
-            text: To make noise
+            feedback: Yes. It helps them.
+          - id: it-makes-them-colder
+            text: It makes them colder
             feedback: A coat warms.
-            picture: is-g01-drum
-          - id: to-lose-it
-            text: To lose it
-            feedback: Giving helps.
-            picture: is-g01-closed-door
+          - id: it-hides-them
+            text: It hides them
+            feedback: A coat warms.
         unsure: Is it cold?
         hint: What does a coat do?
       - id: is-g01.u4.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Which family way is right for all?"
+        rationale: "Lesson mixed of this unit: Gran is ill and does not fast today. Is that fine?"
         type: choice
-        prompt: Which family way is right for all?
+        prompt: Gran is ill and does not fast today. Is that fine?
         options:
-          - id: families-differ
-            text: Families differ
+          - id: yes-she-may-be-excused
+            text: Yes, she may be excused
             correct: true
-            feedback: Yes. Ask your own.
-            picture: is-g01-two-cups
-          - id: only-one-way
-            text: Only one way
-            feedback: Families differ.
-            picture: is-g01-closed-door
-          - id: nobody-knows
-            text: Nobody knows
-            feedback: Ask your grown-up.
-            picture: is-g01-empty-plate
-        unsure: Who knows your family?
-        hint: Are all homes alike?
+            feedback: Yes. Ill people may be.
+          - id: no-ill-people-never-rest
+            text: No, ill people never rest
+            feedback: Ill people may be excused.
+          - id: only-if-she-is-a-child
+            text: Only if she is a child
+            feedback: Ill grown-ups may be excused.
+        unsure: Is she well?
+        hint: Think of the verse.
 updated: 2026-12-16
 review:
   status: draft

@@ -3,10 +3,10 @@ unit: is-g01.u3
 number: 12
 slug: two-pictures
 title: Two pictures
-question: Can I tell the first two?
+question: Can I name the first two?
 outcome:
   id: is-g01.u3.o4
-  can: match the first two pillars to their pictures
+  can: name the first two pillars
 minutes: 6
 updated: 2026-12-16
 review:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Two cards wait on the table.
+        text: A card shows a speech bubble.
       - type: figure
         asset: is-g01-speech-bubble
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which card shows words?
+        prompt: Which pillar can this card remind us of?
         options:
-          - id: the-speech-bubble
-            text: The speech bubble
+          - id: the-shahada
+            text: The shahada
             correct: true
-            feedback: Yes. That is saying words.
-            picture: is-g01-speech-bubble
-          - id: the-mat
-            text: The mat
-            feedback: The mat is for prayer.
-            picture: is-g01-prayer-mat
-          - id: the-apple
-            text: The apple
-            feedback: An apple is food.
-            picture: is-g01-apple
-        unsure: What shows talking?
-        hint: Words come from mouths.
+            feedback: Yes. It reminds us of testimony.
+          - id: a-bus-ride
+            text: A bus ride
+            feedback: A bus is not a pillar.
+          - id: breakfast
+            text: Breakfast
+            feedback: Breakfast is not a pillar.
+        unsure: Which pillar is words and belief?
+        hint: Think of the words of belief.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "We have two cards. One shows words said aloud. One shows a prayer mat. The first pillar is belief said. The second is prayer. Say the two names with me: belief and prayer."
+        text: We have two cards. The bubble reminds us of the shahada. The mat reminds us of salah. The shahada is belief and testimony. Salah is prayer to Allah. In our list, shahada comes first.
       - type: gloss
         term: match
       - type: source
         ref: h:bukhari-8
-        teach: Belief and prayer are two main things.
+        teach: The report names testimony first, then prayer.
       - type: example
-        title: Watch how we match
-        setup: One card says words. One shows a mat.
+        title: Try it together
+        setup: Two cards lie side by side.
         moves:
-          - label: Say
-            text: Words go with belief.
-          - label: Pray
-            text: The mat goes with prayer.
+          - label: First
+            text: Point to the bubble and say shahada.
+          - label: Next
+            text: Point to the mat and say salah.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which goes with prayer?
+        prompt: Which card reminds us of salah?
         options:
           - id: the-mat
             text: The mat
             correct: true
-            feedback: Yes. The mat shows prayer.
+            feedback: Yes. The mat reminds us of prayer.
             picture: is-g01-prayer-mat
-          - id: the-soup
-            text: The soup
-            feedback: Soup is food.
-            picture: is-g01-soup
-          - id: the-bus
-            text: The bus
+          - id: a-bus
+            text: A bus
             feedback: A bus carries people.
             picture: is-g01-bus
-        unsure: What lies on the floor?
-        hint: Where might one pray?
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon is for eating.
+            picture: is-g01-spoon
+        unsure: Think of the mat story.
+        hint: Where might someone pray?
       - type: choice
         id: own
         evidence: independent
-        prompt: Which goes with saying belief?
+        prompt: What does the shahada say?
         options:
-          - id: the-speech-bubble
-            text: The speech bubble
+          - id: only-allah-is-worshipped
+            text: Only Allah is worshipped
             correct: true
-            feedback: Yes. Words are said.
-            picture: is-g01-speech-bubble
-          - id: the-pillow
-            text: The pillow
-            feedback: A pillow is for rest.
-            picture: is-g01-pillow
-          - id: the-spoon
-            text: The spoon
-            feedback: A spoon is for eating.
-            picture: is-g01-spoon
-        unsure: What picture shows talking?
-        hint: Words are spoken.
+            feedback: Yes. And Muhammad is His messenger.
+          - id: mats-are-the-only-prayer
+            text: Mats are the only prayer
+            feedback: That is not the shahada.
+          - id: food-comes-after-sleep
+            text: Food comes after sleep
+            feedback: That is not the shahada.
+        unsure: Listen to lesson words again.
+        hint: Think of the heart and words.
         retry:
-          prompt: Which card comes first?
+          prompt: In our list, which pillar comes second?
           options:
-            - id: saying-belief
-              text: Saying belief
+            - id: salah-the-prayer
+              text: Salah, the prayer
               correct: true
-              feedback: Yes. It is first.
-              picture: is-g01-speech-bubble
-            - id: the-mat
-              text: The mat
-              feedback: Prayer is second.
-              picture: is-g01-prayer-mat
-            - id: the-bus
-              text: The bus
+              feedback: Yes. Salah comes second.
+            - id: shahada-the-testimony
+              text: Shahada, the testimony
+              feedback: Shahada comes first.
+            - id: a-bus-trip
+              text: A bus trip
               feedback: A bus is not a pillar.
-              picture: is-g01-bus
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Lay two drawings in order. Point and tell.
+        prompt: Point and say the two names.
         criteria:
           - I matched two cards.
-          - I named the first one.
+          - I said one name.
 recall:
   - id: is-g01.u3.l4.r1
     q: What is the first pillar?
-    a: Saying what Muslims believe.
+    a: The shahada.
   - id: is-g01.u3.l4.r2
     q: What is the second?
-    a: Prayer.
+    a: Salah, the prayer.
 paper:
   title: On paper
-  text: Draw two cards and number them one and two.
+  text: Draw two small cards.
 band: 1-2
-adult_note: Lay two small drawings side by side.
+adult_note: Say the two names slowly. Pointing is fine.

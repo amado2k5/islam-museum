@@ -3,7 +3,7 @@ unit: is-g01.u1
 number: 3
 slug: the-day-and-night
 title: Day and night
-question: What can we see in the day?
+question: What can we see in the sky?
 outcome:
   id: is-g01.u1.o3
   can: name a day gift and a night gift
@@ -16,9 +16,9 @@ review:
 terms:
   - id: day
     term: day
-    plain: the light time, with the sun
+    plain: the light time, when the sun is up
 sources:
-  - q:2:172
+  - q:10:67
 steps:
   - id: home
     title: Home
@@ -31,12 +31,12 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What gives light in the day?
+        prompt: What makes daytime bright?
         options:
           - id: the-sun
             text: The sun
             correct: true
-            feedback: Yes. The sun gives light.
+            feedback: Yes. The sun makes the day bright.
             picture: is-g01-sun
           - id: a-spoon
             text: A spoon
@@ -46,27 +46,27 @@ steps:
             text: A shoe
             feedback: A shoe gives no light.
             picture: is-g01-shoes
-        unsure: What is warm and bright?
-        hint: Look up at the sky.
+        unsure: What feels warm on your face?
+        hint: It is up in the sky.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: The sun is bright in the day. It helps plants grow. At night we see the moon. Muslims thank Allah for both. Hana says a glad thank-you. In the morning we wake. In the evening we rest.
+        text: The sun makes daytime bright. At night the sky is usually dark. Stars are easy to see then. Sometimes the moon shows in the day too. Muslims believe Allah made day and night. Hana thanks Allah for both.
       - type: gloss
         term: day
       - type: source
-        ref: q:2:172
-        teach: Allah gives good things. We eat them and give thanks.
+        ref: q:10:67
+        teach: Allah gave night for rest and day for seeing.
       - type: example
-        title: Watch how Hana looks
-        setup: Hana looks out of the window.
+        title: Try it like Hana
+        setup: Hana looks out at night.
         moves:
           - label: Look
-            text: She sees the sun.
+            text: She sees stars in the dark sky.
           - label: Thank
-            text: She thanks Allah for the light.
+            text: She thanks Allah for night.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +74,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one do we see at night?
+        prompt: Which one is in the night sky?
         options:
           - id: the-moon
             text: The moon
             correct: true
-            feedback: Yes. The moon shows at night.
+            feedback: Yes. The moon can shine at night.
             picture: is-g01-moon-night
           - id: a-school-bus
             text: A school bus
-            feedback: A bus is not in the sky.
+            feedback: A bus drives on the road.
             picture: is-g01-bus
-          - id: a-bowl
-            text: A bowl
-            feedback: A bowl is not in the sky.
+          - id: a-plate
+            text: A plate
+            feedback: A plate stays on the table.
             picture: is-g01-empty-plate
-        unsure: Think of bedtime.
-        hint: Look at the dark sky.
+        unsure: Think of the dark sky.
+        hint: Look up, not down.
       - type: choice
         id: own
         evidence: independent
-        prompt: Rami wakes up. It is light. What is it?
+        prompt: Rami sleeps when it is dark. What can night give?
         options:
-          - id: day
-            text: Day
+          - id: time-to-rest
+            text: Time to rest
             correct: true
-            feedback: Yes. Light means day.
-            picture: is-g01-window-morning
-          - id: night
-            text: Night
-            feedback: Night is dark.
-            picture: is-g01-moon-night
-          - id: dinner
-            text: Dinner
-            feedback: Dinner is food, not light.
-            picture: is-g01-table-food
-        unsure: Think of the sun.
-        hint: Is it light or dark?
+            feedback: Yes. Night is a good time to rest.
+          - id: time-to-see-best
+            text: Time to see best
+            feedback: We see best in the day.
+          - id: time-for-the-bright-sun
+            text: Time for the bright sun
+            feedback: The sun is up in the day.
+        unsure: What do we do at night?
+        hint: Think of bedtime.
         retry:
-          prompt: It is dark and stars show. What is it?
+          prompt: Maya can see to play outside. Which gift helps?
           options:
-            - id: night
-              text: Night
+            - id: daylight
+              text: Daylight
               correct: true
-              feedback: Yes. Stars show at night.
-              picture: is-g01-moon-night
-            - id: day
-              text: Day
-              feedback: Day has the sun.
-              picture: is-g01-sun
-            - id: lunch
-              text: Lunch
-              feedback: Lunch is food.
-              picture: is-g01-rice
+              feedback: Yes. Day helps us see.
+            - id: the-dark
+              text: The dark
+              feedback: Dark makes it harder to see.
+            - id: her-pillow
+              text: Her pillow
+              feedback: A pillow is for resting.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Draw the sun and the moon. Say thank you for each.
+        prompt: Show a day thing and a night thing.
         criteria:
           - I named a day thing.
           - I named a night thing.
 recall:
   - id: is-g01.u1.l3.r1
-    q: What gives light in the day?
+    q: What makes day bright?
     a: The sun.
   - id: is-g01.u1.l3.r2
-    q: What can we see at night?
-    a: The moon and stars.
+    q: What is night good for?
+    a: Rest.
 paper:
   title: On paper
-  text: Fold a paper in two. Draw day and night.
+  text: Fold a paper. Draw day and night.
 band: 1-2
-adult_note: Look out of a window together before you start.
+adult_note: Look out of a window together, if you can.

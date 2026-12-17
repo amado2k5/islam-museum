@@ -2,24 +2,24 @@ id: is-g01.u5
 number: 5
 slug: unit-5
 title: A journey and all five
-question: Where do many Muslims travel?
-intro: Many Muslims travel to Makkah for Hajj. Then we look at all five pillars together.
+question: What are Hajj and all five?
+intro: We meet Hajj, a special journey. Then all five together.
 lessons:
   - is-g01.u5.l1
   - is-g01.u5.l2
   - is-g01.u5.l3
   - is-g01.u5.l4
-likely_error: Every Muslim must travel now.
-repair: The journey is for those who are able.
+likely_error: Every Muslim must go to Makkah now.
+repair: Hajj is for grown-ups who are able.
 summary_points:
-  - Hajj is a journey to Makkah for those able.
-  - There are five pillars in all.
-  - Each one has a picture to help us.
+  - Hajj is a special journey of worship.
+  - Makkah has the Kaaba.
+  - "The five: shahada, salah, zakat, fasting, Hajj."
 key_visual: is-g01-suitcase
 handout:
   title: My five cards
-  task: Draw five small cards. Put one picture on each.
-  needs: Paper and crayons.
+  task: Choose a card for each pillar.
+  needs: Five small papers, with help.
 investigation:
   id: is-g01.u5.inv
   title: The five card path
@@ -31,7 +31,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Draw five cards. Lay them in a path.
+          text: A grown-up draws five simple cards. Lay them in a path.
         - type: figure
           asset: is-g01-suitcase
     - id: make
@@ -39,7 +39,7 @@ investigation:
       minutes: 5
       blocks:
         - type: text
-          text: Walk your finger along and name each.
+          text: Point to each while you hear its name.
         - type: selfcheck
           id: made
           prompt: Tell a grown-up what you made.
@@ -60,114 +60,99 @@ checks:
       - id: is-g01.u5.ca.1
         goal: is-g01.u5.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: What do travellers pack?"
+        rationale: "Lesson 1 of this unit: Which pillar is a special journey?"
         type: choice
-        prompt: What do travellers pack?
+        prompt: Which pillar is a special journey?
         options:
-          - id: a-bag
-            text: A bag
+          - id: hajj
+            text: Hajj
             correct: true
-            feedback: Yes.
-            picture: is-g01-suitcase
-          - id: a-pond
-            text: A pond
-            feedback: A bag holds things.
-            picture: is-g01-tap
-          - id: a-tree
-            text: A tree
-            feedback: A bag holds things.
-            picture: is-g01-plant
-        unsure: Who packs?
-        hint: What holds clothes?
+            feedback: Yes. To Makkah.
+          - id: salah
+            text: Salah
+            feedback: Salah is prayer.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is giving.
+        unsure: Which one travels?
+        hint: Think of the packed bag.
       - id: is-g01.u5.ca.2
         goal: is-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: Hajj is for whom?"
+        rationale: "Lesson 2 of this unit: Where do Muslims go for Hajj?"
         type: choice
-        prompt: Hajj is for whom?
-        options:
-          - id: those-who-are-able
-            text: Those who are able
-            correct: true
-            feedback: Yes.
-            picture: is-g01-suitcase
-          - id: every-baby-now
-            text: Every baby now
-            feedback: Babies are not asked.
-            picture: is-g01-bed
-          - id: only-toys
-            text: Only toys
-            feedback: Toys do not travel.
-            picture: is-g01-ball
-        unsure: Listen to the story.
-        hint: Are all able now?
-      - id: is-g01.u5.ca.3
-        goal: is-g01.u5.o3
-        kind: source
-        rationale: "Lesson 3 of this unit: Where is Hajj, the report's journey?"
-        show: h:bukhari-8
-        type: choice
-        prompt: Where is Hajj, the report's journey?
+        prompt: Where do Muslims go for Hajj?
         options:
           - id: makkah
             text: Makkah
             correct: true
-            feedback: Yes.
-            picture: is-g01-card-makkah
-          - id: a-kitchen
-            text: A kitchen
-            feedback: It is Makkah.
-            picture: is-g01-soup
-          - id: a-toy-box
-            text: A toy box
-            feedback: It is Makkah.
-            picture: is-g01-ball
+            feedback: Yes. The Kaaba is there.
+          - id: a-toy-shop
+            text: A toy shop
+            feedback: Hajj is in Makkah.
+          - id: a-garden-at-home
+            text: A garden at home
+            feedback: Hajj is in Makkah.
         unsure: Which city?
-        hint: Think of the card.
+        hint: Think of the Kaaba.
+      - id: is-g01.u5.ca.3
+        goal: is-g01.u5.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: How many main things does the report name?"
+        show: h:bukhari-8
+        type: choice
+        prompt: How many main things does the report name?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. Five.
+          - id: one
+            text: One
+            feedback: It names five.
+          - id: ten
+            text: Ten
+            feedback: It names five.
+        unsure: Count the cards.
+        hint: Think of the posts.
       - id: is-g01.u5.ca.4
         goal: is-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: The cards are mixed. Which is first?"
+        rationale: "Lesson 4 of this unit: In our row, which comes first?"
         type: choice
-        prompt: The cards are mixed. Which is first?
+        prompt: In our row, which comes first?
         options:
-          - id: saying-belief
-            text: Saying belief
+          - id: the-shahada
+            text: The shahada
             correct: true
-            feedback: Yes.
-            picture: is-g01-speech-bubble
+            feedback: Yes. Belief comes first.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is third.
           - id: hajj
             text: Hajj
-            feedback: Hajj is last.
-            picture: is-g01-suitcase
-          - id: fasting
-            text: Fasting
-            feedback: Fasting is fourth.
-            picture: is-g01-sunset-dates
-        unsure: How does the list start?
-        hint: Think of words.
+            feedback: Hajj is later.
+        unsure: Hear the list again.
+        hint: It is about belief.
       - id: is-g01.u5.ca.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Rami is not able to travel now. Is that all right?"
+        rationale: "Lesson mixed of this unit: Gran cannot travel now. What is true?"
         type: choice
-        prompt: Rami is not able to travel now. Is that all right?
+        prompt: Gran cannot travel now. What is true?
         options:
-          - id: yes
-            text: Yes
+          - id: hajj-is-for-those-who-are-able
+            text: Hajj is for those who are able
             correct: true
-            feedback: Yes. It is for those able.
-            picture: is-g01-bed
-          - id: no-never
-            text: No, never
-            feedback: Hajj is for those able.
-            picture: is-g01-closed-door
-          - id: he-must-walk-far
-            text: He must walk far
-            feedback: Hajj is for those able.
-            picture: is-g01-ball
-        unsure: What did we hear?
-        hint: Is he able?
+            feedback: Yes. Not everyone can go.
+          - id: she-must-travel-today
+            text: She must travel today
+            feedback: It is for those able.
+          - id: hajj-is-not-a-pillar
+            text: Hajj is not a pillar
+            feedback: Hajj is a pillar.
+        unsure: Think of able.
+        hint: What word did we use?
   b:
     id: is-g01.u5.cb
     title: Check B
@@ -175,114 +160,99 @@ checks:
       - id: is-g01.u5.cb.1
         goal: is-g01.u5.o1
         kind: recall
-        rationale: "Lesson 1 of this unit: How many pillars?"
+        rationale: "Lesson 1 of this unit: How many pillars are there?"
         type: choice
-        prompt: How many pillars?
+        prompt: How many pillars are there?
         options:
           - id: five
             text: Five
             correct: true
-            feedback: Yes.
-            picture: is-g01-five-dots
+            feedback: Yes. Five.
           - id: two
             text: Two
-            feedback: Count again.
-            picture: is-g01-two-cups
+            feedback: There are five.
           - id: nine
             text: Nine
-            feedback: Count again.
-            picture: is-g01-empty-plate
-        unsure: How many fingers?
-        hint: Use a hand.
+            feedback: There are five.
+        unsure: Count the cards.
+        hint: Think of the roof posts.
       - id: is-g01.u5.cb.2
         goal: is-g01.u5.o2
         kind: meaning
-        rationale: "Lesson 2 of this unit: The mat means what?"
+        rationale: "Lesson 2 of this unit: The mat card means what?"
         type: choice
-        prompt: The mat means what?
+        prompt: The mat card means what?
         options:
-          - id: prayer
-            text: Prayer
+          - id: salah-the-prayer
+            text: Salah, the prayer
             correct: true
-            feedback: Yes.
-            picture: is-g01-prayer-mat
-          - id: giving
-            text: Giving
-            feedback: The jar means giving.
-            picture: is-g01-coin-jar
-          - id: hajj
-            text: Hajj
+            feedback: Yes. Prayer to Allah.
+          - id: giving-coins
+            text: Giving coins
+            feedback: The jar means zakat.
+          - id: a-journey
+            text: A journey
             feedback: The bag means Hajj.
-            picture: is-g01-suitcase
-        unsure: What lies flat?
+        unsure: Think of the mat.
         hint: Where to pray?
       - id: is-g01.u5.cb.3
         goal: is-g01.u5.o3
         kind: source
-        rationale: "Lesson 3 of this unit: The report names how many main things?"
+        rationale: "Lesson 3 of this unit: Which is named in the report?"
         show: h:bukhari-8
         type: choice
-        prompt: The report names how many main things?
+        prompt: Which is named in the report?
         options:
-          - id: five
-            text: Five
+          - id: fasting-in-ramadan
+            text: Fasting in Ramadan
             correct: true
-            feedback: Yes.
-            picture: is-g01-five-pillars
-          - id: one
-            text: One
-            feedback: It names five.
-            picture: is-g01-apple
-          - id: ten
-            text: Ten
-            feedback: It names five.
-            picture: is-g01-empty-plate
-        unsure: One hand.
-        hint: Count the cards.
+            feedback: Yes. A pillar.
+          - id: packing-shoes
+            text: Packing shoes
+            feedback: Packing is not named.
+          - id: counting-cards
+            text: Counting cards
+            feedback: Counting is not named.
+        unsure: Which month?
+        hint: One of five.
       - id: is-g01.u5.cb.4
         goal: is-g01.u5.o4
         kind: apply
-        rationale: "Lesson 4 of this unit: Which card goes with fasting?"
+        rationale: "Lesson 4 of this unit: When a Ramadan fast ends, what happens?"
         type: choice
-        prompt: Which card goes with fasting?
+        prompt: When a Ramadan fast ends, what happens?
         options:
-          - id: dates-and-water
-            text: Dates and water
+          - id: people-may-eat-and-drink
+            text: People may eat and drink
             correct: true
-            feedback: Yes.
-            picture: is-g01-sunset-dates
-          - id: the-bus
-            text: The bus
-            feedback: A bus is not a pillar.
-            picture: is-g01-bus
-          - id: the-pillow
-            text: The pillow
-            feedback: A pillow is not a pillar.
-            picture: is-g01-pillow
-        unsure: What is eaten?
-        hint: Think of sunset.
+            feedback: Yes. It ends at sunset.
+          - id: people-stop-all-drinking
+            text: People stop all drinking
+            feedback: The fast has ended.
+          - id: hajj-begins-at-once
+            text: Hajj begins at once
+            feedback: Hajj is different.
+        unsure: What did they do at sunset?
+        hint: Think of dates and water.
       - id: is-g01.u5.cb.5
         goal: transfer
         kind: apply
-        rationale: "Lesson mixed of this unit: Which card shows giving to a hungry neighbour?"
+        rationale: "Lesson mixed of this unit: Lina gives a coin to help. Is that zakat?"
         type: choice
-        prompt: Which card shows giving to a hungry neighbour?
+        prompt: Lina gives a coin to help. Is that zakat?
         options:
-          - id: the-jar
-            text: The jar
+          - id: not-always-it-can-be-charity
+            text: Not always, it can be charity
             correct: true
-            feedback: Yes. It is giving.
-            picture: is-g01-coin-jar
-          - id: the-bag
-            text: The bag
-            feedback: That is Hajj.
-            picture: is-g01-suitcase
-          - id: the-words
-            text: The words
-            feedback: That is belief.
-            picture: is-g01-speech-bubble
-        unsure: What holds coins?
-        hint: Who needs help?
+            feedback: Yes. Zakat has rules.
+          - id: yes-every-coin-is-zakat
+            text: Yes, every coin is zakat
+            feedback: Zakat has special rules.
+          - id: no-giving-is-never-kind
+            text: No, giving is never kind
+            feedback: Giving is kind.
+        unsure: What is charity?
+        hint: Zakat is special.
 updated: 2026-12-16
 review:
   status: draft

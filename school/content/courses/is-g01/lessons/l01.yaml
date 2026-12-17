@@ -16,7 +16,10 @@ review:
 terms:
   - id: thankful
     term: thankful
-    plain: glad and saying thank you
+    plain: noticing something good and valuing it
+  - id: allah
+    term: Allah
+    plain: the One God, who made everything
 sources:
   - q:2:172
 steps:
@@ -31,42 +34,41 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Lina say?
+        prompt: Who do Muslims believe gives us good things?
         options:
-          - id: thank-you
-            text: Thank you
+          - id: allah
+            text: Allah
             correct: true
-            feedback: Yes. A thank you shows she is glad.
-            picture: is-g01-heart-card
-          - id: go-away
-            text: Go away
-            feedback: Those words are not glad. Try again.
-            picture: is-g01-closed-door
-          - id: nothing-at-all
-            text: Nothing at all
-            feedback: Lina can say something glad. Look again.
-            picture: is-g01-empty-plate
-        unsure: Imagine a friend gives you a pear.
-        hint: Think of what we say for a gift.
+            feedback: Yes. Muslims believe Allah gives good things.
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon only helps us eat.
+          - id: the-table
+            text: The table
+            feedback: The table only holds the food.
+        unsure: Think of the story.
+        hint: Listen for the One who made everything.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina is hungry. There is warm bread on the table. There are dates and an apple. Muslims believe Allah gives us our food. So Lina feels thankful. Look at the food with your grown-up. Which one do you like?
+        text: Lina sits down to eat. Muslims believe in Allah. Allah made everything. Muslims believe He gives good food. Lina is thankful. A grown-up picks safe food. A grown-up cooked the food too. Lina can thank Allah and the cook. Some say Alhamdulillah. It means praise belongs to Allah.
       - type: gloss
         term: thankful
+      - type: gloss
+        term: allah
       - type: source
         ref: q:2:172
-        teach: Allah gives good food. Eat it, and give thanks to Him.
+        teach: Allah asks believers to thank Him for good food.
       - type: example
-        title: Watch how Lina thanks
+        title: Try it like Lina
         setup: Lina has a bowl of soup.
         moves:
-          - label: Look
-            text: Lina sees the warm soup.
+          - label: Notice
+            text: She sees the warm soup.
           - label: Thank
-            text: She thanks Allah for her soup.
+            text: She thinks, thank You, Allah.
   - id: try
     title: Try
     minutes: 2
@@ -74,7 +76,7 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one is food we can thank for?
+        prompt: Which one can we eat?
         options:
           - id: an-apple
             text: An apple
@@ -83,69 +85,63 @@ steps:
             picture: is-g01-apple
           - id: a-shoe
             text: A shoe
-            feedback: We wear a shoe. We do not eat it.
+            feedback: Shoes are for wearing.
             picture: is-g01-shoes
           - id: a-stone
             text: A stone
             feedback: A stone is not food.
             picture: is-g01-stone
-        unsure: Think of what is in a fruit bowl.
-        hint: Which one can you eat?
+        unsure: Think of a fruit bowl.
+        hint: Which grows on a tree?
       - type: choice
         id: own
         evidence: independent
         prompt: Sami has a glass of milk. What can he do?
         options:
-          - id: thank-allah
-            text: Thank Allah
+          - id: thank-allah-for-it
+            text: Thank Allah for it
             correct: true
-            feedback: Yes. Sami is glad for his milk.
-            picture: is-g01-milk
-          - id: throw-it-away
-            text: Throw it away
-            feedback: Milk is a gift. We care for it.
-            picture: is-g01-spill
-          - id: say-he-is-bored
-            text: Say he is bored
-            feedback: That is not a thank-you. Try again.
-            picture: is-g01-clock-face
-        unsure: What did Lina do with her soup?
-        hint: Milk is good to drink.
+            feedback: Yes. Milk is a good thing.
+          - id: only-say-it-is-white
+            text: Only say it is white
+            feedback: That notices it. Thanks is one step more.
+          - id: wait-for-a-bigger-treat
+            text: Wait for a bigger treat
+            feedback: Small things can be thanked for too.
+        unsure: What did Lina think?
+        hint: Thankful people notice good things.
         retry:
-          prompt: Hana has some rice. What can she do?
+          prompt: Gran gives Hana rice. Who can Hana thank?
           options:
-            - id: thank-allah
-              text: Thank Allah
+            - id: allah-and-gran-too
+              text: Allah, and Gran too
               correct: true
-              feedback: Yes. She is glad for her rice.
-              picture: is-g01-rice
-            - id: kick-the-bowl
-              text: Kick the bowl
-              feedback: Food is a gift. We care for it.
-              picture: is-g01-spill
-            - id: hide-the-spoon
-              text: Hide the spoon
-              feedback: That is not a thank-you.
-              picture: is-g01-spoon
+              feedback: Yes. Thank Allah and the helper.
+            - id: only-the-bowl
+              text: Only the bowl
+              feedback: A bowl did not give or cook.
+            - id: nobody-it-is-just-rice
+              text: Nobody, it is just rice
+              feedback: Rice is a good thing to thank for.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: "Point to one food you like. Say: thank you, Allah."
+        prompt: Think of one food you like. Give thanks for it.
         criteria:
-          - I pointed to a food.
-          - I said a thank-you.
+          - I showed a food.
+          - I thought or said thanks.
 recall:
   - id: is-g01.u1.l1.r1
     q: Who do Muslims thank for food?
     a: Muslims thank Allah.
   - id: is-g01.u1.l1.r2
     q: What is thankful?
-    a: Glad, and saying thank you.
+    a: Noticing something good and valuing it.
 paper:
   title: On paper
-  text: Draw one food. Colour it in. Say thank you to Allah.
+  text: Draw one food you like.
 band: 1-2
-adult_note: Read the story aloud. Have a fruit or bread nearby to point at.
+adult_note: Read aloud. Show a safe fruit, or point at the picture.

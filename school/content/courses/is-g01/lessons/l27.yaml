@@ -3,10 +3,10 @@ unit: is-g01.u7
 number: 27
 slug: taking-turns
 title: Taking turns
-question: How can we share a toy?
+question: How can we share a ball?
 outcome:
   id: is-g01.u7.o3
-  can: pick taking turns
+  can: ask and take turns
 minutes: 6
 updated: 2026-12-16
 review:
@@ -25,48 +25,45 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Two children want one ball.
+        text: Two children want to play with a ball.
       - type: figure
         asset: is-g01-ball
       - type: choice
         id: predict
         evidence: predict
-        prompt: What is fair?
+        prompt: The ball is shared. What is fair?
         options:
-          - id: take-turns
-            text: Take turns
+          - id: agree-to-take-turns
+            text: Agree to take turns
             correct: true
             feedback: Yes. Both get a go.
-            picture: is-g01-clock-face
-          - id: grab-it
-            text: Grab it
-            feedback: Grabbing hurts.
-            picture: is-g01-broken-cup
-          - id: hide-it
-            text: Hide it
-            feedback: Then nobody plays.
-            picture: is-g01-closed-door
-        unsure: One, then one.
+          - id: grab-it-first
+            text: Grab it first
+            feedback: Grabbing is not fair.
+          - id: nobody-may-play
+            text: Nobody may play
+            feedback: Both can enjoy it.
+        unsure: One, then the other.
         hint: How can both play?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina and Sami want the ball. Lina has a turn. Then Sami has a turn. Both are glad. A turn is a small gift. Waiting can be hard. Look at the picture again with your grown-up. Tell your grown-up what you see in it.
+        text: Lina and Sami agree to share. Lina has a turn. Then Sami has a turn. They ask nicely. Some things are private. Ask before using someone's toy. It is fine to say no.
       - type: gloss
         term: turn
       - type: source
         ref: q:2:83
-        teach: Being good to others includes sharing.
+        teach: "A verse says: speak kindly to people."
       - type: example
-        title: Watch how they share
-        setup: There is one ball.
+        title: Try it like Lina
+        setup: There is one shared ball.
         moves:
-          - label: First
-            text: Lina throws it.
-          - label: Next
-            text: Then Sami throws it.
+          - label: Ask
+            text: Shall we take turns?
+          - label: Play
+            text: Lina rolls, then Sami rolls.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: There is one truck. What now?
+        prompt: Which one can roll between two friends?
         options:
-          - id: i-go-then-you
-            text: I go, then you
+          - id: a-ball
+            text: A ball
             correct: true
-            feedback: Yes. Turns.
-            picture: is-g01-toys
-          - id: mine-only
-            text: Mine only
-            feedback: Share the truck.
-            picture: is-g01-closed-door
-          - id: break-it
-            text: Break it
-            feedback: Care for toys.
-            picture: is-g01-broken-cup
-        unsure: And then?
-        hint: Who goes first?
+            feedback: Yes. Take turns rolling it.
+            picture: is-g01-ball
+          - id: a-bed
+            text: A bed
+            feedback: A bed stays put.
+            picture: is-g01-bed
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp stays still.
+            picture: is-g01-lamp
+        unsure: Think of the game.
+        hint: Which one rolls?
       - type: choice
         id: own
         evidence: independent
-        prompt: Hana wants the crayon Maya has.
+        prompt: Hana wants Maya's crayon. What can she do?
         options:
-          - id: ask-and-wait
-            text: Ask and wait
+          - id: ask-maya-and-wait
+            text: Ask Maya and wait
             correct: true
-            feedback: Yes. Kind.
-            picture: is-g01-speech-bubble
-          - id: snatch-it
-            text: Snatch it
+            feedback: Yes. Ask first.
+          - id: take-it-from-her-hand
+            text: Take it from her hand
             feedback: Ask first.
-            picture: is-g01-broken-cup
-          - id: draw-on-maya
-            text: Draw on Maya
-            feedback: Never on people.
-            picture: is-g01-paint
-        unsure: What can you say?
-        hint: Ask with words.
+          - id: keep-it-in-your-pocket
+            text: Keep it in your pocket
+            feedback: It is Maya's.
+        unsure: What do we do first?
+        hint: Whose crayon is it?
         retry:
-          prompt: Your turn is done. What next?
+          prompt: Your turn is over. What next?
           options:
-            - id: give-the-toy-to-a-friend
-              text: Give the toy to a friend
+            - id: let-your-friend-have-a-go
+              text: Let your friend have a go
               correct: true
-              feedback: Yes.
-              picture: is-g01-ball
-            - id: hide-the-toy
-              text: Hide the toy
-              feedback: It is their turn.
-              picture: is-g01-closed-door
-            - id: keep-it-all-day
-              text: Keep it all day
-              feedback: Turns go round.
-              picture: is-g01-clock-face
+              feedback: Yes. Turns go round.
+            - id: hold-it-all-day
+              text: Hold it all day
+              feedback: Sharing means turns.
+            - id: put-it-where-they-cannot-reach
+              text: Put it where they cannot reach
+              feedback: Then they cannot play.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Take turns in one game.
+        prompt: Play one turn game together.
         criteria:
           - I waited my turn.
-          - I passed the toy.
+          - I asked nicely.
 recall:
   - id: is-g01.u7.l3.r1
-    q: What is fair?
-    a: Taking turns.
-  - id: is-g01.u7.l3.r2
     q: What is a turn?
     a: Your time to have a go.
+  - id: is-g01.u7.l3.r2
+    q: What do we do before using a toy?
+    a: Ask.
 paper:
   title: On paper
-  text: Draw two hands-free toys and a clock.
+  text: Draw two balls, one each way.
 band: 1-2
-adult_note: A kitchen timer helps with turns.
+adult_note: No one must lend a personal thing.

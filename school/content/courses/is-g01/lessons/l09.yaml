@@ -6,7 +6,7 @@ title: Five pillars
 question: What are the five pillars?
 outcome:
   id: is-g01.u3.o1
-  can: say that Muslims speak of five main acts
+  can: say that Muslims speak of five pillars
 minutes: 6
 updated: 2026-12-16
 review:
@@ -25,46 +25,43 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: Five posts hold up a roof.
+        text: Five posts help hold up a roof.
       - type: figure
         asset: is-g01-pillars
       - type: choice
         id: predict
         evidence: predict
-        prompt: Count the posts. How many?
+        prompt: How many posts can you count?
         options:
           - id: five
             text: Five
             correct: true
             feedback: Yes. There are five.
-            picture: is-g01-five-dots
           - id: two
             text: Two
-            feedback: Count again with a finger.
-            picture: is-g01-two-cups
+            feedback: Count again, one by one.
           - id: ten
             text: Ten
-            feedback: Count again slowly.
-            picture: is-g01-empty-plate
-        unsure: Start at one end.
-        hint: Point to each one.
+            feedback: Count again, slowly.
+        unsure: Touch each post.
+        hint: Start at one end.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Posts hold up a roof. Muslims speak of five pillars. These are five main acts. One is saying. One is praying. Three more come soon. Look at the picture. Count the posts with your finger. Touch each one.
+        text: Posts help hold up a roof. Muslims speak of five pillars. These are important parts of Islam. They are the shahada, salah and zakat. They are also Ramadan fasting and Hajj. We will meet each one.
       - type: gloss
         term: pillar
       - type: source
         ref: h:bukhari-8
-        teach: Prophet Muhammad named five main things in Islam.
+        teach: Prophet Muhammad said Islam is built on five.
       - type: example
-        title: Watch how we count
-        setup: We have five picture cards.
+        title: Try it together
+        setup: Lay five small blocks in a row.
         moves:
           - label: Point
-            text: Touch one card at a time.
+            text: Touch one block at a time.
           - label: Count
             text: One, two, three, four, five.
   - id: try
@@ -74,12 +71,12 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which holds up a roof?
+        prompt: Which one can hold up a roof?
         options:
           - id: a-post
             text: A post
             correct: true
-            feedback: Yes. A post holds up a roof.
+            feedback: Yes. A strong post can.
             picture: is-g01-pillars
           - id: a-ball
             text: A ball
@@ -87,56 +84,50 @@ steps:
             picture: is-g01-ball
           - id: a-cloud
             text: A cloud
-            feedback: A cloud floats.
+            feedback: A cloud floats in the sky.
             picture: is-g01-rain-cloud
-        unsure: What is strong?
-        hint: Think of a house.
+        unsure: Think of a house.
+        hint: Which one is strong and tall?
       - type: choice
         id: own
         evidence: independent
-        prompt: Muslims speak of how many pillars?
+        prompt: What are the five pillars?
         options:
-          - id: five
-            text: Five
+          - id: important-parts-of-islam
+            text: Important parts of Islam
             correct: true
-            feedback: Yes. Five pillars.
-            picture: is-g01-five-dots
-          - id: one
-            text: One
-            feedback: There are more than one.
-            picture: is-g01-apple
-          - id: three
-            text: Three
-            feedback: Count the cards again.
-            picture: is-g01-dates
-        unsure: How many fingers on a hand?
-        hint: Use one hand.
+            feedback: Yes. Like posts for a roof.
+          - id: five-real-roof-posts-only
+            text: Five real roof posts only
+            feedback: The posts are a picture to help.
+          - id: five-kinds-of-food
+            text: Five kinds of food
+            feedback: They are parts of Islam.
+        unsure: Listen to the story again.
+        hint: Think why posts help a roof.
         retry:
-          prompt: Rami counts cards. What is the last number?
+          prompt: Rami hears there are pillars. How many?
           options:
             - id: five
               text: Five
               correct: true
-              feedback: Yes. Five cards.
-              picture: is-g01-five-dots
+              feedback: Yes. Muslims speak of five.
             - id: seven
               text: Seven
-              feedback: There are five cards.
-              picture: is-g01-clock-face
-            - id: nine
-              text: Nine
-              feedback: There are five cards.
-              picture: is-g01-empty-plate
+              feedback: There are five.
+            - id: three
+              text: Three
+              feedback: There are five.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Hold up one hand. Count five.
+        prompt: Point to five things and count them.
         criteria:
           - I counted five.
-          - I said there are five pillars.
+          - I named one pillar.
 recall:
   - id: is-g01.u3.l1.r1
     q: How many pillars?
@@ -148,4 +139,4 @@ paper:
   title: On paper
   text: Draw five posts under a roof.
 band: 1-2
-adult_note: Count the five cards on fingers, without testing.
+adult_note: Read the five names. No need to remember them yet.

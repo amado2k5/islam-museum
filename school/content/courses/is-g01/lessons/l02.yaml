@@ -44,29 +44,29 @@ steps:
             picture: is-g01-coat
           - id: a-ball
             text: A ball
-            feedback: A ball is for play. It is not a drink.
+            feedback: A ball is for play.
             picture: is-g01-ball
         unsure: What do you drink on a hot day?
-        hint: He is very thirsty.
+        hint: He is hot and thirsty.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: "Sami drinks cool water. Water is a gift. It helps plants grow. It helps us wash our hands. Muslims thank Allah for water. Water keeps you well. Say it with me: thank you."
+        text: Sami drinks cool water. Muslims believe water is a gift from Allah. Water helps us drink. Water helps plants grow. Water and soap help wash muddy hands. Muslims thank Allah for water.
       - type: gloss
         term: gift
       - type: source
         ref: q:16:114
-        teach: Eat the good things Allah gives you. Give thanks for them.
+        teach: Allah says to eat good, allowed food and give thanks.
       - type: example
-        title: Watch how Sami says thank you
-        setup: Sami pours water on a plant.
+        title: Try it like Sami
+        setup: A plant has dry soil.
         moves:
-          - label: Look
-            text: The plant was dry.
-          - label: Thank
-            text: Sami thanks Allah for the water.
+          - label: Check
+            text: Sami asks a grown-up first.
+          - label: Water
+            text: Then he pours a little water.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +74,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which one can water help?
+        prompt: Which living thing needs water to grow?
         options:
           - id: a-plant
             text: A plant
             correct: true
-            feedback: Yes. Plants drink water.
+            feedback: Yes. Plant roots take in water.
             picture: is-g01-plant
           - id: a-book
             text: A book
-            feedback: Water would spoil a book.
+            feedback: A book does not grow.
             picture: is-g01-book
           - id: a-pillow
             text: A pillow
-            feedback: A wet pillow is no fun.
+            feedback: A pillow does not grow.
             picture: is-g01-pillow
         unsure: Think of a garden.
-        hint: Which one drinks?
+        hint: Which one is alive?
       - type: choice
         id: own
         evidence: independent
-        prompt: Hana has muddy hands. What helps?
+        prompt: Hana's hands are muddy. What helps wash them?
         options:
-          - id: water
-            text: Water
+          - id: water-and-soap
+            text: Water and soap
             correct: true
-            feedback: Yes. Water washes hands.
-            picture: is-g01-tap
-          - id: sand
-            text: Sand
-            feedback: Sand would not clean them.
-            picture: is-g01-sand
-          - id: paint
-            text: Paint
-            feedback: Paint would make more mess.
-            picture: is-g01-paint
-        unsure: What comes out of a tap?
+            feedback: Yes. Both help clean her hands.
+          - id: a-dry-cloth-only
+            text: A dry cloth only
+            feedback: A cloth alone leaves some mud.
+          - id: waving-them-in-air
+            text: Waving them in air
+            feedback: The mud would stay on.
+        unsure: What washes mud away?
         hint: Think of the sink.
         retry:
-          prompt: The cat is thirsty. What helps?
+          prompt: Water does more than one thing. Pick two.
           options:
-            - id: water-in-a-bowl
-              text: Water in a bowl
+            - id: drinking-and-growing-plants
+              text: Drinking and growing plants
               correct: true
-              feedback: Yes. Animals need water too.
-              picture: is-g01-cat-bowl
-            - id: a-toy-drum
-              text: A toy drum
-              feedback: A drum does not help thirst.
-              picture: is-g01-drum
-            - id: a-sock
-              text: A sock
-              feedback: A sock is not a drink.
-              picture: is-g01-shoes
+              feedback: Yes. Water does both.
+            - id: drying-and-burning
+              text: Drying and burning
+              feedback: Water makes things wet.
+            - id: reading-and-counting
+              text: Reading and counting
+              feedback: Water cannot read or count.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Pour a little water on a plant. Say thank you to Allah.
+        prompt: Point to two things water does.
         criteria:
-          - I named one thing water does.
-          - I said a thank-you.
+          - I showed one use of water.
+          - I showed another use.
 recall:
   - id: is-g01.u1.l2.r1
-    q: Name one thing water does.
-    a: It helps plants grow, or it helps us wash.
+    q: Name two things water does.
+    a: It helps us drink and helps plants grow.
   - id: is-g01.u1.l2.r2
     q: What is a gift?
     a: Something good that is given.
 paper:
   title: On paper
-  text: Draw a blue drop. Draw what the drop helps.
+  text: Draw a water drop and what it helps.
 band: 1-2
-adult_note: Have a cup of water ready. Let your child hold it with two hands.
+adult_note: Have a clean cup of water ready if you can.

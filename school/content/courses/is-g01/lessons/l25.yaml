@@ -6,7 +6,7 @@ title: A kind word
 question: What is a kind word?
 outcome:
   id: is-g01.u7.o1
-  can: pick a kind word
+  can: pick a kind, honest word
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,12 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: kind-word
-    term: kind word
-    plain: words that make someone glad
+  - id: kind-words
+    term: kind words
+    plain: words that show care and respect
+  - id: salam
+    term: salam
+    plain: a greeting that wishes peace
 sources:
   - q:2:83
 steps:
@@ -25,48 +28,47 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: A friend shows you a picture.
+        text: Hana's friend shows a card.
       - type: figure
         asset: is-g01-heart-card
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which word is kind?
+        prompt: What can Hana say kindly?
         options:
-          - id: well-done
-            text: Well done
+          - id: thank-you-for-showing-me
+            text: Thank you for showing me
             correct: true
-            feedback: Yes. That is kind.
-            picture: is-g01-heart-card
-          - id: go-away
-            text: Go away
-            feedback: That is not kind.
-            picture: is-g01-closed-door
-          - id: ugly
-            text: Ugly
-            feedback: That is not kind.
-            picture: is-g01-broken-cup
-        unsure: Think of how you like to hear.
-        hint: Which makes someone glad?
+            feedback: Yes. It is kind and true.
+          - id: i-do-not-like-you
+            text: I do not like you
+            feedback: That can hurt.
+          - id: give-it-here-now
+            text: Give it here now
+            feedback: Asking gently is better.
+        unsure: How would you like to hear it?
+        hint: Kind words show respect.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Kind words make hearts glad. Hana says well done. Her friend smiles. The Qur'an asks people to speak good words. Kind words cost nothing. Everyone likes to hear them. Look at the picture again with your grown-up.
+        text: Hana's friend shows a card. Hana says, I like the colours. It is true and kind. Many Muslims greet with salam. It wishes peace. Kind words can also say no, gently. No one has to smile back.
       - type: gloss
-        term: kind-word
+        term: kind-words
+      - type: gloss
+        term: salam
       - type: source
         ref: q:2:83
-        teach: The meaning asks people to speak good words.
+        teach: "A verse says: speak kindly to people."
       - type: example
-        title: Watch how Hana speaks
+        title: Try it like Hana
         setup: A friend shows a drawing.
         moves:
           - label: Look
             text: Hana looks carefully.
           - label: Say
-            text: She says, well done.
+            text: Thank you for showing me.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +76,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: A friend made a tower. What can you say?
+        prompt: Which one could you give a friend kindly?
         options:
-          - id: it-is-nice
-            text: It is nice
+          - id: a-heart-card
+            text: A heart card
             correct: true
-            feedback: Yes. Kind and true.
-            picture: is-g01-toys
-          - id: it-is-bad
-            text: It is bad
-            feedback: That hurts.
-            picture: is-g01-closed-door
-          - id: knock-it-over
-            text: Knock it over
-            feedback: That is not kind.
+            feedback: Yes. It can show you care.
+            picture: is-g01-heart-card
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: A broken cup may hurt.
             picture: is-g01-broken-cup
-        unsure: What did Hana say?
-        hint: Which word is glad?
+          - id: an-old-shoe
+            text: An old shoe
+            feedback: Shoes do not show care here.
+            picture: is-g01-shoes
+        unsure: Think of Hana's friend.
+        hint: Which shows care?
       - type: choice
         id: own
         evidence: independent
-        prompt: Sami shares a date. What can you say?
+        prompt: Which greeting wishes peace?
         options:
-          - id: thank-you
-            text: Thank you
+          - id: salam
+            text: Salam
             correct: true
-            feedback: Yes. Kind.
-            picture: is-g01-dates
-          - id: not-that-one
-            text: Not that one
-            feedback: Say thanks first.
-            picture: is-g01-closed-door
-          - id: nothing
-            text: Nothing
-            feedback: A kind word helps.
-            picture: is-g01-empty-plate
-        unsure: What do we say?
-        hint: He shared with you.
+            feedback: Yes. Salam wishes peace.
+          - id: go-quickly
+            text: Go quickly
+            feedback: That is not a greeting.
+          - id: no-more
+            text: No more
+            feedback: That is not a greeting.
+        unsure: Listen to the story.
+        hint: It is one short word.
         retry:
-          prompt: Gran waves. What can you say?
+          prompt: Sami shares a date. You are full.
           options:
-            - id: hello-gran
-              text: Hello Gran
+            - id: no-thank-you-that-is-kind
+              text: No thank you, that is kind
               correct: true
-              feedback: Yes. Kind.
-              picture: is-g01-heart-card
-            - id: leave-me
-              text: Leave me
-              feedback: That is not kind.
-              picture: is-g01-closed-door
-            - id: i-am-busy-now
-              text: I am busy now
-              feedback: Say hello first.
-              picture: is-g01-clock-face
+              feedback: Yes. Polite and honest.
+            - id: throw-it-back-at-him
+              text: Throw it back at him
+              feedback: That can hurt.
+            - id: say-you-hate-dates-loudly
+              text: Say you hate dates loudly
+              feedback: A gentle no is kinder.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Say one kind word to a grown-up.
+        prompt: Say or sign one kind word.
         criteria:
-          - I said a kind word.
-          - I made someone glad.
+          - I chose a kind word.
+          - It was true.
 recall:
   - id: is-g01.u7.l1.r1
-    q: What is a kind word?
-    a: Words that make someone glad.
+    q: What are kind words?
+    a: Words that show care and respect.
   - id: is-g01.u7.l1.r2
-    q: Name one.
-    a: Well done, or thank you.
+    q: What does salam wish?
+    a: Peace.
 paper:
   title: On paper
-  text: Draw a smiling speech bubble.
+  text: Draw a speech bubble.
 band: 1-2
-adult_note: Say the words together with a smile.
+adult_note: A polite no is also fine. Say so.

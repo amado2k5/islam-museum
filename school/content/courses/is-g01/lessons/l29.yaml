@@ -6,7 +6,7 @@ title: The water
 question: What did Lina give?
 outcome:
   id: is-g01.u8.o1
-  can: order three story pictures
+  can: order three story cards
 minutes: 6
 updated: 2026-12-16
 review:
@@ -18,55 +18,52 @@ terms:
     term: first
     plain: what happens before the rest
 sources:
-  - q:2:83
+  - h:bukhari-6021
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: Lina has a big bottle of water.
+        text: Three cards show a made-up story.
       - type: figure
-        asset: is-g01-water-bottle
+        asset: is-g01-story-three
       - type: choice
         id: predict
         evidence: predict
-        prompt: What might she give?
+        prompt: The first card has a bottle. What might happen?
         options:
-          - id: some-water
-            text: Some water
+          - id: someone-shares-water
+            text: Someone shares water
             correct: true
-            feedback: Yes. A cup of water.
-            picture: is-g01-water-glass
-          - id: a-rock
-            text: A rock
-            feedback: A rock is not a gift here.
-            picture: is-g01-stone
-          - id: a-shout
-            text: A shout
-            feedback: Shouting is not a gift.
-            picture: is-g01-drum
-        unsure: What is in the bottle?
-        hint: Who is thirsty?
+            feedback: Yes. Let us find out.
+          - id: someone-buys-a-bus
+            text: Someone buys a bus
+            feedback: Look at the bottle.
+          - id: someone-sleeps-all-day
+            text: Someone sleeps all day
+            feedback: Look at the bottle.
+        unsure: Think of thirst.
+        hint: What is inside a bottle?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina has a big bottle of water. Sami has none. The day is hot. Lina fills a cup. She gives it to Sami. Sami drinks. Look at the three pictures. Point to each one.
+        text: Here is a made-up story. It is a hot day. Lina has a big bottle of water. Sami is thirsty and has none. First, Lina asks a grown-up. Next, she fills a clean cup. Last, Sami drinks.
       - type: gloss
         term: first
       - type: source
-        ref: q:2:83
-        teach: The meaning asks us to be good to others.
+        ref: h:bukhari-6021
+        teach: Prophet Muhammad said every good act is charity.
       - type: example
-        title: Watch the story in order
-        setup: Three pictures tell it.
+        title: Look at the story in order
+        setup: Look at the three cards.
         moves:
           - label: First
-            text: Lina has water.
+            text: Lina has a bottle of water.
           - label: Next
-            text: She gives a cup.
+            text: She pours water into cups.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What happened first?
+        prompt: Which shows how the story starts?
         options:
-          - id: lina-had-water
-            text: Lina had water
+          - id: a-water-bottle
+            text: A water bottle
             correct: true
-            feedback: Yes. That was first.
+            feedback: Yes. Lina has a bottle.
             picture: is-g01-water-bottle
-          - id: sami-drank
-            text: Sami drank
-            feedback: That came later.
-            picture: is-g01-water-glass
-          - id: they-slept
-            text: They slept
-            feedback: Nobody slept.
-            picture: is-g01-bed
-        unsure: What did she have?
-        hint: Start the story.
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp is not in it.
+            picture: is-g01-lamp
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe is not in it.
+            picture: is-g01-shoes
+        unsure: Think of the beginning.
+        hint: What holds the water?
       - type: choice
         id: own
         evidence: independent
-        prompt: What did Lina give?
+        prompt: What did Lina give Sami?
         options:
-          - id: a-cup-of-water
-            text: A cup of water
+          - id: a-clean-cup-of-water
+            text: A clean cup of water
             correct: true
-            feedback: Yes.
-            picture: is-g01-water-glass
-          - id: a-shoe
-            text: A shoe
-            feedback: She gave water.
-            picture: is-g01-shoes
-          - id: a-drum
-            text: A drum
-            feedback: She gave water.
-            picture: is-g01-drum
-        unsure: What did she fill?
-        hint: Sami was thirsty.
+            feedback: Yes. His own clean cup.
+          - id: a-used-cup-to-share
+            text: A used cup to share
+            feedback: A clean cup is safer.
+          - id: a-heavy-rock
+            text: A heavy rock
+            feedback: He was thirsty.
+        unsure: What did she pour?
+        hint: He was thirsty.
         retry:
-          prompt: What came after filling the cup?
+          prompt: What came after Lina filled the cup?
           options:
-            - id: giving-it-to-sami
-              text: Giving it to Sami
+            - id: sami-drank-the-water
+              text: Sami drank the water
               correct: true
-              feedback: Yes.
-              picture: is-g01-two-cups
-            - id: going-to-bed
-              text: Going to bed
-              feedback: No. She gave it.
-              picture: is-g01-bed
-            - id: planting
-              text: Planting
+              feedback: Yes. Then he drank.
+            - id: lina-went-to-sleep
+              text: Lina went to sleep
+              feedback: She gave it to Sami.
+            - id: lina-packed-a-suitcase
+              text: Lina packed a suitcase
               feedback: She gave the cup.
-              picture: is-g01-plant
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell the story with three pictures.
+        prompt: Tell first, next, last with objects.
         criteria:
-          - I put them in order.
-          - I told the story.
+          - I put it in order.
+          - I told one part.
 recall:
   - id: is-g01.u8.l1.r1
     q: What did Lina give?
-    a: A cup of water.
+    a: A clean cup of water.
   - id: is-g01.u8.l1.r2
-    q: Who drank?
+    q: Who drank it?
     a: Sami.
 paper:
   title: On paper
-  text: Draw the cup and the bottle.
+  text: Draw a bottle and two cups.
 band: 1-2
-adult_note: Point to each picture as you read.
+adult_note: "Say: this is a made-up story."

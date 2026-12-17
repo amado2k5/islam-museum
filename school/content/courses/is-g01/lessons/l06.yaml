@@ -33,34 +33,31 @@ steps:
         evidence: predict
         prompt: Why can Sami say thank you?
         options:
-          - id: someone-cared-for-him
-            text: Someone cared for him
+          - id: someone-looked-after-him
+            text: Someone looked after him
             correct: true
             feedback: Yes. Cooking is care.
-            picture: is-g01-heart-card
-          - id: soup-is-a-toy
-            text: Soup is a toy
-            feedback: Soup is food, not a toy.
-            picture: is-g01-ball
-          - id: it-is-night
-            text: It is night
-            feedback: A time of day is not a reason.
-            picture: is-g01-moon-night
+          - id: soup-is-a-round-thing
+            text: Soup is a round thing
+            feedback: That is not why we thank.
+          - id: it-is-a-sunny-day
+            text: It is a sunny day
+            feedback: Weather did not cook it.
         unsure: What did the grown-up do?
-        hint: Who made the soup?
+        hint: Think about the cook.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: A grown-up chops and stirs. The soup smells good. Care takes time. Sami says thank you for the care. Muslims thank Allah and those who care. Who cooks or helps at home? Think of one.
+        text: A grown-up chops and stirs. The soup smells good. Cooking takes time. That is care. Sami says, thank you for cooking. Muslims thank Allah too. A helper may cook, wash or listen.
       - type: gloss
         term: care
       - type: source
         ref: q:31:14
-        teach: Allah asks us to thank Him and our parents.
+        teach: "Allah says: give thanks to Me and your parents."
       - type: example
-        title: Watch how Sami thanks
+        title: Try it like Sami
         setup: The soup is ready.
         moves:
           - label: Think
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which shows care?
+        prompt: What keeps you warm on a cold day?
         options:
-          - id: a-warm-coat-for-cold
-            text: A warm coat for cold
+          - id: a-coat
+            text: A coat
             correct: true
-            feedback: Yes. Someone thought of you.
+            feedback: Yes. A grown-up may find it.
             picture: is-g01-coat
-          - id: a-torn-page
-            text: A torn page
-            feedback: A torn page is not care.
+          - id: a-book
+            text: A book
+            feedback: A book does not warm you.
             picture: is-g01-book
-          - id: an-empty-box
-            text: An empty box
-            feedback: An empty box shows nothing.
+          - id: a-suitcase
+            text: A suitcase
+            feedback: A suitcase holds things.
             picture: is-g01-suitcase
-        unsure: Think of a cold day.
-        hint: Which one keeps you warm?
+        unsure: Think of winter.
+        hint: Which one do you wear?
       - type: choice
         id: own
         evidence: independent
-        prompt: Hana's aunt packs her lunch. What can Hana say?
+        prompt: Hana's aunt packs her lunch. What is that?
         options:
-          - id: thank-you
-            text: Thank you
+          - id: a-way-of-caring
+            text: A way of caring
             correct: true
-            feedback: Yes. That was care.
-            picture: is-g01-lunchbox
-          - id: too-slow
-            text: Too slow
-            feedback: That is not a thank-you.
-            picture: is-g01-clock-face
-          - id: not-now
-            text: Not now
-            feedback: Say thank you instead.
-            picture: is-g01-closed-door
-        unsure: Think of care.
-        hint: The lunch is ready.
+            feedback: Yes. She looks after Hana.
+          - id: a-game-of-hiding
+            text: A game of hiding
+            feedback: Packing lunch feeds Hana.
+          - id: a-way-to-make-noise
+            text: A way to make noise
+            feedback: It is for Hana's lunch.
+        unsure: What is care?
+        hint: Who is being looked after?
         retry:
-          prompt: A neighbour waters your plant. What can you say?
+          prompt: Leo's neighbour waters his plant. What can Leo say?
           options:
-            - id: thank-you
-              text: Thank you
+            - id: thank-you-for-looking-after-it
+              text: Thank you for looking after it
               correct: true
               feedback: Yes. That was care.
-              picture: is-g01-plant
-            - id: go-home
-              text: Go home
-              feedback: Kind words are better.
-              picture: is-g01-closed-door
-            - id: i-forgot
-              text: I forgot
-              feedback: That is not a thank-you.
-              picture: is-g01-spill
+            - id: the-plant-is-green
+              text: The plant is green
+              feedback: True, but no thanks yet.
+            - id: i-could-have-left-it-dry
+              text: I could have left it dry
+              feedback: The neighbour helped the plant.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell a grown-up one thank-you sentence.
+        prompt: Name one way someone looks after you.
         criteria:
-          - I named a care.
-          - I said a thank-you.
+          - I named one way.
+          - I showed thanks.
 recall:
   - id: is-g01.u2.l2.r1
     q: What is care?
     a: Looking after someone.
   - id: is-g01.u2.l2.r2
-    q: Name one care.
-    a: Cooking, washing or helping.
+    q: Name one way to care.
+    a: Cooking soup.
 paper:
   title: On paper
-  text: Draw a care and a thank-you heart.
+  text: Draw one helpful thing.
 band: 1-2
-adult_note: Use any grown-up your child trusts.
+adult_note: Use any safe grown-up your child knows.

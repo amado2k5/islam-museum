@@ -6,7 +6,7 @@ title: Tidy toys
 question: Why tidy toys?
 outcome:
   id: is-g01.u6.o3
-  can: say why a tidy floor helps
+  can: say why a clear path helps
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,59 +14,56 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: tidy
-    term: tidy
-    plain: neat, with things in their place
+  - id: path
+    term: path
+    plain: the way where people walk
 sources:
-  - q:2:83
+  - h:bukhari-2989
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A toy truck sits by the door.
+        text: Blocks and a truck lie on a rug.
       - type: figure
         asset: is-g01-toys
       - type: choice
         id: predict
         evidence: predict
-        prompt: Why move the truck?
+        prompt: If toys lie where people walk, what happens?
         options:
-          - id: so-no-one-trips
-            text: So no one trips
+          - id: someone-could-trip
+            text: Someone could trip
             correct: true
-            feedback: Yes. It keeps people safe.
-            picture: is-g01-toys
-          - id: to-make-noise
-            text: To make noise
-            feedback: Tidying is for safety.
-            picture: is-g01-drum
-          - id: to-lose-it
-            text: To lose it
-            feedback: We put it in its place.
-            picture: is-g01-closed-door
+            feedback: Yes. A clear path is safer.
+          - id: the-toys-grow-bigger
+            text: The toys grow bigger
+            feedback: Toys do not grow.
+          - id: the-room-gets-quieter
+            text: The room gets quieter
+            feedback: Toys do not change sound.
         unsure: What could happen?
-        hint: Who walks by the door?
+        hint: Think about feet.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: A toy by the door can trip a friend. Rami moves it. Now the path is clear. A tidy floor helps everyone. You can put one toy away now. Well done.
+        text: Toys lie on the walking path. A friend might trip. Rami moves them to their box. Now the path is clear. That helps everyone. On stairs, call a grown-up first.
       - type: gloss
-        term: tidy
+        term: path
       - type: source
-        ref: q:2:83
-        teach: The meaning asks people to do good to others.
+        ref: h:bukhari-2989
+        teach: Removing a harmful thing from the way is charity.
       - type: example
-        title: Watch how Rami tidies
-        setup: Blocks are by the stairs.
+        title: Try it like Rami
+        setup: A block is on the floor path.
         moves:
           - label: See
-            text: Rami sees them.
+            text: Rami sees the block.
           - label: Move
-            text: He puts them in a box.
+            text: He puts it in the box.
   - id: try
     title: Try
     minutes: 2
@@ -74,66 +71,60 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Where do blocks go?
+        prompt: Which one could someone trip over?
         options:
-          - id: in-the-box
-            text: In the box
+          - id: toy-blocks
+            text: Toy blocks
             correct: true
-            feedback: Yes. In the box.
+            feedback: Yes. They lie on the floor.
             picture: is-g01-toys
-          - id: on-the-stairs
-            text: On the stairs
-            feedback: Stairs stay clear.
-            picture: is-g01-closed-door
-          - id: in-the-soup
-            text: In the soup
-            feedback: Soup is food.
-            picture: is-g01-soup
-        unsure: Think of the toy box.
-        hint: Where are toys kept?
+          - id: a-cloud
+            text: A cloud
+            feedback: A cloud is in the sky.
+            picture: is-g01-rain-cloud
+          - id: the-moon
+            text: The moon
+            feedback: The moon is far away.
+            picture: is-g01-moon-night
+        unsure: Think of feet.
+        hint: Which one is on the floor?
       - type: choice
         id: own
         evidence: independent
-        prompt: A ball is on the path. What can Hana do?
+        prompt: A ball is in the walking path. What helps?
         options:
-          - id: pick-it-up
-            text: Pick it up
+          - id: put-it-in-its-box
+            text: Put it in its box
             correct: true
             feedback: Yes. The path is clear.
-            picture: is-g01-ball
-          - id: kick-it-high
-            text: Kick it high
-            feedback: It could break things.
-            picture: is-g01-broken-cup
-          - id: leave-it
-            text: Leave it
+          - id: roll-it-to-the-doorway
+            text: Roll it to the doorway
+            feedback: A doorway is a path too.
+          - id: leave-it-in-the-middle
+            text: Leave it in the middle
             feedback: Someone may trip.
-            picture: is-g01-closed-door
-        unsure: What did Rami do?
-        hint: Who walks there?
+        unsure: Where is it kept?
+        hint: Which place keeps feet safe?
         retry:
-          prompt: A shoe is in the way. What can Maya do?
+          prompt: A shoe is on the stairs. What should Maya do?
           options:
-            - id: put-it-by-the-door
-              text: Put it by the door
+            - id: tell-a-grown-up-first
+              text: Tell a grown-up first
               correct: true
-              feedback: Yes. Good place.
-              picture: is-g01-shoes
-            - id: throw-it
-              text: Throw it
-              feedback: Shoes are placed.
-              picture: is-g01-broken-cup
-            - id: hide-it
-              text: Hide it
-              feedback: Keep it where found.
-              picture: is-g01-closed-door
+              feedback: Yes. Stairs need care.
+            - id: run-down-to-grab-it
+              text: Run down to grab it
+              feedback: Running on stairs can hurt.
+            - id: kick-it-down-the-steps
+              text: Kick it down the steps
+              feedback: It could hit someone.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Put one toy in its place.
+        prompt: Put one toy where no one trips.
         criteria:
           - I moved a toy.
           - I said why.
@@ -142,10 +133,10 @@ recall:
     q: Why tidy toys?
     a: So no one trips.
   - id: is-g01.u6.l3.r2
-    q: Where do toys go?
-    a: In their place.
+    q: What if it is on stairs?
+    a: Tell a grown-up.
 paper:
   title: On paper
   text: Draw a clear path.
 band: 1-2
-adult_note: Keep it playful, never a punishment.
+adult_note: Keep it playful. Never a punishment.

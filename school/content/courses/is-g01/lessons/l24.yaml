@@ -6,7 +6,7 @@ title: Care for a plant
 question: How do we care for a plant?
 outcome:
   id: is-g01.u6.o4
-  can: give a plant what it needs
+  can: say what a plant needs
 minutes: 6
 updated: 2026-12-16
 review:
@@ -18,7 +18,7 @@ terms:
     term: plant
     plain: a living thing that grows
 sources:
-  - q:2:83
+  - h:bukhari-2320
 steps:
   - id: home
     title: Home
@@ -31,42 +31,39 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What does it need?
+        prompt: What helps this plant grow?
         options:
           - id: water-and-light
             text: Water and light
             correct: true
-            feedback: Yes. Both help.
-            picture: is-g01-sun
-          - id: a-sock
-            text: A sock
-            feedback: A sock does not help.
-            picture: is-g01-socks
-          - id: a-drum
-            text: A drum
-            feedback: A drum does not help.
-            picture: is-g01-drum
-        unsure: What did we learn about water?
-        hint: What helps plants grow?
+            feedback: Yes. Both help plants.
+          - id: socks-and-a-drum
+            text: Socks and a drum
+            feedback: Plants cannot use those.
+          - id: noise-and-more-noise
+            text: Noise and more noise
+            feedback: Plants need water and light.
+        unsure: What did we learn?
+        hint: Think of rain and sun.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: A plant needs water and light. Noor waters it gently. She puts it by the window. Kind care helps it grow. A plant is alive. We care for it gently. Look at the picture again with your grown-up.
+        text: A plant needs water and light. Noor checks the soil first. Dry soil may need water. A grown-up helps her choose. Too much water can harm it. Caring for living things is good.
       - type: gloss
         term: plant
       - type: source
-        ref: q:2:83
-        teach: Being good to others includes gentle care.
+        ref: h:bukhari-2320
+        teach: Planting something that feeds others counts as charity.
       - type: example
-        title: Watch how Noor cares
-        setup: The soil is dry.
+        title: Try it like Noor
+        setup: Noor looks at the pot.
         moves:
           - label: Touch
-            text: She feels the dry soil.
+            text: With a grown-up, she checks soil.
           - label: Water
-            text: She pours a little water.
+            text: If dry, she adds a little.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: How much water is good?
+        prompt: Which one gives a plant light?
         options:
-          - id: a-little
-            text: A little
+          - id: the-sun
+            text: The sun
             correct: true
-            feedback: Yes. A little is enough.
-            picture: is-g01-water-glass
-          - id: a-flood
-            text: A flood
-            feedback: Too much may harm it.
-            picture: is-g01-spill
-          - id: none-ever
-            text: None ever
-            feedback: Plants need water.
-            picture: is-g01-sand
-        unsure: Think of a sip.
-        hint: Small or big?
+            feedback: Yes. Plants need sunlight.
+            picture: is-g01-sun
+          - id: a-sock
+            text: A sock
+            feedback: A sock gives no light.
+            picture: is-g01-socks
+          - id: a-drum
+            text: A drum
+            feedback: A drum gives no light.
+            picture: is-g01-drum
+        unsure: What shines?
+        hint: Look up to the sky.
       - type: choice
         id: own
         evidence: independent
-        prompt: Where should the plant sit?
+        prompt: The soil is wet. Should Noor add more water?
         options:
-          - id: by-the-window
-            text: By the window
+          - id: wait-and-check-later
+            text: Wait and check later
             correct: true
-            feedback: Yes. It gets light.
-            picture: is-g01-window-morning
-          - id: in-a-dark-box
-            text: In a dark box
-            feedback: Plants need light.
-            picture: is-g01-closed-door
-          - id: in-the-soup
-            text: In the soup
-            feedback: Soup is food.
-            picture: is-g01-soup
-        unsure: Think of sun.
-        hint: Where is the light?
+            feedback: Yes. Too much can harm.
+          - id: pour-the-whole-jug
+            text: Pour the whole jug
+            feedback: A flood can harm it.
+          - id: pour-until-it-overflows
+            text: Pour until it overflows
+            feedback: Too much can harm it.
+        unsure: Check before watering.
+        hint: Is the soil already wet?
         retry:
-          prompt: A leaf is dry. What helps?
+          prompt: Where can a plant get light?
           options:
-            - id: a-bit-of-water
-              text: A bit of water
+            - id: near-a-window
+              text: Near a window
               correct: true
-              feedback: Yes. Water helps.
-              picture: is-g01-water-glass
-            - id: shouting
-              text: Shouting
-              feedback: Shouting does not help.
-              picture: is-g01-drum
-            - id: pulling-it
-              text: Pulling it
-              feedback: Gentle care is best.
-              picture: is-g01-broken-cup
+              feedback: Yes. Windows let light in.
+            - id: inside-a-closed-box
+              text: Inside a closed box
+              feedback: A box is dark.
+            - id: under-the-bed
+              text: Under the bed
+              feedback: It is dark there.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Water a plant with a grown-up.
+        prompt: Check a plant with a grown-up.
         criteria:
-          - I watered gently.
+          - I checked the soil.
           - I named what it needs.
 recall:
   - id: is-g01.u6.l4.r1
     q: What does a plant need?
     a: Water and light.
   - id: is-g01.u6.l4.r2
-    q: How do we water?
-    a: Gently.
+    q: What do we check first?
+    a: The soil.
 paper:
   title: On paper
-  text: Draw a plant with sun and a drop.
+  text: Draw a plant, sun and drop.
 band: 1-2
-adult_note: A cup with a bean is enough.
+adult_note: Use a plant you already have, if any.

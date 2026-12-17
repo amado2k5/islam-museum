@@ -3,10 +3,10 @@ unit: is-g01.u3
 number: 10
 slug: the-words-said
 title: The words we say
-question: What do Muslims say they believe?
+question: What is the shahada?
 outcome:
   id: is-g01.u3.o2
-  can: say that Muslims speak their belief aloud
+  can: say what the shahada is about
 minutes: 6
 updated: 2026-12-16
 review:
@@ -14,9 +14,12 @@ review:
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
   human_review: none
 terms:
-  - id: belief
-    term: belief
-    plain: something you hold to be true
+  - id: shahada
+    term: shahada
+    plain: the Muslim testimony of faith
+  - id: messenger
+    term: messenger
+    plain: one sent by Allah to teach people
 sources:
   - h:bukhari-8
 steps:
@@ -25,48 +28,47 @@ steps:
     minutes: 1
     blocks:
       - type: story
-        text: A grown-up says words in a soft voice.
+        text: A grown-up speaks in a gentle voice.
       - type: figure
         asset: is-g01-speech-bubble
       - type: choice
         id: predict
         evidence: predict
-        prompt: What are words for?
+        prompt: What is the grown-up doing?
         options:
-          - id: saying-aloud
-            text: Saying aloud
+          - id: sharing-words
+            text: Sharing words
             correct: true
-            feedback: Yes. Words are said.
-            picture: is-g01-speech-bubble
-          - id: eating
-            text: Eating
-            feedback: We do not eat words.
-            picture: is-g01-apple
-          - id: wearing
-            text: Wearing
-            feedback: We do not wear words.
-            picture: is-g01-shoes
-        unsure: What do mouths do?
-        hint: We hear them.
+            feedback: Yes. Words can be shared.
+          - id: cooking-soup
+            text: Cooking soup
+            feedback: The picture shows speaking.
+          - id: packing-a-bag
+            text: Packing a bag
+            feedback: The picture shows speaking.
+        unsure: What is in the bubble?
+        hint: Look at the bubble.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Muslims say a belief in words. They say there is one Allah. They say Prophet Muhammad is His messenger. The words are spoken and heard. We say words with our mouths. We hear them with our ears.
+        text: The first pillar is the shahada. It says only Allah is worshipped. It says Prophet Muhammad is His messenger. Muslims believe this in their hearts. They also say it. A grown-up can show how. People may speak, sign or write.
       - type: gloss
-        term: belief
+        term: shahada
+      - type: gloss
+        term: messenger
       - type: source
         ref: h:bukhari-8
-        teach: A report says Islam rests on saying this belief.
+        teach: "The report says: worship only Allah. Prophet Muhammad is the messenger."
       - type: example
-        title: Watch how words are said
-        setup: A grown-up speaks gently.
+        title: Listen together
+        setup: A grown-up explains the two parts.
         moves:
-          - label: Listen
-            text: Hear the words.
-          - label: Keep
-            text: We say them aloud, not draw them.
+          - label: One
+            text: Only Allah should be worshipped.
+          - label: Two
+            text: Prophet Muhammad is Allah's messenger.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +76,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: How are these words shared?
+        prompt: Which picture shows words being shared?
         options:
-          - id: they-are-said-aloud
-            text: They are said aloud
+          - id: a-speech-bubble
+            text: A speech bubble
             correct: true
-            feedback: Yes. We say and hear them.
+            feedback: Yes. It stands for words.
             picture: is-g01-speech-bubble
-          - id: they-are-eaten
-            text: They are eaten
-            feedback: Words are not food.
-            picture: is-g01-bread
-          - id: they-are-thrown
-            text: They are thrown
-            feedback: Words are not thrown.
+          - id: a-plate
+            text: A plate
+            feedback: A plate holds food.
+            picture: is-g01-empty-plate
+          - id: a-ball
+            text: A ball
+            feedback: A ball is for play.
             picture: is-g01-ball
-        unsure: How do we tell a story?
-        hint: Think of your mouth.
+        unsure: Look at the first picture.
+        hint: It comes out when we talk.
       - type: choice
         id: own
         evidence: independent
-        prompt: Who do Muslims say is one?
+        prompt: Who alone do Muslims worship?
         options:
           - id: allah
             text: Allah
             correct: true
-            feedback: Yes. Muslims say Allah is one.
-            picture: is-g01-speech-bubble
-          - id: a-toy
-            text: A toy
-            feedback: The words are about Allah.
-            picture: is-g01-ball
+            feedback: Yes. Only Allah.
           - id: the-sun
             text: The sun
-            feedback: The words are about Allah, not the sun.
-            picture: is-g01-sun
-        unsure: What name did we hear?
-        hint: Listen to the story.
+            feedback: The sun is something Allah made.
+          - id: a-kind-grown-up
+            text: A kind grown-up
+            feedback: We care for people. Worship is for Allah.
+        unsure: Listen to the two parts.
+        hint: Think of the first part.
         retry:
           prompt: Who is Prophet Muhammad, Muslims say?
           options:
             - id: allah-s-messenger
               text: Allah's messenger
               correct: true
-              feedback: Yes. A messenger.
-              picture: is-g01-heart-card
-            - id: a-baker
-              text: A baker
-              feedback: The words say messenger.
-              picture: is-g01-bread
-            - id: a-bus-driver
-              text: A bus driver
-              feedback: The words say messenger.
-              picture: is-g01-bus
+              feedback: Yes. Allah sent him to teach.
+            - id: someone-muslims-worship
+              text: Someone Muslims worship
+              feedback: Muslims worship only Allah.
+            - id: a-baker-in-makkah
+              text: A baker in Makkah
+              feedback: He is Allah's messenger.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Listen to a grown-up say the words.
+        prompt: Listen to the two parts once more.
         criteria:
           - I listened.
-          - I know they are said aloud.
+          - I know it is about Allah and Muhammad.
 recall:
   - id: is-g01.u3.l2.r1
-    q: How are the words shared?
-    a: They are said and heard.
+    q: Who alone do Muslims worship?
+    a: Allah.
   - id: is-g01.u3.l2.r2
-    q: What do Muslims say about Allah?
-    a: Allah is one.
+    q: Who is Prophet Muhammad?
+    a: Allah's messenger.
 paper:
   title: On paper
-  text: Draw an open mouth and a listening ear.
+  text: Draw a heart beside two cards.
 band: 1-2
-adult_note: Say the words for your child. Do not ask them to repeat.
+adult_note: A grown-up reads it. No child has to repeat it.

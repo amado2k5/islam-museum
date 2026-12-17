@@ -6,7 +6,7 @@ title: Little hands
 question: What can little hands do?
 outcome:
   id: is-g01.u6.o1
-  can: choose a helpful job that is safe
+  can: choose a safe helpful job
 minutes: 6
 updated: 2026-12-16
 review:
@@ -18,55 +18,52 @@ terms:
     term: job
     plain: a thing to do to help
 sources:
-  - q:2:83
+  - h:bukhari-6021
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: There are toys on the rug.
+        text: Toys are lying on the rug.
       - type: figure
         asset: is-g01-toys
       - type: choice
         id: predict
         evidence: predict
-        prompt: What can Lina do?
+        prompt: What can Lina do to help?
         options:
-          - id: put-toys-away
-            text: Put toys away
+          - id: put-toys-in-their-box
+            text: Put toys in their box
             correct: true
-            feedback: Yes. That helps.
-            picture: is-g01-toys
-          - id: step-on-them
-            text: Step on them
-            feedback: Toys could break.
-            picture: is-g01-broken-cup
-          - id: hide-them
-            text: Hide them
-            feedback: They go in the box.
-            picture: is-g01-closed-door
-        unsure: What makes a tidy floor?
+            feedback: Yes. That is a kind job.
+          - id: leave-them-for-someone-else
+            text: Leave them for someone else
+            feedback: She can help, too.
+          - id: push-them-under-the-bed
+            text: Push them under the bed
+            feedback: Then they are hard to find.
+        unsure: What makes the floor tidy?
         hint: Where do toys live?
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Lina has small hands. They can do small jobs. She puts toys away. She wipes a spill. That is a kind help. Little jobs can be fun. Ask before you start.
+        text: Lina has small hands. She can do small jobs. She puts toys in the box. Cool water spills. She tells a grown-up first. It is safe, so she wipes it. A kind job is a good act.
       - type: gloss
         term: job
       - type: source
-        ref: q:2:83
-        teach: The meaning asks people to be good to others.
+        ref: h:bukhari-6021
+        teach: Prophet Muhammad said every good act is charity.
       - type: example
-        title: Watch how Lina helps
-        setup: A spill is on the table.
+        title: Try it like Lina
+        setup: Cool water is on the table.
         moves:
-          - label: Get
-            text: Lina gets a cloth.
+          - label: Tell
+            text: Lina tells a grown-up.
           - label: Wipe
-            text: She wipes it up.
+            text: Then she wipes with a cloth.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +71,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: What helps with a spill?
+        prompt: Which one can wipe water?
         options:
           - id: a-cloth
             text: A cloth
             correct: true
-            feedback: Yes. A cloth wipes.
+            feedback: Yes. A cloth soaks water.
             picture: is-g01-cloth
           - id: a-ball
             text: A ball
-            feedback: A ball does not wipe.
+            feedback: A ball does not soak.
             picture: is-g01-ball
-          - id: a-shoe
-            text: A shoe
-            feedback: A shoe does not wipe.
-            picture: is-g01-shoes
-        unsure: What did Lina get?
+          - id: a-drum
+            text: A drum
+            feedback: A drum does not soak.
+            picture: is-g01-drum
+        unsure: Think of Lina.
         hint: What soaks up water?
       - type: choice
         id: own
         evidence: independent
-        prompt: Which is a safe job?
+        prompt: A cup of hot tea spills. What should Lina do?
         options:
-          - id: fold-a-towel
-            text: Fold a towel
+          - id: call-a-grown-up-stay-back
+            text: Call a grown-up, stay back
             correct: true
-            feedback: Yes. That is safe.
-            picture: is-g01-towel
-          - id: light-a-fire
-            text: Light a fire
-            feedback: Fire is for grown-ups.
-            picture: is-g01-lamp
-          - id: climb-high
-            text: Climb high
-            feedback: Climbing is not safe.
-            picture: is-g01-shelf
-        unsure: What can small hands do?
-        hint: Is it safe?
+            feedback: Yes. Hot things are for grown-ups.
+          - id: wipe-it-with-bare-hands
+            text: Wipe it with bare hands
+            feedback: Hot tea can hurt.
+          - id: lift-the-hot-pot
+            text: Lift the hot pot
+            feedback: Grown-ups handle hot things.
+        unsure: Who handles hot things?
+        hint: Is it hot or cool?
         retry:
-          prompt: Which is a safe job too?
+          prompt: Which is a safe job for small hands?
           options:
-            - id: water-a-plant
-              text: Water a plant
+            - id: fold-a-light-towel
+              text: Fold a light towel
               correct: true
-              feedback: Yes. Safe and kind.
-              picture: is-g01-plant
-            - id: cut-with-a-knife
-              text: Cut with a knife
-              feedback: Knives are for grown-ups.
-              picture: is-g01-soup
-            - id: carry-a-hot-pot
-              text: Carry a hot pot
-              feedback: Hot pots are for grown-ups.
-              picture: is-g01-soup
+              feedback: Yes. Safe and useful.
+            - id: stir-a-hot-pan-alone
+              text: Stir a hot pan alone
+              feedback: That needs a grown-up.
+            - id: climb-to-a-high-shelf
+              text: Climb to a high shelf
+              feedback: High places need a grown-up.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Do one safe job and tell a grown-up.
+        prompt: Choose one safe job and tell a grown-up.
         criteria:
           - I chose a safe job.
-          - I told a grown-up.
+          - I asked first.
 recall:
   - id: is-g01.u6.l1.r1
     q: Name a safe job.
     a: Putting toys away.
   - id: is-g01.u6.l1.r2
     q: What if it is hot?
-    a: Ask a grown-up to do it.
+    a: Tell a grown-up.
 paper:
   title: On paper
-  text: Draw your hands and a job.
+  text: Draw your hands helping.
 band: 1-2
-adult_note: Choose a job that fits your child.
+adult_note: Pick a job that suits your child.

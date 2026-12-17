@@ -16,57 +16,57 @@ review:
 terms:
   - id: need
     term: need
-    plain: not having something you must have
+    plain: something important we do not have
 sources:
-  - h:bukhari-8
+  - q:76:8
 steps:
   - id: home
     title: Home
     minutes: 1
     blocks:
       - type: story
-        text: A basket has apples to spare.
+        text: Sami is hungry and has no snack.
       - type: figure
-        asset: is-g01-basket
+        asset: is-g01-empty-plate
       - type: choice
         id: predict
         evidence: predict
-        prompt: Why share the apples?
+        prompt: Sami has no food. What does he need?
         options:
-          - id: someone-has-none
-            text: Someone has none
+          - id: some-bread
+            text: Some bread
             correct: true
-            feedback: Yes. Sharing helps them.
-            picture: is-g01-apple
-          - id: to-make-noise
-            text: To make noise
-            feedback: Sharing is for help.
+            feedback: Yes. Food helps a hungry person.
+            picture: is-g01-bread
+          - id: a-drum
+            text: A drum
+            feedback: A drum does not feed him.
             picture: is-g01-drum
-          - id: to-lose-them
-            text: To lose them
-            feedback: Sharing helps others.
-            picture: is-g01-closed-door
-        unsure: Think of kindness.
-        hint: Who has no apple?
+          - id: a-lamp
+            text: A lamp
+            feedback: A lamp does not feed him.
+            picture: is-g01-lamp
+        unsure: What do we eat?
+        hint: Think of his tummy.
   - id: story
     title: Story
     minutes: 2
     blocks:
       - type: story
-        text: Some people do not have enough. Giving helps them. The Qur'an asks people to speak and act kindly. Kindness and giving fit together. Think of a full basket. Who could share it?
+        text: Sami is hungry. His plate is empty. Lina asks her grown-up. Then she shares some bread. A verse praises people who feed the needy. They do it for love of Allah. Helping can also happen quietly.
       - type: gloss
         term: need
       - type: source
-        ref: h:bukhari-8
-        teach: The meaning asks people to do good and speak kindly.
+        ref: q:76:8
+        teach: A verse praises feeding people in need, for Allah.
       - type: example
-        title: Watch how Lina shares
-        setup: Sami has no apple.
+        title: Try it like Lina
+        setup: Lina sees an empty plate.
         moves:
-          - label: See
-            text: Lina sees he has none.
-          - label: Give
-            text: She gives him one.
+          - label: Ask
+            text: She asks her grown-up first.
+          - label: Share
+            text: They put bread on Sami's plate.
   - id: try
     title: Try
     minutes: 2
@@ -74,78 +74,72 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Who needs help?
+        prompt: Which one can keep someone warm?
         options:
-          - id: sami-with-no-apple
-            text: Sami with no apple
+          - id: a-blanket
+            text: A blanket
             correct: true
-            feedback: Yes. He has none.
-            picture: is-g01-empty-plate
-          - id: a-full-basket
-            text: A full basket
-            feedback: A full basket has enough.
-            picture: is-g01-basket
-          - id: a-shiny-spoon
-            text: A shiny spoon
-            feedback: A spoon needs nothing.
+            feedback: Yes. A blanket warms people.
+            picture: is-g01-blanket
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon helps us eat.
             picture: is-g01-spoon
-        unsure: Look at the plates.
-        hint: Who has nothing?
+          - id: a-ball
+            text: A ball
+            feedback: A ball is for play.
+            picture: is-g01-ball
+        unsure: Which is soft and warm?
+        hint: Think of a cold night.
       - type: choice
         id: own
         evidence: independent
         prompt: Why does Hana give a blanket?
         options:
-          - id: to-keep-someone-warm
-            text: To keep someone warm
+          - id: someone-feels-cold
+            text: Someone feels cold
             correct: true
-            feedback: Yes. It helps them.
-            picture: is-g01-blanket
-          - id: to-make-them-cold
-            text: To make them cold
-            feedback: A blanket warms.
-            picture: is-g01-coat
-          - id: to-hide-it
-            text: To hide it
-            feedback: Giving is open help.
-            picture: is-g01-closed-door
-        unsure: Think of a cold night.
+            feedback: Yes. It meets a need.
+          - id: she-wants-them-to-feel-cold
+            text: She wants them to feel cold
+            feedback: A blanket warms people.
+          - id: so-nobody-can-use-it
+            text: So nobody can use it
+            feedback: A gift is for using.
+        unsure: Who might need it?
         hint: What does a blanket do?
         retry:
-          prompt: Why does Maya share her soup?
+          prompt: Why do some people give, the verse says?
           options:
-            - id: a-friend-is-hungry
-              text: A friend is hungry
+            - id: for-love-of-allah
+              text: For love of Allah
               correct: true
-              feedback: Yes. It helps.
-              picture: is-g01-soup
-            - id: she-likes-noise
-              text: She likes noise
-              feedback: That is not a reason.
-              picture: is-g01-drum
-            - id: it-is-a-game
-              text: It is a game
-              feedback: Sharing is real help.
-              picture: is-g01-ball
+              feedback: Yes. The verse praises that.
+            - id: to-make-people-owe-them
+              text: To make people owe them
+              feedback: The verse says for Allah.
+            - id: to-show-off-a-lot
+              text: To show off a lot
+              feedback: The verse says for Allah.
   - id: my-work
     title: My work
     minutes: 1
     blocks:
       - type: selfcheck
         id: did
-        prompt: Tell a grown-up why sharing helps.
+        prompt: Tell why a person might need help.
         criteria:
           - I said one reason.
-          - I thought of someone in need.
+          - I thought of a need.
 recall:
   - id: is-g01.u4.l2.r1
-    q: Why give?
-    a: To help someone in need.
+    q: Why feed someone?
+    a: They are in need, for Allah.
   - id: is-g01.u4.l2.r2
     q: What is need?
-    a: Not having something you must have.
+    a: Something important we do not have.
 paper:
   title: On paper
-  text: Draw a full basket and an empty bowl.
+  text: Draw a full bowl for a friend.
 band: 1-2
 adult_note: Praise the idea, not the amount.
