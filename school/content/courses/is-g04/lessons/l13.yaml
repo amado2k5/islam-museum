@@ -9,7 +9,7 @@ outcome:
   can: say how a report tells people to begin Ramadan when the sky is clear or cloudy
 minutes: 11
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: ramadan
   term: Ramadan
@@ -104,7 +104,7 @@ steps:
       text: Wait until a clear sky, however long it takes.
       feedback: The report gives a number so that nobody waits without end.
     unsure: Follow the cloud path in the drawing.
-    hint: What number does the report give?
+    hint: Look at what the report says to do when clouds hide the moon.
     reason:
       prompt: Why does the number thirty help?
       options:

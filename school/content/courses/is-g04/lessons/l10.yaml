@@ -9,7 +9,7 @@ outcome:
   can: say what a verse gives the new moons for
 minutes: 11
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: new-moon
   term: new moon
@@ -53,7 +53,7 @@ steps:
   blocks:
   - type: source
     ref: q:2:189
-    teach: The verse says people asked about new moons. The answer is that they are fixed seasons for people and for the pilgrimage. Here seasons means set times or dates, not summer or winter. The rest of the verse is about another matter.
+    teach: The verse says people asked about new moons. The answer is that they are fixed seasons for people and for the pilgrimage. Here seasons means set times or dates, not summer or winter. The rest of the verse says to go into houses by their doors. This lesson does not use it.
     applies: This lesson uses only the first part, about new moons.
   - type: gloss
     term: new-moon

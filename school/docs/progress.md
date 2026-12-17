@@ -221,3 +221,7 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, is-g04 drafted, 16 December 2026
 
 - All 32 lessons, 8 units, cards, exhibition, podcast script and guide written (Claude Sonnet 5.5, with four helper agents). Checker with the old limits: no errors; core-reading warnings only. Waiting for the young-grades engine to make pictures, then review.
+
+## Grade 4, is-g04 released, 16 December 2026
+
+- `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.

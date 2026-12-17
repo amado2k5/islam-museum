@@ -9,7 +9,7 @@ outcome:
   can: point out reading, the Lord who creates and the pen in the meaning of the first words
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
   - { id: lord, term: Lord, plain: "a name for Allah, who made and cares for all" }
   - { id: generous, term: generous, plain: "giving a lot, freely" }
@@ -55,7 +55,7 @@ steps:
         text: |
           The first word in the meaning is Read. It is a command to read or recite. The report tells of no book in his hands.
 
-          Next, the verses speak of the Lord who creates. This means Allah makes things. The old word clot points to the very start of a person's life.
+          Next, the verses speak of the Lord who creates. This means Allah makes things. The old word clot means a tiny clinging thing. It points to the very start of a person's life.
 
           Then the verses speak of teaching. The pen is a tool for writing. With a pen, people can save words and share them.
 

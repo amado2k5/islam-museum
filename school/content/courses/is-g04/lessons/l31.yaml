@@ -9,10 +9,7 @@ outcome:
   can: use the meaning of a verse to think about good work nobody praises
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: believe
   term: believe
@@ -173,5 +170,5 @@ recall:
   q: What does the verse say about their reward?
   a: Allah does not let the reward of good work be lost.
 paper:
-  title: Without a screen
+  title: The jar of good
   text: Draw a jar. Inside, draw small good actions from a story. Under the jar, write Allah keeps the reward of believers' good work.

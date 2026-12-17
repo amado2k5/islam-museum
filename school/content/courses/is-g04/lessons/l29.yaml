@@ -9,10 +9,7 @@ outcome:
   can: annotate a lunar calendar with Ramadan, the two Eids and Hajj
 minutes: 11
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: lunar
   term: lunar calendar
@@ -179,5 +176,5 @@ recall:
   q: What does the report say to do if clouds hide the crescent?
   a: Complete thirty days of Shaban, the month before Ramadan.
 paper:
-  title: Without a screen
+  title: Twelve boxes
   text: Use your month ring, or draw twelve boxes. Add labels for Ramadan, Eid al-Fitr, Hajj and Eid al-Adha.

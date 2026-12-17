@@ -394,3 +394,309 @@ References are by conventional numbering, with online witnesses for reproducibil
 3. Reduce reading and writing burden, use a consistent month vocabulary, and rebuild selected diagrams and assessment choices.
 4. Re-render/review the revised PDF and test all learner interactions, audio/script, accessibility and child comprehension; preserve an issue-to-fix changelog.
 5. No approval or religious certification is given by this report. It is an AI pre-review, not a human scholarly or teaching sign-off.
+
+
+## Second pass: the revised PDF, asked for in the same chat
+
+# IS-G04 — Round 2 targeted review
+
+I checked the revised 358-page PDF against the eleven previous High findings, compared the revised course records with the original PDF, and inspected the relevant revised diagrams, assessments, summaries and podcast.
+
+## 1. Status of previous High findings
+
+| Status | Count |
+|---|---:|
+| Resolved | 4 |
+| Partly resolved | 6 |
+| Not resolved | 1 |
+| **Total** | **11** |
+
+### IS-G04-R1-035 — Ramadan crescent report
+
+**Partly resolved**
+
+**Location:** Lesson 13, `is-g04.u4.l13`, pp. 121–124.
+
+The revised wording says:
+
+> If clouds hide it, complete thirty days of Shaban, the month before Ramadan.
+
+The lesson, diagram and relevant assessment questions now correctly identify Shaban, as specified in Sahih al-Bukhari 1909. [Source](https://beta.sunnah.com/bukhari%3A1909)
+
+However, the generic wording remains in Lesson 29 (pp. 270, 274), the Unit 8 summary (p. 305) and the podcast (p. 312):
+
+> A report says to complete thirty days of the month before.
+
+**Remaining fix:** Replace these occurrences with the explicit reference to Shaban when discussing Bukhari 1909. If teaching the broader rule, cite an appropriate additional report, such as Muslim 1081c. [Source](https://sunnah.com/muslim/13/22)
+
+### IS-G04-R1-037 — Fasting and childhood responsibility
+
+**Resolved**
+
+**Location:** Lesson 14, `is-g04.u4.l14`, p. 128.
+
+> In Sunni teaching, Muslims who are old enough and able must fast Ramadan. Children before puberty do not have to. Some grown-ups have reasons not to fast. This course never asks you to skip food or drink.
+
+The original distinction is now explicit. The adult guide and Unit 4 summary reinforce it, and the revised exercise discourages skipping meals secretly.
+
+### IS-G04-R1-047 — Zakat al-Fitr as an obligation
+
+**Resolved**
+
+**Location:** Lesson 19, `is-g04.u5.l19`, p. 170.
+
+> Prophet Muhammad [honorific sign] made it a duty for Muslims, young and old.
+
+And:
+
+> Adults in a family take care of it.
+
+This corrects the central problem of presenting prescribed charity as merely an optional gift. It is consistent with the substance of Bukhari 1503. [Source](https://sunnah.com/bukhari%3A1503)
+
+There are further qualifications worth adding, identified under the new findings below.
+
+### IS-G04-R1-048 — Zakat al-Fitr timing
+
+**Partly resolved**
+
+**Location:** Lesson 19, `is-g04.u5.l19`, p. 171.
+
+The revised diagram states:
+
+> Last days of Ramadan
+
+> Scholars differ about how early.
+
+This is substantially better than the previous timeline starting after Ramadan had ended. However, its highlighted payment interval still starts in the last days of Ramadan, whereas recognized Sunni opinions permit payment earlier, including from the beginning of Ramadan. [Source](https://www.dar-alifta.org/en/fatwa/details/3528/paying-zakat-ul-fitr-in-cash-instead-of-grains)
+
+**Remaining fix:** Label the highlighted interval as an **example**, rather than appearing to establish the earliest permitted payment time. The assessment can continue asking which example meets the report's instruction to give before Eid prayer.
+
+### IS-G04-R1-049 — Recognized differences concerning Zakat al-Fitr
+
+**Partly resolved**
+
+**Location:** Lesson 19, `is-g04.u5.l19`, p. 170.
+
+> Scholars differ about how early it may be given. They also differ about whether money may be given instead.
+
+This appropriately acknowledges recognized differences. The objectionable recipient-sorting example involving a shop has also been removed.
+
+However:
+
+- The newly added refresher on p. 307 again defines Zakat al-Fitr exclusively as food.
+- The statement about helping people in need remains without its own supporting reference, although Abu Dawud 1609 provides relevant evidence. [Source](https://beta.sunnah.com/abudawud%3A1609)
+
+**Remaining fix:** Make the refresher consistent with Lesson 19 and cite the supporting evidence for the charity's purpose. Detailed eligibility rules can remain outside Grade 4.
+
+### IS-G04-R1-053 — Hajj obligation and maturity
+
+**Partly resolved**
+
+**Location:** Lesson 21, `is-g04.u6.l21`, p. 196.
+
+> Hajj is a duty once in a life, for grown-ups who can. Children do not have this duty.
+
+The annual-obligation error has been corrected, including in the assessment on pp. 222–223.
+
+Two points remain:
+
+- Religious maturity is not necessarily identical to being a grown-up in ordinary English. This is particularly relevant to children approaching puberty.
+- The once-in-a-lifetime teaching has not been given its own hadith reference. Muslim 1337 supports this distinction. [Source](https://beta.sunnah.com/muslim/15/461)
+
+**Remaining fix:** Use wording consistent with the maturity distinction already adopted in Lesson 14, and add the appropriate reference without prescribing a personal duty to the learner.
+
+### IS-G04-R1-054 — Hajj eligibility and disability
+
+**Partly resolved**
+
+**Location:** Lesson 21, `is-g04.u6.l21`, pp. 196–197.
+
+> Help such as a wheelchair or a companion can open a way.
+
+The new sorting example is:
+
+> A woman using a wheelchair, with a helper, money and a safe road.
+
+This is marked as:
+
+> Can find a way.
+
+The disability-related defect has been repaired well.
+
+The remaining concern is that the three-factor diagram still resembles a definitive religious eligibility test rather than an illustration of some practical considerations.
+
+**Remaining fix:** Add one sentence:
+
+> These are examples of things that may affect a journey. They are not a complete list of the conditions for Hajj.
+
+### IS-G04-R1-055 — Incomplete representation of Hajj
+
+**Partly resolved**
+
+**Location:** Lessons 22 and 23, `is-g04.u6.l22` and `is-g04.u6.l23`, pp. 200–211.
+
+The revised diagrams now say:
+
+> Part of the Hajj journey
+
+> More days of worship follow. Not all of Hajj is shown.
+
+The explanation on p. 201 also states:
+
+> Hajj goes on after them, with more worship in Mina and Makkah.
+
+These are good corrections. The route, investigation and calendar ordering are much clearer.
+
+However, the repeated paraphrase of Muslim 1218 still concludes:
+
+> And then on to complete the rites at Mina.
+
+This survives on pp. 201, 207, 221, 290 and 317. The full report describes a more extensive pilgrimage, including worship at Makkah. [Source](https://sunnah.com/muslim%3A1218a)
+
+**Remaining fix:** Globally replace “complete the rites at Mina” with “continue with more of the rites at Mina.” This removes the contradiction between the report summary and the newly corrected teaching diagrams.
+
+### IS-G04-R1-061 — Secrets and child safeguarding
+
+**Resolved**
+
+**Location:** Lesson 25, `is-g04.u7.l25`, p. 233.
+
+> Tell a trusted adult about a secret that worries or confuses you. Also tell if it is about hurting, touching or pictures. Tell if someone says to hide it from grown-ups. Tell even if you promised. It is not your fault. If one adult does not help, tell another.
+
+The revision also includes:
+
+- Safe and fair promises in Lesson 26.
+- Repeated safeguarding instructions in Lesson 28.
+- Fictional names rather than real secrets in the investigation.
+- Correct feedback encouraging the child to tell another adult if necessary.
+
+This is a substantial improvement. The textual finding is resolved, independently of the still-required human safeguarding review.
+
+### IS-G04-R1-076 — Unsupported causal inference from Qur'an 2:185
+
+**Resolved**
+
+**Location:** Lesson 32, `is-g04.u8.l32`, pp. 289–293.
+
+> Ramadan: the Qur’an was revealed in it, and the verse speaks of fasting.
+
+The diagram now uses “and” rather than “so,” and the investigation on p. 294 uses:
+
+> I marked Ramadan because the Qur’an was revealed in it.
+
+The revised approach correctly distinguishes the statements of the verse from a causal inference. [Source](https://quran.com/al-baqarah/185-219)
+
+### IS-G04-R1-093 — Human review of recognized Sunni differences
+
+**Not resolved**
+
+**Location:** Adult guide, `is-g04 adults' guide`, pp. 6–7.
+
+> Sunni Muslims differ on some details, for example how a month is known to begin and how Zakat al-Fitr is given. The course gives no verdict. No scholar has checked that it covers the recognised views.
+
+This is an appropriate and transparent disclosure. The actual lesson revisions also demonstrate improved balance.
+
+However, this finding was a **human verification requirement**, not simply a wording defect. Another AI review cannot close it. It should remain pending in the review register.
+
+---
+
+## 2. New findings introduced by the revision
+
+I identified **five new Medium findings and no new Critical or High findings** in the revised material examined. These do not count residual problems already covered by the previous IDs.
+
+### IS-G04-R2-001 — Medium — New refresher contradicts the improved Zakat al-Fitr lesson
+
+**Location:** Quick refreshers, `is-g04 refreshers`, pp. 307–308.
+
+> A gift is something given freely.
+
+Immediately followed by:
+
+> It is a set gift of food, and a duty for Muslims.
+
+The term “gift” is first defined as voluntary and then reused for an obligation. The exclusive food definition also undermines Lesson 19's newly added acknowledgement of differences concerning monetary payment.
+
+**Proposed fix:**
+
+> A gift is something given freely. Zakat al-Fitr is a special prescribed charity connected with the end of Ramadan. Muslims differ about how it may be given. Adults arrange it.
+
+### IS-G04-R2-002 — Medium — Zakat al-Fitr obligation lacks qualification
+
+**Location:** Lesson 19, `is-g04.u5.l19`, p. 170.
+
+> Prophet Muhammad [honorific sign] made it a duty for Muslims, young and old.
+
+The report does include young and old. However, when teaching the obligation, the course should distinguish being covered by the charity from a child's personal responsibility to pay it. Financial eligibility conditions also exist.
+
+A child from a struggling family should not conclude that they personally owe something their family cannot afford.
+
+**Proposed fix:**
+
+> The report includes both young and old. Adults arrange this charity for their families when its conditions are met. This course does not ask children to pay anything.
+
+This is not a request to introduce detailed zakat jurisprudence into Grade 4.
+
+### IS-G04-R2-003 — Medium — New comforting scenario needs to respect personal boundaries
+
+**Location:** Lesson 4, `is-g04.u1.l4`, p. 26.
+
+> What do you think could help a frightened person first?
+
+Correct answer:
+
+> Stay close and speak kindly.
+
+The feedback rejects leaving someone alone while acknowledging that some people like quiet. The correct response depends on the person's wishes and circumstances. The question supplies insufficient context.
+
+**Proposed fix:**
+
+> Ask whether the person would like you to stay nearby, speak kindly, or get a trusted adult to help.
+
+The historical account itself is now significantly improved: Khadijah's identity, the Prophet's fear and her concrete reassurance are appropriately included.
+
+### IS-G04-R2-004 — Medium — Newly introduced Eid al-Adha explanation needs source attribution
+
+**Location:** Lesson 20, `is-g04.u5.l20`, p. 176.
+
+> Many Muslims remember how Prophet Ibrahim was ready to obey Allah. Many families arrange for an animal to be offered, and share the food.
+
+This is a useful addition, presented without graphic or frightening detail. However, the lesson continues to cite only Bukhari 956, which concerns Eid prayer and addressing the congregation, rather than establishing this explanation.
+
+**Proposed fix:** Add appropriate references to Qur'an 37:102–107 and 22:36–37, with scholar-reviewed, age-appropriate explanatory wording. [Source 1](https://quran.com/en/as-saffat/102-107) [Source 2](https://corpus.quran.com/translation.jsp?chapter=022&verse=037)
+
+Do not expand the lesson into detailed sacrifice instructions.
+
+### IS-G04-R2-005 — Medium — New terminology does not match the displayed verse
+
+**Location:** Lesson 16, `is-g04.u4.l16`, p. 139.
+
+> The first verse calls it the Night of Predestination.
+
+The translation displayed immediately above reads:
+
+> Lo! We revealed it on the Night of Power.
+
+Predestination is an alternative English rendering, not inherently a doctrinal error. However, the explanation inaccurately identifies the wording of the displayed verse and introduces a third, unexplained abstract term alongside *Night of Power* and *Night of Decree*.
+
+**Proposed fix:**
+
+> The translation calls it the Night of Power, also known as the Night of Decree.
+
+## 3. Overall assessment of the revision
+
+| Area | Assessment |
+|---|---|
+| First revelation | Substantially improved |
+| Ramadan and children's fasting | Original major defect corrected |
+| Moon calendar | Improved; repeated wording still needs synchronization |
+| Zakat al-Fitr | Improved; further consistency and qualification needed |
+| Hajj | Substantially improved; remaining source and eligibility precision |
+| Secrets and safeguarding | Substantially improved |
+| Source-based reasoning | Original major defect corrected |
+| Human scholarly verification | Still pending |
+
+The revision addresses the substance of many previous concerns rather than merely rephrasing them. In particular, the safeguarding language and Hajj diagrams are meaningful improvements.
+
+**Review disposition: revision still required.**
+
+This was a targeted regression review, including a comparison of the course records, not a fresh full-page audit of all 358 pages or an independent verification of every religious source. I am not approving is-g04 or certifying its religious accuracy.

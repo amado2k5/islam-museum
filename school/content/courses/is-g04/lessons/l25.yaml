@@ -9,10 +9,7 @@ outcome:
   can: tell something held in trust from something of your own
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: trust
   term: trust
@@ -181,5 +178,5 @@ recall:
   q: Name a trust that is not money.
   a: A borrowed book, a job you agreed to do, a promise, or a happy surprise kept quiet.
 paper:
-  title: Without a screen
+  title: Two shelves
   text: Draw two shelves on paper. Label them Left with me and My own. Draw two things on each shelf. No money or printer is needed.

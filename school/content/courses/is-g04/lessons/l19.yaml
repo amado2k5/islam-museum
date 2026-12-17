@@ -9,10 +9,7 @@ outcome:
   can: say what Zakat al-Fitr is, who it can help and when it is given
 minutes: 11
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g04/review-log.json" }
 terms:
 - id: measure
   term: measure
@@ -65,7 +62,7 @@ steps:
   - type: gloss
     term: barley
   - type: text
-    text: Zakat al-Fitr helps people in need have food for Eid. Adults arrange it for their families when its conditions are met. This course does not ask children to pay anything. Scholars differ about how early it may be given. They also differ about whether money may be given instead. A parent or trusted adult can tell how your family does it.
+    text: Zakat al-Fitr helps people in need have food for Eid. Adults arrange it for their families when its conditions are met. This course does not ask children to pay anything. It is a special charity for the end of Ramadan, not the yearly zakat. Scholars differ about how early it may be given. They also differ about whether money may be given instead. A parent or trusted adult can tell how your family does it.
   - type: example
     title: A worked example
     setup: A pretend family has Zakat al-Fitr ready. When should it be handed on?
@@ -99,7 +96,7 @@ steps:
       text: The family that gives it the day after Eid.
       feedback: By then the Eid prayer has passed.
     unsure: Look at where the prayer sits on the drawing.
-    hint: Ask which family has finished when people go out to pray.
+    hint: Ask when people go out to the prayer.
     reason:
       prompt: Which reason card fits?
       options:
