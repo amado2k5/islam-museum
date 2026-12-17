@@ -690,4 +690,4 @@ New findings introduced by the revision:
 - R2-H01, High, pp176,181,202,247: "Charity is due for each joint of the body every day" and "removing something harmful from the way." Explain that children are not being assigned these duties and must leave dangerous objects to adults.
 - R2-M01, Medium, p224: "They are from him and he is from them." Explain that it expresses closeness and approval, not literal family membership.
 
-It said it accepted the reason for rejecting M22. The course was not approved.
+It said it accepted the reason for rejecting M22. The course was not approved. In the review log the two new findings are HD-G03-R2-H01 and HD-G03-R2-M01.
