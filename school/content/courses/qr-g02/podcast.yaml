@@ -1,15 +1,15 @@
 id: qr-g02.podcast
 episode: QR-G02-EN-01
-course_edition: 2026.12-draft.1
+course_edition: 2026.12-ai.1
 title: Follow and tell
 language: en
 target_minutes: 3
 question: What do al-Falaq and al-Nas ask for?
 summary: Two voices talk about listening and two short surahs.
 key_ideas:
-- We listen calmly and follow right to left.
+- We listen and follow right to left.
 - Al-Falaq asks Allah to keep us safe.
-- Al-Nas asks safety from bad whispers.
+- Al-Nas asks safety from harmful whispering.
 pause_questions:
 - What does al-Falaq ask?
 - Which word repeats in al-Nas?
@@ -36,9 +36,9 @@ chapters:
   - who: guide
     text: A grown-up or teacher recites. We play none.
   - who: guide
-    text: When we hear it, we are calm.
+    text: When we hear it, we pay attention.
   - who: child
-    text: I will sit quietly.
+    text: I will listen.
   - who: guide
     text: Listening is a kind habit. We can ask our questions after the reading ends.
   - who: child
@@ -67,7 +67,7 @@ chapters:
   - qr-g02.u4.l13
   lines:
   - who: guide
-    text: Al-Falaq begins at daybreak.
+    text: Al-Falaq means daybreak.
   - who: child
     text: What is daybreak?
   - who: guide
@@ -77,11 +77,11 @@ chapters:
   - who: child
     text: Safe from what?
   - who: guide
-    text: It names darkness, hidden harm and envy.
+    text: It speaks of darkness, envy and other harms.
   - who: guide
-    text: We stay calm. We ask Allah.
+    text: We ask Allah. It is okay to feel worried.
   - who: child
-    text: And we tell a grown-up if unsure.
+    text: And we tell a grown-up we trust.
   - who: guide
     text: Yes. That is wise.
   - who: child
@@ -112,13 +112,13 @@ chapters:
   - who: child
     text: We ask Him to keep us safe.
   - who: guide
-    text: Yes. A quiet bad idea is a whisper.
+    text: Yes. It asks safety from harmful whispering.
   - who: guide
-    text: We can say no, and tell a grown-up.
+    text: Unkind words can be said. We can say no.
   - who: child
-    text: Does a bad idea make me bad?
+    text: Does a bad thought make me bad?
   - who: guide
-    text: No. Ideas come and go. We choose what we do, and we can ask for help.
+    text: No. Thoughts come and go. We choose what we do.
   - who: child
     text: Which surah shall I follow today?
   - who: guide
@@ -147,6 +147,14 @@ sources:
 disclosure: An AI wrote this script. No teacher or scholar has reviewed it. No recording exists.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

@@ -16,10 +16,10 @@ summary_points:
 - Allah is King of people.
 - Muslims worship Allah only.
 - 'One word repeats: people.'
-key_visual: qr-g02-three-cups
+key_visual: qr-g02-three-verses
 handout:
   title: Count and say
-  task: Lift a finger for each repeated word.
+  task: Count each repeated word in your own way.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: qr-g02.u6.inv
@@ -49,7 +49,7 @@ investigation:
         - i2
         - i3
       why: Lord, King, God.
-      hint: Think of verse one.
+      hint: A grown-up can read the verses.
   - id: step2
     title: Try it
     minutes: 5
@@ -67,14 +67,14 @@ investigation:
         feedback: Yes.
       - id: b
         text: Six
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
-      hint: One for each verse.
-  product: Three fingers.
+        feedback: Count the verse numbers again.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Count the last words.
+  product: Three marks.
   self_check:
   - I counted the word.
-  - I said Lord.
-  - I said King.
+  - I said Lord and King.
+  - I said God.
   paper: Draw three marks.
 checks:
   a:
@@ -94,9 +94,9 @@ checks:
         feedback: Yes.
       - id: b
         text: Morning
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of a busy market.
+        feedback: Al-Nas means people, not morning.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about the surah's name.
     - id: qr-g02.u6.ca.2
       goal: qr-g02.u6.o2
       kind: meaning
@@ -110,8 +110,8 @@ checks:
         feedback: Yes.
       - id: b
         text: A grown-up
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Grown-ups help. The verse speaks of Allah.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of verse two.
     - id: qr-g02.u6.ca.3
       goal: qr-g02.u6.o3
@@ -119,7 +119,7 @@ checks:
       rationale: Checks say Muslims worship Allah only.
       show: q:114:1
       type: choice
-      prompt: This line asks refuge in whom?
+      prompt: Ask a grown-up. Whom do we ask?
       options:
       - id: a
         text: Lord of people
@@ -127,9 +127,9 @@ checks:
         feedback: Yes.
       - id: b
         text: Lord of daybreak
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen for the last word.
+        feedback: That is how al-Falaq begins.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about al-Nas.
     - id: qr-g02.u6.ca.4
       goal: qr-g02.u6.o4
       kind: apply
@@ -143,24 +143,24 @@ checks:
         feedback: Yes.
       - id: b
         text: 'Yes'
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who made the sun?
+        feedback: Muslims worship Allah alone, not the sun.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Whom do Muslims worship?
     - id: qr-g02.u6.ca.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: Is everyone cared for by Allah?
+      prompt: Whose Lord is Allah?
       options:
       - id: a
-        text: Yes, all people
+        text: All people's Lord
         correct: true
         feedback: Yes.
       - id: b
-        text: Only grown-ups
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Only grown-ups' Lord
+        feedback: He is Lord of children too.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the word people.
   b:
     id: qr-g02.u6.cb
@@ -179,9 +179,9 @@ checks:
         feedback: Yes.
       - id: b
         text: Daybreak
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen to each verse end.
+        feedback: Daybreak is in al-Falaq. Try again.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the three verses.
     - id: qr-g02.u6.cb.2
       goal: qr-g02.u6.o2
       kind: meaning
@@ -195,16 +195,16 @@ checks:
         feedback: Yes.
       - id: b
         text: The moon
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who made the moon?
+        feedback: The moon is made by Allah.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of verse three.
     - id: qr-g02.u6.cb.3
       goal: qr-g02.u6.o3
       kind: source
       rationale: Checks say Muslims worship Allah only.
       show: q:114:2
       type: choice
-      prompt: This line names Him as what?
+      prompt: Ask a grown-up. What is He called?
       options:
       - id: a
         text: King of people
@@ -212,9 +212,9 @@ checks:
         feedback: Yes.
       - id: b
         text: Friend of people
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen for the first word.
+        feedback: Verse two says King of mankind.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of verse two.
     - id: qr-g02.u6.cb.4
       goal: qr-g02.u6.o4
       kind: apply
@@ -223,32 +223,40 @@ checks:
       prompt: You see many people. What can you think?
       options:
       - id: a
-        text: Allah cares for all
+        text: Allah is Lord of them all
         correct: true
         feedback: Yes.
       - id: b
         text: Only my family matters
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who made all those people?
+        feedback: Allah is Lord of other people too.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the word all.
     - id: qr-g02.u6.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A friend says people are not all worthy. What do you say?
+      prompt: A new child comes. What is good?
       options:
       - id: a
-        text: All people matter
+        text: Be kind to them
         correct: true
         feedback: Yes.
       - id: b
-        text: Only friends matter
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of Allah as Lord.
+        text: Only be kind to friends
+        feedback: Kindness is for others too.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Allah is Lord of all.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

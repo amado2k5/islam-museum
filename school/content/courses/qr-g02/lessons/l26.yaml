@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -26,7 +34,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A bad idea comes. What helps?
+    prompt: You want to do something unkind. What helps?
     options:
     - id: a
       text: Ask Allah and tell a grown-up
@@ -34,29 +42,29 @@ steps:
       feedback: Yes.
     - id: b
       text: Do it when nobody looks
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Sami went to someone.
+      feedback: Unkind is unkind, even unseen.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of people you trust.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-home
+    asset: qr-g02-chat-bubbles
   - type: story
-    text: 'Verse five says the whisperer whispers into hearts.
+    text: 'Verse five speaks of harmful whispering.
 
 
-      Everyone has ideas sometimes.
+      Sometimes we want to do unkind things.
 
 
-      We can choose the good ones.
+      We can stop and choose again.
 
 
       We can ask Allah to help.
 
 
-      We can tell a trusted grown-up.
+      We can tell a grown-up we trust.
 
 
       Sami wants to hit back.
@@ -68,20 +76,24 @@ steps:
       He tells her how he feels.
 
 
-      She hugs him.
+      She listens to him.
 
 
       Together they find a kind way.
 
 
-      Telling is a brave and kind step.
+      A scary secret is different.
 
 
-      We can try again.'
+      Tell a grown-up about it at once.'
+  - type: figure
+    asset: is-g02-home
+  - type: figure
+    asset: is-g02-door
   - type: verse
     ref: q:114:5
     numbered: true
-    teach: Whispers can come to hearts.
+    teach: Whispereth means whispers. Verse five says into hearts.
   - type: example
     title: Watch how
     setup: Watch how Sami chooses.
@@ -103,20 +115,20 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put these in order.
+    prompt: A secret feels scary. Put these in order.
     items:
     - id: i1
-      text: A bad idea comes
+      text: Something feels wrong
     - id: i2
-      text: Stop and ask Allah
-    - id: i3
       text: Tell a grown-up
+    - id: i3
+      text: No help? Tell another
     orders:
     - - i1
       - i2
       - i3
-    why: Stop, ask, tell.
-    hint: What must happen before you stop?
+    why: Feel, tell, tell again.
+    hint: What do you notice first?
   - type: choice
     id: own
     evidence: independent
@@ -128,44 +140,42 @@ steps:
       feedback: Yes.
     - id: b
       text: Someone you do not know
-      feedback: Look again.
+      feedback: Choose a grown-up you know and trust.
     - id: c
       text: Nobody at all
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: You can tell a grown-up you trust.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Who looks after you?
     retry:
-      prompt: Someone says, "Keep this secret, it is fun." What helps?
+      prompt: A secret makes you feel scared. What helps?
       options:
       - id: a
-        text: Tell a grown-up
+        text: Tell a grown-up right away
         correct: true
         feedback: Yes.
       - id: b
         text: Keep it for now
-        feedback: Look again.
+        feedback: A scary secret is told at once.
       - id: c
-        text: Try it just once
-        feedback: Look again.
+        text: Wait many days
+        feedback: Tell right away.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Name a grown-up you can tell.
+    text: Think of two grown-ups you can tell.
   - type: safety
     title: Stay safe
-    text: Never keep an unsafe secret. Tell a trusted grown-up.
-  - type: figure
-    asset: is-g02-home
+    text: Never keep a scary secret. Tell a grown-up right away.
 recall:
 - id: qr-g02.u7.l26.r1
   q: What helps with a bad idea?
   a: Ask Allah and tell a grown-up.
 - id: qr-g02.u7.l26.r2
-  q: Is everyone tempted sometimes?
-  a: Yes.
+  q: Can you ask for help fast?
+  a: Yes, at any time.
 paper:
   title: Kind choice
   text: Draw a door with a warm light.
-adult_note: Praise your child for telling you.
+adult_note: Thank your child for telling. Agree on two safe adults.

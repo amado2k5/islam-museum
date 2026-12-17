@@ -3,7 +3,7 @@ number: 1
 slug: unit-1
 title: Follow the line
 question: How do we follow a recitation?
-intro: We listen quietly and follow Arabic from right to left.
+intro: We listen and follow Arabic from right to left.
 lessons:
 - qr-g02.u1.l1
 - qr-g02.u1.l2
@@ -12,7 +12,7 @@ lessons:
 likely_error: Thinking we read it left to right.
 repair: Arabic runs right to left.
 summary_points:
-- We listen quietly to the Qur'an.
+- We listen to the Qur'an with care.
 - Arabic runs right to left.
 - Al-Fatihah praises Allah.
 - It asks for the straight path.
@@ -62,13 +62,13 @@ investigation:
       prompt: What do you do?
       options:
       - id: a
-        text: Listen quietly
+        text: Listen to Dad
         correct: true
         feedback: Yes.
       - id: b
-        text: Chat to Sami
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
+        text: Talk over Dad
+        feedback: Talking hides the words.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think about your ears.
   product: A line followed.
   self_check:
@@ -89,13 +89,13 @@ checks:
       prompt: What do we do when Qur'an is recited?
       options:
       - id: a
-        text: Listen quietly
+        text: Listen with care
         correct: true
         feedback: Yes.
       - id: b
-        text: Chat softly
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Talk over it
+        feedback: Talking hides the words.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: What helps your ears?
     - id: qr-g02.u1.ca.2
       goal: qr-g02.u1.o2
@@ -112,8 +112,8 @@ checks:
       - id: b
         text: Left to right
         picture: qr-g02-arrow-left-right
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: That is the English way.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: It differs from English.
     - id: qr-g02.u1.ca.3
       goal: qr-g02.u1.o3
@@ -121,7 +121,7 @@ checks:
       rationale: 'Checks say its theme: praise and asking for guidance.'
       show: q:1:1
       type: choice
-      prompt: This line begins with whose name?
+      prompt: Ask a grown-up to read. Whose name?
       options:
       - id: a
         text: Allah's name
@@ -129,9 +129,9 @@ checks:
         feedback: Yes.
       - id: b
         text: The reader's name
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen to the first words.
+        feedback: The line begins with the name of Allah.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about the first words.
     - id: qr-g02.u1.ca.4
       goal: qr-g02.u1.o4
       kind: apply
@@ -145,8 +145,8 @@ checks:
         feedback: Yes.
       - id: b
         text: On the left
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: English starts there. Arabic starts right.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Remember the arrow.
     - id: qr-g02.u1.ca.5
       goal: transfer
@@ -156,13 +156,13 @@ checks:
       prompt: A recitation starts in the car. What helps?
       options:
       - id: a
-        text: Listen calmly
+        text: Listen to it
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep chatting
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Talk over it
+        feedback: Talking hides the words.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: What do you do at home?
   b:
     id: qr-g02.u1.cb
@@ -181,8 +181,8 @@ checks:
         feedback: Yes.
       - id: b
         text: In the middle
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Arabic starts at one side.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the arrow.
     - id: qr-g02.u1.cb.2
       goal: qr-g02.u1.o2
@@ -196,9 +196,9 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Saying goodbye
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Only asking for food
+        feedback: It praises Allah too.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: It does two things.
     - id: qr-g02.u1.cb.3
       goal: qr-g02.u1.o3
@@ -206,19 +206,19 @@ checks:
       rationale: 'Checks say its theme: praise and asking for guidance.'
       show: q:1:6
       type: choice
-      prompt: This line asks for what?
+      prompt: Ask a grown-up to read. It asks what?
       options:
       - id: a
         text: The straight path
-        picture: hd-g02-path
+        picture: qr-g02-path
         correct: true
         feedback: Yes.
       - id: b
         text: A long sleep
         picture: is-g02-bed
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen for the way.
+        feedback: The line asks for the right way.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of al-Fatihah.
     - id: qr-g02.u1.cb.4
       goal: qr-g02.u1.o4
       kind: apply
@@ -227,13 +227,13 @@ checks:
       prompt: Gran recites. What helps?
       options:
       - id: a
-        text: Sit and listen
+        text: Listen to Gran
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep on playing
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Play a loud game
+        feedback: Loud play hides the words.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: What helps her be heard?
     - id: qr-g02.u1.cb.5
       goal: transfer
@@ -250,11 +250,19 @@ checks:
       - id: b
         text: That is right too
         picture: qr-g02-arrow-left-right
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Arabic goes right to left.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the arrow.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

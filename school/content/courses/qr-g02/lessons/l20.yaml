@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,29 +41,35 @@ steps:
       feedback: Yes.
     - id: b
       text: Ask Allah for a sunny day
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Listen to the word refuge.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-dawn
+    asset: qr-g02-five-verses
   - type: story
     text: 'Al-Falaq has five short verses.
 
 
-      It begins with daybreak.
+      Verse one asks the Lord of daybreak.
 
 
-      It asks Allah to keep us safe.
+      Verse two is about harm from creation.
 
 
-      It names darkness, hidden harm and envy.
+      Verse three is about harm in darkness.
 
 
-      The message is calm: ask for safety.
+      Verse four is one more harm.
+
+
+      Verse five is about envy.
+
+
+      The message is: ask Allah for safety.
 
 
       Sami listens to all five verses.
@@ -64,26 +78,18 @@ steps:
       His dad recites them slowly.
 
 
-      Sami says the message in a short line.
+      Sami says, "Ask Allah to keep us safe."
 
 
-      "Ask Allah to keep us safe."
-
-
-      Dad smiles.
-
-
-      We can say it morning and night.
-
-
-      A short line is enough to tell it.
-
-
-      We can tell it with a calm voice.'
-  - type: verse
-    ref: q:113:1
-    numbered: true
-    teach: Start again at daybreak.
+      Dad smiles.'
+  - type: figure
+    asset: is-g02-dawn
+  - type: figure
+    asset: is-g02-night
+  - type: source
+    ref: q:113:1-5
+    teach_heading: In plain words
+    teach: All five verses. A grown-up recites them slowly.
   - type: example
     title: Watch how
     setup: Watch how Sami tells it.
@@ -92,10 +98,6 @@ steps:
       text: To five verses.
     - label: Say
       text: Ask Allah to keep us safe.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:113:1-5
 - id: try
   title: Try
   minutes: 2
@@ -103,20 +105,20 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put the surah parts in order.
+    prompt: Put these three parts in verse order.
     items:
     - id: i1
-      text: Daybreak
+      text: The Lord of daybreak
     - id: i2
-      text: Darkness coming
+      text: Harm in darkness
     - id: i3
-      text: Envy
+      text: Harm of envy
     orders:
     - - i1
       - i2
       - i3
-    why: Daybreak, darkness, envy.
-    hint: Which one opens the surah?
+    why: Verse one, three, five.
+    hint: Which is in verse one?
   - type: choice
     id: own
     evidence: independent
@@ -128,11 +130,11 @@ steps:
       feedback: Yes.
     - id: b
       text: Stay up all night
-      feedback: Look again.
+      feedback: The message is asking for safety.
     - id: c
       text: Wake up very early
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: The message is asking for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Think about seeking refuge.
     retry:
       prompt: A friend asks what al-Falaq says. What do you say?
@@ -143,18 +145,16 @@ steps:
         feedback: Yes.
       - id: b
         text: It is a story about food
-        feedback: Look again.
+        feedback: It asks Allah for safety.
       - id: c
         text: It only tells about morning
-        feedback: Look again.
+        feedback: It also asks for safety.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say the message in your own words.
-  - type: figure
-    asset: is-g02-dawn
 recall:
 - id: qr-g02.u5.l20.r1
   q: How many verses?

@@ -10,13 +10,22 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- q:114:6
+- q:114:4-6
+- q:72:11
 steps:
 - id: home
   title: Home
@@ -25,7 +34,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: A bad idea can come from others too. What helps?
+    prompt: A friend says to be unkind. What helps?
     options:
     - id: a
       text: Choose kindness
@@ -33,26 +42,26 @@ steps:
       feedback: Yes.
     - id: b
       text: Do what friends say
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: You can think and choose.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: You can think first.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: qr-g02-chat-bubbles
   - type: story
-    text: 'Verse six says a whisper can come from jinn or people.
+    text: 'Verse six names jinn and people.
 
 
       Jinn are unseen beings the Qur''an names.
 
 
-      We do not describe them.
+      We do not describe or draw them.
 
 
-      People can also say unkind things.
+      People can say unkind things.
 
 
       We ask Allah to keep us safe.
@@ -74,10 +83,14 @@ steps:
 
 
       That is kind.'
+  - type: figure
+    asset: is-g02-books
+  - type: figure
+    asset: is-g02-door
   - type: verse
     ref: q:114:6
     numbered: true
-    teach: The verse names jinn and people.
+    teach: Jinn and mankind are named here.
   - type: example
     title: Watch how
     setup: Watch how Omar says no.
@@ -88,6 +101,14 @@ steps:
       text: '"No."'
     - label: Go
       text: To a teacher.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:4-6
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:72:11
 - id: try
   title: Try
   minutes: 2
@@ -126,12 +147,12 @@ steps:
       feedback: Yes.
     - id: b
       text: Trees and birds
-      feedback: Look again.
+      feedback: Read the verse for who is named.
     - id: c
       text: Sun and moon
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: One of them is us.
+      feedback: Read the verse for who is named.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Ask a grown-up to read verse six.
     retry:
       prompt: A friend says, "Tease her." What do you do?
       options:
@@ -141,10 +162,10 @@ steps:
         feedback: Yes.
       - id: b
         text: Tease her a little
-        feedback: Look again.
+        feedback: Even a little can hurt.
       - id: c
         text: Laugh along
-        feedback: Look again.
+        feedback: Laughing can still hurt.
 - id: my-work
   title: My work
   minutes: 1
@@ -154,11 +175,9 @@ steps:
   - type: safety
     title: Stay safe
     text: If someone asks you to hurt another, tell a grown-up.
-  - type: figure
-    asset: is-g02-window-light
 recall:
 - id: qr-g02.u7.l27.r1
-  q: Can unkind ideas come from people?
+  q: Can people say unkind things?
   a: Yes.
 - id: qr-g02.u7.l27.r2
   q: What can we do?
@@ -166,4 +185,4 @@ recall:
 paper:
   title: Say no
   text: Draw a red circle for stop.
-adult_note: Speak calmly about pressure from friends.
+adult_note: 'Do not describe jinn. Not all jinn are bad: see 72:11.'

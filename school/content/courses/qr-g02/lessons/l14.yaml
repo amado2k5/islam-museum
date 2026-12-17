@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,9 +41,9 @@ steps:
       feedback: Yes.
     - id: b
       text: The morning sun
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Who made the morning?
+      feedback: The sun is made. We ask Allah.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about al-Falaq.
 - id: story
   title: Story
   minutes: 2
@@ -49,31 +57,35 @@ steps:
       We ask Allah, Lord of daybreak.
 
 
-      Lord means the One who cares and rules.
+      Lord means the One who made us.
 
 
-      He made the morning.
+      He cares for us.
 
 
       When we feel unsure, we ask Him.
 
 
-      We also tell a grown-up.
+      We also tell a grown-up we trust.
 
 
-      Sami wakes before the others.
+      Sami wakes early.
 
 
       He sees light at the window.
 
 
-      He remembers to ask Allah.
+      He asks Allah for safety.
 
 
       Then he calls his mum.
 
 
       We can ask in the morning or night.'
+  - type: figure
+    asset: is-g02-bed
+  - type: figure
+    asset: is-g02-home
   - type: verse
     ref: q:113:1
     numbered: true
@@ -126,12 +138,12 @@ steps:
       feedback: Yes.
     - id: b
       text: The sun itself
-      feedback: Look again.
+      feedback: The sun is made. We ask Allah.
     - id: c
       text: A lamp
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Who made the daybreak?
+      feedback: A lamp is a thing. It cannot hear.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about verse one.
     retry:
       prompt: A child feels unsure at night. What helps?
       options:
@@ -141,10 +153,10 @@ steps:
         feedback: Yes.
       - id: b
         text: Keep it to yourself
-        feedback: Look again.
+        feedback: A grown-up you trust can help.
       - id: c
-        text: Wait without telling anyone
-        feedback: Look again.
+        text: Wait and tell nobody
+        feedback: Telling someone helps.
 - id: my-work
   title: My work
   minutes: 1
@@ -153,9 +165,7 @@ steps:
     text: Say "I ask the Lord of daybreak."
   - type: safety
     title: Stay safe
-    text: If you feel unsafe, tell a trusted grown-up straight away.
-  - type: figure
-    asset: is-g02-dawn
+    text: If you feel unsafe, tell a grown-up you trust straight away.
 recall:
 - id: qr-g02.u4.l14.r1
   q: Whom do we ask?

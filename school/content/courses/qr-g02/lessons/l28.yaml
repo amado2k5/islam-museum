@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,15 +41,15 @@ steps:
       feedback: Yes.
     - id: b
       text: Ask for sweet food
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Listen for the word refuge.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: qr-g02-six-verses
   - type: story
     text: 'Al-Nas has six short verses.
 
@@ -49,19 +57,16 @@ steps:
       It asks the Lord, King and God of people.
 
 
-      It asks to be kept safe from bad whispers.
+      It asks safety from harmful whispering.
 
 
       We can follow it with a finger.
 
 
-      Its message is safety from unkind ideas.
-
-
       Lina listens to all six.
 
 
-      She claps for al-nas.
+      She waits until the end.
 
 
       She says, "Ask Allah to keep us safe."
@@ -77,10 +82,14 @@ steps:
 
 
       It is a surah we can return to.'
-  - type: verse
-    ref: q:114:1
-    numbered: true
-    teach: Start again and follow each verse.
+  - type: figure
+    asset: qr-g02-names-three
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: source
+    ref: q:114:1-6
+    teach_heading: In plain words
+    teach: All six verses. A grown-up recites them slowly.
   - type: example
     title: Watch how
     setup: Watch how Lina tells it.
@@ -89,10 +98,6 @@ steps:
       text: Six verses.
     - label: Say
       text: Ask Allah to keep us safe.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:114:1-6
 - id: try
   title: Try
   minutes: 2
@@ -112,7 +117,7 @@ steps:
     - - i1
       - i2
       - i3
-    why: Names, then whisperer, then who.
+    why: Names, whisperer, then who.
     hint: How does the surah begin?
   - type: choice
     id: own
@@ -120,17 +125,17 @@ steps:
     prompt: What is the message?
     options:
     - id: a
-      text: Ask Allah to keep us safe from bad whispers
+      text: Ask Allah to keep us safe from harmful whispering
       correct: true
       feedback: Yes.
     - id: b
       text: Ask Allah for more friends
-      feedback: Look again.
+      feedback: The surah asks for safety.
     - id: c
       text: Ask Allah for a new day
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think about the whisperer.
+      feedback: The surah asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word refuge.
     retry:
       prompt: A friend asks what al-Nas says. What do you say?
       options:
@@ -140,25 +145,23 @@ steps:
         feedback: Yes.
       - id: b
         text: It asks Allah for food
-        feedback: Look again.
+        feedback: It asks for safety.
       - id: c
         text: It asks Allah for a sunny day
-        feedback: Look again.
+        feedback: It asks for safety.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Tell the message of al-Nas.
-  - type: figure
-    asset: is-g02-window-light
 recall:
 - id: qr-g02.u7.l28.r1
   q: How many verses?
   a: Six.
 - id: qr-g02.u7.l28.r2
   q: What does it ask?
-  a: Safety from bad whispers.
+  a: Safety from harmful whispering.
 paper:
   title: Safe circle
   text: Draw a circle with a small lamp.

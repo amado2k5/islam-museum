@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -22,10 +30,12 @@ steps:
   title: Home
   minutes: 1
   blocks:
+  - type: figure
+    asset: qr-g02-family-loops
   - type: choice
     id: home
     evidence: predict
-    prompt: Sad and dad look alike. What is different?
+    prompt: Look at two long loops. What is different?
     options:
     - id: a
       text: One has a dot
@@ -33,17 +43,20 @@ steps:
       feedback: Yes.
     - id: b
       text: The ink colour
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Colour does not name a letter.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Look closely at both loops.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-letter-sad
+    asset: qr-g02-family-loops
   - type: story
-    text: 'Sad and dad have a round loop.
+    text: 'Sad and dad start with a long loop.
+
+
+      After the loop comes a round bowl.
 
 
       Sad has no dot.
@@ -52,13 +65,10 @@ steps:
       Dad has one dot above.
 
 
-      They both sit on the line.
+      A ring alone is not the letter.
 
 
-      A loop is like a small ring.
-
-
-      Omar draws a loop in sand.
+      Omar traces the whole letter in sand.
 
 
       He says sad.
@@ -70,39 +80,34 @@ steps:
       His mother nods.
 
 
-      Two loops, one dot.
-
-
       Look at the loop first.
 
 
       Then look above it for a dot.
 
 
-      Say the name of each letter.
-
-
-      Try each one in the air.
-
-
-      Go slowly and enjoy it.'
+      Try each one in the air.'
+  - type: figure
+    asset: qr-g02-letter-sad
+  - type: figure
+    asset: qr-g02-letter-dad
   - type: words
     title: Words to see
     entries:
     - sad
     - dad
+  - type: verse
+    ref: q:1:6
+    numbered: true
+    teach: Word two has sad. A grown-up can point.
   - type: example
     title: Watch how
     setup: Watch how to tell them apart.
     moves:
     - label: Loop
-      text: Find the ring.
+      text: Find the long loop.
     - label: Dot
       text: Only dad has one.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:1:6
 - id: try
   title: Try
   minutes: 2
@@ -133,7 +138,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which loop has a dot?
+    prompt: Which of these loops has a dot?
     options:
     - id: a
       text: dad
@@ -143,15 +148,15 @@ steps:
     - id: b
       text: sad
       picture: qr-g02-letter-sad
-      feedback: Look again.
+      feedback: 'That is sad: a long loop, no dot.'
     - id: c
       text: dal
       picture: qr-g02-letter-dal
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: 'That is dal: a bend, no dot.'
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Think of the two loops.
     retry:
-      prompt: Which loop has no dot?
+      prompt: Which of these loops has no dot?
       options:
       - id: a
         text: sad
@@ -161,11 +166,11 @@ steps:
       - id: b
         text: dad
         picture: qr-g02-letter-dad
-        feedback: Look again.
+        feedback: 'That is dad: a long loop, one dot.'
       - id: c
         text: kha
         picture: qr-g02-letter-kha
-        feedback: Look again.
+        feedback: 'That is kha: a dot on top.'
 - id: my-work
   title: My work
   minutes: 1
@@ -178,7 +183,7 @@ recall:
   a: dad.
 - id: qr-g02.u3.l12.r2
   q: What shape do they share?
-  a: A round loop.
+  a: A long loop and a bowl.
 paper:
   title: Loops
   text: Draw two loops, one with a dot.

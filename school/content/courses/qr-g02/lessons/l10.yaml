@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -22,10 +30,12 @@ steps:
   title: Home
   minutes: 1
   blocks:
+  - type: figure
+    asset: qr-g02-family-slides
   - type: choice
     id: home
     evidence: predict
-    prompt: Two letters slide down. What tells them apart?
+    prompt: Look at two slides. What tells them apart?
     options:
     - id: a
       text: A dot above
@@ -33,15 +43,15 @@ steps:
       feedback: Yes.
     - id: b
       text: The ink colour
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Colour does not name a letter.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Look closely at both slides.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-letter-ra
+    asset: qr-g02-family-slides
   - type: story
     text: 'Ra and zay slide down below the line.
 
@@ -86,11 +96,19 @@ steps:
 
 
       Try it again.'
+  - type: figure
+    asset: qr-g02-letter-ra
+  - type: figure
+    asset: qr-g02-letter-zay
   - type: words
     title: Words to see
     entries:
     - ra
     - zay
+  - type: verse
+    ref: q:1:3
+    numbered: true
+    teach: Words one and two have ra.
   - type: example
     title: Watch how
     setup: Watch the slide.
@@ -99,10 +117,6 @@ steps:
       text: The shape slides.
     - label: Dot
       text: Zay has one.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:1:3
 - id: try
   title: Try
   minutes: 2
@@ -133,7 +147,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which slide has a dot?
+    prompt: Which of these slides has a dot?
     options:
     - id: a
       text: zay
@@ -143,15 +157,15 @@ steps:
     - id: b
       text: ra
       picture: qr-g02-letter-ra
-      feedback: Look again.
+      feedback: 'That is ra: a slide, no dot.'
     - id: c
       text: dal
       picture: qr-g02-letter-dal
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: 'That is dal: a bend, no dot.'
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Think of the two slides.
     retry:
-      prompt: Which slide has no dot?
+      prompt: Which of these slides has no dot?
       options:
       - id: a
         text: ra
@@ -161,11 +175,11 @@ steps:
       - id: b
         text: zay
         picture: qr-g02-letter-zay
-        feedback: Look again.
+        feedback: 'That is zay: a slide with a dot.'
       - id: c
         text: jim
         picture: qr-g02-letter-jim
-        feedback: Look again.
+        feedback: 'That is jim: a dot inside the hook.'
 - id: my-work
   title: My work
   minutes: 1

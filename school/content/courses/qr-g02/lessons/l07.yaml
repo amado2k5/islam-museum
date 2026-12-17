@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,15 +41,15 @@ steps:
       feedback: Yes.
     - id: b
       text: Yes, the same
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Dots can change the letter.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Picture a boat with each.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-letter-ba
+    asset: qr-g02-dot-ba
   - type: story
     text: 'Dots matter in Arabic.
 
@@ -52,25 +60,22 @@ steps:
       A dot can be above or below.
 
 
-      Look at the word numbered three.
+      Count only dots that belong to letters.
 
 
-      It has one dot, under ba.
+      Other small marks help the reader.
 
 
-      Sami counts with his finger.
+      Sami finds the word numbered three.
+
+
+      It has ba with one dot under.
+
+
+      Sami touches that dot once.
 
 
       A grown-up counts with him.
-
-
-      Each dot is part of a letter.
-
-
-      Careful eyes read well.
-
-
-      Small things can matter.
 
 
       First find the shape of the letter.
@@ -79,14 +84,15 @@ steps:
       Then look above it and below it.
 
 
-      Touch each dot just once.
-
-
       Say the number out loud.'
+  - type: figure
+    asset: qr-g02-dot-counts
+  - type: figure
+    asset: qr-g02-family-boats
   - type: verse
     ref: q:1:2
     numbered: true
-    teach: Count the dots in the words of this line.
+    teach: Look at word three. Find the dot under ba.
   - type: example
     title: Watch how
     setup: Watch how to count.
@@ -119,7 +125,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which letter shape has two dots?
+    prompt: Which of these letters has two dots?
     options:
     - id: a
       text: ta
@@ -129,15 +135,15 @@ steps:
     - id: b
       text: ba
       picture: qr-g02-letter-ba
-      feedback: Look again.
+      feedback: 'That is ba: one dot under.'
     - id: c
       text: ha
       picture: qr-g02-letter-ha
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: 'That is hook ha: it has no dot.'
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Look over each shape.
     retry:
-      prompt: Which letter has one dot?
+      prompt: Which of these letters has one dot?
       options:
       - id: a
         text: ba
@@ -147,11 +153,11 @@ steps:
       - id: b
         text: ta
         picture: qr-g02-letter-ta
-        feedback: Look again.
+        feedback: 'That is ta: two dots above.'
       - id: c
         text: tha
         picture: qr-g02-letter-tha
-        feedback: Look again.
+        feedback: 'That is tha: three dots above.'
 - id: my-work
   title: My work
   minutes: 1
@@ -168,4 +174,4 @@ recall:
 paper:
   title: Dot count
   text: Draw one, two and three dots.
-adult_note: Count dots together on a line.
+adult_note: Count only letter dots. Small marks help the reader.

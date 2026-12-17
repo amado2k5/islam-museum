@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,26 +41,29 @@ steps:
       feedback: Yes.
     - id: b
       text: On the left
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: English starts there. Arabic starts right.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: It differs from English.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-arrow-right-left
+    asset: qr-g02-word-boxes
   - type: story
-    text: 'This line has several words.
+    text: 'This verse has several words.
 
 
       Each word has a number.
 
 
-      Start at number one on the right.
+      The top words are the opening.
 
 
-      Say the number as you touch it.
+      Start below them, at word one.
+
+
+      It is on the right side.
 
 
       A grown-up recites slowly.
@@ -64,25 +75,23 @@ steps:
       Lina finds number one.
 
 
-      It is on the right.
-
-
       She moves to number two.
 
 
       She reaches the end.
 
 
-      Do not rush from word to word.
+      No need to stop at numbers.
 
 
-      Stop at each number you see.
+      Then try it one more time.
 
 
-      Listen for the reader to go on.
-
-
-      Then try it one more time.'
+      Point gently while you listen.'
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: figure
+    asset: qr-g02-finger-end
   - type: verse
     ref: q:113:1
     numbered: true
@@ -115,7 +124,7 @@ steps:
       - i2
       - i3
     why: One, two, then the end.
-    hint: Which number comes first?
+    hint: Think how we count.
   - type: choice
     id: own
     evidence: independent
@@ -127,11 +136,11 @@ steps:
       feedback: Yes.
     - id: b
       text: From left to right
-      feedback: Look again.
+      feedback: That is the English way.
     - id: c
       text: Down the page
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Stay on the line until it ends.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Remember where Arabic starts.
     retry:
       prompt: A word is number one. Where is it?
@@ -142,18 +151,16 @@ steps:
         feedback: Yes.
       - id: b
         text: At the left side
-        feedback: Look again.
+        feedback: Arabic starts on the other side.
       - id: c
         text: In the middle
-        feedback: Look again.
+        feedback: Arabic starts at one side.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Point to word one, then follow.
-  - type: figure
-    asset: qr-g02-arrow-right-left
 recall:
 - id: qr-g02.u4.l16.r1
   q: Where is word one?

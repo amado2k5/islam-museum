@@ -46,8 +46,8 @@ investigation:
       - id: b
         text: dal
         picture: qr-g02-letter-dal
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is dal: a bend, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above each bend.
   - id: step2
     title: Try it
@@ -68,14 +68,14 @@ investigation:
       - id: b
         text: sin
         picture: qr-g02-letter-sin
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is sin: teeth and no dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above the teeth.
   product: Matched pairs.
   self_check:
   - I matched bends.
   - I matched teeth.
-  - I matched loops.
+  - I drew one pair.
   paper: Draw one pair.
 checks:
   a:
@@ -97,8 +97,8 @@ checks:
       - id: b
         text: dal
         picture: qr-g02-letter-dal
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is dal: a bend, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above both.
     - id: qr-g02.u3.ca.2
       goal: qr-g02.u3.o2
@@ -115,8 +115,8 @@ checks:
       - id: b
         text: ra
         picture: qr-g02-letter-ra
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is ra: a slide, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above both.
     - id: qr-g02.u3.ca.3
       goal: qr-g02.u3.o3
@@ -124,7 +124,7 @@ checks:
       rationale: Checks sort sin and shin.
       show: q:1:5
       type: choice
-      prompt: Which teeth letter is in this line?
+      prompt: Ask a grown-up. Which teeth letter is inside?
       options:
       - id: a
         text: sin
@@ -134,9 +134,9 @@ checks:
       - id: b
         text: shin
         picture: qr-g02-letter-shin
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Look for dots above.
+        feedback: 'That is shin: teeth and three dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Find the teeth. Look just above them.
     - id: qr-g02.u3.ca.4
       goal: qr-g02.u3.o4
       kind: apply
@@ -152,8 +152,8 @@ checks:
       - id: b
         text: sin
         picture: qr-g02-letter-sin
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is sin: teeth and no dots.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above each one.
     - id: qr-g02.u3.ca.5
       goal: transfer
@@ -170,8 +170,8 @@ checks:
       - id: b
         text: sad
         picture: qr-g02-letter-sad
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is sad: a long loop, no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the two loops.
   b:
     id: qr-g02.u3.cb
@@ -192,8 +192,8 @@ checks:
       - id: b
         text: dad
         picture: qr-g02-letter-dad
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is dad: a long loop, one dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above both.
     - id: qr-g02.u3.cb.2
       goal: qr-g02.u3.o2
@@ -208,8 +208,8 @@ checks:
         feedback: Yes.
       - id: b
         text: Yes, always
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Ra and zay leave a gap after them.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the gap after them.
     - id: qr-g02.u3.cb.3
       goal: qr-g02.u3.o3
@@ -217,7 +217,7 @@ checks:
       rationale: Checks sort sin and shin.
       show: q:1:6
       type: choice
-      prompt: This line holds which loop letter?
+      prompt: Ask a grown-up. Which loop is inside?
       options:
       - id: a
         text: sad
@@ -227,9 +227,9 @@ checks:
       - id: b
         text: dad
         picture: qr-g02-letter-dad
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Look for a dot above.
+        feedback: 'That is dad: a long loop, one dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Find the loop. Look just above it.
     - id: qr-g02.u3.cb.4
       goal: qr-g02.u3.o4
       kind: apply
@@ -245,8 +245,8 @@ checks:
       - id: b
         text: zay
         picture: qr-g02-letter-zay
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is zay: a slide with a dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above both.
     - id: qr-g02.u3.cb.5
       goal: transfer
@@ -261,11 +261,19 @@ checks:
         feedback: Yes.
       - id: b
         text: Guess from the shape
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Look at the dots as well.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: What differs between them?
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

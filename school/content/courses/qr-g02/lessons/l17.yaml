@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,8 +41,8 @@ steps:
       feedback: Yes.
     - id: b
       text: No, it is strange
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Night comes every day.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Think about every evening.
 - id: story
   title: Story
@@ -43,40 +51,41 @@ steps:
   - type: figure
     asset: is-g02-night
   - type: story
-    text: 'Verse three speaks of darkness coming.
+    text: 'Night is normal.
 
 
-      Night comes every day.
+      It comes every day.
 
 
-      We light a lamp and rest.
+      Verse three is about darkness coming.
 
 
-      We ask Allah to keep us safe then.
+      It asks safety from harm in the dark.
 
 
-      A grown-up is near at night.
+      It is okay to feel worried.
 
 
-      It is calm to go to bed.
+      You can call a grown-up you trust.
 
 
-      Sami says goodnight to Mum.
+      Sami sees the sky get dark.
+
+
+      He switches on a small lamp.
 
 
       He asks Allah for safety.
 
 
-      Then he closes his eyes.
+      Then he goes to sleep.
 
 
-      Morning will come.
-
-
-      We do not need to feel afraid.
-
-
-      We stay calm.'
+      Morning will come.'
+  - type: figure
+    asset: is-g02-lamp
+  - type: figure
+    asset: is-g02-bed
   - type: verse
     ref: q:113:3
     numbered: true
@@ -98,40 +107,37 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put the evening in order.
+    prompt: Put Sami's evening in order.
     items:
     - id: i1
-      text: Sun goes down
-      picture: is-g02-sunset
+      text: The sky gets dark
     - id: i2
-      text: Lamp goes on
-      picture: is-g02-lamp
+      text: Sami's lamp goes on
     - id: i3
-      text: Go to sleep
-      picture: is-g02-bed
+      text: Sami goes to sleep
     orders:
     - - i1
       - i2
       - i3
-    why: Sunset, lamp, sleep.
-    hint: What happens in the sky first?
+    why: Sky, lamp, sleep.
+    hint: Think of Sami's story.
   - type: choice
     id: own
     evidence: independent
-    prompt: What does verse three name?
+    prompt: Verse three asks safety from what?
     options:
     - id: a
-      text: Darkness coming
+      text: Harm when darkness comes
       correct: true
       feedback: Yes.
     - id: b
-      text: Morning light
-      feedback: Look again.
+      text: Harm from morning light
+      feedback: Verse three speaks of darkness.
     - id: c
-      text: A midday sun
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think about bedtime.
+      text: Harm from a midday sun
+      feedback: Verse three speaks of darkness.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about verse three.
     retry:
       prompt: It is dark and you feel unsure. What helps?
       options:
@@ -141,23 +147,23 @@ steps:
         feedback: Yes.
       - id: b
         text: Keep it to yourself
-        feedback: Look again.
+        feedback: A grown-up you trust can help.
       - id: c
-        text: Wait by the door
-        feedback: Look again.
+        text: Wait alone by the door
+        feedback: Call a grown-up you trust.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "Keep me safe tonight."
+    text: Say "Please keep me safe tonight."
   - type: safety
     title: Stay safe
-    text: If you wake and feel unsafe, call a grown-up.
+    text: If you wake and feel unsafe, call a grown-up you trust.
 recall:
 - id: qr-g02.u5.l17.r1
-  q: What does verse three name?
-  a: Darkness coming.
+  q: Is night a bad thing?
+  a: No. Night is normal.
 - id: qr-g02.u5.l17.r2
   q: What helps at night?
   a: Ask Allah and a grown-up.

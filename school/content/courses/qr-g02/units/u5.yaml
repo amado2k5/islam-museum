@@ -3,19 +3,19 @@ number: 5
 slug: unit-5
 title: 'Al-Falaq: keep us safe'
 question: From what do we ask to be kept safe?
-intro: Al-Falaq asks safety from darkness, hidden harm and envy.
+intro: Al-Falaq asks safety from several harms, such as envy.
 lessons:
 - qr-g02.u5.l17
 - qr-g02.u5.l18
 - qr-g02.u5.l19
 - qr-g02.u5.l20
-likely_error: Thinking we must be afraid.
-repair: We ask Allah and feel calm.
+likely_error: Thinking night itself is bad.
+repair: Night is normal. We ask Allah to protect us.
 summary_points:
-- It names darkness coming.
-- It names hidden harm.
+- It speaks of darkness coming.
+- It names one more harm.
 - It names envy.
-- We ask Allah and stay calm.
+- We ask Allah to protect us.
 key_visual: is-g02-lamp
 handout:
   title: Safe lamp
@@ -25,34 +25,31 @@ investigation:
   id: qr-g02.u5.inv
   title: Bedtime calm
   minutes: 10
-  brief: Practise a calm bedtime.
+  brief: Act out a calm bedtime.
   steps:
   - id: step1
     title: Get ready
     minutes: 5
     blocks:
     - type: story
-      text: Lina sets out a lamp.
+      text: Lina sets out a lamp as the sky gets dark.
     - type: order
       id: act1
       evidence: guided
-      prompt: Put the evening in order.
+      prompt: Put Lina's evening in order.
       items:
       - id: i1
-        text: Sunset
-        picture: is-g02-sunset
+        text: The sky gets dark
       - id: i2
-        text: Lamp on
-        picture: is-g02-lamp
+        text: Lina's lamp goes on
       - id: i3
-        text: Sleep
-        picture: is-g02-bed
+        text: Lina goes to bed
       orders:
       - - i1
         - i2
         - i3
-      why: Sunset, lamp, sleep.
-      hint: What happens in the sky first?
+      why: Sky, lamp, bed.
+      hint: Think of Lina's story.
   - id: step2
     title: Try it
     minutes: 5
@@ -69,9 +66,9 @@ investigation:
         correct: true
         feedback: Yes.
       - id: b
-        text: I want that one
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
+        text: I hope it breaks
+        feedback: That wishes harm on your friend.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of your friend's feelings.
   product: A calm card.
   self_check:
@@ -89,17 +86,17 @@ checks:
       kind: recall
       rationale: Checks say the verse names the darkness coming.
       type: choice
-      prompt: What does verse three name?
+      prompt: Verse three asks safety from what?
       options:
       - id: a
-        text: Darkness coming
+        text: Harm when darkness comes
         correct: true
         feedback: Yes.
       - id: b
-        text: Morning light
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think about bedtime.
+        text: Harm from morning light
+        feedback: Verse three speaks of darkness.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about verse three.
     - id: qr-g02.u5.ca.2
       goal: qr-g02.u5.o2
       kind: meaning
@@ -108,21 +105,21 @@ checks:
       prompt: What is envy?
       options:
       - id: a
-        text: Wanting another's good thing gone
+        text: Wishing a friend lost a good thing
         correct: true
         feedback: Yes.
       - id: b
-        text: Sharing food
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of Omar and the bike.
+        text: Wanting a bicycle too
+        feedback: Wanting one too is not envy.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Which wish hurts a friend?
     - id: qr-g02.u5.ca.3
       goal: qr-g02.u5.o3
       kind: source
-      rationale: Checks choose wanting another's good thing.
+      rationale: Checks choose wishing a good thing away.
       show: q:113:5
       type: choice
-      prompt: This line asks safety from what?
+      prompt: Ask a grown-up. Safety from what?
       options:
       - id: a
         text: Envy
@@ -130,25 +127,25 @@ checks:
         feedback: Yes.
       - id: b
         text: Rain
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Verse five speaks of envy.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the bike story.
     - id: qr-g02.u5.ca.4
       goal: qr-g02.u5.o4
       kind: apply
       rationale: 'Checks say: ask Allah to keep us safe.'
       type: choice
-      prompt: You feel jealous. What helps?
+      prompt: You want a toy like your friend's. What helps?
       options:
       - id: a
-        text: Say something kind
+        text: Be glad she has it
         correct: true
         feedback: Yes.
       - id: b
-        text: Say theirs is silly
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: What did Omar say?
+        text: Wish hers would break
+        feedback: That wishes harm on your friend.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Which words are kind?
     - id: qr-g02.u5.ca.5
       goal: transfer
       kind: apply
@@ -162,8 +159,8 @@ checks:
         feedback: Yes.
       - id: b
         text: Keep it to yourself
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: A grown-up you trust can help.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Who can help you?
   b:
     id: qr-g02.u5.cb
@@ -181,33 +178,33 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: To win games
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: To have a long day
+        feedback: The surah asks for safety.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the word refuge.
     - id: qr-g02.u5.cb.2
       goal: qr-g02.u5.o2
       kind: meaning
       rationale: Checks say we ask to be kept safe from it.
       type: choice
-      prompt: How should we feel as we ask?
+      prompt: Is the night itself bad?
       options:
       - id: a
-        text: Calm and trusting
+        text: No, night is normal
         correct: true
         feedback: Yes.
       - id: b
-        text: Very frightened
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think how Lina felt.
+        text: Yes, night is bad
+        feedback: Night is normal. It comes every day.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Night comes every day.
     - id: qr-g02.u5.cb.3
       goal: qr-g02.u5.o3
       kind: source
-      rationale: Checks choose wanting another's good thing.
+      rationale: Checks choose wishing a good thing away.
       show: q:113:5
       type: choice
-      prompt: This line asks safety from whose envy?
+      prompt: Ask a grown-up. Safety from whose envy?
       options:
       - id: a
         text: An envious one
@@ -215,9 +212,9 @@ checks:
         feedback: Yes.
       - id: b
         text: A happy friend
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen for the last words.
+        feedback: The verse speaks of an envier.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of the word envy.
     - id: qr-g02.u5.cb.4
       goal: qr-g02.u5.o4
       kind: apply
@@ -231,9 +228,9 @@ checks:
         feedback: Yes.
       - id: b
         text: Mine is much better
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: What did Omar say?
+        feedback: A kind word is glad for them.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Which words are kind?
     - id: qr-g02.u5.cb.5
       goal: transfer
       kind: apply
@@ -247,11 +244,19 @@ checks:
         feedback: Yes.
       - id: b
         text: Keep it to yourself
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: A grown-up you trust can help.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Who can help at night?
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

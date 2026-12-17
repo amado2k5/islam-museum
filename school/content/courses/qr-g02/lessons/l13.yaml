@@ -10,14 +10,22 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms:
 - id: refuge
   term: refuge
-  plain: a safe place or safety
+  plain: being kept safe
 sources:
 - q:113:1
 steps:
@@ -31,28 +39,30 @@ steps:
     prompt: Which picture shows early light?
     options:
     - id: a
-      text: A pink morning sky
+      text: A sky getting light early
+      picture: is-g02-dawn
       correct: true
       feedback: Yes.
     - id: b
-      text: A dark night
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      text: A dark night sky
+      picture: is-g02-night
+      feedback: Night is dark. Look for early light.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: When does light first come?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-dawn
+    asset: qr-g02-morning-strip
   - type: story
     text: 'Daybreak is when light first comes.
 
 
+      The sky gets light before sunrise.
+
+
       The night ends softly.
-
-
-      Birds begin to sing.
 
 
       A surah is called al-Falaq.
@@ -61,22 +71,16 @@ steps:
       Falaq means daybreak.
 
 
-      Verse one seeks refuge in the Lord of daybreak.
+      Verse one asks the Lord of daybreak.
 
 
-      We ask the Lord of daybreak for safety.
+      Refuge means being kept safe.
 
 
       Lina watches the morning light.
 
 
-      It makes her feel calm.
-
-
       A new day is here.
-
-
-      The sky slowly grows bright.
 
 
       Daybreak comes each new day.
@@ -85,13 +89,17 @@ steps:
       We can watch it with a grown-up.
 
 
-      The sky grows light.'
+      You can draw it later.'
+  - type: figure
+    asset: is-g02-dawn
+  - type: figure
+    asset: is-g02-night
   - type: gloss
     term: refuge
   - type: verse
     ref: q:113:1
     numbered: true
-    teach: 'We say: I seek safety with the Lord of daybreak.'
+    teach: The top words open the surah. Verse one begins with word one.
   - type: example
     title: Watch how
     setup: Watch the light grow.
@@ -99,7 +107,7 @@ steps:
     - label: Dark
       text: The night is ending.
     - label: Light
-      text: The sky turns pink.
+      text: The sky gets light.
 - id: try
   title: Try
   minutes: 2
@@ -132,14 +140,14 @@ steps:
       feedback: Yes.
     - id: b
       text: Night
-      feedback: Look again.
+      feedback: Night is the dark time.
     - id: c
       text: Sunset
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Birds begin to sing then.
+      feedback: Sunset is when the sun goes down.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of very early morning.
     retry:
-      prompt: Which picture fits al-Falaq?
+      prompt: Which fits the word Falaq?
       options:
       - id: a
         text: Early light
@@ -147,18 +155,16 @@ steps:
         feedback: Yes.
       - id: b
         text: A dark night
-        feedback: Look again.
+        feedback: Night is dark. Look for early light.
       - id: c
         text: An evening sunset
-        feedback: Look again.
+        feedback: Sunset comes at the end of the day.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say "Falaq means daybreak."
-  - type: figure
-    asset: is-g02-dawn
 recall:
 - id: qr-g02.u4.l13.r1
   q: What is daybreak?
@@ -168,5 +174,5 @@ recall:
   a: Al-Falaq.
 paper:
   title: Morning sky
-  text: Draw a pink sky.
+  text: Draw a sky getting light.
 adult_note: Watch the morning light together if you can.

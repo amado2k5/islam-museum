@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -33,17 +41,20 @@ steps:
       feedback: Yes.
     - id: b
       text: One dot
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Shin has more dots than one.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Look above shin.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-letter-sin
+    asset: qr-g02-family-teeth
   - type: story
     text: 'Sin and shin have small teeth.
+
+
+      After the teeth comes a round bowl.
 
 
       Sin has no dot.
@@ -52,10 +63,13 @@ steps:
       Shin has three dots above.
 
 
-      Both sit on the line.
+      The teeth sit on the line.
 
 
       They join to the next letter.
+
+
+      Inside a word, the bowl can go.
 
 
       Lina counts the teeth.
@@ -70,30 +84,23 @@ steps:
       Now it is shin.
 
 
-      Well done, Lina.
-
-
-      The teeth are small and close together.
-
-
       Look at the teeth first.
 
 
-      Then look above them for dots.
-
-
-      Say sin when there are none.
-
-
-      Say shin when there are three.
-
-
       A grown-up can say each sound.'
+  - type: figure
+    asset: qr-g02-letter-sin
+  - type: figure
+    asset: qr-g02-letter-shin
   - type: words
     title: Words to see
     entries:
     - sin
     - shin
+  - type: verse
+    ref: q:1:5
+    numbered: true
+    teach: Word four has sin. Look for small teeth.
   - type: example
     title: Watch how
     setup: Watch how to spot shin.
@@ -102,10 +109,6 @@ steps:
       text: Find small bumps.
     - label: Dots
       text: Count three.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:1:5
 - id: try
   title: Try
   minutes: 2
@@ -136,7 +139,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which letter has three dots?
+    prompt: Which teeth letter has three dots?
     options:
     - id: a
       text: shin
@@ -146,15 +149,15 @@ steps:
     - id: b
       text: sin
       picture: qr-g02-letter-sin
-      feedback: Look again.
+      feedback: 'That is sin: teeth and no dots.'
     - id: c
       text: ta
       picture: qr-g02-letter-ta
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Which one also has teeth?
+      feedback: 'That is ta: two dots above.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Find the teeth first.
     retry:
-      prompt: Which has teeth and no dots?
+      prompt: Which of these has teeth and no dots?
       options:
       - id: a
         text: sin
@@ -164,11 +167,11 @@ steps:
       - id: b
         text: shin
         picture: qr-g02-letter-shin
-        feedback: Look again.
+        feedback: 'That is shin: teeth and three dots.'
       - id: c
         text: tha
         picture: qr-g02-letter-tha
-        feedback: Look again.
+        feedback: 'That is tha: three dots above.'
 - id: my-work
   title: My work
   minutes: 1

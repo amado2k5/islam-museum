@@ -10,22 +10,32 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
-- q:1:6
+- q:1:1
 steps:
 - id: home
   title: Home
   minutes: 1
   blocks:
+  - type: figure
+    asset: qr-g02-family-hooks
   - type: choice
     id: home
     evidence: predict
-    prompt: Three hook letters look alike. What changes?
+    prompt: Look at these hooks. What makes them different?
     options:
     - id: a
       text: Where the dot is
@@ -33,17 +43,20 @@ steps:
       feedback: Yes.
     - id: b
       text: The ink colour
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Colour does not name a letter.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Look closely at each hook.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: qr-g02-letter-jim
+    asset: qr-g02-family-hooks
   - type: story
     text: 'Jim, ha and kha share a hook shape.
+
+
+      On their own, they look alike.
 
 
       Jim has a dot inside the hook.
@@ -55,19 +68,19 @@ steps:
       Kha has a dot on top.
 
 
-      The shape is the same.
+      Another letter is also called ha.
 
 
-      The dot tells them apart.
+      This one is the hook ha.
 
 
-      Look at one, then another.
+      Inside a word, shapes can change.
 
 
       Omar traces the hook.
 
 
-      He puts a dot under jim.
+      He puts a dot inside jim.
 
 
       Look at the hook shape first.
@@ -76,19 +89,21 @@ steps:
       Then look inside and above it.
 
 
-      Say the name of each letter.
-
-
-      A grown-up can say each sound.
-
-
-      Take your time with every hook.'
+      A grown-up can say each sound.'
+  - type: figure
+    asset: qr-g02-forms-jim
+  - type: figure
+    asset: qr-g02-dot-counts
   - type: words
     title: Words to see
     entries:
     - jim
     - ha
     - kha
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: Words three and four have the hook ha.
   - type: example
     title: Watch how
     setup: Watch how to find them.
@@ -99,10 +114,6 @@ steps:
       text: In, none, or top.
     - label: Name
       text: Say it.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:1:6
 - id: try
   title: Try
   minutes: 2
@@ -136,7 +147,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Which hook letter has no dot?
+    prompt: Which of these hooks has no dot?
     options:
     - id: a
       text: ha
@@ -146,15 +157,15 @@ steps:
     - id: b
       text: jim
       picture: qr-g02-letter-jim
-      feedback: Look again.
+      feedback: 'That is jim: a dot inside the hook.'
     - id: c
       text: kha
       picture: qr-g02-letter-kha
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Check inside and above each.
+      feedback: 'That is kha: a dot on top.'
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Look in and over each hook.
     retry:
-      prompt: Which hook letter has a dot on top?
+      prompt: Which of these hooks has a dot on top?
       options:
       - id: a
         text: kha
@@ -164,11 +175,11 @@ steps:
       - id: b
         text: jim
         picture: qr-g02-letter-jim
-        feedback: Look again.
+        feedback: 'That is jim: a dot inside the hook.'
       - id: c
         text: ha
         picture: qr-g02-letter-ha
-        feedback: Look again.
+        feedback: 'That is hook ha: it has no dot.'
 - id: my-work
   title: My work
   minutes: 1

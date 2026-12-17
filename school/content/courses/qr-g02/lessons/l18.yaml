@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
@@ -25,7 +33,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: Some things we cannot see. Who can keep us safe?
+    prompt: We want to be safe from harm. Whom do we ask?
     options:
     - id: a
       text: Allah
@@ -33,26 +41,23 @@ steps:
       feedback: Yes.
     - id: b
       text: A night lamp
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: A lamp is a thing. It cannot hear.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Whom does al-Falaq ask?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-window-light
+    asset: qr-g02-verse-four
   - type: story
     text: 'Verse four names one more harm.
 
 
-      It is a hidden kind of harm.
+      You do not need to learn about it now.
 
 
-      We simply ask Allah to keep us safe.
-
-
-      We trust Him.
+      We simply ask Allah to protect us.
 
 
       A grown-up can answer questions.
@@ -61,37 +66,35 @@ steps:
       Lina hears the verse with her dad.
 
 
-      Dad says, "Allah keeps us safe."
+      Dad says, "We ask Allah to protect us."
 
 
-      Lina nods.
+      Lina listens.
 
 
-      She feels calm.
+      It is okay to feel worried.
 
 
-      They recite it together.
+      Lina can tell Dad how she feels.
 
 
-      We can talk about it with Dad.
-
-
-      Then we carry on with our day.
-
-
-      Dad stays near.'
+      Then they carry on with the day.'
+  - type: figure
+    asset: is-g02-home
+  - type: figure
+    asset: is-g02-lamp
+  - type: source
+    ref: q:113:4
+    teach_heading: In plain words
+    teach: Verse four asks safety from one kind of harm.
   - type: example
     title: Watch how
-    setup: Watch how Lina stays calm.
+    setup: Watch how Lina asks.
     moves:
     - label: Hear
       text: The verse.
-    - label: Trust
-      text: Allah keeps us safe.
-  - type: more
-    title: Where this comes from
-    text: A grown-up can open the source below.
-    source: q:113:4
+    - label: Ask
+      text: Please keep us safe.
 - id: try
   title: Try
   minutes: 2
@@ -99,24 +102,24 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: What do we do about hidden harm?
+    prompt: What does verse four ask?
     options:
     - id: a
-      text: Ask Allah to keep us safe.
+      text: To be kept safe from harm
       correct: true
       feedback: Yes.
     - id: b
-      text: Worry all night.
-      feedback: Ask Allah instead.
+      text: For a night of games
+      feedback: The verse asks for safety.
     - id: c
-      text: Keep it to yourself.
-      feedback: You can tell a grown-up.
-    unsure: That is fine. Look at the pictures again.
-    hint: What did Lina and Dad do?
+      text: For sweet food
+      feedback: The verse asks for safety.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of al-Falaq.
   - type: choice
     id: own
     evidence: independent
-    prompt: Who can keep us safe?
+    prompt: Whom do we ask to keep us safe?
     options:
     - id: a
       text: Allah
@@ -124,12 +127,12 @@ steps:
       feedback: Yes.
     - id: b
       text: A teddy bear
-      feedback: Look again.
+      feedback: A teddy is soft but cannot hear.
     - id: c
       text: A lamp
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think of Dad's words.
+      feedback: A lamp is a thing. It cannot hear.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of the word ask.
     retry:
       prompt: Something feels wrong. What helps?
       options:
@@ -139,29 +142,27 @@ steps:
         feedback: Yes.
       - id: b
         text: Keep it to yourself
-        feedback: Look again.
+        feedback: A grown-up you trust can help.
       - id: c
         text: Just go to sleep
-        feedback: Look again.
+        feedback: Tell a grown-up you trust first.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
-    text: Say "Allah keeps me safe."
+    text: Say "Please, Allah, keep me safe."
   - type: safety
     title: Stay safe
-    text: If something feels wrong, tell a trusted grown-up.
-  - type: figure
-    asset: is-g02-window-light
+    text: If something feels wrong, tell a grown-up you trust.
 recall:
 - id: qr-g02.u5.l18.r1
   q: What do we ask?
-  a: To be kept safe.
+  a: To be kept safe from harm.
 - id: qr-g02.u5.l18.r2
   q: Who can answer questions?
   a: A trusted grown-up.
 paper:
   title: Calm light
   text: Draw a lamp with warm light.
-adult_note: If your child asks about harm, answer calmly and briefly.
+adult_note: 'The meaning names knot-blowing and witchcraft. Do not explain it. Say: we ask Allah to protect us.'

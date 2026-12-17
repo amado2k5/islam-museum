@@ -10,13 +10,22 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
 - q:1:1
+- q:7:204
 steps:
 - id: home
   title: Home
@@ -32,9 +41,9 @@ steps:
       correct: true
       feedback: Yes.
     - id: b
-      text: Keep chatting softly
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      text: Talk over the reader
+      feedback: Talking hides the words.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: What helps your ears?
 - id: story
   title: Story
@@ -42,6 +51,7 @@ steps:
   blocks:
   - type: figure
     asset: is-g02-closed-quran
+    caption: A closed book. Here it stands for the Qur'an.
   - type: story
     text: 'Muslims love to hear the Qur''an.
 
@@ -49,7 +59,7 @@ steps:
       When it is recited, we listen.
 
 
-      We sit and keep our hands calm.
+      We can sit in any comfy way.
 
 
       We can listen with a grown-up.
@@ -67,19 +77,25 @@ steps:
       His father recites al-Fatihah softly.
 
 
-      Sami looks at the line.
+      Sami listens to the words.
 
 
-      He stays still and listens.
-
-
-      We do not talk over the reading.
+      He does not talk over them.
 
 
       We can ask questions when it ends.
 
 
-      Listening well is a kind habit.'
+      You may always speak up for help.'
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet place to listen.
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: source
+    ref: q:7:204
+    teach_heading: In plain words
+    teach: This verse asks people to listen when the Qur'an is recited.
   - type: verse
     ref: q:1:1
     numbered: true
@@ -88,12 +104,12 @@ steps:
     title: Watch how
     setup: Watch how Sami listens.
     moves:
-    - label: Sit
-      text: He sits on a cushion.
+    - label: Settle
+      text: He gets comfy.
     - label: Hush
-      text: He keeps quiet.
-    - label: Look
-      text: He looks at the line.
+      text: He stops talking.
+    - label: Hear
+      text: He pays attention.
 - id: try
   title: Try
   minutes: 2
@@ -109,18 +125,18 @@ steps:
       label: Not listening
     items:
     - id: i1
-      text: Sitting quietly
+      text: Paying attention to the reader
       category: 'yes'
       feedback: Yes.
     - id: i2
-      text: Chatting with a friend
+      text: Talking over the words
       category: 'no'
-      feedback: Chatting hides the words.
+      feedback: Talking hides the words.
     - id: i3
-      text: Looking at the line
+      text: Hearing each word to the end
       category: 'yes'
       feedback: Yes.
-    hint: Think about your ears and eyes.
+    hint: Think about your ears.
   - type: choice
     id: own
     evidence: independent
@@ -131,34 +147,32 @@ steps:
       correct: true
       feedback: Yes.
     - id: b
-      text: Keep playing softly
-      feedback: Look again.
+      text: Keep playing loudly
+      feedback: Loud play hides the words.
     - id: c
-      text: Ask Mum to stop
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: What can your sister pause?
+      text: Talk over Mum
+      feedback: Talking hides the words.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: What helps everyone hear?
     retry:
-      prompt: A recitation begins on a walk. What helps?
+      prompt: You sit at home. Dad starts to recite. What helps?
       options:
       - id: a
-        text: Stop and listen calmly
+        text: Listen to him
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep on chatting
-        feedback: Look again.
+        text: Sing a loud song
+        feedback: A song hides the words.
       - id: c
-        text: Walk on ahead
-        feedback: Look again.
+        text: Talk over him
+        feedback: Talking hides the words.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Listen quietly while a grown-up recites.
-  - type: figure
-    asset: is-g02-closed-quran
 recall:
 - id: qr-g02.u1.l1.r1
   q: What do we do when Qur'an is recited?
@@ -169,4 +183,4 @@ recall:
 paper:
   title: Quiet ears
   text: Draw a cushion and a book.
-adult_note: Recite slowly, or ask a reciter. Let your child listen.
+adult_note: Recite slowly, or ask a reciter. Any comfy way to sit is fine.

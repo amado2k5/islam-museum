@@ -10,9 +10,17 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms:
 - id: guide
@@ -28,23 +36,24 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: You are lost on a hill. What do you want?
+    prompt: You want to choose well. What can you ask?
     options:
     - id: a
-      text: A clear path
+      text: Ask Allah to show the right way
       correct: true
       feedback: Yes.
     - id: b
-      text: A nice long rest
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
-    hint: What helps you get home?
+      text: Ask for a long rest
+      feedback: Choosing well needs guidance.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about choosing.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: hd-g02-path
+    asset: qr-g02-path
+    caption: Only a picture to help us think.
   - type: story
     text: 'Near the end, al-Fatihah asks.
 
@@ -52,31 +61,28 @@ steps:
       It asks for the straight path.
 
 
-      A straight path is the right way.
+      This means the right way to live.
 
 
-      We ask Allah to show it.
+      It is a picture to help us think.
 
 
-      It is a way of goodness.
+      We ask Allah to show the way.
 
 
       Kind acts belong on a good way.
 
 
-      Sami shows his little sister the way.
+      Sami sees his little sister cry.
 
 
-      He holds her hand.
+      He thinks about the good way.
 
 
-      She walks on the path.
+      He gives her a turn.
 
 
       Asking for guidance is wise.
-
-
-      We may need help to find it.
 
 
       So we ask Allah to show us.
@@ -86,6 +92,11 @@ steps:
 
 
       We can ask a grown-up too.'
+  - type: figure
+    asset: is-g02-home
+  - type: figure
+    asset: is-g02-window-light
+    caption: A quiet place to listen.
   - type: gloss
     term: guide
   - type: verse
@@ -100,6 +111,8 @@ steps:
       text: I want the good way.
     - label: Ask
       text: Please guide us.
+    - label: Do
+      text: I do a kind thing.
 - id: try
   title: Try
   minutes: 2
@@ -107,20 +120,20 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put the path walk in order.
+    prompt: Put Sami's story in order.
     items:
     - id: i1
-      text: Start
+      text: Think about the good way
     - id: i2
-      text: Keep straight
+      text: Ask Allah to guide
     - id: i3
-      text: Arrive
+      text: Do a kind thing
     orders:
     - - i1
       - i2
       - i3
-    why: Start, keep straight, arrive.
-    hint: What happens before you walk?
+    why: Think, ask, do.
+    hint: What comes before asking?
   - type: choice
     id: own
     evidence: independent
@@ -132,12 +145,12 @@ steps:
       feedback: Yes.
     - id: b
       text: Give us food
-      feedback: Look again.
+      feedback: Listen for what it asks.
     - id: c
       text: Let us sleep
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think about a lost walker.
+      feedback: Al-Fatihah asks to be guided.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think about the right way.
     retry:
       prompt: A friend asks which way is kind. What helps?
       options:
@@ -147,18 +160,16 @@ steps:
         feedback: Yes.
       - id: b
         text: Just copy your friends
-        feedback: Look again.
+        feedback: Think about what is kind.
       - id: c
         text: Wait and do nothing
-        feedback: Look again.
+        feedback: You can ask and then act.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say "Please guide me."
-  - type: figure
-    asset: hd-g02-path
 recall:
 - id: qr-g02.u1.l4.r1
   q: What does it ask for?

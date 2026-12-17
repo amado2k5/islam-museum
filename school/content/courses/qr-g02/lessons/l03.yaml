@@ -10,14 +10,25 @@ outcome:
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms: []
 sources:
 - q:1:2
+- q:1:3
+- q:1:5
 - q:1:6
+- q:112:1-4
 steps:
 - id: home
   title: Home
@@ -29,20 +40,20 @@ steps:
     prompt: A surah praises Allah. What is it like?
     options:
     - id: a
-      text: Saying thank you and asking
+      text: Saying how great Allah is, and asking
       correct: true
       feedback: Yes.
     - id: b
-      text: Saying goodbye to friends
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
-    hint: What does praise sound like?
+      text: Only asking for things
+      feedback: It praises Allah too.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: The story will tell you more.
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-garden
+    asset: qr-g02-seven-verses
   - type: story
     text: 'Al-Fatihah is the first surah.
 
@@ -53,7 +64,19 @@ steps:
       It praises Allah.
 
 
+      Praise means saying how great Allah is.
+
+
       It calls Him Lord of the worlds.
+
+
+      It says He is kind and merciful.
+
+
+      It says we worship Him.
+
+
+      It asks Him for help.
 
 
       It asks Him to guide us.
@@ -62,31 +85,21 @@ steps:
       Guide means show the right way.
 
 
-      You may know it already.
-
-
       Omar hears the first words.
 
 
       He joins in softly.
 
 
-      He thinks of thanking Allah.
+      You may know al-Ikhlas too.
 
 
-      It says He is kind and merciful.
-
-
-      In it we say we worship Allah.
-
-
-      We also ask Him for help.
-
-
-      A grown-up can say it with you.
-
-
-      Take one short line at a time.'
+      It says that Allah is One.'
+  - type: figure
+    asset: is-g02-garden
+  - type: figure
+    asset: qr-g02-path
+    caption: Only a picture to help us think.
   - type: verse
     ref: q:1:2
     numbered: true
@@ -96,13 +109,25 @@ steps:
     setup: Watch how Omar says the theme.
     moves:
     - label: Praise
-      text: He thanks Allah.
+      text: He praises Allah.
     - label: Ask
       text: He asks to be guided.
   - type: more
     title: Where this comes from
     text: A grown-up can open the source below.
+    source: q:1:3
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:5
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
     source: q:1:6
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:112:1-4
 - id: try
   title: Try
   minutes: 2
@@ -140,34 +165,32 @@ steps:
       correct: true
       feedback: Yes.
     - id: b
-      text: It only says goodbye
-      feedback: Look again.
+      text: It only asks for things
+      feedback: It praises Allah too.
     - id: c
-      text: It tells us to sleep
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Omar did two things.
+      text: It is only about bedtime
+      feedback: Think of praise and guidance.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of two things it does.
     retry:
-      prompt: A child says al-Fatihah asks for a toy. What do you say?
+      prompt: A child says al-Fatihah only praises. What do you say?
       options:
       - id: a
-        text: No. It asks Allah to guide us
+        text: It also asks Allah to guide us
         correct: true
         feedback: Yes.
       - id: b
-        text: Yes, it asks for food
-        feedback: Look again.
+        text: Yes, it only praises
+        feedback: It also asks for guidance.
       - id: c
-        text: No. It only says goodbye
-        feedback: Look again.
+        text: No, it only asks for things
+        feedback: It also praises Allah.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say "Al-Fatihah praises Allah and asks for guidance."
-  - type: figure
-    asset: is-g02-garden
 recall:
 - id: qr-g02.u1.l3.r1
   q: What two things does it do?

@@ -6,18 +6,26 @@ title: What is envy?
 question: What is envy?
 outcome:
   id: qr-g02.u5.o3
-  can: choose wanting another's good thing
+  can: choose wishing a good thing away
 minutes: 6
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
 band: 1-2
 terms:
 - id: envy
   term: envy
-  plain: wanting another person's good thing gone
+  plain: wishing someone would lose a good thing
 sources:
 - q:113:5
 steps:
@@ -28,7 +36,7 @@ steps:
   - type: choice
     id: home
     evidence: predict
-    prompt: You wish your friend lost her new kite. What is that?
+    prompt: You wish your friend lost her new bicycle. What is that?
     options:
     - id: a
       text: Envy
@@ -36,66 +44,67 @@ steps:
       feedback: Yes.
     - id: b
       text: Sharing
-      feedback: Think again.
-    unsure: That is fine. Look at the pictures again.
+      feedback: Sharing is kind. This wish is not.
+    unsure: That is fine. Ask a grown-up to read it again.
     hint: Is this wish kind to her?
 - id: story
   title: Story
   minutes: 2
   blocks:
   - type: figure
-    asset: is-g02-kite
+    asset: hd-g02-bicycle
   - type: story
     text: 'Verse five speaks of envy.
 
 
-      Envy is wanting another''s good thing gone.
+      Envy means wishing someone lost a good thing.
 
 
-      It is a feeling that can hurt.
+      Wanting one too is not envy.
 
 
-      We ask to be safe from an envier''s harm.
+      Feelings can come to anyone.
 
 
-      We can be glad for others.
+      We choose what we do.
 
 
-      We can say, "I am happy for you."
+      We ask to be safe from envy''s harm.
 
 
       Omar sees his friend''s new bike.
 
 
-      He feels a little jealous.
+      He would like a bike too.
+
+
+      He does not wish it gone.
 
 
       He says, "What a nice bike!"
 
 
-      He feels better.
-
-
-      Good things can come to many people.
-
-
       Kind words help.'
+  - type: figure
+    asset: is-g02-present
+  - type: figure
+    asset: qr-g02-chat-bubbles
   - type: gloss
     term: envy
   - type: verse
     ref: q:113:5
     numbered: true
-    teach: This verse asks to be safe from envy.
+    teach: Envieth means envies. It asks safety from envy.
   - type: example
     title: Watch how
     setup: Watch how Omar chooses.
     moves:
     - label: Feel
-      text: A small jealous feeling.
+      text: He wants a bike too.
     - label: Say
       text: '"Nice bike!"'
     - label: Smile
-      text: He feels better.
+      text: Envy did not win.
 - id: try
   title: Try
   minutes: 2
@@ -129,17 +138,17 @@ steps:
     prompt: What is envy?
     options:
     - id: a
-      text: Wanting another's good thing gone
+      text: Wishing a friend lost a good thing
       correct: true
       feedback: Yes.
     - id: b
       text: Sharing a snack
-      feedback: Look again.
+      feedback: Sharing is kind. Envy is not.
     - id: c
       text: Saying thank you
-      feedback: Look again.
-    unsure: That is fine. Look at the pictures again.
-    hint: Think about Omar and the bike.
+      feedback: That is kind. Envy is a harmful wish.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: It is more than wanting one.
     retry:
       prompt: A friend wins a prize. What is good to say?
       options:
@@ -149,18 +158,16 @@ steps:
         feedback: Yes.
       - id: b
         text: Mine would be better
-        feedback: Look again.
+        feedback: A kind word is glad for them.
       - id: c
         text: I should have won
-        feedback: Look again.
+        feedback: A kind word is glad for them.
 - id: my-work
   title: My work
   minutes: 1
   blocks:
   - type: text
     text: Say "I am glad for you."
-  - type: figure
-    asset: is-g02-kite
 recall:
 - id: qr-g02.u5.l19.r1
   q: What can we feel glad for?
@@ -170,5 +177,5 @@ recall:
   a: Yes. We can choose kindness.
 paper:
   title: Glad words
-  text: Draw a kite with a happy tail.
-adult_note: Reassure your child that feelings are normal.
+  text: Draw a bicycle for a friend.
+adult_note: Feelings come to everyone. Never call your child bad for them.

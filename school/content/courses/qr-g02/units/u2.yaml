@@ -16,10 +16,10 @@ summary_points:
 - Jim, ha, kha look like hooks.
 - Dots tell letters apart.
 - Look for the dot.
-key_visual: qr-g02-letter-ba
+key_visual: qr-g02-family-boats
 handout:
-  title: Letter dough
-  task: Make letters with dough or string.
+  title: Letter cards
+  task: Draw letter cards. Dough or string is optional.
   needs: Paper and a pencil. A grown-up.
 investigation:
   id: qr-g02.u2.inv
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: Lina has boat and hook cards.
+      text: Lina draws boat and hook cards.
     - type: order
       id: act1
       evidence: guided
@@ -72,8 +72,8 @@ investigation:
       - id: b
         text: jim
         picture: qr-g02-letter-jim
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is jim: a dot inside the hook.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Check inside and above.
   product: Sorted cards.
   self_check:
@@ -91,7 +91,7 @@ checks:
       kind: recall
       rationale: Checks sort ba, ta, tha by their dots.
       type: choice
-      prompt: Which has one dot under?
+      prompt: Of ba and ta, which has a dot under?
       options:
       - id: a
         text: ba
@@ -101,9 +101,9 @@ checks:
       - id: b
         text: ta
         picture: qr-g02-letter-ta
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Check below each boat.
+        feedback: 'That is ta: two dots above.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Count the dots on each one.
     - id: qr-g02.u2.ca.2
       goal: qr-g02.u2.o2
       kind: meaning
@@ -116,9 +116,9 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Their ink colour
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Their size on paper
+        feedback: Any size is the same letter.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look closely at them.
     - id: qr-g02.u2.ca.3
       goal: qr-g02.u2.o3
@@ -126,7 +126,7 @@ checks:
       rationale: Checks count dots on one shape.
       show: q:1:1
       type: choice
-      prompt: This line begins with which letter?
+      prompt: Ask a grown-up. Which letter starts it?
       options:
       - id: a
         text: ba
@@ -136,9 +136,9 @@ checks:
       - id: b
         text: ha
         picture: qr-g02-letter-ha
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Look at the right end.
+        feedback: 'That is hook ha: it has no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Arabic starts on one side.
     - id: qr-g02.u2.ca.4
       goal: qr-g02.u2.o4
       kind: apply
@@ -154,8 +154,8 @@ checks:
       - id: b
         text: ba
         picture: qr-g02-letter-ba
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is ba: one dot under.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Count over each boat.
     - id: qr-g02.u2.ca.5
       goal: transfer
@@ -172,8 +172,8 @@ checks:
       - id: b
         text: ha
         picture: qr-g02-letter-ha
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is hook ha: it has no dot.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Look above each hook.
   b:
     id: qr-g02.u2.cb
@@ -194,8 +194,8 @@ checks:
       - id: b
         text: kha
         picture: qr-g02-letter-kha
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is kha: a dot on top.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Check above each hook.
     - id: qr-g02.u2.cb.2
       goal: qr-g02.u2.o2
@@ -210,8 +210,8 @@ checks:
         feedback: Yes.
       - id: b
         text: On top of the hook
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Jim keeps its dot inside.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Think of the jim card.
     - id: qr-g02.u2.cb.3
       goal: qr-g02.u2.o3
@@ -219,19 +219,19 @@ checks:
       rationale: Checks count dots on one shape.
       show: q:1:1
       type: choice
-      prompt: Which slide letter is in this line?
+      prompt: Ask a grown-up. Which hook is inside?
       options:
       - id: a
-        text: ra
-        picture: qr-g02-letter-ra
+        text: ha
+        picture: qr-g02-letter-ha
         correct: true
         feedback: Yes.
       - id: b
-        text: zay
-        picture: qr-g02-letter-zay
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Look for a dot above.
+        text: kha
+        picture: qr-g02-letter-kha
+        feedback: 'That is kha: a dot on top.'
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Point at each hook in the line.
     - id: qr-g02.u2.cb.4
       goal: qr-g02.u2.o4
       kind: apply
@@ -247,8 +247,8 @@ checks:
       - id: b
         text: ba
         picture: qr-g02-letter-ba
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: 'That is ba: one dot under.'
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Check above each one.
     - id: qr-g02.u2.cb.5
       goal: transfer
@@ -263,11 +263,19 @@ checks:
         feedback: Yes.
       - id: b
         text: Guess from the shape
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: Look at the dots as well.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Shape alone is not enough.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

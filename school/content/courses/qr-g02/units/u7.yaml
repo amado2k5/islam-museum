@@ -3,20 +3,20 @@ number: 7
 slug: unit-7
 title: 'Al-Nas: quiet ideas'
 question: What is the whisper in al-Nas?
-intro: A whisper is a quiet bad idea. We ask Allah and tell a grown-up.
+intro: Al-Nas asks safety from harmful whispering. We can ask and tell.
 lessons:
 - qr-g02.u7.l25
 - qr-g02.u7.l26
 - qr-g02.u7.l27
 - qr-g02.u7.l28
-likely_error: Thinking a bad idea makes a child bad.
-repair: Everyone has ideas; choose good ones.
+likely_error: Thinking a thought makes a child bad.
+repair: A thought is not bad. Choose what you do.
 summary_points:
-- A whisper is very quiet.
-- Whispers can reach hearts.
+- Many whispers are kind.
+- Al-Nas asks safety from harmful ones.
 - Ask Allah and tell a grown-up.
 - We can say no kindly.
-key_visual: hd-g02-closed-book
+key_visual: qr-g02-quiet-loud
 handout:
   title: Kind choice
   task: Draw a kind choice.
@@ -25,14 +25,14 @@ investigation:
   id: qr-g02.u7.inv
   title: Choose good
   minutes: 10
-  brief: Practise saying no to a bad idea.
+  brief: Practise saying no to unkind words.
   steps:
   - id: step1
     title: Get ready
     minutes: 5
     blocks:
     - type: story
-      text: Lina hears a quiet idea.
+      text: Lina hears, "Let us be unkind."
     - type: choice
       id: act1
       evidence: guided
@@ -44,9 +44,9 @@ investigation:
         feedback: Yes.
       - id: b
         text: Do it just once
-        feedback: Read the lesson again and look closely.
-      unsure: That is fine. Look at the pictures again.
-      hint: What did Lina do?
+        feedback: Once can still hurt.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about what is kind.
   - id: step2
     title: Try it
     minutes: 5
@@ -59,17 +59,17 @@ investigation:
       prompt: Put these in order.
       items:
       - id: i1
-        text: Bad idea
+        text: Hear unkind words
       - id: i2
-        text: Stop
+        text: Say no
       - id: i3
-        text: Tell
+        text: Tell a grown-up
       orders:
       - - i1
         - i2
         - i3
-      why: Idea, stop, tell.
-      hint: What must happen first?
+      why: Hear, say no, tell.
+      hint: What happens first?
   product: A kind choice.
   self_check:
   - I stopped.
@@ -84,42 +84,42 @@ checks:
     - id: qr-g02.u7.ca.1
       goal: qr-g02.u7.o1
       kind: recall
-      rationale: Checks choose a tiny quiet voice.
+      rationale: Checks choose a very quiet voice.
       type: choice
       prompt: What is a whisper?
       options:
       - id: a
-        text: A very quiet voice
+        text: Very quiet talking
         correct: true
         feedback: Yes.
       - id: b
         text: A loud horn
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: A horn is loud.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Can you hardly hear it?
     - id: qr-g02.u7.ca.2
       goal: qr-g02.u7.o2
       kind: meaning
       rationale: Checks choose asking Allah and telling a grown-up.
       type: choice
-      prompt: What helps with a bad idea?
+      prompt: A bad thought pops up. What helps?
       options:
       - id: a
-        text: Ask Allah and tell
+        text: Choose what is kind
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep it to yourself
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Who can help you?
+        text: Say you are bad
+        feedback: A thought does not make you bad.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: A thought is not an act.
     - id: qr-g02.u7.ca.3
       goal: qr-g02.u7.o3
       kind: source
       rationale: Checks say the verse names jinn and people.
       show: q:114:4
       type: choice
-      prompt: This line speaks of whom?
+      prompt: Ask a grown-up. Who is named?
       options:
       - id: a
         text: A whisperer
@@ -127,8 +127,8 @@ checks:
         feedback: Yes.
       - id: b
         text: A shouter
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        feedback: The verse speaks of a quiet whisperer.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Is the voice loud or soft?
     - id: qr-g02.u7.ca.4
       goal: qr-g02.u7.o4
@@ -143,25 +143,25 @@ checks:
         feedback: Yes.
       - id: b
         text: Laugh along
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Think of Omar.
+        feedback: Laughing can still hurt.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Kind words and help are good.
     - id: qr-g02.u7.ca.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A quiet idea says take it. What helps?
+      prompt: You want a toy that is not yours. What?
       options:
       - id: a
-        text: Stop and give it back
+        text: Ask before you take
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep it for a day
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: What did Lina do?
+        text: Take it and hide
+        feedback: Ask before you take.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about asking first.
   b:
     id: qr-g02.u7.cb
     title: Check B
@@ -169,25 +169,25 @@ checks:
     - id: qr-g02.u7.cb.1
       goal: qr-g02.u7.o1
       kind: recall
-      rationale: Checks choose a tiny quiet voice.
+      rationale: Checks choose a very quiet voice.
       type: choice
-      prompt: Where does a whisper reach?
+      prompt: Verse five says it whispers into what?
       options:
       - id: a
         text: Hearts
         correct: true
         feedback: Yes.
       - id: b
-        text: Ears only
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen to verse five.
+        text: Shoes
+        feedback: Verse five speaks of hearts.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Ask a grown-up to read it.
     - id: qr-g02.u7.cb.2
       goal: qr-g02.u7.o2
       kind: meaning
       rationale: Checks choose asking Allah and telling a grown-up.
       type: choice
-      prompt: Who does the verse name?
+      prompt: Whom does verse six name?
       options:
       - id: a
         text: Jinn and people
@@ -195,16 +195,16 @@ checks:
         feedback: Yes.
       - id: b
         text: Sun and moon
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: One of them is us.
+        feedback: Read the verse for who is named.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Ask a grown-up to read it.
     - id: qr-g02.u7.cb.3
       goal: qr-g02.u7.o3
       kind: source
       rationale: Checks say the verse names jinn and people.
       show: q:114:6
       type: choice
-      prompt: This line says whispers come from whom?
+      prompt: Ask a grown-up. Whom does it name?
       options:
       - id: a
         text: Jinn and people
@@ -212,15 +212,15 @@ checks:
         feedback: Yes.
       - id: b
         text: Sun and moon
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: Listen for the last word.
+        feedback: Read the verse for who is named.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think of verse six.
     - id: qr-g02.u7.cb.4
       goal: qr-g02.u7.o4
       kind: apply
       rationale: 'Checks say: ask Allah to keep us safe.'
       type: choice
-      prompt: You feel a small mean idea. What helps?
+      prompt: You feel like being mean. What helps?
       options:
       - id: a
         text: Choose something kind
@@ -228,27 +228,35 @@ checks:
         feedback: Yes.
       - id: b
         text: Do it when alone
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
-      hint: What did Sami do?
+        feedback: Unkind is unkind, even alone.
+      unsure: That is fine. Ask a grown-up to read it again.
+      hint: Think about what is kind.
     - id: qr-g02.u7.cb.5
       goal: transfer
       kind: apply
       rationale: Checks transfer to a new setting.
       type: choice
-      prompt: A secret game feels wrong. What helps?
+      prompt: A secret makes you scared. What helps?
       options:
       - id: a
-        text: Tell a trusted grown-up
+        text: Tell a grown-up right away
         correct: true
         feedback: Yes.
       - id: b
-        text: Keep playing a bit
-        feedback: Think again.
-      unsure: That is fine. Look at the pictures again.
+        text: Keep it a bit longer
+        feedback: A scary secret is told at once.
+      unsure: That is fine. Ask a grown-up to read it again.
       hint: Who looks after you?
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json

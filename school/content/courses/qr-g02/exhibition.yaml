@@ -1,7 +1,7 @@
 id: qr-g02.exhibition
 title: Follow and tell
 minutes: 20
-intro: Choose one surah. Follow it with a grown-up who recites. Tell its message in a short phrase.
+intro: Choose one surah. Follow it with a grown-up who recites. Tell its message. You may do this on two days.
 steps:
 - title: Choose
   text: Pick al-Fatihah, al-Falaq or al-Nas.
@@ -10,7 +10,7 @@ steps:
 - title: Tell
   text: Say its message.
 - title: Draw
-  text: Draw a picture of the message.
+  text: Draw a lamp, a sky or a path.
 cards:
   sources:
   - id: s-f
@@ -47,13 +47,13 @@ cards:
     label: A noisy toy
     prompt: Recitation starts. What helps?
   - id: c-idea
-    label: A quiet idea
+    label: Unkind words
     prompt: What can you do?
   - id: c-night
     label: Bedtime
     prompt: What can you ask?
   - id: c-envy
-    label: A friend's kite
+    label: A friend's bicycle
     prompt: What can you say?
 example:
   theme: Ask for safety
@@ -66,28 +66,36 @@ models:
   label: Al-Falaq asks to keep us safe.
   comment: This gives the message.
 - level: strong
-  label: I followed al-Falaq. It asks Allah to keep us safe at daybreak.
+  label: I followed al-Falaq. It asks the Lord of daybreak for safety.
   comment: This shows following and meaning.
 rubric:
 - criterion: Following
-  look: Finger on the line.
-  clear: Follows part of a line.
-  strong: Follows right to left.
+  look: Follows by finger, eyes or ear.
+  clear: Follows with help.
+  strong: Can show right to left.
 - criterion: Listening
-  look: Quiet and calm.
-  clear: Listens a little.
-  strong: Listens to the end.
+  look: Pays attention in any comfy way.
+  clear: Listens with help.
+  strong: Shows what was heard.
 - criterion: Message
-  look: Says it.
-  clear: A few words.
-  strong: A short clear sentence.
+  look: Says, points or signs it.
+  clear: Tells it with help.
+  strong: Tells it alone.
 - criterion: Care
   look: Kind and safe.
   clear: Knows to ask a grown-up.
-  strong: Names who.
-paper: Draw a picture of your surah message. Say it aloud.
+  strong: Can say who to ask.
+paper: Draw a lamp, sky or path. Do not draw unseen things.
 updated: '2026-12-16'
 review:
-  status: draft
+  status: released
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
   human_review: none
+  log: reviews/qr-g02/review-log.json
