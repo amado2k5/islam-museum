@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
+import { parse } from "yaml";
 import { CANARY_KINDS, NOTES_DIR, NOTES_README, bumpVersion, foldNotes, highestBump, noteProblems, noteSlug, parseNote, readNotes, renderNote, withPendingNotes } from "./lib/canary";
 import { canaryBlocks } from "../site/src/lib/version";
 
@@ -283,5 +284,43 @@ describe("the tool", () => {
     git("commit", "-q", "-m", "fold");
     const folded = git("rev-parse", "HEAD~1").trim();
     expect(tool("pr-check", "--base", folded).stdout).toMatch(/CANARY\.md is changed directly/);
+  });
+});
+
+// The workflow the founder starts by hand to fold (.github/workflows/canary-fold.yml). It was tried step by step in
+// a throw-away repository when it was written; this holds what must stay true of it.
+describe("the fold workflow", () => {
+  const text = readFileSync(join(ROOT, ".github", "workflows", "canary-fold.yml"), "utf8");
+  const wf = parse(text) as { on: Record<string, unknown>; permissions: Record<string, string>; jobs: { fold: { steps: { name?: string; run?: string; if?: string; uses?: string }[] } } };
+  const runs = wf.jobs.fold.steps.filter((s) => s.run).map((s) => s.run!);
+  const all = runs.join("\n");
+
+  it("is started by hand and by nothing else, and asks only for what it needs", () => {
+    expect(Object.keys(wf.on)).toEqual(["workflow_dispatch"]);
+    expect(wf.permissions).toEqual({ contents: "write", "pull-requests": "write" });
+    for (const step of wf.jobs.fold.steps) if (step.uses) expect(step.uses).toMatch(/^actions\/(checkout|setup-node)@v\d+$/);
+  });
+
+  it("folds with the tool, checks before it changes anything and tests before it pushes", () => {
+    const at = (needle: string) => { const i = all.indexOf(needle); expect(i, needle).toBeGreaterThan(-1); return i; };
+    expect(at("scripts/canary.ts check")).toBeLessThan(at("scripts/canary.ts fold"));
+    expect(at("scripts/canary.ts fold |")).toBeLessThan(at("vitest run scripts/canary.test.ts"));
+    expect(at("vitest run scripts/canary.test.ts")).toBeLessThan(at("git push origin"));
+    expect(at("git push origin")).toBeLessThan(at("gh pr create --base main"));
+    // Nothing but CANARY.md and the notes is committed, and only by explicit path.
+    expect(all).toContain("git add CANARY.md canary.d");
+    expect(all).not.toMatch(/git add (-A|--all|\.)(\s|$)/m);
+  });
+
+  it("never merges, never pushes to main, and publishes nothing", () => {
+    expect(all).not.toMatch(/gh pr (merge|review)|--admin|--force|push origin (HEAD:)?(refs\/heads\/)?main\b/);
+    expect(all).not.toMatch(/wrangler|workflow run|r2 |pages deploy/);
+    expect(all).toContain('git push origin "HEAD:refs/heads/$BRANCH"');
+    expect(all).toMatch(/branch="chore\/canary-fold-/);
+  });
+
+  it("says so, and gives the link, when GitHub does not let it open the pull request", () => {
+    expect(all).toContain("compare/main...$BRANCH?expand=1");
+    expect(all).toContain("Allow GitHub Actions to create and approve pull requests");
   });
 });
