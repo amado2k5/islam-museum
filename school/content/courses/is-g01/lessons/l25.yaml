@@ -1,0 +1,138 @@
+id: is-g01.u7.l1
+unit: is-g01.u7
+number: 25
+slug: a-kind-word
+title: A kind word
+question: What is a kind word?
+outcome:
+  id: is-g01.u7.o1
+  can: pick a kind word
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: kind-word
+    term: kind word
+    plain: words that make someone glad
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A friend shows you a picture.
+      - type: figure
+        asset: is-g01-heart-card
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which word is kind?
+        options:
+          - id: well-done
+            text: Well done
+            correct: true
+            feedback: Yes. That is kind.
+          - id: go-away
+            text: Go away
+            feedback: That is not kind.
+          - id: ugly
+            text: Ugly
+            feedback: That is not kind.
+        unsure: Think of how you like to hear.
+        hint: Which makes someone glad?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Kind words make hearts glad. Hana says well done. Her friend smiles. The Qur'an asks people to speak good words. Kind words cost nothing. Everyone likes to hear them. Look at the picture again with your grown-up.
+      - type: gloss
+        term: kind-word
+      - type: source
+        ref: q:2:83
+        teach: The meaning asks people to speak good words.
+      - type: example
+        title: Watch how Hana speaks
+        setup: A friend shows a drawing.
+        moves:
+          - label: Look
+            text: Hana looks carefully.
+          - label: Say
+            text: She says, well done.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: A friend made a tower. What can you say?
+        options:
+          - id: it-is-nice
+            text: It is nice
+            correct: true
+            feedback: Yes. Kind and true.
+          - id: it-is-bad
+            text: It is bad
+            feedback: That hurts.
+          - id: knock-it-over
+            text: Knock it over
+            feedback: That is not kind.
+        unsure: What did Hana say?
+        hint: Which word is glad?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami shares a date. What can you say?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. Kind.
+          - id: not-that-one
+            text: Not that one
+            feedback: Say thanks first.
+          - id: nothing
+            text: Nothing
+            feedback: A kind word helps.
+        unsure: What do we say?
+        hint: He shared with you.
+        retry:
+          prompt: Gran waves. What can you say?
+          options:
+            - id: hello-gran
+              text: Hello Gran
+              correct: true
+              feedback: Yes. Kind.
+            - id: leave-me
+              text: Leave me
+              feedback: That is not kind.
+            - id: i-am-busy-now
+              text: I am busy now
+              feedback: Say hello first.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say one kind word to a grown-up.
+        criteria:
+          - I said a kind word.
+          - I made someone glad.
+recall:
+  - id: is-g01.u7.l1.r1
+    q: What is a kind word?
+    a: Words that make someone glad.
+  - id: is-g01.u7.l1.r2
+    q: Name one.
+    a: Well done, or thank you.
+paper:
+  title: On paper
+  text: Draw a smiling speech bubble.
+band: 1-2

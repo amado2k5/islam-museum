@@ -1,0 +1,260 @@
+id: is-g01.u8
+number: 8
+slug: unit-8
+title: A giving story
+question: Can I tell a giving story?
+intro: We hear a made-up story of giving. Then we tell it ourselves.
+lessons:
+  - is-g01.u8.l1
+  - is-g01.u8.l2
+  - is-g01.u8.l3
+  - is-g01.u8.l4
+likely_error: Only money can be given.
+repair: A smile, a turn or help is a gift too.
+summary_points:
+  - Giving can be food, time or help.
+  - A smile can be a gift.
+  - We can tell the story in three pictures.
+key_visual: is-g01-gift
+handout:
+  title: My story strip
+  task: Draw three pictures of Lina and a gift. Tell it.
+  needs: Paper and crayons.
+investigation:
+  id: is-g01.u8.inv
+  title: Three pictures
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw three boxes. Draw what happened first, next, last.
+        - type: figure
+          asset: is-g01-gift
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Tell the story to a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u8.ca
+    title: Check A
+    items:
+      - id: is-g01.u8.ca.1
+        goal: is-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What did Lina have first?"
+        type: choice
+        prompt: What did Lina have first?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes.
+          - id: a-drum
+            text: A drum
+            feedback: She had water.
+          - id: a-bus
+            text: A bus
+            feedback: She had water.
+        unsure: What was in it?
+        hint: Think of the start.
+      - id: is-g01.u8.ca.2
+        goal: is-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Glad means what?"
+        type: choice
+        prompt: Glad means what?
+        options:
+          - id: happy
+            text: Happy
+            correct: true
+            feedback: Yes.
+          - id: sleepy
+            text: Sleepy
+            feedback: Glad means happy.
+          - id: lost
+            text: Lost
+            feedback: Glad means happy.
+        unsure: How did Sami feel?
+        hint: Think of a smile.
+      - id: is-g01.u8.ca.3
+        goal: is-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning asks what?"
+        show: h:bukhari-8
+        type: choice
+        prompt: The meaning asks what?
+        options:
+          - id: good-to-people
+            text: Good to people
+            correct: true
+            feedback: Yes.
+          - id: hide-things
+            text: Hide things
+            feedback: It asks goodness.
+          - id: be-loud
+            text: Be loud
+            feedback: It asks goodness.
+        unsure: What did Lina do?
+        hint: Think of kindness.
+      - id: is-g01.u8.ca.4
+        goal: is-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A friend has no crayon. What can you give?"
+        type: choice
+        prompt: A friend has no crayon. What can you give?
+        options:
+          - id: lend-one
+            text: Lend one
+            correct: true
+            feedback: Yes.
+          - id: laugh
+            text: Laugh
+            feedback: Sharing helps.
+          - id: hide-yours
+            text: Hide yours
+            feedback: Sharing helps.
+        unsure: What did Lina do?
+        hint: Who needs it?
+      - id: is-g01.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You have no money. Can you give?"
+        type: choice
+        prompt: You have no money. Can you give?
+        options:
+          - id: yes-help-or-time
+            text: Yes, help or time
+            correct: true
+            feedback: Yes.
+          - id: no-never
+            text: No, never
+            feedback: Help is a gift.
+          - id: only-a-car
+            text: Only a car
+            feedback: Gifts can be small.
+        unsure: What can you do?
+        hint: Is a turn a gift?
+  b:
+    id: is-g01.u8.cb
+    title: Check B
+    items:
+      - id: is-g01.u8.cb.1
+        goal: is-g01.u8.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Who was thirsty?"
+        type: choice
+        prompt: Who was thirsty?
+        options:
+          - id: sami
+            text: Sami
+            correct: true
+            feedback: Yes.
+          - id: lina
+            text: Lina
+            feedback: Lina had water.
+          - id: a-bus
+            text: A bus
+            feedback: A bus is not thirsty.
+        unsure: Think of the story.
+        hint: Who had none?
+      - id: is-g01.u8.cb.2
+        goal: is-g01.u8.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A gift is what?"
+        type: choice
+        prompt: A gift is what?
+        options:
+          - id: something-good-given
+            text: Something good given
+            correct: true
+            feedback: Yes.
+          - id: a-broken-thing
+            text: A broken thing
+            feedback: Gifts are good.
+          - id: a-loud-noise
+            text: A loud noise
+            feedback: Gifts are good.
+        unsure: What did she give?
+        hint: Think of Lina.
+      - id: is-g01.u8.cb.3
+        goal: is-g01.u8.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The report names giving to whom?"
+        show: h:bukhari-8
+        type: choice
+        prompt: The report names giving to whom?
+        options:
+          - id: those-in-need
+            text: Those in need
+            correct: true
+            feedback: Yes.
+          - id: only-kings
+            text: Only kings
+            feedback: It is for those in need.
+          - id: no-one
+            text: No one
+            feedback: It is for those in need.
+        unsure: Think of pillars.
+        hint: Who is hungry?
+      - id: is-g01.u8.cb.4
+        goal: is-g01.u8.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which comes last in the story?"
+        type: choice
+        prompt: Which comes last in the story?
+        options:
+          - id: sami-is-glad
+            text: Sami is glad
+            correct: true
+            feedback: Yes.
+          - id: lina-fills-a-cup
+            text: Lina fills a cup
+            feedback: That is middle.
+          - id: lina-has-water
+            text: Lina has water
+            feedback: That is first.
+        unsure: How did it finish?
+        hint: The end.
+      - id: is-g01.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran cannot come out. What can you give?"
+        type: choice
+        prompt: Gran cannot come out. What can you give?
+        options:
+          - id: a-call-and-a-smile
+            text: A call and a smile
+            correct: true
+            feedback: Yes.
+          - id: nothing
+            text: Nothing
+            feedback: Time is a gift.
+          - id: a-rock
+            text: A rock
+            feedback: A kind gift helps.
+        unsure: Ask a grown-up.
+        hint: Kind and safe.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,138 @@
+id: is-g01.u6.l2
+unit: is-g01.u6
+number: 22
+slug: at-the-table
+title: At the table
+question: How do we help at the table?
+outcome:
+  id: is-g01.u6.o2
+  can: order simple table steps
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: table
+    term: table
+    plain: where food is set to share
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Spoons and bowls wait in a pile.
+      - type: figure
+        asset: is-g01-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What helps first?
+        options:
+          - id: put-bowls-out
+            text: Put bowls out
+            correct: true
+            feedback: Yes. Bowls first is good.
+          - id: throw-spoons
+            text: Throw spoons
+            feedback: Spoons are placed.
+          - id: hide-bowls
+            text: Hide bowls
+            feedback: Set them out.
+        unsure: What do we need?
+        hint: What holds soup?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: First we put bowls. Next we put spoons. Then we bring cups. Last we sit and share. When we all help, the table is ready soon. Look at the picture again with your grown-up.
+      - type: gloss
+        term: table
+      - type: source
+        ref: q:2:83
+        teach: The meaning asks people to speak and act kindly.
+      - type: example
+        title: Watch how Sami sets up
+        setup: The table is empty.
+        moves:
+          - label: Bowls
+            text: He puts out bowls.
+          - label: Spoons
+            text: He puts a spoon by each.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What goes by the bowl?
+        options:
+          - id: a-spoon
+            text: A spoon
+            correct: true
+            feedback: Yes. A spoon.
+          - id: a-shoe
+            text: A shoe
+            feedback: Shoes stay on the floor.
+          - id: a-book
+            text: A book
+            feedback: A book is not for soup.
+        unsure: Think of soup.
+        hint: What do you eat soup with?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What do we do last?
+        options:
+          - id: sit-and-share
+            text: Sit and share
+            correct: true
+            feedback: Yes. Sit together.
+          - id: run-outside
+            text: Run outside
+            feedback: First we share food.
+          - id: sleep
+            text: Sleep
+            feedback: Food is waiting.
+        unsure: What comes after cups?
+        hint: The food is ready.
+        retry:
+          prompt: Cups come after what?
+          options:
+            - id: spoons
+              text: Spoons
+              correct: true
+              feedback: Yes. After spoons.
+            - id: sleep
+              text: Sleep
+              feedback: Sleep is later.
+            - id: play
+              text: Play
+              feedback: Cups follow spoons.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put out one spoon for each person.
+        criteria:
+          - I helped set the table.
+          - I said the steps.
+recall:
+  - id: is-g01.u6.l2.r1
+    q: What is first?
+    a: Bowls.
+  - id: is-g01.u6.l2.r2
+    q: What is last?
+    a: Sit and share.
+paper:
+  title: On paper
+  text: Draw a table set for two.
+band: 1-2

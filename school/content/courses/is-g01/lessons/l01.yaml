@@ -1,0 +1,138 @@
+id: is-g01.u1.l1
+unit: is-g01.u1
+number: 1
+slug: food-is-a-gift
+title: Food is a gift
+question: Who gives us food?
+outcome:
+  id: is-g01.u1.o1
+  can: say that Muslims thank Allah for food
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: thankful
+    term: thankful
+    plain: glad and saying thank you
+sources:
+  - q:2:172
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Lina sees bread and fruit on the table.
+      - type: figure
+        asset: is-g01-table-food
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina say?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. A thank you shows she is glad.
+          - id: go-away
+            text: Go away
+            feedback: Those words are not glad. Try again.
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: Lina can say something glad. Look again.
+        unsure: Imagine a friend gives you a pear.
+        hint: Think of what we say for a gift.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina is hungry. There is warm bread on the table. There are dates and an apple. Muslims believe Allah gives us our food. So Lina feels thankful. Look at the food with your grown-up. Which one do you like?
+      - type: gloss
+        term: thankful
+      - type: source
+        ref: q:2:172
+        teach: Allah gives good food. Eat it, and give thanks to Him.
+      - type: example
+        title: Watch how Lina thanks
+        setup: Lina has a bowl of soup.
+        moves:
+          - label: Look
+            text: Lina sees the warm soup.
+          - label: Thank
+            text: She thanks Allah for her soup.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is food we can thank for?
+        options:
+          - id: an-apple
+            text: An apple
+            correct: true
+            feedback: Yes. An apple is good food.
+          - id: a-shoe
+            text: A shoe
+            feedback: We wear a shoe. We do not eat it.
+          - id: a-stone
+            text: A stone
+            feedback: A stone is not food.
+        unsure: Think of what is in a fruit bowl.
+        hint: Which one can you eat?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami has a glass of milk. What can he do?
+        options:
+          - id: thank-allah
+            text: Thank Allah
+            correct: true
+            feedback: Yes. Sami is glad for his milk.
+          - id: throw-it-away
+            text: Throw it away
+            feedback: Milk is a gift. We care for it.
+          - id: say-he-is-bored
+            text: Say he is bored
+            feedback: That is not a thank-you. Try again.
+        unsure: What did Lina do with her soup?
+        hint: Milk is good to drink.
+        retry:
+          prompt: Hana has some rice. What can she do?
+          options:
+            - id: thank-allah
+              text: Thank Allah
+              correct: true
+              feedback: Yes. She is glad for her rice.
+            - id: kick-the-bowl
+              text: Kick the bowl
+              feedback: Food is a gift. We care for it.
+            - id: hide-the-spoon
+              text: Hide the spoon
+              feedback: That is not a thank-you.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: "Point to one food you like. Say: thank you, Allah."
+        criteria:
+          - I pointed to a food.
+          - I said a thank-you.
+recall:
+  - id: is-g01.u1.l1.r1
+    q: Who do Muslims thank for food?
+    a: Muslims thank Allah.
+  - id: is-g01.u1.l1.r2
+    q: What is thankful?
+    a: Glad, and saying thank you.
+paper:
+  title: On paper
+  text: Draw one food. Colour it in. Say thank you to Allah.
+band: 1-2

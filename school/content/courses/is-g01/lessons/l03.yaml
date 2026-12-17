@@ -1,0 +1,138 @@
+id: is-g01.u1.l3
+unit: is-g01.u1
+number: 3
+slug: the-day-and-night
+title: Day and night
+question: What can we see in the day?
+outcome:
+  id: is-g01.u1.o3
+  can: name a day gift and a night gift
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: day
+    term: day
+    plain: the light time, with the sun
+sources:
+  - q:2:172
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Hana opens the curtain. It is morning.
+      - type: figure
+        asset: is-g01-window-morning
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What gives light in the day?
+        options:
+          - id: the-sun
+            text: The sun
+            correct: true
+            feedback: Yes. The sun gives light.
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon gives no light.
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe gives no light.
+        unsure: What is warm and bright?
+        hint: Look up at the sky.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The sun is bright in the day. It helps plants grow. At night we see the moon. Muslims thank Allah for both. Hana says a glad thank-you. In the morning we wake. In the evening we rest.
+      - type: gloss
+        term: day
+      - type: source
+        ref: q:2:172
+        teach: Allah gives good things. We eat them and give thanks.
+      - type: example
+        title: Watch how Hana looks
+        setup: Hana looks out of the window.
+        moves:
+          - label: Look
+            text: She sees the sun.
+          - label: Thank
+            text: She thanks Allah for the light.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one do we see at night?
+        options:
+          - id: the-moon
+            text: The moon
+            correct: true
+            feedback: Yes. The moon shows at night.
+          - id: a-school-bus
+            text: A school bus
+            feedback: A bus is not in the sky.
+          - id: a-bowl
+            text: A bowl
+            feedback: A bowl is not in the sky.
+        unsure: Think of bedtime.
+        hint: Look at the dark sky.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami wakes up. It is light. What is it?
+        options:
+          - id: day
+            text: Day
+            correct: true
+            feedback: Yes. Light means day.
+          - id: night
+            text: Night
+            feedback: Night is dark.
+          - id: dinner
+            text: Dinner
+            feedback: Dinner is food, not light.
+        unsure: Think of the sun.
+        hint: Is it light or dark?
+        retry:
+          prompt: It is dark and stars show. What is it?
+          options:
+            - id: night
+              text: Night
+              correct: true
+              feedback: Yes. Stars show at night.
+            - id: day
+              text: Day
+              feedback: Day has the sun.
+            - id: lunch
+              text: Lunch
+              feedback: Lunch is food.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw the sun and the moon. Say thank you for each.
+        criteria:
+          - I named a day thing.
+          - I named a night thing.
+recall:
+  - id: is-g01.u1.l3.r1
+    q: What gives light in the day?
+    a: The sun.
+  - id: is-g01.u1.l3.r2
+    q: What can we see at night?
+    a: The moon and stars.
+paper:
+  title: On paper
+  text: Fold a paper in two. Draw day and night.
+band: 1-2

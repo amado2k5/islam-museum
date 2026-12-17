@@ -1,0 +1,260 @@
+id: is-g01.u3
+number: 3
+slug: unit-3
+title: The first two of five
+question: What do Muslims say and do first?
+intro: Muslims speak of five main acts of worship. We meet the first two, in pictures.
+lessons:
+  - is-g01.u3.l1
+  - is-g01.u3.l2
+  - is-g01.u3.l3
+  - is-g01.u3.l4
+likely_error: The words are drawn as writing.
+repair: The words are said aloud. We do not draw them.
+summary_points:
+  - Muslims speak of five pillars.
+  - The first is saying what Muslims believe.
+  - The second is prayer, often on a mat.
+key_visual: is-g01-prayer-mat
+handout:
+  title: My two cards
+  task: Draw a mouth for saying. Draw a mat for prayer.
+  needs: Paper and crayons.
+investigation:
+  id: is-g01.u3.inv
+  title: Two cards
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Fold a paper in two. Draw a mouth saying words on one side.
+        - type: figure
+          asset: is-g01-prayer-mat
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw a mat on the other side.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u3.ca
+    title: Check A
+    items:
+      - id: is-g01.u3.ca.1
+        goal: is-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: How many pillars are there?"
+        type: choice
+        prompt: How many pillars are there?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes.
+          - id: two
+            text: Two
+            feedback: Count again.
+          - id: ten
+            text: Ten
+            feedback: Count again.
+        unsure: How many fingers?
+        hint: Use one hand.
+      - id: is-g01.u3.ca.2
+        goal: is-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Saying belief uses what?"
+        type: choice
+        prompt: Saying belief uses what?
+        options:
+          - id: words-aloud
+            text: Words aloud
+            correct: true
+            feedback: Yes.
+          - id: food
+            text: Food
+            feedback: Words are not food.
+          - id: shoes
+            text: Shoes
+            feedback: Words are spoken.
+        unsure: How do we share words?
+        hint: Think of your mouth.
+      - id: is-g01.u3.ca.3
+        goal: is-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The report names five main what?"
+        show: h:bukhari-8
+        type: choice
+        prompt: The report names five main what?
+        options:
+          - id: things-in-islam
+            text: Things in Islam
+            correct: true
+            feedback: Yes.
+          - id: fruits
+            text: Fruits
+            feedback: It names Islam.
+          - id: toys
+            text: Toys
+            feedback: It names Islam.
+        unsure: What is a pillar?
+        hint: Listen again.
+      - id: is-g01.u3.ca.4
+        goal: is-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A mat and a word bubble. Which shows prayer?"
+        type: choice
+        prompt: A mat and a word bubble. Which shows prayer?
+        options:
+          - id: the-mat
+            text: The mat
+            correct: true
+            feedback: Yes.
+          - id: the-bubble
+            text: The bubble
+            feedback: The bubble shows words.
+          - id: the-plate
+            text: The plate
+            feedback: A plate is for food.
+        unsure: Where do people pray?
+        hint: Think of the floor.
+      - id: is-g01.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Should we draw the words?"
+        type: choice
+        prompt: Should we draw the words?
+        options:
+          - id: no-we-say-them
+            text: No, we say them
+            correct: true
+            feedback: Yes. We say them aloud.
+          - id: yes-on-a-wall
+            text: Yes, on a wall
+            feedback: The words are spoken.
+          - id: yes-on-a-toy
+            text: Yes, on a toy
+            feedback: The words are spoken.
+        unsure: Do we say or draw?
+        hint: How are they shared?
+  b:
+    id: is-g01.u3.cb
+    title: Check B
+    items:
+      - id: is-g01.u3.cb.1
+        goal: is-g01.u3.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: A pillar is what?"
+        type: choice
+        prompt: A pillar is what?
+        options:
+          - id: a-strong-post
+            text: A strong post
+            correct: true
+            feedback: Yes.
+          - id: a-soft-pillow
+            text: A soft pillow
+            feedback: A pillow is soft.
+          - id: a-round-ball
+            text: A round ball
+            feedback: A ball rolls.
+        unsure: What is strong?
+        hint: It holds a roof.
+      - id: is-g01.u3.cb.2
+        goal: is-g01.u3.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Praying is what?"
+        type: choice
+        prompt: Praying is what?
+        options:
+          - id: worship-of-allah
+            text: Worship of Allah
+            correct: true
+            feedback: Yes.
+          - id: cooking-soup
+            text: Cooking soup
+            feedback: Cooking is not prayer.
+          - id: riding-a-bus
+            text: Riding a bus
+            feedback: A ride is not prayer.
+        unsure: What is prayer?
+        hint: Think of the mat.
+      - id: is-g01.u3.cb.3
+        goal: is-g01.u3.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The report says one main thing is what?"
+        show: h:bukhari-8
+        type: choice
+        prompt: The report says one main thing is what?
+        options:
+          - id: prayer
+            text: Prayer
+            correct: true
+            feedback: Yes.
+          - id: running
+            text: Running
+            feedback: The report names worship.
+          - id: sleeping
+            text: Sleeping
+            feedback: The report names worship.
+        unsure: What goes on the mat?
+        hint: Think of the mat.
+      - id: is-g01.u3.cb.4
+        goal: is-g01.u3.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A towel is used on the floor to pray. Is that all right?"
+        type: choice
+        prompt: A towel is used on the floor to pray. Is that all right?
+        options:
+          - id: yes-a-clean-place
+            text: Yes, a clean place
+            correct: true
+            feedback: Yes. A clean place is enough.
+          - id: no-never
+            text: No, never
+            feedback: A mat is one way.
+          - id: only-if-red
+            text: Only if red
+            feedback: Colour does not matter.
+        unsure: What did the story say?
+        hint: Is it clean?
+      - id: is-g01.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Lina draws a mouth for belief. Is that right?"
+        type: choice
+        prompt: Lina draws a mouth for belief. Is that right?
+        options:
+          - id: yes-words-are-said
+            text: Yes, words are said
+            correct: true
+            feedback: Yes.
+          - id: no-belief-is-food
+            text: No, belief is food
+            feedback: Belief is said, not eaten.
+          - id: no-belief-is-a-ball
+            text: No, belief is a ball
+            feedback: Belief is said.
+        unsure: Said or thrown?
+        hint: How are the words shared?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

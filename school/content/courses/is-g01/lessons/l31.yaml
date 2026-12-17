@@ -1,0 +1,138 @@
+id: is-g01.u8.l3
+unit: is-g01.u8
+number: 31
+slug: my-own-gift
+title: My own gift
+question: What could I give?
+outcome:
+  id: is-g01.u8.o3
+  can: pick a time, a turn or a bite
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: gift
+    term: gift
+    plain: something good that is given
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A small box has a ribbon.
+      - type: figure
+        asset: is-g01-gift
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which can be a gift?
+        options:
+          - id: a-turn-or-help
+            text: A turn or help
+            correct: true
+            feedback: Yes. Gifts can be actions.
+          - id: a-loud-bang
+            text: A loud bang
+            feedback: That is not a gift.
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That is not a gift.
+        unsure: What did Lina give?
+        hint: Is it kind?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A gift can be food. It can be a turn. It can be help. It can be a smile. Muslims also give to the poor. A gift can be very small. It still counts.
+      - type: gloss
+        term: gift
+      - type: source
+        ref: h:bukhari-8
+        teach: Giving to those in need is a main thing.
+      - type: example
+        title: Watch how Maya chooses
+        setup: Maya has one snack.
+        moves:
+          - label: Think
+            text: A friend has none.
+          - label: Give
+            text: She shares a bite.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a gift with no money?
+        options:
+          - id: helping-to-carry
+            text: Helping to carry
+            correct: true
+            feedback: Yes.
+          - id: buying-a-house
+            text: Buying a house
+            feedback: Gifts can be small.
+          - id: nothing-at-all
+            text: Nothing at all
+            feedback: Help is a gift.
+        unsure: What can you do free?
+        hint: Your hands can help.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A friend is alone. What can you give?
+        options:
+          - id: your-time
+            text: Your time
+            correct: true
+            feedback: Yes. Sit with them.
+          - id: a-push
+            text: A push
+            feedback: That is not kind.
+          - id: a-frown
+            text: A frown
+            feedback: That is not kind.
+        unsure: Think of company.
+        hint: Sit together.
+        retry:
+          prompt: Gran is tired. What can you give?
+          options:
+            - id: a-helpful-hand
+              text: A helpful hand
+              correct: true
+              feedback: Yes.
+            - id: a-loud-drum
+              text: A loud drum
+              feedback: Quiet helps Gran.
+            - id: a-messy-room
+              text: A messy room
+              feedback: Tidying helps.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Choose a gift and tell a grown-up.
+        criteria:
+          - I chose a gift.
+          - I said who it helps.
+recall:
+  - id: is-g01.u8.l3.r1
+    q: Can help be a gift?
+    a: Yes.
+  - id: is-g01.u8.l3.r2
+    q: Name a free gift.
+    a: A turn or a smile.
+paper:
+  title: On paper
+  text: Draw your gift for someone.
+band: 1-2

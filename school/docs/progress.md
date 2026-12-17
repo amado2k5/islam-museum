@@ -209,3 +209,16 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 ## Grade 4, 16 December 2026
 
 - Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
+
+## Grade 1, 16 December 2026 (Claude Sonnet 5.5)
+
+- Grade 1 map and the five syllabi merged (amado2k5/islam-museum#11738).
+- `is-g01`: 32 lessons, 8 units, refresher cards, exhibition, podcast script and adults' guide drafted on
+  `school/grade1-islamic-studies` (status draft; not in the catalogue). 49 pictures made with ChatGPT's image tool and
+  looked at by the AI; not yet registered, because the engine change for these grades is not yet on `main`.
+- Note on the pictures: the first six were first saved by a script in the ChatGPT page. That was stopped, because
+  OpenAI's terms forbid extracting output by program, and every picture was saved again with the page's own download
+  button.
+- Next: the drawings (SVG), then, when the engine is on `main`, registration, checks and review. Meanwhile drafting
+  `hd-g01`.
+

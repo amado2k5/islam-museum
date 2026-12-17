@@ -1,0 +1,138 @@
+id: is-g01.u7.l4
+unit: is-g01.u7
+number: 28
+slug: gentle-ways
+title: Gentle ways
+question: What is gentle?
+outcome:
+  id: is-g01.u7.o4
+  can: sort gentle and rough with things
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: gentle
+    term: gentle
+    plain: soft and careful
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A kitten sleeps on a mat.
+      - type: figure
+        asset: is-g01-cat-bowl
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How do we touch it?
+        options:
+          - id: softly
+            text: Softly
+            correct: true
+            feedback: Yes. Gently.
+          - id: hard
+            text: Hard
+            feedback: Hard could hurt.
+          - id: by-the-tail
+            text: By the tail
+            feedback: That could hurt.
+        unsure: Think of a feather.
+        hint: Soft or hard?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Gentle means soft and careful. Noor strokes the cat softly. She shuts the door softly. Gentle ways are kind. Feel your soft cheek. Gentle hands feel like that. Look at the picture again with your grown-up.
+      - type: gloss
+        term: gentle
+      - type: source
+        ref: q:2:83
+        teach: The meaning asks for goodness toward others.
+      - type: example
+        title: Watch how Noor is gentle
+        setup: A baby is asleep.
+        moves:
+          - label: Walk
+            text: She walks softly.
+          - label: Speak
+            text: She speaks in a low voice.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: How do we close a door?
+        options:
+          - id: softly
+            text: Softly
+            correct: true
+            feedback: Yes. Gentle.
+          - id: with-a-bang
+            text: With a bang
+            feedback: A bang may frighten.
+          - id: with-a-kick
+            text: With a kick
+            feedback: A kick is rough.
+        unsure: Think of a sleeping baby.
+        hint: Quiet or loud?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A book is old. How do we hold it?
+        options:
+          - id: with-care
+            text: With care
+            correct: true
+            feedback: Yes. Gentle.
+          - id: toss-it
+            text: Toss it
+            feedback: Pages may tear.
+          - id: sit-on-it
+            text: Sit on it
+            feedback: It may bend.
+        unsure: Soft hands.
+        hint: Is it delicate?
+        retry:
+          prompt: A friend is tired. How do we talk?
+          options:
+            - id: in-a-soft-voice
+              text: In a soft voice
+              correct: true
+              feedback: Yes.
+            - id: shout
+              text: Shout
+              feedback: Soft is kind.
+            - id: pull-their-sleeve
+              text: Pull their sleeve
+              feedback: Ask gently.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Move one thing very gently.
+        criteria:
+          - I used a soft way.
+          - I named a gentle act.
+recall:
+  - id: is-g01.u7.l4.r1
+    q: What is gentle?
+    a: Soft and careful.
+  - id: is-g01.u7.l4.r2
+    q: Name a gentle act.
+    a: Closing a door softly.
+paper:
+  title: On paper
+  text: Draw a sleeping cat on a mat.
+band: 1-2

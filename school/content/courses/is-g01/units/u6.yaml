@@ -1,0 +1,260 @@
+id: is-g01.u6
+number: 6
+slug: unit-6
+title: Kind hands at home
+question: How can we be kind at home?
+intro: Small jobs help a home. We try them safely with a grown-up.
+lessons:
+  - is-g01.u6.l1
+  - is-g01.u6.l2
+  - is-g01.u6.l3
+  - is-g01.u6.l4
+likely_error: Helping is only for grown-ups.
+repair: A small safe job is a kind help.
+summary_points:
+  - Small jobs are kind help.
+  - We stay safe and ask first.
+  - Kindness can be a quiet act.
+key_visual: is-g01-table
+handout:
+  title: My kind hands
+  task: Draw one job you can do. Say why it helps.
+  needs: Paper and crayons.
+investigation:
+  id: is-g01.u6.inv
+  title: Set a table
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Set a table with real or paper things. Do it with a grown-up.
+        - type: figure
+          asset: is-g01-table
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw it when done.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u6.ca
+    title: Check A
+    items:
+      - id: is-g01.u6.ca.1
+        goal: is-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which job is safe?"
+        type: choice
+        prompt: Which job is safe?
+        options:
+          - id: fold-a-towel
+            text: Fold a towel
+            correct: true
+            feedback: Yes.
+          - id: use-a-stove
+            text: Use a stove
+            feedback: Stoves are for grown-ups.
+          - id: climb-up
+            text: Climb up
+            feedback: Climbing is not safe.
+        unsure: Think of small hands.
+        hint: No heat.
+      - id: is-g01.u6.ca.2
+        goal: is-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: What is a tidy floor?"
+        type: choice
+        prompt: What is a tidy floor?
+        options:
+          - id: neat-and-clear
+            text: Neat and clear
+            correct: true
+            feedback: Yes.
+          - id: full-of-toys
+            text: Full of toys
+            feedback: That is not tidy.
+          - id: full-of-water
+            text: Full of water
+            feedback: That is not tidy.
+        unsure: Could you trip?
+        hint: Think of walking.
+      - id: is-g01.u6.ca.3
+        goal: is-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning asks us to be what?"
+        show: q:2:83
+        type: choice
+        prompt: The meaning asks us to be what?
+        options:
+          - id: good-to-others
+            text: Good to others
+            correct: true
+            feedback: Yes.
+          - id: loud
+            text: Loud
+            feedback: It asks for goodness.
+          - id: sleepy
+            text: Sleepy
+            feedback: It asks for goodness.
+        unsure: What did we hear?
+        hint: Think of kindness.
+      - id: is-g01.u6.ca.4
+        goal: is-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A cup spilled. What helps?"
+        type: choice
+        prompt: A cup spilled. What helps?
+        options:
+          - id: a-cloth
+            text: A cloth
+            correct: true
+            feedback: Yes.
+          - id: a-ball
+            text: A ball
+            feedback: A ball does not wipe.
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe does not wipe.
+        unsure: Think of Lina.
+        hint: What soaks?
+      - id: is-g01.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Gran is busy. Can you help safely?"
+        type: choice
+        prompt: Gran is busy. Can you help safely?
+        options:
+          - id: yes-a-small-job
+            text: Yes, a small job
+            correct: true
+            feedback: Yes. A safe job.
+          - id: no-never
+            text: No, never
+            feedback: Small jobs help.
+          - id: yes-the-stove
+            text: Yes, the stove
+            feedback: Stoves are for grown-ups.
+        unsure: What can small hands do?
+        hint: Is it safe?
+  b:
+    id: is-g01.u6.cb
+    title: Check B
+    items:
+      - id: is-g01.u6.cb.1
+        goal: is-g01.u6.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What goes by a bowl?"
+        type: choice
+        prompt: What goes by a bowl?
+        options:
+          - id: a-spoon
+            text: A spoon
+            correct: true
+            feedback: Yes.
+          - id: a-sock
+            text: A sock
+            feedback: A sock is not for soup.
+          - id: a-ball
+            text: A ball
+            feedback: A ball is for play.
+        unsure: What do you eat with?
+        hint: Think of soup.
+      - id: is-g01.u6.cb.2
+        goal: is-g01.u6.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: A plant needs what?"
+        type: choice
+        prompt: A plant needs what?
+        options:
+          - id: water-and-light
+            text: Water and light
+            correct: true
+            feedback: Yes.
+          - id: noise
+            text: Noise
+            feedback: Plants need water.
+          - id: a-coat
+            text: A coat
+            feedback: Plants need water.
+        unsure: What grows plants?
+        hint: Think of a garden.
+      - id: is-g01.u6.cb.3
+        goal: is-g01.u6.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning also asks for kind what?"
+        show: q:2:83
+        type: choice
+        prompt: The meaning also asks for kind what?
+        options:
+          - id: words
+            text: Words
+            correct: true
+            feedback: Yes. Kind words.
+          - id: stones
+            text: Stones
+            feedback: It asks for kind words.
+          - id: toys
+            text: Toys
+            feedback: It asks for kind words.
+        unsure: Listen again.
+        hint: What do mouths say?
+      - id: is-g01.u6.cb.4
+        goal: is-g01.u6.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Toys are on the stairs. What now?"
+        type: choice
+        prompt: Toys are on the stairs. What now?
+        options:
+          - id: move-them
+            text: Move them
+            correct: true
+            feedback: Yes. Stairs stay clear.
+          - id: leave-them
+            text: Leave them
+            feedback: Someone may trip.
+          - id: add-more
+            text: Add more
+            feedback: That makes it worse.
+        unsure: Could someone fall?
+        hint: Who walks there?
+      - id: is-g01.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A friend cannot carry things. What can you do?"
+        type: choice
+        prompt: A friend cannot carry things. What can you do?
+        options:
+          - id: carry-one-for-them
+            text: Carry one for them
+            correct: true
+            feedback: Yes. A kind help.
+          - id: walk-away
+            text: Walk away
+            feedback: Help is kind.
+          - id: laugh
+            text: Laugh
+            feedback: Kindness helps.
+        unsure: Think of hands.
+        hint: How can you help?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

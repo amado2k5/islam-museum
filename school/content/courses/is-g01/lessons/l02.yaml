@@ -1,0 +1,138 @@
+id: is-g01.u1.l2
+unit: is-g01.u1
+number: 2
+slug: water-is-a-gift
+title: Water is a gift
+question: Can we thank Allah for water?
+outcome:
+  id: is-g01.u1.o2
+  can: name two things water does
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: gift
+    term: gift
+    plain: something good that is given
+sources:
+  - q:16:114
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The day is hot. Sami is thirsty.
+      - type: figure
+        asset: is-g01-sun
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Sami need?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Water helps a thirsty child.
+          - id: a-coat
+            text: A coat
+            feedback: A coat is for cold days.
+          - id: a-ball
+            text: A ball
+            feedback: A ball is for play. It is not a drink.
+        unsure: What do you drink on a hot day?
+        hint: He is very thirsty.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Sami drinks cool water. Water is a gift. It helps plants grow. It helps us wash our hands. Muslims thank Allah for water. Water keeps you well. Say it with me: thank you."
+      - type: gloss
+        term: gift
+      - type: source
+        ref: q:16:114
+        teach: Eat the good things Allah gives you. Give thanks for them.
+      - type: example
+        title: Watch how Sami says thank you
+        setup: Sami pours water on a plant.
+        moves:
+          - label: Look
+            text: The plant was dry.
+          - label: Thank
+            text: Sami thanks Allah for the water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can water help?
+        options:
+          - id: a-plant
+            text: A plant
+            correct: true
+            feedback: Yes. Plants drink water.
+          - id: a-book
+            text: A book
+            feedback: Water would spoil a book.
+          - id: a-pillow
+            text: A pillow
+            feedback: A wet pillow is no fun.
+        unsure: Think of a garden.
+        hint: Which one drinks?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana has muddy hands. What helps?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Water washes hands.
+          - id: sand
+            text: Sand
+            feedback: Sand would not clean them.
+          - id: paint
+            text: Paint
+            feedback: Paint would make more mess.
+        unsure: What comes out of a tap?
+        hint: Think of the sink.
+        retry:
+          prompt: The cat is thirsty. What helps?
+          options:
+            - id: water-in-a-bowl
+              text: Water in a bowl
+              correct: true
+              feedback: Yes. Animals need water too.
+            - id: a-toy-drum
+              text: A toy drum
+              feedback: A drum does not help thirst.
+            - id: a-sock
+              text: A sock
+              feedback: A sock is not a drink.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Pour a little water on a plant. Say thank you to Allah.
+        criteria:
+          - I named one thing water does.
+          - I said a thank-you.
+recall:
+  - id: is-g01.u1.l2.r1
+    q: Name one thing water does.
+    a: It helps plants grow, or it helps us wash.
+  - id: is-g01.u1.l2.r2
+    q: What is a gift?
+    a: Something good that is given.
+paper:
+  title: On paper
+  text: Draw a blue drop. Draw what the drop helps.
+band: 1-2

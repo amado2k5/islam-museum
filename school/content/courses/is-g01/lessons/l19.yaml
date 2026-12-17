@@ -1,0 +1,138 @@
+id: is-g01.u5.l3
+unit: is-g01.u5
+number: 19
+slug: count-to-five
+title: Count to five
+question: Can I count to five?
+outcome:
+  id: is-g01.u5.o3
+  can: order the five pillar pictures with help
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: order
+    term: order
+    plain: putting things first, next and last
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Five cards lie in a row.
+      - type: figure
+        asset: is-g01-five-pillars
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many cards are there?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. Five cards.
+          - id: four
+            text: Four
+            feedback: Count again.
+          - id: three
+            text: Three
+            feedback: Count again.
+        unsure: Use your fingers.
+        hint: Point at each card.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: First is saying what we believe. Next is prayer. Then giving. Then fasting. Last is Hajj. Count with your fingers. One, two, three, four, five. Look at the picture again with your grown-up.
+      - type: gloss
+        term: order
+      - type: source
+        ref: h:bukhari-8
+        teach: A report lists five main things in Islam.
+      - type: example
+        title: Watch how we order
+        setup: Five cards lie mixed up.
+        moves:
+          - label: Find
+            text: Find the word card.
+          - label: Line
+            text: Place the others after it.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is first?
+        options:
+          - id: saying-belief
+            text: Saying belief
+            correct: true
+            feedback: Yes. It is first.
+          - id: hajj
+            text: Hajj
+            feedback: Hajj is last.
+          - id: fasting
+            text: Fasting
+            feedback: Fasting is fourth.
+        unsure: What did we hear first?
+        hint: Think of the start.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is last?
+        options:
+          - id: hajj
+            text: Hajj
+            correct: true
+            feedback: Yes. The journey is last.
+          - id: prayer
+            text: Prayer
+            feedback: Prayer is second.
+          - id: giving
+            text: Giving
+            feedback: Giving is third.
+        unsure: Which ends the list?
+        hint: Think of the bag.
+        retry:
+          prompt: What comes after prayer?
+          options:
+            - id: giving
+              text: Giving
+              correct: true
+              feedback: Yes. Giving is next.
+            - id: hajj
+              text: Hajj
+              feedback: Hajj comes last.
+            - id: saying-belief
+              text: Saying belief
+              feedback: That is first.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point at five cards in order.
+        criteria:
+          - I counted five.
+          - I named the last one.
+recall:
+  - id: is-g01.u5.l3.r1
+    q: What is first?
+    a: Saying what Muslims believe.
+  - id: is-g01.u5.l3.r2
+    q: What is last?
+    a: Hajj.
+paper:
+  title: On paper
+  text: Number five boxes, one to five.
+band: 1-2

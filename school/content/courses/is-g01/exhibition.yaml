@@ -1,0 +1,91 @@
+id: is-g01.exhibition
+title: My thank-you museum
+minutes: 20
+intro: Make three small things to show. One for thanks, one for a helper, one for a gift. Tell a grown-up about each.
+steps:
+  - title: Choose three cards.
+    text: Pick one thanks card, one place card and one story card with a grown-up.
+  - title: Draw one picture each.
+    text: Draw the thing. Say what it shows.
+  - title: Tell your giving story.
+    text: Tell how Lina gave water. Then tell your own made-up gift.
+cards:
+  sources:
+    - id: src-good-food
+      label: Good food
+      ref: q:2:172
+      prompt: What can we give for good food?
+    - id: src-thanks
+      label: Thank Him
+      ref: q:16:114
+      prompt: Who do we thank for gifts?
+    - id: src-parents
+      label: Parents
+      ref: q:31:14
+      prompt: Who does this verse ask us to thank?
+    - id: src-five
+      label: Five things
+      ref: h:bukhari-8
+      prompt: Can you name one of the five?
+  places:
+    - id: place-table
+      label: A table
+      prompt: A place for sharing food.
+      caution: The table is only a place. The kind act is sharing.
+    - id: place-garden
+      label: A garden
+      prompt: A place where plants grow.
+      caution: The garden is a place. Care is what we do there.
+    - id: place-mat
+      label: A clean mat
+      prompt: A clean place for prayer.
+      caution: The mat is a thing. Prayer is what people do.
+  cases:
+    - id: case-water
+      label: A thirsty friend
+      prompt: A friend is hot and has no water.
+    - id: case-spill
+      label: A spilled cup
+      prompt: Water is on the table.
+    - id: case-toy
+      label: One toy
+      prompt: Two children want one toy.
+    - id: case-help
+      label: A heavy bag
+      prompt: Someone carries a heavy bag.
+example:
+  theme: Thank you
+  source: Qur'an 16:114 asks us to thank Allah.
+  place: A table where food is shared.
+  case: A friend with no water.
+  link: A thank you and a shared cup both show care.
+models:
+  - level: clear
+    label: I thank Allah for water. My friend is thirsty. I share my cup.
+    comment: It says what to thank and what to do.
+  - level: strong
+    label: I thank Allah for water. I share a cup with a thirsty friend. A small gift still counts.
+    comment: It adds why a small gift matters.
+rubric:
+  - criterion: Thanks
+    look: I named nothing.
+    clear: I named one gift.
+    strong: I named a gift and who to thank.
+  - criterion: Kind act
+    look: I gave no act.
+    clear: I named one kind act.
+    strong: I said how it helps.
+  - criterion: Telling
+    look: I did not tell.
+    clear: I told it.
+    strong: I told it in order.
+  - criterion: Care
+    look: I rushed.
+    clear: I took care.
+    strong: I fixed one thing I said.
+paper: Fold a paper in three. Draw thanks, a place and a gift. Say each one.
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

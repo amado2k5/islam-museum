@@ -1,0 +1,260 @@
+id: is-g01.u4
+number: 4
+slug: unit-4
+title: Giving and fasting
+question: What are the next two?
+intro: We meet giving for others and fasting. Grown-ups and families decide what children do.
+lessons:
+  - is-g01.u4.l1
+  - is-g01.u4.l2
+  - is-g01.u4.l3
+  - is-g01.u4.l4
+likely_error: A little child must fast.
+repair: A child asks a grown-up. This course gives no duty.
+summary_points:
+  - Giving helps others.
+  - Fasting is one of the five pillars.
+  - Ask a grown-up about your own situation.
+key_visual: is-g01-coin-jar
+handout:
+  title: My giving jar
+  task: Draw a jar. Draw one thing you can give.
+  needs: Paper and crayons.
+investigation:
+  id: is-g01.u4.inv
+  title: The giving jar
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw a jar on paper. Draw coins or gifts inside.
+        - type: figure
+          asset: is-g01-coin-jar
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say who it can help.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u4.ca
+    title: Check A
+    items:
+      - id: is-g01.u4.ca.1
+        goal: is-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is in the sunset picture?"
+        type: choice
+        prompt: What is in the sunset picture?
+        options:
+          - id: dates-and-water
+            text: Dates and water
+            correct: true
+            feedback: Yes.
+          - id: a-shoe
+            text: A shoe
+            feedback: No food there.
+          - id: a-ball
+            text: A ball
+            feedback: No food there.
+        unsure: What can you eat?
+        hint: Look for food.
+      - id: is-g01.u4.ca.2
+        goal: is-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Giving for others does what?"
+        type: choice
+        prompt: Giving for others does what?
+        options:
+          - id: helps-someone-in-need
+            text: Helps someone in need
+            correct: true
+            feedback: Yes.
+          - id: makes-a-mess
+            text: Makes a mess
+            feedback: Giving helps.
+          - id: hides-food
+            text: Hides food
+            feedback: Giving helps.
+        unsure: What does sharing do?
+        hint: Think of a hungry friend.
+      - id: is-g01.u4.ca.3
+        goal: is-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The report names fasting and giving as what?"
+        show: h:bukhari-8
+        type: choice
+        prompt: The report names fasting and giving as what?
+        options:
+          - id: main-things
+            text: Main things
+            correct: true
+            feedback: Yes.
+          - id: games
+            text: Games
+            feedback: They are main things.
+          - id: songs
+            text: Songs
+            feedback: They are main things.
+        unsure: What holds a roof?
+        hint: Think of pillars.
+      - id: is-g01.u4.ca.4
+        goal: is-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A friend has no lunch. What can you do?"
+        type: choice
+        prompt: A friend has no lunch. What can you do?
+        options:
+          - id: share-some-food
+            text: Share some food
+            correct: true
+            feedback: Yes.
+          - id: eat-it-all
+            text: Eat it all
+            feedback: Sharing helps.
+          - id: run-off
+            text: Run off
+            feedback: Sharing helps.
+        unsure: What did Lina do?
+        hint: Who is hungry?
+      - id: is-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: A small child wants to fast all day. What first?"
+        type: choice
+        prompt: A small child wants to fast all day. What first?
+        options:
+          - id: ask-a-grown-up
+            text: Ask a grown-up
+            correct: true
+            feedback: Yes. Ask first.
+          - id: stop-all-food
+            text: Stop all food
+            feedback: A child asks first.
+          - id: tell-no-one
+            text: Tell no one
+            feedback: Never keep it secret.
+        unsure: Ask or guess?
+        hint: Who cares for the child?
+  b:
+    id: is-g01.u4.cb
+    title: Check B
+    items:
+      - id: is-g01.u4.cb.1
+        goal: is-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What does a giving jar hold?"
+        type: choice
+        prompt: What does a giving jar hold?
+        options:
+          - id: coins-or-gifts
+            text: Coins or gifts
+            correct: true
+            feedback: Yes.
+          - id: sand-only
+            text: Sand only
+            feedback: A giving jar holds gifts.
+          - id: stones-only
+            text: Stones only
+            feedback: A giving jar holds gifts.
+        unsure: What helps people?
+        hint: Look at the jar.
+      - id: is-g01.u4.cb.2
+        goal: is-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: When do people eat again?"
+        type: choice
+        prompt: When do people eat again?
+        options:
+          - id: at-sunset
+            text: At sunset
+            correct: true
+            feedback: Yes.
+          - id: never
+            text: Never
+            feedback: They eat at sunset.
+          - id: at-noon
+            text: At noon
+            feedback: The fast ends at sunset.
+        unsure: Where is it going?
+        hint: Think of the sun.
+      - id: is-g01.u4.cb.3
+        goal: is-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which pillar is in Ramadan?"
+        show: h:bukhari-8
+        type: choice
+        prompt: Which pillar is in Ramadan?
+        options:
+          - id: fasting
+            text: Fasting
+            correct: true
+            feedback: Yes.
+          - id: running
+            text: Running
+            feedback: It is fasting.
+          - id: painting
+            text: Painting
+            feedback: It is fasting.
+        unsure: What do many do?
+        hint: Think of the month.
+      - id: is-g01.u4.cb.4
+        goal: is-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Why give a warm coat?"
+        type: choice
+        prompt: Why give a warm coat?
+        options:
+          - id: to-help-with-cold
+            text: To help with cold
+            correct: true
+            feedback: Yes.
+          - id: to-make-noise
+            text: To make noise
+            feedback: A coat warms.
+          - id: to-lose-it
+            text: To lose it
+            feedback: Giving helps.
+        unsure: Is it cold?
+        hint: What does a coat do?
+      - id: is-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Which family way is right for all?"
+        type: choice
+        prompt: Which family way is right for all?
+        options:
+          - id: families-differ
+            text: Families differ
+            correct: true
+            feedback: Yes. Ask your own.
+          - id: only-one-way
+            text: Only one way
+            feedback: Families differ.
+          - id: nobody-knows
+            text: Nobody knows
+            feedback: Ask your grown-up.
+        unsure: Who knows your family?
+        hint: Are all homes alike?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

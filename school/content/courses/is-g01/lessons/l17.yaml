@@ -1,0 +1,138 @@
+id: is-g01.u5.l1
+unit: is-g01.u5
+number: 17
+slug: a-packed-bag
+title: A packed bag
+question: What is in the bag?
+outcome:
+  id: is-g01.u5.o1
+  can: say that a journey needs a packed bag
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: hajj
+    term: Hajj
+    plain: the journey to Makkah for those able
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A bag stands by the door.
+      - type: figure
+        asset: is-g01-suitcase
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the bag for?
+        options:
+          - id: a-journey
+            text: A journey
+            correct: true
+            feedback: Yes. A bag goes on trips.
+          - id: a-soup-pot
+            text: A soup pot
+            feedback: Soup needs a pot.
+          - id: a-nap
+            text: A nap
+            feedback: A bed is for naps.
+        unsure: Who packs bags?
+        hint: Where is it going?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Some Muslims travel a long way. They go to Makkah for Hajj. They pack a bag. Hajj is for those who are able. Look at the bag. What would you put in it?
+      - type: gloss
+        term: hajj
+      - type: source
+        ref: h:bukhari-8
+        teach: A report says Hajj is one of the main things.
+      - type: example
+        title: Watch how Hana packs
+        setup: Hana packs for a trip.
+        moves:
+          - label: Choose
+            text: She chooses clothes and water.
+          - label: Close
+            text: She shuts the bag.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What goes in a travel bag?
+        options:
+          - id: clothes
+            text: Clothes
+            correct: true
+            feedback: Yes. We pack clothes.
+          - id: a-big-rock
+            text: A big rock
+            feedback: A rock is too heavy.
+          - id: a-puddle
+            text: A puddle
+            feedback: Water goes in a bottle.
+        unsure: Think of a trip.
+        hint: What do we wear?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who is Hajj for?
+        options:
+          - id: those-who-are-able
+            text: Those who are able
+            correct: true
+            feedback: Yes. Those who are able.
+          - id: every-baby-now
+            text: Every baby now
+            feedback: Babies are not asked.
+          - id: a-toy-bear
+            text: A toy bear
+            feedback: A toy does not travel to Hajj.
+        unsure: Listen to the story.
+        hint: Is everyone able now?
+        retry:
+          prompt: Gran cannot travel yet. Is that all right?
+          options:
+            - id: yes-it-depends
+              text: Yes, it depends
+              correct: true
+              feedback: Yes. Hajj is for those able.
+            - id: no-never
+              text: No, never
+              feedback: It is for those able.
+            - id: she-must-run
+              text: She must run
+              feedback: It is for those able.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Pack a pretend bag and name one thing.
+        criteria:
+          - I named one thing to pack.
+          - I said who Hajj is for.
+recall:
+  - id: is-g01.u5.l1.r1
+    q: Where do Muslims go for Hajj?
+    a: To Makkah.
+  - id: is-g01.u5.l1.r2
+    q: Who is Hajj for?
+    a: Those who are able.
+paper:
+  title: On paper
+  text: Draw a packed bag.
+band: 1-2

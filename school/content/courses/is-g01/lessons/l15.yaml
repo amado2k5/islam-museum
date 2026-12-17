@@ -1,0 +1,138 @@
+id: is-g01.u4.l3
+unit: is-g01.u4
+number: 15
+slug: what-is-fasting
+title: What is fasting
+question: What is fasting?
+outcome:
+  id: is-g01.u4.o3
+  can: recognise dates and water at sunset
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: fast
+    term: fast
+    plain: not eating or drinking for part of the day
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The sun goes down. Dates and water wait.
+      - type: figure
+        asset: is-g01-sunset-dates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is on the plate?
+        options:
+          - id: dates-and-water
+            text: Dates and water
+            correct: true
+            feedback: Yes. Many break a fast with them.
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe is not food.
+          - id: a-book
+            text: A book
+            feedback: A book is not food.
+        unsure: Look at the plate.
+        hint: Can you eat them?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: In one month, many grown-ups fast. At sunset they eat again. Many start with dates and water. Fasting is a pillar. Look at the sunset picture. Point to the dates and water.
+      - type: gloss
+        term: fast
+      - type: source
+        ref: h:bukhari-8
+        teach: A report says fasting in Ramadan is a main thing.
+      - type: example
+        title: Watch at sunset
+        setup: The sun sets. Food is ready.
+        moves:
+          - label: Wait
+            text: The family waits together.
+          - label: Eat
+            text: They eat dates and drink water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: When do they eat again?
+        options:
+          - id: at-sunset
+            text: At sunset
+            correct: true
+            feedback: Yes. When the sun goes down.
+          - id: in-the-middle-of-lunch
+            text: In the middle of lunch
+            feedback: A fast is kept in the day.
+          - id: never
+            text: Never
+            feedback: The fast ends at sunset.
+        unsure: Where is the sun?
+        hint: Look at the sky.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Sami sees dates and water at sunset. What is this?
+        options:
+          - id: breaking-a-fast
+            text: Breaking a fast
+            correct: true
+            feedback: Yes. It can be that.
+          - id: a-school-bus
+            text: A school bus
+            feedback: A bus is not food.
+          - id: a-garden
+            text: A garden
+            feedback: This is food and water.
+        unsure: What did the story say?
+        hint: Think of sunset.
+        retry:
+          prompt: Who fasts, the story says?
+          options:
+            - id: many-grown-ups
+              text: Many grown-ups
+              correct: true
+              feedback: Yes. Many grown-ups fast.
+            - id: every-baby
+              text: Every baby
+              feedback: Babies are not asked to fast.
+            - id: no-one
+              text: No one
+              feedback: Many people fast.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw a sunset, a date and a cup.
+        criteria:
+          - I found the dates.
+          - I said when they eat.
+recall:
+  - id: is-g01.u4.l3.r1
+    q: What do many eat first?
+    a: Dates and water.
+  - id: is-g01.u4.l3.r2
+    q: What is fasting?
+    a: Not eating or drinking for part of the day.
+paper:
+  title: On paper
+  text: Draw a sunset scene with dates.
+band: 1-2

@@ -1,0 +1,138 @@
+id: is-g01.u6.l4
+unit: is-g01.u6
+number: 24
+slug: care-for-a-plant
+title: Care for a plant
+question: How do we care for a plant?
+outcome:
+  id: is-g01.u6.o4
+  can: give a plant what it needs
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: plant
+    term: plant
+    plain: a living thing that grows
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A small plant sits in a pot.
+      - type: figure
+        asset: is-g01-plant
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does it need?
+        options:
+          - id: water-and-light
+            text: Water and light
+            correct: true
+            feedback: Yes. Both help.
+          - id: a-sock
+            text: A sock
+            feedback: A sock does not help.
+          - id: a-drum
+            text: A drum
+            feedback: A drum does not help.
+        unsure: What did we learn about water?
+        hint: What helps plants grow?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A plant needs water and light. Noor waters it gently. She puts it by the window. Kind care helps it grow. A plant is alive. We care for it gently. Look at the picture again with your grown-up.
+      - type: gloss
+        term: plant
+      - type: source
+        ref: q:2:83
+        teach: Being good to others includes gentle care.
+      - type: example
+        title: Watch how Noor cares
+        setup: The soil is dry.
+        moves:
+          - label: Touch
+            text: She feels the dry soil.
+          - label: Water
+            text: She pours a little water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: How much water is good?
+        options:
+          - id: a-little
+            text: A little
+            correct: true
+            feedback: Yes. A little is enough.
+          - id: a-flood
+            text: A flood
+            feedback: Too much may harm it.
+          - id: none-ever
+            text: None ever
+            feedback: Plants need water.
+        unsure: Think of a sip.
+        hint: Small or big?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Where should the plant sit?
+        options:
+          - id: by-the-window
+            text: By the window
+            correct: true
+            feedback: Yes. It gets light.
+          - id: in-a-dark-box
+            text: In a dark box
+            feedback: Plants need light.
+          - id: in-the-soup
+            text: In the soup
+            feedback: Soup is food.
+        unsure: Think of sun.
+        hint: Where is the light?
+        retry:
+          prompt: A leaf is dry. What helps?
+          options:
+            - id: a-bit-of-water
+              text: A bit of water
+              correct: true
+              feedback: Yes. Water helps.
+            - id: shouting
+              text: Shouting
+              feedback: Shouting does not help.
+            - id: pulling-it
+              text: Pulling it
+              feedback: Gentle care is best.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Water a plant with a grown-up.
+        criteria:
+          - I watered gently.
+          - I named what it needs.
+recall:
+  - id: is-g01.u6.l4.r1
+    q: What does a plant need?
+    a: Water and light.
+  - id: is-g01.u6.l4.r2
+    q: How do we water?
+    a: Gently.
+paper:
+  title: On paper
+  text: Draw a plant with sun and a drop.
+band: 1-2

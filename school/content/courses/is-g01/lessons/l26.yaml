@@ -1,0 +1,138 @@
+id: is-g01.u7.l2
+unit: is-g01.u7
+number: 26
+slug: when-we-bump
+title: When we bump
+question: What can we say when we bump?
+outcome:
+  id: is-g01.u7.o2
+  can: choose sorry and help
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: sorry
+    term: sorry
+    plain: a word for when we did harm
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami bumps into a tower of blocks.
+      - type: figure
+        asset: is-g01-toys
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Rami say?
+        options:
+          - id: sorry-i-will-help
+            text: Sorry, I will help
+            correct: true
+            feedback: Yes. That mends it.
+          - id: not-me
+            text: Not me
+            feedback: A kind word helps.
+          - id: your-fault
+            text: Your fault
+            feedback: Blame does not help.
+        unsure: Think of helping.
+        hint: What mends a bump?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Rami says sorry. He helps build the tower again. Sorry and help are kind. Anyone can bump by mistake. A mistake can be mended. Try again together. Look at the picture again with your grown-up.
+      - type: gloss
+        term: sorry
+      - type: source
+        ref: q:2:83
+        teach: Good words help when something goes wrong.
+      - type: example
+        title: Watch how Rami mends
+        setup: The blocks fall.
+        moves:
+          - label: Say
+            text: Sorry, I bumped it.
+          - label: Help
+            text: He builds it again.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Lina spills water. What helps?
+        options:
+          - id: sorry-i-will-wipe
+            text: Sorry, I will wipe
+            correct: true
+            feedback: Yes. Kind.
+          - id: hide-the-cup
+            text: Hide the cup
+            feedback: Telling is better.
+          - id: blame-the-cat
+            text: Blame the cat
+            feedback: Tell the truth.
+        unsure: What did Rami do?
+        hint: Who can wipe it?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: You step on a friend's paper. What can you do?
+        options:
+          - id: say-sorry-and-fix-it
+            text: Say sorry and fix it
+            correct: true
+            feedback: Yes.
+          - id: run-away
+            text: Run away
+            feedback: Stay and help.
+          - id: tear-it-more
+            text: Tear it more
+            feedback: That hurts more.
+        unsure: Think of Rami.
+        hint: Mend it.
+        retry:
+          prompt: A game piece drops. What now?
+          options:
+            - id: pick-it-up-and-help
+              text: Pick it up and help
+              correct: true
+              feedback: Yes. A mistake can be mended.
+            - id: cry-at-the-friend
+              text: Cry at the friend
+              feedback: A calm word helps.
+            - id: say-nothing
+              text: Say nothing
+              feedback: A sorry helps.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise saying sorry with a toy.
+        criteria:
+          - I said sorry.
+          - I offered help.
+recall:
+  - id: is-g01.u7.l2.r1
+    q: What do we say after a bump?
+    a: Sorry, and we help.
+  - id: is-g01.u7.l2.r2
+    q: Are bumps bad people?
+    a: No. Everyone bumps.
+paper:
+  title: On paper
+  text: Draw two friends' blocks built again, no faces.
+band: 1-2

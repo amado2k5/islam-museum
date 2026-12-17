@@ -1,0 +1,138 @@
+id: is-g01.u2.l2
+unit: is-g01.u2
+number: 6
+slug: thank-a-grown-up
+title: Thank a grown-up
+question: Why do we thank a grown-up?
+outcome:
+  id: is-g01.u2.o2
+  can: give one reason to thank a helper
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: care
+    term: care
+    plain: looking after someone
+sources:
+  - q:31:14
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A grown-up cooks soup for Sami.
+      - type: figure
+        asset: is-g01-soup
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why can Sami say thank you?
+        options:
+          - id: someone-cared-for-him
+            text: Someone cared for him
+            correct: true
+            feedback: Yes. Cooking is care.
+          - id: soup-is-a-toy
+            text: Soup is a toy
+            feedback: Soup is food, not a toy.
+          - id: it-is-night
+            text: It is night
+            feedback: A time of day is not a reason.
+        unsure: What did the grown-up do?
+        hint: Who made the soup?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A grown-up chops and stirs. The soup smells good. Care takes time. Sami says thank you for the care. Muslims thank Allah and those who care. Who cooks or helps at home? Think of one.
+      - type: gloss
+        term: care
+      - type: source
+        ref: q:31:14
+        teach: Allah asks us to thank Him and our parents.
+      - type: example
+        title: Watch how Sami thanks
+        setup: The soup is ready.
+        moves:
+          - label: Think
+            text: Someone made it for me.
+          - label: Say
+            text: Thank you for cooking.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which shows care?
+        options:
+          - id: a-warm-coat-for-cold
+            text: A warm coat for cold
+            correct: true
+            feedback: Yes. Someone thought of you.
+          - id: a-torn-page
+            text: A torn page
+            feedback: A torn page is not care.
+          - id: an-empty-box
+            text: An empty box
+            feedback: An empty box shows nothing.
+        unsure: Think of a cold day.
+        hint: Which one keeps you warm?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana's aunt packs her lunch. What can Hana say?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. That was care.
+          - id: too-slow
+            text: Too slow
+            feedback: That is not a thank-you.
+          - id: not-now
+            text: Not now
+            feedback: Say thank you instead.
+        unsure: Think of care.
+        hint: The lunch is ready.
+        retry:
+          prompt: A neighbour waters your plant. What can you say?
+          options:
+            - id: thank-you
+              text: Thank you
+              correct: true
+              feedback: Yes. That was care.
+            - id: go-home
+              text: Go home
+              feedback: Kind words are better.
+            - id: i-forgot
+              text: I forgot
+              feedback: That is not a thank-you.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell a grown-up one thank-you sentence.
+        criteria:
+          - I named a care.
+          - I said a thank-you.
+recall:
+  - id: is-g01.u2.l2.r1
+    q: What is care?
+    a: Looking after someone.
+  - id: is-g01.u2.l2.r2
+    q: Name one care.
+    a: Cooking, washing or helping.
+paper:
+  title: On paper
+  text: Draw a care and a thank-you heart.
+band: 1-2

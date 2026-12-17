@@ -1,0 +1,90 @@
+intro: Four short cards to look at with a grown-up before or during a lesson. Nothing is marked.
+cards:
+  - id: is-g01.bridge.allah
+    title: Who is Allah?
+    minutes: 2
+    idea: Muslims believe in Allah, the One who made everything. Muslims do not draw Allah. We talk about Him with words.
+    question:
+      id: allah
+      prompt: Who do Muslims say is one?
+      options:
+        - id: allah
+          text: Allah
+          feedback: Yes. Muslims say Allah is one.
+          correct: true
+        - id: sun
+          text: The sun
+          feedback: The sun is a thing in the sky.
+        - id: ball
+          text: A ball
+          feedback: A ball is a toy.
+      unsure: Listen to the card again.
+      hint: Think of the words we said.
+    example: A grown-up says thank you to Allah for bread.
+    used_in: Every unit.
+  - id: is-g01.bridge.thanks
+    title: Saying thank you
+    minutes: 2
+    idea: A thank you is a glad word. We can say it to Allah. We can say it to people.
+    question:
+      id: thanks
+      prompt: When can we say thank you?
+      options:
+        - id: food
+          text: For food
+          feedback: Yes. For food and more.
+          correct: true
+        - id: never
+          text: Never
+          feedback: We can say it often.
+        - id: shout
+          text: Only to shout
+          feedback: A thank you is kind.
+      unsure: What do you say for a gift?
+      hint: Think of dinner.
+    example: Sami says thank you for his milk.
+    used_in: Units 1 and 2.
+  - id: is-g01.bridge.quran
+    title: What is the Qur'an?
+    minutes: 2
+    idea: The Qur'an is the holy book of Muslims. Muslims believe it is Allah's word. We treat it with care.
+    question:
+      id: care
+      prompt: How do we treat the Qur'an?
+      options:
+        - id: care
+          text: With care
+          feedback: Yes. With care.
+          correct: true
+        - id: throw
+          text: Throw it
+          feedback: We care for books.
+        - id: sit
+          text: Sit on it
+          feedback: We keep it safe.
+      unsure: Think of a special book.
+      hint: Soft hands.
+    example: A closed book rests on a clean shelf.
+    used_in: Lessons that show a verse.
+  - id: is-g01.bridge.report
+    title: What is a report?
+    minutes: 2
+    idea: A report tells what Prophet Muhammad said or did. People heard it, remembered it and told others.
+    question:
+      id: report
+      prompt: Who passed reports on?
+      options:
+        - id: people
+          text: People who remembered
+          feedback: Yes. People told others.
+          correct: true
+        - id: stones
+          text: Stones
+          feedback: Stones cannot tell.
+        - id: toys
+          text: Toys
+          feedback: Toys cannot tell.
+      unsure: Think of telling a story.
+      hint: Who can talk?
+    example: A friend hears a word and tells it to you.
+    used_in: Unit 3 and more.

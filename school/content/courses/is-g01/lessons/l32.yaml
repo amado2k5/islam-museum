@@ -1,0 +1,138 @@
+id: is-g01.u8.l4
+unit: is-g01.u8
+number: 32
+slug: tell-it
+title: Tell it
+question: Can I tell it myself?
+outcome:
+  id: is-g01.u8.o4
+  can: retell the story from three pictures
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: story
+    term: story
+    plain: a tale with a start and an end
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Three pictures are on the floor.
+      - type: figure
+        asset: is-g01-story-three
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which picture comes first?
+        options:
+          - id: lina-has-water
+            text: Lina has water
+            correct: true
+            feedback: Yes.
+          - id: sami-drinks
+            text: Sami drinks
+            feedback: That comes later.
+          - id: night-time
+            text: Night time
+            feedback: Not in this story.
+        unsure: Who has water?
+        hint: How does it start?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: First Lina has water. Next she gives a cup. Last Sami drinks and is glad. Now you can tell it. Say each picture out loud. Your story is good. Look at the picture again with your grown-up.
+      - type: gloss
+        term: story
+      - type: source
+        ref: q:2:83
+        teach: Good acts can be told so others learn them.
+      - type: example
+        title: Watch how to tell
+        setup: Three pictures lie in a row.
+        moves:
+          - label: Point
+            text: Point at picture one.
+          - label: Speak
+            text: Say one sentence.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What is in the middle?
+        options:
+          - id: lina-gives-a-cup
+            text: Lina gives a cup
+            correct: true
+            feedback: Yes.
+          - id: sami-sleeps
+            text: Sami sleeps
+            feedback: He drinks.
+          - id: lina-hides
+            text: Lina hides
+            feedback: She shares.
+        unsure: What did she do?
+        hint: Between water and drinking.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What is last?
+        options:
+          - id: sami-is-glad
+            text: Sami is glad
+            correct: true
+            feedback: Yes.
+          - id: lina-has-water
+            text: Lina has water
+            feedback: That is first.
+          - id: a-bus-comes
+            text: A bus comes
+            feedback: No bus here.
+        unsure: How did it finish?
+        hint: The end of the story.
+        retry:
+          prompt: Hana tells it backwards. What helps?
+          options:
+            - id: start-with-lina-s-water
+              text: Start with Lina's water
+              correct: true
+              feedback: Yes.
+            - id: start-at-the-end
+              text: Start at the end
+              feedback: Stories start first.
+            - id: leave-parts-out
+              text: Leave parts out
+              feedback: Tell all three.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Tell the whole story to a grown-up.
+        criteria:
+          - I told the story.
+          - I used all three pictures.
+recall:
+  - id: is-g01.u8.l4.r1
+    q: What is first?
+    a: Lina has water.
+  - id: is-g01.u8.l4.r2
+    q: What is last?
+    a: Sami is glad.
+paper:
+  title: On paper
+  text: Draw your own story strip.
+band: 1-2

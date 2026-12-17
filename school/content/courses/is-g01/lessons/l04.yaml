@@ -1,0 +1,138 @@
+id: is-g01.u1.l4
+unit: is-g01.u1
+number: 4
+slug: say-thank-you
+title: Say thank you
+question: How do we say thank you?
+outcome:
+  id: is-g01.u1.o4
+  can: say thank you with words and with a kind act
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: kind
+    term: kind
+    plain: gentle and helpful to others
+sources:
+  - q:16:114
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Rami gets a bowl of soup from Gran.
+      - type: figure
+        asset: is-g01-soup
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Rami do?
+        options:
+          - id: say-thank-you
+            text: Say thank you
+            correct: true
+            feedback: Yes. That is a kind way.
+          - id: turn-away
+            text: Turn away
+            feedback: Gran made it with care.
+          - id: pull-the-bowl
+            text: Pull the bowl
+            feedback: Pulling could spill the soup.
+        unsure: What do you say for a gift?
+        hint: Gran made it for him.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "Rami says thank you to Gran. Then he helps set the spoons. A kind act can be a thank-you too. Muslims thank Allah for food and family. Say it softly: thank you, Allah. Then smile."
+      - type: gloss
+        term: kind
+      - type: source
+        ref: q:16:114
+        teach: Allah asks people to give thanks for His gifts.
+      - type: example
+        title: Watch how Rami thanks
+        setup: Gran gives Rami soup.
+        moves:
+          - label: Say
+            text: Thank you, Gran.
+          - label: Do
+            text: Rami puts out the spoons.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which is a thank-you act?
+        options:
+          - id: clear-your-cup
+            text: Clear your cup
+            correct: true
+            feedback: Yes. Helping can say thank you.
+          - id: break-a-cup
+            text: Break a cup
+            feedback: That would not be kind.
+          - id: hide-a-cup
+            text: Hide a cup
+            feedback: Hiding it does not help.
+        unsure: What did Rami do?
+        hint: Which one helps at home?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Maya gets a warm blanket. What can she do?
+        options:
+          - id: say-thank-you
+            text: Say thank you
+            correct: true
+            feedback: Yes. She is glad and says so.
+          - id: frown-and-go
+            text: Frown and go
+            feedback: A kind word is better.
+          - id: tear-it
+            text: Tear it
+            feedback: A gift is cared for.
+        unsure: What did Rami say?
+        hint: It keeps her warm.
+        retry:
+          prompt: Sami gets help with his shoe. What can he do?
+          options:
+            - id: say-thank-you
+              text: Say thank you
+              correct: true
+              feedback: Yes. Helpers can be thanked.
+            - id: kick-the-shoe
+              text: Kick the shoe
+              feedback: That is not kind.
+            - id: walk-away
+              text: Walk away
+              feedback: A thank-you is better.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Say thank you to a grown-up. Then help with one small job.
+        criteria:
+          - I said thank you.
+          - I did one helping act.
+recall:
+  - id: is-g01.u1.l4.r1
+    q: What are two ways to thank?
+    a: Kind words and kind acts.
+  - id: is-g01.u1.l4.r2
+    q: What is kind?
+    a: Gentle and helpful to others.
+paper:
+  title: On paper
+  text: Make a thank-you card for a trusted grown-up.
+band: 1-2

@@ -1,0 +1,260 @@
+id: is-g01.u7
+number: 7
+slug: unit-7
+title: Kind words
+question: What words make a home glad?
+intro: Kind words help a home. We choose them and try them.
+lessons:
+  - is-g01.u7.l1
+  - is-g01.u7.l2
+  - is-g01.u7.l3
+  - is-g01.u7.l4
+likely_error: Kind words are only for big days.
+repair: Kind words fit every ordinary day.
+summary_points:
+  - We can speak kindly to people.
+  - Sorry and help mend a bump.
+  - Taking turns is a gentle way to share.
+key_visual: is-g01-speech-bubble
+handout:
+  title: Kind words puppet
+  task: Make a puppet from a sock. Give it kind words.
+  needs: An old sock or paper bag.
+investigation:
+  id: is-g01.u7.inv
+  title: Kind words puppet
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Draw a face on a paper bag. Let the puppet say a kind word.
+        - type: figure
+          asset: is-g01-speech-bubble
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Use it with a grown-up.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: is-g01.u7.ca
+    title: Check A
+    items:
+      - id: is-g01.u7.ca.1
+        goal: is-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which is a kind word?"
+        type: choice
+        prompt: Which is a kind word?
+        options:
+          - id: well-done
+            text: Well done
+            correct: true
+            feedback: Yes.
+          - id: go-away
+            text: Go away
+            feedback: Not kind.
+          - id: bad
+            text: Bad
+            feedback: Not kind.
+        unsure: Think of praise.
+        hint: Which makes glad?
+      - id: is-g01.u7.ca.2
+        goal: is-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Gentle means what?"
+        type: choice
+        prompt: Gentle means what?
+        options:
+          - id: soft-and-careful
+            text: Soft and careful
+            correct: true
+            feedback: Yes.
+          - id: very-loud
+            text: Very loud
+            feedback: Loud is not gentle.
+          - id: very-fast
+            text: Very fast
+            feedback: Fast is not gentle.
+        unsure: How do we stroke a cat?
+        hint: Think of a feather.
+      - id: is-g01.u7.ca.3
+        goal: is-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning asks us to speak what?"
+        show: q:2:83
+        type: choice
+        prompt: The meaning asks us to speak what?
+        options:
+          - id: good-words
+            text: Good words
+            correct: true
+            feedback: Yes.
+          - id: no-words
+            text: No words
+            feedback: It asks for good words.
+          - id: loud-words
+            text: Loud words
+            feedback: It asks for good words.
+        unsure: Listen again.
+        hint: Think of mouths.
+      - id: is-g01.u7.ca.4
+        goal: is-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: You bump a friend's bag. What now?"
+        type: choice
+        prompt: You bump a friend's bag. What now?
+        options:
+          - id: say-sorry
+            text: Say sorry
+            correct: true
+            feedback: Yes.
+          - id: run
+            text: Run
+            feedback: Stay and help.
+          - id: blame-them
+            text: Blame them
+            feedback: Blame hurts.
+        unsure: What did Rami say?
+        hint: Mend it.
+      - id: is-g01.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: It is an ordinary Tuesday. Can we be kind?"
+        type: choice
+        prompt: It is an ordinary Tuesday. Can we be kind?
+        options:
+          - id: yes-every-day
+            text: Yes, every day
+            correct: true
+            feedback: Yes. Any day.
+          - id: only-at-a-party
+            text: Only at a party
+            feedback: Any day is good.
+          - id: only-at-night
+            text: Only at night
+            feedback: Any time is good.
+        unsure: When is kindness?
+        hint: Do we need a party?
+  b:
+    id: is-g01.u7.cb
+    title: Check B
+    items:
+      - id: is-g01.u7.cb.1
+        goal: is-g01.u7.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: What is fair with one ball?"
+        type: choice
+        prompt: What is fair with one ball?
+        options:
+          - id: take-turns
+            text: Take turns
+            correct: true
+            feedback: Yes.
+          - id: grab-it
+            text: Grab it
+            feedback: Grabbing hurts.
+          - id: hide-it
+            text: Hide it
+            feedback: Then none play.
+        unsure: What did Lina do?
+        hint: Two children, one ball.
+      - id: is-g01.u7.cb.2
+        goal: is-g01.u7.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Sorry is for when?"
+        type: choice
+        prompt: Sorry is for when?
+        options:
+          - id: we-did-a-harm
+            text: We did a harm
+            correct: true
+            feedback: Yes.
+          - id: it-rains
+            text: It rains
+            feedback: Rain is not our harm.
+          - id: we-eat
+            text: We eat
+            feedback: Eating is fine.
+        unsure: When did Rami say it?
+        hint: Think of a bump.
+      - id: is-g01.u7.cb.3
+        goal: is-g01.u7.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: The meaning asks goodness toward whom?"
+        show: q:2:83
+        type: choice
+        prompt: The meaning asks goodness toward whom?
+        options:
+          - id: people
+            text: People
+            correct: true
+            feedback: Yes. People.
+          - id: only-stones
+            text: Only stones
+            feedback: It is about people.
+          - id: only-toys
+            text: Only toys
+            feedback: It is about people.
+        unsure: Who do we speak to?
+        hint: Who can hear words?
+      - id: is-g01.u7.cb.4
+        goal: is-g01.u7.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: A baby sleeps. How do we walk?"
+        type: choice
+        prompt: A baby sleeps. How do we walk?
+        options:
+          - id: softly
+            text: Softly
+            correct: true
+            feedback: Yes.
+          - id: stomping
+            text: Stomping
+            feedback: Quiet is kind.
+          - id: jumping
+            text: Jumping
+            feedback: Quiet is kind.
+        unsure: Think of bedtime.
+        hint: Loud or soft?
+      - id: is-g01.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: You both want the same book. What now?"
+        type: choice
+        prompt: You both want the same book. What now?
+        options:
+          - id: take-turns
+            text: Take turns
+            correct: true
+            feedback: Yes.
+          - id: pull-it
+            text: Pull it
+            feedback: Books could tear.
+          - id: hide-it
+            text: Hide it
+            feedback: Then none read.
+        unsure: And then?
+        hint: Who goes first?
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,138 @@
+id: is-g01.u7.l3
+unit: is-g01.u7
+number: 27
+slug: taking-turns
+title: Taking turns
+question: How can we share a toy?
+outcome:
+  id: is-g01.u7.o3
+  can: pick taking turns
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: turn
+    term: turn
+    plain: your time to have a go
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two children want one ball.
+      - type: figure
+        asset: is-g01-ball
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is fair?
+        options:
+          - id: take-turns
+            text: Take turns
+            correct: true
+            feedback: Yes. Both get a go.
+          - id: grab-it
+            text: Grab it
+            feedback: Grabbing hurts.
+          - id: hide-it
+            text: Hide it
+            feedback: Then nobody plays.
+        unsure: One, then one.
+        hint: How can both play?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina and Sami want the ball. Lina has a turn. Then Sami has a turn. Both are glad. A turn is a small gift. Waiting can be hard. Look at the picture again with your grown-up. Tell your grown-up what you see in it.
+      - type: gloss
+        term: turn
+      - type: source
+        ref: q:2:83
+        teach: Being good to others includes sharing.
+      - type: example
+        title: Watch how they share
+        setup: There is one ball.
+        moves:
+          - label: First
+            text: Lina throws it.
+          - label: Next
+            text: Then Sami throws it.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: There is one truck. What now?
+        options:
+          - id: i-go-then-you
+            text: I go, then you
+            correct: true
+            feedback: Yes. Turns.
+          - id: mine-only
+            text: Mine only
+            feedback: Share the truck.
+          - id: break-it
+            text: Break it
+            feedback: Care for toys.
+        unsure: And then?
+        hint: Who goes first?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana wants the crayon Maya has.
+        options:
+          - id: ask-and-wait
+            text: Ask and wait
+            correct: true
+            feedback: Yes. Kind.
+          - id: snatch-it
+            text: Snatch it
+            feedback: Ask first.
+          - id: draw-on-maya
+            text: Draw on Maya
+            feedback: Never on people.
+        unsure: What can you say?
+        hint: Ask with words.
+        retry:
+          prompt: Your turn is done. What next?
+          options:
+            - id: give-the-toy-to-a-friend
+              text: Give the toy to a friend
+              correct: true
+              feedback: Yes.
+            - id: hide-the-toy
+              text: Hide the toy
+              feedback: It is their turn.
+            - id: keep-it-all-day
+              text: Keep it all day
+              feedback: Turns go round.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Take turns in one game.
+        criteria:
+          - I waited my turn.
+          - I passed the toy.
+recall:
+  - id: is-g01.u7.l3.r1
+    q: What is fair?
+    a: Taking turns.
+  - id: is-g01.u7.l3.r2
+    q: What is a turn?
+    a: Your time to have a go.
+paper:
+  title: On paper
+  text: Draw two hands-free toys and a clock.
+band: 1-2

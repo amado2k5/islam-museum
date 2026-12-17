@@ -1,0 +1,138 @@
+id: is-g01.u2.l1
+unit: is-g01.u2
+number: 5
+slug: helpers-at-home
+title: Helpers at home
+question: Who helps us at home?
+outcome:
+  id: is-g01.u2.o1
+  can: name one help at home and thank for it
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: help
+    term: help
+    plain: doing something useful for someone
+sources:
+  - q:31:14
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Noor finds warm socks by her bed.
+      - type: figure
+        asset: is-g01-socks
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Noor say?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. Someone helped her.
+          - id: not-mine
+            text: Not mine
+            feedback: The socks were made ready for her.
+          - id: go-away
+            text: Go away
+            feedback: A glad word is better.
+        unsure: What do we say for help?
+        hint: Someone got them ready.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Noor's socks are clean and warm. A grown-up washed them for her. Noor feels thankful. Muslims thank Allah and thank helpers. Who washed them? Think of a kind grown-up. Say thank you to them.
+      - type: gloss
+        term: help
+      - type: source
+        ref: q:31:14
+        teach: Allah asks people to thank Him and their parents.
+      - type: example
+        title: Watch how Noor thanks
+        setup: Noor sees her clean socks.
+        moves:
+          - label: Notice
+            text: Someone washed them.
+          - label: Thank
+            text: She says thank you.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one shows help?
+        options:
+          - id: a-clean-shirt
+            text: A clean shirt
+            correct: true
+            feedback: Yes. Someone washed it.
+          - id: a-broken-cup
+            text: A broken cup
+            feedback: That does not show help.
+          - id: a-stone
+            text: A stone
+            feedback: A stone did not help anyone.
+        unsure: Think of laundry day.
+        hint: Which one did someone get ready?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami finds a full water jug. What can he say?
+        options:
+          - id: thank-you
+            text: Thank you
+            correct: true
+            feedback: Yes. Someone filled it.
+          - id: nothing
+            text: Nothing
+            feedback: A thank-you is kind.
+          - id: too-bad
+            text: Too bad
+            feedback: That is not a thank-you.
+        unsure: What did Noor say?
+        hint: Who filled the jug?
+        retry:
+          prompt: Maya finds a made bed. What can she say?
+          options:
+            - id: thank-you
+              text: Thank you
+              correct: true
+              feedback: Yes. Someone made it for her.
+            - id: i-am-cross
+              text: I am cross
+              feedback: Someone helped her.
+            - id: jump-on-it
+              text: Jump on it
+              feedback: A kind word is better.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Find one thing someone did for you. Say thank you.
+        criteria:
+          - I found a help.
+          - I said thank you.
+recall:
+  - id: is-g01.u2.l1.r1
+    q: What is help?
+    a: Doing something useful for someone.
+  - id: is-g01.u2.l1.r2
+    q: Who can we thank?
+    a: Allah and the people who help.
+paper:
+  title: On paper
+  text: Draw one thing that shows help.
+band: 1-2

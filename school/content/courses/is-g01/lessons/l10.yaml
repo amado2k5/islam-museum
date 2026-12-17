@@ -1,0 +1,138 @@
+id: is-g01.u3.l2
+unit: is-g01.u3
+number: 10
+slug: the-words-said
+title: The words we say
+question: What do Muslims say they believe?
+outcome:
+  id: is-g01.u3.o2
+  can: say that Muslims speak their belief aloud
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: belief
+    term: belief
+    plain: something you hold to be true
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A grown-up says words in a soft voice.
+      - type: figure
+        asset: is-g01-speech-bubble
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What are words for?
+        options:
+          - id: saying-aloud
+            text: Saying aloud
+            correct: true
+            feedback: Yes. Words are said.
+          - id: eating
+            text: Eating
+            feedback: We do not eat words.
+          - id: wearing
+            text: Wearing
+            feedback: We do not wear words.
+        unsure: What do mouths do?
+        hint: We hear them.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Muslims say a belief in words. They say there is one Allah. They say Prophet Muhammad is His messenger. The words are spoken and heard. We say words with our mouths. We hear them with our ears.
+      - type: gloss
+        term: belief
+      - type: source
+        ref: h:bukhari-8
+        teach: A report says Islam rests on saying this belief.
+      - type: example
+        title: Watch how words are said
+        setup: A grown-up speaks gently.
+        moves:
+          - label: Listen
+            text: Hear the words.
+          - label: Keep
+            text: We say them aloud, not draw them.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: How are these words shared?
+        options:
+          - id: they-are-said-aloud
+            text: They are said aloud
+            correct: true
+            feedback: Yes. We say and hear them.
+          - id: they-are-eaten
+            text: They are eaten
+            feedback: Words are not food.
+          - id: they-are-thrown
+            text: They are thrown
+            feedback: Words are not thrown.
+        unsure: How do we tell a story?
+        hint: Think of your mouth.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Who do Muslims say is one?
+        options:
+          - id: allah
+            text: Allah
+            correct: true
+            feedback: Yes. Muslims say Allah is one.
+          - id: a-toy
+            text: A toy
+            feedback: The words are about Allah.
+          - id: the-sun
+            text: The sun
+            feedback: The words are about Allah, not the sun.
+        unsure: What name did we hear?
+        hint: Listen to the story.
+        retry:
+          prompt: Who is Prophet Muhammad, Muslims say?
+          options:
+            - id: allah-s-messenger
+              text: Allah's messenger
+              correct: true
+              feedback: Yes. A messenger.
+            - id: a-baker
+              text: A baker
+              feedback: The words say messenger.
+            - id: a-bus-driver
+              text: A bus driver
+              feedback: The words say messenger.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Listen to a grown-up say the words.
+        criteria:
+          - I listened.
+          - I know they are said aloud.
+recall:
+  - id: is-g01.u3.l2.r1
+    q: How are the words shared?
+    a: They are said and heard.
+  - id: is-g01.u3.l2.r2
+    q: What do Muslims say about Allah?
+    a: Allah is one.
+paper:
+  title: On paper
+  text: Draw an open mouth and a listening ear.
+band: 1-2

@@ -1,0 +1,138 @@
+id: is-g01.u5.l4
+unit: is-g01.u5
+number: 20
+slug: match-the-five
+title: Match the five
+question: Which picture goes with which?
+outcome:
+  id: is-g01.u5.o4
+  can: match five pictures to five names
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: name
+    term: name
+    plain: a word for a thing
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Pictures and names are on the table.
+      - type: figure
+        asset: is-g01-five-pillars
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which picture means prayer?
+        options:
+          - id: the-mat
+            text: The mat
+            correct: true
+            feedback: Yes. The mat.
+          - id: the-jar
+            text: The jar
+            feedback: The jar means giving.
+          - id: the-bag
+            text: The bag
+            feedback: The bag means Hajj.
+        unsure: What lies flat?
+        hint: Where might one pray?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The words mean belief. The mat means prayer. The jar means giving. Dates mean fasting. The bag means Hajj. Look at each picture. Say its name with me. Look at the picture again with your grown-up.
+      - type: gloss
+        term: name
+      - type: source
+        ref: h:bukhari-8
+        teach: A report names five main things, and we picture them.
+      - type: example
+        title: Watch how we pair
+        setup: A card shows a jar.
+        moves:
+          - label: Name
+            text: It means giving.
+          - label: Place
+            text: Put it by the word giving.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which picture means giving?
+        options:
+          - id: the-jar
+            text: The jar
+            correct: true
+            feedback: Yes. The jar.
+          - id: the-mat
+            text: The mat
+            feedback: The mat means prayer.
+          - id: the-dates
+            text: The dates
+            feedback: Dates mean fasting.
+        unsure: What holds money?
+        hint: Think of coins.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which picture means fasting?
+        options:
+          - id: dates-and-water
+            text: Dates and water
+            correct: true
+            feedback: Yes. At sunset.
+          - id: the-bag
+            text: The bag
+            feedback: The bag means Hajj.
+          - id: the-words
+            text: The words
+            feedback: Words mean belief.
+        unsure: What do people eat?
+        hint: Think of sunset.
+        retry:
+          prompt: Which picture means Hajj?
+          options:
+            - id: the-packed-bag
+              text: The packed bag
+              correct: true
+              feedback: Yes. The journey.
+            - id: the-jar
+              text: The jar
+              feedback: The jar means giving.
+            - id: the-mat
+              text: The mat
+              feedback: The mat means prayer.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Pair two pictures with their names.
+        criteria:
+          - I matched two pictures.
+          - I named one pillar.
+recall:
+  - id: is-g01.u5.l4.r1
+    q: What means Hajj?
+    a: The packed bag.
+  - id: is-g01.u5.l4.r2
+    q: What means giving?
+    a: The jar.
+paper:
+  title: On paper
+  text: Draw lines from picture to name.
+band: 1-2

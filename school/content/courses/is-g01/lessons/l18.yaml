@@ -1,0 +1,138 @@
+id: is-g01.u5.l2
+unit: is-g01.u5
+number: 18
+slug: the-place
+title: The place
+question: Where is the journey to?
+outcome:
+  id: is-g01.u5.o2
+  can: say the journey is to Makkah
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: makkah
+    term: Makkah
+    plain: the city Muslims travel to for Hajj
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A card shows a place with hills.
+      - type: figure
+        asset: is-g01-card-makkah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which city is it?
+        options:
+          - id: makkah
+            text: Makkah
+            correct: true
+            feedback: Yes. It is Makkah.
+          - id: a-farm
+            text: A farm
+            feedback: The card says Makkah.
+          - id: a-school
+            text: A school
+            feedback: The card says Makkah.
+        unsure: Where do Muslims travel?
+        hint: Read the card with a grown-up.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: The journey goes to Makkah. Makkah is a city among hills. The card is a drawing. It is not a real map. Point at the hills. Say the word Makkah with me.
+      - type: gloss
+        term: makkah
+      - type: source
+        ref: h:bukhari-8
+        teach: A report names Hajj, the journey to Makkah.
+      - type: example
+        title: Watch how we point
+        setup: A card shows hills and a city.
+        moves:
+          - label: Point
+            text: Touch the hills.
+          - label: Say
+            text: This card says Makkah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What is near the city on the card?
+        options:
+          - id: hills
+            text: Hills
+            correct: true
+            feedback: Yes. There are hills.
+          - id: a-boat
+            text: A boat
+            feedback: There is no boat.
+          - id: a-bus-stop
+            text: A bus stop
+            feedback: The card shows hills.
+        unsure: What rises up?
+        hint: Look around the town.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami asks, where is Hajj?
+        options:
+          - id: in-makkah
+            text: In Makkah
+            correct: true
+            feedback: Yes. It is Makkah.
+          - id: in-the-kitchen
+            text: In the kitchen
+            feedback: Hajj is a journey.
+          - id: in-a-toy-box
+            text: In a toy box
+            feedback: Hajj is a journey.
+        unsure: What city did we name?
+        hint: Think of the card.
+        retry:
+          prompt: Which card shows the journey's city?
+          options:
+            - id: the-makkah-card
+              text: The Makkah card
+              correct: true
+              feedback: Yes.
+            - id: the-bed-card
+              text: The bed card
+              feedback: That is for sleep.
+            - id: the-soup-card
+              text: The soup card
+              feedback: That is for food.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Draw hills and a city. Say Makkah.
+        criteria:
+          - I found the card.
+          - I said Makkah.
+recall:
+  - id: is-g01.u5.l2.r1
+    q: What city is Hajj to?
+    a: Makkah.
+  - id: is-g01.u5.l2.r2
+    q: Is the card a map?
+    a: No. It is a drawing.
+paper:
+  title: On paper
+  text: Draw a simple place card.
+band: 1-2

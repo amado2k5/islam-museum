@@ -1,0 +1,138 @@
+id: is-g01.u2.l3
+unit: is-g01.u2
+number: 7
+slug: more-helpers
+title: More helpers
+question: Who else helps us?
+outcome:
+  id: is-g01.u2.o3
+  can: match a helper thing to a thank-you
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: neighbour
+    term: neighbour
+    plain: someone who lives near you
+sources:
+  - q:31:14
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A bus stops. A book waits on a shelf.
+      - type: figure
+        asset: is-g01-bus
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which one helps us go places?
+        options:
+          - id: a-bus
+            text: A bus
+            correct: true
+            feedback: Yes. A bus carries us.
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon helps us eat.
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket keeps us warm.
+        unsure: Think of going to town.
+        hint: Which one has wheels?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A bus helps us travel. A book helps us learn. Bread comes from a baker. Many people work to help us. We can thank them and Allah. Look around you. Which thing helped you today?
+      - type: gloss
+        term: neighbour
+      - type: source
+        ref: q:31:14
+        teach: Allah asks us to thank Him and our carers.
+      - type: example
+        title: Watch how Lina thanks
+        setup: Lina holds a fresh loaf.
+        moves:
+          - label: Think
+            text: Someone baked this bread.
+          - label: Thank
+            text: She says thank you.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one helps us learn?
+        options:
+          - id: a-book
+            text: A book
+            correct: true
+            feedback: Yes. Books help us learn.
+          - id: a-shoe
+            text: A shoe
+            feedback: Shoes help us walk.
+          - id: a-pillow
+            text: A pillow
+            feedback: A pillow helps us rest.
+        unsure: Think of story time.
+        hint: Which one has pages?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: You get a loaf of bread. Who helped?
+        options:
+          - id: a-baker
+            text: A baker
+            correct: true
+            feedback: Yes. A baker made it.
+          - id: a-ball
+            text: A ball
+            feedback: A ball did not bake it.
+          - id: a-cloud
+            text: A cloud
+            feedback: Bread is made by hands.
+        unsure: Think of an oven.
+        hint: Who makes bread?
+        retry:
+          prompt: Rain waters the field. What can we do?
+          options:
+            - id: thank-allah
+              text: Thank Allah
+              correct: true
+              feedback: Yes. Rain is a gift.
+            - id: shout-at-it
+              text: Shout at it
+              feedback: Rain helps plants.
+            - id: hide-the-field
+              text: Hide the field
+              feedback: Plants need rain.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to something a helper made. Say thank you.
+        criteria:
+          - I matched a helper thing.
+          - I said thank you.
+recall:
+  - id: is-g01.u2.l3.r1
+    q: Who is a neighbour?
+    a: Someone who lives near.
+  - id: is-g01.u2.l3.r2
+    q: Name one helper.
+    a: A baker, a driver or a teacher.
+paper:
+  title: On paper
+  text: Draw a loaf, a book or a bus.
+band: 1-2

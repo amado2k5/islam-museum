@@ -1,0 +1,138 @@
+id: is-g01.u6.l1
+unit: is-g01.u6
+number: 21
+slug: little-hands
+title: Little hands
+question: What can little hands do?
+outcome:
+  id: is-g01.u6.o1
+  can: choose a helpful job that is safe
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: job
+    term: job
+    plain: a thing to do to help
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: There are toys on the rug.
+      - type: figure
+        asset: is-g01-toys
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina do?
+        options:
+          - id: put-toys-away
+            text: Put toys away
+            correct: true
+            feedback: Yes. That helps.
+          - id: step-on-them
+            text: Step on them
+            feedback: Toys could break.
+          - id: hide-them
+            text: Hide them
+            feedback: They go in the box.
+        unsure: What makes a tidy floor?
+        hint: Where do toys live?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina has small hands. They can do small jobs. She puts toys away. She wipes a spill. That is a kind help. Little jobs can be fun. Ask before you start.
+      - type: gloss
+        term: job
+      - type: source
+        ref: q:2:83
+        teach: The meaning asks people to be good to others.
+      - type: example
+        title: Watch how Lina helps
+        setup: A spill is on the table.
+        moves:
+          - label: Get
+            text: Lina gets a cloth.
+          - label: Wipe
+            text: She wipes it up.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: What helps with a spill?
+        options:
+          - id: a-cloth
+            text: A cloth
+            correct: true
+            feedback: Yes. A cloth wipes.
+          - id: a-ball
+            text: A ball
+            feedback: A ball does not wipe.
+          - id: a-shoe
+            text: A shoe
+            feedback: A shoe does not wipe.
+        unsure: What did Lina get?
+        hint: What soaks up water?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which is a safe job?
+        options:
+          - id: fold-a-towel
+            text: Fold a towel
+            correct: true
+            feedback: Yes. That is safe.
+          - id: light-a-fire
+            text: Light a fire
+            feedback: Fire is for grown-ups.
+          - id: climb-high
+            text: Climb high
+            feedback: Climbing is not safe.
+        unsure: What can small hands do?
+        hint: Is it safe?
+        retry:
+          prompt: Which is a safe job too?
+          options:
+            - id: water-a-plant
+              text: Water a plant
+              correct: true
+              feedback: Yes. Safe and kind.
+            - id: cut-with-a-knife
+              text: Cut with a knife
+              feedback: Knives are for grown-ups.
+            - id: carry-a-hot-pot
+              text: Carry a hot pot
+              feedback: Hot pots are for grown-ups.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Do one safe job and tell a grown-up.
+        criteria:
+          - I chose a safe job.
+          - I told a grown-up.
+recall:
+  - id: is-g01.u6.l1.r1
+    q: Name a safe job.
+    a: Putting toys away.
+  - id: is-g01.u6.l1.r2
+    q: What if it is hot?
+    a: Ask a grown-up to do it.
+paper:
+  title: On paper
+  text: Draw your hands and a job.
+band: 1-2

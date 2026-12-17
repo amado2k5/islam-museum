@@ -1,0 +1,138 @@
+id: is-g01.u4.l4
+unit: is-g01.u4
+number: 16
+slug: who-fasts
+title: Who fasts
+question: Who fasts?
+outcome:
+  id: is-g01.u4.o4
+  can: say that children ask a grown-up about fasting
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: family
+    term: family
+    plain: the people who care for each other
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A child and a grown-up talk about Ramadan.
+      - type: figure
+        asset: is-g01-moon-night
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who helps you decide about fasting?
+        options:
+          - id: a-grown-up-you-trust
+            text: A grown-up you trust
+            correct: true
+            feedback: Yes. Ask them.
+          - id: a-ball
+            text: A ball
+            feedback: A ball cannot answer.
+          - id: a-spoon
+            text: A spoon
+            feedback: A spoon cannot answer.
+        unsure: Think of someone trusted.
+        hint: Who cares for you?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Fasting is for people who are able. Families do different things. A child asks a grown-up. That is a wise question. Grown-ups help children understand. Your family chooses what is right.
+      - type: gloss
+        term: family
+      - type: source
+        ref: h:bukhari-8
+        teach: A report names fasting as a main thing. Families help children.
+      - type: example
+        title: Watch how Rami asks
+        setup: Rami wonders about fasting.
+        moves:
+          - label: Ask
+            text: He asks a grown-up he trusts.
+          - label: Listen
+            text: He listens to the answer.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Rami wonders. What should he do?
+        options:
+          - id: ask-a-grown-up
+            text: Ask a grown-up
+            correct: true
+            feedback: Yes. Ask a trusted grown-up.
+          - id: skip-all-food
+            text: Skip all food
+            feedback: A child asks first.
+          - id: guess
+            text: Guess
+            feedback: It is better to ask.
+        unsure: Ask or guess?
+        hint: Who knows him?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Families do what?
+        options:
+          - id: different-things
+            text: Different things
+            correct: true
+            feedback: Yes. They differ.
+          - id: the-same-thing-always
+            text: The same thing always
+            feedback: Families differ.
+          - id: nothing
+            text: Nothing
+            feedback: Families help.
+        unsure: Are all homes alike?
+        hint: Think of friends.
+        retry:
+          prompt: Maya is unsure about Ramadan. What helps?
+          options:
+            - id: asking-her-grown-up
+              text: Asking her grown-up
+              correct: true
+              feedback: Yes. That helps.
+            - id: hiding
+              text: Hiding
+              feedback: Asking is better.
+            - id: hopping
+              text: Hopping
+              feedback: Hopping does not answer.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Ask a grown-up one question about Ramadan.
+        criteria:
+          - I know to ask a grown-up.
+          - I asked or thought of a question.
+recall:
+  - id: is-g01.u4.l4.r1
+    q: Who do you ask?
+    a: A grown-up you trust.
+  - id: is-g01.u4.l4.r2
+    q: Do all families do the same?
+    a: No. They differ.
+paper:
+  title: On paper
+  text: Draw yourself asking a question.
+band: 1-2

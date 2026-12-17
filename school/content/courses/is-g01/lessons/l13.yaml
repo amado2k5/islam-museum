@@ -1,0 +1,138 @@
+id: is-g01.u4.l1
+unit: is-g01.u4
+number: 13
+slug: giving-for-others
+title: Giving for others
+question: What is giving for others?
+outcome:
+  id: is-g01.u4.o1
+  can: say that Muslims give to help others
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: zakat
+    term: zakat
+    plain: giving a set share to those in need
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A jar holds a few coins.
+      - type: figure
+        asset: is-g01-coin-jar
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can coins help with?
+        options:
+          - id: food-for-someone
+            text: Food for someone
+            correct: true
+            feedback: Yes. Giving can help with food.
+          - id: a-louder-drum
+            text: A louder drum
+            feedback: Giving helps people in need.
+          - id: hiding-away
+            text: Hiding away
+            feedback: Giving is shared.
+        unsure: Think of a hungry person.
+        hint: Who needs food?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Muslims give to help people in need. This giving is called zakat. It is a pillar. Grown-ups look after it. Some people give food. Some give clothes. Some give coins.
+      - type: gloss
+        term: zakat
+      - type: source
+        ref: h:bukhari-8
+        teach: Giving to those in need is a main thing.
+      - type: example
+        title: Watch how giving helps
+        setup: A jar has coins.
+        moves:
+          - label: Give
+            text: Coins go to someone in need.
+          - label: Help
+            text: Now they can buy bread.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which picture shows giving?
+        options:
+          - id: bread-for-a-neighbour
+            text: Bread for a neighbour
+            correct: true
+            feedback: Yes. That is giving.
+          - id: bread-hidden-away
+            text: Bread hidden away
+            feedback: Hiding is not giving.
+          - id: a-broken-jar
+            text: A broken jar
+            feedback: A broken jar gives nothing.
+        unsure: Think of sharing.
+        hint: Who gets the bread?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Rami has two dates. A friend has none.
+        options:
+          - id: give-one
+            text: Give one
+            correct: true
+            feedback: Yes. That is giving.
+          - id: eat-both
+            text: Eat both
+            feedback: A friend has none.
+          - id: hide-them
+            text: Hide them
+            feedback: Giving helps.
+        unsure: What helps both?
+        hint: Think of the friend.
+        retry:
+          prompt: A neighbour is hungry. What can a family do?
+          options:
+            - id: share-some-food
+              text: Share some food
+              correct: true
+              feedback: Yes. That is giving.
+            - id: close-the-door
+              text: Close the door
+              feedback: Sharing helps.
+            - id: ring-a-drum
+              text: Ring a drum
+              feedback: A drum does not feed.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Share one small thing with a grown-up's help.
+        criteria:
+          - I chose a giving act.
+          - I said why it helps.
+recall:
+  - id: is-g01.u4.l1.r1
+    q: What is giving for?
+    a: To help people in need.
+  - id: is-g01.u4.l1.r2
+    q: What is zakat?
+    a: Giving a set share to those in need.
+paper:
+  title: On paper
+  text: Draw a jar and a helped person's bread.
+band: 1-2

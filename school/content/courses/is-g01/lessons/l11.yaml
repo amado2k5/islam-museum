@@ -1,0 +1,138 @@
+id: is-g01.u3.l3
+unit: is-g01.u3
+number: 11
+slug: the-prayer-mat
+title: The prayer mat
+question: What is the prayer mat for?
+outcome:
+  id: is-g01.u3.o3
+  can: point to a mat used for prayer
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: pray
+    term: pray
+    plain: to worship Allah with words and movements
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A small mat lies on a clean floor.
+      - type: figure
+        asset: is-g01-prayer-mat
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where does the mat lie?
+        options:
+          - id: on-a-clean-floor
+            text: On a clean floor
+            correct: true
+            feedback: Yes. A clean place.
+          - id: in-the-mud
+            text: In the mud
+            feedback: The mat is kept clean.
+          - id: in-the-pond
+            text: In the pond
+            feedback: The mat is kept dry.
+        unsure: Is it clean?
+        hint: Look at the picture.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Many Muslims pray on a clean mat. A mat keeps a clean place. Prayer is a pillar. Some pray without a mat too. Feel a soft towel. A mat lies flat like that.
+      - type: gloss
+        term: pray
+      - type: source
+        ref: h:bukhari-8
+        teach: A report says prayer is one of the main things.
+      - type: example
+        title: Watch how a mat is kept
+        setup: A mat is rolled away.
+        moves:
+          - label: Unroll
+            text: It lies flat on the floor.
+          - label: Roll
+            text: Then it is put away tidily.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one is a prayer mat?
+        options:
+          - id: the-mat-with-a-border
+            text: The mat with a border
+            correct: true
+            feedback: Yes. That is a mat.
+          - id: the-towel
+            text: The towel
+            feedback: A towel is for drying.
+          - id: the-plate
+            text: The plate
+            feedback: A plate is for food.
+        unsure: What is under your knees?
+        hint: It lies flat on the floor.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana sees a mat by the wall. What is it for?
+        options:
+          - id: prayer
+            text: Prayer
+            correct: true
+            feedback: Yes. It is for prayer.
+          - id: a-ball-game
+            text: A ball game
+            feedback: A mat is not a ball.
+          - id: soup
+            text: Soup
+            feedback: Soup goes in a bowl.
+        unsure: What do many Muslims do on it?
+        hint: Think of the story.
+        retry:
+          prompt: Where should a mat be kept?
+          options:
+            - id: somewhere-clean
+              text: Somewhere clean
+              correct: true
+              feedback: Yes. Kept clean.
+            - id: in-the-sand
+              text: In the sand
+              feedback: It is kept clean.
+            - id: under-the-soup
+              text: Under the soup
+              feedback: It is not for food.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Roll a towel neatly and put it away.
+        criteria:
+          - I pointed to a mat.
+          - I said what it is for.
+recall:
+  - id: is-g01.u3.l3.r1
+    q: What is a prayer mat for?
+    a: A clean place for prayer.
+  - id: is-g01.u3.l3.r2
+    q: What is prayer?
+    a: Worship of Allah with words and movements.
+paper:
+  title: On paper
+  text: Draw a mat with a pretty border.
+band: 1-2

@@ -1,0 +1,138 @@
+id: is-g01.u3.l4
+unit: is-g01.u3
+number: 12
+slug: two-pictures
+title: Two pictures
+question: Can I tell the first two?
+outcome:
+  id: is-g01.u3.o4
+  can: match the first two pillars to their pictures
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: match
+    term: match
+    plain: put things that belong together
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two cards wait on the table.
+      - type: figure
+        asset: is-g01-speech-bubble
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card shows words?
+        options:
+          - id: the-speech-bubble
+            text: The speech bubble
+            correct: true
+            feedback: Yes. That is saying words.
+          - id: the-mat
+            text: The mat
+            feedback: The mat is for prayer.
+          - id: the-apple
+            text: The apple
+            feedback: An apple is food.
+        unsure: What shows talking?
+        hint: Words come from mouths.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: "We have two cards. One shows words said aloud. One shows a prayer mat. The first pillar is belief said. The second is prayer. Say the two names with me: belief and prayer."
+      - type: gloss
+        term: match
+      - type: source
+        ref: h:bukhari-8
+        teach: Belief and prayer are two main things.
+      - type: example
+        title: Watch how we match
+        setup: One card says words. One shows a mat.
+        moves:
+          - label: Say
+            text: Words go with belief.
+          - label: Pray
+            text: The mat goes with prayer.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which goes with prayer?
+        options:
+          - id: the-mat
+            text: The mat
+            correct: true
+            feedback: Yes. The mat shows prayer.
+          - id: the-soup
+            text: The soup
+            feedback: Soup is food.
+          - id: the-bus
+            text: The bus
+            feedback: A bus carries people.
+        unsure: What lies on the floor?
+        hint: Where might one pray?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Which goes with saying belief?
+        options:
+          - id: the-speech-bubble
+            text: The speech bubble
+            correct: true
+            feedback: Yes. Words are said.
+          - id: the-pillow
+            text: The pillow
+            feedback: A pillow is for rest.
+          - id: the-spoon
+            text: The spoon
+            feedback: A spoon is for eating.
+        unsure: What picture shows talking?
+        hint: Words are spoken.
+        retry:
+          prompt: Which card comes first?
+          options:
+            - id: saying-belief
+              text: Saying belief
+              correct: true
+              feedback: Yes. It is first.
+            - id: the-mat
+              text: The mat
+              feedback: Prayer is second.
+            - id: the-bus
+              text: The bus
+              feedback: A bus is not a pillar.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Lay two drawings in order. Point and tell.
+        criteria:
+          - I matched two cards.
+          - I named the first one.
+recall:
+  - id: is-g01.u3.l4.r1
+    q: What is the first pillar?
+    a: Saying what Muslims believe.
+  - id: is-g01.u3.l4.r2
+    q: What is the second?
+    a: Prayer.
+paper:
+  title: On paper
+  text: Draw two cards and number them one and two.
+band: 1-2

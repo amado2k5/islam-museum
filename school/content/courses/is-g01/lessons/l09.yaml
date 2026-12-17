@@ -1,0 +1,138 @@
+id: is-g01.u3.l1
+unit: is-g01.u3
+number: 9
+slug: five-pillars
+title: Five pillars
+question: What are the five pillars?
+outcome:
+  id: is-g01.u3.o1
+  can: say that Muslims speak of five main acts
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: pillar
+    term: pillar
+    plain: a strong post that holds a roof
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Five posts hold up a roof.
+      - type: figure
+        asset: is-g01-pillars
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Count the posts. How many?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. There are five.
+          - id: two
+            text: Two
+            feedback: Count again with a finger.
+          - id: ten
+            text: Ten
+            feedback: Count again slowly.
+        unsure: Start at one end.
+        hint: Point to each one.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Posts hold up a roof. Muslims speak of five pillars. These are five main acts. One is saying. One is praying. Three more come soon. Look at the picture. Count the posts with your finger. Touch each one.
+      - type: gloss
+        term: pillar
+      - type: source
+        ref: h:bukhari-8
+        teach: Prophet Muhammad named five main things in Islam.
+      - type: example
+        title: Watch how we count
+        setup: We have five picture cards.
+        moves:
+          - label: Point
+            text: Touch one card at a time.
+          - label: Count
+            text: One, two, three, four, five.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which holds up a roof?
+        options:
+          - id: a-post
+            text: A post
+            correct: true
+            feedback: Yes. A post holds up a roof.
+          - id: a-ball
+            text: A ball
+            feedback: A ball rolls away.
+          - id: a-cloud
+            text: A cloud
+            feedback: A cloud floats.
+        unsure: What is strong?
+        hint: Think of a house.
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Muslims speak of how many pillars?
+        options:
+          - id: five
+            text: Five
+            correct: true
+            feedback: Yes. Five pillars.
+          - id: one
+            text: One
+            feedback: There are more than one.
+          - id: three
+            text: Three
+            feedback: Count the cards again.
+        unsure: How many fingers on a hand?
+        hint: Use one hand.
+        retry:
+          prompt: Rami counts cards. What is the last number?
+          options:
+            - id: five
+              text: Five
+              correct: true
+              feedback: Yes. Five cards.
+            - id: seven
+              text: Seven
+              feedback: There are five cards.
+            - id: nine
+              text: Nine
+              feedback: There are five cards.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Hold up one hand. Count five.
+        criteria:
+          - I counted five.
+          - I said there are five pillars.
+recall:
+  - id: is-g01.u3.l1.r1
+    q: How many pillars?
+    a: Five.
+  - id: is-g01.u3.l1.r2
+    q: What is a pillar?
+    a: A strong post that holds a roof.
+paper:
+  title: On paper
+  text: Draw five posts under a roof.
+band: 1-2

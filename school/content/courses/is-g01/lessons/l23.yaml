@@ -1,0 +1,138 @@
+id: is-g01.u6.l3
+unit: is-g01.u6
+number: 23
+slug: tidy-toys
+title: Tidy toys
+question: Why tidy toys?
+outcome:
+  id: is-g01.u6.o3
+  can: say why a tidy floor helps
+minutes: 6
+updated: 2026-12-16
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+  - id: tidy
+    term: tidy
+    plain: neat, with things in their place
+sources:
+  - q:2:83
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A toy truck sits by the door.
+      - type: figure
+        asset: is-g01-toys
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why move the truck?
+        options:
+          - id: so-no-one-trips
+            text: So no one trips
+            correct: true
+            feedback: Yes. It keeps people safe.
+          - id: to-make-noise
+            text: To make noise
+            feedback: Tidying is for safety.
+          - id: to-lose-it
+            text: To lose it
+            feedback: We put it in its place.
+        unsure: What could happen?
+        hint: Who walks by the door?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: A toy by the door can trip a friend. Rami moves it. Now the path is clear. A tidy floor helps everyone. You can put one toy away now. Well done.
+      - type: gloss
+        term: tidy
+      - type: source
+        ref: q:2:83
+        teach: The meaning asks people to do good to others.
+      - type: example
+        title: Watch how Rami tidies
+        setup: Blocks are by the stairs.
+        moves:
+          - label: See
+            text: Rami sees them.
+          - label: Move
+            text: He puts them in a box.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Where do blocks go?
+        options:
+          - id: in-the-box
+            text: In the box
+            correct: true
+            feedback: Yes. In the box.
+          - id: on-the-stairs
+            text: On the stairs
+            feedback: Stairs stay clear.
+          - id: in-the-soup
+            text: In the soup
+            feedback: Soup is food.
+        unsure: Think of the toy box.
+        hint: Where are toys kept?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A ball is on the path. What can Hana do?
+        options:
+          - id: pick-it-up
+            text: Pick it up
+            correct: true
+            feedback: Yes. The path is clear.
+          - id: kick-it-high
+            text: Kick it high
+            feedback: It could break things.
+          - id: leave-it
+            text: Leave it
+            feedback: Someone may trip.
+        unsure: What did Rami do?
+        hint: Who walks there?
+        retry:
+          prompt: A shoe is in the way. What can Maya do?
+          options:
+            - id: put-it-by-the-door
+              text: Put it by the door
+              correct: true
+              feedback: Yes. Good place.
+            - id: throw-it
+              text: Throw it
+              feedback: Shoes are placed.
+            - id: hide-it
+              text: Hide it
+              feedback: Keep it where found.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put one toy in its place.
+        criteria:
+          - I moved a toy.
+          - I said why.
+recall:
+  - id: is-g01.u6.l3.r1
+    q: Why tidy toys?
+    a: So no one trips.
+  - id: is-g01.u6.l3.r2
+    q: Where do toys go?
+    a: In their place.
+paper:
+  title: On paper
+  text: Draw a clear path.
+band: 1-2
