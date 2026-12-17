@@ -1,0 +1,217 @@
+id: qr-g11.u4
+number: 4
+slug: unit-4
+title: Justice despite hatred
+question: "Can dislike bend judgement?"
+intro: |
+  Qur'an 5:8 tells believers not to let hatred lead them into unfair dealing. In this unit you restate the verse, see how commentators carry it further, design a check for bias, and compare it with Qur'an 4:135.
+lessons: [qr-g11.u4.l13, qr-g11.u4.l14, qr-g11.u4.l15, qr-g11.u4.l16]
+likely_error: "Thinking that fairness is owed to friends, and that dealing with someone disliked can be looser."
+repair: "Use the same standard for both: the same questions, the same kind of evidence and the same words for the same act."
+summary_points:
+  - "Qur'an 5:8 asks for just dealing and forbids letting hatred of any people lead to injustice."
+  - "The verse ties just dealing to taqwa: mindfulness of Allah and care not to disobey Him."
+  - "al-Tabari and Ibn Kathir explain fairness to friend and enemy; al-Zamakhshari argues from the harder case to the easier one."
+  - "A swap test is the course's own idea for noticing bias. The verse does not give a method."
+  - "4:135 and 5:8 share an aim and name different pulls: closeness in one, hatred in the other."
+key_visual: qr-g11-u4-same-questions
+handout:
+  title: One card for both
+  task: |
+    Write a card with three questions that a judge of a fictional contest asks about every entry. Under it, try the card on one entrant the judge likes and one the judge dislikes, and write both answers side by side.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u4.inv
+  title: A fair-judging checklist
+  minutes: 30
+  brief: "The fictional Maple Court kite club must decide whose kite broke the flying rules. Some members are friends and some dislike each other. Write a checklist the judges can use for anyone."
+  steps:
+    - id: case
+      title: The club's trouble
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Club rule: a kite stays behind the red flags. Two kites crossed them today. One belongs to the judge's friend, Noor. The other belongs to Zaid, whom the judge dislikes. The judge's first notes say: "Noor: wind pushed it, no problem. Zaid: showing off again."
+        - type: choice
+          id: flaw
+          evidence: guided
+          prompt: What is wrong with the notes?
+          options:
+            - { id: two, text: "The same act is explained kindly for one and harshly for the other, with no facts given.", correct: true, feedback: "Yes. Neither explanation rests on anything recorded." }
+            - { id: flag, text: "The club should not have a rule about flags.", feedback: "The rule is not the problem in these notes." }
+            - { id: noor, text: "Noor's note is too short and Zaid's is the right length.", feedback: "Length is not the issue. Look at what each note claims." }
+          unsure: "What did both kites do?"
+          hint: "Set the two notes side by side and compare the reasons offered."
+    - id: standards
+      title: Choose the standards
+      minutes: 7
+      blocks:
+        - type: sort
+          id: list
+          evidence: guided
+          prompt: Which lines belong on a checklist for every member?
+          categories:
+            - { id: keep, label: Keep on the list }
+            - { id: drop, label: Leave off }
+          items:
+            - { id: a, text: "What did the kite do, and who saw it?", category: keep, feedback: "Facts that can be asked of anyone." }
+            - { id: b, text: "Is this member usually pleasant?", category: drop, feedback: "This invites liking and disliking to decide." }
+            - { id: c, text: "Would I write the same if the names were swapped?", category: keep, feedback: "This is the course's swap test." }
+            - { id: d, text: "Has this member ever annoyed a judge?", category: drop, feedback: "It has nothing to do with today's flags." }
+          hint: "Ask whether the line would be asked, in the same way, of a stranger."
+    - id: write
+      title: Write the checklist
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: checklist
+          prompt: "Write a checklist of four or five lines and apply it to both kites."
+          model: |
+            1. What did the kite do, and who saw it? 2. What did the member say about it? 3. Is there a fact about the wind, checked the same way for both? 4. Would I write the same note if the names were swapped? 5. What do I still not know? Applied: both kites crossed the flags; the wind has not been checked for either.
+          criteria:
+            - "Every line can be asked of any member."
+            - "Facts come before judgement."
+            - "It includes what is not yet known."
+  product: "A checklist applied to two members, with one limitation stated."
+  self_check:
+    - "My checklist treats a friend and a disliked member alike."
+    - "It does not ask anyone to guess what another person meant."
+    - "I marked the swap test as a course idea, not a verse."
+    - "I wrote one thing the checklist cannot show."
+  paper: "Copy the judge's two notes, cross out the unsupported reasons, and write the checklist below them."
+checks:
+  a:
+    id: qr-g11.u4.ca
+    title: Check A
+    items:
+      - id: qr-g11.u4.ca.1
+        goal: qr-g11.u4.o1
+        kind: recall
+        rationale: "Recall of what 5:8 forbids, lesson 13."
+        type: choice
+        prompt: "What does Qur'an 5:8 forbid in connection with hatred?"
+        options:
+          - { id: lead, text: "Letting it lead you into unjust dealing.", correct: true, feedback: "Yes." }
+          - { id: tell, text: "Speaking to anyone whom you dislike.", feedback: "The verse says nothing about avoiding speech." }
+          - { id: judge, text: "Being a witness in any matter that involves them.", feedback: "The verse asks believers to be witnesses in fairness." }
+        unsure: "Think about what hatred might make a witness do."
+        hint: "The prohibition is about an effect on how you deal with people."
+      - id: qr-g11.u4.ca.2
+        goal: qr-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of the all-the-more argument, lesson 14."
+        type: choice
+        prompt: "What does al-Zamakhshari's all-the-more argument say about justice?"
+        options:
+          - { id: more, text: "What is owed even to hostile unbelievers is owed all the more to believers.", correct: true, feedback: "Yes. It moves from the harder case to the easier." }
+          - { id: only, text: "It is owed to hostile unbelievers rather than to believers.", feedback: "The argument adds a case; it does not swap one for another." }
+          - { id: less, text: "Believers may expect less of it, because they are not enemies.", feedback: "This turns the argument round." }
+        unsure: "Which case is the harder one?"
+        hint: "An argument of this shape starts where the duty is hardest."
+      - id: qr-g11.u4.ca.3
+        goal: qr-g11.u4.o4
+        kind: source
+        show: "q:5:8"
+        rationale: "Using the source to compare the pull it names, lesson 16."
+        type: choice
+        prompt: "A second verse, 4:135, names testimony against parents and relatives. Which different pull does the verse shown here name?"
+        options:
+          - { id: hate, text: "Hatred of a people.", correct: true, feedback: "Yes. Closeness in one, hatred in the other." }
+          - { id: wealth, text: "A wish to please the rich.", feedback: "Wealth is not named in the verse shown." }
+          - { id: self, text: "A wish to protect oneself.", feedback: "That is not named in the verse shown." }
+        unsure: "Read the verse shown and look for a feeling."
+        hint: "Which feeling does the verse warn about by name?"
+      - id: qr-g11.u4.ca.4
+        goal: qr-g11.u4.o3
+        kind: apply
+        rationale: "Designing a check for bias, lesson 15."
+        type: choice
+        prompt: "A fictional marker gives one pupil \"bold answer\" and another \"show-off answer\" for nearly the same words. Which step checks the marker's bias?"
+        options:
+          - { id: hide, text: "Cover the names, compare the words of the two answers, and give one comment to the same content.", correct: true, feedback: "Yes. It removes the name and compares the facts." }
+          - { id: kind, text: "Add a friendly remark to both.", feedback: "The two judgements stay unequal underneath." }
+          - { id: sure, text: "Ask the marker whether any dislike is felt.", feedback: "A lean is not always noticed by the one who has it." }
+        unsure: "What could be compared on paper?"
+        hint: "Take away the thing that differs and see what remains."
+      - id: qr-g11.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "The likely error of fairness for friends only, in a new setting."
+        type: choice
+        prompt: "A fictional club treasurer says, \"Friends get the benefit of the doubt; others must show a receipt.\" What fits this unit?"
+        options:
+          - { id: same, text: "Ask for the same kind of proof from everyone.", correct: true, feedback: "Yes. One standard guards against liking and dislike." }
+          - { id: none, text: "Ask nobody for receipts, so no one feels singled out.", feedback: "That drops the standard instead of applying it evenly." }
+          - { id: rivals, text: "Keep the rule, but be polite when asking the others.", feedback: "Politeness does not make two standards one." }
+        unsure: "Would a friend and a stranger face the same test?"
+        hint: "Count the standards in the treasurer's sentence."
+  b:
+    id: qr-g11.u4.cb
+    title: Check B
+    items:
+      - id: qr-g11.u4.cb.1
+        goal: qr-g11.u4.o2
+        kind: recall
+        rationale: "Recall of the report Ibn Kathir brings in, lesson 14."
+        type: choice
+        prompt: "What report does Ibn Kathir add when explaining Qur'an 5:8?"
+        options:
+          - { id: father, text: "One in which a father who gave a gift to one son is told to be just among his children.", correct: true, feedback: "Yes." }
+          - { id: judge, text: "One in which a judge is told to favour the poor.", feedback: "No such report was given." }
+          - { id: trade, text: "One in which a trader is told to lower his prices.", feedback: "No such report was given." }
+        unsure: "The report concerns a family."
+        hint: "Think about who is treated equally in it."
+      - id: qr-g11.u4.cb.2
+        goal: qr-g11.u4.o1
+        kind: meaning
+        rationale: "Restating without softening, lesson 13."
+        type: choice
+        prompt: "Which summary of the part of Qur'an 5:8 about hatred is neither softer nor wider than the verse?"
+        options:
+          - { id: exact, text: "Do not let hatred of any people lead you to deal unjustly; deal justly.", correct: true, feedback: "Yes." }
+          - { id: soft, text: "Try to be fair to people you hate, where this is convenient.", feedback: "This weakens a plain request." }
+          - { id: wide, text: "Love the people you hate and agree with them.", feedback: "The verse asks for justice, not agreement." }
+        unsure: "Look for added words that weaken or stretch."
+        hint: "Set each summary beside the verse and ask whether it asks the same, less, or something else."
+      - id: qr-g11.u4.cb.3
+        goal: qr-g11.u4.o3
+        kind: source
+        show: "q:5:8"
+        rationale: "Saying what the source gives and does not give about method, lesson 15."
+        type: choice
+        prompt: "A student says the verse shown sets out a swap test for checking bias. Is this right?"
+        options:
+          - { id: no, text: "No. The verse asks for justice; the swap test is a course method for trying to meet that aim.", correct: true, feedback: "Yes. Keep the verse and the method apart." }
+          - { id: yes, text: "Yes. The verse describes each step of the test.", feedback: "Read the verse again: no steps are given." }
+          - { id: ban, text: "No. The verse forbids anyone to check their own judgement.", feedback: "There is no such ban." }
+        unsure: "Does the verse tell you an aim or give you steps?"
+        hint: "Search the verse for instructions about exchanging names."
+      - id: qr-g11.u4.cb.4
+        goal: qr-g11.u4.o4
+        kind: apply
+        rationale: "Comparing the two pulls in a case, lesson 16."
+        type: sort
+        prompt: "Sort each fictional temptation by the verse that names that kind of pull."
+        categories:
+          - { id: kin, label: "Named in 4:135" }
+          - { id: hate, label: "Named in 5:8" }
+        items:
+          - { id: a, text: "Leaving out a fact to spare your own brother.", category: kin, feedback: "Relatives are named in 4:135." }
+          - { id: b, text: "Adding blame because you cannot stand a group.", category: hate, feedback: "Hatred of a people is named in 5:8." }
+          - { id: c, text: "Hiding your own debt from a list.", category: kin, feedback: "Testimony against oneself is named in 4:135." }
+        hint: "Ask whether the pull is toward someone close or against someone hated."
+      - id: qr-g11.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The likely error in a new setting with a group."
+        type: choice
+        prompt: "A fictional reading circle dislikes a neighbouring circle. It must decide which of the two booked the room first. The booking sheet shows the other circle did. What fits this unit?"
+        options:
+          - { id: sheet, text: "Say that the other circle booked first, as the sheet shows.", correct: true, feedback: "Yes. Dislike does not change the sheet." }
+          - { id: rely, text: "Say the sheet is probably wrong, since that circle is careless.", feedback: "That lets dislike decide what counts as evidence." }
+          - { id: split, text: "Say both booked at once, to avoid trouble.", feedback: "That is not what the sheet shows." }
+        unsure: "Would you accept the sheet if it favoured your own circle?"
+        hint: "Imagine the same sheet with the names exchanged."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }

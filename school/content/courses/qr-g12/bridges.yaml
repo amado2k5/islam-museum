@@ -1,0 +1,70 @@
+intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked."
+cards:
+  - id: qr-g12.bridge.verse
+    title: Surah and verse
+    minutes: 2
+    idea: |
+      The Qur'an is arranged in **surahs**, and each is made of **verses** (ayahs). "Qur'an 17:53" means surah 17, verse 53. A reference in this course also names the translator of the English.
+    question:
+      id: read
+      prompt: "Where is Qur'an 5:8?"
+      options:
+        - { id: right, text: "Surah 5, verse 8.", correct: true, feedback: "Yes. The surah number comes first." }
+        - { id: swap, text: "Surah 8, verse 5.", feedback: "The first number is the surah, the second the verse." }
+        - { id: page, text: "Page 5 of a book, line 8.", feedback: "The numbers name a surah and a verse, so they work in any printing." }
+      unsure: "Which number names the larger part?"
+      hint: "The bigger unit comes first."
+    example: |
+      "Qur'an 96:1-5, Pickthall, 1930" means surah 96, verses 1 to 5, in that English.
+    used_in: "Every unit."
+  - id: qr-g12.bridge.layers
+    title: Verse, commentator, comment
+    minutes: 2
+    idea: |
+      Keep three layers apart. The **verse** is the Qur'an's words; the English beside it is one translator's rendering of the meaning. A **commentator** explains, and each explanation belongs to them. Your **comment** is your own thought or question.
+    question:
+      id: kind
+      prompt: "\"Al-Sa'di reads this as including kind speech.\" Which layer is this?"
+      options:
+        - { id: comm, text: "A commentator's explanation, reported by the writer.", correct: true, feedback: "Yes. It names whose explanation it is." }
+        - { id: verse, text: "The words of the verse itself.", feedback: "The verse does not mention al-Sa'di." }
+        - { id: mine, text: "The writer's own comment or opinion.", feedback: "The sentence attributes it to someone else." }
+      unsure: "Whose thought is being reported?"
+      hint: "Look for a name."
+    example: |
+      Verse: restate it. Commentator: "Ibn Kathir says ..." Comment: "I wonder ..."
+    used_in: "Units 1, 2, 6 and 8."
+  - id: qr-g12.bridge.five
+    title: Five commentaries
+    minutes: 2
+    idea: |
+      This course draws on five Sunni commentaries: **al-Tabari** (died 310 AH), **al-Qurtubi** (671), **Ibn Kathir** (774), and two modern works, **al-Sa'di** (died 1957) and **Ma'arif al-Qur'an** by Muhammad Shafi (died 1976).
+    question:
+      id: modern
+      prompt: "Which two are the modern works named here?"
+      options:
+        - { id: two, text: "Al-Sa'di's work and Ma'arif al-Qur'an.", correct: true, feedback: "Yes. Both are from the twentieth century." }
+        - { id: old, text: "Al-Tabari's work and al-Qurtubi's.", feedback: "Those are classical works, centuries older." }
+        - { id: mix, text: "Ibn Kathir's work and al-Tabari's.", feedback: "Both are classical." }
+      unsure: "Whose dates are in the last century?"
+      hint: "Look at the death dates."
+    example: |
+      Cite a commentary with its author, title, the verse you opened and where you read it.
+    used_in: "Units 2, 6 and 8."
+  - id: qr-g12.bridge.translation
+    title: Using a translation honestly
+    minutes: 2
+    idea: |
+      A **translation** carries the meaning into another language, and every translator makes choices. The course shows Pickthall's 1930 English and restates it in plain words. Name the translator, and do not present the English as the Qur'an's own words.
+    question:
+      id: honest
+      prompt: "Which line is honest about the English?"
+      options:
+        - { id: named, text: "\"In Pickthall's 1930 rendering of the meaning, the verse speaks of justice.\"", correct: true, feedback: "Yes. It names the rendering as one translator's." }
+        - { id: words, text: "\"The Qur'an's exact words are 'deal justly'.\"", feedback: "The Qur'an's words are Arabic. This is an English rendering." }
+        - { id: none, text: "\"Everyone translates it the same way.\"", feedback: "Translators choose differently, and this claim is not checked." }
+      unsure: "Whose words are the English ones?"
+      hint: "Ask who chose the English."
+    example: |
+      "Meaning in Pickthall, 1930: deal justly."
+    used_in: "Every unit."

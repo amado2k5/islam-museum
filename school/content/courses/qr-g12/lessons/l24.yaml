@@ -1,0 +1,149 @@
+id: qr-g12.u6.l24
+unit: qr-g12.u6
+number: 24
+slug: what-stays-open
+title: Left open
+question: What should you leave open?
+outcome:
+  id: qr-g12.u6.o4
+  can: state an open question honestly, saying what is shared, what differs and what you could not check
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: open, term: open question, plain: "a question your sources have not settled for you" }
+  - { id: objection, term: objection, plain: "a reason given against a view" }
+sources: ["q:41:33", "q:16:43", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hana, a fictional student, has one evening left. Her essay ends, "So the matter is now solved." Her sources still give two answers, and she has not found a reason that closes it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make her ending more honest?
+        options:
+          - { id: state, text: "Say what is shared and what is still undecided.", correct: true, feedback: "Yes. An ending can be clear about what it knows and clear about what it does not." }
+          - { id: pick, text: "Choose the answer she likes and keep the word solved.", feedback: "Liking an answer does not settle it." }
+          - { id: drop, text: "Delete the second answer so that the ending fits.", feedback: "That hides a part of what she found." }
+        unsure: "Has anything she read actually closed the question?"
+        hint: "Compare her last sentence with what she has."
+
+  - id: read
+    title: Read a disputed phrase
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:41:33"
+        teach_heading: What the verse says
+        teach: |
+          This verse asks who speaks better than one who calls people to God, does right, and says that he is of those who surrender to God. Pickthall writes that he prays to his Lord, but the Arabic refers to inviting others to God. Commentators differ over whom it particularly concerns; several read it generally.
+      - type: text
+        text: |
+          Who is meant? Al-Tabari reports two answers: Prophet Muhammad, or the person who gives the call to prayer. Al-Qurtubi records an objection to the second from Ibn al-Arabi: the verse is from the Makkah period and the call to prayer began in Madinah. Al-Qurtubi prefers al-Hasan's view, that it covers everyone who calls to God. Ibn Kathir also reads it generally.
+      - type: gloss
+        term: objection
+      - type: gloss
+        term: open
+      - type: source
+        ref: "q:16:43"
+        teach_heading: A second case
+        teach: |
+          This verse says that earlier messengers were men whom God inspired, and says to ask the followers of the Remembrance if you do not know.
+        applies: |
+          Al-Tabari reads them here as people of the earlier scriptures. Al-Sa'di agrees about the setting and also draws a wider lesson about asking scholars. How far to carry that to a new case is something you can leave open and ask about.
+      - type: more
+        title: "Al-Qurtubi on the background"
+        source: "w:tafsir-al-qurtubi"
+        text: "Al-Qurtubi reads 41:33 as a reply to people who urged one another to drown out the Qur'an with noise."
+      - type: more
+        title: "Al-Tabari on the one who calls"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari describes this person as one who affirms God, stays upright and invites others to what he himself does."
+      - type: more
+        title: "Al-Sa'di on calling"
+        source: "w:tafsir-al-saadi"
+        text: "Al-Sa'di says that calling to God includes teaching, and making God loved by describing His gifts and mercy."
+      - type: more
+        title: "Ibn Kathir's general reading"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir says the verse is general: it covers anyone who calls to good and practises it."
+      - type: figure
+        asset: qr-g12-u6-weighing-table
+      - type: example
+        title: A worked example
+        setup: "Hana writes a new ending about 41:33."
+        moves:
+          - { label: Shared, text: "Calling to God is praised here, with right action." }
+          - { label: Differs, text: "Whether one group is meant or everyone who calls." }
+          - { label: Weighed, text: "Al-Qurtubi reports an objection and prefers the general view." }
+          - { label: I have not checked, text: "The dating used in the objection." }
+
+  - id: try
+    title: Settled, differing or unchecked
+    minutes: 3
+    blocks:
+      - type: sort
+        id: open-sort
+        evidence: guided
+        prompt: "For Hana's page on 41:33, where does each line go?"
+        categories:
+          - { id: text, label: In the verse }
+          - { id: differ, label: Commentators differ }
+          - { id: check, label: Hana has not checked }
+        items:
+          - { id: right, text: "The person praised also does right.", category: text, feedback: "The verse says so." }
+          - { id: who, text: "Whether a particular person or group is meant.", category: differ, feedback: "Al-Tabari reports answers that al-Qurtubi does not prefer." }
+          - { id: date, text: "Where Ibn al-Arabi's dating comes from.", category: check, feedback: "She has it only as al-Qurtubi records it." }
+          - { id: speech, text: "A question about who speaks best is asked.", category: text, feedback: "This is how the verse opens." }
+        hint: "Ask whether you can point to it in the verse."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Leaving a question open is not giving up, and it is not saying every answer is as good. You can report that an objection counts against one view and still say who holds it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which ending is most honest for an essay on who is meant in 41:33?"
+        options:
+          - { id: honest, text: "Al-Qurtubi prefers everyone who calls; other answers are reported.", correct: true, feedback: "Yes. It reports a preference with its holder and keeps the other answers in view." }
+          - { id: closed, text: "The objection ends the whole matter, so only one view was ever really held.", feedback: "The other views were held and are reported. An objection does not erase them." }
+          - { id: blank, text: "No commentator offers any reason, so anyone may choose freely.", feedback: "A reason was offered: the objection about the dating." }
+        reason:
+          prompt: Why name al-Qurtubi in the ending?
+          options:
+            - { id: whose, text: "The preference is his, not a fact of the verse.", correct: true, feedback: "Yes. A reader can see whose judgement it is." }
+            - { id: last, text: "The latest writer on a question always has the right answer.", feedback: "He is not the latest of the commentators here, and date alone settles nothing." }
+            - { id: safe, text: "A name protects the writer from any criticism.", feedback: "Naming a source invites checking, which is a good thing." }
+        unsure: "Who prefers what, and what else is reported?"
+        hint: "Look for an ending that names a holder and drops no view."
+        retry:
+          prompt: "Another one. Sami could not open a book that another writer mentions. What should his essay say about it?"
+          options:
+            - { id: say, text: "That he has it second hand and has not opened it.", correct: true, feedback: "Yes. A reader then knows what rests on his own reading." }
+            - { id: cite, text: "A full reference to the book, as though he had read the page.", feedback: "That claims a reading that did not happen." }
+            - { id: sure, text: "That the book certainly says what the other writer says.", feedback: "He does not know this until he sees it." }
+
+recall:
+  - { id: qr-g12.u6.l24.r1, q: "What objection does al-Qurtubi record against reading 41:33 as the caller to prayer?", a: "Ibn al-Arabi's: the verse is from the Makkah period, while the call to prayer began in Madinah." }
+  - { id: qr-g12.u6.l24.r2, q: "What three things can an honest open ending separate?", a: "What is shared, what differs, and what you have not checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a closing paragraph of about sixty words on one disputed point from this unit. Say what is shared, what differs, what you could not check and whom you might ask. Keep it with your essay drafts.

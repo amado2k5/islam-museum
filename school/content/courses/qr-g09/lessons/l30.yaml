@@ -1,0 +1,141 @@
+id: qr-g09.u8.l30
+unit: qr-g09.u8
+number: 30
+slug: the-dream-comes-true
+title: The dream and the reunion
+question: How does the reunion answer the dream?
+outcome:
+  id: qr-g09.u8.o30
+  can: compare verses 4 and 100 and say what the closing prayer asks
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: prostrate, term: prostrate, plain: "to go down with the face to the ground in reverence" }
+  - { id: interpretation, term: interpretation, plain: "what something means or how it turns out" }
+sources: ["q:12:4", "q:12:99", "q:12:100", "q:12:101", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Back to the start
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf opens its story with a dream and comes near its end with a family meeting. The Prophet Yusuf, called Joseph in Pickthall's English, is now in Egypt. His father, the Prophet Yaqub, arrives.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Make a first guess. Early in the surah Yusuf sees eleven planets, the sun and the moon prostrating to him. What would show the story has come round to the dream?"
+        options:
+          - { id: named, text: "Someone in the story says this is what the dream meant.", correct: true, feedback: "A fair first guess. Check it against verse 100." }
+          - { id: sky, text: "The eleven planets, the sun and the moon are seen again in the night sky.", feedback: "Read verse 100. It speaks of people, and of what Yusuf says." }
+          - { id: guess, text: "A reader decides for themselves what it meant.", feedback: "A verse can say it plainly. Look for that first." }
+        unsure: "Think about how a story shows that something promised has happened."
+        hint: "Ask who in the story could speak about the dream."
+
+  - id: read
+    title: Two verses side by side
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:4"
+        teach: |
+          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon prostrating to him.
+      - type: source
+        ref: "q:12:99"
+        teach: |
+          His family comes in before Yusuf. He takes his parents to him and welcomes them to Egypt in safety, if Allah wills.
+      - type: source
+        ref: "q:12:100"
+        teach: |
+          He places his parents on the dais, a raised seat. In Pickthall's words, "they fell down before him prostrate". He says this is the interpretation of his old dream, which his Lord has made true. He also thanks his Lord for bringing him out of prison and bringing his family from the desert.
+      - type: gloss
+        term: interpretation
+      - type: gloss
+        term: prostrate
+      - type: example
+        title: A worked example
+        setup: "Use a commentary without mixing it into the verse."
+        moves:
+          - { label: Verse 100, text: "They fall down before him prostrate." }
+          - { label: Commentary, text: "Ibn Kathir explains that his parents and eleven brothers prostrated. He says earlier laws allowed this before people in authority, but Islam keeps prostration for Allah alone." }
+      - type: source
+        ref: "q:12:101"
+        teach: |
+          Yusuf prays. He says his Lord gave him some power and some knowledge of the interpretation of events. He asks that, when he dies, he should die submissive to Allah, and be joined with the righteous.
+      - type: text
+        text: "This prays to stay faithful to the end of life. It is not advice to wish for death. Ibn Kathir says Yusuf may have prayed it while dying, or long before."
+      - type: safety
+        title: If you do not want to live
+        text: "If you feel you do not want to live, or might hurt yourself, say so now. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
+      - type: more
+        title: The planets
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir reports that scholars explained the eleven stars as Yusuf's brothers, and the sun and moon as his parents."
+      - type: words
+        title: Words from the two ends
+        entries: [ya-abati, falamma-99]
+
+  - id: try
+    title: Which verse says it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: ends
+        evidence: guided
+        prompt: "Which verse does each line belong to?"
+        categories:
+          - { id: four, label: "Verse 4" }
+          - { id: hundred, label: "Verse 100" }
+          - { id: last, label: "Verse 101" }
+        items:
+          - { id: a, text: "Eleven planets, the sun and the moon are seen in a dream.", category: four, feedback: "This is the dream as first told." }
+          - { id: b, text: "My Lord has made my old dream true.", category: hundred, feedback: "This restates what Yusuf says at the meeting." }
+          - { id: c, text: "He asks that, when he dies, it is as one submissive to Allah.", category: last, feedback: "This is part of the closing prayer." }
+          - { id: d, text: "He speaks of being taken out of prison.", category: hundred, feedback: "Yusuf names this in verse 100." }
+          - { id: e, text: "He asks to be joined with the righteous.", category: last, feedback: "This ends the prayer." }
+        hint: "Is the line a dream, a meeting or a prayer?"
+
+  - id: repair
+    title: A tidy link needs a verse
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to say "everything that happened was a sign". Verse 100 names one thing: the dream has come true. Say that, with the number.
+
+          Verse 100 also speaks of kindness. Yusuf says his Lord took him out of the prison and brought his family from the desert. He also speaks of the strife that Satan had made between him and his brothers. Keep these as separate points from the dream.
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented story, Nur says on page 2, "I hope the seeds will grow." On page 9 she says, "Look, the seeds grew, as I hoped."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which line links the two pages fairly?"
+        options:
+          - { id: link, text: "Page 9 shows Nur saying that her page 2 hope happened.", correct: true, feedback: "Yes. It names both places and only what they say." }
+          - { id: all, text: "Page 9 shows that all of the hopes Nur ever writes about will always happen.", feedback: "One hope is not all hopes." }
+          - { id: none, text: "Page 9 has no link with anything on page 2.", feedback: "Nur herself makes the link." }
+        unsure: "Find the words on page 9 that point back."
+        hint: "Ask what the later speaker says about the earlier words."
+        retry:
+          prompt: "A new one. Early in a tale a boy asks for rain. Later the text says only, \"Clouds came.\" Which line is fair?"
+          options:
+            - { id: clouds, text: "The tale says clouds came later; it does not say rain fell.", correct: true, feedback: "Yes. It keeps to what the later line says." }
+            - { id: rain, text: "The tale says his wish for rain was fully granted.", feedback: "Clouds are not rain, and the tale does not say it." }
+            - { id: angry, text: "The tale says the clouds were a warning to him.", feedback: "Nothing in the lines says warning." }
+
+recall:
+  - { id: qr-g09.u8.l30.r1, q: "What does Yusuf say about his old dream in verse 100?", a: "That this is its interpretation and that his Lord has made it true." }
+  - { id: qr-g09.u8.l30.r2, q: "Name two things Yusuf asks in his closing prayer.", a: "That when he dies he dies submissive to Allah, and that he is joined with the righteous." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes, one labelled 12:4 and one 12:100. In the first write what was seen in the dream. In the second write what Yusuf says about it. Join them with an arrow.

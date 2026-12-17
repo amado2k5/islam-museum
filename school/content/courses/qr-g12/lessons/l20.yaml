@@ -1,0 +1,158 @@
+id: qr-g12.u5.l20
+unit: qr-g12.u5
+number: 20
+slug: increase-me-in-knowledge
+title: Asking for more
+question: Why ask for more knowledge?
+outcome:
+  id: qr-g12.u5.o4
+  can: report two readings of 20:114 and say what commentators link to knowledge in 35:28
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: hasten, term: hasten, plain: "to hurry ahead of the right time" }
+  - { id: khashya, term: khashya, plain: "Arabic for awe or fear, here before God" }
+sources: ["q:20:114", "q:35:28", "q:58:11", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris, a fictional student, finishes a long unit and shuts his notebook. "Done," he says. "I know this now." His cousin asks, "Then what is the next question?" He has none.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which view of knowledge fits a prayer for more of it?
+        options:
+          - { id: growing, text: "Learning can go on, even after real progress.", correct: true, feedback: "Yes. To ask for more is to admit there is more, without denying what has been learned." }
+          - { id: nothing, text: "Nothing is really learned until every question has an answer.", feedback: "This makes real progress count for nothing. One can know something well and still want more." }
+          - { id: enough, text: "A finished unit means that its subject is now closed.", feedback: "A unit ends, but its subject usually has much more in it." }
+        unsure: "Does asking for more mean that what you have is worthless?"
+        hint: "Ask what a request for more takes for granted."
+
+  - id: read
+    title: Read two verses
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that God is exalted, the True King. It tells Prophet Muhammad not to hasten with the Qur'an before its revelation to him is complete, and to ask his Lord to increase him in knowledge.
+      - type: gloss
+        term: hasten
+      - type: text
+        text: |
+          Commentators explain the haste in two ways. For Ibn Kathir, Prophet Muhammad was not to recite along before the revelation ended. Al-Tabari, following Mujahid and Qatada, reads: do not pass it on before its meaning has been made clear to you.
+
+          Al-Sa'di says that the eagerness showed love of knowledge, so he was told to ask God for more.
+      - type: source
+        ref: "q:35:28"
+        teach_heading: Knowledge and awe
+        teach: |
+          After speaking of the differing colours of people and animals, this verse says that the learned among God's servants are those who fear Him. It says that God is Mighty and Forgiving.
+        applies: |
+          Pickthall's words can sound as if the point were whom the learned fear. The Arabic stresses who truly fears God: those who know. Commentators mean knowing God and His power; this lesson does not take it to praise study or degrees by themselves.
+      - type: gloss
+        term: khashya
+      - type: text
+        text: |
+          Ibn Kathir says that the more a person knows God's attributes, the greater the awe. Al-Sa'di says that whoever knows God more holds back more from wrong. These explanations speak of knowing God. The lesson does not turn them into a claim about any modern profession.
+      - type: more
+        title: One more remark on growing
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          On 20:114, Ibn Kathir quotes the early scholar Ibn Uyayna, who said that Prophet Muhammad went on growing in knowledge until his death.
+      - type: more
+        title: Rank and duty
+        source: "q:58:11"
+        text: |
+          Verse 58:11 says that God raises those who believe and those who have knowledge. Al-Tabari reports from Qatada that knowledge also places a duty on its holder.
+      - type: more
+        title: "Al-Tabari's sources"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari gives his reading of the haste from two early scholars, Mujahid and Qatada."
+      - type: more
+        title: "Al-Sa'di on the colours"
+        source: "w:tafsir-al-saadi"
+        text: "On 35:28, al-Sa'di also says that the variety of colours points to God's power and wisdom."
+      - type: figure
+        asset: qr-g12-u5-four-moves
+      - type: example
+        title: A worked example
+        setup: "Idris reports the two readings in his notes."
+        moves:
+          - { label: Ibn Kathir, text: "Do not recite ahead of the revelation." }
+          - { label: Al-Tabari, text: "Do not pass it on before its meaning is clear." }
+          - { label: My comment, text: "Both ask for patience before acting on a part." }
+
+  - id: try
+    title: Who says what
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who-sort
+        evidence: guided
+        prompt: "Put each point under the commentator who makes it in this lesson."
+        categories:
+          - { id: kathir, label: Ibn Kathir }
+          - { id: tabari, label: Al-Tabari }
+          - { id: saadi, label: Al-Sa'di }
+        items:
+          - { id: recite, text: "Do not recite along before the revelation ends.", category: kathir, feedback: "This is one of the two readings of the haste." }
+          - { id: meaning, text: "Wait for the meaning before passing it on.", category: tabari, feedback: "He follows Mujahid and Qatada here." }
+          - { id: love, text: "The eagerness showed a love of knowledge.", category: saadi, feedback: "This explains why he was told to ask for more." }
+          - { id: awe, text: "Knowing more of God's attributes brings greater awe.", category: kathir, feedback: "This is on 35:28." }
+          - { id: hold, text: "Whoever knows God more holds back more from wrong.", category: saadi, feedback: "This is also on 35:28." }
+        hint: "Look back at the two text parts, one for each verse."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          "More knowledge makes me better than others." Neither explanation of 35:28 above points there. They join knowing God with awe and with holding back from wrong.
+
+          So let what you learn make you more careful when you speak, and keep one question written down for next time.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Zara has studied a verse for a week and plans to explain it to her group tonight. One phrase is still unclear to her. Which step follows al-Tabari's reading as a habit of her own?"
+        options:
+          - { id: wait, text: "Say that phrase is unclear to her and find out first.", correct: true, feedback: "Yes. She does not pass on a meaning she does not yet have, and she can still share the rest." }
+          - { id: fill, text: "Give her best guess smoothly so that the talk has no gap in it.", feedback: "That passes on a meaning before it is clear to her." }
+          - { id: skip, text: "Leave out the phrase and let the group think it was covered.", feedback: "This hides the gap. Her listeners should know what was not explained." }
+        reason:
+          prompt: Why is this only a habit drawn from the reading?
+          options:
+            - { id: whom, text: "The reading is about Prophet Muhammad and revelation.", correct: true, feedback: "Yes. Zara's talk is a new case, and the step to it is yours." }
+            - { id: weak, text: "Al-Tabari's reading is weaker than the other one.", feedback: "The lesson did not rank the two readings." }
+            - { id: modern, text: "No commentary has anything to say to a modern reader.", feedback: "Readers do learn from them. The point is to label the step they take." }
+        unsure: "What did al-Tabari say should be clear before something is passed on?"
+        hint: "Ask what she has, and what she still lacks."
+        retry:
+          prompt: "Another one. Sami has read a great deal and starts to talk down to a newer learner. Which reply draws fairly on the explanations of 35:28?"
+          options:
+            - { id: humble, text: "Commentators link knowing God with awe and restraint.", correct: true, feedback: "Yes. It reports the link without judging what is in Sami's heart." }
+            - { id: rank, text: "Reading a great deal places you above every newer learner.", feedback: "This drops the awe and restraint that the explanations join to knowledge." }
+            - { id: stop, text: "You should read less, since knowledge leads to pride.", feedback: "Nothing in the lesson says so. The verse speaks well of those who know." }
+
+recall:
+  - { id: qr-g12.u5.l20.r1, q: "What are the two readings of the haste in 20:114?", a: "Do not recite along before the revelation ends (Ibn Kathir), or do not pass it on before its meaning is clear to you (al-Tabari)." }
+  - { id: qr-g12.u5.l20.r2, q: "What does Ibn Kathir link to knowing God's attributes, on 35:28?", a: "Greater awe of God." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one thing you could explain clearly from this unit and one question it leaves you with. Then draft two sentences for your essay that report the two readings of 20:114, each with a name.

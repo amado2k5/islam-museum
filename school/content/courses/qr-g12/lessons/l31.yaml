@@ -1,0 +1,147 @@
+id: qr-g12.u8.l31
+unit: qr-g12.u8
+number: 31
+slug: three-minutes-aloud
+title: Three minutes aloud
+question: How do you present your pathway?
+outcome:
+  id: qr-g12.u8.o3
+  can: give a three-minute talk on a pathway, naming sources and one other view
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
+terms:
+  - { id: outline, term: outline, plain: "a short plan of the points of a talk, in order" }
+  - { id: other-view, term: strongest other view, plain: "the best reply a fair and thoughtful person could make to your choice" }
+sources: ["q:41:33", "q:16:90", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Every stop at once
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ibrahim, 18, has three minutes to show his pathway to a small study group. He has written out all eight cards in full and plans to read them as fast as he can.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Ibrahim change first?
+        options:
+          - { id: pick, text: "Name the path, then explain two or three stops well.", correct: true, feedback: "Yes. Listeners can follow, and can open the other cards later." }
+          - { id: fast, text: "Practise reading faster, until all eight cards fit the time.", feedback: "Listeners cannot take in what is rushed." }
+          - { id: skip, text: "Leave out the references so that there is more time.", feedback: "Without them listeners cannot check what he says." }
+        unsure: "What should a listener remember after three minutes?"
+        hint: "Think about the listener, not the number of cards."
+
+  - id: read
+    title: Speech with a reference
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:41:33"
+        teach_heading: A verse about speech
+        teach: |
+          The verse asks who is better in speech than one who calls people to God, does right, and says that he is of those who surrender to God. Pickthall writes of praying to the Lord, but the Arabic refers to inviting others to God; commentators differ over whom it particularly concerns.
+        applies: |
+          It joins speech with action. A talk about a pathway is not what the verse names; borrowing its pairing of words and conduct is this lesson's step.
+      - type: text
+        text: |
+          Ibn Kathir reads it generally, for anyone who calls to good and practises it. Al-Sa'di includes teaching in this calling. Al-Tabari reports some who took it to mean Prophet Muhammad, or the caller to prayer.
+      - type: more
+        title: Ibn Kathir on 41:33
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir reads the verse as general, for anyone who calls to good and practises it.
+      - type: more
+        title: Al-Sa'di on 41:33
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di includes teaching in calling to God, and making God loved by describing his gifts and mercy.
+      - type: more
+        title: Al-Tabari on 41:33
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari reports views that the verse means Prophet Muhammad, or the caller to prayer.
+      - type: source
+        ref: "q:16:90"
+        teach_heading: A second verse
+        teach: |
+          The verse says that God commands justice, kindness and giving to relatives, and forbids shameful, evil and wrongful acts.
+        applies: |
+          Being fair to a source and to a listener is the use this lesson makes of it.
+      - type: gloss
+        term: outline
+      - type: gloss
+        term: other-view
+      - type: example
+        title: A worked outline
+        setup: "Three minutes on a pathway about speech."
+        moves:
+          - { label: Opening, text: "Theme, number of stops, translation used, and that the choice is mine." }
+          - { label: Two stops, text: "Verse reference, one named commentator's point, my question." }
+          - { label: Other view, text: "Someone could say my order hides another side of the theme." }
+          - { label: Close, text: "What I leave open, and where to read more." }
+
+  - id: try
+    title: Order the talk
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-talk
+        evidence: guided
+        prompt: "Put these parts of a short talk in a clear order."
+        items:
+          - { id: theme, text: "State the theme and say the selection is yours." }
+          - { id: stops, text: "Explain two stops with named references." }
+          - { id: other, text: "Give the strongest other view and answer it fairly." }
+          - { id: open, text: "Say what you leave open and where to look." }
+        orders:
+          - [theme, stops, other, open]
+        why: "Listeners need the theme before the stops, and something to question before an answer. The open point sends them on."
+        hint: "What does a listener need first in order to follow the rest?"
+
+  - id: repair
+    title: Fair to the other view
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Say which translation you are using, and give each reference aloud briefly, so that a listener can note it. A weak other view makes a talk look strong and teaches nothing. State the reply so that its holder would agree you put it well. Then say what you still think, and what you cannot settle. If a question goes beyond your reading, say that you do not know, and that it is one to take to a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "After Sumayya's talk, a listener asks what a fourth commentator said about 16:90. She has not read it. What is best?"
+        options:
+          - { id: not, text: "Say she has not read it, and name what she has.", correct: true, feedback: "Yes. It keeps her claims to her reading." }
+          - { id: infer, text: "Say he surely agrees, since the others seem close enough.", feedback: "Agreement cannot be guessed from other works." }
+          - { id: turn, text: "Change the subject quickly, so that the gap is not noticed.", feedback: "The gap is normal. Hiding it helps nobody." }
+        reason:
+          prompt: Why does that answer help the listener?
+          options:
+            - { id: limit, text: "It shows what her talk rests on and what it does not.", correct: true, feedback: "Yes. The listener knows where to look next." }
+            - { id: safe, text: "It means nobody can ask her anything further.", feedback: "Questions stay welcome." }
+            - { id: humble, text: "It makes her seem both humble and careful to the whole group.", feedback: "The point is that the listener gets the truth about her sources." }
+        unsure: "What does she actually know?"
+        hint: "Ask what she has opened and read."
+        retry:
+          prompt: "Another one. A listener says Sumayya's pathway should have started elsewhere. What is best?"
+          options:
+            - { id: hear, text: "Weigh the reason, and revise if it helps.", correct: true, feedback: "Yes. A good reply weighs the reason given." }
+            - { id: firm, text: "Say the order is settled because she has already given the talk.", feedback: "Giving the talk does not settle anything." }
+            - { id: yield, text: "Agree at once and change it, without asking for the reason.", feedback: "Without the reason she cannot tell whether the change helps." }
+
+recall:
+  - { id: qr-g12.u8.l31.r1, q: "What four parts does the worked outline have?", a: "An opening with theme and translation, two or three stops with references, the strongest other view, and a close with what is left open." }
+  - { id: qr-g12.u8.l31.r2, q: "How do Ibn Kathir and al-Sa'di read 41:33?", a: "Ibn Kathir reads it generally, for anyone who calls to good and practises it; al-Sa'di includes teaching in the calling." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write an outline on one card: opening, two stops, other view, close. Speak it quietly to the wall or in your head and time it. If it is over three minutes, cut a point, not a reference.

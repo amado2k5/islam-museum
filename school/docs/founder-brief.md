@@ -3,7 +3,21 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Qur'an 9, 16 December 2026
 
+`qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A scholar should look
+first at the points restated from the abridged English Ibn Kathir, the seven places in surah Yusuf where the digital copy
+of Pickthall differed from the 1930 printing, and the word numbers, transliterations and meanings in the word list (the
+first draft numbered several words wrongly; the reviewers caught it and the numbers were recomputed). It cannot check
+anyone's recitation and has no recording. It goes live only at your next school deploy.
+
+
+
+## Qur'an 12, 16 December 2026
+
+`qr-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher, scholar or reciter has reviewed it. A scholar should look first at the statements about the five commentaries (units 2, 3, 4 and 6): they were read on quran.com in excerpt, only partly rechecked after the review, and Ma'arif and al-Sa'di's year rest on web pages.
 
 ## Islamic History 12, 16 December 2026
 
@@ -246,3 +260,6 @@ route. ChatGPT reported 352 of 352 pages read; Gemini first reported 305 and the
 again, 352 of 352. No person has reviewed it. There is no recording and nobody qualified has checked what it says
 about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
 
+## Qur'an 11, 16 December 2026
+
+The fourth Grade 11 course, Qur'an 11 (32 lessons on passages about justice, their context reports and named commentaries, ending with a reading defended and a limitation named), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. Nobody qualified has checked its statements about meaning, and there is no recitation audio. A scholar should look first at what each commentator is said to hold. Going live is your deploy.

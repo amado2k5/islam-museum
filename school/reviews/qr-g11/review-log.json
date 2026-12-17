@@ -1,0 +1,584 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "qr-g11",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+  "how_it_was_settled": "ChatGPT and Gemini reviewed the whole course. Helpers of the same model as the signing AI checked every medium, high and critical finding against the records and sources and fixed or rejected it; the signing AI ran the checker and told ChatGPT what had changed after its findings (its answer was from the description, not a revised PDF). Gemini reviewed the text after those changes. 'verified' says what was opened.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 336,
+    "committed": false
+  },
+  "request": "Course id qr-g11. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Qur'an for Grade 11 (ages 16 to 17), \"Justice, context and reading\": selected passages on justice (4:58, 4:135, 5:8, 16:90, 21:78-79, 38:26, 55:7-9, 83:1-3), context reports and commentary traditions; the learner defends a reading and names a limitation. It has 8 units and 32 lessons of about 20 minutes, a project and two check forms per unit, four refreshers, a final demonstration and a podcast script. It is free, asks for no account, awards no certificate, and is in English. The Arabic is shown from a frozen Tanzil text and the English is Pickthall's 1930 translation with a few corrections to the printed wording. There is no recitation audio. It teaches from within mainstream Sunni Islam; al-Zamakhshari is labelled as a Mutazili scholar. It gives no rulings, gives no verdict between commentators, and applies no verse to any present-day dispute. The commentaries were read in Arabic online by an AI. The lessons were drafted by an AI model. No teacher, scholar or reciter has reviewed them.\n\nThe school also has a hard rule: no course may mention, quote, link or allude to any terrorist organisation or its media. Flag any mention you see.\n\nThe PDF is the whole course as a learner can read it. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue you find, in particular:\n1. Qur'an: verse boundaries and numbers; restatements that add to, narrow or soften a verse; anything said about the Arabic.\n2. Commentary: any view or report given to a commentator that he does not hold; a verdict in the course's own voice; context reports presented as certain.\n3. Sunni scholarship and balance.\n4. Suitability for ages 16 to 17.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful feedback; hints that give the answer away; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix.\nSeverity: critical = serious harm or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local improvement.\nDo not approve the course. Start with a table of counts by severity, and say plainly how many pages you read in full, as \"N of N pages\".",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g11/chatgpt-review-2026-12-16.md",
+      "passes": "One pass of the first review copy, 333 pages (\"333 of 333 pages\"), and one follow-up on the changes, after which one point on lesson 32 was fixed.",
+      "said_it_did_not": "check the revised PDF after the changes; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 6,
+        "medium": 26,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 32,
+        "rejected": 0,
+        "deferred-low": 5
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/qr-g11/gemini-review-2026-12-16.md",
+      "passes": "The copy after ChatGPT's changes, 336 pages in three PDFs with the instructions typed. It first read \"314 of 336\" pages; pages 314-336 were then attached and reviewed, and it said \"336 of 336\".",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 4,
+        "medium": 7,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 6,
+        "rejected": 5,
+        "deferred-low": 5
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u8 check B item 5; lessons 6 and 8",
+      "summary": "al-Tabari's preference for those in authority was keyed as if trusts concerned officials only.",
+      "decision": "fixed",
+      "change": "Rekeyed the answer to say the preference does not make trusts their duty alone; lessons 6 and 8 and the unit 2 summary now say al-Tabari allows a cover of everyone holding a trust.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari on 4:58."
+    },
+    {
+      "id": "H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "lessons 9-12, 16; u3 check B",
+      "summary": "'Allah is nearer unto both' could be read as distance.",
+      "decision": "fixed",
+      "change": "Restatements and the answer key now say Allah has a greater claim on both; lesson 9 explains Pickthall's wording with al-Tabari, including knowledge of their good.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari and al-Zamakhshari on 4:135."
+    },
+    {
+      "id": "H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "lesson 5 sort",
+      "summary": "Two sort items both added and dropped something, so more than one answer was defensible.",
+      "decision": "fixed",
+      "change": "Rewrote both items so each only adds: one keeps justice and adds a duty for all to judge; the other keeps the condition and adds a week's limit.",
+      "verified": "Compared each item with the verse."
+    },
+    {
+      "id": "H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "lesson 21; u6 check A item 1",
+      "summary": "The warning was taught as needing cheating in both directions.",
+      "decision": "fixed",
+      "change": "Lesson 21 now says either taking extra or giving less is cheating on Ibn Kathir's account, while a restatement keeps both acts; recall answer, hint and check prompt reworded.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir on 83:1-3, whose wording is either/or."
+    },
+    {
+      "id": "H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "lesson 21 transfer",
+      "summary": "The ruler case did not establish that either ruler was a correct measure.",
+      "decision": "fixed",
+      "change": "The case now states a true one-metre ruler for buying and a shorter ruler for selling, with each length sold as a full metre.",
+      "verified": "Checked the facts given support the keyed answer."
+    },
+    {
+      "id": "H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "lesson 31 glossary",
+      "summary": "Excellence was defined as going beyond what is owed, silently adopting one account.",
+      "decision": "fixed",
+      "change": "The glossary now says doing good or doing something well, with commentators differing on duties and voluntary deeds; lesson 17's 'going further' was removed.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari, al-Qurtubi and al-Zamakhshari on 16:90."
+    },
+    {
+      "id": "M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 9; u3 summary",
+      "summary": "'Lapse or fall away' was not explained for testimony.",
+      "decision": "fixed",
+      "change": "Lesson 9 now reports from al-Tabari the reading that a witness twists or holds back testimony, and the reading about judges; added a unit summary point. Pickthall unchanged.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari on 4:135."
+    },
+    {
+      "id": "M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 5 glossary",
+      "summary": "The definition of a trust covered only things to be given back.",
+      "decision": "fixed",
+      "change": "The definition now reads: something put in a person's care to give back, or a duty or right they must faithfully carry out.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir and al-Razi on 4:58, who include duties."
+    },
+    {
+      "id": "M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 30 worked example",
+      "summary": "The course's own reason was attributed to al-Tabari.",
+      "decision": "fixed",
+      "change": "The objection now gives al-Tabari's actual reason, that the next verse tells people to obey those in authority, and a constructed task asks what that reason supports.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari on 4:58."
+    },
+    {
+      "id": "M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u2 check B item 4; lesson 8",
+      "summary": "Naming an authority was praised as support.",
+      "decision": "fixed",
+      "change": "The keyed answer and lesson 8's model defence now give al-Tabari's reason from the next verse, separately from naming him.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari on 4:58."
+    },
+    {
+      "id": "M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 7; unit 2",
+      "summary": "A silence in one account was presented as denying a disagreement.",
+      "decision": "fixed",
+      "change": "Lesson 7, its sort, recall, syllabus and unit 2 now say the account Ibn Kathir takes from Ibn Ishaq mentions no struggle and does not deny one; the accounts differ on when Uthman became Muslim.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir, al-Razi, al-Zamakhshari and al-Jalalayn on 4:58."
+    },
+    {
+      "id": "M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 13; u4 summary",
+      "summary": "Taqwa behind 'duty' was not explained.",
+      "decision": "fixed",
+      "change": "Added a taqwa glossary term, an explanation attributed to al-Tabari with a source note, and a unit summary point. Pickthall unchanged.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari on 5:8."
+    },
+    {
+      "id": "M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 14",
+      "summary": "The all-the-more argument could suggest some are owed less justice.",
+      "decision": "fixed",
+      "change": "The definition, worked example and feedback now say the duty is surer in the easier case and nobody is owed less.",
+      "verified": "Read the passage on 16 December 2026: al-Zamakhshari on 5:8."
+    },
+    {
+      "id": "M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 14; u4 check B",
+      "summary": "The report about equal treatment of children lacked its gift context.",
+      "decision": "fixed",
+      "change": "Lesson 14 now tells that it concerns a gift to one son, taken back after Prophet Muhammad told the father to be just; no parenting rule; check and syllabus updated.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir on 5:8."
+    },
+    {
+      "id": "M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 17",
+      "summary": "The three forbidden words were oversimplified.",
+      "decision": "fixed",
+      "change": "Replaced 'something hateful' with al-Qurtubi's separate explanations of fahsha, munkar and baghy, with a source note; added him to the lesson's sources.",
+      "verified": "Read the passage on 16 December 2026: al-Qurtubi on 16:90."
+    },
+    {
+      "id": "M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 18; u5 summary",
+      "summary": "Sunni parallels and al-Tabari's reasoning were missing.",
+      "decision": "fixed",
+      "change": "Lesson 18 now gives al-Tabari's reason linking thanks to the Giver with oneness, al-Zamakhshari's reason, and says al-Qurtubi records the same obligatory and voluntary split and Ibn Kathir reads it closely.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari, al-Qurtubi, Ibn Kathir and al-Zamakhshari on 16:90."
+    },
+    {
+      "id": "M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 20",
+      "summary": "Learners had no actual reception account to analyse.",
+      "decision": "fixed",
+      "change": "Added the al-Walid ibn al-Mughira account that al-Qurtubi gives from Ikrima, its limitation, and a constructed task analysing it.",
+      "verified": "Read the passage on 16 December 2026: al-Qurtubi on 16:90."
+    },
+    {
+      "id": "M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 22; unit 6",
+      "summary": "Dating, place and circumstances of the surah were run together.",
+      "decision": "fixed",
+      "change": "Lesson 22 now separates when, where and what circumstances, says the two reports need not contradict, and unit 6 speaks of Makkan or Madinan dating rather than place.",
+      "verified": "Read the passage on 16 December 2026: al-Qurtubi and Ibn Kathir on 83:1; al-Zamakhshari's heading."
+    },
+    {
+      "id": "M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 23; u6 check B",
+      "summary": "Readings of the balance were not tied to a verse.",
+      "decision": "fixed",
+      "change": "Lesson 23 and the check now say the justice reading is of 55:7, that verses 8 and 9 are explained as real weighing, and that al-Qurtubi's other readings are of verse 7.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari, al-Jalalayn and al-Qurtubi on 55:7-9."
+    },
+    {
+      "id": "M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 23",
+      "summary": "The restatement of 55:9 lost the reference to justice.",
+      "decision": "fixed",
+      "change": "The restatement now says they are told to weigh with justice (giving Pickthall's wording) and not to give short measure.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari and al-Jalalayn on 55:9."
+    },
+    {
+      "id": "M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6 investigation",
+      "summary": "The model did not show that unfair measurement had occurred.",
+      "decision": "fixed",
+      "change": "The model now states that both baskets hold the same amount and the writer records theirs as holding more.",
+      "verified": "Checked the facts in the model sentence."
+    },
+    {
+      "id": "M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 26",
+      "summary": "The reward for an erroneous judgement was unqualified.",
+      "decision": "fixed",
+      "change": "Lesson 26 now says it is a hadith Ibn Kathir cites about judges other than prophets who strive and err, and gives nobody leave to judge without knowledge.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir on 21:79."
+    },
+    {
+      "id": "M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lessons 25-26; u7",
+      "summary": "The prophethood of David and Solomon was not foregrounded.",
+      "decision": "fixed",
+      "change": "Lessons 25 and 26 and the unit 7 introduction now name them as prophets of Allah and say their case is not that of ordinary judges.",
+      "verified": "Read the passage on 16 December 2026: Ibn Kathir and al-Razi on 21:78-79."
+    },
+    {
+      "id": "M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 26; u7",
+      "summary": "al-Razi's argument was reduced to David hearing Solomon.",
+      "decision": "fixed",
+      "change": "Now says al-Razi allows both, finds reasoning weightier, and gives one reason: reports that the ruling was not final, and a revealed text would have been declared. Sort, recall and unit updated.",
+      "verified": "Read the passage on 16 December 2026: al-Razi on 21:79."
+    },
+    {
+      "id": "M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "adults guide; u3 unit",
+      "summary": "Shorter safety notes omitted the fuller escalation steps.",
+      "decision": "fixed",
+      "change": "Both now say: tell a trusted adult, tell another if the first does not help, contact emergency services in immediate danger when safe, and do not wait for proof.",
+      "verified": "Compared with the safety blocks in lessons 11 and 12."
+    },
+    {
+      "id": "M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 32",
+      "summary": "The second view did not differ from the first.",
+      "decision": "fixed",
+      "change": "The second view is now al-Zamakhshari's narrower reading of the hatred as hatred of those who worship others beside Allah, with a constructed task weighing it against al-Razi.",
+      "verified": "Read the passage on 16 December 2026: al-Zamakhshari and al-Razi on 5:8."
+    },
+    {
+      "id": "M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u8 investigation",
+      "summary": "The finished card did not meet the task.",
+      "decision": "fixed",
+      "change": "The model card now has verse and cited reading, two reasons with one from the words, al-Qurtubi's view, a limitation and a revision with its reason.",
+      "verified": "Read the passage on 16 December 2026: al-Tabari and al-Qurtubi on 4:58."
+    },
+    {
+      "id": "M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "final exhibition",
+      "summary": "The strong model and rubric missed parts of the objective.",
+      "decision": "fixed",
+      "change": "The strong model now has verse, citations, two reasons, other view, limit and revision; rubric rows cover citations, reasons, other view and revision; the offline version matches.",
+      "verified": "Compared the model with the exhibition steps."
+    },
+    {
+      "id": "M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source register",
+      "summary": "Commentary references could not be reproduced.",
+      "decision": "fixed",
+      "change": "Each commentary entry in sources/register.yaml now gives a citation form: author, work, surah and verse, digital-text identifier, passage link pattern, and that no printed edition is named.",
+      "verified": "The link patterns are the ones used to open the passages."
+    },
+    {
+      "id": "M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u5 and u8 checks; lessons 20, 30, 32",
+      "summary": "Assessment relied on recognising obviously wrong statements.",
+      "decision": "fixed",
+      "change": "Added three constructed responses (evaluate al-Tabari's reason, weigh two readings, limit of a reception account) and replaced weak distractors in unit 5, unit 8 and lesson 32 with plausible ones. Check forms remain selection items.",
+      "verified": "Ran the course checker: no errors."
+    },
+    {
+      "id": "M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 25",
+      "summary": "Learners were allowed to add imagined detail to a prophetic narrative.",
+      "decision": "fixed",
+      "change": "Now says to name the source of any added detail, otherwise leave it unknown, and not to invent details about prophets.",
+      "verified": "Read the revised block."
+    },
+    {
+      "id": "M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lesson 5; checks in units 3, 4, 7",
+      "summary": "Complete restatement and partial summary were not distinguished.",
+      "decision": "fixed",
+      "change": "Lesson 5 now tells a summary of the requests from a restatement of the verse, and check prompts that select clauses now ask for a summary of that part.",
+      "verified": "Compared each prompt with its keyed option."
+    },
+    {
+      "id": "L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 1; unit 1",
+      "summary": "Paraphrases are filed under 'The verse'.",
+      "decision": "deferred-low",
+      "verified": "Not checked; low findings are not acted on."
+    },
+    {
+      "id": "L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "refreshers",
+      "summary": "The rhetorical questions refresher is weakly tied to the passages.",
+      "decision": "deferred-low",
+      "verified": "Not checked; low findings are not acted on."
+    },
+    {
+      "id": "L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "throughout",
+      "summary": "Recitation guidance could name an appropriate person.",
+      "decision": "deferred-low",
+      "verified": "Not checked; low findings are not acted on."
+    },
+    {
+      "id": "L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "lesson 21",
+      "summary": "The opening formula's numbering could be clearer.",
+      "decision": "deferred-low",
+      "verified": "Not checked; low findings are not acted on."
+    },
+    {
+      "id": "L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "PDF",
+      "summary": "Some print layout defects in contents, exhibition options and page breaks.",
+      "decision": "deferred-low",
+      "verified": "Not checked; low findings are not acted on."
+    },
+    {
+      "id": "R-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "course-wide",
+      "summary": "No teacher, scholar or other person has reviewed the course.",
+      "decision": "rejected",
+      "reason": "Every page discloses that no person has reviewed it, and the founder's AI-review route does not require a human review before publication.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-02",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "lesson 7; unit 2",
+      "summary": "Ibn Kathir was reduced to saying nothing about a struggle over the key.",
+      "decision": "fixed",
+      "change": "Lesson 7, unit 2 and the syllabus now report his Ibn Ishaq telling (Ali asks for charge of the Kaaba) and the Ibn Abbas one (al-Abbas asks; Uthman holds back).",
+      "verified": "Read Ibn Kathir's whole entry on 4:58 (quran.com digital text 14) on 16 December 2026."
+    },
+    {
+      "id": "R-03",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "lesson 18; unit 5",
+      "summary": "The obligatory and voluntary split looked exclusive to the Mutazili school.",
+      "decision": "fixed",
+      "change": "Added to the unit 5 investigation, check A sort prompt, summary and lesson 18 sort feedback that Sunni writers record the same split.",
+      "verified": "Read al-Qurtubi on 16:90 (quran.com digital text 90) on 16 December 2026."
+    },
+    {
+      "id": "R-04",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "pages 315-336",
+      "summary": "The first answer did not receive the last pages of the review copy.",
+      "decision": "rejected",
+      "reason": "The pages were then supplied in the same chat and reviewed; Gemini's second answer marks the finding resolved and reports 336 of 336 pages read.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "lesson 9",
+      "summary": "The remark that it is not about distance was in the course voice.",
+      "decision": "fixed",
+      "change": "The sentence now reads as al-Tabari's reading: the words speak of that greater claim and not of physical distance.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-06",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "lesson 19; unit 5",
+      "summary": "Learners were tested on an unnamed definition that al-Qurtubi questions.",
+      "decision": "fixed",
+      "change": "Named the Ibn Abbas definition and gave the reason. The objection is Ibn Atiyya's, quoted by al-Qurtubi, so lessons 4 and 19, unit 5 checks and summary no longer credit al-Qurtubi with it.",
+      "verified": "Read al-Qurtubi and al-Tabari on 16:90 in quran.com digital texts on 16 December 2026."
+    },
+    {
+      "id": "R-07",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "u6 check B item 3",
+      "summary": "The hint gave the answer away by elimination.",
+      "decision": "fixed",
+      "change": "The hint now asks the learner to recall how al-Tabari treats verse 7 compared with verses 8 and 9.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-08",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "lesson 1; course-wide",
+      "summary": "The course has no recitation audio.",
+      "decision": "rejected",
+      "reason": "No recording is licensed for the course, and it says so openly and asks no one to judge a recitation. No audio or unvetted link can be added.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-09",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "checks in units 2, 4, 7",
+      "summary": "Several hints let learners answer by spotting keywords.",
+      "decision": "fixed",
+      "change": "Rewrote the three cited hints (u2 check B, u4 check B, u7 check A) to ask for comparison with the verse instead of naming distractor words.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-10",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "safety lines",
+      "summary": "The safeguarding line repeats and reads young.",
+      "decision": "deferred-low",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-11",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "scenarios",
+      "summary": "Many scenarios feel pitched below Grade 11.",
+      "decision": "deferred-low",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-12",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 3 summary",
+      "summary": "A possible typo: person son.",
+      "decision": "deferred-low",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-13",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "sources page",
+      "summary": "The six commentaries are cited from digital texts with unnamed printed editions.",
+      "decision": "rejected",
+      "reason": "The source register states for each commentary that the digital text or page names no edition and that no scholar has checked it. No printed edition was seen, so naming one would be untrue.",
+      "verified": "Read the register entries in sources/register.yaml on 16 December 2026."
+    },
+    {
+      "id": "R-14",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "podcast; sources",
+      "summary": "The podcast is unrecorded, unreviewed and has no recitation.",
+      "decision": "rejected",
+      "reason": "The page states that the script is an unreviewed draft with no recording and no recitation. No recitation is licensed, and the founder's AI-review route needs no human review.",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-15",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "sources page",
+      "summary": "No person has repeated the Pickthall collation.",
+      "decision": "deferred-low",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    },
+    {
+      "id": "R-16",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "sources page",
+      "summary": "The sources page lists works from other courses.",
+      "decision": "deferred-low",
+      "verified": "Checked against the course files and the review on 16 December 2026."
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

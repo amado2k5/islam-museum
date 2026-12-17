@@ -1,0 +1,195 @@
+id: qr-g11.u6.l21
+unit: qr-g11.u6
+number: 21
+slug: full-when-taking
+title: Full when taking
+question: What do the opening verses of al-Mutaffifin warn?
+outcome:
+  id: qr-g11.u6.o1
+  can: restate the warning in Qur'an 83:1-3 with both sides of the act it describes
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+- id: defraud
+  term: defraud
+  plain: to cheat someone out of what is theirs
+- id: woe
+  term: woe
+  plain: a word of warning about great trouble
+sources:
+- q:83:1-3
+- w:tafsir-ibn-kathir-arabic
+- w:tafsir-al-kashshaf
+steps:
+- id: open
+  title: Two weighings
+  minutes: 3
+  blocks:
+  - type: story
+    text: In a made-up market, a seller called Tariq fills his own sack to the top when he buys grain. When he sells,
+      he leaves the scale a little short. A young helper notices both.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which part do you expect a warning about cheating with measures to mention?
+    options:
+    - id: both
+      text: 'Both: how a person takes and how a person gives.'
+      correct: true
+      feedback: A good guess. Now read the three verses.
+    - id: sell
+      text: Only the giving, since that is where the loss happens.
+      feedback: The loss does show in the giving, but check whether the verses also speak of taking.
+    - id: take
+      text: Only the taking, since asking for a full share is wrong.
+      feedback: Asking for a full share may not be the problem. Read what comes with it.
+    unsure: What does Tariq do in each direction?
+    hint: Think about whether one act or a pair of acts is being described.
+- id: read
+  title: Three short verses
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:83:1-3
+    teach_heading: The warning
+    teach: The verses give a warning, woe, to those who cheat in measure. These are people who ask for the full
+      measure when they take from others, but who give a loss when they measure or weigh out for others.
+    applies: The warning joins two things. The same person wants a full share and gives a short one.
+  - type: gloss
+    term: defraud
+  - type: gloss
+    term: woe
+  - type: text
+    text: 'This surah is known as al-Mutaffifin, which is about those who give short measure. A *measure* is a container
+      or unit for counting out goods; to *weigh* is to use a scale.
+
+
+      The verses describe one pattern with both acts. **Ibn Kathir** explains the cheating as either taking extra when receiving or giving less when paying. **al-Zamakhshari**,
+      a scholar of the Mutazili school, notes that the wording shows that the taking harms people.'
+  - type: more
+    title: Ibn Kathir
+    text: Ibn Kathir (died 774 AH), in his commentary on these verses. An AI helper read it in Arabic; no scholar
+      has checked the restatement.
+    source: w:tafsir-ibn-kathir-arabic
+  - type: more
+    title: al-Zamakhshari
+    text: From his commentary al-Kashshaf on 83:1-3.
+    source: w:tafsir-al-kashshaf
+  - type: example
+    title: A worked example
+    setup: A seller demands a full basket from a farmer and hands customers a basket with a false floor.
+    moves:
+    - label: Taking
+      text: He asks for the full measure.
+    - label: Giving
+      text: He gives less than it looks.
+    - label: Restate
+      text: 'The warning fits this pair: full when receiving, short when giving.'
+- id: try
+  title: Restate it
+  minutes: 4
+  blocks:
+  - type: text
+    text: 'The description has two parts, and they concern the same people. In the first, they receive: they demand
+      the measure in full. In the second, they give: they measure or weigh for others and cause them loss. A restatement
+      that keeps only one part changes what is warned against.'
+  - type: choice
+    id: restate
+    evidence: guided
+    prompt: Which restatement keeps the whole of the three verses?
+    options:
+    - id: full
+      text: Woe to those who want full measure for themselves but cause loss when measuring or weighing for others.
+      correct: true
+      feedback: Yes. It keeps both halves.
+    - id: half
+      text: Woe to those who ask for a full measure when they buy.
+      feedback: This drops the second half. Asking in full is only one part.
+    - id: wide
+      text: Woe to all who buy and sell anything.
+      feedback: The verses warn a particular way of acting, not all trade.
+    unsure: Which sentence restates all of the description, not one part of it?
+    hint: Count the actions that the verses name.
+- id: repair
+  title: A careless summary
+  minutes: 3
+  blocks:
+  - type: text
+    text: The commentators' notes help you see the pair. Ibn Kathir's description names receiving and paying, and counts either as cheating. al-Zamakhshari's
+      note draws attention to harm on the taking side. Restating the whole description still takes both halves. These are their readings of the wording, reported here without
+      ranking them.
+  - type: choice
+    id: careless
+    evidence: guided
+    prompt: 'A summary says: "The verses warn people who never pay their debts." What is the best repair?'
+    options:
+    - id: measure
+      text: 'Say that they warn about measuring and weighing: full when taking, short when giving.'
+      correct: true
+      feedback: Yes. This stays with the words.
+    - id: pay
+      text: Keep it, since a short measure is the same as an unpaid debt.
+      feedback: The verses speak of measure and weight. A debt is a different case.
+    - id: anyone
+      text: Say that they warn anyone who trades for profit.
+      feedback: Profit is not named. Short measure is.
+    unsure: Which words in the summary are not in the verses?
+    hint: Look for the things the verses say are measured or weighed.
+- id: transfer
+  title: At another stall
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A made-up cloth seller buys cloth measured with a true one-metre ruler. When he sells, he uses a shorter ruler and calls each length a full metre. Which statement is careful?
+    options:
+    - id: fit
+      text: '"He takes by a full measure and gives by a short one, which is the pattern the verses describe."'
+      correct: true
+      feedback: Yes. It shows both sides of the pattern, using cloth as an example of measure.
+    - id: sell
+      text: '"He is warned only for the ruler he sells with, so the buying ruler does not matter."'
+      feedback: The verses join both sides, taking and giving.
+    - id: none
+      text: '"Verses about measures cannot apply to cloth, only to grain."'
+      feedback: The verses do not say grain. Measure is the matter.
+    unsure: What does the seller do each way, and what did the verses name?
+    hint: Check whether the statement keeps both directions.
+    reason:
+      prompt: Why?
+      options:
+      - id: two
+        text: It keeps both directions that the verses name.
+        correct: true
+        feedback: Right.
+      - id: long
+        text: It is the longest.
+        feedback: Length is not the test.
+    retry:
+      prompt: A made-up miller asks for full sacks and returns flour in sacks that weigh less than agreed. What
+        do the verses' words cover here?
+      options:
+      - id: cover
+        text: Both his full demand and his short return.
+        correct: true
+        feedback: Yes.
+      - id: first
+        text: Only his demand for full sacks.
+        feedback: The short return is named too.
+      - id: 'no'
+        text: Neither, since no scale is mentioned in the story.
+        feedback: The story speaks of weighing less, and the verses name weighing.
+recall:
+- id: qr-g11.u6.l21.r1
+  q: What two things do the people in 83:1-3 do?
+  a: They ask for full measure when taking, and cause loss when measuring or weighing for others.
+- id: qr-g11.u6.l21.r2
+  q: How does Ibn Kathir describe it?
+  a: Cheating in measure or weight, either by taking extra when receiving or by giving less when paying.
+paper:
+  title: Without a screen
+  text: 'Draw two arrows: one coming to you (taking), one going out (giving). Write what the verses say under each.
+    Then write one sentence that needs both.'

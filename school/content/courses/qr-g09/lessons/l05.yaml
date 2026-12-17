@@ -1,0 +1,135 @@
+id: qr-g09.u2.l5
+unit: qr-g09.u2
+number: 5
+slug: the-brothers-talk
+title: Talk among the brothers
+question: What do the brothers say to one another?
+outcome:
+  id: qr-g09.u2.o5
+  can: follow who says what in the brothers' plan, with a verse number for each line
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: brethren, term: brethren, plain: "an old English word for brothers" }
+  - { id: aberration, term: aberration, plain: "here, going wrong or being mistaken" }
+sources: ["q:12:7-10", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A plan is talked about
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Think of an invented team. Some members feel that the coach favours one player. They talk among themselves. One says one thing, and another says something else. To report this fairly, you need to know who said which words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "First guess, to check as you go: In surah Yusuf, the brothers talk about Yusuf. What do you expect the verses to give?"
+        options:
+          - { id: words, text: "Their words, some from the group and some from one of them.", correct: true, feedback: "A good first guess. Check it against verses 8 to 10 and notice where the speaker changes." }
+          - { id: names, text: "Each brother's name beside each sentence.", feedback: "Verses 8 to 10 give no brother's name apart from Yusuf. Look at how they mark speakers." }
+          - { id: feel, text: "A long account of what each brother felt.", feedback: "Verses 8 to 10 report mostly what was said. Watch for that as you read." }
+        unsure: "Look for the word \"said\" in the verses, and ask who it belongs to."
+        hint: "Ask how a story usually shows that someone is speaking."
+
+  - id: read
+    title: Verses 7 to 10
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:12:7-10"
+        teach: |
+          Verse 7 says there are signs in the story of Yusuf (Pickthall writes Joseph) and his brothers for those who inquire. In verse 8 the brothers say that Yusuf and his brother are dearer to their father than they are, though they are many, and that their father is plainly mistaken. Verse 9 gives a proposal: kill Yusuf or cast him to another land. Verse 10 gives a reply from one of them.
+      - type: gloss
+        term: brethren
+      - type: gloss
+        term: aberration
+      - type: text
+        text: |
+          Verse 10 says: do not kill Yusuf. If you must act, put him in the depth of the pit, and some caravan will find him. The speaker is "one among them". The verse gives no name.
+
+          Look at verse 9 too. Pickthall puts "(One said)" in brackets. Brackets like these show words the translator added to make the English clear.
+
+          Ibn Kathir explains the end of verse 9, about being righteous afterwards, as a plan to repent after the wrong, made before doing it. The abridged English Ibn Kathir also says that the speaker in verse 10 held them back from killing.
+      - type: more
+        title: A commentary on verse 7
+        text: "The abridged English Ibn Kathir explains that the signs in verse 7 are lessons and wisdom for those who ask about the story and seek to know it."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "Make a line of notes for verse 10."
+        moves:
+          - { label: Speaker, text: "One among the brothers. No name is given." }
+          - { label: His words, text: "My restatement: do not kill him; if you must act, put him in the pit." }
+          - { label: Not said here, text: "His name, his age, and what he felt." }
+      - type: figure
+        asset: qr-g09-u2-scenes
+
+  - id: try
+    title: Who says what?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Match each idea to where it comes in the talk. Use the verses above.
+        categories:
+          - { id: v8, label: "Verse 8: the complaint" }
+          - { id: v9, label: "Verse 9: a proposal" }
+          - { id: v10, label: "Verse 10: the reply" }
+        items:
+          - { id: i1, text: "Send him away to another land.", category: v9, feedback: "Verse 9 offers this as one of two choices." }
+          - { id: i2, text: "A caravan will find him.", category: v10, feedback: "The one who says \"Kill not Joseph\" adds this." }
+          - { id: i3, text: "We are many, yet two others are dearer to our father.", category: v8, feedback: "This is the complaint in verse 8, in other words." }
+          - { id: i4, text: "Your father's favour will be all yours.", category: v9, feedback: "Verse 9 gives this as the aim of the proposal." }
+        after: "Each line has a verse. That is how a listener can check you."
+        hint: "Ask whether the line complains, proposes, or answers a proposal."
+
+  - id: repair
+    title: Words, not hidden feelings
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A careless note says "Every brother hated Yusuf." The verses report a complaint about their father's love, and a plan. They do not describe each brother's heart. Envy is a point from Ibn Kathir (lesson 2), not a word of these verses. A careful note says who spoke, what was said, and what is left open.
+      - type: safety
+        title: If someone is being hurt or left out
+        text: "Planning to hurt or shut out a brother, a sister or anyone else is serious. If you hear such talk, or it happens to you, tell a trusted adult straight away. You do not need proof. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil writes, "All the brothers wanted to kill Yusuf." Which correction fits verses 9 and 10 best?
+        options:
+          - { id: a, text: "Killing was proposed, and one of them spoke against it.", correct: true, feedback: "Yes. Verse 9 has the proposal, and verse 10 has a brother saying not to kill him." }
+          - { id: b, text: "Nobody spoke of killing him.", feedback: "Verse 9 does: it begins with \"Kill Joseph\"." }
+          - { id: c, text: "The brother in verse 10 wanted Yusuf left at home.", feedback: "He did not say that. He proposed putting him in the pit." }
+        reason:
+          prompt: Which words settle it?
+          options:
+            - { id: not, text: "\"Kill not Joseph\" in verse 10.", correct: true, feedback: "Yes. One among them spoke against killing." }
+            - { id: signs, text: "\"signs\" in verse 7.", feedback: "Verse 7 opens the story. It does not say who opposed killing." }
+            - { id: many, text: "\"many though we be\" in verse 8.", feedback: "This is about their number, not about who opposed killing." }
+        unsure: "Read verse 10 again. Does everyone agree with verse 9?"
+        hint: "Ask whether any speaker answers the first proposal."
+        retry:
+          prompt: "Another one. A pupil writes, \"The one who answered in verse 10 was the eldest.\" What is careful?"
+          options:
+            - { id: a, text: "Verse 10 only says one among them.", correct: true, feedback: "Yes. It gives no age or place among the brothers." }
+            - { id: b, text: "It is true, as verse 10 says he was the eldest.", feedback: "Verse 10 does not say that. Read its first words." }
+            - { id: c, text: "It is false, as verse 10 says he was the youngest.", feedback: "Verse 10 gives no age at all, so it says neither." }
+
+recall:
+  - { id: qr-g09.u2.l5.r1, q: "What is the brothers' complaint in verse 8?", a: "That Yusuf and his brother are dearer to their father than they are, although they are many." }
+  - { id: qr-g09.u2.l5.r2, q: "What does the speaker in verse 10 say?", a: "Not to kill Yusuf, but, if they must act, to put him in the depth of the pit, where some caravan will find him. The verse does not name the speaker." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three rows for verses 8, 9 and 10. In each row write who speaks, a short restatement, and one thing the verse does not tell you.

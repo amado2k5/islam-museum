@@ -1,0 +1,216 @@
+id: qr-g11.u5.l20
+unit: qr-g11.u5
+number: 20
+slug: how-it-was-heard
+title: How it was heard
+question: What did hearers say about the verse?
+outcome:
+  id: qr-g11.u5.o4
+  can: read an account of how hearers received a verse as an account, and keep it apart from the cause of revelation
+    and from the meaning
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+- id: reception
+  term: reception
+  plain: how people took in and responded to words
+- id: cause
+  term: cause of revelation
+  plain: an occasion that a report gives for why a verse came down
+sources:
+- q:16:90
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-arabic
+steps:
+- id: open
+  title: The moving story
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Yasir, a made-up student, reads that a hearer was deeply moved by a verse. He writes in his notes: "So
+      this is why the verse was revealed." His study partner asks him to look again.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does a story about someone being moved by words mainly tell you?
+    options:
+    - id: heard
+      text: How those words were received by that hearer, as the story reports it.
+      correct: true
+      feedback: A good start. Now ask what such a story can and cannot show.
+    - id: why
+      text: Why the words were first said.
+      feedback: Words can move a hearer long after, or without being said because of that hearer.
+    - id: all
+      text: Everything that the words mean.
+      feedback: One hearer's response does not contain the whole meaning.
+    unsure: Did the words exist before the response, or because of it?
+    hint: 'Ask what comes first: the words, or the hearer''s reaction.'
+- id: read
+  title: Accounts of hearers
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:16:90
+    teach_heading: Words that address a hearer
+    teach: The verse ends by saying that He urges you so that you may take heed. It addresses hearers directly.
+  - type: gloss
+    term: reception
+  - type: gloss
+    term: cause
+  - type: text
+    text: '**al-Qurtubi** and **Ibn Kathir** relate stories of hearers who were moved by this verse. In one that al-Qurtubi gives from Ikrima, Prophet Muhammad recited it to al-Walid ibn al-Mughira, who asked to hear it again and praised its sweetness. Ikrima belonged to the generation after the Companions, so as given here this is not an eyewitness telling.
+
+
+      These are accounts of how the verse was *received*. They are not offered here as a cause of revelation. This
+      lesson does not judge how strong each story is, and it does not test them.
+
+
+      So there are three different things to keep apart: what the verse says, what a story says about a hearer,
+      and what would count as a cause of revelation. A story of the second kind can help you imagine the verse being
+      heard. It cannot by itself settle what justice or excellence requires.'
+  - type: teachback
+    id: walid
+    prompt: From the account about al-Walid, write what it says happened, and one thing it cannot show.
+    model: It says that al-Walid asked to hear the verse again and praised it, as al-Qurtubi gives it from Ikrima. It cannot show what justice or excellence requires, or why the verse came down.
+    criteria:
+    - It names who gives the account.
+    - It reports only what the account says.
+    - It states one thing the account cannot show.
+  - type: more
+    title: Where the stories are
+    text: Both commentators include such stories in their entries on 16:90. An AI helper read these in Arabic; no
+      scholar has checked them.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: The second commentary
+    text: Ibn Kathir (died 774 AH) wrote a commentary that relates reports with many verses.
+    source: w:tafsir-ibn-kathir-arabic
+  - type: example
+    title: A worked example
+    setup: 'A note says: "Hearers were moved, so their reading of ''justice'' is the right one."'
+    moves:
+    - label: What the accounts show
+      text: That some hearers are related to have been moved.
+    - label: What they do not show
+      text: Which definition of justice is right.
+    - label: Better note
+      text: '"al-Qurtubi and Ibn Kathir relate that hearers were moved by the verse."'
+- id: try
+  title: Three kinds of sentence
+  minutes: 4
+  blocks:
+  - type: text
+    text: A reception account answers the question "What did this hearer do or feel on hearing the words?" A cause
+      of revelation answers "What was happening when the words came?" The wording of a story can make these look
+      alike, so read for which question is being answered.
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Put each made-up note under the right heading. They are about an imaginary saying, not the Qur'an.
+    categories:
+    - id: words
+      label: What the saying says
+    - id: recv
+      label: How someone received it
+    - id: why
+      label: Why it was first said
+    items:
+    - id: i1
+      text: '"Keep your promise."'
+      category: words
+      feedback: These are the words themselves.
+    - id: i2
+      text: '"A baker was so struck by it that she wrote it on her wall."'
+      category: recv
+      feedback: It reports a response.
+    - id: i3
+      text: '"It was first said after a promise to mend a bridge was broken."'
+      category: why
+      feedback: It gives an occasion for the first saying.
+    - id: i4
+      text: '"Years later, a traveller heard it and wept."'
+      category: recv
+      feedback: A later response, not an origin.
+    hint: For each note, ask whether it gives the words, a response, or a starting occasion.
+- id: repair
+  title: Put the note right
+  minutes: 3
+  blocks:
+  - type: text
+    text: An account of a moved hearer can still be worth knowing. It shows that people have related such responses.
+      It does not replace reading the words, and it does not decide between the accounts of justice and excellence.
+  - type: choice
+    id: fix
+    evidence: guided
+    prompt: Which repair of Yasir's note is best?
+    options:
+    - id: recv
+      text: '"Commentators relate that hearers were moved; this is about reception, not why it came down."'
+      correct: true
+      feedback: Yes. It keeps the account and drops the unsupported cause.
+    - id: delete
+      text: '"Stories about hearers should be left out of study."'
+      feedback: They can be reported, as long as they are labelled as accounts.
+    - id: proof
+      text: '"Because hearers were moved, the stories are certainly accurate."'
+      feedback: Being moving does not show that a story is accurate.
+    unsure: What did the commentators' stories say happened, and to whom?
+    hint: Look for the word that turns a response into an origin.
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A made-up account says an old poem made a sailor change course. What can a careful reader say from it?
+    options:
+    - id: acc
+      text: '"The account says the poem affected one sailor."'
+      correct: true
+      feedback: Yes. It is reported as an account, and no more is claimed.
+    - id: wrote
+      text: '"The poem was written for that sailor."'
+      feedback: Nothing says who it was written for.
+    - id: mean
+      text: '"The poem is mainly about sailing."'
+      feedback: A sailor's response does not show the subject of a poem.
+    unsure: Which sentence says only what the account says?
+    hint: One sentence reports a response. The others add something.
+    reason:
+      prompt: Why?
+      options:
+      - id: only
+        text: It reports the response and adds no origin or meaning.
+        correct: true
+        feedback: Right.
+      - id: 'true'
+        text: It proves the account happened.
+        feedback: The sentence says "the account says". It proves nothing.
+    retry:
+      prompt: A made-up account says a crowd fell silent on hearing a proverb. What is fair to write?
+      options:
+      - id: silent
+        text: '"The account says the crowd fell silent."'
+        correct: true
+        feedback: Yes.
+      - id: agree
+        text: '"Everyone in the crowd agreed with the proverb."'
+        feedback: Silence does not show agreement, and no one says it did.
+      - id: born
+        text: '"The proverb began on that day."'
+        feedback: The account speaks of hearing it, not of its beginning.
+recall:
+- id: qr-g11.u5.l20.r1
+  q: What do al-Qurtubi and Ibn Kathir relate about hearers of 16:90?
+  a: Stories of hearers moved by the verse.
+- id: qr-g11.u5.l20.r2
+  q: Why is such a story not a cause of revelation?
+  a: It tells how the verse was received, not why it came down.
+paper:
+  title: Without a screen
+  text: 'Make three cards: "the words", "a hearer''s response", "why it came down". Under each, write what you know
+    about 16:90. If a card stays empty, write "not given here".'

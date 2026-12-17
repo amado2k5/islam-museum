@@ -1,0 +1,132 @@
+id: qr-g11.u4.l14
+unit: qr-g11.u4
+number: 14
+slug: widening-the-verse
+title: "Friend, enemy and family"
+question: "How do commentators widen it?"
+outcome:
+  id: qr-g11.u4.o2
+  can: "compare how al-Tabari, Ibn Kathir and al-Zamakhshari carry 5:8 to other people, keeping each view under its name"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: widen, term: widen, plain: "to show that a teaching reaches more cases" }
+  - { id: allthemore, term: all-the-more argument, plain: "if a duty holds even in the harder case, there is all the more reason it holds in the easier one" }
+sources: ["q:5:8", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-arabic", "w:tafsir-al-kashshaf", "w:tafsir-al-razi"]
+
+steps:
+  - id: open
+    title: Only about enemies?
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Two readers in a fictional study circle disagree. Omar says, "The verse is about hatred, so it has nothing to say about how we treat friends." Mariam says, "A call to deal justly may reach further than that."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who might a commentator say the call to justice reaches?
+        options:
+          - { id: wide, text: "People one likes and people one does not.", correct: true, feedback: "Check this against what the commentators say." }
+          - { id: enemies, text: "Enemies only, because hatred is the thing named.", feedback: "The named danger is hatred. Ask whether that limits the request to deal justly." }
+          - { id: friends, text: "Friends only, because justice is owed to those who have earned it.", feedback: "Look back at what the verse says about hatred." }
+        unsure: "If you must be fair even where it is hardest, what about where it is easier?"
+        hint: "Think about the difference between the danger named and the duty given."
+
+  - id: read
+    title: The verse and three commentators
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse asks believers to be stedfast witnesses for Allah in fairness, not to let hatred of any people lead them into injustice, to deal justly as nearer to their duty, and to observe their duty to Allah, who knows what they do.
+      - type: text
+        text: |
+          al-Tabari and Ibn Kathir say: be fair to friend and enemy alike. Ibn Kathir adds a report about a father who gave a gift to one son. Asked whether he had given his other children the same, he said no. Prophet Muhammad told him to be just among his children, and the father took the gift back.
+      - type: text
+        text: |
+          al-Zamakhshari, a scholar of the Mutazili school, argues like this: if justice is owed even to hostile unbelievers, it is owed all the more to believers. al-Razi prefers to read the verse generally, not tying it to one event.
+      - type: gloss
+        term: widen
+      - type: gloss
+        term: allthemore
+      - type: more
+        title: al-Tabari
+        source: "w:tafsir-al-tabari"
+        text: |
+          On Qur'an 5:8, al-Tabari explains that believers are to be fair to friend and enemy. The course says this in its own words.
+      - type: more
+        title: Ibn Kathir
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir also explains fairness to friend and enemy, and brings in the report of the gift, which he says is in the two Sahih collections of hadith. It concerns a gift; the course draws no general rule about parenting from it.
+      - type: more
+        title: al-Zamakhshari
+        source: "w:tafsir-al-kashshaf"
+        text: |
+          In al-Kashshaf, al-Zamakhshari draws the all-the-more conclusion reported above.
+      - type: more
+        title: al-Razi
+        source: "w:tafsir-al-razi"
+        text: |
+          al-Razi prefers the general reading over linking the verse to one event. No scholar has checked the course's reading of these four works.
+      - type: text
+        text: |
+          These are explanations by named writers, not extra words of the Qur'an. They differ in style: one adds a report, one builds an argument, and one states a preference about how widely to read. None of this tells you how to check your own bias. That remains a question for you, and for the next step in this unit.
+      - type: example
+        title: A worked example
+        setup: "An all-the-more argument in a fictional setting: a club member says, \"We return lost items even to a rival club.\""
+        moves:
+          - { label: Harder case, text: "Returning a lost item to a rival." }
+          - { label: Easier case, text: "Returning one to a member of your own club." }
+          - { label: Conclusion, text: "If it is owed in the first, there is even less room to doubt it in the second. Nobody is owed less." }
+
+  - id: try
+    title: Who said it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Put each point under the commentator it was reported from.
+        categories:
+          - { id: kathir, label: Ibn Kathir }
+          - { id: zam, label: al-Zamakhshari }
+          - { id: razi, label: al-Razi }
+        items:
+          - { id: a, text: "Brings in a report about a father's gift to one child.", category: kathir, feedback: "This report is mentioned with Ibn Kathir." }
+          - { id: b, text: "Argues that what is owed to hostile unbelievers is owed all the more to believers.", category: zam, feedback: "This is al-Zamakhshari's argument." }
+          - { id: c, text: "Prefers a general reading to one tied to a single event.", category: razi, feedback: "This is al-Razi's preference." }
+        hint: "Recall what each name was paired with: a report, an argument, a preference."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional coach says, "I am careful to be fair to the visiting team, so a bit of unfairness among my own players hardly matters." Which answer uses an all-the-more argument correctly?
+        options:
+          - { id: more, text: "If fairness is owed to the visitors, it is owed all the more among your own players.", correct: true, feedback: "Yes. It makes the duty surer among your own, and takes nothing from the visitors." }
+          - { id: less, text: "Since your players are your own, they can be expected to accept less fairness.", feedback: "That turns the argument round. Closeness does not reduce what is owed." }
+          - { id: none, text: "The verse speaks of hatred, so it cannot bear on fairness to your own side.", feedback: "The commentators you read carry the call beyond those one hates." }
+        unsure: "Which is harder: being fair to those you oppose, or to your own?"
+        hint: "Find the harder case first, then ask what follows for the other."
+        retry:
+          prompt: "A new example. A fictional family game has house rules, and a parent says they are kept strictly with guests only. Which answer widens fairness correctly?"
+          options:
+            - { id: kids, text: "Fairness is not for guests alone; the children are to be treated evenly too.", correct: true, feedback: "Yes. The report Ibn Kathir brings in also speaks of fairness among children, in the matter of a gift." }
+            - { id: guests, text: "Guests come first, and the children can have whatever is left.", feedback: "This narrows fairness to guests." }
+            - { id: same, text: "Every child must be given identical things on every occasion, whatever their needs.", feedback: "The report in the lesson concerns a gift. It gives no such rule." }
+
+recall:
+  - { id: qr-g11.u4.l14.r1, q: "What do al-Tabari and Ibn Kathir say about friend and enemy?", a: "To be fair to both." }
+  - { id: qr-g11.u4.l14.r2, q: "State al-Zamakhshari's all-the-more argument.", a: "If justice is owed even to hostile unbelievers, it is owed all the more to believers." }
+paper:
+  title: Without a screen
+  text: |
+    Make a chart with four names: al-Tabari, Ibn Kathir, al-Zamakhshari and al-Razi. Write one line under each, only what this lesson reported. Then write one all-the-more argument of your own about a fictional club.

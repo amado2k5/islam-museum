@@ -1,0 +1,145 @@
+id: qr-g11.u7.l27
+unit: qr-g11.u7
+number: 27
+slug: a-charge-to-judge
+title: A charge to judge aright
+question: What is a charge to judge aright?
+outcome:
+  id: qr-g11.u7.o27
+  can: restate Qur'an 38:26 and report two commentators' readings of it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g11/review-log.json" }
+terms:
+  - { id: charge, term: charge, plain: "a task or duty given to someone" }
+  - { id: viceroy, term: viceroy, plain: "Pickthall's word for one who is put in a place with a task" }
+  - { id: desire, term: desire, plain: "what a person wants, which may pull against what is right" }
+sources: ["q:38:26", "w:tafsir-al-razi", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: A new task
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up town of Alder Vale, Mina is chosen to decide small disputes at a garden club. A friend says, "Good, now you can do what you like." Mina says, "I think a task like this asks more than that."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what might a charge to judge ask of a judge?
+        options:
+          - id: fair
+            text: To decide by what is right, and not by what the judge happens to want.
+            correct: true
+            feedback: "Yes. Hold this idea and test it against the verse you are about to read."
+          - id: free
+            text: To decide in whatever way feels best at the moment.
+            feedback: "A feeling can change from one hour to the next. Read the verse and see what it says about desire."
+          - id: quick
+            text: To finish every case as quickly as possible.
+            feedback: "Speed is not the same as rightness. See what the verse asks for."
+        unsure: "What could go wrong if a judge simply did what they liked?"
+        hint: "Think about what pulls a decision away from fairness."
+
+  - id: read
+    title: The verse
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:38:26"
+        teach: |
+          The verse addresses David and says he has been set as a viceroy in the earth. So he is to judge between people with truth, and not follow desire, which would mislead him from the way of Allah. It then warns that those who wander from Allah's way have a severe doom, because they forgot the Day of Reckoning.
+        applies: |
+          The lesson uses the verse to ask what a charge to judge includes. It gives no steps for judging and no rule for any present-day office.
+      - type: gloss
+        term: charge
+      - type: gloss
+        term: viceroy
+      - type: gloss
+        term: desire
+      - type: text
+        text: |
+          Two commentators add a reading. *Ibn Kathir* takes the verse as a charge to all who rule. *al-Razi* says that being set as a successor means following earlier prophets or holding authority. It does not mean replacing God.
+
+          Both readings sit beside the verse, which keeps its own words: judge with truth, and do not follow desire.
+      - type: more
+        title: "Where Ibn Kathir says this"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Ibn Kathir, Tafsir al-Quran al-Azim, on 38:26."
+      - type: more
+        title: "Where al-Razi says this"
+        source: "w:tafsir-al-razi"
+        text: "al-Razi, al-Tafsir al-Kabir, on 38:26."
+
+  - id: try
+    title: Sort the voices
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The verse makes David a replacement for God.\""
+        moves:
+          - { label: Verse, text: "It says he was set as a viceroy in the earth and told to judge with truth." }
+          - { label: Commentator, text: "al-Razi says this does not mean replacing God." }
+          - { label: Better sentence, text: "David was given a charge to judge with truth." }
+      - type: sort
+        id: voices
+        evidence: guided
+        prompt: Who says each statement?
+        categories:
+          - { id: verse, label: "The verse" }
+          - { id: ibn, label: "Ibn Kathir" }
+          - { id: razi, label: "al-Razi" }
+        items:
+          - { id: v1, text: "Do not follow desire, for it would mislead you.", category: verse, feedback: "These are the verse's own instructions, restated." }
+          - { id: v2, text: "This charge is for all who rule.", category: ibn, feedback: "That widening is Ibn Kathir's reading." }
+          - { id: v3, text: "Being set as successor does not mean replacing God.", category: razi, feedback: "al-Razi says this." }
+          - { id: v4, text: "Judge between people with truth.", category: verse, feedback: "The verse gives this task." }
+        hint: "Ask which sentences you could point to in the verse itself."
+
+  - id: repair
+    title: Who else is addressed?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The verse's words are spoken to David. That it speaks to all who rule is Ibn Kathir's reading. It is fair to report it, with his name. It is not fair to say the verse itself names every ruler.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up poster for a debate club says, "Qur'an 38:26 tells the judges of this club what to do." Which repair is best?
+        options:
+          - id: name
+            text: Say the verse addresses David, and that Ibn Kathir reads the charge as reaching all who rule.
+            correct: true
+            feedback: "Yes. The verse keeps its address, and the wider reading keeps its owner."
+          - id: club
+            text: Keep it, because the word viceroy means anyone who holds any job.
+            feedback: "Neither the verse nor the commentators given here say that."
+          - id: none
+            text: Say the verse has nothing to teach anyone but David.
+            feedback: "Ibn Kathir reads it more widely, so this goes too far the other way."
+        unsure: "To whom do the words of the verse speak?"
+        hint: "Keep the address of the verse and any wider reading apart."
+        retry:
+          prompt: "Another one. A made-up note says, \"The verse tells David to judge with truth, so desire does not matter.\" What is missing?"
+          options:
+            - { id: warn, text: "The verse also tells him not to follow desire, and gives a warning about straying.", correct: true, feedback: "Yes. A restatement keeps the whole verse." }
+            - { id: quick, text: "The verse also tells him to decide every case at once.", feedback: "No such instruction is there." }
+            - { id: ask, text: "The verse also tells him to ask two helpers first.", feedback: "The verse names no helpers and no steps." }
+
+recall:
+  - { id: qr-g11.u7.l27.r1, q: "What is David told to do and not to do in 38:26?", a: "To judge between people with truth, and not to follow desire." }
+  - { id: qr-g11.u7.l27.r2, q: "What does al-Razi say being set as a successor does not mean?", a: "It does not mean replacing God." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write 38:26 in your own words in three sentences. Below it, write Ibn Kathir's reading and al-Razi's reading, each starting with the name.
