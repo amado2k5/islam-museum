@@ -1,0 +1,171 @@
+id: qr-g02.u6.l24
+unit: qr-g02.u6
+number: 24
+slug: repeated-word
+title: The word again
+question: Which word comes again?
+outcome:
+  id: qr-g02.u6.o4
+  can: point to the repeated word for people
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:114:1-3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A word comes three times. What do you notice?
+    options:
+    - id: a
+      text: It repeats
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: It is a new word each time
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What did you hear before?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-three-cups
+  - type: story
+    text: 'Listen to the first three verses.
+
+
+      One word comes again and again.
+
+
+      It is al-nas, meaning people.
+
+
+      Lift a finger each time you hear it.
+
+
+      Repeating helps memory.
+
+
+      Omar lifts a finger each time.
+
+
+      One, two, three fingers.
+
+
+      His dad recites slowly.
+
+
+      Omar smiles.
+
+
+      He found the word.
+
+
+      Listen right to the end of each verse.
+
+
+      You will hear it there.
+
+
+      A grown-up can recite it again.
+
+
+      Then count the times you heard it.'
+  - type: verse
+    ref: q:114:3
+    numbered: true
+    teach: Listen for the last word, al-nas.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar counts.
+    moves:
+    - label: Listen
+      text: To each verse.
+    - label: Lift
+      text: One finger each time.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:1-3
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the verses in order.
+    items:
+    - id: i1
+      text: First verse
+    - id: i2
+      text: Second verse
+    - id: i3
+      text: Third verse
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: First, second, third.
+    hint: Which did you hear first?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word comes again?
+    options:
+    - id: a
+      text: People
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Daybreak
+      feedback: Look again.
+    - id: c
+      text: Night
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Listen to each verse end.
+    retry:
+      prompt: A word comes three times. What can you do?
+      options:
+      - id: a
+        text: Lift a finger each time
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Guess without listening
+        feedback: Look again.
+      - id: c
+        text: Say it over the reader
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Lift a finger for each al-nas.
+  - type: figure
+    asset: qr-g02-three-cups
+recall:
+- id: qr-g02.u6.l24.r1
+  q: Which word repeats?
+  a: al-nas, people.
+- id: qr-g02.u6.l24.r2
+  q: How many times in verses 1 to 3?
+  a: Three.
+paper:
+  title: Three fingers
+  text: Draw three cups.
+adult_note: Count gently together.

@@ -1,0 +1,169 @@
+id: qr-g02.u1.l2
+unit: qr-g02.u1
+number: 2
+slug: right-to-left
+title: Right to left
+question: Which way do we move our finger?
+outcome:
+  id: qr-g02.u1.o2
+  can: follow Arabic from right to left
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where does Arabic start on a line?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: It differs from English.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: story
+    text: 'English starts on the left.
+
+
+      Arabic starts on the right.
+
+
+      Our finger goes right to left.
+
+
+      The words are numbered one to four.
+
+
+      Start at the word numbered one.
+
+
+      It is on the right side.
+
+
+      Move along to number four.
+
+
+      Lina puts her finger on one.
+
+
+      Her mother recites slowly.
+
+
+      Lina moves her finger with her.
+
+
+      This is new if you know English.
+
+
+      Go slowly and take your time.
+
+
+      When a line ends, look below it.
+
+
+      Start again on the right side.'
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: Follow the numbered words from one to four.
+  - type: example
+    title: Watch how
+    setup: Watch Lina's finger.
+    moves:
+    - label: Start
+      text: On the right.
+    - label: Move
+      text: Toward the left.
+    - label: End
+      text: At the last word.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the finger path in order.
+    items:
+    - id: i1
+      text: Start on the right
+    - id: i2
+      text: Move to the middle
+    - id: i3
+      text: End on the left
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Right, middle, left.
+    hint: Where did Lina put her finger?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A finger is at the right end. What next?
+    options:
+    - id: a
+      text: Move left
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Move right
+      feedback: Look again.
+    - id: c
+      text: Go down a line
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Has the line ended yet?
+    retry:
+      prompt: A new line is ready. Where do you begin?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On the left
+        feedback: Look again.
+      - id: c
+        text: In the middle
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Follow a line with your finger, right to left.
+  - type: figure
+    asset: qr-g02-arrow-right-left
+recall:
+- id: qr-g02.u1.l2.r1
+  q: Which way does Arabic go?
+  a: Right to left.
+- id: qr-g02.u1.l2.r2
+  q: Where do we start?
+  a: On the right.
+paper:
+  title: Arrow line
+  text: Draw an arrow that points left.
+adult_note: Put your child's finger under each word as you recite.

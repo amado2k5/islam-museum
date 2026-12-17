@@ -1,0 +1,168 @@
+id: qr-g02.u5.l20
+unit: qr-g02.u5
+number: 20
+slug: falaq-message
+title: Falaq's message
+question: Can you tell its message?
+outcome:
+  id: qr-g02.u5.o4
+  can: 'say: ask Allah to keep us safe'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:113:1-5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which is the message of al-Falaq?
+    options:
+    - id: a
+      text: Ask Allah to keep us safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ask Allah for a sunny day
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Listen to the word refuge.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-dawn
+  - type: story
+    text: 'Al-Falaq has five short verses.
+
+
+      It begins with daybreak.
+
+
+      It asks Allah to keep us safe.
+
+
+      It names darkness, hidden harm and envy.
+
+
+      The message is calm: ask for safety.
+
+
+      Sami listens to all five verses.
+
+
+      His dad recites them slowly.
+
+
+      Sami says the message in a short line.
+
+
+      "Ask Allah to keep us safe."
+
+
+      Dad smiles.
+
+
+      We can say it morning and night.
+
+
+      A short line is enough to tell it.
+
+
+      We can tell it with a calm voice.'
+  - type: verse
+    ref: q:113:1
+    numbered: true
+    teach: Start again at daybreak.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami tells it.
+    moves:
+    - label: Listen
+      text: To five verses.
+    - label: Say
+      text: Ask Allah to keep us safe.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:113:1-5
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the surah parts in order.
+    items:
+    - id: i1
+      text: Daybreak
+    - id: i2
+      text: Darkness coming
+    - id: i3
+      text: Envy
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Daybreak, darkness, envy.
+    hint: Which one opens the surah?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is the message?
+    options:
+    - id: a
+      text: Ask Allah to keep us safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Stay up all night
+      feedback: Look again.
+    - id: c
+      text: Wake up very early
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about seeking refuge.
+    retry:
+      prompt: A friend asks what al-Falaq says. What do you say?
+      options:
+      - id: a
+        text: It asks Allah to keep us safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It is a story about food
+        feedback: Look again.
+      - id: c
+        text: It only tells about morning
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say the message in your own words.
+  - type: figure
+    asset: is-g02-dawn
+recall:
+- id: qr-g02.u5.l20.r1
+  q: How many verses?
+  a: Five.
+- id: qr-g02.u5.l20.r2
+  q: What is its message?
+  a: Ask Allah to keep us safe.
+paper:
+  title: Safe lamp
+  text: Draw a lamp and morning sky.
+adult_note: Recite it slowly. Ask your child for the message.

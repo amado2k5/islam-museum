@@ -1,0 +1,185 @@
+id: qr-g02.u3.l12
+unit: qr-g02.u3
+number: 12
+slug: round-loops
+title: Round loops
+question: Which letters have round loops?
+outcome:
+  id: qr-g02.u3.o4
+  can: sort sad and dad
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Sad and dad look alike. What is different?
+    options:
+    - id: a
+      text: One has a dot
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The ink colour
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look closely at both loops.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-letter-sad
+  - type: story
+    text: 'Sad and dad have a round loop.
+
+
+      Sad has no dot.
+
+
+      Dad has one dot above.
+
+
+      They both sit on the line.
+
+
+      A loop is like a small ring.
+
+
+      Omar draws a loop in sand.
+
+
+      He says sad.
+
+
+      He adds a dot and says dad.
+
+
+      His mother nods.
+
+
+      Two loops, one dot.
+
+
+      Look at the loop first.
+
+
+      Then look above it for a dot.
+
+
+      Say the name of each letter.
+
+
+      Try each one in the air.
+
+
+      Go slowly and enjoy it.'
+  - type: words
+    title: Words to see
+    entries:
+    - sad
+    - dad
+  - type: example
+    title: Watch how
+    setup: Watch how to tell them apart.
+    moves:
+    - label: Loop
+      text: Find the ring.
+    - label: Dot
+      text: Only dad has one.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:6
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the loops.
+    categories:
+    - id: none
+      label: No dot
+    - id: dot
+      label: One dot
+    items:
+    - id: i1
+      text: sad
+      category: none
+      feedback: Yes.
+    - id: i2
+      text: dad
+      category: dot
+      feedback: Yes.
+    - id: i3
+      text: sad again
+      category: none
+      feedback: Yes.
+    hint: Look above each loop.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which loop has a dot?
+    options:
+    - id: a
+      text: dad
+      picture: qr-g02-letter-dad
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: sad
+      picture: qr-g02-letter-sad
+      feedback: Look again.
+    - id: c
+      text: dal
+      picture: qr-g02-letter-dal
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the two loops.
+    retry:
+      prompt: Which loop has no dot?
+      options:
+      - id: a
+        text: sad
+        picture: qr-g02-letter-sad
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dad
+        picture: qr-g02-letter-dad
+        feedback: Look again.
+      - id: c
+        text: kha
+        picture: qr-g02-letter-kha
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to sad and dad.
+recall:
+- id: qr-g02.u3.l12.r1
+  q: Which loop has a dot?
+  a: dad.
+- id: qr-g02.u3.l12.r2
+  q: What shape do they share?
+  a: A round loop.
+paper:
+  title: Loops
+  text: Draw two loops, one with a dot.
+adult_note: A reciter or teacher can say each sound.

@@ -1,0 +1,188 @@
+id: qr-g02.u2.l6
+unit: qr-g02.u2
+number: 6
+slug: hook-letters
+title: Little hooks
+question: Which letters look like hooks?
+outcome:
+  id: qr-g02.u2.o2
+  can: sort jim, ha, kha
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Three hook letters look alike. What changes?
+    options:
+    - id: a
+      text: Where the dot is
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The ink colour
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look closely at each hook.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-letter-jim
+  - type: story
+    text: 'Jim, ha and kha share a hook shape.
+
+
+      Jim has a dot inside the hook.
+
+
+      Ha has no dot.
+
+
+      Kha has a dot on top.
+
+
+      The shape is the same.
+
+
+      The dot tells them apart.
+
+
+      Look at one, then another.
+
+
+      Omar traces the hook.
+
+
+      He puts a dot under jim.
+
+
+      Look at the hook shape first.
+
+
+      Then look inside and above it.
+
+
+      Say the name of each letter.
+
+
+      A grown-up can say each sound.
+
+
+      Take your time with every hook.'
+  - type: words
+    title: Words to see
+    entries:
+    - jim
+    - ha
+    - kha
+  - type: example
+    title: Watch how
+    setup: Watch how to find them.
+    moves:
+    - label: Shape
+      text: A hook.
+    - label: Dot
+      text: In, none, or top.
+    - label: Name
+      text: Say it.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:6
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the hooks.
+    categories:
+    - id: dot
+      label: Has a dot
+    - id: none
+      label: No dot
+    items:
+    - id: i1
+      text: jim
+      category: dot
+      feedback: Yes.
+      picture: qr-g02-letter-jim
+    - id: i2
+      text: ha
+      category: none
+      feedback: Yes.
+      picture: qr-g02-letter-ha
+    - id: i3
+      text: kha
+      category: dot
+      feedback: Yes.
+      picture: qr-g02-letter-kha
+    hint: Look inside and above.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which hook letter has no dot?
+    options:
+    - id: a
+      text: ha
+      picture: qr-g02-letter-ha
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: jim
+      picture: qr-g02-letter-jim
+      feedback: Look again.
+    - id: c
+      text: kha
+      picture: qr-g02-letter-kha
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Check inside and above each.
+    retry:
+      prompt: Which hook letter has a dot on top?
+      options:
+      - id: a
+        text: kha
+        picture: qr-g02-letter-kha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: jim
+        picture: qr-g02-letter-jim
+        feedback: Look again.
+      - id: c
+        text: ha
+        picture: qr-g02-letter-ha
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to jim, ha and kha.
+recall:
+- id: qr-g02.u2.l6.r1
+  q: Which hook letter has no dot?
+  a: ha.
+- id: qr-g02.u2.l6.r2
+  q: Where is jim's dot?
+  a: Inside the hook.
+paper:
+  title: Three hooks
+  text: Draw three hooks and place dots.
+adult_note: Trace each shape with your child.

@@ -1,0 +1,93 @@
+id: qr-g02.exhibition
+title: Follow and tell
+minutes: 20
+intro: Choose one surah. Follow it with a grown-up who recites. Tell its message in a short phrase.
+steps:
+- title: Choose
+  text: Pick al-Fatihah, al-Falaq or al-Nas.
+- title: Follow
+  text: Put your finger on the line.
+- title: Tell
+  text: Say its message.
+- title: Draw
+  text: Draw a picture of the message.
+cards:
+  sources:
+  - id: s-f
+    label: Al-Fatihah
+    ref: q:1:2
+    prompt: Whom does it praise?
+  - id: s-fa
+    label: Daybreak
+    ref: q:113:1
+    prompt: Whom do we ask?
+  - id: s-na
+    label: People
+    ref: q:114:1
+    prompt: Which word repeats?
+  - id: s-path
+    label: The path
+    ref: q:1:6
+    prompt: What do we ask for?
+  places:
+  - id: p-home
+    label: At home
+    prompt: Who can recite with you?
+    caution: Ask a grown-up.
+  - id: p-mosque
+    label: A mosque
+    prompt: Who listens there?
+    caution: Go with a grown-up.
+  - id: p-window
+    label: A window
+    prompt: Can you watch daybreak?
+    caution: Stay safe inside.
+  cases:
+  - id: c-loud
+    label: A noisy toy
+    prompt: Recitation starts. What helps?
+  - id: c-idea
+    label: A quiet idea
+    prompt: What can you do?
+  - id: c-night
+    label: Bedtime
+    prompt: What can you ask?
+  - id: c-envy
+    label: A friend's kite
+    prompt: What can you say?
+example:
+  theme: Ask for safety
+  source: Daybreak
+  place: A window
+  case: Bedtime
+  link: At bedtime, we ask Allah to keep us safe.
+models:
+- level: clear
+  label: Al-Falaq asks to keep us safe.
+  comment: This gives the message.
+- level: strong
+  label: I followed al-Falaq. It asks Allah to keep us safe at daybreak.
+  comment: This shows following and meaning.
+rubric:
+- criterion: Following
+  look: Finger on the line.
+  clear: Follows part of a line.
+  strong: Follows right to left.
+- criterion: Listening
+  look: Quiet and calm.
+  clear: Listens a little.
+  strong: Listens to the end.
+- criterion: Message
+  look: Says it.
+  clear: A few words.
+  strong: A short clear sentence.
+- criterion: Care
+  look: Kind and safe.
+  clear: Knows to ask a grown-up.
+  strong: Names who.
+paper: Draw a picture of your surah message. Say it aloud.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,273 @@
+id: qr-g02.u2
+number: 2
+slug: unit-2
+title: Letter families
+question: Which letters look like a family?
+intro: Some letters share a shape. Dots tell them apart.
+lessons:
+- qr-g02.u2.l5
+- qr-g02.u2.l6
+- qr-g02.u2.l7
+- qr-g02.u2.l8
+likely_error: Thinking every letter has its own shape.
+repair: Some share a shape; dots tell them apart.
+summary_points:
+- Ba, ta, tha look like boats.
+- Jim, ha, kha look like hooks.
+- Dots tell letters apart.
+- Look for the dot.
+key_visual: qr-g02-letter-ba
+handout:
+  title: Letter dough
+  task: Make letters with dough or string.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u2.inv
+  title: Letter sort
+  minutes: 10
+  brief: Sort letter cards by shape.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina has boat and hook cards.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the boats by dots.
+      items:
+      - id: i1
+        text: ba
+        picture: qr-g02-letter-ba
+      - id: i2
+        text: ta
+        picture: qr-g02-letter-ta
+      - id: i3
+        text: tha
+        picture: qr-g02-letter-tha
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: One, two, three dots.
+      hint: Count the dots on each.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar finds the hooks.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: Which has no dot?
+      options:
+      - id: a
+        text: ha
+        picture: qr-g02-letter-ha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: jim
+        picture: qr-g02-letter-jim
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Check inside and above.
+  product: Sorted cards.
+  self_check:
+  - I found boats.
+  - I found hooks.
+  - I counted dots.
+  paper: Draw two families.
+checks:
+  a:
+    id: qr-g02.u2.ca
+    title: Check A
+    items:
+    - id: qr-g02.u2.ca.1
+      goal: qr-g02.u2.o1
+      kind: recall
+      rationale: Checks sort ba, ta, tha by their dots.
+      type: choice
+      prompt: Which has one dot under?
+      options:
+      - id: a
+        text: ba
+        picture: qr-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ta
+        picture: qr-g02-letter-ta
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Check below each boat.
+    - id: qr-g02.u2.ca.2
+      goal: qr-g02.u2.o2
+      kind: meaning
+      rationale: Checks sort jim, ha, kha.
+      type: choice
+      prompt: What tells boat letters apart?
+      options:
+      - id: a
+        text: Their dots
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Their ink colour
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look closely at them.
+    - id: qr-g02.u2.ca.3
+      goal: qr-g02.u2.o3
+      kind: source
+      rationale: Checks count dots on one shape.
+      show: q:1:1
+      type: choice
+      prompt: This line begins with which letter?
+      options:
+      - id: a
+        text: ba
+        picture: qr-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ha
+        picture: qr-g02-letter-ha
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look at the right end.
+    - id: qr-g02.u2.ca.4
+      goal: qr-g02.u2.o4
+      kind: apply
+      rationale: Checks find ba in a word from al-Fatihah.
+      type: choice
+      prompt: A boat has three dots above. Which?
+      options:
+      - id: a
+        text: tha
+        picture: qr-g02-letter-tha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ba
+        picture: qr-g02-letter-ba
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Count over each boat.
+    - id: qr-g02.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new hook has a dot on top. Which?
+      options:
+      - id: a
+        text: kha
+        picture: qr-g02-letter-kha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ha
+        picture: qr-g02-letter-ha
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look above each hook.
+  b:
+    id: qr-g02.u2.cb
+    title: Check B
+    items:
+    - id: qr-g02.u2.cb.1
+      goal: qr-g02.u2.o1
+      kind: recall
+      rationale: Checks sort ba, ta, tha by their dots.
+      type: choice
+      prompt: Which hook has no dot?
+      options:
+      - id: a
+        text: ha
+        picture: qr-g02-letter-ha
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: kha
+        picture: qr-g02-letter-kha
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Check above each hook.
+    - id: qr-g02.u2.cb.2
+      goal: qr-g02.u2.o2
+      kind: meaning
+      rationale: Checks sort jim, ha, kha.
+      type: choice
+      prompt: Jim has its dot where?
+      options:
+      - id: a
+        text: Inside
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On top of the hook
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the jim card.
+    - id: qr-g02.u2.cb.3
+      goal: qr-g02.u2.o3
+      kind: source
+      rationale: Checks count dots on one shape.
+      show: q:1:1
+      type: choice
+      prompt: Which slide letter is in this line?
+      options:
+      - id: a
+        text: ra
+        picture: qr-g02-letter-ra
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: zay
+        picture: qr-g02-letter-zay
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look for a dot above.
+    - id: qr-g02.u2.cb.4
+      goal: qr-g02.u2.o4
+      kind: apply
+      rationale: Checks find ba in a word from al-Fatihah.
+      type: choice
+      prompt: Find the letter with two dots above.
+      options:
+      - id: a
+        text: ta
+        picture: qr-g02-letter-ta
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ba
+        picture: qr-g02-letter-ba
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Check above each one.
+    - id: qr-g02.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Two shapes look the same. What helps?
+      options:
+      - id: a
+        text: Count the dots
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Guess from the shape
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Shape alone is not enough.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

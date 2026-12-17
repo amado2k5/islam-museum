@@ -1,0 +1,254 @@
+id: qr-g02.u6
+number: 6
+slug: unit-6
+title: 'Al-Nas: people'
+question: Who do we turn to in al-Nas?
+intro: Al-Nas turns to the Lord, King and God of people.
+lessons:
+- qr-g02.u6.l21
+- qr-g02.u6.l22
+- qr-g02.u6.l23
+- qr-g02.u6.l24
+likely_error: Thinking al-Nas and al-Falaq say the same.
+repair: They ask about different harms.
+summary_points:
+- Allah is Lord of people.
+- Allah is King of people.
+- Muslims worship Allah only.
+- 'One word repeats: people.'
+key_visual: qr-g02-three-cups
+handout:
+  title: Count and say
+  task: Lift a finger for each repeated word.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u6.inv
+  title: Count along
+  minutes: 10
+  brief: Listen and count with a grown-up.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami lifts a finger for al-nas.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the three names in order.
+      items:
+      - id: i1
+        text: Lord
+      - id: i2
+        text: King
+      - id: i3
+        text: God
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Lord, King, God.
+      hint: Think of verse one.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina counts the repeats.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: How many times in three verses?
+      options:
+      - id: a
+        text: Three
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Six
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: One for each verse.
+  product: Three fingers.
+  self_check:
+  - I counted the word.
+  - I said Lord.
+  - I said King.
+  paper: Draw three marks.
+checks:
+  a:
+    id: qr-g02.u6.ca
+    title: Check A
+    items:
+    - id: qr-g02.u6.ca.1
+      goal: qr-g02.u6.o1
+      kind: recall
+      rationale: Checks say Allah is Lord of all people.
+      type: choice
+      prompt: What does al-Nas mean?
+      options:
+      - id: a
+        text: People
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Morning
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a busy market.
+    - id: qr-g02.u6.ca.2
+      goal: qr-g02.u6.o2
+      kind: meaning
+      rationale: Checks say Allah is King.
+      type: choice
+      prompt: Who is the King of people?
+      options:
+      - id: a
+        text: Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A grown-up
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of verse two.
+    - id: qr-g02.u6.ca.3
+      goal: qr-g02.u6.o3
+      kind: source
+      rationale: Checks say Muslims worship Allah only.
+      show: q:114:1
+      type: choice
+      prompt: This line asks refuge in whom?
+      options:
+      - id: a
+        text: Lord of people
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Lord of daybreak
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen for the last word.
+    - id: qr-g02.u6.ca.4
+      goal: qr-g02.u6.o4
+      kind: apply
+      rationale: Checks point to the repeated word for people.
+      type: choice
+      prompt: A child asks about the sun. Do Muslims worship it?
+      options:
+      - id: a
+        text: No, only Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: 'Yes'
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who made the sun?
+    - id: qr-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Is everyone cared for by Allah?
+      options:
+      - id: a
+        text: Yes, all people
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only grown-ups
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the word people.
+  b:
+    id: qr-g02.u6.cb
+    title: Check B
+    items:
+    - id: qr-g02.u6.cb.1
+      goal: qr-g02.u6.o1
+      kind: recall
+      rationale: Checks say Allah is Lord of all people.
+      type: choice
+      prompt: Which word comes again?
+      options:
+      - id: a
+        text: People
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Daybreak
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to each verse end.
+    - id: qr-g02.u6.cb.2
+      goal: qr-g02.u6.o2
+      kind: meaning
+      rationale: Checks say Allah is King.
+      type: choice
+      prompt: Whom do Muslims worship?
+      options:
+      - id: a
+        text: Allah alone
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The moon
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who made the moon?
+    - id: qr-g02.u6.cb.3
+      goal: qr-g02.u6.o3
+      kind: source
+      rationale: Checks say Muslims worship Allah only.
+      show: q:114:2
+      type: choice
+      prompt: This line names Him as what?
+      options:
+      - id: a
+        text: King of people
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Friend of people
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen for the first word.
+    - id: qr-g02.u6.cb.4
+      goal: qr-g02.u6.o4
+      kind: apply
+      rationale: Checks point to the repeated word for people.
+      type: choice
+      prompt: You see many people. What can you think?
+      options:
+      - id: a
+        text: Allah cares for all
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only my family matters
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who made all those people?
+    - id: qr-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend says people are not all worthy. What do you say?
+      options:
+      - id: a
+        text: All people matter
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only friends matter
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Allah as Lord.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

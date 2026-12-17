@@ -1,0 +1,173 @@
+id: qr-g02.u8.l29
+unit: qr-g02.u8
+number: 29
+slug: follow-fatihah
+title: Follow al-Fatihah
+question: Can you follow al-Fatihah?
+outcome:
+  id: qr-g02.u8.o1
+  can: follow al-Fatihah with a finger
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:1-7
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where does your finger start?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: It differs from English.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: story
+    text: 'Now we follow al-Fatihah.
+
+
+      It has seven verses.
+
+
+      A grown-up recites slowly.
+
+
+      Put your finger on each line.
+
+
+      Move right to left.
+
+
+      Stop when the line ends.
+
+
+      Then go to the next line.
+
+
+      Sami follows with his dad.
+
+
+      He does not rush.
+
+
+      He likes the calm sound.
+
+
+      Each verse has its own number.
+
+
+      Listen for the reader''s voice.
+
+
+      If you get lost, that is fine.
+
+
+      Find the verse number and start again.'
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: Start with verse one.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami follows.
+    moves:
+    - label: Start
+      text: On the right.
+    - label: Move
+      text: To the left.
+    - label: Next
+      text: Go down a line.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:1-7
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: i1
+      text: Start right
+    - id: i2
+      text: Move left
+    - id: i3
+      text: Go to next line
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Right, left, next line.
+    hint: Where does Sami put his finger?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How many verses has al-Fatihah?
+    options:
+    - id: a
+      text: Seven
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Six
+      feedback: Look again.
+    - id: c
+      text: Five
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Count with Sami, line by line.
+    retry:
+      prompt: A line ends. What next?
+      options:
+      - id: a
+        text: Go to the next line
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Stay on the same line
+        feedback: Look again.
+      - id: c
+        text: Start on the left
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Follow al-Fatihah with your finger.
+  - type: figure
+    asset: qr-g02-arrow-right-left
+recall:
+- id: qr-g02.u8.l29.r1
+  q: How many verses?
+  a: Seven.
+- id: qr-g02.u8.l29.r2
+  q: Which way do we move?
+  a: Right to left.
+paper:
+  title: Seven lines
+  text: Draw seven short lines.
+adult_note: Follow with your child, one line at a time.

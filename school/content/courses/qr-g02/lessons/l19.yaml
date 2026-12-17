@@ -1,0 +1,174 @@
+id: qr-g02.u5.l19
+unit: qr-g02.u5
+number: 19
+slug: envy
+title: What is envy?
+question: What is envy?
+outcome:
+  id: qr-g02.u5.o3
+  can: choose wanting another's good thing
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: envy
+  term: envy
+  plain: wanting another person's good thing gone
+sources:
+- q:113:5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You wish your friend lost her new kite. What is that?
+    options:
+    - id: a
+      text: Envy
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Sharing
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Is this wish kind to her?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-kite
+  - type: story
+    text: 'Verse five speaks of envy.
+
+
+      Envy is wanting another''s good thing gone.
+
+
+      It is a feeling that can hurt.
+
+
+      We ask to be safe from an envier''s harm.
+
+
+      We can be glad for others.
+
+
+      We can say, "I am happy for you."
+
+
+      Omar sees his friend''s new bike.
+
+
+      He feels a little jealous.
+
+
+      He says, "What a nice bike!"
+
+
+      He feels better.
+
+
+      Good things can come to many people.
+
+
+      Kind words help.'
+  - type: gloss
+    term: envy
+  - type: verse
+    ref: q:113:5
+    numbered: true
+    teach: This verse asks to be safe from envy.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar chooses.
+    moves:
+    - label: Feel
+      text: A small jealous feeling.
+    - label: Say
+      text: '"Nice bike!"'
+    - label: Smile
+      text: He feels better.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: kind
+      label: Glad for them
+    - id: 'no'
+      label: Not glad
+    items:
+    - id: i1
+      text: I am happy for you
+      category: kind
+      feedback: Yes.
+    - id: i2
+      text: I wish mine were the only one
+      category: 'no'
+      feedback: That leaves your friend out.
+    - id: i3
+      text: What a nice gift
+      category: kind
+      feedback: Yes.
+    hint: Glad or not?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is envy?
+    options:
+    - id: a
+      text: Wanting another's good thing gone
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Sharing a snack
+      feedback: Look again.
+    - id: c
+      text: Saying thank you
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about Omar and the bike.
+    retry:
+      prompt: A friend wins a prize. What is good to say?
+      options:
+      - id: a
+        text: I am glad for you
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mine would be better
+        feedback: Look again.
+      - id: c
+        text: I should have won
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I am glad for you."
+  - type: figure
+    asset: is-g02-kite
+recall:
+- id: qr-g02.u5.l19.r1
+  q: What can we feel glad for?
+  a: Others' good things.
+- id: qr-g02.u5.l19.r2
+  q: Do we all feel envy sometimes?
+  a: Yes. We can choose kindness.
+paper:
+  title: Glad words
+  text: Draw a kite with a happy tail.
+adult_note: Reassure your child that feelings are normal.

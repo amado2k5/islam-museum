@@ -1,0 +1,172 @@
+id: qr-g02.u1.l1
+unit: qr-g02.u1
+number: 1
+slug: listen-quietly
+title: Listening quietly
+question: What do we do when Qur'an is recited?
+outcome:
+  id: qr-g02.u1.o1
+  can: choose listening quietly
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A grown-up starts to recite. What is good?
+    options:
+    - id: a
+      text: Listen quietly
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Keep chatting softly
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps your ears?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-closed-quran
+  - type: story
+    text: 'Muslims love to hear the Qur''an.
+
+
+      When it is recited, we listen.
+
+
+      We sit and keep our hands calm.
+
+
+      We can listen with a grown-up.
+
+
+      Our school plays no recitation.
+
+
+      A grown-up or teacher recites for us.
+
+
+      Sami sits on a cushion.
+
+
+      His father recites al-Fatihah softly.
+
+
+      Sami looks at the line.
+
+
+      He stays still and listens.
+
+
+      We do not talk over the reading.
+
+
+      We can ask questions when it ends.
+
+
+      Listening well is a kind habit.'
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: The first line of al-Fatihah. It begins with the name of Allah.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami listens.
+    moves:
+    - label: Sit
+      text: He sits on a cushion.
+    - label: Hush
+      text: He keeps quiet.
+    - label: Look
+      text: He looks at the line.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: 'yes'
+      label: Listening
+    - id: 'no'
+      label: Not listening
+    items:
+    - id: i1
+      text: Sitting quietly
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Chatting with a friend
+      category: 'no'
+      feedback: Chatting hides the words.
+    - id: i3
+      text: Looking at the line
+      category: 'yes'
+      feedback: Yes.
+    hint: Think about your ears and eyes.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your sister plays a game. Mum recites. What helps?
+    options:
+    - id: a
+      text: Pause the game and listen
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Keep playing softly
+      feedback: Look again.
+    - id: c
+      text: Ask Mum to stop
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What can your sister pause?
+    retry:
+      prompt: A recitation begins on a walk. What helps?
+      options:
+      - id: a
+        text: Stop and listen calmly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep on chatting
+        feedback: Look again.
+      - id: c
+        text: Walk on ahead
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Listen quietly while a grown-up recites.
+  - type: figure
+    asset: is-g02-closed-quran
+recall:
+- id: qr-g02.u1.l1.r1
+  q: What do we do when Qur'an is recited?
+  a: Listen quietly.
+- id: qr-g02.u1.l1.r2
+  q: Who recites for us here?
+  a: A grown-up or teacher.
+paper:
+  title: Quiet ears
+  text: Draw a cushion and a book.
+adult_note: Recite slowly, or ask a reciter. Let your child listen.

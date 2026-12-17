@@ -1,0 +1,173 @@
+id: qr-g02.u6.l23
+unit: qr-g02.u6
+number: 23
+slug: god-of-people
+title: God of people
+question: Who is the God of people?
+outcome:
+  id: qr-g02.u6.o3
+  can: say Muslims worship Allah only
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:114:3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Whom do Muslims worship?
+    options:
+    - id: a
+      text: Allah only
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The sun
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who made the sky?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-prayer-mat
+  - type: story
+    text: 'Verse three calls Allah the God of people.
+
+
+      God here means the One we worship.
+
+
+      Muslims worship Allah alone.
+
+
+      The sun and moon are His creation.
+
+
+      We do not worship them.
+
+
+      Sami sees the sun and moon.
+
+
+      He says, "Allah made them."
+
+
+      He prays with his family.
+
+
+      Verse three is short.
+
+
+      It says a big truth.
+
+
+      We worship Him and ask His help.
+
+
+      We can learn these words slowly.
+
+
+      A grown-up can help us.
+
+
+      We listen well.'
+  - type: verse
+    ref: q:114:3
+    numbered: true
+    teach: This verse calls Him the God of people.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami says it.
+    moves:
+    - label: See
+      text: Sun and moon.
+    - label: Say
+      text: Allah made them.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what to worship.
+    categories:
+    - id: 'yes'
+      label: Muslims worship
+    - id: 'no'
+      label: Not worshipped
+    items:
+    - id: i1
+      text: Allah
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: The sun
+      category: 'no'
+      feedback: It is made by Allah.
+    - id: i3
+      text: The moon
+      category: 'no'
+      feedback: It is made by Allah.
+    hint: Which one made the others?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Whom do Muslims worship?
+    options:
+    - id: a
+      text: Allah alone
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The moon
+      feedback: Look again.
+    - id: c
+      text: The sun
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who made day and night?
+    retry:
+      prompt: A friend asks if Muslims pray to the sun. What do you say?
+      options:
+      - id: a
+        text: No, only to Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, at midday
+        feedback: Look again.
+      - id: c
+        text: Yes, at night
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "We worship Allah."
+  - type: figure
+    asset: is-g02-prayer-mat
+recall:
+- id: qr-g02.u6.l23.r1
+  q: Whom do Muslims worship?
+  a: Allah alone.
+- id: qr-g02.u6.l23.r2
+  q: Is the sun a god?
+  a: No.
+paper:
+  title: Sky picture
+  text: Draw a sun and a moon.
+adult_note: Use simple words about worship.

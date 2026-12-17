@@ -1,0 +1,260 @@
+id: qr-g02.u1
+number: 1
+slug: unit-1
+title: Follow the line
+question: How do we follow a recitation?
+intro: We listen quietly and follow Arabic from right to left.
+lessons:
+- qr-g02.u1.l1
+- qr-g02.u1.l2
+- qr-g02.u1.l3
+- qr-g02.u1.l4
+likely_error: Thinking we read it left to right.
+repair: Arabic runs right to left.
+summary_points:
+- We listen quietly to the Qur'an.
+- Arabic runs right to left.
+- Al-Fatihah praises Allah.
+- It asks for the straight path.
+key_visual: qr-g02-arrow-right-left
+handout:
+  title: Finger path
+  task: Follow a line with your finger while a grown-up recites.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u1.inv
+  title: Follow the line
+  minutes: 10
+  brief: Trace a line with a grown-up.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami puts a finger on the right.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the path in order.
+      items:
+      - id: i1
+        text: Start on the right
+      - id: i2
+        text: Move along
+      - id: i3
+        text: Stop on the left
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Right, along, left.
+      hint: Where did Sami put his finger?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Dad recites one line.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What do you do?
+      options:
+      - id: a
+        text: Listen quietly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Chat to Sami
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about your ears.
+  product: A line followed.
+  self_check:
+  - I started on the right.
+  - I listened.
+  - I said what it is about.
+  paper: Draw an arrow line.
+checks:
+  a:
+    id: qr-g02.u1.ca
+    title: Check A
+    items:
+    - id: qr-g02.u1.ca.1
+      goal: qr-g02.u1.o1
+      kind: recall
+      rationale: Checks choose listening quietly.
+      type: choice
+      prompt: What do we do when Qur'an is recited?
+      options:
+      - id: a
+        text: Listen quietly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Chat softly
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: What helps your ears?
+    - id: qr-g02.u1.ca.2
+      goal: qr-g02.u1.o2
+      kind: meaning
+      rationale: Checks follow Arabic from right to left.
+      type: choice
+      prompt: Which way does Arabic go?
+      options:
+      - id: a
+        text: Right to left
+        picture: qr-g02-arrow-right-left
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Left to right
+        picture: qr-g02-arrow-left-right
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: It differs from English.
+    - id: qr-g02.u1.ca.3
+      goal: qr-g02.u1.o3
+      kind: source
+      rationale: 'Checks say its theme: praise and asking for guidance.'
+      show: q:1:1
+      type: choice
+      prompt: This line begins with whose name?
+      options:
+      - id: a
+        text: Allah's name
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The reader's name
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen to the first words.
+    - id: qr-g02.u1.ca.4
+      goal: qr-g02.u1.o4
+      kind: apply
+      rationale: Checks choose the straight path.
+      type: choice
+      prompt: A finger starts on a new line. Where?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On the left
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Remember the arrow.
+    - id: qr-g02.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A recitation starts in the car. What helps?
+      options:
+      - id: a
+        text: Listen calmly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep chatting
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: What do you do at home?
+  b:
+    id: qr-g02.u1.cb
+    title: Check B
+    items:
+    - id: qr-g02.u1.cb.1
+      goal: qr-g02.u1.o1
+      kind: recall
+      rationale: Checks choose listening quietly.
+      type: choice
+      prompt: Where does the finger start?
+      options:
+      - id: a
+        text: On the right
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: In the middle
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the arrow.
+    - id: qr-g02.u1.cb.2
+      goal: qr-g02.u1.o2
+      kind: meaning
+      rationale: Checks follow Arabic from right to left.
+      type: choice
+      prompt: What is al-Fatihah's theme?
+      options:
+      - id: a
+        text: Praise and asking to be guided
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Saying goodbye
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: It does two things.
+    - id: qr-g02.u1.cb.3
+      goal: qr-g02.u1.o3
+      kind: source
+      rationale: 'Checks say its theme: praise and asking for guidance.'
+      show: q:1:6
+      type: choice
+      prompt: This line asks for what?
+      options:
+      - id: a
+        text: The straight path
+        picture: hd-g02-path
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A long sleep
+        picture: is-g02-bed
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen for the way.
+    - id: qr-g02.u1.cb.4
+      goal: qr-g02.u1.o4
+      kind: apply
+      rationale: Checks choose the straight path.
+      type: choice
+      prompt: Gran recites. What helps?
+      options:
+      - id: a
+        text: Sit and listen
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep on playing
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: What helps her be heard?
+    - id: qr-g02.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend reads left to right. What do you say?
+      options:
+      - id: a
+        text: Arabic goes right to left
+        picture: qr-g02-arrow-right-left
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: That is right too
+        picture: qr-g02-arrow-left-right
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the arrow.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

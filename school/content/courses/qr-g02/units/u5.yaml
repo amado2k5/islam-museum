@@ -1,0 +1,257 @@
+id: qr-g02.u5
+number: 5
+slug: unit-5
+title: 'Al-Falaq: keep us safe'
+question: From what do we ask to be kept safe?
+intro: Al-Falaq asks safety from darkness, hidden harm and envy.
+lessons:
+- qr-g02.u5.l17
+- qr-g02.u5.l18
+- qr-g02.u5.l19
+- qr-g02.u5.l20
+likely_error: Thinking we must be afraid.
+repair: We ask Allah and feel calm.
+summary_points:
+- It names darkness coming.
+- It names hidden harm.
+- It names envy.
+- We ask Allah and stay calm.
+key_visual: is-g02-lamp
+handout:
+  title: Safe lamp
+  task: Draw a lamp and a morning sky.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: qr-g02.u5.inv
+  title: Bedtime calm
+  minutes: 10
+  brief: Practise a calm bedtime.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina sets out a lamp.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the evening in order.
+      items:
+      - id: i1
+        text: Sunset
+        picture: is-g02-sunset
+      - id: i2
+        text: Lamp on
+        picture: is-g02-lamp
+      - id: i3
+        text: Sleep
+        picture: is-g02-bed
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Sunset, lamp, sleep.
+      hint: What happens in the sky first?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar is glad for his friend.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What is good to say?
+      options:
+      - id: a
+        text: Well done
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: I want that one
+        feedback: Read the lesson again and look closely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of your friend's feelings.
+  product: A calm card.
+  self_check:
+  - I named a lamp.
+  - I said the message.
+  - I was glad for a friend.
+  paper: Draw a lamp.
+checks:
+  a:
+    id: qr-g02.u5.ca
+    title: Check A
+    items:
+    - id: qr-g02.u5.ca.1
+      goal: qr-g02.u5.o1
+      kind: recall
+      rationale: Checks say the verse names the darkness coming.
+      type: choice
+      prompt: What does verse three name?
+      options:
+      - id: a
+        text: Darkness coming
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Morning light
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about bedtime.
+    - id: qr-g02.u5.ca.2
+      goal: qr-g02.u5.o2
+      kind: meaning
+      rationale: Checks say we ask to be kept safe from it.
+      type: choice
+      prompt: What is envy?
+      options:
+      - id: a
+        text: Wanting another's good thing gone
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sharing food
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of Omar and the bike.
+    - id: qr-g02.u5.ca.3
+      goal: qr-g02.u5.o3
+      kind: source
+      rationale: Checks choose wanting another's good thing.
+      show: q:113:5
+      type: choice
+      prompt: This line asks safety from what?
+      options:
+      - id: a
+        text: Envy
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Rain
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the bike story.
+    - id: qr-g02.u5.ca.4
+      goal: qr-g02.u5.o4
+      kind: apply
+      rationale: 'Checks say: ask Allah to keep us safe.'
+      type: choice
+      prompt: You feel jealous. What helps?
+      options:
+      - id: a
+        text: Say something kind
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say theirs is silly
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: What did Omar say?
+    - id: qr-g02.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Something feels wrong. What helps?
+      options:
+      - id: a
+        text: Tell a trusted grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who can help you?
+  b:
+    id: qr-g02.u5.cb
+    title: Check B
+    items:
+    - id: qr-g02.u5.cb.1
+      goal: qr-g02.u5.o1
+      kind: recall
+      rationale: Checks say the verse names the darkness coming.
+      type: choice
+      prompt: What do we ask in al-Falaq?
+      options:
+      - id: a
+        text: To be kept safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To win games
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the word refuge.
+    - id: qr-g02.u5.cb.2
+      goal: qr-g02.u5.o2
+      kind: meaning
+      rationale: Checks say we ask to be kept safe from it.
+      type: choice
+      prompt: How should we feel as we ask?
+      options:
+      - id: a
+        text: Calm and trusting
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Very frightened
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think how Lina felt.
+    - id: qr-g02.u5.cb.3
+      goal: qr-g02.u5.o3
+      kind: source
+      rationale: Checks choose wanting another's good thing.
+      show: q:113:5
+      type: choice
+      prompt: This line asks safety from whose envy?
+      options:
+      - id: a
+        text: An envious one
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A happy friend
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Listen for the last words.
+    - id: qr-g02.u5.cb.4
+      goal: qr-g02.u5.o4
+      kind: apply
+      rationale: 'Checks say: ask Allah to keep us safe.'
+      type: choice
+      prompt: A friend gets a new bike. What is kind?
+      options:
+      - id: a
+        text: I am glad for you
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mine is much better
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: What did Omar say?
+    - id: qr-g02.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: The dark feels big. What can you do?
+      options:
+      - id: a
+        text: Ask Allah and call a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: Think again.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who can help at night?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

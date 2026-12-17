@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: qr-g02.bridge.listen
+  title: Listening
+  minutes: 2
+  idea: We listen quietly when the Qur'an is recited.
+  question:
+    id: listen
+    prompt: What helps listening?
+    options:
+    - id: a
+      text: Being quiet
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Chatting
+      feedback: Chatting hides the words.
+    unsure: That is fine. Read the idea again.
+    hint: Think of quiet.
+  example: Sami sits and listens.
+  used_in: Units 1 and 8
+- id: qr-g02.bridge.right
+  title: Right to left
+  minutes: 2
+  idea: Arabic goes from right to left.
+  question:
+    id: right
+    prompt: Where does Arabic start?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: It starts on the right.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the arrow.
+  example: Lina starts on the right.
+  used_in: All units
+- id: qr-g02.bridge.surah
+  title: A surah
+  minutes: 2
+  idea: The Qur'an has chapters called surahs.
+  question:
+    id: surah
+    prompt: What is a surah?
+    options:
+    - id: a
+      text: A chapter
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: One word
+      feedback: It is a whole chapter.
+    unsure: That is fine. Read the idea again.
+    hint: Think of a book.
+  example: Al-Falaq is a surah.
+  used_in: Units 4 to 8
+- id: qr-g02.bridge.verse
+  title: A verse
+  minutes: 2
+  idea: A surah has lines called verses.
+  question:
+    id: verse
+    prompt: What is inside a surah?
+    options:
+    - id: a
+      text: Verses
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only pictures
+      feedback: It has verses.
+    unsure: That is fine. Read the idea again.
+    hint: Think of lines.
+  example: Al-Nas has six verses.
+  used_in: Units 4 to 8

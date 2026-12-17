@@ -1,0 +1,169 @@
+id: qr-g02.u7.l25
+unit: qr-g02.u7
+number: 25
+slug: a-whisper
+title: A whisper
+question: What is a whisper?
+outcome:
+  id: qr-g02.u7.o1
+  can: choose a tiny quiet voice
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:114:4
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which is quieter?
+    options:
+    - id: a
+      text: A whisper
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A shout
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which can you hardly hear?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-closed-book
+  - type: story
+    text: 'Verse four speaks of a whisperer.
+
+
+      A whisper is a very quiet voice.
+
+
+      A bad idea can feel like a whisper.
+
+
+      It can say, "Do something unkind."
+
+
+      We can say no to it.
+
+
+      We ask Allah to help us.
+
+
+      Lina feels a small idea to take a toy.
+
+
+      She stops and breathes.
+
+
+      She gives it back.
+
+
+      She chose well.
+
+
+      We can tell a grown-up about it too.
+
+
+      Telling someone can help us.'
+  - type: verse
+    ref: q:114:4
+    numbered: true
+    teach: This verse names a quiet whisperer.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina chooses.
+    moves:
+    - label: Idea
+      text: Take the toy?
+    - label: Stop
+      text: She breathes.
+    - label: Choose
+      text: She gives it back.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the ideas.
+    categories:
+    - id: kind
+      label: Kind idea
+    - id: 'no'
+      label: Not kind
+    items:
+    - id: i1
+      text: Share the toy
+      category: kind
+      feedback: Yes.
+    - id: i2
+      text: Keep it all to yourself
+      category: 'no'
+      feedback: Your friend is left out.
+    - id: i3
+      text: Help a friend
+      category: kind
+      feedback: Yes.
+    hint: Is it kind?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is a whisper?
+    options:
+    - id: a
+      text: A very quiet voice
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A loud shout
+      feedback: Look again.
+    - id: c
+      text: A happy song
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of a library voice.
+    retry:
+      prompt: A quiet idea says, "Be unkind." What can you do?
+      options:
+      - id: a
+        text: Say no and ask Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Do it just once
+        feedback: Look again.
+      - id: c
+        text: Keep it to yourself
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I can choose a kind idea."
+  - type: figure
+    asset: hd-g02-closed-book
+recall:
+- id: qr-g02.u7.l25.r1
+  q: What is a whisper?
+  a: A very quiet voice.
+- id: qr-g02.u7.l25.r2
+  q: Can you say no to a bad idea?
+  a: Yes.
+paper:
+  title: Quiet
+  text: Draw a tiny bubble.
+adult_note: Never tell a child they are bad for having ideas.

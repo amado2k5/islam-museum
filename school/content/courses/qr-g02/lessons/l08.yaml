@@ -1,0 +1,176 @@
+id: qr-g02.u2.l8
+unit: qr-g02.u2
+number: 8
+slug: spot-ba
+title: Find ba in a word
+question: Can you spot a letter in a word?
+outcome:
+  id: qr-g02.u2.o4
+  can: find ba in a word from al-Fatihah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where do you look for a letter?
+    options:
+    - id: a
+      text: Inside the word
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only in the picture
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where do letters live?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-letter-ba
+  - type: story
+    text: 'The first word of al-Fatihah starts with ba.
+
+
+      Ba has one dot below.
+
+
+      It joins to the next letter.
+
+
+      A joined letter looks a little different.
+
+
+      Keep looking for the dot.
+
+
+      Lina finds the dot under the first letter.
+
+
+      She says, "It is ba!"
+
+
+      Her mother recites the word.
+
+
+      Lina follows along.
+
+
+      Finding letters is a game.
+
+
+      Look at one letter at a time.
+
+
+      Try to find it again.
+
+
+      We look slowly.'
+  - type: verse
+    ref: q:1:1
+    numbered: true
+    teach: The first word begins with the letter ba.
+  - type: example
+    title: Watch how
+    setup: Watch how to spot it.
+    moves:
+    - label: Start
+      text: At the right.
+    - label: Look
+      text: For one dot below.
+    - label: Say
+      text: ba.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what you look for.
+    categories:
+    - id: ba
+      label: Looks like ba
+    - id: 'no'
+      label: Not ba
+    items:
+    - id: i1
+      text: One dot under
+      category: ba
+      feedback: Yes.
+    - id: i2
+      text: Two dots above
+      category: 'no'
+      feedback: No.
+    - id: i3
+      text: No dot hook
+      category: 'no'
+      feedback: No.
+    hint: Picture the shape of ba.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which letter starts the first word?
+    options:
+    - id: a
+      text: ba
+      picture: qr-g02-letter-ba
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: ta
+      picture: qr-g02-letter-ta
+      feedback: Look again.
+    - id: c
+      text: jim
+      picture: qr-g02-letter-jim
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look at the right end.
+    retry:
+      prompt: You see a boat with one dot below. What is it?
+      options:
+      - id: a
+        text: ba
+        picture: qr-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ta
+        picture: qr-g02-letter-ta
+        feedback: Look again.
+      - id: c
+        text: tha
+        picture: qr-g02-letter-tha
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to ba in the first word.
+recall:
+- id: qr-g02.u2.l8.r1
+  q: Which letter starts the first word?
+  a: ba.
+- id: qr-g02.u2.l8.r2
+  q: Where is its dot?
+  a: Below.
+paper:
+  title: Find it
+  text: Draw ba three times.
+adult_note: Point to the dot as you say the word.

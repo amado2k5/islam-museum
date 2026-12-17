@@ -1,0 +1,185 @@
+id: qr-g02.u3.l9
+unit: qr-g02.u3
+number: 9
+slug: small-bends
+title: Small bends
+question: Which two look like small bends?
+outcome:
+  id: qr-g02.u3.o1
+  can: sort dal and dhal
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:4
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Two letters look like bends. What tells them apart?
+    options:
+    - id: a
+      text: A dot
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The ink colour
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look closely at both bends.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-letter-dal
+  - type: story
+    text: 'Dal and dhal look like small bends.
+
+
+      Dal has no dot.
+
+
+      Dhal has one dot above.
+
+
+      They do not join to the next letter.
+
+
+      The dot makes them different.
+
+
+      Look at both shapes.
+
+
+      Sami traces a bend in the air.
+
+
+      He adds a dot for dhal.
+
+
+      Then he says both names.
+
+
+      He smiles.
+
+
+      Dal sits on the line.
+
+
+      Dhal sits on the line too.
+
+
+      Look above each bend for a dot.
+
+
+      A grown-up can say each sound.
+
+
+      Try it again.'
+  - type: words
+    title: Words to see
+    entries:
+    - dal
+    - dhal
+  - type: example
+    title: Watch how
+    setup: Watch how to tell them apart.
+    moves:
+    - label: Bend
+      text: Both bend.
+    - label: Dot
+      text: Only dhal has one.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:4
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the bends.
+    categories:
+    - id: none
+      label: No dot
+    - id: dot
+      label: One dot
+    items:
+    - id: i1
+      text: dal
+      category: none
+      feedback: Yes.
+    - id: i2
+      text: dhal
+      category: dot
+      feedback: Yes.
+    - id: i3
+      text: dal again
+      category: none
+      feedback: Yes.
+    hint: Look above each bend.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which has a dot above?
+    options:
+    - id: a
+      text: dhal
+      picture: qr-g02-letter-dhal
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: dal
+      picture: qr-g02-letter-dal
+      feedback: Look again.
+    - id: c
+      text: ha
+      picture: qr-g02-letter-ha
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Check above each shape.
+    retry:
+      prompt: Which bend has no dot?
+      options:
+      - id: a
+        text: dal
+        picture: qr-g02-letter-dal
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: dhal
+        picture: qr-g02-letter-dhal
+        feedback: Look again.
+      - id: c
+        text: tha
+        picture: qr-g02-letter-tha
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to dal and dhal.
+recall:
+- id: qr-g02.u3.l9.r1
+  q: Which has a dot?
+  a: dhal.
+- id: qr-g02.u3.l9.r2
+  q: Which has none?
+  a: dal.
+paper:
+  title: Two bends
+  text: Draw two bends, one with a dot.
+adult_note: Trace in the air together.

@@ -1,0 +1,167 @@
+id: qr-g02.u4.l16
+unit: qr-g02.u4
+number: 16
+slug: first-word
+title: Follow verse one
+question: Can you find the first word?
+outcome:
+  id: qr-g02.u4.o4
+  can: follow the numbered words of verse one
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:113:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where does the first word sit?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: It differs from English.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: story
+    text: 'This line has several words.
+
+
+      Each word has a number.
+
+
+      Start at number one on the right.
+
+
+      Say the number as you touch it.
+
+
+      A grown-up recites slowly.
+
+
+      Your finger moves with the voice.
+
+
+      Lina finds number one.
+
+
+      It is on the right.
+
+
+      She moves to number two.
+
+
+      She reaches the end.
+
+
+      Do not rush from word to word.
+
+
+      Stop at each number you see.
+
+
+      Listen for the reader to go on.
+
+
+      Then try it one more time.'
+  - type: verse
+    ref: q:113:1
+    numbered: true
+    teach: Follow each numbered word with your finger.
+  - type: example
+    title: Watch how
+    setup: Watch how to follow.
+    moves:
+    - label: Find
+      text: Number one.
+    - label: Move
+      text: To the next word.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the finger steps in order.
+    items:
+    - id: i1
+      text: Find number one
+    - id: i2
+      text: Move to number two
+    - id: i3
+      text: Go to the end
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: One, two, then the end.
+    hint: Which number comes first?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which way do you move?
+    options:
+    - id: a
+      text: From right to left
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: From left to right
+      feedback: Look again.
+    - id: c
+      text: Down the page
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Remember where Arabic starts.
+    retry:
+      prompt: A word is number one. Where is it?
+      options:
+      - id: a
+        text: At the right side
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At the left side
+        feedback: Look again.
+      - id: c
+        text: In the middle
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to word one, then follow.
+  - type: figure
+    asset: qr-g02-arrow-right-left
+recall:
+- id: qr-g02.u4.l16.r1
+  q: Where is word one?
+  a: On the right.
+- id: qr-g02.u4.l16.r2
+  q: Which way do you move?
+  a: Left.
+paper:
+  title: Line
+  text: Draw a line with numbers, right to left.
+adult_note: Guide the finger slowly.

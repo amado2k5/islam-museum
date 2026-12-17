@@ -1,0 +1,171 @@
+id: qr-g02.u2.l7
+unit: qr-g02.u2
+number: 7
+slug: count-dots
+title: Find the dots
+question: Can you find the dots?
+outcome:
+  id: qr-g02.u2.o3
+  can: count dots on one shape
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:2
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A letter has two dots. Is it the same as one dot?
+    options:
+    - id: a
+      text: No, it is different
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Yes, the same
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Picture a boat with each.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-letter-ba
+  - type: story
+    text: 'Dots matter in Arabic.
+
+
+      One dot, two dots, three dots.
+
+
+      A dot can be above or below.
+
+
+      Look at the word numbered three.
+
+
+      It has one dot, under ba.
+
+
+      Sami counts with his finger.
+
+
+      A grown-up counts with him.
+
+
+      Each dot is part of a letter.
+
+
+      Careful eyes read well.
+
+
+      Small things can matter.
+
+
+      First find the shape of the letter.
+
+
+      Then look above it and below it.
+
+
+      Touch each dot just once.
+
+
+      Say the number out loud.'
+  - type: verse
+    ref: q:1:2
+    numbered: true
+    teach: Count the dots in the words of this line.
+  - type: example
+    title: Watch how
+    setup: Watch how to count.
+    moves:
+    - label: Point
+      text: At a dot.
+    - label: Count
+      text: One, two, three.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the counts in order.
+    items:
+    - id: i1
+      text: One dot
+    - id: i2
+      text: Two dots
+    - id: i3
+      text: Three dots
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: One, two, three.
+    hint: Which count is smallest?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which letter shape has two dots?
+    options:
+    - id: a
+      text: ta
+      picture: qr-g02-letter-ta
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: ba
+      picture: qr-g02-letter-ba
+      feedback: Look again.
+    - id: c
+      text: ha
+      picture: qr-g02-letter-ha
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Look over each shape.
+    retry:
+      prompt: Which letter has one dot?
+      options:
+      - id: a
+        text: ba
+        picture: qr-g02-letter-ba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: ta
+        picture: qr-g02-letter-ta
+        feedback: Look again.
+      - id: c
+        text: tha
+        picture: qr-g02-letter-tha
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Count the dots aloud.
+recall:
+- id: qr-g02.u2.l7.r1
+  q: Why do dots matter?
+  a: They tell letters apart.
+- id: qr-g02.u2.l7.r2
+  q: How many dots has tha?
+  a: Three.
+paper:
+  title: Dot count
+  text: Draw one, two and three dots.
+adult_note: Count dots together on a line.

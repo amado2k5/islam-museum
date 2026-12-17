@@ -1,0 +1,167 @@
+id: qr-g02.u6.l21
+unit: qr-g02.u6
+number: 21
+slug: lord-of-people
+title: Lord of people
+question: Who is the Lord of people?
+outcome:
+  id: qr-g02.u6.o1
+  can: say Allah is Lord of all people
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:114:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Who cares for all people?
+    options:
+    - id: a
+      text: Allah, their Lord
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only their parents
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who made all people?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'Al-Nas means people.
+
+
+      The surah asks for refuge in the Lord of people.
+
+
+      Lord means He cares for and made us.
+
+
+      All people belong to Him.
+
+
+      Near and far, old and young.
+
+
+      We ask Him to keep us safe.
+
+
+      Omar sees many people at the market.
+
+
+      He thinks, "Allah cares for them all."
+
+
+      He feels warm.
+
+
+      All people matter.
+
+
+      That means you, your family and neighbours.
+
+
+      A grown-up can talk about this with you.'
+  - type: verse
+    ref: q:114:1
+    numbered: true
+    teach: We seek safety with the Lord of people.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar thinks.
+    moves:
+    - label: See
+      text: Many people.
+    - label: Think
+      text: Allah is their Lord.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what people share.
+    categories:
+    - id: 'yes'
+      label: All people
+    - id: 'no'
+      label: Only some
+    items:
+    - id: i1
+      text: Allah is their Lord
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Only grown-ups have a Lord
+      category: 'no'
+      feedback: Children do too.
+    - id: i3
+      text: Everyone can be kind
+      category: 'yes'
+      feedback: Yes.
+    hint: Is it true for everyone?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does al-Nas mean?
+    options:
+    - id: a
+      text: People
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Daybreak
+      feedback: Look again.
+    - id: c
+      text: Night
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Omar saw many at the market.
+    retry:
+      prompt: Who is the Lord of people?
+      options:
+      - id: a
+        text: Allah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A king on a throne
+        feedback: Look again.
+      - id: c
+        text: The oldest grown-up
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Allah is the Lord of people."
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: qr-g02.u6.l21.r1
+  q: What does al-Nas mean?
+  a: People.
+- id: qr-g02.u6.l21.r2
+  q: Who is their Lord?
+  a: Allah.
+paper:
+  title: All together
+  text: Draw many dots in a circle.
+adult_note: Talk about kindness to all people.

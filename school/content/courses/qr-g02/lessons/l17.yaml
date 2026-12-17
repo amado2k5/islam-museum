@@ -1,0 +1,167 @@
+id: qr-g02.u5.l17
+unit: qr-g02.u5
+number: 17
+slug: darkness-comes
+title: When it gets dark
+question: Does al-Falaq name the night?
+outcome:
+  id: qr-g02.u5.o1
+  can: say the verse names the darkness coming
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:113:3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: At night the sky turns dark. Is that normal?
+    options:
+    - id: a
+      text: Yes, it is normal
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: No, it is strange
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about every evening.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-night
+  - type: story
+    text: 'Verse three speaks of darkness coming.
+
+
+      Night comes every day.
+
+
+      We light a lamp and rest.
+
+
+      We ask Allah to keep us safe then.
+
+
+      A grown-up is near at night.
+
+
+      It is calm to go to bed.
+
+
+      Sami says goodnight to Mum.
+
+
+      He asks Allah for safety.
+
+
+      Then he closes his eyes.
+
+
+      Morning will come.
+
+
+      We do not need to feel afraid.
+
+
+      We stay calm.'
+  - type: verse
+    ref: q:113:3
+    numbered: true
+    teach: This verse names darkness when it comes.
+  - type: example
+    title: Watch how
+    setup: Watch Sami at bedtime.
+    moves:
+    - label: Lamp
+      text: A small lamp.
+    - label: Ask
+      text: Please keep me safe.
+    - label: Sleep
+      text: Eyes close.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the evening in order.
+    items:
+    - id: i1
+      text: Sun goes down
+      picture: is-g02-sunset
+    - id: i2
+      text: Lamp goes on
+      picture: is-g02-lamp
+    - id: i3
+      text: Go to sleep
+      picture: is-g02-bed
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Sunset, lamp, sleep.
+    hint: What happens in the sky first?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does verse three name?
+    options:
+    - id: a
+      text: Darkness coming
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Morning light
+      feedback: Look again.
+    - id: c
+      text: A midday sun
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about bedtime.
+    retry:
+      prompt: It is dark and you feel unsure. What helps?
+      options:
+      - id: a
+        text: Ask Allah and call a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep it to yourself
+        feedback: Look again.
+      - id: c
+        text: Wait by the door
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Keep me safe tonight."
+  - type: safety
+    title: Stay safe
+    text: If you wake and feel unsafe, call a grown-up.
+recall:
+- id: qr-g02.u5.l17.r1
+  q: What does verse three name?
+  a: Darkness coming.
+- id: qr-g02.u5.l17.r2
+  q: What helps at night?
+  a: Ask Allah and a grown-up.
+paper:
+  title: Night lamp
+  text: Draw a lamp and a bed.
+adult_note: Offer calm words at bedtime.

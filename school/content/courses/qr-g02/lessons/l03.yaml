@@ -1,0 +1,181 @@
+id: qr-g02.u1.l3
+unit: qr-g02.u1
+number: 3
+slug: remember-fatihah
+title: Remember al-Fatihah
+question: Can you remember al-Fatihah?
+outcome:
+  id: qr-g02.u1.o3
+  can: 'say its theme: praise and asking for guidance'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:2
+- q:1:6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A surah praises Allah. What is it like?
+    options:
+    - id: a
+      text: Saying thank you and asking
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Saying goodbye to friends
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does praise sound like?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-garden
+  - type: story
+    text: 'Al-Fatihah is the first surah.
+
+
+      Many Muslims say it in prayer.
+
+
+      It praises Allah.
+
+
+      It calls Him Lord of the worlds.
+
+
+      It asks Him to guide us.
+
+
+      Guide means show the right way.
+
+
+      You may know it already.
+
+
+      Omar hears the first words.
+
+
+      He joins in softly.
+
+
+      He thinks of thanking Allah.
+
+
+      It says He is kind and merciful.
+
+
+      In it we say we worship Allah.
+
+
+      We also ask Him for help.
+
+
+      A grown-up can say it with you.
+
+
+      Take one short line at a time.'
+  - type: verse
+    ref: q:1:2
+    numbered: true
+    teach: This line praises Allah, Lord of the worlds.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar says the theme.
+    moves:
+    - label: Praise
+      text: He thanks Allah.
+    - label: Ask
+      text: He asks to be guided.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:1:6
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort what the surah does.
+    categories:
+    - id: 'yes'
+      label: In al-Fatihah
+    - id: 'no'
+      label: Not in it
+    items:
+    - id: i1
+      text: Praising Allah
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Asking to be guided
+      category: 'yes'
+      feedback: Yes.
+    - id: i3
+      text: Saying goodnight to Mum
+      category: 'no'
+      feedback: Kind, but not in this surah.
+    hint: Think of the story.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks what al-Fatihah does. What do you say?
+    options:
+    - id: a
+      text: It praises Allah and asks for guidance
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: It only says goodbye
+      feedback: Look again.
+    - id: c
+      text: It tells us to sleep
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Omar did two things.
+    retry:
+      prompt: A child says al-Fatihah asks for a toy. What do you say?
+      options:
+      - id: a
+        text: No. It asks Allah to guide us
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, it asks for food
+        feedback: Look again.
+      - id: c
+        text: No. It only says goodbye
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Al-Fatihah praises Allah and asks for guidance."
+  - type: figure
+    asset: is-g02-garden
+recall:
+- id: qr-g02.u1.l3.r1
+  q: What two things does it do?
+  a: Praises Allah and asks for guidance.
+- id: qr-g02.u1.l3.r2
+  q: What does guide mean?
+  a: Show the right way.
+paper:
+  title: Praise picture
+  text: Draw a garden or sun.
+adult_note: Recite al-Fatihah together if you know it.

@@ -1,0 +1,182 @@
+id: qr-g02.u8.l32
+unit: qr-g02.u8
+number: 32
+slug: which-message
+title: Your message today
+question: Which message is yours today?
+outcome:
+  id: qr-g02.u8.o4
+  can: follow one line and tell its message
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:1:5
+- q:113:1
+- q:114:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You choose one surah. What do you do?
+    options:
+    - id: a
+      text: Follow it and tell its message
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only look at its name
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What did Sami do?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-closed-quran
+  - type: story
+    text: 'Today you choose one surah.
+
+
+      You may choose al-Fatihah.
+
+
+      You may choose al-Falaq or al-Nas.
+
+
+      Follow it with a grown-up.
+
+
+      Then say its message in a short line.
+
+
+      Al-Fatihah: praise and ask for guidance.
+
+
+      Al-Falaq: ask to be kept safe.
+
+
+      Al-Nas: ask to be kept safe from whispers.
+
+
+      Sami chooses al-Falaq.
+
+
+      He tells it with joy.
+
+
+      There is no wrong surah to choose.
+
+
+      Take your time with each line.
+
+
+      You can try another one next time.'
+  - type: verse
+    ref: q:1:5
+    numbered: true
+    teach: This line asks Allah for help.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami shows it.
+    moves:
+    - label: Choose
+      text: Al-Falaq.
+    - label: Follow
+      text: With Dad.
+    - label: Tell
+      text: Ask to be kept safe.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:113:1
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:1
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match the message.
+    categories:
+    - id: fat
+      label: al-Fatihah
+    - id: safe
+      label: al-Falaq or al-Nas
+    items:
+    - id: i1
+      text: Guide us on the path
+      category: fat
+      feedback: Yes.
+    - id: i2
+      text: Keep us safe
+      category: safe
+      feedback: Yes.
+    - id: i3
+      text: Praise the Lord of all
+      category: fat
+      feedback: Yes.
+    hint: Which one praises and asks guidance?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which surah asks for guidance?
+    options:
+    - id: a
+      text: al-Fatihah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: al-Nas
+      feedback: Look again.
+    - id: c
+      text: al-Falaq
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of the straight path.
+    retry:
+      prompt: Which surah begins with daybreak?
+      options:
+      - id: a
+        text: al-Falaq
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: al-Fatihah
+        feedback: Look again.
+      - id: c
+        text: al-Nas
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Follow your surah and tell its message.
+  - type: figure
+    asset: is-g02-closed-quran
+recall:
+- id: qr-g02.u8.l32.r1
+  q: Name one surah and its message.
+  a: 'Al-Falaq: ask Allah to keep us safe.'
+- id: qr-g02.u8.l32.r2
+  q: Can you follow with a finger?
+  a: Yes, with a grown-up.
+paper:
+  title: My surah
+  text: Draw your surah with a picture.
+adult_note: Celebrate the effort. Do not test memorising.

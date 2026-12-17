@@ -1,0 +1,175 @@
+id: qr-g02.u4.l15
+unit: qr-g02.u4
+number: 15
+slug: ask-to-be-safe
+title: Keep us safe
+question: What do we ask Him?
+outcome:
+  id: qr-g02.u4.o3
+  can: choose asking to be kept safe
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:113:1
+- q:113:2
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What do you ask for when you feel unsure?
+    options:
+    - id: a
+      text: To be safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To win a game
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps a worried child?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'In al-Falaq we ask to be kept safe.
+
+
+      Safe means protected from harm.
+
+
+      A child also has grown-ups to help.
+
+
+      Grown-ups lock the door.
+
+
+      They hold hands at the road.
+
+
+      We ask Allah and use care.
+
+
+      Omar holds Dad''s hand at the road.
+
+
+      He asks Allah in his heart.
+
+
+      Then they cross safely.
+
+
+      Care and asking go together.
+
+
+      We can ask with calm hearts.
+
+
+      We ask calmly.'
+  - type: verse
+    ref: q:113:2
+    numbered: true
+    teach: We ask to be kept safe from harm.
+  - type: example
+    title: Watch how
+    setup: Watch how to stay safe.
+    moves:
+    - label: Ask
+      text: Ask Allah.
+    - label: Care
+      text: Hold a grown-up's hand.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:113:1
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the choices.
+    categories:
+    - id: safe
+      label: Careful
+    - id: 'no'
+      label: Not careful
+    items:
+    - id: i1
+      text: Holding Dad's hand
+      category: safe
+      feedback: Yes.
+    - id: i2
+      text: Walking ahead of Dad
+      category: 'no'
+      feedback: Wait for Dad first.
+    - id: i3
+      text: Telling a grown-up
+      category: safe
+      feedback: Yes.
+    hint: Is it careful?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What do we ask in al-Falaq?
+    options:
+    - id: a
+      text: To be kept safe
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: To get more sleep
+      feedback: Look again.
+    - id: c
+      text: To win a game
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of holding Dad's hand.
+    retry:
+      prompt: Near a road, what is wise?
+      options:
+      - id: a
+        text: Ask Allah and hold a hand
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Cross when a friend does
+        feedback: Look again.
+      - id: c
+        text: Look only one way
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Please keep me safe."
+  - type: safety
+    title: Stay safe
+    text: Stop, look and hold a grown-up's hand at roads.
+  - type: figure
+    asset: is-g02-home
+recall:
+- id: qr-g02.u4.l15.r1
+  q: What do we ask?
+  a: To be kept safe.
+- id: qr-g02.u4.l15.r2
+  q: Name a way to be careful.
+  a: Hold a grown-up's hand.
+paper:
+  title: Holding hands
+  text: Draw two shoes side by side.
+adult_note: Keep the talk calm and short.

@@ -1,0 +1,169 @@
+id: qr-g02.u7.l27
+unit: qr-g02.u7
+number: 27
+slug: from-where
+title: Where whispers come from
+question: Where does a whisper come from?
+outcome:
+  id: qr-g02.u7.o3
+  can: say the verse names jinn and people
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:114:6
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A bad idea can come from others too. What helps?
+    options:
+    - id: a
+      text: Choose kindness
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Do what friends say
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: You can think first.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'Verse six says a whisper can come from jinn or people.
+
+
+      Jinn are unseen beings the Qur''an names.
+
+
+      We do not describe them.
+
+
+      People can also say unkind things.
+
+
+      We ask Allah to keep us safe.
+
+
+      We can walk away.
+
+
+      Omar hears a friend say, "Let us tease him."
+
+
+      Omar says no.
+
+
+      He walks to his teacher.
+
+
+      That is brave.
+
+
+      That is kind.'
+  - type: verse
+    ref: q:114:6
+    numbered: true
+    teach: The verse names jinn and people.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar says no.
+    moves:
+    - label: Hear
+      text: An unkind idea.
+    - label: Say
+      text: '"No."'
+    - label: Go
+      text: To a teacher.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: 'yes'
+      label: A good reply
+    - id: 'no'
+      label: Not good
+    items:
+    - id: i1
+      text: Say no kindly
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Laugh along with them
+      category: 'no'
+      feedback: Laughing can still hurt.
+    - id: i3
+      text: Tell a teacher
+      category: 'yes'
+      feedback: Yes.
+    hint: Is it kind?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does the verse name?
+    options:
+    - id: a
+      text: Jinn and people
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Trees and birds
+      feedback: Look again.
+    - id: c
+      text: Sun and moon
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: One of them is us.
+    retry:
+      prompt: A friend says, "Tease her." What do you do?
+      options:
+      - id: a
+        text: Say no and tell a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tease her a little
+        feedback: Look again.
+      - id: c
+        text: Laugh along
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Practise saying "No, that is unkind."
+  - type: safety
+    title: Stay safe
+    text: If someone asks you to hurt another, tell a grown-up.
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: qr-g02.u7.l27.r1
+  q: Can unkind ideas come from people?
+  a: Yes.
+- id: qr-g02.u7.l27.r2
+  q: What can we do?
+  a: Say no and ask Allah.
+paper:
+  title: Say no
+  text: Draw a red circle for stop.
+adult_note: Speak calmly about pressure from friends.

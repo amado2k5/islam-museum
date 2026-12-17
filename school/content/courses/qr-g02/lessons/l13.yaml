@@ -1,0 +1,172 @@
+id: qr-g02.u4.l13
+unit: qr-g02.u4
+number: 13
+slug: what-is-daybreak
+title: Daybreak
+question: What is daybreak?
+outcome:
+  id: qr-g02.u4.o1
+  can: choose the picture of early light
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: refuge
+  term: refuge
+  plain: a safe place or safety
+sources:
+- q:113:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which picture shows early light?
+    options:
+    - id: a
+      text: A pink morning sky
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A dark night
+      feedback: Think again.
+    unsure: That is fine. Look at the pictures again.
+    hint: When does light first come?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-dawn
+  - type: story
+    text: 'Daybreak is when light first comes.
+
+
+      The night ends softly.
+
+
+      Birds begin to sing.
+
+
+      A surah is called al-Falaq.
+
+
+      Falaq means daybreak.
+
+
+      Verse one seeks refuge in the Lord of daybreak.
+
+
+      We ask the Lord of daybreak for safety.
+
+
+      Lina watches the morning light.
+
+
+      It makes her feel calm.
+
+
+      A new day is here.
+
+
+      The sky slowly grows bright.
+
+
+      Daybreak comes each new day.
+
+
+      We can watch it with a grown-up.
+
+
+      The sky grows light.'
+  - type: gloss
+    term: refuge
+  - type: verse
+    ref: q:113:1
+    numbered: true
+    teach: 'We say: I seek safety with the Lord of daybreak.'
+  - type: example
+    title: Watch how
+    setup: Watch the light grow.
+    moves:
+    - label: Dark
+      text: The night is ending.
+    - label: Light
+      text: The sky turns pink.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the morning in order.
+    items:
+    - id: i1
+      text: Night
+    - id: i2
+      text: Daybreak
+    - id: i3
+      text: Full day
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Night, daybreak, day.
+    hint: Which has the least light?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does Falaq mean?
+    options:
+    - id: a
+      text: Daybreak
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Night
+      feedback: Look again.
+    - id: c
+      text: Sunset
+      feedback: Look again.
+    unsure: That is fine. Look at the pictures again.
+    hint: Birds begin to sing then.
+    retry:
+      prompt: Which picture fits al-Falaq?
+      options:
+      - id: a
+        text: Early light
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A dark night
+        feedback: Look again.
+      - id: c
+        text: An evening sunset
+        feedback: Look again.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Falaq means daybreak."
+  - type: figure
+    asset: is-g02-dawn
+recall:
+- id: qr-g02.u4.l13.r1
+  q: What is daybreak?
+  a: The first light of morning.
+- id: qr-g02.u4.l13.r2
+  q: What is the surah called?
+  a: Al-Falaq.
+paper:
+  title: Morning sky
+  text: Draw a pink sky.
+adult_note: Watch the morning light together if you can.
