@@ -24,6 +24,24 @@ export const GENERATED_KIND = "illustration";
 /** The sentences every prompt of a generated picture ends with, word for word. tools/picture.mjs prints them. */
 export const PROMPT_ENDING = `${PEOPLE_IN_GENERATED_PICTURES ? "No prophet, angel or real person." : "No people: no face, figure, silhouette or hand."} No letters, numbers, writing, logo, flag, map or watermark.`;
 
+/** The last sentence of the school's picture frame (the shared brief of Grades 1 to 5), the other ending accepted. */
+export const FRAME_ENDING = "It is a drawing, not a photograph.";
+
+/**
+ * Does a recorded prompt end as the school asks? The register records the exact prompt sent, so either ending is
+ * accepted, with line breaks read as spaces: PROMPT_ENDING, or the school's picture frame, which ends with
+ * FRAME_ENDING after an "It must not contain:" list that names writing and a person ("any person", or in the
+ * variant with people "any real or recognisable person").
+ */
+export function promptEndsWell(prompt) {
+  const text = String(prompt ?? "").replace(/\s+/g, " ").trim();
+  if (text.endsWith(PROMPT_ENDING)) return true;
+  const at = text.lastIndexOf("It must not contain:");
+  if (at < 0 || !text.endsWith(FRAME_ENDING)) return false;
+  const list = text.slice(at);
+  return /\bwriting\b/i.test(list) && /\bany (?:real or recognisable )?person\b/i.test(list);
+}
+
 // Words in the description of a picture (title, concept, alt text, text equivalent, caption) that say it
 // shows what a generated picture may not show.
 const NEVER = /\b(?:prophets?|messengers?|angels?|companions?|jinn|paradise|hell)\b/i;

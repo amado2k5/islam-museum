@@ -5,7 +5,7 @@
 import { join } from "node:path";
 import { expandVerses, words } from "./util.mjs";
 import { ADULT_NOTE_MAX, gradeNumberOf, limitsOf, longSentences } from "./grades.mjs";
-import { GENERATED_KIND, PROMPT_ENDING, generatedPictureProblems, isRasterName, rasterFileProblems } from "./pictures.mjs";
+import { GENERATED_KIND, PROMPT_ENDING, generatedPictureProblems, promptEndsWell, isRasterName, rasterFileProblems } from "./pictures.mjs";
 import { TOKEN, arabicProblems, verseRunIn, vocabularyOf, wordCount } from "./words.mjs";
 import { AI_REVIEWERS, releaseBasis, releasedBlockProblems, reviewLogProblems, reviewedRecords } from "./release.mjs";
 
@@ -567,7 +567,7 @@ export function checkSite(site, opts = {}) {
       if (a.kind !== GENERATED_KIND) E(`${w}.kind`, `a generated picture is an "${GENERATED_KIND}": a diagram, a map or anything a child must read exactly is an SVG drawing`);
       if (a.status !== "original") E(`${w}.status`, "a generated picture is registered once its file is in assets/art/ (status: original)");
       if (!pictureKind && (!a.alt_before || !a.text_equivalent)) E(w, "a generated picture needs alt_before and a text_equivalent that gives the same clues");
-      if (typeof a.generated.prompt === "string" && !a.generated.prompt.trim().endsWith(PROMPT_ENDING)) E(`${w}.generated.prompt`, `must end with the sentences every prompt ends with, word for word: "${PROMPT_ENDING}"`);
+      if (typeof a.generated.prompt === "string" && !promptEndsWell(a.generated.prompt)) E(`${w}.generated.prompt`, `must be the exact prompt and end either with "${PROMPT_ENDING}" or as the school's picture frame does: an "It must not contain:" list naming writing and "any person" (or "any real or recognisable person"), then "It is a drawing, not a photograph."`);
       for (const problem of generatedPictureProblems([a.title, a.concept, a.alt_before, a.alt_after, a.caption, ...(Array.isArray(a.text_equivalent) ? a.text_equivalent : [])])) E(w, problem);
     }
   }
