@@ -192,24 +192,24 @@ checks:
     title: Check B
     items:
     - id: ih-g03.u6.cb.1
-      goal: ih-g03.u6.o2
+      goal: ih-g03.u6.o4
       kind: recall
-      rationale: What was praised, from lesson 22.
+      rationale: A fair way to sell, from lesson 24.
       type: choice
-      prompt: What food did Prophet Muhammad praise?
+      prompt: Which is a fair way to sell at a stall?
       options:
-      - id: hand
-        text: Food earned by your own work
+      - id: honest
+        text: Say what the goods really are.
         correct: true
-        feedback: Yes. The report says so.
-      - id: took
-        text: Food taken without asking
-        feedback: That is not praised.
-      - id: gift
-        text: Only food from a king
-        feedback: The report does not say that.
-      unsure: Think of the hoe and the basket.
-      hint: It is about your own hands.
+        feedback: Yes. A fair seller tells the truth about what is sold.
+      - id: hide
+        text: Hide a broken side of a basket.
+        feedback: The buyer would not know. That is not fair.
+      - id: heavy
+        text: Say the basket weighs more than it does.
+        feedback: That tells the buyer something that is not true.
+      unsure: Think about what a buyer needs to know.
+      hint: A fair seller does not hide things.
     - id: ih-g03.u6.cb.2
       goal: ih-g03.u6.o3
       kind: meaning
@@ -250,7 +250,7 @@ checks:
       unsure: Read the report again.
       hint: It speaks of hands.
     - id: ih-g03.u6.cb.4
-      goal: ih-g03.u6.o4
+      goal: transfer
       kind: apply
       rationale: Fair words in a new case.
       type: choice

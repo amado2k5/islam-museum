@@ -126,25 +126,25 @@ checks:
       unsure: Think of socks and shoes.
       hint: Which came first?
     - id: ih-g03.u8.ca.3
-      goal: ih-g03.u8.o2
+      goal: transfer
       kind: source
-      rationale: Using the mosque report.
+      rationale: A report can say one thing and not another, the likely error that every order is known.
       show: h:bukhari-446-g03
       type: choice
-      prompt: What was the roof of the mosque made of?
+      prompt: Does this report say which came first, the mosque or the agreement?
       options:
-      - id: leaf
-        text: Palm leaves
+      - id: no
+        text: No. It tells what the mosque was made of.
         correct: true
-        feedback: Yes. The report says so.
-      - id: glass
-        text: Glass
-        feedback: The report does not say glass.
-      - id: gold
-        text: Gold
-        feedback: The report does not say gold.
-      unsure: Read the report again.
-      hint: It grows on a tree.
+        feedback: Yes. The report does not speak about an agreement or an order.
+      - id: mosque
+        text: Yes. It says the mosque came first.
+        feedback: Read the report again. It does not mention an agreement.
+      - id: pact
+        text: Yes. It says the agreement came first.
+        feedback: Read the report again. It only tells about the mosque.
+      unsure: Look for the word agreement in the report.
+      hint: Ask what the report talks about.
     - id: ih-g03.u8.ca.4
       goal: ih-g03.u8.o3
       kind: apply
