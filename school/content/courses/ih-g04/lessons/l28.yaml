@@ -39,22 +39,22 @@ steps:
       correct: true
       feedback: Yes. Thinking about needs comes before building.
     - id: wait
-      text: Wait for the town to grow by itself
-      feedback: People plan water, roads and places to meet.
+      text: Start building homes, and find water later
+      feedback: Families need water from the first day. It helps to plan it early.
     - id: paint
-      text: Choose a paint colour for the doors
-      feedback: Colour can come later. There are no homes yet.
+      text: Choose where the biggest house will go
+      feedback: First ask what all the families need.
     unsure: What would the families miss on the first day?
-    hint: Think about living there, not about how it looks.
+    hint: "Ask: what would a family do there each day?"
 - id: read
   title: Read and look
   minutes: 3
   blocks:
   - { type: figure, asset: ih-g04-pic-market-stalls, caption: "A market is a place to buy and sell." }
   - type: text
-    text: A town does not grow by itself. People make choices about it. Each of these three old towns was near water. Basra, Kufa and Fustat each had a river close by.
+    text: Some new towns start with a plan. Others grow little by little. People need water, shelter and food. Basra, Kufa and Fustat could get river water.
   - type: text
-    text: Madinah has the mosque of Prophet Muhammad. A mosque is a place to pray and meet. The record about Basra says people traded there. So a town also needs a place to buy and sell. People need homes too.
+    text: Madinah has the mosque of Prophet Muhammad. A mosque is a place to pray and meet. The record about Basra says people traded there. For our pretend Muslim town, we plan a mosque, water, homes and a market.
   - type: more
     title: Where this comes from
     text: The river and trade facts come from Islam Museum's town records. The list of needs is this course's way to plan.
@@ -64,10 +64,10 @@ steps:
   - type: gloss
     term: plan
   - type: text
-    text: These are ideas for a plan, not a rule for every town. A planner can ask about each need. Where will water come from? Where will people pray? Where will they buy food? Where will they sleep at night? Then the plan can give each need its own mark on the key.
+    text: These are ideas for a plan, not a rule for every town. A planner can ask about each need. Where will water come from? Where will our pretend townspeople pray? Where will they buy food? Where will they sleep at night? Then the plan can give each need its own mark on the key.
   - type: figure
     asset: ih-g04-u7-plan
-    caption: A plan of a pretend town. Not to scale.
+    caption: A plan of a pretend town. Read its key. Not to scale.
   - type: example
     title: Think of one need
     setup: Yusra thinks about drinking.
@@ -136,10 +136,10 @@ steps:
       text: Another market
       feedback: One market is already shown.
     - id: flower
-      text: A flower bed
-      feedback: Flowers are pleasant, but something more basic is missing.
+      text: A wider road
+      feedback: A road helps, but it does not bring water.
     unsure: Check the four needs one by one.
-    hint: Tick off water, mosque, market and homes.
+    hint: "Ask: which of our four needs has no mark yet?"
     reason:
       prompt: Why is that needed?
       options:
@@ -148,8 +148,8 @@ steps:
         correct: true
         feedback: Yes. That links the need to the gap.
       - id: pretty
-        text: It would make the plan look full.
-        feedback: A plan is for living, not for filling paper.
+        text: The mosque and market can give people all they need.
+        feedback: They do not by themselves bring water.
       - id: rule
         text: Every town must be built on a river.
         feedback: A town can get water in other ways, such as a well.
@@ -171,8 +171,8 @@ recall:
   q: Name four things a new town can plan for.
   a: Water, a mosque, a market and homes.
 - id: ih-g04.u7.l28.r2
-  q: Does a town grow by itself?
-  a: No. People plan water, roads and places to meet.
+  q: Does every town start with a plan?
+  a: No. Some are planned and others grow little by little.
 paper:
   title: A town plan
   text: Draw a pretend town. Add water, a mosque, a market and homes. Draw a key. Under the plan, say why you put the homes where you did.

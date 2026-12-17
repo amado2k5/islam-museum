@@ -19,7 +19,7 @@ terms:
   plain: a new writing that matches an earlier one
 - id: province
   term: province
-  plain: a large part of a land that has its own place in it
+  plain: one of the large areas a land is split into, so it can be looked after
 - id: borrow
   term: borrow
   plain: to take something for a while and then give it back
@@ -43,23 +43,23 @@ steps:
       correct: true
       feedback: Yes. Both schools can then read the same words.
     - id: loud
-      text: Ask each school to sing louder.
-      feedback: Louder singing does not change which words are sung.
+      text: Ask one school to teach the other by ear.
+      feedback: Learning by ear is how the words came to differ. A page lets both check.
     - id: keep
       text: Keep the page hidden in one room.
       feedback: A hidden page cannot help the other school.
     unsure: How can two far places see the same words?
-    hint: A page can be copied.
+    hint: Ask what both schools could look at.
 - id: read
   title: Read and look
   minutes: 4
   blocks:
-  - { type: figure, asset: ih-g04-pic-matching-books, caption: "Copies match each other." }
+  - { type: figure, asset: ih-g04-pic-matching-books, caption: "A pretend picture. Covers that match cannot show that the words inside match." }
   - type: source
     ref: h:bukhari-4987-g04
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, says that some people worried. Muslims in different lands might read differently. Uthman borrowed Hafsah's pages. A team including Zayd wrote copies. Uthman returned the pages and sent a copy to each province.
-    applies: 'The reason is in the worry: reading differently in different lands. We do not add other reasons.'
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, says that a Companion named Hudhayfah was worried by disagreements over how the Qur'an was recited. He asked Uthman to act. Uthman borrowed Hafsah's pages. A team including Zayd wrote copies. Uthman returned the pages and sent a copy to each province.
+    applies: 'The reason is in the worry: disagreements. Muslims have recognised ways of reciting the Qur''an. The copies did not mean every sound had to be the same.'
   - type: gloss
     term: copy
   - type: gloss
@@ -90,12 +90,12 @@ steps:
     prompt: Why did Uthman have copies made? Pick the reason in the report.
     options:
     - id: same
-      text: Some worried that people in different lands might read differently.
+      text: Hudhayfah was worried by disagreements over how it was recited.
       correct: true
       feedback: Yes. That is the worry the report gives.
     - id: sell
-      text: He wanted to sell them in the markets.
-      feedback: The report says nothing about selling.
+      text: He worried that parts might be lost, as Umar had.
+      feedback: That was the worry at the gathering. The copies answered another one.
     - id: lose
       text: Hafsah's pages had been lost.
       feedback: They were not lost. Uthman borrowed them and returned them.
@@ -121,7 +121,7 @@ steps:
       text: Have one player tell the rules once, from memory.
       feedback: Memory alone can change. A written copy stays the same.
     unsure: What did the copies help people do?
-    hint: 'Think about the worry: reading differently.'
+    hint: Ask what the worry was before the copies.
     reason:
       prompt: Why do copies help here?
       options:
@@ -145,7 +145,7 @@ steps:
 recall:
 - id: ih-g04.u5.l19.r1
   q: What worry led Uthman to have copies made?
-  a: That Muslims in different lands might read differently.
+  a: Disagreements over how the Qur'an was recited.
 - id: ih-g04.u5.l19.r2
   q: What happened to Hafsah's pages?
   a: Uthman borrowed them and returned them after the copies were written.

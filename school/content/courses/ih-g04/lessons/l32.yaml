@@ -40,10 +40,10 @@ steps:
       text: Ask many questions about only one choice
       feedback: The other choice would be left out.
     - id: vote
-      text: Pick the winner before reading them
-      feedback: Deciding first stops you looking with care.
+      text: Look only for things that are the same
+      feedback: A fair comparison looks for differences too.
     unsure: What would make the two answers easy to set side by side?
-    hint: Think about treating both choices in one way.
+    hint: "Ask: how could you line up the two answers?"
 - id: read
   title: Read and look
   minutes: 3
@@ -51,14 +51,14 @@ steps:
   - type: source
     ref: q:42:38
     teach_heading: What it says
-    teach: This verse speaks of people who answer their Lord and pray. Their affairs are a matter of counsel. They also give from what they have.
+    teach: This verse speaks of people who answer their Lord and pray. Their affairs are a matter of counsel. They also give from what they have. Bestowed means given.
     applies: 'We use one idea here: people talk together about shared matters. The verse does not speak of clubs.'
   - type: gloss
     term: counsel
   - type: text
     text: A fair comparison treats both choices the same way. Ask who, then why, then what. Write only what the story says. If it gives no reason, say that it gives none. Then check each line with the story again.
   - type: story
-    text: First, the club talked and chose Sunday to water the beans, because the soil was dry. Second, Nadia alone chose a blue cover for the club book. She had blue paper.
+    text: First, the club talked and chose Sunday to water the beans, because the soil was dry. Second, Nadia alone chose a blue cover for the club book, because she had only blue paper.
   - type: figure
     asset: ih-g04-u8-steps
     caption: Three questions, then look for same and different.
@@ -101,7 +101,7 @@ steps:
       category: what
       feedback: This is the choice.
     - id: i4
-      text: Nadia had blue paper
+      text: Nadia had only blue paper
       category: why
       feedback: This says what led to the blue cover.
     hint: Match each answer to a question word.
@@ -127,7 +127,7 @@ steps:
       text: One was talked over and one was not.
       feedback: The story says all talked both times.
     unsure: Check who chose, then why, for each one.
-    hint: Read the story once for each question.
+    hint: "Ask: what does the story say about who and why?"
     reason:
       prompt: Why is it fair?
       options:
@@ -136,11 +136,11 @@ steps:
         correct: true
         feedback: Yes. A fair comparison sticks to what is known.
       - id: like
-        text: It praises the club.
-        feedback: Praise is not a comparison.
+        text: It gives only what the two share.
+        feedback: It also tells that the reasons differ.
       - id: short
-        text: It is easy to say quickly.
-        feedback: Speed does not show that it is right.
+        text: Both choices were good ones.
+        feedback: Fairness here means matching the story.
     retry:
       prompt: Two pupils each chose a book. Ana chose hers for the pictures. Tom chose his for the maps. Which comparison is fair?
       options:

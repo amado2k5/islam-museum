@@ -14,12 +14,12 @@ repair: Parts were written and also remembered. Then they were gathered, and lat
 summary_points:
 - Umar worried that parts might be lost, and Abu Bakr asked Zayd to gather it.
 - Zayd collected from writing and from people who knew it by heart.
-- Uthman had copies written so different lands would not read differently.
+- A report says Uthman had copies written after a worry about disagreements in recitation.
 - A report has a collection, a number and a narrator.
 key_visual: ih-g04-u5-three-places
 handout:
   title: The flow strip
-  task: Draw four boxes in a row. Write memory, pages, one book and copies. Draw an arrow between each. Under each box, write one short sentence.
+  task: Draw four boxes in a row. Write written and remembered, gathered, pages kept and copies. Draw arrows between them. Under each, write one sentence. Under gathered, give Umar's worry.
   needs: Paper and a pencil.
 investigation:
   id: ih-g04.u5.inv
@@ -60,7 +60,7 @@ investigation:
     - type: teachback
       id: strip
       prompt: Draw your strip on paper. Then say what each box shows.
-      model: Parts were in memory and in writing. Zayd gathered them into pages. The pages stayed safe and reached Hafsah. Later, copies were written and sent out.
+      model: Parts were already written and remembered. Umar worried that parts might be lost later, so Zayd gathered them into pages. Abu Bakr, then Umar, then Hafsah kept the pages. Later, a team wrote copies.
       criteria:
       - It shows memory and writing at the start.
       - It shows gathering before copying.
@@ -88,13 +88,13 @@ checks:
         correct: true
         feedback: Yes. Many who knew it by heart had passed away.
       - id: price
-        text: Pages would cost too much to buy.
-        feedback: The report says nothing about a price.
+        text: People disagreed over how it was recited.
+        feedback: That worry comes later, in the report about the copies.
       - id: none
         text: Nothing at all had ever been written down.
         feedback: Some was written already, on palm stalks and flat stones.
-      unsure: Think about people who knew it by heart.
-      hint: The worry is about losing something.
+      unsure: What did the report say Umar feared?
+      hint: Ask what might happen if nobody gathered it.
     - id: ih-g04.u5.ca.2
       goal: ih-g04.u5.o2
       kind: meaning
@@ -146,13 +146,13 @@ checks:
         correct: true
         feedback: Yes. Then both read the same words.
       - id: shout
-        text: Ask one hall to read louder.
-        feedback: Loudness does not change the words.
+        text: Ask one hall to tell the other from memory.
+        feedback: Memories can differ. A written copy gives both halls the same words.
       - id: one
         text: Let only one hall keep a notice.
         feedback: Then the other hall has nothing to read.
       unsure: What did copies help with?
-      hint: Think about matching words.
+      hint: Ask what each hall needs to see.
     - id: ih-g04.u5.ca.5
       goal: transfer
       kind: apply
@@ -171,7 +171,7 @@ checks:
         text: Only the copies made by Uthman were written.
         feedback: The pages gathered before the copies were written too.
       unsure: Where did Zayd collect from?
-      hint: Think of palm stalks and flat stones.
+      hint: Ask what Zayd could find before he began.
   b:
     id: ih-g04.u5.cb
     title: Check B
@@ -184,17 +184,17 @@ checks:
       prompt: Why did Uthman have copies made?
       options:
       - id: same
-        text: Some worried that different lands might read differently.
+        text: Hudhayfah was worried by disagreements over recitation.
         correct: true
         feedback: Yes. That is the reason in the report.
       - id: gift
-        text: He wanted a present for Hafsah.
-        feedback: He borrowed her pages and returned them. No present is told.
+        text: Many who knew it by heart had passed away.
+        feedback: That was the worry at the gathering. The copies answered another one.
       - id: lost
         text: The pages had gone missing.
         feedback: The pages were with Hafsah. He borrowed them.
       unsure: Think about people far apart.
-      hint: The reason is a worry about reading.
+      hint: Ask what could happen between lands far apart.
     - id: ih-g04.u5.cb.2
       goal: ih-g04.u5.o1
       kind: meaning
@@ -213,7 +213,7 @@ checks:
         text: She keeps it in a book.
         feedback: A book is writing. By heart is memory.
       unsure: Can she say it without looking?
-      hint: Think about memory.
+      hint: Ask where she finds the words when she says it.
     - id: ih-g04.u5.cb.3
       goal: ih-g04.u5.o2
       kind: source

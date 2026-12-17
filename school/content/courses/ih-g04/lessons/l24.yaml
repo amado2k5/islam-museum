@@ -43,8 +43,8 @@ steps:
       correct: true
       feedback: Yes. Each count begins at a different moment.
     - id: count
-      text: One of them cannot count.
-      feedback: Both can count well. They began at different points.
+      text: One of them forgot to count some years.
+      feedback: The story says they began at different points.
     - id: year
       text: The years are not the same length.
       feedback: Nothing in the story says that.
@@ -66,7 +66,7 @@ steps:
   - type: gloss
     term: order
   - type: text
-    text: A shared start helps in two ways. First, numbers match for everyone. Then, we can tell the order of events. The second reason grows from the first.
+    text: With one start and one way of counting, year numbers match. Then we can tell which year came first. The second reason grows from the first. Two events in one year also need months or days.
   - type: text
     text: Imagine a list with two starts. One event says year 2. Another says year 2 as well. They may not be the same time. One shared start takes away this puzzle. Our reasons are not from the report. They are ideas you can test. Ask whether each reason would work for any count.
   - type: figure
@@ -93,11 +93,11 @@ steps:
       correct: true
       feedback: Yes. The second reason builds on the first.
     - id: nice
-      text: The number looks nice, and it is short.
-      feedback: These say nothing about using one start.
+      text: The numbers match, so all the events happened together.
+      feedback: Matching numbers do not move events. They help us compare them.
     - id: old
-      text: It makes the past older, and the future longer.
-      feedback: A start does not change time itself.
+      text: The oldest start is used, so every event is older.
+      feedback: A start does not change when things happened.
     unsure: Find the pair where one helps the other.
     hint: Think of matching numbers first.
 - id: own
@@ -107,7 +107,7 @@ steps:
   - type: choice
     id: transfer
     evidence: independent
-    prompt: A pretend town has a fair each year. Two neighbours count the fairs from different starts. What helps?
+    prompt: A pretend town has one fair each year. Two neighbours count the fairs from different starts. What helps?
     options:
     - id: one
       text: Agree on one start for counting the fairs.
@@ -129,8 +129,8 @@ steps:
         correct: true
         feedback: Yes. Those are the two linked reasons.
       - id: loud
-        text: It makes the fair louder.
-        feedback: A start has nothing to do with noise.
+        text: The fair will be on the same day each year.
+        feedback: A start numbers the years. It does not set the day.
     retry:
       prompt: Two pretend librarians number books by years since different days. What helps them?
       options:
@@ -144,7 +144,7 @@ steps:
 recall:
 - id: ih-g04.u6.l24.r1
   q: Give the first reason a shared start helps.
-  a: Numbers match for everyone.
+  a: With one start and one way of counting, year numbers match.
 - id: ih-g04.u6.l24.r2
   q: Give the second, linked reason.
   a: Then we can tell which event came first.

@@ -48,8 +48,8 @@ steps:
       text: Pick the leader's own favourite day.
       feedback: Then some members may be left out.
     - id: friend
-      text: Pick the day the leader's friends like.
-      feedback: That favours some members over others.
+      text: Pick the day most of them liked last year.
+      feedback: Needs may have changed. Ask the members now.
     unsure: Who is changed by the choice?
     hint: Think about who knows which days work.
 - id: read
@@ -133,8 +133,8 @@ steps:
       text: Keep the easy days for the leader.
       feedback: That favours one person.
     - id: first
-      text: Give all days to whoever asks first.
-      feedback: Others never get to speak.
+      text: Give every helper the same day, without asking.
+      feedback: It looks equal, but some helpers may not be free then.
     unsure: Think about every helper.
     hint: A fair step gives each person a chance to speak.
     reason:
@@ -145,11 +145,11 @@ steps:
         correct: true
         feedback: Yes. Counsel means talking and listening.
       - id: fast
-        text: It is the quickest way.
-        feedback: Quick is not the same as fair.
+        text: Every helper gets exactly the day they want.
+        feedback: Sometimes needs clash, so not everyone gets their wish.
       - id: rule
-        text: The leader can never be wrong.
-        feedback: Any leader can miss something.
+        text: The leader has already decided, and then tells them.
+        feedback: Then listening could not change anything.
     retry:
       prompt: Another one. A leader must choose a class trip. What is fair?
       options:
@@ -161,8 +161,8 @@ steps:
         text: Choose alone and keep the reason secret.
         feedback: Nobody is heard.
       - id: loud
-        text: Follow the loudest pupil at once.
-        feedback: Others are left out.
+        text: Ask one pupil to speak for everyone.
+        feedback: One pupil may not know what others need.
 recall:
 - id: ih-g04.u3.l12.r1
   q: What does counsel mean?

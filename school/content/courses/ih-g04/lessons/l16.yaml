@@ -62,15 +62,15 @@ steps:
       To serve means to help others. The museum record says Umar set up registers. A register is a written list, such as a list of payments.
   - type: source
     ref: h:bukhari-4987-g04
-    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of Uthman. He had copies of the Qur'an made. He sent a copy to each province.
-    applies: Here is a second job. It helped people read alike.
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells of Uthman. A Companion named Hudhayfah was worried by disagreements over recitation. Uthman had copies of the Qur'an made and sent one to each province.
+    applies: Here is a second job. It was done so that disagreements would not divide people.
   - type: text
     text: |-
       Comparing helps us see more than one side. We ask two questions: what is alike, and what is different?
 
       Both jobs needed care. A register must be kept in order. A copy must match the pages it came from.
 
-      But one was about people and payments. The other was about reading the Qur'an alike.
+      But one was about people and payments. The other was about copies of the Qur'an.
 
       A good comparison names both sides.
   - type: gloss
@@ -153,11 +153,11 @@ steps:
         correct: true
         feedback: Yes. Comparing looks at both.
       - id: long
-        text: It is the longest answer.
-        feedback: Length is not the test.
+        text: It says which gardener did the harder job.
+        feedback: Picking a winner is not saying how they are alike and different.
       - id: nice
-        text: It says nice things about the gardeners.
-        feedback: Nice words are not a comparison.
+        text: It tells everything about watering.
+        feedback: That describes one job. A comparison looks at two.
     retry:
       prompt: Another one. One child keeps the class books. Another waters the plant.
       options:

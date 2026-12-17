@@ -20,8 +20,12 @@ terms:
 - id: caliph
   term: caliph
   plain: a leader of the Muslim community after Prophet Muhammad
+- id: sunni
+  term: Sunni
+  plain: the way most Muslims follow; this course teaches from within it
 sources:
 - w:ih04-caliphs
+adult_note: "Museum records used, on islam.museum: the person pages for Abu Bakr, Umar, Uthman and Ali. The school did not open the older works they cite."
 steps:
 - id: open
   title: A club needs a leader
@@ -44,11 +48,11 @@ steps:
       correct: true
       feedback: Yes. A leader serves the whole group and helps it carry on.
     - id: best
-      text: To take the best jobs and the best tools first.
-      feedback: That helps one person only. A leader has the whole group to think about.
+      text: To do every job alone, so members need not help.
+      feedback: A leader serves the group, and members can help too.
     - id: quiet
-      text: To stop anyone from sharing a different idea.
-      feedback: Other ideas can be useful. A leader needs to hear them.
+      text: To do everything the old way, without asking members.
+      feedback: Old ways can help, but a leader still needs to hear members.
     unsure: Think about the plants and the members. Who needs help?
     hint: Ask who a leader is there for.
 - id: read
@@ -56,7 +60,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: Muslims formed a community around Prophet Muhammad. After he passed away, the community needed a leader. Abu Bakr became that leader. He is called the first caliph. Then came Umar, Uthman and Ali, one after another.
+    text: Muslims formed a community around Prophet Muhammad. After he passed away, the community needed a leader. Abu Bakr became that leader. He is called the first caliph. Then came Umar, Uthman and Ali, one after another. Sunni Muslims call these four the Rightly Guided Caliphs.
   - type: more
     title: Where this comes from
     text: These facts are from the Islam Museum records, told in simple words.
@@ -65,17 +69,23 @@ steps:
     term: community
   - type: gloss
     term: caliph
+  - type: gloss
+    term: sunni
+
   - type: text
     text: 'This course tells the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
 
 
-      A caliph was not a new prophet. He was a leader who looked after the community. The years on the line are changed from the Muslim calendar, so they are about right.
+      A caliph was not a new prophet. He was a leader who looked after the community. The office passed in different ways. Abu Bakr received a pledge, a promise to follow him. Before he passed away, Abu Bakr named Umar. Umar named six men, and Uthman was chosen from them. Ali accepted the leadership in a hard time, when Muslims disagreed.
+
+
+      AH counts years from the Hijrah. CE, the Common Era, is used on many calendars. A Muslim year follows the moon and is shorter. So the two counts do not move together. The CE years here are about right.
 
       '
   - type: figure
     asset: ih-g04-u1-four-leaders
   - type: text
-    text: 'A leader has many jobs. A leader looks after people, listens to them and helps them decide. A leader also tries to fix problems that hurt everyone. The first caliphs led a growing community. Leading is a job of service, not a prize.
+    text: 'A leader looks after people, listens and helps fix problems. Leading is a job of service, not a prize.
 
       '
 - id: think
@@ -102,11 +112,11 @@ steps:
       correct: true
       feedback: Yes. The path belongs to all, so the leader helps all.
     - id: own
-      text: Clear only the piece near the leader's own door.
-      feedback: Others still cannot pass. A leader thinks of the whole community.
+      text: Ask only close friends which part to clear.
+      feedback: Others use the path too. A leader thinks of everyone.
     - id: wait
-      text: Say nothing until somebody else notices the problem.
-      feedback: People may stay stuck. A leader pays attention to needs.
+      text: Leave each person to clear their own part.
+      feedback: Some may not manage alone. A leader helps people work together.
     reason:
       prompt: Why is that the leader's job?
       options:
@@ -115,8 +125,8 @@ steps:
         correct: true
         feedback: Yes. That is what the role is for.
       - id: praise
-        text: A leader wants to be praised for hard work.
-        feedback: Praise is not the point. The people's need is the point.
+        text: A leader has to do every job alone.
+        feedback: A leader can ask others to help.
     unsure: Who uses the path? Think about all of them.
     hint: Look back at the three moves in the example.
 - id: try

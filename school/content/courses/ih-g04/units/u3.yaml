@@ -14,7 +14,7 @@ repair: Umar's plan gave the choice of the next leader to a group of six.
 summary_points:
 - Umar was the second caliph, after Abu Bakr.
 - A report says Umar named six men to choose among themselves.
-- A group can help, because each shares what they know.
+- A group can help, because people know different things and can catch mistakes.
 - A fair leader asks and listens before deciding.
 key_visual: ih-g04-u3-timeline
 handout:
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: In the report, Umar named six men to choose the next leader among themselves. Your plan is for a pretend club, not for real history.
+      text: In the report, Umar named six men to choose the next leader among themselves. Your plan is for a pretend club. It is our own idea, not their way.
     - type: sort
       id: who
       evidence: guided
@@ -56,9 +56,9 @@ investigation:
         category: fit
         feedback: Listening helps the group.
       - id: d
-        text: The loudest member wins.
+        text: The first to volunteer gets the job, with no talk.
         category: nofit
-        feedback: Loudness is not a way of choosing.
+        feedback: Volunteering helps, but here nobody talks it over.
       hint: Look for steps where more than one person thinks.
   - id: make
     title: Write the plan
@@ -73,15 +73,15 @@ investigation:
       - label: Talk
         text: Each says what the helper must do.
       - label: Choose
-        text: They pick one of themselves.
+        text: Each listens, then they all agree on one of themselves.
     - type: teachback
       id: plan
       prompt: 'Write three lines for the chess club: who talks, what they share, and how one is chosen.'
-      model: Six members are named to talk. Each one says what a good helper does. Then they choose one of themselves.
+      model: Six members volunteer to talk. Each says what a good helper does, while the others listen. Then each has one vote for one of the six.
       criteria:
       - It names a small group.
       - It says the group listens to each other.
-      - It says how one person is chosen.
+      - It says how one person is chosen, such as agreeing or one vote each.
   product: A three-line plan for how a pretend club chooses.
   self_check:
   - My plan has a small group.
@@ -120,17 +120,17 @@ checks:
       prompt: What are linked reasons?
       options:
       - id: follow
-        text: Two reasons where one helps the other.
+        text: Two different reasons that help with the same choice.
         correct: true
-        feedback: Yes. One leads to the next.
+        feedback: Yes. Each adds something, and both help.
       - id: same
         text: The same reason said twice.
         feedback: Saying it twice adds nothing.
       - id: two
         text: Any two facts at all.
-        feedback: The two parts must connect.
-      unsure: Think about the arrow between two boxes.
-      hint: Ask if the second part follows from the first.
+        feedback: The two must both be about the same choice.
+      unsure: Think about the two boxes in the picture.
+      hint: Does each reason add something new to the same choice?
     - id: ih-g04.u3.ca.3
       goal: ih-g04.u3.o2
       kind: source
@@ -147,10 +147,10 @@ checks:
         text: He named one man to lead.
         feedback: The report names six men to choose.
       - id: none
-        text: He made no plan at all.
-        feedback: The report tells of his plan.
+        text: He named six men to advise him while he chose.
+        feedback: The six were to choose among themselves.
       unsure: Think about what the report says.
-      hint: Read what Umar named.
+      hint: Who was to make the choice?
     - id: ih-g04.u3.ca.4
       goal: ih-g04.u3.o4
       kind: apply
@@ -182,8 +182,8 @@ checks:
         correct: true
         feedback: Yes. A leader can leave a choice to a group.
       - id: loud
-        text: A leader should follow the loudest voice.
-        feedback: Loudness is not careful choosing.
+        text: A leader should ask one friend and then decide alone.
+        feedback: That still leaves most people out.
       - id: never
         text: A leader should never decide anything.
         feedback: Leaders do decide, often after listening.
@@ -211,7 +211,7 @@ checks:
         text: Ten.
         feedback: The report says six.
       unsure: Think about the picture of the plan.
-      hint: How many circles were in the ring?
+      hint: What did the outer ring in the picture stand for?
     - id: ih-g04.u3.cb.2
       goal: ih-g04.u3.o4
       kind: meaning
@@ -263,8 +263,8 @@ checks:
         correct: true
         feedback: Yes. One reason leads to the next.
       - id: loud
-        text: They can all talk at once, so it is better.
-        feedback: Noise is not a reason.
+        text: If most pupils like a story, everyone will like it.
+        feedback: Some pupils may still like a different story.
       - id: one
         text: One pupil knows everything.
         feedback: Then others would add nothing.
@@ -285,8 +285,8 @@ checks:
         text: The leader makes the rule without hearing anyone.
         feedback: The leader decides alone here.
       - id: coin
-        text: Nobody thinks, and a coin decides.
-        feedback: A coin does not listen to anyone.
+        text: Every member writes a rule, and the leader picks one unseen.
+        feedback: Writing helps, but here nobody talks or listens together.
       unsure: Look for people talking and listening.
       hint: Who takes part in the choice?
 updated: '2026-12-16'

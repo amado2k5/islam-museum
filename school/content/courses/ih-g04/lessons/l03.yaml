@@ -22,14 +22,13 @@ terms:
   plain: help someone see and fix a mistake
 sources:
 - w:ih04-caliphs
+adult_note: "The speech is in the museum's quote record of Abu Bakr, which cites al-Tabari and al-Bidaya wal-Nihaya. The school did not open those books."
 steps:
 - id: open
   title: A new captain
   minutes: 2
   blocks:
-  - type: figure
-    asset: is-g04-pic-home-lamp
-    caption: A picture to look at.
+  
   - type: story
     text: 'Here is a pretend story. A new team captain makes a plan. One player sees a mistake in it. The player is not sure whether to say so.
 
@@ -44,8 +43,8 @@ steps:
       correct: true
       feedback: Yes. Then the captain can fix the plan.
     - id: hide
-      text: Never hearing that anything is wrong.
-      feedback: Then the mistake stays in the plan.
+      text: Hearing about the mistake only after the match.
+      feedback: Then it is too late to fix the plan.
     - id: cheer
       text: Hearing only that the plan is wonderful.
       feedback: Kind words are nice, but they cannot fix a mistake.
@@ -56,10 +55,11 @@ steps:
   minutes: 3
   blocks:
   - type: figure
-    asset: is-g04-pic-stepping-stones
-    caption: A picture to look at.
+    asset: ih-g04-pic-two-paths
+    caption: "Two pretend paths: one for help, one for putting right."
+  
   - type: text
-    text: The museum records Abu Bakr's first speech as leader. Historians such as al-Tabari passed it on. In it, he said he had been put in charge, though he was not the best. He asked people to help him when he did right. He asked them to set him straight if he went wrong.
+    text: The museum records a speech said to be Abu Bakr's first as leader. Al-Tabari, a historian, is one source it gives. In it, he said he had been put in charge, though he was not the best. He asked people to help him when he did right. He asked them to set him straight if he went wrong.
   - type: more
     title: Where this comes from
     text: These facts are from the Islam Museum records, told in simple words.
@@ -102,11 +102,11 @@ steps:
       correct: true
       feedback: Yes. This is a polite warning about a mistake.
     - id: flatter
-      text: A member saying, Every plan you make is perfect.
-      feedback: That does not help to find the closed hall.
+      text: A member saying, Keep that day, since you chose it.
+      feedback: That is kind to the leader, but the hall stays closed.
     - id: mock
-      text: A member laughing at the leader for the mistake.
-      feedback: Laughing does not set things straight. Calm words do.
+      text: A member who knows, but says nothing to be polite.
+      feedback: Staying quiet does not help. A polite warning does.
     reason:
       prompt: Why is that worth hearing?
       options:
@@ -115,8 +115,8 @@ steps:
         correct: true
         feedback: Yes. That is what Abu Bakr asked for.
       - id: loud
-        text: It is the loudest thing anyone says.
-        feedback: Loudness does not make words helpful.
+        text: It shows that the member is better than the leader.
+        feedback: The point is to fix the plan, not to be better.
     unsure: Which words could change the plan for the better?
     hint: Remember the two things Abu Bakr asked for.
 - id: try
@@ -136,7 +136,7 @@ steps:
       text: Stay silent and copy him.
       feedback: He asked for the opposite. He wanted help with mistakes.
     - id: leave
-      text: Stop helping him at once.
+      text: Choose a new leader straight away.
       feedback: He asked to be set straight, not left alone.
     unsure: Look at the card with two paths.
     hint: 'Follow the path marked: if I go wrong.'
@@ -146,12 +146,12 @@ steps:
       - id: help
         text: Help him.
         correct: true
-        feedback: Yes. He asked for help when he did right.
+        feedback: Yes. Agreeing is not the same as helping. He asked for help.
       - id: fight
-        text: Argue with every choice.
+        text: Agree with all he says.
         feedback: He asked for help when he did right.
       - id: watch
-        text: Only watch and say nothing.
+        text: Leave all the work to him.
         feedback: He invited people to take part by helping.
 recall:
 - id: ih-g04.u1.l3.r1

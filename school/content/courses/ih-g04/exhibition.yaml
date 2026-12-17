@@ -1,14 +1,14 @@
 id: ih-g04.exhibition
-title: Two decisions on one sheet
+title: Three things I can explain
 minutes: 30
-intro: This is the last piece of the course. You compare two community decisions on one sheet. Nobody collects your work.
+intro: This is the last piece of the course. You choose a source, a place and a new case. Then you say how they connect. Nobody collects your work.
 steps:
-- title: Choose two decisions
-  text: Choose the gathering of the Qur'an and the start of the years. About 5 minutes.
-- title: Fill a table
-  text: Write who, why and what for each. About 15 minutes.
-- title: Say one thing alike
-  text: Write one thing they share and one difference. About 5 minutes.
+- title: Choose three things
+  text: Choose one source, one place and one new case. About 5 minutes.
+- title: Write three labels
+  text: Say what the source says, what the place is and what happens in the case. About 15 minutes.
+- title: Say how they connect
+  text: Write one sentence that links them. Write one thing your source does not say. About 5 minutes.
 - title: Check and keep
   text: Compare with the two models. Change one sentence that says too much. Keep your sheet. About 5 minutes.
 cards:
@@ -32,7 +32,7 @@ cards:
   - id: src-year
     label: A start for years
     ref: h:bukhari-3934
-    prompt: Which day did the Companions choose to count from?
+    prompt: What event did the Companions count from?
   places:
   - id: pl-madinah
     label: Madinah
@@ -60,36 +60,36 @@ cards:
     label: A shared list
     prompt: A family keeps recipes on many loose pages.
 example:
-  theme: Deciding together
-  source: Qur'an 42:38 says believers manage their affairs by consulting.
-  place: A town where people meet.
-  case: A club asks everyone before choosing.
-  link: Who should be heard before we decide?
+  theme: Who should be heard before we decide?
+  source: Qur'an 42:38 speaks of believers whose affairs are a matter of counsel.
+  place: Madinah, a town where many Muslims lived together.
+  case: A pretend club has to choose who leads, so it asks its members first.
+  link: The verse speaks of talking together. The club can try that. The verse does not speak of clubs.
 models:
 - level: clear
-  label: 'Gathering the Qur''an: Abu Bakr asked Zayd, so that it would not be lost. Counting years: the Companions chose the arrival in Madinah, so people could count the same way.'
-  comment: Clear. Who and why are there for both.
+  label: 'Source: report 4986 says Abu Bakr asked Zayd to gather the Qur''an. Place: Madinah. Case: a family puts loose recipes in one book.'
+  comment: Clear. The source, the place and the case are all there.
 - level: strong
-  label: Both solved a shared problem after people asked each other. One kept words safe. One helped people count time. I know this from reports in Sahih al-Bukhari. I do not know what each person said.
-  comment: Strong. It names the likeness, the difference and what the sources do not say.
+  label: The report and the family both bring loose pieces together. But recipes are not the Qur'an. The report does not say what Zayd felt.
+  comment: Strong. It names a likeness, a difference and something the source does not say.
 rubric:
-- criterion: Who and why
-  look: One decision has no reason.
-  clear: Both have who and why.
-  strong: I name the source for each.
-- criterion: Alike
-  look: I say they are the same.
-  clear: I name one likeness.
-  strong: I give a reason for it.
-- criterion: Different
-  look: I name no difference.
-  clear: I name one difference.
-  strong: I say why it matters.
-- criterion: Care
-  look: I guessed what people felt.
-  clear: I kept to the sources.
-  strong: I say what we do not know.
-paper: 'Draw a table with two columns and three rows: who, why, what.'
+- criterion: Source
+  look: I say more than it says.
+  clear: I say what it says.
+  strong: I name it and say what it does not say.
+- criterion: Place
+  look: I guess what it looked like.
+  clear: I say one known fact.
+  strong: I say what the map does not show.
+- criterion: New case
+  look: I only copy the old story.
+  clear: I tell my own pretend case.
+  strong: I name a likeness and a difference.
+- criterion: Link
+  look: My three things stay apart.
+  clear: I link them in one sentence.
+  strong: I say where the link stops.
+paper: Draw three boxes called source, place and new case. Write in each. Add your linking sentence below.
 updated: '2026-12-16'
 review:
   status: draft

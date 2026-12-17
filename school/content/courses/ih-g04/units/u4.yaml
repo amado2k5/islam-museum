@@ -13,7 +13,7 @@ likely_error: The four caliphs ruled at the same time.
 repair: 'They led one after another: Abu Bakr, Umar, Uthman, then Ali.'
 summary_points:
 - A report says the six talked, and Uthman was chosen.
-- A report says Uthman had copies of the Qur'an made and sent out.
+- A report says Uthman had copies of the Qur'an made so disagreements would not divide people.
 - Ali was the cousin of Prophet Muhammad and the fourth caliph.
 - The four led one after another, each serving in different ways.
 key_visual: ih-g04-u4-four-in-row
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: 'The four led one after another: Abu Bakr, Umar, Uthman, then Ali. Other Muslims understand who should have led differently, and older grades explain it.'
+      text: "The four led one after another: Abu Bakr, Umar, Uthman, then Ali. Other Muslims understand who should have led differently, and older grades explain it. Abu Bakr asked people to help him and correct him. Ali was Prophet Muhammad's cousin."
     - type: order
       id: lead
       evidence: guided
@@ -70,15 +70,17 @@ investigation:
     - type: teachback
       id: cards
       prompt: Write the name, the place in order and one fact on each of four cards.
-      model: Abu Bakr, first. Umar, second, set up registers. Uthman, third, had copies written. Ali, fourth, cousin of Prophet Muhammad.
+      model: Abu Bakr, first, asked people to correct him. Umar, second, set up registers. Uthman, third, had copies written. Ali, fourth, cousin of Prophet Muhammad.
       criteria:
       - There are four cards.
       - Each card shows the order.
+      - Each card has one true fact besides its order.
       - No card has a picture of a person.
   product: Four leader cards, in order, with no picture of a person.
   self_check:
   - I made four cards.
   - Each card shows its place in order.
+  - Each card has one true fact besides its order.
   - No card has a picture of a person.
   paper: Fold one sheet into four parts. Write one leader in each part. Put them in order.
 checks:
@@ -117,8 +119,8 @@ checks:
         correct: true
         feedback: Yes. He came after three others.
       - id: four
-        text: He led four towns.
-        feedback: Fourth is about order.
+        text: He was caliph for four years.
+        feedback: Fourth is about his place in the order, not a number of years.
       - id: one
         text: He led alongside three others.
         feedback: They led one after another.
@@ -133,14 +135,14 @@ checks:
       prompt: Why did Uthman have copies made?
       options:
       - id: alike
-        text: So people would read the Qur'an alike.
+        text: So disagreements over the Qur'an would not divide people.
         correct: true
         feedback: Yes. The report names this worry.
       - id: gift
-        text: To give gifts to friends.
+        text: Because only one person was allowed to read the pages.
         feedback: The report does not say that.
       - id: lose
-        text: Because the first pages were thrown away.
+        text: Because the first pages had been lost.
         feedback: The pages were returned to Hafsah.
       unsure: What worry does the report name?
       hint: Read what worried people.
@@ -156,8 +158,8 @@ checks:
         correct: true
         feedback: Yes. Alike and different.
       - id: door
-        text: The door helper is the best.
-        feedback: That only praises one.
+        text: The door helper has the more important job.
+        feedback: That ranks them. It does not say what is alike.
       - id: snack
         text: The snack helper carries snacks.
         feedback: This describes one job only.
@@ -178,8 +180,8 @@ checks:
         text: Four names in one circle at once.
         feedback: They did not lead at once.
       - id: one
-        text: Only one name.
-        feedback: There were four.
+        text: Four names listed in alphabet order.
+        feedback: The alphabet does not show who led first.
       unsure: Think about what the lesson says.
       hint: Think about the order.
   b:
@@ -217,13 +219,13 @@ checks:
         correct: true
         feedback: Yes. That is a pledge.
       - id: race
-        text: A race between them.
-        feedback: A pledge is not a race.
+        text: A promise to share the job of leader.
+        feedback: There was one caliph. A pledge accepts that leader.
       - id: list
-        text: A list of names.
-        feedback: A list is a register.
+        text: A list of the people who may lead next.
+        feedback: A pledge is a promise, not a list.
       unsure: Think about what the lesson says.
-      hint: Think about a promise.
+      hint: What do people give a new leader they accept?
     - id: ih-g04.u4.cb.3
       goal: ih-g04.u4.o4
       kind: source
@@ -259,8 +261,8 @@ checks:
         text: The second caliph.
         feedback: He was the fourth.
       - id: tall
-        text: He was very tall.
-        feedback: The lesson does not say that.
+        text: He was the first caliph, because he accepted Islam early.
+        feedback: He accepted Islam early, but Abu Bakr was the first caliph.
       unsure: Think about what the lesson says.
       hint: Pick a line the card says.
     - id: ih-g04.u4.cb.5
@@ -268,20 +270,20 @@ checks:
       kind: apply
       rationale: The likely error in a new setting.
       type: choice
-      prompt: A pretend club had four leaders, one after another. Who led together?
+      prompt: A pretend club list says Noor led first, then Adam, Sara and Omar. What does it show?
       options:
       - id: none
-        text: None of them. Each led in turn.
+        text: Each led after the one before.
         correct: true
-        feedback: Yes. In turn means one at a time.
+        feedback: Yes. They led one at a time.
       - id: all
-        text: All four together.
-        feedback: One after another is not together.
+        text: Noor was the most important of the four.
+        feedback: First tells the order, not who matters most.
       - id: two
-        text: The first and last together.
+        text: All four began on the same day.
         feedback: They did not lead at once.
       unsure: Think about what the lesson says.
-      hint: Think about the words one after another.
+      hint: What do the words first and then tell you?
 updated: '2026-12-16'
 review:
   status: draft

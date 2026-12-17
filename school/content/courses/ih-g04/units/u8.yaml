@@ -16,6 +16,7 @@ summary_points:
 - One decision chose where to start counting the years.
 - Companions took part in both.
 - The two decisions did different jobs.
+- These are from the first four caliphs' time. Later grades tell what came after.
 key_visual: ih-g04-u8-table
 handout:
   title: Side by side
@@ -34,12 +35,12 @@ investigation:
     - type: source
       ref: h:bukhari-4986-g04
       teach_heading: What it says
-      teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+      teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it. Zayd used writings and people who knew it by heart.
       applies: Use this for the first decision.
     - type: source
       ref: h:bukhari-3934
       teach_heading: What it says
-      teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
+      teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from Prophet Muhammad's arrival in Madinah. They did not count from when he was sent or passed away.
       applies: Use this for the second decision.
     - type: sort
       id: facts
@@ -80,11 +81,11 @@ investigation:
         correct: true
         feedback: Yes. It tells what is shared and what differs.
       - id: s
-        text: Both solved the same problem.
-        feedback: One dealt with a text and one with years.
+        text: Both were about writing things down in order.
+        feedback: The calendar report is about where the count starts.
       - id: o
-        text: The count of years gathered the pages.
-        feedback: These were two separate decisions.
+        text: Both were made because of a worry about loss.
+        feedback: Only the first report tells of that worry.
       unsure: Check each part against the reports.
       hint: A fair sentence matches both reports.
       retry:
@@ -129,7 +130,7 @@ checks:
         text: Hafsah
         feedback: The report does not say she asked.
       unsure: Think of who led then.
-      hint: He is not the one who worried.
+      hint: "Ask: who was leading when Umar raised his worry?"
     - id: ih-g04.u8.ca.2
       goal: ih-g04.u8.o2
       kind: meaning
@@ -148,7 +149,7 @@ checks:
         text: Neither has it
         feedback: Something must be there to be shared.
       unsure: Think of shared things.
-      hint: It is about both.
+      hint: "Ask: how many of the two must have it?"
     - id: ih-g04.u8.ca.3
       goal: ih-g04.u8.o3
       kind: source
@@ -235,7 +236,7 @@ checks:
         text: When Prophet Muhammad passed away
         feedback: The report says they did not.
       unsure: Think of the report about the calendar.
-      hint: It is an arrival.
+      hint: "Ask: which day does the report say they chose?"
     - id: ih-g04.u8.cb.2
       goal: ih-g04.u8.o3
       kind: meaning
@@ -254,7 +255,7 @@ checks:
         text: The longer of the two
         feedback: Length is not what difference means.
       unsure: Think of same and not same.
-      hint: It is the opposite of shared.
+      hint: "Ask: is this about same or not same?"
     - id: ih-g04.u8.cb.3
       goal: ih-g04.u8.o2
       kind: source
@@ -293,7 +294,7 @@ checks:
         text: Only the things chosen
         feedback: That answers what.
       unsure: Think about the question why.
-      hint: It asks for a reason.
+      hint: "Ask: what does the word why look for?"
     - id: ih-g04.u8.cb.5
       goal: transfer
       kind: apply
@@ -306,11 +307,11 @@ checks:
         correct: true
         feedback: Yes. The aims may differ.
       - id: d
-        text: Which was chosen on a sunnier day
-        feedback: The weather tells nothing about the aim.
+        text: Whether the same pupils chose both
+        feedback: The same pupils can solve different problems.
       - id: n
-        text: Which has the longer name
-        feedback: A name's length tells nothing.
+        text: Which one was chosen first
+        feedback: The order does not show what each was for.
       unsure: Think about why each was chosen.
       hint: Ask what problem each one met.
 updated: '2026-12-16'

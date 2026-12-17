@@ -14,8 +14,8 @@ repair: The report says the count began from his arrival in Madinah.
 summary_points:
 - A count of years needs a chosen start.
 - The report says the Companions counted from the arrival of Prophet Muhammad in Madinah.
-- AH means after the Hijrah, and converted years are approximate.
-- A shared start makes numbers match, so events can be put in order.
+- AH marks a Hijri year, and converted years are approximate.
+- One start and one way of counting make year numbers match, so years can be ordered.
 key_visual: ih-g04-u6-two-labels
 handout:
   title: A line with a Hijri start
@@ -60,11 +60,12 @@ investigation:
     - type: teachback
       id: draw
       prompt: Draw your timeline on paper. Then say where the count starts and why you chose your event.
-      model: My line starts at 1 AH, the Hijrah. The count began from the arrival in Madinah. My event is Abu Bakr beginning to lead in 11 AH, about 632.
+      model: My line starts at 1 AH, the year of the Hijrah. The count is from the arrival in Madinah. My event is Abu Bakr beginning to lead in 11 AH, about 632. I chose it because he was the first caliph.
       criteria:
       - It starts at 1 AH.
       - It has one more event with an AH year.
       - It says the converted year is about.
+      - It says why you chose the event.
   product: A timeline with a Hijri start and one event.
   self_check:
   - My line starts at the Hijrah.
@@ -94,26 +95,26 @@ checks:
         text: The day he was sent.
         feedback: The report says that day was not chosen.
       unsure: Think of the report.
-      hint: It is linked to a journey.
+      hint: Ask what the report names as the start.
     - id: ih-g04.u6.ca.2
       goal: ih-g04.u6.o3
       kind: meaning
       rationale: Meaning of AH, lesson 23.
       type: choice
-      prompt: What does "11 AH" mean?
+      prompt: A card shows "11 AH". What does it label?
       options:
       - id: after
-        text: The year 11, counted after the Hijrah.
+        text: The eleventh year of the Hijri count.
         correct: true
-        feedback: Yes. AH means after the Hijrah.
-      - id: age
-        text: A person is 11 years old.
-        feedback: AH marks a year count, not an age.
-      - id: page
-        text: Page 11 of a book.
-        feedback: It is a year, not a page.
-      unsure: What is H short for?
-      hint: H is for Hijrah.
+        feedback: Yes. AH marks a year of the Hijri count.
+      - id: birth
+        text: The eleventh year after the birth of Prophet Muhammad.
+        feedback: The report names his arrival, not his birth.
+      - id: other
+        text: The eleventh year of the other count on the line.
+        feedback: The other count has its own number, such as about 632.
+      unsure: Which count does AH belong to?
+      hint: Ask where this count begins.
     - id: ih-g04.u6.ca.3
       goal: ih-g04.u6.o4
       kind: source
@@ -181,20 +182,20 @@ checks:
       kind: recall
       rationale: Recall of the label, lesson 23.
       type: choice
-      prompt: What does AH stand for?
+      prompt: A line shows "13 AH" and "about 634". What does AH show?
       options:
       - id: h
-        text: After the Hijrah.
+        text: The 13 belongs to the count from the year of the Hijrah.
         correct: true
-        feedback: Yes. It counts from the Hijrah.
-      - id: ah
-        text: After the Harvest.
-        feedback: AH is about the Hijrah, not a harvest.
-      - id: at
-        text: At Home.
-        feedback: It is a label for years.
-      unsure: Which journey starts the count?
-      hint: H is for a journey.
+        feedback: Yes. AH marks a Hijri year.
+      - id: both
+        text: The 634 belongs to the count from the year of the Hijrah.
+        feedback: AH stands beside the 13. The 634 is from another count.
+      - id: exact
+        text: The 13 is only a guess, so it is not exact.
+        feedback: The word about marks the estimate. It is beside 634.
+      unsure: Which number is AH beside?
+      hint: Ask what each number counts from.
     - id: ih-g04.u6.cb.2
       goal: ih-g04.u6.o1
       kind: meaning
@@ -255,13 +256,13 @@ checks:
         category: good
         feedback: This is the linked second reason.
       - id: c
-        text: The club gets a bigger room.
+        text: Every event happens in year 1.
         category: 'no'
-        feedback: A start does not change rooms.
+        feedback: Only the first year of the count is year 1.
       - id: d
-        text: The years get shorter.
+        text: Nobody needs to write the events down.
         category: 'no'
-        feedback: A start does not change time.
+        feedback: A start numbers the years. Events still need writing.
       hint: Ask what one shared start can change.
     - id: ih-g04.u6.cb.5
       goal: transfer

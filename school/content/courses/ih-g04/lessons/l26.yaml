@@ -9,6 +9,7 @@ outcome:
   can: compare where Kufa and Basra are on a drawn map
 minutes: 10
 updated: '2026-12-16'
+adult_note: "Kufa's founding year varies: museum records also report 15, 18 or 19 AH. The course does not test an exact year. Museum records used, on islam.museum: the place pages for Kufa and Basra."
 review:
   status: draft
   authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
@@ -45,12 +46,11 @@ steps:
       text: Choose which name sounds nicer
       feedback: A name's sound tells us little about a town.
     unsure: Comparing needs two things side by side.
-    hint: Think about both dots, not only one.
+    hint: "Ask: how many towns must he look at?"
 - id: read
   title: Read about Kufa
   minutes: 3
   blocks:
-  - { type: figure, asset: ih-g04-pic-river-palms, caption: "A river bank, imagined. It shows no real place." }
   - type: text
     text: Kufa is in Iraq, like Basra. It stands on a *bank* of the Euphrates river, near a place called al-Hira.
   - type: gloss
@@ -62,17 +62,17 @@ steps:
     text: The town facts in this lesson come from Islam Museum's records about Kufa and Basra.
     source: w:ih04-towns
   - type: text
-    text: The line below shows when Kufa began. AH means years counted from the Hijrah. The other year is worked out from it, so we say about.
+    text: Kufa is often dated to about 17 AH. Other accounts give other years. AH means years counted from the Hijrah.
   - type: figure
     asset: ih-g04-u7-kufa-line
-    caption: Kufa's start on a line. The second year is approximate.
+    caption: A common date for Kufa's start. Accounts differ.
   - type: gloss
     term: compare
   - type: text
-    text: Utba ibn Ghazwan set up the camp at Basra, so different people began the two towns. Basra is by the Shatt al-Arab. On the map, Kufa is north and west of Basra. Look for both on the map.
+    text: Utba ibn Ghazwan set up the camp at Basra, so different people began the two towns. Umar was leading the Muslims both times. Old Basra was some way from its river. On the map, Kufa is north and west of Basra. Look for both on the map.
   - type: figure
     asset: ih-g04-u7-map
-    caption: A drawn map. Not to scale. It has no coasts or borders.
+    caption: A drawn map. Not to scale. It has no coasts, rivers or borders.
   - type: example
     title: Compare one thing
     setup: Lina compares the water beside each town.
@@ -80,9 +80,9 @@ steps:
     - label: Kufa
       text: It is on a bank of the Euphrates.
     - label: Basra
-      text: It is by the Shatt al-Arab.
+      text: Canals were dug to bring water to old Basra.
     - label: Same and different
-      text: Both are by a river. The rivers have different names.
+      text: Both used river water. Kufa stood on a bank, and Basra used canals.
 - id: try
   title: Same or different?
   minutes: 3
@@ -102,17 +102,17 @@ steps:
       category: same
       feedback: The lesson puts both towns in Iraq.
     - id: i2
-      text: The name of the river beside the town.
+      text: Where the town stood beside water.
       category: diff
-      feedback: One is the Euphrates. The other is the Shatt al-Arab.
+      feedback: Kufa stood on a river bank. Old Basra was some way from its river.
     - id: i3
       text: The person who set up the town.
       category: diff
       feedback: The records name Sa'd for Kufa and Utba for Basra.
     - id: i4
-      text: A river runs beside the town.
+      text: The town began when Umar was leading.
       category: same
-      feedback: Each town stands by a river.
+      feedback: The lesson says this of both towns.
     hint: Check Kufa first, then check Basra.
 - id: new
   title: Compare two new places
@@ -136,7 +136,7 @@ steps:
       text: Both villages have a well and a market.
       feedback: Hill Village has no market. Read the story again.
     unsure: A good comparison speaks about both villages.
-    hint: Check each village for the well and the market.
+    hint: "Ask: does this sentence speak truly about both villages?"
     reason:
       prompt: Why is that a good comparison?
       options:
@@ -145,11 +145,11 @@ steps:
         correct: true
         feedback: Yes. That is what comparing does.
       - id: long
-        text: It is the longest of the sentences.
-        feedback: Length does not make a comparison.
+        text: It tells the most about Reed Village.
+        feedback: A comparison looks at both villages.
       - id: first
-        text: It names Reed Village first.
-        feedback: The order of names does not matter.
+        text: It only lists what the villages share.
+        feedback: It also gives a difference, the market.
     retry:
       prompt: Green Town has trees and a school. Sand Town has a school but no trees. Which sentence compares them?
       options:
@@ -169,7 +169,7 @@ recall:
   a: You look for what is the same and what is different.
 - id: ih-g04.u7.l26.r2
   q: Name one thing Kufa and Basra share.
-  a: Both are in Iraq, and both stand by a river.
+  a: Both are in Iraq, and both began when Umar was leading.
 paper:
   title: Two towns, two columns
-  text: Fold a sheet in half. Write Kufa on one side and Basra on the other. Draw a river on each side. Write one thing that is the same and one that differs.
+  text: Fold a sheet in half. Write Kufa on one side and Basra on the other. Draw water on each side. Write one thing that is the same and one that differs.

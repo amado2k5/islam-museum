@@ -23,6 +23,7 @@ terms:
 sources:
 - h:bukhari-3934
 - h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
 steps:
 - id: open
   title: Two cards
@@ -40,13 +41,13 @@ steps:
       correct: true
       feedback: Yes. The same questions for both cards make them easy to compare.
     - id: long
-      text: Which card is longer and which is shorter?
-      feedback: The length of a card says little about the choice.
+      text: When was each, and nothing else?
+      feedback: A time helps, but we also need who, why and what.
     - id: fav
-      text: Which card do I like best today?
-      feedback: Liking a card does not show what happened.
+      text: Which choice was the better one?
+      feedback: First find out what happened in each.
     unsure: Think about what you would want to know about any choice.
-    hint: Good questions work for both cards.
+    hint: "Ask: could I answer this for each card?"
 - id: read
   title: Read two reports
   minutes: 3
@@ -61,13 +62,13 @@ steps:
   - type: source
     ref: h:bukhari-4986-g04
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it. Zayd used writings and people who knew it by heart.
     applies: 'This is the first decision: to gather the Qur''an into pages.'
   - type: source
     ref: h:bukhari-3934
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
-    applies: 'This is the second decision: where to start counting the years. This report does not say why.'
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from Prophet Muhammad's arrival in Madinah. They did not count from when he was sent or passed away.
+    applies: 'This is the second decision. Year 1 begins with Muharram, before the arrival. The report does not say why.'
   - type: figure
     asset: ih-g04-u8-table
     caption: An empty table with three questions for two decisions.
@@ -117,24 +118,24 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: In a pretend garden club, Ben made one list of plant names. Sara had asked him to. The old labels were fading.
+    text: In a pretend garden club, Ben made one list of plant names. Sara had asked him to, because the old labels were fading.
   - type: choice
     id: why
     evidence: independent
-    prompt: Which words tell WHY the list was made?
+    prompt: What problem made Sara ask for a new list?
     options:
     - id: labels
       text: The old labels were fading.
       correct: true
-      feedback: Yes. It gives the reason for the choice.
+      feedback: Yes. That is the problem she wanted to solve.
     - id: who
       text: Sara asked Ben to do it.
-      feedback: That tells who asked.
+      feedback: That tells who asked Ben, not what was wrong.
     - id: what
       text: Ben made one list of names.
-      feedback: That tells what was done.
+      feedback: That tells what was done, not the problem.
     unsure: Say the question Why, then find the answer.
-    hint: A reason explains what led to the choice.
+    hint: "Ask: what was wrong before the new list?"
     reason:
       prompt: How do you know it is the why?
       options:
@@ -143,11 +144,11 @@ steps:
         correct: true
         feedback: Yes. A why is what leads to a choice.
       - id: name
-        text: It has a person's name in it.
-        feedback: It has no name. Think about what a why does.
+        text: It tells what Ben did.
+        feedback: Fading labels are not something Ben did.
       - id: last
-        text: It comes last in the story.
-        feedback: Place in a story does not make something a reason.
+        text: It tells who wanted the list.
+        feedback: That is Sara. The why is the problem.
     retry:
       prompt: Ali moved the class chairs into a ring, because some pupils could not see. Which words tell WHAT he did?
       options:
@@ -167,7 +168,7 @@ recall:
   a: Abu Bakr.
 - id: ih-g04.u8.l29.r2
   q: Where does the count of years start, in report 3934?
-  a: From when Prophet Muhammad arrived in Madinah.
+  a: From Prophet Muhammad's arrival in Madinah.
 paper:
   title: Your own table
-  text: Draw a table with two columns and three rows. Label the rows who, why and what. Fill it in for the two decisions. Write not said where a report gives no answer.
+  text: Draw three columns headed Question, Gathering and Counting. Add rows for who, why and what. Copy the What row from the example. Fill the others. Where a report gives no answer, write not said.

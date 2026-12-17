@@ -26,6 +26,7 @@ terms:
 sources:
 - h:bukhari-4986-g04
 - h:bukhari-4987-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
 steps:
 - id: open
   title: Open the case
@@ -133,8 +134,8 @@ steps:
         correct: true
         feedback: Yes. That is how a claim can be checked.
       - id: long
-        text: It makes a sentence sound longer and grander.
-        feedback: The aim is checking, not sounding grand.
+        text: Naming them shows that many people like the story.
+        feedback: The aim is checking, not how many people like it.
     retry:
       prompt: Which note helps a reader check a claim?
       options:

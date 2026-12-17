@@ -37,11 +37,12 @@ steps:
     title: Gentle with people
     minutes: 3
     blocks:
-      - { type: figure, asset: is-g04-pic-two-ribbons, caption: "A picture to look at." }
+      - type: text
+        text: "In simple words: Prophet Muhammad was gentle with people. Stern means harsh. Dispersed means went away."
       - type: source
         ref: "q:3:159"
         teach: |
-          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was lenient with them. If he had been stern and fierce of heart, they would have dispersed. It also tells him to consult them.
+          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was gentle with them. If he had been harsh, they would have left. It also tells him to consult them.
       - type: gloss
         term: disagree
       - type: gloss
@@ -53,7 +54,10 @@ steps:
         asset: ih-g04-u2-calm-words
       - type: text
         text: |
-          A different idea is not a fight. It can help a group find a better plan. Start by hearing the whole idea. Then speak about the plan, not about the person. A reason helps your friend understand you. After that, you can listen again and choose together. Calm words can keep a friendship going. Gentle does not mean silent. You can still say what you think.
+          A different idea is not a fight. It can help find a better plan. Speak about the plan, not about the person. Gentle does not mean silent.
+        - type: safety
+        title: You may walk away
+        text: "These words are for safe choices with friends. If someone hurts, threatens, pushes or frightens you, stop. Walk away and tell a trusted adult. You do not have to agree or keep explaining."
   - id: practise
     title: Try the words
     minutes: 2
@@ -88,7 +92,7 @@ steps:
         options:
           - { id: calm, text: "I hear you. I prefer blue, because it shows up well.", correct: true, feedback: "Yes. It is gentle and gives a reason." }
           - { id: stern, text: "No. We are using mine, and that is all.", feedback: "That is stern. It shuts the other out." }
-          - { id: mock, text: "Only a baby would pick that colour.", feedback: "That hurts and ends the talk." }
+          - { id: mock, text: "Fine, have yours. I will just stop talking.", feedback: "Your idea and reason are never heard." }
         reason:
           prompt: Why is that a good answer?
           options:
@@ -101,10 +105,10 @@ steps:
           options:
             - { id: soft, text: "Tell me more. I have a different idea, because of the time.", correct: true, feedback: "Yes. It asks, then gives a reason." }
             - { id: cut, text: "Stop talking. My plan is the only one.", feedback: "That is harsh and cuts them off." }
-            - { id: sneer, text: "You always have bad ideas.", feedback: "It attacks the person, not the plan." }
+            - { id: sneer, text: "Say yes, then quietly do your own plan.", feedback: "Your friend never hears your idea." }
 recall:
   - { id: ih-g04.u2.l8.r1, q: "What are the three parts of the calm way?", a: "Listen to the end, say you see it another way, give a calm reason." }
-  - { id: ih-g04.u2.l8.r2, q: "What might happen with a stern leader, according to verse 3:159?", a: "People would have dispersed from around him." }
+  - { id: ih-g04.u2.l8.r2, q: "What might happen with a stern leader, according to verse 3:159?", a: "People would have gone away from him." }
 paper:
   title: Calm words card
   text: |

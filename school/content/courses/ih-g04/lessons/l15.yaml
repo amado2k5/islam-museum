@@ -23,6 +23,7 @@ terms:
 sources:
 - w:ih04-caliphs
 - w:ih04-towns
+adult_note: "Museum records used, on islam.museum: the person page for Ali ibn Abi Talib and the place page for Kufa. The school did not open the older works they cite."
 steps:
 - id: open
   title: An empty card
@@ -47,8 +48,8 @@ steps:
       text: A drawing of what she thinks he looked like.
       feedback: This course draws no Companion. A face would be a guess.
     - id: made
-      text: A story she makes up.
-      feedback: A made-up story is not a fact.
+      text: What she guesses a caliph would have done.
+      feedback: A guess about what he would do is not a recorded fact.
     unsure: What can others check?
     hint: A card should hold true things.
 - id: read
@@ -61,14 +62,14 @@ steps:
 
       He married Fatimah, the daughter of Prophet Muhammad.
 
-      Ali was the fourth caliph. He led after Uthman. Other Muslims understand who should have led differently, and older grades explain it.
+      Ali was the fourth caliph. He led after Uthman. He accepted the leadership in a hard time, when Muslims disagreed. Other Muslims understand who should have led differently, and older grades explain it.
 
-      The town of Kufa was the seat of Ali's time as caliph.
+      Ali began as caliph in Madinah. Later the town of Kufa became the seat of his leadership.
   - type: text
     text: |-
       Ali is called the fourth because three caliphs led before him: Abu Bakr, Umar and Uthman. The four led one after another.
 
-      A seat is the main place where a leader works. For Ali's time as caliph, that place was Kufa.
+      A seat is the main place where a leader works. Ali's seat moved from Madinah to Kufa.
 
       Maya now has facts she can check. She can say where each one came from.
 
@@ -85,7 +86,7 @@ steps:
     source: w:ih04-caliphs
   - type: more
     title: About the town
-    text: The Islam Museum's place record says Kufa was the seat of Ali's time as caliph.
+    text: The Islam Museum's place record says Ali's coming made Kufa the seat of the caliphate.
     source: w:ih04-towns
   - type: example
     title: A worked example
@@ -124,9 +125,9 @@ steps:
       category: 'no'
       feedback: The card says he was the fourth.
     - id: i4
-      text: Ali's favourite food was bread.
+      text: Ali was the first caliph, because he accepted Islam early.
       category: 'no'
-      feedback: The card says nothing about food.
+      feedback: He did accept Islam early, but Abu Bakr was the first caliph.
     hint: Find each line in the card you read.
 - id: new
   title: Another card
@@ -145,10 +146,10 @@ steps:
       text: She was the first helper.
       feedback: Fourth is not first.
     - id: same
-      text: All four helpers started together.
-      feedback: Fourth means they came one after another.
+      text: She is the fourth of four, so nobody can come after her.
+      feedback: Fourth tells who came before, not who may come later.
     unsure: What does fourth mean?
-    hint: Count the places before fourth.
+    hint: If you count to four, what comes before the last number?
     reason:
       prompt: Why is that right?
       options:
@@ -157,11 +158,11 @@ steps:
         correct: true
         feedback: Yes. That is what order means.
       - id: four
-        text: Four is a nice number.
-        feedback: The number's look does not matter.
+        text: She has looked after the plant for four days.
+        feedback: Fourth is a place in line, not a number of days.
       - id: plant
-        text: Plants like four people.
-        feedback: This has nothing to do with order.
+        text: Four helpers look after the plant at the same time.
+        feedback: Fourth means they came one after another.
     retry:
       prompt: Another one. Ali was the fourth caliph. Which line is right?
       options:
@@ -180,8 +181,8 @@ recall:
   q: Who was Ali?
   a: Cousin of Prophet Muhammad, husband of Fatimah, and the fourth caliph.
 - id: ih-g04.u4.l15.r2
-  q: What town was the seat of Ali's time as caliph?
-  a: Kufa.
+  q: Where did Ali's seat move when he was caliph?
+  a: From Madinah to Kufa.
 paper:
   title: Make an Ali card
   text: Write three facts from this lesson on a card. Decorate the edge with shapes. Draw no person.

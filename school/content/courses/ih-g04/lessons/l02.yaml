@@ -14,6 +14,7 @@ terms:
   - { id: report, term: report, plain: "something a named person told, written down in a collection" }
   - { id: narrator, term: narrator, plain: "the person who tells a report" }
 sources: ["h:bukhari-3668-g04"]
+adult_note: "The full report in Sahih al-Bukhari tells of a death and a sharp dispute. Read it yourself before sharing it with a child."
 steps:
   - id: open
     title: A hard day
@@ -28,38 +29,38 @@ steps:
         prompt: What might help a community choose a new leader?
         options:
           - { id: talk, text: "Calm words, and a meeting to talk it over.", correct: true, feedback: "Yes. Calm talk helps people think together." }
-          - { id: rush, text: "Choosing the first name that anyone shouts.", feedback: "Shouting a name does not let people think." }
-          - { id: never, text: "Never speaking about who will lead.", feedback: "Then the community would stay without a leader." }
+          - { id: rush, text: "Ask only the people who already agree.", feedback: "Others may have ideas that need hearing." }
+          - { id: never, text: "Choose first, then ask people what they think.", feedback: "Then their ideas come too late to help." }
         unsure: "Think about a group that needs a leader. What helps it?"
         hint: "Ask what helps people think."
   - id: read
     title: Read the report
     minutes: 3
     blocks:
-      - { type: figure, asset: ih-g04-pic-gathering-mats, caption: "People can sit together to talk." }
+      - { type: figure, asset: ih-g04-pic-gathering-mats, caption: "A pretend place to sit and talk." }
       - type: source
         ref: "h:bukhari-3668-g04"
         teach: |
-          A report in Sahih al-Bukhari (number 3668), narrated by Aishah, tells about this time. After Prophet Muhammad passed away, people were very upset. Abu Bakr spoke calmly. He reminded them that Allah is ever living.
+          A report in Sahih al-Bukhari (number 3668), narrated by Aishah, tells about this time. After Prophet Muhammad passed away, people were very upset. Abu Bakr reminded them that Allah is alive and does not die.
       - type: gloss
         term: report
       - type: gloss
         term: narrator
       - type: text
         text: |
-          The people of Madinah gathered to talk about a leader. The report tells how Abu Bakr was chosen. He became the first caliph, which means leader of the community after Prophet Muhammad.
+          Some of the Helpers, people of Madinah, met to talk about who should lead. Abu Bakr and two other Companions joined them. People had different ideas. Then Umar pledged, or promised, to follow Abu Bakr. The people there pledged too. Abu Bakr became the first caliph.
 
           This is the Sunni account. Other Muslims understand who should have led differently, and older grades explain it.
       - type: figure
         asset: ih-g04-u1-report-steps
       - type: text
         text: |
-          Think about what a calm speaker can do. People who are upset may find it hard to think. Calm words can help them listen. Then a group can talk and choose. This course does not tell every detail of the meeting. It keeps to what the report shows in simple words.
+          His words helped remind people of Allah. We can take a lesson in calm speech. This course does not tell every detail of the meeting.
   - id: order
     title: Put it in order
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-park-fork, caption: "A picture to look at." }
+      
       - type: example
         title: A worked example
         setup: "A pretend note says: the club met after the gate broke."
@@ -73,7 +74,7 @@ steps:
         prompt: Put the report in order.
         items:
           - { id: passed, text: "Prophet Muhammad passed away." }
-          - { id: spoke, text: "Abu Bakr spoke calmly." }
+          - { id: spoke, text: "Abu Bakr reminded people about Allah." }
           - { id: chosen, text: "Abu Bakr was chosen as leader." }
         orders:
           - [passed, spoke, chosen]
@@ -88,20 +89,20 @@ steps:
         evidence: independent
         prompt: Which retelling stays with the report?
         options:
-          - { id: calm, text: "People were upset. Abu Bakr spoke calmly. Later he was chosen.", correct: true, feedback: "Yes. It is short, calm and in order." }
-          - { id: alone, text: "Abu Bakr chose himself, and nobody talked about it.", feedback: "The report says people gathered to talk about a leader." }
+          - { id: calm, text: "People were upset. Abu Bakr reminded them about Allah. Later he was chosen.", correct: true, feedback: "Yes. It is short and in order." }
+          - { id: alone, text: "Everyone agreed at once, so there was nothing to talk about.", feedback: "The report says there were different ideas." }
           - { id: order, text: "Abu Bakr was chosen. Then Prophet Muhammad passed away.", feedback: "The order is turned round. A new leader was needed afterwards." }
         unsure: "Look at the three boxes. Which comes first?"
         hint: "Check both the order and the talking."
         retry:
           prompt: "Another one. Which words did the report give about Abu Bakr?"
           options:
-            - { id: live, text: "He reminded people that Allah is ever living.", correct: true, feedback: "Yes. The report says this about his calm words." }
-            - { id: town, text: "He told people to build a new town.", feedback: "The report does not say that. It tells about calm words and a choice." }
-            - { id: book, text: "He handed out copies of a book.", feedback: "That is not in this report." }
+            - { id: live, text: "He reminded people that Allah is alive and does not die.", correct: true, feedback: "Yes. The report says this." }
+            - { id: town, text: "He told each group to keep its own leader.", feedback: "In the end, the people there pledged to one leader." }
+            - { id: book, text: "He told people they did not need a leader.", feedback: "The report tells how a leader was chosen." }
 recall:
   - { id: ih-g04.u1.l2.r1, q: "Which report tells about this choice, and who narrated it?", a: "Sahih al-Bukhari, number 3668, narrated by Aishah." }
-  - { id: ih-g04.u1.l2.r2, q: "How did Abu Bakr speak to the upset people?", a: "Calmly. He reminded them that Allah is ever living." }
+  - { id: ih-g04.u1.l2.r2, q: "What did Abu Bakr remind the upset people?", a: "That Allah is alive and does not die." }
 paper:
   title: Three-box strip
   text: |

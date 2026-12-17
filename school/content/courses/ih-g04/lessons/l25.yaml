@@ -22,6 +22,7 @@ terms:
   plain: facts that people wrote down and kept
 sources:
 - w:ih04-towns
+adult_note: "Museum record used, on islam.museum: the place page for Basra. The school did not open the older works it cites."
 steps:
 - id: open
   title: A map with marks
@@ -45,18 +46,18 @@ steps:
       text: The colour at the edge of the paper
       feedback: The edge only frames the page. Look for something that explains the marks.
     unsure: Think about what a mark needs, so that you know its meaning.
-    hint: One part of a map is there to explain.
+    hint: "Ask: where would a map maker explain the marks?"
 - id: read
   title: Read about Basra
   minutes: 3
   blocks:
-  - { type: figure, asset: ih-g04-pic-river-palms, caption: "A town by a river, imagined." }
+  - { type: figure, asset: ih-g04-pic-river-palms, caption: "An invented river bank. It is not Basra, and not evidence about the past." }
   - type: text
-    text: Basra is a town in the south of Iraq. It stands by a river called the Shatt al-Arab. The museum has a *record* about the town.
+    text: Basra is a town in the south of Iraq. Today it is by a river, the Shatt al-Arab. The museum has a *record* about the town.
   - type: gloss
     term: record
   - type: text
-    text: The record says Basra grew from a camp. A man called Utba ibn Ghazwan set up the camp. He did so on the orders of Umar ibn al-Khattab. Umar was then leading the Muslims. Later, Basra became a big town. People traded there, and they studied Arabic grammar.
+    text: The record says Basra grew from a camp. A man called Utba ibn Ghazwan set up the camp. He did so on the orders of Umar ibn al-Khattab. Umar was then leading the Muslims. The old camp was some way from the big river. Canals were dug for water. Later, Basra became a big town. People traded there, and they studied Arabic grammar.
   - type: more
     title: Where this comes from
     text: The town facts in this lesson come from Islam Museum's record about Basra.
@@ -67,9 +68,9 @@ steps:
     term: key
   - type: figure
     asset: ih-g04-u7-map
-    caption: A drawn map. Not to scale. It has no coasts or borders.
+    caption: A drawn map. Not to scale. It has no coasts, rivers or borders.
   - type: text
-    text: Look at each dot and its name. Basra is the dot furthest to the east. Fustat is far away to the west. The map cannot tell us how far.
+    text: Look at each dot and its name. Basra is the dot furthest to the east. Fustat is to the west of the others. The map cannot tell us how far. Rivers are not drawn.
   - type: example
     title: Find Madinah
     setup: Sami wants to find Madinah on the map.
@@ -133,7 +134,7 @@ steps:
       text: Whichever mark is closest to her
       feedback: The closest mark could be a bench. Check what the key says.
     unsure: Read the key once more. Which mark goes with water?
-    hint: The key joins each mark to one thing.
+    hint: "Ask: what does this key say about water?"
     reason:
       prompt: Why is that the right mark?
       options:
@@ -142,11 +143,11 @@ steps:
         correct: true
         feedback: Yes. The key is the reason.
       - id: round
-        text: Water is wet and round.
+        text: A circle looks like a drop of water.
         feedback: A mark can have any shape. The key decides its meaning.
       - id: first
-        text: It was the first mark she saw.
-        feedback: Seeing it first does not tell its meaning.
+        text: Circles mean water on every map.
+        feedback: Each map chooses its own marks. Read its key.
     retry:
       prompt: 'Another park key says: a square is a gate, and a star is a book corner. Which mark shows the gate?'
       options:

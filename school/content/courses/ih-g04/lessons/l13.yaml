@@ -22,6 +22,7 @@ terms:
   plain: a promise to accept and follow a leader
 sources:
 - h:bukhari-3700-g04
+adult_note: "The full report behind Sahih al-Bukhari 3700 describes an attack and a death. Read it yourself before sharing it with a child."
 steps:
 - id: open
   title: Mixed cards
@@ -43,8 +44,8 @@ steps:
       correct: true
       feedback: Yes. One thing must often come before another.
     - id: colour
-      text: Sort the cards by colour.
-      feedback: Colours do not show what happened first.
+      text: Put the most important-looking card first.
+      feedback: Looking important does not show what happened first.
     - id: any
       text: Put them in any order.
       feedback: Then the story may not make sense.
@@ -56,15 +57,15 @@ steps:
   blocks:
   - type: source
     ref: h:bukhari-3700-g04
-    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, says Umar named six men. They talked and gave up places to one another. One, Abd al-Rahman, was asked to choose between the last two. He chose Uthman, and Ali pledged to him too.
+    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, says Umar named six men. They talked and gave up places to one another. Abd al-Rahman ibn Awf offered to choose between Uthman and Ali. Both agreed. He chose Uthman, and Ali pledged to him too.
     applies: Uthman became the third caliph, after Umar. Other Muslims understand who should have led differently, and older grades explain it.
   - type: text
     text: |-
-      Order matters when we tell what happened. First came the naming, because without six men there was no group.
+      A caliph led the Muslim community after Prophet Muhammad. Order matters when we tell what happened. First came the naming, because without six men there was no group.
 
       Then came the talking. Some gave up their places, so fewer were left to choose from.
 
-      Last came the choice. Abd al-Rahman had been asked to make it, between the last two.
+      Last came the choice. Abd al-Rahman had offered to make it, and both agreed.
 
       You can check each step against the report. Do not add steps it does not tell.
   - type: gloss
@@ -97,7 +98,7 @@ steps:
     - id: talk
       text: The six talk and give up places.
     - id: asked
-      text: One is asked to choose between the last two.
+      text: Abd al-Rahman offers to choose between two.
     - id: chose
       text: He chooses Uthman.
     orders:
@@ -136,11 +137,11 @@ steps:
         correct: true
         feedback: Yes. You cannot talk before you are named to talk.
       - id: long
-        text: Longest sentences go first.
-        feedback: Length does not set the order.
+        text: The order in which people like to tell it.
+        feedback: People may tell it in many ways. What happened has one order.
       - id: like
-        text: I like that order.
-        feedback: Liking it is not a reason.
+        text: The most important step always goes first.
+        feedback: The choice matters a lot, but it came last.
     retry:
       prompt: Another one. A class picks a reader. Which order makes sense?
       options:
@@ -152,8 +153,8 @@ steps:
         text: Choose a reader, then say the job.
         feedback: Then nobody knew the job.
       - id: end
-        text: Thank the reader, then choose.
-        feedback: The thanks comes after.
+        text: Hear volunteers, choose, then say what the job is.
+        feedback: Then volunteers did not know what they offered to do.
 recall:
 - id: ih-g04.u4.l13.r1
   q: What did the six do before the final choice?

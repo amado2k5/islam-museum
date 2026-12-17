@@ -20,6 +20,7 @@ terms:
 sources:
 - h:bukhari-3934
 - h:bukhari-4986-g04
+adult_note: "The full report behind Sahih al-Bukhari 4986 names a battle and deaths. Read it yourself before sharing it with a child."
 steps:
 - id: open
   title: Not quite the same
@@ -37,13 +38,13 @@ steps:
       correct: true
       feedback: Yes. The reports show what each one dealt with.
     - id: loud
-      text: Ask who can say it the loudest
-      feedback: A loud voice does not show what a report says.
+      text: Ask whether the same people took part
+      feedback: The same people can work on different problems.
     - id: trust
       text: Accept it, since both are about long ago
       feedback: Being long ago does not make two things the same.
     unsure: Where could you look to see what each choice was about?
-    hint: Go back to what each report tells.
+    hint: "Ask: where is each choice told?"
 - id: read
   title: Read with care
   minutes: 3
@@ -54,12 +55,12 @@ steps:
   - type: source
     ref: h:bukhari-4986-g04
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it.
+    teach: A report in Sahih al-Bukhari (number 4986), narrated by Zayd ibn Thabit, says that Umar was worried. Parts of the Qur'an might be lost. Many who knew it by heart had passed away. Abu Bakr asked Zayd to gather it. Zayd used writings and people who knew it by heart.
     applies: This choice dealt with keeping the words of the Qur'an safe.
   - type: source
     ref: h:bukhari-3934
     teach_heading: What it says
-    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from when Prophet Muhammad arrived in Madinah. They did not count from when he was sent or passed away.
+    teach: A report in Sahih al-Bukhari (number 3934), narrated by Sahl ibn Sad, is about the calendar. The Companions counted from Prophet Muhammad's arrival in Madinah. They did not count from when he was sent or passed away.
     applies: This choice dealt with how to count the years.
   - type: figure
     asset: ih-g04-u8-two-jobs
@@ -129,7 +130,7 @@ steps:
       text: Both choices were about stopping paint drying.
       feedback: Only the lids were about paint.
     unsure: Ask what each choice was for.
-    hint: A difference sentence gives one thing for each choice.
+    hint: "Ask: what was each choice for?"
     reason:
       prompt: Why is that a difference?
       options:
@@ -138,11 +139,11 @@ steps:
         correct: true
         feedback: Yes. Their purposes are not the same.
       - id: words
-        text: The sentence about them has many words.
-        feedback: Word count does not make a difference.
+        text: The same class made both choices.
+        feedback: That is something they share.
       - id: day
-        text: One of them happened on a Monday.
-        feedback: We are not told the day the lids went on.
+        text: They were made at different times.
+        feedback: The sentence compares jobs, not times.
     retry:
       prompt: A club fixed a torn book. It also picked a day to meet. Which sentence tells a difference?
       options:

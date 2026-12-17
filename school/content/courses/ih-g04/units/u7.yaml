@@ -10,12 +10,12 @@ lessons:
 - ih-g04.u7.l27
 - ih-g04.u7.l28
 likely_error: A town grows by itself.
-repair: People plan water, roads and places to meet.
+repair: Some towns are planned and some grow slowly. All need water, shelter and food.
 summary_points:
 - A key says what each mark on a map means.
 - Basra grew from a camp, and both Basra and Kufa are in Iraq.
-- Fustat began when Muslims came to Egypt.
-- A town needs water, homes, a place to pray and a place to trade.
+- Fustat began as a camp of Amr ibn al-As, in Umar's time.
+- Our pretend Muslim town plans water, homes, a mosque and a market.
 key_visual: ih-g04-u7-map
 handout:
   title: My town plan
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: text
-      text: A plan starts with needs. People need water and homes. They also need places to meet and to trade.
+      text: A plan starts with needs. People need water, homes and food. Our pretend Muslim town also has a mosque.
     - type: sort
       id: list
       evidence: guided
@@ -52,9 +52,9 @@ investigation:
         category: need
         feedback: Homes give shelter.
       - id: i3
-        text: Ribbons on every door
+        text: A painted pattern on every door
         category: extra
-        feedback: Ribbons look nice, but the town works without them.
+        feedback: A pattern looks nice, but the town works without it.
       - id: i4
         text: A place to buy food
         category: need
@@ -125,7 +125,7 @@ checks:
         text: Who drew the map
         feedback: A key explains marks, not makers.
       unsure: Think of the small box on a map.
-      hint: It helps you read the marks.
+      hint: "Ask: what is the small box there to do?"
     - id: ih-g04.u7.ca.2
       goal: ih-g04.u7.o2
       kind: meaning
@@ -144,27 +144,27 @@ checks:
         text: Learn about only one of them
         feedback: You need both to compare.
       unsure: Think of two things side by side.
-      hint: It has two parts.
+      hint: "Ask: what would you look at in each town?"
     - id: ih-g04.u7.ca.3
       goal: transfer
       kind: source
       rationale: Reading a town card, lesson 27. A verse used in a new way.
       show: q:42:38
       type: choice
-      prompt: The verse speaks of people's affairs. Which planning step fits its words best?
+      prompt: Affairs means shared matters. Which planning step fits the verse's words best?
       options:
       - id: talk
         text: The families talk together about where the well goes
         correct: true
         feedback: Yes. Their affairs are a matter of counsel.
       - id: one
-        text: One person picks and tells no one
+        text: The wisest person decides alone, to save time
         feedback: Counsel means talking together.
       - id: none
-        text: Nobody chooses, and they just wait
-        feedback: Waiting is not counsel.
+        text: Each family digs where it likes, without asking others
+        feedback: This skips talking together.
       unsure: Look for the word counsel.
-      hint: Counsel means talking together before deciding.
+      hint: "Ask: what does the word counsel mean?"
     - id: ih-g04.u7.ca.4
       goal: ih-g04.u7.o3
       kind: apply
@@ -223,17 +223,17 @@ checks:
       prompt: How did Fustat begin?
       options:
       - id: e
-        text: When Muslims came to Egypt
+        text: As a camp of Amr ibn al-As
         correct: true
-        feedback: Yes.
+        feedback: Yes. It later became part of old Cairo.
       - id: c
-        text: It was built after a town card was found
-        feedback: A card only records facts.
+        text: As a new part added to Cairo
+        feedback: Cairo grew beside Fustat later.
       - id: m
-        text: As a market on the Euphrates
-        feedback: The Euphrates runs by Kufa, not Fustat.
+        text: As a camp of Utba ibn Ghazwan
+        feedback: Utba set up the camp at Basra.
       unsure: Think of the line headed Began.
-      hint: It is tied to a country.
+      hint: "Ask: who set up each town?"
     - id: ih-g04.u7.cb.2
       goal: ih-g04.u7.o1
       kind: meaning
@@ -246,33 +246,33 @@ checks:
         correct: true
         feedback: Yes. The key gives the meaning.
       - id: sky
-        text: Night time
+        text: A mosque
         feedback: On this map the key decides the meaning.
       - id: best
-        text: The best place
-        feedback: The key says library, not best.
+        text: The most important town
+        feedback: The key says library, not important.
       unsure: Use the key.
-      hint: The key has one meaning for the star.
+      hint: "Ask: what does this map's key say?"
     - id: ih-g04.u7.cb.3
       goal: ih-g04.u7.o2
       kind: source
-      rationale: Finding Madinah on the map, using a report.
+      rationale: Reading directions on the drawn map, using a report.
       show: h:bukhari-3934
       type: choice
-      prompt: The report names one town. Where is that town on the unit's drawn map?
+      prompt: On our map, north is at the top. The report's town is below Kufa and Basra. Which way is it?
       options:
       - id: s
         text: South of Kufa and Basra
         correct: true
-        feedback: Yes. The report names Madinah, which is lower on the map.
+        feedback: Yes. The report names Madinah. Lower on this map means south.
       - id: n
-        text: North of Kufa
-        feedback: Madinah is at the bottom, not the top.
+        text: North of Kufa and Basra
+        feedback: North is up, and the town is lower.
       - id: e
-        text: East of Basra
-        feedback: Basra is the furthest east on the map.
-      unsure: Find the town's name in the report. Then picture the map.
-      hint: North is at the top.
+        text: East of Kufa and Basra
+        feedback: East is to the right. Below means south.
+      unsure: Picture a page with north at the top.
+      hint: "Ask: which way is down on this map?"
     - id: ih-g04.u7.cb.4
       goal: ih-g04.u7.o4
       kind: apply
@@ -297,18 +297,18 @@ checks:
       kind: apply
       rationale: 'Likely error: a town grows by itself.'
       type: choice
-      prompt: Sam says a new town will arrange its own water. What is the best answer?
+      prompt: Sam says a new town will get its water without any thought. What is the best answer?
       options:
       - id: p
         text: People need to plan how water will reach it
         correct: true
-        feedback: Yes. People plan water, roads and places to meet.
+        feedback: Yes. Families need water, so someone must think about it.
       - id: g
-        text: Wait, and pipes will appear
-        feedback: Nothing builds itself.
+        text: A river nearby means nothing else is needed
+        feedback: Water still has to reach the homes.
       - id: n
-        text: A town does not need water
-        feedback: People use water every day.
+        text: Build all the homes first, and ask about water later
+        feedback: Families need water from the first day.
       unsure: Who does the planning?
       hint: Think of the people who live there.
 updated: '2026-12-16'

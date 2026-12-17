@@ -3,7 +3,7 @@ number: 1
 slug: unit-1
 title: After Prophet Muhammad
 question: Who led the community after Prophet Muhammad?
-intro: This unit meets the first caliphs. It reads one calm report about Abu Bakr. It also asks how we know things
+intro: This unit meets the first caliphs. It reads one report about Abu Bakr. It also asks how we know things
   about long ago. Other Muslims understand who should have led differently, and older grades explain it.
 lessons:
 - ih-g04.u1.l1
@@ -18,11 +18,11 @@ summary_points:
 - Abu Bakr was chosen first, then came Umar, Uthman and Ali.
 - Abu Bakr asked for help when right and correction when wrong.
 - A record, a report and a guess are different.
+- A source lets us check, but it can still be mistaken.
 key_visual: ih-g04-u1-four-leaders
 handout:
   title: My leaders strip
-  task: Draw a line. Mark four dots. Write Abu Bakr, Umar, Uthman and Ali in order. Add about before each year.
-    Draw no people.
+  task: Draw a line. Mark four dots. Write Abu Bakr, Umar, Uthman and Ali in order. Under each, write AH and CE years. Draw no people.
   needs: Paper and a pencil.
 investigation:
   id: ih-g04.u1.inv
@@ -35,8 +35,7 @@ investigation:
     minutes: 4
     blocks:
     - type: text
-      text: The strip has four dots. Abu Bakr was about 632. Umar was about 634. Uthman was about 644. Ali was about
-        656. The years are changed from the Muslim calendar, so they are approximate.
+      text: The strip has four dots. Abu Bakr began to lead in 11 AH, about 632 CE. Umar began in 13 AH, about 634 CE. Uthman began around the turn of 23 to 24 AH, 644 CE. Ali began in 35 AH, about 656 CE. CE years here are approximate.
     - type: figure
       asset: ih-g04-u1-four-leaders
   - id: order
@@ -61,7 +60,7 @@ investigation:
         - umar
         - uthman
         - ali
-      why: The line shows about 632, 634, 644 and 656.
+      why: The line shows about 632, 634, 644 and 656 CE.
       hint: Start with the smallest year.
   - id: draw
     title: Draw your strip
@@ -72,12 +71,12 @@ investigation:
       prompt: Draw your strip, then check it.
       criteria:
       - Four names are in order.
-      - Each year says about.
+      - Each CE year says about.
       - No person is drawn.
-  product: A drawn strip with four names and years marked as about.
+  product: A drawn strip with four names, AH years and CE years marked about.
   self_check:
   - The names are in order.
-  - The years say about.
+  - The CE years say about.
   - The caliphs are shown one after another.
   paper: Fold a long strip of paper into four parts. Write one name and year in each.
 checks:
@@ -107,22 +106,22 @@ checks:
     - id: ih-g04.u1.ca.2
       goal: ih-g04.u1.o2
       kind: meaning
-      rationale: Meaning of the calm response.
+      rationale: Meaning of the meeting in the report, taught in lesson 2.
       type: choice
-      prompt: In the report, how did Abu Bakr speak to the upset people?
+      prompt: In the report, what happened before people pledged to Abu Bakr?
       options:
-      - id: calm
-        text: Calmly.
-        feedback: Yes. He spoke calmly.
+      - id: talk
+        text: People with different ideas talked about who should lead.
+        feedback: Yes. Talk came before the pledge.
         correct: true
-      - id: sharp
-        text: Sharply, to make them stop.
-        feedback: The report says he spoke calmly.
-      - id: not
-        text: He did not speak at all.
-        feedback: He did speak and reminded them about Allah.
-      unsure: Think of the hard day.
-      hint: What kind of voice helps people think?
+      - id: agree
+        text: Everyone already agreed, so nobody spoke.
+        feedback: The report says there were different ideas.
+      - id: named
+        text: Prophet Muhammad passed away only after the pledge.
+        feedback: The order is turned round.
+      unsure: Think of the meeting of the Helpers.
+      hint: What do people do when ideas differ?
     - id: ih-g04.u1.ca.3
       goal: ih-g04.u1.o4
       kind: source
@@ -132,7 +131,7 @@ checks:
       prompt: Read the report. What did Abu Bakr remind people of?
       options:
       - id: live
-        text: That Allah is ever living.
+        text: That Allah is alive and does not die.
         feedback: Yes. That is in the report.
         correct: true
       - id: town
@@ -155,11 +154,11 @@ checks:
         feedback: Yes. A leader listens to warnings.
         correct: true
       - id: ignore
-        text: Ignore it, because leaders are never wrong.
-        feedback: Abu Bakr asked to be set straight.
+        text: Say thank you, but keep the plan as it was.
+        feedback: Thanks are kind, but the mistake is still there.
       - id: cross
-        text: Get cross at the speaker.
-        feedback: Cross words stop people helping.
+        text: Wait to see if others say it too.
+        feedback: Waiting leaves the water forgotten.
       unsure: What did Abu Bakr ask of people?
       hint: Think about set straight.
     - id: ih-g04.u1.ca.5
@@ -171,7 +170,7 @@ checks:
       options:
       - id: guess
         text: A guess.
-        feedback: Yes. Maybe shows it is not checked.
+        feedback: Yes. No source is named for it.
         correct: true
       - id: report
         text: A report.
@@ -216,8 +215,8 @@ checks:
         feedback: Yes. It helps them.
         correct: true
       - id: line
-        text: To make them stand in a line.
-        feedback: Here it is about mistakes.
+        text: To tell them off in front of others.
+        feedback: It means helping with a mistake, not shaming.
       - id: agree
         text: To agree with everything they do.
         feedback: Agreeing cannot fix a mistake.
@@ -232,15 +231,15 @@ checks:
       prompt: Read the report. Which step comes before the choosing of a leader?
       options:
       - id: talk
-        text: People gathered to talk about a leader.
-        feedback: Yes. The report says they gathered.
+        text: Some Helpers met to talk about a leader.
+        feedback: Yes. The report says they met.
         correct: true
       - id: after
-        text: The new leader chose a helper.
-        feedback: The report does not say that.
+        text: People pledged to Abu Bakr before anyone had talked.
+        feedback: The report tells of talk before the pledge.
       - id: none
-        text: Nobody ever spoke about a leader.
-        feedback: The report says people gathered to talk.
+        text: Abu Bakr named the next leader first.
+        feedback: That is not what this report tells here.
       unsure: Read it step by step.
       hint: Who came together?
     - id: ih-g04.u1.cb.4
@@ -258,8 +257,8 @@ checks:
         text: Someone thinks it might be so.
         feedback: That is a guess.
       - id: s
-        text: Many people like the story.
-        feedback: Liking a story does not make it a report.
+        text: Many people repeat it, but name no source.
+        feedback: Repeating it does not give a source.
       unsure: Think about who told it.
       hint: Look for a name and a place to check.
     - id: ih-g04.u1.cb.5
@@ -274,10 +273,10 @@ checks:
         feedback: Yes. A leader serves the group.
         correct: true
       - id: self
-        text: Keep every turn for the captain.
+        text: Do all the jobs in the team alone.
         feedback: A leader thinks of everyone.
       - id: silent
-        text: Stop the team from sharing ideas.
+        text: Make every plan without asking the team.
         feedback: A leader needs to hear ideas.
       unsure: Who is the leader for?
       hint: Think of the garden club.

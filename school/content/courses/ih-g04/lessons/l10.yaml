@@ -2,7 +2,7 @@ id: ih-g04.u3.l10
 unit: ih-g04.u3
 number: 10
 slug: six-to-choose
-title: Six names
+title: A group of six
 question: What did Umar plan for after him?
 outcome:
   id: ih-g04.u3.o2
@@ -22,6 +22,7 @@ terms:
   plain: a promise to accept and follow a leader
 sources:
 - h:bukhari-3700-g04
+adult_note: "The full report behind Sahih al-Bukhari 3700 describes an attack and a death. Read it yourself before sharing it with a child."
 steps:
 - id: open
   title: Who is next?
@@ -45,11 +46,11 @@ steps:
       correct: true
       feedback: Yes. That is one careful way. Now see what Umar did.
     - id: race
-      text: The first person to shout gets the job.
-      feedback: Shouting does not show who would lead well.
+      text: The newest member chooses, to give them a turn.
+      feedback: A turn is kind, but one new member may not know enough yet.
     - id: skip
-      text: Nobody talks, and the club waits for ever.
-      feedback: Waiting without a plan leaves the club with no leader.
+      text: Everyone waits until someone wants the job very much.
+      feedback: Wanting a job does not show who would do it well.
     unsure: Which way gives the club a calm plan?
     hint: Think about who could talk things through.
 - id: read
@@ -58,7 +59,7 @@ steps:
   blocks:
   - type: source
     ref: h:bukhari-3700-g04
-    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, tells about Umar's plan. Before he passed away, Umar named six men. They were to choose the next leader among themselves.
+    teach: A report in Sahih al-Bukhari (number 3700), narrated by Amr ibn Maymun, tells about Umar's plan. Before he passed away, Umar named six men. They were to choose the next leader among themselves. He said Prophet Muhammad had been pleased with them.
     applies: Umar was the second caliph. His plan did not name one person. It named a group of six.
   - type: text
     text: |-
@@ -67,6 +68,7 @@ steps:
       The job was to choose one leader from among themselves. That means the next caliph was one of the six.
 
       They did not need to agree at once. The report says they talked and some gave up their places.
+      That means they stepped aside, so there were fewer to choose from.
 
       A pledge came at the end. It showed that the choice was accepted.
   - type: gloss
@@ -75,8 +77,12 @@ steps:
     term: pledge
   - type: figure
     asset: ih-g04-u3-six
+  - type: more
+    title: The six names
+    text: "They were Ali, Uthman, al-Zubayr, Talha, Sa'd and Abd al-Rahman ibn Awf. You do not need to learn them all."
+    source: h:bukhari-3700-g04
   - type: text
-    text: The report says the six talked. Some gave up their places to others. In the end, one of them was asked to choose between two. He chose Uthman. Ali also pledged to him.
+    text: The report says the six talked. Some gave up their places to others. Then Abd al-Rahman ibn Awf offered to choose between Uthman and Ali. Both agreed. He chose Uthman. Ali also pledged to him.
   - type: example
     title: A worked example
     setup: 'Question: did Umar pick the next caliph himself?'
@@ -104,8 +110,8 @@ steps:
     - id: all
       text: He asked every person in every land to vote.
       feedback: The report does not say that. It names six men.
-    unsure: Count the names in the plan.
-    hint: Look at the picture with the circles.
+    unsure: Look at the outer circles and the middle one.
+    hint: Who was in the group, and what was the group's job?
     reason:
       prompt: How do you know?
       options:
@@ -114,11 +120,11 @@ steps:
         correct: true
         feedback: Yes. You are using the report's own point.
       - id: feel
-        text: It feels like a fair number.
-        feedback: A feeling is not what the report says.
+        text: A leader usually picks the next leader himself.
+        feedback: That can happen elsewhere, but this report tells of a group.
       - id: six2
-        text: Six is a popular number.
-        feedback: The report does not say that.
+        text: The six could ask anyone outside to be the leader.
+        feedback: The report says they chose among themselves.
 - id: new
   title: The club again
   minutes: 2
@@ -136,8 +142,8 @@ steps:
       text: She chooses the next leader alone and tells no one why.
       feedback: Then there is no group to choose.
     - id: lots
-      text: She lets the loudest member take the job.
-      feedback: Being loud is not a group choosing together.
+      text: She asks a small group to advise, then picks someone outside it.
+      feedback: In Umar's plan the group itself chose, and chose one of its own.
     unsure: Who makes the choice in Umar's plan?
     hint: Think about how many people decide.
     retry:
@@ -159,7 +165,7 @@ recall:
   a: He named six men to choose the next leader among themselves.
 - id: ih-g04.u3.l10.r2
   q: What did the group of six do in the end?
-  a: One was asked to choose between two, and he chose Uthman.
+  a: Abd al-Rahman offered to choose between two, and he chose Uthman.
 paper:
   title: Draw the plan
   text: 'Draw six circles in a ring. Draw one bigger circle in the middle for the next leader. Write: six choose one.'

@@ -19,7 +19,7 @@ steps:
     title: The class plant
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-class-plant, caption: "A picture to look at." }
+      - { type: figure, asset: is-g04-pic-class-plant, caption: "The pretend class plant." }
       - type: story
         text: |
           Here is a pretend story. A class must choose where to put its plant. One pupil speaks first and very loudly. Others have not spoken yet.
@@ -30,7 +30,7 @@ steps:
         options:
           - { id: speak, text: "Let the others speak before choosing.", correct: true, feedback: "Yes. Quiet pupils may have good ideas." }
           - { id: loud, text: "Choose the loud idea at once.", feedback: "Then others never get a chance." }
-          - { id: stop, text: "Put the plant away and choose nothing.", feedback: "The plant still needs a place." }
+          - { id: stop, text: "Let only the pupils who spoke vote.", feedback: "The others still have no say." }
         unsure: "Who has not had a turn yet?"
         hint: "Think about the quiet pupils."
   - id: read
@@ -47,22 +47,22 @@ steps:
         term: vote
       - type: text
         text: |
-          Here is one fair way. Let everyone speak. Listen to each idea. Then give each person one vote and count carefully. There are other fair ways too.
+          Here is one fair way. Give everyone a chance to share: by talking, writing, signing or pointing. It is fine to pass. Listen to each idea. Each person who wants to vote gets one vote. Count carefully. There are other fair ways too.
       - type: figure
         asset: ih-g04-u2-fair-steps
       - type: text
         text: |
-          A fair way gives each person a chance. One pupil may be shy. Another may be quick to speak. A turn for everyone helps both. Counting each person once stops one voice from being bigger. A group may also check the count together, so nobody has to worry about mistakes. Fair steps help people accept the choice calmly. You can try these steps in a pretend game with paper cards.
+          A fair way gives each person a chance. Some are shy, and some are quick. A turn for everyone helps both. Counting each person once stops one voice being bigger. A group may check the count together.
   - id: check
     title: Is it fair?
     minutes: 2
     blocks:
-      - { type: figure, asset: is-g04-pic-neighbour-tray, caption: "A picture to look at." }
+      - { type: figure, asset: ih-g04-pic-idea-basket, caption: "A pretend basket where members can put ideas." }
       - type: example
         title: A worked example
         setup: "A pretend club picks a song."
         moves:
-          - { label: Speak, text: "Each member names a song and says why." }
+          - { label: Speak, text: "Each member who wants to names or writes a song." }
           - { label: Listen, text: "Nobody is laughed at or cut off." }
           - { label: Count, text: "Each member votes once, and two people count." }
       - type: choice
@@ -72,12 +72,12 @@ steps:
         options:
           - { id: one, text: "Count that pupil once.", correct: true, feedback: "Yes. Each person gets one vote." }
           - { id: two, text: "Count two votes, because two hands went up.", feedback: "Then one person counts more than others." }
-          - { id: none, text: "Stop the whole class from voting.", feedback: "One slip is easy to fix by counting once." }
+          - { id: none, text: "Let everyone else raise two hands as well.", feedback: "Then the count gets muddled. One each is simpler." }
         reason:
           prompt: Why is that fair?
           options:
             - { id: equal, text: "Everyone has the same say.", correct: true, feedback: "Yes. One person, one vote." }
-            - { id: fast, text: "It makes the vote end sooner.", feedback: "Fair is about equal treatment, not speed." }
+            - { id: fast, text: "The keenest pupil should get a bigger say.", feedback: "Being keen does not add a vote." }
         unsure: "How many votes does each person have?"
         hint: "Look at the third box in the picture."
   - id: try
@@ -89,7 +89,7 @@ steps:
         evidence: independent
         prompt: A pretend team chooses a game. Which way is fair?
         options:
-          - { id: all, text: "Hear every idea, then let each person vote once.", correct: true, feedback: "Yes. Everyone speaks and counts equally." }
+          - { id: all, text: "Invite every idea, then let each willing person vote once.", correct: true, feedback: "Yes. Everyone has a chance and counts equally." }
           - { id: first, text: "Play the game named first, without listening.", feedback: "Others had no chance to speak." }
           - { id: friend, text: "Let one child's friends decide for everyone.", feedback: "Only some people had a say." }
         unsure: "Who gets to speak in each way?"
@@ -97,13 +97,13 @@ steps:
         retry:
           prompt: "Another one. A pretend group picks a story to read. What is fair?"
           options:
-            - { id: ok, text: "Each child says an idea, then votes once.", correct: true, feedback: "Yes. It is the same for everybody." }
-            - { id: tall, text: "The tallest child picks every time.", feedback: "Height has nothing to do with a say." }
+            - { id: ok, text: "Each child may share an idea or pass, then vote once.", correct: true, feedback: "Yes. It is the same for everybody." }
+            - { id: tall, text: "The child who speaks first decides.", feedback: "Speaking first does not add a say." }
             - { id: secret, text: "One child chooses before the others arrive.", feedback: "The others are left out." }
 recall:
-  - { id: ih-g04.u2.l7.r1, q: "What is one fair way for a class to choose?", a: "Everyone speaks, all listen, each votes once, and votes are counted carefully." }
+  - { id: ih-g04.u2.l7.r1, q: "What is one fair way for a class to choose?", a: "Everyone gets a chance to share, all listen, each votes once, and votes are counted." }
   - { id: ih-g04.u2.l7.r2, q: "Does verse 42:38 say how to count votes?", a: "No. It speaks of counsel, which is talking things over together." }
 paper:
   title: Fair steps poster
   text: |
-    Draw four boxes going down: speak, listen, vote, count. Add one small picture of an object to each box. Do not draw people.
+    Draw four boxes going down: share, listen, vote, count. Add one small picture of an object to each box. Do not draw people.

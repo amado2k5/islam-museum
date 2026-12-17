@@ -46,10 +46,10 @@ steps:
       text: A new name for each year.
       feedback: Names do not tell where the counting begins.
     - id: colour
-      text: A colour for its calendar.
-      feedback: Colour does not help to number years.
+      text: A name for the club's new book.
+      feedback: A book name does not tell where counting begins.
     unsure: What does year 1 need?
-    hint: Year 1 is the year of something.
+    hint: Ask what year 1 is counted from.
 - id: read
   title: Read and look
   minutes: 4
@@ -94,8 +94,8 @@ steps:
       correct: true
       feedback: Yes. Numbers count from the start.
     - id: make
-      text: So that the years become longer.
-      feedback: A start does not change how long a year is.
+      text: So that every year has the same number of days.
+      feedback: Counting rules set that. A start tells where the numbers begin.
     - id: stop
       text: So that counting can stop after ten years.
       feedback: A start begins a count. It does not end it.
@@ -118,10 +118,10 @@ steps:
       text: A different day each year.
       feedback: Then the numbers would not count from one point.
     - id: many
-      text: Three starts at the same time.
-      feedback: Three starts give three different numbers. Pick one.
+      text: Each member starts from the day they joined.
+      feedback: Then one year could get different numbers. Choose one start for all.
     unsure: Which choice is one fixed moment?
-    hint: A start should not move.
+    hint: Ask whether everyone would get the same number.
     reason:
       prompt: Why is that a good start?
       options:
@@ -130,8 +130,8 @@ steps:
         correct: true
         feedback: Yes. A shared, fixed start keeps numbers matching.
       - id: long
-        text: It makes the band older.
-        feedback: A start does not make a band older. It only says where counting begins.
+        text: It was the first thing that ever happened to the band.
+        feedback: It need not be the first thing. It needs to be one agreed moment.
     retry:
       prompt: A pretend chess club numbers its years. Which choice works?
       options:

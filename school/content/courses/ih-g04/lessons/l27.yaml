@@ -22,6 +22,7 @@ terms:
   plain: a short list of facts about one town
 sources:
 - w:ih04-towns
+adult_note: "Museum record used, on islam.museum: the place page for al-Fustat. The school did not open the older works it cites."
 steps:
 - id: open
   title: A blank card
@@ -45,25 +46,25 @@ steps:
       text: A guess about what people ate there
       feedback: A guess is not a fact from a record.
     unsure: Think about what a friend needs to learn.
-    hint: A card about a town should tell about the town.
+    hint: "Ask: who or what is this card about?"
 - id: read
   title: Read the card
   minutes: 3
   blocks:
-  - { type: figure, asset: ih-g04-pic-brick-street, caption: "An imagined old street." }
+  - { type: figure, asset: ih-g04-pic-brick-street, caption: "An invented street. It does not show what houses in Fustat looked like." }
   - type: gloss
     term: card
   - type: figure
     asset: ih-g04-u7-fustat-card
     caption: A town card for Fustat, made for this course.
   - type: text
-    text: Fustat was a town in Egypt. It began when Muslims came to Egypt. It stood at the head of the Nile *delta*.
+    text: Fustat was a town in Egypt. It began as a camp in Umar's time. Amr ibn al-As led the people who made it. It stood at the head of the Nile *delta*.
   - type: gloss
     term: delta
   - type: text
     text: A town card is short. Each line answers one question, so a reader can find a fact fast. This card does not say what the houses looked like. It does not say how many people lived there. We do not add what a record does not say. That keeps a card fair.
   - type: text
-    text: Later, the city of Cairo grew beside it. Today the place of Fustat is inside the old part of Cairo. Much later than its start, a scholar called Ibn Hisham worked in Egypt.
+    text: Later, the city of Cairo grew beside it. Today the place of Fustat is inside the old part of Cairo.
   - type: more
     title: Where this comes from
     text: The facts on this card come from Islam Museum's record about al-Fustat.
@@ -99,7 +100,7 @@ steps:
       category: where
       feedback: This tells the place.
     - id: i2
-      text: It started when Muslims came to Egypt.
+      text: It started as a camp led by Amr ibn al-As.
       category: began
       feedback: This tells the start.
     - id: i3
@@ -133,7 +134,7 @@ steps:
       text: It is called Palm Town.
       feedback: That is the name, not the start.
     unsure: Find the line that answers a question about the start.
-    hint: Match the question to the heading of one line.
+    hint: "Ask: which heading answers my friend's question?"
     reason:
       prompt: Why did you choose that line?
       options:
@@ -142,11 +143,11 @@ steps:
         correct: true
         feedback: Yes. The heading tells what the line answers.
       - id: short
-        text: It has the fewest words on the card.
-        feedback: A short line can answer another question.
+        text: It is a true fact about the town.
+        feedback: Other lines are true too. Check the heading.
       - id: top
-        text: It is at the top of the card.
-        feedback: The top line gives the name.
+        text: It names a place beside the town.
+        feedback: That would answer where, not how it began.
     retry:
       prompt: 'Another card says: Where: on a hill. How it began: farmers built a mill. Where is this town?'
       options:
@@ -165,8 +166,8 @@ recall:
   q: Where was Fustat?
   a: In Egypt, at the head of the Nile delta. Its place is now inside old Cairo.
 - id: ih-g04.u7.l27.r2
-  q: When did Fustat begin?
-  a: When Muslims came to Egypt.
+  q: How did Fustat begin?
+  a: As a camp of Amr ibn al-As, in Umar's time.
 paper:
   title: Make a town card
   text: 'Make a card for a pretend town. Give it four lines: name, where, how it began, and today. Read it to yourself and check each line.'

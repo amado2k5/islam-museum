@@ -1,4 +1,4 @@
-intro: Four short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
+intro: Five short cards for a quick reminder before a lesson. Each takes about two minutes and asks one question. Nothing is marked.
 cards:
 - id: ih-g04.bridge.madinah
   title: Madinah
@@ -6,17 +6,17 @@ cards:
   idea: Muslims lived together in *Madinah*. People shared and helped each other.
   question:
     id: madinah
-    prompt: Where did many Muslims build a community?
+    prompt: Where did many Muslims move and build a new community?
     options:
     - id: a
       text: Madinah.
       correct: true
       feedback: Yes. Madinah was their home.
     - id: b
-      text: A ship.
-      feedback: A ship is not a town where a community lives.
+      text: Makkah.
+      feedback: Many moved away from Makkah. They built the new community in Madinah.
     unsure: Think of the city where Prophet Muhammad moved.
-    hint: It is a town.
+    hint: Which town did they leave, and which did they go to?
   example: People helped newcomers in Madinah.
   used_in: Units 1 and 2.
 - id: ih-g04.bridge.strip
@@ -32,8 +32,8 @@ cards:
       correct: true
       feedback: Yes. Left to right shows first to last.
     - id: b
-      text: The colours of a town.
-      feedback: A strip is about time, not colour.
+      text: Events from most important to least.
+      feedback: A strip goes by time, not by which event matters most.
     unsure: Think about what comes first.
     hint: Read it from left to right.
   example: Umar led after Abu Bakr.
@@ -51,8 +51,8 @@ cards:
       correct: true
       feedback: Yes. Read it before the map.
     - id: b
-      text: How old you are.
-      feedback: A key is about the map, not the reader.
+      text: How far apart two towns are.
+      feedback: A distance needs a scale. A key explains the marks.
     unsure: Look for the box beside the map.
     hint: It explains symbols.
   example: A circle may mean a town.
@@ -70,9 +70,28 @@ cards:
       correct: true
       feedback: Yes. Listening helps.
     - id: b
-      text: Never asking anyone.
-      feedback: Then the leader misses what others know.
+      text: Choosing alone, so it is quick.
+      feedback: Quick is not always careful. The leader may miss what others know.
     unsure: Think about your own group games.
     hint: Who knows things that you do not?
   example: A team asks everyone before choosing a game.
   used_in: Units 2 and 3.
+- id: ih-g04.bridge.years
+  title: Where this course sits
+  minutes: 2
+  idea: In 622 CE came the *Hijrah*, the move to Madinah. In about 632 the first caliph began. By about 661 the time of the first four caliphs ended.
+  question:
+    id: years
+    prompt: Which came first?
+    options:
+    - id: a
+      text: The move to Madinah.
+      correct: true
+      feedback: Yes. The first caliph came about ten years later.
+    - id: b
+      text: The first caliph.
+      feedback: Abu Bakr began to lead after Prophet Muhammad passed away, later than the move.
+    unsure: Look at the two years.
+    hint: Which year is the smaller number?
+  example: The new towns in Unit 7 began after the move. Grade 5 tells what came after 661.
+  used_in: Units 6 to 8.
