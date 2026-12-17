@@ -9,7 +9,7 @@ outcome:
   can: say that believing is trusting something is true, and name one thing Muslims believe
 minutes: 9
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: belief, term: belief, plain: "something you trust is true" }
   - { id: trust, term: trust, plain: "to feel sure you can count on someone or something" }
@@ -78,13 +78,13 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Which word is in the middle of the picture?
+        prompt: Which of these is one of the six things around Belief?
         options:
-          - { id: belief, text: Belief, correct: true, feedback: "Yes. The six things are all joined to belief." }
-          - { id: books, text: Books, feedback: "Books is one of the six. Look at the centre circle." }
-          - { id: angels, text: Angels, feedback: "Angels is one of the six. Look at the centre circle." }
-        unsure: "Find the circle in the middle. Read its word."
-        hint: "It is the word that links all six."
+          - { id: belief, text: Books, correct: true, feedback: "Yes. Books is one of the six circles." }
+          - { id: books, text: Trees, feedback: "Look at the six circles. Trees are not among them." }
+          - { id: angels, text: Shoes, feedback: "Look at the six circles. Shoes are not among them." }
+        unsure: "Read each circle around the middle one."
+        hint: "Look at the circles, not only the middle."
 
   - id: try
     title: Try a new one

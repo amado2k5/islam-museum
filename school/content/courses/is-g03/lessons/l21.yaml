@@ -9,10 +9,7 @@ outcome:
   can: say zakat is required when conditions are met, and sort given from kept
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: zakat
   term: zakat
@@ -25,7 +22,7 @@ terms:
   plain: one part of something
 sources:
 - q:9:60
-- h:muslim-8
+- h:muslim-8-g03
 steps:
 - id: open
   title: Coins on a cloth
@@ -67,13 +64,12 @@ steps:
 
 
       No one needs to tell us about their family''s money. A child does not need money to be kind.'
+  - type: more
+    title: Who zakat is for
+    source: q:9:60
+    text: This verse names who this giving is for. The poor and needy are two groups. It calls this a duty from Allah.
   - type: source
-    ref: q:9:60
-    teach_heading: What the verse tells us
-    teach: This verse names who this giving is for. The poor and needy are two groups. It calls this a duty from
-      Allah.
-  - type: source
-    ref: h:muslim-8
+    ref: h:muslim-8-g03
     teach_heading: What the report tells us
     teach: In this report, zakat is one of the main acts of Islam.
   - type: gloss

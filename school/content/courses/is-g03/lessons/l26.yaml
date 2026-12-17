@@ -9,10 +9,7 @@ outcome:
   can: choose kind words with a gift and avoid words that hurt
 minutes: 10
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: hurting-words
   term: hurting words
@@ -61,7 +58,7 @@ steps:
     ref: q:2:263
     teach_heading: What the verse tells us
     teach: |-
-      The verse says a kind word with forgiveness is better than charity followed by hurt.
+      The verse says a kind word with forgiveness is better than charity followed by hurt. Absolute means Allah needs nothing. Clement means gentle.
     applies: |-
       Forgiveness means letting go of a wrong. It does not mean putting up with unsafe things.
 

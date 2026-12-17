@@ -9,10 +9,7 @@ outcome:
   can: say that Allah knows all things, seen and hidden
 minutes: 9
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
 - id: hidden
   term: hidden
@@ -72,7 +69,7 @@ steps:
     ref: q:2:271
     teach_heading: One more verse
     teach: |
-      This verse is about giving. It ends by saying Allah knows what people do.
+      This verse is about giving. Almsgiving means charity. It ends by saying Allah knows what people do.
   - type: gloss
     term: knows
   - type: gloss

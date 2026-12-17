@@ -20,29 +20,17 @@ cards:
   sources:
     - { id: src-remember, label: "Pray to remember", ref: "q:20:14", prompt: "What reason for prayer does this verse give?" }
     - { id: src-thanks, label: "Remember and give thanks", ref: "q:2:152", prompt: "What two things does this verse ask people to do?" }
-    - { id: src-near, label: "Allah is near", ref: "q:2:186", prompt: "What does this verse say about calling on Allah?" }
-    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "What does this report call every good deed?" }
     - { id: src-word, label: "A good word", ref: "h:bukhari-2989-g03", prompt: "Which small acts does this report count as charity?" }
-    - { id: src-nomoney, label: "Giving without money", ref: "h:bukhari-1445-g03", prompt: "What can a person with no money do?" }
-    - { id: src-gentle, label: "Gentle words", ref: "q:2:263", prompt: "What is better than a gift that hurts?" }
-    - { id: src-quiet, label: "Quiet giving", ref: "q:2:271", prompt: "What does this verse say about giving quietly to the poor?" }
+    - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "What does this report call every good deed?" }
   places:
     - { id: place-corner, label: "A quiet corner", prompt: "A calm spot by a window.", caution: "The corner is only a place. Remembering Allah can happen elsewhere too." }
     - { id: place-mat, label: "A prayer mat", prompt: "A folded mat waiting on the floor.", caution: "The mat is a thing. The reason to pray comes from the verse." }
     - { id: place-basket, label: "A food basket", prompt: "A basket with bread and fruit for someone.", caution: "The basket is one way to give. Giving can happen with empty hands." }
-    - { id: place-broom, label: "A broom", prompt: "A broom and a dustpan.", caution: "The broom is a tool. The kind act is helping others." }
-    - { id: place-seed, label: "A grain", prompt: "One tiny seed in a hand.", caution: "The seed is a picture. It helps us think about a gift growing." }
-    - { id: place-page, label: "A blank torn page", prompt: "A torn sheet of paper.", caution: "The page only reminds you. Kind words come from a person." }
-    - { id: place-books, label: "A pile of books", prompt: "A few books stacked up.", caution: "The books are things. Helping is what a person does." }
-    - { id: place-door, label: "A doorway", prompt: "A door where guests are welcomed.", caution: "The door is only a door. The welcome comes from people." }
   cases:
     - { id: case-load, label: "Dropped books", prompt: "A story friend drops some books. A story child picks up a few." }
     - { id: case-sad, label: "A torn drawing", prompt: "A story friend is sad because a drawing tore. What could you say?" }
     - { id: case-crayons, label: "No crayons", prompt: "A new pupil has no crayons. You have a spare set. How could you give?" }
     - { id: case-busy, label: "A busy morning", prompt: "A story child wants to remember Allah on a busy day." }
-    - { id: case-thanks, label: "A clean cup", prompt: "Someone washed your cup. You want to give thanks." }
-    - { id: case-test, label: "A reading test", prompt: "A story friend has a test. You want to ask Allah for good things." }
-    - { id: case-path, label: "Leaves on the path", prompt: "Leaves cover a path. You ask a grown-up before you sweep." }
 example:
   theme: "Why do prayer and a kind word matter?"
   source: "Qur'an 20:14 says to pray to remember Allah. Qur'an 2:263 praises a kind word with forgiveness."
@@ -75,4 +63,4 @@ rubric:
     strong: "Each reason matches its source, in my own words."
 paper: "Fold a paper in two. Use one side for each action. Write or draw. Add: because... No people are needed."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }

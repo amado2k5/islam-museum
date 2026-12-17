@@ -9,7 +9,7 @@ outcome:
   can: say why Muslims respect all messengers, and that Prophet Muhammad is last
 minutes: 10
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
 terms:
   - { id: respect, term: respect, plain: "to treat someone as important and good" }
   - { id: last, term: last prophet, plain: "no new prophet comes after him" }
@@ -77,11 +77,11 @@ steps:
       - type: choice
         id: guided
         evidence: guided
-        prompt: Who is the last prophet and messenger on the strip?
+        prompt: Sam says Prophet Musa came after Prophet Muhammad. What does the strip show?
         options:
-          - { id: muhammad, text: Prophet Muhammad, correct: true, feedback: "Yes. Muslims believe he is the last." }
-          - { id: musa, text: Prophet Musa, feedback: "Prophet Musa is an earlier messenger. Muslims respect him too." }
-          - { id: isa, text: Prophet Isa, feedback: "Prophet Isa is an earlier messenger. Muslims respect him too." }
+          - { id: muhammad, text: Prophet Muhammad comes last., correct: true, feedback: "Yes. The strip shows him after the earlier messengers." }
+          - { id: musa, text: Prophet Musa comes last., feedback: "Read the strip in order. Prophet Musa is earlier." }
+          - { id: isa, text: The strip shows no order., feedback: "A strip goes from left to right. It shows an order." }
         unsure: "Look at the card at the end of the strip."
         hint: "Think about what all the messengers came to do."
 

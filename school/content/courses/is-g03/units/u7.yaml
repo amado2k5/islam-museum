@@ -265,7 +265,7 @@ checks:
         text: He will surely get more coins back.
         feedback: The verse does not promise money back.
       unsure: Think about who gives the reward.
-      hint: Think about what the friend can do later.
+      hint: Think about one grain growing into many grains.
     - id: is-g03.u7.cb.5
       goal: transfer
       kind: apply
@@ -286,7 +286,4 @@ checks:
       unsure: What keeps you safe?
       hint: Who should know before you go?
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
