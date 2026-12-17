@@ -1,0 +1,181 @@
+id: qr-g02.u5.l19
+unit: qr-g02.u5
+number: 19
+slug: envy
+title: What is envy?
+question: What is envy?
+outcome:
+  id: qr-g02.u5.o3
+  can: choose wishing a good thing away
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms:
+- id: envy
+  term: envy
+  plain: wishing someone would lose a good thing
+sources:
+- q:113:5
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: You wish your friend lost her new bicycle. What is that?
+    options:
+    - id: a
+      text: Envy
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Sharing
+      feedback: Sharing is kind. This wish is not.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Is this wish kind to her?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-bicycle
+  - type: story
+    text: 'Verse five speaks of envy.
+
+
+      Envy means wishing someone lost a good thing.
+
+
+      Wanting one too is not envy.
+
+
+      Feelings can come to anyone.
+
+
+      We choose what we do.
+
+
+      We ask to be safe from envy''s harm.
+
+
+      Omar sees his friend''s new bike.
+
+
+      He would like a bike too.
+
+
+      He does not wish it gone.
+
+
+      He says, "What a nice bike!"
+
+
+      Kind words help.'
+  - type: figure
+    asset: is-g02-present
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: gloss
+    term: envy
+  - type: verse
+    ref: q:113:5
+    numbered: true
+    teach: Envieth means envies. It asks safety from envy.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar chooses.
+    moves:
+    - label: Feel
+      text: He wants a bike too.
+    - label: Say
+      text: '"Nice bike!"'
+    - label: Smile
+      text: Envy did not win.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: kind
+      label: Glad for them
+    - id: 'no'
+      label: Not glad
+    items:
+    - id: i1
+      text: I am happy for you
+      category: kind
+      feedback: Yes.
+    - id: i2
+      text: I wish mine were the only one
+      category: 'no'
+      feedback: That leaves your friend out.
+    - id: i3
+      text: What a nice gift
+      category: kind
+      feedback: Yes.
+    hint: Glad or not?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is envy?
+    options:
+    - id: a
+      text: Wishing a friend lost a good thing
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Sharing a snack
+      feedback: Sharing is kind. Envy is not.
+    - id: c
+      text: Saying thank you
+      feedback: That is kind. Envy is a harmful wish.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: It is more than wanting one.
+    retry:
+      prompt: A friend wins a prize. What is good to say?
+      options:
+      - id: a
+        text: I am glad for you
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mine would be better
+        feedback: A kind word is glad for them.
+      - id: c
+        text: I should have won
+        feedback: A kind word is glad for them.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I am glad for you."
+recall:
+- id: qr-g02.u5.l19.r1
+  q: What can we feel glad for?
+  a: Others' good things.
+- id: qr-g02.u5.l19.r2
+  q: Do we all feel envy sometimes?
+  a: Yes. We can choose kindness.
+paper:
+  title: Glad words
+  text: Draw a bicycle for a friend.
+adult_note: Feelings come to everyone. Never call your child bad for them.

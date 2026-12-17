@@ -1,0 +1,188 @@
+id: qr-g02.u7.l27
+unit: qr-g02.u7
+number: 27
+slug: from-where
+title: Where whispers come from
+question: Where does a whisper come from?
+outcome:
+  id: qr-g02.u7.o3
+  can: say the verse names jinn and people
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:4-6
+- q:72:11
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend says to be unkind. What helps?
+    options:
+    - id: a
+      text: Choose kindness
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Do what friends say
+      feedback: You can think and choose.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: You can think first.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-chat-bubbles
+  - type: story
+    text: 'Verse six names jinn and people.
+
+
+      Jinn are unseen beings the Qur''an names.
+
+
+      We do not describe or draw them.
+
+
+      People can say unkind things.
+
+
+      We ask Allah to keep us safe.
+
+
+      We can walk away.
+
+
+      Omar hears a friend say, "Let us tease him."
+
+
+      Omar says no.
+
+
+      He walks to his teacher.
+
+
+      That is brave.
+
+
+      That is kind.'
+  - type: figure
+    asset: is-g02-books
+  - type: figure
+    asset: is-g02-door
+  - type: verse
+    ref: q:114:6
+    numbered: true
+    teach: Jinn and mankind are named here.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar says no.
+    moves:
+    - label: Hear
+      text: An unkind idea.
+    - label: Say
+      text: '"No."'
+    - label: Go
+      text: To a teacher.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:114:4-6
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:72:11
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the replies.
+    categories:
+    - id: 'yes'
+      label: A good reply
+    - id: 'no'
+      label: Not good
+    items:
+    - id: i1
+      text: Say no kindly
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Laugh along with them
+      category: 'no'
+      feedback: Laughing can still hurt.
+    - id: i3
+      text: Tell a teacher
+      category: 'yes'
+      feedback: Yes.
+    hint: Is it kind?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What does the verse name?
+    options:
+    - id: a
+      text: Jinn and people
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Trees and birds
+      feedback: Read the verse for who is named.
+    - id: c
+      text: Sun and moon
+      feedback: Read the verse for who is named.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Ask a grown-up to read verse six.
+    retry:
+      prompt: A friend says, "Tease her." What do you do?
+      options:
+      - id: a
+        text: Say no and tell a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tease her a little
+        feedback: Even a little can hurt.
+      - id: c
+        text: Laugh along
+        feedback: Laughing can still hurt.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Practise saying "No, that is unkind."
+  - type: safety
+    title: Stay safe
+    text: If someone asks you to hurt another, tell a grown-up.
+recall:
+- id: qr-g02.u7.l27.r1
+  q: Can people say unkind things?
+  a: Yes.
+- id: qr-g02.u7.l27.r2
+  q: What can we do?
+  a: Say no and ask Allah.
+paper:
+  title: Say no
+  text: Draw a red circle for stop.
+adult_note: 'Do not describe jinn. Not all jinn are bad: see 72:11.'

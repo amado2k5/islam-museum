@@ -1,0 +1,948 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g02",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction. Low findings were not acted on except where noted as fixed.",
+ "how_it_was_settled": "The signing AI (Claude Sonnet 5.5) and one helper read both reviews, changed the course records and rechecked them.",
+ "pdf": {
+  "built": "2026-12-17",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 312,
+  "committed": false
+ },
+ "request": "Course qr-g02. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\nBackground. Islam Museum School is the free school of islam.museum. This is Qur'an for Grade 2 (children of about 7 to 8), 'Letters and two short surahs': 8 units, 32 lessons of about 6 minutes (Home, Story, Try, My work), checks, refreshers, a final exhibition, a podcast script and a guide for adults. The child follows lines right to left, meets letter families by their shapes and dots, hears al-Falaq and al-Nas and reviews al-Fatihah with a grown-up who recites; the school plays no recitation. Verses are shown whole from the frozen Tanzil Arabic with Pickthall's 1930 English, never edited. It says nothing it cannot source. Drafted by an AI; no teacher or scholar has reviewed it and no child has tried it. Pictures are AI-made (any people are made up, present day only) or exact drawings; none may show a prophet, angel, Companion, the unseen (including jinn), or stand in for Allah or a prophet. The right option is marked [Correct answer].\nList every issue: (1) verses, reports or records that are wrong or said to say more than they do; (2) wrong facts about Arabic letters, shapes, dots, names and reading direction, and wrong meanings of verses; (3) positions misrepresented; (4) wrong answer keys, two defensible answers, unhelpful feedback, hints giving answers away; (5) inconsistencies. Then review as a teacher of children of 7 to 8, lesson by lesson: (a) words or ideas they cannot follow read aloud; (b) too long or needing skills they lack (dates, maps beyond a drawn picture map with three or four places); (c) anything frightening, shaming, unsafe or a ruling about the child; (d) every picture and map: does it help, could it mislead; (e) does it begin from Grade 1 Qur'an (listening manners, al-Fatihah, al-Ikhlas) and stop before Grade 3 (short and long vowels in depth, al-Kawthar, al-Ma'un); (f) what a child would enjoy and where they would give up. For each finding give ID, severity (critical, high, medium, low), location (page heading and record id), words at fault, evidence, proposed fix. A finding about age, fear, shame or a picture is never low by default. Do not approve the course. State 'N of N pages' and, if not all, which remain. Put your full findings in one Markdown file as well.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g02/chatgpt-review-2026-12-17.md",
+   "passes": "One chat; it said 312 of 312 pages.",
+   "said_it_did_not": "test the live site, audio or children; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 22,
+    "medium": 45,
+    "low": 2
+   },
+   "decisions": {
+    "fixed": 61,
+    "rejected": 6,
+    "deferred-low": 2
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g02/gemini-review-2026-12-17.md",
+   "passes": "The PDF, then its last pages again as a second file in the same chat because the first answer had not reached them; it then said 312 of 312 pages.",
+   "said_it_did_not": "approve the course or confirm religious accuracy",
+   "findings": {
+    "critical": 1,
+    "high": 9,
+    "medium": 15,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 17,
+    "rejected": 8,
+    "deferred-low": 5
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "QR-G02-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-001 in the review file",
+   "summary": "Listening habit lacks its actual source",
+   "decision": "fixed",
+   "change": "Lesson 1 now shows the whole frozen verse 7:204 with its Pickthall meaning, lists it as a source, and says in plain words that it asks people to listen."
+  },
+  {
+   "id": "QR-G02-002",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-002 in the review file",
+   "summary": "Quietly listening is not identical to looking or sitting still",
+   "decision": "fixed",
+   "change": "Stillness and calm hands removed; the lesson allows any comfortable posture, the sort contrasts attention with talking over, and the rubric accepts any way of paying attention."
+  },
+  {
+   "id": "QR-G02-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-003 in the review file",
+   "summary": "Unsafe stop while walking and ambiguous request to stop",
+   "decision": "fixed",
+   "change": "Walk scenario replaced by a child at home; the wrong options are now talking over or a loud game, and the story says the child may always speak up for help."
+  },
+  {
+   "id": "QR-G02-004",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-004 in the review file",
+   "summary": "No explicit Grade 1 al-Ikhlas bridge",
+   "decision": "fixed",
+   "change": "Lesson 3 adds an al-Ikhlas reminder with 112:1-4 as a source, and one of the four refresher cards is now al-Ikhlas; the intro says no memorising is needed."
+  },
+  {
+   "id": "QR-G02-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-005 in the review file",
+   "summary": "Literal path analogy and contradictory winding illustration",
+   "decision": "fixed",
+   "change": "Winding picture replaced in this course by a drawn straight path captioned as a picture to think with; the hill and literal keep-straight tasks are replaced by choosing a kind act."
+  },
+  {
+   "id": "QR-G02-006",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-006 in the review file",
+   "summary": "Praise is confused with thanksgiving/request",
+   "decision": "fixed",
+   "change": "Story defines praise as saying how great Allah is; thanks wording removed from the option and the worked example, and asking for guidance is kept separate."
+  },
+  {
+   "id": "QR-G02-007",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-007 in the review file",
+   "summary": "Verse sources missing for claims in Fatihah review",
+   "decision": "fixed",
+   "change": "Lesson 3 now lists 1:3 and 1:5 as sources beside 1:2 and 1:6, so the mercy, worship and help statements each have their verse."
+  },
+  {
+   "id": "QR-G02-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-008 in the review file",
+   "summary": "Direction arrow and line/verse model overgeneralised",
+   "decision": "fixed",
+   "change": "Refresher and lesson wording now says a surah is made of verses and a verse may take more than one line; the seven-lines drawing task is now seven marks."
+  },
+  {
+   "id": "QR-G02-009",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-009 in the review file",
+   "summary": "Word numbers collide with Arabic and opening line differs from verse numbering",
+   "decision": "fixed",
+   "change": "Teaching text now says the top words are the opening and that word one is below them; the page view shows them unnumbered. Children are told not to stop at numbers."
+  },
+  {
+   "id": "QR-G02-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-010 in the review file",
+   "summary": "Qur'anic panels too small for target literacy",
+   "decision": "rejected",
+   "reason": "Checked in a phone-width browser: verse text computes at 37.8px against 21.6px body text on this young-learner page. The small size was the PDF layout; CSS is shared engine."
+  },
+  {
+   "id": "QR-G02-011",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-011 in the review file",
+   "summary": "Arabic letter family terminology assumes isolated forms",
+   "decision": "fixed",
+   "change": "Stories say the shapes are for letters standing alone and change inside a word; new drawings show ba in four positions and jim alone and at the start."
+  },
+  {
+   "id": "QR-G02-012",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-012 in the review file",
+   "summary": "Letter labels conflict and ha is insufficiently disambiguated",
+   "decision": "fixed",
+   "change": "The course vocabulary now uses one plain name per letter in Latin letters and meanings, matching the cards, and marks which ha belongs to the hook family."
+  },
+  {
+   "id": "QR-G02-013",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-013 in the review file",
+   "summary": "Jim dot described inconsistently and no guided joining model",
+   "decision": "fixed",
+   "change": "Story now says the dot goes inside jim when alone; a new drawing shows jim alone beside jim at the start, where the dot sits below."
+  },
+  {
+   "id": "QR-G02-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-014 in the review file",
+   "summary": "Letter dots versus recitation marks not distinguished",
+   "decision": "fixed",
+   "change": "Lesson 7 now says to count only dots that belong to letters, that other marks help the reader, and points to the one dot under ba in word three of 1:2."
+  },
+  {
+   "id": "QR-G02-015",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-015 in the review file",
+   "summary": "One dot under not sufficient to identify ba",
+   "decision": "fixed",
+   "change": "Sort now contrasts a boat with one dot under, a boat with two above and jim as a hook; the text says to look at both shape and dot, with a joined-forms drawing."
+  },
+  {
+   "id": "QR-G02-016",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-016 in the review file",
+   "summary": "Untaught ra/zay appears in Unit 2 assessment; hint points wrong way",
+   "decision": "fixed",
+   "change": "The early ra or zay item is replaced by a hook-letter item (ha or kha) on 1:1, with a hint that does not point to the wrong option."
+  },
+  {
+   "id": "QR-G02-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-017 in the review file",
+   "summary": "No teaching baseline for dal/ra descenders",
+   "decision": "fixed",
+   "change": "New family drawings place bends and slides over the same drawn line, using the letters exactly as stored in the course vocabulary."
+  },
+  {
+   "id": "QR-G02-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-018 in the review file",
+   "summary": "Three teeth and round loops simplified misleadingly",
+   "decision": "fixed",
+   "change": "Lessons 11 and 12 now describe teeth or a long loop followed by a bowl, say a ring alone is not the letter, and show both full shapes side by side."
+  },
+  {
+   "id": "QR-G02-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-019 in the review file",
+   "summary": "Invisible letter source hunt references",
+   "decision": "fixed",
+   "change": "Lessons 5, 6 and 9 to 12 now show a numbered whole verse and name the word holding the letter, checked by script against the snapshot; no verse is said to teach a rule."
+  },
+  {
+   "id": "QR-G02-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-020 in the review file",
+   "summary": "Ambiguous generic letter questions and answer cues",
+   "decision": "fixed",
+   "change": "Letter questions now say which of these letters or boats, so the answer is unique among the options shown; checks keep short names as accessible labels."
+  },
+  {
+   "id": "QR-G02-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-021 in the review file",
+   "summary": "Contradictory hint wording in Unit 3 source checks",
+   "decision": "fixed",
+   "change": "The source-item hints now say to find the teeth or the loop and look just above, without steering toward the dotted distractor."
+  },
+  {
+   "id": "QR-G02-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-022 in the review file",
+   "summary": "Missing comparison artefacts and criteria in investigations",
+   "decision": "fixed",
+   "change": "Unit 3 self-check now matches its steps (bends, teeth, one drawn pair); the unit 2 handout says cards are drawn and dough or string is optional with a grown-up."
+  },
+  {
+   "id": "QR-G02-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-023 in the review file",
+   "summary": "Daybreak cannot reliably be identified by colour alone",
+   "decision": "fixed",
+   "change": "Daybreak is now the sky getting light before sunrise, shown by a drawn night, light, sun-up strip; the pink wording and bird-song hint are gone."
+  },
+  {
+   "id": "QR-G02-024",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-024 in the review file",
+   "summary": "At daybreak vs Lord of daybreak",
+   "decision": "fixed",
+   "change": "Every at-daybreak wording in checks, exhibition and podcast now asks about the Lord of daybreak; none treats daybreak as a time limit."
+  },
+  {
+   "id": "QR-G02-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-025 in the review file",
+   "summary": "The opening formula is not the first numbered word of 113/114",
+   "decision": "fixed",
+   "change": "The course now says daybreak is named in verse one and that the opening words come above it, instead of saying the surah begins with daybreak."
+  },
+  {
+   "id": "QR-G02-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-026 in the review file",
+   "summary": "Lord/King/God paraphrases and worship sources",
+   "decision": "fixed",
+   "change": "The human-king analogy is removed, God and Lord are given short plain meanings, sun and moon cite 41:37, and the dignity claim became a kindness application beside 17:70."
+  },
+  {
+   "id": "QR-G02-027",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-027 in the review file",
+   "summary": "False guarantee of safety; emotional outcome treated as religious success",
+   "decision": "fixed",
+   "change": "No text now promises safety or scores a feeling; the course says we ask Allah to protect us, that worry is okay, and to tell a trusted grown-up."
+  },
+  {
+   "id": "QR-G02-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-028 in the review file",
+   "summary": "Verse 113:4 is not displayed and “hidden harm” is insufficient source content",
+   "decision": "fixed",
+   "change": "Lesson 18 shows the whole verse 113:4 with its meaning, tells the child only that it asks safety from one kind of harm, and gives the adult a calm note on the wording."
+  },
+  {
+   "id": "QR-G02-029",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-029 in the review file",
+   "summary": "Darkness meaning reduced to night itself",
+   "decision": "fixed",
+   "change": "Night is now stated to be normal; the verse asks safety from harm when darkness comes, and the questions and options were rewritten to match."
+  },
+  {
+   "id": "QR-G02-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-030 in the review file",
+   "summary": "Evening sequence has multiple valid orders",
+   "decision": "fixed",
+   "change": "The evening task now orders the steps of the story of Sami or Lina, and the sunset drawing shows a clear sun going down."
+  },
+  {
+   "id": "QR-G02-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-031 in the review file",
+   "summary": "Envy definition contradicted by learning objective",
+   "decision": "fixed",
+   "change": "Envy is now wishing someone would lose a good thing; wanting one too is stated not to be envy, and the outcome, items and feedback follow that."
+  },
+  {
+   "id": "QR-G02-032",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-032 in the review file",
+   "summary": "Kite picture can imply envy caused damage",
+   "decision": "fixed",
+   "change": "The kite picture and kite wording are removed from the envy lesson, unit 5 and the exhibition; a bicycle picture is used and no accident is linked to a wish."
+  },
+  {
+   "id": "QR-G02-033",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-033 in the review file",
+   "summary": "Falaq recap omits one verse's specific meaning and general harm",
+   "decision": "fixed",
+   "change": "Lesson 20 summarises all five verses, shows 113:1-5 whole, and the order task is now labelled as three selected parts in verse order."
+  },
+  {
+   "id": "QR-G02-034",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-034 in the review file",
+   "summary": "Pretesting verse 3 before lesson 23",
+   "decision": "fixed",
+   "change": "Lesson 22 no longer asks about verse three; it sorts two phrases of verses one and two, shown whole as 114:1-2."
+  },
+  {
+   "id": "QR-G02-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-035 in the review file",
+   "summary": "Sorting proposition does not belong to categories",
+   "decision": "fixed",
+   "change": "The all-people and only-some sort is replaced by true or not true statements about Allah as Lord and about kindness."
+  },
+  {
+   "id": "QR-G02-036",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-036 in the review file",
+   "summary": "No actual visual evidence of all three repeated words",
+   "decision": "fixed",
+   "change": "Lesson 24 shows 114:1-3 whole, orders the three phrases instead of ordinal labels, and adds a drawing of three verses ending alike."
+  },
+  {
+   "id": "QR-G02-037",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-037 in the review file",
+   "summary": "Whisper defined as a bad thought or literal sound",
+   "decision": "fixed",
+   "change": "Ordinary whispering, harmful whispering and passing thoughts are now separated; a thought is said not to make anyone bad, and ears-or-hearts items were replaced."
+  },
+  {
+   "id": "QR-G02-038",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-038 in the review file",
+   "summary": "Jinn verse interpretation presented as only reading",
+   "decision": "fixed",
+   "change": "The child text says only that verse six names jinn and people; no causal reading is stated, verses 114:4-6 are listed, and the adult note cites 72:11."
+  },
+  {
+   "id": "QR-G02-039",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-039 in the review file",
+   "summary": "Unsafe secrecy scenario and rigid sequence",
+   "decision": "fixed",
+   "change": "The secret is now one that scares the child, to be told to a grown-up right away and to another if no help comes; no prayer step stands before telling."
+  },
+  {
+   "id": "QR-G02-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-040 in the review file",
+   "summary": "Sharing toy scenario and logical step mismatch",
+   "decision": "fixed",
+   "change": "The toy scene is now a friend's toy that Lina wants and asks permission for first; keeping your own things is no longer marked unkind."
+  },
+  {
+   "id": "QR-G02-041",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-041 in the review file",
+   "summary": "Safeguarding story assumes safe home/available parent",
+   "decision": "fixed",
+   "change": "Wording now says a grown-up you trust, the locked door and hug are removed, and the adult guide asks to agree on two adults without typing names."
+  },
+  {
+   "id": "QR-G02-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-042 in the review file",
+   "summary": "Clapping in a listening lesson undermines prior habit",
+   "decision": "fixed",
+   "change": "The clapping sentence is removed; Lina waits until the reciting ends and then tells the message."
+  },
+  {
+   "id": "QR-G02-043",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-043 in the review file",
+   "summary": "Whole-surah practice lacks whole-surah pages",
+   "decision": "fixed",
+   "change": "Lessons 29 to 31 now show 1:1-7, 113:1-5 and 114:1-6 whole from the frozen snapshot, and lessons 20 and 28 do too; checked in a browser."
+  },
+  {
+   "id": "QR-G02-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-044 in the review file",
+   "summary": "Outcome and task misalignment in last lesson",
+   "decision": "fixed",
+   "change": "Outcome now says follow one verse and tell the surah's message, the sort has three separate surah groups, and drawing is limited to everyday things."
+  },
+  {
+   "id": "QR-G02-045",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-045 in the review file",
+   "summary": "Exhibition strong exemplar is incorrect and rubric ranks emotional compliance",
+   "decision": "fixed",
+   "change": "Model answer corrected to the Lord of daybreak; rubric now describes help to independence in any way of showing it, with no calm score; two days are allowed."
+  },
+  {
+   "id": "QR-G02-046",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-046 in the review file",
+   "summary": "Source/task exhibition language too abstract",
+   "decision": "rejected",
+   "reason": "The headings naming sources, cases and the linking question are shared engine templates this course may not change; its own intro, cards and adult guide are plain."
+  },
+  {
+   "id": "QR-G02-047",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-047 in the review file",
+   "summary": "Generic feedback fails to teach",
+   "decision": "fixed",
+   "change": "Every generic think-again or look-again reply was replaced by a short reason for that wrong option; the not-sure reply no longer mentions missing pictures."
+  },
+  {
+   "id": "QR-G02-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-048 in the review file",
+   "summary": "Hints sometimes simply give away answer or depend on unintroduced names",
+   "decision": "fixed",
+   "change": "Hints that echoed the key or pointed to a later story were rewritten in Home questions, checks and tries to redirect attention instead."
+  },
+  {
+   "id": "QR-G02-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-049 in the review file",
+   "summary": "Binary distractors test social guessing, not comprehension",
+   "decision": "fixed",
+   "change": "Several throwaway distractors were replaced by nearer mistakes (only praise, only asks, wanting one too, pointing to the other surah), each with its own reason."
+  },
+  {
+   "id": "QR-G02-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-050 in the review file",
+   "summary": "Six-minute lesson and five-minute check untested and overfull",
+   "decision": "fixed",
+   "change": "Adult guide now says the second example and drawing are optional and to stop after one lesson; lengths remain stated as an untested design."
+  },
+  {
+   "id": "QR-G02-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-051 in the review file",
+   "summary": "Sequencing conflicts with “any order”",
+   "decision": "fixed",
+   "change": "Course description now adds that a new learner should start with unit one, while lessons stay unlocked."
+  },
+  {
+   "id": "QR-G02-052",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-052 in the review file",
+   "summary": "No-recitation status and accessibility unclear",
+   "decision": "fixed",
+   "change": "Adult guide now states that Listen reads only the English, the school plays no recitation, and who can read the Arabic; the verse-panel notice itself is engine text."
+  },
+  {
+   "id": "QR-G02-053",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-053 in the review file",
+   "summary": "Unclear evidence for letter facts in vocabulary register",
+   "decision": "rejected",
+   "reason": "A readable facsimile page and an independent Arabic teacher cannot be obtained here; the vocabulary already states plainly that its scan was garbled and nobody checked it."
+  },
+  {
+   "id": "QR-G02-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-054 in the review file",
+   "summary": "School-wide sources are not course-specific and source proof is inaccessible",
+   "decision": "rejected",
+   "reason": "The school-wide source appendix is produced by the shared review and source templates, not by this course's records; the course now lists 7:204 and the added verses."
+  },
+  {
+   "id": "QR-G02-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-055 in the review file",
+   "summary": "Printed PDF headings, pagination and extraction defects",
+   "decision": "rejected",
+   "reason": "Contents numbering, page breaks and text-layer order come from the shared review PDF tool and print styles, which may not be changed here; the web page renders correctly."
+  },
+  {
+   "id": "QR-G02-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-056 in the review file",
+   "summary": "Picture-identification tasks are textual rather than visual",
+   "decision": "fixed",
+   "change": "Lessons asking a child to look now show the letter-family drawing in the Home step, daybreak options carry pictures, and the cups are replaced by three-verse drawings."
+  },
+  {
+   "id": "QR-G02-057",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-057 in the review file",
+   "summary": "Picture-to-subject mismatch and unnecessary repeated assets",
+   "decision": "fixed",
+   "change": "The room and closed-book repeats were replaced in most lessons by topic drawings (verse bars, name cards, letter forms, quiet and loud, morning strip) across the lessons."
+  },
+  {
+   "id": "QR-G02-058",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-058 in the review file",
+   "summary": "Closed book and prayer mat specificity",
+   "decision": "fixed",
+   "change": "The closed-book figure now has a caption saying it stands for the Qur'an here; the prayer mat is no longer shown as a lesson figure."
+  },
+  {
+   "id": "QR-G02-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-059 in the review file",
+   "summary": "Night lamp/bed drawing and source attribution need clarity",
+   "decision": "fixed",
+   "change": "This course now has its own sunset drawing with a visible sun and arrow, registered as a code drawing apart from the AI-made pictures."
+  },
+  {
+   "id": "QR-G02-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-060 in the review file",
+   "summary": "Free drawing prompts insufficiently constrained",
+   "decision": "fixed",
+   "change": "Drawing tasks now name everyday things (lamp, sky, path, dots) and the adult note says not to draw Allah, prophets, angels or unseen beings."
+  },
+  {
+   "id": "QR-G02-061",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding QR-G02-061 in the review file",
+   "summary": "Repeated check-B ending and cross-reference wording",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G02-062",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "finding QR-G02-062 in the review file",
+   "summary": "Misleading page/case navigation and typography",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR-G02-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-063 in the review file",
+   "summary": "Archaic translation words lack child glosses",
+   "decision": "fixed",
+   "change": "Verse notes and the adult guide now explain Thee, mankind, evil, envieth, whisperer and whispereth in plain words; Pickthall text is untouched and refuge means being kept safe."
+  },
+  {
+   "id": "QR-G02-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-064 in the review file",
+   "summary": "Capitalisation variant in Pickthall 114:3 not resolved",
+   "decision": "rejected",
+   "reason": "Verse English is copied unchanged from the museum's frozen records and may not be normalised; no facsimile is at hand, and the register already says capitals were not compared."
+  },
+  {
+   "id": "QR-G02-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-065 in the review file",
+   "summary": "Awkward subject/address ambiguity in source questions",
+   "decision": "fixed",
+   "change": "Questions now ask whom we ask to keep us safe, and source items tell the child to have a grown-up read the line first."
+  },
+  {
+   "id": "QR-G02-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-066 in the review file",
+   "summary": "Practice checks overstate what has been demonstrated",
+   "decision": "fixed",
+   "change": "Unit handout and lesson paper no longer require finger gestures (count in your own way, three marks); the end-of-lesson wording is engine text left unchanged."
+  },
+  {
+   "id": "QR-G02-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-067 in the review file",
+   "summary": "Road safety answer incomplete if followed literally",
+   "decision": "fixed",
+   "change": "Road answer is now stop and wait for your grown-up, and cross only when the grown-up says, in the story, tasks, safety box and unit check."
+  },
+  {
+   "id": "QR-G02-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "finding QR-G02-068 in the review file",
+   "summary": "Check prompts lack explicit listening alternatives for independent learners",
+   "decision": "fixed",
+   "change": "Check items that depend on a verse now begin by asking a grown-up to read it, and the adult guide says who can do that."
+  },
+  {
+   "id": "QR-G02-069",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "finding QR-G02-069 in the review file",
+   "summary": "Lesson 6 points to a verse with none of the taught hook letters",
+   "decision": "fixed",
+   "change": "Lesson 6 now uses 1:1 and names words three and four as holding the hook ha, verified by script against the frozen snapshot."
+  },
+  {
+   "id": "QR2-01",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "finding QR2-01 in the review file",
+   "summary": "Broken, reversed, and corrupted Arabic Qur'an rendering (violates frozen Tanzil verbatim rule)",
+   "decision": "rejected",
+   "reason": "Extraction artifact of the PDF text layer: rendered in a browser at phone width, the verses are intact, joined, right to left and numbered in order, from the frozen snapshot."
+  },
+  {
+   "id": "QR2-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-02 in the review file",
+   "summary": "Qur'an 113:4 (the \"hidden harm\" verse) is never shown in Arabic or English",
+   "decision": "fixed",
+   "change": "Lesson 18 now shows 113:4 whole with its meaning, a short child sentence and an adult note on how to treat the wording."
+  },
+  {
+   "id": "QR2-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-03 in the review file",
+   "summary": "Qur'an 1:1–7, 113:1–5, and 114:1–6 cited as sources, but only verse 1 is displayed in Unit 8",
+   "decision": "fixed",
+   "change": "Lessons 29 to 31 now show every verse of each surah whole from the frozen snapshot, checked on the built page."
+  },
+  {
+   "id": "QR2-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-04 in the review file",
+   "summary": "Lesson 24 claims \"al-nas\" appears \"Three\" times in verses 1–3, but only displays verse 3",
+   "decision": "fixed",
+   "change": "Lesson 24 now shows 114:1-3 whole, so the word can be found all three times."
+  },
+  {
+   "id": "QR2-05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-05 in the review file",
+   "summary": "Lesson 6 story contradicts its own dot placement rule for jim ([Arabic text not kept])",
+   "decision": "fixed",
+   "change": "The story now says the dot is put inside jim, and a new drawing shows where it sits when jim joins at the start."
+  },
+  {
+   "id": "QR2-06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-06 in the review file",
+   "summary": "Wrong Arabic letter card shown on Unit 2 Check B, Question 3",
+   "decision": "fixed",
+   "change": "The premature ra or zay item was replaced by a hook item; the reported ba typo is not in the records and was an extraction artifact."
+  },
+  {
+   "id": "QR2-07",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-07 in the review file",
+   "summary": "Corrupted/wrong Arabic text in Unit 2, Lesson 6 and Unit 3, Lesson 11",
+   "decision": "rejected",
+   "reason": "No record holds LaTeX markup, a stray t or a mixed Arabic word (searched all course files); the words table renders correctly in a browser, so these are PDF artifacts."
+  },
+  {
+   "id": "QR2-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-08 in the review file",
+   "summary": "Unit 2, Lesson 7 asks children to count dots on Qur'an 1:2, which has many undotted/non-taught letters and shaddah/harakat marks",
+   "decision": "fixed",
+   "change": "Lesson 7 now asks for the one dot under ba in word three of 1:2 rather than counting every mark, and the built page shows the word numbers."
+  },
+  {
+   "id": "QR2-09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-09 in the review file",
+   "summary": "Lesson 27 simplifies \"jinn\" without clarifying they are not all bad",
+   "decision": "fixed",
+   "change": "Adult note in lesson 27 now says not all jinn are bad and cites 72:11, added to the snapshot by reference; nothing is described."
+  },
+  {
+   "id": "QR2-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding QR2-10 in the review file",
+   "summary": "Unit 2, Lesson 5 & 6 transliteration inconsistently explains \"ha\" ([Arabic text not kept] vs [Arabic text not kept])",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR2-11",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-11 in the review file",
+   "summary": "Two defensible answers in Unit 1 Check A, Question 1 and Lesson 1 Step 1",
+   "decision": "rejected",
+   "reason": "The reviewer's own evidence finds the keys sound and proposes no change to the items; the question already keeps the words in al-Falaq."
+  },
+  {
+   "id": "QR2-12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-12 in the review file",
+   "summary": "Generic, unhelpful wrong-answer feedback across almost the entire course",
+   "decision": "fixed",
+   "change": "Each generic think-again or look-again reply now gives a short reason for the particular wrong option."
+  },
+  {
+   "id": "QR2-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-13 in the review file",
+   "summary": "Several hints practically give the answer away",
+   "decision": "fixed",
+   "change": "The hints named (pause, boats, Lord, first word) were rewritten to cue a strategy or concept without repeating the key."
+  },
+  {
+   "id": "QR2-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding QR2-14 in the review file",
+   "summary": "Typo / duplicated word in Unit 3, Lesson 11 Try another example",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR2-15",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-15 in the review file",
+   "summary": "Lesson IDs in metadata use l01–l32 inconsistently rendered as 101.yaml / qr-g02.u1.11 in PDF headers",
+   "decision": "rejected",
+   "reason": "Files are l01 to l32 and ids are unit and lesson with a letter l; the digit reading is the PDF font and needs no change."
+  },
+  {
+   "id": "QR2-16",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-16 in the review file",
+   "summary": "Unit 2 Check B tests Unit 3 content (ra and zay)",
+   "decision": "fixed",
+   "change": "Unit 2 check B no longer tests slide letters; its source item is now about a hook letter."
+  },
+  {
+   "id": "QR2-17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-17 in the review file",
+   "summary": "Unit 1, Lesson 2 references \"numbered words one to four\", missing on the Arabic display",
+   "decision": "rejected",
+   "reason": "The built lesson page shows word numbers one to four under 1:1 (screenshot checked); the missing numbers were a PDF rendering matter."
+  },
+  {
+   "id": "QR2-18",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-18 in the review file",
+   "summary": "Pickthall (1930) archaisms left unexplained for 7–8 year olds",
+   "decision": "fixed",
+   "change": "Verse notes and the adult guide now gloss Beneficent, Thee, mankind, envieth, whisperer and whispereth in plain words."
+  },
+  {
+   "id": "QR2-19",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-19 in the review file",
+   "summary": "Word-by-word tracking without audio is hard for a non-Arabic-reading adult",
+   "decision": "fixed",
+   "change": "Adult guide now says a family member, teacher or local reciter can read while the child points if the adult cannot read Arabic well."
+  },
+  {
+   "id": "QR2-20",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-20 in the review file",
+   "summary": "\"Hidden harm\" in Lesson 18 is vague enough that an anxious 7-year-old may imagine monsters or magic",
+   "decision": "fixed",
+   "change": "Lesson 18 now shows the verse, tells the child only that it is one kind of harm and worry is okay, and gives the adult a brief calm note."
+  },
+  {
+   "id": "QR2-21",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-21 in the review file",
+   "summary": "\"A quiet room\" (empty corner with cushion and sunny window) is overused for unrelated concepts",
+   "decision": "fixed",
+   "change": "The room picture was removed from the lessons on names, whispers, jinn and following, replaced by topic drawings and other registered pictures."
+  },
+  {
+   "id": "QR2-22",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-22 in the review file",
+   "summary": "\"A closed book\" (blue cover on table) is unrelated to \"a whisper\"",
+   "decision": "fixed",
+   "change": "The closed book no longer illustrates whispering; a quiet and loud speech-bubble drawing is used in the lesson and as the unit visual."
+  },
+  {
+   "id": "QR2-23",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-23 in the review file",
+   "summary": "\"A winding sandy path\" paired with \"The straight path\"",
+   "decision": "fixed",
+   "change": "This course now uses its own drawing of a straight path, in the lessons and checks that show a path."
+  },
+  {
+   "id": "QR2-24",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding QR2-24 in the review file",
+   "summary": "\"Three cups\" drawing in Unit 6 lacks any visual label linking it to al-Nas",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR2-25",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "finding QR2-25 in the review file",
+   "summary": "Blank Arabic glyph cell for dhal in vocabulary table",
+   "decision": "rejected",
+   "reason": "The vocabulary record holds the dhal letter and it renders in the words table in a browser; the blank cell is an artifact of the PDF."
+  },
+  {
+   "id": "QR2-26",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-26 in the review file",
+   "summary": "Incorrect diacritic and inconsistent casing/spelling in vocabulary Latin letters and Meaning columns",
+   "decision": "fixed",
+   "change": "The course vocabulary now uses lower-case plain names and the same meaning pattern for every letter."
+  },
+  {
+   "id": "QR2-27",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-27 in the review file",
+   "summary": "Vocabulary checks rely on a \"garbled\" 1911 OCR text layer with no human Arabic teacher review",
+   "decision": "rejected",
+   "reason": "No qualified Arabic teacher is available to this session; the record already says plainly that the scan is garbled and no teacher has checked the letters."
+  },
+  {
+   "id": "QR2-28",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "finding QR2-28 in the review file",
+   "summary": "Orphaned/unlabeled picture metadata blocks in Section 28 (\"Pictures\")",
+   "decision": "rejected",
+   "reason": "Picture blocks and their titles in the review PDF are laid out by the shared tool, which may not be changed from this course."
+  },
+  {
+   "id": "QR2-29",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding QR2-29 in the review file",
+   "summary": "Stray digit 8 at top of page 311 and inconsistent capitalization (three cups)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "QR2-30",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "finding QR2-30 in the review file",
+   "summary": "Register confirms hd-g02-path prompt explicitly requested a \"winding\" path",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-17",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred unless marked fixed. This is the sign-off of the AI that revised the course, under the founder’s instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

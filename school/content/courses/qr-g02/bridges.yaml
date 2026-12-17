@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson. No memorising is needed.
+cards:
+- id: qr-g02.bridge.listen
+  title: Listening
+  minutes: 2
+  idea: We listen when the Qur'an is recited.
+  question:
+    id: listen
+    prompt: What helps listening?
+    options:
+    - id: a
+      text: Paying attention
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Talking over it
+      feedback: Talking hides the words.
+    unsure: That is fine. Read the idea again.
+    hint: Think of your ears.
+  example: Sami listens to his dad.
+  used_in: Units 1 and 8
+- id: qr-g02.bridge.right
+  title: Right to left
+  minutes: 2
+  idea: Arabic goes from right to left.
+  question:
+    id: right
+    prompt: Where does Arabic start?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: It starts on the right.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the arrow.
+  example: Lina starts on the right.
+  used_in: All units
+- id: qr-g02.bridge.surah
+  title: Surahs and verses
+  minutes: 2
+  idea: The Qur'an has chapters called surahs. A surah is made of verses.
+  question:
+    id: surah
+    prompt: What is inside a surah?
+    options:
+    - id: a
+      text: Verses
+      correct: true
+      feedback: Yes. A verse may take some lines.
+    - id: b
+      text: Only pictures
+      feedback: A surah is words, in verses.
+    unsure: That is fine. Read the idea again.
+    hint: Think of al-Nas.
+  example: Al-Nas has six verses.
+  used_in: Units 4 to 8
+- id: qr-g02.bridge.ikhlas
+  title: Al-Ikhlas
+  minutes: 2
+  idea: Al-Ikhlas is a short surah. It says Allah is One.
+  question:
+    id: ikhlas
+    prompt: What does al-Ikhlas say?
+    options:
+    - id: a
+      text: Allah is One
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Night is long
+      feedback: It speaks about Allah.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the number one.
+  example: Omar has heard al-Ikhlas.
+  used_in: All units

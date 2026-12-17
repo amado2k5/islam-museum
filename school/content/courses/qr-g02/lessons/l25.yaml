@@ -1,0 +1,179 @@
+id: qr-g02.u7.l25
+unit: qr-g02.u7
+number: 25
+slug: a-whisper
+title: A whisper
+question: What is a whisper?
+outcome:
+  id: qr-g02.u7.o1
+  can: choose a very quiet voice
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:114:4
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which is quieter?
+    options:
+    - id: a
+      text: A whisper
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A shout
+      feedback: A shout is loud.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think how quiet it is.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-quiet-loud
+  - type: story
+    text: 'A whisper is very quiet talking.
+
+
+      Many whispers are kind.
+
+
+      Verse four speaks of harmful whispering.
+
+
+      We ask Allah to protect us.
+
+
+      A thought can pop into your head.
+
+
+      It does not make you bad.
+
+
+      You choose what you do.
+
+
+      Lina sees her friend''s toy.
+
+
+      She wants to take it.
+
+
+      She stops and asks first.
+
+
+      A grown-up can help you choose.
+
+
+      You can always ask for help.'
+  - type: figure
+    asset: is-g02-toy-box
+  - type: figure
+    asset: is-g02-drum
+  - type: verse
+    ref: q:114:4
+    numbered: true
+    teach: Whisperer means one who whispers.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina chooses.
+    moves:
+    - label: Want
+      text: She wants the toy.
+    - label: Stop
+      text: She waits.
+    - label: Ask
+      text: May I play?
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the ideas.
+    categories:
+    - id: kind
+      label: Kind idea
+    - id: 'no'
+      label: Not kind
+    items:
+    - id: i1
+      text: Ask before you play
+      category: kind
+      feedback: Yes. Asking is kind.
+    - id: i2
+      text: Take it without asking
+      category: 'no'
+      feedback: The toy is not yours.
+    - id: i3
+      text: Help a friend
+      category: kind
+      feedback: Yes.
+    hint: Is it kind?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What is a whisper?
+    options:
+    - id: a
+      text: A very quiet voice
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A loud shout
+      feedback: A shout is loud. A whisper is quiet.
+    - id: c
+      text: A happy song
+      feedback: A song is not a whisper.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Think of a library voice.
+    retry:
+      prompt: Someone whispers, "Be unkind." What can you do?
+      options:
+      - id: a
+        text: Say no and tell a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Do it just once
+        feedback: Once can still hurt.
+      - id: c
+        text: Keep it to yourself
+        feedback: A grown-up you trust can help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I can choose a kind thing."
+recall:
+- id: qr-g02.u7.l25.r1
+  q: What is a whisper?
+  a: A very quiet voice.
+- id: qr-g02.u7.l25.r2
+  q: Does a thought make you bad?
+  a: No.
+paper:
+  title: Quiet
+  text: Draw a big dot and a tiny dot.
+adult_note: A thought can pop up. Never call your child bad for it.

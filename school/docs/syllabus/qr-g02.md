@@ -15,7 +15,7 @@ to. Each lesson is 5 to 8 minutes in four steps (Home, Story, Try, My work), wit
 
 ## Anchors
 
-Verses: 1:1-7, 113:1-5, 114:1-6. Commentary read, never quoted: Ibn Kathir (abridged).
+Verses: 1:1-7, 113:1-5, 114:1-6, with 7:204 (listening), 41:37 (sun and moon) and 72:11 (in notes). Commentary read, never quoted: Ibn Kathir (abridged).
 
 ## Unit 1. Follow the line
 
@@ -39,7 +39,7 @@ Verses: 1:1-7, 113:1-5, 114:1-6. Commentary read, never quoted: Ibn Kathir (abri
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 5 | Which letters look like little boats? | Sort ba, ta, tha by their dots | 1:1 |
-| 6 | Which letters look like hooks? | Sort jim, ha, kha | 1:6 |
+| 6 | Which letters look like hooks? | Sort jim, ha, kha | 1:1 |
 | 7 | Can you find the dots? | Count dots on one shape | 1:2 |
 | 8 | Can you spot a letter in a word? | Find ba in a word from al-Fatihah | 1:1 |
 

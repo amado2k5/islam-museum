@@ -1,0 +1,174 @@
+id: qr-g02.u4.l16
+unit: qr-g02.u4
+number: 16
+slug: first-word
+title: Follow verse one
+question: Can you find the first word?
+outcome:
+  id: qr-g02.u4.o4
+  can: follow the numbered words of verse one
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: released
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  ai_review:
+    by:
+    - ChatGPT
+    - Gemini
+    date: '2026-12-17'
+  revised_by: Claude Sonnet 5.5 (AI)
+  released: '2026-12-17'
+  human_review: none
+  log: reviews/qr-g02/review-log.json
+band: 1-2
+terms: []
+sources:
+- q:113:1
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where does the first word sit?
+    options:
+    - id: a
+      text: On the right
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: On the left
+      feedback: English starts there. Arabic starts right.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: It differs from English.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: qr-g02-word-boxes
+  - type: story
+    text: 'This verse has several words.
+
+
+      Each word has a number.
+
+
+      The top words are the opening.
+
+
+      Start below them, at word one.
+
+
+      It is on the right side.
+
+
+      A grown-up recites slowly.
+
+
+      Your finger moves with the voice.
+
+
+      Lina finds number one.
+
+
+      She moves to number two.
+
+
+      She reaches the end.
+
+
+      No need to stop at numbers.
+
+
+      Then try it one more time.
+
+
+      Point gently while you listen.'
+  - type: figure
+    asset: qr-g02-arrow-right-left
+  - type: figure
+    asset: qr-g02-finger-end
+  - type: verse
+    ref: q:113:1
+    numbered: true
+    teach: Follow each numbered word with your finger.
+  - type: example
+    title: Watch how
+    setup: Watch how to follow.
+    moves:
+    - label: Find
+      text: Number one.
+    - label: Move
+      text: To the next word.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the finger steps in order.
+    items:
+    - id: i1
+      text: Find number one
+    - id: i2
+      text: Move to number two
+    - id: i3
+      text: Go to the end
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: One, two, then the end.
+    hint: Think how we count.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which way do you move?
+    options:
+    - id: a
+      text: From right to left
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: From left to right
+      feedback: That is the English way.
+    - id: c
+      text: Down the page
+      feedback: Stay on the line until it ends.
+    unsure: That is fine. Ask a grown-up to read it again.
+    hint: Remember where Arabic starts.
+    retry:
+      prompt: A word is number one. Where is it?
+      options:
+      - id: a
+        text: At the right side
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At the left side
+        feedback: Arabic starts on the other side.
+      - id: c
+        text: In the middle
+        feedback: Arabic starts at one side.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to word one, then follow.
+recall:
+- id: qr-g02.u4.l16.r1
+  q: Where is word one?
+  a: On the right.
+- id: qr-g02.u4.l16.r2
+  q: Which way do you move?
+  a: Left.
+paper:
+  title: Line
+  text: Draw a line with numbers, right to left.
+adult_note: Guide the finger slowly.
