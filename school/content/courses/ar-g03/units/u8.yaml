@@ -1,0 +1,280 @@
+id: ar-g03.u8
+number: 8
+slug: unit-8
+title: A two-line introduction
+question: Can you make a two-line introduction?
+intro: Greet, then say ana and a made-up name. Thank the listener if you like.
+lessons:
+- ar-g03.u8.l29
+- ar-g03.u8.l30
+- ar-g03.u8.l31
+- ar-g03.u8.l32
+likely_error: Thinking the name must be your own.
+repair: A made-up name is perfect.
+summary_points:
+- Line one is a greeting.
+- Line two is ana and a made-up name.
+- shukran is a kind end.
+- Nobody needs your real name.
+key_visual: ar-g03-u8-two-lines
+handout:
+  title: My introduction card
+  task: Write two lines on a card for a made-up child. Draw the child.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u8.inv
+  title: A card for a made-up child
+  minutes: 15
+  brief: Write a two-line introduction on a card. Add a drawing.
+  steps:
+  - id: plan
+    title: Choose a made-up child
+    minutes: 5
+    blocks:
+    - type: text
+      text: Choose {w:sami} or {w:lina}. Do not use your own name.
+    - type: choice
+      id: line
+      evidence: guided
+      prompt: What is line one?
+      options:
+      - id: g
+        text: '{w:salam}'
+        correct: true
+        feedback: Yes. A greeting.
+      - id: n
+        text: '{w:ana} {w:sami}'
+        feedback: That is line two.
+      - id: t
+        text: '{w:shukran}'
+        feedback: That is a kind end.
+      unsure: Which comes first?
+      hint: Say hello first.
+  - id: write
+    title: Write and draw
+    minutes: 8
+    blocks:
+    - type: text
+      text: Write line one, then line two. Draw your made-up child.
+    - type: text
+      text: Say the lines to a grown-up you trust, or read them on paper.
+  product: An introduction card with a drawing.
+  self_check:
+  - Line one is a greeting.
+  - Line two starts with ana.
+  - The name is made up.
+  paper: Fold a paper in half. Draw on one side and write two lines on the other.
+checks:
+  a:
+    id: ar-g03.u8.ca
+    title: Check A
+    items:
+    - id: ar-g03.u8.ca.1
+      goal: ar-g03.u8.o1
+      kind: recall
+      rationale: Line one.
+      type: choice
+      prompt: Which words are line one?
+      options:
+      - id: a
+        text: '{w:salam}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ana}'
+        feedback: That starts line two.
+      - id: c
+        text: '{w:shukran}'
+        feedback: That is a kind end.
+      unsure: Line one says hello.
+      hint: It wishes peace.
+    - id: ar-g03.u8.ca.2
+      goal: ar-g03.u8.o2
+      kind: meaning
+      rationale: Meaning of line two.
+      type: choice
+      prompt: What does {w:ana} {w:lina} mean?
+      options:
+      - id: a
+        text: I am Lina.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: He is Lina.
+        feedback: He is huwa.
+      - id: c
+        text: Hello, Lina.
+        feedback: A greeting uses other words.
+      unsure: What does ana mean?
+      hint: It means I.
+    - id: ar-g03.u8.ca.3
+      goal: ar-g03.u8.o3
+      kind: source
+      rationale: A verse about thanking, linked to a kind end.
+      show: q:16:114
+      type: choice
+      prompt: "The meaning says thank. Which course word makes a kind end?"
+      options:
+      - id: a
+        text: "{w:shukran}"
+        correct: true
+        feedback: "Yes. Shukran thanks the listener."
+      - id: b
+        text: "{w:la}"
+        feedback: "That means no."
+      - id: c
+        text: "{w:iqra}"
+        feedback: "That means read."
+      unsure: "Which word thanks?"
+      hint: "It comes at the end of your lines."
+    - id: ar-g03.u8.ca.4
+      goal: ar-g03.u8.o4
+      kind: apply
+      rationale: Order the card.
+      type: order
+      prompt: Put the introduction in order.
+      items:
+      - id: one
+        text: '{w:salam}'
+      - id: two
+        text: '{w:ana} {w:sami}'
+      - id: end
+        text: '{w:shukran}'
+      orders:
+      - - one
+        - two
+        - end
+      why: Greet, name, then thank.
+      hint: Thank you comes last.
+    - id: ar-g03.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A made-up child in a new place.
+      type: choice
+      prompt: A made-up boy, Zayd, joins a club. What is his line two?
+      options:
+      - id: a
+        text: ana Zayd
+        correct: true
+        feedback: Yes. I, then his name.
+      - id: b
+        text: huwa Zayd
+        feedback: Huwa means he.
+      - id: c
+        text: shukran Zayd
+        feedback: That thanks Zayd.
+      unsure: Who is speaking?
+      hint: He says I.
+  b:
+    id: ar-g03.u8.cb
+    title: Check B
+    items:
+    - id: ar-g03.u8.cb.1
+      goal: ar-g03.u8.o2
+      kind: recall
+      rationale: ana from lesson 30.
+      type: choice
+      prompt: Which word means I?
+      options:
+      - id: a
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:huwa}'
+        feedback: That means he.
+      - id: c
+        text: '{w:naam}'
+        feedback: That means yes.
+      unsure: It starts line two.
+      hint: Think of yourself.
+    - id: ar-g03.u8.cb.2
+      goal: ar-g03.u8.o3
+      kind: meaning
+      rationale: Meaning of shukran.
+      type: choice
+      prompt: What does {w:shukran} mean?
+      options:
+      - id: a
+        text: Thank you.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Goodbye.
+        feedback: We learned it as thank you.
+      - id: c
+        text: Please.
+        feedback: Please asks for something.
+      unsure: It shows you are glad.
+      hint: Think of a kind end.
+    - id: ar-g03.u8.cb.3
+      goal: ar-g03.u8.o1
+      kind: source
+      rationale: A verse with the word Peace, linked to line one.
+      show: q:97:5
+      type: choice
+      prompt: "The meaning has the word Peace. Which words with peace make line one?"
+      options:
+      - id: a
+        text: "{w:salam}"
+        correct: true
+        feedback: "Yes. This greeting opens the introduction."
+      - id: b
+        text: "{w:shukran}"
+        feedback: "That thanks, so it fits the end."
+      - id: c
+        text: "{w:ana} {w:lina}"
+        feedback: "Those words name Lina. They are line two."
+      unsure: "Line one is a greeting."
+      hint: "It starts with as-salamu."
+    - id: ar-g03.u8.cb.4
+      goal: ar-g03.u8.o4
+      kind: apply
+      rationale: Sort the lines.
+      type: sort
+      prompt: Which part is it?
+      categories:
+      - id: one
+        label: Line one
+      - id: two
+        label: Line two
+      - id: end
+        label: Kind end
+      items:
+      - id: s1
+        text: '{w:salam}'
+        category: one
+        feedback: It greets.
+      - id: s2
+        text: '{w:ana} {w:lina}'
+        category: two
+        feedback: It names.
+      - id: s3
+        text: '{w:shukran}'
+        category: end
+        feedback: It thanks.
+      hint: Greet, name, thank.
+    - id: ar-g03.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Spot the complete card.
+      type: choice
+      prompt: Which card is a full introduction for a made-up child?
+      options:
+      - id: a
+        text: '{w:salam}. {w:ana} {w:sami}.'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ana} {w:sami}.'
+        feedback: The greeting is missing.
+      - id: c
+        text: '{w:salam}.'
+        feedback: No name line.
+      unsure: It needs two lines.
+      hint: Count both parts.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

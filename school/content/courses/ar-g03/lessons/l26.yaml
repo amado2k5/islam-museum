@@ -1,0 +1,162 @@
+id: ar-g03.u7.l26
+unit: ar-g03.u7
+number: 26
+slug: he-is-a-teacher
+title: The teacher's chair
+question: How do we say he is a teacher?
+outcome:
+  id: ar-g03.u7.o2
+  can: say or read huwa muallim about a made-up man
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: teacher
+  term: teacher
+  plain: someone who helps others learn
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A wooden chair stands at the front of a classroom. A made-up teacher called Mr Karim will sit there. Sami wants to tell a friend who he is.
+  - type: figure
+    asset: ar-g03-chair
+    caption: A simple wooden chair.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which word would Sami use to talk about Mr Karim?
+    options:
+    - id: he
+      text: A word that means he.
+      correct: true
+      feedback: Yes. Sami talks about a man.
+    - id: i
+      text: A word that means I.
+      feedback: I is for yourself. Sami talks about another person.
+    - id: we
+      text: A word that means we.
+      feedback: We means a group with you in it.
+    unsure: Is Sami talking about himself or someone else?
+    hint: Mr Karim is a man.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *teacher* helps others learn. In Arabic, a man teacher is {w:muallim}. You know {w:huwa}. It means he.
+
+      Put them side by side: {w:s-huwa-muallim}. It means he is a teacher. There is no word for is here. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: He is a teacher
+    entries:
+    - huwa
+    - muallim
+    - s-huwa-muallim
+  - type: gloss
+    term: teacher
+  - type: example
+    title: Watch how
+    setup: Sami points to Mr Karim.
+    moves:
+    - label: Who
+      text: A man, so use {w:huwa}.
+    - label: What he is
+      text: A teacher, so use {w:muallim}.
+    - label: The sentence
+      text: '{w:s-huwa-muallim}'
+  - type: text
+    text: Huwa is for a he. Do not use it about yourself. To talk about yourself, use ana. The names in this course are made up. Say the two words slowly, one after the other. Ask your helper to listen. You can also say them about a made-up man in a story. Then write the two words on your paper.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture has two cards. They go in order, one after the other.
+  - type: figure
+    asset: ar-g03-u7-teacher-he
+    caption: First the pronoun, then the job.
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Build the sentence from the start.
+    items:
+    - id: h
+      text: huwa
+    - id: m
+      text: muallim
+    - id: s
+      text: The sentence is done.
+    orders:
+    - - h
+      - m
+      - s
+    why: First say who, then say what he is. After that the sentence is finished.
+    hint: Say who before you say the job.
+    unsure: Which word means he?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A made-up man called Yusuf teaches swimming. What can you say about him?
+    options:
+    - id: h
+      text: '{w:s-huwa-muallim}'
+      correct: true
+      feedback: Yes. It means he is a teacher.
+    - id: a
+      text: '{w:s-ana-talib}'
+      feedback: That is about yourself, as a pupil.
+    - id: s
+      text: '{w:shukran}'
+      feedback: That is thank you.
+    unsure: Is Yusuf speaking, or being spoken about?
+    hint: He is a man who teaches.
+    reason:
+      prompt: Why huwa?
+      options:
+      - id: he
+        text: We talk about a man, so we use he.
+        correct: true
+        feedback: Yes. Huwa means he.
+      - id: you
+        text: We are speaking to him.
+        feedback: Speaking to him would use a word for you.
+    retry:
+      prompt: A made-up man called Mr Ali helps children learn. Which sentence fits?
+      options:
+      - id: h
+        text: '{w:s-huwa-muallim}'
+        correct: true
+        feedback: Yes. He is a teacher.
+      - id: g
+        text: '{w:s-hiya-muallima}'
+        feedback: That is about a woman.
+      - id: a
+        text: '{w:s-ana-taliba}'
+        feedback: That is a girl speaking about herself.
+recall:
+- id: ar-g03.u7.l26.r1
+  q: What does huwa mean?
+  a: He.
+- id: ar-g03.u7.l26.r2
+  q: How do you say he is a teacher?
+  a: '{w:s-huwa-muallim}'
+paper:
+  title: A sentence strip
+  text: Draw two boxes. Write huwa in one and muallim in the other. Read them from your first box.

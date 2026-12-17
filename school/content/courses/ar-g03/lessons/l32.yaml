@@ -1,0 +1,163 @@
+id: ar-g03.u8.l32
+unit: ar-g03.u8
+number: 32
+slug: say-your-two-lines
+title: A card under a tree
+question: Can you say your two lines?
+outcome:
+  id: ar-g03.u8.o4
+  can: say or write a two-line introduction for a made-up child
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: drawing
+  term: drawing
+  plain: a picture you make with your hand
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A bench sits under a big leafy tree. Lina sits there with a blank card. She will make an introduction for a made-up child. She will add a drawing.
+  - type: figure
+    asset: is-g03-shade-tree
+    caption: A bench under a leafy tree.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should go on the card?
+    options:
+    - id: two
+      text: A greeting and ana with a made-up name.
+      correct: true
+      feedback: Yes. Those are the two lines.
+    - id: home
+      text: The place where you live.
+      feedback: Do not put private things on the card.
+    - id: real
+      text: Your own full name.
+      feedback: You never need your own name. Make one up.
+    unsure: Which two lines did you learn?
+    hint: Remember line one and line two.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *drawing* is a picture you make. Your card needs two lines and a drawing. Line one is {w:salam}. Line two is {w:ana} and a made-up name.
+
+      For example, {w:ana} {w:sami}. You can add {w:shukran} at the end if you like. You can say the lines or write them. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Your two lines
+    entries:
+    - salam
+    - ana
+    - sami
+    - lina
+    - shukran
+  - type: gloss
+    term: drawing
+  - type: example
+    title: Watch how
+    setup: Lina makes a card for a made-up child, Sami.
+    moves:
+    - label: The drawing
+      text: A child beside a tree.
+    - label: Line one
+      text: '{w:salam}'
+    - label: Line two
+      text: '{w:ana} {w:sami}'
+  - type: text
+    text: Then say the lines to a grown-up you trust. You can also write them on paper. Trying again is part of learning. Keep your card in a safe place. You can read it again another day. Change the made-up name whenever you wish. You can draw a new child for it too.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows the order for making the card.
+  - type: figure
+    asset: ar-g03-u8-two-lines
+    caption: The three steps of the card.
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which line comes first on the card?
+    options:
+    - id: s
+      text: '{w:salam}'
+      correct: true
+      feedback: Yes. Greet first.
+    - id: a
+      text: '{w:ana} {w:sami}'
+      feedback: That is line two.
+    - id: th
+      text: '{w:shukran}'
+      feedback: That is an extra ending.
+    unsure: Look at the cards again.
+    hint: Which line says hello?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your made-up child is Lina. Which card is complete?
+    options:
+    - id: both
+      text: '{w:salam}. {w:ana} {w:lina}.'
+      correct: true
+      feedback: Yes. It greets and gives a name.
+    - id: one
+      text: '{w:salam}. {w:salam}.'
+      feedback: It greets twice. It does not say who.
+    - id: two
+      text: '{w:ana} {w:lina}. {w:la}.'
+      feedback: The greeting is missing.
+    unsure: Does the card greet and name?
+    hint: Find both lines.
+    reason:
+      prompt: Why is it complete?
+      options:
+      - id: c
+        text: It has a greeting and a name line.
+        correct: true
+        feedback: Yes. That is a two-line introduction.
+      - id: l
+        text: It has the most words.
+        feedback: Count the jobs, not the words.
+    retry:
+      prompt: Your made-up child is Sami. Which card is complete?
+      options:
+      - id: both
+        text: '{w:salam}. {w:ana} {w:sami}.'
+        correct: true
+        feedback: Yes. Both lines are there.
+      - id: one
+        text: '{w:ana} {w:sami}.'
+        feedback: It has a name but no greeting.
+      - id: two
+        text: '{w:shukran}. {w:shukran}.'
+        feedback: Thank you is not a greeting or a name.
+recall:
+- id: ar-g03.u8.l32.r1
+  q: What are the two lines?
+  a: A greeting, and ana with a made-up name.
+- id: ar-g03.u8.l32.r2
+  q: What may you add?
+  a: A kind thank you.
+paper:
+  title: My card
+  text: Draw a made-up child. Write two lines under the drawing. Add shukran if you like.

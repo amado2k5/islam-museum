@@ -1,0 +1,165 @@
+id: ar-g03.u7.l28
+unit: ar-g03.u7
+number: 28
+slug: build-a-sentence
+title: Cards from the school bag
+question: Can you say a sentence about a made-up child?
+outcome:
+  id: ar-g03.u7.o4
+  can: build a two-word sentence about a made-up child from cards
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: card
+  term: card
+  plain: a small piece of paper with a word on it
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A school bag sits beside a pencil and a closed notebook. Inside the notebook, Lina keeps word cards. She wants to make a sentence about Sami.
+  - type: figure
+    asset: is-g03-school-bag
+    caption: A school bag, a pencil and a notebook.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Lina wants to say something about Sami. Which card comes first?
+    options:
+    - id: who
+      text: A card that says who.
+      correct: true
+      feedback: Yes. First say who you mean.
+    - id: 'yes'
+      text: A card that says yes.
+      feedback: Yes answers a question. Lina is building a sentence.
+    - id: end
+      text: A card that says goodbye.
+      feedback: Goodbye comes at the end of a talk.
+    unsure: What do you need to know first?
+    hint: Think of who the sentence is about.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *card* is a small piece of paper with a word on it. You can put two cards side by side. The first says who. The second says what.
+
+      Sami is a made-up boy. Lina can say {w:huwa} and then {w:talib}. That means he is a boy pupil. For a made-up girl, use {w:hiya} and {w:taliba}. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Word cards
+    entries:
+    - huwa
+    - hiya
+    - talib
+    - taliba
+    - sami
+    - lina
+  - type: gloss
+    term: card
+  - type: example
+    title: Watch how
+    setup: Lina makes a sentence about Sami.
+    moves:
+    - label: First card
+      text: '{w:huwa}, he.'
+    - label: Second card
+      text: '{w:talib}, a boy pupil.'
+    - label: Read them
+      text: '{w:huwa} {w:talib}: he is a boy pupil.'
+  - type: text
+    text: Arabic needs no word for is here. The two words stand together. You may use your own made-up child too. Read your cards aloud. Then swap one card and see if the sentence still fits. A boy word goes with huwa. A girl word goes with hiya.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows the steps to build a sentence.
+  - type: figure
+    asset: ar-g03-u7-build
+    caption: Who, then what, then say both.
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the steps in order.
+    items:
+    - id: who
+      text: Choose who.
+    - id: what
+      text: Choose what they are.
+    - id: say
+      text: Say both words together.
+    orders:
+    - - who
+      - what
+      - say
+    why: You choose who, then what. At the end you can say both.
+    hint: You cannot say both before you choose them.
+    unsure: What does the picture show first?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Mona is a made-up girl pupil. Which two cards fit?
+    options:
+    - id: h
+      text: '{w:hiya} {w:taliba}'
+      correct: true
+      feedback: Yes. She is a girl pupil.
+    - id: m
+      text: '{w:huwa} {w:talib}'
+      feedback: Those cards are about a boy pupil.
+    - id: t
+      text: '{w:hiya} {w:muallim}'
+      feedback: Muallim is a man teacher. Mona is a girl pupil.
+    unsure: Is Mona a boy or a girl? What does she do?
+    hint: Both cards should fit a girl.
+    reason:
+      prompt: Why those cards?
+      options:
+      - id: b
+        text: Both words fit a girl pupil.
+        correct: true
+        feedback: Yes. Who and what match.
+      - id: a
+        text: Any two words make a sentence.
+        feedback: The words must fit the person.
+    retry:
+      prompt: Bilal is a made-up boy pupil. Which cards fit?
+      options:
+      - id: m
+        text: '{w:huwa} {w:talib}'
+        correct: true
+        feedback: Yes. He is a boy pupil.
+      - id: h
+        text: '{w:hiya} {w:taliba}'
+        feedback: Those cards are about a girl.
+      - id: t
+        text: '{w:huwa} {w:muallima}'
+        feedback: Muallima is a woman teacher.
+recall:
+- id: ar-g03.u7.l28.r1
+  q: Which card says he?
+  a: '{w:huwa}'
+- id: ar-g03.u7.l28.r2
+  q: Which cards say she is a girl pupil?
+  a: '{w:hiya} {w:taliba}'
+paper:
+  title: Make a sentence strip
+  text: Cut two cards. Write a who word on one and a what word on the other.

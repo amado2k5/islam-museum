@@ -1,0 +1,158 @@
+id: ar-g03.u4.l14
+unit: ar-g03.u4
+number: 14
+slug: hiya-means-she
+title: Hiya means she
+question: How do you say she?
+outcome:
+  id: ar-g03.u4.o2
+  can: say hiya when talking about a made-up girl, and know it is not hello
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Under the tree
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina is a made-up girl. A boy tells his friend about her. They sit under a leafy tree. He says a word that sounds like an English hello. Yet it does not mean hello.
+  - type: figure
+    asset: is-g03-shade-tree
+    caption: A bench under a tree.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: The word sounds like hiya. What could it mean?
+    options:
+    - id: she
+      text: It could mean she.
+      correct: true
+      feedback: Yes. Arabic hiya means she.
+    - id: hi
+      text: It must mean hello.
+      feedback: It sounds like a greeting, but Arabic words have their own meanings.
+    - id: cat
+      text: It names a cat.
+      feedback: The boy talks about a girl.
+    unsure: The boy is talking about Lina.
+    hint: A sound alike does not mean the same.
+- id: read
+  title: Meet hiya
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The word {w:hiya} means she. Use it to talk about a girl or woman. It is not a greeting.
+
+
+      Compare it with {w:huwa}, which means he. They look and sound a little alike. Ask a grown-up or teacher to say them both.'
+  - type: words
+    title: She and he
+    entries:
+    - hiya
+    - huwa
+    - lina
+  - type: text
+    text: Words that sound like English can trick our ears. So check the meaning, not only the sound. Arabic hiya is about a girl or woman. It is used to talk about her. You do not use it to greet anyone. If you want to greet, ask your helper for a greeting. Keep hiya for she. Keep huwa for he.
+  - type: more
+    title: Where this comes from
+    text: Both words are listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: A boy tells his friend about Lina.
+    moves:
+    - label: Who is it about
+      text: It is about Lina.
+    - label: Choose
+      text: She is a made-up girl.
+    - label: Say it
+      text: He says hiya.
+- id: picture
+  title: Two cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture reminds you of a trap. One word means she. It does not mean hello.
+  - type: figure
+    asset: ar-g03-u4-hiya-she
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What does {w:hiya} mean?
+    options:
+    - id: s
+      text: She
+      correct: true
+      feedback: Yes. It talks about a girl or woman.
+    - id: h
+      text: Hello
+      feedback: It sounds like a hello, but it means she.
+    - id: y
+      text: You
+      feedback: You is anta or anti.
+    unsure: Read the word card again.
+    hint: Which English word is for a girl you talk about?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Omar tells a friend about a made-up girl named Amina. Which word?
+    options:
+    - id: s
+      text: '{w:hiya}'
+      correct: true
+      feedback: Yes. He talks about her.
+    - id: h
+      text: '{w:huwa}'
+      feedback: Huwa means he.
+    - id: y
+      text: '{w:anti}'
+      feedback: Anti would speak to Amina.
+    unsure: Is Amina spoken to?
+    hint: The word is for she.
+    reason:
+      prompt: Why?
+      options:
+      - id: about
+        text: Amina is talked about.
+        correct: true
+        feedback: Yes. Hiya means she.
+      - id: hello
+        text: Omar wants to say hello.
+        feedback: Omar is telling about her, not greeting.
+    retry:
+      prompt: A puppet talks about a made-up girl named Sana. Which word?
+      options:
+      - id: s
+        text: '{w:hiya}'
+        correct: true
+        feedback: Yes. It talks about a girl.
+      - id: h
+        text: '{w:huwa}'
+        feedback: Huwa is for a boy.
+      - id: n
+        text: '{w:ana}'
+        feedback: Ana means I.
+recall:
+- id: ar-g03.u4.l14.r1
+  q: What does hiya mean?
+  a: She.
+- id: ar-g03.u4.l14.r2
+  q: Is hiya a greeting?
+  a: No.
+paper:
+  title: He and she cards
+  text: Write huwa on one card and hiya on another. Add made-up names. Read them to a grown-up.

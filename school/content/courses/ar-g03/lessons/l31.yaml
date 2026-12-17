@@ -1,0 +1,171 @@
+id: ar-g03.u8.l31
+unit: ar-g03.u8
+number: 31
+slug: end-kindly
+title: A parcel on the step
+question: How do you end kindly?
+outcome:
+  id: ar-g03.u8.o3
+  can: end an introduction with shukran
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: end
+  term: end
+  plain: the last part
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A small wrapped parcel sits on a doorstep. It is tied with string. Lina has said her two lines to the class. They have listened well.
+  - type: figure
+    asset: is-g03-letters-parcel
+    caption: A small parcel tied with string.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What kind word could Lina add at the end?
+    options:
+    - id: th
+      text: Thank you.
+      correct: true
+      feedback: Yes. She thanks them for listening.
+    - id: 'no'
+      text: No.
+      feedback: No does not thank anyone.
+    - id: again
+      text: The greeting again and again.
+      feedback: One greeting is enough. She has already said hello.
+    unsure: The class listened. How can Lina show she is glad?
+    hint: Think of a word for thanks.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      The *end* is the last part. A kind end can be {w:shukran}. It means thank you.
+
+      Lina says {w:salam}. Then she says {w:ana} {w:lina}. After that she says {w:shukran}. Her two lines stay two lines. The thank you comes after them. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: A kind end
+    entries:
+    - shukran
+    - salam
+    - ana
+    - lina
+  - type: gloss
+    term: end
+  - type: example
+    title: Watch how
+    setup: The class listens to Lina.
+    moves:
+    - label: Line one
+      text: '{w:salam}'
+    - label: Line two
+      text: '{w:ana} {w:lina}'
+    - label: Kind end
+      text: '{w:shukran}'
+  - type: text
+    text: You may stop after line two. A thank you is a kind extra. Nobody has to say it, but many people like to hear it. Smile as you say it. Then wait a moment so the others can answer. Your two lines can be short and still be kind. A quiet voice is fine if people can hear you. Practise the three parts a few times.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows three cards. The third card is the kind end.
+  - type: figure
+    asset: ar-g03-u8-kind-end
+    caption: Two lines, then thank you.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Where does each part go?
+    categories:
+    - id: one
+      label: Line one
+    - id: two
+      label: Line two
+    - id: end
+      label: Kind end
+    items:
+    - id: a
+      text: '{w:salam}'
+      category: one
+      feedback: It greets.
+    - id: b
+      text: '{w:ana} {w:sami}'
+      category: two
+      feedback: It says I and a name.
+    - id: c
+      text: '{w:shukran}'
+      category: end
+      feedback: It thanks the listener.
+    hint: Look at the three cards.
+    unsure: Which part says thank you?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami finishes his two lines. What is a kind end?
+    options:
+    - id: s
+      text: '{w:shukran}'
+      correct: true
+      feedback: Yes. It thanks the listeners.
+    - id: g
+      text: '{w:la}'
+      feedback: That means no.
+    - id: r
+      text: '{w:uktub}'
+      feedback: That means write. Sami is ending his talk.
+    unsure: Which word thanks people?
+    hint: It is the last card in the picture.
+    reason:
+      prompt: Why that word?
+      options:
+      - id: t
+        text: It means thank you.
+        correct: true
+        feedback: Yes. It thanks them for listening.
+      - id: n
+        text: It is the name of a child.
+        feedback: Look at the words card. It is not a name.
+    retry:
+      prompt: Lina shows a card to a friend. The friend listens. How can Lina end?
+      options:
+      - id: s
+        text: '{w:shukran}'
+        correct: true
+        feedback: Yes. She thanks her friend.
+      - id: i
+        text: '{w:isma}'
+        feedback: That means listen. The friend has already listened.
+      - id: n
+        text: '{w:naam}'
+        feedback: That means yes.
+recall:
+- id: ar-g03.u8.l31.r1
+  q: Which word gives a kind end?
+  a: '{w:shukran}'
+- id: ar-g03.u8.l31.r2
+  q: What comes first?
+  a: The greeting.
+paper:
+  title: Three cards
+  text: 'Make three cards: greeting, name line and thank you. Put them in order.'

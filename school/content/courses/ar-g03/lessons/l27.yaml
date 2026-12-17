@@ -1,0 +1,172 @@
+id: ar-g03.u7.l27
+unit: ar-g03.u7
+number: 27
+slug: she-is-a-teacher
+title: Books on the shelf
+question: How do we say she is a teacher?
+outcome:
+  id: ar-g03.u7.o3
+  can: say or read hiya muallima about a made-up woman
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: woman
+  term: woman
+  plain: a grown-up girl
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A shelf holds plain books and a small plant. A made-up teacher called Ms Huda looks after them. Lina wants to say what Ms Huda does.
+  - type: figure
+    asset: hd-g03-bookshelf
+    caption: A shelf with books and a small plant.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which word would Lina use to talk about Ms Huda?
+    options:
+    - id: she
+      text: A word that means she.
+      correct: true
+      feedback: Yes. Lina talks about a woman.
+    - id: he
+      text: A word that means he.
+      feedback: He is for a man or boy.
+    - id: 'yes'
+      text: A word that means yes.
+      feedback: Yes answers a question. It does not name a person.
+    unsure: Is Ms Huda a man or a woman?
+    hint: Lina talks about her, not to her.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *woman* is a grown-up girl. In Arabic, a woman teacher is {w:muallima}. You know {w:hiya}. It means she.
+
+      Put them side by side: {w:s-hiya-muallima}. It means she is a teacher. Hiya does not mean hello. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: She is a teacher
+    entries:
+    - hiya
+    - muallima
+    - s-hiya-muallima
+  - type: gloss
+    term: woman
+  - type: example
+    title: Watch how
+    setup: Lina points to Ms Huda.
+    moves:
+    - label: Who
+      text: A woman, so use {w:hiya}.
+    - label: What she is
+      text: A teacher, so use {w:muallima}.
+    - label: The sentence
+      text: '{w:s-hiya-muallima}'
+  - type: text
+    text: Look at the endings. A man teacher is {w:muallim}. A woman teacher is {w:muallima}. The pronoun and the teacher word match. Say the words with a helper. Then draw a small shelf of books. Write the sentence under it. You can change the made-up name and keep the same two words. Show your shelf to your helper.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows two sentences side by side. One is about a man. One is about a woman.
+  - type: figure
+    asset: ar-g03-u7-teacher-she
+    caption: Two teacher sentences.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is the word about a man or a woman?
+    categories:
+    - id: m
+      label: About a man
+    - id: f
+      label: About a woman
+    items:
+    - id: a
+      text: '{w:huwa}'
+      category: m
+      feedback: It means he.
+    - id: b
+      text: '{w:hiya}'
+      category: f
+      feedback: It means she.
+    - id: c
+      text: '{w:muallim}'
+      category: m
+      feedback: This is a man teacher.
+    - id: d
+      text: '{w:muallima}'
+      category: f
+      feedback: This is a woman teacher.
+    hint: Listen to the start and the end.
+    unsure: Which word means she?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ms Noor, a made-up woman, teaches art. What can you say?
+    options:
+    - id: f
+      text: '{w:s-hiya-muallima}'
+      correct: true
+      feedback: Yes. She is a teacher.
+    - id: m
+      text: '{w:s-huwa-muallim}'
+      feedback: That is about a man.
+    - id: a
+      text: '{w:s-ana-taliba}'
+      feedback: That means I am a girl pupil.
+    unsure: Who is Ms Noor?
+    hint: She is a woman who teaches.
+    reason:
+      prompt: Why hiya?
+      options:
+      - id: s
+        text: Hiya means she.
+        correct: true
+        feedback: Yes. It fits a woman.
+      - id: h
+        text: Hiya means hello.
+        feedback: Hiya does not mean hello. Look at the words card.
+    retry:
+      prompt: Ms Sara, a made-up woman, teaches maths. Which sentence fits?
+      options:
+      - id: f
+        text: '{w:s-hiya-muallima}'
+        correct: true
+        feedback: Yes. That is right for a woman teacher.
+      - id: m
+        text: '{w:s-huwa-muallim}'
+        feedback: That is for a man.
+      - id: s
+        text: '{w:salam}'
+        feedback: That is a greeting, not a sentence about her job.
+recall:
+- id: ar-g03.u7.l27.r1
+  q: What does hiya mean?
+  a: She. It does not mean hello.
+- id: ar-g03.u7.l27.r2
+  q: How do you say she is a teacher?
+  a: '{w:s-hiya-muallima}'
+paper:
+  title: She and he
+  text: Draw two shelves. Write hiya muallima under one and huwa muallim under the other.

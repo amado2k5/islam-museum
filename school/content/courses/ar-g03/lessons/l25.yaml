@@ -1,0 +1,181 @@
+id: ar-g03.u7.l25
+unit: ar-g03.u7
+number: 25
+slug: i-am-a-pupil
+title: Two words make a sentence
+question: How do we say I am a pupil?
+outcome:
+  id: ar-g03.u7.o1
+  can: say or read ana talib or ana taliba for a made-up pupil
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: pupil
+  term: pupil
+  plain: a child who learns at school
+- id: sentence
+  term: sentence
+  plain: words that say a whole idea
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A small desk with a chair stands in a classroom. Sami, a made-up boy, sits down there. He wants to say that he is a pupil.
+  - type: figure
+    asset: ar-g03-desk
+    caption: A desk with a chair beside it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Sami want to tell us?
+    options:
+    - id: pupil
+      text: That he is a pupil.
+      correct: true
+      feedback: Yes. He sits at a desk to learn.
+    - id: teacher
+      text: That he is a doctor.
+      feedback: A doctor helps sick people. Where is Sami sitting?
+    - id: chair
+      text: That he is a chair.
+      feedback: A chair is for sitting. Sami is a person.
+    unsure: Who sits at a school desk to learn?
+    hint: Look at the desk in the picture.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *pupil* is a child who learns at school. A *sentence* says a whole idea. You know {w:ana}. It means I.
+
+      Sami says {w:s-ana-talib}. That means I am a boy pupil. Lina says {w:s-ana-taliba}. That means I am a girl pupil.
+
+      Arabic needs no word for am. It just puts two words side by side. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Words for a pupil
+    entries:
+    - ana
+    - talib
+    - taliba
+    - s-ana-talib
+    - s-ana-taliba
+  - type: gloss
+    term: pupil
+  - type: gloss
+    term: sentence
+  - type: example
+    title: Watch how
+    setup: Lina, a made-up girl, stands up in class.
+    moves:
+    - label: First word
+      text: '{w:ana}, I.'
+    - label: Second word
+      text: '{w:taliba}, a girl pupil.'
+    - label: The sentence
+      text: '{w:s-ana-taliba}'
+  - type: text
+    text: The end of the pupil word changes. A boy pupil is {w:talib}. A girl pupil is {w:taliba}. The word ana stays the same. You can practise with made-up children like Sami and Lina. Say each sentence slowly. Then point to the desk. The word ana comes first in both sentences.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows two whole sentences. Each starts with ana.
+  - type: figure
+    asset: ar-g03-u7-pupil
+    caption: A sentence for a boy and one for a girl.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Who might say each sentence?
+    categories:
+    - id: b
+      label: Sami, a boy
+    - id: g
+      label: Lina, a girl
+    items:
+    - id: a
+      text: '{w:s-ana-talib}'
+      category: b
+      feedback: It ends with talib.
+    - id: c
+      text: '{w:s-ana-taliba}'
+      category: g
+      feedback: It ends with taliba.
+    - id: d
+      text: '{w:talib}'
+      category: b
+      feedback: This is the boy word.
+    - id: e
+      text: '{w:taliba}'
+      category: g
+      feedback: This is the girl word.
+    hint: Look at the end of the pupil word.
+    unsure: Which word ends with a?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Omar is a made-up boy. How does he say he is a pupil?
+    options:
+    - id: b
+      text: '{w:s-ana-talib}'
+      correct: true
+      feedback: Yes. Omar is a boy, so he says talib.
+    - id: g
+      text: '{w:s-ana-taliba}'
+      feedback: That sentence is for a girl pupil.
+    - id: h
+      text: '{w:huwa}'
+      feedback: That means he. Omar is speaking about himself.
+    unsure: Omar speaks about himself. Is he a boy?
+    hint: His sentence starts with I.
+    reason:
+      prompt: Why ana?
+      options:
+      - id: i
+        text: Ana means I, and Omar speaks about himself.
+        correct: true
+        feedback: Yes. A speaker uses ana.
+      - id: h
+        text: Ana means he.
+        feedback: Look at the words card again. Ana is for oneself.
+    retry:
+      prompt: Huda is a made-up girl. How does she say she is a pupil?
+      options:
+      - id: g
+        text: '{w:s-ana-taliba}'
+        correct: true
+        feedback: Yes. She says taliba.
+      - id: b
+        text: '{w:s-ana-talib}'
+        feedback: That sentence is for a boy pupil.
+      - id: s
+        text: '{w:shukran}'
+        feedback: That means thank you.
+recall:
+- id: ar-g03.u7.l25.r1
+  q: How does a boy say I am a pupil?
+  a: '{w:s-ana-talib}'
+- id: ar-g03.u7.l25.r2
+  q: Does Arabic need a word for am here?
+  a: No. Two words stand side by side.
+paper:
+  title: Pupil cards
+  text: Write ana talib on one card. Write ana taliba on another. Draw a desk on each.

@@ -1,0 +1,172 @@
+id: ar-g03.u8.l30
+unit: ar-g03.u8
+number: 30
+slug: line-two
+title: A name in an envelope
+question: What goes in line two?
+outcome:
+  id: ar-g03.u8.o2
+  can: say or read ana and a made-up name
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: name
+  term: name
+  plain: the word we call a person
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A closed envelope with a seal waits on a table. A card inside says Sami. Lina wants to say the name line for a made-up child.
+  - type: figure
+    asset: hd-g03-letter
+    caption: A closed envelope with a seal.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which word helps you say who you are?
+    options:
+    - id: ana
+      text: A word that means I.
+      correct: true
+      feedback: Yes. You speak about yourself with I.
+    - id: huwa
+      text: A word that means he.
+      feedback: He is about someone else.
+    - id: la
+      text: A word that means no.
+      feedback: No does not tell who you are.
+    unsure: Are you talking about yourself?
+    hint: Which word means I?
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *name* is what we call a person. Line two is ana and a made-up name. You know {w:ana}. It means I.
+
+      Say {w:ana} {w:sami}. It means I am Sami. Or say {w:ana} {w:lina}. It means I am Lina. Arabic needs no word for am. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Line two
+    entries:
+    - ana
+    - sami
+    - lina
+  - type: gloss
+    term: name
+  - type: example
+    title: Watch how
+    setup: Lina acts as a made-up girl called Lina.
+    moves:
+    - label: Word one
+      text: '{w:ana}'
+    - label: Word two
+      text: '{w:lina}'
+    - label: Meaning
+      text: I am Lina.
+  - type: text
+    text: A made-up name is perfect. Nobody needs to type or share a real name. You can choose Sami or Lina for your made-up child. Practise saying ana first. Then add the made-up name after a tiny pause. Point to yourself as you say ana. You are pretending to be the made-up child. That makes it a game. Then say the whole line again.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows two example lines.
+  - type: figure
+    asset: ar-g03-u8-line-two
+    caption: Two line-two examples.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is this a line two?
+    categories:
+    - id: y
+      label: Yes, line two
+    - id: n
+      label: Not line two
+    items:
+    - id: a
+      text: '{w:ana} {w:sami}'
+      category: y
+      feedback: It says I and then a name.
+    - id: b
+      text: '{w:ana} {w:lina}'
+      category: y
+      feedback: It says I and then a name.
+    - id: c
+      text: '{w:salam}'
+      category: n
+      feedback: That is line one, the greeting.
+    - id: d
+      text: '{w:shukran}'
+      category: n
+      feedback: That is thank you.
+    hint: Line two begins with ana.
+    unsure: Which lines start with I?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your made-up child is called Sami. What is line two?
+    options:
+    - id: a
+      text: '{w:ana} {w:sami}'
+      correct: true
+      feedback: Yes. It means I am Sami.
+    - id: h
+      text: '{w:huwa} {w:sami}'
+      feedback: Huwa means he. The child speaks about himself.
+    - id: s
+      text: '{w:salam} {w:sami}'
+      feedback: That greets Sami. Line two says who is speaking.
+    unsure: Who is speaking?
+    hint: The speaker uses the word for I.
+    reason:
+      prompt: Why ana?
+      options:
+      - id: i
+        text: The child speaks about himself, so he says I.
+        correct: true
+        feedback: Yes. Ana means I.
+      - id: n
+        text: Ana is a name.
+        feedback: Ana means I. The name comes after it.
+    retry:
+      prompt: Your made-up child is called Lina. What is line two?
+      options:
+      - id: a
+        text: '{w:ana} {w:lina}'
+        correct: true
+        feedback: Yes. It means I am Lina.
+      - id: h
+        text: '{w:hiya} {w:lina}'
+        feedback: Hiya means she. Lina speaks about herself.
+      - id: s
+        text: '{w:shukran} {w:lina}'
+        feedback: That thanks Lina.
+recall:
+- id: ar-g03.u8.l30.r1
+  q: What does ana mean?
+  a: I.
+- id: ar-g03.u8.l30.r2
+  q: Must the name be your own?
+  a: No. A made-up name is perfect.
+paper:
+  title: Line two
+  text: Draw an envelope. Write ana and a made-up name inside it.

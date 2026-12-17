@@ -1,0 +1,166 @@
+id: ar-g03.u4.l16
+unit: ar-g03.u4
+number: 16
+slug: match-word-to-person
+title: Match the word
+question: Can you match the word to a made-up person?
+outcome:
+  id: ar-g03.u4.o4
+  can: match huwa, hiya or nahnu to a made-up person on a name card
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A letter on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami and Lina are made-up children. Their helper puts a closed envelope on the table. Inside are name cards. Each card shows a made-up person. Lina must choose a word for each card.
+  - type: figure
+    asset: hd-g03-letter
+    caption: An envelope with cards inside.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Lina look at on each card?
+    options:
+    - id: who
+      text: Who the person is, or who the group is.
+      correct: true
+      feedback: Yes. That tells her which word to pick.
+    - id: size
+      text: How big the card is.
+      feedback: Size does not tell who the person is.
+    - id: first
+      text: Which card came first.
+      feedback: Order does not change who a person is.
+    unsure: Which word talks about a boy, a girl or a group?
+    hint: The card tells about a person.
+- id: read
+  title: Three words
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A boy you talk about is {w:huwa}. A girl you talk about is {w:hiya}. A group with you in it is {w:nahnu}.
+
+
+      The cards say Sami is a boy. They say Lina is a girl. They are made-up children.'
+  - type: words
+    title: Three words
+    entries:
+    - huwa
+    - hiya
+    - nahnu
+  - type: text
+    text: Name cards help you choose with care. Read the made-up name first. Then read what the card says about them. Ask if you are speaking about one person. Ask if you are part of the group. Then choose a word. Your helper can read the card aloud. It is fine to check again. There is no rush.
+  - type: more
+    title: Where this comes from
+    text: These words are listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Lina draws the card for Sami.
+    moves:
+    - label: Read the card
+      text: Sami is a boy.
+    - label: Is Lina in it
+      text: No. She talks about him.
+    - label: Choose
+      text: She says huwa.
+- id: picture
+  title: Sort the cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: Read the name cards with your helper. Ask the helper to say each word. Then sort them.
+  - type: figure
+    asset: ar-g03-u4-name-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which word fits each card?
+    categories:
+    - id: h
+      label: huwa
+    - id: s
+      label: hiya
+    - id: n
+      label: nahnu
+    items:
+    - id: s1
+      text: Sami, a boy
+      category: h
+      feedback: Talk about a boy with huwa.
+    - id: s2
+      text: Lina, a girl
+      category: s
+      feedback: Talk about a girl with hiya.
+    - id: s3
+      text: Sami and me
+      category: n
+      feedback: A group with me in it is we.
+    hint: Look for a boy, a girl or a group with you.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A card shows Nora, a made-up girl. You talk about her. Which word?
+    options:
+    - id: s
+      text: '{w:hiya}'
+      correct: true
+      feedback: Yes. She is a girl you talk about.
+    - id: h
+      text: '{w:huwa}'
+      feedback: Huwa is for a boy.
+    - id: n
+      text: '{w:nahnu}'
+      feedback: You are not in this group.
+    unsure: Who is on the card?
+    hint: One girl, talked about.
+    reason:
+      prompt: Why?
+      options:
+      - id: girl
+        text: The card shows a girl you talk about.
+        correct: true
+        feedback: Yes. That is hiya.
+      - id: hello
+        text: You are greeting her.
+        feedback: Hiya in Arabic is not hello.
+    retry:
+      prompt: A card shows Yusuf, a made-up boy. You talk about him.
+      options:
+      - id: h
+        text: '{w:huwa}'
+        correct: true
+        feedback: Yes. He is a boy you talk about.
+      - id: s
+        text: '{w:hiya}'
+        feedback: Hiya is for a girl.
+      - id: n
+        text: '{w:ana}'
+        feedback: Ana means I.
+recall:
+- id: ar-g03.u4.l16.r1
+  q: Which word is for he?
+  a: Huwa.
+- id: ar-g03.u4.l16.r2
+  q: Which word is for we?
+  a: Nahnu.
+paper:
+  title: Make name cards
+  text: Make two cards with made-up names. Write huwa or hiya on the back. Play a matching game.

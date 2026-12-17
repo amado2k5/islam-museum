@@ -1,0 +1,154 @@
+id: ar-g03.u1.l2
+unit: ar-g03.u1
+number: 2
+slug: alif-stretches-a
+title: Alif stretches the a
+question: What does alif add?
+outcome:
+  id: ar-g03.u1.o2
+  can: spot a long a made with a fatha and an alif
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: long
+  term: long sound
+  plain: a sound you hold for longer
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A long call
+  minutes: 2
+  blocks:
+  - type: story
+    text: Lina is a made-up girl. She walks into a classroom and sees a blank board. Her teacher says two sounds. First comes a quick ba. Then comes a slow baa. Lina hears that the second one lasts longer. She wants to know why. A letter on the board may help her find out.
+  - type: figure
+    asset: ar-g03-classroom
+    caption: A classroom with a blank board.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think changed in the second sound?
+    options:
+    - id: long
+      text: The a sound was held for longer.
+      correct: true
+      feedback: Yes. The same a sound lasted longer.
+    - id: letter
+      text: The b turned into another letter.
+      feedback: Lina still heard b at the start.
+    - id: loud
+      text: It was only said louder.
+      feedback: Loud and long are different. Lina heard a longer sound.
+    unsure: Say a quick sound, then a slow one.
+    hint: Think about how long the sound lasted.
+- id: read
+  title: Meet the alif
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The letter {w:alif} is a tall straight line. Sometimes it follows a letter with a fatha. Then the a sound stretches. We call that a *long sound*.
+
+
+      Look at {w:ba-a}. It is quick. Now look at {w:long-a}. The alif makes it long. The first letter is still b. Only the time of the vowel changes. In our Latin letters, two a letters show it: baa.'
+  - type: words
+    title: Short and long
+    entries:
+    - ba-a
+    - long-a
+  - type: gloss
+    term: long
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 explains how a letter can make a vowel long.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Lina looks at {w:bab}, a door.
+    moves:
+    - label: Find the first letter
+      text: It is b, with a fatha.
+    - label: Look next to it
+      text: An alif follows the b.
+    - label: Say it
+      text: Hold the a longer. Then end with b.
+- id: picture
+  title: Follow the steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows three steps. Read from step 1 to step 3. Ask a grown-up or teacher to say both sounds.
+  - type: figure
+    asset: ar-g03-u1-alif-joins
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which one has a long a?
+    options:
+    - id: l
+      text: '{w:long-a}'
+      correct: true
+      feedback: Yes. The alif after the fatha stretches the a.
+    - id: s
+      text: '{w:ba-a}'
+      feedback: This has only a fatha. The a is quick.
+    - id: i
+      text: '{w:ba-i}'
+      feedback: This has a sign below. It says a short i.
+    unsure: Look for the tall straight letter after b.
+    hint: Which one has an extra letter after the b?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word has a long a? {w:bab} or {w:ba-u}
+    options:
+    - id: bab
+      text: '{w:bab}'
+      correct: true
+      feedback: Yes. An alif follows the first b.
+    - id: bu
+      text: '{w:ba-u}'
+      feedback: This has a damma and no alif. Its sound is quick.
+    unsure: Find the letter alif.
+    hint: Look for the tall line after a letter with fatha.
+    reason:
+      prompt: What makes the a long there?
+      options:
+      - id: alif
+        text: An alif follows the fatha.
+        correct: true
+        feedback: Yes. Alif stretches the a sound.
+      - id: end
+        text: The word has a last b.
+        feedback: The last b ends the word. It does not stretch the a.
+    retry:
+      prompt: Which word has a long a? {w:kitab} or {w:nahnu}
+      options:
+      - id: k
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes. There is an alif after the t, so the a is long.
+      - id: n
+        text: '{w:nahnu}'
+        feedback: There is no alif in this word.
+recall:
+- id: ar-g03.u1.l2.r1
+  q: What does alif add after a fatha?
+  a: It makes the a sound long.
+- id: ar-g03.u1.l2.r2
+  q: Which is longer, ba or baa?
+  a: Baa.
+paper:
+  title: Trace a long line
+  text: Draw a short line for ba. Draw a long line for baa. Say each to a grown-up and point to its line.

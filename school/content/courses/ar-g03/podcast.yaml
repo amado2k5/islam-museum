@@ -1,0 +1,177 @@
+id: ar-g03.podcast
+episode: AR-G03-EN-01
+course_edition: 2026.12-ai.1
+title: 'Hello and who I am: a first introduction'
+language: en
+target_minutes: 7
+question: Can you say hello and who you are?
+summary: In about seven minutes, two voices meet long sounds, little words, polite words and class words. Then they build a two-line introduction for a made-up child. Arabic words are given in Latin letters, and a grown-up says them.
+key_ideas:
+- A greeting comes first, and a reply answers it.
+- Alif, waw and ya can stretch a sound.
+- Ana and a made-up name make line two, with no word for am.
+pause_questions:
+- What would you say first when you meet someone?
+- What are your two lines for a made-up child?
+rights: 'Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or a disclosed licensed synthetic voice. No real pupil. Music: none planned. Nothing is cleared until licences are recorded in assets/register.yaml.'
+voices:
+- id: guide
+  role: Guide
+- id: learner
+  role: Learner
+audio:
+  status: not-recorded
+chapters:
+- id: ar-g03.podcast.c1
+  start: 0:00
+  title: A card and a greeting
+  action: Say how to greet.
+  lessons:
+  - ar-g03.u8.l29
+  lines:
+  - who: guide
+    text: Welcome to Islam Museum School. This is the companion to Arabic 3, Long sounds and hello. It lasts about seven minutes. The course teaches a few words of Standard Arabic. We cannot speak Arabic aloud here. You will meet Arabic words in Latin letters. Ask a grown-up or teacher to say them. Twice we will ask you to pause and answer.
+  - who: learner
+    text: I want to make a card for a made-up child. I do not know how to begin.
+  - who: guide
+    text: Begin with a greeting. In Latin letters it is {w:salam}. It means hello, and peace be on you. A grown-up can say the words for you, so you hear them well.
+  - who: learner
+    text: And what comes back?
+  - who: guide
+    text: The reply is {w:salam-reply}. It means and peace be on you. A greeting is for anyone, young or old. You can greet a friend, a teacher or a neighbour.
+  - who: guide
+    text: Pause here. What would you say first when you meet someone?
+  - who: learner
+    text: I would say {w:salam}.
+  - who: guide
+    text: That is a good start. In our card, a made-up child will say it. The child might be at a door or in a classroom. Choose the place you like best.
+  - who: learner
+    text: I will choose the classroom.
+  - who: guide
+    text: A classroom is a good place. There are desks, a board and a window.
+- id: ar-g03.podcast.c2
+  start: '1:40'
+  title: Long sounds
+  action: Find the long sound.
+  lessons:
+  - ar-g03.u1.l2
+  - ar-g03.u2.l5
+  - ar-g03.u2.l6
+  lines:
+  - who: learner
+    text: Some words have a longer sound. Why?
+  - who: guide
+    text: A letter can stretch a sound. An alif stretches a, a waw stretches u, and a ya stretches i. In Latin letters you can hear them in {w:long-a}, {w:long-u} and {w:long-i}. These are practice sounds, not words.
+  - who: learner
+    text: Can you give me a real word?
+  - who: guide
+    text: '{w:bab} means a door. {w:fil} means an elephant. A grown-up or teacher can say them slowly. Then you hear how long the sound is.'
+  - who: learner
+    text: So waw does not always sound like w.
+  - who: guide
+    text: Right. After a small damma sign, waw can stretch a u. Look at the letters and listen to your helper.
+  - who: learner
+    text: What about the little signs?
+  - who: guide
+    text: You met them before. One sign gives a, one gives i and one gives u. A long letter after a sign makes that sound last longer.
+  - who: learner
+    text: So I look for alif, waw and ya.
+  - who: guide
+    text: Yes. Look for them, and then ask your helper to say the word.
+- id: ar-g03.podcast.c3
+  start: '3:00'
+  title: I, you, he, she, we
+  action: Say who a word is about.
+  lessons:
+  - ar-g03.u3.l9
+  - ar-g03.u4.l13
+  - ar-g03.u4.l15
+  lines:
+  - who: guide
+    text: Now the little words. {w:ana} means I. To a boy, you is {w:anta}. To a girl, you is {w:anti}.
+  - who: guide
+    text: '{w:huwa} means he. {w:hiya} means she, and it does not mean hello. {w:nahnu} means we.'
+  - who: learner
+    text: So I use ana about myself?
+  - who: guide
+    text: Yes. And Arabic needs no word for am. Put two words side by side. {w:ana} {w:sami} means I am Sami. Sami is a made-up name.
+  - who: learner
+    text: And about a friend?
+  - who: guide
+    text: Think first. Is your friend the one you speak to, or the one you speak about? Speaking to someone uses anta or anti. Speaking about someone uses huwa or hiya.
+  - who: learner
+    text: I will keep the two jobs apart.
+- id: ar-g03.podcast.c4
+  start: '4:10'
+  title: Polite and class words
+  action: Say a polite or class word.
+  lessons:
+  - ar-g03.u5.l18
+  - ar-g03.u5.l19
+  - ar-g03.u6.l21
+  lines:
+  - who: learner
+    text: What if someone helps me?
+  - who: guide
+    text: Say {w:shukran}, which means thank you. Please has two forms. To a boy it is {w:fadlak}. To a girl it is {w:fadlik}. Yes is {w:naam} and no is {w:la}.
+  - who: guide
+    text: In class, read is {w:iqra} to a boy and {w:iqrai} to a girl. Write is {w:uktub} or {w:uktubi}. Listen is {w:isma} or {w:ismai}. Look is {w:unzur} or {w:unzuri}. Teachers use different endings, so learn the one you hear.
+  - who: learner
+    text: I can act them out.
+  - who: guide
+    text: Good idea. Open a pretend book, move a pretend pencil, or point to your ear.
+  - who: learner
+    text: May I swap with my helper?
+  - who: guide
+    text: Of course. Take turns. One person says the word, and the other acts it. Nobody keeps a score.
+  - who: learner
+    text: And when I say thank you, I mean it.
+  - who: guide
+    text: A kind word is a good thing to say to anyone. It does not need to be long.
+- id: ar-g03.podcast.c5
+  start: '5:30'
+  title: Your two lines
+  action: Make your introduction.
+  lessons:
+  - ar-g03.u7.l26
+  - ar-g03.u8.l30
+  - ar-g03.u8.l32
+  lines:
+  - who: guide
+    text: You can also say what someone does. {w:s-ana-talib} means I am a boy pupil. {w:s-ana-taliba} is for a girl. {w:s-huwa-muallim} means he is a teacher, and {w:s-hiya-muallima} means she is a teacher.
+  - who: guide
+    text: Now make your card. Line one is the greeting. Line two is ana and a made-up name. Draw your made-up child too.
+  - who: learner
+    text: Line one is {w:salam}. Line two is {w:ana} {w:lina}.
+  - who: guide
+    text: That is a two-line introduction. You may add {w:shukran} at the end. You do not need your own name.
+  - who: guide
+    text: Pause here. Say your two lines for a made-up child, or write them.
+  - who: learner
+    text: I will write them on my card.
+  - who: guide
+    text: Then ask a grown-up you trust to say the words with you. The page cannot hear you. Keep your card, and try it again another day. Goodbye.
+pronunciation:
+- term: as-salamu alaykum
+  say: as-sa-LAA-mu a-LAY-kum
+- term: shukran
+  say: SHUK-ran
+- term: naam
+  say: NA-am
+- term: ana
+  say: A-na
+prohibited:
+- No voice recites the Qur'an, in Arabic or in imitation of recitation.
+- No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+- No sentence tells a learner that their speaking is correct.
+- No real person or place is named.
+- No request to comment, subscribe, sign in or send anything.
+sources:
+- w:thatcher-arabic-grammar
+- w:wiktionary-arabic
+disclosure: Script drafted with AI help. No teacher or specialist of Arabic has reviewed it. No recording exists yet. A future recording will say who performed it and whether any voice is synthetic.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

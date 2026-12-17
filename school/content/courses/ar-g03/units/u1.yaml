@@ -1,0 +1,290 @@
+id: ar-g03.u1
+number: 1
+slug: unit-1
+title: A long alif
+question: What makes a sound longer?
+intro: You remember three small signs. Then you meet the letter alif. It can make the a sound last longer.
+lessons:
+- ar-g03.u1.l1
+- ar-g03.u1.l2
+- ar-g03.u1.l3
+- ar-g03.u1.l4
+likely_error: Thinking all a sounds are the same length.
+repair: A letter alif after a fatha makes the a sound long.
+summary_points:
+- Fatha sits above, kasra below, and damma above as a curl.
+- An alif after a fatha makes the a long.
+- Bab means a door and kitab means a book.
+- A grown-up or teacher helps you say the sounds.
+key_visual: ar-g03-u1-alif-joins
+handout:
+  title: Short and long lines
+  task: Draw a short line and write ba. Draw a long line and write baa. Say each one to your helper.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u1.inv
+  title: Two sound lines
+  minutes: 15
+  brief: Show how long two sounds last by drawing lines.
+  steps:
+  - id: listen
+    title: Hear two sounds
+    minutes: 5
+    blocks:
+    - type: text
+      text: Ask your helper to say {w:ba-a} and {w:long-a}. Listen two times.
+    - type: choice
+      id: which
+      evidence: guided
+      prompt: Which sound should get the long line?
+      options:
+      - id: l
+        text: '{w:long-a}'
+        correct: true
+        feedback: Yes. The alif makes it last.
+      - id: s
+        text: '{w:ba-a}'
+        feedback: This one is quick, so it gets the short line.
+      unsure: Which has an alif?
+      hint: The alif stretches the sound.
+  - id: draw
+    title: Draw two lines
+    minutes: 10
+    blocks:
+    - type: text
+      text: Draw a short line and a long line. Write ba and baa beside them.
+    - type: sort
+      id: lines
+      evidence: guided
+      prompt: Which line does each one need?
+      categories:
+      - id: s
+        label: Short line
+      - id: l
+        label: Long line
+      items:
+      - id: s1
+        text: '{w:ba-a}'
+        category: s
+        feedback: A quick sound needs a short line.
+      - id: s2
+        text: '{w:long-a}'
+        category: l
+        feedback: Alif makes it long.
+      - id: s3
+        text: '{w:bab}'
+        category: l
+        feedback: Bab has an alif after its first b.
+      hint: Look for an alif.
+  product: A card with a short line and a long line, labelled.
+  self_check:
+  - My short line is for ba.
+  - My long line is for baa.
+  - I said both sounds with a helper.
+  paper: Fold paper into two parts. Draw a line in each part. Label one ba and one baa.
+checks:
+  a:
+    id: ar-g03.u1.ca
+    title: Check A
+    items:
+    - id: ar-g03.u1.ca.1
+      goal: ar-g03.u1.o1
+      kind: recall
+      rationale: Recall of the vowel signs from lesson 1.
+      type: choice
+      prompt: Which sign sits below a letter?
+      options:
+      - id: k
+        text: Kasra
+        correct: true
+        feedback: Yes. Kasra is below.
+      - id: f
+        text: Fatha
+        feedback: Fatha sits above.
+      - id: d
+        text: Damma
+        feedback: Damma is a curl above.
+      unsure: Picture the letter and each sign.
+      hint: Only one sign sits under.
+    - id: ar-g03.u1.ca.2
+      goal: ar-g03.u1.o2
+      kind: meaning
+      rationale: What an alif does, from lesson 2.
+      type: choice
+      prompt: What does alif do after a letter with fatha?
+      options:
+      - id: l
+        text: It makes the a last longer.
+        correct: true
+        feedback: Yes. The alif stretches it.
+      - id: i
+        text: It changes the sound to i.
+        feedback: The i comes from kasra.
+      - id: n
+        text: It makes the sound silent.
+        feedback: The sound is still there, only longer.
+      unsure: Think of ba and baa.
+      hint: One of them lasts more.
+    - id: ar-g03.u1.ca.3
+      goal: transfer
+      kind: source
+      rationale: A long a in a new word from a verse.
+      show: q:18:64
+      type: choice
+      prompt: "The meaning starts with He said. Find the first word, on the right. What does its alif do?"
+      options:
+      - id: a
+        text: "It makes the first a sound longer."
+        correct: true
+        feedback: "Yes. The alif follows a fatha and stretches the a."
+      - id: b
+        text: "It makes a long u sound."
+        feedback: "Alif stretches an a sound, not a u."
+      - id: c
+        text: "It makes the sound stop short."
+        feedback: "Alif makes the a longer, not shorter."
+      unsure: "Think of the sound in baa."
+      hint: "Look for alif after a letter with fatha."
+    - id: ar-g03.u1.ca.4
+      goal: ar-g03.u1.o3
+      kind: apply
+      rationale: Sorting by length, from lesson 3.
+      type: choice
+      prompt: Which word has a long a?
+      options:
+      - id: k
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes. It has an alif after a fatha.
+      - id: h
+        text: '{w:huwa}'
+        feedback: This word has no alif.
+      - id: n
+        text: '{w:nahnu}'
+        feedback: This word has no alif.
+      unsure: Find the tall straight letter.
+      hint: Look inside each word for alif.
+    - id: ar-g03.u1.ca.5
+      goal: ar-g03.u1.o4
+      kind: apply
+      rationale: Matching a long alif word to its meaning, from lesson 4.
+      type: choice
+      prompt: A helper says {w:bab}. What is it?
+      options:
+      - id: door
+        text: A door
+        correct: true
+        feedback: Yes. Bab means a door.
+      - id: book
+        text: A book
+        feedback: A book is kitab.
+      - id: pupil
+        text: A boy pupil
+        feedback: A boy pupil is talib.
+      unsure: Remember the first long word.
+      hint: You open it to go in.
+  b:
+    id: ar-g03.u1.cb
+    title: Check B
+    items:
+    - id: ar-g03.u1.cb.1
+      goal: ar-g03.u1.o1
+      kind: recall
+      rationale: Recall of the vowel signs, with a new sign.
+      type: choice
+      prompt: Which sound does damma add?
+      options:
+      - id: u
+        text: A short u
+        correct: true
+        feedback: Yes. The curl adds u.
+      - id: a
+        text: A short a
+        feedback: Fatha adds a.
+      - id: i
+        text: A short i
+        feedback: Kasra adds i.
+      unsure: Picture the curl above.
+      hint: Think of the tiny curl.
+    - id: ar-g03.u1.cb.2
+      goal: ar-g03.u1.o2
+      kind: meaning
+      rationale: Long and short sounds, from lesson 2.
+      type: choice
+      prompt: Which is true about baa?
+      options:
+      - id: l
+        text: It lasts longer than ba.
+        correct: true
+        feedback: Yes. The alif stretches it.
+      - id: s
+        text: It is quicker than ba.
+        feedback: Baa is the longer one.
+      - id: k
+        text: It has a kasra.
+        feedback: Baa has a fatha and an alif.
+      unsure: Say ba and baa slowly.
+      hint: Which takes more time?
+    - id: ar-g03.u1.cb.3
+      goal: transfer
+      kind: source
+      rationale: A long a near the end of a word in a verse.
+      show: q:55:7
+      type: choice
+      prompt: "Look at the last word, on the left. It has an alif. Which sound is stretched?"
+      options:
+      - id: a
+        text: "An a sound."
+        correct: true
+        feedback: "Yes. The alif follows a fatha and stretches the a."
+      - id: b
+        text: "A u sound."
+        feedback: "A long u needs a waw."
+      - id: c
+        text: "No sound is stretched."
+        feedback: "An alif after a fatha stretches the a."
+      unsure: "Think of the sound in baa."
+      hint: "Alif helps one sound."
+    - id: ar-g03.u1.cb.4
+      goal: ar-g03.u1.o3
+      kind: apply
+      rationale: Sorting by length with new words.
+      type: choice
+      prompt: Which one has only short sounds?
+      options:
+      - id: n
+        text: '{w:nahnu}'
+        correct: true
+        feedback: Yes. It has no alif.
+      - id: b
+        text: '{w:bab}'
+        feedback: Bab has an alif.
+      - id: k
+        text: '{w:kitab}'
+        feedback: Kitab has an alif.
+      unsure: Which word lacks a tall alif?
+      hint: Look for the word with no alif.
+    - id: ar-g03.u1.cb.5
+      goal: ar-g03.u1.o4
+      kind: apply
+      rationale: Reading a long word and matching it to meaning.
+      type: choice
+      prompt: Which word means a book?
+      options:
+      - id: k
+        text: '{w:kitab}'
+        correct: true
+        feedback: Yes. Kitab means a book.
+      - id: b
+        text: '{w:bab}'
+        feedback: Bab means a door.
+      - id: t
+        text: '{w:talib}'
+        feedback: Talib means a boy pupil.
+      unsure: Think of reading.
+      hint: It has pages.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

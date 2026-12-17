@@ -1,0 +1,160 @@
+id: ar-g03.u6.l22
+unit: ar-g03.u6
+number: 22
+slug: what-uktub-means
+title: A pencil and paper
+question: What does uktub mean?
+outcome:
+  id: ar-g03.u6.o2
+  can: match the word write to a pencil and pick the boy or girl form
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: form
+  term: form
+  plain: the shape a word takes
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A yellow pencil and a small eraser lie on a blank sheet. A teacher says one Arabic word to Lina. Lina picks up the pencil and smiles. She knows what to do.
+  - type: figure
+    asset: ar-g03-pencil
+    caption: A pencil and an eraser on paper.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What will Lina do with the pencil?
+    options:
+    - id: write
+      text: Write on the paper.
+      correct: true
+      feedback: Yes. A pencil is for writing or drawing.
+    - id: drink
+      text: Drink from it.
+      feedback: A pencil cannot hold a drink. What does it make?
+    - id: sit
+      text: Sit on it.
+      feedback: That is what a chair is for. What makes marks?
+    unsure: What does a pencil make?
+    hint: Think about the blank sheet.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A word has a *form*, the shape it takes. Write is {w:uktub} to a boy. To a girl, it is {w:uktubi}.
+
+      See how the girl form ends with a long i. Read has a long i for a girl too. Teachers use different endings, so listen for the one for you. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Write
+    entries:
+    - uktub
+    - uktubi
+  - type: gloss
+    term: form
+  - type: example
+    title: Watch how
+    setup: A teacher speaks to Sami, a made-up boy.
+    moves:
+    - label: Who is listening
+      text: Sami, a boy.
+    - label: The form
+      text: '{w:uktub}'
+    - label: What Sami does
+      text: He picks up his pencil and writes.
+  - type: text
+    text: Writing Arabic goes from right to left. You can copy a word slowly. Slow letters are still good letters. An eraser helps you try again. You can write one letter at first. Then you can try a whole word on a new line.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows two cards, one form on each.
+  - type: figure
+    asset: ar-g03-u6-write
+    caption: Two forms of write.
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: The teacher speaks to Lina. Which word fits?
+    options:
+    - id: f
+      text: '{w:uktubi}'
+      correct: true
+      feedback: Yes. It ends with a long i, for a girl.
+    - id: m
+      text: '{w:uktub}'
+      feedback: That form is for a boy. Who is Lina?
+    - id: r
+      text: '{w:iqra}'
+      feedback: That means read. Lina has a pencil.
+    unsure: Look at the cards for the girl form.
+    hint: Think of the ending for a girl.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami hears {w:uktub}. Which thing helps him do it?
+    options:
+    - id: p
+      text: A pencil.
+      correct: true
+      feedback: Yes. The word means write.
+    - id: b
+      text: A bell.
+      feedback: A bell rings. What makes marks on paper?
+    - id: c
+      text: A cup.
+      feedback: A cup holds water. What is used to write?
+    unsure: What action does the word name?
+    hint: Think about which thing makes letters.
+    reason:
+      prompt: Why a pencil?
+      options:
+      - id: w
+        text: The word means write.
+        correct: true
+        feedback: Yes. Writing needs something that makes marks.
+      - id: y
+        text: Pencils are yellow.
+        feedback: Colour does not tell us. The meaning does.
+    retry:
+      prompt: A teacher says {w:uktubi} to Lina. What does Lina do?
+      options:
+      - id: w
+        text: Write.
+        correct: true
+        feedback: Yes. It is write, said to a girl.
+      - id: r
+        text: Read.
+        feedback: Read has another word. What did she hear?
+      - id: s
+        text: Sing.
+        feedback: This word is about a pencil and paper.
+recall:
+- id: ar-g03.u6.l22.r1
+  q: What does uktub mean?
+  a: Write, said to a boy.
+- id: ar-g03.u6.l22.r2
+  q: What is write to a girl?
+  a: '{w:uktubi}'
+paper:
+  title: A writing card
+  text: Draw a pencil. Write uktub and uktubi beside it. Say which one is for a girl.

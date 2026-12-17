@@ -1,0 +1,278 @@
+id: ar-g03.u7
+number: 7
+slug: unit-7
+title: Who is who
+question: Can we say who someone is?
+intro: Put two words together to say who someone is. You meet pupil and teacher words.
+lessons:
+- ar-g03.u7.l25
+- ar-g03.u7.l26
+- ar-g03.u7.l27
+- ar-g03.u7.l28
+likely_error: Thinking Arabic needs a word for am.
+repair: Arabic puts two words side by side.
+summary_points:
+- ana talib and ana taliba mean I am a pupil.
+- huwa muallim means he is a teacher.
+- hiya muallima means she is a teacher.
+- No word for am or is is needed.
+key_visual: ar-g03-u7-build
+handout:
+  title: Who is who
+  task: Draw two made-up people. Write a two-word sentence under each.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u7.inv
+  title: A sentence strip
+  minutes: 15
+  brief: Make a sentence strip with two cards. Read it about a made-up child.
+  steps:
+  - id: cards
+    title: Make two cards
+    minutes: 5
+    blocks:
+    - type: text
+      text: Cut two cards. On one write a who word. On the other write a what word.
+    - type: choice
+      id: pick
+      evidence: guided
+      prompt: Which pair says she is a girl pupil?
+      options:
+      - id: h
+        text: '{w:hiya} {w:taliba}'
+        correct: true
+        feedback: Yes. Both fit a girl.
+      - id: u
+        text: '{w:huwa} {w:talib}'
+        feedback: Those are about a boy.
+      - id: m
+        text: '{w:hiya} {w:muallima}'
+        feedback: That says she is a teacher.
+      unsure: Is the person a pupil or a teacher?
+      hint: Match both words.
+  - id: read
+    title: Read your strip
+    minutes: 8
+    blocks:
+    - type: text
+      text: Put the cards side by side. Read them to a grown-up or teacher.
+    - type: text
+      text: Then swap one card and read the new sentence.
+  product: A two-card sentence strip.
+  self_check:
+  - My strip has two cards.
+  - The cards fit the same made-up person.
+  - I can say what it means.
+  paper: Draw two boxes side by side. Write one word in each box.
+checks:
+  a:
+    id: ar-g03.u7.ca
+    title: Check A
+    items:
+    - id: ar-g03.u7.ca.1
+      goal: ar-g03.u7.o1
+      kind: recall
+      rationale: ana from lesson 25.
+      type: choice
+      prompt: Which word means I?
+      options:
+      - id: a
+        text: '{w:ana}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:huwa}'
+        feedback: That means he.
+      - id: c
+        text: '{w:hiya}'
+        feedback: That means she.
+      unsure: Think of yourself.
+      hint: It starts with a.
+    - id: ar-g03.u7.ca.2
+      goal: ar-g03.u7.o3
+      kind: meaning
+      rationale: Meaning of hiya.
+      type: choice
+      prompt: What does {w:hiya} mean?
+      options:
+      - id: a
+        text: She.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Hello.
+        feedback: Hiya does not mean hello.
+      - id: c
+        text: We.
+        feedback: We is nahnu.
+      unsure: Look at the start.
+      hint: It is about a woman or girl.
+    - id: ar-g03.u7.ca.3
+      goal: ar-g03.u7.o2
+      kind: source
+      rationale: Finding he in a verse meaning.
+      show: q:18:38
+      type: choice
+      prompt: "The meaning says He is. Which course word means he?"
+      options:
+      - id: a
+        text: "{w:huwa}"
+        correct: true
+        feedback: "Yes. Huwa means he."
+      - id: b
+        text: "{w:hiya}"
+        feedback: "Hiya means she."
+      - id: c
+        text: "{w:ana}"
+        feedback: "Ana means I."
+      unsure: "The meaning says He."
+      hint: "It starts with hu."
+    - id: ar-g03.u7.ca.4
+      goal: ar-g03.u7.o4
+      kind: apply
+      rationale: Build a sentence.
+      type: order
+      prompt: Put the parts of a sentence in order.
+      items:
+      - id: who
+        text: huwa
+      - id: what
+        text: talib
+      - id: mean
+        text: Say what it means.
+      orders:
+      - - who
+        - what
+        - mean
+      why: Say who, then what, then the meaning.
+      hint: Who comes before what.
+    - id: ar-g03.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Pick a whole sentence for a new child.
+      type: choice
+      prompt: A made-up girl, Rana, is a pupil. She speaks. What does she say?
+      options:
+      - id: a
+        text: '{w:s-ana-taliba}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:s-ana-talib}'
+        feedback: That is for a boy.
+      - id: c
+        text: '{w:s-hiya-muallima}'
+        feedback: That is about a woman teacher.
+      unsure: Who is speaking?
+      hint: She speaks about herself.
+  b:
+    id: ar-g03.u7.cb
+    title: Check B
+    items:
+    - id: ar-g03.u7.cb.1
+      goal: ar-g03.u7.o2
+      kind: recall
+      rationale: huwa from lesson 26.
+      type: choice
+      prompt: Which word means he?
+      options:
+      - id: a
+        text: '{w:huwa}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:ana}'
+        feedback: That means I.
+      - id: c
+        text: '{w:nahnu}'
+        feedback: That means we.
+      unsure: Think of a man.
+      hint: It starts with hu.
+    - id: ar-g03.u7.cb.2
+      goal: ar-g03.u7.o1
+      kind: meaning
+      rationale: Meaning of ana talib.
+      type: choice
+      prompt: What does {w:s-ana-talib} mean?
+      options:
+      - id: a
+        text: I am a boy pupil.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: He is a teacher.
+        feedback: That starts with huwa.
+      - id: c
+        text: She is a pupil.
+        feedback: That starts with hiya.
+      unsure: Look at the first word.
+      hint: It starts with ana.
+    - id: ar-g03.u7.cb.3
+      goal: ar-g03.u7.o4
+      kind: source
+      rationale: Matching huwa to He in a second verse.
+      show: q:67:14
+      type: choice
+      prompt: "This verse uses the word {w:huwa}. Which word in the meaning matches it?"
+      options:
+      - id: a
+        text: "He"
+        correct: true
+        feedback: "Yes. Huwa means he."
+      - id: b
+        text: "Aware"
+        feedback: "Aware tells about knowing. Huwa means he."
+      - id: c
+        text: "Should"
+        feedback: "Should starts the question. Huwa means he."
+      unsure: "Think what huwa means."
+      hint: "It points to who is spoken about."
+    - id: ar-g03.u7.cb.4
+      goal: ar-g03.u7.o3
+      kind: apply
+      rationale: Teacher sentence.
+      type: choice
+      prompt: A made-up woman, Ms Dina, teaches. Which sentence fits?
+      options:
+      - id: a
+        text: '{w:s-hiya-muallima}'
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: '{w:s-huwa-muallim}'
+        feedback: That is about a man.
+      - id: c
+        text: '{w:s-ana-taliba}'
+        feedback: That is a girl pupil.
+      unsure: Is Ms Dina a woman?
+      hint: Use she.
+    - id: ar-g03.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Sort words about a man and a woman.
+      type: sort
+      prompt: About a man or a woman?
+      categories:
+      - id: m
+        label: A man
+      - id: f
+        label: A woman
+      items:
+      - id: s1
+        text: '{w:muallim}'
+        category: m
+        feedback: A man teacher.
+      - id: s2
+        text: '{w:muallima}'
+        category: f
+        feedback: A woman teacher.
+      - id: s3
+        text: '{w:hiya}'
+        category: f
+        feedback: It means she.
+      hint: Look at the end.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

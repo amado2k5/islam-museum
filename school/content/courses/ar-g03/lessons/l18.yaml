@@ -1,0 +1,166 @@
+id: ar-g03.u5.l18
+unit: ar-g03.u5
+number: 18
+slug: say-thank-you
+title: A basket at the door
+question: How do we say thank you?
+outcome:
+  id: ar-g03.u5.o2
+  can: say or read shukran when someone gives or helps
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: thanks
+  term: thanks
+  plain: words that show you are glad for help
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A neighbour brings a basket to Lina's class. It holds flat bread and fruit. There is a ribbon on it. Lina wants to show she is glad.
+  - type: figure
+    asset: is-g03-food-basket
+    caption: A basket with bread, fruit and a jar.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Lina say?
+    options:
+    - id: glad
+      text: Words that mean thank you.
+      correct: true
+      feedback: Yes. Thanks show that you are glad.
+    - id: 'no'
+      text: Words that mean no.
+      feedback: No would turn the gift away. Lina is glad about it.
+    - id: hi
+      text: Only her own name.
+      feedback: Her name does not show that she is glad.
+    unsure: What do you say when someone brings something?
+    hint: Lina wants to show she is glad.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      *Thanks* are words that show you are glad. In Arabic, thank you is {w:shukran}. You can say it for a gift. You can say it for help too.
+
+      A small help counts. Someone may hold a door. Someone may pass you a crayon. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: A kind word
+    entries:
+    - shukran
+  - type: gloss
+    term: thanks
+  - type: example
+    title: Watch how
+    setup: The neighbour puts the basket down.
+    moves:
+    - label: Lina sees
+      text: A kind gift.
+    - label: Lina says
+      text: '{w:shukran}'
+    - label: Why it fits
+      text: The word shows she is glad.
+  - type: text
+    text: A thank you does not have to be long. One word can be enough. Anyone can say it, young or old. A grown-up can thank a child as well. Smile when you say it. The other person can hear that you are glad. A quiet thank you still counts.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows three kind acts. Read each card. Each one is a good time for {w:shukran}.
+  - type: figure
+    asset: ar-g03-u5-thanks
+    caption: Three kind acts.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Is this a time to say thank you?
+    categories:
+    - id: thank
+      label: Say thank you
+    - id: not
+      label: No need yet
+    items:
+    - id: a
+      text: A friend lends you a pencil.
+      category: thank
+      feedback: The friend helped you.
+    - id: b
+      text: Someone helps with your bag.
+      category: thank
+      feedback: That is help you can thank them for.
+    - id: c
+      text: You walk into an empty room.
+      category: not
+      feedback: Nobody has given or helped yet.
+    hint: 'Ask: did someone give or help?'
+    unsure: Who did something kind in each line?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A pupil passes Sami his dropped glove. What can Sami say?
+    options:
+    - id: s
+      text: '{w:shukran}'
+      correct: true
+      feedback: Yes. It means thank you.
+    - id: n
+      text: '{w:la}'
+      feedback: That means no. The pupil helped Sami.
+    - id: r
+      text: '{w:salam-reply}'
+      feedback: That answers a greeting. Here someone helped.
+    unsure: What did the pupil do for Sami?
+    hint: Sami wants to show he is glad.
+    reason:
+      prompt: Why is it a good word here?
+      options:
+      - id: help
+        text: Someone helped Sami.
+        correct: true
+        feedback: Yes. A help is a good reason for thanks.
+      - id: first
+        text: Sami is meeting the pupil for the first time.
+        feedback: Meeting calls for a greeting. Here someone helped him.
+    retry:
+      prompt: A teacher gives Lina a new notebook. What can Lina say?
+      options:
+      - id: s
+        text: '{w:shukran}'
+        correct: true
+        feedback: Yes. Lina is glad for the gift.
+      - id: n
+        text: '{w:naam}'
+        feedback: That means yes. Which word shows thanks?
+      - id: g
+        text: '{w:salam}'
+        feedback: That is a greeting. Lina has received something.
+recall:
+- id: ar-g03.u5.l18.r1
+  q: What does shukran mean?
+  a: Thank you.
+- id: ar-g03.u5.l18.r2
+  q: Name one time to say it.
+  a: When someone gives you something or helps you.
+paper:
+  title: A thank you card
+  text: Fold a paper in half. Draw a basket, a pencil or a flower. Write shukran under it.

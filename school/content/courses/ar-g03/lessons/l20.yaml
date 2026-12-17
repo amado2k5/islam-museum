@@ -1,0 +1,171 @@
+id: ar-g03.u5.l20
+unit: ar-g03.u5
+number: 20
+slug: yes-or-no
+title: The full and the empty cup
+question: Can you answer yes or no?
+outcome:
+  id: ar-g03.u5.o4
+  can: choose naam or la to answer a question
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: answer
+  term: answer
+  plain: what you say after a question
+sources:
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two cups stand on a small table. One cup is full of water. The other cup is empty. Grandpa points at the empty cup. "Is this one full?" he asks.
+  - type: figure
+    asset: is-g03-two-cups
+    caption: One full cup and one empty cup.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the true answer about the empty cup?
+    options:
+    - id: 'no'
+      text: No, it is not full.
+      correct: true
+      feedback: Yes. The empty cup has no water.
+    - id: 'yes'
+      text: Yes, it is full.
+      feedback: Look at the empty cup. Is there water in it?
+    - id: maybe
+      text: Thank you.
+      feedback: That does not answer the question.
+    unsure: Look at what is inside the cup.
+    hint: Grandpa pointed at one cup only.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      An *answer* is what you say after a question. In Arabic, yes is {w:naam}. No is {w:la}. Each one is very short.
+
+      Look first, then answer. Your answer should be true. If you are not sure, you can ask again. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Short answers
+    entries:
+    - naam
+    - la
+  - type: gloss
+    term: answer
+  - type: example
+    title: Watch how
+    setup: Grandpa points at the full cup and asks, "Is there water?"
+    moves:
+    - label: Lina looks
+      text: The cup is full.
+    - label: Lina answers
+      text: '{w:naam}'
+    - label: Why
+      text: Yes is true for the full cup.
+  - type: text
+    text: A kind no is fine. You can say {w:la} and then {w:shukran}. That means no, thank you. A polite answer can be very small. Take a moment before you speak. A short true answer helps other people understand you. There is no rush. Try it with two cups.
+  - type: more
+    title: Where the words come from
+    text: The words were checked in an open dictionary. No Arabic teacher has checked them.
+    source: w:wiktionary-arabic
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows the two answer words. Read them, then look at each question.
+  - type: figure
+    asset: ar-g03-u5-yesno
+    caption: Yes and no.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which answer is true about the cups?
+    categories:
+    - id: y
+      label: naam, yes
+    - id: n
+      label: la, no
+    items:
+    - id: a
+      text: Is one cup full?
+      category: y
+      feedback: One cup has water.
+    - id: b
+      text: Is one cup empty?
+      category: y
+      feedback: One cup has nothing in it.
+    - id: c
+      text: Are both cups empty?
+      category: n
+      feedback: One of them has water.
+    - id: d
+      text: Is the table full of cats?
+      category: n
+      feedback: There are two cups, and no cats.
+    hint: Look at the picture of the cups.
+    unsure: Is the thing in the question true?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Sami holds a book. A friend asks, "Is that a pencil?" What does Sami say?
+    options:
+    - id: la
+      text: '{w:la}'
+      correct: true
+      feedback: Yes. It is a book, not a pencil.
+    - id: naam
+      text: '{w:naam}'
+      feedback: Sami holds a book. Is it a pencil?
+    - id: th
+      text: '{w:shukran}'
+      feedback: That is thank you. The friend asked a yes or no question.
+    unsure: What is in Sami's hand?
+    hint: Compare the thing with the question.
+    reason:
+      prompt: Why is that right?
+      options:
+      - id: book
+        text: A book is not a pencil.
+        correct: true
+        feedback: Yes. The true answer is no.
+      - id: both
+        text: He should agree with his friend.
+        feedback: An answer should be true, even between friends.
+    retry:
+      prompt: A friend asks, "Is that a book?" Sami holds a book. What does he say?
+      options:
+      - id: naam
+        text: '{w:naam}'
+        correct: true
+        feedback: Yes. It is true.
+      - id: la
+        text: '{w:la}'
+        feedback: Sami does hold a book. Is that a no?
+      - id: g
+        text: '{w:salam}'
+        feedback: That is a greeting, not an answer.
+recall:
+- id: ar-g03.u5.l20.r1
+  q: How do you say yes?
+  a: '{w:naam}'
+- id: ar-g03.u5.l20.r2
+  q: How do you say no?
+  a: '{w:la}'
+paper:
+  title: A yes and no game
+  text: Draw a cup of water. Write two questions about it. Answer one with naam and one with la.

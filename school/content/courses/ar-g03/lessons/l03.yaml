@@ -1,0 +1,169 @@
+id: ar-g03.u1.l3
+unit: ar-g03.u1
+number: 3
+slug: short-or-long
+title: Which sound is longer?
+question: Which word is longer?
+outcome:
+  id: ar-g03.u1.o3
+  can: sort words into short a and long a
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: long
+  term: long sound
+  plain: a sound you hold for longer
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Two pencils
+  minutes: 2
+  blocks:
+  - type: story
+    text: Omar is a made-up boy. He has one pencil and one eraser. His grown-up draws two lines on the paper. One line is short. One line is long. Then she says two sounds. Omar must pick a line for each sound. He listens with care. Then he says each sound back to her.
+  - type: figure
+    asset: ar-g03-pencil
+    caption: A pencil and eraser on paper.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which line fits the sound baa?
+    options:
+    - id: long
+      text: The long line.
+      correct: true
+      feedback: Yes. Baa is held longer, so it fits the long line.
+    - id: short
+      text: The short line.
+      feedback: The short line fits a quick sound like ba.
+    - id: none
+      text: No line can show a sound.
+      feedback: A line can show how long a sound lasts.
+    unsure: Say ba and baa slowly to yourself.
+    hint: Which sound takes more time?
+- id: read
+  title: Sort by length
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Some words here have a long a sound. In the writing, an alif follows a letter with fatha. Other words have only short sounds.
+
+
+      Do not count how many letters a word has. Look for the alif that stretches a fatha. A word can be small and still hold a long sound. A *long sound* is held for more time.'
+  - type: words
+    title: Listen and look
+    entries:
+    - bab
+    - kitab
+    - nahnu
+    - huwa
+  - type: gloss
+    term: long
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 describes short and long vowels.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Omar looks at {w:talib}, a boy pupil.
+    moves:
+    - label: Look for alif
+      text: An alif follows the first letter, t.
+    - label: Check the sign
+      text: The t has a fatha above it.
+    - label: Decide
+      text: 'So the first a is long: taa, then lib.'
+- id: picture
+  title: Two kinds of sound
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the two cards. One card is short and one is long. Ask a grown-up or teacher to say each word below.
+  - type: figure
+    asset: ar-g03-u1-short-long
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Does each one have a long a?
+    categories:
+    - id: l
+      label: Long a
+    - id: s
+      label: Only short sounds
+    items:
+    - id: s1
+      text: '{w:bab}'
+      category: l
+      feedback: An alif follows the b.
+    - id: s2
+      text: '{w:kitab}'
+      category: l
+      feedback: An alif follows the t.
+    - id: s3
+      text: '{w:ba-a}'
+      category: s
+      feedback: There is no alif here.
+    - id: s4
+      text: '{w:nahnu}'
+      category: s
+      feedback: This word has no alif.
+    hint: Look for an alif after a fatha.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina draws a long line under one word. Which word is it?
+    options:
+    - id: t
+      text: '{w:talib}'
+      correct: true
+      feedback: Yes. It has an alif after a fatha.
+    - id: h
+      text: '{w:huwa}'
+      feedback: Both of its sounds are short.
+    - id: n
+      text: '{w:nahnu}'
+      feedback: It has no alif, so there is no long a.
+    unsure: Find the tall straight letter.
+    hint: Which word has an alif inside it?
+    reason:
+      prompt: Why does it get the long line?
+      options:
+      - id: alif
+        text: An alif stretches a fatha in it.
+        correct: true
+        feedback: Yes. That is what makes the a long.
+      - id: more
+        text: It looks like the widest word.
+        feedback: A wide word can still have only short sounds.
+    retry:
+      prompt: Which one needs a long line? {w:ba-a} or {w:long-a}
+      options:
+      - id: l
+        text: '{w:long-a}'
+        correct: true
+        feedback: Yes. It has an alif, so the sound is long.
+      - id: s
+        text: '{w:ba-a}'
+        feedback: This one is quick. It has no alif.
+recall:
+- id: ar-g03.u1.l3.r1
+  q: What tells you an a sound is long?
+  a: An alif after a letter with fatha.
+- id: ar-g03.u1.l3.r2
+  q: Is the a in bab long or short?
+  a: Long.
+paper:
+  title: Two lines, two sounds
+  text: Write ba next to a short line. Write baa next to a long line. Say both to a grown-up or teacher.

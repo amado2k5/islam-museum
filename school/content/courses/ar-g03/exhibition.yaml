@@ -1,0 +1,96 @@
+id: ar-g03.exhibition
+title: An introduction card for a made-up child
+minutes: 25
+intro: |-
+  This is the last piece of the course. You make a two-line introduction card for a made-up child.
+
+  You draw the child and write a greeting and a name. Say it to a grown-up, or write it on paper. Nobody collects your work, and there is nothing to upload. Do not send recordings or personal details to strangers.
+steps:
+- title: Choose a child.
+  text: Invent a child with a name such as Sami or Lina. Do not use your own name.
+- title: Draw the child.
+  text: Make a simple drawing on the card. It does not need to be perfect.
+- title: Write two lines.
+  text: Line one is the greeting. Line two is ana and the made-up name.
+- title: Share it.
+  text: Say it to a grown-up who can help with the sounds. Or read it on paper.
+cards:
+  sources:
+  - id: src-greet
+    label: 'Line one: the greeting'
+    ref: w:wiktionary-arabic
+    prompt: Use {w:salam} to begin.
+  - id: src-ana
+    label: 'Line two: I'
+    ref: w:thatcher-arabic-grammar
+    prompt: Use {w:ana} and a made-up name.
+  - id: src-reply
+    label: A reply
+    ref: w:wiktionary-arabic
+    prompt: A listener can answer {w:salam-reply}.
+  - id: src-thanks
+    label: A kind end
+    ref: w:wiktionary-arabic
+    prompt: You may add {w:shukran}.
+  places:
+  - id: door
+    label: At a door
+    prompt: The made-up child greets at a door.
+    caution: Use a made-up place.
+  - id: class
+    label: In a classroom
+    prompt: The made-up child greets a new class.
+    caution: Do not use a real school name.
+  - id: garden
+    label: In a garden
+    prompt: The made-up child greets by a tree.
+    caution: Do not add a real address.
+  cases:
+  - id: boy
+    label: A made-up boy
+    prompt: Make a card for Sami, a made-up boy.
+  - id: girl
+    label: A made-up girl
+    prompt: Make a card for Lina, a made-up girl.
+  - id: thanks
+    label: A kind ending
+    prompt: Your made-up child ends with thank you.
+  - id: quiet
+    label: A quiet day
+    prompt: Your made-up child writes the lines instead of saying them.
+example:
+  theme: A card for a made-up child in a classroom.
+  source: 'Line one: {w:salam}.'
+  place: A drawing of the child beside a desk.
+  case: 'Line two: {w:ana} {w:sami}.'
+  link: The greeting opens the card, and the name line says who is speaking.
+models:
+- level: clear
+  label: '{w:salam}. {w:ana} {w:sami}.'
+  comment: Clear. A greeting, then ana and a made-up name.
+- level: strong
+  label: '{w:salam}. {w:ana} {w:lina}. {w:shukran}.'
+  comment: Strong. Both lines, a drawing and a kind thank you.
+rubric:
+- criterion: Greeting
+  look: Line one is missing.
+  clear: My first line is the greeting.
+  strong: I can also give the reply.
+- criterion: Name line
+  look: Line two does not start with ana.
+  clear: My second line has ana and a made-up name.
+  strong: I can say what it means.
+- criterion: Drawing
+  look: There is no drawing.
+  clear: I drew a made-up child.
+  strong: My drawing shows where the child is.
+- criterion: Honesty
+  look: I say the sounds are right with nobody listening.
+  clear: I know a grown-up or teacher must listen.
+  strong: I tried again after a helper listened.
+paper: Fold a sheet in half. Draw a made-up child on one side. Write your two lines on the other side.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

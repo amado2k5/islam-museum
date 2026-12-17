@@ -1,0 +1,158 @@
+id: ar-g03.u4.l13
+unit: ar-g03.u4
+number: 13
+slug: huwa-means-he
+title: Huwa means he
+question: How do you say he?
+outcome:
+  id: ar-g03.u4.o1
+  can: say huwa when talking about a made-up boy
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: About a school bag
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami is a made-up boy. His school bag sits by a chair. Lina tells a puppet about Sami. Sami is not in the room. She needs a word for he.
+  - type: figure
+    asset: is-g03-school-bag
+    caption: A school bag with a pencil.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who is Lina talking about?
+    options:
+    - id: sami
+      text: Sami, who is not there.
+      correct: true
+      feedback: Yes. She talks about him.
+    - id: self
+      text: Herself.
+      feedback: Then she would use the word for I.
+    - id: puppet
+      text: The puppet, to its face.
+      feedback: That would be you, not he.
+    unsure: Is Sami in the room?
+    hint: She tells the puppet about someone.
+- id: read
+  title: Meet huwa
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The word {w:huwa} means he. Use it to talk about a boy or man. You do not talk to him. You talk about him.
+
+
+      Compare {w:anta}. It means you, to a boy. Ask a grown-up or teacher to say both words.'
+  - type: words
+    title: He
+    entries:
+    - huwa
+    - anta
+    - sami
+  - type: text
+    text: Think of two puppets talking about a third one. The third one is far across the room. The puppets do not speak to him. They speak about him. So they use huwa. The word you choose depends on who you mean. It does not depend on who you are. A made-up puppet makes a good practice friend. Your helper can play it too.
+  - type: more
+    title: Where this comes from
+    text: The word is listed in Thatcher's Arabic grammar of 1911, page 31.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Lina tells the puppet about Sami.
+    moves:
+    - label: Who is it about
+      text: It is about Sami.
+    - label: Is he spoken to
+      text: No. He is only talked about.
+    - label: Choose
+      text: She says huwa.
+- id: picture
+  title: Follow the steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three steps. A speaker talks about a boy. The word is huwa.
+  - type: figure
+    asset: ar-g03-u4-huwa-point
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which word means he?
+    options:
+    - id: h
+      text: '{w:huwa}'
+      correct: true
+      feedback: Yes. Huwa means he.
+    - id: a
+      text: '{w:anta}'
+      feedback: Anta means you, to a boy.
+    - id: n
+      text: '{w:ana}'
+      feedback: Ana means I.
+    unsure: Which word talks about someone else?
+    hint: It is not the word for you.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Nora tells a friend about a made-up boy named Omar. Which word?
+    options:
+    - id: h
+      text: '{w:huwa}'
+      correct: true
+      feedback: Yes. She talks about him.
+    - id: a
+      text: '{w:anta}'
+      feedback: Anta would speak to Omar.
+    - id: s
+      text: '{w:hiya}'
+      feedback: Hiya means she.
+    unsure: Is Omar spoken to?
+    hint: The word is for he.
+    reason:
+      prompt: Why?
+      options:
+      - id: about
+        text: Omar is talked about.
+        correct: true
+        feedback: Yes. He is the word for that.
+      - id: near
+        text: Omar is standing close.
+        feedback: Being close does not choose the word.
+    retry:
+      prompt: A puppet talks about a made-up boy named Karim. Which word?
+      options:
+      - id: h
+        text: '{w:huwa}'
+        correct: true
+        feedback: Yes. It talks about a boy.
+      - id: n
+        text: '{w:nahnu}'
+        feedback: Nahnu means we.
+      - id: i
+        text: '{w:anti}'
+        feedback: Anti means you, to a girl.
+recall:
+- id: ar-g03.u4.l13.r1
+  q: What does huwa mean?
+  a: He.
+- id: ar-g03.u4.l13.r2
+  q: Is huwa for talking to or about a boy?
+  a: About him.
+paper:
+  title: A name card
+  text: Write Sami, a made-up name, on a card. Under it write huwa. Tell a grown-up one thing about him.

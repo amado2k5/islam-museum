@@ -1,0 +1,164 @@
+id: ar-g03.u1.l4
+unit: ar-g03.u1
+number: 4
+slug: long-alif-words
+title: Three words with long a
+question: Can you read a long alif word?
+outcome:
+  id: ar-g03.u1.o4
+  can: say a long alif word with a helper and match it to its meaning
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- w:thatcher-arabic-grammar
+- w:wiktionary-arabic
+steps:
+- id: open
+  title: An open door
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nora is a made-up girl. She sees shoes lined up by an open door. Her aunt points at the door and says one Arabic word. The word has a long a in the middle. Nora says it back slowly. Later she wants to learn two more words like it. Each one has a long a.
+  - type: figure
+    asset: is-g03-shoes-door
+    caption: Shoes beside an open door.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the Arabic word name?
+    options:
+    - id: door
+      text: The door.
+      correct: true
+      feedback: Yes. Her aunt pointed at the door.
+    - id: shoes
+      text: The shoes.
+      feedback: Nora sees shoes, but her aunt pointed somewhere else.
+    - id: sky
+      text: The sky.
+      feedback: Her aunt pointed at something close by.
+    unsure: Where did her aunt point?
+    hint: The story tells you what was pointed at.
+- id: read
+  title: Say it with a helper
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Here are three words with a long a. Ask a grown-up or teacher to say each one first. Then you say it after them.
+
+
+      The word {w:bab} means a door. The word {w:kitab} means a book. The word {w:talib} means a boy pupil. Hold each long a. Then look for the alif inside each word. It stands right after a letter with fatha. It helps you hold the sound.'
+  - type: words
+    title: Three long a words
+    entries:
+    - bab
+    - kitab
+    - talib
+  - type: more
+    title: Where the meanings come from
+    text: The word meanings were checked in the Arabic entries of Wiktionary. Anyone can edit it.
+    source: w:wiktionary-arabic
+  - type: more
+    title: The long a
+    text: Thatcher's Arabic grammar of 1911 explains long vowels.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Nora reads {w:kitab}.
+    moves:
+    - label: Start at the right
+      text: Say ki, the first letter with kasra.
+    - label: Stretch
+      text: Say taa. The alif makes it long.
+    - label: Finish
+      text: Add b at the end.
+- id: picture
+  title: Match the cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: The three cards show each word and its meaning. Read them with your helper. Then match a picture to its word.
+  - type: figure
+    asset: ar-g03-u1-word-cards
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which picture goes with {w:kitab}?
+    options:
+    - id: book
+      text: An open book
+      correct: true
+      feedback: Yes. Kitab means a book.
+      picture: is-g03-big-book
+    - id: door
+      text: An open door
+      feedback: That picture fits bab, a door.
+      picture: is-g03-shoes-door
+    - id: desk
+      text: A desk and chair
+      feedback: Kitab does not mean a desk.
+      picture: ar-g03-desk
+    unsure: Check the card that says kitab.
+    hint: One card gives the meaning of kitab.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A grown-up says {w:bab}. Which thing do you point to?
+    options:
+    - id: door
+      text: A door
+      correct: true
+      feedback: Yes. Bab means a door.
+    - id: book
+      text: A book
+      feedback: A book is kitab.
+    - id: chair
+      text: A chair
+      feedback: That is not the meaning of bab.
+    unsure: Remember the first word you met.
+    hint: It is something you open and walk through.
+    reason:
+      prompt: Why is the a in bab long?
+      options:
+      - id: alif
+        text: An alif follows the fatha.
+        correct: true
+        feedback: Yes. The alif stretches the a.
+      - id: loud
+        text: We say it loudly.
+        feedback: Loudness does not make a long vowel.
+    retry:
+      prompt: Which word means a boy pupil?
+      options:
+      - id: talib
+        text: '{w:talib}'
+        correct: true
+        feedback: Yes. Talib means a boy pupil.
+      - id: bab
+        text: '{w:bab}'
+        feedback: Bab means a door.
+      - id: kitab
+        text: '{w:kitab}'
+        feedback: Kitab means a book.
+recall:
+- id: ar-g03.u1.l4.r1
+  q: What does bab mean?
+  a: A door.
+- id: ar-g03.u1.l4.r2
+  q: Which word means a book?
+  a: Kitab.
+paper:
+  title: Draw and say
+  text: Draw a door and a book. Write bab under the door and kitab under the book. Say both to a grown-up.

@@ -1,0 +1,179 @@
+id: ar-g03.u1.l1
+unit: ar-g03.u1
+number: 1
+slug: three-short-signs
+title: Three small signs
+question: Do you remember the three short signs?
+outcome:
+  id: ar-g03.u1.o1
+  can: match each of the three short signs to its name and sound
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: fatha
+  term: fatha
+  plain: a small stroke above a letter for the sound a
+- id: kasra
+  term: kasra
+  plain: a small stroke below a letter for the sound i
+- id: damma
+  term: damma
+  plain: a small curl above a letter for the sound u
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Signs on the desk
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami is a made-up boy. He sits at a desk with a chair beside it. His grown-up writes one Arabic letter on paper. It is the letter for b. Then she adds a tiny sign above it. Now Sami can say a whole little sound.
+  - type: figure
+    asset: ar-g03-desk
+    caption: Sami works at a desk like this.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think the tiny sign does?
+    options:
+    - id: sound
+      text: It tells us which short sound to add.
+      correct: true
+      feedback: Yes. A small sign tells us which short sound follows the letter.
+    - id: pretty
+      text: It only makes the letter look pretty.
+      feedback: The sign has a job. It changes how you say the letter.
+    - id: new
+      text: It turns b into another letter.
+      feedback: The letter stays b. The sign adds a sound after it.
+    unsure: Think about what a sign could tell a reader.
+    hint: Listen for what changes when a sign is added.
+- id: read
+  title: Three signs, three sounds
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'You may have met these signs in Grade 2. Let us remember them. A letter shows one sound, like b. A small sign adds a short vowel sound.
+
+
+      The *fatha* sits above the letter and says a. The *kasra* sits below and says i. The *damma* looks like a tiny curl above and says u.'
+  - type: words
+    title: One letter, three sounds
+    entries:
+    - ba-a
+    - ba-i
+    - ba-u
+  - type: gloss
+    term: fatha
+  - type: gloss
+    term: kasra
+  - type: gloss
+    term: damma
+  - type: more
+    title: Where this comes from
+    text: An old Arabic grammar by Thatcher sets out these three short vowel signs.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Sami sees {w:ba-i} on his paper.
+    moves:
+    - label: Find the letter
+      text: It is the letter for b.
+    - label: Find the sign
+      text: The small sign sits below the letter.
+    - label: Say it
+      text: A sign below is kasra. So Sami says bi.
+- id: picture
+  title: Read the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three cards. Each card shows a sign, its place and its sound. Ask a grown-up or teacher to say each sound. Then say it after them.
+  - type: figure
+    asset: ar-g03-u1-three-signs
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which sign gives each sound?
+    categories:
+    - id: f
+      label: fatha
+    - id: k
+      label: kasra
+    - id: dm
+      label: damma
+    items:
+    - id: s1
+      text: '{w:ba-a}'
+      category: f
+      feedback: ba has a sign above. It is fatha.
+    - id: s2
+      text: '{w:ba-i}'
+      category: k
+      feedback: bi has a sign below. It is kasra.
+    - id: s3
+      text: '{w:ba-u}'
+      category: dm
+      feedback: bu has a small curl above. It is damma.
+    hint: Check where the sign sits and which sound you hear.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina sees a sign below a letter. Which sign is it?
+    options:
+    - id: k
+      text: kasra
+      correct: true
+      feedback: Yes. Only kasra sits below the letter.
+    - id: f
+      text: fatha
+      feedback: Fatha sits above the letter. Look at where this sign is.
+    - id: dm
+      text: damma
+      feedback: Damma sits above the letter too.
+    unsure: Think about where each sign sits.
+    hint: Only one of the three sits under the letter.
+    reason:
+      prompt: Why is it that sign?
+      options:
+      - id: below
+        text: Its place is below the letter.
+        correct: true
+        feedback: Yes. The place tells you which sign it is.
+      - id: big
+        text: It is the biggest sign.
+        feedback: Size is not the clue here. The place is.
+    retry:
+      prompt: A new letter has a small curl above it. Which sound follows?
+      options:
+      - id: u
+        text: The short u sound.
+        correct: true
+        feedback: Yes. The curl is damma, and it says u.
+      - id: i
+        text: The short i sound.
+        feedback: The i sound comes from kasra, below the letter.
+      - id: a
+        text: The short a sound.
+        feedback: The a sound comes from fatha, a straight stroke above.
+recall:
+- id: ar-g03.u1.l1.r1
+  q: Which sign sits below a letter?
+  a: Kasra. It gives the sound i.
+- id: ar-g03.u1.l1.r2
+  q: What sound does fatha give?
+  a: A short a.
+paper:
+  title: Draw the three places
+  text: Draw three small squares. Put a mark above, below, and curled above. Write a, i or u under each. Say one sound to a grown-up.
