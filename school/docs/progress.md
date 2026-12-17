@@ -231,6 +231,8 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
   `hd-g01`.
 
 Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): ChatGPT (334 pages) and Gemini (315 pages) reviewed it, 179 findings settled, log in `reviews/is-g01/review-log.json`. `hd-g01`, `ih-g01`, `qr-g01` and `ar-g01` are written, checked and reviewed by ChatGPT on their branches; Gemini is next.
+
+Grade 1, 17 December 2026: **`hd-g01` released** on the AI review route (D20); log in `reviews/hd-g01/review-log.json`.
 ## Grade 4, is-g04 drafted, 16 December 2026
 
 - All 32 lessons, 8 units, cards, exhibition, podcast script and guide written (Claude Sonnet 5.5, with four helper agents). Checker with the old limits: no errors; core-reading warnings only. Waiting for the young-grades engine to make pictures, then review.

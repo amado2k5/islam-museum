@@ -274,6 +274,9 @@ exist); and that no picture resembles another person's work. This is not legal a
 
 49 pictures made with ChatGPT's image tool (WebP, `assets/register.d/is-g01.yaml`, each with its exact prompt) on the terms recorded above; the other pictures are drawings written as code by an AI. No person, writing, logo or real building is shown, except one drawing of the Ka'bah made as code from the museum's records and labelled a drawing. No third-party picture or recording.
 
+## Hadith 1: Good words (`hd-g01`), 17 December 2026
+
+4 pictures made with ChatGPT's image tool and 4 drawings written as code by an AI, each recorded in `assets/register.d/hd-g01.yaml`, on the terms recorded above. No third-party picture or recording.
 ## Islamic Studies 4 (`is-g04`)
 
 - 27 pictures made with ChatGPT on 16 December 2026 (WebP, `assets/register.d/is-g04-pics.yaml`, each with its exact prompt and who looked at it) and 31 SVG drawings written as code. Terms of the tool as recorded under D43. The pictures show no person, writing or real named place.

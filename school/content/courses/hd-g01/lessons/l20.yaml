@@ -1,0 +1,148 @@
+id: hd-g01.u5.l4
+unit: hd-g01.u5
+number: 20
+slug: say-it-instead
+title: Say this instead
+question: What can I say instead?
+outcome:
+  id: hd-g01.u5.o4
+  can: swap an unkind word for a kind one
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g01/review-log.json" }
+terms:
+  - id: instead
+    term: instead
+    plain: in place of something else
+sources:
+  - h:bukhari-6018
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: "Sami wants to say: go away."
+      - type: figure
+        asset: is-g01-closed-door
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can he say instead?
+        options:
+          - id: i-need-a-little-time
+            text: I need a little time
+            correct: true
+            feedback: Yes. Kind and honest.
+            picture: hd-g01-quiet-bubble
+          - id: i-hate-that
+            text: I hate that
+            feedback: That may hurt.
+            picture: is-g01-rain-cloud
+          - id: not-you-again
+            text: Not you again
+            feedback: That may hurt.
+            picture: is-g01-broken-cup
+        unsure: How can he ask kindly?
+        hint: He wants some space.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We can swap words. Go away can change. I need a little time is kinder. Give it can change. Can I have a turn is kinder. But say stop if someone hurts you. Then tell a trusted grown-up you trust.
+      - type: gloss
+        term: instead
+      - type: source
+        ref: h:bukhari-6018
+        teach: A report says Prophet Muhammad taught this. Say what is good or keep quiet.
+      - type: example
+        title: Hear how Sami swaps
+        setup: A friend takes his ball.
+        moves:
+          - label: Stop
+            text: Sami pauses and breathes.
+          - label: Swap
+            text: "He says: can I have it?"
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: How can Sami ask kindly?
+        options:
+          - id: can-i-have-a-turn
+            text: Can I have a turn?
+            correct: true
+            feedback: Yes. A polite ask.
+            picture: is-g01-ball
+          - id: give-it-now
+            text: Give it now!
+            feedback: Asking is kinder.
+            picture: is-g01-drum
+          - id: i-will-grab-it
+            text: I will grab it
+            feedback: Asking is kinder.
+            picture: is-g01-broken-cup
+        unsure: What did Sami say?
+        hint: Which one asks?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: The game is dull. What helps?
+        options:
+          - id: can-we-try-another
+            text: Can we try another?
+            correct: true
+            feedback: Yes. A kind idea.
+            picture: is-g01-book
+          - id: so-boring
+            text: So boring
+            feedback: That may hurt.
+            picture: is-g01-rain-cloud
+          - id: stop-it
+            text: Stop it
+            feedback: A new idea is kinder.
+            picture: is-g01-closed-door
+        unsure: How can you ask nicely?
+        hint: Offer a new idea.
+        retry:
+          prompt: Lina wants quiet. What can she say?
+          options:
+            - id: please-speak-softly
+              text: Please speak softly
+              correct: true
+              feedback: Yes. Kind and clear.
+              picture: hd-g01-quiet-bubble
+            - id: shut-up
+              text: Shut up
+              feedback: That may hurt.
+              picture: is-g01-closed-door
+            - id: go-far-off
+              text: Go far off
+              feedback: A soft ask is kinder.
+              picture: is-g01-bus
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Practise one kind swap.
+        criteria:
+          - I made a kind swap.
+          - I spoke softly.
+recall:
+  - id: hd-g01.u5.l4.r1
+    q: What if unkind words come?
+    a: Swap them or stay quiet.
+  - id: hd-g01.u5.l4.r2
+    q: Name a kind swap.
+    a: Can I have a turn?
+paper:
+  title: On paper
+  text: Draw two bubbles and a heart. Or tell it.
+band: 1-2
+adult_note: Practise swaps playfully. Firm words like stop are right when unsafe.
