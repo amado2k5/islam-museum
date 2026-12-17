@@ -1,0 +1,158 @@
+id: is-g03.u6.l23
+unit: is-g03.u6
+number: 23
+slug: can-a-kind-word-be-a-gift
+title: A torn drawing
+question: Can a kind word be a gift?
+outcome:
+  id: is-g03.u6.o3
+  can: choose a kind word for a sad friend and say why it is a gift
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: kindword
+  term: kind word
+  plain: something gentle and helpful you say
+- id: gift
+  term: gift
+  plain: something given freely to another
+sources:
+- h:bukhari-2989-g03
+- q:2:263
+steps:
+- id: open
+  title: A sad face
+  minutes: 2
+  blocks:
+  - type: story
+    text: Omar sits by his school bag, pencil and closed notebook. He looks sad. His drawing inside it got torn. The book is closed, so we cannot see it. Hana has no new paper to give him. She walks over and sits down. "What could I say?" she thinks.
+  - type: figure
+    asset: is-g03-school-bag
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could help Omar most?
+    options:
+    - id: word
+      text: A gentle word from Hana.
+      correct: true
+      feedback: Yes. A kind word can help, and it costs nothing.
+    - id: laugh
+      text: A laugh at the torn paper.
+      feedback: A laugh could make Omar feel worse. Think of something gentle.
+    - id: away
+      text: Walking past without looking.
+      feedback: Hana has sat down. Think about what she could say.
+    unsure: What could Hana give with no paper or money?
+    hint: Think about her voice.
+- id: read
+  title: Read about kind words
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *kind word* is something gentle and helpful you say. A *gift* is something given freely.
+
+
+      You do not need coins to give a kind word. You can give it to a friend, a helper or a new child.
+
+
+      It can say thank you, or you are welcome. It can ask someone to join in. Words can also hurt. So it helps
+      to think before speaking.'
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: What the report tells us
+    teach: The report names helping someone with a riding animal or luggage. A good word is charity too.
+    applies: A good word can be a gift. Today, ask a grown-up to help with a heavy bag.
+  - type: source
+    ref: q:2:263
+    teach_heading: What the verse tells us
+    teach: A kind word with forgiveness is better than a gift that hurts. Absolute means Allah needs nothing. Clement means gentle.
+  - type: gloss
+    term: kindword
+  - type: gloss
+    term: gift
+  - type: example
+    title: Watch how
+    setup: Adam drops his cup of paint.
+    moves:
+    - label: A kind word
+      text: His friend says, "I can help you clean it."
+    - label: What it gives
+      text: Adam has help and does not feel alone.
+- id: picture
+  title: Words that help
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Each one is a kind thing to say.
+  - type: figure
+    asset: is-g03-u6-kind-words
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Omar wants to mend his drawing. Which card offers to help him do it?
+    options:
+    - id: help
+      text: I can help you
+      correct: true
+      feedback: Yes. This card offers help to Omar.
+    - id: sit
+      text: Come and sit with me
+      feedback: This invites him to sit. Which card offers to do the job with him?
+    - id: tried
+      text: You tried hard
+      feedback: This praises his effort. Which card offers to do the job with him?
+    unsure: Which card is about doing something for him?
+    hint: His drawing needs mending.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Lina loses a race. Which words are a gift to her?
+    options:
+    - id: tried
+      text: You ran hard. Shall we walk together?
+      correct: true
+      feedback: Yes. These words are gentle and helpful.
+    - id: slow
+      text: You were slow today.
+      feedback: These words could hurt. Find gentle words.
+    - id: brag
+      text: I ran faster than you.
+      feedback: This speaks about the winner. Find words for Lina.
+    reason:
+      prompt: Why can a kind word be a gift?
+      options:
+      - id: charity
+        text: A good word is charity.
+        correct: true
+        feedback: Yes. The report says a good word counts.
+      - id: price
+        text: It costs a lot of money.
+        feedback: A kind word costs no money.
+    unsure: Which words would make Lina feel cared for?
+    hint: Look for gentle words.
+    retry:
+      prompt: A new child stands alone. Which words fit?
+      options:
+      - id: join
+        text: Would you like to play with us?
+        correct: true
+        feedback: Yes. These words invite the child in.
+      - id: full
+        text: We have no room for you.
+        feedback: These words shut the child out. Find a welcome.
+recall:
+- id: is-g03.u6.l23.r1
+  q: What did Prophet Muhammad say about a good word?
+  a: A good word is charity.
+- id: is-g03.u6.l23.r2
+  q: Does a kind word need money?
+  a: No.
+paper:
+  title: Three kind words
+  text: Write three kind things you could say. Circle one for a sad friend in a story.

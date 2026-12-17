@@ -1,0 +1,162 @@
+id: is-g03.u7.l28
+unit: is-g03.u7
+number: 28
+slug: who-can-you-help-today
+title: A broom and a safe plan
+question: Who can you help today?
+outcome:
+  id: is-g03.u7.o4
+  can: choose a safe way to help with a grown-up
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: safe-help
+  term: safe help
+  plain: help that keeps everyone out of harm
+sources:
+- h:bukhari-2989-g03
+- h:bukhari-1445-g03
+steps:
+- id: open
+  title: Leaves on the path
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      A broom and a dustpan stand on the floor. Outside, leaves cover the path by the door. Rayan calls to a grown-up first. "May I sweep the path?"
+  - type: figure
+    asset: is-g03-broom
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might Rayan ask first?
+    options:
+    - id: safe
+      text: A grown-up can check that it is safe.
+      correct: true
+      feedback: Yes. Asking helps keep him safe.
+    - id: stop
+      text: He hopes he will not have to help.
+      feedback: He is asking to sweep. He wants to help.
+    - id: loud
+      text: He wants to make noise.
+      feedback: Asking is calm. Think about why grown-ups can help.
+    unsure: Who knows if the path is safe to sweep?
+    hint: Think about what a grown-up can see.
+- id: read
+  title: Read about helping
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Helping is a way to give. You do not need money. You can give time, a hand or a kind word.
+
+      *Safe help* keeps everyone out of harm. Ask a grown-up first for jobs outside or with tools. Ask first for food, lifting or strangers too.
+
+      In class, small kind acts follow the class rules.
+
+      First, look and notice. Then think about what you can do.
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: What the report tells us
+    teach: |-
+      Prophet Muhammad taught that small good acts are charity. Helping a person with their load counts. A good word counts too.
+  - type: source
+    ref: h:bukhari-1445-g03
+    teach_heading: Another report
+    teach: |-
+      Prophet Muhammad said every Muslim has charity to give. A person who can work may earn and share. If not, they can help someone in need. If not, they can do good and avoid harm.
+
+        This does not ask children to work for money.
+  - type: gloss
+    term: safe-help
+  - type: safety
+    title: Help safely
+    text: Do not lift heavy things or touch sharp things. Stay away from roads. Do not go off with strangers. If something feels unsafe, stop. Tell a trusted grown-up, even if another adult asked.
+  - type: example
+    title: Watch how
+    setup: A neighbour has two light bags and a door to open.
+    moves:
+    - label: Notice
+      text: Salma sees the door is hard to open.
+    - label: Help safely
+      text: She asks her grown-up, then holds the door.
+- id: picture
+  title: A safe way to help
+  minutes: 2
+  blocks:
+  - type: text
+    text: |-
+      The strip shows a safe way to help. Read the three steps from left to right.
+  - type: figure
+    asset: is-g03-u7-safe-help
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Tariq notices leaves on the path outside. What comes next on the strip?
+    options:
+    - id: ask
+      text: Ask a grown-up.
+      correct: true
+      feedback: Yes. After noticing, he asks a grown-up.
+    - id: help
+      text: Help in a safe way.
+      feedback: Helping comes later. There is one step before it.
+    - id: notice
+      text: Notice a need.
+      feedback: He has noticed already. Look at what follows.
+    unsure: Which step has he done? Find the next one.
+    hint: Who should know before he starts?
+- id: try
+  title: Try a new one
+  minutes: 3
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A visitor drops some papers near Huda. What is a safe way to help?
+    options:
+    - id: together
+      text: Tell a grown-up and help pick up the papers together.
+      correct: true
+      feedback: Yes. She helps, and a grown-up is with her.
+    - id: road
+      text: Run into the road after a blown paper.
+      feedback: The road is not safe. A grown-up should help with that.
+    - id: walk
+      text: Walk past because papers are not money.
+      feedback: Help does not need money. Picking up is a kind gift.
+    unsure: Which choice helps and keeps Huda safe?
+    hint: Look for a grown-up and no danger.
+    reason:
+      prompt: Why is picking up papers a gift?
+      options:
+      - id: good
+        text: A good act can be charity, even without money.
+        correct: true
+        feedback: Yes. That is what the reports teach.
+      - id: pay
+        text: The visitor must pay for it.
+        feedback: A gift asks for nothing back.
+    retry:
+      prompt: Jamal sees a heavy box that someone is trying to move. What helps safely?
+      options:
+      - id: get
+        text: Fetch a grown-up to help.
+        correct: true
+        feedback: Yes. That helps without lifting something too heavy.
+      - id: alone
+        text: Lift it alone to surprise everyone.
+        feedback: A heavy box can hurt. A grown-up should handle it.
+recall:
+- id: is-g03.u7.l28.r1
+  q: Can someone give without money?
+  a: Yes, by helping, working or saying a good word.
+- id: is-g03.u7.l28.r2
+  q: What should you do before sweeping a path?
+  a: Ask a grown-up first for jobs like sweeping or lifting.
+paper:
+  title: My helping plan
+  text: |-
+    Draw three boxes. In them write notice, ask and help. Add one safe way to help at school.

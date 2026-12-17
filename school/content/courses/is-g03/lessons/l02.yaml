@@ -1,0 +1,131 @@
+id: is-g03.u1.l2
+unit: is-g03.u1
+number: 2
+slug: six-beliefs-in-the-report
+title: Six word cards
+question: Which six beliefs does the report name?
+outcome:
+  id: is-g03.u1.o2
+  can: name the six beliefs in the report and match each one to its word
+minutes: 9
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+  - { id: report, term: report, plain: "words passed on about what was said or done" }
+  - { id: angels, term: angels, plain: "beings Allah made, which we usually do not see" }
+  - { id: decree, term: decree, plain: "what Allah knows and wills, good and bad" }
+sources: ["h:muslim-8-g03"]
+
+steps:
+  - id: open
+    title: Cards to make
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar puts his school bag down. He takes out a notebook and a pencil. His aunt sits beside him. "Muslims believe six things," she says. "Let us make a word card for each one." Omar wants to know where the six come from. His aunt says, "They come from a report."
+      - type: figure
+        asset: is-g03-school-bag
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What will Omar and his aunt make?
+        options:
+          - { id: cards, text: A word card for each belief., correct: true, feedback: "Yes. His aunt wants one card for each of the six things." }
+          - { id: pencil, text: A new pencil for his bag., feedback: "Omar has a pencil already. His aunt talks about word cards." }
+          - { id: lunch, text: Food for his lunch., feedback: "The story is about beliefs. Listen again to what his aunt says." }
+        unsure: "Think about what his aunt asks him to make."
+        hint: "It is something with a word on it."
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *report* is words passed on about what was said or done. People can read it today. This one tells of a visitor. He asked Prophet Muhammad what belief is.
+      - type: source
+        ref: "h:muslim-8-g03"
+        teach_heading: The six things
+        teach: |
+          The answer names six things. They are Allah, His angels, His books and His messengers.
+          Then come the Last Day and Allah's decree, called qadar.
+          The decree is about good and bad.
+      - type: gloss
+        term: report
+      - type: text
+        text: |
+          Here are the six, one at a time. You can read them with a grown-up.
+          Allah is the only God.
+          *Angels* are beings Allah made, which we usually do not see.
+          Books means the books Allah sent.
+          Messengers are people Allah chose to bring His message.
+          On the Last Day, Allah gives new life and judges fairly.
+          The *decree* means Allah knows and wills all that happens.
+          People still make choices and try to do good.
+      - type: gloss
+        term: angels
+      - type: gloss
+        term: decree
+      - type: example
+        title: Make a card
+        setup: "Omar picks up a blank card."
+        moves:
+          - { label: Find the word, text: "He looks at the report and finds the word books." }
+          - { label: Write the card, text: "He writes Books on it. The card now matches that belief." }
+
+  - id: picture
+    title: Is it one of the six?
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g03-six-beliefs
+      - type: sort
+        id: guided
+        evidence: guided
+        prompt: Sort each card. Is it one of the six beliefs?
+        categories:
+          - { id: yes, label: "One of the six" }
+          - { id: no, label: "Not one of the six" }
+        items:
+          - { id: books, text: "Books", category: yes, feedback: "Books is in the report. It means the books of Allah." }
+          - { id: messengers, text: "Messengers", category: yes, feedback: "Messengers is in the report and in the picture." }
+          - { id: shoes, text: "Shoes", category: no, feedback: "Shoes are useful, but the report does not name them." }
+          - { id: rain, text: "Rain", category: no, feedback: "Rain is something we can see. It is not on the list." }
+          - { id: day, text: "Last Day", category: yes, feedback: "Last Day is named in the report." }
+        hint: "Look at the words around the middle circle."
+
+  - id: try
+    title: Find the missing card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Omar has Allah, angels, books, messengers and Last Day. Which is missing?
+        options:
+          - { id: decree, text: Decree, correct: true, feedback: "Yes. Allah's decree, or qadar, is the sixth thing." }
+          - { id: bag, text: School bag, feedback: "The bag belongs to Omar. It is not one of the beliefs." }
+          - { id: books, text: Books, feedback: "Omar already has a card for books. Count what he has." }
+        reason:
+          prompt: Why is it one of the six?
+          options:
+            - { id: named, text: The report names it with the other five., correct: true, feedback: "Yes. The report lists it with the others." }
+            - { id: card, text: Omar likes that card best., feedback: "A favourite card does not make a belief. Look at the report." }
+        unsure: "Count the cards Omar has. Then check the picture."
+        hint: "Five are named already. Which circle is left?"
+        retry:
+          prompt: Sara has Allah, books, messengers, Last Day and decree. Which is missing?
+          options:
+            - { id: angels, text: Angels, correct: true, feedback: "Yes. Angels completes the six." }
+            - { id: decree, text: Decree, feedback: "Sara already has that card. Look for one she lacks." }
+            - { id: pen, text: Pen, feedback: "A pen is for writing. It is not one of the beliefs." }
+
+recall:
+  - { id: is-g03.u1.l2.r1, q: "How many beliefs does the report name?", a: "Six." }
+  - { id: is-g03.u1.l2.r2, q: "Name three of the six beliefs.", a: "Any three: Allah, angels, books, messengers, Last Day, decree." }
+
+paper:
+  title: Make six cards
+  text: |
+    Make six small cards, or draw six boxes. Write one belief on each. Say the six aloud. Choose one and tell why it is on your list.

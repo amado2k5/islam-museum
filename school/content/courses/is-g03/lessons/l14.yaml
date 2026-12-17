@@ -1,0 +1,166 @@
+id: is-g03.u4.l14
+unit: is-g03.u4
+number: 14
+slug: prayer-and-remembering
+title: One verse, two words
+question: Which verse joins prayer and remembering?
+outcome:
+  id: is-g03.u4.o2
+  can: read 20:14 and say what it asks
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: worship
+  term: worship
+  plain: acts and words offered to Allah alone, like salah
+sources:
+- q:20:14
+steps:
+- id: open
+  title: A mat on the floor
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Karim sees a folded prayer mat on the floor. A grown-up he trusts opens a book. "There is a verse about prayer," she says. "It tells us one reason to pray." Karim sits down to listen.
+  - type: figure
+    asset: is-g03-prayer-mat
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the verse give?
+    options:
+    - id: reason
+      text: A reason to pray.
+      correct: true
+      feedback: Yes. She says it tells one reason.
+    - id: price
+      text: The price of a mat.
+      feedback: She speaks about prayer, not shopping.
+    - id: game
+      text: The rules of a game.
+      feedback: She speaks about a verse on prayer.
+    unsure: What did she say the verse tells us?
+    hint: Read her words again.
+- id: read
+  title: Read Qur'an 20:14
+  minutes: 3
+  blocks:
+  - type: text
+    text: |
+      In 20:14, 20 is the chapter and 14 is the verse. The English is old. "Save" means except. "Serve" means to *worship*.
+
+      Muslims believe Allah spoke these words to Prophet Musa. Muslims learn from them too.
+  - type: source
+    ref: q:20:14
+    teach_heading: What the verse says
+    teach: |
+      Allah says there is no god but Allah. The verse says to serve Allah. It says to pray to remember Allah.
+    applies: |
+      So the verse joins two things: praying and remembering.
+  - type: gloss
+    term: worship
+  - type: text
+    text: |
+      Read it slowly. "Remembrance" means remembering. Say what to do. Then say why.
+
+      Worship also includes thanking Allah and asking Allah.
+  - type: example
+    title: Watch how
+    setup: Tara wants to find why, in one verse.
+    moves:
+    - label: Find the act
+      text: It says to pray.
+    - label: Find the why
+      text: It says for remembering Allah.
+    - label: Say it
+      text: '"We pray to remember Allah."'
+- id: picture
+  title: Four things in the verse
+  minutes: 2
+  blocks:
+  - type: text
+    text: |
+      The picture shows four things from the verse. They are all joined to 20:14.
+  - type: figure
+    asset: is-g03-u4-verse
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which two things does the verse join as act and why?
+    options:
+    - id: pray
+      text: Pray, to remember Allah.
+      correct: true
+      feedback: Yes. The verse says to pray for remembering Allah.
+    - id: serve
+      text: Eat, to feel strong.
+      feedback: Eating is not in this verse. Look at the circles.
+    - id: book
+      text: Read, to learn letters.
+      feedback: Reading letters is not in this verse. Look at the circles.
+    reason:
+      prompt: What does remembrance mean?
+      options:
+      - id: mind
+        text: Remembering, keeping in mind.
+        correct: true
+        feedback: Yes. It is about keeping Allah in mind.
+      - id: quiet
+        text: Sleeping.
+        feedback: Remembering means keeping in mind, not sleeping.
+    unsure: Look for the circle that says Pray.
+    hint: Think about what to do, and why.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Ravi asks, "What does 20:14 ask?" Which answer is true?
+    options:
+    - id: pray
+      text: Serve Allah, and pray to remember Allah.
+      correct: true
+      feedback: Yes. That is what the verse says.
+    - id: fast
+      text: Say the words as fast as you can.
+      feedback: The verse speaks of remembering, not speed.
+    - id: forget
+      text: Pray and then forget about Allah.
+      feedback: The verse says prayer is for remembering.
+    reason:
+      prompt: Which word shows the why?
+      options:
+      - id: rem
+        text: Remembrance.
+        correct: true
+        feedback: Yes. It tells us why to pray.
+      - id: lo
+        text: Lo, which means look.
+        feedback: That word calls you to listen. It does not give the why.
+    unsure: Think of the word remembrance. What does it ask?
+    hint: Think about the reason for the prayer.
+    retry:
+      prompt: Sana says prayer is only words said fast. What can you tell her?
+      options:
+      - id: mind
+        text: The verse joins prayer with remembering Allah.
+        correct: true
+        feedback: Yes. Remembering takes care and meaning.
+      - id: 'yes'
+        text: Yes, speed is what counts.
+        feedback: The verse says nothing about speed. It speaks of remembering.
+recall:
+- id: is-g03.u4.l14.r1
+  q: What does 20:14 join with prayer?
+  a: Remembering Allah.
+- id: is-g03.u4.l14.r2
+  q: Why does the verse say to pray?
+  a: To remember Allah.
+paper:
+  title: Copy the why
+  text: |
+    Write two sentences. Say what the verse asks. Say why, using the word remember.

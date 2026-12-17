@@ -1,0 +1,168 @@
+id: is-g03.u5.l17
+unit: is-g03.u5
+number: 17
+slug: why-say-thank-you
+title: A bowl of dates
+question: Why do people say thank you?
+outcome:
+  id: is-g03.u5.o1
+  can: choose a thank-you and give one reason for it
+minutes: 9
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g03/review-log.json" }
+terms:
+- id: thanks
+  term: thanks
+  plain: showing you are glad for a good thing
+- id: notice
+  term: notice
+  plain: to see something and pay attention to it
+sources:
+- q:2:152
+steps:
+- id: open
+  title: Dates on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Adam comes into the kitchen after playing. A bowl of dates sits on a cloth. His neighbour, Mrs Huda, has
+      washed them for him. Adam takes one. It is soft and sweet. He stops. "Somebody did this," he says.
+  - type: figure
+    asset: is-g03-dates-bowl
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might Adam do next?
+    options:
+    - id: thank
+      text: Say thank you to Mrs Huda.
+      correct: true
+      feedback: Yes, that is likely. Adam noticed that someone did something for him.
+    - id: hide
+      text: Hide the bowl under the table.
+      feedback: Adam said that somebody did this. He is thinking about that person.
+    - id: wait
+      text: Ask Mrs Huda to wash them again.
+      feedback: The dates are ready. Adam is thinking about what she already did.
+    unsure: Adam says somebody did this. What might he want to tell that person?
+    hint: Think of words people say after a kind act.
+- id: read
+  title: Read about thanks
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'When someone does a good thing, you can *notice* it. To notice is to pay attention. To give
+      *thanks* is to show you are glad for it.
+
+
+      Some good things are small, like a clean cup. Thanks can be words, like "thank you". Thanks can be an act,
+      like helping to clear the table.
+
+
+      Muslims also thank Allah with words and good acts. They believe good things come from Him. A date, a friend and a new day are things
+      to notice. Thanking does not need money or a big gift.'
+  - type: source
+    ref: q:2:152
+    teach_heading: What the verse tells us
+    teach: In this verse, Allah says to give thanks to Him.
+    applies: A person can notice a good thing and then thank Allah for it.
+  - type: gloss
+    term: thanks
+  - type: gloss
+    term: notice
+  - type: example
+    title: Watch how
+    setup: Mariam finds her pencil sharpened. Her brother did it.
+    moves:
+    - label: She notices
+      text: The point is sharp and ready.
+    - label: She gives thanks
+      text: She says, "Thank you for doing that."
+    - label: Why
+      text: He did something good for her.
+- id: picture
+  title: From help to thanks
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three cards. Read them from left to right.
+  - type: figure
+    asset: is-g03-u5-thank-steps
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which card comes just before saying thank you?
+    options:
+    - id: notice
+      text: You notice it
+      correct: true
+      feedback: Yes. You notice the good thing, and then you thank.
+    - id: helps
+      text: Someone helps
+      feedback: That card comes first. Look for the card in the middle.
+    - id: say
+      text: You say thank you
+      feedback: That is the last card. Which card is just before it?
+    reason:
+      prompt: Why does noticing come before thanking?
+      options:
+      - id: know
+        text: You thank for a good thing you have seen.
+        correct: true
+        feedback: Yes. Noticing shows you what to be thankful for.
+      - id: loud
+        text: Noticing makes your voice louder.
+        feedback: Noticing is about paying attention, not about your voice.
+    unsure: Find the card that says thank you. Look one step back.
+    hint: It is the middle card.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A classmate holds the door for Sami. What is a fitting thank-you?
+    options:
+    - id: say
+      text: Sami smiles and says, "Thank you."
+      correct: true
+      feedback: Yes. He noticed the help and showed it.
+    - id: rush
+      text: Sami rushes through and looks only ahead.
+      feedback: The door was held for him. He can show that he noticed.
+    - id: later
+      text: Sami thinks the door opened by itself.
+      feedback: A classmate held it. Think about who helped him.
+    reason:
+      prompt: Why does Sami say thank you?
+      options:
+      - id: noticed
+        text: He noticed that someone helped him.
+        correct: true
+        feedback: Yes. Thanks starts with noticing.
+      - id: prize
+        text: He wants to win a prize.
+        feedback: No prize is in this story. Sami is answering a kind act.
+    unsure: Who did something for Sami? How could he show he saw it?
+    hint: Look for an answer that shows he noticed.
+    retry:
+      prompt: Aisha gets help tying her shoe. What shows thanks?
+      options:
+      - id: thanks
+        text: She says, "Thank you for helping me."
+        correct: true
+        feedback: Yes. Her words show she noticed the help.
+      - id: walk
+        text: She walks off without looking at the helper.
+        feedback: Someone helped her. Think about how she could show it.
+recall:
+- id: is-g03.u5.l17.r1
+  q: What does it mean to notice something?
+  a: To see it and pay attention to it.
+- id: is-g03.u5.l17.r2
+  q: Why might a person say thank you?
+  a: To show they are glad for something good that was done or given.
+paper:
+  title: Draw a thank-you
+  text: Draw one good thing a person could notice. Under it, write a thank-you. Add one reason.

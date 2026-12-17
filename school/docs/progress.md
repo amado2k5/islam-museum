@@ -251,3 +251,5 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 - `is-g04` **released in the repository** on its AI review; `reviews/is-g04/`, `docs/evidence/2026-12-16/checks-is-g04.md`. Next: `hd-g04` (drafted), `ih-g04` (drafted), `qr-g04`, `ar-g04`.
 
 - Note for `is-g04`: the two whole-site browser crawls did not finish on this machine under load; see `evidence/2026-12-16/checks-is-g04.md`.
+
+**Grade 3, Islamic Studies (`is-g03`), released in the repository on 16 December 2026.** 8 units, 32 lessons, 19 pictures made with ChatGPT and 30 SVG diagrams. ChatGPT and Gemini reviewed the whole course; findings and decisions are in `reviews/is-g03/review-log.json`. No teacher or scholar has reviewed it and no child has tried it. Not deployed.
