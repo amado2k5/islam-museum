@@ -1,0 +1,142 @@
+id: hd-g05.u8.l29
+unit: hd-g05.u8
+number: 29
+slug: find-the-report
+title: The one book on the shelf
+question: How do you find the report you need?
+outcome:
+  id: hd-g05.u8.o29
+  can: use a reference card to find a report by collection and number
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reference, term: reference, plain: "the details that lead a reader to one report" }
+  - { id: collection, term: collection, plain: "a book where many reports are gathered and written down" }
+  - { id: narrator, term: narrator, plain: "the person who tells the report on to others" }
+sources: ["h:bukhari-6013"]
+
+steps:
+  - id: open
+    title: So many books
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zaid needs one report for a poster about mercy. A long shelf of books stands in front of him. He cannot read every page. He needs a small card that says where to look.
+      - type: text
+        text: |
+          A grown-up he trusts shows him how such a card works. It saves time and helps others check.
+      - type: figure
+        asset: hd-g05-pic-bookshelf
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help Zaid most to find the report?
+        options:
+          - { id: two, text: "The name of the book and the number of the report.", correct: true, feedback: "Yes. The name says which book, and the number says where in it." }
+          - { id: colour, text: "The colour of the book's cover.", feedback: "Covers can differ from one printing to another." }
+          - { id: num, text: "Only a number.", feedback: "Many books have numbers. A number alone does not say which book." }
+        unsure: How do you find one house in a big town?
+        hint: Think about how many books might share the same number.
+
+  - id: read
+    title: Read the card
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A *reference* leads you to one report. It gives the *collection* and the number. A card can also name the *narrator*, and say what the report is about.
+
+          Al-Bukhari gathered reports in a collection called Sahih al-Bukhari. He is the collector.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          The number points to one report inside that collection. Another collection has its own numbers. So the name of the book comes first.
+
+          A card also helps the next reader. They can follow your steps and read the report for themselves.
+      - type: figure
+        asset: hd-g05-u8-reference-card
+      - type: source
+        ref: "h:bukhari-6013"
+        teach: |
+          This is the report on the card. Jarir ibn Abdullah narrated it. Its number in Sahih al-Bukhari is 6013. It says that someone who shows no mercy will not be shown mercy.
+      - type: example
+        title: A worked example
+        setup: "Zaid uses the card to find report 6013."
+        moves:
+          - { label: Pick the book, text: "The card names Sahih al-Bukhari." }
+          - { label: Find the number, text: "He turns to number 6013. Numbers go up as the pages turn." }
+          - { label: Confirm, text: "The narrator is Jarir ibn Abdullah, and the report is about mercy." }
+
+  - id: try
+    title: Follow the steps
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Zaid now has the card in his hand. He is ready to go to the shelf. Think about what he does first, and what comes after.
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the steps for finding a report in order.
+        items:
+          - { id: book, text: "Read the collection name on the card." }
+          - { id: open, text: "Take that book from the shelf." }
+          - { id: number, text: "Look for the report number." }
+          - { id: confirm, text: "Check the narrator and what it is about." }
+        orders:
+          - [book, open, number, confirm]
+        why: "You must know which book before you take it, and be in the book before you look for a number. Last, you make sure it is the right report."
+        hint: Which step cannot happen until you hold the right book?
+      - type: choice
+        id: check-it
+        evidence: guided
+        prompt: "Zaid finds number 6013, but the narrator is not Jarir. What should he do?"
+        options:
+          - { id: again, text: "Check that he has the right collection and number.", correct: true, feedback: "Yes. A mismatch is a sign to check the card again." }
+          - { id: use, text: "Use it anyway, because the number matches.", feedback: "Matching numbers can sit in different books." }
+          - { id: guess, text: "Cross out the narrator on his card.", feedback: "Changing the card to fit would hide the mistake." }
+        unsure: What might be different about the book in his hand?
+        hint: Ask what else on the card he can compare.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: museum
+        evidence: independent
+        prompt: "A friend says: find the report numbered 6013 about mercy. What must you ask next?"
+        options:
+          - { id: which, text: "Which collection is it in?", correct: true, feedback: "Yes. The number needs the name of the book." }
+          - { id: when, text: "What day did you first hear it?", feedback: "That will not help you find it in a book." }
+          - { id: long, text: "How long is it?", feedback: "Length does not point to one place." }
+        reason:
+          prompt: Why do you need that?
+          options:
+            - { id: books, text: "Different books can use the same number.", correct: true, feedback: "Yes. The collection tells you which list of numbers." }
+            - { id: polite, text: "It is polite to ask.", feedback: "Polite, yes, but the reason is about finding it." }
+            - { id: short, text: "It makes the card shorter.", feedback: "Adding the book makes the card a little longer, and clearer." }
+        unsure: If two books both had a number 6013, how would you choose?
+        hint: Think about what a number counts.
+        retry:
+          prompt: "A new one. A card says only: Sahih al-Bukhari, a report about mercy. What is missing to find it?"
+          options:
+            - { id: num, text: "The number of the report.", correct: true, feedback: "Yes. Many reports can be about mercy." }
+            - { id: cover, text: "The colour of the cover.", feedback: "Colour does not lead to one report." }
+            - { id: none, text: "Nothing, the book name is enough.", feedback: "The book holds many reports. You need the number too." }
+
+recall:
+  - { id: hd-g05.u8.l29.r1, q: "Which two things does a reference need?", a: "The name of the collection and the number of the report." }
+  - { id: hd-g05.u8.l29.r2, q: "Who is the narrator of report 6013?", a: "Jarir ibn Abdullah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card with four lines: collection, number, narrator and about. Fill it in for Sahih al-Bukhari 6013. Ask a grown-up you trust if they can use your card.

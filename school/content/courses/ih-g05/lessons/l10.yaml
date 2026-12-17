@@ -1,0 +1,188 @@
+id: ih-g05.u3.l10
+unit: ih-g05.u3
+number: 10
+slug: a-town-grows
+title: A town that grew
+question: How did new towns grow into big cities?
+outcome:
+  id: ih-g05.u3.o10
+  can: tell how Kufa or Basra grew from a camp into a city
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: camp
+  term: camp
+  plain: a simple place where people stay for a while, often in tents or huts
+- id: reed
+  term: reed
+  plain: a tall, stiff grass that grows near water
+- id: port
+  term: port
+  plain: a place where boats stop to load and unload
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Nora''s class builds a village of paper houses. On Monday there are four. By Friday there are forty, with paths between them.
+
+
+      How does a small place become a big one?'
+  - type: figure
+    asset: ih-g05-pic-reeds-and-bricks
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might be marked first in a new town?
+    options:
+    - id: centre
+      text: Important shared places in the middle
+      correct: true
+      feedback: Good idea. Read to see what happened at Kufa.
+    - id: walls
+      text: A statue of the first builder
+      feedback: Think about what many people need to use each day.
+    - id: last
+      text: Nothing at all is ever planned
+      feedback: Some towns did begin with marks on the ground. Read on.
+    unsure: Think about where you would start.
+    hint: Which places would many people share?
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'In Caliph Umar''s time, new towns were built. Umar wanted the newcomers from Arabia to stay together, apart from the local peoples. He wanted them joined to Arabia by land.
+
+
+      Kufa was founded in 17 AH, or 638 CE, near a branch of the Euphrates river. An older city, al-Madain, had a climate they found hard.'
+  - type: gloss
+    term: camp
+  - type: text
+    text: The mosque and the governor's house were marked first. Homes spread out from the middle, by family groups. So a *camp* grew into a built city.
+  - type: figure
+    asset: ih-g05-u3-kufa-grows
+  - type: more
+    title: 'Another new town: al-Qayrawan'
+    text: Al-Qayrawan, in North Africa, was begun in 50 AH, or 670, by tradition. It grew in stages and became a centre of learning.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Basra was also a camp that became a city. Its camp is dated 17 AH, or 638 CE.
+    moves:
+    - label: First
+      text: The first houses were huts made of *reed*.
+    - label: Later
+      text: People built again with mud.
+    - label: Much later
+      text: Basra had a river *port*, trade, date farms and scholars of Arabic grammar.
+  - type: gloss
+    term: reed
+  - type: gloss
+    term: port
+  - type: text
+    text: 'Kufa is on a branch of the Euphrates. It was near an older town called al-Hira. Since 1938, people have dug there to learn about its past.
+
+
+      A growth story has steps. First comes a place. Then come shared buildings and homes.'
+  - type: order
+    id: kufa
+    evidence: guided
+    prompt: Put the story of Kufa in order.
+    items:
+    - id: choose
+      text: A place near a branch of the Euphrates is chosen.
+    - id: mark
+      text: The mosque and governor's house are marked.
+    - id: homes
+      text: Homes spread out by family groups.
+    - id: city
+      text: The camp becomes a built city.
+    orders:
+    - - choose
+      - mark
+      - homes
+      - city
+    why: The place comes first. The shared buildings are marked, homes spread round them, and a built city grows.
+    hint: Start with the ground itself.
+  - type: text
+    text: 'Here is a common mix-up. A new town did not start out as a big city. It grew a little at a time.
+
+
+      When you tell the story, start small and finish big.'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Adam makes a card: "A town had reed huts. Later its houses were mud."'
+  - type: choice
+    id: which
+    evidence: independent
+    prompt: Which town is the card about?
+    options:
+    - id: basra
+      text: Basra
+      correct: true
+      feedback: Yes. Its first houses were reed huts, later rebuilt in mud.
+    - id: kufa
+      text: Kufa
+      feedback: Kufa marked its mosque first. The reed huts are told of Basra.
+    - id: qay
+      text: Al-Qayrawan
+      feedback: Al-Qayrawan grew in stages. The reed huts are told of another town.
+    unsure: Think of the worked example.
+    hint: Which town had huts made of a water plant?
+    reason:
+      prompt: Why does that answer fit?
+      options:
+      - id: rec
+        text: The record tells of reed huts in that town.
+        correct: true
+        feedback: Right. You matched the clue to its town.
+      - id: all
+        text: Every old town began with reeds.
+        feedback: The record does not say that.
+      - id: river
+        text: Any town near a river must use reeds.
+        feedback: Kufa was near a river too. Keep to what is told.
+    retry:
+      prompt: 'Another card: "The mosque was marked first, then homes spread by family groups." Which town?'
+      options:
+      - id: kufa
+        text: Kufa
+        correct: true
+        feedback: Yes. That is how Kufa was laid out.
+      - id: basra
+        text: Basra
+        feedback: The clue about the marked mosque is told of the other town.
+      - id: madain
+        text: Al-Madain
+        feedback: Al-Madain was the older city. The newcomers moved from there.
+  - type: selfcheck
+    id: strip
+    prompt: 'Draw three boxes: camp, shared buildings, city. Draw a simple thing in each.'
+    criteria:
+    - My boxes go in order.
+    - I drew no real building from my imagination.
+recall:
+- id: ih-g05.u3.l10.r1
+  q: What was marked first at Kufa?
+  a: The mosque and the governor's house.
+- id: ih-g05.u3.l10.r2
+  q: What were Basra's first houses made of?
+  a: Reeds. Later they were rebuilt in mud.
+paper:
+  title: Without a screen
+  text: Fold a strip of paper into three parts. Write camp, growing and city. Add one fact about Basra or Kufa under each.

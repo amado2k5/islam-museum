@@ -1,0 +1,327 @@
+id: ih-g05.u8
+number: 8
+slug: unit-8
+title: Trace one route
+question: Can you trace one book route?
+intro: Now you choose a book route and show it on a sketch. You follow al-Khwarizmi's algebra book, make stop cards, draw the sketch and explain it.
+lessons:
+- ih-g05.u8.l29
+- ih-g05.u8.l30
+- ih-g05.u8.l31
+- ih-g05.u8.l32
+likely_error: Leaving out what is unsure.
+repair: Mark the unsure stops. Say a gap plainly, such as place not known.
+summary_points:
+- Al-Khwarizmi wrote his algebra book in Baghdad, between 813 and 833.
+- A Latin translation was made in the 12th century, in a place that is not known.
+- Printings followed in London in 1831 and in Cairo in 1939.
+- Each stop card says the place, what happened and how sure we are.
+- A route sketch needs a key and a limit.
+key_visual: ih-g05-u8-route-sketch
+handout:
+  title: My book route
+  task: Draw three stops on a page. Write a date or estimate and one sentence for each. Add a key. Write one thing your sketch cannot show.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g05.u8.inv
+  title: Draw the route
+  minutes: 20
+  brief: Turn three stop cards into one sketch of a book route, and mark what is not known.
+  steps:
+  - id: cards
+    title: Read the stop cards
+    minutes: 5
+    blocks:
+    - type: story
+      text: Three cards lie on the table. Each card names a stop of the algebra book.
+    - type: inspect
+      id: stops
+      prompt: Open each card and read it.
+      clues:
+      - id: bag
+        label: Baghdad
+        reveal: Written in Arabic in the reign of al-Mamun, 813 to 833.
+      - id: lat
+        label: Latin translation
+        reveal: Translated by Robert of Chester in the 12th century. Place not known.
+      - id: lon
+        label: London
+        reveal: In 1831 the Arabic text was printed with an English translation.
+  - id: order
+    title: Order the stops
+    minutes: 5
+    blocks:
+    - type: order
+      id: order
+      evidence: guided
+      prompt: Put the three stops in time order.
+      items:
+      - id: a
+        text: Baghdad
+      - id: b
+        text: Latin translation
+      - id: c
+        text: London
+      orders:
+      - - a
+        - b
+        - c
+      why: The years go from the ninth century, to the 12th century, to 1831.
+      hint: Compare the dates on the cards.
+  - id: draw
+    title: Draw the sketch
+    minutes: 10
+    blocks:
+    - type: text
+      text: Copy the stops onto your page as boxes. Join them with arrows. Add a key, and write not to scale.
+    - type: choice
+      id: dash
+      evidence: independent
+      prompt: Which box should be dashed?
+      options:
+      - id: lat
+        text: The Latin translation, because its place is not known.
+        correct: true
+        feedback: Yes. Mark the unsure stop.
+      - id: bag
+        text: Baghdad, because it is the first.
+        feedback: The book was written in Baghdad. Its place is given.
+      - id: lon
+        text: London, because it is the latest.
+        feedback: The place and year of London are given.
+      unsure: Look for the card that says not known.
+      hint: One card has no place.
+      retry:
+        prompt: You add Cairo 1939. Should its box be dashed?
+        options:
+        - id: 'no'
+          text: No. The record gives the place and the year.
+          correct: true
+          feedback: Yes. Both are given.
+        - id: 'yes'
+          text: Yes, because it is a new stop.
+          feedback: Being new does not make it unsure.
+        - id: half
+          text: Yes, because it is far from London.
+          feedback: Distance does not make a place unknown.
+  product: A route sketch with three stops, a key and one limit.
+  self_check:
+  - My stops are in time order.
+  - Each stop has a date or a stretch of time.
+  - The unknown place is dashed.
+  - My sketch says not to scale.
+  paper: Make three slips for the stops. Lay them on a page, draw arrows, and write a key and one limit underneath.
+checks:
+  a:
+    id: ih-g05.u8.ca
+    title: Check A
+    items:
+    - id: ih-g05.u8.ca.1
+      goal: ih-g05.u8.o29
+      kind: recall
+      rationale: Recall of the first stop, from lesson 29.
+      type: choice
+      prompt: Where was al-Khwarizmi's algebra book written?
+      options:
+      - id: bag
+        text: Baghdad.
+        correct: true
+        feedback: Yes. It was written there in al-Mamun's time.
+      - id: lon
+        text: London.
+        feedback: London is a much later stop.
+      - id: cai
+        text: Cairo.
+        feedback: Cairo is where a later edition appeared.
+      unsure: Think of the first stop.
+      hint: It was written under al-Mamun.
+    - id: ih-g05.u8.ca.2
+      goal: ih-g05.u8.o30
+      kind: meaning
+      rationale: Meaning of how sure, from lesson 30.
+      type: choice
+      prompt: A card says "A record gives a date". What is that line about?
+      options:
+      - id: sure
+        text: How sure we are.
+        correct: true
+        feedback: Yes. It says how we know.
+      - id: place
+        text: Where it happened.
+        feedback: The place has its own line.
+      - id: paint
+        text: What colour the card is.
+        feedback: The colour is not one of the card lines.
+      unsure: Think of the three lines.
+      hint: It tells how we know.
+    - id: ih-g05.u8.ca.3
+      goal: ih-g05.u8.o31
+      kind: source
+      show: q:17:36
+      rationale: Reading a verse about not following what one does not know, shown with the question.
+      type: choice
+      prompt: What does this verse tell people not to follow?
+      options:
+      - id: know
+        text: That of which they have no knowledge.
+        correct: true
+        feedback: Yes. The verse says this.
+      - id: road
+        text: Any road that is long.
+        feedback: The verse does not speak of long roads.
+      - id: book
+        text: Any book that is old.
+        feedback: The verse does not speak of old books.
+      unsure: Read the first words of the verse.
+      hint: Think about knowing.
+    - id: ih-g05.u8.ca.4
+      goal: ih-g05.u8.o32
+      kind: apply
+      rationale: Saying a limit, from lesson 32.
+      type: choice
+      prompt: A sketch shows three stops and arrows. Which sentence states a limit?
+      options:
+      - id: road
+        text: My sketch cannot show the road between the stops.
+        correct: true
+        feedback: Yes. It says what is missing.
+      - id: three
+        text: My sketch has three boxes.
+        feedback: That is a count, not a limit.
+      - id: nice
+        text: My sketch is neatly drawn.
+        feedback: Neatness is not a limit.
+      unsure: A limit is something it cannot do.
+      hint: Look for the word cannot.
+    - id: ih-g05.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the likely error: leaving out what is unsure.'
+      type: choice
+      prompt: A class traces a song. One stop has no known town. What should the class do?
+      options:
+      - id: mark
+        text: Keep the stop and write "town not known".
+        correct: true
+        feedback: Yes. The gap is shown.
+      - id: drop
+        text: Leave the stop out so the sketch looks neat.
+        feedback: Leaving it out hides something unsure.
+      - id: pick
+        text: Choose a town that sounds likely.
+        feedback: That is a guess.
+      unsure: What happens to a reader if a gap is hidden?
+      hint: Show the gap.
+  b:
+    id: ih-g05.u8.cb
+    title: Check B
+    items:
+    - id: ih-g05.u8.cb.1
+      goal: ih-g05.u8.o31
+      kind: recall
+      rationale: Recall of the dashed box, from lesson 31.
+      type: choice
+      prompt: What does a dashed box mean on the route sketch?
+      options:
+      - id: unk
+        text: The place is not known.
+        correct: true
+        feedback: Yes. The key says so.
+      - id: old
+        text: The stop is very old.
+        feedback: The dashed line is not about age.
+      - id: big
+        text: The place is very big.
+        feedback: The dashed line is not about size.
+      unsure: Think of the key.
+      hint: It marks a gap.
+    - id: ih-g05.u8.cb.2
+      goal: ih-g05.u8.o32
+      kind: meaning
+      rationale: Meaning of a limit, from lesson 32.
+      type: choice
+      prompt: What is a limit of a sketch?
+      options:
+      - id: cannot
+        text: Something it cannot show.
+        correct: true
+        feedback: Yes. Every sketch has limits.
+      - id: edge
+        text: The edge of the paper.
+        feedback: That is a different sense of the word.
+      - id: title
+        text: Its title.
+        feedback: The title names it. It is not a limit.
+      unsure: Think about what a sketch leaves out.
+      hint: It is about what is missing.
+    - id: ih-g05.u8.cb.3
+      goal: ih-g05.u8.o29
+      kind: source
+      show: q:17:36
+      rationale: Reading a verse about what each person is asked about, shown with the question.
+      type: choice
+      prompt: Which three does this verse say will be asked about?
+      options:
+      - id: three
+        text: The hearing, the sight and the heart.
+        correct: true
+        feedback: Yes. The verse names these three.
+      - id: map
+        text: The map, the road and the city.
+        feedback: The verse does not name these.
+      - id: pen
+        text: The pen, the paper and the ink.
+        feedback: The verse does not name these.
+      unsure: Read the second sentence.
+      hint: They are things a person has or does.
+    - id: ih-g05.u8.cb.4
+      goal: ih-g05.u8.o30
+      kind: apply
+      rationale: Choosing the right line, from lesson 30.
+      type: sort
+      prompt: A card is about London in 1831. Which line gets each sentence?
+      categories:
+      - id: place
+        label: Place
+      - id: happened
+        label: What happened
+      - id: sure
+        label: How sure
+      items:
+      - id: i1
+        text: London
+        category: place
+        feedback: It is where.
+      - id: i2
+        text: The Arabic text was printed with English.
+        category: happened
+        feedback: It tells what took place.
+      - id: i3
+        text: A record gives the year 1831.
+        category: sure
+        feedback: It says how we know.
+      hint: 'Ask: where, what, or how we know?'
+    - id: ih-g05.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the likely error, in a new setting.
+      type: choice
+      prompt: Your sketch of a toy boat trip has one stop nobody remembers. What is honest?
+      options:
+      - id: mark
+        text: Show it with a dashed line and write "not sure".
+        correct: true
+        feedback: Yes. That shows what is unsure.
+      - id: solid
+        text: Draw it solid like the others.
+        feedback: That makes it look certain.
+      - id: none
+        text: Say the whole trip did not happen.
+        feedback: One gap does not remove the rest.
+      unsure: Think of how to show doubt on a drawing.
+      hint: Use the dashed mark.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

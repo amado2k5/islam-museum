@@ -1,0 +1,187 @@
+id: ih-g05.u3.l11
+unit: ih-g05.u3
+number: 11
+slug: water-for-the-city
+title: Water for the city
+question: How did water get to Baghdad and other cities?
+outcome:
+  id: ih-g05.u3.o11
+  can: follow water from a river, along a canal and covered channel, to a city
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: canal
+  term: canal
+  plain: a water path that people dig
+- id: channel
+  term: channel
+  plain: a narrow path that carries water
+- id: cistern
+  term: cistern
+  plain: a large tank that stores water
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Hana waters the herbs on the windowsill. The water comes from a tap.
+
+
+      She wonders, "How did a big city get water long ago?"'
+  - type: figure
+    asset: ih-g05-pic-garden-channel
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Water is in a river. The city is some way off. What could help?
+    options:
+    - id: dig
+      text: A path dug to lead the water
+      correct: true
+      feedback: Good idea. People did dig paths for water.
+    - id: wait
+      text: Waiting for the river to move closer
+      feedback: A river does not come when called. Think about what people can build.
+    - id: jug
+      text: Only one small jug for the whole city
+      feedback: One jug would not serve many people. Think bigger.
+    unsure: How could water travel on its own?
+    hint: Water runs along a low path.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: A *canal* is a water path that people dig. In Baghdad, water was first brought to the palace. Later, *channels* led from the Dujayl and Karkhaya canals into the city.
+  - type: gloss
+    term: canal
+  - type: gloss
+    term: channel
+  - type: text
+    text: The channels were lined, then covered with fired brick. While Baghdad was being built, a canal from the Karkhaya also gave water for drinking and building.
+  - type: figure
+    asset: ih-g05-u3-water-path
+  - type: text
+    text: Other cities had other ways. Al-Qayrawan had large *cisterns* to store water. In Basra, drinking water stayed a hard problem. People sometimes went as far as the Tigris river for it.
+  - type: gloss
+    term: cistern
+  - type: more
+    title: Where do these facts come from?
+    text: The account of Baghdad's channels is from a book of 1900 that repeats older reports. It gives no measurements.
+    source: w:museum-records
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: example
+    title: A worked example
+    setup: At Hama, big wheels turned by the Orontes river lift water.
+    moves:
+    - label: Lift
+      text: The wheels raise water into a high channel.
+    - label: Use
+      text: The water then serves the city and its gardens.
+    - label: Careful
+      text: The wheels you may see today were rebuilt later. Muslims did not invent this kind of wheel.
+  - type: text
+    text: 'Water does not reach every city in the same way. Look for what moves it and what stores it.
+
+
+      A river is where the water starts. A canal or channel carries it along. A tank holds it until it is needed.'
+  - type: order
+    id: water
+    evidence: guided
+    prompt: Follow the water to Baghdad.
+    items:
+    - id: river
+      text: Water flows in a river.
+    - id: canal
+      text: A canal leads it away.
+    - id: channel
+      text: A covered channel carries it.
+    - id: city
+      text: It reaches the city.
+    orders:
+    - - river
+      - canal
+      - channel
+      - city
+    why: The river is the start. The canal leads water away, the covered channel carries it, and it arrives in the city.
+    hint: Which is the big, natural one?
+  - type: text
+    text: 'Our lesson stops when water reaches the city. The records we used do not show how it went into each house.
+
+
+      It is fine to say, "I do not know that part."'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Yusuf reads a card: "This city stored water in large tanks. Fourteen are reported."'
+  - type: choice
+    id: tank
+    evidence: independent
+    prompt: Which city is it?
+    options:
+    - id: qay
+      text: Al-Qayrawan
+      correct: true
+      feedback: Yes. Fourteen large cisterns are reported there.
+    - id: bag
+      text: Baghdad
+      feedback: Baghdad's record tells of canals and covered channels.
+    - id: dam
+      text: Damascus
+      feedback: Damascus had river water and channels for its gardens.
+    unsure: Which city did you read about with tanks?
+    hint: A tank that stores water is a cistern.
+    reason:
+      prompt: Why is a tank useful?
+      options:
+      - id: store
+        text: It keeps water for later.
+        correct: true
+        feedback: Yes. Stored water can be used another day.
+      - id: boat
+        text: It lets boats sail to the houses.
+        feedback: A tank holds water. It is not a path for boats.
+      - id: cold
+        text: It makes water into ice.
+        feedback: Nothing in the lesson says that.
+    retry:
+      prompt: 'Another card: "A river leaves the mountains. Irrigation makes a green oasis around this city." Which city?'
+      options:
+      - id: dam
+        text: Damascus
+        correct: true
+        feedback: Yes. The Barada river and channels watered an oasis there.
+      - id: basra
+        text: Basra
+        feedback: Basra had trouble getting drinking water.
+      - id: qay
+        text: Al-Qayrawan
+        feedback: Its clue is the large tanks.
+  - type: selfcheck
+    id: flow
+    prompt: 'Draw four boxes joined by arrows: river, canal, covered channel, city.'
+    criteria:
+    - My arrows point from the river to the city.
+    - My drawing stops at the city.
+recall:
+- id: ih-g05.u3.l11.r1
+  q: Name the steps of water going to Baghdad.
+  a: River, canal, covered channel, city.
+- id: ih-g05.u3.l11.r2
+  q: What is a cistern?
+  a: A large tank that stores water.
+paper:
+  title: Without a screen
+  text: Pour a little water along a fold in waxed paper into a cup. A grown-up you trust can help. Say which part is like a canal.

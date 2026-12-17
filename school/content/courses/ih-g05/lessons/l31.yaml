@@ -1,0 +1,181 @@
+id: ih-g05.u8.l31
+unit: ih-g05.u8
+number: 31
+slug: draw-the-route
+title: Draw the route sketch
+question: How do you draw the route?
+outcome:
+  id: ih-g05.u8.o31
+  can: draw a sketch of the route with a key that shows what is unsure
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: scale
+  term: scale
+  plain: how distances on a map match real distances
+- id: dashed
+  term: dashed line
+  plain: a line made of short separate marks
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A blank page
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Aisha has three stop cards and a blank page. She does not know how far apart the places are. She also has no road to draw.
+
+      She wants her friends to understand the journey without being misled.
+  - type: figure
+    asset: ih-g05-pic-sketch-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How can Aisha draw a route she is not sure of?
+    options:
+    - id: sketch
+      text: Draw a simple sketch, say it is not to scale, and mark unsure things.
+      correct: true
+      feedback: Yes. A sketch can be honest about its limits.
+    - id: perfect
+      text: Draw exact roads so it looks like a real map.
+      feedback: She has no road to draw.
+    - id: nothing
+      text: Draw nothing until every fact is known.
+      feedback: She can draw what is known and mark the rest.
+    unsure: Think about how a sketch can tell the truth.
+    hint: A sketch does not have to show everything.
+- id: read
+  title: Read the sketch
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: scale
+  - type: gloss
+    term: dashed
+  - type: text
+    text: |-
+      Draw each stop as a box. Join them with arrows in time order. Write *not to scale* on the page. *Scale* is how distances on a map match real distances.
+
+      Put a *dashed line* around any box where the place is not known. Then add a key that says what the dashed line means.
+
+      A *dashed line* is made of short separate marks. It helps the reader see the unsure part at once.
+  - type: figure
+    asset: ih-g05-u8-route-sketch
+  - type: text
+    text: |-
+      The arrows show the order of the stops in time. They do not show that one copy moved from stop to stop. They do not show a road.
+
+      The boxes are set out to be easy to read. Their places on the page are only a rough guide.
+
+      A reader should be able to tell what is known and what is not, just by looking.
+  - type: example
+    title: A worked example
+    setup: Aisha draws the Latin stop.
+    moves:
+    - label: Box
+      text: A box that says Latin, 12th century.
+    - label: Mark
+      text: A dashed edge, because the place is not known.
+    - label: Key
+      text: Dashed means place not known.
+  - type: more
+    title: Where this comes from
+    text: The stops and times come from the museum's records. The records do not give a road, so the sketch draws none.
+    source: w:museum-records
+- id: try
+  title: Build the sketch
+  minutes: 2
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the drawing steps in a sensible order.
+    items:
+    - id: boxes
+      text: Draw a box for each stop.
+    - id: arrows
+      text: Join the boxes with arrows in time order.
+    - id: dash
+      text: Make the unknown place dashed.
+    - id: key
+      text: Add a key and write "not to scale".
+    orders:
+    - - boxes
+      - arrows
+      - dash
+      - key
+    why: Boxes come first. Arrows join them. Then the marks and the key explain the sketch.
+    hint: You cannot join boxes that are not there yet.
+- id: new
+  title: Check a sketch
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf draws a sketch with solid boxes. The Latin box is placed in a town he picked himself. There is no key.
+  - type: choice
+    id: fix
+    evidence: independent
+    prompt: What is the best fix?
+    options:
+    - id: dash
+      text: Take off the town, make the box dashed, and add a key.
+      correct: true
+      feedback: Yes. The sketch then shows what is not known.
+    - id: colour
+      text: Colour the town bright, so it stands out.
+      feedback: Colour makes a guess look more certain.
+    - id: erase
+      text: Rub out the Latin stop.
+      feedback: The translation is recorded. Only its place is unknown.
+    unsure: Which change tells the truth about the Latin stop?
+    hint: Keep what is known. Mark what is not.
+    reason:
+      prompt: Why keep the Latin stop?
+      options:
+      - id: rec
+        text: A record gives the translation and the century.
+        correct: true
+        feedback: Right. It is a real stop, with an unknown place.
+      - id: pretty
+        text: The sketch looks fuller with more boxes.
+        feedback: Looks are not a reason to keep a stop.
+      - id: town
+        text: The town is surely right.
+        feedback: No record names a town.
+    retry:
+      prompt: A sketch shows the London stop with a road from Baghdad drawn in thick ink. What should change?
+      options:
+      - id: arrow
+        text: Use a plain arrow and say it shows time order, not a road.
+        correct: true
+        feedback: Yes. No record gives a road.
+      - id: thick
+        text: Make the road thicker so it is clear.
+        feedback: That makes a guess look more certain.
+      - id: date
+        text: Add more dates along the road.
+        feedback: No record gives dates along a road.
+  - type: selfcheck
+    id: draw
+    prompt: On paper, draw your route sketch with three stops.
+    criteria:
+    - My arrows go in time order.
+    - Unknown places are dashed.
+    - I wrote a key and "not to scale".
+recall:
+- id: ih-g05.u8.l31.r1
+  q: What does a dashed box mean on your sketch?
+  a: The place of that stop is not known.
+- id: ih-g05.u8.l31.r2
+  q: What do the arrows show?
+  a: The order of the stops in time, not a road.
+paper:
+  title: Without a screen
+  text: Draw three boxes on a page. Join them with arrows. Make the Latin box dashed. Add a key and write "not to scale".

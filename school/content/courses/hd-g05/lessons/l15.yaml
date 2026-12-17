@@ -1,0 +1,184 @@
+id: hd-g05.u4.l15
+unit: hd-g05.u4
+number: 15
+slug: who-receives-mercy
+title: Who is the mercy for?
+question: Who receives mercy, according to these reports?
+outcome:
+  id: hd-g05.u4.o15
+  can: choose what reports 6013 and 7376 say about mercy and people
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: mercy
+  term: mercy
+  plain: kind care for someone, shown in what you do
+sources:
+- h:bukhari-6013
+- h:bukhari-7376
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Adam says, "Mercy is for babies and small children." His friend asks, "Is that what the reports say?"
+  - type: figure
+    asset: hd-g05-pic-shared-bench
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who do you think needs mercy from others?
+    options:
+    - id: people
+      text: People of different ages.
+      correct: true
+      feedback: A good guess. Now read what two reports say.
+    - id: babies
+      text: Only babies.
+      feedback: Babies need care. Keep reading to see if the reports stop there.
+    - id: friends
+      text: Only our closest friends.
+      feedback: Friends matter. Check whether the reports name only friends.
+    unsure: Think of who can need kind care.
+    hint: Make a guess first. You will check it soon.
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Mercy* is kind care, shown in what we do. Two reports in Sahih al-Bukhari speak about it. Jarir ibn Abdullah narrates both.'
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: What the report says
+    teach: Report 6013 says that whoever does not show mercy will not be shown mercy.
+    applies: It does not limit mercy to one age or group.
+  - type: source
+    ref: h:bukhari-7376
+    teach_heading: What the report says
+    teach: Report 7376 says that Allah does not show mercy to the one who does not show mercy to people.
+    applies: The word here is people. That is wider than children.
+  - type: gloss
+    term: mercy
+  - type: text
+    text: |-
+      So these reports do not say mercy is only for children. They speak of showing mercy, and one of them names people.
+
+      Our part is to look for chances to be kind.
+  - type: example
+    title: A worked example
+    setup: 'Check this sentence: "Mercy is only for children."'
+    moves:
+    - label: Read report 7376
+      text: It speaks of mercy to people.
+    - label: Compare
+      text: People include more than children.
+    - label: Fix it
+      text: 'Say: mercy is for people in general, children too.'
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A claim can sound right and still be too small. The word *only* is a clue to check.
+
+      When you hear it, look back at the report. Ask which people the report names. Then fix the claim if it leaves people out. Keep your new sentence close to the report.
+  - type: figure
+    asset: hd-g05-u4-two-reports-mercy
+  - type: sort
+    id: says
+    evidence: guided
+    prompt: Do the two reports say this?
+    categories:
+    - id: 'yes'
+      label: The reports say it
+    - id: 'no'
+      label: They do not say it
+    items:
+    - id: i1
+      text: Showing mercy matters to being shown mercy.
+      category: 'yes'
+      feedback: Report 6013 links the two.
+    - id: i2
+      text: Allah does not show mercy to one who shows none to people.
+      category: 'yes'
+      feedback: This is what report 7376 says.
+    - id: i3
+      text: Mercy is only for children.
+      category: 'no'
+      feedback: Neither report says that.
+    - id: i4
+      text: Mercy is only for people we already like.
+      category: 'no'
+      feedback: Neither report sets that limit.
+    hint: Look at the exact idea in each report.
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up class has a new pupil, an older helper and a small child at its picnic.
+  - type: choice
+    id: picnic
+    evidence: independent
+    prompt: Who can be shown mercy, going by these reports?
+    options:
+    - id: all
+      text: All three of them.
+      correct: true
+      feedback: Yes. They are all people.
+    - id: child
+      text: Only the small child.
+      feedback: Report 7376 speaks of people, not only children.
+    - id: helper
+      text: Only the older helper.
+      feedback: The reports do not choose one age.
+    unsure: Remember the word that report 7376 uses.
+    hint: Which word covers all three?
+    reason:
+      prompt: Choose your reason.
+      options:
+      - id: word
+        text: One report names people, which covers all three.
+        correct: true
+        feedback: Right. You used the report's own idea.
+      - id: age
+        text: Older people always matter more.
+        feedback: Neither report ranks people by age.
+      - id: size
+        text: The smallest person is the only one who counts.
+        feedback: Neither report says that.
+    retry:
+      prompt: A bus driver looks tired at the end of the day. Is kindness to the driver part of mercy to people?
+      options:
+      - id: 'yes'
+        text: Yes. The driver is a person.
+        correct: true
+        feedback: Yes. A polite thank you can be one small kindness.
+      - id: 'no'
+        text: No. Mercy is only for children.
+        feedback: The reports do not limit mercy to children.
+      - id: later
+        text: Only if the driver is a friend.
+        feedback: The reports do not limit mercy to friends.
+  - type: selfcheck
+    id: map
+    prompt: Draw three people from a made-up day. Write one kind act for each.
+    criteria:
+    - My three people are different ages.
+    - Each act is something a child could really do.
+recall:
+- id: hd-g05.u4.l15.r1
+  q: What does report 7376 say?
+  a: Allah does not show mercy to one who does not show mercy to people.
+- id: hd-g05.u4.l15.r2
+  q: Is mercy only for children in these reports?
+  a: No. Report 7376 speaks of people.
+paper:
+  title: Without a screen
+  text: Write the word PEOPLE in the middle of a page. Around it, write four made-up people and one kind act for each.

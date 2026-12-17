@@ -1,0 +1,190 @@
+id: hd-g05.u1.l3
+unit: hd-g05.u1
+number: 3
+slug: who-is-speaking
+title: Who is speaking?
+question: Who was al-Bukhari, and what did he do?
+outcome:
+  id: hd-g05.u1.o3
+  can: tell the collector of a book apart from the person whose words or actions a report tells
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: collector
+  term: collector
+  plain: a scholar who gathered reports into a collection
+- id: narrator
+  term: narrator
+  plain: the person named as telling the report
+sources:
+- w:museum-records
+- h:bukhari-6013
+steps:
+- id: open
+  title: A mix-up
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Tariq reads a card about mercy. At the top it says Sahih al-Bukhari.
+
+      He says, so al-Bukhari said this. His sister is not so sure. She asks him to look again.
+  - type: figure
+    asset: hd-g05-pic-writing-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could the name al-Bukhari tell us?
+    options:
+    - id: gathered
+      text: He gathered the report into a written collection.
+      correct: true
+      feedback: Yes. That is the job of a collector.
+    - id: spoke
+      text: He was the person who first spoke the words.
+      feedback: The card names his collection. That is not the same as being the speaker.
+    - id: owned
+      text: He owned the only copy of the words.
+      feedback: Owning a copy is not what the name tells us.
+    unsure: Think about what a person who makes a collection does.
+    hint: Gathering and speaking are two jobs.
+- id: read
+  title: A collector
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Al-Bukhari was a scholar. He was born in the city of Bukhara, about the year 810. That was long after Prophet Muhammad lived.
+
+      He travelled far to hear reports from many teachers. Then he gathered reports into Sahih al-Bukhari. Gathering them took him about sixteen years.
+  - type: text
+    text: A report is like a message that has been passed along. The collector writes it into his work. The narrator is named as telling it. The words and actions belong to someone else. Keeping these apart is fair to each person. It also helps a reader check the card.
+  - type: gloss
+    term: collector
+  - type: gloss
+    term: narrator
+  - type: figure
+    asset: hd-g05-u1-who-did-what
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: Three jobs in one card
+    teach: This report says that whoever does not show mercy will not be shown mercy. Jarir ibn Abdullah narrated it.
+    applies: Al-Bukhari collected it. He is not the one speaking the teaching.
+  - type: more
+    title: From the museum records
+    source: w:museum-records
+    text: The records say al-Bukhari travelled from Khurasan to Egypt. He said he had heard reports from more than a thousand teachers. They give his birth as 194 after the Hijrah.
+  - type: example
+    title: A worked example
+    setup: A card says, "Sahih al-Bukhari, narrated by Jarir ibn Abdullah."
+    moves:
+    - label: Collector
+      text: Al-Bukhari, who gathered it.
+    - label: Narrator
+      text: Jarir ibn Abdullah, who told it.
+    - label: Check
+      text: The teaching is about mercy, from Prophet Muhammad.
+- id: try
+  title: Match the jobs
+  minutes: 2
+  blocks:
+  - type: story
+    text: Tariq and his sister take a closer look. They write the three jobs on three slips of paper. Then they ask who belongs on each slip.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Who did what? Sort each line.
+    categories:
+    - id: speak
+      label: Whose teaching
+    - id: narr
+      label: Narrator
+    - id: coll
+      label: Collector
+    items:
+    - id: s1
+      text: Al-Bukhari
+      category: coll
+      feedback: He gathered reports into a book.
+    - id: s2
+      text: Jarir ibn Abdullah, in report 6013
+      category: narr
+      feedback: The card says he narrated it.
+    - id: s3
+      text: Prophet Muhammad, whose teaching the report tells
+      category: speak
+      feedback: The report is about what he taught.
+    - id: s4
+      text: The name on the front of Sahih al-Bukhari
+      category: coll
+      feedback: It is named after the scholar who gathered it.
+    hint: 'Ask three things: whose teaching, who told it, who gathered it.'
+- id: use
+  title: Fix the card
+  minutes: 2
+  blocks:
+  - type: story
+    text: At school, a poster has a line about mercy. Tariq thinks the line needs a careful fix.
+  - type: choice
+    id: fix
+    evidence: independent
+    prompt: 'A poster says, "Al-Bukhari taught: show mercy." Which new line is best?'
+    options:
+    - id: good
+      text: A report in Sahih al-Bukhari tells that Prophet Muhammad taught about mercy.
+      correct: true
+      feedback: Yes. It keeps the collector and the speaker apart.
+    - id: jarir
+      text: The teaching in this report belongs to Jarir ibn Abdullah, the narrator.
+      feedback: The narrator told the report. The teaching is from Prophet Muhammad.
+    - id: same
+      text: Al-Bukhari taught mercy, so keep the poster as it is.
+      feedback: The poster still makes the collector the speaker.
+    reason:
+      prompt: Why does your line work?
+      options:
+      - id: apart
+        text: It keeps the book name and the teacher apart.
+        correct: true
+        feedback: Right. That is how to stay clear.
+      - id: longer
+        text: It is the longest line.
+        feedback: Length does not make a line right.
+      - id: name
+        text: It names a narrator, so it must be right.
+        feedback: A narrator name can still be used wrongly.
+    unsure: Which line says who gathered and whose teaching it is?
+    hint: The collector gathered; he did not speak this teaching.
+    retry:
+      prompt: A friend says, "Number 5997 is al-Bukhari speaking." What is fair?
+      options:
+      - id: col
+        text: Al-Bukhari gathered it; the report tells of Prophet Muhammad.
+        correct: true
+        feedback: Yes. Two different jobs.
+      - id: 'yes'
+        text: Yes, every report in his book is his own words.
+        feedback: Gathering words does not make them his.
+      - id: none
+        text: We cannot know anything about the collector.
+        feedback: The book name does tell who gathered it.
+  - type: selfcheck
+    id: jobs
+    prompt: 'On paper, write three labels: speaker, narrator, collector. Fill them for report 6013.'
+    criteria:
+    - The speaker label names Prophet Muhammad.
+    - The collector label names al-Bukhari.
+recall:
+- id: hd-g05.u1.l3.r1
+  q: What did al-Bukhari do?
+  a: He gathered reports into the collection called Sahih al-Bukhari.
+- id: hd-g05.u1.l3.r2
+  q: Who narrated report 6013?
+  a: Jarir ibn Abdullah.
+paper:
+  title: Without a screen
+  text: Draw three boxes in a row. Label them speaker, narrator and collector. Fill them for Sahih al-Bukhari, number 6013. Circle the box for the person who gathered the book.

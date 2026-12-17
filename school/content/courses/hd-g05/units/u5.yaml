@@ -1,0 +1,287 @@
+id: hd-g05.u5
+number: 5
+slug: unit-5
+title: A wide mercy
+question: How big is Allah's mercy?
+intro: In this unit you read about a mercy that is very wide. You retell two reports, make a generous wish, and solve a case that needs both care and fairness.
+lessons:
+- hd-g05.u5.l17
+- hd-g05.u5.l18
+- hd-g05.u5.l19
+- hd-g05.u5.l20
+likely_error: Leaving others out of a kind wish.
+repair: Mercy is wide. A kind wish can have room for other people as well as yourself.
+summary_points:
+- 'Report 6010: Prophet Muhammad told a man he had narrowed something very wide, meaning Allah''s mercy.'
+- 'Report 6000: mercy was made in one hundred parts. One part came to the earth.'
+- A generous wish has room for other people.
+- Verse 90 of surah 16 names justice and kindness together.
+key_visual: hd-g05-u5-unit-map
+handout:
+  title: My wide wish card
+  task: Fold a sheet of paper to make a card. On the front, draw a wide open gate. Inside, write a generous wish for a made-up class. Under it, copy the reference Sahih al-Bukhari, number 6010. Then write one sentence about who has room in your wish.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u5.inv
+  title: A wish for a made-up class
+  minutes: 20
+  brief: The made-up Palm Class is putting a wish on its door. Check who is left out, then write a generous wish.
+  steps:
+  - id: meet
+    title: Meet the class
+    minutes: 5
+    blocks:
+    - type: story
+      text: Palm Class has twenty pupils. One is new this week. One uses a wheelchair. A helper comes on Fridays. The first draft of the door wish says, "Good days for the front row."
+    - type: inspect
+      id: door
+      prompt: Open each card. Who might the draft leave out?
+      clues:
+      - {id: new, label: The new pupil, reveal: The new pupil sits at the back and knows nobody yet.}
+      - {id: chair, label: The pupil with a wheelchair, reveal: 'This pupil sits beside the door, not in the front row.'}
+      - {id: helper, label: The Friday helper, reveal: 'The helper is not a pupil, but spends Fridays with the class.'}
+  - id: widen
+    title: Widen the draft
+    minutes: 7
+    blocks:
+    - type: text
+      text: A report in Sahih al-Bukhari (number 6010) tells of a man whose wish was narrow. Prophet Muhammad told him he had narrowed something very wide. Use that idea on the door draft.
+    - type: choice
+      id: widen
+      evidence: guided
+      prompt: Which change makes the draft wider?
+      options:
+      - id: all
+        text: Good days for everyone who comes through this door.
+        correct: true
+        feedback: Yes. Back row, new pupil and helper are all inside.
+      - id: two
+        text: Good days for the front row and the second row.
+        feedback: It is wider, but some people are still outside.
+      - id: best
+        text: Good days for the pupils who work hardest.
+        feedback: This picks some people and leaves the rest.
+      unsure: Stand each card from the last step beside each wish.
+      hint: Which wish includes a person who is not a pupil?
+  - id: write
+    title: Write your wish
+    minutes: 8
+    blocks:
+    - type: teachback
+      id: wish
+      prompt: Write your own wish for Palm Class. Then say who has room in it and why.
+      model: May everyone who comes into Palm Class have a good day. It has room for the new pupil, the helper and all the others. A kind wish does not need to be narrow.
+      criteria:
+      - The wish is kind and short.
+      - It leaves no group of the class outside.
+      - It gives one reason in your own words.
+  product: A door card with one generous wish and one reason.
+  self_check:
+  - My wish has room for the new pupil.
+  - My wish has room for the helper.
+  - I gave a reason in my own words.
+  - I did not put words in quotation marks as if from a report.
+  paper: Write the three cards on slips of paper. Put them beside your draft wish. Change the wish until every card can be inside it.
+checks:
+  a:
+    id: hd-g05.u5.ca
+    title: Check A
+    items:
+    - id: hd-g05.u5.ca.1
+      goal: hd-g05.u5.o18
+      kind: recall
+      rationale: Recall of the numbers in lesson 18.
+      type: choice
+      prompt: In report 6000, how many of the hundred parts of mercy came to the earth?
+      options:
+      - id: one
+        text: One part.
+        correct: true
+        feedback: Yes. Ninety-nine were kept with Allah.
+      - id: nine
+        text: Ninety-nine parts.
+        feedback: That is the number that was kept.
+      - id: all
+        text: All of the hundred parts.
+        feedback: The report says most were kept with Allah.
+      unsure: Think of the one coloured square.
+      hint: There were ninety-nine of one kind and only a few of the other.
+    - id: hd-g05.u5.ca.2
+      goal: hd-g05.u5.o17
+      kind: meaning
+      rationale: Meaning of narrowing something wide, from lesson 17.
+      type: choice
+      prompt: Prophet Muhammad told a man he had narrowed something very wide. What did this mean?
+      options:
+      - id: few
+        text: The man had asked for mercy for only two, though mercy is wide.
+        correct: true
+        feedback: Yes. His words drew a small ring.
+      - id: room
+        text: The man had made the place of prayer too crowded for others.
+        feedback: The report is about his words, not about space.
+      - id: loud
+        text: The man had only spoken too softly to be heard by others.
+        feedback: The report says he called out. Look at what he asked for.
+      unsure: Think about the small ring and the wide ring.
+      hint: What was inside the man's wish?
+    - id: hd-g05.u5.ca.3
+      goal: hd-g05.u5.o19
+      kind: source
+      show: h:bukhari-6010
+      rationale: Reading report 6010 to choose what it supports.
+      type: choice
+      prompt: Read report 6010. Which wish fits it best?
+      options:
+      - id: all
+        text: May mercy reach me and other people too.
+        correct: true
+        feedback: Yes. It does not shut others out.
+      - id: me
+        text: May mercy reach me and nobody else.
+        feedback: This narrows the wish, like the man did.
+      - id: none
+        text: May nobody ask for mercy at all.
+        feedback: The report does not tell anyone to stop asking.
+      unsure: What did the man leave out?
+      hint: Look for the wish with room in it.
+    - id: hd-g05.u5.ca.4
+      goal: hd-g05.u5.o20
+      kind: apply
+      rationale: A fair and kind choice in a new case.
+      type: choice
+      prompt: One ball, two players. Kim has not played yet and is shy. What is a kind, fair plan?
+      options:
+      - id: turn
+        text: Give Kim a turn and invite Kim gently.
+        correct: true
+        feedback: Yes. It gives a share and shows care.
+      - id: wait
+        text: Let the other player go on until Kim asks loudly.
+        feedback: A shy player may never ask. That is not a fair share.
+      - id: keep
+        text: Take the ball away so that neither of them plays.
+        feedback: Nobody gets a turn, and nobody is cared for.
+      unsure: Ask who has had a turn, and who needs care.
+      hint: A good plan answers two questions.
+    - id: hd-g05.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at leaving others out of a kind wish.
+      type: choice
+      prompt: A made-up sports team writes a good luck note. Which note is the most generous?
+      options:
+      - id: both
+        text: Good luck to both teams and to the helpers.
+        correct: true
+        feedback: Yes. It leaves room for everyone there.
+      - id: ours
+        text: Good luck to our team, the only one that matters.
+        feedback: This leaves the others out.
+      - id: star
+        text: Good luck to our best player and to nobody else.
+        feedback: This is the narrowest note of all.
+      unsure: Who will be at the game?
+      hint: Count who is inside each note.
+  b:
+    id: hd-g05.u5.cb
+    title: Check B
+    items:
+    - id: hd-g05.u5.cb.1
+      goal: hd-g05.u5.o17
+      kind: recall
+      rationale: Recall of the request in lesson 17.
+      type: choice
+      prompt: For whom did the man in report 6010 ask mercy?
+      options:
+      - id: two
+        text: For himself and Prophet Muhammad only.
+        correct: true
+        feedback: Yes. He asked for it for nobody else.
+      - id: all
+        text: For everyone who was praying there.
+        feedback: He left the others out.
+      - id: family
+        text: For his own family and his friends.
+        feedback: The report does not name a family or friends.
+      unsure: Think of the small ring.
+      hint: It was a very small number of people.
+    - id: hd-g05.u5.cb.2
+      goal: hd-g05.u5.o20
+      kind: meaning
+      rationale: Meaning of justice from lesson 20.
+      type: choice
+      prompt: Which sentence says what justice means?
+      options:
+      - id: right
+        text: Being fair, so that each gets what is right.
+        correct: true
+        feedback: Yes. That is justice.
+      - id: same
+        text: Giving every person the very same thing, whatever they need.
+        feedback: Fair is not always the same. A slow reader may need longer.
+      - id: nice
+        text: Saying nice words so that nobody is upset.
+        feedback: Nice words are not enough to make a share fair.
+      unsure: Think of the paints and the sore wrist.
+      hint: Fair does not always mean equal.
+    - id: hd-g05.u5.cb.3
+      goal: hd-g05.u5.o18
+      kind: source
+      show: h:bukhari-6000
+      rationale: Checking a retelling against report 6000.
+      type: choice
+      prompt: Read report 6000. Which retelling keeps to it?
+      options:
+      - id: mare
+        text: By one part, creatures are kind, as a mare is careful with her young.
+        correct: true
+        feedback: Yes. It keeps the one part and the example.
+      - id: bird
+        text: By one part, a bird builds its nest very high in a tree.
+        feedback: The report does not speak of a bird.
+      - id: ten
+        text: Mercy was made in ten parts, and all ten came down.
+        feedback: The report gives other numbers.
+      unsure: Look for the animal and the numbers.
+      hint: Say only what the report says.
+    - id: hd-g05.u5.cb.4
+      goal: hd-g05.u5.o19
+      kind: apply
+      rationale: A generous wish in a new setting.
+      type: choice
+      prompt: Neighbours are planting a shared garden. Which wish is generous?
+      options:
+      - id: all
+        text: May the garden be good for everyone who passes.
+        correct: true
+        feedback: Yes. It reaches even people you do not know.
+      - id: mine
+        text: May the plants I put in grow the biggest.
+        feedback: This wish stops at your own plants.
+      - id: some
+        text: May the garden please only the people who dug it.
+        feedback: People who did not dig are shut out.
+      unsure: Who might walk past the garden?
+      hint: Look for the widest wish.
+    - id: hd-g05.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at leaving others out of a kind wish.
+      type: choice
+      prompt: A card for a class party says, "Fun for my table." How can it be made generous?
+      options:
+      - id: class
+        text: Change it to wish fun for every table.
+        correct: true
+        feedback: Yes. Every table is now inside the wish.
+      - id: name
+        text: Add your own name under it in big letters.
+        feedback: A name does not let anyone else in.
+      - id: one
+        text: Change it to wish fun for one other person only.
+        feedback: It is a little wider, but most are still outside.
+      unsure: Which tables are not in the wish?
+      hint: Make room for the whole class.
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}

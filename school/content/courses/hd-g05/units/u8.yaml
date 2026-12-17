@@ -1,0 +1,245 @@
+id: hd-g05.u8
+number: 8
+slug: unit-8
+title: Find, say, use
+question: How do you use a report in a new case?
+intro: |
+  Now you put the skills together. You find a report by its reference. You say what it teaches with care. Then you use it in a new case, and get a card ready for the exhibition.
+lessons: [hd-g05.u8.l29, hd-g05.u8.l30, hd-g05.u8.l31, hd-g05.u8.l32]
+likely_error: "Using a saying with no reference."
+repair: "Ask for the collection and the number. Without them, a reader cannot find the report."
+summary_points:
+  - "A reference gives the collection and the number of a report."
+  - "Say what happened and what was taught, without stretching it."
+  - "Use the idea in a new case, and keep the report's words and your use apart."
+  - "The collector gathered the book. The narrator told the report."
+key_visual: hd-g05-u8-find-say-use
+handout:
+  title: The exhibit card
+  task: |
+    Make a card with five lines: collection, number, narrator, my own words and a new case. Fill it in for one report from this unit.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u8.inv
+  title: One card for the exhibition
+  minutes: 20
+  brief: "Prepare one reference card a visitor can use. It needs a way to find the report, your own words, and one new case."
+  steps:
+    - id: find
+      title: Find it
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-6013"
+          teach: |
+            Jarir ibn Abdullah narrated this in Sahih al-Bukhari, number 6013. A person who shows no mercy will not be shown mercy.
+        - type: choice
+          id: missing
+          evidence: guided
+          prompt: "A card says: A wise saying about mercy. What is missing to find it?"
+          options:
+            - { id: ref, text: "The collection and the number.", correct: true, feedback: "Yes. Without them, nobody can find the report." }
+            - { id: colour, text: "A nice colour.", feedback: "Colour cannot lead a reader to a book." }
+            - { id: name, text: "The reader's name.", feedback: "The reader's name does not point to the report." }
+          unsure: Could you find it with only those words?
+          hint: Think of an address for a report.
+    - id: say
+      title: Say it
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-5997"
+          teach: |
+            Abu Hurayrah narrated this in Sahih al-Bukhari, number 5997. A man said he had never kissed his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+        - type: sort
+          id: stretch
+          evidence: guided
+          prompt: Which lines are careful and which are stretched?
+          categories:
+            - { id: ok, label: Careful }
+            - { id: no, label: Stretched }
+          items:
+            - { id: s1, text: "A man spoke of never kissing his children.", category: ok, feedback: "This is what happened." }
+            - { id: s2, text: "All fathers never kiss their children.", category: no, feedback: "All fathers is far too big." }
+            - { id: s3, text: "Mercy and being shown mercy are linked.", category: ok, feedback: "That is the teaching." }
+            - { id: s4, text: "Kisses are the only kind of mercy.", category: no, feedback: "The report does not say only." }
+          hint: Look for words like all and only.
+    - id: card
+      title: Make the card
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A pupil made a card for report 2296."
+          moves:
+            - { label: Find, text: "Sahih al-Bukhari 2296, narrated by Jabir ibn Abdullah." }
+            - { label: Say, text: "A promise of money was kept later by Abu Bakr." }
+            - { label: Use, text: "When I say I will help, I try to do it." }
+        - type: teachback
+          id: card
+          prompt: "Make your own card for report 6013. Write the reference, your own words and one new case."
+          model: |
+            Sahih al-Bukhari 6013, narrated by Jarir ibn Abdullah. Someone who does not show mercy will not be shown mercy. A new case: I wait for a friend who walks slowly.
+          criteria:
+            - "It names the collection and number."
+            - "It says the meaning without stretching it."
+            - "The new case shows one kind act."
+        - type: choice
+          id: check-card
+          evidence: independent
+          prompt: "A card gives a kind saying but no reference. What should you do before you use it?"
+          options:
+            - { id: ask, text: "Ask for the collection and the number.", correct: true, feedback: "Yes. Then you can find it." }
+            - { id: use, text: "Use it because it sounds good.", feedback: "A good sound does not tell you where it is written." }
+            - { id: number, text: "Add any number to make it look complete.", feedback: "A made-up number would mislead readers." }
+          unsure: How would a visitor find the saying?
+          hint: Think about what a visitor needs to look it up.
+          retry:
+            prompt: "A new one. A card shows only a number, 6010. What is needed?"
+            options:
+              - { id: book, text: "The name of the collection.", correct: true, feedback: "Yes. The number alone is not enough." }
+              - { id: none, text: "Nothing, the number is enough.", feedback: "Other books may have that number too." }
+              - { id: size, text: "The size of the card.", feedback: "Card size does not help find the report." }
+  product: "One exhibit card with a reference, your own words and a new case."
+  self_check:
+    - "My card names the collection and number."
+    - "My words are my own, with no quotation marks."
+    - "My new case shows a kind act."
+    - "I added nothing to the report."
+  paper: "Draw a card shape. Write the reference at the top, your own words in the middle, and draw your new case below."
+checks:
+  a:
+    id: hd-g05.u8.ca
+    title: Check A
+    items:
+      - id: hd-g05.u8.ca.1
+        goal: hd-g05.u8.o29
+        kind: recall
+        rationale: "Recall from lesson 29 of what a reference needs."
+        type: choice
+        prompt: "What does a reference for a report need?"
+        options:
+          - { id: both, text: "The collection and the number.", correct: true, feedback: "Yes. Both lead a reader there." }
+          - { id: num, text: "Only the number.", feedback: "A number alone does not say which book." }
+          - { id: name, text: "Only the narrator's name.", feedback: "One narrator told many reports." }
+        unsure: Think of the shelf of books.
+        hint: A reader must know which book and where in it.
+      - id: hd-g05.u8.ca.2
+        goal: hd-g05.u8.o30
+        kind: meaning
+        rationale: "Meaning of stretching a report, from lesson 30."
+        type: choice
+        prompt: "What does it mean to stretch a report?"
+        options:
+          - { id: more, text: "To make it say more than it does.", correct: true, feedback: "Yes. Words like every or always can stretch." }
+          - { id: shorter, text: "To make it shorter.", feedback: "Short is not stretched." }
+          - { id: louder, text: "To read it aloud.", feedback: "Reading aloud changes nothing." }
+        unsure: Think about words like every and always.
+        hint: Think of making something bigger than it is.
+      - id: hd-g05.u8.ca.3
+        goal: hd-g05.u8.o32
+        kind: source
+        show: "h:bukhari-6010"
+        rationale: "Source use from lesson 32: saying what report 6010 says without adding to it."
+        type: choice
+        prompt: "Which paraphrase of the report shown is careful?"
+        options:
+          - { id: good, text: "A man narrowed a wish for mercy, and was told mercy is very wide.", correct: true, feedback: "Yes. It keeps both parts of the report." }
+          - { id: shout, text: "Nobody may ever pray for themselves.", feedback: "This stretches the report far too much." }
+          - { id: team, text: "The man wanted mercy for his team.", feedback: "No team is named in the report." }
+        unsure: Who did the man name, and what was said after?
+        hint: Look for what the man limited.
+      - id: hd-g05.u8.ca.4
+        goal: hd-g05.u8.o31
+        kind: apply
+        rationale: "Applying mercy from lessons 31 to a new case."
+        type: choice
+        prompt: "A classmate cannot find their water bottle. Which choice uses the idea of mercy?"
+        options:
+          - { id: help, text: "Help them look, and tell a teacher if needed.", correct: true, feedback: "Yes. It meets their need with care." }
+          - { id: tease, text: "Say they are careless.", feedback: "That adds hurt to their trouble." }
+          - { id: ignore, text: "Carry on, since it is not yours.", feedback: "Mercy notices another person's need." }
+        unsure: Who has a trouble right now?
+        hint: Find the need and meet it gently.
+      - id: hd-g05.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, a saying with no reference."
+        type: choice
+        prompt: "A poster says: Be gentle, from an old saying. A visitor asks where it is written. What is fair to say?"
+        options:
+          - { id: honest, text: "I do not know yet. I will need a collection and number.", correct: true, feedback: "Yes. It is honest and tells what to find." }
+          - { id: claim, text: "It is in Sahih al-Bukhari, I am sure.", feedback: "Without a number you cannot check it." }
+          - { id: invent, text: "It is number 6013.", feedback: "Report 6013 is about mercy. Do not borrow its number." }
+        unsure: Do you have a book and a number?
+        hint: Say only what you can check.
+  b:
+    id: hd-g05.u8.cb
+    title: Check B
+    items:
+      - id: hd-g05.u8.cb.1
+        goal: hd-g05.u8.o30
+        kind: recall
+        rationale: "Recall from lesson 30 of the two things to say about a report."
+        type: choice
+        prompt: "When you tell a friend about a report, what two things help?"
+        options:
+          - { id: both, text: "What happened, and what was taught.", correct: true, feedback: "Yes. Moment first, teaching next." }
+          - { id: like, text: "Whether you like it, and why.", feedback: "That is your opinion." }
+          - { id: length, text: "How long it is, and its page.", feedback: "These do not tell the meaning." }
+        unsure: Think of Kareem and his friend.
+        hint: One is about the moment, one about the lesson of it.
+      - id: hd-g05.u8.cb.2
+        goal: hd-g05.u8.o31
+        kind: meaning
+        rationale: "Meaning of applying an idea, from lesson 31."
+        type: choice
+        prompt: "What does it mean to apply an idea from a report?"
+        options:
+          - { id: use, text: "To use it in a new situation.", correct: true, feedback: "Yes. The idea travels to a new case." }
+          - { id: change, text: "To change what the report says.", feedback: "The report stays the same." }
+          - { id: copy, text: "To copy its words.", feedback: "Copying is not using." }
+        unsure: Think of the bridge picture.
+        hint: Ask where the idea goes next.
+      - id: hd-g05.u8.cb.3
+        goal: hd-g05.u8.o29
+        kind: source
+        show: "h:bukhari-2296"
+        rationale: "Source use from lesson 29: reading a reference and a narrator."
+        type: choice
+        prompt: "Which card would lead a reader to the report shown?"
+        options:
+          - { id: good, text: "Sahih al-Bukhari, number 2296, narrated by Jabir ibn Abdullah.", correct: true, feedback: "Yes. It gives book, number and narrator." }
+          - { id: num, text: "Number 2296 only.", feedback: "The collection is missing." }
+          - { id: abu, text: "Sahih al-Bukhari, narrated by Abu Bakr.", feedback: "Jabir is the narrator, and the number is missing." }
+        unsure: Which card gives both book and number?
+        hint: Check each card for a book and a number.
+      - id: hd-g05.u8.cb.4
+        goal: hd-g05.u8.o32
+        kind: apply
+        rationale: "The whole task in a new setting: find, say and use."
+        type: order
+        prompt: "Put the steps of the whole task in order."
+        items:
+          - { id: find, text: "Find the report by its book and number." }
+          - { id: read, text: "Read it, and see who narrated it." }
+          - { id: say, text: "Say its meaning in your own words." }
+          - { id: use, text: "Use the idea in a new case." }
+        orders:
+          - [find, read, say, use]
+        why: "You must find it before you can read it, and understand it before you use it."
+        hint: Which step must happen before you can read the report?
+      - id: hd-g05.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a saying without a reference."
+        type: choice
+        prompt: "A friend wants to add a saying to the exhibit with no book or number. What do you do?"
+        options:
+          - { id: wait, text: "Wait to add it until you know the collection and number.", correct: true, feedback: "Yes. Visitors can then check it." }
+          - { id: add, text: "Add it, since it sounds kind.", feedback: "A kind sound does not show where it is written." }
+          - { id: fake, text: "Make up a number to fill the space.", feedback: "That would mislead visitors." }
+        unsure: Could a visitor find it?
+        hint: Think about what a visitor needs.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

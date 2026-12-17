@@ -1,0 +1,245 @@
+id: hd-g05.u7
+number: 7
+slug: unit-7
+title: Say it with care
+question: How do you say a report in your own words?
+intro: |
+  You can share a report without copying it. In this unit you keep every part and add nothing. You also learn why your own words take no quotation marks. Then you check a paraphrase about mercy.
+lessons: [hd-g05.u7.l25, hd-g05.u7.l26, hd-g05.u7.l27, hd-g05.u7.l28]
+likely_error: "Adding a reason that the report does not give."
+repair: "Say only what the report says. If the report gives no why, your paraphrase gives none."
+summary_points:
+  - "A paraphrase says the meaning in your own words."
+  - "Keep every part of the report, and add nothing."
+  - "Quotation marks mean exact words, so your own words go without them."
+  - "Check your paraphrase part by part against the report."
+key_visual: hd-g05-u7-three-checks
+handout:
+  title: The three-check card
+  task: |
+    Make a card with three lines: Kept every part. Added nothing. No quotation marks. Write your own words for Sahih al-Bukhari 6013 below it. Then tick each line after you check.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g05.u7.inv
+  title: Check a friend's card
+  minutes: 20
+  brief: "A made-up friend, Rami, has written two paraphrases. Find what he lost or added, fix them, and make a check card."
+  steps:
+    - id: keep
+      title: Find the lost part
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-6013"
+          teach: |
+            Jarir ibn Abdullah narrated this in Sahih al-Bukhari, number 6013. A person who shows no mercy will not be shown mercy.
+        - type: choice
+          id: lost
+          evidence: guided
+          prompt: "Rami writes: Mercy is important. What did he lose?"
+          options:
+            - { id: both, text: "Both parts: not showing mercy, and not being shown it.", correct: true, feedback: "Yes. His sentence names the topic only." }
+            - { id: word, text: "Nothing, because the word mercy is there.", feedback: "One word is not the whole meaning." }
+            - { id: num, text: "Only the number 6013.", feedback: "The number helps find it. The meaning is still missing." }
+          unsure: Count the parts of the report, then count his.
+          hint: A topic word is not a meaning.
+    - id: added
+      title: Find the added idea
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-5997"
+          teach: |
+            Abu Hurayrah narrated this in Sahih al-Bukhari, number 5997. A man said he had never kissed his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+        - type: sort
+          id: parts
+          evidence: guided
+          prompt: Sort what Rami wrote.
+          categories:
+            - { id: in, label: In the report }
+            - { id: added, label: Added }
+          items:
+            - { id: a1, text: "A man had ten children.", category: in, feedback: "The report says this." }
+            - { id: a2, text: "He was too tired to kiss them.", category: added, feedback: "No reason is given." }
+            - { id: a3, text: "He had never kissed them.", category: in, feedback: "This is part of the report." }
+            - { id: a4, text: "Everyone who saw it cried.", category: added, feedback: "The report says nothing about this." }
+          hint: Look for each sentence in the report above.
+    - id: fix
+      title: Fix and write
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One pupil fixed a friend's card about returning a book."
+          moves:
+            - { label: Lost part, text: "The friend left out that the book must come back on Friday." }
+            - { label: Added part, text: "The friend added that the teacher would be angry." }
+            - { label: Fixed, text: "Bring the book back on Friday." }
+        - type: teachback
+          id: fixed
+          prompt: "Now write your own paraphrase of report 6013 on your card. Then check it."
+          model: |
+            Jarir ibn Abdullah narrated that someone who does not show mercy will not be shown mercy. This is in Sahih al-Bukhari, number 6013. I wrote it in my own words.
+          criteria:
+            - "It keeps both parts."
+            - "It adds no reason or feeling."
+            - "It has no quotation marks around my own words."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "Rami adds: because he was busy. Where should it go?"
+          options:
+            - { id: out, text: "Leave it out, since the report gives no reason.", correct: true, feedback: "Yes. A paraphrase adds nothing." }
+            - { id: keep, text: "Keep it, because it helps explain.", feedback: "It explains something the report does not say." }
+            - { id: marks, text: "Keep it inside quotation marks.", feedback: "Marks would claim exact words. It is not in the report at all." }
+          unsure: Is the reason in the report?
+          hint: Search the report for the why.
+          retry:
+            prompt: "A new one. Rami writes: the man was sad about it. What do you do?"
+            options:
+              - { id: cut, text: "Take it out. No feeling is given.", correct: true, feedback: "Yes. The report does not say how he felt." }
+              - { id: soften, text: "Change it to a little sad.", feedback: "A smaller feeling is still added." }
+              - { id: keep, text: "Keep it because it is kind.", feedback: "Kind wording can still add something." }
+  product: "A checked paraphrase card with three ticks."
+  self_check:
+    - "My paraphrase keeps both parts."
+    - "I added no reason, feeling or place."
+    - "My own words have no quotation marks."
+    - "I wrote the collection and number."
+  paper: "Copy Rami's two sentences onto a sheet. Cross out what was added, write what was lost, then write your own card."
+checks:
+  a:
+    id: hd-g05.u7.ca
+    title: Check A
+    items:
+      - id: hd-g05.u7.ca.1
+        goal: hd-g05.u7.o25
+        kind: recall
+        rationale: "Recall from lesson 25 of what a paraphrase keeps."
+        type: choice
+        prompt: "What must a paraphrase keep?"
+        options:
+          - { id: parts, text: "Every part of the meaning.", correct: true, feedback: "Yes. New words, same meaning." }
+          - { id: words, text: "Every single word.", feedback: "That would be copying, not paraphrasing." }
+          - { id: one, text: "Only the first part.", feedback: "Then the meaning is cut short." }
+        unsure: Think about the puzzle with a gap.
+        hint: A paraphrase changes words but not something else.
+      - id: hd-g05.u7.ca.2
+        goal: hd-g05.u7.o27
+        kind: meaning
+        rationale: "Meaning of quotation marks, from lesson 27."
+        type: choice
+        prompt: "What do quotation marks around words tell a reader?"
+        options:
+          - { id: exact, text: "These are the exact words.", correct: true, feedback: "Yes. They promise the words are exact." }
+          - { id: important, text: "These words are important.", feedback: "Marks are not for showing importance." }
+          - { id: own, text: "The writer made these up.", feedback: "They usually claim someone else's exact words." }
+        unsure: Think of the coach example.
+        hint: Think about what a reader believes when they see them.
+      - id: hd-g05.u7.ca.3
+        goal: hd-g05.u7.o28
+        kind: source
+        show: "h:bukhari-7376"
+        rationale: "Source use from lesson 28: paraphrasing report 7376 without narrowing it."
+        type: choice
+        prompt: "Which paraphrase of the report shown keeps its meaning?"
+        options:
+          - { id: good, text: "Allah does not show mercy to one who shows none to people.", correct: true, feedback: "Yes. Both parts are kept and nothing is added." }
+          - { id: family, text: "Allah does not show mercy to one who is unkind to family.", feedback: "Family is too small. The report says people." }
+          - { id: busy, text: "Allah does not show mercy to busy people.", feedback: "Being busy is not in the report." }
+        unsure: Who does the report say should receive mercy?
+        hint: Compare who is named in each option with the report.
+      - id: hd-g05.u7.ca.4
+        goal: hd-g05.u7.o26
+        kind: apply
+        rationale: "Applying lesson 26 to a new message: spot the addition."
+        type: choice
+        prompt: "A card says: Practice starts at four. A pupil says: Practice starts at four because the hall is busy earlier. What was added?"
+        options:
+          - { id: why, text: "A reason about the hall.", correct: true, feedback: "Yes. The card gives no reason." }
+          - { id: time, text: "The time four.", feedback: "The time is on the card." }
+          - { id: start, text: "The word starts.", feedback: "The card says it starts." }
+        unsure: Which words are not on the card?
+        hint: Look for words that explain why.
+      - id: hd-g05.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, adding a reason."
+        type: choice
+        prompt: "A note says: Ana stayed home today. Which retelling adds nothing?"
+        options:
+          - { id: plain, text: "Today Ana was at home.", correct: true, feedback: "Yes. Same fact, new words." }
+          - { id: ill, text: "Today Ana stayed home because she was ill.", feedback: "The note gives no reason." }
+          - { id: fun, text: "Today Ana enjoyed a day at home.", feedback: "The note does not say how she felt." }
+        unsure: Does the note say why?
+        hint: Look for a why or a feeling that the note does not give.
+  b:
+    id: hd-g05.u7.cb
+    title: Check B
+    items:
+      - id: hd-g05.u7.cb.1
+        goal: hd-g05.u7.o26
+        kind: recall
+        rationale: "Recall from lesson 26 of what an added idea is."
+        type: choice
+        prompt: "What is an added idea?"
+        options:
+          - { id: extra, text: "Something the report does not say.", correct: true, feedback: "Yes. A reteller put it in." }
+          - { id: new, text: "Any new word you use.", feedback: "New words are fine if the meaning stays." }
+          - { id: part, text: "A part of the report.", feedback: "That belongs to the report." }
+        unsure: Think of the extra lemon.
+        hint: Think about what was in the second bowl but not in the first.
+      - id: hd-g05.u7.cb.2
+        goal: hd-g05.u7.o25
+        kind: meaning
+        rationale: "Meaning of paraphrase, from lesson 25."
+        type: choice
+        prompt: "To paraphrase a report means to"
+        options:
+          - { id: own, text: "say its meaning in your own words.", correct: true, feedback: "Yes. Meaning kept, words new." }
+          - { id: copy, text: "copy it letter by letter.", feedback: "That is copying." }
+          - { id: judge, text: "decide whether you like it.", feedback: "Liking it is not the task." }
+        unsure: Think about what changes and what stays.
+        hint: Ask what stays the same and what becomes yours.
+      - id: hd-g05.u7.cb.3
+        goal: hd-g05.u7.o27
+        kind: source
+        show: "h:bukhari-6013"
+        rationale: "Source use from lesson 27: own words take no quotation marks."
+        type: choice
+        prompt: "Mo writes a meaning of the report shown, in his own words. How should he present it?"
+        options:
+          - { id: plain, text: "Without quotation marks, with the collection and number.", correct: true, feedback: "Yes. It is honest and easy to check." }
+          - { id: marks, text: "Inside quotation marks, as exact words.", feedback: "They are not exact words." }
+          - { id: none, text: "With no number or book.", feedback: "Then nobody can find it." }
+        unsure: Are these his words or exact ones?
+        hint: Think about whether a reader can check it.
+      - id: hd-g05.u7.cb.4
+        goal: hd-g05.u7.o28
+        kind: apply
+        rationale: "Applying lesson 28's checks to a fresh sentence."
+        type: sort
+        prompt: "A sign says: People who do not water the plant will see it droop. Sort the retellings."
+        categories:
+          - { id: pass, label: Passes the check }
+          - { id: fail, label: Fails the check }
+        items:
+          - { id: p1, text: "If the plant gets no water, it droops.", category: pass, feedback: "The cause and the result are kept." }
+          - { id: p2, text: "The plant droops because it is sad.", category: fail, feedback: "A feeling was added." }
+          - { id: p3, text: "Plants are green.", category: fail, feedback: "Both parts are gone." }
+          - { id: p4, text: "Without water from people, the plant droops.", category: pass, feedback: "Both parts stay, in new words." }
+        hint: Ask if each retelling keeps the cause and the result, and nothing more.
+      - id: hd-g05.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, a well-meant added reason."
+        type: choice
+        prompt: "Your friend says: the sign says keep quiet, because the baby is asleep. The sign says only: Keep quiet. What do you say?"
+        options:
+          - { id: cut, text: "Let us say only what the sign says.", correct: true, feedback: "Yes. A likely reason is still an added one." }
+          - { id: keep, text: "Keep it, since it is probably right.", feedback: "Probably is not the same as written." }
+          - { id: bigger, text: "Say all noise is bad everywhere.", feedback: "That stretches the sign much further." }
+        unsure: What exactly is written on the sign?
+        hint: Compare the friend's words with the sign's words.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

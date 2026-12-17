@@ -1,0 +1,143 @@
+id: hd-g05.u8.l31
+unit: hd-g05.u8
+number: 31
+slug: use-it-in-a-new-case
+title: A bench in the garden
+question: How do you use it in a new case?
+outcome:
+  id: hd-g05.u8.o31
+  can: apply mercy from a report to a new case
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: apply, term: apply, plain: "to use an idea in a new situation" }
+  - { id: case, term: case, plain: "a small story about a situation to think through" }
+sources: ["h:bukhari-6013", "h:bukhari-5997"]
+
+steps:
+  - id: open
+    title: Who is on the bench
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At break, a new pupil sits alone on a bench. Two other children are playing with a ball nearby. One of them, Sami, looks over and stops.
+      - type: text
+        text: |
+          Sami remembers two reports about mercy that he has heard. He wonders whether they can help him now.
+      - type: figure
+        asset: hd-g05-pic-garden-bench
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could Sami do that shows mercy?
+        options:
+          - { id: ask, text: "Walk over and ask if the pupil would like to join.", correct: true, feedback: "Yes. It notices a person and offers a place, without pushing." }
+          - { id: stare, text: "Keep looking but say nothing.", feedback: "Noticing is a start. Mercy also does something kind." }
+          - { id: force, text: "Pull the pupil into the game at once.", feedback: "Mercy listens. The pupil may want a moment first." }
+        unsure: Think about how a new person might like to be welcomed.
+        hint: A kind act cares what the other person would like.
+
+  - id: read
+    title: Read two reports
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-6013"
+        teach: |
+          Jarir ibn Abdullah narrated this in Sahih al-Bukhari, number 6013. A person who shows no mercy will not be shown mercy.
+      - type: source
+        ref: "h:bukhari-5997"
+        teach: |
+          Abu Hurayrah narrated this in Sahih al-Bukhari, number 5997. Prophet Muhammad kissed al-Hasan ibn Ali. A man said he had never kissed his ten children. Prophet Muhammad said that whoever shows no mercy is shown none.
+      - type: text
+        text: |
+          Neither report talks about a bench. To *apply* the idea, ask what mercy would look like in this *case*. Keep the report's idea and add no new rule.
+      - type: gloss
+        term: apply
+      - type: gloss
+        term: case
+      - type: text
+        text: |
+          Using a report does not mean changing it. The report keeps its words. You bring a new situation and ask what kindness fits.
+      - type: figure
+        asset: hd-g05-u8-bridge
+      - type: example
+        title: A worked example
+        setup: "A classmate drops a box of crayons, and they roll everywhere."
+        moves:
+          - { label: The idea, text: "The reports link showing mercy with being shown mercy." }
+          - { label: The case, text: "Someone has a small trouble right now." }
+          - { label: The use, text: "Help pick them up. Do not laugh." }
+      - type: safety
+        title: If someone is being hurt
+        text: |
+          If a child is being hurt or feels unsafe, tell a trusted adult straight away. Kindness does not mean you must handle it alone.
+
+  - id: try
+    title: Sort the choices
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Here are some moments from a school day. Ask of each one whether it helps another person.
+      - type: sort
+        id: acts
+        evidence: guided
+        prompt: Which choices use the idea of mercy?
+        categories:
+          - { id: mercy, label: Shows mercy }
+          - { id: not, label: Does not show mercy }
+        items:
+          - { id: i1, text: "Holding the door for someone carrying a big box.", category: mercy, feedback: "It meets a need with care." }
+          - { id: i2, text: "Laughing when a friend gets a sum wrong.", category: not, feedback: "Laughing at a slip hurts. A kind word helps." }
+          - { id: i3, text: "Waiting while a slow walker catches up.", category: mercy, feedback: "Waiting gives the person room." }
+          - { id: i4, text: "Keeping the only spare pencil hidden.", category: not, feedback: "Someone else still has no pencil." }
+        hint: Ask whether the choice helps the other person or leaves them alone.
+      - type: choice
+        id: claim
+        evidence: guided
+        prompt: "A pupil says: the report says to share your bench. Is that right?"
+        options:
+          - { id: apply, text: "No. It speaks of mercy, and sharing a bench is one way to use it.", correct: true, feedback: "Yes. The use is yours. The report's words are about mercy." }
+          - { id: yes, text: "Yes, because the report is about benches.", feedback: "No bench is named in either report." }
+          - { id: nouse, text: "No, so the report cannot help at all.", feedback: "It can help. Mercy is an idea that fits many places." }
+        unsure: Did either report mention a bench?
+        hint: Separate what the report says from how you use it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: lost
+        evidence: independent
+        prompt: "A visitor looks lost in the school hall. Which choice applies mercy well?"
+        options:
+          - { id: help, text: "Kindly offer to take them to a teacher.", correct: true, feedback: "Yes. It helps and keeps you safe with a grown-up." }
+          - { id: walk, text: "Walk past quickly, since it is not your job.", feedback: "Mercy notices. A teacher can help even if you are busy." }
+          - { id: laugh, text: "Point and laugh that they are lost.", feedback: "That would hurt. Think about how they feel." }
+        reason:
+          prompt: How does your choice use the report?
+          options:
+            - { id: idea, text: "It takes the idea of mercy into a new place.", correct: true, feedback: "Yes. That is what applying means." }
+            - { id: said, text: "The report tells us to walk visitors to a teacher.", feedback: "The report says nothing about visitors." }
+            - { id: win, text: "It makes you look good.", feedback: "Looking good is not what the report speaks about." }
+        unsure: What is the visitor's trouble?
+        hint: Find the person who needs something, then think of a safe help.
+        retry:
+          prompt: "A new one. A child in a wheelchair cannot reach a book on a high shelf. What applies mercy?"
+          options:
+            - { id: ask, text: "Ask which book, and get it or a grown-up.", correct: true, feedback: "Yes. It asks first and then helps." }
+            - { id: take, text: "Choose a book for them without asking.", feedback: "They know which book they want. Ask first." }
+            - { id: leave, text: "Leave them to manage alone.", feedback: "Help offered kindly is a way to show mercy." }
+
+recall:
+  - { id: hd-g05.u8.l31.r1, q: "What does it mean to apply an idea?", a: "To use it in a new situation." }
+  - { id: hd-g05.u8.l31.r2, q: "What do reports 6013 and 5997 both link together?", a: "Showing mercy and being shown mercy." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a bridge between two cliffs. On one side, write the idea of mercy and its reference. On the other, draw a new case. On the bridge, write one kind act.

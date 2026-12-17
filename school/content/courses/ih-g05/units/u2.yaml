@@ -1,0 +1,302 @@
+id: ih-g05.u2
+number: 2
+slug: unit-2
+title: The Umayyad time
+question: Who led in the Umayyad time, and from where?
+intro: In this unit you meet the Umayyad period. You find its centre at Damascus, follow a change on coins, and name two famous places that builders made.
+lessons:
+- ih-g05.u2.l5
+- ih-g05.u2.l6
+- ih-g05.u2.l7
+- ih-g05.u2.l8
+likely_error: Saying one ruler did everything.
+repair: Name the ruler the record names.
+summary_points:
+- The Umayyad period ran from 661 to 750 CE, with its capital at Damascus.
+- Damascus had the Barada river, a green oasis and a road across Syria.
+- Under Abd al-Malik coins came to carry Arabic writing.
+- Abd al-Malik ordered the Dome of the Rock. Al-Walid I built the Great Mosque of Damascus.
+key_visual: ih-g05-u2-four-facts
+handout:
+  title: A four-fact timeline
+  task: 'Draw a line from 661 to 750. Mark four facts on it. They are the start in 661, the Dome of the Rock, a dinar with writing and the Great Mosque. Write the ruler the record names beside each one. Use about where a date is not sure.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g05.u2.inv
+  title: A timeline with four facts
+  minutes: 20
+  brief: Sketch a timeline of the Umayyad period with four facts. Name the ruler for each fact where the record names one.
+  steps:
+  - id: ends
+    title: Draw the ends
+    minutes: 5
+    blocks:
+    - type: text
+      text: Draw a line. Write 661 CE at one end and 750 CE at the other. Above the line, write Damascus.
+    - type: choice
+      id: first
+      evidence: guided
+      prompt: Which fact goes near the start of the line?
+      options:
+      - id: m
+        text: Muawiya leads as the first Umayyad caliph.
+        correct: true
+        feedback: Yes. His years begin in 661.
+      - id: u
+        text: Umar II leads.
+        feedback: His years begin in 717, near the end.
+      - id: g
+        text: The Great Mosque is finished.
+        feedback: One source says about 715.
+      unsure: Which fact has the year 661?
+      hint: Find the smallest year.
+  - id: facts
+    title: Add the facts
+    minutes: 10
+    blocks:
+    - type: text
+      text: 'Add these: Muawiya begins, 661. The Dome of the Rock, 691 or 692, ordered by Abd al-Malik. A dinar with writing, about 696. The Great Mosque, begun about 706 by al-Walid I.'
+    - type: order
+      id: sequence
+      evidence: guided
+      prompt: Put the four facts in order.
+      items:
+      - id: mu
+        text: Muawiya begins.
+      - id: dome
+        text: The Dome of the Rock.
+      - id: coin
+        text: A dinar with writing.
+      - id: mosque
+        text: The Great Mosque is begun.
+      orders:
+      - - mu
+        - dome
+        - coin
+        - mosque
+      why: The years are 661, 691 or 692, about 696, and about 706.
+      hint: Compare the years.
+  - id: tell
+    title: Name the rulers
+    minutes: 5
+    blocks:
+    - type: teachback
+      id: explain
+      prompt: Say or write three sentences about your timeline.
+      model: Muawiya led first, from 661. Abd al-Malik ordered the Dome of the Rock. Al-Walid I built the Great Mosque of Damascus, begun about 706.
+      criteria:
+      - It names a ruler for at least two facts.
+      - It does not say one ruler did everything.
+      - It uses about for a date that is not sure.
+  product: A sketched timeline with four facts.
+  self_check:
+  - My line runs from 661 to 750.
+  - Four facts are on it.
+  - Each ruler is the one the record names.
+  paper: Do all the steps on one sheet. Draw the line, add four facts, and write three sentences under it.
+checks:
+  a:
+    id: ih-g05.u2.ca
+    title: Check A
+    items:
+    - id: ih-g05.u2.ca.1
+      goal: ih-g05.u2.o5
+      kind: recall
+      rationale: 'Recall of lesson 5: the years and capital.'
+      type: choice
+      prompt: When was the Umayyad period?
+      options:
+      - id: h
+        text: 661 to 750 CE.
+        correct: true
+        feedback: Yes. This matches the record.
+      - id: e
+        text: 632 to 661 CE.
+        feedback: Those are the first four caliphs' years.
+      - id: l
+        text: 750 to 1258 CE.
+        feedback: That is after the Umayyad time.
+      unsure: Which years did the unit give for the family?
+      hint: The period began when the first four caliphs' years ended.
+    - id: ih-g05.u2.ca.2
+      goal: ih-g05.u2.o6
+      kind: meaning
+      rationale: Meaning of 'oasis' in the account of Damascus.
+      type: choice
+      prompt: What is the Ghuta, near Damascus?
+      options:
+      - id: o
+        text: A green oasis made by water from the river.
+        correct: true
+        feedback: Yes. Water fed the fields there.
+      - id: m
+        text: A mountain with snow all year.
+        feedback: The lesson describes a green place.
+      - id: w
+        text: A wall round the city.
+        feedback: The Ghuta is not a wall.
+      unsure: What did irrigation make?
+      hint: Think of green fields.
+    - id: ih-g05.u2.ca.3
+      goal: ih-g05.u2.o7
+      kind: source
+      rationale: 'Source use: keeping to what the verse says, with no added claim about coins.'
+      show: q:96:4
+      type: choice
+      prompt: Read the verse. A pupil says it tells when Arabic coins began. What is the best reply?
+      options:
+      - id: n
+        text: It speaks of teaching by the pen, not of coin dates.
+        correct: true
+        feedback: Yes. No coin and no date appear in it.
+      - id: y
+        text: It gives the year 77 for the first coin.
+        feedback: No year is in the verse.
+      - id: z
+        text: It names Abd al-Malik as the one who teaches.
+        feedback: The verse does not name him.
+      unsure: What does the verse say happens by the pen?
+      hint: Look for a coin or a year in the words.
+    - id: ih-g05.u2.ca.4
+      goal: ih-g05.u2.o8
+      kind: apply
+      rationale: Application of lesson 8 to a new card.
+      type: choice
+      prompt: A card shows mosaic and says, "A dome inside two eight-sided walkways." Which place is it?
+      options:
+      - id: r
+        text: The Dome of the Rock in Jerusalem.
+        correct: true
+        feedback: Yes. The lesson described it that way.
+      - id: g
+        text: The Great Mosque of Damascus.
+        feedback: The mosque was described with a courtyard and prayer hall.
+      - id: m
+        text: The mosque of Prophet Muhammad in Madinah.
+        feedback: The lesson said only that it was built up.
+      unsure: Which place had eight-sided walkways?
+      hint: Think about who ordered each.
+    - id: ih-g05.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the unit''s likely error: one ruler did not do everything.'
+      type: choice
+      prompt: A museum guide says, "Abd al-Malik built the Great Mosque of Damascus." What do you say?
+      options:
+      - id: w
+        text: Al-Walid I built it. Abd al-Malik ordered the Dome of the Rock.
+        correct: true
+        feedback: Yes. Each place has its own ruler.
+      - id: y
+        text: That is right. He built all the buildings.
+        feedback: Different rulers are named for different works.
+      - id: n
+        text: No ruler is named for any building.
+        feedback: The record names rulers.
+      unsure: Which ruler goes with which place?
+      hint: Two rulers, two places.
+  b:
+    id: ih-g05.u2.cb
+    title: Check B
+    items:
+    - id: ih-g05.u2.cb.1
+      goal: ih-g05.u2.o5
+      kind: recall
+      rationale: 'Recall of lesson 5: the centre.'
+      type: choice
+      prompt: Where was the centre of the Umayyad period?
+      options:
+      - id: s
+        text: In Syria, at Damascus.
+        correct: true
+        feedback: Yes. Damascus was the capital.
+      - id: b
+        text: In Iraq, at Baghdad.
+        feedback: Baghdad was built after the Umayyad time.
+      - id: m
+        text: In Makkah.
+        feedback: Makkah was not the capital.
+      unsure: Which city was the capital?
+      hint: The centre was in Syria.
+    - id: ih-g05.u2.cb.2
+      goal: ih-g05.u2.o6
+      kind: meaning
+      rationale: Meaning of Damascus's place on a road.
+      type: choice
+      prompt: Damascus was a stop for caravans. What does that mean?
+      options:
+      - id: t
+        text: Groups of travellers passed through and paused there.
+        correct: true
+        feedback: Yes. A caravan is a group of travellers.
+      - id: w
+        text: Only the river could travel there.
+        feedback: Caravans are people and animals on roads.
+      - id: c
+        text: No one could leave the city.
+        feedback: A stop is a place to rest and go on.
+      unsure: What is a caravan?
+      hint: Think of travellers on a road.
+    - id: ih-g05.u2.cb.3
+      goal: ih-g05.u2.o7
+      kind: source
+      rationale: 'Source use: what the verse shown says and does not say.'
+      show: q:96:4
+      type: choice
+      prompt: Read the verse. Which sentence keeps to its words?
+      options:
+      - id: p
+        text: It speaks of teaching by the pen.
+        correct: true
+        feedback: Yes. These are the words shown.
+      - id: c
+        text: It speaks of coins with writing.
+        feedback: The verse shown does not mention coins.
+      - id: d
+        text: It speaks of the city of Damascus.
+        feedback: No city is named.
+      unsure: Which of the three words appear in the verse?
+      hint: Look for the word pen.
+    - id: ih-g05.u2.cb.4
+      goal: ih-g05.u2.o8
+      kind: apply
+      rationale: Application of lesson 8 to a new claim about dates.
+      type: choice
+      prompt: A poster says, "The Great Mosque was surely finished in 715." What is the fairer way?
+      options:
+      - id: o
+        text: One source says it was finished about 715.
+        correct: true
+        feedback: Yes. It shows where the date comes from.
+      - id: n
+        text: No date at all is known.
+        feedback: A date is given by one source.
+      - id: x
+        text: It was finished in 900.
+        feedback: That is after the Umayyad period.
+      unsure: What words show care about a date?
+      hint: Think of about and one source.
+    - id: ih-g05.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit's likely error with a different claim.
+      type: choice
+      prompt: A friend says, "One ruler changed the coins and built every building." What is right?
+      options:
+      - id: s
+        text: Several rulers did different things. Name each one.
+        correct: true
+        feedback: Yes. The record names who did what.
+      - id: y
+        text: One ruler did it all.
+        feedback: The records name different rulers.
+      - id: n
+        text: No ruler did anything.
+        feedback: The records name rulers and works.
+      unsure: How many rulers did the unit name?
+      hint: Think of Abd al-Malik and al-Walid I.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

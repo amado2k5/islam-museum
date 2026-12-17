@@ -1,0 +1,190 @@
+id: ih-g05.u7.l28
+unit: ih-g05.u7
+number: 28
+slug: what-a-route-map-shows
+title: Reading a route sketch
+question: What can a route map show, and not show?
+outcome:
+  id: ih-g05.u7.o28
+  can: use the key of a route sketch to say what it shows and what it cannot show
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sketch
+  term: sketch
+  plain: a simple drawing that shows the main idea, not every detail
+- id: key
+  term: key
+  plain: a small box that says what the marks on a map mean
+- id: estimate
+  term: estimate
+  plain: a careful best guess at a number or date
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A sketch on the desk
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Yusra has a sketch of the journey of Kalila and Dimna. There are boxes and arrows on it.
+
+      Her friend asks, "So, was this the road the book took?"
+  - type: figure
+    asset: ih-g05-pic-sketch-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think the arrows on a sketch like this show?
+    options:
+    - id: steps
+      text: The order of the language stages.
+      correct: true
+      feedback: Yes. The arrows show which stage came after which.
+    - id: road
+      text: The exact road walked by the people who carried the book.
+      feedback: The record names no road, so the arrows cannot show one.
+    - id: time
+      text: How many days the journey took.
+      feedback: No record here gives any number of days.
+    unsure: Think about what you know, and what nobody has told you.
+    hint: 'Look back at the gaps: the road and the carriers are not recorded.'
+- id: read
+  title: Read the sketch
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: sketch
+  - type: gloss
+    term: key
+  - type: text
+    text: A *sketch* is a simple drawing. Look at the *key* first. It says what each mark means.
+  - type: figure
+    asset: ih-g05-u7-route-sketch
+  - type: text
+    text: |-
+      This sketch shows India and Persia. It shows the Arabic book in its own box, because we do not know where it was made. Arrows show the order of the language stages.
+
+      The sketch cannot show the road the book took. It cannot show who carried it. It cannot show the exact years.
+  - type: text
+    text: A map is always a choice of what to show. A map of Baghdad's Round City from 1900 is a modern rebuilding. It was not measured in the year 762.
+  - type: gloss
+    term: estimate
+  - type: text
+    text: If we must give a date, we can give an *estimate*. We say "about 724" for the birth of Ibn al-Muqaffa. That is not the date of his translation.
+  - type: example
+    title: A worked example
+    setup: The sketch has a dashed box. What does that mean?
+    moves:
+    - label: Look
+      text: Find the dashed line in the key.
+    - label: Read
+      text: The key says dashed means the place is not known.
+    - label: Say
+      text: We do not know where the Arabic book was made.
+  - type: more
+    title: Where this comes from
+    text: The museum's records give no route, carriers or dates for the journey. The Round City record says the 1900 map is a modern reconstruction.
+    source: w:museum-records
+- id: try
+  title: Can it show this?
+  minutes: 2
+  blocks:
+  - type: sort
+    id: show
+    evidence: guided
+    prompt: Can this sketch show each thing?
+    categories:
+    - id: 'yes'
+      label: It can show this
+    - id: 'no'
+      label: It cannot show this
+    items:
+    - id: i1
+      text: Which language stage came before Arabic.
+      category: 'yes'
+      feedback: The arrows show the order of stages.
+    - id: i2
+      text: The road the book travelled.
+      category: 'no'
+      feedback: No road is recorded.
+    - id: i3
+      text: That the Arabic place is not known.
+      category: 'yes'
+      feedback: The dashed box shows this.
+    - id: i4
+      text: The year the book reached Persia.
+      category: 'no'
+      feedback: No year is recorded for that.
+    hint: Check the key, then look for the mark on the sketch.
+- id: new
+  title: Check a map
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zaid finds a bright map online. It has a thick red road from India to Baghdad and a date on every town. It gives no source.
+  - type: choice
+    id: map
+    evidence: independent
+    prompt: What is the careful thing to say about it?
+    options:
+    - id: ask
+      text: It looks very sure, but we need to know where its road and dates come from.
+      correct: true
+      feedback: Yes. A neat line is not proof. The source matters.
+    - id: 'true'
+      text: It must be right, because it has so many dates.
+      feedback: Many dates can still be guesses.
+    - id: copy
+      text: Copy the red road into your own sketch.
+      feedback: Without a source, copying would pass a guess on.
+    unsure: A bright line looks certain. What would make it really certain?
+    hint: Ask where each road and date comes from.
+    reason:
+      prompt: Why is that careful?
+      options:
+      - id: src
+        text: The museum records used here give no road for this book.
+        correct: true
+        feedback: Right. A new road would need its own source.
+      - id: red
+        text: Red lines are always wrong on maps.
+        feedback: The colour is not the problem. The missing source is.
+      - id: old
+        text: Old books cannot be mapped at all.
+        feedback: A sketch can show stages, as long as it says what is unsure.
+    retry:
+      prompt: A sketch has no key, and one box is dashed. What should you do first?
+      options:
+      - id: key
+        text: Ask for a key that says what the dashed line means.
+        correct: true
+        feedback: Yes. Marks need a key so they can be read.
+      - id: solid
+        text: Draw over the dashes to make them solid.
+        feedback: That would hide what may be unsure.
+      - id: guess
+        text: Decide the dashed box is the most important.
+        feedback: Nothing tells us that without a key.
+  - type: selfcheck
+    id: sketch-card
+    prompt: On paper, draw your own sketch of the three stages with a key.
+    criteria:
+    - My sketch has a key.
+    - It says it is not to scale.
+    - One mark shows something that is not known.
+recall:
+- id: ih-g05.u7.l28.r1
+  q: What does a key on a map do?
+  a: It says what each mark means.
+- id: ih-g05.u7.l28.r2
+  q: Name two things the route sketch cannot show.
+  a: The road the book took, who carried it, or the exact years.
+paper:
+  title: Without a screen
+  text: 'Draw three boxes: India, Persia and Arabic. Join them with arrows. Make the Arabic box dashed. Add a key that says dashed means place not known.'

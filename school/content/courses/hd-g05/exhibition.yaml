@@ -1,0 +1,56 @@
+id: hd-g05.exhibition
+title: A card that says where it came from
+minutes: 40
+intro: |
+  This is your last task. You find one report, name who narrated and who collected it, and say it in your own words. Then you use it in a new made-up case.
+
+  You work on paper. Nobody collects it. You can ask a grown-up you trust to read it with you.
+steps:
+  - title: Choose your cards.
+    text: "Pick one source card, one object card and one case card. Choose ones you can explain to a friend. About 5 minutes."
+  - title: Make the reference card.
+    text: "Write the book, the number and the narrator. Ask someone to check you can find it again. About 10 minutes."
+  - title: Say it your way.
+    text: "Write one or two sentences in your own words. Keep every main part and add nothing. About 10 minutes."
+  - title: Use it in a case.
+    text: "Say what the report would help you do in your case. Say what it does not say. About 5 minutes."
+  - title: Compare and improve.
+    text: "Read the two model answers. Change one sentence in yours. About 10 minutes."
+cards:
+  sources:
+    - { id: src-covenant, label: "Keep the covenant", ref: "q:17:34", prompt: "What does this verse say about promises?" }
+    - { id: src-mercy, label: "Mercy and a child", ref: "h:bukhari-5997", prompt: "What did Prophet Muhammad say about showing mercy?" }
+    - { id: src-wide, label: "A wide mercy", ref: "h:bukhari-6010", prompt: "What did Prophet Muhammad say to the man who narrowed mercy?" }
+    - { id: src-promise, label: "A promise kept", ref: "h:bukhari-2296", prompt: "Who kept a promise, and how?" }
+    - { id: src-kindness, label: "Justice and kindness", ref: "q:16:90", prompt: "What does this verse ask people to do?" }
+  places:
+    - { id: place-shelf, label: "A book shelf", prompt: "A shelf where books wait to be opened.", caution: "A shelf only holds books. The report is in the pages." }
+    - { id: place-ticket, label: "A library ticket", prompt: "A small card with a place to write a number.", caution: "The card only records. Check the book itself." }
+    - { id: place-lamp, label: "A reading lamp", prompt: "A lamp on a table where someone reads.", caution: "The lamp helps you see. It does not say what is true." }
+    - { id: place-box, label: "A box of seeds", prompt: "Seeds waiting to be planted and watered.", caution: "A box does not keep a promise. A person does." }
+  cases:
+    - { id: case-new, label: "The new pupil", prompt: "A new pupil sits alone at lunch. Your report is about mercy. What can you do?" }
+    - { id: case-water, label: "The watering promise", prompt: "You said you would water the class plant. A trip takes you away that day." }
+    - { id: case-crayon, label: "The dropped crayons", prompt: "A small child drops a box of crayons and looks upset." }
+    - { id: case-saying, label: "A saying with no source", prompt: "A classmate says a kind saying but gives no book or number." }
+example:
+  theme: "How can a report help with a kind choice?"
+  source: "al-Bukhari 6013, narrated by Jarir ibn Abdullah. In my words: a person who shows no mercy is not shown mercy."
+  place: "A library ticket. Label: it keeps the reference, so another reader can find the report."
+  case: "The new pupil. Label: I could ask them to join our table. The report does not name a table."
+  link: "The report speaks of mercy. The ticket helps others check it. The case shows one way to act."
+models:
+  - level: clear
+    label: "Al-Bukhari 6013. It says mercy goes with mercy. I would be kind to the new pupil."
+    comment: "A clear answer with a reference. It does not name the narrator."
+  - level: strong
+    label: "Al-Bukhari 6013, narrated by Jarir ibn Abdullah. In my words: who shows no mercy is shown none. With the new pupil, I would ask them to sit with us. The report does not say how, so this is my own idea."
+    comment: "It gives the reference and narrator, keeps the meaning and marks its own idea."
+rubric:
+  - { criterion: "Reference", look: "Are the book and number there?", clear: "Book and number.", strong: "Also the narrator." }
+  - { criterion: "Own words", look: "Does it keep the meaning?", clear: "Says the main point.", strong: "Keeps every part and adds nothing." }
+  - { criterion: "Use", look: "Is there a kind act in a case?", clear: "Names an act.", strong: "Says which part is its own idea." }
+  - { criterion: "Honesty", look: "Does it say what it does not know?", clear: "Admits one limit.", strong: "Says what the report does not say." }
+paper: "Fold a card in two. Write the reference on one side and your own words on the other. Draw one object under your case."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

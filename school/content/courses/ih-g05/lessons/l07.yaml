@@ -1,0 +1,134 @@
+id: ih-g05.u2.l7
+unit: ih-g05.u2
+number: 7
+slug: new-coins
+title: Writing on coins
+question: What changed on coins?
+outcome:
+  id: ih-g05.u2.o7
+  can: say that coins began to carry Arabic words in the time of Abd al-Malik
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: dinar, term: dinar, plain: "a gold coin" }
+  - { id: dirham, term: dirham, plain: "a silver coin" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A coin in your hand
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris holds a plain round token. "Coins can carry pictures or words," his aunt says. "Which would you choose?"
+      - type: figure
+        asset: ih-g05-pic-plain-coins
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think changed on Umayyad coins?
+        options:
+          - { id: words, text: "Arabic writing came onto them.", correct: true, feedback: "Yes. Under Abd al-Malik, coins carried Arabic writing." }
+          - { id: none, text: "Money was invented for the first time.", feedback: "Money existed before. The coins changed." }
+          - { id: paper, text: "Coins were swapped for paper notes.", feedback: "The change was in what the coins showed." }
+        unsure: "Think about what can be stamped on a coin."
+        hint: "Think about writing and pictures."
+  - id: read
+    title: Old coins and new
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Before the change, people used Byzantine gold coins and Persian silver coins. A gold coin is a *dinar*. A silver coin is a *dirham*.
+
+          Under Abd al-Malik, coins carried Arabic writing instead. He did not invent money. First there were some in-between coins, which showed a standing figure.
+
+          Then came a gold dinar with writing and no human figure. One is known from 77 AH, which is about 696 or 697 CE.
+
+          A coin is small, but it can carry a big change. It passed from hand to hand. So many people could see what it showed. That is why coins are good clues for historians.
+      - type: gloss
+        term: dinar
+      - type: gloss
+        term: dirham
+      - type: figure
+        asset: ih-g05-u2-coin-steps
+      - type: text
+        text: |
+          The reports give slightly different years: 75, 76 or 77 AH. So it is fair to say "about 696 CE" or "in Abd al-Malik's time".
+
+          Coins were not the only change. In the time of Abd al-Malik and al-Walid I, government records also began to be kept in Arabic. Some coins carry words from the Qur'an.
+      - type: example
+        title: A worked example
+        setup: "A friend says, \"Abd al-Malik made the first coin ever.\""
+        moves:
+          - { label: Check, text: "Byzantine and Persian coins came before." }
+          - { label: Fix, text: "He changed coins so they carried Arabic writing." }
+          - { label: Keep care, text: "Say \"about 696\", since reports differ by a year or two." }
+      - type: more
+        title: A coin in a museum
+        source: "w:museum-records"
+        text: |
+          A museum lists a gold dinar as 79 AH, which is 698 or 699 CE. A coin cannot tell us what one person bought with it.
+  - id: try
+    title: Order the changes
+    minutes: 3
+    blocks:
+      - type: order
+        id: coin-order
+        evidence: guided
+        prompt: Put the coin changes in order.
+        items:
+          - { id: old, text: "Byzantine gold and Persian silver coins are in use." }
+          - { id: middle, text: "Some in-between coins show a standing figure." }
+          - { id: words, text: "A gold dinar carries writing and no human figure." }
+        orders:
+          - [old, middle, words]
+        why: "The older coins came first. The in-between types came before the dinar with writing only."
+        hint: "Which came from before Abd al-Malik?"
+      - type: choice
+        id: fair
+        evidence: guided
+        prompt: Reports give 75, 76 and 77 AH. What is the fair way to say it?
+        options:
+          - { id: about, text: "About 696 CE, in Abd al-Malik's time.", correct: true, feedback: "Yes. About shows the small doubt." }
+          - { id: exact, text: "On one exact day, which we know for sure.", feedback: "The records do not give an exact day." }
+          - { id: never, text: "We cannot say anything at all.", feedback: "We can say a lot, with the word about." }
+        unsure: "What word shows that a date is close but not certain?"
+        hint: "Think about the word about."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A display shows two coins. One has a picture of a person. One has only writing.
+      - type: choice
+        id: display
+        evidence: independent
+        prompt: Which card could go beside the writing-only coin?
+        options:
+          - { id: change, text: "In Abd al-Malik's time, gold dinars began to carry writing.", correct: true, feedback: "Yes. This says what changed, and when." }
+          - { id: invent, text: "This coin proves money was invented in Damascus.", feedback: "Money was older. Nothing shows that." }
+          - { id: price, text: "This coin bought one loaf of bread.", feedback: "A coin cannot tell what someone bought with it." }
+        reason:
+          prompt: Why is that card fair?
+          options:
+            - { id: record, text: "It says only what the records report.", correct: true, feedback: "Yes. It adds no guesses." }
+            - { id: long, text: "It is the longest card.", feedback: "Length does not make a card true." }
+            - { id: guess, text: "It guesses something exciting.", feedback: "A fair card does not guess." }
+        unsure: "Which card stays close to the records?"
+        hint: "Look for guesses in the cards."
+        retry:
+          prompt: "Another one. A card says, \"Coins never had pictures before.\" What is fair?"
+          options:
+            - { id: not, text: "Some in-between coins did show a figure.", correct: true, feedback: "Yes. The change came in steps." }
+            - { id: yes, text: "The card is right.", feedback: "Some coin types showed a standing figure." }
+            - { id: none, text: "Coins had no writing or pictures at all.", feedback: "They could carry writing, and some showed a figure." }
+recall:
+  - { id: ih-g05.u2.l7.r1, q: "What changed on coins under Abd al-Malik?", a: "They came to carry Arabic writing." }
+  - { id: ih-g05.u2.l7.r2, q: "What is a dirham?", a: "A silver coin." }
+paper:
+  title: A coin fact card
+  text: |
+    Trace round a coin or a cup to make a circle. Draw wavy lines inside it, not real letters. Under it, write: who led, about when, and what changed. Use "about 696 CE".

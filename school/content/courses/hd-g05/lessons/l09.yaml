@@ -1,0 +1,184 @@
+id: hd-g05.u3.l9
+unit: hd-g05.u3
+number: 9
+slug: what-is-a-narrator
+title: Who passed it on?
+question: What is a narrator?
+outcome:
+  id: hd-g05.u3.o9
+  can: name the narrator of a report and say what a narrator does
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the person named as passing a report on to others
+- id: speaker
+  term: speaker
+  plain: the person whose words or teaching the report gives
+sources:
+- h:bukhari-5997
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Lina hears from her aunt that the library will close early on Friday. The aunt heard it from the librarian.
+
+      Lina wants to tell her friend. Her friend asks, "Who told you?"
+  - type: figure
+    asset: hd-g05-pic-telling-a-friend
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does it help to say who told you?
+    options:
+    - id: trace
+      text: Your friend can see how the news reached you.
+      correct: true
+      feedback: Yes. Naming the person shows the path of the news, so it can be checked.
+    - id: 'true'
+      text: It makes any news true.
+      feedback: A name helps a listener check. It does not make news true by itself.
+    - id: longer
+      text: It makes your message sound longer and grander.
+      feedback: Length is not the point. Think about what your friend can do with a name.
+    unsure: Think about what your friend might want to check.
+    hint: What can your friend do once a name is given?
+- id: read
+  title: Read
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Reports about Prophet Muhammad were also passed from person to person. Each report has someone who told it.
+
+      The *narrator* is the person named as passing the report on. In this course, we name the person who passed it on from Prophet Muhammad. Other people carried it after that.
+  - type: source
+    ref: h:bukhari-5997
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari, number 5997, is narrated by Abu Hurayrah. Prophet Muhammad kissed al-Hasan ibn Ali. A man sitting with him said he had ten children and had never kissed one. Prophet Muhammad said that whoever shows no mercy is shown none.
+    applies: Here the narrator is Abu Hurayrah. The teaching about mercy comes from Prophet Muhammad, so he is the *speaker* of that teaching.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: speaker
+  - type: example
+    title: A worked example
+    setup: 'Read this line: "Narrated by Abu Hurayrah: Prophet Muhammad taught about mercy."'
+    moves:
+    - label: Find the words
+      text: Look for "narrated by".
+    - label: Name the narrator
+      text: The name after those words is Abu Hurayrah.
+    - label: Ask about the teaching
+      text: The teaching is from Prophet Muhammad. The narrator passed it on.
+- id: try
+  title: Try it together
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      Think of a report as a parcel of words. A narrator hands it on. The speaker is where the teaching began.
+
+      When you read a report card, look for the words "narrated by". The name after them tells you who passed it on.
+  - type: figure
+    asset: hd-g05-u3-report-path
+  - type: sort
+    id: roles
+    evidence: guided
+    prompt: Who does each sentence describe?
+    categories:
+    - id: narrator
+      label: The narrator
+    - id: speaker
+      label: The speaker of the teaching
+    items:
+    - id: i1
+      text: Abu Hurayrah, who passed report 5997 on.
+      category: narrator
+      feedback: He is named as the one who told the report.
+    - id: i2
+      text: Prophet Muhammad, who said the words about mercy.
+      category: speaker
+      feedback: The teaching is his.
+    - id: i3
+      text: The person you find after "narrated by".
+      category: narrator
+      feedback: Those words point to the narrator.
+    - id: i4
+      text: The one whose teaching the report gives.
+      category: speaker
+      feedback: A speaker is the source of the teaching.
+    hint: 'Ask: did this person pass it on, or teach it?'
+- id: use
+  title: Try it yourself
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Yusuf reads a card: "A report in Sahih al-Bukhari, narrated by Aishah, tells what Prophet Muhammad said."'
+  - type: choice
+    id: card
+    evidence: independent
+    prompt: Who is the narrator on this card?
+    options:
+    - id: aishah
+      text: Aishah
+      correct: true
+      feedback: Yes. Her name follows "narrated by".
+    - id: muhammad
+      text: Prophet Muhammad
+      feedback: He is the speaker. The narrator is the one who passed his words on.
+    - id: bukhari
+      text: Sahih al-Bukhari
+      feedback: That is the name of a book, not a person who narrated.
+    unsure: Find the words "narrated by" and read what comes next.
+    hint: A narrator is a person, and the card tells you which one.
+    reason:
+      prompt: Why is that your answer?
+      options:
+      - id: after
+        text: The name after "narrated by" is the one who passed it on.
+        correct: true
+        feedback: Right. That is the sign to look for.
+      - id: first
+        text: The first name on any card is always the narrator.
+        feedback: Cards can begin with a book or a topic. Use the words "narrated by".
+      - id: famous
+        text: The best known name is always the narrator.
+        feedback: Being well known does not tell you the role.
+    retry:
+      prompt: 'Another card says: "Narrated by Jarir ibn Abdullah: a teaching of Prophet Muhammad about mercy." Who is the narrator?'
+      options:
+      - id: jarir
+        text: Jarir ibn Abdullah
+        correct: true
+        feedback: Yes. He follows "narrated by".
+      - id: muhammad
+        text: Prophet Muhammad
+        feedback: The teaching is his. Someone else passed it on.
+      - id: nobody
+        text: Nobody, because the report is short
+        feedback: A short report still has a narrator.
+  - type: selfcheck
+    id: write
+    prompt: 'On paper, write two labels: narrator and speaker. Add the right name from report 5997 under each.'
+    criteria:
+    - I wrote Abu Hurayrah as narrator.
+    - I wrote Prophet Muhammad as speaker of the teaching.
+recall:
+- id: hd-g05.u3.l9.r1
+  q: What is a narrator?
+  a: The person named as passing a report on.
+- id: hd-g05.u3.l9.r2
+  q: Who is the narrator of Sahih al-Bukhari, number 5997?
+  a: Abu Hurayrah.
+paper:
+  title: Without a screen
+  text: Fold a page in two. Write "Who passed it on?" on one half and "Whose teaching?" on the other. Fill both for report 5997. Then make up a school message and do the same.

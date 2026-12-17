@@ -1,0 +1,181 @@
+id: ih-g05.u8.l32
+unit: ih-g05.u8
+number: 32
+slug: explain-the-journey
+title: Explain the journey
+question: Can you explain your book's journey?
+outcome:
+  id: ih-g05.u8.o32
+  can: present a book route with three stops and one thing the sketch cannot show
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: limit
+  term: limit
+  plain: something a thing cannot show or do
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Sharing time
+  minutes: 2
+  blocks:
+  - type: story
+    text: |-
+      Hamza is ready to share his route. He holds up his sketch and says, "Here is the whole story of the book."
+
+      His sketch has four boxes and some arrows. His friends lean in to look. One of them asks what the dashed box means.
+  - type: figure
+    asset: ih-g05-pic-show-table
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would make Hamza's talk better?
+    options:
+    - id: limit
+      text: Saying three stops, their times, and one thing the sketch cannot show.
+      correct: true
+      feedback: Yes. A good talk says what is known and where it stops.
+    - id: loud
+      text: Speaking very loudly about how sure he is.
+      feedback: A loud voice does not add facts.
+    - id: more
+      text: Adding a few exciting details he made up.
+      feedback: Made-up details are not part of the record.
+    unsure: Think about what a listener might ask.
+    hint: Does his sketch really show the whole story?
+- id: read
+  title: Read the talk plan
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: limit
+  - type: text
+    text: |-
+      A good talk has four parts. Name the book. Say three stops with a date or estimate for each. Say one sentence about each stop. Then say one *limit* of the sketch.
+
+      For the algebra book, you might say this. The book is al-Khwarizmi's book about algebra. It was written in Arabic in Baghdad, between 813 and 833.
+
+      Then name the Latin translation of the 12th century. Then name London in 1831 or Cairo in 1939.
+  - type: figure
+    asset: ih-g05-u8-talk
+  - type: text
+    text: |-
+      Here is a limit you can use. The sketch cannot show where the Latin translation was made. Another one: it cannot show the road between the stops.
+
+      If you do not know something, say so calmly. A listener can trust a talk that shows its gaps.
+  - type: example
+    title: A worked example
+    setup: Listen to one stop and one limit.
+    moves:
+    - label: Stop
+      text: In 1831, in London, the Arabic text was printed with an English translation.
+    - label: Limit
+      text: My sketch shows the order of stops, not the road between them.
+    - label: Sure
+      text: A record gives the year 1831.
+  - type: more
+    title: Where this comes from
+    text: The facts in this talk come from the museum's records of al-Khwarizmi's book. No historian has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Sort the sentences
+  minutes: 2
+  blocks:
+  - type: sort
+    id: talk
+    evidence: guided
+    prompt: Is each sentence something the record supports, or something to leave out?
+    categories:
+    - id: in
+      label: Supported
+    - id: out
+      label: Leave out
+    items:
+    - id: i1
+      text: Al-Khwarizmi wrote the book in Arabic.
+      category: in
+      feedback: The record says this.
+    - id: i2
+      text: The Latin place is not known.
+      category: in
+      feedback: This is a gap, and it is honest to say it.
+    - id: i3
+      text: A sailor carried a copy to London.
+      category: out
+      feedback: No record says who carried it.
+    - id: i4
+      text: A new Arabic edition appeared in Cairo in 1939.
+      category: in
+      feedback: The record gives this.
+    hint: Ask whether a record says it.
+- id: new
+  title: A new talk
+  minutes: 2
+  blocks:
+  - type: story
+    text: Salma presents a paper route. Her sketch shows China, Samarkand and Baghdad. A friend asks, "Which road did it take?"
+  - type: choice
+    id: paper
+    evidence: independent
+    prompt: What is Salma's best answer?
+    options:
+    - id: notsure
+      text: '"My sketch shows the direction only. I do not know the road."'
+      correct: true
+      feedback: Yes. She says what her sketch can and cannot show.
+    - id: silk
+      text: '"It went by the longest road, through many towns."'
+      feedback: That is a guess that sounds sure.
+    - id: boat
+      text: '"It came by boat on a river."'
+      feedback: Her sketch shows no boat and no river route.
+    unsure: Think about the difference between a direction and a road.
+    hint: Her sketch shows three places with arrows.
+    reason:
+      prompt: Why is that a good answer?
+      options:
+      - id: honest
+        text: It states a limit of the sketch.
+        correct: true
+        feedback: Right. Saying a limit helps the listener trust the rest.
+      - id: quick
+        text: It ends the talk quickly.
+        feedback: Speed is not the point.
+      - id: nice
+        text: It sounds polite.
+        feedback: Being polite helps, but the key is honesty about the sketch.
+    retry:
+      prompt: A friend asks Salma, "Who carried paper to Baghdad?" Her cards name nobody. What can she say?
+      options:
+      - id: dk
+        text: '"My cards do not name anyone who carried it."'
+        correct: true
+        feedback: Yes. A gap can be said plainly.
+      - id: name
+        text: '"A trader called Farid brought it."'
+        feedback: That name is made up.
+      - id: skip
+        text: '"Nobody brought it, it was always there."'
+        feedback: Paper came from the east over time.
+  - type: selfcheck
+    id: present
+    prompt: Say your talk aloud once, or to a grown-up you trust.
+    criteria:
+    - I named my book and three stops.
+    - I gave a date or estimate for each stop.
+    - I said one thing my sketch cannot show.
+recall:
+- id: ih-g05.u8.l32.r1
+  q: What four parts does your talk have?
+  a: The book, three stops, a sentence for each, and one limit.
+- id: ih-g05.u8.l32.r2
+  q: Say one limit of the algebra route sketch.
+  a: It cannot show the road, or where the Latin translation was made.
+paper:
+  title: Without a screen
+  text: Put your sketch and three cards on a table. Point to each stop as you speak. Finish with one limit.

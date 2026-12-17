@@ -1,0 +1,157 @@
+id: hd-g05.u6.l22
+unit: hd-g05.u6
+number: 22
+slug: a-promise-kept
+title: A promise kept
+question: How did Abu Bakr keep a promise for Prophet Muhammad?
+outcome:
+  id: hd-g05.u6.o22
+  can: put the events of a promise kept in order and give the reference
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: announce, term: announce, plain: to tell something to many people}
+- {id: reference, term: reference, plain: the book and number that help you find a report}
+sources:
+- h:bukhari-2296
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: A made-up club leader said each helper would get a badge. Then the leader moved away. A new leader finds the box of badges.
+  - type: figure
+    asset: hd-g05-pic-three-heaps
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a careful new leader could do?
+    options:
+    - id: ask
+      text: Ask who was promised a badge, and hand them out.
+      correct: true
+      feedback: Yes. A report you will read shows something like this.
+    - id: keep
+      text: Keep the box, because the old leader has gone.
+      feedback: The helpers were still told they would get one.
+    - id: guess
+      text: Give badges to friends and guess who earned them.
+      feedback: Guessing could miss the helpers who were promised.
+    unsure: Think about the helpers who were told.
+    hint: How could the new leader find the right people?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-2296
+    teach: A report in Sahih al-Bukhari (number 2296) is narrated by Jabir ibn Abdullah. Prophet Muhammad told Jabir he would give him money if money came from Bahrain. Prophet Muhammad died before it arrived.
+  - type: gloss
+    term: reference
+  - type: gloss
+    term: announce
+  - type: text
+    text: |-
+      Later the money from Bahrain reached Abu Bakr. Abu Bakr announced that anyone Prophet Muhammad had promised should come.
+
+      Jabir went and told him about the promise. Abu Bakr gave him a handful of coins. Jabir counted five hundred. Then Abu Bakr told him to take twice that amount as well.
+
+      So a promise made by one person was carried out by another. Abu Bakr did not wait for people to guess. He asked them to come.
+  - type: example
+    title: A worked example
+    setup: Maya writes what happened and where to find it.
+    moves:
+    - label: Who promised
+      text: Prophet Muhammad.
+    - label: Who was promised
+      text: Jabir.
+    - label: Who kept it
+      text: Abu Bakr.
+    - label: Reference
+      text: Sahih al-Bukhari, number 2296.
+  - type: text
+    text: |-
+      Keep the order clear when you retell it. First came the promise. Then, later, came the money. After that came the call, and then the gift.
+
+      Jabir was the one who had been told. That is why he could go and say what he had heard.
+
+      The number helps another reader check you. Write the name of the collection too, because a number alone is not enough.
+- id: try
+  title: Put it in order
+  minutes: 2
+  blocks:
+  - type: order
+    id: events
+    evidence: guided
+    prompt: Put the events in order.
+    items:
+    - {id: came, text: Money from Bahrain reaches Abu Bakr.}
+    - {id: call, text: Abu Bakr asks those with a promise to come.}
+    - {id: gave, text: 'Jabir tells him, and Abu Bakr gives him coins.'}
+    - {id: told, text: Prophet Muhammad tells Jabir he will give him money.}
+    orders:
+    - - told
+      - came
+      - call
+      - gave
+    why: The promise came first. Then the money, then the call, then the gift.
+    hint: Nothing could be handed out before the money came.
+  - type: figure
+    asset: hd-g05-u6-bahrain-strip
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: In a made-up school, one teacher promised seeds to the garden team. A second teacher now looks after the seeds.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What can the second teacher do, as Abu Bakr did in the report?
+    options:
+    - id: call
+      text: Tell everyone who was promised seeds to come, and then give them out.
+      correct: true
+      feedback: Yes. The call reaches the people, and the promise is carried out.
+    - id: wait
+      text: Stay silent and wait to see whether anyone remembers the seeds.
+      feedback: Abu Bakr announced it. He did not stay silent.
+    - id: new
+      text: Make a new list of favourite pupils and give the seeds to them.
+      feedback: That is a new choice, not the promise that was made.
+    unsure: What did Abu Bakr do when the money came?
+    hint: He let people know.
+    reason:
+      prompt: Why does this fit the report?
+      options:
+      - id: same
+        text: It lets people know and then carries out what was promised.
+        correct: true
+        feedback: Yes. Both steps are there.
+      - id: rich
+        text: It works because there is plenty of money to spend.
+        feedback: The case has seeds, and the point is the promise.
+      - id: end
+        text: It works because a promise ends when its maker leaves.
+        feedback: The report shows the promise being carried out.
+    retry:
+      prompt: Another one. You retell report 2296 to a friend. Which sentence belongs in it?
+      options:
+      - id: bakr
+        text: Abu Bakr gave Jabir what had been promised.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: jabir
+        text: Jabir had promised money to Abu Bakr.
+        feedback: The promise was made to Jabir, not by him.
+      - id: lost
+        text: The money from Bahrain never arrived at all.
+        feedback: The report says it did arrive.
+recall:
+- {id: hd-g05.u6.l22.r1, q: 'Who kept the promise that Prophet Muhammad had made to Jabir?', a: Abu Bakr.}
+- {id: hd-g05.u6.l22.r2, q: 'What is the reference for this report?', a: 'Sahih al-Bukhari, number 2296.'}
+paper:
+  title: Without a screen
+  text: Draw four boxes in a row. Write one event in each box, in order. Do not draw any people. Write the reference under the strip.

@@ -1,0 +1,172 @@
+id: ih-g05.u6.l23
+unit: ih-g05.u6
+number: 23
+slug: the-copyist
+title: Copied by hand
+question: What did a copyist do?
+outcome:
+  id: ih-g05.u6.o23
+  can: order the steps of making a copied book by hand
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: copyist
+  term: copyist
+  plain: a person who copies books by hand
+- id: binder
+  term: binder
+  plain: a person who joins pages and gives a book its cover
+- id: soot
+  term: soot
+  plain: the black powder left by smoke
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: No printer
+  minutes: 2
+  blocks:
+  - type: story
+    text: Noor has one story she loves. She wants her friend to have it too. There is no printer in this story, only a pen, ink and paper.
+  - type: figure
+    asset: ih-g05-pic-copy-desk
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How could Noor make a second copy?
+    options:
+    - id: write
+      text: Write it out again, word by word, by hand.
+      correct: true
+      feedback: Yes. Before printing machines, copying by hand was a way to make more.
+    - id: magic
+      text: Wait, and a second copy will appear.
+      feedback: A copy needs someone to do the work.
+    - id: one
+      text: Keep one copy, because no one can make more.
+      feedback: A person can copy it, though it takes time.
+    unsure: Think about what a pen can do.
+    hint: Who has to do the work?
+- id: read
+  title: The workshop
+  minutes: 4
+  blocks:
+  - type: gloss
+    term: copyist
+  - type: text
+    text: A *copyist* copied books by hand. In Arabic such a person was called a warraq. He often also sold paper, pens and ink. He could be a seller of books and a binder too.
+  - type: text
+    text: One account says a skilled copyist could copy a hundred pages in a day and a night. That is one account, not a rule for every copyist.
+  - type: gloss
+    term: binder
+  - type: text
+    text: A *binder* gathered the folded sheets and glued them. Then he covered them with boards and leather.
+  - type: gloss
+    term: soot
+  - type: text
+    text: Ink was often made from *soot* mixed with gum and water. This craft account includes details from later times.
+  - type: figure
+    asset: ih-g05-u6-copy-steps
+  - type: text
+    text: At the House of Wisdom, scribes wrote while a translator worked.
+  - type: text
+    text: Making a book by hand took several jobs. One person could do more than one of them. A copyist needed paper and ink before he could start. A long book needed many sheets. Each sheet had to stay in its place. If pages were mixed up, the story would be hard to follow. Joining them made one book that could be carried and read.
+  - type: example
+    title: A worked example
+    setup: Noor makes a tiny book of her story.
+    moves:
+    - label: First
+      text: She gets paper and ink.
+    - label: Then
+      text: She copies the words and gathers the sheets.
+    - label: Last
+      text: She glues them and adds a cover.
+  - type: more
+    title: Where these facts come from
+    text: The museum's records on copyists, binders and ink give these facts. The order of the steps is our own common sense from them. No historian has checked them for this course.
+    source: w:museum-records
+- id: try
+  title: Order the steps
+  minutes: 2
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put the steps for making a copied book in order.
+    items:
+    - id: get
+      text: Get paper and ink.
+    - id: copy
+      text: Copy the words onto sheets.
+    - id: gather
+      text: Gather and glue the sheets.
+    - id: cover
+      text: Add the cover.
+    orders:
+    - - get
+      - copy
+      - gather
+      - cover
+    why: You need materials before copying. You need copied sheets before joining them. The cover comes last.
+    hint: Which thing must you have before you can write?
+- id: use
+  title: A new book
+  minutes: 2
+  blocks:
+  - type: choice
+    id: next
+    evidence: independent
+    prompt: Idris has copied all the words onto loose sheets. What comes next?
+    options:
+    - id: bind
+      text: Gather and glue the sheets, then add a cover.
+      correct: true
+      feedback: Yes. The loose sheets need to be joined.
+    - id: again
+      text: Copy the same words again before anything else.
+      feedback: The words are already copied. Now they need joining.
+    - id: cover
+      text: Add a cover around nothing, before joining the sheets.
+      feedback: A cover holds the joined sheets, so join them first.
+    unsure: 'Look at what he has now: loose sheets.'
+    hint: What turns loose sheets into one book?
+    reason:
+      prompt: Why does that step come next?
+      options:
+      - id: loose
+        text: Loose sheets can get mixed up, so join them into a book.
+        correct: true
+        feedback: Yes. Joining keeps them together.
+      - id: pretty
+        text: A cover is pretty, so it always comes first.
+        feedback: A cover cannot hold pages that are not joined.
+      - id: ink
+        text: Glue is a kind of ink, so it is for writing.
+        feedback: Glue joins pages. Ink writes words.
+    retry:
+      prompt: Sami has paper but no ink yet. What should he do first?
+      options:
+      - id: ink
+        text: Get ink, so he can copy.
+        correct: true
+        feedback: Yes. Writing needs ink.
+      - id: glue
+        text: Glue the blank sheets together at once.
+        feedback: Gluing comes after copying in this order.
+      - id: sell
+        text: Sell the blank paper as a finished book.
+        feedback: A blank stack is not a copy of anything.
+recall:
+- id: ih-g05.u6.l23.r1
+  q: Name two jobs a warraq often did.
+  a: Copying books, and selling paper, books, pens or ink.
+- id: ih-g05.u6.l23.r2
+  q: 'Put these in order: cover, copy, gather and glue.'
+  a: Copy, then gather and glue, then the cover.
+paper:
+  title: A tiny book
+  text: Fold two sheets in half together. Write one short line on each page. Draw a plain cover on the outside. Then say which step came first, and which came last.

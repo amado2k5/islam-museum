@@ -1,0 +1,156 @@
+id: hd-g05.u5.l17
+unit: hd-g05.u5
+number: 17
+slug: something-very-wide
+title: Something very wide
+question: What did Prophet Muhammad say to a man who limited mercy?
+outcome:
+  id: hd-g05.u5.o17
+  can: retell, in own words, the report about a man who asked for mercy for two people only
+minutes: 10
+updated: '2026-12-16'
+review: {status: draft, authored_by: 'AI draft (Claude Sonnet 5.5), 16 December 2026', human_review: none}
+terms:
+- {id: narrator, term: narrator, plain: a person who tells a report to others}
+- {id: mercy, term: mercy, plain: 'kindness and care, shown when someone could be hard or cold'}
+- {id: limit, term: limit, plain: 'to keep something small, so that it does not reach further'}
+sources:
+- h:bukhari-6010
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Hana is painting a sign for the class. She writes a wish for good things. Then she adds that it is for her and one friend only. Her teacher reads the sign and asks who else is in the room.
+  - type: figure
+    asset: hd-g05-pic-wide-gate
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think is the trouble with Hana's wish?
+    options:
+    - id: narrow
+      text: It leaves other people out.
+      correct: true
+      feedback: Yes. Keep this idea in mind as you read the report.
+    - id: paint
+      text: It is painted and not written with a pen.
+      feedback: The way it is made does not change what it wishes.
+    - id: long
+      text: It is much too short to be a wish.
+      feedback: A short wish can be a good one. Think about who it is for.
+    unsure: Think about the other people in the room.
+    hint: Who is the wish for, and who is not in it?
+- id: read
+  title: Read the report
+  minutes: 4
+  blocks:
+  - type: source
+    ref: h:bukhari-6010
+    teach: A report in Sahih al-Bukhari (number 6010), narrated by Abu Hurayrah, tells of a prayer. Prophet Muhammad stood to pray, and others stood with him. During the prayer, a man from the desert called out. He asked Allah for mercy on himself and Prophet Muhammad only, and on nobody else.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: mercy
+  - type: gloss
+    term: limit
+  - type: figure
+    asset: hd-g05-u5-prayer-strip
+  - type: text
+    text: |-
+      When the prayer had ended, Prophet Muhammad spoke to the man. He told him that he had narrowed something very wide. The report explains that he meant Allah's mercy.
+
+      To *narrow* something is to make it less wide. The man's words drew a small ring round two people. Allah's mercy is not small like that.
+  - type: example
+    title: A worked example
+    setup: Sami retells the report in three short steps.
+    moves:
+    - label: What the man asked
+      text: Mercy for himself and Prophet Muhammad, and for nobody else.
+    - label: When the answer came
+      text: After the prayer had ended.
+    - label: What Prophet Muhammad said
+      text: The man had made something very wide into something narrow.
+  - type: text
+    text: Sami uses his own words. He does not add what anyone felt, because the report does not say.
+  - type: text
+    text: |-
+      The report is about a wish made in a prayer. The man did ask for mercy, which is a good thing to ask. The trouble was how few people his words had room for.
+
+      You can find this report again by its reference. It is Sahih al-Bukhari, number 6010.
+- id: try
+  title: Put it in order
+  minutes: 2
+  blocks:
+  - type: order
+    id: strip
+    evidence: guided
+    prompt: Put the report in order.
+    items:
+    - {id: ask, text: A man asks for mercy for two people only.}
+    - {id: end, text: The prayer ends.}
+    - {id: wide, text: Prophet Muhammad says something very wide was narrowed.}
+    - {id: stand, text: Prophet Muhammad and others stand to pray.}
+    orders:
+    - - stand
+      - ask
+      - end
+      - wide
+    why: The man called out during the prayer. Prophet Muhammad answered him after it ended.
+    hint: Which part happens while they are still praying?
+- id: transfer
+  title: Try somewhere new
+  minutes: 2
+  blocks:
+  - type: story
+    text: Your friend asks what the report is about. You have one minute to tell it.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which retelling keeps to the report?
+    options:
+    - id: keep
+      text: A man asked for mercy for two only. Prophet Muhammad told him he had narrowed something very wide.
+      correct: true
+      feedback: Yes. It keeps both parts and adds nothing.
+    - id: angry
+      text: Prophet Muhammad was angry and sent the man away from everyone because of his words.
+      feedback: The report does not say anyone was angry or sent away.
+    - id: small
+      text: A man asked for mercy, and Prophet Muhammad told him to ask for less next time.
+      feedback: Look again. Was the wish too big, or too narrow?
+    unsure: Check each retelling against the three steps of the worked example.
+    hint: Which one says nothing that the report does not say?
+    reason:
+      prompt: What makes that retelling careful?
+      options:
+      - id: both
+        text: It keeps what the man asked and what he was told.
+        correct: true
+        feedback: Yes. Both parts matter.
+      - id: short
+        text: It is the shortest one, so it must be right.
+        feedback: Being short does not make a retelling true to the report.
+      - id: feel
+        text: It tells us how everyone in the room felt.
+        feedback: The report does not tell us that.
+    retry:
+      prompt: Another one. Rami says, "A man shared mercy with all, and Prophet Muhammad thanked him." What should change?
+      options:
+      - id: turn
+        text: The man asked for only two, and was told he had narrowed something wide.
+        correct: true
+        feedback: Yes. That is what the report says.
+      - id: name
+        text: Only the name of the narrator needs to be added to it.
+        feedback: A name helps, but the story here is turned round.
+      - id: none
+        text: Nothing needs to change, because it sounds kind.
+        feedback: It sounds kind, but it is not what the report says.
+recall:
+- {id: hd-g05.u5.l17.r1, q: 'What did the man ask for in the report?', a: 'Mercy for himself and Prophet Muhammad only, and for nobody else.'}
+- {id: hd-g05.u5.l17.r2, q: 'What did Prophet Muhammad tell him after the prayer?', a: 'That he had narrowed something very wide, meaning the mercy of Allah.'}
+paper:
+  title: Without a screen
+  text: Draw a small ring and write two stick marks inside it. Then draw a much wider ring round many marks. Write one sentence under each ring. Say which ring shows the wish of the man in the report. Then say the report aloud in your own words.

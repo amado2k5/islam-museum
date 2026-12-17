@@ -1,0 +1,134 @@
+id: hd-g05.u7.l26
+unit: hd-g05.u7
+number: 26
+slug: add-nothing
+title: The extra lemon
+question: What must a paraphrase not add?
+outcome:
+  id: hd-g05.u7.o26
+  can: spot an idea that someone has added to a report
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: add, term: added idea, plain: "something a reteller puts in that the report does not say" }
+  - { id: reason, term: reason, plain: "the why behind something" }
+sources: ["h:bukhari-5997"]
+
+steps:
+  - id: open
+    title: Two bowls
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf draws the fruit bowl on the table. Then he makes a second bowl beside it, to match. Look closely at the two bowls. One has something the other does not have. A retelling can have something extra in it too, without the teller noticing.
+      - type: figure
+        asset: hd-g05-pic-two-bowls
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The second bowl was meant to match the first. What went wrong?
+        options:
+          - { id: extra, text: "Something was put in that was not in the first.", correct: true, feedback: "Yes. An extra thing means it no longer matches." }
+          - { id: fewer, text: "A fruit was taken out of the second bowl.", feedback: "Count again. The second bowl has more, not fewer." }
+          - { id: fine, text: "Nothing, because more fruit is always better.", feedback: "More can be nice to eat. But a copy that should match must not grow." }
+        unsure: Count the fruit in each bowl.
+        hint: Count one bowl, then the other.
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-5997"
+        teach: |
+          Abu Hurayrah narrated this report. It is in Sahih al-Bukhari, number 5997. Prophet Muhammad kissed al-Hasan ibn Ali. A man sitting there said he had ten children and had never kissed one. Prophet Muhammad said that whoever shows no mercy is shown none.
+      - type: text
+        text: |
+          A paraphrase can go wrong by adding. A reteller might add a *reason*, a feeling or a place. These may sound likely. But the report did not say them.
+
+          This report does not say why the man never kissed his children. So we do not say why.
+      - type: gloss
+        term: add
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          Adding can happen without anyone meaning it. Our minds like to fill gaps with a good story. A careful reteller notices a gap and leaves it empty.
+      - type: figure
+        asset: hd-g05-u7-in-or-added
+      - type: example
+        title: A worked example
+        setup: "Sara retells the report: The man was too busy to kiss his children."
+        moves:
+          - { label: Check, text: "Does the report say he was busy? No, it does not." }
+          - { label: Cut, text: "Sara takes out the words about being busy." }
+          - { label: Keep, text: "The man said he had never kissed any of his ten children." }
+
+  - id: try
+    title: Spot the added idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A sentence may sound true and still be added. Ask one question each time: where does the report say this?
+      - type: sort
+        id: spot
+        evidence: guided
+        prompt: Is each sentence in the report, or added by a reteller?
+        categories:
+          - { id: in, label: In the report }
+          - { id: added, label: Added }
+        items:
+          - { id: i1, text: "A man said he had ten children.", category: in, feedback: "The report says this." }
+          - { id: i2, text: "The man did not love his children.", category: added, feedback: "The report speaks of kissing. It does not say what the man felt." }
+          - { id: i3, text: "Prophet Muhammad kissed al-Hasan ibn Ali.", category: in, feedback: "Yes. This is how the report begins." }
+          - { id: i4, text: "This happened on a very hot day.", category: added, feedback: "The report says nothing about the weather." }
+        hint: For each sentence, look for it in the report above.
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "A friend says: the man was shy, so he never kissed them. What is the best reply?"
+        options:
+          - { id: not, text: "The report does not tell us why, so we leave it out.", correct: true, feedback: "Yes. You can stay kind and still keep to the report." }
+          - { id: maybe, text: "Keep it, because it could be true.", feedback: "Could be true is not the same as said. Leave it out." }
+          - { id: other, text: "Swap it for another reason that sounds better.", feedback: "A new reason is still added. The report gives none." }
+        unsure: Read the report again. Do you see any why about the man?
+        hint: Search the report for the word that would explain him.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: notice
+        evidence: independent
+        prompt: "A notice says: The library is closed on Monday. Which retelling adds nothing?"
+        options:
+          - { id: plain, text: "On Monday you cannot go into the library.", correct: true, feedback: "Yes. It keeps the day and the closing, with nothing extra." }
+          - { id: clean, text: "The library is closed on Monday for cleaning.", feedback: "The notice gives no reason. Cleaning was added." }
+          - { id: always, text: "The library is closed every week on Monday.", feedback: "The notice names Monday. Every week was added." }
+        reason:
+          prompt: How did you decide?
+          options:
+            - { id: check, text: "I looked for every idea in the notice.", correct: true, feedback: "Yes. Each idea must be there." }
+            - { id: likely, text: "I picked the one that sounded likely.", feedback: "Likely is not enough. It must be in the notice." }
+            - { id: long, text: "I picked the longest one.", feedback: "A long one can hide an added idea." }
+        unsure: List the ideas in the notice. There are only a few.
+        hint: Look for words that are not on the notice.
+        retry:
+          prompt: "A new one. A card says: Omar lent Sara a ruler. Which retelling adds nothing?"
+          options:
+            - { id: plain, text: "Sara borrowed a ruler from Omar.", correct: true, feedback: "Yes. Same facts, new words." }
+            - { id: lost, text: "Sara had lost hers, so Omar lent her one.", feedback: "Losing a ruler was added. The card does not say it." }
+            - { id: glad, text: "Omar was happy to lend Sara a ruler.", feedback: "The card does not say how Omar felt." }
+
+recall:
+  - { id: hd-g05.u7.l26.r1, q: "What is an added idea?", a: "Something a reteller puts in that the report does not say." }
+  - { id: hd-g05.u7.l26.r2, q: "Does report 5997 say why the man never kissed his children?", a: "No. It does not give a reason, so a paraphrase should not give one." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two bowls. In the first, write the facts from report 5997. In the second, write a retelling of your own. Circle anything in the second bowl that is not in the first. Then cross it out.

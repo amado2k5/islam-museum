@@ -1,0 +1,180 @@
+id: hd-g05.u1.l4
+unit: hd-g05.u1
+number: 4
+slug: a-name-and-a-word
+title: A name and a word
+question: Who was Muslim the collector?
+outcome:
+  id: hd-g05.u1.o4
+  can: tell Muslim the collector apart from a Muslim, a follower of Islam
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- w:museum-records
+- h:bukhari-6013
+steps:
+- id: open
+  title: A puzzling name
+  minutes: 2
+  blocks:
+  - type: story
+    text: |
+      Mira hears her teacher say, this report is in Sahih Muslim.
+
+      Mira asks, do you mean the book for Muslims? Her teacher smiles and says, listen carefully to the name.
+  - type: figure
+    asset: hd-g05-pic-two-books
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could Muslim mean in the name Sahih Muslim?
+    options:
+    - id: person
+      text: The name of the scholar who gathered the collection.
+      correct: true
+      feedback: Yes. His name was Muslim.
+    - id: every
+      text: That only Muslims may read it.
+      feedback: The name does not say who may read it.
+    - id: maker
+      text: That every Muslim helped to write it.
+      feedback: One scholar gathered this collection. It is named after him.
+    unsure: Think about Sahih al-Bukhari. What was al-Bukhari?
+    hint: Both names may work the same way.
+- id: read
+  title: Muslim the scholar
+  minutes: 4
+  blocks:
+  - type: text
+    text: |
+      Muslim ibn al-Hajjaj was a scholar from the city of Nishapur. He was born around the year 820. He travelled to Iraq, the Hijaz in Arabia, Syria and Egypt to hear reports.
+
+      His collection is called Sahih Muslim. Sunni experts place it with Sahih al-Bukhari among the most reliable collections.
+
+      The word Muslim also means a person who follows Islam. In this name, it is the scholar's own name.
+  - type: text
+    text: Some names are also everyday words. A person can be called Mason, and a mason can be a builder. You read the sentence to see which is meant. It is the same here. In the title Sahih Muslim, Muslim is the scholar's name. The word Sahih is part of the title of both collections.
+  - type: figure
+    asset: hd-g05-u1-two-names
+  - type: source
+    ref: h:bukhari-6013
+    teach_heading: A report from the other collection
+    teach: This report is in Sahih al-Bukhari, not Sahih Muslim. Jarir ibn Abdullah narrated it. It is about showing mercy.
+    applies: Always read the whole collection name before you look.
+  - type: more
+    title: From the museum records
+    source: w:museum-records
+    text: The records give two possible birth years for Muslim, 817 or 821. They say he heard reports from several teachers. They say he put versions of one report together in one chapter.
+  - type: example
+    title: A worked example
+    setup: A card says, "Sahih Muslim."
+    moves:
+    - label: Ask
+      text: Is Muslim a person here, or a believer?
+    - label: Answer
+      text: A scholar named Muslim gathered this collection.
+    - label: Check
+      text: A Muslim believer is not a book title.
+- id: try
+  title: Name or believer?
+  minutes: 2
+  blocks:
+  - type: story
+    text: Mira writes four sentences on the board. Each one has the word Muslim in it.
+  - type: sort
+    id: sort
+    evidence: guided
+    prompt: Does the word Muslim mean the scholar, or a follower of Islam?
+    categories:
+    - id: name
+      label: The scholar's name
+    - id: believer
+      label: A follower of Islam
+    items:
+    - id: s1
+      text: Sahih Muslim is on the shelf.
+      category: name
+      feedback: Here it names the collection after its scholar.
+    - id: s2
+      text: My neighbour is a Muslim.
+      category: believer
+      feedback: It tells what a person believes in.
+    - id: s3
+      text: Muslim gathered reports into a collection.
+      category: name
+      feedback: This is the scholar.
+    - id: s4
+      text: Many Muslims read reports.
+      category: believer
+      feedback: These are people who follow Islam.
+    hint: Ask whether the sentence speaks of one scholar or of believers.
+- id: use
+  title: Explain it
+  minutes: 2
+  blocks:
+  - type: story
+    text: A new pupil joins the class. He points at the shelf and asks a question.
+  - type: choice
+    id: explain
+    evidence: independent
+    prompt: A new pupil asks, "Who wrote Sahih Muslim?" What is the best answer?
+    options:
+    - id: gather
+      text: Muslim ibn al-Hajjaj gathered the reports into it.
+      correct: true
+      feedback: Yes. He is the collector.
+    - id: all
+      text: All Muslims wrote it together.
+      feedback: The name is the scholar's own name.
+    - id: proph
+      text: Prophet Muhammad wrote it as his own book.
+      feedback: A collection gathers reports about him. A scholar put it together later.
+    reason:
+      prompt: What shows your answer is fair?
+      options:
+      - id: name
+        text: Sahih Muslim is named after the scholar who gathered it.
+        correct: true
+        feedback: Right.
+      - id: loud
+        text: Many people say the title out loud.
+        feedback: Saying a title often does not tell its meaning.
+      - id: short
+        text: The title is shorter than Sahih al-Bukhari.
+        feedback: Length tells nothing about who gathered it.
+    unsure: Which name is inside the title?
+    hint: The title carries a scholar's name.
+    retry:
+      prompt: A card says, "Muslim is the speaker of this report." What should it say?
+      options:
+      - id: coll
+        text: Muslim is the collector, not automatically the speaker.
+        correct: true
+        feedback: Yes. Keep the two jobs apart.
+      - id: ok
+        text: Keep it, because his name is on the book.
+        feedback: His name shows who gathered the book.
+      - id: out
+        text: Remove Muslim, because scholars cannot have that name.
+        feedback: He did have that name. The problem is only the job.
+  - type: selfcheck
+    id: two
+    prompt: On paper, write one sentence with Muslim as a name and one with Muslim as a believer.
+    criteria:
+    - One sentence names the collector.
+    - One sentence speaks of a person who follows Islam.
+recall:
+- id: hd-g05.u1.l4.r1
+  q: Who gathered Sahih Muslim?
+  a: Muslim ibn al-Hajjaj.
+- id: hd-g05.u1.l4.r2
+  q: What two meanings can the word Muslim have here?
+  a: It can be the scholar's name, or a person who follows Islam.
+paper:
+  title: Without a screen
+  text: Make two cards. On one write Muslim ibn al-Hajjaj, collector of Sahih Muslim. On the other write a Muslim, a person who follows Islam. Sort your own example sentences under them.

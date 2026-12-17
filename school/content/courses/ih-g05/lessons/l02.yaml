@@ -1,0 +1,136 @@
+id: ih-g05.u1.l2
+unit: ih-g05.u1
+number: 2
+slug: two-calendars
+title: Two year numbers
+question: What are two calendars for one event?
+outcome:
+  id: ih-g05.u1.o2
+  can: read an AH date and a CE date for one event and say why the numbers differ
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ah, term: AH, plain: "short mark for a year of the Hijri calendar, counted from the Hijrah" }
+  - { id: lunar, term: lunar, plain: "following the moon" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: One event, two numbers
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana reads a museum card about Baghdad. It says work began in "145 AH, 762 CE".
+
+          "Are those two different events?" she asks.
+      - type: figure
+        asset: ih-g05-pic-sun-and-moon
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the two numbers mean?
+        options:
+          - { id: same, text: "One event, counted in two calendars.", correct: true, feedback: "Yes. The event is one. The count of years is different." }
+          - { id: two, text: "Two events, hundreds of years apart.", feedback: "The card names one event. The two numbers count the same moment." }
+          - { id: mistake, text: "One of the numbers must be a mistake.", feedback: "Both can be right. They start counting from different times." }
+        unsure: "Think about two people counting steps from two different doors."
+        hint: "Ask where each calendar starts to count."
+  - id: read
+    title: The Hijri calendar
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The Hijri calendar is *lunar*. It follows the moon. It has 12 months. Its year has 354 or 355 days.
+
+          That is about 11 days shorter than a year of the sun. So the months slowly move through the seasons.
+
+          The Hijri years are counted from the Hijrah. The Hijrah is the move of Prophet Muhammad from Makkah to Madinah, about 622 CE. A Hijri year is marked *AH*.
+
+          Using the Hijrah to number years is linked to the time of Caliph Umar. He consulted others first. Reports give 16, 17 or 18 AH.
+
+          The new year begins on the first day of the month of Muharram. The journey itself was in another month.
+
+          So one event can have two year numbers. A museum card may show both. Read the small letters first, then you know which count each number uses. Then you can compare dates fairly.
+      - type: gloss
+        term: lunar
+      - type: gloss
+        term: ah
+      - type: figure
+        asset: ih-g05-u1-two-counts
+      - type: example
+        title: A worked example
+        setup: "A card says the Dome of the Rock is from 72 AH, 691 or 692 CE."
+        moves:
+          - { label: Read the first number, text: "72 AH counts from the Hijrah." }
+          - { label: Read the second, text: "691 or 692 CE counts in the everyday way." }
+          - { label: Say what it means, text: "It is one building and one time, written twice." }
+      - type: more
+        title: A receipt on papyrus
+        source: "w:museum-records"
+        text: |
+          A receipt on papyrus survives from 25 April 643 CE. It shows the year 22 in the Hijri count. This comes from the catalogue information of its picture.
+  - id: try
+    title: Match the pairs
+    minutes: 3
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: Is each date written in AH or in CE?
+        categories:
+          - { id: ah, label: "AH count" }
+          - { id: ce, label: "CE count" }
+        items:
+          - { id: i1, text: "Baghdad work began in 145.", category: ah, feedback: "145 is the Hijri number for that work." }
+          - { id: i2, text: "Baghdad work began in 762.", category: ce, feedback: "762 is the everyday number for that work." }
+          - { id: i3, text: "A gold coin with writing, 77.", category: ah, feedback: "77 AH is about 696 or 697 CE." }
+          - { id: i4, text: "A gold coin with writing, about 697.", category: ce, feedback: "This is the everyday count." }
+        hint: "Look for the small number. The Hijri count started much later than the CE count."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: Why is the AH number for Baghdad so much smaller than the CE number?
+        options:
+          - { id: start, text: "The Hijri count starts from a later time.", correct: true, feedback: "Yes. It begins at the Hijrah, about 622 CE." }
+          - { id: short, text: "A Hijri year is much shorter than a CE year.", feedback: "It is about 11 days shorter. That cannot make so big a gap." }
+          - { id: other, text: "The two numbers are about different cities.", feedback: "Both numbers are about Baghdad." }
+        unsure: "When does the Hijri count begin?"
+        hint: "Compare where each count starts."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A label in a book says, "Year 132 AH, or 750 CE." Omar thinks it names two events.
+      - type: choice
+        id: label
+        evidence: independent
+        prompt: What should Omar write?
+        options:
+          - { id: one, text: "One time, written in two calendars.", correct: true, feedback: "Yes. AH and CE are two counts of the same time." }
+          - { id: two, text: "Two events, one in 132 and one in 750.", feedback: "The word or shows that it is one time." }
+          - { id: wrong, text: "A mistake, so only the bigger number counts.", feedback: "Neither number is a mistake." }
+        reason:
+          prompt: What tells you so?
+          options:
+            - { id: marks, text: "The letters AH and CE name two counts.", correct: true, feedback: "Yes. The letters tell which count is used." }
+            - { id: size, text: "The two numbers are very different in size.", feedback: "Different size alone does not prove they match." }
+            - { id: book, text: "Books never make two events share a line.", feedback: "A book can list two events. Read the words and the letters." }
+        unsure: "Look at the small letters beside each number."
+        hint: "Ask what AH and CE stand for."
+        retry:
+          prompt: "Another one. A card says, \"72 AH, 691 or 692 CE.\" What does it show?"
+          options:
+            - { id: one, text: "One time in two counts. The CE year is not exact.", correct: true, feedback: "Yes. The years do not line up perfectly, so the card says or." }
+            - { id: three, text: "Three different times in a row.", feedback: "It is one time. Two CE years may both touch it." }
+            - { id: lie, text: "The card is wrong, because a year cannot be two.", feedback: "One Hijri year can cross two CE years." }
+recall:
+  - { id: ih-g05.u1.l2.r1, q: "What does lunar mean?", a: "It means following the moon." }
+  - { id: ih-g05.u1.l2.r2, q: "From what event are Hijri years counted?", a: "From the Hijrah, the move of Prophet Muhammad from Makkah to Madinah." }
+paper:
+  title: Make two-number cards
+  text: |
+    Cut three small cards. On each, write one event from the lesson. On the front, write its CE year. On the back, write its AH year. Use Baghdad, 762 and 145. Use the Dome of the Rock, 691 to 692 and 72. Then test yourself by reading one side and saying the other.
