@@ -1,0 +1,2 @@
+### Added
+- Four event pages from the records' own sides and dates: وقعة سرخس سنة 1038م بين السلاجقة بقيادة طغرل وجغري والدولة الغزنوية; فتح مسينة سنة 1038م بين الإمبراطورية البيزنطية وإمارة بني كلب; معركة أقليش سنة 1108م بين المرابطون وقشتالة وليون بقيادة سانشو; حصار مرتلة سنة 1144م بين الدولة المرابطية وطائفة مارتلة. Record regions for geographic spread: persia-central-asia, andalus-europe. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
