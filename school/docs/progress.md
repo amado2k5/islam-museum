@@ -230,3 +230,4 @@ wait for the young-grades engine only for pictures and the Grade 5 limits.
 - Next: the drawings (SVG), then, when the engine is on `main`, registration, checks and review. Meanwhile drafting
   `hd-g01`.
 
+Grade 1, 17 December 2026: **`is-g01` released** on the AI review route (D20): ChatGPT (334 pages) and Gemini (315 pages) reviewed it, 179 findings settled, log in `reviews/is-g01/review-log.json`. `hd-g01`, `ih-g01`, `qr-g01` and `ar-g01` are written, checked and reviewed by ChatGPT on their branches; Gemini is next.

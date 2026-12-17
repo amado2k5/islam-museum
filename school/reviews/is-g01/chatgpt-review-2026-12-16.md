@@ -1230,3 +1230,16 @@ Extracted from placement geometry in the learner pages and reviewed against the 
 **Release gates:** (1) fix all high findings including source errors, theology, safety and picture-valid assessment; retest cross-linked summaries and both A/B forms. (2) Scholar confirms source and the wording of every child meaning and distinctions, including both authentic pillar orders, and approved Arabic/English pronunciation. (3) Primary teacher checks child-language, safety, inclusion, timing, oral vs independent reading expectations and grade progression; explicit safeguarding/consent policy. (4) Adult-supervised, consented child pilot with varied reading, language, speech and abilities; observe whether children understand without written labels or answer leakage, what they can explain, how long they take, and distress/fatigue. No recording or collecting personal information without consent. (5) Human visual reviewer checks each unique image AND every task placement; confirm audio, keyboard/screen reader, tapping, alternate responses, correct/incorrect/unsure feedback and printable output on real website. (6) Repeat strict independent review of corrected draft; do not publish merely because AI review completed.
 
 **Final decision: NOT APPROVED.** The changes above should be treated as a corrective backlog; none are asserted to have been implemented.
+
+
+## Supplement: confirmation after the revision
+
+ChatGPT was told what changed and answered: "Confirmed in principle. The seven changes substantially improve religious
+accuracy and child safety. The replacement hadith references are valid and relevant." It raised one point:
+
+- IS-G01-R2-001 (medium): "Zakat: 'Grown-ups who have enough give it' risks implying that children's wealth is universally
+  exempt. Sunni schools differ on this. Replace with 'Zakat is a special kind of giving with rules. Grown-ups take care of
+  it.' Add the scholarly distinction to the adult note."
+
+It verified al-Bukhari 6018, 2989, 6021 and 1395, saw no other new source, doctrinal or safety error, and said: "Verdict:
+Not approved. This is a targeted assessment of your change summary, not a review of the revised course PDF."

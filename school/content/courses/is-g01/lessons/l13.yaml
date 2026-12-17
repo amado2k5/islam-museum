@@ -9,14 +9,11 @@ outcome:
   can: tell zakat and charity apart simply
 minutes: 6
 updated: 2026-12-16
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
 terms:
   - id: zakat
     term: zakat
-    plain: a required giving from those with enough
+    plain: a special kind of giving with rules
   - id: charity
     term: charity
     plain: a kind gift or help to others
@@ -53,7 +50,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Zakat is a special giving. It is one of the five pillars. Grown-ups who have enough give it. It helps people in need. Sharing a snack is kind too. We call that charity.
+        text: Zakat is a special giving. It is one of the five pillars. It has rules. Grown-ups take care of it. It helps people in need. Sharing a snack is kind too. We call that charity.
       - type: gloss
         term: zakat
       - type: gloss
@@ -148,4 +145,4 @@ paper:
   title: On paper
   text: Draw a jar with a kind help.
 band: 1-2
-adult_note: Do not ask about money at home.
+adult_note: Do not ask about money at home. Schools differ on zakat on a child's own wealth.

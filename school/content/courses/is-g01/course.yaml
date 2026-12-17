@@ -6,7 +6,7 @@ title: "Islamic Studies 1: Thank you, Allah"
 short: Thank you, Allah
 status: pilot
 language: en
-edition: 2026.12-draft.1
+edition: 2026.12-ai.1
 headline: Can you say thank you?
 lede: Look at the pictures. Listen. Point to what you know.
 about: |-
@@ -28,7 +28,4 @@ units:
   - is-g01.u7
   - is-g01.u8
 updated: 2026-12-16
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }

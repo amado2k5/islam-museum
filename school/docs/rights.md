@@ -270,3 +270,6 @@ be asked for, never a real person (D44, `docs/authoring.md` section 11).
 generated picture at all (in some countries it may not, so the school's CC BY-SA licence covers only whatever rights
 exist); and that no picture resembles another person's work. This is not legal advice.
 
+## Islamic Studies 1 (`is-g01`), 17 December 2026
+
+49 pictures made with ChatGPT's image tool (WebP, `assets/register.d/is-g01.yaml`, each with its exact prompt) on the terms recorded above; the other pictures are drawings written as code by an AI. No person, writing, logo or real building is shown, except one drawing of the Ka'bah made as code from the museum's records and labelled a drawing. No third-party picture or recording.
