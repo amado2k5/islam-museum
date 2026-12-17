@@ -1,0 +1,158 @@
+id: ar-g03.u2.l5
+unit: ar-g03.u2
+number: 5
+slug: waw-stretches-u
+title: Waw stretches the u
+question: What does waw stretch?
+outcome:
+  id: ar-g03.u2.o1
+  can: spot a long u made with a damma and a waw
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: long
+  term: long sound
+  plain: a sound you hold for longer
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: A basket of fruit
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf is a made-up boy. He sees a basket of fruit on a table. His grandmother names another fruit, mulberries, in Arabic. They are not in this picture. The word has a long u in the middle. Yusuf tries to hold the sound.
+  - type: figure
+    asset: is-g03-food-basket
+    caption: A basket of food.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What could help the u last longer?
+    options:
+    - id: letter
+      text: Another letter after it.
+      correct: true
+      feedback: Yes. A letter can stretch a short sound.
+    - id: louder
+      text: Saying it very loudly.
+      feedback: A loud sound is not the same as a long one.
+    - id: fast
+      text: Saying it very fast.
+      feedback: A fast sound is short. Yusuf wants a long one.
+    unsure: Think about what you saw alif do.
+    hint: A writing helper can stretch a sound.
+- id: read
+  title: Meet the waw
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The letter {w:waw} looks like a small loop with a tail. Sometimes it comes after a letter with damma. In our practice words, a waw with no sign after damma stretches the u. That gives a *long sound*.
+
+
+      The word {w:tut} means mulberries. Waw sometimes says w instead. In {w:huwa}, the waw has its own vowel sign, so it says w. Other patterns come later.'
+  - type: words
+    title: Short and long
+    entries:
+    - ba-u
+    - long-u
+    - tut
+    - huwa
+  - type: text
+    text: Here is a way to check a word. First, find the damma. Next, look for a waw beside it. Then look for a small sign on the waw. If there is none, hold the u. Your helper can check you.
+  - type: gloss
+    term: long
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 explains how waw can make a long u.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Yusuf looks at {w:long-u}.
+    moves:
+    - label: Find the sign
+      text: The b has a damma above.
+    - label: Look next to it
+      text: A waw follows, with no sign.
+    - label: Say it
+      text: 'Hold the u longer: buu.'
+- id: picture
+  title: Follow the steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the three steps in the picture. Ask your helper to say both sounds. Then say them after your helper.
+  - type: figure
+    asset: ar-g03-u2-waw-joins
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which one has a long u?
+    options:
+    - id: l
+      text: '{w:long-u}'
+      correct: true
+      feedback: Yes. A waw with no sign follows the damma.
+    - id: s
+      text: '{w:ba-u}'
+      feedback: This has only a damma. The u is short.
+    - id: a
+      text: '{w:long-a}'
+      feedback: This is long, but it is a long a.
+    unsure: Which one has a waw after the b?
+    hint: Look for the little loop after b.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: In which word does waw stretch the u?
+    options:
+    - id: t
+      text: '{w:tut}'
+      correct: true
+      feedback: Yes. The waw follows a damma and has no sign.
+    - id: h
+      text: '{w:huwa}'
+      feedback: This waw has its own sign. It says w.
+    - id: b
+      text: '{w:ba-u}'
+      feedback: There is no waw here.
+    unsure: Check the sign on the waw.
+    hint: One waw has no sign of its own.
+    reason:
+      prompt: Why does that waw stretch the u?
+      options:
+      - id: after
+        text: It follows a damma and has no sign.
+        correct: true
+        feedback: Yes. Then it lengthens the u.
+      - id: any
+        text: Every waw stretches a sound.
+        feedback: Not every one. A waw with its own sign says w.
+    retry:
+      prompt: Which one has a long u? {w:long-u} or {w:ba-a}
+      options:
+      - id: l
+        text: '{w:long-u}'
+        correct: true
+        feedback: Yes. The waw stretches the u.
+      - id: a
+        text: '{w:ba-a}'
+        feedback: This has a fatha, so it says a.
+recall:
+- id: ar-g03.u2.l5.r1
+  q: What does waw stretch after a damma?
+  a: The u sound.
+- id: ar-g03.u2.l5.r2
+  q: What does waw say in huwa?
+  a: It says w.
+paper:
+  title: A long u line
+  text: Draw a long line. Write buu beside it. Say it to a grown-up or teacher and trace the line.

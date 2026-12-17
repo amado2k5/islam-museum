@@ -1,0 +1,161 @@
+id: ar-g03.u2.l6
+unit: ar-g03.u2
+number: 6
+slug: ya-stretches-i
+title: Ya stretches the i
+question: What does ya stretch?
+outcome:
+  id: ar-g03.u2.o2
+  can: spot a long i made with a kasra and a ya
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: long
+  term: long sound
+  plain: a sound you hold for longer
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Morning at the window
+  minutes: 2
+  blocks:
+  - type: story
+    text: Amina is a made-up girl. She looks out of a window as the sun comes up. Her uncle tells her about a rooster that crows at sunrise. We cannot see one here. He says one sound in its Arabic name is a long i.
+  - type: figure
+    asset: is-g03-sunrise-window
+    caption: Sunrise from an open window.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Think of Grade 2. Which small sign gives an i sound?
+    options:
+    - id: i
+      text: kasra
+      correct: true
+      feedback: Yes. Kasra sits below a letter and says i.
+    - id: a
+      text: fatha
+      feedback: Fatha sits above and says a.
+    - id: u
+      text: damma
+      feedback: Damma is a curl above and says u.
+    unsure: Think of the three small signs.
+    hint: One sign sits below the letter.
+- id: read
+  title: Meet the ya
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The letter {w:ya} has two dots below it. Sometimes it comes after a letter with kasra. In our practice words, a ya with no sign after kasra stretches the i. That is a *long sound*.
+
+
+      The word {w:dik} means a rooster. The word {w:fil} means an elephant. In {w:dik}, the d does not join to the ya. That gap is right.
+
+
+      Ya sometimes says y instead. In {w:hiya}, the ya has its own vowel sign. Other patterns come later.'
+  - type: words
+    title: Long i words
+    entries:
+    - ba-i
+    - long-i
+    - dik
+    - fil
+  - type: text
+    text: Here is a way to check a word. First, find the kasra. Next, look for a ya beside it. Then look for a small sign on the ya. If there is none, hold the i. Your helper can check you.
+  - type: gloss
+    term: long
+  - type: more
+    title: Where this comes from
+    text: Thatcher's Arabic grammar of 1911 explains how ya can make a long i.
+    source: w:thatcher-arabic-grammar
+  - type: example
+    title: Watch how
+    setup: Amina reads {w:fil}.
+    moves:
+    - label: Find the sign
+      text: The first letter has a kasra.
+    - label: Look next to it
+      text: A ya follows, with no sign.
+    - label: Say it
+      text: Hold the i longer, then say l.
+- id: picture
+  title: Follow the steps
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture shows how ya joins a letter with kasra. Ask your helper to say each sound. Then say it too.
+  - type: figure
+    asset: ar-g03-u2-ya-joins
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which one has a long i?
+    options:
+    - id: l
+      text: '{w:long-i}'
+      correct: true
+      feedback: Yes. A ya with no sign follows the kasra.
+    - id: s
+      text: '{w:ba-i}'
+      feedback: This has only a kasra. The i is short.
+    - id: u
+      text: '{w:long-u}'
+      feedback: This is long, but it is a long u.
+    unsure: Which has a ya after the b?
+    hint: Look for the two dots after the b.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: safety
+    title: Ask a helper
+    text: The school cannot play a sound. Ask a grown-up or teacher to say it.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word has a long i?
+    options:
+    - id: dik
+      text: '{w:dik}'
+      correct: true
+      feedback: Yes. A ya follows a kasra in this word.
+    - id: tut
+      text: '{w:tut}'
+      feedback: This word has a waw, so the u is long.
+    - id: bab
+      text: '{w:bab}'
+      feedback: This word has a long a.
+    unsure: Find the letter ya.
+    hint: Look for a letter with dots below.
+    reason:
+      prompt: What shows the i is long?
+      options:
+      - id: ya
+        text: A ya with no sign follows a kasra.
+        correct: true
+        feedback: Yes. Ya lengthens the i sound.
+      - id: dot
+        text: The word has many dots.
+        feedback: Dots belong to letters. They do not make sounds long alone.
+    retry:
+      prompt: Which has a long i? {w:fil} or {w:kitab}
+      options:
+      - id: f
+        text: '{w:fil}'
+        correct: true
+        feedback: Yes. The ya stretches the i.
+      - id: k
+        text: '{w:kitab}'
+        feedback: Its long sound is an a, with an alif.
+recall:
+- id: ar-g03.u2.l6.r1
+  q: What does ya stretch after a kasra?
+  a: The i sound.
+- id: ar-g03.u2.l6.r2
+  q: What does fiil mean?
+  a: An elephant.
+paper:
+  title: Two dots below
+  text: Write bii with a long line beside it. Draw two dots to remember ya. Say bii to your helper.

@@ -1,0 +1,175 @@
+id: ar-g03.u6.l23
+unit: ar-g03.u6
+number: 23
+slug: listen-and-look
+title: A bell and a window
+question: How do we say listen and look?
+outcome:
+  id: ar-g03.u6.o3
+  can: match listen to ears and look to eyes
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
+terms:
+- id: listen
+  term: listen
+  plain: to pay attention to a sound
+- id: look
+  term: look
+  plain: to turn your eyes and attention to something
+sources:
+- w:thatcher-arabic-grammar
+steps:
+- id: open
+  title: Start here
+  minutes: 2
+  blocks:
+  - type: story
+    text: A small golden bell sits on a table. Grandma rings it once. "Use your ears," she says. Then she opens the window. "Now use your eyes," she says.
+  - type: figure
+    asset: hd-g03-bell
+    caption: A small golden bell on a table.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Grandma want for the bell?
+    options:
+    - id: hear
+      text: To listen to it.
+      correct: true
+      feedback: Yes. A bell makes a sound to hear.
+    - id: taste
+      text: To draw it.
+      feedback: Grandma rang it. What does a ringing bell make?
+    - id: write
+      text: To put it away.
+      feedback: She has just rung it. What does she ask for?
+    unsure: What do you notice about a ringing bell?
+    hint: Grandma spoke about ears.
+- id: read
+  title: Read and meet the words
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      To *listen* is to pay attention to a sound. To *look* is to turn your eyes to something. In class, listen is {w:isma} to a boy. It is {w:ismai} to a girl.
+
+      Look is {w:unzur} to a boy. It is {w:unzuri} to a girl. The girl forms end with a long i. The school cannot play a sound. Ask a grown-up or teacher who knows Arabic to say the words.
+  - type: words
+    title: Listen and look
+    entries:
+    - isma
+    - ismai
+    - unzur
+    - unzuri
+  - type: gloss
+    term: listen
+  - type: gloss
+    term: look
+  - type: example
+    title: Watch how
+    setup: A teacher rings the bell for Sami.
+    moves:
+    - label: What Sami does
+      text: He uses his ears.
+    - label: The word
+      text: '{w:isma}'
+    - label: Think of
+      text: Ears.
+  - type: text
+    text: The form depends on whether you speak to a boy or girl. An ear drawing can help you recall listen. Say each word with a helper. Then point to your ear, your eye or a card. This shows what you heard. Then swap, so you give the word and your helper points.
+  - type: more
+    title: Where the words come from
+    text: These forms were checked against an old grammar book. No Arabic teacher has checked them.
+    source: w:thatcher-arabic-grammar
+- id: picture
+  title: Use the picture
+  minutes: 3
+  blocks:
+  - type: text
+    text: The picture has two cards. One says ears, and one says eyes.
+  - type: figure
+    asset: ar-g03-u6-listen-look
+    caption: Listen goes with ears. Look goes with eyes.
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Does the word go with ears or eyes?
+    categories:
+    - id: ear
+      label: Ears
+    - id: eye
+      label: Eyes
+    items:
+    - id: a
+      text: '{w:isma}'
+      category: ear
+      feedback: It means listen.
+    - id: b
+      text: '{w:ismai}'
+      category: ear
+      feedback: It is listen, for a girl.
+    - id: c
+      text: '{w:unzur}'
+      category: eye
+      feedback: It means look.
+    - id: d
+      text: '{w:unzuri}'
+      category: eye
+      feedback: It is look, for a girl.
+    hint: Say each word with your helper. What does it ask for?
+    unsure: What does the word ask you to do?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Grandma opens the window and says {w:unzuri} to Lina. What does Lina do?
+    options:
+    - id: look
+      text: Look out of the window.
+      correct: true
+      feedback: Yes. The word means look.
+    - id: listen
+      text: Cover her eyes.
+      feedback: Covering her eyes stops looking. What did she hear?
+    - id: write
+      text: Write a letter.
+      feedback: That word was for write. This one is for look.
+    unsure: What does the word ask?
+    hint: Think of the open window.
+    reason:
+      prompt: Why that action?
+      options:
+      - id: eyes
+        text: The word means look, so she uses her eyes.
+        correct: true
+        feedback: Yes. Looking uses eyes.
+      - id: ears
+        text: The word means listen, so she uses her ears.
+        feedback: Check the word card again. What does it ask her to do?
+    retry:
+      prompt: The bell rings and a teacher says {w:isma} to Sami. What does he do?
+      options:
+      - id: l
+        text: Listen to the bell.
+        correct: true
+        feedback: Yes. It means listen.
+      - id: k
+        text: Look at the floor.
+        feedback: That is about eyes. The word was about ears.
+      - id: r
+        text: Read a page.
+        feedback: Reading has another word. This one is about ears.
+recall:
+- id: ar-g03.u6.l23.r1
+  q: What is listen to a boy?
+  a: '{w:isma}'
+- id: ar-g03.u6.l23.r2
+  q: What is look to a girl?
+  a: '{w:unzuri}'
+paper:
+  title: Ear and eye cards
+  text: Draw an ear and an eye. Write ismaʿ and unzur under them. You can also copy the Arabic word.

@@ -1,0 +1,293 @@
+id: ar-g03.u2
+number: 2
+slug: unit-2
+title: Long waw and ya
+question: Which letters stretch other sounds?
+intro: Do Unit 1 first. Alif is not the only helper. Waw can stretch a u, and ya can stretch an i.
+lessons:
+- ar-g03.u2.l5
+- ar-g03.u2.l6
+- ar-g03.u2.l7
+- ar-g03.u2.l8
+likely_error: Thinking waw always sounds like w.
+repair: In our words, a waw with no sign after damma stretches the u. With its own vowel it says w.
+summary_points:
+- 'In our words, waw with no sign after damma makes long uu: {w:long-u}.'
+- 'Ya with no sign after kasra makes long ii: {w:long-i}.'
+- 'Alif can make long aa: {w:long-a}.'
+- A helper says the words first, if one is there.
+key_visual: ar-g03-u2-three-long
+handout:
+  title: Three long sounds
+  task: Make three boxes. Write baa, buu and bii in them. Say each, or point as a helper says it.
+  needs: Paper and a pencil.
+investigation:
+  id: ar-g03.u2.inv
+  title: Three sound cards
+  minutes: 15
+  brief: Make one picture card for each long sound.
+  steps:
+  - id: sort
+    title: Name the helpers
+    minutes: 5
+    blocks:
+    - type: text
+      text: Ask your helper to say {w:long-a}, {w:long-u} and {w:long-i}.
+    - type: sort
+      id: helpers
+      evidence: guided
+      prompt: Which letter helps each sound?
+      categories:
+      - id: a
+        label: Alif
+      - id: w
+        label: Waw
+      - id: y
+        label: Ya
+      items:
+      - id: s1
+        text: '{w:long-a}'
+        category: a
+        feedback: Alif makes it long.
+      - id: s2
+        text: '{w:long-u}'
+        category: w
+        feedback: Waw makes it long.
+      - id: s3
+        text: '{w:long-i}'
+        category: y
+        feedback: Ya makes it long.
+      hint: Look for the letter after b.
+  - id: make
+    title: Make the cards
+    minutes: 10
+    blocks:
+    - type: text
+      text: Make one card each for baa, buu and bii. Copy the Arabic, with its small sign. Add a simple shape if you like.
+    - type: choice
+      id: card
+      evidence: guided
+      prompt: Which word goes on the long u card?
+      options:
+      - id: t
+        text: '{w:tut}'
+        correct: true
+        feedback: Yes. Waw makes the u long.
+      - id: b
+        text: '{w:bab}'
+        feedback: Baab has a long a.
+      - id: d
+        text: '{w:dik}'
+        feedback: Diik has a long i.
+      unsure: Find the waw.
+      hint: The loop after damma stretches u.
+  product: Three picture cards, one for each long sound.
+  self_check:
+  - Each card shows one long sound.
+  - I used alif, waw and ya.
+  - I copied the small sign and the long letter.
+  - I said each sound, or pointed to it.
+  paper: Draw three boxes on one sheet. Write one long sound in each. No scissors are needed.
+checks:
+  a:
+    id: ar-g03.u2.ca
+    title: Check A
+    items:
+    - id: ar-g03.u2.ca.1
+      goal: ar-g03.u2.o1
+      kind: recall
+      rationale: Recall of which letter stretches u.
+      type: choice
+      prompt: Which letter can stretch a u?
+      options:
+      - id: w
+        text: '{w:waw}'
+        correct: true
+        feedback: Yes. Waw stretches u.
+      - id: y
+        text: '{w:ya}'
+        feedback: Ya stretches i.
+      - id: a
+        text: '{w:alif}'
+        feedback: Alif stretches a.
+      unsure: Think of long-u.
+      hint: It follows a damma.
+    - id: ar-g03.u2.ca.2
+      goal: ar-g03.u2.o2
+      kind: meaning
+      rationale: What ya does, from lesson 6.
+      type: choice
+      prompt: What does ya with no sign do after kasra?
+      options:
+      - id: i
+        text: It makes the i last longer.
+        correct: true
+        feedback: Yes. It stretches the i.
+      - id: u
+        text: It makes a long u.
+        feedback: That is waw.
+      - id: y
+        text: It always says y.
+        feedback: Here, with no sign after kasra, it stretches i.
+      unsure: Think of bii.
+      hint: Kasra goes with i.
+    - id: ar-g03.u2.ca.3
+      goal: transfer
+      kind: source
+      rationale: A long u in a new word from a verse.
+      show: q:2:5
+      type: choice
+      prompt: "Ask a grown-up to point to the last word. Its waw follows a damma. What happens?"
+      options:
+      - id: a
+        text: "The u sound is held longer."
+        correct: true
+        feedback: "Yes. This waw stretches the u."
+      - id: b
+        text: "The waw says w."
+        feedback: "A waw with no sign after damma stretches the u."
+      - id: c
+        text: "The i sound is held longer."
+        feedback: "A long i needs a ya."
+      unsure: "Think of the sound in buu."
+      hint: "The damma gives the u sound."
+    - id: ar-g03.u2.ca.4
+      goal: ar-g03.u2.o3
+      kind: apply
+      rationale: Sorting by helper letter, from lesson 7.
+      type: choice
+      prompt: Which word belongs in the waw pile?
+      options:
+      - id: t
+        text: '{w:tut}'
+        correct: true
+        feedback: Yes. It has a waw after damma.
+      - id: f
+        text: '{w:fil}'
+        feedback: Fiil has a ya.
+      - id: k
+        text: '{w:kitab}'
+        feedback: Kitaab has an alif.
+      unsure: Look for the loop.
+      hint: The pile needs a waw.
+    - id: ar-g03.u2.ca.5
+      goal: ar-g03.u2.o4
+      kind: apply
+      rationale: Reading a long word, from lesson 8.
+      type: choice
+      prompt: Which sound do you hold in {w:fil}?
+      options:
+      - id: i
+        text: The i sound
+        correct: true
+        feedback: Yes. A ya follows kasra.
+      - id: a
+        text: The a sound
+        feedback: There is no alif here.
+      - id: u
+        text: The u sound
+        feedback: There is no waw here.
+      unsure: Find the helper letter.
+      hint: Think about the letter after the kasra.
+  b:
+    id: ar-g03.u2.cb
+    title: Check B
+    items:
+    - id: ar-g03.u2.cb.1
+      goal: ar-g03.u2.o1
+      kind: recall
+      rationale: Recall that waw stretches a u, with another word.
+      type: choice
+      prompt: Which word has a long u?
+      options:
+      - id: t
+        text: '{w:tut}'
+        correct: true
+        feedback: Yes. The waw stretches the u.
+      - id: h
+        text: '{w:huwa}'
+        feedback: That waw has its own vowel sign and says w.
+      - id: d
+        text: '{w:dik}'
+        feedback: Diik has a long i.
+      unsure: Find a waw with no sign.
+      hint: A waw with its own vowel says w.
+    - id: ar-g03.u2.cb.2
+      goal: ar-g03.u2.o2
+      kind: meaning
+      rationale: What a long i needs, from lesson 6.
+      type: choice
+      prompt: Which pair makes a long i?
+      options:
+      - id: ky
+        text: Kasra then ya
+        correct: true
+        feedback: Yes. That is long i.
+      - id: dw
+        text: Damma then waw
+        feedback: That is long u.
+      - id: fa
+        text: Fatha then alif
+        feedback: That is long a.
+      unsure: Think of bii.
+      hint: The first sign is below.
+    - id: ar-g03.u2.cb.3
+      goal: transfer
+      kind: source
+      rationale: A long i in a new word from a verse.
+      show: q:1:2
+      type: choice
+      prompt: "Ask a grown-up to point to the last word. Which sound does its ya stretch?"
+      options:
+      - id: a
+        text: "A long i."
+        correct: true
+        feedback: "Yes. This ya stretches the i."
+      - id: b
+        text: "A long u."
+        feedback: "A long u needs a waw."
+      - id: c
+        text: "A short a."
+        feedback: "Look at the ya after the kasra."
+      unsure: "Think of the sound in bii."
+      hint: "The kasra gives the i sound."
+    - id: ar-g03.u2.cb.4
+      goal: ar-g03.u2.o3
+      kind: apply
+      rationale: Sorting by helper letter with another card.
+      type: choice
+      prompt: Which word belongs in the ya pile?
+      options:
+      - id: d
+        text: '{w:dik}'
+        correct: true
+        feedback: Yes. It has a ya after kasra.
+      - id: b
+        text: '{w:bab}'
+        feedback: Baab has an alif.
+      - id: t
+        text: '{w:tut}'
+        feedback: Tuut has a waw.
+      unsure: Say each word with your helper.
+      hint: Think about the long i helper.
+    - id: ar-g03.u2.cb.5
+      goal: ar-g03.u2.o4
+      kind: apply
+      rationale: Reading a long word with a helper.
+      type: choice
+      prompt: A card says {w:bab}. What do you hold?
+      options:
+      - id: a
+        text: The a sound
+        correct: true
+        feedback: Yes. An alif follows fatha.
+      - id: i
+        text: The i sound
+        feedback: There is no ya here.
+      - id: u
+        text: The u sound
+        feedback: There is no waw here.
+      unsure: Find the helper letter.
+      hint: Think about which helper letter you see.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 17 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ar-g03/review-log.json" }
