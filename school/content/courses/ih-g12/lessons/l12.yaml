@@ -1,0 +1,152 @@
+id: ih-g12.u3.l12
+unit: ih-g12.u3
+number: 12
+slug: a-meal-on-a-list
+title: A meal on a list
+question: What travels with people?
+outcome:
+  id: ih-g12.u3.o4
+  can: say what a UNESCO heritage listing shows about a practice and what it leaves open
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: iftar, term: iftar, plain: "the meal that ends a day of fasting" }
+  - { id: heritage, term: intangible heritage, plain: "practices and skills that live in what people do, rather than in buildings or objects" }
+  - { id: inscribed, term: inscribed, plain: "entered on an official list" }
+sources: ["w:ih12-unesco-iftar", "w:ih12-unesco-living"]
+
+steps:
+  - id: open
+    title: In a new kitchen
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra, a made-up student, has moved to another country to study. One evening in Ramadan she cooks a dish she learned at home and invites two classmates to share her meal at sunset.
+
+          Her suitcase held few things. The way of doing this meal came too.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can something travel with a person without being packed?
+        options:
+          - id: practice
+            text: Yes. A way of doing things can go wherever its people go.
+            correct: true
+            feedback: "Yes. Skills and customs are carried in what people know and do."
+          - id: objects
+            text: No. Only things that can be carried and seen can travel.
+            feedback: "Think about how Yusra knows the dish. Nothing in a bag holds that knowledge for her."
+          - id: place
+            text: No. A custom belongs to one place and stays behind there.
+            feedback: "A custom may be strongly tied to a place and still be practised elsewhere."
+        unsure: "Think of a song you know by heart. Where is it kept?"
+        hint: "Ask where a skill is stored."
+
+  - id: read
+    title: What the list says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          UNESCO keeps a list of intangible heritage. In 2023 it inscribed iftar and its social traditions for four states: Azerbaijan, Iran, Türkiye and Uzbekistan.
+
+          UNESCO also says that practised heritage can be heritage only when the communities, groups or individuals who keep it recognise it; that is one condition among others. So a list does not make a practice matter to people. Their own recognition comes first.
+      - type: more
+        title: The inscription
+        text: "UNESCO Intangible Cultural Heritage, Iftar and its socio-cultural traditions. The school states the year and the four states in its own words."
+        source: w:ih12-unesco-iftar
+      - type: more
+        title: Who decides
+        text: "UNESCO Intangible Cultural Heritage, What is Intangible Cultural Heritage?, restated in the school's words."
+        source: w:ih12-unesco-living
+      - type: gloss
+        term: iftar
+      - type: gloss
+        term: heritage
+      - type: gloss
+        term: inscribed
+      - type: text
+        text: |
+          The entry names four states. It is not a list of every place where people break a fast, and these facts say nothing about people who have moved. Asking what travels with people is this lesson's question. The list is one clue: it shows that a shared meal and its customs can be treated as heritage.
+      - type: example
+        title: A worked example
+        setup: "Yusra writes a caption about her evening."
+        moves:
+          - { label: From the list, text: "Iftar and its social traditions were inscribed by UNESCO in 2023 for four states." }
+          - { label: From her story, text: "I cooked a dish from home and shared it." }
+          - { label: Not claimed, text: "That all who fast eat this dish, or that UNESCO listed my way of doing it." }
+
+  - id: try
+    title: From the entry, or added?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: Which statements are supported by the facts in this lesson?
+        categories:
+          - { id: yes, label: Supported }
+          - { id: no, label: Not supported here }
+        items:
+          - { id: year, text: "The inscription of iftar and its social traditions dates from 2023.", category: yes, feedback: "The lesson gives that year." }
+          - { id: four, text: "Four states are named in the entry, Uzbekistan among them.", category: yes, feedback: "Uzbekistan is one of the four." }
+          - { id: only, text: "Iftar is practised only in the four states that are named.", category: no, feedback: "Naming four states says nothing about everywhere else." }
+          - { id: community, text: "Practised heritage needs the recognition of its communities.", category: yes, feedback: "This is what UNESCO's page says about heritage." }
+          - { id: moved, text: "The entry records how migrants carried iftar abroad.", category: no, feedback: "These facts say nothing of migrants." }
+        hint: "For each one, ask: which sentence of the reading says this?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone says, "Iftar is heritage, so every Muslim must hold it in one set way." A heritage list describes customs that people practise. It is not a religious ruling and it does not tell anyone how to worship. A question about how to fast goes to a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up city keeps a list of local customs. It names a spring kite day and gives two neighbourhoods that put it forward.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A visitor says, "So kites are flown only in those two neighbourhoods." What is the best answer?
+        options:
+          - id: not-only
+            text: "The list shows who put it forward, not everywhere it happens."
+            correct: true
+            feedback: "Yes. Naming some places does not rule out others."
+          - id: agree
+            text: "That is right, because a list names all the places of a custom."
+            feedback: "Nothing says the list is complete in that way."
+          - id: nowhere
+            text: "Kites are flown nowhere else, unless the city adds a place."
+            feedback: "A custom does not wait for a list before it can happen somewhere."
+        reason:
+          prompt: Why?
+          options:
+            - { id: scope, text: "Putting a custom forward is a different fact from where it is practised.", correct: true, feedback: "Yes. Keep the two facts apart." }
+            - { id: size, text: "Two neighbourhoods are too few for any custom to be a real custom.", feedback: "Size does not decide whether something is a custom." }
+            - { id: age, text: "A custom on a list must be older than the list and so wider than it.", feedback: "Age does not show how far something has spread." }
+        unsure: "What did the two neighbourhoods actually do?"
+        hint: "Ask what the naming of a place is evidence of."
+        retry:
+          prompt: "Another one. A made-up school records that three classes proposed a yearly reading morning. What does the record show?"
+          options:
+            - { id: proposed, text: "Three classes proposed it; others may read on such mornings too.", correct: true, feedback: "Yes. It shows who proposed, and leaves the rest open." }
+            - { id: alone, text: "Only those three classes have ever taken part in a reading morning.", feedback: "Proposing something is not the same as being alone in doing it." }
+            - { id: everyone, text: "Every class in the school takes part in the reading morning now.", feedback: "Nothing in the record says so." }
+
+recall:
+  - { id: ih-g12.u3.l12.r1, q: "In which year, and for which four states, did UNESCO inscribe iftar and its social traditions?", a: "In 2023, for Azerbaijan, Iran, Türkiye and Uzbekistan." }
+  - { id: ih-g12.u3.l12.r2, q: "According to UNESCO, when does practised heritage count as heritage?", a: "Only when the communities who practise it recognise it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a student who has moved. List two things they might pack and two things they carry in what they know. Circle one of the second kind, and write what a list could and could not tell you about it.

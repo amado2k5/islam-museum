@@ -1,0 +1,147 @@
+id: qr-g08.u7.l27
+unit: qr-g08.u7
+number: 27
+slug: backbiting-and-what-it-is-not
+title: True, but not yours to spread
+question: What is backbiting, and what is it not?
+outcome:
+  id: qr-g08.u7.o3
+  can: tell backbiting apart from a false accusation and from telling a trusted adult to stop harm
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: backbite, term: backbiting, plain: "saying about someone who is not there something true that they would dislike" }
+  - { id: accuse, term: false accusation, plain: "saying something about a person that is not so" }
+  - { id: trusted, term: trusted adult, plain: "a grown-up you trust to help, such as a parent or a teacher" }
+sources: ["q:49:12", "h:muslim-2589", "h:bukhari-6018", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: "But it is true"
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rami got a low mark and was upset. Later, when Rami is not there, another pupil tells the lunch table. When someone objects, he says, "What? It is true."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does it make a difference that the story about Rami is true?
+        options:
+          - { id: still, text: "It is not made up, but it may still be wrong to tell.", correct: true, feedback: "That is worth testing. Read the report below." }
+          - { id: free, text: "Yes, because true things may be told to anyone at all.", feedback: "Keep this idea in mind and check it against the report." }
+          - { id: same, text: "No, because every word about an absent person is a lie.", feedback: "Something can be true and still be about an absent person. Read on." }
+        unsure: "Ask how Rami would feel about it. Then read on."
+        hint: "Ask whether being true is the only question."
+
+  - id: read
+    title: What the word means
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:12"
+        teach: |
+          This verse tells believers not to backbite one another. It asks whether one of them would love to eat the flesh of a dead brother; they would hate that. The same verse warns against much suspicion and spying, and ends with being mindful of God, who accepts repentance and is Merciful.
+      - type: text
+        text: |
+          A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that Prophet Muhammad explained **backbiting** as mentioning your brother in a way he dislikes. He was asked what if it is true. He said that if it is true it is backbiting, and if it is not, it is a **false accusation**.
+      - type: more
+        title: The report
+        text: "Sahih Muslim, number 2589, in the book on good manners and family ties."
+        source: "h:muslim-2589"
+      - type: gloss
+        term: backbite
+      - type: gloss
+        term: accuse
+      - type: gloss
+        term: trusted
+      - type: text
+        text: |
+          Telling a trusted adult so that harm can stop is different. Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult. Tell the person who can help, and tell only what is needed.
+      - type: example
+        title: A worked example
+        setup: "A pupil has seen a younger child being pushed every day near the gate."
+        moves:
+          - { label: Aim, text: "The aim is to stop harm, not to make fun of anyone." }
+          - { label: Who, text: "A trusted adult, not the whole class." }
+          - { label: What, text: "What was seen, where and when, without extra stories." }
+
+  - id: try
+    title: Which is it?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Each speaker talks about someone who is not there. Sort each one.
+        categories:
+          - { id: back, label: "Backbiting" }
+          - { id: false, label: "False accusation" }
+          - { id: help, label: "Telling to stop harm" }
+        items:
+          - { id: a, text: "Telling friends, truly, that Hiba cried in class, which she would hate.", category: back, feedback: "It is true and she would dislike it." }
+          - { id: b, text: "Telling the team that Omar cheated, though he did not.", category: false, feedback: "It is not so. The report calls this a false accusation, not backbiting." }
+          - { id: c, text: "Telling a teacher that someone keeps hitting a classmate, so it stops.", category: help, feedback: "It goes to someone who can help, to stop harm." }
+          - { id: d, text: "Laughing with others about how Sara really does stammer, which upsets her.", category: back, feedback: "It is true, and it mentions her in a way she dislikes." }
+        hint: "Ask two things: is it so, and what is the telling for?"
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "The pupil at lunch says, \"It cannot be backbiting, because I did not invent it.\" What is the best reply?"
+        options:
+          - { id: true, text: "The report counts a true thing he dislikes as backbiting.", correct: true, feedback: "Yes. An invented thing is a different wrong, a false accusation." }
+          - { id: right, text: "That is right, as only invented stories can be backbiting.", feedback: "The report puts invented stories under another name. Read it again." }
+          - { id: all, text: "Any mention of Rami is backbiting, even one he would like.", feedback: "The report speaks of mentioning someone in a way he dislikes." }
+        unsure: "Find the question about truth in the report."
+        hint: "Ask what the report says if the thing is true."
+      - type: safety
+        title: Do not stay silent about harm
+        text: |
+          If you or someone else is being hurt, frightened or made unsafe, tell a trusted adult straight away. You may report it even if it happened only once, without proof and without confronting anyone first. A promise to keep a secret should not stop you getting help. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number.
+      - type: more
+        title: Speaking up to stop harm
+        text: "This is from Al-Nawawi's Riyad al-Salihin, in the chapter on backbiting that is allowed (in Arabic). An AI read the start of it; no scholar has checked the restatement."
+        source: "w:nawawi-riyad-backbiting"
+      - type: text
+        text: |
+          Another report, in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in God and the Last Day should say what is good or keep silent. We use it as a pause before talking.
+      - type: more
+        title: The second report
+        text: "Sahih al-Bukhari, number 6018. It also speaks of neighbours and guests."
+        source: "h:bukhari-6018"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a group chat, someone posts a true but embarrassing story about a player who is not in the chat. There is no safety concern that needs the story to be told. What fits this lesson?"
+        options:
+          - { id: stop, text: "Do not pass it on, and ask them to leave it there.", correct: true, feedback: "Yes. It is true, but it mentions the player in a way they would dislike." }
+          - { id: share, text: "Pass it to one close friend only, since it is true.", feedback: "A smaller audience still hears the story." }
+          - { id: check, text: "Find out whether it is true, then pass it on if so.", feedback: "Truth does not take it out of the report's meaning of backbiting." }
+        unsure: "Think of the question about truth in the report."
+        hint: "Ask how the absent player would take it."
+        retry:
+          prompt: "A pupil sees that a friend is being sent frightening messages. The friend asks her to tell no one. What fits this lesson?"
+          options:
+            - { id: adult, text: "Tell a trusted adult, so that the friend can be helped.", correct: true, feedback: "Yes. This is to stop harm. You can tell your friend you are getting help." }
+            - { id: quiet, text: "Keep silent, since speaking of the sender is backbiting.", feedback: "Telling to stop harm is different. Al-Nawawi writes that speaking up to get a wrong stopped is allowed." }
+            - { id: post, text: "Warn the whole class by sharing the messages with them.", feedback: "That spreads it widely. Take it to someone who can help." }
+
+recall:
+  - { id: qr-g08.u7.l27.r1, q: "What is backbiting, as this lesson uses the report of Muslim 2589?", a: "Saying about someone who is not there something they would dislike, when it is true. If it is not true, it is a false accusation." }
+  - { id: qr-g08.u7.l27.r2, q: "Is telling a trusted adult so that harm can stop backbiting?", a: "No. Al-Nawawi writes that speaking about a person is allowed to get help to stop a wrong." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: "Backbiting", "False accusation" and "Telling to stop harm". In each, write one made-up example. Under the third, write which kind of adult could help. Use no real names.

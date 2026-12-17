@@ -1,0 +1,126 @@
+# The companion episode for Arabic 7: a script only; no audio exists.
+id: ar-g07.podcast
+episode: AR-G07-EN-01
+course_edition: "2026.12-ai.1"
+title: "Ask the way"
+language: en
+target_minutes: 3
+question: How does a sentence change with the person you speak to?
+summary: |
+  Two voices walk through the course in about three minutes: who is acting, the order of verb and subject, words that say where, polite requests and directions.
+key_ideas:
+  - A verb often shows who acts.
+  - A preposition changes the ending of the noun after it.
+  - A command changes for a boy, a girl or a group.
+pause_questions:
+  - Which verb beginning means we?
+  - Which command ending speaks to a girl?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or with a licensed synthetic voice disclosed as such. Nothing is cleared until the founder records the licences.
+chapters:
+  - id: ar-g07.podcast.c1
+    start: "0:00"
+    title: "Who is acting"
+    action: "Say the beginning that means we."
+    lessons: [ar-g07.u1.l1, ar-g07.u1.l2, ar-g07.u1.l3, ar-g07.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome. In this course we learn to ask for things and to tell someone the way in Arabic. We start with verbs."
+      - who: learner
+        text: "Why verbs first?"
+      - who: guide
+        text: "Because an Arabic verb often shows who is acting. Aktubu, with an a at the start, means I write. Naktubu, with na, means we write."
+      - who: learner
+        text: "And he and she?"
+      - who: guide
+        text: "Yaktubu, with ya, is he writes. Taktubu, with ta, is she writes, and it is also you write when you speak to a boy."
+      - who: learner
+        text: "So one form can mean two things?"
+      - who: guide
+        text: "Yes, and the sentence around it tells you which. For a girl you add ina: taktubina."
+  - id: ar-g07.podcast.c2
+    start: "0:40"
+    title: "Groups and order"
+    action: "Say which form suits a group of women."
+    lessons: [ar-g07.u2.l5, ar-g07.u2.l6, ar-g07.u3.l9, ar-g07.u3.l10]
+    lines:
+      - who: guide
+        text: "For a group with males, they write is yaktubuna. For a group of women it is yaktubna."
+      - who: learner
+        text: "I noticed the verb does not always match."
+      - who: guide
+        text: "Right. When the verb comes first, it stays singular, even before a plural. Dhahaba at-tullabu means the students went. When the students come first, the verb is plural: at-tullabu dhahabu."
+      - who: learner
+        text: "Same meaning?"
+      - who: guide
+        text: "Yes. Only the order and the form of the verb change."
+  - id: ar-g07.podcast.c3
+    start: "1:15"
+    title: "Where is it?"
+    action: "Say the word for between."
+    lessons: [ar-g07.u4.l13, ar-g07.u4.l14, ar-g07.u4.l15, ar-g07.u4.l16]
+    lines:
+      - who: guide
+        text: "Fi means in, ala means on, min means from and ila means to. After them the noun ends in i: fi al-mathafi, in the museum."
+      - who: learner
+        text: "And in front or behind?"
+      - who: guide
+        text: "Amama is in front of and khalfa is behind. Fawqa is above, tahta is under, bayna is between and bi-janibi is beside."
+      - who: learner
+        text: "Do these change the noun too?"
+      - who: guide
+        text: "Yes, the noun after them ends in i as well."
+  - id: ar-g07.podcast.c4
+    start: "1:50"
+    title: "Asking politely"
+    action: "Say please to a girl."
+    lessons: [ar-g07.u6.l21, ar-g07.u6.l22, ar-g07.u6.l23, ar-g07.u6.l24]
+    lines:
+      - who: guide
+        text: "To ask someone to do something, use the command. To a boy, udkhul, enter. To a girl, udkhuli. To a group, udkhulu."
+      - who: learner
+        text: "How do I say please?"
+      - who: guide
+        text: "Min fadlika to a boy, min fadliki to a girl. To say do not, use la: la tadkhul, do not enter."
+      - who: learner
+        text: "That sounds sharp."
+      - who: guide
+        text: "Adding please and your tone make it kind."
+  - id: ar-g07.podcast.c5
+    start: "2:25"
+    title: "The way"
+    action: "Write one direction for your own made-up map."
+    lessons: [ar-g07.u7.l25, ar-g07.u7.l26, ar-g07.u8.l31, ar-g07.u8.l32]
+    lines:
+      - who: guide
+        text: "Ask ayna al-mathafu, where is the museum? A reply may be inatif yaminan, turn right, or idhhab ila al-amami, go straight ahead."
+      - who: learner
+        text: "And if I get lost in real life?"
+      - who: guide
+        text: "Ask a member of staff, or stay with a trusted adult. Do not follow a stranger."
+      - who: learner
+        text: "Can you check how I say it?"
+      - who: guide
+        text: "Not from a page. A speaker of Arabic can."
+pronunciation:
+  - { term: "Arabic", say: "AR-a-bik" }
+  - { term: "ayna", say: "AY-na" }
+  - { term: "yaminan", say: "ya-MEE-nan" }
+  - { term: "shimalan", say: "shi-MAA-lan" }
+  - { term: "min fadlika", say: "min FAD-li-ka" }
+prohibited:
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No real address or place is given directions to.
+sources:
+  - "w:thatcher-arabic-grammar"
+  - "w:hava-dictionary"
+disclosure: This script was drafted with AI help and has not been reviewed by an Arabic teacher. No recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }

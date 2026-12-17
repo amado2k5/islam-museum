@@ -1,0 +1,140 @@
+id: qr-g08.u5.l19
+unit: qr-g08.u5
+number: 19
+slug: why-brothers
+title: Still brothers
+question: Why does verse 10 call them brothers?
+outcome:
+  id: qr-g08.u5.o3
+  can: explain how verse 10 links calling the believers brothers with making peace
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: brothers, term: brothers, plain: "here, people joined by faith; Ibn Kathir explains it this way" }
+  - { id: mindful, term: mindful of God, plain: "remembering God and taking care to do what He asks" }
+sources: ["q:49:9", "q:49:10", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: After a fight
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has read verse 9 about two groups of believers who fight. He asks, "After that, what are they to each other? Strangers? Enemies?" His study partner says the next verse gives a word for it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the next verse to call the believers?
+        options:
+          - { id: bro, text: "Brothers.", correct: true, feedback: "That is the word in the English meaning. Now see what the verse does with it." }
+          - { id: strange, text: "Strangers.", feedback: "A fight can make people feel like strangers. Read what the verse calls them." }
+          - { id: judge, text: "Judges.", feedback: "Judging a dispute is a task. Look for what the believers are to each other." }
+        unsure: "Guess a word, then check it against the verse."
+        hint: "Ask what word joins people rather than separates them."
+
+  - id: read
+    title: A statement and a therefore
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:9"
+        teach_heading: The verse just before
+        teach: |
+          This verse speaks of two groups of believers who fight, and asks for peace between them. It also speaks of the case where one group does wrong to the other.
+      - type: source
+        ref: "q:49:10"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that the believers are brothers. So make peace between your brothers, and be mindful of God, so that you may receive mercy.
+        applies: |
+          We follow the link between the first sentence and the request that comes after it.
+      - type: gloss
+        term: brothers
+      - type: gloss
+        term: mindful
+      - type: text
+        text: |
+          Notice the order. First comes a statement: the believers are brothers. Then comes *therefore*: make peace. The word *therefore* shows that the request rests on the statement. Because they are brothers, a split between them is something to mend.
+
+          Ibn Kathir explains that they are brothers in faith, and that "your brothers" here means the two groups that fight each other. So the group that did wrong is not cast out of this word by the fighting.
+
+          That does not make its wrong right. Verse 9 still speaks of a side doing wrong.
+
+          So two things stand together. A person can say clearly that an act was wrong, and still not treat the one who did it as a stranger. That last sentence is our own way of putting it, for small everyday quarrels.
+      - type: more
+        title: Where the explanation comes from
+        text: "The words about brothers in faith and the two groups are from an English abridgement of Ibn Kathir's commentary, restated in our own words. No scholar has checked the restatement."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil asks which part of verse 10 gives a reason and which part gives a task."
+        moves:
+          - { label: Reason, text: "The believers are brothers." }
+          - { label: Task, text: "Make peace between your brothers." }
+          - { label: With it, text: "Be mindful of God. The verse connects this with hope of mercy." }
+
+  - id: try
+    title: Sort the parts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: What job does each part of verse 10 do?
+        categories:
+          - { id: says, label: "Says what the believers are" }
+          - { id: ask, label: "Asks them to do something" }
+          - { id: hope, label: "Says what they may receive" }
+        items:
+          - { id: a, text: "The believers are brothers.", category: says, feedback: "It is a statement, not a task." }
+          - { id: b, text: "Make peace between your brothers.", category: ask, feedback: "It is a request to act." }
+          - { id: c, text: "Be mindful of God.", category: ask, feedback: "This is a second request." }
+          - { id: d, text: "Mercy.", category: hope, feedback: "The verse says this so that you may receive it." }
+        hint: "Ask of each part: is it telling what is, what to do, or what may follow?"
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"They are brothers, so neither side can have done anything wrong.\" What is a good reply?"
+        options:
+          - { id: both, text: "Verse 9 speaks of a wrong, and verse 10 still says brothers.", correct: true, feedback: "Yes. The two verses hold both together." }
+          - { id: agree, text: "That is so, because brothers can never harm each other.", feedback: "Verse 9 speaks of one group of believers doing wrong to another." }
+          - { id: cast, text: "The side in the wrong stops being their brothers from then on.", feedback: "Neither verse says that. Verse 10 asks for peace between your brothers." }
+        unsure: "Read the two verses side by side."
+        hint: "Ask what each verse says about the two groups."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil writes, \"Verse 10 asks people to make peace and gives no reason at all.\" Which correction is best?"
+        options:
+          - { id: reason, text: "It gives one: the believers are brothers.", correct: true, feedback: "Yes. The word therefore ties the request to that statement." }
+          - { id: win, text: "It gives one: the stronger group is brothers.", feedback: "The verse speaks of the believers, not only of a stronger group." }
+          - { id: none, text: "No correction is needed for this sentence.", feedback: "Look at the sentence that comes before the request." }
+        unsure: "Look for the word that links two sentences."
+        hint: "Ask what stands just before the request."
+        retry:
+          prompt: "Another pupil writes, \"Verse 10 says the believers are brothers and asks nothing of them.\" Which correction is best?"
+          options:
+            - { id: two, text: "It asks for peace and mindfulness of God.", correct: true, feedback: "Yes. Both requests follow the statement." }
+            - { id: one, text: "It asks only that the two groups stay apart.", feedback: "The verse asks for peace, not distance." }
+            - { id: ok, text: "The sentence is complete and accurate.", feedback: "Read on past the first sentence of the verse." }
+
+recall:
+  - { id: qr-g08.u5.l19.r1, q: "What follows from the statement that the believers are brothers?", a: "Therefore make peace between your brothers. The verse also asks them to be mindful of God, that they may receive mercy." }
+  - { id: qr-g08.u5.l19.r2, q: "Whom does Ibn Kathir explain as your brothers here?", a: "The two groups that are fighting each other, who are brothers in faith." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "What is" and "What to do". Under them, place the parts of verse 10 from memory, then check with a printed meaning. Draw an arrow that shows where "therefore" leads.

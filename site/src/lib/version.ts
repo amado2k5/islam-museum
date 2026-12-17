@@ -2,13 +2,16 @@
 // CANARY.md (repo root) — the single source of truth for the version shown in the
 // footer and on the changelog page. See docs/engineering/15-release-notes-and-versioning.md.
 import { readFileSync } from "node:fs";
-import { repoPath } from "./paths";
+import { repoPath, REPO_ROOT } from "./paths";
+import { NOTES_DIR, readNotes, withPendingNotes, type CanaryNote } from "../../../scripts/lib/canary";
 
 export interface SiteVersion {
   version: string;
   date: string;
   /** The raw CANARY.md text, for the changelog page to render. */
   canary: string;
+  /** The release notes in `canary.d/` that are not folded into CANARY.md yet (scripts/lib/canary.ts). */
+  pending: CanaryNote[];
 }
 
 let cached: SiteVersion | null = null;
@@ -22,8 +25,17 @@ export function siteVersion(): SiteVersion {
     canary = "";
   }
   const m = canary.match(/^## v(\d+\.\d+\.\d+) — (\d{4}-\d{2}-\d{2})/m);
-  cached = { version: m ? m[1] : "", date: m ? m[2] : "", canary };
+  // A note that cannot be read stops the build here, as it stops `npm run validate`: it is never dropped silently.
+  const { notes, strays } = readNotes(REPO_ROOT);
+  const bad = [...strays.map((f) => `${NOTES_DIR}/${f}: not a release note`), ...notes.flatMap((n) => n.problems.map((p) => `${NOTES_DIR}/${n.name}: ${p}`))];
+  if (bad.length) throw new Error(`Release notes in ${NOTES_DIR}/ cannot be read:\n  ${bad.join("\n  ")}`);
+  cached = { version: m ? m[1] : "", date: m ? m[2] : "", canary, pending: notes };
   return cached;
+}
+
+/** The release blocks the changelog page shows: CANARY.md, with the notes not folded yet in the newest block. */
+export function changelogBlocks(v: SiteVersion = siteVersion()): CanaryBlock[] {
+  return withPendingNotes(canaryBlocks(v.canary), v.pending);
 }
 
 export interface CanaryBlock {

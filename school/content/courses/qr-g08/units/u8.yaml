@@ -1,0 +1,232 @@
+id: qr-g08.u8
+number: 8
+slug: unit-8
+title: All people, and two verses in context
+question: How do you explain a verse in its place?
+intro: |
+  The last unit reads verse 13, which speaks to all people. Then you practise explaining a verse in its place: what comes before and after it, what it says in plain words, what a commentary explains, and one thing it does not say. You do this with verses 6 and 12.
+lessons: [qr-g08.u8.l29, qr-g08.u8.l30, qr-g08.u8.l31, qr-g08.u8.l32]
+likely_error: "Explaining one verse as if it stood alone, or adding what it does not say."
+repair: "Read what comes before and after. Restate only what the verse says, name the commentary for anything from it, and say one thing the verse does not say."
+summary_points:
+  - "Verse 13 speaks to all people: nations and tribes are for knowing one another, and the most honoured with God is the most mindful of Him."
+  - "Before explaining a verse, gather its place, its plain words, what a commentary explains and one limit."
+  - "Verse 6 asks believers to check news brought by a wrongdoer, so as not to harm people in ignorance and afterward repent of what they did. It does not call all news false."
+  - "Verse 12 tells believers to avoid much suspicion, not to spy and not to backbite. It does not call every suspicion a sin."
+key_visual: qr-g08-u8-four-things
+handout:
+  title: Explain a verse
+  task: |
+    Choose verse 6 or verse 12. Write four lines: its place, its plain words, what Ibn Kathir explains, and one thing it does not say. Copy any stop marks from a printed copy and write what each says. Put a star beside anything that is your own idea.
+  needs: Paper, a pen and a printed copy of verses 1 to 13 of al-Hujurat.
+investigation:
+  id: qr-g08.u8.inv
+  title: A card for verse 2
+  minutes: 20
+  brief: "A study group wants a card that explains verse 2 in its place without adding to it."
+  steps:
+    - id: place
+      title: Find its place
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:49:1-3"
+          teach: |
+            Verse 1 tells believers not to hurry ahead of God and His messenger. Verse 2 is about voices near Prophet Muhammad. Verse 3 says God has tested for righteousness the hearts of those who lower their voices before the messenger.
+        - type: choice
+          id: place-choice
+          evidence: guided
+          prompt: "Which note gives the place of verse 2?"
+          options:
+            - { id: between, text: "After not hurrying ahead, before lowered voices.", correct: true, feedback: "Yes. It names what comes before and after." }
+            - { id: words, text: "It tells believers not to raise their voices.", feedback: "That restates the verse. Place is about its neighbours and whom it addresses." }
+            - { id: end, text: "It is the last verse that mentions the messenger.", feedback: "Verse 3 also mentions him. Look again at what follows." }
+          unsure: "Look at what verses 1 and 3 are about."
+          hint: "Ask what stands on each side of the verse."
+    - id: words
+      title: Say it and limit it
+      minutes: 6
+      blocks:
+        - type: sort
+          id: card-sort
+          evidence: guided
+          prompt: Which lines may go on the card as what verse 2 says?
+          categories:
+            - { id: yes, label: "Verse 2 says it" }
+            - { id: no, label: "Verse 2 does not say it" }
+          items:
+            - { id: a, text: "Believers are not to raise their voices above his.", category: yes, feedback: "This restates the verse." }
+            - { id: b, text: "Deeds could be lost without the person noticing.", category: yes, feedback: "The verse gives this warning." }
+            - { id: c, text: "Nobody may ever speak loudly anywhere.", category: no, feedback: "The verse is about voices toward Prophet Muhammad." }
+            - { id: d, text: "A person who speaks softly is better than you.", category: no, feedback: "The verse gives you no way to rank people around you." }
+          hint: "Ask whom the voices in the verse are directed to."
+    - id: comm
+      title: Add the commentary
+      minutes: 4
+      blocks:
+        - type: text
+          text: |
+            Ibn Kathir explains that the verse teaches respect for Prophet Muhammad: not raising a voice over his, and not shouting to him as people shout to one another.
+        - type: choice
+          id: label
+          evidence: guided
+          prompt: "How should the card show this explanation?"
+          options:
+            - { id: name, text: "Write it with Ibn Kathir's name beside it.", correct: true, feedback: "Yes. A reader can then tell it from the verse's own words." }
+            - { id: merge, text: "Mix it into the verse's words without a note.", feedback: "A reader could not tell which part is the verse." }
+            - { id: own, text: "Write it as the group's own idea.", feedback: "It came from a commentary, so say so." }
+          unsure: "Who explained it?"
+          hint: "Ask where the explanation came from."
+    - id: finish
+      title: Finish the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "Write or say a four-line explanation of verse 2: place, plain words, commentary, limit."
+          model: |
+            Place: between not hurrying ahead of the messenger and the praise of lowered voices. Words: believers are not to raise their voices above that of Prophet Muhammad or shout to him, or their deeds could be lost unnoticed. Commentary: Ibn Kathir explains it as respect for him. Limit: it does not say that all loud speech is a sin.
+          criteria:
+            - "All four lines are there."
+            - "The commentary is named."
+            - "The limit does not add a new rule."
+  product: "A four-line card explaining verse 2 in its place."
+  self_check:
+    - "The place mentions what comes before and after."
+    - "The plain words add nothing to the verse."
+    - "The commentary is named."
+    - "There is one thing the verse does not say."
+  paper: "Write the headings Place, Plain words, Commentary and Limit, and complete each from a printed copy of verses 1 to 3."
+checks:
+  a:
+    id: qr-g08.u8.ca
+    title: Check A
+    items:
+      - id: qr-g08.u8.ca.1
+        goal: qr-g08.u8.o1
+        kind: recall
+        rationale: "Recall of the purpose given in verse 13, from lesson 29."
+        type: choice
+        prompt: "In verse 13, why are people made into nations and tribes?"
+        options:
+          - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. That is the purpose the verse gives." }
+          - { id: rank, text: "So that some may be ranked over others.", feedback: "The verse places honour in mindfulness of God, not in groups." }
+          - { id: apart, text: "So that they may live far apart.", feedback: "The verse speaks of knowing, not of keeping apart." }
+        unsure: "Think of what the verse says after nations and tribes."
+        hint: "Ask what the verse says people will be able to do."
+      - id: qr-g08.u8.ca.2
+        goal: qr-g08.u8.o2
+        kind: meaning
+        rationale: "Meaning of the limit, from lesson 30."
+        type: choice
+        prompt: "When explaining a verse, what is a limit?"
+        options:
+          - { id: not, text: "What a verse leaves unsaid.", correct: true, feedback: "Yes. Naming it keeps you from adding it." }
+          - { id: len, text: "The number of words you may use in it.", feedback: "Length is not meant here. Think about content." }
+          - { id: stop, text: "A mark where a reader may pause.", feedback: "That is a stop mark, a different thing." }
+        unsure: "Think of the fourth thing you gather."
+        hint: "Ask what guards against adding to a verse."
+      - id: qr-g08.u8.ca.3
+        goal: qr-g08.u8.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading the reason in verse 6, from lesson 31."
+        type: choice
+        prompt: "What reason does verse 6 give for checking the news?"
+        options:
+          - { id: harm, text: "To avoid harm done in ignorance.", correct: true, feedback: "Yes, and then repenting of what was done." }
+          - { id: clever, text: "So as to look wiser than the bringer.", feedback: "The verse says nothing about looking wise." }
+          - { id: punish, text: "So as to punish whoever brought it.", feedback: "The verse speaks of avoiding harm, not of punishing the bringer." }
+        unsure: "Look at what follows the order to verify."
+        hint: "Ask what the verse says might happen otherwise."
+      - id: qr-g08.u8.ca.4
+        goal: qr-g08.u8.o4
+        kind: apply
+        rationale: "Keeping the amounts in verse 12, from lesson 32."
+        type: choice
+        prompt: "A pupil's explanation says, \"Verse 12 calls every doubt about anyone a sin.\" How should it be repaired?"
+        options:
+          - { id: much, text: "Say it asks to avoid much suspicion; some is sin.", correct: true, feedback: "Yes. The verse uses much and some." }
+          - { id: none, text: "Say it allows any suspicion kept to yourself.", feedback: "The verse asks believers to avoid much suspicion. A thought may come unchosen, but keeping and building on a baseless one is what is warned against." }
+          - { id: spy, text: "Say it asks you to find out whether each doubt is true.", feedback: "That could become spying, which the verse tells believers not to do." }
+        unsure: "Look for the words about amount."
+        hint: "Ask how much suspicion the verse speaks of."
+      - id: qr-g08.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, using a verse the unit does not teach."
+        type: choice
+        prompt: "A pupil explains verse 5 alone as, \"Waiting is always better than speaking.\" Verses 4 and 5 are about those who called the messenger from behind the private rooms. Which repair fits?"
+        options:
+          - { id: place, text: "It means waiting until he came out.", correct: true, feedback: "Yes. Verse 4 gives the setting, and the verse does not speak of all waiting." }
+          - { id: keep, text: "Keep it, because patience is a good quality.", feedback: "Patience can be good, yet this verse is about a particular waiting." }
+          - { id: drop, text: "Say the verse cannot be explained at all.", feedback: "It can be, with its neighbour. Read verse 4 first." }
+        unsure: "Read verse 4 together with verse 5."
+        hint: "Ask who was waiting for whom."
+  b:
+    id: qr-g08.u8.cb
+    title: Check B
+    items:
+      - id: qr-g08.u8.cb.1
+        goal: qr-g08.u8.o2
+        kind: recall
+        rationale: "Recall of the four things, from lesson 30."
+        type: choice
+        prompt: "Which set holds the four things to gather before explaining a verse?"
+        options:
+          - { id: four, text: "Place, plain words, commentary, limit.", correct: true, feedback: "Yes. Each has its own job." }
+          - { id: feel, text: "Place, plain words, your feeling, a guess.", feedback: "A feeling or guess is not one of the four." }
+          - { id: fast, text: "Plain words, a title, a picture, a slogan.", feedback: "These leave out the neighbours, the commentary and the limit." }
+        unsure: "Think of the diagram with four boxes."
+        hint: "Ask which set keeps the sources apart."
+      - id: qr-g08.u8.cb.2
+        goal: qr-g08.u8.o3
+        kind: meaning
+        rationale: "Finding what a summary of verse 6 leaves out, from lesson 31."
+        type: choice
+        prompt: "A pupil sums up verse 6 as, \"Believers, when a wrongdoer brings news, verify it.\" What has he left out?"
+        options:
+          - { id: why, text: "The reason: to avoid harm and later repentance.", correct: true, feedback: "Yes. Believers check so that they do not harm people in ignorance and afterward repent of it." }
+          - { id: punish, text: "The order to punish the one who brought it.", feedback: "Read the whole verse. It asks for checking, not punishing." }
+          - { id: false, text: "The warning that the news is surely false.", feedback: "The verse does not decide the news is false before it is checked." }
+        unsure: "Think about what comes after the order to check."
+        hint: "Ask what the verse wants believers to stay safe from."
+      - id: qr-g08.u8.cb.3
+        goal: qr-g08.u8.o1
+        kind: source
+        show: "q:49:13"
+        rationale: "Correcting a claim of rank by nation, from lesson 29."
+        type: choice
+        prompt: "A pupil writes that this verse ranks some nations above others. Which correction rests on the verse?"
+        options:
+          - { id: mind, text: "Rank with God goes by conduct, not by nation.", correct: true, feedback: "Yes. Nations and tribes are for knowing one another." }
+          - { id: known, text: "Rank goes to the nations that others know best.", feedback: "Knowing one another is a purpose, not a measure of rank." }
+          - { id: none, text: "No one is honoured above anyone else at all.", feedback: "The verse does speak of those who are most honoured with God." }
+        unsure: "Read what nations and tribes are for, then read on."
+        hint: "Ask what the verse says people differ in before God."
+      - id: qr-g08.u8.cb.4
+        goal: qr-g08.u8.o4
+        kind: apply
+        rationale: "Applying verse 12 and the report, from lesson 32."
+        type: choice
+        prompt: "A boy says of an absent friend, \"He cried at the match. It's true, so I can tell everyone.\" He knows the friend would hate this. There is no safety concern that needs it to be told. What fits?"
+        options:
+          - { id: keep, text: "Keep it to himself; true words can be backbiting.", correct: true, feedback: "Yes. The report counts it when the person would dislike it." }
+          - { id: tell, text: "Tell it, since only false words are a problem.", feedback: "The report names both, and a true remark can be backbiting." }
+          - { id: ask, text: "Check other people's messages to confirm it first.", feedback: "Confirming it does not change that the friend would dislike it, and it may be spying." }
+        unsure: "Think about what the friend would feel."
+        hint: "Ask whether truth changes what the friend would dislike."
+      - id: qr-g08.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, using a verse the unit does not teach."
+        type: choice
+        prompt: "A pupil explains verse 3 as, \"Quiet people everywhere are promised a great reward.\" Which repair fits?"
+        options:
+          - { id: him, text: "It is about voices before the messenger.", correct: true, feedback: "Yes. The verse names whom the lowered voices are before." }
+          - { id: all, text: "Say it promises reward to any quiet person in class.", feedback: "That keeps the same addition. Read before whom the voices are lowered." }
+          - { id: none, text: "Say the verse promises no reward to anyone.", feedback: "It speaks of forgiveness and great reward for those it describes." }
+        unsure: "Think about where the voices are lowered."
+        hint: "Ask before whom the voices are lowered."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }

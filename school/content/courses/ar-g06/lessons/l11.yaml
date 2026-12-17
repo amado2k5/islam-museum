@@ -1,0 +1,144 @@
+id: ar-g06.u3.l11
+unit: ar-g06.u3
+number: 11
+slug: the-letter-that-drops
+title: The letter that drops
+question: Why does "stop" lose a letter?
+outcome:
+  id: ar-g06.u3.o11
+  can: explain why the w of the verb for stop is missing in the present, and recognise its present forms
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: weak, term: weak letter, plain: "a root letter, such as w, that can change or drop out of some forms of a word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A missing letter
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A guide tells a story. Yesterday a visitor stopped at a picture: {w:u3-waqafa}. Today the guide says of the same visitor {w:stop-he}. A pupil looks at the two words and asks, "Where did the w go?"
+      - type: words
+        title: Past and present
+        entries: [u3-waqafa, stop-he]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at the two Latin spellings. What do you notice?"
+        options:
+          - { id: drop, text: "The w is in the past word but not in the present word.", correct: true, feedback: "Yes. The past begins w-. The present has ya- and then q and f." }
+          - { id: q, text: "The q is in the past word but not in the present word.", feedback: "Both spellings have a q. Look at the first letter of the past word." }
+          - { id: new, text: "The two words share no letters, so they are different verbs.", feedback: "Both have q and f in that order. One letter is missing, not all." }
+        unsure: "Spell each word one letter at a time."
+        hint: "Compare the letters of the two spellings one by one."
+
+  - id: read
+    title: Why it drops
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: weak
+      - type: text
+        text: |
+          The verb for *stop* or *stand* has three root letters: w, q and f. Its first letter, w, is a *weak letter*. In the present, this w drops out. Thatcher's grammar gives this rule, with another verb that begins with w as its model.
+
+          The starts you know stay the same: a- for I, na- for we, ta- for you, ya- for he. You are meeting one weak verb. You do not need to learn the other kinds now.
+      - type: words
+        title: Stop, in the present
+        entries: [stop-a, stop-n, stop-m, stop-he, stop-she]
+      - type: text
+        text: |
+          Most verbs you have met keep all their letters. The verb for *enter* keeps d, kh and l in every form on your list.
+
+          So this verb is a special case. Look at it as one word to remember, with a reason. The missing w does not mean the word is wrong. The letters q and f still carry the idea of stopping.
+      - type: example
+        title: A worked example
+        setup: "You want to say: we are stopping."
+        moves:
+          - { label: Take the root, text: "The letters are w, q and f." }
+          - { label: Drop the weak letter, text: "In the present the w goes. That leaves q and f." }
+          - { label: Add the start, text: "Put na- before them: {w:stop-n}." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar explains that a verb beginning with w can lose that letter in the present. It shows the rule on a model verb."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Who is stopping?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: whos
+        evidence: guided
+        prompt: Who is each verb about?
+        categories:
+          - { id: i, label: I }
+          - { id: we, label: we }
+          - { id: they, label: they }
+        items:
+          - { id: a, text: "{w:stop-a}", category: i, feedback: "a- at the start is I." }
+          - { id: b, text: "{w:stop-n}", category: we, feedback: "na- at the start is we." }
+          - { id: c, text: "{w:stop-t}", category: they, feedback: "ya- with -ūna is they." }
+        after: "None of the three has the w."
+        hint: "Read how each word begins and ends."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A pupil wants to say "I stop" and writes "awqifu". The pupil has kept the w. In the present of this verb the w drops, so the word is {w:stop-a}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which is the right present form for \"he stops\"?"
+        options:
+          - { id: y, text: "{w:stop-he}", correct: true, feedback: "Yes. ya- and then q and f. The w has dropped." }
+          - { id: past, text: "{w:u3-waqafa}", feedback: "This is the past: he stopped. It still has the w." }
+          - { id: n, text: "{w:stop-n}", feedback: "This has lost the w correctly, but na- means we." }
+        unsure: "You need the present, and the start for he."
+        hint: "Ask two things: is it now or before, and who is it about?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At the end of a tour, a girl walks to the door and stops there now. A guide tells a friend about her.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb says: she is stopping?"
+        options:
+          - { id: s, text: "{w:stop-she}", correct: true, feedback: "Yes. ta- marks she here, and the w has dropped." }
+          - { id: he, text: "{w:stop-he}", feedback: "This begins with ya-, so it is about a he." }
+          - { id: past, text: "{w:u3-waqafa}", feedback: "This is the past form for he. The story says now, and it is a girl." }
+        reason:
+          prompt: Why is there no w?
+          options:
+            - { id: weak, text: "The w is a weak letter and drops in the present of this verb.", correct: true, feedback: "Yes. This is the rule you met." }
+            - { id: girl, text: "The w drops in every form of this verb, past and present.", feedback: "Look at waqafa. The past keeps the w." }
+            - { id: end, text: "The verb stands at the end of a sentence.", feedback: "Its place in a sentence does not matter. The tense does." }
+        unsure: "Think of the other present forms. Did any of them keep the w?"
+        hint: "Compare the past word with all the present words."
+        retry:
+          prompt: "Another one. You tell a boy what he is doing now: you stop. Which verb?"
+          options:
+            - { id: m, text: "{w:stop-m}", correct: true, feedback: "Yes. ta- for you, one boy, and no w." }
+            - { id: f, text: "{w:stop-f}", feedback: "This speaks to one girl. It ends with -īna." }
+            - { id: a, text: "{w:stop-a}", feedback: "This means I stop." }
+
+recall:
+  - { id: ar-g06.u3.l11.r1, q: "What happens to the w of the verb for stop in the present?", a: "It drops out, because w is a weak letter here." }
+  - { id: ar-g06.u3.l11.r2, q: "How do you say: we are stopping?", a: "{w:stop-n}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three consonant squares, w, q and f, and three squares with the vowel a. Lay out w, a, q, a, f, a to build {w:u3-waqafa}. Then make extra squares for the vowels i and u. Take away w and lay out a, q, i, f, u to build {w:stop-a}. Make a square marked na and put it in place of the first a to build {w:stop-n}. The course cannot check how you say it; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

@@ -1,0 +1,135 @@
+id: ar-g06.u5.l18
+unit: ar-g06.u5
+number: 18
+slug: places-with-ma
+title: "A place begins with ma-"
+question: "How does ma- make a place?"
+outcome:
+  id: ar-g06.u5.o18
+  can: "read place words that begin with ma- and check the second vowel of each"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: place, term: place word, plain: "a word that names where an action happens" }
+  - { id: exception, term: exception, plain: "a word that does not follow the usual rule" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Three signs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil finds three words for places: {w:maktab}, "an office"; {w:majlis}, "a meeting room"; and {w:masjid}, "a mosque".
+
+          All three begin with the same two Latin letters.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could those first letters, ma, be doing?
+        options:
+          - { id: place, text: "Helping to show that the word names a place.", correct: true, feedback: "Yes. In many words, ma in front of a root is part of a mould for places." }
+          - { id: and, text: "Meaning \"and\", to join the word to another one.", feedback: "\"And\" is wa. Here ma is built into the word itself." }
+          - { id: many, text: "Showing that there are many of the thing.", feedback: "Each of these words names one place: one office, one meeting room, one mosque." }
+        unsure: "Look at the three meanings. What kind of thing is each one?"
+        hint: "Compare the English meanings of the three words."
+  - id: read
+    title: The place moulds
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **place word** often starts with ma. Then come the first two root letters together, a short vowel, and the third root letter.
+
+          The vowel can be a, as in the pattern {w:u5-mould-mafal}, or i, as in {w:u5-mould-mafil}. Patterns are shown without case endings; the example words carry the ending -un. The same moulds can also name a time.
+      - type: gloss
+        term: place
+      - type: example
+        title: A worked example
+        setup: "Look for the root inside maktabun and majlisun."
+        moves:
+          - { label: Office, text: "maktabun is ma, k, t, a, b. The root is k-t-b, about writing. The present verb yaktubu has u, and the place word has a." }
+          - { label: Meeting room, text: "majlisun is ma, j, l, i, s. The root is j-l-s, about sitting. The present verb yajlisu has i, and the place word has i." }
+      - type: text
+        text: |
+          That gives a helpful guess: a verb with u often has its place word with a. A verb with i often has it with i.
+
+          It is only a guess. There are many **exceptions**. One is {w:masjid}: it has i, though its verb has u. So learn each word, and check it in a dictionary.
+      - type: gloss
+        term: exception
+      - type: words
+        title: Place words
+        entries: [maktab, majlis, masjid, madkhal, makhraj, matbakh]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911), page 240, describes these place words and lists masjidun among the exceptions. It does not print madkhalun and makhrajun. This course built those two from the rule and then found them in Wiktionary."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Sort the vowels
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here is how to read a place word. First, look for ma at the start. Next, find the three root letters that follow. Last, check the vowel just before the last root letter.
+
+          Do not stop at ma. A word can start with ma and still not name a place. The meaning has the last word.
+      - type: sort
+        id: vowels
+        evidence: guided
+        prompt: Which vowel comes just before the last root letter?
+        categories:
+          - { id: a, label: "a, as in mafʿal" }
+          - { id: i, label: "i, as in mafʿil" }
+        items:
+          - { id: s1, text: "maktabun", category: a, feedback: "Before the b comes a." }
+          - { id: s2, text: "majlisun", category: i, feedback: "Before the s comes i." }
+          - { id: s3, text: "masjidun", category: i, feedback: "Before the d comes i. This is the exception from the text." }
+          - { id: s4, text: "maṭbakhun", category: a, feedback: "Here kh is one letter, and before it comes a." }
+        hint: "Read each word from the end: find the last root letter, then look just before it."
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: "A pupil says, \"Every ma word names a place.\" Which word shows that this is not true?"
+        options:
+          - { id: maktub, text: "maktūbun, written; a letter", correct: true, feedback: "Yes. It begins with ma, but it names a thing that is written, not a place." }
+          - { id: majlis, text: "majlisun, a meeting room", feedback: "A meeting room is a place, so it does not show the claim is wrong." }
+          - { id: madkhal, text: "madkhalun, an entrance", feedback: "An entrance is a place too. Look for a ma word that is not one." }
+        unsure: "You need a word that starts with ma and is not somewhere you can be."
+        hint: "Test each meaning with the question: can you go there?"
+  - id: transfer
+    title: A new word
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A museum guide often needs a place word that is new. You can make a careful guess from the root and the mould. Then you check it. Saying "I think, but I will check" is a good habit for a guide.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: "The root kh-r-j is about going out, and its present verb is yakhruju. Which word is most likely to mean \"exit\"?"
+        options:
+          - { id: right, text: "makhrajun", correct: true, feedback: "Yes. Ma, then kh and r, then a, then j. The verb has u, so a is the likely vowel. Then check it." }
+          - { id: verb, text: "nakhruju", feedback: "This is \"we go out\", a verb. A place word of this kind starts with ma." }
+          - { id: doer, text: "khārijun", feedback: "The long ā after the first letter is the doer mould. It points to one who goes out." }
+        reason:
+          prompt: "Why is \"most likely\" the careful phrase?"
+          options:
+            - { id: exc, text: "The moulds have exceptions, so a word must be checked.", correct: true, feedback: "Yes. The rule helps you guess. A dictionary or teacher confirms." }
+            - { id: never, text: "Moulds never give real words.", feedback: "Many real words fit them. They just do not fit every time." }
+            - { id: eng, text: "The English word has no ma in it.", feedback: "English has nothing to do with the Arabic mould." }
+        unsure: "Which choice starts with ma and keeps kh, r, j in order?"
+        hint: "Think of the mould for places, not for people or actions."
+        retry:
+          prompt: "A new one. The root d-kh-l is about entering. Its present verb is yadkhulu. Which word is most likely to mean \"entrance\"?"
+          options:
+            - { id: right, text: "madkhalun", correct: true, feedback: "Yes. Ma, d, kh, a, l. The verb has u, and the place word has a." }
+            - { id: doer, text: "dākhilun", feedback: "This is the doer word: one who is entering." }
+            - { id: verb, text: "yadkhulu", feedback: "This is the verb \"he enters\", not a place." }
+recall:
+  - { id: ar-g06.u5.l18.r1, q: "What do ma- place words often name, and what two vowels may come before the last root letter?", a: "They name a place (or a time). The vowel may be a or i." }
+  - { id: ar-g06.u5.l18.r2, q: "Why should you check a word that you made from a mould?", a: "The moulds have many exceptions, such as masjidun." }
+paper:
+  title: Without a screen
+  text: |
+    Write maktabun, majlisun and masjidun on three slips. On each, circle the three root letters and underline the vowel before the last one. Put a star on the word the lesson calls an exception. Answers: k-t-b with a; j-l-s with i; s-j-d with i, and the star goes on masjidun.

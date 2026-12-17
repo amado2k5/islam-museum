@@ -1,0 +1,237 @@
+id: ar-g07.u5
+number: 5
+slug: unit-5
+title: Where exactly?
+question: How do I say where something is?
+intro: |
+  A lamp, a bench, a stall: each has a place. In this unit you learn words for in front of, behind, above, under, beside and between, and you use them to place things on a made-up plan.
+lessons: [ar-g07.u5.l17, ar-g07.u5.l18, ar-g07.u5.l19, ar-g07.u5.l20]
+likely_error: "Confusing in front of with behind."
+repair: "Say the place word in English, then find the door. In these sketches the door side is in front, amāma. The opposite side is behind, khalfa."
+summary_points:
+  - "amāma is in front of and khalfa is behind. In this course's sketches, the door side is the front."
+  - "fawqa is above, taḥta is under and bijānibi is beside."
+  - "bayna is between; in this course it names two places joined by wa."
+  - "A name after these place words ends in -i."
+  - "Read the place word, then the name. If a plan leaves something open, ask before guessing."
+key_visual: ar-g07-u5-where-words
+handout:
+  title: A plan of a made-up square
+  task: |
+    Draw a plan of a square with a museum, a market, a mosque, a school and a library. Put a door on the mosque and the school. Add a bench, a tree, a lamp and a stall. Next to each, write one place word: {w:amama}, {w:khalfa}, {w:bijanibi} or {w:bayna}. Draw a side view of a table for {w:fawqa} and {w:tahta}.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u5.inv
+  title: Set up the paper square
+  minutes: 20
+  brief: "A made-up square needs a bench, a stall, a tree and a lamp. Read the notes, find each place and then draw your own plan."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Notes for the square: the bench is {w:amama-masjid}. The stall is {w:bayna-mathaf-suq}. The tree is {w:khalfa-madrasa}. The lamp is {w:bijanib-maktaba}.
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which notes name one place and which name two?
+          categories:
+            - { id: one, label: One place }
+            - { id: two, label: Two places }
+          items:
+            - { id: bench, text: "The bench: {w:amama-masjid}", category: one, feedback: "Only the mosque is named." }
+            - { id: stall, text: "The stall: {w:bayna-mathaf-suq}", category: two, feedback: "between names the museum and the market." }
+            - { id: tree, text: "The tree: {w:khalfa-madrasa}", category: one, feedback: "Only the school is named." }
+            - { id: lamp, text: "The lamp: {w:bijanib-maktaba}", category: one, feedback: "Only the library is named." }
+          hint: "Count the building names in each phrase."
+    - id: check-front
+      title: Find the fronts
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: ar-g07-u5-town-spots
+        - type: choice
+          id: fronts
+          evidence: guided
+          prompt: "On the plan, the mosque and school doors face the bottom. Where is the bench, {w:amama-masjid}?"
+          options:
+            - { id: s3, text: "Spot 3, on the door side of the mosque.", correct: true, feedback: "Yes. amāma is in front, the door side." }
+            - { id: s2, text: "Spot 2, on the far side of the mosque.", feedback: "The far side from the door is behind, not in front." }
+            - { id: s5, text: "Spot 5, on the door side of the school.", feedback: "The side is right, but the note names the mosque." }
+          unsure: "Which building, and which side of it?"
+          hint: "Name first, then door."
+    - id: draw
+      title: Draw your plan
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: plan
+          prompt: "On paper, place the bench, stall, tree and lamp. For each, say one sentence in English that begins: it is."
+          model: |
+            It is in front of the mosque (bench, spot 3). It is between the museum and the market (stall, spot 1). It is behind the school (tree, spot 4). It is beside the library (lamp, spot 6).
+          criteria:
+            - "Each thing sits where its phrase says."
+            - "The tree is on the side of the school opposite its door."
+            - "The stall has one named place on each side."
+    - id: judge
+      title: Judge a plan
+      minutes: 5
+      blocks:
+        - type: choice
+          id: check-plan
+          evidence: independent
+          prompt: "A friend says the plan is right, but the tree is on spot 5, below the school. The note is {w:khalfa-madrasa}. What do you say?"
+          options:
+            - { id: move, text: "Move it to spot 4, because behind is opposite the door.", correct: true, feedback: "Yes. The door faces down, so behind is above." }
+            - { id: stay, text: "Leave it, because spot 5 is right next to the school.", feedback: "Both spots are near the school. The note says behind, so the side matters." }
+            - { id: other, text: "Move it to spot 2, because that is behind the building.", feedback: "Spot 2 is behind the mosque. The note names the school." }
+          unsure: "Which building is named, and which side is behind it?"
+          hint: "Check both the name and the side."
+          retry:
+            prompt: "Another one. The stall is on spot 3, but its note is {w:bayna-mathaf-suq}. What do you say?"
+            options:
+              - { id: one, text: "Move it to spot 1, between the museum and the market.", correct: true, feedback: "Yes. Spot 1 has one named place on each side." }
+              - { id: keep, text: "Leave it, since spot 3 is in front of a building.", feedback: "The note does not say in front of. It says between two places." }
+              - { id: four, text: "Move it to spot 4, since it sits below the market.", feedback: "Spot 4 is not between the museum and the market." }
+  product: "A plan of the square with four things placed, and one English sentence for each."
+  self_check:
+    - "I read the place word before the name."
+    - "I found the door before choosing front or back."
+    - "For between, I used two places."
+    - "Each thing matches its note."
+  paper: "Copy the four notes onto slips and the plan onto paper. Lay each slip on its spot, then turn the slips over and say each place again."
+checks:
+  a:
+    id: ar-g07.u5.ca
+    title: Check A
+    items:
+      - id: ar-g07.u5.ca.1
+        goal: ar-g07.u5.o1
+        kind: recall
+        rationale: "Recall of the word for behind, from lesson 17."
+        type: choice
+        prompt: "Which word means behind?"
+        options:
+          - { id: k, text: "{w:khalfa}", correct: true, feedback: "Yes. khalfa is behind." }
+          - { id: a, text: "{w:amama}", feedback: "This means in front of, the opposite of behind." }
+          - { id: t, text: "{w:tahta}", feedback: "This means under. It is about lower, not back." }
+        unsure: "Say each word and its English meaning."
+        hint: "Ask which word belongs on the side opposite the door."
+      - id: ar-g07.u5.ca.2
+        goal: ar-g07.u5.o2
+        kind: meaning
+        rationale: "Meaning of a phrase with taḥta, from lesson 18."
+        type: choice
+        prompt: "What does {w:tahta-shubbak} mean?"
+        options:
+          - { id: under, text: "Under the window.", correct: true, feedback: "Yes. taḥta is under and the name is window." }
+          - { id: above, text: "Above the window.", feedback: "Above is fawqa. Look at the first word." }
+          - { id: beside, text: "Beside the window.", feedback: "Beside is bijānibi. Look at the first word." }
+        unsure: "The first word gives the direction."
+        hint: "Which direction does the first word give?"
+      - id: ar-g07.u5.ca.3
+        goal: ar-g07.u5.o3
+        kind: source
+        show: "q:4:58"
+        rationale: "Links the word between in a verse's English meaning to the place word, from lesson 19. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The English meaning shown has the words judge between mankind. Which word from this unit means between?"
+        options:
+          - { id: b, text: "{w:bayna}", correct: true, feedback: "Yes. bayna means between." }
+          - { id: j, text: "{w:bijanibi}", feedback: "This means beside, which needs one place." }
+          - { id: f, text: "{w:fawqa}", feedback: "This means above." }
+        unsure: "Think of the word you used for the museum and the market."
+        hint: "Ask which word needs two sides."
+      - id: ar-g07.u5.ca.4
+        goal: ar-g07.u5.o4
+        kind: apply
+        rationale: "Placing a thing from a phrase on a new plan, from lesson 20."
+        type: choice
+        prompt: "A library is in the middle of a plan. A pole is above it, a bin is below it and a bench is at its right. Which is {w:bijanib-maktaba}?"
+        options:
+          - { id: bench, text: "The bench", correct: true, feedback: "Yes. It is at the side of the library." }
+          - { id: pole, text: "The pole", feedback: "The pole is above the library on the plan, not at its side." }
+          - { id: bin, text: "The bin", feedback: "The bin is below it on the plan, not at its side." }
+        unsure: "Which thing is at the side?"
+        hint: "Read the first word and check each thing against it."
+      - id: ar-g07.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at swapping in front and behind."
+        type: choice
+        prompt: "A hall has its door on the left. A guide says a map stand is in front of the hall. Which side of the hall is it on?"
+        options:
+          - { id: l, text: "The left side.", correct: true, feedback: "Yes. The door side is the front." }
+          - { id: r, text: "The right side.", feedback: "That side is opposite the door, so it is behind." }
+          - { id: b, text: "The bottom side.", feedback: "A side away from the door is not the front, even if it is at the bottom of the page." }
+        unsure: "Where is the door?"
+        hint: "Find the door before you look at the page."
+  b:
+    id: ar-g07.u5.cb
+    title: Check B
+    items:
+      - id: ar-g07.u5.cb.1
+        goal: ar-g07.u5.o3
+        kind: recall
+        rationale: "Recall of how this course names two places with bayna, from lesson 19."
+        type: choice
+        prompt: "What follows bayna when you say between?"
+        options:
+          - { id: two, text: "Two places, joined by the word wa.", correct: true, feedback: "Yes. Both places are named." }
+          - { id: one, text: "One place, followed by the word wa.", feedback: "wa means and, so something must come after it." }
+          - { id: none, text: "Two places, with no joining word.", feedback: "The phrase in this course joins them with wa, and." }
+        unsure: "Say the phrase for the museum and the market."
+        hint: "Count the places and look for the word that joins them."
+      - id: ar-g07.u5.cb.2
+        goal: ar-g07.u5.o1
+        kind: meaning
+        rationale: "Meaning of a phrase with khalfa, from lesson 17."
+        type: choice
+        prompt: "What does {w:khalfa-madrasa} mean?"
+        options:
+          - { id: behind, text: "Behind the school.", correct: true, feedback: "Yes. khalfa is behind." }
+          - { id: front, text: "In front of the school.", feedback: "That is amāma. Look at the first word." }
+          - { id: beside, text: "Beside the school.", feedback: "That is bijānibi." }
+        unsure: "The first word gives the place."
+        hint: "Which English word matches the first word?"
+      - id: ar-g07.u5.cb.3
+        goal: ar-g07.u5.o2
+        kind: source
+        show: "q:67:19"
+        rationale: "Links the word above in a verse's English meaning to the place word, from lesson 18. It does not ask what the verse teaches."
+        type: choice
+        prompt: "The English meaning shown says the birds are above them. A card in a paper room must say above. Which word goes on it?"
+        options:
+          - { id: f, text: "{w:fawqa}", correct: true, feedback: "Yes. fawqa means above." }
+          - { id: t, text: "{w:tahta}", feedback: "This means under, the opposite direction." }
+          - { id: j, text: "{w:bijanibi}", feedback: "This means beside." }
+        unsure: "Think of higher, lower or at the side."
+        hint: "Choose the word for higher."
+      - id: ar-g07.u5.cb.4
+        goal: ar-g07.u5.o4
+        kind: apply
+        rationale: "Placing from a phrase and noticing what is not given, from lesson 20."
+        type: choice
+        prompt: "A plan shows a mosque but marks no door. A note says a lamp is {w:amama-masjid}. What is the careful reply?"
+        options:
+          - { id: ask, text: "I cannot tell which side is the front yet, so I ask.", correct: true, feedback: "Yes. Without a door, the front is open." }
+          - { id: top, text: "The front is the top of the plan, so I put it there.", feedback: "Nothing on this plan makes the top the front." }
+          - { id: bottom, text: "The front is the bottom of the plan, so I put it there.", feedback: "Without a door the bottom is only a guess." }
+        unsure: "What would you need to know to find the front?"
+        hint: "Ask what the plan shows and what it leaves out."
+      - id: ar-g07.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at swapping in front and behind, with a different door."
+        type: choice
+        prompt: "A shop has its door at the top of a plan. A crate is behind the shop. Where is it?"
+        options:
+          - { id: below, text: "Below the shop.", correct: true, feedback: "Yes. Behind is opposite the door, and the door is at the top." }
+          - { id: above, text: "Above the shop.", feedback: "That is the door side, so it is in front." }
+          - { id: right, text: "To the right of the shop.", feedback: "That is a side, not the back." }
+        unsure: "Which side is opposite the door?"
+        hint: "Start at the door."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }

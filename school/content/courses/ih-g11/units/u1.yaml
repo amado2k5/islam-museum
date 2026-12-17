@@ -1,0 +1,229 @@
+id: ih-g11.u1
+number: 1
+slug: unit-1
+title: A document and a later account
+question: "What can a promise on paper show, and what can a later writer add?"
+intro: |
+  A written promise and a report made years later are different kinds of evidence. In this unit you label each one by date, place, maker and purpose, define colonial rule without judging in advance, and write dates so that a reader can see what you worked out.
+lessons: [ih-g11.u1.l1, ih-g11.u1.l2, ih-g11.u1.l3, ih-g11.u1.l4]
+likely_error: "Reading a promise on paper as proof of what happened."
+repair: "A promise shows what was agreed. A later account shows what a writer saw or claimed. Ask of each which question it can answer, and what other evidence is needed."
+summary_points:
+  - "A contemporary document shows what was written down at the time, such as agreed terms. It does not show alone what followed."
+  - "A later account shows one writer's claims and judgements. It needs the writer's name, date and position."
+  - "Label a source by date, place, maker and purpose, and do not carry it beyond its scope."
+  - "Colonial rule means control of a land by a government based elsewhere, with unequal power. Judgements about it are given with their owners."
+  - "Write the CE year first, mark converted Hijri years, and give both dates when works disagree."
+key_visual: ih-g11-u1-two-sources
+handout:
+  title: Source cards
+  task: |
+    Make two cards, one for the agreement of 5 July 1830 and one for the report of 1847. On each write: date (CE, then converted AH), place, maker, purpose, one thing it can show and one thing it cannot show alone. Then write two sentences: what you would say on the evidence of each card, and what you would still need.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u1.inv
+  title: Two source cards
+  minutes: 30
+  brief: "A fictional museum wants one card for a promise and one for a later report about Algeria. You fill them so that a visitor cannot mistake one for the other."
+  steps:
+    - id: meet
+      title: Meet the two sources
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Source A: a convention of 5 July 1830 (about 14 Muharram 1246 AH, converted), made by the French command and the Dey of Algiers, setting terms for the surrender of the city of Algiers. In the school's translation, one clause reads: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+
+            Source B: a report of 1847 (about 1263 AH, converted) by Alexis de Tocqueville, a French deputy who supported French rule, presented to the Chamber of Deputies on behalf of a parliamentary commission, about Algeria.
+        - type: figure
+          asset: ih-g11-u1-two-sources
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which source does each detail belong to?
+          categories:
+            - { id: a, label: "Source A" }
+            - { id: b, label: "Source B" }
+          items:
+            - { id: s1, text: "Made to set terms of surrender.", category: a, feedback: "This is the purpose of the convention." }
+            - { id: s2, text: "Presented to the Chamber of Deputies for a commission.", category: b, feedback: "Tocqueville presented the commission's report." }
+            - { id: s3, text: "Made by two sides.", category: a, feedback: "The French command and the Dey made it." }
+            - { id: s4, text: "Written seventeen years after the city's surrender terms.", category: b, feedback: "1847 is seventeen years after 1830." }
+          hint: "Look at the last two cards again, one detail at a time."
+    - id: fill
+      title: Fill the cards
+      minutes: 13
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "On paper, write a card for each source: date, place, maker, purpose, one thing it can show, one thing it cannot show alone."
+          model: |
+            A: 5 July 1830 (about 14 Muharram 1246 AH, converted); city of Algiers; French command and Dey of Algiers; terms of surrender. Shows what was agreed in writing. Cannot show alone whether it was kept.
+
+            B: 1847 (about 1263 AH, converted); about Algeria; Tocqueville, a supporter of French rule; a commission's report to the Chamber of Deputies. Shows what he claimed. Cannot show alone that every claim is right.
+          criteria:
+            - "Each card has date, place, maker and purpose."
+            - "Each card says one thing the source can show."
+            - "Each card says one thing the source cannot show alone."
+    - id: visitor
+      title: A visitor asks
+      minutes: 10
+      blocks:
+        - type: choice
+          id: visitor
+          evidence: independent
+          prompt: "A visitor says, 'Card A has a promise, so the city's property was not harmed.' What is the best reply?"
+          options:
+            - { id: agreed, text: "The card shows what was agreed. What happened to property needs other evidence.", correct: true, feedback: "Yes. A promise and a result are two questions." }
+            - { id: yes, text: "Correct: an agreement made by both sides settles what happened.", feedback: "Agreement by both sides shows what they accepted, not what was done later." }
+            - { id: broke, text: "No: a promise made at a surrender is never kept, so it was harmed.", feedback: "That is a general guess. It does not come from either card." }
+          unsure: "What question was the promise made to answer?"
+          hint: "Ask when the words were written, compared with what the visitor is talking about."
+          retry:
+            prompt: "Another one. A visitor says, 'Card B was written later, so it replaces Card A.' What is the best reply?"
+            options:
+              - { id: both, text: "They answer different questions, so keep both and say which is which.", correct: true, feedback: "Yes. A later report does not change what was written in 1830." }
+              - { id: replace, text: "Agreed: the newest text always takes the place of the older ones.", feedback: "The report cannot be a substitute for the words of the agreement." }
+              - { id: older, text: "No: the older text is always the true one, so set aside Card B.", feedback: "Age does not make a source true. Each has its own use." }
+  product: "Two source cards, one for the 1830 convention and one for the 1847 report."
+  self_check:
+    - "Each card says when, where, by whom and why."
+    - "Every converted Hijri date is marked."
+    - "Neither card claims more than its source can show."
+  paper: "Copy the two source descriptions onto paper, then make the two cards below them. The handout sets out the same task."
+checks:
+  a:
+    id: ih-g11.u1.ca
+    title: Check A
+    items:
+      - id: ih-g11.u1.ca.1
+        goal: ih-g11.u1.o1
+        kind: recall
+        rationale: "Recall of the difference between a document and a later account, from lesson 1."
+        type: choice
+        prompt: "Which of these is a later account?"
+        options:
+          - { id: rep, text: "A writer's description of events, composed some years afterwards.", correct: true, feedback: "Yes. It looks back and describes or judges." }
+          - { id: terms, text: "A list of terms that two sides agreed on the day.", feedback: "That is made at the time, as part of what was happening. It is a document." }
+          - { id: order, text: "A notice issued at the time to announce a new rule.", feedback: "It was made at the time, as part of the event." }
+        unsure: "Ask when each was made compared with what it speaks about."
+        hint: "Which one looks back?"
+      - id: ih-g11.u1.ca.2
+        goal: ih-g11.u1.o2
+        kind: meaning
+        rationale: "Meaning of a source's scope, from lesson 2."
+        type: choice
+        prompt: "What is the scope of a source?"
+        options:
+          - { id: reach, text: "The place, time and people it actually speaks about.", correct: true, feedback: "Yes. Claims beyond that need other evidence." }
+          - { id: len, text: "The number of pages or lines that it happens to have.", feedback: "A long text can speak about a very small thing." }
+          - { id: fame, text: "How many people have read it since it was written.", feedback: "Being widely read does not widen what a text speaks about." }
+        unsure: "Think about what the 1830 terms did and did not speak about."
+        hint: "Think about how far a text reaches."
+      - id: ih-g11.u1.ca.3
+        goal: ih-g11.u1.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Using the verse from lesson 1 alongside honest dating from lesson 4."
+        type: choice
+        prompt: "Qur'an 17:36 speaks about following what one has no knowledge of. A pupil has a year but no day. Which action keeps to what the pupil knows?"
+        options:
+          - { id: year, text: "Write the year, and say that the day is not known.", correct: true, feedback: "Yes. The pupil states what is known and does not fill the gap." }
+          - { id: first, text: "Write the first day of that year, to give the reader a full date.", feedback: "That day is not known. It would look like knowledge when it is not." }
+          - { id: copy, text: "Write the day of another event in that year, as a near guide.", feedback: "Another event's day tells nothing about this one." }
+        unsure: "Which choice adds nothing that the pupil does not know?"
+        hint: "Read the verse's first sentence and ask which action goes past what is known."
+      - id: ih-g11.u1.ca.4
+        goal: ih-g11.u1.o3
+        kind: apply
+        rationale: "Separating an act from a judgement about colonial rule, from lesson 3."
+        type: choice
+        prompt: "A fictional record says the government of Varn began ruling a coast. Which sentence is a judgement?"
+        options:
+          - { id: unfair, text: "Varn's rule of the coast was unfair to the people.", correct: true, feedback: "Yes. 'Unfair' weighs the rule, so it needs an owner and grounds." }
+          - { id: began, text: "Varn began to rule the coast in the year recorded.", feedback: "This states an act and its time, which can be checked." }
+          - { id: seat, text: "Varn's government sits in a land away from the coast.", feedback: "This says where the government is. It does not weigh anything." }
+        unsure: "Which sentence says how good or bad something was?"
+        hint: "Recall from lesson 3 how an act differs from a judgement."
+      - id: ih-g11.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a promise is not proof of what happened."
+        type: choice
+        prompt: "A fictional charter says every village shall keep its meadow. A pupil concludes that every village kept its meadow. What is missing?"
+        options:
+          - { id: after, text: "Evidence about what happened to the meadows after the charter.", correct: true, feedback: "Yes. The charter shows the promise; the result needs its own evidence." }
+          - { id: copy, text: "A second copy of the charter with the same words in it.", feedback: "A second copy would confirm the words, not what was done." }
+          - { id: seal, text: "A check that the charter really carries the ruler's seal.", feedback: "This would help to show the charter is genuine. A genuine promise still does not show the result." }
+        unsure: "Is the pupil's sentence about words or about events?"
+        hint: "Ask what kind of thing the pupil is now claiming."
+  b:
+    id: ih-g11.u1.cb
+    title: Check B
+    items:
+      - id: ih-g11.u1.cb.1
+        goal: ih-g11.u1.o2
+        kind: recall
+        rationale: "Recall of the four labels from lesson 2."
+        type: choice
+        prompt: "Which set gives the four labels for a source?"
+        options:
+          - { id: four, text: "Date, place, maker and purpose.", correct: true, feedback: "Yes. Together they show what the source can speak about." }
+          - { id: look, text: "Paper, ink, length and handwriting.", feedback: "These describe how an object looks, not what it speaks about or why." }
+          - { id: views, text: "Truth, fairness, tone and popularity.", feedback: "These are judgements to make, if at all, after the source is placed." }
+        unsure: "What would you ask to place a text?"
+        hint: "Think of when, where, who and why."
+      - id: ih-g11.u1.cb.2
+        goal: ih-g11.u1.o4
+        kind: meaning
+        rationale: "Meaning of a converted date, from lesson 4."
+        type: choice
+        prompt: "What is a converted date?"
+        options:
+          - { id: calc, text: "A date worked out from one calendar into another.", correct: true, feedback: "Yes. It should be marked so the reader knows it was worked out." }
+          - { id: fix, text: "A date corrected because a source was found to be wrong.", feedback: "That would be a correction. Converting changes the calendar, not the event." }
+          - { id: mix, text: "A date halfway between two that different works give.", feedback: "That would be an invented compromise, which the lesson warns against." }
+        unsure: "Think about CE and AH."
+        hint: "What gets changed: the event, or the way of counting?"
+      - id: ih-g11.u1.cb.3
+        goal: ih-g11.u1.o1
+        kind: source
+        show: "q:49:6"
+        rationale: "Using the verse from lesson 2 with the habit of checking a claim."
+        type: choice
+        prompt: "Qur'an 49:6 tells believers what to do with news a wrongdoer brings. Which action does it name?"
+        options:
+          - { id: verify, text: "Check the news, so as not to harm people without knowing.", correct: true, feedback: "Yes. The verse says to verify it, lest people be harmed in ignorance and regret follow." }
+          - { id: reject, text: "Reject the news at once, since it is certainly false.", feedback: "The verse shown does not say this. Read what it asks believers to do with the news." }
+          - { id: spread, text: "Pass the news on, so that others can judge it for themselves.", feedback: "The verse asks the hearers to check it. It does not tell them to pass it on." }
+        unsure: "Find the action word in the verse."
+        hint: "Read the middle of the verse."
+      - id: ih-g11.u1.cb.4
+        goal: ih-g11.u1.o3
+        kind: apply
+        rationale: "Giving an example of colonial rule with its parts, from lesson 3."
+        type: choice
+        prompt: "Which fictional example gives the parts needed to show colonial rule?"
+        options:
+          - { id: full, text: "In a stated year, the government of distant Varn began to rule the port of Ell.", correct: true, feedback: "Yes. There is a place, a date and a ruling power from elsewhere." }
+          - { id: local, text: "In a stated year, the council of the port of Ell made a new rule for its market.", feedback: "The port's own council made it. No government from elsewhere is involved." }
+          - { id: vague, text: "Once, somewhere, people felt that rulers from outside were not what they wanted.", feedback: "No place, date or power is given, and it is about a feeling." }
+        unsure: "Check for place, date and who holds power."
+        hint: "Which example says who rules, what, and when?"
+      - id: ih-g11.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a new promise."
+        type: sort
+        prompt: "A fictional treaty says a city's gates shall stay open to traders. Sort what the treaty alone can support."
+        categories:
+          - { id: can, label: "The treaty can support" }
+          - { id: cannot, label: "Needs other evidence" }
+        items:
+          - { id: p1, text: "Open gates for traders were written into the treaty.", category: can, feedback: "This is about the words themselves." }
+          - { id: p2, text: "Traders passed through the gates freely in later years.", category: cannot, feedback: "This is about what happened afterwards." }
+          - { id: p3, text: "The treaty speaks about this city's gates.", category: can, feedback: "This states the treaty's scope." }
+          - { id: p4, text: "Traders were content with how they were treated.", category: cannot, feedback: "A treaty's words do not record how people felt later." }
+        hint: "Ask of each: is it about the written words, or about life afterwards?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }

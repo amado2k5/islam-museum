@@ -1,0 +1,154 @@
+# The companion episode for Islamic History 12: one episode for the whole course. A script only: no audio
+# exists, and the page says so. A line with `quote:` takes the exact English from the frozen snapshot.
+id: ih-g12.podcast
+episode: IH-G12-EN-01
+course_edition: "2026.12-ai.1"
+title: "What can we say about the recent past?"
+language: en
+target_minutes: 8
+question: What can we say about the recent past, and how do we know?
+summary: |
+  Two voices walk through the course in about eight minutes: sources and figures, moving for work, where Muslims live, learning and print, pilgrimage by air and public memory.
+key_ideas:
+  - A figure needs its publisher, its year and what was counted.
+  - A total and a share answer different questions.
+  - A museum or a list chooses what it keeps, so say what is missing.
+pause_questions:
+  - Who counted the last figure you heard?
+  - What would your exhibition leave out?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such. The verse read aloud is its English meaning (Pickthall, 1930). Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ih-g12.podcast.c1
+    start: "0:00"
+    title: "The recent past"
+    action: "Pause and name who counted a figure you have heard."
+    lessons: [ih-g12.u1.l1, ih-g12.u1.l2, ih-g12.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Islamic History 12, Moving, learning, remembering. It covers about 1950 to today in about eight minutes. The course teaches from within mainstream Sunni Islam. It describes and does not take sides, and it does not treat present-day conflicts."
+      - who: learner
+        text: "Recent history must be easy. There are numbers for everything."
+      - who: guide
+        text: "Numbers need company. Who published this one, for which year, and what did they count? Pause and think of a figure you have heard. Could you answer all three? A museum's page about itself, a statistics office and one person's memory are different kinds of source, and each can tell you something the others cannot."
+      - who: learner
+        text: "So a memory is worthless because it is not counted?"
+      - who: guide
+        text: "No. A memory can show what a count never will. Keep it labelled as one person's memory, and do not turn it into a figure."
+      - who: learner
+        text: "Where do I start, then?"
+      - who: guide
+        text: "With a record for every source: what it is, who made or published it, its date, and the day you read it. Then a reader can follow you, and you can find your own way back."
+  - id: ih-g12.podcast.c2
+    start: "1:20"
+    title: "Moving for work"
+    action: "Say what the agreement planned and what later happened."
+    lessons: [ih-g12.u2.l5, ih-g12.u2.l6, ih-g12.u2.l8]
+    lines:
+      - who: guide
+        text: "On the thirtieth of October 1961, West Germany and Turkey signed an agreement to recruit workers for a limited time. Germany's federal agency for political education says that about 870,000 workers came from Turkey before recruitment stopped in 1973, and that about half a million people went back in the same period."
+      - who: learner
+        text: "So temporary did not mean what people expected."
+      - who: guide
+        text: "Be careful. Many did go back. After the stop, many family members joined workers. The counts show movement. They do not show what any one person hoped. In 1964 Belgium made its own agreements with Morocco and Turkey."
+      - who: guide
+        text: "Notice how each sentence names who is speaking. A federal agency reports one set of figures, and a foreign ministry reports its own country's agreements. Neither is the whole story of anyone who moved."
+      - who: learner
+        text: "Can I add my family's story?"
+      - who: guide
+        text: "Only if you and they want to, and nothing in this course asks you to. A made-up example teaches the method just as well."
+  - id: ih-g12.podcast.c3
+    start: "2:40"
+    title: "Where Muslims live"
+    action: "Compare a total with a share."
+    lessons: [ih-g12.u4.l13, ih-g12.u4.l14, ih-g12.u4.l16]
+    lines:
+      - who: guide
+        text: "Pew Research Center, in 2025, estimated about two billion Muslims in 2020. The largest number lived in Asia and the Pacific, though they were only about a quarter of the people there. In the Middle East and North Africa they were over nine in ten."
+      - who: learner
+        text: "So there is no single Muslim world in one place?"
+      - who: guide
+        text: "The figures give no reason to think so. Indonesia had the most, about 239 million. Pause and say which question a total answers, and which a share answers. A verse of the Qur'an speaks of people being made nations and tribes so that they may know one another."
+      - who: guide
+        quote: "q:49:13"
+      - who: learner
+        text: "Why does the share matter, if the total is larger?"
+      - who: guide
+        text: "Because they answer different questions. The total tells how many people. The share tells what part they are of everyone around them. A good sentence says which one it means."
+  - id: ih-g12.podcast.c4
+    start: "4:00"
+    title: "Learning and print"
+    action: "Say what a printing figure cannot show."
+    lessons: [ih-g12.u5.l17, ih-g12.u5.l18, ih-g12.u5.l20]
+    lines:
+      - who: guide
+        text: "The Islamic University of Madinah was founded in 1961, and is attended by students from many countries, according to an encyclopaedia backed by the Saudi government. The same encyclopaedia says a complex for printing the Qur'an opened in Madinah in 1984 and reports more than 361 million copies of its publications, complete Qur'ans and other works together. In 1973 the United Nations adopted Arabic as its sixth official language."
+      - who: learner
+        text: "A big number of copies means many readers, doesn't it?"
+      - who: guide
+        text: "It counts copies printed. It does not count who reads, or how."
+      - who: guide
+        text: "An institution's own account is a fair place for its own dates. For what people thought of it, or how they used it, you would need something else. Say that in your label."
+  - id: ih-g12.podcast.c5
+    start: "5:20"
+    title: "The pilgrimage in the air age"
+    action: "Name what a table of totals does not explain."
+    lessons: [ih-g12.u6.l21, ih-g12.u6.l22, ih-g12.u6.l23]
+    lines:
+      - who: guide
+        text: "Saudipedia, from Saudi statistics, gives about 1.08 million pilgrims in 1970 and about 2.49 million in 2019. In 2020, in the pandemic, there were 1,000. In 2025 the statistics authority counted about 1.67 million pilgrims, and of those from abroad more than ninety-five in a hundred came by air."
+      - who: learner
+        text: "So more pilgrims means more devotion?"
+      - who: guide
+        text: "A total does not measure that. Places, travel, health and rules all affect a number, and a table of totals does not say which did what."
+      - who: guide
+        text: "A table can show that a number fell or rose. It cannot, by itself, show why. If you want to give a reason, find a source that gives it, and name that source."
+  - id: ih-g12.podcast.c6
+    start: "6:30"
+    title: "What is remembered"
+    action: "Think of what your exhibition leaves out."
+    lessons: [ih-g12.u7.l25, ih-g12.u7.l26, ih-g12.u8.l29, ih-g12.u8.l31]
+    lines:
+      - who: guide
+        text: "Museums choose. The Museum of Islamic Art in Doha says it was founded in 2008. In Germany, immigrants from Turkey began a centre in 1990 to keep migrants' history, which they felt others were not keeping. UNESCO says that heritage which is practised needs the recognition of those who keep it, among other conditions. In 2021 it listed Arabic calligraphy."
+      - who: learner
+        text: "And my own exhibition?"
+      - who: guide
+        text: "Choose a question, give each item a record and a label, and say what is missing. Then let a careful visitor change your mind about something. Open Islamic Education, a free programme that awards no degree, studies an earlier period with the same care for sources, and any other study will ask you for figures you can show. This course earns no certificate and no place anywhere."
+      - who: guide
+        text: "One last question before you go. Whose story would your exhibition leave out?"
+      - who: guide
+        text: "A museum page, a heritage list and a register of documents each choose. Ask what is inside, and what you have not been told. Then decide what your own exhibition will leave out, and say so."
+pronunciation:
+  - { term: "Madinah", say: "ma-DEE-nah" }
+  - { term: "Qur'an", say: "kur-AAN" }
+  - { term: "Doha", say: "DOH-ha" }
+  - { term: "DOMiD", say: "DOH-mid" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet or a Companion.
+  - No living person is named or imitated.
+  - No figure or date is added that the lessons do not source.
+  - No request to comment, subscribe, sign in or send anything.
+sources:
+  - "w:ih12-bpb-recruitment"
+  - "w:ih12-belgium-1964"
+  - "w:ih12-pew-change"
+  - "q:49:13"
+  - "w:ih12-saudipedia-university"
+  - "w:ih12-saudipedia-printing"
+  - "w:ih12-unesco-arabic-day"
+  - "w:ih12-saudipedia-hajj"
+  - "w:ih12-gastat-hajj-2025"
+  - "w:ih12-mia"
+  - "w:ih12-domid"
+  - "w:ih12-unesco-living"
+  - "w:ih12-unesco-calligraphy"
+disclosure: This script was drafted with AI help and has not been reviewed by a historian or a teacher. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }

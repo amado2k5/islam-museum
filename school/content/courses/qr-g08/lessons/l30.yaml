@@ -1,0 +1,127 @@
+id: qr-g08.u8.l30
+unit: qr-g08.u8
+number: 30
+slug: before-you-explain
+title: Before you explain
+question: What do you need before explaining a verse?
+outcome:
+  id: qr-g08.u8.o2
+  can: gather a verse's place, plain words, a commentary's explanation and one limit before explaining it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: place, term: place in the passage, plain: "what comes before and after a verse, and whom it speaks to" }
+  - { id: commentary, term: commentary, plain: "a scholar's book that explains the verses of the Qur'an" }
+  - { id: limit, term: limit, plain: "something a verse does not say, which you must not add to it" }
+sources: ["q:49:13", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: One line on a screen
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil sees one line of a verse in a message and explains it to a friend at once. He has not read what comes before or after it, and he has not asked what a scholar says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main risk in what he did?
+        options:
+          - { id: add, text: "He may add something the verse does not say.", correct: true, feedback: "Yes. With one line and no surroundings, it is easy to fill the gaps with your own ideas." }
+          - { id: short, text: "His explanation may be too short to be of any use.", feedback: "A short explanation can be sound. Think about where its content came from." }
+          - { id: slow, text: "His friend may have preferred to read it later.", feedback: "That is about the friend's time, not about whether the meaning is right." }
+        unsure: "Think about what he did not look at."
+        hint: "Ask what he had in front of him, and what he did not."
+
+  - id: read
+    title: Four things to gather
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Gather four things before you explain a verse. First, its **place in the passage**: what comes before and after, and whom it speaks to. Second, its plain words: restate the meaning, adding nothing. Third, what a **commentary** explains, saying whose it is. Fourth, one **limit**: a thing the verse does not say.
+      - type: gloss
+        term: place
+      - type: gloss
+        term: commentary
+      - type: gloss
+        term: limit
+      - type: figure
+        asset: qr-g08-u8-four-things
+      - type: source
+        ref: "q:49:13"
+        teach: |
+          This verse tells all people that they were created from a male and a female and made into nations and tribes to know one another, and that the most honoured with God is the most mindful of Him. God is Knowing and Aware.
+      - type: more
+        title: Which commentary
+        text: "An AI read an English abridgement of Ibn Kathir's commentary for this course. It restates what it needs in its own words. No scholar has checked that."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example with verse 13
+        setup: "A pupil gathers the four things for verse 13 before explaining it."
+        moves:
+          - { label: Place, text: "It comes after verses about mocking, nicknames and backbiting. Its call widens from believers to all people." }
+          - { label: Plain words, text: "All people were created from a male and a female and made into nations and tribes to know one another; the most honoured with God is the best in conduct, the most mindful of Him; God is Knowing, Aware." }
+          - { label: Commentary, text: "Ibn Kathir explains that honour with God does not come from family line." }
+          - { label: Limit, text: "The verse does not say which person is the most mindful." }
+      - type: text
+        text: |
+          Keep the four apart. When you speak, the person hearing you should know which words restate the verse and which come from a commentary. If you use the verse for your own school or home, say that this is your own use. If you do not know one of the four, say so, and ask a teacher or scholar you trust.
+
+  - id: try
+    title: Which of the four?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: A pupil has written four notes on verse 13. Where does each go?
+        categories:
+          - { id: place, label: "Place" }
+          - { id: plain, label: "Plain words" }
+          - { id: comm, label: "Commentary" }
+          - { id: limit, label: "Limit" }
+        items:
+          - { id: a, text: "It follows a verse about suspicion, spying and backbiting.", category: place, feedback: "This tells what comes before it." }
+          - { id: b, text: "The verse says nations and tribes are so that people may know one another.", category: plain, feedback: "This restates the verse itself." }
+          - { id: c, text: "Ibn Kathir explains that family line does not give honour with God.", category: comm, feedback: "It names a commentary and what it explains." }
+          - { id: d, text: "The verse does not tell us to rank the people we know.", category: limit, feedback: "It marks something the verse does not say." }
+        hint: "Ask where each note got its content: the neighbours, the verse, a scholar, or what is missing."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A girl is asked to explain a verse at a family table. She has its place and its plain words. What should she do before going on?"
+        options:
+          - { id: get, text: "Check a commentary and find one limit.", correct: true, feedback: "Yes. Those are the two things she has not gathered yet." }
+          - { id: guess, text: "Add her own idea and present it as part of the verse.", feedback: "Her idea may be useful, but it must be marked as hers." }
+          - { id: stop, text: "Refuse to say anything about it until she is an adult.", feedback: "She may share what she has, honestly. The gap is two of the four things." }
+        unsure: "Count which of the four things she already has."
+        hint: "Ask which of the four is still missing."
+        reason:
+          prompt: "Why does this step help?"
+          options:
+            - { id: apart, text: "It shows what is the verse and what is not.", correct: true, feedback: "Yes. The source of each part stays clear." }
+            - { id: long, text: "It makes her answer long enough to sound learned.", feedback: "Length is not the aim of the four things. Clear sources are." }
+            - { id: sure, text: "It means that nobody can ask her anything further about it.", feedback: "People may still ask questions. She can say what she does not know." }
+        retry:
+          prompt: "A boy has read a commentary's note on a verse but not the verses around it. What is still needed?"
+          options:
+            - { id: around, text: "Its place, its plain words and one limit.", correct: true, feedback: "Yes. He has only one of the four so far." }
+            - { id: none, text: "Nothing, as a commentary replaces the other three.", feedback: "A commentary helps, but he must still see what the verse itself says and where it sits." }
+            - { id: two, text: "A second commentary, and then he is ready.", feedback: "Another commentary may help, yet the place, plain words and limit are still missing." }
+
+recall:
+  - { id: qr-g08.u8.l30.r1, q: "What four things do you gather before explaining a verse?", a: "Its place in the passage, its plain words, what a commentary explains and one thing it does not say." }
+  - { id: qr-g08.u8.l30.r2, q: "What should you do with an idea of your own about a verse?", a: "Say that it is your own use, not part of the verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into four parts headed Place, Plain words, Commentary and Limit. Fill them for verse 13 from memory, then compare with a printed copy and correct what differs. Write no names or personal details.

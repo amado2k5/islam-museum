@@ -1,0 +1,152 @@
+id: ar-g06.u4.l13
+unit: ar-g06.u4
+number: 13
+slug: what-is-a-root
+title: What is a root?
+question: What is a root?
+outcome:
+  id: ar-g06.u4.o13
+  can: find the three root letters that a small family of words shares
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: root, term: root, plain: "the letters, usually three, that a family of words is built around, in one order" }
+sources: ["w:thatcher-arabic-grammar", "w:hava-dictionary"]
+
+steps:
+  - id: open
+    title: Three signs
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a paper museum, three signs hang in a row. A pupil reads them and says, "These words look like relatives. I can see the same letters again and again."
+      - type: words
+        title: The three signs
+        entries: [kataba, kitab, maktab]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Read the Latin spellings. Which three consonants are in all three words, in the same order?"
+        options:
+          - { id: ktb, text: "k, t and b.", correct: true, feedback: "Yes. Look at kataba, kitābun and maktabun: k, then t, then b." }
+          - { id: mkt, text: "m, k and t.", feedback: "The m is only in maktabun. Check each word for each letter." }
+          - { id: aaa, text: "a, a and a.", feedback: "The a sounds are vowels. The question asks for consonants." }
+        unsure: "Cross out the vowels a, i and u in each word. What is left in all three?"
+        hint: "Compare the consonants of the three words."
+
+  - id: read
+    title: The idea of a root
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: root
+      - type: text
+        text: |
+          Many Arabic words are built around a *root*. The root k-t-b is linked with writing. Other letters and vowels go around it, and together they make different words.
+
+          The root letters keep their order. Changing the order makes a different root. Dictionaries such as Hava's list words under their root, so finding the root helps you find a word.
+      - type: text
+        text: |
+          You can test a root like this. Take the words that seem related. Put the consonants in a line. Keep the ones that appear in all of them, in the same order.
+
+          Some letters are added before the root, such as m in *maktab*. Some are added after it, such as the ending in *kataba*. The vowels between the letters change too. The root is what stays.
+
+          Finding a root this way works for the regular examples here. Some root letters drop or change, as in waqafa and yaqifu, and a dictionary can settle it.
+
+          Roots help you guess where to look. They do not replace a meaning you have checked.
+      - type: example
+        title: A worked example
+        setup: "You want the root of {w:katib}."
+        moves:
+          - { label: Read the letters, text: "k, ā, t, i, b and the ending -un." }
+          - { label: Set the vowels aside, text: "Take out ā, i and the ending. The consonants k, t and b remain." }
+          - { label: Name the root, text: "The root is k-t-b. A writer is linked with writing." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar shows how words are built from a verb's letters. Hava's dictionary lists words under their roots."
+        source: "w:hava-dictionary"
+      - type: more
+        title: Word shapes
+        text: "Later units show some of the shapes. For now, find the three letters."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: In the family or not?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: family
+        evidence: guided
+        prompt: Which words are built on k-t-b?
+        categories:
+          - { id: yes, label: "Built on k-t-b" }
+          - { id: no, label: Not built on k-t-b }
+        items:
+          - { id: a, text: "{w:maktub}", category: yes, feedback: "Ma- and vowels surround k, t and b." }
+          - { id: b, text: "{w:maktaba}", category: yes, feedback: "It holds k, t and b, in that order." }
+          - { id: c, text: "{w:kutub}", category: yes, feedback: "The consonants are k, t and b." }
+          - { id: d, text: "{w:bab}", category: no, feedback: "It has b, but no k and no t." }
+          - { id: e, text: "{w:bayt}", category: no, feedback: "It has b and t, but no k." }
+        after: "Check all three letters and their order."
+        hint: "Find k first, then t, then b."
+
+  - id: repair
+    title: Extra letters
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A new form is {w:katabtu}, which means I wrote. A pupil looks at it and counts two t sounds. The last t is not part of the root. It is part of the ending -tu, which tells you that *I* did it. The root is still k-t-b.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What is the last t in katabtu?"
+        options:
+          - { id: end, text: "Part of an ending that shows I.", correct: true, feedback: "Yes. It sits after the root letters." }
+          - { id: root, text: "A fourth root letter.", feedback: "The root is k-t-b. Compare with kataba, which has no second t." }
+          - { id: new, text: "A sign that this is a different root.", feedback: "The root letters k, t and b are all still there in order." }
+        unsure: "Compare kataba, he wrote, with katabtu, I wrote."
+        hint: "Put the two words side by side and see what is added at the end."
+
+  - id: transfer
+    title: A new family
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a different wall you find three new words about sitting.
+      - type: words
+        entries: [sit-he, majlis, sit-n]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which three letters form the root that all three words share?"
+        options:
+          - { id: jls, text: "j, l and s.", correct: true, feedback: "Yes. They appear in that order in all three words." }
+          - { id: maj, text: "m, j and l.", feedback: "The m is only in majlisun. A root letter is in all the words of this family." }
+          - { id: yaj, text: "y, j and l.", feedback: "The y is only at the start of the he form. It is part of the verb form, not the root." }
+        reason:
+          prompt: How did you find the root?
+          options:
+            - { id: keep, text: "I looked for the consonants that stay in every word.", correct: true, feedback: "Yes. What stays in all of them is the root." }
+            - { id: first, text: "I took the first three letters of one word.", feedback: "The first letters can be extra ones, such as m- or ya-." }
+            - { id: end, text: "I took the last three letters of one word.", feedback: "Endings such as -u can sit after the root." }
+        unsure: "Line up the three words and circle the letters they all share."
+        hint: "Ignore vowels. Then compare the three words."
+        retry:
+          prompt: "Another one. {w:nazara}, {w:look-he} and {w:look-a} are all about looking. Which root do they share?"
+          options:
+            - { id: nzr, text: "n, ẓ and r.", correct: true, feedback: "Yes. All three words keep n, ẓ and r in order." }
+            - { id: yan, text: "y, a and n.", feedback: "y and a are from the verb form. They are not in all three words." }
+            - { id: anz, text: "a, n and z.", feedback: "a is a start for I, and only one of the words has it at the front." }
+
+recall:
+  - { id: ar-g06.u4.l13.r1, q: "What is a root?", a: "The letters, usually three, that a family of words is built around, in one order." }
+  - { id: ar-g06.u4.l13.r2, q: "Which root is shared by kataba, kitāb and maktab?", a: "k-t-b." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy kataba, kitāb and maktab in Latin letters, one under another. Circle k, t and b in each. Write "root: k-t-b" below. Then write "I wrote", katabtu, and circle only its root letters.

@@ -1,0 +1,158 @@
+id: qr-g08.u3.l10
+unit: qr-g08.u3
+number: 10
+slug: either-way-is-allowed
+title: Either way
+question: Where are stopping and continuing both allowed?
+outcome:
+  id: qr-g08.u3.o2
+  can: find a place marked jim in the passage and say that stopping or continuing are both allowed there
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: jim, term: jim, plain: "the mark that means stopping or continuing are both allowed" }
+  - { id: allowed, term: allowed, plain: "you can do it; this does not mean you have to" }
+sources: ["q:49:3", "q:49:5", "q:49:7", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: A different sign
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil knows one stop mark, sili, which prefers that a reader carries on. In verse 49:3 she finds a different sign. She wonders whether it also prefers one choice.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a careful thing to say before reading what the new sign means?
+        options:
+          - { id: find, text: "\"I need its own meaning before I decide.\"", correct: true, feedback: "Good. One sign's meaning cannot be copied to another." }
+          - { id: same, text: "\"It is a stop mark, so it also prefers carrying on.\"", feedback: "Two marks can give different guidance. Check this one by itself." }
+          - { id: opposite, text: "\"It is different, so it must order me to stop.\"", feedback: "Being different does not tell you what it says. Read its meaning first." }
+        unsure: "Ask whether two different signs must say the same thing."
+        hint: "Ask what you actually know about this sign so far."
+
+  - id: read
+    title: What jim says
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The other mark in verses 1 to 13 is called **jim**. Tanzil explains that at this mark stopping and continuing are both **allowed**. Neither one is stated as better.
+
+          Compare the two. Sili allows a stop but prefers that you carry on. Jim leaves you either choice. Neither is an order to stop.
+      - type: more
+        title: Where the meanings come from
+        text: "Tanzil, whose text the school uses, has a page on its pause marks. The school restates two entries from it. Other marks exist in other places and do not occur in these thirteen verses. An AI read the page."
+        source: "w:tanzil-pause-marks"
+      - type: gloss
+        term: jim
+      - type: gloss
+        term: allowed
+      - type: verse
+        ref: "q:49:3"
+        numbered: true
+        marks:
+          - { words: [13], label: "A jim mark comes after this word." }
+        teach: |
+          This verse says that those who lower their voices in the presence of the messenger of Allah are the ones whose hearts Allah has tested for righteousness. For them are forgiveness and a great reward.
+      - type: compare
+        title: The two marks
+        columns: ["sili", "jim"]
+        rows:
+          - { label: May you stop?, cells: ["Yes", "Yes"] }
+          - { label: May you continue?, cells: ["Yes", "Yes"] }
+          - { label: Is one preferred?, cells: ["Yes, continuing", "No preference is stated"] }
+      - type: example
+        title: A worked example
+        setup: "A pupil reads verse 49:3 and reaches word 13 with little breath left."
+        moves:
+          - { label: Name, text: "The mark after word 13 is jim." }
+          - { label: Choose, text: "Stopping is allowed, so the pupil may pause there." }
+          - { label: Note, text: "On another day, with more breath, carrying on is also allowed." }
+      - type: text
+        text: |
+          A choice that is allowed is still your choice to plan. A qualified listener can tell you how your reading sounds; this course cannot.
+
+  - id: try
+    title: Find the jim places
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:7"
+        numbered: true
+        marks:
+          - { words: [5], label: "A jim mark comes after this word." }
+          - { words: [25], label: "A jim mark comes after this word too." }
+        teach: |
+          This verse tells believers that the messenger of Allah is among them. If he obeyed them in much of their affairs they would be in trouble. Allah has made faith dear to them, and made disbelief, wrongdoing and disobedience hateful to them.
+      - type: choice
+        id: find
+        evidence: guided
+        prompt: "In verse 49:7, a reader wants to pause inside the verse at a place with a jim mark. Which plan uses only such places?"
+        options:
+          - { id: both, text: "After word 5, after word 25, or both.", correct: true, feedback: "Yes. Those are the two jim marks, and each leaves the choice open." }
+          - { id: first, text: "After word 5 only, as the second is barred.", feedback: "Word 25 also has a jim mark. It allows a stop in the same way." }
+          - { id: near, text: "After word 4, just before the first mark.", feedback: "No jim mark follows word 4. Look at the labels." }
+        unsure: "Read the two labels on the verse."
+        hint: "Ask which word numbers carry a label."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mixup
+        evidence: guided
+        prompt: "A classmate says, \"Verse 49:7 has two jim marks, so I have to stop twice.\" What is a good reply?"
+        options:
+          - { id: choose, text: "\"You may stop at either or both, or carry on.\"", correct: true, feedback: "Yes. Jim allows both choices at each place." }
+          - { id: twice, text: "\"Right, each jim mark is a pause that a reader owes.\"", feedback: "Jim does not order a stop. Continuing is allowed too." }
+          - { id: none, text: "\"No, a jim mark means you should not stop there.\"", feedback: "Jim allows stopping. It does not speak against it." }
+        unsure: "What two things does jim allow?"
+        hint: "Ask whether the mark gives a choice or a command."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:5"
+        numbered: true
+        marks:
+          - { words: [9], label: "A jim mark comes after this word." }
+        teach: |
+          This verse says that if they had waited with patience until the messenger came out to them, it would have been better for them. It says that Allah is Forgiving and Merciful.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two readers treat word 9 of verse 49:5 differently. One pauses there and one carries on. What can you say from the mark?"
+        options:
+          - { id: both, text: "The mark allows what each of them did.", correct: true, feedback: "Yes. At jim, stopping and continuing are both allowed." }
+          - { id: stopper, text: "Only the reader who paused followed it.", feedback: "Carrying on is allowed at jim as well." }
+          - { id: goer, text: "Only the reader who carried on followed it.", feedback: "That would fit a preference to continue. Jim states no preference." }
+        reason:
+          prompt: "What shows this?"
+          options:
+            - { id: jim, text: "Jim leaves the choice open either way.", correct: true, feedback: "Yes. That is its meaning." }
+            - { id: sili, text: "Jim prefers that a reader carries on.", feedback: "That is what sili says, not jim." }
+            - { id: hear, text: "The page has heard both readers recite.", feedback: "A page cannot hear anyone. It only shows the mark." }
+        unsure: "Recall what jim says about each choice."
+        hint: "Ask whether the mark prefers one of the two."
+        retry:
+          prompt: "A reader asks which choice the jim mark after word 9 of verse 49:5 prefers. Which answer is right?"
+          options:
+            - { id: none, text: "It states no preference between them.", correct: true, feedback: "Yes. Both are allowed." }
+            - { id: stop, text: "It prefers that the reader should pause.", feedback: "Jim does not rank pausing above carrying on." }
+            - { id: go, text: "It prefers that the reader should go on.", feedback: "That describes sili." }
+
+recall:
+  - { id: qr-g08.u3.l10.r1, q: "What does the jim mark allow?", a: "Both stopping and continuing." }
+  - { id: qr-g08.u3.l10.r2, q: "How is jim different from sili?", a: "Sili prefers continuing. Jim states no preference." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed sili and jim. In each, write what a reader may do and whether one choice is preferred. Then list the jim places you met: verse 49:3 after word 13, verse 49:5 after word 9, and verse 49:7 after words 5 and 25.

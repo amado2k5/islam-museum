@@ -1,0 +1,144 @@
+id: ih-g12.u5.l17
+unit: ih-g12.u5
+number: 17
+slug: a-university-for-many-lands
+title: A university for many lands
+question: What is a university for people from many lands?
+outcome:
+  id: ih-g12.u5.o1
+  can: say what a founding account states about a university and what it leaves open
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: founded, term: founded, plain: "officially set up and started" }
+  - { id: admit, term: admit, plain: "to accept someone as a student" }
+  - { id: scholarship, term: scholarship student, plain: "a student whose study is supported by an award" }
+sources: ["w:ih12-saudipedia-university"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia, 18, is preparing a short talk on study abroad. She finds that a university in Madinah was founded in 1961 and takes students from outside Saudi Arabia. Her first draft says, "So everyone who studied there came to think the same way."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a founding date and an admission rule show?
+        options:
+          - id: did
+            text: When it was set up and whom it takes in.
+            correct: true
+            feedback: "Yes. They describe what the institution did and does, not what was in students' heads."
+          - id: think
+            text: What its students later believed and taught.
+            feedback: "A rule about who is accepted says nothing about what each person concluded."
+          - id: size
+            text: How large it became and how far it reached.
+            feedback: "Size would need numbers of students or places. Neither a date nor a rule gives them."
+        unsure: "Which things would the institution itself decide, and which would happen inside each student?"
+        hint: "Ask what kind of fact a founding account records."
+
+  - id: read
+    title: Read the founding
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the Islamic University of Madinah was founded on 5 September 1961. It says the university is attended by Saudi and non-Saudi students and by Muslim scholarship students from around the world.
+      - type: gloss
+        term: founded
+      - type: gloss
+        term: admit
+      - type: gloss
+        term: scholarship
+      - type: text
+        text: |
+          Read the two sentences as two kinds of statement. The first is a *dated event*: something was set up on a given day. The second is a *description* on the page of who attends. The page was read on 16 December 2026, so the rule is what it said then. It does not tell us the rule in 1961.
+
+          Saudipedia has government backing, and the university is in that country. That does not make the statements wrong. It does tell you whose account you are reading.
+      - type: example
+        title: A worked example
+        setup: "Take the draft sentence: \"The university has admitted students from every country since 1961.\""
+        moves:
+          - { label: What the source gives, text: "A founding date in 1961, and a description naming non-Saudi students." }
+          - { label: What was added, text: "Every country, and that the rule has run since the first day." }
+          - { label: A fair sentence, text: "According to Saudipedia, it was founded in 1961, and non-Saudis are among its students." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-saudipedia-university"
+        text: "Saudipedia, \"Islamic University\", read on 16 December 2026. The address is in the course's source list. The page's figures and statements have not been checked by a historian."
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-founding
+        evidence: guided
+        prompt: "Using only the two facts above, where does each sentence belong?"
+        categories:
+          - { id: stated, label: The account states it }
+          - { id: open, label: The account leaves it open }
+        items:
+          - { id: date, text: The university was founded on 5 September 1961., category: stated, feedback: "This is the dated event on the page." }
+          - { id: non, text: Some of its students are not Saudis., category: stated, feedback: "Non-Saudis are named among its students." }
+          - { id: count, text: Most of its students come from abroad., category: open, feedback: "Admitting a group gives no count of it." }
+          - { id: ideas, text: Its graduates all agree with one another., category: open, feedback: "Nothing on admission or founding reports what anyone thinks." }
+        hint: "For each sentence, ask which words of the account would have to say it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to read an institution as the voice of everyone who passed through it, or of everyone in its faith. A university account tells you what the institution says it is and whom it accepts. To learn what students thought, you would need their own words, or a study of them, and then you would still ask how many and who.
+
+          The strongest reply to this caution is fair: a university does teach, so it surely shapes people. That may well be so. But *how*, and *whom*, are claims that need their own evidence.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up page says: \"Harbour College opened in 1968. It accepts local and foreign students.\" Which sentence is fair to put in a talk?"
+        options:
+          - id: fair
+            text: According to the page, it opened in 1968 and takes foreign students.
+            correct: true
+            feedback: "Yes. It keeps the date and the rule, and names where they come from."
+          - id: spread
+            text: Since 1968 its students have carried one outlook to many countries.
+            feedback: "An outlook and where students went are not in the page."
+          - id: most
+            text: Foreign students have made up much of the college since it opened.
+            feedback: "Accepting foreign students gives no number and no history of numbers."
+        reason:
+          prompt: Why is that sentence fair?
+          options:
+            - { id: match, text: "Each part of it matches a part of the page.", correct: true, feedback: "Yes. Nothing is added, and the source is named." }
+            - { id: official, text: "A college's own page is always a complete record.", feedback: "No single page is complete. It records some things and leaves others." }
+            - { id: short, text: "Short sentences are safer than long ones.", feedback: "Length is not the test. A short sentence can add a claim." }
+        unsure: "Underline each claim in your choice. Can you find each one in the page?"
+        hint: "Compare each sentence with the two facts, word by word."
+        retry:
+          prompt: "Another one. A made-up page says: \"Hill Institute was set up in 1975 and offers awards to students from abroad.\" What is fair?"
+          options:
+            - { id: offer, text: "The page says it offers awards to students from abroad.", correct: true, feedback: "Yes. It reports the offer and says who reports it." }
+            - { id: many, text: "Thousands from abroad have held its awards since 1975.", feedback: "The page gives no number of holders." }
+            - { id: best, text: "Its awards drew the most able students of many lands.", feedback: "Nothing on the page compares students." }
+
+recall:
+  - { id: ih-g12.u5.l17.r1, q: "When was the Islamic University of Madinah founded, according to Saudipedia?", a: "On 5 September 1961." }
+  - { id: ih-g12.u5.l17.r2, q: "Why does an admission rule not tell you what students believed?", a: "It says who is accepted. Beliefs would need other evidence, such as people's own words or a study." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns, "Stated" and "Left open". Under them, place these: founded in 1961; attended by non-Saudis; number of students; what graduates did. Then write one sentence for a talk that uses only the first column and names the publisher.

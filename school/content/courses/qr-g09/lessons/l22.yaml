@@ -1,0 +1,127 @@
+id: qr-g09.u6.l22
+unit: qr-g09.u6
+number: 22
+slug: goods-and-pledge
+title: The goods come back
+question: What does the father ask before the brother may go?
+outcome:
+  id: qr-g09.u6.o22
+  can: follow the returned goods and say what the father asks for before the brother may go
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: pledge, term: undertaking, plain: "a solemn promise that binds the person who gives it" }
+  - { id: measure, term: measure, plain: "a fixed amount of grain or food that is given out" }
+sources: ["q:12:62-66", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A promise asked for
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case: Yasmin once lent her bicycle to a cousin, and it came back damaged. Today the cousin asks again. Before saying yes, Yasmin wants something firmer than "I will be careful".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The brothers want to take their brother to Egypt. First guess, to check: what might their father do first?"
+        options:
+          - { id: ask, text: "Remind them of the past and ask for a solemn promise.", correct: true, feedback: "A first guess to check against verses 64 and 66." }
+          - { id: yes, text: "Agree at once, since they need food.", feedback: "Food is a real need. Read verse 64 to see what he says first." }
+          - { id: no, text: "Refuse, and end the matter for good.", feedback: "He is cautious, but read verse 66 to the end before deciding." }
+        unsure: "Guess, then watch for a condition."
+        hint: "Think about what someone needs before trusting again."
+
+  - id: read
+    title: Follow the goods
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: pledge
+      - type: gloss
+        term: measure
+      - type: text
+        text: |
+          First, Yusuf has his young men put the brothers' merchandise back in their saddlebags. Watch who knows about it, and when.
+      - type: text
+        text: |
+          The verses move between two places. First we are with Yusuf, then with the brothers and their father at home. As you read, keep asking which place you are in, who is speaking, and what that person knows.
+      - type: source
+        ref: "q:12:62-66"
+        teach_heading: What the verses report
+        teach: |
+          The goods are placed so that the brothers may recognise them at home and come again. Back home, they tell their father that the measure is denied to them unless their brother comes. He asks whether he can trust them with him, except as he trusted them with his brother before, and says that Allah is better at guarding. After that talk (12:65) they open their bags, find the goods and point to the gain. He will not send him until they give an undertaking in the name of Allah to bring him back, unless they are surrounded. They give it, and he says Allah is the Warden over what they say.
+      - type: text
+        text: |
+          Their father's question in verse 64 looks back. Before, he let them take another brother, and Pickthall's verse has him say so. He does not only speak of their record. He also says that Allah is better at guarding and is the Most Merciful.
+      - type: words
+        title: A small word
+        entries: [falamma-63]
+      - type: text
+        text: |
+          Verse 63 begins with a small word that moves the story on: it marks the moment they reach home and speak.
+      - type: example
+        title: A worked example
+        setup: "Question: what is the condition in verse 66?"
+        moves:
+          - { label: Ask, text: "What must they give first? An undertaking in the name of Allah." }
+          - { label: Promise, text: "What must they promise? To bring him back." }
+          - { label: Exception, text: "When is that excused? Only if they are surrounded." }
+      - type: more
+        title: A commentary point
+        source: w:tafsir-ibn-kathir-abridged
+        text: |
+          Ibn Kathir explains "unless ye are surrounded" as a case where all of them are overpowered and cannot rescue him. The abridged English Ibn Kathir also reports one explanation of verse 62: Yusuf feared they might have no other goods to bring. The verse itself says he wanted them to know the goods and come again.
+
+  - id: try
+    title: In order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-goods
+        evidence: guided
+        prompt: Put the events of verses 62 to 66 in order.
+        items:
+          - { id: put, text: The goods are put into the saddlebags. }
+          - { id: tell, text: "The brothers tell their father the measure is denied them." }
+          - { id: open, text: The brothers open their belongings and find the goods. }
+          - { id: pledge, text: The brothers give their undertaking. }
+          - { id: warden, text: "Their father says Allah is the Warden over their words." }
+        orders: [[put, tell, open, pledge, warden]]
+        why: "The goods are placed first; they speak to their father before opening the bags; the promise comes before his last words."
+        hint: "Look for what happens before the bags are opened."
+      - type: text
+        text: |
+          Verse 66 has a condition and an exception. The father will not send the brother until they give the undertaking. The undertaking leaves out one case: being surrounded. Keep both when you retell it.
+
+  - id: apply
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented note: \"You may borrow the tent if you promise to return it, unless a storm destroys it.\" Which reading keeps every part?"
+        options:
+          - { id: a, text: "Promise first; return it unless a storm destroys it.", correct: true, feedback: "Yes. You kept the condition and the exception." }
+          - { id: b, text: "Promise first, and then return the tent whatever happens to it, even in a storm.", feedback: "The exception for a storm has been dropped." }
+          - { id: c, text: "Borrow it now and promise later if you like.", feedback: "The promise comes before the borrowing, and it is not optional." }
+        unsure: "Find the condition and the exception."
+        hint: "Look for the words that limit the promise."
+        retry:
+          prompt: "Another: \"I will lend the camera when you write down when you will return it.\" Which reading is right?"
+          options:
+            - { id: a, text: "The written date comes before the loan.", correct: true, feedback: "Yes. The condition comes first." }
+            - { id: b, text: "The camera is lent, and the date may follow.", feedback: "The note puts the writing before the loan." }
+            - { id: c, text: "The camera will never be lent to anyone.", feedback: "It can be lent once the condition is met." }
+
+recall:
+  - { id: qr-g09.u6.l22.r1, q: "What do the brothers find when they open their belongings?", a: "Their merchandise, which has been returned to them." }
+  - { id: qr-g09.u6.l22.r2, q: "What does the father ask before he sends the brother?", a: "A solemn undertaking in the name of Allah to bring him back, unless they are surrounded." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with four marks: goods hidden, bags opened, promise asked, promise given. Under each mark write the verse number and one short restatement in your own words.

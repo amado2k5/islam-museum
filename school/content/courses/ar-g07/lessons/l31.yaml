@@ -1,0 +1,142 @@
+id: ar-g07.u8.l31
+unit: ar-g07.u8
+number: 31
+slug: a-second-look-at-my-lines
+title: A second look at my lines
+question: How do you check your own Arabic?
+outcome:
+  id: ar-g07.u8.o3
+  can: check a draft for listener form, endings after prepositions and right or left
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: checklist, term: checklist, plain: "a short list of things to look at, one at a time" }
+  - { id: listener, term: listener, plain: "the person or people being spoken to" }
+  - { id: ending, term: ending, plain: "the last sound or letters of a word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A draft to check
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil writes a dialogue for a woman guide who talks to one boy. The first command in the draft is {w:idhhab}. The second is {w:udkhuli}.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which command looks out of place?"
+        options:
+          - { id: second, text: "The second, since it ends in -i and speaks to a girl.", correct: true, feedback: "Yes. The listener is a boy, so his commands take no ending." }
+          - { id: first, text: "The first, since it has no ending and seems unfinished.", feedback: "The boy form has no ending. That is what it looks like when it is complete." }
+          - { id: none, text: "Neither, since a woman guide may use the girl form.", feedback: "The form follows the person spoken to, not the speaker. Here that is a boy." }
+        unsure: "Who is being told to do something?"
+        hint: "Look at the last sound of each command."
+
+  - id: read
+    title: Four questions
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: checklist
+      - type: gloss
+        term: listener
+      - type: gloss
+        term: ending
+      - type: text
+        text: |
+          Check one thing at a time, and read your lines aloud as you go. Mark each problem with a small dot, then fix it.
+
+          1. Who is the listener? Commands for a boy or man have no ending, for a girl or woman end in -i, and for a group end in -u.
+
+          2. Does please match? Use {w:min-fadlika} to a boy or man and {w:min-fadliki} to a girl or woman. This course's list has no please for a group, so leave it out there.
+
+          3. Does the noun after a preposition or place word end in -i, as in {w:ila-suq}?
+
+          4. Is the side correct? {w:yamin} is right and {w:shimal} is left.
+      - type: more
+        title: Where this comes from
+        text: "The command endings and the -i ending after a preposition follow Thatcher's Arabic grammar, as this course uses it."
+        source: "w:thatcher-arabic-grammar"
+      - type: words
+        title: Command forms side by side
+        entries: [idhhab, idhhabi, idhhabu]
+      - type: example
+        title: A worked example
+        setup: "A guide is telling a group of visitors to go to the library. The draft says {w:idhhab} {w:ila-maktaba}."
+        moves:
+          - { label: Listener, text: "A group, so the command needs the ending -u: {w:idhhabu}." }
+          - { label: After ilā, text: "al-maktabati ends in -i, so that part stays." }
+          - { label: Repaired line, text: "{w:idhhabu} {w:ila-maktaba}" }
+      - type: text
+        text: |
+          A check can find patterns you know, but not every mistake. If you can, ask a teacher or a fluent speaker to look at your lines too.
+
+  - id: try
+    title: Sort by listener
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Who is each command for?"
+        categories:
+          - { id: boy, label: One boy or man }
+          - { id: girl, label: One girl or woman }
+          - { id: group, label: A group }
+        items:
+          - { id: a, text: "{w:udkhul}", category: boy, feedback: "No ending after the last consonant." }
+          - { id: b, text: "{w:udkhuli}", category: girl, feedback: "It ends in -i." }
+          - { id: c, text: "{w:udkhulu}", category: group, feedback: "It ends in -u." }
+          - { id: d, text: "{w:turn-right-f}", category: girl, feedback: "The command word ends in -i." }
+          - { id: e, text: "{w:ijlisu}", category: group, feedback: "It ends in -u." }
+        hint: "Listen to the end of the command word."
+
+  - id: repair
+    title: Keep one listener
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to mix forms: the first line speaks to one person, and a later line speaks to a group. Before you write, note the listener at the top of your page. Check every command against that note.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up market, a man tells one girl how to get to the school. His lines are {w:go-forward-f}, then {w:turn-left}.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "How should the second line be fixed?"
+        options:
+          - { id: ok, text: "Change it to {w:turn-left-f}.", correct: true, feedback: "Yes. The listener is a girl, and the side stays left." }
+          - { id: side, text: "Change it to {w:turn-right-f}.", feedback: "This has the girl form, but it also changes the side. Fix only what is wrong." }
+          - { id: first, text: "Change the first line to {w:go-forward} to match it.", feedback: "That makes the lines agree with each other, but not with the girl." }
+        reason:
+          prompt: What tells you the answer?
+          options:
+            - { id: girl, text: "The listener is a girl, so every command for her ends in -i.", correct: true, feedback: "Yes. The listener decides the ending." }
+            - { id: man, text: "The speaker is a man, so his commands keep the short form.", feedback: "The speaker does not set the form." }
+            - { id: first, text: "The last line written should decide the form for the rest.", feedback: "No line decides it. The person spoken to does." }
+        unsure: "Who will carry out the command?"
+        hint: "Compare each command with the listener."
+        retry:
+          prompt: "Another one. A guide tells three visitors: {w:udkhulu}, and then {w:ijlis}. Which line is wrong, and why?"
+          options:
+            - { id: sit, text: "The second: a group needs {w:ijlisu}, ending in -u.", correct: true, feedback: "Yes. Both commands go to the same three visitors." }
+            - { id: enter, text: "The first: a group needs {w:udkhul}, with no ending.", feedback: "No ending is the form for one boy. The first line is right for three." }
+            - { id: none, text: "Neither: only the first command needs to show a group.", feedback: "Each command to the group takes the group ending." }
+
+recall:
+  - { id: ar-g07.u8.l31.r1, q: "What four things does the checklist look at?", a: "The listener's form, the please word, the ending after a preposition or place word, and right or left." }
+  - { id: ar-g07.u8.l31.r2, q: "How does a command for one boy, one girl and a group end?", a: "No ending for a boy, -i for a girl, -u for a group." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short command lines in Latin letters, all for the same listener. Swap one for a wrong form on purpose. Put the page away for a few minutes, then use the four questions to find your own slip.

@@ -1,0 +1,144 @@
+id: ar-g06.u5.l17
+unit: ar-g06.u5
+number: 17
+slug: the-mould
+title: "The word mould"
+question: "What is a pattern?"
+outcome:
+  id: ar-g06.u5.o17
+  can: "fit three root letters into the doer mould and say what the new word points to"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: root, term: root, plain: "a set of letters, often three, that linked words share" }
+  - { id: pattern, term: pattern, plain: "a mould: fixed vowels and extra letters with empty places for the root" }
+  - { id: doer, term: doer word, plain: "a word for someone who does an action" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Two words on a card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making signs for a paper museum. One card has the word {w:kataba}, "he wrote". Another has {w:katib}, "a writer".
+
+          The pupil sees three letters in both: k, t and b. But the vowels are not the same.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think changes "he wrote" into "a writer"?
+        options:
+          - { id: shape, text: "The vowels around k, t and b change their arrangement.", correct: true, feedback: "Yes. The three letters stay. A new arrangement of vowels makes a new kind of word." }
+          - { id: letters, text: "The three letters are swapped for three different ones.", feedback: "Look again. Both words still have k, t and b, in the same order." }
+          - { id: english, text: "Nothing changes. Only the English meaning is different.", feedback: "Compare the Latin letters: kataba and kātibun. The vowels and the ending are not the same." }
+        unsure: "Write the two words one under the other. Which letters match, and which do not?"
+        hint: "Compare the two words letter by letter."
+  - id: read
+    title: Meet the mould
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Many Arabic words are built from a **root** and a **pattern**. The root is often three letters. The pattern is like a mould with three empty places. The root letters drop into the places in order.
+      - type: gloss
+        term: root
+      - type: gloss
+        term: pattern
+      - type: figure
+        asset: ar-u5-mould
+      - type: text
+        text: |
+          One useful pattern makes a **doer word**: the one who does the action. Grammar books show it with the model word {w:u5-mould-doer}. Here the letters fāʾ, ʿayn and lām only hold the three places (ʿayn is a letter, not a mark). The pattern is shown without a case ending; the examples carry the ending -un.
+
+          This lesson studies masculine singular doer words from basic three-letter verbs. Other forms exist.
+
+          After the first letter comes a long ā. In Arabic it is written with an extra letter, called alif. Before the last root letter comes i.
+      - type: gloss
+        term: doer
+      - type: example
+        title: A worked example
+        setup: "Make the doer word from the root k-t-b."
+        moves:
+          - { label: Find the root, text: "The letters are k, t and b." }
+          - { label: Fill the mould, text: "First place k, then long ā. Second place t, then i. Third place b." }
+          - { label: Add the ending, text: "The word is kātibun, a writer." }
+      - type: words
+        title: Doer words
+        entries: [katib, u5-dakhil, u5-jalis, u5-dhahib, u5-rasim]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911), pages 145 and 146, describes this doer pattern. It is used with the simplest verbs, the kind met in this course. Longer verbs make their doer words in another way."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Try the mould
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A common slip is to look only at the letters. Two words can share three letters and still have different jobs. So ask two questions. Which letters are the root? Which mould holds them?
+
+          For the doer mould, say the places in order: first root letter, long ā, second root letter, i, third root letter.
+      - type: choice
+        id: fill
+        evidence: guided
+        prompt: "The root d-kh-l is about entering. Here kh is one Arabic letter. Which word is in the doer mould?"
+        options:
+          - { id: dakhil, text: "dākhilun", correct: true, feedback: "Yes. d, long ā, kh, i, l, and then the ending. It means one who is entering." }
+          - { id: dakhala, text: "dakhala", feedback: "This is the verb \"he entered\". It has the three letters, but its vowels are a, a, a." }
+          - { id: madkhal, text: "madkhalun", feedback: "This word has ma in front. That is a different mould, and it names an entrance." }
+        unsure: "Put d, kh and l into the three places of the model, one at a time."
+        hint: "Say the model word, then swap in the root letters in order."
+      - type: sort
+        id: sortdoer
+        evidence: guided
+        prompt: Is each word in the doer mould?
+        categories:
+          - { id: yes, label: "Doer mould" }
+          - { id: no, label: "Another shape" }
+        items:
+          - { id: s1, text: "jālisun", category: yes, feedback: "j, long ā, l, i, s: one who is sitting." }
+          - { id: s2, text: "kitābun (a book)", category: no, feedback: "It shares k, t, b, but the vowels are i and then a. It names a thing, not a doer." }
+          - { id: s3, text: "rāsimun", category: yes, feedback: "r, long ā, s, i, m: one who is drawing." }
+          - { id: s4, text: "naẓara (he looked)", category: no, feedback: "This is a past verb. It has no i before the last root letter." }
+        hint: "Check the two vowels: the one after the first root letter and the one after the second."
+  - id: transfer
+    title: A new root
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Now use the mould on a root you meet in this task. Go slowly. Write the three root letters first, then add the mould around them. The root letters never change places.
+      - type: text
+        text: |
+          Sharing letters is not enough. You also check where the vowels sit. And not every root has a word in every mould, so look the word up.
+      - type: choice
+        id: newroot
+        evidence: independent
+        prompt: "The root dh-h-b is about going. Here dh is one Arabic letter. You need the word for one who is going. Which is it?"
+        options:
+          - { id: right, text: "dhāhibun", correct: true, feedback: "Yes. dh, long ā, h, i, b, and the ending. The root letters stay in order." }
+          - { id: verb, text: "yadhhabu", feedback: "This is \"he goes\", a present verb. The question asks for the doer word." }
+          - { id: order, text: "jālisun", feedback: "This is in the doer mould, but its root is j-l-s, about sitting." }
+        reason:
+          prompt: "What must stay the same when you use a mould?"
+          options:
+            - { id: order, text: "The order of the three root letters.", correct: true, feedback: "Yes. The mould changes around them, but their order stays." }
+            - { id: vowels, text: "The vowels of the verb.", feedback: "The mould brings its own vowels." }
+            - { id: meaning, text: "The exact English meaning.", feedback: "The meaning changes: going is not the same as one who goes." }
+        unsure: "Start with the model word and replace its three holder letters."
+        hint: "Which root letter comes first, second and third?"
+        retry:
+          prompt: "A new one. The root j-l-s is about sitting. Which word is for one who is sitting?"
+          options:
+            - { id: right, text: "jālisun", correct: true, feedback: "Yes. j, long ā, l, i, s and the ending." }
+            - { id: place, text: "majlisun", feedback: "This begins with ma. It is a place for sitting, not a person who sits." }
+            - { id: verb, text: "tajlisu", feedback: "This is a present verb: she sits, or you sit." }
+recall:
+  - { id: ar-g06.u5.l17.r1, q: "What is a pattern in an Arabic word?", a: "A mould of vowels and sometimes extra letters, with places for the root letters." }
+  - { id: ar-g06.u5.l17.r2, q: "Make the doer word from k-t-b and say what it means.", a: "kātibun, a writer." }
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row. Between the first two write "ā", and between the last two write "i". This is the pattern. After the third box add the ending "un", as the examples do. Write k, t, b in the boxes and read the word. Then rub them out and try j, l, s. Check: you should get kātibun and jālisun.

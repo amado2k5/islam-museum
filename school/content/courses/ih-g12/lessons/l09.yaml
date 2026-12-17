@@ -1,0 +1,150 @@
+id: ih-g12.u3.l9
+unit: ih-g12.u3
+number: 9
+slug: who-is-in-the-total
+title: Who is in the total?
+question: Who is counted as a Muslim migrant?
+outcome:
+  id: ih-g12.u3.o1
+  can: say what a published count of Muslim migrants can and cannot tell
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
+terms:
+  - { id: migrant, term: migrant, plain: "in everyday use, someone who has moved to live in another country; each study states its own exact rule" }
+  - { id: share, term: share, plain: "one part measured against a whole, often written as a percentage" }
+  - { id: destination, term: destination, plain: "the country a person has moved to" }
+sources: ["w:ih12-pew-migrants"]
+
+steps:
+  - id: open
+    title: A sentence on a slide
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sana is preparing a talk. She finds a figure of about 80 million Muslim migrants and writes on a slide: "80 million people left home to practise their faith more freely."
+
+          Her study partner, Omar, asks her where the second half of that sentence came from.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a count of Muslim migrants tell Sana on its own?
+        options:
+          - id: how-many
+            text: Roughly how many there were, not why each one moved.
+            correct: true
+            feedback: "Yes. A total counts people. A reason for moving is a different kind of information."
+          - id: why
+            text: That faith was the main reason, since the group is named by faith.
+            feedback: "The name says which people were counted. It does not say why any of them moved."
+          - id: nothing
+            text: Nothing at all, because a total this large cannot be trusted.
+            feedback: "A large total can be useful when you know who published it and for which year. Doubt needs a reason too."
+        unsure: "Think of counting the people on a bus. Does the number say why they are travelling?"
+        hint: "Ask what was counted, and what was not asked."
+
+  - id: read
+    title: Read the figures
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          According to Pew Research Center, in a report published in 2024, about 80 million migrants in 2020 were Muslim. That was 29% of all migrants, while Muslims were about 25% of people. In 1990 there were 40 million Muslim migrants. The commonest destination in the report was Saudi Arabia, with about 10.8 million, followed by the United Arab Emirates, with over 6 million.
+
+          Pew says that people move for jobs, education or family, among other reasons.
+      - type: more
+        title: Where these figures come from
+        text: "Pew Research Center, Muslim migrants around the world (2024). The school states the figures in its own words. Read the report itself to see how it decided who counts as a migrant and who counts as Muslim."
+        source: w:ih12-pew-migrants
+      - type: gloss
+        term: migrant
+      - type: gloss
+        term: share
+      - type: gloss
+        term: destination
+      - type: figure
+        asset: ih-g12-u3-two-counts
+      - type: text
+        text: |
+          A count has edges. Its rule says who is inside. Pew counts people living outside their country of birth, however long ago they moved, and estimates their religion from surveys, censuses and registers. These are estimates, not a head count, so a careful reader opens the report before using the figure in serious work. A count also says nothing about what one person believes or does. Never infer a person's faith from a country or a name.
+      - type: example
+        title: A worked example
+        setup: "Sana rewrites her slide."
+        moves:
+          - { label: Who says, text: "Pew Research Center, in 2024." }
+          - { label: What and when, text: "About 80 million migrants were Muslim in 2020, 29% of all migrants." }
+          - { label: Left out, text: "Any single reason for moving, because the total does not give one." }
+
+  - id: try
+    title: Can the figure answer?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-answers
+        evidence: guided
+        prompt: Which questions can the figures in this lesson answer?
+        categories:
+          - { id: yes, label: The figures answer it }
+          - { id: no, label: They do not }
+        items:
+          - { id: total, text: "About how many migrants were Muslim in 2020?", category: yes, feedback: "About 80 million, according to Pew." }
+          - { id: change, text: "Was the 2020 total larger than the 1990 total?", category: yes, feedback: "Yes: about 80 million against 40 million." }
+          - { id: place, text: "Which destination had the most Muslim migrants?", category: yes, feedback: "Saudi Arabia, with about 10.8 million." }
+          - { id: feel, text: "Were most of them glad that they had moved?", category: no, feedback: "Nothing here records what anyone felt." }
+          - { id: one, text: "Why did one particular worker leave home?", category: no, feedback: "A total describes a group. It does not report one person's reason." }
+        hint: "For each one, ask: is there a number or place in the text for this?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Omar says, "29% is more than 25%, so Muslims are keener to move." The two shares show that Muslims were a somewhat larger part of migrants than of all people. They do not show keenness. Pew names several reasons for moving, and this lesson gives no figure for how often each applies to Muslims.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up college report says: "In 2020, 300 of our students came from abroad. In 2000 there were 100."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A student writes a headline from this report. Which headline stays inside it?
+        options:
+          - id: inside
+            text: "Students from abroad: 100 in 2000, 300 in 2020."
+            correct: true
+            feedback: "Yes. It gives the two counts and their years and adds no reason."
+          - id: love
+            text: "Three times as many students now love studying here."
+            feedback: "The count does say three times as many came. It says nothing about what they love."
+          - id: cheap
+            text: "Lower costs tripled the number of students from abroad."
+            feedback: "The report gives no costs and no cause."
+        reason:
+          prompt: Why?
+          options:
+            - { id: counted, text: "A headline can use what was counted and when, not an unstated cause.", correct: true, feedback: "Yes. Counts and years are in the report. Causes are not." }
+            - { id: short, text: "A headline is better whenever it is the shortest one of the choices.", feedback: "Length does not decide it. A short headline can still add something." }
+            - { id: old, text: "An older count should be left out, since only the newest one matters.", feedback: "The older count is what shows the change." }
+        unsure: "Underline each word of your headline that the report itself supplies."
+        hint: "Ask whether each claim was counted."
+        retry:
+          prompt: "Another one. A made-up note says: \"A town had 40 bakeries in 1990 and 80 in 2020.\" Which sentence stays inside it?"
+          options:
+            - { id: double, text: "The number of bakeries was twice as large in 2020 as in 1990.", correct: true, feedback: "Yes. It compares the two counts and no more." }
+            - { id: bread, text: "People in the town ate twice as much bread in 2020 as in 1990.", feedback: "Bread eaten was not counted." }
+            - { id: steady, text: "The town gained bakeries steadily in every year between the two dates.", feedback: "Only two years are given. What happened between them is not." }
+
+recall:
+  - { id: ih-g12.u3.l9.r1, q: "According to Pew (2024), about how many migrants were Muslim in 2020, and what share of all migrants was that?", a: "About 80 million, which was 29% of all migrants." }
+  - { id: ih-g12.u3.l9.r2, q: "Name one thing a total of migrants cannot tell you about one person.", a: "Why that person moved, or what that person believes or felt." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "The figure says" and "The figure does not say". Put the 2020 total of about 80 million, its year and its publisher in the first. Put three things in the second. Then write the reference in the style of this course: publisher, title, the address copied from the page, and the date you read it.

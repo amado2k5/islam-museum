@@ -1,0 +1,128 @@
+id: qr-g09.u4.l13
+unit: qr-g09.u4
+number: 13
+slug: two-dreams-in-prison
+title: Two dreams and a request
+question: What do the two young men ask?
+outcome:
+  id: qr-g09.u4.o13
+  can: retell the two dreams and the request from verse 36 without adding to it
+minutes: 20
+terms:
+  - { id: interpretation, term: interpretation, plain: "telling what something, such as a dream, means" }
+  - { id: restatement, term: restatement, plain: "saying a passage again in your own words, without adding to it" }
+sources: ["q:12:36"]
+
+steps:
+  - id: open
+    title: A question in a hard place
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two pupils are telling a third what a passage says. One gives the passage's own details. The other adds names, ages and reasons that "must have been" there. The third pupil now cannot tell which is which.
+
+          This lesson practises the first kind of telling.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A first guess, to check against the verse. Two people bring dreams to someone they trust to explain them. What do you expect they will ask for?
+        options:
+          - { id: meaning, text: "To be told what their dreams mean.", correct: true, feedback: "A likely first guess. Check it against the verse, word by word." }
+          - { id: money, text: "To be given food or money for their dreams.", feedback: "Possible in some story, but think about why someone would tell a dream at all. Then check the verse." }
+          - { id: silence, text: "To have the dreams kept secret and never spoken of.", feedback: "They would hardly tell a dream only to hide it. Read on and see what they say." }
+        unsure: "Think about why a person describes a dream to someone they see as able to help."
+        hint: "Ask what a person usually wants after describing a dream."
+
+  - id: read
+    title: Read verse 36
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Between the earlier verses and this one, the surah tells of a false charge against Yusuf in the household and of his being put in prison. Pickthall's English calls the Prophet Yusuf "Joseph"; this course uses Yusuf.
+      - type: gloss
+        term: interpretation
+      - type: gloss
+        term: restatement
+      - type: source
+        ref: "q:12:36"
+        teach_heading: What the verse tells
+        teach: |
+          Two young men go into prison with him. Each tells a dream. One saw himself pressing wine. The other saw himself carrying bread on his head, with birds eating from it. Then they ask for the interpretation, and say they see him as one of those who are good. Pickthall adds "(at interpretation)" in brackets to explain "good".
+        applies: |
+          This is our restatement, not the verse. The first word, *wa-dakhala*, says that they entered. The verse gives no names, and does not say why the two were there. When you retell it, leave those gaps empty.
+      - type: words
+        title: A word of verse 36
+        entries: [wadakhala]
+      - type: example
+        title: A worked example
+        setup: "A classmate writes: \"Two frightened prisoners begged him to save them.\" Check it against the verse."
+        moves:
+          - { label: "Look for frightened", text: "The verse says nothing about how they felt." }
+          - { label: "Look for save them", text: "Their request is to be told the interpretation of what they saw." }
+          - { label: Rewrite, text: "\"Two young men told him their dreams and asked for the interpretation.\"" }
+
+  - id: try
+    title: Sort the details
+    minutes: 4
+    blocks:
+      - type: sort
+        id: inverse
+        evidence: guided
+        prompt: Is each statement in verse 36, or is it something a reader added?
+        categories:
+          - { id: in, label: "In the verse" }
+          - { id: added, label: "Added by a reader" }
+        items:
+          - { id: wine, text: "One dreamed he was pressing wine.", category: in, feedback: "The verse reports this dream." }
+          - { id: names, text: "The two young men were called by certain names.", category: added, feedback: "The verse gives no names." }
+          - { id: birds, text: "Birds were eating from the bread on the other's head.", category: in, feedback: "The verse reports this in the second dream." }
+          - { id: crime, text: "They were in prison for stealing.", category: added, feedback: "The verse does not say why they were there." }
+          - { id: ask, text: "They asked to be told the interpretation.", category: in, feedback: "This is their request." }
+        hint: "For each one, ask which words of the verse would show it."
+
+  - id: repair
+    title: An ordinary dream
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The verses ahead tell of a prophet's knowledge. That is not the same as an ordinary dream of yours or a friend's. A lesson about this verse gives nobody a method for reading dreams, so do not offer to read anyone's.
+      - type: safety
+        title: If prison or fear is close to you
+        text: |
+          Some people have a relative in prison, or have felt afraid of being locked in or blamed. If this story brings up something heavy, you do not have to share it here. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented message says: \"I dreamed of a locked red box. Please tell me what it means.\" A pupil retells it. Which retelling adds nothing?"
+        options:
+          - { id: plain, text: "Someone dreamed of a locked red box and asked what it means.", correct: true, feedback: "Yes. It keeps the dream and the request and adds nothing." }
+          - { id: worry, text: "A worried person dreamed of a box and wants to know what it means.", feedback: "\"Worried\" is added, and the colour and lock are dropped." }
+          - { id: answer, text: "Someone dreamed of a red box, which means a secret is coming.", feedback: "The message asks for a meaning; it does not give one." }
+        unsure: "Underline each word of the retelling that has a match in the message."
+        hint: "Look for a word that has no match, or a detail that disappeared."
+        retry:
+          prompt: "Another one: \"I dreamed I was watering three trees. What does this mean?\" Which retelling adds nothing?"
+          options:
+            - { id: plain, text: "Someone dreamed of watering three trees and asked the meaning.", correct: true, feedback: "Yes. Dream and request, nothing more." }
+            - { id: age, text: "A farmer who grows fruit dreamed of watering three trees and asked the meaning.", feedback: "The message does not say the writer is a farmer." }
+            - { id: told, text: "Someone watered three trees and then explained why.", feedback: "It was a dream, and the writer asked a question rather than explaining." }
+
+recall:
+  - { id: qr-g09.u4.l13.r1, q: "What were the two dreams in verse 36?", a: "One dreamed he was pressing wine. The other dreamed he carried bread on his head and birds ate from it." }
+  - { id: qr-g09.u4.l13.r2, q: "What did the two young men ask?", a: "To be told the interpretation of what they saw." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled "Dream 1" and "Dream 2". In each, write the details of verse 36 in your own words. Under both boxes write the request. Then write one thing the verse does not say.
+
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
