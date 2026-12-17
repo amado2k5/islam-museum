@@ -1,0 +1,137 @@
+id: qr-g08.u7.l26
+unit: qr-g08.u7
+number: 26
+slug: what-spying-is
+title: Looking where you were not asked
+question: What is spying?
+outcome:
+  id: qr-g08.u7.o2
+  can: recognise an attempt to find out what another person is keeping private, and choose another way
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: spy, term: spying, plain: "in this lesson, secretly trying to find out what another person is keeping to themselves" }
+  - { id: private, term: private, plain: "not meant for you to see or hear unless the person shares it" }
+  - { id: faults, term: faults, plain: "a person's mistakes and weak points" }
+sources: ["q:49:12", "h:bukhari-6064"]
+
+steps:
+  - id: open
+    title: A screen left on
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zayd's friend leaves the table to get water. His messages are still open. Zayd wonders whether any of them are about him.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If Zayd scrolls through them while his friend is away, what is he doing?
+        options:
+          - { id: spy, text: "Trying to find out something that was not shared with him.", correct: true, feedback: "That is the idea this lesson calls spying. Read on." }
+          - { id: fine, text: "Only reading, since the screen was left open in front of him.", feedback: "An open screen is not the same as being asked to read it." }
+          - { id: after, text: "Nothing that matters, unless he later repeats what he read.", feedback: "Repeating it would be a further step. Ask what the looking itself is." }
+        unsure: "Ask whether the friend offered the messages to Zayd."
+        hint: "Ask who chose that Zayd should see them."
+
+  - id: read
+    title: Two short words of warning
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:49:12"
+        teach: |
+          This verse tells believers to avoid much suspicion, as some suspicion is a sin. It tells them not to spy and not to backbite one another, with the picture of eating a dead brother's flesh. It ends by telling them to be mindful of God, who accepts repentance and is Merciful.
+      - type: text
+        text: |
+          A report in Sahih al-Bukhari (number 6064), narrated by Abu Hurayrah, says that Prophet Muhammad warned against suspicion and told people not to search for **faults** and not to **spy**.
+
+          The verse does not list examples. For this lesson, we use a working meaning of our own: spying is secretly trying to find out what another person is keeping to themselves. We ask two questions. Is it **private**? Did the person choose to share it with me?
+      - type: text
+        text: |
+          The report adds something about purpose too. Going through what someone keeps to themselves in order to find their mistakes is searching for faults. You do not need to know everything about other people.
+      - type: more
+        title: The report
+        text: "Sahih al-Bukhari, number 6064. It also warns against envy and hating one another."
+        source: "h:bukhari-6064"
+      - type: gloss
+        term: spy
+      - type: gloss
+        term: private
+      - type: gloss
+        term: faults
+      - type: example
+        title: A worked example
+        setup: "A girl wants to know why her cousin has been writing in a notebook. The cousin keeps it closed."
+        moves:
+          - { label: Private, text: "The notebook is kept closed. Its owner has not offered it." }
+          - { label: Not this, text: "Opening it while the cousin is out would be spying, in our meaning." }
+          - { label: Instead, text: "She may ask about it, and accept \"I would rather not say\"." }
+
+  - id: try
+    title: Shared or sought?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: shared-sought
+        evidence: guided
+        prompt: Using our two questions, sort each action.
+        categories:
+          - { id: shared, label: "Offered or open to all" }
+          - { id: sought, label: "Secretly seeking what was not shared" }
+        items:
+          - { id: a, text: "Reading a team list pinned up for the whole team.", category: shared, feedback: "It was put there for them to read." }
+          - { id: b, text: "Listening behind a door to a call you were not part of.", category: sought, feedback: "The speaker did not share the call with the listener." }
+          - { id: c, text: "Looking at a photo that a friend holds up to show you.", category: shared, feedback: "The friend chose to show it." }
+          - { id: d, text: "Opening a classmate's bag to see her test mark.", category: sought, feedback: "The mark was kept in her bag and not offered." }
+        hint: "Ask who decided that the other person should see or hear it."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Zayd says, \"I only want to check whether what I suspect is true.\" What is the best reply?"
+        options:
+          - { id: ask, text: "Wanting to know does not make their messages yours to read.", correct: true, feedback: "Yes. He can ask his friend openly, or let the thought go." }
+          - { id: true, text: "Looking is fine if it turns out that you suspected rightly.", feedback: "What he finds afterwards does not change that it was not shared with him." }
+          - { id: quiet, text: "Looking is fine as long as you tell no one what you found.", feedback: "Keeping quiet afterwards does not undo the looking." }
+        unsure: "Think about what the friend has agreed to."
+        hint: "Ask whether his wish to know changes who the messages belong to."
+      - type: safety
+        title: When you are worried
+        text: |
+          If you think someone may be hurt or in danger, do not investigate on your own. Tell a trusted adult straight away, with what you have already seen or heard. You may report it even if it happened only once, without proof and without confronting anyone first. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil thinks a teammate was absent from practice for an odd reason. Which step avoids spying?"
+        options:
+          - { id: ask, text: "Ask him kindly, and accept it if he will not say.", correct: true, feedback: "Yes. He decides what to share." }
+          - { id: follow, text: "Walk behind him after school to see where he goes.", feedback: "This secretly seeks what he has not shared." }
+          - { id: friend, text: "Ask his friend to read his messages and report back.", feedback: "Using someone else to look is still a way of seeking it secretly." }
+        unsure: "Which step lets the teammate choose?"
+        hint: "Ask who decides what gets shared in each step."
+        retry:
+          prompt: "A boy wants to know what his sister bought. The bag is closed in her room. Which step avoids spying?"
+          options:
+            - { id: ask, text: "Ask her, and accept it if she keeps it to herself.", correct: true, feedback: "Yes. The question is open and she may say no." }
+            - { id: peek, text: "Look inside quickly and close it just as before.", feedback: "Leaving no sign does not change what he did." }
+            - { id: trick, text: "Wait until she is out and photograph what is there.", feedback: "He would be taking what she had not shown him." }
+
+recall:
+  - { id: qr-g08.u7.l26.r1, q: "What working meaning of spying does this lesson use?", a: "Secretly trying to find out what another person is keeping to themselves." }
+  - { id: qr-g08.u7.l26.r2, q: "Which report did you read about not spying?", a: "Sahih al-Bukhari 6064, narrated by Abu Hurayrah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write our two questions at the top of a page: Is it private? Did the person choose to share it with me? Invent three short scenes about made-up pupils and answer both questions for each.

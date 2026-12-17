@@ -1,0 +1,136 @@
+id: qr-g08.u1.l1
+unit: qr-g08.u1
+number: 1
+slug: what-a-page-cannot-check
+title: "What a page cannot check"
+question: "What can this course do, and what can it not?"
+outcome:
+  id: qr-g08.u1.o1
+  can: say what this course can help with and what needs a qualified listener
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: recitation, term: recitation, plain: "reading the Qur'an aloud" }
+  - { id: listener, term: qualified listener, plain: "a teacher trained in recitation who can hear you and correct you" }
+  - { id: stop-mark, term: stop mark, plain: "a small sign printed in the text about pausing" }
+sources: ["q:49:1"]
+
+steps:
+  - id: open
+    title: A question for a page
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil opens a course about surah al-Hujurat. She reads a verse aloud at the kitchen table, pauses in the middle, and then asks the page, "Was that a good place to stop, and did I say it well?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect this course to be able to do for her?
+        options:
+          - { id: print, text: "Show what is printed, but not judge her voice.", correct: true, feedback: "Yes. A page can show the words and signs that are printed. It cannot hear her." }
+          - { id: slow, text: "Judge her voice, as long as she reads each word slowly.", feedback: "Reading slowly does not let a page hear. The course has no recording and cannot check a voice." }
+          - { id: none, text: "Nothing, since stopping can be learned only by ear.", feedback: "Someone must hear her, but some things are visible in print, such as stop marks and verse numbers." }
+        unsure: "Think about what reaches a page and what does not. Then read on."
+        hint: "Ask what the page receives from her."
+
+  - id: read
+    title: What the course does
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          This course takes you through verses 1 to 13 of al-Hujurat, the 49th surah. You will find places in the printed text, restate what the verses say in plain words, and learn what two small **stop marks** tell a reader. When a meaning comes from a commentary, a book that explains the Qur'an, the lesson names it.
+      - type: source
+        ref: "q:49:1"
+        teach: |
+          This first verse speaks to believers. It tells them not to put themselves forward before Allah and His messenger, and to be mindful of their duty to Allah. It says that Allah hears and knows.
+        applies: |
+          We use this verse here only to show where the passage begins. The next lessons look at what follows.
+      - type: gloss
+        term: stop-mark
+      - type: gloss
+        term: recitation
+      - type: gloss
+        term: listener
+      - type: text
+        text: |
+          The course cannot check your **recitation** or your stopping. It has no recording, and nobody qualified has checked what it says about these things. A **qualified listener**, a teacher, can tell you whether your reading is sound. Ask a parent or trusted adult to arrange this, and never make private contact with strangers. A recording can show how reading sounds, but it cannot check yours.
+
+          The printed text follows the reading of Hafs from Asim. There are other recognised readings, and this course does not judge between them.
+      - type: example
+        title: A worked example
+        setup: "A pupil has two questions. Which verse number is this? Did I pause well when I read it aloud?"
+        moves:
+          - { label: Sort, text: "The first question is about the page. The second is about a voice." }
+          - { label: Send, text: "Look at the printed number for the first. Take the second to a qualified listener." }
+
+  - id: try
+    title: Page or listener?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Where can each question be answered?
+        categories:
+          - { id: page, label: "By looking at the page" }
+          - { id: ear, label: "By someone who hears me" }
+        items:
+          - { id: a, text: "What number does this verse have?", category: page, feedback: "The number is printed, so you can look." }
+          - { id: b, text: "Did my voice sound as it should at that word?", category: ear, feedback: "This is about your voice, which a page cannot hear." }
+          - { id: c, text: "Is there a small sign above the line after this word?", category: page, feedback: "You can look for a printed sign." }
+          - { id: d, text: "When I paused just now, was it done well?", category: ear, feedback: "Someone needs to hear the pause to comment on it." }
+        hint: "Ask whether the answer is on the paper or in what you did aloud."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"I found every stop mark on the page, so my stopping must be right.\" What is a good reply?"
+        options:
+          - { id: ear, text: "Finding a mark and reading aloud are different; ask a listener.", correct: true, feedback: "Yes. Seeing a sign on paper does not show what your voice did." }
+          - { id: done, text: "Right, because a reader who sees each mark will also pause well.", feedback: "A person can see a sign and still need correcting when reading aloud." }
+          - { id: drop, text: "Then stop looking at marks, since only a listener matters.", feedback: "The marks are still useful to see and to ask about. The listener adds what the page cannot." }
+        unsure: "Which part of the pupil's claim can be checked on paper?"
+        hint: "Ask what was looked at and what was heard."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A boy made a neat page of notes on the verses. He wants to know whether his reading at home is sound. What should he do next?"
+        options:
+          - { id: ask, text: "Read to a qualified teacher and bring notes.", correct: true, feedback: "Yes. The teacher can hear him, and the notes help him ask." }
+          - { id: notes, text: "Check the notes twice against the printed text.", feedback: "That checks the notes, not his voice." }
+          - { id: smooth, text: "Decide it is sound if it feels smooth to him.", feedback: "Feeling smooth to yourself is not a check. Ask who can hear and correct you." }
+        unsure: "Which step brings in someone who can hear?"
+        hint: "Ask who or what is able to hear him."
+        reason:
+          prompt: "Why does your step help?"
+          options:
+            - { id: hear, text: "A person can hear what notes cannot show.", correct: true, feedback: "Yes. That is the gap a page leaves." }
+            - { id: agree, text: "A teacher will agree with what the notes say.", feedback: "A teacher may correct the notes or the reading. What matters is that the teacher can hear." }
+            - { id: never, text: "Asking means he need not look at the text again.", feedback: "He still uses the text. The listener adds to it." }
+        retry:
+          prompt: "A girl wants to know the number of a verse and also whether she reads it well. Which plan fits?"
+          options:
+            - { id: both, text: "Look up the number, then read to a listener.", correct: true, feedback: "Yes. Each question goes to what can answer it." }
+            - { id: page, text: "Take both answers from the printed page.", feedback: "The page shows the number, but it cannot hear her." }
+            - { id: ear, text: "Guess the number and judge the reading herself.", feedback: "The number can be checked in print, and judging your own reading is not enough." }
+
+recall:
+  - { id: qr-g08.u1.l1.r1, q: "What can this course not do with your reading aloud?", a: "It cannot check your recitation or your stopping. It has no recording, so a qualified listener is needed." }
+  - { id: qr-g08.u1.l1.r2, q: "What will you do with verses 1 to 13 in this course?", a: "Find places in the printed text, restate what the verses say, and learn what two stop marks tell a reader." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "The page can show it" and "Someone must hear me". Write two questions about reading a verse in each. Under the second column, write what kind of person you could ask, such as a qualified teacher that a parent or trusted adult helps you find. Write no names or contact details.

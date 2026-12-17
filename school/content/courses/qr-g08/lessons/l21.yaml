@@ -1,0 +1,139 @@
+id: qr-g08.u6.l21
+unit: qr-g08.u6
+number: 21
+slug: why-the-mocked-may-be-better
+title: The one you laugh at
+question: Why might the person mocked be better?
+outcome:
+  id: qr-g08.u6.o1
+  can: restate the reason verse 11 gives against mocking and say what it does not tell us
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: mock, term: mock, plain: "to make a person look small or silly, for others or for yourself to laugh at" }
+  - { id: may, term: may be, plain: "words for something that is possible but that you have not been shown" }
+sources: ["q:49:11", "h:muslim-2564", "w:nawawi-riyad-backbiting"]
+
+steps:
+  - id: open
+    title: A laugh in the corridor
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil trips over a bag while carrying a model to the science room. Two classmates laugh and copy the stumble. One of them says, "Relax, it is only a joke."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What reason do you expect verse 11 to give against mocking?
+        options:
+          - { id: better, text: "The mocked person may be better.", correct: true, feedback: "Yes. You will see this in the verse, for men and for women." }
+          - { id: caught, text: "The mockers might be caught and get into trouble.", feedback: "That could happen at school, but look for a reason about the two people." }
+          - { id: back, text: "The mocked person might mock them back one day.", feedback: "Read the verse and see what it says about the one being mocked." }
+        unsure: "Guess what the verse might say about the person who is laughed at."
+        hint: "Ask whether the reason is about what happens next, or about who the people are."
+
+  - id: read
+    title: The first part of verse 11
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:49:11"
+        marks:
+          - { words: [4, 5, 6, 7, 8], label: "One group of men is not to mock another." }
+          - { words: [9, 10, 11, 12, 13], label: "The reason: the others may be better than them." }
+          - { words: [18, 19, 20, 21, 22], label: "The same reason, about women." }
+        teach: |
+          Verse 11 speaks to believers. No group of men is to mock another group, because those mocked may be better than the mockers. No women are to mock other women, because those mocked may be better. The verse then goes on to other kinds of hurtful speech.
+      - type: gloss
+        term: mock
+      - type: gloss
+        term: may
+      - type: text
+        text: |
+          Look closely at the reason. The verse says *may be better*. It does not say that every mocked person is better, and it does not tell you who is. It tells the mocker that they do not know enough to look down on anyone.
+      - type: source
+        ref: "h:muslim-2564"
+        teach: |
+          A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that God does not look at your appearances or your wealth, but looks at your hearts and your deeds.
+        applies: |
+          We use one idea here. A stumble, a voice or old shoes are things people can see. They do not show a person's heart. The report is not about mocking in particular.
+      - type: example
+        title: A worked example
+        setup: "A pupil laughs at a teammate who runs slowly and says, \"I am better than him.\""
+        moves:
+          - { label: See, text: "What was seen: the teammate ran slowly." }
+          - { label: Infer, text: "What was added: that the runner is the better person. Running speed does not show that." }
+          - { label: Use the verse, text: "The teammate may be better. Mocking him is not for the pupil to do." }
+
+  - id: try
+    title: Seen or added?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: "A classmate reads aloud slowly, stops twice and reads one line a second time. A pupil laughs. Which statements were seen or heard, and which were added?"
+        categories:
+          - { id: seen, label: "Seen or heard" }
+          - { id: added, label: "Added by the mocker" }
+        items:
+          - { id: a, text: "The classmate stopped twice while reading.", category: seen, feedback: "Anyone listening could hear this." }
+          - { id: b, text: "The classmate is not clever.", category: added, feedback: "Slow reading does not show how clever a person is." }
+          - { id: c, text: "The classmate read one line a second time.", category: seen, feedback: "This is something that happened in the room." }
+          - { id: d, text: "I am worth more than that classmate.", category: added, feedback: "Nothing heard shows this. Verse 11 says the other may be better." }
+        hint: "Ask whether a recording of the room would hold this statement."
+
+  - id: repair
+    title: "Only a joke?"
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"It was only a joke, so it is fine.\" What is the best reply?"
+        options:
+          - { id: still, text: "A joke can still mock someone who may be better.", correct: true, feedback: "Yes. Calling it a joke does not change what it does to the other person." }
+          - { id: fine, text: "That is right, if the people laughing meant no harm.", feedback: "The verse forbids mocking and does not make an exception for a joke." }
+          - { id: once, text: "That is right, as long as it happens only once.", feedback: "The verse sets no number of times that mocking is allowed." }
+        unsure: "Ask what the joke does to the person."
+        hint: "Ask whether the verse makes any exception for jokes."
+      - type: safety
+        title: If mocking is happening
+        text: |
+          If you or someone else is being mocked, or anyone feels unsafe, tell a trusted adult. You may report it even if it happened only once, without proof and without confronting anyone first. If that adult does not help, or is the one doing the harm, tell another safe adult. If someone is in immediate danger, get to safety and call the local emergency number. Al-Nawawi, in Riyad al-Salihin, writes that speaking about a person is allowed for some proper purposes, such as complaining of a wrong to someone able to set it right, or asking for help to stop a wrong; at school that means a trusted adult.
+      - type: more
+        title: Speaking up to stop harm
+        text: "This is from Al-Nawawi's Riyad al-Salihin, in the chapter on backbiting that is allowed (in Arabic). An AI read the start of it; no scholar has checked the restatement."
+        source: "w:nawawi-riyad-backbiting"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A group laughs at a new girl's accent. One says, \"She has not complained, so it is fine.\" Which reply fits verse 11?"
+        options:
+          - { id: stop, text: "Stop. She may be better than us.", correct: true, feedback: "Yes. The reason in the verse does not wait for a complaint." }
+          - { id: wait, text: "Carry on until she says that it bothers her.", feedback: "The verse gives its command without asking for a complaint first. Silence does not show that someone is content." }
+          - { id: check, text: "Carry on only if we can show we are better than her.", feedback: "The verse does not offer that test. The mocked may be better, and the mockers do not know." }
+        unsure: "Reread the reason. Does it mention complaining?"
+        hint: "Ask what the verse needs to be true before mocking is to stop."
+        retry:
+          prompt: "Some pupils copy how a quiet boy walks. He smiles. One says, \"See, he likes it.\" What is the sound reply?"
+          options:
+            - { id: smile, text: "A smile does not show that. Stop copying him.", correct: true, feedback: "Yes. A smile is seen; liking it is a guess. And he may be better than those copying." }
+            - { id: likes, text: "His smile shows he enjoys it, so it is not mocking.", feedback: "You cannot read that from a smile. Copying someone to make them look silly is mocking." }
+            - { id: few, text: "It is fine while only two pupils are doing it.", feedback: "The verse does not set a number below which mocking is allowed." }
+
+recall:
+  - { id: qr-g08.u6.l21.r1, q: "What reason does verse 11 give for not mocking?", a: "Those who are mocked may be better than those who mock them. It says this about men and about women." }
+  - { id: qr-g08.u6.l21.r2, q: "What does the word may tell you in that reason?", a: "It is possible. The verse does not say who is better; the mocker does not know enough to look down on the other." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "What can be seen" and "What a mocker adds". Invent a case about a made-up pupil and write two lines in each column. Under them, write the reason verse 11 gives. Use no real names.

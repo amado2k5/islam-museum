@@ -3,6 +3,15 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Qur'an 9, 16 December 2026
+
+`qr-g09` ("Follow the story of Yusuf", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A scholar should look
+first at the points restated from the abridged English Ibn Kathir, the seven places in surah Yusuf where the digital copy
+of Pickthall differed from the 1930 printing, and the word numbers, transliterations and meanings in the word list (the
+first draft numbered several words wrongly; the reviewers caught it and the numbers were recomputed). It cannot check
+anyone's recitation and has no recording. It goes live only at your next school deploy.
 
 
 
@@ -240,3 +249,11 @@ The second Grade 11 course (32 lessons on commentaries, reports that seem to dis
 ## Islamic History 11, 16 December 2026
 
 The third Grade 11 course, Islamic History 11 (32 lessons on colonial rule, reform and schooling and independence, to 1962, built around two documents and two later accounts), is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher, historian or scholar has reviewed it. A historian should look first at the two documents and their later accounts, the dates of independence and the museum records it rests on. Going live is your deploy.
+
+## Qur'an 8, 16 December 2026
+
+`qr-g08` ("Stop well, speak well", al-Hujurat 49:1 to 13, 32 lessons) is released in the repository on the AI-review
+route. ChatGPT reported 352 of 352 pages read; Gemini first reported 305 and then, after the other 47 were sent
+again, 352 of 352. No person has reviewed it. There is no recording and nobody qualified has checked what it says
+about stopping. Please have a reciter or tajwid teacher look at unit 3 first.
+

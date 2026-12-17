@@ -1,0 +1,123 @@
+id: qr-g09.u5.l17
+unit: qr-g09.u5
+number: 17
+slug: the-king-and-the-dream
+title: The king and the dream
+question: What does the king see, and what do the chiefs reply?
+outcome:
+  id: qr-g09.u5.o17
+  can: retell the king's dream and the reply he receives, adding nothing the verses do not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: kine, term: kine, plain: "an old English word for cows" }
+  - { id: ears, term: ears of corn, plain: "the heads at the top of grain stalks, where the grains grow; here corn means grain" }
+  - { id: notables, term: notables, plain: "the important people around a ruler" }
+sources: ["q:12:43", "q:12:44", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A dream in the palace
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          So far the surah has followed the Prophet Yusuf from his home to Egypt, and into prison after a false charge in the household. Now the scene changes. A king speaks about a dream he has seen, and he asks the people around him for help.
+
+          Read slowly. A dream is full of pictures, and it is easy to start explaining them before the verse does. In this lesson you only need to know what was seen, who was asked and what they answered.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The king asks his notables to explain his dream. Make a first guess about their answer, then check it.
+        options:
+          - { id: unable, text: "That they cannot explain it.", correct: true, feedback: "Keep this as your first guess. Check it against verse 44." }
+          - { id: meaning, text: "A full meaning, with a plan.", feedback: "That comes later in the surah, and from someone else. Read verse 44 first." }
+          - { id: silent, text: "Nothing at all.", feedback: "They do give an answer. Read verse 44 to see what it is." }
+        unsure: "Guess what advisers might say about something very strange. Then read."
+        hint: "Ask whether the people close to a ruler always know the answer."
+
+  - id: read
+    title: Read the two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:12:43"
+        teach: |
+          In this verse the king says that he saw in a dream seven fat cows, which seven lean cows were eating. He also saw seven green ears of grain and other ears that were dry. Pickthall puts "(seven)" in brackets beside the dry ones. The king then asks the notables to explain his vision, if they can interpret dreams.
+      - type: text
+        text: |
+          The verse gives numbers and descriptions. There are two groups of cows, fat and lean, and two kinds of ears, green and dry. Pickthall is careful with *lean* and *fat*, so keep them in the right places. The lean ones are doing the eating, which is the strange part of the picture.
+      - type: gloss
+        term: kine
+      - type: gloss
+        term: ears
+      - type: gloss
+        term: notables
+      - type: source
+        ref: "q:12:44"
+        teach: |
+          They answer that these are jumbled dreams, and that they do not know the interpretation of dreams.
+        applies: |
+          The verses report a question and an answer. They do not tell us here what the dream means, what the king felt, or why the advisers answered as they did. If you want to say any of those things, you need another verse, or you must say that the passage is silent.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes, \"The dry ears ate the green ears.\""
+        moves:
+          - { label: Find the eating, text: "In verse 43 the lean cows are eating the fat ones." }
+          - { label: Check the ears, text: "The ears are described as green and dry. Nothing says that one kind eats the other." }
+          - { label: Repair, text: "Write that the king saw green ears and dry ears." }
+      - type: more
+        title: What a commentary adds
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          The abridged English Ibn Kathir says that the king gathered priests, chiefs and princes and told them the dream. It also explains that Allah made this dream a reason for Yusuf's release from prison. Verses 43 and 44 do not say either of these things themselves.
+
+  - id: try
+    title: Said or not said
+    minutes: 5
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Which of these do verses 43 and 44 say?
+        categories:
+          - { id: yes, label: "The verses say it" }
+          - { id: no, label: "The verses do not say it" }
+        items:
+          - { id: eat, text: "Seven lean cows were eating seven fat cows.", category: yes, feedback: "Verse 43 says this." }
+          - { id: ask, text: "The king asked for his vision to be explained.", category: yes, feedback: "He asks the notables in verse 43." }
+          - { id: fear, text: "The king was too frightened to sleep again.", category: no, feedback: "Neither verse says anything about his sleep or fear." }
+          - { id: famine, text: "The king is told that hard years are coming.", category: no, feedback: "No one tells him this in these two verses. The answer in verse 44 gives no meaning." }
+          - { id: jumbled, text: "The answer calls them jumbled dreams.", category: yes, feedback: "This is how verse 44 begins." }
+        hint: "Look for the words in the two verses, not for what you know of the story."
+
+  - id: transfer
+    title: Retell it somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A younger reader asks you what happens in verses 43 and 44. Which retelling is faithful?
+        options:
+          - { id: plain, text: "The king tells a dream of cows and grain and asks what it means. Those he asks say they do not know.", correct: true, feedback: "Yes. It keeps the dream, the question and the answer, and adds nothing." }
+          - { id: warn, text: "The king tells a dream of cows and grain, and those he asks warn him that hungry years are coming.", feedback: "The notables give no meaning and no warning. Verse 44 has them say they do not know." }
+          - { id: swap, text: "The notables tell a dream of cows and grain, and the king answers that it is only a jumbled dream.", feedback: "The speakers are swapped. The king sees the dream; the others answer." }
+        unsure: "Ask who speaks in verse 43 and who speaks in verse 44."
+        hint: "Check who is speaking and whether anything has been added."
+        retry:
+          prompt: "Another reader says, \"In verse 43 the king saw seven fat cows eating seven lean ones.\" What do you say?"
+          options:
+            - { id: turn, text: "It is the other way round: the lean ones were eating the fat ones.", correct: true, feedback: "Yes. Read the order of the words in verse 43." }
+            - { id: fine, text: "That is correct.", feedback: "Check which cows are doing the eating." }
+            - { id: none, text: "The verse does not mention any eating, only the number and size of the cows.", feedback: "Verse 43 does speak of eating." }
+
+recall:
+  - { id: qr-g09.u5.l17.r1, q: "What did the king see in his dream?", a: "Seven fat cows being eaten by seven lean ones, and seven green ears of grain and others that were dry." }
+  - { id: qr-g09.u5.l17.r2, q: "What answer did the king receive?", a: "That these were jumbled dreams, and that the people asked did not know the interpretation of dreams." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Verse 43: the question" and "Verse 44: the answer". Write three points in the first and two in the second, in your own words. Underline any point you cannot find in the verse, and remove it.

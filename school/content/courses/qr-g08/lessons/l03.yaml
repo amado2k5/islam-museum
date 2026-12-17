@@ -1,0 +1,143 @@
+id: qr-g08.u1.l3
+unit: qr-g08.u1
+number: 3
+slug: pointing-to-a-word
+title: "Pointing to a word"
+question: "How do you point to a word in a verse?"
+outcome:
+  id: qr-g08.u1.o3
+  can: give the surah, verse and word number of a word in the printed text
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: reference, term: reference, plain: "numbers that tell someone where a place in a book is" }
+  - { id: opening-line, term: opening line, plain: "the words printed in front of verse 1 of this surah, before the verse itself" }
+sources: ["q:49:1", "q:49:4", "q:49:10"]
+
+steps:
+  - id: open
+    title: Which word?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils talk on the phone about a verse. One says, "Look at the long word near the end." The other finds three long words near the end.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which message would let the friend find exactly one word?
+        options:
+          - { id: ref, text: "Surah 49, verse 10, word 3", correct: true, feedback: "Yes. Three numbers lead to one place, if both count the same way." }
+          - { id: near, text: "Verse 10, a word close to the start", feedback: "Several words are close to the start. The friend must guess." }
+          - { id: short, text: "Surah 49, the short word", feedback: "Many words in the surah are short." }
+        unsure: "Ask how many words each message could mean."
+        hint: "Picture your friend with the page open. What would still be unknown?"
+
+  - id: read
+    title: Surah, verse, word
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          To point to a word, give a **reference**: the surah, the verse and the word number. We write 49:10 for verse 10 of surah 49, and then "word 3".
+
+          Arabic runs from right to left, so word 1 is at the right end of the first line. Count at the spaces. This course counts words that the printed spelling joins together as one word, and it does not count the small stop marks.
+      - type: gloss
+        term: reference
+      - type: verse
+        ref: "q:49:10"
+        numbered: true
+        marks:
+          - { words: [3], label: "Reference: 49:10, word 3." }
+          - { words: [6], label: "Reference: 49:10, word 6." }
+        teach: |
+          This verse says that the believers are brothers, so peace should be made between them, and that they should be mindful of Allah so that they may receive mercy.
+      - type: text
+        text: |
+          Verse 1 has one trap. In front of it is printed the **opening line** that begins most surahs. In this surah it is not part of the numbering: the count of verse 1 starts after it. Another book or website may count words differently, so say which way you counted if your numbers differ.
+      - type: gloss
+        term: opening-line
+      - type: verse
+        ref: "q:49:1"
+        numbered: true
+        marks:
+          - { words: [1], label: "Word 1 of verse 1 comes after the opening line." }
+        teach: |
+          This verse tells believers not to put themselves forward before Allah and His messenger, and to be mindful of their duty to Allah. Allah hears and knows.
+      - type: example
+        title: A worked example
+        setup: "Point to the last word of verse 49:10."
+        moves:
+          - { label: Start, text: "Find word 1 at the right end of the verse." }
+          - { label: Count, text: "Count each word to the end, skipping the small mark. The last one is 10." }
+          - { label: Write, text: "49:10, word 10." }
+
+  - id: try
+    title: Count and point
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:49:4"
+        numbered: true
+        teach: |
+          This verse speaks of those who call the messenger from behind the private rooms, and says that most of them do not understand.
+      - type: choice
+        id: count
+        evidence: guided
+        prompt: "In verse 49:4, what is the reference of the last word?"
+        keep_order: true
+        options:
+          - { id: eight, text: "49:4, word 8", feedback: "There is one more word after that. Count to the far end." }
+          - { id: nine, text: "49:4, word 9", correct: true, feedback: "Yes. The verse has nine words." }
+          - { id: swap, text: "49:9, word 4", feedback: "That swaps the verse and the word: it points to verse 9." }
+        unsure: "Start at the right and count each word."
+        hint: "Check the order of the numbers as well as the count."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil counts the words of the opening line first, and then calls a word in verse 49:1 word 5. It is printed as word 1. What went wrong?"
+        options:
+          - { id: opening, text: "The opening line was counted in the verse.", correct: true, feedback: "Yes. It has four words, so every number was pushed on by four." }
+          - { id: left, text: "The count began from the left end of the line.", feedback: "The pupil began with the opening line, on the right. Look at which words were counted." }
+          - { id: marks, text: "A small stop mark was counted as a word.", feedback: "No stop mark comes before word 1 of the verse itself." }
+        unsure: "How many words come before the verse's own first word?"
+        hint: "Compare where the pupil started with where the verse's numbering starts."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:49:4"
+        numbered: true
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Your study partner will not see your screen, only their own copy. You mean the sixth word of verse 4 of this surah. What do you send?"
+        options:
+          - { id: full, text: "49:4, word 6, counted from the right", correct: true, feedback: "Yes. Surah, verse, word, and how you counted." }
+          - { id: nosurah, text: "Verse 4, word 6, the one you know", feedback: "Every surah here or elsewhere may have a verse 4. Name the surah." }
+          - { id: swapped, text: "49:6, word 4, counted from the right", feedback: "That points to verse 6, word 4." }
+        unsure: "Which message leaves nothing to guess?"
+        hint: "Read your message as someone who has only the message."
+        retry:
+          prompt: "Now you mean the second word of verse 10 of surah al-Hujurat. What do you send?"
+          options:
+            - { id: right, text: "49:10, word 2", correct: true, feedback: "Yes. Surah, verse, then word." }
+            - { id: flip, text: "49:2, word 10", feedback: "That is verse 2, word 10." }
+            - { id: bare, text: "Word 2 of verse 10", feedback: "The surah is missing." }
+
+recall:
+  - { id: qr-g08.u1.l3.r1, q: "What three numbers point to a word?", a: "The surah number, the verse number and the word number." }
+  - { id: qr-g08.u1.l3.r2, q: "What is not counted when you number the words of verse 49:1?", a: "The opening line in front of the verse, and the small stop marks." }
+
+paper:
+  title: Without a screen
+  text: |
+    With a printed copy of verse 49:10, write the numbers 1 to 10 lightly under the words from right to left. Cover them. Ask a partner to give a word number, point to the word, then uncover and check.

@@ -1,0 +1,235 @@
+id: qr-g09.u7
+number: 7
+slug: unit-7
+title: Grief, hope and recognition
+question: What do grief, hope and forgiveness sound like here?
+intro: |
+  In these verses the Prophet Yaqub grieves and hopes, the Prophet Yusuf makes himself known to his brothers, and he answers their admission of fault. Pickthall's English calls them Jacob and Joseph. You follow who speaks and what is said, and keep commentary apart from the verse.
+lessons: [qr-g09.u7.l25, qr-g09.u7.l26, qr-g09.u7.l27, qr-g09.u7.l28]
+likely_error: "Patience means not crying or asking for help."
+repair: "Verse 84 shows deep sorrow beside the patience of verse 83. If something is heavy for you: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another."
+summary_points:
+  - "At the second loss the father repeats \"comely patience\" and adds a hope that Allah will bring them all to him (12:83)."
+  - "He turns away grieving (12:84), shows his distress only to Allah and tells his sons not to despair (12:86-87)."
+  - "Yusuf asks what they did, then says who he is and speaks of Allah's favour (12:89-90)."
+  - "When they admit they were sinful, he tells them there is no blame on them that day and asks Allah to forgive them (12:91-92)."
+key_visual: qr-g09-u7-sorrow-and-hope
+handout:
+  title: A sorrow and hope map
+  task: |
+    Draw five boxes joined by arrows and label them 12:83, 12:84, 12:86, 12:87 and 12:92. In each, restate one point in a few words of your own. Mark sorrow with S and hope or mercy with H; a box may have both. Under the map, write one thing the verses do not say.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u7.inv
+  title: A sorrow and hope map
+  minutes: 30
+  brief: "Make a map of sorrow and hope with a verse number on every entry. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: sorrow
+      title: Sorrow and patience
+      minutes: 9
+      blocks:
+        - type: source
+          ref: "q:12:83-84"
+          teach: "The father speaks of comely patience and a hope, then grieves for Yusuf."
+        - type: teachback
+          id: first
+          prompt: "Draw two boxes. In each, write one point from these verses and its number. Mark it S for sorrow, H for hope, or both."
+          model: |
+            12:83: he speaks of comely patience and says it may be that Allah will bring them all to him (H). 12:84: he grieves for Yusuf and his eyes are whitened by the sorrow he holds in (S).
+          criteria:
+            - "Each box has a verse number."
+            - "It shows both patience and grief."
+            - "No feeling is added that the verses do not name."
+    - id: turn
+      title: Turning to Allah
+      minutes: 9
+      blocks:
+        - type: source
+          ref: "q:12:86-87"
+          teach: "He takes his distress to Allah, then sends his sons to find out and tells them not to despair."
+        - type: order
+          id: chain
+          evidence: guided
+          prompt: "Put these three in the order of the verses, then add them to your map."
+          items:
+            - { id: allah, text: "He shows his distress only to Allah." }
+            - { id: go, text: "He sends his sons to find out about Yusuf and his brother." }
+            - { id: hope, text: "He tells them not to despair of the Spirit of Allah." }
+          orders: [[allah, go, hope]]
+          why: "Verse 86 comes first, then verse 87 gives the errand before the words about despair."
+          hint: "Verse 86 comes before verse 87."
+    - id: finish
+      title: Add the ending
+      minutes: 12
+      blocks:
+        - type: source
+          ref: "q:12:90-92"
+          teach: "Yusuf says who he is, the brothers admit fault, and he answers."
+        - type: teachback
+          id: map
+          prompt: "Add two boxes for verses 90 and 92. Join all your boxes and write two sentences on how sorrow and hope or mercy sit together, then one thing your map leaves out."
+          model: |
+            12:90: Yusuf speaks of Allah's favour and of guarding against evil and enduring. 12:92: no blame this day, and a prayer for forgiveness. The sorrow of 12:84 and the hope of 12:87 stand before these. My map leaves out what each person thought.
+          criteria:
+            - "Every box has a verse number."
+            - "My own words are not put in quotation marks."
+            - "It names one thing left out."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate's map has a box reading \"12:84: patient, so no tears or sorrow\". What do you say?"
+          options:
+            - { id: fix, text: "Verse 84 shows deep sorrow, so the box should show it.", correct: true, feedback: "Yes. The verse names grief and sorrow." }
+            - { id: keep, text: "It is fine, since verse 83 speaks of patience, which leaves no room for tears.", feedback: "Patience in verse 83 does not remove the grief in verse 84." }
+            - { id: drop, text: "Remove the patience, since sorrow cancels it.", feedback: "The verses give both, and neither cancels the other." }
+          unsure: "Read what verse 84 says about his eyes."
+          hint: "Check the box against the verse whose number it gives."
+          retry:
+            prompt: "Another box reads \"12:92: he forgave them after they paid\". What do you say?"
+            options:
+              - { id: fix, text: "No payment is named; write his words about today and his prayer.", correct: true, feedback: "Yes. Keep to what verse 92 gives." }
+              - { id: keep, text: "Keep it, since they brought goods with them in verse 88 to pay for being forgiven.", feedback: "The goods were for buying food, not a price for forgiveness." }
+              - { id: drop, text: "Delete the box, since verse 92 has nothing on forgiveness.", feedback: "Verse 92 asks Allah to forgive them." }
+  product: "A map of at least five boxes, each with a verse number and marked for sorrow, hope or mercy."
+  self_check:
+    - "Every box has a verse number."
+    - "I showed sorrow as well as hope."
+    - "I kept my restatement apart from the verse."
+    - "I wrote one thing the map leaves out."
+  paper: "The whole project is on paper. If you have no screen, use the printed verses and draw the boxes and arrows by hand."
+checks:
+  a:
+    id: qr-g09.u7.ca
+    title: Check A
+    items:
+      - id: qr-g09.u7.ca.1
+        goal: qr-g09.u7.o25
+        kind: recall
+        rationale: "Recall of what verse 83 adds, lesson 25."
+        type: choice
+        prompt: "In verse 83, what does the father say may happen?"
+        options:
+          - { id: all, text: "Allah may bring them all to him.", correct: true, feedback: "Yes. It is a hope, stated as something that may be." }
+          - { id: ruler, text: "The ruler may send their brother home.", feedback: "The verse speaks of Allah bringing them, not of a ruler." }
+          - { id: forget, text: "He may soon be able to forget Yusuf.", feedback: "He does not speak of forgetting." }
+        unsure: "Think of the words after comely patience."
+        hint: "Recall what comes after the patience in verse 83."
+      - id: qr-g09.u7.ca.2
+        goal: qr-g09.u7.o26
+        kind: meaning
+        rationale: "Meaning of despair, lesson 26."
+        type: choice
+        prompt: "In verse 87 the father says not to despair of the Spirit of Allah. What does \"despair\" mean?"
+        options:
+          - { id: hope, text: "To give up hope.", correct: true, feedback: "Yes. He tells them to keep hope. This question is about the word, not a test of anyone's faith." }
+          - { id: cry, text: "To feel sad or to weep.", feedback: "Sorrow is not the same as giving up hope." }
+          - { id: search, text: "To go out looking for someone.", feedback: "He tells them to go and find out; that is not despair." }
+        unsure: "What would the opposite of hope be?"
+        hint: "Ask what he wants them to keep as they go."
+      - id: qr-g09.u7.ca.3
+        goal: qr-g09.u7.o27
+        kind: source
+        show: "q:12:90"
+        rationale: "Reading the reason given, lesson 27."
+        type: choice
+        prompt: "Read verse 90. What does it say about those who ward off evil and endure?"
+        options:
+          - { id: two, text: "Allah does not lose the wages of those who do good.", correct: true, feedback: "Yes. It keeps to the verse and leaves out the translator's bracketed words." }
+          - { id: wealth, text: "Allah gives each of them high office in the land.", feedback: "The verse does not speak of office or rulers." }
+          - { id: family, text: "Allah lets them have whatever they ask for at once.", feedback: "The verse promises no such thing." }
+        unsure: "Read what follows the word \"endureth\"."
+        hint: "Which words are in brackets, and which are not?"
+      - id: qr-g09.u7.ca.4
+        goal: qr-g09.u7.o28
+        kind: apply
+        rationale: "Restating without conditions, lesson 28."
+        type: choice
+        prompt: "A learner restates verse 92 as: \"Since you have apologised, you are forgiven.\" What is the problem?"
+        options:
+          - { id: change, text: "It adds a reason and turns a prayer into a settled fact.", correct: true, feedback: "Yes. The verse asks Allah to forgive them and gives no such reason." }
+          - { id: short, text: "It is too short to count as a restatement, since a restatement must be as long as the verse.", feedback: "A short restatement can be careful. The words are what matter." }
+          - { id: none, text: "Nothing, because it has the same meaning as the verse.", feedback: "Compare it with the words \"May Allah forgive you\"." }
+        unsure: "Which words in the learner's sentence are not in the verse?"
+        hint: "Look for added words like \"since\"."
+      - id: qr-g09.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in an invented story."
+        type: choice
+        prompt: "In an invented story, Noor keeps hoping her lost kite will be found, and cries about it. A friend says she cannot be patient if she cries. Using verses 83 and 84, what is a fair reply?"
+        options:
+          - { id: both, text: "Those verses put patience and grief in the same person.", correct: true, feedback: "Yes. So showing sorrow does not by itself show a lack of patience." }
+          - { id: no, text: "Those verses say that a patient person must not cry.", feedback: "Verse 84 shows the father's grief." }
+          - { id: sure, text: "Those verses promise that her kite will be found.", feedback: "They speak of his family, and promise nothing about a kite." }
+        unsure: "What two things do verses 83 and 84 show?"
+        hint: "Ask what the father says and what happens to him next."
+  b:
+    id: qr-g09.u7.cb
+    title: Check B
+    items:
+      - id: qr-g09.u7.cb.1
+        goal: qr-g09.u7.o26
+        kind: recall
+        rationale: "Recall of the errand in verse 87, lesson 26."
+        type: choice
+        prompt: "What does the father tell his sons to do in verse 87?"
+        options:
+          - { id: find, text: "Go and find out about Yusuf and his brother.", correct: true, feedback: "Yes. It is an errand joined to a word of hope." }
+          - { id: stay, text: "Wait at home and hope for news of them.", feedback: "He sends them out." }
+          - { id: ruler, text: "Go back and ask only for more food.", feedback: "Verse 87 does not say that." }
+        unsure: "Recall the first word of the errand."
+        hint: "Think of the action he asks for before he speaks of hope."
+      - id: qr-g09.u7.cb.2
+        goal: qr-g09.u7.o28
+        kind: meaning
+        rationale: "Meaning of the prayer in verse 92, lesson 28."
+        type: choice
+        prompt: "\"May Allah forgive you\" in verse 92 is best described as what?"
+        options:
+          - { id: prayer, text: "A prayer asking Allah to forgive them.", correct: true, feedback: "Yes. The word \"May\" asks for it." }
+          - { id: order, text: "An order telling them to forgive him.", feedback: "He is not asking them to forgive him here." }
+          - { id: price, text: "A demand that they make up for the wrong.", feedback: "No demand is stated." }
+        unsure: "To whom does the word \"forgive\" point?"
+        hint: "Ask who is being asked to act."
+      - id: qr-g09.u7.cb.3
+        goal: qr-g09.u7.o25
+        kind: source
+        show: "q:12:84"
+        rationale: "Reading what the verse shows about sorrow, lesson 25."
+        type: choice
+        prompt: "Read verse 84. What does it say about the father's sorrow?"
+        options:
+          - { id: held, text: "He was holding it in, and it whitened his eyes.", correct: true, feedback: "Yes. The verse speaks of sorrow he was suppressing." }
+          - { id: gone, text: "It left him as soon as he turned away.", feedback: "The verse shows the sorrow still with him." }
+          - { id: shout, text: "He shouted it angrily at all of his sons.", feedback: "The verse says he turned away and said \"Alas\"." }
+        unsure: "Find the word suppressing and read around it."
+        hint: "Look at the last part of the verse."
+      - id: qr-g09.u7.cb.4
+        goal: qr-g09.u7.o27
+        kind: apply
+        rationale: "Order of the recognition, lesson 27."
+        type: order
+        prompt: "An invented text-only storyboard, with no drawn people, has written captions for verses 88 to 90. Put the captions in order."
+        items:
+          - { id: ask, text: "The brothers speak of hardship and ask for food." }
+          - { id: did, text: "The ruler asks what they did to Yusuf and his brother." }
+          - { id: you, text: "The brothers ask if he is Yusuf." }
+          - { id: am, text: "He says he is Yusuf." }
+        orders: [[ask, did, you, am]]
+        why: "Verse 88 is the request, verse 89 his question, and verse 90 their question and his answer."
+        hint: "A question about him comes after his question to them."
+      - id: qr-g09.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: asking for help."
+        type: choice
+        prompt: "In an invented story, Adam is very worried but says: \"Patient people never tell anyone.\" Which reply is safest and fair to the lessons?"
+        options:
+          - { id: tell, text: "Tell a trusted adult; a heavy worry need not be carried alone.", correct: true, feedback: "Yes. If that adult cannot help or does not take it seriously, tell another." }
+          - { id: hide, text: "He is right, so he should hide the worry from everyone.", feedback: "A verse about one prophet's words is not a rule to hide harm or worry." }
+          - { id: wait, text: "He should be patient and wait a long time on his own before he asks anyone for any help.", feedback: "Nothing shown says to wait before getting help." }
+        unsure: "What did the lessons say to do when something is heavy?"
+        hint: "Recall the safety notes."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }

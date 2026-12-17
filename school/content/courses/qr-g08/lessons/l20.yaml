@@ -1,0 +1,153 @@
+id: qr-g08.u5.l20
+unit: qr-g08.u5
+number: 20
+slug: pauses-in-verses-9-and-10
+title: Four small marks
+question: Where can you pause in verses 9 and 10?
+outcome:
+  id: qr-g08.u5.o4
+  can: find the four stop marks in verses 9 and 10 and say what each one allows
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g08/review-log.json" }
+terms:
+  - { id: sili, term: sili mark, plain: "a small sign: you may stop, but continuing is preferred" }
+  - { id: jim, term: jim mark, plain: "a small sign: stopping and continuing are both allowed" }
+sources: ["q:49:9", "q:49:10", "q:49:5", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: A long verse
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Verse 9 has 30 words. A pupil looking at it says, "I can see small signs above the line. Do I have to stop at every one of them?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the marks to tell her?
+        options:
+          - { id: may, text: "What a reader may do at that place.", correct: true, feedback: "That is the idea to test. The two marks here do not say the same thing." }
+          - { id: must, text: "That a reader has to stop at each of them.", feedback: "That is a common belief. Read what each mark says before deciding." }
+          - { id: deco, text: "Nothing, since they are only decoration.", feedback: "The text's publisher explains what they mean." }
+        unsure: "Think about signs that give a choice and signs that give an order."
+        hint: "Ask whether every sign has to be an order."
+
+  - id: read
+    title: The marks in the two verses
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Verses 9 and 10 go together. Verse 9 asks for peace between believers who fight, and for fairness. Verse 10 calls the believers brothers, asks for peace again, and asks them to be mindful of God, that they may receive mercy.
+
+          Before reading a long verse aloud, a reader can look for places marked for a pause.
+
+          The school's text is from Tanzil, and Tanzil explains its pause marks. Only two kinds occur in verses 1 to 13. At the mark it calls **sili**, you may stop, but continuing is preferred. At the mark **jim**, stopping and continuing are both allowed. Words are counted from 1, and a mark is not counted as a word. A verse's end is shown by its number.
+      - type: gloss
+        term: sili
+      - type: gloss
+        term: jim
+      - type: verse
+        ref: "q:49:9"
+        numbered: true
+        marks:
+          - { words: [7], label: "After this word, sili: continuing is preferred." }
+          - { words: [20], label: "After this word, jim: stop or continue." }
+          - { words: [26], label: "After this word, sili: continuing is preferred." }
+      - type: verse
+        ref: "q:49:10"
+        numbered: true
+        marks:
+          - { words: [6], label: "After this word, jim: stop or continue." }
+      - type: text
+        text: |
+          Notice the difference between the two. Sili leans toward going on. Jim leans neither way. In both cases a stop is allowed, so the mark alone does not show that a reader who stops, or one who goes on, has made a mistake.
+
+          These marks come from the school's Tanzil text, not from the poem. Ibn al-Jazari's poem says that no stop in the Qur'an is obligatory or forbidden except for a reason; that line does not list the reasons, and a teacher can explain. So do not treat every mark as an order.
+
+          There is no recording with this course, and it cannot check your recitation. A qualified teacher can judge your reading; arrange this with a parent or trusted adult, never by private contact with strangers. A recording can show how the verses sound, but it cannot check yours.
+      - type: more
+        title: Where the marks are explained
+        text: "The meanings of the two marks restate the Tanzil Project's page on pause marks. An AI read that page."
+        source: "w:tanzil-pause-marks"
+      - type: more
+        title: The poem
+        text: "The poem is by Ibn al-Jazari. An AI read its Arabic text; no reciter or teacher has checked how the school restates it."
+        source: "w:muqaddima-jazariyya"
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to describe the mark after word 20 of verse 9."
+        moves:
+          - { label: Find, text: "Count from the start of the verse to word 20. The mark follows it." }
+          - { label: Name, text: "It is jim." }
+          - { label: Say, text: "She may stop there or continue." }
+
+  - id: try
+    title: Which mark, which choice?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: marks
+        evidence: guided
+        prompt: "Sort these places by what the mark says."
+        categories:
+          - { id: pref, label: "May stop; continuing preferred" }
+          - { id: either, label: "Stop or continue" }
+        items:
+          - { id: a, text: "Verse 9, after word 7", category: pref, feedback: "The mark here is sili." }
+          - { id: b, text: "Verse 9, after word 20", category: either, feedback: "The mark here is jim." }
+          - { id: c, text: "Verse 9, after word 26", category: pref, feedback: "The mark here is sili." }
+          - { id: d, text: "Verse 10, after word 6", category: either, feedback: "The mark here is jim." }
+        hint: "Look back at the label given for each place."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"There is a mark after word 7 of verse 9, so I must stop there.\" What is a good reply?"
+        options:
+          - { id: may, text: "It is sili: you may stop, but going on is preferred.", correct: true, feedback: "Yes. A mark can allow a stop without ordering it." }
+          - { id: must, text: "Yes, every mark in this verse is an order to stop.", feedback: "Neither of the two marks here orders a stop." }
+          - { id: never, text: "No, you are never allowed to make a stop at that word.", feedback: "Sili allows a stop. It prefers that you continue." }
+        unsure: "Look at what sili means."
+        hint: "Ask what this particular mark permits."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:49:5"
+        numbered: true
+        marks:
+          - { words: [9], label: "After this word, the mark jim." }
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "This is another verse of the surah. A reader reaches the mark after word 9. What does the mark allow?"
+        options:
+          - { id: either, text: "To stop there or to continue.", correct: true, feedback: "Yes. Jim means the same here as in verses 9 and 10." }
+          - { id: stop, text: "Only to stop before going on.", feedback: "Jim leaves the choice open." }
+          - { id: pref, text: "To stop, though going on is better.", feedback: "That describes sili. This mark is jim." }
+        unsure: "Recall what jim says."
+        hint: "Ask which of the two marks this is."
+        retry:
+          prompt: "A friend says that the jim mark after word 13 of verse 49:3 means she is not allowed to stop. What is right?"
+          options:
+            - { id: ok, text: "She may stop there or continue.", correct: true, feedback: "Yes. Jim allows both." }
+            - { id: no, text: "She is right: she has to continue.", feedback: "Jim does not forbid a stop." }
+            - { id: only, text: "She has to stop there every time.", feedback: "Jim does not order a stop either." }
+
+recall:
+  - { id: qr-g08.u5.l20.r1, q: "What do the sili and jim marks say?", a: "Sili: you may stop, but continuing is preferred. Jim: stopping and continuing are both allowed." }
+  - { id: qr-g08.u5.l20.r2, q: "Where are the marks in verses 9 and 10?", a: "In verse 9 after words 7 (sili), 20 (jim) and 26 (sili). In verse 10 after word 6 (jim)." }
+
+paper:
+  title: Without a screen
+  text: |
+    With a printed copy of verses 49:9 and 49:10, count the words and put a pencil dot after each word that has a small mark. Beside each dot write "continue preferred" or "either". If you want your reading checked, ask a parent or trusted adult to arrange a qualified teacher.

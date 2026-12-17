@@ -1,0 +1,123 @@
+id: qr-g09.u7.l27
+unit: qr-g09.u7
+number: 27
+slug: do-you-know
+title: Who is this ruler?
+question: How do the brothers come to know who he is?
+outcome:
+  id: qr-g09.u7.o27
+  can: "follow the question, the answer and the reason given in verses 88 to 90"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g09/review-log.json" }
+terms:
+  - { id: charitable, term: charitable, plain: "giving to people out of kindness" }
+  - { id: requite, term: requite, plain: "to give back or reward" }
+sources: ["q:12:88-90", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before the ruler
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf tells of the Prophet Yusuf and his father, the Prophet Yaqub. Pickthall's English calls them Joseph and Jacob. Years ago the brothers put Yusuf in a pit. Now they stand before a ruler in Egypt and ask for food. They do not know that he is their brother.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Make a first guess, to check against the verses: how will they find out who he is?"
+        options:
+          - { id: question, text: "He asks them about what they did to Yusuf.", correct: true, feedback: "A fair first guess. Check it against verses 88 to 90." }
+          - { id: stranger, text: "A stranger in the market tells them his name.", feedback: "Read on. The verses show the two sides speaking to each other." }
+          - { id: dream, text: "They learn it from a dream on the way home.", feedback: "Read on. It happens while they are with him." }
+        unsure: "Who knows the secret at this moment, and who does not?"
+        hint: "The one who knows the secret can choose how to open it."
+
+  - id: read
+    title: A question, then an answer
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:88-90"
+        teach: |
+          The brothers say that hardship has touched them and their people. Their goods are poor, yet they ask for full measure and for charity. He asks if they know what they did to Yusuf and his brother in their ignorance. They ask: are you Yusuf? He says yes, and this is my brother; Allah has shown us favour. Then he says that whoever guards against evil and endures: Allah does not let the reward of those who do good be lost.
+      - type: text
+        text: "Pickthall adds \"findeth favour\" in brackets. They are the translator's words, so this restatement leaves them out."
+      - type: gloss
+        term: charitable
+      - type: gloss
+        term: requite
+      - type: text
+        text: |
+          The abridged English Ibn Kathir explains "ignorance" here: what drove them was not knowing how serious the wrong was that they were about to do. It reads the favour as Allah bringing them together after a long parting.
+      - type: more
+        title: When he told them
+        text: "Ibn Kathir says it appears, and Allah knows best, that Yusuf told them who he was only then, by Allah's command. The verses do not state this."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          Watch the order of the talk. First the brothers ask for help with food. Then the ruler asks what they did to Yusuf and his brother. Only after that do they ask who he is. His name is given in answer to their question, and the reason follows it. Keep that order when you retell it.
+      - type: example
+        title: A worked example
+        setup: "A learner writes: \"Yusuf said he was favoured because he was clever.\""
+        moves:
+          - { label: His words, text: "Allah has shown us favour." }
+          - { label: His reason, text: "Whoever guards against evil and endures; Allah does not lose the reward of the kindly." }
+          - { label: Better sentence, text: "\"In verse 90 Yusuf names Allah as the giver, and speaks of guarding against evil and enduring.\"" }
+
+  - id: try
+    title: Follow the talk
+    minutes: 4
+    blocks:
+      - type: sort
+        id: speakers
+        evidence: guided
+        prompt: Who says each thing in verses 88 to 90?
+        categories:
+          - { id: brothers, label: The brothers }
+          - { id: yusuf, label: Yusuf }
+        items:
+          - { id: i1, text: "Hardship has touched us and our people.", category: brothers, feedback: "They say this in verse 88." }
+          - { id: i2, text: "Do you know what you did to Yusuf?", category: yusuf, feedback: "He asks this in verse 89." }
+          - { id: i3, text: "Are you really Yusuf?", category: brothers, feedback: "They ask at the start of verse 90." }
+          - { id: i4, text: "Allah has shown us favour.", category: yusuf, feedback: "He says this in verse 90, after giving his name." }
+        hint: "A new \"said\" in the English marks a change of speaker."
+
+  - id: repair
+    title: What is not said
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to add what someone felt at this moment. Verse 90 gives their question and his answer. It does not tell us the brothers' thoughts, so write "the verses do not say" and do not fill the gap.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented study card says: \"Verse 89: Yusuf first tells them his name, then asks what they did.\" Which correction is right?"
+        options:
+          - { id: order, text: "He asks about what they did first; he gives his name in verse 90.", correct: true, feedback: "Yes. The question comes first, and the name follows their question." }
+          - { id: never, text: "He never gives them his name himself; the brothers only guess who he is from his question.", feedback: "In verse 90 he says that he is Yusuf." }
+          - { id: father, text: "Their father tells them his name before they arrive.", feedback: "Nothing in these verses says that." }
+        unsure: "Read verses 89 and 90 again and number each speaking turn."
+        hint: "Check which verse holds the words \"I am Joseph\"."
+        retry:
+          prompt: "Another card says: \"In verse 90, Yusuf says that anyone who waits long enough is rewarded.\" What is the best correction?"
+          options:
+            - { id: two, text: "He speaks of guarding against evil and also enduring.", correct: true, feedback: "Yes. The card dropped the guarding against evil." }
+            - { id: waits, text: "He speaks only of enduring for a long time, so the card is right as it is.", feedback: "The verse names two things, not only one." }
+            - { id: rich, text: "He says that the reward is food and money for all.", feedback: "The verse does not name food or money as the reward." }
+
+recall:
+  - { id: qr-g09.u7.l27.r1, q: "What does Yusuf ask his brothers in verse 89?", a: "Whether they know what they did to Yusuf and his brother in their ignorance." }
+  - { id: qr-g09.u7.l27.r2, q: "What two things does verse 90 name before speaking of reward?", a: "Guarding against evil and enduring." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a three-row table: 88, 89, 90. In each row write who speaks and what is asked or answered, in your own words. Mark any thought or feeling you added, and cross it out.
