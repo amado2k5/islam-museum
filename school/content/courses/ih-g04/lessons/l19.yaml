@@ -30,7 +30,9 @@ steps:
   title: Open the case
   minutes: 2
   blocks:
-  - { type: figure, asset: is-g04-pic-reed-pen, caption: "A picture to look at." }
+  - type: figure
+    asset: is-g04-pic-reed-pen
+    caption: A picture to look at.
   - type: story
     text: Two pretend schools sing the same song. Each learned it by ear, and some words sound different. A teacher has one written page. The teacher wants both schools to sing together next month.
   - type: choice
@@ -54,11 +56,13 @@ steps:
   title: Read and look
   minutes: 4
   blocks:
-  - { type: figure, asset: ih-g04-pic-matching-books, caption: "A pretend picture. Covers that match cannot show that the words inside match." }
+  - type: figure
+    asset: ih-g04-pic-matching-books
+    caption: A pretend picture. Covers that match cannot show that the words inside match.
   - type: source
     ref: h:bukhari-4987-g04
     teach_heading: What the report says
-    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, says that a Companion named Hudhayfah was worried by disagreements over how the Qur'an was recited. He asked Uthman to act. Uthman borrowed Hafsah's pages. A team including Zayd wrote copies. Uthman returned the pages and sent a copy to each province.
+    teach: A report in Sahih al-Bukhari (number 4987), narrated by Anas ibn Malik, tells this. A Companion named Hudhayfah was worried. People recited the Qur'an in differing ways. He asked Uthman to act. Uthman borrowed Hafsah's pages. A team including Zayd wrote copies. Uthman returned the pages and sent a copy to each province.
     applies: 'The reason is in the worry: disagreements. Muslims have recognised ways of reciting the Qur''an. The copies did not mean every sound had to be the same.'
   - type: gloss
     term: copy

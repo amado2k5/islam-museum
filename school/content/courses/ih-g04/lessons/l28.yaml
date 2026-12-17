@@ -45,14 +45,16 @@ steps:
       text: Choose where the biggest house will go
       feedback: First ask what all the families need.
     unsure: What would the families miss on the first day?
-    hint: "Ask: what would a family do there each day?"
+    hint: 'Ask: what would a family do there each day?'
 - id: read
   title: Read and look
   minutes: 3
   blocks:
-  - { type: figure, asset: ih-g04-pic-market-stalls, caption: "A market is a place to buy and sell." }
+  - type: figure
+    asset: ih-g04-pic-market-stalls
+    caption: A market is a place to buy and sell.
   - type: text
-    text: Some new towns start with a plan. Others grow little by little. People need water, shelter and food. Basra, Kufa and Fustat could get river water.
+    text: Some new towns start with a plan. Others grow little by little. People need water, shelter and food. Basra, Kufa and Fustat could get river water. A new town needs planning. People think about water first. They also think about roads and homes.
   - type: text
     text: Madinah has the mosque of Prophet Muhammad. A mosque is a place to pray and meet. The record about Basra says people traded there. For our pretend Muslim town, we plan a mosque, water, homes and a market.
   - type: more
@@ -139,7 +141,7 @@ steps:
       text: A wider road
       feedback: A road helps, but it does not bring water.
     unsure: Check the four needs one by one.
-    hint: "Ask: which of our four needs has no mark yet?"
+    hint: 'Ask: which of our four needs has no mark yet?'
     reason:
       prompt: Why is that needed?
       options:
