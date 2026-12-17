@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: حصار أولتشين سنة 1718م بين قوات أحمد الثالث وحامية أولتشين; حصار سبتة سنة 1721م بين قوات أحمد الثالث وحامية سبتة; معركة بالخيد سنة 1728م بين آصف جاه قمر الدين وباجي راو الأول; أخذ سمرقند سنة 1740م بين جيش نادر شاه وإمارة بخارى. Record regions for geographic spread: anatolia-balkans, maghreb, south-asia, persia-central-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
