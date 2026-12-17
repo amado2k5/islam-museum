@@ -1,0 +1,232 @@
+id: hd-g12.u5
+number: 5
+slug: unit-5
+title: Reporting a disagreement
+question: How do you report a disagreement fairly?
+intro: |
+  Scholars sometimes give one report different labels. In this unit you set those labels side by side with their names, see what a chain can raise without filling in anyone's reasons, keep meaning, chain and source apart, and write a sentence that carries a dispute. You never grade a report yourself.
+lessons: [hd-g12.u5.l17, hd-g12.u5.l18, hd-g12.u5.l19, hd-g12.u5.l20]
+likely_error: "Thinking that a disagreement means nobody knows anything, so nothing can be said."
+repair: "A disagreement can be reported exactly: who gave which label, what the collector remarked and where you read it. Say what is known and what is not, and choose no side."
+summary_points:
+  - "A grading belongs to a named person. Give the name, the label and where you read it."
+  - "A chain can raise points such as one known route or no Companion named. Do not invent a scholar's reasons."
+  - "Keep meaning, chain and source apart. A wise meaning does not settle a chain."
+  - "A sentence that carries a dispute gives the content, reference, collector's remark, named gradings and place read."
+key_visual: hd-g12-u5-two-labels
+handout:
+  title: A dispute card
+  task: |
+    Fold a card in two. On the left, write Tirmidhi 2317, its narrator and al-Tirmidhi's remark. On the right, write each recorded grading with its name. At the bottom, write one sentence that carries the dispute and one line saying what you have not checked. Give no label of your own.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u5.inv
+  title: Two reports, two dispute cards
+  minutes: 30
+  brief: "Build a card for each of two reports, 2317 and 2007 in Jami al-Tirmidhi. Put the recorded gradings beside their names, note what you do not know, and write a sentence that carries the dispute. You do not judge either report."
+  steps:
+    - id: first
+      title: The first card
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "h:tirmidhi-2317"
+          teach: |
+            Narrated by Abu Hurayrah: part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual. In the open dataset Ahmad Shakir and al-Albani call it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak.
+        - type: sort
+          id: first-card
+          evidence: guided
+          prompt: Where does each line go on the card?
+          categories:
+            - { id: ref, label: Reference }
+            - { id: coll, label: Collector's remark }
+            - { id: grade, label: Gradings }
+          items:
+            - { id: r1, text: "Jami al-Tirmidhi 2317, Abu Hurayrah", category: ref, feedback: "This lets a reader find it." }
+            - { id: c1, text: "Unusual: known to him from Abu Salamah only by this route", category: coll, feedback: "This is al-Tirmidhi's remark." }
+            - { id: g1, text: "Al-Albani: sound", category: grade, feedback: "A named label." }
+            - { id: g2, text: "Zubayr Ali Zai: weak", category: grade, feedback: "A named label." }
+          after: "Now copy the card onto paper, with all four gradings."
+          hint: "Ask who is speaking in each line."
+    - id: second
+      title: The second card
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "h:tirmidhi-2007"
+          teach: |
+            Narrated by Hudhayfah: do not be people with no mind of their own, who follow others in good or wrong. Al-Tirmidhi calls it fair and unusual. In the open dataset Ahmad Shakir and al-Albani call it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
+        - type: choice
+          id: chain-word
+          evidence: guided
+          prompt: "Which line records Zubayr Ali Zai's label correctly on the second card?"
+          options:
+            - { id: chain, text: "Zubayr Ali Zai: chain fair", correct: true, feedback: "Yes. His label is about the chain, and the word stays." }
+            - { id: whole, text: "Zubayr Ali Zai: report sound", feedback: "That changes both what he labelled and the label." }
+            - { id: weak, text: "Zubayr Ali Zai: report weak", feedback: "That is the label recorded for two other names, not for him." }
+          unsure: "Read the last part of the teaching again."
+          hint: "Notice what exactly he labelled."
+    - id: write
+      title: Carry the dispute
+      minutes: 10
+      blocks:
+        - type: example
+          title: A sample sentence
+          setup: "About the first card."
+          moves:
+            - { label: Content, text: "A report urges leaving what does not concern one." }
+            - { label: Reference, text: "Jami al-Tirmidhi 2317, Abu Hurayrah; the collector calls it unusual." }
+            - { label: Gradings, text: "In the open dataset al-Albani calls it sound and Zubayr Ali Zai weak." }
+        - type: teachback
+          id: own-sentence
+          prompt: "Write one sentence or two for the second card, then one line saying what you have not checked."
+          model: |
+            A report urges doing good and avoiding wrong whatever others do (Jami al-Tirmidhi 2007, Hudhayfah; al-Tirmidhi calls it fair and unusual). In the open dataset al-Albani calls it weak and Bashar Awwad Maruf fair. I have not checked a printed edition or read their reasons.
+          criteria:
+            - "It gives collection, number and narrator."
+            - "It names at least two gradings with their owners."
+            - "It says what was not checked and gives no label of my own."
+  product: "Two dispute cards and a sentence for the second report that carries the dispute."
+  self_check:
+    - "Every grading on my cards has a name."
+    - "I kept the collector's remark apart from the gradings."
+    - "I chose no side and added no reason of my own."
+    - "I said where I read it and what I did not check."
+  paper: "Do it on two slips of paper. Write the facts from the teaching onto each, then add your sentence to the back of the second."
+checks:
+  a:
+    id: hd-g12.u5.ca
+    title: Check A
+    items:
+      - id: hd-g12.u5.ca.1
+        goal: hd-g12.u5.o17
+        kind: recall
+        rationale: "Recall of what goes with a grading, from lesson 17."
+        type: choice
+        prompt: "You write down a grading. What should go with the label?"
+        options:
+          - { id: who, text: "Who gave it and where you read it.", correct: true, feedback: "Yes. A reader can then check it." }
+          - { id: many, text: "How many people agree with it.", feedback: "A count does not say whose judgement it is, and a short list is not everyone." }
+          - { id: mine, text: "Whether you yourself find it convincing.", feedback: "Your task is to report the label, not to add your own judgement." }
+        unsure: "Think of what a reader needs in order to check."
+        hint: "Ask who a label belongs to."
+      - id: hd-g12.u5.ca.2
+        goal: hd-g12.u5.o18
+        kind: meaning
+        rationale: "Meaning of a point a chain can raise, from lesson 18."
+        type: choice
+        prompt: "A chain reaches a man of a later generation who names no Companion. What does this tell you?"
+        options:
+          - { id: point, text: "A step is not named, which scholars may weigh.", correct: true, feedback: "Yes. It is something seen, and the weighing belongs to scholars." }
+          - { id: proved, text: "The report has certainly been made up by someone.", feedback: "A missing name does not show that anyone invented anything." }
+          - { id: fine, text: "The report is just as sound as any with the name.", feedback: "That is a grading, and seeing the chain does not give you one." }
+        unsure: "Separate what is missing from what follows from it."
+        hint: "Ask which answer stops at what can be seen."
+      - id: hd-g12.u5.ca.3
+        goal: hd-g12.u5.o19
+        kind: source
+        show: "h:tirmidhi-2318"
+        rationale: "Keeping meaning, chain and source apart, from lesson 19."
+        type: sort
+        prompt: "Read the report shown. Sort each statement by what it is about."
+        categories:
+          - { id: mean, label: Meaning }
+          - { id: chain, label: Chain }
+        items:
+          - { id: m1, text: "Leave alone what does not concern you.", category: mean, feedback: "This is what the report teaches." }
+          - { id: c1, text: "Ali ibn al-Husayn names no Companion.", category: chain, feedback: "This is about who passed it on." }
+          - { id: c2, text: "Al-Tirmidhi says this is more correct than the other chain.", category: chain, feedback: "His remark compares two chains." }
+          - { id: m2, text: "Minding your own matters is part of good Islam.", category: mean, feedback: "This restates what the report says." }
+        hint: "Ask whether the line says what is taught or who passed it on."
+      - id: hd-g12.u5.ca.4
+        goal: hd-g12.u5.o20
+        kind: apply
+        rationale: "Writing a citation that carries a dispute, from lesson 20."
+        type: choice
+        prompt: "Samir writes: \"Tirmidhi 2007 (Hudhayfah) is weak.\" What does he need to add?"
+        options:
+          - { id: names, text: "Who calls it weak, who does not, and where he read it.", correct: true, feedback: "Yes. The label gets owners and the other views appear." }
+          - { id: strong, text: "A stronger word, so that every reader sees he is quite sure.", feedback: "He should not be the judge of its strength at all." }
+          - { id: length, text: "A longer retelling of the report itself.", feedback: "More retelling does not show whose judgement this is." }
+        unsure: "Whose sentence is \"is weak\" as written?"
+        hint: "Ask whose judgement the sentence states."
+      - id: hd-g12.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a disagreement means nobody knows."
+        type: choice
+        prompt: "In a discussion about a report with mixed gradings, Lina says, \"So nobody knows anything about it.\" What is a fair reply?"
+        options:
+          - { id: exact, text: "We know the gradings and who gave them; they differ.", correct: true, feedback: "Yes. A disagreement can be stated with precision." }
+          - { id: yes, text: "Right, so any view about it is as good as any other.", feedback: "Differing trained judgements do not make every view equal." }
+          - { id: solve, text: "Not so: take the label that the larger number gave.", feedback: "Counting is not the learner's way to decide, and it hides named views." }
+        unsure: "What can you still state exactly when people disagree?"
+        hint: "Separate what is unsettled from what is on record."
+  b:
+    id: hd-g12.u5.cb
+    title: Check B
+    items:
+      - id: hd-g12.u5.cb.1
+        goal: hd-g12.u5.o19
+        kind: recall
+        rationale: "Recall of the three things kept apart, from lesson 19."
+        type: choice
+        prompt: "Which three things does a careful note keep apart?"
+        options:
+          - { id: mcs, text: "Meaning, chain and source.", correct: true, feedback: "Yes. What it says, who passed it on and where you read it." }
+          - { id: aaa, text: "Collection, number and narrator.", feedback: "These are the parts of a reference, which locate the source only." }
+          - { id: ooo, text: "Opinion, ruling and advice to the reader.", feedback: "A note on a report does not give a ruling." }
+        unsure: "Think of the three questions: what, who, where."
+        hint: "Ask which set covers what is said and how you found it."
+      - id: hd-g12.u5.cb.2
+        goal: hd-g12.u5.o20
+        kind: meaning
+        rationale: "Meaning of disputed, from lesson 20."
+        type: choice
+        prompt: "In this course, what does it mean to call a report disputed?"
+        options:
+          - { id: diff, text: "Named people have judged it differently.", correct: true, feedback: "Yes. The names and labels are part of the report's account." }
+          - { id: false, text: "Its chain has a name missing from it.", feedback: "A missing name is a fact about a chain. Disputed speaks of differing judgements." }
+          - { id: none, text: "Its collector calls it unusual.", feedback: "Unusual is one collector's remark about routes, not a disagreement." }
+        unsure: "Think about what has to exist for people to differ."
+        hint: "Ask whether it speaks of difference or of a verdict."
+      - id: hd-g12.u5.cb.3
+        goal: hd-g12.u5.o17
+        kind: source
+        show: "h:tirmidhi-2007"
+        rationale: "Setting named labels side by side, from lesson 17."
+        type: choice
+        prompt: "The record for this report gives weak from Ahmad Shakir and fair from Bashar Awwad Maruf. Which line reports both fairly?"
+        options:
+          - { id: pair, text: "Shakir calls it weak; Maruf calls it fair.", correct: true, feedback: "Yes. Each label stays with its owner in the same kind of sentence." }
+          - { id: blend, text: "Shakir and Maruf both find it somewhat doubtful.", feedback: "This blends two different labels into a new one neither gave." }
+          - { id: tilt, text: "Though Maruf says fair, Shakir rightly says weak.", feedback: "The word rightly makes the writer the judge." }
+          - { id: flip, text: "Shakir calls it fair; Maruf calls it weak.", feedback: "The two labels have been swapped." }
+        unsure: "Match each name to its own label."
+        hint: "Check each name, and check for words that lean one way."
+      - id: hd-g12.u5.cb.4
+        goal: hd-g12.u5.o18
+        kind: apply
+        rationale: "Keeping unstated reasons out, from lesson 18."
+        type: choice
+        prompt: "Tariq writes: \"Al-Albani called it sound because he trusted every narrator.\" The record gives only his label. What should Tariq do?"
+        options:
+          - { id: cut, text: "Keep the label and remove the reason.", correct: true, feedback: "Yes. The reason was not given in what he read." }
+          - { id: keep, text: "Keep it all, since a sound label implies it.", feedback: "Guessing what lies behind a label puts words in his mouth." }
+          - { id: drop, text: "Remove al-Albani's name and the label.", feedback: "The label is recorded and can stay with its owner." }
+        unsure: "Which part of the sentence did the record give?"
+        hint: "Split the sentence at the word because."
+      - id: hd-g12.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a new report setting."
+        type: choice
+        prompt: "Farah finds two labels for a report and wants to leave the report out of her notes, \"since it is a muddle\". What is better?"
+        options:
+          - { id: note, text: "Note it, with each label and name, and mark it disputed.", correct: true, feedback: "Yes. The muddle becomes an exact record." }
+          - { id: pick, text: "Keep it under whichever single label sounds the most careful.", feedback: "That hides the other view and makes her the chooser." }
+          - { id: hide, text: "Note it without labels, so that nothing looks unsure.", feedback: "Removing the labels hides what a reader needs to know." }
+        unsure: "Could a clear list of names and labels help a reader?"
+        hint: "Ask what a later reader of the notes would miss."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }

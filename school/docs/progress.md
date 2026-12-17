@@ -163,3 +163,7 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - 16 Dec, two-digit grades: nothing more is needed for `g10`, `g11` or `g12` than amado2k5/islam-museum#11670 (decision
   D29 gives the band; routes, checker and fixtures already take any grade number). The Grade 11 and 12 sessions can
   write with `main` as it is.
+
+- `hd-g12` **released in the repository** on its AI review; `reviews/hd-g12/`, `docs/evidence/2026-12-16/checks-hd-g12.md`.
+
+- `ih-g12` **released in the repository** on its AI review; `reviews/ih-g12/`, `docs/evidence/2026-12-16/checks-ih-g12.md`.
