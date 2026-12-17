@@ -1,0 +1,23 @@
+# Arabic 6, unit 4 picture. Same fields as assets/register.yaml.
+assets:
+  - id: ar-u4-root-family
+    kind: diagram
+    file: ar-u4-root-family.svg
+    status: original
+    title: One root, a family
+    concept: "Several words share the three root letters k-t-b."
+    alt_before: "A diagram headed: One root, a family. A circle in the middle says k-t-b. Lines join it to four boxes: kataba, he wrote; kitāb, a book; kātib, a writer; maktaba, a library."
+    text_equivalent:
+      - "The circle in the middle holds the root letters k-t-b."
+      - "One box says: kataba, he wrote."
+      - "One box says: kitāb, a book."
+      - "One box says: kātib, a writer."
+      - "One box says: maktaba, a library."
+      - "A note says: Some words of the family, not all."
+    caption: "Some words of the family k-t-b, not all of them."
+    misconception: "That the four words mean the same thing, or that the letters alone give the meaning."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: an Arabic teacher to check the words and meanings; a teacher to check it at phone width."
+    needs_human: "Confirm the four words and their short meanings."
+    used_in: [ar-g06.u4, ar-g06.u4.l14]

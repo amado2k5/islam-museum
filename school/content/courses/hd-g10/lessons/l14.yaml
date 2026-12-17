@@ -1,0 +1,184 @@
+id: hd-g10.u4.l14
+unit: hd-g10.u4
+number: 14
+slug: where-the-link-is-missing
+title: Where is the gap?
+question: What is missing in a suspended or a sent report?
+outcome:
+  id: hd-g10.u4.o14
+  can: locate the missing link in a drawn chain, and say whether it is suspended or sent
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: suspended
+  term: suspended report
+  plain: one with one link, several or even the whole chain missing, from the compiler's end
+- id: sent
+  term: sent report
+  plain: one where a successor tells what Prophet Muhammad said or did without naming who told them
+- id: successor
+  term: successor
+  plain: in Ibn Hajar's use, one who met a companion as a Muslim and died one
+sources:
+- w:ibn-hajar-nuzha
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Imran sees two invented chains. In the first, the compiler writes a saying of an early figure but leaves out the people between them and himself. In the second, a successor says, "Prophet Muhammad said..." and names no one in between.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Both chains have a gap. What do you predict makes them different?
+    options:
+    - id: place
+      text: Where in the chain the gap comes.
+      correct: true
+      feedback: Yes. The place of the gap is what the two names track.
+    - id: size
+      text: Only how long the words of the report are.
+      feedback: The length of the words says nothing about the chain.
+    - id: book
+      text: Only which compiler's book the chain is printed in.
+      feedback: The names describe the chain's shape, not a book's title.
+    unsure: Draw both chains as boxes. Which box is empty in each?
+    hint: Look at which end of the chain each gap is near.
+- id: read
+  title: Read Ibn Hajar's terms
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: suspended
+  - type: gloss
+    term: sent
+  - type: gloss
+    term: successor
+  - type: figure
+    asset: hd-g10-u4-chain-gaps
+  - type: text
+    text: Ibn Hajar explains these terms in a short book. A *suspended* report has links missing from the start of the chain, meaning the end nearest the compiler, who has chosen to leave them out. He may leave out one, several or all of them, for instance by writing only that Prophet Muhammad said something.
+  - type: text
+    text: A *sent* report is different. A *successor* says that Prophet Muhammad said or did something, without naming who told them. Ibn Hajar counts it among the rejected kinds because the missing person is unknown. That person could be a companion, or it could be another successor.
+  - type: text
+    text: Scholars differ about using sent reports as proof. So the name tells you the kind of gap. It does not settle every question about what a scholar would do with the report.
+  - type: text
+    text: To find a gap, picture the chain as a line. At one end stands the compiler, who writes the report down. At the other end stands Prophet Muhammad, whose words or acts are reported. Next to him, going back toward the compiler, come the companions, then the successors, and then later people. A gap near the compiler and a gap just after a successor are in different places, and so they have different names. One chain can have both, so the names can overlap. The examples here show one gap at a time.
+  - type: example
+    title: A worked example
+    setup: 'Invented chain: a compiler names every link from himself to a successor, who says Prophet Muhammad did this and names no one between.'
+    moves:
+    - label: Start at the end
+      text: Who reports from Prophet Muhammad? A successor.
+    - label: Is anyone named between?
+      text: No one.
+    - label: Name the kind
+      text: 'It is sent: the link after the successor is missing.'
+  - type: more
+    title: Where this comes from
+    text: The terms are in Ibn Hajar's Nuzhat al-Nazar, a commentary on his own short text. The course restates it.
+    source: w:ibn-hajar-nuzha
+- id: try
+  title: Locate the gap
+  minutes: 5
+  blocks:
+  - type: sort
+    id: gaps
+    evidence: guided
+    prompt: These are invented chains. Which kind of gap does each show?
+    categories:
+    - id: susp
+      label: Suspended
+    - id: sent
+      label: Sent
+    - id: none
+      label: No gap shown
+    items:
+    - id: i1
+      text: The compiler leaves out his own teachers and names the rest, back to Prophet Muhammad.
+      category: susp
+      feedback: Links are missing at the start, at the compiler's end.
+    - id: i2
+      text: The compiler names his links to a successor, who reports an act of Prophet Muhammad and names no source.
+      category: sent
+      feedback: The successor has not said who told them.
+    - id: i3
+      text: Each person names the one before, from the compiler to Prophet Muhammad.
+      category: none
+      feedback: Every link is named.
+    - id: i4
+      text: The compiler skips the two people nearest to himself and names all the others.
+      category: susp
+      feedback: More than one missing link at the start still makes it suspended.
+    - id: i5
+      text: Every link to a successor is named; he then gives a saying of Prophet Muhammad with no companion or other source.
+      category: sent
+      feedback: The person between is not named.
+    hint: Find the empty place first. Is it next to the compiler, or between a successor and Prophet Muhammad?
+- id: repair
+  title: Meet the mistake
+  minutes: 2
+  blocks:
+  - type: choice
+    id: repair-sent
+    evidence: guided
+    prompt: 'A note says: "A sent report is one where the compiler left out his teachers." What is wrong?'
+    options:
+    - id: end
+      text: That describes a suspended report; a sent one lacks the link after a successor.
+      correct: true
+      feedback: Yes. The two gaps are at different ends.
+    - id: none
+      text: Nothing is wrong, since both words mean that a link is missing somewhere.
+      feedback: Both have gaps, but the words name different places.
+    - id: fake
+      text: The note is wrong because a sent report has no chain of any kind.
+      feedback: A sent report can have many named links. One is missing.
+    unsure: Where did the note put the gap?
+    hint: Compare the note with the two definitions.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'An invented family tradition: a grandson says, "My great-grandmother''s teacher said this," but he never met the teacher and names nobody who told him. What is missing?'
+    options:
+    - id: between
+      text: The person or persons between the grandson and the teacher.
+      correct: true
+      feedback: Yes. You located the gap between two named points.
+    - id: teacher
+      text: The teacher, who is not mentioned at all in the sentence.
+      feedback: The teacher is named. Look between the teacher and the speaker.
+    - id: words
+      text: The words of the saying, which the grandson does not repeat.
+      feedback: The words are given. The missing part is who carried them.
+    unsure: Who is named, and who is not, between the start and the speaker?
+    hint: Draw the two named people and look at the space between them.
+    retry:
+      prompt: 'An invented club history: a writer today prints "the founder said..." and leaves out everyone who passed it to the writer. What is missing?'
+      options:
+      - id: near
+        text: The links nearest the writer, between the writer and the founder.
+        correct: true
+        feedback: Yes. The gap is at the recorder's end.
+      - id: founder
+        text: The founder, whose name appears nowhere in the sentence.
+        feedback: The founder is named.
+      - id: none
+        text: Nothing, because a printed sentence has no need of links.
+        feedback: Printing does not tell how the writer got it.
+recall:
+- id: hd-g10.u4.l14.r1
+  q: Where is the gap in a suspended report?
+  a: 'At the start of the chain, at the compiler''s end: one link, several or the whole chain may be missing.'
+- id: hd-g10.u4.l14.r2
+  q: What is a sent report, and why did Ibn Hajar count it among rejected kinds?
+  a: A successor reports from Prophet Muhammad without naming who told them. The missing person is unknown and could be a companion or another successor.
+paper:
+  title: Without a screen
+  text: Draw two chains of five boxes, with the compiler at one end and Prophet Muhammad at the other. Shade the missing boxes for a suspended chain in one and a sent chain in the other. Say each name aloud as you point to the gap.

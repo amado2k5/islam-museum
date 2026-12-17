@@ -1,0 +1,180 @@
+id: hd-g10.u4.l16
+unit: hd-g10.u4
+number: 16
+slug: why-scholars-differ-on-a-grading
+title: Same words, different results
+question: Why can scholars share the terms and still differ?
+outcome:
+  id: hd-g10.u4.o16
+  can: give the two reasons Ibn al-Salah names for why scholars differ on whether a report is sound
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: condition
+  term: condition
+  plain: something that must be true before a name, such as sound, may be given
+- id: sent
+  term: sent report
+  plain: one where a successor tells what Prophet Muhammad said without naming who told them
+sources:
+- w:ibn-al-salah-muqaddima
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Two invented judges agree that a winning entry must be original and on time. One judge gives an entry the prize and the other does not. A spectator says, "Then one of them does not know the rules."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can two people who share the same rules still differ, without either being careless?
+    options:
+    - id: 'yes'
+      text: Yes, if they judge a condition differently or disagree on what is needed.
+      correct: true
+      feedback: Yes. Those are two different ways of differing.
+    - id: 'no'
+      text: No. Shared rules must always lead to the very same answer.
+      feedback: Rules still have to be applied to a case.
+    - id: only
+      text: Only if one of them has not heard about the rules yet.
+      feedback: They can know the rules and still weigh a case differently.
+    unsure: Think of "on time" when two clocks disagree, or of a judge who also asks for neatness.
+    hint: Separate meeting a rule from deciding which rules count.
+- id: read
+  title: Read his two reasons
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: condition
+  - type: gloss
+    term: sent
+  - type: text
+    text: Ibn al-Salah names two reasons scholars may differ about whether a report is sound. First, they may differ on whether the report really has the required qualities. Second, they may differ on whether a certain *condition* is required at all.
+  - type: text
+    text: He gives the *sent report* as an example of the second. Abu Dawud wrote that earlier scholars such as Sufyan al-Thawri, Malik and al-Awzai used sent reports as proof, until al-Shafi'i questioned them, and Ahmad ibn Hanbal and others followed.
+  - type: text
+    text: Neither reason is a licence to say that any answer is as good as another. These were scholars arguing from knowledge. This lesson does not say who was right.
+  - type: text
+    text: The difference between these two matters for honest reporting. In the first case, both scholars want the same thing and disagree about what the evidence shows. In the second, they disagree about what should be asked for at all. A pupil who reads two different judgements can say which kind of difference it may be, but only if the scholars' reasons are known. Guessing the reason would add something that the sources did not say.
+  - type: example
+    title: A worked example
+    setup: 'Invented: Scholar A thinks a certain narrator was accurate; Scholar B thinks he often erred.'
+    moves:
+    - label: What do they share?
+      text: Both require accurate narrators.
+    - label: Where do they differ?
+      text: Whether this narrator has the quality.
+    - label: Which reason?
+      text: 'The first: whether the report has the required qualities.'
+  - type: more
+    title: Where the reasons come from
+    text: Ibn al-Salah states them in his book of hadith terms, after defining the sound report.
+    source: w:ibn-al-salah-muqaddima
+  - type: more
+    title: Abu Dawud on sent reports
+    text: Abu Dawud tells of the change in how sent reports were used, in his letter about his Sunan. He adds that where no connected report is found, a sent one is used, though it is not as strong.
+    source: w:abu-dawud-risala
+- id: try
+  title: Which reason?
+  minutes: 5
+  blocks:
+  - type: sort
+    id: reasons
+    evidence: guided
+    prompt: Each invented pair of scholars differs. Which of the two reasons is it?
+    categories:
+    - id: quality
+      label: Whether the report has a quality
+    - id: required
+      label: Whether a condition is required
+    items:
+    - id: i1
+      text: Both want a connected chain; they disagree whether these two narrators ever met.
+      category: quality
+      feedback: They share the condition and differ on whether it is met.
+    - id: i2
+      text: One accepts a certain kind of gap as usable; the other says a connection is needed.
+      category: required
+      feedback: They differ on what is required.
+    - id: i3
+      text: Both want accuracy; they weigh one narrator's memory differently.
+      category: quality
+      feedback: The quality is agreed, and its presence is disputed.
+    - id: i4
+      text: One scholar accepts sent reports as proof and another does not.
+      category: required
+      feedback: This is the example Ibn al-Salah gives.
+    - id: i5
+      text: Both require no hidden defect; one says he has found one and the other does not agree.
+      category: quality
+      feedback: Both require it; they differ on whether the report meets it.
+    hint: 'Ask: do the two agree that the condition matters?'
+- id: repair
+  title: Meet the mistake
+  minutes: 3
+  blocks:
+  - type: choice
+    id: repair-spectator
+    evidence: guided
+    prompt: The spectator said one judge must not know the rules. What is the best reply?
+    options:
+    - id: two
+      text: People who share terms can differ on whether a quality or a condition applies.
+      correct: true
+      feedback: Yes. You named both ways without accusing anyone.
+    - id: none
+      text: People who disagree have no rules at all and are only guessing.
+      feedback: Shared terms show that they have rules.
+    - id: same
+      text: Every disagreement between judges is about the same single thing.
+      feedback: Ibn al-Salah names two different reasons.
+    unsure: Which two reasons did you read?
+    hint: Look for a reply that does not leave out either.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Two invented librarians both say a book record must name its author. One also says it must give a year; the other says a year is not needed. A record lacks the year. Why do they differ?
+    options:
+    - id: need
+      text: They differ on whether a year is required at all.
+      correct: true
+      feedback: Yes. That is a dispute about the condition itself.
+    - id: has
+      text: They differ on whether this record has a year in it.
+      feedback: Both can see that there is no year.
+    - id: author
+      text: They differ on whether a record needs an author.
+      feedback: Both say it does.
+    unsure: What do they agree on, and what do they not?
+    hint: List each librarian's conditions side by side.
+    retry:
+      prompt: The same two librarians both require an author. One says the faded name on a card can be read; the other says it cannot. Why do they differ?
+      options:
+      - id: met
+        text: They differ on whether this record meets the shared condition.
+        correct: true
+        feedback: Yes. The condition is agreed; its presence is not.
+      - id: need
+        text: They differ on whether an author is needed at all.
+        feedback: Both require one.
+      - id: year
+        text: They differ on whether a year is needed.
+        feedback: The year does not come into this case.
+recall:
+- id: hd-g10.u4.l16.r1
+  q: What two reasons does Ibn al-Salah name for differing about soundness?
+  a: Differing on whether a report has the required qualities, and differing on whether a condition is required.
+- id: hd-g10.u4.l16.r2
+  q: Which example does he give of the second reason?
+  a: 'The sent report: whether a connected chain is required, or a sent one may be used.'
+paper:
+  title: Without a screen
+  text: Draw a fork with two branches. Label one branch "has the quality?" and the other "is the condition needed?". Under each write one invented example. Check that your examples would not fit the other branch.

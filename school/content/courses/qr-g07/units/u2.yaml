@@ -1,0 +1,246 @@
+id: qr-g07.u2
+number: 2
+slug: unit-2
+title: The earth and the warning
+question: What do verses 15 to 18 ask, and where is the sound hidden?
+intro: |
+  Verse 15 of al-Mulk speaks of the earth that serves people. Verses 16 to 18 ask them to think about how secure they feel. In this unit you restate all four calmly, learn ikhfa, the hidden sound, and tag it where the printed text shows it.
+lessons: [qr-g07.u2.l5, qr-g07.u2.l6, qr-g07.u2.l7, qr-g07.u2.l8]
+likely_error: "Thinking that hiding a nun means leaving it out."
+repair: "In ikhfa the nun is neither fully clear nor merged, and a nasal sound is heard. Look at the next letter, then listen with a teacher or a recitation your family uses."
+summary_points:
+  - "Verse 67:15 says that Allah made the earth serve people, who walk its paths and eat from what He provides, and that the raising of the dead is to Him."
+  - "Verses 67:16 and 67:17 ask whether people feel secure; verse 67:18 recalls those before them who denied. They name no one today."
+  - "Ikhfa happens before fifteen letters. The nun or tanwin is neither fully clear nor merged, with a nasal sound."
+  - "Ikhfa can be inside one word or across two words. The next letter decides."
+key_visual: qr-g07-u2-letter-groups
+handout:
+  title: Earth, questions and hidden sounds
+  task: |
+    Fold a sheet in two. On the left, write one calm sentence for each of verses 15, 16, 17 and 18. On the right, make a table with columns for place, nun or tanwin, next letter and rule. Add one row for each ikhfa case in verses 15 to 18. Finish with a sentence that says what stays when a nun is hidden.
+  needs: Paper, a pen and a copy of verses 15 to 18.
+investigation:
+  id: qr-g07.u2.inv
+  title: A two-sided study card
+  minutes: 20
+  brief: "A study group needs a card for verses 15 to 18. One side tells what the verses say. The other side tags the hidden sounds."
+  steps:
+    - id: meaning
+      title: Say what the verses say
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:67:15-18"
+          teach: |
+            Verse 15 speaks of the earth serving people. Verses 16 and 17 ask whether people feel secure. Verse 18 recalls those before who denied.
+        - type: sort
+          id: card-side
+          evidence: guided
+          prompt: Which sentences belong on the meaning side?
+          categories:
+            - { id: keep, label: Keeps to the verses }
+            - { id: add, label: Adds or changes }
+          items:
+            - { id: a, text: "People are told to walk in the paths of the earth.", category: keep, feedback: "Verse 15 says this." }
+            - { id: b, text: "Verse 16 gives the day when the earth will shake.", category: add, feedback: "It asks a question and gives no day." }
+            - { id: c, text: "People before them denied.", category: keep, feedback: "Verse 18 says this." }
+            - { id: d, text: "A hurricane has already reached people today.", category: add, feedback: "Verse 17 asks about feeling secure. It names no event today." }
+          hint: "Look for words the verses do not give."
+    - id: separate
+      title: Verse and explanation
+      minutes: 7
+      blocks:
+        - type: choice
+          id: label
+          evidence: guided
+          prompt: "The sentence is: \"Allah is forbearing and gives people time.\" How should the card show it in this unit?"
+          options:
+            - { id: comm, text: "As what Ibn Kathir explains about these warning verses.", correct: true, feedback: "Yes. Name it as the commentary's explanation." }
+            - { id: verse, text: "As the exact meaning of verse 16, with no name given.", feedback: "Verse 16 asks a question. The point about giving time comes from the commentary." }
+            - { id: own, text: "As your own new idea about what the storm will be like.", feedback: "It is not yours, and it does not describe a storm." }
+          unsure: "Think about where this lesson's reader first meets the idea."
+          hint: "Ask who is speaking: the verse or a scholar who explains it."
+        - type: teachback
+          id: write-meaning
+          prompt: "Write the meaning side: one sentence each for verses 15, 16, 17 and 18, then one for Ibn Kathir."
+          model: |
+            15: Allah made the earth serve people, so walk its paths and eat from what He provides; the raising of the dead is to Him. 16: Do you feel sure that He who is in the heaven will not make the earth swallow you? 17: Or that He will not send a hurricane on you? You will know what His warning is. 18: Those before them denied, so consider how His anger was. Ibn Kathir explains that Allah is forbearing and gives time.
+          criteria:
+            - "Each sentence keeps to its verse."
+            - "The commentary point is named as commentary."
+            - "No real person, place or date is added."
+    - id: sounds
+      title: Tag the hidden sounds
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Ikhfa happens when a nun sakinah or tanwin is followed, without a stop, by one of fifteen letters; a nasal sound is heard and the nun is not dropped.
+        - type: figure
+          asset: qr-g07-u2-letter-groups
+        - type: verse
+          ref: "q:67:17"
+          numbered: true
+          marks:
+            - { words: [2], label: "A nun sakinah inside one word, before ta." }
+            - { words: [9, 10], label: "A tanwin before fa." }
+        - type: choice
+          id: which-tag
+          evidence: independent
+          prompt: "In verse 67:17, words 9 and 10, what is the tag?"
+          options:
+            - { id: ikh, text: "Tanwin, next letter fa, rule ikhfa.", correct: true, feedback: "Yes. Fa is one of the fifteen." }
+            - { id: idg, text: "Tanwin, next letter fa, rule idgham.", feedback: "Idgham is before ya, ra, mim, lam, waw or nun." }
+            - { id: iql, text: "Tanwin, next letter fa, rule iqlab.", feedback: "Iqlab is before ba only." }
+          unsure: "Find fa in the diagram."
+          hint: "Check which box holds the next letter."
+          retry:
+            prompt: "Another one. In 67:17, words 6 and 7, a nun sakinah meets ya. What is the tag?"
+            options:
+              - { id: idg, text: "Nun sakinah, next letter ya, rule idgham.", correct: true, feedback: "Yes. Ya is one of the six that merge." }
+              - { id: ikh, text: "Nun sakinah, next letter ya, rule ikhfa.", feedback: "Ya is not one of the fifteen." }
+              - { id: izh, text: "Nun sakinah, next letter ya, rule izhar.", feedback: "Izhar is before the six throat letters." }
+  product: "A study card with a meaning side for verses 15 to 18 and a tagging side for the hidden sounds."
+  self_check:
+    - "My meaning sentences add nothing to the verses."
+    - "I named the commentary point as commentary."
+    - "Each tag gives the place, the next letter and the rule."
+    - "I did not say the nun is left out."
+  paper: "Use a folded sheet. Write the meaning side first, then make a tag table from verses 15 to 18 using the list of fifteen letters in lesson 7."
+checks:
+  a:
+    id: qr-g07.u2.ca
+    title: Check A
+    items:
+      - id: qr-g07.u2.ca.1
+        goal: qr-g07.u2.o3
+        kind: recall
+        rationale: "Recall of what ikhfa does, from lesson 7."
+        type: choice
+        prompt: "In ikhfa, what happens to the n sound?"
+        options:
+          - { id: hid, text: "It is neither fully clear nor merged, with a nasal sound.", correct: true, feedback: "Yes. The nun is hidden, not removed." }
+          - { id: out, text: "It is left out completely, and the next letter is heard alone.", feedback: "A nasal sound remains. Hidden is not the same as gone." }
+          - { id: mim, text: "It is changed into a mim sound, with a nasal sound and hidden.", feedback: "That is iqlab, which happens before ba." }
+        unsure: "Think of what stays when something is partly hidden."
+        hint: "Ask what a listener can still hear."
+      - id: qr-g07.u2.ca.2
+        goal: qr-g07.u2.o1
+        kind: meaning
+        rationale: "Meaning of providence from lesson 5."
+        type: choice
+        prompt: "In verse 67:15, what does His providence mean?"
+        options:
+          - { id: give, text: "What Allah provides for people to live on.", correct: true, feedback: "Yes. People are told to eat of it." }
+          - { id: own, text: "What people have earned and now own for themselves.", feedback: "The verse speaks of what He provides, not of what people own." }
+          - { id: path, text: "The paths across the earth that people walk along.", feedback: "The paths are named too, but providence is what is eaten." }
+        unsure: "Think of what people are told to eat."
+        hint: "Ask whose provision it is."
+      - id: qr-g07.u2.ca.3
+        goal: qr-g07.u2.o2
+        kind: source
+        show: "q:67:17"
+        rationale: "Reading 67:17 for what it says, from lesson 6."
+        type: choice
+        prompt: "Which statement keeps to this verse?"
+        options:
+          - { id: ask, text: "It asks whether people feel secure that no hurricane will be sent on them.", correct: true, feedback: "Yes. It adds that they will know the manner of His warning." }
+          - { id: day, text: "It tells people the day on which a hurricane will be sent on them all.", feedback: "The verse gives no day." }
+          - { id: past, text: "It tells the story of a hurricane that struck people who lived long ago.", feedback: "Verse 17 speaks to its hearers about their own security." }
+        unsure: "Read the verse and notice how it begins."
+        hint: "Check whether it asks or reports."
+      - id: qr-g07.u2.ca.4
+        goal: qr-g07.u2.o4
+        kind: apply
+        rationale: "Tagging cases from lesson 8."
+        type: sort
+        prompt: "Which of these are ikhfa?"
+        categories:
+          - { id: ikh, label: Ikhfa }
+          - { id: not, label: Not ikhfa }
+        items:
+          - { id: a, text: "67:16, words 2 and 3: nun sakinah before fa.", category: ikh, feedback: "Fa is one of the fifteen." }
+          - { id: b, text: "67:16, words 5 and 6: nun sakinah before ya.", category: not, feedback: "Ya merges, with a nasal sound." }
+          - { id: c, text: "67:18, words 4 and 5: nun sakinah before qaf.", category: ikh, feedback: "Qaf is one of the fifteen." }
+        hint: "Ask which group holds each next letter."
+      - id: qr-g07.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: hidden is not left out."
+        type: choice
+        prompt: "A pupil's note says: \"Before sad, I should skip the nun.\" What is the best correction?"
+        options:
+          - { id: keep, text: "Keep the nun partly hidden and let a nasal sound be heard.", correct: true, feedback: "Yes. Sad is one of the fifteen letters of ikhfa." }
+          - { id: full, text: "Say the nun fully and clearly, then move on to the sad.", feedback: "That is how the clear rule works, before a throat letter." }
+          - { id: merge, text: "Join the nun into the sad completely, with no nasal sound.", feedback: "Merging without a nasal sound is for lam and ra." }
+        unsure: "Which rule does sad call for?"
+        hint: "Ask whether the nun is gone or still there."
+  b:
+    id: qr-g07.u2.cb
+    title: Check B
+    items:
+      - id: qr-g07.u2.cb.1
+        goal: qr-g07.u2.o1
+        kind: recall
+        rationale: "Recall of verse 15, from lesson 5."
+        type: choice
+        prompt: "What does verse 67:15 say comes to Allah at the end?"
+        options:
+          - { id: raise, text: "The raising of the dead.", correct: true, feedback: "Yes. The verse ends with this." }
+          - { id: rain, text: "The falling of the rain.", feedback: "Rain is not in this verse." }
+          - { id: food, text: "The harvest of the fields.", feedback: "Food is in the verse, but it is not how the verse ends." }
+        unsure: "Think of the last line of the verse."
+        hint: "Recall how the verse closes."
+      - id: qr-g07.u2.cb.2
+        goal: qr-g07.u2.o3
+        kind: meaning
+        rationale: "Meaning of the nasal sound, from lesson 7."
+        type: choice
+        prompt: "What is a nasal sound?"
+        options:
+          - { id: nose, text: "A sound that comes through the nose.", correct: true, feedback: "Yes. It is also called ghunnah." }
+          - { id: throat, text: "A sound that is made deep in the throat.", feedback: "That describes where throat letters come from, not the nasal sound." }
+          - { id: stop, text: "A sound that stops the breath for a moment.", feedback: "A stop is something else." }
+        unsure: "Think of the word ghunnah from the lesson."
+        hint: "Ask where the sound travels."
+      - id: qr-g07.u2.cb.3
+        goal: qr-g07.u2.o2
+        kind: source
+        show: "q:67:16-18"
+        rationale: "Ordering the three verses, from lesson 6."
+        type: order
+        prompt: "Read verses 67:16 to 67:18. Put these in order."
+        items:
+          - { id: denied, text: "People before them denied." }
+          - { id: earth, text: "A question about the earth swallowing people." }
+          - { id: storm, text: "A question about a hurricane." }
+        orders:
+          - [earth, storm, denied]
+        why: "Verse 16 asks about the earth, verse 17 about a hurricane, and verse 18 recalls those before."
+        hint: "Follow the verses from first to last."
+      - id: qr-g07.u2.cb.4
+        goal: qr-g07.u2.o4
+        kind: apply
+        rationale: "Tagging a case inside one word, from lesson 8."
+        type: choice
+        prompt: "In verse 67:16, word 1, the nun is followed by ta in the same word. Which tag is right?"
+        options:
+          - { id: ikh, text: "Nun sakinah, inside one word, next letter ta, rule ikhfa.", correct: true, feedback: "Yes. Ta is one of the fifteen, and it works inside a word." }
+          - { id: izh, text: "Nun sakinah, inside one word, next letter ta, rule izhar.", feedback: "Izhar is for the six throat letters." }
+          - { id: none, text: "Nun sakinah, inside one word, next letter ta, no rule.", feedback: "A nun inside a word can still be hidden." }
+        unsure: "Find ta in the list of fifteen."
+        hint: "Ask whether being inside one word changes the next letter."
+      - id: qr-g07.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A tanwin meets fa. A learner says, \"Fa hides it, so there is no n sound at all.\" What fits?"
+        options:
+          - { id: part, text: "The n is not gone: it is partly hidden, with a nasal sound.", correct: true, feedback: "Yes. Tanwin follows the same rule as nun sakinah." }
+          - { id: agree, text: "The learner is right: a hidden tanwin leaves only the vowel.", feedback: "Ikhfa keeps a nasal sound of the n." }
+          - { id: clear, text: "The n is said clearly, since only a nun sakinah can hide.", feedback: "Tanwin can also meet the fifteen letters and be hidden." }
+        unsure: "Think about what tanwin adds to a vowel."
+        hint: "Ask what tanwin is, and what hiding keeps."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }

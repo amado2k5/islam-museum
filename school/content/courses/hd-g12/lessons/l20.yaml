@@ -1,0 +1,139 @@
+id: hd-g12.u5.l20
+unit: hd-g12.u5
+number: 20
+slug: a-sentence-that-carries-a-dispute
+title: A sentence that carries the dispute
+question: How do you cite a disputed report?
+outcome:
+  id: hd-g12.u5.o20
+  can: write one citation sentence that gives the reference, the named gradings and the place read
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: cite, term: cite, plain: "to say exactly where something comes from, so another person can find it" }
+  - { id: disputed, term: disputed, plain: "given different judgements by named people" }
+sources: ["h:tirmidhi-2007"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farah wants one line about courage to choose what is good when others do not. Her draft reads, "A report says to think for yourself (Tirmidhi)."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the biggest gap in her line?
+        options:
+          - { id: find, text: "A reader cannot find it or learn that it is disputed.", correct: true, feedback: "Good first thought. There is no number, narrator or grading." }
+          - { id: long, text: "It is far too short to sound like a serious piece of work.", feedback: "A short line can be complete. Look at what is missing." }
+          - { id: mind, text: "It should not mention any collection at all.", feedback: "Naming the collection is a start. It needs more, not less." }
+        unsure: "Imagine a reader who wants to check the line. Where would they begin?"
+        hint: "Ask what a reader could do with the line."
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-2007"
+        teach_heading: What the report and its labels say
+        teach: |
+          Jami al-Tirmidhi 2007, narrated by Hudhayfah, says not to be people with no mind of their own, who do whatever others do, good or wrong. Make up your mind to do good when people do, and not to act unjustly when they do. Al-Tirmidhi calls it fair and unusual, known to him only by this route.
+        applies: |
+          As recorded in the open dataset: Ahmad Shakir and al-Albani call it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: disputed
+      - type: text
+        text: |
+          A sentence that carries a dispute has five parts: what the report says, in your words; collection, number and narrator; the collector's remark; the named gradings; and where you read it.
+
+          Recording that a disputed report exists, passing on a teaching that stands on other firm ground, and relying on the disputed report itself are three different things; the last needs scholarly judgement beyond this course. Note one difference. Zubayr Ali Zai's label here is about the chain. Keep that word.
+
+          Your sentence does not have to settle anything. Its job is to let a reader see, at once, that judgements differ and whose they are, and then to go and check. If space is short, keep two named gradings and say that others are listed.
+      - type: example
+        title: A worked example
+        setup: "Farah builds her sentence in order."
+        moves:
+          - { label: Says, text: "A report urges doing good and avoiding wrong whatever others do." }
+          - { label: Reference, text: "Jami al-Tirmidhi 2007, narrated by Hudhayfah; al-Tirmidhi calls it fair and unusual." }
+          - { label: Gradings, text: "In the open dataset al-Albani calls it weak and Bashar Awwad Maruf fair." }
+
+  - id: try
+    title: Build the sentence
+    minutes: 5
+    blocks:
+      - type: order
+        id: build-order
+        evidence: guided
+        prompt: "Put the parts in the order the lesson teaches."
+        items:
+          - { id: says, text: "What the report says, in your words" }
+          - { id: ref, text: "Collection, number and narrator" }
+          - { id: coll, text: "The collector's own remark" }
+          - { id: grade, text: "The named gradings" }
+          - { id: read, text: "Where you read it" }
+        orders: [[says, ref, coll, grade, read]]
+        why: "The reader first learns what is said, then how to find it, then how it has been judged and where you looked."
+        hint: "Start with the content and finish with your own reading."
+      - type: choice
+        id: fault
+        evidence: guided
+        prompt: "\"Al-Albani and Zubayr Ali Zai call Tirmidhi 2007 weak.\" What is wrong?"
+        options:
+          - { id: zz, text: "Zubayr Ali Zai's recorded label is that its chain is fair.", correct: true, feedback: "Yes. The sentence puts words in his mouth. Ahmad Shakir is the other name with weak." }
+          - { id: aa, text: "Al-Albani's recorded label for this particular report is only fair.", feedback: "Al-Albani is recorded as calling it weak." }
+          - { id: num, text: "A grading may never be given with a report number.", feedback: "Giving the number helps a reader find what was graded." }
+        unsure: "Look again at each name in the recorded list."
+        hint: "Check each name against its own label."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "If it is disputed I should not mention it." You may still cite it, with the dispute attached. Whether it should be used for a particular purpose is a question to take to a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Samir posts to a school reading group about following the crowd. Which line cites well?"
+        options:
+          - { id: full, text: "Tirmidhi 2007, Hudhayfah, against blind following: he calls it fair and unusual; al-Albani weak, Maruf fair (open dataset).", correct: true, feedback: "Yes. Reference, two named views and the place read, in one line." }
+          - { id: soft, text: "Tirmidhi 2007, from Hudhayfah: this report is fair and unusual, so anyone can rely on it fully.", feedback: "Fair and unusual is al-Tirmidhi's remark. It is stated as the writer's own and hides the weak labels." }
+          - { id: hard, text: "Tirmidhi 2007, from Hudhayfah: a report that scholars have rejected, so do not quote it.", feedback: "Not all the named people call it weak, and telling others what not to do goes beyond citing." }
+          - { id: bare, text: "Hudhayfah said to think for yourself, according to many books of hadith and scholars.", feedback: "No number, no collection and vague support." }
+        reason:
+          prompt: Why give the place you read it?
+          options:
+            - { id: check, text: "Readers can check it and see it is not a printed edition.", correct: true, feedback: "Yes. It tells them what your line rests on." }
+            - { id: boast, text: "Readers can see that you have read a very large number of books.", feedback: "It is about checking, not about showing effort." }
+            - { id: blame, text: "Any error then belongs to the dataset and never to you.", feedback: "You still answer for what you write." }
+        unsure: "Which line lets a reader find the report and see the difference of views?"
+        hint: "Look for a number, named gradings and a place."
+        retry:
+          prompt: "Another one. Lina needs the same report for a talk. Which line cites well?"
+          options:
+            - { id: ok, text: "Tirmidhi 2007 (Hudhayfah); Shakir calls it weak, Zai its chain fair, per the open dataset.", correct: true, feedback: "Yes. Each label is kept as given, including the word chain." }
+            - { id: cut, text: "Tirmidhi 2007 (Hudhayfah); Shakir and Zai agree it is weak, per the open dataset.", feedback: "Zubayr Ali Zai's recorded label is that the chain is fair." }
+            - { id: lone, text: "Tirmidhi 2007 (Hudhayfah); it is a weak report, though some people still like to go on using it.", feedback: "The grading has no owner, and the comment about people adds judgement." }
+
+recall:
+  - { id: hd-g12.u5.l20.r1, q: "What five parts does a sentence that carries a dispute have?", a: "What the report says, the collection, number and narrator, the collector's remark, the named gradings, and where you read it." }
+  - { id: hd-g12.u5.l20.r2, q: "What is Zubayr Ali Zai's recorded label for Tirmidhi 2007?", a: "He calls its chain fair." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your own sentence for Tirmidhi 2007 using the five parts. Underline the names. Cover the lesson first, then check every label against it.

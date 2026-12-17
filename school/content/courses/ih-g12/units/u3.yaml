@@ -1,0 +1,240 @@
+id: ih-g12.u3
+number: 3
+slug: unit-3
+title: Communities
+question: What do records show about newcomers and their communities?
+intro: |
+  A headline with a motive nobody recorded, a time line that stops too soon, an archive begun by migrants and a meal on a UNESCO list. In this unit you read what counts, families, an institution and a heritage list can show about people who moved, and where each one stops.
+lessons: [ih-g12.u3.l9, ih-g12.u3.l10, ih-g12.u3.l11, ih-g12.u3.l12]
+likely_error: "Thinking that numbers show what people felt or why they did what they did."
+repair: "A count tells you how many, a date tells you when. A feeling or a reason needs someone who reports it, with their name on the report."
+summary_points:
+  - "Pew (2024) estimated about 80 million Muslim migrants in 2020, 29% of all migrants, up from 40 million in 1990."
+  - "After recruitment from Turkey stopped in 1973, many family members joined workers in West Germany between 1974 and 1980 (bpb)."
+  - "By its own account, DOMiD was begun in 1990 by immigrants from Turkey to keep migrants' history, which they felt others were not attending to."
+  - "UNESCO inscribed iftar and its social traditions in 2023 for four states. Practised heritage needs its communities' recognition."
+  - "Keep quotation, paraphrase and comment apart, and say who is speaking."
+key_visual: ih-g12-u3-years
+handout:
+  title: Kept and carried
+  task: |
+    Draw a time line with 1961, 1973, 1974 to 1980, 1990, 2007 and 2023. Under each mark, write one recorded fact and who published it. Beside the line, write two things the record does not tell you, each as a question.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u3.inv
+  title: The panel about newcomers
+  minutes: 30
+  brief: "A made-up student, Farah, is drafting a wall panel called What do the records show about newcomers? Test her draft lines against the record, then write the panel."
+  steps:
+    - id: figures
+      title: Check the figures
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Farah has these notes. Pew Research Center (2024): about 80 million migrants in 2020 were Muslim; 40 million in 1990. bpb (Germany): a recruitment agreement in 1961; about 870,000 workers came from Turkey before recruitment stopped in 1973; many family members joined workers between 1974 and 1980.
+        - type: sort
+          id: draft-lines
+          evidence: guided
+          prompt: Which of Farah's draft lines do her notes support?
+          categories:
+            - { id: yes, label: Supported by the notes }
+            - { id: no, label: Goes beyond them }
+          items:
+            - { id: double, text: "Muslim migrants numbered twice as many in 2020 as in 1990.", category: yes, feedback: "About 80 million against 40 million." }
+            - { id: stop, text: "Recruitment of workers from Turkey stopped in 1973.", category: yes, feedback: "bpb gives this year." }
+            - { id: faith, text: "The 870,000 workers moved to build Muslim communities.", category: no, feedback: "The notes give no aim and no faith for the workers." }
+            - { id: glad, text: "Families who joined them were glad to start again.", category: no, feedback: "The notes record no feelings." }
+          hint: "For each line, look for a note that says it."
+    - id: order
+      title: Make the time line
+      minutes: 7
+      blocks:
+        - type: order
+          id: panel-order
+          evidence: guided
+          prompt: Put the recorded events for the panel in order, earliest first.
+          items:
+            - { id: join, text: "Family members begin to join workers in the period bpb names." }
+            - { id: agree, text: "The recruitment agreement is signed." }
+            - { id: stop, text: "Recruitment stops." }
+            - { id: baseline, text: "Pew's later total for Muslim migrants, the 2020 one." }
+          orders:
+            - [agree, stop, join, baseline]
+          why: "1961, 1973, 1974 and 2020."
+          hint: "Write the year beside each line first."
+    - id: panel
+      title: Write the panel
+      minutes: 15
+      blocks:
+        - type: story
+          text: |
+            Two more notes. DOMiD's own account: begun in 1990 by immigrants from Turkey to keep migrants' history, which they felt historians, museums and archives were not attending to; present name since 2007. UNESCO: iftar and its social traditions inscribed in 2023 for Azerbaijan, Iran, Türkiye and Uzbekistan.
+        - type: teachback
+          id: panel-text
+          prompt: "Write a panel of about 120 words answering: What do the records show about newcomers and their communities? Use at least three notes, name who published each, and end with one thing the notes cannot tell."
+          model: |
+            By its own account, DOMiD was begun in 1990 by immigrants from Turkey, to keep migrants' history. Before that, bpb records that many family members joined workers in West Germany between 1974 and 1980. Pew counts about 80 million Muslim migrants in 2020. A UNESCO listing of 2023 shows that iftar customs can be treated as heritage, though it says nothing of migrants. These notes cannot tell what any one family built or felt.
+          criteria:
+            - "Each fact names who published it."
+            - "It does not guess at anyone's feelings, aims or faith."
+            - "It says one thing the notes cannot tell."
+        - type: choice
+          id: last-line
+          evidence: independent
+          prompt: "Farah wants to add a closing line. Which one can she defend?"
+          options:
+            - { id: kept, text: "DOMiD says its founders set out to keep migrants' history.", correct: true, feedback: "Yes. It names who says it and claims no more." }
+            - { id: all, text: "Newcomers everywhere built archives because museums ignored them.", feedback: "One case and its founders' own view cannot speak for everyone." }
+            - { id: proud, text: "Every family was proud to see its history kept at last in 1990.", feedback: "No note reports what any family felt." }
+          unsure: "Which line could you point to a note for?"
+          hint: "Check who is speaking in each line and how far it reaches."
+          retry:
+            prompt: "Another one. A panel on a made-up bakery could end with which line?"
+            options:
+              - { id: says, text: "The founders say they opened it to sell bread from home.", correct: true, feedback: "Yes. It reports their stated aim as theirs." }
+              - { id: love, text: "The whole town loved the bread from the first day on.", feedback: "Nothing records the town's view." }
+              - { id: only, text: "It was surely the only place in town with such bread.", feedback: "No note compares it with other places." }
+  product: "A panel of about 120 words that names its publishers and states one limit."
+  self_check:
+    - "Every figure has its publisher and its year."
+    - "I reported DOMiD's concern as its founders' own view."
+    - "I did not add anyone's feelings, aims or faith."
+    - "I ended with something the notes cannot tell."
+  paper: "Copy the notes onto five slips. Sort them by publisher, lay them in date order, then write the panel by hand and underline each publisher's name."
+checks:
+  a:
+    id: ih-g12.u3.ca
+    title: Check A
+    items:
+      - id: ih-g12.u3.ca.1
+        goal: ih-g12.u3.o1
+        kind: recall
+        rationale: "Recall of the 2020 total of Muslim migrants, from lesson 9."
+        type: choice
+        prompt: "According to Pew (2024), about how many migrants in 2020 were Muslim?"
+        options:
+          - { id: eighty, text: "About 80 million", correct: true, feedback: "Yes. That was 29% of all migrants." }
+          - { id: forty, text: "About 40 million", feedback: "That is the 1990 figure." }
+          - { id: three, text: "About 304 million", feedback: "That is not the figure for Muslim migrants in 2020." }
+        unsure: "There were two totals, for 1990 and for 2020."
+        hint: "Ask which year the question names."
+      - id: ih-g12.u3.ca.2
+        goal: ih-g12.u3.o4
+        kind: meaning
+        rationale: "Meaning of community recognition in UNESCO's account, from lesson 12."
+        type: choice
+        prompt: "What does UNESCO say about practised heritage and its communities?"
+        options:
+          - { id: theirs, text: "It counts only when those who practise it recognise it.", correct: true, feedback: "Yes. Their recognition comes first." }
+          - { id: list, text: "It counts once any state has put it forward for a list.", feedback: "A list is not what UNESCO's statement turns on here." }
+          - { id: old, text: "It counts once it has been practised for a long time.", feedback: "Age is not what the statement says." }
+        unsure: "Who does UNESCO's statement name as deciding?"
+        hint: "Ask whose recognition the statement is about."
+      - id: ih-g12.u3.ca.3
+        goal: ih-g12.u3.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to the habit of not adding to a record, from lesson 10."
+        type: choice
+        prompt: "A student wants to write that families felt at home after arriving, and has no record of it. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you do not know; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what is asked about." }
+          - { id: likely, text: "Follow what seems likely; only what you have said aloud will be asked about.", feedback: "The verse names hearing, sight and heart, and tells us not to follow what we do not know." }
+          - { id: eyes, text: "Follow only what you see; what you hear will never be asked about.", feedback: "The verse names hearing among the things asked about." }
+        unsure: "Read the verse twice. What is not to be followed?"
+        hint: "Check each statement against both sentences."
+      - id: ih-g12.u3.ca.4
+        goal: ih-g12.u3.o3
+        kind: apply
+        rationale: "Keeping an account attributed, from lesson 11."
+        type: choice
+        prompt: "A made-up theatre group's leaflet says it began in 2009 because local plays were being neglected. Which note is fair?"
+        options:
+          - { id: says, text: "The group says it began in 2009, seeing local plays as neglected.", correct: true, feedback: "Yes. The view stays with the group." }
+          - { id: fact, text: "Local plays were neglected everywhere until the group began in 2009.", feedback: "This turns one group's view into a fact about everywhere." }
+          - { id: praise, text: "The group bravely saved local plays from being lost in 2009.", feedback: "Praise and rescue are not in the leaflet." }
+        unsure: "Who saw the plays as neglected?"
+        hint: "Ask whether each note shows whose view it is."
+      - id: ih-g12.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: reading a reason into a count."
+        type: choice
+        prompt: "A made-up report: a gym had 100 members in January and 160 in June. What can you say?"
+        options:
+          - { id: more, text: "It had 60 more members in June than in January.", correct: true, feedback: "Yes. It states the change and no cause." }
+          - { id: fit, text: "People in the area had become keener to get fit by June.", feedback: "The report records no keenness." }
+          - { id: ads, text: "Something the gym did in spring drew in the extra members.", feedback: "No cause is given, so none should be assumed." }
+        unsure: "What did the report count?"
+        hint: "Ask which statement needs only the two numbers."
+  b:
+    id: ih-g12.u3.cb
+    title: Check B
+    items:
+      - id: ih-g12.u3.cb.1
+        goal: ih-g12.u3.o3
+        kind: recall
+        rationale: "Recall of DOMiD's founding, from lesson 11."
+        type: choice
+        prompt: "According to its own account, who began DOMiD in 1990?"
+        options:
+          - { id: immigrants, text: "Immigrants from Turkey", correct: true, feedback: "Yes. They aimed to keep migrants' history." }
+          - { id: historians, text: "German museum historians", feedback: "The account says the founders felt historians and museums were not attending to this history." }
+          - { id: agency, text: "A government agency", feedback: "The account does not say that." }
+        unsure: "Think of who felt the history was not being kept."
+        hint: "Ask whose concern the account reports."
+      - id: ih-g12.u3.cb.2
+        goal: ih-g12.u3.o1
+        kind: meaning
+        rationale: "Meaning of a share of all migrants, from lesson 9."
+        type: choice
+        prompt: "Muslims were 29% of all migrants in 2020. What does that mean?"
+        options:
+          - { id: of-migrants, text: "Of every 100 migrants, about 29 were Muslim.", correct: true, feedback: "Yes. The whole is all migrants." }
+          - { id: of-muslims, text: "Of every 100 Muslims, about 29 were migrants.", feedback: "That swaps the whole. The share is of migrants." }
+          - { id: of-people, text: "Of every 100 people, about 29 were Muslim migrants.", feedback: "The whole here is migrants, not all people." }
+        unsure: "Percentage of what?"
+        hint: "Ask what group the 29 is measured against."
+      - id: ih-g12.u3.cb.3
+        goal: ih-g12.u3.o4
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 for what it says, linked to the habit of saying only what a source says, from lesson 12."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "People were made into nations and tribes so that they may know one another.", correct: true, feedback: "Yes. The verse gives this purpose." }
+          - { id: rank, text: "Some nations and tribes are nobler than others because of their customs.", feedback: "The verse says the noblest is the best in conduct, not a nation or a custom." }
+          - { id: one, text: "People were made into nations and tribes so that each may keep apart.", feedback: "The purpose given is knowing one another." }
+        unsure: "Find the words about why there are nations and tribes."
+        hint: "Look for the purpose the verse states."
+      - id: ih-g12.u3.cb.4
+        goal: ih-g12.u3.o2
+        kind: apply
+        rationale: "Using a later movement with its limits, from lesson 10."
+        type: choice
+        prompt: "A made-up record: a port stopped hiring crews in 2010; from 2011 to 2013, many crew members' relatives moved there. Which sentence is fair?"
+        options:
+          - { id: after, text: "Relatives moved there in the years after hiring stopped.", correct: true, feedback: "Yes. It gives the order with no cause added." }
+          - { id: because, text: "Ending the hiring led relatives to move to the port.", feedback: "Coming first is not proof of cause." }
+          - { id: homes, text: "The relatives' arrival led the port to build new homes.", feedback: "Homes are not mentioned in the record." }
+        unsure: "Which words are in the record and which would you add?"
+        hint: "Ask whether the sentence claims a cause."
+      - id: ih-g12.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a mixed set of sentences."
+        type: sort
+        prompt: "A made-up survey: 30 of 50 students said they joined a club this year. Sort the sentences."
+        categories:
+          - { id: yes, label: The survey shows it }
+          - { id: no, label: It does not }
+        items:
+          - { id: count, text: "Thirty of the fifty students asked said they had joined.", category: yes, feedback: "This repeats what was counted." }
+          - { id: most, text: "More than half of those asked said they had joined.", category: yes, feedback: "30 of 50 is more than half." }
+          - { id: lonely, text: "The students who joined had been feeling lonely.", category: no, feedback: "Nothing about feelings was recorded." }
+          - { id: school, text: "Most students in the whole school have joined a club.", category: no, feedback: "Only 50 were asked." }
+        hint: "Ask who was asked and what they were asked."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }

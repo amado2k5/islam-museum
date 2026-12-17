@@ -1,0 +1,241 @@
+id: ar-g07.u4
+number: 4
+slug: unit-4
+title: Small words that place things
+question: Which preposition do I need?
+intro: |
+  A few small words say where something is, where a walk starts and ends, what you use and who comes with you. In this unit you choose among them, and you learn the ending the next noun takes.
+lessons: [ar-g07.u4.l13, ar-g07.u4.l14, ar-g07.u4.l15, ar-g07.u4.l16]
+likely_error: "Keeping the noun ending in -u after a preposition."
+repair: "After a preposition, look at the last sound of a noun like those in this unit and make it -i."
+summary_points:
+  - "{w:fi} means in and {w:ala} means on."
+  - "{w:min} marks where a journey starts and {w:ila} where it goes. Before a noun with al-, min is read mina."
+  - "A noun after a preposition takes the ending -i."
+  - "In this course, bi points to the thing used, li to who it is for, and maʿa to who goes along. bi and li are joined to the next word."
+key_visual: ar-g07-u4-noun-ending
+handout:
+  title: A card for a paper museum
+  task: |
+    Make four small cards. On each, draw a simple sketch of one idea: in, on, from, to. Write the matching Arabic word from this unit on the back. Then write two phrases with a preposition and a noun ending in -i, and underline the ending. Ask a teacher or a fluent speaker to listen if you can.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u4.inv
+  title: Label a paper museum
+  minutes: 20
+  brief: "You are labelling a made-up paper museum and its walk to a library. Choose a small word for each label, then write three labels of your own."
+  steps:
+    - id: place
+      title: In or on
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The museum has a room. Inside the room stands a table. A map lies on top of the table.
+        - type: sort
+          id: place
+          evidence: guided
+          prompt: "Which word does each label need?"
+          categories:
+            - { id: in, label: "In: {w:fi}" }
+            - { id: on, label: "On: {w:ala}" }
+          items:
+            - { id: a, text: "Where the map is, compared with the table.", category: on, feedback: "The map lies on top of the table." }
+            - { id: b, text: "Where the table is, compared with the room.", category: in, feedback: "The table stands inside the room." }
+            - { id: c, text: "Where the room is, compared with the museum.", category: in, feedback: "A room is inside its building." }
+          hint: "Ask whether the first thing is inside the second or resting on it."
+    - id: walk
+      title: The walk
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The class starts at the school, visits the museum next, and finishes at the library.
+        - type: order
+          id: route
+          evidence: guided
+          prompt: "Put the phrases in the order of the walk."
+          items:
+            - { id: lib, text: "{w:ila-maktaba}" }
+            - { id: start, text: "{w:min-madrasa}" }
+            - { id: museum, text: "{w:fi-mathaf}" }
+          orders:
+            - [start, museum, lib]
+          why: "The walk leaves the school, is in the museum next, and goes to the library at the end."
+          hint: "First find where the class leaves from."
+    - id: draft
+      title: Write three labels
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: labels
+          prompt: "Write or say three labels: one with in or on, one with from and one with to."
+          model: |
+            {w:ala-tawila}.
+
+            {w:min-mathaf}.
+
+            {w:ila-maktaba}.
+          criteria:
+            - "One label uses in or on."
+            - "One label uses from and one uses to."
+            - "Each label matches its picture."
+    - id: check
+      title: Check the endings
+      minutes: 5
+      blocks:
+        - type: choice
+          id: endings
+          evidence: independent
+          prompt: "A new label puts {w:min} before the word for school, but the noun is written as {w:al-madrasa}. What do you fix? (Before al-, min is also read mina.)"
+          options:
+            - { id: ok, text: "Change the last sound of the noun from -u to -i.", correct: true, feedback: "Yes. A noun after a preposition takes -i." }
+            - { id: prep, text: "Change the preposition and keep the noun's ending.", feedback: "From is the right idea for a starting point. The ending is the problem." }
+            - { id: art, text: "Remove the al- and keep the rest of the noun.", feedback: "al- means the and can stay. Look at the other end." }
+          unsure: "Which part of the phrase comes after the preposition?"
+          hint: "Read the last sound of the noun."
+          retry:
+            prompt: "Another one. A label should say: to the market. Which phrase do you choose?"
+            options:
+              - { id: ok, text: "{w:ila-suq}", correct: true, feedback: "Yes. To, and the noun ends in -i." }
+              - { id: alone, text: "{w:as-suq}", feedback: "This is only the market, with no preposition." }
+              - { id: lib, text: "{w:ila-maktaba}", feedback: "This goes to the library, not the market." }
+  product: "Three labels with prepositions, with the noun ending -i underlined."
+  self_check:
+    - "Each label has a preposition before its noun."
+    - "Every noun after a preposition ends in -i."
+    - "From is used for the start and to for the goal."
+  paper: "Draw the room, the table and two buildings on a sheet. Write one label beside each and underline the ending of every noun after a preposition."
+checks:
+  a:
+    id: ar-g07.u4.ca
+    title: Check A
+    items:
+      - id: ar-g07.u4.ca.1
+        goal: ar-g07.u4.o3
+        kind: recall
+        rationale: "Recall of the ending after a preposition, from lesson 15."
+        type: choice
+        prompt: "What happens to the last sound of a noun with al- when a preposition comes before it?"
+        options:
+          - { id: i, text: "It is read with -i, showing the genitive case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
+          - { id: u, text: "It keeps -u, as when it stands alone.", feedback: "This is the form on its own. A preposition changes it." }
+          - { id: none, text: "It loses its last sound and stops short.", feedback: "The noun keeps an ending. Think which vowel it takes." }
+        unsure: "Compare the word for museum on its own and after in."
+        hint: "Which vowel follows a preposition?"
+      - id: ar-g07.u4.ca.2
+        goal: ar-g07.u4.o4
+        kind: meaning
+        rationale: "Meaning of li, from lesson 16."
+        type: choice
+        prompt: "What does {w:lit-talib} mean?"
+        options:
+          - { id: for, text: "For the student.", correct: true, feedback: "Yes. li means to or for, joined to the next word." }
+          - { id: with, text: "With the student.", feedback: "Going together is maʿa. This word begins with li." }
+          - { id: from, text: "From the student.", feedback: "From is a different word, min. This phrase begins with li." }
+        unsure: "Look at the small word joined to the front."
+        hint: "Which idea does li carry?"
+      - id: ar-g07.u4.ca.3
+        goal: ar-g07.u4.o1
+        kind: source
+        show: "q:67:15"
+        rationale: "Matches the word in in the verse's English meaning to the course word, from lesson 13. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning says to walk in the paths of the earth. Which word from this unit carries the idea of in?"
+        options:
+          - { id: fi, text: "{w:fi}", correct: true, feedback: "Yes. It means in." }
+          - { id: ala, text: "{w:ala}", feedback: "This means on. The English here says in." }
+          - { id: min, text: "{w:min}", feedback: "This means from, which marks a starting point." }
+        unsure: "Which of the three means in?"
+        hint: "Read the small English word before paths."
+      - id: ar-g07.u4.ca.4
+        goal: ar-g07.u4.o2
+        kind: apply
+        rationale: "Application of from and to, from lesson 14, to a new walk."
+        type: choice
+        prompt: "A visitor leaves the museum for the library. Which phrase says where the visitor starts?"
+        options:
+          - { id: ok, text: "{w:min-mathaf}", correct: true, feedback: "Yes. From the museum." }
+          - { id: goal, text: "{w:ila-maktaba}", feedback: "This says where the visitor is going." }
+          - { id: in, text: "{w:fi-mathaf}", feedback: "This says in the museum. It does not say the walk starts there." }
+        unsure: "Which word means from?"
+        hint: "Find the start, then its word."
+      - id: ar-g07.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, keeping -u after a preposition."
+        type: choice
+        prompt: "A pupil puts {w:ala} before the noun for table but leaves the noun with -u. Which change is needed?"
+        options:
+          - { id: ok, text: "Give the noun the ending -i instead of -u.", correct: true, feedback: "Yes. The noun follows a preposition." }
+          - { id: word, text: "Put a different preposition and keep the -u.", feedback: "A different preposition would still need -i after it." }
+          - { id: order, text: "Move the noun in front of the preposition.", feedback: "The preposition comes first, then the noun. The ending is the problem." }
+        unsure: "What does a preposition do to the noun after it?"
+        hint: "Look at the last sound."
+  b:
+    id: ar-g07.u4.cb
+    title: Check B
+    items:
+      - id: ar-g07.u4.cb.1
+        goal: ar-g07.u4.o4
+        kind: recall
+        rationale: "Recall of the joined prepositions, from lesson 16."
+        type: choice
+        prompt: "Which pair of words is written joined to the word that follows?"
+        options:
+          - { id: bl, text: "{w:bi} and {w:li}", correct: true, feedback: "Yes. Both are written stuck to the next word." }
+          - { id: fa, text: "{w:fi} and {w:ala}", feedback: "These are written as separate words." }
+          - { id: mm, text: "{w:min} and {w:maa}", feedback: "These stand as separate words in this course's phrases." }
+        unsure: "Think of the pen and the student phrases."
+        hint: "Which words begin those phrases?"
+      - id: ar-g07.u4.cb.2
+        goal: ar-g07.u4.o1
+        kind: meaning
+        rationale: "Meaning of ʿalā, from lesson 13."
+        type: choice
+        prompt: "What does {w:ala-tawila} mean?"
+        options:
+          - { id: on, text: "On the table.", correct: true, feedback: "Yes. ʿalā means on." }
+          - { id: in, text: "In the table.", feedback: "In is fī. This phrase begins with ʿalā." }
+          - { id: to, text: "To the table.", feedback: "To is ilā. Look at the first word of the phrase." }
+        unsure: "Look at the first word."
+        hint: "Which idea does that word carry?"
+      - id: ar-g07.u4.cb.3
+        goal: ar-g07.u4.o2
+        kind: source
+        show: "q:67:19"
+        rationale: "Uses the word marked in the verse's English meaning as towards to choose a course phrase with the same direction, from lesson 14. It does not ask what the verse means."
+        type: choice
+        prompt: "The word {w:q-ila} has a sense of at or towards. Which course phrase uses it for where a walk goes?"
+        options:
+          - { id: ok, text: "{w:ila-suq}", correct: true, feedback: "Yes. It begins with the word for to and names a goal." }
+          - { id: from, text: "{w:min-madrasa}", feedback: "This begins with from, which names a start." }
+          - { id: on, text: "{w:ala-tawila}", feedback: "This says on the table. It does not say where a walk goes." }
+        unsure: "Which phrase starts with a word that points towards a place?"
+        hint: "Compare the first word of each phrase with the marked word."
+      - id: ar-g07.u4.cb.4
+        goal: ar-g07.u4.o3
+        kind: apply
+        rationale: "Application of lesson 15 to choosing the right form."
+        type: choice
+        prompt: "You want to say in the room. Which phrase has both the right preposition and the noun ending -i?"
+        options:
+          - { id: ok, text: "{w:fi-ghurfa}", correct: true, feedback: "Yes. In, and the noun ends in -i." }
+          - { id: alone, text: "{w:al-ghurfa}", feedback: "This is the room on its own, with no preposition." }
+          - { id: other, text: "{w:fi-mathaf}", feedback: "The form is right, but it names the museum." }
+        unsure: "Which phrase has in and the room?"
+        hint: "Check the noun and the small word."
+      - id: ar-g07.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a new preposition."
+        type: choice
+        prompt: "A pupil puts {w:maa} before the word for guide but copies the noun as it looked alone, ending -u. What should they do?"
+        options:
+          - { id: ok, text: "End the noun with -i, because it follows maʿa.", correct: true, feedback: "Yes. maʿa is a preposition here, so the noun takes -i." }
+          - { id: keep, text: "Keep -u, because a guide is a person, not a place.", feedback: "Whether it is a person or a place does not matter. The preposition decides." }
+          - { id: swap, text: "Swap maʿa for bi, and then keep the -u ending.", feedback: "bi would also need -i after it, and it would change the meaning." }
+        unsure: "Is there a preposition before the noun?"
+        hint: "Prepositions all treat the noun the same way."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }

@@ -1,0 +1,139 @@
+id: ih-g11.u1.l1
+unit: ih-g11.u1
+number: 1
+slug: document-and-later-account
+title: A document and a later account
+question: "What is a document, and what is a later account?"
+outcome:
+  id: ih-g11.u1.o1
+  can: tell a document from a later account and say what each one can show
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: document, term: document, plain: "here, a text made at the time, as part of the thing that was happening" }
+  - { id: account, term: later account, plain: "a text in which someone describes or judges events afterwards" }
+  - { id: source, term: source, plain: "anything we use to find out about the past" }
+sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847", "q:17:36"]
+
+steps:
+  - id: open
+    title: Two pieces of paper
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two fictional pupils find two old texts about the city of Algiers. One was agreed in 1830 (about 1246 AH, converted). The other was written in 1847 (about 1263 AH, converted).
+
+          "They are both old," says one, "so they tell us the same kind of thing."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: One text was agreed on a certain day. The other was written seventeen years later. What would you expect?
+        options:
+          - { id: differ, text: "They may answer different questions, so we should read each for what it is.", correct: true, feedback: "That is the idea of this lesson. When and why a text was made shapes what it can tell us." }
+          - { id: later, text: "The later text must be better, because its writer knew how things turned out.", feedback: "A later writer may know more about results. The writer can also miss things, or argue for a view. Later does not mean better." }
+          - { id: same, text: "Both texts must say the same, because they concern the same city.", feedback: "Two texts about one place can have different writers, dates and aims. Check what each one says." }
+        unsure: "Think of a plan for a school trip and a report written long after the trip. What is each for?"
+        hint: "Ask what each writer was doing when the text was made."
+
+  - id: read
+    title: Two kinds of source
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          A *source* is anything we use to find out about the past. This course often uses two kinds.
+
+          A *document*, as this course uses the word, was made at the time, as part of what was happening. A later report is also a document in the wider sense, so we call it an account. The first text is an agreement of 5 July 1830 between the French command and the Dey of Algiers, the city's ruler. It is called a capitulation, which means a surrender on agreed terms. It shows what was written down as agreed. It does not show what happened next.
+
+          A *later account* describes or judges events afterwards. The second text is a report of 1847 by Alexis de Tocqueville, a French writer who supported French rule. It shows what he claimed and judged. It does not prove that every claim is right.
+
+          Neither kind wins automatically. Each one answers its own questions.
+      - type: gloss
+        term: source
+      - type: gloss
+        term: document
+      - type: gloss
+        term: account
+      - type: figure
+        asset: ih-g11-u1-two-sources
+      - type: example
+        title: A worked example
+        setup: "You hold the agreement of 1830 and ask two questions."
+        moves:
+          - { label: What was promised, text: "The document can answer: it is the written agreement itself." }
+          - { label: Was it carried out, text: "The document cannot answer. It was made before what followed. Other evidence is needed." }
+      - type: more
+        title: Where these texts come from
+        source: "w:capitulation-algiers-1830"
+        text: |
+          The course reads the agreement in French, as printed in a magazine in 1830, through a modern online copy. The English given in this course is the school's own translation.
+      - type: more
+        title: About the report
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          Tocqueville lived from 1805 to 1859. He was a French deputy. In 1847 he presented this report to the Chamber of Deputies on behalf of a parliamentary commission.
+
+  - id: try
+    title: Sort the questions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: questions
+        evidence: guided
+        prompt: Which text should you open first to answer each question?
+        categories:
+          - { id: doc, label: "The 1830 agreement" }
+          - { id: rep, label: "The 1847 report" }
+        items:
+          - { id: i1, text: "What words were agreed about religion in 1830?", category: doc, feedback: "The agreement holds the words themselves." }
+          - { id: i2, text: "What did one French writer later think about French rule's effects?", category: rep, feedback: "This asks for a later writer's judgement." }
+          - { id: i3, text: "On what day were the terms of surrender dated?", category: doc, feedback: "The document carries its date, 5 July 1830." }
+          - { id: i4, text: "What did someone say in 1847 had happened to schools?", category: rep, feedback: "This asks what was said in 1847, so read the report." }
+        hint: "Ask of each question: is it about the agreed words, or about what someone said later?"
+
+  - id: verse
+    title: Know before you follow
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse is not about these two texts. We take one idea from it: before you say that something happened, ask what you actually know and how you know it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional town, two papers survive about a market. One is a signed agreement saying the market will open on Fridays. The other is a letter written thirty years later, saying the market was always busy.
+      - type: choice
+        id: market
+        evidence: independent
+        prompt: Which statement is best supported?
+        options:
+          - { id: agreed, text: "Friday opening was agreed; the letter gives one later writer's view of how busy it was.", correct: true, feedback: "Yes. Each paper is used for what it can show, and neither is stretched." }
+          - { id: opened, text: "The market opened every Friday, since an agreement was signed saying that it would.", feedback: "A signature shows that something was agreed. It does not record what people did on later Fridays." }
+          - { id: busy, text: "The market was busy, since the writer had thirty years in which to learn the truth.", feedback: "Time does not settle it. We do not know how the writer learned this or why the letter was written." }
+        unsure: "Say what each paper is. Then ask what it was made to do."
+        hint: "For each claim, ask which paper could show it, and whether that paper was made to."
+        retry:
+          prompt: "Another one. A fictional club's written rule says every member may borrow a lamp. A memoir written long after says borrowing was hard. What is supported?"
+          options:
+            - { id: both, text: "The rule gave members a right to borrow; one later writer says it was hard in practice.", correct: true, feedback: "Yes. The rule and the memory are kept apart, and the memory stays attributed to its writer." }
+            - { id: easy, text: "Borrowing was easy, because the written rule gave that right to every member.", feedback: "A right on paper does not show how things went in practice." }
+            - { id: never, text: "The rule was never followed, because a memoir says that borrowing was hard.", feedback: "Hard is not the same as never, and one writer is not a full record." }
+
+recall:
+  - { id: ih-g11.u1.l1.r1, q: "What can an agreement made at the time show, and what can it not show alone?", a: "It can show what was written down as agreed. It cannot show alone whether the agreement was carried out." }
+  - { id: ih-g11.u1.l1.r2, q: "What is a later account?", a: "A text in which someone describes or judges events afterwards. It shows that writer's claims, which need checking." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in half. Head one side "Agreement, 1830" and the other "Report, 1847". Under each, write who made it, what it can show and what it cannot show alone. Then write one question for each side.

@@ -1,0 +1,133 @@
+id: hd-g12.u5.l18
+unit: hd-g12.u5
+number: 18
+slug: what-a-chain-can-raise
+title: What a chain can raise
+question: Why might careful scholars judge a report differently?
+outcome:
+  id: hd-g12.u5.o18
+  can: name points a chain can raise while keeping them apart from any scholar's unstated reasons
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: chain, term: chain, plain: "the line of people who passed a report on, one to the next" }
+  - { id: route, term: route, plain: "one path by which a report is passed on" }
+sources: ["h:tirmidhi-2317", "h:tirmidhi-2318"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq reads that two scholars gave different labels to one report. "One of them was careless," he says. His friend Amira asks what a careful reader could weigh in a chain.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do different labels show that someone was careless?
+        options:
+          - { id: no, text: "No. Careful people can weigh a chain differently.", correct: true, feedback: "Good first thought. The lesson looks at what there is to weigh." }
+          - { id: yes, text: "Yes. Two careful people would always end up agreeing.", feedback: "Careful work on hard questions can end in different places." }
+          - { id: cannot, text: "No, because the labels mean nothing at all.", feedback: "The labels are each scholar's judgement. They do mean something, even when they differ." }
+        unsure: "Think of two careful teachers marking one hard essay."
+        hint: "Ask whether being careful guarantees agreeing."
+
+  - id: read
+    title: Read two chains
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-2317"
+        teach_heading: The first chain
+        teach: |
+          Jami al-Tirmidhi 2317 reaches back through al-Zuhri and Abu Salamah to Abu Hurayrah. It says that leaving what does not concern one is part of the excellence of a person's Islam. Al-Tirmidhi calls it unusual, knowing it from Abu Salamah from Abu Hurayrah only this way.
+      - type: source
+        ref: "h:tirmidhi-2318"
+        teach_heading: The second chain
+        teach: |
+          Number 2318 gives the same teaching from Ali ibn al-Husayn, a man of a later generation, who names no Companion. Al-Tirmidhi says others report it this way, that to him this is more correct than the first chain.
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: route
+      - type: figure
+        asset: hd-g12-u5-two-chains
+      - type: text
+        text: |
+          Points a chain can raise: how many routes are known, whether a Companion is named, and whether other reports support it. For 2318 the dataset records that Ahmad Shakir calls it sound because of other supports, al-Albani sound, Bashar Awwad Maruf fair and Zubayr Ali Zai weak.
+
+          For most labels we do not have the reasons. Do not put a reason into a scholar's mouth.
+      - type: example
+        title: A worked example
+        setup: "Amira writes what she can and cannot say about 2318."
+        moves:
+          - { label: Seen, text: "No Companion is named in this chain." }
+          - { label: Stated, text: "Ahmad Shakir's recorded remark mentions other supports." }
+          - { label: Not known, text: "Why Zubayr Ali Zai calls it weak is not given in what I read." }
+
+  - id: try
+    title: Sort what we know
+    minutes: 4
+    blocks:
+      - type: sort
+        id: know-sort
+        evidence: guided
+        prompt: "Is each statement given in what this lesson cites, or a guess?"
+        categories:
+          - { id: given, label: Given in the sources }
+          - { id: guess, label: A guess }
+        items:
+          - { id: one, text: "Al-Tirmidhi knows 2317 from Abu Salamah only by this route.", category: given, feedback: "This is his own remark." }
+          - { id: comp, text: "The chain of 2318 names no Companion.", category: given, feedback: "The report's chain as cited stops with a later man." }
+          - { id: why, text: "Zubayr Ali Zai calls 2318 weak because no Companion is named.", category: guess, feedback: "It may sound likely, but the record gives the label and not this reason." }
+          - { id: supp, text: "Ahmad Shakir calls 2318 sound because of other supports.", category: given, feedback: "His recorded label means sound through other supports; what they are and how he weighed them was not read." }
+          - { id: same, text: "Al-Albani had the same reason as Ahmad Shakir.", category: guess, feedback: "The same label does not show the same reason." }
+        hint: "Ask: was this written down, or did someone fill a gap?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I can see why it is weak: it has a gap." Seeing that a name is missing is not the same as grading. Grading is a trained skill, and you have only a little of the evidence in front of you. Say what you see, and leave the label to its owner.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A listener asks Samir why scholars differ over 2318. Which answer keeps to what he knows?"
+        options:
+          - { id: keep, text: "\"A chain can raise questions, such as a Companion not being named; I know only some stated reasons.\"", correct: true, feedback: "Yes. It offers a real point and marks where knowledge stops." }
+          - { id: gap, text: "\"The ones who call it weak saw the missing Companion, and the others must have overlooked it.\"", feedback: "Both halves are guesses about what people noticed." }
+          - { id: easy, text: "\"They differ because grading is only opinion, so any label is as good as any other.\"", feedback: "Grading is skilled judgement. Differences do not make it empty." }
+          - { id: pick, text: "\"Al-Tirmidhi calls this chain more correct, so it must be the sound one and the question is closed.\"", feedback: "More correct than another chain is not the same as a closed question." }
+        reason:
+          prompt: Why mark where knowledge stops?
+          options:
+            - { id: fair, text: "So no one is given a reason they may not hold.", correct: true, feedback: "Yes. It is fair to the scholar and honest with the listener." }
+            - { id: safe, text: "So that nobody can ever ask a further question.", feedback: "An honest limit invites further questions." }
+            - { id: short, text: "So that the answer is as short as it can be.", feedback: "Shortness is not the aim." }
+        unsure: "Which answer adds a reason that no source gave?"
+        hint: "Look for invented motives, and for judgements in Samir's own voice."
+        retry:
+          prompt: "Another one. Lina is asked about al-Tirmidhi's remark on 2317. Which answer keeps to it?"
+          options:
+            - { id: route, text: "\"He calls it unusual: from Abu Salamah from Abu Hurayrah he knows only this route.\"", correct: true, feedback: "Yes. It reports his remark with its limit." }
+            - { id: odd, text: "\"He means that the teaching itself is strange and that readers should doubt what it says.\"", feedback: "Unusual here is about the route he knows, not about the idea being odd." }
+            - { id: only, text: "\"He means that nobody anywhere has passed on this teaching by any other path.\"", feedback: "He speaks of one stretch of the chain, and 2318 itself gives another path." }
+
+recall:
+  - { id: hd-g12.u5.l18.r1, q: "Name two points a chain can raise.", a: "For example, how many routes are known, and whether a Companion is named. Other supports are another." }
+  - { id: hd-g12.u5.l18.r2, q: "What is missing in the chain of Tirmidhi 2318?", a: "A Companion between Ali ibn al-Husayn, a man of a later generation, and Prophet Muhammad." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the two chain sketches onto paper, names only. Under each write one thing you see and one thing you do not know. Do not write a label of your own.

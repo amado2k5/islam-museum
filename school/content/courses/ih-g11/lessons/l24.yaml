@@ -1,0 +1,133 @@
+id: ih-g11.u6.l24
+unit: ih-g11.u6
+number: 24
+slug: what-the-records-leave-out
+title: What the records leave out
+question: What do records about women leave out?
+outcome:
+  id: ih-g11.u6.o4
+  can: identify silences in a record about women and say them without guessing
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
+terms:
+  - { id: silence, term: silence, plain: "something a source does not say" }
+  - { id: conjecture, term: conjecture, plain: "a sensible guess that has not been proved" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A blank in the story
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up family album shows a woman who ran a village class. The caption gives her name and the year she began. It says nothing about her pupils. Sami wants to write that she had fifty.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Sami write about the number of pupils?
+        options:
+          - id: notsaid
+            text: That the caption does not say how many pupils there were.
+            correct: true
+            feedback: "Yes. A blank can be stated. It should not be filled by a guess."
+          - id: fifty
+            text: That she had about fifty, since village classes are often that size.
+            feedback: "A common size elsewhere is not evidence about this class."
+          - id: none
+            text: That she had no pupils, since none are mentioned.
+            feedback: "Not being mentioned does not show that nobody was there."
+        unsure: "What does the caption say, and what does it leave blank?"
+        hint: "Ask whether a missing fact is the same as a fact."
+
+  - id: read
+    title: Read for the silences
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Records about the two women in this unit have *silences*. Nana Asma'u's record gives the year of her birth but no month or day. It gives her death as 1864, while one biography's title gives 1865. It describes her teachers but does not give their number or how many women learned from them.
+      - type: text
+        text: |
+          Rokeya Sakhawat Hossain's record gives her birthday as 9 December 1880, but says one account treats the date as *conjecture*, because it was not written down then. It gives the first pupils at her school, five and then eight. It does not give their names, or what they thought of the school.
+
+          A silence is not proof that something did not happen. It marks where you need another source.
+      - type: text
+        text: "Why do records leave things out? Sometimes nobody wrote them down. Sometimes a later writer chose what seemed important to include. Sometimes the writing was lost. These are possibilities, and you should not pick one for a particular gap without evidence. What you can do is separate three kinds of sentence: what the record says, what it does not say, and what you guess. Only the first two belong on a museum card."
+      - type: gloss
+        term: silence
+      - type: gloss
+        term: conjecture
+      - type: more
+        title: What the museum records say
+        text: "Museum records person/nana-asmau and person/rokeya-sakhawat-hossain. The one biography title is Jean Boyd, The Caliph's Sister: Nana Asma'u 1793-1865 (1989). Other books may hold details these records do not."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Write a silence honestly: how many women learned from Asma'u?"
+        moves:
+          - { label: What is shown, text: "Her teachers travelled and taught women at home." }
+          - { label: The silence, text: "The record gives no number." }
+          - { label: How to say it, text: "\"The museum record does not say how many women they taught.\"" }
+          - { label: Next, text: "Ask which other source might count them." }
+
+  - id: try
+    title: Shown, silent or guessed
+    minutes: 5
+    blocks:
+      - type: sort
+        id: silent
+        evidence: guided
+        prompt: Sort each sentence.
+        categories:
+          - { id: shown, label: The reading gives it }
+          - { id: silent, label: The reading is silent }
+        items:
+          - { id: five, text: "Rokeya's school started with five pupils.", category: shown, feedback: "The reading gives this number." }
+          - { id: names, text: "The names of the first five pupils.", category: silent, feedback: "No names are given." }
+          - { id: birthday, text: "A birthday given for Rokeya.", category: shown, feedback: "The reading gives 9 December 1880, with a caution about it." }
+          - { id: count, text: "How many women Asma'u's teachers taught.", category: silent, feedback: "No number is given." }
+          - { id: views, text: "What the pupils thought of Rokeya's school.", category: silent, feedback: "The record does not report their views." }
+        hint: "Look for the sentence that gives it. If none does, it is silent."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up museum card says, "Ona Reyes taught weaving to girls from 1921." No other line mentions her.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which addition to the card is honest?
+        options:
+          - id: gap
+            text: "The card does not say how long she taught or how many girls she taught."
+            correct: true
+            feedback: "Yes. It names the gaps and adds nothing."
+          - id: long
+            text: "She taught for the rest of her life, as dedicated teachers do."
+            feedback: "This fills a gap with a picture of what teachers do."
+          - id: few
+            text: "Only a few girls learned, or the card would give a number."
+            feedback: "A missing number does not show that the number was small."
+        unsure: "Which of these adds no new fact?"
+        hint: "Check whether the sentence states a gap or fills one."
+        retry:
+          prompt: "Another one. A card says, \"A women's reading circle met in the town in 1930.\" What is honest?"
+          options:
+            - { id: say, text: "The card does not say who led it or how often it met.", correct: true, feedback: "Yes. These gaps are real and stated as gaps." }
+            - { id: weekly, text: "It met every week, as circles usually do.", feedback: "Usual habits elsewhere do not show this circle's habit." }
+            - { id: once, text: "It met only once, since only one year is given.", feedback: "One year on a card does not give a count of meetings." }
+
+recall:
+  - { id: ih-g11.u6.l24.r1, q: "What is a silence in a source?", a: "Something the source does not say." }
+  - { id: ih-g11.u6.l24.r2, q: "Does a silence show that something did not happen?", a: "No. It shows that this source does not tell, so another source is needed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose Asma'u or Rokeya. Write three sentences beginning "The record says" and three beginning "The record does not say". Check each against the lesson.

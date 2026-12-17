@@ -1,0 +1,132 @@
+id: ar-g06.u5.l20
+unit: ar-g06.u5
+number: 20
+slug: museum-places
+title: "Signs for the museum"
+question: "Which places are in a museum?"
+outcome:
+  id: ar-g06.u5.o20
+  can: "name six places in a museum and say which of them use a ma- mould"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
+terms:
+  - { id: plan, term: floor plan, plain: "a drawing of rooms as if seen from above" }
+sources: ["w:hava-dictionary", "w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A plan with no names
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend has drawn a paper museum. It has a way in, a way out and six rooms. None of them has a name yet.
+
+          You will write the signs in Arabic.
+      - type: figure
+        asset: ar-u5-floor-plan
+      - type: gloss
+        term: plan
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do you think every place word in a museum starts with ma?
+        options:
+          - { id: no, text: "No. Some place words have a different shape.", correct: true, feedback: "Yes. The ma moulds are one way to name a place. Other words name places too." }
+          - { id: yes, text: "Yes. A word cannot name a place without ma.", feedback: "The word bayt, a house, names a place and has no ma." }
+          - { id: none, text: "No. Museum words never start with ma.", feedback: "Some do. The Arabic word for museum is one of them." }
+        unsure: "Think of a place word you know, such as the word for house."
+        hint: "Test the idea against a word for a place that you already know."
+  - id: read
+    title: Six places
+    minutes: 5
+    blocks:
+      - type: words
+        title: Places in a museum
+        entries: [mathaf, qaa, ghurfa, madkhal, makhraj, maktaba]
+      - type: text
+        text: |
+          Here are six words for signs. A museum is {w:mathaf}. Inside are halls, rooms, an entrance, an exit and perhaps a library.
+
+          Four of the six words begin with ma: the museum, the entrance, the exit and the library. The words for hall and room do not. A place does not need a ma mould.
+
+          The museum word has the root t-ḥ-f. The same root gives {w:u5-tuhfa}, "a rare, precious object".
+
+          To name a place, use {w:hadha} or {w:hadhihi}. To ask for it, use {w:ayna}, "where", and put al, "the", before the noun.
+      - type: example
+        title: A worked example
+        setup: "Make one sign and one question."
+        moves:
+          - { label: Sign, text: "{w:u5-hadhihi-qaa}. The hall word is a feminine noun, with the round ta as a clue, so it takes hādhihi." }
+          - { label: Sign, text: "{w:u5-hadha-madkhal}. The entrance word is a masculine noun." }
+          - { label: Question, text: "{w:u5-ayna-makhraj}" }
+      - type: more
+        title: Where these words come from
+        text: "J. G. Hava's dictionary (1899), page 54, gives the word for museum. G. W. Thatcher's grammar (1911) gives the hall word on page 441 and the room word on page 79. The entrance and exit words were built from the place mould and then found in Wiktionary."
+        source: "w:hava-dictionary"
+      - type: more
+        title: The place mould
+        text: "Page 240 of Thatcher's grammar describes the ma moulds and their exceptions."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Label the plan
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A floor plan shows rooms from above. It does not show a real place here. Use it to practise signs. For each space, pick a word, then choose "this" to match it.
+
+          Some words are easy to mix up. The entrance is where people come in. The exit is where they go out. Their roots tell you which is which: d-kh-l is about entering, and kh-r-j is about going out.
+      - type: sort
+        id: mould
+        evidence: guided
+        prompt: Sort the place words by how they begin.
+        categories:
+          - { id: ma, label: "Begins with ma" }
+          - { id: other, label: "Does not" }
+        items:
+          - { id: s1, text: "madkhalun (entrance)", category: ma, feedback: "Ma, then the root d-kh-l." }
+          - { id: s2, text: "qāʿatun (hall)", category: other, feedback: "It begins with q." }
+          - { id: s3, text: "matḥafun (museum)", category: ma, feedback: "Ma, then the root t-ḥ-f." }
+          - { id: s4, text: "ghurfatun (room)", category: other, feedback: "It begins with gh, which is one Arabic letter." }
+        hint: "Look only at the first two Latin letters."
+      - type: choice
+        id: label
+        evidence: guided
+        prompt: "On the plan, room 5 is at the way in. Which label fits the way in?"
+        options:
+          - { id: in, text: "madkhalun", correct: true, feedback: "Yes. It comes from the root about entering." }
+          - { id: out, text: "makhrajun", feedback: "This is the exit, from the root about going out. It belongs at the way out." }
+          - { id: lib, text: "maktabatun", feedback: "That is a library. The way in needs the entrance word." }
+        unsure: "Which root is about entering: d-kh-l or kh-r-j?"
+        hint: "Match the action people do there to a root."
+  - id: transfer
+    title: Help a visitor
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A visitor asks questions, and a guide answers. To ask, begin with "where". To answer, point and name the place. A guide can say the sign sentence aloud at the door. Practise both parts, and remember that the course cannot check how you sound.
+      - type: choice
+        id: visitor
+        evidence: independent
+        prompt: "A visitor wants to borrow a book from the museum's reading place. Which question should the visitor ask?"
+        options:
+          - { id: lib, text: "{w:u5-ayna-maktaba}", correct: true, feedback: "Yes. It asks where the library is." }
+          - { id: exit, text: "{w:u5-ayna-makhraj}", feedback: "This asks for the exit. The visitor wants books." }
+          - { id: this, text: "{w:u5-hadhihi-maktaba}", feedback: "This says \"this is a library\". It is not a question." }
+        unsure: "You need the word for \"where\" and the word for the right place."
+        hint: "Decide first: is the visitor telling or asking?"
+        retry:
+          prompt: "A new one. The visitor wants to leave. Which question should the visitor ask?"
+          options:
+            - { id: exit, text: "{w:u5-ayna-makhraj}", correct: true, feedback: "Yes. It asks where the exit is." }
+            - { id: in, text: "{w:u5-hadha-madkhal}", feedback: "This says \"this is an entrance\". It is not a question about leaving." }
+            - { id: lib, text: "{w:u5-ayna-maktaba}", feedback: "This asks for the library." }
+recall:
+  - { id: ar-g06.u5.l20.r1, q: "Name the Arabic words for museum, entrance and exit.", a: "matḥafun, madkhalun and makhrajun." }
+  - { id: ar-g06.u5.l20.r2, q: "Name one place word without a ma mould.", a: "qāʿatun, a hall, or ghurfatun, a room." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a plan with six rooms, a way in and a way out. Write a sign in Latin letters at the way in, the way out and in three rooms. Underline the signs that begin with ma. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check your signs. Do not send recordings or personal details to strangers online.

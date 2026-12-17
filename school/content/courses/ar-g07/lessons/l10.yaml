@@ -1,0 +1,147 @@
+id: ar-g07.u3.l10
+unit: ar-g07.u3
+number: 10
+slug: one-verb-before-many
+title: One verb before many
+question: Why is the verb singular before a plural?
+outcome:
+  id: ar-g07.u3.o2
+  can: choose a singular verb when the verb comes before a plural subject
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: singular, term: singular, plain: "the form for one" }
+  - { id: plural, term: plural, plain: "the form for a group" }
+  - { id: feminine, term: feminine, plain: "the form used with she, and with a female subject" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A visitor book entry
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum guide writes a short note: a group of students went into the hall. The note begins with the action. The guide knows there are many students, so he wants to write the verb for they.
+      - type: words
+        title: Two forms of went
+        entries: [dhahaba, dhahabu]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The sentence starts with the verb, and {w:at-tullab} comes after it. Which verb do you think goes first?"
+        options:
+          - { id: one, text: "{w:dhahaba}, the form used for he.", correct: true, feedback: "Good guess. When the verb comes first, it stays in the singular. The next step shows the pattern." }
+          - { id: many, text: "{w:dhahabu}, the form used for they.", feedback: "That matches the number of people, which is a sensible idea. But the verb stands before its subject here, and that changes what happens." }
+          - { id: she, text: "{w:dhahabat}, the form used for she.", feedback: "This is the she form. at-tullab is a group with males, so it is not the form to try here." }
+        unsure: "Think about where the verb stands: before the students or after them."
+        hint: "Ask where the verb stands before you count the people."
+
+  - id: read
+    title: The verb waits in the singular
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          When the verb comes **before** its subject, it stays **singular**, even if the subject is **plural**. The sentence still tells you there are many, because the subject says so.
+
+          The ending that shows the number on the verb waits for a different order. Why is the verb singular here? Because it comes first. That is the pattern of Arabic sentences in this course. This lesson does not explain how the language came to work like this.
+      - type: gloss
+        term: singular
+      - type: gloss
+        term: plural
+      - type: text
+        text: |
+          Which singular? With **at-tullab**, a group with males, use the he form, such as {w:dhahaba}. With **at-talibat**, female students standing right after the verb, use the she form, such as {w:dhahabat}. This is the **feminine** form.
+
+          One female student takes the she form too. One male student takes the he form.
+      - type: gloss
+        term: feminine
+      - type: words
+        title: Four sentences, verb first
+        entries: [v-went-talib, v-went-taliba, v-went-tullab, v-went-talibat]
+      - type: text
+        text: |
+          In the last two sentences, many students went, yet the verb is singular. In *dhahabati* you can still see the -at of the she form inside the word. The extra i only joins it to the al- that follows.
+      - type: example
+        title: A worked example
+        setup: "The guide wants to write, verb first: the female students wrote."
+        moves:
+          - { label: Where is the verb, text: "It comes first, so it stays singular." }
+          - { label: Which singular, text: "The subject is female students right after it, so use the she form, {w:katabat}." }
+          - { label: Then the subject, text: "Put {w:at-talibat} after the verb. It carries the news that there are many." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives the rules of agreement between verb and subject. This course teaches only the patterns shown here."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Try the guide's note
+    minutes: 4
+    blocks:
+      - type: case
+        id: note
+        evidence: guided
+        prompt: "The guide starts a note with the verb: went, then at-tullab. Choose what he writes first and see what happens."
+        branches:
+          - { id: he, label: "Write {w:dhahaba}, the he form.", outcome: "This works. The verb comes first, so it stays singular. Then at-tullab says that there are many." }
+          - { id: they, label: "Write {w:dhahabu}, the they form.", outcome: "This is not the pattern. The they ending belongs to the order where the subject comes first. Change it to the he form." }
+          - { id: she, label: "Write {w:dhahabat}, the she form.", outcome: "This is the form to use before female students or one female student. at-tullab is a group with males, so choose the he form." }
+      - type: sort
+        id: which-singular
+        evidence: guided
+        prompt: "In a verb-first sentence, which verb form goes before each subject?"
+        categories:
+          - { id: he, label: He form }
+          - { id: she, label: She form }
+        items:
+          - { id: a, text: "{w:at-talib}", category: he, feedback: "One male student takes the he form." }
+          - { id: b, text: "{w:at-taliba}", category: she, feedback: "One female student takes the she form." }
+          - { id: c, text: "{w:at-tullab}", category: he, feedback: "A group with males: the verb before it uses the he form." }
+          - { id: d, text: "{w:at-talibat}", category: she, feedback: "Female students right after the verb take the she form." }
+        hint: "Ask: is the subject male or a group with males, or is it female?"
+
+  - id: repair
+    title: Count, then place
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          A common slip is to count the people and make the verb plural at once. Stop first and ask: where is the verb? If it stands before its subject, keep it singular. Counting matters in the other order.
+
+  - id: transfer
+    title: A library notice
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A library notice begins with the verb: the female students wrote. Which verb goes in front of {w:at-talibat}?"
+        options:
+          - { id: she, text: "{w:katabat}", correct: true, feedback: "Yes. It comes first, so it is singular, and it is the she form." }
+          - { id: they, text: "{w:katabu}", feedback: "This is the they form for a group with males. Here the verb comes first and the students are female." }
+          - { id: he, text: "{w:kataba}", feedback: "This is singular, but it is the he form. The subject is female students." }
+        reason:
+          prompt: Why does that form fit?
+          options:
+            - { id: ok, text: "The verb comes first, and a female plural follows right after.", correct: true, feedback: "Yes. First place means singular, and the female subject means the she form." }
+            - { id: count, text: "The writers are many, so the verb shows that they are many.", feedback: "In verb-first order the verb does not show the number. The subject shows it." }
+            - { id: past, text: "The action is over, so the verb takes the shortest form there is.", feedback: "The time of the action does not set the number of the verb here." }
+        unsure: "Ask where the verb stands, then whether the subject is female."
+        hint: "Ask two things: first or second, and male or female?"
+        retry:
+          prompt: "Another one, in the present. Verb first: the female students enter. Which verb goes in front of {w:at-talibat}?"
+          options:
+            - { id: she, text: "{w:she-enters}", correct: true, feedback: "Yes. The verb comes first, so it is singular, with the she form beginning ta-." }
+            - { id: theyf, text: "{w:theyf-enter}", feedback: "This is the they form for females. It belongs where the subject comes first." }
+            - { id: theym, text: "{w:they-enter}", feedback: "This is the they form for a group with males. It does not fit here." }
+
+recall:
+  - { id: ar-g07.u3.l10.r1, q: "What happens to a verb that stands before a named group of people?", a: "It stays singular. The subject after it tells you there are many." }
+  - { id: ar-g07.u3.l10.r2, q: "Which verb form stands before female students?", a: "The she form, the feminine singular." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a strip of paper write the Latin spelling of {w:at-talib}, {w:at-taliba}, {w:at-tullab} and {w:at-talibat}. In front of each, write the word for went that a verb-first sentence needs. Check each against {w:v-went-talib}, {w:v-went-taliba}, {w:v-went-tullab} and {w:v-went-talibat}.

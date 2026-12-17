@@ -1,0 +1,134 @@
+id: ih-g08.u1.l3
+unit: ih-g08.u1
+number: 3
+slug: writing-from-far-away
+title: A road described from a distance
+question: What can a book written from far away show?
+outcome:
+  id: ih-g08.u1.o3
+  can: "compare a book written from far away with an eyewitness account"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: compile, term: compile, plain: "to gather information from other books and people into one work" }
+  - { id: toponym, term: place name, plain: "the name a town, river or region is called by" }
+  - { id: fragment, term: fragment, plain: "a piece that has survived from a longer work" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A guide who never went
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina writes a careful leaflet about a distant island. She has never been there. She uses two travel books and asks a neighbour who grew up on the island.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Lina's leaflet show?
+        options:
+          - { id: gathered, text: "What her books and neighbour said, gathered into one place.", correct: true, feedback: "Yes. It can be useful, and it rests on what others saw." }
+          - { id: seen, text: "What Lina saw on the island with her own eyes.", feedback: "She has not been there, so there is no sight of hers to report." }
+          - { id: nothing, text: "Nothing at all, because she did not go there.", feedback: "Careful gathering can still pass on useful facts. We ask how she knew." }
+        unsure: "Where did Lina's information come from?"
+        hint: "Follow the information back to who first had it."
+
+  - id: read
+    title: Read about al-Bakri
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: compile
+      - type: gloss
+        term: toponym
+      - type: gloss
+        term: fragment
+      - type: text
+        text: |
+          Al-Bakri was a scholar of al-Andalus, born 432 AH (1041 CE) and died 487 AH (1094 CE). He wrote a book of roads and kingdoms. It gave distances between towns, and told of rulers and peoples. Only large pieces of it survive.
+
+          The Encyclopaedia of Islam, as the museum's record reports it, says that he seems never to have travelled in the East or even in North Africa. Yet he described North Africa in close detail. It also says he used earlier writers, so his work was *compiled*.
+      - type: text
+        text: |
+          Compare him with Ibn Battuta, who went along the road he described. Ibn Battuta can say what he met on one journey, on certain days. Al-Bakri could gather much more: many places, many roads, information from many people and years. But we cannot treat his lines as things he saw.
+
+          Neither kind is "better" for every question. Ask what you want to know, then ask how this writer could have known it. Al-Bakri's place names help with the lands south of the desert, as the record says.
+      - type: more
+        title: Where this comes from
+        text: "These facts about al-Bakri come from the Islam Museum record, which cites the Encyclopaedia of Islam. The school did not open that work."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Question: \"What did one traveller find in Taghaza?\" Which writer helps most?"
+        moves:
+          - { label: Need, text: "A sight of that village by someone who went." }
+          - { label: Ibn Battuta, text: "Says he passed through it, so he can report what he found." }
+          - { label: Al-Bakri, text: "Seems never to have travelled to North Africa, so he had to rely on others." }
+
+  - id: try
+    title: Which writer can say it
+    minutes: 3
+    blocks:
+      - type: choice
+        id: compare
+        evidence: guided
+        prompt: "Which statement about al-Bakri keeps to the record?"
+        options:
+          - { id: gathered, text: "He gathered information about places he apparently did not visit.", correct: true, feedback: "Yes. The record says he seems never to have travelled to North Africa, yet described it closely." }
+          - { id: walked, text: "He walked the roads he described and wrote down what he saw.", feedback: "The record says he seems never to have travelled there." }
+          - { id: useless, text: "His book is of no use because he used other writers.", feedback: "The record values his work, including his place names. Using others is a reason to ask where his facts came from." }
+        unsure: "Think of the word compiled. What does it say about where facts come from?"
+        hint: "Keep the word seems: the record is careful, and so should we be."
+
+  - id: repair
+    title: Do not give him eyes he did not have
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting sentence is "Al-Bakri saw these lands." Better: "Al-Bakri describes them, from information he gathered." The verb "describes" is honest about what we know.
+      - type: choice
+        id: verb
+        evidence: guided
+        prompt: "Which sentence should replace \"Al-Bakri watched caravans cross the desert\"?"
+        options:
+          - { id: desc, text: "Al-Bakri describes roads, though he seems not to have travelled there.", correct: true, feedback: "Yes. It says what he did and keeps the caution." }
+          - { id: saw, text: "Al-Bakri probably saw some caravans, since he wrote so much about roads.", feedback: "Writing much is not proof of going. The record gives no sight of his." }
+          - { id: none, text: "Al-Bakri wrote nothing about roads, since he did not travel.", feedback: "His book was a roadbook. It is the seeing that we cannot claim." }
+        unsure: "What can the record support: what he wrote, or what he saw?"
+        hint: "Pick the sentence that claims only what the record supports."
+
+  - id: new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: "A made-up question: \"Was the bridge at Mill Ford broken on the day of the fair?\" Which source would you look to first?"
+        options:
+          - { id: present, text: "A note from someone who crossed Mill Ford that day.", correct: true, feedback: "Yes. The question is about one day at one place, and that person was there." }
+          - { id: atlas, text: "A large gazetteer of bridges, gathered from many reports.", feedback: "It may be rich on many bridges, but it may not tell that day. Ask where its note came from." }
+          - { id: story, text: "A history written many years later about the whole region.", feedback: "It may mention the fair, yet its writer could not have looked at the bridge then." }
+        unsure: "Is the question about one day or about many places?"
+        hint: "Match the kind of question with who could have known it."
+        reason:
+          prompt: Why is it the best first source here?
+          options:
+            - { id: day, text: "It comes from someone at the place on that day.", correct: true, feedback: "Yes. The question is narrow, and this source was close to it." }
+            - { id: big, text: "It is the biggest and most detailed of the three.", feedback: "Size does not show that a source saw that day." }
+        retry:
+          prompt: "A new question: \"Which villages lie along the whole river?\" Which source is likely to help most?"
+          options:
+            - { id: gaz, text: "A gazetteer gathered from many people's reports.", correct: true, feedback: "Yes. A wide question suits a gathered work, and you still check where its facts came from." }
+            - { id: note, text: "A note from one person who crossed one bridge once.", feedback: "That note covers one crossing, not the whole river." }
+            - { id: wall, text: "A single old wall found beside the water.", feedback: "A wall shows something was built at one spot, not a list of villages." }
+
+recall:
+  - { id: ih-g08.u1.l3.r1, q: "What does the record say about al-Bakri's travels?", a: "He seems never to have travelled in the East or even North Africa, although he described North Africa closely." }
+  - { id: ih-g08.u1.l3.r2, q: "Why can a gathered book still be useful?", a: "It can bring together much information about many places, as long as we ask where each piece came from." }
+paper:
+  title: Two writers, one place
+  text: "Draw two columns, one for a traveller and one for a writer who stayed at home. Under each, list what they could know about a town and what they could not. Circle one question each would answer best."

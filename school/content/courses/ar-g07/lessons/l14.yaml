@@ -1,0 +1,134 @@
+id: ar-g07.u4.l14
+unit: ar-g07.u4
+number: 14
+slug: from-the-museum-to-the-library
+title: From here to there
+question: How do I say to and from?
+outcome:
+  id: ar-g07.u4.o2
+  can: use min for where a journey starts and ilā for where it goes
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: startpoint, term: starting point, plain: "the place a journey begins" }
+  - { id: endpoint, term: goal of a journey, plain: "the place a journey goes to" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A walk with a class
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up class is in a museum. After the visit, their teacher takes them to a library. On the way, a pupil wants to say where the walk began and where it is going. Each of these two ideas has its own small word.
+      - type: words
+        title: Two more small words
+        entries: [min, ila]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The walk starts at the museum. Guess: which word goes before the museum?"
+        options:
+          - { id: min, text: "{w:min}, because the museum is the place the walk is leaving.", correct: true, feedback: "Yes. {w:min} means from, so it marks the place you leave." }
+          - { id: ila, text: "{w:ila}, because the museum is the first place in the story.", feedback: "First in the story does not choose the word. Ask whether the walk is leaving or arriving there." }
+          - { id: fi, text: "{w:fi}, because the class was inside the museum before leaving.", feedback: "Being inside is one idea. Here you are talking about the start of a walk, so think about leaving." }
+        unsure: "Say it in English first: we walk ___ the museum ___ the library."
+        hint: "Is the museum the place left, or the place reached?"
+
+  - id: read
+    title: From and to
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: startpoint
+      - type: gloss
+        term: endpoint
+      - type: text
+        text: |
+          {w:min} means **from** and marks the starting point. {w:ila} means **to** and marks the goal of a journey. Each word stands right before its place.
+
+          When {w:min} stands before a noun with *al-* (the word *the*), it is read **mina**. You will hear it in the phrases below.
+      - type: text
+        text: |
+          Think about the direction of a walk. A walk has two ends. At one end you are leaving. At the other end you will arrive. The same place can be the start of one walk and the goal of another, so the place does not choose the word. Your direction chooses it.
+
+          To check your choice, ask: is this place behind the walker as the walk goes on, or ahead? A place that is left takes {w:min}. A place being walked to takes {w:ila}. You can observe where people set off. Where they will end up is something you learn from what they say or plan.
+      - type: words
+        title: Places on a walk
+        entries: [min-mathaf, min-madrasa, ila-maktaba, ila-suq]
+      - type: figure
+        asset: ar-g07-u4-walk
+      - type: example
+        title: A worked example
+        setup: "A guide wants to say that a group goes from the museum to the library."
+        moves:
+          - { label: Find the start, text: "The group leaves the museum, so use {w:min-mathaf}." }
+          - { label: Find the goal, text: "The group is heading for the library, so use {w:ila-maktaba}." }
+          - { label: Say both, text: "Say the start first and then the goal. This makes the route easy to follow." }
+      - type: more
+        title: Where this comes from
+        text: "These prepositions are restated from Thatcher's grammar."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Start or goal?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A group may also tell its route in two phrases. Read them in order. The first names where they set off, and the second names where they are going. If only one phrase is given, you know only that one end of the walk, so do not guess the other.
+      - type: sort
+        id: startgoal
+        evidence: guided
+        prompt: "Does each phrase tell where a walk starts, or where it goes?"
+        categories:
+          - { id: start, label: Where it starts }
+          - { id: goal, label: Where it goes }
+        items:
+          - { id: a, text: "{w:min-mathaf}", category: start, feedback: "It begins with the word for from." }
+          - { id: b, text: "{w:ila-maktaba}", category: goal, feedback: "It begins with the word for to." }
+          - { id: c, text: "{w:min-madrasa}", category: start, feedback: "Here too the first word means from." }
+          - { id: d, text: "{w:ila-suq}", category: goal, feedback: "The first word means to." }
+        after: "Look at the first word of each phrase. It tells you the direction of the walk."
+        hint: "Read only the first word of each phrase."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A family is at school for an open day. Afterwards they will walk to the market together.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which phrase says where the family's walk starts?"
+        options:
+          - { id: ok, text: "{w:min-madrasa}", correct: true, feedback: "Yes. They leave the school, so it is from the school." }
+          - { id: goal, text: "{w:ila-suq}", feedback: "This is where they are going. The question asks where they start." }
+          - { id: other, text: "{w:min-mathaf}", feedback: "It does say from, but the family is leaving the school, not a museum." }
+        reason:
+          prompt: "Why is that the right phrase?"
+          options:
+            - { id: leave, text: "It has from, and it names the place they are leaving.", correct: true, feedback: "Yes. Both the word and the place must fit." }
+            - { id: far, text: "It names the place that is the farthest from them now.", feedback: "Distance is not in the story and does not choose the word." }
+            - { id: last, text: "It names the place that is mentioned last in the story.", feedback: "Story order does not decide. The meaning of leaving does." }
+        unsure: "Which place are they leaving, and which word means from?"
+        hint: "Two things must match: the word and the place."
+        retry:
+          prompt: "Another one. A guide leaves the museum and walks to the market. Which phrase says where the guide is going?"
+          options:
+            - { id: ok, text: "{w:ila-suq}", correct: true, feedback: "Yes. To the market is the goal." }
+            - { id: start, text: "{w:min-mathaf}", feedback: "This says where the walk starts, not where it goes." }
+            - { id: other, text: "{w:ila-maktaba}", feedback: "It does say to, but the guide walks to the market." }
+
+recall:
+  - { id: ar-g07.u4.l14.r1, q: "Which word means from, and which means to?", a: "min means from, and ilā means to." }
+  - { id: ar-g07.u4.l14.r2, q: "How is min read before a noun with al-?", a: "It is read mina." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes far apart and name one the museum and the other the library. Draw an arrow from the first to the second. Under the museum write {w:min-mathaf}. Under the library write {w:ila-maktaba}. Trace the arrow with your finger and say both phrases.

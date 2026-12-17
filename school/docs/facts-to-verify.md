@@ -430,3 +430,53 @@ No person has checked any of these.
 - **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
   record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
 - **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
+
+## Qur'an 7 (`qr-g07`), 16 December 2026: for a reciter or teacher
+
+1. Every tajwid statement, and the key of cases for 67:15 to 30 (lesson 31). No reciter has checked any of it.
+2. The nasal sound in ikhfa rests on standard teaching; the poem's line does not state it.
+3. The small mark after the last word of 67:30 is not explained. Someone who knows the Tanzil encoding should say
+   what it is.
+4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
+   inside a created place (ChatGPT's doubt).
+5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
+
+## Arabic 7 (`ar-g07`), 16 December 2026: for an Arabic teacher
+
+1. Every form and vowel mark in `vocabulary.yaml`; many are worked out from a 1911 grammar's rules, and some common
+   words were written by an AI with no dictionary page opened (each entry says which).
+2. The Latin spellings are generated from the vowelled Arabic by a script.
+3. The agreement, preposition and command statements are simplified to the forms taught.
+4. The feminine plural command and dual forms are not taught.
+
+## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
+
+No person has checked any of these. Arabic works are cited only through the museum's records.
+
+- **Maps:** each solid link (Fez-Sijilmasa, Sijilmasa-Walata, Sijilmasa-Ghana, Timbuktu-Gao, Aden-Zayla-Mogadishu-Mombasa-Kilwa) and the place of the old city of Ghana.
+- **Mansa Musa:** the reading of the Arabic record's word for the women of the procession as enslaved women; the two Hajj years.
+- **Buildings:** the Djinguereber attribution and the Sankore date.
+- **Songhay:** that Umar was the city's chief; 1468 and 1469.
+- **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
+- **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
+
+## Arabic 6 (`ar-g06`), 16 December 2026: for an Arabic teacher
+
+No person has checked any of these.
+
+- **Forms worked out from a rule:** every verb table except that of kataba, most imperatives, madkhal and makhraj,
+  the doer words and the sentences of the word list. Each entry of `vocabulary.yaml` says how it was built.
+- **Explanations:** case endings (unit 1), the helping vowel of commands and the article, masculine and feminine,
+  the future with sa-.
+- **Words:** shubbak for window (Thatcher; Wiktionary marks the sense dialectal and gives nafidha), maktub for a
+  letter, murshid for a museum guide.
+- **Latin letters:** long vowels and emphatic letters as typed by an AI.
+- **Sources:** Thatcher (1911) and Hava (1899) are old; Wright and Lane were not opened; Hans Wehr was not opened.
+
+## Islamic History 11 (`ih-g11`), 16 December 2026
+
+- **Documents:** the Algiers, 1858 and later-account quotations were read in online copies, not the printed pages;
+  the English of the French quotations is the school's own translation.
+- **Dates:** Hijri years are mostly the course's own conversions, marked converted; several museum records rest on
+  Wikipedia and Wikidata, and the books they cite were not opened.
+- **Course framing:** the definitions of document, account and colonial rule; all fictional cases.

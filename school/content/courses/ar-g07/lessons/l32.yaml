@@ -1,0 +1,140 @@
+id: ar-g07.u8.l32
+unit: ar-g07.u8
+number: 32
+slug: my-directions-dialogue
+title: My directions dialogue
+question: Can you write your own directions dialogue?
+outcome:
+  id: ar-g07.u8.o4
+  can: write a directions dialogue of six or more lines that keeps one listener form throughout
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
+terms:
+  - { id: plan, term: plan, plain: "a few notes made before writing: who, where and how to get there" }
+  - { id: draft, term: draft, plain: "a first try that you may still change" }
+  - { id: route, term: route, plain: "the way from the start to the place, step by step" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Before the first line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You are writing for two made-up people in a museum. One is a visitor. The other is a guide at a desk. Six or more lines will be needed.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should you decide before writing the first line?"
+        options:
+          - { id: plan, text: "Who is asking, who answers, and which way the walker must go.", correct: true, feedback: "Yes. These set the forms and the order of the lines." }
+          - { id: end, text: "Only the thanks at the end, since the rest follows from it.", feedback: "Thanks do not tell you which forms or which turns to use." }
+          - { id: long, text: "Only how long each line should be, so they all look alike.", feedback: "Short lines help, but their length does not tell you what to say." }
+        unsure: "What would you need to know to choose a command form?"
+        hint: "Ask what changes a command's ending, and what changes the order."
+
+  - id: read
+    title: Plan, then draft
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: plan
+      - type: gloss
+        term: route
+      - type: gloss
+        term: draft
+      - type: text
+        text: |
+          First make a plan. Note who is listening, where the walk starts, which place is wanted and the route to it. A plan takes a minute and saves you from changing forms halfway.
+
+          Then write one line for each turn of speaking: greeting, answer, question, two or three steps, a landmark, thanks and the answer to them.
+
+          Last, run the four checks on your draft: listener form, please word, ending -i after a preposition or place word, and right or left. Change one thing at a time and read the lines again.
+      - type: more
+        title: Where this comes from
+        text: "The command forms used here follow Thatcher's Arabic grammar, as this course uses it."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "Plan: a woman visitor asks a man at the desk for the school. She goes straight, then right."
+        moves:
+          - { label: Greeting and answer, text: "{w:salam} / {w:u8-wa-alaykum}" }
+          - { label: Question, text: "She asks a man: {w:law-samahta}, {w:ayna-madrasa}" }
+          - { label: Steps to her, text: "{w:go-forward-f} / {w:thumma} {w:turn-right-f}" }
+          - { label: Landmark, text: "{w:it-f-behind}" }
+          - { label: End, text: "{w:shukran} / {w:afwan}" }
+      - type: text
+        text: |
+          The speaker to the woman uses the -i commands. Her question to him uses the form for a man. Each line follows the person spoken to.
+
+          Keep each line short, so a reader can see who speaks and what is asked. If a line has two actions, split it into two lines.
+
+          Keep your dialogue to made-up people in public places. Do not put in your own name, address or route.
+
+  - id: try
+    title: Plan the steps
+    minutes: 2
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the parts of a dialogue in order."
+        items:
+          - { id: greet, text: "The greeting and its answer" }
+          - { id: ask, text: "The question about where the place is" }
+          - { id: steps, text: "The steps to walk, then the landmark" }
+          - { id: end, text: "Thanks and the answer to them" }
+        orders:
+          - [greet, ask, steps, end]
+        why: "A talk opens with a greeting, the question comes before its answer, and thanks come after help."
+        hint: "Which part depends on an earlier part?"
+
+  - id: repair
+    title: Improve a draft
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A draft for a man visitor has {w:go-forward} and then {w:udkhulu}. The second command speaks to a group, yet one man is listening. Change it to {w:udkhul}.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A guide tells a group of visitors the way. Which three lines could go in the middle of the dialogue with one listener form?"
+        options:
+          - { id: ok, text: "{w:idhhabu} {w:ila-al-amam} / {w:udkhulu} / {w:ijlisu}", correct: true, feedback: "Yes. All three commands end in -u for the group." }
+          - { id: mix, text: "{w:idhhabu} {w:ila-al-amam} / {w:udkhul} / {w:ijlisu}", feedback: "The middle line speaks to one boy, so the listener form changes." }
+          - { id: one, text: "{w:go-forward} / {w:udkhul} / {w:ijlis}", feedback: "These agree with each other, but they speak to one boy, not a group." }
+        reason:
+          prompt: Why do those lines work?
+          options:
+            - { id: same, text: "Every command has the ending for the group that is listening.", correct: true, feedback: "Yes. One listener, one form." }
+            - { id: verbs, text: "Three different verbs are used, so the lines are varied.", feedback: "Variety does not make the forms agree with the listener." }
+            - { id: agree, text: "The lines match each other, whoever happens to be listening.", feedback: "Matching each other is not enough. They must fit the listeners." }
+        unsure: "How many people is the guide speaking to?"
+        hint: "Check the end of each command."
+        retry:
+          prompt: "Another one. A guide tells one woman the way in. Which pair fits her from start to end?"
+          options:
+            - { id: ok, text: "{w:go-forward-f} / {w:udkhuli}", correct: true, feedback: "Yes. Both commands end in -i." }
+            - { id: mix, text: "{w:go-forward-f} / {w:udkhulu}", feedback: "The second speaks to a group, but one woman is listening." }
+            - { id: boy, text: "{w:go-forward} / {w:udkhul}", feedback: "Both speak to one boy or man." }
+
+recall:
+  - { id: ar-g07.u8.l32.r1, q: "What do you note in a plan before writing a directions dialogue?", a: "The listener, the start, the place and the route." }
+  - { id: ar-g07.u8.l32.r2, q: "What should all the commands to the same listener share?", a: "The same listener form: no ending for a boy or man, -i for a girl or woman, -u for a group." }
+
+paper:
+  title: Without a screen
+  text: |
+    On one sheet write a plan in three lines: listener, place and route. Below it write your dialogue of six or more lines in Latin letters, one line for each turn of speaking. Read it aloud in two voices, then check it with the four questions.
+
+explore:
+  - title: Change the listener
+    text: "Rewrite the steps of your dialogue for a different listener. Say which words changed and which stayed the same."
