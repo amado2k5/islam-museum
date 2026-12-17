@@ -18,6 +18,7 @@ below, the older way, is still accepted while the scripts that do so are moved o
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Four event pages from the records' own sides and dates: حصار ماردين سنة 1516م بين قوات سليم الأول وحامية ماردين; الحرب المجرية العثمانية سنة 1521م بين الدولة العثمانية ومملكة المجر; الحرب العثمانية الهابسبورغية سنة 1529م بين الدولة العثمانية والدفاع الهابسبورغي عن فيينا; معركة سحارت سنة 1541م بين سلطنة عدل والإمبراطورية الإثيوبية. Record regions for geographic spread: anatolia-balkans, east-africa. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - CANARY
 - Islam Museum School has a fourth Grade 8 course in the repository: Qur'an 8, on al-Hujurat 1 to 13, the stop marks printed in it and how to speak about people (32 lessons). It was written by an AI and reviewed by ChatGPT and Gemini; no person has checked it, and it has no recording.
 - Islam Museum School has its third Grade 12 course in the repository: Islamic History 12 (32 lessons on Muslim societies in the modern world through sources, movement, institutions and culture). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released in the repository; no teacher, scholar or historian has reviewed it. It goes live at the next school deploy.
