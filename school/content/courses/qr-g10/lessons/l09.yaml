@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: information, term: a question for information, plain: "a question asked to find something out" }
-  - { id: pressed, term: a pressed point, plain: "a question used to push an idea, without waiting for an answer" }
+  - { id: pressed, term: a pressed point, plain: "a question whose main purpose is to push an idea, not to get information" }
 sources: ["q:18:17-20", "q:18:19", "q:18:15"]
 
 steps:
@@ -41,7 +41,14 @@ steps:
       - type: source
         ref: "q:18:17-20"
         teach: |
-          These verses describe the sleepers in the Cave: the sun's movement past them, their turning over, and their dog at the threshold. Then Allah wakes them so that they question one another. One asks how long they have stayed. The replies are a day or part of a day, and that their Lord knows best. Then they send one to the city with a silver coin, and ask him to be courteous and careful.
+          Verse 19: Allah wakes them to question one another. One asks how long they stayed; replies follow. Then come instructions, not yet actions: send one to the city with a silver coin for the purest food, let him be courteous, and let no one know of them. Verse 20 gives the reason: if their people found them, they would stone them or force them back to their religion.
+      - type: text
+        text: |
+          Before that, verse 17 tells how the sun passes their cave on the right and left as they lie in its hollow, one of Allah's signs: whom He guides is led aright, and whom He sends astray finds no guiding friend. In verse 18 they seem awake though asleep and are turned over, their dog at the threshold; an onlooker would have fled in awe.
+      - type: safety
+        title: A threat, not a rule for secrets
+        text: |
+          The sleepers faced a threat of stoning or being forced back. This is no advice to hide danger from people who can protect you. If anyone threatens you, tell a trusted adult, then another if needed; in immediate danger call emergency services.
       - type: words
         title: The words of the question
         entries: [kam, labithtum]
@@ -111,8 +118,8 @@ steps:
         retry:
           prompt: "Another one. An invented speaker says to a friend who has broken a promise: \"Is this how a friend behaves?\" and walks away. What kind of question is it?"
           options:
-            - { id: press, text: "A pressed point, because no answer is waited for.", correct: true, feedback: "Yes. The speaker states a complaint in question form. This is a judgement from the scene." }
-            - { id: info, text: "For information, because it asks about how friends act.", feedback: "The speaker leaves without waiting. Nothing shows a wish to learn." }
+            - { id: press, text: "A pressed point, because its purpose is to complain, not to learn.", correct: true, feedback: "Yes. The speaker states a complaint in question form. This is a judgement from the scene." }
+            - { id: info, text: "For information, because it asks about how friends act.", feedback: "The speaker walks away. Nothing shows a wish to learn." }
             - { id: help, text: "A request for help, because a promise was broken.", feedback: "Nothing is asked to be done." }
 
 recall:

@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: information, term: information question, plain: "a question that asks to find something out" }
   - { id: request, term: request, plain: "a question that asks for permission or for help" }
-  - { id: pressed, term: pressed point, plain: "a question that pushes an idea at the hearer without waiting to be told an answer" }
+  - { id: pressed, term: pressed point, plain: "a question whose main purpose is to push an idea at the hearer, not to get information" }
 sources: ["q:18:19", "q:18:36-38", "q:18:66-67"]
 
 steps:
@@ -23,15 +23,15 @@ steps:
     blocks:
       - type: story
         text: |
-          Three invented sentences: "What time is it?" "Could you pass the salt?" "Is this how you treat a guest?" All end with a question mark. They do not all want the same thing.
+          Three invented moments. A traveller with no watch asks a guard, "What time is it?" A diner asks a neighbour at the table, "Could you pass the salt?" A host, whose guest has just been insulted, asks, "Is this how you treat a guest?" Each question has a main job, and may have a second.
       - type: choice
         id: predict
         evidence: predict
-        prompt: Which of the three sentences is least likely to want to be told a fact?
+        prompt: In these settings, which question is mainly neither finding something out nor asking for something?
         options:
-          - { id: guest, text: "The one about treating a guest.", correct: true, feedback: "A good guess: it pushes a complaint at the hearer. Now test the idea on verses." }
-          - { id: time, text: "The one about the hour of day.", feedback: "That asks to find something out. Look for the one that pushes a point." }
-          - { id: salt, text: "The one about passing salt.", feedback: "That asks for help, with polite question words. Look for the one that complains." }
+          - { id: guest, text: "The one about treating a guest.", correct: true, feedback: "Yes. Its main job is to push a complaint, though an apology may also be hoped for. Now test the idea on verses." }
+          - { id: time, text: "The one about the hour of day.", feedback: "The traveller has no watch, so its main job is to find something out." }
+          - { id: salt, text: "The one about passing salt.", feedback: "Its main job is to get help, though it is worded as asking what someone could do." }
         unsure: "Say each sentence aloud. Which one could be a telling-off?"
         hint: "Ask of each one what the speaker hopes will happen next."
 
@@ -85,14 +85,14 @@ steps:
       - type: sort
         id: kinds
         evidence: guided
-        prompt: What is each question doing?
+        prompt: "Choose each question's main job. A question may have a second job too."
         categories:
           - { id: find, label: "Asks to find out" }
           - { id: ask, label: "Asks permission or help" }
           - { id: push, label: "Presses a point" }
         items:
           - { id: i1, text: "The question about how long they stayed (18:19).", category: find, feedback: "The others try to answer it, so it is taken as a wish to know." }
-          - { id: i2, text: "The question about disbelieving in the Creator (18:37).", category: push, feedback: "On this course's reading, the speaker is challenging his companion, then states his own belief." }
+          - { id: i2, text: "The question about disbelieving in the Creator (18:37).", category: push, feedback: "Its main job, on this course's reading, is to challenge; it may also invite him to think." }
           - { id: i3, text: "The question about following the servant (18:66).", category: ask, feedback: "Moses asks to be allowed to follow and be taught." }
         hint: "For each, ask what the speaker wants to happen after the words."
 
@@ -102,9 +102,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is to think that each question waits for information. Some do. Others ask for something, and others push a point. Look at the verses before and after to see which.
+          The likely mistake is to think that each question is after information. Some are. Others mainly ask for something, or push a point, and a question may do more than one of these. The form of the words and what comes before and after are your evidence.
 
-          Say it honestly: an answer such as "this looks like a pressed point, because the speaker does not wait" is stronger than "it must be".
+          Say it honestly: an answer such as "this looks mainly like a pressed point, because no reply is recorded" is stronger than "it must be".
       - type: selfcheck
         id: reason
         prompt: Choose one of the three questions and give your reason.
@@ -122,16 +122,16 @@ steps:
         evidence: independent
         prompt: "In an invented story, a friend hears that another left the lamp on all night again, and says: Do you think electricity is free? Then he turns it off and walks away. What is the question doing?"
         options:
-          - { id: push, text: "Pressing a point about wasting, without waiting for a reply.", correct: true, feedback: "Yes. He does not wait, and the action after it shows what he means." }
-          - { id: find, text: "Finding out from his friend whether electricity costs money.", feedback: "He acts at once without waiting, which suggests he does not need to be told." }
-          - { id: ask, text: "Asking his friend for permission to switch the lamp off.", feedback: "He switches it off without waiting for a yes, and the words ask for nothing to be allowed." }
+          - { id: push, text: "Mainly pressing a point about wasting.", correct: true, feedback: "Yes. The earlier habit and the action after it show he is not after a fact." }
+          - { id: find, text: "Finding out from his friend whether electricity costs money.", feedback: "He turns the lamp off himself, which suggests he does not need to be told." }
+          - { id: ask, text: "Asking his friend for permission to switch the lamp off.", feedback: "The words ask for nothing to be allowed." }
         reason:
           prompt: What helped you decide?
           options:
             - { id: around, text: "What happens around the question.", correct: true, feedback: "Yes. The action and the earlier habit show what it is for." }
             - { id: mark, text: "That it ends with a question mark.", feedback: "All three kinds can carry a question mark." }
             - { id: long, text: "That the sentence is short.", feedback: "Length does not show what a question does." }
-        unsure: "Look at what he does next. Does he wait for a reply?"
+        unsure: "Look at the habit before the words and the action after them. Is he after a fact?"
         hint: "Ask what the speaker does while the other person has a chance to reply."
         retry:
           prompt: "Another one. An invented visitor stands at a locked library door and asks a worker: Could you let me in to return this book? The worker looks for a key. What is the question doing?"
@@ -142,7 +142,7 @@ steps:
 
 recall:
   - { id: qr-g10.u1.l4.r1, q: "Name the three jobs a question can do in this lesson.", a: "Asking to find out, making a request for permission or help, and pressing a point." }
-  - { id: qr-g10.u1.l4.r2, q: "Why do the verses around a question matter?", a: "They show who asks, whom, whether an answer follows and what the speaker does next, which helps you say what the question does." }
+  - { id: qr-g10.u1.l4.r2, q: "Why do the verses around a question matter?", a: "They show who asks, whom, whether a reply is recorded and what the speaker does next, which helps you say what the question mainly does." }
 
 paper:
   title: Without a screen

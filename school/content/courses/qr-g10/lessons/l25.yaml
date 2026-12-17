@@ -41,9 +41,12 @@ steps:
       - type: source
         ref: "q:18:60-66"
         teach: |
-          A restatement: Moses, a prophet, says he will not give up until he reaches the place where two waters meet, though he march for ages. He travels with a companion whom Pickthall calls his servant. At the meeting place they forget their fish. Later they retrace their steps. There they find one of Allah's slaves, given mercy and taught knowledge from Allah. In this course "the servant" means this second man. Verse 66 gives the request: may Moses follow him, so that he may be taught right conduct from what the servant has been taught?
+          A restatement: Moses, a prophet, says he will not give up until he reaches the place where two waters meet, though he march for ages. He travels with a companion whom Pickthall calls his servant. Later, going back the way they came, they find one of Allah's slaves, given mercy and taught knowledge from Allah. Verse 66 gives the request: may Moses follow him, so that he may be taught right conduct from what the servant has been taught?
         applies: |
-          Notice the reason inside the question. It asks to follow in order to learn. The verses do not say where this meeting happened or when.
+          In this course "the servant" means this second man. Notice the reason inside the question. It asks to follow in order to learn. The verses do not say where this meeting happened or when.
+      - type: text
+        text: |
+          Why did they go back? At the meeting place they forget their fish, and it goes into the water. Further on, Moses asks for breakfast, being tired. The companion says he forgot the fish at the rock (only Satan made him forget to mention it) and it went into the water marvellously. Moses says this is what they sought, so they retrace their steps.
       - type: verse
         ref: "q:18:66"
         marks:
@@ -57,12 +60,16 @@ steps:
         title: "Who is the servant?"
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          Verse 65 does not name him. Ibn Kathir, in Tafsir al-Quran al-Azim (vol. 5, p. 175), says he is al-Khidr, as authentic reports indicate. So the name comes from that explanation, not from the verse itself.
+          Verse 65 does not name him. Ibn Kathir, in Tafsir al-Quran al-Azim (vol. 5, p. 175), says he is al-Khidr, as authentic reports indicate. So the name comes from reports that Ibn Kathir relies on, not from the verse itself. This course does not show those reports.
 
   - id: warning
     title: The warning and the terms
     minutes: 5
     blocks:
+      - type: safety
+        title: Following is not blind obedience
+        text: |
+          This story does not teach obeying anyone without question. You may always question, refuse an unsafe request, leave, and tell a trusted adult, then another if the first does not help. In immediate danger, call your local emergency services.
       - type: source
         ref: "q:18:67-70"
         teach: |
@@ -108,7 +115,7 @@ steps:
         unsure: "Read verse 70 again. What does its opening \"if\" allow?"
         hint: "Ask whether a term for following makes sense for someone who has been sent away."
         retry:
-          prompt: "Another one. An invented coach says to a newcomer, \"This may be hard for you. If you join, watch first and ask after.\" What has the coach done?"
+          prompt: "Another one. An invented coach says to a newcomer, \"This may be hard for you. If you join, I will explain each step after we finish it, and you can stop whenever you like.\" What has the coach done?"
           options:
             - { id: a, text: "Allowed joining, with a warning and a term.", correct: true, feedback: "Yes. The words leave the door open and say what joining asks." }
             - { id: b, text: "Refused the newcomer because of the warning.", feedback: "A warning about difficulty is not a refusal. \"If you join\" leaves joining open." }

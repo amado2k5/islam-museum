@@ -9,10 +9,10 @@ lessons: [qr-g10.u5.l17, qr-g10.u5.l18, qr-g10.u5.l19, qr-g10.u5.l20]
 likely_error: "Thinking that the lesson of the story is that wealth is bad."
 repair: "Say what the man claimed, not what wealth is. The verses call the gardens something assigned to him; what they report about him are his words and what followed."
 summary_points:
-  - "In 18:32-36 one man is given two gardens; he tells his comrade he has more wealth and men, and doubts that the garden will perish or the Hour come."
+  - "In 18:32-36 one man is given two gardens; he tells his comrade he has more wealth and is stronger in men, and doubts that the garden will perish or the Hour come."
   - "In 18:37-38 the comrade's question presses a point about the One who created the man, and the comrade states his own faith."
   - "In 18:39-41 the comrade says what the man could have said, and speaks of what may happen, not of what will."
-  - "In 18:42-44 the fruit is lost and the man wishes he had ascribed no partner to his Lord; the verses do not name how the loss came."
+  - "In 18:42-44 the fruit is lost and the man wishes he had ascribed no partner to his Lord; the verses tie it to his conduct but do not name the physical means."
 key_visual: qr-g10-u5-gardens
 handout:
   title: A dialogue map
@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: source
           ref: "q:18:34-36"
-          teach: "The man with the gardens says he has more wealth and men, that he does not think this will ever perish or the Hour come, and that if he is brought back to his Lord he will find better."
+          teach: "The man with the gardens says he has more wealth and is stronger in men, that he does not think this will ever perish or the Hour come, and that if he is brought back to his Lord he will find better."
         - type: source
           ref: "q:18:37-41"
           teach: "The comrade asks whether he disbelieves in the One who created him, states his own faith, says what the man could have said, and speaks of what may come."
@@ -63,11 +63,14 @@ investigation:
           id: map
           prompt: "Write your map: for at least three claims, give the speaker, the verse, the reply and which claim the reply answers. Then add what happens in 18:42."
           model: |
-            The man says he has more wealth and men (18:34) and that he does not think the garden will perish (18:35). The comrade asks whether he disbelieves in his Creator (18:37) and says what he could have said on entering the garden, that there is no strength except in Allah (18:39). He says a better gift and loss of the garden may come (18:40-41). In 18:42 the fruit is beset and the man wishes he had ascribed no partner to his Lord.
+            1. Claim: more wealth and stronger in men (18:34). Reply: his Lord may give the comrade better, though he has less (18:39-40).
+            2. Claim: the garden will not perish (18:35). Reply: a bolt may strike it, or its water sink away (18:40-41).
+            3. Claim: the Hour will not come (18:36). Reply: do you disbelieve in your Creator? (18:37), then the comrade's faith (18:38).
+            After this, the fruit is beset and the man wishes he had ascribed no partner to his Lord (18:42).
           criteria:
             - "Each line has a speaker and a verse number."
             - "Possible events are marked as possible, and nothing is added to the verses."
-            - "At least one reply is linked to the claim it answers."
+            - "At least three claims each have a reply or a consequence, linked to the claim it answers."
     - id: challenge
       title: What does the question challenge?
       minutes: 8

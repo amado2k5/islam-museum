@@ -42,7 +42,7 @@ steps:
       - type: source
         ref: "q:18:15-16"
         teach: |
-          Verse 15 reports words about the youths' own people: they have chosen other gods beside Allah, though they bring no clear warrant for them. Then it asks who does greater wrong than one who invents a lie about Allah. Verse 16 speaks of withdrawing from them and what they worship, seeking refuge in the Cave, where their Lord will spread mercy and prepare a pillow for them in their plight.
+          Verse 15 reports words about the youths' own people: they have chosen other gods beside Allah, though they bring no clear warrant for them. Then it asks who does greater wrong than one who invents a lie about Allah. Verse 16 speaks of withdrawing from them and what they worship, seeking refuge in the Cave, where their Lord will spread mercy and prepare a pillow for them in their plight. Pickthall's pillow renders a word for help, comfort or ease.
       - type: gloss
         term: warrant
       - type: gloss
@@ -58,7 +58,9 @@ steps:
           - { words: [12, 13], label: "The opening of the question." }
       - type: text
         text: |
-          The question is set right after a complaint: no clear warrant. No speaker answers it. On this course's reading, it presses the point that inventing a lie about Allah is a very grave wrong. That is why it reads as a rhetorical question, one that does not wait for an answer.
+          The verse has two question-like challenges. In Arabic, the words about warrant ask why these people do not bring a clear authority for their gods; Pickthall writes this as a statement. Then comes: who does greater wrong?
+
+          The force of that question is strong: in this respect, nobody does greater wrong than one who invents a lie about Allah. It is rhetorical, on this course's reading, because its main purpose is not to get a name.
 
           The verse does not give a list of names to fit it. It speaks within this story. It is not a tool for judging anyone living around you.
       - type: example
@@ -67,7 +69,7 @@ steps:
         moves:
           - { label: The charge, text: "Their people chose other gods with no clear warrant." }
           - { label: The question, text: "Who does greater wrong than one who invents a lie about Allah?" }
-          - { label: The effect, text: "It presses that the wrong is very great; no answer is given." }
+          - { label: The effect, text: "It presses that nobody does greater wrong in this way; no reply is recorded." }
 
   - id: try
     title: Weigh the reading
@@ -78,7 +80,7 @@ steps:
         evidence: guided
         prompt: Which is the best-supported reason for calling the question of verse 15 a pressed point?
         options:
-          - { id: wait, text: "It follows a charge and no answer is given or awaited.", correct: true, feedback: "Yes. The verses around it point that way." }
+          - { id: wait, text: "It follows a charge, and its purpose is not to learn a name.", correct: true, feedback: "Yes. The verses around it point that way." }
           - { id: mark, text: "Its English ends with a question mark from the translator.", feedback: "Every question has that. It cannot tell the kinds apart." }
           - { id: short, text: "It is shorter than the sentences that come before it.", feedback: "Length does not show what a question does." }
         unsure: "Think of what surrounds the question. What would a listener expect next?"
@@ -90,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A reader might state flatly that every such question has no answer. Better: say the reading and its support. Here the support is that the charge comes first and nobody replies.
+          A reader might state flatly that no such question is ever answered. Better: say the reading and its support. Here the support is that the charge comes first and no reply is recorded.
 
           Verse 16 moves on to what the youths do about it: withdraw and seek refuge. It tells of mercy from their Lord. The verse does not name who is speaking; it runs on from the youths' words.
       - type: selfcheck
@@ -98,7 +100,7 @@ steps:
         prompt: Say your reading of the question and check it.
         criteria:
           - "I named the charge that comes before it."
-          - "I said that no answer is given."
+          - "I said that no reply is recorded."
           - "I called it a reading and said what supports it."
 
   - id: transfer
@@ -110,8 +112,8 @@ steps:
         evidence: independent
         prompt: "An invented parent looks at a broken promise and says: What is worse than saying you will help and then walking away? Nobody replies, and she goes to help herself. What is the question doing?"
         options:
-          - { id: push, text: "Pressing the point that walking away was badly wrong.", correct: true, feedback: "Yes. She does not wait, and her action follows." }
-          - { id: collect, text: "Collecting a list of worse deeds from the family.", feedback: "She does not wait for a list; she acts." }
+          - { id: push, text: "Pressing the point that walking away was badly wrong.", correct: true, feedback: "Yes. She is not after a name, and her action follows." }
+          - { id: collect, text: "Collecting a list of worse deeds from the family.", feedback: "Her purpose is not to collect a list; she acts." }
           - { id: permit, text: "Asking to be excused from helping.", feedback: "She goes to help, which is the opposite of being excused." }
         reason:
           prompt: Which support is strongest?

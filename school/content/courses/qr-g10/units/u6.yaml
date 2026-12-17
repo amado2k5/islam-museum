@@ -11,13 +11,13 @@ repair: "Give each recorded view and say what each commentator does with them. K
 summary_points:
   - "18:45 compares the life of the world to water, plants, dry twigs and winds."
   - "18:46 says the enduring good deeds are better; it does not list them. Al-Tabari chooses all good deeds, and Ibn Kathir lists the views and reports that choice."
-  - "In 18:49 the guilty cry out at a Book that leaves nothing small or great uncounted; the Lord wrongs no one."
+  - "In 18:49 the guilty cry woe to themselves at a Book that leaves nothing small or great uncounted; the Lord wrongs no one."
   - "18:50 asks whether listeners will take an enemy as protector, and 18:54-59 join warning with mercy."
 key_visual: qr-g10-u6-water-picture
 handout:
   title: A two-explanation card
   task: |
-    At the top, restate 18:46 in your own words. Make a line for al-Tabari (Jami al-Bayan, vol. 18, pp. 31-35) and a line for Ibn Kathir (Tafsir al-Quran al-Azim, vol. 5, pp. 161-163). Say what each does with the views. At the bottom, write what the verse itself does not say.
+    At the top, restate 18:46 in your own words. Make a separate section for al-Tabari (Jami al-Bayan, vol. 18, pp. 31-35) and for Ibn Kathir (Tafsir al-Quran al-Azim, vol. 5, pp. 161-163). In each, write what he reports and then what he concludes or adds. At the bottom, write what the verse itself does not say.
   needs: A card or half sheet and a pen.
 investigation:
   id: qr-g10.u6.inv
@@ -47,7 +47,11 @@ investigation:
       blocks:
         - type: text
           text: |
-            The views on the phrase that this course has read are the five prayers, words of praise, good speech and all good deeds. Al-Tabari (vol. 18, pp. 31-35) chooses all good deeds. Ibn Kathir (vol. 5, pp. 161-163) lists the views and reports that choice.
+            The views on the phrase that this course has read are the five prayers, words of praise, good speech and all good deeds. The first three are kinds of good deed, so the widest view includes them.
+
+            Al-Tabari (vol. 18, pp. 31-35): he reports the views and concludes that all good deeds are meant.
+
+            Ibn Kathir (vol. 5, pp. 161-163): he reports the list of views, then reports al-Tabari's choice.
         - type: sort
           id: where
           evidence: guided
@@ -69,7 +73,10 @@ investigation:
           id: card
           prompt: "Write the card: the verse in your words, the recorded views, what al-Tabari does and what Ibn Kathir does, each with volume and page, and what the verse does not say."
           model: |
-            The verse says that wealth and children adorn the life of the world, and that enduring good deeds are better for reward and hope. The views recorded include the five prayers, words of praise, good speech and all good deeds. Al-Tabari, Jami al-Bayan, vol. 18, pp. 31-35, chooses all good deeds. Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 161-163, lists the views and reports that choice. The verse itself does not name which deeds.
+            The verse says that wealth and children adorn the life of the world, and that enduring good deeds are better for reward and hope.
+            Al-Tabari, Jami al-Bayan, vol. 18, pp. 31-35. Reports: views such as the five prayers, words of praise and good speech. Concludes: all good deeds, which takes in the others.
+            Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 161-163. Reports: the list of views. Then: reports al-Tabari's choice.
+            The verse itself does not name which deeds.
           criteria:
             - "The verse and the explanations are kept apart."
             - "Each commentator has a volume and page."

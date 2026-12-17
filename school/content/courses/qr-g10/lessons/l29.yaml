@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: sequence, term: sequence, plain: "the order in which things happen" }
   - { id: gap, term: gap, plain: "something a passage does not tell" }
-sources: ["q:18:83-88", "q:18:89-92"]
+sources: ["q:18:83-88", "q:18:89-92", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -44,7 +44,17 @@ steps:
           A restatement: people will ask about Dhu'l-Qarneyn, and Prophet Muhammad is told to answer that a remembrance of him will be recited. Allah made him strong in the land and gave him a road to everything. He followed a road until he reached the setting-place of the sun, where he found it setting in a muddy spring, with a people there. He was told to punish or show kindness. He said the wrongdoer would be punished, and again by his Lord, while the one who believes and does right would have good reward and a mild command.
       - type: text
         text: |
-          The verses name no town, country or year, and this course adds none. Read each sentence and ask two things: what does it tell me, and what does it leave out? A careful reader keeps the two apart, even when the missing part is interesting.
+          Ibn Kathir reports early readers who took the Arabic word behind "road" in verse 84 to mean knowledge. The verses name no town, country or year, and this course adds none. The passage tells events in its own order. The asking about him (verse 83) comes long after his journeys, though it is told first. Read each sentence and ask two things: what does it tell me, and what does it leave out? A careful reader keeps the two apart, even when the missing part is interesting.
+
+      - type: more
+        title: "How the sun is seen setting"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir (vol. 5, p. 190) explains that he saw the sun as if it were setting into the sea, as anyone standing on the shore sees it. The sun does not leave its course. So the muddy spring describes what he saw, not a place the sun enters.
+      - type: safety
+        title: Not a licence to punish
+        text: |
+          The authority given to Dhu'l-Qarneyn belongs to this account. It does not let a learner or any private person punish anyone for what they believe.
 
   - id: read-more
     title: The road to the rising place
@@ -68,14 +78,14 @@ steps:
       - type: order
         id: road
         evidence: guided
-        prompt: Put these events in order.
+        prompt: "Put these in the order the passage tells them. This is not all the order in which things happened."
         items:
           - { id: ask, text: "People ask about Dhu'l-Qarneyn." }
           - { id: west, text: "He reaches the setting-place of the sun." }
           - { id: east, text: "He reaches the rising-place of the sun." }
           - { id: again, text: "He follows a road once more." }
         orders: [[ask, west, east, again]]
-        why: "Verse 83, then 86, then 90, then 92."
+        why: "Verse 83, then 86, then 90, then 92. The asking in verse 83 happens after the journeys, though it is told first."
         hint: "Count the \"then he followed a road\" turns."
 
   - id: transfer

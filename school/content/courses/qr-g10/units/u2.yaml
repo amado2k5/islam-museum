@@ -12,12 +12,12 @@ lessons:
 - qr-g10.u2.l7
 - qr-g10.u2.l8
 likely_error: Choosing one answer and hiding the others.
-repair: Write each view with who reports it, and say what each commentator prefers.
+repair: List every view, and say what each commentator prefers or calls apparent.
 summary_points:
-- 18:9 opens the story with a question about the People of the Cave and al-Raqim.
-- In 18:10 the youths ask for mercy and right conduct; in 18:14 they declare their Lord.
-- 18:15 asks who does greater wrong; on this course's reading it presses a point.
-- On al-Raqim, al-Tabari prefers something written and Ibn Kathir calls that the apparent sense. The verse does not define it.
+- "18:9 asks about the story; al-Tabari and Ibn Kathir explain that Allah has greater signs, such as creating the heavens and earth."
+- "In 18:10 the youths ask for mercy and right guidance through their situation; in 18:14 they declare their Lord."
+- "18:15 asks who does greater wrong, pressing that nobody does in this respect; this is the course's reading."
+- "Pickthall's Inscription renders al-Raqim. Al-Tabari prefers something written and Ibn Kathir calls that apparent; the verse does not define it."
 key_visual: qr-g10-u2-story
 handout:
   title: Al-Raqim card
@@ -27,7 +27,7 @@ investigation:
   id: qr-g10.u2.inv
   title: A two-explanation card
   minutes: 30
-  brief: Make a card for the word al-Raqim in 18:9 that keeps each explanation with who reports it, shows what each commentator prefers or calls apparent, and says what the verse does not say.
+  brief: Make a card for the word al-Raqim in 18:9 that keeps every explanation, shows what each commentator prefers or calls apparent, and says what the verse does not say.
   steps:
   - id: read
     title: Read the verse and gather
@@ -35,7 +35,7 @@ investigation:
     blocks:
     - type: source
       ref: q:18:9
-      teach: The verse names the People of the Cave and the Inscription, al-Raqim. It does not explain the second name.
+      teach: The verse names the People of the Cave and al-Raqim, which Pickthall renders the Inscription. It does not explain the second name.
     - type: text
       text: Between them al-Tabari and Ibn Kathir discuss a valley, a town, the mountain, or a written tablet or book. Both carry a report that Ibn Abbas said he did not know what it was.
   - id: sort
@@ -117,7 +117,7 @@ checks:
       prompt: In 18:10 the youths ask their Lord for two things. What are they?
       options:
       - id: two
-        text: Mercy from His presence and right conduct in their difficulty.
+        text: Mercy from His presence and right guidance through their difficulty.
         correct: true
         feedback: Yes. Both are named in the verse.
       - id: safe
@@ -137,17 +137,17 @@ checks:
       prompt: Read the verse. What does its closing question chiefly do?
       options:
       - id: push
-        text: It presses how grave it is to invent a lie about Allah.
+        text: It presses that nobody does greater wrong than by inventing a lie about Allah.
         correct: true
-        feedback: Yes. It follows the charge and no reply is given. This is a reading with good support.
+        feedback: Yes. It follows the charge and is not after a name. This is a reading with good support.
       - id: find
         text: It asks the listeners to name the worst person in the town.
-        feedback: No answer is awaited, and the verse gives no list.
+        feedback: Its purpose is not to collect a name, and the verse gives no list.
       - id: ask
         text: It asks the people for permission to leave them behind.
         feedback: Nothing in the words asks to be allowed.
-      unsure: Think about whether the speaker waits for anyone to reply.
-      hint: Ask what a speaker does with a question that nobody answers.
+      unsure: Think about whether the speaker is trying to learn a name.
+      hint: Ask what the speaker wants the hearer to grasp.
     - id: qr-g10.u2.ca.4
       goal: qr-g10.u2.o8
       kind: apply
@@ -198,7 +198,7 @@ checks:
       prompt: What does verse 9 name alongside the People of the Cave?
       options:
       - id: ins
-        text: The Inscription, al-Raqim.
+        text: Al-Raqim, which Pickthall renders the Inscription.
         correct: true
         feedback: Yes. The two are named together.
       - id: two
@@ -237,7 +237,7 @@ checks:
       prompt: Read the two verses. Which detail best supports calling the question of verse 15 a pressed point?
       options:
       - id: charge
-        text: A complaint comes first, and no answer follows before the talk turns to refuge.
+        text: A complaint comes first, and no reply is recorded before the talk turns to refuge.
         correct: true
         feedback: Yes. What surrounds the question supports the reading.
       - id: mark
@@ -247,7 +247,7 @@ checks:
         text: The next verse mentions a Cave, and the Cave is the answer to the question.
         feedback: The Cave is a place to seek refuge, not an answer to who does greater wrong.
       unsure: Look before the question and after it.
-      hint: Ask whether anything said near the question replies to it.
+      hint: Ask what the words near the question show it is for.
     - id: qr-g10.u2.cb.4
       goal: qr-g10.u2.o8
       kind: apply

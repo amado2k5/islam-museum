@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:39-41"
         teach: |
-          In verse 39 the comrade says: if only, on entering your garden, you had said that what Allah wills comes to pass, and that there is no strength except in Allah. He notes that the other sees him as having less wealth and fewer children. In verses 40 and 41 he says it may be that his Lord will give him something better than that garden, and send on the garden a bolt from heaven so that it becomes a smooth hillside, or that its water will sink into the earth beyond searching.
+          In verse 39 the comrade says: if only, on entering your garden, you had said that what Allah wills comes to pass, and that there is no strength except in Allah. He adds, "though" the other sees him as having less wealth and fewer children; in Arabic this is an "if" sentence, not a bare statement. In verses 40 and 41 he says it may be that his Lord will give him something better than that garden, and send on the garden a bolt from heaven so that it becomes a smooth hillside, or that its water will sink into the earth beyond searching.
         applies: |
           Watch the words "it may be" and "or". The comrade speaks of what could happen. He does not say which will happen, or when.
       - type: gloss
@@ -76,7 +76,7 @@ steps:
           - { id: i1, text: "There is no strength save in Allah.", category: fact, feedback: "It is stated plainly in verse 39." }
           - { id: i2, text: "My Lord will give me better than your garden.", category: may, feedback: "Verse 40 begins 'Yet it may be'." }
           - { id: i3, text: "The garden's water will sink into the earth.", category: may, feedback: "It comes as an alternative in verse 41, under the same 'it may be'." }
-          - { id: i4, text: "You see me as having less wealth and children than you.", category: fact, feedback: "He states how the other sees him." }
+          - { id: i4, text: "What Allah wills comes to pass.", category: fact, feedback: "It is stated plainly among the words of verse 39 that the man could have said." }
         hint: "Find where the words about possibility begin, and how far they reach."
 
   - id: repair

@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:10"
         teach: |
-          The young men flee to the Cave and say: Lord, give us mercy from Your presence, and shape for us right conduct in our plight.
+          The young men flee to the Cave and say: Lord, give us mercy from Your presence, and shape for us right conduct in our plight. Right conduct here means right guidance through their situation.
       - type: source
         ref: "q:18:13-14"
         teach: |
@@ -52,7 +52,7 @@ steps:
         term: plight
       - type: text
         text: |
-          Verse 10 is a request. It asks for two things: mercy, and right conduct in their difficulty. Notice that they do not ask for comfort or for power.
+          Verse 10 is a request. It asks for two things: mercy, and guidance through their difficulty. Notice that they do not ask for power.
 
           Verse 14 is a declaration. It says who their Lord is and what they will not do. Verse 13 is Allah's own description of them.
 
@@ -91,7 +91,7 @@ steps:
       - type: source
         ref: "q:18:16"
         teach: |
-          These words speak of withdrawing from the people and what they worship apart from Allah, and seeking refuge in the Cave, where their Lord will spread mercy for them.
+          These words speak of withdrawing from the people and what they worship apart from Allah, and seeking refuge in the Cave, where their Lord will spread mercy for them and give them help and ease in their situation.
       - type: selfcheck
         id: sorted
         prompt: Check your reading of the prayer and the declaration.
@@ -128,7 +128,7 @@ steps:
             - { id: same, text: "Both happened at exactly the same moment.", feedback: "The words now and at noon point to different moments." }
 
 recall:
-  - { id: qr-g10.u2.l6.r1, q: "What two things do the young men ask for in 18:10?", a: "Mercy from their Lord's presence, and right conduct shaped for them in their plight." }
+  - { id: qr-g10.u2.l6.r1, q: "What two things do the young men ask for in 18:10?", a: "Mercy from their Lord's presence, and right conduct, meaning guidance through their plight." }
   - { id: qr-g10.u2.l6.r2, q: "What do they declare in 18:14?", a: "That their Lord is the Lord of the heavens and the earth, and that they call on no god beside Him." }
 
 paper:

@@ -7,37 +7,37 @@ intro: |
   Moses asks to learn from a servant of Allah, and agrees to a term. Three events follow, and questions pass between them. In this unit you track each question and each explanation, and compare two commentators on the treasure under the wall.
 lessons: [qr-g10.u7.l25, qr-g10.u7.l26, qr-g10.u7.l27, qr-g10.u7.l28]
 likely_error: "Applying the story to justify harm."
-repair: "The servant says he did not act on his own command (18:82). No one may copy those acts. If anyone is in danger, tell a trusted adult."
+repair: "The servant says he did not act on his own command (18:82). No one may copy the harmful acts. If anyone is in danger, tell a trusted adult, and in immediate danger call your local emergency services."
 summary_points:
   - "Moses asks to follow the servant in order to learn, and the servant warns that not knowing makes patience hard (18:66-68)."
   - "The servant sets a term: no asking until he mentions the matter (18:70)."
   - "Twice the servant asks whether he had not said Moses could not bear; the second time the Arabic adds a word meaning \"to you\"."
-  - "The servant says he did not act on his own command (18:82); nobody may copy what is told here."
+  - "The servant says he did not act on his own command (18:82); nobody may copy the harmful acts told here."
   - "On the treasure, al-Tabari chooses wealth and Ibn Kathir calls wealth the apparent sense of the passage."
 key_visual: qr-g10-u7-three-events
 handout:
   title: Act, question, explanation
   task: |
-    Draw a table with three rows: the ship, the lad, the wall. Make four columns: what the servant did, what Moses said, what the servant explained, and the verse numbers. Fill it from verses 71 to 82. Put a star beside what Moses says that is not a question. Under the table write the sentence of verse 82 about whose command the servant acted on, in your own words.
+    Draw a table with three rows: the ship, the lad, the wall. Make four columns: what the servant did, what Moses said, what the servant explained, and the verse numbers. Fill it from verses 71 to 82. Put a star beside what Moses says that is not a question. Under the table write the sentence of verse 82 about whose command the servant acted on, in your own words. Nothing here permits harm: if someone is in danger, tell a trusted adult, and call emergency services if it is immediate.
   needs: Paper and a pen.
 investigation:
   id: qr-g10.u7.inv
   title: The table of three events
   minutes: 30
-  brief: "Make a table of act, question asked and explanation given for the three events, and say why nobody may copy the acts."
+  brief: "Make a table of act, question asked and explanation given for the three events, and say why nobody may copy the harmful acts."
   steps:
     - id: read
       title: Read the events
       minutes: 8
       blocks:
+        - type: safety
+          title: Read this first
+          text: |
+            The account below includes damage to a ship and a killing. The servant says he did not act on his own command (18:82). Nothing here permits anyone to harm another. If someone may be hurt or has been hurt, tell a trusted adult straight away, and another if the first does not help. In immediate danger, call your local emergency services.
         - type: source
           ref: "q:18:71-77"
           teach: |
             A restatement: a hole is made in a ship, a lad is slain, and a falling wall is repaired. After the first two, Moses objects with a question and the servant reminds him of the warning. After the third, Moses remarks that payment could have been taken.
-        - type: safety
-          title: Read with care
-          text: |
-            These acts belong to this account, where the servant says he did not act on his own command (18:82). Nobody may do anything like them. If anyone is in danger or has been hurt, tell a trusted adult straight away.
     - id: explain
       title: Match the explanations
       minutes: 10
@@ -45,7 +45,7 @@ investigation:
         - type: source
           ref: "q:18:79-82"
           teach: |
-            The servant explains: the ship belonged to poor workers and a king was seizing every ship; the lad's parents were believers and there was fear for them; under the wall lay a treasure for two orphans whose father had been righteous.
+            The servant explains: the ship belonged to poor workers and a king was seizing every ship; the lad's parents were believers and there was fear for them, and it was intended that their Lord give them one better in his place; under the wall lay a treasure for two orphans whose father had been righteous, and the Lord intended that they grow to full strength and bring it out.
         - type: sort
           id: match
           evidence: guided
@@ -56,7 +56,7 @@ investigation:
             - { id: wall, label: The wall }
           items:
             - { id: i1, text: "A king was taking every ship by force.", category: ship, feedback: "Verse 79." }
-            - { id: i2, text: "The parents were believers.", category: lad, feedback: "Verse 80." }
+            - { id: i2, text: "The parents were believers.", category: lad, feedback: "Verses 80 and 81." }
             - { id: i3, text: "Treasure lay beneath for two orphans.", category: wall, feedback: "Verse 82." }
             - { id: i4, text: "It belonged to poor people who worked on the water.", category: ship, feedback: "Verse 79." }
           hint: "Each explanation names the thing or the people it concerns."
@@ -75,7 +75,7 @@ investigation:
           id: rows
           prompt: "Fill the other two rows, then write one sentence on why no one may copy these acts."
           model: |
-            Lad: he is slain; Moses asks whether an innocent person has been killed; the servant says the parents were believers and there was fear for them. Wall: it is repaired; Moses says payment could have been taken (not a question); the servant says treasure for two orphans lay beneath. No one may copy these acts, because the servant says he did not act on his own command (18:82).
+            Lad: he is slain; Moses objects, asking whether an innocent person has been killed; the servant says the parents were believers, there was fear for them, and it was intended that their Lord give them one better in purity and nearer to mercy (18:80-81). Wall: it is repaired; Moses says payment could have been taken (not a question); the servant says a treasure for two orphans lay beneath, and the wall was repaired so that they could grow up and bring it out. No one may copy the harmful acts, the damage and the killing, because the servant says he did not act on his own command (18:82).
           criteria:
             - "Both rows give the act, what Moses said and the explanation."
             - "I marked that the wall remark is not a question."
@@ -84,7 +84,7 @@ investigation:
   self_check:
     - "Each row matches the verses."
     - "I marked which of Moses's sentences are questions."
-    - "I wrote that these acts are not to be copied."
+    - "I wrote that the harmful acts are not to be copied."
     - "I added nothing the verses do not tell."
   paper: "The same table can be made on paper with the verse restatements in lessons 27 and 28."
 checks:

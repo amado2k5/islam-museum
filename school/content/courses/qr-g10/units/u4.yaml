@@ -9,10 +9,10 @@ lessons: [qr-g10.u4.l13, qr-g10.u4.l14, qr-g10.u4.l15, qr-g10.u4.l16]
 likely_error: "Turning verses on a person one knows."
 repair: "The passage speaks of its hearers. Say what it says, do not judge a person, and ask a trusted adult if a verse worries you."
 summary_points:
-  - "18:27-28 asks the listener to recite what was revealed, to stay with those who call on their Lord, and not to obey a heedless person."
-  - "18:29 states that the truth is from the Lord, names the choice of believing or disbelieving, and warns at once of Fire."
-  - "18:30-31 says the reward of goodly work is not lost and describes Gardens of Eden."
-  - "18:29 and 18:31 close with a resting-place called ill in one and fair in the other."
+  - "18:27-28 asks the listener to recite, to stay with those who call on their Lord seeking His Countenance, and not to obey one whose heart Allah made heedless, who follows lust and whose affairs are neglected."
+  - "18:29 states that the truth is from the Lord, then words of choice that Ibn Kathir reads as a stern warning, with Fire for wrongdoers."
+  - "18:30-31 says the reward of goodly work is not lost, for those who believe and do good works, and describes Gardens of Eden."
+  - "18:29 closes on a calamitous drink and ill resting-place; 18:31 on a blest reward and fair resting-place."
 key_visual: qr-g10-u4-two-endings
 handout:
   title: Two columns
@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "q:18:29"
           teach: |
-            The truth is from the Lord. Whoever will may believe or disbelieve. Fire has been prepared for disbelievers, and the verse calls the resting-place ill.
+            The truth is from the Lord; whoever will, let him believe or disbelieve, a stern warning. Fire is prepared for wrongdoers (Pickthall: disbelievers), and the verse calls the resting-place ill.
         - type: source
           ref: "q:18:31"
           teach: |
@@ -104,7 +104,7 @@ checks:
         type: choice
         prompt: "With whom is the listener told to keep himself in 18:28?"
         options:
-          - { id: call, text: "Those who call on their Lord morning and evening.", correct: true, feedback: "Yes, seeking His face." }
+          - { id: call, text: "Those who call on their Lord at morning and evening, seeking His face.", correct: true, feedback: "Yes, seeking His Countenance." }
           - { id: rich, text: "Those who have the most of the pomp of this life.", feedback: "Desiring that pomp is what the verse warns against." }
           - { id: own, text: "Those who follow their own lust and have no restraint.", feedback: "The verse says not to obey such a person." }
         unsure: "Think of the group first named in the verse."
@@ -141,7 +141,7 @@ checks:
         type: choice
         prompt: "An invented pupil writes, \"Verse 30 says good work is noticed only if it is large.\" What is the right correction?"
         options:
-          - { id: not, text: "The verse says goodly work is not lost; it names no size.", correct: true, feedback: "Yes. The verse does not mention size." }
+          - { id: not, text: "For believers, goodly work is not lost; no size is named.", correct: true, feedback: "Yes. The verse does not mention size." }
           - { id: small, text: "The verse says only small good work is kept safe.", feedback: "No size is named at all." }
           - { id: loss, text: "The verse says reward can be lost if work is small.", feedback: "The verse says the reward is not let go to waste." }
         unsure: "Find the words about reward. Do they mention how big the work is?"
@@ -169,7 +169,7 @@ checks:
         type: choice
         prompt: "In 18:29, what comes straight after the words about believing and disbelieving?"
         options:
-          - { id: warn, text: "A warning of Fire prepared for disbelievers.", correct: true, feedback: "Yes. The warning follows at once." }
+          - { id: warn, text: "A warning of Fire prepared for wrongdoers.", correct: true, feedback: "Yes. The warning follows at once." }
           - { id: garden, text: "A description of Gardens with flowing rivers.", feedback: "The Gardens are in verse 31." }
           - { id: recite, text: "A command to recite what was revealed.", feedback: "That is in verse 27." }
         unsure: "Think about what the verse says after the choice."

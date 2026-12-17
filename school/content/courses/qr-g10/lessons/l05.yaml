@@ -14,7 +14,7 @@ terms:
   - { id: portent, term: portent, plain: "Pickthall's word here for a sign; 18:9 speaks of Our portents" }
   - { id: deem, term: deem, plain: "to think or suppose something is so" }
   - { id: tarry, term: tarry, plain: "to stay or remain somewhere" }
-sources: ["q:18:9-12"]
+sources: ["q:18:9-12", "q:18:26", "w:tafsir-al-tabari-arabic", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -42,7 +42,21 @@ steps:
       - type: source
         ref: "q:18:9-12"
         teach: |
-          Verse 9 asks whether the one addressed thinks the People of the Cave and the Inscription are a wonder among Allah's signs. Verse 10 tells that the young men fled to the Cave and asked their Lord for mercy and right conduct. Verse 11 says their hearing was sealed there for a number of years. Verse 12 says they were then raised up, so that it might be known which of two parties would best reckon how long they had tarried.
+          Verse 9 asks whether the one addressed thinks the People of the Cave and the Inscription are a wonder among Allah's signs. Verse 10 tells that the young men fled to the Cave and asked their Lord for mercy and right conduct. Verse 11 says their hearing was sealed there for a number of years. In verse 12 Allah says: We raised them up, that We might know which of the two parties would best reckon how long they had tarried.
+      - type: source
+        ref: "q:18:26"
+        teach: |
+          Allah is Best Aware how long they stayed. So do not read verse 12 as saying that He did not know.
+      - type: more
+        title: "Al-Tabari, Jami al-Bayan, vol. 17, pp. 600-601"
+        source: "w:tafsir-al-tabari-arabic"
+        text: |
+          Al-Tabari explains verse 9: this story is not the most wondrous of Allah's signs. Creating the heavens and the earth, and the like, are greater.
+      - type: more
+        title: "Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, p. 137"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir gives the same comparison: the story is not the most wondrous of the signs.
       - type: gloss
         term: portent
       - type: gloss
@@ -60,9 +74,9 @@ steps:
           - { words: [1, 2], label: "The words that open the question." }
       - type: text
         text: |
-          No verse here replies yes or no. Instead the story is told. On this course's reading, the question turns the listener to think about how to weigh the story among Allah's signs, rather than asking for a report. That is a reading, and you may hold it with some doubt.
+          That is the two commentators' explanation. This course's own observation about the wording is separate: no verse here replies yes or no; the story is told.
 
-          The passage does not name the two parties or say how many years passed. Leave both open.
+          "The Inscription" is Pickthall's rendering of al-Raqim, whose sense is discussed. The passage does not name the two parties or give the years here.
       - type: example
         title: A worked example
         setup: "Look at verse 9."
@@ -115,12 +129,12 @@ steps:
         prompt: "An invented article begins: Do you think this one bridge is the only surprising thing in our town? It then describes the bridge. What is the question mainly doing?"
         options:
           - { id: weigh, text: "Leading the reader to weigh the bridge against other surprising things.", correct: true, feedback: "Yes. It frames what follows rather than waiting for a reply. Others might read it another way, so give your reason." }
-          - { id: fact, text: "Asking the reader to send the article's writer a fact about towns.", feedback: "The article does not wait for a reply. It goes straight on to describe." }
-          - { id: permit, text: "Asking the reader for permission to describe the bridge.", feedback: "The writer describes it without waiting, and the words do not ask to be allowed." }
+          - { id: fact, text: "Asking the reader to send the article's writer a fact about towns.", feedback: "The article is not after a fact from the reader; it goes straight on to describe." }
+          - { id: permit, text: "Asking the reader for permission to describe the bridge.", feedback: "The words do not ask to be allowed, and the writer goes on to describe." }
         reason:
           prompt: What supports your choice?
           options:
-            - { id: follow, text: "The description follows without waiting for an answer.", correct: true, feedback: "Yes. What comes after is strong evidence." }
+            - { id: follow, text: "The description follows, so the words are not mainly after a fact.", correct: true, feedback: "Yes. What comes after is strong evidence." }
             - { id: town, text: "The article is about a particular town and its bridge.", feedback: "The topic does not show what the question does." }
             - { id: one, text: "The question uses the word one about the bridge.", feedback: "One word is not enough. Look at what happens next." }
         unsure: "Does the article pause for an answer before going on?"
@@ -133,7 +147,7 @@ steps:
             - { id: blame, text: "Pressing the point that the helper wastes flour.", feedback: "Nothing in the scene shows a complaint." }
 
 recall:
-  - { id: qr-g10.u2.l5.r1, q: "What does the question of 18:9 ask about?", a: "Whether the one addressed deems the People of the Cave and the Inscription a wonder among Allah's signs." }
+  - { id: qr-g10.u2.l5.r1, q: "How do al-Tabari and Ibn Kathir explain the question of 18:9?", a: "The story is not the most wondrous of Allah's signs; greater ones include the creating of the heavens and the earth." }
   - { id: qr-g10.u2.l5.r2, q: "What do 18:11 and 18:12 say happened to the young men?", a: "Their hearing was sealed in the Cave for a number of years, and afterwards they were raised up." }
 
 paper:

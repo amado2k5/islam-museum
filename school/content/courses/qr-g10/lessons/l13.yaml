@@ -13,6 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: recite, term: recite, plain: "to read or say aloud words that were given" }
   - { id: heedless, term: heedless, plain: "Pickthall's word for a heart that pays no attention" }
+  - { id: abandoned, term: case abandoned, plain: "Pickthall's words: the person's affairs are left in neglect" }
 sources: ["q:18:27-28"]
 
 steps:
@@ -41,13 +42,15 @@ steps:
       - type: source
         ref: "q:18:27-28"
         teach: |
-          Verse 27 tells the listener to recite what has been revealed to him of the Scripture of his Lord. None can change His words, and there is no refuge beside Him. Verse 28 tells him to hold himself with those who call on their Lord morning and evening, seeking His face, and not to overlook them, desiring the pomp of the world. He is not to obey one whose heart is heedless of remembering Allah and who follows his own lust.
+          Verse 27 tells the listener to recite what has been revealed to him of the Scripture of his Lord. None can change His words, and there is no refuge beside Him. Verse 28 tells him to hold himself with those who call on their Lord morning and evening, seeking His face, and not to overlook them, desiring the pomp of the world. He is not to obey one whose heart, Allah says, We have made heedless of remembering Us, who follows his own lust and whose case has been abandoned.
         applies: |
           The passage speaks to Prophet Muhammad. A reader can notice what it asks of him. It does not give you a list of your classmates to avoid.
       - type: gloss
         term: recite
       - type: gloss
         term: heedless
+      - type: gloss
+        term: abandoned
       - type: verse
         ref: "q:18:28"
         marks:
@@ -55,13 +58,13 @@ steps:
           - { words: [19, 20], label: "The words telling him not to obey." }
       - type: text
         text: |
-          Two movements stand in verse 28. One is toward a group: keep yourself with them. The other is away from two things: from overlooking them, and from obeying a heedless person. Pickthall writes "Countenance" for what the callers seek.
+          Two movements stand in verse 28. One is toward a group: keep yourself with them. The other is away from two things: from overlooking them, and from obeying the person described. The words We have made heedless keep Allah as the one who acts. Pickthall writes "Countenance" for what the callers seek.
       - type: example
         title: A worked example
         setup: "Restate one part of verse 28 without adding anything."
         moves:
-          - { label: The words, text: "\"Obey not him whose heart We have made heedless of Our remembrance.\"" }
-          - { label: A restatement, text: "Do not follow the lead of someone whose heart does not attend to remembering Allah." }
+          - { label: The words, text: "\"Obey not him whose heart We have made heedless of Our remembrance, who followeth his own lust and whose case hath been abandoned.\"" }
+          - { label: A restatement, text: "Do not follow one whose heart Allah says He has made heedless of remembering Him, who follows his own desire and whose affairs are left in neglect." }
           - { label: Check, text: "The restatement names no real person and adds no punishment." }
       - type: text
         text: |
@@ -80,9 +83,9 @@ steps:
           - { id: avoid, label: "To avoid" }
         items:
           - { id: i1, text: "Recite what has been revealed.", category: do, feedback: "Verse 27 opens with this." }
-          - { id: i2, text: "Keep yourself with those who call on their Lord.", category: do, feedback: "This opens verse 28." }
+          - { id: i2, text: "Keep yourself with those who call on their Lord, seeking His Countenance.", category: do, feedback: "This opens verse 28." }
           - { id: i3, text: "Overlook those callers for worldly pomp.", category: avoid, feedback: "The verse says not to let the eyes overlook them." }
-          - { id: i4, text: "Obey one whose heart is heedless.", category: avoid, feedback: "The verse says not to obey him." }
+          - { id: i4, text: "Obey one whose heart Allah made heedless.", category: avoid, feedback: "The verse says not to obey him." }
         hint: "Look for the words not, or the positive command."
 
   - id: transfer

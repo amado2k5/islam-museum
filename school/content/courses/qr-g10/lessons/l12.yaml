@@ -55,12 +55,12 @@ steps:
         title: Al-Tabari
         source: "w:tafsir-al-tabari-arabic"
         text: |
-          Al-Tabari, Jami al-Bayan, vol. 17, pp. 646-648, Shakir edition. Two readings stand here: Qatada took the number as what others said, while Mujahid and others took it as Allah's own statement. Al-Tabari takes the second view.
+          Al-Tabari, Jami al-Bayan, vol. 17, pp. 646-648, Shakir edition. Qatada said the number was what the People of the Book said; Mujahid and others took it as Allah's own statement. Al-Tabari prefers this: Allah states how long they stayed until He raised them, and verse 26's "Allah is Best Aware how long" concerns the time from then on.
       - type: more
         title: Ibn Kathir
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 149-150, Salama edition. He takes the number as Allah's own statement, the second view. He adds that the nine years are the difference between lunar and solar counting. That explanation is his own.
+          Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, pp. 149-150, Salama edition. He takes the number as Allah's own statement. In this passage he explains the nine years as about the difference between lunar and solar counting. Ibn Kathir gives that explanation; it is not in the verse, and the match is approximate.
       - type: compare
         title: Side by side
         columns: [Al-Tabari, Ibn Kathir]
@@ -72,16 +72,16 @@ steps:
         setup: "Write one careful sentence about the number."
         moves:
           - { label: The verse, text: "The verse gives three hundred years and nine more." }
-          - { label: The views, text: "Some took it as what others said. Al-Tabari and Ibn Kathir take it as Allah's statement." }
+          - { label: The views, text: "Qatada said it was what the People of the Book said. Al-Tabari and Ibn Kathir take it as Allah's statement." }
           - { label: The limit, text: "The verse itself does not say anything about lunar or solar counting." }
       - type: text
         text: |
-          Pickthall's bracket reads like the first view. That is this course's observation. Both commentators named here take the second. Report this without ruling between translator and commentators.
+          The Arabic of 18:25 has no words for "(it is said)": that bracket is Pickthall's. It reads like the first view, which is this course's observation. Both commentators take the second; do not rule between translator and commentators.
       - type: text
         text: |
           Why does it matter who speaks? If the number is only what other people say, a reader should report it as their saying. If it is Allah's own statement, a reader reports it as the passage's telling. The words of the verse are the same in both readings. What changes is whose claim they are taken to be.
 
-          Verse 26 comes next and tells the listener to say that Allah is best aware how long they stayed. Read the two verses together. This lesson does not report how either commentator joins them, so do not guess. When you write about the passage, give the number, name the two views, and cite the volume and pages for each commentator you use.
+          Read verse 26 with verse 25, as al-Tabari does above; this lesson does not report how Ibn Kathir joins them. When you write, name the views and cite volume and pages.
 
   - id: try
     title: Attribute each point
@@ -118,13 +118,13 @@ steps:
         retry:
           prompt: "Another one. \"Every commentator says 18:25 is only other people's talk.\" Which correction is right?"
           options:
-            - { id: fix, text: "Some took it as others' words; al-Tabari and Ibn Kathir take it as Allah's.", correct: true, feedback: "Yes. It gives both views and names who holds the second." }
+            - { id: fix, text: "Qatada gave it as the People of the Book's saying; the two commentators do not.", correct: true, feedback: "Yes. It gives both views and names who holds the second." }
             - { id: flip, text: "Every commentator says it is Allah's statement, without any other view.", feedback: "Qatada's view, as al-Tabari reports it, was different." }
             - { id: mute, text: "No commentator says anything about who speaks in the verse.", feedback: "Both commentaries discuss the question." }
 
 recall:
   - { id: qr-g10.u3.l12.r1, q: "Which view of 18:25 do al-Tabari and Ibn Kathir take?", a: "That it is Allah's own statement; al-Tabari, vol. 17, pp. 646-648, and Ibn Kathir, vol. 5, pp. 149-150." }
-  - { id: qr-g10.u3.l12.r2, q: "What explanation of the nine years belongs to Ibn Kathir?", a: "That they are the difference between lunar and solar counting. The verse does not say this." }
+  - { id: qr-g10.u3.l12.r2, q: "What explanation of the nine years belongs to Ibn Kathir?", a: "That they are about the difference between lunar and solar counting, approximately. The verse does not say this." }
 
 paper:
   title: Without a screen

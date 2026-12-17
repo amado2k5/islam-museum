@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: mortal, term: mortal, plain: "a human being, who will die" }
-  - { id: inspired, term: inspired, plain: "Pickthall's word here for receiving a message from Allah" }
+  - { id: inspired, term: inspired, plain: "Pickthall's word here for receiving revelation from Allah, not a person's own good idea" }
 sources: ["q:18:107-108", "q:18:109", "q:18:110"]
 
 steps:
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:107-108"
         teach: |
-          A restatement: those who believe and do good works have the Gardens of Paradise as their welcome, to abide there with no wish to be moved.
+          A restatement: those who believe and do good works have the Gardens of Paradise as their welcome, to stay there for ever, with no wish to be moved.
       - type: source
         ref: "q:18:109"
         teach: |
@@ -57,7 +57,7 @@ steps:
       - type: source
         ref: "q:18:110"
         teach: |
-          Again the order is to say: I am only a mortal like you; it is inspired in me that your God is only One God. Then it speaks to anyone who hopes to meet the Lord: let that person do righteous work, and let no one share in the worship due to the Lord.
+          Again the order is to say: I am only a mortal like you; it is revealed to me (Pickthall says "inspireth": divine revelation) that your God is only One God. Then it speaks to anyone who hopes to meet the Lord: let that person do righteous work, and let no one share in the worship due to the Lord.
       - type: gloss
         term: mortal
       - type: gloss
@@ -83,7 +83,7 @@ steps:
           - { id: i1, text: "Do righteous work.", category: asks, feedback: "It is one of the two things asked." }
           - { id: i2, text: "I am only a mortal like you.", category: says, feedback: "The speaker says this about himself." }
           - { id: i3, text: "Give no one a share in worship of the Lord.", category: asks, feedback: "The second thing asked." }
-          - { id: i4, text: "Your God is only One God.", category: says, feedback: "This is the message said to be inspired." }
+          - { id: i4, text: "Your God is only One God.", category: says, feedback: "This is the message said to be revealed." }
         hint: "Ask which lines tell a person to do or not do something."
 
   - id: transfer

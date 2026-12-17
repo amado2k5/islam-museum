@@ -12,7 +12,7 @@ summary_points:
   - "The sleepers ask how long they stayed; the replies show a guess and a handing of the knowledge to their Lord."
   - "18:21 gives a purpose for disclosing them and reports a dispute; it does not give a city name, a year or a number."
   - "18:22 reports three sayings about number and tells the listener to say that his Lord is best aware."
-  - "Al-Tabari and Ibn Kathir take 18:25 as Allah's own statement; others, as al-Tabari reports, took it as people's words."
+  - "Al-Tabari and Ibn Kathir take 18:25 as Allah's statement; al-Tabari reports that Qatada said it was what the People of the Book said."
 key_visual: qr-g10-u3-who-speaks
 handout:
   title: Who speaks?
@@ -144,10 +144,10 @@ checks:
         type: choice
         prompt: "A pupil writes, \"Al-Tabari explains the nine years by lunar counting.\" What should be changed?"
         options:
-          - { id: ibn, text: "That explanation is given by Ibn Kathir, not al-Tabari.", correct: true, feedback: "Yes. Ibn Kathir adds it, vol. 5, pp. 149-150." }
+          - { id: ibn, text: "That explanation is given by Ibn Kathir, not al-Tabari.", correct: true, feedback: "Yes. Ibn Kathir gives it, vol. 5, pp. 149-150." }
           - { id: verse, text: "That explanation is written in the verse, not by any commentator.", feedback: "The verse gives only the number." }
           - { id: drop, text: "Nobody gives it, so the whole sentence should be removed.", feedback: "Ibn Kathir does give it, so the problem is the name." }
-        unsure: "Which of the two commentators added an explanation of the nine?"
+        unsure: "Which of the two commentators gives an explanation of the nine?"
         hint: "Ask whose view it is, as you learned to attribute."
       - id: qr-g10.u3.ca.5
         goal: transfer

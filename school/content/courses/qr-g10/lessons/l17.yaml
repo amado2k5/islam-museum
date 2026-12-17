@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:32-36"
         teach: |
-          Verses 32 and 33 describe what one man was given: two gardens of grapes, date-palms around them, tillage between them and a river. Each garden gave its fruit. In verse 34 he tells his comrade that he has more wealth and is stronger in men. In verses 35 and 36 he enters his garden, says he does not think it will ever perish or that the Hour will come, and says that if he is brought back to his Lord he will surely find something better.
+          Verses 32 and 33 describe what one man was given: two gardens of grapes, date-palms around them, tillage between them and a river. Each garden gave its fruit. In verse 34 he tells his comrade that he has more wealth and is stronger in men. In verses 35 and 36 he enters his garden while he wronged himself. He says he does not think it will ever perish or that the Hour will come, and says that if he is brought back to his Lord he will surely find something better.
         applies: |
           The story is given as a similitude, a comparison to think with. The verses name no place, people or time, so this course names none.
       - type: gloss
@@ -73,7 +73,7 @@ steps:
         prompt: Put these moments in the order the verses tell them.
         items:
           - { id: m1, text: "One man is given two gardens with a river." }
-          - { id: m2, text: "He tells his comrade he has more wealth and men." }
+          - { id: m2, text: "He tells his comrade he has more wealth and is stronger in men." }
           - { id: m3, text: "He enters his garden and says he does not think it will perish." }
           - { id: m4, text: "He says that if he is brought back to his Lord he will find better." }
         orders: [[m1, m2, m3, m4]]

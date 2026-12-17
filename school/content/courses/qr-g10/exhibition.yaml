@@ -69,33 +69,36 @@ cards:
     label: An added place
     prompt: An invented label says where the cave was. What would you do?
 example:
-  theme: What were the enduring good deeds of 18:46?
+  theme: Which are the enduring good deeds of 18:46? (This is the label's own question, not a question
+    from the Qur'an.)
   source: '18:46. Label: wealth and children are an ornament of this world''s life, and the enduring good
     deeds are better with your Lord.'
   place: 'A list of views. Label: each view with its source.'
   case: 'Too sure. Label: I write which view each commentator reports and which al-Tabari chooses.'
-  link: Al-Tabari (vol. 18, pp. 31-35) lists the five prayers, words of praise, good speech and all good
+  link: 'Al-Tabari (vol. 18, pp. 31-35) lists the five prayers, words of praise, good speech and all good
     deeds, and chooses all good deeds. Ibn Kathir (vol. 5, pp. 161-163) lists views and reports that choice.
+    For the surah''s own question, the label adds 18:66: Moses asks the servant whether he may follow
+    him, a request.'
 models:
 - level: clear
   label: '18:82. Translation: "and there was beneath it a treasure belonging to them". Al-Tabari (vol.
     18, pp. 87-89): some said knowledge, some wealth; he chooses wealth. Ibn Kathir (vol. 5, pp. 184-185):
-    wealth is the apparent sense. The verse does not say how much. Question: 18:72, the servant asks whether
-    he had not said it, to press that Moses could not bear.'
+    wealth is the apparent sense. The verse does not say how much. Question: 18:72, the servant asks Moses
+    whether he had not told him he could not bear with him.'
   comment: 'Clear: two commentators with places, their choices and one limit.'
 - level: strong
-  label: '18:82. Translation: "and there was beneath it a treasure belonging to them". Al-Tabari (vol.
-    18, pp. 87-89) reports knowledge written down and buried wealth, and prefers wealth because the usual
-    meaning of the Arabic word is stored money. Ibn Kathir (vol. 5, pp. 184-185) calls wealth the apparent
-    sense and notes al-Tabari''s choice. So they agree, though one gives a reason from language. The verse
-    does not say the amount or whose it was before. Question: 18:72, pressed, because the servant had
-    already answered it in 18:68.'
-  comment: 'Strong: the reason for each choice and how the question works.'
+  label: '18:82. Translation: "a treasure belonging to them". Al-Tabari (vol. 18, pp. 87-89) reports written
+    knowledge, a gold tablet of counsel and buried wealth; he prefers wealth, as the usual meaning of
+    the word. Ibn Kathir (vol. 5, pp. 184-185) calls wealth the apparent sense and notes that choice.
+    The verse does not say the amount. Question: 18:72, where the servant asks Moses whether he had not
+    told him he could not bear; it presses the warning of 18:67.'
+  comment: 'Strong: each reason the lesson''s sources give, one more reported view, and how the question
+    works.'
 rubric:
 - criterion: Explanations
   look: Only one view, or no names.
   clear: Two commentators with volume and page.
-  strong: I also give each one's reason.
+  strong: I also give each one's reason where the lesson's source gives one.
 - criterion: Layers
   look: Translation and commentary mixed.
   clear: Each is labelled and apart.

@@ -12,12 +12,12 @@ lessons:
 - qr-g10.u1.l3
 - qr-g10.u1.l4
 likely_error: Thinking that every question wants an answer.
-repair: Say what the verses before and after do with the question, and whether anyone waits for a reply or answers it.
+repair: Use the form of the words and the verses before and after to say what the question mainly does, and whether a reply is recorded.
 summary_points:
 - Surah al-Kahf opens by praising Allah, Who revealed the Book and put no crookedness in it.
-- 18:6 speaks of the grief of Prophet Muhammad over those who may not believe.
+- 18:6 speaks of the grief of Prophet Muhammad over those who may not believe; Ibn Kathir reads it as consolation.
 - 18:7 gives a purpose for the earth's ornament, a test of conduct; 18:8 says it will become barren.
-- A question may ask to find out, make a request, or press a point. The verses around it help you decide.
+- A question may ask to find out, make a request or press a point. Choose its main job; it may have a second.
 key_visual: qr-g10-u1-kinds
 handout:
   title: My question log
@@ -61,7 +61,7 @@ investigation:
     - type: sort
       id: log-sort
       evidence: guided
-      prompt: Which column entry fits each verse?
+      prompt: "Choose each question's main job. Which column entry fits?"
       categories:
       - id: find
         label: Asks to find out
@@ -77,7 +77,7 @@ investigation:
       - id: b
         text: 18:37, disbelief in the Creator
         category: push
-        feedback: On this course's reading it challenges rather than asks for news.
+        feedback: Its main job, on this course's reading, is to challenge; it may also invite him to think.
       - id: c
         text: 18:66, following the servant
         category: ask
@@ -90,7 +90,7 @@ investigation:
     - type: teachback
       id: defend
       prompt: 'Choose one row and explain your kind in three sentences: who asks and whom, what comes next, how sure you are.'
-      model: In 18:37 the companion asks the man who doubts. He does not wait for a reply and goes on to say what he holds in the next verse. So I read it as pressing a point, though a reader could argue he also wants the man to think and answer.
+      model: In 18:37 the companion asks the man who doubts. No reply is recorded before he goes on to say what he holds. So I read its main job as pressing a point, though he may also want the man to think.
       criteria:
       - It names who asks and whom.
       - It uses what comes before or after.
@@ -135,7 +135,7 @@ checks:
       - id: one
         text: The one addressed may torment himself with grief over those who may not believe.
         correct: true
-        feedback: Yes. The grief belongs to the one spoken to.
+        feedback: Yes. The grief is his, and Ibn Kathir reads the verse as consoling him.
       - id: them
         text: Those who do not believe will torment themselves with grief over their choice.
         feedback: The verse places the grief with the one addressed, not with them.
@@ -172,17 +172,17 @@ checks:
       prompt: 'An invented tired parent says to a child who is still up late: Do you think tomorrow will wait for you? and points to the bedroom. What is the question doing?'
       options:
       - id: push
-        text: Pressing that it is time to sleep, without expecting an answer.
+        text: Pressing that it is time to sleep.
         correct: true
-        feedback: Yes. The pointing shows what is wanted, and no reply is needed.
+        feedback: Yes. The pointing shows what is wanted; the parent is not after a fact.
       - id: find
         text: Asking the child for a fact about what tomorrow will bring.
-        feedback: The parent points to the bedroom rather than waiting for a fact.
+        feedback: The parent points to the bedroom, so a fact is not what is wanted.
       - id: ask
         text: Asking the child for permission to go to bed early.
         feedback: It is the child who is being told to go; the parent asks for no permission.
       unsure: What does the parent want to happen after speaking?
-      hint: Ask what the speaker does, and whether an answer is needed.
+      hint: Ask what the speaker does, and what that shows the words are for.
     - id: qr-g10.u1.ca.5
       goal: transfer
       kind: apply
@@ -208,7 +208,7 @@ checks:
       - id: i3
         text: 'A coach says to a team that ignored the rules: Do rules mean nothing to you? and walks off.'
         category: push
-        feedback: He does not wait, so the words make a point.
+        feedback: He walks off and is not after a fact, so the words mainly make a point.
       hint: For each one, ask what happens after the speaker has spoken.
   b:
     id: qr-g10.u1.cb
@@ -299,16 +299,16 @@ checks:
       prompt: An invented student says every question in a story must have an answer somewhere in it. Which reply keeps to what the lesson showed?
       options:
       - id: some
-        text: Some questions press a point, so no answer need follow them.
+        text: Some questions mainly press a point rather than seek an answer.
         correct: true
         feedback: Yes. Read what comes before and after to see which kind it is.
       - id: all
         text: Every question is answered, but the answer may be hidden.
-        feedback: A pressed point does not need an answer, so this claims too much.
+        feedback: A pressed point is not mainly after an answer, so this claims too much.
       - id: none
         text: No question in any story is ever given an answer by anyone.
         feedback: Some questions are answered, such as one that asks to find something out.
-      unsure: Think of a question someone asked without waiting for a reply.
+      unsure: Think of a question someone asked to make a point rather than to learn something.
       hint: Ask what a speaker may be doing other than looking for information.
 updated: '2026-12-16'
 review:

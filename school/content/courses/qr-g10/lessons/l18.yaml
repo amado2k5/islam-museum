@@ -26,12 +26,12 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "First guess: a speaker asks 'Do you really not see?' and goes straight on without waiting. What is the question most likely doing?"
+        prompt: "First guess: a speaker asks 'Do you really not see?' and goes straight on to give his own view. No reply is told. What is the question most likely doing?"
         options:
           - { id: push, text: "Pushing a point to the listener.", correct: true, feedback: "That is a good first guess. You will test it on verses 37 and 38." }
           - { id: info, text: "Collecting a missing fact.", feedback: "A person who wants a fact usually leaves room for the answer. Look at what follows." }
           - { id: permit, text: "Asking for permission.", feedback: "Nothing here is being requested. Think about what the speaker does next." }
-        unsure: "Imagine the pause after the question. Does the speaker leave one?"
+        unsure: "Look at the words after the question. Do they report any reply before the speaker goes on?"
         hint: "Ask what the speaker does right after asking."
 
   - id: read
@@ -43,7 +43,7 @@ steps:
         teach: |
           While disputing with him, the comrade asks whether he disbelieves in the One who created him from dust, then from a drop of seed, and then fashioned him as a man. In verse 38 the comrade says where he himself stands: Allah is his Lord, and he gives his Lord no partner.
         applies: |
-          This course reads the question as pressing a point. The reasons are inside the passage: the question itself says who created the man, and the speaker goes on without waiting. That is a reading, not a label written in the verse. The question marks in the English are Pickthall's punctuation, so the surrounding words matter more than the mark.
+          This course reads the question as pressing a point. The reasons are inside the passage: the question itself says who created the man, and no reply is recorded before the speaker states his faith. Its main purpose does not seem to be to get information. That is a reading, not a label written in the verse. The question marks in the English are Pickthall's punctuation, so the surrounding words matter more than the mark.
       - type: gloss
         term: dialogue
       - type: gloss
@@ -58,7 +58,7 @@ steps:
           - { words: [7, 8, 9, 10], label: "What the question already states: the One who created you of dust." }
       - type: example
         title: A worked example
-        setup: "Test whether the question of 18:37 waits for information."
+        setup: "Test whether the main purpose of the question of 18:37 is to get information."
         moves:
           - { label: Before it, text: "The man said he did not think the Hour would come (verse 36)." }
           - { label: Inside it, text: "The question states who created him, stage by stage (verse 37)." }
@@ -106,7 +106,7 @@ steps:
         reason:
           prompt: Which clue counts most?
           options:
-            - { id: knows, text: "The speaker does not wait and states his own view.", correct: true, feedback: "Yes. The question is followed at once by the speaker's own position." }
+            - { id: knows, text: "The speaker goes on to state his own view, and no reply comes first.", correct: true, feedback: "Yes. The question is followed at once by the speaker's own position." }
             - { id: mark, text: "There is a question mark.", feedback: "A question mark shows the form, not what the question does." }
         unsure: "Would an answer 'yes' or 'no' give the speaker anything he does not already know?"
         hint: "Ask whether the asker already knows the answer."
@@ -119,7 +119,7 @@ steps:
 
 recall:
   - { id: qr-g10.u5.l18.r1, q: "What does the question of 18:37 say about the Creator?", a: "That He created the man of dust, then of a drop of seed, and then fashioned him a man." }
-  - { id: qr-g10.u5.l18.r2, q: "Give one reason from the verses for reading it as a pressed question.", a: "The question itself states what the speaker holds, and verse 38 goes on to his own faith without waiting for an answer." }
+  - { id: qr-g10.u5.l18.r2, q: "Give one reason from the verses for reading it as a pressed question.", a: "The question itself states what the speaker holds, and no reply is recorded before verse 38 states the speaker's faith." }
 
 paper:
   title: Without a screen

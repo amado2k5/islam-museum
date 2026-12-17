@@ -28,7 +28,7 @@ steps:
         evidence: predict
         prompt: "First guess: if two verses end with similar wording, what is a listener likely to notice?"
         options:
-          - { id: differ, text: "The difference between the two words that change.", correct: true, feedback: "A good guess. Now compare the endings themselves." }
+          - { id: differ, text: "The differences between the words that change.", correct: true, feedback: "A good guess. Now compare the endings themselves." }
           - { id: same, text: "Nothing, since the endings are similar.", feedback: "Similar shape often draws the ear to what differs." }
           - { id: order, text: "Only which verse comes first.", feedback: "Order matters, but the changed words matter too." }
         unsure: "Say the two invented endings aloud. Which words do you stress?"
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:29-31"
         teach: |
-          Verse 29 ends by calling the drink calamitous and the resting-place ill. Verse 31 ends by calling the reward blest and the resting-place fair. In between, verse 30 speaks of those who believe and do good works.
+          Verse 29 ends by calling the drink calamitous and the resting-place ill. Verse 31 ends by calling the reward blest and the resting-place fair. In between, verse 30 says that for those who believe and do good works, the reward of goodly work is not lost.
       - type: gloss
         term: contrast
       - type: gloss
@@ -56,7 +56,7 @@ steps:
           - { words: [25, 26, 27, 28], label: "The ending about the reward and the resting-place." }
       - type: text
         text: |
-          You can compare the two on the page. The last Arabic word of each verse is written the same way. In English, Pickthall writes "resting-place" at the end of both. The judgements beside it are opposite: "ill" in one, "fair" in the other.
+          Compare the whole closing lines. Three pairs change: calamitous and blest, drink and reward, ill and fair. The words the resting-place stay parallel, and in Arabic both verses end with the same written word.
 
           This shows a contrast that the passage itself builds. It does not tell you anything about a particular person, and it does not say when or how anything will happen.
       - type: example
@@ -64,7 +64,7 @@ steps:
         setup: "Make a comparison in three steps."
         moves:
           - { label: Same, text: "Both endings speak of a resting-place." }
-          - { label: Different, text: "One resting-place is ill and the other fair." }
+          - { label: Different, text: "Calamitous drink and ill place; blest reward and fair place." }
           - { label: What it shows, text: "The two ends are set side by side so that each stands out against the other." }
       - type: text
         text: |
@@ -116,9 +116,9 @@ steps:
 
 recall:
   - { id: qr-g10.u4.l16.r1, q: "What word ends both 18:29 and 18:31 in Pickthall's English?", a: "Resting-place." }
-  - { id: qr-g10.u4.l16.r2, q: "What judgements stand beside it?", a: "Ill in 18:29 and fair in 18:31." }
+  - { id: qr-g10.u4.l16.r2, q: "Which three pairs change between the closing lines?", a: "Calamitous and blest, drink and reward, ill and fair; the resting-place stays." }
 
 paper:
   title: Without a screen
   text: |
-    Write the two closing sentences one above the other. Underline the word they share and box the two words that differ.
+    Write the two closing sentences one above the other. Underline the words they share and box the three pairs that differ.

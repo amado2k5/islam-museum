@@ -12,8 +12,8 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: addressed, term: addressed, plain: "spoken to directly; in English here, often shown by thou" }
-  - { id: statement, term: statement, plain: "Pickthall's word in 18:6 for what these people may not believe" }
-sources: ["q:18:4-6"]
+  - { id: statement, term: statement, plain: "Pickthall's word in 18:6; Ibn Kathir understands it here as the Qur'an" }
+sources: ["q:18:4-6", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -46,6 +46,15 @@ steps:
         term: addressed
       - type: gloss
         term: statement
+      - type: more
+        title: "Ibn Kathir, Tafsir al-Quran al-Azim, vol. 5, p. 137"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Ibn Kathir reads verse 6 as consoling the Messenger in his grief that they did not believe. The Arabic word bakhi' means destroying yourself with grief, and the sense is: do not, but deliver the message. He takes "this statement" to be the Qur'an.
+      - type: safety
+        title: If sorrow feels too heavy
+        text: |
+          This verse consoles; it never calls anyone to harm themselves. If you are in deep distress, tell a trusted adult now, and another if the first does not help. In immediate danger, call your local emergency services.
       - type: text
         text: |
           Verse 6 changes direction. Verses 4 and 5 speak about people who say a certain thing. Verse 6 speaks to Prophet Muhammad, and Pickthall puts his name in brackets to show it.
@@ -89,7 +98,7 @@ steps:
         text: |
           A reader may say that verse 6 is about people who are sad. It is not. The sorrow belongs to the one addressed, and it is over others who may not believe.
 
-          The verse tells of the depth of that grief. It does not give a plan for what anyone should do to those people.
+          The verse tells how deep that grief is, and Ibn Kathir reads it as consolation. It gives no plan for what anyone should do to those people.
       - type: selfcheck
         id: restate
         prompt: Restate verses 4 to 6 aloud or in your head, then check.
@@ -127,7 +136,7 @@ steps:
 
 recall:
   - { id: qr-g10.u1.l2.r1, q: "Whom does 18:4 warn, and what does 18:5 say about their saying?", a: "Those who say Allah has chosen a son. They have no knowledge of it, nor had their fathers; it is a dreadful word and they speak only a lie." }
-  - { id: qr-g10.u1.l2.r2, q: "Who is addressed in 18:6, and what may happen to him?", a: "Prophet Muhammad. He may torment himself with grief over their footsteps if they do not believe in this statement." }
+  - { id: qr-g10.u1.l2.r2, q: "Who is addressed in 18:6, and what may happen to him?", a: "Prophet Muhammad. He may torment himself with grief over their footsteps if they do not believe in this statement. Ibn Kathir reads this as consolation." }
 
 paper:
   title: Without a screen

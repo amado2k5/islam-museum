@@ -5,8 +5,10 @@ cards:
 - id: qr-g10.bridge.kinds
   title: Three kinds of question
   minutes: 2
-  idea: A question may ask to *learn* something, ask *permission or help*, or *press a point* without
-    waiting for an answer. Look at what happens next to decide which.
+  idea: 'A question may ask to *learn* something, ask *permission or help*, or *press a point*. What matters
+    is its main purpose, shown by the words around it. A pressed question can still get a reply.
+
+    '
   question:
     id: kinds
     prompt: A coach says to a player who has missed training again, "Do you think matches win themselves?"
@@ -15,7 +17,7 @@ cards:
     - id: press
       text: Pressing a point about training.
       correct: true
-      feedback: Yes. No answer is expected; the point is that training matters.
+      feedback: Yes. Its main purpose is not to learn anything; the point is that training matters.
     - id: learn
       text: Asking to learn how matches are won.
       feedback: A coach already knows. Look at when it is said.

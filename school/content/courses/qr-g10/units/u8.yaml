@@ -11,7 +11,7 @@ repair: "Name only what the verses name. Where they do not say who or where, wri
 summary_points:
   - "The account of Dhu'l-Qarneyn follows roads; the verses give no dates or place names for them."
   - "A people offer tribute for a barrier; he asks for their strength and calls the barrier a mercy from his Lord."
-  - "\"Shall We inform you?\" in 18:103 is answered at once, in the verses that follow."
+  - "\"Shall We inform you?\" in 18:103 is answered at once: verse 104 begins the answer, and 105-106 add disbelief in the revelations and the meeting with Allah, and mockery."
   - "The surah closes with a plain request: righteous work, and no one sharing in the worship due to the Lord."
 key_visual: qr-g10-u8-question-map
 handout:
@@ -82,7 +82,7 @@ investigation:
           id: map
           prompt: "Make your map of at least five questions, each with who, whom, kind and what follows. Then write two sentences on how the surah closes."
           model: |
-            18:19, one youth to the others, information, a guess in reply. 18:37, a companion to the owner, presses a point, he states his belief. 18:66, Moses to the servant, request, a warning. 18:94, a people to Dhu'l-Qarneyn, request, he asks for strength. 18:103, the order to say it, announces news, the answer follows. The surah closes with words to be said and a request for righteous work and worship given to the Lord alone.
+            18:19, one youth to the others, information, a guess in reply. 18:37, a companion to the owner, presses a point, he states his belief. 18:66, Moses to the servant, request, a warning. 18:94, a people to Dhu'l-Qarneyn, request, he asks for strength. 18:103, the order to say it, announces news, and the answer follows in 18:104-106, including disbelief and mockery. The surah closes with words to be said and a request for righteous work and worship given to the Lord alone.
           criteria:
             - "Each question has a speaker, a listener, a kind and what follows."
             - "I marked my judgements as judgements."
@@ -103,14 +103,14 @@ checks:
         kind: recall
         rationale: "Recall of the order of events, from lesson 29."
         type: order
-        prompt: "Put these in the order of verses 83 to 92."
+        prompt: "Put these in the order verses 83 to 92 tell them. The asking in verse 83 comes after the journeys in time."
         items:
           - { id: a, text: "People ask about Dhu'l-Qarneyn." }
           - { id: b, text: "He reaches the setting-place of the sun." }
           - { id: c, text: "He reaches the rising-place of the sun." }
         orders: [[a, b, c]]
         why: "Verse 83 speaks of the asking, verse 86 of the setting-place and verse 90 of the rising-place."
-        hint: "The first item is what starts the account. Then ask which journey is told before the other."
+        hint: "Follow the verse numbers, not the order in which things happened."
       - id: qr-g10.u8.ca.2
         goal: qr-g10.u8.o2
         kind: meaning
@@ -131,9 +131,9 @@ checks:
         type: choice
         prompt: "Read the two verses. Where does the answer to the question come from?"
         options:
-          - { id: next, text: "The next verse gives it straight away.", correct: true, feedback: "Yes. No reply from listeners is reported." }
+          - { id: next, text: "The next verse begins it straight away.", correct: true, feedback: "Yes. No reply from listeners is reported." }
           - { id: listen, text: "The listeners give it in their own words.", feedback: "No words of theirs appear here." }
-          - { id: none, text: "It is left without any answer at all.", feedback: "Verse 104 describes who is meant." }
+          - { id: none, text: "It is left without any answer at all.", feedback: "Verse 104 begins to describe who is meant, and verses 105-106 go on." }
         unsure: "Who is speaking in the second verse shown?"
         hint: "Ask what follows the question and who supplies it."
       - id: qr-g10.u8.ca.4
@@ -212,7 +212,7 @@ checks:
           - { id: seek, text: "Seeking the path from the listener who knows it.", feedback: "The speaker gives the path himself." }
           - { id: doubt, text: "Showing that the speaker has no idea where to go.", feedback: "The speaker states a path." }
         unsure: "Who gives the answer here?"
-        hint: "Ask whether the speaker waits."
+        hint: "Ask who supplies the answer."
       - id: qr-g10.u8.cb.5
         goal: transfer
         kind: apply

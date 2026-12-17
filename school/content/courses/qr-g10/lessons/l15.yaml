@@ -26,7 +26,7 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "First guess: after a verse about disbelievers and Fire, how might the next verses begin?"
+        prompt: "First guess: after a verse about wrongdoers and Fire, how might the next verses begin?"
         options:
           - { id: other, text: "With another group, those who believe and do good.", correct: true, feedback: "A good guess to check in verse 30." }
           - { id: same, text: "With the same warning said once more.", feedback: "Look at how verse 30 opens before deciding." }
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "q:18:29"
         teach: |
-          Verse 29, just before, warns disbelievers of Fire and water like molten lead, and calls the resting-place ill.
+          Verse 29, just before, warns wrongdoers (Pickthall: disbelievers) of Fire and water like molten lead, and calls the resting-place ill.
         applies: |
           The pairing is for reading the passage. It does not say which group any living person belongs to.
       - type: verse
