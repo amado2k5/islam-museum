@@ -29,12 +29,10 @@ steps:
     options:
     - id: a
       text: Allah, and a grown-up too.
-      picture: is-g02-kite
       correct: true
       feedback: Yes. Ask Allah and ask a grown-up.
     - id: b
       text: Nobody at all.
-      picture: is-g02-door
       feedback: You can ask for help.
     unsure: That is fine. Look at the pictures again.
     hint: Think of who helps.
@@ -125,16 +123,13 @@ steps:
     options:
     - id: a
       text: Trust Allah and ask a safe grown-up.
-      picture: is-g02-shop
       correct: true
       feedback: Yes. Ask a shop helper or your adult.
     - id: b
       text: Hide alone somewhere.
-      picture: is-g02-box
       feedback: Never hide. Ask for help.
     - id: c
       text: Leave the shop alone.
-      picture: is-g02-door
       feedback: Stay where you are and ask.
     unsure: That is fine. Look at the pictures again.
     hint: Think about safety.
@@ -143,16 +138,13 @@ steps:
       options:
       - id: a
         text: Trust Allah and ask for help.
-        picture: is-g02-bag
         correct: true
         feedback: Yes. Help is good.
       - id: b
         text: Kick the bag.
-        picture: is-g02-bag
         feedback: That hurts your foot.
       - id: c
         text: Pretend it is not there.
-        picture: is-g02-box
         feedback: Ask someone to help.
 - id: my-work
   title: My work

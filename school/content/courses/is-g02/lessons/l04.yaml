@@ -136,16 +136,13 @@ steps:
     options:
     - id: a
       text: Remember Allah with a quiet thank you.
-      picture: is-g02-tree
       correct: true
       feedback: Yes. Anywhere is fine.
     - id: b
       text: Wait until night only.
-      picture: is-g02-night
       feedback: No need to wait.
     - id: c
       text: Draw Allah on the tree.
-      picture: is-g02-paper
       feedback: Muslims do not draw Allah.
     unsure: That is fine. Look at the pictures again.
     hint: Think of Sami.
@@ -154,16 +151,13 @@ steps:
       options:
       - id: a
         text: Yes, at any time.
-        picture: is-g02-night
         correct: true
         feedback: Yes. Any time is fine.
       - id: b
         text: No, only at noon.
-        picture: is-g02-sun
         feedback: No. Any time is fine.
       - id: c
         text: Only in a car.
-        picture: is-g02-box
         feedback: No. Any place is fine.
 - id: my-work
   title: My work

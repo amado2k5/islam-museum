@@ -117,12 +117,10 @@ checks:
       options:
       - id: a
         text: He studies and trusts Allah.
-        picture: is-g02-books
         correct: true
         feedback: Yes.
       - id: b
         text: He sleeps only.
-        picture: is-g02-bed
         feedback: Trying comes too.
       unsure: That is fine. Look at the pictures again.
       hint: Two things together.
@@ -194,16 +192,13 @@ checks:
       options:
       - id: a
         text: Allah.
-        picture: is-g02-sunrise
         correct: true
         feedback: Yes.
       - id: b
         text: A lamp.
-        picture: is-g02-lamp
         feedback: No.
       - id: c
         text: A shoe.
-        picture: is-g02-shoes
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The verse names Him.

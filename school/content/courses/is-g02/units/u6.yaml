@@ -95,16 +95,13 @@ checks:
       options:
       - id: a
         text: Allah.
-        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Toys.
-        picture: is-g02-toy-box
         feedback: No.
       - id: c
         text: Lunch.
-        picture: is-g02-bread
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: The verse.
@@ -194,12 +191,10 @@ checks:
       options:
       - id: a
         text: Remembering Allah.
-        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Winning games.
-        picture: is-g02-blocks
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Remember.
@@ -231,12 +226,10 @@ checks:
       options:
       - id: a
         text: Worship and remember Allah.
-        picture: is-g02-prayer-mat
         correct: true
         feedback: Yes.
       - id: b
         text: Build a boat.
-        picture: is-g02-boat
         feedback: No.
       unsure: That is fine. Look at the pictures again.
       hint: Remember Me.

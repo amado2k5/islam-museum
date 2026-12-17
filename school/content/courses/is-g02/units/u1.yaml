@@ -72,12 +72,10 @@ investigation:
       options:
       - id: a
         text: Thank you, Allah.
-        picture: is-g02-garden
         correct: true
         feedback: Yes. A glad word.
       - id: b
         text: Nothing is good.
-        picture: is-g02-box
         feedback: There is much to be glad about.
       unsure: That is fine. Look at the pictures again.
       hint: Think of thanks.
@@ -101,16 +99,13 @@ checks:
       options:
       - id: a
         text: Allah.
-        picture: is-g02-sunrise
         correct: true
         feedback: Yes. Allah.
       - id: b
         text: A lamp.
-        picture: is-g02-lamp
         feedback: A lamp is a thing.
       - id: c
         text: A toy.
-        picture: is-g02-blocks
         feedback: A toy is a thing.
       unsure: That is fine. Look at the pictures again.
       hint: Think of the sunrise.
@@ -142,16 +137,13 @@ checks:
       options:
       - id: a
         text: Allah.
-        picture: is-g02-sunrise
         correct: true
         feedback: Yes.
       - id: b
         text: The sun.
-        picture: is-g02-sun
         feedback: The verse says Allah.
       - id: c
         text: A cloud.
-        picture: is-g02-window-leaves
         feedback: The verse says Allah.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the verse.
@@ -164,12 +156,10 @@ checks:
       options:
       - id: a
         text: Say a quiet thank you to Allah.
-        picture: is-g02-garden
         correct: true
         feedback: Yes.
       - id: b
         text: Draw Allah there.
-        picture: is-g02-paper
         feedback: No pictures of Allah.
       unsure: That is fine. Look at the pictures again.
       hint: Think of Sami.
@@ -245,12 +235,10 @@ checks:
       options:
       - id: a
         text: Trust Allah.
-        picture: is-g02-pot-sprout
         correct: true
         feedback: Yes. Trust.
       - id: b
         text: Hide away.
-        picture: is-g02-box
         feedback: The verse says trust.
       unsure: That is fine. Look at the pictures again.
       hint: Listen to the end.

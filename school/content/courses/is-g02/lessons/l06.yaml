@@ -29,12 +29,10 @@ steps:
     options:
     - id: a
       text: Look for it and trust Allah.
-      picture: is-g02-glove
       correct: true
       feedback: Yes. Look and trust.
     - id: b
       text: Sit still and do nothing.
-      picture: is-g02-bed
       feedback: Trusting does not mean stopping.
     unsure: That is fine. Look at the pictures again.
     hint: Think of the seed story.
@@ -125,16 +123,13 @@ steps:
     options:
     - id: a
       text: Wait calmly and trust Allah.
-      picture: is-g02-clock-face
       correct: true
       feedback: Yes. Stay calm and safe.
     - id: b
       text: Run into the road.
-      picture: is-g02-door
       feedback: Never do that. Stay with a grown-up.
     - id: c
       text: Cry and give up.
-      picture: is-g02-puddle
       feedback: You can wait calmly.
     unsure: That is fine. Look at the pictures again.
     hint: Stay with your grown-up.
@@ -143,16 +138,13 @@ steps:
       options:
       - id: a
         text: Build again and trust Allah.
-        picture: is-g02-blocks
         correct: true
         feedback: Yes. Try again.
       - id: b
         text: Throw the blocks.
-        picture: is-g02-broken-toy
         feedback: Throwing may hurt.
       - id: c
         text: Say you are bad.
-        picture: is-g02-broken-toy
         feedback: You are not bad. Try again.
 - id: my-work
   title: My work

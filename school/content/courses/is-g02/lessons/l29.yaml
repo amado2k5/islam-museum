@@ -128,16 +128,13 @@ steps:
     options:
     - id: a
       text: Eat and thank Allah.
-      picture: is-g02-meal
       correct: true
       feedback: Yes. Thankful eating.
     - id: b
       text: Wait until tomorrow.
-      picture: is-g02-clock-face
       feedback: The fast ends at sunset.
     - id: c
       text: Throw food away.
-      picture: is-g02-bin
       feedback: Do not waste food.
     unsure: That is fine. Look at the pictures again.
     hint: Think of thanks.
@@ -146,16 +143,13 @@ steps:
       options:
       - id: a
         text: Pass food to others.
-        picture: is-g02-share-plate
         correct: true
         feedback: Yes. Sharing is kind.
       - id: b
         text: Grab all of it.
-        picture: is-g02-bread
         feedback: Others need some too.
       - id: c
         text: Spill on purpose.
-        picture: is-g02-puddle
         feedback: That wastes food.
 - id: my-work
   title: My work
