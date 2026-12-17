@@ -487,3 +487,54 @@ Part 3 read: 129 of 129 pages (qr-g10-part3.pdf, combined pages 232–360)
 qr-g10-part3.pdf
 
 All three parts read in full: Yes — Part 1 (114 pages) + Part 2 (117 pages) + Part 3 (129 pages) = 360 of 360 pages read in full.
+
+## Check of the changed text, in the same chat
+
+Gemini said
+Status
+
+Not an approval. The diff addresses the wording, safeguarding, and attribution clarifications across the course YAML files, and the garbled Arabic / 1-for-l artifacts are noted as PDF text-extraction issues rather than source text errors
+. Below are only the items that remain open or were newly introduced by the diff.
+qr-g10-changes.txt
+
+Still Open
+
+Medium — Unverified Classical Scholar Citations & Pending Human Sign-Off
+
+Where: course.yaml, lessons/l25.yaml, lessons/l28.yaml, podcast.yaml
+.
+
+What is still wrong: course.yaml continues to carry human_review: none, and the diff adds a new unverified page citation in l28.yaml (al-Tabari reporting the gold tablet with counsel, vol. 18, p. 88) and in l29.yaml (Ibn Kathir on the setting sun, vol. 5, p. 190). The podcast.yaml diff did not touch or verify the extra claim on 18:46 that al-Tabari says "nothing in the Qur'an or a report from the Messenger of God limits them."
+
+Medium — Missing Arabic Script Column in the Vocabulary Table
+
+Where: vocabulary.yaml (and PDF build template)
+.
+
+What is still wrong: The diff only updates the meaning field on al-Raqim
+. It does not add an Arabic-script value or rename the Arabic column header, so unless the PDF template itself was updated separately, the rendered table will still show only the Qur'anic reference (Qur'an 18:9, word 1) under the Arabic header.
+
+Medium — Replacement Characters (``) in Exhibition, Podcast, and Vocabulary Table
+
+Where: exhibition.yaml, podcast.yaml, vocabulary.yaml
+.
+
+What is still wrong: No non-ASCII hyphen/dash normalization appears in the text diff
+, so verify in the rebuilt PDF that words such as alTabari, alKahf, alRaqim, and 18:82 no longer render replacement characters.
+
+qr-g10-changes.txt
+New Issue Introduced
+
+Low — Unquoted Timestamp in podcast.yaml
+
+Where: school/content/courses/qr-g10/podcast.yaml, chapter qr-g10.podcast.c2, line 62
+.
+qr-g10-changes.txt
+
+Change: start: '0:45' was changed to start: 0:45
+.
+qr-g10-changes.txt
+
+Why it matters: Unquoted 0:45 is valid as a string in YAML 1.2, but YAML 1.1 parsers (including standard PyYAML loaders) parse sexagesimal 0:45 as the integer 45 rather than the string '0:45', which can break timestamp formatting during site or PDF builds. Restore the single quotes (start: '0:45').
+
+Logged as G-F01, G-F02, G-F03 and G-F04, in that order.

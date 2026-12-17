@@ -151,7 +151,7 @@ checks:
         type: choice
         prompt: "An invented person says, \"I will damage my neighbour's gate for their own good, like the servant.\" What is the best answer?"
         options:
-          - { id: no, text: "No. The servant says he did not act on his own command.", correct: true, feedback: "Yes. The verse gives no permission to anyone else. Tell a trusted adult if someone plans harm." }
+          - { id: no, text: "No. The servant says he did not act on his own command.", correct: true, feedback: "Yes. The verse gives no permission to anyone else. Tell a trusted adult if someone plans harm. If anyone is in danger, tell a trusted adult, then another if the first does not help; in immediate danger call your local emergency services." }
           - { id: ok, text: "Yes, if the person is sure that good will follow.", feedback: "Being sure is not permission. The verse does not give anyone leave to do this." }
           - { id: ask, text: "Yes, if the neighbour is told the reason afterwards.", feedback: "Explaining afterwards does not make harm allowed." }
         unsure: "What does verse 82 say about whose command this was?"
@@ -216,10 +216,10 @@ checks:
         type: choice
         prompt: "A friend in an invented story says, \"The servant did it, so hurting someone for a good reason is fine.\" Which reply is right?"
         options:
-          - { id: stop, text: "Say nobody may copy it, and get a trusted adult.", correct: true, feedback: "Yes. The story gives no licence to harm, and safety comes first." }
+          - { id: stop, text: "Say nobody may copy it, and get a trusted adult.", correct: true, feedback: "Yes. The story gives no licence to harm, and safety comes first. If anyone is in danger, tell a trusted adult, then another if the first does not help; in immediate danger call your local emergency services." }
           - { id: agree, text: "Say it can be fine, if the reason is a good one.", feedback: "A good reason in your own view gives no permission to harm." }
           - { id: wait, text: "Say nothing, and see how the reason turns out.", feedback: "Waiting can leave someone in danger. Tell a trusted adult." }
         unsure: "If someone might be hurt, what is the first thing to do?"
         hint: "Ask who could be harmed and who can help."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

@@ -587,4 +587,182 @@ The accessible versions substantiate the main interpretations but do not establi
 islamweb.net
 +4
 
-I would retain the existing citations provisionally, while requiring verification against the exact OpenITI files before removing the draft
+I would retain the existing citations provisionally, while requiring verification against the exact OpenITI files before removing the draft before removing the draft status.
+
+8. Qur'anic text and marked Arabic
+
+I checked a number of Arabic word markings, including:
+
+kam and labithtum — 18:19.
+
+wa-r-raqīm — 18:9.
+
+a-kafarta — 18:37.
+
+wa-kayfa — 18:68.
+
+laka — 18:75.
+
+kanzun — 18:82.
+
+hal and nunabbiʾukum — 18:103.
+
+I found no confirmed wrong-word marking in those inspected examples.
+
+An additional concern is that the course sometimes attributes English punctuation to Pickthall personally, whereas the source register states that punctuation was not compared against the printed 1930 edition. Until that comparison is performed, describe it as the punctuation in the course's digital edition of Pickthall.
+
+9. Review completeness and limitations
+
+Did I read the whole PDF? Yes, I examined the extracted textual content across all 356 pages, with identical repeated text consolidated. This was not a page-by-page visual inspection of every page.
+
+I did not independently:
+
+Compare every Arabic character and diacritic against the canonical Tanzil source file.
+
+Compare every translated verse against the original 1930 printed edition.
+
+Visually verify every Arabic underline, marker and diagram.
+
+Establish every exact commentary page number against the specified printed editions.
+
+Test the live school's interactive assessments, navigation or privacy behaviour.
+
+Review any podcast recording, because no recording exists.
+
+The unrelated courses referenced within the shared source register were not independently audited.
+
+10. Recommendation
+
+Return the course for correction before substantive human scholarly review.
+
+The five high-severity findings should be addressed first, followed by the medium-severity corrections. Particular attention should be given to the complete explanation of 18:78–82, safeguarding for minors, the interpretation of 18:86, and fidelity between the Arabic verses and the school's restatements.
+
+The overall course structure is suitable for further development, but its central promise of careful textual reading demands a higher degree of precision in its own explanations and model answers.
+
+This is an AI pre-review identifying defects and verification gaps, not course approval or scholarly certification.
+
+## Check of the changed text, in the same chat
+
+T said:
+Qur’an 10 — Follow-up review
+
+I read the entire 1,306-line change file and compared it with the previous high- and medium-severity findings.
+
+Remaining findings
+
+Original ID
+
+Severity
+
+Location and remaining problem
+
+QR10-H02
+
+Medium — reduced
+
+Unit 7 checks A and B: The main safeguarding passages are substantially improved, but standalone assessments still omit emergency escalation and seeking another trusted adult if the first does not help.
+
+QR10-H03
+
+High
+
+Consultation and recitation guidance: Parental help is now mentioned on the course page, but supervision and avoiding private contact with unknown adults are not explicit. Lessons 18, 23 and 31 also retain independent referrals to scholars.
+
+QR10-M03
+
+Medium
+
+Lesson 7: The feedback claiming that every question has a question mark remains incorrect. Replace it with the observation that punctuation alone does not establish a question's purpose.
+
+QR10-M06
+
+Medium
+
+Lesson 5, 18:12: The reference to 18:26 safeguards against misunderstanding divine knowledge, but does not explain the wording of 18:12. Al-Tabari explains it in terms of Allah's servants discovering through investigation which group was more accurate. This is a verified commentary explanation you could use.
+[Arabic text] 12
+
+QR10-M10
+
+Medium
+
+Lesson 8 and Unit 2: The combined list is now honestly described, but the two-column diagram and paper exercise still require learners to allocate views to individual commentators without supplying the necessary information. Either provide verified attributions or redesign the exercise.
+
+QR10-M12
+
+Medium
+
+Lesson 9: The revised restatement still omits the final consequence in 18:20: that if they return to the persecutors' religion, they will never prosper. It also leaves the divine agency in turning the sleepers over implicit.
+
+QR10-M16
+
+Medium
+
+Lesson 12: The description of al-Tabari's interpretation of 18:26 as concerning the time “from then on” is imprecise. He discusses the period after their subsequent deaths until the time of revelation. Clarify both endpoints.
+[Arabic text] 25
+
+QR10-M21
+
+Medium
+
+Unit 4, check A: “For believers, goodly work is not lost” still omits the explicit reference to the reward of righteous work in 18:30.
+
+QR10-M23
+
+Medium
+
+Unit 5 diagram: No change to the garden illustration appears in the supplied diff. The river shown outside both gardens remains an unresolved visual discrepancy.
+
+QR10-M34
+
+Medium
+
+Lesson 25: The revised disclosure is honest, but the identification of al-Khidr still lacks a direct numbered hadith reference. Sahih al-Bukhari 3401 is an appropriate reference.
+beta.sunnah.com
+
+QR10-M36
+
+Medium
+
+Lesson 28: The gold-tablet interpretation is now included under al-Tabari. However, Ibn Kathir also records it and explicitly discusses how a gold tablet containing knowledge could reconcile the wealth and knowledge interpretations. Include his treatment for a fair comparison.
+[Arabic text] 82
+
+New or outstanding issues in revised material
+
+ID
+
+Severity
+
+Location and fix
+
+QR10-R2-M01
+
+Medium
+
+Final exhibition, Clear model: The revision removes the explicit explanation that 18:72 presses a point. Restore it so the model again demonstrates the required question classification.
+
+QR10-R2-M02
+
+Medium
+
+Unit 8 investigation: The revised model still does not identify both the speaker and listener for 18:103, despite the assessment criteria requiring both. It also provides only one sentence about the ending instead of the requested two.
+
+QR10-R2-L01
+
+Low
+
+Unit 7 investigation: Feedback identifying the parents as believers now cites 18:80–81. That particular statement is in 18:80; verse 81 concerns the intended replacement. Correct the reference.
+
+Original IDs remaining open
+
+High: H03.
+
+Medium, including downgraded findings: H02, M03, M06, M10, M12, M16, M21, M23, M34, M36.
+
+The remaining original high- and medium-severity findings are satisfactorily addressed in the supplied changes.
+
+Review limitation: I checked the complete change file and relevant commentary passages, not a regenerated PDF or the exact pagination of every newly cited printed edition. This remains an AI corrective review, not scholarly certification.
+
+
+## Ids given to the unnumbered "additional" corrections of section 5, in its order
+
+QR10-A01, QR10-A02, QR10-A03, QR10-A04, QR10-A05, QR10-A06, QR10-A07, QR10-A08.

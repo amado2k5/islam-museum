@@ -141,7 +141,7 @@ checks:
         type: choice
         prompt: "An invented pupil writes, \"Verse 30 says good work is noticed only if it is large.\" What is the right correction?"
         options:
-          - { id: not, text: "For believers, goodly work is not lost; no size is named.", correct: true, feedback: "Yes. The verse does not mention size." }
+          - { id: not, text: "The reward of goodly work by believers is not lost; no size is named.", correct: true, feedback: "Yes. The verse does not mention size." }
           - { id: small, text: "The verse says only small good work is kept safe.", feedback: "No size is named at all." }
           - { id: loss, text: "The verse says reward can be lost if work is small.", feedback: "The verse says the reward is not let go to waste." }
         unsure: "Find the words about reward. Do they mention how big the work is?"
@@ -224,4 +224,4 @@ checks:
         unsure: "Can anyone see what is in another person's heart?"
         hint: "Ask what the verse can tell you about one classmate."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

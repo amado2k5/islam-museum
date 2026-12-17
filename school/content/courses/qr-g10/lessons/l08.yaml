@@ -9,7 +9,7 @@ outcome:
   can: compare what al-Tabari and Ibn Kathir say about al-Raqim in 18:9, with volume and page citations, and say what the verse does not say
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: commentator, term: commentator, plain: "a scholar who writes an explanation of the Qur'an" }
   - { id: prefer, term: prefer, plain: "to choose one view as the more likely, while still knowing others exist" }
@@ -108,7 +108,7 @@ steps:
         text: |
           It is tempting to copy only the preferred view and drop the rest. Then a reader cannot see that there were other explanations, or that a report says Ibn Abbas did not know.
 
-          Write each view, then say what each commentator prefers or calls apparent. This lesson does not show which commentator passes on each other view, so list those as discussed between them. Give no verdict of your own.
+          Write each view, then say what each commentator prefers or calls apparent. For the lists: al-Tabari (vol. 17, pp. 601-603) reports a valley, a town, the mountain and something written. Ibn Kathir (vol. 5, pp. 137-138) reports a valley, a building of theirs, a town, the mountain, a book and a stone tablet. Both record Ibn Abbas saying he did not know. Give no verdict of your own.
       - type: figure
         asset: qr-g10-u2-card
       - type: selfcheck

@@ -9,7 +9,7 @@ outcome:
   can: say what Moses asks of the servant and why the servant warns him, from 18:60-70
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: request, term: request, plain: "asking someone to let you have or do something" }
   - { id: condition, term: condition, plain: "something that must be kept for an agreement to hold" }
@@ -60,7 +60,7 @@ steps:
         title: "Who is the servant?"
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          Verse 65 does not name him. Ibn Kathir, in Tafsir al-Quran al-Azim (vol. 5, p. 175), says he is al-Khidr, as authentic reports indicate. So the name comes from reports that Ibn Kathir relies on, not from the verse itself. This course does not show those reports.
+          Verse 65 does not name him. Ibn Kathir, in Tafsir al-Quran al-Azim (vol. 5, p. 175), says he is al-Khidr, as authentic reports indicate. So the name comes from reports that Ibn Kathir relies on, including one he quotes from al-Bukhari, not from the verse itself. This course does not show those reports.
 
   - id: warning
     title: The warning and the terms

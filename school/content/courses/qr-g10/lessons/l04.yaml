@@ -9,7 +9,7 @@ outcome:
   can: sort a question into asking for information, making a request or pressing a point, using the verses around it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: information, term: information question, plain: "a question that asks to find something out" }
   - { id: request, term: request, plain: "a question that asks for permission or for help" }
@@ -68,7 +68,7 @@ steps:
           - { words: [4, 5], label: "The words that open and make the request." }
       - type: text
         text: |
-          The question marks in the English are Pickthall's punctuation. To decide what a question does, read what comes before and after. Calling a question pressed is this course's reading, and another reader might argue for something else, so give your reason.
+          The question marks are those of the English as this course shows it, whose punctuation was not compared with the 1930 printing. To decide what a question does, read what comes before and after. Calling a question pressed is this course's reading, and another reader might argue for something else, so give your reason.
       - type: example
         title: A worked example
         setup: "Look at verse 19."

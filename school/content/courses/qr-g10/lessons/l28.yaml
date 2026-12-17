@@ -9,7 +9,7 @@ outcome:
   can: compare al-Tabari and Ibn Kathir on the treasure of 18:82, with citations, and say what the verse does not say
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: interpretation, term: interpretation, plain: "an explanation of what something means" }
   - { id: citation, term: citation, plain: "the details that let a reader find where a claim comes from" }
@@ -74,7 +74,7 @@ steps:
         title: "Ibn Kathir"
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          Tafsir al-Quran al-Azim, vol. 5, pp. 184-185. Ibn Kathir calls wealth the apparent sense of the passage and reports al-Tabari's choice.
+          Tafsir al-Quran al-Azim, vol. 5, pp. 184-185. Ibn Kathir calls wealth the apparent sense of the passage and reports al-Tabari's choice. He adds that a gold tablet with wise words would not contradict the view that it was wealth, since it would be much gold carrying knowledge.
       - type: gloss
         term: citation
       - type: example

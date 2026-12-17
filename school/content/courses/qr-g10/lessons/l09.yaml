@@ -9,7 +9,7 @@ outcome:
   can: tell a question that asks for information from one that presses a point, using the replies around it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: information, term: a question for information, plain: "a question asked to find something out" }
   - { id: pressed, term: a pressed point, plain: "a question whose main purpose is to push an idea, not to get information" }
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:18:17-20"
         teach: |
-          Verse 19: Allah wakes them to question one another. One asks how long they stayed; replies follow. Then come instructions, not yet actions: send one to the city with a silver coin for the purest food, let him be courteous, and let no one know of them. Verse 20 gives the reason: if their people found them, they would stone them or force them back to their religion.
+          Verse 19: Allah wakes them to question one another. One asks how long they stayed; replies follow. Then come instructions, not yet actions: send one to the city with a silver coin for the purest food, let him be courteous, and let no one know of them. Verse 20 gives the reason: if their people found them, they would stone them or force them back to their religion, and then they would never prosper. In verse 18 Allah says He caused the sleepers to turn over to the right and the left.
       - type: text
         text: |
           Before that, verse 17 tells how the sun passes their cave on the right and left as they lie in its hollow, one of Allah's signs: whom He guides is led aright, and whom He sends astray finds no guiding friend. In verse 18 they seem awake though asleep and are turned over, their dog at the threshold; an onlooker would have fled in awe.

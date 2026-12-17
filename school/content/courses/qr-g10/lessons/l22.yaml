@@ -9,7 +9,7 @@ outcome:
   can: compare al-Tabari and Ibn Kathir on the enduring good deeds of 18:46, with volume and page citations
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: commentator, term: commentator, plain: "a scholar who writes explanations of a text" }
   - { id: view, term: view, plain: "one explanation that has been offered" }

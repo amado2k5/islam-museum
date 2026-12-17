@@ -82,7 +82,7 @@ investigation:
           id: map
           prompt: "Make your map of at least five questions, each with who, whom, kind and what follows. Then write two sentences on how the surah closes."
           model: |
-            18:19, one youth to the others, information, a guess in reply. 18:37, a companion to the owner, presses a point, he states his belief. 18:66, Moses to the servant, request, a warning. 18:94, a people to Dhu'l-Qarneyn, request, he asks for strength. 18:103, the order to say it, announces news, and the answer follows in 18:104-106, including disbelief and mockery. The surah closes with words to be said and a request for righteous work and worship given to the Lord alone.
+            18:19, one youth to the others, information, a guess in reply. 18:37, a companion to the owner, presses a point, he states his belief. 18:66, Moses to the servant, request, a warning. 18:94, a people to Dhu'l-Qarneyn, request, he asks for strength. 18:103, the Messenger is told to ask it of those addressed; it announces news, and the answer follows in 18:104-106, including disbelief and mockery. The surah closes with words to be said. They ask whoever hopes to meet the Lord to do righteous work and to give worship to the Lord alone.
           criteria:
             - "Each question has a speaker, a listener, a kind and what follows."
             - "I marked my judgements as judgements."
@@ -226,4 +226,4 @@ checks:
         unsure: "What does the verse actually say about them?"
         hint: "Ask what the passage names and what it leaves unsaid."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }

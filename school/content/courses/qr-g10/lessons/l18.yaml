@@ -9,7 +9,7 @@ outcome:
   can: read the question of 18:37 as a pressing question inside a dialogue, and give reasons from the verses
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g10/review-log.json" }
 terms:
   - { id: dialogue, term: dialogue, plain: "talk between people, each answering the other" }
   - { id: pressing, term: pressing question, plain: "a question used to push a point more than to get information" }
@@ -43,7 +43,7 @@ steps:
         teach: |
           While disputing with him, the comrade asks whether he disbelieves in the One who created him from dust, then from a drop of seed, and then fashioned him as a man. In verse 38 the comrade says where he himself stands: Allah is his Lord, and he gives his Lord no partner.
         applies: |
-          This course reads the question as pressing a point. The reasons are inside the passage: the question itself says who created the man, and no reply is recorded before the speaker states his faith. Its main purpose does not seem to be to get information. That is a reading, not a label written in the verse. The question marks in the English are Pickthall's punctuation, so the surrounding words matter more than the mark.
+          This course reads the question as pressing a point. The reasons are inside the passage: the question itself says who created the man, and no reply is recorded before the speaker states his faith. Its main purpose does not seem to be to get information. That is a reading, not a label written in the verse. The question marks are those of the English as this course shows it, whose punctuation was not compared with the 1930 printing, so the surrounding words matter more than the mark.
       - type: gloss
         term: dialogue
       - type: gloss
@@ -89,7 +89,7 @@ steps:
     blocks:
       - type: text
         text: |
-          This question belongs to a dialogue in a parable, where one man has just spoken about the Hour and his return. It is not a tool for a reader to aim at a classmate or a neighbour. A reader cannot see what another person holds in the heart. If a question about faith is troubling you, take it calmly to a parent, a teacher or a qualified scholar.
+          This question belongs to a dialogue in a parable, where one man has just spoken about the Hour and his return. It is not a tool for a reader to aim at a classmate or a neighbour. A reader cannot see what another person holds in the heart. If a question about faith is troubling you, take it calmly to a parent or carer, or a teacher; they can help you ask a qualified scholar. Do not meet or message an adult you do not know on your own.
 
   - id: transfer
     title: Somewhere new
