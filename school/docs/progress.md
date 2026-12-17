@@ -199,4 +199,21 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
   `docs/evidence/2026-12-16/checks-ar-g08.md`. All five Grade 8 courses are released in the repository.
 
 
+## Grade 5, 16 December 2026 (Claude Sonnet 5.5)
+
+Baseline on `origin/main` at the start: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Written first: the
+grade map (`syllabus/g05-overview.md`) and the five syllabi (`is`, `hd`, `ih`, `qr`, `ar`). Next: `is-g05`. The lessons
+wait for the young-grades engine only for pictures and the Grade 5 limits.
+
 - Grade 2, 16 December 2026: grade map (`docs/syllabus/g02-overview.md`) and syllabi for `is-g02`, `hd-g02`, `ih-g02`, `qr-g02`, `ar-g02` written (documents only, AI, no teacher or scholar review). Baseline at `1bb20b3e0ef`: `node tools/check.mjs` 34 courses, no errors, 0 warnings. Next: `is-g02` records.
+
+- Museum banner, 16 December 2026: `SCHOOL_IS_LIVE` set to `true` at the founder's instruction, and the banner's lede and note
+  rewritten in seven languages (they said "one course so far"). A release build from `main` at `e8cbdedbc22` lists 34
+  courses on the home page (Grades 6 to 12; Grade 10 has four, Arabic 10 not yet released). Not live: the founder deploys
+  the school first, then the museum. `docs/museum-integration.md` has the record and what was not checked.
+
+**Grade 3, 16 December 2026.** The grade map (`docs/syllabus/g03-overview.md`) and the five syllabi (`is-g03`, `hd-g03`, `ih-g03`, `qr-g03`, `ar-g03`) are written. Next: `is-g03` lessons; pictures wait for the engine for Grades 1 to 5.
+
+## Grade 4, 16 December 2026
+
+- Grade 4 map and five syllabi written (documents only) by Claude Sonnet 5.5; baseline on `1bb20b3e0ef`: checker 34 courses, 0 errors, 0 warnings; unit tests 329 of 329. Courses next, in order: is-g04, hd-g04, ih-g04, qr-g04, ar-g04. Waiting on the engine for Grades 1 to 5 for pictures.
