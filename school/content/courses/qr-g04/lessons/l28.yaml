@@ -1,0 +1,170 @@
+id: qr-g04.u7.l28
+unit: qr-g04.u7
+number: 28
+slug: no-need-to-rush
+title: Slow and clear
+question: Should I rush?
+outcome:
+  id: qr-g04.u7.o4
+  can: choose slow, clear reading and say why
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: recite
+  term: recite
+  plain: to say the words of the Qur'an aloud
+- id: in-measure
+  term: in measure
+  plain: steadily, giving each part its own time
+sources:
+- q:73:4
+steps:
+- id: open
+  title: A race to the end
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Yusuf wants to finish a short surah. His friend says, let us see who ends first.
+
+
+      Yusuf starts to speed up. Some words run into each other.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help Yusuf most?
+    options:
+    - id: a
+      text: Slow down and give each word its turn.
+      correct: true
+      feedback: Yes. A calm pace lets each word be heard.
+    - id: b
+      text: Go even faster to win.
+      feedback: Speed can squash words together.
+    - id: c
+      text: Leave out the hard words.
+      feedback: Leaving words out changes what is read.
+    unsure: Think about what happened to the words.
+    hint: Which choice keeps every word clear?
+- id: read
+  title: Read the verse
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:73:4
+    teach_heading: What this means
+    teach: The first words belong to the verses just before this one. Then the verse says to chant the
+      Qur'an in measure.
+    applies: In measure means steadily, not in a rush. This verse does not tell us to race or to count
+      beats.
+  - type: gloss
+    term: recite
+  - type: gloss
+    term: in-measure
+  - type: figure
+    asset: qr-g04-u7-calm-path
+    caption: Look, read, rest, then go on.
+  - type: text
+    text: 'When we *recite*, each word can have its own space and time. Reading *in measure* is calm and
+      clear.
+
+
+      Slow does not mean stopping at every letter. It means no rushing. A teacher or reciter can listen
+      and show a good pace. Ask them when you are not sure of a sound.
+
+
+      You can read a little and do it well. A short, clear part is a good start.'
+  - type: example
+    title: Trying a calm pace
+    setup: Sara reads one verse to her helper.
+    moves:
+    - label: Look
+      text: She looks at the whole verse first.
+    - label: Read
+      text: She reads it slowly, word by word.
+    - label: Ask
+      text: She asks the helper how it sounded.
+- id: try
+  title: Choose a pace
+  minutes: 2
+  blocks:
+  - type: choice
+    id: pace
+    evidence: guided
+    prompt: Noor is about to read Quraysh. Which plan fits the verse best?
+    options:
+    - id: a
+      text: Read it calmly, so each word is clear.
+      correct: true
+      feedback: Yes. This is reading in measure.
+    - id: b
+      text: Read it as fast as she can.
+      feedback: The verse asks for measured reading, not a race.
+    - id: c
+      text: Jump from the first word to the last.
+      feedback: This misses words.
+    unsure: Which plan gives every word its time?
+    hint: Look for the words in measure.
+- id: new
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: text
+    text: Now think about Bilal. He reads to his grandmother, and he has only a little time before lunch.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: What is a good plan for Bilal?
+    options:
+    - id: a
+      text: Read a few verses clearly, and do more later.
+      correct: true
+      feedback: Yes. A short, clear reading is better than a rushed one.
+    - id: b
+      text: Read the whole surah as fast as he can.
+      feedback: Rushing makes words hard to follow.
+    - id: c
+      text: Skip every other word to save time.
+      feedback: Skipping words leaves out part of the verse.
+    unsure: Ask which plan keeps the words whole.
+    hint: Less can be read with care.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: The verse asks for reading in measure.
+        correct: true
+        feedback: Yes. Calm reading follows that.
+      - id: b
+        text: Fast reading shows who is best.
+        feedback: Reading is not a race.
+      - id: c
+        text: Short words do not need to be heard.
+        feedback: Each word is part of the verse.
+    retry:
+      prompt: Amira is tired and wants to finish fast. What is a good choice?
+      options:
+      - id: a
+        text: Read one verse slowly, then stop for today.
+        correct: true
+        feedback: Yes. A calm short reading is a good choice.
+      - id: b
+        text: Mumble all the verses quickly.
+        feedback: Mumbling hides the words.
+      - id: c
+        text: Say only the first word of each verse.
+        feedback: The other words would be missed.
+recall:
+- id: qr-g04.u7.l28.r1
+  q: What does in measure mean here?
+  a: Reading steadily and calmly, without rushing.
+- id: qr-g04.u7.l28.r2
+  q: Who can help with the sound?
+  a: A teacher or a reciter who listens.
+paper:
+  title: A calm reading card
+  text: 'Draw three steps: Look, Read, Rest. Put a small picture beside each one. Keep the card near where
+    you read.'

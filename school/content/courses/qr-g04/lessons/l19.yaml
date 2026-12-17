@@ -1,0 +1,120 @@
+id: qr-g04.u5.l19
+unit: qr-g04.u5
+number: 19
+slug: worship-the-lord
+title: Who is to be worshipped
+question: Whom should they worship?
+outcome:
+  id: qr-g04.u5.o3
+  can: choose from verse 3 whom Quraysh are asked to worship
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: worship, term: worship, plain: "to love, honour and obey Allah" }
+  - { id: lord, term: Lord, plain: "the One who owns, cares for and looks after all" }
+sources: ["q:106:3"]
+
+steps:
+  - id: open
+    title: A helper's question
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar sits with his teacher in a quiet corner. They read the first two verses of Surah Quraysh. The teacher asks, what might come after the journeys?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the next verse asks Quraysh to do?
+        options:
+          - { id: worship, text: "To worship.", correct: true, feedback: "Yes. Now find whom they are to worship." }
+          - { id: travel, text: "To travel even more.", feedback: "Keep reading. The next verse turns to worship." }
+          - { id: build, text: "To build a new town.", feedback: "The surah does not say this. Read the next verse." }
+        unsure: "Think about what a gift from Allah might ask of people."
+        hint: "The surah moves from journeys to how people answer Allah."
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:106:3"
+        teach: |
+          This verse asks them to *worship* the *Lord* of this House. The English says Let them worship.
+        applies: |
+          The verse tells who is to be worshipped: the Lord of the House. Explanations say the House is the Ka'bah in Makkah.
+      - type: gloss
+        term: worship
+      - type: gloss
+        term: lord
+      - type: text
+        text: |
+          The verse does not ask them to worship a house. It asks them to worship the *Lord* of the House.
+      - type: figure
+        asset: qr-g04-u5-worship-card
+      - type: example
+        title: A worked example
+        setup: "Omar answers the question: whom should they worship?"
+        moves:
+          - { label: Find the word, text: "He finds the word worship in the meaning." }
+          - { label: Read what follows, text: "He reads the words after it: the Lord of this House." }
+          - { label: Say it, text: "He says, they are to worship the Lord of this House." }
+      - type: text
+        text: |
+          The verse begins with the word so. It follows the gifts of the journeys in the surah. That is why worship comes next.
+
+          Muslims worship Allah alone. In this verse Allah is called the Lord of this House.
+
+          A reader can say the answer in one line. Whom? The Lord of this House. Why? The verse says it.
+
+  - id: try
+    title: Choose with care
+    minutes: 2
+    blocks:
+      - type: choice
+        id: whom
+        evidence: guided
+        prompt: Which sentence matches the verse?
+        options:
+          - { id: lord, text: "Worship the Lord of this House.", correct: true, feedback: "Yes. The verse names the Lord." }
+          - { id: house, text: "Worship this House.", feedback: "Look at the words Lord of. They are to worship the Lord, not the House." }
+          - { id: cara, text: "Worship the caravans.", feedback: "The caravans are travellers. They are not to be worshipped." }
+        unsure: "Find the word that comes before House."
+        hint: "Which short word joins the House to the One who is worshipped?"
+
+  - id: transfer
+    title: Answer a friend
+    minutes: 2
+    blocks:
+      - type: choice
+        id: friend
+        evidence: independent
+        prompt: "A friend asks, whom does this verse tell them to worship? What do you answer?"
+        options:
+          - { id: ans, text: "The Lord of this House.", correct: true, feedback: "Yes. That is the answer in the verse." }
+          - { id: ans2, text: "The people who travel.", feedback: "The verse does not say that. It speaks of the Lord." }
+          - { id: ans3, text: "The winter and the summer.", feedback: "Winter and summer are seasons. The verse turns to the Lord." }
+        reason:
+          prompt: Why that answer?
+          options:
+            - { id: words, text: "The verse says let them worship the Lord of this House.", correct: true, feedback: "Right. The answer comes from the words of the verse." }
+            - { id: feel, text: "It seems to be a nice answer.", feedback: "An answer needs a reason from the verse, not a feeling." }
+            - { id: trip, text: "Journeys came first in the surah.", feedback: "Order helps, but the verse itself names whom to worship." }
+        unsure: "Read verse 3 once more. What comes after the word worship?"
+        hint: "Use the verse's own name for the One to worship."
+        retry:
+          prompt: "A card says: the verse tells them to worship a building. How do you fix it?"
+          options:
+            - { id: fix, text: "Write that they worship the Lord of the House.", correct: true, feedback: "Yes. The Lord is the One worshipped." }
+            - { id: more, text: "Write that they worship two buildings.", feedback: "The verse speaks of one House and its Lord." }
+            - { id: leave, text: "Leave the card as it is.", feedback: "Look again at the words Lord of this House." }
+
+recall:
+  - { id: qr-g04.u5.l19.r1, q: "Whom does verse 3 tell them to worship?", a: "The Lord of this House." }
+  - { id: qr-g04.u5.l19.r2, q: "Do they worship the House?", a: "No. They worship the Lord of the House." }
+
+paper:
+  title: A two-box card
+  text: |
+    Draw two boxes, one above the other. Write worship in the top box. Write the Lord of this House in the bottom box. Draw an arrow from the top box down.

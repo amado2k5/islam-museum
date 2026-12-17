@@ -1,0 +1,311 @@
+id: qr-g04.u8
+number: 8
+slug: unit-8
+title: Summarise and notice
+question: Can I name a sound sign and summarise?
+intro: Now you put the pieces together. You name a sukun or a shaddah. You tell al-Fil and Quraysh in
+  two sentences each. Then you plan practice with a helper.
+lessons:
+- qr-g04.u8.l29
+- qr-g04.u8.l30
+- qr-g04.u8.l31
+- qr-g04.u8.l32
+likely_error: Thinking that I can check my own sound.
+repair: Only a listener can check it. Say what you will ask a helper.
+summary_points:
+- A sukun is a small circle. No short vowel follows that letter.
+- A shaddah looks like a tiny w. The letter is held and doubled.
+- A summary keeps the main points and adds nothing.
+- A helper who listens can check your sound.
+key_visual: qr-g04-u8-two-signs
+handout:
+  title: Reading and meaning card
+  task: On one side, draw a circle and a tiny w with their names. On the other side, write two sentences
+    about al-Fil or Quraysh.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u8.inv
+  title: My reading and meaning card
+  minutes: 15
+  brief: Make one card with a verse sign to notice, a short meaning and a question for a helper.
+  steps:
+  - id: notice
+    title: Notice a sign
+    minutes: 5
+    blocks:
+    - type: verse
+      ref: q:106:2
+      numbered: true
+      teach: This verse speaks of journeys in winter and summer. Count the words from the right.
+    - type: choice
+      id: sign
+      evidence: guided
+      prompt: Which sign do you see in word 3?
+      options:
+      - id: a
+        text: A shaddah.
+        correct: true
+        feedback: Yes. Look for the tiny w.
+      - id: b
+        text: A sukun.
+        feedback: There is no small circle in word 3.
+      - id: c
+        text: No small mark.
+        feedback: There is a tiny w above a letter.
+      unsure: Look at the shape above word 3.
+      hint: Is it round or pointed?
+  - id: make
+    title: Make the card
+    minutes: 7
+    blocks:
+    - type: example
+      title: A worked example
+      setup: Hasan makes a card.
+      moves:
+      - label: Sign
+        text: He draws the mark he found.
+      - label: Meaning
+        text: 'He writes: Quraysh travelled in winter and summer.'
+      - label: Ask
+        text: 'He writes: please listen to this word.'
+    - type: teachback
+      id: card
+      prompt: Say or write your card with a sign, a meaning and a question.
+      model: A tiny w. Quraysh travelled in winter and summer. Please listen to the third word.
+      criteria:
+      - My card names a sign.
+      - My meaning keeps to the verse.
+      - My question names what to hear.
+  - id: check
+    title: Check it
+    minutes: 3
+    blocks:
+    - type: choice
+      id: who
+      evidence: independent
+      prompt: Who should check how your word sounds?
+      options:
+      - id: a
+        text: A teacher or reciter who listens.
+        correct: true
+        feedback: Yes. A listener can hear it.
+      - id: b
+        text: Only the card you made.
+        feedback: A card cannot hear you.
+      - id: c
+        text: Nobody, because the signs are enough.
+        feedback: Signs do not give the sound.
+      unsure: Who can hear?
+      hint: Think about the helper.
+  product: A card with a sign, a meaning and a question.
+  self_check:
+  - I drew the sign I saw.
+  - My meaning keeps to the verse.
+  - I wrote a question for a helper.
+  paper: Fold a sheet in three. Draw the sign, write the meaning and write your question.
+checks:
+  a:
+    id: qr-g04.u8.ca
+    title: Check A
+    items:
+    - id: qr-g04.u8.ca.1
+      goal: qr-g04.u8.o1
+      kind: recall
+      rationale: Recall of the sukun shape.
+      type: choice
+      prompt: Which mark is a sukun?
+      options:
+      - id: a
+        text: A small circle.
+        correct: true
+        feedback: Yes. No short vowel follows that letter.
+      - id: b
+        text: A tiny w.
+        feedback: That is a shaddah.
+      - id: c
+        text: A number under a word.
+        feedback: A number counts words.
+      unsure: Think of its shape.
+      hint: Is it round or pointed?
+    - id: qr-g04.u8.ca.2
+      goal: qr-g04.u8.o2
+      kind: meaning
+      rationale: Meaning of summary.
+      type: choice
+      prompt: What is a summary of a surah?
+      options:
+      - id: a
+        text: A short telling of its main points.
+        correct: true
+        feedback: Yes. It keeps what matters most.
+      - id: b
+        text: Every word copied out again.
+        feedback: A summary is shorter.
+      - id: c
+        text: A story with new scenes added.
+        feedback: We add no scenes.
+      unsure: Is it long or short?
+      hint: Think about what stays.
+    - id: qr-g04.u8.ca.3
+      goal: qr-g04.u8.o3
+      kind: source
+      rationale: Using the shown passage for Quraysh.
+      show: q:106:1-4
+      type: choice
+      prompt: Read the passage. What should Quraysh do?
+      options:
+      - id: a
+        text: Worship the Lord of this House.
+        correct: true
+        feedback: Yes. Verse 3 says so.
+      - id: b
+        text: Stay home all winter.
+        feedback: The verses speak of journeys.
+      - id: c
+        text: Count their food each day.
+        feedback: The verses do not ask this.
+      unsure: Find the verse that starts with So.
+      hint: What does it ask them to do?
+    - id: qr-g04.u8.ca.4
+      goal: qr-g04.u8.o4
+      kind: apply
+      rationale: Choosing a helper question.
+      type: choice
+      prompt: Hana wants help with one word. What should she ask?
+      options:
+      - id: a
+        text: Please listen to this word.
+        correct: true
+        feedback: Yes. It tells the helper where to listen.
+      - id: b
+        text: Please say something.
+        feedback: The helper does not know which word.
+      - id: c
+        text: Please finish it for me.
+        feedback: She wants to practise, not skip.
+      unsure: Which question points to the word?
+      hint: Say which word.
+    - id: qr-g04.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the error that one can check one's own sound.
+      type: choice
+      prompt: Fadi read a verse alone and says, my sound is surely right. What is a good answer?
+      options:
+      - id: a
+        text: A listener can check it for you.
+        correct: true
+        feedback: Yes. Seeing signs is only a start.
+      - id: b
+        text: Yes, if you saw the signs.
+        feedback: Signs do not give the sound.
+      - id: c
+        text: Yes, if you read it fast.
+        feedback: Speed does not check sound.
+      unsure: Who can hear him?
+      hint: Think about ears.
+  b:
+    id: qr-g04.u8.cb
+    title: Check B
+    items:
+    - id: qr-g04.u8.cb.1
+      goal: qr-g04.u8.o1
+      kind: recall
+      rationale: Recall of what a shaddah shows.
+      type: choice
+      prompt: What does a shaddah show?
+      options:
+      - id: a
+        text: A letter held and doubled.
+        correct: true
+        feedback: Yes. A helper shows how.
+      - id: b
+        text: No short vowel after a letter.
+        feedback: That is a sukun.
+      - id: c
+        text: The end of a verse.
+        feedback: A verse number shows that.
+      unsure: Think of the tiny w.
+      hint: Which sign is it?
+    - id: qr-g04.u8.cb.2
+      goal: qr-g04.u8.o3
+      kind: meaning
+      rationale: Meaning of worship and the gifts in Quraysh.
+      type: choice
+      prompt: Which sentence best gives the meaning of Quraysh?
+      options:
+      - id: a
+        text: Worship the Lord who gave food and safety.
+        correct: true
+        feedback: Yes. That keeps the main message.
+      - id: b
+        text: Winter is better than summer.
+        feedback: The surah does not compare the seasons.
+      - id: c
+        text: Travel is the only thing that matters.
+        feedback: The surah also asks them to worship.
+      unsure: What does verse 3 ask?
+      hint: Think of what they should do.
+    - id: qr-g04.u8.cb.3
+      goal: qr-g04.u8.o2
+      kind: source
+      rationale: Using the shown passage for al-Fil.
+      show: q:105:1-5
+      type: choice
+      prompt: Read the passage. Which sentence keeps to it?
+      options:
+      - id: a
+        text: He sent flying creatures against them.
+        correct: true
+        feedback: Yes. Verse 3 says this.
+      - id: b
+        text: He sent a great flood of water.
+        feedback: The passage does not say water.
+      - id: c
+        text: He sent a long dark night.
+        feedback: The passage does not say night.
+      unsure: Find the verse about what was sent.
+      hint: Check each choice in the verses.
+    - id: qr-g04.u8.cb.4
+      goal: qr-g04.u8.o4
+      kind: apply
+      rationale: Planning practice.
+      type: choice
+      prompt: Zara has a verse to practise. What goes on her card first?
+      options:
+      - id: a
+        text: The verse she will read.
+        correct: true
+        feedback: Yes. She needs to know what to read.
+      - id: b
+        text: Her favourite colour.
+        feedback: This does not help with reading.
+      - id: c
+        text: How fast she can go.
+        feedback: Fast reading is not the aim.
+      unsure: What will she read?
+      hint: Think about the card lines.
+    - id: qr-g04.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the error that one can check one's own sound.
+      type: choice
+      prompt: Omar read alone, and nobody heard him. Can he be sure his sound is right?
+      options:
+      - id: a
+        text: Not yet. A helper needs to listen.
+        correct: true
+        feedback: Yes. Ask a teacher or reciter.
+      - id: b
+        text: Yes, because he saw the sukun.
+        feedback: Seeing a sign does not give the sound.
+      - id: c
+        text: Yes, because he read slowly.
+        feedback: Calm reading helps, but nobody has checked it.
+      unsure: Has anyone listened?
+      hint: Think about who can check.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

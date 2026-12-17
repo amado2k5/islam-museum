@@ -1,0 +1,173 @@
+id: qr-g04.u8.l32
+unit: qr-g04.u8
+number: 32
+slug: my-practice-card
+title: My practice card
+question: What will I practise with a helper?
+outcome:
+  id: qr-g04.u8.o4
+  can: make a practice card that says what to read and ask
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: practise
+  term: practise
+  plain: to do something again to get better
+- id: helper
+  term: helper
+  plain: a person who listens and helps you read
+sources:
+- q:73:4
+steps:
+- id: open
+  title: Who can hear it?
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Rayan reads a verse alone. He thinks it sounds right.
+
+
+      He wonders if that is enough to be sure.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How can Rayan check how he sounds?
+    options:
+    - id: a
+      text: Ask a helper to listen.
+      correct: true
+      feedback: Yes. A listener can hear what he says.
+    - id: b
+      text: Look at the signs again.
+      feedback: Signs help, but they do not listen.
+    - id: c
+      text: Say it faster.
+      feedback: Going faster does not check anything.
+    unsure: Who can hear him?
+    hint: Think about who has ears for his reading.
+- id: read
+  title: Read with care
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:73:4
+    teach_heading: What this means
+    teach: The first words belong to the verses just before this one. Then it says to chant the Qur'an
+      in measure.
+    applies: A practice card can help you read calmly and ask good questions.
+  - type: gloss
+    term: practise
+  - type: gloss
+    term: helper
+  - type: figure
+    asset: qr-g04-u8-practice-card
+    caption: Read, ask, try again.
+  - type: text
+    text: 'You can see a sign. Only a listener can check your sound. A *helper* may be a teacher or a
+      reciter.
+
+
+      To *practise*, choose one verse. Read it slowly. Say what you want your helper to listen for.'
+  - type: example
+    title: A card for Quraysh
+    setup: Sumaya fills in her card.
+    moves:
+    - label: Read
+      text: She chooses verse 4 of Quraysh.
+    - label: Ask
+      text: Please listen to the word with both signs.
+    - label: Try
+      text: She reads it again after the helper.
+- id: try
+  title: A good question
+  minutes: 2
+  blocks:
+  - type: text
+    text: A good question names one small thing. It can name a word, a sign or a verse number. Then your
+      helper knows where to listen.
+  - type: choice
+    id: ask
+    evidence: guided
+    prompt: Which question will help a helper most?
+    options:
+    - id: a
+      text: Please listen to this word. Is my sound right?
+      correct: true
+      feedback: Yes. It names what to check.
+    - id: b
+      text: Is everything fine?
+      feedback: This is hard to answer, because it names no word.
+    - id: c
+      text: Can I stop now?
+      feedback: This does not ask for help with reading.
+    unsure: Which one tells the helper where to listen?
+    hint: Say which word you mean.
+- id: new
+  title: Make a plan
+  minutes: 3
+  blocks:
+  - type: text
+    text: Now think about Nadia. She has a few minutes and one short surah.
+  - type: text
+    text: 'She can choose just one verse today. She can come back to the rest another day. A small plan
+      is easier to do with care.
+
+
+      Her card can say what to read and what to ask.'
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: What should go on her card?
+    options:
+    - id: a
+      text: A verse to read and a question for her helper.
+      correct: true
+      feedback: Yes. It says what to read and what to ask.
+    - id: b
+      text: Only her name and the date.
+      feedback: This does not say what to practise.
+    - id: c
+      text: A promise to read very fast.
+      feedback: The verse asks for measured reading.
+    unsure: What will she need when she sits with her helper?
+    hint: Think about reading and asking.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: A helper needs to know what to listen for.
+        correct: true
+        feedback: Yes. A clear question helps.
+      - id: b
+        text: Cards make reading loud.
+        feedback: A card does not change the sound.
+      - id: c
+        text: Signs alone give the sound.
+        feedback: Only a listener can check a sound.
+    retry:
+      prompt: Jamil cannot tell if he said a shaddah well. What should he do?
+      options:
+      - id: a
+        text: Ask a helper to listen to that word.
+        correct: true
+        feedback: Yes. A listener can check it.
+      - id: b
+        text: Decide on his own that it is right.
+        feedback: He cannot check his own sound alone.
+      - id: c
+        text: Skip the word from now on.
+        feedback: Skipping leaves the reading unfinished.
+recall:
+- id: qr-g04.u8.l32.r1
+  q: Why ask a helper?
+  a: A listener can check the sound.
+- id: qr-g04.u8.l32.r2
+  q: What goes on a practice card?
+  a: What to read, what to ask and what to try.
+paper:
+  title: My practice card
+  text: 'Make a card with three lines: Read, Ask, Try. Fill each line for one verse.'

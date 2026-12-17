@@ -1,0 +1,211 @@
+id: qr-g04.u6
+number: 6
+slug: unit-6
+title: Two signs in Quraysh
+question: Where do the signs appear in Quraysh?
+intro: |
+  You will look for two signs, sukun and shaddah, in Surah Quraysh. Then you will ask a helper to check the sound.
+lessons: [qr-g04.u6.l21, qr-g04.u6.l22, qr-g04.u6.l23, qr-g04.u6.l24]
+likely_error: "If I see a sign I already know the sound."
+repair: "Seeing is a start. A teacher or reciter gives the sound and checks your reading."
+summary_points:
+  - "Verse 1 has a sukun on word 2 and no shaddah."
+  - "Verse 2 has a sukun on words 1, 2 and 4."
+  - "Verse 3 and 4 have both signs. Word 6 of verse 4 has both."
+  - "A helper listens and checks the sound."
+key_visual: qr-g04-u6-blank-table
+handout:
+  title: My sign table
+  task: |
+    Make a table with rows for verses 1 to 4. Make columns for sukun and shaddah. Write the word numbers. Put none where there is no sign.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u6.inv
+  title: Signs by verse
+  minutes: 15
+  brief: "Fill a table of signs for the four verses of Surah Quraysh. Then show it to a helper."
+  steps:
+    - id: look
+      title: Look at verses 1 and 2
+      minutes: 5
+      blocks:
+        - type: verse
+          ref: "q:106:1"
+          numbered: true
+          teach: |
+            Look for a small circle and a tiny w on each word.
+        - type: verse
+          ref: "q:106:2"
+          numbered: true
+          teach: |
+            Write the word numbers for each sign in your table.
+    - id: rest
+      title: Look at verses 3 and 4
+      minutes: 7
+      blocks:
+        - type: verse
+          ref: "q:106:3"
+          numbered: true
+        - type: verse
+          ref: "q:106:4"
+          numbered: true
+          teach: |
+            One word here carries both signs.
+        - type: choice
+          id: check-row
+          evidence: guided
+          prompt: In your table, what goes in the shaddah box for verse 1?
+          options:
+            - { id: none, text: "None.", correct: true, feedback: "Yes. Verse 1 has no shaddah." }
+            - { id: two, text: "Word 2.", feedback: "Word 2 has a small circle, not a tiny w." }
+            - { id: one, text: "Word 1.", feedback: "Word 1 has no sign at all." }
+          unsure: "Look at both words of verse 1 again."
+          hint: "Look for the tiny w only."
+    - id: share
+      title: Ask a helper
+      minutes: 3
+      blocks:
+        - type: text
+          text: |
+            Show your table to a helper if one is near. Ask them to read one marked word. If nobody is near, save your table.
+  product: "A table of sukun and shaddah word numbers for four verses."
+  self_check:
+    - "My table has a row for each verse."
+    - "I wrote none where there is no sign."
+    - "I know a helper checks the sound."
+  paper: "Draw four rows and two columns. Write the word numbers. Use the numbered verses to check."
+checks:
+  a:
+    id: qr-g04.u6.ca
+    title: Check A
+    items:
+      - id: qr-g04.u6.ca.1
+        goal: qr-g04.u6.o2
+        kind: recall
+        rationale: "Recall of the sukun sign's shape, lessons 21 and 22."
+        type: choice
+        prompt: What does a sukun look like?
+        options:
+          - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. It is a small circle." }
+          - { id: w, text: "A tiny w above a letter.", feedback: "That is the shaddah." }
+          - { id: line, text: "A long line under a word.", feedback: "That is not this sign." }
+        unsure: "Think of the two sign shapes."
+        hint: "One sign is round."
+      - id: qr-g04.u6.ca.2
+        goal: qr-g04.u6.o1
+        kind: meaning
+        rationale: "Meaning of shaddah, lesson 21."
+        type: choice
+        prompt: What does a shaddah tell the reader?
+        options:
+          - { id: double, text: "That letter is held and doubled.", correct: true, feedback: "Yes. A person shows how it sounds." }
+          - { id: loud, text: "Say the whole word louder.", feedback: "It is not about loudness. It is about one letter." }
+          - { id: stop, text: "The verse ends here.", feedback: "Verse numbers show ends. A shaddah sits on a letter." }
+        unsure: "Think about one letter, not the whole word."
+        hint: "It is about a letter being doubled."
+      - id: qr-g04.u6.ca.3
+        goal: qr-g04.u6.o3
+        kind: source
+        show: "q:106:3"
+        rationale: "Reading signs in verse 3, lesson 23."
+        type: choice
+        prompt: Read verse 3. Count the words from the right. Which word has a shaddah?
+        options:
+          - { id: two, text: "Word 2.", correct: true, feedback: "Yes. It has the tiny w." }
+          - { id: one, text: "Word 1.", feedback: "Word 1 has small circles, not a tiny w." }
+          - { id: four, text: "Word 4.", feedback: "Word 4 has a small circle, not a tiny w." }
+        unsure: "Look at each word for a tiny w."
+        hint: "Start at the right and check word by word."
+      - id: qr-g04.u6.ca.4
+        goal: qr-g04.u6.o4
+        kind: apply
+        rationale: "Choosing a helpful request, lesson 24."
+        type: choice
+        prompt: "Hana wants her reading of verse 4 checked. What can she ask?"
+        options:
+          - { id: piece, text: "Please listen to me read word 1 of verse 4.", correct: true, feedback: "Yes. It is a small, clear request." }
+          - { id: know, text: "I know it already, so just say well done.", feedback: "A helper cannot check without listening." }
+          - { id: all, text: "Please read everything I will ever read.", feedback: "That is too big. Choose a small piece." }
+        unsure: "Which request names a small piece?"
+        hint: "Pick a request a helper can answer today."
+      - id: qr-g04.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error that seeing a sign gives the sound."
+        type: choice
+        prompt: "Sami sees a sign in a new surah. He says, now I know the sound. What should he do?"
+        options:
+          - { id: ask, text: "Ask a teacher or reciter to say it and listen.", correct: true, feedback: "Yes. Seeing is a start. A person checks the sound." }
+          - { id: guess, text: "Say it his own way and keep it.", feedback: "His guess may be different from the right sound." }
+          - { id: skip, text: "Skip the word each time.", feedback: "Skipping does not help him learn it." }
+        unsure: "Can a page say a sound aloud to him?"
+        hint: "Think about who can hear him."
+  b:
+    id: qr-g04.u6.cb
+    title: Check B
+    items:
+      - id: qr-g04.u6.cb.1
+        goal: qr-g04.u6.o1
+        kind: recall
+        rationale: "Recall that verse 1 has no shaddah, lesson 21."
+        type: choice
+        prompt: How many words of verse 1 carry a shaddah?
+        options:
+          - { id: zero, text: "None.", correct: true, feedback: "Yes. Verse 1 has no shaddah." }
+          - { id: one, text: "One.", feedback: "Verse 1 has one sukun, not a shaddah." }
+          - { id: two, text: "Two.", feedback: "Neither word has a tiny w." }
+        unsure: "Think of the verse with two words."
+        hint: "Remember what you found in the first verse."
+      - id: qr-g04.u6.cb.2
+        goal: qr-g04.u6.o2
+        kind: meaning
+        rationale: "Meaning of sukun, lesson 22."
+        type: choice
+        prompt: What does a sukun tell the reader?
+        options:
+          - { id: none, text: "No short vowel follows that letter.", correct: true, feedback: "Yes. That is what a sukun shows." }
+          - { id: twice, text: "Say the letter twice.", feedback: "Doubling is the shaddah." }
+          - { id: end, text: "The surah is over.", feedback: "Verse numbers show ends, not this sign." }
+        unsure: "What sound is missing after that letter?"
+        hint: "It is about a short vowel."
+      - id: qr-g04.u6.cb.3
+        goal: qr-g04.u6.o3
+        kind: source
+        show: "q:106:4"
+        rationale: "Reading both signs in verse 4, lesson 23."
+        type: choice
+        prompt: Read verse 4. Count from the right. Which word has both signs?
+        options:
+          - { id: six, text: "Word 6.", correct: true, feedback: "Yes. It has a tiny w and a small circle." }
+          - { id: one, text: "Word 1.", feedback: "Word 1 has a tiny w only." }
+          - { id: seven, text: "Word 7.", feedback: "Word 7 has a small circle only." }
+        unsure: "Look for a word with a tiny w and a circle."
+        hint: "Check each word for both shapes."
+      - id: qr-g04.u6.cb.4
+        goal: qr-g04.u6.o4
+        kind: apply
+        rationale: "Order of asking a helper, lesson 24."
+        type: order
+        prompt: Put the steps for checking a new word in order.
+        items:
+          - { id: point, text: "Point to the word." }
+          - { id: listen, text: "Listen to the helper read it." }
+          - { id: try, text: "Try it while the helper listens." }
+        orders:
+          - [point, listen, try]
+        why: "Choose the word first, hear it, then try it."
+        hint: "You copy a sound after you hear it."
+      - id: qr-g04.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: the likely error in a new case, seeing is not hearing."
+        type: choice
+        prompt: "A new card shows a tiny w. Which sentence is careful?"
+        options:
+          - { id: care, text: "I see a shaddah. A helper can show the sound.", correct: true, feedback: "Yes. It says what is seen and who can help." }
+          - { id: sure, text: "I see a shaddah, so my sound must be right.", feedback: "Seeing does not check the sound." }
+          - { id: circle, text: "I see a sukun, the tiny w.", feedback: "A tiny w is a shaddah. The sukun is a circle." }
+        unsure: "Which sentence keeps seeing and hearing apart?"
+        hint: "The page shows; a person sounds."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

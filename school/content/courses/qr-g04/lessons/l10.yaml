@@ -1,0 +1,116 @@
+id: qr-g04.u3.l10
+unit: qr-g04.u3
+number: 10
+slug: the-plan-comes-to-nothing
+title: "The plan comes to nothing"
+question: "What happened to the plan?"
+outcome:
+  id: qr-g04.u3.o2
+  can: "choose a calm summary of what verse 2 says about the plan"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: plan, term: "plan", plain: "what someone means to do" }
+  - { id: naught, term: "naught", plain: "an old word for nothing" }
+sources: ["q:105:1-2"]
+steps:
+  - id: open
+    title: A plan on paper
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf reads verse 2 of al-Fil. He sees the old word naught. He also sees the word stratagem, which means a plan. He asks what happened to it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "If a plan is brought to nothing, what happens?"
+        options:
+          - { id: fail, text: "It does not reach its aim.", correct: true, feedback: "Yes. Nothing comes of it." }
+          - { id: grow, text: "It grows bigger and succeeds.", feedback: "Nothing is the opposite of growing and succeeding." }
+          - { id: wait, text: "It is saved for another day.", feedback: "To bring to nothing is more than to wait." }
+        unsure: "Think of the word nothing."
+        hint: "Ask what is left when something comes to nothing."
+  - id: read
+    title: Read verses 1 and 2
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:105:1-2"
+        teach_heading: What these verses tell
+        teach: |
+          Verse 1 asks about the owners of the Elephant. Verse 2 asks if the Lord did not bring their plan to nothing. A question like this expects the answer yes, He did.
+        applies: |
+          Keep to what is said. The verses call it their plan. These two verses do not spell out what the plan was.
+      - type: gloss
+        term: plan
+      - type: gloss
+        term: naught
+      - type: figure
+        asset: qr-g04-u3-plan-to-nothing
+      - type: text
+        text: |
+          A calm summary says the main point in simple words. It does not shout. It does not add fighting or faces. It stays close to the verse.
+      - type: source
+        ref: "q:105:2"
+        teach: |
+          In short, the verse says He made their plan come to nothing.
+      - type: text
+        text: |
+          Some words here are old. Naught means nothing. Stratagem means a plan that someone made. You do not need to use these words yourself. You can say plan and nothing instead. Then your summary is easy to follow. When a word is new, ask a grown-up or a teacher. They can help you hear it and say it.
+  - id: example
+    title: Make a calm summary
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A line says, was the lost key not found again? What is a calm summary?"
+        moves:
+          - { label: Hear the question, text: "It expects the answer yes." }
+          - { label: Say it simply, text: "The key was found again." }
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put these three steps for a summary in order."
+        items:
+          - { id: write, text: "Say the main point in your own words." }
+          - { id: read, text: "Read the verse." }
+          - { id: check, text: "Check that you added nothing." }
+        orders:
+          - [read, write, check]
+        why: "You read first, then speak, then check your words against the verse."
+        hint: "You cannot check words you have not said yet."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which is the best calm summary of verse 2?"
+        options:
+          - { id: calm, text: "Allah brought their plan to nothing.", correct: true, feedback: "Yes. It is short and stays with the verse." }
+          - { id: add, text: "A long battle ran all night until everyone fled.", feedback: "Verse 2 speaks of no battle, night or flight." }
+          - { id: flip, text: "Their plan worked well for them.", feedback: "The verse says the plan came to nothing." }
+        reason:
+          prompt: "Why is it the best one?"
+          options:
+            - { id: close, text: "It says what the verse says and adds no scene.", correct: true, feedback: "Right. That is a good summary." }
+            - { id: excite, text: "It sounds the most exciting.", feedback: "Excitement is not the test. Closeness to the verse is." }
+            - { id: longer, text: "It is the longest sentence.", feedback: "A summary should be short." }
+        unsure: "Which choice could you find in the verse?"
+        hint: "Look for words about the plan."
+        retry:
+          prompt: "A line says, did the rain not stop the picnic plan? What is a calm summary?"
+          options:
+            - { id: stop, text: "The rain stopped the picnic plan.", correct: true, feedback: "Yes. It answers the question simply." }
+            - { id: storm, text: "A huge storm broke every window in town.", feedback: "The line says nothing about windows." }
+            - { id: went, text: "The picnic went ahead as planned.", feedback: "The line says the plan was stopped." }
+recall:
+  - { id: "qr-g04.u3.l10.r1", q: "What does the old word naught mean?", a: "Nothing." }
+  - { id: "qr-g04.u3.l10.r2", q: "What does verse 2 say happened to the plan?", a: "The Lord brought it to nothing." }
+paper:
+  title: A summary strip
+  text: |
+    Cut nothing. Fold a sheet into two parts. In one part write Plan. In the other write what verse 2 says happened to it.

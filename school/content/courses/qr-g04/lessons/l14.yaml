@@ -1,0 +1,125 @@
+id: qr-g04.u4.l14
+unit: qr-g04.u4
+number: 14
+slug: shaddah-in-al-fil
+title: "Where al-Fil doubles a letter"
+question: "Where does al-Fil double a letter?"
+outcome:
+  id: qr-g04.u4.o2
+  can: "point to the words of al-Fil that carry a shaddah"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: shaddah, term: "shaddah", plain: "a tiny w-shaped mark showing a letter is held and doubled" }
+  - { id: tally, term: "tally", plain: "a simple count kept with short lines" }
+sources: ["q:105:1", "q:105:4", "q:105:5"]
+steps:
+  - id: open
+    title: A search through five verses
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami knows the tiny w sign, called a shaddah. Al-Fil has five verses. He wants to find which words carry the sign.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What is a good way to search?"
+        options:
+          - { id: each, text: "Check each word, one verse at a time.", correct: true, feedback: "Yes. Then no word is missed." }
+          - { id: first, text: "Check only the first word of each verse.", feedback: "The sign can sit in a later word." }
+          - { id: guess, text: "Guess which verse looks longest.", feedback: "Length does not tell you where signs are." }
+        unsure: "Which way will miss no word?"
+        hint: "A sign can be anywhere in a verse."
+  - id: read
+    title: Read with your eyes
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A shaddah shows that a letter is held and doubled. The page shows where it is. A teacher or a reciter gives the sound.
+      - type: gloss
+        term: shaddah
+      - type: figure
+        asset: qr-g04-u4-al-fil-count
+      - type: verse
+        ref: "q:105:4"
+        numbered: true
+        marks:
+          - { words: [3, 4], label: "These two words have a shaddah." }
+        teach: |
+          Words are read from right to left. Verse 4 has two words with the sign, words 3 and 4.
+      - type: verse
+        ref: "q:105:5"
+        numbered: true
+        marks:
+          - { words: [3], label: "This word has a shaddah." }
+        teach: |
+          Verse 5 has the sign in word 3.
+      - type: text
+        text: |
+          Looking is slow work, and that is fine. Point at each word with your finger. Look above each letter in that word. When you see a tiny w, make a short line. Then move to the next word. When a verse ends, count your lines. You can check your count with a helper. A helper can also read the words aloud. Then you can listen while you look. This takes time, so do one verse, rest, and then do the next. You do not need to learn all the signs in one sitting.
+  - id: example
+    title: Keep a tally
+    minutes: 2
+    blocks:
+      - type: gloss
+        term: tally
+      - type: example
+        title: A worked example
+        setup: "Sami checks verse 1."
+        moves:
+          - { label: Search, text: "He finds a tiny w in word 5 only." }
+          - { label: Count, text: "He makes one short line for verse 1." }
+      - type: verse
+        ref: "q:105:1"
+        numbered: true
+        marks:
+          - { words: [5], label: "This word has a shaddah." }
+      - type: sort
+        id: verses
+        evidence: guided
+        prompt: "Does each verse have a shaddah?"
+        categories:
+          - { id: yes, label: "Has a shaddah" }
+          - { id: no, label: "Has none" }
+        items:
+          - { id: v1, text: "Verse 1", category: yes, feedback: "Word 5 has it." }
+          - { id: v2, text: "Verse 2", category: no, feedback: "The chart shows none in verse 2." }
+          - { id: v3, text: "Verse 3", category: no, feedback: "The chart shows none in verse 3." }
+          - { id: v4, text: "Verse 4", category: yes, feedback: "Words 3 and 4 have it." }
+        hint: "Use the chart of verses."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verse of al-Fil has the most words with a shaddah?"
+        options:
+          - { id: four, text: "Verse 4", correct: true, feedback: "Yes. It has two such words." }
+          - { id: five, text: "Verse 5", feedback: "Verse 5 has one such word." }
+          - { id: one, text: "Verse 1", feedback: "Verse 1 has one such word." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: two, text: "Two of its words carry the sign.", correct: true, feedback: "Right. The count settles it." }
+            - { id: short, text: "It is a short verse.", feedback: "Short or long does not count the signs." }
+            - { id: last, text: "It is near the end of the surah.", feedback: "Place in the surah does not count the signs." }
+        unsure: "Compare the counts in the chart."
+        hint: "Count words with the sign, not all words."
+        retry:
+          prompt: "Which of these verses has no shaddah at all?"
+          options:
+            - { id: three, text: "Verse 3", correct: true, feedback: "Yes. Verse 3 has no shaddah." }
+            - { id: four, text: "Verse 4", feedback: "Verse 4 has two words with it." }
+            - { id: five, text: "Verse 5", feedback: "Word 3 of verse 5 has it." }
+recall:
+  - { id: "qr-g04.u4.l14.r1", q: "Which verses of al-Fil have a shaddah?", a: "Verses 1, 4 and 5." }
+  - { id: "qr-g04.u4.l14.r2", q: "Who can show you how to say a doubled letter?", a: "A teacher or a reciter." }
+paper:
+  title: A five-row tally
+  text: |
+    Write 1 to 5 down a sheet. Next to each number, draw one short line for each word with a shaddah. Check it with the verses.

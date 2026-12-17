@@ -1,0 +1,127 @@
+id: qr-g04.u6.l21
+unit: qr-g04.u6
+number: 21
+slug: shaddah-in-verse-one
+title: Looking for a tiny w
+question: Where is shaddah in verse 1?
+outcome:
+  id: qr-g04.u6.o1
+  can: check verse 1 word by word and say that it has no shaddah
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: shaddah, term: shaddah, plain: "a small mark like a tiny w, for a letter held and doubled" }
+  - { id: sukun, term: sukun, plain: "a small circle above a letter, with no short vowel after it" }
+sources: ["q:106:1", "q:106:2"]
+
+steps:
+  - id: open
+    title: A sign hunt
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar wants to find a tiny w in the first verse of Surah Quraysh. His teacher says, look at each word, then say honestly what you find.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should a careful reader do before answering?
+        options:
+          - { id: look, text: "Look at every word of the verse.", correct: true, feedback: "Yes. Then the answer comes from what is there." }
+          - { id: guess, text: "Guess that there must be a sign.", feedback: "Guessing can miss the truth. Look at each word first." }
+          - { id: one, text: "Look at one word only.", feedback: "Another word could hold the sign. Check them all." }
+        unsure: "How could you be sure you did not miss anything?"
+        hint: "Think about checking, one word at a time."
+
+  - id: read
+    title: Look at verse 1
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:106:1"
+        numbered: true
+        marks:
+          - { words: [2], label: "This word has a sukun, a small circle." }
+        teach: |
+          Check word 1, then word 2. Neither word has a *shaddah*. Word 2 has a *sukun*.
+      - type: gloss
+        term: shaddah
+      - type: gloss
+        term: sukun
+      - type: figure
+        asset: qr-g04-u6-verse1-check
+      - type: text
+        text: |
+          Arabic is read from right to left. Not every verse holds both signs. A good reader can say, there is none here. Ask a helper to read the word to you.
+      - type: example
+        title: A worked example
+        setup: "Omar checks verse 1 and writes what he sees."
+        moves:
+          - { label: Word 1, text: "No small w and no small circle." }
+          - { label: Word 2, text: "A small circle, the sukun. No small w." }
+          - { label: His answer, text: "Verse 1 has no shaddah." }
+      - type: text
+        text: |
+          Signs are small, so go slowly. Start with the word on the right. Look above the letters, then below them.
+
+          If you find no tiny w, that is a real answer. A careful reader does not invent a mark.
+
+          The sound is another matter. A page cannot say a word aloud. A teacher or reciter can. When you ask, point to the word with your finger. Then listen with care. You can ask to hear it more than once.
+
+  - id: try
+    title: Compare two verses
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:106:2"
+        marks:
+          - { words: [3, 4], label: "These words have a shaddah, the tiny w." }
+        teach: |
+          Verse 2 is different. Look for the tiny w in the marked words.
+      - type: choice
+        id: compare
+        evidence: guided
+        prompt: Which verse here has a shaddah?
+        options:
+          - { id: two, text: "Verse 2.", correct: true, feedback: "Yes. Words 3 and 4 have it." }
+          - { id: onev, text: "Verse 1.", feedback: "Look at both words of verse 1. There is no tiny w." }
+          - { id: both, text: "Both verses.", feedback: "Verse 2 has it. Check verse 1 again." }
+        unsure: "Which verse shows marked words with a tiny w?"
+        hint: "Look at the marked words in the second verse."
+
+  - id: transfer
+    title: Say it honestly
+    minutes: 2
+    blocks:
+      - type: choice
+        id: honest
+        evidence: independent
+        prompt: "A friend says, verse 1 must have a shaddah. What do you say?"
+        options:
+          - { id: none, text: "I checked both words. It has no shaddah.", correct: true, feedback: "Yes. You checked, then said what is there." }
+          - { id: yes, text: "Yes, it surely has one somewhere.", feedback: "Saying yes without finding it is a guess. Check the words." }
+          - { id: circle, text: "Yes, the circle is a shaddah.", feedback: "A circle is a sukun. A shaddah looks like a tiny w." }
+        reason:
+          prompt: What makes your answer trustworthy?
+          options:
+            - { id: each, text: "I looked at each word of the verse.", correct: true, feedback: "Right. Checking every word is how you know." }
+            - { id: fast, text: "I answered very quickly.", feedback: "Speed does not show you checked." }
+            - { id: other, text: "Verse 2 has a shaddah.", feedback: "That tells about verse 2, not verse 1." }
+        unsure: "What did you find on word 1 and word 2?"
+        hint: "Look for the tiny w, not the circle."
+        retry:
+          prompt: "Lina finds a small circle on word 2 of verse 1. What is it?"
+          options:
+            - { id: su, text: "A sukun.", correct: true, feedback: "Yes. A small circle is a sukun." }
+            - { id: sh, text: "A shaddah.", feedback: "A shaddah looks like a tiny w." }
+            - { id: num, text: "A verse number.", feedback: "Verse numbers sit at the end of a verse, not above a letter." }
+
+recall:
+  - { id: qr-g04.u6.l21.r1, q: "Does verse 1 of Surah Quraysh have a shaddah?", a: "No. Neither of its two words has one." }
+  - { id: qr-g04.u6.l21.r2, q: "What sign is on word 2 of verse 1?", a: "A sukun, a small circle." }
+
+paper:
+  title: A two-word check
+  text: |
+    Draw two boxes side by side. Label the right box word 1 and the left box word 2. In each box write sukun, shaddah, or no sign. Ask a helper to check.

@@ -1,0 +1,120 @@
+id: qr-g04.u1.l1
+unit: qr-g04.u1
+number: 1
+slug: how-to-listen
+title: A quiet listener
+question: How do we listen to the Qur'an?
+outcome:
+  id: qr-g04.u1.o1
+  can: choose good manners for listening when the Qur'an is recited
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: recite, term: recite, plain: "to say words aloud from memory or from a page" }
+  - { id: heed, term: heed, plain: "to take notice of something and care about it" }
+sources: ["q:7:204"]
+steps:
+  - id: open
+    title: A voice in the room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam is playing with a noisy toy car. Across the room, her aunt begins to recite the Qur'an.
+
+          Maryam wants to be a good listener. She stops and wonders what she should do next.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Maryam do first?
+        options:
+          - { id: stop, text: "Put the toy down and listen quietly.", correct: true, feedback: "Yes. A quiet toy and a quiet mouth help her listen." }
+          - { id: loud, text: "Play louder so her aunt knows she is there.", feedback: "Loud noise makes the words hard to hear." }
+          - { id: talk, text: "Ask her aunt about lunch straight away.", feedback: "Lunch can wait. Talking now would cover the words." }
+        unsure: "Think about what helps a person hear words clearly."
+        hint: "Listening is easier when the room is calm."
+  - id: read
+    title: Read what the verse says
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Listening is more than hearing. Your ears may catch a sound while your mind thinks of something else. Good listening uses both."
+      - type: text
+        text: |
+          Some words are new. To *recite* is to say words aloud. To *heed* is to take notice and care.
+      - type: gloss
+        term: recite
+      - type: gloss
+        term: heed
+      - type: source
+        ref: "q:7:204"
+        teach_heading: What this verse tells
+        teach: |
+          This verse speaks about the Qur'an being recited. It says to listen and pay attention. It says this may bring mercy.
+        applies: |
+          We use it to think about good listening. We can give our ears and our attention to the words.
+      - type: figure
+        asset: qr-g04-u1-listen-steps
+        caption: "Three steps: be quiet, listen, think."
+      - type: example
+        title: A worked example
+        setup: "Omar hears his teacher begin to recite. He is chatting with a friend."
+        moves:
+          - { label: Stop, text: "He ends his chat and puts down his pencil." }
+          - { label: Listen, text: "He turns his attention to the words." }
+          - { label: Think, text: "Afterwards he thinks about one thing he heard." }
+      - type: text
+        text: |
+          Homes are different. If something noisy stays on, a grown-up can help you find a calm spot.
+      - type: text
+        text: "You can show care in small ways. Lower your voice. Keep your body calm. Look away from the toy. If something pulls your eyes away, turn back and listen."
+  - id: try
+    title: Sort the manners
+    minutes: 2
+    blocks:
+      - type: sort
+        id: manners
+        evidence: guided
+        prompt: Does each action help you listen?
+        categories:
+          - { id: helps, label: "Helps listening" }
+          - { id: not, label: "Gets in the way" }
+        items:
+          - { id: i1, text: "Put your toy down.", category: helps, feedback: "Your hands and ears are free for listening." }
+          - { id: i2, text: "Sing your own song.", category: not, feedback: "Your song would cover the recitation." }
+          - { id: i3, text: "Keep your attention on the words.", category: helps, feedback: "This is what paying heed looks like." }
+          - { id: i4, text: "Whisper a joke to a friend.", category: not, feedback: "Even a whisper pulls attention away." }
+        hint: "Ask whether the action lets the words reach your ears."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Ali is building blocks. A recitation begins nearby. What is the best choice?
+        options:
+          - { id: pause, text: "Pause the building and listen with attention.", correct: true, feedback: "Yes. Ali can return to his blocks later." }
+          - { id: half, text: "Keep building and talk about his tower.", feedback: "Talking and building share his attention with the words." }
+          - { id: leave, text: "Shut his eyes and sleep on the floor.", feedback: "Sleep is not paying heed to the words." }
+        reason:
+          prompt: Why is this the best choice?
+          options:
+            - { id: heed, text: "The verse says to listen and pay attention.", correct: true, feedback: "Right. That is what the verse asks." }
+            - { id: tower, text: "Towers are not allowed.", feedback: "The verse says nothing about towers." }
+            - { id: still, text: "Children must never move.", feedback: "The verse speaks of listening, not of never moving." }
+        unsure: "Look back at the verse. What two things does it ask?"
+        hint: "Think about what the verse asks your ears and mind to do."
+        retry:
+          prompt: "Sara hears reciting while she hums a tune. What does she do?"
+          options:
+            - { id: stop, text: "Stops humming and listens.", correct: true, feedback: "Yes. Her quiet helps her hear." }
+            - { id: hum, text: "Hums softly the whole time.", feedback: "Even soft humming competes with the words." }
+recall:
+  - { id: qr-g04.u1.l1.r1, q: "What does the verse ask when the Qur'an is recited?", a: "To listen and pay attention, so that you may receive mercy." }
+  - { id: qr-g04.u1.l1.r2, q: "Name one manner that helps you listen.", a: "Stop other noise or talk, and keep your attention on the words." }
+paper:
+  title: Three manners
+  text: |
+    Draw three boxes on a sheet. Write Quiet, Listen and Think. Under each, draw a small object or write one short sentence.

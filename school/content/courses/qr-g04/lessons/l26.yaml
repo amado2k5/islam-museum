@@ -1,0 +1,176 @@
+id: qr-g04.u7.l26
+unit: qr-g04.u7
+number: 26
+slug: word-edges
+title: Where a word ends
+question: What are word edges?
+outcome:
+  id: qr-g04.u7.o2
+  can: count the words of a verse by finding the spaces
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: word-edge
+  term: word edge
+  plain: the place where one word stops and a space begins
+- id: opening-line
+  term: opening line
+  plain: the line that comes before verse 1 of this surah
+sources:
+- q:105:1
+- q:106:1
+steps:
+- id: open
+  title: A long line of letters
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Omar looks at the first verse of al-Fil. He sees many letters in one long row.
+
+
+      He asks, where does one word stop and the next begin?'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Omar look for first?
+    options:
+    - id: a
+      text: A wider space between the words.
+      correct: true
+      feedback: Yes. That space shows where one word ends.
+    - id: b
+      text: Every small sign above a letter.
+      feedback: Small signs sit on letters. They do not mark where words end.
+    - id: c
+      text: The biggest letter in the row.
+      feedback: Size does not show where a word ends.
+    unsure: Look at how words are kept apart on a page.
+    hint: Think about what sits between two words.
+- id: read
+  title: Number the words
+  minutes: 3
+  blocks:
+  - type: verse
+    ref: q:105:1
+    numbered: true
+    teach: The small numbers count the words from the right. The verse asks about how your Lord dealt
+      with the owners of the Elephant.
+  - type: gloss
+    term: word-edge
+  - type: gloss
+    term: opening-line
+  - type: figure
+    asset: qr-g04-u7-word-boxes
+    caption: Spaces keep word boxes apart.
+  - type: text
+    text: 'Arabic is read from right to left. So start at the right side. Find a *word edge*, then count
+      one word at a time.
+
+
+      The *opening line* stands before verse 1. We see it, but we do not number its words here. Count
+      only the words of the verse. Ask a teacher or reciter to say any sound you are not sure of.'
+  - type: text
+    text: Some words look long and some look short. Each still counts as one. Go slowly and touch each
+      word once.
+  - type: text
+    text: Some letters leave a tiny gap inside one word. The space between words is wider. The numbers
+      help you check.
+  - type: example
+    title: Counting a verse
+    setup: Omar counts the words of verse 1.
+    moves:
+    - label: Start
+      text: He puts a finger at the right.
+    - label: Step
+      text: He stops at each space.
+    - label: Total
+      text: He counts seven words.
+- id: try
+  title: A short verse
+  minutes: 2
+  blocks:
+  - type: verse
+    ref: q:106:1
+    numbered: true
+    teach: 'This is verse 1 of Quraysh. Pickthall gives it as: for the taming of Quraysh.'
+  - type: choice
+    id: count
+    evidence: guided
+    prompt: How many words are numbered in this verse of Quraysh?
+    options:
+    - id: a
+      text: Two.
+      correct: true
+      feedback: Yes. There is one space between the two numbered words.
+    - id: b
+      text: Six.
+      feedback: This counts the opening line too. We number only the verse.
+    - id: c
+      text: Seven.
+      feedback: Seven is the count for verse 1 of al-Fil.
+    unsure: Look at the small numbers under the words.
+    hint: Look at the highest number under this verse.
+- id: new
+  title: A new line
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Here is a new line in simple letters: the class sat down. Look for the spaces.'
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: How many words are in that line?
+    options:
+    - id: a
+      text: Four.
+      correct: true
+      feedback: Yes. The words are the, class, sat and down.
+    - id: b
+      text: Three.
+      feedback: Count again. Each group between spaces is one word.
+    - id: c
+      text: Two.
+      feedback: Every space starts a new word, so there are more than two.
+    unsure: Touch the start of each word in turn.
+    hint: Stop at every space.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: Each space marks the edge between two words.
+        correct: true
+        feedback: Yes. Spaces show the edges.
+      - id: b
+        text: Each letter counts as its own word.
+        feedback: Letters join to make a word.
+      - id: c
+        text: A longer word counts as two words.
+        feedback: Length does not change the count.
+    retry:
+      prompt: 'Look at this new line: we read slowly. How many words are in it?'
+      options:
+      - id: a
+        text: Three.
+        correct: true
+        feedback: Yes. The words are we, read and slowly.
+      - id: b
+        text: Two.
+        feedback: There are two spaces, so there are three words.
+      - id: c
+        text: Six.
+        feedback: The word slowly has six letters, but it is one word.
+recall:
+- id: qr-g04.u7.l26.r1
+  q: What shows where a word ends?
+  a: A wider space between words.
+- id: qr-g04.u7.l26.r2
+  q: Do we number the words of the opening line in al-Fil?
+  a: No. We number the words of the verse itself.
+paper:
+  title: A word strip
+  text: Draw a long strip. Make seven boxes with a small gap between each. Number them 1 to 7 from the
+    right.

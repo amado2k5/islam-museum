@@ -1,0 +1,120 @@
+id: qr-g04.u4.l16
+unit: qr-g04.u4
+number: 16
+slug: mark-both-signs
+title: "Mark both signs"
+question: "Can I mark both signs?"
+outcome:
+  id: qr-g04.u4.o4
+  can: "mark the words of a verse for sukun and shaddah"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mark, term: "mark", plain: "to add a letter or colour that points something out" }
+  - { id: key, term: "key", plain: "a small list that tells what each mark means" }
+sources: ["q:105:4", "q:105:5"]
+steps:
+  - id: open
+    title: A marking job
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf wants to show where the signs are in verse 5. He has paper and two colours. He needs a way to mark them clearly.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What helps someone read his marks?"
+        options:
+          - { id: both, text: "A letter and a colour for each sign, with a key.", correct: true, feedback: "Yes. A letter still works if colours are hard to see." }
+          - { id: one, text: "One colour for every sign.", feedback: "Then the two signs look the same." }
+          - { id: none, text: "No key, because he remembers it.", feedback: "Another reader needs the key too." }
+        unsure: "Could a friend tell the marks apart?"
+        hint: "Think about a reader who did not watch him."
+  - id: read
+    title: Make a key
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A *sukun* is a small circle above a letter. A *shaddah* is a tiny w above a letter. In our key, S means sukun and D means doubled.
+      - type: gloss
+        term: key
+      - type: gloss
+        term: mark
+      - type: figure
+        asset: qr-g04-u4-key
+      - type: verse
+        ref: "q:105:5"
+        numbered: true
+        marks:
+          - { words: [1, 2, 3], label: "Mark S: these words have a sukun." }
+          - { words: [3], label: "Mark D: this word has a shaddah." }
+        teach: |
+          Words are read from right to left. Word 3 gets both letters, S and D.
+      - type: text
+        text: |
+          A clear mark is easy for another reader to use. Write your letters in the same place under each word. Keep the letters big. Use one colour for S and another for D. The colours help the eye. The letters still work without colour. Your key tells everyone what each letter means. Show your marked verse to a teacher or a reciter and ask them to check it. If they find a mistake, change the letter and look again. Fixing a mark is part of learning.
+  - id: example
+    title: Mark with care
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Yusuf marks word 3 of verse 5."
+        moves:
+          - { label: First look, text: "He finds a small circle and writes S." }
+          - { label: Second look, text: "He finds a tiny w and writes D too." }
+      - type: verse
+        ref: "q:105:4"
+        numbered: true
+        teach: |
+          Now try verse 4. Look at each word twice, once for each sign.
+      - type: sort
+        id: four
+        evidence: guided
+        prompt: "Which letter goes under each word of verse 4?"
+        categories:
+          - { id: s, label: "S: sukun" }
+          - { id: d, label: "D: shaddah" }
+          - { id: n, label: "No mark" }
+        items:
+          - { id: w1, text: "Word 1", category: s, feedback: "It has a small circle." }
+          - { id: w2, text: "Word 2", category: n, feedback: "It has neither sign." }
+          - { id: w3, text: "Word 3", category: d, feedback: "It has a tiny w." }
+          - { id: w4, text: "Word 4", category: d, feedback: "It has a tiny w." }
+        hint: "Count from the right and look above each letter."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A word has a small circle and a tiny w. How should you mark it?"
+        options:
+          - { id: two, text: "Write both S and D.", correct: true, feedback: "Yes. One word can carry two signs." }
+          - { id: s, text: "Write only S.", feedback: "The tiny w also needs a mark." }
+          - { id: d, text: "Write only D.", feedback: "The small circle also needs a mark." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: each, text: "Each sign tells the reader something of its own.", correct: true, feedback: "Right. Leave none out." }
+            - { id: full, text: "Two letters fill the space nicely.", feedback: "Marks are there to inform, not to fill space." }
+            - { id: louder, text: "Two marks make the word louder.", feedback: "Neither sign asks for a louder voice." }
+        unsure: "How many different signs does the word have?"
+        hint: "Count the signs, then count the letters you need."
+        retry:
+          prompt: "A word has a tiny w and no small circle. How should you mark it?"
+          options:
+            - { id: d, text: "Write D only.", correct: true, feedback: "Yes. Only the sign that is there." }
+            - { id: sd, text: "Write S and D.", feedback: "There is no circle, so no S." }
+            - { id: s, text: "Write S only.", feedback: "The tiny w is shown by D." }
+recall:
+  - { id: "qr-g04.u4.l16.r1", q: "What do S and D mean in our key?", a: "S means sukun. D means doubled, the shaddah." }
+  - { id: "qr-g04.u4.l16.r2", q: "Can one word need both letters?", a: "Yes. Word 3 of verse 5 has both signs." }
+paper:
+  title: Mark a verse
+  text: |
+    Draw three boxes in a row for verse 5, and number them from the right. Write S or D under each. Add two colours. Ask a helper to check.

@@ -1,0 +1,119 @@
+id: qr-g04.u1.l3
+unit: qr-g04.u1
+number: 3
+slug: which-surah-is-which
+title: Two short surahs
+question: Which surah is which?
+outcome:
+  id: qr-g04.u1.o3
+  can: match a plain summary to Al-Fil or Quraysh
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: summary, term: summary, plain: "a short telling of the main idea in your own words" }
+sources: ["q:105:1-5", "q:106:1-4"]
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina has two cards. One says Al-Fil. One says Quraysh.
+
+          She also has two short notes. She wants each note to sit with its surah.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One note speaks of winter and summer journeys. Which card is it for?"
+        options:
+          - { id: quraysh, text: "Quraysh", correct: true, feedback: "Yes. You will see these journeys in the Quraysh verses." }
+          - { id: fil, text: "Al-Fil", feedback: "Al-Fil speaks of other things. Read both and see." }
+          - { id: none, text: "Neither of them", feedback: "One of the two does speak of journeys." }
+        unsure: "Read on to find which surah speaks of journeys."
+        hint: "The journeys belong to one of these two names."
+  - id: read
+    title: Read both surahs
+    minutes: 4
+    blocks:
+      - type: text
+        text: "Both surahs are short, so you can read them more than once. Pick out one or two words that help you remember each. Elephant and plan go with Al-Fil. Journeys, winter, summer and food go with Quraysh."
+      - type: text
+        text: |
+          A *summary* tells the main idea in a few of your own words.
+      - type: gloss
+        term: summary
+      - type: source
+        ref: "q:105:1-5"
+        teach_heading: Al-Fil in short
+        teach: |
+          This surah is about what your Lord did with the owners of the Elephant. It says He made their plan come to nothing.
+      - type: source
+        ref: "q:106:1-4"
+        teach_heading: Quraysh in short
+        teach: |
+          This surah speaks of Quraysh and their winter and summer journeys. It asks them to worship the Lord of this House. He fed them and kept them safe.
+        applies: |
+          We can tell them apart by their main words: Elephant in one, journeys in the other.
+      - type: figure
+        asset: qr-g04-u1-two-surahs
+        caption: "Al-Fil has five verses. Quraysh has four."
+      - type: example
+        title: A worked example
+        setup: "A note says: A plan came to nothing."
+        moves:
+          - { label: Find the key words, text: "The words are plan and nothing." }
+          - { label: Check the surah, text: "Verse 105:2 speaks of a plan that was stopped." }
+          - { label: Match, text: "The note goes with Al-Fil." }
+      - type: text
+        text: "A summary does not copy every word. It tells the main idea simply. It does not add things the verses never say."
+  - id: try
+    title: Sort the notes
+    minutes: 2
+    blocks:
+      - type: sort
+        id: notes
+        evidence: guided
+        prompt: Which surah does each note match?
+        categories:
+          - { id: fil, label: "Al-Fil" }
+          - { id: quraysh, label: "Quraysh" }
+        items:
+          - { id: i1, text: "Flying creatures were sent against them.", category: fil, feedback: "This is in the Al-Fil verses." }
+          - { id: i2, text: "Worship the Lord of this House.", category: quraysh, feedback: "This is in verse 106:3." }
+          - { id: i3, text: "Their plan was stopped.", category: fil, feedback: "This is in verse 105:2." }
+          - { id: i4, text: "He fed them against hunger.", category: quraysh, feedback: "This is in verse 106:4." }
+        hint: "Look back at the two surahs and find the words."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A new note says: He kept them safe from fear. Which surah is it?"
+        options:
+          - { id: quraysh, text: "Quraysh", correct: true, feedback: "Yes. Verse 106:4 says He made them safe from fear." }
+          - { id: fil, text: "Al-Fil", feedback: "Al-Fil tells of a plan that was stopped. Read verse 106:4." }
+          - { id: both, text: "Both of them", feedback: "Only one surah has these words." }
+        reason:
+          prompt: Why does it match?
+          options:
+            - { id: words, text: "Verse 106:4 speaks of safety from fear.", correct: true, feedback: "Right. The verse words decide it." }
+            - { id: short, text: "It is the surah with fewer verses.", feedback: "The number of verses does not tell you what it says." }
+            - { id: name, text: "The note has a short sentence.", feedback: "Sentence length does not decide the surah." }
+        unsure: "Find the word safe in one of the surahs."
+        hint: "Look for the verse about fear."
+        retry:
+          prompt: "A note says: Swarms of flying creatures were sent. Which surah?"
+          options:
+            - { id: fil, text: "Al-Fil", correct: true, feedback: "Yes. Verse 105:3 says this." }
+            - { id: quraysh, text: "Quraysh", feedback: "Quraysh speaks of journeys, worship, food and safety." }
+recall:
+  - { id: qr-g04.u1.l3.r1, q: "Which surah speaks of winter and summer journeys?", a: "Quraysh." }
+  - { id: qr-g04.u1.l3.r2, q: "How many verses do Al-Fil and Quraysh have?", a: "Al-Fil has five verses. Quraysh has four." }
+paper:
+  title: Two cards
+  text: |
+    Make two cards from paper. Write Al-Fil on one and Quraysh on the other. Under each, write one short note about what it says.

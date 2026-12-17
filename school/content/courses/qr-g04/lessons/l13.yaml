@@ -1,0 +1,118 @@
+id: qr-g04.u4.l13
+unit: qr-g04.u4
+number: 13
+slug: the-shaddah-sign
+title: "A sign for a double letter"
+question: "What is a shaddah?"
+outcome:
+  id: qr-g04.u4.o1
+  can: "find the shaddah sign in a printed verse"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: shaddah, term: "shaddah", plain: "a small mark shaped like a tiny w above a letter" }
+  - { id: double, term: "doubled", plain: "held and counted as two of the same letter" }
+sources: ["q:105:1", "q:105:2"]
+steps:
+  - id: open
+    title: A tiny shape
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina looks closely at a printed verse. Over one letter she sees a tiny shape, like a small w. She asks what it is for.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might a small mark over a letter do?"
+        options:
+          - { id: tell, text: "Tell the reader something about that letter.", correct: true, feedback: "Yes. It sits on a letter and speaks about it." }
+          - { id: deco, text: "Make the page look pretty and nothing more.", feedback: "Marks in the printed text help the reader." }
+          - { id: verse, text: "Show that the verse has ended.", feedback: "A verse end is shown by its own mark, not over a letter." }
+        unsure: "Where does the shape sit?"
+        hint: "Ask what is just under the shape."
+  - id: read
+    title: Meet the sign
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          This sign is called a *shaddah*. It looks like a tiny w and sits above a letter. It shows that the letter is held and doubled.
+      - type: gloss
+        term: shaddah
+      - type: gloss
+        term: double
+      - type: figure
+        asset: qr-g04-u4-shaddah-shape
+      - type: verse
+        ref: "q:105:1"
+        numbered: true
+        marks:
+          - { words: [5], label: "Word 5 has the shaddah sign." }
+        teach: |
+          Find word 5. Words are read from right to left, so word 1 is at the right.
+      - type: text
+        text: |
+          A page can show the sign. It cannot give you the sound. Ask a teacher or a reciter to say the word for you.
+      - type: text
+        text: |
+          Letters can carry small marks above and below them. Each mark gives the reader some help. A shaddah is one of these marks. It does not add a new letter on the page. Instead, one letter counts twice when you say it. A reader looks at the mark first. Then a person who recites shows how to hold the letter.
+  - id: example
+    title: Look, then ask
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Lina wants to know about word 5 of verse 1."
+        moves:
+          - { label: Look, text: "She finds the tiny w above one letter. That is a shaddah." }
+          - { label: Ask, text: "She asks a reciter to say the word, and listens." }
+      - type: verse
+        ref: "q:105:2"
+        numbered: true
+        teach: |
+          Now look through verse 2. Search every word for a tiny w.
+      - type: choice
+        id: find
+        evidence: guided
+        prompt: "How many words in verse 2 have a shaddah?"
+        options:
+          - { id: none, text: "None.", correct: true, feedback: "Yes. Verse 2 has other marks, but no shaddah." }
+          - { id: one, text: "One.", feedback: "Look for the tiny w shape. A small circle is a different sign." }
+          - { id: all, text: "All five.", feedback: "Not every mark is a shaddah. Look for the w shape." }
+        unsure: "Look for a shape like a tiny w, one word at a time."
+        hint: "A small circle does not count."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A boy says a tiny w means shout the word. What fits better?"
+        options:
+          - { id: hold, text: "The letter is held and doubled.", correct: true, feedback: "Yes. The sign is about the letter, not about loudness." }
+          - { id: loud, text: "The whole word is said loudly.", feedback: "A shaddah does not ask for a louder voice." }
+          - { id: skip, text: "The letter is left out.", feedback: "The sign makes the letter count twice. It is not left out." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: letter, text: "The sign sits on one letter and doubles that letter.", correct: true, feedback: "Right. It belongs to the letter under it." }
+            - { id: size, text: "The sign is tiny, so it means a tiny voice.", feedback: "Its size says nothing about your voice." }
+            - { id: end, text: "The sign marks the end of the verse.", feedback: "It sits over a letter inside a word." }
+        unsure: "Is the sign about one letter or your voice?"
+        hint: "Think about what the sign sits on."
+        retry:
+          prompt: "A girl sees a tiny w over a letter in another word. What should she do?"
+          options:
+            - { id: ask, text: "Hold that letter, and ask a helper to show how.", correct: true, feedback: "Yes. The page shows where and a person shows how." }
+            - { id: shout, text: "Shout that word.", feedback: "The sign is about doubling a letter." }
+            - { id: ignore, text: "Pass over the mark.", feedback: "The mark tells you something about the letter." }
+recall:
+  - { id: "qr-g04.u4.l13.r1", q: "What does a shaddah look like?", a: "A tiny w above a letter." }
+  - { id: "qr-g04.u4.l13.r2", q: "What does a shaddah tell the reader?", a: "That the letter is held and doubled." }
+paper:
+  title: Draw the sign
+  text: |
+    Draw a long flat line for a letter. Draw a tiny w above it. Write Shaddah, doubled, under the line.

@@ -1,0 +1,116 @@
+id: qr-g04.u3.l9
+unit: qr-g04.u3
+number: 9
+slug: the-opening-question
+title: "The opening question"
+question: "What question opens the surah?"
+outcome:
+  id: qr-g04.u3.o1
+  can: "say what the opening question of al-Fil asks us to notice"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: surah, term: "surah", plain: "one named part of the Qur'an" }
+  - { id: verse, term: "verse", plain: "one short numbered part of a surah" }
+  - { id: lord, term: "Lord", plain: "the one who creates and cares for all; here it means Allah" }
+sources: ["q:105:1"]
+steps:
+  - id: open
+    title: A question at the start
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya opens a surah called al-Fil. The name means the Elephant. She sees that the first verse is a question. She wonders what it wants her to do.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What might a question at the start do?"
+        options:
+          - { id: notice, text: "Ask the listener to notice something and think.", correct: true, feedback: "Yes. A question like this wakes up your attention." }
+          - { id: name, text: "Ask the listener to say their own name.", feedback: "The surah asks nothing personal. Read the verse and see what it points to." }
+          - { id: stop, text: "Tell the listener that nothing is known.", feedback: "A question can point to something known. Read on to see what." }
+        unsure: "Think about what happens in your mind when someone asks a question."
+        hint: "Ask what a good question makes you do."
+  - id: read
+    title: Read the first verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:105:1"
+        teach_heading: What this verse asks
+        teach: |
+          This verse asks if you have not seen how your Lord dealt with some people. It calls them the owners of the Elephant. The old words thou and thy mean you and your.
+        applies: |
+          The question asks the listener to notice what the Lord did. The verse does not yet say what He did. The next verses tell more.
+      - type: gloss
+        term: surah
+      - type: gloss
+        term: verse
+      - type: gloss
+        term: lord
+      - type: figure
+        asset: qr-g04-u3-opening-question
+      - type: text
+        text: |
+          The question begins with the word how. So we look for what was done. We keep to the words of the surah. We do not add a scene or a story of our own.
+      - type: text
+        text: |
+          So much for the question. Now think about how to listen to it. When you read a question, you can pause and think before going on. You may not know the answer yet. The surah goes on to tell it. The verses come in order, one after another. Each verse has its own number. So verse 1 is the place to begin. The reader listens first and then reads on. A teacher or a reciter can read it aloud for you.
+  - id: example
+    title: Find what it points to
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A note asks, did you see how the gardener cared for the plant? What does it want you to notice?"
+        moves:
+          - { label: Find the doer, text: "The note speaks about the gardener." }
+          - { label: Find the point, text: "It asks how the gardener cared. So notice what the gardener did." }
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Which words are in verse 1, and which are not?"
+        categories:
+          - { id: in, label: "In verse 1" }
+          - { id: out, label: "Not in verse 1" }
+        items:
+          - { id: a, text: "Your Lord", category: in, feedback: "The verse names your Lord as the one who dealt with them." }
+          - { id: b, text: "The owners of the Elephant", category: in, feedback: "These are the people the verse speaks about." }
+          - { id: c, text: "The day and the year", category: out, feedback: "The verse gives no day or year." }
+          - { id: d, text: "The colour of the sky", category: out, feedback: "The verse says nothing about the sky." }
+        hint: "Read the verse again and look for each one."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which best says what verse 1 asks us to notice?"
+        options:
+          - { id: lord, text: "What the Lord did with the owners of the Elephant.", correct: true, feedback: "Yes. That is where the question points." }
+          - { id: size, text: "How big an elephant is.", feedback: "The verse names the owners of the Elephant. It does not speak of size." }
+          - { id: self, text: "What the reader did last week.", feedback: "The verse asks about what your Lord did, not what you did." }
+        reason:
+          prompt: "Why is that the answer?"
+          options:
+            - { id: words, text: "The verse asks how your Lord dealt with them.", correct: true, feedback: "Right. The words of the verse settle it." }
+            - { id: name, text: "The surah has an animal name, so it is about animals.", feedback: "A name helps you find a surah. Read what the verse asks." }
+            - { id: long, text: "It is the longest verse in the Qur'an.", feedback: "Length does not tell you this. The words do." }
+        unsure: "Which words come after the word how?"
+        hint: "Find the doer in the verse."
+        retry:
+          prompt: "A card asks, have you seen how Sami folded the cloth? What should you notice?"
+          options:
+            - { id: how, text: "The way Sami folded it.", correct: true, feedback: "Yes. The word how points to the way it was done." }
+            - { id: price, text: "The price of the cloth.", feedback: "The card asks how it was folded." }
+            - { id: you, text: "What you folded yourself.", feedback: "The card asks about Sami." }
+recall:
+  - { id: "qr-g04.u3.l9.r1", q: "What kind of sentence opens al-Fil?", a: "A question." }
+  - { id: "qr-g04.u3.l9.r2", q: "What does it ask us to notice?", a: "How your Lord dealt with the owners of the Elephant." }
+paper:
+  title: A notice card
+  text: |
+    Fold a sheet in half. On one side write How? Below it write what the question points to, in your own words. Draw no scene.

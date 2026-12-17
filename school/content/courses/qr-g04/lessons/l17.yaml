@@ -1,0 +1,128 @@
+id: qr-g04.u5.l17
+unit: qr-g04.u5
+number: 17
+slug: who-were-quraysh
+title: A name in a surah
+question: Who were Quraysh?
+outcome:
+  id: qr-g04.u5.o1
+  can: say who Quraysh were and where the surah names them
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tribe, term: tribe, plain: "a large group of families who belong together" }
+  - { id: explanation, term: explanation, plain: "words from a scholar that help us understand a verse" }
+sources: ["q:106:1"]
+
+steps:
+  - id: open
+    title: A new name
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina opens a page with a short surah. One word stands out in the English meaning: Qureysh.
+
+          She asks her aunt, who reads with her, what the word means. Her aunt says, let us read the verse first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you think Quraysh is?
+        options:
+          - { id: people, text: "A group of people.", correct: true, feedback: "Yes. You will see why as you read." }
+          - { id: place, text: "A kind of weather.", feedback: "Keep that idea for now. The next step tells you who Quraysh were." }
+          - { id: book, text: "A title of a book.", feedback: "Quraysh is also the name of a surah. The surah is named after a group of people." }
+        unsure: "Many surahs take their name from a word inside them. Read on and check."
+        hint: "A name in a surah can stand for people, places or things. Which fits a group that travels?"
+
+  - id: read
+    title: Read the verse
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:106:1"
+        teach: |
+          This is the first verse of Surah Quraysh. It names Quraysh. The English spells the name Qureysh.
+
+          The word taming is old English here. Explanations say it speaks of Quraysh being used to something.
+        applies: |
+          The verse gives the name. It does not say who they were. For that we read an explanation.
+      - type: gloss
+        term: explanation
+      - type: gloss
+        term: tribe
+      - type: text
+        text: |
+          Explanations of the Qur'an say Quraysh were a *tribe* in Makkah. Prophet Muhammad was born into this tribe.
+      - type: figure
+        asset: qr-g04-u5-name-card
+      - type: example
+        title: A worked example
+        setup: "Lina makes a card for the word Quraysh. She keeps the verse and the explanation apart."
+        moves:
+          - { label: From the verse, text: "Quraysh is a name in verse 1 of Surah 106." }
+          - { label: From an explanation, text: "Quraysh were a tribe in Makkah." }
+          - { label: Not said here, text: "The verse does not tell how many people there were." }
+      - type: text
+        text: |
+          A verse tells us words. A scholar's explanation can tell more about those words. Good readers say which is which.
+
+          This surah has only four verses. It is short enough to read slowly with a helper. Each verse tells one part.
+
+          You do not have to know everything today. Start with the name, then ask good questions.
+
+  - id: try
+    title: Sort the card
+    minutes: 2
+    blocks:
+      - type: sort
+        id: card
+        evidence: guided
+        prompt: Where does each sentence come from?
+        categories:
+          - { id: verse, label: "The verse names it" }
+          - { id: expl, label: "An explanation says it" }
+        items:
+          - { id: a, text: "The name Quraysh.", category: verse, feedback: "You can see the name in the verse's meaning." }
+          - { id: b, text: "Quraysh were a tribe.", category: expl, feedback: "The verse does not use the word tribe. An explanation does." }
+          - { id: c, text: "They lived in Makkah.", category: expl, feedback: "The first verse names no town. An explanation tells us the town." }
+          - { id: d, text: "This is the first verse of Surah 106.", category: verse, feedback: "The reference under the verse shows this." }
+        after: "A good card says which part comes from where."
+        hint: "Read the verse again. Which words are really in it?"
+
+  - id: transfer
+    title: Try a new card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: card-choice
+        evidence: independent
+        prompt: Which card about Quraysh is careful?
+        options:
+          - { id: good, text: "Quraysh: named in Surah 106. Explanations say they were a tribe in Makkah.", correct: true, feedback: "Yes. It shows the verse and the explanation, and keeps them apart." }
+          - { id: adds, text: "Quraysh: the verse says they were a tribe of one hundred families.", feedback: "The verse gives no number and no tribe word. Keep to what is written." }
+          - { id: mix, text: "Quraysh: the verse says everything about their town and life.", feedback: "The verse names them. It does not tell all of their life." }
+        reason:
+          prompt: Why is that card careful?
+          options:
+            - { id: apart, text: "It says which part is the verse and which is an explanation.", correct: true, feedback: "Right. A reader can check each part." }
+            - { id: long, text: "It is longer than the other cards.", feedback: "A long card can still mix things up. Look for where each idea comes from." }
+            - { id: sure, text: "It sounds very sure.", feedback: "Sounding sure is not a reason. Check where the idea comes from." }
+        unsure: "Ask of each card: could I find this in the verse, or is it an explanation?"
+        hint: "Look for a card that does not put words into the verse."
+        retry:
+          prompt: "A friend's card says: Quraysh had journeys, because verse 1 lists every journey. What is wrong?"
+          options:
+            - { id: notin, text: "Verse 1 names Quraysh. It does not list journeys.", correct: true, feedback: "Yes. Journeys come in the next verse, and they are not a list." }
+            - { id: spell, text: "The name Quraysh is spelled two ways.", feedback: "Spelling is not the problem here. The claim about verse 1 is." }
+            - { id: none, text: "Nothing is wrong with it.", feedback: "Read verse 1 again. Does it say anything about journeys?" }
+
+recall:
+  - { id: qr-g04.u5.l17.r1, q: "Which surah and verse names Quraysh first?", a: "Surah 106, verse 1." }
+  - { id: qr-g04.u5.l17.r2, q: "What do explanations say Quraysh were?", a: "A tribe in Makkah, the tribe Prophet Muhammad was born into." }
+
+paper:
+  title: A name card
+  text: |
+    On a small piece of paper write Quraysh at the top. Under it, write From the verse. Add: named in Surah 106. Write From an explanation. Add: a tribe in Makkah. Keep the two parts apart.

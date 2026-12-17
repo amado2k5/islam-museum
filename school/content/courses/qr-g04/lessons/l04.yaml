@@ -1,0 +1,119 @@
+id: qr-g04.u1.l4
+unit: qr-g04.u1
+number: 4
+slug: a-reading-helper
+title: A helper for the sounds
+question: Who can help me read?
+outcome:
+  id: qr-g04.u1.o4
+  can: choose a teacher or a reciter to help with sounds that a page cannot give
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reciter, term: reciter, plain: "a person who recites the Qur'an carefully aloud" }
+  - { id: measured, term: measured, plain: "calm and unhurried, with care" }
+sources: ["q:73:4"]
+steps:
+  - id: open
+    title: The page is silent
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zayd looks at a page of Qur'an. He can see the marks above and below the letters.
+
+          But the page makes no sound. Zayd wonders how he can learn the sounds.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Zayd do?
+        options:
+          - { id: helper, text: "Ask a teacher or a careful reciter to help.", correct: true, feedback: "Yes. A person can let him hear the sounds." }
+          - { id: guess, text: "Make up the sounds from the shapes.", feedback: "Shapes do not give their sound. Guessing can teach him wrong." }
+          - { id: skip, text: "Stop reading and close the book for ever.", feedback: "He does not need to give up. He needs a helper." }
+        unsure: "Can a page make a sound? Who can?"
+        hint: "Sounds come from a person's voice."
+  - id: read
+    title: Read about careful reciting
+    minutes: 3
+    blocks:
+      - type: text
+        text: "The marks on the page are helpful clues. They show where a sound may change. But a clue is not a voice. Only a person can let you hear it."
+      - type: text
+        text: |
+          A *reciter* is a person who recites the Qur'an carefully. *Measured* reading is calm and unhurried.
+      - type: gloss
+        term: reciter
+      - type: gloss
+        term: measured
+      - type: source
+        ref: "q:73:4"
+        teach_heading: What this verse tells
+        teach: |
+          Part of this verse says to recite the Qur'an in a measured way. It means calm and unhurried.
+        applies: |
+          A helper can show what calm reading sounds like. You can listen first, then try.
+      - type: figure
+        asset: qr-g04-u1-helper-steps
+        caption: "Ask, listen, then try again."
+      - type: example
+        title: A worked example
+        setup: "Huda wants to know how one word sounds."
+        moves:
+          - { label: Choose, text: "She picks a teacher, or a grown-up who reads well." }
+          - { label: Ask, text: "She points to the word and asks to hear it." }
+          - { label: Listen, text: "She hears it, then tries slowly." }
+      - type: text
+        text: |
+          Not every home has a helper. If yours does not, you can ask a teacher when you meet one. Waiting is fine.
+      - type: text
+        text: "You might ask one small question at a time. Then there is time to listen with care. There is no need to hurry, and it is fine to try again."
+      - type: text
+        text: "Many Muslims learn to recite with a teacher. A helper can also be a family member who reads well."
+  - id: try
+    title: Choose the helper
+    minutes: 2
+    blocks:
+      - type: choice
+        id: who
+        evidence: guided
+        prompt: Who is the best help for a new sound?
+        options:
+          - { id: teacher, text: "A teacher who reads the Qur'an carefully.", correct: true, feedback: "Yes. A careful reader can show the sound." }
+          - { id: baby, text: "A small child who cannot read yet.", feedback: "A child who cannot read cannot show the sound." }
+          - { id: drawing, text: "A drawing of an open book.", feedback: "A drawing is silent." }
+        unsure: "Who can say the word aloud and say it well?"
+        hint: "The helper needs a voice and needs to know how to read."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Nur sees a mark she does not know. What does she do?
+        options:
+          - { id: ask, text: "Ask a teacher to let her hear it.", correct: true, feedback: "Yes. A careful reader can help." }
+          - { id: invent, text: "Choose a sound she likes.", feedback: "Her favourite sound may not be the right one." }
+          - { id: rush, text: "Read the line very fast to get past it.", feedback: "Rushing does not teach the sound." }
+        reason:
+          prompt: Why is asking better?
+          options:
+            - { id: voice, text: "A page shows signs but cannot let her hear them.", correct: true, feedback: "Right. A person gives the sound." }
+            - { id: fast, text: "Asking makes reading faster.", feedback: "The verse asks for calm reading, not speed." }
+            - { id: page, text: "Pages are always wrong.", feedback: "The page is not wrong. It just cannot speak." }
+        unsure: "What can a voice give that paper cannot?"
+        hint: "Think about what a page cannot do."
+        retry:
+          prompt: "Adam is unsure how to say a word. Who helps best?"
+          options:
+            - { id: reciter, text: "A grown-up who reads the Qur'an well.", correct: true, feedback: "Yes. They can let him hear it." }
+            - { id: self, text: "Only himself, by looking harder.", feedback: "Looking harder does not give the sound." }
+recall:
+  - { id: qr-g04.u1.l4.r1, q: "What can a helper give that a page cannot?", a: "The sound of the words." }
+  - { id: qr-g04.u1.l4.r2, q: "How does the verse ask us to recite?", a: "In a measured, unhurried way." }
+paper:
+  title: My helper card
+  text: |
+    On a sheet, write: I will ask to hear one word. Under it, write the kind of helper you could ask, such as a teacher. You need not write a name.

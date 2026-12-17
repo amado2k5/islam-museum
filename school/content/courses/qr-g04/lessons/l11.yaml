@@ -1,0 +1,116 @@
+id: qr-g04.u3.l11
+unit: qr-g04.u3
+number: 11
+slug: what-was-sent
+title: "What was sent"
+question: "What was sent?"
+outcome:
+  id: qr-g04.u3.o3
+  can: "name what verses 3 and 4 say was sent and what it did"
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: swarm, term: "swarm", plain: "a very large group moving together" }
+  - { id: pelted, term: "pelted", plain: "threw many small things at" }
+  - { id: clay, term: "baked clay", plain: "earth that heat has made hard" }
+sources: ["q:105:3-4"]
+steps:
+  - id: open
+    title: One missing part
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana has read that the plan came to nothing. Now she asks what was sent. She wants to use only the words of the surah.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Where should Hana look for the answer?"
+        options:
+          - { id: verses, text: "In the next verses of the same surah.", correct: true, feedback: "Yes. The surah goes on to tell more." }
+          - { id: guess, text: "In a picture she draws from her own ideas.", feedback: "Her drawing can only show her ideas, not what the surah says." }
+          - { id: none, text: "Nowhere, because no one can know any of it.", feedback: "The surah does tell something. Read on." }
+        unsure: "What comes after verse 2?"
+        hint: "Ask which words she said she wants to use."
+  - id: read
+    title: Read verses 3 and 4
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:105:3-4"
+        teach_heading: What these verses tell
+        teach: |
+          Verse 3 says He sent swarms of flying creatures against them. Verse 4 says these pelted them with stones of baked clay.
+        applies: |
+          Many people explain the flying creatures as flocks of birds. That is an explanation. We do not add how many, what size or what colour.
+      - type: gloss
+        term: swarm
+      - type: gloss
+        term: pelted
+      - type: gloss
+        term: clay
+      - type: figure
+        asset: qr-g04-u3-two-verses
+      - type: text
+        text: |
+          Each verse adds one step. Verse 3 names what was sent. Verse 4 says what was done. Saying each step calmly is enough. We leave the rest unsaid.
+      - type: text
+        text: |
+          The surah names a kind of thing, and it says what happened. It does not give names for the creatures. It does not say where they came from. When we tell it again, we keep those things open. It is fine to say that we are not told. Saying so is honest. A careful reader is happy to stop where the verses stop.
+  - id: example
+    title: One step at a time
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Two lines say, a post brought letters. The letters told good news. What did each line add?"
+        moves:
+          - { label: First line, text: "It names what came: letters." }
+          - { label: Second line, text: "It says what they did: they told news." }
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "Which verse says each thing?"
+        categories:
+          - { id: three, label: "Verse 3" }
+          - { id: four, label: "Verse 4" }
+        items:
+          - { id: a, text: "Flying creatures were sent.", category: three, feedback: "Verse 3 is about sending them." }
+          - { id: b, text: "They came in swarms.", category: three, feedback: "The word swarms is in verse 3." }
+          - { id: c, text: "Stones were thrown.", category: four, feedback: "Verse 4 speaks of pelting with stones." }
+          - { id: d, text: "The stones were of baked clay.", category: four, feedback: "Verse 4 names the clay." }
+        hint: "Sending comes before pelting."
+  - id: new
+    title: Choose the reason
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card says, exactly twelve large white birds came. Is it a fair summary?"
+        options:
+          - { id: "no", text: "No. It adds things the verses do not say.", correct: true, feedback: "Yes. The verses give no number, size or colour." }
+          - { id: "yes", text: "Yes, because it mentions creatures that fly.", feedback: "One right part does not make the added parts right." }
+          - { id: half, text: "Yes, if the card is written neatly.", feedback: "Neat writing does not change what the verses say." }
+        reason:
+          prompt: "Why?"
+          options:
+            - { id: add, text: "The number and colour are not in verses 3 and 4.", correct: true, feedback: "Right. Check each detail against the verses." }
+            - { id: short, text: "The card is too short.", feedback: "A short card can still be fair." }
+            - { id: fly, text: "Nothing flies in the verses.", feedback: "Verse 3 does speak of flying creatures." }
+        unsure: "Look for a number in the two verses."
+        hint: "Check the card one word at a time."
+        retry:
+          prompt: "A card says, flying creatures in swarms were sent. Is it fair?"
+          options:
+            - { id: fair, text: "Yes. It stays with verse 3.", correct: true, feedback: "Yes. It adds nothing." }
+            - { id: more, text: "No. It must give their number to be fair.", feedback: "The verse gives no number, so none is needed." }
+            - { id: other, text: "No. Verse 3 speaks only of stones.", feedback: "Stones are in verse 4." }
+recall:
+  - { id: "qr-g04.u3.l11.r1", q: "What does verse 3 say was sent?", a: "Swarms of flying creatures." }
+  - { id: "qr-g04.u3.l11.r2", q: "What does verse 4 say they pelted with?", a: "Stones of baked clay." }
+paper:
+  title: Two steps
+  text: |
+    Draw two boxes with an arrow between them, using words only. Write Sent in the first. Write Pelted in the second.

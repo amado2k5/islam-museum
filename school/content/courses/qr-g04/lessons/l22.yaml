@@ -1,0 +1,120 @@
+id: qr-g04.u6.l22
+unit: qr-g04.u6
+number: 22
+slug: sukun-in-verse-two
+title: Three small circles
+question: Where is sukun in verse 2?
+outcome:
+  id: qr-g04.u6.o2
+  can: point out the words with a sukun in verse 2
+minutes: 9
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sukun, term: sukun, plain: "a small circle above a letter, with no short vowel after it" }
+sources: ["q:106:2"]
+
+steps:
+  - id: open
+    title: A circle hunt
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami has a pencil and a small card. His aunt says, verse 2 has some small circles. Count the words that have one.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What shape are you looking for?
+        options:
+          - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. That is the sukun." }
+          - { id: line, text: "A long line under a word.", feedback: "That is not this sign. Look for a small circle above a letter." }
+          - { id: star, text: "A small star.", feedback: "The sukun is a circle, not a star." }
+        unsure: "Think of the sign that means no short vowel follows."
+        hint: "It is round and very small."
+
+  - id: read
+    title: Look at verse 2
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:106:2"
+        numbered: true
+        marks:
+          - { words: [1, 2, 4], label: "Words with a small circle, a sukun." }
+        teach: |
+          Verse 2 has four words. Words 1, 2 and 4 have a *sukun*. Word 3 has none.
+      - type: gloss
+        term: sukun
+      - type: figure
+        asset: qr-g04-u6-verse2-marks
+      - type: text
+        text: |
+          Arabic is read from right to left, so word 1 is on the right.
+
+          The tiny w on words 3 and 4 is a different sign, the shaddah. A sign tells you what to look for. A teacher or reciter gives the sound.
+      - type: example
+        title: A worked example
+        setup: "Sami checks each word of verse 2 for a circle."
+        moves:
+          - { label: Word 1, text: "He sees a small circle, so he marks it." }
+          - { label: Word 3, text: "He sees a tiny w, but no circle." }
+          - { label: Ask, text: "He asks his aunt to read word 1 aloud." }
+      - type: text
+        text: |
+          Go along the words one at a time. Put a finger under each word. Look for the small round sign above a letter.
+
+          A circle tells you that no short vowel follows that letter. It does not tell you the whole sound.
+
+          You may also see other small marks on the page. Ask a helper about them. Today you only hunt for circles.
+
+  - id: try
+    title: Pick the words
+    minutes: 2
+    blocks:
+      - type: choice
+        id: pick
+        evidence: guided
+        prompt: Which word of verse 2 has no sukun?
+        options:
+          - { id: three, text: "Word 3.", correct: true, feedback: "Yes. It has a tiny w, but no circle." }
+          - { id: two, text: "Word 2.", feedback: "Word 2 has a small circle. Look again." }
+          - { id: four, text: "Word 4.", feedback: "Word 4 has a circle and a tiny w." }
+        unsure: "Compare the numbered words one at a time."
+        hint: "One word has the tiny w and no circle."
+
+  - id: transfer
+    title: Point it out
+    minutes: 2
+    blocks:
+      - type: choice
+        id: list
+        evidence: independent
+        prompt: Which list shows all the words with a sukun in verse 2?
+        options:
+          - { id: right, text: "Words 1, 2 and 4.", correct: true, feedback: "Yes. You found all three." }
+          - { id: less, text: "Words 1 and 2 only.", feedback: "Look at word 4. It has a circle too." }
+          - { id: wrong, text: "Words 3 and 4.", feedback: "Those are the words with a tiny w. The circle is the sukun." }
+        reason:
+          prompt: How did you know?
+          options:
+            - { id: circ, text: "I looked for a small circle on each word.", correct: true, feedback: "Right. The shape tells you which sign it is." }
+            - { id: tiny, text: "I looked for a tiny w on each word.", feedback: "The tiny w is the shaddah. This question asks about sukun." }
+            - { id: long, text: "I picked the longest words.", feedback: "Length does not show a sign. Look for the circle." }
+        unsure: "Which words have a round mark above a letter?"
+        hint: "A word can carry both signs."
+        retry:
+          prompt: "Verse 1 has two words. You see a circle on the left word only. Which word has a sukun?"
+          options:
+            - { id: w2, text: "Word 2, which is read second.", correct: true, feedback: "Yes. Reading starts at the right, so the left word is second." }
+            - { id: w1, text: "Word 1, which is read first.", feedback: "Reading starts at the right. The first word is on the right." }
+            - { id: both, text: "Both words.", feedback: "Only one circle was seen, on the left word." }
+
+recall:
+  - { id: qr-g04.u6.l22.r1, q: "Which words of verse 2 have a sukun?", a: "Words 1, 2 and 4." }
+  - { id: qr-g04.u6.l22.r2, q: "Who gives the sound of a sign?", a: "A teacher or reciter." }
+
+paper:
+  title: Circle card
+  text: |
+    Write 1, 2, 3, 4 in a row, starting at the right. Draw a small circle above 1, 2 and 4. Say to a helper which numbers you marked.

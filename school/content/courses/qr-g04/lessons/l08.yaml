@@ -1,0 +1,119 @@
+id: qr-g04.u2.l8
+unit: qr-g04.u2
+number: 8
+slug: ask-a-helper-about-sukun
+title: Ask to hear it
+question: Can I ask someone to say it?
+outcome:
+  id: qr-g04.u2.o4
+  can: choose a clear question to ask a reciter about a word with a sukun
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sukun, term: sukun, plain: "a small circle above a letter, showing no short vowel follows" }
+  - { id: reciter, term: reciter, plain: "a person who recites the Qur'an carefully aloud" }
+sources: ["q:105:1-5"]
+steps:
+  - id: open
+    title: A good question
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina found a small circle in Al-Fil. Now she wants to hear the word.
+
+          Her teacher is ready to help. Lina plans what to ask.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question helps the teacher most?
+        options:
+          - { id: clear, text: "Please say word 1 of verse 105:1 for me.", correct: true, feedback: "Yes. It names the verse and the word." }
+          - { id: vague, text: "Can you say something nice?", feedback: "The teacher cannot tell which word you mean." }
+          - { id: all, text: "Please explain every sign in the whole book.", feedback: "That is too big for one go. Start with one word." }
+        unsure: "Which question points to one place?"
+        hint: "A helper needs to know where to look."
+  - id: read
+    title: Look, then ask
+    minutes: 4
+    blocks:
+      - type: text
+        text: "A good question is short and clear. It tells your helper where to look. It names one word, not the whole surah."
+      - type: text
+        text: |
+          A *sukun* is a small circle above a letter. The page cannot let you hear it. A *reciter* can.
+      - type: gloss
+        term: sukun
+      - type: gloss
+        term: reciter
+      - type: source
+        ref: "q:105:1-5"
+        teach_heading: The surah
+        teach: |
+          This surah tells what your Lord did with the owners of the Elephant. Look for small circles as you go. Verse 105:1 has some.
+        applies: |
+          Choose one word with a circle. Then you have a clear place to ask about.
+      - type: figure
+        asset: qr-g04-u2-ask-card
+        caption: "Three lines for a clear question."
+      - type: example
+        title: A worked example
+        setup: "Lina wants to ask about word 1 of verse 105:2."
+        moves:
+          - { label: Which verse, text: "Verse 105:2." }
+          - { label: Which word, text: "The first word on the right." }
+          - { label: Ask, text: "Please say it slowly so I can hear the sukun." }
+      - type: text
+        text: |
+          Listen closely. Then try once. Your helper can tell you if it sounds right.
+      - type: text
+        text: "You can also point to the word on the screen. After you hear it, wait a moment. Then try it quietly. If it is hard, ask to hear it again. Asking again is a good thing to do."
+  - id: try
+    title: Build the question
+    minutes: 2
+    blocks:
+      - type: order
+        id: plan
+        evidence: guided
+        prompt: Put the steps of asking in a good order.
+        items:
+          - { id: find, text: "Find a word with a small circle." }
+          - { id: ask, text: "Ask the helper to say that word." }
+          - { id: listen, text: "Listen, then try the word." }
+        orders:
+          - [find, ask, listen]
+        why: "You need a word before you ask. You listen before you try."
+        hint: "Start with the looking, then the asking."
+  - id: new
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: You want to hear the sukun in verse 105:3. What do you ask?
+        options:
+          - { id: point, text: "Please say word 1 of verse 105:3 slowly.", correct: true, feedback: "Yes. It gives the verse and the word." }
+          - { id: number, text: "How many verses does Al-Fil have?", feedback: "That asks about counting, not a sound." }
+          - { id: guess, text: "I will guess the sound and ask nothing.", feedback: "A guess does not check your sound." }
+        reason:
+          prompt: Why is it a good question?
+          options:
+            - { id: place, text: "It names the exact place to hear.", correct: true, feedback: "Right. The helper knows what to say." }
+            - { id: long, text: "It is a very long question.", feedback: "Long does not make a question clear." }
+            - { id: brave, text: "It shows you already know the sound.", feedback: "You ask because you do not know it yet." }
+        unsure: "Which question points to a word?"
+        hint: "Look for the question that says where."
+        retry:
+          prompt: "You want to hear a sukun in verse 105:4. What helps?"
+          options:
+            - { id: say, text: "Please say word 1 of verse 105:4.", correct: true, feedback: "Yes. Word 1 there has a circle." }
+            - { id: draw, text: "Please draw a picture of the story.", feedback: "A drawing does not give the sound." }
+recall:
+  - { id: qr-g04.u2.l8.r1, q: "What two things make a question clear?", a: "The verse and the word." }
+  - { id: qr-g04.u2.l8.r2, q: "Why ask a helper?", a: "The page shows the sign, but a person gives the sound." }
+paper:
+  title: My question card
+  text: |
+    Write three lines on a card: Which verse? Which word? Please say it for me. Fill in one verse and one word you found.

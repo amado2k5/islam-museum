@@ -1,0 +1,200 @@
+id: qr-g04.u2
+number: 2
+slug: unit-2
+title: The sukun sign
+question: What does a sukun tell the reader?
+intro: |
+  Some letters carry a small circle. In this unit you find it, compare it with vowel marks and plan a question for a helper.
+lessons: [qr-g04.u2.l5, qr-g04.u2.l6, qr-g04.u2.l7, qr-g04.u2.l8]
+likely_error: "Thinking: a sukun is a vowel."
+repair: "A sukun shows that no short vowel follows that letter."
+summary_points:
+  - "A sukun is a small circle above a letter."
+  - "It shows that no short vowel follows that letter."
+  - "Strokes above or below are short vowel marks."
+  - "Ask a teacher or reciter to say the word."
+key_visual: qr-g04-u2-circle-sign
+handout:
+  title: Two marked words
+  task: |
+    Look at word 1 of verse 105:1 and word 1 of verse 105:4. Copy their shapes with care. Circle the sukun in each. A helper can show you where to look.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u2.inv
+  title: Copy two marked words
+  minutes: 18
+  brief: "Copy the shapes of two words that carry a sukun, with a helper beside you."
+  steps:
+    - id: look
+      title: Look closely
+      minutes: 6
+      blocks:
+        - type: verse
+          ref: "q:105:1"
+          marks:
+            - { words: [1], label: "Copy this word first." }
+          teach: "Its last letter has a small circle. Ask a helper to say the word."
+        - type: verse
+          ref: "q:105:4"
+          marks:
+            - { words: [1], label: "Copy this word second." }
+          teach: "Find its small circle. Ask a helper to say the word."
+    - id: copy
+      title: Copy with care
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Copy a shape in three small moves."
+          moves:
+            - { label: Look, text: "Find where the word starts on the right." }
+            - { label: Copy, text: "Draw the letter shapes, right to left." }
+            - { label: Add, text: "Add the marks, then check the circle." }
+        - type: selfcheck
+          id: mine
+          prompt: "Check your two copied words with your helper."
+          criteria:
+            - "I copied from right to left."
+            - "I drew the small circle above the right letter."
+            - "My helper said the two words for me."
+  product: "Two copied words with their sukun circled."
+  self_check:
+    - "I found the sukun in each word."
+    - "I copied with care and kept my paper neat."
+    - "I asked a helper about the sound."
+  paper: "Copy on plain paper. Keep it somewhere clean and respectful."
+checks:
+  a:
+    id: qr-g04.u2.ca
+    title: Check A
+    items:
+      - id: qr-g04.u2.ca.1
+        goal: qr-g04.u2.o1
+        kind: recall
+        rationale: "Recall of the sign from lesson 5."
+        type: choice
+        prompt: "What does a sukun look like?"
+        options:
+          - { id: circle, text: "A small circle above a letter.", correct: true, feedback: "Yes. That is the sukun." }
+          - { id: stroke, text: "A small stroke below a letter.", feedback: "That is a short vowel mark." }
+          - { id: square, text: "A large square round a verse.", feedback: "No sign like that is the sukun." }
+        unsure: "Think of the shape you drew above the box."
+        hint: "Its shape is round."
+      - id: qr-g04.u2.ca.2
+        goal: qr-g04.u2.o3
+        kind: meaning
+        rationale: "Meaning of sukun against a vowel, lesson 7."
+        type: choice
+        prompt: "What does a sukun tell the reader?"
+        options:
+          - { id: none, text: "No short vowel follows that letter.", correct: true, feedback: "Yes. That is its job." }
+          - { id: add, text: "Add a short vowel after that letter.", feedback: "It is the other way round." }
+          - { id: stop, text: "Stop reading for the day.", feedback: "A sign on a letter does not end the lesson." }
+        unsure: "Does the circle add a sound or not?"
+        hint: "Think about what comes after the letter."
+      - id: qr-g04.u2.ca.3
+        goal: qr-g04.u2.o2
+        kind: source
+        show: "q:105:3"
+        rationale: "Reading the shown verse for the sign, lesson 6."
+        type: choice
+        prompt: "Look at the first word of this verse, on the right. What can you find above one letter?"
+        options:
+          - { id: circle, text: "A small circle, the sukun.", correct: true, feedback: "Yes. The first word has one." }
+          - { id: none, text: "No circle at all.", feedback: "Look again at the middle of the first word." }
+          - { id: num, text: "A verse number.", feedback: "The number sits beside the verse, not on a letter." }
+        unsure: "Look for a round mark on the first word."
+        hint: "Read from the right, and look above the letters."
+      - id: qr-g04.u2.ca.4
+        goal: qr-g04.u2.o4
+        kind: apply
+        rationale: "Planning a clear question, lesson 8."
+        type: choice
+        prompt: "Which question helps a reciter help you?"
+        options:
+          - { id: word, text: "Please say word 2 of verse 105:2 slowly.", correct: true, feedback: "Yes. It names the verse and word." }
+          - { id: any, text: "Say anything you like.", feedback: "The reciter cannot tell what you need." }
+          - { id: me, text: "Tell me I already know it.", feedback: "That does not help you hear the sound." }
+        unsure: "Which one points to a place?"
+        hint: "Look for a verse and a word."
+      - id: qr-g04.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Likely error: a sukun is a vowel."
+        type: choice
+        prompt: "A pupil writes: a sukun is a round vowel. What is the fix?"
+        options:
+          - { id: fix, text: "A sukun shows that no short vowel follows.", correct: true, feedback: "Yes. It is not a vowel." }
+          - { id: ok, text: "No fix is needed.", feedback: "The sukun is not a vowel, so the card needs fixing." }
+          - { id: dot, text: "A sukun is one of the letter's dots.", feedback: "Dots belong to the letter shape. The sukun is a sign." }
+        unsure: "What did the diagram say under the box?"
+        hint: "Does the circle add a sound?"
+  b:
+    id: qr-g04.u2.cb
+    title: Check B
+    items:
+      - id: qr-g04.u2.cb.1
+        goal: qr-g04.u2.o3
+        kind: recall
+        rationale: "Recall of short vowel marks, lesson 7."
+        type: choice
+        prompt: "Which of these is a short vowel mark?"
+        options:
+          - { id: stroke, text: "A small stroke above a letter.", correct: true, feedback: "Yes. It adds a short sound." }
+          - { id: circle, text: "A small circle above a letter.", feedback: "That is the sukun, not a vowel." }
+          - { id: number, text: "A verse label such as 105:2.", feedback: "That names the verse." }
+        unsure: "Which one is a mark that adds a sound?"
+        hint: "The circle is not it."
+      - id: qr-g04.u2.cb.2
+        goal: qr-g04.u2.o1
+        kind: meaning
+        rationale: "Meaning of the sign, lesson 5."
+        type: choice
+        prompt: "A letter has a sukun. What is missing after it?"
+        options:
+          - { id: vowel, text: "A short vowel.", correct: true, feedback: "Yes. No short vowel follows." }
+          - { id: word, text: "The next word.", feedback: "Words still follow. The sign is about one letter." }
+          - { id: verse, text: "The verse number.", feedback: "The number labels the verse, not the letter." }
+        unsure: "Say what the circle shows."
+        hint: "Think about the sound that does not come."
+      - id: qr-g04.u2.cb.3
+        goal: qr-g04.u2.o2
+        kind: source
+        show: "q:105:4"
+        rationale: "Finding the sign in a shown verse, lesson 6."
+        type: choice
+        prompt: "Look at this verse. Which word, counting from the right, has a small circle?"
+        options:
+          - { id: w1, text: "The first word.", correct: true, feedback: "Yes. It has a sukun." }
+          - { id: w2, text: "The second word.", feedback: "Look again. It has no small circle." }
+          - { id: w4, text: "The last word.", feedback: "Its marks are different. Look for a round circle." }
+        unsure: "Check each word in turn for a circle."
+        hint: "Start on the right side."
+      - id: qr-g04.u2.cb.4
+        goal: qr-g04.u2.o4
+        kind: apply
+        rationale: "Order of looking, asking and listening, lesson 8."
+        type: order
+        prompt: "Put the steps in order for learning a sound."
+        items:
+          - { id: find, text: "Find the word with the circle." }
+          - { id: ask, text: "Ask a helper to say it." }
+          - { id: try, text: "Listen, then try it." }
+        orders:
+          - [find, ask, try]
+        why: "Find the word, ask about it, then listen and try."
+        hint: "Which step needs a word to be chosen first?"
+      - id: qr-g04.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Likely error carried to a new setting."
+        type: choice
+        prompt: "A new mark is a small circle above a letter. A friend says it adds a short sound. What do you say?"
+        options:
+          - { id: "no", text: "No. It shows no short vowel follows.", correct: true, feedback: "Yes. It is the sukun." }
+          - { id: "yes", text: "Yes, it adds a short sound.", feedback: "The circle does not add a short vowel." }
+          - { id: loud, text: "It means read louder.", feedback: "The circle says nothing about loudness." }
+        unsure: "Which job did the sukun have?"
+        hint: "Remember the difference between a stroke and a circle."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

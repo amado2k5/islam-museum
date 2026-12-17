@@ -1,0 +1,185 @@
+id: qr-g04.u7.l27
+unit: qr-g04.u7
+number: 27
+slug: two-surahs-side-by-side
+title: Two neighbours
+question: How are al-Fil and Quraysh placed?
+outcome:
+  id: qr-g04.u7.o3
+  can: say that Quraysh follows al-Fil, and tell them apart
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: surah
+  term: surah
+  plain: a named chapter of the Qur'an
+- id: follows
+  term: follows
+  plain: comes right after
+sources:
+- q:105:1-5
+- q:106:1-4
+steps:
+- id: open
+  title: Two short surahs
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Layla knows that al-Fil is surah 105. A card shows that Quraysh is surah 106.
+
+
+      She wonders where Quraysh sits.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where do you think surah 106 is placed?
+    options:
+    - id: a
+      text: Right after surah 105.
+      correct: true
+      feedback: Yes. 106 is the next number after 105.
+    - id: b
+      text: Right before surah 105.
+      feedback: The number before 105 is 104.
+    - id: c
+      text: Very far from surah 105.
+      feedback: These two numbers are next to each other.
+    unsure: Count one step up from 105.
+    hint: Say the number that comes after 105.
+- id: read
+  title: Read both
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:105:1-5
+    teach_heading: What this means
+    teach: Al-Fil asks how your Lord dealt with the owners of the Elephant. He brought their plan to nothing
+      and sent flying creatures against them.
+    applies: Al-Fil is surah 105. It has five verses.
+  - type: source
+    ref: q:106:1-4
+    teach_heading: What this means
+    teach: Quraysh speaks of journeys in winter and summer. It says to worship the Lord of this House.
+      He fed them and made them safe.
+    applies: Quraysh is surah 106. It has four verses.
+  - type: gloss
+    term: surah
+  - type: gloss
+    term: follows
+  - type: figure
+    asset: qr-g04-u7-two-surahs
+    caption: Surah 106 follows surah 105.
+  - type: text
+    text: 'Quraysh *follows* al-Fil. When al-Fil ends, the next *surah* is Quraysh. They stay two surahs,
+      each with its own name and verses.
+
+
+      Each one starts with the opening line. The verse numbers start again at 1 in Quraysh. So the fifth
+      verse of al-Fil is its last one.'
+- id: try
+  title: Sort the clues
+  minutes: 2
+  blocks:
+  - type: example
+    title: Telling them apart
+    setup: A card says winter and summer.
+    moves:
+    - label: Clue
+      text: Winter and summer are journey words.
+    - label: Match
+      text: These words are in Quraysh.
+    - label: Number
+      text: So the card goes with 106.
+  - type: sort
+    id: which
+    evidence: guided
+    prompt: Which surah does each clue belong to?
+    categories:
+    - id: fil
+      label: Al-Fil, 105
+    - id: qur
+      label: Quraysh, 106
+    items:
+    - id: i1
+      text: Flying creatures are sent.
+      category: fil
+      feedback: This is in al-Fil.
+    - id: i2
+      text: Journeys in winter and summer.
+      category: qur
+      feedback: This is in Quraysh.
+    - id: i3
+      text: Food against hunger.
+      category: qur
+      feedback: This is in the last verse of Quraysh.
+    - id: i4
+      text: A plan is brought to nothing.
+      category: fil
+      feedback: This is in verse 2 of al-Fil.
+    hint: Read the two passages once more.
+  - type: text
+    text: Put a finger on one clue. Ask which passage holds it. Then choose its surah.
+- id: new
+  title: A new card
+  minutes: 3
+  blocks:
+  - type: text
+    text: Adam has a card that says, five verses, number 105. He wants to find the surah that comes next.
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Which surah comes next after Adam's card?
+    options:
+    - id: a
+      text: Quraysh, number 106.
+      correct: true
+      feedback: Yes. It follows al-Fil.
+    - id: b
+      text: Al-Fil, number 105.
+      feedback: That is the surah on his card, not the next one.
+    - id: c
+      text: Surah number 104.
+      feedback: That number comes before 105.
+    unsure: Add one to the number on the card.
+    hint: Think about what the next number is.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: 106 is the number right after 105.
+        correct: true
+        feedback: Yes. So Quraysh follows al-Fil.
+      - id: b
+        text: Both surahs have the same number of verses.
+        feedback: Al-Fil has five verses and Quraysh has four.
+      - id: c
+        text: Both surahs have the same name.
+        feedback: Each surah has its own name.
+    retry:
+      prompt: Mina is at surah 106, Quraysh. Which surah did she pass just before it?
+      options:
+      - id: a
+        text: Al-Fil, number 105.
+        correct: true
+        feedback: Yes. Al-Fil comes right before Quraysh.
+      - id: b
+        text: Surah number 107.
+        feedback: That number comes after 106.
+      - id: c
+        text: Quraysh again.
+        feedback: A surah does not come before itself.
+recall:
+- id: qr-g04.u7.l27.r1
+  q: Which surah follows al-Fil?
+  a: Quraysh, surah 106.
+- id: qr-g04.u7.l27.r2
+  q: How many verses do al-Fil and Quraysh have?
+  a: Al-Fil has five and Quraysh has four.
+paper:
+  title: Two neighbour houses
+  text: Draw two boxes side by side. Write 105 Al-Fil in one and 106 Quraysh in the other. Draw an arrow
+    from 105 to 106.

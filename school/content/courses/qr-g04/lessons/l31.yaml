@@ -1,0 +1,180 @@
+id: qr-g04.u8.l31
+unit: qr-g04.u8
+number: 31
+slug: quraysh-in-two-sentences
+title: Quraysh in two lines
+question: Can I summarise Quraysh?
+outcome:
+  id: qr-g04.u8.o3
+  can: say the message of Quraysh in two sentences
+minutes: 10
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: caravan
+  term: caravan
+  plain: a group travelling together with goods
+- id: worship
+  term: worship
+  plain: to honour and obey Allah
+sources:
+- q:106:1-4
+steps:
+- id: open
+  title: Another short telling
+  minutes: 2
+  blocks:
+  - type: story
+    text: 'Idris has read Quraysh. A card asks him to write two sentences.
+
+
+      He writes a long list about the weather.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Idris keep in his two sentences?
+    options:
+    - id: a
+      text: The main message of the surah.
+      correct: true
+      feedback: Yes. A summary keeps what matters most.
+    - id: b
+      text: Every weather word he knows.
+      feedback: The surah is not a weather report.
+    - id: c
+      text: Only the names of the seasons.
+      feedback: Seasons alone do not give the message.
+    unsure: What does a summary keep?
+    hint: Think about the main message.
+- id: read
+  title: Read Quraysh
+  minutes: 3
+  blocks:
+  - type: source
+    ref: q:106:1-4
+    teach_heading: What this means
+    teach: The surah speaks of Quraysh and their journeys in winter and summer. It says to worship the
+      Lord of this House. He fed them and made them safe from fear.
+    applies: The journeys set the scene. Worship and thanks are the message.
+  - type: gloss
+    term: caravan
+  - type: gloss
+    term: worship
+  - type: figure
+    asset: qr-g04-u8-quraysh-three
+    caption: Journeys, worship and two gifts.
+  - type: text
+    text: Winter and summer mark journeys made by a *caravan*. The surah says to *worship* the Lord of
+      this House. The two gifts are food and safety.
+  - type: example
+    title: Building the two sentences
+    setup: Idris starts again.
+    moves:
+    - label: One
+      text: Quraysh made journeys in winter and summer.
+    - label: Two
+      text: They should worship the Lord who fed them and kept them safe.
+    - label: Check
+      text: Both points are in the surah.
+- id: try
+  title: Find the message
+  minutes: 2
+  blocks:
+  - type: text
+    text: Verse 1 and verse 2 speak of Quraysh and their journeys. Verse 3 tells what they should do.
+      Verse 4 names what the Lord gave them.
+  - type: choice
+    id: main
+    evidence: guided
+    prompt: Which part is the main thing the surah asks?
+    options:
+    - id: a
+      text: To worship the Lord of this House.
+      correct: true
+      feedback: Yes. Verse 3 asks this.
+    - id: b
+      text: To travel only in summer.
+      feedback: The surah names winter and summer and gives no travel rule.
+    - id: c
+      text: To count the weather each day.
+      feedback: The surah does not ask this.
+    unsure: Look for the verse that starts with So.
+    hint: Which verse tells what they should do?
+- id: new
+  title: Pick the best
+  minutes: 3
+  blocks:
+  - type: text
+    text: Choose the pair that keeps to the surah.
+  - type: text
+    text: 'Check each sentence against the four verses. Remember the two journeys, the worship and the
+      two gifts. Leave out anything the surah does not say.
+
+
+      Two short sentences are enough. Try to say them aloud.'
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: Which summary is best?
+    options:
+    - id: a
+      text: Quraysh travelled in winter and summer. They should worship the Lord who fed and protected
+        them.
+      correct: true
+      feedback: Yes. It keeps the journeys and the message.
+    - id: b
+      text: The winter was cold and the summer was hot. Travel is very tiring.
+      feedback: The surah says nothing about cold or tiredness.
+    - id: c
+      text: Quraysh liked their caravans. They had many camels and tents.
+      feedback: The verses do not tell us this.
+    unsure: Find each point in the verses.
+    hint: Keep to what you read.
+    reason:
+      prompt: Which reason fits best?
+      options:
+      - id: a
+        text: It gives the journeys, worship and the gifts.
+        correct: true
+        feedback: Yes. Those are the main points.
+      - id: b
+        text: It names two seasons, so it is complete.
+        feedback: The message is more than the seasons.
+      - id: c
+        text: It uses long words.
+        feedback: Long words do not make it better.
+    retry:
+      prompt: Which two gifts should a summary of Quraysh name?
+      options:
+      - id: a
+        text: Food and safety.
+        correct: true
+        feedback: Yes. The last verse names them.
+      - id: b
+        text: Gold and silver.
+        feedback: The surah does not name these.
+      - id: c
+        text: Sun and rain.
+        feedback: The surah names seasons for journeys, not gifts.
+  - type: teachback
+    id: own
+    prompt: Now say or write your own two sentences about Quraysh.
+    model: Quraysh travelled in winter and summer. They should worship the Lord who fed them and made
+      them safe.
+    criteria:
+    - I used two sentences.
+    - I named the worship and the gifts.
+    - I added nothing the surah does not say.
+recall:
+- id: qr-g04.u8.l31.r1
+  q: Which journeys does Quraysh name?
+  a: Journeys in winter and summer.
+- id: qr-g04.u8.l31.r2
+  q: Which two gifts are named?
+  a: Food against hunger and safety from fear.
+paper:
+  title: A thank-you picture
+  text: Draw a winter sky and a summer field side by side. Under them, write food and safety.

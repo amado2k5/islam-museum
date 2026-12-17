@@ -1,0 +1,93 @@
+id: qr-g04.exhibition
+title: My sign and meaning card
+minutes: 30
+intro: This is the last piece of the course. You make one card about a sign and one surah. Nobody collects your work.
+steps:
+- title: Choose a surah
+  text: Choose al-Fil or Quraysh. About 5 minutes.
+- title: Find a sign
+  text: Find one sukun or shaddah with your finger. About 10 minutes.
+- title: Write the meaning
+  text: Write two plain sentences about what the surah says. About 10 minutes.
+- title: Check and ask
+  text: Compare with a model. Ask a helper to say the word. About 5 minutes.
+cards:
+  sources:
+  - id: src-fil
+    label: The plan
+    ref: q:105:1-5
+    prompt: What did Allah send, according to these verses?
+  - id: src-quraysh
+    label: Two journeys
+    ref: q:106:1-4
+    prompt: Which two seasons are named?
+  - id: src-listen
+    label: Listen
+    ref: q:7:204
+    prompt: What should you do when the Qur'an is recited?
+  - id: src-measure
+    label: In measure
+    ref: q:73:4
+    prompt: How should the Qur'an be read?
+  places:
+  - id: pl-corner
+    label: A quiet corner
+    prompt: A quiet corner to sit.
+    caution: The corner helps you listen. It is not part of the verse.
+  - id: pl-stand
+    label: A book stand
+    prompt: A closed book on a stand.
+    caution: The book is treated with care.
+  - id: pl-helper
+    label: A chair for a helper
+    prompt: A chair beside yours.
+    caution: The helper gives the sound, not the page.
+  cases:
+  - id: case-rush
+    label: In a hurry
+    prompt: A child wants to rush through a surah.
+  - id: case-sound
+    label: An unsure sound
+    prompt: A child sees a sign and does not know the sound.
+  - id: case-noise
+    label: A noisy room
+    prompt: A radio is on during a recitation.
+  - id: case-share
+    label: Telling a friend
+    prompt: A child wants to tell what al-Fil says.
+example:
+  theme: Care with a surah
+  source: Qur'an 73:4 says to chant the Qur'an in measure.
+  place: A quiet corner.
+  case: A child slows down and asks a helper.
+  link: How can I take care with a surah?
+models:
+- level: clear
+  label: I found a sukun in al-Fil, verse 1. The surah asks about people who had a plan, and Allah stopped it. I will ask my helper to say the word.
+  comment: Clear. A sign, a meaning and a next step.
+- level: strong
+  label: In al-Fil, verse 2, there is a sukun. The surah says Allah made their plan go wrong. I kept to the verses and added no scene. I will ask my aunt to recite it slowly.
+  comment: Strong. It keeps to the surah and plans to ask.
+rubric:
+- criterion: The sign
+  look: I cannot find a sign.
+  clear: I find a sukun or a shaddah.
+  strong: I say where it is.
+- criterion: The meaning
+  look: I added a story.
+  clear: I say what the verses say.
+  strong: I keep to the verses.
+- criterion: The helper
+  look: I think I know the sound.
+  clear: I will ask a helper.
+  strong: I say what I will ask.
+- criterion: Care
+  look: I rushed.
+  clear: I read slowly.
+  strong: I can tell why.
+paper: Fold a sheet in two. Draw your sign on one side. Write your meaning on the other.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

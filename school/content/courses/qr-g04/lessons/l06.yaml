@@ -1,0 +1,121 @@
+id: qr-g04.u2.l6
+unit: qr-g04.u2
+number: 6
+slug: sukun-in-al-fil
+title: Sukun hunt
+question: Where is a sukun in al-Fil?
+outcome:
+  id: qr-g04.u2.o2
+  can: point to words in Al-Fil that carry a sukun
+minutes: 10
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sukun, term: sukun, plain: "a small circle above a letter, showing no short vowel follows" }
+sources: ["q:105:3", "q:105:4", "q:105:5"]
+steps:
+  - id: open
+    title: A sign hunt
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sara is on a sign hunt. She is looking for tiny circles in the surah Al-Fil.
+
+          Some words have one. Some words have none.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Could one verse have more than one word with a sukun?
+        options:
+          - { id: "yes", text: "Yes. Several words can each have one.", correct: true, feedback: "Yes. You will find several in one verse." }
+          - { id: "no", text: "No. Only one word in a verse may have it.", feedback: "No rule like that. Look and count." }
+          - { id: end, text: "Only the last word of a verse.", feedback: "The sign can sit on many words." }
+        unsure: "Look at the verses below and see for yourself."
+        hint: "Think of the sign as a mark on a letter. Many letters can have one."
+  - id: read
+    title: Look at the verses
+    minutes: 3
+    blocks:
+      - type: text
+        text: "Take the words slowly, one at a time. Start at the right side of each line. Ask of every word: is there a small circle here? Then move on."
+      - type: text
+        text: |
+          A *sukun* is a small circle above a letter. No short vowel follows that letter.
+      - type: gloss
+        term: sukun
+      - type: verse
+        ref: "q:105:3"
+        marks:
+          - { words: [1, 2, 3], label: "Each of these words has a sukun." }
+        teach: "This verse says He sent flocks of flying creatures against them."
+      - type: verse
+        ref: "q:105:4"
+        numbered: true
+        teach: "This verse speaks of stones of baked clay."
+      - type: figure
+        asset: qr-g04-u2-count-chart
+        caption: "Words with a sukun in verses 105:1 to 105:4."
+      - type: example
+        title: A worked example
+        setup: "Count the words with a sukun in verse 105:3."
+        moves:
+          - { label: Start, text: "Go from the right, one word at a time." }
+          - { label: Mark, text: "Count a word once if it has any circle." }
+          - { label: Total, text: "Three words have a sukun." }
+      - type: text
+        text: |
+          Your eyes can find the sign. Then ask a helper to say the words so you can hear them.
+      - type: text
+        text: "Some words have two circles. Count that word only once. A verse can have several marked words, or just one. The other marks on the words are not sukun. Look for the round shape."
+  - id: try
+    title: Try with a guide
+    minutes: 2
+    blocks:
+      - type: choice
+        id: find
+        evidence: guided
+        prompt: In verse 105:3, which word has no sukun?
+        options:
+          - { id: w4, text: "Word 4", correct: true, feedback: "Yes. Words 1, 2 and 3 are the marked ones." }
+          - { id: w1, text: "Word 1", feedback: "Word 1 is one of the marked words." }
+          - { id: w3, text: "Word 3", feedback: "Word 3 is one of the marked words." }
+        unsure: "Look at the underlined words. Which one is left?"
+        hint: "The marked words are underlined and lettered."
+  - id: new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:105:5"
+        numbered: true
+        teach: "This verse says He made them like eaten-up crops."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: In verse 105:5, how many words have a sukun?
+        options:
+          - { id: three, text: "Three", correct: true, feedback: "Yes. Words 1, 2 and 3 each have one." }
+          - { id: one, text: "One", feedback: "Look at each word again, from the right." }
+          - { id: two, text: "Two", feedback: "You missed one. Check all three words." }
+        reason:
+          prompt: How did you know which words to count?
+          options:
+            - { id: circle, text: "Each counted word has a small circle above a letter.", correct: true, feedback: "Right. The circle is the clue." }
+            - { id: length, text: "The counted words are the longest.", feedback: "Length does not show a sukun." }
+            - { id: place, text: "The counted words come first.", feedback: "Order does not show a sukun." }
+        unsure: "Look at each word for a tiny circle."
+        hint: "Check every numbered word, one by one."
+        retry:
+          prompt: "In verse 105:4, which word has a sukun?"
+          options:
+            - { id: w1, text: "Word 1", correct: true, feedback: "Yes. It has a small circle." }
+            - { id: w2, text: "Word 2", feedback: "Word 2 has no small circle." }
+            - { id: w3, text: "Word 3", feedback: "Word 3 has another sign, not a circle." }
+recall:
+  - { id: qr-g04.u2.l6.r1, q: "What clue shows a sukun?", a: "A small circle above a letter." }
+  - { id: qr-g04.u2.l6.r2, q: "How do you count words with a sukun?", a: "Look at each word in turn. Count it once if it has a circle." }
+paper:
+  title: Sign count
+  text: |
+    Draw four rows and label them 105:1 to 105:4. In each row, draw one small circle for each word with a sukun. Use the chart to check.

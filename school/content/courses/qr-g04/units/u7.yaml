@@ -1,0 +1,311 @@
+id: qr-g04.u7
+number: 7
+slug: unit-7
+title: Reading words joined
+question: What happens when words are read together?
+intro: Words and verses come one after another. In this unit you follow verse numbers, find word edges
+  and see two surahs side by side. You choose a calm pace.
+lessons:
+- qr-g04.u7.l25
+- qr-g04.u7.l26
+- qr-g04.u7.l27
+- qr-g04.u7.l28
+likely_error: Thinking that faster is better.
+repair: The verse asks for measured reading. Go calmly, and let a helper listen.
+summary_points:
+- Verse numbers show which part comes first and which comes next.
+- A space marks the edge between two words.
+- Quraysh, surah 106, follows al-Fil, surah 105.
+- 'Read in measure: calmly and without rushing.'
+key_visual: qr-g04-u7-word-boxes
+handout:
+  title: My reading order
+  task: Draw five boxes in a row and number them from 1 to 5. In each box, draw a tiny mark for that verse
+    of al-Fil. Then draw an arrow to a sixth box marked 106.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g04.u7.inv
+  title: My number strip
+  minutes: 14
+  brief: Make a paper strip that numbers the words of one verse of al-Fil.
+  steps:
+  - id: look
+    title: Look at the verse
+    minutes: 4
+    blocks:
+    - type: verse
+      ref: q:105:1
+      numbered: true
+      teach: Count the words from the right. Each space is a word edge.
+    - type: choice
+      id: many
+      evidence: guided
+      prompt: How many boxes will your strip need?
+      options:
+      - id: a
+        text: Seven.
+        correct: true
+        feedback: Yes. One box for each numbered word.
+      - id: b
+        text: Five.
+        feedback: Five is the number of verses in al-Fil.
+      - id: c
+        text: Eleven.
+        feedback: This counts the opening line too.
+      unsure: Find the last number under the verse.
+      hint: Count only the verse words.
+  - id: make
+    title: Make the strip
+    minutes: 7
+    blocks:
+    - type: example
+      title: A worked example
+      setup: Sami makes a strip for a verse with two words.
+      moves:
+      - label: Boxes
+        text: He draws two boxes with a gap.
+      - label: Numbers
+        text: He writes 1 in the right box and 2 beside it.
+      - label: Check
+        text: He counts the words in the verse again.
+    - type: teachback
+      id: tell
+      prompt: Draw your strip. Then tell how you knew where each word ended.
+      model: I drew seven boxes. I numbered them from the right. A space showed me where each word ended.
+      criteria:
+      - The strip has seven boxes.
+      - The numbers start at the right.
+      - I say that a space marks each word edge.
+  - id: check
+    title: Check with care
+    minutes: 3
+    blocks:
+    - type: choice
+      id: help
+      evidence: independent
+      prompt: You are not sure where a word ends. What can you do?
+      options:
+      - id: a
+        text: Ask a teacher or reciter to show you.
+        correct: true
+        feedback: Yes. A helper can point it out.
+      - id: b
+        text: Guess and do not ask.
+        feedback: A helper can check your guess.
+      - id: c
+        text: Count the signs instead of the spaces.
+        feedback: Signs sit on letters. Spaces show word edges.
+      unsure: Who can show you?
+      hint: Think about who reads with you.
+  product: A strip of seven numbered boxes for verse 1 of al-Fil.
+  self_check:
+  - My strip has seven boxes.
+  - Box 1 is on the right.
+  - I can say what marks a word edge.
+  paper: Draw seven boxes in one row with small gaps. Number them from right to left.
+checks:
+  a:
+    id: qr-g04.u7.ca
+    title: Check A
+    items:
+    - id: qr-g04.u7.ca.1
+      goal: qr-g04.u7.o2
+      kind: recall
+      rationale: Recall of word edges from lesson 26.
+      type: choice
+      prompt: What shows the edge between two words?
+      options:
+      - id: a
+        text: A wider space.
+        correct: true
+        feedback: Yes. It keeps two words apart.
+      - id: b
+        text: A small circle.
+        feedback: A small circle sits on a letter.
+      - id: c
+        text: A verse number.
+        feedback: A verse number counts verses, not words.
+      unsure: Picture two words side by side.
+      hint: Ask what sits between words.
+    - id: qr-g04.u7.ca.2
+      goal: qr-g04.u7.o4
+      kind: meaning
+      rationale: Meaning of reading in measure, from lesson 28.
+      type: choice
+      prompt: What does it mean to read in measure?
+      options:
+      - id: a
+        text: Steadily, without rushing.
+        correct: true
+        feedback: Yes. Each part gets its time.
+      - id: b
+        text: Very loudly.
+        feedback: Loud and measured are not the same.
+      - id: c
+        text: As quickly as you can.
+        feedback: That is rushing.
+      unsure: Think about pace.
+      hint: Is this about speed or sound?
+    - id: qr-g04.u7.ca.3
+      goal: qr-g04.u7.o1
+      kind: source
+      rationale: Using the numbers of the shown passage.
+      show: q:105:1-5
+      type: choice
+      prompt: In this passage, which idea comes right after the question about the plan?
+      options:
+      - id: a
+        text: Flying creatures are sent against them.
+        correct: true
+        feedback: Yes. Verse 3 comes after verse 2.
+      - id: b
+        text: The owners of the Elephant are first named.
+        feedback: That is verse 1, before the plan.
+      - id: c
+        text: They are made like eaten crops.
+        feedback: That is verse 5, at the end.
+      unsure: Find the verse about the plan, then move down one.
+      hint: Look at the verse numbers.
+    - id: qr-g04.u7.ca.4
+      goal: qr-g04.u7.o3
+      kind: apply
+      rationale: Saying which surah follows.
+      type: choice
+      prompt: Ali finishes al-Fil and reads on. Which surah is next?
+      options:
+      - id: a
+        text: Quraysh.
+        correct: true
+        feedback: Yes. 106 follows 105.
+      - id: b
+        text: Al-Fil again, always.
+        feedback: The next surah is a different one.
+      - id: c
+        text: Surah 104.
+        feedback: That comes before al-Fil.
+      unsure: Which number comes after 105?
+      hint: Count one up.
+    - id: qr-g04.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the error that faster is better.
+      type: choice
+      prompt: Dina says the fastest reader is the best reader. What is a good answer?
+      options:
+      - id: a
+        text: Calm, clear reading matters, not winning a race.
+        correct: true
+        feedback: Yes. The verse asks for measured reading.
+      - id: b
+        text: She is right, so always hurry.
+        feedback: Speed can squash words.
+      - id: c
+        text: Reading should never be heard by others.
+        feedback: A helper can listen to you.
+      unsure: What did the verse ask for?
+      hint: Think of the pace in the verse.
+  b:
+    id: qr-g04.u7.cb
+    title: Check B
+    items:
+    - id: qr-g04.u7.cb.1
+      goal: qr-g04.u7.o1
+      kind: recall
+      rationale: Recall of verse order.
+      type: choice
+      prompt: What shows which verse comes first?
+      options:
+      - id: a
+        text: Its number.
+        correct: true
+        feedback: Yes. Numbers go up one by one.
+      - id: b
+        text: Its length.
+        feedback: A short verse may come anywhere.
+      - id: c
+        text: Its colour on the page.
+        feedback: Colour does not set the place.
+      unsure: What counts up?
+      hint: Think of the cards in the first lesson.
+    - id: qr-g04.u7.cb.2
+      goal: qr-g04.u7.o3
+      kind: meaning
+      rationale: Meaning of one surah following another.
+      type: choice
+      prompt: What does it mean to say Quraysh follows al-Fil?
+      options:
+      - id: a
+        text: Quraysh comes right after al-Fil.
+        correct: true
+        feedback: Yes. 106 comes after 105.
+      - id: b
+        text: They are one surah with one name.
+        feedback: They are two surahs with two names.
+      - id: c
+        text: Quraysh is read before al-Fil.
+        feedback: That would be the other way round.
+      unsure: Think of two neighbour numbers.
+      hint: Which number is higher?
+    - id: qr-g04.u7.cb.3
+      goal: qr-g04.u7.o2
+      kind: source
+      rationale: Counting words in a shown verse.
+      show: q:106:1
+      type: choice
+      prompt: How many words does this verse of Quraysh show under numbers?
+      options:
+      - id: a
+        text: Two.
+        correct: true
+        feedback: Yes. There are two words after the opening line.
+      - id: b
+        text: Four.
+        feedback: Four is the number of verses in Quraysh.
+      - id: c
+        text: Six.
+        feedback: This includes the opening line, which we do not number.
+      unsure: Find the words after the opening line.
+      hint: Count only the verse.
+    - id: qr-g04.u7.cb.4
+      goal: qr-g04.u7.o4
+      kind: apply
+      rationale: Choosing calm reading.
+      type: choice
+      prompt: Hamza reads to his aunt and starts to rush. What can he do?
+      options:
+      - id: a
+        text: Pause, breathe and go on calmly.
+        correct: true
+        feedback: Yes. That keeps the words clear.
+      - id: b
+        text: Rush more so it ends soon.
+        feedback: Words may run together.
+      - id: c
+        text: Cover the words and guess.
+        feedback: Guessing changes what is read.
+      unsure: What helps the words stay clear?
+      hint: Think about reading in measure.
+    - id: qr-g04.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the error that faster is better.
+      type: choice
+      prompt: Two pupils read the same surah. One rushes. One goes calmly. Whose way fits the verse?
+      options:
+      - id: a
+        text: The one who goes calmly.
+        correct: true
+        feedback: Yes. That fits reading in measure.
+      - id: b
+        text: The one who rushes.
+        feedback: The verse asks for measured reading.
+      - id: c
+        text: Whoever finishes first.
+        feedback: Finishing first is not the aim.
+      unsure: Which way gives each word time?
+      hint: Think of pace.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
