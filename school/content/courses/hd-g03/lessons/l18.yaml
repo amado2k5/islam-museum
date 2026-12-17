@@ -1,0 +1,162 @@
+id: hd-g03.u5.l18
+unit: hd-g03.u5
+number: 18
+slug: who-told-about-helping
+title: The folded letter
+question: Who told the report about helping?
+outcome:
+  id: hd-g03.u5.o2
+  can: name Abdullah ibn Umar as the narrator of the report about helping a brother
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-2442-g03
+steps:
+- id: open
+  title: A letter on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Salma finds a folded letter on the table. It is from her aunt. Her mum reads it aloud. It says, "Help your cousin pack her books." Salma asks, "Who says that?" "Your aunt wrote it," says Mum. "She is the one who sends the words."
+  - type: figure
+    asset: hd-g03-letter
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did Salma want to know?
+    options:
+    - id: who
+      text: Who sent the words.
+      correct: true
+      feedback: Yes. She asked who says that.
+    - id: colour
+      text: What colour the table is.
+      feedback: Her question was about the words in the letter.
+    - id: lunch
+      text: What is for lunch.
+      feedback: The story is about a letter and who sent it.
+    unsure: Read Salma's question again.
+    hint: Her question starts with the word who.
+- id: read
+  title: Meet the narrator
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A report also comes with a teller. A *narrator* is the Companion who told it. A Companion met Prophet Muhammad and believed in him. A *report* passes on what was said or done. Today you find one narrator by name.
+
+
+      You can find a narrator by looking for a name. The name tells who passed it on. Then read what he said.'
+  - type: source
+    ref: h:bukhari-2442-g03
+    teach_heading: Who told it
+    teach: The narrator of this report is Abdullah ibn Umar. He told that Prophet Muhammad said a Muslim is a brother. Whoever helps his brother, Allah helps him.
+    applies: So the teller is Abdullah ibn Umar. The teaching is from Prophet Muhammad.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Zaid reads a card about the report.
+    moves:
+    - label: Find the teller
+      text: 'He looks for the narrator: Abdullah ibn Umar.'
+    - label: Find the teaching
+      text: Help your brother, and do not wrong him.
+- id: picture
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the two cards. One card names the person who told it. The other card holds the teaching.
+  - type: figure
+    asset: hd-g03-u5-teller-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each card. Is it about the teller or the teaching?
+    categories:
+    - id: teller
+      label: The teller
+    - id: teach
+      label: The teaching
+    items:
+    - id: umar
+      text: Abdullah ibn Umar
+      category: teller
+      feedback: This is the name of the narrator.
+    - id: help
+      text: Help your brother
+      category: teach
+      feedback: This is what the report teaches.
+    - id: wrong
+      text: Do not wrong him
+      category: teach
+      feedback: This is part of the teaching.
+    - id: told
+      text: The Companion who told it
+      category: teller
+      feedback: This tells you who passed it on.
+    hint: 'Ask: is this a person, or an idea to follow?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who is the narrator of the report about being a brother?
+    options:
+    - id: abd
+      text: Abdullah ibn Umar
+      correct: true
+      feedback: Yes. He is the Companion who told it.
+    - id: abuh
+      text: Abu Hurayrah
+      feedback: Abu Hurayrah told other reports. Look at the teller card again.
+    - id: salma
+      text: Salma's aunt
+      feedback: She wrote the letter in the story. The report has its own teller.
+    reason:
+      prompt: What does a narrator do?
+      options:
+      - id: tell
+        text: Tells what was said or done.
+        correct: true
+        feedback: Yes. The narrator passes it on.
+      - id: make
+        text: Makes up a new teaching.
+        feedback: The narrator did not invent it. He heard it and told it.
+    unsure: Which name was on the teller card?
+    hint: Think of the report about brothers.
+    retry:
+      prompt: 'A card says: Abdullah ibn Umar told it. What is Abdullah ibn Umar?'
+      options:
+      - id: nar
+        text: The narrator
+        correct: true
+        feedback: Yes. He is the one who told it.
+      - id: msg
+        text: The teaching
+        feedback: The teaching is the message. A name shows the teller.
+recall:
+- id: hd-g03.u5.l18.r1
+  q: Who told the report about being a brother?
+  a: Abdullah ibn Umar.
+- id: hd-g03.u5.l18.r2
+  q: What is a narrator?
+  a: The Companion who told a report.
+paper:
+  title: Teller and teaching
+  text: Make two boxes on paper. Write the teller in one. Write the teaching in your own words in the other.

@@ -1,0 +1,288 @@
+id: hd-g03.u8
+number: 8
+slug: unit-8
+title: Mark who reported it
+question: Can you mark who reported a teaching?
+intro: Now you show what you can do. You mark the teller and the teaching. Then you share one teaching with care.
+lessons:
+- hd-g03.u8.l29
+- hd-g03.u8.l30
+- hd-g03.u8.l31
+- hd-g03.u8.l32
+likely_error: Thinking sharing needs exact words.
+repair: Say who told it, then the teaching in your own words.
+summary_points:
+- The narrator is the Companion who told it.
+- The teaching is the message.
+- Your own words can keep the meaning.
+- Say who told it, then what it teaches.
+key_visual: hd-g03-u8-share-two-strip
+handout:
+  title: My report card
+  task: Make a card with two boxes. Write a narrator in one. Write the teaching in your own words in the other.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u8.inv
+  title: A report card
+  minutes: 15
+  brief: Make a card with a teller box and a teaching box. Then share it with care.
+  steps:
+  - id: mark
+    title: Mark the parts
+    minutes: 5
+    blocks:
+    - type: story
+      text: A card says this. Anas ibn Malik told it. Want for your brother what you want for yourself.
+    - type: sort
+      id: parts
+      evidence: guided
+      prompt: Sort the parts of the card.
+      categories:
+      - id: t
+        label: Teller box
+      - id: m
+        label: Teaching box
+      items:
+      - id: a
+        text: Anas ibn Malik
+        category: t
+        feedback: This is who told it.
+      - id: b
+        text: Want good for your brother
+        category: m
+        feedback: This is the message.
+      - id: c
+        text: The Companion who told it
+        category: t
+        feedback: This describes the teller.
+      - id: d
+        text: Wish him what you wish yourself
+        category: m
+        feedback: This says the message again.
+      hint: Names go in the teller box.
+  - id: make
+    title: Make your card
+    minutes: 10
+    blocks:
+    - type: text
+      text: Choose one report you know. Write who told it in the teller box. Write the teaching in your own words.
+    - type: teachback
+      id: tell
+      prompt: Tell or write your two sentences.
+      model: Jabir ibn Abdullah told this report. Every good deed is charity.
+      criteria:
+      - It says who told it.
+      - It says the teaching clearly.
+      - It does not add a new idea.
+  product: A report card with a teller box and a teaching box.
+  self_check:
+  - My card names a narrator.
+  - My card says the teaching in my own words.
+  - I added no idea that the report does not say.
+  paper: Make the two boxes on paper and fill them in.
+checks:
+  a:
+    id: hd-g03.u8.ca
+    title: Check A
+    items:
+    - id: hd-g03.u8.ca.1
+      goal: hd-g03.u8.o1
+      kind: recall
+      rationale: Recall of who a narrator is.
+      type: choice
+      prompt: What is a narrator?
+      options:
+      - id: told
+        text: The Companion who told a report
+        correct: true
+        feedback: Yes. He or she passes it on.
+      - id: book
+        text: The book that holds a report
+        feedback: A book holds reports.
+      - id: msg
+        text: The message of a report
+        feedback: The message is the teaching.
+      unsure: Is it a person?
+      hint: A narrator tells.
+    - id: hd-g03.u8.ca.2
+      goal: hd-g03.u8.o2
+      kind: meaning
+      rationale: Meaning of teaching.
+      type: choice
+      prompt: What is the teaching of a report?
+      options:
+      - id: msg
+        text: Its message
+        correct: true
+        feedback: Yes. It is what we learn.
+      - id: name
+        text: The narrator's name
+        feedback: That is the teller.
+      - id: page
+        text: The page number
+        feedback: A page number is not the message.
+      unsure: What do we learn?
+      hint: It is not a name.
+    - id: hd-g03.u8.ca.3
+      goal: hd-g03.u8.o3
+      kind: source
+      rationale: Naming the narrator for a shown report.
+      show: h:bukhari-1-g03
+      type: choice
+      prompt: Who told this report about intentions?
+      options:
+      - id: um
+        text: Umar ibn al-Khattab
+        correct: true
+        feedback: Yes. He told it.
+      - id: ab
+        text: Abu Hurayrah
+        feedback: He told other reports.
+      - id: an
+        text: Anas ibn Malik
+        feedback: He told about wanting good for others.
+      unsure: Look at the name on the report.
+      hint: Think of the report about reasons inside.
+    - id: hd-g03.u8.ca.4
+      goal: hd-g03.u8.o4
+      kind: apply
+      rationale: Choosing a careful note.
+      type: choice
+      prompt: Which note is careful?
+      options:
+      - id: both
+        text: '"Anas ibn Malik told it. Want good for your brother."'
+        correct: true
+        feedback: Yes. It has both parts.
+      - id: none
+        text: '"A wise person said be nice."'
+        feedback: No narrator is named.
+      - id: wrong
+        text: '"Anas ibn Malik told it. Keep the best for yourself."'
+        feedback: The message was changed.
+      unsure: Are both parts right?
+      hint: Check the teller and the message.
+    - id: hd-g03.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a saying without a source.
+      type: choice
+      prompt: A friend says a nice sentence and calls it a report. No teller is given. What is wise?
+      options:
+      - id: ask
+        text: Ask who told it and where to find it.
+        correct: true
+        feedback: Yes. A report has a teller and a place.
+      - id: share
+        text: Tell it to everyone as a report.
+        feedback: Nice words are not always a report.
+      - id: rude
+        text: Say your friend is silly.
+        feedback: That is unkind. Just ask.
+      unsure: What does a report need?
+      hint: Look for a teller.
+  b:
+    id: hd-g03.u8.cb
+    title: Check B
+    items:
+    - id: hd-g03.u8.cb.1
+      goal: hd-g03.u8.o2
+      kind: recall
+      rationale: Recall of saying the teaching in own words.
+      type: choice
+      prompt: To share a report, must you use exact words?
+      options:
+      - id: 'no'
+        text: No. Keep the message in your own words.
+        correct: true
+        feedback: Yes. The message is what matters.
+      - id: 'yes'
+        text: Yes, or you cannot share it at all.
+        feedback: You can say the message your way.
+      - id: any
+        text: No, and you can change the message.
+        feedback: The message must stay the same.
+      unsure: What must stay the same?
+      hint: The message must not change.
+    - id: hd-g03.u8.cb.2
+      goal: hd-g03.u8.o1
+      kind: meaning
+      rationale: Meaning of mark the teller.
+      type: choice
+      prompt: To mark the teller, what do you point to?
+      options:
+      - id: name
+        text: The narrator's name
+        correct: true
+        feedback: Yes. That shows who told it.
+      - id: end
+        text: The last word on the card
+        feedback: The last word may not be a name.
+      - id: pic
+        text: A picture on the page
+        feedback: A picture is not the teller.
+      unsure: Who told it?
+      hint: Find a person.
+    - id: hd-g03.u8.cb.3
+      goal: hd-g03.u8.o3
+      kind: source
+      rationale: Using a shown report.
+      show: h:bukhari-13-g03
+      type: choice
+      prompt: Which sentence keeps this teaching?
+      options:
+      - id: keep
+        text: Wish for your brother the good you wish yourself.
+        correct: true
+        feedback: Yes. It keeps the message.
+      - id: me
+        text: Get the good things first for yourself.
+        feedback: That changes it.
+      - id: quiet
+        text: Never talk to your brother.
+        feedback: The report says nothing like that.
+      unsure: What should you wish for him?
+      hint: It matches what you want for yourself.
+    - id: hd-g03.u8.cb.4
+      goal: hd-g03.u8.o4
+      kind: apply
+      rationale: Marking the narrator on a new card.
+      type: choice
+      prompt: 'A card says: "Al-Numan ibn Bashir told it. Believers care like one body." Who reported it?'
+      options:
+      - id: nu
+        text: Al-Numan ibn Bashir
+        correct: true
+        feedback: Yes. He told it.
+      - id: bel
+        text: Believers
+        feedback: Believers are in the teaching.
+      - id: body
+        text: One body
+        feedback: That is the teaching.
+      unsure: Look for a name.
+      hint: A name is not the same as a message.
+    - id: hd-g03.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of careful sharing.
+      type: choice
+      prompt: You forget the narrator. What should you do before sharing?
+      options:
+      - id: check
+        text: Check the card or ask a grown-up.
+        correct: true
+        feedback: Yes. Then you share with care.
+      - id: guess
+        text: Pick any name you know.
+        feedback: A guess may give the wrong teller.
+      - id: skip
+        text: Invent a new name.
+        feedback: That would not be true.
+      unsure: How can you find the right name?
+      hint: Look or ask.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

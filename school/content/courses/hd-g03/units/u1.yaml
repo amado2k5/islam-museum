@@ -1,0 +1,295 @@
+id: hd-g03.u1
+number: 1
+slug: unit-1
+title: A report has two parts
+question: What is a report about Prophet Muhammad?
+intro: A report has two parts. There is a teller and a teaching. In this unit you learn to find both.
+lessons:
+- hd-g03.u1.l1
+- hd-g03.u1.l2
+- hd-g03.u1.l3
+- hd-g03.u1.l4
+likely_error: Thinking the narrator made up the teaching.
+repair: The narrator heard it and told others.
+summary_points:
+- A hadith reports what Prophet Muhammad said or did.
+- A narrator is the person who told it.
+- Keep the teller and the teaching apart.
+key_visual: hd-g03-u1-narrator-strip
+handout:
+  title: Two cards
+  task: Make two cards. Write one teller on the first. Write one teaching on the second. Say which card is which.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u1.inv
+  title: Make two report cards
+  minutes: 15
+  brief: Make one card for the teller and one for the teaching.
+  steps:
+  - id: sort
+    title: Sort the lines
+    minutes: 6
+    blocks:
+    - type: text
+      text: A report has a teller and a teaching. Sort these lines first.
+    - type: sort
+      id: lines
+      evidence: guided
+      prompt: Which card does each line go on?
+      categories:
+      - id: t
+        label: Teller card
+      - id: m
+        label: Teaching card
+      items:
+      - id: a
+        text: Anas ibn Malik
+        category: t
+        feedback: Anas is a person who told it.
+      - id: b
+        text: Want good for others
+        category: m
+        feedback: This is an idea to learn.
+      - id: c
+        text: Abu Hurayrah
+        category: t
+        feedback: This is a teller.
+      - id: d
+        text: Say good words
+        category: m
+        feedback: This is an idea to learn.
+      hint: A name goes with the teller.
+  - id: make
+    title: Make your cards
+    minutes: 9
+    blocks:
+    - type: teachback
+      id: tell
+      prompt: Make your two cards. Then say what each one holds.
+      model: One card says Anas ibn Malik. He told it. One card says want good for others too.
+      criteria:
+      - One card names a teller.
+      - One card holds a teaching.
+      - I can say which is which.
+  product: Two cards, one for the teller and one for the teaching.
+  self_check:
+  - My teller card has a name.
+  - My teaching card has an idea.
+  - I did not mix the two cards.
+  paper: Fold a paper in half. Write a teller on one half. Write a teaching on the other.
+checks:
+  a:
+    id: hd-g03.u1.ca
+    title: Check A
+    items:
+    - id: hd-g03.u1.ca.1
+      goal: hd-g03.u1.o3
+      kind: recall
+      rationale: Recall what a narrator is.
+      type: choice
+      prompt: What is a narrator?
+      options:
+      - id: t
+        text: The person who told a report
+        correct: true
+        feedback: Yes. A narrator tells it.
+      - id: b
+        text: A book of reports
+        feedback: A book holds reports. A narrator is a person.
+      - id: i
+        text: The idea to learn
+        feedback: That is the teaching.
+      unsure: Think of Anas ibn Malik.
+      hint: The narrator is a person.
+    - id: hd-g03.u1.ca.2
+      goal: hd-g03.u1.o2
+      kind: meaning
+      rationale: Meaning of hadith.
+      type: choice
+      prompt: What is a hadith?
+      options:
+      - id: h
+        text: A report of what Prophet Muhammad said or did
+        correct: true
+        feedback: Yes. That is a hadith.
+      - id: s
+        text: Any story at bedtime
+        feedback: Stories can be nice. A hadith is about him.
+      - id: n
+        text: A list of names
+        feedback: A list is not a report about him.
+      unsure: Whom is it about?
+      hint: It reports words or actions.
+    - id: hd-g03.u1.ca.3
+      goal: hd-g03.u1.o4
+      kind: source
+      rationale: Using report 13.
+      show: h:bukhari-13-g03
+      type: choice
+      prompt: What is the teaching in this report?
+      options:
+      - id: w
+        text: Want good for others, as for yourself.
+        correct: true
+        feedback: Yes. That is the idea to learn.
+      - id: a
+        text: Anas ibn Malik
+        feedback: Anas told it. He is the narrator.
+      - id: p
+        text: Keep a picnic on Friday.
+        feedback: The report does not speak of a picnic.
+      unsure: Read the report again.
+      hint: Look for the idea, not a name.
+    - id: hd-g03.u1.ca.4
+      goal: hd-g03.u1.o1
+      kind: apply
+      rationale: Finding the teller.
+      type: choice
+      prompt: Hana says, "Ravi told me the park is open." Who is the teller?
+      options:
+      - id: r
+        text: Ravi
+        correct: true
+        feedback: Yes. Ravi told Hana the news.
+      - id: h
+        text: Hana
+        feedback: Hana is the one who heard it.
+      - id: p
+        text: The park
+        feedback: The park is part of the news.
+      unsure: Who spoke to Hana?
+      hint: A teller passes news on.
+    - id: hd-g03.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Repairs the idea that the narrator made it up.
+      type: choice
+      prompt: Kai says, "The narrator made up the teaching." What helps?
+      options:
+      - id: heard
+        text: The narrator heard it and told others.
+        correct: true
+        feedback: Yes. He passed it on.
+      - id: 'yes'
+        text: Yes, he invented it.
+        feedback: A narrator passes on what he heard.
+      - id: none
+        text: Reports have no teller.
+        feedback: Reports have a person who told them.
+      unsure: Think of Sara and the letter.
+      hint: Did Sara write the letter?
+  b:
+    id: hd-g03.u1.cb
+    title: Check B
+    items:
+    - id: hd-g03.u1.cb.1
+      goal: hd-g03.u1.o2
+      kind: recall
+      rationale: Recall of hadith.
+      type: choice
+      prompt: A hadith reports what who said or did?
+      options:
+      - id: pm
+        text: Prophet Muhammad
+        correct: true
+        feedback: Yes. A hadith is about him.
+      - id: t
+        text: A teacher at school
+        feedback: A teacher can tell a report. A hadith is about him.
+      - id: f
+        text: A friend
+        feedback: A friend is not who a hadith is about.
+      unsure: Think of the book on the stand.
+      hint: Grandma and Yusuf spoke of him.
+    - id: hd-g03.u1.cb.2
+      goal: hd-g03.u1.o1
+      kind: meaning
+      rationale: Meaning of teller.
+      type: choice
+      prompt: What does a teller do?
+      options:
+      - id: p
+        text: Passes a message on
+        correct: true
+        feedback: Yes. A teller passes it on.
+      - id: h
+        text: Hides a message
+        feedback: A teller shares it.
+      - id: d
+        text: Draws a message
+        feedback: A teller tells it in words.
+      unsure: Think of Ben.
+      hint: What did Ben do with the news?
+    - id: hd-g03.u1.cb.3
+      goal: hd-g03.u1.o3
+      kind: source
+      rationale: Finding the narrator in report 13.
+      show: h:bukhari-13-g03
+      type: choice
+      prompt: Who is the narrator of this report?
+      options:
+      - id: a
+        text: Anas ibn Malik
+        correct: true
+        feedback: Yes. He told it.
+      - id: pm
+        text: Prophet Muhammad
+        feedback: He taught it. The narrator told it.
+      - id: s
+        text: Sara
+        feedback: Sara is in a story, not this report.
+      unsure: Look for who told it.
+      hint: The narrator is a Companion.
+    - id: hd-g03.u1.cb.4
+      goal: hd-g03.u1.o4
+      kind: apply
+      rationale: Sorting two parts.
+      type: sort
+      prompt: Sort these lines.
+      categories:
+      - id: t
+        label: Who told it
+      - id: m
+        label: What it teaches
+      items:
+      - id: j
+        text: Jabir ibn Abdullah
+        category: t
+        feedback: Jabir is a person who told it.
+      - id: g
+        text: Every good deed is charity
+        category: m
+        feedback: This is a teaching.
+      - id: u
+        text: Umar ibn al-Khattab
+        category: t
+        feedback: Umar is a teller.
+      - id: i
+        text: Actions go by intentions
+        category: m
+        feedback: This is a teaching.
+      hint: Names tell who.
+    - id: hd-g03.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Spotting a report about him.
+      type: choice
+      prompt: Which note could be a hadith?
+      options:
+      - id: h
+        text: Prophet Muhammad taught people to be kind.
+        correct: true
+        feedback: Yes. It reports what he taught.
+      - id: c
+        text: My cat likes milk.
+        feedback: This is about a cat, not him.
+      - id: r
+        text: It may rain today.
+        feedback: This is about the weather.
+      unsure: Which note is about him?
+      hint: Look for who it speaks of.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,162 @@
+id: hd-g03.u6.l21
+unit: hd-g03.u6
+number: 21
+slug: what-a-good-word-can-do
+title: Ding goes the bell
+question: What can a good word do?
+outcome:
+  id: hd-g03.u6.o1
+  can: choose a good word that helps in a real situation
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: charity
+  term: charity
+  plain: a good gift or good deed for others
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-2989-g03
+steps:
+- id: open
+  title: A bell at playtime
+  minutes: 2
+  blocks:
+  - type: story
+    text: A small bell rings for playtime. Mira stands alone by the wall. She is new at school. Her eyes are on the floor. Tariq has no sweets or coins to give her. He walks over. He says, "Would you like to play with us?"
+  - type: figure
+    asset: hd-g03-bell
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How might Mira feel after those words?
+    options:
+    - id: welcome
+      text: More welcome.
+      correct: true
+      feedback: Yes. A friendly question can make her feel wanted.
+    - id: cold
+      text: More alone than before.
+      feedback: Tariq asked her to play. Think about that.
+    - id: rich
+      text: As if she got coins.
+      feedback: No coins were given. Words were.
+    unsure: Think about being asked to play.
+    hint: The question invites her in.
+- id: read
+  title: Read about good words
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Charity* is a good gift or good deed for others. It can be a word. A *report* tells of small good acts. Abu Hurayrah told it. It says what Prophet Muhammad taught.
+
+
+      Good words can be short. "Well done" is short. "Are you all right?" is short too. Say them at the right time, and mean them.'
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: Small good acts
+    teach: Prophet Muhammad taught that small good acts are charity. A good word is one. Helping a person with their load is another.
+    applies: So a good word counts. It costs no money.
+  - type: gloss
+    term: charity
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Kareem sees his friend drop a tower of blocks.
+    moves:
+    - label: A hurtful word
+      text: He could say, "You are clumsy."
+    - label: A good word
+      text: He says, "Let us build it again."
+- id: picture
+  title: Good words all round
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the picture. It shows good words around the middle. Each one can be used at the right time.
+  - type: figure
+    asset: hd-g03-u6-word-ring
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each sentence. Is it a good word here?
+    categories:
+    - id: good
+      label: A good word
+    - id: hurt
+      label: A hurtful word
+    items:
+    - id: join
+      text: '"Come and join us."'
+      category: good
+      feedback: It invites someone in.
+    - id: bad
+      text: '"Your drawing is silly."'
+      category: hurt
+      feedback: This can make someone sad.
+    - id: try
+      text: '"You tried well."'
+      category: good
+      feedback: It gives heart to keep going.
+    - id: go
+      text: '"Go away, you are slow."'
+      category: hurt
+      feedback: These words push someone away.
+    hint: 'Ask: would this help the listener?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A classmate reads aloud and gets stuck. Which good word helps?
+    options:
+    - id: take
+      text: '"Take your time. You can do it."'
+      correct: true
+      feedback: Yes. It gives calm and courage.
+    - id: fast
+      text: '"Hurry up, we are bored."'
+      feedback: That adds worry to a hard moment.
+    - id: me
+      text: '"I can read it much better."'
+      feedback: That is about you, not the reader.
+    reason:
+      prompt: Why is it charity?
+      options:
+      - id: good
+        text: It is a small good act for another person.
+        correct: true
+        feedback: Yes. A good word counts.
+      - id: coin
+        text: It gives the reader some money.
+        feedback: No money is given. The good word is the gift.
+    unsure: What would help the reader keep going?
+    hint: Choose words that give courage.
+    retry:
+      prompt: A friend loses a game. Which is a good word?
+      options:
+      - id: play
+        text: '"Good try. Let us play again."'
+        correct: true
+        feedback: Yes. It is warm and kind.
+      - id: ha
+        text: '"I knew you would lose."'
+        feedback: That hurts your friend.
+recall:
+- id: hd-g03.u6.l21.r1
+  q: Can a good word be charity?
+  a: Yes. The report counts a good word.
+- id: hd-g03.u6.l21.r2
+  q: Who told this report?
+  a: Abu Hurayrah.
+paper:
+  title: Three good words
+  text: Write three good words you could say at school. Choose one. Write when you might use it.

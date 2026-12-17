@@ -1,0 +1,157 @@
+id: hd-g03.u3.l12
+unit: hd-g03.u3
+number: 12
+slug: same-action-two-reasons
+title: Two doors
+question: Can two people do the same thing differently?
+outcome:
+  id: hd-g03.u3.o4
+  can: compare two reasons behind the same action
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: compare
+  term: compare
+  plain: to look at how two things are alike and different
+- id: intention
+  term: intention
+  plain: the reason you mean to do something
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: Two doors
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two wooden doors stand side by side, with flowers between them. Adam and Bilal each help carry a box. Adam wants to be kind. Bilal wants people to clap for him. They set the boxes by the doors. The actions look alike. "Your reasons are not the same," their teacher says.
+  - type: figure
+    asset: hd-g03-two-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is different about Adam and Bilal?
+    options:
+    - id: r
+      text: Their reasons
+      correct: true
+      feedback: Yes. Adam and Bilal mean different things.
+    - id: b
+      text: The box
+      feedback: They both carry a box.
+    - id: d
+      text: The colour of the doors
+      feedback: The story does not say that.
+    unsure: Think about what each boy wants.
+    hint: Look at why each one helps.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *compare* means to look at what is alike and what differs. Adam and Bilal do the same action. Each has a different *intention*.
+
+
+      The report helps us think about that. The action is not the whole story. The reason inside matters too.
+
+
+      We can say what two people do. We can only guess what they mean. In a story, the teller can show us their reasons. In real life, we see the actions.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: Same action, different reason
+    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. Each person gets what they meant.
+  - type: gloss
+    term: compare
+  - type: gloss
+    term: intention
+  - type: example
+    title: Watch how
+    setup: Two children each share a snack.
+    moves:
+    - label: One
+      text: Shares to be kind.
+    - label: Two
+      text: Shares to look good.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows one action with two reasons. The cards do not say which child did what.
+  - type: figure
+    asset: hd-g03-u3-two-reasons-cards
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What is the same on both cards?
+    options:
+    - id: s
+      text: Both children share.
+      correct: true
+      feedback: Yes. The action is the same.
+    - id: w
+      text: Both have the same reason.
+      feedback: Read the ends of the two cards.
+    - id: n
+      text: Neither child shares.
+      feedback: Both cards say shares.
+    unsure: Read the first word on each card.
+    hint: Find the action.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Zoe and Mai both pick up litter. Zoe wants a clean path. Mai wants a prize. What differs?
+    options:
+    - id: r
+      text: Their reasons
+      correct: true
+      feedback: Yes. The action is the same.
+    - id: a
+      text: What they pick up
+      feedback: Both pick up litter.
+    - id: p
+      text: The path they walk on
+      feedback: The story does not say paths differ.
+    unsure: What does each girl want?
+    hint: Look for the word wants.
+    reason:
+      prompt: Why does the reason matter?
+      options:
+      - id: rep
+        text: The report says actions go by intentions.
+        correct: true
+        feedback: Yes. Reasons are part of actions.
+      - id: big
+        text: Bigger actions are always better.
+        feedback: The report does not speak of size.
+    retry:
+      prompt: Jo and Ray both lend a pencil. Jo wants to help. Ray wants a sweet back. What is the same?
+      options:
+      - id: lend
+        text: They both lend a pencil.
+        correct: true
+        feedback: Yes. The action matches.
+      - id: why
+        text: They both have one reason.
+        feedback: Their reasons differ.
+      - id: none
+        text: Nothing is the same.
+        feedback: The action is the same.
+recall:
+- id: hd-g03.u3.l12.r1
+  q: What does compare mean?
+  a: To look at what is alike and different.
+- id: hd-g03.u3.l12.r2
+  q: Can one action have two reasons?
+  a: Yes, two people can mean different things.
+paper:
+  title: Two reasons
+  text: Draw one action. Under it, write two different reasons someone could have.

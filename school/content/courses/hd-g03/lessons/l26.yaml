@@ -1,0 +1,162 @@
+id: hd-g03.u7.l26
+unit: hd-g03.u7
+number: 26
+slug: who-told-about-one-body
+title: The shelf of books
+question: Who told the report about one body?
+outcome:
+  id: hd-g03.u7.o2
+  can: name al-Numan ibn Bashir as the narrator of the report about one body
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+- id: believer
+  term: believer
+  plain: a person who believes in Allah
+sources:
+- h:bukhari-6011-g03
+steps:
+- id: open
+  title: Books on a shelf
+  minutes: 2
+  blocks:
+  - type: story
+    text: Dawud tidies a small wooden shelf. It holds several closed books and a plant. His dad picks up one book. "Some books keep reports," Dad says. Dawud asks, "Who told the one about a body?" Dad smiles. "Let us find the name."
+  - type: figure
+    asset: hd-g03-bookshelf
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Dawud want to find?
+    options:
+    - id: name
+      text: The name of who told it.
+      correct: true
+      feedback: Yes. He asks who told it.
+    - id: plant
+      text: The name of the plant.
+      feedback: The plant is on the shelf. His question is different.
+    - id: dad
+      text: Where Dad sits.
+      feedback: He asks about the report.
+    unsure: Read his question again.
+    hint: It begins with who.
+- id: read
+  title: Meet the narrator
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *narrator* is the Companion who told a report. A *believer* is a person who believes in Allah. This report speaks of believers. It comes from what Prophet Muhammad said.
+
+
+      You do not need to know the whole story of the narrator. Just find the name of the Companion. Then you can say who told it. A card can show that name first. Read it and point to it.'
+  - type: source
+    ref: h:bukhari-6011-g03
+    teach_heading: Who told it
+    teach: Al-Numan ibn Bashir is the narrator. He told that Prophet Muhammad said believers care like one body.
+    applies: So the teller is al-Numan ibn Bashir. The teaching is caring like one body.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: believer
+  - type: example
+    title: Watch how
+    setup: Faris reads a report card.
+    moves:
+    - label: Teller
+      text: He marks the name al-Numan ibn Bashir.
+    - label: Teaching
+      text: He marks the words about one body.
+- id: picture
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: text
+    text: Here are two cards. The first card has a short form of the name. His full name is al-Numan ibn Bashir.
+  - type: figure
+    asset: hd-g03-u7-body-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each card. Teller or teaching?
+    categories:
+    - id: teller
+      label: The teller
+    - id: teach
+      label: The teaching
+    items:
+    - id: nu
+      text: Al-Numan ibn Bashir
+      category: teller
+      feedback: This is the narrator.
+    - id: body
+      text: Believers care like one body
+      category: teach
+      feedback: This is what the report teaches.
+    - id: hurt
+      text: When one part hurts, all feel it
+      category: teach
+      feedback: This is part of the teaching.
+    - id: told
+      text: The Companion who told it
+      category: teller
+      feedback: This speaks of the teller.
+    hint: A name shows who told it.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who told the report about one body?
+    options:
+    - id: nu
+      text: Al-Numan ibn Bashir
+      correct: true
+      feedback: Yes. He is the narrator.
+    - id: jabir
+      text: Jabir ibn Abdullah
+      feedback: He told that every good deed is charity.
+    - id: dad
+      text: Dawud's dad
+      feedback: Dad is in the story. He did not tell the report first.
+    reason:
+      prompt: How do you know he is the narrator?
+      options:
+      - id: card
+        text: The report names him as the one who told it.
+        correct: true
+        feedback: Yes. The name marks the teller.
+      - id: shelf
+        text: His name is on the shelf.
+        feedback: The story does not say that. The report names him.
+    unsure: Which name was on the teller card?
+    hint: Think of the report about one body.
+    retry:
+      prompt: Which part of the report card is the narrator?
+      options:
+      - id: name
+        text: Al-Numan ibn Bashir
+        correct: true
+        feedback: Yes. That is the teller.
+      - id: body
+        text: One body
+        feedback: That is the teaching, not the teller.
+recall:
+- id: hd-g03.u7.l26.r1
+  q: Who told the report about one body?
+  a: Al-Numan ibn Bashir.
+- id: hd-g03.u7.l26.r2
+  q: Is "one body" the teller or the teaching?
+  a: The teaching.
+paper:
+  title: Two marks
+  text: Write the report in your own words. Circle the teller. Underline the teaching.

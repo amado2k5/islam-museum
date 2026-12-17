@@ -1,0 +1,162 @@
+id: hd-g03.u6.l24
+unit: hd-g03.u6
+number: 24
+slug: ways-to-give-without-money
+title: Three coins
+question: What if someone has nothing to give?
+outcome:
+  id: hd-g03.u6.o4
+  can: retell ways to give that do not need money
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: charity
+  term: charity
+  plain: a good gift or good deed for others
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-1445-g03
+steps:
+- id: open
+  title: Coins on a cloth
+  minutes: 2
+  blocks:
+  - type: story
+    text: Three plain coins lie on a cloth. Amir wants to give something. He has no coins of his own. He looks sad for a moment. Then he asks his aunt, "Can I still give?" His aunt opens a book. "There is a report about that," she says.
+  - type: figure
+    asset: is-g03-coins
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does Amir have none of?
+    options:
+    - id: coins
+      text: Coins of his own.
+      correct: true
+      feedback: Yes. He has no coins to give.
+    - id: aunt
+      text: An aunt.
+      feedback: His aunt is with him. Look at what he lacks.
+    - id: book
+      text: Any books.
+      feedback: His aunt opens a book. He lacks something else.
+    unsure: Read what he does not have.
+    hint: He cannot give those.
+- id: read
+  title: Ways to give
+  minutes: 3
+  blocks:
+  - type: text
+    text: '*Charity* is a good gift or deed for others. A *report* tells us of ways to give. Abu Musa al-Ashari told it. It comes from what Prophet Muhammad said.
+
+
+      Think of what your hands can do. Think of what kind words can do. Think of how you can keep from hurting.'
+  - type: source
+    ref: h:bukhari-1445-g03
+    teach_heading: Ways to give
+    teach: Prophet Muhammad said every Muslim has charity to give. With no money, a person can work. They can help someone in need. They can do good and keep from harm.
+    applies: So an empty pocket does not end giving. There are other ways.
+  - type: gloss
+    term: charity
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Layla has no coins today.
+    moves:
+    - label: Help
+      text: She helps an old neighbour carry a small bag, with a grown-up.
+    - label: Do good, no harm
+      text: She speaks kindly and does not push.
+- id: picture
+  title: Three free ways
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the three ways. None of them needs a coin.
+  - type: figure
+    asset: hd-g03-u6-give-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each way. Does it need money?
+    categories:
+    - id: money
+      label: Needs money
+    - id: free
+      label: Needs no money
+    items:
+    - id: buy
+      text: Buy a new book for someone
+      category: money
+      feedback: Buying a book costs money.
+    - id: carry
+      text: Help carry a bag
+      category: free
+      feedback: Your hands can do this.
+    - id: kind
+      text: Speak kindly
+      category: free
+      feedback: Kind words cost nothing.
+    - id: pay
+      text: Pay for a bus ticket
+      category: money
+      feedback: A ticket costs money.
+    hint: 'Think: do I pay for this?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Yahya has no coins. Which is a way he can still give?
+    options:
+    - id: help
+      text: Help a friend tidy the desk.
+      correct: true
+      feedback: Yes. This needs no money.
+    - id: wait
+      text: Do nothing until he has coins.
+      feedback: The report gives ways without money.
+    - id: take
+      text: Take a coin from a shelf.
+      feedback: That is not his. It could harm others.
+    reason:
+      prompt: Why can he give with no coins?
+      options:
+      - id: ways
+        text: The report names other ways to do good.
+        correct: true
+        feedback: Yes. Giving is not only money.
+      - id: none
+        text: Only people with coins can give.
+        feedback: The report says every Muslim has charity to give.
+    unsure: Which choice needs no money and does no harm?
+    hint: Hands and kind acts can give.
+    retry:
+      prompt: Rana has no money. What is a free way to give?
+      options:
+      - id: good
+        text: Keep from hurting others and do something good.
+        correct: true
+        feedback: Yes. That is in the report.
+      - id: shop
+        text: Buy a present at a shop.
+        feedback: That needs money she does not have.
+recall:
+- id: hd-g03.u6.l24.r1
+  q: Name one way to give without money.
+  a: Help someone, work, or do good and keep from harm.
+- id: hd-g03.u6.l24.r2
+  q: Who told this report?
+  a: Abu Musa al-Ashari.
+paper:
+  title: Free giving
+  text: Write two ways to give without money. Draw one of them.

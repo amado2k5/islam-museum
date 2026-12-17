@@ -1,0 +1,154 @@
+id: hd-g03.u1.l2
+unit: hd-g03.u1
+number: 2
+slug: what-is-a-hadith
+title: A book on a stand
+question: What is a hadith?
+outcome:
+  id: hd-g03.u1.o2
+  can: say that a hadith reports what Prophet Muhammad said or did
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: hadith
+  term: hadith
+  plain: a report about what Prophet Muhammad said or did
+- id: report
+  term: report
+  plain: words that tell what someone said or did
+sources:
+- h:bukhari-13-g03
+steps:
+- id: open
+  title: A book on a stand
+  minutes: 2
+  blocks:
+  - type: story
+    text: Yusuf sees a closed book on a wooden stand. Grandma says it holds many reports. "What is a report?" Yusuf asks. Grandma says, "If I tell you what our neighbour said, I give a report." Yusuf thinks. "So a report tells what someone said?" Grandma smiles. "Yes, or what someone did."
+  - type: figure
+    asset: is-g03-book-stand
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does a report do?
+    options:
+    - id: tell
+      text: It tells what someone said or did.
+      correct: true
+      feedback: Yes. A report passes that on.
+    - id: draw
+      text: It draws a picture of a tree.
+      feedback: A report uses words about what happened.
+    - id: new
+      text: It makes up a new story.
+      feedback: A report tells what really was said or done.
+    unsure: Think of what Grandma told Yusuf.
+    hint: Look at her last words.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *report* tells what someone said or did. A *hadith* is a special report. It tells what Prophet Muhammad said or did.
+
+
+      Many hadiths teach Muslims how to be kind. People kept them and passed them on. One hadith can teach about wanting good things for others.
+
+
+      A report can be short. It can still help us. We can ask what it tells us.'
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: A hadith to meet
+    teach: Anas ibn Malik told this report. It is a hadith, because it tells what Prophet Muhammad taught. True faith means wanting for others what you want for yourself.
+  - type: gloss
+    term: hadith
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: A note tells what Prophet Muhammad taught about kindness.
+    moves:
+    - label: Ask who it is about
+      text: It is about Prophet Muhammad.
+    - label: Ask what it tells
+      text: It tells what he taught.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: The middle circle says what we are looking at. The circles around it give the parts.
+  - type: figure
+    asset: hd-g03-u1-hadith-ring
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which two things can a hadith report?
+    options:
+    - id: saiddid
+      text: What Prophet Muhammad said or did
+      correct: true
+      feedback: Yes. Both circles join to the hadith.
+    - id: rain
+      text: The weather and the rain
+      feedback: The picture does not show weather.
+    - id: toy
+      text: New toys and games
+      feedback: The picture shows words and actions.
+    unsure: Look at the circles around the middle.
+    hint: Find the circles about saying and doing.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which one is a hadith?
+    options:
+    - id: h
+      text: A report of what Prophet Muhammad taught
+      correct: true
+      feedback: Yes. It tells what he said or did.
+    - id: p
+      text: A poem about a sunny day
+      feedback: A poem can be lovely. It does not report him.
+    - id: r
+      text: A recipe for soup
+      feedback: A recipe tells how to cook. It is not this kind of report.
+    unsure: Think about whom a hadith is about.
+    hint: It must be about Prophet Muhammad.
+    reason:
+      prompt: Why is it a hadith?
+      options:
+      - id: about
+        text: It tells what Prophet Muhammad said or did.
+        correct: true
+        feedback: Yes. That is what a hadith does.
+      - id: nice
+        text: It sounds nice.
+        feedback: Many nice words are not hadiths. Ask who they are about.
+    retry:
+      prompt: Amal hears how Prophet Muhammad showed kindness. Is that a report about him?
+      options:
+      - id: 'yes'
+        text: Yes, it tells what he did.
+        correct: true
+        feedback: Yes. It reports an action.
+      - id: 'no'
+        text: No, it is about a game.
+        feedback: No game is in it. It is about what he did.
+recall:
+- id: hd-g03.u1.l2.r1
+  q: What is a hadith?
+  a: A report about what Prophet Muhammad said or did.
+- id: hd-g03.u1.l2.r2
+  q: What can a report tell?
+  a: What someone said or did.
+paper:
+  title: My own words
+  text: Finish this sentence on paper. A hadith tells what Prophet Muhammad ___ or ___.

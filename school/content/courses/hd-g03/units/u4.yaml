@@ -1,0 +1,286 @@
+id: hd-g03.u4
+number: 4
+slug: unit-4
+title: A good reason in everyday life
+question: How can a child choose a good reason?
+intro: Small jobs can have kind reasons. In this unit you choose your own.
+lessons:
+- hd-g03.u4.l13
+- hd-g03.u4.l14
+- hd-g03.u4.l15
+- hd-g03.u4.l16
+likely_error: Thinking we can tell what others mean inside.
+repair: We can only choose our own reason.
+summary_points:
+- A kind reason thinks of others.
+- Pause and think before a small job.
+- A quiet act can have a good reason.
+- We do not judge another person's reason.
+key_visual: hd-g03-u4-job-strip
+handout:
+  title: Reason card
+  task: Make a small card with one chore and one kind reason. Keep it near the chore.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u4.inv
+  title: A reason card
+  minutes: 15
+  brief: Make a reason card to keep by a chore.
+  steps:
+  - id: order
+    title: Steps for a small job
+    minutes: 5
+    blocks:
+    - type: text
+      text: Put the steps in order.
+    - type: order
+      id: o
+      evidence: guided
+      prompt: Put the steps in order.
+      items:
+      - id: p
+        text: Pause
+      - id: r
+        text: Choose a kind reason
+      - id: d
+        text: Do the chore
+      orders:
+      - - p
+        - r
+        - d
+      why: You pause, choose, and then do it.
+      hint: Think of the job picture.
+  - id: make
+    title: Make your card
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: tell
+      prompt: Make your card. Read your reason aloud or in your head.
+      model: My chore is folding towels. My reason is so others have clean towels.
+      criteria:
+      - My card names one chore.
+      - My reason is kind.
+      - I chose my own reason.
+  product: A small card with a chore and a reason.
+  self_check:
+  - My card names a chore.
+  - My reason thinks of others.
+  - I chose my own reason.
+  paper: Cut or draw a card. Write the chore and the reason on it.
+checks:
+  a:
+    id: hd-g03.u4.ca
+    title: Check A
+    items:
+    - id: hd-g03.u4.ca.1
+      goal: hd-g03.u4.o2
+      kind: recall
+      rationale: Recall of the pause.
+      type: choice
+      prompt: What can you do before a small job?
+      options:
+      - id: p
+        text: Pause and think of a reason.
+        correct: true
+        feedback: Yes. Then you begin.
+      - id: r
+        text: Rush to finish.
+        feedback: Rushing skips the thinking.
+      - id: h
+        text: Hide the job.
+        feedback: That is not doing it.
+      unsure: Think of Yara.
+      hint: She stopped first.
+    - id: hd-g03.u4.ca.2
+      goal: hd-g03.u4.o3
+      kind: meaning
+      rationale: Meaning of a quiet act.
+      type: choice
+      prompt: What is a quiet act?
+      options:
+      - id: q
+        text: A good thing done without asking to be noticed
+        correct: true
+        feedback: Yes. It asks for no notice.
+      - id: s
+        text: A game played in silence
+        feedback: That is not the meaning.
+      - id: n
+        text: A thing nobody can ever do
+        feedback: Quiet acts happen often.
+      unsure: Think of Yusuf.
+      hint: No clapping is needed.
+    - id: hd-g03.u4.ca.3
+      goal: hd-g03.u4.o4
+      kind: source
+      rationale: Using report 1.
+      show: h:bukhari-1-g03
+      type: choice
+      prompt: A child gives bread. What can we say, using this report?
+      options:
+      - id: m
+        text: Actions go by intentions, and we do not see theirs.
+        correct: true
+        feedback: Yes. Their reason is inside.
+      - id: s
+        text: Sharing bread is always for praise.
+        feedback: The report does not say that.
+      - id: t
+        text: We can see every reason.
+        feedback: We cannot see inside people.
+      unsure: Who knows the reason inside?
+      hint: We see the action only.
+    - id: hd-g03.u4.ca.4
+      goal: hd-g03.u4.o1
+      kind: apply
+      rationale: Choosing a kind reason.
+      type: choice
+      prompt: Ben waters the garden. Which reason is kind?
+      options:
+      - id: g
+        text: So the plants can grow
+        correct: true
+        feedback: Yes. It cares for the plants.
+      - id: p
+        text: So people praise him
+        feedback: That is about praise.
+      - id: s
+        text: So he can spray a friend
+        feedback: That is not kind.
+      unsure: Who or what is helped?
+      hint: Think of the plants.
+    - id: hd-g03.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Do not judge reasons.
+      type: choice
+      prompt: Mo says, "She helped only to look good." What helps?
+      options:
+      - id: c
+        text: We cannot know her reason.
+        correct: true
+        feedback: Yes. We choose only our own.
+      - id: y
+        text: Yes, that is certain.
+        feedback: We cannot see inside her.
+      - id: l
+        text: Then nobody should help.
+        feedback: Helping is still good.
+      unsure: Think of the basket story.
+      hint: Can Mo see inside her?
+  b:
+    id: hd-g03.u4.cb
+    title: Check B
+    items:
+    - id: hd-g03.u4.cb.1
+      goal: hd-g03.u4.o1
+      kind: recall
+      rationale: Recall of kind reasons.
+      type: choice
+      prompt: A kind reason thinks about whom?
+      options:
+      - id: o
+        text: Other people or living things
+        correct: true
+        feedback: Yes. It cares for them.
+      - id: p
+        text: Only getting a prize
+        feedback: That thinks of a prize.
+      - id: n
+        text: No one at all
+        feedback: A kind reason thinks of others.
+      unsure: Think of Hadi.
+      hint: He thought of others.
+    - id: hd-g03.u4.cb.2
+      goal: hd-g03.u4.o4
+      kind: meaning
+      rationale: Meaning of judge.
+      type: choice
+      prompt: What does it mean to judge someone?
+      options:
+      - id: d
+        text: To decide something about that person
+        correct: true
+        feedback: Yes. That is what it means.
+      - id: h
+        text: To help them carry bread
+        feedback: That is helping.
+      - id: l
+        text: To look at a basket
+        feedback: Looking is not judging.
+      unsure: Think of the classmate.
+      hint: She decided something.
+    - id: hd-g03.u4.cb.3
+      goal: hd-g03.u4.o2
+      kind: source
+      rationale: Reasons in report 1.
+      show: h:bukhari-1-g03
+      type: choice
+      prompt: What does this report speak about?
+      options:
+      - id: i
+        text: Actions and intentions
+        correct: true
+        feedback: Yes. Both are in it.
+      - id: f
+        text: Food and baskets
+        feedback: These are not in the report.
+      - id: c
+        text: Colours and crayons
+        feedback: These are not in the report.
+      unsure: Read it again.
+      hint: Look for two words.
+    - id: hd-g03.u4.cb.4
+      goal: hd-g03.u4.o3
+      kind: apply
+      rationale: A quiet act.
+      type: sort
+      prompt: Sort the acts.
+      categories:
+      - id: q
+        label: Quiet act
+      - id: a
+        label: Asks to be noticed
+      items:
+      - id: a
+        text: Closing a gate without a word
+        category: q
+        feedback: No one needs to see.
+      - id: b
+        text: Shouting, see what I did
+        category: a
+        feedback: This asks for notice.
+      - id: c
+        text: Filling a cup and walking away
+        category: q
+        feedback: It asks for nothing.
+      - id: d
+        text: Asking for a clap
+        category: a
+        feedback: This asks for praise.
+      hint: A quiet act asks for nothing.
+    - id: hd-g03.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new small job.
+      type: order
+      prompt: Order the steps for putting away toys.
+      items:
+      - id: p
+        text: Pause
+      - id: r
+        text: Choose a kind reason
+      - id: d
+        text: Put the toys away
+      orders:
+      - - p
+        - r
+        - d
+      why: Pause, choose, and then do it.
+      hint: Thinking comes before doing.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

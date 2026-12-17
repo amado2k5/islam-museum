@@ -1,0 +1,162 @@
+id: hd-g03.u4.l16
+unit: hd-g03.u4
+number: 16
+slug: who-knows-the-heart
+title: The basket of food
+question: Who knows what is in a heart?
+outcome:
+  id: hd-g03.u4.o4
+  can: say that we do not judge another person's reason
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: judge
+  term: judge
+  plain: to decide something about another person
+- id: heart
+  term: heart
+  plain: the inside of a person, where reasons are
+sources:
+- h:bukhari-1-g03
+- q:67:13
+steps:
+- id: open
+  title: A food basket
+  minutes: 2
+  blocks:
+  - type: story
+    text: A basket holds bread, fruit and a jar. A girl carries it to a neighbour. Her classmate says, "She only wants to look good." Their teacher shakes her head gently. "We cannot see inside her heart," the teacher says. "We can choose our own reason."
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What did the teacher say we cannot see?
+    options:
+    - id: i
+      text: Inside another person's heart
+      correct: true
+      feedback: Yes. We cannot see their reason.
+    - id: b
+      text: The bread in the basket
+      feedback: We can see the bread.
+    - id: g
+      text: The girl who carries it
+      feedback: We can see her.
+    unsure: Think about what the teacher said.
+    hint: It is something inside.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To *judge* is to decide something about another person. The *heart* means the inside, where reasons are.
+
+
+      We can see actions. We cannot see another person''s reason. So we do not decide it for them. We can think about our own.
+
+
+      This helps us stay fair. We can notice a kind action. We do not need to guess the reason behind it. We can choose a kind reason for our own actions.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: Each person's meaning
+    teach: Umar ibn al-Khattab told this report. It teaches that each person gets what they meant. It speaks of actions and intentions.
+  - type: source
+    ref: q:67:13
+    teach_heading: What the verse says
+    teach: This verse says Allah knows what is in hearts. Words can be quiet or loud. Muslims believe Allah knows the inside.
+  - type: gloss
+    term: judge
+  - type: gloss
+    term: heart
+  - type: example
+    title: Watch how
+    setup: A boy shares his paint.
+    moves:
+    - label: We see
+      text: He shares the paint.
+    - label: We cannot see
+      text: His reason inside.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows two reasons. One is yours. One belongs to someone else.
+  - type: figure
+    asset: hd-g03-u4-heart-cards
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which reason can you choose?
+    options:
+    - id: m
+      text: My own reason
+      correct: true
+      feedback: Yes. That one is mine to choose.
+    - id: t
+      text: Their reason
+      feedback: I cannot choose what another means.
+    - id: n
+      text: No reason at all
+      feedback: I can choose a kind reason.
+    unsure: Read the two cards.
+    hint: Find the word choose.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You see a child give away a toy. What can you say about why?
+    options:
+    - id: u
+      text: I cannot know her reason for sure.
+      correct: true
+      feedback: Yes. It is inside her.
+    - id: s
+      text: She only wants praise.
+      feedback: We cannot see that.
+    - id: b
+      text: She must be the best child.
+      feedback: We cannot decide that from one act.
+    unsure: Can you see inside her?
+    hint: Think of the teacher.
+    reason:
+      prompt: Why not say what she meant?
+      options:
+      - id: h
+        text: We cannot see inside her.
+        correct: true
+        feedback: Yes. Actions show. Reasons hide.
+      - id: t
+        text: Toys are always free.
+        feedback: That is not the reason.
+    retry:
+      prompt: A boy holds a door. A friend says, "He just wants a prize." What can you say?
+      options:
+      - id: k
+        text: We cannot know his reason.
+        correct: true
+        feedback: Yes. We can choose our own.
+      - id: y
+        text: Yes, he wants a prize.
+        feedback: We cannot see that.
+      - id: d
+        text: He has no reason.
+        feedback: We cannot know that either.
+recall:
+- id: hd-g03.u4.l16.r1
+  q: Can we see another person's reason?
+  a: No, we can see actions but not reasons.
+- id: hd-g03.u4.l16.r2
+  q: What can we choose?
+  a: Our own reason.
+paper:
+  title: My own reason
+  text: Write one kind reason you could choose for a small good act.

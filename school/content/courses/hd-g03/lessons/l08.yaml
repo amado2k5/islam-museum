@@ -1,0 +1,167 @@
+id: hd-g03.u2.l8
+unit: hd-g03.u2
+number: 8
+slug: can-we-check-a-saying
+title: The quiet corner
+question: Can we check a saying?
+outcome:
+  id: hd-g03.u2.o4
+  can: choose who to ask when a saying has no source
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: source
+  term: source
+  plain: the place where we can find a saying
+- id: check
+  term: check
+  plain: to look and find out if it is right
+sources:
+- h:bukhari-1-g03
+steps:
+- id: open
+  title: A quiet corner
+  minutes: 2
+  blocks:
+  - type: story
+    text: Rayan sits on a cushion in a quiet corner. He thinks about a nice saying his friend told him. "Is it a hadith?" Rayan wonders. His friend did not know who told it. She did not know where it is written. Rayan thinks, "I will ask a grown-up I trust."
+  - type: figure
+    asset: is-g03-quiet-corner
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does Rayan want to ask?
+    options:
+    - id: 'no'
+      text: Nobody said who told it or where.
+      correct: true
+      feedback: Yes. Those two things are missing.
+    - id: long
+      text: The saying is too long.
+      feedback: Length is not the problem.
+    - id: bad
+      text: Nice sayings are always wrong.
+      feedback: A nice saying may still be good. Check first.
+    unsure: Think about what the friend did not know.
+    hint: Two things are missing.
+- id: read
+  title: Read and find
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *source* is the place where we can find a saying. To *check* means to find out if it is right.
+
+
+      A nice saying is not always a hadith. A hadith has a teller and a place to find it. When those are missing, we can ask. We can say we are not sure yet.
+
+
+      Asking is not rude. It helps us be careful with words about Prophet Muhammad.'
+  - type: source
+    ref: h:bukhari-1-g03
+    teach_heading: A saying we can check
+    teach: Umar ibn al-Khattab told this report. It is the first report in Sahih al-Bukhari. It teaches that actions go by their intentions.
+  - type: gloss
+    term: source
+  - type: gloss
+    term: check
+  - type: example
+    title: Watch how
+    setup: A card says, "Be honest." It has no name and no book.
+    moves:
+    - label: Look for two things
+      text: A teller and a place are missing.
+    - label: What to do
+      text: Ask a grown-up you trust.
+- id: picture
+  title: Look at the picture
+  minutes: 2
+  blocks:
+  - type: text
+    text: This picture shows the two things we look for in a saying.
+  - type: figure
+    asset: hd-g03-u2-check-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Which saying can we check now?
+    categories:
+    - id: y
+      label: Has a teller and a place
+    - id: n
+      label: Ask a grown-up first
+    items:
+    - id: a
+      text: Umar told it. Found in al-Bukhari.
+      category: y
+      feedback: It has both things.
+    - id: b
+      text: A nice line on a cup
+      category: n
+      feedback: No teller or place is given.
+    - id: c
+      text: Anas told it. Found in al-Bukhari.
+      category: y
+      feedback: It has both things.
+    - id: d
+      text: Someone said it once
+      category: n
+      feedback: We do not know who or where.
+    hint: Look for a teller and a place.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A poster says, "Smiling is good." It has no name. What can Lena do?
+    options:
+    - id: ask
+      text: Ask a grown-up where it comes from.
+      correct: true
+      feedback: Yes. She can check before calling it a hadith.
+    - id: say
+      text: Tell everyone it is a hadith.
+      feedback: We do not know that yet.
+    - id: rip
+      text: Tear the poster down.
+      feedback: There is no need. She can simply ask.
+    unsure: What is missing on the poster?
+    hint: Think of Rayan.
+    reason:
+      prompt: Why should Lena check?
+      options:
+      - id: src
+        text: We do not know its source.
+        correct: true
+        feedback: Yes. A hadith has a teller and a place.
+      - id: col
+        text: The poster has few colours.
+        feedback: Colours do not tell us the source.
+    retry:
+      prompt: A friend says, "My uncle says sharing is good." Is it surely a hadith?
+      options:
+      - id: 'no'
+        text: No, we need to know more.
+        correct: true
+        feedback: Yes. We need a teller and a place.
+      - id: 'yes'
+        text: Yes, all kind words are hadiths.
+        feedback: Kind words are not all hadiths.
+      - id: never
+        text: No, sharing is bad.
+        feedback: Sharing can be good. The question is the source.
+recall:
+- id: hd-g03.u2.l8.r1
+  q: What does a hadith have?
+  a: A teller and a place to find it.
+- id: hd-g03.u2.l8.r2
+  q: Who can you ask when you are not sure?
+  a: A grown-up you trust.
+paper:
+  title: Question card
+  text: Write one question you can ask about a saying. Begin with the word Who or Where.

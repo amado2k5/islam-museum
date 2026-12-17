@@ -1,0 +1,288 @@
+id: hd-g03.u6
+number: 6
+slug: unit-6
+title: Small help is charity
+question: Can small help be a gift?
+intro: You read about good words and good deeds. Some cost nothing at all. You find who told each report.
+lessons:
+- hd-g03.u6.l21
+- hd-g03.u6.l22
+- hd-g03.u6.l23
+- hd-g03.u6.l24
+likely_error: Thinking charity is only coins.
+repair: A good word and a helping hand count.
+summary_points:
+- Small good acts are charity.
+- Abu Hurayrah told about good words and helping with a load.
+- Jabir ibn Abdullah told that every good deed is charity.
+- People with no money can still give.
+key_visual: hd-g03-u6-give-cards
+handout:
+  title: Five free ways
+  task: Write five ways to help that cost no money. Put a tick by one you will try with a grown-up.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u6.inv
+  title: Five free ways to help
+  minutes: 15
+  brief: Some good help costs no money. Make a list of five ways.
+  steps:
+  - id: sort
+    title: Free or not
+    minutes: 5
+    blocks:
+    - type: text
+      text: Check each idea first. Some need money and some do not.
+    - type: sort
+      id: free
+      evidence: guided
+      prompt: Which ideas are free?
+      categories:
+      - id: free
+        label: Free
+      - id: money
+        label: Needs money
+      items:
+      - id: a
+        text: Say a kind word
+        category: free
+        feedback: Words cost nothing.
+      - id: b
+        text: Buy a toy
+        category: money
+        feedback: A toy costs money.
+      - id: c
+        text: Help tidy up
+        category: free
+        feedback: Your hands can do it.
+      - id: d
+        text: Pay for a ticket
+        category: money
+        feedback: Tickets cost money.
+      hint: Do you pay for it?
+  - id: list
+    title: Write your list
+    minutes: 10
+    blocks:
+    - type: text
+      text: Write five free ways to help. Say them aloud. Choose one and tell why it is charity.
+    - type: teachback
+      id: tell
+      prompt: Tell or write about one free way on your list.
+      model: I can hold the door for someone. It is a good deed. The report says every good deed is charity.
+      criteria:
+      - It names a way to help.
+      - It needs no money.
+      - It says why it is good.
+  product: A list of five free ways to help.
+  self_check:
+  - My list has five ways.
+  - None of them needs money.
+  - Each way is safe.
+  paper: Write the five ways on paper and draw one of them.
+checks:
+  a:
+    id: hd-g03.u6.ca
+    title: Check A
+    items:
+    - id: hd-g03.u6.ca.1
+      goal: hd-g03.u6.o2
+      kind: recall
+      rationale: Recall of the narrator of the load report.
+      type: choice
+      prompt: Who told about helping someone with their load?
+      options:
+      - id: abu
+        text: Abu Hurayrah
+        correct: true
+        feedback: Yes. He told it.
+      - id: umar
+        text: Umar ibn al-Khattab
+        feedback: He told about intentions.
+      - id: jab
+        text: Jabir ibn Abdullah
+        feedback: He told that every good deed is charity.
+      unsure: Think of the report about small good acts.
+      hint: Picture the card about carrying a load.
+    - id: hd-g03.u6.ca.2
+      goal: hd-g03.u6.o1
+      kind: meaning
+      rationale: Meaning of a good word as charity.
+      type: choice
+      prompt: Why can a good word be charity?
+      options:
+      - id: good
+        text: It is a small good act for someone.
+        correct: true
+        feedback: Yes. The report counts it.
+      - id: money
+        text: It gives someone money.
+        feedback: Words are not money.
+      - id: loud
+        text: It is said very loudly.
+        feedback: Loudness does not make it good.
+      unsure: What does a good word do?
+      hint: Think of the new girl at playtime.
+    - id: hd-g03.u6.ca.3
+      goal: hd-g03.u6.o3
+      kind: source
+      rationale: Using the report about every good deed.
+      show: h:bukhari-6021-g03
+      type: choice
+      prompt: Which of these fits this report?
+      options:
+      - id: deed
+        text: Putting a fallen book back
+        correct: true
+        feedback: Yes. That is a good deed.
+      - id: grab
+        text: Taking a friend's turn
+        feedback: That is not a good deed.
+      - id: mess
+        text: Leaving a mess behind
+        feedback: That does not help anyone.
+      unsure: Find the good act.
+      hint: Which one helps?
+    - id: hd-g03.u6.ca.4
+      goal: hd-g03.u6.o4
+      kind: apply
+      rationale: Choosing giving without money.
+      type: choice
+      prompt: Ola has no coins. What can she do?
+      options:
+      - id: help
+        text: Help someone who needs a hand.
+        correct: true
+        feedback: Yes. That is a way to give.
+      - id: wait
+        text: Wait until she is rich.
+        feedback: There are ways to give now.
+      - id: borrow
+        text: Take coins without asking.
+        feedback: That harms others.
+      unsure: Which needs no coins?
+      hint: Hands can give.
+    - id: hd-g03.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of the idea that charity is more than coins.
+      type: choice
+      prompt: A child says, "Charity is only coins." What could you say?
+      options:
+      - id: more
+        text: A good word and a helping hand count too.
+        correct: true
+        feedback: Yes. Charity is more than coins.
+      - id: 'yes'
+        text: Yes, only coins count.
+        feedback: The reports name other ways.
+      - id: big
+        text: Only very big gifts count.
+        feedback: Small good acts count.
+      unsure: Think of the reports.
+      hint: Small acts matter.
+  b:
+    id: hd-g03.u6.cb
+    title: Check B
+    items:
+    - id: hd-g03.u6.cb.1
+      goal: hd-g03.u6.o3
+      kind: recall
+      rationale: Recall of what every good deed is called.
+      type: choice
+      prompt: What did Prophet Muhammad call every good deed?
+      options:
+      - id: char
+        text: Charity
+        correct: true
+        feedback: Yes. Every good deed is charity.
+      - id: game
+        text: A game
+        feedback: The report did not call it a game.
+      - id: debt
+        text: A debt
+        feedback: The report did not call it a debt.
+      unsure: It is a kind of gift.
+      hint: It is a word about giving.
+    - id: hd-g03.u6.cb.2
+      goal: hd-g03.u6.o4
+      kind: meaning
+      rationale: Meaning of giving without money.
+      type: choice
+      prompt: What does "do good and keep from harm" mean?
+      options:
+      - id: kind
+        text: Do helpful things and hurt nobody.
+        correct: true
+        feedback: Yes. That is what it means.
+      - id: hide
+        text: Hide your things from others.
+        feedback: That is not the meaning.
+      - id: pay
+        text: Pay others to be good.
+        feedback: It does not speak of paying.
+      unsure: Think of the words good and harm.
+      hint: Harm means hurt.
+    - id: hd-g03.u6.cb.3
+      goal: hd-g03.u6.o1
+      kind: source
+      rationale: Using the report about small good acts.
+      show: h:bukhari-2989-g03
+      type: choice
+      prompt: Which two acts does this report name?
+      options:
+      - id: two
+        text: Helping with a load and a good word
+        correct: true
+        feedback: Yes. Both are named.
+      - id: money
+        text: Giving a horse and a house
+        feedback: Those are not named.
+      - id: play
+        text: Running and jumping
+        feedback: Those are not named.
+      unsure: Look at what the card shows.
+      hint: One act is about words.
+    - id: hd-g03.u6.cb.4
+      goal: hd-g03.u6.o2
+      kind: apply
+      rationale: Finding the narrator in a new card.
+      type: choice
+      prompt: 'A card says: "Abu Hurayrah told it: a good word is charity." Who is the narrator?'
+      options:
+      - id: abu
+        text: Abu Hurayrah
+        correct: true
+        feedback: Yes. He is the teller.
+      - id: word
+        text: A good word
+        feedback: That is the teaching.
+      - id: card
+        text: The card
+        feedback: A card holds the words. It did not tell them.
+      unsure: Who did the telling?
+      hint: Look for a person's name.
+    - id: hd-g03.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to a new good deed.
+      type: choice
+      prompt: Which is a small good act?
+      options:
+      - id: seat
+        text: Making room on the bench for someone
+        correct: true
+        feedback: Yes. It helps someone.
+      - id: push
+        text: Pushing to get there first
+        feedback: That does not help.
+      - id: hide
+        text: Hiding the ball from others
+        feedback: That spoils the game.
+      unsure: Who does it help?
+      hint: Look for a helping act.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

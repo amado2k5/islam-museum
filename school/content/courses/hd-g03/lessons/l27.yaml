@@ -1,0 +1,162 @@
+id: hd-g03.u7.l27
+unit: hd-g03.u7
+number: 27
+slug: kind-to-guest-and-neighbour
+title: Two doors
+question: How can we care for a guest or neighbour?
+outcome:
+  id: hd-g03.u7.o3
+  can: choose kind acts for a guest or a neighbour
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: neighbour
+  term: neighbour
+  plain: a person who lives near you
+- id: guest
+  term: guest
+  plain: a person who comes to visit
+sources:
+- h:bukhari-6019-g03
+steps:
+- id: open
+  title: Two doors
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two wooden doors stand side by side. A small pot of flowers sits between them. Behind one door lives Mrs Karim. Behind the other lives Noor. A cousin comes to visit Noor today. Noor wonders, "How can I be kind to both?"
+  - type: figure
+    asset: hd-g03-two-doors
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who does Noor want to be kind to?
+    options:
+    - id: both
+      text: Her neighbour and her visitor.
+      correct: true
+      feedback: Yes. Mrs Karim lives next door and her cousin visits.
+    - id: pot
+      text: Only the flower pot.
+      feedback: The pot is between the doors. Think of the people.
+    - id: self
+      text: Only herself.
+      feedback: She asks about others.
+    unsure: Who lives next door, and who visits?
+    hint: There are two people.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *neighbour* is a person who lives near you. A *guest* is a person who comes to visit. Abu Shurayh al-Adawi told a report. It tells what Prophet Muhammad taught.
+
+
+      Kindness has many forms. It can be a greeting at the door. It can be a quiet voice near a resting person. A grown-up can help you choose. Think who is near you today.'
+  - type: source
+    ref: h:bukhari-6019-g03
+    teach_heading: Kind to both
+    teach: Prophet Muhammad taught that a believer is kind to a neighbour and to a guest.
+    applies: Kindness can be small. A warm hello or a shared plate can be kind.
+  - type: gloss
+    term: neighbour
+  - type: gloss
+    term: guest
+  - type: example
+    title: Watch how
+    setup: Noor thinks what she can do.
+    moves:
+    - label: For the guest
+      text: She brings her cousin a cup of water.
+    - label: For the neighbour
+      text: With a grown-up, she takes Mrs Karim a few dates.
+- id: picture
+  title: Kind acts
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the cards. Each shows one kind act. There are many more.
+  - type: figure
+    asset: hd-g03-u7-kind-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each act. Is it kind to a guest or neighbour?
+    categories:
+    - id: kind
+      label: Kind
+    - id: unkind
+      label: Not kind
+    items:
+    - id: seat
+      text: Offer your guest a seat
+      category: kind
+      feedback: A seat helps them rest.
+    - id: loud
+      text: Bang on the neighbour's wall
+      category: unkind
+      feedback: Noise can upset a neighbour.
+    - id: hello
+      text: Greet your neighbour
+      category: kind
+      feedback: A greeting is friendly.
+    - id: hide
+      text: Hide from your guest all day
+      category: unkind
+      feedback: Your guest may feel unwelcome.
+    hint: 'Ask: would this make them feel cared for?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A guest arrives while you are playing. What is a kind act?
+    options:
+    - id: greet
+      text: Stop, greet them and offer a seat.
+      correct: true
+      feedback: Yes. It helps them feel welcome.
+    - id: ignore
+      text: Keep playing and say nothing.
+      feedback: A guest may feel unnoticed.
+    - id: toys
+      text: Ask them what they brought you.
+      feedback: That is about what you get, not about kindness.
+    reason:
+      prompt: Why is this kind?
+      options:
+      - id: welcome
+        text: It makes the guest feel cared for.
+        correct: true
+        feedback: Yes. Kindness looks after others.
+      - id: pay
+        text: The guest must give you something.
+        feedback: Kindness does not ask for payment.
+    unsure: What helps a visitor feel welcome?
+    hint: Start with a greeting.
+    retry:
+      prompt: Your neighbour is resting. What is kind?
+      options:
+      - id: quiet
+        text: Play quietly near their door.
+        correct: true
+        feedback: Yes. It lets them rest.
+      - id: drum
+        text: Play the drums by their wall.
+        feedback: That may wake them.
+recall:
+- id: hd-g03.u7.l27.r1
+  q: Who does the report say a believer is kind to?
+  a: A neighbour and a guest.
+- id: hd-g03.u7.l27.r2
+  q: Name one kind act.
+  a: Greet them or offer a seat.
+paper:
+  title: Two kind acts
+  text: Draw one kind act for a neighbour. Draw one for a guest. Ask a grown-up which you can try.

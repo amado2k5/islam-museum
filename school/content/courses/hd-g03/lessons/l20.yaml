@@ -1,0 +1,162 @@
+id: hd-g03.u5.l20
+unit: hd-g03.u5
+number: 20
+slug: one-safe-way-to-help
+title: The big broom
+question: What is one safe way to help?
+outcome:
+  id: hd-g03.u5.o4
+  can: choose help that is safe and ask a grown-up when the job is too big
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: need
+  term: need
+  plain: something a person really has to have
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-2442-g03
+steps:
+- id: open
+  title: Glass on the floor
+  minutes: 2
+  blocks:
+  - type: story
+    text: A glass jar breaks on the kitchen floor. Rayan sees sharp bits. A broom and dustpan stand by the wall. Rayan wants to help. He is eight. He does not touch the glass. He calls, "Can a grown-up come, please?"
+  - type: figure
+    asset: is-g03-broom
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why does Rayan call a grown-up?
+    options:
+    - id: sharp
+      text: The glass is sharp and not safe.
+      correct: true
+      feedback: Yes. Sharp glass is a job for a grown-up.
+    - id: lazy
+      text: He does not want to help anyone.
+      feedback: He wants to help. He chose a safe way.
+    - id: broom
+      text: The broom is too pretty to use.
+      feedback: The broom is fine. Think about the floor.
+    unsure: Look at what is on the floor.
+    hint: Sharp bits can cut.
+- id: read
+  title: Read about helping
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *need* is something that really has to be done. Some needs are too big or unsafe for one child. A *report* about helping comes from Abdullah ibn Umar. He told what Prophet Muhammad said.
+
+
+      You can still help in a safe way. You can watch, call, or fetch something light. A grown-up does the hard part.'
+  - type: source
+    ref: h:bukhari-2442-g03
+    teach_heading: Helping a brother
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother, Allah helps him.
+    applies: Helping does not mean doing everything alone. Fetching a grown-up is help too.
+  - type: gloss
+    term: need
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Lina sees a little boy cry by the climbing frame.
+    moves:
+    - label: Is it safe?
+      text: The frame is high. Lina should not climb after him.
+    - label: Get help
+      text: She tells the teacher and waits close by.
+- id: picture
+  title: Four safe steps
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows a safe way to help. It has four steps. A grown-up is part of it.
+  - type: figure
+    asset: hd-g03-u5-safe-strip
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each job. Can a child do it alone, or ask first?
+    categories:
+    - id: me
+      label: I can do this
+    - id: ask
+      label: Ask a grown-up first
+    items:
+    - id: crayon
+      text: Pick up crayons
+      category: me
+      feedback: Crayons are safe to pick up.
+    - id: glass
+      text: Pick up broken glass
+      category: ask
+      feedback: Sharp glass can cut. A grown-up helps.
+    - id: table
+      text: Wipe a small spill of water
+      category: me
+      feedback: A small spill is a safe job.
+    - id: pan
+      text: Move a hot pan
+      category: ask
+      feedback: Hot things can burn. Ask a grown-up.
+    hint: 'Think: could this hurt me?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Zara sees a heavy box that someone needs moved. What is a safe way to help?
+    options:
+    - id: ask
+      text: Ask a grown-up, then help in a small way.
+      correct: true
+      feedback: Yes. She helps and stays safe.
+    - id: alone
+      text: Lift the heavy box all by herself.
+      feedback: The box is heavy. She might get hurt.
+    - id: leave
+      text: Walk past and tell nobody.
+      feedback: Then the need is not met. A grown-up could help.
+    reason:
+      prompt: Why ask a grown-up?
+      options:
+      - id: big
+        text: The job is too big for one child.
+        correct: true
+        feedback: Yes. Asking is a safe way to help.
+      - id: rule
+        text: Children must never help at all.
+        feedback: Children can help. Some jobs need a grown-up too.
+    unsure: Is the box light or heavy?
+    hint: When help is too big, who can join?
+    retry:
+      prompt: A cat toy is stuck up a tall shelf. What is safe?
+      options:
+      - id: call
+        text: Ask a grown-up to reach it.
+        correct: true
+        feedback: Yes. That keeps you safe.
+      - id: climb
+        text: Climb on a chair alone to reach it.
+        feedback: You could fall. Ask for help instead.
+recall:
+- id: hd-g03.u5.l20.r1
+  q: What do you do when help is too big?
+  a: Ask a grown-up.
+- id: hd-g03.u5.l20.r2
+  q: Is asking a grown-up a way to help?
+  a: Yes. It helps the need get met safely.
+paper:
+  title: My safe helper
+  text: Draw one job that needs a grown-up. Draw what a child can do. Write one sentence about each.

@@ -1,0 +1,162 @@
+id: hd-g03.u8.l29
+unit: hd-g03.u8
+number: 29
+slug: mark-the-teller
+title: Mark the teller
+question: Which part is the teller?
+outcome:
+  id: hd-g03.u8.o1
+  can: mark the narrator on a report card
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+- id: teaching
+  term: teaching
+  plain: the message the report teaches
+sources:
+- h:bukhari-13-g03
+steps:
+- id: open
+  title: Crayons on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Iman has a box of crayons on the table. She takes two out. Her card shows a report. "I will mark the teller in one colour," she says. "I will mark the teaching in another." She holds the crayon over the name.
+  - type: figure
+    asset: is-g03-crayons
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What will Iman mark in the first colour?
+    options:
+    - id: teller
+      text: The person who told the report.
+      correct: true
+      feedback: Yes. She says she marks the teller.
+    - id: box
+      text: The crayon box.
+      feedback: She marks the card, not the box.
+    - id: table
+      text: The table.
+      feedback: The card is what she marks.
+    unsure: Read what she says about colour one.
+    hint: It is the one who told it.
+- id: read
+  title: Find the teller
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *narrator* is the Companion who told a report. The *teaching* is the message. To find the narrator, look for the name of a person. It is often said first.
+
+
+      A card can have two parts. One part shows a name. The other shows a message. Read both parts before you mark. The name may be long, so read it slowly. Take your time and look again.'
+  - type: source
+    ref: h:bukhari-13-g03
+    teach_heading: A report card
+    teach: Anas ibn Malik told it. Prophet Muhammad taught what true faith includes. You want for your brother what you want yourself.
+    applies: On this card, the name is the narrator. The rest is the teaching.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: teaching
+  - type: example
+    title: Watch how
+    setup: Iman looks at her card.
+    moves:
+    - label: Look for a name
+      text: She finds Anas ibn Malik.
+    - label: Mark it
+      text: She colours the name and writes "teller".
+- id: picture
+  title: Two parts
+  minutes: 2
+  blocks:
+  - type: text
+    text: Look at the two cards. They show the two parts of a report.
+  - type: figure
+    asset: hd-g03-u8-mark-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each part of the card.
+    categories:
+    - id: teller
+      label: Teller
+    - id: teach
+      label: Teaching
+    items:
+    - id: anas
+      text: Anas ibn Malik
+      category: teller
+      feedback: This is the person who told it.
+    - id: want
+      text: Want for your brother what you want
+      category: teach
+      feedback: This is the message.
+    - id: faith
+      text: True faith includes this wish
+      category: teach
+      feedback: This is part of the message.
+    - id: comp
+      text: The Companion who told it
+      category: teller
+      feedback: This describes the narrator.
+    hint: Is it a person, or a message?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: 'A card says: "Abu Hurayrah told it. A good word is charity." Which part is the narrator?'
+    options:
+    - id: abu
+      text: Abu Hurayrah
+      correct: true
+      feedback: Yes. He is the one who told it.
+    - id: word
+      text: A good word
+      feedback: That is in the teaching.
+    - id: char
+      text: Charity
+      feedback: That is also in the teaching.
+    reason:
+      prompt: Why is it the narrator?
+      options:
+      - id: told
+        text: It names who told the report.
+        correct: true
+        feedback: Yes. The narrator is the teller.
+      - id: long
+        text: It is the longest part.
+        feedback: Length does not tell you who spoke.
+    unsure: Which part is a person?
+    hint: Look for a name.
+    retry:
+      prompt: 'A card says: "Jabir ibn Abdullah told it. Every good deed is charity." Who is the narrator?'
+      options:
+      - id: jab
+        text: Jabir ibn Abdullah
+        correct: true
+        feedback: Yes. That is the teller.
+      - id: deed
+        text: Every good deed
+        feedback: That is the teaching.
+recall:
+- id: hd-g03.u8.l29.r1
+  q: What do you look for to find the narrator?
+  a: The name of the person who told it.
+- id: hd-g03.u8.l29.r2
+  q: Who told the report about wanting good for others?
+  a: Anas ibn Malik.
+paper:
+  title: Mark a card
+  text: Copy the card about Anas ibn Malik. Circle the teller. Write "teller" beside it.

@@ -1,0 +1,278 @@
+id: hd-g03.u7
+number: 7
+slug: unit-7
+title: Caring together
+question: How are Muslims like one body?
+intro: You read about one body and about sharing. You care for guests and neighbours. Care reaches beyond your own home.
+lessons:
+- hd-g03.u7.l25
+- hd-g03.u7.l26
+- hd-g03.u7.l27
+- hd-g03.u7.l28
+likely_error: Thinking care stops at our own home.
+repair: Care reaches neighbours and others.
+summary_points:
+- Believers care like one body.
+- Al-Numan ibn Bashir told the report about one body.
+- A believer is kind to a neighbour and a guest.
+- The Ashari families shared food equally.
+key_visual: hd-g03-u7-share-strip
+handout:
+  title: One cloth, equal bowls
+  task: Draw one cloth. Draw bowls with equal amounts. Write who shares them and why it is kind.
+  needs: Paper and coloured pencils.
+investigation:
+  id: hd-g03.u7.inv
+  title: A sharing picture
+  minutes: 15
+  brief: Some families put their food together. Make a picture of fair sharing.
+  steps:
+  - id: read
+    title: The sharing
+    minutes: 5
+    blocks:
+    - type: story
+      text: The Ashari families had little food. They put it all on one cloth. Then they measured it equally.
+    - type: order
+      id: steps
+      evidence: guided
+      prompt: Put their actions in order.
+      items:
+      - id: short
+        text: Food ran short.
+      - id: cloth
+        text: They put it on one cloth.
+      - id: measure
+        text: They measured it equally.
+      orders:
+      - - short
+        - cloth
+        - measure
+      why: First the need, then one cloth, then equal measures.
+      hint: What came first?
+  - id: draw
+    title: Draw it
+    minutes: 10
+    blocks:
+    - type: text
+      text: Draw one cloth and several bowls. Fill each bowl the same. Then tell how care can reach a neighbour.
+    - type: teachback
+      id: tell
+      prompt: Tell or write about your sharing picture.
+      model: The bowls are equal. Everyone gets the same share. Care can reach a neighbour too.
+      criteria:
+      - It says the shares are equal.
+      - It names who shares.
+      - It shows care beyond one home.
+  product: A sharing picture with one cloth and equal bowls.
+  self_check:
+  - All my bowls are equal.
+  - My picture shows one cloth.
+  - I can say why sharing is kind.
+  paper: Draw the cloth and bowls on paper.
+checks:
+  a:
+    id: hd-g03.u7.ca
+    title: Check A
+    items:
+    - id: hd-g03.u7.ca.1
+      goal: hd-g03.u7.o1
+      kind: recall
+      rationale: Recall of the one body picture.
+      type: choice
+      prompt: What happens when one part of a body hurts?
+      options:
+      - id: all
+        text: The whole body feels it.
+        correct: true
+        feedback: Yes. That is the report.
+      - id: none
+        text: Nobody feels it.
+        feedback: The report says the body feels it.
+      - id: one
+        text: Only the sore part ever knows.
+        feedback: The whole body feels it.
+      unsure: Think of the toe.
+      hint: Other parts join in.
+    - id: hd-g03.u7.ca.2
+      goal: hd-g03.u7.o3
+      kind: meaning
+      rationale: Meaning of kind to a guest.
+      type: choice
+      prompt: What is a guest?
+      options:
+      - id: visit
+        text: A person who comes to visit
+        correct: true
+        feedback: Yes. A guest visits.
+      - id: near
+        text: Only a person who lives next door
+        feedback: That is a neighbour.
+      - id: book
+        text: A kind of book
+        feedback: A guest is a person.
+      unsure: Think of who knocks on a visit.
+      hint: A cousin who visits is one.
+    - id: hd-g03.u7.ca.3
+      goal: hd-g03.u7.o2
+      kind: source
+      rationale: Using the report to name the narrator.
+      show: h:bukhari-6011-g03
+      type: choice
+      prompt: Who told this report?
+      options:
+      - id: nu
+        text: Al-Numan ibn Bashir
+        correct: true
+        feedback: Yes. He is the narrator.
+      - id: abs
+        text: Abu Shurayh al-Adawi
+        feedback: He told about guests and neighbours.
+      - id: anas
+        text: Anas ibn Malik
+        feedback: He told a different report.
+      unsure: Look for the name on the report.
+      hint: Think of the sore part and the whole body.
+    - id: hd-g03.u7.ca.4
+      goal: hd-g03.u7.o4
+      kind: apply
+      rationale: Applying equal sharing.
+      type: choice
+      prompt: Four children have eight plums. What is equal?
+      options:
+      - id: two
+        text: Two plums for each child
+        correct: true
+        feedback: Yes. Each gets the same.
+      - id: one
+        text: Eight plums for one child
+        feedback: Three children get none.
+      - id: mix
+        text: Five for one and one for each other
+        feedback: That is not the same for all.
+      unsure: Give each the same number.
+      hint: Split eight into four parts.
+    - id: hd-g03.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer to care beyond home.
+      type: choice
+      prompt: A family nearby has a broken window in the rain. What shows care?
+      options:
+      - id: tell
+        text: Tell a grown-up so someone can help.
+        correct: true
+        feedback: Yes. Care reaches neighbours.
+      - id: not
+        text: Say it is not our home.
+        feedback: Care reaches beyond our home.
+      - id: look
+        text: Stare and walk away.
+        feedback: That does not help.
+      unsure: Who can help them?
+      hint: Children can tell a grown-up.
+  b:
+    id: hd-g03.u7.cb
+    title: Check B
+    items:
+    - id: hd-g03.u7.cb.1
+      goal: hd-g03.u7.o3
+      kind: recall
+      rationale: Recall of the two people the report names.
+      type: choice
+      prompt: A believer is kind to a guest and to whom?
+      options:
+      - id: neigh
+        text: A neighbour
+        correct: true
+        feedback: Yes. The report names both.
+      - id: self
+        text: Only himself
+        feedback: The report speaks of others.
+      - id: 'no'
+        text: Nobody else
+        feedback: It names a neighbour too.
+      unsure: Who lives near you?
+      hint: Think about the two doors.
+    - id: hd-g03.u7.cb.2
+      goal: hd-g03.u7.o1
+      kind: meaning
+      rationale: Meaning of care like one body.
+      type: choice
+      prompt: What does "care like one body" mean?
+      options:
+      - id: notice
+        text: We notice when another is hurt and care.
+        correct: true
+        feedback: Yes. That is the meaning.
+      - id: same
+        text: Everyone must look the same.
+        feedback: It is about care, not looks.
+      - id: sit
+        text: Everyone sits together all day.
+        feedback: Sitting is not the meaning.
+      unsure: Think of the sore toe.
+      hint: The hands care for the toe.
+    - id: hd-g03.u7.cb.3
+      goal: hd-g03.u7.o4
+      kind: source
+      rationale: Using the sharing report.
+      show: h:bukhari-2486-g03
+      type: choice
+      prompt: What did these families do with their food?
+      options:
+      - id: cloth
+        text: Put it on one cloth and measured it equally
+        correct: true
+        feedback: Yes. That is the report.
+      - id: hide
+        text: Hid it in separate homes
+        feedback: The report says they shared.
+      - id: sell
+        text: Sold it all
+        feedback: The report speaks of sharing.
+      unsure: Think of the big cloth.
+      hint: They shared the food.
+    - id: hd-g03.u7.cb.4
+      goal: hd-g03.u7.o2
+      kind: apply
+      rationale: Finding a narrator on a new card.
+      type: choice
+      prompt: 'A card says: "Al-Numan ibn Bashir told it: care like one body." Which is the narrator?'
+      options:
+      - id: nu
+        text: Al-Numan ibn Bashir
+        correct: true
+        feedback: Yes. A name marks the teller.
+      - id: care
+        text: Care like one body
+        feedback: That is the teaching.
+      - id: card
+        text: The card
+        feedback: The card holds the words.
+      unsure: Who told it?
+      hint: Find the name.
+    - id: hd-g03.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer of care to a new child.
+      type: choice
+      prompt: A new child sits alone at lunch. What is caring?
+      options:
+      - id: join
+        text: Ask if they want to sit with you.
+        correct: true
+        feedback: Yes. You notice and care.
+      - id: wait
+        text: Wait until they make a friend alone.
+        feedback: You could help them feel welcome.
+      - id: stare
+        text: Watch and say nothing.
+        feedback: Staring may feel unkind.
+      unsure: How might they feel?
+      hint: A kind question helps.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

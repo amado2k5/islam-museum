@@ -1,0 +1,155 @@
+id: hd-g03.u7.l28
+unit: hd-g03.u7
+number: 28
+slug: sharing-on-one-cloth
+title: One cloth, equal bowls
+question: What did some families do when food ran short?
+outcome:
+  id: hd-g03.u7.o4
+  can: retell how the Ashari families shared their food
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+sources:
+- h:bukhari-2486-g03
+steps:
+- id: open
+  title: Bowls on a cloth
+  minutes: 2
+  blocks:
+  - type: story
+    text: A large plain cloth lies on the ground. Many small bowls sit on it. Every bowl holds the same amount. Hamza asks, "Why are they all the same?" His teacher says, "Some families shared like this long ago." Hamza leans closer to see.
+  - type: figure
+    asset: hd-g03-sharing-cloth
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you notice about the bowls?
+    options:
+    - id: same
+      text: They are equal.
+      correct: true
+      feedback: Yes. Each holds the same amount.
+    - id: one
+      text: There is only one bowl.
+      feedback: There are many bowls on the cloth.
+    - id: big
+      text: One bowl is far bigger.
+      feedback: The story says each holds the same.
+    unsure: Read the third sentence again.
+    hint: It tells about every bowl.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *report* tells what happened. Abu Musa al-Ashari is its *narrator*, the Companion who told it. He told about some families called the Ashari families.
+
+
+      Sharing can feel hard when there is little. The report shows one fair way. Each share is measured. Then nobody is left with an empty bowl. Think about who needs a share. Look at the picture of equal bowls.'
+  - type: source
+    ref: h:bukhari-2486-g03
+    teach_heading: Sharing when food ran short
+    teach: The Ashari families shared food when it ran short. They put it on one cloth. They measured it out equally. Prophet Muhammad praised them.
+    applies: They did not keep food to one home. They shared it with each other.
+  - type: gloss
+    term: report
+  - type: gloss
+    term: narrator
+  - type: example
+    title: Watch how
+    setup: Think of a class with a few crackers.
+    moves:
+    - label: Put together
+      text: All the crackers go on one tray.
+    - label: Share equally
+      text: Each child gets the same number.
+- id: picture
+  title: The story in order
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows the story in order. Start at number one.
+  - type: figure
+    asset: hd-g03-u7-share-strip
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these actions in order for a class picnic.
+    items:
+    - id: few
+      text: There is not much fruit.
+    - id: tray
+      text: Everyone puts fruit on one tray.
+    - id: count
+      text: Someone shares it out equally.
+    - id: eat
+      text: Each child eats a fair share.
+    orders:
+    - - few
+      - tray
+      - count
+      - eat
+    why: First there is a need. Then the fruit is put together, shared, and eaten.
+    hint: Start with why they share.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Six friends have a few grapes. What is like the Ashari families?
+    options:
+    - id: share
+      text: Put them together and share them equally.
+      correct: true
+      feedback: Yes. That is sharing like the families did.
+    - id: keep
+      text: Each keeps their own, even if some have none.
+      feedback: Then some go without. The families shared.
+    - id: big
+      text: The biggest child takes most.
+      feedback: That is not equal.
+    reason:
+      prompt: Why is that fair?
+      options:
+      - id: same
+        text: Everyone gets the same share.
+        correct: true
+        feedback: Yes. They measured it out equally.
+      - id: loud
+        text: The loudest gets more.
+        feedback: Loudness does not make a fair share.
+    unsure: How did the families divide their food?
+    hint: They measured it equally.
+    retry:
+      prompt: Three children have six crayons to share. What fits?
+      options:
+      - id: two
+        text: Each child gets two crayons.
+        correct: true
+        feedback: Yes. That is equal.
+      - id: one
+        text: One child keeps all six.
+        feedback: Then others have none.
+recall:
+- id: hd-g03.u7.l28.r1
+  q: Where did the families put the food?
+  a: On one cloth.
+- id: hd-g03.u7.l28.r2
+  q: What did Prophet Muhammad do?
+  a: He praised them.
+paper:
+  title: Sharing picture
+  text: Draw one cloth with equal bowls on it. Write one sentence about what the families did.

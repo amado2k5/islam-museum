@@ -1,0 +1,155 @@
+id: hd-g03.u8.l32
+unit: hd-g03.u8
+number: 32
+slug: share-one-teaching
+title: Share one teaching
+question: Can you share one teaching carefully?
+outcome:
+  id: hd-g03.u8.o4
+  can: write two sentences that say who told a report and what it teaches
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: teaching
+  term: teaching
+  plain: the message the report teaches
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+sources:
+- h:bukhari-6021-g03
+steps:
+- id: open
+  title: A letter to answer
+  minutes: 2
+  blocks:
+  - type: story
+    text: Zahra finds a folded letter from her cousin. It asks, "What did you learn this week?" Zahra picks up her pencil. She wants to share one teaching. She does not remember every word. "I can still do it well," she says.
+  - type: figure
+    asset: hd-g03-letter
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can Zahra do if she forgets exact words?
+    options:
+    - id: own
+      text: Say the message in her own words.
+      correct: true
+      feedback: Yes. That keeps the meaning.
+    - id: made
+      text: Make up a new teaching.
+      feedback: That would not be what the report says.
+    - id: stop
+      text: Never share anything.
+      feedback: She can share carefully.
+    unsure: Think about what the report teaches.
+    hint: Exact words are not needed.
+- id: read
+  title: Two parts to share
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'To share carefully, give two things. First say the *narrator*, who told it. Then say the *teaching*, its message. If you are not sure, check the card or ask a grown-up.
+
+
+      You can write on paper or say it aloud. Keep it short and true. A short note can still be careful. If a friend asks where it is from, you can say al-Bukhari''s book. You do not need to hurry. Read your note once. Check the teller name.'
+  - type: source
+    ref: h:bukhari-6021-g03
+    teach_heading: The report to share
+    teach: Jabir ibn Abdullah told that Prophet Muhammad said every good deed is charity.
+    applies: You could share this teaching in two short sentences.
+  - type: gloss
+    term: teaching
+  - type: gloss
+    term: narrator
+  - type: example
+    title: Watch how
+    setup: Zahra writes back.
+    moves:
+    - label: Who told it
+      text: '"Jabir ibn Abdullah told this report."'
+    - label: What it teaches
+      text: '"Every good deed is charity."'
+- id: picture
+  title: Steps to follow
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows what to do. There are two sentences and one check.
+  - type: figure
+    asset: hd-g03-u8-share-two-strip
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the sharing steps in order.
+    items:
+    - id: find
+      text: Look at the report card.
+    - id: who
+      text: Say who told it.
+    - id: what
+      text: Say the teaching your way.
+    - id: check
+      text: Read it back to check.
+    orders:
+    - - find
+      - who
+      - what
+      - check
+    why: You look first, then say the teller, the teaching, and check.
+    hint: What do you need before you write?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which note shares a teaching carefully?
+    options:
+    - id: full
+      text: '"Jabir ibn Abdullah told it. Every good deed is charity."'
+      correct: true
+      feedback: Yes. It names the teller and the teaching.
+    - id: noname
+      text: '"Somebody said something nice once."'
+      feedback: No teller and no clear message are given.
+    - id: change
+      text: '"Jabir ibn Abdullah told it. Only coins are charity."'
+      feedback: The name is right, but the message changed.
+    reason:
+      prompt: Why is it careful?
+      options:
+      - id: both
+        text: It has a teller and the true teaching.
+        correct: true
+        feedback: Yes. Both parts are there.
+      - id: long
+        text: It is the longest note.
+        feedback: A short note can be careful too.
+    unsure: Does it name a teller and keep the message?
+    hint: Look for two parts.
+    retry:
+      prompt: Which note is careful?
+      options:
+      - id: nu
+        text: '"Al-Numan ibn Bashir told it. Believers care like one body."'
+        correct: true
+        feedback: Yes. It has both parts.
+      - id: loud
+        text: '"Everyone says be nice, so it is a report."'
+        feedback: That has no teller and no place to find it.
+recall:
+- id: hd-g03.u8.l32.r1
+  q: What two things do you share?
+  a: Who told it and what it teaches.
+- id: hd-g03.u8.l32.r2
+  q: What if you are unsure?
+  a: Check, or ask a grown-up.
+paper:
+  title: My two sentences
+  text: Pick one report you know. Write who told it. Then write the teaching in your own words.

@@ -1,0 +1,162 @@
+id: hd-g03.u6.l22
+unit: hd-g03.u6
+number: 22
+slug: who-told-about-a-load
+title: The donkey with baskets
+question: Who told about helping someone with their load?
+outcome:
+  id: hd-g03.u6.o2
+  can: name Abu Hurayrah as the narrator of the report about helping with a load
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+- id: charity
+  term: charity
+  plain: a good gift or good deed for others
+sources:
+- h:bukhari-2989-g03
+steps:
+- id: open
+  title: A load on the path
+  minutes: 2
+  blocks:
+  - type: story
+    text: A calm grey donkey carries two baskets on a sandy path. A girl with a big bag walks beside it. Her bag keeps slipping off her shoulder. Idris sees this. He asks, "May I carry one end with you?" She smiles and says yes.
+  - type: figure
+    asset: hd-g03-donkey-load
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What problem does the girl have?
+    options:
+    - id: bag
+      text: Her big bag keeps slipping.
+      correct: true
+      feedback: Yes. Her load is hard to hold.
+    - id: donkey
+      text: Her donkey is lost.
+      feedback: The donkey is right on the path. Look at her bag.
+    - id: hungry
+      text: She is hungry.
+      feedback: The story does not say that. Look at what slips.
+    unsure: What keeps moving off her shoulder?
+    hint: It is something she carries.
+- id: read
+  title: Meet the narrator
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *narrator* is the Companion who told a report. A Companion met Prophet Muhammad and believed in him. *Charity* is a good deed or gift for others. Today you learn who told about helping with a load.
+
+
+      The name Abu Hurayrah appears on the report card. Look for it, then read what he told. You will meet his name again in this course.'
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: Who told it
+    teach: Abu Hurayrah is the narrator. He told that Prophet Muhammad taught small good acts are charity. Helping someone with their load counts.
+    applies: Idris did a small good act. It was a way to help with a load.
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: charity
+  - type: example
+    title: Watch how
+    setup: Sara reads the report card.
+    moves:
+    - label: Teller
+      text: She points to the name Abu Hurayrah.
+    - label: Teaching
+      text: She says, "Helping with a load is charity."
+- id: picture
+  title: Two cards
+  minutes: 2
+  blocks:
+  - type: text
+    text: Here are two cards. One names the teller. The other shows the teaching.
+  - type: figure
+    asset: hd-g03-u6-load-cards
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each card. Teller or teaching?
+    categories:
+    - id: teller
+      label: The teller
+    - id: teach
+      label: The teaching
+    items:
+    - id: abu
+      text: Abu Hurayrah
+      category: teller
+      feedback: This is the narrator's name.
+    - id: load
+      text: Helping with a load is charity
+      category: teach
+      feedback: This is what the report teaches.
+    - id: word
+      text: A good word is charity
+      category: teach
+      feedback: This is also part of the teaching.
+    - id: told
+      text: He passed it on
+      category: teller
+      feedback: This speaks of the person who told it.
+    hint: Names and telling belong with the teller.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who told the report about helping someone with their load?
+    options:
+    - id: abu
+      text: Abu Hurayrah
+      correct: true
+      feedback: Yes. He is the narrator of this report.
+    - id: anas
+      text: Anas ibn Malik
+      feedback: Anas told another report. Look at the teller card.
+    - id: idris
+      text: Idris
+      feedback: Idris is in the story. He did not tell the report.
+    reason:
+      prompt: What did he do?
+      options:
+      - id: told
+        text: He told what Prophet Muhammad taught.
+        correct: true
+        feedback: Yes. A narrator passes it on.
+      - id: made
+        text: He made up a new rule.
+        feedback: The narrator did not invent it. He told it.
+    unsure: Which name was on the teller card?
+    hint: Think of the report about small good acts.
+    retry:
+      prompt: You see the words "Abu Hurayrah told it." What is Abu Hurayrah?
+      options:
+      - id: nar
+        text: The narrator
+        correct: true
+        feedback: Yes. He told it.
+      - id: load
+        text: The load
+        feedback: A load is something carried. This is a person.
+recall:
+- id: hd-g03.u6.l22.r1
+  q: Who told about helping with a load?
+  a: Abu Hurayrah.
+- id: hd-g03.u6.l22.r2
+  q: What did the report call that help?
+  a: Charity.
+paper:
+  title: A load to share
+  text: Draw two children carrying something together. Write the narrator under it. Write one sentence about the teaching.

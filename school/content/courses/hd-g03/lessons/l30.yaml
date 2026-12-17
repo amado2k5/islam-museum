@@ -1,0 +1,162 @@
+id: hd-g03.u8.l30
+unit: hd-g03.u8
+number: 30
+slug: mark-the-message
+title: Mark the teaching
+question: Which part is the teaching?
+outcome:
+  id: hd-g03.u8.o2
+  can: say the message of a report in their own words
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: teaching
+  term: teaching
+  plain: the message the report teaches
+- id: narrator
+  term: narrator
+  plain: the Companion who told a report
+sources:
+- h:bukhari-2989-g03
+steps:
+- id: open
+  title: A card with two boxes
+  minutes: 2
+  blocks:
+  - type: story
+    text: A donkey with two baskets walks on a path. Karim draws it on his report card. Under it he writes a name. "That is who told it," he says. "Now what did it teach?" He taps the second box with his pencil.
+  - type: figure
+    asset: hd-g03-donkey-load
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What goes in the second box?
+    options:
+    - id: msg
+      text: The message of the report.
+      correct: true
+      feedback: Yes. The second box is for the teaching.
+    - id: name
+      text: Karim's own name.
+      feedback: Karim asks what it taught.
+    - id: path
+      text: The colour of the path.
+      feedback: The box is about the report.
+    unsure: Read Karim's question.
+    hint: He asks what it taught.
+- id: read
+  title: Find the message
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'The *teaching* is the message of the report. A *narrator* is the Companion who told it. You do not need exact words. Say the message in your own plain words.
+
+
+      Read the whole report first. Then close your eyes and remember the main idea. Now say it simply. Check that the meaning did not change. A grown-up can listen to you. Short words are fine for this.'
+  - type: source
+    ref: h:bukhari-2989-g03
+    teach_heading: The message
+    teach: Abu Hurayrah told it. Prophet Muhammad taught that small good acts are charity. Helping with a load and a good word both count.
+    applies: 'Your own words could be: small kind acts count as charity.'
+  - type: gloss
+    term: teaching
+  - type: gloss
+    term: narrator
+  - type: example
+    title: Watch how
+    setup: Karim says the teaching.
+    moves:
+    - label: Read the report
+      text: He reads about loads and good words.
+    - label: Say it his way
+      text: '"Small kind acts are a gift to others."'
+- id: picture
+  title: Read, find, say
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows three steps. The last step uses your own words.
+  - type: figure
+    asset: hd-g03-u8-message-strip
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each sentence. Does it keep the same message?
+    categories:
+    - id: same
+      label: Same message
+    - id: change
+      label: Changed message
+    items:
+    - id: a
+      text: Small kind acts are charity.
+      category: same
+      feedback: This keeps the meaning.
+    - id: b
+      text: Only money is charity.
+      category: change
+      feedback: The report includes a good word.
+    - id: c
+      text: Helping someone carry things counts.
+      category: same
+      feedback: This matches the report.
+    - id: d
+      text: Good words do not count.
+      category: change
+      feedback: The report says a good word counts.
+    hint: Compare each sentence with the report.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence is the teaching in your own words?
+    options:
+    - id: small
+      text: Little kind acts, even words, are charity.
+      correct: true
+      feedback: Yes. It keeps the message.
+    - id: name
+      text: Abu Hurayrah told it.
+      feedback: That tells the teller, not the teaching.
+    - id: big
+      text: Only big gifts are charity.
+      feedback: That changes the message.
+    reason:
+      prompt: Why is it a good way to say it?
+      options:
+      - id: keep
+        text: It keeps the meaning in plain words.
+        correct: true
+        feedback: Yes. That is enough.
+      - id: exact
+        text: It uses every word exactly.
+        feedback: Sharing does not need exact words.
+    unsure: Which one says what we learn?
+    hint: Look for the message, not the name.
+    retry:
+      prompt: A report says every good deed is charity. Say it your way.
+      options:
+      - id: 'yes'
+        text: Any good thing you do for others counts.
+        correct: true
+        feedback: Yes. It keeps the meaning.
+      - id: 'no'
+        text: Only one deed a year counts.
+        feedback: That changes the meaning.
+recall:
+- id: hd-g03.u8.l30.r1
+  q: What is the teaching of a report?
+  a: Its message.
+- id: hd-g03.u8.l30.r2
+  q: Must you use exact words?
+  a: No. Keep the message in your own words.
+paper:
+  title: Your own words
+  text: Write the teller name. Under it, write the teaching in one sentence of your own.

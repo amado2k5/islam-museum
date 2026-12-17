@@ -1,0 +1,162 @@
+id: hd-g03.u7.l25
+unit: hd-g03.u7
+number: 25
+slug: what-one-body-feels
+title: The sore toe
+question: What does one body feel?
+outcome:
+  id: hd-g03.u7.o1
+  can: say that believers care for each other like one body
+minutes: 9
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: believer
+  term: believer
+  plain: a person who believes in Allah
+- id: report
+  term: report
+  plain: words passed on about what was said or done
+sources:
+- h:bukhari-6011-g03
+steps:
+- id: open
+  title: A sore toe
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sana bumps her toe on a chair. Her hands hold the toe. Her eyes look down to check it. She hops to the quiet corner. She sits on a cushion by the window. "Ouch," she says. Her whole self is busy with one small toe.
+  - type: figure
+    asset: is-g03-quiet-corner
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What happens when Sana bumps her toe?
+    options:
+    - id: all
+      text: Other parts of her help the sore toe.
+      correct: true
+      feedback: Yes. Her hands, eyes and legs all join in.
+    - id: toe
+      text: Only the toe does anything.
+      feedback: Look again. Her hands and eyes help too.
+    - id: none
+      text: Nothing in her changes.
+      feedback: She hops and holds it. Much changes.
+    unsure: Think about her hands and eyes.
+    hint: More than the toe is busy.
+- id: read
+  title: Read the report
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A *believer* is a person who believes in Allah. A *report* compares believers to one body. Al-Numan ibn Bashir told it. It tells what Prophet Muhammad said.
+
+
+      Think how your own body works together. Your eyes, hands and feet help each other. The report uses this picture for believers. It helps us understand caring. Look for the part that hurts.'
+  - type: source
+    ref: h:bukhari-6011-g03
+    teach_heading: One body
+    teach: Prophet Muhammad said believers care like one body. When one part hurts, the whole body feels it.
+    applies: So a believer notices when another is hurting. Then they can care.
+  - type: gloss
+    term: believer
+  - type: gloss
+    term: report
+  - type: example
+    title: Watch how
+    setup: Ilyas sees a classmate with a cut knee.
+    moves:
+    - label: Notice
+      text: He sees that his classmate is hurting.
+    - label: Care
+      text: He tells the teacher and stays close.
+- id: picture
+  title: Care from every part
+  minutes: 2
+  blocks:
+  - type: text
+    text: The picture shows a sore toe in the middle. Other parts join to care for it.
+  - type: figure
+    asset: hd-g03-u7-body-ring
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort each act. Is it like one body caring?
+    categories:
+    - id: care
+      label: Like one body
+    - id: not
+      label: Not like one body
+    items:
+    - id: ask
+      text: Ask a sad friend if they want company
+      category: care
+      feedback: You notice and care.
+    - id: ignore
+      text: Walk past a friend who fell
+      category: not
+      feedback: Nobody notices the hurt part.
+    - id: help
+      text: Fetch a grown-up for a hurt classmate
+      category: care
+      feedback: You get help for them.
+    - id: laugh
+      text: Laugh at someone who bumps a knee
+      category: not
+      feedback: Laughing does not care for the hurt.
+    hint: 'Ask: does this notice the hurt and help?'
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A boy in your class cannot find his glasses and is upset. What is like one body?
+    options:
+    - id: look
+      text: Help look for them and tell the teacher.
+      correct: true
+      feedback: Yes. You care about his trouble.
+    - id: his
+      text: Say it is only his problem.
+      feedback: In one body, each part cares.
+    - id: play
+      text: Play on and look away.
+      feedback: That does not notice his trouble.
+    reason:
+      prompt: Why does this fit the report?
+      options:
+      - id: feel
+        text: Care reaches the one who hurts.
+        correct: true
+        feedback: Yes. Believers care like one body.
+      - id: win
+        text: You may get a prize.
+        feedback: The report speaks of care, not prizes.
+    unsure: Who notices and helps?
+    hint: One part hurts, the others help.
+    retry:
+      prompt: A girl is sad because her model broke. What fits?
+      options:
+      - id: sit
+        text: Sit with her and offer to help fix it.
+        correct: true
+        feedback: Yes. That is caring.
+      - id: mine
+        text: Show her your own model.
+        feedback: That does not help her sad part.
+recall:
+- id: hd-g03.u7.l25.r1
+  q: What does the report compare believers to?
+  a: One body.
+- id: hd-g03.u7.l25.r2
+  q: What happens when one part hurts?
+  a: The whole body feels it.
+paper:
+  title: One body picture
+  text: Draw a body outline. Mark one sore part. Draw how other parts help. Write one sentence about caring.

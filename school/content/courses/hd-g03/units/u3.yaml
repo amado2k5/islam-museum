@@ -1,0 +1,296 @@
+id: hd-g03.u3
+number: 3
+slug: unit-3
+title: Intention
+question: Why does the reason inside matter?
+intro: An intention is why you mean to do something. In this unit you read a report about it.
+lessons:
+- hd-g03.u3.l9
+- hd-g03.u3.l10
+- hd-g03.u3.l11
+- hd-g03.u3.l12
+likely_error: Thinking only the action counts.
+repair: The reason inside matters too.
+summary_points:
+- An intention is why you mean to do something.
+- Umar ibn al-Khattab told the report about intentions.
+- Actions go by their intentions.
+- Two people can act alike for different reasons.
+key_visual: hd-g03-u3-two-reasons-cards
+handout:
+  title: One action, two reasons
+  task: Draw one action. Write two different reasons under it. Say which reason is kind.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g03.u3.inv
+  title: One action, two reasons
+  minutes: 15
+  brief: Draw one action and two different reasons under it.
+  steps:
+  - id: sort
+    title: Action or reason
+    minutes: 5
+    blocks:
+    - type: text
+      text: Sort these before you draw.
+    - type: sort
+      id: s
+      evidence: guided
+      prompt: Is it an action or a reason?
+      categories:
+      - id: a
+        label: Action
+      - id: r
+        label: Reason
+      items:
+      - id: a
+        text: Carry a bag
+        category: a
+        feedback: This is something done.
+      - id: b
+        text: To help
+        category: r
+        feedback: This says why.
+      - id: c
+        text: Water a plant
+        category: a
+        feedback: This is something done.
+      - id: d
+        text: To make it grow
+        category: r
+        feedback: This says why.
+      hint: A reason tells why.
+  - id: draw
+    title: Draw and tell
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: tell
+      prompt: Draw one action with two reasons. Say what differs.
+      model: My action is carrying a bag. One reason is to help. One reason is to be praised.
+      criteria:
+      - My drawing shows one action.
+      - There are two reasons.
+      - I can say which reason is kind.
+  product: A drawing of one action with two reasons.
+  self_check:
+  - I drew one action.
+  - I wrote two different reasons.
+  - I can say what differs.
+  paper: Draw an action at the top. Write two reasons below it.
+checks:
+  a:
+    id: hd-g03.u3.ca
+    title: Check A
+    items:
+    - id: hd-g03.u3.ca.1
+      goal: hd-g03.u3.o2
+      kind: recall
+      rationale: Recall of the narrator.
+      type: choice
+      prompt: Who told the report about intentions?
+      options:
+      - id: u
+        text: Umar ibn al-Khattab
+        correct: true
+        feedback: Yes. He told it.
+      - id: a
+        text: Anas ibn Malik
+        feedback: He told report thirteen.
+      - id: j
+        text: Jabir ibn Abdullah
+        feedback: He told another report.
+      unsure: Think of Layla's card.
+      hint: He was a Companion.
+    - id: hd-g03.u3.ca.2
+      goal: hd-g03.u3.o1
+      kind: meaning
+      rationale: Meaning of intention.
+      type: choice
+      prompt: What is an intention?
+      options:
+      - id: r
+        text: The reason you mean to do something
+        correct: true
+        feedback: Yes. It is the why.
+      - id: a
+        text: Something you do with your hands
+        feedback: That is an action.
+      - id: b
+        text: A kind of book
+        feedback: It is not a book.
+      unsure: Think of Noor.
+      hint: It tells why.
+    - id: hd-g03.u3.ca.3
+      goal: hd-g03.u3.o3
+      kind: source
+      rationale: The teaching of report 1.
+      show: h:bukhari-1-g03
+      type: choice
+      prompt: What does this report teach?
+      options:
+      - id: a
+        text: Actions go by their intentions.
+        correct: true
+        feedback: Yes. That is the teaching.
+      - id: b
+        text: Only big actions matter.
+        feedback: The report does not speak of size.
+      - id: c
+        text: Never carry water.
+        feedback: That is not in the report.
+      unsure: Read it again.
+      hint: Look for actions and reasons.
+    - id: hd-g03.u3.ca.4
+      goal: hd-g03.u3.o4
+      kind: apply
+      rationale: Comparing reasons.
+      type: choice
+      prompt: Ali and Sam both help a neighbour. Ali wants to be kind. Sam wants praise. What differs?
+      options:
+      - id: r
+        text: Their reasons
+        correct: true
+        feedback: Yes. The action is the same.
+      - id: h
+        text: The help they give
+        feedback: Both help a neighbour.
+      - id: n
+        text: Nothing differs
+        feedback: The reasons differ.
+      unsure: Look at what each wants.
+      hint: The action matches.
+    - id: hd-g03.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Repairs that only the action counts.
+      type: choice
+      prompt: Nia says, "Only what we do matters." What helps?
+      options:
+      - id: r
+        text: The reason inside matters too.
+        correct: true
+        feedback: Yes. Both matter.
+      - id: y
+        text: Yes, reasons never count.
+        feedback: The report speaks of reasons.
+      - id: s
+        text: Only the size counts.
+        feedback: Size is not the point.
+      unsure: Think of the report.
+      hint: It speaks of intentions.
+  b:
+    id: hd-g03.u3.cb
+    title: Check B
+    items:
+    - id: hd-g03.u3.cb.1
+      goal: hd-g03.u3.o3
+      kind: recall
+      rationale: Recall of the teaching.
+      type: choice
+      prompt: Finish it. Actions go by their ___.
+      options:
+      - id: i
+        text: intentions
+        correct: true
+        feedback: Yes. That is the teaching.
+      - id: s
+        text: shoes
+        feedback: Shoes are not in the report.
+      - id: t
+        text: times
+        feedback: The report is about reasons.
+      unsure: Think of the first report.
+      hint: It means why.
+    - id: hd-g03.u3.cb.2
+      goal: hd-g03.u3.o2
+      kind: meaning
+      rationale: Meaning of narrator for this report.
+      type: choice
+      prompt: What does it mean that Umar told this report?
+      options:
+      - id: n
+        text: He is its narrator.
+        correct: true
+        feedback: Yes. A narrator tells it.
+      - id: w
+        text: He wrote every book.
+        feedback: The report names him as its teller only.
+      - id: i
+        text: He is an intention.
+        feedback: He is a person.
+      unsure: Think about tellers.
+      hint: A teller has a special name.
+    - id: hd-g03.u3.cb.3
+      goal: hd-g03.u3.o1
+      kind: source
+      rationale: Intention in report 1.
+      show: h:bukhari-1-g03
+      type: choice
+      prompt: Which word in this report means why?
+      options:
+      - id: i
+        text: Intentions
+        correct: true
+        feedback: Yes. It means why.
+      - id: a
+        text: Actions
+        feedback: Actions are what we do.
+      - id: p
+        text: Person
+        feedback: A person does things.
+      unsure: Look for the why.
+      hint: It goes with reason.
+    - id: hd-g03.u3.cb.4
+      goal: hd-g03.u3.o4
+      kind: apply
+      rationale: Comparing two children.
+      type: sort
+      prompt: Put each line in a box.
+      categories:
+      - id: a
+        label: Same for both
+      - id: d
+        label: Different
+      items:
+      - id: h
+        text: Both give a snack
+        category: a
+        feedback: Each does this.
+      - id: k
+        text: One wants to be kind
+        category: d
+        feedback: This is one reason.
+      - id: s
+        text: One wants a clap
+        category: d
+        feedback: This is another reason.
+      - id: b
+        text: Both hold a snack
+        category: a
+        feedback: Each holds one.
+      hint: Reasons can differ.
+    - id: hd-g03.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new case.
+      type: choice
+      prompt: Ola tidies the shelf to help the next reader. What is her intention?
+      options:
+      - id: h
+        text: To help the next reader
+        correct: true
+        feedback: Yes. That is why she does it.
+      - id: t
+        text: Tidying
+        feedback: Tidying is the action.
+      - id: s
+        text: The shelf
+        feedback: The shelf is the place.
+      unsure: Ask why.
+      hint: Find the words after to.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
