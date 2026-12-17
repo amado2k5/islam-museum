@@ -1,0 +1,287 @@
+id: ar-g01.u4
+number: 4
+slug: unit-4
+title: "Letters 4: shin, saad, daad, loop ta"
+question: Which letter is this?
+intro: We meet shin and saad. Then daad and loop ta.
+lessons:
+  - ar-g01.u4.l1
+  - ar-g01.u4.l2
+  - ar-g01.u4.l3
+  - ar-g01.u4.l4
+likely_error: The dots alone tell the letter.
+repair: "Look at the shape too: bumps or loop."
+summary_points:
+  - I can find shin and saad.
+  - I can find daad and loop ta.
+  - I check the shape and the dots.
+key_visual: ar-g01-row-u4
+handout:
+  title: My letter row
+  task: Trace the cards from right to left. Say each name.
+  needs: Paper and crayons.
+investigation:
+  id: ar-g01.u4.inv
+  title: Letter hunt
+  minutes: 10
+  brief: Do this with a grown-up. It takes about ten minutes.
+  steps:
+    - id: look
+      title: Look and talk
+      minutes: 5
+      blocks:
+        - type: text
+          text: Make two sets of the four letter cards. Mix them. Match pairs by shape and dots.
+        - type: figure
+          asset: ar-g01-row-u4
+    - id: make
+      title: Make and tell
+      minutes: 5
+      blocks:
+        - type: text
+          text: Say each name as you pick it. Then add seen and dal. A grown-up says the real names.
+        - type: selfcheck
+          id: made
+          prompt: Tell a grown-up what you made.
+          criteria:
+            - I made it.
+            - I told what it shows.
+  product: One small drawing or thing you made.
+  self_check:
+    - I did it with a grown-up.
+    - I named what I found.
+    - I told it in my own words.
+  paper: No screen is needed. Use paper, or just talk and point.
+checks:
+  a:
+    id: ar-g01.u4.ca
+    title: Check A
+    items:
+      - id: ar-g01.u4.ca.1
+        goal: ar-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Point to shin. Which card?"
+        type: choice
+        prompt: Point to shin. Which card?
+        options:
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            correct: true
+            feedback: Yes. That is {w:letter-shin}.
+            picture: ar-g01-letter-shin
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            feedback: That is seen. Little bumps and a bowl, no dots.
+            picture: ar-g01-letter-sin
+          - id: a-flat-boat-three-dots-above
+            text: A flat boat, three dots above
+            feedback: That is tha. A flat boat, three dots above.
+            picture: ar-g01-letter-tha
+        unsure: Look at your letter cards again.
+        hint: Think of bumps and a bowl.
+      - id: ar-g01.u4.ca.2
+        goal: ar-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            correct: true
+            feedback: Yes. That is {w:letter-sad}.
+            picture: ar-g01-letter-sad
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            feedback: That is shin. Little bumps and a bowl, three dots.
+            picture: ar-g01-letter-shin
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u4.ca.3
+        goal: ar-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Which word does the verse begin with?"
+        show: q:96:3
+        type: choice
+        prompt: Which word does the verse begin with?
+        options:
+          - id: read
+            text: Read
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: write
+            text: Write
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: draw
+            text: Draw
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u4.ca.4
+        goal: ar-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Lina needs loop ta. Which card?"
+        type: choice
+        prompt: Lina needs loop ta. Which card?
+        options:
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            correct: true
+            feedback: Yes. That is {w:letter-ta-heavy}.
+            picture: ar-g01-letter-ta-heavy
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+          - id: a-tall-straight-line
+            text: A tall straight line
+            feedback: That is alif. A tall straight line.
+            picture: ar-g01-letter-alif
+        unsure: Look at your letter cards again.
+        hint: Think of a loop and stick. Check the dots.
+      - id: ar-g01.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is daad?"
+        type: choice
+        prompt: Look closely. Which card is daad?
+        options:
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-dad}.
+            picture: ar-g01-letter-dad
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            feedback: That is shin. Little bumps and a bowl, three dots.
+            picture: ar-g01-letter-shin
+        unsure: Look at your letter cards again.
+        hint: Think of a loop and bowl. Check the dots.
+  b:
+    id: ar-g01.u4.cb
+    title: Check B
+    items:
+      - id: ar-g01.u4.cb.1
+        goal: ar-g01.u4.o1
+        kind: recall
+        rationale: "Lesson 1 of this unit: Which card has three dots above?"
+        type: choice
+        prompt: Which card has three dots above?
+        options:
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            correct: true
+            feedback: Yes. That is {w:letter-shin}.
+            picture: ar-g01-letter-shin
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            feedback: That is saad. A loop and bowl, no dot.
+            picture: ar-g01-letter-sad
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u4.cb.2
+        goal: ar-g01.u4.o2
+        kind: meaning
+        rationale: "Lesson 2 of this unit: Which card is saad?"
+        type: choice
+        prompt: Which card is saad?
+        options:
+          - id: a-loop-and-bowl-no-dot
+            text: A loop and bowl, no dot
+            correct: true
+            feedback: Yes. That is {w:letter-sad}.
+            picture: ar-g01-letter-sad
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+        unsure: Look at your letter cards again.
+        hint: Think of a loop and bowl. Check the dots.
+      - id: ar-g01.u4.cb.3
+        goal: ar-g01.u4.o3
+        kind: source
+        rationale: "Lesson 3 of this unit: Who does the verse speak of?"
+        show: q:96:3
+        type: choice
+        prompt: Who does the verse speak of?
+        options:
+          - id: the-lord
+            text: The Lord
+            correct: true
+            feedback: Yes. The verse says that.
+            picture: is-g01-book
+          - id: a-teacher
+            text: A teacher
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+          - id: a-child
+            text: A child
+            feedback: Ask your grown-up to read again.
+            picture: is-g01-book
+        unsure: Your grown-up can read it again.
+        hint: Listen to the English once more.
+      - id: ar-g01.u4.cb.4
+        goal: ar-g01.u4.o4
+        kind: apply
+        rationale: "Lesson 4 of this unit: Which card has no dots?"
+        type: choice
+        prompt: Which card has no dots?
+        options:
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            correct: true
+            feedback: Yes. That is {w:letter-ta-heavy}.
+            picture: ar-g01-letter-ta-heavy
+          - id: little-bumps-and-a-bowl-three
+            text: Little bumps and a bowl, three dots
+            feedback: That is shin. Little bumps and a bowl, three dots.
+            picture: ar-g01-letter-shin
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            feedback: That is daad. A loop and bowl, one dot.
+            picture: ar-g01-letter-dad
+        unsure: Point to each mark on each card.
+        hint: Look for small separate marks.
+      - id: ar-g01.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Lesson mixed of this unit: Look closely. Which card is daad?"
+        type: choice
+        prompt: Look closely. Which card is daad?
+        options:
+          - id: a-loop-and-bowl-one-dot
+            text: A loop and bowl, one dot
+            correct: true
+            feedback: Yes. That is {w:letter-dad}.
+            picture: ar-g01-letter-dad
+          - id: a-loop-with-a-tall-stick
+            text: A loop with a tall stick
+            feedback: That is loop ta. A loop with a tall stick.
+            picture: ar-g01-letter-ta-heavy
+          - id: little-bumps-and-a-bowl-no-dot
+            text: Little bumps and a bowl, no dots
+            feedback: That is seen. Little bumps and a bowl, no dots.
+            picture: ar-g01-letter-sin
+        unsure: Look at your letter cards again.
+        hint: Think of a loop and bowl. Check the dots.
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g01/review-log.json" }

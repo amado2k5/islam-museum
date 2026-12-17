@@ -1,0 +1,1544 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ar-g01",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course, and no child has tried it. A finding is data, not an instruction: each was checked before anything was changed.",
+ "how_it_was_settled": "ChatGPT reviewed the first draft; its findings were settled by AI workers of the same model as the signing AI. Gemini reviewed the revised text; its findings were settled the same way. Both were told what had changed and asked to confirm; what they then raised was settled too.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 337,
+  "committed": false,
+  "note": "ChatGPT read the 345-page first draft; Gemini read the revised copy."
+ },
+ "request": "(see reviews/ar-g01: each reviewer was asked to be strict, to read the whole PDF, to judge sources, facts, Sunni scholarship and teaching, to review it as a teacher of children of 6 to 7, including every picture and the boundary with Grade 2, to give each finding an id, severity, location, words at fault, evidence and fix, and not to approve the course)",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g01/chatgpt-review-2026-12-16.md",
+   "passes": "It first said 112 of 345 pages; asked again in the same chat, it said \"345 of 345 pages read in full\". Then a confirmation of the changes in the same chat.",
+   "said_it_did_not": "test the live site or with children, or approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 0,
+    "high": 39,
+    "medium": 101,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 131,
+    "rejected": 9,
+    "deferred-low": 4
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ar-g01/gemini-review-2026-12-16.md",
+   "passes": "Pages 1 to 317, then 318 to 337 in the same chat (337 of 337 pages), then a confirmation of the changes.",
+   "said_it_did_not": "approve the course",
+   "verdict_on_the_draft_it_read": "\"Not approved\"",
+   "findings": {
+    "critical": 5,
+    "high": 6,
+    "medium": 6,
+    "low": 4
+   },
+   "decisions": {
+    "fixed": 4,
+    "rejected": 13,
+    "deferred-low": 4
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "AR-G01-001",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 11, 14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Story and recall; PDF p. 43 — Unit 1 summary (record `ar-g01.u1 summary`), alif sound",
+   "summary": "It often sounds like the a in father. / Often like the a in father.",
+   "decision": "fixed",
+   "change": "Alif story now says it often helps make a long aa sound; adult note: it can also carry hamza, taught later."
+  },
+  {
+   "id": "AR-G01-002",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 297 — Quick refreshers (record `ar-g01 refreshers`), Card 1, definition",
+   "summary": "A letter is a shape that stands for a sound.",
+   "decision": "fixed",
+   "change": "Letter card now says letters help show sounds and make words; each learnt alone this year."
+  },
+  {
+   "id": "AR-G01-003",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 237–241 — Unit 7, Lesson 27: Meet waw (record `ar-g01.u7.l3`), Story and recall; PDF p. 260 — Unit 7 summary (record `ar-g01.u7 summary`), waw sound",
+   "summary": "It sounds like the w in water. / Like w in water.",
+   "decision": "fixed",
+   "change": "Waw and ya say \"Today ... like w/y\", \"It has another job later\"; adult note names long oo / ee."
+  },
+  {
+   "id": "AR-G01-004",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 243–246 — Unit 7, Lesson 28: Meet ya (record `ar-g01.u7.l4`), Story and recall; PDF p. 260 — Unit 7 summary (record `ar-g01.u7 summary`), ya sound",
+   "summary": "It sounds like the y in yes. / Like y in yes.",
+   "decision": "fixed",
+   "change": "Waw and ya say \"Today ... like w/y\", \"It has another job later\"; adult note names long oo / ee."
+  },
+  {
+   "id": "AR-G01-005",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 52, 55 — Unit 2, Lesson 6: Meet strong ha (record `ar-g01.u2.l2`), Story and recall; PDF p. 79 — Unit 2 summary (record `ar-g01.u2 summary`), sound",
+   "summary": "English has no sound like this one. / No English sound is like it.",
+   "decision": "fixed",
+   "change": "Renamed \"hook ha\"; adult note and guide describe a breathy mid-throat sound, never forced. No teacher-approved model exists."
+  },
+  {
+   "id": "AR-G01-006",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 57–61 — Unit 2, Lesson 7: Meet kha (record `ar-g01.u2.l3`), Story and recall; PDF p. 80 — Unit 2 summary (record `ar-g01.u2 summary`), kha sound",
+   "summary": "English has no sound like this one.",
+   "decision": "fixed",
+   "change": "Story and note: like ch in Scottish loch (German Bach in note)."
+  },
+  {
+   "id": "AR-G01-007",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 47, 50 — Unit 2, Lesson 5: Meet jim (record `ar-g01.u2.l1`), Story and recall; PDF p. 79 — Unit 2 summary (record `ar-g01.u2 summary`), jim sound",
+   "summary": "Many people say it like j in jam. / Often like j in jam.",
+   "decision": "fixed",
+   "change": "Adult note: use j as in jam; other family accents are fine."
+  },
+  {
+   "id": "AR-G01-008",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 83, 86 — Unit 3, Lesson 9: Meet dhal (record `ar-g01.u3.l1`), Story and recall; PDF p. 27, 30 — Unit 1, Lesson 4: Meet tha (record `ar-g01.u1.l4`), Story and recall",
+   "summary": "It sounds like the th in this. / It sounds like the th in thread.",
+   "decision": "fixed",
+   "change": "Tha \"th in thin\", dhal \"th in this\"; adult notes give the contrast and ask no perfect speech."
+  },
+  {
+   "id": "AR-G01-009",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 88, 91 — Unit 3, Lesson 10: Meet ra (record `ar-g01.u3.l2`), Story and recall; PDF p. 115 — Unit 3 summary (record `ar-g01.u3 summary`), ra sound",
+   "summary": "It is a tapped r, unlike English r.",
+   "decision": "fixed",
+   "change": "\"A little tongue-tip r\"; note says tap or roll; English-dialect claim removed."
+  },
+  {
+   "id": "AR-G01-010",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 124, 127 — Unit 4, Lesson 14: Meet sad (record `ar-g01.u4.l2`), Story and recall; PDF p. 151 — Unit 4 summary (record `ar-g01.u4 summary`), sad sound",
+   "summary": "It is a heavy s, unlike English s.",
+   "decision": "fixed",
+   "change": "\"Deeper\" sound, not loud; names saad, daad, loop ta, loop za; adult notes and a guide section. Listening models still need a person; no teacher has checked."
+  },
+  {
+   "id": "AR-G01-011",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 129–133 — Unit 4, Lesson 15: Meet dad (record `ar-g01.u4.l3`), Story and recall; PDF p. 152 — Unit 4 summary (record `ar-g01.u4 summary`), dad sound",
+   "summary": "English has no sound like this one.",
+   "decision": "fixed",
+   "change": "\"Deeper\" sound, not loud; names saad, daad, loop ta, loop za; adult notes and a guide section. Listening models still need a person; no teacher has checked."
+  },
+  {
+   "id": "AR-G01-012",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 135, 138 — Unit 4, Lesson 16: Meet heavy ta (record `ar-g01.u4.l4`), Story and recall; PDF p. 152 — Unit 4 summary (record `ar-g01.u4 summary`), heavy ta sound",
+   "summary": "It is a heavy t, unlike English t.",
+   "decision": "fixed",
+   "change": "\"Deeper\" sound, not loud; names saad, daad, loop ta, loop za; adult notes and a guide section. Listening models still need a person; no teacher has checked."
+  },
+  {
+   "id": "AR-G01-013",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 155, 158 — Unit 5, Lesson 17: Meet heavy za (record `ar-g01.u5.l1`), Story and recall; PDF p. 187 — Unit 5 summary (record `ar-g01.u5 summary`), heavy za sound",
+   "summary": "English has no sound like this one. / heavy za",
+   "decision": "fixed",
+   "change": "\"Deeper\" sound, not loud; names saad, daad, loop ta, loop za; adult notes and a guide section. Listening models still need a person; no teacher has checked."
+  },
+  {
+   "id": "AR-G01-014",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 160, 163 — Unit 5, Lesson 18: Meet ayn (record `ar-g01.u5.l2`), Story and recall; PDF p. 187 — Unit 5 summary (record `ar-g01.u5 summary`), ayn sound",
+   "summary": "English has no sound like this one.",
+   "decision": "fixed",
+   "change": "Child text \"from deep in the throat\" / \"soft sound, far back\", just listen; adult notes and guide section added."
+  },
+  {
+   "id": "AR-G01-015",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 165–169 — Unit 5, Lesson 19: Meet ghayn (record `ar-g01.u5.l3`), Story and recall; PDF p. 188 — Unit 5 summary (record `ar-g01.u5 summary`), ghayn sound",
+   "summary": "English has no sound like this one.",
+   "decision": "fixed",
+   "change": "Child text \"from deep in the throat\" / \"soft sound, far back\", just listen; adult notes and guide section added."
+  },
+  {
+   "id": "AR-G01-016",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 191, 194 — Unit 6, Lesson 21: Meet qaf (record `ar-g01.u6.l1`), Story and recall; PDF p. 223 — Unit 6 summary (record `ar-g01.u6 summary`), qaf sound",
+   "summary": "It is a k said far back.",
+   "decision": "fixed",
+   "change": "\"Like k, but farther back\"; note and guide mention accent differences."
+  },
+  {
+   "id": "AR-G01-017",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 195–196 — Unit 6, Lesson 22: Meet kaf (record `ar-g01.u6.l2`), Story and first question",
+   "summary": "It is tall, with a small mark inside. It has no dots at all. / How many dots can you see?",
+   "decision": "fixed",
+   "change": "Story and option say the mark inside kaf is not a dot; wrong-count feedback says so too."
+  },
+  {
+   "id": "AR-G01-018",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 99, 102 — Unit 3, Lesson 12: Meet sin (record `ar-g01.u3.l4`), Story and recall; PDF p. 119, 122 — Unit 4, Lesson 13: Meet shin (record `ar-g01.u4.l1`), Story and recall; PDF p. 116 — Unit 3 summary (record `ar-g01.u3 summary`), sin shape; and more (see review)",
+   "summary": "Three small bumps, no dots. / Three bumps, three dots above.",
+   "decision": "fixed",
+   "change": "Seen/shin now \"little bumps and a bowl\"; adult note says bumps right, bowl left. No tracing model."
+  },
+  {
+   "id": "AR-G01-019",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 171, 174 — Unit 5, Lesson 20: Meet fa (record `ar-g01.u5.l4`), Story and recall; PDF p. 191, 194 — Unit 6, Lesson 21: Meet qaf (record `ar-g01.u6.l1`), Story and recall",
+   "summary": "It has a small round head. / A round head with one dot / A round head with two dots.",
+   "decision": "fixed",
+   "change": "Option descriptions now separate fa (flat base) / qaf (deep bowl), ba (flat boat) / nun (deep cup), mim (straight tail) / waw (tail curling left); notes compare them. No side-by-side drawing."
+  },
+  {
+   "id": "AR-G01-020",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 227, 230 — Unit 7, Lesson 25: Meet nun (record `ar-g01.u7.l1`), Story and recall; PDF p. 16 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Story",
+   "summary": "A deep cup, one dot above. / A flat boat, one dot below.",
+   "decision": "fixed",
+   "change": "Option descriptions now separate fa (flat base) / qaf (deep bowl), ba (flat boat) / nun (deep cup), mim (straight tail) / waw (tail curling left); notes compare them. No side-by-side drawing."
+  },
+  {
+   "id": "AR-G01-021",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 207, 210 — Unit 6, Lesson 24: Meet mim (record `ar-g01.u6.l4`), Story and recall; PDF p. 237, 241 — Unit 7, Lesson 27: Meet waw (record `ar-g01.u7.l3`), Story and recall",
+   "summary": "A round knot with a tail. / A round head with a tail.",
+   "decision": "fixed",
+   "change": "Option descriptions now separate fa (flat base) / qaf (deep bowl), ba (flat boat) / nun (deep cup), mim (straight tail) / waw (tail curling left); notes compare them. No side-by-side drawing."
+  },
+  {
+   "id": "AR-G01-022",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 232, 235 — Unit 7, Lesson 26: Meet light ha (record `ar-g01.u7.l2`), Story and recall; PDF p. 52 — Unit 2, Lesson 6: Meet strong ha (record `ar-g01.u2.l2`), Story",
+   "summary": "strong ha / light ha",
+   "decision": "fixed",
+   "change": "\"Hook ha\" and \"round ha\" replace strong/light; guide and note: two different letters."
+  },
+  {
+   "id": "AR-G01-023",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 297–298 — Quick refreshers (record `ar-g01 refreshers`), Card 2; PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 1 dot question; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 1 dot question; and more (see review)",
+   "summary": "A dot is a tiny round mark. / Look for small round marks.",
+   "decision": "fixed",
+   "change": "Dot card says a letter dot may look round or like a diamond and may sit above, below or inside; hints say \"small separate marks\"."
+  },
+  {
+   "id": "AR-G01-024",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 331–333 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), all 28 letter rows; PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Story and words glossary; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Story and words glossary; and more (see review)",
+   "summary": "Word [letter name] means one of the Arabic letters.",
+   "decision": "fixed",
+   "change": "Term explanations now describe each letter; English names seen/saad/daad. Left: no vocalised Arabic letter names (unchecked by any teacher)."
+  },
+  {
+   "id": "AR-G01-025",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 11 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 2; PDF p. 16 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 2; PDF p. 21 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Step 2; PDF p. 26–30 — Unit 1, Lesson 4: Meet tha (record `ar-g01.u1.l4`), sound comparison; and more (see review)",
+   "summary": "A grown-up says its name aloud. It sounds like...",
+   "decision": "fixed",
+   "change": "Guide explains name versus sound and that English words are rough sound guides, not translations; story keeps \"says its name\" then \"sound\"."
+  },
+  {
+   "id": "AR-G01-026",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 30 — Unit 1, Lesson 4: Meet tha (record `ar-g01.u1.l4`), check-back; PDF p. 122 — Unit 4, Lesson 13: Meet shin (record `ar-g01.u4.l1`), check-back; PDF p. 86 — Unit 3, Lesson 9: Meet dhal (record `ar-g01.u3.l1`), check-back",
+   "summary": "Like th in thread. / Like sh in shoes. / Like th in this.",
+   "decision": "fixed",
+   "change": "Guide explains name versus sound and that English words are rough sound guides, not translations; story keeps \"says its name\" then \"sound\"."
+  },
+  {
+   "id": "AR-G01-027",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 263 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Story; PDF p. 268 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Story; PDF p. 273 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story; and more (see review)",
+   "summary": "as-salāmu ʿalaykum; wa-ʿalaykumu s-salām; ṣabāḥu l-khayr; ṣabāḥu n-nūr",
+   "decision": "fixed",
+   "change": "Guide explains the unspoken final short vowel at a pause."
+  },
+  {
+   "id": "AR-G01-028",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 263–265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Story and Try; PDF p. 268–270 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Story and Try; PDF p. 273–275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story and Try; and more (see review)",
+   "summary": "Say it slowly with your grown-up. / Say the answer with your grown-up. / Say good morning with your grown-up.",
+   "decision": "fixed",
+   "change": "About and guide say oral practice needs a grown-up or teacher who knows Arabic; guide gives rough cues. Left: no teacher-reviewed key."
+  },
+  {
+   "id": "AR-G01-029",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 273 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story; PDF p. 295–296 — Unit 8 summary (record `ar-g01.u8 summary`), summary and return questions",
+   "summary": "Hana wakes. She says ṣabāḥu l-khayr. Dad answers ṣabāḥu n-nūr. That means a morning of light.",
+   "decision": "fixed",
+   "change": "Good morning lesson pairs opening and reply with meanings; child swaps roles."
+  },
+  {
+   "id": "AR-G01-030",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 269 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try Q1; PDF p. 273 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story",
+   "summary": "Which is the answer? / ṣabāḥu l-khayr",
+   "decision": "fixed",
+   "change": "Reply questions quote the greeting and use phrases already taught or plain English farewells."
+  },
+  {
+   "id": "AR-G01-031",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 4 — Course page: Arabic 1: My first letters (record `ar-g01`), About this course; Before you start; PDF p. 7 — For parents and teachers (record `ar-g01 adults' guide`), Sound and listening",
+   "summary": "You can start here. No other course needed. / The school plays no Arabic sound. Listen reads English only ... ask someone who knows Arabic.",
+   "decision": "fixed",
+   "change": "About and guide split shape work (any adult) from names, sounds and greetings (needs someone who knows Arabic)."
+  },
+  {
+   "id": "AR-G01-032",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 7 — For parents and teachers (record `ar-g01 adults' guide`), How to sit with a child; PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), For the adult with you; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), For the adult with you; and more (see review)",
+   "summary": "Read each step aloud, or press Listen. / Say the letter’s name aloud. No recording exists; ask a teacher if unsure.",
+   "decision": "fixed",
+   "change": "Guide and notes separate English Listen from the adult saying Arabic; oral performance optional. Left: what Listen does with Arabic tokens is engine behaviour, not changed."
+  },
+  {
+   "id": "AR-G01-033",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 4–5 — Course page: Arabic 1: My first letters (record `ar-g01`), Before you start; unit order; PDF p. 9 — Unit 1: Letters 1: alif, ba, ta, tha (record `ar-g01.u1`), Lessons; PDF p. 261 — Unit 8: Greetings (record `ar-g01.u8`), Lessons",
+   "summary": "Take them in any order. Nothing is locked. New to a subject? Follow the numbers.",
+   "decision": "fixed",
+   "change": "Lede, about and guide say start at lesson 1 and follow the numbers. Left: the engine line \"Take them in any order\" (build/UI change needed)."
+  },
+  {
+   "id": "AR-G01-034",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 297–299 — Quick refreshers (record `ar-g01 refreshers`), Cards 1–3; PDF p. 4 — Course page: Arabic 1: My first letters (record `ar-g01`), Before you start",
+   "summary": "Four quick refreshers ... / A letter is a shape ... / Arabic is read from the right side to the left.",
+   "decision": "fixed",
+   "change": "New guide section \"Start here: two minutes together\". Refresher cards stay where the engine puts them."
+  },
+  {
+   "id": "AR-G01-035",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 298–299 — Quick refreshers (record `ar-g01 refreshers`), Card 3 example; PDF p. 43–44 — Unit 1 summary (record `ar-g01.u1 summary`), handout: My letter row; PDF p. 79–80 — Unit 2 summary (record `ar-g01.u2 summary`), handout: My letter row; and more (see review)",
+   "summary": "Slide your finger from right to left. / Trace the four letters. Say each name.",
+   "decision": "fixed",
+   "change": "Row drawings (units 1-8) now carry a left-pointing arrow (letters.py); handout says right to left. The SVGs in svg/ must be copied into the school."
+  },
+  {
+   "id": "AR-G01-036",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 1 Home, caption then dot-count question; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 1 Home, caption then dot-count question; and more (see review)",
+   "summary": "How many dots can you see? [caption gives number, e.g. “A flat boat, one dot below”]",
+   "decision": "rejected",
+   "reason": "The dot count is in the picture description (alt text), which must describe the picture for a learner who cannot see it; no visible caption is set. The count question is practice, not a scored check."
+  },
+  {
+   "id": "AR-G01-037",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 1, feedback/hint for count question; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 1, feedback/hint for count question; and more (see review)",
+   "summary": "Point to each dot as you count. / Touch each dot and count again.",
+   "decision": "fixed",
+   "change": "Hint \"Look above, inside and below the shape\"; dotless feedback says there is no separate mark; kaf feedback names its inside mark."
+  },
+  {
+   "id": "AR-G01-038",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 3 Try, all three recognition items; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 3 Try, all three recognition items; and more (see review)",
+   "summary": "That shape is a different letter.",
+   "decision": "fixed",
+   "change": "Every wrong letter option now names that letter and describes its shape and dots."
+  },
+  {
+   "id": "AR-G01-039",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 3, first and second I am not sure yet responses; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 3, first and second I am not sure yet responses; and more (see review)",
+   "summary": "Say what [letter] looks like. / Count the dots on each card.",
+   "decision": "fixed",
+   "change": "\"Not sure\" replies now send the child back to the large first card or the letter cards."
+  },
+  {
+   "id": "AR-G01-040",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 3, hints; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 3, hints; PDF p. 20–25 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Step 3, hints; and more (see review)",
+   "summary": "Think about the dots and the shape. / Check the shape, then the dots.",
+   "decision": "fixed",
+   "change": "Recognition hints name the body shape (\"Think of a flat boat\"). Left: the engine has one hint per question, so no stepped hints."
+  },
+  {
+   "id": "AR-G01-041",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 3 Try item 1, item 2 and Try another example; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 3 Try item 1, item 2 and Try another example; and more (see review)",
+   "summary": "Which card shows [letter]? / [Child] needs [letter]. Which card? / A card fell down. Which one is [letter]?",
+   "decision": "fixed",
+   "change": "Three different tasks: find by name, find the dot place (or the dotless card), find by dot description (jim: by name). All are still picture choices; My work rotates trace, dough, air, find."
+  },
+  {
+   "id": "AR-G01-042",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 1 Home and Watch how ...; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 1 Home and Watch how ...; PDF p. 20–25 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Step 1 Home and Watch how ...; and more (see review)",
+   "summary": "Some cards lie in a row. / [Child] looks at each shape. / [Child] counts the dots ... / [Child] says [letter] with a grown-up.",
+   "decision": "fixed",
+   "change": "Four different worked examples rotate (look and count, match, trace, listen and find); \"Watch how\" removed."
+  },
+  {
+   "id": "AR-G01-043",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 10–14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 4 My work; Without a screen; PDF p. 15–19 — Unit 1, Lesson 2: Meet ba (record `ar-g01.u1.l2`), Step 4 My work; Without a screen; PDF p. 20–25 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Step 4 My work; and more (see review)",
+   "summary": "Trace [letter] with your finger. / Draw its shape in the air. / Draw a big [letter].",
+   "decision": "rejected",
+   "reason": "A start-point and stroke-order drawing needs a teacher to fix the stroke order; none is available and it was not invented. My work also offers dough and pointing."
+  },
+  {
+   "id": "AR-G01-044",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 31–32 — Unit 1 investigation (record `ar-g01.u1 investigation`), Step 1 and Step 2; PDF p. 67–68 — Unit 2 investigation (record `ar-g01.u2 investigation`), Step 1 and Step 2; PDF p. 103–104 — Unit 3 investigation (record `ar-g01.u3 investigation`), Step 1 and Step 2; and more (see review)",
+   "summary": "Copy four letters onto cards with a grown-up. Mix them and match shape and dots. / Trace the four letters. Say each name.",
+   "decision": "fixed",
+   "change": "Investigation asks for two sets of cards and says to match pairs. Left: no printable card sheet (engine)."
+  },
+  {
+   "id": "AR-G01-045",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 31–32 — Unit 1 investigation (record `ar-g01.u1 investigation`), What you will make, checkboxes; PDF p. 67–68 — Unit 2 investigation (record `ar-g01.u2 investigation`), What you will make, checkboxes; and more (see review)",
+   "summary": "Tell a grown-up what you made. / I made it. / I told what it shows. / One small drawing or thing you made.",
+   "decision": "rejected",
+   "reason": "\"Tell a grown-up what you made\", \"I made it\" and \"product\" are fixed text in build.py, shared by all courses; build change needed."
+  },
+  {
+   "id": "AR-G01-046",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q1, Q2, Q4 and Q5; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q1, Q2, Q4 and Q5; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q1, Q2, Q4 and Q5; and more (see review)",
+   "summary": "Five questions about the whole unit. / Remember / Explain / Use it",
+   "decision": "fixed",
+   "change": "Each form now tests all four letters of the unit (a, b, d and the third letter in the transfer item)."
+  },
+  {
+   "id": "AR-G01-047",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q5, repeated across checks A and B; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q5, repeated across checks A and B; and more (see review)",
+   "summary": "Two shapes look alike. What helps? / Sami mixes up two cards. What now? / Count the dots [Correct answer].",
+   "decision": "fixed",
+   "change": "\"Count the dots / Shut the box\" item replaced by a real look-alike letter task."
+  },
+  {
+   "id": "AR-G01-048",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q1 and Q4, recognition feedback; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q1 and Q4, recognition feedback; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q1 and Q4, recognition feedback; and more (see review)",
+   "summary": "That shape is a different letter.",
+   "decision": "fixed",
+   "change": "Every wrong letter option now names that letter and describes its shape and dots."
+  },
+  {
+   "id": "AR-G01-049",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q2, hint and answer feedback; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q2, hint and answer feedback; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q2, hint and answer feedback; and more (see review)",
+   "summary": "Trace it in the air first. / Picture the letter and count again. / Yes.",
+   "decision": "fixed",
+   "change": "Recall of a number replaced by picking the card with a dot place, with cards visible."
+  },
+  {
+   "id": "AR-G01-050",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q4, A form; B form as applicable; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q4, A form; B form as applicable; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q4, A form; B form as applicable; and more (see review)",
+   "summary": "A block shows [letter]. Which is it?",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Block and kite stems removed."
+  },
+  {
+   "id": "AR-G01-051",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q1/Q2 across A and B; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q1/Q2 across A and B; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q1/Q2 across A and B; and more (see review)",
+   "summary": "Which card is ...? / Point to ... Which card? / How many dots ...? / Count for ... How many dots?",
+   "decision": "fixed",
+   "change": "Forms A and B use different tasks per letter (name, dot place) and different distractors."
+  },
+  {
+   "id": "AR-G01-052",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 33–37 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q3 Read a source; PDF p. 38–42 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q3 Read a source; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q3 Read a source; and more (see review)",
+   "summary": "Read a source / [Qur’an verse with Pickthall translation] / Listen to the meaning once more.",
+   "decision": "fixed",
+   "change": "Check source items are plain English questions on the verse, read by a grown-up, with sensible options. Left: the engine requires one \"source\" item showing a verse or report in every check."
+  },
+  {
+   "id": "AR-G01-053",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 21–22 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Story verse; PDF p. 57–58 — Unit 2, Lesson 7: Meet kha (record `ar-g01.u2.l3`), Story verse; PDF p. 93–94 — Unit 3, Lesson 11: Meet zay (record `ar-g01.u3.l3`), Story verse; and more (see review)",
+   "summary": "Letters help us read words. The verse here is about that. / [Full Qur’an citation and long recitation instructions]",
+   "decision": "fixed",
+   "change": "Verse talk and recitation lines removed from the story; teach line is addressed to the grown-up. Left: one verse block stays in each unit's third lesson because the check needs a lesson source."
+  },
+  {
+   "id": "AR-G01-054",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 21–22 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Story verse; PDF p. 237–238 — Unit 7, Lesson 27: Meet waw (record `ar-g01.u7.l3`), Story verse; PDF p. 34–35 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q3; and more (see review)",
+   "summary": "This verse begins with the word read. / What is the first word here?",
+   "decision": "fixed",
+   "change": "\"After the opening line, what is the first word?\""
+  },
+  {
+   "id": "AR-G01-055",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 40 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q3",
+   "summary": "What can help us do what it says? / A drum / A pillow / Letters in a book",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-056",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 76 — Unit 2 check, form B (record `ar-g01.u2 check B`), Q3",
+   "summary": "Which thing can we write with? / A pen / A sock / A cup",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-057",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 107 — Unit 3 check, form A (record `ar-g01.u3 check A`), Q3",
+   "summary": "What does the verse say Allah does? / Beats drums / Sells shoes",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-058",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 148 — Unit 4 check, form B (record `ar-g01.u4 check B`), Q3",
+   "summary": "How does the verse speak of Allah? / He is noisy / He is sleepy / He is very generous",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-059",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 112 — Unit 3 check, form B (record `ar-g01.u3 check B`), Q3",
+   "summary": "Who learns in this verse? / Stones / Spoons / People",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-060",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 143 — Unit 4 check, form A (record `ar-g01.u4 check A`), Q3",
+   "summary": "What word opens this verse? / Rest / Read / Run",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-061",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 179 — Unit 5 check, form A (record `ar-g01.u5 check A`), Q3",
+   "summary": "What language does the verse name? / Arabic / Bird song / Drum beats",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-062",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q3",
+   "summary": "Why is it in Arabic, it says? / So people understand / So people sleep / So people run",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-063",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 215 — Unit 6 check, form A (record `ar-g01.u6 check A`), Q3",
+   "summary": "What does the verse call His signs? / Our many languages / Only old shoes / Only one cup",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-064",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 220 — Unit 6 check, form B (record `ar-g01.u6 check B`), Q3",
+   "summary": "What can differ between people? / How they speak / Only their spoons / Nothing at all",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-065",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 256 — Unit 7 check, form B (record `ar-g01.u7 check B`), Q3",
+   "summary": "Which thing has words to read? / A book / A towel / A stone / A stone has nothing to read.",
+   "decision": "fixed",
+   "change": "Source questions rewritten with respectful, plausible, same-picture options; drum, gift, sleepy/noisy, shoes and stone choices removed. The verse item itself remains (engine)."
+  },
+  {
+   "id": "AR-G01-066",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 40–41 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q4; PDF p. 76–77 — Unit 2 check, form B (record `ar-g01.u2 check B`), Q4; PDF p. 112–113 — Unit 3 check, form B (record `ar-g01.u3 check B`), Q4; PDF p. 184–185 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q4; and more (see review)",
+   "summary": "Which thing starts like tha? / Which food starts like dal? / Which thing starts like sin? / Which animal starts like fa? / Which thing starts like mim? / Which thing starts like ya?",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: English first-sound questions removed."
+  },
+  {
+   "id": "AR-G01-067",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 41 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q4 hint; PDF p. 77 — Unit 2 check, form B (record `ar-g01.u2 check B`), Q4 hint; PDF p. 113 — Unit 3 check, form B (record `ar-g01.u3 check B`), Q4 hint; PDF p. 185 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q4 hint; and more (see review)",
+   "summary": "Say the letter’s name slowly.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: English first-sound questions removed."
+  },
+  {
+   "id": "AR-G01-068",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184–185 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q4",
+   "summary": "Which animal starts like fa? / Sun / Fish / Yarn",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: English first-sound questions removed."
+  },
+  {
+   "id": "AR-G01-069",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 262–263 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Step 1 Home; PDF p. 7 — For parents and teachers (record `ar-g01 adults' guide`), Greetings and safety; PDF p. 269–270 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try",
+   "summary": "Noor opens the door to her aunt. / Her aunt came to see her. / Hana hears ... at the door. What now?",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: \"A grown-up opens the door.\""
+  },
+  {
+   "id": "AR-G01-070",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 262–265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Step 1 and Try",
+   "summary": "What can Noor do? / Shut the door / Her aunt came to see her. / First, say hello.",
+   "decision": "fixed",
+   "change": "Greeting questions quote the greeting and offer spoken alternatives (goodbye, good night, thank you) with one equal icon; silly behaviour options removed; wave and listening accepted."
+  },
+  {
+   "id": "AR-G01-071",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 264–265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Step 3 all items; PDF p. 285 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q1; PDF p. 290 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q1",
+   "summary": "Go away / More soup / I am full / Where is my ball / My shoes / It is mine / Go now / My toy / No ball / Dinner time",
+   "decision": "fixed",
+   "change": "Greeting questions quote the greeting and offer spoken alternatives (goodbye, good night, thank you) with one equal icon; silly behaviour options removed; wave and listening accepted."
+  },
+  {
+   "id": "AR-G01-072",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 267–271 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Step 1, Try and feedback",
+   "summary": "Bang a drum / Turn away / Say nothing / An answer is kind. / No soup / That is my cup.",
+   "decision": "fixed",
+   "change": "Greeting questions quote the greeting and offer spoken alternatives (goodbye, good night, thank you) with one equal icon; silly behaviour options removed; wave and listening accepted."
+  },
+  {
+   "id": "AR-G01-073",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 270–271 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try another example",
+   "summary": "Rami is greeted by Gran. What can he say? / [Correct answer] wa-ʿalaykumu s-salām",
+   "decision": "fixed",
+   "change": "Greeting questions quote the greeting and offer spoken alternatives (goodbye, good night, thank you) with one equal icon; silly behaviour options removed; wave and listening accepted."
+  },
+  {
+   "id": "AR-G01-074",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 272–273 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Step 1 and hint",
+   "summary": "The sun is up outside Hana’s window. / What time is it? / Morning [Correct answer]. / Look for the sun.",
+   "decision": "fixed",
+   "change": "Story: Hana has woken for breakfast; all options use the same speech-bubble icon."
+  },
+  {
+   "id": "AR-G01-075",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 274–275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Step 3 Q1–Q2 and visuals",
+   "summary": "Which words mean good morning? / Dad hears ṣabāḥu l-khayr. What can he say?",
+   "decision": "fixed",
+   "change": "Story: Hana has woken for breakfast; all options use the same speech-bubble icon."
+  },
+  {
+   "id": "AR-G01-076",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 273–274 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story and model visit",
+   "summary": "The verse here is about visiting homes. It asks people to greet those inside. First they ask before going in. / Hana says good morning.",
+   "decision": "fixed",
+   "change": "Morning greetings are told apart from the verse, which is a separate line for the grown-up about visiting."
+  },
+  {
+   "id": "AR-G01-077",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 275–276 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Step 3 another example; PDF p. 287 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q3; PDF p. 292 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q3",
+   "summary": "Knock and greet / Ask and greet / Greet those inside",
+   "decision": "fixed",
+   "change": "Knock/run options removed; the verse question asks only where the verse applies and what comes first."
+  },
+  {
+   "id": "AR-G01-078",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 278–279 — Unit 8, Lesson 32: Find and greet (record `ar-g01.u8.l4`), Step 1 and feedback",
+   "summary": "What can Lina play? / Hide the friend / Find and greet [Correct answer] / Tear the cards / We greet our friends.",
+   "decision": "fixed",
+   "change": "Lesson 32 asks what comes first in the game; \"friend\" term replaced by \"turn\"; tearing and hiding options removed."
+  },
+  {
+   "id": "AR-G01-079",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 282 — Unit 8, Lesson 32: Find and greet (record `ar-g01.u8.l4`), Vocabulary",
+   "summary": "friend — someone who is kind to you",
+   "decision": "fixed",
+   "change": "Lesson 32 asks what comes first in the game; \"friend\" term replaced by \"turn\"; tearing and hiding options removed."
+  },
+  {
+   "id": "AR-G01-080",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 280–281 — Unit 8, Lesson 32: Find and greet (record `ar-g01.u8.l4`), Try Q1 and Q2 hints; PDF p. 293 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q4 hint",
+   "summary": "It stands tall. / Count below the boat. / One dot, below.",
+   "decision": "fixed",
+   "change": "Hints name the shape without the dot count (\"one straight line\", \"flat boat\")."
+  },
+  {
+   "id": "AR-G01-081",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 283–284 — Unit 8 investigation (record `ar-g01.u8 investigation`), Steps 1–2",
+   "summary": "The toy knocks and you greet it. / Then swap. You answer the toy. / Tell a grown-up what you made.",
+   "decision": "fixed",
+   "change": "Investigation gives an adult script with swapped roles; no toy."
+  },
+  {
+   "id": "AR-G01-082",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 288 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q4",
+   "summary": "Your toy friend arrives. What can you do? / Drop it / Hide it / Greet it",
+   "decision": "fixed",
+   "change": "Toy, spill, crying, give-up and throwing options removed; unit 8 transfer items are greeting replies."
+  },
+  {
+   "id": "AR-G01-083",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 293–294 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q5",
+   "summary": "Sami is shy to say it. What helps? / Give up / Say it with a grown-up [Correct answer] / Cry at the cards",
+   "decision": "fixed",
+   "change": "Toy, spill, crying, give-up and throwing options removed; unit 8 transfer items are greeting replies."
+  },
+  {
+   "id": "AR-G01-084",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 288–289 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q5",
+   "summary": "A word comes out wrong. What can you do? / Throw the cards / Never speak / Try again with help",
+   "decision": "fixed",
+   "change": "Toy, spill, crying, give-up and throwing options removed; unit 8 transfer items are greeting replies."
+  },
+  {
+   "id": "AR-G01-085",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 285–289 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q1–5; PDF p. 290–294 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q1–5; PDF p. 295–296 — Unit 8 summary (record `ar-g01.u8 summary`), Questions to come back to",
+   "summary": "Five questions about the whole unit. / What is a reply? / Name a greeting. / When do we say good morning?",
+   "decision": "fixed",
+   "change": "Both check forms use the peace greeting, its reply, good morning and its reply; summary lists both pairs."
+  },
+  {
+   "id": "AR-G01-086",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 297 — Quick refreshers (record `ar-g01 refreshers`), Card 1 question",
+   "summary": "What do letters make? / Shoes / Rain / Words",
+   "decision": "fixed",
+   "change": "All four refresher questions rewritten with plausible options; greeting includes wave or sign."
+  },
+  {
+   "id": "AR-G01-087",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 297–298 — Quick refreshers (record `ar-g01 refreshers`), Card 2 question",
+   "summary": "Where can a dot sit? / Above or below / Only in a shoe / Nowhere",
+   "decision": "fixed",
+   "change": "All four refresher questions rewritten with plausible options; greeting includes wave or sign."
+  },
+  {
+   "id": "AR-G01-088",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 298–299 — Quick refreshers (record `ar-g01 refreshers`), Card 3 question",
+   "summary": "In the middle / On the left / On the right / It starts at the other side.",
+   "decision": "fixed",
+   "change": "All four refresher questions rewritten with plausible options; greeting includes wave or sign."
+  },
+  {
+   "id": "AR-G01-089",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 299–300 — Quick refreshers (record `ar-g01 refreshers`), Card 4",
+   "summary": "When do we greet? / Never / When asleep / When we meet",
+   "decision": "fixed",
+   "change": "All four refresher questions rewritten with plausible options; greeting includes wave or sign."
+  },
+  {
+   "id": "AR-G01-090",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 301 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Instructions and choice panels",
+   "summary": "Make three small things to show. A letter, a place and a greeting. / Choose three cards. Pick a letter card. Pick a place card. Pick a story card. / Draw them.",
+   "decision": "fixed",
+   "change": "Exhibition: one letter and one greeting, three short steps, models include {w:salam}; 10 minutes. The engine still needs source, place and case cards."
+  },
+  {
+   "id": "AR-G01-091",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 301–302 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Worked example and labels",
+   "summary": "This is ba. It has one dot below. Hello! / This is ba, not ta. Its one dot is below. Peace be on you.",
+   "decision": "fixed",
+   "change": "Exhibition: one letter and one greeting, three short steps, models include {w:salam}; 10 minutes. The engine still needs source, place and case cards."
+  },
+  {
+   "id": "AR-G01-092",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 301 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Step 2",
+   "summary": "Draw a big letter. Add its dots.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: \"Add dots only if it has them.\""
+  },
+  {
+   "id": "AR-G01-093",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 302 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Self-review rubric",
+   "summary": "I named no letter. / I missed the dots. / I did not greet. / I rushed. / Needs another look / Clear / Strong.",
+   "decision": "fixed",
+   "change": "Rubric rows are supportive (look, show, ask for help, take a break); dotless covered; no hard-sound requirement. Column headings are engine text."
+  },
+  {
+   "id": "AR-G01-094",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 302 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Care row",
+   "summary": "Strong — I tried one hard sound again.",
+   "decision": "fixed",
+   "change": "Rubric rows are supportive (look, show, ask for help, take a break); dotless covered; no hard-sound requirement. Column headings are engine text."
+  },
+  {
+   "id": "AR-G01-095",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 302 — Final exhibition and self-review rubric (record `ar-g01 exhibition`), Without a screen",
+   "summary": "Fold a paper in three. Draw a letter, a door and a sun.",
+   "decision": "fixed",
+   "change": "One sheet: a letter and two speech bubbles."
+  },
+  {
+   "id": "AR-G01-096",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 303–304 — Podcast: draft script (no recording exists) (record `ar-g01 podcast`), 0:00 A little boat and 1:20 More dots",
+   "summary": "Today we draw a little flat boat. / With one dot below, it is bāʾ. / Wobbly boats are fine. / Then it is tāʾ.",
+   "decision": "fixed",
+   "change": "Script points to the real letter cards and names each letter; guessing lines removed."
+  },
+  {
+   "id": "AR-G01-097",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 304 — Podcast: draft script (no recording exists) (record `ar-g01 podcast`), 1:20 More dots",
+   "summary": "Stop and guess. Count on your fingers. / Which one is mine? / That is the one with two dots.",
+   "decision": "fixed",
+   "change": "Script points to the real letter cards and names each letter; guessing lines removed."
+  },
+  {
+   "id": "AR-G01-098",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 303–305 — Podcast: draft script (no recording exists) (record `ar-g01 podcast`), 3 min; at 2:40 Saying hello",
+   "summary": "3 min / I will wait. / 2:40 Saying hello",
+   "decision": "fixed",
+   "change": "Target 4 minutes. Left: timing is still unmeasured; no recording exists."
+  },
+  {
+   "id": "AR-G01-099",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 305 — Podcast: draft script (no recording exists) (record `ar-g01 podcast`), Greeting section",
+   "summary": "Try as-salāmu ʿalaykum ... Your friend can say wa-ʿalaykumu s-salām.",
+   "decision": "fixed",
+   "change": "Script adds the morning pair; disclosure still says no recording and no Arabic teacher. A speaker must check before any recording."
+  },
+  {
+   "id": "AR-G01-100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 36 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q5; PDF p. 41 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q5; PDF p. 69–73 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q5, same illustrations; and more (see review)",
+   "summary": "Shut the box / Pick either card / Count the dots.",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 107 — Unit 3 check, form A (record `ar-g01.u3 check A`), Q3; PDF p. 112 — Unit 3 check, form B (record `ar-g01.u3 check B`), Q3; PDF p. 179 — Unit 5 check, form A (record `ar-g01.u5 check A`), Q3; PDF p. 184 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q3",
+   "summary": "Teaches people / People / Arabic / So people understand",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 179 — Unit 5 check, form A (record `ar-g01.u5 check A`), Q3",
+   "summary": "Words at fault: Bird song",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 143 — Unit 4 check, form A (record `ar-g01.u4 check A`), Q3; PDF p. 251 — Unit 7 check, form A (record `ar-g01.u7 check A`), Q3",
+   "summary": "Run / Jump / Hide",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 107 — Unit 3 check, form A (record `ar-g01.u3 check A`), Q3; PDF p. 184 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q3; PDF p. 215 — Unit 6 check, form A (record `ar-g01.u6 check A`), Q3; PDF p. 275–276 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Try another example; and more (see review)",
+   "summary": "Sells shoes / So people run / Only old shoes / Run inside / Run in",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 220 — Unit 6 check, form B (record `ar-g01.u6 check B`), Q3; PDF p. 264 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Try Q2",
+   "summary": "Nothing at all / I am full",
+   "decision": "fixed",
+   "change": "The pictures concerned (box/basket, plant, ball, shoes, plate, book-as-language) are no longer used that way; those options were removed."
+  },
+  {
+   "id": "AR-G01-106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 267 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Step 1 picture",
+   "summary": "People talking, two speech bubbles",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Alt is now \"Two empty speech bubbles\"."
+  },
+  {
+   "id": "AR-G01-107",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 262–265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Step 1 illustration and Try; PDF p. 267–270 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Step 1 and Q2; PDF p. 285 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q1; and more (see review)",
+   "summary": "Greet her aunt / ... as-salāmu ʿalaykum / Answer kindly / ... wa-ʿalaykumu s-salām",
+   "decision": "fixed",
+   "change": "All spoken options in unit 8 use the same bubbles, so the icon no longer marks the answer."
+  },
+  {
+   "id": "AR-G01-108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 262 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Step 1 main picture; PDF p. 275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), another example; PDF p. 287 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q3; and more (see review)",
+   "summary": "An open door / Knock and greet / Ask and greet / Greet those inside",
+   "decision": "fixed",
+   "change": "Door and window are context only, with the grown-up and breakfast stated; choices do not rest on them."
+  },
+  {
+   "id": "AR-G01-109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 272–275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Step 1 and Q1/Q2",
+   "summary": "A morning window / Morning / ṣabāḥu l-khayr / ṣabāḥu n-nūr",
+   "decision": "fixed",
+   "change": "Door and window are context only, with the grown-up and breakfast stated; choices do not rest on them."
+  },
+  {
+   "id": "AR-G01-110",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 278–279 — Unit 8, Lesson 32: Find and greet (record `ar-g01.u8.l4`), Step 1; PDF p. 287–288 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q4",
+   "summary": "Tear the cards / Drop it",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 288 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q5; PDF p. 293 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q5",
+   "summary": "Throw the cards / Cry at the cards",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 286 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q2; PDF p. 291 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q2",
+   "summary": "Peace for you too / Words we say back",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 287 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q3; PDF p. 275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Try another example; PDF p. 262, 265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Home and Try",
+   "summary": "Take a toy / Hide her toys / It is mine",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 264 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Try Q1; PDF p. 270 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try another example; PDF p. 286 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q2",
+   "summary": "More soup / No soup / More food",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 265 — Unit 8, Lesson 29: How we greet (record `ar-g01.u8.l1`), Try Q2; PDF p. 286 — Unit 8 check, form A (record `ar-g01.u8 check A`), Q2; PDF p. 290 — Unit 8 check, form B (record `ar-g01.u8 check B`), Q1",
+   "summary": "Where is my ball / A new ball / No ball",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 270–271 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try Q2 and another example",
+   "summary": "Ask for dates / That is my cup",
+   "decision": "fixed",
+   "change": "Cup, spill, toys, soup, ball, plate, dates and food distractors removed from unit 8."
+  },
+  {
+   "id": "AR-G01-117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 148 — Unit 4 check, form B (record `ar-g01.u4 check B`), Q3",
+   "summary": "He is very generous",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: Gift-icon question about Allah removed."
+  },
+  {
+   "id": "AR-G01-118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 71 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q3; PDF p. 76 — Unit 2 check, form B (record `ar-g01.u2 check B`), Q3; PDF p. 336 — Pictures made with an AI image tool (record `picture register`), ar-g01-pen",
+   "summary": "One simple pen lying on a blank sheet of paper.",
+   "decision": "fixed",
+   "change": "The pen picture is no longer used (nor fish, moon, thread, yarn); remove those five assets and register entries from the school."
+  },
+  {
+   "id": "AR-G01-119",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 40 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q3; PDF p. 35 — Unit 1 check, form A (record `ar-g01.u1 check A`), Q3; PDF p. 143 — Unit 4 check, form A (record `ar-g01.u4 check A`), Q3; PDF p. 251 — Unit 7 check, form A (record `ar-g01.u7 check A`), Q3",
+   "summary": "Letters in a book / Read",
+   "decision": "fixed",
+   "change": "The book-as-reading, sock and thread/yarn items are gone; book is now only a neutral same icon on verse options."
+  },
+  {
+   "id": "AR-G01-120",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 76 — Unit 2 check, form B (record `ar-g01.u2 check B`), Q3",
+   "summary": "Words at fault: A sock",
+   "decision": "fixed",
+   "change": "The book-as-reading, sock and thread/yarn items are gone; book is now only a neutral same icon on verse options."
+  },
+  {
+   "id": "AR-G01-121",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 41 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q4; PDF p. 257 — Unit 7 check, form B (record `ar-g01.u7 check B`), Q4",
+   "summary": "Thread / Yarn",
+   "decision": "fixed",
+   "change": "The book-as-reading, sock and thread/yarn items are gone; book is now only a neutral same icon on verse options."
+  },
+  {
+   "id": "AR-G01-122",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 220–221 — Unit 6 check, form B (record `ar-g01.u6 check B`), Q4; PDF p. 274–275 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Q1/Q2; PDF p. 269 — Unit 8, Lesson 30: The answer (record `ar-g01.u8.l2`), Try Q1",
+   "summary": "Moon / Good night / It is dark",
+   "decision": "fixed",
+   "change": "Moon picture dropped; \"Good night\" is a spoken option only."
+  },
+  {
+   "id": "AR-G01-123",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 261 — Unit 8: Greetings (record `ar-g01.u8`), Unit image; PDF p. 278 — Unit 8, Lesson 32: Find and greet (record `ar-g01.u8.l4`), Home image; PDF p. 283 — Unit 8 investigation (record `ar-g01.u8 investigation`), main picture",
+   "summary": "Letter cards and a toy.",
+   "decision": "fixed",
+   "change": "Toy bear removed from the unit 8 drawing and from the text."
+  },
+  {
+   "id": "AR-G01-124",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 71 — Unit 2 check, form A (record `ar-g01.u2 check A`), Q3; PDF p. 40 — Unit 1 check, form B (record `ar-g01.u1 check B`), Q3; PDF p. 107 — Unit 3 check, form A (record `ar-g01.u3 check A`), Q3; PDF p. 148 — Unit 4 check, form B (record `ar-g01.u4 check B`), Q3; and more (see review)",
+   "summary": "A drum / Beats drums / Drum beats / Bang a drum / Make noise",
+   "decision": "fixed",
+   "change": "No drum and no fish picture in the course now."
+  },
+  {
+   "id": "AR-G01-125",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 184 — Unit 5 check, form B (record `ar-g01.u5 check B`), Q4; PDF p. 335 — Pictures made with an AI image tool (record `picture register`), ar-g01-fish",
+   "summary": "One small fish swimming in water.",
+   "decision": "fixed",
+   "change": "No drum and no fish picture in the course now."
+  },
+  {
+   "id": "AR-G01-126",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 335–345 — Pictures made with an AI image tool (record `picture register`), heading and provenance; PDF p. 1 — Course page: Arabic 1: My first letters (record `ar-g01`), cover",
+   "summary": "33 picture(s) of this course were made with an AI image tool. / “Looked at by: AI ... No person, no writing.”",
+   "decision": "rejected",
+   "reason": "Per-use human picture review is a release step no AI can do; misused placements themselves were removed."
+  },
+  {
+   "id": "AR-G01-127",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 331–334 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), all rows, checking method; PDF p. 310 — Sources used in the course (record `source registers`), Arabic Grammar of the Written Language",
+   "summary": "Name and order read ... in the text layer ... which is garbled; ... checked by script. / Shape description from the AI writer’s general knowledge.",
+   "decision": "rejected",
+   "reason": "Rechecking against a modern reference and a qualified Arabic teacher was not possible here; the vocabulary notes stay honest about this. A person must do it."
+  },
+  {
+   "id": "AR-G01-128",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 333 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), salam and wa-alaykum entries",
+   "summary": "Same form as the Arabic 6 entry ... p. 294; the page was not reopened for this course.",
+   "decision": "rejected",
+   "reason": "Thatcher p. 294 was not reopened; the entry says so. Needs a re-read or a teacher."
+  },
+  {
+   "id": "AR-G01-129",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 334 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), sabah-al-khayr and sabah-an-nur; PDF p. 276–277 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Sources",
+   "summary": "Checked in Wiktionary (en) ... final vowel marks are from the AI writer’s general knowledge. / Sources: Qur’an 24:27",
+   "decision": "fixed",
+   "change": "Lesson 31 now cites w:wiktionary-arabic (the reference actually read) beside the verse. Left: a language-teaching source; the register entry says Arabic 6 only (coordinator)."
+  },
+  {
+   "id": "AR-G01-130",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 306–330 — Sources used in the course (record `source registers`), general source register",
+   "summary": "Sources used in the course",
+   "decision": "rejected",
+   "reason": "Source-register filtering is engine behaviour."
+  },
+  {
+   "id": "AR-G01-131",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF p. 1–2, 6 — Course page: Arabic 1: My first letters (record `ar-g01`), contents and copyright/footer; PDF p. 276 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Sources",
+   "summary": "Qur’an verses are shown ... translation; reports are cited by collection and number.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-132",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF pp. 1–3 — cover/Contents (no grey record line)",
+   "summary": "1. ... 9. ... 0. ... 1. ... 2. ... 9. ...",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-133",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 4–5 — Course page: Arabic 1: My first letters (record `ar-g01`), Course page timing; PDF p. 9 — Unit 1: Letters 1: alif, ba, ta, tha (record `ar-g01.u1`), time; PDF p. 261 — Unit 8: Greetings (record `ar-g01.u8`), time; and more (see review)",
+   "summary": "6 min · 4 steps / About 39 minutes: four lessons, an investigation and a check. / Each unit has a 10-minute activity",
+   "decision": "fixed",
+   "change": "Course time text says 5 to 8 minutes, an estimate, plus activity and checks. Left: per-lesson \"6 min\" is set by build.py."
+  },
+  {
+   "id": "AR-G01-134",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 4–5 — Course page: Arabic 1: My first letters (record `ar-g01`), unit list and navigation; PDF p. 43–44 — Unit 1 summary (record `ar-g01.u1 summary`), summary return questions; PDF p. 79–80 — Unit 2 summary (record `ar-g01.u2 summary`), summary return questions; and more (see review)",
+   "summary": "Each unit asks one question. / Questions to come back to",
+   "decision": "fixed",
+   "change": "Investigations of units 2-7 bring back two earlier letters, chosen as look-alikes. No end-of-course 28-letter review."
+  },
+  {
+   "id": "AR-G01-135",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 7–8 — For parents and teachers (record `ar-g01 adults' guide`), Likely mistakes and repair table; PDF p. 43–44 — Unit 1 summary (record `ar-g01.u1 summary`), A common mistake; PDF p. 79–80 — Unit 2 summary (record `ar-g01.u2 summary`), A common mistake; and more (see review)",
+   "summary": "All letters with the same shape are the same. / Count the dots. Where they sit matters.",
+   "decision": "fixed",
+   "change": "Each unit has its own likely mistake and repair."
+  },
+  {
+   "id": "AR-G01-136",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 4 — Course page: Arabic 1: My first letters (record `ar-g01`), Course about and prerequisites; PDF p. 333–334 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), greeting rows; PDF p. 273 — Unit 8, Lesson 31: Good morning (record `ar-g01.u8.l3`), Story with marked Arabic; and more (see review)",
+   "summary": "28 Arabic letters standing alone; no joined letters or short vowel marks. / [fully vocalized, joined greetings and Qur’an verses in learner check choices]",
+   "decision": "fixed",
+   "change": "Greeting lessons and guide say the child listens and says and need not read the joined words."
+  },
+  {
+   "id": "AR-G01-137",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF p. 331–334 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), letters and greeting table breaks",
+   "summary": "How it was checked",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-138",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "PDF p. 25 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`), Sources; PDF p. 61 — Unit 2, Lesson 7: Meet kha (record `ar-g01.u2.l3`), Sources; PDF p. 97 — Unit 3, Lesson 11: Meet zay (record `ar-g01.u3.l3`), Sources; PDF p. 133 — Unit 4, Lesson 15: Meet dad (record `ar-g01.u4.l3`), Sources; and more (see review)",
+   "summary": "Sources: Qur’an 96:1 / Qur’an 96:4 / Qur’an 96:5 / Qur’an 96:3 / Qur’an 12:2 / Qur’an 30:22",
+   "decision": "fixed",
+   "change": "Every letter lesson lists and shows the Thatcher grammar (verse lessons: in a \"Where the letter comes from\" panel)."
+  },
+  {
+   "id": "AR-G01-139",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 14 — Unit 1, Lesson 1: Meet alif (record `ar-g01.u1.l1`), Step 4; PDF p. 102 — Unit 3, Lesson 12: Meet sin (record `ar-g01.u3.l4`), Step 4; PDF p. 127 — Unit 4, Lesson 14: Meet sad (record `ar-g01.u4.l2`), Step 4; PDF p. 138 — Unit 4, Lesson 16: Meet heavy ta (record `ar-g01.u4.l4`), Step 4; and more (see review)",
+   "summary": "Colour it teal.",
+   "decision": "fixed",
+   "change": "Changed in the course records after checking: \"Use any colour.\""
+  },
+  {
+   "id": "AR-G01-140",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "PDF pp. 25, 61, 97, 133, 169, 205, 241, 277 — Unit 1, Lesson 3: Meet ta (record `ar-g01.u1.l3`); Unit 2, Lesson 7: Meet kha (record `ar-g01.u2.l3`); Unit 3, Lesson 11: Meet zay (record `ar-g01.u3.l3`); Unit 4, Lesson 15: Meet dad (record `ar-g01.u4.l3`); and more (see review)",
+   "summary": "“Draft written with AI help. Not yet reviewed by a teacher or a scholar. Last changed 2026-12-16.” / “These ticks are for you. They are not saved.” / “Without a screen” / “A toy knocks and you say hel",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-141",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 329–330 — Sources used in the course (record `source registers`), Pictures, seven successive unit illustration records titled “Four letter cards.”",
+   "summary": "“Four letter cards” (seven separate entries); each followed by “Original drawing made for this course, written as code” and “Pending: a teacher to confirm a child of this grade reads the drawing as in",
+   "decision": "fixed",
+   "change": "Row drawings now have distinct titles naming their letters in order (newpics and reg-ar-g01.json)."
+  },
+  {
+   "id": "AR-G01-142",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 330 — Sources used in the course (record `source registers`), “A morning window”; PDF p. 344 — Pictures made with an AI image tool (record `picture register`), `is-g01-window-morning`.",
+   "summary": "“Made for this course with an AI image tool, to the school’s brief.” / “Prompt: School course is-g01, picture is-g01-window-morning.”",
+   "decision": "rejected",
+   "reason": "The reused picture and its register entry belong to is-g01; reuse labelling needs a build or register change outside this course."
+  },
+  {
+   "id": "AR-G01-143",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "PDF p. 310 — Sources used in the course (record `source registers`), “Arabic Grammar of the Written Language”; PDF p. 333–334 — Arabic vocabulary of the course (record `ar-g01.vocabulary`), alphabet and greeting verification information; and more (see review)",
+   "summary": "“Arabic 6: the letters and vowel marks, the present tense, the article, place patterns, directions and many words.” / “Also used in Arabic 7 and Arabic 8”; the same entry then lists Arabic 9 and 10, b",
+   "decision": "rejected",
+   "reason": "sources/register.yaml is outside this course's files; the Thatcher entry needs an Arabic 1 line (coordinator)."
+  },
+  {
+   "id": "AR-G01-GEM-001",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Unit 8, Lessons 29–31 and Checks A & B (`ar-g01.u8.l1`, `l2`, `l3`, `check A`, `check B`; pages 263–294)",
+   "summary": "Corrupted right-to-left Arabic, reversed transliteration, and broken answer markup, e.g., `(ʿalaykum salāmu-as (الَّلسَماُ َعَل ْيُكْم [answer Correct[`, `(salām-s ʿalaykumu-wa (وََعَل ْيُمكُ الَّلسَم",
+   "decision": "rejected",
+   "reason": "Data checked by code point: the salam, reply, ṣabāḥu l-khayr and ṣabāḥu n-nūr strings in vocab_ar_g01.json are correct Arabic in logical order with the expected harakat, and the lessons hold only {w:...} references to them. The reversed text and '[answer Correct[' are PDF text-layer extraction of right-to-left text, not course data."
+  },
+  {
+   "id": "AR-G01-GEM-002",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Multiple lessons — Step 3 \"Where is/are the dot(s) on [letter]?\" (`ar-g01.u1.l2` p. 18, `u1.l3` p. 23, `u1.l4` p. 29, `u2.l3` p. 59, `u3.l1` p. 85, `u3.l3` p. 95, etc.)",
+   "summary": "Using the wrong letter card as the illustration for the correct answer (e.g., showing **خ** *kha* as the `[Correct answer] Above the shape` for *ta*, *tha*, *dhal*, and *zay*; showing **ي** *ya* as th",
+   "decision": "fixed",
+   "change": "Real. The 'Where is the dot' options now use three neutral drawings (an empty box with one dot above, below or inside: ar-g01-place-above/below/inside) instead of other letters' cards; 'Inside the hook' is now 'Inside the shape'. New SVGs must be copied into the school with their register entries in reg-ar-g01.json."
+  },
+  {
+   "id": "AR-G01-GEM-003",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Multiple lessons — \"Read a source\" questions in Unit Checks (`ar-g01.u3 check A` p. 108, `check B` p. 113; `ar-g01.u4 check A` p. 144, `check B` p. 149; and `u1`–`u8` check A/B Q3)",
+   "summary": "Identical AI-generated teal closed-book image repeated next to every multiple-choice option (3 identical book pictures per question on `u3`–`u4` checks, and next to letter-name options in `u4 check A`",
+   "decision": "rejected",
+   "reason": "Checked in out-ar/all.json: the letter questions named (seen, loop ta and all 'Which card' items) carry the letter-card pictures, not books. The same book icon on the three options of the verse question is deliberate: every option needs a picture, and an equal neutral one gives no clue."
+  },
+  {
+   "id": "AR-G01-GEM-004",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Unit 1–7 lessons — inline Arabic/transliteration in feedback and Story steps (e.g., `u1.l1` p. 12–14, `u1.l2` p. 17–19, `u1.l3` p. 22–24, `u2.l1` p. 48–50, `u2.l3` p. 59–60)",
+   "summary": "Dropped Arabic glyphs and garbled LaTeX/math rendering in feedback, e.g., `$I(alif).$`, `$<(b\\overline{a}).$`, `$\\Xi(\\overline{i}m).$`, `$\\mathcal{E}(\\overline{i}m).$`, `$\\dot{\\tau}$` (where *kha* ren",
+   "decision": "rejected",
+   "reason": "No '$', LaTeX or inline math exists in the output. {w:id} tokens are the engine's vocabulary references, used only in lessons, units, exhibition and podcast (where the schema allows them); all resolve to vocabulary entries and the school build fails on any left unexpanded in a page. The symbols are PDF text extraction of Arabic."
+  },
+  {
+   "id": "AR-G01-GEM-005",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "`ar-g01 adults' guide` (p. 8)",
+   "summary": "`şabāņu l-khayr`",
+   "decision": "rejected",
+   "reason": "The adults record holds 'ṣabāḥu l-khayr' with U+1E63 and U+1E25; no cedilla or ņ occurs anywhere in the output. Extraction error."
+  },
+  {
+   "id": "AR-G01-GEM-006",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "`ar-g01 adults' guide` (p. 8), `ar-g01.u2` (`l6` p. 52–55), `ar-g01.u4` (`l16` p. 135–138), `ar-g01.u5` (`l17` p. 154–158), `ar-g01.u7` (`l26` p. 231–235), and `vocabulary.yaml` (pp. 332–334)",
+   "summary": "Non-standard English invented letter names: **\"hook ha\"** (ح), **\"loop ta\"** (ط), **\"loop za\"** (ظ), and **\"round ha\"** (ه).",
+   "decision": "fixed",
+   "change": "Adult notes for hook ha, round ha, loop ta and loop za now give the Arabic name (ḥāʾ, hāʾ, ṭāʾ, ẓāʾ), and the grown-up guide says the four English names are picture names made for this course. Child-facing names are unchanged. Ta marbuta is not taught in this grade and is not added."
+  },
+  {
+   "id": "AR-G01-GEM-007",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Multiple lessons — Step 1 \"How many dots can you see?\" (`u1.l1`–`u7.l4`) and Step 3 \"Which card shows [letter]?\"",
+   "summary": "Formulaic, near-identical option wording and text descriptions directly printed underneath every card image (e.g., `A flat boat, two dots above` printed right under **ت**).",
+   "decision": "rejected",
+   "reason": "The option text is the only text equivalent of each card (screen readers and the Listen button use it) and the engine has no picture-only option. Hiding it needs a build change; matching a spoken shape description to the card is still practice with the shape."
+  },
+  {
+   "id": "AR-G01-GEM-008",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 3–7 Qur'an text rendering (`u3 check A` p. 107, `u4.l3` p. 130, `u5.l3` p. 166, `u6.l3` p. 202, `u7.l3` p. 238, `u8.l3` p. 274)",
+   "summary": "Severely broken glyph shaping and reversed word order in the embedded Qur'an verses in the PDF (e.g., `سنَـَٰن مَا لَْم َيْعَلْم` on p. 107; `أْ وََر ُّكبَ ٱ َأْلْك رَمُ` on p. 130; `لُنوَ ... ِيبًّا ",
+   "decision": "rejected",
+   "reason": "The course stores no verse text, only references; the engine prints the frozen Tanzil text with the Qur'an font. Broken joining and word order in the reviewer's copy is PDF text-layer extraction."
+  },
+  {
+   "id": "AR-G01-GEM-009",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 1–7 \"Read a source\" Qur'an selections (`u1.l3` p. 22, `u2.l3` p. 58, `u3.l3` p. 94, `u4.l3` p. 130, `u5.l3` p. 166, `u6.l3` p. 202, `u7.l3` p. 238)",
+   "summary": "Repeating **Qur'an 96:1** in both Unit 1 (Lesson 3, Check A/B) and Unit 7 (Lesson 27, Check A/B), and repeating archaic Pickthall (1930) English (\"thy Lord Who createth\", \"Most Bounteous\", \"portents\",",
+   "decision": "rejected",
+   "reason": "Pickthall is the school's translation and each verse already has a one-line plain gloss for the grown-up beside it. Returning to 96:1, the first verse met, in the last letter unit is intended revision."
+  },
+  {
+   "id": "AR-G01-GEM-010",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "`ar-g01.u1`–`ar-g01.u7` Step 3 \"Try another example\" questions (e.g., `u1.l1` p. 14, `u1.l2` p. 18, `u2.l2` p. 54, `u5.l3` p. 167, `u6.l1` p. 193)",
+   "summary": "Distractors drawn from letters that have **not been taught yet** (e.g., **ن** *nun* and **ي** *ya* appearing in Unit 1 Lessons 2–3 and Check A/B; **ع** *ayn* appearing in Unit 2 Lesson 5 and Check B; ",
+   "decision": "fixed",
+   "change": "Wrong-answer letters in units 1-7 (lessons, retries, both check forms) are now only letters of the same or an earlier unit; checked by script over every letter picture in out-ar/all.json."
+  },
+  {
+   "id": "AR-G01-GEM-011",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "`ar-g01.u1`–`ar-g01.u7` Step 3 questions & `check A`/`check B` (all 28 letters)",
+   "summary": "Extremely repetitive question templates (\"How many dots can you see?\", \"Which card shows X?\", \"Where is/are the dot(s) on X?\", \"Which card has no dots / one dot above?\").",
+   "decision": "rejected",
+   "reason": "A steady four-part routine is kept on purpose for 6-year-olds; the three task kinds and four worked examples already rotate. New task types such as matching pairs would need a wider rewrite that was not done."
+  },
+  {
+   "id": "AR-G01-GEM-012",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "`ar-g01.u8` Check A & B, Q3 (`u8.l3` p. 274, `check A` p. 287, `check B` p. 292)",
+   "summary": "\"O ye who believe! Enter not houses other than your own without first announcing your presence and invoking peace upon the folk thereof.\" + Check A Q3: \"What does the verse say to do first? [Ask, then",
+   "decision": "fixed",
+   "change": "The adult note on the good-morning lesson no longer says the verse is not for the child; it now says 'Read the visiting verse together.' The check keeps its one verse question, which the engine requires, read by the grown-up."
+  },
+  {
+   "id": "AR-G01-GEM-013",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Course-wide AI-generated images (pages 9–10, 31, 45, 67, 81, 103, 117, 139, 153, 175, 189, 211, 225, 247, 263, 273; and Pictures registers pp. 326–331, 336–337 / tail pp. 9–14, 19–20)",
+   "summary": "Unit overview cards (`Four letter cards`), Lesson 29/31 illustrations (`ar-g01-open-door`, `is-g01-window-morning`), and `is-g01-book`.",
+   "decision": "rejected",
+   "reason": "Human review of the pictures cannot be done by an AI; the register keeps them marked pending. The repeated book icon is the deliberate neutral icon on verse options (see 003)."
+  },
+  {
+   "id": "AR-G01-GEM-014",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "`ar-g01.u1.l1`–`ar-g01.u7.l4` (e.g., p. 11, 16, 21)",
+   "summary": "Distractor `I am not sure yet` appears as a clickable multiple-choice option in every question.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-GEM-015",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "`ar-g01.u1.l1` (p. 11), `ar-g01.u2.l2` (p. 52), etc.",
+   "summary": "Generic hint text: `Look above, inside and below the shape.`",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-GEM-016",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Course-wide scope check (`ar-g01` p. 4, 7–8, 297–306)",
+   "summary": "Scope boundary between Grade 1 and Grade 2.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-GEM-017",
+   "by": "Gemini",
+   "severity": "critical",
+   "location": "Arabic vocabulary table (`ar-g01.vocabulary`, `school/content/courses/ar-g01/vocabulary.yaml`; p. 334 / tail p. 17)",
+   "summary": "`letter-mim` displays the wrong Arabic characters **`ہے`** (Urdu *he* + *bari ye*) instead of **`م`** (Arabic *mīm*, U+0645).",
+   "decision": "rejected",
+   "reason": "letter-mim is U+0645 ARABIC LETTER MEEM in vocab_ar_g01.json (checked by code point); no U+06C1 or U+06D2 occurs in the output, and the drawing ar-g01-letter-mim shows the isolated mim (U+FEE1). The reviewer's glyphs are text extraction."
+  },
+  {
+   "id": "AR-G01-GEM-018",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Arabic vocabulary table (`ar-g01.vocabulary`, `school/content/courses/ar-g01/vocabulary.yaml`; pp. 332–335 / tail pp. 15–18)",
+   "summary": "Widespread wrong/corrupted transliteration diacritics in the \"Latin letters\" column: `hã` instead of `ḥāʾ` (for `letter-ha`), `hã` instead of `hāʾ` (for `letter-ha-soft`), `şabāhu l-khayr` instead of ",
+   "decision": "rejected",
+   "reason": "Code points checked: transliterations use U+0101, U+012B, U+016B, U+1E25, U+1E63, U+1E0D, U+1E6D, U+1E93; ha is ḥāʾ and soft ha is hāʾ; sabah-an-nur has damma and shadda on noon and a final kasra. No tilde or cedilla exists. Extraction error."
+  },
+  {
+   "id": "AR-G01-GEM-019",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Sources register (pp. 318–326 / tail pp. 1–9)",
+   "summary": "Unfiltered global sources dump unrelated to Grade 1 Arabic (`Sahih Muslim`, `al-Ilal al-Saghir`, `Jami al-Ulum wa-al-Hikam`, `Nuzhat al-Nazar`, `Marifat Anwa Ulum al-Hadith`, `Convention of capitulati",
+   "decision": "rejected",
+   "reason": "The Sources list is produced by the engine, not by this course's files; school/src/build.mjs (ownSources) filters a one-course Sources page, and the review PDF build is outside this course. For the coordinator if the released page still lists other grades' works."
+  },
+  {
+   "id": "AR-G01-GEM-020",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Arabic vocabulary provenance (`ar-g01.vocabulary`, pp. 332–335 / tail pp. 15–18)",
+   "summary": "Repeated provenance note on all 28 letters: *\"Name and order read on 16 Dec 2026 in the text layer of the archive.org scan of Thatcher (1911), which is garbled; ... Shape description from the AI write",
+   "decision": "rejected",
+   "reason": "The notes state honestly how each entry was checked. Checking against a modern primer with a qualified teacher cannot be done here."
+  },
+  {
+   "id": "AR-G01-GEM-021",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "`Pictures` register (`ar-g01-tail.pdf`, p. 13–14 / full PDF pp. 330–331)",
+   "summary": "Seven separate SVG entries all identically titled `Four letter cards` with no unit number or letter list distinguishing them.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "AR-G01-144",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons for the four shape-named letters, adults",
+   "summary": "Shape words are memory aids, not letter names",
+   "decision": "fixed",
+   "change": "Stories and examples now have the adult say the real name; adult notes give ḥāʾ, hāʾ, ṭāʾ, ẓāʾ and call the shape words helpers only; unit activities and adults page say the same."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person."
+ }
+}
