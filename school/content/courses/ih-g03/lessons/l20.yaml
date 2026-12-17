@@ -1,0 +1,164 @@
+id: ih-g03.u5.l20
+unit: ih-g03.u5
+number: 20
+slug: a-town-like-a-family
+title: A caring town
+question: What helps a town feel like one family?
+outcome:
+  id: ih-g03.u5.o4
+  can: choose a kind act and say why it helps a town
+minutes: 10
+updated: '2026-12-17'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: refuge
+  term: refuge
+  plain: a safe place for someone who needs one
+- id: neighbour
+  term: neighbour
+  plain: someone who lives near you
+sources:
+- q:59:9
+- h:bukhari-2486-g03
+steps:
+- id: open
+  title: A basket at the door
+  minutes: 2
+  blocks:
+  - type: story
+    text: Maya's class is planning a pretend welcome. She sees a picture of a basket with bread and fruit. "Food could be one way," her teacher says. "We always ask a grown-up first." The class talks about other ways.
+  - type: figure
+    asset: is-g03-food-basket
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might help a town feel close?
+    options:
+    - id: kind
+      text: People doing kind things for each other
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: walls
+      text: People only looking after themselves
+      feedback: Then others may be left without help. Read on.
+    - id: keep
+      text: Each person keeping all they have
+      feedback: Then nobody shares. Read on.
+    unsure: Think about the class in the story.
+    hint: A close town is about how people treat each other.
+- id: read
+  title: Read the verse and report
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A verse praises people who loved those who came to them for *refuge*. A report tells of the Ash'ari people, who shared food on one cloth.
+
+      Both show care. A *neighbour* can share, welcome, listen and help. These people were not all born into one family. Here, family means they look out for each other.
+  - type: gloss
+    term: refuge
+  - type: gloss
+    term: neighbour
+  - type: text
+    text: Here is the meaning in our words. These are not the words of the Qur'an. The verse praises believers who already lived in Madinah. They loved the newcomers. They did not envy what the newcomers were given. They put newcomers first, even when they had little.
+  - type: source
+    ref: q:59:9
+    teach_heading: What the verse tells us
+    teach: The verse praises people who gave with love. A grown-up can read the English words with you.
+  - type: source
+    ref: h:bukhari-2486-g03
+    teach_heading: What the report tells us
+    teach: The Ash'ari people shared food when it ran short. They measured it equally. Prophet Muhammad praised them.
+  - type: more
+    title: Hard words in the English
+    text: Fugitives means people who had to leave their homes. Breasts here means hearts. Avarice means wanting to keep everything for yourself.
+  - type: safety
+    title: Keep yourself safe
+    text: The verse praises generous people. You may keep what you need. Never give up food or safety to prove you are kind. Ask a grown-up before you share food.
+  - type: example
+    title: Watch how
+    setup: A new child moves in next door.
+    moves:
+    - label: Kind act
+      text: Say hello with a grown-up you trust.
+    - label: Why it helps
+      text: The child feels noticed.
+- id: picture
+  title: Kind acts around a town
+  minutes: 3
+  blocks:
+  - type: text
+    text: Look at the circle. The middle says Kind town. Kind acts join it.
+  - type: figure
+    asset: ih-g03-u5-family
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which act fits the circle best?
+    options:
+    - id: listen
+      text: Listening to a new neighbour
+      correct: true
+      feedback: Yes. Listening is one of the kind acts.
+    - id: laugh
+      text: Talking over a neighbour
+      feedback: Then the neighbour is not heard.
+    - id: shut
+      text: Taking a neighbour's things without asking
+      feedback: That does not care for the neighbour.
+    unsure: Read the small circles.
+    hint: Look for an act that makes someone feel welcome.
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A new girl at club looks for the glue. You know where it is. What is a kind choice?
+    options:
+    - id: show
+      text: Show her where the glue is
+      correct: true
+      feedback: Yes. That helps her join in.
+    - id: wait
+      text: Point to the wrong shelf
+      feedback: That sends her the wrong way.
+    - id: tell
+      text: Use the glue and say nothing
+      feedback: She still cannot find it.
+    unsure: Picture her first day.
+    hint: Which act helps her find what she needs?
+    reason:
+      prompt: Why does it help?
+      options:
+      - id: belong
+        text: It helps her feel she belongs.
+        correct: true
+        feedback: Yes. A small kind act can do that.
+      - id: win
+        text: It means you must do all her work.
+        feedback: Showing her is not doing her work.
+    retry:
+      prompt: A classmate drops some books. Your teacher is there. What is a kind choice?
+      options:
+      - id: pick
+        text: Ask if you can help pick them up
+        correct: true
+        feedback: Yes. You offer help and let them choose.
+      - id: walk
+        text: Step over the books
+        feedback: That could make someone trip.
+      - id: count
+        text: Tell them to be more careful
+        feedback: That does not help gather the books.
+recall:
+- id: ih-g03.u5.l20.r1
+  q: Whom does the verse praise?
+  a: People who loved and helped the newcomers.
+- id: ih-g03.u5.l20.r2
+  q: Name one act that helps a town feel close.
+  a: Sharing, welcoming, listening or helping.
+paper:
+  title: My kind act
+  text: Draw a small town with two houses. Between them, draw a thing that shows kindness. Do not draw people. Write one sentence that says why it helps.

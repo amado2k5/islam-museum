@@ -1,0 +1,186 @@
+id: ih-g03.u8.l32
+unit: ih-g03.u8
+number: 32
+slug: build-your-own-strip
+title: Your own strip
+question: Can you build your own strip?
+outcome:
+  id: ih-g03.u8.o4
+  can: order four event cards and give one reason
+minutes: 10
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-17" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-17", human_review: none, log: "reviews/ih-g03/review-log.json" }
+terms:
+- id: label
+  term: label
+  plain: a short name on a card
+- id: cooperation
+  term: cooperation
+  plain: working together
+sources:
+- w:museum-records
+- h:bukhari-2325-g03
+steps:
+- id: open
+  title: Four cards on the table
+  minutes: 2
+  blocks:
+  - type: story
+    text: Sami has four blank cards and a pencil. "I want to tell about Madinah," he says. With his crayons he draws a road, a building, two hands and a sheet. "Now how do I put them in order?" He sets the cards on the table.
+  - type: figure
+    asset: is-g03-crayons
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which card is surely first?
+    options:
+    - id: journey
+      text: The journey to Madinah
+      correct: true
+      feedback: Good guess. Now read and check it.
+    - id: build
+      text: Building the mosque
+      feedback: People had to reach the town to build.
+    - id: agree
+      text: The agreement in Madinah
+      feedback: The agreement was made in Madinah, after the move.
+    unsure: Where did people have to go first?
+    hint: Think about what must happen before the others.
+- id: read
+  title: Read about your strip
+  minutes: 3
+  blocks:
+  - type: text
+    text: |-
+      A *label* is a short name on a card. *Cooperation* means working together.
+
+      The journey came first. The mosque, the pairing and the agreement came after it.
+
+      Our records do not put these three in order. Put a question mark on each one. Label your strip Year 1, Hijri calendar.
+
+      A strip is like a short story in pictures. Each card shows one moment. Labels help a reader understand it.
+
+      A sentence about cooperation can say who worked together. It can say what each one did.
+  - type: gloss
+    term: label
+  - type: gloss
+    term: cooperation
+  - type: more
+    title: What the museum's records say
+    text: The journey came first. The mosque was built after arriving. Our records do not put the other events in order.
+    source: w:museum-records
+  - type: source
+    ref: h:bukhari-2325-g03
+    teach_heading: What the report tells us
+    teach: The Ansar asked to divide their palm trees. Prophet Muhammad said no. Then the newcomers would care for the trees. Both would share the fruit.
+  - type: example
+    title: Watch how
+    setup: Kai writes a sentence about cooperation.
+    moves:
+    - label: Card
+      text: The palm trees.
+    - label: Sentence
+      text: The Helpers had the trees, and the newcomers would care for them.
+- id: picture
+  title: Order the four cards
+  minutes: 3
+  blocks:
+  - type: text
+    text: The cards are mixed up. The journey must go first.
+  - type: figure
+    asset: ih-g03-u8-four
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the journey first. Then place the other three.
+    items:
+    - id: mosque
+      text: The mosque is built
+    - id: pact
+      text: The agreement
+    - id: journey
+      text: The journey to Madinah
+    - id: pair
+      text: Brothers are paired
+    orders:
+    - - journey
+      - mosque
+      - pair
+      - pact
+    - - journey
+      - mosque
+      - pact
+      - pair
+    - - journey
+      - pair
+      - mosque
+      - pact
+    - - journey
+      - pair
+      - pact
+      - mosque
+    - - journey
+      - pact
+      - mosque
+      - pair
+    - - journey
+      - pact
+      - pair
+      - mosque
+    why: The journey is first. Any order of the other three is accepted. We are not sure about their order.
+    hint: Which one brought people to the town?
+    unsure: Which card happened before people lived in Madinah?
+- id: try
+  title: Try a new one
+  minutes: 2
+  blocks:
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which sentence about cooperation fits the palm report?
+    options:
+    - id: both
+      text: Newcomers would care for the trees, and both share fruit.
+      correct: true
+      feedback: Yes. Both groups had a part.
+    - id: one
+      text: Only one group gave, and the other only took.
+      feedback: The newcomers would care for the trees.
+    - id: none
+      text: Nobody shared any fruit.
+      feedback: The plan was to share the fruit.
+    unsure: Who would care for the trees?
+    hint: The report names two groups with two parts.
+    reason:
+      prompt: Why is this cooperation?
+      options:
+      - id: together
+        text: Each group had a part in the work.
+        correct: true
+        feedback: Yes. That is working together.
+      - id: trees
+        text: Both groups like dates.
+        feedback: Liking the same food is not working together.
+    retry:
+      prompt: Two children make one poster. One draws and one writes. What is it?
+      options:
+      - id: co
+        text: Cooperation
+        correct: true
+        feedback: Yes. Each child helps with a part.
+      - id: alone
+        text: Working alone
+        feedback: Both children work on it.
+      - id: race
+        text: A race
+        feedback: Nobody is trying to beat the other.
+recall:
+- id: ih-g03.u8.l32.r1
+  q: Which card goes first on your strip?
+  a: The journey to Madinah.
+- id: ih-g03.u8.l32.r2
+  q: What does cooperation mean?
+  a: Working together.
+paper:
+  title: My event strip
+  text: Draw four cards in a row. Put the journey first. Put a question mark on the other three. Add labels and one sentence about cooperation.
