@@ -13,7 +13,7 @@
 html:is([lang="ar"], [lang="ur"]) .gx-elabel { font-family: var(--ar-body); font-size: 12px; }
 .gx-node { cursor: pointer; }
 .gx-node circle { stroke: #f9f8f6; stroke-width: 1.5; }
-.gx-node:hover circle, .gx-node:focus circle { stroke: #ffd77a; stroke-width: 3; }
+.gx-node:hover circle, .gx-node:focus circle, .gx-node.is-active circle { stroke: #ffd77a; stroke-width: 3; }
 .gx-node:focus { outline: none; }
 .gx-node.hop-0 circle { filter: drop-shadow(0 0 14px rgba(197,160,89,.7)); }
 .gx-label { font-size: 13px; fill: #f9f8f6; font-family: var(--sans); paint-order: stroke; stroke: #0f1a26; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
@@ -53,3 +53,15 @@ html:is([lang="ar"], [lang="ur"]) .gx-label { font-family: var(--ar-body); font-
 @media (max-width: 480px) {
   .gx { grid-template-columns: 1fr; }
 }
+
+/* Explore relation labels one node at a time; every original edge/title remains present. */
+.gx-edge.is-active { stroke-opacity: .95; stroke-width: 2; }
+.gx-elabels { pointer-events: none; }
+.gx-card.has-relations { max-block-size: calc(100% - 24px); overflow: auto; }
+.gx-relations { margin-block-start: .6rem; }
+.gx-relations summary { cursor: pointer; min-block-size: 28px; }
+.gx-relations ul { max-block-size: 12rem; overflow: auto; padding-inline-start: 1.2rem; margin-block: .4rem 0; }
+.gx-relations li { margin-block-end: .4rem; overflow-wrap: anywhere; }
+/* RTL font metrics must not give the search field a viewport-wider intrinsic size. */
+.gx-form > span { max-inline-size: 100%; }
+.gx-form input[type="text"] { max-inline-size: 100%; }

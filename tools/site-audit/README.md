@@ -84,12 +84,22 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 44 Chromium cases cover seven languages in Light/Dark/White,
+The default 88 Chromium cases cover seven languages in Light/Dark/White,
 standard desktop home fit, native arrival state and Previous focus, sampled
 real-link/Back composition restoration, compact EN/AR PageTools keyboard focus,
 all four legacy home fragments with JavaScript on/off, and native print
-restoration plus a PDF. Firefox/WebKit run the same 43 non-print cases; native
-PDF generation remains explicitly Chromium-only. Fragment checks wait for
+restoration plus a PDF. Bounded EN/AR checks in all three appearances also cover
+the five Learn actions, Pagefind and timeline search fields, native positive/no-match/clear
+queries, and conservative contrast bounds for computed timeline cover gradients.
+Color 4 values are converted by the browser; opaque surfaces and visible field
+boundaries are required. The gradient bound covers arbitrary cover colors; it is
+not a claim that every image was pixel-audited. Firefox/WebKit run the same 87 non-print cases; native
+PDF generation remains explicitly Chromium-only. Another 24 cases cover EN/AR at
+320px: Ansab, Decisions, Palestine Solidarity Day, Jinn & Devils, Librarians,
+Ritha, Seerah, World, Miracles, Messengers, Qurun and Academy Awards. These sample
+fixed/nested grids, long URLs, the hidden data table and named keyboard-scroll
+regions. Native reveal precedes reflow checks; the Jinn matrix retains its
+keyboard activation, existing outline links and Escape focus return. Fragment checks wait for
 observed scroll/font settlement in Node, so they also work when page JavaScript
 is disabled. No CSS, application listener, content, focus or scroll override is
 installed to make the application pass.
@@ -134,4 +144,13 @@ artifact. All pre-existing job definitions, gates and assertions are unchanged.
 The preview node check is named explicitly to avoid Vitest collecting a
 `node:test` file; the added CI step runs it directly before browser checks.
 
+The two existing desktop System cases and six compact cases verify native focus exit from Wings, Explore, Accessibility and Language, requiring the exact next header control to retain visible focus. PageTools keeps its separate behavior checks.
+
+The existing compact cases also verify native forward/reverse exit, unobscured Search/brand focus, and one toggle per pointer click without losing header destinations. WebKit uses native Option-Tab for these exits under its host keyboard preference.
+
 Compact keyboard checks include nested Accessibility and Language panels: first Escape returns to the child summary, second Escape returns to Menu, and reopening appearance controls still works. Native select popup dismissal is a separate browser behavior and is not simulated by this check.
+
+The two System-appearance cases use native browser media emulation to verify the
+shortcut action name after a system scheme change, its actual click result, and
+explicit Light/Dark/White colors staying fixed. This does not mutate OS settings
+or replace matchMedia, application listeners or storage.

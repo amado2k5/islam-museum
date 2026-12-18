@@ -1,6 +1,7 @@
 // The school's one deferred script. Everything on the page already works as plain HTML; this
 // adds the menu language, stepping, checking, optional memory, search and offline saving.
 // It makes no request except for the school's own static files.
+import "../../../shared/page-tools/runtime.js";
 import { applyUi } from "./i18n.js";
 import * as store from "./store.js";
 import { initActivities } from "./activities.js";

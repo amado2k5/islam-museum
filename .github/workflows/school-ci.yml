@@ -12,6 +12,7 @@ on:
   pull_request:
     paths:
       - "school/**"
+      - "shared/page-tools/**"
       - "!school/docs/**"
       - "workers/school/**"
       - ".github/workflows/school-*.yml"
@@ -28,7 +29,9 @@ jobs:
   check:
     name: Check, test and build the preview
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # The full corpus outgrew the former 30-minute budget; see docs/site/school-ci-capacity.md.
+    # All browser assertions, both projects and the subsequent host tests remain required.
+    timeout-minutes: 300
     steps:
       # Only the school's own folders are checked out, with the two museum folders its Qur'an snapshot is verified
       # against (school/tools/snapshot-quran.mjs reads them from git and changes nothing) and the workflow files the
@@ -38,6 +41,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             school
+            shared/page-tools
             workers/school
             data/passage
             data/work/quran-source

@@ -48,15 +48,16 @@ export const BUDGETS: Budget[] = [
   // 86.9 KB under the same layout). 25 October 2026: shared chrome was slimmed (compact preferences menu markup,
   // minified prefs script) so the original 120 KB ceiling was kept per the never-raise-the-budget rule. 12 November 2026:
   // raised to 150 KB by the founder's decision (the page measured 121.6 KB, the shared layout had grown).
-  // 18 December 2026: owner authorized redesign budget adjustments. This and the two
-  // marked routes below gain 5 KB for shared accessible controls and theme pairing;
-  // coverage and JS ceilings remain intact. See docs/engineering/museum-interface.md.
-  { family: "classroom quiz", route: "/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/", html: 155 * KB, js: 15 * KB },
+  // 18 December 2026: owner authorized measured redesign budget adjustments.
+  // Five near-limit routes account for the shared accessible shell/theme additions;
+  // all86 route checks and every JS ceiling stay intact. Exact values and measured
+  // byte deltas are documented in docs/engineering/museum-interface.md.
+  { family: "classroom quiz", route: "/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/", html: 158 * KB, js: 15 * KB },
   // E3 step 2: the daily challenge (Century Challenge, five rounds a day) at the child-activity ceiling of plan §3
   // 12 November 2026: raised from 120 to 150 KB by the founder's decision for both daily-challenge routes, the same
   // step and the same cause as the classroom quiz above (the pages measured 120.7 KB in build run 43257201121; the page
   // is unchanged, the shared layout grew).
-  { family: "daily challenge", route: "/ar/learn/daily/", html: 150 * KB, js: 12 * KB },
+  { family: "daily challenge", route: "/ar/learn/daily/", html: 154 * KB, js: 12 * KB },
   { family: "listing", route: "/ar/learn/facts/", html: 600 * KB, js: 10 * KB },
   { family: "printable pack", route: "/ar/learn/facts/poster/", html: 200 * KB, js: 6 * KB },
   { family: "listing", route: "/ar/learn/teachers/packs/", html: 600 * KB, js: 10 * KB },
@@ -74,13 +75,13 @@ export const BUDGETS: Budget[] = [
   // 9 December 2026: the home reached 170.2 KB in CI (140.4 KB on 6 November); the header every page shares had grown about 27 KB,
   // the page's own lists about 2 KB. The page's repeated inline styles became classes declared once (about 16 KB); not raised.
   { family: "browser home", route: "/ar/modern/", html: 170 * KB, js: 14 * KB },
-  { family: "browser listing", route: "/ar/modern/figures/", html: 705 * KB, js: 14 * KB }, // owner-authorized redesign allowance, 18 December
+  { family: "browser listing", route: "/ar/modern/figures/", html: 708 * KB, js: 14 * KB }, // owner-authorized redesign allowance, 18 December
   { family: "browser section", route: "/ar/modern/film/", html: 400 * KB, js: 14 * KB },
   // E4 step 1: the teen wing — hub, two band pages, and the daily/where mirrors under /shabab/
   { family: "teen hub", route: "/ar/shabab/", html: 200 * KB, js: 30 * KB },
   { family: "teen band", route: "/ar/shabab/scholars/", html: 170 * KB, js: 12 * KB },
   { family: "teen band", route: "/ar/shabab/researchers/", html: 170 * KB, js: 12 * KB },
-  { family: "daily challenge", route: "/ar/shabab/daily/", html: 150 * KB, js: 12 * KB },
+  { family: "daily challenge", route: "/ar/shabab/daily/", html: 154 * KB, js: 12 * KB },
   { family: "teen activity", route: "/ar/shabab/where/", html: 220 * KB, js: 8 * KB },
   // E4 steps 3–6: the taught wing — topics index, one page per kind, cards and the Journey Map.
   { family: "teen listing", route: "/ar/shabab/topics/", html: 400 * KB, js: 8 * KB },
@@ -91,7 +92,7 @@ export const BUDGETS: Budget[] = [
   { family: "teen activity", route: "/ar/shabab/dilemmas/hijra-leave/", html: 170 * KB, js: 10 * KB },
   { family: "teen listing", route: "/ar/shabab/detective/", html: 300 * KB, js: 8 * KB },
   { family: "teen activity", route: "/ar/shabab/detective/niyya-chain/", html: 170 * KB, js: 10 * KB },
-  { family: "teen map", route: "/ar/shabab/journey/", html: 175 * KB, js: 10 * KB }, // owner-authorized redesign allowance, 18 December
+  { family: "teen map", route: "/ar/shabab/journey/", html: 179 * KB, js: 10 * KB }, // owner-authorized redesign allowance, 18 December
 ];
 
 /** The listing pages (audit of 13 November 2026, S18), kept apart from the education table above, whose routes a test maps to source files. */

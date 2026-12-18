@@ -61,10 +61,12 @@ const show = sections.length > 0 || honours.length > 0 || press.length > 0 || wi
       <>
         <h3 style="font-size:1rem;margin:14px 0 6px">{M.winners_title} <span class="muted">{num(awarded.length, lang)}</span></h3>
         {awarded.length === 0 ? <p class="muted" style="margin:0">{M.no_winners}</p> : (
-          <table style="border-collapse:collapse;width:100%;font-size:.92rem">
+          <div class="modern-winners-scroll" role="region" aria-label={M.winners_title} tabindex="0" style="max-width:100%;overflow-x:auto">
+          <table style="border-collapse:collapse;width:100%;font-size:.92rem;overflow-wrap:anywhere">
             <thead><tr><th style="text-align:start;padding:4px 8px">{M.col_year}</th><th style="text-align:start;padding:4px 8px">{M.col_who}</th><th style="text-align:start;padding:4px 8px">{M.col_result}</th><th style="text-align:start;padding:4px 8px">{M.col_category}</th></tr></thead>
             <tbody>{awarded.map((a) => <tr style="border-top:1px solid var(--line)"><td style="padding:4px 8px">{a.year ? yearText(Number(a.year), lang) : M.year_unknown}</td><td style="padding:4px 8px">{a.to?.href ? <a href={a.to.href}>{a.to.label}</a> : a.to?.label}</td><td style="padding:4px 8px">{a.role ? resultLabel(a.role) : ""}</td><td style="padding:4px 8px">{a.note ?? ""}</td></tr>)}</tbody>
           </table>
+          </div>
         )}
       </>
     )}

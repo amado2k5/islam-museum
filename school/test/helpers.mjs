@@ -6,7 +6,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import YAML from "yaml";
 import { SCHOOL, sha256, walk } from "../src/lib/util.mjs";
-import { loadSite } from "../src/lib/load.mjs";
+import { loadSite, LOCALES } from "../src/lib/load.mjs";
+import { buildSite as buildSchoolSite } from "../src/build.mjs";
 import { reviewables, releaseDigest } from "../src/lib/release.mjs";
 
 const COURSE = "content/courses/is-g06";
@@ -17,6 +18,14 @@ export function tempDir(prefix = "school-test-") {
   const d = mkdtempSync(join(tmpdir(), prefix));
   temps.push(d);
   return d;
+}
+
+/** Explicitly partial unit-test build: only this helper's temporary roots may omit unused menu dictionaries.
+ * The actual CLI never calls this adapter and always checks the complete seven-language utility contract. */
+export function buildFixtureSite(opts) {
+  if (!opts?.root || !temps.includes(opts.root)) throw new Error("A fixture build requires an owned temporary root");
+  const pageToolLocales = LOCALES.filter(loc => Object.keys(readYaml(opts.root, `i18n/${loc}.yaml`) ?? {}).length > 0);
+  return buildSchoolSite({ ...opts, pageToolLocales });
 }
 
 /**

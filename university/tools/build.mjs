@@ -26,6 +26,7 @@ import { applyAiReleases, AI_RELEASE_DECISION } from "./lib/release.mjs";
 import * as P from "./lib/pages.mjs";
 import * as C from "./lib/pages-course.mjs";
 import * as S from "./lib/studio.mjs";
+import { assertPageToolLabels } from "../../shared/page-tools/check.mjs";
 
 const arg = (name, def) => { const i = process.argv.indexOf("--" + name); return i > 0 ? process.argv[i + 1] : def; };
 const target = arg("target", "preview");
@@ -89,6 +90,7 @@ if (target === "release") fs.rmSync(FINAL, { recursive: true, force: true });
 const flatten = (o, pre = "", out = {}) => { for (const [k, v] of Object.entries(o || {})) { if (v && typeof v === "object") flatten(v, pre + k + ".", out); else out[pre + k] = String(v); } return out; };
 const dict = {};
 for (const l of P.LANGS) { const f = path.join(UNI, "src", "i18n", l.code + ".yaml"); dict[l.code] = fs.existsSync(f) ? flatten(parse(fs.readFileSync(f, "utf8"))) : {}; }
+assertPageToolLabels(dict, { flat: true });
 const T = (lang) => (key, vars) => { let s = dict[lang][key] ?? dict.en[key]; if (s === undefined) { missing.add(key); s = key; } return vars ? s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)) : s; };
 const missing = new Set();
 
@@ -223,7 +225,7 @@ write("assets/data/search.json", JSON.stringify(search));
 
 // ---- styles, scripts, fonts
 const cssDir = path.join(UNI, "src", "styles");
-const css = fs.readdirSync(cssDir).filter((f) => f.endsWith(".css")).sort().map((f) => fs.readFileSync(path.join(cssDir, f), "utf8")).join("\n");
+const css = fs.readFileSync(path.join(REPO, "shared/page-tools/style.css"), "utf8") + "\n" + fs.readdirSync(cssDir).filter((f) => f.endsWith(".css")).sort().map((f) => fs.readFileSync(path.join(cssDir, f), "utf8")).join("\n");
 write("assets/app.css", (await esbuild.transform(css, { loader: "css", minify: true })).code);
 const labsDir = path.join(UNI, "src", "client", "labs");
 const openLabIds = new Set(labs.filter((l) => l.status === "open").map((l) => l.id));

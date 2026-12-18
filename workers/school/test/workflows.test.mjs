@@ -57,7 +57,7 @@ test("no school workflow builds, tests, publishes or deploys anything of another
     // The folders a job checks out are the school's own, plus the two museum folders the Qur'an snapshot is verified
     // against (read only) and the repository's one pinned wrangler.
     const checkedOut = [...text.matchAll(/sparse-checkout: \|\n((?: {12}\S.*\n)+)/g)].flatMap((m) => m[1].trim().split(/\s+/));
-    for (const folder of checkedOut) assert.ok(["school", "school/tools", "workers/school", "workers/r2-sync", "data/passage", "data/work/quran-source", ".github/workflows"].includes(folder), `${name} checks out ${folder}`);
+    for (const folder of checkedOut) assert.ok(["school", "shared/page-tools", "school/tools", "workers/school", "workers/r2-sync", "data/passage", "data/work/quran-source", ".github/workflows"].includes(folder), `${name} checks out ${folder}`);
     // Every checkout is a sparse one: no job has the whole repository on disk.
     assert.equal((text.match(/uses: actions\/checkout@/g) ?? []).length, (text.match(/sparse-checkout: \|/g) ?? []).length, `${name} has a checkout of the whole repository`);
   }
@@ -78,7 +78,7 @@ test("no other workflow builds, tests or deploys the school, and the school is i
 test("the checks run on a pull request to the school's own paths, with read-only access, no secret and no artifact", () => {
   const text = read("school-ci.yml");
   const on = triggers(text);
-  assert.deepEqual(pathsOf(on, "pull_request"), ["school/**", "!school/docs/**", "workers/school/**", ".github/workflows/school-*.yml"]);
+  assert.deepEqual(pathsOf(on, "pull_request"), ["school/**", "shared/page-tools/**", "!school/docs/**", "workers/school/**", ".github/workflows/school-*.yml"]);
   assert.match(on, /\n  workflow_dispatch:/);
   assert.ok(!/\b(push|schedule|workflow_run|pull_request_target):/.test(on), "the checks start on something other than a pull request or a person");
   const body = code(text);
@@ -98,7 +98,7 @@ test("the checks run on a pull request to the school's own paths, with read-only
 test("the build runs on a push to main for the school's own paths, keeps one artifact, and deploys nothing", () => {
   const text = read("school-build.yml");
   const on = triggers(text);
-  assert.deepEqual(pathsOf(on, "push"), ["school/**", "!school/docs/**", "workers/school/**", ".github/workflows/school-*.yml"]);
+  assert.deepEqual(pathsOf(on, "push"), ["school/**", "shared/page-tools/**", "!school/docs/**", "workers/school/**", ".github/workflows/school-*.yml"]);
   assert.match(on, /\n  push:\n    branches: \[main\]\n/);
   assert.match(on, /\n  workflow_dispatch:\n    inputs:\n      target:/);
   assert.match(on, /options: \[preview, release\]\n\s+default: preview/);
@@ -285,4 +285,15 @@ test("the workflows parse as YAML (where the school's dependencies are installed
   }
   assert.deepEqual(Object.keys(YAML.parse(read("school-deploy.yml")).jobs), ["spacing", "production", "notify-indexnow"]);
   assert.deepEqual(Object.keys(YAML.parse(read("school-deploy-env.yml")).on.workflow_call.outputs), ["target", "release_id", "site_url", "robots"]);
+});
+
+
+test("only School check/build jobs consume the shared page utilities, as a narrow static input", () => {
+  for (const name of FIVE) {
+    const text = code(read(name));
+    const consumes = ["school-ci.yml", "school-build.yml"].includes(name);
+    assert.equal(text.includes("            shared/page-tools\n"), consumes, name);
+    assert.equal(text.includes('"shared/page-tools/**"'), consumes, name);
+    assert.ok(!text.includes("            shared\n"), `${name}: whole shared tree checked out`);
+  }
 });

@@ -96,7 +96,7 @@ const desc = stripNeedsSource(summaryRaw(n, lang)).replace(/\{cite:[^}]*\}/g, ""
             ); })}
           </ol>
         ) : (
-          <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px">
+          <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 320px),1fr));gap:12px">
             {g.items.slice(0, SUBJECT_ROWS).map((p) => { const h = report(p.node); return (
               <li class="panel" style="padding:14px 16px">
                 <p style="margin:0;font-weight:600"><a href={h.href}>{h.label}</a></p>

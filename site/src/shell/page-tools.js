@@ -69,6 +69,8 @@
     menu.querySelector('[data-capture-tools]').hidden = !navigator.mediaDevices?.getDisplayMedia;
     document.addEventListener('fullscreenchange', syncFullscreen);
     syncFullscreen();
+    // The School changes interface language without replacing the page or capture job.
+    menu.addEventListener('page-tools:labels', () => { syncFullscreen(); say(''); });
     // Compact navigation owns the scrollport. Firefox may keep only the center
     // of a focused control visible; reveal its complete bounds without motion.
     panel.addEventListener('focusin', event => {
@@ -150,6 +152,8 @@
     menu.addEventListener('keydown', event => {
       if (event.key === 'Escape' && menu.open) { event.stopPropagation(); menu.open = false; summary.focus(); }
     });
+    // Keyboard users may leave a floating disclosure without clicking outside it.
+    document.addEventListener('focusin', event => { if (menu.open && !menu.contains(event.target)) menu.open = false; });
     document.addEventListener('click', event => { if (menu.open && !menu.contains(event.target)) menu.open = false; });
     menu.hidden = false;
   });

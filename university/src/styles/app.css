@@ -370,3 +370,10 @@ a.cite { display: inline-block; min-width: 1.5em; padding: 0 .35em; margin-inlin
   :root, :root[data-theme], :root:not([data-theme]) { --paper: #fff; --paper-2: #fff; --card: #fff; --ink: #000; --ink-2: #333; --ink-3: #444; --line: #aaa; --line-2: #777; --green: #0f4c41; --green-2: #17695a; --green-soft: #fff; --gold: #765717; --gold-ink: #765717; --gold-soft: #fff; --red: #a23b2a; --red-soft: #fff; --blue: #1f4e79; --ok: #1d7a4f; --ok-soft: #fff; color-scheme: light; }
   body { color: #000; }
 }
+
+/* Shared utilities stay local to this application's palette and release assets. */
+.page-tools { --fg: var(--ink); --muted: var(--ink-2); --bg: var(--paper); --panel: var(--paper-2); --line: var(--line-2); --focus: var(--green); --museum-shadow: var(--shadow); font: inherit; flex: none; }
+@media (max-width: 700px) { .top-tools .theme-control select { max-width: min(7rem, calc(100vw - 222px)); } }
+
+.xp-full-status { flex-basis: 100%; margin: 0; color: var(--ink-2); font-size: .85rem; }
+.xp-full-status:empty { display: none; }

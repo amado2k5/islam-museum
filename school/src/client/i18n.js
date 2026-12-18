@@ -16,7 +16,7 @@ export function t(key, args) {
   return String(msg).replace(/\{([a-z]+)\}/g, (m, k) => (args && k in args ? String(args[k]) : m));
 }
 
-const ATTRS = ["aria-label", "placeholder", "title"];
+const ATTRS = ["aria-label", "placeholder", "title", "data-copied", "data-cancelled", "data-unavailable", "data-manual", "data-saved", "data-enter", "data-exit"];
 const argsOf = (el) => { try { return el.dataset.i18nArgs ? JSON.parse(el.dataset.i18nArgs) : undefined; } catch { return undefined; } };
 
 /** Put the active menu language into every marked element under `root`. Safe to call again. */
@@ -33,6 +33,7 @@ export function applyUi(root = document) {
   for (const a of root.querySelectorAll("a[data-museum]")) a.href = `https://islam.museum/${loc}/`;
   for (const a of root.querySelectorAll("a[data-ui-choice]")) { if (a.dataset.uiChoice === loc) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }
   for (const el of root.querySelectorAll("[data-ui-unreviewed]")) el.hidden = loc === "en" || C.reviewed.includes(loc);
+  for (const menu of root.querySelectorAll("[data-page-tools]")) menu.dispatchEvent(new Event("page-tools:labels"));
   document.documentElement.removeAttribute("data-ui-pending");
 }
 

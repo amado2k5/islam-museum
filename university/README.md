@@ -12,7 +12,11 @@ The public name is **Open Islamic Education**. The address says "university", bu
 
 - `data/work/quran-source/` (the frozen Tanzil text: lessons name a verse by number, the build prints the text, nobody types it)
 - `data/passage/` (verified wording of hadith and other passages, by record id)
-- nothing else. The museum's site, scripts and data model do not depend on this folder, and this folder does not import the museum's code.
+- `shared/page-tools/` (the optional fullscreen/share/local-capture utilities, bundled into this app's own assets and offline packs; see its README for generated-source ownership).
+
+No other product is built or deployed by these workflows. The shared utility module reads no learner
+progress or preferences, and makes no runtime request to another product. Existing lesson Focus,
+Explorer fullscreen, print styles and local exports remain available.
 
 ## Commands
 

@@ -96,6 +96,7 @@ html:is([lang="ar"], [lang="ur"]) .arrival :is(.arrival-kind, .arrival-desk-top,
 .arrival-moment-date { color: var(--gold-text); font-size: .8rem; line-height: 1.4; }
 .arrival-moment-date small { display: block; color: var(--muted); font-size: .75rem; }
 .arrival-moments li a { color: var(--fg); text-decoration-thickness: 1px; text-underline-offset: .2em; font-size: 1.05rem; line-height: 1.4; overflow-wrap: anywhere; }
+.arrival-moments li .flip { margin-inline-start: .25em; }
 .arrival-board-footer { display: flex; flex-wrap: wrap; align-items: start; gap: 0 .8rem; }
 .arrival-date-key { flex: 1; min-width: min(100%, 9rem); }
 .arrival-date-key > summary { min-height: 44px; display: flex; align-items: center; font-size: .8rem; color: var(--link); cursor: pointer; }

@@ -21,6 +21,7 @@ The owner's scope and preservation requirements are recorded in
 | Visit artwork and frame details | `MuseumAtmosphere.astro`, `MuseumArtCredit.astro`, `museum-atmosphere.css` | Allowlisted non-lettered architecture grounds, visible illustration credits, decorative colors only; one stable setting per visit. |
 | Appearance, motion, text size, television and menu behavior | `A11yPrefs.astro`, `site/src/shell/shell.js` | Preserve existing preference keys, keyboard operation and root language redirect behavior. |
 | Fullscreen, share, copy, print and local screenshot tools | `PageTools.astro`, `page-tools.css`, `site/src/shell/page-tools.js` | Capability detection and explicit visitor actions; never request capture permission on page load. |
+| School/University shared page utilities | `shared/page-tools/`, `tools/build-museum-shell.mjs`, each app's existing shell/client/style and seven dictionaries | Generate runtime/style/labels from museum owners; bundle locally with each app. Preserve privacy, offline manifests and existing print/export/Explorer actions. |
 | Standalone collection inspection | `pages/[lang]/collection/gallery.astro`, `components/objects/` | Camera coordinates, controls, keyboard behavior and history remain authoritative. Existing seven-language chrome belongs in `objects/labels.json`; sourced inspection text and coordinates stay in `objects/inspection.json`. |
 | Shared museum UI words | `i18n/{ar,en,ur,fr,es,tr,id}.yaml` | Add the same keys in every language. The `museum` block owns new shared interface labels. |
 | School appearance and settings | `school/src/styles/site.css`, `school/src/client/ui.js`, `school/src/client/panels.js`, `school/i18n/` | Keep the head's initial appearance consistent with Settings; retain none/session/local memory choices. |
@@ -227,6 +228,34 @@ and stops every media track on success, failure or cancellation. It does not
 upload a screenshot. Label simulated capture tests separately from real browser
 permission or clipboard tests.
 
+School and University consume the same authored PageTools behavior through the
+generated `shared/page-tools/runtime.js`, `style.css` and `labels.json`. Their
+existing bundles include these locally; no runtime request crosses to the museum.
+`shared/page-tools/render.mjs` adapts the markup and `check.mjs` rejects missing,
+empty or stale labels in every supported language during either production build.
+Only the explicitly partial School unit-fixture adapter may declare a smaller
+language set; missing production dictionaries never imply a smaller contract.
+Regenerate all three outputs with `node tools/build-museum-shell.mjs` and retain
+the generated-parity gate. Keep exact shared-path triggers and sparse inputs in
+both apps' check/build workflows; do not widen them to unrelated products.
+
+School changes interface language in place. Refresh its toolbar text and status
+data attributes, then dispatch `page-tools:labels` on the same menu; never replace
+the menu, duplicate handlers or interrupt a capture to translate its controls.
+Its sole new input is an unnamed, readonly current-URL copy fallback, inside the
+toolbar. Retain the privacy assertions against writable, named, duplicated or
+misplaced inputs. Utilities never read learner state or change the memory choice.
+University keeps its existing Explorer fullscreen target and native Focus/export
+controls; failed fullscreen attempts expose a localized polite status within the
+Explorer. The root language dispatcher and bare404 remain minimal entry shells.
+
+After a shared edit, rebuild and verify both education release artifacts and their
+offline manifests, as well as the museum. Record the app tree, shared inputs,
+canonical owners and dictionary hashes; an app-only tree hash no longer fully
+identifies its interface. Repeat native language changes during fullscreen,
+keyboard exit, blocked-storage, offline, print and explicitly labeled simulated
+capture cases. A prior app build cannot validate later shared source changes.
+
 Map, timeline, graph, collection, text and learning explorers keep their own
 interaction models. Use their existing sources, controls, alternate list views,
 deep links and full-screen behavior. Shared styling does not authorize changing
@@ -318,6 +347,16 @@ Accessibility, Language or page tools and restores focus to its summary; the
 next press closes the enclosing compact menu and restores focus to Menu. A
 closed disclosure must not cancel that parent key event.
 
+Compact navigation closes when keyboard focus leaves its owning menu, keeping
+the newly reached control in place and visible. Exclude the Menu button itself
+from that dismissal so pointer clicks still toggle exactly once. Test forward
+and reverse native tabbing as well as Escape; Firefox can expose the actual
+scrollport as an intermediate keyboard stop. Hidden controls inside closed
+disclosures must not count as visible tab-sequence endpoints.
+Header Wings/Explore, Accessibility and Language disclosures also close when
+focus leaves their own panel, without restoring or redirecting that focus.
+Do not attach this guard to unrelated content disclosures or native selects.
+
 Release verification must cover a warmed unversioned-script cache followed by
 new markup, and old markup loading the new script. Query-bearing script URLs
 still count all shell bytes in `check-weight`; preserve its suffix fixtures and
@@ -356,22 +395,33 @@ Record each changed value and its measured usability, accessibility and payload
 impact. Keep the checks running and preserve functional coverage; a budget change
 is not evidence of faster loading. Deployment remains a separate approval.
 
-The three HTML-plus-shell allowances in `scripts/check-weight.ts` change as follows;
-all route checks, JavaScript limits and Lighthouse thresholds remain active.
+The five HTML-plus-shell allowances in `scripts/check-weight.ts` change as follows;
+all86 route checks, every JavaScript limit and Lighthouse threshold remain active.
+These weights are uncompressed HTML plus referenced shared shell scripts; they
+are not network transfer or page-load timing measurements.
 
-| Route | Previous ceiling | Redesign ceiling |
+| Route | Original ceiling | Redesign ceiling |
 |---|---:|---:|
-| `/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/` | 150 KiB | 155 KiB |
-| `/ar/modern/figures/` | 700 KiB | 705 KiB |
-| `/ar/shabab/journey/` | 170 KiB | 175 KiB |
+| `/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/` | 150 KiB | 158 KiB |
+| `/ar/modern/figures/` | 700 KiB | 708 KiB |
+| `/ar/shabab/journey/` | 170 KiB | 179 KiB |
+| `/ar/learn/daily/` | 150 KiB | 154 KiB |
+| `/ar/shabab/daily/` | 150 KiB | 154 KiB |
 
-These routes were close to their previous ceilings before the redesign. The
-second compiled sample measured 150.6, 701.8 and 171.0 KiB respectively, including
-the shared shell. Each allowance grows by 5 KiB to accommodate the accessible
-controls and consistent theme pairs. The final change report records the exact
-baseline and final bytes; keep future growth inside a measured budget rather than
+The completed Candidate6 sample measured152.9,704.0,173.2,149.2 and149.2KiB
+respectively. Its first three allowances were155,705 and175KiB. The subsequent
+keyboard focus, native menu-exit and System-label fixes add2,680 bytes to the
+generated shell, and the shared PageTools fixes add141 bytes. The measured
+global and education CSS changes add176 bytes and157 bytes where present.
+The source-delta model therefore adds2,997 or3,154 bytes to these emitted pages;
+raising each affected allowance by the rounded-up3 or4KiB preserves its previous
+spare capacity. All other81 route allowances remain unchanged.
+
+This model is not a final compiled weight result. The final build must run the
+complete existing weight gate, and the change report records baseline and final
+bytes separately. Keep future growth inside a measured budget rather than
 silently increasing these values. Family-specific CSS extraction and shell
-minification are part of the payload reduction, not reasons to remove content.
+minification reduce payload; they do not justify removing content.
 
 When styling descendants created by a client script, Astro's scope marker exists
 only on server-rendered nodes. Anchor the selector to a scoped static ancestor
@@ -388,3 +438,95 @@ blindly reverting every asset can break redesigned pages still open in browsers.
 Appearance/storage readers must tolerate older or absent keys. Publishing or
 deploying the result remains a separate authorized action; a draft pull request
 does not deploy the museum.
+
+## Maintaining contrast in controls and illustrated cards
+
+Pair each solid button surface with its own foreground. Education doors use
+`--edu-on-accent`: a pale gold action needs dark ink, while the green and teal
+actions retain white lettering. Do not apply one dark-theme foreground to every
+accent. Explicit Light and White must still override an operating-system Dark
+preference. The header theme shortcut listens for system color-scheme changes so
+its accessible action name continues to describe the result of clicking it.
+
+Pagefind loads its own generated stylesheet asynchronously. Its search input and
+placeholder overrides use stable application classes with sufficient specificity;
+do not depend on stylesheet arrival order or generated Svelte class names. Test
+the actual placeholder opacity as well as its color, the input boundary, native
+query/clear behavior, and the restored empty-state hint.
+
+Time-browser cards place at least 80% theme ground over their existing cover
+images. The CTA's explicit opaque foreground must win over the generic span
+opacity. Recheck text against arbitrary bright and dark image content when changing
+these stops; a passing screenshot of one photograph does not establish contrast
+for every cover. The search field has an opaque semantic surface and a visible
+border. Cover URLs, titles, dates, result links and search data remain authoritative.
+
+## Reflow and graph reading
+
+Bound a card grid's minimum track by its available width, for example
+`minmax(min(100%, 320px), 1fr)`. A fixed 320px track cannot fit inside a 320px
+viewport after page padding. Apply this at the owning template; do not hide
+document overflow or clip scholarly text. Literal URLs and source identifiers
+may wrap with `overflow-wrap: anywhere` while their exact text and destinations
+remain unchanged. Real two-dimensional tables retain their headers and cells,
+with a named keyboard-accessible scrolling region where needed. Visually hidden
+table alternatives must retain their accessible contents without contributing
+their intrinsic width to the document.
+
+The constellation graph positions labels independently of its unchanged nodes
+and edges. Placement accounts for loaded fonts and viewport changes. Focus or
+hover reveals a selected node's full name and relevant relationships; the card's
+native disclosure lists complete subject–predicate–object triples with the real
+links. Preserve logical source/target order and the direction-aware separator in
+Arabic and Urdu. Escape returns focus to the originating node. Tiny scaled SVG
+labels on a phone are not an independent readable view: retain the CSS-sized
+detail card and complete connections list as reading alternatives. Do not infer
+that collision-free labels are necessarily large enough to read.
+
+Keyboard focus in a horizontally scrolling widget must reveal the actual
+control through its owning scrollports, sticky header and explicitly marked
+readout. Observe input modality without intercepting keys: pointer activation
+and dragging must retain their original behavior. Cancel a stale keyboard focus
+scroll only inside a genuinely overflowing widget. Oversized arcs cannot fit
+entirely; reveal their visible intersection without alternating impossible edges.
+Keep this separate from compact-menu focus and from camera-based diagrams.
+
+SurahMap reveals keyboard-selected sections through its own existing viewBox,
+reserving the toolbar and playbar while preserving node/path coordinates and
+the initial/reset camera. Every readout opening owns its current return target;
+Close and Escape restore that section, and Next preserves its button focus.
+The automatic Journey continues when watched, but pauses when a visitor focuses
+or directly uses the readout. Its interval must never replace a focused control.
+Test real elapsed playback, mixed pointer/keyboard use and enlarged text as well
+as static focus rectangles.
+
+School's native radio controls require a visible focus ring after arrow-key
+selection as well as after Tab. An existing named figure does not justify hiding
+every drawing's accessibility tree. When an inline SVG root lacks a name, reuse
+the approved figure alternative at the rendering boundary; preserve existing SVG
+names, internal text, source artwork and review hashes. Check the affected built
+lessons and the unchanged complete accessibility suite.
+
+Spacing beside decorative arrows belongs in logical CSS margins or layout gaps;
+leading whitespace inside an inline-block is unreliable. Repeat the landing fit
+matrix after changing those margins, since a small added width can wrap a long
+translation.
+
+## Collection reference review
+
+The collection landing pages of [the Rijksmuseum](https://www.rijksmuseum.nl/en/collection),
+[The Met](https://www.metmuseum.org/art/collection), and
+[the Louvre](https://collections.louvre.fr/en/) were inspected on 18 December 2026
+for their published navigation and content structure. The Rijksmuseum combines
+subject discovery, stories and an explorer; The Met places collection search
+alongside highlights, subject entrances and department browsing; the Louvre
+provides collection search, object categories, themed albums and a map. These
+are observations of those pages, not a comparative usability or performance study.
+
+The corresponding museum choices are a clear search entry, useful sourced
+material immediately on arrival, multiple named ways to explore, and complete
+navigation behind the compact entrance. Reuse the museum's actual records,
+artwork and identifiers. The viewport-fitting entrance is this project's own
+requirement; those external references do not establish that every collection
+should fit without scrolling. Preserve ordinary document reading and navigation
+when content expands or accessibility preferences require more space.

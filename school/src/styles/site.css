@@ -1,6 +1,7 @@
 /* school.islam.museum. One stylesheet, logical properties throughout, so Arabic and Urdu menus
    mirror without a second sheet. The lesson itself is always English, left to right. */
 @import "./fonts.css";
+@import "../../../shared/page-tools/style.css";
 
 :root {
   --paper: #fdfaf3; --card: #fffefb; --ink: #1b2430; --ink-2: #44505f; --line: #d9d2c0; --line-2: #b9b09a;
@@ -492,3 +493,10 @@ html[data-classroom] [data-progress], html[data-classroom] .continue, html[data-
   .print-unit { break-before: page; }
   .quran { font-size: 16pt; }
 }
+
+/* Shared page tools use this application's surfaces; no theme or memory is shared. */
+.page-tools { --fg: var(--ink); --muted: var(--ink-2); --bg: var(--paper); --panel: var(--teal-tint); --line: var(--line-2); font: inherit; }
+html[data-ui-pending] .page-tools { visibility: hidden; }
+.page-tools > .page-tools-panel { margin-inline: 0; }
+.page-tools[open] > summary { margin-block-end: 0; }
+.tools { flex-wrap: wrap; max-inline-size: 100%; }

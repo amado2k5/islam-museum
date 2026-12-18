@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
-import { buildSite } from "../src/build.mjs";
+import { buildFixtureSite as buildSite } from "./helpers.mjs";
 import { SCHOOL } from "../src/lib/util.mjs";
 import { GRADE_LIMITS, limitsFor, longSentences } from "../src/lib/grades.mjs";
 import { PICTURE_LIMITS, PROMPT_ENDING, generatedPictureProblems, promptEndsWell } from "../src/lib/pictures.mjs";

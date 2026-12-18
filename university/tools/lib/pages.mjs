@@ -27,6 +27,8 @@ export const ICON = {
 
 export const ring = (key, size = "") => `<span class="ringbox ${size}"><svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="ring-bg" cx="18" cy="18" r="15.500"/><circle class="ring-fg" cx="18" cy="18" r="15.500" pathLength="100" stroke-dasharray="0 100" data-ring="${esc(key)}"/></svg><b data-pct="${esc(key)}">0%</b></span>`;
 
+import { pageTools, PAGE_TOOL_KEYS } from "../../../shared/page-tools/render.mjs";
+
 /** The document around every page. */
 export function shell(site, lang, { page, title, desc, body, rest = "", altRest = "", bare = false, langsFor = null }) {
   const T = site.T(lang);
@@ -63,6 +65,7 @@ ${bare ? "" : `<header class="top" id="top">
   <button class="icon-btn nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="${esc(T("nav.menu"))}">${ICON.menu}</button>
   <nav class="main" id="nav" aria-label="${esc(T("nav.menu"))}">${nav.map(([k, p]) => `<a href="${u(lang, p)}"${page === k ? ' aria-current="page"' : ""}>${esc(T("nav." + k))}${k === "review" ? '<i class="due-badge" data-due hidden></i>' : ""}</a>`).join("")}<a href="https://islam.museum/${lang}/">${esc(T("site.museum"))}</a></nav>
   <div class="top-tools">
+    ${pageTools(Object.fromEntries(PAGE_TOOL_KEYS.map(key => [key, T("pageTools." + key)])))}
     <a class="icon-btn" href="${u(lang, "search")}" aria-label="${esc(T("nav.search"))}" title="${esc(T("nav.search"))}">${ICON.search}</a>
     <details class="menu lang-menu"><summary class="icon-btn" aria-label="${esc(T("nav.language"))}" title="${esc(T("nav.language"))}">${ICON.globe}<span class="lang-code">${lang.toUpperCase()}</span></summary><div class="menu-pop">${LANGS.map((l) => `<a href="/${l.code}/${langsFor && !langsFor.includes(l.code) ? altRest : rest}" lang="${l.code}" dir="${l.dir}"${l.code === lang ? ' aria-current="true"' : ""}>${l.name}</a>`).join("")}</div></details>
     <label class="theme-control"><span>${esc(T("nav.theme"))}</span><select data-theme-select aria-label="${esc(T("nav.theme"))}">${["system", "light", "dark", "white", "sepia"].map((choice) => `<option value="${choice}">${esc(T("theme." + choice))}</option>`).join("")}</select></label>

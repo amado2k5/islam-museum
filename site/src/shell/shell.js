@@ -40,7 +40,7 @@ if(location.pathname!=="/")return;try{if(/bot|crawl|spider|slurp|preview|lightho
 var set=function(){var top=parseFloat(getComputedStyle(h).top)||0,hb=h.getBoundingClientRect().height+top,sh=sub&&getComputedStyle(sub).position==="sticky"?sub.getBoundingClientRect().height:0;r.style.setProperty("--topbar-h",Math.round(hb)+"px");r.style.setProperty("--subnav-h",Math.round(sh)+"px");r.style.scrollPaddingTop="calc("+Math.round(hb+sh)+"px + 1rem)"};
 set();if(window.ResizeObserver){new ResizeObserver(set).observe(h);if(sub)new ResizeObserver(set).observe(sub)}addEventListener("resize",set);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(set)})();
 (function(){var fb=document.getElementById("font-toggle"),root=document.documentElement;if(fb){var sy=function(){fb.setAttribute("aria-pressed",String(root.getAttribute("data-font")==="sans"))};sy();document.addEventListener("museum:preferences",sy);fb.addEventListener("click",function(){var nx=root.getAttribute("data-font")==="sans"?null:"sans";if(nx)root.setAttribute("data-font",nx);else root.removeAttribute("data-font");try{if(nx)writePreference("font",nx);else removePreference("font")}catch(e){}sy()})}})();
-(function(){var el=document.documentElement,b=document.getElementById("theme");if(!b)return;var dk=function(){return el.getAttribute("data-theme")?el.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme: dark)").matches},sy=function(){b.setAttribute("aria-label",dk()?b.dataset.toLight:b.dataset.toDark)};sy();b.addEventListener("click",function(){var nx=dk()?"light":"dark";el.setAttribute("data-theme",nx);el.removeAttribute("data-surface");try{writePreference("theme",nx);removePreference("a11y:surface")}catch(e){}sy();document.dispatchEvent(new Event("museum:appearance"))});document.addEventListener("museum:appearance",sy)})();
+(function(){var el=document.documentElement,b=document.getElementById("theme");if(!b)return;var scheme=matchMedia("(prefers-color-scheme: dark)"),dk=function(){return el.getAttribute("data-theme")?el.getAttribute("data-theme")==="dark":scheme.matches},sy=function(){b.setAttribute("aria-label",dk()?b.dataset.toLight:b.dataset.toDark)};sy();if(typeof scheme.addEventListener==="function")scheme.addEventListener("change",sy);else if(typeof scheme.addListener==="function")scheme.addListener(sy);b.addEventListener("click",function(){var nx=dk()?"light":"dark";el.setAttribute("data-theme",nx);el.removeAttribute("data-surface");try{writePreference("theme",nx);removePreference("a11y:surface")}catch(e){}sy();document.dispatchEvent(new Event("museum:appearance"))});document.addEventListener("museum:appearance",sy)})();
 (function(){var d=document.getElementById("a11y-prefs"),r=document.documentElement;if(!d)return;var g=function(k){try{return readPreference("a11y:"+k)}catch(e){return null}},st=function(k,v){try{if(v==null)removePreference("a11y:"+k);else writePreference("a11y:"+k,v)}catch(e){}};var S=[100,110,125,150],z=parseInt(g("textsize")||"100",10);if(S.indexOf(z)<0)z=100;var o=d.querySelector("[data-ts-out]"),A=function(v){r.style.fontSize=v>100?v+"%":"";if(o)o.textContent=v+"%";st("textsize",v>100?String(v):null)};A(z);d.querySelectorAll("[data-ts]").forEach(function(b){b.addEventListener("click",function(){var i=S.indexOf(z)+(b.dataset.ts=="+"?1:-1);z=S[Math.max(0,Math.min(S.length-1,i))];A(z)})});var M={leading:"roomy",contrast:"high",motion:"reduce",links:"underline"};d.querySelectorAll("[data-pref]").forEach(function(c){var k=c.dataset.pref,v=M[k],n="data-"+k,a=function(f){if(f)r.setAttribute(n,v);else r.removeAttribute(n);st(k,f?v:null)},f=g(k)===v;c.checked=f;a(f);c.addEventListener("change",function(){a(c.checked)})});document.addEventListener("museum:preferences",function(){z=parseInt(g("textsize")||"100",10);if(S.indexOf(z)<0)z=100;A(z);d.querySelectorAll("[data-pref]").forEach(function(c){c.checked=g(c.dataset.pref)===M[c.dataset.pref];c.dispatchEvent(new Event("change"))})});d.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){e.preventDefault();d.open=false;var m=d.querySelector("summary");if(m)m.focus()}});document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false})})();
 
 // Footer version. The page carries no version number, so a release changes one small file (api/v1/meta/deploy.json,
@@ -103,6 +103,14 @@ set();if(window.ResizeObserver){new ResizeObserver(set).observe(h);if(sub)new Re
         else if (focused.bottom > bottom) nav.scrollTop += focused.bottom - bottom;
       });
     });
+    // Leaving an open compact menu must expose the control just reached.
+    // Keep the new focus; exclude Menu so its pointer toggle still runs once.
+    document.addEventListener("focusin", event => {
+      if (!compact.matches || !nav.classList.contains("open") || nav.contains(event.target) || button.contains(event.target)) return;
+      nav.classList.remove("open");
+      nav.style.maxHeight = "";
+      button.setAttribute("aria-expanded", "false");
+    });
     arrange();
     if (typeof compact.addEventListener === "function") compact.addEventListener("change", arrange);
     else compact.addListener?.(arrange);
@@ -111,6 +119,13 @@ set();if(window.ResizeObserver){new ResizeObserver(set).observe(h);if(sub)new Re
       if (!nav.contains(event.target) || event.target.closest("a[href]")) button.click();
     });
   }
+  // Close only the header disclosure whose focus has moved elsewhere.
+  // Its summary and native controls remain inside; no focus is restored here.
+  document.addEventListener("focusin", event => {
+    header.querySelectorAll("details[data-dd][open], #a11y-prefs[open], .language-menu[open]").forEach(disclosure => {
+      if (!disclosure.contains(event.target)) disclosure.open = false;
+    });
+  });
   const measure = () => {
     if (nav?.classList.contains("open")) {
       nav.style.maxHeight = Math.max(0, innerHeight - nav.getBoundingClientRect().top - 8) + "px";
@@ -122,6 +137,86 @@ set();if(window.ResizeObserver){new ResizeObserver(set).observe(h);if(sub)new Re
 })();
 
 
+
+(function () {
+// Native keyboard focus can leave a partially visible horizontal control clipped.
+// Observe input modality without changing keyboard, pointer, or camera behavior.
+let horizontalKeyboardFocus = true;
+let horizontalFocusTimer = 0;
+document.addEventListener('keydown', () => { horizontalKeyboardFocus = true; }, true);
+const horizontalPointerInput = () => { horizontalKeyboardFocus = false; clearTimeout(horizontalFocusTimer); };
+if ('PointerEvent' in window) document.addEventListener('pointerdown', horizontalPointerInput, true);
+else {
+  document.addEventListener('mousedown', horizontalPointerInput, true);
+  document.addEventListener('touchstart', horizontalPointerInput, { capture: true, passive: true });
+}
+function nearestFocusDelta(start, end, minimum, maximum) {
+  if (maximum <= minimum) return 0;
+  // A target larger than the available space cannot fit. Keep a spanning
+  // target still; otherwise reveal its nearest edge without oscillating.
+  if (end - start > maximum - minimum) {
+    return start > minimum ? start - minimum : end < maximum ? end - maximum : 0;
+  }
+  return start < minimum ? start - minimum : end > maximum ? end - maximum : 0;
+}
+function revealHorizontalFocus(target) {
+  if (!(target instanceof Element) || !target.closest('.museum-shell main')) return;
+  const scrollers = [];
+  for (let parent = target.parentElement; parent && parent !== document.body; parent = parent.parentElement) {
+    if (parent.scrollWidth > parent.clientWidth + 1 && /^(auto|scroll)$/.test(getComputedStyle(parent).overflowX)) scrollers.push(parent);
+  }
+  if (!scrollers.length) return;
+  // Keep the current page position while cancelling an older smooth focus
+  // scroll; otherwise it can carry the newly focused control off-screen later.
+  window.scrollTo({ left: scrollX, top: scrollY, behavior: 'instant' });
+  for (const parent of scrollers) parent.scrollTo({ left: parent.scrollLeft, top: parent.scrollTop, behavior: 'instant' });
+  // Native focus can leave a partly visible SVG descendant clipped or keep a
+  // previous focus scroll in flight. Nearest reveal is confined to this target.
+  target.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+  for (const parent of scrollers) {
+    const box = parent.getBoundingClientRect(), item = target.getBoundingClientRect();
+    const left = box.left + parent.clientLeft, right = left + parent.clientWidth;
+    const margin = item.width + 8 <= parent.clientWidth ? 4 : 0;
+    const delta = nearestFocusDelta(item.left, item.right, left + margin, right - margin);
+    const top = box.top + parent.clientTop, bottom = top + parent.clientHeight;
+    const verticalMargin = item.height + 8 <= parent.clientHeight ? 4 : 0;
+    const vertical = /^(auto|scroll)$/.test(getComputedStyle(parent).overflowY)
+      ? nearestFocusDelta(item.top, item.bottom, top + verticalMargin, bottom - verticalMargin) : 0;
+    if (Math.abs(delta) > .5 || Math.abs(vertical) > .5) parent.scrollBy({ left: delta, top: vertical, behavior: 'instant' });
+  }
+  // An explicitly marked readout belongs to this widget. Keep its live text
+  // available while revealing the focused diagram control above the overlay.
+  const overlay = target.closest('[data-focus-widget]')?.querySelector('[data-focus-overlay]');
+  for (let pass = 0; pass < 2; pass++) {
+    const item = target.getBoundingClientRect();
+    const top = Math.max(0, document.querySelector('header.site')?.getBoundingClientRect().bottom || 0) + 4;
+    let bottom = innerHeight - 4;
+    if (overlay && !overlay.contains(target) && /^(fixed|sticky)$/.test(getComputedStyle(overlay).position)) {
+      const panel = overlay.getBoundingClientRect();
+      if (panel.width && panel.height && panel.right > item.left && panel.left < item.right) bottom = Math.min(bottom, panel.top - 4);
+    }
+    // For an oversized arc, reveal the portion inside its scrollports rather
+    // than alternating between edges that cannot both fit in the viewport.
+    let itemTop = item.top, itemBottom = item.bottom;
+    for (const parent of scrollers) {
+      if (!/^(auto|scroll|hidden|clip)$/.test(getComputedStyle(parent).overflowY)) continue;
+      const box = parent.getBoundingClientRect(), edge = box.top + parent.clientTop;
+      itemTop = Math.max(itemTop, edge); itemBottom = Math.min(itemBottom, edge + parent.clientHeight);
+    }
+    const delta = nearestFocusDelta(itemTop, itemBottom, top, bottom);
+    if (Math.abs(delta) <= .5) break;
+    window.scrollBy({ top: delta, behavior: 'instant' });
+  }
+}
+document.addEventListener('focusin', event => {
+  const target = event.target;
+  clearTimeout(horizontalFocusTimer);
+  if (!horizontalKeyboardFocus) return;
+  horizontalFocusTimer = setTimeout(() => {
+    if (horizontalKeyboardFocus && document.activeElement === target) revealHorizontalFocus(target);
+  }, 0);
+});
+})();
 
 // Museum Without Walls preferences. The light/dark key remains compatible with
 // standalone galleries; white is an additional light surface, never a third theme.

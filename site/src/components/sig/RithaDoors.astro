@@ -44,11 +44,13 @@ const total = rithaItems.length;
       </li>
     ))}
   </ul>
-  <table class="visually-hidden">
+  <div class="visually-hidden">
+  <table>
     <caption>{V.region}</caption>
     <thead><tr><th scope="col">{V.col_kind}</th>{RITHA_SECTIONS.map((s) => <th scope="col">{T.ritha.sections[s].title}</th>)}</tr></thead>
     <tbody>{byKind.map(({ k, sec }) => <tr><th scope="row">{T.ritha.kinds[k].title}</th>{sec.map((x) => <td>{num(x.n, lang)}</td>)}</tr>)}</tbody>
   </table>
+  </div>
 </section>
 <style is:inline>
   .rd { margin-top:1.6rem; }

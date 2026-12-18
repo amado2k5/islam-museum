@@ -273,7 +273,7 @@ const R = 54, CIRC = 2 * Math.PI * R, frac = D.stats.share_of_humanity / 100;
   .wl-bar-v { text-align: end; font-size: .9rem; }
   .wl-flag-l .flag, .wl-flag .flag { width: 34px; height: auto; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); flex: none; }
   .wl-mapbox { margin-top: 1rem; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); }
-  .wl-cards { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .wl-cards { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
   .wl-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.2rem 1.3rem; }
   .wl-card-head { display: flex; gap: .9rem; align-items: center; }
   .wl-card-head h3 { margin: 0; font-size: 1.3rem; }

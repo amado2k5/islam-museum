@@ -4,6 +4,7 @@ import { load, state, save, onChange } from "./store";
 import { loadCatalog, paint, $, $$, lang, cat, t, toast } from "./model";
 
 import { initNavigation } from "./navigation";
+import "../../../shared/page-tools/runtime.js";
 
 const page = document.documentElement.dataset.page || "";
 initNavigation();

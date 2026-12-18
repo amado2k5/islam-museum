@@ -21,11 +21,13 @@ on:
     branches: [main]
     paths:
       - "university/**"
+      - "shared/page-tools/**"
       - "workers/university/**"
       - ".github/workflows/university-build.yml"
       - ".github/workflows/university-deploy*.yml"
   pull_request:
     paths:
+      - "shared/page-tools/**"
       - "workers/university/**"
       - ".github/workflows/university-build.yml"
       - ".github/workflows/university-deploy*.yml"
@@ -62,6 +64,7 @@ jobs:
         with:
           sparse-checkout: |
             university
+            shared/page-tools
             workers/university
             data/work/quran-source
             data/passage

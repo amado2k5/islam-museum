@@ -5,6 +5,7 @@ const root = document.querySelector<HTMLElement>("[data-sg-j]");
 const panel = root?.querySelector<HTMLElement>("[data-sg-jpanel]");
 if (root && panel) {
   const cols = [...root.querySelectorAll<HTMLButtonElement>("button.sg-j-col")];
+  const chart = root.querySelector<HTMLElement>(".sg-j-chart");
   const body = panel.querySelector<HTMLElement>("[data-sg-jbody]")!;
   const hint = panel.querySelector<HTMLElement>("[data-sg-jhint]")!;
   const close = panel.querySelector<HTMLButtonElement>("[data-sg-jclose]")!;
@@ -26,5 +27,13 @@ if (root && panel) {
     col.addEventListener("click", () => select(selected === col ? null : col));
   }
   close.addEventListener("click", () => { const back = selected; select(null); back?.focus(); });
-  root.addEventListener("keydown", (e) => { if (e.key === "Escape" && selected) { const back = selected; select(null); back?.focus(); } });
+  root.addEventListener("keydown", (e) => {
+    // Only the focused chart frame owns these arrows. Buttons and browser shortcuts retain their keys.
+    if (chart && e.target === chart && !e.defaultPrevented && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && (e.key === "ArrowLeft" || e.key === "ArrowRight") && chart.scrollWidth > chart.clientWidth + 1) {
+      const before = chart.scrollLeft;
+      chart.scrollBy({ left: e.key === "ArrowLeft" ? -48 : 48, behavior: "auto" });
+      if (Math.abs(chart.scrollLeft - before) > .5) e.preventDefault();
+    }
+    if (e.key === "Escape" && selected) { const back = selected; select(null); back?.focus(); }
+  });
 }

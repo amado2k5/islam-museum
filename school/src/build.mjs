@@ -5,7 +5,7 @@
 //   node src/build.mjs --target fixture    preview plus the fictional expansion fixtures (tests)
 // The same inputs always give the same bytes: no clock, no random values, sorted lists.
 import { rmSync, readFileSync, copyFileSync, mkdirSync, existsSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import { build as esbuild } from "esbuild";
@@ -23,6 +23,7 @@ import { limitsOf } from "./lib/grades.mjs";
 import { isRasterName, webpSize } from "./lib/pictures.mjs";
 import { emblem, LOCALE_NAMES, HOST } from "./lib/render/shell.mjs";
 import * as P from "./lib/render/pages.mjs";
+import { assertPageToolLabels } from "../../shared/page-tools/check.mjs";
 
 // The font families the stylesheet bundles (src/styles/fonts.css). Each ships with the text of its licence.
 const FONT_FAMILIES = ["atkinson-hyperlegible-next", "noto-naskh-arabic", "noto-nastaliq-urdu", "amiri-quran"];
@@ -34,11 +35,15 @@ export async function buildSite(opts = {}) {
   const target = opts.target ?? "preview";
   if (!TARGETS.includes(target)) throw new Error(`Unknown target "${target}". Use one of: ${TARGETS.join(", ")}`);
   const root = opts.root ?? SCHOOL;
+  if (opts.pageToolLocales !== undefined && (!opts.partial || resolve(root) === resolve(SCHOOL)))
+    throw new Error("A reduced page-tools language set is only for an explicit partial fixture root");
   const out = opts.out ?? join(SCHOOL, "dist", target);
   const log = opts.quiet ? () => {} : (m) => console.log(m);
 
   // 1. Load and check. Any error stops the build before a byte is written.
   const site = loadSite({ root, fixtures: target === "fixture" });
+  // CLI builds always require all seven. Only explicit fixture callers declare a smaller language set.
+  assertPageToolLabels(site.i18n, { locales: opts.pageToolLocales ?? LOCALES });
   // "Partial" lets an unfinished course build as a preview while it is being written.
   const partial = opts.partial ?? process.env.SCHOOL_PARTIAL === "1";
   const report = checkSite(site, { partial });

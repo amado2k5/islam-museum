@@ -65,7 +65,7 @@ const searchText = (i: (typeof jinnDevilsItems)[number]) =>
               <div data-jinn-devils-section data-jd-group={g.id} style="margin:0 0 1.2rem">
                 <h4 class="ui" style="font-size:1rem;margin:.8rem 0 .2rem">{J.groups[g.id].title} <span class="muted" style="font-weight:400">· {num(g.items.length, lang)}</span></h4>
                 {J.groups[g.id].note && <p class="muted" style="max-width:var(--measure);margin:0 0 .5rem;font-size:.9rem">{J.groups[g.id].note}</p>}
-                <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">
+                <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px">
                   {g.items.map((i) => (
                     <li data-jinn-devils-row data-search={searchText(i)} class="panel" style="padding:14px 16px">
                       <a href={href(lang, i.node.id)} style="font-weight:600">{label(i.node)}</a><DraftMark lang={lang} node={i.node} />

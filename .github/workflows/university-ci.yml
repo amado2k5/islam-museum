@@ -6,11 +6,13 @@ on:
   pull_request:
     paths:
       - "university/**"
+      - "shared/page-tools/**"
       - ".github/workflows/university-ci.yml"
   push:
     branches: [main]
     paths:
       - "university/**"
+      - "shared/page-tools/**"
       - ".github/workflows/university-ci.yml"
   workflow_dispatch:
 
@@ -36,6 +38,7 @@ jobs:
         with:
           sparse-checkout: |
             university
+            shared/page-tools
             data/work/quran-source
             data/passage
       - uses: actions/setup-node@v7

@@ -24,6 +24,7 @@ on:
     branches: [main]
     paths:
       - "school/**"
+      - "shared/page-tools/**"
       - "!school/docs/**"
       - "workers/school/**"
       - ".github/workflows/school-*.yml"
@@ -67,6 +68,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             school
+            shared/page-tools
             workers/school
             data/passage
             data/work/quran-source

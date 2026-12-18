@@ -10,9 +10,12 @@ been recorded. The founder decided that day that a course is released on its AI 
 (`docs/decisions.md` D20, `docs/reviews/ai-review.md`): the release gate opens for a course once ChatGPT and
 Gemini have reviewed all of it and every finding rated medium or worse is settled and signed off. See `docs/requirements.md` for what is done and what is not.
 
-This folder is a workspace of its own. It shares nothing with the museum's site at build time: its own
-`package.json`, its own tests, its own Worker (`../workers/school/`) and its own workflows
-(`../.github/workflows/school-*.yml`).
+This folder is a workspace of its own: its own `package.json`, tests, Worker (`../workers/school/`)
+and workflows (`../.github/workflows/school-*.yml`). The small static input
+[`../shared/page-tools/`](../shared/page-tools/README.md) supplies the same optional local page utilities
+as the museum; it is bundled into the school's own assets and offline pack. It shares no progress,
+preferences or runtime request with another product. The school's check/build sparse checkout includes
+that exact folder; no other product is built or deployed.
 
 ## Open it on your machine
 

@@ -8,7 +8,7 @@ import YAML from "yaml";
 import { SCHOOL } from "../src/lib/util.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
-import { buildSite } from "../src/build.mjs";
+import { buildFixtureSite as buildSite } from "./helpers.mjs";
 import { makeRoot, tempDir, readYaml, writeYaml, approveEverything, htmlPages } from "./helpers.mjs";
 import { addYoungCourse } from "./young.mjs";
 

@@ -47,7 +47,7 @@ const ROW = 44, HBAR = 190; // px: a matrix row, and the room for the tallest ba
   <ul class="sg-j-legend ui" aria-label={V.legend_title}>
     {groupsIn.map((g) => <li><i class={`sg-j-sw g-${g}`} aria-hidden="true"></i>{grpTitle(g)}</li>)}
   </ul>
-  <div class="sg-j-chart" role="group" aria-label={V.region} style={`--row:${ROW}px;--hbar:${HBAR}px`}>
+  <div class="sg-j-chart" role="group" aria-label={V.region} tabindex="0" style={`--row:${ROW}px;--hbar:${HBAR}px`}>
     <div class="sg-j-labs">
       <p class="sg-j-axis ui muted">{V.axis}</p>
       {secs.map((s, si) => (
@@ -107,7 +107,7 @@ const ROW = 44, HBAR = 190; // px: a matrix row, and the room for the tallest ba
   .sg-j-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; padding: 0; margin: 0 0 .8rem; font-size: .84rem; color: var(--muted); }
   .sg-j-legend li { display: inline-flex; align-items: center; gap: 6px; }
   .sg-j-sw { display: inline-block; inline-size: 12px; block-size: 12px; border-radius: 3px; }
-  .sg-j-chart { display: flex; align-items: flex-start; border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 12px 10px 10px; gap: 6px; }
+  .sg-j-chart { overflow-x: auto; display: flex; align-items: flex-start; border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 12px 10px 10px; gap: 6px; }
   .sg-j-labs { flex: none; inline-size: 210px; }
   .sg-j-axis { block-size: var(--hbar); margin: 0; display: flex; align-items: flex-end; font-size: .78rem; line-height: 1.3; padding-block-end: 8px; padding-inline-end: 10px; }
   .sg-j-lab { block-size: var(--row); display: flex; flex-direction: column; justify-content: center; border-block-start: 1px solid var(--line); padding-inline-end: 10px; }
@@ -116,7 +116,7 @@ const ROW = 44, HBAR = 190; // px: a matrix row, and the room for the tallest ba
   .sg-j-tot { display: flex; align-items: center; gap: 8px; }
   .sg-j-tot b { font-size: .78rem; min-inline-size: 2ch; }
   .sg-j-tot i { display: block; block-size: 6px; border-radius: 3px; inline-size: calc(var(--w) * .55); background: var(--gold); }
-  .sg-j-cols { flex: 1; min-inline-size: 0; display: flex; gap: 4px; justify-content: flex-start; }
+  .sg-j-cols { flex: 1; min-inline-size: max-content; display: flex; gap: 4px; justify-content: flex-start; }
   .sg-j-col { flex: 1 1 0; min-inline-size: 28px; max-inline-size: 76px; display: flex; flex-direction: column; padding: 0; margin: 0; border: 0; border-radius: 10px; background: transparent; cursor: pointer; color: var(--fg); font: inherit; }
   .sg-j-top { block-size: var(--hbar); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-block-end: 6px; }
   .sg-j-top b { font-size: .8rem; line-height: 1.6; }

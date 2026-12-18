@@ -123,7 +123,7 @@ const formulas = FORMULAS.map((f) => {
           <section data-ritha-section aria-labelledby={`t-${s.id}`} style="margin:1.4rem 0">
             <h3 id={`t-${s.id}`} style="font-size:1.1rem;margin:0 0 .2rem">{G.sections[s.id]?.title ?? s.id}</h3>
             <p class="muted" style="max-width:var(--measure);margin:0 0 .6rem">{G.sections[s.id]?.desc}</p>
-            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">
+            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px">
               {s.items.map((i) => (
                 <li data-ritha-row data-search={searchText(i)} data-kind={i.kind ?? ""} class={`panel rt-card rt-k-${i.kind ?? "none"}`} style="padding:14px 16px">
                   <a href={href(lang, i.node.id)} style="font-weight:600">{label(i.node)}</a><DraftMark lang={lang} node={i.node} />

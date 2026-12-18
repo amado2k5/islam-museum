@@ -28,7 +28,11 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
   const rtl = document.documentElement.dir === "rtl";
   const cross = page.querySelector<HTMLInputElement>("[data-gx-cross]");
   cross?.addEventListener("change", () => root.classList.toggle("show-cross", cross.checked));
-  card.addEventListener("keydown", (ev) => { if (ev.key === "Escape") card.hidden = true; });
+  const closeCard = () => {
+    if (card.contains(document.activeElement)) svg.querySelector<SVGElement>(`.gx-node[data-id="${CSS.escape(card.dataset.node ?? "")}"]`)?.focus();
+    card.hidden = true;
+  };
+  card.addEventListener("keydown", (ev) => { if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); closeCard(); } });
   const filters = [...page.querySelectorAll<HTMLButtonElement>("[data-filter]")];
   const allBtn = page.querySelector<HTMLButtonElement>("[data-gx-all]");
   const filterHint = page.querySelector<HTMLElement>("[data-gx-filter-hint]");
@@ -37,6 +41,15 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
   const onlyParam = () => new Set((new URLSearchParams(location.search).get("only") ?? "").split(",").filter((c) => filters.some((b) => b.dataset.filter === c)));
   let only = onlyParam();
   let current: Data | null = null;
+  let arrangeCurrentLabels: (active?: string) => void = () => {};
+  const whenFontsReady = () => document.fonts?.ready ?? Promise.resolve();
+  svg.addEventListener("pointerleave", () => arrangeCurrentLabels(svg.contains(document.activeElement) ? (document.activeElement as SVGElement).dataset.id : undefined));
+  svg.addEventListener("focusout", event => { const next = event.relatedTarget as SVGElement | null; arrangeCurrentLabels(next && svg.contains(next) ? next.dataset.id : undefined); });
+  const refreshLabels = () => arrangeCurrentLabels(svg.contains(document.activeElement) ? (document.activeElement as SVGElement).dataset.id : undefined);
+  new MutationObserver(() => requestAnimationFrame(() => whenFontsReady().then(refreshLabels))).observe(document.documentElement, { attributes: true, attributeFilter: ["data-font"] });
+  document.fonts?.addEventListener?.("loadingdone", refreshLabels);
+  if (typeof ResizeObserver !== "undefined") new ResizeObserver(refreshLabels).observe(svg);
+  else window.addEventListener("resize", refreshLabels);
 
   // --- audit of 13 November 2026, S25 and S36: a name finds the centre, what happens is said at the control, the
   // centres visited stay in view with a way back, and a filter that outlives a change of centre is badged.
@@ -195,7 +208,9 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
       used.push(a);
       pos.set(n.id, [Math.cos(a) * R2, Math.sin(a) * R2]);
     }
-    const gE = el("g", { class: "gx-edges" }), gL = el("g", { class: "gx-elabels" }), gN = el("g", { class: "gx-nodes" });
+    const gE = el("g", { class: "gx-edges" }), gL = el("g", { class: "gx-elabels", "aria-hidden": "true" }), gN = el("g", { class: "gx-nodes" });
+    const nodeLabels: { node: GNode; group: SVGElement; text: SVGGraphicsElement; x: number; y: number; r: number; ly: number }[] = [];
+    const edgeLabels: { edge: GEdge; path: SVGElement; text?: SVGGraphicsElement }[] = [];
     const hopOf = (id: string) => d.nodes.find((n) => n.id === id)?.hop ?? 2;
     for (const e of d.edges) {
       const a = pos.get(e.s), b = pos.get(e.t);
@@ -209,15 +224,17 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
       const path = el("path", { d: `M${a[0]} ${a[1]} Q${cx} ${cy} ${b[0]} ${b[1]}`, class: spoke ? "gx-edge" : "gx-edge gx-faint" });
       path.appendChild(el("title", {}, p.labels[e.r] ?? e.r));
       gE.appendChild(path);
-      if (!spoke) continue;
+      if (!spoke) { edgeLabels.push({ edge: e, path }); continue; }
       const label = p.labels[e.r] ?? e.r;
       const lx = 0.25 * a[0] + 0.5 * cx + 0.25 * b[0], ly = 0.25 * a[1] + 0.5 * cy + 0.25 * b[1];
-      gL.appendChild(el("text", { x: lx, y: ly, "text-anchor": "middle", class: "gx-elabel" }, label));
+      const text = el("text", { x: lx, y: ly, "text-anchor": "middle", class: "gx-elabel", visibility: "hidden" }, label) as SVGTextElement;
+      gL.appendChild(text);
+      edgeLabels.push({ edge: e, path, text });
     }
     for (const n of d.nodes) {
       const [x, y] = pos.get(n.id)!;
       const r = n.hop === 0 ? 46 : n.hop === 1 ? 22 : 14;
-      const g = el("g", { class: `gx-node hop-${n.hop}`, transform: `translate(${x} ${y})`, tabindex: 0, role: "button", "data-id": n.id });
+      const g = el("g", { class: `gx-node hop-${n.hop}`, transform: `translate(${x} ${y})`, tabindex: 0, role: "button", "data-id": n.id, "aria-label": `${labelOf(n)} · ${p.classes[n.c] ?? n.c}` });
       g.appendChild(el("title", {}, `${labelOf(n)} · ${p.classes[n.c] ?? n.c}`));
       g.appendChild(el("circle", { r, fill: COLOR[n.c] ?? "#7a5c3e" }));
       const lab = labelOf(n);
@@ -225,14 +242,74 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
       // first-hop labels alternate above and below the ring so neighbours do not overwrite each other
       const idx = n.hop === 1 ? h1.indexOf(n) : 0;
       const ly = n.hop === 0 ? 6 : n.hop === 1 && idx % 2 ? -(r + 6) : r + 14;
-      g.appendChild(el("text", { x: 0, y: ly, "text-anchor": "middle", class: n.hop === 0 ? "gx-label gx-centre" : "gx-label" }, short));
+      const text = el("text", { x: 0, y: ly, "text-anchor": "middle", class: n.hop === 0 ? "gx-label gx-centre" : "gx-label", "aria-hidden": "true" }, short) as SVGTextElement;
+      g.appendChild(text);
+      nodeLabels.push({ node: n, group: g, text, x, y, r, ly });
       const act = () => { if (n.hop === 0) show(n); else load(n.id, true); };
       g.addEventListener("click", act);
       g.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); act(); } });
-      g.addEventListener("pointerenter", () => show(n, true));
+      g.addEventListener("pointerenter", () => { show(n, true); arrangeLabels(n.id); });
+      g.addEventListener("focus", () => { show(n); arrangeLabels(n.id); });
       gN.appendChild(g);
     }
     svg.append(gE, gL, gN);
+    // Labels move independently of the graph. Nodes, edges, ordering and activation stay unchanged.
+    // Every full name remains on its node and in the side reading; selected relations are also listed in the card.
+    type Box = { x: number; y: number; width: number; height: number };
+    const overlaps = (a: Box, b: Box, pad = 8) => a.x < b.x + b.width + pad && a.x + a.width + pad > b.x && a.y < b.y + b.height + pad && a.y + a.height + pad > b.y;
+    function arrangeLabels(active?: string) {
+      if (!gN.isConnected || !svg.getBoundingClientRect().width) return;
+      const matrix = svg.getScreenCTM();
+      if (!matrix) return;
+      const inverse = matrix.inverse();
+      // Screen bounds include browser-specific shaping and painted stroke extents (not just SVG glyph metrics).
+      const measure = (text: SVGGraphicsElement): Box => {
+        const box = text.getBoundingClientRect(), point = svg.createSVGPoint();
+        point.x = box.left; point.y = box.top; const start = point.matrixTransform(inverse);
+        point.x = box.right; point.y = box.bottom; const end = point.matrixTransform(inverse);
+        return { x: start.x, y: start.y, width: end.x - start.x, height: end.y - start.y };
+      };
+      const occupied: Box[] = [];
+      const circles = nodeLabels.map(n => ({ id: n.node.id, x: n.x - n.r, y: n.y - n.r, width: n.r * 2, height: n.r * 2 }));
+      const ordered = [...nodeLabels].sort((a, b) => Number(b.node.id === active) - Number(a.node.id === active) || a.node.hop - b.node.hop);
+      for (const n of ordered) {
+        n.group.classList.toggle("is-active", n.node.id === active);
+        const outward = n.x >= 0 ? 1 : -1;
+        const candidates: [number, number, string][] = n.node.hop === 0 ? [[0, n.ly, "middle"]] : [
+          [0, n.ly, "middle"], [outward * (n.r + 8), 4, outward > 0 ? "start" : "end"],
+          [0, -(n.r + 8), "middle"], [0, n.r + 16, "middle"],
+          [-outward * (n.r + 8), 4, outward > 0 ? "end" : "start"],
+          [outward * (n.r + 8), -(n.r + 8), outward > 0 ? "start" : "end"],
+          [outward * (n.r + 8), n.r + 16, outward > 0 ? "start" : "end"],
+          [0, -(n.r + 30), "middle"], [0, n.r + 38, "middle"],
+          [outward * (n.r + 16), -(n.r + 30), outward > 0 ? "start" : "end"],
+          [outward * (n.r + 16), n.r + 38, outward > 0 ? "start" : "end"],
+          [-outward * (n.r + 16), -(n.r + 30), outward > 0 ? "end" : "start"],
+          [-outward * (n.r + 16), n.r + 38, outward > 0 ? "end" : "start"]
+        ];
+        let placed = false;
+        for (const [x, y, anchor] of candidates) {
+          n.text.setAttribute("x", String(x)); n.text.setAttribute("y", String(y)); n.text.setAttribute("text-anchor", anchor);
+          const box = measure(n.text);
+          if (box.x < -510 || box.x + box.width > 510 || box.y < -375 || box.y + box.height > 375 || occupied.some(b => overlaps(box, b)) || circles.some(c => c.id !== n.node.id && overlaps(box, c))) continue;
+          occupied.push(box); placed = true; break;
+        }
+        n.text.setAttribute("visibility", placed ? "visible" : "hidden");
+        n.group.dataset.labelCollision = String(!placed);
+      }
+      for (const { edge, path, text } of edgeLabels) {
+        const selected = !!active && (edge.s === active || edge.t === active);
+        path.classList.toggle("is-active", selected);
+        if (!text) continue;
+        const box = measure(text);
+        const visible = selected && !occupied.some(b => overlaps(box, b)) && !circles.some(c => overlaps(box, c));
+        text.setAttribute("visibility", visible ? "visible" : "hidden");
+        if (visible) occupied.push(box);
+      }
+    }
+    arrangeCurrentLabels = arrangeLabels;
+    arrangeLabels();
+    whenFontsReady().then(() => arrangeLabels(gN.contains(document.activeElement) ? (document.activeElement as SVGElement).dataset.id : undefined));
     show(centre);
     // the list beside the chart: every neighbour, with the relation to the centre. Edges are stored subject→object
     // (s --r--> t): when the centre is the subject the neighbour is the object, so its label is the predicate's inverse
@@ -249,10 +326,27 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
 
   function show(n: GNode, hover = false) {
     const s = n.s?.[lang] ?? n.s?.en ?? "";
+    card.dataset.node = n.id;
     card.innerHTML = `<button type="button" class="gx-close" aria-label="${esc(p.t.close)}">×</button><p class="gx-kicker">${esc(p.classes[n.c] ?? n.c)}${n.hop === 0 ? ` · ${esc(p.t.centre)}` : ""}</p><p class="gx-title">${esc(labelOf(n))}</p>${s ? `<p class="muted">${esc(s)}</p>` : ""}<p class="gx-actions"><a class="chip" href="${esc(hrefOf(n.id))}">${esc(p.t.open)} →</a>${n.hop ? ` <button type="button" class="chip gx-mini" data-go="${esc(n.id)}">${esc(p.t.recentre)}</button>` : ""}</p>`;
+    const related = (current?.edges ?? []).filter(e => e.s === n.id || e.t === n.id);
+    card.classList.toggle("has-relations", related.length > 0);
+    if (related.length) {
+      const details = document.createElement("details"), summary = document.createElement("summary"), reading = document.createElement("ul");
+      details.className = "gx-relations"; summary.textContent = `${p.t.neighbours} · ${related.length}`;
+      for (const edge of related) {
+        const source = current!.nodes.find(node => node.id === edge.s), target = current!.nodes.find(node => node.id === edge.t);
+        if (!source || !target) continue;
+        const li = document.createElement("li");
+        const from = document.createElement("a"), to = document.createElement("a");
+        from.href = hrefOf(source.id); from.textContent = labelOf(source); from.tabIndex = 0;
+        to.href = hrefOf(target.id); to.textContent = labelOf(target); to.tabIndex = 0;
+        li.append(from, ` — ${p.labels[edge.r] ?? edge.r}${rtl ? " ← " : " → "}`, to); reading.appendChild(li);
+      }
+      details.append(summary, reading); card.appendChild(details);
+    }
     card.hidden = false;
     card.querySelector<HTMLButtonElement>("[data-go]")?.addEventListener("click", () => load(n.id, true));
-    card.querySelector<HTMLButtonElement>(".gx-close")?.addEventListener("click", () => { card.hidden = true; });
+    card.querySelector<HTMLButtonElement>(".gx-close")?.addEventListener("click", closeCard);
     void hover;
   }
 
