@@ -142,12 +142,20 @@ const RENDER = {
     const state = b.state ?? "before";
     const alt = state === "after" ? a.alt_after : a.alt_before;
     const pic = ctx.picture(a.id);
+    // Keep existing drawing names. An unnamed SVG image inherits the registered description
+    // already used by its wrapper, without hiding any of the diagram’s own text.
+    let svg = pic ? "" : ctx.svg(a.id);
+    if (/^<svg\b[^>]*\brole="img"/.test(svg)
+      && !/^<svg\b[^>]*\b(?:aria-label|aria-labelledby|title)=/.test(svg)
+      && !/<title\b/.test(svg)) {
+      svg = svg.replace(/^<svg\b/, `<svg aria-label="${esc(alt)}"`);
+    }
     // A generated picture is an image with its real size (no jump while it loads), fetched only when it comes
     // near the screen. The words that say what it shows stay beside it, for a reader who has pictures off.
     const art = pic
       ? `<div class="fig-art"><img class="pic" src="${pic.src}" width="${pic.width}" height="${pic.height}" alt="${esc(alt)}" loading="lazy" decoding="async"></div>
 <div class="pic-alt">${ctx.U("fig.pictureSays")} ${inline(alt)}</div>`
-      : `<div class="fig-art" role="img" aria-label="${esc(alt)}">${ctx.svg(a.id)}</div>`;
+      : `<div class="fig-art" role="img" aria-label="${esc(alt)}">${svg}</div>`;
     return `<figure class="fig${pic ? " fig-pic" : ""}" data-asset="${esc(a.id)}" data-state="${state}">
 ${art}
 ${state === "after" && a.note ? `<aside class="paper-note"><p class="paper-note-h">${inline(a.note.heading)}</p><p>${inline(a.note.text)}</p><p class="paper-note-s">${inline(a.note.signed)}</p></aside>` : ""}

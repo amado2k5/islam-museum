@@ -83,6 +83,14 @@ existing optional memory modes. A setting must never enable storage by itself.
 Check actual lesson/activity states in each appearance, including no-script,
 print, large text, native form controls and the clear-memory flow.
 
+Keep the Settings radio focus ring visible after native arrow-key selection;
+WebKit can focus these controls without matching `:focus-visible`. Inline teaching
+SVGs that declare `role="img"` need an accessible name. The figure renderer reuses
+the approved registered alternative only when the SVG has no existing name;
+named drawings, internal labels, artwork files and review hashes stay intact.
+`test/figures.stest.mjs` covers these boundaries. Run the full browser accessibility
+suite after changing the renderer; targeted image checks do not replace it.
+
 - `docs/founder-brief.md`: what only the founder can do, and the order to do it in.
 - `docs/requirements.md`: every requirement, where it lives, how it is tested, and its status.
 - `docs/reviews/how-to-approve.md`: how a human reviewer approves a lesson.
