@@ -409,6 +409,11 @@ export function checkSite(site, opts = {}) {
       time: T({ max: 600 }), units: list((id, w) => { if (!unitIds.has(id)) soft(w, `unit "${id}" has not been written`); }, { min: 1, max: 12 }),
       connections: list((cn, w) => shape(cn, w, { kind: oneOf(["builds-on", "alongside", "leads-to"]), course: {}, lesson: {}, skill: T({ max: 160 }), reason: T({ max: 240 }), from: opt({}) }), { min: 0, max: 20 }),
       licence: T({ max: 320 }), review, band: opt(oneOf(["1-2", "3-5", "6-8", "9-12"])),
+      book: opt({ check: (b, w) => shape(b, w, {
+        title: forAdult(T({ max: 120 })),
+        ebook: { check: (v, ww) => { if (!/^https:\/\/www\.lulu\.com\/shop\/[a-z0-9-]+\/[a-z0-9-]+\/ebook\/product-[a-z0-9]+\.html$/.test(String(v))) E(ww, "must be the Lulu ebook address of this course book"); } },
+        paperback: { check: (v, ww) => { if (!/^https:\/\/www\.lulu\.com\/shop\/[a-z0-9-]+\/[a-z0-9-]+\/paperback\/product-[a-z0-9]+\.html$/.test(String(v))) E(ww, "must be the Lulu paperback address of this course book"); } },
+      }) }),
       vocabulary: opt({}), dir: opt({}), fixture: opt({}), unitRecords: opt({}), lessonRecords: opt({}), bridges: opt({}), exhibition: opt({}), podcast: opt({}), adults: opt({}),
     });
     if (c.vocabulary !== undefined) vocabulary(c);

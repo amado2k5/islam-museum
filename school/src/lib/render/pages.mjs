@@ -198,6 +198,14 @@ ${c.adults ? `<li><a href="${adultsOf(ctx, c)}">${U("home.adults")}</a></li>` : 
 </ul>
 <div class="offline-box js-only" data-offline hidden></div>
 </section>
+${c.book ? `<section aria-labelledby="book-h"><h2 id="book-h">${U("course.bookHead")}</h2>
+<p>${U("course.bookNote")}</p>
+<h3 lang="en">${esc(c.book.title)}</h3>
+<p>${U("course.bookMeta")}</p>
+<p>${U("course.bookDisclosure")}</p>
+<ul class="link-list"><li><a href="${esc(c.book.ebook)}" rel="noopener">${U("course.bookEbook")}</a></li>
+<li><a href="${esc(c.book.paperback)}" rel="noopener">${U("course.bookPaperback")}</a></li></ul>
+<p class="note">${U("course.bookPricing")}</p></section>` : ""}
 <p class="licence">${inline(c.licence)}</p>
 ${reviewNote(ctx, c)}`;
   const path = ctx.url("course", c);
