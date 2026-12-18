@@ -1,0 +1,96 @@
+/* Museum Without Walls: shared presentation only. Do not size explorer canvases here.
+   Semantic colors remain in museum-theme.css; landing-only rules have their own sheet. */
+:root { --museum-radius: 1.25rem; --museum-small-radius: .7rem; --museum-space: clamp(1rem, 2.4vw, 2.5rem); --museum-max: 90rem; --museum-shadow: 0 12px 36px -24px #0a25335c; }
+.museum-shell { min-height: 100dvh; }
+.museum-shell > .pattern { opacity: .035; }
+.museum-shell .topbar { z-index: 60; background: var(--bg); backdrop-filter: none; }
+.museum-shell .nav-row { max-width: var(--museum-max); gap: .3rem 1rem; padding-block: .45rem; }
+.museum-shell .nav-links { order: 3; flex: 1 0 100%; justify-content: center; border-top: 1px solid var(--line); padding-top: .2rem; }
+.museum-shell .nav-links .top-link, .museum-shell .nav-links .dd > summary { font-size: .86rem; min-height: 44px; padding: .45rem .65rem; white-space: normal; }
+.museum-shell .nav-tools { margin-inline-start: auto; }
+.museum-shell .nav-tools .chip, .museum-shell .header-search, .museum-shell .menu-btn { min-height: 44px; }
+.museum-shell .header-search { display: inline-flex; align-items: center; gap: .4rem; color: var(--fg); font: inherit; font-size: .85rem; text-decoration: none; padding-inline: .6rem; border: 1px solid var(--line); border-radius: 999px; }
+.museum-shell .dd-menu { border-radius: var(--museum-small-radius); box-shadow: var(--museum-shadow); }
+.museum-shell .dd-group span { color: var(--gold-text); }
+.museum-shell .dd-menu .t { flex-wrap: wrap; }
+.museum-shell .language-menu { position: relative; }
+.museum-shell .language-menu > summary { cursor: pointer; }
+.museum-shell .language-menu .lang-switch { position: absolute; inset-inline-end: 0; inset-block-start: calc(100% + .5rem); z-index: 70; display: grid; gap: .15rem; min-width: 12rem; padding: .5rem; border: 1px solid var(--line); border-radius: var(--museum-small-radius); background: var(--card); box-shadow: var(--museum-shadow); }
+.museum-shell .lang-switch > :is(a, span) { display: block; padding: .5rem .75rem; min-height: 44px; text-align: start; color: var(--fg); }
+.museum-shell .lang-switch > [aria-current] { background: var(--panel); border-radius: .4rem; }
+.museum-shell .a11y-panel { background: var(--card); max-height: min(75dvh, 42rem); overflow-y: auto; overscroll-behavior: contain; }
+.museum-shell .a11y-row { min-height: 44px; flex-wrap: wrap; }
+.museum-shell .a11y-row select { max-width: 100%; min-width: 8rem; min-height: 44px; padding: .4rem .5rem; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; font: inherit; }
+.museum-shell .a11y-ctl button { min-width: 44px; min-height: 44px; }
+.museum-shell :is(select, textarea):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 5px var(--gold); }
+.museum-shell .page-banner { padding-block: clamp(1.25rem, 2vw, 2rem); border-bottom: 1px solid var(--line); }
+.museum-shell .page-banner .page-lede { max-width: 76ch; }
+/* Keep the official mark in the header/About. The banner has an opaque reading
+   ground; its ornament fades before the widest ordinary content wrapper. */
+@media screen { .museum-shell .page-banner { background-image: none; background-color: #0a2533; } }
+.museum-shell .page-banner::before { --museum-banner-gutter: max(0px, calc((100vw - 1240px) / 2)); mask-image: linear-gradient(to right, #000, transparent var(--museum-banner-gutter), transparent calc(100% - var(--museum-banner-gutter)), #000); }
+.museum-shell .page-banner::after { content: none; }
+:root:is([data-effects="reduced"], [data-contrast="high"], [data-view="tv"]) .museum-shell .page-banner::before { content: none; background-image: none; }
+@media (forced-colors: active), print { .museum-shell .page-banner::before { content: none; background-image: none; } }
+.museum-shell .page-banner .arch { display: none; }
+.museum-shell .page-banner h1 { max-width: 28ch; font-size: clamp(2rem, 3.7vw, 3.4rem); }
+.museum-shell .page-banner .crumbs { letter-spacing: .03em; text-transform: none; }
+.museum-shell .reading { margin-block-start: 1.5rem; border-radius: var(--museum-radius); box-shadow: var(--museum-shadow); padding: clamp(1.15rem, 3.5vw, 3.25rem); }
+.museum-shell .reading :is(p, li, dd, dt, a), .museum-shell .card { overflow-wrap: break-word; }
+.museum-shell .reading .prose { max-width: var(--measure); }
+.museum-shell .isnad-node { color: var(--fg); background: var(--panel); }
+.museum-shell .entity-glance :is(dt, dd) { min-width: 0; overflow-wrap: anywhere; }
+.museum-shell .gx-form input[type="checkbox"] { min-width: 0; width: 1.2rem; height: 1.2rem; flex: none; padding: 0; }
+.museum-shell #filters :is(label, select) { min-width: 0; max-inline-size: 100%; }
+.museum-shell :is(.card, .panel, .obj-card, .mushaf) { border-radius: var(--museum-small-radius); }
+.museum-shell .card { border: 1px solid var(--line); background: var(--card); }
+.museum-shell .card:hover { border-color: var(--gold-text); }
+.museum-shell .foot { background: var(--bg); }
+.museum-shell .fcols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.museum-home .foot { content-visibility: visible; contain-intrinsic-size: none; margin-block-start: 0; padding-block: 0; }
+.museum-home .footer-directory .contact { padding-bottom: 1rem; }
+@media (max-width: 1100px), (max-height: 500px) {
+  html.js .museum-shell .menu-btn { display: inline-flex; align-items: center; margin-inline-start: auto; }
+  html.js .museum-shell .nav-row > .nav-tools { display: none; }
+  html.js .museum-shell .nav-links { display: none; }
+  html.js .museum-shell .nav-links.open { display: flex; flex-direction: column; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; position: absolute; top: 100%; inset-inline: 0; background: var(--card); padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); gap: 0; box-shadow: var(--museum-shadow); overflow-y: auto; overscroll-behavior: contain; }
+  html.js .museum-shell .nav-links.open :is(.top-link, .dd > summary) { display: flex; width: 100%; font-size: 1rem; padding: .65rem; border-bottom: 1px solid var(--line); }
+  html.js .museum-shell .nav-links.open .dd-menu { position: static; min-width: 0; max-width: none; max-height: none; box-shadow: none; border: 0; }
+  html.js .museum-shell .nav-links .nav-tools { width: 100%; margin: 0; padding-block: .75rem; justify-content: flex-start; }
+  html.js .museum-shell .nav-links :is(.a11y-panel, .language-menu .lang-switch) { position: static; max-height: none; min-width: 0; box-shadow: none; }
+  html.js .museum-shell .nav-links :is(.language-menu[open], .a11y-prefs[open]) { width: 100%; }
+  .museum-shell .nav-row { position: relative; }
+  .museum-shell .fcols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .museum-home, .museum-home #main { padding-bottom: 0; }
+  .museum-shell .header-search { font-size: .8rem; padding-inline: .5rem; }
+  .museum-shell .nav-row { gap: .4rem; }
+  .museum-shell .brand { font-size: .9rem; gap: .35rem; }
+  .museum-shell .brand-mark { --logo: 28px !important; }
+  .museum-shell .menu-btn { padding-inline: .6rem; }
+  .museum-shell .fcols { grid-template-columns: 1fr; }
+}
+:root[data-effects="reduced"] .museum-shell .pattern { display: none; }
+:root[data-effects="reduced"] .museum-shell :is(.topbar, .dd-menu, .reading, .card, .arrival-desk) { box-shadow: none; backdrop-filter: none; }
+:root[data-effects="reduced"] .museum-shell :is(.xm-node, .arrival *, .card) { animation: none !important; transition: none !important; }
+:root[data-view="tv"] .museum-shell { font-size: 1.4rem; }
+:root[data-view="tv"] .museum-shell :is(a, button, summary):focus-visible { outline: 4px solid var(--focus); outline-offset: 5px; }
+:root[data-view="tv"] .museum-shell .wrap { max-width: 100rem; }
+:root[data-view="tv"] .museum-shell :is(.chip, .nav-links .top-link, .nav-links .dd > summary, .header-search) { font-size: 1.1rem; min-height: 56px; }
+/* Large banners keep the same identity with lower luminance at night. */
+@media screen {
+  :root[data-theme="dark"] .museum-shell .page-banner { --banner-fg: #d7dfe0; --banner-muted: #afbdc4; --banner-tint: 14%; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .museum-shell .page-banner { --banner-fg: #d7dfe0; --banner-muted: #afbdc4; --banner-tint: 14%; }
+}
+/* Contrast is resolved after appearance, including nested reading panels. */
+:root[data-contrast="high"][data-theme], :root[data-contrast="high"] { --muted: var(--fg); --line: var(--fg); --edge: var(--fg); }
+:root[data-contrast="high"] .museum-shell .reading .panel { --muted: var(--fg); --line: var(--fg); --edge: var(--fg); }
+@media (forced-colors: active) { .museum-shell :is(.reading, .dd-menu, .arrival-desk, .arrival-doors a, .arrival-search) { border: 1px solid CanvasText; } }
+@media print { .museum-shell .page-banner { --banner-fg: #000; --banner-muted: #333; color: #000; background: none; padding-block: 1rem; } .museum-shell .page-banner :is(h1, a, p) { color: #000; } .museum-shell .reading { margin: 0; padding: 0; border: 0; box-shadow: none; } }
+
+/* Without the measured JavaScript scroll offset, keep the complete header in
+   normal flow so native fragments are never covered by a variable-height bar. */
+html:not(.js) .museum-shell .topbar { position: static; }

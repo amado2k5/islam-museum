@@ -225,3 +225,13 @@ html.cx-present body { padding-bottom: 70px; }
      body 72px and main 76px) applies on paper and can push an empty last page out of the printer. */
   body, main { padding-bottom: 0 !important; }
 }
+
+/* Result feedback keeps the same labels and states in the low-light palette. */
+@media screen {
+  :root[data-theme="dark"] .cx-fb.ok { background: #173027; color: #b5d8b6; }
+  :root[data-theme="dark"] .cx-fb.no { background: #352427; color: #edb8ae; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .cx-fb.ok { background: #173027; color: #b5d8b6; }
+  :root:not([data-theme="light"]) .cx-fb.no { background: #352427; color: #edb8ae; }
+}

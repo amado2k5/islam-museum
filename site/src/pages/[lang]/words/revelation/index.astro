@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "../../../../components/InlineStyles.astro";
+import revelationCss from "../../../../styles/family-revelation.css?raw";
 // Revelation-order reading (Part 3, C.6): every sura as a row in the order of revelation (toggle to mushaf order), with the
 // museum events the data links to it through revealed_about edges, each pairing labelled transmitted or estimated.
 // Verse text comes only from the frozen Tanzil passages already in the graph (the opening verse of each sura).
@@ -35,6 +37,7 @@ const rows = suras.map((s) => ({ node: s, n: s.data.sura as number, order: s.dat
 const dateOf = (n: any) => { const d = n.data; return formatDate(d.date?.start ?? d.born ?? d.start, lang).text; };
 ---
 <BaseLayout lang={lang} title={R.title} description={R.lede} path={`/${lang}/words/revelation/`}>
+  <Fragment slot="head"><InlineStyles css={revelationCss} /></Fragment>
   <PageHeader title={R.title} lede={R.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.wings.words.title, href: `/${lang}/words/` }, { label: R.title }]} crumbsLabel={T.entity.breadcrumb} wing="words" />
   <div class="wrap" style="padding-block:20px" data-pagefind-ignore>
     <div class="rv-tools ui" role="group" aria-label={R.order_label} data-rv-tools>

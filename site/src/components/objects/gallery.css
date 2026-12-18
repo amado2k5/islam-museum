@@ -4,10 +4,46 @@
   color-scheme: light;
   --selection: color-mix(in srgb, var(--gold) 14%, var(--card));
   --control-edge: color-mix(in srgb, var(--fg) 45%, var(--card));
+  --gallery-action: var(--link);
+  --gallery-action-ink: var(--bg);
+  --gallery-action-hover: color-mix(in srgb, var(--link) 86%, var(--fg));
+  --gallery-pin: var(--ivory);
+  --gallery-pin-ink: var(--lapis);
+  --gallery-pin-edge: #f8f4ec;
+  --gallery-pin-hover: #ffde98;
+  --gallery-pin-ring: #fff9e2d9;
   --header: clamp(68px, 8.8vh, 84px);
   --strip: clamp(110px, 15vh, 152px);
   --side: clamp(37px, 4.2vw, 82px);
 }
+@media screen {
+  :root[data-theme="dark"] {
+    --gallery-action: #244451; --gallery-action-ink: #d7dfe0; --gallery-action-hover: #2e5260;
+    --gallery-pin: #182f3b; --gallery-pin-ink: #d7dfe0; --gallery-pin-edge: #d3b778;
+    --gallery-pin-hover: #244451; --gallery-pin-ring: #38505b;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --gallery-action: #244451; --gallery-action-ink: #d7dfe0; --gallery-action-hover: #2e5260;
+    --gallery-pin: #182f3b; --gallery-pin-ink: #d7dfe0; --gallery-pin-edge: #d3b778;
+    --gallery-pin-hover: #244451; --gallery-pin-ring: #38505b;
+  }
+}
+/* Museum preferences also apply to this independent inspection layout. */
+:root:is([data-motion="reduce"], [data-effects="reduced"]) *,
+:root:is([data-motion="reduce"], [data-effects="reduced"]) *::before,
+:root:is([data-motion="reduce"], [data-effects="reduced"]) *::after {
+  scroll-behavior: auto !important;
+  animation: none !important;
+  transition: none !important;
+}
+:root[data-effects="reduced"] #stage::before,
+:root[data-effects="reduced"] #stage::after,
+:root[data-effects="reduced"] .light { display: none; background-image: none; }
+:root[data-effects="reduced"] .glass { backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+:root[data-effects="reduced"] #dialog::backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.utility .page-tools-panel { left: auto; right: 0; }
 * {
   box-sizing: border-box;
 }
@@ -396,17 +432,17 @@ main {
 .pin span {
   display: grid;
   place-items: center;
-  background: var(--ivory);
-  color: var(--lapis);
+  background: var(--gallery-pin);
+  color: var(--gallery-pin-ink);
   height: 29px;
   width: 29px;
-  border: 1px solid #f8f4ec;
+  border: 1px solid var(--gallery-pin-edge);
   border-radius: 50%;
   font-size: 0.88rem;
   font-weight: 600;
   box-shadow:
     0 0 0 4px #16293255,
-    0 0 0 5px #fff9e2d9,
+    0 0 0 5px var(--gallery-pin-ring),
     0 2px 11px 5px #0005;
   transition:
     transform 0.18s,
@@ -415,7 +451,7 @@ main {
 .pin:focus-visible span,
 .pin:hover span {
   transform: scale(1.13);
-  background: #ffde98;
+  background: var(--gallery-pin-hover);
 }
 .pin:after {
   content: attr(data-label);
@@ -545,8 +581,8 @@ dd {
   padding: 0 22px;
   height: 50px;
   font-size: 0.94rem;
-  background: var(--link);
-  color: var(--bg);
+  background: var(--gallery-action);
+  color: var(--gallery-action-ink);
 }
 #record {
   color: var(--link);
@@ -810,7 +846,7 @@ dialog .tile .icon {
     color: var(--gold-text);
   }
   .primary:hover {
-    background: color-mix(in srgb, var(--link) 86%, var(--fg));
+    background: var(--gallery-action-hover);
   }
   .circle:not(.glass):hover,
   .tile:hover {
@@ -2016,4 +2052,21 @@ select:focus-visible {
   .brand { gap: 6px; font-size: 1.2rem; }
   .brand img { width: 31px; height: 31px; }
   .utility button, .utility #theme { min-width: 0; width: 38px; }
+}
+
+/* The standalone gallery does not load the main shell's print stylesheet.
+   Print remains white and legible regardless of the saved screen appearance. */
+@media print {
+  :root,
+  :root:not([data-theme]),
+  :root[data-theme],
+  :root[data-theme][data-surface],
+  :root[data-contrast],
+  :root[data-theme][data-contrast] {
+    --bg: #fff; --fg: #000; --card: #fff; --panel: #fff; --rule: #999;
+    --muted: #333; --line: #999; --link: #000; --gold-text: #543d11; --focus: #000;
+    color-scheme: light;
+  }
+  /* A print snapshot must not capture an in-flight transition from night colors. */
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

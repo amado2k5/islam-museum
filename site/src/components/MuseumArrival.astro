@@ -1,0 +1,69 @@
+---
+// A small, server-rendered entrance. The complete museum remains below in Landing;
+// these doors and the discovery desk enhance access without replacing any route.
+import { ui, wingHref, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
+import { viewpointPath } from "../lib/viewpoints";
+import ArrivalExplorer from "./ArrivalExplorer.astro";
+interface Discovery { h: string; l: string; s: string; g: Lang; lg: Lang; k: string }
+interface Explorer { h: string; l: string; s: string }
+interface Props { lang: Lang; discoveries: Discovery[]; explorers: Explorer[] }
+const { lang, discoveries, explorers } = Astro.props;
+const T = ui(lang), M = T.museum;
+const first = discoveries[0], explorer = explorers[0];
+const doors = [
+  { label: M.people, href: wingHref(lang, "people"), wing: "people" },
+  { label: M.places, href: wingHref(lang, "place"), wing: "place" },
+  { label: M.objects, href: wingHref(lang, "objects"), wing: "objects" },
+  { label: M.history, href: wingHref(lang, "time"), wing: "time" },
+  { label: M.learn, href: `/${lang}/learn/`, wing: "ideas" },
+  { label: M.play, href: `/${lang}/games/`, wing: "living" },
+];
+const payload = JSON.stringify({ discoveries, explorers }).replace(/</g, "\\u003c");
+---
+<section class="arrival wrap" aria-labelledby="hero-title" data-arrival>
+    <div class="arrival-welcome">
+      <div>
+      <p class="eyebrow">{T.landing.eyebrow}</p>
+      <h1 id="hero-title">{T.landing.title_pre} <span>{T.landing.title_strong}</span> {T.landing.title_post}</h1>
+      </div>
+      <div class="arrival-find">
+      <form class="arrival-search ui" role="search" aria-label={T.search.placeholder} action={`/${lang}/search/`} method="get">
+        <label class="sr-only" for="museum-search">{T.search.placeholder}</label>
+        <input id="museum-search" name="q" type="search" placeholder={T.search.placeholder} />
+        <button type="submit">{T.nav.search}</button>
+      </form>
+      <div class="arrival-invitations ui">
+        <a href={viewpointPath(lang, "curious")}>{M.first_visit} <span aria-hidden="true" class="flip">→</span></a>
+        <a href={`/${lang}/today/`}>{T.today.on_this_day}</a>
+      </div>
+      </div>
+    </div>
+  <div class="arrival-room">
+    <ArrivalExplorer {lang} />
+    {first && <aside class="arrival-desk" aria-label={M.discovery} data-tv-region>
+      <div class="arrival-desk-top ui"><span class="arrival-light" aria-hidden="true"></span><span>{M.discovery}</span></div>
+      <div class="arrival-story" data-discovery-content>
+        <p class="arrival-kind ui" data-discovery-kind>{first.k}</p>
+        <h2 lang={first.lg} dir={ARABIC_SCRIPT.includes(first.lg) ? "rtl" : "ltr"} data-discovery-title><a href={first.h}><bdi>{first.l}</bdi></a></h2>
+        <p lang={first.g} dir={ARABIC_SCRIPT.includes(first.g) ? "rtl" : "ltr"} data-discovery-summary>{first.s}</p>
+      </div>
+      <div class="arrival-actions">
+        <a class="arrival-read ui" data-discovery-link href={first.h}>{M.open_story}<span class="flip" aria-hidden="true"> →</span></a>
+        <div class="arrival-controls ui" data-discovery-controls hidden>
+          <button type="button" data-discovery-previous aria-label={M.previous} title={M.previous} aria-disabled="true"><span class="flip" aria-hidden="true">←</span></button>
+          <button type="button" data-discovery-next><span aria-hidden="true">↻</span> {M.another}</button>
+        </div>
+      </div>
+      {explorer && <div class="arrival-explorer ui">
+        <span>{M.explorer}</span>
+        <a data-discovery-explorer href={explorer.h}>{explorer.l}<span class="flip" aria-hidden="true"> →</span></a>
+      </div>}
+      <p class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-discovery-status></p>
+    </aside>}
+  </div>
+  <nav class="arrival-doors ui" aria-label={M.choose} data-tv-region>
+    {doors.map(d => <a href={d.href} style={`--door-accent:var(--wing-${d.wing})`}><strong>{d.label}</strong><span class="flip" aria-hidden="true">→</span></a>)}
+  </nav>
+  <script type="application/json" data-discovery-pool set:html={payload} />
+  <script src="../scripts/museum-arrival.ts"></script>
+</section>

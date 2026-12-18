@@ -83,13 +83,13 @@ for (const w of stops) {
     <p class="muted" style="max-width:var(--measure);margin:.3rem 0 0">{V.note}</p>
   </figcaption>
   <div data-sg-tr-map style="position:relative">
-    <svg viewBox="0 0 920 360" role="img" aria-label={V.region} style="display:block;width:100%;height:auto">
+    <svg viewBox="0 0 920 360" role="group" aria-label={V.region} style="display:block;width:100%;height:auto">
       <rect width="920" height="360" fill="var(--panel)" rx="10" />
       {routes.map((r) => (
         <g>
           <path d={r.pts} fill="none" stroke={r.color} stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9" opacity=".9" />
           <path d={r.pts} fill="none" stroke={r.color} stroke-width="1.4" stroke-linecap="round" opacity=".55" />
-          <text x={r.lx} y={r.ly} font-size="13" font-weight="700" fill={r.color}>{V.routes[r.id]}</text>
+          <text x={r.lx} y={r.ly} font-size="13" font-weight="700" fill="var(--fg)">{V.routes[r.id]}</text>
         </g>
       ))}
       {/* caravan waymark glyphs on each road: a small camel drawn in strokes */}
@@ -112,7 +112,7 @@ for (const w of stops) {
   <div data-sg-tr-read role="status" style="min-height:3.2em;margin-top:.4rem"></div>
   <ul class="ui" style="display:flex;flex-wrap:wrap;gap:6px 14px;padding:0;margin:.4rem 0 0;list-style:none">
     {routes.map((r) => (
-      <li style={`display:inline-flex;align-items:center;gap:6px;color:${r.color}`}><span aria-hidden="true" style={`width:10px;height:10px;border-radius:50%;background:${r.color};display:inline-block`}></span>{V.routes[r.id]} · {num(r.stops.length, lang)}</li>
+      <li style="display:inline-flex;align-items:center;gap:6px;color:var(--fg)"><span aria-hidden="true" style={`width:10px;height:10px;border-radius:50%;background:${r.color};display:inline-block`}></span>{V.routes[r.id]} · {num(r.stops.length, lang)}</li>
     ))}
   </ul>
   <script type="application/json" data-sg-tr-data set:html={JSON.stringify({ info })} />

@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "../../../components/InlineStyles.astro";
+import objectsCss from "../../../styles/family-objects.css?raw";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PlaceMap from "../../../components/PlaceMap.astro";
 import { assetVersion, dataVersion } from "../../../lib/place-map";
@@ -61,7 +63,8 @@ const collections = wing === "objects"
     }, new Map<string, number>()).entries()].sort((a, b) => b[1] - a[1])
   : [];
 ---
-<BaseLayout lang={lang} title={T.wings[wing].title} description={T.wings[wing].blurb} path={`/${lang}/${WING_PATH[wing]}/`}><Fragment slot="head">{wing === "place" && (<><link rel="stylesheet" href={`/shell/place-map.css?v=${assetVersion("place-map.css")}`} /><link rel="preload" as="fetch" crossorigin="anonymous" href={`/${lang}/place-map/places.json?v=${dataVersion(lang)}`} /></>)}</Fragment>{wing !== "place" ? <PageHeader
+<BaseLayout lang={lang} title={T.wings[wing].title} description={T.wings[wing].blurb} path={`/${lang}/${WING_PATH[wing]}/`}>
+  <Fragment slot="head">{wing === "objects" && <InlineStyles css={objectsCss} />}{wing === "place" && (<><link rel="stylesheet" href={`/shell/place-map.css?v=${assetVersion("place-map.css")}`} /><link rel="preload" as="fetch" crossorigin="anonymous" href={`/${lang}/place-map/places.json?v=${dataVersion(lang)}`} /></>)}</Fragment>{wing !== "place" ? <PageHeader
     title={T.wings[wing].title}
     lede={T.wings[wing].blurb}
     crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.wings[wing].title }]}

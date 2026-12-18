@@ -112,7 +112,7 @@ const R = 54, CIRC = 2 * Math.PI * R, frac = D.stats.share_of_humanity / 100;
       <h2 class="wl-sec" id="wl-map">{W.map_title}</h2>
       <p class="muted">{W.map_lede} <span class="ui">{W.map_hint}</span></p>
       <div class="wl-mapbox">
-        <svg viewBox={basemap.viewBox} role="img" aria-label={W.map_lede} style="width:100%;height:auto;display:block">
+        <svg viewBox={basemap.viewBox} role="group" aria-label={W.map_lede} style="width:100%;height:auto;display:block">
           <rect width="1000" height="500" fill="#0a2533"/>
           <g fill="#113f4e">
             {basemap.paths.map((p: any) => <path d={p.d} />)}

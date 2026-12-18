@@ -5,7 +5,8 @@
    wrapper AND in the site header (the kids topbar is rendered by
    BaseLayout.astro outside any `.kids` scope).
 
-   CONTRAST LEDGER (WCAG 2.2 AA, normal text >= 4.5:1, UI components >= 3:1)
+   Historical light-palette ledger (theme-paired surfaces now inherit museum tokens):
+   WCAG 2.2 AA, normal text >= 4.5:1, UI components >= 3:1
    - white #fff on lapis #1b2a4a ............ 14.2:1  (hero text)
    - lapis #1b2a4a on paper #faf6ea ......... 13.2:1  (brand, headings)
    - ink #2b2b2b on paper #faf6ea ........... 13.1:1  (body text)
@@ -32,11 +33,20 @@
 .kids {
   --kids-lapis: #1b2a4a;
   --kids-gold: #c9a227;
-  --kids-paper: #faf6ea;
+  --kids-action-bg: var(--kids-gold);
+  --kids-action-ink: var(--kids-lapis);
+  --kids-action-line: transparent;
+  --kids-back-bg: var(--kids-gold-deep);
+  --kids-back-ink: #fff;
+  --kids-paper: var(--bg);
+  --kids-card: var(--card);
+  --kids-heading: var(--fg);
+  --kids-outline: var(--gold-text);
+  --kids-gold-ink: var(--gold-text);
   --kids-teal: #2a7b88;
   --kids-leaf: #4d8a4f;
   --kids-coral: #e0704f;
-  --kids-ink: #2b2b2b;
+  --kids-ink: var(--fg);
   --kids-radius: 1.5rem;
   /* Derived AA-safe tones (raw gold/leaf/coral fail as text/background pairs) */
   --kids-gold-deep: #876a18;        /* white text 5.1:1; on paper 4.7:1 */
@@ -46,24 +56,28 @@
   --kids-state-red: #c0392b;        /* white text 5.4:1 */
   --kids-state-green-deep: #145c24; /* on --kids-tint-green 7.2:1 */
   --kids-state-red-deep: #96271a;   /* on --kids-tint-red 6.9:1 */
-  --kids-ink-soft: #5a5a5a;         /* on paper 6.4:1 */
+  --kids-ink-soft: var(--muted);         /* on paper 6.4:1 */
   --kids-tint-green: #e8f4ea;
   --kids-tint-red: #fbe9e4;
-  --kids-tint-gold: #f8eed3;
+  --kids-tint-gold: var(--panel);
 }
 
 /* ---------------------------------------------------------------- base -- */
 .kids {
+  /* Inherit the museum appearance. Do not shadow --bg/--fg here: doing so
+     would cycle the kids aliases and strand shared controls on light paper. */
   background: var(--kids-paper);
   color: var(--kids-ink);
   font-size: 1.0625rem;
   line-height: 1.7;
 }
 
+:root[data-contrast="high"] .kids { --muted: var(--fg); --line: var(--fg); }
+
 .kids h1,
 .kids h2,
 .kids h3 {
-  color: var(--kids-lapis);
+  color: var(--kids-heading);
   line-height: 1.4;
   text-wrap: balance;
 }
@@ -157,7 +171,7 @@
 /* ------------------------------------------------------ speech bubble -- */
 .kids .kids-speech {
   position: relative;
-  background: #fff;
+  background: var(--kids-card);
   color: var(--kids-ink);
   border-radius: 1.25rem;
   padding: 1rem 1.25rem;
@@ -189,7 +203,7 @@
 .kids .age-band {
   flex: 1 1 220px;
   min-height: 64px;
-  background: #fff;
+  background: var(--kids-card);
   border: 2px solid transparent;
   border-radius: var(--kids-radius);
   padding: 1.25rem;
@@ -207,8 +221,8 @@
 }
 
 .kids .age-band.on {
-  border-color: var(--kids-gold-deep);
-  box-shadow: 0 0 0 3px var(--kids-gold-deep), 0 6px 18px rgba(27, 42, 74, 0.1);
+  border-color: var(--kids-gold-ink);
+  box-shadow: 0 0 0 3px var(--kids-outline), 0 6px 18px rgba(27, 42, 74, 0.1);
 }
 
 .kids .age-band h2 {
@@ -229,14 +243,14 @@
   min-height: 48px;
   padding: 0.75rem 1.5rem;
   border-radius: 999px;
-  border: 2px solid transparent;
-  background: var(--kids-gold); /* lapis text 5.9:1 (see ledger note) */
-  color: var(--kids-lapis);
+  border: 2px solid var(--kids-action-line);
+  background: var(--kids-action-bg);
+  color: var(--kids-action-ink);
   font-weight: 800;
   font-size: 1rem;
   text-decoration: none;
   cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 /* GorillaQA #15: button groups inside the age bands line up in even columns
@@ -250,7 +264,7 @@
 .kids .kids-actions .kids-btn { margin: 0; }
 
 .kids a.kids-btn:visited {
-  color: var(--kids-lapis);
+  color: var(--kids-action-ink);
 }
 
 .kids .kids-btn:hover {
@@ -268,8 +282,8 @@
   padding: 0.7rem 1.4rem;
   border-radius: 999px;
   background: transparent;
-  border: 2px solid var(--kids-lapis);
-  color: var(--kids-lapis); /* on paper 13.2:1 */
+  border: 2px solid var(--focus);
+  color: var(--kids-heading); /* on paper 13.2:1 */
   font-weight: 700;
   font-size: 1rem;
   text-decoration: none;
@@ -322,7 +336,7 @@
   padding: 0.75rem;
   border-radius: 46% 54% 52% 48% / 48% 46% 54% 52%; /* playful organic circle */
   border: 3px solid var(--kids-leaf-deep); /* 6.0:1 on paper */
-  background: #fff;
+  background: var(--kids-card);
   color: var(--kids-ink);
   cursor: pointer;
   display: flex;
@@ -340,8 +354,8 @@
 }
 
 .kids .flower.picked {
-  border-color: var(--kids-gold-deep);
-  box-shadow: 0 0 0 3px var(--kids-gold-deep), 0 8px 20px rgba(27, 42, 74, 0.16);
+  border-color: var(--kids-gold-ink);
+  box-shadow: 0 0 0 3px var(--kids-outline), 0 8px 20px rgba(27, 42, 74, 0.16);
   animation: kids-pop 0.45s ease;
 }
 
@@ -365,9 +379,9 @@
 
 .kids .bloom-panel {
   display: none;
-  background: #fff;
+  background: var(--kids-card);
   border-radius: var(--kids-radius);
-  border: 2px solid var(--kids-gold-deep);
+  border: 2px solid var(--kids-outline);
   padding: 1.5rem;
   margin-block: 1.5rem;
   box-shadow: 0 8px 24px rgba(27, 42, 74, 0.12);
@@ -395,10 +409,10 @@
 }
 
 .kids .verse-card {
-  background: #fff;
+  background: var(--kids-card);
   color: var(--kids-ink);
   border-radius: 1rem;
-  border-inline-start: 6px solid var(--kids-gold-deep); /* 4.7:1 on white */
+  border-inline-start: 6px solid var(--kids-outline); /* 4.7:1 on white */
   box-shadow: 0 4px 14px rgba(27, 42, 74, 0.08);
   padding: 1.25rem 1.5rem;
   font-size: 1.5rem;
@@ -407,12 +421,12 @@
 
 /* --------------------------------------------------------------- bee quiz -- */
 .kids .bee-quiz {
-  background: #fff;
+  background: var(--kids-card);
   border-radius: var(--kids-radius);
   padding: 1.5rem;
   margin-block: 2rem;
   box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1);
-  border: 2px dashed var(--kids-gold-deep);
+  border: 2px dashed var(--kids-outline);
 }
 
 .kids .bee-quiz h2 {
@@ -435,19 +449,19 @@
   min-height: 48px;
   padding: 0.75rem 1.25rem;
   border-radius: 1rem;
-  border: 2px solid var(--kids-lapis);
+  border: 2px solid var(--focus);
   background: var(--kids-paper);
   color: var(--kids-ink);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
   text-align: center;
-  transition: background-color 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+  transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
 .kids .bee-opts button:hover:not(:disabled),
 .kids .choice:hover:not(:disabled) {
-  background: #fff;
+  background: var(--kids-card);
   transform: translateY(-2px);
 }
 
@@ -503,7 +517,7 @@
 .kids .quest-route li + li::before {
   content: "";
   width: clamp(12px, 4vw, 40px);
-  border-top: 3px dotted var(--kids-gold-deep);
+  border-top: 3px dotted var(--kids-outline);
   margin-inline: 6px;
 }
 
@@ -511,9 +525,9 @@
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  border: 3px solid var(--kids-lapis);
-  background: #fff;
-  color: var(--kids-lapis);
+  border: 3px solid var(--focus);
+  background: var(--kids-card);
+  color: var(--kids-heading);
   font-size: 0; /* icon-only circle; accessible name comes from aria-label */
   white-space: nowrap;
   overflow: hidden;
@@ -523,7 +537,7 @@
   justify-content: center;
   flex: none;
   box-shadow: 0 4px 12px rgba(27, 42, 74, 0.12);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .kids .quest-stop > span {
@@ -536,18 +550,19 @@
 }
 
 .kids .quest-stop.done {
+  color: var(--kids-lapis);
   background: var(--kids-gold); /* lapis icon/text 5.9:1 */
-  border-color: var(--kids-gold-deep);
+  border-color: var(--kids-gold-ink);
 }
 
 .kids .quest-stop.now {
-  border-color: var(--kids-gold-deep);
+  border-color: var(--kids-gold-ink);
   animation: kids-pulse 1.8s ease-out infinite;
 }
 
 /* -------------------------------------------------------------- stop card -- */
 .kids .stop-card {
-  background: #fff;
+  background: var(--kids-card);
   border-radius: var(--kids-radius);
   box-shadow: 0 8px 26px rgba(27, 42, 74, 0.12);
   padding: 1.75rem;
@@ -573,7 +588,7 @@
   background: var(--kids-tint-gold);
   color: var(--kids-ink); /* 13.1:1 on tint */
   border-radius: 1.25rem;
-  border: 2px solid var(--kids-gold-deep);
+  border: 2px solid var(--kids-outline);
   padding: 1.25rem;
   margin-block: 1.25rem;
 }
@@ -608,14 +623,15 @@
 .kids .stars-line {
   font-size: 1.5rem;
   font-weight: 800;
-  color: var(--kids-gold-deep); /* 4.7:1 on paper */
+  color: var(--kids-gold-ink); /* 4.7:1 on paper */
   margin-block: 1rem;
 }
 
 /* ----------------------------------------------------------------- finale -- */
 .kids .finale {
-  background: linear-gradient(135deg, #f2cf5c 0%, #d9a92e 100%);
-  color: var(--kids-lapis); /* >= 6.5:1 across the gradient */
+  background: var(--kids-tint-gold);
+  border: 2px solid var(--kids-outline);
+  color: var(--kids-heading); /* >= 6.5:1 across the gradient */
   border-radius: var(--kids-radius);
   padding: 2.5rem 2rem;
   text-align: center;
@@ -624,7 +640,7 @@
 }
 
 .kids .finale h2 {
-  color: var(--kids-lapis);
+  color: var(--kids-heading);
   font-size: 1.9rem;
   margin-block: 0.75rem;
 }
@@ -641,7 +657,7 @@
   color: var(--kids-ink-soft);
   margin-block: 2rem;
   /* a defined block, like the sibling cards on the page (GorillaQA #17) */
-  background: #fffdf6;
+  background: var(--kids-card);
   border: 1.5px solid var(--kids-gold);
   border-radius: var(--kids-radius);
   padding: 1rem 1.4rem;
@@ -672,7 +688,7 @@
 
 .kids .entry-card {
   display: block;
-  background: #fff;
+  background: var(--kids-card);
   color: var(--kids-ink); /* 13.1:1 */
   text-decoration: none;
   border-radius: var(--kids-radius);
@@ -686,7 +702,7 @@
 .kids .entry-card:focus-visible {
   transform: translateY(-4px);
   box-shadow: 0 12px 28px rgba(27, 42, 74, 0.16);
-  border-color: var(--kids-gold-deep);
+  border-color: var(--kids-gold-ink);
 }
 
 .kids .entry-card h2 {
@@ -711,7 +727,7 @@
 }
 
 .kids .crumbs a {
-  color: var(--kids-gold-deep); /* 4.7:1 on paper */
+  color: var(--kids-gold-ink); /* 4.7:1 on paper */
   text-decoration: none;
   border-bottom: 2px solid var(--kids-gold);
   font-weight: 700;
@@ -746,7 +762,7 @@ html[dir="rtl"] .kids .crumbs > * + *::before {
 .kids .chip {
   background: var(--kids-tint-gold);
   color: var(--kids-ink);
-  border: 1px solid var(--kids-gold-deep);
+  border: 1px solid var(--kids-outline);
 }
 
 /* ==========================================================================
@@ -771,7 +787,7 @@ html[dir="rtl"] .kids .crumbs > * + *::before {
   min-height: 48px;
   font-size: 1.25rem;
   font-weight: 800;
-  color: var(--kids-lapis); /* 13.2:1 on paper */
+  color: var(--kids-heading); /* 13.2:1 on paper */
   text-decoration: none;
 }
 
@@ -783,8 +799,8 @@ html[dir="rtl"] .kids .crumbs > * + *::before {
   min-height: 48px;
   padding-block: 8px;
   padding-inline: 20px;
-  background: var(--kids-gold-deep); /* white text 5.1:1 */
-  color: #fff;
+  background: var(--kids-back-bg);
+  color: var(--kids-back-ink);
   border-radius: 999px;
   font-weight: 800;
   text-decoration: none;
@@ -792,7 +808,7 @@ html[dir="rtl"] .kids .crumbs > * + *::before {
 }
 
 a.kids-back:visited {
-  color: #fff;
+  color: var(--kids-back-ink);
 }
 
 /* main-nav entry to the kids' wing: easy for parents to spot */
@@ -817,7 +833,7 @@ a.kids-back:visited {
 .kids-topbar a:focus-visible,
 .kids-topbar button:focus-visible,
 .kids-link:focus-visible {
-  outline: 3px solid var(--kids-lapis);
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
   box-shadow: 0 0 0 6px rgba(201, 162, 39, 0.55);
   border-radius: 0.5rem;
@@ -878,7 +894,7 @@ a.kids-back:visited {
   }
 
   .kids .kids-hero {
-    background: #fff;
+    background: var(--kids-card);
     color: #000;
     border: 2px solid #000;
   }
@@ -964,8 +980,8 @@ a.kids-back:visited {
   font-size: 1.6rem;
   font-weight: 800;
   text-align: center;
-  color: var(--kids-lapis); /* >= 6.5:1 on the gradient below */
-  background: linear-gradient(135deg, #fdf3d7, #f2cf5c);
+  color: var(--kids-heading); /* >= 6.5:1 on the gradient below */
+  background: var(--kids-tint-gold);
   border: 3px solid var(--kids-gold);
   border-radius: var(--kids-radius);
   padding: 1rem 1.25rem;
@@ -997,7 +1013,7 @@ html.classroom .erase-wrap { display: none !important; }
 }
 .kids .entry-card.bridge-card {
   border: 2px dashed var(--kids-gold);
-  background: #fffdf6;
+  background: var(--kids-card);
 }
 .kids .entry-card.bridge-card h3 { margin-block: 0 0.5rem; font-size: 1.25rem; }
 .kids .entry-card.bridge-card p { margin: 0; color: var(--kids-ink-soft); }
@@ -1012,7 +1028,7 @@ html.classroom .erase-wrap { display: none !important; }
 .kids .teachers h2,
 .kids .teachers-lesson h2,
 .kids .teachers-path h2,
-.kids .teachers-pilot-page h2 { font-size: 1.5rem; color: var(--kids-lapis); }
+.kids .teachers-pilot-page h2 { font-size: 1.5rem; color: var(--kids-heading); }
 .kids ul.entries { list-style: none; padding: 0; }
 .kids .entry-card h3 { margin-block: 0 0.5rem; font-size: 1.3rem; }
 
@@ -1024,7 +1040,7 @@ html.classroom .erase-wrap { display: none !important; }
   text-align: start;
   vertical-align: top;
 }
-.kids .lesson-flow thead th { background: #fdf3d7; color: var(--kids-lapis); }
+.kids .lesson-flow thead th { background: var(--kids-tint-gold); color: var(--kids-heading); }
 .kids .lesson-flow .mins { white-space: nowrap; font-weight: 700; }
 
 .kids .worksheet-lines { padding-inline-start: 1.5rem; }
@@ -1049,7 +1065,7 @@ html.classroom .erase-wrap { display: none !important; }
 .kids .path-unit {
   border: 2px solid var(--kids-gold);
   border-radius: var(--kids-radius);
-  background: #fffdf6;
+  background: var(--kids-card);
   padding: 1.25rem 1.5rem;
 }
 .kids .path-unit h3 { margin-block: 0 0.5rem; }
@@ -1067,28 +1083,28 @@ html.classroom .erase-wrap { display: none !important; }
   inset-inline-start: 0.4rem;
   font-size: 1.3rem;
   line-height: 1.2;
-  color: var(--kids-gold-deep);
+  color: var(--kids-gold-ink);
 }
 
 .kids .weeks { padding-inline-start: 1.5rem; display: grid; gap: 1.25rem; }
 .kids .week {
   border: 2px solid var(--kids-teal);
   border-radius: var(--kids-radius);
-  background: #fff;
+  background: var(--kids-card);
   padding: 1.25rem 1.5rem;
 }
-.kids .week h3 { margin-block: 0 0.5rem; color: var(--kids-lapis); }
+.kids .week h3 { margin-block: 0 0.5rem; color: var(--kids-heading); }
 
 /* Pilot contact: the YAML carries a TODO placeholder, never an email.
    Rendered loud so no one mistakes it for real contact info. */
 .kids .pilot-contact .todo {
   border: 3px dashed var(--kids-coral);
   border-radius: var(--kids-radius);
-  background: #fff7f2;
+  background: var(--kids-tint-red);
   padding: 1.25rem 1.5rem;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--kids-lapis);
+  color: var(--kids-heading);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1103,23 +1119,54 @@ html.classroom .erase-wrap { display: none !important; }
 .kids.band-explorers { --band: var(--kids-teal); }
 .kids.band-storytellers { --band: var(--kids-lapis); }
 .kids.band-hub .kids-hero { border: 3px solid var(--band); }
-.kids.band-hub .band-ages { display: inline-block; background: #fff; color: var(--band); border-radius: 999px; padding: .1rem .9rem; font-weight: 800; margin-block: .2rem .6rem; }
-.kids .next-step { background: #fff; border: 3px solid var(--kids-coral); border-radius: var(--kids-radius); padding: 1.25rem 1.5rem; margin-block: 1.5rem; box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1); }
-.kids .next-step h2 { margin-block: 0 .5rem; font-size: 1.25rem; color: var(--kids-coral-deep); }
+.kids.band-hub .band-ages { display: inline-block; background: var(--kids-card); color: var(--kids-heading); border-radius: 999px; padding: .1rem .9rem; font-weight: 800; margin-block: .2rem .6rem; }
+.kids .next-step { background: var(--kids-card); border: 3px solid var(--kids-coral); border-radius: var(--kids-radius); padding: 1.25rem 1.5rem; margin-block: 1.5rem; box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1); }
+.kids .next-step h2 { margin-block: 0 .5rem; font-size: 1.25rem; color: var(--kids-heading); }
 .kids .next-step a { display: inline-flex; align-items: center; gap: .6rem; min-height: 64px; padding: .5rem 1.6rem; border-radius: 999px; background: var(--kids-coral-deep); color: #fff; font-weight: 800; font-size: 1.15rem; text-decoration: none; }
 .kids .next-step a:visited { color: #fff; }
 .kids .next-step [hidden] { display: none; }
 .kids .entry-card.done::after { content: "⭐"; float: inline-end; font-size: 1.2rem; }
-.kids .ladder { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: #fff; border-radius: var(--kids-radius); padding: 1rem 1.5rem; margin-block: 1.5rem; box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1); }
+.kids .ladder { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: var(--kids-card); border-radius: var(--kids-radius); padding: 1rem 1.5rem; margin-block: 1.5rem; box-shadow: 0 6px 20px rgba(27, 42, 74, 0.1); }
 .kids .ladder p { margin: 0; }
 .kids .ladder .kids-btn { background: var(--kids-lapis); color: #fff; }
 .kids .ladder a.kids-btn:visited { color: #fff; }
 .kids .shelf { margin-block: 1.5rem; }
 .kids .shelf h2 { font-size: 1.35rem; }
-.kids .passport-strip { background: #fff; border: 2px solid var(--kids-gold); }
-.kids .passport-strip h2 { color: var(--kids-lapis); }
-.kids .stamp.on { border-color: var(--kids-gold-deep); background: var(--kids-tint-gold); }
-.kids .band-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; color: var(--band, var(--kids-teal)); }
+.kids .passport-strip { background: var(--kids-card); border: 2px solid var(--kids-gold); }
+.kids .passport-strip h2 { color: var(--kids-heading); }
+.kids .stamp.on { border-color: var(--kids-gold-ink); background: var(--kids-tint-gold); }
+.kids .band-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; color: var(--link); }
 @media print {
   .kids .next-step, .kids .ladder, .kids .shelf a.kids-btn { display: none !important; }
+}
+
+/* Feedback preserves its semantic hue without bright paper in night mode. */
+@media screen {
+  :root[data-theme="dark"], :root[data-theme="dark"] .kids {
+    --kids-action-bg: #244451; --kids-action-ink: #d7dfe0; --kids-action-line: var(--gold-text);
+    --kids-back-bg: #244451; --kids-back-ink: #d7dfe0;
+    --kids-tint-green: #173027; --kids-state-green-deep: #b5d8b6;
+    --kids-tint-red: #352427; --kids-state-red-deep: #edb8ae;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]), :root:not([data-theme="light"]) .kids {
+    --kids-action-bg: #244451; --kids-action-ink: #d7dfe0; --kids-action-line: var(--gold-text);
+    --kids-back-bg: #244451; --kids-back-ink: #d7dfe0;
+    --kids-tint-green: #173027; --kids-state-green-deep: #b5d8b6;
+    --kids-tint-red: #352427; --kids-state-red-deep: #edb8ae;
+  }
+}
+.kids :is(input, textarea, select) { color: var(--kids-ink); background-color: var(--kids-card); }
+.kids .kids-hero :is(.lede, .hint) { color: #dce4e8; }
+/* Paper output is independent of the screen appearance. */
+@media print {
+  :root, .kids {
+    --kids-paper: #fff; --kids-card: #fff; --kids-heading: #000;
+    --kids-ink: #000; --kids-ink-soft: #333; --kids-outline: #555;
+    --kids-gold-ink: #543d11; --kids-tint-gold: #fff;
+    --kids-tint-green: #fff; --kids-state-green-deep: #145c24;
+    --kids-tint-red: #fff; --kids-state-red-deep: #96271a;
+  }
+  .kids .finale, .kids .vote-banner { background: #fff; color: #000; }
 }

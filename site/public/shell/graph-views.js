@@ -107,7 +107,7 @@
     var p = new URLSearchParams(location.search);
     for (var k in S) { if (S[k]) p.set(k, S[k]); else p.delete(k); }
     var qs = p.toString();
-    try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "")); } catch (e) { /* a file:// page */ }
+    try { history.replaceState(history.state, "", location.pathname + (qs ? "?" + qs : "")); } catch (e) { /* a file:// page */ }
   }
 
   // ---------- the reading card, the legend, the table, the tools ----------

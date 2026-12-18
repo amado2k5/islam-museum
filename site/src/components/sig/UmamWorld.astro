@@ -96,16 +96,16 @@ const CX = 450, CY = 335;
 ---
 <figure class="umam-world" dir={rtl ? "rtl" : "ltr"}>
   <figcaption class="ui muted">{V.caption}</figcaption>
-  <svg viewBox="0 0 900 560" role="img" aria-label={V.aria} style="width:100%;height:auto;display:block;border:1px solid var(--gold);border-radius:14px;background:linear-gradient(180deg,#fdf8ec 0%,#f6ecd7 55%,#efe2c6 100%)">
+  <svg viewBox="0 0 900 560" role="group" aria-label={V.aria} style="width:100%;height:auto;display:block;border:1px solid var(--gold);border-radius:14px;background:linear-gradient(180deg,var(--card) 0%,var(--panel) 100%)">
     <defs>
       <radialGradient id="umam-glow" cx="50%" cy="50%" r="60%">
-        <stop offset="0%" stop-color="#fff8e0"/><stop offset="100%" stop-color="#f3e4bd"/>
+        <stop offset="0%" stop-color="var(--card)"/><stop offset="100%" stop-color="var(--panel)"/>
       </radialGradient>
     </defs>
     {/* region frames */}
     {placed.map(({ region: r }) => (
       <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="10"
-        fill={r.id === "horizon" ? "#ead9b8" : "#fffdf4"} fill-opacity="0.6"
+        fill={r.id === "horizon" ? "var(--panel)" : "var(--card)"} fill-opacity="0.6"
         stroke={r.id === "horizon" ? "#a08a5a" : "var(--line)"} stroke-dasharray={r.id === "horizon" ? "4 3" : undefined} />
     ))}
     {/* horizon line between the seen world and the vanished nations */}
@@ -113,12 +113,12 @@ const CX = 450, CY = 335;
     {/* the medallion: Makka and Madina, the centre of the sources' world */}
     <circle cx={CX} cy={CY} r="52" fill="url(#umam-glow)" stroke="var(--gold)" stroke-width="2" />
     <circle cx={CX} cy={CY} r="60" fill="none" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2 4" />
-    <text x={CX} y={CY - 6} text-anchor="middle" font-size="15" font-weight="700" fill="#5a4a1f">{V.makka}</text>
-    <text x={CX} y={CY + 14} text-anchor="middle" font-size="15" font-weight="700" fill="#5a4a1f">{V.madina}</text>
+    <text x={CX} y={CY - 6} text-anchor="middle" font-size="15" font-weight="700" fill="var(--gold-text)">{V.makka}</text>
+    <text x={CX} y={CY + 14} text-anchor="middle" font-size="15" font-weight="700" fill="var(--gold-text)">{V.madina}</text>
     {/* radiating spokes toward the named regions, pure decoration, RTL-safe */}
     {labels.slice(0, 6).map((l) => <line x1={CX} y1={CY} x2={l.x} y2={l.y + 6} stroke="#d9c48f" stroke-width="1" />)}
     {/* region labels */}
-    {labels.map((l) => <text x={l.x} y={l.y} text-anchor="middle" font-size="12.5" font-weight="600" fill="#4d4433">{l.text}</text>)}
+    {labels.map((l) => <text x={l.x} y={l.y} text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--fg)">{l.text}</text>)}
     {/* one linked dot per member */}
     {dots.map((d) => (
       <a href={href(lang, d.node.id)}>

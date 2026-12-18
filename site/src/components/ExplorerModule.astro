@@ -30,7 +30,7 @@ const home = `/${lang}/time-browser/`;
   <ul class="xm-chips" role="list">
     {chips.map((c) => <li><a class="xm-chip" href={subjectHref(lang, c.id)}>{c.label}</a></li>)}
   </ul>
-  <form class="xm-search" role="search" action={`/${lang}/search/`} method="get" data-all={B.m_search_all}>
+  <form class="xm-search" role="search" aria-labelledby="xm-title" action={`/${lang}/search/`} method="get" data-all={B.m_search_all}>
     <label class="sr-only" for="xm-q">{B.m_search_hint}</label>
     <input id="xm-q" name="q" type="search" autocomplete="off" placeholder={B.m_search_hint} />
     <ul class="xm-results" data-xm-results role="list" aria-live="polite"></ul>

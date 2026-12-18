@@ -1,0 +1,114 @@
+/* Only the entrance uses the viewport composition. Expanded content and accessible
+   reflow always retain normal document scrolling; no height or overflow lock. */
+.museum-home #main { display: flex; flex-direction: column; }
+.arrival { max-width: var(--museum-max); flex: 1; display: flex; flex-direction: column; justify-content: center; gap: clamp(.85rem, 1.8vh, 1.5rem); padding-block: clamp(.85rem, 2vh, 2rem); }
+.arrival-room { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: stretch; gap: clamp(1rem, 2vw, 2rem); }
+.arrival-welcome { min-width: 0; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: 2rem; }
+.arrival .eyebrow { font-size: .7rem; line-height: 1.6; letter-spacing: .12em; margin-bottom: .35rem; }
+.arrival h1 { font-size: clamp(1.8rem, 2.5vw, 2.7rem); line-height: 1.12; font-weight: 400; margin: 0; text-wrap: balance; }
+.arrival h1 > span { color: var(--gold-text); }
+.arrival-search { display: flex; gap: .3rem; border: 1px solid var(--line); border-radius: .8rem; padding: .35rem; background: var(--card); }
+.arrival-search:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+.arrival-search input { min-width: 0; width: 100%; min-height: 44px; border: 0; background: transparent; color: var(--fg); font: inherit; font-size: .9rem; padding-inline: .5rem; border-radius: .4rem; }
+.arrival-search input::placeholder { color: var(--muted); opacity: 1; }
+.arrival-search button { flex: none; min-height: 44px; border: 0; border-radius: .55rem; background: var(--lapis); color: var(--ivory); padding-inline: .8rem; font: inherit; font-size: .85rem; cursor: pointer; }
+.arrival-invitations { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .15rem; font-size: .8rem; }
+.arrival-invitations a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; color: var(--link); }
+.arrival-desk { align-self: stretch; display: flex; flex-direction: column; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--museum-radius); padding: clamp(1rem, 1.7vw, 1.5rem); box-shadow: var(--museum-shadow); }
+.arrival-desk-top { display: flex; align-items: center; gap: .6rem; font-size: .72rem; color: var(--muted); margin-bottom: 1rem; }
+.arrival-light { width: .45rem; height: .45rem; background: var(--gold-text); border-radius: 50%; flex: none; }
+.arrival-story { flex: 1; }
+.arrival-kind { color: var(--gold-text); font-size: .72rem; margin: 0 0 .45rem; }
+.arrival-story h2 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); line-height: 1.25; margin: 0 0 .5rem; overflow-wrap: anywhere; }
+.arrival-story h2 a { color: var(--fg); text-decoration: none; }
+.arrival-story p:not(.arrival-kind) { color: var(--muted); font-size: 1rem; line-height: 1.55; margin-bottom: .65rem; }
+.arrival-read { display: inline-flex; align-items: center; min-height: 44px; font-size: .8rem; font-weight: 600; gap: .5rem; }
+.arrival-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.arrival-controls:not([hidden]) { display: flex; gap: .5rem; }
+.arrival-controls button { min-height: 44px; min-width: 44px; border: 1px solid var(--line); border-radius: .6rem; background: var(--bg); color: var(--fg); padding: .4rem .75rem; font: inherit; font-size: .8rem; cursor: pointer; }
+.arrival-controls button:last-child { flex: 1; }
+.arrival-controls button:is(:disabled, [aria-disabled="true"]) { color: var(--muted); cursor: default; }
+.arrival-explorer { display: grid; gap: .2rem; margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--line); font-size: .75rem; }
+.arrival-explorer > span { color: var(--muted); }
+.arrival-explorer a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-height: 36px; color: var(--fg); font-weight: 500; }
+.arrival-doors { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .65rem; }
+.arrival-doors a { display: flex; align-items: center; gap: .65rem; min-height: 64px; padding: .7rem 1rem; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: .8rem; text-decoration: none; font-size: .9rem; }
+.arrival-doors a > strong { font-weight: 500; overflow-wrap: break-word; }
+.arrival-doors a > span:last-child { margin-inline-start: auto; }
+.arrival-doors a:hover, .arrival-controls button:not(:disabled):not([aria-disabled="true"]):hover { border-color: var(--gold-text); background: var(--bg); }
+.museum-directory { border-block-start: 1px solid var(--line); background: var(--card); }
+.museum-directory-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; }
+.museum-directory > summary { display: flex; align-items: center; gap: 1rem; max-width: var(--museum-max); margin-inline: auto; padding: .5rem 24px; min-height: 52px; font-size: .85rem; cursor: pointer; }
+.museum-directory > summary::after { content: "▾"; order: -1; margin-inline: 0; color: var(--link); }
+.museum-directory[open] > summary::after { content: "▴"; }
+.museum-directory > summary > span:first-child { font-weight: 600; color: var(--link); }
+.museum-directory > summary:hover > span:first-child { text-decoration: underline; text-underline-offset: .2em; }
+.museum-directory > summary > .muted { margin-inline-start: auto; font-size: .75rem; }
+.museum-directory[open] > summary { border-bottom: 1px solid var(--line); }
+.museum-directory .lhero { padding-top: 2rem; }
+.museum-directory .lhero .xm-eyebrow { color: var(--gold-text); }
+html:is([lang="ar"], [lang="ur"]) .arrival h1 { line-height: 1.45; font-size: clamp(1.8rem, 2.5vw, 2.7rem); }
+html:is([lang="ar"], [lang="ur"]) .arrival .eyebrow { font-size: .95rem; letter-spacing: 0; }
+html:is([lang="ar"], [lang="ur"]) .arrival :is(.arrival-kind, .arrival-desk-top, .arrival-explorer, .arrival-read, .arrival-controls button, .arrival-date-key > summary, .arrival-search input, .arrival-invitations) { font-size: 1rem; }
+@media (min-width: 1101px) and (max-height: 800px) {
+  .arrival { gap: .5rem; padding-block: .5rem; }
+  .arrival h1 { font-size: 2rem; }
+  .arrival .eyebrow { margin-bottom: .5rem; }
+  .arrival-desk-top { margin-bottom: .5rem; }
+  .arrival-desk { padding: 1rem; }
+  .arrival-explorer { margin-top: .5rem; padding-top: .4rem; }
+  .arrival-doors a { min-height: 56px; padding-block: .6rem; }
+  html:is([lang="ar"], [lang="ur"]) .arrival h1 { font-size: 2rem; }
+}
+@media (max-width: 1100px) {
+  .arrival-room { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; }
+  .arrival-welcome { gap: 1rem; }
+  .arrival-doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .arrival { padding-block: 1.25rem; }
+  .arrival-room { display: flex; flex-direction: column; gap: 1.25rem; align-items: stretch; }
+  .arrival-welcome { display: block; }
+  .arrival h1 { font-size: 2rem; margin-bottom: 1rem; }
+  .arrival-desk { align-self: stretch; }
+  .arrival-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .arrival-doors a { padding: .75rem; }
+  .museum-directory > summary { padding-inline: 16px; flex-wrap: wrap; gap: .2rem .6rem; }
+  .museum-directory > summary > .muted { margin-inline-start: 0; }
+}
+.arrival-board { min-width: 0; padding: clamp(1rem, 1.7vw, 1.5rem); border: 1px solid var(--line); border-radius: var(--museum-radius); background: var(--card); }
+/* Inherit the selected appearance, including the low-light and white palettes.
+   The explorer and discovery belong to the same room; neither inverts light mode. */
+.arrival-board { color: var(--fg); }
+:root[data-theme="dark"] .arrival-search button { color: #d7dfe0; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .arrival-search button { color: #d7dfe0; }
+}
+:root[data-contrast="high"] .arrival-board { --muted: var(--fg); --line: var(--fg); }
+.arrival-board-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem .8rem; }
+.arrival-board-heading h2 { font-size: 1.3rem; font-weight: 500; margin: 0; }
+.arrival-board-heading > span { color: var(--muted); font-size: .75rem; }
+.arrival-subjects:not([hidden]) { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .5rem; }
+.arrival-subjects button { min-height: 44px; padding: .45rem .7rem; border: 1px solid var(--line); border-radius: .5rem; font: inherit; font-size: .8rem; color: var(--fg); background: var(--bg); cursor: pointer; }
+.arrival-subjects [aria-pressed="true"] { border-color: var(--gold-text); box-shadow: inset 0 -3px var(--gold-text); font-weight: 600; }
+.arrival-moments ol { list-style: none; margin: .6rem 0 0; padding: 0; }
+.arrival-moments li { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.4fr); gap: .75rem; align-items: center; min-height: 66px; padding-block: .5rem; border-block-start: 1px solid var(--line); }
+.arrival-moment-date { color: var(--gold-text); font-size: .8rem; line-height: 1.4; }
+.arrival-moment-date small { display: block; color: var(--muted); font-size: .75rem; }
+.arrival-moments li a { color: var(--fg); text-decoration-thickness: 1px; text-underline-offset: .2em; font-size: 1.05rem; line-height: 1.4; overflow-wrap: anywhere; }
+.arrival-board-footer { display: flex; flex-wrap: wrap; align-items: start; gap: 0 .8rem; }
+.arrival-date-key { flex: 1; min-width: min(100%, 9rem); }
+.arrival-date-key > summary { min-height: 44px; display: flex; align-items: center; font-size: .8rem; color: var(--link); cursor: pointer; }
+.arrival-date-key > p { color: var(--muted); font-size: .85rem; line-height: 1.5; margin: 0 0 .5rem; }
+.arrival-explorer-open { display: inline-flex; align-items: center; min-height: 44px; font-size: .8rem; font-weight: 600; gap: .6rem; }
+html:is([lang="ar"], [lang="ur"]) .arrival-board :is(button, .arrival-board-heading > span, .arrival-explorer-open, .arrival-date-key > summary, .arrival-date-key > p, .arrival-moment-date, .arrival-moment-date small) { font-size: .95rem; }
+html:is([lang="ar"], [lang="ur"]) .arrival-moments li a { font-size: 1.15rem; }
+@media (max-width: 900px) { .arrival-moments li { grid-template-columns: 1fr; gap: .25rem; } }
+@media (min-width: 1101px) and (max-height: 800px) { .arrival-board { padding: 1rem; } }
+@media (prefers-reduced-motion: no-preference) { .arrival-doors a { transition: border-color .18s ease; } }
+:root[data-leading="roomy"] .arrival :is(p, a, button, input) { line-height: 2; }
+:root[data-view="tv"] .arrival :is(.arrival-read, .arrival-controls button, .arrival-date-key > summary, .arrival-search input, .arrival-search button, .arrival-invitations, .arrival-explorer, .arrival-desk-top, .arrival-kind, .arrival-doors a) { font-size: 1.2rem; }
+:root[data-view="tv"] .arrival :is(button, a, input) { min-height: 56px; }
+:root[data-view="tv"] .arrival-story p:not(.arrival-kind) { font-size: 1.3rem; }
+:root[data-view="tv"] .arrival-story h2 { font-size: 2rem; }
+@media print { :root[data-theme] .arrival-board, :root:not([data-theme]) .arrival-board { --fg: #000; --bg: #fff; --card: #fff; --muted: #333; --link: #000; --gold-text: #543d11; --line: #999; --focus: #000; } .arrival { display: block; } .arrival-room { display: block; } .arrival-emblem, .arrival-controls, .arrival-search { display: none; } .museum-directory::details-content { content-visibility: visible; } }

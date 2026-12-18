@@ -266,6 +266,8 @@ const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title
   .fp-sec p { line-height: 1.7; }
   .fp-small { font-size: .9rem; }
   .fp-cite { font-size: .8rem; text-decoration: none; vertical-align: super; }
+  .fp-cites { display: flex; flex-wrap: wrap; gap: 4px; }
+  .fp-cites .fp-cite { display: inline-flex; align-items: center; justify-content: center; min-inline-size: 44px; min-block-size: 44px; vertical-align: baseline; }
   .fp-tl { list-style: none; margin: 0; padding: 0; border-inline-start: 3px solid var(--fest-ink, var(--line)); }
   .fp-tl li { position: relative; padding: 0 0 .9rem; padding-inline-start: 1.1rem; display: grid; gap: .1rem; }
   .fp-tl li::before { content: ""; position: absolute; inset-inline-start: -8px; top: .35rem; width: 13px; height: 13px; border-radius: 50%; background: var(--fest-accent-2, var(--gold)); border: 2px solid var(--card); }

@@ -60,12 +60,12 @@ const promptsOf = new Map(retell.map((r) => [r.stop_slug, r.prompts]));
 .retell-picker .kids-btn[aria-pressed="true"] {
   background: var(--kids-lapis);
   color: #fff;
-  border-color: var(--kids-lapis);
+  border-color: var(--kids-heading);
 }
 .retell-card {
   border: 2px solid var(--kids-gold);
   border-radius: var(--kids-radius);
-  background: #fffdf6;
+  background: var(--card);
   padding: 1.5rem;
   margin-bottom: 1.5rem;
 }
@@ -81,20 +81,20 @@ const promptsOf = new Map(retell.map((r) => [r.stop_slug, r.prompts]));
   font-family: inherit;
   color: inherit;
   padding: 1rem;
-  border: 2px solid var(--kids-lapis);
+  border: 2px solid var(--focus);
   border-radius: 1rem;
-  background: #fff;
+  background: var(--card);
   resize: vertical;
 }
 .retell-card textarea:focus-visible { outline: 3px solid var(--kids-gold); outline-offset: 2px; }
-.autosave-note { font-size: .95rem; color: #5a5a5a; margin: .5rem 0 0; }
+.autosave-note { font-size: .95rem; color: var(--muted); margin: .5rem 0 0; }
 .draft-actions, .erase-wrap { margin: .75rem 0 0; }
 .erase-msg { min-height: 1.4em; margin: .25rem 0 0; }
 .nojs-note {
   border: 2px dashed var(--kids-gold);
   border-radius: 1rem;
   padding: .75rem 1rem;
-  background: #fdf3d7;
+  background: var(--panel);
   font-size: 1.05rem;
 }
 .retell .print-only { display: none; }

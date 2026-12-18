@@ -37,7 +37,7 @@ if (form && out) {
     run(v);
     const u = new URL(location.href);
     u.searchParams.set("d", v);
-    history.replaceState(null, "", u);
+    history.replaceState(history.state, "", u);
   });
   // A shared link reopens the same result: a well-formed ?d= fills the input and runs the same lookup.
   const q = new URLSearchParams(location.search).get("d") ?? "";

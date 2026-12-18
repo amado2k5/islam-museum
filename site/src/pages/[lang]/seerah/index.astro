@@ -625,7 +625,7 @@ const livingHref = `/${lang}/living/`;
     .chips-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
     .row-label { font-size: .8rem; color: var(--muted); min-width: 82px; }
     .fchip { border: 1px solid var(--line); cursor: pointer; font-size: .9rem; }
-    .fchip.active { background: var(--gold); color: #fff; border-color: var(--gold); }
+    .fchip.active { background: var(--gold); color: #0a2533; border-color: var(--gold); }
     .plist { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
     .practice { padding: 0; overflow: hidden; }
     .practice summary {
@@ -634,7 +634,7 @@ const livingHref = `/${lang}/living/`;
     .practice summary::-webkit-details-marker { display: none; }
     .practice summary::after {
       content: "+"; position: absolute; inset-inline-end: 16px; top: 16px;
-      color: var(--gold); font-size: 1.3rem; font-weight: 600; font-family: var(--sans);
+      color: var(--gold-text); font-size: 1.3rem; font-weight: 600; font-family: var(--sans);
     }
     .practice[open] summary::after { content: "−"; }
     .sum-title { display: block; font-family: var(--ar-display); font-size: 1.35rem; font-weight: 600; margin-bottom: 6px; }
@@ -642,13 +642,13 @@ const livingHref = `/${lang}/living/`;
     .sum-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .hz-badge {
       font-size: .72rem; padding: 2px 12px; border-radius: 999px;
-      border: 1px solid var(--gold); color: var(--gold); font-weight: 700;
+      border: 1px solid var(--gold); color: var(--gold-text); font-weight: 700;
     }
     .stagetag { font-size: .72rem; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
     .pbody { padding: 0 20px 18px; border-top: 1px solid var(--line); padding-top: 14px; margin: 0 20px 18px; }
     .blk { font-size: .8rem; letter-spacing: 1px; color: var(--muted); margin: 1.2rem 0 .4rem; font-family: var(--sans); }
     .ayat-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
-    .ayah-link { border: 1px solid var(--gold); color: var(--gold); font-family: var(--ar-quran); }
+    .ayah-link { border: 1px solid var(--gold); color: var(--gold-text); font-family: var(--ar-quran); }
     .ref { display: block; font-family: var(--ar-body); font-size: .75rem; color: var(--muted); margin-top: 5px; }
     .hadith {
       font-size: .95rem; background: color-mix(in srgb, var(--link) 7%, transparent);
@@ -663,10 +663,10 @@ const livingHref = `/${lang}/living/`;
     }
     .why {
       margin-top: 14px; padding: 12px 16px; border-radius: 12px; font-size: .92rem;
-      border: 1px dashed color-mix(in srgb, var(--gold) 45%, transparent); color: var(--gold);
+      border: 1px dashed color-mix(in srgb, var(--gold) 45%, transparent); color: var(--gold-text);
     }
     .routine { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
-    .routine th { color: var(--gold); font-family: var(--ar-display); font-weight: 600; white-space: nowrap; width: 1%; text-align: start; }
+    .routine th { color: var(--gold-text); font-family: var(--ar-display); font-weight: 600; white-space: nowrap; width: 1%; text-align: start; }
     .routine td, .routine th { padding: 8px 12px; border-bottom: 1px solid var(--line); }
     .hidden { display: none !important; }
   </style>

@@ -20,7 +20,14 @@ const CSS = `
   ol.kit li, ol.facts li { margin-bottom: 0.35rem; }
   .sheets { color: #666; font-size: 0.85rem; }
   .foot { margin-top: 2rem; font-size: 0.8rem; color: #777; border-top: 1px solid #ccc; padding-top: 0.5rem; }
-  @media print { body { max-width: none; } }
+  @media screen and (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; }
+    body { background: #0b151c; color: #d7dfe0; }
+    .when, .sheets, .foot { color: #afbdc4; }
+    h2, .foot { border-color: #38505b; }
+    a { color: #acd4db; }
+  }
+  @media print { body { max-width: none; background: #fff; color: #000; } }
 `;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

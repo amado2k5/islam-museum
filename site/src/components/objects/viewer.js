@@ -70,7 +70,9 @@ const stage = $("#stage"),
   visual = $("#visual"),
   markerBox = $("#markers"),
   dialog = $("#dialog");
-const reduced = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+const reduced = () => document.documentElement.dataset.motion === "reduce" ||
+  document.documentElement.dataset.effects === "reduced" ||
+  window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 const smallScreen = () => window.matchMedia("(max-width:860px)").matches;
 const clipOK = window.CSS?.supports("clip-path", "url(#mat-astrolabe)") && window.SVGClipPathElement;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -118,7 +120,13 @@ let width = 0,
 let limit = 8,
   originalFailed = false,
   highRes = false,
+  fullRequested = false,
   navigatorOn = true;
+let requestOriginal = () => {};
+const saveImageData = () => {
+  const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  return !!connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || "");
+};
 const navMap = $("#map"),
   original = $("#actual"),
   options = $("#zoom-options"),
@@ -128,14 +136,14 @@ function nativeScale() {
 }
 function setLevels() {
   const actual = nativeScale();
-  original.disabled = !highRes || actual < 1;
+  original.disabled = highRes ? actual < 1 : fullRequested || originalFailed;
   original.textContent = highRes
     ? actual >= 1
       ? t.actual + " · " + Math.round(actual * 100) + "%"
       : t.fit
     : originalFailed
       ? t.preview
-      : t.loading;
+      : fullRequested ? t.loading : t.actual;
   limit = Math.max(8, actual);
 }
 function setOptions(isOpen) {
@@ -166,7 +174,8 @@ $$("[data-scale]").forEach(
 );
 original.onclick = () => {
   optionDone();
-  zoom(nativeScale());
+  if (highRes) zoom(nativeScale());
+  else requestOriginal(true);
 };
 $("#map-switch").onclick = (e) => {
   navigatorOn = !navigatorOn;
@@ -285,6 +294,7 @@ function loadView(id, animate = true) {
   view = id;
   frame = frames[id];
   highRes = false;
+  fullRequested = false;
   originalFailed = false;
 
   const [a, b, c, d] = frame.bounds;
@@ -334,24 +344,33 @@ function loadView(id, animate = true) {
       t.missing + " · " + external("https://www.metmuseum.org/art/collection/search/" + work.ref, "The Met");
   };
   if (picture.complete && picture.naturalWidth) reveal();
-  const full = new Image();
-  full.onload = () => {
-    if (seq === current) {
-      frame.originalHeight = full.naturalHeight;
-      highRes = true;
-      setLevels();
-      picture.src = full.src;
-      reveal();
-    }
+  // Data-saving connections retain the preview until a deliberate zoom or
+  // original-size request. Object navigation alone does not fetch the large file.
+  requestOriginal = (showActual = false) => {
+    if (fullRequested || highRes || originalFailed) return;
+    fullRequested = true;
+    setLevels();
+    const full = new Image();
+    full.onload = () => {
+      if (seq === current) {
+        frame.originalHeight = full.naturalHeight;
+        highRes = true;
+        setLevels();
+        picture.src = full.src;
+        reveal();
+        if (showActual) zoom(nativeScale());
+      }
+    };
+    full.onerror = () => {
+      if (seq === current) {
+        originalFailed = true;
+        setLevels();
+        announce(t.preview);
+      }
+    };
+    full.src = imageURL(id);
   };
-  full.onerror = () => {
-    if (seq === current) {
-      original.textContent = t.preview;
-      originalFailed = true;
-      announce(t.preview);
-    }
-  };
-  full.src = imageURL(id);
+  if (!saveImageData()) requestOriginal();
   markerBox.innerHTML = points
     .map(
       (p, i) =>
@@ -437,6 +456,7 @@ function stopAnimation() {
   requestedZoom = k;
 }
 function moveTo(z, a, b, smooth = true) {
+  if (z > 1) requestOriginal();
   stopAnimation();
   requestedZoom = z;
   const start = performance.now(),
@@ -638,6 +658,7 @@ function pointerMove(e) {
       r = z / k;
     dx = b.x - cx - (a.x - cx - dx) * r;
     dy = b.y - cy - (a.y - cy - dy) * r;
+    if (z > 1) requestOriginal();
     requestedZoom = k = z;
     draw();
   } else {
@@ -702,7 +723,8 @@ document.addEventListener("keydown", (e) => {
     }
     return;
   }
-  if (e.altKey || e.ctrlKey || e.metaKey || inCatalogue) return;
+  if (e.altKey || e.ctrlKey || e.metaKey || inCatalogue ||
+      e.target.closest('input, textarea, select, [contenteditable="true"], [data-page-tools]')) return;
   const code = e.key.toLowerCase();
   if (code === "escape") {
     if (!options.hidden) optionDone();

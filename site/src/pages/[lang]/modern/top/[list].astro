@@ -25,7 +25,7 @@ const notice = formula.notice?.[lang] ?? formula.notice?.en ?? "";
   <div class="wrap" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`${base}/`}>{M.title}</a> › {M.top_title} › {listName}</nav>
     <div data-pagefind-body>
-      <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{M.top_title}</p>
+      <p class="ui" style="color:var(--gold-text);margin:0 0 .2rem">{M.top_title}</p>
       <h1>{listName} <span class="ui muted">{num(items.length, lang)}</span></h1>
       <p style="max-width:var(--measure)">{fmt(M.top_lede, { list: listName, n: num(items.length, lang) })}</p>
       <p class="panel ui" style="max-width:var(--measure);border:1px solid var(--gold)">{notice}</p>

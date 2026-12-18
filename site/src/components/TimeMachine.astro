@@ -79,15 +79,15 @@ const { t, eras } = Astro.props;
     padding: 1.25rem 1rem;
     border: 3px solid #c9a227;
     border-radius: 1.25rem;
-    background: #faf6ea;
-    color: #1f2a44;
+    background: var(--panel);
+    color: var(--fg);
     font: inherit;
     text-align: start;
     cursor: pointer;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
   .timemachine .era-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(31, 42, 68, 0.18); }
-  .timemachine .era-card:focus-visible { outline: 3px solid #1f2a44; outline-offset: 3px; }
+  .timemachine .era-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
   .timemachine .era-title { font-size: 1.5rem; font-weight: 800; }
   .timemachine .era-blurb { font-size: 1.05rem; line-height: 1.7; }
   .timemachine .era-star {
@@ -106,9 +106,9 @@ const { t, eras } = Astro.props;
     list-style: none;
   }
   .timemachine .event-card {
-    border: 2px solid #1f2a44;
+    border: 2px solid var(--line);
     border-radius: 1rem;
-    background: #fffdf6;
+    background: var(--card);
     padding: 1rem;
   }
   .timemachine .event-card h4 { margin: 0 0 0.5rem; font-size: 1.2rem; }
@@ -118,7 +118,7 @@ const { t, eras } = Astro.props;
     text-align: center;
     border: 3px solid #c9a227;
     border-radius: 1.5rem;
-    background: #faf6ea;
+    background: var(--panel);
     padding: 2rem 1rem;
     margin-block-start: 2rem;
   }

@@ -104,7 +104,7 @@
     if (S.classesOff.length) p.set("off", S.classesOff.join(","));
     if (S.cmin) p.set("cmin", S.cmin); if (S.cmax) p.set("cmax", S.cmax); if (!S.undated) p.set("undated", "0");
     if (S.hidden.length) p.set("hidden", S.hidden.join(","));
-    history.replaceState(null, "", location.pathname + "?" + p.toString() + location.hash);
+    history.replaceState(history.state, "", location.pathname + "?" + p.toString() + location.hash);
   }
 
   // ---------- what is shown: the loaded graph, less what the filters and the visitor hid ----------
@@ -698,7 +698,7 @@
   });
   q("[data-wb-undated]").addEventListener("change", function (ev) { S.undated = ev.target.checked; writeAddress(); renderAll(false); });
   q("[data-wb-showhidden]").addEventListener("click", function () { S.hidden = []; writeAddress(); renderAll(false); });
-  q("[data-wb-reset]").addEventListener("click", function () { history.replaceState(null, "", location.pathname); readAddress(); pinned = {}; load(); });
+  q("[data-wb-reset]").addEventListener("click", function () { history.replaceState(history.state, "", location.pathname); readAddress(); pinned = {}; load(); });
   q("[data-wb-share]").addEventListener("click", function (ev) { copy(location.href, ev.currentTarget); });
 
   // ---------- drawers on a narrow screen ----------

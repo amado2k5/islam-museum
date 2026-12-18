@@ -1,7 +1,7 @@
 dir: ltr
 name: İslam Müzesi
 tagline: İslam'ın tüm hikayesi için bir müze
-lang_name: Arapça
+lang_name: Türkçe
 switch_to: العربية
 nav:
   university: Açık İslam Eğitimi
@@ -55,9 +55,9 @@ a11y:
   prefs_note: Sadece bu cihazda kalın; hiçbir şey hiçbir yere gönderilmez.
 landing:
   eyebrow: Dijital Müze · Herkese açık
-  title_pre: Müze
-  title_strong: İslam'ın hikayesi
-  title_post: Tamamlandı.
+  title_pre: İslam'ın
+  title_strong: tüm hikayesi
+  title_post: için bir müze.
   lede: Doğduğu dünyadan, on dört yüzyıllık inanç, bilim, sanat, şehirler, yolculuklar
     ve halklar boyunca, günümüze kadar. Her kişi, yer, olay, fikir, etki ve uygulama,
     her zaman ve mekânda çevresindeki her şeyle bağlantılıdır; her meraklı kişi için
@@ -13325,3 +13325,53 @@ progress_backup:
   bad: "Bu bir müze ilerleme dosyası değil. Hiçbir şey değiştirilmedi."
   failed: "İşlem yapılamadı. Tarayıcı depolamayı engelliyor veya depolama dolu olabilir."
   nojs: "İlerlemeyi kaydetmek ve yüklemek için JavaScript gerekir."
+
+# Museum Without Walls: presentation and preferences, not record prose.
+museum:
+  people: "Kişiler"
+  places: "Yerler"
+  objects: "Nesneler"
+  history: "Tarih"
+  learn: "Öğren"
+  play: "Oyna"
+  first_visit: "İlk ziyaretiniz"
+  discovery: "Bu ziyaret için bir keşif"
+  open_story: "Hikâyeyi oku"
+  another: "Başka bir keşif göster"
+  previous: "Önceki keşif"
+  explorer: "Deneyebileceğiniz bir gezgin"
+  choose: "Bir kapı seçin"
+  all: "Müzenin tamamı"
+  all_note: "Tüm kanatlar, gezginler, öğrenme yolları ve koleksiyonlar"
+  language: "Dil"
+  appearance: "Görünüm"
+  system: "Cihaz ayarını kullan"
+  light: "Açık · fildişi"
+  dark: "Koyu · lacivert"
+  white: "Beyaz"
+  effects: "Görsel efektler"
+  automatic: "Otomatik"
+  reduced: "En az"
+  full: "Tam"
+  view: "Ekran"
+  standard: "Standart"
+  television: "Televizyon"
+  tools: "Sayfa araçları"
+  fullscreen: "Tam ekran"
+  exit_fullscreen: "Tam ekrandan çık"
+  share: "Bu sayfayı paylaş"
+  copy_link: "Bağlantıyı kopyala"
+  copied: "Bağlantı kopyalandı"
+  print: "Yazdır / PDF kaydet"
+  capture: "Ekran görüntüsü kaydet"
+  capture_note: "Tarayıcınızda bu sekmeyi seçin. Görüntü cihazınıza kaydedilir; hiçbir yere yüklenmez."
+  capture_saved: "Ekran görüntüsü kaydedildi"
+  cancelled: "İptal edildi"
+  unavailable: "Bu işlem bu tarayıcıda kullanılamıyor."
+  copy_manually: "Bu bağlantıyı seçip kopyalayın."
+  page_link: "Sayfa bağlantısı"
+  close: "Kapat"
+  explore_time: "Zamanda keşfe çıkın"
+  selected_moments: "Seçilmiş anlar"
+  open_explorer: "Zaman çizelgesini aç"
+  date_key: "† Bu tarihler hakkında"

@@ -13,6 +13,9 @@ describe("shell files", () => {
     expect(isShellPath("site/src/styles/global.css")).toBe(true);
     expect(isShellPath("site/public/shell/shell.js")).toBe(false);
     expect(isShellPath("site/src/components/Tour3D.astro")).toBe(false);
+    for (const component of ["PageTools", "SiteFooter", "MuseumAtmosphere", "MuseumArtCredit"]) {
+      expect(isShellPath(`site/src/components/${component}.astro`)).toBe(true);
+    }
     expect(isShellPath("content/ar/person/x.md")).toBe(false);
   });
   it("matches a listed folder by its contents, not by a name that merely starts the same", () => {
@@ -48,6 +51,7 @@ describe("summary", () => {
     expect(s.rewrites).toBe(true);
     expect(s.text).toContain("BaseLayout.astro");
     expect(s.text).toContain("nav.more");
-    expect(s.text).toContain("164,000");
+    expect(s.text).toContain("rewrites most or all");
+    expect(s.text).toContain("exact build's file-change manifest");
   });
 });

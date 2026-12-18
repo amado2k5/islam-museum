@@ -199,13 +199,13 @@ const parentNode = n.class === "course" && d.part_of ? byId.get(d.part_of) : und
 const crumbs = n.class === "question" ? [
   { label: T.entity.breadcrumb, href: `/${lang}/` },
   { label: T.questions.title, href: `/${lang}/questions/` },
-  { label: title },
+  { label: title, current: true },
 ] : [
   { label: T.entity.breadcrumb, href: `/${lang}/` },
   ...(wingChips[0] ? [{ label: T.nav[wingChips[0]], href: wingHref(lang, wingChips[0] as any) }] : []),
   ...(n.class === "course" ? [{ label: T.nav.learn, href: `/${lang}/learn/` }] : []),
-  { label: T.class[n.class] ?? n.class },
   ...(parentNode ? [{ label: labelOf(parentNode, lang), href: href(lang, parentNode.id) }] : []),
+  { label: title, current: true },
 ];
 const structured = jsonLd(n, lang, path);
 // the WebPage node carries the publisher and the page's source list: schema.org defines `citation` for a
@@ -239,6 +239,7 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
   <div class="reading-progress" aria-hidden="true"><span></span></div>
   <article id="entity-article" data-depth="standard" data-pagefind-body={n.class !== "passage" || undefined}>
     <PageHeader title={title} crumbs={crumbs} crumbsLabel={T.entity.breadcrumb} wing={wingChips[0]} titleAttrs={{ "data-pagefind-meta": "title" }}>
+      {second && <p class="display" style={`font-size:clamp(1.6rem,3vw,2.7rem);margin:0 0 6px;font-family:${lang === "ar" ? "var(--serif)" : "var(--ar-display)"};color:#e6d5b8`} data-pagefind-ignore><bdi lang={lang === "ar" ? "en" : "ar"} dir={lang === "ar" ? "ltr" : "rtl"}>{second}</bdi></p>}
       {wingChips.length > 1 && (
         <p class="ui" style="margin:0 0 10px">{wingChips.map((w, k) => (
           <>{k > 0 ? " " : ""}<a class="chip" href={wingHref(lang, w as any)}>{T.nav[w]}</a></>
@@ -249,18 +250,24 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
           <>{k > 0 && (lang === "en" ? ", " : "، ")}<a class={isShiaAuthor(a) ? "chip author-chip shia" : "chip"} href={href(lang, a.id)}>{labelOf(a, lang)}{isShiaAuthor(a) && <> <span class="sect">{T.entity.shia_label}</span></>}</a></>
         ))}</p>
       )}
-      {second &&<p class="display" lang={lang === "ar" ? "en" : "ar"} dir={lang === "ar" ? "ltr" : "rtl"} style={`font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 6px;font-family:${lang === "ar" ? "var(--serif)" : "var(--ar-display)"};color:#e6d5b8`} data-pagefind-ignore>{second}</p>}
-      {dateLine.parts.length > 0 && <p class="ui" style="margin:0 0 6px;color:#e6d5b8">{dateLine.parts.map((p, i) => <>{i > 0 && " – "}{p.dt ? <time datetime={p.dt}>{p.text}</time> : p.text}</>)}{dateLine.derived && !dateLine.marked && <span title={T.entity.derived}> †</span>}</p>}
+      {(n.class !== "question" || dateLine.parts.length > 0) && <p class="ui" style="margin:0 0 6px;color:#e6d5b8">{n.class !== "question" && <span class="entity-class">{T.class[n.class] ?? n.class}</span>}{n.class !== "question" && dateLine.parts.length > 0 && " · "}{dateLine.parts.map((p, i) => <>{i > 0 && " – "}{p.dt ? <time datetime={p.dt}>{p.text}</time> : p.text}</>)}{dateLine.derived && !dateLine.marked && <span title={T.entity.derived}> †</span>}</p>}
       {dateLine.derived && <p class="ui" style="margin:0 0 6px;font-size:.85rem;color:#c9d3d6">{T.entity.dagger}</p>}
       {unverifiedDates && <p class="ui" role="note" style="margin:0 0 6px;font-size:.85rem;color:#c9d3d6">{fmt(T.entity.unverified_dates, { dates: unverifiedDates })}</p>}
-      {places.length > 0 && <p class="ui" style="margin:0 0 10px">{places.map((p, i) => <><a class="chip" href={href(lang, p.id)}>{labelOf(p, lang)}</a>{i < places.length - 1 ? " → " : ""}</>)}</p>}
+      {places.length > 0 && (
+        <div class="entity-places ui" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 8px;margin:0 0 10px">
+          <span id="entity-places-label">{T.museum.places}:</span>
+          <ul role="list" aria-labelledby="entity-places-label" style="display:flex;flex-wrap:wrap;gap:6px 8px;list-style:none;padding:0;margin:0">
+            {places.map((p) => <li><a class="chip" href={href(lang, p.id)}>{labelOf(p, lang)}</a></li>)}
+          </ul>
+        </div>
+      )}
       {ledeHtml && <p class="page-lede" data-pagefind-meta="summary" set:html={ledeHtml} />}
     </PageHeader>
 
     <div class="wrap" style="padding-block:24px 20px">
       <div style="max-width:920px;margin:0 auto"><DraftMark lang={lang} node={n} note /></div>
       {aiUnread && <p class="draft-note ui" role="note" style="font-size:.9rem;margin:.6rem auto;max-width:920px">{T.status.ai_passages}</p>}
-      <div class="no-print" style="display:flex;justify-content:flex-end;gap:10px;max-width:920px;margin:0 auto 12px">
+      <div class="no-print" style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;max-width:920px;margin:0 auto 12px">
         <button type="button" class="chip" data-tour-add={n.id} data-save={T.mytour.save} data-saved={T.mytour.saved} aria-pressed="false">{T.mytour.save}</button>
         <DepthDial client:load labels={T.depth} />
       </div>
@@ -274,10 +281,10 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
     ) : (
       <>
         {linksToIntro(n.id) && <p class="ui"><a href={href(lang, INTRO)}>{labelOf(byId.get(INTRO)!, lang)}</a></p>}
-        {(hasGlance || hasTimePlace) && <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-block:1.5rem">
+        {(hasGlance || hasTimePlace) && <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-block:1.5rem">
           {!!hasGlance && <section class="panel ui" aria-labelledby="glance">
             <h2 id="glance" style="font-size:1rem;margin:0 0 10px">{T.entity.at_a_glance}</h2>
-            <dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.92rem">
+            <dl class="entity-glance" style="margin:0;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.5fr);gap:6px 14px;font-size:.92rem">
               {d.roles?.length > 0 && <><dt class="muted">{T.entity.roles}</dt><dd style="margin:0">{d.roles.map((r: string) => T.roles[r] ?? r).join(" · ")}</dd></>}
               {d.traditions?.length > 0 && <><dt class="muted">{T.entity.tradition}</dt><dd style="margin:0">{d.traditions.map((x: string) => (x.startsWith("shia") ? `${T.entity.venerated_by} ${T.entity.venerated_label?.[x] ?? traditionLabel(x, lang)}` : traditionLabel(x, lang))).join(" · ")}</dd></>}
               {n.periods.length > 0 && <><dt class="muted">{T.entity.era}</dt><dd style="margin:0">{n.periods.map((p) => <a href={href(lang, p)}>{labelOf(byId.get(p)!, lang)}</a>).reduce((a: any[], c, i) => (i ? [...a, " · ", c] : [c]), [])}</dd></>}

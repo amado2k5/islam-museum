@@ -2,28 +2,34 @@
    (SchoolFront.astro). Written into the landing page only, never into the shared stylesheet, which is inlined into
    every page. It keeps the university banner's measures (width, height, radius, type scale, the pill) so the two read
    as one family, and takes the opposite light: warm paper and a morning sky, where the university's is dusk. */
-.scf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
-.scf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #12343b; text-decoration: none; background: #b9e2de; box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .45); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.scf {
+  --scf-paper: #fbf3df; --scf-paper-rgb: 251, 243, 223;
+  --scf-sky: #b9e2de; --scf-ink: #12343b; --scf-muted: #2a3f44;
+  --scf-accent: #0d6466; --scf-action: #fbf3df; --scf-action-ink: #0d6466;
+  --scf-action-hover: #0d6466; --scf-action-hover-ink: #fffaf0;
+  --scf-scene-filter: none;
+  width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.scf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: var(--scf-ink); text-decoration: none; background: var(--scf-sky); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .45); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
 /* The drawn courtyard stands along the bottom of the box at one height, whatever the length of the words: a longer
    translation makes the box taller and leaves more sky above the wall, and never pushes the arch under the words.
    (The box's own colour is the top of the drawn sky, so the two join without a line.) The words stand on the paper
    side. */
-.scf-scene { position: absolute; inset: auto 0 0 0; z-index: -2; display: block; width: 100%; height: clamp(240px, 21vw, 320px); }
+.scf-scene { filter: var(--scf-scene-filter); position: absolute; inset: auto 0 0 0; z-index: -2; display: block; width: 100%; height: clamp(240px, 21vw, 320px); }
 [dir="rtl"] .scf-scene { transform: scaleX(-1); }
-.scf-box::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #fbf3df 0%, rgba(251, 243, 223, .97) 30%, rgba(251, 243, 223, .6) 44%, rgba(251, 243, 223, 0) 56%); }
-[dir="rtl"] .scf-box::before { background: linear-gradient(270deg, #fbf3df 0%, rgba(251, 243, 223, .97) 30%, rgba(251, 243, 223, .6) 44%, rgba(251, 243, 223, 0) 56%); }
+.scf-box::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--scf-paper) 0%, rgba(var(--scf-paper-rgb), .97) 30%, rgba(var(--scf-paper-rgb), .6) 44%, rgba(var(--scf-paper-rgb), 0) 56%); }
+[dir="rtl"] .scf-box::before { background: linear-gradient(270deg, var(--scf-paper) 0%, rgba(var(--scf-paper-rgb), .97) 30%, rgba(var(--scf-paper-rgb), .6) 44%, rgba(var(--scf-paper-rgb), 0) 56%); }
 .scf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(39rem, 54%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
-.scf-eyebrow { display: flex; align-items: center; gap: .9rem; color: #0d6466; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.scf-eyebrow { display: flex; align-items: center; gap: .9rem; color: var(--scf-action-ink); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
 /* The rule after the eyebrow grows under the pointer. It is scaled, not widened, so the words beside it never move
    or wrap when it grows. */
-.scf-eyebrow::after { content: ""; width: 3.4rem; height: 1px; background: #0d6466; transform-origin: left center; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+.scf-eyebrow::after { content: ""; width: 3.4rem; height: 1px; background: var(--scf-accent); transform-origin: left center; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
 [dir="rtl"] .scf-eyebrow::after { transform-origin: right center; }
 html:is([lang="ar"], [lang="ur"]) .scf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
-.scf-title { margin: 0; color: #12343b; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+.scf-title { margin: 0; color: var(--scf-ink); font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
 html:is([lang="ar"], [lang="ur"]) .scf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
-.scf-lede { max-width: 30rem; color: #2a3f44; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+.scf-lede { max-width: 30rem; color: var(--scf-muted); font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
 html:is([lang="ar"], [lang="ur"]) .scf-lede { font-family: var(--ar-body); line-height: 1.7; }
-.scf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #0d6466; border-radius: 999px; background: #fbf3df; color: #0d6466; font-size: 1.08rem; font-weight: 600; transition: background .3s, color .3s; }
+.scf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid var(--scf-accent); border-radius: 999px; background: var(--scf-action); color: var(--scf-action-ink); font-size: 1.08rem; font-weight: 600; }
 .scf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
 /* A turquoise rim, which waits for the pointer. */
 .scf-box::after { content: ""; position: absolute; inset: 0; border: 1.5px solid rgba(13, 100, 102, 0); border-radius: inherit; pointer-events: none; transition: border-color .35s; }
@@ -41,7 +47,7 @@ html:is([lang="ar"], [lang="ur"]) .scf-lede { font-family: var(--ar-body); line-
 .scf-box:hover .scf-leaf, .scf-box:focus-visible .scf-leaf { transform: rotate(-2.6deg); }
 .scf-box:hover :is(.scf-t1, .scf-t2, .scf-t3), .scf-box:focus-visible :is(.scf-t1, .scf-t2, .scf-t3) { fill: #ffd45e; }
 .scf-box:hover .scf-light, .scf-box:focus-visible .scf-light { opacity: 1; }
-.scf-box:hover .scf-go, .scf-box:focus-visible .scf-go { background: #0d6466; color: #fffaf0; }
+.scf-box:hover .scf-go, .scf-box:focus-visible .scf-go { background: var(--scf-action-hover); color: var(--scf-action-hover-ink); }
 .scf-box:hover .scf-go .flip, .scf-box:focus-visible .scf-go .flip { translate: 5px 0; }
 [dir="rtl"] .scf-box:hover .scf-go .flip, [dir="rtl"] .scf-box:focus-visible .scf-go .flip { translate: -5px 0; }
 .scf-box:hover .scf-eyebrow::after, .scf-box:focus-visible .scf-eyebrow::after { transform: scaleX(1.88); }
@@ -51,8 +57,8 @@ html:is([lang="ar"], [lang="ur"]) .scf-lede { font-family: var(--ar-body); line-
   /* Between a phone and a desk the words get a narrower column and more paper behind them. */
   .scf-text { max-width: 48%; }
   .scf-eyebrow::after { display: none; }
-  .scf-box::before { background: linear-gradient(90deg, #fbf3df 0%, rgba(251, 243, 223, .97) 38%, rgba(251, 243, 223, .75) 48%, rgba(251, 243, 223, 0) 60%); }
-  [dir="rtl"] .scf-box::before { background: linear-gradient(270deg, #fbf3df 0%, rgba(251, 243, 223, .97) 38%, rgba(251, 243, 223, .75) 48%, rgba(251, 243, 223, 0) 60%); }
+  .scf-box::before { background: linear-gradient(90deg, var(--scf-paper) 0%, rgba(var(--scf-paper-rgb), .97) 38%, rgba(var(--scf-paper-rgb), .75) 48%, rgba(var(--scf-paper-rgb), 0) 60%); }
+  [dir="rtl"] .scf-box::before { background: linear-gradient(270deg, var(--scf-paper) 0%, rgba(var(--scf-paper-rgb), .97) 38%, rgba(var(--scf-paper-rgb), .75) 48%, rgba(var(--scf-paper-rgb), 0) 60%); }
 }
 @media (max-width: 720px) {
   /* On a phone the words stand above and the courtyard below them, cut to the arch and the book. The drawing keeps
@@ -61,7 +67,7 @@ html:is([lang="ar"], [lang="ur"]) .scf-lede { font-family: var(--ar-body); line-
   .scf { width: auto; margin: 1.4rem 0 0; }
   .scf-box { min-height: 0; border-radius: 14px; }
   .scf-scene { top: auto; bottom: 0; height: 200px; }
-  .scf-box::before, [dir="rtl"] .scf-box::before { background: linear-gradient(180deg, #fbf3df 0, #fbf3df calc(100% - 200px), rgba(251, 243, 223, .7) calc(100% - 172px), rgba(251, 243, 223, 0) calc(100% - 132px)); }
+  .scf-box::before, [dir="rtl"] .scf-box::before { background: linear-gradient(180deg, var(--scf-paper) 0, var(--scf-paper) calc(100% - 200px), rgba(var(--scf-paper-rgb), .7) calc(100% - 172px), rgba(var(--scf-paper-rgb), 0) calc(100% - 132px)); }
   .scf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 212px; }
 }
 /* A reader who has asked for stillness, in the system or with the museum's own switch, gets the colours without the
@@ -78,3 +84,24 @@ html[data-motion="reduce"] .scf-box:hover .scf-go .flip, html[data-motion="reduc
 html[data-motion="reduce"] .scf-box:hover .scf-eyebrow::after, html[data-motion="reduce"] .scf-box:focus-visible .scf-eyebrow::after { transform: none; }
 @media (forced-colors: active) { .scf-box { border: 1px solid CanvasText; } .scf-scene, .scf-box::before { display: none; } .scf-go { border-color: LinkText; } }
 @media print { .scf { display: none; } }
+
+/* The original courtyard SVG stays intact. Night lighting affects only the
+   decorative artwork, never the text, link hit target or exported source. */
+@media screen {
+  :root[data-theme="dark"] .scf {
+    --scf-paper: #132b35; --scf-paper-rgb: 19, 43, 53;
+    --scf-sky: #4a5a59; --scf-ink: #d7dfe0; --scf-muted: #afbdc4;
+    --scf-accent: #acd4db; --scf-action: #244451; --scf-action-ink: #d7dfe0;
+    --scf-action-hover: #35596a; --scf-action-hover-ink: #d7dfe0;
+    --scf-scene-filter: brightness(.4) saturate(.85);
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .scf {
+    --scf-paper: #132b35; --scf-paper-rgb: 19, 43, 53;
+    --scf-sky: #4a5a59; --scf-ink: #d7dfe0; --scf-muted: #afbdc4;
+    --scf-accent: #acd4db; --scf-action: #244451; --scf-action-ink: #d7dfe0;
+    --scf-action-hover: #35596a; --scf-action-hover-ink: #d7dfe0;
+    --scf-scene-filter: brightness(.4) saturate(.85);
+  }
+}

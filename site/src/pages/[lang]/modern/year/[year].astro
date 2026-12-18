@@ -22,7 +22,7 @@ const next = years.includes(year + 1) ? year + 1 : undefined;
   <div class="wrap" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`${base}/`}>{M.title}</a> › {yearText(year, lang)}</nav>
     <div data-pagefind-body>
-      <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{M.title}</p>
+      <p class="ui" style="color:var(--gold-text);margin:0 0 .2rem">{M.title}</p>
       <h1>{title} <span class="ui muted">{num(entries.length, lang)}</span></h1>
       <p style="max-width:var(--measure)">{fmt(M.year_lede, { y: yearText(year, lang), h: hijriOfYear(year) })}</p>
     </div>

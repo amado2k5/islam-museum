@@ -51,15 +51,15 @@ const L = (x: { ar: string; en: string; ur?: string; fr?: string }) => (x[lang] 
   color: inherit; cursor: pointer; font-weight: 700; }
 .tick[aria-selected="true"] { background: #c9a227; color: #0a1428; }
 .panel[hidden] { display: none; }
-.panel { border: 2px solid #c9a227; border-radius: 14px; padding: 24px; background: #f8f1de; color: #1d3a6e; }
+.panel { border: 2px solid #c9a227; border-radius: 14px; padding: 24px; background: var(--card); color: var(--fg); }
 .panel h3 { margin-top: 0; font-size: 1.3rem; }
-.ref { color: #8a6d1a; }
+.ref { color: var(--gold-text); }
 .ev { font-size: .9rem; }
 .st-nav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 14px; }
 .st-nav button { font-size: 22px; background: #152c55; color: #f8f1de; border: 1px solid #c9a227;
   border-radius: 50%; width: 48px; height: 48px; cursor: pointer; }
 .block { margin-top: 18px; }
 .caution { background: #e8a13d22; border: 1px solid #e8a13d; border-radius: 8px; padding: 10px 14px; }
-.khulasa { text-align: center; font-size: 1.2rem; color: #c9a227; margin-top: 18px; }
+.khulasa { text-align: center; font-size: 1.2rem; color: var(--gold-text, #654a15); margin-top: 18px; }
 .st-fallback { margin-top: 22px; }
 </style>

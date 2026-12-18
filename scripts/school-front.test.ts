@@ -20,7 +20,7 @@ const KEYS = ["eyebrow", "title", "lede", "go", "note"];
 const ENGLISH: Record<string, RegExp> = { ar: /الإنجليزية/, en: /English/, ur: /انگریزی/, fr: /anglais/, es: /inglés/, tr: /İngilizce/, id: /Inggris/ };
 
 describe("the school banner and links on the museum", () => {
-  it("keeps the banner on Landing and limits the school's host to three files", () => {
+  it("keeps the banner on Landing and limits the school's host to approved files", () => {
     const bannerFiles: string[] = [];
     const hostFiles: string[] = [];
     const walk = (dir: string) => {
@@ -38,7 +38,7 @@ describe("the school banner and links on the museum", () => {
     walk(join(root, "site/src"));
     const landing = ["site/src/components/Landing.astro", "site/src/components/SchoolFront.astro"];
     expect(bannerFiles.sort()).toEqual(landing);
-    expect(hostFiles.sort()).toEqual([...landing, "site/src/layouts/BaseLayout.astro"]);
+    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro"].sort());
   });
 
   it("stands right below the university banner, behind one switch", () => {
@@ -52,22 +52,35 @@ describe("the school banner and links on the museum", () => {
     expect(landing.match(/<SchoolFront\b/g)).toHaveLength(1);
   });
 
-  it("offers School beside University in the header and the footer, each once, behind one switch", () => {
+  it("offers University then School in the header and preserves the guarded footer pair, each once", () => {
     const layout = read("site/src/layouts/BaseLayout.astro").replace(/\r\n/g, "\n");
+    const footer = read("site/src/components/SiteFooter.astro");
+    const landing = read("site/src/components/Landing.astro");
     expect(layout).toMatch(/^const SCHOOL_LINKS_ARE_LIVE = (true|false);$/m);
-    const [head, foot] = layout.split('<footer class="site foot">');
-    expect(foot, "the footer was not found").toBeTruthy();
-    // Header: the School chip stands right before the University chip, behind the switch, with nothing between them,
-    // so that a page built with the switch off is the same as before, byte for byte.
-    expect(head).toMatch(/^ *\{SCHOOL_LINKS_ARE_LIVE && <a class="chip programme-link" href="https:\/\/school\.islam\.museum\/">\{T\.nav\.school\}<\/a>\}<a class="chip programme-link" href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}>\{T\.nav\.university\}<\/a>$/m);
-    expect(head.match(/school\.islam\.museum/g)).toHaveLength(1);
-    // Footer: the pair stands together behind the same switch.
-    expect(foot).toContain('{SCHOOL_LINKS_ARE_LIVE && <><a href="https://school.islam.museum/">{T.nav.school}</a><a href={`https://university.islam.museum/${lang}/`}>{T.nav.university}</a></>}');
-    expect(foot.match(/school\.islam\.museum/g)).toHaveLength(1);
-    // Every mention of the school's host in the layout is on a line the switch guards: never an unguarded link.
-    for (const line of layout.split("\n").filter((l) => /school\.islam\.museum/.test(l))) expect(line).toContain("SCHOOL_LINKS_ARE_LIVE &&");
-    // Same-tab plain links: no new window, no tracking parameter, no script.
-    for (const link of layout.match(/<a\b[^>]*school\.islam\.museum[^>]*>/g) ?? []) expect(link).not.toMatch(/target=|\?|utm_|onclick|ping=/);
+    // The requested header order is University then School, immediately adjacent; School keeps its live switch.
+    expect(layout).toMatch(/^ *<a class="chip programme-link" href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}>\{T\.nav\.university\}<\/a>\{SCHOOL_LINKS_ARE_LIVE && <a class="chip programme-link" href="https:\/\/school\.islam\.museum\/">\{T\.nav\.school\}<\/a>\}$/m);
+    expect(layout.match(/school\.islam\.museum/g)).toHaveLength(1);
+    // The extracted footer retains the complete, guarded pair and defaults to closed until its caller opts in.
+    expect(footer).toContain('<footer class="site foot" id="museum-footer">');
+    expect(footer).toMatch(/const \{[^}]*schoolLive = false[^}]*\} = Astro\.props;/);
+    expect(footer).toContain("const SCHOOL_LINKS_ARE_LIVE = schoolLive;");
+    expect(footer).toContain('{SCHOOL_LINKS_ARE_LIVE && <><a href="https://school.islam.museum/">{T.nav.school}</a><a href={`https://university.islam.museum/${lang}/`}>{T.nav.university}</a></>}');
+    expect(footer.match(/school\.islam\.museum/g)).toHaveLength(1);
+    for (const source of [layout, footer]) {
+      for (const line of source.split("\n").filter((l) => /school\.islam\.museum/.test(l))) expect(line).toContain("SCHOOL_LINKS_ARE_LIVE &&");
+      // Same-tab plain links: no new window, tracking parameter, script or language handoff.
+      for (const link of source.match(/<a\b[^>]*school\.islam\.museum[^>]*>/g) ?? []) expect(link).not.toMatch(/target=|\?|utm_|onclick|ping=/);
+    }
+    // A correct but unused component would not preserve navigation. Check both real composition paths and avoid
+    // a duplicate footer on the homepage: BaseLayout renders it only on inner pages, Landing owns the directory.
+    expect(layout).toContain('import SiteFooter from "../components/SiteFooter.astro";');
+    expect(layout).toMatch(/<\/main>\s*<slot name="directory" \/>\s*\{!home && <SiteFooter\b/);
+    expect(layout.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(layout).toContain('{!home && <SiteFooter {lang} {introPath} {introTitle} schoolLive={SCHOOL_LINKS_ARE_LIVE} />}');
+    expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
+    expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
+    expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(landing).toMatch(/<details slot="directory" class="museum-directory" id="museum-directory">[\s\S]*<SiteFooter \{lang\} introPath=\{viewpointPath\(lang, "curious"\)\} introTitle=\{labelOf\(intro, lang\)\} schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/details>/);
   });
 
   it("is one plain link to the school's own host, with no language in the address, and fetches nothing", () => {

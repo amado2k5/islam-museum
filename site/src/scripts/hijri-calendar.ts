@@ -99,7 +99,7 @@ function init(root: HTMLElement) {
     // The converted date rides in the address bar as ?d=YYYY-MM-DD, so a copied link reopens the same conversion.
     const u = new URL(location.href);
     if (convIn.value) u.searchParams.set("d", convIn.value); else u.searchParams.delete("d");
-    history.replaceState(null, "", u);
+    history.replaceState(history.state, "", u);
   });
   // A shared link reopens the same conversion: a well-formed ?d= fills the input and converts. An absent
   // or malformed parameter leaves the page exactly as it was.

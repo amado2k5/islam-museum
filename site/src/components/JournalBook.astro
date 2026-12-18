@@ -50,29 +50,30 @@ const { t } = Astro.props;
   font-family: inherit;
   color: inherit;
   padding: 1rem;
-  border: 2px solid var(--kids-lapis);
+  border: 2px solid var(--focus);
   border-radius: 1rem;
-  background: #fff;
+  background: var(--card);
   resize: vertical;
 }
 .journal textarea:focus-visible { outline: 3px solid var(--kids-gold); outline-offset: 2px; }
 .journal-actions, .erase-wrap { margin: .75rem 0 0; }
 .journal-msg { min-height: 1.4em; margin: .25rem 0 0; }
 .journal .entries { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 1rem; }
-.journal .entries li {
+/* Client-created descendants have no Astro scope marker; the static ancestor retains component scoping. */
+.journal .entries :global(li) {
   border: 2px solid var(--kids-gold);
   border-radius: 1rem;
-  background: #fffdf6;
+  background: var(--card);
   padding: 1rem 1.25rem;
 }
-.journal .entries time { display: block; font-weight: 700; color: var(--kids-lapis); margin-bottom: .4rem; }
-.journal .entries p { margin: 0; white-space: pre-wrap; font-size: 1.05rem; line-height: 1.8; }
+.journal .entries :global(time) { display: block; font-weight: 700; color: var(--kids-heading); margin-bottom: .4rem; }
+.journal .entries :global(p) { margin: 0; white-space: pre-wrap; font-size: 1.05rem; line-height: 1.8; }
 .journal .empty { font-size: 1.1rem; }
 .journal-nojs {
   border: 2px dashed var(--kids-gold);
   border-radius: 1rem;
   padding: 1rem 1.25rem;
-  background: #fdf3d7;
+  background: var(--panel);
   margin-top: 1.5rem;
 }
 .vh {
@@ -85,7 +86,7 @@ const { t } = Astro.props;
 }
 @media print {
   .journal .no-print, .journal .journal-nojs { display: none !important; }
-  .journal .entries li { break-inside: avoid; border: 1px solid #999; }
+  .journal .entries :global(li) { break-inside: avoid; border: 1px solid #999; }
 }
 @media (prefers-reduced-motion: reduce) {
   .journal * { animation: none !important; transition: none !important; }

@@ -1,5 +1,6 @@
-# Shell files: the files baked into (almost) every page of the site. Editing one rewrites most or all of the ~164,000
-# HTML pages, so the next R2 publish uploads them all (about 19 GB; docs/engineering/16-deploy-churn-proposal.md).
+# Shell files: the files baked into (almost) every page of the site. Editing one rewrites most or all HTML pages
+# (760,744 in the December 2026 baseline). Treat a shared redesign as a complete publish; historical measurements
+# and the original inline-CSS rationale are in docs/engineering/16-deploy-churn-proposal.md.
 #
 # One git pathspec per line; blank lines and lines starting with # are ignored. Read by tools/deploy/shell-paths.mjs, which
 # the deploy's churn report (workers/r2-sync/batch/publish.mjs) and the pull-request check (tools/deploy/shell-impact.mjs,
@@ -7,7 +8,10 @@
 #
 #   - NOT here: site/public/shell/ (the shell scripts: plain files, one upload each), and the per-page-type sheets
 #     (kids.css, edu.css: only those pages change).
-#   - Here although it looks like one file: site/src/styles, because Astro inlines the compiled stylesheet into every page
+#   - The site/src/styles directory remains conservatively included. Shared CSS is inlined into every page;
+#     family-*.css is now rendered only by its owning component (docs/engineering/museum-interface.md).
+#     Do not weaken this check when extracting styles.
+#     The original shared stylesheet decision was made because
 #     (linking it was measured to cost 200 to 350 ms of first paint and to fail the Lighthouse gate; docs/engineering/16-deploy-churn-proposal.md).
 #   - The i18n files are handled by tools/deploy/shell-impact.mjs, which compares only the blocks the shell reads.
 
@@ -16,6 +20,10 @@ site/src/styles
 site/src/layouts/BaseLayout.astro
 site/src/layouts/EntityLayout.astro
 site/src/components/A11yPrefs.astro
+site/src/components/PageTools.astro
+site/src/components/SiteFooter.astro
+site/src/components/MuseumAtmosphere.astro
+site/src/components/MuseumArtCredit.astro
 site/src/components/Logo.astro
 site/src/components/SocialLinks.astro
 site/src/components/PageHeader.astro

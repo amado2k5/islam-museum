@@ -154,10 +154,16 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
     return `?${q.toString().replace(/%2F/g, "/").replace(/%2C/g, ",")}`;
   }
 
+  // Explorer selection and museum appearance share a browser-history entry.
+  function historyFor(id: string) {
+    const state = history.state;
+    return { ...(state && typeof state === "object" && !Array.isArray(state) ? state : {}), from: id };
+  }
+
   function setOnly(next: Set<string>) {
     only = next;
     render();
-    if (current) history.replaceState({ from: current.centre }, "", urlFor(current.centre));
+    if (current) history.replaceState(historyFor(current.centre), "", urlFor(current.centre));
   }
   for (const b of filters) b.addEventListener("click", () => { const c = b.dataset.filter!, next = new Set(only); if (next.has(c)) next.delete(c); else next.add(c); setOnly(next); });
   allBtn?.addEventListener("click", () => { setOnly(new Set()); filters.find((b) => !b.disabled)?.focus(); });
@@ -266,7 +272,7 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-graph]")) {
       if (input) input.value = centre ? labelOf(centre) : id;
       visit(id, centre ? labelOf(centre) : id);
       say("");
-      if (push) history.pushState({ from: id }, "", urlFor(id));
+      if (push) history.pushState(historyFor(id), "", urlFor(id));
     } catch {
       // said at the control that caused it; the chart keeps the last centre that did load
       status.textContent = "";

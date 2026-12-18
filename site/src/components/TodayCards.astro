@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "./InlineStyles.astro";
+import todayCss from "../styles/family-today.css?raw";
 // "This day" (Part 3, C.1): a dual-date pill and one card per calendar, rendered for the build day and refreshed in the browser
 // to the viewer's day from the embedded index. `full` lists every event of the day (the /today/ page); otherwise one per calendar.
 import { ui, type Lang } from "../lib/i18n";
@@ -18,6 +20,7 @@ const cards = [
   { cal: "g", title: T.today.in_gregorian, r: G, acc: "var(--lapis)" },
 ];
 ---
+<InlineStyles css={todayCss} />
 <div class="today-block" data-today>
   <p class="ui"><span class="datepill" data-today-pill>{pill}</span></p>
   <Heading class="today-title">{T.today.on_this_day}</Heading>

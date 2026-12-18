@@ -33,6 +33,15 @@ const code = (w: (typeof widgets)[number]) =>
   .label{font-family:system-ui,sans-serif;font-size:.75rem;margin:0 0 .2rem;color:#5b6470}
   .from{font-family:system-ui,sans-serif;font-size:.75rem;margin-top:.6rem}
   .from a{text-decoration:none;border-bottom:1px dotted #a8862f;color:#7a5a1e}
+  @media screen and (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; }
+    body { background: #0b151c; color: #d7dfe0; }
+    a, .from a { color: #acd4db; }
+    .kicker { color: #d3b778; }
+    .label { color: #afbdc4; }
+    pre { background: #12232d; color: #d7dfe0; border-color: #38505b; }
+  }
+  @media print { body, pre { background: #fff; color: #000; } }
 </style>
 </head>
 <body>

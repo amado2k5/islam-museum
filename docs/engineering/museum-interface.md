@@ -1,0 +1,390 @@
+# Museum Without Walls: interface engineering
+
+This guide is the extension map for the December 2026 redesign. The museum is a
+static, source-backed application. Its changing entrance samples existing records;
+it does not generate historical facts or call a model in a visitor's browser.
+The owner's scope and preservation requirements are recorded in
+[the implementation contract](2026-12-museum-without-walls-proposal.md).
+
+## Where a change belongs
+
+| Concern | Source | Contract |
+|---|---|---|
+| Main navigation, language alternates, metadata and preferences before paint | `site/src/layouts/BaseLayout.astro` | Preserve canonical/hreflang/JSON-LD and every menu destination; retain separate programme release switches. |
+| Complete footer and institutional/resource links | `site/src/components/SiteFooter.astro` | Inner pages render it directly; the homepage includes it inside the whole-museum disclosure. Never shorten its destination list to obtain a compact entrance. |
+| Homepage assembly and original museum modules | `site/src/components/Landing.astro` | Original sections and anchors stay server-rendered inside `#museum-directory`; hash navigation and print reveal them. |
+| Compact welcome, search, discovery and six doors | `MuseumArrival.astro`, `museum-arrival.css`, `museum-arrival.ts` | Natural flow; no document overflow lock, essential-label clipping or automatic carousel. |
+| Small real explorer on arrival | `ArrivalExplorer.astro` | Project only selected sourced moments from `lib/explorer.ts`; dates use the existing formatter and retain uncertainty. The list is selected moments, not a complete or proportional chronology. |
+| Record content, sources, reading levels and related records | `site/src/layouts/EntityLayout.astro` and its existing child components | Keep all record fields, citations, bibliography, reading controls and onward links. |
+| Semantic colors and typography | `site/src/styles/museum-theme.css` | Text uses semantic text tokens. Decorative gold is not a text color on light surfaces. |
+| Shared museum presentation | `site/src/styles/museum-ui.css` | Scope to the museum shell. Do not globally resize interactive SVGs, canvases or camera stages. |
+| Visit artwork and frame details | `MuseumAtmosphere.astro`, `MuseumArtCredit.astro`, `museum-atmosphere.css` | Allowlisted non-lettered architecture grounds, visible illustration credits, decorative colors only; one stable setting per visit. |
+| Appearance, motion, text size, television and menu behavior | `A11yPrefs.astro`, `site/src/shell/shell.js` | Preserve existing preference keys, keyboard operation and root language redirect behavior. |
+| Fullscreen, share, copy, print and local screenshot tools | `PageTools.astro`, `page-tools.css`, `site/src/shell/page-tools.js` | Capability detection and explicit visitor actions; never request capture permission on page load. |
+| Standalone collection inspection | `pages/[lang]/collection/gallery.astro`, `components/objects/` | Camera coordinates, controls, keyboard behavior and history remain authoritative. Existing seven-language chrome belongs in `objects/labels.json`; sourced inspection text and coordinates stay in `objects/inspection.json`. |
+| Shared museum UI words | `i18n/{ar,en,ur,fr,es,tr,id}.yaml` | Add the same keys in every language. The `museum` block owns new shared interface labels. |
+| School appearance and settings | `school/src/styles/site.css`, `school/src/client/ui.js`, `school/src/client/panels.js`, `school/i18n/` | Keep the head's initial appearance consistent with Settings; retain none/session/local memory choices. |
+| University appearance and reading | `university/src/styles/app.css`, `university/src/client/main.ts`, `university/tools/lib/pages.mjs`, `university/src/i18n/` | Preserve Sepia alongside System, Light, Dark and White; native controls, print and prepaint must agree. |
+| University learner recovery | `university/src/client/store.ts` | Keep v1 records, import/export and existing storage names compatible; transaction completion, not request success, commits a save. |
+| Cached-page and rollback asset compatibility | `tools/deploy/retain-astro.py`, `compatibility-bridge.json`, the two museum asset deployment workflows | Preserve immutable asset generations and the explicitly reviewed stable resources before publication. Keep manual approval and existing eligibility/security gates. |
+| Historical facts and prose | `data/<class>/<slug>.yaml`, `content/<lang>/<class>/<slug>.md` | Continue the existing editorial, source, translation and publication contracts. Do not move prose into component markup or decorative assets. |
+
+Component paths without a directory above are under `site/src/components/`;
+stylesheet paths are under `site/src/styles/` and the entrance client script is
+under `site/src/scripts/`. Keep helpers with their existing domain rather than
+duplicating dates, geography, search or graph logic in the entrance.
+
+## Composition and reading order
+
+The first screen offers useful choices: a genuine GET search, a small interactive
+explorer, a complete record title and summary preview, and six direct doors.
+The official logo is deliberately small in the header. Do not restore a large
+central emblem or replace useful content with a branding panel.
+
+The ordinary desktop composition targets 1280×720, 1366×768 and larger viewports
+with the whole-museum disclosure closed. Test every bounded discovery/explorer
+combination, not a few lucky random selections. Large text, short screens,
+mobile, text spacing and expanded panels must grow naturally. DOM order is the
+keyboard and reading order. Do not visually reorder interactive controls away
+from that order. Keep complete titles and usable target sizes rather than using
+ellipsis or tiny type to satisfy the viewport target.
+At compact desktop heights, reduce the entrance's outer padding and inter-row
+gaps before touching reading type or target sizes. The header's stacking layer
+must remain above the fixed record exploration bar, including at native browser
+zoom when a compact navigation menu opens over that bar.
+
+The discovery candidate list belongs to `Landing.astro`. Its small per-language
+pool admits a complete opening sentence from the existing summary, or an existing
+localized `education.did_you_know` fact, after the normal citation/link cleanup.
+The 160-code-point admission bound selects suitable existing copy; it never
+truncates a sentence or changes the record. Keep at least eight discoveries and
+people, places and objects represented in every language; the build rejects an
+insufficient pool. Longer records remain in the original homepage modules,
+wings, search and full record pages. Do not write replacement historical prose
+inside the component or choose an English excerpt simply because the local one
+is longer. Titles and excerpts retain their own language and direction metadata.
+Keep the entire bounded candidate list in `site/src/lib/sample.ts`'s `PINNED`
+records too. Browser checks follow the actual random discovery link; a link-check
+placeholder is not a record page. `scripts/sample.test.ts` checks this sampling
+contract, while full builds continue to emit every record independently of it.
+
+The timeline preview and discovery desk are independent invitations. Do not
+invent a historical relationship to make a random pairing look connected.
+"Read the story" opens the record; "Open the timeline" opens the selected prepared
+subject. Derived dates keep the existing formatter's dagger and a native
+disclosure with the existing translated calculation note. Internal arrows follow
+the page's direction; a search submit button needs no destination arrow.
+
+Record breadcrumbs end with the current record while retaining every linked
+ancestor. The translated class remains visible beside the dates. A secondary
+name stays aligned with the page and isolates its own language using `bdi`.
+Associated places are a labeled list: predicate order is not a travel chronology,
+so do not connect them with directional arrows. Preserve all places and their
+existing order, links and source content.
+
+`#museum-directory` is the entrance to all original homepage content, including
+the complete footer. It uses BaseLayout's `directory` slot after `main`, so its
+footer remains a native contentinfo landmark when expanded. Do not move a footer
+inside `main`, where its landmark semantics change. All historical IDs remain on
+their original elements.
+The shell reveals ancestor disclosures for deep fragments. Before printing, it
+opens the whole-museum directory and restores its prior closed state afterwards;
+it does not generically unfold every nested disclosure.
+The directory summary contains no interactive descendants. Its artwork badge is
+a label; the scene's actual credit link sits beside Search in the first expanded
+row. Keep that credit destination available without nesting a link inside the
+native disclosure control. Inner-page footer credits remain direct links.
+The directory is rendered open for visitors without JavaScript. A homepage-only
+inline script closes it before its content children parse; keep that script
+immediately inside the opening `details`, so the compact entrance has no expanded
+content flash. Without JavaScript the header stays in normal flow, because there
+is no measured sticky-header offset to protect native fragment headings.
+Native links, search and the server-rendered first discovery work without script.
+The enhanced Previous/Next and subject buttons appear only after their handlers
+are installed.
+
+Collection entry patterns were rechecked against the [V&A collection](https://www.vam.ac.uk/collections),
+[Met collection](https://www.metmuseum.org/art/collection) and
+[Rijksmuseum collection](https://www.rijksmuseum.nl/en/collection) on 18 December
+2026. These provide useful precedents for direct search, thematic browsing,
+curated discoveries and stories beside collection records. They are references
+for information architecture, not copied templates, artwork or evidence that our
+own accessibility and performance checks pass.
+
+## Appearance, adaptation and continuity
+
+Light and dark retain the existing `theme` preference. White is represented by
+`data-theme="light" data-surface="white"`, with `a11y:surface=white` in optional
+local storage. Do not introduce a third incompatible `data-theme` value.
+`--fg`, `--muted`, `--link`, `--focus`, `--card` and `--bg` describe meaning;
+random decorative palettes must not override them. The owner's later requirement
+is true low-light dark mode: reading panels, cards, menus and controls must also
+be dark, with matching readable text. Do not retain bright paper panels inside a
+dark shell. Print remains a separate white-paper presentation. Preserve original
+art assets rather than applying a blanket inversion to the page.
+Appearance changes must update foreground and surface colors together. Avoid
+background-color fades on appearance-bound cards: an immediate text change with
+a fading old surface briefly makes both Light and Dark unreadable. Border and
+visitor-triggered motion may remain when reduced motion allows it.
+
+Appearance and accessibility choices restore on reload, BFCache and storage
+events. Blocked storage must still allow changes for the current document.
+Keep preference changes synchronized across the prepaint reader in
+`BaseLayout.astro`, the shared `site/src/shell/shell.js`, and the standalone
+gallery's head reader in `pages/[lang]/collection/gallery.astro`. The gallery
+does not use BaseLayout or the whole shared shell. School and University keep
+their own readers and storage choices; do not impose the museum's binary theme
+attribute on their existing explicit White or Sepia values.
+System reduced motion and explicit reduced motion take precedence over full
+effects. Optional `saveData`, effective connection type, memory and core-count
+hints can reduce decoration; missing hints preserve the same functionality.
+These hints are not a CPU-speed measurement or a visitor profile. Never hide
+records, search, languages or navigation because of a device hint.
+Subscribe to media-query changes with `addEventListener` when available and
+`addListener` on older implementations. One unavailable enhancement must not
+abort the rest of the shared shell. Keep a solid banner background beneath
+optional color-mixed gradients so older CSS engines retain readable text.
+The header's Font toggle selects reading typeface, not text size; size and line
+spacing belong to Accessibility. Keep the button's pressed state synchronized.
+The collection inspection viewer also defers original-resolution photography on
+data-saving or 2G connections until a visitor zooms, selects a detail, or requests
+the original size. Previews and source links remain available. Do not interpret
+reduced motion alone as a request for lower image quality.
+
+Television mode is explicit. Its larger controls and stronger focus should work
+with a keyboard or remote; directional navigation is limited to marked regions
+and must not steal keys from inputs, editors, media or explorer interaction.
+
+Discovery, subject and artwork choices use optional per-tab session storage and
+validated fields in the existing `history.state` object. Merge those fields;
+do not overwrite another component's state. Do not add a URL parameter or history
+entry solely for visual variety. New arrivals vary the choices; Back restores
+the visited composition. Nothing rotates while someone reads, types or hovers.
+URL-only history writers must pass `history.state` through unchanged. A graph or
+timeline writer that owns a selection field merges that field with the existing
+object. This includes the homepage Hijri widget, maps, graph views, workbench,
+Tour3D and prepared time-browser subjects.
+
+## Art, corners and materials
+
+The four setting IDs are `arcade`, `vault`, `court` and `screen`. Their anonymous
+architectural lines are original interface ornament, not reconstructions of
+named monuments. The masks are cached assets at `site/public/brand/museum-*.svg`,
+so path data is not repeated in every page. The existing eight-point lattice connects frame edges without
+implying graph relationships. Content stays legible on its own surface.
+
+The image allowlist is intentionally small:
+
+| Setting | Existing asset under `site/public/media/architecture-art/` | Attribution |
+|---|---|---|
+| Arcade | `arch-great-mosque-cordoba-prayer-hall.webp` | Modern AI illustration; use the existing illustration badge and its art detail link. |
+| Vault | `ottoman-hammam-dome.webp` | Modern AI illustration of a hammam dome; use the existing illustration badge and `/[lang]/art/ottoman-hammam-dome/`. |
+| Court | `alhambra-generalife-garden.webp` | Modern AI illustration of the Generalife garden; use the existing illustration badge and `/[lang]/art/alhambra-generalife-garden/`. |
+| Screen | `mashrabiya-screen.webp` | Modern AI illustration of a wooden screen; use the existing illustration badge and `/[lang]/art/mashrabiya-screen/`. |
+
+Metadata and localized names remain in `site/src/data/architecture-art.json`;
+credit links go to the existing localized art pages with an internal arrow that
+follows the reading direction. These are illustrations, not documentary photographs
+or CC0 collection photography. Keep the badge correct if an asset changes.
+Do not randomly sample the
+whole art catalogue as background decoration: its photographs and illustrations
+have different provenance. The four inspected, non-lettered architectural views
+may use `cover` across the viewport: their image boundary must not become an inset
+paper rectangle. The single raster remains behind opaque controls and reading
+cards; decorative SVG linework is quieter beside it. No extra artwork card or
+image request is needed. Keep each scene stable for the existing history entry.
+
+Calligraphic collection works are not part of this full-viewport background
+allowlist. Keep any calligraphic work used elsewhere whole, upright and unmirrored;
+never apply `cover` to it. The earlier Met assets remain available through their
+unchanged art records and collection routes. Do not reintroduce their rectangular
+mounts as wallpaper to obtain decorative writing.
+Do not invent a transcription, detach letters or imply that unidentified writing
+is a particular verse. The museum's Arabic name may use the existing approved
+wording and typeface, with joined letters, `lang="ar"`, `dir="rtl"` and no tracking.
+
+Artwork and ornament are pointer-inert and hidden from assistive technology;
+credit links remain ordinary readable links. Reduced effects, high contrast,
+forced colors and print omit ornament. Check the network as well as appearance:
+an invisible image must not consume bandwidth in the low-data path. A failed
+optional image leaves a complete usable museum.
+
+Inner-page banners use an opaque lapis ground. Keep ornament outside the readable
+wrapper, remove the cropped duplicate logo, and retain the complete official logo
+in the header/About. Natural padding and a 76ch maximum lede width reduce excess
+height without hiding, clamping or rewriting a word. Larger text and narrow screens
+remain free to grow. The six arrival doors have no connector that implies a route
+or order. Dark opacity must also apply to System under an operating-system dark
+preference; explicit Light and White must override it.
+
+## Browser tools and explorer boundaries
+
+Page tools share the actual current URL, retaining meaningful query/hash state.
+Clipboard failure offers a selectable URL. Fullscreen and native sharing are
+shown only where supported. Print invokes the browser's print/PDF flow. Screenshot
+capture uses the browser's own chooser after a visitor click, saves a PNG locally,
+and stops every media track on success, failure or cancellation. It does not
+upload a screenshot. Label simulated capture tests separately from real browser
+permission or clipboard tests.
+
+Map, timeline, graph, collection, text and learning explorers keep their own
+interaction models. Use their existing sources, controls, alternate list views,
+deep links and full-screen behavior. Shared styling does not authorize changing
+camera axes, date semantics, graph predicates, history or saved progress. A visitor
+must be able to go from an explorer to a record, a related record and a citation,
+then return with meaningful state intact.
+
+School and University are secondary redesign surfaces with independent release
+contracts. Preserve University sepia and the School's opt-in memory/quiet/low-data
+settings. Games and DIVE are outside this redesign: change only their museum
+entry pages and links. A main-site pass proves nothing about an independent host.
+The external Shopify source is absent; preserving its links is not a theme change.
+The small embeddable widgets retain their no-script, no-storage contract. They
+use `prefers-color-scheme`, without reading the museum's saved preferences.
+An embedding element can influence that media query in supporting browsers;
+see [MDN's embedded-element guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-color-scheme).
+Do not assume identical iframe inheritance in every engine. Their printable
+output uses white paper. Do not add tracking, storage or a shared application
+shell to these widgets merely to synchronize a preference.
+
+School appearance is an optional field in `school.v1.set`. Updating settings in
+memory mode `none` updates only the current page's state; it does not opt a child
+into storage. Clearing School memory returns appearance to the device setting.
+The three origins keep independent appearance preferences. Do not append theme
+or learner-state parameters to cross-origin navigation: School's plain-link and
+no-referrer privacy contract remains in force. Each application starts from its
+own saved preference or the device setting, with coordinated palettes and an
+accessible local appearance control. Returning to the museum restores its own
+choice.
+University uses its existing `prefs.theme` and `oie-prefs` cache. Its new optional
+`oie-pending` recovery journal is written before repainting a nonquiet save and
+when leaving with dirty quiet edits. A valid complete pending v1 record takes
+priority over an older IndexedDB record; a small recovery marker may instead
+refer to the existing `oie-state` fallback when quota permits only one full copy.
+The head reads the same valid recovery preferences before paint. Clear a journal
+only after its corresponding transaction completes, without erasing a newer
+revision or another tab's different journal. Keep transaction-failure, immediate
+reload, reset, import and unavailable-storage tests when changing this code.
+University navigation uses a font-relative compact breakpoint, and its homepage
+cards use wrapping/auto-fit tracks with font-relative minimums. Check actual
+larger browser default fonts as well as viewport resizing; a fixed pixel grid can
+fit at 16px and fail at 32px without the visitor changing the screen.
+Its lesson and course strips reveal the complete focused link by moving only the
+horizontal strip. Keep native Tab order and link behavior; `scrollIntoView` on a
+sticky child can interfere with the document's own scrolling. The programme
+heatmap uses a restrained, capped color mix so even a value above the nominal
+scale retains readable numerals in Light, Dark, White and Sepia. Preserve the
+actual hours and table relationships when changing its palette.
+
+## Checks and future maintenance
+
+The repository's existing validation, unit, build, static, accessibility, weight,
+performance, Worker and release gates remain authoritative. New preservation
+evidence supplements them. Record exact commands, commit, runtime, viewport,
+appearance and result; a started or skipped check is never a pass.
+
+Compare all emitted routes, sitemaps, redirects, canonicals, alternates, links,
+fragments, forms, controls and asset contracts before and after a shared change.
+Track intentional moves explicitly. Existing broken links or contrast failures
+are separate from new regressions. Include multi-hop navigation, all seven
+languages, all three appearances, Chromium/Firefox/WebKit, no script, keyboard,
+320px reflow, large text, forced colors, storage denial and constrained-network
+checks. Capture actual production-build browser screenshots and paired
+performance measurements; development-toolbar screenshots are iteration evidence.
+
+Astro intentionally inlines CSS. A shared style, layout or footer change can
+rewrite every page. Keep `tools/deploy/shell-paths.list` and the i18n readers in
+`tools/deploy/shell-impact.mjs` current when extracting shared components. Plain
+files under `site/public/shell/` retain their separate cached-file contract.
+The readable sources for `shell.js` and `page-tools.js` are now in `site/src/shell/`.
+Run `node tools/build-museum-shell.mjs` after editing them; the existing unit suite
+checks that served files match their source. The compiler is reused from the
+repository's existing `tsx` toolchain; no browser dependency was added.
+
+The redesign requests `/shell/shell.js?v=museum-2`. This is a fixed markup-contract
+key that bypasses the pre-redesign browser cache; it is not a release version,
+date or content hash and must not change with ordinary script edits. The served
+file remains `site/public/shell/shell.js`, with the existing `/shell/*` cache
+policy. Its generated code supports both layouts: `body.museum-shell` uses the
+1100px compact breakpoint; older cached HTML retains its 720px breakpoint. Both
+also use compact navigation at viewport heights of 500px or less.
+Compact navigation stays a single column aligned to its start. The shell also
+sets those two flex properties for cached older CSS, restoring its previous
+inline values on desktop. Focus correction scrolls only the compact menu when
+a keyboard target is clipped; it must not scroll the surrounding document.
+Keep both paths while old HTML can still be served from caches.
+Escape is handled only by an open child disclosure: the first press closes
+Accessibility, Language or page tools and restores focus to its summary; the
+next press closes the enclosing compact menu and restores focus to Menu. A
+closed disclosure must not cancel that parent key event.
+
+Release verification must cover a warmed unversioned-script cache followed by
+new markup, and old markup loading the new script. Query-bearing script URLs
+still count all shell bytes in `check-weight`; preserve its suffix fixtures and
+budget failures. The deployment workflow already publishes assets before R2
+HTML. Before an approved rollback, prepare and verify the asset/HTML pairing for
+both cached markup generations. Retain compatible shell and other assets still
+referenced by cached redesign HTML until those documents have expired or been
+purged; replacing only the shell with its pre-redesign copy recreates the hidden
+tools failure. Record the exact rollback build and cache treatment in the release
+report. No deployment or cache purge is implied by these instructions.
+
+The museum's full and shared asset workflows also retain complete immutable
+`/_astro/` generations in the existing environment bucket, using a checksum
+manifest, conditional write and read-back before a Worker changes. They share
+one environment lock. A narrow ten-file stable-resource bridge comes from the
+workflow revision, including when an older built artifact is selected for
+rollback. Unknown bytes or insufficient capacity stop publication; no generation
+is silently dropped. The bootstrap is verified against the observed deployed
+production/UAT builds and frozen baseline, not an assumption that `main` is live.
+See [the retention and rollback contract](../../tools/deploy/retained-astro-README.md)
+for exact paths, hashes, limits, provenance and local-only verification commands.
+Changing a bridged source requires reviewing its compatibility manifest in the
+same change. Existing CI checks pin those bytes. This adds preservation checks;
+it does not authorize a deployment, change cache policies or weaken eligibility.
+
+Family-specific CSS lives in `site/src/styles/family-*.css`. Render it through
+`InlineStyles.astro` with a `?raw` import at the actual component boundary.
+An ordinary CSS import can be hoisted into every entity page even when its
+component is absent. Preserve graph popup styles on SurahMap, the TodayCards
+styles on all its consumers, and each family's responsive rules after its base
+rules. Keep general buttons, bands and layout utilities shared. Moving styles
+must preserve declarations and be followed by compiled-size and browser checks.
+Use the `rewrites-all-pages` review label where required. The owner authorized
+adjusting existing limits and budgets for this redesign on 18 December 2026.
+Record each changed value and its measured usability, accessibility and payload
+impact. Keep the checks running and preserve functional coverage; a budget change
+is not evidence of faster loading. Deployment remains a separate approval.
+
+The three HTML-plus-shell allowances in `scripts/check-weight.ts` change as follows;
+all route checks, JavaScript limits and Lighthouse thresholds remain active.
+
+| Route | Previous ceiling | Redesign ceiling |
+|---|---:|---:|
+| `/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/` | 150 KiB | 155 KiB |
+| `/ar/modern/figures/` | 700 KiB | 705 KiB |
+| `/ar/shabab/journey/` | 170 KiB | 175 KiB |
+
+These routes were close to their previous ceilings before the redesign. The
+second compiled sample measured 150.6, 701.8 and 171.0 KiB respectively, including
+the shared shell. Each allowance grows by 5 KiB to accommodate the accessible
+controls and consistent theme pairs. The final change report records the exact
+baseline and final bytes; keep future growth inside a measured budget rather than
+silently increasing these values. Family-specific CSS extraction and shell
+minification are part of the payload reduction, not reasons to remove content.
+
+When styling descendants created by a client script, Astro's scope marker exists
+only on server-rendered nodes. Anchor the selector to a scoped static ancestor
+and use `:global(...)` only for its dynamic descendants (for example,
+`.mosque :global(.placed-chip)`). Verify the actual generated element after an
+interaction, including focus, reduced motion and print, rather than checking
+only the initial markup. See MosqueBuilder, JournalBook, TellItBack and Sprouts
+Garden for these boundaries.
+
+Rollback selects the reviewed older HTML/data build while retaining the cumulative
+immutable assets and the compatible stable-resource bridge. A source revert of
+the interface must retain that release infrastructure and be rebuilt and checked;
+blindly reverting every asset can break redesigned pages still open in browsers.
+Appearance/storage readers must tolerate older or absent keys. Publishing or
+deploying the result remains a separate authorized action; a draft pull request
+does not deploy the museum.

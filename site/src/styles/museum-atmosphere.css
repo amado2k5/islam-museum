@@ -1,0 +1,45 @@
+/* One coherent setting per visit. Only inspected architecture illustrations
+   without lettering cover the viewport; calligraphic artwork is not cropped or
+   mirrored into wallpaper. Every image links to its existing illustration record.
+   Only decorative tokens vary; semantic text/control colors stay unchanged. */
+:root { --museum-architecture: url('/brand/museum-arcade.svg'); --museum-art: url('/media/architecture-art/arch-great-mosque-cordoba-prayer-hall.webp'); --museum-ornament: #a86a3e; --museum-frame: .25rem 1.8rem .25rem 1.8rem; }
+:root[data-atmosphere="vault"] { --museum-architecture: url('/brand/museum-vault.svg'); --museum-art: url('/media/architecture-art/ottoman-hammam-dome.webp'); --museum-ornament: #587d94; --museum-frame: 1.5rem .25rem 1.5rem .25rem; }
+:root[data-atmosphere="court"] { --museum-architecture: url('/brand/museum-court.svg'); --museum-art: url('/media/architecture-art/alhambra-generalife-garden.webp'); --museum-ornament: #2a6b5f; --museum-frame: 1.8rem 1.8rem .25rem .25rem; }
+:root[data-atmosphere="screen"] { --museum-architecture: url('/brand/museum-screen.svg'); --museum-art: url('/media/architecture-art/mashrabiya-screen.webp'); --museum-ornament: #8b6748; --museum-frame: .25rem; }
+.museum-atmosphere { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; color: var(--museum-ornament); }
+.museum-architecture { width: 100%; height: 100%; opacity: .08; background: currentColor; mask: var(--museum-architecture) center / cover no-repeat; }
+.museum-atmosphere-art { position: absolute; inset: 0; background: center / cover no-repeat; opacity: .16; }
+.museum-shell :is(.arrival-board, .arrival-desk) { position: relative; isolation: isolate; border-radius: var(--museum-frame); outline: 1px solid color-mix(in srgb, var(--gold) 32%, transparent); outline-offset: -6px; }
+.arrival-board::before, .arrival-desk::before { content: ""; position: absolute; pointer-events: none; inset: 10px; z-index: -1; background: url('/brand/lattice.svg') left top / 96px 96px; opacity: .055; mask-image: linear-gradient(145deg, #000, transparent 28%, transparent 75%, #000); }
+.museum-shell .page-banner::before { background-size: 160px; opacity: .09; }
+[data-atmosphere="court"] .museum-shell .page-banner::before { background-size: 220px; }
+[data-atmosphere="screen"] .museum-shell .page-banner::before { background-size: 90px; }
+[data-atmosphere="vault"] .museum-shell .page-banner::before { background-size: 300px; }
+.museum-art-credits { display: inline-flex; align-items: center; font-size: .7rem; }
+.museum-art-credit { display: none; align-items: center; min-height: 44px; color: var(--muted); text-underline-offset: .2em; }
+:root:not([data-atmosphere]) .credit-arcade, [data-atmosphere="arcade"] .credit-arcade,
+[data-atmosphere="vault"] .credit-vault, [data-atmosphere="court"] .credit-court,
+[data-atmosphere="screen"] .credit-screen { display: inline-flex; }
+:root[data-theme="dark"] .museum-atmosphere-art { opacity: .1; }
+:root[data-theme="dark"] .museum-architecture { color: var(--gold); opacity: .08; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .museum-atmosphere-art { opacity: .1; }
+  :root:not([data-theme="light"]) .museum-architecture { color: var(--gold); opacity: .08; }
+}
+:root[data-surface="white"] .museum-atmosphere-art { opacity: .08; }
+:root[data-contrast="high"] .museum-atmosphere,
+:root[data-effects="reduced"] .museum-atmosphere { display: none; }
+:root:is([data-contrast="high"], [data-effects="reduced"]) :is(.arrival-board, .arrival-desk)::before { content: none; background-image: none; }
+:root:is([data-contrast="high"], [data-effects="reduced"]) .museum-art-credits { display: none; }
+@media (max-width: 600px) {
+  .museum-atmosphere-art { opacity: .1; }
+  :root[data-theme="dark"] .museum-atmosphere-art { opacity: .08; }
+  :root[data-surface="white"] .museum-atmosphere-art { opacity: .06; }
+}
+@media (max-width: 600px) and (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .museum-atmosphere-art { opacity: .08; } }
+@media (forced-colors: active), print { .museum-atmosphere, .museum-art-credits, .arrival-board::before, .arrival-desk::before, .arrival-doors::before { display: none; } }
+
+/* Set image values only when ornament is enabled, avoiding hidden downloads. */
+:root:not([data-effects="reduced"]):not([data-contrast="high"]) .museum-atmosphere-art { background-image: var(--museum-art); }
+:root:is([data-effects="reduced"], [data-contrast="high"]) .museum-architecture { mask-image: none; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active), print { .museum-atmosphere { display: none; } .museum-atmosphere-art { background-image: none !important; } .museum-architecture { mask-image: none !important; } }

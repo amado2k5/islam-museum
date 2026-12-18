@@ -114,7 +114,7 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   margin: 0;
   font-size: 1.15rem;
   font-weight: 700;
-  background: #fffdf6;
+  background: var(--card);
   border: 2px solid #c9a227;
   border-radius: 14px;
   padding: 0.75rem 1rem;
@@ -136,11 +136,11 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   padding: 0.5rem 0.75rem;
   border: 2px solid #c9a227;
   border-radius: 12px;
-  background: #fffdf6;
+  background: var(--card);
   color: inherit;
   max-width: min(320px, 100%);
 }
-.mosque-name-row input:focus-visible { outline: 3px solid #1d3a6e; outline-offset: 2px; }
+.mosque-name-row input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 /* parts palette */
 .parts-grid {
@@ -155,7 +155,7 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   padding: 12px 8px;
   border: 2px solid #c9a227;
   border-radius: 14px;
-  background: #fffdf6;
+  background: var(--card);
   color: inherit;
   font-size: 1.05rem;
   line-height: 1.4;
@@ -167,10 +167,10 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   gap: 6px;
   text-align: center;
 }
-.part-btn:focus-visible { outline: 3px solid #1d3a6e; outline-offset: 2px; }
+.part-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .part-btn .part-icon { font-size: 2.2rem; line-height: 1; }
 .part-btn .part-name { font-weight: 700; }
-.part-btn[aria-pressed="true"] { background: #fdf3d7; border-color: #8a6d1c; }
+.part-btn[aria-pressed="true"] { background: var(--panel); border-color: var(--gold-text); }
 
 /* courtyard canvas */
 .mosque-named {
@@ -183,7 +183,7 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   min-height: 240px;
   border: 3px dashed #c9a227;
   border-radius: 18px;
-  background: #f7f1de;
+  background: var(--panel);
   padding: 1rem;
   display: flex;
   flex-wrap: wrap;
@@ -191,14 +191,15 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   align-content: flex-start;
 }
 .mosque-empty { margin: auto; font-size: 1.05rem; text-align: center; max-width: 34ch; }
-.placed-chip {
+/* Client-created descendants have no Astro scope marker; the static ancestor retains component scoping. */
+.mosque :global(.placed-chip) {
   min-height: 104px;
   min-width: 132px;
   max-width: 220px;
   padding: 12px;
   border: 2px solid #8a6d1c;
   border-radius: 14px;
-  background: #fffdf6;
+  background: var(--card);
   color: inherit;
   cursor: pointer;
   display: flex;
@@ -208,10 +209,10 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   text-align: center;
   animation: chip-pop 0.3s ease;
 }
-.placed-chip:focus-visible { outline: 3px solid #1d3a6e; outline-offset: 2px; }
-.placed-chip .chip-icon { font-size: 2rem; line-height: 1; }
-.placed-chip .chip-name { font-weight: 700; font-size: 1.05rem; }
-.placed-chip .chip-what { font-size: 0.9rem; opacity: 0.85; }
+.mosque :global(.placed-chip:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.mosque :global(.placed-chip .chip-icon) { font-size: 2rem; line-height: 1; }
+.mosque :global(.placed-chip .chip-name) { font-weight: 700; font-size: 1.05rem; }
+.mosque :global(.placed-chip .chip-what) { font-size: 0.9rem; opacity: 0.85; }
 @keyframes chip-pop {
   0% { transform: scale(0.6); }
   60% { transform: scale(1.08); }
@@ -231,7 +232,7 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   border-radius: 10px;
   padding: 8px 10px;
   break-inside: avoid;
-  background: #fff;
+  background: var(--card);
 }
 .print-example, .cat-example { display: block; font-size: 0.95rem; opacity: 0.85; }
 
@@ -251,7 +252,7 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   border: 2px solid #c9a22788;
   border-radius: 14px;
   padding: 12px;
-  background: #fffdf6;
+  background: var(--card);
 }
 .parts-catalog .cat-icon { font-size: 2rem; line-height: 1.2; flex: none; }
 .parts-catalog p { margin: 0.25rem 0 0; }
@@ -263,6 +264,6 @@ const namePattern = lang === "ar" ? "مسجد {name}" : "{name} Mosque";
   .print-list { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .placed-chip { animation: none; }
+  .mosque :global(.placed-chip) { animation: none; }
 }
 </style>

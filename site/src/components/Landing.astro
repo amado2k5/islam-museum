@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "./InlineStyles.astro";
+import landingCss from "../styles/family-landing.css?raw";
 // The landing page (Part 3, B): hero with "this day", the pathways, the nine wings, the four explorers, the Hijri-date widget, the stats.
 // Layout, section order and copy follow docs/design/landing-mockup (islam-museum-landing-mockup.html); colours are the site tokens.
 import { landingCollection } from "../lib/collection-gallery";
@@ -6,7 +8,10 @@ import objectLabels from "./objects/labels.json";
 import { numbersFor } from "../lib/numbers";
 import DoorTransition from "./DoorTransition.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Logo from "./Logo.astro";
+import MuseumArrival from "./MuseumArrival.astro";
+import SiteFooter from "./SiteFooter.astro";
+import MuseumArtCredit from "./MuseumArtCredit.astro";
+import "../styles/museum-arrival.css";
 import TodayCards from "./TodayCards.astro";
 import ViewpointArcade from "./ViewpointArcade.astro";
 import ExplorerModule from "./ExplorerModule.astro";
@@ -50,8 +55,8 @@ const UNIVERSITY_IS_LIVE = true;
 // host of its own, school.islam.museum. Switched on by the founder's instruction of 16 December 2026, so that the
 // museum's next deploy shows it: https://school.islam.museum/ answers with a released edition. Its note says in
 // seven languages that the courses are in English, written by AI and checked by no teacher or scholar, and that the
-// school awards no certificate or credit. The School link in the header and footer of every page has a switch of
-// its own in BaseLayout.astro, which is still off (it rewrites every page).
+// school awards no certificate or credit. The School link in the header and footer
+// has its own switch in BaseLayout.astro, enabled by the owner on 18 December 2026.
 const SCHOOL_IS_LIVE = true;
 const T = ui(lang);
 const intro = byId.get(INTRO)!;
@@ -89,20 +94,64 @@ const featLang = (w: string) => featured[w].g === lang ? {} : { lang: featured[w
 const featJson = JSON.stringify(Object.fromEntries(Object.entries(featured).map(([w, f]) => [w, f.x]))).replace(/</g, "\\u003c");
 // every figure on this line comes from the build's own data (site/src/lib/numbers.ts); "pages" is record pages, said in the line itself
 const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways: N.learnPaths });
+// A bounded editorial entrance into existing records. Keep this selection in the
+// UI, not the knowledge graph. Titles and summaries retain their own language
+// metadata: some translated prose exists before its translated display name.
+// Show a complete opening sentence or existing educational fact after resolving
+// citation/link markers. Curate by language; never cut a quotation or source
+// sentence mid-phrase, rewrite historical prose or shrink type to make it fit.
+const arrivalRecords = [
+  "person/al-khwarizmi", "person/ibn-al-haytham", "person/nana-asmau",
+  "person/ibn-battuta-muhammad", "person/al-biruni-muhammad-ibn-ahmad",
+  "person/al-jazari-engineer", "person/ibn-khaldun", "person/aisha-al-bauniyya",
+  "place/cairo", "place/delhi", "place/zanzibar", "place/lahore",
+  "object/kiswa", "object/al-mushaf-al-azraq", "object/minto-album",
+  "object/chessman-of-yusuf-al-bahlili", "building/taj-mahal", "building/dome-of-the-rock",
+];
+const discoveries = arrivalRecords.map(id => {
+  const n = byId.get(id);
+  if (!n || n.stub) throw new Error(`Missing arrival discovery: ${id}`);
+  const lg = FALLBACK[lang].find(l => n.label[l]) ?? "en";
+  const g = FALLBACK[lang].find(l => n.summary[l]) ?? "en";
+  const summary = summaryOf(n, g);
+  const opening = [...new Intl.Segmenter(g, { granularity: "sentence" }).segment(summary)][0]?.segment.trim() ?? "";
+  const fact = n.data.education?.did_you_know?.[g] ? summaryOf({ summary: n.data.education.did_you_know }, g) : "";
+  // Select complete existing prose that suits an entrance card. Long records
+  // stay fully discoverable in every wing, search and the original home modules.
+  const s = [opening, fact].find(text => text && [...text].length <= 160) ?? "";
+  const wing = n.class === "person" ? "people" : n.class === "place" || n.class === "building" ? "place" : "objects";
+  return { h: href(lang, id), l: n.label[lg] ?? labelOf(n, lg), lg, s, g, k: T.wings[wing].title };
+}).filter(discovery => discovery.s);
+if (discoveries.length < 8 || new Set(discoveries.map(d => d.k)).size < 3) {
+  throw new Error(`Arrival needs eight complete excerpts spanning people, places and objects in ${lang}`);
+}
+const arrivalExplorerKeys = new Set(["timeline", "journeys", "graph", "revelation", "collection", "timeexplorer", "calendar", "cards"]);
+const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(x.key)).map(x => ({ h: x.href, l: xt(x.key).title, s: xt(x.key).desc }));
 ---
-<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]}>
+<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]} home>
   <Fragment slot="head">
-    {DIVE_IS_LIVE && <link rel="preload" as="image" fetchpriority="high"
-      media="(max-width: 720px) and (max-resolution: 2dppx)"
-      href="https://dive.islam.museum/media/front/banner-1600.webp" />}
+    <InlineStyles css={landingCss} />
     <DoorTransition />
   </Fragment>
+  <MuseumArrival lang={lang} {discoveries} explorers={arrivalExplorers} />
+  <details slot="directory" class="museum-directory" id="museum-directory" open>
+    <script is:inline>
+      // Progressive disclosure: no-JS visitors retain the complete directory.
+      // Close before its children parse, without a frame of expanded content.
+      (() => {
+        const directory = document.currentScript?.parentElement;
+        if (directory instanceof HTMLDetailsElement) directory.open = false;
+      })();
+    </script>
+    <summary class="ui"><span>{T.museum.all}</span><span class="muted">{T.museum.all_note} · {T.footer.about} · {T.footer.resources}</span><MuseumArtCredit {lang} labelOnly /></summary>
+    <div class="wrap museum-directory-tools ui">
+      <nav aria-label={T.nav.search}><a class="arrival-read" href={`/${lang}/search/`}>{T.nav.search} <span aria-hidden="true">⌕</span></a></nav>
+      <MuseumArtCredit {lang} />
+    </div>
   <FestivityFront lang={lang} />
-  <section class="lhero" aria-labelledby="hero-title">
-    <Logo size={300} class="lhero-star" variant="mono" alt={T.name} />
+  <section class="lhero" aria-label={T.landing.eyebrow}>
     <div class="wrap" style="position:relative">
       <p class="eyebrow">{T.landing.eyebrow}</p>
-      <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>
       <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
       <HomeAnswers lang={lang} />
       {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
@@ -302,7 +351,10 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
   <FutureStrip lang={lang} />
   <ArtStrip lang={lang} />
   <GiftShop lang={lang} />
-  <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
+  <SiteFooter {lang} introPath={viewpointPath(lang, "curious")} introTitle={labelOf(intro, lang)} schoolLive home>
+    <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
+  </SiteFooter>
+  </details>
   <script src="../scripts/hijri-widget.ts"></script>
   <script src="../scripts/landing-random.ts"></script>
 </BaseLayout>

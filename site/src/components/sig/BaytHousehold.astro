@@ -316,6 +316,8 @@ const legendLines = [["child", V.lg_child], ["spouse", V.lg_spouse], ["sib", V.l
   .sgb-sw { display: inline-block; width: 18px; height: 6px; border-radius: 3px; background: var(--gc); }
   .sgb-g { font: inherit; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--fg); cursor: pointer; }
   .sgb-g[aria-pressed="true"] { border-color: var(--gold-text); background: color-mix(in srgb, var(--gold) 22%, var(--card)); font-weight: 700; }
+  .sgb-gl { display: inline-flex; align-items: center; justify-content: center; min-inline-size: 44px; min-block-size: 44px; }
+  .sgb-gl:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
   .sgb-g:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
   .sgb-hint { margin: 0 0 .4rem; font-size: .88rem; }
   .sgb-swipe { display: none; margin: 0 0 .4rem; font-size: .85rem; }

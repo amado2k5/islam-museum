@@ -17,14 +17,32 @@
   --wing-words: #2d3748; --wing-living: #2a7b88; --wing-today: #335c67; --wing-made: #c5a059;
 }
 :root[data-theme="dark"] {
-  --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-  --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-  --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
+  --bg: #0b151c; --fg: #d7dfe0; --panel: #182f3b; --muted: #afbdc4; --line: #38505b;
+  --card: #12232d; --rule: #38505b;
+  --link: #acd4db; --focus: #d4bc89; --gold-text: #d3b778; color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-    --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-    --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
+    --bg: #0b151c; --fg: #d7dfe0; --panel: #182f3b; --muted: #afbdc4; --line: #38505b;
+    --card: #12232d; --rule: #38505b;
+    --link: #acd4db; --focus: #d4bc89; --gold-text: #d3b778; color-scheme: dark;
   }
+}
+
+/* White preserves the existing binary light/dark contract, including standalone galleries. */
+:root[data-theme="light"][data-surface="white"] { --bg: #fff; --card: #fff; --panel: #f4f4f1; --rule: #dddcd5; --line: #0a25332e; }
+:root[data-contrast="high"][data-theme], :root[data-contrast="high"] { --muted: var(--fg); --line: var(--fg); --edge: var(--fg); }
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Surfaces whose historical light styling used literal paper colors. Keep the
+   low-light pairing in both explicit and system dark modes, never in print. */
+@media screen {
+  :root[data-theme="dark"] .page-banner .author-chip.shia { background: #34262c; color: #e4aaa7; border-color: #ad7775; }
+  :root[data-theme="dark"] .page-banner .author-chip.shia .sect { color: #d3b778; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .page-banner .author-chip.shia { background: #34262c; color: #e4aaa7; border-color: #ad7775; }
+  :root:not([data-theme="light"]) .page-banner .author-chip.shia .sect { color: #d3b778; }
 }

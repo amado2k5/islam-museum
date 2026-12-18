@@ -64,7 +64,7 @@ const searchText = (i: (typeof sportItems)[number]) =>
 
 
     {paged.landing && (
-      <ol role="list" aria-label={G.trio_label} style="list-style:none;padding:0;margin:0 0 1.4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:var(--measure)">
+      <ol role="list" aria-label={G.trio_label} style="list-style:none;padding:0;margin:0 0 1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:8px;max-width:var(--measure)">
         {["furusiyya", "sibaha", "ramy"].map((slug) => {
           const n = namedSports.find((x) => x.id === `sport/${slug}`);
           return n ? (

@@ -58,11 +58,11 @@ const L = (x: { ar: string; en: string; ur?: string; fr?: string }) => (x[lang] 
 .fd-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
   border: 2px solid #c9a227; border-radius: 14px; padding: 28px; display: flex;
   flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; }
-.fd-front { background: #f8f1de; color: #1d3a6e; }
+.fd-front { background: var(--card); color: var(--fg); }
 .fd-back { background: #152c55; color: #f8f1de; transform: rotateY(180deg); }
 .fd-num { width: 56px; height: 56px; border-radius: 50%; background: #c9a227; color: #0a1428;
   display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 800; }
-.fd-hint { font-size: .85rem; opacity: .65; }
+.fd-hint { font-size: .85rem; color: var(--muted); }
 .fd-ref { color: #c9a227; }
 .fd-verify { color: #e8a13d; font-size: .85rem; }
 .fd-arrow { display: inline-block; }

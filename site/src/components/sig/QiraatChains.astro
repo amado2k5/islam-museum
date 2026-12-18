@@ -36,7 +36,7 @@ const died = (n: Node) => (n.data.died ? formatDate(n.data.died, lang).text : ""
 <style>
   .qc-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
   .qc-card { position: relative; padding: 18px 18px 14px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); border-block-start: 3px solid var(--gold, #c5a059); }
-  .qc-n { position: absolute; inset-block-start: 10px; inset-inline-end: 14px; font-size: 1.6rem; font-weight: 700; color: var(--gold, #c5a059); opacity: .55; font-variant-numeric: tabular-nums; }
+  .qc-n { position: absolute; inset-block-start: 10px; inset-inline-end: 14px; font-size: 1.6rem; font-weight: 700; color: var(--gold-text, #654a15); font-variant-numeric: tabular-nums; }
   .qc-card h3 { margin: 0 0 .2rem; font-size: 1.15rem; padding-inline-end: 2rem; }
   .qc-date { margin: 0 0 .5rem; font-size: .8rem; }
   .qc-line { margin: .45rem 0 0; line-height: 1.8; font-size: .95rem; }
