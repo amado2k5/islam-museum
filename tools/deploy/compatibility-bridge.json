@@ -20,11 +20,15 @@
     },
     "shell/page-tools.js": {
       "source": "site/public/shell/page-tools.js",
-      "sha256": "5f1c6b26bf99aadb1cfc0d4b9aeb66191902494f2eb28349d094978a4c3a7501",
-      "size": 4848,
-      "replaceable_sha256": [],
+      "sha256": "fa2cc3af476070e91f50c58c3086d42cd9b1f4b1470c16df7ec70a4d10ed63d0",
+      "size": 4991,
+      "replaceable_sha256": [
+        "5f1c6b26bf99aadb1cfc0d4b9aeb66191902494f2eb28349d094978a4c3a7501"
+      ],
       "allow_missing": true,
-      "reviewed_previous_commits": {},
+      "reviewed_previous_commits": {
+        "508aa5c455bf4a185dd98aaff007855d07243026": "5f1c6b26bf99aadb1cfc0d4b9aeb66191902494f2eb28349d094978a4c3a7501"
+      },
       "absent_in_previous_commits": [
         "0215714e2a9312314ff41aeb4ab4729fe99a046b",
         "7801e3554bb493488e80613727bf966731c9c4e9",
@@ -141,6 +145,62 @@
         "0215714e2a9312314ff41aeb4ab4729fe99a046b",
         "7801e3554bb493488e80613727bf966731c9c4e9",
         "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    },
+    "brand/museum-ink-knowledge.svg": {
+      "source": "site/public/brand/museum-ink-knowledge.svg",
+      "sha256": "4232e66bd5e6590b3f7aa1300828a4b5ec1fbfd47cc49d389361831caf1d7327",
+      "size": 2145,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71",
+        "508aa5c455bf4a185dd98aaff007855d07243026"
+      ]
+    },
+    "brand/museum-ink-trace.svg": {
+      "source": "site/public/brand/museum-ink-trace.svg",
+      "sha256": "0cc395d55480523666108c84ce99beae17e9365114933031683abad9b227359f",
+      "size": 2581,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71",
+        "508aa5c455bf4a185dd98aaff007855d07243026"
+      ]
+    },
+    "brand/museum-ink-thread.svg": {
+      "source": "site/public/brand/museum-ink-thread.svg",
+      "sha256": "fb40c540916ff9461cca92d12682b6668d98550e6c57c8227fc341982d3acd0e",
+      "size": 562,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71",
+        "508aa5c455bf4a185dd98aaff007855d07243026"
+      ]
+    },
+    "brand/museum-ink-LICENSE.txt": {
+      "source": "site/public/brand/museum-ink-LICENSE.txt",
+      "sha256": "1833b55414d413b07e5b4ea64710c2832ad4cb2a24484d30febdf992819b09ed",
+      "size": 4690,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71",
+        "508aa5c455bf4a185dd98aaff007855d07243026"
       ]
     }
   },

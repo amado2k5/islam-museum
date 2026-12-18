@@ -44,7 +44,7 @@ const config = {
   <link rel="stylesheet" href={`/shell/workbench.css?v=${assetVersion("workbench.css")}`} slot="head" />
   <PageHeader title={W.title} lede={W.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: W.title }]} crumbsLabel={T.entity.breadcrumb} />
 
-  <div class="wrap" style="padding-block:20px 30px">
+  <div class="wrap museum-browser-frame" style="padding-block:20px 30px">
     <p class="ui muted" data-wb-offline hidden role="status">{W.offline} <a href={`/${lang}/graph/`}>{W.open_constellation}</a></p>
 
     <div class="wb ui" data-workbench data-api={API} hidden data-pagefind-ignore>

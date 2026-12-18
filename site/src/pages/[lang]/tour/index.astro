@@ -12,7 +12,7 @@ const M = T.mytour;
 const payload = { remove: M.remove, empty: M.empty, items: M.items, copied: M.copied };
 ---
 <BaseLayout lang={lang} title={M.title} description={M.lede} path={`/${lang}/tour/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <h1>{M.title}</h1>
     <p style="font-size:1.15rem;max-width:var(--measure)">{M.lede}</p>
     <section class="tour" data-tour data-lang={lang} style="max-width:var(--measure)">

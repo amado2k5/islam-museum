@@ -54,16 +54,20 @@ describe("the university banner on the landing page", () => {
     expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
     expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
     expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
-    expect(landing).toMatch(/<details slot="directory" class="museum-directory" id="museum-directory">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/details>/);
+    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
   });
 
-  it("stands right below the arcade of doors, behind one switch", () => {
+  it("remains in the learning scene after the viewpoints, behind its release switch", () => {
     const landing = read("site/src/components/Landing.astro").replace(/\r\n/g, "\n");
     expect(landing).toContain('import UniversityFront from "./UniversityFront.astro";');
     // The website is deployed apart from the programme: the landing page offers the door only when the switch says the
     // programme is open, never to a holding page.
     expect(landing).toMatch(/^const UNIVERSITY_IS_LIVE = (true|false);$/m);
-    expect(landing).toMatch(/^ *<ViewpointArcade lang=\{lang\} \/>\n *\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}$/m);
+    const learning = landing.match(/<MuseumScene\b[^>]*id="museum-learning"[^>]*>([\s\S]*?)<\/MuseumScene>/);
+    expect(learning).not.toBeNull();
+    expect(learning![1]).toContain('{UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}');
+    expect(landing.indexOf('<ViewpointArcade lang={lang} />')).toBeLessThan(landing.indexOf(learning![0]));
+    expect(landing.match(/<UniversityFront\b/g)).toHaveLength(1);
   });
 
   it("in UAT it leads to the programme's UAT host, and the site Worker never serves the programme's folder", () => {

@@ -4,6 +4,9 @@ import PageTools from "../components/PageTools.astro";
 import MuseumAtmosphere from "../components/MuseumAtmosphere.astro";
 import "../styles/global.css";
 import "../styles/museum-ui.css";
+import "../styles/museum-layout.css";
+import "../styles/museum-inner-motion.css";
+import { innerMotionFor } from "../lib/museum-inner-motion";
 import { ui, WINGS, wingHref, ARABIC_SCRIPT, OG_LOCALE, type Lang, ALL_LANGS } from "../lib/i18n";
 import { SITE, byId, href, labelOf } from "../lib/graph";
 import { viewpointPath } from "../lib/viewpoints";
@@ -81,7 +84,7 @@ const EXPLORE = exploreGroups(lang);
     {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o).replace(/</g, "\\u003c")} />)}
     <slot name="head" />
   </head>
-  <body class:list={[kids ? "museum-kids" : "museum-shell", { "museum-home": home }]}>
+  <body class:list={[kids ? "museum-kids" : "museum-shell", { "museum-home": home }]} data-inner-motion={!kids && !home && innerMotionFor(path, lang) === "ground" ? "ground" : undefined}>
     {!kids && <MuseumAtmosphere />}
     <svg class="pattern" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
       <defs>

@@ -22,7 +22,7 @@ const at = duaOccasions.findIndex((x) => x.id === slug);
 const prev = duaOccasions[at - 1], next = duaOccasions[at + 1];
 ---
 <BaseLayout lang={lang} title={title} description={G.occasions.lede} path={`/${lang}/dua/occasion/${slug}/`}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/dua/`}>{G.title}</a> › {name}</nav>
     <section data-pagefind-body>
       <h1>{title} <span class="ui muted">· {num(o.items.length, lang)}</span></h1>

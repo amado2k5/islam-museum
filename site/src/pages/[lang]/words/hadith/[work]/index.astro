@@ -67,7 +67,7 @@ const title = fmt(H.collection_title, { name: labelOf(workNode, lang) });
     crumbsLabel={T.entity.breadcrumb}
     wing="words"
   />
-  <div class="wrap" style="padding-block:20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:20px" data-pagefind-ignore>
     {sunnahCollection(work) && <p class="ui" style="margin:0 0 16px"><a class="chip" href={sunnahCollection(work)} rel="noopener">{T.hadith.on_sunnah} ↗</a></p>}
     {kitabs.length > 0 ? (
       <ol class="grid-cards" style="list-style:none;margin:0;padding:0">

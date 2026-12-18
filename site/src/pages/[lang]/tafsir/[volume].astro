@@ -30,7 +30,7 @@ const belongs = (() => {
 })();
 ---
 <BaseLayout lang={lang} title={labelOf(node, lang)} description={summaryOf(node, lang)} path={`/${lang}/tafsir/${node.id.replace("work/", "")}/`}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <section data-pagefind-body>
       <p class="ui"><a href={`/${lang}/tafsir/`}>{X.back}</a></p>
       <h1>{labelOf(node, lang)}</h1>

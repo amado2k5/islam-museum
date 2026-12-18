@@ -218,10 +218,29 @@ class CompatibilityBridgeTests(unittest.TestCase):
     def test_bridge_replaces_only_reviewed_old_bytes_and_adds_expected_files(self):
         (self.dist/'index.html').write_bytes(b'old HTML');(self.dist/'_headers').write_bytes(b'old headers')
         report=r.install_bridge(self.plan(),self.dist)
-        self.assertEqual(len(report['files']),10)
+        self.assertEqual(len(report['files']),14)
         for path in r.BRIDGE_PATHS:self.assertEqual((self.dist/path).read_bytes(),('new:'+path).encode())
         self.assertEqual((self.dist/'index.html').read_bytes(),b'old HTML');self.assertEqual((self.dist/'_headers').read_bytes(),b'old headers')
         self.assertTrue(all(not x['changed'] for x in r.install_bridge(self.plan(),self.dist)['files'].values()))
+    def test_every_new_ornament_and_licence_is_required_in_workflow_source(self):
+        for path in ['brand/museum-ink-knowledge.svg', 'brand/museum-ink-trace.svg', 'brand/museum-ink-thread.svg', 'brand/museum-ink-LICENSE.txt']:
+            with self.subTest(path=path):
+                src=self.workflow/'site/public'/path;body=src.read_bytes();src.unlink()
+                with self.assertRaises(r.ContractError):self.plan()
+                self.assertFalse((self.dist/'shell/page-tools.js').exists())
+                src.write_bytes(body)
+    def test_unreviewed_ornament_or_licence_bytes_are_not_overwritten(self):
+        for path in ['brand/museum-ink-knowledge.svg', 'brand/museum-ink-trace.svg', 'brand/museum-ink-thread.svg', 'brand/museum-ink-LICENSE.txt']:
+            with self.subTest(path=path):
+                dest=self.dist/path;dest.write_bytes(b'unknown unreviewed artifact')
+                with self.assertRaises(r.ContractError):self.plan()
+                self.assertEqual(dest.read_bytes(),b'unknown unreviewed artifact')
+                self.assertFalse((self.dist/'shell/page-tools.js').exists())
+                dest.unlink()
+    def test_omitting_licence_from_manifest_fails_before_mutation(self):
+        del self.manifest['files']['brand/museum-ink-LICENSE.txt']
+        with self.assertRaises(r.ContractError):self.plan()
+        self.assertFalse((self.dist/'shell/page-tools.js').exists())
     def test_unreviewed_artifact_hash_fails_before_any_mutation(self):
         (self.dist/'shell/shell.js').write_bytes(b'unreviewed')
         with self.assertRaises(r.ContractError):self.plan()
@@ -256,6 +275,13 @@ class CheckedInCompatibilityTests(unittest.TestCase):
         # Fixture identity only; the approved workflow supplies its actual SHA.
         plan=r.plan_bridge(repo,repo/'site/public',manifest,'0'*40)
         self.assertEqual(set(plan['files']),r.BRIDGE_PATHS)
+    def test_outlined_words_keep_the_bundled_font_licence(self):
+        public=Path(__file__).resolve().parents[2]/'site/public/brand'
+        licence=(public/'museum-ink-LICENSE.txt').read_text()
+        self.assertIn('Copyright 2010-2022 The Amiri Project Authors',licence)
+        self.assertIn('SIL OPEN FONT LICENSE Version 1.1',licence)
+        for name in ['museum-ink-knowledge.svg','museum-ink-trace.svg']:
+            self.assertIn('museum-ink-LICENSE.txt',(public/name).read_text())
     def test_verified_bootstrap_bytes_and_complete_file_manifest(self):
         data=Path(__file__).with_name('retained-astro-bootstrap.zip').read_bytes()
         self.assertEqual(r.sha(data),'5c2c6d870eb833c71e41ea9532ef274fa74fdc83cd226f60187072fe3ac40dd1')

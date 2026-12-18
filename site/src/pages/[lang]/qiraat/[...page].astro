@@ -58,7 +58,7 @@ const searchText = (i: (typeof qiraatItems)[number]) =>
   ].filter(Boolean).join(" ");
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={G.lede} path={paged.path}>
-  <div class="wrap qr" style="padding-block:10px 20px">
+  <div class="wrap qr museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {G.title}</nav>
     <div data-pagefind-body={paged.landing || undefined}>
       <header class="qr-hero">

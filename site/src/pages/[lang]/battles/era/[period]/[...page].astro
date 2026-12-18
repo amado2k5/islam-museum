@@ -31,7 +31,7 @@ const searchText = (n: Node) => [n.label.ar, n.label.en, n.label.ur].filter(Bool
 const tagOf = (n: Node) => (n.periods.includes("period/prophetic-era") ? (isGhazwa(n) ? B.ghazwa_tag : B.sariya_tag) : null);
 ---
 <BaseLayout lang={lang} title={`${eraLabel} — ${B.title}`} description={B.lede} path={pageUrl(pageNo)}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/battles/`}>{B.title}</a> › {eraLabel}</nav>
     <div data-pagefind-body={pageNo === 1 || undefined}>
       <h1>{eraLabel}</h1>

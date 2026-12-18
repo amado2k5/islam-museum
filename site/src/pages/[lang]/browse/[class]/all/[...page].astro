@@ -43,7 +43,7 @@ const range = fmt(P.range, { from: num(from + 1, lang), to: num(from + items.len
 ---
 <BaseLayout lang={lang} title={title} description={T.browse.lede} path={url(groupId, pageNo)} alternates={alternates}>
   <PageHeader title={title} lede={range} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.browse.title, href: `/${lang}/browse/` }, { label: T.class[cls], href: base }, { label: letter(group) }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px" data-pagefind-ignore>
     <nav aria-label={T.hall.index_title} class="ui" style="margin:0 0 1rem">
       <ul style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
         {groups.map((g) => <li>{g.id === groupId

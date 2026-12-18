@@ -25,7 +25,7 @@ const arrow = lang === "en" ? " → " : " ← ";
 ---
 <BaseLayout lang={lang} title={J.title} description={J.lede} path={`/${lang}/journeys/`}>
   <PageHeader title={J.title} lede={J.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: J.title }]} crumbsLabel={T.entity.breadcrumb} wing="place" />
-  <div class="wrap" style="padding-block:24px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px">
     <p class="panel ui" style="max-width:var(--measure)" data-pagefind-ignore>{fmt(J.status, { n: num(listed, lang), k: num(groups.length, lang) })}</p>
     <JourneysMap lang={lang} />
     <nav aria-label={J.title} class="ui" style="margin:0 0 1rem" data-pagefind-ignore>

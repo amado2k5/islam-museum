@@ -55,7 +55,7 @@ const corpusNote = (c: string) => (N.corpora?.[c]?.note ?? "");
 const corpusTitle = (c: string) => (N.corpora?.[c]?.title ?? c);
 ---
 <BaseLayout lang={lang} title={N.title} description={N.lede} path={`/${lang}/i3lam/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <p class="ui" style="display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:8px 16px;margin:0 0 1rem"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>{N.badge}</p>
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {N.title}</nav>
     <div data-pagefind-body>

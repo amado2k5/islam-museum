@@ -33,7 +33,7 @@ const last = Math.max(...stops.map((s) => s.walk));
       <p class="gt-count" data-gt-hanging={hangingOff}>{fmt(G.complete_count, { n: num(hangingOff, lang) })}</p>
       <p class="page-lede">{fmt(G.complete_lede, { s: num(stops.length, lang) })}</p>
     </PageHeader>
-    <div class="wrap gt-complete">
+    <div class="wrap gt-complete museum-browser-frame">
       <GrandTourRibbon lang={lang} walk={last} done />
       <p class="ui gt-visited" data-gt-visited data-tpl={G.visited} data-total={stops.length} hidden></p>
       <section aria-labelledby="gt-route">

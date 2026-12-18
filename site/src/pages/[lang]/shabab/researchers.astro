@@ -27,7 +27,7 @@ const coming = [
 const crumbLabel = lang === "ar" ? "مسار التنقل" : "breadcrumb";
 ---
 <BaseLayout lang={lang} title={band.name} description={S.sb_researchers_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px" data-pagefind-ignore>
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px" data-pagefind-ignore>
     <nav class="ui muted no-print" aria-label={crumbLabel}><a href={`/${lang}/shabab/`}>{S.sb_title}</a> › {band.name}</nav>
     <section class="edu-hero">
       <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{S.sb_researchers_ages}</p>

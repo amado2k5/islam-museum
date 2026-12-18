@@ -15,7 +15,7 @@ const path = `/${lang}/learn/shelf/`;
 const payload = { remove: E.sh_remove, empty: E.sh_empty, count: E.sh_count, copied: E.sh_copied };
 ---
 <BaseLayout lang={lang} title={E.sh_title} description={E.sh_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › {E.sh_title}</nav>
     <h1>{E.sh_title}</h1>
     <p style="font-size:1.1rem;max-width:var(--measure)">{E.sh_lede}</p>

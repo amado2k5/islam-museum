@@ -45,7 +45,7 @@ const crumbs = [{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title
   <link rel="stylesheet" href={`/shell/graph-views.css?v=${assetVersion("graph-views.css")}`} slot="head" />
   <PageHeader title={title} lede={lede} crumbs={crumbs} crumbsLabel={T.entity.breadcrumb} />
 
-  <div class="wrap" style="padding-block:20px 30px">
+  <div class="wrap museum-browser-frame" style="padding-block:20px 30px">
     {meta && (
       <Fragment>
         <p class="ui muted" data-gv-offline hidden role="status">{V.offline} <a href={`/${lang}/graph/`}>{V.open_constellation}</a></p>

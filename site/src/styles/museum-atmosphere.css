@@ -16,7 +16,7 @@
 [data-atmosphere="screen"] .museum-shell .page-banner::before { background-size: 90px; }
 [data-atmosphere="vault"] .museum-shell .page-banner::before { background-size: 300px; }
 .museum-art-credits { display: inline-flex; align-items: center; font-size: .7rem; }
-.museum-art-credit { display: none; align-items: center; min-height: 44px; color: var(--muted); text-underline-offset: .2em; }
+.museum-art-credit { display: none; align-items: center; min-height: 44px; color: var(--link); text-underline-offset: .2em; }
 :root:not([data-atmosphere]) .credit-arcade, [data-atmosphere="arcade"] .credit-arcade,
 [data-atmosphere="vault"] .credit-vault, [data-atmosphere="court"] .credit-court,
 [data-atmosphere="screen"] .credit-screen { display: inline-flex; }
@@ -43,3 +43,54 @@
 :root:not([data-effects="reduced"]):not([data-contrast="high"]) .museum-atmosphere-art { background-image: var(--museum-art); }
 :root:is([data-effects="reduced"], [data-contrast="high"]) .museum-architecture { mask-image: none; }
 @media (prefers-reduced-motion: reduce), (forced-colors: active), print { .museum-atmosphere { display: none; } .museum-atmosphere-art { background-image: none !important; } .museum-architecture { mask-image: none !important; } }
+
+/* Owner sketch, 18 December: original pen strokes continue around the room's
+   edges. The complete words علم (knowledge) and أثر (trace) use existing Amiri
+   outlines. They are contemporary interface ornament, never a historical text.
+   Decorative paint does not take layout space or receive pointer/focus events. */
+:root { --museum-ink: #9c753b; --museum-ink-strength: .55; }
+:root[data-atmosphere="court"] { --museum-ink: #54786a; }
+:root[data-atmosphere="vault"] { --museum-ink: #6c788d; }
+:root[data-atmosphere="screen"] { --museum-ink: #97754f; }
+:root[data-theme="dark"] { --museum-ink: #a58b61; --museum-ink-strength: .32; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --museum-ink: #a58b61; --museum-ink-strength: .32; }
+}
+.arrival-room { position: relative; isolation: isolate; }
+.arrival-room::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: var(--museum-ink); opacity: var(--museum-ink-strength);
+  mask: url('/brand/museum-ink-thread.svg') center / 100% 100% no-repeat;
+}
+.museum-shell :is(.arrival-board, .arrival-desk)::after {
+  content: ""; position: absolute; pointer-events: none;
+  inline-size: 12.5rem; block-size: 3rem;
+  background: var(--museum-ink); opacity: var(--museum-ink-strength);
+  mask: url('/brand/museum-ink-knowledge.svg') center / contain no-repeat;
+}
+.museum-shell .arrival-board::after { inset-block-start: -1.75rem; inset-inline-end: 1.5rem; }
+.museum-shell .arrival-desk::after { inset-block-end: -1.25rem; inset-inline-start: 1.5rem; mask-image: url('/brand/museum-ink-trace.svg'); }
+/* Compact entrances keep the thin thread; the taller writing needs real space
+   around a frame and must never compete with the entrance's no-scroll layout. */
+@media (max-width: 1100px), (max-height: 849px) {
+  .museum-shell :is(.arrival-board, .arrival-desk)::after { content: none; mask-image: none; }
+}
+@media (max-width: 600px) { .arrival-room::before { mask-image: none; display: none; } }
+:root:is([data-effects="reduced"], [data-contrast="high"], [data-view="tv"]) .arrival-room::before,
+:root:is([data-effects="reduced"], [data-contrast="high"], [data-view="tv"]) .museum-shell :is(.arrival-board, .arrival-desk)::after {
+  content: none; mask-image: none; display: none;
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active), print {
+  .arrival-room::before, .museum-shell :is(.arrival-board, .arrival-desk)::after { content: none; mask-image: none; display: none; }
+}
+
+/* The entrance shares the same manuscript edge with the following scene. */
+.arrival-wing-doors { position: relative; isolation: isolate; }
+.arrival-wing-doors::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-thread.svg') center / 100% 100% no-repeat; }
+.arrival-wing-door:first-child::after, .arrival-wing-door:last-child::after { content: ""; position: absolute; pointer-events: none; inline-size: 12.5rem; block-size: 3rem; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-knowledge.svg') center / contain no-repeat; }
+.arrival-wing-door:first-child::after { inset-block-start: -1.75rem; inset-inline-start: 1rem; }
+.arrival-wing-door:last-child::after { inset-block-end: -1.25rem; inset-inline-end: 1rem; mask-image: url('/brand/museum-ink-trace.svg'); }
+@media (max-width: 1100px), (max-height: 849px) { .arrival-wing-door:first-child::after, .arrival-wing-door:last-child::after { content: none; mask-image: none; } }
+:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .arrival-wing-doors::before,
+:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .arrival-wing-door::after { content: none; mask-image: none; display: none; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active), print { .arrival-wing-doors::before, .arrival-wing-door::after { content: none; mask-image: none; display: none; } }

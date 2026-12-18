@@ -2,7 +2,7 @@
 bump: minor
 ---
 ### Added
-- A compact museum entrance brings search, six discovery doors and fresh, locally selected stories together, with visitor-controlled transitions and a route to the complete museum.
+- A compact museum entrance brings search and ten direct doors together, followed by fresh, locally selected stories and native scrolling scenes through the complete museum.
 - White appearance, optional reduced visual effects and an explicit television display complement the existing light/dark and accessibility choices.
 - Capability-based page tools offer fullscreen, sharing, copying, printing and local screenshot capture where the browser supports them.
 - Credited existing artwork and original architectural frame details vary between visits while remaining still during reading and restoring on Back navigation.
@@ -13,19 +13,19 @@ bump: minor
 - Dark mode extends low-light surfaces to reading panels, quizzes, menus and interactive components.
 - On data-saving or very slow connections, the collection viewer requests original-resolution photographs when visitors inspect a detail; previews and source links remain available.
 - Engineering documentation identifies the authoritative component, stylesheet, prose, translation, shell and learner-storage boundaries for future changes.
-- Continuous, credited architectural backgrounds replace inset image rectangles; dark mode keeps the imagery subdued. Complete existing excerpts, explicit timeline/story actions and a clearer whole-museum disclosure improve the entrance.
+- Continuous, credited architectural backgrounds replace inset image rectangles; dark mode keeps the imagery subdued. Complete existing excerpts, explicit timeline/story actions and native continuation links improve the entrance.
 
 ### Fixed
 - Menu-group text uses the accessible gold text color on light surfaces. Appearance choices and deep fragment targets remain available through navigation and disclosure changes.
 - URL updates in museum explorers preserve other components' history state, including the entrance selection restored when returning from a record.
-- Keyboard focus survives compact-menu changes and the first discovery; repeated print-preview events restore the original directory state. Expanded searches have distinct landmark names.
+- Keyboard focus survives compact-menu changes and the first discovery; cached older pages restore their directory state after repeated print-preview events. Expanded searches have distinct landmark names.
 - Client-created learning cards and garden details receive their component styles, including focus and reduced-motion presentation.
 - Record headings keep bilingual names together, identify the current breadcrumb and present associated places without implying an unsupported travel sequence. Complete summaries remain visible in naturally sized banners.
-- Without JavaScript, the complete homepage directory starts open and the header stays in normal flow so native fragment headings remain visible. Enhanced visits retain the compact entrance.
+- Without JavaScript, every homepage scene remains visible and the header stays in normal flow so native fragment headings remain visible.
 - Compact page tools scroll their focused control fully into view. Collection printing uses readable paper colors in every appearance and restores the screen presentation afterwards.
 - Entrance shortcuts, featured links and learning controls change text and surface colors together, preventing a bright or unreadable flash when visitors switch appearance.
 - Compact desktop spacing accommodates long Arabic discovery combinations without shrinking text. Enlarged-text menus remain above the record's fixed exploration controls and fit the actual available viewport height.
-- The homepage's illustration badge remains visible, with its credit link in the expanded directory rather than nested inside the disclosure button.
+- The homepage's illustration credit follows the selected background and stays an ordinary link in the entrance's continuation row.
 - The connections graph exposes its interactive nodes as a labeled group instead of treating the whole explorer as one image.
 - Closing a nested preference or language panel with Escape no longer prevents a second Escape from closing the compact navigation.
 - Sport chart links retain their proportional data marks and destinations within larger keyboard and touch targets.

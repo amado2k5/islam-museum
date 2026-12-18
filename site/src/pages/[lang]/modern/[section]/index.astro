@@ -33,7 +33,7 @@ const lede = M.section_ledes?.[section] ?? "";
 const compact = entries.length > 300;
 ---
 <BaseLayout lang={lang} title={`${sectionLabel(section, lang)} · ${M.title}`} description={lede || M.lede} path={`${base}/${section}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`${base}/`}>{M.title}</a> › {sectionLabel(section, lang)}</nav>
     <div data-pagefind-body>
       <p class="ui" style="color:var(--gold-text);margin:0 0 .2rem">{M.title}</p>

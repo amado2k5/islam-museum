@@ -24,7 +24,7 @@ for (const n of pathways()) byGrade.set(n.data.curriculum.grade, [...(byGrade.ge
 const grades = [...byGrade.keys()].sort((a, b) => Number(a) - Number(b));
 ---
 <BaseLayout lang={lang} title={E.th_title} description={E.th_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › {E.teachers_title}</nav>
     <h1>{E.th_title}</h1>
     <p style="font-size:1.1rem;max-width:var(--measure)">{E.th_lede}</p>

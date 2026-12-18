@@ -26,7 +26,7 @@ if (companions.ten.length !== companions.tenListed) throw new Error(`companions:
 const facet = (path: string, id: string, n: number, text = label(id)) => ({ path, text, n });
 ---
 <BaseLayout lang={lang} title={C.title} description={C.lede} path={`${base}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {C.title}</nav>
     <div data-pagefind-body>
       <h1>{C.title}</h1>

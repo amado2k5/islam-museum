@@ -50,7 +50,7 @@ const groups: { key: keyof typeof S; title: string }[] = [
 ];
 ---
 <BaseLayout lang={lang} title={`${n.label.ar} — ${label(n)}`} description={summaryOf(n, lang)} path={`/${lang}/asma/${n.slug}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/asma/`}>{A.title}</a> › {n.label.ar}</nav>
     <div data-pagefind-body>
       <header style="text-align:center;padding-block:1rem 1.5rem">

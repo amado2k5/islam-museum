@@ -13,7 +13,7 @@ const T = ui(lang);
 const C = T.companions;
 ---
 <BaseLayout lang={lang} title={`${title} · ${C.title}`} description={note} path={path}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/companions/`}>{C.title}</a> › {title}</nav>
     <div data-pagefind-body>
       <h1>{title}</h1>

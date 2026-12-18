@@ -86,7 +86,7 @@ const PG = (ui(lang) as any).paged;
 const dash = (v: any) => (v === undefined || v === null || v === "" ? "—" : String(v));
 ---
 <BaseLayout lang={lang} title={isBookSub ? `${T.title} · ${T.books}${booksPage > 1 ? ` · ${booksPage}` : ""}` : isWebSub ? `${T.title} · ${T.web}${webPage > 1 ? ` · ${webPage}` : ""}` : T.title} description={T.lede} path={isBookSub ? booksUrl(booksPage) : isWebSub ? webUrl(webPage) : `/${lang}/references/`}>
-  <div class="wrap" style="padding-block:10px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px" data-pagefind-ignore>
     <h1>{T.title}</h1>
     <p style="font-size:1.2rem;max-width:var(--measure)">{T.lede}</p>
 

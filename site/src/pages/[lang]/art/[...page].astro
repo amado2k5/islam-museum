@@ -23,7 +23,7 @@ const labelFor = (i: (typeof items)[number]) => i.label[lang as "ar" | "en"] ?? 
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={T.art.lede} path={paged.path}>
   <PageHeader title={T.art.title} lede={T.art.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.art.title }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px">
     <p class="panel ui">{T.art.disclaimer}</p>
     {items.length === 0 ? <p class="panel ui">{T.art.empty}</p> : paged.sections.map((g) => (
       <section aria-labelledby={`t-${g.id}`} style="margin-top:32px">

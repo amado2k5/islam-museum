@@ -5,9 +5,8 @@ name: School checks
 # no artifact, reads no secret and deploys nothing. Releasing the school is the founder's step, taken by hand
 # (school-deploy-uat.yml, school-deploy.yml).
 #
-# It runs only for the school's own paths, so a change to the website, the games, DIVE or the open-learning programme
-# never starts it, and it starts none of theirs. A change to school/docs/ alone starts nothing: the documents are read
-# by people, not by a check.
+# It runs for the school's own paths and the exact shared/page-tools input used by both education apps.
+# Unrelated museum, games, DIVE and University changes do not start it. School/docs-only changes remain excluded.
 on:
   pull_request:
     paths:
@@ -33,7 +32,7 @@ jobs:
     # All browser assertions, both projects and the subsequent host tests remain required.
     timeout-minutes: 300
     steps:
-      # Only the school's own folders are checked out, with the two museum folders its Qur'an snapshot is verified
+      # Only the school, its shared page-tool input and host are checked out, with the two museum folders its Qur'an snapshot is verified
       # against (school/tools/snapshot-quran.mjs reads them from git and changes nothing) and the workflow files the
       # host's tests read. Nothing later in the job talks to GitHub, so the token is not kept.
       - uses: actions/checkout@v7

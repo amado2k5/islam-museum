@@ -26,7 +26,7 @@ const cards = [
   <link rel="stylesheet" href={`/shell/graph-views.css?v=${assetVersion("graph-views.css")}`} slot="head" />
   <PageHeader title={V.title} lede={V.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: V.title }]} crumbsLabel={T.entity.breadcrumb} />
 
-  <div class="wrap" style="padding-block:20px 30px" data-pagefind-body>
+  <div class="wrap museum-browser-frame" style="padding-block:20px 30px" data-pagefind-body>
     <p class="ui muted">{V.hub_note} <a href={`/${lang}/graph/`}>{V.open_constellation}</a></p>
     <p class="ui gv-powered">
       {V.powered_by}

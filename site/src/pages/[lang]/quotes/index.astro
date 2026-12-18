@@ -108,7 +108,7 @@ const initial = (s: string) => [...s][0] ?? "";
 <BaseLayout lang={lang} title={Q.title} description={Q.lede} path={`/${lang}/quotes/`}>
   <PageHeader title={Q.title} lede={Q.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: Q.title }]} crumbsLabel={T.entity.breadcrumb} />
 
-  <div class="wrap qex" style="padding-block:12px 32px">
+  <div class="wrap qex museum-browser-frame" style="padding-block:12px 32px">
     <div data-pagefind-body>
       <p class="panel ui" style="max-width:var(--measure)">{status}</p>
       <p class="muted" style="max-width:var(--measure)">{Q.evidence_note}</p>

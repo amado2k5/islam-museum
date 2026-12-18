@@ -17,7 +17,7 @@ const path = pathwayQuizPath(lang, n);
 const alternates = Object.fromEntries(ALL_LANGS.map((l) => [l, pathwayQuizPath(l, n)]));
 ---
 <BaseLayout lang={lang} title={`${E.cq_title}: ${labelOf(n, lang)}`} description={E.cq_lede} path={path} alternates={alternates}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › <a href={`/${lang}/learn/teachers/`}>{E.teachers_title}</a> › <a href={pathwayPath(lang, n)}>{labelOf(n, lang)}</a></nav>
     <h1 style="margin-bottom:.4rem">{E.cq_title}</h1>
     <p class="ui muted" style="margin:0 0 .9rem">{labelOf(n, lang)}</p>

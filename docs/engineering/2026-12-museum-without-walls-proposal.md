@@ -11,34 +11,44 @@ before changes. Work is isolated on `codex/museum-without-walls-redesign`.
 
 ## Product behavior
 
-The museum entrance presents a genuine search form, six curated doors, a small
-data-backed explorer and a discovery desk. The official logo remains in the header;
-the central space belongs to useful content, following the owner's later direction.
-The desk uses bounded existing record pools,
-with visitor-initiated changes and normal links to full records and explorers.
-Daily calendar content retains its existing calendar logic. Nothing rotates on
-a timer while a visitor reads. Browser Back retains the selected discovery.
+The museum entrance presents a genuine search form and ten direct doors: the
+nine established wings and **All explorers and browsers**, linking to the existing
+`#explore` directory. This records the owner's subsequent explicit choice of the
+tenth destination. The official logo remains in the header. A small data-backed
+chronology and discovery desk occupy the following native scrolling scene, with
+visitor-initiated changes and normal links to full records and explorers. Daily
+calendar logic remains intact. Nothing rotates on a timer while a visitor reads;
+Back retains the visited selection.
 
-The default, unexpanded entrance targets no vertical scrolling at 1280×720,
-1366×768, 1440×900 and larger desktop sizes, in all seven languages. This is a
-composition requirement, not a clipping rule. Small/short screens, enlarged text,
-zoom, long labels and expanded content retain normal vertical reflow. No global
-overflow lock, fixed text height, essential-label ellipsis or forced autoplay.
+The entrance's useful content and onward cue target the first viewport at
+1280×720, 1366×768 and larger ordinary desktop sizes in all seven languages.
+The owner's later direction expressly allows scrolling through successive
+sections; the full document therefore extends below the first screen. Small or
+short screens, zoom, large text and long labels retain natural vertical reflow.
+No overflow lock, fixed text height, essential-label ellipsis or forced autoplay.
 
-All existing homepage modules remain server-rendered inside a native disclosure.
-The original full footer is inside the same whole-museum disclosure;
-inner pages retain their full footer. Fragment navigation opens ancestor
-disclosures. Search, nine wings, all 100 Explore destinations, additional homepage
-destinations, language alternates, accessibility controls and independent
-programme release switches remain intact.
+All original homepage modules are server-rendered in the continuous native
+`#museum-directory` sequence. Clickable continuation cues and ordinary scrolling
+reach the same sections. The full footer remains after `main`, with its native
+contentinfo landmark. Existing fragments, search, all nine wings, all 100 Explore
+destinations, additional homepage links, translations and accessibility controls
+remain available. The owner explicitly enabled the School header button beside
+Open Islamic Education; independent application release contracts remain intact.
+
+The later art direction permits a fresh palette, wider compositions, complete
+calligraphic words at edges, and use-case-specific motion. The former palette and
+closed-directory layout in the supplied reference are not binding. Maps, cameras,
+fullscreen stages, source text and reading controls retain stable interaction
+surfaces. Motion and decorative detail remain optional enhancements.
 
 ## Presentation architecture
 
 - `museum-theme.css` remains the semantic palette and official font authority.
 - `museum-ui.css` is the scoped shared presentation layer; it does not resize
   map/canvas/SVG interactive stages or replace their behavior.
-- `MuseumArrival.astro`, `museum-arrival.css` and `museum-arrival.ts` own only the
-  compact entrance. They do not become an application router or data source.
+- `MuseumArrival.astro` and `MuseumWingDoors.astro` own the first-screen entrance.
+  `VisitDiscovery.astro` retains the existing selection client; `MuseumScene.astro`
+  owns native continuation cues. None becomes an application router or data source.
 - `Landing.astro` assembles existing components and bounded graph-derived pools.
 - `BaseLayout.astro` retains metadata, alternate links, structured data, font
   loading, native navigation and the cached shell script.

@@ -11,14 +11,17 @@ The owner's scope and preservation requirements are recorded in
 | Concern | Source | Contract |
 |---|---|---|
 | Main navigation, language alternates, metadata and preferences before paint | `site/src/layouts/BaseLayout.astro` | Preserve canonical/hreflang/JSON-LD and every menu destination; retain separate programme release switches. |
-| Complete footer and institutional/resource links | `site/src/components/SiteFooter.astro` | Inner pages render it directly; the homepage includes it inside the whole-museum disclosure. Never shorten its destination list to obtain a compact entrance. |
-| Homepage assembly and original museum modules | `site/src/components/Landing.astro` | Original sections and anchors stay server-rendered inside `#museum-directory`; hash navigation and print reveal them. |
-| Compact welcome, search, discovery and six doors | `MuseumArrival.astro`, `museum-arrival.css`, `museum-arrival.ts` | Natural flow; no document overflow lock, essential-label clipping or automatic carousel. |
+| Complete footer and institutional/resource links | `site/src/components/SiteFooter.astro` | Inner pages render it directly; the homepage uses BaseLayout’s after-main slot. Keep its unique `museum-footer` ID and full destination list. |
+| Homepage assembly and original museum modules | `site/src/components/Landing.astro` | Original sections and anchors stay server-rendered in the native `#museum-directory` sequence, with no disclosure gate. |
+| First-screen welcome, search and ten doors | `MuseumArrival.astro`, `MuseumWingDoors.astro`, `museum-arrival.css` | Nine existing wings plus a tenth native `#explore` link. Use `WINGS`/`wingHref`; never invent a tenth data wing. |
+| Native home scenes and continuation cues | `MuseumScene.astro`, `museum-sequence.css` | Ordinary vertical document flow; optional CSS view-timeline depth. No wheel interception, forced snapping, hidden scenes or essential text clipping. |
+| Visit discovery and compact chronology | `VisitDiscovery.astro`, `museum-arrival.ts` | Visitor-initiated changes and native record links; preserve selection and history, without an automatic carousel. |
 | Small real explorer on arrival | `ArrivalExplorer.astro` | Project only selected sourced moments from `lib/explorer.ts`; dates use the existing formatter and retain uncertainty. The list is selected moments, not a complete or proportional chronology. |
 | Record content, sources, reading levels and related records | `site/src/layouts/EntityLayout.astro` and its existing child components | Keep all record fields, citations, bibliography, reading controls and onward links. |
 | Semantic colors and typography | `site/src/styles/museum-theme.css` | Text uses semantic text tokens. Decorative gold is not a text color on light surfaces. |
+| Fluid inner-page composition and readable context | `site/src/styles/museum-layout.css`, `EntityLayout.astro` | Fill the available page width while preserving the existing prose measure, DOM order, IDs and native controls. Keep original diagram/camera geometry. |
 | Shared museum presentation | `site/src/styles/museum-ui.css` | Scope to the museum shell. Do not globally resize interactive SVGs, canvases or camera stages. |
-| Visit artwork and frame details | `MuseumAtmosphere.astro`, `MuseumArtCredit.astro`, `museum-atmosphere.css` | Allowlisted non-lettered architecture grounds, visible illustration credits, decorative colors only; one stable setting per visit. |
+| Visit artwork and frame details | `MuseumAtmosphere.astro`, `MuseumArtCredit.astro`, `museum-atmosphere.css` | Allowlisted architecture grounds, complete ornamental words, visible illustration credits and one stable setting per visit. Never apply decorative filters to the official logo. |
 | Appearance, motion, text size, television and menu behavior | `A11yPrefs.astro`, `site/src/shell/shell.js` | Preserve existing preference keys, keyboard operation and root language redirect behavior. |
 | Fullscreen, share, copy, print and local screenshot tools | `PageTools.astro`, `page-tools.css`, `site/src/shell/page-tools.js` | Capability detection and explicit visitor actions; never request capture permission on page load. |
 | School/University shared page utilities | `shared/page-tools/`, `tools/build-museum-shell.mjs`, each app's existing shell/client/style and seven dictionaries | Generate runtime/style/labels from museum owners; bundle locally with each app. Preserve privacy, offline manifests and existing print/export/Explorer actions. |
@@ -37,22 +40,31 @@ duplicating dates, geography, search or graph logic in the entrance.
 
 ## Composition and reading order
 
-The first screen offers useful choices: a genuine GET search, a small interactive
-explorer, a complete record title and summary preview, and six direct doors.
-The official logo is deliberately small in the header. Do not restore a large
-central emblem or replace useful content with a branding panel.
+The first screen offers a genuine GET search and ten direct doors: the nine
+established museum wings followed by **All explorers and browsers**. The tenth
+link goes to the existing `#explore` directory. It is not a new graph class or wing.
+The official logo remains small in the header. The central space belongs to useful
+content, rather than a branding panel.
 
-The ordinary desktop composition targets 1280×720, 1366×768 and larger viewports
-with the whole-museum disclosure closed. Test every bounded discovery/explorer
-combination, not a few lucky random selections. Large text, short screens,
-mobile, text spacing and expanded panels must grow naturally. DOM order is the
-keyboard and reading order. Do not visually reorder interactive controls away
-from that order. Keep complete titles and usable target sizes rather than using
-ellipsis or tiny type to satisfy the viewport target.
-At compact desktop heights, reduce the entrance's outer padding and inter-row
-gaps before touching reading type or target sizes. The header's stacking layer
-must remain above the fixed record exploration bar, including at native browser
-zoom when a compact navigation menu opens over that bar.
+The owner's later scrolling requirement replaces the closed whole-museum gate.
+At 1280×720, 1366×768 and larger ordinary desktop sizes, the entrance's search,
+ten complete labels/descriptions and onward cue should fit the first viewport.
+**The full document is intentionally taller than the viewport.** Do not reuse the
+old assertion that the complete document has no vertical scrollbar. Scrolling
+continues into the chronology/discovery scene, then existing pathways, learning,
+calendar, wings, explorers and other original modules. Each onward cue is a native
+fragment link; scrolling, PageDown, touch and browser history need no animation
+script. All scenes exist without JavaScript. No wheel interception or mandatory
+scroll snapping is used.
+
+`MuseumScene` permits subtle scale transitions only in supporting browsers and
+when effects, motion, contrast and TV preferences allow. Text stays fully opaque;
+a focused scene stays still. Inner map, graph and inspection engines must not be
+wrapped in an animated home scene. Large text, short screens, mobile, text spacing
+and expanded panels grow naturally. DOM order remains keyboard and reading order.
+Keep full labels and usable targets rather than ellipsis or tiny type. Reduce
+decoration, spacing and unused gaps first. The header remains above the fixed
+record exploration bar, including during native zoom and compact-menu use.
 
 The discovery candidate list belongs to `Landing.astro`. Its small per-language
 pool admits a complete opening sentence from the existing summary, or an existing
@@ -84,26 +96,34 @@ Associated places are a labeled list: predicate order is not a travel chronology
 so do not connect them with directional arrows. Preserve all places and their
 existing order, links and source content.
 
-`#museum-directory` is the entrance to all original homepage content, including
-the complete footer. It uses BaseLayout's `directory` slot after `main`, so its
-footer remains a native contentinfo landmark when expanded. Do not move a footer
-inside `main`, where its landmark semantics change. All historical IDs remain on
-their original elements.
-The shell reveals ancestor disclosures for deep fragments. Before printing, it
-opens the whole-museum directory and restores its prior closed state afterwards;
-it does not generically unfold every nested disclosure.
-The directory summary contains no interactive descendants. Its artwork badge is
-a label; the scene's actual credit link sits beside Search in the first expanded
-row. Keep that credit destination available without nesting a link inside the
-native disclosure control. Inner-page footer credits remain direct links.
-The directory is rendered open for visitors without JavaScript. A homepage-only
-inline script closes it before its content children parse; keep that script
-immediately inside the opening `details`, so the compact entrance has no expanded
-content flash. Without JavaScript the header stays in normal flow, because there
-is no measured sticky-header offset to protect native fragment headings.
-Native links, search and the server-rendered first discovery work without script.
-The enhanced Previous/Next and subject buttons appear only after their handlers
-are installed.
+`#museum-directory` is a normal `div` within `main`, holding the original
+homepage modules in ordered scenes. Existing `#tour`, `#wings`, `#explore` and
+other historical anchors remain on their original content. The complete footer
+uses BaseLayout's after-main `directory` slot and remains a native contentinfo
+landmark. Its wrapper has a class, not another `museum-footer` ID. Do not put the
+footer inside `main` or duplicate its ID.
+
+Home wrappers also fill the screen with the same bounded logical gutters;
+the old 1100/1240/1440px wrapper caps must not reappear on ultrawide rooms.
+On large, tall displays the entrance type and door ornaments scale with available
+space; short desktop views retain their compact fit rules.
+
+Short modules share a scene when a separate viewport would add empty travel.
+The calendar contains the coverage summary; World and Future share a two-column
+room that stacks on smaller screens. Keep `museum-coverage` and `museum-future`
+on the corresponding nested content. The art strip uses four, two or one columns
+and retains all four images, alternatives and original gallery destinations.
+The discovery wayfinding row uses actual links to `#explore`, `#footer-about`
+and `#footer-resources`; its former inert navigation-like sentence is removed.
+The tenth entrance door owns `museum.explorers_door_note` in every language,
+rather than reusing directory copy that refers to pathways above it.
+
+The shell's ancestor-disclosure and print compatibility still support cached
+older markup, but new homepage scenes do not rely on them. Native links, search
+and the server-rendered first discovery work without script. Enhanced discovery
+and subject controls appear after their handlers install. CSS that styles the
+entrance shortcut links must target direct children: a broad descendant `a`
+rule would reveal all four atmosphere-credit alternatives at once.
 
 Collection entry patterns were rechecked against the [V&A collection](https://www.vam.ac.uk/collections),
 [Met collection](https://www.metmuseum.org/art/collection) and
@@ -205,6 +225,22 @@ Do not invent a transcription, detach letters or imply that unidentified writing
 is a particular verse. The museum's Arabic name may use the existing approved
 wording and typeface, with joined letters, `lang="ar"`, `dir="rtl"` and no tracking.
 
+The ornamental `museum-ink-knowledge.svg` and `museum-ink-trace.svg` contain the
+complete Arabic words علم and أثر, shaped from the repository's existing Amiri
+font and converted to upright outlines. `museum-ink-thread.svg` is original,
+non-lettered penwork. They are interface ornament, not historical calligraphic
+artefacts, a Quran verse or a reconstruction. Keep the complete words intact,
+unmirrored and outside opaque reading surfaces. The bundled font licence belongs
+beside these assets. Compact, low-effects and reduced-motion views omit them.
+
+The Islam introduction uses the already published 1908 photograph of the
+Prophet's Mosque in Medina (`media/prophets-mosque-1908-mirat-al-haramayn`) with its
+existing localized label, attribution and record links. Keep it complete and
+uncropped. The previous Met mihrab remains a separate related-collection link;
+its credit must never be presented as the Medina photograph's source. The visible
+Sunni framing reuses the existing translated foundation goal and links to
+`foundation/#goal-h`; it does not replace or edit historical prose.
+
 Artwork and ornament are pointer-inert and hidden from assistive technology;
 credit links remain ordinary readable links. Reduced effects, high contrast,
 forced colors and print omit ornament. Check the network as well as appearance:
@@ -215,8 +251,8 @@ Inner-page banners use an opaque lapis ground. Keep ornament outside the readabl
 wrapper, remove the cropped duplicate logo, and retain the complete official logo
 in the header/About. Natural padding and a 76ch maximum lede width reduce excess
 height without hiding, clamping or rewriting a word. Larger text and narrow screens
-remain free to grow. The six arrival doors have no connector that implies a route
-or order. Dark opacity must also apply to System under an operating-system dark
+remain free to grow. The ten wing doors have no connector that implies a route
+or chronology. Dark opacity must also apply to System under an operating-system dark
 preference; explicit Light and White must override it.
 
 ## Browser tools and explorer boundaries
@@ -372,7 +408,7 @@ report. No deployment or cache purge is implied by these instructions.
 The museum's full and shared asset workflows also retain complete immutable
 `/_astro/` generations in the existing environment bucket, using a checksum
 manifest, conditional write and read-back before a Worker changes. They share
-one environment lock. A narrow ten-file stable-resource bridge comes from the
+one environment lock. A narrow fourteen-file stable-resource bridge comes from the
 workflow revision, including when an older built artifact is selected for
 rollback. Unknown bytes or insufficient capacity stop publication; no generation
 is silently dropped. The bootstrap is verified against the observed deployed
@@ -464,6 +500,32 @@ border. Cover URLs, titles, dates, result links and search data remain authorita
 
 ## Reflow and graph reading
 
+The shared inner-page wrapper uses the available width with a fluid 16–48px
+logical gutter. Browser card grids gain columns as space permits. Entity reading
+panels use their existing primary record, connections, related records and sources
+as adjacent regions at wide sizes; no content is copied, removed or reordered in
+the DOM. Keep `entity-primary`, `entity-context`, `entity-related-context` and
+`entity-citation` at their existing semantic boundaries. The brief reading depth
+and print return to ordinary one-column flow. Ordinary prose retains the existing
+`--measure`; wide page surfaces must not create unbounded lines of running text.
+The new stylesheet is a shared shell input: include it in compiled weight,
+all-pages impact and browser regression checks.
+
+Do not replace purposeful chart, dialog or task measures with a global full-width
+rule. The Hijri wheel uses its existing caption and month/year links beside its
+unchanged diagram on wide screens; its viewBox, 700px stage cap, month order,
+readout, arrow keys and native destinations remain authoritative. Narrow screens
+and print retain the existing source order and flow.
+
+A depiction grid must shrink inside its actual nested panel, and full image
+credits may wrap without changing their text or destinations. At widths up to
+720px and heights up to 480px, the inner-page exploration toolbar stays available
+in normal document flow. A fixed bottom bar can cover reading controls in a
+320×203px viewport produced by native 400% browser zoom. Do not hide its actions
+or clip the page to make a reflow check pass. Test actual browser zoom separately
+from viewport emulation, wait for native smooth scrolling to settle, and verify
+that keyboard and pointer targets are visible and unobscured.
+
 Bound a card grid's minimum track by its available width, for example
 `minmax(min(100%, 320px), 1fr)`. A fixed 320px track cannot fit inside a 320px
 viewport after page padding. Apply this at the owning template; do not hide
@@ -514,6 +576,11 @@ matrix after changing those margins, since a small added width can wrap a long
 translation.
 
 ## Collection reference review
+
+The subsequent [motion and flow research](museum-experience-research.md) records
+the owner-supplied parallax examples, additional museum precedents, the selected
+patterns by task, and the limits of the actual observations.
+
 
 The collection landing pages of [the Rijksmuseum](https://www.rijksmuseum.nl/en/collection),
 [The Met](https://www.metmuseum.org/art/collection), and

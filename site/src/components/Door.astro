@@ -1,13 +1,13 @@
 ---
 // Decorative only. The surrounding link owns the accessible name and navigation.
 import { ARCH, ICON, type Viewpoint } from "../lib/viewpoints";
-const { v, open = false } = Astro.props as { v: Viewpoint | "all"; open?: boolean };
+const { v, open = false, prefix = "door", accent } = Astro.props as { v: Viewpoint | "all"; open?: boolean; prefix?: string; accent?: string };
 const all = v === "all";
 const arch = v === "all" ? ARCH.new : ARCH[v];
-const id = `door-${v}${open ? "-room" : ""}`;
+const id = `${prefix}-${v}${open ? "-room" : ""}`;
 const paint = (part: string) => `url(#${id}-${part})`;
 ---
-<svg class:list={["door", { room: open, grand: all }]} viewBox="0 0 100 166" aria-hidden="true" focusable="false">
+<svg class:list={["door", { room: open, grand: all }]} viewBox="0 0 100 166" aria-hidden="true" focusable="false" style={accent ? `--a:${accent}` : undefined}>
   <defs>
     <clipPath id={id+"-arch"}><path d={arch}/></clipPath>
     <linearGradient id={id+"-brass"} x2="0.85" y2="1">

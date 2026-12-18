@@ -15,7 +15,7 @@ const path = `/${lang}/shabab/where/`;
 const rounds = loadWhere().map((r) => viewWhere(r, lang));
 ---
 <BaseLayout lang={lang} title={E.wh_title} description={E.wh_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/shabab/`}>{T.shabab.sb_title}</a> › {E.wh_title}</nav>
     <h1>{E.wh_title}</h1>
     <p style="max-width:var(--measure)">{E.wh_lede}</p>

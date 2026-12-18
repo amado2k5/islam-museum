@@ -16,7 +16,7 @@ const s = fatwaSources.find((x) => x.slug === slug)!;
 const name = s.node ? labelOf(s.node, lang) : s.sid;
 ---
 <BaseLayout lang={lang} title={`${name} · ${F.title}`} description={F.disclaimer} path={`/${lang}/fatwa/source/${slug}/`}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/fatwa/`}>{F.title}</a> › {name}</nav>
     <section data-pagefind-body>
       <h1>{s.node ? <a href={href(lang, s.sid)}>{name}</a> : name} <span class="ui muted">{F.count.replace("{n}", String(s.list.length))}</span></h1>

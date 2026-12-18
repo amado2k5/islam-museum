@@ -35,13 +35,16 @@
       const naturalHeight = panel.scrollHeight + panel.offsetHeight - panel.clientHeight;
       const below = innerHeight - anchor.bottom - 16, above = anchor.top - 16;
       const useAbove = below < Math.min(naturalHeight, 180) && above > below;
-      const height = Math.max(44, Math.min(naturalHeight, useAbove ? above : below));
+      const height = Math.max(44, Math.min(naturalHeight, innerHeight - 16, Math.max(180, useAbove ? above : below)));
       const proposed = getComputedStyle(menu).direction === 'rtl' ? anchor.left : anchor.right - box.width;
       Object.assign(panel.style, {
         position: 'fixed', left: Math.max(8, Math.min(proposed, innerWidth - box.width - 8)) + 'px', right: 'auto',
-        top: Math.max(8, useAbove ? anchor.top - height - 8 : anchor.bottom + 8) + 'px', bottom: 'auto',
+        top: Math.max(8, Math.min(useAbove ? anchor.top - height - 8 : anchor.bottom + 8, innerHeight - height - 8)) + 'px', bottom: 'auto',
         maxHeight: height + 'px',
       });
+      // Resizing or browser zoom must keep the already-focused control in view.
+      if (panel.contains(document.activeElement))
+        document.activeElement.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
     };
     const say = message => { status.textContent = message; };
     const manual = () => {
@@ -71,11 +74,11 @@
     syncFullscreen();
     // The School changes interface language without replacing the page or capture job.
     menu.addEventListener('page-tools:labels', () => { syncFullscreen(); say(''); });
-    // Compact navigation owns the scrollport. Firefox may keep only the center
-    // of a focused control visible; reveal its complete bounds without motion.
+    // Firefox may keep only the center of a focused control visible in a
+    // scrollport; reveal its complete bounds in both floating and compact menus.
     panel.addEventListener('focusin', event => {
       const control = event.target.closest('button, input');
-      if (control && getComputedStyle(panel).position === 'static')
+      if (control)
         control.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
     });
     menu.addEventListener('toggle', position);

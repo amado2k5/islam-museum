@@ -24,7 +24,7 @@ const practiceHref = `/${lang}/shabab/practice/${topic.id}/`;
 const glossaryHref = `/${lang}/shabab/glossary/${topic.id}/`;
 ---
 <BaseLayout lang={lang} title={title} description={topic.sixty[lang]} path={path} jsonld={courseLd(topic, lang)}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb">
       <a href={`/${lang}/shabab/`}>{S.sb_title}</a> › <a href={`/${lang}/shabab/topics/`}>{S.sb_topics}</a> › {topic.title[lang]}
     </nav>

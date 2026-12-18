@@ -18,7 +18,7 @@ const acts = loadFamilyActivities();
 const pick = (o: { ar: string; en: string; ur?: string; fr?: string }) => o[lang] ?? o.ar;
 ---
 <BaseLayout lang={lang} title={E.wk_title} description={E.wk_lede} path={path}>
-  <div class="wrap edu weekly" style="padding-block:10px 24px" data-weekly>
+  <div class="wrap edu weekly museum-browser-frame" style="padding-block:10px 24px" data-weekly>
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › <a href={`/${lang}/learn/parents/`}>{E.parents_title}</a> › {E.wk_title}</nav>
     <h1 style="margin-bottom:.3rem">{E.wk_title}</h1>
     <p class="ui muted" style="margin:0 0 .6rem">{E.wk_from_passport} · <span data-week-label data-tpl={E.wk_week}>{fmt(E.wk_week, { n: "1" })}</span></p>

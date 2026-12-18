@@ -1,0 +1,74 @@
+/* Fluid inner-page surfaces. Landing composition and all explorer viewBoxes,
+   canvas dimensions, camera coordinates and interaction handlers stay local. */
+body:is(.museum-shell:not(.museum-home), .museum-kids) {
+  --museum-page-gutter: clamp(1rem, 1.4vw, 3rem);
+}
+body:is(.museum-shell:not(.museum-home), .museum-kids) .wrap {
+  width: 100%; max-width: none; max-inline-size: none;
+  padding-inline: var(--museum-page-gutter);
+}
+body.museum-shell:not(.museum-home) .museum-browser-frame {
+  width: calc(100% - 2 * var(--museum-page-gutter));
+  margin-inline: var(--museum-page-gutter);
+}
+body.museum-shell:not(.museum-home) :is(.reading, .dual) {
+  width: 100%; max-width: none; max-inline-size: none;
+}
+body.museum-shell:not(.museum-home) .grid-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+/* Editorial pages keep a comfortable text line while their frame and tables
+   use the screen. No column reordering or repeated content is introduced. */
+body.museum-shell:not(.museum-home) .reading.ui-body > :is(p, ol, ul, blockquote),
+body.museum-shell:not(.museum-home) .reading.ui-body > section > :is(p, ol, ul, blockquote) {
+  max-inline-size: var(--measure);
+}
+/* Keep ordinary prose measure and the original DOM reading/citation order.
+   The existing record context gains the available space without cloning it. */
+.entity-reading > :is(.entity-primary, .entity-context, .entity-citation) { min-width: 0; }
+.entity-context:empty { display: none; }
+.entity-connections :is(dt, dd) { min-width: 0; overflow-wrap: anywhere; }
+.entity-connections > dl { grid-template-columns: minmax(0, .75fr) minmax(0, 1.5fr); }
+.entity-context .chip { max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.entity-context :is(.sec, .entity-related-context) > :is(p, ol, ul) { max-inline-size: var(--measure); }
+.entity-context > .sec > ol > li { break-inside: avoid; }
+.entity-citation { grid-column: 1 / -1; }
+.entity-citation > :is(p, details) { max-inline-size: var(--measure); }
+.entity-record-notes { margin-inline: 0; }
+body.museum-shell:not(.museum-home) .dual .card > :is(h2, span) { max-inline-size: var(--measure); }
+@media screen and (min-width: 80rem) {
+  body.museum-shell:not(.museum-home) .page-banner > .wrap {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(2rem, 5vw, 8rem); align-items: start;
+  }
+  body.museum-shell:not(.museum-home) .page-banner > .wrap > * { min-width: 0; overflow-wrap: break-word; }
+  body.museum-shell:not(.museum-home) .page-banner > .wrap > :not(.page-lede) { grid-column: 1; }
+  body.museum-shell:not(.museum-home) .page-banner > .wrap > nav { grid-column: 1 / -1; }
+  body.museum-shell:not(.museum-home) .page-banner > .wrap > .page-lede {
+    grid-column: 2; grid-row: 2 / span 8; width: 100%; max-width: 76ch;
+    justify-self: end; align-self: start;
+  }
+  body.museum-shell:not(.museum-home) .entity-reading.entity-has-context {
+    display: grid;
+    grid-template-columns: minmax(0, min(78ch, 55%)) minmax(0, 1fr);
+    align-items: start; column-gap: clamp(1.5rem, 2.5vw, 4rem);
+  }
+  .entity-has-context > .entity-context {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    align-items: start; gap: 0 clamp(1.25rem, 2vw, 3rem);
+    padding-inline-start: clamp(1.25rem, 2vw, 3rem); border-inline-start: 1px solid var(--line);
+  }
+  .entity-context > .sec { min-width: 0; }
+  #entity-article[data-depth="brief"] .entity-reading { display: block; }
+  #entity-article[data-depth="brief"] .entity-context { display: block; padding: 0; border: 0; }
+  .entity-context :is(.sec, .entity-related-context) h2 { margin-block-start: 0; }
+}
+@media (max-width: 720px) {
+  body.museum-shell:not(.museum-home) .museum-browser-frame { width: 100%; margin-inline: 0; }
+}
+@media print {
+  body:is(.museum-shell:not(.museum-home), .museum-kids) .wrap,
+  body.museum-shell:not(.museum-home) .museum-browser-frame { width: 100%; margin: 0; padding-inline: 0; }
+  .entity-reading, .entity-context { display: block !important; }
+  .entity-context { border: 0; padding: 0; }
+}

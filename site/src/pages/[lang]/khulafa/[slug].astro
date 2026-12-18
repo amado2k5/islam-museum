@@ -26,7 +26,7 @@ const isClaim = (CLAIM_POLITIES as readonly string[]).includes(reign.toward);
 const roleKey = reign.role === "rival-claimant" ? K.role_claimant : K.role_ruler;
 ---
 <BaseLayout lang={lang} title={label(node)} description={summaryOf(node, lang)} path={`/${lang}/khulafa/${node.slug}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/khulafa/`}>{K.title}</a> › {label(node)}</nav>
     <div data-pagefind-body>
       <h1>{label(node)}</h1>

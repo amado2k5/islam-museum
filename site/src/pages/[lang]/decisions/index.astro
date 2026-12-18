@@ -17,7 +17,7 @@ const statusLabel = (s?: string) =>
 ---
 <BaseLayout lang={lang} title={C.title} description={C.lede} path={`/${lang}/decisions/`}>
   <PageHeader title={C.title} lede={C.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: C.title }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap decision-ledger" style="padding-block:40px 20px">
+  <div class="wrap decision-ledger museum-browser-frame" style="padding-block:40px 20px">
     <p class="ui muted" style="max-width:var(--measure)">{C.note}</p>
     <p class="ui"><b>{stats.total}</b> {C.records_label} · <b>{stats.precedents}</b> {C.precedents_label}</p>
     {Object.keys(stats.byStatus).length > 0 && (

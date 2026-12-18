@@ -210,6 +210,8 @@ BRIDGE_PATHS = frozenset([
     'shell/place-map.js', 'shell/workbench.js', 'shell/festivity/kuffiyeh.css',
     'brand/museum-arcade.svg', 'brand/museum-vault.svg',
     'brand/museum-court.svg', 'brand/museum-screen.svg',
+    'brand/museum-ink-knowledge.svg', 'brand/museum-ink-trace.svg',
+    'brand/museum-ink-thread.svg', 'brand/museum-ink-LICENSE.txt',
 ])
 
 

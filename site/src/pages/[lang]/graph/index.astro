@@ -27,7 +27,7 @@ const payload = { lang, labels, inv, classes: Object.fromEntries(CLASSES.map((c)
 ---
 <BaseLayout lang={lang} title={G.title} description={G.lede} path={`/${lang}/graph/`}>
   <Fragment slot="head"><InlineStyles css={graphCss} /></Fragment>
-  <div class="wrap" style="padding-block:20px 10px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:20px 10px" data-pagefind-ignore>
     <h1 style="margin:0 0 6px">{G.title}</h1>
     <p class="muted" style="max-width:var(--measure);margin:0 0 14px">{G.lede}</p>
     {/* The workbench asks the graph service for what this page's static files cannot hold: a road between any two records. */}

@@ -23,6 +23,15 @@ describe('immutable assets survive release and rollback', () => {
       expect(steps[retention].env.BRIDGE_SHA).toBe('${{ github.workflow_sha }}');
       expect(compatibility.with.ref).toBe('${{ github.workflow_sha }}');
       expect(compatibility.with.path).toBe('.asset-retention-tooling');
+      const bridge = JSON.parse(readFileSync('tools/deploy/compatibility-bridge.json', 'utf8'));
+      const sparse = compatibility.with['sparse-checkout'].trim().split(/\r?\n/).map((line: string) => line.trim());
+      expect(compatibility.with['sparse-checkout-cone-mode']).toBe(false);
+      expect(sparse.length).toBe(new Set(sparse).size);
+      expect(new Set(sparse)).toEqual(new Set([
+        'tools/deploy/retain-astro.py', 'tools/deploy/retained-astro-bootstrap.zip',
+        'tools/deploy/compatibility-bridge.json',
+        ...Object.values(bridge.files).map(entry => (entry as { source: string }).source),
+      ]));
       expect(steps[retention].env.BUCKET).toBe('${{ steps.env.outputs.bucket }}');
     });
   }

@@ -22,7 +22,7 @@ let i = 0;
     <PageHeader title={title} lede={summaryOf(c.subject, lang)} crumbs={[{ label: T.nav.learn, href: `/${lang}/learn/` }, { label: T.syllabus.title, href: homePath(lang) }, { label: where }]} crumbsLabel={T.entity.breadcrumb} wing="ideas" titleAttrs={{ "data-pagefind-meta": "title" }} />
   </div>
   <CoursesStyle />
-  <div class="wrap cx" data-cx="course" data-cx-course={slugOf(c.subject)} data-cx-title={title}>
+  <div class="wrap cx museum-browser-frame" data-cx="course" data-cx-course={slugOf(c.subject)} data-cx-title={title}>
     <div class="cx-bar">
       <a class="cx-btn primary" data-cx-continue href={lessonPath(lang, c, c.lessons[0])} data-label-start={C.start} data-label-next={C.resume_go}>{C.start} <span class="flip" aria-hidden="true">→</span></a>
       <div class="cx-meter" data-cx-meter hidden>

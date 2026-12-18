@@ -21,7 +21,7 @@ const path = `/${lang}/learn/teachers/packs/${p.id}/`;
 const sheets = p.kit.reduce((a, k) => a + k.sheets, 0);
 ---
 <BaseLayout lang={lang} title={p.title} description={p.lede} path={path}>
-  <div class="wrap edu pk" style="padding-block:10px 24px">
+  <div class="wrap edu pk museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › <a href={`/${lang}/learn/teachers/`}>{E.teachers_title}</a> › {p.title}</nav>
     <section class="edu-hero">
       <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{E.pk_season}</p>

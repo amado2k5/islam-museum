@@ -44,7 +44,7 @@ const noteHtml = noteR ? renumberR(noteR)(noteR.html) : "";
 const rooms: any[] = d.rooms ?? [];
 ---
 <BaseLayout lang={lang} title={`${pathwayTitle(n, lang)} · ${E.tp_print_view}`} description={summaryOf(n, lang)} path={path} alternates={alternates} noindex={true}>
-  <div class="wrap edu tpp" style="padding-block:10px 24px">
+  <div class="wrap edu tpp museum-browser-frame" style="padding-block:10px 24px">
     <p class="ui no-print"><a href={pathwayPath(lang, n)}><span class="flip" aria-hidden="true">←</span> {labelOf(n, lang)}</a> · <button type="button" class="chip" style="border:1px solid var(--gold);cursor:pointer" onclick="window.print()">{E.tp_print}</button></p>
     <section class="tpp-sheet">
       <h1 style="margin:0 0 .3rem">{labelOf(n, lang)}</h1>

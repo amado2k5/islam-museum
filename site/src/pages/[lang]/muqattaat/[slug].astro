@@ -18,7 +18,7 @@ const frameOrder = ["early", "classical", "sufi", "modern-muslim", "academic", "
 const frames = frameOrder.filter((f) => entries.some((i) => i.frame === f));
 ---
 <BaseLayout lang={lang} title={`${c.letters} — ${M.title}`} description={summaryOf(c.node as any, lang)} path={`/${lang}/muqattaat/${c.slug}/`}>
-  <div class="wrap" style="padding-block:2rem">
+  <div class="wrap museum-browser-frame" style="padding-block:2rem">
     <nav class="ui muted" aria-label={T.entity.breadcrumb}><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/muqattaat/`}>{M.title}</a> › {c.letters}</nav>
     <header style="text-align:center;padding-block:1rem 1.5rem" data-pagefind-body>
       <p class="ui muted" style="margin:0">{M.combination_label}</p>

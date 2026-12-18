@@ -26,7 +26,7 @@ const title = fmt(X.surah_title, { name });
 const lede = fmt(X.surah_lede, { k: String(covered.length), n: String(verses.length) });
 ---
 <BaseLayout lang={lang} title={title} description={lede} path={`/${lang}/tafsir/surah/${sura}/`}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <section data-pagefind-body>
       <p class="ui"><a href={`/${lang}/tafsir/`}>{X.back}</a></p>
       <h1>{title}</h1>

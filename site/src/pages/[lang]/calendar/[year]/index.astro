@@ -12,7 +12,7 @@ const C = T.calendar;
 const title = C.months_of.replace("{year}", String(y));
 ---
 <BaseLayout lang={lang} title={`${title} · ${C.title}`} description={`${title}: ${gregDay(y, 1, 1)} — ${gregDay(y, 12, monthLen(y, 12))}`} path={yearHref(lang, y)}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/calendar/`}>{C.title}</a> › {y}</nav>
     <div data-pagefind-body>
       <h1>{title}</h1>

@@ -44,7 +44,7 @@ for (const r of rows) { const last = runs[runs.length - 1]; if (last && last.id 
 const title = `${S.title} · ${G.title}${pageNo > 1 ? ` · ${num(pageNo, lang)}` : ""}`;
 ---
 <BaseLayout lang={lang} title={title} description={S.desc} path={url(pageNo)}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/ahkam/`}>{G.title}</a> › {S.title}</nav>
     <div data-pagefind-body={pageNo === 1 || undefined}>
       <h1>{S.title}</h1>

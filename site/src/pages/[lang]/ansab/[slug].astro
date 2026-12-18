@@ -71,7 +71,7 @@ const desc = stripNeedsSource(summaryRaw(n, lang)).replace(/\{cite:[^}]*\}/g, ""
 const ansabSlug = (id: string) => { const s = ansabSlugById.get(id); return s ? `/${lang}/ansab/${s}/` : href(lang, id); };
 ---
 <BaseLayout lang={lang} title={title} description={desc} path={`/${lang}/ansab/${ansabSlugById.get(n.id)}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem">
       <a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/ansab/`}>{N.title}</a> › {sectionTitle}
     </nav>

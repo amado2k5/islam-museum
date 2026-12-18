@@ -17,7 +17,7 @@ const base = `/${lang}/modern`;
 const name = languageName(code, lang);
 ---
 <BaseLayout lang={lang} title={`${name} · ${M.title}`} description={fmt(M.language_lede, { l: name })} path={`${base}/language/${code}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`${base}/`}>{M.title}</a> › {name}</nav>
     <div data-pagefind-body>
       <p class="ui" style="color:var(--gold-text);margin:0 0 .2rem">{M.title}</p>

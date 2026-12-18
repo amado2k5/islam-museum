@@ -94,3 +94,21 @@
 /* Without the measured JavaScript scroll offset, keep the complete header in
    normal flow so native fragments are never covered by a variable-height bar. */
 html:not(.js) .museum-shell .topbar { position: static; }
+
+/* A browser's reading ground is an explicit opt-in on its existing outer wrap.
+   Paint only: do not change padding, borders, positions, overflow or containment
+   here. Nested maps, SVGs and explorer cameras keep their original geometry. */
+.museum-shell .museum-browser-frame {
+  background-color: var(--card);
+  border-radius: var(--museum-radius);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+  box-shadow: var(--museum-shadow);
+}
+:root[data-effects="reduced"] .museum-shell .museum-browser-frame { box-shadow: none; }
+@media (forced-colors: active) {
+  .museum-shell .museum-browser-frame { background-color: Canvas; outline-color: CanvasText; box-shadow: none; }
+}
+@media print {
+  .museum-shell .museum-browser-frame { background: none; outline: none; border-radius: 0; box-shadow: none; }
+}

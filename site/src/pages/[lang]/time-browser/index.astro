@@ -39,7 +39,7 @@ const shelves = [
 const index = JSON.stringify(all.map((s) => ({ href: subjectHref(lang, s.id), label: pick(s.title, lang), keys: Object.values(s.title).join(" ").toLowerCase() }))).replace(/</g, "\\u003c");
 ---
 <BaseLayout lang={lang} title={B.x_name} description={B.x_lede} path={`/${lang}/time-browser/`}>
-  <div class="wrap tbs">
+  <div class="wrap tbs museum-browser-frame">
     <div data-pagefind-body>
       <h1>{B.x_name}</h1>
       <p class="tbs-lede">{B.x_lede}</p>

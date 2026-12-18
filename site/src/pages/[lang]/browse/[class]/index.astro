@@ -31,7 +31,7 @@ const anyDraft = items.some((n) => n.data.status?.review === "draft" && n.class 
 ---
 <BaseLayout lang={lang} title={title} description={T.browse.lede} path={base}>
   <PageHeader title={title} lede={`${num(listed, lang)} ${T.browse.count}`} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.browse.title, href: `/${lang}/browse/` }, { label: title }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px">
     {items.length === 0 ? <p class="panel ui">{T.hall.empty}</p> : whole ? (
       <>{anyDraft && <DraftMark lang={lang} legend />}
       <ul class="ui" style="columns:16rem;line-height:1.9">

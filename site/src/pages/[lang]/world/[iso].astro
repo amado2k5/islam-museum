@@ -25,7 +25,7 @@ const dot = Math.sqrt(muslimM) * 2.6;
 const vw = 360, vh = 220, vx = Math.min(Math.max(c.x - vw / 2, 0), 1000 - vw), vy = Math.min(Math.max(c.y - vh / 2, 0), 500 - vh);
 ---
 <BaseLayout lang={lang} title={`${c.name[lang === "ar" || lang === "en" || lang === "ur" || lang === "es" ? lang : "en"]} — ${W.title}`} description={c.street[lang === "ar" || lang === "en" || lang === "ur" || lang === "es" ? lang : "en"]} path={`/${lang}/world/${c.iso}/`}>
-  <div class="wrap" style="padding-block:1rem 3rem">
+  <div class="wrap museum-browser-frame" style="padding-block:1rem 3rem">
     <p class="ui" style="margin-top:0"><a href={`/${lang}/world/`}><span class="flip" aria-hidden="true">←</span> {W.c_back}</a></p>
     <header class="wc-hero" data-region={c.region}>
       <span class="wc-flag"><WorldFlag iso={c.iso} /></span>

@@ -22,7 +22,7 @@ const shown = events.slice((pageNo - 1) * PER, pageNo * PER);
 const P = (T as any).paged;
 ---
 <BaseLayout lang={lang} title={pageNo > 1 ? `${T.timeline.all_events_title} · ${pageNo}` : T.timeline.all_events_title} description={T.timeline.all_events_lede} path={path}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/`}>{T.timeline.title}</a> › {T.timeline.all_events_title}</nav>
     <h1>{T.timeline.all_events_title}</h1>
     <p style="max-width:var(--measure)">{T.timeline.all_events_lede}</p>

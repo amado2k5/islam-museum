@@ -33,7 +33,7 @@ const langOf = (x: Record<string, string>) => (x[lang] ? lang : "ar");
 const stopHref = (s: Stop) => `/${lang}/time-browser/${s.id}/`;
 ---
 <BaseLayout lang={lang} title={B.title} description={B.lede} path={`/${lang}/time-browser/all/`} noindex>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <h1>{B.title}</h1>
     <p style="font-size:1.25rem;max-width:var(--measure)">{B.lede}</p>
     <p style="max-width:var(--measure)">{B.live_note}</p>

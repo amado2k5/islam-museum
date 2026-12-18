@@ -47,7 +47,10 @@ describe("the school banner and links on the museum", () => {
     // The website is deployed apart from the school: the landing page offers the door only when the switch says the
     // school is open.
     expect(landing).toMatch(/^const SCHOOL_IS_LIVE = (true|false);$/m);
-    expect(landing).toMatch(/^ *\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}\n *\{SCHOOL_IS_LIVE && <SchoolFront lang=\{lang\} \/>\}\n *<TodayCards lang=\{lang\} \/>$/m);
+    const learning = landing.match(/<MuseumScene\b[^>]*id="museum-learning"[^>]*>([\s\S]*?)<\/MuseumScene>/);
+    expect(learning).not.toBeNull();
+    expect(learning![1]).toMatch(/\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}\s*\{SCHOOL_IS_LIVE && <SchoolFront lang=\{lang\} \/>\}/);
+    expect(landing.indexOf('<TodayCards lang={lang} />')).toBeGreaterThan(landing.indexOf(learning![0]));
     // Nothing else renders it.
     expect(landing.match(/<SchoolFront\b/g)).toHaveLength(1);
   });
@@ -80,7 +83,7 @@ describe("the school banner and links on the museum", () => {
     expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
     expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
     expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
-    expect(landing).toMatch(/<details slot="directory" class="museum-directory" id="museum-directory">[\s\S]*<SiteFooter \{lang\} introPath=\{viewpointPath\(lang, "curious"\)\} introTitle=\{labelOf\(intro, lang\)\} schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/details>/);
+    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter \{lang\} introPath=\{viewpointPath\(lang, "curious"\)\} introTitle=\{labelOf\(intro, lang\)\} schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
   });
 
   it("is one plain link to the school's own host, with no language in the address, and fetches nothing", () => {
@@ -201,7 +204,7 @@ describe("the school banner and links on the museum", () => {
     expect(read("workers/r2-sync/batch/publish.mjs")).not.toMatch(/"school\//);
   });
 
-  it("a change to the school alone starts no website work, and the school's workflows start for nothing else", () => {
+  it("isolates school-only changes and checks the school's explicit shared page-tool dependency", () => {
     // The website's test and build workflows skip a change that touches only the school.
     for (const file of ["validate.yml", "build.yml"]) {
       const wf = parse(read(`.github/workflows/${file}`)) as { on: Record<string, { "paths-ignore"?: string[] }> };
@@ -213,12 +216,17 @@ describe("the school banner and links on the museum", () => {
       if (file.startsWith("school-") || file === "validate.yml" || file === "build.yml") continue;
       expect(read(`.github/workflows/${file}`), file).not.toMatch(/(^|[\s"'\/])school\/|workers\/school|school-(ci|build|deploy)/m);
     }
-    // The school's own test and build workflows start only for the school's own files.
+    // The shared page utilities are bundled in the school. Keep this one exact
+    // dependency in both trigger lists; unrelated shared paths remain excluded.
     for (const [file, event] of [["school-ci.yml", "pull_request"], ["school-build.yml", "push"]] as const) {
       const wf = parse(read(`.github/workflows/${file}`)) as { on: Record<string, { paths?: string[] }> };
       const paths = wf.on[event]!.paths!;
       expect(paths.length, file).toBeGreaterThan(0);
-      for (const path of paths) expect(path, `${file} ${path}`).toMatch(/^!?(school\/|workers\/school\/|\.github\/workflows\/school-)/);
+      expect(paths, file).toContain("shared/page-tools/**");
+      for (const path of paths) {
+        if (path === "shared/page-tools/**") continue;
+        expect(path, `${file} ${path}`).toMatch(/^!?(school\/|workers\/school\/|\.github\/workflows\/school-)/);
+      }
     }
     // Publishing is started by hand, by the founder: no deploy workflow of the school's starts on a push, a pull
     // request, a schedule or another workflow's end.

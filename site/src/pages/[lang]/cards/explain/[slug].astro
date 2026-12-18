@@ -20,7 +20,7 @@ const L = (x: { ar: string; en: string; ur?: string; fr?: string }) => (x[lang] 
 const t = { prev: C.prev, next: C.next, all_items: C.all_items, restart: C.restart, js_needed: C.js_needed };
 ---
 <BaseLayout lang={lang} title={L(deck.title)} description={L(deck.lede)} path={`/${lang}/cards/explain/${slug}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label="breadcrumb">
       <a href={`/${lang}/cards/`}>{C.title}</a> › <a href={`/${lang}/cards/explainers/`}>{C.explainers}</a> › {L(deck.title)}
     </nav>

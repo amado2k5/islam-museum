@@ -1,0 +1,17 @@
+---
+// A scene is an ordinary document section. Native scrolling, links, Find, print
+// and keyboard reading work before enhancement and in browsers without view timelines.
+import { ui, type Lang } from "../lib/i18n";
+interface Props { lang: Lang; id: string; label: string; next?: string; nextLabel?: string; entrance?: boolean }
+const { lang, id, label, next, nextLabel, entrance = false } = Astro.props;
+const M = ui(lang).museum;
+---
+<section id={id} class:list={["museum-scene", { "museum-scene-entrance": entrance }]} aria-label={label} data-museum-scene>
+  <div class="museum-scene-body"><slot /></div>
+  {next && <div class="museum-scene-trail">
+    <slot name="wayfinding" />
+    <a class="museum-scene-next ui" href={`#${next}`} data-scene-next>
+    <span>{M.explore_more}</span><span aria-hidden="true">↓</span><span class="sr-only"> · {nextLabel ?? label}</span>
+    </a>
+  </div>}
+</section>
