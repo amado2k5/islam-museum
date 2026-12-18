@@ -6,6 +6,12 @@ fresh discoveries on each visit, three appearances, iterative browser review,
 isolated working directories, engineering documentation and a draft pull request.
 This document records that authorized scope; it does not authorize deployment.
 
+Risk classification: **non-impacting** to filed submission claims. The changes
+preserve record/class counts, published languages, content licences, ownership,
+privacy, static hosting and data-extraction contracts. Browser preferences and
+explicit capture/share controls remain local or visitor-initiated. No outreach
+claim or reserved submission document is changed.
+
 Baseline: `69d33bc86573ffef76df541dda456f62140f4c71`, fetched from `origin/main`
 before changes. Work is isolated on `codex/museum-without-walls-redesign`.
 
@@ -75,7 +81,7 @@ Do not introduce a framework migration or new production dependency.
 The preservation review found that replacing an asset manifest could strand
 cached/open pages, including during rollback. The two museum asset deployment
 workflows therefore gain a narrowly scoped retention/compatibility guard:
-checksum-verified immutable asset generations and ten reviewed stable resources,
+checksum-verified immutable asset generations and fourteen reviewed stable resources,
 with conditional persistence before Worker publication. This is an implementation
 decision required by the no-regression objective, not authorization to deploy.
 The exact boundary and local evidence are documented in

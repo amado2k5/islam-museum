@@ -20,3 +20,6 @@
 
 ### Tests
 - Programme-link tests follow the new scene structure and retain their release-switch, destination and host boundaries. School trigger tests explicitly cover its shared page-tool input; unrelated paths remain excluded.
+
+### Performance
+- Six near-limit HTML allowances account for the measured shared layout/style additions under the owner's redesign authorization. All 86 route checks, JavaScript ceilings and performance gates remain active; final compiled measurements are reported separately.

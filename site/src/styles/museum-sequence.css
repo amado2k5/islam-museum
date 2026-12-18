@@ -79,9 +79,12 @@ html:is([lang="ar"],[lang="ur"]) .arrival-wing-copy > span { font-size: 1.05rem;
 .museum-directory-wayfinding a { display: inline-flex; align-items: center; min-block-size: 44px; color: var(--link); font-size: .85rem; }
 .museum-horizons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); }
 .museum-horizons > * { min-inline-size: 0; }
-.museum-horizons :is(.wl-strip, .fut-strip) { margin: 0; padding: 0; height: 100%; }
-.museum-horizons .wrap { padding: 0; height: 100%; }
-.museum-horizons :is(.card-wl, .card-fut) { height: 100%; }
+.museum-home .museum-horizons :is(.wl-strip, .fut-strip) { margin: 0; padding: 0; }
+.museum-horizons .wrap { padding: 0; }
+/* Equal-height desktop columns; stacked cards keep their natural block size. */
+@media (min-width: 761px) {
+  .museum-horizons :is(.wl-strip, .fut-strip, .wrap, .card-wl, .card-fut) { height: 100%; }
+}
 @media (max-width: 760px) { .museum-horizons { grid-template-columns: minmax(0, 1fr); } }
 @media print { .museum-horizons { display: block; } }
 
