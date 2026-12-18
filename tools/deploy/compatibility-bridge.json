@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "interface": "museum-2",
+  "files": {
+    "shell/shell.js": {
+      "source": "site/public/shell/shell.js",
+      "sha256": "c53d00dc3e04a8331b61715c5f6916218e43688bbf39d14f6b0f415db5c25810",
+      "size": 13603,
+      "replaceable_sha256": [
+        "3021337b870ccf86b55952a811501f8b977ff33dce07a5c825d93ab580a59260",
+        "7d0c1641203c311c5330d0d30bb4dc95bf9446b330f324397be9b1a23250e671"
+      ],
+      "allow_missing": false,
+      "reviewed_previous_commits": {
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b": "7d0c1641203c311c5330d0d30bb4dc95bf9446b330f324397be9b1a23250e671",
+        "7801e3554bb493488e80613727bf966731c9c4e9": "3021337b870ccf86b55952a811501f8b977ff33dce07a5c825d93ab580a59260",
+        "69d33bc86573ffef76df541dda456f62140f4c71": "7d0c1641203c311c5330d0d30bb4dc95bf9446b330f324397be9b1a23250e671"
+      },
+      "absent_in_previous_commits": []
+    },
+    "shell/page-tools.js": {
+      "source": "site/public/shell/page-tools.js",
+      "sha256": "bc85d107d48c4e14675faa07afe62749546bdc486e267aaf892e2a92863dbfdb",
+      "size": 4707,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    },
+    "shell/graph-views.js": {
+      "source": "site/public/shell/graph-views.js",
+      "sha256": "4049c7b9ea526d0023c0c57b3bab6c130ab5c9f234fd9e5ca25afc6a8064ad24",
+      "size": 57660,
+      "replaceable_sha256": [
+        "5711eabb776fe18334e825d356eb62a8c47268887986c6b3d174afd2f53821c1"
+      ],
+      "allow_missing": false,
+      "reviewed_previous_commits": {
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b": "5711eabb776fe18334e825d356eb62a8c47268887986c6b3d174afd2f53821c1",
+        "7801e3554bb493488e80613727bf966731c9c4e9": "5711eabb776fe18334e825d356eb62a8c47268887986c6b3d174afd2f53821c1",
+        "69d33bc86573ffef76df541dda456f62140f4c71": "5711eabb776fe18334e825d356eb62a8c47268887986c6b3d174afd2f53821c1"
+      },
+      "absent_in_previous_commits": []
+    },
+    "shell/place-map.js": {
+      "source": "site/public/shell/place-map.js",
+      "sha256": "0ca32793b58d6a927e06071af29be5da855758c62973ec53d6be7d15437864c0",
+      "size": 58776,
+      "replaceable_sha256": [
+        "2729ae3a299f11c5da19c272481f0338fe8cd6a5e2465227d3daae8f7332195c"
+      ],
+      "allow_missing": false,
+      "reviewed_previous_commits": {
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b": "2729ae3a299f11c5da19c272481f0338fe8cd6a5e2465227d3daae8f7332195c",
+        "7801e3554bb493488e80613727bf966731c9c4e9": "2729ae3a299f11c5da19c272481f0338fe8cd6a5e2465227d3daae8f7332195c",
+        "69d33bc86573ffef76df541dda456f62140f4c71": "2729ae3a299f11c5da19c272481f0338fe8cd6a5e2465227d3daae8f7332195c"
+      },
+      "absent_in_previous_commits": []
+    },
+    "shell/workbench.js": {
+      "source": "site/public/shell/workbench.js",
+      "sha256": "23cea45243272470c29f15393f68e7728fdd75223e9ce2ebfdcfe0052cef8883",
+      "size": 55322,
+      "replaceable_sha256": [
+        "62429b47016448eaf7fb06237c2a54542a146fbbb2152f38c474a108612d1e90"
+      ],
+      "allow_missing": false,
+      "reviewed_previous_commits": {
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b": "62429b47016448eaf7fb06237c2a54542a146fbbb2152f38c474a108612d1e90",
+        "7801e3554bb493488e80613727bf966731c9c4e9": "62429b47016448eaf7fb06237c2a54542a146fbbb2152f38c474a108612d1e90",
+        "69d33bc86573ffef76df541dda456f62140f4c71": "62429b47016448eaf7fb06237c2a54542a146fbbb2152f38c474a108612d1e90"
+      },
+      "absent_in_previous_commits": []
+    },
+    "shell/festivity/kuffiyeh.css": {
+      "source": "site/public/shell/festivity/kuffiyeh.css",
+      "sha256": "7e3418d8916ca3378b16d8b8264a3d96f0728c155c31f55d48ea3cb58e5de62e",
+      "size": 5825,
+      "replaceable_sha256": [
+        "0627575657a84a4e0e6191cc8834eefbc5f935ef40f28081a7395cd455d60a44"
+      ],
+      "allow_missing": false,
+      "reviewed_previous_commits": {
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b": "0627575657a84a4e0e6191cc8834eefbc5f935ef40f28081a7395cd455d60a44",
+        "7801e3554bb493488e80613727bf966731c9c4e9": "0627575657a84a4e0e6191cc8834eefbc5f935ef40f28081a7395cd455d60a44",
+        "69d33bc86573ffef76df541dda456f62140f4c71": "0627575657a84a4e0e6191cc8834eefbc5f935ef40f28081a7395cd455d60a44"
+      },
+      "absent_in_previous_commits": []
+    },
+    "brand/museum-arcade.svg": {
+      "source": "site/public/brand/museum-arcade.svg",
+      "sha256": "5f0b072a3bc014a5cf5dc24b0f3a652d95d35e0e344cccb4ebcdbba9681eb48b",
+      "size": 679,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    },
+    "brand/museum-vault.svg": {
+      "source": "site/public/brand/museum-vault.svg",
+      "sha256": "09223ec18baabba1b716c9e400eb4be99040d5e056ed568376911cc321ff5fac",
+      "size": 554,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    },
+    "brand/museum-court.svg": {
+      "source": "site/public/brand/museum-court.svg",
+      "sha256": "8a8022eea94d522e42306deda8e24cc5382eda661e5af6cbe35c4c768363d0db",
+      "size": 523,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    },
+    "brand/museum-screen.svg": {
+      "source": "site/public/brand/museum-screen.svg",
+      "sha256": "71f37acdc33d54f267a14b18c98c1b3e18a7b54f44f11b55802898511e3c8a7e",
+      "size": 404,
+      "replaceable_sha256": [],
+      "allow_missing": true,
+      "reviewed_previous_commits": {},
+      "absent_in_previous_commits": [
+        "0215714e2a9312314ff41aeb4ab4729fe99a046b",
+        "7801e3554bb493488e80613727bf966731c9c4e9",
+        "69d33bc86573ffef76df541dda456f62140f4c71"
+      ]
+    }
+  },
+  "policy": "Only these reviewed stable compatibility resources come from the workflow revision; all HTML/data/headers/redirects/other public files remain from the selected built artifact."
+}
