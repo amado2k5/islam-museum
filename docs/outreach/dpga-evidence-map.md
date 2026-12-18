@@ -61,6 +61,8 @@ A second edition of the dossier (21 October 2026) carries the current figures be
 
 **7 December 2026 — Quote class foundation (founder-approved megaplan, submission-impacting; implementation in progress, not deployed):** the schema and static API vocabulary gain `quote` as the 27th class for sourced spoken and written quotations, with attribution standing, delivery date/place/audience, attestations and variants. No quote records are included yet, so entity totals and the count of classes that hold records are unchanged; the filed figures remain dated as filed. When the first quote records merge, indicators 5 and 6 gain `/api/v1/quote/index.json` and individual quote JSON files, the record/class counts are regenerated in `docs/coverage.md`, and any resubmission text is updated before use. The privacy, licensing and runtime architecture postures are unchanged: static files, no visitor accounts, tracking, runtime model or server dependency.
 
+**17 December 2026 — Save and load learning progress (founder approval in chat, labelled submission-impacting; live at the founder's next deploy):** the passport page and the school courses page gain a first-party script (`/shell/progress-backup.js`) that writes the learning progress kept in the visitor's browser to a JSON file and reads such a file back. Indicators 7 and 9a: unchanged in substance. The file is made and read in the browser; no form, cookie, account or network call is added, and no personal data reaches the project.
+
 ## Renewal
 
 DPG status lasts one year; the DPGA emails before expiry. Each renewal: refresh this map and the dossier's claims register (`unesco-nomination-dossier.md` A.5), regenerate `docs/coverage.md`, and re-read the current Standard for changed wording.

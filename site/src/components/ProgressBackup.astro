@@ -1,0 +1,23 @@
+---
+// Save learning progress to a file, or load it from another device (/shell/progress-backup.js). Everything happens in
+// the browser. The section stays hidden without JavaScript, where there is no saved progress to move.
+import { ui, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const B = ui(lang).progress_backup;
+---
+<section class="no-print" aria-labelledby="progress-backup" data-backup hidden
+  data-msg-saved={B.saved} data-msg-loaded={B.loaded} data-msg-empty={B.empty} data-msg-bad={B.bad} data-msg-failed={B.failed}>
+  <h2 id="progress-backup">{B.title}</h2>
+  <p style="max-width:var(--measure)">{B.lede}</p>
+  <p style="display:flex;flex-wrap:wrap;gap:8px">
+    <button type="button" class="btn btn-lapis" data-backup-save>{B.save}</button>
+    <button type="button" class="btn btn-lapis" data-backup-load>{B.load}</button>
+    <span data-backup-reload hidden><button type="button" class="btn btn-lapis">{B.reload}</button></span>
+  </p>
+  <input type="file" accept="application/json,.json" data-backup-file hidden />
+  <p role="status" data-backup-msg></p>
+</section>
+<noscript><p class="muted">{B.nojs}</p></noscript>
+<script is:inline src="/shell/progress-backup.js" defer></script>

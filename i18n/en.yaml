@@ -13547,3 +13547,15 @@ tajwidquiz:
   teaches: 'Where this is taught:'
   taught_title: Where each answer is taught
   taught_note: Every question points at the record that carries its answer, with the sources that record cites.
+progress_backup:
+  title: "Move your progress to another device"
+  lede: "Save your learning progress to a file, then load it on another device. The file is made and read in your browser; nothing is sent anywhere. Loading adds to what is saved here and does not erase it."
+  save: "Save progress to a file"
+  load: "Load progress from a file"
+  reload: "Reload the page"
+  saved: "File saved. Look in your downloads."
+  loaded: "Progress loaded. Reload the page to see it."
+  empty: "There is no progress to move yet."
+  bad: "This is not a museum progress file. Nothing was changed."
+  failed: "That did not work. The browser may be blocking storage, or storage is full."
+  nojs: "Saving and loading progress needs JavaScript."
