@@ -21,6 +21,13 @@ export const PINNED = [
   "place/cairo", "place/delhi", "place/zanzibar", "place/lahore",
   "object/kiswa", "object/al-mushaf-al-azraq", "object/minto-album",
   "object/chessman-of-yusuf-al-bahlili", "building/taj-mahal", "building/dome-of-the-rock",
+  // The entrance timeline also links directly to these sourced moment records.
+  "event/kitab-al-jabr-composed-820",
+  "event/meridian-degree-sinjar-827",
+  "event/ibn-al-haytham-summoned-to-cairo",
+  "event/kitab-al-manazir-composed",
+  "event/ibn-battuta-sets-out-for-hajj-1325",
+  "event/ibn-battuta-journey-to-mali-1352",
 ];
 
 export const sampling = (env: Record<string, string | undefined> = process.env): boolean => !!env.SAMPLE_BUILD && env.SAMPLE_BUILD !== "0";

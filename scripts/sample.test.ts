@@ -19,6 +19,24 @@ describe("sample build of a pull request", () => {
     expect(PINNED).toEqual(expect.arrayContaining(ids));
   });
 
+  it("builds every directly linked arrival timeline moment as a real record", () => {
+    const source = readFileSync("site/src/components/ArrivalExplorer.astro", "utf8");
+    const block = source.match(/const selections\s*=\s*\[([\s\S]*?)\n\];/);
+    expect(block, "Update the sample contract when moving the entrance moments").not.toBeNull();
+    const ids = [...block![1].matchAll(/"(event\/[^"]+)"/g)].map(match => match[1]);
+    expect(ids.length).toBeGreaterThan(0);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(PINNED).toEqual(expect.arrayContaining(ids));
+    // Zero evenly sampled records makes this fail if the explicit pins disappear.
+    const records = ids.map(id => ({ id, class: "event" }));
+    expect(pick(records, 0, new Set(PINNED))).toEqual(new Set(ids));
+    for (const id of ids) {
+      const record = readFileSync(`data/${id}.yaml`, "utf8");
+      expect(record).toMatch(new RegExp(`^id: ${id}$`, "m"));
+      expect(record).not.toMatch(/^stub:\s*true\s*$/m);
+    }
+  });
+
   it("reads record ids from data and prose paths only", () => {
     expect(entityIdOf("data/person/ibn-sina.yaml")).toBe("person/ibn-sina");
     expect(entityIdOf("content/ur/event/hijra.md")).toBe("event/hijra");

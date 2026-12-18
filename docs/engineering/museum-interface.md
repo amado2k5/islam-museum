@@ -65,7 +65,8 @@ wings, search and full record pages. Do not write replacement historical prose
 inside the component or choose an English excerpt simply because the local one
 is longer. Titles and excerpts retain their own language and direction metadata.
 Keep the entire bounded candidate list in `site/src/lib/sample.ts`'s `PINNED`
-records too. Browser checks follow the actual random discovery link; a link-check
+records too, along with every direct event destination in `ArrivalExplorer.astro`.
+Browser checks follow the actual random discovery and moment links; a link-check
 placeholder is not a record page. `scripts/sample.test.ts` checks this sampling
 contract, while full builds continue to emit every record independently of it.
 
@@ -247,7 +248,7 @@ toolbar. Retain the privacy assertions against writable, named, duplicated or
 misplaced inputs. Utilities never read learner state or change the memory choice.
 University keeps its existing Explorer fullscreen target and native Focus/export
 controls; failed fullscreen attempts expose a localized polite status within the
-Explorer. The root language dispatcher and bare404 remain minimal entry shells.
+Explorer. The root language dispatcher and bare 404 remain minimal entry shells.
 
 After a shared edit, rebuild and verify both education release artifacts and their
 offline manifests, as well as the museum. Record the app tree, shared inputs,
@@ -396,7 +397,7 @@ impact. Keep the checks running and preserve functional coverage; a budget chang
 is not evidence of faster loading. Deployment remains a separate approval.
 
 The five HTML-plus-shell allowances in `scripts/check-weight.ts` change as follows;
-all86 route checks, every JavaScript limit and Lighthouse threshold remain active.
+all 86 route checks, every JavaScript limit and Lighthouse threshold remain active.
 These weights are uncompressed HTML plus referenced shared shell scripts; they
 are not network transfer or page-load timing measurements.
 
@@ -408,14 +409,14 @@ are not network transfer or page-load timing measurements.
 | `/ar/learn/daily/` | 150 KiB | 154 KiB |
 | `/ar/shabab/daily/` | 150 KiB | 154 KiB |
 
-The completed Candidate6 sample measured152.9,704.0,173.2,149.2 and149.2KiB
-respectively. Its first three allowances were155,705 and175KiB. The subsequent
-keyboard focus, native menu-exit and System-label fixes add2,680 bytes to the
-generated shell, and the shared PageTools fixes add141 bytes. The measured
-global and education CSS changes add176 bytes and157 bytes where present.
-The source-delta model therefore adds2,997 or3,154 bytes to these emitted pages;
-raising each affected allowance by the rounded-up3 or4KiB preserves its previous
-spare capacity. All other81 route allowances remain unchanged.
+The completed Candidate6 sample measured 152.9, 704.0, 173.2, 149.2 and 149.2 KiB
+respectively. Its first three allowances were 155, 705 and 175 KiB. The subsequent
+keyboard focus, native menu-exit and System-label fixes add 2,680 bytes to the
+generated shell, and the shared PageTools fixes add 141 bytes. The measured
+global and education CSS changes add 176 bytes and 157 bytes where present.
+The source-delta model therefore adds 2,997 or 3,154 bytes to these emitted pages;
+raising each affected allowance by the rounded-up 3 or 4 KiB preserves its previous
+spare capacity. All other 81 route allowances remain unchanged.
 
 This model is not a final compiled weight result. The final build must run the
 complete existing weight gate, and the change report records baseline and final

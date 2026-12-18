@@ -156,7 +156,7 @@ describe("education: weight budgets and QR", () => {
         /^\/ar\/(cards\/list|sighar\/teachers\/lessons|sighar\/read\/[a-z]+|learn\/teachers\/pathways|learn\/teachers\/quiz|learn\/teachers\/packs|[a-z]+)\/[a-z0-9-]+\/(print\/)?$/.test(b.route) ||
         /^\/ar\/shabab\/(60s|glossary|practice|dilemmas|detective)\/[a-z0-9-]+\/$/.test(b.route);
       expect(routeBuilt(b.route.replace(/^\/ar/, "")) || dynamic, b.route).toBe(true);
-      // The owner-approved shared museum shell adds8KiB to this one dense
+      // The owner-approved shared museum shell adds 8 KiB to this one dense
       // listing. Keep the existing ceiling for every other family.
       expect(b.html).toBeLessThanOrEqual((b.route === "/ar/modern/figures/" ? 708 : 700) * 1024);
       expect(b.js).toBeLessThanOrEqual(30 * 1024);
