@@ -13,7 +13,20 @@
   --quran: "Amiri Quran", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif;
   --size: 1.125rem; --lh: 1.6; --measure: 44rem; --page: 72rem; --r: 12px; --tap: 2.75rem;
   --bar: 0px;
+  --action: var(--teal); --action-hover: var(--teal-ink); --on-action: #fff; --skip-bg: var(--ink); --skip-ink: #fff;
+  --note-bg: #fffdf2; --safety-bg: #fdf3f1; --notice-ink: #5a4100; color-scheme: light;
 }
+:root[data-theme="white"] { --paper: #fff; --card: #fff; --line: #d1d9d9; --line-2: #98a6a6; --teal-tint: #edf5f2; --gold-tint: #f7f2e5; color-scheme: light; }
+:root[data-theme="dark"] { --paper: #101b20; --card: #18282e; --ink: #e7ece7; --ink-2: #becbc8; --line: #354b52; --line-2: #61767b;
+  --teal: #78c9bc; --teal-ink: #a1ddd1; --teal-tint: #193a37; --gold: #cbb06e; --gold-tint: #302b1f;
+  --focus: #9dc3f2; --ok: #a1d4b1; --ok-tint: #1b3429; --try: #e0ba7a; --try-tint: #372c20; --info-tint: #1d3049; --warn: #f0a59b;
+  --action: #21463f; --action-hover: #2c574d; --on-action: #d1ece4; --skip-bg: #1b3b42; --skip-ink: #e7ece7;
+  --note-bg: #27271e; --safety-bg: #352421; --notice-ink: #d7c08a; color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --paper: #101b20; --card: #18282e; --ink: #e7ece7; --ink-2: #becbc8; --line: #354b52; --line-2: #61767b;
+  --teal: #78c9bc; --teal-ink: #a1ddd1; --teal-tint: #193a37; --gold: #cbb06e; --gold-tint: #302b1f;
+  --focus: #9dc3f2; --ok: #a1d4b1; --ok-tint: #1b3429; --try: #e0ba7a; --try-tint: #372c20; --info-tint: #1d3049; --warn: #f0a59b;
+  --action: #21463f; --action-hover: #2c574d; --on-action: #d1ece4; --skip-bg: #1b3b42; --skip-ink: #e7ece7;
+  --note-bg: #27271e; --safety-bg: #352421; --notice-ink: #d7c08a; color-scheme: dark; } }
 html[data-size="b"] { --size: 1.3rem; }
 html[data-size="c"] { --size: 1.5rem; }
 html[data-spacing] { --lh: 1.9; letter-spacing: 0.04em; word-spacing: 0.12em; }
@@ -41,17 +54,18 @@ a:hover { text-decoration-thickness: 0.14em; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 main:focus, .step:focus, .act-q:focus { outline: none; }
 strong { font-weight: 700; }
-button, input, select { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+input, select, textarea { accent-color: var(--teal); }
 img, svg { max-inline-size: 100%; block-size: auto; }
 .i { inline-size: 1.35em; block-size: 1.35em; flex: none; }
 .hon { font-family: var(--arabic); font-size: 1.05em; }
 .ar { font-family: var(--arabic); }
 .quran { font-family: var(--quran); font-size: 1.75em; line-height: 2.3; margin-block-end: 0.3em; }
 
-.skip { position: absolute; inset-inline-start: 0.5rem; inset-block-start: -6rem; z-index: 50; background: var(--ink); color: #fff; padding: 0.7rem 1rem; border-radius: 0 0 8px 8px; }
+.skip { position: absolute; inset-inline-start: 0.5rem; inset-block-start: -6rem; z-index: 50; background: var(--skip-bg); color: var(--skip-ink); padding: 0.7rem 1rem; border-radius: 0 0 8px 8px; }
 .skip:focus { inset-block-start: 0; }
 .draft-band p, .review-band p { margin: 0; }
-.draft-band, .review-band { margin: 0; background: var(--gold-tint); color: #3d2c00; border-block-end: 1px solid var(--gold); text-align: center; padding: 0.4rem 1rem; font-size: 0.9rem; }
+.draft-band, .review-band { margin: 0; background: var(--gold-tint); color: var(--notice-ink); border-block-end: 1px solid var(--gold); text-align: center; padding: 0.4rem 1rem; font-size: 0.9rem; }
 
 /* ---- header --------------------------------------------------------------------------------- */
 .site-head { display: flex; align-items: center; gap: 0.5rem 1.25rem; flex-wrap: wrap; max-inline-size: var(--page); margin-inline: auto; padding: 0.6rem 1rem; }
@@ -59,6 +73,13 @@ img, svg { max-inline-size: 100%; block-size: auto; }
 .emblem .em-book { fill: var(--teal); }
 .emblem .em-door { fill: var(--paper); }
 .emblem .em-path { stroke: var(--gold); stroke-width: 2; stroke-linecap: round; fill: none; }
+/* Dim only the decorative home emblem at night; teaching images keep their original colours. */
+@media screen {
+  :root[data-theme="dark"] .hero-art .emblem { --teal: var(--action-hover); --gold: #8f7d53; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .hero-art .emblem { --teal: var(--action-hover); --gold: #8f7d53; }
+}
 .brand-t { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name { font-family: var(--head); font-weight: 700; font-size: 1.35rem; }
 .brand-family { font-size: 0.8rem; color: var(--ink-2); }
@@ -67,7 +88,7 @@ img, svg { max-inline-size: 100%; block-size: auto; }
 .main-nav ul { display: flex; gap: 0.25rem; }
 .nav-a, .tool { display: inline-flex; align-items: center; gap: 0.4rem; min-block-size: var(--tap); padding: 0.3rem 0.8rem; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; cursor: pointer; }
 .nav-a:hover, .tool:hover { background: var(--teal-tint); }
-.nav-a[aria-current], .tool[aria-current] { background: var(--teal); color: #fff; }
+.nav-a[aria-current], .tool[aria-current] { background: var(--action); color: var(--on-action); }
 .tools { display: flex; align-items: center; gap: 0.25rem; }
 .tool-more { position: relative; }
 .tool-more > summary { list-style: none; }
@@ -119,14 +140,14 @@ main > .hero, main > .band, main > .lesson, main > article, .unit-grid, .lesson-
 .sub, .note, .meta, .act-how, .review-note, .licence, .credit, .recite-note { color: var(--ink-2); font-size: 0.92em; }
 .review-note { border-inline-start: 3px solid var(--gold); padding-inline-start: 0.75rem; margin-block-start: 2rem; }
 .tag { display: inline-block; font: 600 0.78rem/1.4 var(--body); padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid var(--teal); color: var(--teal-ink); background: var(--teal-tint); vertical-align: middle; }
-.tag-draft { border-color: var(--gold); background: var(--gold-tint); color: #5a4100; margin-inline-start: 0.4rem; }
+.tag-draft { border-color: var(--gold); background: var(--gold-tint); color: var(--notice-ink); margin-inline-start: 0.4rem; }
 .notice { background: var(--info-tint); border: 1px solid #b9c7ea; border-radius: var(--r); padding: 0.8rem 1rem; }
 .l-m { color: var(--ink-2); font-size: 0.85em; font-weight: 400; white-space: nowrap; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-block-size: var(--tap); padding: 0.5rem 1.1rem; border: 2px solid var(--teal); border-radius: 999px; background: var(--card); color: var(--teal-ink); font-weight: 700; text-decoration: none; cursor: pointer; text-align: center; }
 .btn:hover { background: var(--teal-tint); }
-.btn-main { background: var(--teal); color: #fff; }
-.btn-main:hover { background: var(--teal-ink); }
+.btn-main { background: var(--action); color: var(--on-action); }
+.btn-main:hover { background: var(--action-hover); }
 .btn-quiet { border-color: transparent; background: transparent; }
 .btn-warn { border-color: var(--warn); color: var(--warn); }
 .btn-small { min-block-size: var(--tap); padding: 0.3rem 0.8rem; font-size: 0.9em; }
@@ -190,7 +211,7 @@ details[open] > summary { border-block-end: 1px solid var(--line); margin-block-
 .contents-list a:hover { border-color: var(--teal); }
 .contents-list a[aria-current] { border-color: var(--teal); background: var(--teal-tint); font-weight: 700; }
 .contents-list .c-n { display: inline-grid; place-items: center; inline-size: 1.9rem; block-size: 1.9rem; border-radius: 50%; background: var(--teal-tint); flex: none; }
-.contents-list a.is-done .c-n { background: var(--teal); color: #fff; }
+.contents-list a.is-done .c-n { background: var(--action); color: var(--on-action); }
 .contents-list .l-m { margin-inline-start: auto; }
 html.js .lesson[data-mode="steps"] .lesson-steps { display: none; }
 @media (min-width: 64rem) {
@@ -228,7 +249,7 @@ blockquote p { margin: 0; }
 .fig { margin-inline: 0; }
 .fig-art { border: 1px solid var(--line); border-radius: var(--r); background: var(--card); overflow: hidden; }
 .fig-art svg { display: block; inline-size: 100%; block-size: auto; }
-.paper-note { margin-block-start: 0.75rem; padding: 0.8rem 1rem; background: #fffdf2; border: 1px solid var(--line-2); border-inline-start: 6px solid var(--gold); border-radius: 4px var(--r) var(--r) 4px; box-shadow: 2px 3px 0 var(--line); max-inline-size: 26rem; }
+.paper-note { margin-block-start: 0.75rem; padding: 0.8rem 1rem; background: var(--note-bg); border: 1px solid var(--line-2); border-inline-start: 6px solid var(--gold); border-radius: 4px var(--r) var(--r) 4px; box-shadow: 2px 3px 0 var(--line); max-inline-size: 26rem; }
 .paper-note p { margin: 0 0 0.3rem; }
 .paper-note-h { font: 700 0.85rem var(--body); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); }
 .paper-note-s { font-style: italic; color: var(--ink-2); font-size: 0.92em; }
@@ -256,7 +277,7 @@ thead th, tbody th { background: var(--teal-tint); }
 caption { text-align: start; font-weight: 700; padding: 0.5rem 0.65rem; }
 .sequence ol { padding-inline-start: 1.5em; }
 .sequence li { margin-block-end: 0.4rem; }
-.safety { border: 2px solid var(--warn); border-radius: var(--r); padding: 0.8rem 1.1rem; background: #fdf3f1; margin-block-end: 1em; }
+.safety { border: 2px solid var(--warn); border-radius: var(--r); padding: 0.8rem 1.1rem; background: var(--safety-bg); margin-block-end: 1em; }
 .safety > :first-child { margin-block-start: 0; color: var(--warn); }
 .safety p:last-child { margin-block-end: 0; }
 
@@ -342,8 +363,8 @@ html.js .lesson-bar { display: flex; }
 .lb { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.05rem; min-inline-size: 3.4rem; min-block-size: 3.4rem; padding: 0.2rem 0.5rem; border: 0; border-radius: 10px; background: transparent; color: var(--ink); font-size: 0.78rem; font-weight: 600; text-decoration: none; cursor: pointer; }
 .lb:hover { background: var(--teal-tint); }
 .lb-steps { flex: 0 1 12rem; }
-.lb-next { background: var(--teal); color: #fff; flex-direction: row; gap: 0.3rem; padding-inline: 1rem; font-size: 1rem; }
-.lb-next:hover { background: var(--teal-ink); }
+.lb-next { background: var(--action); color: var(--on-action); flex-direction: row; gap: 0.3rem; padding-inline: 1rem; font-size: 1rem; }
+.lb-next:hover { background: var(--action-hover); }
 .lb[aria-pressed="true"] { background: var(--teal-tint); box-shadow: inset 0 0 0 2px var(--teal); }
 .sheet { border: 0; border-radius: var(--r); padding: 1.25rem; inline-size: min(34rem, calc(100vw - 1.5rem)); max-block-size: calc(100dvh - 2rem); background: var(--paper); color: var(--ink); box-shadow: 0 20px 60px rgb(27 36 48 / 0.35); }
 .sheet::backdrop { background: rgb(27 36 48 / 0.5); }
@@ -446,7 +467,7 @@ html[data-quiet] .card, html[data-quiet] .act { box-shadow: none; }
 html[data-classroom] [data-progress], html[data-classroom] .continue, html[data-classroom] .evidence-note { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   html:not([data-motion="reduce"]) { scroll-behavior: smooth; }
-  html:not([data-motion="reduce"]) .card, html:not([data-motion="reduce"]) .btn { transition: background-color 120ms, border-color 120ms, box-shadow 120ms; }
+  html:not([data-motion="reduce"]) .card, html:not([data-motion="reduce"]) .btn { transition: border-color 120ms, box-shadow 120ms; }
 }
 @media (forced-colors: active) {
   .btn, .card, .act, .opt label, .act-out, .tag, .state, .lb, .contents-list a { border: 2px solid CanvasText; }
@@ -457,7 +478,7 @@ html[data-classroom] [data-progress], html[data-classroom] .continue, html[data-
 
 /* ---- print: text first, no chrome ---------------------------------------------------------------- */
 @media print {
-  :root { --size: 11pt; --bar: 0px; }
+  :root, :root[data-theme], :root:not([data-theme]) { --paper: #fff; --card: #fff; --ink: #000; --ink-2: #333; --line: #999; --line-2: #777; --teal: #084f49; --teal-ink: #084f49; --teal-tint: #fff; --gold: #765717; --gold-tint: #fff; --ok: #17603a; --ok-tint: #fff; --try: #734000; --try-tint: #fff; --info-tint: #fff; --warn: #9b1c1c; --note-bg: #fff; --safety-bg: #fff; --notice-ink: #333; --size: 11pt; --bar: 0px; color-scheme: light; }
   body { background: #fff; color: #000; padding: 0; }
   .site-head, .site-foot, .tabbar, .lesson-bar, .crumbs, .skip, .draft-band, .review-band, .js-only, .no-print, .next-choices, .step-go, .lesson-steps, .orient, .act-btns, .pager, dialog { display: none !important; }
   html.js .lesson[data-mode="steps"] .step:not(.is-current) { display: block; }

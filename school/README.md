@@ -73,6 +73,16 @@ A course is added by listing it in `content/catalog.yaml`, marking its row in `p
 
 ## Read next
 
+For interface changes, start with the shared
+[interface engineering guide](../docs/engineering/museum-interface.md).
+School keeps its own styles and client code: appearance tokens live in
+`src/styles/site.css`, initial settings in `src/client/ui.js`, and the Settings
+controls in `src/client/panels.js`. UI words belong in all seven `i18n/` dictionaries;
+lesson prose stays in `content/`. System, Light, Dark and White choices use the
+existing optional memory modes. A setting must never enable storage by itself.
+Check actual lesson/activity states in each appearance, including no-script,
+print, large text, native form controls and the clear-memory flow.
+
 - `docs/founder-brief.md`: what only the founder can do, and the order to do it in.
 - `docs/requirements.md`: every requirement, where it lives, how it is tested, and its status.
 - `docs/reviews/how-to-approve.md`: how a human reviewer approves a lesson.

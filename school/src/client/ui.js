@@ -22,6 +22,10 @@ de.dataset.ui = pick.locale;
 de.dataset.uiDir = C.rtl.includes(pick.locale) ? "rtl" : "ltr";
 if (settings) for (const k of ["size", "spacing", "quiet", "lowdata", "motion", "classroom"]) if (settings[k]) de.dataset[k] = settings[k] === true ? "" : String(settings[k]);
 
+const theme = ["light", "dark", "white"].includes(settings?.theme) ? settings.theme : "system";
+de.dataset.themeChoice = theme;
+de.dataset.theme = theme === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : theme;
+
 const S = (window.__school = { ui: pick.locale, from: pick.from, dict: null, ready: Promise.resolve() });
 if (pick.locale !== "en" && C.dicts[pick.locale]) {
   // Interface words stay hidden for a moment so English does not flash before the translation.

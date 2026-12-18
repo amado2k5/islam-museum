@@ -38,27 +38,45 @@ export function initLanguage() {
 const TOGGLES = ["spacing", "quiet", "lowdata", "motion", "classroom"];
 export function initSettings() {
   const de = document.documentElement;
-  const cur = () => ({ size: de.dataset.size || "a", ...Object.fromEntries(TOGGLES.map((k) => [k, k in de.dataset])) });
+  const cur = () => ({ theme: de.dataset.themeChoice || "system", size: de.dataset.size || "a", ...Object.fromEntries(TOGGLES.map((k) => [k, k in de.dataset])) });
   const set = (k, v) => {
-    if (k === "size") { if (v === "a") delete de.dataset.size; else de.dataset.size = v; }
+    if (k === "theme") {
+      if (!["system", "light", "dark", "white"].includes(v)) return;
+      de.dataset.themeChoice = v;
+      de.dataset.theme = v === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : v;
+    }
+    else if (k === "size") { if (v === "a") delete de.dataset.size; else de.dataset.size = v; }
     else if (k === "motion") { if (v) de.dataset.motion = "reduce"; else delete de.dataset.motion; }
     else if (v) de.dataset[k] = ""; else delete de.dataset[k];
-    if (store.getMode() !== "none") store.update((s) => { const c = cur(); s.set = { ...(c.size !== "a" ? { size: c.size } : {}), ...Object.fromEntries(TOGGLES.filter((x) => c[x]).map((x) => [x, x === "motion" ? "reduce" : true])) }; });
+    store.update((s) => { const c = cur(); s.set = { ...(c.theme !== "system" ? { theme: c.theme } : {}), ...(c.size !== "a" ? { size: c.size } : {}), ...Object.fromEntries(TOGGLES.filter((x) => c[x]).map((x) => [x, x === "motion" ? "reduce" : true])) }; });
     for (const m of $$("[data-settings-mount]")) sync(m);
   };
-  const sync = (mount) => { const c = cur(); for (const i of $$("input", mount)) { if (i.type === "radio") i.checked = i.value === c.size; else i.checked = !!c[i.name.replace(/^set-/, "")]; } };
+  const sync = (mount) => { const c = cur(); for (const i of $$("input", mount)) { if (i.type === "radio") i.checked = i.value === (i.name.startsWith("set-theme-") ? c.theme : c.size); else i.checked = !!c[i.name.replace(/^set-/, "")]; } };
   $$("[data-settings-mount]").forEach((mount, n) => {
     const form = el("form", { className: "settings" });
     const size = el("fieldset", {}, el("legend", {}, label("settings.size")));
     const seg = el("div", { className: "seg" });
     for (const [v, key] of [["a", "settings.sizeA"], ["b", "settings.sizeB"], ["c", "settings.sizeC"]]) seg.append(el("label", {}, el("input", { type: "radio", name: `set-size-${n}`, value: v }), label(key)));
     size.append(seg); form.append(size);
+    const appearance = el("fieldset", {}, el("legend", {}, label("settings.theme")));
+    const choices = el("div", { className: "seg" });
+    for (const v of ["system", "light", "dark", "white"]) choices.append(el("label", {}, el("input", { type: "radio", name: `set-theme-${n}`, value: v }), label(`settings.theme${v[0].toUpperCase()}${v.slice(1)}`)));
+    appearance.append(choices); form.append(appearance);
     for (const k of TOGGLES) form.append(el("label", { className: "switch" }, el("input", { type: "checkbox", name: `set-${k}` }), label(`settings.${k}`)));
     form.append(label("settings.note", undefined, "p"));
     form.lastElementChild.className = "note";
-    form.addEventListener("change", (e) => { const i = e.target; if (i.type === "radio") set("size", i.value); else set(i.name.replace(/^set-/, ""), i.checked); });
+    form.addEventListener("change", (e) => { const i = e.target; if (i.type === "radio") set(i.name.startsWith("set-theme-") ? "theme" : "size", i.value); else set(i.name.replace(/^set-/, ""), i.checked); });
     form.addEventListener("submit", (e) => e.preventDefault());
     mount.replaceChildren(form); sync(mount);
+  });
+  const scheme = matchMedia("(prefers-color-scheme: dark)");
+  const systemThemeChanged = () => { if ((de.dataset.themeChoice || "system") === "system") de.dataset.theme = scheme.matches ? "dark" : "light"; };
+  if (typeof scheme.addEventListener === "function") scheme.addEventListener("change", systemThemeChanged);
+  else scheme.addListener?.(systemThemeChanged);
+  // Clearing optional memory also removes an appearance choice; it does not write a new record.
+  document.addEventListener("school:cleared", () => {
+    de.dataset.themeChoice = "system"; de.dataset.theme = scheme.matches ? "dark" : "light";
+    for (const m of $$("[data-settings-mount]")) sync(m);
   });
   for (const a of $$("[data-open-settings]")) a.addEventListener("click", () => {}); // plain link to Help: works without scripts too
 }

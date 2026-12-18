@@ -64,9 +64,19 @@ test/
 
 ## How a page is made
 
+For UI maintenance, read the [interface engineering guide](../docs/engineering/museum-interface.md).
+Appearance tokens belong in `src/styles/app.css`, the native theme selector in
+`tools/lib/pages.mjs` and `src/client/main.ts`, and its labels in all seven
+`src/i18n/` dictionaries. Preserve System, Light, Dark, White and Sepia choices.
+The prepaint reader and `src/client/store.ts` must agree on recovery preferences;
+`test/store.test.ts` covers transaction completion, reset, import, unavailable
+storage and the optional `oie-pending` journal. Real immediate-reload browser
+checks supplement those tests. Keep course prose and source passages in their
+existing editorial locations, independently of visual changes.
+
 `tools/build.mjs` reads the curriculum and writes plain HTML to `dist/`. Every page reads without scripts: the lesson text, the passages, the answers to exercises (folded), the explorer as a table. Scripts add the learner's record, the interactive exercises, the highlighting in the explorer and the labs.
 
-Interface text is in seven languages (ar, en, ur, fr, es, tr, id). Course texts are in English first, with Arabic titles and Arabic source passages; lesson pages exist under `/en/` and the other languages link to them, marked as English.
+Interface text is in seven languages (ar, en, ur, fr, es, tr, id). Every written lesson has a route in each interface language, so menus, outlines and navigation retain the reader's locale. Instructional text remains English until translated, with the appropriate English marker; Arabic titles and source passages retain their own language.
 
 ## Rules that bind every change
 

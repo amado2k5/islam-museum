@@ -54,7 +54,7 @@ ${alts}
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css?v=${site.stamp}">
-<script>try{var p=JSON.parse(localStorage.getItem("oie-prefs")||"{}");if(p.theme)document.documentElement.dataset.theme=p.theme;if(p.size)document.documentElement.style.setProperty("--read-size",p.size+"px")}catch(e){}</script>
+<script>(()=>{let p={};try{let s=JSON.parse(localStorage.getItem("oie-pending")||"null");if(s?.recover==="oie-state")s=JSON.parse(localStorage.getItem("oie-state")||"null");const o=x=>x&&typeof x==="object"&&!Array.isArray(x);p=s?.v===1&&[s.prefs,s.lessons,s.cards,s.notes,s.resp,s.days].every(o)&&Array.isArray(s.plan)?s.prefs:JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{try{p=JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{}}const t=["light","dark","white","sepia"].includes(p.theme)?p.theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(Number.isFinite(p.size)&&p.size>=15&&p.size<=28)document.documentElement.style.setProperty("--read-size",p.size+"px")})()</script>
 </head>
 <body>
 <a class="skip" href="#main">${esc(T("site.skip"))}</a>
@@ -65,7 +65,7 @@ ${bare ? "" : `<header class="top" id="top">
   <div class="top-tools">
     <a class="icon-btn" href="${u(lang, "search")}" aria-label="${esc(T("nav.search"))}" title="${esc(T("nav.search"))}">${ICON.search}</a>
     <details class="menu lang-menu"><summary class="icon-btn" aria-label="${esc(T("nav.language"))}" title="${esc(T("nav.language"))}">${ICON.globe}<span class="lang-code">${lang.toUpperCase()}</span></summary><div class="menu-pop">${LANGS.map((l) => `<a href="/${l.code}/${langsFor && !langsFor.includes(l.code) ? altRest : rest}" lang="${l.code}" dir="${l.dir}"${l.code === lang ? ' aria-current="true"' : ""}>${l.name}</a>`).join("")}</div></details>
-    <button class="icon-btn" type="button" data-theme-toggle aria-label="${esc(T("nav.theme"))}" title="${esc(T("nav.theme"))}">${ICON.theme}</button>
+    <label class="theme-control"><span>${esc(T("nav.theme"))}</span><select data-theme-select aria-label="${esc(T("nav.theme"))}">${["system", "light", "dark", "white", "sepia"].map((choice) => `<option value="${choice}">${esc(T("theme." + choice))}</option>`).join("")}</select></label>
   </div>
 </header>
 ${site.target === "release" ? `<p class="draft-band" role="note">${esc(T("site.released"))} <a href="${u(lang, "about")}#status">${esc(T("site.draftMore"))}</a></p>` : `<p class="draft-band" role="note">${esc(T("site.draft"))} <a href="${u(lang, "about")}#status">${esc(T("site.draftMore"))}</a></p>`}`}
@@ -197,7 +197,7 @@ export function pathwaysPage(site, lang) {
 <header class="page-h"><div><h1>${esc(T("path.title"))}</h1><p class="lede">${esc(T("path.lede"))}</p></div></header>
 <nav class="jump"><a href="#whole">${esc(T("path.whole"))}</a><a href="#spec">${esc(T("path.spec"))}</a><a href="#strands">${esc(T("path.strands"))}</a><a href="#alacarte">${esc(T("path.alacarte"))}</a><a href="#planner">${esc(T("path.planner"))}</a></nav>
 <section class="block" id="whole"><header class="block-h"><h2>${esc(T("path.whole"))}</h2><p>${esc(T("path.wholeLede"))}</p></header><ol class="whole">${whole}</ol><p><a class="btn" href="${u(lang, "programme")}">${esc(T("nav.programme"))} ${ICON.arrow}</a></p></section>
-<section class="block" id="spec"><header class="block-h"><h2>${esc(T("path.spec"))}</h2><p>${esc(T("path.specLede"))}</p></header><div class="tracks">${tracks}</div></section>
+<section class="block" id="spec"><span id="strand-specialization" aria-hidden="true"></span><header class="block-h"><h2>${esc(T("path.spec"))}</h2><p>${esc(T("path.specLede"))}</p></header><div class="tracks">${tracks}</div></section>
 <section class="block" id="strands"><header class="block-h"><h2>${esc(T("path.strands"))}</h2><p>${esc(T("path.strandsLede"))}</p></header><div class="strands">${strands}</div></section>
 <section class="block" id="alacarte"><header class="block-h"><h2>${esc(T("path.alacarte"))}</h2><p>${esc(T("path.alacarteLede"))}</p></header><div class="plan" data-plan><h3>${esc(T("path.myplan"))} <span class="plan-count" data-plan-count></span></h3><p class="plan-empty" data-plan-empty>${esc(T("path.planEmpty"))}</p><ol class="plan-list" data-plan-list></ol><p class="plan-missing" data-plan-missing hidden></p></div><p><a class="btn" href="${u(lang, "courses")}">${esc(T("course.catalogue"))} ${ICON.arrow}</a></p></section>
 <section class="block" id="planner"><header class="block-h"><h2>${esc(T("path.planner"))}</h2></header><div class="planner" data-planner><label for="pace">${esc(T("path.pace"))}${colon(lang)} <output data-pace-out>10</output></label><input id="pace" type="range" min="2" max="40" step="1" value="10" data-pace><p class="planner-out" data-pace-result data-tpl="${esc(T("path.paceResult"))}"></p><p class="planner-out" data-plan-result data-tpl="${esc(T("path.planResult"))}" hidden></p><div class="planner-bars" data-pace-bars></div></div></section>
