@@ -2,6 +2,7 @@
 // The Museum Passport page (E1): every stamp, grouped by band, with the count, the review-due line, print,
 // share and a two-step erase. Reads localStorage only; prints blank (to fill by hand) without JavaScript.
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProgressBackup from "../../../components/ProgressBackup.astro";
 import Qr from "../../../components/Qr.astro";
 import { ui, LANGS, fmt, type Lang } from "../../../lib/i18n";
 import { viewBands, viewStamps, stampRules } from "../../../lib/edu";
@@ -55,6 +56,7 @@ const groups = bands.map((b) => ({ band: b, stamps: stamps.filter((s) => s.band 
     ))}
 
     <p class="muted">{E.passport_print_note}</p>
+    <ProgressBackup lang={lang} />
     <p class="no-print"><a class="chip" href={`/${lang}/learn/parents/weekly/`}>{E.wk_title}</a> <a class="chip" href={`/${lang}/learn/shelf/`}>{E.sh_open}</a></p>
     <Qr lang={lang} path={path} />
     <script type="application/json" data-passport-rules set:html={JSON.stringify(stampRules())} />
