@@ -174,7 +174,6 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
     </MuseumScene>
     <MuseumScene {lang} id="museum-learning" label={T.nav.learn} next="museum-today" nextLabel={T.nav.today}>
       <div class="wrap">
-        {DIVE_IS_LIVE && <DiveFront lang={lang} />}
         {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
         {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
       </div>
@@ -382,6 +381,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <div class="museum-horizons wrap">
         <WorldStrip lang={lang} />
         <div id="museum-future"><FutureStrip lang={lang} /></div>
+        {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       </div>
     </MuseumScene>
     <MuseumScene {lang} id="museum-art" label={T.nav.art} next="museum-gifts" nextLabel={T.nav.shop}>
