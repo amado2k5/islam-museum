@@ -29,7 +29,15 @@ export const ring = (key, size = "") => `<span class="ringbox ${size}"><svg clas
 
 import { pageTools, PAGE_TOOL_KEYS } from "../../../shared/page-tools/render.mjs";
 
-/** The document around every page. */
+/**
+ * The document around every page.
+ *
+ * Its one inline script paints the reader's appearance and text size before the page shows. A reader who
+ * followed the museum's link arrives with the museum's appearance in the fragment (`#theme=system|light|
+ * dark|white`): the script shows it when this page would otherwise open in the opposite of it, takes the
+ * fragment out of the address and leaves the value in `window.__oieLook` for `src/client/main.ts`, which
+ * saves it by the same rule (`src/client/appearance.ts`). Without that fragment nothing here changes.
+ */
 export function shell(site, lang, { page, title, desc, body, rest = "", altRest = "", bare = false, langsFor = null }) {
   const T = site.T(lang);
   const dir = dirOf(lang);
@@ -56,7 +64,7 @@ ${alts}
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css?v=${site.stamp}">
-<script>(()=>{let p={};try{let s=JSON.parse(localStorage.getItem("oie-pending")||"null");if(s?.recover==="oie-state")s=JSON.parse(localStorage.getItem("oie-state")||"null");const o=x=>x&&typeof x==="object"&&!Array.isArray(x);p=s?.v===1&&[s.prefs,s.lessons,s.cards,s.notes,s.resp,s.days].every(o)&&Array.isArray(s.plan)?s.prefs:JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{try{p=JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{}}const t=["light","dark","white","sepia"].includes(p.theme)?p.theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(Number.isFinite(p.size)&&p.size>=15&&p.size<=28)document.documentElement.style.setProperty("--read-size",p.size+"px")})()</script>
+<script>(()=>{let p={};try{let s=JSON.parse(localStorage.getItem("oie-pending")||"null");if(s?.recover==="oie-state")s=JSON.parse(localStorage.getItem("oie-state")||"null");const o=x=>x&&typeof x==="object"&&!Array.isArray(x);p=s?.v===1&&[s.prefs,s.lessons,s.cards,s.notes,s.resp,s.days].every(o)&&Array.isArray(s.plan)?s.prefs:JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{try{p=JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{}}const d=matchMedia("(prefers-color-scheme: dark)").matches,k=x=>x==="dark"||x==="system"&&d;let t=["light","dark","white","sepia"].includes(p.theme)?p.theme:"system";try{const m=/^#theme=(system|light|dark|white)$/.exec(location.hash);if(m){window.__oieLook=m[1];if(m[1]==="white"?t!=="white":k(m[1])!==k(t))t=m[1];history.replaceState(history.state,"",location.pathname+location.search)}}catch{}document.documentElement.dataset.theme=t==="system"?(d?"dark":"light"):t;if(Number.isFinite(p.size)&&p.size>=15&&p.size<=28)document.documentElement.style.setProperty("--read-size",p.size+"px")})()</script>
 </head>
 <body>
 <a class="skip" href="#main">${esc(T("site.skip"))}</a>
@@ -162,7 +170,7 @@ export function programmePage(site, lang) {
     return `<section class="year" id="y${y.n}"><header class="year-h"><div><span class="year-n">${esc(T("unit.year"))} ${y.n}</span><h3>${esc(tx(y.title, lang))}</h3><p><b>${esc(T("home.canDo"))}</b> ${esc(tx(y.can_do, lang))}</p><p class="milestone"><b>${esc(T("prog.milestone"))}${colon(lang)}</b> ${esc(tx(y.milestone, lang))}</p></div>${ring("year:" + y.n, "ring-l")}</header><div class="sems">${sems}</div></section>`;
   }).join("");
   const max = 480;
-  const grid = `<div class="table-wrap"><table class="heat"><thead><tr><th></th>${P.years.map((y) => `<th>${esc(T("unit.year"))} ${y.n}</th>`).join("")}<th>${esc(T("unit.hours"))}</th></tr></thead><tbody>${P.strands.map((s) => { const o = sh.get(s.id); return `<tr class="st-${s.id}"><th scope="row"><i class="sw"></i>${esc(tx(s.title, lang))}</th>${o.years.map((h) => `<td><span class="heat-c" style="--a:${(h / max).toFixed(2)}">${h || ""}</span></td>`).join("")}<td><b>${o.total}</b></td></tr>`; }).join("")}</tbody></table></div>`;
+  const grid = `<div class="table-wrap" tabindex="0"><table class="heat"><thead><tr><th></th>${P.years.map((y) => `<th>${esc(T("unit.year"))} ${y.n}</th>`).join("")}<th>${esc(T("unit.hours"))}</th></tr></thead><tbody>${P.strands.map((s) => { const o = sh.get(s.id); return `<tr class="st-${s.id}"><th scope="row"><i class="sw"></i>${esc(tx(s.title, lang))}</th>${o.years.map((h) => `<td><span class="heat-c" style="--a:${(h / max).toFixed(2)}">${h || ""}</span></td>`).join("")}<td><b>${o.total}</b></td></tr>`; }).join("")}</tbody></table></div>`;
   const bridge = [...cur.courses.values()].filter((c) => c.kind === "bridge").map((c) => courseCard(site, lang, c, { compact: true })).join("");
   const body = `
 <header class="page-h"><div><h1>${esc(T("prog.title"))}</h1><p class="lede">${esc(T("prog.lede"))}</p></div>${ring("programme", "ring-xl")}</header>
@@ -289,7 +297,7 @@ export function aboutPage(site, lang, aboutMd) {
   const T = site.T(lang);
   const cov = site.cov;
   const byYear = [0, 1, 2, 3, 4, 5].map((y) => { const rows = cov.rows.filter((r) => (r.year || 0) === y); const s = (f) => rows.reduce((a, r) => a + f(r), 0); return `<tr><th scope="row">${y ? `${esc(T("unit.year"))} ${y}` : esc(T("prog.bridge"))}</th><td>${rows.length}</td><td>${s((r) => (r.hasSpec ? 1 : 0))}</td><td>${fmt(s((r) => r.lessons))}</td><td>${fmt(s((r) => r.written))}</td><td>${fmt(s((r) => r.words))}</td></tr>`; }).join("");
-  const table = `<div class="table-wrap"><table class="cov"><thead><tr><th></th><th>Units</th><th>Specified</th><th>Lessons planned</th><th>Lessons written</th><th>Words written</th></tr></thead><tbody>${byYear}</tbody><tfoot><tr><th scope="row">All</th><td>${cov.courses}</td><td>${cov.specified}</td><td>${fmt(cov.lessons)}</td><td>${fmt(cov.written)}</td><td>${fmt(cov.words)}</td></tr></tfoot></table></div><p class="muted">Built ${esc(site.builtAt)}. "Written" counts only lessons that pass every automatic check. None has yet been reviewed by a qualified scholar.</p>`;
+  const table = `<div class="table-wrap" tabindex="0"><table class="cov"><thead><tr><th></th><th>Units</th><th>Specified</th><th>Lessons planned</th><th>Lessons written</th><th>Words written</th></tr></thead><tbody>${byYear}</tbody><tfoot><tr><th scope="row">All</th><td>${cov.courses}</td><td>${cov.specified}</td><td>${fmt(cov.lessons)}</td><td>${fmt(cov.written)}</td><td>${fmt(cov.words)}</td></tr></tfoot></table></div><p class="muted">Built ${esc(site.builtAt)}. "Written" counts only lessons that pass every automatic check. None has yet been reviewed by a qualified scholar.</p>`;
   const body = `<article class="prose about"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h1>${esc(T("about.title"))}</h1>${md(aboutMd).replace("<!--coverage-->", table)}</article>`;
   return shell(site, lang, { page: "about", title: T("about.title"), body, rest: "about/" });
 }

@@ -34,6 +34,69 @@ export function initLanguage() {
   }, true);
 }
 
+// ---- appearance that came with the visit ------------------------------------------------------
+// With no memory chosen, an appearance that came from the museum lasts for the visit without being stored
+// (ui.js reads what is handed on here, before the page paints).
+const HAND = "look-5c:"; // the same words as HANDED in ui.js
+/** The tab's name is emptied, if this school gave it. It holds an appearance only while a link is followed. */
+const letGo = () => { try { if (window.name.startsWith(HAND)) window.name = ""; } catch { /* the tab keeps its name */ } };
+/** This page's entry in the tab's history notes the visit's appearance, or stops noting it. */
+function noteLook(look) {
+  try {
+    const now = history.state && typeof history.state === "object" ? history.state : null;
+    if (((now && now.look) || "") === look) return;
+    const next = { ...now };
+    if (look) next.look = look; else delete next.look;
+    history.replaceState(Object.keys(next).length ? next : null, "");
+  } catch { /* the entry stays as it is */ }
+}
+/** The visit's appearance ends here: nothing hands it on and this page's entry forgets it. */
+function endVisitAppearance() {
+  const s = window.__school;
+  s.theme = ""; s.carried = "";
+  letGo(); noteLook("");
+}
+/**
+ * The first-paint script (ui.js) has already applied an appearance that came with the visit: the museum's,
+ * taken on this page or handed on by the school page before it. Here it joins what the page holds, so that
+ * a memory already chosen saves it as the school's own setting, and a memory chosen later keeps it. With no
+ * memory nothing is written to storage, and the appearance goes on to the next school page with the link.
+ */
+export function initAppearance() {
+  const s = window.__school, look = s.carried || s.theme;
+  if (look) store.update((st) => { const set = { ...(st.set ?? {}) }; if (look === "system") delete set.theme; else set.theme = look; st.set = set; });
+  const visiting = () => (s.theme && store.getMode() === "none" ? s.theme : "");
+  // Heard last, on the window, so that the link's address is final and a click another part of the page
+  // has answered itself is known. A link followed in this tab gives the tab a name for the length of the
+  // step. A link opened in a new tab carries the fragment the museum's links carry, taken off again at once.
+  const follow = (e) => {
+    if (e.defaultPrevented) return letGo();
+    if (e.type === "auxclick" && e.button !== 1) return;
+    const now = visiting(), link = now ? e.target.closest?.("a[href]") : null;
+    if (!link || link.origin !== location.origin || link.hasAttribute("download")) return;
+    if (link.pathname === location.pathname && link.search === location.search && link.href.includes("#")) return; // a place on this page
+    const here = e.type === "click" && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) && (!link.target || link.target === "_self");
+    if (here) { if (!window.name) window.name = HAND + now; return; }
+    if (link.hash) return; // it has a place of its own to go to: the new tab opens in the device's setting
+    const plain = link.getAttribute("href");
+    link.hash = `theme=${now}`;
+    setTimeout(() => link.setAttribute("href", plain), 0);
+  };
+  window.addEventListener("click", follow);
+  window.addEventListener("auxclick", follow);
+  // A reader still on this page was not taken anywhere: the name is not left on the tab for another site.
+  for (const type of ["pointerdown", "keydown"]) window.addEventListener(type, letGo, true);
+  window.addEventListener("pageshow", (e) => { if (e.persisted) letGo(); });
+  // A step of a lesson, or a place on the page, makes an entry of its own in the tab's history: it notes the
+  // appearance as this page's first entry did, so that a reload or Back there brings it back too.
+  const note = () => { const now = visiting(); if (now) noteLook(now); };
+  window.addEventListener("hashchange", note);
+  window.addEventListener("popstate", note);
+  document.addEventListener("school:step", note);
+  // "Clear this browser" forgets the visit's appearance too.
+  document.addEventListener("school:cleared", endVisitAppearance);
+}
+
 // ---- reading settings ---------------------------------------------------------------------------
 const TOGGLES = ["spacing", "quiet", "lowdata", "motion", "classroom"];
 export function initSettings() {
@@ -44,6 +107,9 @@ export function initSettings() {
       if (!["system", "light", "dark", "white"].includes(v)) return;
       de.dataset.themeChoice = v;
       de.dataset.theme = v === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : v;
+      // The learner's own choice ends an appearance that came from the museum. Like every setting it then
+      // lasts for this page, unless a memory is chosen.
+      endVisitAppearance();
     }
     else if (k === "size") { if (v === "a") delete de.dataset.size; else de.dataset.size = v; }
     else if (k === "motion") { if (v) de.dataset.motion = "reduce"; else delete de.dataset.motion; }

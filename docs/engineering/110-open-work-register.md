@@ -26,7 +26,7 @@ snapshot: check an item again before working on it. Production ran `f5842a5dc3e`
 | P | Item | Note | Who |
 |---|---|---|---|
 | 1 | Homepage Lighthouse 84 to 89 against a budget of 90 (`docs/engineering/05-testing.md`) | fails every pull request | agent, with an approved proposal |
-| 1 | University translations older than the English (Urdu 643 of 644, Arabic 246 of 2,066 lesson files) with no stale notice | show a notice, then re-translate by the Word route | agent, then translation |
+| 2 | University translations made from an older English lesson: Urdu 643 of 644 (the sampled ones differ in the text); Arabic 246 of 2,066 (11 of 12 sampled differ only in the file's metadata) | re-translate by the Word route; a reader notice needs a text-only fingerprint first | translation |
 | 2 | QUR201 lesson 5.4 says Ibn al-Jazari gives three positions; the print-check note says two; "fifteen years" in its course file | check the *Nashr* before changing | agent |
 | 2 | Nature pages with no `{cite:}` in the summary show no sources (`site/src/pages/[lang]/nature/[slug].astro`) | list the record's `sources` | agent |
 | 2 | `/en/learn/` and `/en/future/` have no breadcrumb (issue 6515) | page files only | agent |

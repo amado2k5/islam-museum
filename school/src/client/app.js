@@ -8,11 +8,12 @@ import { initActivities } from "./activities.js";
 import { initLesson } from "./lesson.js";
 import { initListen } from "./listen.js";
 import { initPodcast } from "./podcast.js";
-import { initLanguage, initSettings, initMemory, renderWork, initContinue, initPractice, initSearch, initCheck, initPrint } from "./panels.js";
+import { initLanguage, initAppearance, initSettings, initMemory, renderWork, initContinue, initPractice, initSearch, initCheck, initPrint } from "./panels.js";
 import { initOffline } from "./offline.js";
 
 async function start() {
   store.init();
+  initAppearance();
   await window.__school.ready;
   initSettings(); // builds its controls first, so they are translated with everything else
   applyUi(document);

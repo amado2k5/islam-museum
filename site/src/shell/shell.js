@@ -321,6 +321,30 @@ document.addEventListener('focusin', event => {
   });
 })();
 
+// The School and the University are sites of their own, so a browser keeps their settings apart from the
+// museum's: neither can read the appearance chosen here, and each opened in the device's own light or dark
+// whatever the museum was showing. A link to either one therefore carries the museum's appearance in its
+// fragment (#theme=system|light|dark|white), which is never sent to a server. Each site takes it only when
+// it would otherwise open in the opposite of the museum (school/src/client/ui.js,
+// university/src/client/appearance.ts) and removes it from the address. The fragment is added as the link
+// is followed and taken off again at once, so a link that is copied or shared stays plain. The test copy of
+// the museum (UAT) serves the same file and points its links at the two sites' own test hosts.
+(function () {
+  const HOSTS = ['school.islam.museum', 'university.islam.museum', 'uat-school.islam.museum', 'uat-university.islam.museum'];
+  const carry = event => {
+    if (event.type === 'auxclick' && event.button !== 1) return; // a middle click opens a tab; other buttons follow nothing
+    const link = event.target?.closest?.('a[href]');
+    if (!link || link.protocol !== 'https:' || !HOSTS.includes(link.hostname) || link.hash) return;
+    const root = document.documentElement, theme = root.dataset.theme;
+    const look = theme === 'light' && root.dataset.surface === 'white' ? 'white' : theme === 'light' || theme === 'dark' ? theme : 'system';
+    const plain = link.getAttribute('href');
+    link.hash = `theme=${look}`;
+    setTimeout(() => link.setAttribute('href', plain), 0);
+  };
+  document.addEventListener('click', carry, true);
+  document.addEventListener('auxclick', carry, true);
+})();
+
 // All legacy fragment destinations stay in the document. Reveal their containing
 // disclosures for direct links, history traversal, keyboard links and print.
 (function () {

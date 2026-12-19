@@ -103,6 +103,24 @@ async function closeNavigation(page) {
   const button = page.locator('#menu-btn');
   if (await button.isVisible() && await button.getAttribute('aria-expanded') === 'true') await page.keyboard.press('Escape');
 }
+// What each link to the School or the University holds while it is followed, and once the click is over. Both are
+// sites of their own and cannot read the museum's appearance, so the shell adds it to the link's fragment for the
+// click and takes it off again. The click is cancelled here: nothing is requested and the page does not move.
+async function programmeLinksFollowed(page) {
+  return page.evaluate(async () => {
+    const out = [];
+    // The test copy of the museum (UAT) points the same links at the two sites' test hosts.
+    for (const link of document.querySelectorAll('a[href^="https://school.islam.museum"], a[href^="https://university.islam.museum"], a[href^="https://uat-school.islam.museum"], a[href^="https://uat-university.islam.museum"]')) {
+      const plain = link.href; let during = null;
+      const stop = event => { during = link.href; event.preventDefault(); };
+      link.addEventListener('click', stop); link.click(); link.removeEventListener('click', stop);
+      await new Promise(resolve => setTimeout(resolve, 20));
+      out.push({ plain, during, after: link.href });
+    }
+    return out;
+  });
+}
+
 async function appearance(page, theme) {
   await openNavigation(page);
   const preferences = page.locator('#a11y-prefs');
@@ -502,6 +520,8 @@ try {
       await goto(page, `/${lang}/accessibility/`);
       const initial = await state();
       check('fresh_system_mode_has_correct_action', initial.theme === null && initial.surface === null && initial.choice === 'system' && actionMatches(initial), initial);
+      const fresh = await programmeLinksFollowed(page);
+      check('system_mode_tells_school_and_university_to_follow_the_device', fresh.length >= 2 && fresh.every(l => l.during === `${l.plain}#theme=system` && l.after === l.plain), fresh);
       await page.emulateMedia({ colorScheme: 'dark' });
       const dark = await state();
       check('system_change_updates_colors_and_shortcut_action', dark.systemDark && dark.background !== initial.background && dark.foreground !== initial.foreground && actionMatches(dark), { initial, dark });
@@ -540,6 +560,8 @@ try {
       check('all_nine_wings_and_104_explorers_remain_below_entrance', home.wings.length === 9 && new Set(home.wings.map(e => e.href)).size === 9 && home.explorers.length === 104 && home.wings.concat(home.explorers).every(e => e.href?.startsWith(`/${lang}/`) && e.text), { wings: home.wings, explorers: home.explorers });
       check('correct_page_direction', await page.locator('html').getAttribute('dir') === (['ar','ur'].includes(lang) ? 'rtl' : 'ltr'));
       check('programmes_keep_order_and_independent_school_origin', await page.locator('.nav-tools .programme-link').evaluateAll((es, lang) => es.length === 2 && es[0].getAttribute('href') === `https://university.islam.museum/${lang}/` && es[1].getAttribute('href') === 'https://school.islam.museum/' && es[0].nextElementSibling === es[1], lang));
+      const followed = await programmeLinksFollowed(page);
+      check('links_to_school_and_university_carry_this_appearance_only_while_followed', followed.length >= 2 && followed.every(l => l.during === `${l.plain}#theme=${theme}` && l.after === l.plain), followed);
       check('no_horizontal_overflow', home.entrance.scrollWidth <= home.entrance.width + 1, home.entrance);
       check('first_scene_search_ten_doors_and_onward_cue_fit_standard_desktop', home.entrance.scrollY <= 1 && home.entrance.bottom <= home.entrance.viewport + 1 && home.entrance.bounds.length === 14 && home.entrance.bounds.every(r => r.width > 0 && r.height > 0 && r.left >= -1 && r.right <= home.entrance.width + 1 && r.top >= home.entrance.headerBottom - 1 && r.bottom <= home.entrance.viewport + 1), home.entrance);
       check('art_is_decorative', await page.locator('.museum-atmosphere').getAttribute('aria-hidden') === 'true');

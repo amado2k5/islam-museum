@@ -86,6 +86,12 @@ School keeps its own styles and client code: appearance tokens live in
 controls in `src/client/panels.js`. UI words belong in all seven `i18n/` dictionaries;
 lesson prose stays in `content/`. System, Light, Dark and White choices use the
 existing optional memory modes. A setting must never enable storage by itself.
+A reader who follows the museum's link arrives with the museum's appearance in
+the fragment (`#theme=`): it is taken only where School would otherwise open in
+the opposite of it, saved where a memory is already chosen, and otherwise kept
+for the visit without storage and without leaving anything on the tab for
+another site (decision D47). `test/e2e/appearance.spec.mjs` holds each kind of
+visit, and that a reader who opens School on its own gets what they got before.
 Check actual lesson/activity states in each appearance, including no-script,
 print, large text, native form controls and the clear-memory flow.
 
