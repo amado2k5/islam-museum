@@ -59,9 +59,12 @@ results for any of them. This is one sample, not a tracked rank.
 What this suggests (judgement, not proof):
 
 - Head words ("islam", "muslim") belong to sites with decades of links. A top five is unlikely soon.
-- The intent queries are winnable: several of the pages that rank are short and plain. The museum has one good page,
-  `/en/for/curious/` ("What is Islam?"), and none titled for "new to Islam", "how to become a Muslim" or "help me
-  understand Islam".
+- The intent queries look winnable: several of the pages that rank are short and plain. Correction (19 December,
+  same day): the museum already has these pages, at `/en/questions/what-is-islam/`,
+  `/en/questions/how-does-a-person-become-muslim/` and `/en/questions/who-was-muhammad/`, with fitting titles and
+  question structured data; `/en/for/new/` is "New to Islam". No new guide pages are needed. A `site:` search showed
+  Google holds some question pages but did not show these three. `/en/for/curious/` and
+  `/en/questions/what-is-islam/` share one title and description, so they may compete.
 - Yaqeen's page carries article, question-and-answer and breadcrumb structured data; ours carries collection page
   data only.
 
@@ -69,8 +72,9 @@ What this suggests (judgement, not proof):
 |---|---|---|
 | 1 | Verify the domain in Google Search Console and read the real queries and positions | founder; everything below should be judged by it |
 | 1 | Redirect `www.islam.museum` to `islam.museum` (it answers 200 today, and Google has indexed `www` addresses) | Cloudflare setting, founder |
-| 1 | Write three sourced guide pages for the intent queries, seven languages, linked from the homepage and `/en/for/curious/` | how to present becoming a Muslim without the museum prescribing is an editorial choice: founder |
-| 2 | Add article and breadcrumb structured data to the guide pages; a fuller title for the Prophet's page ("Prophet Muhammad") | page-level |
+| 1 | Link "How does a person become a Muslim?" from the homepage or `/en/for/curious/` (the homepage links only What is Islam and Who is the Prophet) | where it sits is the founder's choice |
+| 1 | Give `/en/for/curious/` its own title and description | founder |
+| 2 | Add breadcrumb structured data to the question pages that lack it; a fuller title for the Prophet's page ("Prophet Muhammad") | page-level |
 | 2 | Decide whether `x-default` should stay Arabic or be English | founder |
 | 3 | Links from other sites (the outreach already planned) | founder |
 
