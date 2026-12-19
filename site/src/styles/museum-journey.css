@@ -78,3 +78,6 @@
 .museum-resource-menu { margin-block: 2rem; }
 .museum-resource-menu > summary { cursor: pointer; padding: 1rem; min-block-size: 44px; border: 1px solid var(--line); border-radius: var(--museum-frame); }
 .museum-resource-directory { padding-block: 1rem; }
+
+.journey-end { background: transparent; border: 0; color: var(--fg); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; padding: .75rem; min-block-size: 44px; font: inherit; }
+.museum-resource-menu { scroll-margin-block-start: calc(var(--topbar-h, 7rem) + 1rem); }

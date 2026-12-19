@@ -16,7 +16,9 @@ if (root && !root.dataset.ready) {
   const seedBytes = new Uint32Array(1);
   if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(seedBytes); else seedBytes[0] = Math.random() * 0xffffffff;
   let seed = seedBytes[0], count = 1, busy = false, printing = false, pointerScroll = false, armed = false;
-  let restoring = false;
+  let restoring = false, journeyEnded = false;
+  const end = root.querySelector<HTMLButtonElement>("[data-journey-end]")!;
+  const resources = document.querySelector<HTMLDetailsElement>("#museum-journey-resources");
   let intentEpoch = 0;
   const cache = new Map<number, JourneyRecord[]>();
   const recent = [...rooms.querySelectorAll<HTMLAnchorElement>(".journey-card h4 a[href]")].map(link => link.getAttribute("href")!);
@@ -101,11 +103,23 @@ if (root && !root.dataset.ready) {
     const open = actionLink(copy.read, record.h);
     li.append(heading, excerpt, open); return li;
   };
+  let firstRoomReady: Promise<void> = Promise.resolve();
+  const refreshFirstRoom = async () => {
+    const epoch = intentEpoch;
+    try {
+      const pool = await loadBucket(mix(seed) % 512);
+      if (epoch !== intentEpoch || printing) return;
+      const selected = pool.map((record, i) => ({ record, rank: mix(seed + i) })).sort((a, b) => a.rank - b.rank).slice(0, 3);
+      const list = rooms.querySelector("[data-journey-room=\"0\"] .journey-cards");
+      if (list && selected.length === 3) { list.replaceChildren(...selected.map(({ record }, i) => card(record, i === 0))); recent.splice(0, recent.length, ...selected.map(({ record }) => record.h)); scheduleDepth(); }
+    } catch { /* Keep the complete server-rendered room if the request fails. */ }
+  };
   const append = async (manual = false) => {
     if (busy || printing) return false;
     const epoch = intentEpoch, focusBefore = document.activeElement;
     busy = true; more.setAttribute("aria-disabled", "true"); if (manual) status.textContent = copy.loading;
     try {
+      await firstRoomReady;
       let selected: JourneyRecord[] = [];
       for (let attempt = 0; attempt < 8 && selected.length < 3; attempt++) {
         const pool = await loadBucket(mix(seed + count * 977 + attempt) % 512);
@@ -126,7 +140,7 @@ if (root && !root.dataset.ready) {
       const list = element("ul", "journey-cards"); list.setAttribute("role", "list");
       selected.forEach((record, i) => { list.append(card(record, i === 0)); recent.push(record.h); });
       while (recent.length > 192) recent.shift();
-      const explorer = explorers[(mix(seed) % explorers.length + count - 1) % explorers.length];
+      const explorer = explorers.map((entry, i) => ({ entry, rank: mix(seed + i * 31) })).sort((a, b) => a.rank - b.rank)[(count - 1) % explorers.length]?.entry;
       if (explorer) {
         const li = element("li", "journey-card journey-card-explorer"), h = element("h4", ""), a = element("a", "", explorer.l); a.href = explorer.h; h.append(a);
         const open = actionLink(copy.explore, explorer.h);
@@ -142,7 +156,8 @@ if (root && !root.dataset.ready) {
     } finally { busy = false; more.removeAttribute("aria-disabled"); if (intentEpoch !== epoch) status.textContent = ""; }
   };
   auto.checked = true; controls.hidden = false;
-  more.addEventListener("click", () => { pointerScroll = false; void append(true); });
+  more.addEventListener("click", () => { journeyEnded = false; end.setAttribute("aria-expanded", "false"); if (resources) { resources.open = false; root.before(resources); } pointerScroll = false; void append(true); });
+  end.addEventListener("click", () => { journeyEnded = true; pauseAutomatic(); end.setAttribute("aria-expanded", "true"); if (resources) { root.after(resources); resources.open = true; const summary = resources.querySelector("summary"); summary?.focus(); resources.scrollIntoView({ block: "start", behavior: "instant" }); } save(); });
   addEventListener("keydown", cancelPending, { passive: true });
   const preferencesChanged = () => { if (reduced()) { pauseAutomatic(); save(); } scheduleDepth(); };
   new MutationObserver(preferencesChanged).observe(document.documentElement, { attributes: true, attributeFilter: ["data-motion", "data-effects", "data-contrast", "data-view"] });
@@ -161,7 +176,7 @@ if (root && !root.dataset.ready) {
     }
     return true;
   };
-  const scrollIntent = () => { auto.checked = true; pointerScroll = true; armed = true; requestAnimationFrame(maybeAppend); };
+  const scrollIntent = () => { if (journeyEnded) return; auto.checked = true; pointerScroll = true; armed = true; requestAnimationFrame(maybeAppend); };
   addEventListener("wheel", event => { if (restoring) cancelPending(); if (event.deltaY > 0 && pageGesture(event.target)) scrollIntent(); }, { passive: true });
   addEventListener("pointerdown", () => { if (restoring) cancelPending(); }, { passive: true });
   let touchY = 0;
@@ -190,9 +205,11 @@ if (root && !root.dataset.ready) {
   if (navigation?.type === "back_forward" && Number.isInteger(saved?.seed) && Number.isSafeInteger(saved?.count) && saved.count >= 1) {
     seed = saved.seed >>> 0; auto.checked = !atFooter(); restoring = true;
     root.classList.add("journey-restoring");
+    firstRoomReady = refreshFirstRoom();
     const restoreEpoch = intentEpoch;
     void (async () => {
       try {
+        await firstRoomReady;
         while (count < saved.count && intentEpoch === restoreEpoch) { if (!await append()) break; await new Promise(resolve => requestAnimationFrame(resolve)); }
         await document.fonts?.ready;
         if (document.readyState !== "complete") await new Promise(resolve => addEventListener("load", resolve, { once: true }));
@@ -213,5 +230,5 @@ if (root && !root.dataset.ready) {
         }
       } finally { root.classList.remove("journey-restoring"); restoring = false; save(); }
     })();
-  } else save();
+  } else { firstRoomReady = refreshFirstRoom(); save(); }
 }

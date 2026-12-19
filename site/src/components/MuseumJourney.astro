@@ -31,6 +31,7 @@ const number = (n: number) => n.toLocaleString(NUM_LOCALE[lang]);
   <div class="journey-continuation ui" data-journey-controls hidden>
     <p class="muted journey-hint">{J.hint}</p>
     <button class="btn btn-outline" type="button" data-journey-more>{J.more}</button>
+    <p><button class="journey-end" type="button" data-journey-end aria-controls="museum-journey-resources" aria-expanded="false">{J.end}</button></p>
     <p role="status" aria-live="polite" aria-atomic="true" data-journey-status></p>
   </div>
   <p class="journey-all ui"><a href={`/${lang}/browse/`}>{J.browse}<span class="flip" aria-hidden="true">→</span></a></p>

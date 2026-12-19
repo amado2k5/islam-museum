@@ -391,7 +391,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
   <GiftShop lang={lang} />
     </MuseumScene>
   </div>
-  <details class="museum-resource-menu wrap">
+  <details id="museum-journey-resources" class="museum-resource-menu wrap">
     <summary class="ui">{T.footer.about} · {T.footer.resources}</summary>
   <SiteFooter {lang} introPath={viewpointPath(lang, "curious")} introTitle={labelOf(intro, lang)} schoolLive home>
     <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
