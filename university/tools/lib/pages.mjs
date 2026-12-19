@@ -133,7 +133,7 @@ export function homePage(site, lang) {
   </div>
   <div class="hero-viz"><a href="${u(lang, "explore")}" aria-label="${esc(T("home.map"))}">${weave}</a></div>
 </section>
-<ul class="stats">${stat(60, T("home.statCourses"))}${stat(fmt(4800), T("home.statHours"))}${stat(fmt(site.cov.lessons), T("home.statLessons"))}${stat(10, T("home.statTracks"))}${stat(20, T("home.statDomains"))}${stat(0, T("home.statFree"))}</ul>
+<ul class="stats">${stat(site.cov.courses, T("home.statCourses"))}${stat(fmt(4800), T("home.statHours"))}${stat(fmt(site.cov.lessons), T("home.statLessons"))}${stat(10, T("home.statTracks"))}${stat(20, T("home.statDomains"))}${stat(0, T("home.statFree"))}</ul>
 <a class="cov-strip" href="${u(lang, "about")}#status"><b>${esc(T("home.covTitle"))}</b><span class="bar"><i style="width:${Math.max(0.6, (site.cov.written / Math.max(1, site.cov.lessons)) * 100).toFixed(1)}%"></i></span><span>${esc(T("home.covLessons", { n: fmt(site.cov.written), m: fmt(site.cov.lessons) }))}</span><span>${esc(T("home.covSpecs", { n: site.cov.specified, m: site.cov.courses }))}</span><small>${esc(T("home.covNote"))}</small></a>
 <section class="band yours" data-yours>
   <div class="yours-ring">${ring("programme", "ring-xl")}</div>
