@@ -230,5 +230,9 @@ if (root && !root.dataset.ready) {
         }
       } finally { root.classList.remove("journey-restoring"); restoring = false; save(); }
     })();
-  } else { firstRoomReady = refreshFirstRoom(); save(); }
+  } else {
+    // The first room is far below the fold: ask for its records once the page has loaded (the homepage speed budget).
+    firstRoomReady = (document.readyState === "complete" ? Promise.resolve() : new Promise<void>(resolve => addEventListener("load", () => resolve(), { once: true }))).then(refreshFirstRoom);
+    save();
+  }
 }

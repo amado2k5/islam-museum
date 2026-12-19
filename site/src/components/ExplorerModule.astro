@@ -1,9 +1,10 @@
 ---
 // The Timeline Explorer's front door on the homepage (correction prompt §6): a feature band right after the day-cards,
 // with a timeline motif, the verbatim copy, four subject chips and a mini-search over the prepared subjects.
-// No request and no model call: the search reads the index written into this page.
+// No model call: the search reads a static index, fetched when a reader first reaches for the search box.
 import { ui, type Lang } from "../lib/i18n";
-import { subjects, subjectHref, pick } from "../lib/explorer";
+import { subjects, subjectHref } from "../lib/explorer";
+import { explorerDataPath } from "../lib/home-data";
 
 const { lang } = Astro.props as { lang: Lang };
 const B = ui(lang).time_browser;
@@ -15,7 +16,6 @@ const chips = [
   { id: "place/baghdad", label: B.m_chip_3 },
   { id: "period/abbasid-early", label: B.m_chip_4 },
 ].filter((c) => has.has(c.id));
-const index = JSON.stringify(all.map((s) => ({ href: subjectHref(lang, s.id), label: pick(s.title, lang), keys: Object.values(s.title).join(" ").toLowerCase() }))).replace(/</g, "\\u003c");
 const home = `/${lang}/time-browser/`;
 ---
 <section class="xm" aria-labelledby="xm-title" data-xm>
@@ -30,12 +30,11 @@ const home = `/${lang}/time-browser/`;
   <ul class="xm-chips" role="list">
     {chips.map((c) => <li><a class="xm-chip" href={subjectHref(lang, c.id)}>{c.label}</a></li>)}
   </ul>
-  <form class="xm-search" role="search" aria-labelledby="xm-title" action={`/${lang}/search/`} method="get" data-all={B.m_search_all}>
+  <form class="xm-search" role="search" aria-labelledby="xm-title" action={`/${lang}/search/`} method="get" data-all={B.m_search_all} data-index={explorerDataPath(lang)}>
     <label class="sr-only" for="xm-q">{B.m_search_hint}</label>
     <input id="xm-q" name="q" type="search" autocomplete="off" placeholder={B.m_search_hint} />
     <ul class="xm-results" data-xm-results role="list" aria-live="polite"></ul>
   </form>
-  <script type="application/json" id="xm-index" set:html={index}></script>
 </section>
 
 <style>
@@ -63,13 +62,19 @@ const home = `/${lang}/time-browser/`;
 </style>
 
 <script>
-  // Mini-search over the prepared subjects in this page. No request, no model call.
+  // Mini-search over the prepared subjects. One static file, fetched on first use; no model call.
   const input = document.getElementById("xm-q") as HTMLInputElement | null;
   const list = document.querySelector<HTMLElement>("[data-xm-results]");
-  const raw = document.getElementById("xm-index")?.textContent;
   const form = input?.form;
-  if (input && list && raw && form) {
-    const index = JSON.parse(raw) as { href: string; label: string; keys: string }[];
+  if (input && list && form) {
+    let index: { href: string; label: string; keys: string }[] = [];
+    let asked: Promise<void> | undefined;
+    // Without the file (offline, an old cache) the form still goes on to the full search page.
+    const load = () => (asked ??= fetch(form.dataset.index!)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((found) => { index = found; if (input.value.trim()) input.dispatchEvent(new Event("input")); })
+      .catch(() => { asked = undefined; }));
+    input.addEventListener("focus", () => void load());
     // Every word typed must appear in a subject's names, so "Cordoba mosque" still finds what it can.
     const find = (q: string) => {
       const words = q.split(/\s+/).filter(Boolean);
@@ -82,6 +87,7 @@ const home = `/${lang}/time-browser/`;
     // The whole museum's search, for when the prepared subjects do not hold what was asked.
     const all = (q: string) => `${form.getAttribute("action")}?q=${encodeURIComponent(q)}`;
     input.addEventListener("input", () => {
+      if (!index.length) void load();
       const q = input.value.trim();
       const hits = find(q.toLowerCase());
       list.replaceChildren(...hits.map((s) => item(s.href, s.label)), ...(q ? [item(all(q), `${form.dataset.all} →`)] : []));
