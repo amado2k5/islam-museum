@@ -93,7 +93,9 @@ export function checkIslamGuide(dist: string, sitemapHas: (text: string) => bool
     if (!sitemapHas(`<loc>${host}${path}</loc>`)) errors.push(`missing sitemap entry for ${path}`);
     const gate = `/${lang}/for/curious/`;
     for (const tag of ["header", "main", "footer"]) {
-      const section = home.match(new RegExp(`<${tag}\\b[\\s\\S]*?</${tag}>`))?.[0];
+      // The homepage has no <footer>: its complete footer links live in <nav id="museum-footer">.
+      const pattern = tag === "footer" ? '<nav\\b[^>]*\\sid="museum-footer"[^>]*>[\\s\\S]*?</nav>' : `<${tag}\\b[\\s\\S]*?</${tag}>`;
+      const section = home.match(new RegExp(pattern))?.[0];
       const entry = tag === "main" ? section?.split('id="viewpoints"')[0] : section;
       if (!entry?.includes(`href="${gate}"`)) errors.push(`homepage ${tag} missing link to ${gate}`);
     }
