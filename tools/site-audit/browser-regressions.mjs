@@ -109,7 +109,8 @@ async function closeNavigation(page) {
 async function programmeLinksFollowed(page) {
   return page.evaluate(async () => {
     const out = [];
-    for (const link of document.querySelectorAll('a[href^="https://school.islam.museum"], a[href^="https://university.islam.museum"]')) {
+    // The test copy of the museum (UAT) points the same links at the two sites' test hosts.
+    for (const link of document.querySelectorAll('a[href^="https://school.islam.museum"], a[href^="https://university.islam.museum"], a[href^="https://uat-school.islam.museum"], a[href^="https://uat-university.islam.museum"]')) {
       const plain = link.href; let during = null;
       const stop = event => { during = link.href; event.preventDefault(); };
       link.addEventListener('click', stop); link.click(); link.removeEventListener('click', stop);

@@ -163,6 +163,15 @@ move it by no more than the wheel did. Each engine failed here in its own way
 (`docs/engineering/museum-intro.md`, "Letting the homepage go"), so run Firefox
 and WebKit after changing the end of the intro.
 
+The `home-*` and `system-theme-*` cases also follow every link to the School and
+the University with the click held back. While it is followed the link must end
+in `#theme=` and the appearance of the case (`system` in a browser with no saved
+choice), and it must be plain again afterwards. Those two sites cannot read the
+museum's appearance, so the shell sends it with the link
+(`docs/engineering/museum-interface.md`, "Appearance, adaptation and
+continuity"). These are checks inside existing cases: the case counts do not
+change.
+
 Failures exit nonzero. `report.json`, append-only `cases.ndjson`, screenshots,
 served document/script/style hashes, browser version, harness hash and the
 Chromium print PDF stay in the output directory. Each case uses a fresh browser
