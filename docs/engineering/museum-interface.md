@@ -289,6 +289,22 @@ owners. These snapshots merge unrelated object fields, leave primitive and
 array state untouched, catch unavailable-history failures and never intercept
 links, add entries, change a fragment, or perform scrolling.
 
+An arrival at a homepage fragment is never animated. `museum-sequence.css` keeps
+`scroll-behavior: auto` on the homepage root until `museum-sequence.ts` sets
+`data-museum-settled`, two animation frames after the load event; without
+JavaScript the mark is never set. Safari's engine (WebKit, which every browser
+on iOS uses) abandons an animated jump when late fonts or pictures change the
+layout under it. Measured on 19 December 2026 with fonts and pictures held back
+by 700 ms: `/ar/#tour`, `/ar/#wings` and `/ur/#tour` left the reader at the top
+of the page in 16 of 18 arrivals, while `/en/#wings` arrived every time; without
+JavaScript the same addresses failed with no delay at all. Chromium and Firefox
+arrived in every case. Smooth scrolling for links followed after the load is
+unchanged, and the intro sets its own scrolling on the root while it plays.
+Inner pages keep the site-wide `html { scroll-behavior: smooth }` of
+`global.css`: changing that rule rewrites every page, so it belongs in a batched
+shell change. The `fragment-late-*` cases of `tools/site-audit/` hold this; run
+them in WebKit after changing homepage scrolling.
+
 The paired World/Future room resets the owning teaser margins with enough
 specificity to override Astro's scoped component rules. Equal percentage heights
 apply only to side-by-side columns above 760px; stacked cards use natural heights.

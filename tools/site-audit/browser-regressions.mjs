@@ -486,7 +486,11 @@ try {
       const subjects = page.locator('[data-arrival-subject]'); await subjects.last().click();
       check('subject_button_state_updates', await subjects.last().getAttribute('aria-pressed') === 'true' && await page.locator('[data-arrival-moments]:visible').count() === 1);
       const first = await page.locator('[data-discovery-link]').getAttribute('href');
-      await page.locator('[data-discovery-next]').click(); await page.locator('[data-discovery-previous]').click();
+      // Safari's engine on macOS leaves focus where it was when a pointer clicks a button, so only the keyboard can
+      // show there that focus stays on Previous once it becomes unavailable. Other engines keep the pointer path.
+      await page.locator('[data-discovery-next]').click();
+      if (engine === 'webkit') { await page.locator('[data-discovery-previous]').focus(); await page.keyboard.press('Enter'); }
+      else await page.locator('[data-discovery-previous]').click();
       check('previous_restores_story_and_focus', await page.locator('[data-discovery-link]').getAttribute('href') === first && await page.locator('[data-discovery-previous]').evaluate(e => document.activeElement === e && e.getAttribute('aria-disabled') === 'true'));
       await page.keyboard.press('Enter');
       check('unavailable_previous_is_inert', await page.locator('[data-discovery-link]').getAttribute('href') === first);
@@ -663,6 +667,26 @@ try {
       check('target_heading_is_not_obscured', state.height > 0 && state.top >= state.headerBottom-2 && state.top < state.viewport, state);
       check('no_horizontal_overflow', state.scrollWidth <= state.width+1);
       await shot('target');
+    });
+  }
+
+  // An arrival at a fragment must land on it when fonts and pictures come late, as they do on a real network.
+  // The homepage therefore scrolls at once until it has loaded, and always without JavaScript
+  // (museum-sequence.css, museum-sequence.ts). Safari's engine abandoned the animated jump on the Arabic and Urdu
+  // homepages and left the reader at the top (19 December 2026); that engine is the one that shows the failure.
+  for (const [lang, id, javaScriptEnabled] of [['ar','wings',true], ['ar','wings',false], ['ur','tour',true]]) {
+    await test(`fragment-late-${lang}-${javaScriptEnabled ? 'js' : 'nojs'}-${id}`, { javaScriptEnabled }, async ({ page, context, check }) => {
+      await context.route('**/*', async route => {
+        if (['font','image'].includes(route.request().resourceType())) await new Promise(resolve => setTimeout(resolve, 700));
+        await route.fallback();
+      });
+      if (javaScriptEnabled) await page.addInitScript(() => addEventListener('DOMContentLoaded', () => { globalThis.__scrollBeforeLoad = getComputedStyle(document.documentElement).scrollBehavior; }));
+      await goto(page, `/${lang}/#${id}`, javaScriptEnabled);
+      if (javaScriptEnabled) await page.waitForFunction(() => document.documentElement.dataset.museumSettled === 'true');
+      await settleScroll(page);
+      const state = await page.evaluate(id => { const target = document.getElementById(id), lead = target?.querySelector('h1,h2,h3,h4,h5,h6') || target, r = lead?.getBoundingClientRect(), header = document.querySelector('header.site'); return { hash: location.hash, top: r?.top, height: r?.height, headerBottom: getComputedStyle(header).position === 'static' ? 0 : header.getBoundingClientRect().bottom, viewport: innerHeight, beforeLoad: globalThis.__scrollBeforeLoad ?? null, settled: document.documentElement.dataset.museumSettled ?? null, behavior: getComputedStyle(document.documentElement).scrollBehavior }; }, id);
+      check('late_fonts_and_pictures_do_not_stop_the_fragment_arrival', state.hash === '#'+id && state.height > 0 && state.top >= state.headerBottom-2 && state.top < state.viewport, state);
+      check('homepage_scrolls_at_once_until_it_has_loaded', javaScriptEnabled ? state.beforeLoad === 'auto' && state.settled === 'true' : state.settled === null && state.behavior === 'auto', state);
     });
   }
 
