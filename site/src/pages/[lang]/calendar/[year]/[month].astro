@@ -23,7 +23,7 @@ const span = `${gregDay(y, m, 1)} — ${gregDay(y, m, len)}`;
 const link = (yy: number, mm: number) => (hasStatic(yy) ? monthHref(lang, yy, mm) : `/${lang}/calendar/`);
 ---
 <BaseLayout lang={lang} title={`${title} · ${C.title}`} description={`${title}: ${span}`} path={monthHref(lang, y, m)}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/calendar/`}>{C.title}</a> › <a href={yearHref(lang, y)}>{y}</a> › {C.months[m - 1]}</nav>
     <div data-pagefind-body>
       <h1>{title}</h1>

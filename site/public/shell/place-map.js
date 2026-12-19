@@ -266,7 +266,7 @@
   // ---------- levels ----------
   function setHash() {
     var hsh = st.place >= 0 && P ? "#p=" + P.slug[st.place] : st.region >= 0 ? "#r=" + C.regions[st.region].id : "";
-    try { history.replaceState(null, "", location.pathname + location.search + hsh); } catch (e) { /* a sandboxed frame may refuse; the map works without it */ }
+    try { history.replaceState(history.state, "", location.pathname + location.search + hsh); } catch (e) { /* a sandboxed frame may refuse; the map works without it */ }
   }
   function readHash() {
     var m = /^#p=([a-z0-9-]+)$/.exec(location.hash), r = /^#r=([a-z0-9-]+)$/.exec(location.hash);

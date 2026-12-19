@@ -4,12 +4,39 @@ import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import { changedIds, entityIdOf } from "./sample-routes";
 import { STUB, writeStubs } from "./sample-stubs";
-import { pick, sample, sampling } from "../site/src/lib/sample";
+import { PINNED, pick, sample, sampling } from "../site/src/lib/sample";
 
 const dir = mkdtempSync(join(tmpdir(), "sample-"));
 afterAll(() => rmSync(dir, { recursive: true, force: true }));
 
 describe("sample build of a pull request", () => {
+  it("builds every eligible arrival discovery before the native navigation checks", () => {
+    const source = readFileSync("site/src/components/Landing.astro", "utf8");
+    const block = source.match(/const arrivalRecords\s*=\s*\[([\s\S]*?)\];/);
+    expect(block, "Update the browser sample contract when moving the entrance pool").not.toBeNull();
+    const ids = [...block![1].matchAll(/"([^"]+)"/g)].map(match => match[1]);
+    expect(ids.length).toBeGreaterThanOrEqual(8);
+    expect(PINNED).toEqual(expect.arrayContaining(ids));
+  });
+
+  it("builds every directly linked arrival timeline moment as a real record", () => {
+    const source = readFileSync("site/src/components/ArrivalExplorer.astro", "utf8");
+    const block = source.match(/const selections\s*=\s*\[([\s\S]*?)\n\];/);
+    expect(block, "Update the sample contract when moving the entrance moments").not.toBeNull();
+    const ids = [...block![1].matchAll(/"(event\/[^"]+)"/g)].map(match => match[1]);
+    expect(ids.length).toBeGreaterThan(0);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(PINNED).toEqual(expect.arrayContaining(ids));
+    // Zero evenly sampled records makes this fail if the explicit pins disappear.
+    const records = ids.map(id => ({ id, class: "event" }));
+    expect(pick(records, 0, new Set(PINNED))).toEqual(new Set(ids));
+    for (const id of ids) {
+      const record = readFileSync(`data/${id}.yaml`, "utf8");
+      expect(record).toMatch(new RegExp(`^id: ${id}$`, "m"));
+      expect(record).not.toMatch(/^stub:\s*true\s*$/m);
+    }
+  });
+
   it("reads record ids from data and prose paths only", () => {
     expect(entityIdOf("data/person/ibn-sina.yaml")).toBe("person/ibn-sina");
     expect(entityIdOf("content/ur/event/hijra.md")).toBe("event/hijra");

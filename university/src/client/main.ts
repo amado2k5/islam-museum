@@ -4,6 +4,7 @@ import { load, state, save, onChange } from "./store";
 import { loadCatalog, paint, $, $$, lang, cat, t, toast } from "./model";
 
 import { initNavigation } from "./navigation";
+import "../../../shared/page-tools/runtime.js";
 
 const page = document.documentElement.dataset.page || "";
 initNavigation();
@@ -30,13 +31,22 @@ function setScrollOffset(): void {
 setScrollOffset();
 
 function chrome(): void {
-  const THEMES = ["light", "dark", "sepia"];
-  $<HTMLButtonElement>("[data-theme-toggle]")?.addEventListener("click", () => {
-    const cur = state.prefs.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
-    state.prefs.theme = next; document.documentElement.dataset.theme = next; save(true);
+  const THEMES = ["system", "light", "dark", "white", "sepia"];
+  const scheme = matchMedia("(prefers-color-scheme: dark)");
+  const picker = $<HTMLSelectElement>("[data-theme-select]");
+  const applyTheme = (): void => {
+    const choice = THEMES.includes(state.prefs.theme || "") ? state.prefs.theme! : "system";
+    document.documentElement.dataset.theme = choice === "system" ? (scheme.matches ? "dark" : "light") : choice;
+    if (picker) picker.value = choice;
+  };
+  picker?.addEventListener("change", () => {
+    if (!THEMES.includes(picker.value)) return;
+    state.prefs.theme = picker.value; applyTheme(); save(true);
   });
-  if (!state.prefs.theme && matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+  const systemThemeChanged = (): void => { if (!state.prefs.theme || state.prefs.theme === "system") applyTheme(); };
+  if (typeof scheme.addEventListener === "function") scheme.addEventListener("change", systemThemeChanged);
+  else scheme.addListener?.(systemThemeChanged);
+  applyTheme();
   for (const d of $$<HTMLDetailsElement>("details.menu")) document.addEventListener("click", (e) => { if (!d.contains(e.target as Node)) d.open = false; });
   if (page !== "root" && page !== "notfound" && state.prefs.lang !== lang) { state.prefs.lang = lang; save(true); }
 }

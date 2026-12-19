@@ -41,7 +41,7 @@ const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.rec
     </div>
   </header>
 
-  <div class="wrap fh-body">
+  <div class="wrap fh-body museum-browser-frame">
     {groups.map((g) => (
       <section class="fh-group" aria-labelledby={`fh-${g.id}`} data-fest-group={g.id} hidden={g.items.length === 0 && g.id !== "past"}>
         <h2 id={`fh-${g.id}`}>{g.title}</h2>

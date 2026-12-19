@@ -5,7 +5,7 @@ import { test, before } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { buildSite } from "../src/build.mjs";
+import { buildFixtureSite as buildSite } from "./helpers.mjs";
 import { sha256 } from "../src/lib/util.mjs";
 import { SECURITY_HEADERS } from "../tools/serve.mjs";
 import { makeRoot, tempDir, treeHashes, htmlPages, approveEverything, requireApprovals, aiRelease, editYaml, readYaml } from "./helpers.mjs";
@@ -98,7 +98,16 @@ test("no page carries a tracker, a form that posts, or a place to type an answer
     // method="dialog" only closes a dialog: it sends nothing anywhere.
     assert.ok(!/<form[^>]*\baction=/.test(html) && !/<form[^>]*\bmethod="(?!dialog")/.test(html), `${file}: a form that submits somewhere`);
     assert.ok(!/<textarea/.test(html), `${file}: free-text box`);
-    for (const m of html.matchAll(/<input\b[^>]*>/g)) assert.match(m[0], /type="(?:radio|checkbox|search|range)"/, `${file}: ${m[0]}`);
+    for (const m of html.matchAll(/<input\b[^>]*>/g)) {
+      // The only extra input is an exact readonly link-copy fallback, never a learner response.
+      if (m[0] === '<input type="url" readonly dir="ltr" data-page-link />') {
+        const block = html.match(/<details class="page-tools"[^>]*>[\s\S]*?<\/details>/)?.[0] ?? "";
+        assert.ok(block.includes(m[0]), `${file}: readonly link outside page tools`);
+        assert.equal(html.split(m[0]).length - 1, 1, `${file}: duplicate readonly link`);
+        continue;
+      }
+      assert.match(m[0], /type="(?:radio|checkbox|search|range)"/, `${file}: ${m[0]}`);
+    }
     assert.ok(!/document\.cookie/.test(html));
   }
   for (const f of ["sw.js"]) assert.ok(!/document\.cookie|sendBeacon|XMLHttpRequest/.test(readFileSync(join(outA, f), "utf8")));

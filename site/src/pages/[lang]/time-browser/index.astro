@@ -39,7 +39,7 @@ const shelves = [
 const index = JSON.stringify(all.map((s) => ({ href: subjectHref(lang, s.id), label: pick(s.title, lang), keys: Object.values(s.title).join(" ").toLowerCase() }))).replace(/</g, "\\u003c");
 ---
 <BaseLayout lang={lang} title={B.x_name} description={B.x_lede} path={`/${lang}/time-browser/`}>
-  <div class="wrap tbs">
+  <div class="wrap tbs museum-browser-frame">
     <div data-pagefind-body>
       <h1>{B.x_name}</h1>
       <p class="tbs-lede">{B.x_lede}</p>
@@ -97,15 +97,16 @@ const index = JSON.stringify(all.map((s) => ({ href: subjectHref(lang, s.id), la
   .tbs { padding-block: 16px 32px; }
   .tbs-lede { font-size: 1.2rem; max-width: var(--measure); }
   .tbs-search { margin-block: 18px; max-width: 560px; }
-  .tbs-search input { display: block; width: 100%; min-height: 44px; padding: 8px 12px; margin-block-start: 6px; }
+  .tbs-search input { display: block; width: 100%; min-height: 44px; padding: 8px 12px; margin-block-start: 6px; background: var(--card); color: var(--fg); border: 1px solid var(--muted); border-radius: .5rem; }
+  .tbs-search input::placeholder { color: var(--muted); opacity: 1; }
   .tbs-results { list-style: none; padding: 0; margin: 6px 0 0; }
   .tbs-results a { display: block; min-height: 44px; padding: 10px 12px; }
   .tbs-cards { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
   .tbs-card a { display: grid; gap: 4px; padding: 14px; min-height: 44px; border: 1px solid color-mix(in srgb, var(--gold, #c9a227) 45%, transparent); border-radius: 12px; text-decoration: none; color: inherit; }
   .tbs-card strong { font-size: 1.1rem; }
   .tbs-card span { font-size: .88rem; opacity: .9; }
-  .tbs-cta { color: var(--gold, #c9a227); font-weight: 600; }
-  .tbs-card a.has-cover { min-height: 140px; align-content: end; background: linear-gradient(to top, color-mix(in srgb, var(--bg, #0b1220) 92%, transparent) 45%, color-mix(in srgb, var(--bg, #0b1220) 35%, transparent)), var(--cover) center / cover; }
+  .tbs-card .tbs-cta { color: var(--gold-text, #654a15); font-weight: 600; opacity: 1; }
+  .tbs-card a.has-cover { min-height: 140px; align-content: end; background: linear-gradient(to top, color-mix(in srgb, var(--bg, #0b1220) 92%, transparent) 45%, color-mix(in srgb, var(--bg, #0b1220) 80%, transparent)), var(--cover) center / cover; }
 </style>
 
 <script>

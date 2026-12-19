@@ -109,7 +109,7 @@ const stories = viewStories(loadStories(), lang).map((s) => ({
     .kids.day .stories-h1 {
       font-family: Georgia, "Times New Roman", "Amiri", "Noto Naskh Arabic", serif;
       font-size: clamp(2.25rem, 7vw, 3.5rem);
-      color: var(--kids-leaf-deep);
+      color: var(--link);
       margin-block: 0.75rem 0.5rem;
     }
     .kids.day .lede {
@@ -129,9 +129,9 @@ const stories = viewStories(loadStories(), lang).map((s) => ({
       display: inline-block;
       padding: 0.75rem 1.25rem;
       min-height: 48px;
-      border: 2px solid var(--kids-leaf-deep);
+      border: 2px solid var(--line);
       border-radius: 999px;
-      color: var(--kids-leaf-deep);
+      color: var(--link);
       font-size: 1.15rem;
       text-decoration: none;
     }
@@ -141,14 +141,14 @@ const stories = viewStories(loadStories(), lang).map((s) => ({
       color: #fff;
     }
     .kids.day .story {
-      border-top: 2px solid #d8d2b8;
+      border-top: 2px solid var(--line);
       padding-block: 2.5rem;
       max-width: 46em;
     }
     .kids.day .story-title {
       font-family: Georgia, "Times New Roman", "Amiri", "Noto Naskh Arabic", serif;
       font-size: clamp(1.75rem, 5vw, 2.5rem);
-      color: var(--kids-leaf-deep);
+      color: var(--link);
       margin-block: 0 1rem;
       scroll-margin-top: 1rem;
     }
@@ -161,13 +161,13 @@ const stories = viewStories(loadStories(), lang).map((s) => ({
     .kids.day .story-audio { margin-block: 1.5rem; }
     .kids.day .story-audio figcaption {
       font-size: 1.2rem;
-      color: var(--kids-leaf-deep);
+      color: var(--link);
       margin-block-end: 0.5rem;
     }
     .kids.day .story-audio audio { width: 100%; max-width: 28rem; }
     .kids.day .talk-box {
-      background: #f0ecd8;
-      border: 2px dashed var(--kids-leaf-deep);
+      background: var(--panel);
+      border: 2px dashed var(--line);
       border-radius: 1rem;
       padding: 1rem 1.25rem;
       font-size: 1.2rem;

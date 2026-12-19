@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "../../../components/InlineStyles.astro";
+import objectsCss from "../../../styles/family-objects.css?raw";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PlaceMap from "../../../components/PlaceMap.astro";
 import { assetVersion, dataVersion } from "../../../lib/place-map";
@@ -61,7 +63,8 @@ const collections = wing === "objects"
     }, new Map<string, number>()).entries()].sort((a, b) => b[1] - a[1])
   : [];
 ---
-<BaseLayout lang={lang} title={T.wings[wing].title} description={T.wings[wing].blurb} path={`/${lang}/${WING_PATH[wing]}/`}><Fragment slot="head">{wing === "place" && (<><link rel="stylesheet" href={`/shell/place-map.css?v=${assetVersion("place-map.css")}`} /><link rel="preload" as="fetch" crossorigin="anonymous" href={`/${lang}/place-map/places.json?v=${dataVersion(lang)}`} /></>)}</Fragment>{wing !== "place" ? <PageHeader
+<BaseLayout lang={lang} title={T.wings[wing].title} description={T.wings[wing].blurb} path={`/${lang}/${WING_PATH[wing]}/`}>
+  <Fragment slot="head">{wing === "objects" && <InlineStyles css={objectsCss} />}{wing === "place" && (<><link rel="stylesheet" href={`/shell/place-map.css?v=${assetVersion("place-map.css")}`} /><link rel="preload" as="fetch" crossorigin="anonymous" href={`/${lang}/place-map/places.json?v=${dataVersion(lang)}`} /></>)}</Fragment>{wing !== "place" ? <PageHeader
     title={T.wings[wing].title}
     lede={T.wings[wing].blurb}
     crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.wings[wing].title }]}
@@ -71,7 +74,7 @@ const collections = wing === "objects"
     <p class="ui" style="color:#c9d3d6;margin:14px 0 0">{items.length ? (wing === "time" ? T.hall.coming_time : T.hall.coming) : T.hall.empty}</p>
     {wing === "time" && <p class="ui tl-legend" style="color:#c9d3d6;font-size:.9rem;margin:6px 0 0">{T.timeline.legend}</p>}
   </PageHeader> : <PlaceMap lang={lang} />}
-  <div class="wrap" style={wing === "place" ? "padding-block:0" : "padding-block:24px 20px"} data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style={wing === "place" ? "padding-block:0" : "padding-block:24px 20px"} data-pagefind-ignore>
     {wing === "time" && <HijriTimeline lang={lang} />}
     {wing === "time" && <p class="ui muted" style="max-width:var(--measure);margin:.8rem 0 0">{T.hall.other_timeline} <a href={`/${lang}/time-browser/`}>{T.explore.pages.timeexplorer.title}</a>.</p>}
     {wing === "today" && (

@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "./InlineStyles.astro";
+import timelineCss from "../styles/family-timeline.css?raw";
 // The Hijri-primary timeline (Part 3, C.2): one SVG, 1 BH-side to the current year, era bands beneath, one marker per Hijri year,
 // a draggable playhead with a dual-date readout, and a هجري/ميلادي toggle for the axis labels. Rendered at build time so it
 // reads without JavaScript. The browser script loads the full event data from /timeline-data/<lang>.json (progressive
@@ -29,6 +31,7 @@ for (const m of markers) if (m.x < 0 || m.x > W) throw new Error(`timeline: mark
 for (const b of bands) if (b.x0 < 0 || b.x1 > W) throw new Error(`timeline: band ${b.id} falls off the axis`);
 const dual = (y: number) => `${yearLabel(Math.floor(y), lang)}`;
 ---
+<InlineStyles css={timelineCss} />
 <section class="tl ui" data-timeline data-cal="h" data-src={`/timeline-data/${lang}.json`} aria-labelledby="tl-title">
   <div class="tl-head">
     <h2 id="tl-title" style="margin:0;font-size:1.3rem">{T.timeline.title}</h2>
@@ -42,7 +45,7 @@ const dual = (y: number) => `${yearLabel(Math.floor(y), lang)}`;
   </div>
   <p class="muted" style="margin:.2rem 0 .8rem;font-size:.9rem">{T.timeline.lede}</p>
   <div class="tl-stage" data-stage>
-    <svg viewBox={`0 0 ${W} ${H}`} data-svg style="width:100%;height:auto;display:block;direction:ltr" role="img" aria-label={T.timeline.title}>
+    <svg viewBox={`0 0 ${W} ${H}`} data-svg style="width:100%;height:auto;display:block;direction:ltr" role="group" aria-label={T.timeline.title}>
       <g data-bands>
         {bands.map((b) => (
           <a href={b.href} data-band={b.id} data-from={b.from} data-to={b.to}>

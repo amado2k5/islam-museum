@@ -59,7 +59,11 @@ describe("festivities", () => {
     expect(themes.length).toBeGreaterThan(0);
     for (const theme of themes) {
       const css = readFileSync(`${dir}/${theme}.css`, "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
-      const blocks = css.split("}").map((b) => b.trim()).filter(Boolean);
+      // A system-dark grouping rule is not a theme selector. Unwrap only that
+      // appearance query; every enclosed selector and declaration still passes
+      // the same token-only checks, and unrecognized at-rules still fail.
+      const blocks = css.replace(/@media screen and \(prefers-color-scheme: dark\)\s*\{/g, "")
+        .split("}").map((b) => b.trim()).filter(Boolean);
       for (const b of blocks) {
         const [selector, body] = b.split("{");
         expect(selector.includes(`data-festivity="${theme}"`) && selector.includes(`data-fest-theme="${theme}"`), `${theme}: ${selector.trim()}`).toBe(true);

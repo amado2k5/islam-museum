@@ -28,6 +28,8 @@ nav:
   menu: Menu
   full: Full screen
 theme:
+  system: Use device setting
+  white: White
   light: Light
   dark: Dark
   sepia: Sepia
@@ -615,3 +617,21 @@ studio:
     resumeHint: Welcome back. You paused this lesson; it continues where you left off.
     unsupported: This browser cannot run the interactive lesson. You can still read every step below.
     testState: "Test state: {s}. It runs in memory and does not change your saved record."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "Page tools"
+  fullscreen: "Full screen"
+  exit_fullscreen: "Exit full screen"
+  share: "Share this page"
+  copy_link: "Copy link"
+  copied: "Link copied"
+  print: "Print / save PDF"
+  capture: "Save a screenshot"
+  capture_note: "Choose this tab in your browser. The image is saved on your device; it is never uploaded."
+  capture_saved: "Screenshot saved"
+  cancelled: "Cancelled"
+  unavailable: "This action is unavailable in this browser."
+  copy_manually: "Select and copy this link."
+  page_link: "Page link"
+  close: "Close"

@@ -20,8 +20,8 @@ White text on each light accent and `#0a2533` on each dark accent are above 4.5:
 
 ## How it is built
 
-- `site/src/components/ViewpointArcade.astro` renders nine links on `Landing.astro`. Each `Door.astro` uses its own arch, symbol and accent. The tenth arch goes directly to `/{lang}/browse/` and is never saved as a viewpoint. The hinged leaves open on hover, focus and remembered selection. Touch activates the link in one tap.
-- The arcade has ten columns by default, five at widths up to 1199 CSS pixels or up to 1400 with a coarse pointer, and one row per link at 680 and below. Larger screens get extra space from 1600. Left and right follow visual order in RTL. Tab and Enter remain native.
+- `site/src/components/ViewpointArcade.astro` renders nine links in `MuseumArrival.astro` on the first screen. `Landing.astro` mounts it only through that entrance, preserving one `#viewpoints` and one `#vps-t`. Each `Door.astro` uses its own arch, symbol and accent. The tenth arch goes directly to `/{lang}/browse/` and is never saved as a viewpoint. The hinged leaves open on hover, focus and remembered selection. Touch activates the link in one tap.
+- The homepage entrance uses ten columns above 1100 CSS pixels, five at 1100 and below, and one row per link at 680 and below. The component’s non-entrance variant retains its original 1199/coarse-pointer breakpoints. Left and right follow visual order in RTL. Tab and Enter remain native.
 - `site/src/pages/[lang]/for/[viewpoint].astro` carries the arch, symbol and accent into the reading route in both themes. Step count and total minutes come from `STEPS` in `site/src/lib/viewpoints.ts`. Keep localised labels in `i18n/<lang>.yaml` under `viewpoints`. The build checks step counts.
 - `site/public/shell/viewpoint.js` remembers the last viewpoint in local storage (`museum.viewpoint`). The latest step opened in this tab uses session storage (`museum.viewpoint.step`). The shortcut resolves against the current language's links. Reset clears both. Reading progress is never inferred from a click.
 - `DoorTransition.astro` adds an optional full-page transition. See the [engineering notes and regression checks](../engineering/viewpoints-and-content-checks.md) before editing navigation, storage or motion.
@@ -41,7 +41,7 @@ White text on each light accent and `#0a2533` on each dark accent are above 4.5:
 - No account, no tracking, no viewpoint bar on other pages. The converts exhibit does not exist yet: the "People who came to Islam" steps point to the trail `exhibit/path-hijra-converts` (`TODO(converts-exhibit)` in `viewpoints.ts`).
 - The richer signature blocks of the mockups are not built: the Researching view's three panels (key sources from `data/source` with a Primary or Secondary tag, an inline-SVG evidence graph of one real example such as the Hijra, a method checklist from the method pages), the Challenging table "Topic / The challenge / The response", Learning in three columns "What / Why / Where it comes from", Five years on as a horizontal year line with a shelf of themes, "Today's wonder" as a rotating card, and the "Just passing through" 3:00 timer with a Go button (a plain three-step list works without script). Each needs real record data chosen and cited, not invented.
 - No raster imagery from the mockups (AI-painted arches, doors, an astrolabe). Only inline SVG geometry or media whitelisted in `schema/enums/licenses.yaml`. A faint inline-SVG eight-point-star motif (about 6% opacity) in the landing hero corner is welcome but was not added in phase 1, because the hero belongs to `Landing.astro` and global styles.
-- The hero headline's left edge is centred by the existing landing styles; aligning it with the block would need `global.css`, a shell file (whole-site rewrite).
+- The December entrance composition lives in `MuseumArrival.astro` and its family styles; the shared header logo stays separate from the visitor-path arcade.
 
 ## Truth notes
 
@@ -63,3 +63,24 @@ A slim "Your viewpoint" bar and accent on every page of the museum would be **re
 ## Ideas for later viewpoints
 
 "Art lover" (calligraphy, architecture, objects), "Teaching others" (parents and teachers), "Traveller" (places and maps), "A hard season" (hardship, grief). Not to be copied from mockups: accounts ("My Passport", "Sign in"; the museum has no accounts) and any invented hall descriptions.
+
+## Entrance layout
+
+The `entrance` prop selects the full-width homepage composition in
+`museum-sequence.css`; it does not change the paths, strings, artwork or storage
+behavior. Ten doors appear across above 1100 CSS pixels, five at 1100 and below,
+and one row per door at 680 and below. Ordinary 1280×720 and 1366×768 desktop
+views retain every door illustration, full name and description. Short desktop
+heights reduce the decorative SVG size before the scene grows; a visible saved-choice
+status uses a slightly smaller art scale so the returning-visitor controls fit too. Text zoom, TV
+mode and mobile reading keep normal document flow without clipping. Dark mode
+uses the shared subdued card surface and dims only the decorative door artwork.
+Entrance descriptions and the lede use the primary foreground token so the
+existing atmospheric artwork and pen strokes cannot lower their text contrast.
+
+The nine museum wings and the complete explorer directory remain later in the
+home document and in navigation. The tenth arcade door still opens Browse; it
+is not an extra museum wing. Moving the arcade does not duplicate its IDs or
+script. Arrow-key navigation still reads the actual CSS grid columns and RTL
+direction, while Tab, Enter, Back, saved choice and Reset retain their existing
+behavior.

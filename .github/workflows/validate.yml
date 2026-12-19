@@ -96,6 +96,61 @@ jobs:
         run: |
           npx playwright install --with-deps chromium
           npm run axe
+      # Supplements axe with native interaction, appearance, focus, history and print checks.
+      # Uses the already-installed Playwright Chromium and the production header parser.
+      - name: Browser regressions (built HTTPS preview)
+        id: browser_regressions
+        timeout-minutes: 12
+        shell: bash
+        env:
+          BROWSER_EVIDENCE: ${{ runner.temp }}/museum-browser-regressions
+        run: |
+          set -euo pipefail
+          mkdir -p "$BROWSER_EVIDENCE"
+          preview_state=$(mktemp -d "${RUNNER_TEMP}/museum-preview.XXXXXX")
+          preview_pid=
+          cleanup() {
+            if [[ -n "$preview_pid" ]]; then
+              kill "$preview_pid" 2>/dev/null || true
+              wait "$preview_pid" 2>/dev/null || true
+            fi
+            rm -f "$preview_state/key.pem" "$preview_state/cert.pem"
+          }
+          trap cleanup EXIT
+          trap 'exit 130' INT
+          trap 'exit 143' TERM
+          node --test tools/site-audit/serve-built.node-check.mjs > "$BROWSER_EVIDENCE/server-tests.log" 2>&1
+          openssl req -x509 -newkey rsa:2048 -nodes -days 1 \
+            -keyout "$preview_state/key.pem" -out "$preview_state/cert.pem" \
+            -subj '/CN=localhost' -addext 'subjectAltName=DNS:localhost,IP:127.0.0.1' \
+            > "$BROWSER_EVIDENCE/tls-setup.log" 2>&1
+          node tools/site-audit/serve-built.mjs --dist dist --port 0 \
+            --key "$preview_state/key.pem" --cert "$preview_state/cert.pem" \
+            --ready-file "$preview_state/ready.json" > "$BROWSER_EVIDENCE/preview.log" 2>&1 &
+          preview_pid=$!
+          for attempt in {1..60}; do
+            if ! kill -0 "$preview_pid" 2>/dev/null; then
+              cat "$BROWSER_EVIDENCE/preview.log"
+              exit 1
+            fi
+            if [[ -s "$preview_state/ready.json" ]]; then break; fi
+            sleep 0.5
+          done
+          test -s "$preview_state/ready.json"
+          preview_origin=$(node -e 'const fs = require("node:fs"); const ready = JSON.parse(fs.readFileSync(process.argv[1], "utf8")); const url = new URL(ready.preview); if (url.protocol !== "https:" || url.hostname !== "127.0.0.1" || !url.port || ready.pid !== Number(process.argv[2])) throw Error("Unexpected preview identity"); process.stdout.write(url.origin);' "$preview_state/ready.json" "$preview_pid")
+          curl --cacert "$preview_state/cert.pem" --fail --silent --show-error \
+            --max-time 5 "$preview_origin/en/" > /dev/null
+          cp "$preview_state/ready.json" "$BROWSER_EVIDENCE/preview.json"
+          node tools/site-audit/browser-regressions.mjs --base "$preview_origin" \
+            --out "$BROWSER_EVIDENCE/browser" --ignore-local-cert true 2>&1 | tee "$BROWSER_EVIDENCE/browser.log"
+      - name: Preserve browser regression evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: museum-browser-regressions-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/museum-browser-regressions/
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Lighthouse budget (performance >= 90, accessibility = 100)
         uses: treosh/lighthouse-ci-action@v12
         with:

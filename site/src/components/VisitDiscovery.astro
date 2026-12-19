@@ -1,0 +1,40 @@
+---
+// The second native scrolling scene preserves the complete visit discovery and
+// timeline controls, their real links and optional history/session continuity.
+import { ui, wingHref, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
+import ArrivalExplorer from "./ArrivalExplorer.astro";
+interface Discovery { h: string; l: string; s: string; g: Lang; lg: Lang; k: string }
+interface Explorer { h: string; l: string; s: string }
+interface Props { lang: Lang; discoveries: Discovery[]; explorers: Explorer[] }
+const { lang, discoveries, explorers } = Astro.props;
+const T = ui(lang), M = T.museum;
+const first = discoveries[0], explorer = explorers[0];
+const payload = JSON.stringify({ discoveries, explorers }).replace(/</g, "\\u003c");
+---
+<section class="arrival-visit wrap" aria-label={M.discovery} data-arrival>
+  <div class="arrival-room">
+    <ArrivalExplorer {lang} />
+    {first && <aside class="arrival-desk" aria-label={M.discovery} data-tv-region>
+      <div class="arrival-desk-top ui"><span class="arrival-light" aria-hidden="true"></span><span>{M.discovery}</span></div>
+      <div class="arrival-story" data-discovery-content>
+        <p class="arrival-kind ui" data-discovery-kind>{first.k}</p>
+        <h2 lang={first.lg} dir={ARABIC_SCRIPT.includes(first.lg) ? "rtl" : "ltr"} data-discovery-title><a href={first.h}><bdi>{first.l}</bdi></a></h2>
+        <p lang={first.g} dir={ARABIC_SCRIPT.includes(first.g) ? "rtl" : "ltr"} data-discovery-summary>{first.s}</p>
+      </div>
+      <div class="arrival-actions">
+        <a class="arrival-read ui" data-discovery-link href={first.h}>{M.open_story}<span class="flip" aria-hidden="true"> →</span></a>
+        <div class="arrival-controls ui" data-discovery-controls hidden>
+          <button type="button" data-discovery-previous aria-label={M.previous} title={M.previous} aria-disabled="true"><span class="flip" aria-hidden="true">←</span></button>
+          <button type="button" data-discovery-next><span aria-hidden="true">↻</span> {M.another}</button>
+        </div>
+      </div>
+      {explorer && <div class="arrival-explorer ui">
+        <span>{M.explorer}</span>
+        <a data-discovery-explorer href={explorer.h}>{explorer.l}<span class="flip" aria-hidden="true"> →</span></a>
+      </div>}
+      <p class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-discovery-status></p>
+    </aside>}
+  </div>
+  <script type="application/json" data-discovery-pool set:html={payload} />
+  <script src="../scripts/museum-arrival.ts"></script>
+</section>

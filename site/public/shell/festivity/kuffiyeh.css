@@ -28,3 +28,14 @@
   --fest-band-h: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 10H40' stroke='%23ece6d8' stroke-width='1.4'/%3E%3Cpath d='M6 10C9 3 16 2 19 4C16 8 11 10 6 10ZM22 10C25 17 32 18 35 16C32 12 27 10 22 10Z' fill='%23ece6d8'/%3E%3C/svg%3E");
   --fest-band-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='40'%3E%3Cpath d='M10 0V40' stroke='%23ece6d8' stroke-width='1.4'/%3E%3Cpath d='M10 6C17 9 18 16 16 19C12 16 10 11 10 6ZM10 22C3 25 2 32 4 35C8 32 10 27 10 22Z' fill='%23ece6d8'/%3E%3C/svg%3E");
 }
+
+@media screen and (prefers-color-scheme: dark) {
+:is(html[data-festivity="kuffiyeh"]:not([data-theme="light"]), html:not([data-theme="light"]) [data-fest-theme="kuffiyeh"]) {
+  --fest-ink: #ece6d8;
+  --fest-cloth: #15191b;
+  --fest-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Cpath d='M0 0L14 14M14 0L0 14' stroke='%23ece6d8' stroke-width='1.7'/%3E%3Ccircle cx='7' cy='0' r='1.5' fill='%23ece6d8'/%3E%3Ccircle cx='7' cy='14' r='1.5' fill='%23ece6d8'/%3E%3Ccircle cx='0' cy='7' r='1.5' fill='%23ece6d8'/%3E%3Ccircle cx='14' cy='7' r='1.5' fill='%23ece6d8'/%3E%3C/svg%3E");
+  --fest-pattern-soft: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M0 0L22 22M22 0L0 22' stroke='%23ece6d8' stroke-opacity='.07' stroke-width='1.6'/%3E%3C/svg%3E");
+  --fest-band-h: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 10H40' stroke='%23ece6d8' stroke-width='1.4'/%3E%3Cpath d='M6 10C9 3 16 2 19 4C16 8 11 10 6 10ZM22 10C25 17 32 18 35 16C32 12 27 10 22 10Z' fill='%23ece6d8'/%3E%3C/svg%3E");
+  --fest-band-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='40'%3E%3Cpath d='M10 0V40' stroke='%23ece6d8' stroke-width='1.4'/%3E%3Cpath d='M10 6C17 9 18 16 16 19C12 16 10 11 10 6ZM10 22C3 25 2 32 4 35C8 32 10 27 10 22Z' fill='%23ece6d8'/%3E%3C/svg%3E");
+}
+}

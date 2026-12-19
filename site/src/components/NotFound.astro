@@ -7,7 +7,7 @@ const { lang, path, alternates } = Astro.props as { lang: Lang; path: string; al
 const T = ui(lang);
 ---
 <BaseLayout lang={lang} title={T.not_found.title} path={path} noindex alternates={alternates}>
-  <div class="wrap" style="padding-block:6vh">
+  <div class="wrap museum-browser-frame" style="padding-block:6vh">
     <h1>{T.not_found.title}</h1>
     <p>{T.not_found.body} <a href={`/${lang}/`}>{T.not_found.home}</a></p>
   </div>

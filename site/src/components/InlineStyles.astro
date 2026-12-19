@@ -1,0 +1,9 @@
+---
+// Conditional family CSS must not use a static CSS import: Astro would hoist it
+// into every route importing that component, including absent entity sections.
+// This source-only sheet remains inline where its owning component renders.
+interface Props { css: string }
+const { css } = Astro.props;
+const compact = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}").trim();
+---
+<style is:inline set:html={compact}></style>

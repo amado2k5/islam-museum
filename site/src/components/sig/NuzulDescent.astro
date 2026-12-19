@@ -117,8 +117,9 @@ const beamAria = (s: Beam) => `${s.label} · ${s.name} · ${fmt(V.count_in, { n:
   .sg-nz-s .z i { display: block; inline-size: max(calc(var(--f) * 82%), 6px); max-inline-size: 100%; block-size: calc(100% - 4px); background: linear-gradient(to bottom, var(--gold) var(--p, 100%), color-mix(in srgb, var(--gold) 16%, var(--card)) var(--p, 100%)); border: 1px solid var(--gold-text); border-block-start: 0; border-end-start-radius: 5px; border-end-end-radius: 5px; box-shadow: 0 0 10px color-mix(in srgb, var(--gold) 35%, transparent); }
   .sg-nz-s .z i.e { inline-size: 4px; block-size: 7px; background: var(--line); border-color: transparent; box-shadow: none; }
   .sg-nz-s b { font-size: .75rem; font-weight: 600; line-height: 1.8; }
-  .sg-nz-s.e { color: var(--muted); opacity: .6; }
+  .sg-nz-s.e { color: var(--muted); }
+  .sg-nz-s.e .z { opacity: .6; }
   .sg-nz-s:hover .z i, .sg-nz-s.is-sel .z i { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--fg); }
-  .sg-nz-s.dim { opacity: .35; }
+  .sg-nz-s.dim .z { opacity: .35; }
 </style>
 <script src="../../scripts/sig-nuzul.ts"></script>

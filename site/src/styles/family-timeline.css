@@ -1,0 +1,42 @@
+/* Render only at this family’s actual component boundary; see InlineStyles.astro. */
+/* ---- Part 3 C.2: the Hijri timeline ---- */
+.tl-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.tl-tools { display: flex; align-items: center; gap: 10px; }
+.tl-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.tl-toggle button { border: 0; background: transparent; color: var(--fg); padding: 5px 14px; font: inherit; cursor: pointer; }
+.tl-toggle button[aria-pressed="true"] { background: var(--gold); color: #0a2533; }
+.tl-reset { border: 1px solid var(--gold); background: transparent; color: var(--fg); border-radius: 999px; padding: 5px 14px; font: inherit; cursor: pointer; }
+.tl-stage { position: relative; touch-action: pan-y; user-select: none; padding-top: 36px; }
+.tl-axis { stroke: var(--fg); stroke-width: 1.2; opacity: .7; }
+.tl-ticks line { stroke: var(--fg); stroke-width: .8; opacity: .5; }
+.tl-ticks text { font-size: 9px; fill: var(--muted); font-family: var(--sans); }
+html:is([lang="ar"], [lang="ur"]) .tl-ticks text { font-family: var(--ar-body); font-size: 10px; }
+.tl[data-cal="h"] .tl-ticks-g, .tl[data-cal="g"] .tl-ticks-h { display: none; }
+.tl-band { fill: var(--wing-time); opacity: .22; }
+a[data-band]:nth-child(2n) .tl-band { fill: var(--wing-place); }
+a[data-band]:nth-child(3n) .tl-band { fill: var(--wing-ideas); }
+a[data-band]:nth-child(4n) .tl-band { fill: var(--wing-people); }
+a[data-band]:hover .tl-band, a[data-band]:focus .tl-band { opacity: .45; }
+.tl-band-label { font-size: 8.5px; fill: var(--fg); font-family: var(--sans); pointer-events: none; }
+html:is([lang="ar"], [lang="ur"]) .tl-band-label { font-family: var(--ar-body); font-size: 9.5px; }
+.tl-marker circle { fill: var(--lapis); stroke: var(--bg); stroke-width: 1; cursor: pointer; }
+:root[data-theme="dark"] .tl-marker circle { fill: var(--gold); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tl-marker circle { fill: var(--gold); } }
+.tl-marker:hover circle, .tl-marker:focus circle { fill: var(--gold); stroke: var(--fg); }
+.tl-marker:focus { outline: none; }
+.tl-count { font-size: 5.5px; fill: #fff; font-family: var(--sans); pointer-events: none; font-weight: 600; }
+:root[data-theme="dark"] .tl-count { fill: #0a2533; }
+.tl-playhead line { stroke: var(--gold); stroke-width: 2; }
+.tl-readout { position: absolute; top: 32px; transform: translate(-50%, -100%); background: var(--card); border: 1px solid var(--gold); border-radius: 999px; padding: 3px 12px; font-size: .85rem; white-space: nowrap; cursor: grab; box-shadow: 0 2px 8px rgba(10,37,51,.12); }
+.tl-readout:focus-visible { outline: 2px solid var(--focus); }
+.tl-card { position: absolute; z-index: 5; background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; box-shadow: 0 8px 24px rgba(10,37,51,.18); font-size: .92rem; max-height: 300px; overflow: auto; }
+.tl-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 4px; }
+.tl-close { border: 0; background: var(--panel); color: var(--fg); border-radius: 50%; width: 26px; height: 26px; cursor: pointer; font-size: 1rem; line-height: 1; flex: none; }
+.tl-card ul { list-style: none; margin: 0; padding: 0; }
+.tl-card li { padding: 4px 0; border-top: 1px solid var(--line); }
+.tl-card li:first-child { border-top: 0; }
+.tl-card .tl-s { display: block; color: var(--muted); font-size: .85rem; line-height: 1.5; }
+@media (max-width: 720px) { .tl-card { max-height: 220px; } .tl-ticks text { font-size: 12px; } }
+@media (max-width: 480px) {
+  .tl-marker circle { stroke: transparent; stroke-width: 44px; vector-effect: non-scaling-stroke; }
+}

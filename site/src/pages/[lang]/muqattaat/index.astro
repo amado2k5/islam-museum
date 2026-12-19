@@ -14,7 +14,7 @@ const frameOrder = ["early", "classical", "sufi", "modern-muslim", "academic", "
 const frameCounts = frameOrder.map((f) => [f, MUQATTAAT_INTERPRETATIONS.filter((i) => i.frame === f).length] as const).filter(([, n]) => n > 0);
 ---
 <BaseLayout lang={lang} title={M.title} description={M.lede} path={`/${lang}/muqattaat/`}>
-  <div class="wrap" style="padding-block:2rem">
+  <div class="wrap museum-browser-frame" style="padding-block:2rem">
     <header style="max-width:var(--measure)">
       <p class="ui muted" style="margin:0 0 .3rem">{M.badge}</p>
       <h1 style="margin:.1rem 0 .4rem">{M.title}</h1>

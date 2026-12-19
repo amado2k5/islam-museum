@@ -25,12 +25,21 @@ const title = T.edu.embed_trail_week;
 <title>{title} — islam.museum</title>
 <style>
   body{margin:0;padding:14px;font-family:Georgia,'Times New Roman',serif;background:#faf6ea;color:#1c2733;min-width:0}
-  .kicker{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#a8862f;margin:0 0 .4rem}
+  .kicker{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#654a15;margin:0 0 .4rem}
   h1{font-size:1.05rem;margin:0 0 .4rem;line-height:1.4}
   p{margin:0 0 .6rem;font-size:.95rem;line-height:1.6}
   a{color:#1f4e79}
   .from{font-family:system-ui,sans-serif;font-size:.75rem;margin-top:.6rem}
   .from a{text-decoration:none;border-bottom:1px dotted #a8862f;color:#7a5a1e}
+  @media screen and (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; }
+    body { background: #0b151c; color: #d7dfe0; }
+    a, .from a { color: #acd4db; }
+    .kicker { color: #d3b778; }
+    .label { color: #afbdc4; }
+    pre { background: #12232d; color: #d7dfe0; border-color: #38505b; }
+  }
+  @media print { body, pre { background: #fff; color: #000; } }
 </style>
 </head>
 <body>

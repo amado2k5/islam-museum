@@ -28,7 +28,7 @@ const workLabel = (n: Node) => (n.data.work ? labelOf(byId.get(n.data.work as st
 const refOf = (n: Node) => (n.data.sura && n.data.aya ? `${n.data.sura}:${n.data.aya}` : n.data.ref ? String(n.data.ref) : "");
 ---
 <BaseLayout lang={lang} title={title} description={A.page_lede} path={url(heading.id, pageNo)}>
-  <div class="wrap" style="padding-block:10px 24px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={home}>{browserTitle}</a> › {name}</nav>
     <section data-pagefind-body={pageNo === 1 || undefined}>
       <h1>{title} <span class="ui muted">· {num(heading.items.length, lang)}</span></h1>

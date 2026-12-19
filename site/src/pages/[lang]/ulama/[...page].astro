@@ -61,7 +61,7 @@ const searchText = (i: (typeof ulamaItems)[number]) =>
 const PEOPLE_SECTIONS = new Set(["ulama", "muhaddithun", "mufakkirun", "udaba", "kuttab"]);
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={G.lede} path={paged.path}>
-  <div class="wrap wr" style="padding-block:10px 20px">
+  <div class="wrap wr museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {G.title}</nav>
     <div data-pagefind-body={paged.landing || undefined}>
       <header class="wr-hero">

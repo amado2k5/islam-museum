@@ -1,14 +1,23 @@
 ---
-// The landing page (Part 3, B): hero with "this day", the pathways, the nine wings, the four explorers, the Hijri-date widget, the stats.
-// Layout, section order and copy follow docs/design/landing-mockup (islam-museum-landing-mockup.html); colours are the site tokens.
+import InlineStyles from "./InlineStyles.astro";
+import landingCss from "../styles/family-landing.css?raw";
+// The ten-door entrance leads through native scrolling scenes. Existing modules,
+// destinations and content remain server-rendered; see docs/engineering/museum-interface.md.
 import { landingCollection } from "../lib/collection-gallery";
 import objectLabels from "./objects/labels.json";
 import { numbersFor } from "../lib/numbers";
 import DoorTransition from "./DoorTransition.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Logo from "./Logo.astro";
+import MuseumArrival from "./MuseumArrival.astro";
+import MuseumScene from "./MuseumScene.astro";
+import MuseumJourney from "./MuseumJourney.astro";
+import journeyCopy from "../data/museum-journey.json";
+import VisitDiscovery from "./VisitDiscovery.astro";
+import SiteFooter from "./SiteFooter.astro";
+import MuseumArtCredit from "./MuseumArtCredit.astro";
+import "../styles/museum-arrival.css";
+import "../styles/museum-sequence.css";
 import TodayCards from "./TodayCards.astro";
-import ViewpointArcade from "./ViewpointArcade.astro";
 import ExplorerModule from "./ExplorerModule.astro";
 import GiftShop from "./GiftShop.astro";
 import ArtStrip from "./ArtStrip.astro";
@@ -50,8 +59,8 @@ const UNIVERSITY_IS_LIVE = true;
 // host of its own, school.islam.museum. Switched on by the founder's instruction of 16 December 2026, so that the
 // museum's next deploy shows it: https://school.islam.museum/ answers with a released edition. Its note says in
 // seven languages that the courses are in English, written by AI and checked by no teacher or scholar, and that the
-// school awards no certificate or credit. The School link in the header and footer of every page has a switch of
-// its own in BaseLayout.astro, which is still off (it rewrites every page).
+// school awards no certificate or credit. The School link in the header and footer
+// has its own switch in BaseLayout.astro, enabled by the owner on 18 December 2026.
 const SCHOOL_IS_LIVE = true;
 const T = ui(lang);
 const intro = byId.get(INTRO)!;
@@ -89,35 +98,96 @@ const featLang = (w: string) => featured[w].g === lang ? {} : { lang: featured[w
 const featJson = JSON.stringify(Object.fromEntries(Object.entries(featured).map(([w, f]) => [w, f.x]))).replace(/</g, "\\u003c");
 // every figure on this line comes from the build's own data (site/src/lib/numbers.ts); "pages" is record pages, said in the line itself
 const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways: N.learnPaths });
+// A bounded editorial entrance into existing records. Keep this selection in the
+// UI, not the knowledge graph. Titles and summaries retain their own language
+// metadata: some translated prose exists before its translated display name.
+// Show a complete opening sentence or existing educational fact after resolving
+// citation/link markers. Curate by language; never cut a quotation or source
+// sentence mid-phrase, rewrite historical prose or shrink type to make it fit.
+const arrivalRecords = [
+  "person/al-khwarizmi", "person/ibn-al-haytham", "person/nana-asmau",
+  "person/ibn-battuta-muhammad", "person/al-biruni-muhammad-ibn-ahmad",
+  "person/al-jazari-engineer", "person/ibn-khaldun", "person/aisha-al-bauniyya",
+  "place/cairo", "place/delhi", "place/zanzibar", "place/lahore",
+  "object/kiswa", "object/al-mushaf-al-azraq", "object/minto-album",
+  "object/chessman-of-yusuf-al-bahlili", "building/taj-mahal", "building/dome-of-the-rock",
+];
+const discoveries = arrivalRecords.map(id => {
+  const n = byId.get(id);
+  if (!n || n.stub) throw new Error(`Missing arrival discovery: ${id}`);
+  const lg = FALLBACK[lang].find(l => n.label[l]) ?? "en";
+  const g = FALLBACK[lang].find(l => n.summary[l]) ?? "en";
+  const summary = summaryOf(n, g);
+  const opening = [...new Intl.Segmenter(g, { granularity: "sentence" }).segment(summary)][0]?.segment.trim() ?? "";
+  const fact = n.data.education?.did_you_know?.[g] ? summaryOf({ summary: n.data.education.did_you_know }, g) : "";
+  // Select complete existing prose that suits an entrance card. Long records
+  // stay fully discoverable in every wing, search and the original home modules.
+  const s = [opening, fact].find(text => text && [...text].length <= 160) ?? "";
+  const wing = n.class === "person" ? "people" : n.class === "place" || n.class === "building" ? "place" : "objects";
+  return { h: href(lang, id), l: n.label[lg] ?? labelOf(n, lg), lg, s, g, k: T.wings[wing].title };
+}).filter(discovery => discovery.s);
+if (discoveries.length < 8 || new Set(discoveries.map(d => d.k)).size < 3) {
+  throw new Error(`Arrival needs eight complete excerpts spanning people, places and objects in ${lang}`);
+}
+const arrivalExplorerKeys = new Set(["timeline", "journeys", "graph", "revelation", "collection", "timeexplorer", "calendar", "cards"]);
+const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(x.key)).map(x => ({ h: x.href, l: xt(x.key).title, s: xt(x.key).desc }));
 ---
-<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]}>
+<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]} home>
   <Fragment slot="head">
-    {DIVE_IS_LIVE && <link rel="preload" as="image" fetchpriority="high"
-      media="(max-width: 720px) and (max-resolution: 2dppx)"
-      href="https://dive.islam.museum/media/front/banner-1600.webp" />}
+    <InlineStyles css={landingCss} />
     <DoorTransition />
   </Fragment>
+  <MuseumScene {lang} id="museum-entrance" label={T.museum.choose} next="museum-discovery" nextLabel={T.museum.discovery} entrance>
+    <MuseumArrival {lang} />
+    <nav slot="wayfinding" class="arrival-shortcuts ui" aria-label={T.museum.all}>
+      <a href={`/${lang}/learn/`}>{T.museum.learn}<span class="flip" aria-hidden="true">→</span></a>
+      <a href={`/${lang}/games/`}>{T.museum.play}<span class="flip" aria-hidden="true">→</span></a>
+      <a href="#museum-discovery">{T.museum.discovery}<span aria-hidden="true">↓</span></a>
+      <MuseumArtCredit {lang} />
+    </nav>
+  </MuseumScene>
+  <div class="museum-sequence" id="museum-directory">
+    <MuseumScene {lang} id="museum-discovery" label={T.museum.discovery} next="museum-start-here" nextLabel={T.landing.eyebrow}>
+      <VisitDiscovery {lang} {discoveries} explorers={arrivalExplorers} />
+      <div class="wrap museum-directory-tools ui">
+        <nav aria-label={T.nav.search}><a class="arrival-read" href={`/${lang}/search/`}>{T.nav.search} <span aria-hidden="true">⌕</span></a></nav>
+        <nav class="museum-directory-wayfinding" aria-label={T.museum.all}>
+          <a href="#museum-journey">{journeyCopy[lang].title}</a>
+          <a href="#explore">{T.museum.all_explorers}</a>
+          <a href="#footer-about">{T.footer.about}</a>
+          <a href="#footer-resources">{T.footer.resources}</a>
+        </nav>
+        <MuseumArtCredit {lang} labelOnly />
+      </div>
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-start-here" label={T.landing.eyebrow} next="museum-learning" nextLabel={T.nav.learn}>
   <FestivityFront lang={lang} />
-  <section class="lhero" aria-labelledby="hero-title">
-    <Logo size={300} class="lhero-star" variant="mono" alt={T.name} />
+  <section class="lhero" aria-label={T.landing.eyebrow}>
     <div class="wrap" style="position:relative">
       <p class="eyebrow">{T.landing.eyebrow}</p>
-      <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>
       <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
       <HomeAnswers lang={lang} />
       {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
-      {DIVE_IS_LIVE && <DiveFront lang={lang} />}
-      <ViewpointArcade lang={lang} />
-      {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
-      {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
-      <TodayCards lang={lang} />
     </div>
   </section>
 
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-learning" label={T.nav.learn} next="museum-today" nextLabel={T.nav.today}>
+      <div class="wrap">
+        {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
+        {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
+      </div>
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-today" label={T.nav.today} next="museum-time-browser" nextLabel={T.time_browser.x_name}>
+      <div class="wrap"><TodayCards lang={lang} /></div>
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-time-browser" label={T.time_browser.x_name} next="museum-tour" nextLabel={T.landing.tour_title}>
   <section class="block" aria-label={T.time_browser.x_name}>
     <div class="wrap"><ExplorerModule lang={lang} /></div>
   </section>
 
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-tour" label={T.landing.tour_title} next="museum-wings" nextLabel={T.landing.wings_title}>
   <section class="block" id="tour" aria-labelledby="tour-title">
     <div class="wrap">
       <div class="sec-head"><h2 id="tour-title">{T.landing.tour_title}</h2><p class="muted">{fmt(T.landing.tour_lede, N)}</p></div>
@@ -131,6 +201,8 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
   </section>
 
   {isCourseLang(lang) && <CoursesPromo lang={lang} />}
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-wings" label={T.landing.wings_title} next="explore" nextLabel={T.museum.all_explorers}>
   <section class="block" id="wings" aria-labelledby="wings-title" style="padding-top:1rem">
     <div class="wrap">
       <div class="sec-head"><h2 id="wings-title">{T.landing.wings_title}</h2><p class="muted">{T.landing.wings_lede}</p></div>
@@ -147,11 +219,14 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
     </div>
   </section>
 
-  <section class="block" id="explore" aria-labelledby="explore-title" style="padding-top:1rem">
+    </MuseumScene>
+  <section class="block museum-explorer-sequence" id="explore" aria-labelledby="explore-title" style="padding-top:1rem">
     <div class="wrap">
       <div class="sec-head"><h2 id="explore-title">{T.landing.explore_title}</h2><p class="muted">{T.landing.explore_lede}</p></div>
+      {Array.from({ length: Math.ceil(EXPLORE.length / 8) }, (_, chapter) => (
+      <MuseumScene {lang} id={`museum-explorers-${chapter + 1}`} label={`${T.museum.all_explorers} · ${num(chapter + 1, lang)}`} next={(chapter + 1 < Math.ceil(EXPLORE.length / 8)) ? "museum-explorers-" + (chapter + 2) : "museum-calendar"} nextLabel={(chapter + 1 < Math.ceil(EXPLORE.length / 8)) ? T.museum.all_explorers + " · " + num(chapter + 2, lang) : T.landing.widget_title}>
       <ul class="xgrid" role="list">
-        {EXPLORE.map((x) => (
+        {EXPLORE.slice(chapter * 8, (chapter + 1) * 8).map((x) => (
           <li class="xcard">
             <div class="thumb" aria-hidden="true" data-thumb={x.key}>
               {x.key === "festivities" && <svg viewBox="0 0 150 150" style="position:absolute;inset:0" aria-hidden="true"><path d="M28 34 Q48 22 68 34 T108 34 T148 34" fill="none" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/><path d="M36 36 L44 54 L52 36 Z M72 36 L80 54 L88 36 Z M108 36 L116 54 L124 36 Z" fill="none" stroke="#007a3d" stroke-width="3" stroke-linejoin="round"/><path d="M62 66 H88 L96 82 V116 H54 V82 Z" fill="none" stroke="#c9a227" stroke-width="4" stroke-linejoin="round"/><path d="M75 52 V66 M68 58 H82 M62 116 H88 V128 H62 Z" fill="none" stroke="#2a7b88" stroke-width="3"/><circle cx="75" cy="96" r="11" fill="none" stroke="#e8c85a" stroke-width="3"/><path d="M104 58 A18 18 0 1 0 104 94 A14 14 0 1 1 104 58 Z" fill="#c9a227"/><path d="M28 128 Q55 120 75 128 T122 124" stroke="#007a3d" stroke-width="3" fill="none" opacity=".7"/></svg>}
@@ -270,9 +345,12 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
           </li>
         ))}
       </ul>
+      </MuseumScene>
+      ))}
     </div>
   </section>
 
+    <MuseumScene {lang} id="museum-calendar" label={T.landing.widget_title} next="museum-world" nextLabel={T.world.strip_title}>
   <section class="band" aria-labelledby="widget-title">
     <div class="wrap band-grid">
       <div>
@@ -292,17 +370,35 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
     </div>
   </section>
 
-  <section class="stats ui" aria-label={T.landing.coverage}>
+  <section id="museum-coverage" class="stats ui" aria-label={T.landing.coverage}>
     <div class="wrap">
       <p class="nums">{stats}</p>
       <p class="honest muted">{T.landing.honest} — <a href={`/${lang}/coverage/`}>{T.landing.honest_link}</a></p>
     </div>
   </section>
-  <WorldStrip lang={lang} />
-  <FutureStrip lang={lang} />
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-world" label={T.world.strip_title} next="museum-art" nextLabel={T.nav.art}>
+      <div class="museum-horizons wrap">
+        <WorldStrip lang={lang} />
+        <div id="museum-future"><FutureStrip lang={lang} /></div>
+      </div>
+      {DIVE_IS_LIVE && <div class="museum-dive wrap"><DiveFront lang={lang} /></div>}
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-art" label={T.nav.art} next="museum-gifts" nextLabel={T.nav.shop}>
   <ArtStrip lang={lang} />
+    </MuseumScene>
+    <MuseumScene {lang} id="museum-gifts" label={T.nav.shop} next="museum-journey" nextLabel={journeyCopy[lang].title}>
   <GiftShop lang={lang} />
-  <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
+    </MuseumScene>
+  </div>
+  <details id="museum-journey-resources" class="museum-resource-menu wrap">
+    <summary class="ui">{T.footer.about} · {T.footer.resources}</summary>
+  <SiteFooter {lang} introPath={viewpointPath(lang, "curious")} introTitle={labelOf(intro, lang)} schoolLive home>
+    <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
+  </SiteFooter>
+  </details>
+  <MuseumJourney {lang} {discoveries} />
   <script src="../scripts/hijri-widget.ts"></script>
   <script src="../scripts/landing-random.ts"></script>
+  <script src="../scripts/museum-sequence.ts"></script>
 </BaseLayout>

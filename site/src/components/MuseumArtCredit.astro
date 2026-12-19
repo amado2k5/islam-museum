@@ -1,0 +1,20 @@
+---
+import items from "../data/architecture-art.json";
+import { ui, type Lang } from "../lib/i18n";
+interface Props { lang: Lang; labelOnly?: boolean }
+const { lang, labelOnly = false } = Astro.props;
+const T = ui(lang);
+const scenes = [
+  ["arcade", "arch-great-mosque-cordoba-prayer-hall"],
+  ["vault", "ottoman-hammam-dome"], ["court", "alhambra-generalife-garden"], ["screen", "mashrabiya-screen"],
+];
+---
+<span class="museum-art-credits ui">
+  {scenes.map(([scene, slug]) => {
+    const item = items.find(i => i.slug === slug)!;
+    const label = item.source === "met" ? T.art.badge_met : T.art.badge;
+    return labelOnly ? <span class={`museum-art-credit credit-${scene}`} title={item.label[lang] ?? item.label.en}>{label}</span> : <a class={`museum-art-credit credit-${scene}`} href={`/${lang}/art/${slug}/`} title={item.label[lang] ?? item.label.en}>
+      {label}<span class="flip" aria-hidden="true"> →</span>
+    </a>;
+  })}
+</span>

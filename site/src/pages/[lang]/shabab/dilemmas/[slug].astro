@@ -19,7 +19,7 @@ const title = `${dilemma.decision[lang]} — ${S.sb_dilemmas}`;
 const path = `/${lang}/shabab/dilemmas/${dilemma.id}/`;
 ---
 <BaseLayout lang={lang} title={title} description={dilemma.context[lang]} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb">
       <a href={`/${lang}/shabab/`}>{S.sb_title}</a> › <a href={`/${lang}/shabab/dilemmas/`}>{S.sb_dilemmas}</a> › {dilemma.decision[lang]}
     </nav>

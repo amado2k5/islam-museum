@@ -12,7 +12,7 @@ const items = realNodes.filter((n) => n.class === "exhibit");
 ---
 <BaseLayout lang={lang} title={T.exhibits.title} description={T.exhibits.lede} path={`/${lang}/exhibits/`}>
   <PageHeader title={T.exhibits.title} lede={T.exhibits.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.exhibits.title }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px" data-pagefind-ignore>
     {items.length === 0 ? <p class="panel ui">{T.exhibits.empty}</p> : (
       <ul class="grid-cards">{items.map((n) => <li><a class="card" href={href(lang, n.id)}><h2 class="card-title">{labelOf(n, lang)}</h2><span>{summaryOf(n, lang)}</span></a></li>)}</ul>
     )}

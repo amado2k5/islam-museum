@@ -108,7 +108,7 @@ const initial = (s: string) => [...s][0] ?? "";
 <BaseLayout lang={lang} title={Q.title} description={Q.lede} path={`/${lang}/quotes/`}>
   <PageHeader title={Q.title} lede={Q.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: Q.title }]} crumbsLabel={T.entity.breadcrumb} />
 
-  <div class="wrap qex" style="padding-block:12px 32px">
+  <div class="wrap qex museum-browser-frame" style="padding-block:12px 32px">
     <div data-pagefind-body>
       <p class="panel ui" style="max-width:var(--measure)">{status}</p>
       <p class="muted" style="max-width:var(--measure)">{Q.evidence_note}</p>
@@ -230,7 +230,7 @@ const initial = (s: string) => [...s][0] ?? "";
   .qex-card-mark { position: absolute; inset-inline-start: -0.2rem; inset-block-start: -0.7rem; font-size: 2.6rem; line-height: 1; color: color-mix(in srgb, var(--qacc) 55%, transparent); font-family: var(--display, serif); }
   .qex-card-text { display: block; font-size: 1.02rem; line-height: 1.7; }
   .qex-card-who { margin: .55rem 0 0; font-size: .92rem; }
-  .qex-card-speaker { color: var(--qacc); font-weight: 700; text-decoration: none; }
+  .qex-card-speaker { color: var(--link); font-weight: 700; text-decoration: none; }
   .qex-card-speaker:hover, .qex-card-speaker:focus-visible { text-decoration: underline; }
   .qex-card-meta { margin: .3rem 0 0; font-size: .78rem; opacity: .75; }
   @media (max-width: 480px) {

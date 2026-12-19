@@ -1,0 +1,29 @@
+---
+// Ten direct doors form the first screen. Visit discoveries remain in the next
+// native scrolling scene; no route, reading mode or explorer is replaced.
+import { ui, type Lang } from "../lib/i18n";
+import { viewpointPath } from "../lib/viewpoints";
+import ViewpointArcade from "./ViewpointArcade.astro";
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang), M = T.museum;
+---
+<section class="arrival wrap" aria-labelledby="hero-title" data-museum-entrance>
+    <div class="arrival-welcome">
+      <div>
+      <p class="eyebrow">{T.landing.eyebrow}</p>
+      <h1 id="hero-title">{T.landing.title_pre} <span>{T.landing.title_strong}</span> {T.landing.title_post}</h1>
+      </div>
+      <div class="arrival-find">
+      <form class="arrival-search ui" role="search" aria-label={T.search.placeholder} action={`/${lang}/search/`} method="get">
+        <label class="sr-only" for="museum-search">{T.search.placeholder}</label>
+        <input id="museum-search" name="q" type="search" placeholder={T.search.placeholder} />
+        <button type="submit">{T.nav.search}</button>
+      </form>
+      <div class="arrival-invitations ui">
+        <a href={viewpointPath(lang, "curious")}>{M.first_visit} <span aria-hidden="true" class="flip">→</span></a>
+        <a href={`/${lang}/today/`}>{T.today.on_this_day}</a>
+      </div>
+      </div>
+    </div>
+  <ViewpointArcade {lang} entrance />
+</section>

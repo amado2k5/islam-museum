@@ -9,6 +9,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import PagedNav from "../PagedNav.astro";
 import FullFilter from "../FullFilter.astro";
 import DraftMark from "../DraftMark.astro";
+import "../../styles/museum-browser-chapters.css";
 import { pagedStaticPaths, pageView, type PagedProps } from "../../lib/paged";
 import { ui, fmt, type Lang } from "../../lib/i18n";
 import { href, labelOf, stripNeedsSource } from "../../lib/graph";
@@ -47,7 +48,7 @@ const searchText = (n: Node) =>
   [n.label.ar, n.label.en, n.label.ur, summaryText(n)].filter(Boolean).join(" ");
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={G.lede} path={paged.path}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <p class="ui" style="display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:8px 16px;margin:0 0 1rem"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>{G.badge ?? S.badge}</p>
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {G.title}</nav>
     <div data-pagefind-body={paged.landing || undefined}>
@@ -76,7 +77,7 @@ const searchText = (n: Node) =>
       <FullFilter lang={lang} slug={slug} />
       <div data-pagefind-ignore>
         {paged.sections.map((s) => (
-          <section data-shelf-section aria-labelledby={`t-${s.id}`} style="margin:1.4rem 0">
+          <section class="museum-browser-chapter" data-shelf-section aria-labelledby={`t-${s.id}`} style="margin:1.4rem 0">
             <h3 id={`t-${s.id}`} style="font-size:1.1rem;margin:0 0 .2rem">{pagedLabel(s)}</h3>
             <p class="muted" style="max-width:var(--measure);margin:0 0 .6rem">{G.sections[s.id]?.desc}</p>
             <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">

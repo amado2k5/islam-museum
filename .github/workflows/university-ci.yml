@@ -1,16 +1,18 @@
 name: Open Islamic Education checks
 
 # Checks and builds the open-learning programme in university/. It never deploys: releasing the site is the
-# founder's step, taken by hand. It runs only when university/ changes, so the museum's own builds are not slowed.
+# founder's step, taken by hand. It runs for university/ and the exact shared/page-tools input; unrelated museum changes do not start it.
 on:
   pull_request:
     paths:
       - "university/**"
+      - "shared/page-tools/**"
       - ".github/workflows/university-ci.yml"
   push:
     branches: [main]
     paths:
       - "university/**"
+      - "shared/page-tools/**"
       - ".github/workflows/university-ci.yml"
   workflow_dispatch:
 
@@ -31,11 +33,12 @@ jobs:
         working-directory: university
     steps:
       # The lesson checker reads the frozen Qur'an text and the museum's passage records, and nothing else
-      # from the museum, so only those folders are checked out beside university/.
+      # from the museum. Those folders and the exact shared/page-tools input are checked out beside university/.
       - uses: actions/checkout@v7
         with:
           sparse-checkout: |
             university
+            shared/page-tools
             data/work/quran-source
             data/passage
       - uses: actions/setup-node@v7

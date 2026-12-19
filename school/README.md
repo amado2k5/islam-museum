@@ -10,9 +10,12 @@ been recorded. The founder decided that day that a course is released on its AI 
 (`docs/decisions.md` D20, `docs/reviews/ai-review.md`): the release gate opens for a course once ChatGPT and
 Gemini have reviewed all of it and every finding rated medium or worse is settled and signed off. See `docs/requirements.md` for what is done and what is not.
 
-This folder is a workspace of its own. It shares nothing with the museum's site at build time: its own
-`package.json`, its own tests, its own Worker (`../workers/school/`) and its own workflows
-(`../.github/workflows/school-*.yml`).
+This folder is a workspace of its own: its own `package.json`, tests, Worker (`../workers/school/`)
+and workflows (`../.github/workflows/school-*.yml`). The small static input
+[`../shared/page-tools/`](../shared/page-tools/README.md) supplies the same optional local page utilities
+as the museum; it is bundled into the school's own assets and offline pack. It shares no progress,
+preferences or runtime request with another product. The school's check/build sparse checkout includes
+that exact folder; no other product is built or deployed.
 
 ## Open it on your machine
 
@@ -72,6 +75,24 @@ A course is added by listing it in `content/catalog.yaml`, marking its row in `p
 | `docs/` | Decisions, authoring guide, requirements table, reviews, runbooks, evidence. |
 
 ## Read next
+
+For interface changes, start with the shared
+[interface engineering guide](../docs/engineering/museum-interface.md).
+School keeps its own styles and client code: appearance tokens live in
+`src/styles/site.css`, initial settings in `src/client/ui.js`, and the Settings
+controls in `src/client/panels.js`. UI words belong in all seven `i18n/` dictionaries;
+lesson prose stays in `content/`. System, Light, Dark and White choices use the
+existing optional memory modes. A setting must never enable storage by itself.
+Check actual lesson/activity states in each appearance, including no-script,
+print, large text, native form controls and the clear-memory flow.
+
+Keep the Settings radio focus ring visible after native arrow-key selection;
+WebKit can focus these controls without matching `:focus-visible`. Inline teaching
+SVGs that declare `role="img"` need an accessible name. The figure renderer reuses
+the approved registered alternative only when the SVG has no existing name;
+named drawings, internal labels, artwork files and review hashes stay intact.
+`test/figures.stest.mjs` covers these boundaries. Run the full browser accessibility
+suite after changing the renderer; targeted image checks do not replace it.
 
 - `docs/founder-brief.md`: what only the founder can do, and the order to do it in.
 - `docs/requirements.md`: every requirement, where it lives, how it is tested, and its status.

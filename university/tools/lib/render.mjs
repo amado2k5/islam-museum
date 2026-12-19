@@ -147,6 +147,9 @@ export function renderLesson(lesson, T) {
   const ctx = { sourceIds: new Set(sources.map((s) => s.id)), sourceNo: new Map(sources.map((s, i) => [s.id, i + 1])) };
   const outline = [];
   const exercises = [];
+  // Preserve the first historical fragment, then disambiguate repeated headings
+  // across sections (non-Latin headings share the legacy "x" slug).
+  const headingIds = new Set();
   let cards = [];
   let html = "";
   for (const s of L.sections) {
@@ -156,7 +159,14 @@ export function renderLesson(lesson, T) {
     for (const p of s.parts) {
       if (p.md !== undefined) {
         let h = md(p.md, ctx);
-        h = h.replace(/<h3>([\s\S]*?)<\/h3>/g, (all, t) => { const id = `h-${slug(t)}-${outline[outline.length - 1].sub.length + 1}`; outline[outline.length - 1].sub.push({ id, title: t.replace(/<[^>]+>/g, "") }); return `<h3 id="${id}">${t}</h3>`; });
+        h = h.replace(/<h3>([\s\S]*?)<\/h3>/g, (all, t) => {
+          const base = `h-${slug(t)}-${outline[outline.length - 1].sub.length + 1}`;
+          let id = base, n = 2;
+          while (headingIds.has(id)) id = `${base}-${n++}`;
+          headingIds.add(id);
+          outline[outline.length - 1].sub.push({ id, title: t.replace(/<[^>]+>/g, "") });
+          return `<h3 id="${id}">${t}</h3>`;
+        });
         inner += h;
       } else if (p.block?.data) {
         const b = p.block;

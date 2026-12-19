@@ -45,7 +45,7 @@ const proseDir = ARABIC_SCRIPT.includes(v.proseLang as Lang) ? "rtl" : "ltr";
   <nav class="cx-steps no-print" aria-label={C.steps_label}>
     <ol class="wrap">{steps.map((s) => <li><a href={`#${s.id}`}><i>{s.n}</i> {s.label}</a></li>)}</ol>
   </nav>
-  <div class="wrap cx" data-cx="lesson" data-cx-course={slugOf(c.subject)} data-cx-lesson={slugOf(l)} data-cx-title={`${title} · ${courseTitle}`} data-cx-href={lessonPath(lang, c, l)} data-cx-next-href={v.next ? lessonPath(lang, c, v.next) : undefined} data-cx-next-title={v.next ? `${labelOf(v.next, lang)} · ${courseTitle}` : undefined}>
+  <div class="wrap cx museum-browser-frame" data-cx="lesson" data-cx-course={slugOf(c.subject)} data-cx-lesson={slugOf(l)} data-cx-title={`${title} · ${courseTitle}`} data-cx-href={lessonPath(lang, c, l)} data-cx-next-href={v.next ? lessonPath(lang, c, v.next) : undefined} data-cx-next-title={v.next ? `${labelOf(v.next, lang)} · ${courseTitle}` : undefined}>
     <div class="cx-tools no-print ui">
       <button type="button" class="cx-btn" data-cx-print hidden>{C.print}</button>
       <button type="button" class="cx-btn" data-cx-present hidden>{C.classroom}</button>

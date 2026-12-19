@@ -88,7 +88,7 @@ const genderKnown = people.filter((id) => tone(id) !== "n").length;
 const legend = [["m", V.lg_m], ["f", V.lg_f], ["n", V.lg_n]] as const;
 const COLS_NOTE = H.pairs.length;
 ---
-<section aria-labelledby="sgu-title" class="sgu-wrap" data-sgu style="margin-top:2rem" data-lang={lang}>
+<section aria-labelledby="sgu-title" class="sgu-wrap" data-sgu data-focus-widget style="margin-top:2rem" data-lang={lang}>
   <div data-pagefind-body>
     <h2 id="sgu-title">{V.title}</h2>
     <p class="muted" style="max-width:var(--measure);margin:0 0 .6rem">{fmt(V.note, { n: num(usraCouples.length, lang), p: num(people.length, lang), c: num(H.big.length, lang), k: num(COLS_NOTE, lang), m: num(top[1], lang), name: nm(top[0]) })}</p>
@@ -158,7 +158,7 @@ const COLS_NOTE = H.pairs.length;
       </ul>
     </details>
   )}
-  <aside class="sgu-panel panel" data-sgu-panel aria-live="polite" hidden>
+  <aside class="sgu-panel panel" data-sgu-panel data-focus-overlay aria-live="polite" hidden>
     <div data-sgu-body></div>
     <button type="button" class="ui sgu-close" data-sgu-close hidden>{V.close}</button>
   </aside>

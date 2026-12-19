@@ -44,11 +44,13 @@ const total = rithaItems.length;
       </li>
     ))}
   </ul>
-  <table class="visually-hidden">
+  <div class="visually-hidden">
+  <table>
     <caption>{V.region}</caption>
     <thead><tr><th scope="col">{V.col_kind}</th>{RITHA_SECTIONS.map((s) => <th scope="col">{T.ritha.sections[s].title}</th>)}</tr></thead>
     <tbody>{byKind.map(({ k, sec }) => <tr><th scope="row">{T.ritha.kinds[k].title}</th>{sec.map((x) => <td>{num(x.n, lang)}</td>)}</tr>)}</tbody>
   </table>
+  </div>
 </section>
 <style is:inline>
   .rd { margin-top:1.6rem; }
@@ -58,9 +60,9 @@ const total = rithaItems.length;
   .rd-ritha { --k:#6b4a8c; } .rd-nay { --k:#2b2b33; } .rd-taziya { --k:#2a7b88; } .rd-bukaa { --k:#7a3a2e; }
   .rd-head { display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-decoration:none;color:var(--fg);align-items:baseline; }
   .rd-head:focus-visible { outline:3px solid var(--focus);outline-offset:3px; }
-  .rd-ar { grid-column:1 / -1;font-size:.78rem;color:var(--k);letter-spacing:.02em; }
+  .rd-ar { grid-column:1 / -1;font-size:.78rem;color:var(--fg);letter-spacing:.02em; }
   .rd-name { font-weight:700;font-size:1.05rem; }
-  .rd-n { font-size:1.6rem;font-weight:700;color:var(--k);font-variant-numeric:tabular-nums; }
+  .rd-n { font-size:1.6rem;font-weight:700;color:var(--fg);font-variant-numeric:tabular-nums; }
   .rd-desc { margin:0;font-size:.88rem;color:var(--muted); }
   .rd-bar { display:flex;gap:2px;height:10px;border-radius:99px;overflow:hidden;background:var(--panel); }
   .rd-seg { display:block;min-width:4px;background:var(--k); }

@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "./InlineStyles.astro";
+import journeyCss from "../styles/family-journey.css?raw";
 // Journey player (Part 3, C.4): a stylised map with the dashed route and its stations, a player bar (play, station ticks,
 // «المحطة X من N»), a narrative panel per station and a facts row. Rendered at build time with the first station open; the
 // script adds play, stepping and keyboard control. Without JavaScript the full station list below is the reading.
@@ -35,17 +37,18 @@ const dayText = (w: any) => (w.day_status ? `${J.day} ${w.day}${w.day_status ===
 const stations = wps.map((w, i) => ({ i, title: loc(w.title), narrative: loc(w.narrative), day: w.day, dayText: dayText(w), dayNote: w.day_note, date: w.date ? formatDate(w.date, lang).text : "", place: pts[i], events: (w.events ?? []).map((id: string) => byId.get(id)).filter(Boolean).map((e: Node) => ({ href: href(lang, e.id), label: labelOf(e, lang) })), x: xy[i][0], y: xy[i][1], approx: pts[i].approx }));
 const payload = { n: N, stations: stations.map((s) => ({ title: s.title, narrative: s.narrative, dayText: s.dayText, dayNote: s.dayNote ?? "", date: s.date, place: { label: s.place.label, href: s.place.href ?? "", approx: s.approx }, events: s.events })), t: { of: J.of, station: J.station, play: J.play, pause: J.pause, approx: J.approx_place } };
 ---
+<InlineStyles css={journeyCss} />
 {N > 0 && (
 <section class="jp ui no-print" data-journey aria-labelledby="jp-title">
   <div class="jp-grid">
     <div class="jp-map" aria-hidden="true">
       <svg viewBox={`0 0 ${W} ${H}`} style="width:100%;height:auto;display:block;direction:ltr">
         <defs>
-          <linearGradient id="jp-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#efe6d2" /><stop offset="1" stop-color="#e3d2a8" /></linearGradient>
+          <linearGradient id="jp-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--panel)" /><stop offset="1" stop-color="var(--card)" /></linearGradient>
         </defs>
         <rect width={W} height={H} fill="url(#jp-sky)" />
-        <path d={`M0 ${H * 0.62} Q${W * 0.2} ${H * 0.48} ${W * 0.42} ${H * 0.6} T${W * 0.8} ${H * 0.55} T${W} ${H * 0.62} V${H} H0 Z`} fill="#dcc89a" opacity=".8" />
-        <path d={`M0 ${H * 0.8} Q${W * 0.3} ${H * 0.66} ${W * 0.55} ${H * 0.78} T${W} ${H * 0.74} V${H} H0 Z`} fill="#d2bb88" opacity=".7" />
+        <path d={`M0 ${H * 0.62} Q${W * 0.2} ${H * 0.48} ${W * 0.42} ${H * 0.6} T${W * 0.8} ${H * 0.55} T${W} ${H * 0.62} V${H} H0 Z`} fill="var(--panel)" opacity=".8" />
+        <path d={`M0 ${H * 0.8} Q${W * 0.3} ${H * 0.66} ${W * 0.55} ${H * 0.78} T${W} ${H * 0.74} V${H} H0 Z`} fill="var(--line)" opacity=".7" />
         <path d={path} class="jp-route" />
         {stations.map((s) => (
           <g class="jp-stop" data-stop={s.i}>

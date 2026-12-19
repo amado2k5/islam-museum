@@ -1,0 +1,32 @@
+/* Render only at this family’s actual component boundary; see InlineStyles.astro. */
+/* ---- Part 3 C.4: the journey player ---- */
+.jp { margin: 0 0 1.2rem; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; background: var(--card); }
+.jp-grid { display: grid; grid-template-columns: 1.4fr 1fr; }
+.jp-map { background: var(--panel); min-height: 200px; }
+.jp-route { fill: none; stroke: var(--gold); stroke-width: .9; stroke-dasharray: 2.2 1.6; stroke-linecap: round; }
+.jp-dot { fill: var(--gold); stroke: #7a5f1e; stroke-width: .3; }
+.jp-dot.jp-approx { fill: #e6d5b8; stroke: #7a5f1e; stroke-dasharray: .6 .4; }
+.jp-stop.is-current .jp-dot { fill: var(--lapis); }
+.jp-label { font-size: 3.2px; fill: var(--fg); font-family: var(--ar-body); paint-order: stroke; stroke: var(--panel); stroke-width: .8; stroke-linejoin: round; }
+html[lang="en"] .jp-label { font-family: var(--sans); font-size: 2.8px; }
+.jp-marker { fill: #fff; stroke: var(--lapis); stroke-width: .9; filter: drop-shadow(0 0 1px rgba(10,37,51,.5)); }
+.jp-panel { padding: 16px 18px; }
+.jp-facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: .9rem; }
+.jp-facts dt { color: var(--muted); } .jp-facts dd { margin: 0; }
+.jp-bar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-top: 1px solid var(--line); background: var(--panel); }
+.jp-play { width: 42px; height: 42px; border-radius: 50%; border: 0; background: var(--gold); color: #0a2533; font-size: 1rem; cursor: pointer; flex: none; }
+.jp-ticks { display: flex; gap: 6px; flex: 1; }
+.jp-ticks button { flex: 1; height: 24px; min-width: 24px; border: 0; border-radius: 999px; background: transparent; cursor: pointer; padding: 7px 0; }
+.jp-ticks button::before { content: ""; display: block; width: 100%; height: 10px; border-radius: 999px; background: color-mix(in srgb, var(--fg) 18%, transparent); }
+.jp-ticks button[aria-selected="true"]::before { background: var(--gold); }
+.jp-ticks button:hover::before { background: var(--lapis); }
+.jp-list-link { font-size: .9rem; white-space: nowrap; }
+.jp-ol { padding-inline-start: 1.3rem; margin: 0; } .jp-ol li { margin: 0 0 .7rem; }
+@media (max-width: 720px) { .jp-grid { grid-template-columns: 1fr; } .jp-list-link { display: none; } }
+.jp-caption { font-size: .78rem; margin: 0; padding: 6px 12px; background: var(--panel); color: var(--muted); }
+
+.jp-step { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--fg); font-size: 1.2rem; line-height: 1; cursor: pointer; flex: none; }
+.jp-step:hover { border-color: var(--gold); }
+@media (max-width: 480px) {
+  .jp-grid { grid-template-columns: 1fr; }
+}

@@ -67,7 +67,7 @@ const title = fmt(H.collection_title, { name: labelOf(workNode, lang) });
     crumbsLabel={T.entity.breadcrumb}
     wing="words"
   />
-  <div class="wrap" style="padding-block:20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:20px" data-pagefind-ignore>
     {sunnahCollection(work) && <p class="ui" style="margin:0 0 16px"><a class="chip" href={sunnahCollection(work)} rel="noopener">{T.hadith.on_sunnah} ↗</a></p>}
     {kitabs.length > 0 ? (
       <ol class="grid-cards" style="list-style:none;margin:0;padding:0">
@@ -79,7 +79,7 @@ const title = fmt(H.collection_title, { name: labelOf(workNode, lang) });
                 <span class="ui">{fmt(H.reports, { n: String(kitabCount.get(k.id)) })}</span>
               </a>
             ) : (
-              <div class="card" style="opacity:.75">
+              <div class="card">
                 <h2 class="card-title"><a href={href(lang, k.id)}>{labelOf(k, lang)}</a></h2>
                 <span class="ui muted">{H.no_reports}</span>
               </div>

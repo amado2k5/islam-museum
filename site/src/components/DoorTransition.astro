@@ -37,6 +37,9 @@
     function cross(event, incoming) {
       const transition = event.viewTransition;
       if (!transition) return;
+      // Skipping is the expected fallback for ordinary links and reduced motion;
+      // its ready promise rejects even though native navigation succeeds.
+      transition.ready.catch(() => {});
       const activation = incoming ? window.navigation?.activation : event.activation;
       const from = route(activation?.from?.url);
       const to = route(activation?.entry?.url);
@@ -45,7 +48,7 @@
       const returning = to === home;
       if ((!entering && !returning) || !destination?.startsWith(home) ||
           !/^(for\/[a-z-]+|browse)\/$/.test(destination.slice(home.length)) ||
-          root.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.dataset.effects === "reduced" || root.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) {
         transition.skipTransition();
         return;
       }
@@ -73,12 +76,13 @@
       root.style.setProperty("--threshold-origin", origin);
       root.style.setProperty("--threshold-colour", door ? getComputedStyle(door).getPropertyValue("--a") : "#a07936");
       if (visible && !destination.endsWith("/browse/")) door.style.viewTransitionName = "museum-door";
-      transition.finished.finally(() => {
+      const clear = () => {
         if (door) door.style.viewTransitionName = "";
         delete root.dataset.crossing;
         root.style.removeProperty("--threshold-origin");
         root.style.removeProperty("--threshold-colour");
-      });
+      };
+      transition.finished.then(clear, clear);
     }
     addEventListener("pageswap", e => cross(e, false));
     addEventListener("pagereveal", e => cross(e, true));

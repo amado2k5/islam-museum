@@ -25,7 +25,14 @@ export function initNavigation(): void {
         toggle.focus({ preventScroll: true });
       }
     });
-    matchMedia("(max-width: 1080px)").addEventListener("change", () => setOpen(false));
+    const compact = matchMedia("(max-width: 100em)");
+    const closeOnResize = (): void => setOpen(false);
+    if (typeof compact.addEventListener === "function") compact.addEventListener("change", closeOnResize);
+    else compact.addListener?.(closeOnResize);
+  }
+  // Keep the focused label visible while moving only its existing horizontal strip.
+  for (const link of document.querySelectorAll<HTMLAnchorElement>(".steps a, .jump a")) {
+    link.addEventListener("focus", () => revealLink(link));
   }
   const links = [...document.querySelectorAll<HTMLAnchorElement>(".jump a")];
   function mark() {

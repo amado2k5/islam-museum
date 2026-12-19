@@ -43,7 +43,7 @@ const comma = lang === "ar" ? "، " : ", ";
         <span class="gt-when">{date.kind === "none" ? G.timeless : <><span class="gt-when-k">{G.anchor[date.kind === "period" ? "period" : (date.field ?? "date").replace("date.start", "date")] ?? G.anchor.date}:</span> <bdi>{date.text}</bdi></>}</span>
       </p>
     </PageHeader>
-    <div class="wrap gt-room">
+    <div class="wrap gt-room museum-browser-frame">
       <GrandTourRibbon lang={lang} walk={s.walk} />
       <div class="gt-body">
         <div class="gt-narrative-col">

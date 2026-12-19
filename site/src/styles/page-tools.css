@@ -1,0 +1,24 @@
+/* Native details works in every layout. Controls are revealed only after their
+   handlers are ready; unsupported capture/fullscreen capabilities stay absent. */
+.page-tools { position: relative; color: var(--fg); font: 400 1rem/1.5 var(--sans, sans-serif); }
+.page-tools[hidden], .page-tools [hidden] { display: none !important; }
+.page-tools > summary { display: inline-flex; gap: .4rem; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; padding: .4rem .7rem; cursor: pointer; color: var(--fg); background: var(--card); list-style: none; }
+.page-tools > summary::-webkit-details-marker { display: none; }
+.page-tools > summary::after { content: none; }
+.page-tools > summary > [aria-hidden] { font-size: 1.4rem; line-height: 1; }
+.page-tools-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.page-tools-panel { position: absolute; z-index: 80; inset-inline-end: 0; inset-block-start: calc(100% + .5rem); width: min(22rem, calc(100vw - 2rem)); max-height: 70dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: .75rem; padding: .5rem; box-shadow: var(--museum-shadow, 0 10px 30px #0002); }
+.page-tools .page-tools-panel button { display: block; width: 100%; min-height: 44px; padding: .6rem .7rem; text-align: start; color: var(--fg); background: transparent; border: 1px solid transparent; border-radius: .4rem; font: inherit; cursor: pointer; }
+.page-tools .page-tools-panel :is(button, input) { scroll-margin-block: .35rem; }
+.page-tools .page-tools-panel button:hover { border-color: var(--line); background: var(--panel); }
+.page-tools :is(button, summary, input):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.page-tools .page-tools-panel p { color: var(--muted); font: inherit; font-size: .85rem; margin: .2rem .7rem .6rem; }
+.page-tools .page-tools-status:empty { display: none; }
+.page-tools .page-tools-url { display: grid; gap: .3rem; padding: .6rem; }
+.page-tools .page-tools-url input { min-width: 0; width: 100%; min-height: 44px; font: inherit; padding: .4rem; color: var(--fg); background: var(--bg); border: 1px solid var(--line); }
+@media (max-width: 1100px), (max-height: 500px) {
+  .museum-shell .nav-links .page-tools[open] { width: 100%; }
+  .museum-shell .nav-links .page-tools-panel { position: static; width: 100%; max-height: none; box-shadow: none; }
+  .museum-shell .nav-links .page-tools-label { position: static; width: auto; height: auto; clip-path: none; white-space: normal; }
+}
+@media print { .page-tools { display: none !important; } }

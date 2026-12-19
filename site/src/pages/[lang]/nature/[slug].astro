@@ -56,7 +56,7 @@ const report = (p: any) => ({
 const desc = stripNeedsSource(summaryRaw(n, lang)).replace(/\{cite:[^}]*\}/g, "").replace(/\[\[([a-z]+\/[a-z0-9-]+)(?:\|([^\]]*))?\]\]/g, (_m, _id, c) => c ?? "").slice(0, 240);
 ---
 <BaseLayout lang={lang} title={title} description={desc} path={`/${lang}/nature/${n.id.split("/")[1]}/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem">
       <a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/nature/`}>{N.title}</a> › {sectionTitle}
     </nav>

@@ -3,7 +3,7 @@
 // A page is rewritten when a file baked into it changes: a layout, the header or footer, a library the layouts call, or an
 // i18n string the shell shows. Those are the "shell files" (tools/deploy/shell-paths.list). The shell scripts
 // are not: they are single files outside the pages (site/public/shell/). A change to a shell file
-// costs one deploy about 164,000 R2 writes and half an hour (docs/engineering/16-deploy-churn-proposal.md), so the pull
+// can rewrite every emitted page (docs/engineering/16-deploy-churn-proposal.md), so the pull
 // request is labelled and its summary says so, and the founder can batch such changes into one deploy a week.
 //
 // Run in the pull-request check: node tools/deploy/shell-impact.mjs [--base HEAD^1] [--head HEAD]
@@ -21,6 +21,9 @@ export const SHELL_I18N_READERS = [
   "site/src/layouts/BaseLayout.astro",
   "site/src/layouts/EntityLayout.astro",
   "site/src/components/A11yPrefs.astro",
+  "site/src/components/PageTools.astro",
+  "site/src/components/SiteFooter.astro",
+  "site/src/components/MuseumArtCredit.astro",
   "site/src/components/Logo.astro",
   "site/src/components/SocialLinks.astro",
   "site/src/components/PageHeader.astro",
@@ -72,7 +75,7 @@ export function summarize({ shellFiles, strings }) {
     return { rewrites, text: "This change touches no shell file: its pages are the only ones that change on the next deploy." };
   }
   const lines = [
-    "**This change rewrites most or all of the site's pages on the next deploy** (about 164,000 R2 writes, about $0.75 and half an hour of publish time at today's prices).",
+    "**This change rewrites most or all of the site's pages on the next deploy.** Use the exact build's file-change manifest to estimate writes and publish time; historical page counts and prices are not a current estimate.",
     "It is not wrong to merge it. It means the founder will want it in the same deploy as other shell changes, not one deploy a day each.",
     "",
   ];
@@ -99,7 +102,7 @@ function main() {
   if (changed.some((f) => /^i18n\/[a-z]+\.yaml$/.test(f))) {
     const read = SHELL_I18N_READERS.map((f) => { try { return readFileSync(resolve(f), "utf8"); } catch { return ""; } }).join("\n");
     const readPaths = i18nPathsRead(read);
-    for (const lang of ["ar", "en", "ur", "fr", "es"]) {
+    for (const lang of ["ar", "en", "ur", "fr", "es", "tr", "id"]) {
       const file = `i18n/${lang}.yaml`;
       if (!changed.includes(file)) continue;
       let before = {};

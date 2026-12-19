@@ -35,26 +35,39 @@ describe("the university banner on the landing page", () => {
     walk(join(root, "site/src"));
     const landing = ["site/src/components/Landing.astro", "site/src/components/UniversityFront.astro"];
     expect(bannerFiles.sort()).toEqual(landing);
-    expect(hostFiles.sort()).toEqual([...landing, "site/src/layouts/BaseLayout.astro"]);
+    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro"].sort());
   });
 
-  it("keeps one localized programme link in the shared header", () => {
+  it("keeps one localized programme link in the shared header and wired footer", () => {
     const layout = read("site/src/layouts/BaseLayout.astro");
-    // One in the header. A second stands in the footer beside the School link, behind the school's switch
-    // (scripts/school-front.test.ts), so header and footer each name the programme exactly once.
-    const [head, foot] = layout.split('<footer class="site foot">');
-    expect(head.match(/university\.islam\.museum/g)).toHaveLength(1);
-    expect(foot.match(/university\.islam\.museum/g) ?? []).toHaveLength(1);
-    expect(layout).toMatch(/<a\b[^>]*href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}[^>]*>\s*\{T\.nav\.university\}\s*<\/a>/);
+    const footer = read("site/src/components/SiteFooter.astro");
+    const landing = read("site/src/components/Landing.astro");
+    // One per shared navigation surface; the footer pair retains School's live guard (school-front.test.ts).
+    for (const source of [layout, footer]) {
+      expect(source.match(/university\.islam\.museum/g)).toHaveLength(1);
+      expect(source).toMatch(/<a\b[^>]*href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}[^>]*>\s*\{T\.nav\.university\}\s*<\/a>/);
+    }
+    expect(layout).toContain('import SiteFooter from "../components/SiteFooter.astro";');
+    expect(layout).toMatch(/<\/main>\s*<slot name="directory" \/>\s*\{!home && <SiteFooter\b/);
+    expect(layout.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(layout).toContain('{!home && <SiteFooter {lang} {introPath} {introTitle} schoolLive={SCHOOL_LINKS_ARE_LIVE} />}');
+    expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
+    expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
+    expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
   });
 
-  it("stands right below the arcade of doors, behind one switch", () => {
+  it("remains in the learning scene after the viewpoints, behind its release switch", () => {
     const landing = read("site/src/components/Landing.astro").replace(/\r\n/g, "\n");
     expect(landing).toContain('import UniversityFront from "./UniversityFront.astro";');
     // The website is deployed apart from the programme: the landing page offers the door only when the switch says the
     // programme is open, never to a holding page.
     expect(landing).toMatch(/^const UNIVERSITY_IS_LIVE = (true|false);$/m);
-    expect(landing).toMatch(/^ *<ViewpointArcade lang=\{lang\} \/>\n *\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}$/m);
+    const learning = landing.match(/<MuseumScene\b[^>]*id="museum-learning"[^>]*>([\s\S]*?)<\/MuseumScene>/);
+    expect(learning).not.toBeNull();
+    expect(learning![1]).toContain('{UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}');
+    expect(landing.indexOf('<ViewpointArcade lang={lang} />')).toBeLessThan(landing.indexOf(learning![0]));
+    expect(landing.match(/<UniversityFront\b/g)).toHaveLength(1);
   });
 
   it("in UAT it leads to the programme's UAT host, and the site Worker never serves the programme's folder", () => {

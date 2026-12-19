@@ -4,6 +4,7 @@
 //   - "Back to Islam Museum" is a separate text link in the utilities and again in the footer;
 //   - nothing here links to a page that is not built.
 import { esc } from "../util.mjs";
+import { pageTools, PAGE_TOOL_KEYS } from "../../../../shared/page-tools/render.mjs";
 
 export const HOST = "https://school.islam.museum";
 export const MUSEUM = "https://islam.museum";
@@ -85,6 +86,7 @@ ${preview ? `<aside class="draft-band" data-chrome aria-labelledby="draft-band-t
 <nav class="main-nav" ${A("aria-label", "nav.school")}><ul>${navLinks("nav-a")}</ul></nav>
 <div class="tools">
 <a class="tool" href="${ctx.url("work")}"${p.section === "work" ? ' aria-current="page"' : ""}>${icon("work")}${U("nav.work")}</a>
+${pageTools(Object.fromEntries(PAGE_TOOL_KEYS.map(key => [key, ctx.text("pageTools." + key)])), { text: key => U("pageTools." + key), attr: (name, key) => A(name, "pageTools." + key) })}
 <details class="tool-more">
 <summary class="tool">${icon("more")}${U("nav.more")}</summary>
 <div class="tool-panel">

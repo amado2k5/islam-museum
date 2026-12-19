@@ -12,6 +12,7 @@ import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
 import "@fontsource/noto-naskh-arabic/arabic-400.css";
 import "../../../components/objects/gallery.css";
+import PageTools from "../../../components/PageTools.astro";
 
 export function getStaticPaths() {
   return LANGS.map(lang => ({ params: { lang } }));
@@ -62,11 +63,20 @@ const cataloguePath = `/${lang}/collection/`;
   // The gallery has its own full-screen layout. Honour the museum preference before paint.
   (() => {
     const root = document.documentElement;
+    const unsavedPreferences = new Map();
+    const readPreference = key => unsavedPreferences.has(key) ? unsavedPreferences.get(key) : localStorage.getItem(key);
+    const writePreference = (key, value) => {
+      unsavedPreferences.set(key, value);
+      try {
+        value == null ? localStorage.removeItem(key) : localStorage.setItem(key, value);
+        unsavedPreferences.delete(key);
+      } catch { /* Preserve the live choice when returning from BFCache. */ }
+    };
     const system = matchMedia("(prefers-color-scheme: dark)");
     const chrome = document.querySelector('meta[name="theme-color"]');
     function sync() {
       const dark = root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
-      chrome.content = dark ? "#0a2533" : "#f9f8f6";
+      chrome.content = dark ? "#0a2533" : root.dataset.surface === "white" ? "#ffffff" : "#f9f8f6";
       const button = document.getElementById("theme");
       if (button) {
         button.title = dark ? button.dataset.toLight : button.dataset.toDark;
@@ -75,17 +85,34 @@ const cataloguePath = `/${lang}/collection/`;
     }
     function restore() {
       try {
-        const saved = localStorage.getItem("theme");
+        const saved = readPreference("theme");
         if (saved === "dark" || saved === "light") root.dataset.theme = saved;
         else delete root.dataset.theme;
+        if (saved !== "dark" && readPreference("a11y:surface") === "white") { root.dataset.theme = "light"; root.dataset.surface = "white"; }
+        else delete root.dataset.surface;
+        for (const [key, value] of [["motion", "reduce"], ["contrast", "high"], ["effects", "reduced"]]) {
+          if (readPreference("a11y:" + key) === value) root.dataset[key] = value;
+          else delete root.dataset[key];
+        }
+        const size = Number(readPreference("a11y:textsize"));
+        root.style.fontSize = [110, 125, 150].includes(size) ? size + "%" : "";
       } catch { /* Use the system setting when storage is unavailable. */ }
+      const connection = navigator.connection;
+      let effects;
+      try { effects = readPreference("a11y:effects"); } catch { /* Capability hints still work. */ }
+      if (effects === "reduced" || root.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches ||
+          (effects !== "full" && (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || "") || navigator.deviceMemory <= 2 || navigator.hardwareConcurrency <= 2))) root.dataset.effects = "reduced";
+      else delete root.dataset.effects;
       sync();
+      if (root.dataset.motion === "reduce" || root.dataset.effects === "reduced")
+        document.getAnimations?.().forEach(animation => animation.cancel());
     }
     restore();
-    system.addEventListener("change", sync);
+    if (typeof system.addEventListener === "function") system.addEventListener("change", sync);
+    else system.addListener?.(sync);
     window.addEventListener("pageshow", restore);
     window.addEventListener("storage", event => {
-      if (event.key === "theme" || event.key === null) restore();
+      if (event.key === "theme" || event.key?.startsWith("a11y:") || event.key === null) restore();
     });
     document.addEventListener("DOMContentLoaded", () => {
       const button = document.getElementById("theme");
@@ -94,7 +121,8 @@ const cataloguePath = `/${lang}/collection/`;
       button.addEventListener("click", () => {
         const dark = root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
         root.dataset.theme = dark ? "light" : "dark";
-        try { localStorage.setItem("theme", root.dataset.theme); } catch { /* Still switch for this visit. */ }
+        delete root.dataset.surface;
+        writePreference("theme", root.dataset.theme); writePreference("a11y:surface", null);
         sync();
       });
     });
@@ -122,6 +150,7 @@ const cataloguePath = `/${lang}/collection/`;
   <button id="catalogueMode">{t.catalog} <span></span></button>
  </nav>
  <div class="utility">
+  <PageTools T={ui(lang)} dir={direction} />
   <button hidden id="theme" type="button" aria-label={a11y.theme} data-to-dark={a11y.theme} data-to-light={a11y.theme_light}>◐</button>
   <button id="help" aria-label={t.guide}><i data-icon="book"></i><span>{t.guide}</span></button>
   <span class="divider"></span>

@@ -1,0 +1,25 @@
+---
+import "../styles/page-tools.css";
+interface Props { T: any; dir?: string }
+const { T, dir = T.dir } = Astro.props;
+const M = T.museum;
+---
+<details class="page-tools ui" data-page-tools dir={dir} hidden
+  data-copied={M.copied} data-cancelled={M.cancelled} data-unavailable={M.unavailable}
+  data-manual={M.copy_manually} data-saved={M.capture_saved}>
+  <summary class="chip" aria-label={M.tools} title={M.tools}><span aria-hidden="true">⋯</span><span class="page-tools-label">{M.tools}</span></summary>
+  <div class="page-tools-panel">
+    <button type="button" tabindex="0" data-tool="fullscreen" data-enter={M.fullscreen} data-exit={M.exit_fullscreen} hidden>{M.fullscreen}</button>
+    <button type="button" tabindex="0" data-tool="share" hidden>{M.share}</button>
+    <button type="button" tabindex="0" data-tool="copy">{M.copy_link}</button>
+    <button type="button" tabindex="0" data-tool="print">{M.print}</button>
+    <div data-capture-tools hidden>
+      <button type="button" tabindex="0" data-tool="capture" aria-describedby="page-capture-note">{M.capture}</button>
+      <p id="page-capture-note">{M.capture_note}</p>
+    </div>
+    <label class="page-tools-url" hidden>{M.page_link}<input type="url" readonly dir="ltr" /></label>
+    <p class="page-tools-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <button type="button" tabindex="0" data-tool="close">{M.close}</button>
+  </div>
+</details>
+<script is:inline src="/shell/page-tools.js" defer></script>

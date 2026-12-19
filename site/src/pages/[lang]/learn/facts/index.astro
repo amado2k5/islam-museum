@@ -19,7 +19,7 @@ const week = factOfWeek();
 const sourceName = (s: string) => { const n = byId.get(s); return n ? labelOf(n, lang) : s; };
 ---
 <BaseLayout lang={lang} title={E.fc_title} description={E.fc_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › {E.fc_title}</nav>
     <section class="edu-hero">
       <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{E.fc_dyk}</p>

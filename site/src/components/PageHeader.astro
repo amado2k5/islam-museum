@@ -3,7 +3,7 @@
 interface Props {
   title: string;
   lede?: string;
-  crumbs?: { label: string; href?: string }[];
+  crumbs?: { label: string; href?: string; current?: boolean }[];
   crumbsLabel?: string;
   wing?: string;
   titleAttrs?: Record<string, string>;
@@ -18,7 +18,7 @@ const { title, lede, crumbs = [], crumbsLabel, wing, titleAttrs = {} } = Astro.p
           {crumbs.map((c, i) => (
             <>
               {i > 0 && <span aria-hidden="true"> › </span>}
-              {c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}
+              {c.href ? <a href={c.href} aria-current={c.current ? "page" : undefined}>{c.label}</a> : <span aria-current={c.current ? "page" : undefined}>{c.label}</span>}
             </>
           ))}
         </p>

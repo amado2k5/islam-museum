@@ -1,4 +1,6 @@
 ---
+import InlineStyles from "../../../components/InlineStyles.astro";
+import graphCss from "../../../styles/family-graph.css?raw";
 // Constellation view (Part 3, C.5): the entity graph around one centre, two hops, typed and coloured nodes, labelled edges.
 // The page is static: it renders a default centre with its neighbour list (the no-JS and screen-reader reading); the browser
 // reads ?from=<class/slug>, fetches /api/v1/graph/<class>/<slug>.json (static, same origin) and draws the SVG.
@@ -24,7 +26,8 @@ const CLASSES = ["person", "place", "event", "work", "concept", "group", "polity
 const payload = { lang, labels, inv, classes: Object.fromEntries(CLASSES.map((c) => [c, T.class[c] ?? G.other])), t: { notfound: G.notfound, filter_on: G.filter_on, suggest_none: G.suggest_none, centre: G.centre, open: G.open, recentre: G.recentre, close: G.close, neighbours: G.neighbours, loading: G.loading, failed: G.failed, hops: G.hops, empty: G.empty } };
 ---
 <BaseLayout lang={lang} title={G.title} description={G.lede} path={`/${lang}/graph/`}>
-  <div class="wrap" style="padding-block:20px 10px" data-pagefind-ignore>
+  <Fragment slot="head"><InlineStyles css={graphCss} /></Fragment>
+  <div class="wrap museum-browser-frame" style="padding-block:20px 10px" data-pagefind-ignore>
     <h1 style="margin:0 0 6px">{G.title}</h1>
     <p class="muted" style="max-width:var(--measure);margin:0 0 14px">{G.lede}</p>
     {/* The workbench asks the graph service for what this page's static files cannot hold: a road between any two records. */}
@@ -38,7 +41,7 @@ const payload = { lang, labels, inv, classes: Object.fromEntries(CLASSES.map((c)
       <button type="submit" class="btn btn-lapis">{G.go}</button>
       <span class="muted" style="font-size:.85rem">{G.hint}</span>
       {/* audit S25 and S36: what the box is doing, and what went wrong, is said here at the control, never under the chart */}
-      <p id="gx-error" data-gx-msg role="status" aria-live="polite" hidden style="flex-basis:100%;margin:4px 0 0;font-size:.9rem;color:var(--gold)"></p>
+      <p id="gx-error" data-gx-msg role="status" aria-live="polite" hidden style="flex-basis:100%;margin:4px 0 0;font-size:.9rem;color:var(--gold-text)"></p>
       <label class="muted" style="font-size:.85rem;display:inline-flex;align-items:center;gap:6px;margin-inline-start:auto"><input type="checkbox" data-gx-cross /> {G.cross}</label>
     </form>
     <nav class="ui" data-gx-trail aria-label={G.trail} hidden style="margin:0 0 10px;font-size:.9rem">
@@ -48,7 +51,7 @@ const payload = { lang, labels, inv, classes: Object.fromEntries(CLASSES.map((c)
     <p class="ui" data-gx-badge hidden style="margin:0 0 10px;font-size:.9rem"><span class="chip" style="border:1px solid var(--gold)" data-gx-badge-text></span> <button type="button" class="gx-mini" data-gx-badge-clear>{G.all}</button></p>
     <div class="gx" data-graph data-default={DEFAULT}>
       <div class="gx-stage" data-stage>
-        <svg viewBox="-520 -385 1040 770" data-svg role="img" aria-label={G.title} style="width:100%;height:auto;display:block;direction:ltr"></svg>
+        <svg viewBox="-520 -385 1040 770" data-svg role="group" aria-label={G.title} style="width:100%;height:auto;display:block;direction:ltr"></svg>
         <div class="gx-card ui" data-card hidden></div>
         <p class="gx-status ui muted" data-status aria-live="polite"></p>
       </div>

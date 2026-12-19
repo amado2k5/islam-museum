@@ -13,6 +13,21 @@ export const PINNED = [
   "person/ibn-sina",        // scripts/axe-scan.ts and lighthouserc.json
   "passage/quran-2-255",    // scripts/check-site.ts: a verse with a Tafsir section
   "passage/quran-114-6",    // scripts/check-site.ts: a verse without one
+  // Browser checks follow the real per-visit discovery link. Keep the complete
+  // bounded pool from Landing.astro, never a link-check placeholder.
+  "person/al-khwarizmi", "person/ibn-al-haytham", "person/nana-asmau",
+  "person/ibn-battuta-muhammad", "person/al-biruni-muhammad-ibn-ahmad",
+  "person/al-jazari-engineer", "person/ibn-khaldun", "person/aisha-al-bauniyya",
+  "place/cairo", "place/delhi", "place/zanzibar", "place/lahore",
+  "object/kiswa", "object/al-mushaf-al-azraq", "object/minto-album",
+  "object/chessman-of-yusuf-al-bahlili", "building/taj-mahal", "building/dome-of-the-rock",
+  // The entrance timeline also links directly to these sourced moment records.
+  "event/kitab-al-jabr-composed-820",
+  "event/meridian-degree-sinjar-827",
+  "event/ibn-al-haytham-summoned-to-cairo",
+  "event/kitab-al-manazir-composed",
+  "event/ibn-battuta-sets-out-for-hajj-1325",
+  "event/ibn-battuta-journey-to-mali-1352",
 ];
 
 export const sampling = (env: Record<string, string | undefined> = process.env): boolean => !!env.SAMPLE_BUILD && env.SAMPLE_BUILD !== "0";

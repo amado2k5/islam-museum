@@ -27,6 +27,8 @@ nav:
   menu: Menú
   full: Pantalla completa
 theme:
+  system: Según el dispositivo
+  white: Blanco
   light: Claro
   dark: Oscuro
   sepia: Sepia
@@ -610,3 +612,21 @@ studio:
     resumeHint: "Bienvenido de nuevo. Pausaste esta lección; continúa donde la dejaste."
     unsupported: "Este navegador no puede ejecutar la lección interactiva. Aun así puedes leer cada paso abajo."
     testState: "Estado de prueba: {s}. Se ejecuta en memoria y no cambia tu registro guardado."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "Herramientas de la página"
+  fullscreen: "Pantalla completa"
+  exit_fullscreen: "Salir de pantalla completa"
+  share: "Compartir esta página"
+  copy_link: "Copiar enlace"
+  copied: "Enlace copiado"
+  print: "Imprimir / guardar PDF"
+  capture: "Guardar una captura"
+  capture_note: "Elige esta pestaña en tu navegador. La imagen se guarda en tu dispositivo y nunca se sube a ningún servidor."
+  capture_saved: "Captura guardada"
+  cancelled: "Cancelado"
+  unavailable: "Esta acción no está disponible en este navegador."
+  copy_manually: "Selecciona y copia este enlace."
+  page_link: "Enlace de la página"
+  close: "Cerrar"

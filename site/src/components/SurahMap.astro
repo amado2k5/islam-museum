@@ -1,4 +1,7 @@
 ---
+import InlineStyles from "./InlineStyles.astro";
+import graphCss from "../styles/family-graph.css?raw";
+import surahCss from "../styles/family-surah.css?raw";
 // Surah map: the journey rail (verse scrubber) + the SVG mind-map canvas + detail card.
 // All behaviour lives in site/src/scripts/surah-map.ts; the payload travels as JSON.
 export interface SurahMapPayload {
@@ -12,6 +15,8 @@ const { payload, hint } = Astro.props as { payload: SurahMapPayload; hint: strin
 const loc = (n: number) => n.toLocaleString(payload.lang === "ar" ? "ar-EG" : payload.lang === "ur" ? "ur-PK-u-nu-latn" : "en-GB");
 const ticks = [1, Math.round(payload.total / 4), Math.round(payload.total / 2), Math.round((3 * payload.total) / 4), payload.total];
 ---
+<InlineStyles css={graphCss} />
+<InlineStyles css={surahCss} />
 <div class="sm-studio" data-surahmap>
   <aside class="rail-wrap" aria-label={payload.t.journey}>
     <div class="rail-readout">
@@ -31,7 +36,7 @@ const ticks = [1, Math.round(payload.total / 4), Math.round(payload.total / 2), 
     </div>
   </aside>
   <section class="canvas-wrap" aria-label={payload.name}>
-    <svg data-map role="img" aria-label={payload.name}></svg>
+    <svg data-map role="group" aria-label={payload.name}></svg>
     <div class="toolbar">
       <button data-zin aria-label={payload.t.zoom_in}>+</button>
       <button data-zout aria-label={payload.t.zoom_out}>−</button>

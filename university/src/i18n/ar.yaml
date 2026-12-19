@@ -27,6 +27,8 @@ nav:
   menu: القائمة
   full: ملء الشاشة
 theme:
+  system: إعداد الجهاز
+  white: أبيض
   light: فاتح
   dark: داكن
   sepia: ورقي
@@ -610,3 +612,21 @@ studio:
     resumeHint: "مرحباً بعودتك. أوقفت هذا الدرس مؤقتاً، وهو يتابع من حيث توقفت."
     unsupported: "لا يستطيع هذا المتصفح تشغيل الدرس التفاعلي. يمكنك قراءة كل خطوة أدناه."
     testState: "حالة اختبار: {s}. تعمل في الذاكرة ولا تغيّر سجلك المحفوظ."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "أدوات الصفحة"
+  fullscreen: "ملء الشاشة"
+  exit_fullscreen: "الخروج من ملء الشاشة"
+  share: "مشاركة الصفحة"
+  copy_link: "نسخ الرابط"
+  copied: "نُسخ الرابط"
+  print: "طباعة / حفظ PDF"
+  capture: "حفظ لقطة شاشة"
+  capture_note: "اختر علامة التبويب هذه في متصفحك. تُحفظ الصورة على جهازك ولا تُرفع إلى أي خادم."
+  capture_saved: "حُفظت لقطة الشاشة"
+  cancelled: "أُلغي الإجراء"
+  unavailable: "هذا الإجراء غير متاح في هذا المتصفح."
+  copy_manually: "حدّد هذا الرابط وانسخه."
+  page_link: "رابط الصفحة"
+  close: "إغلاق"

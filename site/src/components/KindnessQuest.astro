@@ -88,7 +88,7 @@ const dayLabel = (n: number) => fmt(t.kindness_day, { n: String(n) });
   padding: 12px;
   border: 2px solid #c9a227;
   border-radius: 14px;
-  background: #fffdf6;
+  background: var(--card);
   color: inherit;
   font-size: 1.05rem;
   line-height: 1.4;
@@ -98,12 +98,12 @@ const dayLabel = (n: number) => fmt(t.kindness_day, { n: String(n) });
   justify-content: center;
   text-align: center;
 }
-.day-btn:focus-visible { outline: 3px solid #1d3a6e; outline-offset: 2px; }
+.day-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .day-btn .day-front { display: flex; flex-direction: column; gap: 4px; }
 .day-btn .day-num { font-weight: 700; }
-.day-btn .day-q { font-size: 1.8rem; color: #8a6d1c; }
+.day-btn .day-q { font-size: 1.8rem; color: var(--gold-text); }
 .day-btn .day-back { display: none; flex-direction: column; gap: 6px; align-items: center; }
-.day-btn.earned { background: #fdf3d7; border-color: #8a6d1c; }
+.day-btn.earned { background: var(--panel); border-color: var(--gold-text); }
 .day-btn.earned .day-front { display: none; }
 .day-btn.earned .day-back { display: flex; }
 .day-btn.earned .sticker { font-size: 2rem; display: inline-block; animation: pop .35s ease; }
@@ -130,7 +130,7 @@ const dayLabel = (n: number) => fmt(t.kindness_day, { n: String(n) });
   border: 1px solid #c9a22788;
   border-radius: 10px;
   padding: 8px 10px;
-  background: #fff;
+  background: var(--card);
 }
 .sticker-chart .box { font-size: 1.4rem; line-height: 1.2; flex: none; }
 .kindness-all ol { columns: 2; column-gap: 2rem; }

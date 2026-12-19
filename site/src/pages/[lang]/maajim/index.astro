@@ -25,7 +25,7 @@ const authorsOf = (n: any): any[] => (n.data.authors ?? []).map((id: string) => 
 const pilotSources = MAAJIM_PILOT_SOURCES.map((id) => realNodes.find((n) => n.id === id)).filter(Boolean) as any[];
 ---
 <BaseLayout lang={lang} title={M.title} description={M.lede} path={`/${lang}/maajim/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <p class="ui" style="display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:8px 16px;margin:0 0 1rem"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>{M.badge}</p>
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {M.title}</nav>
     <div data-pagefind-body>

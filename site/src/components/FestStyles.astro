@@ -52,4 +52,11 @@
   .fest-ov-body { margin: 0 auto 1rem; max-width: 60ch; font-size: 1.02rem; line-height: 1.7; }
   .fest-ov-auto { margin: 0; font-size: .82rem; opacity: .85; }
   @media (max-width: 640px) { .fest-ov[open] { place-items: start center; } .fest-ov-panel { border-width: 7px; margin-block: .6rem; } .fest-btn { flex: 1 1 100%; } }
+  @media screen {
+    html[data-theme="dark"] .fest-btn-solid { background: var(--panel); color: var(--fest-ink); border-color: var(--fest-ink); }
+  }
+  @media screen and (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) .fest-btn-solid { background: var(--panel); color: var(--fest-ink); border-color: var(--fest-ink); }
+    html:not([data-theme="light"]) .fest-ov-kicker { color: #7fd1a3; }
+  }
 </style>

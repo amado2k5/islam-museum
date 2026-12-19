@@ -12,7 +12,7 @@ const T = ui(lang);
 const pagefindBase = (import.meta.env.PUBLIC_PAGEFIND_BASE ?? "").replace(/\/$/, "");
 ---
 <BaseLayout lang={lang} title={T.search.title} path={`/${lang}/search/`} noindex>
-  <div class="wrap" style="padding-block:10px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px" data-pagefind-ignore>
     <h1 id="search-title">{T.search.title}</h1>
     <div class="search-wrap" data-empty="1" role="search"><div id="search" dir={T.dir} data-canon-label={T.search.canon_label} data-lang={lang}></div>
     <p class="search-hint ui muted">{T.search.hint} {T.search.examples.map((q: string, i: number) => <><a href={`/${lang}/search/?q=${encodeURIComponent(q)}`}>{q}</a>{i < T.search.examples.length - 1 ? " · " : ""}</>)}</p></div>
@@ -68,6 +68,15 @@ const pagefindBase = (import.meta.env.PUBLIC_PAGEFIND_BASE ?? "").replace(/\/$/,
           if (inp) inp.setAttribute("aria-labelledby", "search-title");
           var wrap = document.querySelector(".search-wrap");
           document.addEventListener("input", function (e) { if (e.target && e.target.matches("#search input") && wrap) wrap.dataset.empty = e.target.value ? "0" : "1"; });
+          // Pagefind's native Clear updates its bound value without an input event.
+          // Synchronize only the empty-state hint after that existing click finishes.
+          document.addEventListener("click", function (e) {
+            var t = e.target;
+            if (t && t.closest && t.closest("#search .pagefind-ui__search-clear")) Promise.resolve().then(function () {
+              var i = document.querySelector("#search input");
+              if (wrap && i) wrap.dataset.empty = i.value ? "0" : "1";
+            });
+          });
           var hwStrip = document.getElementById("hw-strip");
           var hwCheck = function () {
             if (!hwStrip) return;

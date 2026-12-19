@@ -1,0 +1,82 @@
+---
+// A bounded entrance into the existing explorer: selected records, not a new
+// chronology or a second copy of the complete prepared-subject search index.
+import { subjects, subjectHref, pick, langOf, nodeDate } from "../lib/explorer";
+import { formatDate } from "../lib/dates";
+import { byId, href } from "../lib/graph";
+import { ui, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = ui(lang), B = T.time_browser, M = T.museum;
+const selections = [
+  ["person/al-khwarizmi", "event/kitab-al-jabr-composed-820", "event/meridian-degree-sinjar-827"],
+  ["place/cairo", "event/ibn-al-haytham-summoned-to-cairo", "event/kitab-al-manazir-composed"],
+  ["person/ibn-battuta-muhammad", "event/ibn-battuta-sets-out-for-hajj-1325", "event/ibn-battuta-journey-to-mali-1352"],
+];
+const all = subjects();
+const previews = selections.map(([id, ...moments]) => {
+  const subject = all.find(s => s.id === id);
+  if (!subject || !byId.has(id)) throw new Error(`Missing arrival explorer subject: ${id}`);
+  const titleLang = subject.title[lang] ? lang : !ARABIC_SCRIPT.includes(lang) && subject.title.en ? "en" : langOf(subject.title, lang);
+  return {
+    id, href: subjectHref(lang, id), title: pick(subject.title, titleLang), lang: titleLang,
+    moments: moments.map(entity => {
+      const node = subject.nodes.find(n => n.entity === entity);
+      if (!node?.sources.length || !byId.has(entity)) throw new Error(`Missing sourced arrival moment: ${entity}`);
+      const date = nodeDate(node.date, lang);
+      return { href: href(lang, entity), title: pick(node.title, lang), lang: langOf(node.title, lang),
+        date: date.text, derived: formatDate(node.date, lang).derived, flags: [date.approx ? B.x_approx : "", date.debated ? B.x_debated : ""].filter(Boolean).join(" · ") };
+    }),
+  };
+});
+---
+<section class="arrival-board" aria-labelledby="arrival-explorer-title" data-arrival-explorer data-tv-region>
+  <div class="arrival-board-heading"><h2 id="arrival-explorer-title">{M.explore_time}</h2><span class="ui">{M.selected_moments}</span></div>
+  <div class="arrival-subjects ui" hidden>
+    {previews.map((p, i) => <button type="button" data-arrival-subject={i} aria-pressed={i === 0 ? "true" : "false"} lang={p.lang} dir={ARABIC_SCRIPT.includes(p.lang) ? "rtl" : "ltr"}>{p.title}</button>)}
+  </div>
+  {previews.map((p, i) => <div class="arrival-moments" data-arrival-moments={i} hidden={i !== 0}>
+    <ol>
+      {p.moments.map(n => <li><div class="arrival-moment-date ui"><span>{n.date}</span>{n.flags && <small>{n.flags}</small>}</div><a href={n.href} lang={n.lang} dir={ARABIC_SCRIPT.includes(n.lang) ? "rtl" : "ltr"}><bdi>{n.title}</bdi><span class="flip" aria-hidden="true"> →</span></a></li>)}
+    </ol>
+    <div class="arrival-board-footer ui">
+      <a class="arrival-explorer-open" href={p.href}>{M.open_explorer}<span class="flip" aria-hidden="true"> →</span></a>
+      {p.moments.some(n => n.derived) && <details class="arrival-date-key"><summary>{M.date_key}</summary><p>{T.entity.dagger}</p></details>}
+    </div>
+  </div>)}
+  <p class="sr-only" role="status" aria-live="polite" data-arrival-explorer-status></p>
+</section>
+<script>
+  const board = document.querySelector<HTMLElement>("[data-arrival-explorer]");
+  if (board) {
+    const buttons = [...board.querySelectorAll<HTMLButtonElement>("[data-arrival-subject]")];
+    const panels = [...board.querySelectorAll<HTMLElement>("[data-arrival-moments]")];
+    const status = board.querySelector<HTMLElement>("[data-arrival-explorer-status]")!;
+    const key = "museum:last-arrival-subject";
+    const choose = (index: number, announce = false) => {
+      buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
+      panels.forEach((panel, i) => { panel.hidden = i !== index; });
+      if (announce) status.textContent = buttons[index].textContent;
+      try { sessionStorage.setItem(key, String(index)); } catch { /* Optional continuity only. */ }
+      try {
+        const state = history.state;
+        if (state == null || (typeof state === "object" && !Array.isArray(state))) history.replaceState({ ...state, museumArrivalSubject: index }, "");
+      } catch { /* Real links remain usable. */ }
+    };
+    buttons.forEach((button, i) => button.addEventListener("click", () => choose(i, true)));
+    board.querySelector<HTMLElement>(".arrival-subjects")!.hidden = false;
+    const traversal = (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type === "back_forward";
+    const saved = traversal ? history.state?.museumArrivalSubject : null;
+    if (Number.isInteger(saved) && saved >= 0 && saved < buttons.length) choose(saved);
+    else if (!board.contains(document.activeElement) && !board.matches(":active")) {
+      let last = -1;
+      try { last = Number(sessionStorage.getItem(key) ?? -1); } catch { /* Random selection still works. */ }
+      const choices = buttons.map((_, i) => i).filter(i => i !== last);
+      choose(choices[Math.floor(Math.random() * choices.length)] ?? 0);
+    } else choose(0);
+    addEventListener("popstate", event => {
+      const i = event.state?.museumArrivalSubject;
+      if (Number.isInteger(i) && i >= 0 && i < buttons.length) choose(i);
+    });
+  }
+</script>

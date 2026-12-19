@@ -52,7 +52,7 @@ const verified = verifiedD?.text ?? "";
 ---
 <BaseLayout lang={lang} title={title} description={summaryOf(n, lang)} path={path} jsonld={learningResourceLd(n, lang)} alternates={alternates} ogType="article">
   <link slot="head" rel="alternate" type="text/html" href={`${SITE}${printPath}`} title={E.tp_print_view} />
-  <div class="wrap edu tp" style="padding-block:10px 24px">
+  <div class="wrap edu tp museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › <a href={`/${lang}/learn/teachers/`}>{E.teachers_title}</a> › <a href={`/${lang}/learn/teachers/#pathways`}>{E.tp_hub_title}</a></nav>
     <h1 style="margin-bottom:.3rem">{labelOf(n, lang)}</h1>
     <p class="ui tp-kicker">{fmt(E.tp_grade_fmt, { g: c.grade })} · {loc(c.course_title)} · {fmt(E.tp_duration, { n: String(d.duration_minutes) })} · {E[`tp_level_${d.level}`] ?? d.level}</p>

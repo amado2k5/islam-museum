@@ -58,6 +58,11 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: ${{ inputs.environment }}
+    # Both asset publication paths share this lock; an older prepared union must
+    # never replace a newer one. A queued release is never allowed to cancel a running one.
+    concurrency:
+      group: museum-immutable-assets-${{ inputs.environment }}
+      cancel-in-progress: false
     permissions:
       contents: read
       deployments: write
@@ -187,6 +192,32 @@ jobs:
         uses: actions/checkout@v7
         with:
           ref: ${{ steps.build.outputs.sha }}
+      - name: Checkout release compatibility tooling from the workflow revision
+        # A rollback builds from an older SHA that may predate this tool. The
+        # approved workflow revision supplies the tool and verified bootstrap.
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: .asset-retention-tooling
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            tools/deploy/retain-astro.py
+            tools/deploy/retained-astro-bootstrap.zip
+            tools/deploy/compatibility-bridge.json
+            site/public/brand/museum-arcade.svg
+            site/public/brand/museum-court.svg
+            site/public/brand/museum-screen.svg
+            site/public/brand/museum-vault.svg
+            site/public/brand/museum-ink-knowledge.svg
+            site/public/brand/museum-ink-trace.svg
+            site/public/brand/museum-ink-thread.svg
+            site/public/brand/museum-ink-LICENSE.txt
+            site/public/shell/festivity/kuffiyeh.css
+            site/public/shell/graph-views.js
+            site/public/shell/page-tools.js
+            site/public/shell/place-map.js
+            site/public/shell/shell.js
+            site/public/shell/workbench.js
       - name: The built commit must know this wrangler environment
         # The Worker code and the two wrangler configs come from the built commit (above), not
         # from the branch this workflow runs on. A non-production environment therefore needs a
@@ -259,6 +290,39 @@ jobs:
             --arg version "$version" --arg version_date "$version_date" --argjson pages "$pages" \
             '{deployed_at: $t, commit: $sha, build_run: $run, environment: $env, version: $version, version_date: $version_date, pages: $pages}' > dist/api/v1/meta/deploy.json
           cat dist/api/v1/meta/deploy.json
+      - name: Retain immutable assets for cached pages and rollback
+        id: retained_assets
+        # The private union is durable before any Worker changes. Every hash is
+        # checked; unknown deployed generations, collisions, races and capacity
+        # overflow fail closed. This does not publish HTML or change cache rules.
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          BUCKET: ${{ steps.env.outputs.bucket }}
+          BUILD_RUN: ${{ steps.build.outputs.run_id }}
+          BUILD_SHA: ${{ steps.build.outputs.sha }}
+          BRIDGE_SHA: ${{ github.workflow_sha }}
+          EMPTY_SEED: ${{ inputs.seed }}
+        run: |
+          set -euo pipefail
+          empty=(); [ "$EMPTY_SEED" = true ] && empty=(--allow-empty)
+          python3 .asset-retention-tooling/tools/deploy/retain-astro.py release \
+            --dist dist --bootstrap .asset-retention-tooling/tools/deploy/retained-astro-bootstrap.zip \
+            --commit "$BUILD_SHA" --build-run "$BUILD_RUN" \
+            --bucket "$BUCKET" --endpoint "$ENDPOINT" \
+            --bridge-root .asset-retention-tooling \
+            --bridge-manifest .asset-retention-tooling/tools/deploy/compatibility-bridge.json \
+            --bridge-source-sha "$BRIDGE_SHA" \
+            --report asset-retention-report.json --persist-r2 "${empty[@]}"
+      - name: Keep immutable asset retention evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: asset-retention-${{ inputs.environment }}-${{ github.run_id }}
+          path: asset-retention-report.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Install R2 sync Worker dependencies
         run: npm ci --prefix workers/r2-sync
       - name: Deploy R2 sync Workers (this environment's bucket, N copies)

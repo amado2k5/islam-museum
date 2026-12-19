@@ -39,7 +39,7 @@ const title = G.viz.title;
     <h2 id="majlis-title" class="wr-h2">{title}</h2>
     <p class="muted" style="max-width:var(--measure)">{G.viz.lede}</p>
   </figcaption>
-  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={title} style="display:block;width:100%;height:auto">
+  <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={title} style="display:block;width:100%;height:auto">
     <rect x="0" y="0" width={W} height={H} rx="18" fill="#101a24" />
     {/* the arch of the majlis */}
     <path d={`M 40 ${baseY} Q ${W/2} ${baseY - 320} ${W - 40} ${baseY}`} fill="none" stroke="#c5a059" stroke-width="2" opacity=".55" />

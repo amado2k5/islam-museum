@@ -12,7 +12,7 @@ const pathsOpen = realNodes.filter((n: any) => n.class === "exhibit" && String(n
 const Table = (rec: Record<string, number>, label: (k: string) => string) => Object.entries(rec).map(([k, v]) => ({ k: label(k), v }));
 ---
 <BaseLayout lang={lang} title={T.coverage.title} description={T.coverage.lede} path={`/${lang}/coverage/`}>
-  <div class="wrap" style="padding-block:10px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px" data-pagefind-ignore>
     <h1>{T.coverage.title}</h1>
     <p style="font-size:1.2rem;max-width:var(--measure)">{T.coverage.lede}</p>
     <p class="ui"><b>{c.entities}</b> {T.coverage.entities} · <b>{c.stubs}</b> {T.coverage.wanted} · {T.coverage.sources_avg}: <b>{c.avgSourcesPerEntity}</b></p>

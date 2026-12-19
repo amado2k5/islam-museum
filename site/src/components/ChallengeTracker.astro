@@ -16,14 +16,14 @@ const L = (x: { ar: string; en: string; ur?: string; fr?: string }) => (x[lang] 
   {ch.note && <p class="note">{L(ch.note)}</p>}
   <div class="chal-grid" role="table" aria-label={L(ch.title)}>
     <div class="chal-row head" role="row">
-      <span role="columnheader">{t.habit}</span>
+      <span role="columnheader" class="habit">{t.habit}</span>
       {Array.from({ length: ch.days }, (_, d) => <span role="columnheader" class="day">{d + 1}</span>)}
     </div>
     {ch.habits.map((h, hi) => (
       <div class="chal-row" role="row">
         <span role="rowheader" class="habit">{L(h)}</span>
         {Array.from({ length: ch.days }, (_, d) => (
-          <button role="cell" class="cell" data-h={hi} data-d={d} aria-label={`${L(h)} — ${t.day} ${d + 1}`} aria-pressed="false"></button>
+          <span role="cell" class="cell-wrap"><button type="button" class="cell" data-h={hi} data-d={d} aria-label={`${L(h)} — ${t.day} ${d + 1}`} aria-pressed="false"></button></span>
         ))}
       </div>
     ))}
@@ -50,9 +50,10 @@ const L = (x: { ar: string; en: string; ur?: string; fr?: string }) => (x[lang] 
 .chal-grid { display: inline-block; min-width: 100%; }
 .chal-row { display: flex; align-items: center; }
 .chal-row.head .day, .habit { font-size: .8rem; }
-.day { width: 28px; text-align: center; flex: none; }
+.day { width: 44px; text-align: center; flex: none; }
 .habit { flex: none; width: 200px; padding: 4px 8px; font-size: .9rem; }
-.cell { width: 28px; height: 28px; flex: none; border: 1px solid #c9a22755; background: transparent; cursor: pointer; border-radius: 6px; }
+.cell-wrap { display: inline-flex; width: 44px; height: 44px; flex: none; }
+.cell { width: 44px; height: 44px; min-width: 44px; min-height: 44px; flex: none; border: 1px solid var(--gold-text); background: transparent; cursor: pointer; border-radius: 6px; }
 .cell[aria-pressed="true"] { background: #c9a227; }
 .chal-print { display: none; }
 @media print { .chal-grid, .chal-head { display: none; } .chal-print { display: block; } .chal-print table { border-collapse: collapse; } .chal-print td, .chal-print th { border: 1px solid #999; padding: 2px 4px; font-size: 9px; } }

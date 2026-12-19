@@ -40,14 +40,14 @@ const steps = deck.steps ?? [];
 .stepper { max-width: 640px; margin-inline: auto; }
 .st-progress { height: 6px; background: #1d3a6e33; border-radius: 3px; margin-bottom: 14px; }
 .st-bar { height: 100%; background: #c9a227; border-radius: 3px; transition: width .3s; }
-.attribution { color: #c9a227; border: 1px solid #c9a227; border-radius: 8px; padding: 6px 12px; display: inline-block; }
+.attribution { color: var(--gold-text, #654a15); border: 1px solid #c9a227; border-radius: 8px; padding: 6px 12px; display: inline-block; }
 .nuance { background: #152c5522; border-inline-start: 3px solid #c9a227; padding: 10px 14px; border-radius: 8px; }
 .st-stage { min-height: 220px; }
 .st-card[hidden] { display: none; }
-.st-card { border: 2px solid #c9a227; border-radius: 14px; padding: 26px; background: #f8f1de; color: #1d3a6e; }
+.st-card { border: 2px solid #c9a227; border-radius: 14px; padding: 26px; background: var(--card); color: var(--fg); }
 .st-q { font-size: 1.35rem; font-weight: 800; display: block; margin-bottom: 12px; }
 .st-a { font-size: 1.1rem; line-height: 1.8; }
-.st-ref { color: #8a6d1a; }
+.st-ref { color: var(--gold-text); }
 .st-ev { font-size: .9rem; }
 .caution { background: #e8a13d22; border: 1px solid #e8a13d; border-radius: 8px; padding: 10px 14px; }
 .st-arrow { display: inline-block; }

@@ -96,7 +96,7 @@ const payload = { word: map.word, surahs };
       height: clamp(96px, 22vw, 140px);
       border-radius: 50%;
       border: 4px solid #c9a227;
-      background: #faf6ea;
+      background: var(--card);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -112,26 +112,28 @@ const payload = { word: map.word, surahs };
       overflow: hidden;
       border: 4px solid #c9a227;
       border-radius: 1.5rem;
-      background: #fffdf6;
+      background: var(--card);
       padding: 2rem 1rem;
       margin-block: 1.5rem;
       max-width: 34rem;
       margin-inline: auto;
     }
+    .kids.sprouts-garden .bloom-panel:not([hidden]) { display: block; }
     .kids.sprouts-garden .bloom-word {
       font-size: clamp(4rem, 16vw, 7rem);
       font-weight: 700;
-      color: #1b2a4a;
+      color: var(--fg);
       margin-block: 0.5rem;
     }
     .kids.sprouts-garden .bloom-celebrate { font-size: 2rem; margin-block: 0.5rem; }
     .kids.sprouts-garden .bloom-surah {
       font-size: clamp(1.5rem, 6vw, 2rem);
       font-weight: 700;
-      color: #876a18;
+      color: var(--gold-text);
       margin-block: 0.5rem 0;
     }
-    .kids.sprouts-garden .burst-emoji {
+/* Client-created descendants have no Astro scope marker; the static ancestor retains component scoping. */
+    .kids.sprouts-garden :global(.burst-emoji) {
       position: absolute;
       font-size: 2rem;
       pointer-events: none;
@@ -151,7 +153,7 @@ const payload = { word: map.word, surahs };
     .kids.sprouts-garden .nojs-list ul { font-size: 1.4rem; line-height: 2; }
     @media (prefers-reduced-motion: reduce) {
       .kids.sprouts-garden .flower { transition: none; }
-      .kids.sprouts-garden .burst-emoji { animation: none; opacity: 1; position: static; }
+      .kids.sprouts-garden :global(.burst-emoji) { animation: none; opacity: 1; position: static; }
     }
   </style>
 </BaseLayout>

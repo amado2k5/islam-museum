@@ -1,0 +1,32 @@
+/* Native chapter depth. The document, cues and focus order retain their normal
+   flow; only a scene whose actual content fits is eligible for enhancement.
+   The mask clips decorative paint alone, never text or interactive content. */
+.museum-home [data-scene-depth-candidate] { position: relative; isolation: isolate; }
+.museum-scene-portal { display: none; position: absolute; inset: 0; z-index: -1; overflow: clip; pointer-events: none; }
+.museum-scene-portal > span { display: block; inline-size: 100%; block-size: 100%; background: var(--museum-ornament); opacity: .09; }
+
+@supports (animation-timeline: view()) and (animation-range: cover 0% cover 100%) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 1101px) and (min-height: 650px) {
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-home .museum-scene[data-scene-depth="fit"] { view-timeline-name: --museum-room; view-timeline-axis: block; }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-home .museum-scene[data-scene-depth="fit"]:not(:focus-within) > .museum-scene-body {
+      animation: museum-room-content linear both;
+      animation-timeline: --museum-room;
+      animation-range: cover 0% cover 100%;
+      transform-origin: center;
+    }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-home .museum-scene[data-scene-depth="fit"]:not(:focus-within) > .museum-scene-portal { display: block; }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-home .museum-scene[data-scene-depth="fit"]:not(:focus-within) > .museum-scene-portal > span {
+      mask: var(--museum-architecture) center / cover no-repeat;
+      animation: museum-room-foreground linear both;
+      animation-timeline: --museum-room;
+      animation-range: cover 0% cover 100%;
+    }
+    @keyframes museum-room-content { 0%, 100% { transform: scale(.86); } 35%, 52% { transform: scale(1); } 80% { transform: scale(.86); } }
+    @keyframes museum-room-foreground { from { transform: translateY(4%) scale(.9); } 45% { transform: none; } to { transform: translateY(-5%) scale(1.3); } }
+  }
+}
+
+@media (forced-colors: active), print {
+  .museum-home [data-museum-scene] > .museum-scene-body { animation: none !important; transform: none !important; }
+  .museum-scene-portal { display: none !important; }
+}

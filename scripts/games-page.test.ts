@@ -42,9 +42,21 @@ describe("the Games landing page", () => {
     }
   });
 
-  it("is in the header and the footer of every page", () => {
+  it("is once in the header and wired footer on inner and landing pages", () => {
     const layout = read("site/src/layouts/BaseLayout.astro");
-    expect(layout.match(/href=\{`\/\$\{lang\}\/games\/`\}/g)?.length).toBe(2);
+    const footer = read("site/src/components/SiteFooter.astro");
+    const landing = read("site/src/components/Landing.astro");
+    const destination = /href=\{`\/\$\{lang\}\/games\/`\}/g;
+    expect(layout.match(destination)).toHaveLength(1);
+    expect(footer.match(destination)).toHaveLength(1);
+    expect(layout).toContain('import SiteFooter from "../components/SiteFooter.astro";');
+    expect(layout).toMatch(/<\/main>\s*<slot name="directory" \/>\s*\{!home && <SiteFooter\b/);
+    expect(layout.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(layout).toContain('{!home && <SiteFooter {lang} {introPath} {introTitle} schoolLive={SCHOOL_LINKS_ARE_LIVE} />}');
+    expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
+    expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
+    expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
+    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
   });
   it("lists the same walkthrough films as the games themselves", () => {
     // Every YouTube film address, in order, from each side's table: the page may not drift from the games.

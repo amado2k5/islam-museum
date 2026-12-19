@@ -1,0 +1,23 @@
+---
+// A scene is an ordinary document section. Native scrolling, links, Find, print
+// and keyboard reading work before enhancement and in browsers without view timelines.
+import { ui, type Lang } from "../lib/i18n";
+import { SCENE_DEPTH_IDS } from "../lib/museum-scene-depth";
+import "../styles/museum-scene-depth.css";
+interface Props { lang: Lang; id: string; label: string; next?: string; nextLabel?: string; entrance?: boolean }
+const { lang, id, label, next, nextLabel, entrance = false } = Astro.props;
+const M = ui(lang).museum;
+// Keep cameras, maps, calendars and explorer engines outside transformed ancestors.
+const depthCandidate = SCENE_DEPTH_IDS.includes(id);
+---
+<section id={id} class:list={["museum-scene", { "museum-scene-entrance": entrance }]} aria-label={label} data-museum-scene data-scene-depth-candidate={depthCandidate ? "" : undefined}>
+  {depthCandidate && <div class="museum-scene-portal" aria-hidden="true"><span></span></div>}
+  <div class="museum-scene-body"><slot /></div>
+  {next && <div class="museum-scene-trail">
+    <slot name="wayfinding" />
+    <a class="museum-scene-next ui" href={`#${next}`} data-scene-next>
+    <span>{M.explore_more}</span><span aria-hidden="true">↓</span><span class="sr-only"> · {nextLabel ?? label}</span>
+    </a>
+  </div>}
+</section>
+<script src="../scripts/museum-scene-depth.ts"></script>

@@ -10,7 +10,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { buildSite } from "../src/build.mjs";
+import { buildFixtureSite as buildSite } from "./helpers.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { walk } from "../src/lib/util.mjs";

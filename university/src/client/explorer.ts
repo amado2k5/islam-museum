@@ -106,7 +106,17 @@ ${tracks.length ? `<h3>${t("explore.towards")}</h3><p class="chips chips-col">${
   sideBtn.addEventListener("click", () => side(!panelOn, true));
   fitBtn.addEventListener("click", () => { fitted = !fitted; state.prefs.fit = fitted; save(true); fit(fitted); });
   addEventListener("resize", () => fit(fitted));
-  $<HTMLButtonElement>("[data-xp-full]", xp)?.addEventListener("click", async () => { try { if (document.fullscreenElement) await document.exitFullscreen(); else await xp.requestFullscreen(); } catch { /* optional */ } });
+  $<HTMLButtonElement>("[data-xp-full]", xp)?.addEventListener("click", async () => {
+    const status = $("[data-xp-full-status]", xp);
+    if (status) status.textContent = "";
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await xp.requestFullscreen();
+    } catch (error) {
+      const cancelled = error instanceof DOMException && ["AbortError", "NotAllowedError"].includes(error.name);
+      if (status) status.textContent = status.dataset[cancelled ? "cancelled" : "unavailable"] || "";
+    }
+  });
   document.addEventListener("fullscreenchange", () => setTimeout(() => fit(fitted), 60));
 
   const q = new URLSearchParams(location.search);

@@ -27,6 +27,8 @@ nav:
   menu: مینو
   full: پوری اسکرین
 theme:
+  system: آلے کی ترتیب
+  white: سفید
   light: روشن
   dark: تاریک
   sepia: سیپیا
@@ -610,3 +612,21 @@ studio:
     resumeHint: "خوش آمدید۔ آپ نے یہ سبق موقوف کیا تھا؛ یہ وہیں سے جاری ہوتا ہے جہاں آپ نے چھوڑا تھا۔"
     unsupported: "یہ براؤزر تعاملی سبق نہیں چلا سکتا۔ آپ پھر بھی نیچے ہر مرحلہ پڑھ سکتے ہیں۔"
     testState: "آزمائشی حالت: {s}۔ یہ میموری میں چلتی ہے اور آپ کا محفوظ ریکارڈ نہیں بدلتی۔"
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "صفحے کے اوزار"
+  fullscreen: "پوری اسکرین"
+  exit_fullscreen: "پوری اسکرین سے باہر نکلیں"
+  share: "صفحہ شیئر کریں"
+  copy_link: "لنک کاپی کریں"
+  copied: "لنک کاپی ہو گیا"
+  print: "پرنٹ / PDF محفوظ کریں"
+  capture: "اسکرین شاٹ محفوظ کریں"
+  capture_note: "اپنے براؤزر میں یہ ٹیب منتخب کریں۔ تصویر آپ کے آلے پر محفوظ ہوتی ہے؛ اسے کہیں اپ لوڈ نہیں کیا جاتا۔"
+  capture_saved: "اسکرین شاٹ محفوظ ہو گیا"
+  cancelled: "منسوخ کر دیا گیا"
+  unavailable: "یہ عمل اس براؤزر میں دستیاب نہیں ہے۔"
+  copy_manually: "یہ لنک منتخب کر کے کاپی کریں۔"
+  page_link: "صفحے کا لنک"
+  close: "بند کریں"

@@ -367,6 +367,11 @@ offline:
   unsupported: "Este navegador no puede guardar el curso para usarlo sin conexión. El paquete para imprimir funciona sin internet una vez impreso."
   stale: "Una copia guardada no puede recibir correcciones hasta que este dispositivo vuelva a tener conexión."
 settings:
+  theme: Apariencia
+  themeSystem: Según el dispositivo
+  themeLight: Claro
+  themeDark: Oscuro
+  themeWhite: Blanco
   head: "Ajustes"
   noscript: "Los ajustes necesitan scripts. El zoom y la vista de lectura de tu navegador funcionan en todas las páginas."
   size: "Tamaño del texto"
@@ -446,3 +451,21 @@ pic:
   credit: "Imagen creada con una herramienta de IA. No es una fotografía."
   creditMany: "Imágenes creadas con una herramienta de IA. No son fotografías."
   made: "Creada con una herramienta de IA para imágenes ({tool}) el {date}. No es una fotografía. Revisada por {by}."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "Herramientas de la página"
+  fullscreen: "Pantalla completa"
+  exit_fullscreen: "Salir de pantalla completa"
+  share: "Compartir esta página"
+  copy_link: "Copiar enlace"
+  copied: "Enlace copiado"
+  print: "Imprimir / guardar PDF"
+  capture: "Guardar una captura"
+  capture_note: "Elige esta pestaña en tu navegador. La imagen se guarda en tu dispositivo y nunca se sube a ningún servidor."
+  capture_saved: "Captura guardada"
+  cancelled: "Cancelado"
+  unavailable: "Esta acción no está disponible en este navegador."
+  copy_manually: "Selecciona y copia este enlace."
+  page_link: "Enlace de la página"
+  close: "Cerrar"

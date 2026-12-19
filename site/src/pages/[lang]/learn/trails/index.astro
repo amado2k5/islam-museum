@@ -52,7 +52,7 @@ const audiencePresent = [...new Set(cards.flatMap((c) => c.audience))];
 const chipClass = (f: string, v: string) => ({ "data-f": f, "data-v": v });
 ---
 <BaseLayout lang={lang} title={E.trails_title} description={E.trails_desc} path={`/${lang}/learn/trails/`}>
-  <div class="wrap" style="padding-block:10px 20px" data-pagefind-ignore>
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px" data-pagefind-ignore>
     <p class="ui" style="display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:8px 16px;margin:0 0 1rem"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>{L.badge}</p>
     <nav class="ui muted" aria-label="breadcrumb" style="margin:0 0 .6rem"><a href={`/${lang}/learn/`}>{E.title}</a> › {E.trails_title}</nav>
     <h1>{E.trails_title}</h1>

@@ -27,6 +27,8 @@ nav:
   menu: Menü
   full: Tam ekran
 theme:
+  system: Cihaz ayarı
+  white: Beyaz
   light: Açık
   dark: Koyu
   sepia: Sepya
@@ -610,3 +612,21 @@ studio:
     resumeHint: "Tekrar hoş geldiniz. Bu konuyu duraklatmıştınız; kaldığınız yerden devam ediyor."
     unsupported: "Bu tarayıcı etkileşimli konuyu çalıştıramıyor. Yine de her adımı aşağıda okuyabilirsiniz."
     testState: "Test durumu: {s}. Bellekte çalışır ve kayıtlı kaydınızı değiştirmez."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "Sayfa araçları"
+  fullscreen: "Tam ekran"
+  exit_fullscreen: "Tam ekrandan çık"
+  share: "Bu sayfayı paylaş"
+  copy_link: "Bağlantıyı kopyala"
+  copied: "Bağlantı kopyalandı"
+  print: "Yazdır / PDF kaydet"
+  capture: "Ekran görüntüsü kaydet"
+  capture_note: "Tarayıcınızda bu sekmeyi seçin. Görüntü cihazınıza kaydedilir; hiçbir yere yüklenmez."
+  capture_saved: "Ekran görüntüsü kaydedildi"
+  cancelled: "İptal edildi"
+  unavailable: "Bu işlem bu tarayıcıda kullanılamıyor."
+  copy_manually: "Bu bağlantıyı seçip kopyalayın."
+  page_link: "Sayfa bağlantısı"
+  close: "Kapat"

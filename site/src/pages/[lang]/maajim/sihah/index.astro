@@ -20,7 +20,7 @@ const vols = [...new Set(pages.map((p) => p.vol))];
 const CHUNK = 50;
 ---
 <BaseLayout lang={lang} title={M.sihah_title} description={M.sihah_lede} path={`/${lang}/maajim/sihah/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/maajim/`}>{M.title}</a> › {M.sihah_title}</nav>
     <div data-pagefind-body>
       <h1>{M.sihah_title}</h1>

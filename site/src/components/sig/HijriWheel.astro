@@ -16,7 +16,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const G = (ui(lang) as any).qurun;
 const V = G.viz;
-const rtl = lang !== "en";
+const rtl = ui(lang).dir === "rtl";
 
 // ---- the calendar's order: month topics with the months (1-based) each covers. Fixed by the Hijri calendar itself.
 const WHEEL: { topic: QurunTopic; from: number; to: number }[] = [
@@ -188,6 +188,19 @@ const passages = (n: number) => fmt(V.passages, { n: num(n, lang) });
   .sg-q-years { margin-top: 1.2rem; }
   .sg-q-years h3 { margin: 0 0 .5rem; font-size: 1rem; }
   .sg-q-years a, .sg-q-months a { min-height: 24px; }
+/* Keep the existing wheel stage size; use existing context beside it. */
+@media screen and (min-width: 80rem) {
+  .museum-shell .sg-q { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 700px) minmax(0, 1fr); column-gap: clamp(1.25rem, 2vw, 3rem); align-items: start; }
+  .museum-shell .sg-q > [data-pagefind-body] { grid-column: 1; grid-row: 1 / span 3; min-width: 0; }
+  .museum-shell .sg-q-clip { grid-column: 2; grid-row: 1 / span 3; min-width: 0; }
+  .museum-shell .sg-q-line { grid-column: 2; grid-row: 4; }
+  .museum-shell .sg-q-months { grid-column: 3; grid-row: 1; margin-block-start: 0; min-width: 0; }
+  .museum-shell .sg-q-years { grid-column: 3; grid-row: 2; min-width: 0; }
+  .museum-shell .sg-q-months ol { justify-content: flex-start; }
+  .museum-shell .sg-q-sacred { text-align: start; }
+  .museum-shell .sg-q :is(a, h2, h3) { overflow-wrap: anywhere; }
+}
+
   /* narrow: the wheel alone fills the width; the outside names are cropped (the month links below carry them) */
   @media (max-width: 640px) {
     .sg-q-stage { width: 140%; margin-inline: -20%; }

@@ -266,6 +266,8 @@ const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title
   .fp-sec p { line-height: 1.7; }
   .fp-small { font-size: .9rem; }
   .fp-cite { font-size: .8rem; text-decoration: none; vertical-align: super; }
+  .fp-cites { display: flex; flex-wrap: wrap; gap: 4px; }
+  .fp-cites .fp-cite { display: inline-flex; align-items: center; justify-content: center; min-inline-size: 44px; min-block-size: 44px; vertical-align: baseline; }
   .fp-tl { list-style: none; margin: 0; padding: 0; border-inline-start: 3px solid var(--fest-ink, var(--line)); }
   .fp-tl li { position: relative; padding: 0 0 .9rem; padding-inline-start: 1.1rem; display: grid; gap: .1rem; }
   .fp-tl li::before { content: ""; position: absolute; inset-inline-start: -8px; top: .35rem; width: 13px; height: 13px; border-radius: 50%; background: var(--fest-accent-2, var(--gold)); border: 2px solid var(--card); }
@@ -279,7 +281,7 @@ const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title
   .fp-voices { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
   .fp-voices li { display: grid; gap: .1rem; }
   .fp-voices span { font-size: .95rem; }
-  .fp-news { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .8rem; }
+  .fp-news { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: .8rem; }
   .fp-news li { display: grid; gap: .3rem; padding: .8rem .9rem; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); }
   .fp-news-meta { font-size: .82rem; opacity: .9; }
   .fp-news a { font-weight: 600; line-height: 1.45; }
@@ -314,5 +316,5 @@ const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title
   .fp-chips { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
   .fp-chips li > * { display: inline-block; padding: .35rem .85rem; border-radius: 999px; border: 1px solid var(--fest-ink, var(--line)); }
   .fp-chips a { color: inherit; }
-  @media (max-width: 760px) { .fp-grid { grid-template-columns: 1fr; } .fp-top .fest-btn { flex: 1 1 auto; } }
+  @media (max-width: 760px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } .fp-top .fest-btn { flex: 1 1 auto; } }
 </style>

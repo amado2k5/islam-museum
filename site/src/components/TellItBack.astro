@@ -67,8 +67,9 @@ const btn = kids ? "kids-btn" : "pw-btn";
   .tb-card { min-height: 52px; text-align: start; }
   .tb-card[aria-pressed="true"] { opacity: .35; }
   .tb-chosen { counter-reset: tbc; border: 2px dashed var(--line); border-radius: 12px; padding: 8px; }
-  .tb-chosen li { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--gold); }
-  .tb-chosen li::before { counter-increment: tbc; content: counter(tbc); display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--gold); color: #1d3a6e; font-weight: 700; font-size: .85em; }
+/* Client-created descendants have no Astro scope marker; the static ancestor retains component scoping. */
+  .tb-chosen :global(li) { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--gold); }
+  .tb-chosen :global(li::before) { counter-increment: tbc; content: counter(tbc); display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--gold); color: #1d3a6e; font-weight: 700; font-size: .85em; }
   .tb-mine { font-size: 1rem; margin: 10px 0 6px; }
   .tb-msg { min-height: 1.4em; margin: 8px 0 0; font-weight: 600; }
   .tb .print-only { display: none; }

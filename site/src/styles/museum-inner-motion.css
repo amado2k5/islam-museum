@@ -1,0 +1,19 @@
+/* Inner browser continuity uses the already credited architecture image only.
+   No content, frame, SVG, canvas, camera, toolbar or ancestor is transformed.
+   No script/fallback animation: unsupported engines retain the same static art. */
+@supports (animation-timeline: scroll(root block)) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 761px) and (forced-colors: none) {
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-shell[data-inner-motion="ground"] > .museum-atmosphere > .museum-atmosphere-art {
+      inset-block: -1.5rem;
+      animation: museum-inner-ground-drift 1s linear both;
+      animation-timeline: scroll(root block);
+    }
+    @keyframes museum-inner-ground-drift {
+      from { transform: translateY(1rem); }
+      to { transform: translateY(-1rem); }
+    }
+  }
+}
+@media print {
+  .museum-shell[data-inner-motion="ground"] > .museum-atmosphere > .museum-atmosphere-art { animation: none; transform: none; }
+}

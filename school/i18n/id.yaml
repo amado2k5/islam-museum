@@ -359,6 +359,11 @@ offline:
   unsupported: "Browser ini tidak bisa menyimpan kursus untuk dipakai offline. Paket cetak bisa dipakai tanpa internet setelah dicetak."
   stale: "Salinan tersimpan tidak bisa menerima koreksi sampai perangkat ini online lagi."
 settings:
+  theme: Tampilan
+  themeSystem: Ikuti perangkat
+  themeLight: Terang
+  themeDark: Gelap
+  themeWhite: Putih
   head: "Pengaturan"
   noscript: "Pengaturan memerlukan skrip. Fitur zoom dan tampilan baca milik browsermu berfungsi di setiap halaman."
   size: "Ukuran teks"
@@ -438,3 +443,21 @@ pic:
   credit: "Gambar dibuat dengan alat AI. Ini bukan foto."
   creditMany: "Gambar-gambar dibuat dengan alat AI. Ini bukan foto."
   made: "Dibuat dengan alat AI pembuat gambar ({tool}) pada {date}. Ini bukan foto. Diperiksa oleh {by}."
+
+# Reused museum page utilities; exact shared strings, with existing translation review status.
+pageTools:
+  tools: "Alat halaman"
+  fullscreen: "Layar penuh"
+  exit_fullscreen: "Keluar dari layar penuh"
+  share: "Bagikan halaman ini"
+  copy_link: "Salin tautan"
+  copied: "Tautan disalin"
+  print: "Cetak / simpan PDF"
+  capture: "Simpan tangkapan layar"
+  capture_note: "Pilih tab ini di peramban Anda. Gambar disimpan di perangkat Anda dan tidak pernah diunggah."
+  capture_saved: "Tangkapan layar disimpan"
+  cancelled: "Dibatalkan"
+  unavailable: "Tindakan ini tidak tersedia di peramban ini."
+  copy_manually: "Pilih dan salin tautan ini."
+  page_link: "Tautan halaman"
+  close: "Tutup"

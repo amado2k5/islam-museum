@@ -1776,20 +1776,27 @@ function init(
     el.checked = lite;
     listen(el, "change", (() => setLite(el.checked)) as EventListener);
   }
+  // Closed label/narration cards must leave both the focus and accessibility trees.
+  function setTourCardVisible(card: HTMLElement, visible: boolean): void {
+    card.inert = !visible;
+    card.classList.toggle("show", visible);
+  }
   function clearJourney(): void {
+    const restoreFocus = journeyCard.contains(document.activeElement);
     if (journeyGroup) {
       scene.remove(journeyGroup);
       journeyGroup = null;
     }
     applyLight();
-    journeyCard.classList.remove("show");
+    setTourCardVisible(journeyCard, false);
+    if (restoreFocus) renderer.domElement.focus({ preventScroll: true });
   }
 
   type SceneName = "hall" | "gallery" | "journey";
   // Stop links: #<wing>, #<wing>/<stop>, #journey/<id>, #hall/<wing>; the hall clears the hash.
   function setHash(h: string): void {
     try {
-      history.replaceState(null, "", h ? `#${h}` : location.pathname + location.search);
+      history.replaceState(history.state, "", h ? `#${h}` : location.pathname + location.search);
     } catch {
       /* sandboxed or file: URL — links just don't update */
     }
@@ -1808,7 +1815,7 @@ function init(
         player.target = null;
         closePanel(false);
         closeMap(false);
-        journeyCard.classList.remove("show");
+        setTourCardVisible(journeyCard, false);
         nearEx = null;
         nearDoor = null;
         stopIdx = -1;
@@ -1862,7 +1869,7 @@ function init(
             p.textContent = "✦ " + line;
             jLines.appendChild(p);
           }
-          journeyCard.classList.add("show");
+          setTourCardVisible(journeyCard, true);
         }
         refreshStrip();
         fade.style.opacity = "0";
@@ -1944,16 +1951,17 @@ function init(
       const active = document.activeElement as HTMLElement | null;
       panelReturn = active && active !== document.body && !panel.contains(active) ? active : null;
     }
-    panel.classList.add("show");
+    setTourCardVisible(panel, true);
     setHash(`${curWing.id}/${ex.id}`);
     refreshStrip();
     if (!panel.contains(document.activeElement)) $("#panelTitle").focus({ preventScroll: true });
   }
   function closePanel(restore = true): void {
     if (!panel.classList.contains("show")) return;
-    panel.classList.remove("show");
+    const hadFocus = panel.contains(document.activeElement);
+    setTourCardVisible(panel, false);
     if (player.scene === "gallery") setHash(curWing.id);
-    if (restore && panel.contains(document.activeElement)) {
+    if (restore && hadFocus) {
       (panelReturn && root.contains(panelReturn) ? panelReturn : renderer.domElement).focus({ preventScroll: true });
     }
     panelReturn = null;
@@ -2468,7 +2476,8 @@ function init(
       }
       if (journeyCard.classList.contains("show")) {
         // Dismiss the narration first; the visitor stays in the journey scene.
-        journeyCard.classList.remove("show");
+        setTourCardVisible(journeyCard, false);
+        renderer.domElement.focus({ preventScroll: true });
         return;
       }
       return;
@@ -2774,7 +2783,7 @@ function init(
   listen($<HTMLButtonElement>("#jBack"), "click", (() =>
     setScene("hall")) as EventListener);
   listen($<HTMLButtonElement>("#jDismiss"), "click", (() => {
-    journeyCard.classList.remove("show");
+    setTourCardVisible(journeyCard, false);
     (renderer.domElement as HTMLElement).focus({ preventScroll: true });
   }) as EventListener);
 
@@ -2950,8 +2959,8 @@ function init(
     }
     renderer.domElement.remove();
     journeyPanel.classList.remove("show");
-    journeyCard.classList.remove("show");
-    panel.classList.remove("show");
+    setTourCardVisible(journeyCard, false);
+    setTourCardVisible(panel, false);
     helpPanel.classList.remove("show");
     mapPanel.classList.remove("show");
     stripItems.textContent = "";

@@ -4,20 +4,32 @@ import { ui, type Lang } from "../lib/i18n";
 import { TOPICS } from "../lib/islam-guide";
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
-const niche = byId.get("object/mihrab-isfahan")!;
+// The introduction leads with the Prophet's mosque in Medina, using an existing
+// published photograph and its registered attribution. Other heritage records
+// remain linked in the complete introductory prose and their collection pages.
+const photograph = byId.get("media/prophets-mosque-1908-mirat-al-haramayn");
+const mosque = byId.get("building/prophets-mosque");
+const niche = byId.get("object/mihrab-isfahan");
+if (!photograph || photograph.stub || !mosque || mosque.stub || !niche || niche.stub || typeof photograph.data.url !== "string") {
+  throw new Error("The Islam introduction requires its registered Medina photograph, building and related collection record");
+}
 const groups = TOPICS.map(group => group.map(id => {
   const node = byId.get(id);
   if (!node || node.stub) throw new Error("Missing introductory record " + id);
   return { url: href(lang, id), label: labelOf(node, lang) };
 }));
 ---
-{/* Met Open Access 39.20, CC0. Same photograph as media/photo-mihrab-isfahan, web size. */}
-<figure style="margin:1.5rem auto;text-align:center">
-  <a href={href(lang, niche.id)}>
-    <img src="https://images.metmuseum.org/CRDImages/is/web-large/DP235035.jpg" width="421" height="624" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={labelOf(niche, lang)} style="max-width:100%;height:auto" />
+{/* Registered 1908 photograph, public domain; embedded from its existing URL,
+    not downloaded, recolored, cropped or represented as a present-day scene. */}
+<figure class="islam-guide-photograph" style="margin:1.5rem auto;text-align:center;max-width:42rem">
+  <a href={href(lang, mosque.id)}>
+    <img src={photograph.data.url} width="981" height="699" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={labelOf(photograph, lang)} style="display:block;max-width:100%;height:auto;margin-inline:auto;border-radius:var(--museum-small-radius)" />
   </a>
-  <figcaption class="ui"><a href={href(lang, niche.id)}>{labelOf(niche, lang)}</a> · <a href="https://www.metmuseum.org/art/collection/search/449537" rel="noopener"><bdi>The Metropolitan Museum of Art, 39.20 · CC0</bdi></a></figcaption>
+  <figcaption class="ui"><a href={href(lang, photograph.id)}>{labelOf(photograph, lang)}</a> · <a href="https://commons.wikimedia.org/wiki/File:Old_Al-Masjid_Al-Nabawi_1908.jpg" rel="noopener"><bdi>Wikimedia Commons · PD</bdi></a></figcaption>
 </figure>
+<p class="ui islam-guide-collection-reference" style="margin:1rem 0">
+  <span>{T.entity.related}:</span> <a href={href(lang, niche.id)}>{labelOf(niche, lang)}</a> · <a href="https://www.metmuseum.org/art/collection/search/449537" rel="noopener"><bdi>The Metropolitan Museum of Art, 39.20 · CC0</bdi></a>
+</p>
 <nav class="panel ui" aria-labelledby="islam-guide" data-pagefind-ignore>
   <h2 id="islam-guide" style="margin-block-start:0">{T.questions.title}</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem">

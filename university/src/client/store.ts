@@ -16,11 +16,14 @@ export interface State {
   last?: string; // last lesson opened
 }
 
-const DB = "oie", STORE = "kv", KEY = "state", LS = "oie-state", LSP = "oie-prefs";
+const DB = "oie", STORE = "kv", KEY = "state", LS = "oie-state", LSP = "oie-prefs", PENDING = "oie-pending";
+const FALLBACK_PENDING = '{"recover":"oie-state"}';
 const blank = (): State => ({ v: 1, prefs: {}, lessons: {}, cards: {}, notes: {}, resp: {}, plan: [], days: {} });
 export let state: State = blank();
 let db: IDBDatabase | null = null;
 let timer = 0;
+let revision = 0, committed = 0;
+let flushing = false;
 const listeners = new Set<() => void>();
 
 export const today = (d = new Date()): string => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -49,29 +52,116 @@ function normalise(s: Partial<State> | null): State {
   return { ...b, ...s, prefs: { ...(s.prefs || {}) }, lessons: s.lessons || {}, cards: s.cards || {}, notes: s.notes || {}, resp: s.resp || {}, plan: Array.isArray(s.plan) ? s.plan : [], days: s.days || {} };
 }
 
+function pendingState(): State | null {
+  try {
+    let s = JSON.parse(localStorage.getItem(PENDING) || "null");
+    if (s?.recover === LS) s = JSON.parse(localStorage.getItem(LS) || "null");
+    const object = (x: unknown) => !!x && typeof x === "object" && !Array.isArray(x);
+    return s?.v === 1 && [s.prefs, s.lessons, s.cards, s.notes, s.resp, s.days].every(object)
+      && Array.isArray(s.plan) ? s : null;
+  } catch { return null; }
+}
+
+/** A small synchronous recovery journal closes the gap between repaint and IDB commit.
+ * Quiet typing remains batched; navigation journals its latest snapshot in pagehide. */
+function journal(json: string): void {
+  let previous: string | null = null;
+  try {
+    previous = localStorage.getItem(PENDING);
+    localStorage.setItem(PENDING, json);
+  } catch {
+    // A failed overwrite must not leave an older journal masking a newer DB commit.
+    try {
+      const currentFallback = previous === FALLBACK_PENDING && localStorage.getItem(LS) === json;
+      if (!currentFallback && previous !== null && localStorage.getItem(PENDING) === previous) localStorage.removeItem(PENDING);
+    } catch { /* storage unavailable */ }
+  }
+  try { localStorage.setItem(LSP, JSON.stringify(state.prefs)); } catch { /* best effort prepaint preference */ }
+}
+
 export async function load(): Promise<State> {
   db = await openDb();
-  let s = await idbGet();
+  const stored = await idbGet();
+  const pending = pendingState();
+  let s = pending || stored;
   if (!s) { try { s = JSON.parse(localStorage.getItem(LS) || "null"); } catch { s = null; } }
   state = normalise(s);
-  try { const p = JSON.parse(localStorage.getItem(LSP) || "{}"); state.prefs = { ...p, ...state.prefs }; } catch { /* no prefs */ }
+  if (!pending) { try { const p = JSON.parse(localStorage.getItem(LSP) || "{}"); state.prefs = { ...p, ...state.prefs }; } catch { /* no prefs */ } }
+  if (pending) { revision++; schedule(); }
   return state;
 }
 
-function flush(): void {
+function put(snapshot: State): Promise<boolean> {
+  return new Promise((resolve) => {
+    if (!db) return resolve(false);
+    try {
+      const tx = db.transaction(STORE, "readwrite");
+      tx.oncomplete = () => resolve(true);
+      tx.onabort = tx.onerror = () => resolve(false);
+      tx.objectStore(STORE).put(snapshot, KEY);
+    } catch { resolve(false); }
+  });
+}
+function schedule(): void {
+  if (!timer) timer = setTimeout(() => { void flush(); }, 250) as unknown as number;
+}
+async function flush(): Promise<void> {
   timer = 0;
-  try { localStorage.setItem(LSP, JSON.stringify(state.prefs)); } catch { /* storage may be closed */ }
-  if (db) { try { db.transaction(STORE, "readwrite").objectStore(STORE).put(state, KEY); return; } catch { /* fall through */ } }
-  try { localStorage.setItem(LS, JSON.stringify(state)); } catch { /* storage may be full */ }
+  if (flushing || revision === committed) return;
+  const at = revision, json = JSON.stringify(state), snapshot = JSON.parse(json) as State;
+  let previousFallback: string | null = null;
+  try { previousFallback = localStorage.getItem(LS); } catch { /* optional fallback */ }
+  journal(json);
+  flushing = true;
+  const success = await put(snapshot);
+  flushing = false;
+  if (success) {
+    committed = at;
+    // Do not erase a newer revision or another tab's recovery copy.
+    if (revision === at) {
+      try {
+        const pending = localStorage.getItem(PENDING);
+        const own = pending === null || pending === json || (pending === FALLBACK_PENDING && localStorage.getItem(LS) === json);
+        if (own && previousFallback !== null && localStorage.getItem(LS) === previousFallback && previousFallback !== json) {
+          try { localStorage.setItem(LS, json); }
+          catch {
+            // An obsolete fallback must not resurrect progress during a later
+            // DB outage. If removal also fails, retain this recovery journal.
+            if (localStorage.getItem(LS) === previousFallback) localStorage.removeItem(LS);
+          }
+        }
+        if (pending === json || (pending === FALLBACK_PENDING && localStorage.getItem(LS) === json)) localStorage.removeItem(PENDING);
+      } catch { /* optional cleanup */ }
+    }
+  } else {
+    if (revision === at) {
+      try {
+        localStorage.setItem(LS, json);
+        // A small marker can fit when quota allows one complete copy but not two.
+        // Never replace a newer full journal written by another tab.
+        if (localStorage.getItem(PENDING) === null) localStorage.setItem(PENDING, FALLBACK_PENDING);
+      } catch { /* storage may be full */ }
+    }
+    // Retain the journal: an older IDB value must not override this fallback on reload.
+  }
+  if (revision !== at) schedule();
 }
 /** Record a change. Saving is batched; listeners repaint at once. */
 export function save(quiet = false): void {
-  if (!timer) timer = setTimeout(flush, 250) as unknown as number;
+  revision++;
+  if (!quiet) journal(JSON.stringify(state));
+  schedule();
   if (!quiet) for (const f of listeners) f();
 }
 export function onChange(f: () => void): void { listeners.add(f); }
-if (typeof addEventListener === "function") addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && timer) { clearTimeout(timer); flush(); } });
-if (typeof addEventListener === "function") addEventListener("pagehide", () => { if (timer) { clearTimeout(timer); flush(); } });
+function leaving(): void {
+  if (revision === committed) return;
+  journal(JSON.stringify(state));
+  if (timer) clearTimeout(timer);
+  void flush();
+}
+if (typeof addEventListener === "function") addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") leaving(); });
+if (typeof addEventListener === "function") addEventListener("pagehide", leaving);
 
 export function exportData(): void {
   const blob = new Blob([JSON.stringify({ app: "open-islamic-education", exported: new Date().toISOString(), state }, null, 1)], { type: "application/json" });

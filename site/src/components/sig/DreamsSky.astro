@@ -92,6 +92,18 @@ const skyOf = (sec: DreamSection): Sky => {
   return { id: sec, ring: false, rows: rows.length, stars, lines, labels };
 };
 const skies = DREAM_SECTIONS.map(skyOf).filter((s) => s.stars.length > 0);
+// Keep every star independently reachable: dense constellations pan inside
+// their own frame instead of placing overlapping targets over one another.
+const skyWidth = (s: Sky) => {
+  let width = 240;
+  for (let i = 0; i < s.stars.length; i++) for (let j = i + 1; j < s.stars.length; j++) {
+    const a = s.stars[i], b = s.stars[j];
+    const dx = Math.abs(a.x - b.x), dy = Math.abs(a.y - b.y);
+    if (s.ring) width = Math.max(width, 4600 / Math.max(dx, dy, 1));
+    else if (dy * s.rows * ROWH / 100 < 46 && dx > 0) width = Math.max(width, 4600 / dx);
+  }
+  return Math.ceil(width);
+};
 const placed = skies.reduce((t, s) => t + s.stars.length, 0);
 if (placed !== dreamItems.length) throw new Error(`DreamsSky: ${placed} stars placed for ${dreamItems.length} records`);
 const secTitle = (id: string) => G.sections?.[id]?.title ?? id;
@@ -105,7 +117,8 @@ const secTitle = (id: string) => G.sections?.[id]?.title ?? id;
     {skies.map((s) => (
       <section class={`sg-dr-c c-${s.id}`} aria-labelledby={`sg-dr-h-${s.id}`}>
         <h3 id={`sg-dr-h-${s.id}`} class="ui">{secTitle(s.id)} <span class="muted">· {num(s.stars.length, lang)}</span></h3>
-        <div class={`sg-dr-box${s.ring ? " orb" : ""}`} style={s.ring ? undefined : `block-size:calc(${s.rows} * var(--h))`}>
+        <div class="sg-dr-window" tabindex="0" role="group" aria-label={secTitle(s.id)}>
+        <div class={`sg-dr-box${s.ring ? " orb" : ""}`} style={`min-inline-size:${skyWidth(s)}px;${s.ring ? "" : `block-size:calc(${s.rows} * var(--h))`}`}>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             {s.ring && <circle class="sg-dr-orbit" cx="50" cy="50" r="36" />}
             {s.lines.map((l) => <polyline class="sg-dr-line" data-g={l.g} points={l.pts} />)}
@@ -118,6 +131,7 @@ const secTitle = (id: string) => G.sections?.[id]?.title ?? id;
             ))}
           </ul>
           {s.labels.map((l) => <span class="sg-dr-name ui" data-g={l.g} style={`left:${l.x}%;top:${l.y}%`}>{l.text}</span>)}
+        </div>
         </div>
       </section>
     ))}
@@ -138,6 +152,8 @@ const secTitle = (id: string) => G.sections?.[id]?.title ?? id;
   .sg-dr-grid { display: grid; gap: 1.4rem 2.2rem; grid-template-columns: 1fr; }
   .sg-dr-c { min-inline-size: 0; }
   .sg-dr-c h3 { margin: 0 0 .5rem; font-size: .95rem; font-weight: 600; padding-block-end: .35rem; border-block-end: 1px solid var(--line); }
+  .sg-dr-window { overflow-x: auto; padding: 6px; scrollbar-width: thin; }
+  .sg-dr-window:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
   .sg-dr-box { position: relative; }
   .sg-dr-box { margin-inline: 16px; margin-block-end: 14px; }
   .sg-dr-box.orb { aspect-ratio: 1; max-inline-size: 340px; margin-inline: auto; }
@@ -147,7 +163,7 @@ const secTitle = (id: string) => G.sections?.[id]?.title ?? id;
   .sg-dr-orbit { fill: none; stroke: var(--gold); stroke-opacity: .35; stroke-width: 1px; stroke-dasharray: 2 6; vector-effect: non-scaling-stroke; }
   .sg-dr-stars { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
   .sg-dr-stars li { position: absolute; transform: translate(-50%, -50%); }
-  .sg-dr-s { display: grid; place-items: center; inline-size: 28px; block-size: 28px; border-radius: 50%; text-decoration: none; }
+  .sg-dr-s { display: grid; place-items: center; inline-size: 44px; block-size: 44px; border-radius: 50%; text-decoration: none; }
   .sg-dr-s i { display: block; inline-size: 9px; block-size: 9px; border-radius: 50%; background: var(--gold-text); box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 24%, transparent), 0 0 16px 4px color-mix(in srgb, var(--gold) 34%, transparent); transition: transform .15s ease, box-shadow .15s ease; }
   .sg-dr-s:hover i, .sg-dr-s.is-sel i { transform: scale(1.4); box-shadow: 0 0 0 5px color-mix(in srgb, var(--gold) 36%, transparent), 0 0 22px 7px color-mix(in srgb, var(--gold) 46%, transparent); }
   .sg-dr-s:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }

@@ -24,7 +24,7 @@ const openAll = tree.length <= 3;
     <PageHeader title={S.title} lede={S.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.nav.learn, href: `/${lang}/learn/` }, { label: S.title }]} crumbsLabel={T.entity.breadcrumb} wing="ideas" titleAttrs={{ "data-pagefind-meta": "title" }} />
   </div>
   <CoursesStyle />
-  <div class="wrap cx" data-cx="home">
+  <div class="wrap cx museum-browser-frame" data-cx="home">
     <div class="cx-resume" data-cx-resume hidden>
       <p><span class="ui muted">{C.resume_title}</span><b data-cx-resume-title></b></p>
       <a class="cx-btn primary" data-cx-resume-link href={homePath(lang)}>{C.resume_go} <span class="flip" aria-hidden="true">→</span></a>

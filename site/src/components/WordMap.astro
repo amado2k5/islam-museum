@@ -21,7 +21,7 @@ const surahName = (s: number) => {
 };
 ---
 <div class="wordmap" data-wordmap data-slug={map.slug}>
-  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={map.title[lang]} class="wm-svg">
+  <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={map.title[lang]} class="wm-svg">
     {forms.map((f, i) => { const p = pos(i, forms.length, R); return (
       <line x1={CX} y1={CY} x2={p.x} y2={p.y} class="wm-edge" />
     ); })}

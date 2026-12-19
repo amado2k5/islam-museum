@@ -21,7 +21,7 @@ const daily = loadDaily();
 const today = dailyEntry();
 ---
 <BaseLayout lang={lang} title={C.title} description={C.lede} path={`/${lang}/cards/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <h1>{C.title}</h1>
     <p style="font-size:1.25rem;max-width:var(--measure)">{C.lede}</p>
 
@@ -92,7 +92,7 @@ const today = dailyEntry();
 </BaseLayout>
 <style>
 .daily { border: 2px solid #c9a227; border-radius: 14px; padding: 20px 24px; margin: 18px 0 26px;
-  background: #f8f1de; color: #1d3a6e; max-width: 640px; }
+  background: var(--card); color: var(--fg); max-width: 640px; }
 .daily h2 { margin-top: 0; }
 .prompt { font-size: 1.25rem; font-weight: 700; }
 </style>

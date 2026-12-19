@@ -22,7 +22,7 @@ const week = schedule.days.slice(0, 7) as { day: number; rounds: { id: string; l
 const strings = { round: E.dl_round, question: E.dl_question, choice: E.dl_choice, score: E.dl_score, right: E.mc_correct, wrong: E.mc_wrong, copied: E.dl_copied, done: E.dl_done, error: E.dl_error, brand: E.dl_brand, name: E.dl_name };
 ---
 <BaseLayout lang={lang} title={E.dl_title} description={E.dl_lede} path={path}>
-  <div class="wrap edu" style="padding-block:10px 24px">
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px">
     <nav class="ui muted no-print" aria-label="breadcrumb"><a href={`/${lang}/learn/`}>{E.title}</a> › {E.dl_title}</nav>
     <h1>{E.dl_title}</h1>
     <p style="font-size:1.1rem;max-width:var(--measure)">{E.dl_lede}</p>

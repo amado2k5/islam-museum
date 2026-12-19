@@ -2,6 +2,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import ExploreBar from "../../../components/ExploreBar.astro";
+import "../../../styles/museum-art-detail.css";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
 import items from "../../../data/architecture-art.json";
 
@@ -19,13 +20,14 @@ const related = extra.related ?? [];
 ---
 <BaseLayout lang={lang} title={label} description={T.art.disclaimer} path={`/${lang}/art/${item.slug}/`}>
   <PageHeader title={label} lede={groupTitle} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.art.title, href: `/${lang}/art/` }, { label }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px;max-width:1280px">
-    <figure style="margin:0">
+  <div class="wrap museum-browser-frame museum-art-detail">
+    <figure class="museum-art-figure">
       <a href={`/media/architecture-art/${item.slug}.webp`} target="_blank" rel="noopener" aria-label={T.art.open_full}>
-        <img src={`/media/architecture-art/${item.slug}.webp`} alt={item.alt[lang === "ar" || lang === "en" || lang === "ur" || lang === "es" ? lang : "en"] ?? item.alt.ar} width="1280" height="853" style="width:100%;height:auto;border-radius:8px" />
+        <img src={`/media/architecture-art/${item.slug}.webp`} alt={item.alt[lang === "ar" || lang === "en" || lang === "ur" || lang === "es" ? lang : "en"] ?? item.alt.ar} width="1280" height="853" />
       </a>
       <figcaption class="ui muted" style="padding-top:8px">{item.source === "met" ? T.art.badge_met : T.art.badge} · <a href={`/media/architecture-art/${item.slug}.webp`} target="_blank" rel="noopener">{T.art.open_full}</a></figcaption>
     </figure>
+    <div class="museum-art-context">
     {desc && (
       <p class="ui" style="margin-top:20px">
         {desc}
@@ -44,6 +46,7 @@ const related = extra.related ?? [];
     )}
     <p class="panel ui" style="margin-top:20px">{item.source === "met" ? T.art.credit_met : T.art.disclaimer}</p>
     <p class="ui" style="margin-top:16px"><a href={`/${lang}/art/`}>{T.art.back}</a></p>
+    </div>
   </div>
   <ExploreBar lang={lang} />
 </BaseLayout>

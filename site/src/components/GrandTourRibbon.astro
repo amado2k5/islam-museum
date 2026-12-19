@@ -28,8 +28,8 @@ const segs = Array.from({ length: last + 1 }, (_, c) => ({ c, first: stops.find(
   .gt-ribbon li > * { display: flex; align-items: center; justify-content: center; height: 30px; border-radius: 6px; background: var(--panel); color: var(--fg); font-size: .78rem; text-decoration: none; border: 1px solid var(--line); overflow: hidden; white-space: nowrap; }
   .gt-ribbon li.on > * { background: var(--lapis); color: #f9f8f6; border-color: var(--lapis); }
   .gt-ribbon li[aria-current] > * { background: var(--gold); color: #0a2533; border-color: var(--gold); font-weight: 700; }
-  :root[data-theme="dark"] .gt-ribbon li.on > * { background: #e6d5b8; color: #0a2533; border-color: #e6d5b8; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gt-ribbon li.on > * { background: #e6d5b8; color: #0a2533; border-color: #e6d5b8; } }
+  :root[data-theme="dark"] .gt-ribbon li.on > * { background: var(--panel); color: var(--fg); border-color: var(--gold-text); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gt-ribbon li.on > * { background: var(--panel); color: var(--fg); border-color: var(--gold-text); } }
   :root[data-theme="dark"] .gt-ribbon li[aria-current] > * { background: var(--gold); border-color: var(--gold); }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gt-ribbon li[aria-current] > * { background: var(--gold); border-color: var(--gold); } }
   .gt-ribbon a:hover { outline: 1px solid var(--gold); }

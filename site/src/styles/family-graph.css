@@ -1,0 +1,67 @@
+/* Render only at this family’s actual component boundary; see InlineStyles.astro. */
+/* ---- Part 3 C.5: the constellation view ---- */
+.gx-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.gx-form input { font: inherit; padding: .45rem .8rem; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); min-width: 240px; }
+.gx { display: grid; grid-template-columns: 1fr 280px; gap: 16px; align-items: start; }
+.gx-stage { position: relative; background: #0f1a26; border-radius: 16px; overflow: hidden; min-height: 320px; }
+.gx-stage svg { background: radial-gradient(60% 60% at 50% 45%, #14283a 0%, #0f1a26 70%); }
+.gx-edge { fill: none; stroke: #c5a059; stroke-opacity: .5; stroke-width: 1.2; }
+.gx-edge.gx-faint { display: none; stroke: #8fb3e8; stroke-opacity: .22; stroke-width: 1; }
+.gx.show-cross .gx-edge.gx-faint { display: initial; }
+@media (max-width: 720px) { .gx-elabel { display: none; } }
+.gx-elabel { font-size: 11px; fill: #e6d5b8; opacity: .85; font-family: var(--sans); paint-order: stroke; stroke: #0f1a26; stroke-width: 3px; stroke-linejoin: round; }
+html:is([lang="ar"], [lang="ur"]) .gx-elabel { font-family: var(--ar-body); font-size: 12px; }
+.gx-node { cursor: pointer; }
+.gx-node circle { stroke: #f9f8f6; stroke-width: 1.5; }
+.gx-node:hover circle, .gx-node:focus circle, .gx-node.is-active circle { stroke: #ffd77a; stroke-width: 3; }
+.gx-node:focus { outline: none; }
+.gx-node.hop-0 circle { filter: drop-shadow(0 0 14px rgba(197,160,89,.7)); }
+.gx-label { font-size: 13px; fill: #f9f8f6; font-family: var(--sans); paint-order: stroke; stroke: #0f1a26; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+html:is([lang="ar"], [lang="ur"]) .gx-label { font-family: var(--ar-body); font-size: 14px; }
+.gx-centre { font-size: 15px; font-weight: 600; fill: #0a2533; stroke: none; }
+.gx-card { position: absolute; top: 12px; inset-inline-end: 12px; width: min(300px, 70%); background: var(--card); color: var(--fg); border-radius: 12px; padding: 10px 12px; padding-inline-end: 38px; border-inline-start: 4px solid var(--gold); font-size: .9rem; }
+.gx-close { position: absolute; top: 6px; inset-inline-end: 6px; width: 28px; height: 28px; border: 1px solid var(--line); background: transparent; color: inherit; border-radius: 50%; font-size: 1.1rem; line-height: 1; cursor: pointer; padding: 0; }
+.gx-close:hover { background: var(--panel); }
+.gx-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.gx-card .gx-kicker { margin: 0; font-size: .75rem; color: var(--muted); }
+.gx-card .gx-title { margin: 0 0 4px; font-weight: 600; font-size: 1.05rem; }
+.gx-card .muted { color: var(--muted); margin: 0 0 6px; }
+.gx-card .gx-actions { margin: 0; display: flex; gap: 6px; flex-wrap: wrap; }
+.gx-card .chip { background: var(--panel); color: var(--fg); }
+.gx-mini { border: 1px solid var(--line); background: transparent; color: inherit; border-radius: 999px; padding: 1px 9px; font: inherit; font-size: .8rem; cursor: pointer; }
+.gx-status { position: absolute; bottom: 8px; inset-inline-start: 12px; margin: 0; color: #e6d5b8; font-size: .85rem; }
+.gx-side { background: var(--panel); border-radius: 14px; padding: 12px 14px; font-size: .92rem; }
+.gx-legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3px 10px; }
+.gx-legend li { display: flex; align-items: center; gap: 6px; }
+.gx-filter { display: flex; align-items: center; gap: 6px; width: 100%; min-height: 28px; padding: 2px 6px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.gx-filter:hover:not(:disabled) { border-color: var(--line); }
+.gx-filter:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+.gx-filter:disabled { cursor: default; opacity: .45; }
+.gx-filter[aria-pressed="true"] { border-color: var(--gold); background: var(--card); font-weight: 600; }
+.gx-legend.is-filtered .gx-filter[aria-pressed="false"]:not(:disabled) { opacity: .6; }
+.gx-count { margin-inline-start: auto; font-size: .75rem; opacity: .75; }
+.gx-all { margin-top: 8px; }
+.gx-swatch { width: 11px; height: 11px; border-radius: 50%; display: inline-block; background: #7a5c3e; flex: none; }
+.gx-swatch[data-class="person"] { background: #c5a059; } .gx-swatch[data-class="place"] { background: #2a7b88; } .gx-swatch[data-class="event"] { background: #3f6fb5; }
+.gx-swatch[data-class="work"] { background: #9e4a38; } .gx-swatch[data-class="concept"] { background: #1c4e40; } .gx-swatch[data-class="group"] { background: #8e5aa8; }
+.gx-swatch[data-class="polity"] { background: #7a5c3e; } .gx-swatch[data-class="passage"] { background: #335c67; } .gx-swatch[data-class="period"] { background: #8c6d3b; }
+.gx-swatch[data-class="journey"] { background: #1b4958; } .gx-swatch[data-class="building"] { background: #b27b42; } .gx-swatch[data-class="object"] { background: #b65c5c; }
+.gx-swatch[data-class="practice"] { background: #4d8a4f; } .gx-swatch[data-class="source"] { background: #5f5a53; }
+.gx-list { margin: 0; padding-inline-start: 1.2rem; max-height: 420px; overflow: auto; }
+.gx-list li { margin: 0 0 4px; }
+@media (max-width: 900px) { .gx { grid-template-columns: 1fr; } .gx-card { width: min(260px, 80%); } }
+@media (max-width: 480px) {
+  .gx { grid-template-columns: 1fr; }
+}
+
+/* Explore relation labels one node at a time; every original edge/title remains present. */
+.gx-edge.is-active { stroke-opacity: .95; stroke-width: 2; }
+.gx-elabels { pointer-events: none; }
+.gx-card.has-relations { max-block-size: calc(100% - 24px); overflow: auto; }
+.gx-relations { margin-block-start: .6rem; }
+.gx-relations summary { cursor: pointer; min-block-size: 28px; }
+.gx-relations ul { max-block-size: 12rem; overflow: auto; padding-inline-start: 1.2rem; margin-block: .4rem 0; }
+.gx-relations li { margin-block-end: .4rem; overflow-wrap: anywhere; }
+/* RTL font metrics must not give the search field a viewport-wider intrinsic size. */
+.gx-form > span { max-inline-size: 100%; }
+.gx-form input[type="text"] { max-inline-size: 100%; }

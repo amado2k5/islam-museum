@@ -34,7 +34,7 @@ const CONTROVERSIAL = ["sexuality-gender-diversity", "dissent-heresy-freethought
 const controversial = themes.filter((t) => CONTROVERSIAL.includes(t.id) && t.id !== theme.id);
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={fam.label[lang] ?? fam.label.en} path={paged.path}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" style="font-size:.88rem;margin-bottom:14px"><a href={`/${lang}/themes/`} style="color:inherit">{T.themes.title}</a> › {fam.label[lang]}</nav>
     <h1>{theme.label[lang]}</h1>
     <p class="muted ui">{T.themes.family}: {fam.label[lang]} · {items.length} {T.themes.open_count}</p>

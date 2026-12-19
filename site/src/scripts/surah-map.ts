@@ -27,6 +27,15 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
   const playBtn = root.querySelector<HTMLButtonElement>("[data-play]")!;
   const TOTAL = p.total, W = 900;
   const secs = p.sections as SecL[];
+  let cardReturnFocus: SVGGElement | null = null;
+  let keyboardFocus = true;
+  document.addEventListener("keydown", () => { keyboardFocus = true; }, true);
+  const pointerInput = () => { keyboardFocus = false; };
+  if ("PointerEvent" in window) document.addEventListener("pointerdown", pointerInput, true);
+  else {
+    document.addEventListener("mousedown", pointerInput, true);
+    document.addEventListener("touchstart", pointerInput, { capture: true, passive: true });
+  }
   const loc = (n: number) => n.toLocaleString(p.lang === "ar" ? "ar-EG" : p.lang === "ur" ? "ur-PK-u-nu-latn" : "en-GB");
   const el = (tag: string, attrs: Record<string, string | number>, text?: string) => {
     const e = document.createElementNS(NS, tag);
@@ -59,7 +68,11 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
     const t1 = el("text", { x: s._x, y: s._y - 4, "text-anchor": "middle", "font-size": 15, "font-weight": 600 }); t1.textContent = s.t; g.appendChild(t1);
     const t2 = el("text", { x: s._x, y: s._y + 18, "text-anchor": "middle", "font-size": 12, class: "rng" }); t2.textContent = `${loc(s.a)}–${loc(s.b)}`; g.appendChild(t2);
     g.addEventListener("click", (ev) => { ev.stopPropagation(); selectSection(i, true); });
-    g.addEventListener("keydown", (ev) => { const ke = ev as KeyboardEvent; if (ke.key === "Enter" || ke.key === " ") { ev.preventDefault(); selectSection(i, true); } });
+    g.addEventListener("focus", () => { if (keyboardFocus) { stopPlay(); card.hidden = true; revealNode(g); } });
+    g.addEventListener("keydown", (ev) => { const ke = ev as KeyboardEvent; if (ke.key === "Enter" || ke.key === " ") {
+      ev.preventDefault(); selectSection(i, true);
+      card.querySelector<HTMLButtonElement>(".gx-close")?.focus();
+    } });
     gRoot.appendChild(g); s._el = g;
     s._kids.forEach((k) => {
       gRoot.appendChild(el("path", { d: `M${s._x} ${s._y + 32} Q ${s._x} ${k._y - 44}, ${k._x} ${k._y - 20}`, class: "jconn" }));
@@ -100,6 +113,39 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
     vb.y = Math.min(Math.max(cy - vb.h / 2, 0), H - vb.h); applyVB();
   }
 
+  // Reveal the focused node in the existing camera. Keep its axes, paths,
+  // positions and zoom; only widen a view that cannot contain the whole label.
+  function revealNode(node: SVGGElement) {
+    const box = node.getBBox(), pad = 12, a = aspect();
+    const bounds = svg.getBoundingClientRect();
+    const toolbar = root.querySelector<HTMLElement>(".toolbar")!.getBoundingClientRect();
+    const playbar = root.querySelector<HTMLElement>(".playbar")!.getBoundingClientRect();
+    const topPixels = Math.max(0, toolbar.bottom - bounds.top + 8);
+    const bottomPixels = Math.max(0, bounds.bottom - playbar.top + 8);
+    const usableHeight = Math.max(1, bounds.height - topPixels - bottomPixels);
+    vb.w = Math.max(vb.w, box.width + pad * 2, (box.height + pad * 2) * bounds.width / usableHeight);
+    vb.h = vb.w * a;
+    if (box.x < vb.x + pad) vb.x = box.x - pad;
+    else if (box.x + box.width > vb.x + vb.w - pad) vb.x = box.x + box.width - vb.w + pad;
+    const topPad = Math.max(pad, topPixels * vb.h / bounds.height);
+    const bottomPad = Math.max(pad, bottomPixels * vb.h / bounds.height);
+    if (box.y < vb.y + topPad) vb.y = box.y - topPad;
+    else if (box.y + box.height > vb.y + vb.h - bottomPad) vb.y = box.y + box.height - vb.h + bottomPad;
+    applyVB();
+    // SVG focus scrolling varies by browser. Move only the distance needed for
+    // this focused node to clear the sticky header and viewport edges.
+    const visible = node.getBoundingClientRect();
+    const top = Math.max(0, document.querySelector("header.site")?.getBoundingClientRect().bottom || 0) + 8;
+    const bottom = innerHeight - 8;
+    const delta = visible.top < top ? visible.top - top : visible.bottom > bottom ? visible.bottom - bottom : 0;
+    window.scrollBy({ top: delta, behavior: "instant" });
+  }
+  function closeCard(restoreFocus = false) {
+    const back = restoreFocus || card.contains(document.activeElement) ? cardReturnFocus : null;
+    card.hidden = true; cardReturnFocus = null;
+    if (back) { back.focus(); revealNode(back); }
+  }
+
   /* ---------- journey rail ---------- */
   secs.forEach((s, i) => {
     const d = document.createElement("div"); d.className = "rail-seg"; d.title = `${s.t} (${loc(s.a)}–${loc(s.b)})`;
@@ -135,6 +181,9 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
   function showCard(i: number) {
     const s = secs[i], c = p.colors[s.f];
+    // Every opening gets its own visible return target, including pointer,
+    // initial, rail and automatic-journey openings after keyboard use.
+    cardReturnFocus = s._el!;
     card.innerHTML =
       `<button type="button" class="gx-close" aria-label="${esc(p.t.close)}">×</button>` +
       `<p class="gx-kicker"><span style="color:${c}">●</span> ${esc(p.families[s.f])} · ${loc(s.a)}–${loc(s.b)}</p>` +
@@ -142,9 +191,14 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
       (s.kids.length ? `<div class="gx-kids">${s.kids.map((k, j) => `<button type="button" class="kid" data-j="${j}">${esc(k.t)} · ${k.a === k.b ? loc(k.a) : loc(k.a) + "–" + loc(k.b)}</button>`).join("")}</div>` : "") +
       `<div class="gx-nav"><button type="button" data-nav="-1">→ ${esc(p.t.prev)}</button><button type="button" data-nav="1">${esc(p.t.next)} ←</button></div>`;
     card.hidden = false;
-    card.querySelector(".gx-close")!.addEventListener("click", () => { card.hidden = true; });
+    card.querySelector(".gx-close")!.addEventListener("click", () => closeCard(true));
     card.querySelectorAll(".kid").forEach((b) => b.addEventListener("click", () => flashKid(i, secs[i]._kids[+(b as HTMLElement).dataset.j!])));
-    card.querySelectorAll("[data-nav]").forEach((b) => b.addEventListener("click", () => selectSection((i + +(b as HTMLElement).dataset.nav! + secs.length) % secs.length, true)));
+    card.querySelectorAll<HTMLButtonElement>("[data-nav]").forEach((b) => b.addEventListener("click", () => {
+      const direction = b.dataset.nav!, hadFocus = document.activeElement === b;
+      const next = (i + +direction + secs.length) % secs.length;
+      selectSection(next, true);
+      if (hadFocus) card.querySelector<HTMLButtonElement>(`[data-nav="${direction}"]`)?.focus();
+    }));
   }
   function flashKid(i: number, k: KidL) {
     setVerse(k.a);
@@ -153,11 +207,15 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-surahmap]")) {
     void i;
   }
   function selectSection(i: number, focus: boolean) { setVerse(secs[i].a); showCard(i); if (focus) focusAt(450, secs[i]._y, 620); }
-  document.addEventListener("keydown", (e) => { if ((e as KeyboardEvent).key === "Escape") card.hidden = true; });
+  document.addEventListener("keydown", (e) => { if ((e as KeyboardEvent).key === "Escape") closeCard(); });
 
   /* ---------- auto journey ---------- */
   let playTimer: number | null = null;
   function stopPlay() { if (playTimer) { clearInterval(playTimer); playTimer = null; playBtn.classList.remove("on"); playBtn.textContent = "▶ " + p.t.journey; } }
+  // A visitor reading or using the card owns its current content. Keep the
+  // automatic journey running only while no direct card interaction occurs.
+  card.addEventListener("focusin", stopPlay);
+  card.addEventListener("click", stopPlay);
   playBtn.addEventListener("click", () => {
     if (playTimer) { stopPlay(); return; }
     playBtn.classList.add("on"); playBtn.textContent = "⏸ " + p.t.stop;

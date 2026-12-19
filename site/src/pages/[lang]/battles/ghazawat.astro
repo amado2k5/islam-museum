@@ -19,7 +19,7 @@ const searchText = (n: any) => [n.label.ar, n.label.en, n.label.ur].filter(Boole
 const status = fmt(B.status_ghazawat, { ghazwa: num(ghazawat.length, lang), sariya: num(saraya.length, lang) });
 ---
 <BaseLayout lang={lang} title={`${B.ghazawat_title} — ${B.title}`} description={B.lede} path={`/${lang}/battles/ghazawat/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/battles/`}>{B.title}</a> › {B.ghazawat_title}</nav>
     <div data-pagefind-body>
       <h1>{B.ghazawat_title}</h1>

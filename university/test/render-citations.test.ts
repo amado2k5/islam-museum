@@ -26,3 +26,16 @@ describe("citations inside structured lesson blocks", () => {
     expect(html).not.toContain('href="#src-example"');
   });
 });
+
+
+describe("lesson fragment preservation", () => {
+  it("keeps the first legacy heading fragment and gives repeated Arabic headings distinct outline targets", () => {
+    const result = renderLesson({ parsed: { meta: {}, sections: [
+      { title: "Learn", parts: [{ md: "### عنوان\n\nText" }] },
+      { title: "Summary", parts: [{ md: "### عنوان\n\nMore text" }] },
+    ] } }, (key: string) => key);
+    const ids = result.outline.flatMap((section: { sub: { id: string }[] }) => section.sub.map((h) => h.id));
+    expect(ids).toEqual(["h-x-1", "h-x-1-2"]);
+    for (const id of ids) expect(result.html.split(`id="${id}"`)).toHaveLength(2);
+  });
+});

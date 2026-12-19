@@ -28,7 +28,7 @@ const converted = stops.some((s) => dateLine(s).includes("†"));
       <p class="gt-go"><a class="btn btn-gold" href={stopHref(lang, stops[0])}>{G.begin} <span class="flip" aria-hidden="true">→</span></a> <a class="btn btn-line" href={stopHref(lang, stops[0])} data-gt-resume hidden>{G.resume}</a></p>
     </PageHeader>
   </div>
-  <div class="wrap gt" data-pagefind-ignore>
+  <div class="wrap gt museum-browser-frame" data-pagefind-ignore>
     <div class="gt-ctl ui" data-gt-ctl hidden>
       <button type="button" class="chip" data-gt-earlier><span class="flip" aria-hidden="true">←</span> {G.earlier}</button>
       <output class="gt-now" data-gt-now aria-live="polite"></output>

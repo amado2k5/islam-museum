@@ -51,7 +51,7 @@ const firstDisputed = chain.findIndex((l) => !l.agreed);
 const lastDisputed = chain.map((l, i) => (!l.agreed ? i : -1)).reduce((a, b) => Math.max(a, b), -1);
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={N.lede} path={paged.path}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <p class="ui" style="display:inline-flex;align-items:center;gap:10px;background:var(--panel);border-radius:999px;padding:8px 16px;margin:0 0 1rem"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>{N.badge}</p>
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {N.title}</nav>
     <div data-pagefind-body={paged.landing || undefined}>
@@ -103,7 +103,7 @@ const lastDisputed = chain.map((l, i) => (!l.agreed ? i : -1)).reduce((a, b) => 
           <section data-ansab-section aria-labelledby={`t-${s.id}`} style="margin:1.4rem 0">
             <h3 id={`t-${s.id}`} style="font-size:1.1rem;margin:0 0 .2rem">{N.sections[s.id]?.title ?? s.id}</h3>
             <p class="muted" style="max-width:var(--measure);margin:0 0 .6rem">{N.sections[s.id]?.desc}</p>
-            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">
+            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px">
               {s.items.map((i) => (
                 <li data-ansab-row data-search={searchText(i)} class="panel" style="padding:14px 16px">
                   <a href={`/${lang}/ansab/${slugOf(i)}/`} style="font-weight:600">{label(i.node)}</a><DraftMark lang={lang} node={i.node} />
@@ -129,7 +129,7 @@ const lastDisputed = chain.map((l, i) => (!l.agreed ? i : -1)).reduce((a, b) => 
         return (
           <section aria-labelledby={`t-${s.id}`} style="margin:1.2rem 0" data-pagefind-ignore>
             <h3 id={`t-${s.id}`} style="font-size:1.05rem;margin:0 0 .5rem">{N.corpora[c].title} · {num(s.total, lang)}</h3>
-            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px">
+            <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px">
               {items.map((i) => (
                 <li class="panel" style="padding:12px 14px">
                   <a href={`/${lang}/passage/${i.node.slug ?? i.node.id.split("/")[1]}/`} style="font-weight:600">{i.node.label?.[lang] ?? i.node.label?.en ?? i.node.id}</a>

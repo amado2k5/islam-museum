@@ -12,7 +12,11 @@ The public name is **Open Islamic Education**. The address says "university", bu
 
 - `data/work/quran-source/` (the frozen Tanzil text: lessons name a verse by number, the build prints the text, nobody types it)
 - `data/passage/` (verified wording of hadith and other passages, by record id)
-- nothing else. The museum's site, scripts and data model do not depend on this folder, and this folder does not import the museum's code.
+- `shared/page-tools/` (the optional fullscreen/share/local-capture utilities, bundled into this app's own assets and offline packs; see its README for generated-source ownership).
+
+No other product is built or deployed by these workflows. The shared utility module reads no learner
+progress or preferences, and makes no runtime request to another product. Existing lesson Focus,
+Explorer fullscreen, print styles and local exports remain available.
 
 ## Commands
 
@@ -64,9 +68,19 @@ test/
 
 ## How a page is made
 
+For UI maintenance, read the [interface engineering guide](../docs/engineering/museum-interface.md).
+Appearance tokens belong in `src/styles/app.css`, the native theme selector in
+`tools/lib/pages.mjs` and `src/client/main.ts`, and its labels in all seven
+`src/i18n/` dictionaries. Preserve System, Light, Dark, White and Sepia choices.
+The prepaint reader and `src/client/store.ts` must agree on recovery preferences;
+`test/store.test.ts` covers transaction completion, reset, import, unavailable
+storage and the optional `oie-pending` journal. Real immediate-reload browser
+checks supplement those tests. Keep course prose and source passages in their
+existing editorial locations, independently of visual changes.
+
 `tools/build.mjs` reads the curriculum and writes plain HTML to `dist/`. Every page reads without scripts: the lesson text, the passages, the answers to exercises (folded), the explorer as a table. Scripts add the learner's record, the interactive exercises, the highlighting in the explorer and the labs.
 
-Interface text is in seven languages (ar, en, ur, fr, es, tr, id). Course texts are in English first, with Arabic titles and Arabic source passages; lesson pages exist under `/en/` and the other languages link to them, marked as English.
+Interface text is in seven languages (ar, en, ur, fr, es, tr, id). Every written lesson has a route in each interface language, so menus, outlines and navigation retain the reader's locale. Instructional text remains English until translated, with the appropriate English marker; Arabic titles and source passages retain their own language.
 
 ## Rules that bind every change
 

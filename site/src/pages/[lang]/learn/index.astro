@@ -19,7 +19,7 @@ const stamps = viewStamps(lang);
 const doorHref = (b: (typeof bands)[number]) => (b.wing === "shabab" ? `/${lang}/shabab/` : b.hub);
 ---
 <BaseLayout lang={lang} title={E.title} description={E.lede} path={`/${lang}/learn/`}>
-  <div class="wrap edu" style="padding-block:10px 24px" data-pagefind-ignore>
+  <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px" data-pagefind-ignore>
     <section class="edu-hero">
       <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{T.nav.learn}</p>
       <h1>{E.title}</h1>

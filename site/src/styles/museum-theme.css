@@ -2,8 +2,8 @@
    Gold is decorative only on light grounds (2.3:1); text that is gold uses --gold-text, which passes AA on ivory and sand. ---- */
 :root {
   --ivory: #f9f8f6; --ink: #1a1a1a; --lapis: #0a2533; --teal: #113f4e; --gold: #c5a059; --sand: #e6d5b8;
-  --bg: var(--ivory); --fg: var(--ink); --panel: var(--sand); --muted: #4a4a4a; --line: rgba(10, 37, 51, 0.16);
-  --card: #ffffff; --rule: #e6d5b8;
+  --bg: #f4f0e8; --fg: #182629; --panel: #e7e0d4; --muted: #4f5b5b; --line: rgba(24, 38, 41, 0.18);
+  --card: #fffdf8; --rule: #d9cfbb;
   --link: var(--teal); --accent: var(--gold); --gold-text: #654a15; --focus: #0a2533;
   --hero-bg: linear-gradient(160deg, #0a2533 0%, #113f4e 100%);
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -17,14 +17,32 @@
   --wing-words: #2d3748; --wing-living: #2a7b88; --wing-today: #335c67; --wing-made: #c5a059;
 }
 :root[data-theme="dark"] {
-  --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-  --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-  --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
+  --bg: #0b1115; --fg: #cbd5d7; --panel: #1a2a32; --muted: #a5b5bc; --line: #344a54;
+  --card: #111c22; --rule: #344a54;
+  --link: #a1cbd0; --focus: #d4bc89; --gold-text: #ccb17a; color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-    --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-    --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
+    --bg: #0b1115; --fg: #cbd5d7; --panel: #1a2a32; --muted: #a5b5bc; --line: #344a54;
+    --card: #111c22; --rule: #344a54;
+    --link: #a1cbd0; --focus: #d4bc89; --gold-text: #ccb17a; color-scheme: dark;
   }
+}
+
+/* White preserves the existing binary light/dark contract, including standalone galleries. */
+:root[data-theme="light"][data-surface="white"] { --bg: #fff; --card: #fff; --panel: #f4f4f1; --rule: #dddcd5; --line: #0a25332e; }
+:root[data-contrast="high"][data-theme], :root[data-contrast="high"] { --muted: var(--fg); --line: var(--fg); --edge: var(--fg); }
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Surfaces whose historical light styling used literal paper colors. Keep the
+   low-light pairing in both explicit and system dark modes, never in print. */
+@media screen {
+  :root[data-theme="dark"] .page-banner .author-chip.shia { background: #34262c; color: #e4aaa7; border-color: #ad7775; }
+  :root[data-theme="dark"] .page-banner .author-chip.shia .sect { color: #d3b778; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .page-banner .author-chip.shia { background: #34262c; color: #e4aaa7; border-color: #ad7775; }
+  :root:not([data-theme="light"]) .page-banner .author-chip.shia .sect { color: #d3b778; }
 }

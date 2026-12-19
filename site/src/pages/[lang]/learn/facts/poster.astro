@@ -17,7 +17,7 @@ const fact = factOfWeek();
 const v = fact ? viewFact(fact, lang) : null;
 ---
 <BaseLayout lang={lang} title={E.fc_poster_title} description={E.fc_poster_note} path={path} noindex={true}>
-  <div class="wrap edu fcp" style="padding-block:10px 24px">
+  <div class="wrap edu fcp museum-browser-frame" style="padding-block:10px 24px">
     <p class="ui no-print"><a href={`/${lang}/learn/facts/`}><span class="flip" aria-hidden="true">←</span> {E.fc_title}</a> · <button type="button" class="chip" style="border:1px solid var(--gold);cursor:pointer" onclick="window.print()">{E.tp_print}</button></p>
     {v && (
       <section class="fcp-sheet">
@@ -31,7 +31,7 @@ const v = fact ? viewFact(fact, lang) : null;
   </div>
   <style is:inline>
     .fcp .fcp-sheet { border: 2px solid var(--gold); border-radius: 18px; padding: 26px; max-width: 46rem; background: var(--panel); text-align: center; }
-    .fcp .fcp-tag { margin: 0 0 .8rem; font-size: 1.3rem; font-weight: 800; color: var(--gold); }
+    .fcp .fcp-tag { margin: 0 0 .8rem; font-size: 1.3rem; font-weight: 800; color: var(--gold-text); }
     .fcp .fcp-fact { font-size: 1.9rem; line-height: 1.6; margin: 0 0 .8rem; }
     .fcp .fcp-entity { font-size: 1rem; margin: 0 0 .4rem; }
     .fcp .qr-block { justify-content: center; }

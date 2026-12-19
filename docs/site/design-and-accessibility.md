@@ -1,16 +1,18 @@
 # Design and accessibility rules
 
-These rules keep the existing design system (ivory, ink, gold, lapis; Amiri display and Noto Naskh Arabic body; soft-tint cards with accent bars; intentional dark mode) and make it meet WCAG 2.2 AA. They are not a redesign. When you add UI, use the tokens and classes below rather than inline colours.
+These rules govern the museum's ivory, ink, gold and lapis identity, readable Arabic typography and WCAG 2.2 AA target. Read the [Museum Without Walls interface guide](../engineering/museum-interface.md) for composition, ownership, appearance and regression contracts. When adding UI, use semantic tokens and the appropriate component or family stylesheet.
 
-## Colour tokens (`site/src/styles/global.css`)
+## Colour tokens (`site/src/styles/museum-theme.css`)
 
-| Token | Light | Dark | Use for |
-|---|---|---|---|
-| `--gold` | `#b8932f` | same | **decorative only**: borders, accent bars, hover outlines, the depth-dial selection ring. |
-| `--gold-text` | `#6e5414` | `#b8932f` | **any text in gold**. Light value is 6.45:1 on ivory `#f7f3ea` and 5.24:1 on sand `#e6dcc6`. |
-| `--muted` | `#5f5a53` | `#bdb7ac` | secondary text. Dark value is 8.97:1 on `#17171a` and 6.78:1 on the dark panel `#22232a`. |
-| `--fg`, `--bg`, `--panel` | ink / ivory / sand | `#ede8dd` / `#17171a` / `#22232a` | body text, page, panels. |
-| `--link`, `--focus` | lapis | `#8fb3e8` / `#b9d2ff` | links and focus rings. |
+| Token | Use for |
+|---|---|
+| `--gold` | **Decorative only**: borders, accent bars and selection details. |
+| `--gold-text` | Gold-colored text, with its separate light and dark values. |
+| `--muted` | Secondary text; it still needs readable contrast on its actual surface. |
+| `--fg`, `--bg`, `--panel`, `--card` | Body text, page, inset panels and reading/control surfaces. |
+| `--link`, `--focus` | Links and focus rings. |
+
+The stylesheet is the authority for exact values. Check Light, Dark, White and System Dark independently: White uses `data-theme="light" data-surface="white"`; dark surfaces and controls must remain subdued. Foreground and background appearance changes happen together, without a color fade that briefly loses contrast.
 
 Rule: **never put `--gold` on text.** Check any new text colour against its background. The target is 4.5:1 for body and small text, and 3:1 for large text and UI borders. Compute the ratio; do not judge by eye.
 
@@ -18,7 +20,7 @@ Rule: **never put `--gold` on text.** Check any new text colour against its back
 
 - Arabic is the default and primary script (`html[lang="ar"]`). Body is Noto Naskh Arabic; headings and `.display` use Amiri.
 - **Letter-spacing and uppercase are for Latin text only.** Arabic letters must join, and tracking breaks the joins. `html[lang="ar"] .eyebrow` resets tracking to 0, and `.kicker` resets it under `lang="ar"` as well. Do not add `letter-spacing` to any element that can contain Arabic.
-- Do not set `letter-spacing` inline in templates. Put styles in `global.css`.
+- Do not set `letter-spacing` inline in templates. Put it in the owning stylesheet and scope it to scripts that support tracking; see the family-style boundary in the interface guide.
 
 ## Headings and cards
 
@@ -38,18 +40,18 @@ Rules:
 
 ## Header, navigation and the phone menu
 
-- Above 720px the 14 nav links sit in one wrapping row under the header.
-- At 720px and below, the list collapses behind a real `<button id="menu-btn">` labelled "القائمة". It sets `aria-expanded`. Escape closes it and returns focus to the button; opening moves focus to the first link.
-- The search pill and the theme toggle always stay visible outside the menu.
+- Above 1100px, with more than 500px of viewport height, the museum navigation uses a wrapping row beneath the header tools.
+- At 1100px and below, or at 500px height and below, enhanced navigation collapses behind the native `<button id="menu-btn">`. It sets `aria-expanded`. Escape closes it and returns focus to the button; opening moves focus into the navigation. Menu height uses the space actually available, including native zoom.
+- Appearance, language, programme links and page tools move into compact navigation. The homepage keeps one visible search form; inner pages keep the search shortcut.
 - The collapse needs JavaScript, so it is gated on `html.js`. The class is added by the first inline script in `BaseLayout.astro`. Without JS the nav is simply visible.
 - The decorative `·` separator inside the nav is `aria-hidden` and is hidden in the phone menu.
-- The sticky bar wraps to different heights as labels and viewports change, so in-page jumps must not assume one height: `shell.js` measures the header and any secondary sticky bar (the world index, a course lesson's steps) and sets the root's `scroll-padding-top` to their bottom plus the 2rem gap, keeping anchor targets, `scrollIntoView()` and keyboard focus below the bars (WCAG 2.2 2.4.11). It also exposes `--topbar-h` and `--subnav-h` so those page-level bars stick at the measured height instead of a hard-coded top.
+- The sticky bar wraps as labels and viewports change, so in-page jumps must not assume one height. `site/src/shell/shell.js` measures the header and secondary sticky bars and sets `scroll-padding-top` to their bottom plus a 1rem gap. It exposes `--topbar-h` and `--subnav-h` for those bars. Without JavaScript, the museum header stays in normal flow so it cannot obscure native fragment headings. Keep the header above fixed record toolbars when compact menus open.
 
 If you add a nav item, add it to `WINGS` or the explicit list in `BaseLayout.astro`. Keep the list short, or the phone menu gets long.
 
 ## Disclosure (`<details>`)
 
-The native marker (a triangle) pointed the wrong way in RTL and appeared as a stray ◀. `global.css` hides it and shows `+`, or `−` when open. New `<details>` blocks use the same styling; do not add a custom marker per page.
+Shared disclosures use the existing `+`/`−` styling; the whole-museum entrance uses its established vertical chevron. Reuse the owning component's marker and native `<details>` behavior. A `<summary>` must not contain another interactive control or link; keep credit links and other actions in its revealed content.
 
 ## Phone width (390px is the reference)
 
@@ -61,7 +63,7 @@ The native marker (a triangle) pointed the wrong way in RTL and appeared as a st
 
 Tokens switch in `:root[data-theme="dark"]` and under `prefers-color-scheme` when no theme is stored. When you add a colour, add its dark value to both dark blocks.
 
-The theme toggle's accessible name names the action: "تبديل الوضع الفاتح" while the dark theme shows, "تبديل الوضع الداكن" otherwise. It is synced on every load and after each click (`BaseLayout.astro`).
+The theme toggle's accessible name names its action. The shared shell synchronizes it on load and after changes; the prepaint reader in `BaseLayout.astro` must agree with those preference keys. The standalone gallery and independent education applications have their own readers, documented in the interface guide.
 
 ## Visual anchors
 

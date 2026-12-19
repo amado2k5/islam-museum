@@ -14,7 +14,7 @@ const T = ui(lang);
 <BaseLayout lang={lang} title={T.browse.title} description={T.browse.lede} path={`/${lang}/browse/`}>
   <DoorTransition slot="head" />
   <PageHeader title={T.browse.title} lede={T.browse.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.browse.title }]} crumbsLabel={T.entity.breadcrumb} />
-  <div class="wrap" style="padding-block:24px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:24px 20px">
     <ul class="grid-cards">
       {BROWSE_CLASSES.map((c) => (
         <li><a class="card" href={`/${lang}/browse/${browseSegment(c)}/`}><h2 class="card-title">{T.class[c]}</h2><span>{num(countOf(c), lang)} {T.browse.count}</span></a></li>

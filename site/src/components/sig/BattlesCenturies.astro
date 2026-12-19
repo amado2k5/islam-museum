@@ -36,7 +36,7 @@ const ariaOf = (b: (typeof bins)[number]) => `${centuryName(b)}, ${beginsText(b)
     {KIND_FAMILIES.map((f) => <li><i class={`sg-bc-sw ${f.id}`} aria-hidden="true"></i>{famLabel(f.id)}</li>)}
   </ul>
   <div class="sg-bc-chart" data-sg-bc-chart>
-    <ol class="sg-bc-cols" role="group" aria-label={V.cent_group}>
+    <ol class="sg-bc-cols" role="list" aria-label={V.cent_group}>
       {bins.map((b) => (
         <li>
           <button type="button" class="sg-bc-col" data-c={b.century} aria-label={ariaOf(b)}>

@@ -31,7 +31,7 @@ const total = renderedHeadline("numbers", sections);
 const status = fmt(G.status, { n: num(total, lang), s: num(sections.length, lang) });
 ---
 <BaseLayout lang={lang} title={pagedTitle} description={G.lede} path={paged.path}>
-  <div class="wrap nb-page" style="padding-block:2rem">
+  <div class="wrap nb-page museum-browser-frame" style="padding-block:2rem">
     <header style="max-width:var(--measure)">
       <p class="ui muted" style="margin:0 0 .3rem">{G.badge}</p>
       <h1 style="margin:.1rem 0 .4rem">{pagedTitle}</h1>

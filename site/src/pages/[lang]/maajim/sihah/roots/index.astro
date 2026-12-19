@@ -30,7 +30,7 @@ const groups = new Map<string, Row[]>();
 for (const r of rows) { const g = [...base(r.root)][0]; if (!groups.has(g)) groups.set(g, []); groups.get(g)!.push(r); }
 ---
 <BaseLayout lang={lang} title={M.roots_title} description={M.roots_lede} path={`/${lang}/maajim/sihah/roots/`}>
-  <div class="wrap" style="padding-block:10px 20px">
+  <div class="wrap museum-browser-frame" style="padding-block:10px 20px">
     <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem"><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/maajim/`}>{M.title}</a> › <a href={`/${lang}/maajim/sihah/`}>{M.sihah_title}</a> › {M.roots_title}</nav>
     <div data-pagefind-body>
       <h1>{M.roots_title}</h1>
