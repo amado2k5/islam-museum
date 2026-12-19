@@ -97,7 +97,7 @@ export const INTRO_CSS =
   "html[data-intro]{overflow-anchor:none}" +
   'html[data-intro]:not([data-intro-open])::before{content:"";position:fixed;inset:0;z-index:2147482000;background:#0a2533}' +
   // The replay link needs scripts, and is not offered where the intro itself would not play. The second rule names the
-  // shortcut row so that it out-ranks that row's own `.arrival-shortcuts > a { display: inline-flex }`.
+  // row under the search field so that it out-ranks that row's own `.arrival-invitations a { display: inline-flex }`.
   'html:not(.js) .intro-replay,html:is([data-effects="reduced"],[data-motion="reduce"],[data-contrast="high"],[data-view="tv"]) .intro-replay{display:none}' +
-  "@media (prefers-reduced-motion:reduce),(forced-colors:active){.arrival-shortcuts>.intro-replay{display:none}}" +
+  "@media (prefers-reduced-motion:reduce),(forced-colors:active){.arrival-invitations>.intro-replay{display:none}}" +
   "@media print{html[data-intro] body::before,html[data-intro]::before,html[data-intro]::after{display:none!important}html[data-intro] body{position:static}}";

@@ -3,6 +3,7 @@
 // native scrolling scene; no route, reading mode or explorer is replaced.
 import { ui, type Lang } from "../lib/i18n";
 import { viewpointPath } from "../lib/viewpoints";
+import { introReplayLabel } from "../lib/museum-intro";
 import ViewpointArcade from "./ViewpointArcade.astro";
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang), M = T.museum;
@@ -22,6 +23,7 @@ const T = ui(lang), M = T.museum;
       <div class="arrival-invitations ui">
         <a href={viewpointPath(lang, "curious")}>{M.first_visit} <span aria-hidden="true" class="flip">→</span></a>
         <a href={`/${lang}/today/`}>{T.today.on_this_day}</a>
+        <a class="intro-replay" href={`/${lang}/?intro=play`} rel="nofollow">{introReplayLabel(lang)} <span aria-hidden="true">↻</span></a>
       </div>
       </div>
     </div>

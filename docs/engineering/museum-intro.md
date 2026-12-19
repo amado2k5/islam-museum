@@ -23,7 +23,10 @@ to add a scene. The founder asked for it on 18 December 2026; the plan and the r
 - **Arriving.** When the intro ends the homepage is already in place under it, at its entrance. It stays there while
   the reader's leftover scrolling runs out, and starts to move only after a pause, so the entrance is seen. This is
   done with layout (the page is stuck to the top of the window for a stretch of scroll), not by catching the wheel.
-- **Replay.** The entrance has a "Replay the intro" link, which plays the next one.
+- **Replay.** A "Replay the intro" link sits with the two small links under the entrance's search field
+  (`.arrival-invitations` in `MuseumArrival.astro`) and plays the next one. It is deliberately not in the entrance's
+  bottom row of shortcuts: that row and the onward cue share one line of a 1280 px window, and in four of the seven
+  languages there is no room left on it (see "What else changed" below).
 - **Without scripts** nothing changes: the homepage is the homepage.
 
 ## How it is built
@@ -138,3 +141,59 @@ stages), `field.js` (walking forward), `garden.js` (pulling back).
 - By hand or with a browser script: play each scene at a desktop and a phone size, in English and Arabic; scroll to
   the end and check the homepage is at its top; both Skip buttons and Escape; a refresh shows a different scene.
 - `?intro=<id>` on a homepage address plays that scene (for checking); `?intro=0` turns the intro off for that load.
+
+## What else changed with the intros (19 December 2026)
+
+Running the repository's own checks on the finished build turned up defects outside the intro. Each was fixed where
+it lives, in the same pull request, because the checks could not pass otherwise.
+
+| Where | What was wrong | What changed |
+|---|---|---|
+| `scripts/check-site.ts` | The check that the homepage links to the "Curious about Islam" door from its header, main content and footer looked for a `<footer>` element. Since the redesign the homepage's footer is the resource directory, `<nav id="museum-footer">` (or `<footer id="museum-footer">`), so the check reported the link missing and the build job of every pull request stopped there. Later steps of that job (the accessibility scan, the browser regressions, Lighthouse) therefore did not run on the redesigned homepage. | The check reads the block with `id="museum-footer"`, matching its closing tag by depth. It still fails when the link is missing. |
+| `site/src/styles/family-landing.css` | On the "featured" card in each wing of the homepage, the summary (`.feat-s`) used the muted ink on a card tinted with the wing's colour: 4.2 to 4.5 to 1 in the light theme, under the 4.5 to 1 that small text needs. `npm run axe` reported it as five serious violations (English, French, Spanish, Turkish, Indonesian). | `.wing .feat .feat-s` mixes the muted ink toward the foreground (`color-mix(in srgb, var(--muted) 65%, var(--fg))`): 5.6 to 1 or better on every wing tint, and still quieter than the card's title. Checked in seven languages, light and dark. |
+| `site/src/styles/museum-sequence.css` | In French and Turkish the entrance's shortcut row and the onward cue beside it needed 13 to 20 px more than a 1280 px window gives. The cue dropped to a second line and the entrance was 2 px taller than one screen, which the browser regression `first_scene_search_ten_doors_and_onward_cue_fit_standard_desktop` reports. | The row's column gap is 1.3rem (it was 1.8rem). The entrance is 608 px tall in all seven languages at 1280 by 720. |
+| `MuseumArrival.astro`, `Landing.astro` | The replay link was first added to that same shortcut row. It fitted in Arabic, English and Urdu, and pushed the cue onto a second line in Spanish and Indonesian (and would have in French and Turkish). | The link moved under the search field, where a third small link fits on one line at 1280 px in every language. Below about 1024 px that row wraps to two lines. |
+
+Both style sheets are imported by `Landing.astro` only, so these edits change the seven homepages and nothing else.
+The pull request still carries the shell-impact label, because the label is decided by path and every file under
+`site/src/styles` counts.
+
+### What was run, and what it showed
+
+On the branch, against a sample build served with the production headers:
+
+- `npm run validate`, `npm test` (99 files, 34,544 tests), `SAMPLE_BUILD=1 npm run build` with `check:site`,
+  `check:weight` and the books check, `npm run check:static`: all pass.
+- `scripts/museum-intro.test.ts`: 98 tests.
+- Every scene played at a desktop and a phone size: captions complete and inside the window, 16.7 ms median frame,
+  no blur filters, no console or content-policy errors, no accessibility violations inside the stage (axe, 30 scenes,
+  English at desktop size and Arabic at phone size).
+- Arrival: no intro without scripts, with reduced motion, forced colours, the television view, an automated browser,
+  a crawler's user agent, a very short window, `?intro=0`, a link to an anchor, or on arriving from inside the museum;
+  14 arrivals in a row never repeated a scene; a fast scroll past the end left the homepage at its top.
+- `npm run axe`: five serious violations before the contrast fix above, none on the homepages after it.
+- `tools/site-audit/browser-regressions.mjs`: 88 cases, 15 failed before the fixes above. Twelve were the entrance
+  fit (French, Spanish, Turkish, Indonesian in three themes), now fixed. Three are listed below.
+
+### Known failures that this change did not cause and did not fix
+
+- `timeline-contrast-en-light` and `timeline-contrast-ar-light` (`every_cover_text_style_has_a_conservative_contrast_bound`):
+  on `/time-browser/` the lowest conservative contrast of text over a cover card is 4.44 to 1, against 4.5 to 1.
+- `native-print-full-sequence`: the check expects three promotions inside `#museum-learning` (`dvf`, `unf`, `scf`),
+  hidden in print. The homepage has `unf` and `scf` there; `dvf` is on the page but no longer inside that scene. The
+  second failing check in that case (`print_removes_viewport_spacing_and_motion_without_hiding_sections`) follows from
+  the first.
+- Lighthouse was not run locally. The budget loads the Arabic, English and Urdu homepages as an ordinary visitor
+  would see them, so it measures an intro's first frame. If the performance score falls under the budget, make the
+  first frame cheaper; do not hide the intro from the measurement.
+
+## Promotional videos
+
+Thirty-four short vertical videos (30 seconds, 1080 by 1920) were recorded from the built site for the museum's
+social channels: one per intro, each followed by a scroll through the homepage, with Arabic captions in a different
+dialect per video; and four about the school and the university, in English and in formal Arabic.
+
+- The videos are not part of the repository or the site. They are recorded with a headless browser driven by a
+  virtual clock, in the light theme, and encoded with ffmpeg.
+- Video is hosted on YouTube. The museum links to it and stores no video files on its servers, so no video file,
+  poster frame or player script is added to `site/` for them.

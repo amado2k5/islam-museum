@@ -174,7 +174,9 @@ official logo is not redrawn or filtered. Captions are real text.
 | File | Change |
 |---|---|
 | `site/src/components/MuseumIntro.astro` | New. The head decision script, the first-paint cover styles and the localized data block. Mounted from `Landing.astro`. |
-| `site/src/components/Landing.astro` | Mount the component in the `head` slot; add the replay link to the entrance shortcuts. |
+| `site/src/components/Landing.astro` | Mount the component in the `head` slot. |
+| `site/src/components/MuseumArrival.astro` | The replay link, under the entrance's search field. |
+| `scripts/check-site.ts`, `site/src/styles/family-landing.css`, `site/src/styles/museum-sequence.css` | Repairs found while checking: the homepage-footer build check, the contrast of the featured cards, and the entrance's fit in French and Turkish. See `museum-intro.md`. |
 | `site/src/data/museum-intro.json` | New. Interface words for the intro in all seven languages. |
 | `site/public/shell/intro/core.js`, `intro.css`, `<id>.js` × 30 | New. Engine and art kit, styles, and one scene per intro. |
 | `site/src/lib/museum-intro.ts`, `museum-intro-head.js` | New. The words for each language, the first-paint rules, and the script that picks an intro before first paint. |

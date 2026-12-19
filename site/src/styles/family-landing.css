@@ -40,6 +40,10 @@
 html[lang="en"] .feat-k { letter-spacing: .04em; text-transform: uppercase; }
 .wing .feat-l { display: block; font-size: 1rem; margin: .15rem 0; line-height: 1.45; color: var(--fg); }
 .feat-s { display: block; font-size: .85rem; color: var(--muted); line-height: 1.55; }
+/* On the tinted featured card the muted ink alone measured 4.2 to 4.5:1 in axe (19 December 2026), under the 4.5:1 that
+   small text needs. Mixing it toward the foreground keeps the summary quieter than its title and clears the bar on every
+   wing tint (5.6:1 or better in the light theme). A browser without color-mix keeps the rule above. */
+.wing .feat .feat-s { color: color-mix(in srgb, var(--muted) 65%, var(--fg)); }
 .last-upd { text-align: center; font-size: .85rem; margin: 1.5rem 0 2rem; }
 .xgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; list-style: none; margin: 0; padding: 0; }
 .xcard { display: grid; grid-template-columns: 150px 1fr; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }

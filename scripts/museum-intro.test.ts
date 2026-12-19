@@ -175,7 +175,8 @@ describe("the homepage wiring", () => {
   it("mounts the intro on the homepage only, with a replay link, and reserves its room in plain CSS", () => {
     const landing = read("site/src/components/Landing.astro");
     expect(landing).toContain("<MuseumIntro {lang} />");
-    expect(landing).toContain('class="intro-replay"');
+    expect(landing).toContain("<MuseumArrival {lang} />");
+    expect(read("site/src/components/MuseumArrival.astro")).toContain('class="intro-replay"');
     expect(read("site/src/layouts/BaseLayout.astro"), "no shared layout carries the intro").not.toMatch(/museum-intro|MuseumIntro/);
     expect(INTRO_CSS).toContain("html[data-intro] body::before");
     expect(INTRO_CSS).toContain("position:sticky");
@@ -183,13 +184,19 @@ describe("the homepage wiring", () => {
     expect(INTRO_CSS).not.toMatch(/url\(|@import/);
   });
 
-  it("hides the replay link wherever the intro would not play, and out-ranks the shortcut row's own display rule", () => {
-    const row = read("site/src/styles/museum-sequence.css").match(/\.arrival-shortcuts > a \{[^}]*\}/)?.[0] ?? "";
-    expect(row, "the shortcut row still sets its links' display").toMatch(/display:\s*inline-flex/);
-    // `.arrival-shortcuts > a` weighs one class and one element; the hide rules must weigh more than that.
-    expect(INTRO_CSS).toContain("@media (prefers-reduced-motion:reduce),(forced-colors:active){.arrival-shortcuts>.intro-replay{display:none}}");
+  it("hides the replay link wherever the intro would not play, and out-ranks its row's own display rule", () => {
+    const row = read("site/src/styles/museum-arrival.css").match(/\.arrival-invitations a \{[^}]*\}/)?.[0] ?? "";
+    expect(row, "the row under the search field still sets its links' display").toMatch(/display:\s*inline-flex/);
+    // `.arrival-invitations a` weighs one class and one element; the hide rules must weigh more than that.
+    expect(INTRO_CSS).toContain("@media (prefers-reduced-motion:reduce),(forced-colors:active){.arrival-invitations>.intro-replay{display:none}}");
     expect(INTRO_CSS).toContain('html:not(.js) .intro-replay,html:is([data-effects="reduced"],[data-motion="reduce"],[data-contrast="high"],[data-view="tv"]) .intro-replay{display:none}');
-    expect(read("site/src/components/Landing.astro")).toMatch(/<nav slot="wayfinding" class="arrival-shortcuts ui"[^>]*>(?:\s*<a [^\n]*\n)*\s*<a class="intro-replay"/);
+    expect(read("site/src/components/MuseumArrival.astro")).toMatch(/<div class="arrival-invitations ui">(?:\s*<a [^\n]*\n)*\s*<a class="intro-replay"/);
+  });
+
+  it("keeps the replay link out of the entrance's bottom row, which has no room for it at 1280 px in four languages", () => {
+    const nav = read("site/src/components/Landing.astro").match(/<nav slot="wayfinding"[\s\S]*?<\/nav>/)?.[0] ?? "";
+    expect(nav).toContain("arrival-shortcuts");
+    expect(nav).not.toContain("intro-replay");
   });
 
   it("says in the privacy text, in every language, what the browser keeps", () => {

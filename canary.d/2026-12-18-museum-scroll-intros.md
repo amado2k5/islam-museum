@@ -14,7 +14,7 @@
   not carry you past the ten gates.
 - The intros speak the homepage's language, in all seven languages. At the bare address they wait until the site
   has sent you to the language you chose, or your browser's.
-- The entrance has a "Replay the intro" link.
+- A "Replay the intro" link sits under the entrance's search field.
 - Readers who asked for less motion, more contrast, the television view or reduced effects, readers without
   scripts, print, and search engines get the homepage itself, as before.
 
@@ -27,6 +27,11 @@
   content and its footer passes again. Since the redesign the homepage's footer is its resource directory, which
   the check did not recognise, so every pull request failed at that step. The check now reads that block; it still
   fails if the link is missing.
+- The short description on each "featured" card in the homepage's wings is easier to read. Its grey text on the
+  tinted card measured between 4.2 and 4.5 to 1, under the 4.5 to 1 that small text needs; it is now 5.6 to 1 or
+  better, in every language.
+- In French and Turkish the homepage's first screen no longer runs two pixels past the bottom of a standard desktop
+  window: its row of shortcuts is slightly tighter, so the "explore more" cue stays on the same line.
 
 ### Tests
 - New tests hold every intro to its rules: a script and captions in seven languages for each, the same intro never
