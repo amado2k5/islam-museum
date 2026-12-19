@@ -1,12 +1,14 @@
 # Islam Museum School
 
-`school.islam.museum`: a free, open school of Islamic learning from Islam Museum. The first course, as a
-pilot: **Islamic Studies for Grade 6, "Faith in everyday life"** (32 lessons in eight units, in English, with
-menus in seven languages).
+`school.islam.museum`: a free, open school of Islamic learning from Islam Museum. It holds **60 courses**:
+five subjects (Islamic Studies, Qur'an, Arabic, Islamic History and Hadith) for each of Grades 1 to 12,
+every course with eight units and 32 lessons (1,920 lessons in all), in English, with menus in seven
+languages. Optional companion books are published on Lulu course by course (43 of the 60 at 18 December
+2026); a course page links its book once that link is recorded in the course record.
 
-**Status, 16 December 2026: an unreviewed draft. Nothing is published.** Every lesson was drafted with AI help.
+**Status, 18 December 2026: the 60 courses above are listed on the school home page.** Every lesson was drafted with AI help.
 No teacher, scholar, safeguarding lead or native-language reviewer has approved anything, and no audio has
-been recorded. The founder decided that day that a course is released on its AI review, with no human approver
+been recorded. The founder decided on 16 December 2026 that a course is released on its AI review, with no human approver
 (`docs/decisions.md` D20, `docs/reviews/ai-review.md`): the release gate opens for a course once ChatGPT and
 Gemini have reviewed all of it and every finding rated medium or worse is settled and signed off. See `docs/requirements.md` for what is done and what is not.
 
