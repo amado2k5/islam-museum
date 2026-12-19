@@ -254,8 +254,25 @@
   };
 
   /* ---------- engine ---------- */
+  // How long the homepage still rests at its entrance once the intro has faded from over it: long enough to take in a
+  // scroll or two, short enough that the page answers a reader who keeps going.
+  var HOLD_MS = 350;
+  // How long the reader must be still before the scroll position itself is corrected (see `release` and `collapse`).
+  var QUIET_MS = 300;
+  // The room kept above the homepage between letting it go and tidying up. It is here, not in the page's own first-paint
+  // rules, so that this file works with any copy of the homepage a browser or the CDN still holds.
+  var KEPT_CSS = "html[data-intro-kept]{overflow-anchor:none}" +
+    'html[data-intro-kept] body::before{content:"";display:block;flex:none;height:var(--intro-kept,0px)}' +
+    "@media print{html[data-intro-kept] body::before{display:none!important}}";
   function now() { return w.performance && performance.now ? performance.now() : Date.now(); }
-  function jumpTo(y) { var o = root.style.scrollBehavior; root.style.scrollBehavior = "auto"; w.scrollTo(0, y); root.style.scrollBehavior = o; }
+  // An instant move, whatever the page's own `scroll-behavior`. The override is read back before the move because
+  // Chromium answers scrollTo(0, 0) from the style it last computed: without that the page glides to its top from
+  // wherever the intro ended, and the reader watches the homepage rush past.
+  function jumpTo(y) {
+    var o = root.style.scrollBehavior; root.style.scrollBehavior = "auto";
+    try { void w.getComputedStyle(root).scrollBehavior; } catch (e) { /* the move below is still made */ }
+    w.scrollTo(0, y); root.style.scrollBehavior = o;
+  }
 
   function start() {
     var boot = w.__mi;
@@ -333,7 +350,8 @@
       box: function (cls, html) { var el = d.createElement("div"); el.className = cls; if (html) el.innerHTML = html; sceneEl.appendChild(el); return el; }
     };
 
-    var H = 1, R = 0, leftAt = 0, cur = 0, target = 0, raf = 0, last = 0, state = "run", collapsed = false, scene = null, caps = [], idle = 0, cueT = 0, coarse = false;
+    var H = 1, R = 0, leftAt = 0, holdEnd = 0, backAt = 0, scrolledAt = 0, kept = -1, cur = 0, target = 0, raf = 0, last = 0, state = "run", collapsed = false, scene = null, caps = [], idle = 0, cueT = 0, coarse = false;
+    var keptCss = d.createElement("style"); keptCss.textContent = KEPT_CSS;
     try { coarse = w.matchMedia("(pointer: coarse)").matches; } catch (e) { coarse = false; }
 
     function measure() {
@@ -397,21 +415,46 @@
     function wake() { if (!raf && state === "run") { last = now(); raf = w.requestAnimationFrame(tick); } }
 
     // The homepage already sits under the stage: drop the reserved scroll length and keep the reader where they are.
+    // This moves the scroll position, so it is done only while the reader is still (or has asked to skip): a position
+    // set while a wheel or a swipe is still running is not kept by every browser, and the reader is then thrown down
+    // the page. While they are scrolling, `release` lets the page go instead.
     function collapse() {
       if (collapsed) return;
-      collapsed = true;
-      var y = w.scrollY < H ? 0 : Math.max(0, w.scrollY - H - R);
-      root.removeAttribute("data-intro"); root.removeAttribute("data-intro-open"); root.style.removeProperty("--intro-pages");
+      collapsed = true; clearTimeout(idle);
+      var y = kept >= 0 ? Math.max(0, w.scrollY - kept) : w.scrollY < H ? 0 : Math.max(0, w.scrollY - H - R);
+      root.removeAttribute("data-intro"); root.removeAttribute("data-intro-open"); root.removeAttribute("data-intro-kept");
+      root.style.removeProperty("--intro-pages"); root.style.removeProperty("--intro-kept");
+      if (keptCss.parentNode) keptCss.parentNode.removeChild(keptCss);
       try { if (boot.sr) history.scrollRestoration = boot.sr; } catch (e) { /* left as it is */ }
       jumpTo(y);
       try { w.dispatchEvent(new Event("resize")); } catch (e) { /* older engines: the page still reads its own scroll events */ }
     }
-    // After the intro the homepage rests at its top while the reader's leftover scrolling runs out. It is released when
-    // they pause (and not before the entrance has had a moment on screen), when they turn back, or at the end of the stretch.
+    // Lets the homepage go under a reader who is scrolling, without touching the scroll position: the room above the
+    // page becomes exactly what they have scrolled, and the page is no longer stuck, so it moves with their very next
+    // scroll. The room is taken away by `collapse` once they are still.
+    function keep(y) { kept = Math.max(0, y); root.style.setProperty("--intro-kept", kept.toFixed(2) + "px"); }
+    function release() {
+      if (collapsed || kept >= 0) return;
+      if (!keptCss.parentNode) d.head.appendChild(keptCss);
+      keep(Math.min(w.scrollY, H + R));
+      root.setAttribute("data-intro-kept", ""); root.removeAttribute("data-intro"); root.removeAttribute("data-intro-open"); root.style.removeProperty("--intro-pages");
+    }
+    // After the intro the homepage rests at its top while the reader's leftover scrolling runs out. It is let go when
+    // they pause (and not before the entrance has had a moment on screen), when they turn back, at the end of the
+    // stretch, and in any case a moment after the entrance is in full view (`holdEnd`): a reader who is still scrolling
+    // then is asking to go on, and waiting for them to pause would hold them for the whole stretch.
+    function due() { if (now() - scrolledAt >= QUIET_MS - 120) collapse(); else { release(); settle(); } }
     function settle() {
       clearTimeout(idle); if (collapsed) return;
-      if (w.scrollY < H - 2 || w.scrollY > H + R - 2) return collapse();
-      idle = setTimeout(collapse, Math.max(220, leftAt + 700 - now()));
+      var t = now(), y = w.scrollY;
+      if (kept < 0 && (y < backAt || y > H + R - 2 || t >= holdEnd)) release();
+      if (kept >= 0) {
+        // Let go already. A reader who turns back is kept at the entrance: the room above shrinks with them.
+        if (y < kept) keep(y);
+        idle = setTimeout(collapse, QUIET_MS);
+        return;
+      }
+      idle = setTimeout(due, Math.min(Math.max(220, leftAt + 700 - t), holdEnd - t));
     }
     function finish() {
       state = "done"; clearTimeout(cueT);
@@ -425,6 +468,7 @@
       if (state !== "run") return;
       state = "leave"; leftAt = now(); st.setAttribute("data-reveal", ""); clearTimeout(cueT);
       var t0 = now(), own = !fast && typeof scene.leave === "function", dur = fast ? 360 : (def.leaveMs || 900);
+      holdEnd = leftAt + dur + HOLD_MS; backAt = Math.min(H, w.scrollY) - 2;
       if (own) st.style.background = "transparent";
       if (fast) collapse(); else settle();
       (function step() {
@@ -437,7 +481,7 @@
       if (e && w.console) console.warn("museum intro stopped:", e);
       state = "leave"; collapse(); finish();
     }
-    function onScroll() { if (state === "run") { wake(); cue(false); } else settle(); if (collapsed && state === "done") w.removeEventListener("scroll", onScroll); }
+    function onScroll() { scrolledAt = now(); if (state === "run") { wake(); cue(false); } else settle(); if (collapsed && state === "done") w.removeEventListener("scroll", onScroll); }
     function onKey(e) { if (e.key === "Escape" && state === "run") { e.preventDefault(); leave(true); } }
     function onFocus(e) { if (state === "run" && e.target && e.target.nodeType === 1 && !st.contains(e.target)) leave(true); }
     function onHash() { if (state === "run") leave(true); }
