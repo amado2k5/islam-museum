@@ -99,7 +99,7 @@ function quayMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
 }
 
 /** One stone, pale or dark or fired clay, with no courses: fallen blocks, posts and jars. */
-function lumpMaterial(m: Medium, colour: N, much = 1.2): THREE.MeshStandardNodeMaterial {
+export function lumpMaterial(m: Medium, colour: N, much = 1.2): THREE.MeshStandardNodeMaterial {
   const pw = positionWorld as N;
   const tone = mx_fractal_noise_float(pw.mul(2.6), 3, 2, 0.55).mul(0.5).add(0.5);
   const laid: Laid = { colour: (colour as N).mul(mix(float(0.7), float(1.12), tone)), glazed: float(0), height: tone.mul(0.014) };
@@ -110,7 +110,7 @@ function lumpMaterial(m: Medium, colour: N, much = 1.2): THREE.MeshStandardNodeM
  * Old timber. Its grain, its weed and its crust are laid in the timber's own frame and not the sea's, so that they
  * turn with the wheel.
  */
-function timberMaterial(): THREE.MeshStandardNodeMaterial {
+export function timberMaterial(): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const pl = positionLocal as N;
   const grain = mx_fractal_noise_float(vec3(pl.x.mul(9), pl.y.mul(5), pl.z.mul(5)), 3, 2.2, 0.55).mul(0.5).add(0.5);
@@ -130,7 +130,7 @@ function timberMaterial(): THREE.MeshStandardNodeMaterial {
 // Parts
 
 /** A rod from `a` to `b`, `r` thick. */
-function rod(a: readonly [number, number, number], b: readonly [number, number, number], r: number, sides = 10): G {
+export function rod(a: readonly [number, number, number], b: readonly [number, number, number], r: number, sides = 10): G {
   const from = new THREE.Vector3(...a);
   const to = new THREE.Vector3(...b);
   const g = new THREE.CylinderGeometry(r, r, from.distanceTo(to), sides);
@@ -138,7 +138,7 @@ function rod(a: readonly [number, number, number], b: readonly [number, number, 
   return g.translate((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2);
 }
 /** A water jar of the wheel's kind: a belly, a neck and a lip, standing on y = 0, `high` tall. */
-function jar(high: number): G {
+export function jar(high: number): G {
   const profile: [number, number][] = [[0.0, 0], [0.16, 0.02], [0.3, 0.2], [0.34, 0.42], [0.27, 0.66], [0.15, 0.8], [0.13, 0.9], [0.19, 1.0], [0.16, 1.0], [0.1, 0.9]];
   return new THREE.LatheGeometry(profile.map(([r, y]) => new THREE.Vector2(r * high, y * high)), 12);
 }
