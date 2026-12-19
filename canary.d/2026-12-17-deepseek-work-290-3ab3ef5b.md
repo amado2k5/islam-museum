@@ -1,2 +1,0 @@
-### Added
-- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: مسجد دروازه نو في بلاد فارس وآسيا الوسطى، في عصر إمبراطوريات البارود; مسجد الفلاح الكبير في جنوب شرق آسيا، في العصر الحديث; عبد الله أفندي هاشمي زاده الفقيه، من الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود; عبد الله الخنين القاضي، من الجزيرة العربية، في عصر إمبراطوريات البارود. Buildings fall back to the region; persons use the primary occupation job label.

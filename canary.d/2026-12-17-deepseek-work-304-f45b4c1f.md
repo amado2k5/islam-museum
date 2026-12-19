@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: حصار ويت سنة 1172م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية ويت; حصار أبرانتس سنة 1179م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية أبرانتس; حصار سانترم سنة 1184م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية سانترم; حصار أستوناوند سنة 1221م بين إمبراطورية المغول والدولة الخوارزمية. Record regions for geographic spread: andalus-europe, persia-central-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
