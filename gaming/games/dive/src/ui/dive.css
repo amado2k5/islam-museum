@@ -249,6 +249,11 @@ body {
 .hud-button:hover {
   border-color: var(--gold);
 }
+/* the lamp's button while the lamp is lit */
+.hud-lamp.lit {
+  border-color: var(--gold);
+  box-shadow: 0 0 0.6rem rgba(233, 196, 106, 0.35);
+}
 .hud-help {
   inline-size: 2.75rem;
   padding-inline: 0;

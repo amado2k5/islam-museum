@@ -309,9 +309,13 @@ async function start(): Promise<void> {
   const lampButton = document.createElement("button");
   lampButton.type = "button";
   lampButton.className = "hud-button hud-lamp";
+  let lampShown = false;
   const showLamp = (): void => {
     const mode = stage.lampMode;
-    lampButton.textContent = (mode === "auto" ? t.lamp_auto : mode === "on" ? t.lamp_on : t.lamp_off) ?? "";
+    // (left to itself, the button also says what the lamp is doing now)
+    lampShown = stage.lampState().lit;
+    lampButton.textContent = (mode === "auto" ? `${t.lamp_auto} · ${lampShown ? t.lamp_lit : t.lamp_out}` : mode === "on" ? t.lamp_on : t.lamp_off) ?? "";
+    lampButton.classList.toggle("lit", lampShown);
     lampButton.setAttribute("aria-pressed", mode === "auto" ? "mixed" : String(mode === "on"));
     lampButton.dataset.mode = mode;
   };
@@ -609,6 +613,7 @@ async function start(): Promise<void> {
     stage.setPose(pose);
     place();
     const cp = Math.cos(pose.pitch);
+    if (stage.lampState().lit !== lampShown) showLamp();
     pace.time("court", () => { court?.update(stage.time, pose); observatory?.update(stage.time, pose); plaques?.update(pose); });
     radar?.update(now, pose);
     if (sound.on) {
