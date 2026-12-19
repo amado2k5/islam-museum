@@ -18,6 +18,9 @@
 //     sinks through it at the speed Stokes's law gives: millimetres a second (`settling`). So a stirred cloud hangs
 //     and drifts long after the machine has passed.
 //
+//   - A cloud of silt does not stay a string of grains: the eddies of the moving water mix it outward, and its
+//     width grows as the square root of the time since it was raised (`spread`).
+//
 // The specks are drawn far larger than a grain of silt (a grain could not be seen at all): each stands for a floc,
 // a loose clump of silt, and moves as the water moves.
 import { PUMP, RACE, WHEEL, floorOf } from "./plan";
@@ -49,7 +52,7 @@ export const lifted = (speed: number): number => Math.min(1, Math.max(0, speed -
 /** The pump's parts in the place's own frame (the pump is built about its bed and enlarged by PUMP.size). */
 export const PARTS = {
   /** the mouth of the pipe that rises from the two cylinders */
-  mouth: { x: PUMP.x, y: PUMP.y + 1.52 * PUMP.size, z: PUMP.z - 0.2 * PUMP.size, wide: 0.2 * PUMP.size },
+  mouth: { x: PUMP.x, y: PUMP.y + 1.52 * PUMP.size, z: PUMP.z - 0.2 * PUMP.size, wide: 0.1 * PUMP.size },
   /** the toothed wheel that lies flat */
   disc: { x: PUMP.x, y: PUMP.y + 0.52 * PUMP.size, z: PUMP.z + 0.16 * PUMP.size, r: 0.26 * PUMP.size },
   /** metres a second: the water leaving the mouth at the middle of a stroke, the pump working fully */
@@ -145,6 +148,8 @@ export class Stirred {
   readonly y: Float32Array;
   readonly z: Float32Array;
   readonly size: Float32Array;
+  /** metres: how wide the cloud about each speck has spread (0 when it is not in the water) */
+  readonly spread: Float32Array;
   private readonly vx: Float32Array;
   private readonly vy: Float32Array;
   private readonly vz: Float32Array;
@@ -161,7 +166,7 @@ export class Stirred {
 
   constructor(readonly count: number, seed: number) {
     const make = () => new Float32Array(count);
-    [this.x, this.y, this.z, this.size, this.vx, this.vy, this.vz, this.age, this.life, this.sink, this.full] = [make(), make(), make(), make(), make(), make(), make(), make(), make(), make(), make()];
+    [this.x, this.y, this.z, this.size, this.spread, this.vx, this.vy, this.vz, this.age, this.life, this.sink, this.full] = [make(), make(), make(), make(), make(), make(), make(), make(), make(), make(), make(), make()];
     this.rnd = seededOf(seed ^ 0x73746972);
   }
 
@@ -189,7 +194,7 @@ export class Stirred {
     if (dt <= 0) return;
     // ---- what the machinery lifts and drives out in this time
     const tip = Math.abs(now.wheel) * (WHEEL.r + 0.75);
-    this.owed[0]! += dt * 90 * lifted(tip);
+    this.owed[0]! += dt * 170 * lifted(tip);
     for (; this.owed[0]! >= 1; this.owed[0]! -= 1) {
       // (from the bed of the race under the wheel's foot, thrown the way the paddles go)
       const way = Math.sign(now.wheel) || 1;
@@ -220,6 +225,7 @@ export class Stirred {
       if (age >= this.life[i]!) {
         this.life[i] = 0;
         this.size[i] = 0;
+        this.spread[i] = 0;
         continue;
       }
       const u = flow(this.x[i]!, this.y[i]!, this.z[i]!, now, this.u);
@@ -236,10 +242,14 @@ export class Stirred {
       if (ground !== null && this.y[i]! < ground + 0.01 && this.vy[i]! < 0 && age > 0.4) {
         this.life[i] = 0;
         this.size[i] = 0;
+        this.spread[i] = 0;
         continue;
       }
       const t = age / this.life[i]!;
-      this.size[i] = this.full[i]! * Math.min(1, age / 0.25) * Math.min(1, (1 - t) / 0.3);
+      const shown = Math.min(1, age / 0.25) * Math.min(1, (1 - t) / 0.3);
+      this.size[i] = this.full[i]! * shown;
+      // (the silt about a speck spreads as eddies mix it: its width grows as the square root of the time)
+      this.spread[i] = (0.035 + 0.075 * Math.sqrt(age)) * (0.5 + this.full[i]! * 60) * shown;
       alive++;
     }
     this.alive = alive;
@@ -247,4 +257,4 @@ export class Stirred {
 }
 
 /** how many specks the place keeps in its pool */
-export const SPECKS = 900;
+export const SPECKS = 1500;

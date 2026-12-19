@@ -12,17 +12,17 @@
 //
 // Everything is drawn in the shader from where a point is; nothing is fetched. The plan is in plan.ts.
 import * as THREE from "three/webgpu";
-import { abs, atan, float, floor, fract, max, min, mix, mod, mx_fractal_noise_float, mx_noise_float, normalLocal, normalWorld, positionLocal, positionWorld, smoothstep, step, vec2, vec3 } from "three/tsl";
+import { abs, atan, dot, float, floor, fract, max, min, mix, mod, mx_fractal_noise_float, mx_noise_float, normalLocal, normalView, normalWorld, positionLocal, positionViewDirection, positionWorld, pow, smoothstep, step, vec2, vec3 } from "three/tsl";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
 import { brass } from "../court/astrolabe";
 import { seen } from "../court/court";
 import { bumped } from "../floor";
-import type { Medium } from "../optics";
+import { type Medium, daylight } from "../optics";
 import { seeded } from "../reef/rocks";
 import { type G, type Laid, MORTAR, type N, SAND, archLine, archOut, band, box, finish, hash, join, marbleMaterial, sandMaterial, slab } from "../observatory/observatory";
 import { SPECKS, Stirred } from "./stir";
-import { APEX, AQUEDUCT, BASIN, DUSK, PIER, PLAQUES, PUMP, QUAY, RACE, TOWER, WHEEL, floorOf, piers, solidsOf } from "./plan";
+import { APEX, AQUEDUCT, BASIN, DUSK, FLUME, PARAPET, PIER, PLAQUES, PUMP, QUAY, RACE, TOWER, WHEEL, floorOf, piers, solidsOf } from "./plan";
 
 const TAU = Math.PI * 2;
 /** the pale limestone and the dark basalt of banded Syrian masonry, and old timber */
@@ -52,7 +52,7 @@ function ablaq(m: Medium, arched: boolean): THREE.MeshStandardNodeMaterial {
   const tone = hash(vec2(floor(along), row));
   const dark = float(1).sub(step(0.5, mod(row, 3)));
   const worn = mx_noise_float(vec3(u.mul(1.3), y.mul(1.3), 5.1)).mul(0.5).add(0.5);
-  let stone: N = mix(mix(LIME, LIME_DEEP, tone), BASALT.mul(mix(float(0.8), float(1.3), tone)), dark);
+  let stone: N = mix(mix(LIME, LIME_DEEP, tone), BASALT.mul(mix(float(0.94), float(1.1), tone)), dark);
   if (arched) {
     const o = AQUEDUCT.open;
     const span = AQUEDUCT.arches[1]! - AQUEDUCT.arches[0]!;
@@ -197,7 +197,7 @@ class Pump {
       // (and the valve box where the water came in, under the cylinder's end)
       still.push(new THREE.BoxGeometry(0.16, 0.14, 0.16).translate(s * 0.74, 0.14, 0.2));
     }
-    still.push(rod([0, 0.07, -0.2], [0, 1.42, -0.2], 0.06, 14), new THREE.CylinderGeometry(0.11, 0.06, 0.1, 16).translate(0, 1.47, -0.2), new THREE.SphereGeometry(0.085, 14, 10).translate(0, 1.0, -0.2));
+    still.push(rod([0, 0.07, -0.2], [0, 1.42, -0.2], 0.06, 14), new THREE.CylinderGeometry(0.085, 0.085, 0.05, 16).translate(0, 1.38, -0.2), new THREE.CylinderGeometry(0.042, 0.06, 0.13, 16).translate(0, 1.47, -0.2), new THREE.TorusGeometry(0.048, 0.012, 6, 16).rotateX(Math.PI / 2).translate(0, 1.53, -0.2), new THREE.SphereGeometry(0.085, 14, 10).translate(0, 1.0, -0.2));
     still.push(rod([0, 0.07, -0.3], [0, 0.34, -0.3], 0.035), rod([0, 0.07, 0.16], [0, 0.5, 0.16], 0.03));
     // (the stand of the upright wheel and its shaft)
     still.push(new THREE.BoxGeometry(0.1, 0.72, 0.1).translate(0.3, 0.43, 0.46), new THREE.BoxGeometry(0.1, 0.72, 0.1).translate(-0.3, 0.43, 0.46));
@@ -271,6 +271,8 @@ export class Noria {
   private readonly stirred: Stirred;
   private readonly specks: THREE.InstancedMesh;
   private readonly speck = new THREE.Matrix4();
+  /** the soft cloud about every other speck */
+  private readonly puffs: THREE.InstancedMesh;
   private turned = 0.3;
   private last = -1;
   /** how fast the wheel turns now, radians a second */
@@ -321,6 +323,19 @@ export class Noria {
         new THREE.CylinderGeometry(BASIN.r - BASIN.kerb + 0.05, BASIN.r - BASIN.kerb + 0.05, 1, 8).rotateY(Math.PI / 8).translate(BASIN.x, -BASIN.deep - 0.5, BASIN.z),
         // (a flight of steps down from the quay on its southern side, where the water was reached)
         ...[0, 1, 2, 3, 4, 5, 6].map((k) => box(6, 0.4, 0.62, -5, -0.4 * (k + 1), QUAY.z1 + 0.31 + 0.62 * k)),
+        // (a course that stands out of the wall below the deck, on either side of the race)
+        box(RACE.x0 - QUAY.x0 + 0.3, 0.4, QUAY.z1 - QUAY.z0 + 0.6, (RACE.x0 + QUAY.x0 - 0.3) / 2, -1.9, (QUAY.z0 + QUAY.z1) / 2),
+        box(QUAY.x1 - RACE.x1 + 0.3, 0.4, QUAY.z1 - QUAY.z0 + 0.6, (RACE.x1 + QUAY.x1 + 0.3) / 2, -1.9, (QUAY.z0 + QUAY.z1) / 2),
+        // (buttresses against the wall on both its long sides, in two stages; none before the steps or the race)
+        ...[-32, -24.5, -17, 4, 10.5, 20.5].flatMap((x) => [QUAY.z0, QUAY.z1].flatMap((z) => {
+          const out = z < 0 ? -1 : 1;
+          return [box(1.5, QUAY.skirt - 1.9, 1.0, x, -QUAY.skirt, z + out * 0.5), box(1.15, 1.3, 0.6, x, -1.9, z + out * 0.3)];
+        })),
+        // (and at the two ends)
+        ...[-6, 5].flatMap((z) => [QUAY.x0, QUAY.x1].flatMap((x) => {
+          const out = x < 0 ? -1 : 1;
+          return [box(1.0, QUAY.skirt - 1.9, 1.5, x + out * 0.5, -QUAY.skirt, z), box(0.6, 1.3, 1.15, x + out * 0.3, -1.9, z)];
+        })),
       ],
       quayMaterial(m),
       "noria-quay",
@@ -353,6 +368,18 @@ export class Noria {
     // (its top is a tank with a low wall, broken down on the north; a corbel course under it)
     towers.push(box(tw + 0.4, 0.35, t.half * 2 + 0.4, (t.x0 + t.x1) / 2, t.high - 1.3, 0));
     towers.push(box(tw, 0.7, 0.35, (t.x0 + t.x1) / 2, t.high, t.half - 0.18), box(0.35, 0.7, t.half * 2, t.x0 + 0.18, t.high, 0), box(tw * 0.45, 0.4, 0.35, t.x0 + tw * 0.25, t.high, -t.half + 0.18));
+    // (the flume on its side toward the wheel, on corbels: a floor, an outer wall and two ends)
+    const f = FLUME;
+    towers.push(box(f.wide, 0.22, f.long, t.x1 + f.wide / 2, f.y, 0), box(0.16, 0.6, f.long, t.x1 + f.wide - 0.08, f.y + 0.22, 0));
+    for (const e of [-1, 1]) towers.push(box(f.wide, 0.6, 0.16, t.x1 + f.wide / 2, f.y + 0.22, (e * (f.long - 0.16)) / 2));
+    for (const z of [-2.4, -0.8, 0.8, 2.4]) towers.push(box(f.wide * 0.8, 0.3, 0.34, t.x1 + f.wide * 0.4, f.y - 0.3, z), box(f.wide * 0.45, 0.3, 0.34, t.x1 + f.wide * 0.22, f.y - 0.6, z));
+    // (and a notch in the tower's wall where the flume's water went in, shown as a dark sill)
+    towers.push(box(0.3, 0.12, 1.4, t.x1 - 0.1, f.y + 0.22, 0));
+    // (what still stands of the parapet along the northern edge, its ends broken down in steps)
+    for (const [x0, x1] of PARAPET.runs) {
+      towers.push(box(x1 - x0 - 1.6, PARAPET.high, PARAPET.thick, (x0 + x1) / 2, 0, PARAPET.z));
+      for (const e of [x0, x1]) towers.push(box(0.8, PARAPET.high * (0.35 + rnd() * 0.3), PARAPET.thick, e + (e === x0 ? 0.4 : -0.4), 0, PARAPET.z));
+    }
     const p = PIER;
     const pw = p.x1 - p.x0;
     towers.push(box(pw, 3.2, p.half * 2, (p.x0 + p.x1) / 2, 0, 0), box(pw - 0.6, 2.9, p.half * 2 - 0.6, (p.x0 + p.x1) / 2 - 0.3, 3.2, 0), box(pw - 1.2, p.high - 6.1, p.half * 2 - 1.2, (p.x0 + p.x1) / 2 - 0.6, 6.1, 0));
@@ -367,9 +394,14 @@ export class Noria {
       if (k === 0) continue;
       marble.push(new THREE.BoxGeometry(BASIN.kerb, 0.42, long + 0.1).translate(BASIN.r - BASIN.kerb / 2, 0.21 - 0.1, 0).rotateY(-mid).translate(BASIN.x, 0, BASIN.z));
     }
-    marble.push(new THREE.CylinderGeometry(1.25, 1.4, 0.5, 8).rotateY(Math.PI / 8).translate(PUMP.x, -BASIN.deep + 0.25, PUMP.z), new THREE.CylinderGeometry(0.95, 1.1, PUMP.y + BASIN.deep - 0.72, 8).rotateY(Math.PI / 8).translate(PUMP.x, (PUMP.y - BASIN.deep + 0.28) / 2, PUMP.z), new THREE.BoxGeometry(2.7, 0.22, 1.35).translate(PUMP.x, PUMP.y - 0.11, PUMP.z));
+const pedestal: G[] = [new THREE.CylinderGeometry(1.25, 1.4, 0.5, 8).rotateY(Math.PI / 8).translate(PUMP.x, -BASIN.deep + 0.25, PUMP.z), new THREE.CylinderGeometry(0.95, 1.1, PUMP.y + BASIN.deep - 0.72, 8).rotateY(Math.PI / 8).translate(PUMP.x, (PUMP.y - BASIN.deep + 0.28) / 2, PUMP.z), new THREE.BoxGeometry(2.7, 0.22, 1.35).translate(PUMP.x, PUMP.y - 0.11, PUMP.z)];
     add(marble, marbleMaterial(m, false), "noria-marble");
-    const posts: G[] = [];
+    const posts: G[] = [...pedestal];
+    // (three troughs of dark stone on the deck, where water was drawn)
+    for (const [x, z, turn] of [[-3, -6.4, 0.1], [7.2, 6.6, 1.5], [-19.5, 7.4, -0.2]] as const) {
+      const trough: G[] = [box(2.4, 0.2, 1.0, 0, 0, 0), box(2.4, 0.5, 0.14, 0, 0.2, -0.43), box(2.4, 0.5, 0.14, 0, 0.2, 0.43), box(0.14, 0.5, 1.0, -1.13, 0.2, 0), box(0.14, 0.5, 1.0, 1.13, 0.2, 0)];
+      for (const g of trough) posts.push(g.rotateY(turn).translate(x, 0, z));
+    }
     for (const x of [-30, -22, -14, 2, 9]) posts.push(new THREE.CylinderGeometry(0.26, 0.32, 1.05, 12).translate(x, 0.52, QUAY.z1 - 0.7), new THREE.CylinderGeometry(0.36, 0.3, 0.16, 12).translate(x, 1.1, QUAY.z1 - 0.7));
     // (and the two blocks the axle rides in)
     posts.push(box(1.0, 0.9, 1.3, t.x1 - 0.5, WHEEL.y - 0.6, 0), box(1.0, 0.9, 1.3, p.x0 + 0.2, WHEEL.y - 0.6, 0));
@@ -379,22 +411,23 @@ export class Noria {
     const heaps: G[] = [];
     const paleLumps: G[] = [];
     const darkLumps: G[] = [];
-    const strew = (count: number, cx: number, cz: number, sx: number, sz: number): void => {
+    const strew = (count: number, cx: number, cz: number, sx: number, sz: number, big = 1, high = 1.1): void => {
       for (let i = 0; i < count; i++) {
         const x = cx + (rnd() - 0.5) * 2 * sx;
         const z = cz + (rnd() - 0.5) * 2 * sz * (0.3 + rnd());
-        const [w, h, d] = [0.6 + rnd() * 0.7, 0.36 + rnd() * 0.2, 0.45 + rnd() * 0.4];
+        const [w, h, d] = [(0.6 + rnd() * 0.7) * big, (0.36 + rnd() * 0.2) * big, (0.45 + rnd() * 0.4) * big];
         const ground = floorOf(x, z);
         if (ground === null) continue;
         // (higher in the middle of the heap, where stone lies on stone)
-        const lift = Math.max(0, 1 - Math.hypot((x - cx) / sx, z / (sz * 0.6))) * 1.1 * rnd();
+        const lift = Math.max(0, 1 - Math.hypot((x - cx) / sx, z / (sz * 0.6))) * high * (0.25 + 0.75 * rnd());
         const g = new THREE.BoxGeometry(w, h, d).toNonIndexed().rotateX((rnd() - 0.5) * 0.9).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.9).translate(x, ground + h * 0.3 + lift, z);
         (rnd() < 0.34 ? darkLumps : paleLumps).push(g);
         if (rnd() < 0.5) heaps.push(dome(w * 0.8, 0.14 + rnd() * 0.12, w * 0.8, x, ground - 0.02, z));
         if (w > 1) this.lumps.push([x, ground + h * 0.8 + lift, z]);
       }
     };
-    strew(44, (a.gap[0] + a.gap[1]) / 2, 0, 3.4, 4.6);
+    strew(130, (a.gap[0] + a.gap[1]) / 2, 0, 3.9, 5.6, 1.3, 2.6);
+    strew(14, QUAY.x0 + 14, PARAPET.z + 1.2, 6, 1.2, 0.8, 0.2);
     strew(8, t.x0 + 1, -3.4, 2.2, 1.6);
     strew(7, -24, 6, 4, 2.4);
     add(paleLumps, pale, "noria-fallen-pale");
@@ -402,8 +435,8 @@ export class Noria {
 
     // ---- water jars left on the quay and in the race, standing and fallen
     const jars: G[] = [];
-    for (let i = 0; i < 22; i++) {
-      const x = i < 12 ? RACE.x0 - 6 + rnd() * 11 : -32 + rnd() * 40;
+    for (let i = 0; i < 40; i++) {
+      const x = i < 16 ? RACE.x0 - 6 + rnd() * 11 : -32 + rnd() * 40;
       const z = (i % 2 ? 1 : -1) * (2.6 + rnd() * 6.4);
       const ground = floorOf(x, z);
       if (ground === null || Math.hypot(x - BASIN.x, z - BASIN.z) < BASIN.r + 0.6) continue;
@@ -474,6 +507,19 @@ export class Noria {
     this.speck.makeScale(0, 0, 0);
     for (let i = 0; i < SPECKS; i++) this.specks.setMatrixAt(i, this.speck);
     this.group.add(this.specks);
+    // (and the cloud itself: a soft ball of lit silt about every other speck, thin at its edge and never solid,
+    // lit by the day as it reaches that depth)
+    const cloud = new THREE.MeshBasicNodeMaterial({ transparent: true, depthWrite: false });
+    const facing = max(dot(normalView as N, positionViewDirection as N), 0);
+    cloud.opacityNode = pow(facing, 2.6).mul(0.085);
+    const depth = max((positionWorld as N).y.negate(), 0);
+    cloud.colorNode = vec3(0.6, 0.56, 0.46).mul(mix(m.skyZenith as N, m.skyHorizon as N, 0.4)).mul(2.2).mul(daylight(m, depth)).mul(1.5);
+    this.puffs = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 9, 6), cloud, Math.ceil(SPECKS / 2));
+    this.puffs.name = "noria-stirred-cloud";
+    this.puffs.frustumCulled = false;
+    this.puffs.renderOrder = 4;
+    for (let i = 0; i < this.puffs.count; i++) this.puffs.setMatrixAt(i, this.speck);
+    this.group.add(this.puffs);
   }
 
   /** Each frame: the wheel turns, faster as the diver comes to it, and the pump works when the diver is at it. */
@@ -497,8 +543,13 @@ export class Noria {
       e[13] = s.y[i]!;
       e[14] = s.z[i]!;
       this.specks.setMatrixAt(i, this.speck);
+      if (i % 2 === 0) {
+        e[0] = e[5] = e[10] = s.spread[i]!;
+        this.puffs.setMatrixAt(i / 2, this.speck);
+      }
     }
     this.specks.instanceMatrix.needsUpdate = true;
+    this.puffs.instanceMatrix.needsUpdate = true;
   }
 
   /** Where the museum's records are met here, in the world. */

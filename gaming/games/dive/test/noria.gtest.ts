@@ -7,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { ARRIVAL } from "../src/arrival";
 import { baseHeight, sectorOf } from "../src/data/terrain";
 import { COLOURS, REACH, onChart } from "../src/ui/radar";
-import { APEX, AQUEDUCT, BASIN, DUSK, KEY, PIER, PLAQUES, PUMP, QUAY, RACE, TOWER, WHEEL, floorOf, inBasin, inRace, piers, solidsOf } from "../src/view/noria/plan";
+import { APEX, AQUEDUCT, BASIN, DUSK, FLUME, KEY, PARAPET, PIER, PLAQUES, PUMP, QUAY, RACE, TOWER, WHEEL, floorOf, inBasin, inRace, piers, solidsOf } from "../src/view/noria/plan";
 import { PARTS, STIRS, Stirred, flow, jetHalfWidth, jetSpeed, lifted, pulse, settling, swirl } from "../src/view/noria/stir";
 import { DUSK as OBSERVATORY_DUSK, KEY as OBSERVATORY } from "../src/view/observatory/plan";
 
@@ -122,6 +122,24 @@ describe("the plan of the wheel of waters", () => {
     expect(TOWER.high).toBeGreaterThan(AQUEDUCT.high);
     expect(WHEEL.quick).toBeGreaterThan(WHEEL.slow);
     expect(WHEEL.slow).toBeGreaterThan(0);
+  });
+
+  it("has a flume on the tower that the wheel's boxes pass over, clear of the wheel, and a tower nearly as high as the wheel", () => {
+    // the flume lies between the tower and the wheel's rim boxes, which hang on the wheel's tower side
+    expect(TOWER.x1 + FLUME.wide).toBeLessThan(WHEEL.x - WHEEL.wide / 2 - 0.5);
+    // at the flume's height the rim is over its two ends or beyond them: the boxes come over it as they tip
+    const reach = Math.sqrt(WHEEL.r ** 2 - (FLUME.y - WHEEL.y) ** 2);
+    expect(reach).toBeGreaterThan(FLUME.long / 2);
+    expect(FLUME.y).toBeGreaterThan(WHEEL.y + WHEEL.r * 0.6);
+    expect(FLUME.y).toBeLessThan(TOWER.high);
+    // what is left of the parapet stands on the quay, clear of the aqueduct and the race
+    for (const [x0, x1] of PARAPET.runs) {
+      expect(x0).toBeGreaterThanOrEqual(QUAY.x0);
+      expect(x1).toBeLessThan(RACE.x0);
+      expect(x1 - x0).toBeGreaterThan(3);
+    }
+    expect(PARAPET.z - PARAPET.thick / 2).toBeGreaterThanOrEqual(QUAY.z0);
+    expect(PARAPET.z + PARAPET.thick / 2).toBeLessThan(-AQUEDUCT.half - 3);
   });
 
   it("has five pointed arches, one of them fallen, each wide and high enough to swim through", () => {
@@ -270,6 +288,11 @@ describe("the water about the working machinery", () => {
     const [a, b] = [run(), run()];
     expect(a.alive).toBeGreaterThan(200);
     expect(Array.from(a.x)).toEqual(Array.from(b.x));
+    // the cloud about a speck widens with its age and is never wider than a diver's arm
+    for (let i = 0; i < a.count; i++) if (a.size[i]! > 0) {
+      expect(a.spread[i]).toBeGreaterThan(a.size[i]!);
+      expect(a.spread[i]).toBeLessThan(0.6);
+    }
     // every speck in the water is over the place and none has gone through a floor
     for (let i = 0; i < a.count; i++) if (a.size[i]! > 0) {
       expect(a.size[i]).toBeLessThan(0.02);
