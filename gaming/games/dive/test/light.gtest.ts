@@ -5,7 +5,7 @@
 // that, tested as numbers: the pictures they are judged by are in docs/gaming/evidence/dive/.
 import { describe, expect, it } from "vitest";
 import { MATERIALS } from "../src/view/court/court";
-import { LAMP, lampBeam, lampEye, lampFalloff } from "../src/view/lamp";
+import { LAMP, LAMP_MODES, lampBeam, lampEye, lampFalloff, lampLit, lampNeed, lampStrength } from "../src/view/lamp";
 import { CAPILLARY, IOR, WINDOW } from "../src/view/optics";
 import { CAUSTIC } from "../src/view/sea";
 
@@ -130,5 +130,50 @@ describe("the waves' light, by stated numbers (review of 8 December 2026, D10 an
     const whole = Math.sqrt(0.003 + 0.00512 * 4);
     expect(CAPILLARY).toBeGreaterThan(0);
     expect(CAPILLARY).toBeLessThan(whole / 2);
+  });
+});
+
+describe("the lamp's switch", () => {
+  it("is not wanted by day in the shallows, and is wanted in the deep, in the dark and in a dim place", () => {
+    expect(lampNeed(1.1, 10)).toBe(0);
+    expect(lampNeed(1.1, 10, 0)).toBe(0);
+    expect(lampNeed(1.1, 26)).toBeCloseTo(LAMP.deep, 6);
+    expect(lampNeed(8, 5)).toBeCloseTo(LAMP.night, 6);
+    expect(lampNeed(0.8, 10, 1)).toBeCloseTo(LAMP.dusk, 6);
+    // (the dusk of a deep place asks for more than the depth alone does)
+    expect(LAMP.dusk).toBeGreaterThan(LAMP.deep);
+    let last = 0;
+    for (let d = 0; d <= 1; d += 0.1) {
+      expect(lampNeed(0.8, 10, d)).toBeGreaterThanOrEqual(last);
+      last = lampNeed(0.8, 10, d);
+    }
+  });
+  it("comes on by itself in dim water and goes out again in bright, with a gap between so it does not flicker", () => {
+    expect(LAMP.on).toBeGreaterThan(LAMP.off);
+    expect(lampLit("auto", false, LAMP.on + 0.01)).toBe(true);
+    expect(lampLit("auto", false, LAMP.on - 0.01)).toBe(false);
+    // once lit it stays lit through the gap, and goes out under it
+    expect(lampLit("auto", true, (LAMP.on + LAMP.off) / 2)).toBe(true);
+    expect(lampLit("auto", false, (LAMP.on + LAMP.off) / 2)).toBe(false);
+    expect(lampLit("auto", true, LAMP.off - 0.01)).toBe(false);
+    // a diver going down to the observatory and coming back up to the arrival
+    let lit = false;
+    const seen: boolean[] = [];
+    for (const [depth, dusk] of [[10, 0], [16, 0.2], [22, 0.8], [26, 1], [22, 0.8], [16, 0.2], [10, 0]] as const) {
+      lit = lampLit("auto", lit, lampNeed(0.9, depth, dusk));
+      seen.push(lit);
+    }
+    expect(seen[0]).toBe(false);
+    expect(seen[3]).toBe(true);
+    expect(seen[6]).toBe(false);
+  });
+  it("obeys the diver's hand over itself, either way", () => {
+    expect([...LAMP_MODES]).toEqual(["auto", "on", "off"]);
+    expect(lampLit("on", false, 0)).toBe(true);
+    expect(lampLit("off", true, LAMP.night)).toBe(false);
+    // by hand in bright water it still gives a light worth having; in the dark it gives what the dark asks
+    expect(lampStrength("on", 0)).toBe(LAMP.hand);
+    expect(lampStrength("on", LAMP.night)).toBe(LAMP.night);
+    expect(lampStrength("auto", 1.7)).toBe(1.7);
   });
 });

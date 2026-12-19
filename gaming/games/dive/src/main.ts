@@ -33,6 +33,7 @@ import { Court } from "./view/court/court";
 import { type Place, Radar } from "./ui/radar";
 import { Hoard } from "./view/court/hoard";
 import { Observatory } from "./view/observatory/observatory";
+import { LAMP_MODES } from "./view/lamp";
 import { KEY as OBSERVATORY } from "./view/observatory/plan";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
@@ -265,6 +266,8 @@ async function start(): Promise<void> {
   const observatory = observatoryAt ? new Observatory(terrain, stage.medium, { x: observatoryAt.p[0], z: observatoryAt.p[2] }, world.seed) : undefined;
   if (observatory) {
     stage.scene.add(observatory.group);
+    // (its shelf is deep and in the shade of the wall: the day is dim there, and the diver's lamp comes on)
+    stage.dusk = (x, z) => observatory.dusk(x, z);
     reef.settle(observatory.footings(world.seed));
   }
   // ---- the words: the museum's records where the diver meets them, and the few controls there are so far
@@ -301,6 +304,29 @@ async function start(): Promise<void> {
     toggleSound();
     if (e.detail > 0) canvas.focus({ preventScroll: true });
   });
+  // the helmet lamp: left to itself it comes on in dim water and goes out in bright (view/lamp.ts); the button
+  // takes it in hand, round from automatic to on to off and back
+  const lampButton = document.createElement("button");
+  lampButton.type = "button";
+  lampButton.className = "hud-button hud-lamp";
+  const showLamp = (): void => {
+    const mode = stage.lampMode;
+    lampButton.textContent = (mode === "auto" ? t.lamp_auto : mode === "on" ? t.lamp_on : t.lamp_off) ?? "";
+    lampButton.setAttribute("aria-pressed", mode === "auto" ? "mixed" : String(mode === "on"));
+    lampButton.dataset.mode = mode;
+  };
+  const toggleLamp = (): void => {
+    stage.lampMode = LAMP_MODES[(LAMP_MODES.indexOf(stage.lampMode) + 1) % LAMP_MODES.length]!;
+    showLamp();
+  };
+  // (?lamp=on or ?lamp=off sets it from the address, for a picture)
+  const asked = query.get("lamp");
+  if (asked === "on" || asked === "off") stage.lampMode = asked;
+  showLamp();
+  lampButton.addEventListener("click", (e) => {
+    toggleLamp();
+    if (e.detail > 0) canvas.focus({ preventScroll: true });
+  });
   // the card of controls and the "?" that brings it back (ui/help.ts). It opens by itself as the sea first shows
   // and closes after a few seconds: not in a photograph (time frozen with ?t=) and not with ?help=off; ?help=open
   // keeps it open, for a picture of it
@@ -315,7 +341,7 @@ async function start(): Promise<void> {
     location.reload();
   };
   const graphics = withHud && !address ? new Graphics(t, live, canvas, settings, drawn, { live: (s) => relever(s), rebuild }) : undefined;
-  bar.append(chip, soundButton, ...(graphics ? [graphics.button] : []), help.button);
+  bar.append(chip, soundButton, lampButton, ...(graphics ? [graphics.button] : []), help.button);
   const top = document.createElement("div");
   top.className = "hud-top";
   top.append(bar, ...(graphics ? [graphics.notice] : []), help.card, ...(graphics ? [graphics.card] : []));
@@ -418,6 +444,7 @@ async function start(): Promise<void> {
     if (e.target === canvas || e.target === document.body) {
       if (does("card", e.code, e.key)) plaques?.toggle();
       if (does("sound", e.code, e.key)) toggleSound();
+      if (does("lamp", e.code, e.key)) toggleLamp();
     }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (does("help", e.code, e.key) || e.key === "?" || e.key === "؟") help.toggle();

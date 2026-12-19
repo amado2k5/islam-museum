@@ -14,6 +14,9 @@ import { seeded } from "../reef/rocks";
 /** the key of the landmark in data/signatures.json */
 export const KEY = "meridian-observatory";
 
+/** The dusk of the shelf: whole within `near` metres of the observatory's middle, gone beyond `far`. */
+export const DUSK = { near: 20, far: 62 } as const;
+
 /** The round wall (the drum): radii to its faces, and the height it stood to. */
 export const DRUM = { out: 10.4, in: 9.5, full: 9.6, parts: 120 } as const;
 /** The platform it stands on, and the step round it. */
@@ -44,6 +47,13 @@ export function arcTop(z: number): number {
   if (z <= ARC.z) return ARC.y - ARC.r;
   return ARC.y - Math.sqrt(ARC.r * ARC.r - (z - ARC.z) ** 2);
 }
+/**
+ * The trench: the lowest stretch of the arc lies in a channel cut down through the platform, as the arc at Samarqand
+ * lay in a trench cut into the rock of its hill. `half` is half its width, `z0` and `z1` its ends, `deep` its depth.
+ */
+export const TRENCH = { half: ARC.half + 0.85, z0: -7.5, z1: 1.6, deep: 1.1 } as const;
+/** Is a place of the floor over the trench (the arc's own masonry, which stands in it, is not)? */
+export const inTrench = (x: number, z: number): boolean => Math.abs(x) < TRENCH.half && z > TRENCH.z0 && z < TRENCH.z1 && !(Math.abs(x) <= ARC.half && z >= ARC.z - 0.6);
 /** The two ways under the arc that a diver can swim through: middle, half width, spring and how far apart the arch's two centres are. */
 export const UNDER = [
   { z: 4.2, half: 0.8, spring: 1.3, apart: 0.35 },
@@ -135,15 +145,18 @@ export function solidsOf(heights: readonly number[]): Solid[] {
     if (top - foot < 0.2) continue;
     out.push({ x: 0, y: (top + foot) / 2, z: z + 0.5, rx: ARC.half, ry: (top - foot) / 2, rz: 0.5, box: true });
   }
+  // (and its footing, down in the trench)
+  out.push({ x: 0, y: -TRENCH.deep / 2, z: (ARC.z - 0.6 + TRENCH.z1) / 2, rx: ARC.half, ry: TRENCH.deep / 2, rz: (TRENCH.z1 - ARC.z + 0.6) / 2, box: true });
   // the pedestal, and the instrument on it
   out.push({ x: SPHERE.x, y: SPHERE.pedestal / 2, z: SPHERE.z, rx: 0.7, ry: SPHERE.pedestal / 2, rz: 0.7, box: true });
   out.push({ x: SPHERE.x, y: SPHERE.y, z: SPHERE.z, rx: SPHERE.r * 0.95, ry: SPHERE.r * 0.95, rz: SPHERE.r * 0.95 });
   return out;
 }
 
-/** The height of what the observatory gives a diver to swim over, from its floor: its platform and the step round it; nothing outside. */
+/** The height of what the observatory gives a diver to swim over, from its floor: its platform, the trench the arc lies in, and the step round it; nothing outside. */
 export function floorOf(x: number, z: number): number | null {
   const r = Math.hypot(x, z);
+  if (inTrench(x, z)) return -TRENCH.deep;
   if (r <= PLINTH.r) return 0;
   if (r <= PLINTH.step) return -PLINTH.drop;
   return null;
