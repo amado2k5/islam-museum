@@ -141,7 +141,8 @@ describe("the plan of the well of measure", () => {
 
   it("has a balance of the size al-Khazini gives, on the block's top clear of the kiosk and of the edge", () => {
     expect(BALANCE.beam).toBeCloseTo(2);
-    expect(BALANCE.post).toBeGreaterThan(BALANCE.beam / 2 + 0.2);
+    // (its lowest pan, the one for weighing in water under the western, hangs clear of the plinth)
+    expect(BALANCE.pivot).toBeGreaterThan(0.03 + 0.52 + 0.42 + 0.2 + 0.25);
     expect(Math.abs(BALANCE.z)).toBeGreaterThan(KIOSK.at + KIOSK.thick / 2 + 1);
     expect(Math.abs(BALANCE.z) + 0.55).toBeLessThan(BLOCK.half);
     expect(floorOf(BALANCE.x, BALANCE.z)).toBe(0);
@@ -188,6 +189,9 @@ describe("what is solid in the well of measure", () => {
 
   it("opens each record where a diver can be, in open water", () => {
     expect(PLAQUES.map((p) => p.id)).toEqual(["place/nile-delta", "concept/islamic-glass-weights", "invention/balance-of-wisdom"]);
+    // the card met at the shaft's mouth is about the well itself; the one about measures is at the column's foot
+    expect(PLAQUES[0].note).toBe("own_well");
+    expect(PLAQUES[0].y).toBeGreaterThan(0);
     for (const p of PLAQUES) {
       let open = false;
       for (let a = 0; a < 16 && !open; a++) for (const r of [0, 0.5, 0.9]) {
@@ -198,8 +202,8 @@ describe("what is solid in the well of measure", () => {
       expect(open, p.id).toBe(true);
       expect(new Set([p.id, ...p.also]).size).toBe(p.also.length + 1);
     }
-    // the first is met on the shaft's floor, the last at the balance, which answers a diver before its card opens
-    expect(PLAQUES[0].y).toBeLessThan(-SHAFT.deep + 2.5);
+    // the second is met on the shaft's floor, the last at the balance, which answers a diver before its card opens
+    expect(PLAQUES[1].y).toBeLessThan(-SHAFT.deep + 2.5);
     expect(BALANCE.wakes).toBeGreaterThan(PLAQUES[2].r);
   });
 });

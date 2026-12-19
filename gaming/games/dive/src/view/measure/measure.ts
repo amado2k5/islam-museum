@@ -126,17 +126,20 @@ class Balance {
       this.triangles += g.getAttribute("position").count / 3;
     };
     const B = BALANCE;
-    const top = B.pivot + 0.42;
-    // ---- the stand and the fork
+    // ---- the stand: one turned post under the pivot, on three feet, ending in the fork in which the beam turns
+    // (after a review of 19 December 2026: two tall posts and a crossbar read as a gallows and hid the instrument)
     const stand: G[] = [];
-    for (const s of [-1, 1]) {
-      stand.push(rod([s * B.post, 0, 0], [s * B.post, top, 0], 0.032, 12), new THREE.CylinderGeometry(0.11, 0.14, 0.06, 16).translate(s * B.post, 0.03, 0), new THREE.SphereGeometry(0.05, 12, 8).translate(s * B.post, top + 0.03, 0));
-      // (a brace to each post, fore and aft)
-      for (const f of [-1, 1]) stand.push(rod([s * B.post, 0.9, 0], [s * B.post, 0.02, f * 0.36], 0.016, 8));
-      // (the fork's two cheeks, either side of the tongue)
-      stand.push(box(0.012, 0.44, 0.07, 0, B.pivot - 0.02, s * 0.03));
+    const neck = B.pivot - 0.16;
+    stand.push(new THREE.CylinderGeometry(0.03, 0.045, neck - 0.1, 14).translate(0, 0.1 + (neck - 0.1) / 2, 0), new THREE.CylinderGeometry(0.1, 0.13, 0.1, 18).translate(0, 0.05, 0));
+    for (const y of [0.34, neck * 0.55, neck - 0.04]) stand.push(new THREE.SphereGeometry(0.06, 14, 10).scale(1, 0.55, 1).translate(0, y, 0));
+    for (let k = 0; k < 3; k++) {
+      const a = (k / 3) * TAU + Math.PI / 2;
+      stand.push(rod([0, 0.5, 0], [Math.cos(a) * 0.3, 0.015, Math.sin(a) * 0.42], 0.016, 8), new THREE.SphereGeometry(0.03, 8, 6).translate(Math.cos(a) * 0.3, 0.02, Math.sin(a) * 0.42));
     }
-    stand.push(rod([-B.post, top, 0], [B.post, top, 0], 0.028, 12), new THREE.CylinderGeometry(0.02, 0.02, 0.1, 10).rotateX(Math.PI / 2).translate(0, B.pivot, 0), box(0.07, 0.05, 0.1, 0, top - 0.06, 0));
+    // (the fork: a yoke on the post's head and two cheeks, either side of the beam and its tongue)
+    stand.push(box(0.09, 0.05, 0.11, 0, neck, 0));
+    for (const s of [-1, 1]) stand.push(box(0.05, 0.62, 0.012, 0, neck + 0.04, s * 0.045), new THREE.SphereGeometry(0.02, 8, 6).translate(0, neck + 0.68, s * 0.045));
+    stand.push(new THREE.CylinderGeometry(0.014, 0.014, 0.12, 10).rotateX(Math.PI / 2).translate(0, B.pivot, 0), rod([0, neck + 0.62, -0.045], [0, neck + 0.62, 0.045], 0.008, 6));
     add(this.group, stand, worn, "balance-stand");
     // ---- the beam, with its tongue, its cuts and its end hooks
     const beam: G[] = [box(B.beam, 0.04, 0.028, 0, -0.02, 0), new THREE.CylinderGeometry(0.004, 0.022, 0.36, 4).translate(0, 0.2, 0), new THREE.SphereGeometry(0.035, 12, 8)];
@@ -267,7 +270,17 @@ export class MeasuringWell {
     for (const [x, z] of [[-B, -B], [B, -B], [-B, B], [B, B]] as const) stone.push(box(2.2, D - 3, 2.2, x, -D, z), box(1.7, 2.2, 1.7, x, -3, z));
     stone.push(box(2.4, D - 4.2, 0.9, 0, -D, -B - 0.45), box(0.9, D - 4.2, 2.4, -B - 0.45, -D, 0));
     // ---- the stairs inside the shaft: slabs standing out of the wall
-    for (const s of steps()) stone.push(s.along === "x" ? box(STAIRS.tread + 0.02, STAIRS.thick, STAIRS.wide, s.x, s.y - STAIRS.thick, s.z) : box(STAIRS.wide, STAIRS.thick, STAIRS.tread + 0.02, s.x, s.y - STAIRS.thick, s.z));
+    // (each is bonded into the wall and borne on a corbel of two stones under it, after a review of 19 December
+    // 2026: bare slabs looked stuck on the wall)
+    for (const s of steps()) {
+      const [T, W, K] = [STAIRS.tread + 0.02, STAIRS.wide, STAIRS.thick];
+      if (s.along === "x") {
+        const to = Math.sign(s.z);
+        stone.push(box(T, K, W, s.x, s.y - K, s.z), box(T, 0.24, W * 0.62, s.x, s.y - K - 0.24, to * (SHAFT.half - W * 0.31)), box(T, 0.26, W * 0.3, s.x, s.y - K - 0.5, to * (SHAFT.half - W * 0.15)));
+      } else {
+        stone.push(box(W, K, T, s.x, s.y - K, s.z), box(W * 0.62, 0.24, T, SHAFT.half - W * 0.31, s.y - K - 0.24, s.z), box(W * 0.3, 0.26, T, SHAFT.half - W * 0.15, s.y - K - 0.5, s.z));
+      }
+    }
     // ---- the flight up the southern face
     const c = CLIMB;
     for (let i = 0; i < c.steps; i++) {
@@ -313,7 +326,29 @@ export class MeasuringWell {
     // ---- what fell: the western wall of the kiosk, on the block's top and in the shaft; sand in drifts
     const fallen: G[] = [];
     const heaps: G[] = [];
-    const dome = (rx: number, ry: number, rz: number, x: number, y: number, z: number): G => new THREE.SphereGeometry(1, 22, 6, 0, TAU, 0, Math.PI / 2).scale(rx, ry * 1.5, rz).rotateY(x * 1.7 + z).translate(x, y - ry * 0.5, z);
+    // (a heap of sand is a bell that thins to nothing at its edge, never a disc with a lip; a drift is several,
+    // of different sizes, run together: after a review of 19 December 2026)
+    const bell = Array.from({ length: 12 }, (_, i) => new THREE.Vector2(Math.max(0.001, i / 11), (Math.cos((i / 11) * Math.PI) + 1) / 2));
+    const dome = (rx: number, ry: number, rz: number, x: number, y: number, z: number): G => new THREE.LatheGeometry(bell, 26).scale(rx * 1.25, ry * 1.2, rz * 1.25).rotateY(x * 1.7 + z).translate(x, y - 0.01, z);
+    const drift = (x: number, y: number, z: number, size: number, high: number): void => {
+      for (let k = 0; k < 4; k++) {
+        const a = rnd() * TAU, off = k === 0 ? 0 : size * (0.45 + rnd() * 0.5);
+        heaps.push(dome(size * (0.55 + rnd() * 0.7), high * (0.5 + rnd() * 0.6), size * (0.5 + rnd() * 0.6), x + Math.cos(a) * off, y, z + Math.sin(a) * off));
+      }
+    };
+    /** A fallen stone: a block whose eight corners are each knocked a little out of true, so no two are alike. */
+    const stoneOf = (w: number, h: number, d: number): G => {
+      const g = new THREE.BoxGeometry(w, h, d);
+      const knock = Array.from({ length: 8 }, () => [(rnd() - 0.5) * 0.3, (rnd() - 0.5) * 0.3, (rnd() - 0.5) * 0.3] as const);
+      const at = g.getAttribute("position");
+      for (let i = 0; i < at.count; i++) {
+        const k = knock[(at.getX(i) > 0 ? 1 : 0) + (at.getY(i) > 0 ? 2 : 0) + (at.getZ(i) > 0 ? 4 : 0)]!;
+        at.setXYZ(i, at.getX(i) * (1 + k[0]), at.getY(i) * (1 + k[1]), at.getZ(i) * (1 + k[2]));
+      }
+      const flat = g.toNonIndexed();
+      flat.computeVertexNormals();
+      return flat;
+    };
     const strew = (count: number, cx: number, cz: number, sx: number, sz: number, big: number): void => {
       for (let i = 0; i < count; i++) {
         const [x, z] = [cx + (rnd() - 0.5) * 2 * sx, cz + (rnd() - 0.5) * 2 * sz];
@@ -321,8 +356,9 @@ export class MeasuringWell {
         if (ground === null || Math.hypot(x, z) < 0.9) continue;
         const [w, h, d] = [(0.55 + rnd() * 0.6) * big, (0.4 + rnd() * 0.15) * big, (0.4 + rnd() * 0.35) * big];
         const lift = ground < 0 ? rnd() * 0.5 : Math.max(0, 1 - Math.abs(x - cx) / sx) * rnd() * 0.7;
-        fallen.push(new THREE.BoxGeometry(w, h, d).toNonIndexed().rotateX((rnd() - 0.5) * 0.9).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.9).translate(x, ground + h * 0.3 + lift, z));
-        if (rnd() < 0.5) heaps.push(dome(w * 0.8, 0.12 + rnd() * 0.1, w * 0.8, x, ground - 0.02, z));
+        // (each lies part sunk in the silt that has gathered about it)
+        fallen.push(stoneOf(w, h, d).rotateX((rnd() - 0.5) * 1.3).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 1.3).translate(x, ground + h * 0.18 + lift, z));
+        if (rnd() < 0.8) heaps.push(dome(w * (0.9 + rnd() * 0.5), 0.14 + rnd() * 0.12, w * (0.8 + rnd() * 0.5), x + (rnd() - 0.5) * 0.4, ground, z + (rnd() - 0.5) * 0.4));
         if (w > 0.95) this.lumps.push([x, ground + h * 0.8 + lift, z]);
       }
     };
@@ -331,8 +367,9 @@ export class MeasuringWell {
     strew(8, 6.6, 6.6, 1.6, 1.6, 0.8);
     add(fallen, lumpMaterial(m, STONE.mul(0.95), 1.1), "well-fallen");
     for (let k = 0; k < 7; k++) heaps.push(dome(1.0 + rnd(), 0.22 + rnd() * 0.25, 1.0 + rnd(), (rnd() - 0.5) * 4.6, -SHAFT.deep - 0.03, (rnd() - 0.5) * 4.6));
-    heaps.push(dome(0.9, 0.3, 2.6, S + 3, -SHAFT.deep - 0.03, 0), dome(1.1, 0.14, 0.8, B - 0.6, -SHAFT.deep - 0.03, 0));
-    for (const [x, z] of [[-7.4, -7.2], [7.2, -3], [-6.8, 6.6], [3, 7.4]] as const) heaps.push(dome(1.3 + rnd(), 0.14 + rnd() * 0.1, 1.1 + rnd(), x, -0.02, z));
+    // (silt along the tunnel's floor, thinning to nothing well inside its mouth)
+    heaps.push(dome(2.0, 0.22, 0.62, S + 2.6, -SHAFT.deep, 0.15), dome(1.2, 0.14, 0.5, S + 0.6, -SHAFT.deep, -0.2));
+    for (const [x, z] of [[-7.2, -7.0], [7.0, -2.6], [-6.6, 6.4], [2.6, 7.2], [7.2, 3.4]] as const) drift(x, 0, z, 1.0 + rnd() * 0.6, 0.16 + rnd() * 0.1);
     add(heaps, sandMaterial(m), "well-sand");
 
     // ---- the balance, on its plinth
