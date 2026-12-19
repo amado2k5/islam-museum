@@ -1,3 +1,8 @@
+// The stylesheet keeps scrolling instant until this mark is set, so that an arrival at a fragment (/ar/#wings) is
+// never animated while fonts and pictures are still changing the layout (museum-sequence.css). Two frames after the
+// load event the browser has finished placing the reader; links followed from then on scroll smoothly as before.
+const settle = () => requestAnimationFrame(() => requestAnimationFrame(() => { document.documentElement.dataset.museumSettled = "true"; }));
+if (document.readyState === "complete") settle(); else addEventListener("load", settle, { once: true });
 // Native fragment navigation creates its own history entries. Keep the visible
 // entrance selections on each entry without intercepting links, scroll or history.
 const sequence = document.querySelector(".museum-sequence");

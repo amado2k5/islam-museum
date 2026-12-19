@@ -486,7 +486,11 @@ try {
       const subjects = page.locator('[data-arrival-subject]'); await subjects.last().click();
       check('subject_button_state_updates', await subjects.last().getAttribute('aria-pressed') === 'true' && await page.locator('[data-arrival-moments]:visible').count() === 1);
       const first = await page.locator('[data-discovery-link]').getAttribute('href');
-      await page.locator('[data-discovery-next]').click(); await page.locator('[data-discovery-previous]').click();
+      // Safari's engine on macOS leaves focus where it was when a pointer clicks a button, so only the keyboard can
+      // show there that focus stays on Previous once it becomes unavailable. Other engines keep the pointer path.
+      await page.locator('[data-discovery-next]').click();
+      if (engine === 'webkit') { await page.locator('[data-discovery-previous]').focus(); await page.keyboard.press('Enter'); }
+      else await page.locator('[data-discovery-previous]').click();
       check('previous_restores_story_and_focus', await page.locator('[data-discovery-link]').getAttribute('href') === first && await page.locator('[data-discovery-previous]').evaluate(e => document.activeElement === e && e.getAttribute('aria-disabled') === 'true'));
       await page.keyboard.press('Enter');
       check('unavailable_previous_is_inert', await page.locator('[data-discovery-link]').getAttribute('href') === first);
@@ -501,6 +505,58 @@ try {
         await page.waitForFunction(expected => JSON.stringify({ atmosphere: document.documentElement.dataset.atmosphere, theme: document.documentElement.dataset.theme, surface: document.documentElement.dataset.surface || null, story: document.querySelector('[data-discovery-link]')?.getAttribute('href'), explorer: document.querySelector('[data-discovery-explorer]')?.getAttribute('href'), subject: document.querySelector('[data-arrival-subject][aria-pressed="true"]')?.getAttribute('data-arrival-subject') }) === JSON.stringify(expected), before);
         check('native_back_restores_visit_composition', JSON.stringify(await composition(page)) === JSON.stringify(before), { before, after: await composition(page) });
       }
+    });
+  }
+
+  // A reader who follows a link far down the homepage and comes Back must find the same place. Playwright's Chromium
+  // keeps no page for Back, so the homepage is rebuilt: whatever it draws at random must come back from the history
+  // entry. Each wing's featured entry did not, and a title of another length moved the page by one to four lines of
+  // text (19 December 2026). Engines that keep the page pass this without rebuilding it.
+  for (const [lang, viewport] of [['en', { width: 1280, height: 720 }], ['ar', { width: 390, height: 844 }]]) {
+    await test(`home-back-place-${lang}-${viewport.width}`, { viewport }, async ({ page, check }) => {
+      await goto(page, `/${lang}/`);
+      const link = page.locator('#wings .wing-head').last();
+      await link.scrollIntoViewIfNeeded(); await settleScroll(page);
+      const place = async () => ({ featured: await page.locator('a[data-feat]').evaluateAll(links => links.map(a => a.getAttribute('href'))), top: await link.evaluate(e => e.getBoundingClientRect().top), y: await page.evaluate(() => scrollY), saved: await page.evaluate(() => Object.keys(history.state?.museumFeatured ?? {}).length) });
+      const before = await place();
+      await Promise.all([page.waitForURL(url => url.pathname !== `/${lang}/`), link.click()]);
+      await page.waitForLoadState('load'); await requireBuiltPage(page);
+      await page.goBack({ waitUntil: 'load' }); await requireBuiltPage(page); await settleScroll(page);
+      const after = await place();
+      check('each_wing_featured_entry_belongs_to_the_history_entry', before.featured.length > 0 && before.saved === before.featured.length && JSON.stringify(after.featured) === JSON.stringify(before.featured), { before, after });
+      check('native_back_returns_to_the_same_place', Math.abs(after.top - before.top) <= 8, { before: { top: before.top, y: before.y }, after: { top: after.top, y: after.y } });
+    });
+  }
+
+  // The Journey. "Continue exploring" adds a room and moves the focus to its heading. A link in that room must answer
+  // a press and release that arrive together, as a tap does, and Back must rebuild the same rooms around the same
+  // place. WebKit lost the tap while a :focus-within rule switched the room's content-visibility: the press took the
+  // focus out of the room, the room's content was left out until the next frame, and the release landed on the room
+  // (19 December 2026). The link followed is the room's explorer card, whose page every sample build has.
+  for (const [lang, viewport] of [['en', { width: 1280, height: 720 }], ['ar', { width: 390, height: 844 }]]) {
+    await test(`journey-continue-link-back-${lang}-${viewport.width}`, { viewport }, async ({ page, check }) => {
+      await goto(page, `/${lang}/`);
+      const rooms = page.locator('[data-journey-room]'), more = page.locator('[data-journey-more]');
+      const first = await rooms.count();
+      await more.scrollIntoViewIfNeeded(); await settleScroll(page);
+      await more.click();
+      await page.waitForFunction(n => document.querySelectorAll('[data-journey-room]').length === n + 1, first);
+      await settleScroll(page);
+      const link = rooms.last().locator('.journey-card-explorer h4 a');
+      check('continue_adds_one_room_and_moves_focus_to_its_heading', await rooms.last().evaluate(room => document.activeElement?.matches('.journey-room-label') === true && room.contains(document.activeElement)), { rooms: await rooms.count() });
+      await link.evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'instant' })); await settleScroll(page);
+      const place = async () => ({ rooms: await rooms.count(), top: await rooms.count() > first ? await link.evaluate(e => e.getBoundingClientRect().top) : null });
+      const href = await link.getAttribute('href'), box = await link.boundingBox(), was = await place();
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.down(); await page.mouse.up();
+      const followed = await page.waitForURL(url => url.pathname === href, { timeout: 15000 }).then(() => true, () => false);
+      check('a_tap_on_a_link_in_the_new_room_follows_it', followed, { href, url: page.url() });
+      if (!followed) return;
+      await page.waitForLoadState('load'); await requireBuiltPage(page);
+      await page.goBack({ waitUntil: 'load' }); await requireBuiltPage(page);
+      let now;
+      const deadline = Date.now() + 15000;
+      do { await settleScroll(page); now = await place(); } while ((now.rooms !== was.rooms || Math.abs(now.top - was.top) > 8) && Date.now() < deadline);
+      check('native_back_rebuilds_the_journey_rooms_at_the_same_place', now.rooms === was.rooms && Math.abs(now.top - was.top) <= 8, { was, now });
     });
   }
 
@@ -663,6 +719,26 @@ try {
       check('target_heading_is_not_obscured', state.height > 0 && state.top >= state.headerBottom-2 && state.top < state.viewport, state);
       check('no_horizontal_overflow', state.scrollWidth <= state.width+1);
       await shot('target');
+    });
+  }
+
+  // An arrival at a fragment must land on it when fonts and pictures come late, as they do on a real network.
+  // The homepage therefore scrolls at once until it has loaded, and always without JavaScript
+  // (museum-sequence.css, museum-sequence.ts). Safari's engine abandoned the animated jump on the Arabic and Urdu
+  // homepages and left the reader at the top (19 December 2026); that engine is the one that shows the failure.
+  for (const [lang, id, javaScriptEnabled] of [['ar','wings',true], ['ar','wings',false], ['ur','tour',true]]) {
+    await test(`fragment-late-${lang}-${javaScriptEnabled ? 'js' : 'nojs'}-${id}`, { javaScriptEnabled }, async ({ page, context, check }) => {
+      await context.route('**/*', async route => {
+        if (['font','image'].includes(route.request().resourceType())) await new Promise(resolve => setTimeout(resolve, 700));
+        await route.fallback();
+      });
+      if (javaScriptEnabled) await page.addInitScript(() => addEventListener('DOMContentLoaded', () => { globalThis.__scrollBeforeLoad = getComputedStyle(document.documentElement).scrollBehavior; }));
+      await goto(page, `/${lang}/#${id}`, javaScriptEnabled);
+      if (javaScriptEnabled) await page.waitForFunction(() => document.documentElement.dataset.museumSettled === 'true');
+      await settleScroll(page);
+      const state = await page.evaluate(id => { const target = document.getElementById(id), lead = target?.querySelector('h1,h2,h3,h4,h5,h6') || target, r = lead?.getBoundingClientRect(), header = document.querySelector('header.site'); return { hash: location.hash, top: r?.top, height: r?.height, headerBottom: getComputedStyle(header).position === 'static' ? 0 : header.getBoundingClientRect().bottom, viewport: innerHeight, beforeLoad: globalThis.__scrollBeforeLoad ?? null, settled: document.documentElement.dataset.museumSettled ?? null, behavior: getComputedStyle(document.documentElement).scrollBehavior }; }, id);
+      check('late_fonts_and_pictures_do_not_stop_the_fragment_arrival', state.hash === '#'+id && state.height > 0 && state.top >= state.headerBottom-2 && state.top < state.viewport, state);
+      check('homepage_scrolls_at_once_until_it_has_loaded', javaScriptEnabled ? state.beforeLoad === 'auto' && state.settled === 'true' : state.settled === null && state.behavior === 'auto', state);
     });
   }
 

@@ -56,6 +56,23 @@ preserves the seed, room count and visible-room offset without replacing the
 atmosphere, discovery or arrival-subject keys. Cold Back reconstruction yields
 between batches and must not pull the visitor back after new input.
 
+No rule may switch a room between `content-visibility: visible` and `auto` while
+a reader is using it. A room that holds the focus is kept rendered by `auto`
+itself in Chromium, Firefox and WebKit (measured 19 December 2026: with the
+focus in a room scrolled far off screen, that room is rendered and the others
+are not). Until that date a `.journey-room:focus-within` rule set the focused
+room to `visible`. "Continue exploring" moves the focus to the new room's
+heading; the press of a pointer on a link in that room took the focus out of the
+room, because WebKit does not focus a link on a press; the room went back to
+`auto`, and WebKit left its content out until the next frame. A release that
+arrived with the press, as a tap's does, landed on the room and the link did
+nothing. Chromium and Firefox focus the link, so the room never changed there.
+The rule is gone, and `journey-continue-link-back-*` in
+`tools/site-audit/browser-regressions.mjs` follows such a link with a press and
+release that arrive together, then comes Back to the same rooms and place.
+`.journey-restoring` still sets rooms to `visible` while a Back is rebuilt; no
+reader can act on the page during that.
+
 Earlier loaded cards stay in the DOM: they are not recycled out from under focus,
 Find or assistive technology. `content-visibility` avoids offscreen layout/paint
 where supported; it does **not** bound DOM memory. Do not claim that an arbitrarily

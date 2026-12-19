@@ -65,12 +65,17 @@ html:is([lang="ar"],[lang="ur"]) .vps-entrance :is(.vp-nm,.vp-ln) { line-height:
    content motion only for explicitly opted-in, measured chapters. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) and (min-width: 761px) {
-    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]):has(> .museum-home) { scroll-behavior: smooth; }
+    :root.js[data-museum-settled]:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]):has(> .museum-home) { scroll-behavior: smooth; }
     /* The continuous background stays fixed as discovery rooms are appended.
        Scene-local foreground timelines provide depth without changing progress
        when the total document height grows. */
   }
 }
+/* Scrolling is instant until the homepage has loaded: museum-sequence.ts sets data-museum-settled after the load
+   event, so without JavaScript it stays instant. A reader who arrives at a fragment must land on it. Safari's engine
+   abandons an animated jump when late fonts or pictures change the layout under it, and /ar/#wings and /ur/#tour
+   then left the reader at the top of the page (19 December 2026). Smooth scrolling returns for links followed later. */
+:root:not([data-museum-settled]):has(> .museum-home) { scroll-behavior: auto; }
 @media (forced-colors: active) { .museum-home .vps-entrance .vps-grid { border-color: CanvasText; box-shadow: none; } }
 @media print { .museum-scene { display: block; min-block-size: 0; padding: 0; } .museum-scene-body { transform: none !important; animation: none !important; } .museum-scene-next { display: none; } .museum-home .vps-entrance .vps-grid { display: block; padding: 0; border: 0; box-shadow: none; } .museum-home .vps-entrance .vp { display: block; padding: .5rem 0; } .museum-home .vps-entrance .vp > .door { display: none; } }
 

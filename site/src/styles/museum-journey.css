@@ -7,7 +7,10 @@
 .journey-exits { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .journey-exits a, .journey-all a { display: inline-flex; align-items: center; min-block-size: 44px; gap: .75rem; }
 .journey-room { position: relative; isolation: isolate; margin-block: clamp(2rem, 5vh, 4rem); padding: clamp(1.25rem, 3vh, 3rem) clamp(.75rem, 1.6vw, 2.5rem); content-visibility: auto; contain-intrinsic-block-size: auto 35rem; }
-.journey-room:focus-within { content-visibility: visible; }
+/* No rule may switch a room between visible and auto while a reader is using it. A room that holds the focus is
+   already kept rendered by content-visibility: auto itself. A :focus-within rule that set it to visible made the room
+   go back to auto on the press of a pointer; Safari's engine then left the room's content out until its next frame, so
+   a tap on a link in the room just opened by "Continue exploring" landed on the room and did nothing (19 December 2026). */
 .journey-restoring [data-journey-room] { content-visibility: visible; }
 .journey-room-label { position: relative; font-size: .9rem; font-weight: 400; color: var(--muted); padding: .5rem .75rem .75rem; border-block-end: 1px solid var(--line); background: var(--bg); scroll-margin-block-start: calc(var(--topbar-h, 7rem) + 1rem); }
 .journey-cards { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); list-style: none; margin: 0; padding: 0; }

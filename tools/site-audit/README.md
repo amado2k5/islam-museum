@@ -84,12 +84,15 @@ inside `--out`: on Linux, Chromium opens a socket inside its temp folder, a
 socket path holds at most 107 bytes, and the deeper folder stopped the browser
 from starting in CI ("Socket path too long"). `--browser firefox` and
 `--browser webkit` are optional after installing those Playwright browsers.
+WebKit needs the HTTPS preview: the production CSP upgrades every request to
+HTTPS, and WebKit applies that to a loopback address too, so over plain HTTP
+no script, font or picture loads and every case fails.
 Chromium uses the full bundled browser (`channel: 'chromium'`). For a local TLS
 certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 88 Chromium cases (87 in Firefox/WebKit) cover seven languages in
+The default 95 Chromium cases (94 in Firefox/WebKit) cover seven languages in
 Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
 onward cue must fit; the complete document intentionally continues below it.
 The nine Viewpoint routes and Browse are checked in their exact order, with their
@@ -100,7 +103,10 @@ change is deliberately approved; never infer expected destinations from the
 same rendered links being tested.
 
 Each home case enters Discovery with the native onward link before testing
-subject state and Previous focus. The new hash entry must own the same visit
+subject state and Previous focus. WebKit on macOS leaves focus where it was when
+a pointer clicks a button, so there the Previous step uses the keyboard; the
+promise checked is the same, that focus stays on Previous when it becomes
+unavailable. The new hash entry must own the same visit
 composition. Sampled real-link/Back checks retain that composition. Compact
 EN/AR PageTools keyboard focus and all four legacy home fragments with
 JavaScript on/off remain covered. The Chromium print case checks the native
@@ -114,6 +120,25 @@ explicit print exclusions, each in its one reviewed place: University and School
 in the learning scene, the DIVE banner after the World and Future strips in
 their scene. A missing, extra or moved banner fails the case; only the
 otherwise-empty learning scene may collapse.
+Two `home-back-place-*` cases (English at 1280×720, Arabic at 390×844) follow
+the last wing's link and come Back: each wing's featured entry must be the one
+shown before, and the link must be within 8 px of where it was. Chromium under
+Playwright keeps no page for Back, so this is the rebuilt-page path; whatever
+the homepage draws at random must be saved in its history entry
+(`museumFeatured` beside `museumDiscovery` and `museumArrivalSubject`).
+Two `journey-continue-link-back-*` cases press "Continue exploring", require
+one new room with the focus on its heading, follow that room's explorer link
+with a press and release that arrive together, and come Back: the same number of
+rooms, and the link within 8 px of where it was. The first half is the WebKit
+path (a tap that the room swallowed), the second is the rebuilt-page path in
+Chromium. Every sample build has the explorer pages.
+Three `fragment-late-*` cases hold fonts and pictures back by 700 ms and require
+the arrival at `/ar/#wings` (with and without JavaScript) and `/ur/#tour` to land
+on its section. The homepage scrolls at once until it has loaded
+(`data-museum-settled`, set two frames after the load event) and always without
+JavaScript; smooth scrolling returns for links followed later. Only WebKit showed
+the failure this guards against, so run that engine after changing homepage
+scrolling.
 No disclosure needs to be opened to reach or print the content. Bounded EN/AR checks in all three appearances also cover
 the five Learn actions, Pagefind and timeline search fields, native positive/no-match/clear
 queries, and conservative contrast bounds for computed timeline cover gradients.

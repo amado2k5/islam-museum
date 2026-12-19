@@ -30,7 +30,7 @@ flowchart LR
 | Full build | `npm run build` | 0 validation errors; graph, derive, API and Astro all complete — ~12,900+ pages at last status snapshot (now larger) |
 | PR CI | `.github/workflows/validate.yml` | validate + tests + build on every pull request |
 | Accessibility scan | `npm run axe` on the built sample (PR CI) | axe-core finds no violation on seven routes in each of the seven languages |
-| Browser regressions | `node tools/site-audit/browser-regressions.mjs --base <built HTTPS preview> --out <empty folder>` (PR CI, Chromium) | 88 cases on the built pages: the homepage in seven languages and three appearances, keyboard and focus, fragments, Back, print, timeline contrast (`tools/site-audit/README.md`). `--browser firefox` runs the same cases locally |
+| Browser regressions | `node tools/site-audit/browser-regressions.mjs --base <built HTTPS preview> --out <empty folder>` (PR CI, Chromium) | 95 cases on the built pages: the homepage in seven languages and three appearances, keyboard and focus, fragments, Back, the Journey, print, timeline contrast (`tools/site-audit/README.md`). `--browser firefox` and `--browser webkit` run the same cases locally; run them after a change to homepage scrolling, focus or history |
 | Deploy hygiene | `r2-secrets-check.yml`, `r2-sync-test.yml`, `r2-sync-parallel-test.yml`, `r2-html-test.yml`, `r2-seed.yml` | R2 deploy path is testable without touching production |
 | Worker tests | `workers/*/test` | r2-sync manifest diff logic |
 
