@@ -9,7 +9,7 @@
 // Communities are made when the diver comes within reach of them, already in their places (each one's rules are
 // run for some seconds first), and let go when the diver is far.
 import * as THREE from "three/webgpu";
-import { type Group, type Kind, behave, groupRandom, settle } from "./behave";
+import { type Group, type Kind, behave, groupRandom, settle, turnHunters } from "./behave";
 import { FAR, FINE, MID, buildFish } from "./fish";
 import { Herd } from "./herd";
 import { fishMaterial } from "./shader";
@@ -17,7 +17,7 @@ import { Pool, headingQuat } from "./sim";
 import { paintSkin } from "./skin";
 import { FISH, type FishSpecies } from "./species";
 import type { Eye, Home, LifeContext, LifeLayer } from "./types";
-import { mixKey, seeded, surge } from "./util";
+import { UPSTREAM, mixKey, seeded, surge } from "./util";
 import { Wanderers } from "./wanderers";
 
 /** The humphead wrasse is not yet fit to be seen close (see where it is placed). */
@@ -26,22 +26,26 @@ const HUMPHEAD_READY: boolean = false;
 /** How many of each species may be alive at once, by tier. */
 // (Extreme draws the animals Ultra does: their number is the reef's, not the picture's)
 const CAPS: Record<string, Record<string, number>> = {
-  extreme: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
-  ultra: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
-  high: { anthias: 1000, chromis: 260, fusilier: 420, sergeant: 130, butterfly: 32, sohal: 20, parrot: 28, napoleon: 3 },
-  balanced: { anthias: 420, chromis: 160, fusilier: 240, sergeant: 80, butterfly: 20, sohal: 12, parrot: 18, napoleon: 2 },
-  low: { anthias: 200, chromis: 80, fusilier: 120, sergeant: 40, butterfly: 12, sohal: 8, parrot: 10, napoleon: 1 },
+  extreme: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40 },
+  ultra: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40 },
+  high: { anthias: 1400, chromis: 400, fusilier: 560, sergeant: 200, butterfly: 48, sohal: 26, parrot: 42, napoleon: 3, snapper: 320, angel: 8, trevally: 18, cleaner: 30 },
+  balanced: { anthias: 600, chromis: 220, fusilier: 300, sergeant: 110, butterfly: 28, sohal: 14, parrot: 24, napoleon: 2, snapper: 160, angel: 5, trevally: 10, cleaner: 16 },
+  low: { anthias: 280, chromis: 110, fusilier: 150, sergeant: 56, butterfly: 16, sohal: 8, parrot: 12, napoleon: 1, snapper: 80, angel: 3, trevally: 6, cleaner: 8 },
 };
 /** Instances per level of detail: finest, middle, far. */
 const LEVELS: Record<string, [number, number, number]> = {
-  anthias: [60, 300, 1300],
-  chromis: [40, 160, 320],
-  fusilier: [60, 260, 520],
-  sergeant: [30, 100, 160],
-  butterfly: [10, 30, 40],
-  sohal: [8, 20, 24],
-  parrot: [10, 28, 36],
+  anthias: [60, 300, 1800],
+  chromis: [40, 160, 520],
+  fusilier: [60, 260, 720],
+  sergeant: [30, 100, 260],
+  butterfly: [10, 30, 60],
+  sohal: [8, 20, 32],
+  parrot: [10, 28, 56],
   napoleon: [4, 4, 4],
+  snapper: [40, 160, 420],
+  angel: [4, 8, 10],
+  trevally: [8, 16, 24],
+  cleaner: [8, 20, 40],
 };
 /** Communities are made inside this distance and let go beyond the second. */
 const MAKE = 72;
@@ -180,17 +184,25 @@ export class Life implements LifeLayer {
     const out: Group[] = [];
     const add = (g: Group | undefined): void => { if (g) out.push(g); };
     const r = Math.max(1.2, Math.min(h.r, 6));
-    if (rnd() < (h.kind === "wall" ? 0.9 : 0.85)) add(this.makeGroup("cloud", "anthias", key + 1, h.x, h.y, h.z, r, Math.round(Math.min(45, 5 * r * (0.6 + 0.8 * rnd()) + 8))));
-    if (h.kind === "head" && rnd() < 0.55) {
+    if (rnd() < (h.kind === "wall" ? 0.9 : 0.85)) add(this.makeGroup("cloud", "anthias", key + 1, h.x, h.y, h.z, r, Math.round(Math.min(60, 6.5 * r * (0.6 + 0.8 * rnd()) + 10))));
+    if (h.kind === "head" && rnd() < 0.7) {
       // a branching coral on the head's top, off its centre: a small cloud of chromis right over it
       const a = rnd() * Math.PI * 2;
       const cx = h.x + Math.cos(a) * r * 0.35;
       const cz = h.z + Math.sin(a) * r * 0.35;
-      add(this.makeGroup("cloud", "chromis", key + 2, cx, h.y - 0.2, cz, 0.9 + rnd() * 0.5, Math.round(10 + 16 * rnd())));
+      add(this.makeGroup("cloud", "chromis", key + 2, cx, h.y - 0.2, cz, 0.9 + rnd() * 0.5, Math.round(14 + 22 * rnd())));
     }
-    if (h.kind !== "wall" && rnd() < 0.4) add(this.makeGroup("loose", "sergeant", key + 3, h.x, h.y, h.z, r, Math.round(4 + 8 * rnd())));
-    if (h.kind !== "wall" && rnd() < 0.32) add(this.makeGroup("pair", "butterfly", key + 4, h.x, h.y, h.z, r, 2));
-    if (rnd() < 0.25) add(this.makeGroup("graze", "parrot", key + 5, h.x, h.y, h.z, r * 1.1, 1 + Math.floor(rnd() * 2.4)));
+    if (h.kind !== "wall" && rnd() < 0.55) add(this.makeGroup("loose", "sergeant", key + 3, h.x, h.y, h.z, r, Math.round(5 + 10 * rnd())));
+    if (h.kind !== "wall" && rnd() < 0.42) add(this.makeGroup("pair", "butterfly", key + 4, h.x, h.y, h.z, r, 2));
+    if (rnd() < 0.35) add(this.makeGroup("graze", "parrot", key + 5, h.x, h.y, h.z, r * 1.1, 1 + Math.floor(rnd() * 2.4)));
+    // a cleaning station: one wrasse or a pair, dancing off the head's flank
+    if (h.kind === "head" && rnd() < 0.3) add(this.makeGroup("clean", "cleaner", key + 6, h.x, h.y, h.z, r, 1 + Math.floor(rnd() * 1.8)));
+    // a resting shoal of snappers in the lee of a big head, low beside it
+    if (h.kind === "head" && h.r >= 2.6 && rnd() < 0.3) {
+      const lee = r + 0.9;
+      const hx = h.x - UPSTREAM.x * lee, hz = h.z - UPSTREAM.z * lee;
+      add(this.makeGroup("hang", "snapper", key + 7, hx, Math.min(-2, Math.max(this.floorAt(hx, hz) + 0.9, h.y - 0.8)), hz, 1.3 + 0.6 * rnd(), Math.round(18 + 30 * rnd()), { a: 0.9 }));
+    }
     return out;
   }
 
@@ -214,6 +226,16 @@ export class Life implements LifeLayer {
       if (this.communities.has(key) || d > MAKE) continue;
       out.push({ key, d, make: () => ({ key, x: h.x, z: h.z, reach: h.r + 6, groups: this.residents(h, key) }) });
     }
+    // ---- the sheltered water of the old stones: a resting shoal in each
+    (ctx.shelters ?? []).forEach((sh, n) => {
+      const key = mixKey(n + 1, 0x5e17, ctx.seed);
+      const d = Math.hypot(sh.x - eye.x, sh.z - eye.z);
+      if (this.communities.has(key) || d > MAKE) return;
+      out.push({ key, d, make: () => {
+        const g = this.makeGroup("hang", "snapper", key, sh.x, sh.y, sh.z, sh.r, sh.count, { a: sh.deep });
+        return g ? { key, x: sh.x, z: sh.z, reach: sh.r + 4, groups: [g] } : undefined;
+      } });
+    });
     // ---- the open water, from a lattice of its own
     const lattice = (cell: number, salt: number, fn: (x: number, z: number, rnd: () => number, key: number) => Group[] | undefined, reach: number) => {
       const span = Math.ceil((MAKE + reach) / cell);
@@ -261,6 +283,21 @@ export class Life implements LifeLayer {
       const g = this.makeGroup("patrol", "sohal", key, cx, floor + 1, cz, 6, 1, { dir: Math.atan2(cz, cx) + Math.PI / 2, a: 5 + 4 * rnd() });
       return g ? [g] : undefined;
     }, 12);
+    // angelfish: one to a range, now and then a pair
+    lattice(38, 0x4a9e, (x, z, rnd, key) => {
+      if (!inReef(x, z, 395, 610) || rnd() > 0.55) return undefined;
+      const g = this.makeGroup("roam", "angel", key, x, this.floorAt(x, z), z, 13, rnd() < 0.25 ? 2 : 1);
+      return g ? [g] : undefined;
+    }, 16);
+    // trevally: a pack to a long stretch of the reef's edge
+    lattice(95, 0x7e4a, (x, z, rnd, key) => {
+      if (!inReef(x, z, 400, 620) || rnd() > 0.7) return undefined;
+      const floor = this.floorAt(x, z);
+      const y = Math.max(-30, Math.min(-4, floor + 2.5 + 2 * rnd()));
+      const radial = Math.atan2(z, x);
+      const g = this.makeGroup("hunt", "trevally", key, x, y, z, 6, 3 + Math.floor(rnd() * 4), { dir: radial + Math.PI / 2 + (rnd() - 0.5) * 0.5, a: 26 + 14 * rnd(), b: 7 + 5 * rnd() });
+      return g ? [g] : undefined;
+    }, 42);
     // the humphead wrasse: a few over the whole reef, each with a wide round
     lattice(110, 0x3c3c, (x, z, rnd, key) => {
       // (held back from the sea: seen at a metre its body is still a box with scales in rows, and a great fish
@@ -350,6 +387,7 @@ export class Life implements LifeLayer {
       for (let s = 0; s < n; s++) {
         const t = time - dt + (s + 1) * h;
         surge(t, this.sg);
+        turnHunters();
         for (const c of this.communities.values()) for (const g of c.groups) behave(g, h, t, eye, this.sg.x, this.sg.z, this.floorAt);
       }
     }

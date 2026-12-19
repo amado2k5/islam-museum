@@ -6,7 +6,8 @@
 // drawn on the rim, in its true direction from the diver, so that a place behind them shows at the bottom and they
 // know to turn round; nearer than that it comes inside the rim, nearer the dot the nearer it is, and on the dot when
 // the diver is in it. Places come as a list, so that the court is the first of them and others are added as the
-// ocean gains them.
+// ocean gains them. The second, since 18 December 2026, is the Observatory of the Meridian: each kind of place has a
+// mark and a colour of its own (the court a gold horseshoe arch, the observatory a turquoise arc under a star).
 //
 // The chart is shown at every graphics level and by default; the graphics card has a box to hide it, and the choice
 // is not kept: a page loaded again shows it again. It is drawn on a small canvas of its own, at most twenty times a
@@ -21,8 +22,8 @@ export interface Place {
   x: number;
   /** metres south */
   z: number;
-  /** how it is drawn on the chart */
-  icon: "court";
+  /** how it is drawn on the chart: each kind of place has a mark and a colour of its own */
+  icon: "court" | "observatory";
 }
 
 /** metres from the dot to the rim */
@@ -162,7 +163,7 @@ export class Radar {
     for (const { p, at } of marks) {
       const x = c + at.dx * rim;
       const y = c + at.dy * rim;
-      if (p.icon === "court") court(g, x, y, at.r >= 1 ? 1 : 1.15);
+      MARKS[p.icon](g, x, y, at.r >= 1 ? 1 : 1.15);
     }
     // the diver
     g.fillStyle = "#ffffff";
@@ -191,6 +192,56 @@ export class Radar {
   }
 }
 
+/** The colour of each kind of place on the chart: no two are alike, so that a mark is known at a glance. */
+export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3" };
+
+/**
+ * The observatory's mark, in turquoise: the instrument it is known by, a sixth of a circle with its two radii,
+ * standing on its point, and over it a star of four rays.
+ */
+function observatory(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
+  g.save();
+  g.translate(x, y);
+  g.fillStyle = "rgba(4, 20, 31, 0.85)";
+  g.beginPath();
+  g.arc(0, 0, 9.5 * scale, 0, Math.PI * 2);
+  g.fill();
+  g.strokeStyle = COLOURS.observatory;
+  g.fillStyle = COLOURS.observatory;
+  // (a thin ring round it, the round wall of the observatory: with it the mark is not taken for a pin)
+  g.lineWidth = 1.1;
+  g.beginPath();
+  g.arc(0, 0, 9.5 * scale, 0, Math.PI * 2);
+  g.stroke();
+  g.lineWidth = 2.3;
+  g.lineJoin = "round";
+  g.lineCap = "round";
+  // the arc: its middle below the mark's own, opening upward, thirty degrees to either side
+  const r = 10 * scale;
+  const cy = 6 * scale;
+  const half = Math.PI / 6 + 0.12;
+  g.beginPath();
+  g.moveTo(0, cy);
+  g.lineTo(-Math.sin(half) * r, cy - Math.cos(half) * r);
+  g.arc(0, cy, r, -Math.PI / 2 - half, -Math.PI / 2 + half);
+  g.closePath();
+  g.stroke();
+  // the star, between the radii: four rays
+  const sy = cy - r * 0.52;
+  const long = 2.9 * scale;
+  const short = 0.85 * scale;
+  g.beginPath();
+  for (let k = 0; k < 8; k++) {
+    const a = (k * Math.PI) / 4;
+    const d = k % 2 ? short : long;
+    if (k === 0) g.moveTo(Math.sin(a) * d, sy - Math.cos(a) * d);
+    else g.lineTo(Math.sin(a) * d, sy - Math.cos(a) * d);
+  }
+  g.closePath();
+  g.fill();
+  g.restore();
+}
+
 /** The court's mark: a horseshoe arch in gold, the shape the court is known by. */
 function court(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
   const w = 7 * scale;
@@ -201,7 +252,7 @@ function court(g: CanvasRenderingContext2D, x: number, y: number, scale: number)
   g.beginPath();
   g.arc(0, 0, 9.5 * scale, 0, Math.PI * 2);
   g.fill();
-  g.strokeStyle = "#e9c46a";
+  g.strokeStyle = COLOURS.court;
   g.lineWidth = 2;
   g.lineJoin = "round";
   g.beginPath();
@@ -220,3 +271,6 @@ function court(g: CanvasRenderingContext2D, x: number, y: number, scale: number)
   g.stroke();
   g.restore();
 }
+
+/** How each kind of place is drawn. */
+const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory };

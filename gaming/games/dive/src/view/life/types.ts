@@ -30,6 +30,16 @@ export interface LifeContext {
   obstacles(x: number, z: number, r: number): Obstacle[];
   /** the places within `r` metres of a point on the map where animals live */
   homes(x: number, z: number, r: number): Home[];
+  /** sheltered water among old stones where a shoal rests by day: its middle, its radius, its depth and how many */
+  shelters?: Shelter[];
+}
+export interface Shelter {
+  x: number;
+  y: number;
+  z: number;
+  r: number;
+  deep: number;
+  count: number;
 }
 export interface Eye {
   x: number;

@@ -555,6 +555,204 @@ const NAPOLEON_PAINT: Painter = {
 };
 
 // ---------------------------------------------------------------------------------------------------------------
+// Bluestripe snapper, Lutjanus kasmira: bright yellow with four pale blue stripes edged dark, the belly white. By
+// day it does not feed: it hangs in a close shoal in the shelter of a coral head or an overhang, hardly moving.
+const SNAPPER_SHAPE: FishShape = {
+  top: [[0, 0.03], [0.05, 0.085], [0.15, 0.15], [0.3, 0.195], [0.45, 0.2], [0.62, 0.17], [0.8, 0.105], [0.93, 0.06], [1, 0.055]],
+  bottom: [[0, 0.02], [0.06, 0.065], [0.2, 0.13], [0.38, 0.165], [0.55, 0.155], [0.72, 0.11], [0.88, 0.062], [1, 0.052]],
+  width: [[0, 0.025], [0.1, 0.065], [0.3, 0.09], [0.5, 0.085], [0.75, 0.05], [1, 0.02]],
+  mouthY: 0.0,
+  nose: 0.08,
+  section: 1.0,
+  eye: { t: 0.13, y: 0.06, r: 0.05 },
+  dorsal: { t0: 0.3, t1: 0.84, h: [[0, 0.05], [0.08, 0.12], [0.3, 0.125], [0.5, 0.1], [0.62, 0.105], [0.85, 0.11], [1, 0.03]], rake: 0.4, spines: 10, spineEnd: 0.55, rays: 14 },
+  anal: { t0: 0.62, t1: 0.84, h: [[0, 0.05], [0.25, 0.12], [0.7, 0.11], [1, 0.03]], rake: 0.5, spines: 3, spineEnd: 0.22, rays: 8 },
+  caudal: { shape: "forked", mid: 0.16, lobe: 0.34, spread: 0.5, rays: 17 },
+  pectoral: { t: 0.3, y: -0.03, base: 0.07, len: 0.3, shape: "pointed", rest: 0.3, tilt: 0.3, fan: 0.7, rays: 16 },
+  pelvic: { t: 0.34, y: 0, base: 0.03, len: 0.2, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
+  gill: 0.27,
+};
+/** the four stripes: where each lies on the flank at the gill cover (as a share of the half-height), rising aft */
+const SNAPPER_STRIPES = [0.72, 0.4, 0.08, -0.24];
+const SNAPPER_PAINT: Painter = {
+  scale: 0.028,
+  scaleShow: 0.5,
+  iris: [0.85, 0.75, 0.4],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.97, 0.95, 0.9], [1, 0.84, 0.12], smooth(-0.62, -0.3, rel));
+    c = mixc(c, [0.9, 0.7, 0.1], smooth(0.5, 1, rel) * 0.5);
+    let stripe = 0;
+    for (const s of SNAPPER_STRIPES) {
+      const at = s + 0.22 * (t - 0.27) + (barWobble(t * 6, s * 9) - 0.5) * 0.03;
+      const d = Math.abs(rel - at);
+      // pale blue, with a fine dark edge on each side
+      c = mixc(c, [0.28, 0.24, 0.3], (1 - smooth(0.05, 0.075, d)) * 0.7 * smooth(0.03, 0.1, t) * (1 - smooth(0.9, 0.99, t)));
+      const k = (1 - smooth(0.03, 0.05, d)) * smooth(0.03, 0.1, t) * (1 - smooth(0.9, 0.99, t));
+      c = mixc(c, [0.62, 0.82, 0.98], k);
+      stripe = Math.max(stripe, k);
+    }
+    // faint grey lines along the white belly
+    c = mixc(c, [0.8, 0.8, 0.78], (1 - smooth(0.02, 0.05, Math.abs(((rel + 1) * 6) % 1 - 0.5))) * smooth(-0.55, -0.7, rel) * 0.35);
+    return [c[0], c[1], c[2], 0.35 * (1 - stripe) + 0.4 * smooth(-0.5, -0.8, rel)];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([1, 0.82, 0.1], [1, 0.9, 0.35], v);
+    let mask = 1;
+    if (tile === 0) mask = finMask(u, v, 10, 0.55, ragged);
+    if (tile === 1) mask = finMask(u, v, 3, 0.22, ragged);
+    if (tile === 2) c = mixc(c, [0.25, 0.2, 0.1], smooth(0.88, 0.97, v) * 0.6);
+    if (tile === 4) c = [0.98, 0.94, 0.8];
+    c = shade(c, 1 - 0.13 * finRayLine(SNAPPER_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
+// Arabian angelfish, Pomacanthus maculosus (Red Sea and the Gulf): a tall disc of deep blue, every scale edged
+// darker, with one yellow blotch like a crescent on the middle of each flank; the dorsal and the anal drawn out
+// behind into long points. It keeps a range to itself, and it is curious: it comes to look at a diver.
+const ANGEL_SHAPE: FishShape = {
+  top: [[0, 0.035], [0.04, 0.07], [0.1, 0.17], [0.2, 0.28], [0.32, 0.35], [0.45, 0.365], [0.6, 0.335], [0.75, 0.25], [0.88, 0.14], [0.96, 0.1], [1, 0.095]],
+  bottom: [[0, 0.03], [0.06, 0.08], [0.15, 0.2], [0.3, 0.31], [0.45, 0.34], [0.6, 0.32], [0.75, 0.24], [0.88, 0.14], [1, 0.09]],
+  width: [[0, 0.02], [0.1, 0.05], [0.3, 0.08], [0.5, 0.074], [0.75, 0.045], [1, 0.02]],
+  mouthY: 0.0,
+  nose: 0.1,
+  section: 1.1,
+  eye: { t: 0.16, y: 0.085, r: 0.04 },
+  dorsal: { t0: 0.26, t1: 0.95, h: [[0, 0.04], [0.1, 0.09], [0.4, 0.12], [0.62, 0.2], [0.8, 0.34], [0.9, 0.2], [1, 0.04]], rake: 0.75, spines: 12, spineEnd: 0.5, rays: 21 },
+  anal: { t0: 0.52, t1: 0.95, h: [[0, 0.05], [0.25, 0.14], [0.6, 0.3], [0.8, 0.2], [1, 0.04]], rake: 0.75, spines: 3, spineEnd: 0.15, rays: 20 },
+  caudal: { shape: "truncate", mid: 0.24, lobe: 0.26, spread: 0.34, rays: 17 },
+  pectoral: { t: 0.33, y: -0.05, base: 0.09, len: 0.24, shape: "rounded", rest: 0.3, tilt: 0.3, fan: 0.8, rays: 19 },
+  pelvic: { t: 0.36, y: 0, base: 0.035, len: 0.22, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
+  gill: 0.27,
+};
+const angelBlotch = noise2(91);
+const ANGEL_PAINT: Painter = {
+  scale: 0.034,
+  scaleShow: 1,
+  iris: [0.75, 0.6, 0.25],
+  lips: [0.5, 0.55, 0.75],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.2, 0.3, 0.66], [0.13, 0.19, 0.5], smooth(-0.6, 0.8, rel));
+    c = mixc(c, [0.3, 0.42, 0.72], (1 - smooth(0.05, 0.22, t)) * 0.6);
+    // the blotch: a crescent standing on the flank behind its middle, bowed backward, its edge broken
+    const bow = 0.6 + 0.07 * (1 - (rel - 0.1) ** 2 * 2.2);
+    const half = 0.055 * Math.max(0, 1 - ((rel - 0.12) / 0.78) ** 2) ** 0.6 + (angelBlotch(t * 30, y * 30) - 0.5) * 0.018;
+    const k = 1 - smooth(half - 0.012, half + 0.006, Math.abs(t - bow));
+    c = mixc(c, [1, 0.86, 0.22], k * (rel > -0.7 && rel < 0.9 ? 1 : 0));
+    // dark dots on the nape and the forehead
+    const dot = hash1(Math.floor(t * 46) * 7.1 + Math.floor(y * 46) * 3.3);
+    if (t < 0.34 && rel > 0.25 && dot > 0.8) c = shade(c, 0.55);
+    return [c[0], c[1], c[2], 0.06];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([0.15, 0.22, 0.52], [0.24, 0.36, 0.7], v);
+    let mask = 1;
+    if (tile === 0) mask = finMask(u, v, 12, 0.5, ragged, 0.2);
+    if (tile === 1) mask = finMask(u, v, 3, 0.15, ragged, 0.2);
+    if (tile === 0 || tile === 1) c = mixc(c, [0.55, 0.7, 0.95], smooth(0.9, 0.97, v) * 0.8);
+    // the tail is pale: a clear yellow-grey, finely dotted blue
+    if (tile === 2) c = mixc([0.8, 0.82, 0.6], [0.9, 0.9, 0.75], v);
+    if (tile === 3) c = [0.3, 0.4, 0.7];
+    c = shade(c, 1 - 0.14 * finRayLine(ANGEL_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
+// Bluefin trevally, Caranx melampygus: a hunter of the reef's edge, brassy silver freckled with blue-black, its fins
+// electric blue. It goes about in a small pack, cruising and then running, and the small fish take cover from it.
+const TREVALLY_SHAPE: FishShape = {
+  top: [[0, 0.03], [0.05, 0.095], [0.15, 0.165], [0.3, 0.195], [0.45, 0.19], [0.62, 0.15], [0.8, 0.08], [0.93, 0.036], [1, 0.03]],
+  bottom: [[0, 0.02], [0.06, 0.06], [0.2, 0.125], [0.38, 0.155], [0.55, 0.145], [0.72, 0.1], [0.88, 0.046], [1, 0.03]],
+  width: [[0, 0.025], [0.1, 0.06], [0.3, 0.08], [0.5, 0.075], [0.75, 0.045], [1, 0.016]],
+  mouthY: -0.01,
+  nose: 0.07,
+  section: 1.0,
+  eye: { t: 0.12, y: 0.05, r: 0.04 },
+  dorsal: { t0: 0.32, t1: 0.9, h: [[0, 0.03], [0.06, 0.085], [0.25, 0.05], [0.34, 0.045], [0.42, 0.17], [0.55, 0.07], [1, 0.03]], rake: 0.6, spines: 8, spineEnd: 0.32, rays: 22 },
+  anal: { t0: 0.56, t1: 0.9, h: [[0, 0.04], [0.12, 0.15], [0.35, 0.06], [1, 0.03]], rake: 0.6, spines: 3, spineEnd: 0.1, rays: 18 },
+  caudal: { shape: "forked", mid: 0.08, lobe: 0.4, spread: 0.72, rays: 17 },
+  pectoral: { t: 0.29, y: -0.02, base: 0.06, len: 0.36, shape: "falcate", rest: 0.25, tilt: 0.35, fan: 0.5, rays: 20 },
+  pelvic: { t: 0.33, y: 0, base: 0.025, len: 0.14, shape: "pointed", rest: 0.4, tilt: 0, fan: 0.5, rays: 6 },
+  gill: 0.25,
+};
+const TREVALLY_PAINT: Painter = {
+  scale: 0.012,
+  scaleShow: 0.25,
+  iris: [0.8, 0.78, 0.6],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.9, 0.92, 0.93], [0.62, 0.7, 0.66], smooth(-0.4, 0.4, rel));
+    c = mixc(c, [0.34, 0.46, 0.52], smooth(0.35, 1, rel));
+    // blue-black freckles over the back and the upper flank
+    const cell = hash1(Math.floor(t * 70) * 5.3 + Math.floor(y * 70) * 9.7);
+    if (rel > -0.1 && cell > 0.86 && t > 0.2) c = mixc(c, [0.08, 0.14, 0.3], 0.75 * smooth(-0.1, 0.3, rel));
+    // the scutes: a line of keeled plates along the straight part of the lateral line
+    c = mixc(c, [0.55, 0.6, 0.6], (1 - smooth(0.006, 0.014, Math.abs(y - o.c(t)))) * smooth(0.6, 0.7, t) * 0.7);
+    return [c[0], c[1], c[2], 0.75 - 0.35 * smooth(0.3, 1, rel)];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([0.1, 0.36, 0.85], [0.2, 0.55, 0.98], v);
+    let mask = 1;
+    if (tile === 0) mask = finMask(u, v, 8, 0.32, ragged, 0.3);
+    if (tile === 1) mask = finMask(u, v, 3, 0.1, ragged, 0.2);
+    if (tile === 3) c = [0.7, 0.78, 0.8];
+    if (tile === 4) c = [0.85, 0.88, 0.9];
+    c = shade(c, 1 - 0.12 * finRayLine(TREVALLY_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
+// Bluestreak cleaner wrasse, Labroides dimidiatus: a finger of a fish, pale blue and white, with a black stripe that
+// starts at the snout and widens to take the whole tail. It keeps a station on the reef and dances there, bobbing
+// tail-up, to say what it is; other fishes come to it to be cleaned.
+const CLEANER_SHAPE: FishShape = {
+  top: [[0, 0.02], [0.06, 0.055], [0.15, 0.09], [0.3, 0.11], [0.5, 0.112], [0.7, 0.095], [0.88, 0.07], [1, 0.062]],
+  bottom: [[0, 0.015], [0.06, 0.05], [0.2, 0.09], [0.4, 0.108], [0.6, 0.1], [0.8, 0.078], [1, 0.06]],
+  width: [[0, 0.018], [0.1, 0.045], [0.3, 0.06], [0.5, 0.056], [0.75, 0.036], [1, 0.016]],
+  mouthY: 0.0,
+  nose: 0.07,
+  section: 1.0,
+  eye: { t: 0.12, y: 0.03, r: 0.034 },
+  dorsal: { t0: 0.25, t1: 0.88, h: [[0, 0.04], [0.1, 0.07], [0.9, 0.075], [1, 0.03]], rake: 0.4, spines: 9, spineEnd: 0.4, rays: 11 },
+  anal: { t0: 0.55, t1: 0.88, h: [[0, 0.03], [0.15, 0.065], [0.85, 0.065], [1, 0.03]], rake: 0.4, spines: 3, spineEnd: 0.15, rays: 10 },
+  caudal: { shape: "truncate", mid: 0.2, lobe: 0.21, spread: 0.3, rays: 13 },
+  pectoral: { t: 0.27, y: -0.01, base: 0.05, len: 0.2, shape: "rounded", rest: 0.4, tilt: 0.2, fan: 0.8, rays: 13 },
+  pelvic: { t: 0.3, y: 0, base: 0.02, len: 0.12, shape: "pointed", rest: 0.4, tilt: 0, fan: 0.5, rays: 6 },
+  gill: 0.24,
+};
+/** how much of the flank's half-height the black stripe takes at t: a line at the snout, the whole depth at the tail */
+const cleanerStripe = (t: number): number => 0.16 + 0.8 * smooth(0.3, 1, t) ** 1.3;
+const CLEANER_PAINT: Painter = {
+  scale: 0.02,
+  scaleShow: 0.2,
+  iris: [0.85, 0.6, 0.3],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.96, 0.97, 0.98], [0.55, 0.78, 0.98], smooth(-0.2, 0.7, rel) * (0.5 + 0.5 * smooth(0.25, 0.7, t)));
+    c = mixc(c, [0.98, 0.95, 0.75], (1 - smooth(0.1, 0.3, t)) * smooth(0.1, 0.6, rel) * 0.5);
+    const w = cleanerStripe(t);
+    const k = 1 - smooth(w * 0.8, w, Math.abs(rel - 0.12));
+    c = mixc(c, [0.03, 0.04, 0.07], k);
+    return [c[0], c[1], c[2], 0.2 * (1 - k)];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([0.6, 0.8, 0.97], [0.8, 0.9, 0.98], v);
+    let mask = 1;
+    if (tile === 0) { mask = finMask(u, v, 9, 0.4, ragged, 0.15); c = mixc(c, [0.05, 0.06, 0.1], (1 - smooth(0.2, 0.45, v)) * smooth(0.3, 0.8, u)); }
+    if (tile === 1) mask = finMask(u, v, 3, 0.15, ragged, 0.15);
+    // the tail: black down its middle, clear blue above and below
+    if (tile === 2) c = mixc([0.03, 0.04, 0.07], [0.6, 0.82, 0.98], smooth(0.3, 0.46, Math.abs(u - 0.5)));
+    c = shade(c, 1 - 0.1 * finRayLine(CLEANER_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
 const CARANGIFORM: Swim = { env: [0.02, -0.06, 0.16], wave: 1.05, beat0: 2.2, beatPerSpeed: 1.35, pec: 0.25, pecBeat0: 2.2, pecPerSpeed: 0.6, bodyShare: 1 };
 
 export const FISH: Record<string, FishSpecies> = {
@@ -565,5 +763,9 @@ export const FISH: Record<string, FishSpecies> = {
   butterfly: { key: "butterfly", name: "bluecheek butterflyfish (Chaetodon semilarvatus)", length: 0.17, shape: BUTTERFLY_SHAPE, paint: BUTTERFLY_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.65, pecBeat0: 3.2, pecPerSpeed: 1.2, bodyShare: 0.4 }, cruise: 0.22, burst: 1, shy: 2.2, turn: 3.2, rough: 0.42, relief: 0.4, shadow: false },
   sohal: { key: "sohal", name: "sohal surgeonfish (Acanthurus sohal)", length: 0.3, shape: SOHAL_SHAPE, paint: SOHAL_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.07], wave: 1.2, beat0: 1.4, beatPerSpeed: 1.1, pec: 0.75, pecBeat0: 2.4, pecPerSpeed: 1, bodyShare: 0.5 }, cruise: 0.45, burst: 1.8, shy: 2.5, turn: 3, rough: 0.4, relief: 0.35, shadow: false },
   parrot: { key: "parrot", name: "rusty parrotfish (Scarus ferrugineus), terminal male", length: 0.36, shape: PARROT_SHAPE, paint: PARROT_PAINT, variants: 1, swim: { env: [0.006, -0.012, 0.075], wave: 1.2, beat0: 1.2, beatPerSpeed: 1.0, pec: 0.85, pecBeat0: 1.8, pecPerSpeed: 1.2, bodyShare: 0.35 }, cruise: 0.4, burst: 1.6, shy: 2.6, turn: 2.4, rough: 0.4, relief: 0.45, shadow: true },
+  snapper: { key: "snapper", name: "bluestripe snapper (Lutjanus kasmira)", length: 0.22, shape: SNAPPER_SHAPE, paint: SNAPPER_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 1.5, pec: 0.4, pecBeat0: 1.8 }, cruise: 0.3, burst: 1.6, shy: 2.2, turn: 3, rough: 0.38, relief: 0.4, shadow: false },
+  angel: { key: "angel", name: "Arabian angelfish (Pomacanthus maculosus)", length: 0.3, shape: ANGEL_SHAPE, paint: ANGEL_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.1, beatPerSpeed: 1.1, pec: 0.7, pecBeat0: 2.2, pecPerSpeed: 1.1, bodyShare: 0.4 }, cruise: 0.32, burst: 1.3, shy: 1.1, turn: 2.6, rough: 0.42, relief: 0.5, shadow: true },
+  trevally: { key: "trevally", name: "bluefin trevally (Caranx melampygus)", length: 0.5, shape: TREVALLY_SHAPE, paint: TREVALLY_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.15 }, cruise: 0.9, burst: 3.6, shy: 3, turn: 2.2, rough: 0.3, relief: 0.2, shadow: true },
+  cleaner: { key: "cleaner", name: "bluestreak cleaner wrasse (Labroides dimidiatus)", length: 0.085, shape: CLEANER_SHAPE, paint: CLEANER_PAINT, variants: 1, swim: { env: [0.01, -0.03, 0.1], wave: 1.1, beat0: 2.4, beatPerSpeed: 1.2, pec: 0.8, pecBeat0: 5, pecPerSpeed: 1.2, bodyShare: 0.3 }, cruise: 0.25, burst: 1, shy: 0.45, turn: 7, rough: 0.36, relief: 0.2, shadow: false },
   napoleon: { key: "napoleon", name: "humphead wrasse (Cheilinus undulatus)", length: 1.2, shape: NAPOLEON_SHAPE, paint: NAPOLEON_PAINT, variants: 1, swim: { env: [0.005, -0.01, 0.07], wave: 1.25, beat0: 0.55, beatPerSpeed: 0.9, pec: 0.8, pecBeat0: 0.9, pecPerSpeed: 1.1, bodyShare: 0.35 }, cruise: 0.45, burst: 1.6, shy: 3.5, turn: 0.9, rough: 0.45, relief: 1, shadow: true },
 };
