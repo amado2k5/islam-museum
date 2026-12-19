@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-Sawad ibn Qarib al-Azdi was a man of Yemen "from a house of rank and standing among them", a soothsayer before Islam. [[person/al-hakim-al-nisaburi|Al-Hakim]] gives his story in the Book of Knowing the Companions of the [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]] (hadith 6558) as told by Muhammad ibn Ka'b al-Qurazi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
+Sawad ibn Qarib al-Azdi was a man of Yemen "from a house of rank and standing among them", a soothsayer before Islam. [[person/al-hakim-al-nisaburi|Al-Hakim]] gives his story in the Book of Knowing the Companions of the *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]* (hadith 6558) as told by Muhammad ibn Ka'b al-Qurazi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
 
 ## His meeting with 'Umar
 The story goes that [[person/umar-ibn-al-khattab|'Umar ibn al-Khattab]] was sitting in the mosque when a man passed, and someone told him: this is Sawad ibn Qarib, to whom his familiar spirit brought news of the Prophet's appearance. 'Umar called him and asked: "Are you still what you were in your soothsaying?" Sawad grew very angry and said no one had confronted him with that since he became Muslim. 'Umar replied that the idolatry they themselves had practised was worse than his soothsaying, and asked him to tell the story of his spirit. {cite:mustadrak-ilmiyya-ata-v3 p. 704-705}

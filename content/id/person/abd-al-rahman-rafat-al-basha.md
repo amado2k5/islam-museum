@@ -6,7 +6,7 @@ translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not
 provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/abd-al-rahman-rafat-al-basha.md" }
 ---
 ## Ringkasan
-Dr. Abdurrahman Rafat al-Basya adalah penulis [[work/suwar-min-hayat-al-sahaba|*Suwar min Hayat al-Sahabah*]], yang diterbitkan pertama kali oleh Dar al-Nafa'is di Beirut pada tahun 1412 H/1992 M. {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
+Dr. Abdurrahman Rafat al-Basya adalah penulis *[[work/suwar-min-hayat-al-sahaba|Suwar min Hayat al-Sahabah]]*, yang diterbitkan pertama kali oleh Dar al-Nafa'is di Beirut pada tahun 1412 H/1992 M. {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
 
 ## Untuk pembaca muda
 Seorang penulis yang menceritakan kisah para sahabat dengan bahasa yang sederhana dan indah.

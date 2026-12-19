@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, according to the lineage from Ibn Shihab that [[person/al-hakim-al-nisaburi|al-Hakim]] quotes in the Book of Knowing the Companions of the [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]]. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
+Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, according to the lineage from Ibn Shihab that [[person/al-hakim-al-nisaburi|al-Hakim]] quotes in the Book of Knowing the Companions of the *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
 
 ## "The Messenger of God is greater than I, and I am older than he"
 Abu al-Huwayrith relates that he heard [[person/abd-al-malik-ibn-marwan|'Abd al-Malik ibn Marwan]] ask Qubath: "Are you greater (*akbar*), or the Messenger of God?" He replied: "The Messenger of God is greater than I, and I am older than he. The Messenger of God was born in the [[event/year-of-the-elephant-and-birth|Year of the Elephant]] and received prophethood at the turn of forty years after the Elephant." Al-Dhahabi passes over it without comment in the *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}

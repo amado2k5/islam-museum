@@ -7,7 +7,7 @@ status: { review: published }
 provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Nuzhat al-Nazar, ed. 'Itr, al-Bushra 2011, pp. 71-75 (printed)" }
 ---
 ## Overview
-In [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] divides accepted reports into those acted upon and those not. If a report is free of conflict, with no report contradicting it, it is definitive (*muhkam*), and there are many examples. If it is contradicted by a rejected report, that has no effect, since a weak report's contradiction does not affect a strong one; if it is contradicted by an equally accepted report, there is an order of steps. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71}
+In *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] divides accepted reports into those acted upon and those not. If a report is free of conflict, with no report contradicting it, it is definitive (*muhkam*), and there are many examples. If it is contradicted by a rejected report, that has no effect, since a weak report's contradiction does not affect a strong one; if it is contradicted by an equally accepted report, there is an order of steps. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71}
 
 ## Reconciliation: mukhtalif al-hadith
 If the meanings of the two hadiths can be reconciled without strain, this is the genre called *mukhtalif al-hadith*. [[person/ibn-al-salah|Ibn al-Salah]]'s example is "There is no contagion and no evil omen" together with "Flee from the leper as you flee from the lion", both in the Sahih. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71-72}

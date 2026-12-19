@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-Khuraym ibn Fatik ibn al-Akhram ibn Shaddad ibn 'Amr al-Asadi, of [[group/banu-asad|Banu Asad]], appears in the Book of Knowing the Companions of [[person/al-hakim-al-nisaburi|al-Hakim]]'s [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]]. {cite:mustadrak-ilmiyya-ata-v3 p. 720}
+Khuraym ibn Fatik ibn al-Akhram ibn Shaddad ibn 'Amr al-Asadi, of [[group/banu-asad|Banu Asad]], appears in the Book of Knowing the Companions of [[person/al-hakim-al-nisaburi|al-Hakim]]'s *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*. {cite:mustadrak-ilmiyya-ata-v3 p. 720}
 
 ## The voice in the valley
 Al-Hakim gives, with a chain to [[person/abdullah-ibn-abbas|Ibn 'Abbas]], the report that [[person/umar-ibn-al-khattab|'Umar]] once asked him for a story that would please him, and he told him about Khuraym. Around the time the Prophet appeared, Khuraym went out with his camels; at nightfall he hobbled them, rested his head on a camel's foreleg and said, "I seek refuge with the great one of this valley", as people did before Islam. A voice called out to him in verse, telling him to seek refuge with God, the Lord of majesty, and to affirm His oneness, and announcing that the Messenger of God had come "with Ya Sin and the Ha Mim suras", commanding fasting and prayer. {cite:mustadrak-ilmiyya-ata-v3 p. 720}

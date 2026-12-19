@@ -13,7 +13,7 @@ provenance:
 ---
 
 ## The question
-[[person/al-hakim-al-nisaburi|Al-Hakim]] described his [[work/al-mustadrak-ala-al-sahihayn|*al-Mustadrak 'ala al-Sahihayn*]] as a collection of hadiths whose narrators are trustworthy, of the kind the two masters or one of them relied on, and he followed each hadith with a verdict: on their condition, on the condition of one of them, or sound in chain. {cite:mustadrak-haramayn-1997-v1 p. 40}
+[[person/al-hakim-al-nisaburi|Al-Hakim]] described his *[[work/al-mustadrak-ala-al-sahihayn|al-Mustadrak 'ala al-Sahihayn]]* as a collection of hadiths whose narrators are trustworthy, of the kind the two masters or one of them relied on, and he followed each hadith with a verdict: on their condition, on the condition of one of them, or sound in chain. {cite:mustadrak-haramayn-1997-v1 p. 40}
 
 Hadith critics after him agreed that he was lax in these verdicts; Muqbil al-Wadi'i goes so far as to say that scholars objected to nothing in him but his laxity in the *Mustadrak*. {cite:mustadrak-haramayn-1997-v1 p. 8} The question remained: when al-Hakim alone declares a hadith sound, what is to be done with it?
 

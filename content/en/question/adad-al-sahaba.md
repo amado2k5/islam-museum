@@ -13,7 +13,7 @@ provenance:
 ---
 
 ## The question
-People often ask how many [[concept/companionship-suhba|Companions]] there were, and the figures handed down vary widely. [[person/al-dhahabi|Al-Dhahabi]] gathered the best known of them in the preface to [[work/tajrid-asma-al-sahaba|*Tajrid Asma' al-Sahaba*]] and commented on them. {cite:tajrid-darbirr-v1 p. 67}
+People often ask how many [[concept/companionship-suhba|Companions]] there were, and the figures handed down vary widely. [[person/al-dhahabi|Al-Dhahabi]] gathered the best known of them in the preface to *[[work/tajrid-asma-al-sahaba|Tajrid Asma' al-Sahaba]]* and commented on them. {cite:tajrid-darbirr-v1 p. 67}
 
 ## The positions
 - **[[person/al-shafii|Al-Shafi'i]]:** the Prophet died when the Muslims numbered sixty thousand — thirty thousand in Medina and thirty thousand elsewhere. The editor notes that al-Saji reports it in his *Manaqib al-Shafi'i*, as cited in *al-Taqyid wa-al-Idah*, with a good chain according to al-'Iraqi. {cite:tajrid-darbirr-v1 p. 67}

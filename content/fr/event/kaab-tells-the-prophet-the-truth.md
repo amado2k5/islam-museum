@@ -21,7 +21,7 @@ Le Prophète a dit : « À ce sujet, vous avez dit la vérité à ce sujet, alor
 Ka'b se leva et se rebella avec lui par le peuple de Banu Salamah, qui le suivirent et lui dirent : Nous ne savons pas que tu as déjà péché, et ton péché suffit à te faire présenter des excuses au Prophète si tu t'excuses en tant que celui qui reste ; ils persistèrent donc jusqu'au retour du Prophète et se renièrent lui-même. {cite:ibn-hisham-saqqa 4/177-178}
 
 ## Deux autres hommes
-Puis il a demandé : Quelqu'un d'autre a-t-il déjà rencontré cela à part moi ? Ils ont répondu : Oui, deux personnes ont dit ce que vous avez dit et on leur a dit la même chose que ce qui vous a été dit : [[person/murara-ibn-al-rabi|Mararah bin Al-Rabi' Al-Omari]] De Banu Amr ibn Awf, et [[person/hilal-ibn-umayya| Hilal ibn [Abi] Umayya al-Waqifi ; ils citèrent deux personnes véritables comme exemples pour lui, et il resta silencieux. {cite:ibn-hisham-saqqa 4/178}
+Puis il a demandé : Quelqu'un d'autre a-t-il déjà rencontré cela à part moi ? Ils ont répondu : Oui, deux personnes ont dit ce que vous avez dit et on leur a dit la même chose que ce qui vous a été dit : [[person/murara-ibn-al-rabi|Mararah bin Al-Rabi' Al-Omari]] De Banu Amr ibn Awf, et [[person/hilal-ibn-umayya|Hilal]] ibn [Abi] Umayya al-Waqifi ; ils citèrent deux personnes véritables comme exemples pour lui, et il resta silencieux. {cite:ibn-hisham-saqqa 4/178}
 
 ## Notes de source et marqueurs de doute
 - « Hilal ibn [Abi] Umayyah » : le mot « Abi » est ajouté entre parenthèses à partir du manuscrit (A) selon l'éditeur ; ailleurs, « Hilal ibn Umayyah. »

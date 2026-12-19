@@ -21,7 +21,7 @@ Peygamber şöyle dedi: "Bu konuda doğruyu söylediniz, Allah sizin hakkınızd
 Ka'b, Banu Salamah'dan gelenler tarafından ayağa kalktı ve ona isyan etti, onlar da ona dediler ki: Günah işlediğini bilmiyorduk ve günahın, geride kalanlar olarak özür dilemen için Peygamber'den af dilemen için yeterliydi; bu yüzden o geri dönene kadar ısrar ettiler ve kendini reddettiler. {cite:ibn-hisham-saqqa 4/177-178}
 
 ## Diğer iki adam
-Sonra sordu: Benden başka biri bunu gördü mü? Dediler ki: Evet, iki adam senin söylediklerini söyledi ve onlara da söylendiği aynı şey söylendi: [[person/murara-ibn-al-rabi|Banu Amr ibn Awf'tan Mararah ibn al-Rabi'al-'Umari]] ve [[kişi/hilal-ibn-umayya|Hilal ibn [Abi] Umayya al-Waqifi]; ona örnek olarak iki doğru adamı gösterdiler, bu yüzden sessiz kaldı. {cite:ibn-hisham-saqqa 4/178}
+Sonra sordu: Benden başka biri bunu gördü mü? Dediler ki: Evet, iki adam senin söylediklerini söyledi ve onlara da söylendiği aynı şey söylendi: [[person/murara-ibn-al-rabi|Banu Amr ibn Awf'tan Mararah ibn al-Rabi'al-'Umari]] ve [[person/hilal-ibn-umayya|Hilal]] ibn [Abi] Umayya al-Waqifi; ona örnek olarak iki doğru adamı gösterdiler, bu yüzden sessiz kaldı. {cite:ibn-hisham-saqqa 4/178}
 
 ## Kaynak ve hemşirelik notları
 - "Hilal ibn [Abi] Umayyah": "Abi" kelimesi, editörlere göre parantez içinde (A) el yazmasından eklenmiştir; başka yerlerde ise "Hilal ibn Umayyah."

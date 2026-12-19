@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-12-03, source: content/ar/work/tajil-al-manfaa-bi-zawaid-rijal-al-aimma-al-arbaa.md}
 ---
 ## Ringkasan
-“Ta`jil al-Manfa`ah bi-Zawa`id Rijal al-A`immah al-Arba`ah” adalah sebuah buku yang oleh al-Zarkali, dalam “al-A`lam,” dianggap sebagai salah satu karya [[person/ibn-hajar-al-asqalani|Syekh al-Islam Ibn Hajar al-`Asqalani]], dan ia menambahkan huruf “T” setelah judulnya, yang berarti buku tersebut dicetak. {cite:al-aalam vol. 1 p. 178}
+“Ta`jil al-Manfa`ah bi-Zawa`id Rijal al-A`immah al-Arba`ah” adalah sebuah buku yang oleh al-Zarkali, dalam “al-A`lam,” dianggap sebagai salah satu karya [[person/ibn-hajar-al-asqalani|Syekh al-Islam Ibn Hajar al-‘Asqalani]], dan ia menambahkan huruf “T” setelah judulnya, yang berarti buku tersebut dicetak. {cite:al-aalam vol. 1 p. 178}
 
 Al-Zarkali menjelaskan simbol-simbolnya dalam pengantar “Al-A’lam”: “T” berarti dicetak dan “Kh” berarti manuskrip. {cite:al-aalam front matter, key to the signs}
 

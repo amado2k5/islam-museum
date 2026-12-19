@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mukhtalif-al-hadith.md}
 ---
 ## Visión general
-En [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] divide los informes aceptados en aquellos sobre los que se ha actuado y los que no. Si un informe está libre de conflicto, sin que ningún informe lo contradiga, es definitivo (*muhkam*), y hay muchos ejemplos. Si es contradicho por un informe rechazado, eso no tiene efecto, ya que la contradicción de un informe débil no afecta a uno fuerte; si es contradicho por un informe igualmente aceptado, hay un orden de pasos. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71}
+En *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] divide los informes aceptados en aquellos sobre los que se ha actuado y los que no. Si un informe está libre de conflicto, sin que ningún informe lo contradiga, es definitivo (*muhkam*), y hay muchos ejemplos. Si es contradicho por un informe rechazado, eso no tiene efecto, ya que la contradicción de un informe débil no afecta a uno fuerte; si es contradicho por un informe igualmente aceptado, hay un orden de pasos. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71}
 
 ## Reconciliación: mukhtalif al-hadith
 Si los significados de los dos hadices pueden reconciliarse sin esfuerzo, este es el género llamado *mukhtalif al-hadith*. [[person/ibn-al-salah|El ejemplo de Ibn al-Salah]] es «No hay contagio ni mal presagio» junto con «Huye del leproso como huye del león», ambos en el Sahih. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 71-72}

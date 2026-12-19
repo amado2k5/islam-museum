@@ -21,7 +21,7 @@ Nabi berfirman: "Mengenai hal ini, kamu telah berkata benar tentangnya, maka ber
 Ka'b berdiri dan memberontak bersamanya oleh orang-orang dari Banu Salamah, yang mengikutinya dan berkata kepadanya: Kami tidak tahu engkau telah berdosa sebelum ini, dan dosamu cukup untuk membuatmu meminta maaf kepada Nabi jika kau meminta maaf sebagai yang tinggal; maka mereka tetap bertahan sampai Nabi kembali dan menyangkal dirinya. {cite:ibn-hisham-saqqa 4/177-178}
 
 ## Dua pria lainnya
-Lalu dia bertanya: Apakah ada orang lain yang bertemu ini selain aku? Mereka berkata: Ya, dua orang mengatakan apa yang kamu katakan dan diberi tahu hal yang sama seperti yang kamu terima: [[person/murara-ibn-al-rabi|Mararah ibn al-Rabi' al-'Umari]] dari Banu Amr ibn Awf, dan [[orang/hilal-ibn-umayya|Hilal ibn [Abi] Umayya al-Waqifi]; mereka menyebut dua orang benar sebagai teladan baginya, sehingga dia diam. {cite:ibn-hisham-saqqa 4/178}
+Lalu dia bertanya: Apakah ada orang lain yang bertemu ini selain aku? Mereka berkata: Ya, dua orang mengatakan apa yang kamu katakan dan diberi tahu hal yang sama seperti yang kamu terima: [[person/murara-ibn-al-rabi|Mararah ibn al-Rabi' al-'Umari]] dari Banu Amr ibn Awf, dan [[person/hilal-ibn-umayya|Hilal]] ibn [Abi] Umayya al-Waqifi; mereka menyebut dua orang benar sebagai teladan baginya, sehingga dia diam. {cite:ibn-hisham-saqqa 4/178}
 
 ## Sumber dan catatan keperawatan
 - "Hilal ibn [Abi] Umayyah": kata "Abi" ditambahkan dalam tanda kurung dari naskah (A) menurut editor; di tempat lain, "Hilal ibn Umayyah."

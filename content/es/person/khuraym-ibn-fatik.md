@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khuraym-ibn-fatik.md}
 ---
 ## Visión general
-Khuraym ibn Fatik ibn al-Akhram ibn Shaddad ibn 'Amr al-Asadi, de [[group/banu-asad|Banu Asad]], aparece en el Libro de Conocer a los Compañeros del [[person/al-hakim-al-nisaburi|*Mustadrak*]] de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]]. {cite:mustadrak-ilmiyya-ata-v3 p. 720}
+Khuraym ibn Fatik ibn al-Akhram ibn Shaddad ibn 'Amr al-Asadi, de [[group/banu-asad|Banu Asad]], aparece en el Libro de Conocer a los Compañeros del *[[person/al-hakim-al-nisaburi|Mustadrak]]* de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]]. {cite:mustadrak-ilmiyya-ata-v3 p. 720}
 
 ## La voz en el valle
 Al-Hakim le da, con una cadena a [[person/abdullah-ibn-abbas|Ibn 'Abbas]], el informe de que [[person/umar-ibn-al-khattab|'Umar]] le pidió una vez una historia que le agradara, y le habló de Juraym. Alrededor de la hora en que apareció el Profeta, Juraym salió con sus camellos; al anochecer los cojeó, apoyó la cabeza en la pata delantera de un camello y dijo: «Busco refugio con el gran de este valle», como hacía la gente antes del Islam. Una voz le llamó en verso, diciéndole que buscara refugio con Dios, el Señor de la majestad, y que afirmara Su unidad, y anunciando que el Mensajero de Dios había venido «con Ya Sin y las suras de Ha Mim», ordenando ayuno y oración. {cite:mustadrak-ilmiyya-ata-v3 p. 720}

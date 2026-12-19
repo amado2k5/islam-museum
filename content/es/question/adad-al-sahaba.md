@@ -9,7 +9,7 @@ provenance: {generated_by: 'Claude Code subagent (spanish lane, records the docu
 ---
 
 ## La pregunta
-La gente pregunta a menudo cuántos [[concept/companionship-suhba|Compañeros]] hubo, y las cifras transmitidas varían ampliamente. [[person/al-dhahabi|Al-Dhahabi]] reunió las más conocidas de ellas en el prefacio de [[work/tajrid-asma-al-sahaba|*Tajrid Asma' al-Sahaba*]] y las comentó. {cite:tajrid-darbirr-v1 p. 67}
+La gente pregunta a menudo cuántos [[concept/companionship-suhba|Compañeros]] hubo, y las cifras transmitidas varían ampliamente. [[person/al-dhahabi|Al-Dhahabi]] reunió las más conocidas de ellas en el prefacio de *[[work/tajrid-asma-al-sahaba|Tajrid Asma' al-Sahaba]]* y las comentó. {cite:tajrid-darbirr-v1 p. 67}
 
 ## Las posiciones
 - **[[person/al-shafii|Al-Shafi'i]]:** el Profeta murió cuando los musulmanes sumaban sesenta mil — treinta mil en Medina y treinta mil en otros lugares. El editor señala que al-Saji lo refiere en su *Manaqib al-Shafi'i*, según se cita en *al-Taqyid wa-al-Idah*, con una cadena buena según al-'Iraqi. {cite:tajrid-darbirr-v1 p. 67}

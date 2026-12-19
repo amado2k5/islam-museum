@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/qubath-ibn-ashyam.md}
 ---
 ## Vue d'ensemble
-Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, selon la lignée d'Ibn Shihab que [[person/al-hakim-al-nisaburi|cite al-Hakim]] dans le Livre de la Connaissance des Compagnons du [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]]. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
+Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, selon la lignée d'Ibn Shihab que [[person/al-hakim-al-nisaburi|cite al-Hakim]] dans le Livre de la Connaissance des Compagnons du *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
 
 ## « Le Messager de Dieu est plus grand que moi, et je suis plus âgé que lui »
 Abu al-Huwayrith raconte qu'il a entendu [[person/abd-al-malik-ibn-marwan|'Abd al-Malik ibn Marwan]] demander à Qubath : « Es-tu plus grand (*akbar*), ou le Messager de Dieu ? » Il répondit : « Le Messager de Dieu est plus grand que moi, et je suis plus âgé que lui. Le Messager de Dieu est né l' [[event/year-of-the-elephant-and-birth|Année de l'Éléphant]] et a reçu la prophétie au tournant de quarante ans après l'Éléphant. » Al-Dhahabi le passe sans commentaire dans les *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}

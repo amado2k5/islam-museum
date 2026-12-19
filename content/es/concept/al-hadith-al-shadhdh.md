@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-Cuando un narrador aceptable es contradicho por alguien más fuerte, mediante mayor precisión, mayor número u otro motivo de preferencia, el relato más fuerte se denomina el preservado (*mahfuz*) y el más débil irregular (*shadhdh*): así que [[person/ibn-hajar-al-asqalani|Ibn Hajar]] lo expone en [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]]. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 66}
+Cuando un narrador aceptable es contradicho por alguien más fuerte, mediante mayor precisión, mayor número u otro motivo de preferencia, el relato más fuerte se denomina el preservado (*mahfuz*) y el más débil irregular (*shadhdh*): así que [[person/ibn-hajar-al-asqalani|Ibn Hajar]] lo expone en *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 66}
 
 ## El ejemplo
 El ejemplo de Ibn Hajar es el informe dado por al-Tirmidhi, al-Nasa'i e Ibn Maja a través de [[person/sufyan-ibn-uyayna|Sufyan ibn 'Uyayna]], de 'Amr ibn Dinar, de 'Awsaja, de [[person/abdullah-ibn-abbas|Ibn 'Abbas]], que un hombre murió en tiempos del Profeta sin dejar heredero salvo a un liberado que había liberado. Ibn Jurayj y otros corroboraron la cadena conectada de Ibn 'Uyayna, pero Hammad ibn Zayd la transmitió desde 'Amr ibn Dinar desde 'Awsaja sin mencionar a Ibn 'Abbas. Abu Hatim dijo: la versión conservada es la de Ibn 'Uyayna. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 66-67}
@@ -19,7 +19,7 @@ Ibn Hajar comenta que Hammad ibn Zayd era íntegro y preciso, pero Abu Hatim pre
 De esto, Ibn Hajar concluye que el informe irregular es lo que transmite un narrador aceptable en contradicción con alguien más digno, y llama a esto la definición técnica aceptada. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 67}
 
 ## Irregular y objetable
-Entre lo irregular y el [[concept/al-hadith-al-munkar|objetable (*munkar*)]] informe Ibn Hajar ve una superposición parcial: ambos requieren contradicción, pero lo irregular es el relato de un narrador fiable o veraz, y el objetable el de uno débil; quien los trata como iguales, dice, lo ha pasado por alto. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68}
+Entre lo irregular y el [[concept/al-hadith-al-munkar|objetable (munkar)]] informe Ibn Hajar ve una superposición parcial: ambos requieren contradicción, pero lo irregular es el relato de un narrador fiable o veraz, y el objetable el de uno débil; quien los trata como iguales, dice, lo ha pasado por alto. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68}
 
 ## Su vínculo con las condiciones del informe sólido
 La libertad frente a irregularidades forma parte de la definición de la [[concept/al-hadith-al-sahih|sonido]] y el buen informe, razón por la cual Ibn Hajar rechaza la aceptación sin reservas de [[concept/ziyadat-al-thiqa|Aportaciones de un narrador fiable]]. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 64}

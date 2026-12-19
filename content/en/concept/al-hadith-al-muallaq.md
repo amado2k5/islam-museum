@@ -8,12 +8,12 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker A); Claude Code (OC
 ---
 
 ## Overview
-In [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] classifies rejected reports by the cause of rejection: either something has dropped from the chain, or a narrator is impugned for his religious integrity or his precision. A drop may be at the beginning of the chain by a compiler's doing, at the end after the Successor, or elsewhere; the first is the suspended report (*mu'allaq*), whether one narrator is missing or more. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
+In *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] classifies rejected reports by the cause of rejection: either something has dropped from the chain, or a narrator is impugned for his religious integrity or his precision. A drop may be at the beginning of the chain by a compiler's doing, at the end after the Successor, or elsewhere; the first is the suspended report (*mu'allaq*), whether one narrator is missing or more. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
 
 ## Its forms
 Forms of the suspended report include dropping the whole chain and saying, for example, "The Messenger of God said..."; dropping all but the Companion, or all but the Successor and the Companion; and dropping the compiler's own informant and attributing the report to the one above him. If that one was also a teacher of the compiler, there is disagreement whether it is still called suspension; Ibn Hajar's view is to distinguish: if it is known, by explicit statement or by study of his practice, that the compiler conceals, it is judged concealment (*tadlis*), and otherwise suspension. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76-77}
 
-Between the suspended and the [[concept/al-hadith-al-muadal|obscured (*mu'dal*)]] report there is a partial overlap: they meet where two or more are missing at the beginning, and the suspended report alone is defined as a compiler's omission at the start of the chain. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
+Between the suspended and the [[concept/al-hadith-al-muadal|obscured (mu'dal)]] report there is a partial overlap: they meet where two or more are missing at the beginning, and the suspended report alone is defined as a compiler's omission at the start of the chain. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
 
 ## Its status
 Suspension is listed among rejected reports because the omitted narrators are unknown; but a suspended report may be judged sound if they turn out, by another route, to be named. If the compiler says "all whom I omit are trustworthy", this falls under vouching for unnamed narrators, which the majority do not accept until the narrator is named. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 77}

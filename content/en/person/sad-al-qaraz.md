@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-Sa'd al-Qaraz, known as the mu'adhdhin of the Messenger of God, appears in the Book of Knowing the Companions of [[person/al-hakim-al-nisaburi|al-Hakim]]'s [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]] through his grandson 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, from his father, from his grandfather. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
+Sa'd al-Qaraz, known as the mu'adhdhin of the Messenger of God, appears in the Book of Knowing the Companions of [[person/al-hakim-al-nisaburi|al-Hakim]]'s *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]* through his grandson 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, from his father, from his grandfather. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
 
 ## What he relates about the call to prayer and the festivals
 He relates that the Prophet told [[person/bilal-ibn-rabah|Bilal]] to put his fingers in his ears because it carried his voice further; that Bilal's call was in pairs and his iqama in single phrases, with "the prayer has begun" said once; and that on Fridays in the Prophet's time he gave the call when the shadow was the width of a sandal strap. {cite:mustadrak-ilmiyya-ata-v3 p. 703}

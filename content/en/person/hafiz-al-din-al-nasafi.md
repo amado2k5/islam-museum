@@ -21,11 +21,11 @@ His teachers included Shams al-A'imma Muhammad ibn 'Abd al-Sattar al-Kardari, "t
 The hadith master 'Abd al-Qadir al-Qurashi wrote in *al-Jawahir al-Mudiyya*: "one of the later ascetics, author of useful works on law and legal theory". [[person/ibn-hajar-al-asqalani|Ibn Hajar]] called him in *al-Durar al-Kamina* "the most learned man in the world". Yusuf ibn Taghri Birdi wrote in *al-Manhal al-Safi*: "one of the ascetic scholars and author of useful works on law, legal theory and Arabic; he studied with a number of eminent scholars until he excelled in law, legal theory, Arabic and lexicography." {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11-12}
 
 ## Works
-- [[work/madarik-al-tanzil|*Madarik al-Tanzil wa-Haqa'iq al-Ta'wil*]], his Qur'an commentary.
+- *[[work/madarik-al-tanzil|Madarik al-Tanzil wa-Haqa'iq al-Ta'wil]]*, his Qur'an commentary.
 - *'Umdat al-'Aqa'id*, on theology.
 - *Al-Kafi fi Sharh al-Wafi*, both text and commentary his own, on Hanafi law.
 - *Al-Mustasfa* and its abridgement *al-Musaffa*, commentaries on Abu Hafs al-Nasafi's didactic poem on juristic disagreement.
 - A commentary on *al-Nafi'* of Abu al-Qasim Muhammad ibn Yusuf al-Husayni al-Samarqandi.
-- [[work/kanz-al-daqaiq-nasafi|*Kanz al-Daqa'iq*]], on law.
+- *[[work/kanz-al-daqaiq-nasafi|Kanz al-Daqa'iq]]*, on law.
 - *Fada'il al-A'mal*.
 - *Manar al-Anwar*, on legal theory, and its commentary *Kashf al-Asrar*. {cite:tafsir-nasafi-tahqiq-2018-v1 p. 12}

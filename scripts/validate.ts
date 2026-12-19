@@ -163,6 +163,18 @@ export const SALAWAT_BESIDE = /(محمد|أحمد|احمد|مصطف[ىیٰے]+|�
 // a brace token with a short keyword and a colon, as {cite:…} is written and as machine translation left it
 /** A citation marker takes one brace a side; a second one reaches the page as a stray "{1}" (19 December 2026). */
 export const DOUBLED_CITE = /\{\{\s*cite:|\{cite:[^{}\n]*\}\}/;
+/** Wiki links that would reach the page as raw code: formatting or brackets inside the label, no closing "]]", or a page path (19 December 2026). */
+export function brokenWikiLinks(body: string): string[] {
+  return body.split("\n").flatMap((line) =>
+    [...line.matchAll(/\[\[(?:[a-z]+\/[a-z0-9-]+|\/[a-z]{2}\/[a-z0-9/-]*)(\|)?/g)]
+      .filter((m) => {
+        const rest = line.slice(m.index + m[0].length);
+        if (m[0].startsWith("[[/")) return true; // a page path is not a record: use an ordinary Markdown link
+        return m[1] ? !/^[^\]*`]*\]\]/.test(rest) : !rest.startsWith("]]");
+      })
+      .map((m) => line.slice(m.index, m.index + 80)),
+  );
+}
 const CITE_LIKE = /\{([^{}:：\n]{1,25})[:：]([^{}\n]*)\}/g;
 export function* allStrings(o: any, path = ""): Generator<[string, string]> {
   if (typeof o === "string") yield [path, o];
@@ -1003,6 +1015,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     for (const m of pr.body.matchAll(citeRe)) if (!known.has(`source/${m[1]}`)) err(pr.file, `{cite:${m[1]}} does not resolve to a source`);
     if (HONORIFIC.test(pr.body)) err(pr.file, "honorifics must not be typed into prose (the UI renders them)");
     if (DOUBLED_CITE.test(pr.body)) err(pr.file, "a citation marker takes single braces, {cite:source}");
+    for (const bad of brokenWikiLinks(pr.body)) err(pr.file, `this link would print as raw code (keep formatting outside [[…]] and close it): ${bad}`);
     const paren = proseParenProblem(pr.lang, pr.frontmatter, pr.body);
     if (paren) err(pr.file, paren);
     if (/[﴿﴾]/.test(pr.body)) err(pr.file, "Qur'an text must never be typed into prose: link the ayah as [[passage/quran-<sura>-<aya>|label]] (docs/plan/09 rule 10)");

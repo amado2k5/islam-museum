@@ -21,7 +21,7 @@ El Profeta dijo: "En cuanto a este — ha dicho la verdad; levántate hasta que 
 Ka'b se levantó y hombres de Banu Salama se agitaron y le siguieron, diciendo: nunca te supimos pecar antes de esto; tu pecado habría sido absuelto por el Profeta pidiéndote perdón si te hubieras excusado como hicieron los demás que se quedaron. Lo persiguieron hasta que casi volvió a negarse a sí mismo. {cite:ibn-hisham-saqqa 4/177-178}
 
 ## Los otros dos hombres
-Luego preguntó: ¿alguien aparte de mí ha conocido esto? Dijeron: sí, dos hombres dijeron lo que dijiste y les dijeron lo que te dijeron — [[person/murara-ibn-al-rabi|Marara ibn al-Rabi' al-Amri]] de Banu Amr ibn Awf y [[persona/hilal-ibn-umayya| Hilal ibn [Abi] Umayya al-Waqifi]]; nombraron en su honor a dos hombres justos en los que sirvió de ejemplo, y él guardó silencio. {cite:ibn-hisham-saqqa 4/178}
+Luego preguntó: ¿alguien aparte de mí ha conocido esto? Dijeron: sí, dos hombres dijeron lo que dijiste y les dijeron lo que te dijeron — [[person/murara-ibn-al-rabi|Marara ibn al-Rabi' al-Amri]] de Banu Amr ibn Awf y [[person/hilal-ibn-umayya|Hilal]] ibn [Abi] Umayya al-Waqifi; nombraron en su honor a dos hombres justos en los que sirvió de ejemplo, y él guardó silencio. {cite:ibn-hisham-saqqa 4/178}
 
 ## Notas de origen y marcadores de duda
 - "Hilal ibn [Abi] Umayya": la palabra "Abi" es una adición entre corchetes del manuscrito (a), según los editores; en otros lugares es "Hilal ibn Umayya".

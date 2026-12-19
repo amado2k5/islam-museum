@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asbab-al-tan-fi-al-rawi.md}
 ---
 ## Visión general
-Tras concluir con las gotas de la cadena, [[person/ibn-hajar-al-asqalani|Ibn Hajar]], en [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], pasa a la segunda causa de rechazo, la impugnación del narrador, que, según él, se basa en diez aspectos, algunos más perjudiciales que otros: cinco conciernen a la integridad y cinco a la precisión. Deliberadamente, no separa ambos grupos para ordenarlos desde el motivo más grave de rechazo hacia abajo. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
+Tras concluir con las gotas de la cadena, [[person/ibn-hajar-al-asqalani|Ibn Hajar]], en *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, pasa a la segunda causa de rechazo, la impugnación del narrador, que, según él, se basa en diez aspectos, algunos más perjudiciales que otros: cinco conciernen a la integridad y cinco a la precisión. Deliberadamente, no separa ambos grupos para ordenarlos desde el motivo más grave de rechazo hacia abajo. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## Los diez terrenos
 Los enumera en este orden: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}
@@ -26,6 +26,6 @@ Los enumera en este orden: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}
 El editor Nur al-Din 'Itr las clasifica en dos grupos: la impugnación de la integridad abarca la mentira, la sospecha de mentira, el pecado, la innovación y el desconocimiento; la impugnación de la precisión abarca el error grave, la falta de atención, la mala interpretación, la contradicción con narradores fidedignos y la mala memoria. Explica que Ibn Hajar las intercaló en orden descendente, de mayor a menor gravedad, razón por la cual el error grave aparece inmediatamente después de la sospecha de mentira, como un defecto igualmente serio. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## El primero: el informe falsificado
-Acusar al narrador de mentir en un hadiz profético es lo que convierte su informe [[concept/wad-al-hadith|en una invención (*mawdu'*)]]. Para Ibn Hajar, el veredicto de invención se basa en la probabilidad preponderante, no en la certeza, ya que un mentiroso puede decir la verdad; pero los especialistas en hadices poseen una gran capacidad para distinguirla. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
+Acusar al narrador de mentir en un hadiz profético es lo que convierte su informe [[concept/wad-al-hadith|en una invención (mawdu')]]. Para Ibn Hajar, el veredicto de invención se basa en la probabilidad preponderante, no en la certeza, ya que un mentiroso puede decir la verdad; pero los especialistas en hadices poseen una gran capacidad para distinguirla. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
 
 Véase también [[concept/jarh-wa-tadil|jarh wa ta'dil]].

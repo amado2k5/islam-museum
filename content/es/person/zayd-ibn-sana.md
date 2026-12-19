@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Windows, 202
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zayd-ibn-sana.md}
 ---
 ## Visión general
-Zayd ibn Sa'na fue uno de los rabinos judíos de Medina, conocido por la historia de su conversión que [[person/al-hakim-al-nisaburi|al-Hakim]] se detalla en el Libro de Conocer a los Compañeros de la [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]], bajo el título «La conversión de Zayd ibn Sa'na», con una cadena que se remonta a [[person/abdullah-ibn-salam|'Abd Allah ibn Salam]] (Hadiz 6547). {cite:mustadrak-ilmiyya-ata-v3 p. 700}
+Zayd ibn Sa'na fue uno de los rabinos judíos de Medina, conocido por la historia de su conversión que [[person/al-hakim-al-nisaburi|al-Hakim]] se detalla en el Libro de Conocer a los Compañeros de la *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*, bajo el título «La conversión de Zayd ibn Sa'na», con una cadena que se remonta a [[person/abdullah-ibn-salam|'Abd Allah ibn Salam]] (Hadiz 6547). {cite:mustadrak-ilmiyya-ata-v3 p. 700}
 
 ## Su conversión, según cuenta el Mustadrak
 El informe dice que Zayd reconoció en el rostro del Profeta cada signo de profecía excepto dos que aún no había probado: que su paciencia superaría la temeridad de cualquiera que se atreviera con él, y que cuanto más duro fuera tratado, más tolerante se volvería. Así que buscó tratar con él para averiguarlo. {cite:mustadrak-ilmiyya-ata-v3 p. 700}
