@@ -5,6 +5,7 @@ import landingCss from "../styles/family-landing.css?raw";
 // destinations and content remain server-rendered; see docs/engineering/museum-interface.md.
 import { landingCollection } from "../lib/collection-gallery";
 import objectLabels from "./objects/labels.json";
+import { shopForLang } from "../lib/links";
 import { numbersFor } from "../lib/numbers";
 import DoorTransition from "./DoorTransition.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -142,6 +143,8 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
     <nav slot="wayfinding" class="arrival-shortcuts ui" aria-label={T.museum.all}>
       <a href={`/${lang}/learn/`}>{T.museum.learn}<span class="flip" aria-hidden="true">→</span></a>
       <a href={`/${lang}/games/`}>{T.museum.play}<span class="flip" aria-hidden="true">→</span></a>
+      <a href={shopForLang(lang)} rel="noopener">{T.nav.shop}<span class="flip" aria-hidden="true">→</span></a>
+      <a href={`/${lang}/volunteer/`}>{T.museum.volunteer}<span class="flip" aria-hidden="true">→</span></a>
       <a href="#museum-discovery">{T.museum.discovery}<span aria-hidden="true">↓</span></a>
       <MuseumArtCredit {lang} />
     </nav>

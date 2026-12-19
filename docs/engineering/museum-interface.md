@@ -722,3 +722,7 @@ artwork and identifiers. The viewport-fitting entrance is this project's own
 requirement; those external references do not establish that every collection
 should fit without scrolling. Preserve ordinary document reading and navigation
 when content expands or accessibility preferences require more space.
+
+## Entrance shortcuts (18 December 2026 follow-up)
+
+The opening scene wayfinding row in `Landing.astro` offers Learn, Play, Shop and Volunteer. Shop reuses `shopForLang` and `nav.shop`; Volunteer uses `museum.volunteer` in all seven dictionaries and the existing localized `/volunteer/` route. Keep these native links in the wrapping shortcut row, beside the existing art credit.
