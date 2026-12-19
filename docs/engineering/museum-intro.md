@@ -183,15 +183,18 @@ On the branch, against a sample build served with the production headers:
 
 ### Known failures that this change did not cause and did not fix
 
+These three were open when the intros were merged. What became of them (19 December 2026):
+
 - `timeline-contrast-en-light` and `timeline-contrast-ar-light` (`every_cover_text_style_has_a_conservative_contrast_bound`):
-  on `/time-browser/` the lowest conservative contrast of text over a cover card is 4.44 to 1, against 4.5 to 1.
-- `native-print-full-sequence`: the check expects three promotions inside `#museum-learning` (`dvf`, `unf`, `scf`),
-  hidden in print. The homepage has `unf` and `scf` there; `dvf` is on the page but no longer inside that scene. The
-  second failing check in that case (`print_removes_viewport_spacing_and_motion_without_hiding_sections`) follows from
-  the first.
-- Lighthouse was not run locally. The budget loads the Arabic, English and Urdu homepages as an ordinary visitor
-  would see them, so it measures an intro's first frame. If the performance score falls under the budget, make the
-  first frame cheaper; do not hide the intro from the measurement.
+  on `/time-browser/` the lowest conservative contrast of text over a cover card was 4.44 to 1, against 4.5 to 1.
+  Fixed: the veil over a cover is 84% at its thinnest point instead of 80%, and the lowest contrast is 4.89 to 1.
+- `native-print-full-sequence`: the check expected three promotions inside `#museum-learning` (`dvf`, `unf`, `scf`),
+  hidden in print, while the Dive banner had moved to `#museum-world`. Fixed in the check, which now names the one
+  place of each promotion and fails when one is missing, extra or moved (`tools/site-audit/README.md`).
+- Lighthouse was measured. The browser that Lighthouse CI drives reports `navigator.webdriver`, so by the rule
+  above no intro plays there: the budget measures the homepage itself, not an intro's first frame. The homepage is
+  under the performance budget for reasons of its own; the figures and what they are made of are in
+  `05-testing.md` section 3.
 
 ## Promotional videos
 

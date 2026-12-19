@@ -362,7 +362,7 @@ async function installHomePrintEvidence(page) {
         text: roots.map(e => e?.textContent), links: roots.flatMap(e => [...(e?.querySelectorAll('a[href]') || [])].map(a => [a.getAttribute('href'), a.textContent])),
         anchors: ['viewpoints', 'vps-t', 'tour', 'wings', 'explore', 'widget-title'].map(id => ({ id, count: document.querySelectorAll('#' + id).length })),
         explorers: document.querySelectorAll('#explore .xcard').length,
-        promotions: [...document.querySelectorAll('#museum-learning .dvf,#museum-learning .unf,#museum-learning .scf')].map(e => ({ kind: e.className, display: getComputedStyle(e).display })),
+        promotions: [...document.querySelectorAll('main .dvf, main .unf, main .scf')].map(e => ({ kind: e.className, scene: e.closest('[data-museum-scene]')?.id ?? null, display: getComputedStyle(e).display })),
         scenes: scenes.map(e => {
           const style = getComputedStyle(e), body = e.querySelector('.museum-scene-body'), b = body && getComputedStyle(body), cue = e.querySelector('[data-scene-next]');
           return { id: e.id, display: style.display, visibility: style.visibility, height: e.getBoundingClientRect().height, minBlockSize: style.minBlockSize, bodyTransform: b?.transform, bodyAnimation: b?.animationName, cueDisplay: cue ? getComputedStyle(cue).display : null };
@@ -377,8 +377,13 @@ async function installHomePrintEvidence(page) {
 const printContent = snapshot => JSON.stringify({ text: snapshot.text, links: snapshot.links, anchors: snapshot.anchors, explorers: snapshot.explorers, scenes: snapshot.scenes.map(e => e.id) });
 const allPrintScenesVisible = snapshot => snapshot.scenes.length > 0 && snapshot.scenes.every(e => e.display !== 'none' && e.visibility !== 'hidden' && e.height > 0);
 // These three existing promotional components deliberately omit themselves
-// from print. Only their otherwise-empty owning scene may have zero height.
-const existingPromotionPrintPolicy = snapshot => JSON.stringify(snapshot.promotions.map(e => e.kind)) === JSON.stringify(['dvf', 'unf', 'scf']) && snapshot.promotions.every(e => e.display === 'none');
+// from print. Each has one reviewed place in Landing.astro: University and
+// School share the learning scene; the DIVE banner follows the World and Future
+// strips in their scene (moved there on 18 December 2026, 3cacd114d8f). Keep this list
+// aligned with Landing.astro; a missing, extra or moved banner must fail. Only
+// the learning scene, which holds nothing else, may have zero height in print.
+const promotionPlaces = [['unf', 'museum-learning'], ['scf', 'museum-learning'], ['dvf', 'museum-world']];
+const existingPromotionPrintPolicy = snapshot => JSON.stringify(snapshot.promotions.map(e => [e.kind, e.scene])) === JSON.stringify(promotionPlaces) && snapshot.promotions.every(e => e.display === 'none');
 const printableSceneFlow = snapshot => snapshot.scenes.length > 0 && snapshot.scenes.every(e => e.display !== 'none' && e.visibility !== 'hidden' && (e.height > 0 || (e.id === 'museum-learning' && existingPromotionPrintPolicy(snapshot))));
 
 async function composition(page) {

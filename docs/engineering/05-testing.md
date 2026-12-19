@@ -29,15 +29,60 @@ flowchart LR
 | Site checks | `tsx scripts/check-site.ts`, `check-static.ts` | Internal integrity of built output |
 | Full build | `npm run build` | 0 validation errors; graph, derive, API and Astro all complete — ~12,900+ pages at last status snapshot (now larger) |
 | PR CI | `.github/workflows/validate.yml` | validate + tests + build on every pull request |
+| Accessibility scan | `npm run axe` on the built sample (PR CI) | axe-core finds no violation on seven routes in each of the seven languages |
+| Browser regressions | `node tools/site-audit/browser-regressions.mjs --base <built HTTPS preview> --out <empty folder>` (PR CI, Chromium) | 88 cases on the built pages: the homepage in seven languages and three appearances, keyboard and focus, fragments, Back, print, timeline contrast (`tools/site-audit/README.md`). `--browser firefox` runs the same cases locally |
 | Deploy hygiene | `r2-secrets-check.yml`, `r2-sync-test.yml`, `r2-sync-parallel-test.yml`, `r2-html-test.yml`, `r2-seed.yml` | R2 deploy path is testable without touching production |
 | Worker tests | `workers/*/test` | r2-sync manifest diff logic |
 
 ## 3. Performance regression
 
-`lighthouserc.json` runs Lighthouse CI on built **Arabic** pages (RTL is the
-stress case). The recent fix reserved space for the date line and preloads
-Arabic fonts to keep layout-shift and first-paint budgets green. Budgets
-cover the static site only — islands are lazy and measured separately.
+`lighthouserc.json` runs Lighthouse CI in the pull-request workflow on six built pages, three runs each: the Arabic,
+English and Urdu homepages, the Arabic page of Ibn Sina, and the English and Urdu accessibility pages. The budget is
+performance 90 and accessibility 100, taken from the best of the three runs. The step runs only when the browser
+regressions before it pass. An earlier fix reserved space for the date line and preloads Arabic fonts to keep the
+layout-shift and first-paint budgets green. Budgets cover the static site only: islands are lazy and measured
+separately.
+
+The browser that Lighthouse CI drives reports `navigator.webdriver`, so the homepage's scrolling intro does not play
+in the measurement (`museum-intro.md`): the homepage scores are those of the homepage itself.
+
+### State on 19 December 2026: the homepages are under the performance budget
+
+From the merge of the redesigned homepage on 18 December until 19 December the browser-regression step failed on
+every pull request, so the Lighthouse step did not run and the homepage's score was not seen. It was measured on
+19 December on a sample build of `main` with the same configuration (Lighthouse CI 0.15.1, Lighthouse 12.6.1), on a
+developer machine that was also doing other work; the inner pages show how far such a measurement sits from CI.
+
+| Page | CI before the redesign (run 50236238295, 18 December) | Local, redesigned homepage (19 December) |
+|---|---|---|
+| `/ar/` | 59, 88, 90 | 85, 84, 84 |
+| `/en/` | 94, 96, 96 | 86, 89, 87 |
+| `/ur/` | 88, 90, 90 | 84, 86, 85 |
+| `/ar/person/ibn-sina/` | 93, 93, 93 | 92, 91, 91 |
+| `/en/accessibility/` | 99, 99, 99 | 98, 99, 97 |
+| `/ur/accessibility/` | 98, 98, 98 | 98, 96, 96 |
+
+Accessibility is 100 on all six. On the homepages the first paint moved from about 1.9 s to 2.25–2.4 s and the largest
+paint from 2.3–3.7 s to 3.4–4.2 s; blocking time and layout shift stayed at about zero. The Arabic and Urdu homepages
+were already at the edge before the redesign.
+
+What the first load is made of, measured by leaving one part out of the measurement at a time (best of three runs;
+nothing in this table was changed in the site):
+
+| Left out of the first load | `/ar/` | `/en/` |
+|---|---|---|
+| nothing | 85 | 89 |
+| the Journey's room data (`/{lang}/wander/rooms/*.json`, 11–15 KB on the wire), requested while the page loads | 86 | 89 |
+| the entrance picture (`/media/architecture-art/*`, 34–75 KB) | 87 | 91 |
+| both of these and the deploy stamp | 87 | 91 |
+| the on-this-day index (165 KB) and the explorer search index (79 KB) that the document carries inline, 64 KB less on the wire | 89 | 92 |
+| all of these | 90 | 94 |
+
+No single one of these brings the Arabic homepage back to 90, and all of them together only just reach it. The two
+indexes are older than the redesign, and the picture is set in the shared stylesheet, so bringing the homepages back
+under the budget is a change of its own that needs an approved proposal. Until it lands, the Lighthouse step fails on
+the homepages for every pull request. Do not raise the budget, remove a homepage from `lighthouserc.json`, or hide
+the page from the measurement.
 
 ## 4. Content review gates (human, by design)
 
