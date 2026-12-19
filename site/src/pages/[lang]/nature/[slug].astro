@@ -36,6 +36,8 @@ const renumberR = (r: { html: string; cites: { n: number; source: string; locato
     });
 };
 const ledeHtml = renumberR(ledeR)(ledeR.html);
+// A record whose summary carries no citation marker still lists the sources it rests on.
+for (const source of n.sources ?? []) if (!citeList.some((c) => c.source === source)) citeList.push({ source });
 const { quran, hadith } = passagesOf(n.id);
 const related = relatedOf(n.id);
 const section = item.section;
