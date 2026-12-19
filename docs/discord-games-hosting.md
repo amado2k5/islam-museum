@@ -3,7 +3,7 @@
 Discord application: **Islam Museum Daily Games** (ID 1583990224302776513), Activities enabled, owner amado (2FA enabled 19 Dec 2026; Islam Museum team creation/assignment in progress).
 
 ## Terms / Privacy (this PR)
-Static pages in `site/public/discord-games/`, live after Ahmad's next deploy:
+Static pages in `site/public/discord-games/`, registered as R2 quick files: after the one-time shared Worker rollout carrying this revision, publish/update them immediately with **Deploy quick files to PRODUCTION**, files `discord-games/index.html,discord-games/terms.html,discord-games/privacy.html` (founder direction 19 Dec 2026: immediate files may deploy to production with the quick-files workflow).
 - Terms: https://islam.museum/discord-games/terms.html
 - Privacy: https://islam.museum/discord-games/privacy.html
 - Landing: https://islam.museum/discord-games/

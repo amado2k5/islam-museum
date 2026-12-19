@@ -1,10 +1,10 @@
-name: Build quick files (podcasts and discovery)
+name: Build quick files (podcasts, discovery and Discord Games)
 run-name: Quick build • ${{ inputs.files }}
 on:
   workflow_dispatch:
     inputs:
       files:
-        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,robots.txt"
+        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,discord-games/terms.html,discord-games/privacy.html"
         type: string
         default: podcasts
 
@@ -23,6 +23,7 @@ jobs:
           sparse-checkout: |
             /scripts/quick_files.py
             /site/public/podcast/
+            /site/public/discord-games/
             /site/public/robots.txt
             /site/public/BingSiteAuth.xml
       - name: Validate and package selected files

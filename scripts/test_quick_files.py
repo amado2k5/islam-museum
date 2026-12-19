@@ -27,6 +27,16 @@ class QuickFiles(unittest.TestCase):
             with self.assertRaises(ValueError):
                 q.selection(invalid)
         self.assertEqual(q.selection("podcast/feed-ar.xml, /robots.txt,robots.txt"), ["robots.txt", "podcast/feed-ar.xml"])
+        self.assertEqual(q.selection("discord-games/terms.html,discord-games/privacy.html"),
+                         ["discord-games/privacy.html", "discord-games/terms.html"])
+        with self.assertRaises(ValueError):
+            q.selection("discord-games/other.html")
+
+    def test_discord_games_pages(self):
+        for key in ["discord-games/index.html", "discord-games/terms.html", "discord-games/privacy.html"]:
+            q.validate(key, (q.PUBLIC / key).read_bytes())
+        with self.assertRaises(ValueError):
+            q.validate("discord-games/terms.html", b"<p>no doctype or title</p>")
 
     def test_bad_feed(self):
         data = (q.PUBLIC / "podcast/feed.xml").read_bytes()

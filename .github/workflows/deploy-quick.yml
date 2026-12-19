@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       files:
-        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,robots.txt"
+        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,discord-games/terms.html,discord-games/privacy.html"
         type: string
         default: podcasts
       build_run_id:
