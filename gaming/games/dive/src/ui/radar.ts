@@ -208,7 +208,12 @@ function observatory(g: CanvasRenderingContext2D, x: number, y: number, scale: n
   g.fill();
   g.strokeStyle = COLOURS.observatory;
   g.fillStyle = COLOURS.observatory;
-  g.lineWidth = 1.8;
+  // (a thin ring round it, the round wall of the observatory: with it the mark is not taken for a pin)
+  g.lineWidth = 1.1;
+  g.beginPath();
+  g.arc(0, 0, 9.5 * scale, 0, Math.PI * 2);
+  g.stroke();
+  g.lineWidth = 2.3;
   g.lineJoin = "round";
   g.lineCap = "round";
   // the arc: its middle below the mark's own, opening upward, thirty degrees to either side

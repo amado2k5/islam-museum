@@ -7,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { ARRIVAL } from "../src/arrival";
 import { baseHeight, sectorOf } from "../src/data/terrain";
 import { COLOURS, REACH, onChart } from "../src/ui/radar";
-import { ARC, ARC_SWEEP, DRUM, KEY, PLAQUES, PORTAL, SPHERE, STARS, arcAt, arcTop, floorOf, solidsOf, wallHeights } from "../src/view/observatory/plan";
+import { ARC, ARC_SWEEP, DRUM, KEY, PLAQUES, PORTAL, SPHERE, STARS, arcAt, arcTop, floorOf, solidsOf, wallHeights, DUSK, PLINTH, TRENCH, inTrench } from "../src/view/observatory/plan";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const SEED = 20261208;
@@ -154,5 +154,32 @@ describe("where the museum's records are met in the observatory", () => {
         expect(t[k], `${lang} ${k}`).not.toMatch(/[()ﷺ]/);
       }
     }
+  });
+});
+
+describe("what the review of 18 December 2026 asked of the observatory", () => {
+  it("lays the lowest stretch of the arc in a trench, as the arc at Samarqand lay in one", () => {
+    // beside the arc's foot the floor is the trench's; on the arc's own masonry and outside the trench it is the platform's
+    expect(inTrench(ARC.half + 0.4, 0)).toBe(true);
+    expect(floorOf(ARC.half + 0.4, 0)).toBe(-TRENCH.deep);
+    expect(floorOf(-ARC.half - 0.4, -3)).toBe(-TRENCH.deep);
+    expect(inTrench(0, 0)).toBe(false);
+    expect(floorOf(0, 0)).toBe(0);
+    expect(floorOf(TRENCH.half + 0.3, 0)).toBe(0);
+    expect(floorOf(ARC.half + 0.4, TRENCH.z1 + 0.5)).toBe(0);
+    // it is open before the arc's foot, and wholly inside the drum
+    expect(inTrench(0, ARC.z - 1)).toBe(true);
+    expect(Math.hypot(TRENCH.half, TRENCH.z0)).toBeLessThan(DRUM.in - 1);
+    expect(Math.hypot(TRENCH.half, TRENCH.z1)).toBeLessThan(DRUM.in - 1);
+    // and the arc's footing in it is solid
+    const footing = solidsOf(wallHeights(7)).filter((s) => s.box && s.y < 0 && s.x === 0);
+    expect(footing.length).toBe(1);
+    expect(footing[0]!.y + footing[0]!.ry).toBeCloseTo(0, 6);
+  });
+  it("keeps its dusk to itself: whole within its walls, gone well before the court", () => {
+    expect(DUSK.near).toBeGreaterThan(PLINTH.step);
+    expect(DUSK.far).toBeGreaterThan(DUSK.near + 20);
+    // (the court is about 166 metres off, the arrival about 80)
+    expect(DUSK.far).toBeLessThan(75);
   });
 });

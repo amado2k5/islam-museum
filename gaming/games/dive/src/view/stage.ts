@@ -14,7 +14,7 @@ import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
 import type { Quality } from "./quality";
-import { LAMP } from "./lamp";
+import { LAMP, lampLit, lampNeed, lampStrength, type LampMode } from "./lamp";
 import type { Media } from "./media";
 import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
 import { Motes } from "./motes";
@@ -29,6 +29,10 @@ export { QUALITY, type Quality, type Tier } from "./quality";
 // (the same three rules, as the shaders read them)
 const falloffNode = (d: F): F => pow(float(LAMP.far ** 2 + LAMP.knee ** 2).div(d.mul(d).add(LAMP.knee ** 2)), LAMP.power) as unknown as F;
 const beamNode = (cos: F): F => smoothstep(Math.cos((LAMP.spot[0] * Math.PI) / 180), Math.cos((LAMP.spot[1] * Math.PI) / 180), cos).mul(1 - LAMP.round).add(LAMP.round) as unknown as F;
+/** how much less the eye opens in the deepest of a dim place (`Stage.dusk`) */
+export const DUSK = 0.45;
+/** steps of the march along the lamp's beam in the water */
+const LAMP_STEPS = 10;
 const LAMP_AT = vec3(LAMP.at[0], LAMP.at[1], LAMP.at[2]);
 /** where the beam's middle points, in the eye's frame, when the thing looked at is `focus` metres off */
 const beamAxis = (focus: F): V3 => normalize(vec3(0, 0, focus.negate()).sub(LAMP_AT)) as unknown as V3;
@@ -117,7 +121,16 @@ export class Stage {
   private readonly bounce = new THREE.HemisphereLight(0x000000, 0xffffff, 1);
   private exposureNow = 1;
   /** the diver may put the lamp out */
-  lampOn = true;
+  /** who rules the lamp: itself (on in dim water, off in bright) or the diver's hand (view/lamp.ts) */
+  lampMode: LampMode = "auto";
+  /** How far into a dim place a spot of the sea is, 0 to 1: there the eye is let open less, and the lamp comes on. */
+  dusk: ((x: number, z: number) => number) | null = null;
+  private duskNow = 0;
+  private lampIsLit = false;
+  private lampEase = 0;
+  /** the lamp's light as the picture takes it (its strength with the exposure taken out), and its colour: for the beam in the water */
+  private readonly lampGain = uniform(0);
+  private readonly lampTint = uniform(new THREE.Vector3(1, 0.96, 0.9));
   /** how strongly the lamp lights a thing `LAMP.far` off on its beam, as the eye sees it (the exposure taken out) */
   private readonly lampLevel = uniform(0);
   /** what the lamp was last seen to light (one pixel): r, how strongly for a level of one; g, how far off, metres */
@@ -374,7 +387,23 @@ export class Stage {
           const sunAt = exp(m.kd.mul(d.div(m.sunWater.y)).negate());
           sum.addAssign(sunAt.mul(exp(m.c.mul(t.sub(start)).negate())).mul(focused));
         });
-        return vec4(sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2), min(dist, 400));
+        // ---- the lamp's own beam in the water. The water turns a little of the lamp's light back to the eye all
+        // along the beam, so the beam is seen as a pale cone that thins with distance and ends on what it lights.
+        // It is followed in the eye's own frame, where the lamp is held, by the same law as the light on a surface.
+        const focus = clamp(texture(this.lampSeen, vec2(0.5, 0.5)).g, 0.3, 14) as unknown as F;
+        const axis = beamAxis(focus);
+        const ray = (viewPos as unknown as V3).div(max(dist, 1e-4));
+        const far = min(dist, float(LAMP.reach));
+        const lampStep = far.div(LAMP_STEPS);
+        const cone = vec3(0, 0, 0).toVar();
+        Loop(LAMP_STEPS, ({ i }) => {
+          const t = lampStep.mul(float(i).add(jitter));
+          const v = ray.mul(t).sub(LAMP_AT);
+          const d = max(length(v), 1e-3) as unknown as F;
+          cone.addAssign(exp(m.c.mul(d.add(t)).negate()).mul(falloffNode(d)).mul(beamNode(dot(v.div(d), axis) as unknown as F).sub(LAMP.round).max(0)));
+        });
+        const lampHaze = cone.mul(lampStep).mul(m.scatter).mul(this.lampTint).mul(this.lampGain).mul(LAMP.haze).mul(select(under, float(1), float(0)));
+        return vec4(sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2).add(lampHaze), min(dist, 400));
       });
       // The march is made at half the picture's size and brought up to it by gathering the nine nearest results
       // that lie at about this pixel's own distance. Each ray starts a different fraction of a step in, or the
@@ -519,21 +548,21 @@ export class Stage {
 
   /** How bright the eye should make the picture at a depth: it opens as the water darkens, though never fully. */
   /** What follows from how far the eye has opened: lit things are drawn less bright, and the diver's lamp comes on. */
-  private adapt(): void {
+  private adapt(dt = -1): void {
     const e = this.exposureNow;
     this.medium.glow.value = Math.min(1.5, 3.4 / e);
-    const dark = Math.min(1, Math.max(0, (e - 2.2) / 3.5));
     // The lamp is also what gives colour back. Twelve metres down the red of the sun is mostly gone and every
     // sponge is blue-grey; a lamp held a few metres from one shows it as it is. So the lamp comes on as the red
-    // goes, well before the water is dark, and is strongest in the dark. By day in the shallows it is a small
-    // fill: next to the sun it shows only at arm's length and in the shade, where it is what makes a thing of
-    // metal or glaze answer.
-    const depth = -this.camera.position.y;
-    const lost = Math.min(1, Math.max(0, (depth - 13) / 11));
-    // (by day in the shallows the lamp is off: a fill for what is in shade was tried, and at arm's length it showed
-    // as a glint on glazed tile in full sun)
-    const need = Math.max(dark * dark * (3 - 2 * dark) * LAMP.night, lost * lost * (3 - 2 * lost) * LAMP.deep);
-    const level = this.lampOn && this.held === null ? need : 0;
+    // goes, well before the water is dark, and in the dusk of a deep shaded place, and is strongest in the dark.
+    // By day in the shallows it is off (a fill for what is in shade was tried, and at arm's length it showed as a
+    // glint on glazed tile in full sun), and it goes out again when the diver comes back up into the light. The
+    // diver may take it in hand (`lampMode`).
+    const need = lampNeed(e, -this.camera.position.y, this.duskNow);
+    this.lampIsLit = this.held === null && lampLit(this.lampMode, this.lampIsLit, need);
+    const toward = this.lampIsLit ? 1 : 0;
+    this.lampEase = dt < 0 ? toward : this.lampEase + (toward - this.lampEase) * Math.min(1, dt * LAMP.ease);
+    if (this.lampEase < 1e-3) this.lampEase = 0;
+    const level = this.lampEase * Math.max(lampStrength(this.lampMode, need), this.lampIsLit ? 0 : LAMP.off);
     this.lampLevel.value = level;
     // (the strength is how the eye sees it: the exposure is taken out of the light itself)
     this.lamp.intensity = level / e;
@@ -550,6 +579,8 @@ export class Stage {
       this.motes.lamp.value = this.lamp.intensity * 4.2;
       this.motes.lampColour.value.set(this.lamp.color.r, this.lamp.color.g, this.lamp.color.b);
     }
+    this.lampGain.value = this.lamp.intensity;
+    this.lampTint.value.set(this.lamp.color.r, this.lamp.color.g, this.lamp.color.b);
   }
 
   private exposureAt(depth: number, floorDepth = 1e9): number {
@@ -611,7 +642,9 @@ export class Stage {
     this.lineOn.value = Math.abs(depth) < 0.6 ? 1 : 0;
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
     const floorDepth = here.y - this.terrain.height(cam.position.x, cam.position.z);
-    const target = this.held ?? this.exposureAt(depth, floorDepth);
+    // (in a dim place the eye is let open less than the light there asks: the place is seen to be dim)
+    this.duskNow = this.held === null && this.dusk ? Math.min(1, Math.max(0, this.dusk(cam.position.x, cam.position.z))) : 0;
+    const target = this.held ?? this.exposureAt(depth, floorDepth) * (1 - DUSK * this.duskNow);
     const bal = this.held === null ? this.balanceAt(depth, floorDepth) : ([1, 1, 1] as const);
     // eased like the exposure, so the colour of the sea does not jump as the floor falls away under the diver
     const ease = this.settled ? Math.min(1, dt * 1.6) : 1;
@@ -627,7 +660,7 @@ export class Stage {
     this.band.value = 0.1 * Math.min(1, Math.max(0, (depth - 40) / 60));
     this.exposureNow += (target - this.exposureNow) * Math.min(1, dt * 1.6);
     this.exposure.value = this.exposureNow;
-    this.adapt();
+    this.adapt(dt);
     // the floor in sight decides the depth the dancing light is focused for
     // (deeper than about ten metres the short waves have crossed and re-crossed their light; the web of bright
     // lines a diver knows from the shallows is kept by focusing no deeper than that)
@@ -705,11 +738,16 @@ export class Stage {
     return out;
   }
 
+  /** The lamp as it stands: who rules it, whether it is lit, how strongly it burns, and how far into a dim place the diver is. */
+  lampState(): { mode: LampMode; lit: boolean; level: number; dusk: number } {
+    return { mode: this.lampMode, lit: this.lampIsLit, level: Number(this.lampLevel.value.toFixed(2)), dusk: Number(this.duskNow.toFixed(2)) };
+  }
   /** Jump the eye's adaptation to where it would settle: for a still picture taken at once. */
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
     this.settled = false;
-    this.exposureNow = this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z));
+    this.duskNow = this.held === null && this.dusk ? Math.min(1, Math.max(0, this.dusk(this.camera.position.x, this.camera.position.z))) : 0;
+    this.exposureNow = (this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z))) * (this.held === null ? 1 - DUSK * this.duskNow : 1);
     this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y - 40) / 60));
     this.adapt();
   }
@@ -733,7 +771,7 @@ export class Stage {
 
   info(): Record<string, unknown> {
     const r = this.renderer.info;
-    return { seabed: this.floor.info(), backend: this.backend, tier: this.quality.tier, size: [this.width, this.height], pixelRatio: this.renderer.getPixelRatio(), drawCalls: r.render.drawCalls, triangles: r.render.triangles, exposure: Number(this.exposureNow.toFixed(3)), crest: Number(this.crest.toFixed(3)), waves: this.sea.waves.length };
+    return { lamp: this.lampState(), seabed: this.floor.info(), backend: this.backend, tier: this.quality.tier, size: [this.width, this.height], pixelRatio: this.renderer.getPixelRatio(), drawCalls: r.render.drawCalls, triangles: r.render.triangles, exposure: Number(this.exposureNow.toFixed(3)), crest: Number(this.crest.toFixed(3)), waves: this.sea.waves.length };
   }
 
   /**
