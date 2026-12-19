@@ -400,7 +400,7 @@ export class Stage {
           const t = lampStep.mul(float(i).add(jitter));
           const v = ray.mul(t).sub(LAMP_AT);
           const d = max(length(v), 1e-3) as unknown as F;
-          cone.addAssign(exp(m.c.mul(d.add(t)).negate()).mul(falloffNode(d)).mul(beamNode(dot(v.div(d), axis) as unknown as F).sub(LAMP.round * 0.7).max(0)));
+          cone.addAssign(exp(m.c.mul(d.add(t)).negate()).mul(falloffNode(d)).mul(beamNode(dot(v.div(d), axis) as unknown as F).sub(LAMP.round).max(0)));
         });
         const lampHaze = cone.mul(lampStep).mul(m.scatter).mul(this.lampTint).mul(this.lampGain).mul(LAMP.haze).mul(select(under, float(1), float(0)));
         return vec4(sum.mul(stepLen).mul(m.scatter).mul(m.sunColor).mul(phase).mul(this.shaftsOn).mul(2.2).add(lampHaze), min(dist, 400));
