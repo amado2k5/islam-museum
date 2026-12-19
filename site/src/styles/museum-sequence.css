@@ -52,7 +52,9 @@ html:is([lang="ar"],[lang="ur"]) .vps-entrance :is(.vp-nm,.vp-ln) { line-height:
 :root:is([data-effects="reduced"],[data-contrast="high"]) .vps-entrance .vps-grid { box-shadow: none; }
 :root[data-view="tv"] .vps-entrance .vp-nm { font-size: 1.6rem; }
 :root[data-view="tv"] .vps-entrance .vp-ln { font-size: 1.2rem; }
-.arrival-shortcuts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.8rem; }
+/* The column gap was 1.8rem. In French and Turkish the row and the onward cue beside it then needed 13 to 20 px more
+   than a 1280 px window gives, the cue dropped to a second line and the entrance grew past one screen (19 December 2026). */
+.arrival-shortcuts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.3rem; }
 .arrival-shortcuts > a { display: inline-flex; align-items: center; gap: .45rem; min-block-size: 44px; color: var(--link); font-size: .95rem; }
 .arrival-shortcuts .museum-art-credit { font-size: .75rem; }
 @media (max-width: 760px) {

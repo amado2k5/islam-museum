@@ -1,0 +1,158 @@
+/* islam.museum scrolling intros. Loaded only on a homepage visit that plays an intro
+   (docs/engineering/museum-intro.md). Nothing here is inlined into any page. */
+.mi {
+  position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; contain: strict;
+  background: #0a2533; color: #f9f8f6; font-family: var(--serif, Georgia, serif);
+  -webkit-user-select: none; user-select: none; touch-action: pan-y;
+  --mi-ink: #f9f8f6; --mi-shade: rgba(6, 18, 26, .55); --mi-plate: rgba(6, 18, 26, .86); --mi-accent: #e3c27a;
+  --mi-pad: clamp(.8rem, 2.2vh, 1.4rem); --mi-padb: max(var(--mi-pad), env(safe-area-inset-bottom));
+}
+.mi[data-tone="light"] { --mi-ink: #14252b; --mi-shade: rgba(249, 246, 238, .7); --mi-plate: rgba(249, 246, 238, .92); --mi-accent: #7a5a17; }
+.mi:is([lang="ar"], [lang="ur"]) { font-family: var(--ar-display, "Amiri", serif); }
+.mi-scene, .mi-layer { position: absolute; inset-block-start: 0; left: 0; }
+.mi-scene { inline-size: 100%; block-size: 100%; z-index: 0; }
+.mi-layer { transform-origin: 0 0; backface-visibility: hidden; pointer-events: none; }
+.mi-layer > svg { display: block; inline-size: 100%; block-size: 100%; overflow: visible; }
+.mi-move { will-change: transform; }
+
+/* Captions are real text over the art. */
+.mi-caps { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.mi-cap {
+  position: absolute; inset-inline: clamp(1.25rem, 6vw, 6rem); margin: 0; opacity: 0; color: var(--mi-ink);
+  text-wrap: balance; will-change: opacity, transform;
+}
+.mi-cap[data-at="top"] { inset-block-start: clamp(4.5rem, 14vh, 9rem); }
+.mi-cap[data-at="mid"] { inset-block-start: 50%; translate: 0 -50%; }
+.mi-cap[data-at="low"] { inset-block-end: clamp(7.8rem, 19vh, 12rem); }
+.mi-cap[data-side="center"] { text-align: center; }
+.mi-cap[data-side="end"] { text-align: end; }
+.mi-cap > * { margin: 0; max-inline-size: 22ch; }
+.mi-cap[data-side="center"] > * { margin-inline: auto; }
+.mi-cap[data-side="end"] > * { margin-inline-start: auto; }
+.mi-kicker {
+  font: 600 clamp(.72rem, 1.4vw, .92rem)/1.3 var(--sans, system-ui, sans-serif); letter-spacing: .18em; text-transform: uppercase;
+  color: var(--mi-accent); max-inline-size: 40ch !important; margin-block-end: .7em !important;
+}
+.mi:is([lang="ar"], [lang="ur"]) .mi-kicker { letter-spacing: 0; font-family: var(--ar-body, serif); font-size: clamp(.9rem, 1.7vw, 1.1rem); }
+.mi-title { font-size: clamp(2.1rem, 6.4vw, 5.4rem); line-height: 1.04; font-weight: 600; letter-spacing: -.015em; text-shadow: 0 2px 28px var(--mi-shade); }
+.mi:is([lang="ar"], [lang="ur"]) .mi-title { letter-spacing: 0; line-height: 1.35; font-weight: 700; }
+.mi-title em { font-style: normal; color: var(--mi-accent); }
+.mi-body {
+  font: 400 clamp(1rem, 1.9vw, 1.3rem)/1.5 var(--serif, Georgia, serif); max-inline-size: 34ch !important; margin-block-start: .9em !important;
+  text-shadow: 0 1px 18px var(--mi-shade);
+}
+.mi:is([lang="ar"], [lang="ur"]) .mi-body { font-family: var(--ar-body, serif); line-height: 1.8; }
+.mi-cap.mi-small .mi-title { font-size: clamp(1.7rem, 4.4vw, 3.6rem); }
+/* A caption beside the art (wide screens) and a caption on a soft band across busy art (narrow screens). */
+.mi-cap.mi-side { inset-inline: var(--mi-side-x, 4vw) auto; inline-size: var(--mi-side-w, 20rem); }
+.mi-cap.mi-scrim::before {
+  content: ""; position: absolute; inset: -1.6rem -100vw; z-index: -1;
+  background: linear-gradient(to bottom, transparent, var(--mi-shade) 28%, var(--mi-shade) 72%, transparent);
+}
+.mi-cap.mi-scrim.mi-strong::before { background: linear-gradient(to bottom, transparent, var(--mi-plate) 26%, var(--mi-plate) 74%, transparent); }
+
+/* Controls: skip at the top and at the bottom, progress and a scroll cue. */
+.mi-top, .mi-foot {
+  position: absolute; inset-inline: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: var(--mi-pad) clamp(1rem, 3vw, 2.2rem); font-family: var(--sans, system-ui, sans-serif); z-index: 4;
+}
+.mi-top { inset-block-start: 0; }
+.mi-foot { inset-block-end: 0; padding-block-end: var(--mi-padb); min-block-size: calc(44px + var(--mi-pad) + var(--mi-padb)); }
+.mi-brand {
+  display: inline-flex; align-items: center; gap: .55rem; font-size: .95rem; font-weight: 600; color: var(--mi-ink); letter-spacing: .01em;
+  min-block-size: 44px; padding: .35rem .95rem .35rem .45rem; border-radius: 999px; background: var(--mi-shade);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.mi[dir="rtl"] .mi-brand { padding: .35rem .45rem .35rem .95rem; }
+.mi-brand img { inline-size: 30px; block-size: 30px; border-radius: 50%; }
+.mi-skip {
+  appearance: none; font: 600 .86rem/1 var(--sans, system-ui, sans-serif); color: var(--mi-ink); cursor: pointer;
+  background: var(--mi-shade); border: 1px solid color-mix(in srgb, var(--mi-ink) 45%, transparent); border-radius: 999px;
+  padding: .7rem 1.05rem; min-block-size: 44px; display: inline-flex; align-items: center; gap: .5em;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.mi:is([lang="ar"], [lang="ur"]) .mi-skip { font-family: var(--ar-body, serif); font-size: 1rem; }
+.mi-skip:hover { background: var(--mi-ink); color: #0a2533; }
+.mi[data-tone="light"] .mi-skip:hover { color: #f9f8f6; }
+.mi-skip:focus-visible { outline: 3px solid var(--mi-accent); outline-offset: 3px; }
+.mi-skip .mi-arrow { display: inline-block; }
+.mi[dir="rtl"] .mi-skip .mi-arrow { transform: scaleX(-1); }
+.mi-cue {
+  appearance: none; position: absolute; left: 50%; bottom: var(--mi-padb); translate: -50% 0; margin: 0;
+  display: inline-flex; align-items: center; gap: .7em; min-block-size: 44px; padding: .5rem 1.15rem; white-space: nowrap;
+  font: 600 .9rem/1 var(--sans, system-ui, sans-serif); letter-spacing: .03em; color: var(--mi-ink); cursor: pointer;
+  background: var(--mi-shade); border: 0; border-radius: 999px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+.mi:is([lang="ar"], [lang="ur"]) .mi-cue { letter-spacing: 0; font-family: var(--ar-body, serif); font-size: 1.05rem; }
+.mi[data-cue-on] .mi-cue { opacity: 1; pointer-events: auto; transition: opacity .6s; }
+.mi-cue:focus-visible { opacity: 1; pointer-events: auto; outline: 3px solid var(--mi-accent); outline-offset: 3px; }
+.mi-cue svg { flex: none; color: var(--mi-accent); animation: mi-nudge 1.5s ease-in-out infinite; }
+@keyframes mi-nudge { 0%, 100% { transform: translateY(-3px); opacity: .55; } 50% { transform: translateY(3px); opacity: 1; } }
+/* Scenes that travel sideways also mark both edges, pointing the way the picture moves. */
+.mi-edge {
+  position: absolute; inset-block-start: 50%; translate: 0 -50%; z-index: 4; inline-size: 40px; block-size: 40px; border-radius: 50%;
+  display: grid; place-items: center; color: var(--mi-ink); background: var(--mi-shade); opacity: 0; pointer-events: none; transition: opacity .3s;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.mi-edge[data-e="a"] { left: 8px; }
+.mi-edge[data-e="b"] { right: 8px; }
+.mi[data-cue="side"][data-cue-on] .mi-edge { opacity: .92; transition: opacity .6s; }
+.mi-edge svg { display: block; inline-size: 15px; block-size: 23px; color: var(--mi-accent); animation: mi-push 1.5s ease-in-out infinite; }
+.mi[dir="rtl"] .mi-edge svg { animation-name: mi-push-back; }
+@keyframes mi-push { 0%, 100% { transform: translateX(-4px); opacity: .5; } 50% { transform: translateX(4px); opacity: 1; } }
+@keyframes mi-push-back { 0%, 100% { transform: translateX(4px) scaleX(-1); opacity: .5; } 50% { transform: translateX(-4px) scaleX(-1); opacity: 1; } }
+.mi:not([data-cue-on]) :is(.mi-cue, .mi-edge) svg { animation-play-state: paused; }
+.mi-bar { position: absolute; inset-inline: 0; inset-block-end: 0; block-size: 3px; z-index: 4; background: color-mix(in srgb, var(--mi-ink) 18%, transparent); }
+.mi-bar b { display: block; block-size: 100%; inline-size: 100%; background: var(--mi-accent); transform-origin: 0 50%; transform: scaleX(0); }
+.mi[dir="rtl"] .mi-bar b { transform-origin: 100% 50%; }
+.mi-count { font: 600 .8rem/1 var(--sans, system-ui, sans-serif); letter-spacing: .12em; color: var(--mi-ink); opacity: .85; font-variant-numeric: tabular-nums; }
+
+/* Reveal: the homepage is already in place under the stage. */
+.mi[data-reveal] { pointer-events: none; }
+.mi[data-reveal] :is(.mi-top, .mi-foot, .mi-bar, .mi-caps, .mi-edge) { opacity: 0; transition: opacity .25s; }
+.mi-veil { position: absolute; inset: 0; opacity: 0; background: var(--bg, #f4f0e8); pointer-events: none; z-index: 1; }
+.mi-tw { animation: mi-tw 3.2s ease-in-out infinite alternate; }
+.mi-tw:nth-child(3n) { animation-duration: 4.6s; animation-delay: -1.4s; }
+.mi-tw:nth-child(5n) { animation-duration: 2.4s; animation-delay: -.7s; }
+@keyframes mi-tw { from { opacity: .25; } to { opacity: 1; } }
+.mi-sway { animation: mi-sway 5.5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 0; }
+@keyframes mi-sway { from { transform: rotate(-2.2deg); } to { transform: rotate(2.2deg); } }
+.mi-bob { animation: mi-bob 4.2s ease-in-out infinite alternate; }
+@keyframes mi-bob { from { transform: translateY(-5px) rotate(-1.2deg); } to { transform: translateY(5px) rotate(1.4deg); } }
+.mi svg text { font-family: var(--serif, Georgia, serif); }
+.mi:is([lang="ar"], [lang="ur"]) svg text { font-family: var(--ar-display, "Amiri", serif); }
+
+@media (max-width: 640px) {
+  .mi-brand span { display: none; }
+  .mi-brand, .mi[dir="rtl"] .mi-brand { padding: .35rem; }
+  /* The prompt sits above the row that holds the counter and the skip button. */
+  .mi-cue { bottom: calc(var(--mi-padb) + 50px); font-size: .86rem; }
+  .mi-cap[data-side="end"] { text-align: start; }
+  .mi-cap[data-side="end"] > * { margin-inline-start: 0; }
+}
+@media print { .mi { display: none !important; } }
+
+/* "rooms": the list of the nine wings at the side, the current one marked. Decorative: the captions carry the words. */
+.mi-index {
+  position: absolute; inset-block: 0; inset-inline-end: clamp(3.8rem, 5vw, 4.6rem); display: flex; flex-direction: column; justify-content: center;
+  gap: .6rem; font: 600 .8rem/1.2 var(--sans, system-ui, sans-serif); letter-spacing: .1em; text-transform: uppercase; color: var(--mi-ink);
+}
+.mi:is([lang="ar"], [lang="ur"]) .mi-index { letter-spacing: 0; font-family: var(--ar-body, serif); font-size: 1rem; }
+.mi-index span { display: flex; align-items: center; justify-content: flex-end; gap: .7em; opacity: .72; transition: opacity .3s; }
+.mi-index span::after { content: ""; inline-size: 14px; block-size: 2px; background: currentColor; transition: inline-size .3s, background-color .3s; }
+.mi-index span[data-on] { opacity: 1; }
+.mi-index span[data-on]::after { inline-size: 36px; background: var(--mi-accent); }
+
+/* "words": rows of real text crossing the screen, then one list. Decorative copies of words the captions carry. */
+.mi-row { position: absolute; left: 0; white-space: nowrap; font-size: 15vh; line-height: 1; font-weight: 700; letter-spacing: -.02em; color: var(--mi-ink); will-change: transform; }
+.mi-row[data-k="1"] { color: transparent; -webkit-text-stroke: 1.5px #e3c27a; }
+.mi-row[data-k="2"] { color: #e3c27a; }
+.mi-row[data-k="3"] { color: transparent; -webkit-text-stroke: 1.5px rgba(249, 248, 246, .85); }
+/* Joined scripts show seams when outlined: use a soft fill instead. */
+.mi:is([lang="ar"], [lang="ur"]) .mi-row { letter-spacing: 0; line-height: 1.5; font-size: 12vh; margin-block-start: -3vh; }
+.mi:is([lang="ar"], [lang="ur"]) .mi-row[data-k="1"] { color: rgba(227, 194, 122, .5); -webkit-text-stroke: 0; }
+.mi:is([lang="ar"], [lang="ur"]) .mi-row[data-k="3"] { color: rgba(249, 248, 246, .4); -webkit-text-stroke: 0; }
+.mi-list { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4vh; font-size: clamp(1.3rem, 5.2vh, 3.2rem); font-weight: 600; line-height: 1.3; color: var(--mi-ink); }
+.mi-list span { opacity: 0; will-change: transform, opacity; }
+.mi-list span:nth-child(3n + 1) { color: #e3c27a; }

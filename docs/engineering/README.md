@@ -15,6 +15,9 @@ Read [Museum Without Walls interface engineering](museum-interface.md) before ch
 the museum UI, themes, navigation or interface wording. It maps component ownership,
 the compact entrance, artwork, accessibility, language and regression contracts.
 
+See [the homepage scrolling intros](museum-intro.md) for the illustrated intro a visitor
+scrolls through before the homepage: when it plays, how a scene is built, and how to add one.
+
 See [viewpoint navigation and content checks](viewpoints-and-content-checks.md)
 for the door transition, scroll behaviour, gallery theme, citation formats and
 links to the related maintenance changes.

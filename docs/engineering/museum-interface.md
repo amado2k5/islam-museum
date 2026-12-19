@@ -13,6 +13,7 @@ The owner's scope and preservation requirements are recorded in
 | Main navigation, language alternates, metadata and preferences before paint | `site/src/layouts/BaseLayout.astro` | Preserve canonical/hreflang/JSON-LD and every menu destination; retain separate programme release switches. |
 | Complete footer and institutional/resource links | `site/src/components/SiteFooter.astro` | Inner pages render it directly; the homepage uses BaseLayout’s after-main slot. Keep its unique `museum-footer` ID and full destination list. |
 | Homepage assembly and original museum modules | `site/src/components/Landing.astro` | Original sections and anchors stay server-rendered in the native `#museum-directory` sequence, with no disclosure gate. |
+| Scrolling intro shown before the homepage | `MuseumIntro.astro`, `site/src/lib/museum-intro.ts`, `museum-intro-head.js`, `site/src/data/museum-intro.json`, `site/src/data/intro/`, `site/public/shell/intro/` | Mounted from `Landing.astro`'s head slot only. It never changes the homepage markup or reading order. See [museum-intro.md](museum-intro.md). |
 | First-screen welcome, search and ten doors | `MuseumArrival.astro`, `ViewpointArcade.astro`, `museum-arrival.css`, `museum-sequence.css` | Reuse the nine `VIEWPOINTS` visitor paths and tenth Browse door, including their existing labels, artwork, hunt and saved-choice controls. |
 | Native home scenes and continuation cues | `MuseumScene.astro`, `museum-sequence.css` | Ordinary vertical document flow; optional CSS view-timeline depth. No wheel interception, forced snapping, hidden scenes or essential text clipping. |
 | Measured home chapter depth | `site/src/lib/museum-scene-depth.ts`, `site/src/scripts/museum-scene-depth.ts`, `museum-scene-depth.css` | Explicit scene allowlist and actual body/header/trail measurements; no transformed camera, map or calendar ancestors. |
@@ -728,3 +729,9 @@ when content expands or accessibility preferences require more space.
 ## Entrance shortcuts (18 December 2026 follow-up)
 
 The opening scene wayfinding row in `Landing.astro` offers Learn, Play, Shop and Volunteer. Shop reuses `shopForLang` and `nav.shop`; Volunteer uses `museum.volunteer` in all seven dictionaries and the existing localized `/volunteer/` route. Keep these native links in the wrapping shortcut row, beside the existing art credit.
+
+## Scrolling intros before the homepage (18 December 2026)
+
+A visitor who arrives at a homepage first scrolls through one of the illustrated intros, then lands on the entrance. The intro is an overlay driven by the browser's own scrolling: it reserves scroll length above the page, covers the window with a fixed stage, and removes both when it ends, so the homepage's markup, anchors and reading order are untouched. Readers without scripts, with reduced motion, high contrast, the television view or reduced effects, and readers who come from another page of the museum, get the homepage directly. The row of small links under the entrance's search field carries the "Replay the intro" link (`.intro-replay`), hidden wherever the intro would not play. Keep it out of the entrance's bottom shortcut row: that row and the onward cue must share one line at 1280 px so that the entrance fits one screen, and its column gap is 1.3rem for that reason.
+
+When it plays, the rules for the art (no people, no lettering, no named events), the two-file format of a scene and the checks are in [museum-intro.md](museum-intro.md). Add a scene there, never in a shared layout or style sheet.

@@ -16,6 +16,7 @@ import journeyCopy from "../data/museum-journey.json";
 import VisitDiscovery from "./VisitDiscovery.astro";
 import SiteFooter from "./SiteFooter.astro";
 import MuseumArtCredit from "./MuseumArtCredit.astro";
+import MuseumIntro from "./MuseumIntro.astro";
 import "../styles/museum-arrival.css";
 import "../styles/museum-sequence.css";
 import TodayCards from "./TodayCards.astro";
@@ -135,6 +136,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
 ---
 <BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]} home>
   <Fragment slot="head">
+    <MuseumIntro {lang} />
     <InlineStyles css={landingCss} />
     <DoorTransition />
   </Fragment>
