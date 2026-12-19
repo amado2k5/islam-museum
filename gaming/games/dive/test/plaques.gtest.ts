@@ -50,7 +50,9 @@ describe("the record cards of DIVE", () => {
     expect(plaques).toContain('"pointermove"');
     expect(plaques).toContain("a drag that comes back to where it began is still a drag");
     expect(plaques).toContain("this.dismissed = this.shown");
-    expect(main).toContain("new Plaques(store, hud, live, t, court.plaques(), canvas)");
+    // (the cards of every place go to the one set of plaques, with the picture it listens on)
+    expect(main).toContain("[...(court?.plaques() ?? []), ...(observatory?.plaques() ?? [])]");
+    expect(main).toContain("new Plaques(store, hud, live, t, cards, canvas)");
     expect(css).toContain(".plaque-close");
   });
 });
