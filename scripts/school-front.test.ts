@@ -64,7 +64,8 @@ describe("the school banner and links on the museum", () => {
     expect(layout).toMatch(/^ *<a class="chip programme-link" href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}>\{T\.nav\.university\}<\/a>\{SCHOOL_LINKS_ARE_LIVE && <a class="chip programme-link" href="https:\/\/school\.islam\.museum\/">\{T\.nav\.school\}<\/a>\}$/m);
     expect(layout.match(/school\.islam\.museum/g)).toHaveLength(1);
     // The extracted footer retains the complete, guarded pair and defaults to closed until its caller opts in.
-    expect(footer).toContain('<footer class="site foot" id="museum-footer">');
+    expect(footer).toContain('const Container = home ? "nav" : "footer";');
+    expect(footer).toContain('<Container class={home ? "museum-resource-directory" : "site foot"} id="museum-footer"');
     expect(footer).toMatch(/const \{[^}]*schoolLive = false[^}]*\} = Astro\.props;/);
     expect(footer).toContain("const SCHOOL_LINKS_ARE_LIVE = schoolLive;");
     expect(footer).toContain('{SCHOOL_LINKS_ARE_LIVE && <><a href="https://school.islam.museum/">{T.nav.school}</a><a href={`https://university.islam.museum/${lang}/`}>{T.nav.university}</a></>}');
@@ -83,7 +84,9 @@ describe("the school banner and links on the museum", () => {
     expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
     expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
     expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
-    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter \{lang\} introPath=\{viewpointPath\(lang, "curious"\)\} introTitle=\{labelOf\(intro, lang\)\} schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
+    expect(landing).toMatch(/<details id="museum-journey-resources"[^>]*>\s*<summary\b[^>]*>\{T\.footer\.about\} · \{T\.footer\.resources\}<\/summary>/);
+    expect(landing).toMatch(/<\/SiteFooter>\s*<\/details>\s*<MuseumJourney\b/);
+    expect(landing).toMatch(/<details id="museum-journey-resources" class="museum-resource-menu wrap">[\s\S]*<SiteFooter \{lang\} introPath=\{viewpointPath\(lang, "curious"\)\} introTitle=\{labelOf\(intro, lang\)\} schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/details>/);
   });
 
   it("is one plain link to the school's own host, with no language in the address, and fetches nothing", () => {

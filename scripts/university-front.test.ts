@@ -54,7 +54,9 @@ describe("the university banner on the landing page", () => {
     expect(landing).toContain('import SiteFooter from "./SiteFooter.astro";');
     expect(landing).toMatch(/<BaseLayout\b[^>]*\bhome>/);
     expect(landing.match(/<SiteFooter\b/g)).toHaveLength(1);
-    expect(landing).toMatch(/<div slot="directory" class="museum-footer-scene">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/div>/);
+    expect(landing).toMatch(/<details id="museum-journey-resources"[^>]*>\s*<summary\b[^>]*>\{T\.footer\.about\} · \{T\.footer\.resources\}<\/summary>/);
+    expect(landing).toMatch(/<\/SiteFooter>\s*<\/details>\s*<MuseumJourney\b/);
+    expect(landing).toMatch(/<details id="museum-journey-resources" class="museum-resource-menu wrap">[\s\S]*<SiteFooter\b[^>]*schoolLive home>[\s\S]*<\/SiteFooter>\s*<\/details>/);
   });
 
   it("remains in the learning scene after the viewpoints, behind its release switch", () => {
