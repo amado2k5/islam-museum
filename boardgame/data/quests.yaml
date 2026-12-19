@@ -1,0 +1,167 @@
+# Caravan of Empires — the Quest deck: 36 cards, four for each of the museum's nine wings.
+# A player holds up to three Quests in hand, face down, and scores one the moment its condition is met.
+# A scored Quest stays face up in front of its owner: its wing counts toward the Nine Wings bonus.
+# need: the condition, in the simulator's vocabulary.
+#   visit [spaces]            stop on any one of these spaces
+#   journey [[a...],[b...]]   stop on one space of the first list and one of the second, in either order
+#   cities n                  hold n cities
+#   regions n                 hold cities in n different regions
+#   eras n                    hold cities whose charters show n different era numerals
+#   tier [t, c]               hold c cities with an institution of tier t or higher
+#   in_regions [[r...], n]    hold n cities in the named regions
+#   harbours n | luminaries n | students n | relief n | quests n (other Quests already scored)
+#   endow n                   give n dinars to the Relief Fund
+# reward: legacy (points on the Legacy track) and dinars.
+
+- {id: q01, wing: time, title: "The Year of the Hijra", need: {visit: [madinah]}, legacy: 1, dinars: 2,
+   text: "Stop at Madinah.",
+   fact: "The Islamic calendar counts its years from the Hijra of 622, when the Prophet Muhammad emigrated from Makkah to Madinah.",
+   museum: event/hijra}
+- {id: q02, wing: time, title: "Twelve Moons", need: {visit: [makkah]}, legacy: 1, dinars: 2,
+   text: "Stop exactly on Makkah.",
+   fact: "The Islamic year has twelve lunar months and is about eleven days shorter than the solar year, so Ramadan moves through every season.",
+   museum: invention/hijri-lunar-calendar}
+- {id: q03, wing: time, title: "The Timekeeper", need: {tier: [4, 1]}, legacy: 2, dinars: 0,
+   text: "Hold a Hospital and Observatory.",
+   fact: "From the 1200s great mosques employed a timekeeper, an astronomer who worked out the hours of prayer from the sun and the stars.",
+   museum: person/ibn-al-shatir}
+- {id: q04, wing: time, title: "Year by Year", need: {eras: 3}, legacy: 2, dinars: 0,
+   text: "Hold cities whose charters show three different era numerals.",
+   fact: "Al-Tabari, who died in Baghdad in 923, wrote a history of the world year by year, from the Creation to his own day.",
+   museum: person/al-tabari}
+
+- {id: q05, wing: place, title: "From Sea to Sea", need: {journey: [[kairouan, fez, marrakesh, cordoba, seville, granada], [bukhara, samarkand, herat, lahore, delhi, agra]]}, legacy: 4, dinars: 0,
+   text: "Stop at a city of the Maghrib or al-Andalus, and at a city of Transoxiana or Hind. Turn this card face up at the first stop; score it at the second.",
+   fact: "Ibn Jubayr left Granada for Makkah in 1183 and kept a diary of the ships, customs houses, cities and storms along his way.",
+   museum: person/ibn-jubayr-muhammad}
+- {id: q06, wing: place, title: "Across the Great Desert", need: {visit: [timbuktu, kano]}, legacy: 2, dinars: 0,
+   text: "Stop at Timbuktu or Kano.",
+   fact: "Camel caravans carried salt south across the Sahara and gold north; the crossing from Sijilmasa to the Niger took about two months.",
+   museum: place/sijilmasa}
+- {id: q07, wing: place, title: "The Monsoon Ports", need: {harbours: 1}, legacy: 2, dinars: 0,
+   text: "Hold a harbour.",
+   fact: "Indian Ocean sailors timed their voyages by the monsoon, which blows toward India in summer and back toward Africa in winter.",
+   museum: place/aden}
+- {id: q08, wing: place, title: "The Golden Road", need: {visit: [samarkand, bukhara]}, legacy: 2, dinars: 0,
+   text: "Stop at Samarkand or Bukhara.",
+   fact: "Three great colleges face one another across the Registan, the main square of Samarkand; Ulugh Beg built the oldest in 1417–1420.",
+   museum: place/samarqand}
+
+- {id: q09, wing: people, title: "A Circle of Scholars", need: {luminaries: 2}, legacy: 2, dinars: 0,
+   text: "Host two Luminaries.",
+   fact: "Ibn Asakir of Damascus, who died in 1176, counted more than eighty women among the teachers from whom he learned hadith.",
+   museum: person/ibn-asakir}
+- {id: q10, wing: people, title: "A Third of the Endowments", need: {tier: [3, 2]}, legacy: 3, dinars: 0,
+   text: "Hold a Library and Madrasa in each of two cities.",
+   fact: "In a register of Istanbul's charitable endowments drawn up in 1546, more than a third had been founded by women.",
+   museum: concept/waqf}
+- {id: q11, wing: people, title: "Raise a Student", need: {students: 1}, legacy: 2, dinars: 0,
+   text: "Host a Luminary who carries the Student banner.",
+   fact: "Al-Shafi'i, born in 767, most say in Gaza, and raised by his widowed mother in Makkah, is said to have memorised the Qur'an by seven.",
+   museum: person/al-shafii}
+- {id: q12, wing: people, title: "The Teacher of the Mosque", need: {visit: [damascus, jerusalem]}, legacy: 1, dinars: 2,
+   text: "Stop at Damascus or Jerusalem.",
+   fact: "Umm al-Darda the Younger taught law in the mosques of Damascus and Jerusalem about 700; the caliph Abd al-Malik sat among her students.",
+   museum: person/umm-al-darda-al-sughra}
+
+- {id: q13, wing: ideas, title: "The Four Schools", need: {regions: 4}, legacy: 3, dinars: 0,
+   text: "Hold cities in four different regions.",
+   fact: "Sunni law is taught in four schools, Hanafi, Maliki, Shafi'i and Hanbali, each named after a scholar who lived between 699 and 855.",
+   museum: person/al-shafii}
+- {id: q14, wing: ideas, title: "The Revival", need: {visit: [nishapur, baghdad]}, legacy: 2, dinars: 0,
+   text: "Stop at Nishapur or Baghdad.",
+   fact: "Al-Ghazali left his teaching post in Baghdad in 1095, travelled for years, and wrote the Revival of the Religious Sciences.",
+   museum: person/al-ghazali-abu-hamid}
+- {id: q15, wing: ideas, title: "The Introduction", need: {visit: [tunis, cairo]}, legacy: 2, dinars: 0,
+   text: "Stop at Tunis or Cairo.",
+   fact: "Ibn Khaldun, born in Tunis in 1332, finished his Introduction to history in 1377; it asks why states rise, flourish and fall.",
+   museum: person/ibn-khaldun}
+- {id: q16, wing: ideas, title: "The Commentator", need: {visit: [cordoba, marrakesh]}, legacy: 2, dinars: 0,
+   text: "Stop at Córdoba or Marrakesh.",
+   fact: "Ibn Rushd of Córdoba, judge and physician, wrote commentaries on Aristotle that were studied in Europe's universities for centuries; he died in Marrakesh in 1198.",
+   museum: person/ibn-rushd}
+
+- {id: q17, wing: objects, title: "The Blue Qur'an", need: {visit: [kairouan]}, legacy: 2, dinars: 1,
+   text: "Stop at Kairouan.",
+   fact: "The Blue Qur'an was written in gold on indigo-dyed parchment in the ninth or tenth century; many of its leaves were long kept in Kairouan.",
+   museum: place/qayrawan}
+- {id: q18, wing: objects, title: "The Book of Fixed Stars", need: {visit: [shiraz, isfahan]}, legacy: 2, dinars: 0,
+   text: "Stop at Shiraz or Isfahan.",
+   fact: "Abd al-Rahman al-Sufi, working in Shiraz and Isfahan about 964, drew the constellations and recorded the Andromeda galaxy as a small cloud.",
+   museum: person/al-sufi}
+- {id: q19, wing: objects, title: "The Mosque Lamp", need: {tier: [5, 1]}, legacy: 3, dinars: 0,
+   text: "Hold a Grand Complex.",
+   fact: "Glassmakers in Mamluk Cairo and Damascus made enamelled and gilded lamps for mosques; many name the sultan or emir who ordered them.",
+   museum: place/cairo}
+- {id: q20, wing: objects, title: "The Pulpit of Marrakesh", need: {in_regions: [[andalus, maghrib], 2]}, legacy: 2, dinars: 0,
+   text: "Hold two cities in al-Andalus and the Maghrib, in any mix.",
+   fact: "The pulpit of the Kutubiyya Mosque was made in Córdoba from 1137 and carried in pieces to Marrakesh; it is inlaid with wood and bone.",
+   museum: object/minbar-kutubiyya}
+
+- {id: q21, wing: words, title: "The Proportioned Script", need: {visit: [baghdad]}, legacy: 2, dinars: 1,
+   text: "Stop at Baghdad.",
+   fact: "Ibn Muqla, a vizier of Baghdad who died in 940, set rules of proportion for Arabic script; Ibn al-Bawwab refined them.",
+   museum: person/ibn-muqla}
+- {id: q22, wing: words, title: "The Bookseller's Catalogue", need: {quests: 3}, legacy: 2, dinars: 0,
+   text: "Have three other Quests already scored.",
+   fact: "Ibn al-Nadim, a bookseller of Baghdad, finished in 987 a catalogue of every book in Arabic he knew of, with notes on its author.",
+   museum: work/al-fihrist}
+- {id: q23, wing: words, title: "The First Dictionary", need: {visit: [basra, kufa]}, legacy: 2, dinars: 0,
+   text: "Stop at Basra or Kufa.",
+   fact: "Al-Khalil ibn Ahmad of Basra, who died about 786, is credited with the first Arabic dictionary and with working out the metres of Arabic poetry.",
+   museum: person/al-khalil-ibn-ahmad}
+- {id: q24, wing: words, title: "The Book of Travels", need: {visit: [istanbul, bursa]}, legacy: 2, dinars: 0,
+   text: "Stop at Istanbul or Bursa.",
+   fact: "Evliya Çelebi of Istanbul travelled the Ottoman lands for some forty years from 1640 and filled ten volumes with what he saw and heard.",
+   museum: person/evliya-celebi}
+
+- {id: q25, wing: living, title: "The Pilgrim Caravan", need: {journey: [[damascus, cairo], [makkah, madinah]]}, legacy: 3, dinars: 0,
+   text: "Stop at Damascus or Cairo, and at Makkah or Madinah. Turn this card face up at the first stop; score it at the second.",
+   fact: "Each year great pilgrim caravans set out from Damascus and Cairo; by camel, the road from Damascus to Madinah took about forty days.",
+   museum: place/damascus}
+- {id: q26, wing: living, title: "A Gift That Lasts", need: {endow: 3}, legacy: 2, dinars: 0,
+   text: "Give 3 dinars to the Relief Fund.",
+   fact: "A waqf is a gift of property whose income is set aside for good in perpetuity: schools, hospitals, fountains, bridges.",
+   museum: concept/waqf}
+- {id: q27, wing: living, title: "A Share for Those in Need", need: {relief: 1}, legacy: 1, dinars: 2,
+   text: "Hold a Relief card.",
+   fact: "Zakat, one of the five pillars of Islam, is a yearly share of wealth given to the poor and to others in need.",
+   museum: concept/zakat}
+- {id: q28, wing: living, title: "The Open Kitchen", need: {tier: [2, 3]}, legacy: 2, dinars: 0,
+   text: "Hold a Caravanserai in each of three cities.",
+   fact: "The public kitchen founded in Jerusalem in 1552 by Hürrem Sultan, wife of Süleyman the Magnificent, fed hundreds of people every day.",
+   museum: place/jerusalem}
+
+- {id: q29, wing: today, title: "A Quarter of Humanity", need: {cities: 5}, legacy: 3, dinars: 0,
+   text: "Hold five cities.",
+   fact: "About two billion people, roughly a quarter of humanity, are Muslim today; the country with the most Muslims is Indonesia.",
+   museum: place/indonesia}
+- {id: q30, wing: today, title: "A Thousand Years of Lessons", need: {visit: [cairo]}, legacy: 2, dinars: 1,
+   text: "Stop at Cairo.",
+   fact: "Al-Azhar in Cairo has taught for more than a thousand years and today enrols students from more than a hundred countries.",
+   museum: building/al-azhar}
+- {id: q31, wing: today, title: "The Tower Builder", need: {luminaries: 3}, legacy: 3, dinars: 0,
+   text: "Host three Luminaries.",
+   fact: "Fazlur Rahman Khan, born in Dhaka, devised the tube structure that let Chicago's Sears Tower rise 110 storeys in 1973.",
+   museum: person/fazlur-rahman-khan}
+- {id: q32, wing: today, title: "The Bridge Rebuilt", need: {relief: 2}, legacy: 3, dinars: 0,
+   text: "Hold two Relief cards.",
+   fact: "The Old Bridge of Mostar, built in 1566 by a student of Sinan and destroyed in 1993, was rebuilt and reopened in 2004.",
+   museum: place/mostar}
+
+- {id: q33, wing: made, title: "Words from the Market", need: {tier: [1, 4]}, legacy: 2, dinars: 0,
+   text: "Hold a Market in each of four cities.",
+   fact: "Words that English took from Arabic through trade include sugar, cotton, coffee, lemon, saffron, syrup, tariff and magazine.",
+   museum: null}
+- {id: q34, wing: made, title: "The Book of Ingenious Devices", need: {tier: [4, 2]}, legacy: 4, dinars: 0,
+   text: "Hold a Hospital and Observatory in each of two cities.",
+   fact: "The Banu Musa brothers of Baghdad described about a hundred automatic devices around 850, among them a lamp that trims itself.",
+   museum: group/banu-musa}
+- {id: q35, wing: made, title: "The Mills of the East", need: {tier: [2, 2]}, legacy: 1, dinars: 2,
+   text: "Hold a Caravanserai in each of two cities.",
+   fact: "Windmills turning on upright shafts were grinding grain in Sistan, on the eastern edge of Persia, by the tenth century.",
+   museum: null}
+- {id: q36, wing: made, title: "Lustre", need: {in_regions: [[iraq, egypt, persia], 2]}, legacy: 2, dinars: 0,
+   text: "Hold two cities in Iraq, Egypt and Persia, in any mix.",
+   fact: "Potters in ninth-century Iraq learned to paint a metallic lustre onto glazed clay; the craft later travelled to Egypt, Syria, Persia and Spain.",
+   museum: invention/lustreware}

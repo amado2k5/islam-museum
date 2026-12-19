@@ -1,0 +1,1118 @@
+{
+ "version": "0.5.0",
+ "seed": 20261219,
+ "overrides": {},
+ "tables": {
+  "2": {
+   "players": 2,
+   "mode": "standard",
+   "games": 10000,
+   "turns": 48,
+   "seat_win": [
+    0.4905,
+    0.5094
+   ],
+   "house_win_index": {
+    "arch": 0.931,
+    "caravan": 0.98,
+    "compass": 1.096,
+    "lamp": 0.967,
+    "pen": 0.993,
+    "star": 1.034
+   },
+   "house_win_rate": {
+    "arch": 0.4654,
+    "caravan": 0.4898,
+    "compass": 0.5481,
+    "lamp": 0.4837,
+    "pen": 0.4965,
+    "star": 0.5171
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 84.61,
+   "score_p10_p50_p90": [
+    70.0,
+    84.0,
+    99.0
+   ],
+   "winner_margin_mean": 12.84,
+   "spread_first_to_last": 12.84,
+   "last_over_first": 0.864,
+   "blowout_rate": 0.1314,
+   "leader_after_era3_wins": 0.6562,
+   "leader_after_era4_wins": 0.7354,
+   "minutes_p10_p50_p90": [
+    54,
+    56,
+    58
+   ],
+   "legacy_sources_pct": {
+    "institutions": 47.3,
+    "quests": 21.6,
+    "seals": 8.2,
+    "charters": 5.0,
+    "luminaries": 4.6,
+    "wings": 4.3,
+    "chronicle": 4.2,
+    "museum": 2.2,
+    "relief": 1.2,
+    "harbours": 1.2,
+    "dinars": 0.2
+   },
+   "per_game": {
+    "builds": 52.05,
+    "charter_passed_on": 0.61,
+    "charters": 18.32,
+    "cities_stricken": 4.63,
+    "doubles": 7.57,
+    "fund_paid": 6.22,
+    "hosted": 5.68,
+    "institutions_lost": 0.42,
+    "quests_scored": 15.7,
+    "rebuilt_own": 3.16,
+    "relief_given": 1.44,
+    "sailed": 1.46,
+    "shortfalls": 0.12,
+    "strikes_aimed": 9.05,
+    "strikes_averted": 4.42,
+    "tier1": 16.21,
+    "tier2": 12.52,
+    "tier3": 10.43,
+    "tier4": 7.67,
+    "tier5": 5.22,
+    "toll_visits": 1.66
+   },
+   "games_with_a_shortfall": 0.107,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 12.68,
+   "dinars_at_end_mean": 2.05
+  },
+  "3": {
+   "players": 3,
+   "mode": "standard",
+   "games": 10000,
+   "turns": 54,
+   "seat_win": [
+    0.3207,
+    0.338,
+    0.3413
+   ],
+   "house_win_index": {
+    "arch": 0.957,
+    "caravan": 0.987,
+    "compass": 1.042,
+    "lamp": 1.01,
+    "pen": 1.042,
+    "star": 0.963
+   },
+   "house_win_rate": {
+    "arch": 0.3189,
+    "caravan": 0.329,
+    "compass": 0.3473,
+    "lamp": 0.3366,
+    "pen": 0.3473,
+    "star": 0.321
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 72.37,
+   "score_p10_p50_p90": [
+    60.0,
+    72.0,
+    86.0
+   ],
+   "winner_margin_mean": 9.17,
+   "spread_first_to_last": 17.12,
+   "last_over_first": 0.794,
+   "blowout_rate": 0.0632,
+   "leader_after_era3_wins": 0.5228,
+   "leader_after_era4_wins": 0.6322,
+   "minutes_p10_p50_p90": [
+    64,
+    66,
+    69
+   ],
+   "legacy_sources_pct": {
+    "institutions": 48.4,
+    "quests": 20.2,
+    "seals": 6.3,
+    "chronicle": 5.1,
+    "charters": 4.8,
+    "luminaries": 4.7,
+    "museum": 3.6,
+    "wings": 3.6,
+    "relief": 1.8,
+    "harbours": 1.2,
+    "dinars": 0.3
+   },
+   "per_game": {
+    "builds": 67.69,
+    "charter_passed_on": 1.27,
+    "charters": 23.13,
+    "cities_stricken": 5.73,
+    "doubles": 8.47,
+    "fund_paid": 9.35,
+    "hosted": 7.48,
+    "institutions_lost": 0.66,
+    "quests_scored": 18.82,
+    "rebuilt_own": 2.87,
+    "relief_given": 2.82,
+    "sailed": 1.68,
+    "shortfalls": 0.17,
+    "strikes_aimed": 12.2,
+    "strikes_averted": 6.48,
+    "tier1": 20.42,
+    "tier2": 16.32,
+    "tier3": 13.48,
+    "tier4": 10.13,
+    "tier5": 7.34,
+    "toll_visits": 3.39
+   },
+   "games_with_a_shortfall": 0.1524,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 7.87,
+   "dinars_at_end_mean": 2.33
+  },
+  "4": {
+   "players": 4,
+   "mode": "standard",
+   "games": 10000,
+   "turns": 48,
+   "seat_win": [
+    0.2349,
+    0.256,
+    0.2492,
+    0.2599
+   ],
+   "house_win_index": {
+    "arch": 0.989,
+    "caravan": 1.097,
+    "compass": 0.964,
+    "lamp": 0.942,
+    "pen": 1.121,
+    "star": 0.887
+   },
+   "house_win_rate": {
+    "arch": 0.2473,
+    "caravan": 0.2742,
+    "compass": 0.2411,
+    "lamp": 0.2355,
+    "pen": 0.2804,
+    "star": 0.2218
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 53.07,
+   "score_p10_p50_p90": [
+    42.0,
+    53.0,
+    64.0
+   ],
+   "winner_margin_mean": 6.92,
+   "spread_first_to_last": 17.83,
+   "last_over_first": 0.72,
+   "blowout_rate": 0.0633,
+   "leader_after_era3_wins": 0.463,
+   "leader_after_era4_wins": 0.5722,
+   "minutes_p10_p50_p90": [
+    61,
+    63,
+    65
+   ],
+   "legacy_sources_pct": {
+    "institutions": 49.5,
+    "quests": 18.3,
+    "chronicle": 5.3,
+    "seals": 5.3,
+    "charters": 5.2,
+    "museum": 5.2,
+    "luminaries": 4.7,
+    "wings": 2.5,
+    "relief": 2.0,
+    "harbours": 1.4,
+    "dinars": 0.5
+   },
+   "per_game": {
+    "builds": 68.48,
+    "charter_passed_on": 1.57,
+    "charters": 24.36,
+    "cities_stricken": 4.71,
+    "doubles": 7.57,
+    "fund_paid": 10.4,
+    "hosted": 7.27,
+    "institutions_lost": 0.51,
+    "quests_scored": 16.75,
+    "rebuilt_own": 1.74,
+    "relief_given": 2.94,
+    "sailed": 1.56,
+    "shortfalls": 0.11,
+    "strikes_aimed": 10.98,
+    "strikes_averted": 6.27,
+    "tier1": 21.33,
+    "tier2": 16.92,
+    "tier3": 13.41,
+    "tier4": 9.81,
+    "tier5": 7.02,
+    "toll_visits": 3.64
+   },
+   "games_with_a_shortfall": 0.0958,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 6.64,
+   "dinars_at_end_mean": 2.89
+  },
+  "5": {
+   "players": 5,
+   "mode": "standard",
+   "games": 10000,
+   "turns": 60,
+   "seat_win": [
+    0.1824,
+    0.195,
+    0.2056,
+    0.202,
+    0.2151
+   ],
+   "house_win_index": {
+    "arch": 1.009,
+    "caravan": 0.979,
+    "compass": 0.975,
+    "lamp": 0.995,
+    "pen": 1.05,
+    "star": 0.992
+   },
+   "house_win_rate": {
+    "arch": 0.2018,
+    "caravan": 0.1958,
+    "compass": 0.195,
+    "lamp": 0.199,
+    "pen": 0.2099,
+    "star": 0.1984
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 56.81,
+   "score_p10_p50_p90": [
+    45.0,
+    57.0,
+    69.0
+   ],
+   "winner_margin_mean": 7.03,
+   "spread_first_to_last": 22.4,
+   "last_over_first": 0.678,
+   "blowout_rate": 0.0457,
+   "leader_after_era3_wins": 0.4653,
+   "leader_after_era4_wins": 0.5691,
+   "minutes_p10_p50_p90": [
+    76,
+    78,
+    80
+   ],
+   "legacy_sources_pct": {
+    "institutions": 49.8,
+    "quests": 16.8,
+    "museum": 6.9,
+    "chronicle": 6.3,
+    "luminaries": 4.9,
+    "charters": 4.3,
+    "seals": 4.0,
+    "wings": 2.4,
+    "relief": 2.0,
+    "dinars": 1.3,
+    "harbours": 1.3
+   },
+   "per_game": {
+    "builds": 88.55,
+    "charter_passed_on": 1.49,
+    "charters": 27.63,
+    "cities_stricken": 5.66,
+    "doubles": 9.44,
+    "fund_paid": 14.15,
+    "hosted": 10.25,
+    "institutions_lost": 0.68,
+    "quests_scored": 21.23,
+    "rebuilt_own": 1.67,
+    "relief_given": 3.96,
+    "sailed": 1.82,
+    "shortfalls": 0.09,
+    "strikes_aimed": 14.91,
+    "strikes_averted": 9.25,
+    "tier1": 24.18,
+    "tier2": 21.4,
+    "tier3": 18.02,
+    "tier4": 14.08,
+    "tier5": 10.87,
+    "toll_visits": 6.03
+   },
+   "games_with_a_shortfall": 0.084,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 3.37,
+   "dinars_at_end_mean": 5.32
+  },
+  "6": {
+   "players": 6,
+   "mode": "standard",
+   "games": 10000,
+   "turns": 72,
+   "seat_win": [
+    0.1758,
+    0.1746,
+    0.1675,
+    0.1575,
+    0.1606,
+    0.1639
+   ],
+   "house_win_index": {
+    "arch": 0.963,
+    "caravan": 0.914,
+    "compass": 0.959,
+    "lamp": 0.988,
+    "pen": 1.028,
+    "star": 1.148
+   },
+   "house_win_rate": {
+    "arch": 0.1605,
+    "caravan": 0.1524,
+    "compass": 0.1598,
+    "lamp": 0.1647,
+    "pen": 0.1713,
+    "star": 0.1913
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 57.85,
+   "score_p10_p50_p90": [
+    45.0,
+    58.0,
+    71.0
+   ],
+   "winner_margin_mean": 7.27,
+   "spread_first_to_last": 27.55,
+   "last_over_first": 0.623,
+   "blowout_rate": 0.0447,
+   "leader_after_era3_wins": 0.4812,
+   "leader_after_era4_wins": 0.5923,
+   "minutes_p10_p50_p90": [
+    89,
+    91,
+    93
+   ],
+   "legacy_sources_pct": {
+    "institutions": 49.4,
+    "quests": 14.7,
+    "museum": 8.9,
+    "chronicle": 7.4,
+    "luminaries": 5.1,
+    "charters": 3.7,
+    "seals": 3.1,
+    "dinars": 2.7,
+    "wings": 2.0,
+    "relief": 2.0,
+    "harbours": 1.1
+   },
+   "per_game": {
+    "builds": 103.98,
+    "charter_passed_on": 1.11,
+    "charters": 29.26,
+    "cities_stricken": 6.4,
+    "doubles": 11.32,
+    "fund_paid": 17.58,
+    "hosted": 13.03,
+    "institutions_lost": 0.84,
+    "quests_scored": 23.29,
+    "rebuilt_own": 1.57,
+    "relief_given": 4.8,
+    "sailed": 2.0,
+    "shortfalls": 0.06,
+    "strikes_aimed": 18.92,
+    "strikes_averted": 12.52,
+    "tier1": 25.65,
+    "tier2": 24.24,
+    "tier3": 21.66,
+    "tier4": 17.94,
+    "tier5": 14.48,
+    "toll_visits": 8.51
+   },
+   "games_with_a_shortfall": 0.0551,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 1.74,
+   "dinars_at_end_mean": 9.68
+  }
+ },
+ "duels": {
+  "games_per_pair": 2000,
+  "house_rate": {
+   "caravan": 0.4934,
+   "pen": 0.4999,
+   "compass": 0.5418,
+   "arch": 0.4701,
+   "star": 0.5191,
+   "lamp": 0.4758
+  },
+  "pairs_first_named_wins": {
+   "caravan v pen": 0.4963,
+   "caravan v compass": 0.455,
+   "caravan v arch": 0.532,
+   "caravan v star": 0.4675,
+   "caravan v lamp": 0.5162,
+   "pen v compass": 0.4708,
+   "pen v arch": 0.5145,
+   "pen v star": 0.481,
+   "pen v lamp": 0.5295,
+   "compass v arch": 0.5585,
+   "compass v star": 0.525,
+   "compass v lamp": 0.5513,
+   "arch v star": 0.4575,
+   "arch v lamp": 0.4978,
+   "star v lamp": 0.5265
+  }
+ },
+ "mixed_styles_4p": {
+  "players": 4,
+  "mode": "standard",
+  "games": 10000,
+  "turns": 48,
+  "seat_win": [
+   0.2354,
+   0.2604,
+   0.2524,
+   0.2518
+  ],
+  "house_win_index": {
+   "arch": 0.973,
+   "caravan": 1.03,
+   "compass": 0.936,
+   "lamp": 1.007,
+   "pen": 1.134,
+   "star": 0.923
+  },
+  "house_win_rate": {
+   "arch": 0.2433,
+   "caravan": 0.2574,
+   "compass": 0.2341,
+   "lamp": 0.2516,
+   "pen": 0.2836,
+   "star": 0.2307
+  },
+  "style_win_index": {
+   "balanced": 1.196,
+   "builder": 1.282,
+   "cautious": 0.827,
+   "expander": 1.347,
+   "novice": 0.2,
+   "quester": 1.151
+  },
+  "score_mean": 50.2,
+  "score_p10_p50_p90": [
+   37.0,
+   50.0,
+   63.0
+  ],
+  "winner_margin_mean": 7.56,
+  "spread_first_to_last": 21.22,
+  "last_over_first": 0.657,
+  "blowout_rate": 0.0941,
+  "leader_after_era3_wins": 0.505,
+  "leader_after_era4_wins": 0.6093,
+  "minutes_p10_p50_p90": [
+   58,
+   62,
+   64
+  ],
+  "legacy_sources_pct": {
+   "institutions": 48.1,
+   "quests": 18.0,
+   "museum": 6.0,
+   "seals": 5.4,
+   "charters": 5.4,
+   "chronicle": 5.4,
+   "luminaries": 4.6,
+   "wings": 2.3,
+   "relief": 2.1,
+   "harbours": 1.5,
+   "dinars": 1.1
+  },
+  "per_game": {
+   "builds": 63.4,
+   "charter_passed_on": 2.5,
+   "charters": 23.9,
+   "cities_stricken": 4.51,
+   "doubles": 7.58,
+   "fund_paid": 10.34,
+   "hosted": 6.71,
+   "institutions_lost": 0.46,
+   "quests_scored": 15.65,
+   "rebuilt_own": 1.6,
+   "relief_given": 2.89,
+   "sailed": 1.62,
+   "shortfalls": 0.11,
+   "strikes_aimed": 10.62,
+   "strikes_averted": 6.11,
+   "tier1": 20.51,
+   "tier2": 15.49,
+   "tier3": 12.22,
+   "tier4": 8.88,
+   "tier5": 6.3,
+   "toll_visits": 3.95
+  },
+  "games_with_a_shortfall": 0.0956,
+  "eliminations": 0,
+  "unchartered_at_end_mean": 7.1,
+  "dinars_at_end_mean": 4.3
+ },
+ "sprint": {
+  "2": {
+   "players": 2,
+   "mode": "sprint",
+   "games": 2500,
+   "turns": 24,
+   "seat_win": [
+    0.474,
+    0.526
+   ],
+   "house_win_index": {
+    "arch": 0.983,
+    "caravan": 1.149,
+    "compass": 0.95,
+    "lamp": 0.905,
+    "pen": 1.1,
+    "star": 0.922
+   },
+   "house_win_rate": {
+    "arch": 0.4914,
+    "caravan": 0.5743,
+    "compass": 0.4748,
+    "lamp": 0.4526,
+    "pen": 0.5499,
+    "star": 0.4609
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 44.83,
+   "score_p10_p50_p90": [
+    34.0,
+    45.0,
+    56.0
+   ],
+   "winner_margin_mean": 9.03,
+   "spread_first_to_last": 9.03,
+   "last_over_first": 0.824,
+   "blowout_rate": 0.2584,
+   "leader_after_era3_wins": 0.6594,
+   "leader_after_era4_wins": 0.7206,
+   "minutes_p10_p50_p90": [
+    32,
+    33,
+    35
+   ],
+   "legacy_sources_pct": {
+    "institutions": 47.9,
+    "quests": 18.2,
+    "seals": 10.3,
+    "charters": 8.3,
+    "luminaries": 4.1,
+    "chronicle": 2.8,
+    "museum": 2.8,
+    "wings": 2.2,
+    "harbours": 1.7,
+    "relief": 1.4,
+    "dinars": 0.2
+   },
+   "per_game": {
+    "builds": 31.05,
+    "charter_passed_on": 0.53,
+    "charters": 14.69,
+    "cities_stricken": 1.75,
+    "doubles": 3.84,
+    "fund_paid": 3.58,
+    "hosted": 2.53,
+    "institutions_lost": 0.23,
+    "quests_scored": 7.18,
+    "rebuilt_own": 1.14,
+    "relief_given": 0.6,
+    "sailed": 0.9,
+    "shortfalls": 0.03,
+    "strikes_aimed": 3.36,
+    "strikes_averted": 1.6,
+    "tier1": 12.83,
+    "tier2": 7.62,
+    "tier3": 5.74,
+    "tier4": 3.25,
+    "tier5": 1.6,
+    "toll_visits": 0.67
+   },
+   "games_with_a_shortfall": 0.0268,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 16.31,
+   "dinars_at_end_mean": 1.85
+  },
+  "4": {
+   "players": 4,
+   "mode": "sprint",
+   "games": 2500,
+   "turns": 24,
+   "seat_win": [
+    0.2426,
+    0.2746,
+    0.2298,
+    0.253
+   ],
+   "house_win_index": {
+    "arch": 0.885,
+    "caravan": 1.202,
+    "compass": 0.761,
+    "lamp": 1.091,
+    "pen": 1.247,
+    "star": 0.817
+   },
+   "house_win_rate": {
+    "arch": 0.2211,
+    "caravan": 0.3005,
+    "compass": 0.1902,
+    "lamp": 0.2729,
+    "pen": 0.3119,
+    "star": 0.2043
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 30.27,
+   "score_p10_p50_p90": [
+    22.0,
+    30.0,
+    39.0
+   ],
+   "winner_margin_mean": 4.66,
+   "spread_first_to_last": 12.65,
+   "last_over_first": 0.662,
+   "blowout_rate": 0.1008,
+   "leader_after_era3_wins": 0.4407,
+   "leader_after_era4_wins": 0.5625,
+   "minutes_p10_p50_p90": [
+    37,
+    39,
+    41
+   ],
+   "legacy_sources_pct": {
+    "institutions": 52.1,
+    "quests": 13.7,
+    "charters": 8.0,
+    "seals": 6.8,
+    "museum": 5.6,
+    "luminaries": 3.7,
+    "chronicle": 3.1,
+    "relief": 2.5,
+    "harbours": 2.1,
+    "dinars": 1.5,
+    "wings": 0.8
+   },
+   "per_game": {
+    "builds": 45.04,
+    "charter_passed_on": 0.84,
+    "charters": 19.76,
+    "cities_stricken": 2.69,
+    "doubles": 3.81,
+    "fund_paid": 6.36,
+    "hosted": 2.86,
+    "institutions_lost": 0.4,
+    "quests_scored": 7.49,
+    "rebuilt_own": 0.96,
+    "relief_given": 1.71,
+    "sailed": 1.03,
+    "shortfalls": 0.0,
+    "strikes_aimed": 4.86,
+    "strikes_averted": 2.18,
+    "tier1": 17.05,
+    "tier2": 12.06,
+    "tier3": 8.42,
+    "tier4": 4.9,
+    "tier5": 2.6,
+    "toll_visits": 1.38
+   },
+   "games_with_a_shortfall": 0.0016,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 11.24,
+   "dinars_at_end_mean": 3.75
+  },
+  "6": {
+   "players": 6,
+   "mode": "sprint",
+   "games": 2500,
+   "turns": 36,
+   "seat_win": [
+    0.1392,
+    0.1532,
+    0.1646,
+    0.1766,
+    0.1764,
+    0.19
+   ],
+   "house_win_index": {
+    "arch": 0.92,
+    "caravan": 1.051,
+    "compass": 0.731,
+    "lamp": 1.172,
+    "pen": 1.226,
+    "star": 0.899
+   },
+   "house_win_rate": {
+    "arch": 0.1534,
+    "caravan": 0.1752,
+    "compass": 0.1218,
+    "lamp": 0.1954,
+    "pen": 0.2044,
+    "star": 0.1498
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 33.99,
+   "score_p10_p50_p90": [
+    25.0,
+    34.0,
+    43.0
+   ],
+   "winner_margin_mean": 4.62,
+   "spread_first_to_last": 17.72,
+   "last_over_first": 0.595,
+   "blowout_rate": 0.0544,
+   "leader_after_era3_wins": 0.399,
+   "leader_after_era4_wins": 0.5312,
+   "minutes_p10_p50_p90": [
+    53,
+    56,
+    58
+   ],
+   "legacy_sources_pct": {
+    "institutions": 52.3,
+    "quests": 13.1,
+    "museum": 7.6,
+    "charters": 5.7,
+    "chronicle": 4.6,
+    "seals": 4.1,
+    "dinars": 3.9,
+    "luminaries": 3.8,
+    "relief": 2.5,
+    "harbours": 1.6,
+    "wings": 0.8
+   },
+   "per_game": {
+    "builds": 70.69,
+    "charter_passed_on": 0.62,
+    "charters": 24.87,
+    "cities_stricken": 4.16,
+    "doubles": 5.69,
+    "fund_paid": 12.04,
+    "hosted": 5.29,
+    "institutions_lost": 0.7,
+    "quests_scored": 11.96,
+    "rebuilt_own": 1.01,
+    "relief_given": 3.11,
+    "sailed": 1.37,
+    "shortfalls": 0.0,
+    "strikes_aimed": 8.82,
+    "strikes_averted": 4.67,
+    "tier1": 21.65,
+    "tier2": 18.57,
+    "tier3": 14.49,
+    "tier4": 9.63,
+    "tier5": 6.34,
+    "toll_visits": 3.59
+   },
+   "games_with_a_shortfall": 0.0012,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 6.13,
+   "dinars_at_end_mean": 8.35
+  }
+ },
+ "grand": {
+  "2": {
+   "players": 2,
+   "mode": "grand",
+   "games": 2500,
+   "turns": 72,
+   "seat_win": [
+    0.4842,
+    0.5158
+   ],
+   "house_win_index": {
+    "arch": 0.94,
+    "caravan": 0.881,
+    "compass": 1.135,
+    "lamp": 1.03,
+    "pen": 0.945,
+    "star": 1.069
+   },
+   "house_win_rate": {
+    "arch": 0.4702,
+    "caravan": 0.4404,
+    "compass": 0.5673,
+    "lamp": 0.515,
+    "pen": 0.4724,
+    "star": 0.5346
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 129.3,
+   "score_p10_p50_p90": [
+    112.0,
+    129.0,
+    147.0
+   ],
+   "winner_margin_mean": 17.03,
+   "spread_first_to_last": 17.03,
+   "last_over_first": 0.881,
+   "blowout_rate": 0.0928,
+   "leader_after_era3_wins": 0.6476,
+   "leader_after_era4_wins": 0.7338,
+   "minutes_p10_p50_p90": [
+    78,
+    80,
+    83
+   ],
+   "legacy_sources_pct": {
+    "institutions": 48.7,
+    "quests": 21.5,
+    "seals": 7.5,
+    "chronicle": 4.8,
+    "wings": 4.7,
+    "luminaries": 4.0,
+    "charters": 4.0,
+    "museum": 2.3,
+    "relief": 1.3,
+    "harbours": 1.0,
+    "dinars": 0.1
+   },
+   "per_game": {
+    "builds": 77.75,
+    "charter_passed_on": 0.74,
+    "charters": 22.98,
+    "cities_stricken": 8.94,
+    "doubles": 11.28,
+    "fund_paid": 8.53,
+    "hosted": 7.23,
+    "institutions_lost": 1.07,
+    "quests_scored": 24.2,
+    "rebuilt_own": 6.27,
+    "relief_given": 2.63,
+    "sailed": 2.18,
+    "shortfalls": 0.24,
+    "strikes_aimed": 16.12,
+    "strikes_averted": 7.17,
+    "tier1": 20.3,
+    "tier2": 17.96,
+    "tier3": 16.17,
+    "tier4": 13.01,
+    "tier5": 10.31,
+    "toll_visits": 3.16
+   },
+   "games_with_a_shortfall": 0.206,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 8.02,
+   "dinars_at_end_mean": 2.31
+  },
+  "4": {
+   "players": 4,
+   "mode": "grand",
+   "games": 2500,
+   "turns": 72,
+   "seat_win": [
+    0.2486,
+    0.2458,
+    0.259,
+    0.2466
+   ],
+   "house_win_index": {
+    "arch": 0.941,
+    "caravan": 0.925,
+    "compass": 1.15,
+    "lamp": 0.896,
+    "pen": 1.013,
+    "star": 1.074
+   },
+   "house_win_rate": {
+    "arch": 0.2354,
+    "caravan": 0.2314,
+    "compass": 0.2876,
+    "lamp": 0.224,
+    "pen": 0.2533,
+    "star": 0.2686
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 79.99,
+   "score_p10_p50_p90": [
+    67.0,
+    79.0,
+    93.0
+   ],
+   "winner_margin_mean": 9.06,
+   "spread_first_to_last": 22.11,
+   "last_over_first": 0.764,
+   "blowout_rate": 0.0388,
+   "leader_after_era3_wins": 0.4597,
+   "leader_after_era4_wins": 0.5875,
+   "minutes_p10_p50_p90": [
+    87,
+    89,
+    91
+   ],
+   "legacy_sources_pct": {
+    "institutions": 49.9,
+    "quests": 18.0,
+    "chronicle": 6.3,
+    "museum": 5.6,
+    "luminaries": 5.0,
+    "seals": 4.4,
+    "charters": 3.9,
+    "wings": 3.3,
+    "relief": 1.9,
+    "harbours": 1.1,
+    "dinars": 0.6
+   },
+   "per_game": {
+    "builds": 97.73,
+    "charter_passed_on": 1.85,
+    "charters": 28.24,
+    "cities_stricken": 7.8,
+    "doubles": 11.31,
+    "fund_paid": 13.54,
+    "hosted": 11.64,
+    "institutions_lost": 1.09,
+    "quests_scored": 25.7,
+    "rebuilt_own": 3.07,
+    "relief_given": 4.7,
+    "sailed": 2.07,
+    "shortfalls": 0.21,
+    "strikes_aimed": 18.84,
+    "strikes_averted": 11.04,
+    "tier1": 24.82,
+    "tier2": 22.78,
+    "tier3": 20.2,
+    "tier4": 16.5,
+    "tier5": 13.43,
+    "toll_visits": 6.97
+   },
+   "games_with_a_shortfall": 0.1708,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 2.76,
+   "dinars_at_end_mean": 4.06
+  },
+  "6": {
+   "players": 6,
+   "mode": "grand",
+   "games": 2500,
+   "turns": 108,
+   "seat_win": [
+    0.177,
+    0.1656,
+    0.1684,
+    0.1626,
+    0.1748,
+    0.1516
+   ],
+   "house_win_index": {
+    "arch": 0.848,
+    "caravan": 0.738,
+    "compass": 1.234,
+    "lamp": 0.811,
+    "pen": 0.934,
+    "star": 1.435
+   },
+   "house_win_rate": {
+    "arch": 0.1414,
+    "caravan": 0.123,
+    "compass": 0.2056,
+    "lamp": 0.1352,
+    "pen": 0.1556,
+    "star": 0.2392
+   },
+   "style_win_index": {
+    "balanced": 1.0
+   },
+   "score_mean": 69.18,
+   "score_p10_p50_p90": [
+    54.0,
+    69.0,
+    84.0
+   ],
+   "winner_margin_mean": 8.31,
+   "spread_first_to_last": 31.87,
+   "last_over_first": 0.633,
+   "blowout_rate": 0.0356,
+   "leader_after_era3_wins": 0.4847,
+   "leader_after_era4_wins": 0.6037,
+   "minutes_p10_p50_p90": [
+    118,
+    121,
+    123
+   ],
+   "legacy_sources_pct": {
+    "institutions": 50.5,
+    "quests": 14.4,
+    "museum": 8.8,
+    "chronicle": 6.4,
+    "luminaries": 5.9,
+    "dinars": 3.4,
+    "charters": 3.1,
+    "seals": 2.6,
+    "wings": 2.2,
+    "relief": 1.7,
+    "harbours": 1.0
+   },
+   "per_game": {
+    "builds": 121.74,
+    "charter_passed_on": 1.29,
+    "charters": 30.38,
+    "cities_stricken": 6.68,
+    "doubles": 17.15,
+    "fund_paid": 18.35,
+    "hosted": 17.97,
+    "institutions_lost": 1.0,
+    "quests_scored": 27.46,
+    "rebuilt_own": 1.66,
+    "relief_given": 5.01,
+    "sailed": 2.52,
+    "shortfalls": 0.07,
+    "strikes_aimed": 20.1,
+    "strikes_averted": 13.42,
+    "tier1": 26.59,
+    "tier2": 26.16,
+    "tier3": 25.29,
+    "tier4": 23.08,
+    "tier5": 20.63,
+    "toll_visits": 13.95
+   },
+   "games_with_a_shortfall": 0.0672,
+   "eliminations": 0,
+   "unchartered_at_end_mean": 0.62,
+   "dinars_at_end_mean": 13.66
+  }
+ },
+ "solo": {
+  "apprentice": {
+   "player_wins": 0.9504,
+   "player_mean": 108.9,
+   "curator_mean": 86.5
+  },
+  "curator": {
+   "player_wins": 0.5768,
+   "player_mean": 108.9,
+   "curator_mean": 105.1
+  },
+  "grand": {
+   "player_wins": 0.264,
+   "player_mean": 108.7,
+   "curator_mean": 117.0
+  }
+ },
+ "seconds": 152.3
+}

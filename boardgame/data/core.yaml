@@ -1,0 +1,200 @@
+# Caravan of Empires — core rules data (single source of truth).
+# Read by the balance simulator (boardgame/sim), the print generator (boardgame/build)
+# and the documentation generator. Change a number here, re-run the simulator, then rebuild.
+# Coins are abstract "dinars"; the three coin pieces are fals (1), dirham (5) and dinar (10).
+
+version: 0.5.0
+
+eras:
+  - {n: 1, key: rashidun, name: "The Message and the Rightly Guided", years: "610–661", unlock_tier: 1,
+     law_title: "A Young Community", law: "Charters cost 1 dinar less. Nobody may hold more than one city."}
+  - {n: 2, key: umayyad, name: "Damascus and Córdoba", years: "661–750", unlock_tier: 2,
+     law_title: "One Coinage", law: "A trade stop pays 2 dinars instead of 1."}
+  - {n: 3, key: abbasid, name: "The Abbasid Golden Age", years: "750–1055", unlock_tier: 3,
+     law_title: "Houses of Wisdom", law: "Luminaries cost 1 dinar less to host."}
+  - {n: 4, key: sultanates, name: "Sultanates, Crusades and Mongols", years: "1055–1400", unlock_tier: 4,
+     law_title: "Rebuild Together", law: "Rebuilding a stricken city costs its owner 1 dinar less (minimum 1)."}
+  - {n: 5, key: empires, name: "The Great Empires", years: "1400–1800", unlock_tier: 5,
+     law_title: "Imperial Patronage", law: "At the Dawn that closes this era, every Seal you hold pays 1 extra dinar."}
+  - {n: 6, key: museum, name: "The Museum Age", years: "1800–today", unlock_tier: 5,
+     law_title: "Endow the Museum", law: "Once on your turn you may give 3 dinars to the Museum for 1 Legacy."}
+
+# Chronicle cards used per era, by number of players (each era has 12 cards; the rest stay in the box unseen).
+clock:
+  standard: {2: 8, 3: 9, 4: 8, 5: 10, 6: 12}      # rounds per era: 4, 3, 2, 2, 2
+  sprint: {2: 4, 3: 6, 4: 4, 5: 5, 6: 6}         # rounds per era: 2, 2, 1, 1, 1
+  grand: {2: 12, 3: 12, 4: 12, 5: 15, 6: 18}     # rounds per era: 6, 4, 3, 3, 3 (past 12 cards the turns are quiet: no card)
+
+economy:
+  start_coins: 12
+  seat_bonus:                            # extra starting dinars by turn order, for each number of players
+    2: [0, 1]
+    3: [0, 1, 1]
+    4: [0, 1, 1, 2]
+    5: [0, 1, 2, 3, 5]
+    6: [0, 1, 2, 3, 5, 6]
+  builds_per_turn: 9                     # any number of your cities, but one institution per city per turn
+  heart_income: 3                        # each time a pawn passes or stops at Makkah
+  dawn_base: 2                           # every player, at each Dawn
+  dawn_per_tier: 1                       # per institution tier in cities that are not stricken
+  dawn_per_harbour: 1
+  trade_stop: 1                          # stopping at a city whose age has not dawned
+  home_stop: 1                           # stopping at your own city or harbour
+  home_build_discount: 1                 # building in the city where you stand
+  tier_cost: [2, 3, 4, 5, 6]             # Market, Caravanserai, Library & Madrasa, Hospital & Observatory, Grand Complex
+  tier_legacy: [1, 2, 4, 6, 9]           # total Legacy of a city at tiers 1..5
+  hospitality_guest: 1                   # a guest gives the host 1 dinar
+  seal_toll_bonus: 1                     # ... and 1 more if the host holds the region's Seal
+  hospitality_bank_per_tier: 1           # the bank adds 1 dinar for each institution in the city
+  hospitality_bank_per_harbour: 1        # at a harbour the bank adds 1 dinar for each harbour the host holds
+  harbour_price: 5
+  harbour_legacy: 1
+  sail_cost: 1
+  seal_legacy: {2: 3, 3: 5}              # a Seal is worth 3 with two cities of the region, 5 with all three
+  luminary_base_slots: 1                 # plus one per city at tier 3 or higher (at most 4)
+  quest_hand: 3
+  hazard: {bad: [1, 2], good: [5, 6], lose: 2, gain: 2}
+  relief_cost: 2
+  relief_legacy: 1
+  coins_per_legacy: 5
+  wing_bonus: {3: 1, 5: 3, 7: 6, 9: 10}  # Legacy for 3, 5, 7 or all 9 different wings among scored Quests (highest only)
+  museum_gift: {cost: 3, legacy: 1}
+  truce_max: 2
+  rotate_first: true                     # at each Dawn the player last on the Legacy track leads the caravan
+  city_cap_by_era: [1, 99, 99, 99, 99, 99]   # Era I law: nobody holds more than one city
+
+tiers:
+  - {n: 1, name: "Market", glossary: "suq", from_era: 1}
+  - {n: 2, name: "Caravanserai", glossary: "khan", from_era: 2}
+  - {n: 3, name: "Library and Madrasa", glossary: "madrasa", from_era: 3}
+  - {n: 4, name: "Hospital and Observatory", glossary: "bimaristan", from_era: 4}
+  - {n: 5, name: "Grand Complex", glossary: "the city's landmark", from_era: 5}
+
+wings: [time, place, people, ideas, objects, words, living, today, made]
+
+regions:
+  sham:        {name: "Sham", seal: "Seal of Damascus", dynasty: "Umayyad", shape: circle}
+  anatolia:    {name: "Anatolia", seal: "Seal of the Ottomans", dynasty: "Seljuk of Rum, Ottoman", shape: crescent-arch}
+  maghrib:     {name: "Ifriqiya and the Maghrib", seal: "Seal of the Maghrib", dynasty: "Aghlabid, Almoravid, Almohad, Marinid", shape: square}
+  andalus:     {name: "Al-Andalus", seal: "Seal of Córdoba", dynasty: "Umayyad of Córdoba, Nasrid", shape: horseshoe}
+  sahel:       {name: "The Sahel", seal: "Seal of Mali", dynasty: "Mali, Songhay, Kano", shape: triangle}
+  egypt:       {name: "Egypt", seal: "Seal of Cairo", dynasty: "Tulunid, Fatimid, Ayyubid, Mamluk", shape: diamond}
+  iraq:        {name: "Iraq", seal: "Seal of Baghdad", dynasty: "Abbasid", shape: ring}
+  persia:      {name: "Persia", seal: "Seal of Isfahan", dynasty: "Buyid, Seljuk, Safavid", shape: hexagon}
+  transoxiana: {name: "Khurasan and Transoxiana", seal: "Seal of Samarkand", dynasty: "Samanid, Timurid", shape: star8}
+  hind:        {name: "Hind", seal: "Seal of Delhi", dynasty: "Delhi Sultanate, Mughal", shape: lotus-arch}
+
+# The route. `spine` is walked first; at the Crossroads a pawn chooses the West Road or the East Road;
+# both roads return to Makkah. kind: honoured | city | harbour | quest | court | hazard
+route:
+  spine:
+    - {id: makkah, kind: honoured, name: "Makkah", title: "The Sanctuary", museum: place/mecca}
+    - {id: madinah, kind: honoured, name: "Madinah", title: "The City of the Prophet", museum: place/medina}
+    - {id: pilgrim-road, kind: quest, name: "The Pilgrim Road", title: "Oasis"}
+    - {id: jerusalem, kind: honoured, name: "Jerusalem", title: "Al-Aqsa", museum: place/jerusalem}
+    - {id: damascus, kind: city}
+    - {id: crossroads, kind: court, name: "The Crossroads", title: "Court of Learning"}
+  west:
+    - {id: aleppo, kind: city}
+    - {id: konya, kind: city}
+    - {id: bursa, kind: city}
+    - {id: court-west, kind: court, name: "Court of the West", title: "Court of Learning"}
+    - {id: istanbul, kind: city}
+    - {id: middle-sea, kind: hazard, name: "The Middle Sea", title: "Storm and calm"}
+    - {id: tunis, kind: harbour}
+    - {id: kairouan, kind: city}
+    - {id: fez, kind: city}
+    - {id: khan-west, kind: quest, name: "Oasis of the West", title: "Oasis"}
+    - {id: cordoba, kind: city}
+    - {id: seville, kind: city}
+    - {id: granada, kind: city}
+    - {id: marrakesh, kind: city}
+    - {id: great-desert, kind: hazard, name: "The Great Desert", title: "Thirst and stars"}
+    - {id: timbuktu, kind: city}
+    - {id: kano, kind: city}
+    - {id: khan-nile, kind: quest, name: "Oasis of the Nile", title: "Oasis"}
+    - {id: alexandria, kind: city}
+    - {id: cairo, kind: city}
+  east:
+    - {id: baghdad, kind: city}
+    - {id: kufa, kind: city}
+    - {id: basra, kind: city}
+    - {id: khan-gulf, kind: quest, name: "Oasis of the Gulf", title: "Oasis"}
+    - {id: shiraz, kind: city}
+    - {id: isfahan, kind: city}
+    - {id: nishapur, kind: city}
+    - {id: court-east, kind: court, name: "Court of the East", title: "Court of Learning"}
+    - {id: bukhara, kind: city}
+    - {id: samarkand, kind: city}
+    - {id: steppe-road, kind: hazard, name: "The Steppe Road", title: "Snow and passes"}
+    - {id: herat, kind: city}
+    - {id: lahore, kind: city}
+    - {id: delhi, kind: city}
+    - {id: khan-hind, kind: quest, name: "Oasis of Hind", title: "Oasis"}
+    - {id: agra, kind: city}
+    - {id: malacca, kind: harbour}
+    - {id: monsoon-sea, kind: hazard, name: "The Monsoon Sea", title: "Wind and reef"}
+    - {id: kilwa, kind: harbour}
+    - {id: aden, kind: harbour}
+
+# price: charter price; era: the era in which the city's age dawns; charter_legacy: Legacy printed on the charter itself.
+cities:
+  damascus:   {name: "Damascus", region: sham, era: 1, price: 5, charter_legacy: 1, museum: place/damascus, landmark: "The Umayyad Mosque"}
+  aleppo:     {name: "Aleppo", region: sham, era: 1, price: 4, charter_legacy: 0, museum: place/aleppo, landmark: "The Citadel and Great Mosque"}
+  konya:      {name: "Konya", region: anatolia, era: 4, price: 5, charter_legacy: 0, museum: place/konya, landmark: "The Alaeddin Mosque"}
+  bursa:      {name: "Bursa", region: anatolia, era: 4, price: 5, charter_legacy: 0, museum: place/bursa, landmark: "The Grand Mosque of Bursa"}
+  istanbul:   {name: "Istanbul", region: anatolia, era: 5, price: 7, charter_legacy: 2, museum: place/istanbul, landmark: "The Süleymaniye Complex"}
+  kairouan:   {name: "Kairouan", region: maghrib, era: 2, price: 5, charter_legacy: 0, museum: place/qayrawan, landmark: "The Great Mosque of Kairouan"}
+  fez:        {name: "Fez", region: maghrib, era: 3, price: 6, charter_legacy: 1, museum: place/fes, landmark: "Al-Qarawiyyin"}
+  marrakesh:  {name: "Marrakesh", region: maghrib, era: 4, price: 5, charter_legacy: 0, museum: place/marrakesh, landmark: "The Kutubiyya Mosque"}
+  cordoba:    {name: "Córdoba", region: andalus, era: 2, price: 6, charter_legacy: 1, museum: place/cordoba, landmark: "The Great Mosque of Córdoba"}
+  seville:    {name: "Seville", region: andalus, era: 2, price: 5, charter_legacy: 0, museum: place/seville, landmark: "The Almohad Minaret (La Giralda)"}
+  granada:    {name: "Granada", region: andalus, era: 4, price: 6, charter_legacy: 1, museum: place/granada, landmark: "The Alhambra"}
+  timbuktu:   {name: "Timbuktu", region: sahel, era: 4, price: 6, charter_legacy: 1, museum: place/timbuktu, landmark: "The Sankore Mosque and its scholars"}
+  kano:       {name: "Kano", region: sahel, era: 5, price: 5, charter_legacy: 0, museum: place/kano, landmark: "The Kurmi Market and the City Walls"}
+  alexandria: {name: "Alexandria", region: egypt, era: 1, price: 5, charter_legacy: 0, museum: place/alexandria, landmark: "The Harbour and its Lighthouse"}
+  cairo:      {name: "Cairo", region: egypt, era: 3, price: 7, charter_legacy: 1, museum: place/cairo, landmark: "Al-Azhar"}
+  baghdad:    {name: "Baghdad", region: iraq, era: 3, price: 7, charter_legacy: 1, museum: place/baghdad, landmark: "The Mustansiriyya Madrasa"}
+  kufa:       {name: "Kufa", region: iraq, era: 1, price: 4, charter_legacy: 0, museum: place/kufa, landmark: "The Great Mosque of Kufa"}
+  basra:      {name: "Basra", region: iraq, era: 1, price: 4, charter_legacy: 0, museum: place/basra, landmark: "The Mirbad Market"}
+  shiraz:     {name: "Shiraz", region: persia, era: 2, price: 5, charter_legacy: 0, museum: place/shiraz, landmark: "The Old Friday Mosque"}
+  isfahan:    {name: "Isfahan", region: persia, era: 4, price: 6, charter_legacy: 1, museum: place/isfahan, landmark: "The Friday Mosque of Isfahan"}
+  nishapur:   {name: "Nishapur", region: persia, era: 3, price: 6, charter_legacy: 0, museum: place/nishapur, landmark: "The Nizamiyya of Nishapur"}
+  bukhara:    {name: "Bukhara", region: transoxiana, era: 3, price: 6, charter_legacy: 0, museum: place/bukhara, landmark: "The Kalan Minaret"}
+  samarkand:  {name: "Samarkand", region: transoxiana, era: 3, price: 7, charter_legacy: 1, museum: place/samarqand, landmark: "Ulugh Beg's Madrasa and Observatory"}
+  herat:      {name: "Herat", region: transoxiana, era: 5, price: 5, charter_legacy: 0, museum: place/harat, landmark: "The Friday Mosque of Herat"}
+  lahore:     {name: "Lahore", region: hind, era: 4, price: 5, charter_legacy: 0, museum: place/lahore, landmark: "The Badshahi Mosque"}
+  delhi:      {name: "Delhi", region: hind, era: 4, price: 6, charter_legacy: 1, museum: place/delhi, landmark: "The Qutb Minar"}
+  agra:       {name: "Agra", region: hind, era: 5, price: 6, charter_legacy: 1, museum: place/agra, landmark: "The Taj Mahal"}
+
+harbours:
+  tunis:   {name: "Tunis", era: 2, museum: place/tunis, sea: "The Middle Sea", landmark: "The Zaytuna Mosque"}
+  aden:    {name: "Aden", era: 2, museum: place/aden, sea: "The Red Sea Gate", landmark: "The Cisterns of Aden"}
+  kilwa:   {name: "Kilwa", era: 4, museum: place/kilwa, sea: "The Swahili Coast", landmark: "The Great Mosque of Kilwa"}
+  malacca: {name: "Malacca", era: 5, museum: place/malacca, sea: "The Straits", landmark: "The Sultan's Harbour"}
+
+houses:
+  caravan: {name: "The Merchants of Timbuktu", short: "House of the Caravan", colour: amber, shape: camel,
+            power: "Gold and Salt: take 1 extra dinar each time you pass Makkah, and 1 extra dinar at every Dawn.",
+            start: "No extra start: your trade begins at once.",
+            knobs: {heart: 1, dawn: 1}}
+  pen:     {name: "The Scholars of Baghdad", short: "House of the Pen", colour: indigo, shape: pen,
+            power: "The Circle: Luminaries cost you 1 dinar less to host.",
+            start: "Start with 2 extra dinars and 1 Luminary: draw two, keep one.",
+            knobs: {lum_discount: 1, start_lum: 1, start_coins: 2}}
+  compass: {name: "The Navigators of Aden", short: "House of the Compass", colour: teal, shape: dhow,
+            power: "Monsoon Pilots: once on your turn you may roll one die again. You sail free. Hazards never cost you. Take 1 extra dinar whenever you stop at a Hazard, a harbour or an Oasis.",
+            start: "Start with 1 extra Quest.",
+            knobs: {reroll: 1, hazard_safe: 1, hazard_gain: 1, port_coin: 1, sail_free: 1, start_quest: 1}}
+  arch:    {name: "The Builders of Córdoba", short: "House of the Arch", colour: brick, shape: arch,
+            power: "Master Masons: your Hospitals and Observatories and your Grand Complexes cost 1 dinar less.",
+            start: "Start with 1 extra dinar. Your first Market is free.",
+            knobs: {tier4_discount: 1, first_market_free: 1, start_coins: 1}}
+  star:    {name: "The Astronomers of Samarkand", short: "House of the Star", colour: violet, shape: astrolabe,
+            power: "The Star Tables: once on your turn you may add 1 to one die. Take 1 extra dinar each time you pass Makkah.",
+            start: "No extra start: the stars are guide enough.",
+            knobs: {nudge: 2, heart: 1}}
+  lamp:    {name: "The Physicians of Cairo", short: "House of the Lamp", colour: green, shape: lamp,
+            power: "The Hospital: Plague and Famine never cost you dinars. You rebuild your own cities free. Giving Relief costs you 1 dinar less, and the bank pays you 2 dinars each time.",
+            start: "Start with 1 Truce token and 2 Relief cards already earned (2 Legacy).",
+            knobs: {plague_immune: 1, own_rebuild_free: 1, relief_discount: 1, relief_coin: 2, start_relief: 2, start_truce: 1}}

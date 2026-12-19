@@ -1,0 +1,2743 @@
+summary:
+  total: 184
+  A: 46
+  B: 91
+  C: 40
+  D: 7
+  needs_attribution: 8
+  rule_flags: 0
+  checked_on: '2026-12-19'
+items:
+  - id: c101
+    deck: chronicle
+    museum: event/first-migration-to-abyssinia
+    records_read:
+    - data/event/first-migration-to-abyssinia.yaml
+    - content/en/event/first-migration-to-abyssinia.md
+    verdict: B
+    needs_attribution: false
+    note: 'Date fits (record: start 0615~, Rajab of 5th year). ''Refused to hand them back'' to Quraysh envoys is not in the record; it is in Ibn Ishaq''s account.'
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-ishaq-guillaume
+    - source/watt-1953-mecca
+    - source/lings-1983
+    - source/mubarakpuri-raheeq
+  - id: c102
+    deck: chronicle
+    museum: place/medina
+    records_read:
+    - data/place/medina.yaml
+    - content/en/place/medina.md
+    - data/event/constitution-of-medina.yaml
+    - content/en/event/constitution-of-medina.md
+    verdict: A
+    needs_attribution: false
+    note: 'Card cites place/medina, which is silent on the pact; event/constitution-of-medina supports it: believers one community, truce and mutual help with the Jews of Yathrib, defend the city. Record dates it 0622~ (status debated). Suggest changing the card''s museum id.'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/samhudi-wafa-al-wafa
+    - source/sahih-al-bukhari
+    - source/wikidata
+  - id: c103
+    deck: chronicle
+    museum: place/medina
+    records_read:
+    - data/place/medina.yaml
+    - content/en/place/medina.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: 'No museum record covers the market. Report: Prophet marked the Medina market, ''no tax'' (Ibn Majah, weak chain; Samhudi). ''Reports say'' attribution is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/samhudi-wafa-al-wafa
+    - source/sahih-al-bukhari
+    - source/wikidata
+  - id: c104
+    deck: chronicle
+    museum: event/treaty-of-hudaybiyya
+    records_read:
+    - data/event/treaty-of-hudaybiyya.yaml
+    - content/en/event/treaty-of-hudaybiyya.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: March 628, ten-year treaty at al-Hudaybiyya; Sunni summary says it ''opened Arabia to mass conversion''.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/mubarakpuri-raheeq
+    - source/sahih-al-bukhari
+    - source/ibn-hisham-sira
+  - id: c105
+    deck: chronicle
+    museum: event/compilation-of-quran
+    records_read:
+    - data/event/compilation-of-quran.yaml
+    - content/en/event/compilation-of-quran.md
+    verdict: B
+    needs_attribution: false
+    note: Record covers Abu Bakr asking Zayd to gather the Qur'an and Uthman's copy under Hudhayfa's prompting. 'One volume' and 'copies sent to the great cities' are not stated in the record (standard account, al-Bukhari).
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/sahih-al-bukhari
+    - source/tafsir-tabari-shakir-v01
+    - source/itqan-suyuti
+  - id: c106
+    deck: chronicle
+    museum: event/battle-of-yarmuk
+    records_read:
+    - data/event/battle-of-yarmuk.yaml
+    - content/en/event/battle-of-yarmuk.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: ended 20 August 636 (12 Rajab 15 AH), ''decided the fate of Byzantine Syria''.'
+    suggested_fact: ''
+    record_sources:
+    - source/tabari-tarikh-abu-al-fadl
+    - source/futuh-buldan-maarif-1407
+    - source/assabile-omar-abdelkafy
+    - source/tarikh-khalifa-umari-1985
+  - id: c107
+    deck: chronicle
+    museum: event/conquest-of-jerusalem
+    records_read:
+    - data/event/conquest-of-jerusalem.yaml
+    - content/en/event/conquest-of-jerusalem.md
+    verdict: B
+    needs_attribution: true
+    note: 'Record: ''sources differ on who received the surrender, on the treaty text and on the year''; EI puts the fall early 638, al-Tabari''s index lists 15 AH (636). EI calls the stories of Umar''s visit and the covenant legend. Plain ''Umar came in person'' needs attribution.'
+    suggested_fact: Jerusalem surrendered on terms in the late 630s; Muslim and Christian accounts say the caliph Umar came himself and promised its people and churches safety.
+    record_sources:
+    - source/tabari-tarikh-abu-al-fadl
+    - source/futuh-al-sham-ilmiyya-1997-v1
+    - source/encyclopaedia-of-islam-2
+  - id: c108
+    deck: chronicle
+    museum: place/kufa
+    records_read:
+    - data/place/kufa.yaml
+    - content/en/place/kufa.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Kufa founded 17 AH/638, Basra camp 14 AH/635 (so 630s fits); Kufan grammar school and poetry are in the record. ''Law'' is not.'
+    suggested_fact: ''
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/bakr-umayyad-state-1134715
+  - id: c109
+    deck: chronicle
+    museum: person/umar-ibn-al-khattab
+    records_read:
+    - data/person/umar-ibn-al-khattab.yaml
+    - content/en/person/umar-ibn-al-khattab.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Umar''s diwan and stipends, Hijri calendar (''dating from the Hijra'').'
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-sad-tabaqat-bewley
+    - source/watt-1956-medina
+    - source/ibn-ishaq-guillaume
+    - source/muruj-al-dhahab
+  - id: c110
+    deck: chronicle
+    museum: person/umar-ibn-al-khattab
+    records_read:
+    - data/person/umar-ibn-al-khattab.yaml
+    - content/en/person/umar-ibn-al-khattab.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record only has a lecture aside on the 'Year of Ashes' (marked needs_source); no date, no grain caravans. Year of the Ashes (18 AH = 639), Umar sending to Egypt, Syria and Iraq for food, is well attested (Ibn Sa'd, al-Tabari).
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-sad-tabaqat-bewley
+    - source/watt-1956-medina
+    - source/ibn-ishaq-guillaume
+    - source/muruj-al-dhahab
+  - id: c111
+    deck: chronicle
+    museum: person/abu-ubayda-ibn-al-jarrah
+    records_read:
+    - data/person/abu-ubayda-ibn-al-jarrah.yaml
+    - content/en/person/abu-ubayda-ibn-al-jarrah.md
+    - data/event/plague-of-amwas.yaml
+    - content/en/event/plague-of-amwas.md
+    verdict: A
+    needs_attribution: false
+    note: 'event/plague-of-amwas: 18 AH (639); Abu Ubayda and Mu''adh ibn Jabal both died of it.'
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-sad-tabaqat-bewley
+    - source/tabari-donner-1993
+    - source/ibn-hisham-saqqa
+    - source/mubarakpuri-raheeq
+  - id: c112
+    deck: chronicle
+    museum: person/rufayda-al-aslamiyya
+    records_read:
+    - data/person/rufayda-al-aslamiyya.yaml
+    - content/en/person/rufayda-al-aslamiyya.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: tent pitched in the Prophet''s mosque; nursed the wounded Sa''d ibn Mu''adh at the Trench (edtf 627~). Fact says ''beside'' the mosque; record says ''in''.'
+    suggested_fact: ''
+    record_sources:
+    - source/nisa-hawl-alrasul
+    - source/ibn-hajar-isaba
+  - id: c201
+    deck: chronicle
+    museum: polity/umayyad-caliphate
+    records_read:
+    - data/polity/umayyad-caliphate.yaml
+    - content/en/polity/umayyad-caliphate.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: 41/661 to 132/750, capital Damascus, lands ''from Central Asia to al-Andalus''. The Atlantic-to-Indus extent is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/encyclopaedia-of-islam-2
+    - source/nomisma
+    - source/wikidata
+  - id: c202
+    deck: chronicle
+    museum: place/qayrawan
+    records_read:
+    - data/place/qayrawan.yaml
+    - content/en/place/qayrawan.md
+    verdict: A
+    needs_attribution: true
+    note: 'Record: ''traditionally founded by Uqba ibn Nafi'' in 50/670''; EI says it came about by stages with several commanders. Plain attribution to Uqba needs ''tradition''.'
+    suggested_fact: Tradition credits Uqba ibn Nafi with founding Kairouan in 670 as a garrison town; it became the oldest great Muslim city of the Islamic West.
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/futuh-buldan-maarif-1407
+    - source/ahsan-al-taqasim
+    - source/farghani-elements-astronomy
+  - id: c203
+    deck: chronicle
+    museum: building/dome-of-the-rock
+    records_read:
+    - data/building/dome-of-the-rock.yaml
+    - content/en/building/dome-of-the-rock.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: inscription dates it 72/691-2 under Abd al-Malik; EI calls it the oldest surviving monument of Islamic architecture.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/ahsan-al-taqasim
+    - source/umayyad-birth-to-fall-2006
+    - source/umari-masalik-1924
+  - id: c204
+    deck: chronicle
+    museum: person/abd-al-malik-ibn-marwan
+    records_read:
+    - data/person/abd-al-malik-ibn-marwan.yaml
+    - content/en/person/abd-al-malik-ibn-marwan.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: gold dinar c. 77 AH (696-97), imageless, replacing the Byzantine denarius; it says the dinar bears Qur''anic texts. ''Design lasted for centuries'' is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/tabari-tarikh-abu-al-fadl
+    - source/muruj-al-dhahab
+    - source/bakr-umayyad-state-1134715
+  - id: c205
+    deck: chronicle
+    museum: person/abd-al-malik-ibn-marwan
+    records_read:
+    - data/person/abd-al-malik-ibn-marwan.yaml
+    - content/en/person/abd-al-malik-ibn-marwan.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Abd al-Malik substituted Arabic for Greek and Persian in the financial offices. No date in the record for the change (it notes the 81/700-1 revolt only).'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/tabari-tarikh-abu-al-fadl
+    - source/muruj-al-dhahab
+    - source/bakr-umayyad-state-1134715
+  - id: c206
+    deck: chronicle
+    museum: person/al-walid-ibn-abd-al-malik
+    records_read:
+    - data/person/al-walid-ibn-abd-al-malik.yaml
+    - content/en/person/al-walid-ibn-abd-al-malik.md
+    - data/invention/walid-bimaristan.yaml
+    - content/en/invention/walid-bimaristan.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/walid-bimaristan: al-Maqrizi, 88 AH (707), first maristan, allowances to lepers and the blind. Al-Maqrizi names no city; person record (al-Salabi) says Damascus. ''Is credited'' wording is right; the claim to be first is disputed.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/tabari-tarikh-abu-al-fadl
+    - source/muruj-al-dhahab
+    - source/salabi-umayyad-state-2020
+  - id: c207
+    deck: chronicle
+    museum: building/umayyad-mosque
+    records_read:
+    - data/building/umayyad-mosque.yaml
+    - content/en/building/umayyad-mosque.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: begun 87 AH (0706~), completed 96 AH (715); mosaics show trees, buildings and water. ''Without a single figure'' is not stated.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/umayyad-birth-to-fall-2006
+    - source/salabi-umayyad-state-2020
+    - source/umari-masalik-1924
+  - id: c208
+    deck: chronicle
+    museum: event/conquest-of-al-andalus
+    records_read:
+    - data/event/conquest-of-al-andalus.yaml
+    - content/en/event/conquest-of-al-andalus.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Tariq crossed in 92 AH (711), landing hill ''Jabal Tariq'' (via Julian''s ships). ''Gibraltar'' as a name and ''from Morocco'' (Tangier garrison) are only implicit.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/tabari-tarikh-abu-al-fadl
+    - source/futuh-buldan-maarif-1407
+    - source/salabi-umayyad-state-2020
+  - id: c209
+    deck: chronicle
+    museum: person/muhammad-ibn-al-qasim
+    records_read:
+    - data/person/muhammad-ibn-al-qasim.yaml
+    - content/en/person/muhammad-ibn-al-qasim.md
+    verdict: B
+    needs_attribution: false
+    note: Sind 711-12 is in record (conquest-of-sind-89 link). Samarkand is not in the record read (it is Qutayba's conquest, 712, record person/qutayba-ibn-muslim is thin). Suggest changing card museum id.
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/umayyad-birth-to-fall-2006
+    - source/salabi-umayyad-state-2020
+    - source/wikidata
+  - id: c210
+    deck: chronicle
+    museum: event/siege-of-constantinople-717
+    records_read:
+    - data/event/siege-of-constantinople-717.yaml
+    - content/en/event/siege-of-constantinople-717.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: siege about a year; EI and the book name supply scarcity, plague, Greek fire (EI) and harsh winter (book); start 716 or mid-717.'
+    suggested_fact: ''
+    record_sources:
+    - source/salabi-umayyad-state-2020
+    - source/encyclopaedia-of-islam-2
+  - id: c211
+    deck: chronicle
+    museum: person/umar-ibn-abd-al-aziz
+    records_read:
+    - data/person/umar-ibn-abd-al-aziz.yaml
+    - content/en/person/umar-ibn-abd-al-aziz.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: returned seized property, abolished jizya on new Muslims, ordered hadith written (Abu Bakr ibn Hazm, al-Zuhri); reigned 99/717-101/720.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/tabari-tarikh-abu-al-fadl
+    - source/muruj-al-dhahab
+    - source/tabari-khayyat-part2
+  - id: c212
+    deck: chronicle
+    museum: person/abd-al-rahman-al-dakhil
+    records_read:
+    - data/person/abd-al-rahman-al-dakhil.yaml
+    - content/en/person/abd-al-rahman-al-dakhil.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: escaped the Abbasids, landed 138 AH (about 755), entered Cordoba and settled there. ''756'' and ''young'' are not stated.'
+    suggested_fact: ''
+    record_sources:
+    - source/nafh-tib-maqqari
+    - source/tarikh-khulafa-minhaj-1434
+    - source/wikidata-abd-al-rahman-al-dakhil
+    - source/al-aalam
+  - id: c301
+    deck: chronicle
+    museum: event/battle-of-talas-133
+    records_read:
+    - data/event/battle-of-talas-133.yaml
+    - content/ar/event/battle-of-talas-133.md
+    - data/invention/baghdad-papermaking.yaml
+    - content/en/invention/baghdad-papermaking.md
+    - data/invention/paper-mill-samarkand.yaml
+    - content/en/invention/paper-mill-samarkand.md
+    verdict: A
+    needs_attribution: false
+    note: 'invention/baghdad-papermaking: Baghdad workshop 178 AH/794-95; Samarkand paper via the Talas captives is a transmitted account (Bloom disputes). Card''s museum id (battle of Talas) is silent on paper; suggest invention/paper-mill-samarkand.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-al-tabari
+    - source/tdv-kagit
+    - source/iranica-paper-i
+    - source/tdv-bermekiler
+  - id: c302
+    deck: chronicle
+    museum: event/founding-of-baghdad
+    records_read:
+    - data/event/founding-of-baghdad.yaml
+    - content/en/event/founding-of-baghdad.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: begun 145 AH (762), round city with four gates (place/baghdad). ''Among the largest cities on earth within a century'' is not in the record (generally accepted).'
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/tarikh-khulafa-minhaj-1434
+    - source/akhbar-tiwal-amir
+  - id: c303
+    deck: chronicle
+    museum: person/zubayda-bint-jafar
+    records_read:
+    - data/person/zubayda-bint-jafar.yaml
+    - content/en/person/zubayda-bint-jafar.md
+    - data/journey/darb-zubayda.yaml
+    - content/en/journey/darb-zubayda.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: rest-houses, cisterns, ponds and wells in Mecca (al-Mas''udi), a channel from the spring of al-Mashash. The Kufa to Makkah road and the name Darb Zubayda are in journey/darb-zubayda, not in this record.'
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/muruj-al-dhahab
+    - source/alam-al-nisa-kahhala-risala-1984-v2
+    - source/assabile-tareq-al-suwaidan
+  - id: c304
+    deck: chronicle
+    museum: building/bayt-al-hikma
+    records_read:
+    - data/building/bayt-al-hikma.yaml
+    - content/en/building/bayt-al-hikma.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Greek and Persian books translated into Arabic under al-Rashid and al-Ma''mun. ''Indian'' science and ''scholars of several faiths'' are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/duha-islam
+  - id: c305
+    deck: chronicle
+    museum: person/al-khwarizmi
+    records_read:
+    - data/person/al-khwarizmi.yaml
+    - content/en/person/al-khwarizmi.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: al-Khwarizmi attached to the Treasury of Wisdom, author of the Book of al-Jabr. ''About 820'' and the algebra/algorithm etymology are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/viaf-cluster-84026875
+    - source/muruj-al-dhahab
+    - source/mawsuat-a3lam-ulama-adaba
+    - source/britannica-al-khwarizmi
+  - id: c306
+    deck: chronicle
+    museum: place/samarra
+    records_read:
+    - data/place/samarra.yaml
+    - content/en/place/samarra.md
+    - data/building/al-jami-al-kabir-samarra.yaml
+    - content/en/building/al-jami-al-kabir-samarra.md
+    verdict: D
+    needs_attribution: false
+    note: 'Record place/samarra: mosque ''built between 235/849 and 237/851''; building record dates it 851. Fact says 848-852.'
+    suggested_fact: Al-Mutawakkil's Great Mosque of Samarra, built about 850, was long the largest mosque in the world; its spiral minaret still stands.
+    record_sources:
+    - source/geonames-gazetteer
+    - source/farghani-elements-astronomy
+    - source/wikidata
+    - source/nomisma
+  - id: c307
+    deck: chronicle
+    museum: person/fatima-al-fihri
+    records_read:
+    - data/person/fatima-al-fihri.yaml
+    - content/en/person/fatima-al-fihri.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: ''wealthy Tunisian woman ... around 859'' (Wikidata-only; birth in Kairouan ''pending a second source''). ''Merchant''s daughter'' is not in the record. ''Tradition credits'' wording is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+  - id: c308
+    deck: chronicle
+    museum: person/al-bukhari
+    records_read:
+    - data/person/al-bukhari.yaml
+    - content/en/person/al-bukhari.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: travelled Khorasan, Iraq, Egypt, Levant, Hijaz; Sahih the most trusted collection. That Muslim was his student and that Sunnis trust both most is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/viaf-cluster-154679127
+    - source/fihrist-ibn-al-nadim
+    - source/sahih-al-bukhari
+    - source/tabaqat-shafiiyya-subki
+  - id: c309
+    deck: chronicle
+    museum: place/basra
+    records_read:
+    - data/place/basra.yaml
+    - content/en/place/basra.md
+    - data/event/zanj-rebellion.yaml
+    - content/en/event/zanj-rebellion.md
+    - data/event/zanj-sack-of-basra-257.yaml
+    - content/en/event/zanj-sack-of-basra-257.md
+    verdict: B
+    needs_attribution: false
+    note: 'event/zanj-rebellion (draft card, sources unchecked): 869-883 and sack of Basra 257 AH (871). East African origin and salt-marsh labour are not in the records.'
+    suggested_fact: ''
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/wikidata
+  - id: c310
+    deck: chronicle
+    museum: person/abd-al-rahman-iii-al-nasir
+    records_read:
+    - data/person/abd-al-rahman-iii-al-nasir.yaml
+    - content/en/person/abd-al-rahman-iii-al-nasir.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: first amir of al-Andalus to take ''Commander of the Faithful''; founded al-Zahra. 929 and ''one of the largest cities in Europe'' are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/muruj-al-dhahab
+    - source/nafh-tib-maqqari
+    - source/shadharat-dhahab
+  - id: c311
+    deck: chronicle
+    museum: building/al-azhar
+    records_read:
+    - data/building/al-azhar.yaml
+    - content/en/building/al-azhar.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record (al-azhar): Fatimid mosque, made a university 378 AH, principal Sunni-world university later; place/cairo gives 969. ''Ismaili Shi''i'' is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/tarikh-islam-hasan-ibrahim
+    - source/encyclopaedia-of-islam-2
+    - source/yeomans-islamic-cairo-2006
+  - id: c312
+    deck: chronicle
+    museum: person/ibn-al-haytham
+    records_read:
+    - data/person/ibn-al-haytham.yaml
+    - content/en/person/ibn-al-haytham.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: lived in Basra and Cairo, author of Kitab al-Manazir. Dates 1011-1021 and the experiment on sight are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/manazir-sabra-1983
+    - source/britannica-ibn-al-haytham
+    - source/tdv-ibnul-heysem
+    - source/katz-calculus-islam-india-1995
+  - id: c401
+    deck: chronicle
+    museum: person/nizam-al-mulk
+    records_read:
+    - data/person/nizam-al-mulk.yaml
+    - content/en/person/nizam-al-mulk.md
+    - data/event/nizamiyya-founding-459.yaml
+    - content/en/event/nizamiyya-founding-459.md
+    - data/event/al-ghazali-nizamiyya-baghdad-1091.yaml
+    - data/event/nizamiyya-nishapur-founded-459.yaml
+    - content/en/event/nizamiyya-nishapur-founded-459.md
+    verdict: A
+    needs_attribution: false
+    note: Person record is silent; event/nizamiyya-founding-459 (Baghdad Nizamiyya completed 459 AH = 1067), event/al-ghazali-nizamiyya-baghdad-1091 and the Nishapur Nizamiyya record support it.
+    suggested_fact: ''
+    record_sources:
+    - source/viaf-cluster-46772622
+    - source/shadharat-dhahab
+    - source/tarikh-khulafa-minhaj-1434
+    - source/kashf-zunun-furqan
+  - id: c402
+    deck: chronicle
+    museum: event/battle-of-manzikert-463
+    records_read:
+    - data/event/battle-of-manzikert-463.yaml
+    - content/en/event/battle-of-manzikert-463.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: 463 AH battle, Alp Arslan, Byzantine king captured then released. ''Turkish settlement of Anatolia followed'' is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/muntazam-ibn-al-jawzi
+  - id: c403
+    deck: chronicle
+    museum: event/franks-jerusalem-492
+    records_read:
+    - data/event/franks-jerusalem-492.yaml
+    - content/en/event/franks-jerusalem-492.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Franks took Jerusalem after a month and a half, killed over 70,000, burned the Jews in the church (al-Suyuti). ''First Crusade'' and ''July 1099'' are not in the record, whose dating is tangled (490/492 AH).'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/shadharat-dhahab
+  - id: c404
+    deck: chronicle
+    museum: person/al-idrisi-muhammad-ibn-abd-allah
+    records_read:
+    - data/person/al-idrisi-muhammad-ibn-abd-allah.yaml
+    - content/en/person/al-idrisi-muhammad-ibn-abd-allah.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: al-Idrisi wrote for Roger II of Sicily, finished 548 AH. ''Palermo'', ''silver map'' and ''travellers'' reports'' are not in the record (invention/tabula-rogeriana is linked).'
+    suggested_fact: ''
+    record_sources:
+    - source/nuzhat-al-mushtaq-2002
+    - source/mawsuat-a3lam-ulama-adaba
+    - source/tdv-idrisi-serif
+    - source/openiti-corpus
+  - id: c405
+    deck: chronicle
+    museum: event/battle-of-hattin-583
+    records_read:
+    - data/event/battle-of-hattin-583.yaml
+    - content/en/event/battle-of-hattin-583.md
+    - data/event/saladin-jerusalem-583.yaml
+    - content/en/event/saladin-jerusalem-583.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Hattin 5 July 1187; event/saladin-jerusalem-583 says only that Jerusalem was retaken. Negotiated surrender and ransom are not in the records (well attested).'
+    suggested_fact: ''
+    record_sources:
+    - source/kamil-ibn-al-athir
+    - source/assabile-omar-abdelkafy
+    - source/encyclopaedia-of-islam-2
+    - source/tarikh-khulafa-minhaj-1434
+  - id: c406
+    deck: chronicle
+    museum: event/mongol-invasions
+    records_read:
+    - data/event/mongol-invasions.yaml
+    - content/en/event/mongol-invasions.md
+    - data/event/mongol-invasion-of-khwarazm.yaml
+    - content/ar/event/mongol-invasion-of-khwarazm.md
+    - data/event/siege-of-nishapur-1221.yaml
+    verdict: B
+    needs_attribution: false
+    note: 'event/mongol-invasion-of-khwarazm (draft card): 1219-1221, Genghis Khan overran Khurasan. The four named cities are not listed in any record read.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-ibn-khaldun-ibar
+    - source/wikidata
+    - source/tarikh-islam-hasan-ibrahim
+  - id: c407
+    deck: chronicle
+    museum: person/razia-sultana
+    records_read:
+    - data/person/razia-sultana.yaml
+    - content/en/person/razia-sultana.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: ruled to Oct 1240 after 30 Apr 1236, named heir by Iltutmish, raised an army against rivals. ''Open court'' is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikipedia-razia-sultana-en
+    - source/wikipedia-razia-sultana-ar
+    - source/wikipedia-razia-sultana-ur
+    - source/wikidata-razia-sultana
+  - id: c408
+    deck: chronicle
+    museum: event/sack-of-baghdad-656
+    records_read:
+    - data/event/sack-of-baghdad-656.yaml
+    - content/en/event/sack-of-baghdad-656.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: 4 Safar 656 (10 Feb 1258), caliph al-Musta''sim killed, Abbasid caliphate in Iraq ended.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-ibn-khaldun-ibar
+    - source/tarikh-khulafa-minhaj-1434
+    - source/assabile-tareq-al-suwaidan
+    - source/encyclopaedia-of-islam-2
+  - id: c409
+    deck: chronicle
+    museum: event/ayn-jalut-658
+    records_read:
+    - data/event/ayn-jalut-658.yaml
+    - content/en/event/ayn-jalut-658.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: 25 Ramadan 658 = 3 September 1260, Mamluks routed the Mongols, ''high water mark of the Mongol advance''.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/al-ishaat-al-kadhiba-azhar
+    - source/encyclopaedia-of-islam-2
+  - id: c410
+    deck: chronicle
+    museum: person/mansa-musa
+    records_read:
+    - data/person/mansa-musa.yaml
+    - content/en/person/mansa-musa.md
+    verdict: A
+    needs_attribution: true
+    note: 'Record: Cairo gold ''is said to'' have flooded the market; pilgrimage 1324 (EI). The fact states it flatly.'
+    suggested_fact: Mansa Musa made the pilgrimage to Makkah in 1324; he is said to have given away so much gold in Cairo that its price fell.
+    record_sources:
+    - source/tarikh-ibn-khaldun-ibar
+    - source/encyclopaedia-of-islam-2
+    - source/wikidata
+    - source/biblissima
+  - id: c411
+    deck: chronicle
+    museum: person/ibn-khaldun
+    records_read:
+    - data/person/ibn-khaldun.yaml
+    - content/en/person/ibn-khaldun.md
+    - data/event/ibn-khaldun-parents-die-black-death-1349.yaml
+    - content/en/event/ibn-khaldun-parents-die-black-death-1349.md
+    verdict: B
+    needs_attribution: false
+    note: 'event/ibn-khaldun-parents-die-black-death-1349: plague took both parents in Tunis (record 1349; Ibn Khaldun person record says aged 17). The 1347 Alexandria and 1348 Cairo/Damascus arrival dates are not in the records.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/muqaddima-ibn-khaldun
+    - source/tarikh-ibn-khaldun-ibar
+    - source/mawsuat-a3lam-ulama-adaba
+  - id: c412
+    deck: chronicle
+    museum: person/ibn-battuta-muhammad
+    records_read:
+    - data/person/ibn-battuta-muhammad.yaml
+    - content/en/person/ibn-battuta-muhammad.md
+    verdict: D
+    needs_attribution: false
+    note: 'Record: ''left Tangier on Thursday 2 Rajab 725 AH ... aged twenty-two'' (born 17 Rajab 703). Fact says twenty-one (Gregorian reckoning gives about 21).'
+    suggested_fact: Ibn Battuta left Tangier in 1325, aged about twenty-one, and over nearly thirty years travelled through most of the Muslim world and beyond.
+    record_sources:
+    - source/mawsuat-a3lam-ulama-adaba
+    - source/durar-kamina-jil-1993
+    - source/rihla-ibn-battuta-khayriyya-1904
+    - source/rihla-ibn-battuta-ihya-al-ulum-1987
+  - id: c501
+    deck: chronicle
+    museum: person/ulugh-beg
+    records_read:
+    - data/person/ulugh-beg.yaml
+    - content/en/person/ulugh-beg.md
+    - data/invention/ulugh-beg-zij.yaml
+    - content/en/invention/ulugh-beg-zij.md
+    - data/event/ulugh-beg-observatory-samarqand.yaml
+    verdict: B
+    needs_attribution: false
+    note: 'invention/ulugh-beg-zij: catalogue of 1,018 stars; event/ulugh-beg-observatory-samarqand: about 1420. ''Governed from his teens'' is not in the record (it says ruled over thirty years).'
+    suggested_fact: ''
+    record_sources:
+    - source/shadharat-dhahab
+    - source/wikidata
+    - source/mactutor-ulugh-beg
+    - source/encyclopaedia-of-islam-2
+  - id: c502
+    deck: chronicle
+    museum: person/zheng-he
+    records_read:
+    - data/person/zheng-he.yaml
+    - content/en/person/zheng-he.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Ma He, Hajji Mahmud Shams, seven voyages 1405-1433, Hormuz, Aden, Malacca named; Muslim name gives the basis for faith.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/kure-zheng-he-sereflisan-2026
+    - source/britannica-zheng-he-lo-2026
+    - source/wikipedia-zheng-he-en
+  - id: c503
+    deck: chronicle
+    museum: event/conquest-constantinople-857
+    records_read:
+    - data/event/conquest-constantinople-857.yaml
+    - content/en/event/conquest-constantinople-857.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: fall on 29 May 1453 (20 Jumada I 857), Mehmed declared Istanbul his capital. His age (21) and the resettling of Muslims, Christians and Jews are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/shadharat-dhahab
+    - source/dawlat-uthmaniyya-salabi
+    - source/stoddard-arslan-hadir-1923
+    - source/assabile-tareq-al-suwaidan
+  - id: c504
+    deck: chronicle
+    museum: event/fall-of-granada-897
+    records_read:
+    - data/event/fall-of-granada-897.yaml
+    - content/en/event/fall-of-granada-897.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: 2 January 1492, sixty-seven conditions, which al-Maqqari says were broken one after another until forced conversion in 904 AH.'
+    suggested_fact: ''
+    record_sources:
+    - source/nafh-tib-maqqari
+    - source/assabile-tareq-al-suwaidan
+    - source/encyclopaedia-of-islam-2
+  - id: c505
+    deck: chronicle
+    museum: place/timbuktu
+    records_read:
+    - data/place/timbuktu.yaml
+    - content/en/place/timbuktu.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Sankore and Djinguereber mosques, scholars drawn from the Islamic world, family libraries with manuscripts on law, astronomy, medicine; Songhai period mentioned.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/rihla-ibn-battuta-1958
+  - id: c506
+    deck: chronicle
+    museum: person/piri-reis
+    records_read:
+    - data/person/piri-reis.yaml
+    - content/ar/person/piri-reis.md
+    - data/invention/piri-reis-map.yaml
+    - content/en/invention/piri-reis-map.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/piri-reis-map: Gallipoli, Muharram 919 (1513), gazelle skin, Columbus map and Portuguese charts as sources. ''Atlantic coasts of Africa and South America'' is not stated.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/wikipedia-piri-reis-map-en
+  - id: c507
+    deck: chronicle
+    museum: event/battle-chaldiran-920
+    records_read:
+    - data/event/battle-chaldiran-920.yaml
+    - content/en/event/battle-chaldiran-920.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Chaldiran Aug 1514, Selim entered Tabriz. Peace of Amasya (1555) and Baghdad are not in the record (Baghdad taken 1534, confirmed 1555).'
+    suggested_fact: ''
+    record_sources:
+    - source/dawlat-uthmaniyya-salabi
+    - source/oxford-dictionary-of-islam
+  - id: c508
+    deck: chronicle
+    museum: person/gawhar-shad
+    records_read:
+    - data/person/gawhar-shad.yaml
+    - content/ar/person/gawhar-shad.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Records are draft cards without dates and name the Mashhad mosque. Gawhar Shad's Herat Musalla complex (mosque and college) begun about 1417 is well established.
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-islam-hasan-ibrahim
+    - source/wikidata
+  - id: c509
+    deck: chronicle
+    museum: event/battle-of-panipat-932
+    records_read:
+    - data/event/battle-of-panipat-932.yaml
+    verdict: B
+    needs_attribution: false
+    note: 'event/battle-of-panipat-932: Babur defeated Ibrahim Lodi 932/1526, Mughal rule in India. ''Central Asian prince descended from Timur'' is not in it.'
+    suggested_fact: ''
+    record_sources:
+    - source/akbarnama
+  - id: c510
+    deck: chronicle
+    museum: building/sulaymaniyya-mosque
+    records_read:
+    - data/building/sulaymaniyya-mosque.yaml
+    - content/en/building/sulaymaniyya-mosque.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: begun July 1550, completed Oct 1557; complex of madrasas, hospital, public kitchen. Baths are not mentioned.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/encyclopaedia-of-islam-2
+  - id: c511
+    deck: chronicle
+    museum: building/taj-mahal
+    records_read:
+    - data/building/taj-mahal.yaml
+    - content/en/building/taj-mahal.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: 1632 to 1653 for Mumtaz Mahal.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/brookes-gardens-of-paradise-1987
+    - source/rezavi-iranian-influence-indian-architecture-2002
+    - source/encyclopaedia-of-islam-2
+  - id: c512
+    deck: chronicle
+    museum: place/yemen
+    records_read:
+    - data/place/yemen.yaml
+    - content/en/place/yemen.md
+    - data/invention/coffee-yemen.yaml
+    - content/en/invention/coffee-yemen.md
+    - data/invention/coffeehouse-yemen.yaml
+    - content/en/invention/coffeehouse-yemen.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/coffee-yemen: Sufi night devotions, Yemen, ''toward the end of the fourteenth century'', then Mecca, Cairo, Istanbul; coffeehouse-yemen: Istanbul 1554. Fact says 1400s; record says late 14th century.'
+    suggested_fact: ''
+    record_sources:
+    - source/mubarakpuri-raheeq
+    - source/tarikh-ard-al-quran
+    - source/tafhim-al-quran
+    - source/wikidata
+  - id: c601
+    deck: chronicle
+    museum: person/muhammad-ali-pasha
+    records_read:
+    - data/person/muhammad-ali-pasha.yaml
+    - content/en/person/muhammad-ali-pasha.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record only mentions arsenals at Bulaq. The Bulaq press (founded about 1820-22 under Muhammad Ali) is well attested; 'hundreds of books' plausible.
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/encyclopaedia-of-islam-2
+    - source/nomisma
+    - source/wikidata
+  - id: c602
+    deck: chronicle
+    museum: place/algiers
+    records_read:
+    - data/place/algiers.yaml
+    - content/en/place/algiers.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record is a one-line city entry. 1830 (France in Algiers) to 1920 (mandates) is a standard span; 'most Muslim-majority lands' is a generalisation.
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-ibn-khaldun-ibar
+    - source/geonames-gazetteer
+    - source/rihla-ibn-battuta-1958
+    - source/dawlat-uthmaniyya-salabi
+  - id: c603
+    deck: chronicle
+    museum: place/suez-canal
+    records_read:
+    - data/place/suez-canal.yaml
+    - content/en/place/suez-canal.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: opened 16 November 1869 (place/suez-canal). ''Many thousands of Egyptian labourers'' is not in it (record says worker deaths are not given).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+  - id: c604
+    deck: chronicle
+    museum: place/cairo
+    records_read:
+    - data/place/cairo.yaml
+    - content/en/place/cairo.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record (place/cairo): museum ''in its present building since 1903''. Founding in 1881 and the name change are not in the record (the museum was founded 1881-84, renamed 1952).'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/geonames-gazetteer
+    - source/tarikh-khulafa-minhaj-1434
+    - source/ahsan-al-taqasim
+  - id: c605
+    deck: chronicle
+    museum: place/hijaz
+    records_read:
+    - data/place/hijaz.yaml
+    - content/en/place/hijaz.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record is a geography entry. Hijaz Railway Damascus to Madinah reached 1908, funded by donations across the Muslim world, is well established.
+    suggested_fact: ''
+    record_sources:
+    - source/sifat-jazirat-al-arab
+    - source/wikidata
+    - source/mujam-al-buldan-sader-1995
+  - id: c606
+    deck: chronicle
+    museum: place/istanbul
+    records_read:
+    - data/place/istanbul.yaml
+    - content/en/place/istanbul.md
+    - data/building/topkapi-palace.yaml
+    - content/en/building/topkapi-palace.md
+    verdict: B
+    needs_attribution: false
+    note: 'building/topkapi-palace: became state property in 1923, restored, then opened as a museum; year of opening not given in the passage found. Decree 3 April 1924.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/nomisma
+    - source/idai-gazetteer
+    - source/encyclopaedia-of-islam-2
+  - id: c607
+    deck: chronicle
+    museum: place/indonesia
+    records_read:
+    - data/place/indonesia.yaml
+    - content/en/place/indonesia.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record is silent. Indonesia 1945/49, Pakistan 1947, Algeria 1962, Gulf states 1971 are standard.
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/geonames-gazetteer
+  - id: c608
+    deck: chronicle
+    museum: ''
+    records_read:
+    - data/person/rokeya-sakhawat-hossain.yaml
+    - content/en/person/rokeya-sakhawat-hossain.md
+    verdict: B
+    needs_attribution: false
+    note: 'person/rokeya-sakhawat-hossain: school started 1 Oct 1909 at Bhagalpur, then moved to Calcutta; she went from house to house persuading parents. 1911 is not in the record. Card has no museum id; suggest this record.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikipedia-rokeya-sakhawat-hossain-en
+    - source/banglapedia-rokeya-sakhawat-hossain
+    - source/wikidata-rokeya-sakhawat-hossain
+    - source/wikidata
+  - id: c609
+    deck: chronicle
+    museum: place/medina
+    records_read:
+    - data/place/medina.yaml
+    - content/en/place/medina.md
+    - data/group/king-fahd-complex-for-printing-the-holy-quran.yaml
+    - content/en/group/king-fahd-complex-for-printing-the-holy-quran.md
+    verdict: B
+    needs_attribution: false
+    note: 'group/king-fahd-complex-for-printing-the-holy-quran: institution in Medina. 1984 opening and ''millions of copies each year'' are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/samhudi-wafa-al-wafa
+    - source/sahih-al-bukhari
+    - source/wikidata
+  - id: c610
+    deck: chronicle
+    museum: ''
+    records_read:
+    - data/person/ahmed-zewail.yaml
+    - content/en/person/ahmed-zewail.md
+    verdict: A
+    needs_attribution: false
+    note: 'person/ahmed-zewail: Nobel Prize in Chemistry 1999 alone, femtochemistry, Egyptian. Card has no museum id; suggest this record.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikipedia-ahmed-zewail-en
+    - source/wikipedia-ahmed-zewail-ar
+    - source/wikidata-ahmed-zewail
+    - source/nobelprize-zewail-facts
+  - id: c611
+    deck: chronicle
+    museum: building/masjid-ibn-tulun
+    records_read:
+    - data/building/masjid-ibn-tulun.yaml
+    - content/en/building/masjid-ibn-tulun.md
+    - data/building/museum-of-islamic-art-doha.yaml
+    - content/en/building/museum-of-islamic-art-doha.md
+    verdict: A
+    needs_attribution: false
+    note: 'building/museum-of-islamic-art-doha: opened 22 November 2008; Pei named the Ibn Tulun light fountain as his source. Suggest card museum id building/museum-of-islamic-art-doha.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/khitat-maqrizi-1998
+    - source/wikidata
+    - source/yeomans-islamic-cairo-2006
+  - id: c612
+    deck: chronicle
+    museum: ''
+    records_read:
+    - docs/status.md
+    verdict: A
+    needs_attribution: false
+    note: 'No museum record. docs/status.md: ''The museum opened on 11 October 2026''. ''Free museum, school and university'' matches the site; re-check wording before print (truth-in-claims rule).'
+    suggested_fact: ''
+    record_sources: []
+  - id: q01
+    deck: quest
+    museum: event/hijra
+    records_read:
+    - data/event/hijra.yaml
+    - content/en/event/hijra.md
+    - data/invention/hijri-lunar-calendar.yaml
+    - content/en/invention/hijri-lunar-calendar.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Hijra 622 CE from Mecca to Medina. The calendar epoch is in person/umar-ibn-al-khattab and invention/hijri-lunar-calendar.'
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-ishaq-guillaume
+    - source/watt-1956-medina
+    - source/mubarakpuri-raheeq
+    - source/ibn-hisham-sira
+  - id: q02
+    deck: quest
+    museum: place/mecca
+    records_read:
+    - data/place/mecca.yaml
+    - content/en/place/mecca.md
+    - data/invention/hijri-lunar-calendar.yaml
+    - content/en/invention/hijri-lunar-calendar.md
+    verdict: A
+    needs_attribution: false
+    note: 'invention/hijri-lunar-calendar: twelve lunar months, about eleven days shorter than the solar year, does not follow the seasons. Card''s place/mecca is the wrong record.'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/rihla-ibn-battuta-1958
+    - source/apd
+    - source/nomisma
+  - id: q03
+    deck: quest
+    museum: person/ibn-al-shatir
+    records_read:
+    - data/person/ibn-al-shatir.yaml
+    - content/en/person/ibn-al-shatir.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: 'Record: Ibn al-Shatir was head timekeeper (muwaqqit) at the Umayyad Mosque, 14th century. ''From the 1200s'' for the office is not stated; the muwaqqit post existed by the 13th century in Egypt and Syria.'
+    suggested_fact: ''
+    record_sources:
+    - source/kashf-zunun-furqan
+    - source/durar-kamina-jil-1993
+    - source/roberts-shatir-1957
+    - source/king-ibn-shatir-bea
+  - id: q04
+    deck: quest
+    museum: person/al-tabari
+    records_read:
+    - data/person/al-tabari.yaml
+    - content/en/person/al-tabari.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: died in Baghdad 310 AH (923). ''History of the world year by year from Creation'' is not in the record (well established).'
+    suggested_fact: ''
+    record_sources:
+    - source/viaf-cluster-9854001
+    - source/kamil-ibn-al-athir
+    - source/fihrist-ibn-al-nadim
+    - source/muruj-al-dhahab
+  - id: q05
+    deck: quest
+    museum: person/ibn-jubayr-muhammad
+    records_read:
+    - data/person/ibn-jubayr-muhammad.yaml
+    - content/en/person/ibn-jubayr-muhammad.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Andalusian traveller of Valencia and Granada who made the Hajj (one translation: 579 AH). 1183 and the diary details are not in the record (he left in 578 AH, Feb 1183).'
+    suggested_fact: ''
+    record_sources:
+    - source/rihla-ibn-jubayr-1907
+    - source/nafh-tib-maqqari
+    - source/shadharat-dhahab
+    - source/wikidata-ibn-jubayr-muhammad
+  - id: q06
+    deck: quest
+    museum: place/sijilmasa
+    records_read:
+    - data/place/sijilmasa.yaml
+    - content/en/place/sijilmasa.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: 'Record: Sijilmasa is the caravan route to the Sudan; forty days from Sala and Takrur. Salt south and gold north is standard; ''about two months to the Niger'' is plausible but unsupported.'
+    suggested_fact: ''
+    record_sources:
+    - source/nuzhat-al-mushtaq-2002
+    - source/wikidata
+    - source/geonames-gazetteer
+    - source/nomisma
+  - id: q07
+    deck: quest
+    museum: place/aden
+    records_read:
+    - data/place/aden.yaml
+    - content/en/place/aden.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Aden a hub on Indian Ocean trade; no monsoon. The monsoon pattern (south-west in summer toward India, north-east in winter back) is textbook.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+    - source/sifat-jazirat-al-arab
+    - source/nomisma
+  - id: q08
+    deck: quest
+    museum: place/samarqand
+    records_read:
+    - data/place/samarqand.yaml
+    - content/en/place/samarqand.md
+    - data/building/madrasa-ulugh-beg-samarqand.yaml
+    - content/en/building/madrasa-ulugh-beg-samarqand.md
+    verdict: A
+    needs_attribution: false
+    note: 'building/madrasa-ulugh-beg-samarqand: built facing across Registan, 1417-1420 (820-823 AH), most ancient of the three; place/samarqand names the Registan.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/futuh-buldan-maarif-1407
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+  - id: q09
+    deck: quest
+    museum: person/ibn-asakir
+    records_read:
+    - data/person/ibn-asakir.yaml
+    - content/en/person/ibn-asakir.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: heard from about 1,300 shaykhs and eighty women; died 11 Rajab 571 (25 Jan 1176). ''More than eighty'' vs record ''eighty'': fine.'
+    suggested_fact: ''
+    record_sources:
+    - source/shadharat-dhahab
+    - source/kashf-zunun-furqan
+    - source/tarikh-islam-dhahabi
+    - source/encyclopaedia-of-islam-2
+  - id: q10
+    deck: quest
+    museum: concept/waqf
+    records_read:
+    - data/concept/waqf.yaml
+    - content/en/concept/waqf.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: Record is silent on the 1546 register. The Istanbul survey of 1546 showing about a third of waqfs founded by women is cited in Ottoman studies (Faroqhi, Yildirim).
+    suggested_fact: ''
+    record_sources:
+    - source/usul-iqtisad-islami-0660
+    - source/wikidata
+    - source/nazarat-mawdu-iyya-azhar
+    - source/assabile-ragheb-el-sergani
+  - id: q11
+    deck: quest
+    museum: person/al-shafii
+    records_read:
+    - data/person/al-shafii.yaml
+    - content/en/person/al-shafii.md
+    verdict: B
+    needs_attribution: true
+    note: 'Record: born 150/767, Gaza preferred by most biographers but Ashkelon or Yemen reported; orphaned and taken to Mecca; memorised the Qur''an young. ''By seven'' is not in the record. Gaza stated flatly.'
+    suggested_fact: Al-Shafi'i, born in 767 (most say Gaza) and raised by his widowed mother in Makkah, is said to have memorised the Qur'an by seven.
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/muruj-al-dhahab
+    - source/kashf-zunun-furqan
+    - source/assabile-omar-abdelkafy
+  - id: q12
+    deck: quest
+    museum: person/umm-al-darda-al-sughra
+    records_read:
+    - data/person/umm-al-darda-al-sughra.yaml
+    - content/en/person/umm-al-darda-al-sughra.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: jurist and hadith transmitter of Damascus; she prayed with Abd al-Malik at the Rock in Jerusalem. ''Taught law in mosques'' and ''Abd al-Malik among her students'' are not in the record text read.'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/alam-zirikli-dar-al-ilm-2002
+    - source/shadharat-dhahab
+  - id: q13
+    deck: quest
+    museum: person/al-shafii
+    records_read:
+    - data/person/al-shafii.yaml
+    - content/en/person/al-shafii.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record is about al-Shafi''i alone. Abu Hanifa b. 80/699, Malik c. 93/711, al-Shafi''i 150-204, Ibn Hanbal 164-241/855: span is correct. Neutral listing, no ranking.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-khulafa-minhaj-1434
+    - source/muruj-al-dhahab
+    - source/kashf-zunun-furqan
+    - source/assabile-omar-abdelkafy
+  - id: q14
+    deck: quest
+    museum: person/al-ghazali-abu-hamid
+    records_read:
+    - data/person/al-ghazali-abu-hamid.yaml
+    - content/en/person/al-ghazali-abu-hamid.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: left Baghdad Dhu al-Qi''da 488 AH (Nov 1095), then Damascus, Jerusalem, Hijaz; author of the Ihya.'
+    suggested_fact: ''
+    record_sources:
+    - source/kashf-zunun-furqan
+    - source/min-al-falsafa-al-yunaniyya-azhar
+    - source/assabile-tareq-al-suwaidan
+    - source/britannica-al-ghazali
+  - id: q15
+    deck: quest
+    museum: person/ibn-khaldun
+    records_read:
+    - data/person/ibn-khaldun.yaml
+    - content/en/person/ibn-khaldun.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: born Tunis 27 May 1332; Muqaddima completed mid-779 AH (1377) after five months.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/muqaddima-ibn-khaldun
+    - source/tarikh-ibn-khaldun-ibar
+    - source/mawsuat-a3lam-ulama-adaba
+  - id: q16
+    deck: quest
+    museum: person/ibn-rushd
+    records_read:
+    - data/person/ibn-rushd.yaml
+    - content/en/person/ibn-rushd.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Commentator of Aristotle, jurist, physician; died Marrakesh 9 Safar 595 (11 Dec 1198). ''Studied in Europe''s universities for centuries'' is not in the record (EI says famous in the medieval West).'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/min-al-falsafa-al-yunaniyya-azhar
+    - source/britannica-averroes
+    - source/bidaya-hallaq-v1
+  - id: q17
+    deck: quest
+    museum: place/qayrawan
+    records_read:
+    - data/place/qayrawan.yaml
+    - content/en/place/qayrawan.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: No museum record on the Blue Qur'an (a leaf is in object records as kufic-blue-quran-raqqada-fatir). 9th-10th century dating is the common range; origin (Kairouan, Cordoba or Baghdad) is debated; many leaves long in Kairouan is well attested.
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/futuh-buldan-maarif-1407
+    - source/ahsan-al-taqasim
+    - source/farghani-elements-astronomy
+  - id: q18
+    deck: quest
+    museum: person/al-sufi
+    records_read:
+    - data/person/al-sufi.yaml
+    - content/ar/person/al-sufi.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Person record is empty of detail. Al-Sufi (903-986), Book of Fixed Stars about 964, under Adud al-Dawla in Shiraz; Andromeda as a 'little cloud' is well established.
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+  - id: q19
+    deck: quest
+    museum: place/cairo
+    records_read:
+    - data/place/cairo.yaml
+    - content/en/place/cairo.md
+    - data/object/mosque-lamp-va-802.yaml
+    - content/en/object/mosque-lamp-va-802.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Card''s place/cairo is silent. Enamelled glass mosque lamps of the Mamluk period (V&A records mosque-lamp-va-802: Egypt c. 1360) carrying the patron''s name are well established; Damascus production is the usual attribution.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/geonames-gazetteer
+    - source/tarikh-khulafa-minhaj-1434
+    - source/ahsan-al-taqasim
+  - id: q20
+    deck: quest
+    museum: object/minbar-kutubiyya
+    records_read:
+    - data/object/minbar-kutubiyya.yaml
+    - content/en/object/minbar-kutubiyya.md
+    verdict: B
+    needs_attribution: false
+    note: 'object/minbar-kutubiyya: made in Cordoba, work began 1 Muharram 532 (19 Sept 1137). ''Carried in pieces'' and ''inlaid with wood and bone'' are not in the record (standard).'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/tei-epigraphie
+  - id: q21
+    deck: quest
+    museum: person/ibn-muqla
+    records_read:
+    - data/person/ibn-muqla.yaml
+    - content/en/person/ibn-muqla.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: vizier under al-Muqtadir, died 940 (edtf), credited with codifying the proportioned script. Ibn al-Bawwab refining it and Baghdad are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/kamil-ibn-al-athir
+    - source/tabari-tarikh-abu-al-fadl
+    - source/tarikh-khulafa-minhaj-1434
+  - id: q22
+    deck: quest
+    museum: work/al-fihrist
+    records_read:
+    - data/work/al-fihrist.yaml
+    - content/en/work/al-fihrist.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: catalogue of books in Arabic, with reports on authors, written to 377 AH (987). ''Bookseller'' is not in the record (standard).'
+    suggested_fact: ''
+    record_sources:
+    - source/fihrist-ibn-al-nadim
+    - source/fihrist-ibn-al-nadim-rahmaniyya-cairo
+  - id: q23
+    deck: quest
+    museum: person/al-khalil-ibn-ahmad
+    records_read:
+    - data/person/al-khalil-ibn-ahmad.yaml
+    - data/work/kitab-al-ayn.yaml
+    - content/en/work/kitab-al-ayn.md
+    verdict: B
+    needs_attribution: true
+    note: 'Record work/kitab-al-ayn: ''attributed to al-Khalil''; al-Layth''s part and the authorship controversy are recorded. Plain ''compiled'' needs attribution. Death c. 786 is not in the readable record.'
+    suggested_fact: Al-Khalil ibn Ahmad of Basra, who died about 786, is credited with the first Arabic dictionary and with working out the metres of Arabic poetry.
+    record_sources:
+    - source/al-aalam
+    - source/duha-islam
+    - source/dia-kitabul-ayn
+    - source/dia-halil-b-ahmed
+  - id: q24
+    deck: quest
+    museum: person/evliya-celebi
+    records_read:
+    - data/person/evliya-celebi.yaml
+    - content/en/person/evliya-celebi.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: born in Constantinople 1611 (Hammer), translator says forty-one years travelling, Seyahatname. ''1640'' and ''ten volumes'' are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/evliya-narrative-hammer-v1
+    - source/evliya-narrative-hammer-v2
+    - source/wikidata
+  - id: q25
+    deck: quest
+    museum: place/damascus
+    records_read:
+    - data/place/damascus.yaml
+    - content/en/place/damascus.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: Record (place/damascus) is silent. The Damascus Hajj caravan reaching Madinah in about forty days is the usual figure; mahmal/Hajj caravans from Cairo and Damascus are well attested.
+    suggested_fact: ''
+    record_sources:
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/rihla-ibn-battuta-1958
+  - id: q26
+    deck: quest
+    museum: concept/waqf
+    records_read:
+    - data/concept/waqf.yaml
+    - content/en/concept/waqf.md
+    verdict: A
+    needs_attribution: false
+    note: 'concept/waqf: ''waqfs must be perpetual''; schools, bridges, fountains, hospitals named.'
+    suggested_fact: ''
+    record_sources:
+    - source/usul-iqtisad-islami-0660
+    - source/wikidata
+    - source/nazarat-mawdu-iyya-azhar
+    - source/assabile-ragheb-el-sergani
+  - id: q27
+    deck: quest
+    museum: concept/zakat
+    records_read:
+    - data/concept/zakat.yaml
+    - content/en/concept/zakat.md
+    verdict: A
+    needs_attribution: false
+    note: 'concept/zakat: third pillar, fixed portion of defined wealth to recipients. ''Yearly'' is implied by the haul rule (not stated in the record).'
+    suggested_fact: ''
+    record_sources:
+    - source/min-qadaya-al-mal-wal-amal-azhar
+    - source/sallabi-ali-vol1
+    - source/tafsir-sharawi-khawatir-scan-pp-501-1000
+    - source/usul-iqtisad-islami-0660
+  - id: q28
+    deck: quest
+    museum: place/jerusalem
+    records_read:
+    - data/place/jerusalem.yaml
+    - content/en/place/jerusalem.md
+    verdict: B
+    needs_attribution: false
+    note: 'place/jerusalem (EI): soup kitchen founded by Süleyman''s wife Khurrem. 1552 and ''hundreds a day'' are not in the record (Haseki Sultan imaret, 1552, well attested).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+  - id: q29
+    deck: quest
+    museum: place/indonesia
+    records_read:
+    - data/place/indonesia.yaml
+    - content/en/place/indonesia.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record silent. About 1.9-2 billion Muslims, roughly a quarter of humanity (Pew 2020); Indonesia has the largest Muslim population. 'Today' dates it.
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/geonames-gazetteer
+  - id: q30
+    deck: quest
+    museum: building/al-azhar
+    records_read:
+    - data/building/al-azhar.yaml
+    - content/en/building/al-azhar.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: university under Ibn Killis 378 AH (988), principal religious university since the 18th century. ''More than a hundred countries'' is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/tarikh-islam-hasan-ibrahim
+    - source/encyclopaedia-of-islam-2
+    - source/yeomans-islamic-cairo-2006
+  - id: q31
+    deck: quest
+    museum: person/fazlur-rahman-khan
+    records_read:
+    - data/person/fazlur-rahman-khan.yaml
+    - content/en/person/fazlur-rahman-khan.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: bundled tube of the Sears Tower, 110 storeys, tallest 1973-1998; Dhaka birth is in the person record.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikipedia-fazlur-rahman-khan-en
+    - source/wikipedia-fazlur-rahman-khan-ar
+    - source/wikipedia-fazlur-rahman-khan-ur
+    - source/wikidata-fazlur-rahman-khan
+  - id: q32
+    deck: quest
+    museum: place/mostar
+    records_read:
+    - data/place/mostar.yaml
+    - content/en/place/mostar.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: built 1566 by Mimar Hayruddin, pupil of Sinan; destroyed in the 1990s conflict; rebuilt 2004. ''1993'' is not in the record (it is correct: 9 Nov 1993); reopened 2004 ok.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/geonames-gazetteer
+  - id: q33
+    deck: quest
+    museum: ''
+    records_read: []
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: No record. Sugar, cotton, coffee (via Turkish), lemon, saffron, syrup, tariff, magazine all come from Arabic words (sukkar, qutn, qahwa, laymun, za'faran, sharab, ta'rif, makhazin). Some came through Italian/French/Turkish, not directly by trade.
+    suggested_fact: ''
+    record_sources: []
+  - id: q34
+    deck: quest
+    museum: place/baghdad
+    records_read:
+    - data/place/baghdad.yaml
+    - content/en/place/baghdad.md
+    - data/group/banu-musa.yaml
+    - content/en/group/banu-musa.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: place/baghdad is silent. Banu Musa's Book of Ingenious Devices (c. 850) describes about 100 devices, including a self-trimming lamp; group/banu-musa exists. Suggest changing card museum id.
+    suggested_fact: ''
+    record_sources:
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/ahsan-al-taqasim
+  - id: q35
+    deck: quest
+    museum: ''
+    records_read:
+    - data/invention/sistan-vertical-axis-windmill.yaml
+    - content/en/invention/sistan-vertical-axis-windmill.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: true
+    note: 'invention/sistan-vertical-axis-windmill: earliest record al-Muqaddasi (c. 985), EI2 says wind-powered mills first appeared in Islamic Persia. ''By the ninth century'' is not supported by the record; al-Masudi (10th c.) reports earlier ones.'
+    suggested_fact: Windmills turning on upright shafts were grinding grain in Sistan, on the eastern edge of Persia, by the tenth century.
+    record_sources:
+    - source/muqaddasi-ahsan-taqasim-bga-1877
+    - source/encyclopaedia-of-islam-2
+    - source/wikipedia-windmill-en
+  - id: q36
+    deck: quest
+    museum: place/basra
+    records_read:
+    - data/place/basra.yaml
+    - content/en/place/basra.md
+    - data/invention/lustreware.yaml
+    - content/en/invention/lustreware.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/lustreware: lustre first on glass in Egypt, then Baghdad potters brought it to pottery at Samarra in the 9th century, tiles to Kairouan c. 862. Spread to Egypt, Syria, Persia, Spain is not in it. Card museum id place/basra is not the right record.'
+    suggested_fact: ''
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/wikidata
+  - id: l01
+    deck: luminary
+    museum: person/fatima-al-fihri
+    records_read:
+    - data/person/fatima-al-fihri.yaml
+    - content/en/person/fatima-al-fihri.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: inherited a fortune and set all of it aside for the mosque (Wikidata-based); died c. 880 (0880~). Fasting each day is not in the record. ''Is said to'' wording is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+  - id: l02
+    deck: luminary
+    museum: person/zubayda-bint-jafar
+    records_read:
+    - data/person/zubayda-bint-jafar.yaml
+    - content/en/person/zubayda-bint-jafar.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: died 831 (216 AH), channel to Mecca and wells in al-Mas''udi (spring of al-Mashash, 1.7 million dinars); ''died 831'' matches.'
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/muruj-al-dhahab
+    - source/alam-al-nisa-kahhala-risala-1984-v2
+    - source/assabile-tareq-al-suwaidan
+  - id: l03
+    deck: luminary
+    museum: person/karima-al-marwaziyya
+    records_read:
+    - data/person/karima-al-marwaziyya.yaml
+    - content/en/person/karima-al-marwaziyya.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Karima bint Ahmad, neighbour of the sanctuary at Mecca, narrated the Sahih from al-Kushmihani; died 1070 (463 AH). Place, role, dates match.'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/shadharat-dhahab
+    - source/muntazam-ibn-al-jawzi
+  - id: l04
+    deck: luminary
+    museum: person/zaynab-bint-al-kamal
+    records_read:
+    - data/person/zaynab-bint-al-kamal.yaml
+    - content/en/person/zaynab-bint-al-kamal.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: 646-740 AH (1248-1339), over ninety, many ijazat. ''Licences as an infant'' is not stated in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/alam-al-nisa-kahhala-risala-1984-v2
+    - source/openiti-corpus
+  - id: l05
+    deck: luminary
+    museum: ''
+    records_read:
+    - data/person/shahda-al-katiba.yaml
+    - content/en/person/shahda-al-katiba.md
+    verdict: A
+    needs_attribution: false
+    note: 'person/shahda-al-katiba (not the card''s null): Fakhr al-Nisa'' Shahda, d. c. 574 (1178~) aged over 90, Baghdad calligrapher and hadith teacher. Suggest adding museum id.'
+    suggested_fact: ''
+    record_sources:
+    - source/wafayat-ayan
+    - source/alam-al-nisa-kahhala-risala-1984-v2
+  - id: l06
+    deck: luminary
+    museum: ''
+    records_read:
+    - data/person/ala-al-din-al-samarqandi.yaml
+    - content/en/person/ala-al-din-al-samarqandi.md
+    verdict: B
+    needs_attribution: false
+    note: 'person/ala-al-din-al-samarqandi: his daughter Fatima studied law with him and was married to al-Kasani. Aleppo and legal opinions bearing her signature are not in the record (well attested, Ibn al-Adim/Ibn Abi''l-Wafa). Suggest card museum id.'
+    suggested_fact: ''
+    record_sources:
+    - source/badai-sanai-ilmiyya-v1
+    - source/al-aalam
+    - source/wikidata
+    - source/tdv-semerkandi-alaeddin
+  - id: l07
+    deck: luminary
+    museum: ''
+    records_read: []
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: No record. Dayfa Khatun, Ayyubid, regent of Aleppo for al-Nasir Yusuf II from 1236 until her death in 1242; built the Firdaws madrasa (1235-37), which survives.
+    suggested_fact: ''
+    record_sources: []
+  - id: l08
+    deck: luminary
+    museum: person/shajar-al-durr
+    records_read:
+    - data/person/shajar-al-durr.yaml
+    - content/en/person/shajar-al-durr.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: concealed Ayyub''s death in 647 AH during Louis IX''s crusade, raised to sultanate, sermon and coins in her name; Yeomans: the Franks were defeated. Died 1257 ok.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/shadharat-dhahab
+    - source/yeomans-islamic-cairo-2006
+  - id: l09
+    deck: luminary
+    museum: person/aisha-al-bauniyya
+    records_read:
+    - data/person/aisha-al-bauniyya.yaml
+    - content/en/person/aisha-al-bauniyya.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: 'Record: died 922/1516 in summary, edtf 1517; poet and jurist of Damascus. Qur''an memorised by eight is from her own writing (al-Ghazzi) and is not in the record. Record''s own death year differs (1516/1517).'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/alam-al-nisa-kahhala-risala-1984-v3
+    - source/wikidata
+  - id: l10
+    deck: luminary
+    museum: person/mihrimah-sultan
+    records_read:
+    - data/person/mihrimah-sultan.yaml
+    verdict: B
+    needs_attribution: false
+    note: 'Record (draft card): daughter of Süleyman, patron of her two Istanbul mosque complexes, 1522-1578. Sinan as architect and the sites Üsküdar and Edirnekapı are not in the record (well attested).'
+    suggested_fact: ''
+    record_sources:
+    - source/dawlat-uthmaniyya-salabi
+    - source/wikidata
+  - id: l11
+    deck: luminary
+    museum: person/jahanara-begum
+    records_read:
+    - data/person/jahanara-begum.yaml
+    - content/en/person/jahanara-begum.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: took the imperial seal in 1631 aged seventeen; funded madrasa at the Agra Jama Masjid (1648); Chandni Chowk caravanserai. ''Laid out the great market'' is not exact.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikipedia-jahanara-begum-en
+    - source/wikipedia-jahanara-begum-ar
+    - source/wikipedia-jahanara-begum-ur
+    - source/wikidata-jahanara-begum
+  - id: l12
+    deck: luminary
+    museum: person/nana-asmau
+    records_read:
+    - data/person/nana-asmau.yaml
+    - content/en/person/nana-asmau.md
+    verdict: D
+    needs_attribution: false
+    note: 'Record: ''more than sixty works in Arabic, Fula, Hausa and Tamacheq''. Fact says three languages.'
+    suggested_fact: Nana Asma'u of Sokoto wrote poems in Arabic, Fula, Hausa and Tamacheq and trained women teachers who carried lessons from village to village.
+    record_sources:
+    - source/wikipedia-nana-asmau-en
+    - source/wikipedia-nana-asmau-ar
+    - source/wikidata-nana-asmau
+    - source/nana-asmau-one-womans-jihad
+  - id: l13
+    deck: luminary
+    museum: person/al-biruni-muhammad-ibn-ahmad
+    records_read:
+    - data/person/al-biruni-muhammad-ibn-ahmad.yaml
+    - content/en/person/al-biruni-muhammad-ibn-ahmad.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: born 362/973 in Kath, taken to Ghazna 1017, d. 1051 (card says c. 1050). Latitude at seventeen is not in the record (from his own writing); Earth''s size is not in what was read.'
+    suggested_fact: ''
+    record_sources:
+    - source/mawsuat-a3lam-ulama-adaba
+    - source/kashf-zunun-furqan
+    - source/qanun-masudi-jundi-v1
+    - source/nallino-albatenii-opus-astronomicum
+  - id: l14
+    deck: luminary
+    museum: person/umar-khayyam
+    records_read:
+    - data/person/umar-khayyam.yaml
+    - content/en/person/umar-khayyam.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: cubic equations by conic intersections; Isfahan observing and calendar project under Malik Shah. 1079 is not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/mawsuat-a3lam-ulama-adaba
+    - source/sep-umar-khayyam
+    - source/tdv-omer-hayyam-unat
+    - source/khayyam-mactutor
+  - id: l15
+    deck: luminary
+    museum: person/ibn-al-nafis
+    records_read:
+    - data/person/ibn-al-nafis.yaml
+    - content/en/person/ibn-al-nafis.md
+    - data/invention/pulmonary-circulation.yaml
+    - content/en/invention/pulmonary-circulation.md
+    verdict: D
+    needs_attribution: false
+    note: 'Record: born ''1210~'' (about 607 AH; Ibn al-Imad suggests c. 603), died 1288 ok. Card says 1213. Record also supports chief physician at the Mansuri hospital and the right-ventricle-through-lungs commentary on the Canon; year 1242 not in it.'
+    suggested_fact: ''
+    record_sources:
+    - source/viaf-cluster-17316331
+    - source/shadharat-dhahab
+    - source/tarikh-islam-dhahabi
+    - source/encyclopaedia-of-islam-2
+  - id: l16
+    deck: luminary
+    museum: person/al-zahrawi
+    records_read:
+    - data/person/al-zahrawi.yaml
+    - content/en/person/al-zahrawi.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: author of al-Tasrif (c. 390/1000), final book with instrument drawings; died c. 1013. ''Some two hundred'' and ''of his own design'' are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/tdv-zehravi
+    - source/tdv-tasrif-zehravi
+    - source/alzahrawi-stones-abdelhalim-2003
+    - source/zahrawi-leclerc-chirurgie-1861
+  - id: l17
+    deck: luminary
+    museum: person/al-jazari-engineer
+    records_read:
+    - data/person/al-jazari-engineer.yaml
+    - content/en/person/al-jazari-engineer.md
+    verdict: D
+    needs_attribution: false
+    note: 'Record (TDV): book ''completed in 1205''; died 1206 ok. Fact says finished in 1206 (some sources give 602 AH = 1205-06).'
+    suggested_fact: Al-Jazari finished his book of ingenious devices in 1205; it describes water clocks, pumps and a crankshaft, with drawings for building each.
+    record_sources:
+    - source/tdv-cezeri
+    - source/met-elephant-clock-575123
+    - source/fstc-jazari-mechanical-genius
+    - source/smg-jazari-double-pump
+  - id: l18
+    deck: luminary
+    museum: person/ibn-al-shatir
+    records_read:
+    - data/person/ibn-al-shatir.yaml
+    - content/en/person/ibn-al-shatir.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: head timekeeper at the Umayyad Mosque, double-epicycle lunar model, Earth-centred. ''About 1350'' and the match with Copernicus are not in the record (the equivalence to Copernicus'' models is accepted in the history of astronomy).'
+    suggested_fact: ''
+    record_sources:
+    - source/kashf-zunun-furqan
+    - source/durar-kamina-jil-1993
+    - source/roberts-shatir-1957
+    - source/king-ibn-shatir-bea
+  - id: l19
+    deck: luminary
+    museum: ''
+    records_read:
+    - data/person/yaqut-al-mustasimi.yaml
+    - content/en/person/yaqut-al-mustasimi.md
+    verdict: B
+    needs_attribution: false
+    note: 'person/yaqut-al-mustasimi: al-Musta''sim''s mamluk, last head of the proportioned script school, d. 1298~. Practising through the siege is not in the record; ''reportedly'' is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/shadharat-dhahab
+    - source/blair-islamic-calligraphy-2006
+  - id: l20
+    deck: luminary
+    museum: person/ahmad-baba-al-timbukti
+    records_read:
+    - data/person/ahmad-baba-al-timbukti.yaml
+    - content/en/person/ahmad-baba-al-timbukti.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: born 1556, d. 1627, exiled to Marrakesh after the Sa''di conquest (record says 1000/1592), about fifty works. 1594 and ''1,600 volumes'' are not in the record; sources give 1593-94 for the deportation.'
+    suggested_fact: ''
+    record_sources:
+    - source/al-aalam
+    - source/encyclopaedia-of-islam-2
+    - source/wikidata
+  - id: l21
+    deck: luminary
+    museum: ''
+    records_read: []
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: No record. Ahmad ibn Majid, Julfar (Ras al-Khaimah) navigator, born c. 1432 per most reference works, about forty works, Kitab al-Fawa'id (1490). Death date uncertain (c. 1500 to c. 1510).
+    suggested_fact: ''
+    record_sources: []
+  - id: l22
+    deck: luminary
+    museum: person/abbas-ibn-firnas
+    records_read:
+    - data/person/abbas-ibn-firnas.yaml
+    - content/en/person/abbas-ibn-firnas.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: d. 274 AH (887), glass and a model of the heavens per al-Maqqari, flight accounts ''attributed'' with conflicting outcomes. Fact''s ''later writers say'' matches.'
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-islam-hasan-ibrahim
+    - source/nafh-tib-maqqari
+    - source/tdv-abbas-firnas-kirbiyik
+    - source/lienhard-firnas-1910
+  - id: l23
+    deck: luminary
+    museum: person/al-nawawi
+    records_read:
+    - data/person/al-nawawi.yaml
+    - content/en/person/al-nawawi.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: born Muharram 631 (Oct 1233), moved to Damascus 649/1251 (one passage says ''at nineteen'', another 649 AH = about 18); d. 1277 ok. The childhood anecdote is not in the record; ''is said to'' is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/ibn-rajab-jami-ulum-hikam
+    - source/shadharat-dhahab
+    - source/encyclopaedia-of-islam-2
+    - source/al-bidaya-wal-nihaya
+  - id: l24
+    deck: luminary
+    museum: person/ibn-hajar-al-asqalani
+    records_read:
+    - data/person/ibn-hajar-al-asqalani.yaml
+    - content/en/person/ibn-hajar-al-asqalani.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: born 773/1372, died 852/1449, orphaned (father died 777/1375, mother earlier). Memorised the Qur''an at nine and Fath al-Bari as ''the standard'' commentary are not in the record.'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/kashf-zunun-furqan
+    - source/tarikh-khulafa-minhaj-1434
+    - source/juha-nawadir-kubra-djuwaydi
+  - id: damascus
+    deck: charter
+    museum: place/damascus
+    records_read:
+    - data/place/damascus.yaml
+    - content/en/place/damascus.md
+    - data/building/umayyad-mosque.yaml
+    - content/en/building/umayyad-mosque.md
+    verdict: A
+    needs_attribution: false
+    note: 'building/umayyad-mosque: begun 87 AH (706), completed 96 AH (715); built in the old temple enclosure after St John''s church was pulled down. Landmark ''The Umayyad Mosque'' fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/rihla-ibn-battuta-1958
+  - id: aleppo
+    deck: charter
+    museum: place/aleppo
+    records_read:
+    - data/place/aleppo.yaml
+    - content/en/place/aleppo.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: Record gives Ghazi as al-Malik al-Zahir, first Ayyubid sultan title; no citadel gate or date. The gate-and-bridge complex is dated to about 1209-1211 by inscriptions, so 'about 1200' is loose. Landmark fits.
+    suggested_fact: Aleppo's citadel rises on a hill at the city's heart; its great gate and bridge were built by the Ayyubid ruler al-Zahir Ghazi about 1210.
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/geonames-gazetteer
+    - source/farghani-elements-astronomy
+    - source/nomisma
+  - id: konya
+    deck: charter
+    museum: place/konya
+    records_read:
+    - data/place/konya.yaml
+    - content/en/place/konya.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: capital of the Rum Seljuks from Mas''ud I, burial place of Rumi (d. 672/1273). That he taught there is not in the record (he did, as a jurist). Landmark Alaeddin Mosque not in record (Seljuk, 1220s).'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/juha-nawadir-kubra-djuwaydi
+    - source/encyclopaedia-of-islam-2
+    - source/idai-gazetteer
+  - id: bursa
+    deck: charter
+    museum: place/bursa
+    records_read:
+    - data/place/bursa.yaml
+    - content/en/place/bursa.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: taken 6 April 1326, main Ottoman capital until 1402. Grand Mosque (1396-99), twenty domes, wall calligraphy are not in the record (well established). Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/encyclopaedia-of-islam-2
+    - source/evliya-narrative-hammer-v2
+    - source/nomisma
+  - id: istanbul
+    deck: charter
+    museum: place/istanbul
+    records_read:
+    - data/place/istanbul.yaml
+    - content/en/place/istanbul.md
+    - data/building/sulaymaniyya-mosque.yaml
+    - content/en/building/sulaymaniyya-mosque.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: capital from 29 May 1453; Süleymaniye completed Oct 1557 (building record). Seven hills and Sinan are not in the place record. Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/nomisma
+    - source/idai-gazetteer
+    - source/encyclopaedia-of-islam-2
+  - id: kairouan
+    deck: charter
+    museum: place/qayrawan
+    records_read:
+    - data/place/qayrawan.yaml
+    - content/en/place/qayrawan.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: ''traditionally founded by Uqba ibn Nafi'' in 50/670''; Great Mosque took its form in the 9th century. 836 rebuilding and ''one of the oldest minarets'' not in record (well established). Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/umayyad-birth-to-fall-2006
+    - source/futuh-buldan-maarif-1407
+    - source/ahsan-al-taqasim
+    - source/farghani-elements-astronomy
+  - id: fez
+    deck: charter
+    museum: place/fes
+    records_read:
+    - data/place/fes.yaml
+    - content/en/place/fes.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record place/fes is silent on founding and the Qarawiyyin (building/qarawiyyin and person/fatima-al-fihri give 859). Idrisid founding 789-808, so 'about 800' fits. Calling it 'the oldest university' is attributed with 'often called' and the claim is contested.
+    suggested_fact: ''
+    record_sources:
+    - source/tarikh-ibn-khaldun-ibar
+    - source/mujam-al-buldan-sader-1995
+  - id: marrakesh
+    deck: charter
+    museum: place/marrakesh
+    records_read:
+    - data/place/marrakesh.yaml
+    - content/en/place/marrakesh.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: founded around 1070 by the Almoravids. Kutubiyya finished about 1195 and its influence on the Giralda and Hassan Tower are not in the record (well established). Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/wafayat-ayan
+    - source/tarikh-ibn-khaldun-ibar
+    - source/geonames-gazetteer
+    - source/nomisma
+  - id: cordoba
+    deck: charter
+    museum: place/cordoba
+    records_read:
+    - data/place/cordoba.yaml
+    - content/en/place/cordoba.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: capital of emirate and caliphate, Great Mosque. Begun 785 (786), about 850 surviving columns, double arches are well established.'
+    suggested_fact: ''
+    record_sources:
+    - source/nafh-tib-maqqari
+    - source/geonames-gazetteer
+    - source/futuh-buldan-maarif-1407
+    - source/wikidata
+  - id: seville
+    deck: charter
+    museum: place/seville
+    records_read:
+    - data/place/seville.yaml
+    - content/en/place/seville.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: major city, Almohad capital. Giralda built 1184-1198 as the Almohad minaret, with ramps wide enough for riders, well established.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/wikidata
+    - source/nomisma
+    - source/idai-gazetteer
+  - id: granada
+    deck: charter
+    museum: place/granada
+    records_read:
+    - data/place/granada.yaml
+    - content/en/place/granada.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Nasrid capital 635/1238 to 897/1492, seat of the Alhambra. Dates of building and plaster poems not in the place record. Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/wikidata
+    - source/nomisma
+    - source/idai-gazetteer
+  - id: timbuktu
+    deck: charter
+    museum: place/timbuktu
+    records_read:
+    - data/place/timbuktu.yaml
+    - content/en/place/timbuktu.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: Sankore and Djinguereber mosques, centre of learning, edge of the desert, near the Niger. Mud-brick is not stated but is correct.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/rihla-ibn-battuta-1958
+  - id: kano
+    deck: charter
+    museum: place/kano
+    records_read:
+    - data/place/kano.yaml
+    - content/en/place/kano.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: true
+    note: 'Record is a modern reference: ''no mention of it was found in the checked medieval Arabic geographic corpus''. Walled city, Kurmi market (Kano Chronicle: reign of Rumfa, 15th c.) and the caravan trade are well established but the market date is traditional. ''Great Mosque'' landmark in core.yaml: the present Central Mosque is 20th-century.'
+    suggested_fact: Kano, a walled Hausa city, traded leather, cloth and kola across the Sahara; its Kurmi market is traditionally dated to the fifteenth century.
+    record_sources:
+    - source/geonames-gazetteer
+    - source/wikidata
+  - id: alexandria
+    deck: charter
+    museum: place/alexandria
+    records_read:
+    - data/place/alexandria.yaml
+    - content/en/place/alexandria.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Pharos lighthouse among its features. Earthquakes of 1303 and 1323 brought it down; Ibn Jubayr (1183) and Ibn Battuta (1326) described it. Not in the record. Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/geonames-gazetteer
+    - source/farghani-elements-astronomy
+    - source/futuh-buldan-maarif-1407
+  - id: cairo
+    deck: charter
+    museum: place/cairo
+    records_read:
+    - data/place/cairo.yaml
+    - content/en/place/cairo.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Fatimids founded al-Qahira in 969 beside Fustat. ''Largest city of the Muslim world under the Mamluks'' is not in the record (generally accepted). Landmark Al-Azhar fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/geonames-gazetteer
+    - source/tarikh-khulafa-minhaj-1434
+    - source/ahsan-al-taqasim
+  - id: baghdad
+    deck: charter
+    museum: place/baghdad
+    records_read:
+    - data/place/baghdad.yaml
+    - content/en/place/baghdad.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Mustansiriyya founded 631/1233, among the most famous colleges. The four schools of law under one roof and the water clock are not in the record (well established). Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/ahsan-al-taqasim
+  - id: kufa
+    deck: charter
+    museum: place/kufa
+    records_read:
+    - data/place/kufa.yaml
+    - content/en/place/kufa.md
+    verdict: B
+    c_confidence: medium
+    needs_attribution: true
+    note: 'Record: founded 17 AH/638 by Sa''d; grammar school. Kufic is not in the record. Early Qur''ans are mostly Hijazi script; Kufic (8th-10th c.) is named for Kufa by tradition, which modern scholars question.'
+    suggested_fact: Kufa, founded about 638, is the source of the name Kufic, the angular script of many early Qur'an manuscripts.
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/bakr-umayyad-state-1134715
+  - id: basra
+    deck: charter
+    museum: place/basra
+    records_read:
+    - data/place/basra.yaml
+    - content/en/place/basra.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: camp set up by Utba ibn Ghazwan, 14 AH/635 in one passage and 17 AH/638 in another, so ''about 636'' is not the record''s date. Mirbad market and the Indian Ocean port role are not in the record. Landmark fits.'
+    suggested_fact: ''
+    record_sources:
+    - source/muntazam-ibn-al-jawzi
+    - source/geonames-gazetteer
+    - source/muruj-al-dhahab
+    - source/wikidata
+  - id: shiraz
+    deck: charter
+    museum: place/shiraz
+    records_read:
+    - data/place/shiraz.yaml
+    - content/en/place/shiraz.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: capital of Fars, founded or restored 74/693. The Atiq Friday mosque dates from 894 (Saffarid), so ''ninth century'' is right. Sa''di and Hafiz are standard.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/futuh-buldan-maarif-1407
+    - source/nuzhat-al-mushtaq-2002
+    - source/nomisma
+  - id: isfahan
+    deck: charter
+    museum: place/isfahan
+    records_read:
+    - data/place/isfahan.yaml
+    - content/en/place/isfahan.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Seljuk capital; old Friday mosque enlarged under Malikshah. The Nizam al-Mulk and Taj al-Mulk domes date from the 1080s and the mosque was rebuilt over about a thousand years; well established.'
+    suggested_fact: ''
+    record_sources:
+    - source/farghani-elements-astronomy
+    - source/nomisma
+    - source/idai-gazetteer
+    - source/encyclopaedia-of-islam-2
+  - id: nishapur
+    deck: charter
+    museum: place/nishapur
+    records_read:
+    - data/place/nishapur.yaml
+    - content/en/place/nishapur.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: most important of the four great cities of Khurasan; Imam Muslim buried there; Umar Khayyam a native (person record). Landmark Nizamiyya of Nishapur: event/nizamiyya-nishapur-founded-459.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+    - source/futuh-buldan-maarif-1407
+    - source/muruj-al-dhahab
+  - id: bukhara
+    deck: charter
+    museum: place/bukhara
+    records_read:
+    - data/place/bukhara.yaml
+    - content/en/place/bukhara.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Chingiz Khan took the city in 616/1220. The Kalan minaret (1127, about 46.5 m) and the tale that it spared the minaret are well known; ''is said to'' is right.'
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/ahsan-al-taqasim
+    - source/farghani-elements-astronomy
+    - source/mujam-al-buldan-yaqut
+  - id: samarkand
+    deck: charter
+    museum: place/samarqand
+    records_read:
+    - data/place/samarqand.yaml
+    - content/en/place/samarqand.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: Timur made it capital after about 771/1369. ''1370'' is the usual year; ''builders and craftsmen from across Asia'' is not in the record. Landmark fits (madrasa 1417-20, observatory c. 1420).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/futuh-buldan-maarif-1407
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+  - id: herat
+    deck: charter
+    museum: place/harat
+    records_read:
+    - data/place/harat.yaml
+    - content/en/place/harat.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: Record is thin (Khorasan city, conquest 30 AH). Timurid florescence in the 15th century is standard; the Friday Mosque dates from 1200 (Ghurid), with Timurid restorations.
+    suggested_fact: ''
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+    - source/wikidata
+    - source/nomisma
+  - id: lahore
+    deck: charter
+    museum: place/lahore
+    records_read:
+    - data/place/lahore.yaml
+    - content/en/place/lahore.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Badshahi Mosque of 1084/1673, Aurangzeb''s finest building. Capacity (tens of thousands) and ''long among the largest'' are not in the record (accepted: about 55,000, largest in the world until 1986).'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/encyclopaedia-of-islam-2
+  - id: delhi
+    deck: charter
+    museum: place/delhi
+    records_read:
+    - data/place/delhi.yaml
+    - content/en/place/delhi.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Qutb al-Din began the Qutb Minar. ''About 1199'', height and ''tallest brick minaret'' are not in the record (72.5 m, accepted).'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/rihla-ibn-battuta-khayriyya-1904
+    - source/wikidata
+    - source/nomisma
+  - id: agra
+    deck: charter
+    museum: place/agra
+    records_read:
+    - data/place/agra.yaml
+    - content/en/place/agra.md
+    - data/building/taj-mahal.yaml
+    - content/en/building/taj-mahal.md
+    verdict: A
+    needs_attribution: false
+    note: 'building/taj-mahal: built 1632-1653 for Mumtaz Mahal in Agra. ''Some twenty thousand workers'' is not in the record but is attributed (''are said to'').'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/encyclopaedia-of-islam-2
+    - source/wikidata
+    - source/nomisma
+  - id: tunis
+    deck: charter
+    museum: place/tunis
+    records_read:
+    - data/place/tunis.yaml
+    - content/en/place/tunis.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Tunis founded by Hassan ibn al-Nu''man; no Zaytuna entry. Aghlabid rebuilding of 864 and Ibn Khaldun''s study there are well established.'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/rihla-ibn-battuta-1958
+    - source/salabi-umayyad-state-2020
+    - source/umayyad-birth-to-fall-2006
+  - id: aden
+    deck: charter
+    museum: place/aden
+    records_read:
+    - data/place/aden.yaml
+    - content/en/place/aden.md
+    verdict: B
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: port on the Indian Ocean, a hub of maritime trade; al-Muqaddasi ''vestibule of China''. The extinct-volcano crater and rock-cut cisterns (the Tawila tanks) are not in the record (well established).'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+    - source/sifat-jazirat-al-arab
+    - source/nomisma
+  - id: kilwa
+    deck: charter
+    museum: place/kilwa
+    records_read:
+    - data/place/kilwa.yaml
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'Record: Swahili island city, medieval gold-trade centre, World Heritage. Sofala gold and Ibn Battuta''s visit (about 1331) are well established; he did admire the town.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/geonames-gazetteer
+  - id: malacca
+    deck: charter
+    museum: place/malacca
+    records_read:
+    - data/place/malacca.yaml
+    - content/en/place/malacca.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: 15th-century Sultanate of Malacca, a centre for the spread of Islam. The harbour linking China, India and Arabia is not in the record (accepted).'
+    suggested_fact: ''
+    record_sources:
+    - source/geonames-gazetteer
+    - source/wikidata
+  - id: makkah
+    deck: charter
+    museum: place/mecca
+    records_read:
+    - data/place/mecca.yaml
+    - content/en/place/mecca.md
+    verdict: A
+    needs_attribution: false
+    note: 'Record: most sacred city, birthplace of Muhammad, the Kaaba, the Hajj. The qibla is covered in the Kaaba record.'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/rihla-ibn-battuta-1958
+    - source/apd
+    - source/nomisma
+  - id: madinah
+    deck: charter
+    museum: place/medina
+    records_read:
+    - data/place/medina.yaml
+    - content/en/place/medina.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: the Prophet migrated there in 622; site of the Prophet''s Mosque. ''Second holiest mosque'' is not in the record (Sunni position).'
+    suggested_fact: ''
+    record_sources:
+    - source/bakr-umayyad-state-1134715
+    - source/samhudi-wafa-al-wafa
+    - source/sahih-al-bukhari
+    - source/wikidata
+  - id: jerusalem
+    deck: charter
+    museum: place/jerusalem
+    records_read:
+    - data/place/jerusalem.yaml
+    - content/en/place/jerusalem.md
+    verdict: B
+    needs_attribution: false
+    note: 'Record: ''in Islamic tradition the first qibla''; Dome of the Rock and al-Aqsa. ''Third holiest mosque'' is not in the record (Sunni position).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/farghani-elements-astronomy
+    - source/geonames-gazetteer
+    - source/ahsan-al-taqasim
+  - id: r01
+    deck: relief
+    museum: ''
+    records_read:
+    - data/event/mansuri-maristan-683.yaml
+    - content/en/event/mansuri-maristan-683.md
+    verdict: B
+    needs_attribution: false
+    note: 'event/mansuri-maristan-683: completed 683/1284 under Qalawun, endowed. Free treatment and money on leaving are not in the record (well attested by Ibn Battuta and al-Maqrizi).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+    - source/tarikh-islam-dhahabi
+    - source/shadharat-dhahab
+  - id: r02
+    deck: relief
+    museum: ''
+    records_read:
+    - data/invention/walid-bimaristan.yaml
+    - content/en/invention/walid-bimaristan.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/walid-bimaristan: Nur al-Din''s bimaristan in Damascus ''founded in 1154 with the ransom of a captured Frankish king''. Training physicians and the medical museum today are not in the record (well established).'
+    suggested_fact: ''
+    record_sources:
+    - source/khitat-maqrizi-1998
+    - source/bidaya-ilmiyya-v5
+    - source/tarikh-khulafa-minhaj-1434
+    - source/tdv-bimaristan
+  - id: r03
+    deck: relief
+    museum: ''
+    records_read:
+    - data/invention/caravanserai-network.yaml
+    - content/en/invention/caravanserai-network.md
+    verdict: B
+    needs_attribution: false
+    note: 'invention/caravanserai-network: khans free or cheap by waqf; well, oratory, sometimes bath. ''Three days'' welcome with food and fodder'' is not in the record (Seljuk sultanhans, well attested).'
+    suggested_fact: ''
+    record_sources:
+    - source/encyclopaedia-of-islam-2
+  - id: r04
+    deck: relief
+    museum: ''
+    records_read:
+    - data/event/earthquake-istanbul-bayezid.yaml
+    - content/en/event/earthquake-istanbul-bayezid.md
+    verdict: D
+    needs_attribution: false
+    note: 'event/earthquake-istanbul-bayezid: ''the sultan set 15,000 workers to rebuild''; no year, no ''within a year''. Fact says tens of thousands and a rebuilding within a year (1509 quake).'
+    suggested_fact: After a great earthquake wrecked much of Istanbul in 1509, Sultan Bayezid II set thousands of workers to rebuild the city.
+    record_sources:
+    - source/dawlat-uthmaniyya-salabi
+  - id: r05
+    deck: relief
+    museum: ''
+    records_read:
+    - data/invention/waqf.yaml
+    - content/en/invention/waqf.md
+    verdict: A
+    needs_attribution: false
+    note: 'invention/waqf (TDV): endowments for animals; small towers called ''Bird Palaces'' built for birds.'
+    suggested_fact: ''
+    record_sources:
+    - source/sahih-al-bukhari-bugha
+    - source/tdv-vakif
+    - source/wikimedia-commons
+  - id: r06
+    deck: relief
+    museum: ''
+    records_read: []
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: No record. The stork hospital of Fez (Leo Africanus; Sidi Frej, a Marinid maristan of 1286) is a local tradition. 'Is said to' is right.
+    suggested_fact: ''
+    record_sources: []
+  - id: r07
+    deck: relief
+    museum: ''
+    records_read:
+    - data/practice/zakat-al-fitr.yaml
+    - content/en/practice/zakat-al-fitr.md
+    verdict: A
+    needs_attribution: false
+    note: 'practice/zakat-al-fitr: a sa of dates or barley, paid before people go out to the festival prayer.'
+    suggested_fact: ''
+    record_sources:
+    - source/wikidata
+    - source/usul-iqtisad-islami-0660
+    - source/fiqh-mawsua-kuwaitiyya-noor-v3
+    - source/sahih-al-bukhari
+  - id: r08
+    deck: relief
+    museum: ''
+    records_read:
+    - data/place/al-khalil.yaml
+    - content/en/place/al-khalil.md
+    verdict: C
+    c_confidence: medium
+    needs_attribution: false
+    note: place/al-khalil does not mention the hospice. The Ibrahimi table (Simat al-Khalil) serving bread and lentil stew is well attested in travellers from the 12th century on.
+    suggested_fact: ''
+    record_sources:
+    - source/mujam-al-buldan-sader-1995
+    - source/nuzhat-al-mushtaq-2002
+    - source/umari-masalik-1924
+    - source/geonames-gazetteer
+  - id: r09
+    deck: relief
+    museum: ''
+    records_read:
+    - data/concept/sabil-kuttab.yaml
+    - content/en/concept/sabil-kuttab.md
+    verdict: A
+    needs_attribution: false
+    note: 'concept/sabil-kuttab: public drinking fountain below, Qur''an school above, in Cairo.'
+    suggested_fact: ''
+    record_sources:
+    - source/yeomans-islamic-cairo-2006
+  - id: r10
+    deck: relief
+    museum: ''
+    records_read:
+    - data/journey/darb-zubayda.yaml
+    - content/en/journey/darb-zubayda.md
+    verdict: B
+    needs_attribution: false
+    note: 'journey/darb-zubayda: Kufa to Mecca road with stations, pools, wells and pulpits at each halt. ''About a day''s march apart'' is not stated.'
+    suggested_fact: ''
+    record_sources:
+    - source/masalik-mamalik-ibn-khurdadhbih
+  - id: r11
+    deck: relief
+    museum: ''
+    records_read:
+    - data/concept/waqf.yaml
+    - content/en/concept/waqf.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'concept/waqf: public kitchens among the objects of waqf. Ottoman imaret feeding students, travellers and the poor is well established.'
+    suggested_fact: ''
+    record_sources:
+    - source/usul-iqtisad-islami-0660
+    - source/wikidata
+    - source/nazarat-mawdu-iyya-azhar
+    - source/assabile-ragheb-el-sergani
+  - id: r12
+    deck: relief
+    museum: ''
+    records_read:
+    - data/practice/sadaqa.yaml
+    - content/en/practice/sadaqa.md
+    verdict: A
+    needs_attribution: false
+    note: 'practice/sadaqa: a smile, a kind word and clearing harm from the path are charity. Hadith is al-Tirmidhi/Muslim; not typed here.'
+    suggested_fact: ''
+    record_sources:
+    - source/tanzil-quran
+    - source/fiqh-mawsua-kuwaitiyya-noor-v3
+    - source/assabile-omar-abdelkafy
+    - source/assabile-mustafa-hosny
+  - id: p01
+    deck: pact
+    museum: ''
+    records_read:
+    - data/concept/baqt.yaml
+    - content/en/concept/baqt.md
+    verdict: B
+    needs_attribution: false
+    note: 'concept/baqt: truce of about 360 ''heads'' (enslaved people) a year against food, not a poll tax. Fact says ''peace and trade'' and omits the slave tribute; about 652 and ''six centuries'' are not in the record. Hard topic: consider a tension card.'
+    suggested_fact: The Baqt, made about 652 between Muslim Egypt and Christian Nubia, kept the peace for some six centuries; it exchanged enslaved people for food.
+    record_sources:
+    - source/futuh-buldan-maarif-1407
+  - id: p02
+    deck: pact
+    museum: ''
+    records_read:
+    - data/person/tudmir.yaml
+    - content/en/person/tudmir.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: 'person/tudmir (death 743) read: no treaty text. Treaty of Tudmir 713 with Theodemir, towns, churches and property kept for tribute, is well attested.'
+    suggested_fact: ''
+    record_sources:
+    - source/nafh-tib-maqqari
+  - id: p03
+    deck: pact
+    museum: ''
+    records_read:
+    - data/person/charlemagne-malik-al-ifranj.yaml
+    - content/en/person/charlemagne-malik-al-ifranj.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: person/charlemagne-malik-al-ifranj read; no embassy details found. Embassies about 797-807, the elephant Abul-Abbas (802) and a water clock are in the Frankish annals; 'about 800' fits.
+    suggested_fact: ''
+    record_sources:
+    - source/muruj-al-dhahab
+  - id: p04
+    deck: pact
+    museum: ''
+    records_read: []
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: No record read. Treaty of Ramla, September 1192, Saladin and Richard I, Jerusalem stays Muslim, unarmed Christian pilgrims allowed, well established.
+    suggested_fact: ''
+    record_sources: []
+  - id: p05
+    deck: pact
+    museum: ''
+    records_read:
+    - data/person/frederick-ii.yaml
+    - content/en/person/frederick-ii.md
+    verdict: C
+    c_confidence: high
+    needs_attribution: false
+    note: person/frederick-ii read (al-Kamil correspondence). Treaty of Jaffa, February 1229, ten years, ceded Jerusalem to Frederick without battle; 'by negotiation' fits, but the treaty also handed Jerusalem to him, which the fact omits.
+    suggested_fact: ''
+    record_sources:
+    - source/wafayat-ayan
+  - id: p06
+    deck: pact
+    museum: ''
+    records_read:
+    - data/event/capitulations-941.yaml
+    - content/en/event/capitulations-941.md
+    verdict: D
+    needs_attribution: false
+    note: 'event/capitulations-941: ''In 941 AH / 1535 CE a treaty ... Franco-Ottoman Capitulations'' with Süleyman. Fact says 1569 (Selim II''s renewal, the first undisputed formal grant by some accounts).'
+    suggested_fact: In 1535 the Ottoman sultan Süleyman granted trading privileges to French merchants, an agreement renewed for more than two centuries.
+    record_sources:
+    - source/dawlat-uthmaniyya-salabi
+    - source/oxford-dictionary-of-islam
