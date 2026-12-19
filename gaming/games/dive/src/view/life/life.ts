@@ -26,11 +26,11 @@ const HUMPHEAD_READY: boolean = false;
 /** How many of each species may be alive at once, by tier. */
 // (Extreme draws the animals Ultra does: their number is the reef's, not the picture's)
 const CAPS: Record<string, Record<string, number>> = {
-  extreme: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40, banner: 40, bigeye: 160, barracuda: 120 },
-  ultra: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40, banner: 40, bigeye: 160, barracuda: 120 },
-  high: { anthias: 1400, chromis: 400, fusilier: 560, sergeant: 200, butterfly: 48, sohal: 26, parrot: 42, napoleon: 3, snapper: 320, angel: 8, trevally: 18, cleaner: 30, banner: 32, bigeye: 120, barracuda: 90 },
-  balanced: { anthias: 600, chromis: 220, fusilier: 300, sergeant: 110, butterfly: 28, sohal: 14, parrot: 24, napoleon: 2, snapper: 160, angel: 5, trevally: 10, cleaner: 16, banner: 18, bigeye: 60, barracuda: 50 },
-  low: { anthias: 280, chromis: 110, fusilier: 150, sergeant: 56, butterfly: 16, sohal: 8, parrot: 12, napoleon: 1, snapper: 80, angel: 3, trevally: 6, cleaner: 8, banner: 10, bigeye: 30, barracuda: 24 },
+  extreme: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40, banner: 40, bigeye: 160, barracuda: 120, flashlight: 160, needle: 60 },
+  ultra: { anthias: 1800, chromis: 520, fusilier: 720, sergeant: 260, butterfly: 60, sohal: 32, parrot: 56, napoleon: 4, snapper: 420, angel: 10, trevally: 24, cleaner: 40, banner: 40, bigeye: 160, barracuda: 120, flashlight: 160, needle: 60 },
+  high: { anthias: 1400, chromis: 400, fusilier: 560, sergeant: 200, butterfly: 48, sohal: 26, parrot: 42, napoleon: 3, snapper: 320, angel: 8, trevally: 18, cleaner: 30, banner: 32, bigeye: 120, barracuda: 90, flashlight: 120, needle: 45 },
+  balanced: { anthias: 600, chromis: 220, fusilier: 300, sergeant: 110, butterfly: 28, sohal: 14, parrot: 24, napoleon: 2, snapper: 160, angel: 5, trevally: 10, cleaner: 16, banner: 18, bigeye: 60, barracuda: 50, flashlight: 60, needle: 24 },
+  low: { anthias: 280, chromis: 110, fusilier: 150, sergeant: 56, butterfly: 16, sohal: 8, parrot: 12, napoleon: 1, snapper: 80, angel: 3, trevally: 6, cleaner: 8, banner: 10, bigeye: 30, barracuda: 24, flashlight: 30, needle: 12 },
 };
 /** Instances per level of detail: finest, middle, far. */
 const LEVELS: Record<string, [number, number, number]> = {
@@ -49,6 +49,8 @@ const LEVELS: Record<string, [number, number, number]> = {
   banner: [8, 20, 40],
   bigeye: [20, 60, 160],
   barracuda: [16, 50, 120],
+  flashlight: [20, 60, 160],
+  needle: [10, 30, 60],
 };
 /** Communities are made inside this distance and let go beyond the second. */
 const MAKE = 72;
@@ -83,7 +85,9 @@ interface Community {
  * top, the bluecheek butterflyfish of the upper slope; the bannerfish takes its place lower down; the bigeyes hang
  * about the deeper heads; and the barracuda stand off the deep slope.
  */
-export const DEPTHS = { chromis: -20, sergeant: -18, butterfly: -24, banner: -14, bigeye: -20, barracuda: -26 } as const;
+export const DEPTHS = { chromis: -20, sergeant: -18, butterfly: -24, banner: -14, bigeye: -20, barracuda: -26, flashlight: -44 } as const;
+/** The needlefish keep to the top of the water, whatever is under them: metres below the still surface. */
+export const SKIN = { least: 0.9, most: 1.9 } as const;
 
 /** True where a point is on the reef slope (the south sector), between two distances from the summit. */
 function inReef(x: number, z: number, r0: number, r1: number): boolean {
@@ -334,6 +338,21 @@ export class Life implements LifeLayer {
       const g = this.makeGroup("school", "barracuda", key, x, y, z, 7, Math.round(22 + 22 * rnd()), { dir: radial + Math.PI / 2 + (rnd() - 0.5) * 0.6, a: 14 + 8 * rnd(), b: 5 + 4 * rnd() });
       return g ? [g] : undefined;
     }, 34);
+    // flashlight fish: companies out over the deepest ground, where the sea is dark as night
+    lattice(46, 0x51a7, (x, z, rnd, key) => {
+      if (!inReef(x, z, 520, 820) || rnd() > 0.75) return undefined;
+      const floor = this.floorAt(x, z);
+      if (floor > DEPTHS.flashlight) return undefined;
+      const g = this.makeGroup("hang", "flashlight", key, x, floor + 1 + 1.5 * rnd(), z, 1.6 + rnd(), Math.round(8 + 10 * rnd()), { a: 0.7 });
+      return g ? [g] : undefined;
+    }, 46);
+    // needlefish: small companies in the top of the water, under the waves and the boats
+    lattice(120, 0x2e3d, (x, z, rnd, key) => {
+      if (!inReef(x, z, 300, 700) || rnd() > 0.8) return undefined;
+      const radial = Math.atan2(z, x);
+      const g = this.makeGroup("school", "needle", key, x, -(SKIN.least + (SKIN.most - SKIN.least) * rnd()), z, 4, Math.round(5 + 6 * rnd()), { dir: radial + Math.PI / 2 + (rnd() - 0.5) * 0.8, a: 16 + 10 * rnd(), b: 5 + 4 * rnd() });
+      return g ? [g] : undefined;
+    }, 50);
     // the humphead wrasse: a few over the whole reef, each with a wide round
     lattice(110, 0x3c3c, (x, z, rnd, key) => {
       // (held back from the sea: seen at a metre its body is still a box with scales in rows, and a great fish

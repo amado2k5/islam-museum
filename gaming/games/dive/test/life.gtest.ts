@@ -5,7 +5,7 @@ import { SURGE_PERIOD, curve, surge } from "../src/view/life/util";
 import { gillAt, outline, rayAt, rayOf } from "../src/view/life/fish";
 import { MANTA_EYE, mantaGeometry } from "../src/view/life/manta";
 import { finRayLine, hash1, scaleCell } from "../src/view/life/skin";
-import { DEPTHS } from "../src/view/life/life";
+import { DEPTHS, SKIN } from "../src/view/life/life";
 import { FISH } from "../src/view/life/species";
 import { TURTLE, TURTLE_EYE, TURTLE_HEAD, carapacePoint, dome, limbLength, outAt, rim, scuteAt, turtleEyeOut, turtleGeometry, underY } from "../src/view/life/turtle";
 
@@ -277,6 +277,18 @@ describe("the fishes by depth", () => {
     expect(DEPTHS.bigeye).toBeLessThan(DEPTHS.banner);
     expect(DEPTHS.barracuda).toBeLessThan(DEPTHS.bigeye);
     for (const d of Object.values(DEPTHS)) expect(d).toBeLessThan(-10);
+    // the flashlight fish is the deepest of all: out only where the sea is dark as night; the needlefish keep to the top
+    expect(DEPTHS.flashlight).toBeLessThan(DEPTHS.barracuda);
+    expect(DEPTHS.flashlight).toBeLessThan(-40);
+    expect(SKIN.least).toBeGreaterThan(0.5);
+    expect(SKIN.most).toBeLessThan(3);
+    const [flashlight, needle] = [FISH.flashlight!, FISH.needle!];
+    expect(flashlight.name).toContain("Photoblepharon steinitzi");
+    expect(needle.name).toContain("Tylosurus choram");
+    expect(flashlight.glow).toBeDefined();
+    expect(flashlight.length).toBeLessThan(0.15);
+    expect(needle.length).toBeGreaterThan(0.4);
+    for (const sp of Object.values(FISH)) if (sp.key !== "flashlight") expect(sp.glow).toBeUndefined();
   });
 
   it("has the three fishes of the deeper slope, each the size of its kind", () => {

@@ -175,6 +175,15 @@ export function fishMaterial(sp: FishSpecies, atlas: THREE.Texture, m: Medium): 
   const sky = openWater(m, depth, vec3(0, 1, 0));
   // a fin's membrane lets the water's light through it, coloured by the membrane
   const through = openWater(m, depth, view).mul(tex.rgb.mul(0.7).add(0.3)).mul(thin.mul(0.9).add(float(1).sub(body).mul(0.15)));
-  mat.emissiveNode = mirror.add(sky.mul(glint).mul(2.2)).add(through);
+  let own: V3 = mirror.add(sky.mul(glint).mul(2.2)).add(through);
+  if (sp.glow) {
+    // an organ of light: a bean of the body that shines by itself, as bright to the eye in the dark as in the dim
+    // (so it is divided by how far the eye has opened), and that the fish covers now and then
+    const g = sp.glow;
+    const bean = float(1).sub(smoothstep(0.7, 1, length(vec2(vBody.x.sub(g.t).div(g.long), vBody.y.sub(g.y).div(g.high))))).mul(body);
+    const blink = smoothstep(-0.9, -0.75, sin(m.time.mul(0.9).add(vBody.z.mul(37))));
+    own = own.add(vec3(g.colour[0], g.colour[1], g.colour[2]).mul(bean).mul(blink).mul(float(g.strength).div(m.open)));
+  }
+  mat.emissiveNode = own;
   return mat;
 }
