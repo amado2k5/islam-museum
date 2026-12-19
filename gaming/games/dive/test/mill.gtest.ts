@@ -10,7 +10,7 @@ import { COLOURS, REACH, onChart } from "../src/ui/radar";
 import { KEY as CHAMBER } from "../src/view/chamber/plan";
 import { BLOCK, KEY as WELL, SHAFT } from "../src/view/measure/plan";
 import { AIR, BODY, CURRENT, KEPT, PATH, SEA, STONE, asWind, carried, current, cutIn, drive, friction, lee, push, settled, shut, step, throat, tip, travel, weight } from "../src/view/mill/flow";
-import { BAY, DECK, DOOR, DOOR_APEX, DUSK, END_DOOR, END_DOOR_APEX, HOUSE, KEY, MILLS, PLAQUES, ROTOR, SLOT, SLOT_WIDE, STONES, TERRACE, floorOf, solidsOf, wing } from "../src/view/mill/plan";
+import { BAY, DECK, DOOR, DOOR_APEX, DUSK, END_DOOR, END_DOOR_APEX, HOUSE, KEY, MILLS, PLAQUES, ROTOR, SLOT, SLOT_WIDE, STEPS, STONES, TERRACE, WING_BROKEN, floorOf, solidsOf, wing } from "../src/view/mill/plan";
 import { KEY as WHEEL } from "../src/view/noria/plan";
 import { KEY as OBSERVATORY } from "../src/view/observatory/plan";
 
@@ -146,6 +146,26 @@ describe("the plan of the mill", () => {
     expect(inside(DOOR.x, 1.5, 0)).toBe(false);
     expect(inside(MILLS[0].x, 0.8, 0)).toBe(true);
     expect(STONES.r).toBeLessThan(STONES.bed);
+  });
+
+  it("stands on a stepped footing, and its broken wing still joins the house", () => {
+    // each step is wider and lower than the last, and is solid where it stands out
+    expect(STEPS[1].out).toBeGreaterThan(STEPS[0].out);
+    expect(STEPS[1].down).toBeGreaterThan(STEPS[0].down);
+    for (const s of STEPS) {
+      expect(inside(TERRACE.x1 + s.out - 0.1, -s.down - 0.2, 0)).toBe(true);
+      expect(inside(TERRACE.x1 + s.out - 0.1, -s.down + 0.2, 0)).toBe(false);
+      expect(floorOf(TERRACE.x1 + s.out - 0.1, 0)).toBeNull();
+    }
+    // the broken wing is lowest at its outer end and highest at the house, and never as high as a whole one
+    expect(WING_BROKEN[0]).toBeLessThan(WING_BROKEN[1]);
+    expect(WING_BROKEN[1]).toBeLessThan(WING_BROKEN[2]);
+    expect(WING_BROKEN[2]).toBeLessThan(DECK + HOUSE.high);
+    const g = wing(MILLS[1].x);
+    const at = (f: number) => [g.ax + (g.bx - g.ax) * f, g.az + (g.bz - g.az) * f] as const;
+    expect(inside(at(0.9)[0], WING_BROKEN[2] - 0.3, at(0.9)[1])).toBe(true);
+    expect(inside(at(0.1)[0], WING_BROKEN[2] - 0.3, at(0.1)[1])).toBe(false);
+    expect(inside(at(0.1)[0], WING_BROKEN[0] - 0.3, at(0.1)[1])).toBe(true);
   });
 
   it("gives a diver the terrace to swim over, and nothing outside it", () => {

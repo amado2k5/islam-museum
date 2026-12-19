@@ -21,7 +21,7 @@ import type { Medium } from "../optics";
 import { seeded } from "../reef/rocks";
 import { jar, lumpMaterial, rod, timberMaterial } from "../noria/noria";
 import { type G, type Laid, MORTAR, type N, archLine, archOut, band, box, finish, hash, join, sandMaterial, slab } from "../observatory/observatory";
-import { BAY, DECK, DOOR, DUSK, END_DOOR, HOUSE, MILLS, PLAQUES, ROTOR, SLOT, STONES, TERRACE, floorOf, solidsOf, wing } from "./plan";
+import { BAY, DECK, DOOR, DUSK, END_DOOR, HOUSE, MILLS, PLAQUES, ROTOR, SLOT, STONES, TERRACE, floorOf, solidsOf, wing, STEPS, WING_BROKEN } from "./plan";
 import { asWind, carried, current, settled, shut, step as turn, throat, tip, travel } from "./flow";
 
 const TAU = Math.PI * 2;
@@ -131,8 +131,8 @@ function boardsMaterial(): THREE.MeshStandardNodeMaterial {
   const pl = positionLocal as N;
   const grain = mx_fractal_noise_float(vec3(pl.x.mul(14), pl.y.mul(1.6), pl.z.mul(14)), 3, 2.2, 0.55).mul(0.5).add(0.5);
   const weed = smoothstep(0.1, 0.5, mx_fractal_noise_float(pl.mul(1.3).add(vec3(5.2, 1.1, 3.4)), 3, 2, 0.5));
-  let colour: N = mix(vec3(0.5, 0.44, 0.34), vec3(0.3, 0.25, 0.19), grain);
-  colour = mix(colour, vec3(0.2, 0.27, 0.17), weed.mul(0.55));
+  let colour: N = mix(vec3(0.66, 0.59, 0.46), vec3(0.4, 0.34, 0.26), grain);
+  colour = mix(colour, vec3(0.2, 0.27, 0.17), weed.mul(0.4));
   material.colorNode = colour;
   material.roughnessNode = float(0.9);
   material.metalnessNode = float(0);
@@ -199,6 +199,8 @@ export class WindMill {
     const wall: G[] = [];
     // ---- the terrace: its body, two courses that stand out, buttresses on the three downhill faces, a kerb
     wall.push(box(tw, T.skirt, td, 0, -T.skirt, tz));
+    // (its footing: two steps that stand out, so that it rises from the slope and is not a slab laid on it)
+    for (const s of STEPS) wall.push(box(tw + s.out * 2, T.skirt - s.down, td + s.out * 2, 0, -T.skirt, tz));
     for (const [yy, out, h] of [[-0.45, 0.22, 0.45], [-3.2, 0.12, 0.34]] as const) {
       wall.push(box(tw + out * 2, h, out + 0.02, 0, yy, T.z0 - out / 2), box(tw + out * 2, h, out + 0.02, 0, yy, T.z1 + out / 2), box(out + 0.02, h, td, T.x0 - out / 2, yy, tz), box(out + 0.02, h, td, T.x1 + out / 2, yy, tz));
     }
@@ -224,7 +226,10 @@ export class WindMill {
       wall.push(box(SLOT.from + BAY.wide / 2, mill.works ? H.high : H.high - 1.5, w, west0 + (SLOT.from + BAY.wide / 2) / 2, DECK, H.z1 - w / 2));
       const g = wing(mill.x);
       const long = Math.hypot(g.bx - g.ax, g.bz - g.az);
-      wall.push(box(SLOT.wing, mill.works ? top : 2.6, long, (g.ax + g.bx) / 2, 0, (g.az + g.bz) / 2, Math.atan2(g.bx - g.ax, g.bz - g.az)));
+      const slant = Math.atan2(g.bx - g.ax, g.bz - g.az);
+      if (mill.works) wall.push(box(SLOT.wing, top, long, (g.ax + g.bx) / 2, 0, (g.az + g.bz) / 2, slant));
+      // (the broken mill's wing still joins the house, and has lost more of its height the further out it runs)
+      else WING_BROKEN.forEach((high, k) => wall.push(box(SLOT.wing, high, long / 3 + 0.02, g.ax + ((g.bx - g.ax) * (k + 0.5)) / 3, 0, g.az + ((g.bz - g.az) * (k + 0.5)) / 3, slant)));
       wall.push(box(BAY.wide, 0.35, 0.4, mill.x, DECK, H.z0 + 0.2));
     });
     const last = MILLS[MILLS.length - 1]!;
@@ -239,7 +244,7 @@ export class WindMill {
     const bedY = STONES.plinth + 0.15;
     for (const mill of MILLS) still.push(new THREE.CylinderGeometry(STONES.bed, STONES.bed, 0.3, 44).translate(mill.x, bedY, 0));
     still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, STONES.thick, 44).rotateX(1.12).translate(MILLS[1].x + 0.25, 0.7, 1.28));
-    for (const [x, lean] of [[-5.3, 0.24], [-3.7, 0.3]] as const) still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, 0.24, 44).rotateX(Math.PI / 2 - lean).translate(x, 0.8, H.z0 - 0.36));
+    for (const [x, lean] of [[-5.3, 0.24], [-3.7, 0.3]] as const) still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, 0.24, 44).rotateX(Math.PI / 2 - lean).translate(x, 0.62, H.z0 - 0.36));
     add(still, stone, "mill-stones");
 
     // ---- timber that does not turn: the beam over each working wheel that holds its shaft's head, the fallen
@@ -253,7 +258,8 @@ export class WindMill {
         fixed.push(new THREE.CylinderGeometry(0.42, 0.1, 0.55, 4, 1, true).rotateY(Math.PI / 4).translate(mill.x - 0.5, 2.25, 0.32), rod([mill.x - 0.5, 1.98, 0.32], [mill.x - 0.2, 1.72, 0.12], 0.045, 6));
         for (const [dx, dz] of [[-0.78, 0.04], [-0.22, 0.6]] as const) fixed.push(rod([mill.x + dx, 2.5, dz], [mill.x + dx, H.room, dz], 0.025, 6));
       } else {
-        fixed.push(rod([mill.x - 2.0, DECK + 3.6, 0.5], [mill.x + 1.5, DECK + 0.2, -1.0], 0.15, 8));
+        // (its head beam has come down and lies across the bay's floor)
+        fixed.push(rod([mill.x - 1.7, DECK + 0.16, -1.2], [mill.x + 1.6, DECK + 0.16, -0.5], 0.15, 8));
       }
       fixed.push(box(SLOT.to - SLOT.from, 0.14, 0.2, mill.x + (SLOT.from + SLOT.to) / 2, DECK, H.z1 - 0.3));
     }
@@ -268,6 +274,7 @@ export class WindMill {
       wheel.position.set(mill.x, 0, 0);
       const parts: G[] = [];
       const vanes: G[] = [];
+      const collars: G[] = [];
       const shaftFrom = mill.works ? stoneY : DECK - 0.1;
       const shaftTo = mill.works ? top - 0.28 : DECK + 3.4;
       parts.push(new THREE.CylinderGeometry(ROTOR.hub, ROTOR.hub, shaftTo - shaftFrom, 14).translate(0, (shaftFrom + shaftTo) / 2, 0));
@@ -277,7 +284,7 @@ export class WindMill {
         if (!mill.works && k !== 0 && k !== 2) continue;
         const a = (k / ROTOR.vanes) * TAU;
         const vane: G[] = [];
-        for (const yy of [0.12, ROTOR.high * 0.5, ROTOR.high - 0.12]) vane.push(new THREE.BoxGeometry(ROTOR.r - ROTOR.hub * 0.5, 0.11, 0.11).translate((ROTOR.r + ROTOR.hub * 0.5) / 2, y0 + yy, 0));
+        for (const yy of [0.12, ROTOR.high * 0.5, ROTOR.high - 0.12]) vane.push(new THREE.BoxGeometry(ROTOR.r - ROTOR.hub * 0.5, 0.15, 0.15).translate((ROTOR.r + ROTOR.hub * 0.5) / 2, y0 + yy, 0));
         const boards = 7;
         for (let b = 0; b < boards; b++) {
           if (!mill.works && rnd() < 0.5) continue;
@@ -288,14 +295,17 @@ export class WindMill {
         for (const g of vane) parts.push(g.rotateY(a));
       }
       // (two collars on the shaft, and the iron that carries the upper stone)
-      for (const yy of [y0 - 0.1, y0 + ROTOR.high + 0.05]) if (yy < shaftTo) parts.push(new THREE.CylinderGeometry(ROTOR.hub + 0.07, ROTOR.hub + 0.07, 0.1, 14).translate(0, yy, 0));
+      // (collars on the shaft where the arms meet it and where it goes through the deck, so the eye follows one
+      // shaft from the wheel down to the stone)
+      for (const yy of [y0 + 0.12, y0 + ROTOR.high * 0.5, y0 + ROTOR.high - 0.12]) if (yy < shaftTo) collars.push(new THREE.CylinderGeometry(ROTOR.hub + 0.13, ROTOR.hub + 0.13, 0.24, 16).translate(0, yy, 0));
+      if (mill.works) collars.push(new THREE.CylinderGeometry(ROTOR.hub + 0.1, ROTOR.hub + 0.1, 0.14, 16).translate(0, H.room - 0.09, 0), new THREE.CylinderGeometry(ROTOR.hub + 0.1, ROTOR.hub + 0.1, 0.14, 16).translate(0, DECK + 0.09, 0));
       if (mill.works) parts.push(new THREE.BoxGeometry(1.0, 0.05, 0.12).translate(0, stoneY + STONES.thick / 2 + 0.025, 0), new THREE.BoxGeometry(0.12, 0.05, 0.6).translate(0, stoneY + STONES.thick / 2 + 0.025, 0));
       wheel.add(mesh(parts, timber, "mill-wheel-timber"));
-      if (vanes.length) wheel.add(mesh(vanes, boards, "mill-wheel-boards"));
+      if (vanes.length) wheel.add(mesh([...vanes, ...collars], boards, "mill-wheel-boards"));
+      else if (collars.length) wheel.add(mesh(collars, boards, "mill-wheel-boards"));
       if (mill.works) wheel.add(mesh([new THREE.CylinderGeometry(STONES.r, STONES.r, STONES.thick, 44).translate(0, stoneY, 0)], stone, "mill-upper-stone"));
       const turned = mill.works ? rnd() * TAU : 0.7;
       wheel.rotation.y = turned;
-      if (!mill.works) wheel.rotation.z = 0.06;
       this.group.add(wheel);
       this.mills.push({ x: mill.x, works: mill.works, wheel, rate: 0, turned, shut: 0 });
     }
@@ -335,18 +345,23 @@ export class WindMill {
       for (let i = 0; i < count; i++) {
         const [x, z] = [cx + (rnd() - 0.5) * 2 * sx, cz + (rnd() - 0.5) * 2 * sz];
         if (floorOf(x, z) === null) continue;
-        const [sw, sh, sd] = [(0.45 + rnd() * 0.5) * big, (0.3 + rnd() * 0.12) * big, (0.3 + rnd() * 0.3) * big];
-        fallen.push(lumpOf(sw, sh, sd).rotateX((rnd() - 0.5) * 1.3).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 1.3).translate(x, y + sh * 0.2 + rnd() * 0.25, z));
+        // (lengths of fallen brick courses: long, low and narrow, a few bricks each, and no two alike)
+        const [sw, sh, sd] = [(0.3 + rnd() * rnd() * 0.9) * big, (0.1 + rnd() * 0.2) * big, (0.16 + rnd() * 0.3) * big];
+        fallen.push(lumpOf(sw, sh, sd).rotateX((rnd() - 0.5) * 0.7).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.7).translate(x, y + sh * 0.25 + rnd() * rnd() * 0.3, z));
         if (y === 0 && rnd() < 0.8) heaps.push(heap(sw * (0.9 + rnd() * 0.5), 0.12 + rnd() * 0.1, sw * (0.8 + rnd() * 0.5), x, 0, z));
         if (y === 0 && sw > 0.75) this.lumps.push([x, sh, z]);
       }
     };
-    strew(20, -1.2, 5.2, 1.5, 1.6, 1);
-    strew(10, 0.2, -4.6, 1.8, 1.0, 0.9);
-    strew(7, 0, 0.2, 1.4, 1.6, 0.6, DECK);
-    strew(8, -10.6, 8.6, 1.4, 1.2, 0.8);
+    strew(46, -1.2, 5.2, 1.6, 1.7, 1);
+    strew(22, 0.2, -4.6, 1.9, 1.0, 0.9);
+    strew(16, 0, 0.2, 1.4, 1.6, 0.7, DECK);
+    strew(18, -10.6, 8.6, 1.5, 1.3, 0.9);
     add(fallen, lumpMaterial(m, BRICK.mul(0.95), 1.1), "mill-fallen");
     for (const [x, z] of [[9.6, 6.4], [-9.8, -6.4], [10.4, -7.2], [-3.2, 8.8], [8.4, -1.6], [-10.6, 1.4]] as const) drift(x, z, 1.0 + rnd() * 0.7, 0.15 + rnd() * 0.1);
+    // (sand along the kerbs and in the terrace's corners, so that its edge is not a ruled line; and banked about
+    // the two spare stones that lean by the wall, which have stood there long enough to be half buried)
+    for (const [x, z] of [[T.x0 + 1.0, -7.5], [T.x0 + 0.9, -1.5], [T.x0 + 1.1, 4.5], [T.x1 - 1.0, 8.6], [T.x1 - 0.9, 2.5], [T.x1 - 1.1, -3.5], [-8.5, T.z1 - 1.0], [-2.5, T.z1 - 0.8], [3.5, T.z1 - 1.0], [9.5, T.z1 - 0.9], [-9, T.z0 + 0.9], [-1.5, T.z0 + 1.0], [6.5, T.z0 + 0.9], [T.x0 + 1.4, T.z0 + 1.4], [T.x1 - 1.4, T.z0 + 1.4]] as const) drift(x, z, 1.1 + rnd() * 0.9, 0.2 + rnd() * 0.16);
+    heaps.push(heap(1.5, 0.42, 0.9, -5.3, 0, H.z0 - 0.75), heap(1.4, 0.38, 0.85, -3.7, 0, H.z0 - 0.8), heap(2.4, 0.2, 1.3, -4.5, 0, H.z0 - 1.3));
     // (and a little within the stones' room, in its eastern corners)
     heaps.push(heap(1.2, 0.15, 0.9, H.x1 - w - 0.9, 0, H.z1 - w - 0.8), heap(1.0, 0.12, 1.0, H.x1 - w - 0.8, 0, H.z0 + w + 0.9));
     add(heaps, sandMaterial(m), "mill-sand");
@@ -354,7 +369,7 @@ export class WindMill {
     // ---- the stream: specks of what hangs in the water, carried by it (flow.ts)
     const streak = new THREE.MeshBasicNodeMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
     streak.colorNode = vec3(0.45, 0.66, 0.72);
-    streak.opacityNode = float(0.22);
+    streak.opacityNode = float(0.34);
     const count = SPECKS * MILLS.length;
     this.specks = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), streak, count);
     this.specks.name = "mill-stream";
@@ -391,7 +406,7 @@ export class WindMill {
       for (let i = 0; i < SPECKS; i++) {
         const n = (k * SPECKS + i) * 3;
         carried(this.seeds[n]!, this.seeds[n + 1]!, this.seeds[n + 2]!, gone, mill.x, p);
-        const size = 0.007 * p[4]!;
+        const size = 0.009 * p[4]!;
         e[0] = e[5] = size;
         // (drawn out along the stream by its speed, as a thing moving is seen)
         e[10] = size * (2 + 9 * p[3]! * (u / 0.7));

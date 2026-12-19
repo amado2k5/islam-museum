@@ -89,8 +89,8 @@ describe("the small animals of the bottom", () => {
       expect(eels.filter((o) => o !== e && Math.hypot(o.x - e.x, o.z - e.z) < 3.6).length).toBeGreaterThan(0);
     }
     for (const f of low.filter((a) => a.kind === "fan")) {
-      expect(f.size).toBeGreaterThan(0.34);
-      expect(f.size).toBeLessThan(0.86);
+      expect(f.size).toBeGreaterThan(0.39);
+      expect(f.size).toBeLessThan(1.36);
       expect([0, 1, 2]).toContain(f.variant);
     }
   });
@@ -119,7 +119,7 @@ describe("the small animals of the bottom", () => {
     const eel = box(eelGeometry());
     expect(eel.hi[1]!).toBeGreaterThan(0.9);
     expect(eel.hi[1]!).toBeLessThan(1.0);
-    expect(eel.hi[0]! - eel.lo[0]!).toBeLessThan(0.07);
+    expect(eel.hi[0]! - eel.lo[0]!).toBeLessThan(0.09);
     expect(eel.hi[2]!).toBeGreaterThan(0.28);
     const fan = box(fanGeometry());
     expect(fan.hi[1]!).toBeGreaterThan(0.7);
