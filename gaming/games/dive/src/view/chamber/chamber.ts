@@ -62,7 +62,7 @@ function walling(m: Medium): THREE.MeshStandardNodeMaterial {
   // ---- inside the room: plaster on the walls and under the roof, fallen away in patches near the floor
   const w = ROOM.wall - 0.05;
   const within = step(ROOM.x0 + w, pl.x).mul(float(1).sub(step(ROOM.x1 - w, pl.x))).mul(float(1).sub(step(ROOM.z1 - w, abs(pl.z)))).mul(step(0.02, y)).mul(float(1).sub(step(ROOM.high + 0.02, y)));
-  const lost = smoothstep(0.5, 0.62, mx_fractal_noise_float(pl.mul(0.8).add(vec3(1.7, 0, 4.2)), 3, 2, 0.5).mul(0.5).add(0.5).add(smoothstep(1.6, 0.0, y).mul(0.28)));
+  const lost = smoothstep(0.62, 0.72, mx_fractal_noise_float(pl.mul(0.8).add(vec3(1.7, 0, 4.2)), 3, 2, 0.5).mul(0.5).add(0.5).add(smoothstep(1.6, 0.0, y).mul(0.28)));
   const plastered = within.mul(float(1).sub(lost));
   const plaster = PLASTER.mul(mix(float(0.86), float(1.04), mx_noise_float(pl.mul(2.3)).mul(0.5).add(0.5)));
   // ---- what looks up is paving: flags, and sand in drifts
@@ -79,7 +79,7 @@ function walling(m: Medium): THREE.MeshStandardNodeMaterial {
     height: mix(mix(float(1).sub(joint).mul(0.014).add(worn.mul(0.005)), float(0.016), plastered), float(1).sub(flag).mul(0.006), top),
   };
   // (the sea has touched the plaster within less than the stone without)
-  return finish(m, laid, y, mix(float(0.9), float(0.45), within));
+  return finish(m, laid, y, mix(float(0.9), float(0.1), within));
 }
 
 /** A straight tube from one point to another, of one radius at its start and another at its end, open at both. */
@@ -168,6 +168,12 @@ export class DarkChamber {
       marble.push(box(t, o - i, o * 2, x, HOLE.y + i, 0), box(t, o - i, o * 2, x, HOLE.y - o, 0), box(t, i * 2, o - i, x, HOLE.y - i, -(i + (o - i) / 2)), box(t, i * 2, o - i, x, HOLE.y - i, i + (o - i) / 2));
     }
     marble.push(box(BENCH.wide + 0.6, 0.25, BENCH.z1 - BENCH.z0 + 0.5, BENCH.x, 0, 0), box(BENCH.wide, BENCH.high - 0.25, BENCH.z1 - BENCH.z0, BENCH.x, 0.25, 0));
+    // (a pier under each lamp, each of its own height, so the row climbs like a stair: after a review of
+    // 19 December 2026, in place of tall thin stands that read as garden lamps)
+    for (const l of LAMPS) {
+      const top = l.y - LAMP.foot;
+      marble.push(box(LAMP.pier * 2, top - BENCH.high - 0.08, LAMP.pier * 2, LAMP.x, BENCH.high, l.z), box(LAMP.pier * 2 + 0.12, 0.08, LAMP.pier * 2 + 0.12, LAMP.x, top - 0.08, l.z));
+    }
     // (the table within, against the southern wall east of the door, clear of every light)
     marble.push(box(1.3, 0.08, 0.6, -5.0, 0.72, 3.3), box(0.12, 0.72, 0.5, -5.5, 0, 3.3), box(0.12, 0.72, 0.5, -4.5, 0, 3.3));
     const shaft = PORTICO.high - 0.25 - 0.5;
@@ -177,17 +183,19 @@ export class DarkChamber {
       if (PORTICO.stands[i]) {
         marble.push(new THREE.CylinderGeometry(PORTICO.r * 0.88, PORTICO.r, shaft, 20).translate(x, 0.25 + shaft / 2, PORTICO.z), new THREE.CylinderGeometry(0.46, PORTICO.r * 0.9, 0.32, 20).translate(x, 0.25 + shaft + 0.16, PORTICO.z), box(1.0, 0.18, 1.0, x, 0.25 + shaft + 0.32, PORTICO.z));
       } else {
-        // (a stump, and the rest of it lying in drums where it fell, toward the south)
+        // (a stump, and the rest of it lying in drums where it fell: along the portico, clear of the lamps' bench)
         marble.push(new THREE.CylinderGeometry(PORTICO.r * 0.97, PORTICO.r, 0.55, 20).translate(x, 0.25 + 0.275, PORTICO.z));
-        let far = 1.3 + rnd() * 0.5;
+        const to = i === 1 ? 1 : -1;
+        const dz = PORTICO.z + (i === 1 ? 1.05 : 2.15);
+        let far = 0.9 + rnd() * 0.4;
         for (let k = 0; k < 3; k++) {
-          const long = 0.8 + rnd() * 0.5;
-          const [dx, dz] = [x + (rnd() - 0.5) * 1.6, PORTICO.z + far + long / 2];
-          drums.push(new THREE.CylinderGeometry(PORTICO.r * 0.9, PORTICO.r * 0.94, long, 18).rotateX(Math.PI / 2).rotateY((rnd() - 0.5) * 1.1).translate(dx, PORTICO.r * 0.8, dz));
+          const long = 0.7 + rnd() * 0.4;
+          const dx = x + to * (far + long / 2);
+          drums.push(new THREE.CylinderGeometry(PORTICO.r * 0.9, PORTICO.r * 0.94, long, 18).rotateZ(Math.PI / 2).rotateY((rnd() - 0.5) * 0.5).translate(dx, PORTICO.r * 0.8, dz + (rnd() - 0.5) * 0.3));
           this.lumps.push([dx, PORTICO.r * 1.7, dz]);
-          far += long + 0.25 + rnd() * 0.5;
+          far += long + 0.2 + rnd() * 0.3;
         }
-        drums.push(new THREE.CylinderGeometry(0.46, PORTICO.r * 0.9, 0.32, 20).rotateZ(1.2 + rnd() * 0.5).rotateY(rnd() * TAU).translate(x + 0.9, 0.24, PORTICO.z + far + 0.3));
+        drums.push(new THREE.CylinderGeometry(0.46, PORTICO.r * 0.9, 0.32, 20).rotateZ(1.2 + rnd() * 0.5).rotateY(rnd() * TAU).translate(x + to * (far + 0.5), 0.24, dz + 0.4));
       }
     });
     add([...marble, ...drums], marbleMaterial(m, false), "chamber-marble");
@@ -195,8 +203,8 @@ export class DarkChamber {
     // ---- brass: each lamp's stand and cup, and on the table within a rule and a square
     const metal: G[] = [];
     for (const l of LAMPS) {
-      metal.push(rod([LAMP.x, BENCH.high, l.z], [LAMP.x, l.y - 0.19, l.z], 0.018, 10), new THREE.CylinderGeometry(0.09, 0.11, 0.05, 16).translate(LAMP.x, BENCH.high + 0.025, l.z), new THREE.CylinderGeometry(0.085, 0.03, 0.1, 16).translate(LAMP.x, l.y - 0.14, l.z), new THREE.CylinderGeometry(0.035, 0.05, 0.05, 12).translate(LAMP.x, l.y + LAMP.r + 0.015, l.z), new THREE.TorusGeometry(0.022, 0.006, 6, 12).translate(LAMP.x, l.y + LAMP.r + 0.06, l.z));
-      for (const yy of [BENCH.high + 0.22, (BENCH.high + l.y) / 2]) metal.push(new THREE.SphereGeometry(0.035, 10, 8).scale(1, 0.6, 1).translate(LAMP.x, yy, l.z));
+      const top = l.y - LAMP.foot;
+      metal.push(new THREE.CylinderGeometry(0.1, 0.13, 0.05, 18).translate(LAMP.x, top + 0.025, l.z), new THREE.CylinderGeometry(0.03, 0.06, 0.06, 14).translate(LAMP.x, top + 0.08, l.z), new THREE.CylinderGeometry(0.085, 0.03, 0.1, 16).translate(LAMP.x, l.y - 0.14, l.z), new THREE.CylinderGeometry(0.035, 0.05, 0.05, 12).translate(LAMP.x, l.y + LAMP.r + 0.015, l.z), new THREE.TorusGeometry(0.022, 0.006, 6, 12).translate(LAMP.x, l.y + LAMP.r + 0.06, l.z));
     }
     metal.push(box(0.9, 0.012, 0.05, -5.0, 0.8, 3.2), box(0.34, 0.012, 0.04, -5.25, 0.8, 3.42), box(0.04, 0.012, 0.26, -5.4, 0.8, 3.33));
     add(metal, brass(m, undefined, undefined, 0.6), "chamber-brass");
@@ -224,16 +232,25 @@ export class DarkChamber {
       glow.opacityNode = pow(facing, 3).mul(0.34);
       add([new THREE.SphereGeometry(LAMP.r * 3.6, 20, 14).translate(lamp[0], lamp[1], lamp[2])], glow, "chamber-lamp-glow", false).renderOrder = 5;
       // (the shafts are seen because the sea is never quite clear: the light catches what hangs in the water)
-      const shaftOf = additive();
-      shaftOf.colorNode = colour.mul(level);
-      shaftOf.opacityNode = pow(facing, 1.6).mul(0.085);
       const far = edge(HOLE.half, LAMP.r, s.t);
-      add([tube(lamp, hole, LAMP.r * 0.9, HOLE.half), tube(hole, onWall, HOLE.half, far * 0.82)], shaftOf, "chamber-light-shaft", false).renderOrder = 5;
+      const shaftOf = (much: number): THREE.MeshBasicNodeMaterial => {
+        const material = additive();
+        material.colorNode = colour.mul(level);
+        material.opacityNode = pow(facing, 1.6).mul(much);
+        return material;
+      };
+      add([tube(lamp, hole, LAMP.r * 0.9, HOLE.half)], shaftOf(0.085), "chamber-light-shaft", false).renderOrder = 5;
+      // (within, the shaft is fainter and no wider than the patch's wholly lit heart, so it does not wash over the
+      // room: after a review of 19 December 2026)
+      add([tube(hole, onWall, HOLE.half * 0.9, Math.max(HOLE.half, core(HOLE.half, LAMP.r, s.t)) * 1.1)], shaftOf(0.04), "chamber-light-shaft-within", false).renderOrder = 5;
       const patch = additive();
-      const from = length(vec2((positionLocal as N).y.sub(s.y), (positionLocal as N).z.sub(s.z))).div(far);
-      patch.colorNode = colour.mul(level).mul(strength(path(lamp, onWall)) / best);
-      patch.opacityNode = float(1).sub(smoothstep(core(HOLE.half, LAMP.r, s.t) / far, 1, from)).mul(0.85);
-      add([new THREE.CircleGeometry(far, 48).rotateY(Math.PI / 2).translate(SCREEN + 0.02, s.y, s.z)], patch, "chamber-light-patch", false).renderOrder = 5;
+      // (the hole is square and the lamp round, so the patch is a square with round corners: wholly lit within the
+      // square of half-side `core`, and fading by how far a place is outside it: rays.ts `share`)
+      const heart = core(HOLE.half, LAMP.r, s.t);
+      const out = length(max(abs(vec2((positionLocal as N).y.sub(s.y), (positionLocal as N).z.sub(s.z))).sub(heart), 0));
+      patch.colorNode = colour.mul(level).mul((strength(path(lamp, onWall)) / best) * 1.7);
+      patch.opacityNode = float(1).sub(smoothstep(0, far - heart, out)).mul(0.95);
+      add([new THREE.PlaneGeometry(far * 2, far * 2).rotateY(Math.PI / 2).translate(SCREEN + 0.02, s.y, s.z)], patch, "chamber-light-patch", false).renderOrder = 5;
     }
 
     // ---- what fell: the parapet's corner and stones of the kerb; sand in heaps that thin to nothing

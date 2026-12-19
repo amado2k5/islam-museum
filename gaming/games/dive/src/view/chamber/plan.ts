@@ -37,14 +37,17 @@ export const HOLE = { x: ROOM.x1 - ROOM.wall / 2, y: 2.4, z: 0, half: 0.12 } as 
 export const SCREEN = ROOM.x0 + ROOM.wall;
 /** The bench the lamps stand on, east of the room. */
 export const BENCH = { x: 4.2, wide: 1.0, z0: -3.1, z1: 3.1, high: 0.9 } as const;
-/** The lamps: glass globes of radius `r` on stands of different heights, in a row north to south; each its own colour. */
-export const LAMP = { x: BENCH.x, r: 0.11 } as const;
+/**
+ * The lamps: glass globes of radius `r`, in a row north to south, each its own colour, each on a marble pier of its
+ * own height (`pier` from its middle to a side), so that the row climbs like a stair.
+ */
+export const LAMP = { x: BENCH.x, r: 0.11, pier: 0.22, foot: 0.3 } as const;
 export const LAMPS = [
-  { y: 1.5, z: -2.4, colour: [1.0, 0.7, 0.28] },
-  { y: 1.95, z: -1.2, colour: [0.42, 1.0, 0.5] },
+  { y: 1.8, z: -2.4, colour: [1.0, 0.7, 0.28] },
+  { y: 2.1, z: -1.2, colour: [0.42, 1.0, 0.5] },
   { y: 2.4, z: 0, colour: [1.0, 0.96, 0.86] },
-  { y: 2.85, z: 1.2, colour: [0.25, 0.5, 1.0] },
-  { y: 3.3, z: 2.4, colour: [1.0, 0.42, 0.55] },
+  { y: 2.7, z: 1.2, colour: [0.25, 0.5, 1.0] },
+  { y: 3.0, z: 2.4, colour: [1.0, 0.42, 0.55] },
 ] as const;
 /** The portico along the terrace's northern edge: four columns, of which the second and fourth have fallen. */
 export const PORTICO = { z: -7.3, xs: [1.5, 4.5, 7.5, 10.5], r: 0.32, high: 4.2, stands: [true, false, true, false] } as const;
@@ -72,8 +75,9 @@ export function solidsOf(): Solid[] {
   wall(DOOR.x - DOOR.half, DOOR.x + DOOR.half, R.z1 - w, R.z1, DOOR_APEX + 0.1, R.high);
   // its roof and parapet
   wall(R.x0, R.x1, R.z0, R.z1, R.high, R.high + R.roof + R.parapet);
-  // the lamps' bench (the lamps on their thin stands are left open: a diver can swim before each)
+  // the lamps' bench and the pier under each lamp (the water before each lamp is open: a diver can swim there)
   wall(BENCH.x - BENCH.wide / 2, BENCH.x + BENCH.wide / 2, BENCH.z0, BENCH.z1, 0, BENCH.high);
+  for (const l of LAMPS) wall(LAMP.x - LAMP.pier, LAMP.x + LAMP.pier, l.z - LAMP.pier, l.z + LAMP.pier, BENCH.high, l.y - LAMP.foot);
   // the portico's columns: the standing to their height, the fallen as stumps
   PORTICO.xs.forEach((x, i) => wall(x - 0.4, x + 0.4, PORTICO.z - 0.4, PORTICO.z + 0.4, 0, PORTICO.stands[i] ? PORTICO.high + 0.5 : 0.9));
   return out;

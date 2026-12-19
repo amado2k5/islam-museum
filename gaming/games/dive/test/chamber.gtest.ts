@@ -8,7 +8,7 @@ import { ARRIVAL } from "../src/arrival";
 import { baseHeight, sectorOf } from "../src/data/terrain";
 import { COLOURS, REACH, onChart } from "../src/ui/radar";
 import { BENCH, DOOR, DOOR_APEX, DUSK, HOLE, KEY, LAMP, LAMPS, PLAQUES, PORTICO, ROOM, SCREEN, TERRACE, floorOf, solidsOf } from "../src/view/chamber/plan";
-import { ABSORBED, type P3, apart, core, edge, lit, spot, strength } from "../src/view/chamber/rays";
+import { ABSORBED, type P3, apart, core, edge, lit, share, spot, strength } from "../src/view/chamber/rays";
 import { BLOCK, KEY as WELL, SHAFT } from "../src/view/measure/plan";
 import { KEY as WHEEL } from "../src/view/noria/plan";
 import { KEY as OBSERVATORY } from "../src/view/observatory/plan";
@@ -118,7 +118,9 @@ describe("the plan of the dark chamber", () => {
     expect(new Set(LAMPS.map((l) => l.y)).size).toBe(5);
     expect(new Set(LAMPS.map((l) => l.z)).size).toBe(5);
     for (const l of LAMPS) {
-      expect(l.y - LAMP.r).toBeGreaterThan(BENCH.high + 0.3);
+      // (each on a pier of its own height, under its foot)
+      expect(l.y - LAMP.foot).toBeGreaterThan(BENCH.high + 0.3);
+      expect(l.y - LAMP.foot).toBeLessThan(l.y - LAMP.r);
       expect(l.z).toBeGreaterThan(BENCH.z0);
       expect(l.z).toBeLessThan(BENCH.z1);
       expect(floorOf(LAMP.x, l.z)).toBe(0);
@@ -160,6 +162,16 @@ describe("where the light of the lamps goes", () => {
     expect(edge(0, 0, 1.3)).toBe(0);
     expect(edge(0.2, 0.1, 1.3)).toBeGreaterThan(edge(0.1, 0.1, 1.3));
     expect(core(0.1, 0.3, 1.3)).toBe(0);
+    // the hole is square and the lamp round, so the patch is a square with round corners: whole at its heart and
+    // into the corners of that square, gone at its edge, and gone sooner toward a corner than along a side
+    const [t, c, e] = [patches[0]!.t, core(HOLE.half, LAMP.r, patches[0]!.t), edge(HOLE.half, LAMP.r, patches[0]!.t)];
+    expect(share(0, 0, HOLE.half, LAMP.r, t)).toBe(1);
+    expect(share(c * 0.99, c * 0.99, HOLE.half, LAMP.r, t)).toBe(1);
+    expect(share(e, 0, HOLE.half, LAMP.r, t)).toBe(0);
+    const mid = (c + e) / 2;
+    expect(share(mid, 0, HOLE.half, LAMP.r, t)).toBeCloseTo(0.5);
+    expect(share(mid, mid, HOLE.half, LAMP.r, t)).toBeLessThan(share(mid, 0, HOLE.half, LAMP.r, t));
+    expect(share(0, mid, HOLE.half, LAMP.r, t)).toBeCloseTo(share(mid, 0, HOLE.half, LAMP.r, t));
   });
 
   it("thins as the square of the distance, and the sea takes a share with every metre besides", () => {
@@ -208,6 +220,7 @@ describe("what is solid in the dark chamber", () => {
     expect(inside(DOOR.x, ROOM.high - 0.4, ROOM.z1 - 0.4)).toBe(true);
     expect(inside(-7, ROOM.high + 0.3, 0)).toBe(true);
     expect(inside(BENCH.x, 0.5, 0)).toBe(true);
+    expect(inside(LAMP.x, BENCH.high + 0.4, LAMPS[4].z)).toBe(true);
     expect(inside(PORTICO.xs[0], 3, PORTICO.z)).toBe(true);
     expect(inside(PORTICO.xs[1], 3, PORTICO.z)).toBe(false);
     expect(inside(TERRACE.x0 + 0.5, -10, 0)).toBe(true);
