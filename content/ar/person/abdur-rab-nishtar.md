@@ -29,4 +29,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-abdur-rab-nishtar-ar}} {{cite:wikipedia-abdur-rab-nishtar-en}} {{cite:wikipedia-abdur-rab-nishtar-ur}} {{cite:wikidata-abdur-rab-nishtar}}
+{cite:wikipedia-abdur-rab-nishtar-ar} {cite:wikipedia-abdur-rab-nishtar-en} {cite:wikipedia-abdur-rab-nishtar-ur} {cite:wikidata-abdur-rab-nishtar}

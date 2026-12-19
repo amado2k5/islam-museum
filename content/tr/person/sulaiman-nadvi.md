@@ -34,4 +34,4 @@ Kayıtlarında Sufi aidiyeti kaydedilir; iki bağımsız metin onun müritliği 
 
 ## Kaynaklar
 
-{{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikidata-sulaiman-nadvi}}
+{cite:wikipedia-sulaiman-nadvi-ar} {cite:wikipedia-sulaiman-nadvi-en} {cite:wikipedia-sulaiman-nadvi-ur} {cite:wikidata-sulaiman-nadvi}

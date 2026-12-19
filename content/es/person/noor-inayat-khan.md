@@ -30,4 +30,4 @@ Fue condecorada póstumamente con la Cruz de Jorge y la Croix de Guerre francesa
 
 ## Referencias
 
-{{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikidata-noor-inayat-khan}}
+{cite:wikipedia-noor-inayat-khan-en} {cite:wikipedia-noor-inayat-khan-ar} {cite:wikipedia-noor-inayat-khan-ur} {cite:wikidata-noor-inayat-khan}

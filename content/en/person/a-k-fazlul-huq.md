@@ -26,4 +26,4 @@ He died in Dhaka on April 27, 1962, and was buried with Khwaja Nazimuddin and Hu
 
 ## References
 
-{{cite:wikipedia-a-k-fazlul-huq-ar}} {{cite:wikipedia-a-k-fazlul-huq-en}} {{cite:wikipedia-a-k-fazlul-huq-ur}} {{cite:wikidata-a-k-fazlul-huq}}
+{cite:wikipedia-a-k-fazlul-huq-ar} {cite:wikipedia-a-k-fazlul-huq-en} {cite:wikipedia-a-k-fazlul-huq-ur} {cite:wikidata-a-k-fazlul-huq}

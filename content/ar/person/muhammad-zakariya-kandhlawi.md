@@ -29,4 +29,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} {cite:wikidata-muhammad-zakariya-kandhlawi}

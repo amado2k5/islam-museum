@@ -26,4 +26,4 @@ Ia kembali ke India pada tahun 1926 dan meninggal karena pneumonia di Delhi pada
 
 ## Referensi
 
-{{cite:wikipedia-hazrat-inayat-khan-ar}} {{cite:wikipedia-hazrat-inayat-khan-en}} {{cite:wikipedia-hazrat-inayat-khan-ur}} {{cite:wikidata-hazrat-inayat-khan}}
+{cite:wikipedia-hazrat-inayat-khan-ar} {cite:wikipedia-hazrat-inayat-khan-en} {cite:wikipedia-hazrat-inayat-khan-ur} {cite:wikidata-hazrat-inayat-khan}

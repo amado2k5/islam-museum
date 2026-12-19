@@ -26,4 +26,4 @@ Il dirigea le gouvernement provisoire de la République d'Algérie depuis la dé
 
 ## Références
 
-{{cite:wikipedia-ferhat-abbas-ar}} {{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}}
+{cite:wikipedia-ferhat-abbas-ar} {cite:wikipedia-ferhat-abbas-en} {cite:wikipedia-ferhat-abbas-fr}

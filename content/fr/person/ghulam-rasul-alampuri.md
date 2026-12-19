@@ -26,4 +26,4 @@ Il mourut jeune, à l'âge de 43 ans, le 7 mars 1892. {cite:wikipedia-ghulam-ras
 
 ## Références
 
-{{cite:wikipedia-ghulam-rasul-alampuri-en}} {{cite:wikipedia-ghulam-rasul-alampuri-ur}} {{cite:wikidata-ghulam-rasul-alampuri}}
+{cite:wikipedia-ghulam-rasul-alampuri-en} {cite:wikipedia-ghulam-rasul-alampuri-ur} {cite:wikidata-ghulam-rasul-alampuri}

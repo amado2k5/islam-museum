@@ -20,5 +20,5 @@ Ebu Tammam, 'Hamase Diwanı'nı seçilmiş parçalarla açtı; bunların Banu el
 
 ## Kaynaklar
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

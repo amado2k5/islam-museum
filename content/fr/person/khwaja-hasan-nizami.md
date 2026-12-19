@@ -34,4 +34,4 @@ Il mourut le 31 juillet 1955 à Delhi et fut enterré sur la tombe de Nizamuddin
 
 ## Références
 
-{{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}
+{cite:wikipedia-khwaja-hasan-nizami-ar} {cite:wikipedia-khwaja-hasan-nizami-en} {cite:wikipedia-khwaja-hasan-nizami-ur} {cite:wikidata-khwaja-hasan-nizami}

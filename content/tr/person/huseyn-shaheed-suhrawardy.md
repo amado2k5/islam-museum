@@ -26,4 +26,4 @@ Hussain Shahid Suhrawardy (8 Eylül 1892 – 5 Aralık 1963), Bengal devlet adam
 
 ## Kaynaklar
 
-{{cite:wikipedia-huseyn-shaheed-suhrawardy-ar}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-en}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ur}} {{cite:wikidata-huseyn-shaheed-suhrawardy}}
+{cite:wikipedia-huseyn-shaheed-suhrawardy-ar} {cite:wikipedia-huseyn-shaheed-suhrawardy-en} {cite:wikipedia-huseyn-shaheed-suhrawardy-ur} {cite:wikidata-huseyn-shaheed-suhrawardy}

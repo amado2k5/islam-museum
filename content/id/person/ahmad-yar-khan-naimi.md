@@ -30,4 +30,4 @@ Ia meninggal pada 3 Ramadan 1391 H, yang bertepatan dengan 24 Oktober 1971, di G
 
 ## Referensi
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikidata-ahmad-yar-khan-naimi}

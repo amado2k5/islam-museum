@@ -28,4 +28,4 @@ Abu Salim al-Ayyashi le llamó el hafiz del Magreb, y al-Qadiri escribió que na
 
 ## Referencias
 
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

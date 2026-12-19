@@ -26,4 +26,4 @@ El 16 de octubre de 1951 recibió dos disparos en el pecho mientras se dirigía 
 
 ## Referencias
 
-{{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ur} {cite:wikipedia-liaquat-ali-khan-ar} {cite:wikidata-liaquat-ali-khan}

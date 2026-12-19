@@ -33,4 +33,4 @@ He died on 31 July 1955 in Delhi and was buried within the enclosure of Nizamudd
 
 ## References
 
-{{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}
+{cite:wikipedia-khwaja-hasan-nizami-en} {cite:wikipedia-khwaja-hasan-nizami-ar} {cite:wikipedia-khwaja-hasan-nizami-ur} {cite:wikidata-khwaja-hasan-nizami}

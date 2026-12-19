@@ -30,4 +30,4 @@ Il mourut le 7 Dhu al-Hijjah 1324 H (22 janvier 1907) et fut enterré à Khari S
 
 ## Références
 
-{{cite:wikipedia-mian-muhammad-bakhsh-ar}} {{cite:wikipedia-mian-muhammad-bakhsh-en}} {{cite:wikipedia-mian-muhammad-bakhsh-ur}} {{cite:wikidata-mian-muhammad-bakhsh}}
+{cite:wikipedia-mian-muhammad-bakhsh-ar} {cite:wikipedia-mian-muhammad-bakhsh-en} {cite:wikipedia-mian-muhammad-bakhsh-ur} {cite:wikidata-mian-muhammad-bakhsh}

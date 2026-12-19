@@ -30,4 +30,4 @@ En su vida posterior, Nazim recibió visitantes en su casa en Lefke, Chipre.{cit
 
 ## Referencias
 
-{{cite:wikipedia-nazim-al-haqqani-en}} {{cite:wikipedia-nazim-al-haqqani-ar}} {{cite:wikipedia-nazim-al-haqqani-ur}} {{cite:wikidata-nazim-al-haqqani}}
+{cite:wikipedia-nazim-al-haqqani-en} {cite:wikipedia-nazim-al-haqqani-ar} {cite:wikipedia-nazim-al-haqqani-ur} {cite:wikidata-nazim-al-haqqani}

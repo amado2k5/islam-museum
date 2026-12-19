@@ -19,4 +19,4 @@ In May 2017 he was disqualified for one year for a doping-rules violation involv
 
 ## References
 
-{{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikidata-togrul-asgarov}}
+{cite:wikipedia-togrul-asgarov-en} {cite:wikipedia-togrul-asgarov-az} {cite:wikipedia-togrul-asgarov-ar} {cite:wikidata-togrul-asgarov}

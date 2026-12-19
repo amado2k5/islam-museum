@@ -26,4 +26,4 @@ Devrimi, 27 Nisan 1881'de Ain Sefra'nın güneyindeki Sfisifa Muharebesi ile ba�
 
 ## Kaynaklar
 
-{{cite:wikipedia-cheikh-bouamama-ar}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-en}}
+{cite:wikipedia-cheikh-bouamama-ar} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-en}

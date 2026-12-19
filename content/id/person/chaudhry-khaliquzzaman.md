@@ -34,4 +34,4 @@ Ia meninggal pada 18 Mei 1973; Wikidata Karachi menyebutkan tempat kematiannya. 
 
 ## Referensi
 
-{{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikidata-chaudhry-khaliquzzaman}}
+{cite:wikipedia-chaudhry-khaliquzzaman-ar} {cite:wikipedia-chaudhry-khaliquzzaman-en} {cite:wikipedia-chaudhry-khaliquzzaman-ur} {cite:wikidata-chaudhry-khaliquzzaman}

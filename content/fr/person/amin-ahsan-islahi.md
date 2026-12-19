@@ -34,7 +34,7 @@ Aucun article consulté ne mentionne une école pour lui dans sa prose ; les val
 
 ## Références
 
-{{cite:wikipedia-amin-ahsan-islahi-en}} {{cite:wikipedia-amin-ahsan-islahi-ur}} {{cite:wikipedia-amin-ahsan-islahi-ar}} {{cite:wikidata-amin-ahsan-islahi}}
+{cite:wikipedia-amin-ahsan-islahi-en} {cite:wikipedia-amin-ahsan-islahi-ur} {cite:wikipedia-amin-ahsan-islahi-ar} {cite:wikidata-amin-ahsan-islahi}
 
 ## Dans le Oxford Dictionary of Islam
 Le Oxford Dictionary of Islam qualifie Amin Ahsan Islahi, décédé en 1998, d'exégète du Coran pakistanais. Il est dit qu'il a écrit un commentaire complet sur le Coran dans lequel chaque sourate est traitée comme un discours cohérent, les sourates sont organisées par paires, et sept grandes divisions de sourates sont identifiées, de sorte que l'ensemble du Coran émerge comme un livre connecté et systématique. {cite:oxford-dictionary-of-islam e1086}

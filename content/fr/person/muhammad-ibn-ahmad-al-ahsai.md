@@ -16,4 +16,4 @@ L'entrée d'al-Zirikli énumère un supercommentaire (*hashiya*) sur le commenta
 
 ## Références
 
-{{cite:al-aalam}}
+{cite:al-aalam}

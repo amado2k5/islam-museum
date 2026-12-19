@@ -15,4 +15,4 @@ translators: []
 
 ## المراجع
 
-{{cite:al-aalam}}
+{cite:al-aalam}

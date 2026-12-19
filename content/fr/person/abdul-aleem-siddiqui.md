@@ -30,4 +30,4 @@ Il mourut à Médine le 22 août 1954 et fut enterré à Jannat al-Baqi', où so
 
 ## Références
 
-{{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}
+{cite:wikipedia-abdul-aleem-siddiqui-ar} {cite:wikipedia-abdul-aleem-siddiqui-en} {cite:wikipedia-abdul-aleem-siddiqui-ur} {cite:wikidata-abdul-aleem-siddiqui}

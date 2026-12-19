@@ -34,4 +34,4 @@ Süleyman el-Nadvi, onun 'kendi döneminin Teymiye'sinin oğlu' ve Kur'an yorumc
 
 ## Kaynaklar
 
-{{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikidata-hamiduddin-farahi}}
+{cite:wikipedia-hamiduddin-farahi-ar} {cite:wikipedia-hamiduddin-farahi-en} {cite:wikipedia-hamiduddin-farahi-ur} {cite:wikidata-hamiduddin-farahi}

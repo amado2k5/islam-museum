@@ -29,4 +29,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikidata-ahmad-yar-khan-naimi}

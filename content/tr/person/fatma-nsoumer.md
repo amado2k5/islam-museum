@@ -26,4 +26,4 @@ Yaklaşık 1830 yılında Eyn el-Hamam yakınlarındaki Varja'da Kabiliye ailesi
 
 ## Kaynaklar
 
-{{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}}
+{cite:wikipedia-fatma-nsoumer-ar} {cite:wikipedia-fatma-nsoumer-en} {cite:wikipedia-fatma-nsoumer-fr}

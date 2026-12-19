@@ -25,4 +25,4 @@ He died on 23 January 1963 at Dacca and was buried at the Nawab Palace in Bogra.
 
 ## References
 
-{{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikidata-muhammad-ali-bogra}

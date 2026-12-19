@@ -34,4 +34,4 @@ En su retiro escribió cinco libros, entre ellos Sabiduría de los Necios (1940)
 
 ## Referencias
 
-{{cite:wikipedia-firoz-khan-noon-en}} {{cite:wikipedia-firoz-khan-noon-ur}} {{cite:wikipedia-firoz-khan-noon-ar}} {{cite:wikidata-firoz-khan-noon}}
+{cite:wikipedia-firoz-khan-noon-en} {cite:wikipedia-firoz-khan-noon-ur} {cite:wikipedia-firoz-khan-noon-ar} {cite:wikidata-firoz-khan-noon}

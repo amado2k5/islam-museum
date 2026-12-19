@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-fatma-nsoumer-ur}} {{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}}
+{cite:wikipedia-fatma-nsoumer-ur} {cite:wikipedia-fatma-nsoumer-ar} {cite:wikipedia-fatma-nsoumer-en}

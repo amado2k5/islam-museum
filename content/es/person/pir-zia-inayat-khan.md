@@ -26,4 +26,4 @@ Entre sus libros figuran Saracen Chivalry: Consejos sobre el valor, la generosid
 
 ## Referencias
 
-{{cite:wikipedia-pir-zia-inayat-khan-en}} {{cite:wikipedia-pir-zia-inayat-khan-ar}} {{cite:wikidata-pir-zia-inayat-khan}}
+{cite:wikipedia-pir-zia-inayat-khan-en} {cite:wikipedia-pir-zia-inayat-khan-ar} {cite:wikidata-pir-zia-inayat-khan}

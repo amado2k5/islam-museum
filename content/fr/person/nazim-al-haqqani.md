@@ -30,4 +30,4 @@ Dans ses dernières années, il recevait des invités chez lui à Bilfaka, Chypr
 
 ## Références
 
-{{cite:wikipedia-nazim-al-haqqani-ar}} {{cite:wikipedia-nazim-al-haqqani-en}} {{cite:wikipedia-nazim-al-haqqani-ur}} {{cite:wikidata-nazim-al-haqqani}}
+{cite:wikipedia-nazim-al-haqqani-ar} {cite:wikipedia-nazim-al-haqqani-en} {cite:wikipedia-nazim-al-haqqani-ur} {cite:wikidata-nazim-al-haqqani}

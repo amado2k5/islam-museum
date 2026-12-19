@@ -30,4 +30,4 @@ Di tahun-tahun terakhirnya, ia menerima kunjungan di rumahnya di Falfaka, Siprus
 
 ## Referensi
 
-{{cite:wikipedia-nazim-al-haqqani-ar}} {{cite:wikipedia-nazim-al-haqqani-en}} {{cite:wikipedia-nazim-al-haqqani-ur}} {{cite:wikidata-nazim-al-haqqani}}
+{cite:wikipedia-nazim-al-haqqani-ar} {cite:wikipedia-nazim-al-haqqani-en} {cite:wikipedia-nazim-al-haqqani-ur} {cite:wikidata-nazim-al-haqqani}

@@ -20,4 +20,4 @@ Le monument d'Ozjandi fait référence à Ozjand, un lieu de la région d'Ispaha
 
 ## Références
 
-{{cite:al-aalam}}
+{cite:al-aalam}

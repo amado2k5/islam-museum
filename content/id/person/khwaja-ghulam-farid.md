@@ -26,4 +26,4 @@ Ia meninggal di Chachran pada 24 Juli 1901, dan dimakamkan di Mithankot. {cite:w
 
 ## Referensi
 
-{{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}
+{cite:wikipedia-khwaja-ghulam-farid-ar} {cite:wikipedia-khwaja-ghulam-farid-en} {cite:wikipedia-khwaja-ghulam-farid-ur} {cite:wikidata-khwaja-ghulam-farid}

@@ -35,4 +35,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikidata-mian-iftikharuddin}}
+{cite:wikipedia-mian-iftikharuddin-ur} {cite:wikipedia-mian-iftikharuddin-en} {cite:wikipedia-mian-iftikharuddin-ar} {cite:wikidata-mian-iftikharuddin}

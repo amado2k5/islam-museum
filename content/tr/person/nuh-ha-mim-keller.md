@@ -26,4 +26,4 @@ Keller, Ahmed ibn al-Naqib al-Masri'nin 'Umdat al-Salik' adlı eserini İngilizc
 
 ## Kaynaklar
 
-{{cite:wikipedia-nuh-ha-mim-keller-ar}} {{cite:wikipedia-nuh-ha-mim-keller-en}} {{cite:wikipedia-nuh-ha-mim-keller-ur}} {{cite:wikidata-nuh-ha-mim-keller}}
+{cite:wikipedia-nuh-ha-mim-keller-ar} {cite:wikipedia-nuh-ha-mim-keller-en} {cite:wikipedia-nuh-ha-mim-keller-ur} {cite:wikidata-nuh-ha-mim-keller}

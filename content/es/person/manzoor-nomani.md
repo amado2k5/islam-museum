@@ -26,4 +26,4 @@ Entre sus obras figuran Islam Kya Hai?, Din o Shari'at, Maariful Hadith, la Malf
 
 ## Referencias
 
-{{cite:wikipedia-manzoor-nomani-en}} {{cite:wikipedia-manzoor-nomani-ur}} {{cite:wikipedia-manzoor-nomani-ar}} {{cite:wikidata-manzoor-nomani}}
+{cite:wikipedia-manzoor-nomani-en} {cite:wikipedia-manzoor-nomani-ur} {cite:wikipedia-manzoor-nomani-ar} {cite:wikidata-manzoor-nomani}

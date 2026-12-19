@@ -33,4 +33,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikidata-chaudhry-khaliquzzaman}}
+{cite:wikipedia-chaudhry-khaliquzzaman-ar} {cite:wikipedia-chaudhry-khaliquzzaman-en} {cite:wikipedia-chaudhry-khaliquzzaman-ur} {cite:wikidata-chaudhry-khaliquzzaman}

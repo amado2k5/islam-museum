@@ -30,4 +30,4 @@ Falleció el 3 de Ramadán de 1391 H, correspondiente al 24 de octubre de 1971, 
 
 ## Referencias
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikidata-ahmad-yar-khan-naimi}

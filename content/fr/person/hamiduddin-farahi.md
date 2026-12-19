@@ -34,4 +34,4 @@ Il mourut dans la ville de Mathura après avoir subi une opération le 19 Jumada
 
 ## Références
 
-{{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikidata-hamiduddin-farahi}}
+{cite:wikipedia-hamiduddin-farahi-ar} {cite:wikipedia-hamiduddin-farahi-en} {cite:wikipedia-hamiduddin-farahi-ur} {cite:wikidata-hamiduddin-farahi}

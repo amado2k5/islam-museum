@@ -30,4 +30,4 @@ Hindistan'dan döndükten sonra bilgi edindikten ve Hindistan'dan döndükten so
 
 ## Kaynaklar
 
-{{cite:wikipedia-meher-ali-shah-ar}} {{cite:wikipedia-meher-ali-shah-en}} {{cite:wikipedia-meher-ali-shah-ur}} {{cite:wikidata-meher-ali-shah}}
+{cite:wikipedia-meher-ali-shah-ar} {cite:wikipedia-meher-ali-shah-en} {cite:wikipedia-meher-ali-shah-ur} {cite:wikidata-meher-ali-shah}

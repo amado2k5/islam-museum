@@ -29,4 +29,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-mian-muhammad-bakhsh-ar}} {{cite:wikipedia-mian-muhammad-bakhsh-en}} {{cite:wikipedia-mian-muhammad-bakhsh-ur}} {{cite:wikidata-mian-muhammad-bakhsh}}
+{cite:wikipedia-mian-muhammad-bakhsh-ar} {cite:wikipedia-mian-muhammad-bakhsh-en} {cite:wikipedia-mian-muhammad-bakhsh-ur} {cite:wikidata-mian-muhammad-bakhsh}

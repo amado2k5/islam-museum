@@ -26,7 +26,7 @@ Murió en Delhi el 13 de julio de 1944 (1363 H). {cite:wikipedia-muhammad-ilyas-
 
 ## Referencias
 
-{{cite:wikipedia-muhammad-ilyas-kandhlawi-en}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-ur}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-ar}} {{cite:wikidata-muhammad-ilyas-kandhlawi}}
+{cite:wikipedia-muhammad-ilyas-kandhlawi-en} {cite:wikipedia-muhammad-ilyas-kandhlawi-ur} {cite:wikipedia-muhammad-ilyas-kandhlawi-ar} {cite:wikidata-muhammad-ilyas-kandhlawi}
 
 ## En el Diccionario Oxford del Islam
 El Diccionario Oxford del Islam, que sitúa su muerte en 1944, describe a Muhammad Ilyas como un erudito sufí y alim deobandi que, en la India en 1927, fundó el Tablighi Jamaat; el registro del museo sitúa su fundación en 1925, y las dos fechas se muestran aquí sin ser reconciliadas. El diccionario dice que él creía que solo un movimiento arraigado entre la gente común podía responder al trabajo de los movimientos hindúes de proselitismo, eliminar las influencias hindúes del islam y enseñar adecuadamente a los musulmanes en lo que ellos mismos creían y practicaban. Para alcanzar los objetivos del tabligh, añade, promovió la organización, los viajes formales y la educación. {cite:oxford-dictionary-of-islam e1016}

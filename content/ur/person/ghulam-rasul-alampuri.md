@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-ghulam-rasul-alampuri-ur}} {{cite:wikipedia-ghulam-rasul-alampuri-en}} {{cite:wikidata-ghulam-rasul-alampuri}}
+{cite:wikipedia-ghulam-rasul-alampuri-ur} {cite:wikipedia-ghulam-rasul-alampuri-en} {cite:wikidata-ghulam-rasul-alampuri}

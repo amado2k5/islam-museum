@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-hazrat-inayat-khan-ur}} {{cite:wikipedia-hazrat-inayat-khan-en}} {{cite:wikipedia-hazrat-inayat-khan-ar}} {{cite:wikidata-hazrat-inayat-khan}}
+{cite:wikipedia-hazrat-inayat-khan-ur} {cite:wikipedia-hazrat-inayat-khan-en} {cite:wikipedia-hazrat-inayat-khan-ar} {cite:wikidata-hazrat-inayat-khan}

@@ -30,4 +30,4 @@ Ia meninggal pada tahun 1905 di Diwa — pada 7 April menurut artikel bahasa Ing
 
 ## Referensi
 
-{{cite:wikipedia-waris-ali-shah-en}} {{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikidata-waris-ali-shah}}
+{cite:wikipedia-waris-ali-shah-en} {cite:wikipedia-waris-ali-shah-ur} {cite:wikidata-waris-ali-shah}

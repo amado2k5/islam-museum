@@ -16,4 +16,4 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## حوالہ جات
 
-{{cite:al-aalam}}
+{cite:al-aalam}

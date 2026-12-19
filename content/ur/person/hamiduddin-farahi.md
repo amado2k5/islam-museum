@@ -33,4 +33,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikidata-hamiduddin-farahi}}
+{cite:wikipedia-hamiduddin-farahi-ur} {cite:wikipedia-hamiduddin-farahi-en} {cite:wikipedia-hamiduddin-farahi-ar} {cite:wikidata-hamiduddin-farahi}

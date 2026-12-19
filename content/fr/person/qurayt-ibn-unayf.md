@@ -20,5 +20,5 @@ Abu Tammam ouvrit son *Diwan al-Hamasa* avec un choix de ces versets. Il a dit q
 
 ## Références
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

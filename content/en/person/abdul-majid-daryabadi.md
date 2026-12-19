@@ -34,4 +34,4 @@ He passed away before dawn on January 6, 1977 (15 Muharram 1397 AH) at his home 
 
 ## References
 
-{{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikidata-abdul-majid-daryabadi}}
+{cite:wikipedia-abdul-majid-daryabadi-ar} {cite:wikipedia-abdul-majid-daryabadi-en} {cite:wikipedia-abdul-majid-daryabadi-ur} {cite:wikidata-abdul-majid-daryabadi}

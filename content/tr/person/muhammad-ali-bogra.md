@@ -26,4 +26,4 @@ Pakistan'ın 1947'de bağımsızlığını kazandıktan sonra diplomatik kadroya
 
 ## Kaynaklar
 
-{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikidata-muhammad-ali-bogra}

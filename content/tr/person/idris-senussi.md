@@ -30,4 +30,4 @@ Kahire'de sürgünde yaşadı, 25 Mayıs 1983'te vefat etti ve Medine'deki El-Ba
 
 ## Kaynaklar
 
-{{cite:wikipedia-idris-senussi-ar}} {{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}}
+{cite:wikipedia-idris-senussi-ar} {cite:wikipedia-idris-senussi-en} {cite:wikipedia-idris-senussi-fr}

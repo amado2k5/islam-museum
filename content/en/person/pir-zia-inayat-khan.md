@@ -25,4 +25,4 @@ His books include Saracen Chivalry: Counsels on Valor, Generosity and the Mystic
 
 ## References
 
-{{cite:wikipedia-pir-zia-inayat-khan-en}} {{cite:wikipedia-pir-zia-inayat-khan-ar}} {{cite:wikidata-pir-zia-inayat-khan}}
+{cite:wikipedia-pir-zia-inayat-khan-en} {cite:wikipedia-pir-zia-inayat-khan-ar} {cite:wikidata-pir-zia-inayat-khan}

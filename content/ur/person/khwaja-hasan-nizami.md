@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikidata-khwaja-hasan-nizami}}
+{cite:wikipedia-khwaja-hasan-nizami-ur} {cite:wikipedia-khwaja-hasan-nizami-en} {cite:wikipedia-khwaja-hasan-nizami-ar} {cite:wikidata-khwaja-hasan-nizami}

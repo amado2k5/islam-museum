@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikidata-sulaiman-nadvi}}
+{cite:wikipedia-sulaiman-nadvi-ur} {cite:wikipedia-sulaiman-nadvi-en} {cite:wikipedia-sulaiman-nadvi-ar} {cite:wikidata-sulaiman-nadvi}

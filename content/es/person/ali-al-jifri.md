@@ -26,4 +26,4 @@ El artículo en árabe dedica una sección a su sufismo, informando que los estu
 
 ## Referencias
 
-{{cite:wikipedia-ali-al-jifri-en}} {{cite:wikipedia-ali-al-jifri-ar}} {{cite:wikipedia-ali-al-jifri-ur}} {{cite:wikidata-ali-al-jifri}}
+{cite:wikipedia-ali-al-jifri-en} {cite:wikipedia-ali-al-jifri-ar} {cite:wikipedia-ali-al-jifri-ur} {cite:wikidata-ali-al-jifri}

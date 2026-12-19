@@ -34,7 +34,7 @@ Amin Ahsan Al-Islahi, 15 Şaban 1418 Hicri Pazartesi sabahı, yani 15 Aralık 19
 
 ## Kaynaklar
 
-{{cite:wikipedia-amin-ahsan-islahi-ar}} {{cite:wikipedia-amin-ahsan-islahi-en}} {{cite:wikipedia-amin-ahsan-islahi-ur}} {{cite:wikidata-amin-ahsan-islahi}}
+{cite:wikipedia-amin-ahsan-islahi-ar} {cite:wikipedia-amin-ahsan-islahi-en} {cite:wikipedia-amin-ahsan-islahi-ur} {cite:wikidata-amin-ahsan-islahi}
 
 ## Oxford İslam Sözlüğü'nde
 Oxford İslam Sözlüğü, 1998'de vefat eden Amin Ahsan Islahi'yi Pakistanlı bir Kur'an yorumcusu olarak tanımlar. Her surenin tutarlı bir şekilde ele alındığı, surelerin çiftler halinde düzenlendiği ve yedi ana bölümün tanımlandığı eksiksiz bir Kur'an tefsiri yazdığını belirtir; böylece Kur'an'ın tamamı tutarlı ve düzenli bir kitap olarak görünür. {cite:oxford-dictionary-of-islam e1086}

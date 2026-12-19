@@ -26,4 +26,4 @@ Ia meninggal muda pada usia empat puluh tiga tahun pada 7 Maret 1892. {cite:wiki
 
 ## Referensi
 
-{{cite:wikipedia-ghulam-rasul-alampuri-en}} {{cite:wikipedia-ghulam-rasul-alampuri-ur}} {{cite:wikidata-ghulam-rasul-alampuri}}
+{cite:wikipedia-ghulam-rasul-alampuri-en} {cite:wikipedia-ghulam-rasul-alampuri-ur} {cite:wikidata-ghulam-rasul-alampuri}

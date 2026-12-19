@@ -42,4 +42,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## حوالہ جات
 
-{{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{cite:wikipedia-jamaat-ali-shah-ar} {cite:wikipedia-jamaat-ali-shah-en} {cite:wikipedia-jamaat-ali-shah-ur} {cite:wikidata-jamaat-ali-shah}

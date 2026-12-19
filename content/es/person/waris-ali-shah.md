@@ -30,4 +30,4 @@ Murió en 1905 en Dewa — el 7 de abril de 1905 según el artículo en inglés,
 
 ## Referencias
 
-{{cite:wikipedia-waris-ali-shah-en}} {{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikidata-waris-ali-shah}}
+{cite:wikipedia-waris-ali-shah-en} {cite:wikipedia-waris-ali-shah-ur} {cite:wikidata-waris-ali-shah}

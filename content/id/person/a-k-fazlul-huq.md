@@ -26,4 +26,4 @@ Ia meninggal di Dhaka pada 27 April 1962, dan dimakamkan bersama Khwaja Nazimudd
 
 ## Referensi
 
-{{cite:wikipedia-a-k-fazlul-huq-ar}} {{cite:wikipedia-a-k-fazlul-huq-en}} {{cite:wikipedia-a-k-fazlul-huq-ur}} {{cite:wikidata-a-k-fazlul-huq}}
+{cite:wikipedia-a-k-fazlul-huq-ar} {cite:wikipedia-a-k-fazlul-huq-en} {cite:wikipedia-a-k-fazlul-huq-ur} {cite:wikidata-a-k-fazlul-huq}

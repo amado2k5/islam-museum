@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}
+{cite:wikipedia-khwaja-ghulam-farid-ar} {cite:wikipedia-khwaja-ghulam-farid-en} {cite:wikipedia-khwaja-ghulam-farid-ur} {cite:wikidata-khwaja-ghulam-farid}

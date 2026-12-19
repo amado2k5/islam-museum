@@ -26,7 +26,7 @@ Muhammad Ilyas Al-Kandhlawi (1885 – 13 Temmuz 1944), Hintli bir İslam alimi v
 
 ## Kaynaklar
 
-{{cite:wikipedia-muhammad-ilyas-kandhlawi-ar}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-en}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-ur}} {{cite:wikidata-muhammad-ilyas-kandhlawi}}
+{cite:wikipedia-muhammad-ilyas-kandhlawi-ar} {cite:wikipedia-muhammad-ilyas-kandhlawi-en} {cite:wikipedia-muhammad-ilyas-kandhlawi-ur} {cite:wikidata-muhammad-ilyas-kandhlawi}
 
 ## Oxford İslam Sözlüğü'nde
 1944'teki ölümünü kaydeden Oxford İslam Sözlüğü, Muhammed İlyas'ı 1927'de Hindistan'da Tabligh topluluğunu kuran bir Sufi âlim ve Deobandi alimi olarak tanımlar; müzenin kayıtları kuruluşunu 1925'e tarihlendirir ve burada iki yıl uzlaştırılmadan sunulmaktadır. Sözlük, yalnızca popüler bir dini hareketin Hindu misyoner hareketlerinin çabalarına karşı koyabileceğine, İslam'dan Hindu etkilerini kaldırabileceğine ve Müslümanlara inançlarını ve ritüellerini doğru şekilde öğretebileceğine inandığını belirtir. Ayrıca, vaaz hedeflerine ulaşmak için organizasyonu, organize seyahati ve eğitimi teşvik ettiğini eklemektedir. {cite:oxford-dictionary-of-islam e1016}

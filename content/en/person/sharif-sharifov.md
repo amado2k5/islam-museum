@@ -18,4 +18,4 @@ He won the World Championship in Istanbul in 2011 and the European title in 2019
 
 ## References
 
-{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}
+{cite:wikipedia-sharif-sharifov-en} {cite:wikipedia-sharif-sharifov-az} {cite:wikipedia-sharif-sharifov-ar} {cite:wikidata-sharif-sharifov}

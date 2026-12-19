@@ -30,4 +30,4 @@ El recuadro informativo religioso del artículo en inglés, que hace referencia 
 
 ## Referencias
 
-{{cite:wikipedia-abdallah-bin-bayyah-en}} {{cite:wikipedia-abdallah-bin-bayyah-ar}} {{cite:wikipedia-abdallah-bin-bayyah-ur}} {{cite:wikidata-abdallah-bin-bayyah}}
+{cite:wikipedia-abdallah-bin-bayyah-en} {cite:wikipedia-abdallah-bin-bayyah-ar} {cite:wikipedia-abdallah-bin-bayyah-ur} {cite:wikidata-abdallah-bin-bayyah}

@@ -30,4 +30,4 @@ Ia meninggal pada 7 Dhu al-Hijjah 1324 AH (22 Januari 1907) dan dimakamkan di Kh
 
 ## Referensi
 
-{{cite:wikipedia-mian-muhammad-bakhsh-ar}} {{cite:wikipedia-mian-muhammad-bakhsh-en}} {{cite:wikipedia-mian-muhammad-bakhsh-ur}} {{cite:wikidata-mian-muhammad-bakhsh}}
+{cite:wikipedia-mian-muhammad-bakhsh-ar} {cite:wikipedia-mian-muhammad-bakhsh-en} {cite:wikipedia-mian-muhammad-bakhsh-ur} {cite:wikidata-mian-muhammad-bakhsh}

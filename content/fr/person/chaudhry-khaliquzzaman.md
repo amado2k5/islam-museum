@@ -34,4 +34,4 @@ Il mourut le 18 mai 1973 ; Wikidata Karachi indique son lieu de décès.{cite:wi
 
 ## Références
 
-{{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikidata-chaudhry-khaliquzzaman}}
+{cite:wikipedia-chaudhry-khaliquzzaman-ar} {cite:wikipedia-chaudhry-khaliquzzaman-en} {cite:wikipedia-chaudhry-khaliquzzaman-ur} {cite:wikidata-chaudhry-khaliquzzaman}

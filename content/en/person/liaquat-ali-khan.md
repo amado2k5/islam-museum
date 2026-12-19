@@ -25,4 +25,4 @@ On 16 October 1951 he was shot twice in the chest while addressing a gathering o
 
 ## References
 
-{{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ur} {cite:wikipedia-liaquat-ali-khan-ar} {cite:wikidata-liaquat-ali-khan}

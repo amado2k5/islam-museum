@@ -26,4 +26,4 @@ Il est décédé le 17 juin 2004, deux jours avant son 88e anniversaire, et sa t
 
 ## Références
 
-{{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikidata-vilayat-inayat-khan}}
+{cite:wikipedia-vilayat-inayat-khan-ar} {cite:wikipedia-vilayat-inayat-khan-en} {cite:wikidata-vilayat-inayat-khan}

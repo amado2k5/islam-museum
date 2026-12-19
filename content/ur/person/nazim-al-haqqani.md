@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-nazim-al-haqqani-ur}} {{cite:wikipedia-nazim-al-haqqani-en}} {{cite:wikipedia-nazim-al-haqqani-ar}} {{cite:wikidata-nazim-al-haqqani}}
+{cite:wikipedia-nazim-al-haqqani-ur} {cite:wikipedia-nazim-al-haqqani-en} {cite:wikipedia-nazim-al-haqqani-ar} {cite:wikidata-nazim-al-haqqani}

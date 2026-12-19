@@ -16,4 +16,4 @@ Celal al-Suyuti'nin Al-Alfiyya tefhihi üzerine bir kenar marjina, Tahdhib al-Ma
 
 ## Kaynaklar
 
-{{cite:al-aalam}}
+{cite:al-aalam}

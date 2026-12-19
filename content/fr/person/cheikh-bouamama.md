@@ -26,4 +26,4 @@ Il mourut le 17 octobre 1908 à Laâyoune, Sidi Mellouk près d'Oujda (l'article
 
 ## Références
 
-{{cite:wikipedia-cheikh-bouamama-ar}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-en}}
+{cite:wikipedia-cheikh-bouamama-ar} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-en}

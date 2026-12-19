@@ -33,4 +33,4 @@ None of the three Wikipedia articles names a school for him in its prose; the Su
 
 ## References
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikipedia-muhammad-yusuf-kandhlawi-ar} {cite:wikidata-muhammad-yusuf-kandhlawi}

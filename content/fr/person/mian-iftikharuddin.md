@@ -36,4 +36,4 @@ Il mourut d'une crise cardiaque à Lahore le 6 juin 1962, à l'âge de cinquante
 
 ## Références
 
-{{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikidata-mian-iftikharuddin}}
+{cite:wikipedia-mian-iftikharuddin-ar} {cite:wikipedia-mian-iftikharuddin-en} {cite:wikipedia-mian-iftikharuddin-ur} {cite:wikidata-mian-iftikharuddin}

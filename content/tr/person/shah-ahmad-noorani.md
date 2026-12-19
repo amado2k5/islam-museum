@@ -26,4 +26,4 @@ Meerut'ta doğdu; Urduca makalesi ve Wikidata'da doğum tarihi 1 Nisan 1926, İn
 
 ## Kaynaklar
 
-{{cite:wikipedia-shah-ahmad-noorani-ar}} {{cite:wikipedia-shah-ahmad-noorani-en}} {{cite:wikipedia-shah-ahmad-noorani-ur}} {{cite:wikidata-shah-ahmad-noorani}}
+{cite:wikipedia-shah-ahmad-noorani-ar} {cite:wikipedia-shah-ahmad-noorani-en} {cite:wikipedia-shah-ahmad-noorani-ur} {cite:wikidata-shah-ahmad-noorani}
