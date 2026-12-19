@@ -753,6 +753,162 @@ const CLEANER_PAINT: Painter = {
 };
 
 // ---------------------------------------------------------------------------------------------------------------
+// Fishes of the deeper slope (19 December 2026): the reef's top has its own fishes and the slope below has others.
+// Each of these keeps to its depth (life.ts places them by the depth of the bottom).
+//
+// Red Sea bannerfish, Heniochus intermedius (Red Sea and the Gulf of Aden): a tall white and yellow disc with two
+// broad black bands, the fourth spine of the back drawn out into a long white banner. In pairs, lower on the reef
+// than the bluecheek butterflyfish, about coral heads from some fifteen metres down.
+// Meant to follow the species as it is described, as the builder recalls it; no drawing or photograph is copied.
+const BANNER_SHAPE: FishShape = {
+  top: [[0, 0.025], [0.05, 0.06], [0.1, 0.13], [0.2, 0.3], [0.32, 0.4], [0.45, 0.42], [0.6, 0.37], [0.75, 0.26], [0.88, 0.14], [0.96, 0.095], [1, 0.09]],
+  bottom: [[0, 0.02], [0.07, 0.07], [0.16, 0.2], [0.3, 0.33], [0.45, 0.37], [0.6, 0.34], [0.75, 0.24], [0.88, 0.14], [1, 0.085]],
+  width: [[0, 0.015], [0.1, 0.04], [0.3, 0.07], [0.5, 0.064], [0.75, 0.04], [1, 0.02]],
+  mouthY: 0.0,
+  nose: 0.12,
+  section: 1.15,
+  eye: { t: 0.18, y: 0.085, r: 0.05 },
+  dorsal: { t0: 0.26, t1: 0.95, h: [[0, 0.05], [0.08, 0.2], [0.16, 0.16], [0.4, 0.13], [0.65, 0.19], [0.85, 0.17], [1, 0.04]], rake: 0.25, spines: 11, spineEnd: 0.5, rays: 25 },
+  anal: { t0: 0.55, t1: 0.95, h: [[0, 0.05], [0.3, 0.19], [0.7, 0.2], [1, 0.04]], rake: 0.25, spines: 3, spineEnd: 0.2, rays: 18 },
+  caudal: { shape: "truncate", mid: 0.21, lobe: 0.24, spread: 0.34, rays: 16 },
+  pectoral: { t: 0.33, y: -0.05, base: 0.09, len: 0.26, shape: "rounded", rest: 0.3, tilt: 0.3, fan: 0.8, rays: 16 },
+  pelvic: { t: 0.36, y: 0, base: 0.04, len: 0.24, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
+  filament: { u: 0.085, len: 0.5 },
+  gill: 0.27,
+};
+/** how far inside one of the bannerfish's two black bands a place is (1 well inside, 0 outside) */
+function bannerBand(t: number, y: number, H: number): number {
+  const lean = y / H;
+  const first = 1 - smooth(0.085, 0.105, Math.abs(t - (0.27 + 0.02 * lean)));
+  const second = 1 - smooth(0.075, 0.095, Math.abs(t - (0.65 - 0.13 * lean)));
+  return Math.max(first, second);
+}
+const BANNER_PAINT: Painter = {
+  scale: 0.03,
+  scaleShow: 0.6,
+  iris: [0.2, 0.18, 0.16],
+  lips: [0.75, 0.72, 0.6],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    // white before, yellow behind and below
+    let c = mixc([0.96, 0.96, 0.92], [1, 0.84, 0.16], Math.max(smooth(0.42, 0.85, t), smooth(0.1, -0.9, rel) * smooth(0.3, 0.6, t) * 0.7));
+    c = mixc(c, [0.04, 0.04, 0.05], bannerBand(t, y, o.H));
+    // the snout grey, and a pale bar between the eyes
+    c = mixc(c, [0.72, 0.72, 0.7], (1 - smooth(0.03, 0.12, t)) * 0.8);
+    return [c[0], c[1], c[2], 0.08];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = [1, 0.84, 0.16];
+    let mask = 1;
+    if (tile === 0) {
+      mask = finMask(u, v, 11, 0.5, ragged, 0.2);
+      // white at the banner's foot, black where the second band runs up into the fin, yellow behind
+      c = mixc([0.97, 0.97, 0.94], [1, 0.84, 0.16], smooth(0.3, 0.5, u));
+      c = mixc(c, [0.04, 0.04, 0.05], (1 - smooth(0.1, 0.16, Math.abs(u - 0.34))) * (1 - smooth(0.5, 0.9, v)));
+    } else if (tile === 1) {
+      mask = finMask(u, v, 3, 0.2, ragged, 0.2);
+      c = mixc([0.04, 0.04, 0.05], [1, 0.84, 0.16], smooth(0.35, 0.6, u));
+    } else if (tile === 4) c = [0.05, 0.05, 0.06];
+    else if (tile === 3) c = [0.95, 0.9, 0.6];
+    c = shade(c, 1 - 0.13 * finRayLine(BANNER_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
+// Crescent-tail bigeye, Priacanthus hamrur: red all over, the eye very large, the mouth turned up, the tail a
+// crescent. Red is the colour of the deeper reef: red light is the first the water takes, so at depth a red fish
+// is a dark one. By day it hangs in a loose company in the lee of a coral head, some twenty metres down and below.
+// Meant to follow the species as it is described, as the builder recalls it; no drawing or photograph is copied.
+const BIGEYE_SHAPE: FishShape = {
+  top: [[0, 0.035], [0.05, 0.1], [0.14, 0.16], [0.3, 0.19], [0.5, 0.185], [0.68, 0.15], [0.84, 0.09], [0.94, 0.06], [1, 0.058]],
+  bottom: [[0, 0.03], [0.06, 0.09], [0.18, 0.15], [0.35, 0.175], [0.55, 0.165], [0.72, 0.12], [0.86, 0.075], [1, 0.055]],
+  width: [[0, 0.022], [0.1, 0.055], [0.3, 0.072], [0.5, 0.066], [0.75, 0.04], [1, 0.018]],
+  mouthY: 0.035,
+  nose: 0.07,
+  section: 1.05,
+  eye: { t: 0.14, y: 0.05, r: 0.072 },
+  dorsal: { t0: 0.27, t1: 0.88, h: [[0, 0.05], [0.1, 0.1], [0.5, 0.11], [0.75, 0.13], [0.92, 0.11], [1, 0.03]], rake: 0.4, spines: 10, spineEnd: 0.5, rays: 14 },
+  anal: { t0: 0.5, t1: 0.88, h: [[0, 0.05], [0.2, 0.11], [0.75, 0.12], [1, 0.03]], rake: 0.4, spines: 3, spineEnd: 0.18, rays: 14 },
+  caudal: { shape: "lunate", mid: 0.15, lobe: 0.32, spread: 0.5, rays: 16 },
+  pectoral: { t: 0.29, y: -0.02, base: 0.05, len: 0.17, shape: "rounded", rest: 0.4, tilt: 0.25, fan: 0.7, rays: 18 },
+  pelvic: { t: 0.3, y: 0, base: 0.04, len: 0.25, shape: "pointed", rest: 0.5, tilt: 0, fan: 0.7, rays: 6 },
+  gill: 0.26,
+};
+const bigeyeCloud = fbm(91);
+const BIGEYE_PAINT: Painter = {
+  scale: 0.016,
+  scaleShow: 0.5,
+  iris: [0.8, 0.2, 0.14],
+  lips: [0.7, 0.2, 0.16],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.92, 0.36, 0.3], [0.74, 0.1, 0.09], smooth(-0.8, 0.5, rel));
+    // silvery pink blotches down the flank, as the fish shows when it rests
+    c = mixc(c, [0.95, 0.72, 0.68], smooth(0.52, 0.72, bigeyeCloud(t * 5.5, y * 7)) * 0.5 * smooth(0.22, 0.35, t));
+    // a row of small dark spots along the lateral line
+    const along = t / 0.05;
+    const dot = Math.hypot((along - Math.floor(along) - 0.5) * 0.05, y - (o.c(t) + 0.045 * (1 - t)));
+    c = mixc(c, [0.3, 0.04, 0.05], (1 - smooth(0.006, 0.012, dot)) * smooth(0.3, 0.36, t) * (1 - smooth(0.9, 0.95, t)) * 0.8);
+    return [c[0], c[1], c[2], 0.35];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([0.8, 0.14, 0.12], [0.9, 0.36, 0.3], v);
+    let mask = 1;
+    if (tile === 0) mask = finMask(u, v, 10, 0.5, ragged, 0.2);
+    if (tile === 1) mask = finMask(u, v, 3, 0.18, ragged, 0.2);
+    // dusky margins to the soft fins and the tail; the pelvic fins dark toward their tips
+    if (tile <= 2) c = mixc(c, [0.25, 0.05, 0.06], smooth(0.8, 0.97, v) * 0.8);
+    if (tile === 4) c = mixc(c, [0.2, 0.04, 0.05], smooth(0.4, 0.95, v));
+    c = shade(c, 1 - 0.13 * finRayLine(BIGEYE_SHAPE, tile, u));
+    return [c[0], c[1], c[2], mask];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
+// Blackfin barracuda, Sphyraena qenie: a long silver pike of a fish, the lower jaw longer than the upper, some
+// twenty dark chevrons down the flank, the tail black. By day it stands in a slow turning school in open water off
+// the deep slope.
+// Meant to follow the species as it is described, as the builder recalls it; no drawing or photograph is copied.
+const BARRACUDA_SHAPE: FishShape = {
+  top: [[0, 0.008], [0.06, 0.026], [0.16, 0.046], [0.3, 0.058], [0.5, 0.06], [0.7, 0.05], [0.86, 0.034], [0.95, 0.026], [1, 0.026]],
+  bottom: [[0, 0.012], [0.06, 0.03], [0.18, 0.05], [0.35, 0.058], [0.55, 0.056], [0.72, 0.046], [0.88, 0.03], [1, 0.025]],
+  width: [[0, 0.008], [0.1, 0.03], [0.3, 0.044], [0.6, 0.042], [0.85, 0.024], [1, 0.011]],
+  mouthY: -0.006,
+  nose: 0.16,
+  section: 0.95,
+  eye: { t: 0.115, y: 0.012, r: 0.02 },
+  // (two short fins on the back, far apart: drawn as one fin whose middle has no height)
+  dorsal: { t0: 0.4, t1: 0.86, h: [[0, 0.0], [0.03, 0.07], [0.14, 0.02], [0.2, 0.0], [0.62, 0.0], [0.67, 0.078], [0.82, 0.02], [1, 0.006]], rake: 0.7, spines: 5, spineEnd: 0.2, rays: 10 },
+  anal: { t0: 0.69, t1: 0.86, h: [[0, 0.0], [0.12, 0.075], [0.6, 0.02], [1, 0.006]], rake: 0.7, spines: 2, spineEnd: 0.1, rays: 9 },
+  caudal: { shape: "forked", mid: 0.07, lobe: 0.2, spread: 0.6, rays: 17 },
+  pectoral: { t: 0.27, y: -0.012, base: 0.022, len: 0.1, shape: "pointed", rest: 0.25, tilt: 0.3, fan: 0.5, rays: 14 },
+  pelvic: { t: 0.4, y: 0, base: 0.014, len: 0.07, shape: "pointed", rest: 0.3, tilt: 0, fan: 0.5, rays: 6 },
+  gill: 0.22,
+};
+const BARRACUDA_PAINT: Painter = {
+  scale: 0.006,
+  scaleShow: 0.15,
+  iris: [0.85, 0.85, 0.8],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c = mixc([0.93, 0.94, 0.95], [0.6, 0.67, 0.72], smooth(-0.3, 0.45, rel));
+    c = mixc(c, [0.2, 0.28, 0.36], smooth(0.5, 1, rel));
+    // the chevrons: dark bars that point forward along the lateral line and fade toward the belly
+    const k = (t - 0.2 + 0.035 * Math.abs(rel)) / 0.036;
+    const bar = 1 - smooth(0.2, 0.34, Math.abs(k - Math.round(k)));
+    c = mixc(c, [0.1, 0.14, 0.2], bar * 0.7 * smooth(-0.35, 0.25, rel) * smooth(0.2, 0.26, t) * (1 - smooth(0.93, 0.97, t)));
+    return [c[0], c[1], c[2], 0.8 - 0.4 * smooth(0.3, 1, rel)];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = tile === 2 ? [0.05, 0.06, 0.08] : mixc([0.2, 0.24, 0.3], [0.45, 0.5, 0.55], v);
+    if (tile === 3 || tile === 4) c = [0.75, 0.78, 0.8];
+    c = shade(c, 1 - 0.1 * finRayLine(BARRACUDA_SHAPE, tile, u));
+    return [c[0], c[1], c[2], 1];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
 const CARANGIFORM: Swim = { env: [0.02, -0.06, 0.16], wave: 1.05, beat0: 2.2, beatPerSpeed: 1.35, pec: 0.25, pecBeat0: 2.2, pecPerSpeed: 0.6, bodyShare: 1 };
 
 export const FISH: Record<string, FishSpecies> = {
@@ -767,5 +923,8 @@ export const FISH: Record<string, FishSpecies> = {
   angel: { key: "angel", name: "Arabian angelfish (Pomacanthus maculosus)", length: 0.3, shape: ANGEL_SHAPE, paint: ANGEL_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.1, beatPerSpeed: 1.1, pec: 0.7, pecBeat0: 2.2, pecPerSpeed: 1.1, bodyShare: 0.4 }, cruise: 0.32, burst: 1.3, shy: 1.1, turn: 2.6, rough: 0.42, relief: 0.5, shadow: true },
   trevally: { key: "trevally", name: "bluefin trevally (Caranx melampygus)", length: 0.5, shape: TREVALLY_SHAPE, paint: TREVALLY_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.15 }, cruise: 0.9, burst: 3.6, shy: 3, turn: 2.2, rough: 0.3, relief: 0.2, shadow: true },
   cleaner: { key: "cleaner", name: "bluestreak cleaner wrasse (Labroides dimidiatus)", length: 0.085, shape: CLEANER_SHAPE, paint: CLEANER_PAINT, variants: 1, swim: { env: [0.01, -0.03, 0.1], wave: 1.1, beat0: 2.4, beatPerSpeed: 1.2, pec: 0.8, pecBeat0: 5, pecPerSpeed: 1.2, bodyShare: 0.3 }, cruise: 0.25, burst: 1, shy: 0.45, turn: 7, rough: 0.36, relief: 0.2, shadow: false },
+  banner: { key: "banner", name: "Red Sea bannerfish (Heniochus intermedius)", length: 0.18, shape: BANNER_SHAPE, paint: BANNER_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.65, pecBeat0: 3.2, pecPerSpeed: 1.2, bodyShare: 0.4 }, cruise: 0.22, burst: 1, shy: 2.2, turn: 3.2, rough: 0.42, relief: 0.4, shadow: false },
+  bigeye: { key: "bigeye", name: "crescent-tail bigeye (Priacanthus hamrur)", length: 0.28, shape: BIGEYE_SHAPE, paint: BIGEYE_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 1.4, pec: 0.4, pecBeat0: 1.6 }, cruise: 0.25, burst: 1.5, shy: 1.8, turn: 3, rough: 0.4, relief: 0.4, shadow: false },
+  barracuda: { key: "barracuda", name: "blackfin barracuda (Sphyraena qenie)", length: 0.85, shape: BARRACUDA_SHAPE, paint: BARRACUDA_PAINT, variants: 1, swim: { ...CARANGIFORM, env: [0.012, -0.04, 0.11], beat0: 1.1, beatPerSpeed: 1.1, pec: 0.1 }, cruise: 0.5, burst: 3.5, shy: 3.5, turn: 1.6, rough: 0.28, relief: 0.15, shadow: true },
   napoleon: { key: "napoleon", name: "humphead wrasse (Cheilinus undulatus)", length: 1.2, shape: NAPOLEON_SHAPE, paint: NAPOLEON_PAINT, variants: 1, swim: { env: [0.005, -0.01, 0.07], wave: 1.25, beat0: 0.55, beatPerSpeed: 0.9, pec: 0.8, pecBeat0: 0.9, pecPerSpeed: 1.1, bodyShare: 0.35 }, cruise: 0.45, burst: 1.6, shy: 3.5, turn: 0.9, rough: 0.45, relief: 1, shadow: true },
 };

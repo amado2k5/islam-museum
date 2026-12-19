@@ -5,6 +5,7 @@ import { SURGE_PERIOD, curve, surge } from "../src/view/life/util";
 import { gillAt, outline, rayAt, rayOf } from "../src/view/life/fish";
 import { MANTA_EYE, mantaGeometry } from "../src/view/life/manta";
 import { finRayLine, hash1, scaleCell } from "../src/view/life/skin";
+import { DEPTHS } from "../src/view/life/life";
 import { FISH } from "../src/view/life/species";
 import { TURTLE, TURTLE_EYE, TURTLE_HEAD, carapacePoint, dome, limbLength, outAt, rim, scuteAt, turtleEyeOut, turtleGeometry, underY } from "../src/view/life/turtle";
 
@@ -263,5 +264,40 @@ describe("the reef manta", () => {
     expect(built[0]!.triangles).toBeGreaterThan(built[1]!.triangles * 2);
     expect(built[1]!.triangles).toBeGreaterThan(built[2]!.triangles * 2);
     for (const b of built) expect(b.span[0]).toBeCloseTo(1, 2);
+  });
+});
+
+describe("the fishes by depth", () => {
+  it("keeps the fishes of the reef's top above the fishes of the deeper slope", () => {
+    // the sergeants and the chromis leave off first, then the butterflyfish; the bannerfish begins above where
+    // the butterflyfish ends, so the two share the middle slope; the bigeyes and the barracuda are deeper still
+    expect(DEPTHS.sergeant).toBeGreaterThan(DEPTHS.chromis);
+    expect(DEPTHS.chromis).toBeGreaterThan(DEPTHS.butterfly);
+    expect(DEPTHS.banner).toBeGreaterThan(DEPTHS.butterfly);
+    expect(DEPTHS.bigeye).toBeLessThan(DEPTHS.banner);
+    expect(DEPTHS.barracuda).toBeLessThan(DEPTHS.bigeye);
+    for (const d of Object.values(DEPTHS)) expect(d).toBeLessThan(-10);
+  });
+
+  it("has the three fishes of the deeper slope, each the size of its kind", () => {
+    const [banner, bigeye, barracuda] = [FISH.banner!, FISH.bigeye!, FISH.barracuda!];
+    expect(banner.name).toContain("Heniochus intermedius");
+    expect(bigeye.name).toContain("Priacanthus hamrur");
+    expect(barracuda.name).toContain("Sphyraena qenie");
+    expect(banner.length).toBeGreaterThan(0.12);
+    expect(banner.length).toBeLessThan(0.25);
+    expect(bigeye.length).toBeGreaterThan(0.2);
+    expect(bigeye.length).toBeLessThan(0.45);
+    expect(barracuda.length).toBeGreaterThan(0.6);
+    expect(barracuda.length).toBeLessThan(1.4);
+    // a barracuda is long and low, a bannerfish tall: the body's greatest depth as a share of its length
+    const deep = (sp: (typeof FISH)[string]) => { const o = outline(sp.shape); return Math.max(...Array.from({ length: 41 }, (_, i) => o.up(i / 40) + o.down(i / 40))); };
+    expect(deep(barracuda)).toBeLessThan(0.2);
+    expect(deep(banner)).toBeGreaterThan(deep(bigeye));
+    expect(deep(bigeye)).toBeGreaterThan(deep(barracuda) * 1.5);
+    // the bigeye is red, as its kind is
+    const [r, g, b] = bigeye.paint.body(0.5, 0.3, 0, outline(bigeye.shape));
+    expect(r).toBeGreaterThan(g * 1.5);
+    expect(r).toBeGreaterThan(b * 1.5);
   });
 });
