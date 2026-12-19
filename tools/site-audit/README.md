@@ -92,7 +92,7 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 93 Chromium cases (92 in Firefox/WebKit) cover seven languages in
+The default 95 Chromium cases (94 in Firefox/WebKit) cover seven languages in
 Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
 onward cue must fit; the complete document intentionally continues below it.
 The nine Viewpoint routes and Browse are checked in their exact order, with their
@@ -126,6 +126,12 @@ shown before, and the link must be within 8 px of where it was. Chromium under
 Playwright keeps no page for Back, so this is the rebuilt-page path; whatever
 the homepage draws at random must be saved in its history entry
 (`museumFeatured` beside `museumDiscovery` and `museumArrivalSubject`).
+Two `journey-continue-link-back-*` cases press "Continue exploring", require
+one new room with the focus on its heading, follow that room's explorer link
+with a press and release that arrive together, and come Back: the same number of
+rooms, and the link within 8 px of where it was. The first half is the WebKit
+path (a tap that the room swallowed), the second is the rebuilt-page path in
+Chromium. Every sample build has the explorer pages.
 Three `fragment-late-*` cases hold fonts and pictures back by 700 ms and require
 the arrival at `/ar/#wings` (with and without JavaScript) and `/ur/#tour` to land
 on its section. The homepage scrolls at once until it has loaded

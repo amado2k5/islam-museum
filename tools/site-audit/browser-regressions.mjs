@@ -528,6 +528,38 @@ try {
     });
   }
 
+  // The Journey. "Continue exploring" adds a room and moves the focus to its heading. A link in that room must answer
+  // a press and release that arrive together, as a tap does, and Back must rebuild the same rooms around the same
+  // place. WebKit lost the tap while a :focus-within rule switched the room's content-visibility: the press took the
+  // focus out of the room, the room's content was left out until the next frame, and the release landed on the room
+  // (19 December 2026). The link followed is the room's explorer card, whose page every sample build has.
+  for (const [lang, viewport] of [['en', { width: 1280, height: 720 }], ['ar', { width: 390, height: 844 }]]) {
+    await test(`journey-continue-link-back-${lang}-${viewport.width}`, { viewport }, async ({ page, check }) => {
+      await goto(page, `/${lang}/`);
+      const rooms = page.locator('[data-journey-room]'), more = page.locator('[data-journey-more]');
+      const first = await rooms.count();
+      await more.scrollIntoViewIfNeeded(); await settleScroll(page);
+      await more.click();
+      await page.waitForFunction(n => document.querySelectorAll('[data-journey-room]').length === n + 1, first);
+      await settleScroll(page);
+      const link = rooms.last().locator('.journey-card-explorer h4 a');
+      check('continue_adds_one_room_and_moves_focus_to_its_heading', await rooms.last().evaluate(room => document.activeElement?.matches('.journey-room-label') === true && room.contains(document.activeElement)), { rooms: await rooms.count() });
+      await link.evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'instant' })); await settleScroll(page);
+      const place = async () => ({ rooms: await rooms.count(), top: await rooms.count() > first ? await link.evaluate(e => e.getBoundingClientRect().top) : null });
+      const href = await link.getAttribute('href'), box = await link.boundingBox(), was = await place();
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.down(); await page.mouse.up();
+      const followed = await page.waitForURL(url => url.pathname === href, { timeout: 15000 }).then(() => true, () => false);
+      check('a_tap_on_a_link_in_the_new_room_follows_it', followed, { href, url: page.url() });
+      if (!followed) return;
+      await page.waitForLoadState('load'); await requireBuiltPage(page);
+      await page.goBack({ waitUntil: 'load' }); await requireBuiltPage(page);
+      let now;
+      const deadline = Date.now() + 15000;
+      do { await settleScroll(page); now = await place(); } while ((now.rooms !== was.rooms || Math.abs(now.top - was.top) > 8) && Date.now() < deadline);
+      check('native_back_rebuilds_the_journey_rooms_at_the_same_place', now.rooms === was.rooms && Math.abs(now.top - was.top) <= 8, { was, now });
+    });
+  }
+
   for (const lang of ['en','ar']) for (const theme of ['light','dark','white']) {
     await test(`compact-tools-${lang}-${theme}`, { viewport: { width: 320, height: 568 } }, async ({ page, check, shot }) => {
       await goto(page, `/${lang}/`); await appearance(page, theme); await openNavigation(page);
