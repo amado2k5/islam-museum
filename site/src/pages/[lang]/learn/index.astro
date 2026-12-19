@@ -20,6 +20,9 @@ const doorHref = (b: (typeof bands)[number]) => (b.wing === "shabab" ? `/${lang}
 ---
 <BaseLayout lang={lang} title={E.title} description={E.lede} path={`/${lang}/learn/`}>
   <div class="wrap edu museum-browser-frame" style="padding-block:10px 24px" data-pagefind-ignore>
+    <nav class="ui muted" aria-label={T.entity.breadcrumb} style="margin:0 0 .6rem">
+      <a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › {E.title}
+    </nav>
     <section class="edu-hero">
       <p class="ui" style="color:var(--gold);margin:0 0 .2rem">{T.nav.learn}</p>
       <h1>{E.title}</h1>
