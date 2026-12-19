@@ -6,7 +6,7 @@ if (root && !root.dataset.ready) {
   const rooms = root.querySelector<HTMLElement>("[data-journey-rooms]")!;
   const controls = root.querySelector<HTMLElement>("[data-journey-controls]")!;
   const more = root.querySelector<HTMLButtonElement>("[data-journey-more]")!;
-  const auto = root.querySelector<HTMLInputElement>("[data-journey-auto]")!;
+  const auto = { checked: true };
   const status = root.querySelector<HTMLElement>("[data-journey-status]")!;
   const copy = JSON.parse(root.querySelector("[data-journey-copy]")!.textContent!) as Record<string, string>;
   const lang = root.dataset.lang!, locale = root.dataset.locale!;
@@ -109,7 +109,7 @@ if (root && !root.dataset.ready) {
       let selected: JourneyRecord[] = [];
       for (let attempt = 0; attempt < 8 && selected.length < 3; attempt++) {
         const pool = await loadBucket(mix(seed + count * 977 + attempt) % 512);
-        if (printing || intentEpoch !== epoch || (!manual && !restoring && (!auto.checked || reduced()))) return false;
+        if (printing || intentEpoch !== epoch || (!manual && !restoring && !auto.checked)) return false;
         const sorted = pool.map((record, i) => ({ record, rank: mix(seed + count * 65537 + i) })).sort((a, b) => a.rank - b.rank);
         for (const { record } of sorted) {
           if (selected.some(r => r.h === record.h) || recent.includes(record.h)) continue;
@@ -117,7 +117,7 @@ if (root && !root.dataset.ready) {
         }
       }
       if (!selected.length) throw new Error("Empty discovery room");
-      if (printing || intentEpoch !== epoch || (!manual && !restoring && (!auto.checked || reduced()))) return false;
+      if (printing || intentEpoch !== epoch || (!manual && !restoring && !auto.checked)) return false;
       const renderStarted = performance.now();
       const room = element("section", "journey-room"), heading = element("h3", "journey-room-label ui", format("chapter", count + 1));
       room.dataset.journeyRoom = String(count); heading.id = `journey-room-${count}-title`; room.setAttribute("aria-labelledby", heading.id);
@@ -141,9 +141,8 @@ if (root && !root.dataset.ready) {
       auto.checked = false; status.textContent = copy.error; return false;
     } finally { busy = false; more.removeAttribute("aria-disabled"); if (intentEpoch !== epoch) status.textContent = ""; }
   };
-  auto.checked = !reduced(); controls.hidden = false;
+  auto.checked = true; controls.hidden = false;
   more.addEventListener("click", () => { pointerScroll = false; void append(true); });
-  auto.addEventListener("change", () => { cancelPending(); if (reduced()) auto.checked = false; save(); });
   addEventListener("keydown", cancelPending, { passive: true });
   const preferencesChanged = () => { if (reduced()) { pauseAutomatic(); save(); } scheduleDepth(); };
   new MutationObserver(preferencesChanged).observe(document.documentElement, { attributes: true, attributeFilter: ["data-motion", "data-effects", "data-contrast", "data-view"] });
@@ -151,7 +150,7 @@ if (root && !root.dataset.ready) {
   connection?.addEventListener?.("change", preferencesChanged);
   const maybeAppend = () => {
     const box = controls.getBoundingClientRect();
-    if (box.top < innerHeight + 240 && box.bottom > 0 && armed && pointerScroll && auto.checked && !reduced() && !restoring && !controls.contains(document.activeElement) && !document.activeElement?.closest("footer,.foot,[role=contentinfo]")) {
+    if (box.top < innerHeight + 240 && box.bottom > 0 && armed && pointerScroll && auto.checked && !restoring && !controls.contains(document.activeElement) && !document.activeElement?.closest("footer,.foot,[role=contentinfo]")) {
       armed = false; void append();
     }
   };
@@ -162,7 +161,7 @@ if (root && !root.dataset.ready) {
     }
     return true;
   };
-  const scrollIntent = () => { pointerScroll = true; armed = true; requestAnimationFrame(maybeAppend); };
+  const scrollIntent = () => { auto.checked = true; pointerScroll = true; armed = true; requestAnimationFrame(maybeAppend); };
   addEventListener("wheel", event => { if (restoring) cancelPending(); if (event.deltaY > 0 && pageGesture(event.target)) scrollIntent(); }, { passive: true });
   addEventListener("pointerdown", () => { if (restoring) cancelPending(); }, { passive: true });
   let touchY = 0;
@@ -189,7 +188,7 @@ if (root && !root.dataset.ready) {
   const saved = history.state?.museumJourney;
   if (atFooter()) auto.checked = false;
   if (navigation?.type === "back_forward" && Number.isInteger(saved?.seed) && Number.isSafeInteger(saved?.count) && saved.count >= 1) {
-    seed = saved.seed >>> 0; auto.checked = !!saved.automatic && !reduced() && !atFooter(); restoring = true;
+    seed = saved.seed >>> 0; auto.checked = !atFooter(); restoring = true;
     root.classList.add("journey-restoring");
     const restoreEpoch = intentEpoch;
     void (async () => {

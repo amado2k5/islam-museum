@@ -85,3 +85,5 @@ grow dynamically; do not reintroduce a global percentage timeline blindly.
 ## Owner update: no homepage footer
 
 The homepage has no footer element or terminal footer scene. The complete former footer destinations remain in a collapsed About/resources navigation directory before the continuing Journey; native fragment opening keeps old anchors discoverable. Inner pages retain the full footer. The Journey has no room-count cap. Its explorer rotation visits every existing explorer before repeating, with a per-visit starting offset. Keyboard/reduced-effects/manual continuation safeguards remain. The latest change requires final compiled acceptance; older footer-specific assertions must be revised to assert preserved destinations and inner-page footers rather than a homepage footer.
+
+Automatic continuation needs no checkbox: deliberate forward wheel/touch intent resumes loading by default, including reduced-motion visitors. Reduced effects govern decorative motion. Keyboard/manual continuation and interruption guards remain; there is no automatic idle loading loop.
