@@ -324,7 +324,7 @@ async function start(): Promise<void> {
   }
   // ---- the sailing boats on the surface, with nobody in them: the museum's own, with its mark on their sails and
   // its addresses on their sides (view/boats/; ?boats=off leaves the surface bare)
-  const boats = query.get("boats") !== "off" ? new Boats(world.seed, { x: ARRIVAL.x, z: ARRIVAL.z }, { boat_volunteer: t.boat_volunteer ?? "", boat_history: t.boat_history ?? "", boat_shop: t.boat_shop ?? "" }, getComputedStyle(document.body).fontFamily || "sans-serif", lang === "ar" || lang === "ur") : undefined;
+  const boats = query.get("boats") !== "off" ? new Boats(stage.medium, world.seed, { x: ARRIVAL.x, z: ARRIVAL.z }, { boat_volunteer: t.boat_volunteer ?? "", boat_history: t.boat_history ?? "", boat_shop: t.boat_shop ?? "" }, getComputedStyle(document.body).fontFamily || "sans-serif", lang === "ar" || lang === "ur") : undefined;
   if (boats) stage.scene.add(boats.group);
   // the dusk: the sea's own by depth (dusk.ts), or a place's where that is deeper (?dusk=off leaves the sea's out)
   const deepDusk = query.get("dusk") !== "off";

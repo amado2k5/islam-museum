@@ -8,8 +8,8 @@ import { describe, expect, it } from "vitest";
 import { ARRIVAL } from "../src/arrival";
 import { baseHeight, sectorOf } from "../src/data/terrain";
 import { COLOURS, REACH } from "../src/ui/radar";
-import { BEAM, BODY, FLAME, SOURCE, TAKEN, aim, along, bright, light, lit, passed, passing, reach, shaded, spread, turned, wide } from "../src/view/beacon/beam";
-import { BASE, DOOR, DOOR_APEX, DUSK, FIRE, KEY, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, floorOf, solidsOf } from "../src/view/beacon/plan";
+import { BEAM, BODY, FLAME, SOURCE, TAKEN, aim, along, bright, clear, light, lit, passed, passing, reach, shaded, spread, turned, wide } from "../src/view/beacon/beam";
+import { BASE, DOOR, DOOR_APEX, DUSK, FALLEN, FIRE, KEY, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, floorOf, solidsOf } from "../src/view/beacon/plan";
 import { DUSK_MOST } from "../src/view/dusk";
 import { KEY as MILL } from "../src/view/mill/plan";
 
@@ -169,6 +169,24 @@ describe("the light of the fire in the water", () => {
     expect(shaded(at(5), at(8))).toBe(false);
     const beside = at(8);
     expect(shaded(at(14), [beside[0], beside[1] + BODY * 3, beside[2]])).toBe(false);
+  });
+  it("flickers as it sweeps behind the lantern's piers, and more gets out where a pier has fallen", () => {
+    const pier = (k: number) => ((k + 0.5) / LANTERN.piers) * Math.PI * 2;
+    expect(clear(pier(FALLEN))).toBeGreaterThan(clear(pier(4)));
+    // through the gap the fallen pier left, all of it gets out
+    expect(clear(pier(FALLEN))).toBe(1);
+    let [least, most] = [1, 0];
+    for (let a = 0; a < Math.PI * 2; a += 0.01) {
+      const c = clear(a);
+      expect(c).toBeGreaterThan(0.5);
+      expect(c).toBeLessThanOrEqual(1);
+      expect(Math.abs(clear(a + 0.01) - c)).toBeLessThan(0.05);
+      [least, most] = [Math.min(least, c), Math.max(most, c)];
+    }
+    expect(most - least).toBeGreaterThan(0.05);
+    // a whole turn on, the same; and the same from one whole pier to the next
+    expect(clear(1.3 + Math.PI * 2)).toBeCloseTo(clear(1.3), 9);
+    expect(clear(pier(4))).toBeCloseTo(clear(pier(5)), 9);
   });
   it("passes over a place more quickly the farther out it is", () => {
     expect(passing(30)).toBeLessThan(passing(10));

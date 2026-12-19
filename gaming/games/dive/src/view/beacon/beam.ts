@@ -12,10 +12,14 @@
 // A body in the beam takes the light from the water behind it: the diver throws a shadow down the beam.
 //
 // Plain numbers and no drawing, so that it can be tested. Lengths are metres, times seconds, in the place's frame.
-import { FIRE, MIRROR } from "./plan";
+import { FALLEN, FIRE, LANTERN, MIRROR } from "./plan";
 
-/** How much of each colour (red, green, blue) one metre of this sea's clear water takes: shares per metre, by order of size as measured for clear ocean water. */
-export const TAKEN = [0.34, 0.07, 0.045] as const;
+/**
+ * How much of each colour (red, green, blue) one metre of this sea's clear water takes: shares per metre, by order
+ * of size as measured for clear ocean water. The red here is a flame's red, which is mostly orange (about 600 to
+ * 620 nm): water takes about a quarter of it in a metre, less than it takes of the deep red beyond.
+ */
+export const TAKEN = [0.24, 0.07, 0.045] as const;
 /** The fire's own colour, as shares of red, green and blue: a flame is rich in red and poor in blue. */
 export const FLAME = [1, 0.62, 0.24] as const;
 /** The beam: half its angle of spread (degrees), how far it is drawn (metres), how far below level it is aimed (degrees). */
@@ -97,3 +101,25 @@ export const passing = (d: number): number => {
   const arc = (2 * wide(d)) / Math.max(1e-6, d * c);
   return (Math.min(Math.PI * 2, arc) / (Math.PI * 2)) * MIRROR.period;
 };
+
+/**
+ * How much of the beam gets out between the lantern's piers when the mirror is turned to an angle. A pier is a
+ * strip across the beam's disc, and the share it hides is the strip's area over the disc's: its width times the
+ * chord of the disc where it stands. The disc is wider than an opening, so between whole piers some pier is always in the beam; how
+ * much is hidden changes as the beam sweeps, and the beam flickers a little as a light does behind the bars of
+ * its lantern. Where a pier has fallen more gets out.
+ */
+export function clear(angle: number): number {
+  const disc = wide(LANTERN.at);
+  let hidden = 0;
+  for (let k = 0; k < LANTERN.piers; k++) {
+    if (k === FALLEN) continue;
+    const at = ((k + 0.5) / LANTERN.piers) * Math.PI * 2;
+    const off = Math.abs(((angle - at + Math.PI * 3) % (Math.PI * 2)) - Math.PI);
+    if (off >= Math.PI / 2) continue;
+    const x = LANTERN.at * Math.tan(off);
+    if (x >= disc) continue;
+    hidden += (LANTERN.pier * 2 * Math.sqrt(disc * disc - x * x)) / (Math.PI * disc * disc);
+  }
+  return Math.max(0.3, 1 - hidden);
+}

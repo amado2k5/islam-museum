@@ -16,15 +16,15 @@
 //
 // Everything is drawn in the shader from where a point is; nothing is fetched. The plan is in plan.ts.
 import * as THREE from "three/webgpu";
-import { abs, atan, dot, exp, float, floor, fract, length, max, mix, mod, mx_fractal_noise_float, mx_noise_float, normalLocal, normalWorld, positionLocal, positionWorld, sin, smoothstep, step, uniform, vec2, vec3 } from "three/tsl";
+import { abs, atan, dot, exp, float, floor, fract, frontFacing, length, max, mix, mod, mx_fractal_noise_float, mx_noise_float, normalLocal, normalWorld, positionLocal, positionWorld, sin, smoothstep, step, uniform, vec2, vec3 } from "three/tsl";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
 import type { Medium } from "../optics";
 import { seeded } from "../reef/rocks";
 import { jar, lumpMaterial } from "../noria/noria";
 import { type G, type Laid, MORTAR, type N, archLine, archOut, band, box, finish, hash, join, sandMaterial, slab } from "../observatory/observatory";
-import { BEAM, FLAME, SOURCE, TAKEN, aim, along, lit, turned, wide, BODY } from "./beam";
-import { BASE, DOOR, DUSK, FIRE, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, WALK, floorOf, solidsOf } from "./plan";
+import { BEAM, BODY, FLAME, SOURCE, TAKEN, aim, along, clear, lit, turned, wide } from "./beam";
+import { BASE, DOOR, DUSK, FALLEN, FIRE, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, WALK, floorOf, solidsOf } from "./plan";
 
 const TAU = Math.PI * 2;
 const RAD = Math.PI / 180;
@@ -82,7 +82,7 @@ function ashlar(m: Medium, eye: U): THREE.MeshStandardNodeMaterial {
 }
 
 /** Old bronze, lit by the fire beside it. */
-function bronze(m: Medium, eye: U, bright = 0.5): THREE.MeshStandardNodeMaterial {
+function bronze(m: Medium, eye: U, bright = 0.5, faced = false): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const pl = positionLocal as N;
   const green = smoothstep(0.1, 0.6, mx_fractal_noise_float(pl.mul(3.1), 3, 2, 0.5).mul(0.5).add(0.5));
@@ -90,7 +90,9 @@ function bronze(m: Medium, eye: U, bright = 0.5): THREE.MeshStandardNodeMaterial
   material.colorNode = colour;
   material.roughnessNode = mix(float(0.4), float(0.8), green);
   material.metalnessNode = float(0.7);
-  material.emissiveNode = colour.mul(firelight(m, eye)).mul(bright);
+  // (a mirror is polished on its face only: its back is dull, and takes little of the fire)
+  const side: N = faced ? mix(float(0.12), float(1), float(frontFacing)) : float(1);
+  material.emissiveNode = colour.mul(firelight(m, eye)).mul(side.mul(bright));
   return material;
 }
 
@@ -103,6 +105,8 @@ export class LightTower {
   private triangles = 0;
   private readonly turning = new THREE.Group();
   private readonly body = uniform(new THREE.Vector3(0, -1e3, 0));
+  /** how much of the beam gets out between the lantern's piers just now */
+  private readonly gate = uniform(1);
   private readonly lumps: [number, number, number][] = [];
   private now = 0;
   private inBeam = false;
@@ -114,7 +118,7 @@ export class LightTower {
     return high + 0.4;
   }
 
-  /** `eye` is how far the eye has opened (`Stage.eye`): what gives its own light here is divided by it, so the fire looks the same in the dark as in the dim. */
+  /** `eye` is how far the eye has opened (`Stage.eye`): what gives its own light here is divided by it, so the fire looks the same in the dark as in the dim. Its colour far off is the water's doing: the red of it is lost on the way to the eye. */
   constructor(terrain: Terrain, m: Medium, at: { x: number; z: number }, seed: number, eye: U) {
     this.x = at.x;
     this.z = at.z;
@@ -165,7 +169,7 @@ export class LightTower {
     for (let k = 0; k < LANTERN.piers; k++) {
       const ang = ((k + 0.5) / LANTERN.piers) * TAU;
       // (one pier has fallen, on the south)
-      if (k === 1) continue;
+      if (k === FALLEN) continue;
       wall.push(box(LANTERN.pier, LANTERN.y1 - LANTERN.y0, LANTERN.pier, 0, LANTERN.y0, 0).rotateY(-ang).translate(Math.cos(ang) * LANTERN.at, 0, Math.sin(ang) * LANTERN.at));
     }
     wall.push(prism(LANTERN.floor - 0.1, LANTERN.y1, LANTERN.y1 + 0.3, 8));
@@ -188,15 +192,15 @@ export class LightTower {
     const halo = additive();
     const facing = abs(dot((normalLocal as N).normalize(), (positionWorld as N).sub(m.eye).normalize()));
     halo.colorNode = vec3(FLAME[0], FLAME[1], FLAME[2]).mul(flicker).div(eye);
-    halo.opacityNode = facing.mul(facing).mul(facing).mul(0.5);
-    add([new THREE.SphereGeometry(1.5, 24, 16).translate(0, FIRE.y + 0.2, 0)], halo, "tower-fire-glow", false).renderOrder = 5;
+    halo.opacityNode = facing.mul(facing).mul(facing).mul(facing).mul(0.32);
+    add([new THREE.SphereGeometry(1.15, 24, 16).translate(0, FIRE.y + 0.2, 0)], halo, "tower-fire-glow", false).renderOrder = 5;
 
     this.turning.position.set(SOURCE[0], SOURCE[1], SOURCE[2]);
     this.turning.rotation.order = "YZX";
     this.turning.rotation.z = -BEAM.dip * RAD;
     const mirrorLine = Array.from({ length: 8 }, (_, i) => new THREE.Vector2(Math.max(0.01, (i / 7) * MIRROR.r), ((i / 7) ** 2) * 0.16));
     const mirror: G[] = [new THREE.LatheGeometry(mirrorLine, 36).rotateZ(-Math.PI / 2).translate(-MIRROR.back, 0, 0), new THREE.TorusGeometry(MIRROR.r, 0.04, 8, 40).rotateY(Math.PI / 2).translate(-MIRROR.back + 0.16, 0, 0), new THREE.CylinderGeometry(0.05, 0.05, 1.2, 8).translate(-MIRROR.back - 0.06, -0.6, 0)];
-    const polished = bronze(m, eye, 1.6);
+    const polished = bronze(m, eye, 2.2, true);
     polished.side = THREE.DoubleSide;
     this.turning.add(mesh(mirror, polished, "tower-mirror"));
     // ---- the beam: the cone of water the mirror's light crosses. Each point of it is as bright as the light
@@ -213,10 +217,10 @@ export class LightTower {
     const f = dot(body, p).div(max(dot(p, p), 1e-6));
     const miss = length(body.sub(p.mul(f)));
     const shade = float(1).sub(step(0, f).mul(step(f, 1)).mul(float(1).sub(smoothstep(BODY * 0.8, BODY * 1.5, miss))));
-    beam.colorNode = left.mul(shade).mul(flicker).mul(float(1.5).div(eye));
+    beam.colorNode = left.mul(shade).mul(flicker).mul(this.gate).mul(float(1.2).div(eye));
     // (a shaft of lit water is seen through: deepest across its middle, thinning to nothing at its edges)
     const through = abs(dot((normalWorld as N).normalize(), (positionWorld as N).sub(m.eye).normalize()));
-    beam.opacityNode = float(1).sub(smoothstep(BEAM.reach * 0.6, BEAM.reach, far)).mul(smoothstep(0, 0.6, far)).mul(through.mul(through)).mul(0.55);
+    beam.opacityNode = float(1).sub(smoothstep(BEAM.reach * 0.25, BEAM.reach * 0.9, far)).mul(smoothstep(0, 0.6, far)).mul(through.mul(through)).mul(0.55);
     const shaft = new THREE.Mesh(cone, beam);
     shaft.name = "tower-beam";
     shaft.frustumCulled = false;
@@ -292,6 +296,7 @@ export class LightTower {
     this.now = time;
     const a = turned(time);
     this.turning.rotation.y = -a;
+    this.gate.value = clear(a);
     // the diver in the beam's own frame: its axis is x, from the mirror out
     const at = [eye.x - this.x, eye.y - this.floor, eye.z - this.z] as const;
     const u = aim(time);
@@ -342,6 +347,6 @@ export class LightTower {
 
   info(): Record<string, unknown> {
     const u = aim(this.now);
-    return { at: [this.x, Number(this.floor.toFixed(2)), this.z], triangles: Math.round(this.triangles), fire: Number((this.floor + FIRE.y).toFixed(2)), aim: u.map((v) => Number(v.toFixed(3))), turned: Number((turned(this.now) % TAU).toFixed(3)), inBeam: this.inBeam };
+    return { at: [this.x, Number(this.floor.toFixed(2)), this.z], triangles: Math.round(this.triangles), fire: Number((this.floor + FIRE.y).toFixed(2)), aim: u.map((v) => Number(v.toFixed(3))), turned: Number((turned(this.now) % TAU).toFixed(3)), inBeam: this.inBeam, clear: Number(this.gate.value.toFixed(3)) };
   }
 }
