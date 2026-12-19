@@ -121,7 +121,7 @@ export function denizens(ctx: SeabedContext, i: number, j: number): Animal[] {
     if ((kind === "eel" && (y > DEEP.eel || ctx.built?.(x, z))) || (kind === "fan" && y > DEEP.fan)) return;
     const a = animal(kind, x, z, y, size, variant, seeded(mixKey(out.length + 1, key, 0x51)));
     // (an eel faces the current it feeds from; a fan stands across it)
-    if (kind === "eel" || kind === "fan") a.yaw = Math.atan2(UPSTREAM.x, UPSTREAM.z) + (a.rnd() - 0.5) * (kind === "eel" ? 0.5 : 0.7);
+    if (kind === "eel" || kind === "fan") a.yaw = Math.atan2(UPSTREAM.x, UPSTREAM.z) + (a.rnd() - 0.5) * (kind === "eel" ? 1.1 : 0.7);
     out.push(a);
   };
   // sea stars: one or two
@@ -708,8 +708,8 @@ export function eelMaterial(): THREE.MeshStandardNodeMaterial {
     (p, fin, _pivot, _hinge, ia) => {
       // it sways more the higher up its body, and when it draws down the whole of it sinks into the sand
       const sway = fin.y.mul(fin.y);
-      const x = p.x.add(sin(ia.x.add(fin.y.mul(3.2))).mul(0.07).mul(sway));
-      const z = p.z.add(sin(ia.x.mul(0.7).add(fin.y.mul(2.1))).mul(0.05).mul(sway));
+      const x = p.x.add(sin(ia.x.add(fin.y.mul(3.2))).mul(0.14).mul(sway));
+      const z = p.z.add(sin(ia.x.mul(0.7).add(fin.y.mul(2.1))).mul(0.11).mul(sway));
       return vec3(x, p.y.sub(float(1).sub(ia.y).mul(0.97)), z);
     },
     (_fin, _il) => {
@@ -731,9 +731,11 @@ export function fanMaterial(): THREE.MeshStandardNodeMaterial {
     (_fin, il) => {
       const g = positionGeometry as N;
       // red, orange or violet, with the pale specks of its polyps
-      const base = pick(il.x, vec3(0.72, 0.1, 0.12), vec3(0.95, 0.5, 0.1), vec3(0.5, 0.22, 0.62));
+      // (the muted colours such fans have at depth: plum, ochre, slate)
+      const base = pick(il.x, vec3(0.42, 0.15, 0.2), vec3(0.55, 0.4, 0.18), vec3(0.3, 0.27, 0.42));
       const polyps = smoothstep(0.3, 0.5, mx_noise_float(g.mul(70)));
-      return { colour: mix(base, vec3(0.95, 0.9, 0.82), polyps.mul(0.4)), rough: float(0.8) };
+      const shade = smoothstep(-0.02, 0.02, g.z).mul(0.3).add(0.7);
+      return { colour: mix(base, vec3(0.8, 0.76, 0.68), polyps.mul(0.3)).mul(shade), rough: float(0.85) };
     },
   );
 }

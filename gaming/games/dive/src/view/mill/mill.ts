@@ -244,7 +244,9 @@ export class WindMill {
     const bedY = STONES.plinth + 0.15;
     for (const mill of MILLS) still.push(new THREE.CylinderGeometry(STONES.bed, STONES.bed, 0.3, 44).translate(mill.x, bedY, 0));
     still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, STONES.thick, 44).rotateX(1.12).translate(MILLS[1].x + 0.25, 0.7, 1.28));
-    for (const [x, lean] of [[-5.3, 0.24], [-3.7, 0.3]] as const) still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, 0.24, 44).rotateX(Math.PI / 2 - lean).translate(x, 0.62, H.z0 - 0.36));
+    // (no two alike: one leans on the wall, a worn-down smaller one lies nearly flat in the sand before it)
+    still.push(new THREE.CylinderGeometry(STONES.r, STONES.r, 0.24, 44).rotateX(Math.PI / 2 - 0.24).translate(-5.3, 0.6, H.z0 - 0.36));
+    still.push(new THREE.CylinderGeometry(STONES.r * 0.8, STONES.r * 0.84, 0.17, 44).rotateX(0.16).rotateZ(-0.09).rotateY(0.7).translate(-3.1, 0.13, H.z0 - 1.5));
     add(still, stone, "mill-stones");
 
     // ---- timber that does not turn: the beam over each working wheel that holds its shaft's head, the fallen
@@ -276,7 +278,9 @@ export class WindMill {
       const vanes: G[] = [];
       const collars: G[] = [];
       const shaftFrom = mill.works ? stoneY : DECK - 0.1;
-      const shaftTo = mill.works ? top - 0.28 : DECK + 3.4;
+      // (the broken wheel's shaft still stands its whole height, so the arms of the vanes it keeps hang on it and
+      // nothing is left in the air; what it lost is its head beam, its other vanes and its stone)
+      const shaftTo = mill.works ? top - 0.28 : DECK + ROTOR.foot + ROTOR.high + 0.15;
       parts.push(new THREE.CylinderGeometry(ROTOR.hub, ROTOR.hub, shaftTo - shaftFrom, 14).translate(0, (shaftFrom + shaftTo) / 2, 0));
       const [y0, wide] = [DECK + ROTOR.foot, ROTOR.r - ROTOR.inner];
       for (let k = 0; k < ROTOR.vanes; k++) {
@@ -361,7 +365,33 @@ export class WindMill {
     // (sand along the kerbs and in the terrace's corners, so that its edge is not a ruled line; and banked about
     // the two spare stones that lean by the wall, which have stood there long enough to be half buried)
     for (const [x, z] of [[T.x0 + 1.0, -7.5], [T.x0 + 0.9, -1.5], [T.x0 + 1.1, 4.5], [T.x1 - 1.0, 8.6], [T.x1 - 0.9, 2.5], [T.x1 - 1.1, -3.5], [-8.5, T.z1 - 1.0], [-2.5, T.z1 - 0.8], [3.5, T.z1 - 1.0], [9.5, T.z1 - 0.9], [-9, T.z0 + 0.9], [-1.5, T.z0 + 1.0], [6.5, T.z0 + 0.9], [T.x0 + 1.4, T.z0 + 1.4], [T.x1 - 1.4, T.z0 + 1.4]] as const) drift(x, z, 1.1 + rnd() * 0.9, 0.2 + rnd() * 0.16);
-    heaps.push(heap(1.5, 0.42, 0.9, -5.3, 0, H.z0 - 0.75), heap(1.4, 0.38, 0.85, -3.7, 0, H.z0 - 0.8), heap(2.4, 0.2, 1.3, -4.5, 0, H.z0 - 1.3));
+    heaps.push(heap(1.5, 0.42, 0.9, -5.3, 0, H.z0 - 0.75), heap(1.1, 0.16, 0.9, -3.7, 0, H.z0 - 1.9), heap(2.4, 0.14, 1.3, -4.3, 0, H.z0 - 1.4));
+    // (outside the terrace, on the sea floor: sand banked against the footing all round and deepest at the
+    // corners, and stones fallen from it, so that its edges and corners are not ruled lines on the slope)
+    const ground = (x: number, z: number): number => terrain.height(at.x + x, at.z + z) - this.floor;
+    const reach = STEPS[STEPS.length - 1]!.out;
+    const bank = (x: number, z: number, size: number, high: number): void => {
+      const y = ground(x, z);
+      heaps.push(heap(size * (0.9 + rnd() * 0.5), high * (0.8 + rnd() * 0.5), size * (0.9 + rnd() * 0.5), x, y, z));
+      const n = 1 + Math.floor(rnd() * 3);
+      for (let k = 0; k < n; k++) {
+        const a = rnd() * TAU, d = size * (0.3 + rnd() * 0.9);
+        const [lx, lz] = [x + Math.cos(a) * d, z + Math.sin(a) * d];
+        if (lx > T.x0 - reach && lx < T.x1 + reach && lz > T.z0 - reach && lz < T.z1 + reach) continue;
+        const [sw, sh, sd] = [0.4 + rnd() * 0.7, 0.25 + rnd() * 0.3, 0.3 + rnd() * 0.5];
+        outside.push(lumpOf(sw, sh, sd).rotateX((rnd() - 0.5) * 0.9).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.9).translate(lx, ground(lx, lz) + sh * 0.2, lz));
+      }
+    };
+    const outside: G[] = [];
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+      const [cx, cz] = [sx < 0 ? T.x0 - reach : T.x1 + reach, sz < 0 ? T.z0 - reach : T.z1 + reach];
+      bank(cx, cz, 2.6, 1.0);
+      bank(cx - sx * 2.2, cz + sz * 0.5, 2.0, 0.7);
+      bank(cx + sx * 0.5, cz - sz * 2.2, 2.0, 0.7);
+    }
+    for (let x = T.x0 + 2; x < T.x1 - 1; x += 3.4 + rnd() * 1.6) for (const z of [T.z0 - reach - 0.3, T.z1 + reach + 0.3]) bank(x + rnd(), z, 1.6 + rnd() * 0.8, 0.45);
+    for (let z = T.z0 + 2; z < T.z1 - 1; z += 3.4 + rnd() * 1.6) for (const x of [T.x0 - reach - 0.3, T.x1 + reach + 0.3]) bank(x, z + rnd(), 1.6 + rnd() * 0.8, 0.45);
+    add(outside, lumpMaterial(m, vec3(0.33, 0.35, 0.33), 1.0), "mill-footing-fallen");
     // (and a little within the stones' room, in its eastern corners)
     heaps.push(heap(1.2, 0.15, 0.9, H.x1 - w - 0.9, 0, H.z1 - w - 0.8), heap(1.0, 0.12, 1.0, H.x1 - w - 0.8, 0, H.z0 + w + 0.9));
     add(heaps, sandMaterial(m), "mill-sand");
@@ -406,7 +436,8 @@ export class WindMill {
       for (let i = 0; i < SPECKS; i++) {
         const n = (k * SPECKS + i) * 3;
         carried(this.seeds[n]!, this.seeds[n + 1]!, this.seeds[n + 2]!, gone, mill.x, p);
-        const size = 0.009 * p[4]!;
+        // (small in the open water, largest where the stream is fastest: in the slot)
+        const size = 0.009 * p[4]! * (0.5 + 5 * Math.max(0, p[3]! - 1));
         e[0] = e[5] = size;
         // (drawn out along the stream by its speed, as a thing moving is seen)
         e[10] = size * (2 + 9 * p[3]! * (u / 0.7));
