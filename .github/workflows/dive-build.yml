@@ -63,6 +63,9 @@ jobs:
           cache-dependency-path: gaming/package-lock.json
       - name: Install the workspace's own dependencies
         run: npm ci --prefix gaming
+      - name: Compile the ocean from the museum's records at this commit
+        # Before the tests: some of them read the compiled ocean (data/generated/index.json).
+        run: npm --prefix gaming run dive:compile
       - name: Type-check
         run: npm --prefix gaming run typecheck
       - name: DIVE's unit tests
@@ -72,8 +75,6 @@ jobs:
         run: python3 tools/check-strings.py games/dive/i18n
       - name: Tests of the DIVE Worker and of the publisher
         run: node --test workers/dive/test/*.test.mjs
-      - name: Compile the ocean from the museum's records at this commit
-        run: npm --prefix gaming run dive:compile
       - name: Release build
         # The media pack is not in the release (media is never in git): the page looks for it beside itself on
         # DIVE's host, at /media/, where dive-media.yml puts it.
