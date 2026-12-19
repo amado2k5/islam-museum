@@ -41,7 +41,7 @@ export const CELL = 5;
 const REACH: Record<string, [number, number]> = { low: [14, 20], balanced: [20, 27] };
 const REACH_FULL: [number, number] = [26, 34];
 /** The most of each kind that may be drawn at once. */
-const ROOM: Record<Denizen, number> = { star: 64, urchin: 96, crab: 48, horse: 24, clam: 24, eel: 160, fan: 36 };
+const ROOM: Record<Denizen, number> = { star: 64, urchin: 96, crab: 48, horse: 24, clam: 24, eel: 160, fan: 72 };
 /** No small animal lives shallower than this (the swell breaks there), metres. */
 const SHALLOWEST = -2;
 /**
@@ -180,9 +180,9 @@ export function denizens(ctx: SeabedContext, i: number, j: number): Animal[] {
     }
   }
   // sea fans: one, two or three
-  if (rnd() < 0.3) {
-    const n = 1 + Math.floor(rnd() * 2.4);
-    for (let k = 0; k < n; k++) lie("fan", ...spot(), 0.35 + 0.5 * rnd(), Math.floor(rnd() * 3));
+  if (rnd() < 0.55) {
+    const n = 1 + Math.floor(rnd() * 3.6);
+    for (let k = 0; k < n; k++) lie("fan", ...spot(), 0.4 + 0.75 * rnd() * rnd() + 0.2 * rnd(), Math.floor(rnd() * 3));
   }
   return out;
 }
@@ -489,7 +489,7 @@ export function horseGeometry(): THREE.BufferGeometry {
 /** A garden eel standing out of the sand, its head bent to the current: its measure is its length above the sand. */
 export function eelGeometry(): THREE.BufferGeometry {
   const b = new Builder();
-  const r = 0.024;
+  const r = 0.031;
   tube(b, [[0, -0.04, 0, r], [0, 0.2, 0, r], [0, 0.45, 0.01, r], [0, 0.66, 0.045, r], [0, 0.82, 0.11, r * 1.05], [0, 0.9, 0.19, r * 1.2], [0, 0.92, 0.26, r * 1.05], [0, 0.915, 0.31, 0.006]], 7, BODY, 0);
   return b.geometry();
 }

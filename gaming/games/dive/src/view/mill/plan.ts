@@ -21,7 +21,7 @@ export const KEY = "mill-of-winds";
  * places and the darkest (the founder's word, 19 December 2026): where the other places' dusk is whole at 1, this
  * one goes on to `deep`, so the eye opens far less here and the diver's lamp does most of the seeing.
  */
-export const DUSK = { near: 30, far: 78, deep: 1.7 } as const;
+export const DUSK = { near: 15, far: 72, deep: 1.7 } as const;
 
 /** A pointed arch struck from two centres stands this high over its spring. */
 export const rise = (half: number, apart: number): number => Math.sqrt((half + apart) ** 2 - apart ** 2);
@@ -76,6 +76,11 @@ export function wing(cx: number): { ax: number; az: number; bx: number; bz: numb
 }
 
 /** What a diver cannot pass, in the place's own frame. Both doors are open, and so is the water before each slot. */
+/** The terrace's footing: two steps that stand out from its body, each `out` metres wide with its top `down` metres under the paving. */
+export const STEPS = [{ out: 1.1, down: 0.5 }, { out: 2.3, down: 1.05 }] as const;
+/** The broken mill's wing, in three lengths from its outer end in to the house: how high each still stands. */
+export const WING_BROKEN = [2.6, DECK + 1.1, DECK + HOUSE.high - 1.3] as const;
+
 export function solidsOf(): Solid[] {
   const out: Solid[] = [];
   const wall = (x0: number, x1: number, z0: number, z1: number, y0: number, y1: number): void => {
@@ -84,6 +89,7 @@ export function solidsOf(): Solid[] {
   const [T, H, w] = [TERRACE, HOUSE, HOUSE.wall];
   // the terrace's own body, down to below the ground
   wall(T.x0, T.x1, T.z0, T.z1, -T.skirt, 0);
+  for (const s of STEPS) wall(T.x0 - s.out, T.x1 + s.out, T.z0 - s.out, T.z1 + s.out, -T.skirt, -s.down);
   // the stones' room: the southern and eastern walls whole; the northern in two parts with the wall over its door;
   // the western in two parts with the wall over its door
   wall(H.x0, H.x1, H.z1 - w, H.z1, 0, H.room);
@@ -107,7 +113,7 @@ export function solidsOf(): Solid[] {
     for (let k = 0; k < 3; k++) {
       const [x0, x1] = [g.ax + ((g.bx - g.ax) * k) / 3, g.ax + ((g.bx - g.ax) * (k + 1)) / 3];
       const [z0, z1] = [g.az + ((g.bz - g.az) * (k + 1)) / 3, g.az + ((g.bz - g.az) * k) / 3];
-      wall(x0 - 0.1, x1 + 0.1, z0 - 0.1, z1 + 0.1, 0, m.works ? top : 2.6);
+      wall(x0 - 0.1, x1 + 0.1, z0 - 0.1, z1 + 0.1, 0, m.works ? top : WING_BROKEN[k]!);
     }
     // the wheel itself, and the stones under it
     wall(m.x - ROTOR.r, m.x + ROTOR.r, -ROTOR.r, ROTOR.r, DECK, top);
