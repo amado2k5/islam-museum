@@ -2,7 +2,7 @@
 // camera path through the sea as it stands.
 //
 //   npx tsx --tsconfig tsconfig.json games/dive/tools/film.ts <out dir> [--only a,b] [--fps 30] [--w 1920] [--h 1080] [--scale 2]
-//       [--q ultra] [--lang en] [--plan plan.json] [--stills 6] [--crf 10] [--headed]
+//       [--q ultra] [--lang en] [--plan plan.json] [--stills 6] [--crf 10] [--headed] [--shots file.ts]
 //
 // The page's own hook draws each frame (window.__DV__.film): the sea's time goes on by exactly one frame's length
 // and the camera stands where the shot's path says, so a film does not depend on how fast this machine draws. A
@@ -20,7 +20,8 @@ import { resolve } from "node:path";
 import { chromium, type Page } from "playwright-core";
 import { serveWorkspace } from "../../../tools/serve";
 import { fastest, poseAt, type Pose, type Shot } from "./film-path";
-import { SHOTS } from "./film-shots";
+import { pathToFileURL } from "node:url";
+import { SHOTS as FILM } from "./film-shots";
 
 const args = process.argv.slice(2);
 const opt = (name: string, fallback: string): string => {
@@ -41,6 +42,8 @@ const stills = Number(opt("stills", "0"));
 const crf = opt("crf", "10");
 const only = opt("only", "").split(",").filter(Boolean);
 const plan: Record<string, number> = args.includes("--plan") ? (JSON.parse(readFileSync(resolve(opt("plan", "")), "utf8")) as Record<string, number>) : {};
+// --shots file: another list of shots than the promotional film's (tools/tour-shots.ts, the tour of the seven places)
+const SHOTS: Shot[] = args.includes("--shots") ? ((await import(pathToFileURL(resolve(opt("shots", ""))).href)) as { SHOTS: Shot[] }).SHOTS : FILM;
 const shots = SHOTS.filter((s) => !only.length || only.includes(s.name));
 for (const name of only) if (!SHOTS.some((s) => s.name === name)) throw new Error(`no shot named ${name}`);
 const DEG = Math.PI / 180;
