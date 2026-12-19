@@ -5,14 +5,14 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { open, LESSON1, COURSE, expectNoSidewaysScroll } from "./support.mjs";
+import { corpusOf, parseShard, sliceOf, record, progress } from "./corpus.mjs";
 
 const WCAG = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 const STRUCTURE = ["heading-order", "page-has-heading-one", "landmark-one-main", "landmark-unique", "region", "duplicate-id-aria", "empty-heading", "list", "listitem", "definition-list", "dlitem", "skip-link"];
 
 /** Every page the build wrote, read from its own record, so a new page is tested without anyone adding it here. */
 async function allPages(request) {
-  const info = await (await request.get("/build.json")).json();
-  return info.pages.map((p) => p.path).filter((p) => p !== "/404.html");
+  return corpusOf(await (await request.get("/build.json")).json());
 }
 
 /** Show everything a reader could reach on the page: every step, every hint, every folded section. */
@@ -34,18 +34,23 @@ async function problems(page, where) {
 }
 async function expectClean(page, where) { expect(await problems(page, where)).toBe(""); }
 
-test("every page passes the automated WCAG 2.2 AA checks, folded and unfolded", async ({ page, request }) => {
-  const pages = await allPages(request);
+// The two loops over every page are tagged @corpus: CI runs them apart, a slice of the pages to each job (corpus.mjs).
+test("every page passes the automated WCAG 2.2 AA checks, folded and unfolded", { tag: "@corpus" }, async ({ page, request }, info) => {
+  const all = await allPages(request);
+  expect(all.length).toBeGreaterThan(15);
+  const pages = sliceOf(all, parseShard(process.env.SCHOOL_SHARD));
   // Every course adds its pages, so the time allowed grows with them.
   test.setTimeout(Math.max(600_000, pages.length * 6000));
-  expect(pages.length).toBeGreaterThan(15);
-  const found = [];
+  const found = [], checked = [];
   for (const path of pages) {
     await open(page, path);
     found.push(await problems(page, path));
     await unfold(page);
     found.push(await problems(page, `${path} (everything opened)`));
+    checked.push(path);
+    progress(`a11y ${info.project.name}`, checked.length, pages.length);
   }
+  record({ loop: "a11y", project: info.project.name, all, checked });
   expect(found.filter(Boolean).join("\n\n")).toBe("");
 });
 
@@ -71,12 +76,13 @@ test("feedback after an answer is announced and passes the checks", async ({ pag
 });
 
 for (const width of [320, 768, 1440]) {
-  test(`no page scrolls sideways at ${width}px`, async ({ page, request }, info) => {
+  test(`no page scrolls sideways at ${width}px`, { tag: "@corpus" }, async ({ page, request }, info) => {
     test.skip(info.project.name !== "desktop", "widths are set explicitly; one project is enough");
-    const pages = await allPages(request);
+    const all = await allPages(request);
+    const pages = sliceOf(all, parseShard(process.env.SCHOOL_SHARD));
     test.setTimeout(Math.max(300_000, pages.length * 3000));
     await page.setViewportSize({ width, height: 800 });
-    const wide = [];
+    const wide = [], checked = [];
     for (const path of pages) {
       await open(page, path);
       await unfold(page);
@@ -87,7 +93,10 @@ for (const width of [320, 768, 1440]) {
         return `${document.documentElement.scrollWidth}px: ${worst.join(", ")}`;
       });
       if (over) wide.push(`${path}  ${over}`);
+      checked.push(path);
+      progress(`reflow ${width}px`, checked.length, pages.length);
     }
+    record({ loop: `reflow-${width}`, project: info.project.name, all, checked });
     expect(wide.join("\n")).toBe("");
   });
 }
