@@ -89,7 +89,7 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 88 Chromium cases (87 in Firefox/WebKit) cover seven languages in
+The default 91 Chromium cases (90 in Firefox/WebKit) cover seven languages in
 Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
 onward cue must fit; the complete document intentionally continues below it.
 The nine Viewpoint routes and Browse are checked in their exact order, with their

@@ -171,6 +171,39 @@ describe("the first-paint script", () => {
   });
 });
 
+describe("letting the homepage go when the intro ends", () => {
+  const core = readFileSync(join(SHELL, "core.js"), "utf8");
+  const part = (from: string, to: string): string => core.slice(core.indexOf(from), core.indexOf(to));
+
+  it("does not wait for a pause: the hold ends a moment after the entrance is in view", () => {
+    const hold = Number(core.match(/var HOLD_MS = (\d+);/)?.[1]);
+    expect(hold, "long enough for the entrance to be seen").toBeGreaterThanOrEqual(200);
+    expect(hold, "short enough that a reader who keeps scrolling is answered").toBeLessThanOrEqual(600);
+    expect(core).toContain("holdEnd = leftAt + dur + HOLD_MS");
+    const settle = part("function settle()", "function finish()");
+    expect(settle, "a scroll event at or after the end of the hold lets the page go").toMatch(/t >= holdEnd\)\) release\(\)/);
+    expect(settle, "the timer never runs past the end of the hold").toMatch(/setTimeout\(due, Math\.min\([^;]*holdEnd - t\)\)/);
+  });
+
+  it("never sets the scroll position under a reader who is scrolling", () => {
+    const release = part("function release()", "function due()");
+    expect(release, "letting go changes layout only").not.toMatch(/jumpTo|scrollTo|scrollBy/);
+    expect(release).toContain('setAttribute("data-intro-kept"');
+    expect(release).toContain('removeAttribute("data-intro")');
+    expect(core, "the room kept above the homepage is this file's own rule").toContain("html[data-intro-kept] body::before");
+    expect(part("function settle()", "function finish()"), "a scroll event never collapses; it lets go or re-arms the timer").not.toContain("collapse()");
+    expect(part("function due()", "function settle()"), "the timer collapses only if the reader has been still").toMatch(/now\(\) - scrolledAt >= [^)]*\) collapse\(\); else \{ release\(\)/);
+  });
+
+  it("computes its scroll-behavior override before the instant move, as Chromium needs for scrollTo(0, 0)", () => {
+    const jump = part("function jumpTo(y)", "function start()");
+    const set = jump.indexOf('root.style.scrollBehavior = "auto"'), flush = jump.indexOf("getComputedStyle(root).scrollBehavior"), move = jump.indexOf("w.scrollTo(0, y)");
+    expect(set).toBeGreaterThan(-1);
+    expect(flush).toBeGreaterThan(set);
+    expect(move).toBeGreaterThan(flush);
+  });
+});
+
 describe("the homepage wiring", () => {
   it("mounts the intro on the homepage only, with a replay link, and reserves its room in plain CSS", () => {
     const landing = read("site/src/components/Landing.astro");

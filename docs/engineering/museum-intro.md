@@ -20,9 +20,11 @@ to add a scene. The founder asked for it on 18 December 2026; the plan and the r
 - **Leaving it.** Scroll to the end, or press **Skip intro** (top and bottom), or Escape, or move keyboard focus past
   it. A **Scroll to continue** prompt shows at the start and whenever the reader pauses; pressing it scrolls on by
   most of a screen. Scenes that travel sideways also mark both edges with the direction of travel.
-- **Arriving.** When the intro ends the homepage is already in place under it, at its entrance. It stays there while
-  the reader's leftover scrolling runs out, and starts to move only after a pause, so the entrance is seen. This is
-  done with layout (the page is stuck to the top of the window for a stretch of scroll), not by catching the wheel.
+- **Arriving.** When the intro ends the homepage is already in place under it, at its entrance. It rests there while
+  the intro fades and for about a third of a second more, so the entrance is seen and the speed a reader carried out
+  of the intro is spent; then it moves with the reader's next scroll. A reader who pauses, or turns back, is left at
+  the entrance. This is done with layout (the page is stuck to the top of the window for a stretch of scroll), not by
+  catching the wheel.
 - **Replay.** A "Replay the intro" link sits with the two small links under the entrance's search field
   (`.arrival-invitations` in `MuseumArrival.astro`) and plays the next one. It is deliberately not in the entrance's
   bottom row of shortcuts: that row and the onward cue share one line of a 1280 px window, and in four of the seven
@@ -41,9 +43,42 @@ to add a scene. The founder asked for it on 18 December 2026; the plan and the r
 
 The page reserves `pages × 100vh` of scroll at the top (`body::before`) and the stage is a fixed layer over it. Scroll
 position is the only input: `p = scrollY / reserved length`, smoothed a little, runs from 0 to 1. Scrolling is the
-browser's own; nothing is intercepted or snapped. At `p = 1` the stage fades out over the homepage and, once the
-reader pauses, the reserved length is removed and the scroll position corrected in the same step, so nothing jumps.
-If a file fails to load or a scene throws, the reserved length is removed and the homepage shows as usual.
+browser's own; nothing is intercepted or snapped. At `p = 1` the stage fades out over the homepage (900 ms), and
+the homepage is then let go (next section). If a file fails to load or a scene throws, the reserved length is
+removed and the homepage shows as usual.
+
+### Letting the homepage go
+
+When the intro ends, the homepage is stuck to the top of the window for a resting stretch of scroll (`html::after`,
+600vh), so leftover scrolling moves nothing. `core.js` lets it go in one of two ways (`settle`, `release`,
+`collapse`):
+
+- **The reader is still** (no scroll event for about a fifth of a second, and not before 700 ms after the intro
+  ended), or pressed Skip. `collapse` removes the reserved length and corrects the scroll position in the same step,
+  so nothing moves on screen.
+- **The reader is still scrolling** when the hold ends (`HOLD_MS`, 350 ms after the fade, about 1.25 s after the
+  intro ended), or turns back, or reaches the end of the resting stretch. `release` does not touch the scroll
+  position. It sets the room above the homepage to exactly what the reader has scrolled (`--intro-kept`, under
+  `html[data-intro-kept]`) and un-sticks the page, so the page moves with the reader's next scroll. If they turn
+  back, the room shrinks with them and the entrance stays at the top. `collapse` follows once the reader has been
+  still for 300 ms (`QUIET_MS`).
+
+Why two ways, and three faults that were live until this was written (19 December 2026):
+
+- Until then the page was let go only on a pause or at the end of the stretch. A reader who kept scrolling, waiting
+  for the page to move, never paused, and so scrolled six screens (eight to ten seconds) at the entrance.
+- A scroll position set while a wheel or a swipe is still running is not kept by every browser. Firefox animates
+  wheel scrolling on another thread and carried on to the old position, so a reader who turned back at the entrance,
+  or reached the end of the stretch, was thrown thousands of pixels down the homepage. That is why the position is
+  set only while the reader is still. Deferring the move to a timer was tried first and still failed now and then.
+- Chromium answers `scrollTo(0, 0)` from the style it last computed, so the instant move glided: the homepage
+  appeared about five screens down and ran back to its top. `jumpTo` now reads the `scroll-behavior` override back
+  before it moves.
+
+Between `release` and `collapse` the homepage's own top is at `scrollY = --intro-kept`, not at 0. Homepage code that
+needs the reader's place reads element positions, as it does today; code that must read `scrollY` should wait for
+the `resize` event that `collapse` sends. The rule for the room is injected by `core.js` itself, not written in the
+page's first-paint CSS, so the fix is one plain file and works with any copy of the homepage a browser still holds.
 
 Deploy cost: the homepage HTML changes (eight files); everything else is new plain files. No shared layout, style
 sheet or shell string changes, so no site-wide rewrite.
@@ -138,6 +173,11 @@ stages), `field.js` (walking forward), `garden.js` (pulling back).
 - `scripts/museum-intro.test.ts`: every scene has its script and its words in seven languages, the same number of
   lines in each, every `@path` and `$key` resolves, no network call or storage beyond the one key, the first-paint
   script lists every scene, the lede fragments still match the homepage lede.
+- `tools/site-audit/browser-regressions.mjs`: three cases (`intro-arrival-keeps-scrolling`, `-pauses`,
+  `-turns-back`) drive the end of an intro on the built page with wheel events. They check that the homepage moves
+  within three seconds for a reader who keeps scrolling, that a reader who pauses or turns back is left at the
+  entrance, and that letting the page go moves it by no more than the wheel did. Run them in Firefox and WebKit too
+  before changing `settle`, `release`, `collapse` or `jumpTo`: each engine failed in its own way.
 - By hand or with a browser script: play each scene at a desktop and a phone size, in English and Arabic; scroll to
   the end and check the homepage is at its top; both Skip buttons and Escape; a refresh shows a different scene.
 - `?intro=<id>` on a homepage address plays that scene (for checking); `?intro=0` turns the intro off for that load.
