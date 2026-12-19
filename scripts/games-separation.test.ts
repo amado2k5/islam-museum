@@ -97,7 +97,10 @@ describe("the website's workflows and the games", () => {
     // DIVE, and must not offer a door to an address that is not there yet.
     const landing = read("site/src/components/Landing.astro");
     expect(landing).toMatch(/^const DIVE_IS_LIVE = (true|false);$/m);
-    expect(landing).toContain("{DIVE_IS_LIVE && <DiveFront lang={lang} />}");
+    expect(landing).toContain('{DIVE_IS_LIVE && <div class="museum-dive wrap"><DiveFront lang={lang} /></div>}');
+    expect(landing.match(/<DiveFront\b/g)).toHaveLength(1);
+    // Dive follows the closed World/Future grid so its full-width wrapper cannot become a grid cell.
+    expect(landing).toMatch(/<div id="museum-future">[\s\S]*?<FutureStrip\b[^>]*\/>\s*<\/div>\s*<\/div>\s*\{DIVE_IS_LIVE && <div class="museum-dive wrap">/);
     const banner = read("site/src/components/DiveFront.astro");
     expect(banner).toContain('const HOST = "https://dive.islam.museum"');
     // The picture comes from DIVE's own host (media is never on Pages), and the page's policy allows it.
