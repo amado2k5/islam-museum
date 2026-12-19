@@ -81,7 +81,9 @@ describe("the small animals of the bottom", () => {
     const eels = low.filter((a) => a.kind === "eel");
     expect(eels.length).toBeGreaterThan(40);
     const up = Math.atan2(UPSTREAM.x, UPSTREAM.z);
-    for (const a of low.filter((x) => x.kind === "eel" || x.kind === "fan")) expect(Math.abs(a.yaw - up)).toBeLessThan(0.36);
+    for (const a of low.filter((x) => x.kind === "eel" || x.kind === "fan")) expect(Math.abs(a.yaw - up)).toBeLessThan(a.kind === "eel" ? 0.56 : 0.36);
+    // (the eels do not all stand alike: some are turned a good way off the stream)
+    expect(Math.max(...eels.map((e) => Math.abs(e.yaw - up)))).toBeGreaterThan(0.4);
     for (const e of eels) {
       expect(e.size).toBeGreaterThan(0.25);
       expect(e.size).toBeLessThan(0.47);
