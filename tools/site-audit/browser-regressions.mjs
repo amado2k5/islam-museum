@@ -508,6 +508,26 @@ try {
     });
   }
 
+  // A reader who follows a link far down the homepage and comes Back must find the same place. Playwright's Chromium
+  // keeps no page for Back, so the homepage is rebuilt: whatever it draws at random must come back from the history
+  // entry. Each wing's featured entry did not, and a title of another length moved the page by one to four lines of
+  // text (19 December 2026). Engines that keep the page pass this without rebuilding it.
+  for (const [lang, viewport] of [['en', { width: 1280, height: 720 }], ['ar', { width: 390, height: 844 }]]) {
+    await test(`home-back-place-${lang}-${viewport.width}`, { viewport }, async ({ page, check }) => {
+      await goto(page, `/${lang}/`);
+      const link = page.locator('#wings .wing-head').last();
+      await link.scrollIntoViewIfNeeded(); await settleScroll(page);
+      const place = async () => ({ featured: await page.locator('a[data-feat]').evaluateAll(links => links.map(a => a.getAttribute('href'))), top: await link.evaluate(e => e.getBoundingClientRect().top), y: await page.evaluate(() => scrollY), saved: await page.evaluate(() => Object.keys(history.state?.museumFeatured ?? {}).length) });
+      const before = await place();
+      await Promise.all([page.waitForURL(url => url.pathname !== `/${lang}/`), link.click()]);
+      await page.waitForLoadState('load'); await requireBuiltPage(page);
+      await page.goBack({ waitUntil: 'load' }); await requireBuiltPage(page); await settleScroll(page);
+      const after = await place();
+      check('each_wing_featured_entry_belongs_to_the_history_entry', before.featured.length > 0 && before.saved === before.featured.length && JSON.stringify(after.featured) === JSON.stringify(before.featured), { before, after });
+      check('native_back_returns_to_the_same_place', Math.abs(after.top - before.top) <= 8, { before: { top: before.top, y: before.y }, after: { top: after.top, y: after.y } });
+    });
+  }
+
   for (const lang of ['en','ar']) for (const theme of ['light','dark','white']) {
     await test(`compact-tools-${lang}-${theme}`, { viewport: { width: 320, height: 568 } }, async ({ page, check, shot }) => {
       await goto(page, `/${lang}/`); await appearance(page, theme); await openNavigation(page);

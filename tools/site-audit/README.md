@@ -92,7 +92,7 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 91 Chromium cases (90 in Firefox/WebKit) cover seven languages in
+The default 93 Chromium cases (92 in Firefox/WebKit) cover seven languages in
 Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
 onward cue must fit; the complete document intentionally continues below it.
 The nine Viewpoint routes and Browse are checked in their exact order, with their
@@ -120,6 +120,12 @@ explicit print exclusions, each in its one reviewed place: University and School
 in the learning scene, the DIVE banner after the World and Future strips in
 their scene. A missing, extra or moved banner fails the case; only the
 otherwise-empty learning scene may collapse.
+Two `home-back-place-*` cases (English at 1280×720, Arabic at 390×844) follow
+the last wing's link and come Back: each wing's featured entry must be the one
+shown before, and the link must be within 8 px of where it was. Chromium under
+Playwright keeps no page for Back, so this is the rebuilt-page path; whatever
+the homepage draws at random must be saved in its history entry
+(`museumFeatured` beside `museumDiscovery` and `museumArrivalSubject`).
 Three `fragment-late-*` cases hold fonts and pictures back by 700 ms and require
 the arrival at `/ar/#wings` (with and without JavaScript) and `/ur/#tour` to land
 on its section. The homepage scrolls at once until it has loaded
