@@ -304,6 +304,75 @@ function checkReadableField(check, name, fact) {
   check(name + '_has_visible_control_boundary', fact.borders.every(b => b.width >= 1 && !['none', 'hidden'].includes(b.style) && b.ratio >= 3), fact.borders);
 }
 
+// The entrance reuses the established visitor paths. Keep this reviewed list
+// aligned with site/src/lib/viewpoints.ts; a missing or duplicate door must fail.
+const viewpointKeys = ['new', 'back', 'five', 'curious', 'doubt', 'research', 'learn', 'challenge', 'pass'];
+async function homeSequenceFacts(page, lang) {
+  return page.evaluate(({ lang, viewpointKeys }) => {
+    const directory = document.getElementById('museum-directory');
+    const scenes = [...document.querySelectorAll('main [data-museum-scene]')];
+    const expectedDoors = [...viewpointKeys.map(key => `/${lang}/for/${key}/`), `/${lang}/browse/`];
+    const doors = [...document.querySelectorAll('#museum-entrance .vps-entrance .vp')].map(a => ({
+      href: a.getAttribute('href'), key: a.getAttribute('data-vp'), name: a.querySelector('.vp-nm')?.textContent.trim(),
+      line: a.querySelector('.vp-ln')?.textContent.trim(), artwork: !!a.querySelector('svg.door'),
+    }));
+    const ungated = e => {
+      if (!e || !e.getClientRects().length || e.closest('[hidden],[inert]')) return false;
+      for (let parent = e; parent; parent = parent.parentElement)
+        if (parent.tagName === 'DETAILS' && !parent.open) return false;
+      const style = getComputedStyle(e);
+      return style.display !== 'none' && style.visibility !== 'hidden';
+    };
+    const header = document.querySelector('header.site'), headerBox = header.getBoundingClientRect();
+    const headerBottom = getComputedStyle(header).position === 'static' ? 0 : headerBox.bottom;
+    const entrance = document.getElementById('museum-entrance'), box = entrance.getBoundingClientRect();
+    const bounds = [...entrance.querySelectorAll('h1,#museum-search,.arrival-search button,.vps-entrance .vp,[data-scene-next]')].map(e => {
+      const r = e.getBoundingClientRect();
+      return { tag: e.tagName, href: e.getAttribute('href'), text: e.textContent.trim(), left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width, height: r.height };
+    });
+    return {
+      directory: { tag: directory?.tagName, sequence: directory?.classList.contains('museum-sequence'), summaries: directory?.querySelectorAll(':scope > summary').length },
+      scenes: scenes.map(e => ({ id: e.id, label: e.getAttribute('aria-label'), ungated: ungated(e) })),
+      doors, expectedDoors, viewpointCount: document.querySelectorAll('#viewpoints').length, viewpointTitleCount: document.querySelectorAll('#vps-t').length,
+      viewpointInEntrance: !!entrance.querySelector('#viewpoints[aria-labelledby="vps-t"]'),
+      keys: entrance.querySelector('[data-vp-keys]')?.getAttribute('data-vp-keys'),
+      explorers: [...document.querySelectorAll('#explore .xcard')].map(e => ({ href: e.querySelector('a[href]')?.getAttribute('href'), text: e.querySelector('a[href]')?.textContent.trim() })),
+      wings: [...document.querySelectorAll('#wings .wing-head')].map(e => ({ href: e.getAttribute('href'), text: e.textContent.trim() })),
+      entrance: { top: box.top, bottom: box.bottom, height: box.height, headerBottom, viewport: innerHeight, width: innerWidth, scrollX, scrollY, scrollWidth: document.documentElement.scrollWidth, bounds },
+    };
+  }, { lang, viewpointKeys });
+}
+
+async function installHomePrintEvidence(page) {
+  return page.evaluate(() => {
+    const snapshot = () => {
+      const directory = document.getElementById('museum-directory');
+      const scenes = [...document.querySelectorAll('main [data-museum-scene]')];
+      const roots = [document.querySelector('main#main'), document.querySelector('#museum-footer')];
+      return {
+        directoryTag: directory?.tagName, sequence: directory?.classList.contains('museum-sequence'),
+        text: roots.map(e => e?.textContent), links: roots.flatMap(e => [...(e?.querySelectorAll('a[href]') || [])].map(a => [a.getAttribute('href'), a.textContent])),
+        anchors: ['viewpoints', 'vps-t', 'tour', 'wings', 'explore', 'widget-title'].map(id => ({ id, count: document.querySelectorAll('#' + id).length })),
+        explorers: document.querySelectorAll('#explore .xcard').length,
+        promotions: [...document.querySelectorAll('#museum-learning .dvf,#museum-learning .unf,#museum-learning .scf')].map(e => ({ kind: e.className, display: getComputedStyle(e).display })),
+        scenes: scenes.map(e => {
+          const style = getComputedStyle(e), body = e.querySelector('.museum-scene-body'), b = body && getComputedStyle(body), cue = e.querySelector('[data-scene-next]');
+          return { id: e.id, display: style.display, visibility: style.visibility, height: e.getBoundingClientRect().height, minBlockSize: style.minBlockSize, bodyTransform: b?.transform, bodyAnimation: b?.animationName, cueDisplay: cue ? getComputedStyle(cue).display : null };
+        }),
+      };
+    };
+    window.__museumAuditPrint = { snapshot, events: [] };
+    for (const event of ['beforeprint', 'afterprint']) addEventListener(event, () => window.__museumAuditPrint.events.push({ event, home: snapshot() }));
+    return snapshot();
+  });
+}
+const printContent = snapshot => JSON.stringify({ text: snapshot.text, links: snapshot.links, anchors: snapshot.anchors, explorers: snapshot.explorers, scenes: snapshot.scenes.map(e => e.id) });
+const allPrintScenesVisible = snapshot => snapshot.scenes.length > 0 && snapshot.scenes.every(e => e.display !== 'none' && e.visibility !== 'hidden' && e.height > 0);
+// These three existing promotional components deliberately omit themselves
+// from print. Only their otherwise-empty owning scene may have zero height.
+const existingPromotionPrintPolicy = snapshot => JSON.stringify(snapshot.promotions.map(e => e.kind)) === JSON.stringify(['dvf', 'unf', 'scf']) && snapshot.promotions.every(e => e.display === 'none');
+const printableSceneFlow = snapshot => snapshot.scenes.length > 0 && snapshot.scenes.every(e => e.display !== 'none' && e.visibility !== 'hidden' && (e.height > 0 || (e.id === 'museum-learning' && existingPromotionPrintPolicy(snapshot))));
+
 async function composition(page) {
   return page.evaluate(() => ({ atmosphere: document.documentElement.dataset.atmosphere, theme: document.documentElement.dataset.theme, surface: document.documentElement.dataset.surface || null, story: document.querySelector('[data-discovery-link]')?.getAttribute('href'), explorer: document.querySelector('[data-discovery-explorer]')?.getAttribute('href'), subject: document.querySelector('[data-arrival-subject][aria-pressed="true"]')?.getAttribute('data-arrival-subject') }));
 }
@@ -378,16 +447,28 @@ try {
     await test(`home-${lang}-${theme}`, {}, async ({ page, check, shot }) => {
       await goto(page, `/${lang}/`); await appearance(page, theme); await settleScroll(page);
       check('one_main_and_heading', await page.locator('main#main').count() === 1 && await page.locator('h1').count() === 1);
-      check('single_home_search', await page.locator('#museum-search:visible').count() === 1 && await page.locator('input[type="search"]:visible').count() === 1 && await page.locator('.header-search').count() === 0);
+      check('single_entrance_search_without_header_duplicate', await page.locator('#museum-search').count() === 1 && await page.locator('#museum-entrance #museum-search:visible').count() === 1 && await page.locator('#museum-entrance input[type="search"]:visible').count() === 1 && await page.locator('.header-search').count() === 0);
       check('preserved_directory_search_link', await page.locator(`#museum-directory a[href="/${lang}/search/"]`).count() >= 1);
-      const nestedControls = await page.locator('#museum-directory > summary').evaluate(e => [...e.querySelectorAll('a[href], area[href], button, input, select, textarea, details, summary, [tabindex], [contenteditable="true"], audio[controls], video[controls], iframe, [role="button"], [role="link"]')].map(control => control.outerHTML));
-      check('directory_summary_has_no_interactive_descendants', nestedControls.length === 0, nestedControls);
-      check('four_distinct_localized_scene_credits_remain_outside_summary', await page.locator('#museum-directory .museum-directory-tools a.museum-art-credit').evaluateAll((es, lang) => es.length === 4 && new Set(es.map(e => e.getAttribute('href'))).size === 4 && es.every(e => e.getAttribute('href').startsWith(`/${lang}/art/`) && e.textContent.trim() && e.title), lang));
-      check('six_real_entrance_doors', await page.locator('.arrival-doors a').evaluateAll(es => es.length === 6 && new Set(es.map(e => e.getAttribute('href'))).size === 6 && es.every(e => !!e.textContent.trim())));
+      const home = await homeSequenceFacts(page, lang);
+      check('native_sequence_needs_no_disclosure_to_reach_content', home.directory.tag === 'DIV' && home.directory.sequence && home.directory.summaries === 0 && home.scenes.length > 1 && home.scenes.every(s => s.id && s.label?.trim() && s.ungated) && new Set(home.scenes.map(s => s.id)).size === home.scenes.length, { directory: home.directory, scenes: home.scenes });
+      check('four_distinct_localized_scene_credits_remain_outside_summary', await page.locator('#museum-entrance a.museum-art-credit').evaluateAll((es, lang) => es.length === 4 && new Set(es.map(e => e.getAttribute('href'))).size === 4 && es.every(e => e.getAttribute('href').startsWith(`/${lang}/art/`) && e.textContent.trim() && e.title && !e.closest('summary')), lang));
+      check('ten_exact_visitor_paths_keep_names_lines_and_door_art', JSON.stringify(home.doors.map(d => d.href)) === JSON.stringify(home.expectedDoors) && home.doors.every((d, i) => d.name && d.line && d.artwork && d.key === (viewpointKeys[i] ?? null)), { expected: home.expectedDoors, doors: home.doors });
+      check('viewpoint_arcade_and_title_are_unique_in_entrance', home.viewpointCount === 1 && home.viewpointTitleCount === 1 && home.viewpointInEntrance && home.keys === viewpointKeys.join(','), { viewpointCount: home.viewpointCount, viewpointTitleCount: home.viewpointTitleCount, keys: home.keys });
+      check('all_nine_wings_and_104_explorers_remain_below_entrance', home.wings.length === 9 && new Set(home.wings.map(e => e.href)).size === 9 && home.explorers.length === 104 && home.wings.concat(home.explorers).every(e => e.href?.startsWith(`/${lang}/`) && e.text), { wings: home.wings, explorers: home.explorers });
       check('correct_page_direction', await page.locator('html').getAttribute('dir') === (['ar','ur'].includes(lang) ? 'rtl' : 'ltr'));
       check('programmes_keep_order_and_independent_school_origin', await page.locator('.nav-tools .programme-link').evaluateAll((es, lang) => es.length === 2 && es[0].getAttribute('href') === `https://university.islam.museum/${lang}/` && es[1].getAttribute('href') === 'https://school.islam.museum/' && es[0].nextElementSibling === es[1], lang));
-      check('no_horizontal_or_standard_desktop_vertical_overflow', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1 && document.documentElement.scrollHeight <= innerHeight+1));
+      check('no_horizontal_overflow', home.entrance.scrollWidth <= home.entrance.width + 1, home.entrance);
+      check('first_scene_search_ten_doors_and_onward_cue_fit_standard_desktop', home.entrance.scrollY <= 1 && home.entrance.bottom <= home.entrance.viewport + 1 && home.entrance.bounds.length === 14 && home.entrance.bounds.every(r => r.width > 0 && r.height > 0 && r.left >= -1 && r.right <= home.entrance.width + 1 && r.top >= home.entrance.headerBottom - 1 && r.bottom <= home.entrance.viewport + 1), home.entrance);
       check('art_is_decorative', await page.locator('.museum-atmosphere').getAttribute('aria-hidden') === 'true');
+      await shot('entrance');
+      const entranceComposition = await composition(page);
+      const onward = page.locator('#museum-entrance [data-scene-next]');
+      check('first_scene_cue_points_to_existing_discovery_scene', await onward.getAttribute('href') === '#museum-discovery' && await page.locator('#museum-discovery').count() === 1);
+      await onward.focus(); await page.keyboard.press('Enter');
+      await page.waitForURL(url => url.hash === '#museum-discovery'); await settleScroll(page);
+      check('native_onward_cue_preserves_visit_composition', JSON.stringify(await composition(page)) === JSON.stringify(entranceComposition), { before: entranceComposition, after: await composition(page) });
+      const hashState = await page.evaluate(() => ({ atmosphere: history.state?.museumAtmosphere, story: history.state?.museumDiscovery?.story, explorer: history.state?.museumDiscovery?.explorer, subject: history.state?.museumArrivalSubject }));
+      check('native_hash_entry_records_its_own_composition', hashState.atmosphere === entranceComposition.atmosphere && hashState.story === entranceComposition.story && hashState.explorer === entranceComposition.explorer && String(hashState.subject) === entranceComposition.subject, hashState);
       check('one_selected_subject_and_visible_panel', await page.locator('[data-arrival-subject][aria-pressed="true"]').count() === 1 && await page.locator('[data-arrival-moments]:visible').count() === 1);
       const subjects = page.locator('[data-arrival-subject]'); await subjects.last().click();
       check('subject_button_state_updates', await subjects.last().getAttribute('aria-pressed') === 'true' && await page.locator('[data-arrival-moments]:visible').count() === 1);
@@ -396,7 +477,7 @@ try {
       check('previous_restores_story_and_focus', await page.locator('[data-discovery-link]').getAttribute('href') === first && await page.locator('[data-discovery-previous]').evaluate(e => document.activeElement === e && e.getAttribute('aria-disabled') === 'true'));
       await page.keyboard.press('Enter');
       check('unavailable_previous_is_inert', await page.locator('[data-discovery-link]').getAttribute('href') === first);
-      await shot('arrival');
+      await shot('discovery');
       if ((lang === 'en' && theme === 'dark') || (lang === 'ar' && theme === 'white') || (lang === 'fr' && theme === 'light')) {
         const before = await composition(page);
         await Promise.all([page.waitForURL(url => url.pathname !== `/${lang}/`), page.locator('[data-discovery-link]').click()]);
@@ -564,30 +645,41 @@ try {
   for (const lang of ['en','ar']) for (const javaScriptEnabled of [true,false]) for (const id of ['tour','wings','explore','widget-title']) {
     await test(`fragment-${lang}-${javaScriptEnabled ? 'js' : 'nojs'}-${id}`, { javaScriptEnabled }, async ({ page, check, shot }) => {
       await goto(page, `/${lang}/#${id}`, javaScriptEnabled); await settleScroll(page);
-      const state = await page.evaluate(id => { const target = document.getElementById(id), directory = target?.closest('#museum-directory'), lead = target?.matches('h1,h2,h3,h4,h5,h6') ? target : target?.querySelector('h1,h2,h3,h4,h5,h6') || target, r = lead?.getBoundingClientRect(), header = document.querySelector('header.site'), h = header?.getBoundingClientRect(); return { hash: location.hash, open: directory?.open, target: !!target, top: r?.top, height: r?.height, headerBottom: getComputedStyle(header).position === 'static' ? 0 : h?.bottom, viewport: innerHeight, width: innerWidth, scrollWidth: document.documentElement.scrollWidth }; }, id);
-      check('native_fragment_opens_original_directory', state.hash === '#'+id && state.target && state.open, state);
+      const state = await page.evaluate(id => { const target = document.getElementById(id), directory = target?.closest('#museum-directory'), lead = target?.matches('h1,h2,h3,h4,h5,h6') ? target : target?.querySelector('h1,h2,h3,h4,h5,h6') || target, r = lead?.getBoundingClientRect(), header = document.querySelector('header.site'), h = header?.getBoundingClientRect(); return { hash: location.hash, directoryTag: directory?.tagName, sequence: directory?.classList.contains('museum-sequence'), count: document.querySelectorAll('#'+id).length, gated: !!target?.closest('details:not([open]),[hidden],[inert]'), target: !!target, top: r?.top, height: r?.height, headerBottom: getComputedStyle(header).position === 'static' ? 0 : h?.bottom, viewport: innerHeight, width: innerWidth, scrollWidth: document.documentElement.scrollWidth }; }, id);
+      check('native_fragment_reaches_ungated_original_section', state.hash === '#'+id && state.target && state.count === 1 && state.directoryTag === 'DIV' && state.sequence && !state.gated, state);
       check('target_heading_is_not_obscured', state.height > 0 && state.top >= state.headerBottom-2 && state.top < state.viewport, state);
       check('no_horizontal_overflow', state.scrollWidth <= state.width+1);
       await shot('target');
     });
   }
 
-  if (engine === 'chromium') await test('native-print-directory-restoration', {}, async ({ page, check, row }) => {
+  if (engine === 'chromium') await test('native-print-full-sequence', {}, async ({ page, check, row }) => {
     await goto(page, '/en/');
-    await page.evaluate(() => { window.__museumAuditPrint = []; for (const name of ['beforeprint','afterprint']) addEventListener(name, () => window.__museumAuditPrint.push({ event: name, open: document.querySelector('#museum-directory').open })); });
-    const directory = page.locator('#museum-directory');
-    check('directory_initially_closed', !await directory.evaluate(e => e.open));
+    const before = await installHomePrintEvidence(page);
+    check('all_home_content_is_available_before_print', before.directoryTag === 'DIV' && before.sequence && before.explorers === 104 && before.anchors.every(a => a.count === 1) && before.text.every(text => text?.trim()) && allPrintScenesVisible(before), { directoryTag: before.directoryTag, explorers: before.explorers, anchors: before.anchors, scenes: before.scenes });
+    const content = printContent(before); row.homeContentSha256 = sha(content);
     await openNavigation(page); const tools = page.locator('[data-page-tools]'), summary = tools.locator('summary');
     await summary.scrollIntoViewIfNeeded(); await summary.focus(); await page.keyboard.press('Enter'); await tools.locator('[data-tool="print"]').click();
-    await page.waitForFunction(() => window.__museumAuditPrint.some(e => e.event === 'beforeprint') && window.__museumAuditPrint.some(e => e.event === 'afterprint'));
+    // Headless Chromium emits beforeprint for window.print(); the complete
+    // before/after lifecycle is supplied by native PDF generation below.
+    await page.waitForFunction(() => window.__museumAuditPrint.events.some(e => e.event === 'beforeprint'));
+    row.printButtonEvents = await page.evaluate(() => window.__museumAuditPrint.events.map(e => e.event));
+    check('native_print_button_emits_beforeprint', row.printButtonEvents.includes('beforeprint'), row.printButtonEvents);
     check('print_button_returns_visible_summary', await summary.evaluate(e => document.activeElement === e && e.getClientRects().length > 0) && !await tools.evaluate(e => e.open));
-    check('closed_directory_restored_after_print', !await directory.evaluate(e => e.open));
-    await closeNavigation(page); await directory.locator(':scope > summary').click();
-    const pdf = path.join(out, 'native-directory-print.pdf');
+    check('native_print_preserves_the_complete_sequence_and_footer', printContent(await page.evaluate(() => window.__museumAuditPrint.snapshot())) === content);
+    await closeNavigation(page);
+    const pdf = path.join(out, 'native-sequence-print.pdf');
     await page.pdf({ path: pdf, format: 'A4', printBackground: true });
-    check('already_open_directory_stays_open', await directory.evaluate(e => e.open));
-    row.printEvents = await page.evaluate(() => window.__museumAuditPrint);
-    check('every_beforeprint_reveals_directory', row.printEvents.filter(e => e.event === 'beforeprint').length >= 2 && row.printEvents.filter(e => e.event === 'beforeprint').every(e => e.open), row.printEvents);
+    row.printEvents = await page.evaluate(() => window.__museumAuditPrint.events);
+    check('native_button_and_pdf_print_events_keep_all_scenes_and_content', row.printEvents.filter(e => e.event === 'beforeprint').length >= 2 && row.printEvents.filter(e => e.event === 'afterprint').length >= 1 && row.printEvents.every(e => allPrintScenesVisible(e.home) && printContent(e.home) === content), row.printEvents.map(e => ({ event: e.event, sceneCount: e.home.scenes.length, contentSha256: sha(printContent(e.home)) })));
+    await page.emulateMedia({ media: 'print' });
+    const printed = await page.evaluate(() => window.__museumAuditPrint.snapshot());
+    check('print_keeps_the_existing_three_promotion_exclusions', existingPromotionPrintPolicy(printed), printed.promotions);
+    check('print_removes_viewport_spacing_and_motion_without_hiding_sections', printableSceneFlow(printed) && printed.scenes.every(e => e.minBlockSize === '0px' && e.bodyTransform === 'none' && e.bodyAnimation === 'none' && (e.cueDisplay === null || e.cueDisplay === 'none')), printed.scenes);
+    check('print_media_keeps_every_home_word_destination_and_anchor', printContent(printed) === content);
+    await page.emulateMedia({ media: 'screen' });
+    const restored = await page.evaluate(() => window.__museumAuditPrint.snapshot());
+    check('screen_restoration_keeps_native_sequence_content', restored.directoryTag === 'DIV' && restored.sequence && allPrintScenesVisible(restored) && printContent(restored) === content);
     const bytes = await fs.readFile(pdf); check('native_pdf_generated', bytes.subarray(0,5).toString() === '%PDF-' && bytes.length > 1000, { bytes: bytes.length });
   });
 } finally {

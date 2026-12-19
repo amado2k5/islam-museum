@@ -1,0 +1,40 @@
+---
+import copy from "../data/museum-journey.json";
+import { NUM_LOCALE, type Lang } from "../lib/i18n";
+import "../styles/museum-journey.css";
+interface RecordPreview { h: string; l: string; lg: string; s: string; g: string; k: string }
+interface Props { lang: Lang; discoveries: RecordPreview[] }
+const { lang, discoveries } = Astro.props;
+const J = copy[lang];
+const number = (n: number) => n.toLocaleString(NUM_LOCALE[lang]);
+---
+<section id="museum-journey" class="museum-journey wrap" aria-labelledby="museum-journey-title" data-journey data-lang={lang} data-locale={NUM_LOCALE[lang]}>
+  <header class="journey-heading">
+    <div><h2 id="museum-journey-title">{J.title}</h2><p>{J.intro}</p></div>
+    <nav class="journey-exits ui" aria-label={J.title}>
+      <a href="#museum-entrance">{J.back}</a><a href="#explore">{J.directory}</a><a href="#footer-about">{J.about}</a>
+    </nav>
+  </header>
+  <div class="journey-rooms" data-journey-rooms>
+    <section class="journey-room" aria-labelledby="journey-room-0-title" data-journey-room="0">
+      <h3 id="journey-room-0-title" class="journey-room-label ui">{J.chapter.replace("{n}", number(1))}</h3>
+      <ul class="journey-cards" role="list">
+        {discoveries.slice(0, 3).map((record, i) => <li class:list={["journey-card", { "journey-card-lead": i === 0 }]}>
+          <p class="journey-kind ui">{record.k}</p>
+          <h4><a href={record.h} lang={record.lg} dir="auto">{record.l}</a></h4>
+          <p class="journey-excerpt" lang={record.g} dir="auto">{record.s}</p>
+          <a class="journey-open ui" href={record.h}>{J.read}<span class="flip" aria-hidden="true">→</span></a>
+        </li>)}
+      </ul>
+    </section>
+  </div>
+  <div class="journey-continuation ui" data-journey-controls hidden>
+    <label class="journey-auto"><input type="checkbox" data-journey-auto />{J.automatic}</label>
+    <p class="muted journey-hint">{J.hint}</p>
+    <button class="btn btn-outline" type="button" data-journey-more>{J.more}</button>
+    <p role="status" aria-live="polite" aria-atomic="true" data-journey-status></p>
+  </div>
+  <p class="journey-all ui"><a href={`/${lang}/browse/`}>{J.browse}<span class="flip" aria-hidden="true">→</span></a></p>
+  <script type="application/json" data-journey-copy set:html={JSON.stringify(J).replace(/</g, "\\u003c")} />
+</section>
+<script src="../scripts/museum-journey.ts"></script>

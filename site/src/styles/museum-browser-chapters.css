@@ -1,0 +1,32 @@
+/* A quiet chapter marker for class-driven explorers. The section, its cards,
+   filter results and pagination never move; only this non-interactive rule grows. */
+.museum-browser-chapter { position: relative; padding-block-start: 1rem; }
+.museum-browser-chapter::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  block-size: 2px;
+  pointer-events: none;
+  background: linear-gradient(to right, var(--gold-text), var(--line) 42%, transparent);
+  transform-origin: left;
+}
+[dir="rtl"] .museum-browser-chapter::before {
+  background: linear-gradient(to left, var(--gold-text), var(--line) 42%, transparent);
+  transform-origin: right;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 761px) and (forced-colors: none) {
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-browser-chapter {
+      view-timeline-name: --museum-browser-chapter;
+      view-timeline-axis: block;
+    }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .museum-browser-chapter:not(:focus-within)::before {
+      animation: museum-chapter-rule linear both;
+      animation-timeline: --museum-browser-chapter;
+      animation-range: entry 0% cover 45%;
+    }
+    @keyframes museum-chapter-rule { from { transform: scaleX(.15); } to { transform: none; } }
+  }
+}
+@media (forced-colors: active), print { .museum-browser-chapter::before { display: none; animation: none; } }

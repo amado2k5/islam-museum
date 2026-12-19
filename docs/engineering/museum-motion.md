@@ -4,6 +4,38 @@ The entrance uses `MuseumScene.astro` and `museum-sequence.css` for ordinary doc
 
 Do not wrap an interactive engine in the entrance's animated `.museum-scene-body`. A transform can change the containing block of fixed descendants and the coordinates of hit testing. The inner policy does not transform a reading frame, text, button, SVG, canvas, map, sticky toolbar or their ancestors. It adds no client listener, scroll lock, wheel interception, new image, history entry, storage key or network request.
 
+## Homepage chapter depth
+
+`museum-scene-depth.css` owns the homepage's stronger transition. The explicit
+`SCENE_DEPTH_IDS` list admits only entrance, discovery, today, world and art.
+The time browser, tour, calendar and explorer engines remain outside this
+transform, even when they fit. `museum-scene-depth.ts` measures actual body,
+wayfinding and header dimensions after fonts load and on ResizeObserver events.
+It adds eligibility only above 1100 CSS pixels wide and at least 650 high, when
+the complete body and trail fit the space below the header. Larger text, zoom
+or a taller translated title can therefore return a chapter to static layout.
+
+Native named view timelines move content from scale .86 to 1 and back to .86.
+The complete first entrance remains at scale 1. Content never grows above its
+normal size, changes opacity or gains a clipping mask. The existing non-lettered
+architectural mask moves independently from .9 to 1.3 inside a pointer-inert,
+aria-hidden decorative container; only that paint is clipped. No sticky stage,
+additional scroll length, wheel handler or timing polyfill is introduced.
+
+Any focus inside a chapter returns its content to an untransformed state and
+removes its moving foreground. Reduced motion/effects, high contrast, TV,
+forced colors, print, no script and unsupported view timelines retain the
+ordinary static content. The existing resource policy still owns the fixed
+background artwork. Test native wheel, cue links, Tab and Back with the actual
+integrated build; a CSS-support check alone is not proof of working animation.
+
+The standalone geometry tests cover the measured entrance/discovery boundaries,
+overflow, short screens and invalid measurements. Browser acceptance must also
+check changed fonts, all seven languages, opaque text, focus, first-screen fit
+and exact unchanged links/IDs, including the static fallbacks in other engines.
+Rollback removes the depth import/script/decorative markup from MuseumScene;
+ordinary sections, controls, cues and destinations remain independently usable.
+
 ## Route ownership
 
 `EXPLORER_MOTION` explicitly accounts for every key in `nav.ts`'s `ExplorePage` union. A family prefix includes its subject, section and pagination routes; matching uses slash boundaries, not an unbounded string prefix. More-specific stage exceptions win. Unknown families default to static. A new Explore entry must receive a deliberate policy; do not derive motion from a device name or a generic `.wrap` selector.

@@ -3,7 +3,7 @@
 // native scrolling scene; no route, reading mode or explorer is replaced.
 import { ui, type Lang } from "../lib/i18n";
 import { viewpointPath } from "../lib/viewpoints";
-import MuseumWingDoors from "./MuseumWingDoors.astro";
+import ViewpointArcade from "./ViewpointArcade.astro";
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang), M = T.museum;
 ---
@@ -25,5 +25,5 @@ const T = ui(lang), M = T.museum;
       </div>
       </div>
     </div>
-  <MuseumWingDoors {lang} />
+  <ViewpointArcade {lang} entrance />
 </section>

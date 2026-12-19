@@ -13,15 +13,22 @@ The owner's scope and preservation requirements are recorded in
 | Main navigation, language alternates, metadata and preferences before paint | `site/src/layouts/BaseLayout.astro` | Preserve canonical/hreflang/JSON-LD and every menu destination; retain separate programme release switches. |
 | Complete footer and institutional/resource links | `site/src/components/SiteFooter.astro` | Inner pages render it directly; the homepage uses BaseLayout’s after-main slot. Keep its unique `museum-footer` ID and full destination list. |
 | Homepage assembly and original museum modules | `site/src/components/Landing.astro` | Original sections and anchors stay server-rendered in the native `#museum-directory` sequence, with no disclosure gate. |
-| First-screen welcome, search and ten doors | `MuseumArrival.astro`, `MuseumWingDoors.astro`, `museum-arrival.css` | Nine existing wings plus a tenth native `#explore` link. Use `WINGS`/`wingHref`; never invent a tenth data wing. |
+| First-screen welcome, search and ten doors | `MuseumArrival.astro`, `ViewpointArcade.astro`, `museum-arrival.css`, `museum-sequence.css` | Reuse the nine `VIEWPOINTS` visitor paths and tenth Browse door, including their existing labels, artwork, hunt and saved-choice controls. |
 | Native home scenes and continuation cues | `MuseumScene.astro`, `museum-sequence.css` | Ordinary vertical document flow; optional CSS view-timeline depth. No wheel interception, forced snapping, hidden scenes or essential text clipping. |
+| Measured home chapter depth | `site/src/lib/museum-scene-depth.ts`, `site/src/scripts/museum-scene-depth.ts`, `museum-scene-depth.css` | Explicit scene allowlist and actual body/header/trail measurements; no transformed camera, map or calendar ancestors. |
 | Visit discovery and compact chronology | `VisitDiscovery.astro`, `museum-arrival.ts` | Visitor-initiated changes and native record links; preserve selection and history, without an automatic carousel. |
 | Small real explorer on arrival | `ArrivalExplorer.astro` | Project only selected sourced moments from `lib/explorer.ts`; dates use the existing formatter and retain uncertainty. The list is selected moments, not a complete or proportional chronology. |
+| Continuing home rooms and local visit state | `MuseumJourney.astro`, `site/src/scripts/museum-journey.ts`, `museum-journey.css` | Append ordinary sections after the original modules; preserve prior cards, focus, footer access, print and Back. |
+| Continuing-room eligibility and data | `site/src/lib/museum-journey.ts`, `site/src/pages/[lang]/wander/rooms/[bucket].json.ts` | Static projections of existing records with complete sourced excerpts; no new graph facts, rewritten historical prose or runtime service. |
+| Continuing-room interface words | `site/src/data/museum-journey.json` | Keep the same control/status keys in all seven languages; actual record names and summaries remain in their content owners. |
 | Record content, sources, reading levels and related records | `site/src/layouts/EntityLayout.astro` and its existing child components | Keep all record fields, citations, bibliography, reading controls and onward links. |
 | Semantic colors and typography | `site/src/styles/museum-theme.css` | Text uses semantic text tokens. Decorative gold is not a text color on light surfaces. |
 | Fluid inner-page composition and readable context | `site/src/styles/museum-layout.css`, `EntityLayout.astro` | Fill the available page width while preserving the existing prose measure, DOM order, IDs and native controls. Keep original diagram/camera geometry. |
 | Shared museum presentation | `site/src/styles/museum-ui.css` | Scope to the museum shell. Do not globally resize interactive SVGs, canvases or camera stages. |
 | Visit artwork and frame details | `MuseumAtmosphere.astro`, `MuseumArtCredit.astro`, `museum-atmosphere.css` | Allowlisted architecture grounds, complete ornamental words, visible illustration credits and one stable setting per visit. Never apply decorative filters to the official logo. |
+| Inner-page decorative motion policy | `site/src/lib/museum-inner-motion.ts`, `museum-inner-motion.css`, `BaseLayout.astro` | Explicit route-family registry and stage exclusions; only the credited decorative ground moves. Unknown families remain static. |
+| Read-only browser chapter markers | `site/src/components/sig/ShelfPage.astro`, `museum-browser-chapters.css` | Only the decorative rule grows; cards, filters, pagination, text and source order stay still. |
+| Complete art record and provenance room | `site/src/pages/[lang]/art/[slug].astro`, `museum-art-detail.css`, `site/src/data/architecture-art.json` | Whole artwork with its existing title, credit, disclosure and related links; sticky inspection only where space permits. |
 | Appearance, motion, text size, television and menu behavior | `A11yPrefs.astro`, `site/src/shell/shell.js` | Preserve existing preference keys, keyboard operation and root language redirect behavior. |
 | Fullscreen, share, copy, print and local screenshot tools | `PageTools.astro`, `page-tools.css`, `site/src/shell/page-tools.js` | Capability detection and explicit visitor actions; never request capture permission on page load. |
 | School/University shared page utilities | `shared/page-tools/`, `tools/build-museum-shell.mjs`, each app's existing shell/client/style and seven dictionaries | Generate runtime/style/labels from museum owners; bundle locally with each app. Preserve privacy, offline manifests and existing print/export/Explorer actions. |
@@ -34,21 +41,37 @@ The owner's scope and preservation requirements are recorded in
 | Historical facts and prose | `data/<class>/<slug>.yaml`, `content/<lang>/<class>/<slug>.md` | Continue the existing editorial, source, translation and publication contracts. Do not move prose into component markup or decorative assets. |
 
 Component paths without a directory above are under `site/src/components/`;
-stylesheet paths are under `site/src/styles/` and the entrance client script is
-under `site/src/scripts/`. Keep helpers with their existing domain rather than
+stylesheet paths are under `site/src/styles/` and client scripts are under
+`site/src/scripts/`. Keep helpers with their existing domain rather than
 duplicating dates, geography, search or graph logic in the entrance.
+
+Change interface wording in its owning seven-language dictionary, not in a
+historical summary to make a card fit. The entrance reuses `viewpoints` and `hunt`
+in the main YAML dictionaries; Journey controls use their separate JSON copy
+owner. Record titles, translations, summaries, educational facts, sources and
+graph relationships continue through the existing data/content editorial rules.
+A presentation projection may select an existing complete sentence, but must not
+invent a connective historical claim between independently selected records.
 
 ## Composition and reading order
 
-The first screen offers a genuine GET search and ten direct doors: the nine
-established museum wings followed by **All explorers and browsers**. The tenth
-link goes to the existing `#explore` directory. It is not a new graph class or wing.
+The first screen offers a genuine GET search and the existing visitor-path arcade:
+nine `VIEWPOINTS` doors followed by **Browse everything**, linking to
+`/{lang}/browse/`. The arcade is mounted once in `MuseumArrival` with its
+`entrance` variant. `#viewpoints`, `#vps-t`, translated names and descriptions,
+`Door` artwork, hunt link, last-choice status and Reset remain intact. The nine
+museum wings and complete explorer directory remain in the later native scenes
+and navigation; no graph class or destination is replaced.
 The official logo remains small in the header. The central space belongs to useful
 content, rather than a branding panel.
 
 The owner's later scrolling requirement replaces the closed whole-museum gate.
 At 1280×720, 1366×768 and larger ordinary desktop sizes, the entrance's search,
-ten complete labels/descriptions and onward cue should fit the first viewport.
+ten complete labels/descriptions, visible door artwork and onward cue should fit
+the first viewport. The entrance uses ten columns above 1100 CSS pixels, five at
+1100 and below, and single-row cards at 680 and below. Short desktop heights
+scale door artwork first; no essential text is hidden or truncated. Larger text,
+TV mode and compact viewports may extend the scene naturally.
 **The full document is intentionally taller than the viewport.** Do not reuse the
 old assertion that the complete document has no vertical scrollbar. Scrolling
 continues into the chronology/discovery scene, then existing pathways, learning,
@@ -57,10 +80,13 @@ fragment link; scrolling, PageDown, touch and browser history need no animation
 script. All scenes exist without JavaScript. No wheel interception or mandatory
 scroll snapping is used.
 
-`MuseumScene` permits subtle scale transitions only in supporting browsers and
-when effects, motion, contrast and TV preferences allow. Text stays fully opaque;
-a focused scene stays still. Inner map, graph and inspection engines must not be
-wrapped in an animated home scene. Large text, short screens, mobile, text spacing
+`MuseumScene` permits chapter depth only for the explicit allowlist in
+`museum-scene-depth.ts` and after its actual content fits below the header.
+Supporting browsers use local view timelines when effects, motion, contrast and
+TV preferences allow. Text stays fully opaque; a focused scene stays still.
+The script measures geometry after fonts and layout changes; it does not animate
+scrolling. Inner map, graph and inspection engines must not be wrapped in an
+animated home scene. Large text, short screens, mobile, text spacing
 and expanded panels grow naturally. DOM order remains keyboard and reading order.
 Keep full labels and usable targets rather than ellipsis or tiny type. Reduce
 decoration, spacing and unused gaps first. The header remains above the fixed
@@ -115,8 +141,9 @@ on the corresponding nested content. The art strip uses four, two or one columns
 and retains all four images, alternatives and original gallery destinations.
 The discovery wayfinding row uses actual links to `#explore`, `#footer-about`
 and `#footer-resources`; its former inert navigation-like sentence is removed.
-The tenth entrance door owns `museum.explorers_door_note` in every language,
-rather than reusing directory copy that refers to pathways above it.
+The entrance reuses the existing `viewpoints` and `hunt` dictionary entries in
+all seven languages. Its tenth door uses `viewpoints.all_name` and `all_line`;
+`museum.explorers_door_note` is retained for compatibility with earlier markup.
 
 The shell's ancestor-disclosure and print compatibility still support cached
 older markup, but new homepage scenes do not rely on them. Native links, search
@@ -132,6 +159,65 @@ Collection entry patterns were rechecked against the [V&A collection](https://ww
 curated discoveries and stories beside collection records. They are references
 for information architecture, not copied templates, artwork or evidence that our
 own accessibility and performance checks pass.
+
+## Continuing discovery after the original rooms
+
+`MuseumJourney` follows the complete authored `#museum-directory` sequence and
+precedes the after-main footer. Its first room is server-rendered. Additional
+rooms are ordinary named sections with native record and explorer links; they do
+not clone original scene IDs, replace the nine wings or change the 104-card
+explorer directory. The full contract and owners are in
+[Continuing homepage discovery](museum-journey.md).
+
+The client requests one of 512 deterministic localized JSON buckets under
+`/{lang}/wander/rooms/{bucket}.json`. These are UI projections of the existing
+graph, with the same reference-apparatus and individual-verse exclusions as
+Wander. A record without a suitable complete preview remains available through
+its ordinary page and indexes. Labels and excerpts carry their actual language
+separately; fallback text must not be relabeled as a translation. Keep opening
+sentences and educational facts complete, with no generated historical prose.
+
+Automatic continuation requires deliberate page-scrolling intent near the tail.
+It must not hijack a wheel, touch gesture, arrow key, nested scrollport or camera.
+Keep the native continuation control available, preserve every earlier room,
+and cancel a pending automatic insertion when the visitor pauses, navigates to
+the footer, prints or changes to an incompatible preference. Keyboard and
+low-resource/reduced modes must remain usable through explicit continuation.
+New content must not steal focus after the visitor has moved elsewhere. Loading
+and restoration should not flood a polite live region with automatic updates.
+
+The visit's seed, room count and departure anchor belong to the namespaced
+`museumJourney` history field. Merge other owners' state, preserve native URL
+fragments and never add history entries merely for an append. A new visit or
+reload can choose a fresh path; Back must restore the existing visit, including
+when it had only the initial room. Cold reconstruction must yield and stop before
+its restoration scroll can override fresh keyboard, wheel or touch input.
+BFCache already retains the document: do not duplicate its loaded rooms.
+Storage denial must not remove the current room, controls or native links.
+
+The fetch cache and recent-destination list are bounded; accumulated room DOM is
+not. `content-visibility` may avoid offscreen rendering but does not make an
+arbitrarily long session constant-memory. Preserve earlier cards for Find,
+focus, references and scrollback. Any responsiveness guard should pause only
+automatic additions, keep manual continuation, and use actual local work rather
+than CPU benchmarks, browser-specific heap profiling or tracking telemetry.
+Do not describe a timing signal as measured memory pressure.
+
+Print pauses further insertion and prints the rooms already opened, preserving
+their words, native destinations and order. It must not fetch new rooms to fill
+the print layout. The original Dive, University and School promotional banners
+retain their established print exclusions; that exact otherwise-empty learning
+scene may collapse, while other authored sections remain printable. Printing
+does not delete their DOM text or links. Check the actual Print control, native
+PDF lifecycle, print CSS and screen restoration separately.
+
+The graph-wide Journey pool is deliberately larger than an HTML SAMPLE build.
+Do not pin the whole graph or silently choose easier cards to conceal missing
+sample pages. Record any missing selected destination as a failed sample flow,
+then verify it against the actual full emitted corpus. Development full-route
+proof, projection/unit checks and final compiled navigation are different
+evidence scopes. The current integration still requires a successful frozen
+build and its native browser checks; this guide does not assert that they ran.
 
 ## Appearance, adaptation and continuity
 
@@ -267,11 +353,29 @@ forced colors and print omit ornament. Check the network as well as appearance:
 an invisible image must not consume bandwidth in the low-data path. A failed
 optional image leaves a complete usable museum.
 
+The art-detail layout keeps the complete image and its existing provenance
+together. Its native full-size link remains available; wide/tall screens may
+keep the figure beside longer context, while narrow screens and print return
+to normal flow. Do not turn an art record into cropped wallpaper, mirror Arabic
+lettering, imply an illustration is documentary photography, or detach its
+credit from the work it describes. Interface ornament and a historical artwork
+have different provenance and must remain distinguishable.
+
+Homepage depth belongs to a scene-local timeline, not total document-scroll
+percentage: adding Journey rooms would otherwise move the background backwards
+at a fixed viewport. The shared architecture ground stays fixed while the
+allowlisted chapter's non-lettered foreground supplies depth. Inner reading
+pages use the separate explicit motion registry, and `ShelfPage` chapter rules
+animate decorative paint only. No shared rule may transform a canvas, graph,
+map, fixed/sticky tool or its ancestor. Reduced motion/effects, high contrast,
+forced colors, TV, print, no script and unsupported APIs retain ordinary content.
+See [Native museum motion](museum-motion.md) for exact ownership and exemptions.
+
 Inner-page banners use an opaque lapis ground. Keep ornament outside the readable
 wrapper, remove the cropped duplicate logo, and retain the complete official logo
 in the header/About. Natural padding and a 76ch maximum lede width reduce excess
 height without hiding, clamping or rewriting a word. Larger text and narrow screens
-remain free to grow. The ten wing doors have no connector that implies a route
+remain free to grow. The ten visitor-path doors have no connector that implies a route
 or chronology. Dark opacity must also apply to System under an operating-system dark
 preference; explicit Light and White must override it.
 

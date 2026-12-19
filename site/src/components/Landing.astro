@@ -10,13 +10,14 @@ import DoorTransition from "./DoorTransition.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import MuseumArrival from "./MuseumArrival.astro";
 import MuseumScene from "./MuseumScene.astro";
+import MuseumJourney from "./MuseumJourney.astro";
+import journeyCopy from "../data/museum-journey.json";
 import VisitDiscovery from "./VisitDiscovery.astro";
 import SiteFooter from "./SiteFooter.astro";
 import MuseumArtCredit from "./MuseumArtCredit.astro";
 import "../styles/museum-arrival.css";
 import "../styles/museum-sequence.css";
 import TodayCards from "./TodayCards.astro";
-import ViewpointArcade from "./ViewpointArcade.astro";
 import ExplorerModule from "./ExplorerModule.astro";
 import GiftShop from "./GiftShop.astro";
 import ArtStrip from "./ArtStrip.astro";
@@ -151,6 +152,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <div class="wrap museum-directory-tools ui">
         <nav aria-label={T.nav.search}><a class="arrival-read" href={`/${lang}/search/`}>{T.nav.search} <span aria-hidden="true">⌕</span></a></nav>
         <nav class="museum-directory-wayfinding" aria-label={T.museum.all}>
+          <a href="#museum-journey">{journeyCopy[lang].title}</a>
           <a href="#explore">{T.museum.all_explorers}</a>
           <a href="#footer-about">{T.footer.about}</a>
           <a href="#footer-resources">{T.footer.resources}</a>
@@ -166,7 +168,6 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
       <HomeAnswers lang={lang} />
       {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
-      <ViewpointArcade lang={lang} />
     </div>
   </section>
 
@@ -386,15 +387,17 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
     <MuseumScene {lang} id="museum-art" label={T.nav.art} next="museum-gifts" nextLabel={T.nav.shop}>
   <ArtStrip lang={lang} />
     </MuseumScene>
-    <MuseumScene {lang} id="museum-gifts" label={T.nav.shop} next="museum-footer" nextLabel={T.footer.about}>
+    <MuseumScene {lang} id="museum-gifts" label={T.nav.shop} next="museum-journey" nextLabel={journeyCopy[lang].title}>
   <GiftShop lang={lang} />
     </MuseumScene>
   </div>
-  <div slot="directory" class="museum-footer-scene">
+  <details class="museum-resource-menu wrap">
+    <summary class="ui">{T.footer.about} · {T.footer.resources}</summary>
   <SiteFooter {lang} introPath={viewpointPath(lang, "curious")} introTitle={labelOf(intro, lang)} schoolLive home>
     <p class="last-upd ui muted" data-last-updated data-tpl={T.landing.last_updated} data-locale={NUM_LOCALE[lang]} hidden></p>
   </SiteFooter>
-  </div>
+  </details>
+  <MuseumJourney {lang} {discoveries} />
   <script src="../scripts/hijri-widget.ts"></script>
   <script src="../scripts/landing-random.ts"></script>
   <script src="../scripts/museum-sequence.ts"></script>

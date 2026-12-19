@@ -1,0 +1,80 @@
+/* Continuing discovery uses ordinary sections and links. Earlier discoveries
+   stay in the document; content-visibility only avoids offscreen layout/paint. */
+.museum-journey { padding-block: clamp(2rem, 5vh, 5rem); scroll-margin-block-start: var(--topbar-h, 7rem); }
+.journey-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 3rem; }
+.journey-heading h2 { font-size: clamp(1.8rem, 3vw, 3.5rem); margin: 0; }
+.journey-heading p { margin-block: .6rem 0; max-inline-size: 60ch; }
+.journey-exits { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.journey-exits a, .journey-all a { display: inline-flex; align-items: center; min-block-size: 44px; gap: .75rem; }
+.journey-room { position: relative; isolation: isolate; margin-block: clamp(2rem, 5vh, 4rem); padding: clamp(1.25rem, 3vh, 3rem) clamp(.75rem, 1.6vw, 2.5rem); content-visibility: auto; contain-intrinsic-block-size: auto 35rem; }
+.journey-room:focus-within { content-visibility: visible; }
+.journey-restoring [data-journey-room] { content-visibility: visible; }
+.journey-room-label { position: relative; font-size: .9rem; font-weight: 400; color: var(--muted); padding: .5rem .75rem .75rem; border-block-end: 1px solid var(--line); background: var(--bg); scroll-margin-block-start: calc(var(--topbar-h, 7rem) + 1rem); }
+.journey-cards { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); list-style: none; margin: 0; padding: 0; }
+.journey-card { min-inline-size: 0; display: flex; flex-direction: column; align-items: start; padding: clamp(1.25rem, 2vw, 2.5rem); border: 1px solid var(--line); border-radius: var(--museum-frame); background: var(--card); }
+.journey-card-lead { border-block-start: 3px solid var(--gold-text); }
+.journey-card h4 { max-inline-size: 100%; margin: .4rem 0 1rem; font-size: clamp(1.3rem, 2vw, 2rem); line-height: 1.35; overflow-wrap: anywhere; }
+.journey-card h4 a { color: var(--fg); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.journey-kind { margin: 0; color: var(--gold-text); font-size: .85rem; }
+.journey-excerpt { margin: 0 0 1.5rem; max-inline-size: min(100%, 50ch); line-height: 1.75; overflow-wrap: anywhere; }
+.journey-open { display: inline-flex; align-items: center; gap: 1rem; min-block-size: 44px; margin-block-start: auto; }
+.journey-card-explorer { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto; gap: .5rem 2rem; align-items: center; }
+.journey-card-explorer h4, .journey-card-explorer .journey-excerpt { margin: 0; }
+.journey-card-explorer .journey-kind { grid-column: 1 / -1; }
+.journey-continuation { text-align: center; padding-block: 1rem; }
+.journey-auto { display: inline-flex; align-items: center; gap: .75rem; min-block-size: 44px; }
+.journey-auto input { inline-size: 1.2rem; block-size: 1.2rem; accent-color: var(--lapis); }
+.journey-hint { margin: .3rem 0 1rem; font-size: .9rem; }
+[data-journey-status] { min-block-size: 1.75rem; }
+.journey-all { text-align: center; }
+/* Three arrangements retain the exact semantic card order. The first record
+   receives a different architectural setting, never invented historical art. */
+@media (min-width: 1101px) {
+  [data-journey-composition="archive"] .journey-cards { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  [data-journey-composition="archive"] .journey-card-lead { grid-row: 1 / 3; }
+  [data-journey-composition="archive"] .journey-card:nth-child(2) { grid-column: 2; grid-row: 1; }
+  [data-journey-composition="archive"] .journey-card:nth-child(3) { grid-column: 2; grid-row: 2; }
+  [data-journey-composition="courtyard"] .journey-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  [data-journey-composition="courtyard"] .journey-card-lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: clamp(2rem, 4vw, 5rem); }
+  [data-journey-composition="courtyard"] .journey-card-lead .journey-kind { grid-column: 1; }
+  [data-journey-composition="courtyard"] .journey-card-lead h4 { grid-column: 1; grid-row: 2 / 4; }
+  [data-journey-composition="courtyard"] .journey-card-lead .journey-excerpt { grid-column: 2; grid-row: 1 / 3; }
+  [data-journey-composition="courtyard"] .journey-card-lead .journey-open { grid-column: 2; grid-row: 3; }
+}
+
+/* The portal is a clipped decorative sibling, never a mask on content. Its
+   broad arch and existing non-lettered linework form foreground/background
+   planes. They reuse the visit's palette and original architectural mask. */
+.journey-portal { display: none; position: absolute; inset: 0; z-index: -1; overflow: clip; pointer-events: none; border-radius: var(--museum-frame); }
+.journey-portal::before, .journey-portal::after { content: ""; position: absolute; pointer-events: none; }
+.journey-portal::before { inset: 5% 5% -28%; border: clamp(16px, 3vw, 64px) solid color-mix(in srgb, var(--museum-ornament) 19%, transparent); border-radius: 48% 48% 0 0 / 68% 68% 0 0; box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold-text) 26%, transparent), 0 0 0 clamp(24px, 4.5vw, 90px) color-mix(in srgb, var(--museum-ornament) 7%, transparent); }
+.journey-portal::after { inset: 0; background: var(--museum-ornament); opacity: .16; }
+[data-journey-composition="archive"] .journey-portal::before { inset-inline: -12% 28%; border-radius: 50% 50% 0 0 / 80% 80% 0 0; }
+[data-journey-composition="courtyard"] .journey-portal::before { inset: -30% 15% 6%; border-radius: 50%; }
+:root:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .journey-portal { display: block; background: radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--museum-ornament) 11%, transparent), transparent 72%); }
+:root:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) .journey-portal::after { mask: var(--museum-architecture) center / cover no-repeat; }
+:root[data-theme="dark"] .journey-portal { opacity: .65; }
+:root[data-surface="white"] .journey-portal { opacity: .7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .journey-portal { opacity: .65; } }
+
+@supports (animation-timeline: view()) and (animation-range: cover 0% cover 100%) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 1101px) and (min-height: 650px) {
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) [data-journey-depth="fit"] { view-timeline-name: --journey-room; view-timeline-axis: block; }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) [data-journey-depth="fit"]:not(:focus-within) > .journey-cards { animation: journey-room-arrival linear both; animation-timeline: --journey-room; animation-range: cover 0% cover 100%; transform-origin: center; }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) [data-journey-depth="fit"]:not(:focus-within) > .journey-portal::before { animation: journey-arch-passage linear both; animation-timeline: --journey-room; animation-range: cover 0% cover 100%; }
+    :root.js:not([data-effects="reduced"]):not([data-motion="reduce"]):not([data-contrast="high"]):not([data-view="tv"]) [data-journey-depth="fit"]:not(:focus-within) > .journey-portal::after { animation: journey-linework-passage linear both; animation-timeline: --journey-room; animation-range: cover 0% cover 100%; }
+    @keyframes journey-room-arrival { 0%, 100% { transform: scale(.86); } 35%, 55% { transform: scale(1); } 82% { transform: scale(.86); } }
+    @keyframes journey-arch-passage { from { transform: translateY(5%) scale(.84); } 45% { transform: none; } to { transform: translateY(-7%) scale(1.38); } }
+    @keyframes journey-linework-passage { from { transform: translateY(2%) scale(.96); } to { transform: translateY(-3%) scale(1.08); } }
+  }
+}
+
+@media (max-width: 1100px) { .journey-room { padding-inline: 0; } .journey-cards { grid-template-columns: minmax(0, 1fr); } .journey-card-explorer { display: flex; } .journey-portal { display: none !important; } }
+@media (prefers-reduced-motion: reduce), (forced-colors: active), print { .journey-portal { display: none !important; } .journey-portal::after { mask-image: none !important; } .journey-cards { animation: none !important; transform: none !important; } }
+@media (forced-colors: active) { .journey-card { border-color: CanvasText; background: Canvas; } }
+@media print { .journey-room { content-visibility: visible; contain-intrinsic-block-size: none; padding: 0; } .journey-cards { display: block; } .journey-card { break-inside: avoid; margin-block: 1rem; } .journey-card-lead { display: block !important; } .journey-continuation { display: none; } }
+
+/* Homepage resources live before the continuing journey, never after it. */
+.museum-resource-menu { margin-block: 2rem; }
+.museum-resource-menu > summary { cursor: pointer; padding: 1rem; min-block-size: 44px; border: 1px solid var(--line); border-radius: var(--museum-frame); }
+.museum-resource-directory { padding-block: 1rem; }

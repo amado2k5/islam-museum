@@ -1,5 +1,5 @@
 ---
-// One complete footer after main on both home and inner pages. Keep every
+// Inner-page footer; the home variant is a collapsible navigation directory. Keep every
 // destination and stable section fragments for the museum wayfinding links.
 import SocialLinks from "./SocialLinks.astro";
 import MuseumArtCredit from "./MuseumArtCredit.astro";
@@ -9,9 +9,10 @@ import { shopForLang } from "../lib/links";
 interface Props { lang: Lang; introPath: string; introTitle: string; schoolLive?: boolean; home?: boolean }
 const { lang, introPath, introTitle, schoolLive = false, home = false } = Astro.props;
 const T = ui(lang);
+const Container = home ? "nav" : "footer";
 const SCHOOL_LINKS_ARE_LIVE = schoolLive;
 ---
-    <footer class="site foot" id="museum-footer">
+    <Container class={home ? "museum-resource-directory" : "site foot"} id="museum-footer" aria-label={home ? T.footer.resources : undefined}>
       <div class="wrap ui">
         <div class="footer-directory">
         <div class="fcols">
@@ -27,4 +28,4 @@ const SCHOOL_LINKS_ARE_LIVE = schoolLive;
         <p class="fine contact"><a href="mailto:discover@islam.museum">{T.footer.contact}</a></p>
         </div>
       </div>
-    </footer>
+    </Container>

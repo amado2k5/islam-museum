@@ -85,12 +85,12 @@
 }
 
 /* The entrance shares the same manuscript edge with the following scene. */
-.arrival-wing-doors { position: relative; isolation: isolate; }
-.arrival-wing-doors::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-thread.svg') center / 100% 100% no-repeat; }
-.arrival-wing-door:first-child::after, .arrival-wing-door:last-child::after { content: ""; position: absolute; pointer-events: none; inline-size: 12.5rem; block-size: 3rem; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-knowledge.svg') center / contain no-repeat; }
-.arrival-wing-door:first-child::after { inset-block-start: -1.75rem; inset-inline-start: 1rem; }
-.arrival-wing-door:last-child::after { inset-block-end: -1.25rem; inset-inline-end: 1rem; mask-image: url('/brand/museum-ink-trace.svg'); }
-@media (max-width: 1100px), (max-height: 849px) { .arrival-wing-door:first-child::after, .arrival-wing-door:last-child::after { content: none; mask-image: none; } }
-:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .arrival-wing-doors::before,
-:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .arrival-wing-door::after { content: none; mask-image: none; display: none; }
-@media (prefers-reduced-motion: reduce), (forced-colors: active), print { .arrival-wing-doors::before, .arrival-wing-door::after { content: none; mask-image: none; display: none; } }
+.vps-entrance .vps-grid { position: relative; isolation: isolate; }
+.vps-entrance .vps-grid::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-thread.svg') center / 100% 100% no-repeat; }
+.vps-entrance .vps-grid > li:first-child > .vp::after, .vps-entrance .vps-grid > li:last-child > .vp::after { content: ""; position: absolute; pointer-events: none; inline-size: 12.5rem; block-size: 3rem; background: var(--museum-ink); opacity: var(--museum-ink-strength); mask: url('/brand/museum-ink-knowledge.svg') center / contain no-repeat; }
+.vps-entrance .vps-grid > li:first-child > .vp::after { inset-block-start: -1.75rem; inset-inline-start: 1rem; }
+.vps-entrance .vps-grid > li:last-child > .vp::after { inset-block-end: -1.25rem; inset-inline-end: 1rem; mask-image: url('/brand/museum-ink-trace.svg'); }
+@media (max-width: 1100px), (max-height: 849px) { .vps-entrance .vps-grid > li:first-child > .vp::after, .vps-entrance .vps-grid > li:last-child > .vp::after { content: none; mask-image: none; } }
+:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .vps-entrance .vps-grid::before,
+:root:is([data-effects="reduced"],[data-contrast="high"],[data-view="tv"]) .vps-entrance .vp::after { content: none; mask-image: none; display: none; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active), print { .vps-entrance .vps-grid::before, .vps-entrance .vp::after { content: none; mask-image: none; display: none; } }

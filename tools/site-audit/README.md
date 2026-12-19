@@ -84,17 +84,35 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 88 Chromium cases cover seven languages in Light/Dark/White,
-standard desktop home fit, native arrival state and Previous focus, sampled
-real-link/Back composition restoration, compact EN/AR PageTools keyboard focus,
-all four legacy home fragments with JavaScript on/off, and native print
-restoration plus a PDF. Bounded EN/AR checks in all three appearances also cover
+The default 88 Chromium cases (87 in Firefox/WebKit) cover seven languages in
+Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
+onward cue must fit; the complete document intentionally continues below it.
+The nine Viewpoint routes and Browse are checked in their exact order, with their
+names, short lines and door artwork. `#viewpoints` and `#vps-t` stay unique, and
+all nine wings and 104 explorer cards remain in the ungated lower sequence.
+Keep the door contract aligned with `site/src/lib/viewpoints.ts` when an entrance
+change is deliberately approved; never infer expected destinations from the
+same rendered links being tested.
+
+Each home case enters Discovery with the native onward link before testing
+subject state and Previous focus. The new hash entry must own the same visit
+composition. Sampled real-link/Back checks retain that composition. Compact
+EN/AR PageTools keyboard focus and all four legacy home fragments with
+JavaScript on/off remain covered. The Chromium print case checks the native
+Print control, full-sequence/footer text and link preservation across print
+events, print media without scene spacing or motion, screen restoration, and
+a real PDF. The native Print button must emit `beforeprint`; the complete
+`beforeprint`/`afterprint` lifecycle is verified through PDF generation in
+headless Chromium. No operating-system print-dialog interaction is claimed.
+The three existing DIVE/University/School promotional components retain their
+explicit print exclusions; only that otherwise-empty learning scene may collapse.
+No disclosure needs to be opened to reach or print the content. Bounded EN/AR checks in all three appearances also cover
 the five Learn actions, Pagefind and timeline search fields, native positive/no-match/clear
 queries, and conservative contrast bounds for computed timeline cover gradients.
 Color 4 values are converted by the browser; opaque surfaces and visible field
 boundaries are required. The gradient bound covers arbitrary cover colors; it is
-not a claim that every image was pixel-audited. Firefox/WebKit run the same 87 non-print cases; native
-PDF generation remains explicitly Chromium-only. Another 24 cases cover EN/AR at
+not a claim that every image was pixel-audited. Native PDF generation remains explicitly Chromium-only. The total includes
+24 cases covering EN/AR at
 320px: Ansab, Decisions, Palestine Solidarity Day, Jinn & Devils, Librarians,
 Ritha, Seerah, World, Miracles, Messengers, Qurun and Academy Awards. These sample
 fixed/nested grids, long URLs, the hidden data table and named keyboard-scroll
@@ -110,7 +128,7 @@ Chromium print PDF stay in the output directory. Each case uses a fresh browser
 context. External HTTP requests are blocked and recorded; remote media is not
 validated by this local audit. Capture/share permission sheets, clipboard
 contents, assistive-technology speech, full route/content preservation and the
-exhaustive discovery-pool fit matrix remain separate checks. Do not describe
+exhaustive entrance/sequence geometry and preference matrices remain separate checks. Do not describe
 this bounded sample as a complete site audit.
 
 
