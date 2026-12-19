@@ -43,7 +43,7 @@ export const KIOSK_APEX = KIOSK.spring + rise(KIOSK.half, KIOSK.apart);
 /** The flight of steps up the block's southern face, from the ground at its western end to the top at its eastern. */
 export const CLIMB = { x0: -8.2, tread: 0.5, rise: 0.34, wide: 1.6, steps: 30 } as const;
 /** The balance, on its plinth north of the kiosk: its beam lies east and west. */
-export const BALANCE = { x: 0, z: -7.15, plinth: 0.3, pivot: 1.9, beam: 2.0, wakes: 7, post: 1.25 } as const;
+export const BALANCE = { x: 0, z: -7.15, plinth: 0.3, pivot: 1.55, beam: 2.0, wakes: 7 } as const;
 
 /** Every step inside the shaft: its middle, the height of its top, and which way it runs. */
 export function steps(): { x: number; y: number; z: number; along: "x" | "z" }[] {
@@ -127,10 +127,11 @@ export function solidsOf(): Solid[] {
 
 /** Where the museum's records are met, in the place's own frame. */
 export const PLAQUES = [
-  // on the shaft's floor, before the tunnel: the river whose flood such a well measured
-  { id: "place/nile-delta", x: 1.6, y: -SHAFT.deep + 1.4, z: -1.6, r: 2.6, note: "own_well", also: ["person/al-mutawakkil", "place/al-fustat"] },
-  // at the shaft's mouth, by the column's head: measures kept true
-  { id: "concept/islamic-glass-weights", x: 0, y: 1.2, z: 2.0, r: 3.0, note: "own_column", also: ["invention/mamun-meridian-degree-survey", "invention/al-biruni-earth-radius"] },
+  // at the shaft's mouth, looking down the well: the river whose flood such a well measured (after a review of
+  // 19 December 2026: the first card a diver meets here is about the well, not about weights)
+  { id: "place/nile-delta", x: 0, y: 1.2, z: 2.0, r: 3.0, note: "own_well", also: ["person/al-mutawakkil", "place/al-fustat"] },
+  // on the shaft's floor, at the column's foot: measures kept true
+  { id: "concept/islamic-glass-weights", x: 1.6, y: -SHAFT.deep + 1.4, z: -1.6, r: 2.6, note: "own_column", also: ["invention/mamun-meridian-degree-survey", "invention/al-biruni-earth-radius"] },
   // at the balance
   { id: "invention/balance-of-wisdom", x: BALANCE.x, y: BALANCE.plinth + 1.3, z: BALANCE.z, r: 3.0, note: "own_balance", also: ["person/al-khazini", "invention/biruni-displacement-vessel"] },
 ] as const;
