@@ -110,7 +110,10 @@ a real PDF. The native Print button must emit `beforeprint`; the complete
 `beforeprint`/`afterprint` lifecycle is verified through PDF generation in
 headless Chromium. No operating-system print-dialog interaction is claimed.
 The three existing DIVE/University/School promotional components retain their
-explicit print exclusions; only that otherwise-empty learning scene may collapse.
+explicit print exclusions, each in its one reviewed place: University and School
+in the learning scene, the DIVE banner after the World and Future strips in
+their scene. A missing, extra or moved banner fails the case; only the
+otherwise-empty learning scene may collapse.
 No disclosure needs to be opened to reach or print the content. Bounded EN/AR checks in all three appearances also cover
 the five Learn actions, Pagefind and timeline search fields, native positive/no-match/clear
 queries, and conservative contrast bounds for computed timeline cover gradients.
