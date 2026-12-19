@@ -24,7 +24,7 @@ import { seeded } from "../reef/rocks";
 import { jar, lumpMaterial } from "../noria/noria";
 import { type G, type Laid, MORTAR, type N, archLine, archOut, band, box, finish, hash, join, sandMaterial, slab } from "../observatory/observatory";
 import { BEAM, BODY, FLAME, SOURCE, TAKEN, aim, along, clear, lit, turned, wide } from "./beam";
-import { BASE, DOOR, DUSK, FALLEN, FIRE, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, WALK, floorOf, solidsOf } from "./plan";
+import { BASE, DOOR, FALLEN, FIRE, LANTERN, MID, MIRROR, PLAQUES, PLINTH, STEPS, TERRACE, TOP, WALK, duskOf, floorOf, solidsOf } from "./plan";
 
 const TAU = Math.PI * 2;
 const RAD = Math.PI / 180;
@@ -107,6 +107,8 @@ export class LightTower {
   private readonly body = uniform(new THREE.Vector3(0, -1e3, 0));
   /** how much of the beam gets out between the lantern's piers just now */
   private readonly gate = uniform(1);
+  /** the way the beam points, in the world */
+  private readonly axis = uniform(new THREE.Vector3(1, 0, 0));
   private readonly lumps: [number, number, number][] = [];
   private now = 0;
   private inBeam = false;
@@ -153,7 +155,7 @@ export class LightTower {
     const north: [number, number][] = [[h, 0], [h, BASE.room], [-h, BASE.room], [-h, 0], ...archLine(DOOR.x, DOOR.half, DOOR.spring, DOOR.apart).reverse()];
     wall.push(slab(north, w).translate(0, 0, -h));
     wall.push(box(h * 2, BASE.y1 - BASE.room, h * 2, 0, BASE.room, 0));
-    wall.push(box(h * 2 + 0.5, 0.6, h * 2 + 0.5, 0, 0, 0).translate(0, 0, 0));
+    wall.push(box(h * 2 + 0.5, PLINTH, h * 2 + 0.5, 0, 0, 0));
     wall.push(box(h * 2 + 0.36, 0.3, h * 2 + 0.36, 0, BASE.y1 - 0.3, 0), box(DOOR.half * 2 + 1.4, 0.18, 1.1, DOOR.x, 0, -h - 0.55));
     // (the plinth is cut away before the door)
     // ---- the walk round the next stage, with its low wall, broken on the south
@@ -219,8 +221,13 @@ export class LightTower {
     const shade = float(1).sub(step(0, f).mul(step(f, 1)).mul(float(1).sub(smoothstep(BODY * 0.8, BODY * 1.5, miss))));
     beam.colorNode = left.mul(shade).mul(flicker).mul(this.gate).mul(float(1.2).div(eye));
     // (a shaft of lit water is seen through: deepest across its middle, thinning to nothing at its edges)
-    const through = abs(dot((normalWorld as N).normalize(), (positionWorld as N).sub(m.eye).normalize()));
-    beam.opacityNode = float(1).sub(smoothstep(BEAM.reach * 0.25, BEAM.reach * 0.9, far)).mul(smoothstep(0, 0.6, far)).mul(through.mul(through)).mul(0.55);
+    const sight = (positionWorld as N).sub(m.eye).normalize();
+    const through = abs(dot((normalWorld as N).normalize(), sight));
+    // (and looked at along its own length, from before it or from behind, the eye looks through a great depth of
+    // lit water: the shaft does not vanish then, as a bare skin seen edge-on would, but glows as a whole)
+    const lengthwise = abs(dot(this.axis as unknown as N, sight));
+    const depth = through.mul(through).add(lengthwise.mul(lengthwise).mul(lengthwise).mul(lengthwise).mul(0.6)).min(1);
+    beam.opacityNode = float(1).sub(smoothstep(BEAM.reach * 0.25, BEAM.reach * 0.9, far)).mul(smoothstep(0, 0.6, far)).mul(depth).mul(0.55);
     const shaft = new THREE.Mesh(cone, beam);
     shaft.name = "tower-beam";
     shaft.frustumCulled = false;
@@ -232,7 +239,9 @@ export class LightTower {
     // ---- in the room at the tower's foot: jars for the oil, and sand in the corners
     const jars: G[] = [];
     for (const [x, z, high, lean] of [[-1.7, 1.6, 1.0, 0], [-0.8, 1.9, 0.9, 0], [1.6, 1.7, 1.05, 0], [1.9, 0.6, 0.85, 0], [-1.8, -0.4, 0.95, 1.35], [4.8, -5.4, 1.0, 0], [5.7, -5.0, 0.9, 1.3]] as const) {
-      jars.push(jar(high).rotateZ(lean).translate(x, lean ? high * 0.3 : 0, z));
+      // (within the room they stand on its floor, which is the plinth's top; a jar that lies, lies on its belly)
+      const on = Math.abs(x) < BASE.half && Math.abs(z) < BASE.half ? PLINTH : 0;
+      jars.push(jar(high).rotateZ(lean).translate(x, on + (lean ? high * 0.3 : 0), z));
       if (Math.abs(x) > BASE.half) this.lumps.push([x, lean ? high * 0.6 : high, z]);
     }
     add(jars, lumpMaterial(m, vec3(0.46, 0.28, 0.19), 0.9), "tower-jars");
@@ -285,7 +294,9 @@ export class LightTower {
     for (const [x, z] of [[T.x0 + 1.0, -6], [T.x0 + 1.1, 4], [T.x1 - 1.0, 7], [T.x1 - 1.0, -2], [-6, T.z1 - 1.0], [5, T.z1 - 0.9], [-7, T.z0 + 1.0], [7.5, T.z0 + 1.0]] as const) {
       for (let k = 0; k < 3; k++) heaps.push(heap(1.0 + rnd() * 0.9, 0.14 + rnd() * 0.14, 0.9 + rnd() * 0.8, x + (rnd() - 0.5) * 1.6, 0, z + (rnd() - 0.5) * 1.6));
     }
-    heaps.push(heap(1.1, 0.14, 0.9, BASE.half - BASE.wall - 0.8, 0, BASE.half - BASE.wall - 0.8), heap(1.0, 0.12, 1.0, -BASE.half + BASE.wall + 0.8, 0, -BASE.half + BASE.wall + 0.9));
+    heaps.push(heap(1.1, 0.14, 0.9, BASE.half - BASE.wall - 0.8, PLINTH, BASE.half - BASE.wall - 0.8), heap(1.0, 0.12, 1.0, -BASE.half + BASE.wall + 0.8, PLINTH, -BASE.half + BASE.wall + 0.9));
+    // (and a little sand has gathered about the foot of each jar that stands in the room)
+    for (const [x, z] of [[-1.7, 1.6], [-0.8, 1.9], [1.6, 1.7], [1.9, 0.6]] as const) heaps.push(heap(0.5, 0.07, 0.5, x, PLINTH, z));
     add(fallen, lumpMaterial(m, vec3(0.4, 0.39, 0.35), 1.0), "tower-fallen");
     add(heaps, sandMaterial(m), "tower-sand");
     this.update(0, { x: 0, y: 1e3, z: 0 });
@@ -300,6 +311,7 @@ export class LightTower {
     // the diver in the beam's own frame: its axis is x, from the mirror out
     const at = [eye.x - this.x, eye.y - this.floor, eye.z - this.z] as const;
     const u = aim(time);
+    this.axis.value.set(u[0], u[1], u[2]);
     const { d } = along(at, time);
     const v = [at[0] - SOURCE[0], at[1] - SOURCE[1], at[2] - SOURCE[2]] as const;
     // (two axes across the beam: the level one, and the one that with it and the beam makes a right-handed frame)
@@ -327,13 +339,10 @@ export class LightTower {
 
   /**
    * How far into the place's dark a point of the sea is: `DUSK.deep`, the pitch dark, at the tower's foot; less
-   * with distance from it, and less with height, so that the fire at its top is met in dim water.
+   * with distance from it, and less with height, so that the fire at its top is met in dim water (plan.ts).
    */
   dusk(x: number, z: number, y: number): number {
-    const t = Math.max(0, Math.min(1, (DUSK.far - Math.hypot(x - this.x, z - this.z)) / (DUSK.far - DUSK.near)));
-    const depth = -y;
-    const h = Math.max(0, Math.min(1, (depth - DUSK.high) / (DUSK.low - DUSK.high)));
-    return t * t * (3 - 2 * t) * h * h * (3 - 2 * h) * DUSK.deep;
+    return duskOf(Math.hypot(x - this.x, z - this.z), -y);
   }
 
   /** Points in the world with the way each faces, for whoever sets corals: few, for little grows in the dark; on the fallen stones and the ground uphill. */

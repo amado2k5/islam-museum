@@ -9,8 +9,8 @@ import { ARRIVAL } from "../src/arrival";
 import { baseHeight, sectorOf } from "../src/data/terrain";
 import { COLOURS, REACH } from "../src/ui/radar";
 import { BEAM, BODY, FLAME, SOURCE, TAKEN, aim, along, bright, clear, light, lit, passed, passing, reach, shaded, spread, turned, wide } from "../src/view/beacon/beam";
-import { BASE, DOOR, DOOR_APEX, DUSK, FALLEN, FIRE, KEY, LANTERN, MID, MIRROR, PLAQUES, STEPS, TERRACE, TOP, floorOf, solidsOf } from "../src/view/beacon/plan";
-import { DUSK_MOST } from "../src/view/dusk";
+import { BASE, DOOR, DOOR_APEX, DUSK, FALLEN, FIRE, KEY, LANTERN, MID, MIRROR, PLAQUES, PLINTH, STEPS, TERRACE, TOP, duskOf, floorOf, solidsOf } from "../src/view/beacon/plan";
+import { DUSK_MOST, KNEE } from "../src/view/dusk";
 import { KEY as MILL } from "../src/view/mill/plan";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -116,6 +116,36 @@ describe("the Light Tower: its dark", () => {
     const terrace = tower.y + 0.4;
     expect(-(terrace + FIRE.y)).toBeLessThan(DUSK.high);
     expect(-terrace).toBeGreaterThan(DUSK.low);
+  });
+  it("leaves the fire in dim water: not in black, and not in the bright day of its depth", () => {
+    const terrace = tower.y + 0.4;
+    const fire = duskOf(0, -(terrace + FIRE.y));
+    // dim: enough to halve what the eye takes in, and short of where the dark comes on fast
+    expect(fire).toBeGreaterThan(1);
+    expect(fire).toBeLessThan(KNEE);
+    // the foot is pitch dark; far from the tower, and near the surface, the place adds nothing
+    expect(duskOf(0, -terrace)).toBe(DUSK.deep);
+    expect(duskOf(DUSK.far + 1, -terrace)).toBe(0);
+    expect(duskOf(0, DUSK.top)).toBe(0);
+    expect(duskOf(0, 5)).toBe(0);
+  });
+  it("never lightens on the way down, and has no step in it", () => {
+    for (const away of [0, 12, 30, 60]) {
+      let last = 0;
+      for (let depth = 0; depth <= 60; depth += 0.1) {
+        const d = duskOf(away, depth);
+        expect(d).toBeGreaterThanOrEqual(last - 1e-12);
+        expect(d - last).toBeLessThan(0.08);
+        last = d;
+      }
+    }
+    for (const depth of [25, 35, 50]) for (let away = 0; away < DUSK.far + 5; away += 1) expect(duskOf(away, depth)).toBeGreaterThanOrEqual(duskOf(away + 1, depth) - 1e-12);
+  });
+  it("has a floor to its room: the top of the plinth the stage stands on", () => {
+    expect(PLINTH).toBeGreaterThan(0.3);
+    expect(PLINTH).toBeLessThan(DOOR.spring);
+    const under = solidsOf().find((s) => s.y + s.ry === PLINTH && s.rx > BASE.half);
+    expect(under).toBeDefined();
   });
 });
 

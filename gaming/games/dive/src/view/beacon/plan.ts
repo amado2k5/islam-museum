@@ -12,9 +12,22 @@ export const KEY = "light-tower";
  * the diver's lamp or the tower's own fire lights. The dark is whole within `near` metres of the tower and gone
  * beyond `far`; and it is a dark of the deep, so it thins with height: whole below `low` metres of depth and gone
  * above `high`, which is why the fire at the tower's top, twenty-odd metres up, is met in dim water and not in
- * black.
+ * black. Dim, though, and not the bright day of that depth elsewhere: about the tower a dimness of `dim` is left
+ * above `high`, thinning to nothing at `top` metres of depth, so that the fire and its beam are seen against dim
+ * water all the way up the tower (after a review, 19 December 2026: in clear day the fire looked put out).
  */
-export const DUSK = { near: 18, far: 84, deep: 3, low: 44, high: 33 } as const;
+export const DUSK = { near: 18, far: 84, deep: 3, low: 44, high: 33, dim: 1.6, top: 20 } as const;
+
+/** The dusk of the place at a distance from the tower's axis and a depth, metres. */
+export function duskOf(away: number, depth: number): number {
+  const ease = (v: number): number => {
+    const c = Math.max(0, Math.min(1, v));
+    return c * c * (3 - 2 * c);
+  };
+  const near = ease((DUSK.far - away) / (DUSK.far - DUSK.near));
+  const dim = DUSK.dim * ease((depth - DUSK.top) / (DUSK.high - DUSK.top));
+  return near * (dim + (DUSK.deep - dim) * ease((depth - DUSK.high) / (DUSK.low - DUSK.high)));
+}
 
 /** The terrace: a square of paving, with sides that go down into the slope, on a footing of two steps. */
 export const TERRACE = { x0: -11, x1: 11, z0: -11, z1: 11, skirt: 30 } as const;
@@ -26,6 +39,8 @@ export const STEPS = [{ out: 1.1, down: 0.5 }, { out: 2.3, down: 1.05 }] as cons
  * `y1` where the stage begins and ends.
  */
 export const BASE = { half: 3.6, y0: 0, y1: 9, wall: 1.0, room: 3.4 } as const;
+/** The plinth the square stage stands on, which is also the floor of its room: how high it is over the terrace. */
+export const PLINTH = 0.6;
 export const MID = { half: 2.7, y0: 9, y1: 16 } as const;
 export const TOP = { half: 1.8, y0: 16, y1: 20 } as const;
 export const LANTERN = { floor: 2.3, y0: 20, y1: 23.2, piers: 8, at: 1.75, pier: 0.34, cap: 1.4 } as const;
@@ -67,6 +82,8 @@ export function solidsOf(): Solid[] {
   wall(DOOR.x + DOOR.half, h, -h, -h + w, 0, BASE.room);
   wall(DOOR.x - DOOR.half, DOOR.x + DOOR.half, -h, -h + w, DOOR_APEX + 0.1, BASE.room);
   wall(-h, h, -h, h, BASE.room, BASE.y1);
+  // (the plinth under it all, whose top is the room's floor)
+  wall(-h - 0.25, h + 0.25, -h - 0.25, h + 0.25, 0, PLINTH);
   // the low wall round the walk, as four lengths
   const [a, t] = [h, WALK.thick];
   wall(-a, a, -a, -a + t, BASE.y1, BASE.y1 + WALK.wall);
