@@ -3,8 +3,9 @@
 `school.islam.museum`: a free, open school of Islamic learning from Islam Museum. It holds **60 courses**:
 five subjects (Islamic Studies, Qur'an, Arabic, Islamic History and Hadith) for each of Grades 1 to 12,
 every course with eight units and 32 lessons (1,920 lessons in all), in English, with menus in seven
-languages. Optional companion books are published on Lulu course by course (43 of the 60 at 18 December
-2026); a course page links its book once that link is recorded in the course record.
+languages. Optional companion books for all 60 courses are published on Lulu (19 December 2026); each course
+page links its book. Income from book sales supports the free education and helps keep the museum
+free for everyone.
 
 **Status, 18 December 2026: the 60 courses above are listed on the school home page.** Every lesson was drafted with AI help.
 No teacher, scholar, safeguarding lead or native-language reviewer has approved anything, and no audio has
