@@ -17,14 +17,15 @@ export const KEYS = {
   fast: ["ShiftLeft", "ShiftRight"],
   card: ["Enter", "KeyF"],
   sound: ["KeyM"],
+  lamp: ["KeyL"],
   help: ["KeyH"],
 } as const satisfies Record<string, readonly string[]>;
 export type Act = keyof typeof KEYS;
 
-/** The acts whose letter stands for a word (M for the sound, H for the help, F to open a card). Those go by the
+/** The acts whose letter stands for a word (M for the sound, L for the lamp, H for the help, F to open a card). Those go by the
  * letter printed on the key, wherever the reader's layout puts it; the keys that move the diver go by their place
  * under the hand, whatever is printed on them. */
-export const BY_LETTER: readonly Act[] = ["card", "sound", "help"];
+export const BY_LETTER: readonly Act[] = ["card", "sound", "lamp", "help"];
 const byLetter = (act: Act): boolean => BY_LETTER.includes(act);
 /** the places under the hand that move the diver: a letter printed on one of them is not also a letter key */
 const MOVES: ReadonlySet<string> = new Set((Object.keys(KEYS) as Act[]).filter((a) => !byLetter(a)).flatMap((a) => KEYS[a] as readonly string[]));
@@ -66,6 +67,7 @@ export const LINES: readonly { acts: readonly Act[]; says: string }[] = [
   { acts: ["fast"], says: "help_fast" },
   { acts: ["card"], says: "help_card" },
   { acts: ["sound"], says: "help_sound" },
+  { acts: ["lamp"], says: "help_lamp" },
   { acts: ["help"], says: "help_again" },
 ];
 

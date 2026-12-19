@@ -46,7 +46,7 @@ describe("the keys of DIVE", () => {
   });
 
   it("knows a letter key by its letter and a key that moves the diver by its place", () => {
-    expect(BY_LETTER).toEqual(["card", "sound", "help"]);
+    expect(BY_LETTER).toEqual(["card", "sound", "lamp", "help"]);
     // an English board
     expect(does("sound", "KeyM", "m")).toBe(true);
     expect(does("help", "KeyH", "H")).toBe(true);

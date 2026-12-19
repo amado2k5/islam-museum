@@ -29,7 +29,7 @@
 // nothing of the media pack.
 import * as THREE from "three/webgpu";
 import { abs, atan, cameraPosition, dot, float, floor, fract, length, max, min, mix, mod, mx_fractal_noise_float, mx_noise_float, normalize, normalLocal, normalWorld, positionLocal, positionWorld, sin, smoothstep, step, vec2, vec3 } from "three/tsl";
-import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
+import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 import type { Terrain } from "../../data/terrain";
 import type { Solid } from "../../ui/diver";
 import { brass } from "../court/astrolabe";
@@ -39,7 +39,7 @@ import { bumped } from "../floor";
 import { type Medium, seaAround, wet } from "../optics";
 import { seeded } from "../reef/rocks";
 import { reefGrowth } from "../surfaces";
-import { ARC, ARC_SWEEP, DRUM, LATITUDE, OBLIQUITY, PLAQUES, PLINTH, PORTAL, PORTAL_GAP, SPHERE, STARS, TOWERS, UNDER, arcAt, arcTop, bearing, floorOf, partAt, rise, solidsOf, wallHeights } from "./plan";
+import { ARC, ARC_SWEEP, DRUM, DUSK, TRENCH, inTrench, LATITUDE, OBLIQUITY, PLAQUES, PLINTH, PORTAL, PORTAL_GAP, SPHERE, STARS, TOWERS, UNDER, arcAt, arcTop, bearing, floorOf, partAt, rise, solidsOf, wallHeights } from "./plan";
 
 const TAU = Math.PI * 2;
 const DEG = Math.PI / 180;
@@ -95,6 +95,21 @@ function wedge(f: Faces, a0: number, a1: number, rIn: number, rOut: number, y0: 
   f.quad(ringAt(a0, rIn, y1), ringAt(a1, rIn, y1), ringAt(a1, rOut, y1), ringAt(a0, rOut, y1), [0, 1, 0]);
   if (n0 < y1) f.quad(ringAt(a0, rIn, Math.max(y0, n0)), ringAt(a0, rOut, Math.max(y0, n0)), ringAt(a0, rOut, y1), ringAt(a0, rIn, y1), [-Math.cos(a0), 0, -Math.sin(a0)]);
   if (n1 < y1) f.quad(ringAt(a1, rIn, Math.max(y0, n1)), ringAt(a1, rOut, Math.max(y0, n1)), ringAt(a1, rOut, y1), ringAt(a1, rIn, y1), [Math.cos(a1), 0, Math.sin(a1)]);
+}
+/**
+ * A length of ring wall whose top is broken: it stands to `l` at its first bearing and `r` at its second, and its
+ * outer face has lost `kl` and `kr` more than its inner, so the top slopes as a wall's does where it has come down.
+ * `nl` and `nr` are the heights of what stands next to it at each end (an end hidden by its neighbour is not made).
+ */
+function ragged(f: Faces, a0: number, a1: number, rIn: number, rOut: number, y0: number, l: number, r: number, kl: number, kr: number, nl: number, nr: number): void {
+  const out0: P3 = [Math.sin(a0), 0, -Math.cos(a0)];
+  const out1: P3 = [Math.sin(a1), 0, -Math.cos(a1)];
+  const neg = (v: P3): P3 => [-v[0], -v[1], -v[2]];
+  f.quad(ringAt(a0, rOut, y0), ringAt(a1, rOut, y0), ringAt(a1, rOut, r - kr), ringAt(a0, rOut, l - kl), out0, out1, out1, out0);
+  f.quad(ringAt(a0, rIn, y0), ringAt(a1, rIn, y0), ringAt(a1, rIn, r), ringAt(a0, rIn, l), neg(out0), neg(out1), neg(out1), neg(out0));
+  f.quad(ringAt(a0, rIn, l), ringAt(a1, rIn, r), ringAt(a1, rOut, r - kr), ringAt(a0, rOut, l - kl), [0, 1, 0]);
+  if (nl < l) f.quad(ringAt(a0, rIn, Math.max(y0, nl)), ringAt(a0, rOut, Math.max(y0, nl - kl)), ringAt(a0, rOut, l - kl), ringAt(a0, rIn, l), [-Math.cos(a0), 0, -Math.sin(a0)]);
+  if (nr < r) f.quad(ringAt(a1, rIn, Math.max(y0, nr)), ringAt(a1, rOut, Math.max(y0, nr - kr)), ringAt(a1, rOut, r - kr), ringAt(a1, rIn, r), [Math.cos(a1), 0, Math.sin(a1)]);
 }
 /** The line of a pointed arch struck from two centres, from its right foot over its point to its left foot. */
 function archLine(mid: number, half: number, spring: number, apart: number, foot = 0, steps = 10): [number, number][] {
@@ -291,7 +306,10 @@ function drumMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   const y = pl.y;
   const u = theta.mul(DRUM.out);
   const outward = dot(normalize(vec2(pl.x, pl.z.negate())), vec2(nl.x, nl.z.negate()));
-  const outside = smoothstep(-0.2, 0.3, outward).mul(float(1).sub(smoothstep(0.5, 0.8, abs(nl.y))));
+  // (the glaze is a skin on the wall's outer face alone: where the wall is broken through, its core of brick shows)
+  const outside = smoothstep(0.55, 0.85, outward).mul(float(1).sub(smoothstep(0.5, 0.8, abs(nl.y))));
+  const inner = smoothstep(0.55, 0.85, outward.negate()).mul(float(1).sub(smoothstep(0.5, 0.8, abs(nl.y))));
+  const core = float(1).sub(max(outside, inner));
   const wide = (TAU * DRUM.out) / 24;
   const px = fract(u.div(wide)).sub(0.5).mul(wide);
   const niche = min(archOut(px, y, 0.75, 2.6, 0.95, 0.4), archOut(px, y, 4.95, 6.3, 0.95, 0.4));
@@ -323,13 +341,24 @@ function drumMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   const plain = brick(u, y);
   const kept = float(1).sub(fallen(y, 0.06)).mul(smoothstep(0.55, 0.75, y)).mul(outside);
   // inside: brick, and plaster where it still holds
-  const plaster = smoothstep(0.1, 0.4, mx_fractal_noise_float((positionWorld as N).mul(0.6).add(vec3(2.2, 9.1, 0.4)), 3, 2, 0.5)).mul(float(1).sub(outside)).mul(float(1).sub(smoothstep(0.5, 0.8, abs(nl.y))));
-  const base: N = mix(plain.colour, vec3(0.6, 0.56, 0.47), plaster.mul(0.85));
+  // inside: two tiers of blind niches, set back in the brick and still holding most of their plaster, a line of
+  // turquoise round each; between them plain brick, with plaster in patches
+  const blind = min(archOut(px, y, 0.7, 2.5, 0.86, 0.36), archOut(px, y, 5.0, 6.3, 0.86, 0.36));
+  const inBlind = smoothstep(0.012, -0.012, blind).mul(inner);
+  const blindFrame = band(blind, 0.0, 0.07, 0.008).mul(inner);
+  // (a niche is in its own shade: darkest under its arch and along its edge)
+  const recess = smoothstep(-0.5, 0.0, blind).mul(0.3).add(0.14).mul(inBlind);
+  const plaster = smoothstep(0.1, 0.4, mx_fractal_noise_float((positionWorld as N).mul(0.6).add(vec3(2.2, 9.1, 0.4)), 3, 2, 0.5).add(inBlind.mul(0.32))).mul(inner);
+  let base: N = mix(plain.colour, vec3(0.6, 0.56, 0.47), plaster.mul(0.85));
+  base = mix(base, TURQ_DEEP, blindFrame.mul(0.8)).mul(float(1).sub(recess));
+  // (the broken faces and the top: the wall's core, rough brick and lime, darker than its faces)
+  const rough = mx_fractal_noise_float((positionWorld as N).mul(4.2), 3, 2, 0.55).mul(0.5).add(0.5);
+  base = mix(base, mix(BRICK_A, MORTAR, rough).mul(mix(float(0.5), float(0.82), rough)), core);
   const laid: Laid = {
     colour: mix(base, colour, kept),
     glazed: glazed.mul(kept),
     // (a niche is set back a hand's breadth: its edge shows as a line of shade)
-    height: mix(plain.height, mix(field.height, tile.height, inNiche).sub(inNiche.mul(0.05)), kept),
+    height: mix(plain.height.sub(inBlind.mul(0.06)).add(blindFrame.mul(0.01)).add(core.mul(rough).mul(0.02)), mix(field.height, tile.height, inNiche).sub(inNiche.mul(0.05)), kept),
   };
   // (the inside of the drum is in its own shade and holds less growth than the outside, which the light reaches)
   return finish(m, laid, y, mix(float(0.55), float(1), outside));
@@ -352,9 +381,12 @@ function portalMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   const small = mosaic(vec2(x, y).div(0.26), 0.08, 7);
   const large = mosaic(vec2(x, y).div(0.62), 0.05, 3);
   const rope = band(opening, 0.02, 0.18, 0.008);
-  const twist = smoothstep(0.35, 0.65, fract(x.add(y).mul(7)));
+  // (how far round the opening a point is, in metres from the floor up the jamb and over the arch: the rope's twist
+  // and the chevrons are counted by it, so they keep one size from the springing to the point)
+  const round = min(y, float(o.spring)).add(atan(max(y.sub(o.spring), 0), abs(x).add(o.apart)).mul(o.half + o.apart + 0.37));
+  const twist = smoothstep(0.35, 0.65, fract(round.mul(5).add(opening.mul(4))));
   const chevrons = band(opening, 0.22, 0.52, 0.008);
-  const tooth = abs(fract(x.sub(y).mul(2.4)).sub(0.5)).mul(2);
+  const tooth = abs(fract(round.div(0.46)).sub(0.5)).mul(2);
   const chev = band(abs(opening.sub(0.37).div(0.15).sub(tooth.sub(0.5).mul(1.4))), 0.0, 0.3, 0.05);
   // a rosette of twelve points in each spandrel
   const rx = abs(x).sub(2.0);
@@ -451,11 +483,11 @@ function marbleMaterial(m: Medium, graduated: boolean): THREE.MeshStandardNodeMa
       const f = abs(fract(degrees.div(every)).sub(0.5)).sub(0.5).abs().mul(every);
       return smoothstep(wide, wide * 0.45, f);
     };
-    const cut = max(max(at(0.5, 0.022).mul(step(across, 0.3)), at(1, 0.03).mul(step(across, 0.55))), at(5, 0.045)).mul(upper).mul(band(across, 0.04, 0.96, 0.02));
-    // (the inlay is dulled brass: bright metal here would mirror the dark water and read as black lines)
-    const inlay = vec3(0.86, 0.62, 0.22).mul(mix(float(0.75), float(1.1), mx_noise_float(pw.mul(40)).mul(0.5).add(0.5)));
+    const cut = max(max(at(0.5, 0.03).mul(step(across, 0.34)), at(1, 0.045).mul(step(across, 0.62))), at(5, 0.075)).mul(upper).mul(band(across, 0.04, 0.96, 0.02));
+    // (the inlay is brass gone dark in the sea: the scale must read as a scale from across the floor)
+    const inlay = vec3(0.34, 0.24, 0.1).mul(mix(float(0.75), float(1.1), mx_noise_float(pw.mul(40)).mul(0.5).add(0.5)));
     colour = mix(colour, inlay, cut);
-    metal = cut.mul(0.35);
+    metal = cut.mul(0.2);
     rough = mix(rough, float(0.34), cut);
     height = cut.mul(-0.003);
   }
@@ -494,16 +526,28 @@ function pavingMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
   // sand: in drifts everywhere, a bank against the inside of the drum, and a fan of it through the breach on the west
   const breach = smoothstep(6.5, 1.5, length(vec2(pl.x.add(8.6), pl.z.sub(0.6))));
   const bank = smoothstep(DRUM.in - 2.4, DRUM.in - 0.3, r).mul(float(1).sub(step(DRUM.in, r)));
-  const drift = smoothstep(0.42, 0.66, mx_fractal_noise_float(pw.mul(0.42).add(vec3(4.4, 0, 7.1)), 3, 2, 0.5).mul(0.5).add(0.5).add(bank.mul(0.22)).add(breach.mul(0.4))).mul(top);
+  // (and the trench's floor is deep in it)
+  const sunk = float(1).sub(step(-0.5, pl.y));
+  const drift = smoothstep(0.42, 0.66, mx_fractal_noise_float(pw.mul(0.42).add(vec3(4.4, 0, 7.1)), 3, 2, 0.5).mul(0.5).add(0.5).add(bank.mul(0.22)).add(breach.mul(0.4)).add(sunk.mul(0.3))).mul(top);
   const grain = mx_noise_float(pw.mul(26)).mul(0.5).add(0.5);
   const sand = SAND.mul(mix(float(0.85), float(1.12), grain));
   const side = vec3(0.56, 0.55, 0.51).mul(mix(float(0.85), float(1.05), mx_noise_float(pw.mul(1.7)).mul(0.5).add(0.5)));
   const laid: Laid = {
-    colour: mix(side, mix(colour, sand, drift.mul(0.94)), top),
+    // (the trench is in its own shade, its walls and its floor)
+    colour: mix(side, mix(colour, sand, drift.mul(0.94)), top).mul(float(1).sub(step(pl.y, -0.05).mul(float(1).sub(step(PLINTH.r - 0.5, r))).mul(0.4))),
     glazed: glazed.mul(float(1).sub(drift)),
     height: float(1).sub(joint).mul(0.004).mul(float(1).sub(drift)).add(drift.mul(mx_noise_float(pw.mul(5)).mul(0.012))),
   };
   return finish(m, laid, pl.y.add(1), 0.55);
+}
+
+/** Sand, banked and rippled, with growth where it has lain long. */
+function sandMaterial(m: Medium): THREE.MeshStandardNodeMaterial {
+  const pw = positionWorld as N;
+  const grain = mx_noise_float(pw.mul(26)).mul(0.5).add(0.5);
+  const ripple = sin(pw.x.mul(9).add(pw.z.mul(5)).add(mx_noise_float(pw.mul(0.9)).mul(4))).mul(0.5).add(0.5);
+  const laid: Laid = { colour: SAND.mul(mix(float(0.82), float(1.14), grain)).mul(mix(float(0.93), float(1.05), ripple)), glazed: float(0), height: ripple.mul(0.012).add(grain.mul(0.004)) };
+  return finish(m, laid, (positionLocal as N).y.add(1.2), 0.5);
 }
 
 /** Fallen brickwork: lumps of wall with their courses lost, grown over. */
@@ -565,11 +609,20 @@ class Armillary {
     const posts: G[] = [];
     for (let k = 0; k < 4; k++) {
       const a = Math.PI / 4 + (k * Math.PI) / 2;
-      posts.push(new THREE.CylinderGeometry(0.03, 0.045, 1.2, 10).translate(Math.cos(a) * 1.06, -0.635, Math.sin(a) * 1.06));
+      posts.push(new THREE.CylinderGeometry(0.03, 0.045, 1.2, 18).translate(Math.cos(a) * 1.06, -0.635, Math.sin(a) * 1.06));
       posts.push(new THREE.SphereGeometry(0.06, 12, 8).translate(Math.cos(a) * 1.06, -0.04, Math.sin(a) * 1.06));
     }
     const foot = new THREE.TorusGeometry(1.06, 0.035, 8, 64).rotateX(Math.PI / 2).translate(0, -1.22, 0);
-    add(this.group, join([flat, under, rim, lip, ...posts, foot]), worn, "horizon");
+    // (the horizon is a scale: a stud of brass at every fifth degree, a longer one at every thirtieth; and a
+    // bracket holds the meridian where it passes through it, north and south)
+    const marks: G[] = [];
+    for (let k = 0; k < 72; k++) {
+      const a = (k / 72) * TAU;
+      const long = k % 6 === 0;
+      marks.push(new THREE.BoxGeometry(0.012, 0.014, long ? 0.1 : 0.05).translate(0, 0.005, long ? -1.06 : -1.085).rotateY(a));
+    }
+    for (const s of [-1, 1]) marks.push(new THREE.BoxGeometry(0.11, 0.07, 0.1).translate(0, -0.02, s * 1.03), new THREE.SphereGeometry(0.022, 10, 6).translate(0.035, 0.02, s * 1.03), new THREE.SphereGeometry(0.022, 10, 6).translate(-0.035, 0.02, s * 1.03));
+    add(this.group, join([flat, under, rim, lip, ...posts, foot, ...marks]), worn, "horizon");
     add(this.group, ringOf(0.985, 0.032).rotateY(Math.PI / 2), metal, "meridian");
     // ---- the cage, on its axle: the pole is raised toward the north by the latitude
     const lat = LATITUDE * DEG;
@@ -579,6 +632,12 @@ class Armillary {
     const R = 0.88;
     add(this.spin, new THREE.CylinderGeometry(0.014, 0.014, 2 * 0.985, 10).rotateX(Math.PI / 2), metal, "axle");
     add(this.spin, join([new THREE.SphereGeometry(0.035, 12, 8).translate(0, 0, 0.955), new THREE.SphereGeometry(0.035, 12, 8).translate(0, 0, -0.955)]), metal, "pivots");
+    // (the equator carries its own scale, a bead at every fifteenth degree, an hour of the sky's turning; and a
+    // collar rivets it to each colure)
+    const beads: G[] = [];
+    for (let k = 0; k < 24; k++) beads.push(new THREE.SphereGeometry(k % 6 === 0 ? 0.03 : 0.016, 10, 6).translate(Math.cos((k / 24) * TAU) * (R + 0.03), Math.sin((k / 24) * TAU) * (R + 0.03), 0));
+    for (let k = 0; k < 4; k++) beads.push(new THREE.CylinderGeometry(0.05, 0.05, 0.05, 12).rotateX(Math.PI / 2).translate(Math.cos((k / 4) * TAU) * R, Math.sin((k / 4) * TAU) * R, 0));
+    add(this.spin, join(beads), worn, "equator-scale");
     add(this.spin, ringOf(R, 0.03), metal, "equator");
     add(this.spin, ringOf(R - 0.012, 0.022).rotateX(Math.PI / 2), metal, "colure-solstices");
     this.colure = add(this.spin, ringOf(R - 0.024, 0.022).rotateX(Math.PI / 2), metal, "colure-equinoxes");
@@ -659,7 +718,11 @@ export class Observatory {
     };
 
     // ---- the platform and the step round it (their skirts go down into the ground)
-    add([new THREE.CylinderGeometry(PLINTH.r, PLINTH.r, 2.6, 96).translate(0, -1.3, 0), new THREE.CylinderGeometry(PLINTH.step, PLINTH.step + 0.3, 2.6, 96).translate(0, -1.3 - PLINTH.drop, 0)], pavingMaterial(m), "observatory-paving");
+    // (the platform is cut through by the trench the arc lies in: its walls and its floor are part of it)
+    const round = new THREE.Shape().absarc(0, 0, PLINTH.r, 0, TAU, false);
+    round.holes.push(new THREE.Path([new THREE.Vector2(-TRENCH.half, TRENCH.z0), new THREE.Vector2(TRENCH.half, TRENCH.z0), new THREE.Vector2(TRENCH.half, TRENCH.z1), new THREE.Vector2(-TRENCH.half, TRENCH.z1)]));
+    const platform = new THREE.ExtrudeGeometry(round, { depth: 2.6, bevelEnabled: false, curveSegments: 48 }).rotateX(Math.PI / 2);
+    add([platform, box(TRENCH.half * 2, 0.4, TRENCH.z1 - TRENCH.z0, 0, -TRENCH.deep - 0.4, (TRENCH.z0 + TRENCH.z1) / 2), new THREE.CylinderGeometry(PLINTH.step, PLINTH.step + 0.3, 2.6, 96).translate(0, -1.3 - PLINTH.drop, 0)], pavingMaterial(m), "observatory-paving");
 
     // ---- the drum: its parts as they still stand, the two cornices where the wall is high enough to carry them,
     // and a half-round shaft at every second pier
@@ -667,13 +730,34 @@ export class Observatory {
     const N = DRUM.parts;
     const f = new Faces();
     const edge = (i: number): number => -Math.PI + (i / N) * TAU;
+    // The top of the wall is no flight of level steps: every part's top is tilted its own way, the drops between
+    // them are uneven, and the wall's outer face has lost more than its inner.
+    // (the level behind the head of the arc is kept: the arc ends on it)
+    const top = seeded(seed ^ 0x746f7073);
+    const left: number[] = new Array<number>(N).fill(0);
+    const right: number[] = new Array<number>(N).fill(0);
+    const lean: number[] = new Array<number>(N).fill(0);
+    for (let i = 0; i < N; i++) {
+      const a = H[(i + N - 1) % N]!;
+      const b = H[i]!;
+      const [r1, r2, r3] = [top(), top(), top()];
+      const level = a === 9.2 && b === 9.2;
+      // (each part keeps its own height, a little more or less at each end: no two tops are level, and no two
+      // drops between them are alike)
+      right[(i + N - 1) % N] = a <= 0 || level ? a : Math.max(0.3, a + (r1 - 0.5) * 0.55);
+      left[i] = b <= 0 || level ? b : Math.max(0.3, b + (r2 - 0.5) * 0.55);
+      lean[i] = level || Math.min(a, b) <= 0 ? 0 : r3 * r3 * 0.34;
+    }
     for (let i = 0; i < N; i++) {
       const h = H[i]!;
       if (h <= 0) continue;
       const before = H[(i + N - 1) % N]!;
       const after = H[(i + 1) % N]!;
-      wedge(f, edge(i), edge(i + 1), DRUM.in, DRUM.out, -0.4, h, before, after);
-      for (const [y0, y1] of [[4.25, 4.75], [7.85, 8.35]] as const) if (h >= y1) wedge(f, edge(i), edge(i + 1), DRUM.out, DRUM.out + 0.14, y0, y1, before >= y1 ? y1 : 0, after >= y1 ? y1 : 0);
+      ragged(f, edge(i), edge(i + 1), DRUM.in, DRUM.out, -0.4, left[i]!, right[i]!, lean[i]!, lean[(i + 1) % N]!, right[(i + N - 1) % N]!, left[(i + 1) % N]!);
+      const low = Math.min(left[i]!, right[i]!) - 0.3;
+      for (const [y0, y1] of [[4.25, 4.75], [7.85, 8.35]] as const) if (low >= y1) wedge(f, edge(i), edge(i + 1), DRUM.out, DRUM.out + 0.14, y0, y1, before >= y1 + 0.5 ? y1 : 0, after >= y1 + 0.5 ? y1 : 0);
+      // (inside: a course of brick stands out round the wall between its two tiers of blind niches)
+      if (low >= 4.6) wedge(f, edge(i), edge(i + 1), DRUM.in - 0.13, DRUM.in, 4.3, 4.6, before >= 5.1 ? 4.6 : 0, after >= 5.1 ? 4.6 : 0);
     }
     const drum: G[] = [f.done()];
     for (let k = 1; k < 12; k++) {
@@ -685,6 +769,16 @@ export class Observatory {
       const [x, , z] = ringAt(b, DRUM.out + 0.02, 0);
       drum.push(new THREE.CylinderGeometry(0.4, 0.44, h, 12).translate(x, h / 2, z));
     }
+    // (inside: a flat pier of brick between every two blind niches, as high as the wall still stands there)
+    const piers = new Faces();
+    for (let k = 0; k < 24; k++) {
+      const a = -Math.PI + (k * TAU) / 24;
+      if (Math.abs(a) < PORTAL_GAP + 0.12 || Math.PI - Math.abs(a) < 0.22) continue;
+      const h = Math.min(H[partAt(a - 0.03)]!, H[partAt(a + 0.03)]!) - 0.35;
+      if (h < 1.2) continue;
+      wedge(piers, a - 0.024, a + 0.024, DRUM.in - 0.2, DRUM.in, 0, h);
+    }
+    drum.push(piers.done());
     add(drum, drumMaterial(m), "observatory-drum");
 
     // ---- the portal: a tall frame with a pointed opening, its western corner fallen
@@ -716,7 +810,8 @@ export class Observatory {
     }
     ramp.push([ARC.end, 0]);
     for (const u of [...UNDER].reverse()) ramp.push(...archLine(u.z, u.half, u.spring, u.apart));
-    add([alongSlab(ramp, -ARC.half, ARC.half * 2)], rampMaterial(m), "observatory-arc");
+    // (and its footing, which goes down into the trench)
+    add([alongSlab(ramp, -ARC.half, ARC.half * 2), box(ARC.half * 2, TRENCH.deep + 0.05, TRENCH.z1 - ARC.z + 0.6, 0, -TRENCH.deep - 0.05, (ARC.z - 0.6 + TRENCH.z1) / 2)], rampMaterial(m), "observatory-arc");
     // its two rails of marble, graduated
     add([alongSlab(arcBand(ARC.r - ARC.railHigh, ARC.r), ARC.rail, ARC.railWide), alongSlab(arcBand(ARC.r - ARC.railHigh, ARC.r), -ARC.rail - ARC.railWide, ARC.railWide)], marbleMaterial(m, true), "observatory-rails");
     // the steps on either hand, a low parapet outside them, the landing at the head, and the pedestal
@@ -737,7 +832,7 @@ export class Observatory {
 
     // ---- what fell: lumps of brickwork inside and outside the breach on the west, and under the broken corner
     const rubble: G[] = [];
-    const ground = (x: number, z: number): number => (Math.hypot(x, z) <= PLINTH.r ? 0 : Math.hypot(x, z) <= PLINTH.step ? -PLINTH.drop : terrain.height(at.x + x, at.z + z) - this.floor);
+    const ground = (x: number, z: number): number => (inTrench(x, z) ? -TRENCH.deep : Math.hypot(x, z) <= PLINTH.r ? 0 : Math.hypot(x, z) <= PLINTH.step ? -PLINTH.drop : terrain.height(at.x + x, at.z + z) - this.floor);
     const strew = (count: number, cx: number, cz: number, spread: number, big: number): void => {
       for (let i = 0; i < count; i++) {
         const a = rnd() * TAU;
@@ -749,6 +844,7 @@ export class Observatory {
         // (not in the wall, not on the arc, not under the instrument)
         if (Math.abs(r - (DRUM.in + DRUM.out) / 2) < 0.9 + size && H[partAt(bearing(x, z))]! > 0.6) continue;
         if (Math.abs(x) < ARC.half + size + 0.3 && z > ARC.z - 1.5) continue;
+        if (Math.abs(x) < TRENCH.half + size && z > TRENCH.z0 - size && z < TRENCH.z1 + size && size > 0.45) continue;
         if (Math.hypot(x - SPHERE.x, z - SPHERE.z) < 2.2) continue;
         // (a lump of fallen wall is no clean block: its corners are knocked off, each by its own amount)
         const wide = size * (1 + rnd());
@@ -759,23 +855,60 @@ export class Observatory {
         const knock = new Map<string, number>();
         for (let v = 0; v < at.count; v++) {
           const key = `${Math.sign(at.getX(v))},${Math.sign(at.getY(v))},${Math.sign(at.getZ(v))}`;
-          if (!knock.has(key)) knock.set(key, 1 - rnd() * 0.3 * Math.abs(Math.sign(at.getX(v)) * Math.sign(at.getY(v)) * Math.sign(at.getZ(v))) - rnd() * 0.08);
+          if (!knock.has(key)) knock.set(key, 1 - rnd() * 0.42 * Math.abs(Math.sign(at.getX(v)) * Math.sign(at.getY(v)) * Math.sign(at.getZ(v))) - rnd() * 0.08);
           const k = knock.get(key)!;
           at.setXYZ(v, at.getX(v) * k, at.getY(v) * k, at.getZ(v) * k);
         }
         g.deleteAttribute("normal");
         g.computeVertexNormals();
         const high = tall * 0.5;
-        g.rotateX((rnd() - 0.5) * 0.7).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.7).translate(x, ground(x, z) + high * 0.55, z);
+        // (it lies sunk in the sand it fell on, deeper off the platform than on its stone)
+        const sunkBy = Math.hypot(x, z) <= PLINTH.r ? 0.3 : 0.05;
+        g.rotateX((rnd() - 0.5) * 0.7).rotateY(rnd() * TAU).rotateZ((rnd() - 0.5) * 0.7).translate(x, ground(x, z) + high * sunkBy, z);
         rubble.push(g);
-        if (size > 0.5) this.lumps.push([x, ground(x, z) + high * 1.1, z]);
+        if (size > 0.5) this.lumps.push([x, ground(x, z) + high * (sunkBy + 0.55), z]);
       }
     };
     strew(46, -8.6, 0.4, 4.6, 1.15);
     strew(22, -11.6, -0.2, 3.4, 1.0);
     strew(12, -3.4, -12.4, 1.8, 0.8);
     strew(10, 6.5, 6.0, 2.6, 0.6);
+    // loose bricks left lying along the broken top of the wall
+    for (let i = 0; i < 90; i++) {
+      const a = -Math.PI + top() * TAU;
+      const h = Math.min(H[partAt(a - 0.02)]!, H[partAt(a + 0.02)]!);
+      const [w, d, yaw, off] = [0.2 + top() * 0.3, 0.1 + top() * 0.14, top() * TAU, (top() - 0.5) * 0.5];
+      if (h < 0.9 || Math.PI - Math.abs(a) < 0.24) continue;
+      const [x, , z] = ringAt(a, (DRUM.in + DRUM.out) / 2 + off, 0);
+      rubble.push(new THREE.BoxGeometry(w, 0.075 + top() * 0.08, d).toNonIndexed().rotateY(yaw).rotateX((top() - 0.5) * 0.5).translate(x, h - 0.26, z));
+    }
     add(rubble, rubbleMaterial(m), "observatory-rubble");
+
+    // ---- sand banked against the platform's foot: the sea has been laying it there for centuries, higher on one
+    // hand than the other, and the step is half under it
+    const banks: number[] = [];
+    const [AROUND, ACROSS, WIDE] = [144, 7, 3.4];
+    const bankAt = (i: number, k: number): [number, number, number] => {
+      const a = (i / AROUND) * TAU;
+      const t = k / ACROSS;
+      const r = PLINTH.step - 0.12 + WIDE * t;
+      const [x, z] = [Math.sin(a) * r, -Math.cos(a) * r];
+      const lie = terrain.height(at.x + x, at.z + z) - this.floor;
+      const heap = 0.3 + 0.75 * (0.5 + 0.5 * Math.sin(a * 3 + 1.3)) * (0.6 + 0.4 * Math.sin(a * 7 + 0.4)) + 0.12 * Math.sin(a * 23);
+      const y = lie - 0.12 + (heap + 0.12) * (1 - t) * (1 - t);
+      return [x, k === 0 ? Math.min(y, -0.03) : Math.min(y, -PLINTH.drop + 0.1 + t), z];
+    };
+    for (let i = 0; i < AROUND; i++) {
+      for (let k = 0; k < ACROSS; k++) {
+        const [p00, p10, p01, p11] = [bankAt(i, k), bankAt(i + 1, k), bankAt(i, k + 1), bankAt(i + 1, k + 1)];
+        banks.push(...p00, ...p01, ...p10, ...p10, ...p01, ...p11);
+      }
+    }
+    const bank = new THREE.BufferGeometry();
+    bank.setAttribute("position", new THREE.Float32BufferAttribute(banks, 3));
+    const smooth = mergeVertices(bank);
+    smooth.computeVertexNormals();
+    add([smooth], sandMaterial(m), "observatory-sand");
 
     // ---- the stars in the floor: small bosses of brass, a few of them larger, as the catalogue's stars differ in brightness
     const boss = new THREE.SphereGeometry(1, 10, 5, 0, TAU, 0, Math.PI / 2).scale(1, 0.32, 1);
@@ -789,6 +922,7 @@ export class Observatory {
       const z = -Math.cos(a) * d;
       const size = 0.016 + 0.05 * Math.pow(rnd(), 5);
       if (Math.abs(x) < ARC.half + 0.25 && z > ARC.z - 1.3) continue;
+      if (Math.abs(x) < TRENCH.half + 0.12 && z > TRENCH.z0 - 0.12 && z < TRENCH.z1 + 0.12) continue;
       if (Math.hypot(x - SPHERE.x, z - SPHERE.z) < 1.05) continue;
       one.compose(new THREE.Vector3(x, 0.001, z), new THREE.Quaternion(), new THREE.Vector3(size, size, size));
       stars.setMatrixAt(set++, one);
@@ -825,6 +959,15 @@ export class Observatory {
   floorAt(x: number, z: number): number | null {
     const h = floorOf(x - this.x, z - this.z);
     return h === null ? null : this.floor + h;
+  }
+
+  /**
+   * How far into the observatory's dusk a spot of the sea is, 0 to 1: whole within its walls and a little about
+   * them, gone a stone's throw off. The shelf is deep and in the shade of the reef's wall.
+   */
+  dusk(x: number, z: number): number {
+    const t = Math.min(1, Math.max(0, (DUSK.far - Math.hypot(x - this.x, z - this.z)) / (DUSK.far - DUSK.near)));
+    return t * t * (3 - 2 * t);
   }
 
   /** The sheltered water inside the drum, west of the arc, where a shoal rests by day: its middle, radius, depth, number. */
