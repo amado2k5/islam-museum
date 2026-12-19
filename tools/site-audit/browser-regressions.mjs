@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Supplemental checks against a built, loopback museum preview. Never a deploy.
 import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -19,9 +20,16 @@ if (!['http:', 'https:'].includes(base.protocol) || !['127.0.0.1', 'localhost', 
 if (!['chromium', 'firefox', 'webkit'].includes(engine)) throw Error('Unknown browser');
 await fs.mkdir(out, { recursive: true });
 if ((await fs.readdir(out)).length) throw Error('Use a fresh empty --out directory; previous evidence is never overwritten');
-const tmp = await fs.mkdtemp(path.join(out, 'tmp-'));
+// The browser's temporary files go in a private folder that is removed at the end. On Linux, Chromium opens a Unix
+// socket at <TMPDIR>/org.chromium.Chromium.XXXXXX/SingletonSocket, and a socket path holds at most 107 bytes. A
+// folder inside --out went past that in CI ("Socket path too long") and the browser never started, so the folder
+// sits under the system temp folder, or under /tmp when that path is itself long.
+const socketTail = '/mbr-XXXXXX/org.chromium.Chromium.XXXXXX/SingletonSocket'.length;
+const tmpRoot = process.platform !== 'win32' && Buffer.byteLength(os.tmpdir()) + socketTail > 100 ? '/tmp' : os.tmpdir();
+const tmp = await fs.mkdtemp(path.join(tmpRoot, 'mbr-'));
 process.env.TMPDIR = tmp;
-const browser = await ({ chromium, firefox, webkit }[engine]).launch(engine === 'chromium' ? { channel: 'chromium' } : {});
+const browser = await ({ chromium, firefox, webkit }[engine]).launch(engine === 'chromium' ? { channel: 'chromium' } : {})
+  .catch(async error => { await fs.rm(tmp, { recursive: true, force: true }); throw error; });
 const results = [], sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const report = { base: base.href, engine, browserVersion: browser.version(), platform: process.platform, started: new Date().toISOString(), harnessSha256: sha(await fs.readFile(fileURLToPath(import.meta.url))), scope: 'Built preview; no CSS, DOM-content or application-listener replacement. Native controls and browser history. Print event listeners observe only. External HTTP requests are blocked and recorded; remote media is outside this audit.', print: engine === 'chromium' ? 'Native browser print lifecycle and printToPDF' : 'Not covered: printToPDF is Chromium-only', results };
 async function save(row) {

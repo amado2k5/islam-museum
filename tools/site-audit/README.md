@@ -77,7 +77,12 @@ Astro development pages and sample-stub placeholders are rejected, including
 after real story navigation and Back. Sample builds must include every bounded
 landing discovery candidate; the audit never substitutes an easier record.
 Use a fresh empty output directory so a
-previous run's evidence is never overwritten. `--browser firefox` and
+previous run's evidence is never overwritten. The browser's own temporary files
+go in a private `mbr-` folder under the system temp folder (under `/tmp` when
+that path is long), and the script removes it at the end. It is deliberately not
+inside `--out`: on Linux, Chromium opens a socket inside its temp folder, a
+socket path holds at most 107 bytes, and the deeper folder stopped the browser
+from starting in CI ("Socket path too long"). `--browser firefox` and
 `--browser webkit` are optional after installing those Playwright browsers.
 Chromium uses the full bundled browser (`channel: 'chromium'`). For a local TLS
 certificate only, `--ignore-local-cert true` accepts that certificate. The
