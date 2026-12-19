@@ -2,8 +2,8 @@
 //
 // Seen from below they are dark hulls against Snell's window, each with its keel and its rudder; a diver who comes
 // up beside one sees it whole: a painted wooden hull with nobody in it, a mast, a boom and a gaff, and a coloured
-// sail that carries the museum's mark (the door in its star) and its name. Along each side, on the top strake, is
-// one of the museum's addresses and under it one of its calls. This writing is the founder's wish for the boats
+// sail that carries the museum's mark (the door in its star) and its name. Along each side, painted on the planking
+// under the rail, is one of the museum's addresses and under it one of its calls. This writing is the founder's wish for the boats
 // alone; the historic places of the sea carry none.
 //
 // The hull, the sail and the spars are built here; the mark and the words are drawn on canvases in the page (no
@@ -118,21 +118,34 @@ function sailPicture(b: Boat, call: string, font: string, rtl: boolean): THREE.C
   return picture(canvas);
 }
 
-/** The board along the hull's side: the address in large letters, and the call under it. */
+/**
+ * The writing along the hull's side: the address in large letters and the call under it, painted on the planking
+ * itself (the picture is clear but for its letters, so the planks, their seams and the paint show between them).
+ * The letters are pale with a dark edge, which reads on any of the hulls' paints.
+ */
 function boardPicture(b: Boat, call: string, font: string, rtl: boolean): THREE.CanvasTexture {
   const [W, H] = [2048, 320];
   const canvas = document.createElement("canvas");
   canvas.width = W;
   canvas.height = H;
   const g = canvas.getContext("2d")!;
-  g.fillStyle = b.paint.trim;
-  g.fillRect(0, 0, W, H);
-  g.fillStyle = b.paint.trim === "#113f4e" ? "#f6f1e7" : "#113f4e";
+  g.clearRect(0, 0, W, H);
   g.textAlign = "center";
   g.textBaseline = "middle";
-  fit(g, b.url, W / 2, H * 0.36, W * 0.9, 170, font, 900);
+  g.lineJoin = "round";
+  const write = (text: string, y: number, wide: number, most: number, weight: number): void => {
+    // (measured once, then edged and filled at the size that fits)
+    g.fillStyle = "rgba(0,0,0,0)";
+    const size = fit(g, text, W / 2, y, wide, most, font, weight);
+    g.strokeStyle = "#0b2a33";
+    g.lineWidth = Math.max(6, size * 0.14);
+    g.strokeText(text, W / 2, y);
+    g.fillStyle = "#f6f1e7";
+    g.fillText(text, W / 2, y);
+  };
+  write(b.url, H * 0.36, W * 0.9, 170, 900);
   g.direction = rtl ? "rtl" : "ltr";
-  fit(g, call, W / 2, H * 0.78, W * 0.92, 84, font, 700);
+  write(call, H * 0.78, W * 0.92, 84, 700);
   return picture(canvas);
 }
 
@@ -169,7 +182,7 @@ function woodMaterial(): THREE.MeshStandardNodeMaterial {
   material.metalnessNode = float(0);
   return material;
 }
-/** Something that shows a picture: a sail, a board. A little of its own colour is given back as light, as cloth and paint in full sun give it. */
+/** Something that shows a picture: a sail. */
 function shown(map: THREE.Texture): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const c = texture(map, uv()).rgb as N;
@@ -178,12 +191,27 @@ function shown(map: THREE.Texture): THREE.MeshStandardNodeMaterial {
   material.metalnessNode = float(0);
   return material;
 }
+/** Paint laid on the planking in letters: only the letters are there; between them the hull is seen. */
+function painted(map: THREE.Texture): THREE.MeshStandardNodeMaterial {
+  const material = new THREE.MeshStandardNodeMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+  const t = texture(map, uv());
+  // (the seams of the planks run through the letters, as they do through any paint on a planked side)
+  const seam = smoothstep(0.46, 0.5, (positionLocal as N).y.div(0.16).fract().sub(0.5).abs());
+  material.colorNode = (t.rgb as N).mul(mix(float(1), float(0.6), seam));
+  material.opacityNode = t.a;
+  material.roughnessNode = float(0.6);
+  material.metalnessNode = float(0);
+  return material;
+}
 
-const SKIN = { along: 28, round: 10 } as const;
+const SKIN = { along: 28, round: 14 } as const;
+/** how much wider than its lines the hull is at the rail, as a share */
+export const FLARE = 0.09;
 /** A point of the hull's skin: `t` along it, `s` from the keel (0) to the rail (1), on the side `side`. */
 function skin(t: number, s: number, side: number, out = 0): [number, number, number] {
   const [d, g] = [keel(t), sheer(t)];
-  return [(t - 0.5) * HULL.long, -d + (g + d) * s ** 1.5, side * (halfBeam(t) * s ** 0.5 + out)];
+  // (the side flares out toward the rail, as a boat's does to throw the sea off: `FLARE` of its half breadth more at the rail)
+  return [(t - 0.5) * HULL.long, -d + (g + d) * s ** 1.5, side * (halfBeam(t) * (s ** 0.5 + FLARE * s ** 4) + out)];
 }
 
 function hullGeometry(): THREE.BufferGeometry {
@@ -238,16 +266,16 @@ function deckGeometry(): THREE.BufferGeometry {
   return g;
 }
 
-/** A board along one side of the hull, standing a finger off the planking, with its picture the right way round for whoever reads it from outside. */
+/** The strip of the hull's side the writing is painted on, a hair off the planking, with its picture the right way round for whoever reads it from outside. */
 function boardGeometry(side: number): THREE.BufferGeometry {
-  const [t0, t1, s0, s1, n] = [0.2, 0.8, 0.6, 0.93, 20];
+  const [t0, t1, s0, s1, n] = [0.2, 0.8, 0.58, 0.9, 28];
   const pos: number[] = [];
   const uvs: number[] = [];
   const idx: number[] = [];
   for (let i = 0; i <= n; i++) {
     const f = i / n;
     const t = t0 + (t1 - t0) * f;
-    pos.push(...skin(t, s0, side, 0.025), ...skin(t, s1, side, 0.025));
+    pos.push(...skin(t, s0, side, 0.006), ...skin(t, s1, side, 0.006));
     const u = side > 0 ? f : 1 - f;
     uvs.push(u, 0, u, 1);
     if (i < n) {
@@ -377,20 +405,27 @@ export class Boats {
     const mastT = 0.6;
     const mastX = (mastT - 0.5) * HULL.long;
     const foot = sheer(mastT) - 0.42;
-    // what is of bare wood, as one piece: the rail on each side, three thwarts, the keel, the rudder and its tiller
+    // what is of bare wood: the rail and the rubbing strake on each side, three thwarts, and the tiller
     const timber: THREE.BufferGeometry[] = [];
     for (const side of [1, -1]) {
       const line = Array.from({ length: 25 }, (_, i) => new THREE.Vector3(...skin(i / 24, 1, side)));
-      timber.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(line), 48, 0.05, 6));
+      timber.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(line), 48, 0.065, 8));
+      // (a rubbing strake below the rail, standing proud of the planking)
+      const strake = Array.from({ length: 25 }, (_, i) => new THREE.Vector3(...skin(0.02 + (i / 24) * 0.96, 0.93, side, 0.012)));
+      timber.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(strake), 48, 0.032, 6));
     }
     for (const t of [0.22, 0.42, 0.74]) {
       const w = halfBeam(t) * 0.92;
       timber.push(new THREE.BoxGeometry(0.32, 0.05, w * 2).translate((t - 0.5) * HULL.long, sheer(t) - 0.2, 0));
     }
-    // (the keel: a long fin, deepest aft, running out to nothing under the bow)
-    const fin = new THREE.Shape([new THREE.Vector2(-HULL.long * 0.47, -0.3), new THREE.Vector2(HULL.long * 0.3, -0.3), new THREE.Vector2(HULL.long * 0.18, -HULL.draft - 0.2), new THREE.Vector2(-HULL.long * 0.47, -HULL.draft - 0.34)]);
-    timber.push(new THREE.ExtrudeGeometry(fin, { depth: 0.07, bevelEnabled: false }).translate(0, 0, -0.035));
-    timber.push(new THREE.BoxGeometry(0.5, 1.15, 0.05).translate(-HULL.long / 2 - 0.22, -0.2, 0));
+    // (the keel and the rudder are of the bottom, and painted with it: a long fin, deepest aft, running out to
+    // nothing under the bow, thick along its middle and fined away to its edges as a blade is; and the rudder's
+    // blade hung behind it)
+    const fin = new THREE.Shape([new THREE.Vector2(-HULL.long * 0.455, -0.3), new THREE.Vector2(HULL.long * 0.28, -0.3), new THREE.Vector2(HULL.long * 0.17, -HULL.draft - 0.12), new THREE.Vector2(-HULL.long * 0.455, -HULL.draft - 0.26)]);
+    const blade = { depth: 0.02, bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.085, bevelSegments: 4, curveSegments: 4 } as const;
+    const bottom: THREE.BufferGeometry[] = [new THREE.ExtrudeGeometry(fin, blade).translate(0, 0, -0.01)];
+    const helm = new THREE.Shape([new THREE.Vector2(-0.4, 0.3), new THREE.Vector2(0, 0.34), new THREE.Vector2(0, -0.66), new THREE.Vector2(-0.3, -0.7), new THREE.Vector2(-0.44, -0.3)]);
+    bottom.push(new THREE.ExtrudeGeometry(helm, { ...blade, bevelThickness: 0.025, bevelSize: 0.05 }).translate(-HULL.long / 2 - 0.06, 0, -0.01));
     timber.push(spar([-HULL.long / 2 - 0.1, sheer(0) + 0.05, 0], [-HULL.long / 2 + 1.2, sheer(0) + 0.22, 0.1], 0.03));
     const sticks: THREE.BufferGeometry[] = [spar([0, foot, 0], [0, 7.3, 0], 0.085), spar([0.1, SAIL.tack[1] - 0.06, 0], [-SAIL.clew[0] - 0.25, SAIL.clew[1] - 0.06, 0], 0.05), spar([0.1, SAIL.throat[1] + 0.05, 0], [-SAIL.peak[0] - 0.2, SAIL.peak[1] + 0.06, 0], 0.045)];
     // the standing rigging: a stay to the stem, one to the stern, and a shroud to the rail on each side
@@ -415,15 +450,21 @@ export class Boats {
         to.add(mesh);
         return mesh;
       };
-      add(hull, hullMaterial(b));
+      const paint = hullMaterial(b);
+      add(hull, paint);
+      for (const g of bottom) add(g, paint);
       add(deck, wood);
       for (const g of timber) add(g, wood);
       for (const g of ropes) add(g, rope);
       const collar = add(wash, foam);
       collar.castShadow = collar.receiveShadow = false;
       collar.renderOrder = 4;
-      const board = shown(boardPicture(b, call, font, rtl));
-      for (const g of boards) add(g, board);
+      const board = painted(boardPicture(b, call, font, rtl));
+      for (const g of boards) {
+        const written = add(g, board);
+        written.castShadow = false;
+        written.renderOrder = 3;
+      }
       // the rig: the mast, the boom and the gaff, and the sail, swung a little off the boat's middle line
       const rig = new THREE.Group();
       rig.position.set(mastX, 0, 0);
