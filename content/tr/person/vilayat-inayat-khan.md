@@ -26,4 +26,4 @@ Wilayat Inayat Khan (19 Haziran 1916 – 17 Haziran 2004), meditasyon ve Jashti 
 
 ## Kaynaklar
 
-{{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikidata-vilayat-inayat-khan}}
+{cite:wikipedia-vilayat-inayat-khan-ar} {cite:wikipedia-vilayat-inayat-khan-en} {cite:wikidata-vilayat-inayat-khan}

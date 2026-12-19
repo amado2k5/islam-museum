@@ -27,4 +27,4 @@ Abu Salim al-Ayyashi called him the hafiz of the Maghrib, and al-Qadiri wrote th
 
 ## References
 
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

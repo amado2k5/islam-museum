@@ -42,4 +42,4 @@ Ia meninggal pada tahun 1951 di Alipur, Narwal, tempat makamnya berada — pada 
 
 ## Referensi
 
-{{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{cite:wikipedia-jamaat-ali-shah-ar} {cite:wikipedia-jamaat-ali-shah-en} {cite:wikipedia-jamaat-ali-shah-ur} {cite:wikidata-jamaat-ali-shah}

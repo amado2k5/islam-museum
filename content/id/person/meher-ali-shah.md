@@ -30,4 +30,4 @@ Pada Safar 1356 H, ia terkena flu yang berkembang menjadi demam tifus, dan ia me
 
 ## Referensi
 
-{{cite:wikipedia-meher-ali-shah-ar}} {{cite:wikipedia-meher-ali-shah-en}} {{cite:wikipedia-meher-ali-shah-ur}} {{cite:wikidata-meher-ali-shah}}
+{cite:wikipedia-meher-ali-shah-ar} {cite:wikipedia-meher-ali-shah-en} {cite:wikipedia-meher-ali-shah-ur} {cite:wikidata-meher-ali-shah}

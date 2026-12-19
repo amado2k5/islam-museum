@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-khawaja-nazimuddin-ur}} {{cite:wikipedia-khawaja-nazimuddin-en}} {{cite:wikipedia-khawaja-nazimuddin-ar}} {{cite:wikidata-khawaja-nazimuddin}}
+{cite:wikipedia-khawaja-nazimuddin-ur} {cite:wikipedia-khawaja-nazimuddin-en} {cite:wikipedia-khawaja-nazimuddin-ar} {cite:wikidata-khawaja-nazimuddin}

@@ -26,4 +26,4 @@ Il mourut le 23 janvier 1963 à Dhaka et fut enterré au palais du Nawab à Bogr
 
 ## Références
 
-{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikidata-muhammad-ali-bogra}

@@ -26,4 +26,4 @@ Fue capturada el 11 de julio de 1857 y encarcelada en la Zawiya Al-Issawiya en B
 
 ## Referencias
 
-{{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}}
+{cite:wikipedia-fatma-nsoumer-ar} {cite:wikipedia-fatma-nsoumer-en} {cite:wikipedia-fatma-nsoumer-fr}

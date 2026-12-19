@@ -29,4 +29,4 @@ After a third heart attack he died at Karachi on 24 April 1984, aged 54, and was
 
 ## References
 
-{{cite:wikipedia-muhammad-shafee-okarvi-en}} {{cite:wikipedia-muhammad-shafee-okarvi-ur}} {{cite:wikipedia-muhammad-shafee-okarvi-ar}} {{cite:wikidata-muhammad-shafee-okarvi}}
+{cite:wikipedia-muhammad-shafee-okarvi-en} {cite:wikipedia-muhammad-shafee-okarvi-ur} {cite:wikipedia-muhammad-shafee-okarvi-ar} {cite:wikidata-muhammad-shafee-okarvi}

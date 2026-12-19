@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikidata-noor-inayat-khan}}
+{cite:wikipedia-noor-inayat-khan-ur} {cite:wikipedia-noor-inayat-khan-en} {cite:wikipedia-noor-inayat-khan-ar} {cite:wikidata-noor-inayat-khan}

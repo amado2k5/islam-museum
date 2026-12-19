@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikidata-vilayat-inayat-khan}}
+{cite:wikipedia-vilayat-inayat-khan-en} {cite:wikipedia-vilayat-inayat-khan-ar} {cite:wikidata-vilayat-inayat-khan}

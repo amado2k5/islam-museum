@@ -35,4 +35,4 @@ He died of a heart attack at Lahore on 6 June 1962, aged 54; Faiz Ahmad Faiz, hi
 
 ## References
 
-{{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikidata-mian-iftikharuddin}}
+{cite:wikipedia-mian-iftikharuddin-en} {cite:wikipedia-mian-iftikharuddin-ar} {cite:wikipedia-mian-iftikharuddin-ur} {cite:wikidata-mian-iftikharuddin}

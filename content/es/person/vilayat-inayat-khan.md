@@ -26,4 +26,4 @@ Falleció el 17 de junio de 2004, dos días antes de cumplir 88 años; su dargah
 
 ## Referencias
 
-{{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikidata-vilayat-inayat-khan}}
+{cite:wikipedia-vilayat-inayat-khan-en} {cite:wikipedia-vilayat-inayat-khan-ar} {cite:wikidata-vilayat-inayat-khan}

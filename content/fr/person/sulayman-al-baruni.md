@@ -26,4 +26,4 @@ Il fut contraint à son exil final en 1921, s'installant à Amman où il prit la
 
 ## Références
 
-{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}
+{cite:wikipedia-sulayman-al-baruni-ar} {cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr}

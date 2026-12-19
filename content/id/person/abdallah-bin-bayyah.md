@@ -30,4 +30,4 @@ Kotak Informasi Agama dalam artikel berbahasa Inggris memberikan referensi kepad
 
 ## Referensi
 
-{{cite:wikipedia-abdallah-bin-bayyah-en}} {{cite:wikipedia-abdallah-bin-bayyah-ar}} {{cite:wikipedia-abdallah-bin-bayyah-ur}} {{cite:wikidata-abdallah-bin-bayyah}}
+{cite:wikipedia-abdallah-bin-bayyah-en} {cite:wikipedia-abdallah-bin-bayyah-ar} {cite:wikipedia-abdallah-bin-bayyah-ur} {cite:wikidata-abdallah-bin-bayyah}

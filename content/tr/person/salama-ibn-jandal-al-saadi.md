@@ -16,4 +16,4 @@ Salama ibn Jandal ibn Abd Amr, Banu Ka'b ibn Sa'd al-Tamimi'den, Hicaz halkında
 
 ## Kaynaklar
 
-{{cite:al-aalam}}
+{cite:al-aalam}

@@ -41,4 +41,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{cite:wikipedia-jamaat-ali-shah-ar} {cite:wikipedia-jamaat-ali-shah-en} {cite:wikipedia-jamaat-ali-shah-ur} {cite:wikidata-jamaat-ali-shah}

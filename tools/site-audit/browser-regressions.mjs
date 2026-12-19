@@ -429,6 +429,76 @@ async function visibleFocusedTool(page) {
 }
 
 try {
+  // The scrolling intro (docs/engineering/museum-intro.md). When it ends, the homepage rests at its entrance for a
+  // moment and then answers the reader. Three things went wrong here in December 2026 and are held by these cases:
+  // a reader who kept scrolling was kept at the entrance for the whole resting stretch (eight to ten seconds);
+  // Chromium glided the page back to its top from five screens down when it was let go; and Firefox, whose wheel
+  // scrolling is animated, threw a reader thousands of pixels into the homepage when the page was let go in the
+  // middle of a scroll. The page is driven with real wheel events, and the times are read inside the page, so a
+  // slow runner changes the pace of the wheel, not the measurement.
+  for (const way of ['keeps-scrolling', 'pauses', 'turns-back']) {
+    await test(`intro-arrival-${way}`, { viewport: { width: 1280, height: 800 } }, async ({ page, check }) => {
+      await page.addInitScript(() => {
+        const R = window.__introArrival = { marks: {}, top0: null, step: 0, last: null };
+        const mark = name => { if (!(name in R.marks)) R.marks[name] = performance.now(); };
+        let stageSeen = false, previous = null;
+        const frame = () => {
+          const root = document.documentElement, stage = document.querySelector('.mi'), main = document.getElementById('main');
+          const top = main ? main.getBoundingClientRect().top : null;
+          if (root.hasAttribute('data-intro-open')) mark('open');
+          if (stage) stageSeen = true;
+          if (stage?.hasAttribute('data-reveal')) { mark('left'); if (R.top0 === null) R.top0 = top; }
+          if (stageSeen && !stage) mark('cleared');
+          const held = root.hasAttribute('data-intro'), kept = root.hasAttribute('data-intro-kept');
+          if (R.marks.open && !held) mark('released');
+          if (R.marks.open && !held && !kept) mark('tidied');
+          if (R.marks.left && top !== null && R.top0 !== null) {
+            if (top < R.top0 - 5) mark('moved');
+            if (previous !== null) R.step = Math.max(R.step, Math.abs(top - previous));
+            previous = top;
+          }
+          R.last = { y: scrollY, top, held: held || kept };
+          requestAnimationFrame(frame);
+        };
+        requestAnimationFrame(frame);
+      });
+      await goto(page, '/en/?intro=gates');
+      await page.waitForFunction(() => document.documentElement.hasAttribute('data-intro-open'));
+      const facts = () => page.evaluate(() => ({ ...window.__introArrival, now: performance.now() }));
+      const length = await page.evaluate(() => parseFloat(getComputedStyle(document.body, '::before').height));
+      const rest = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement, '::after').height));
+      check('intro_reserves_its_length_and_a_resting_stretch', length >= 3200 && rest >= 800, { length, rest });
+      await page.mouse.move(640, 400);
+      const wheel = async (dy, gap) => { await page.mouse.wheel(0, dy); await page.waitForTimeout(gap); };
+      let deadline = Date.now() + 30000;
+      while (Date.now() < deadline && await page.evaluate(() => scrollY) < length - 500) await wheel(160, 16);
+      while (Date.now() < deadline && !(await facts()).marks.left) await wheel(60, 16);
+      if (way === 'keeps-scrolling') {
+        // About 650 px a second with no gap a reader would call a pause.
+        deadline = Date.now() + 15000;
+        for (let f = await facts(); Date.now() < deadline && !(f.marks.moved && f.now - f.marks.moved > 600); f = await facts()) await wheel(40, 50);
+      } else if (way === 'pauses') await page.waitForTimeout(2500);
+      else {
+        for (let i = 0; i < 6; i++) await wheel(60, 30);
+        for (let i = 0; i < 25; i++) await wheel(-80, 30);
+        await page.waitForTimeout(1500);
+      }
+      // The scroll position is put right only once the reader is still; wait for that before reading the end state.
+      await page.waitForFunction(() => window.__introArrival.marks.tidied != null);
+      await settleScroll(page);
+      const f = await facts(), since = name => f.marks[name] == null || f.marks.left == null ? null : Math.round(f.marks[name] - f.marks.left);
+      const detail = { cleared: since('cleared'), released: since('released'), tidied: since('tidied'), moved: since('moved'), largestFrameStep: Math.round(f.step), restingTop: f.top0, last: f.last, length, rest };
+      check('intro_ended_and_let_the_homepage_go', f.marks.left != null && f.marks.released != null && f.last.held === false, detail);
+      if (way === 'keeps-scrolling') {
+        check('homepage_answers_a_reader_who_keeps_scrolling', detail.moved != null && detail.moved <= 3000, detail);
+        check('entrance_rests_while_the_intro_fades', detail.moved != null && detail.moved >= 600, detail);
+        check('letting_go_moves_the_page_by_no_more_than_the_wheel', detail.largestFrameStep <= 400 && f.last.y < 3000 && Math.abs(f.last.top - (f.top0 - f.last.y)) <= 2, detail);
+      } else {
+        check('reader_is_left_at_the_entrance', f.last.y === 0 && Math.abs(f.last.top - f.top0) <= 1 && f.marks.moved == null, detail);
+        check('letting_go_does_not_move_the_page', detail.largestFrameStep <= (way === 'pauses' ? 2 : 200), detail);
+      }
+    });
+  }
   for (const lang of ['en', 'ar']) {
     await test(`system-theme-${lang}`, { viewport: { width: 1440, height: 900 } }, async ({ page, check, shot }) => {
       // Browser-native media emulation, not a replacement matchMedia or OS setting.

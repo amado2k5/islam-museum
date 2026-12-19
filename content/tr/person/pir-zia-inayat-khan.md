@@ -26,4 +26,4 @@ Kitapları arasında "Sarasan Şövalyeleri: Cesaret, Cömertlik ve Ruhsal Peş 
 
 ## Kaynaklar
 
-{{cite:wikipedia-pir-zia-inayat-khan-ar}} {{cite:wikipedia-pir-zia-inayat-khan-en}} {{cite:wikidata-pir-zia-inayat-khan}}
+{cite:wikipedia-pir-zia-inayat-khan-ar} {cite:wikipedia-pir-zia-inayat-khan-en} {cite:wikidata-pir-zia-inayat-khan}

@@ -30,4 +30,4 @@ Il tomba malade à Médine le 16 mai 1982 et y mourut le 24 mai 1982. Il fut ent
 
 ## Références
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} {cite:wikidata-muhammad-zakariya-kandhlawi}

@@ -37,4 +37,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-muhammad-zafrullah-khan-ur}} {{cite:wikipedia-muhammad-zafrullah-khan-en}} {{cite:wikipedia-muhammad-zafrullah-khan-ar}} {{cite:wikidata-muhammad-zafrullah-khan}}
+{cite:wikipedia-muhammad-zafrullah-khan-ur} {cite:wikipedia-muhammad-zafrullah-khan-en} {cite:wikipedia-muhammad-zafrullah-khan-ar} {cite:wikidata-muhammad-zafrullah-khan}

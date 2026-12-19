@@ -30,4 +30,4 @@ Regresó a la India en 1926 y murió de neumonía en Delhi el 5 de febrero de 19
 
 ## Referencias
 
-{{cite:wikipedia-hazrat-inayat-khan-en}} {{cite:wikipedia-hazrat-inayat-khan-ar}} {{cite:wikipedia-hazrat-inayat-khan-ur}} {{cite:wikidata-hazrat-inayat-khan}}
+{cite:wikipedia-hazrat-inayat-khan-en} {cite:wikipedia-hazrat-inayat-khan-ar} {cite:wikipedia-hazrat-inayat-khan-ur} {cite:wikidata-hazrat-inayat-khan}

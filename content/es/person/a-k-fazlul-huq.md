@@ -26,4 +26,4 @@ Murió en Daca el 27 de abril de 1962 y fue enterrado junto a Khwaja Nazimuddin 
 
 ## Referencias
 
-{{cite:wikipedia-a-k-fazlul-huq-ar}} {{cite:wikipedia-a-k-fazlul-huq-en}} {{cite:wikipedia-a-k-fazlul-huq-ur}} {{cite:wikidata-a-k-fazlul-huq}}
+{cite:wikipedia-a-k-fazlul-huq-ar} {cite:wikipedia-a-k-fazlul-huq-en} {cite:wikipedia-a-k-fazlul-huq-ur} {cite:wikidata-a-k-fazlul-huq}

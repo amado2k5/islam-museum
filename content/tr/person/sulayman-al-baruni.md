@@ -26,4 +26,4 @@ Yaklaşık 1870 yılında Cebel Nafusa'da (Wikidata ve Arapça makale kategorile
 
 ## Kaynaklar
 
-{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}
+{cite:wikipedia-sulayman-al-baruni-ar} {cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr}

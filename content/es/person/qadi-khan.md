@@ -20,4 +20,4 @@ Su *al-Fatawa* (Fatawa, en tres volúmenes) está impreso. También escribió *a
 
 ## Referencias
 
-{{cite:al-aalam}}
+{cite:al-aalam}

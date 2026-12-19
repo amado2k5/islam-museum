@@ -30,4 +30,4 @@ Ia hidup dalam pengasingan di Kairo, di mana ia meninggal pada 25 Mei 1983, dan 
 
 ## Referensi
 
-{{cite:wikipedia-idris-senussi-ar}} {{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}}
+{cite:wikipedia-idris-senussi-ar} {cite:wikipedia-idris-senussi-en} {cite:wikipedia-idris-senussi-fr}

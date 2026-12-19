@@ -34,4 +34,4 @@ L'infobox religieuse de l'article anglais, référencée à la Princeton Encyclo
 
 ## Références
 
-{{cite:wikipedia-abdallah-bin-bayyah-en}} {{cite:wikipedia-abdallah-bin-bayyah-ar}} {{cite:wikipedia-abdallah-bin-bayyah-ur}} {{cite:wikidata-abdallah-bin-bayyah}}
+{cite:wikipedia-abdallah-bin-bayyah-en} {cite:wikipedia-abdallah-bin-bayyah-ar} {cite:wikipedia-abdallah-bin-bayyah-ur} {cite:wikidata-abdallah-bin-bayyah}

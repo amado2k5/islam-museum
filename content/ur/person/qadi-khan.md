@@ -20,4 +20,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## حوالہ جات
 
-{{cite:al-aalam}}
+{cite:al-aalam}

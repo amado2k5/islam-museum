@@ -26,4 +26,4 @@ Setelah kematiannya, ia dianugerahi George Cross di Inggris dan Cross of War di 
 
 ## Referensi
 
-{{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikidata-noor-inayat-khan}}
+{cite:wikipedia-noor-inayat-khan-ar} {cite:wikipedia-noor-inayat-khan-en} {cite:wikipedia-noor-inayat-khan-ur} {cite:wikidata-noor-inayat-khan}

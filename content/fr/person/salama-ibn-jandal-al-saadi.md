@@ -16,4 +16,4 @@ Ses vers témoignent de sagesse et de finition. Il est placé dans la catégorie
 
 ## Références
 
-{{cite:al-aalam}}
+{cite:al-aalam}

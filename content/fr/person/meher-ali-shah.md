@@ -30,4 +30,4 @@ Il soutenait la doctrine d'Ibn Arabi sur l'unité de l'existence tout en disting
 
 ## Références
 
-{{cite:wikipedia-meher-ali-shah-ar}} {{cite:wikipedia-meher-ali-shah-en}} {{cite:wikipedia-meher-ali-shah-ur}} {{cite:wikidata-meher-ali-shah}}
+{cite:wikipedia-meher-ali-shah-ar} {cite:wikipedia-meher-ali-shah-en} {cite:wikipedia-meher-ali-shah-ur} {cite:wikidata-meher-ali-shah}

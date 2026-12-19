@@ -161,6 +161,8 @@ export const HONORIFIC = /(peace be upon him|\bpbuh\b|\(saw\)|ﷺ|صلى الل�
 export const SALAWAT_BESIDE = /(محمد|أحمد|احمد|مصطف[ىیٰے]+|النبي|رسول الله|رسوله|پیغمبر|رسول|نبی|Muhammad|Prophet|Messenger)[\s(!)\u2066-\u2069]*$/;
 /** Every string of a record, including the keys textFields skips (text, provenance). */
 // a brace token with a short keyword and a colon, as {cite:…} is written and as machine translation left it
+/** A citation marker takes one brace a side; a second one reaches the page as a stray "{1}" (19 December 2026). */
+export const DOUBLED_CITE = /\{\{\s*cite:|\{cite:[^{}\n]*\}\}/;
 const CITE_LIKE = /\{([^{}:：\n]{1,25})[:：]([^{}\n]*)\}/g;
 export function* allStrings(o: any, path = ""): Generator<[string, string]> {
   if (typeof o === "string") yield [path, o];
@@ -487,6 +489,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     // them into "{alıntı:…}", "{حوالہ:…}", "{cita:…}" or translated the source slug, and the page then shows the raw token
     // (lane prose-gaps, track 0, dec-20261201-477; repaired by scripts/repair/cite_tokens.py). A warning while the last
     // strings the repair could not match are re-translated; it becomes an error once none is left.
+    if (!frozenQuranPassage) for (const [path, s] of allStrings(entity)) if (DOUBLED_CITE.test(s)) err(file, `${path}: a citation marker takes single braces, {cite:source}`);
     if (!frozenQuranPassage) for (const [path, s] of allStrings(entity)) for (const m of s.matchAll(CITE_LIKE)) {
       if (m[1] !== "cite") warn(file, `${path}: "${m[0].slice(0, 48)}" is a translated citation token, not {cite:…} (scripts/repair/cite_tokens.py)`);
       else { const slug = /^(?:source\/)?([a-z0-9-]+)(?=\s|$)/.exec(m[2]); if (!slug || !known.has(`source/${slug[1]}`)) warn(file, `${path}: {cite:${m[2].slice(0, 40)}} does not resolve to a source`); }
@@ -999,6 +1002,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     for (const m of pr.body.matchAll(linkRe)) if (!resolves(m[1])) err(pr.file, `unresolved link [[${m[1]}]]`);
     for (const m of pr.body.matchAll(citeRe)) if (!known.has(`source/${m[1]}`)) err(pr.file, `{cite:${m[1]}} does not resolve to a source`);
     if (HONORIFIC.test(pr.body)) err(pr.file, "honorifics must not be typed into prose (the UI renders them)");
+    if (DOUBLED_CITE.test(pr.body)) err(pr.file, "a citation marker takes single braces, {cite:source}");
     const paren = proseParenProblem(pr.lang, pr.frontmatter, pr.body);
     if (paren) err(pr.file, paren);
     if (/[﴿﴾]/.test(pr.body)) err(pr.file, "Qur'an text must never be typed into prose: link the ayah as [[passage/quran-<sura>-<aya>|label]] (docs/plan/09 rule 10)");

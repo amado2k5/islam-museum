@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikipedia-waris-ali-shah-en}} {{cite:wikidata-waris-ali-shah}}
+{cite:wikipedia-waris-ali-shah-ur} {cite:wikipedia-waris-ali-shah-en} {cite:wikidata-waris-ali-shah}

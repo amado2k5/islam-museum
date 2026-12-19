@@ -38,4 +38,4 @@ Birçok kitabı arasında 'Muhammed'in Tam Örneği' (1962), 'İslam: Modern İn
 
 ## Kaynaklar
 
-{{cite:wikipedia-muhammad-zafrullah-khan-ar}} {{cite:wikipedia-muhammad-zafrullah-khan-en}} {{cite:wikipedia-muhammad-zafrullah-khan-ur}} {{cite:wikidata-muhammad-zafrullah-khan}}
+{cite:wikipedia-muhammad-zafrullah-khan-ar} {cite:wikipedia-muhammad-zafrullah-khan-en} {cite:wikipedia-muhammad-zafrullah-khan-ur} {cite:wikidata-muhammad-zafrullah-khan}

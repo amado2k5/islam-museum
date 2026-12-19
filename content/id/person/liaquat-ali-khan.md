@@ -26,4 +26,4 @@ Pada 16 Oktober 1951, ia ditembak dua kali di dada saat berbicara di hadapan sek
 
 ## Referensi
 
-{{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-ar} {cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ur} {cite:wikidata-liaquat-ali-khan}

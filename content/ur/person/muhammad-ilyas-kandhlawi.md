@@ -25,7 +25,7 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-muhammad-ilyas-kandhlawi-ur}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-en}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-ar}} {{cite:wikidata-muhammad-ilyas-kandhlawi}}
+{cite:wikipedia-muhammad-ilyas-kandhlawi-ur} {cite:wikipedia-muhammad-ilyas-kandhlawi-en} {cite:wikipedia-muhammad-ilyas-kandhlawi-ar} {cite:wikidata-muhammad-ilyas-kandhlawi}
 
 ## آکسفرڈ ڈکشنری آف اسلام میں
 آکسفرڈ ڈکشنری آف اسلام، جو ان کی وفات 1944 بتاتی ہے، محمد الیاس کو ایک صوفی عالم اور دیوبندی عالم کہتی ہے جنہوں نے بھارت میں تبلیغی جماعت 1927 میں قائم کی؛ عجائب گھر کا ریکارڈ بنیاد کو 1925 بتاتا ہے، اور دونوں تاریخیں یہاں ساتھ ساتھ دکھائی گئی ہیں، ان میں تطبیق نہیں کی گئی۔ ڈکشنری کے مطابق وہ سمجھتے تھے کہ صرف ایک نچلی سطح کی دینی تحریک ہی ہندو تبلیغی تحریکوں کی کوششوں کا مقابلہ کر سکتی ہے، اسلام سے ہندو اثرات نکال سکتی ہے اور مسلمانوں کو ان کے اپنے عقائد اور رسوم کی صحیح تعلیم دے سکتی ہے۔ وہ اضافہ کرتی ہے کہ تبلیغ کے مقاصد حاصل کرنے کے لیے انہوں نے تنظیم، باقاعدہ سفر اور تعلیم کو فروغ دیا۔ {cite:oxford-dictionary-of-islam e1016}

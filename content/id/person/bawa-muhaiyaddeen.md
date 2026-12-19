@@ -26,4 +26,4 @@ Pawa meninggal di Philadelphia pada 8 Desember 1986. {cite:wikipedia-bawa-muhaiy
 
 ## Referensi
 
-{{cite:wikipedia-bawa-muhaiyaddeen-en}} {{cite:wikipedia-bawa-muhaiyaddeen-de}} {{cite:wikipedia-bawa-muhaiyaddeen-ur}} {{cite:wikidata-bawa-muhaiyaddeen}}
+{cite:wikipedia-bawa-muhaiyaddeen-en} {cite:wikipedia-bawa-muhaiyaddeen-de} {cite:wikipedia-bawa-muhaiyaddeen-ur} {cite:wikidata-bawa-muhaiyaddeen}

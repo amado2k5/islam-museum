@@ -25,4 +25,4 @@ The sources do not settle a personal school for him. The English article's text,
 
 ## References
 
-{{cite:wikipedia-shawki-allam-en}} {{cite:wikipedia-shawki-allam-ar}} {{cite:wikipedia-shawki-allam-ur}} {{cite:wikidata-shawki-allam}}
+{cite:wikipedia-shawki-allam-en} {cite:wikipedia-shawki-allam-ar} {cite:wikipedia-shawki-allam-ur} {cite:wikidata-shawki-allam}

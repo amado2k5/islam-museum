@@ -21,4 +21,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-hisham-kabbani-ur}} {{cite:wikipedia-hisham-kabbani-en}} {{cite:wikipedia-hisham-kabbani-ar}} {{cite:wikidata-hisham-kabbani}}
+{cite:wikipedia-hisham-kabbani-ur} {cite:wikipedia-hisham-kabbani-en} {cite:wikipedia-hisham-kabbani-ar} {cite:wikidata-hisham-kabbani}

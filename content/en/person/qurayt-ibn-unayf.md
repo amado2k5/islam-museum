@@ -19,5 +19,5 @@ Abu Tammam opened his *Diwan al-Hamasa* with a selection from these verses. He s
 
 ## References
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

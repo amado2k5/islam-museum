@@ -26,4 +26,4 @@ Liaquat Ali Khan (1 Ekim 1895 – 16 Ekim 1951), Pakistanlı bir devlet adamıyd
 
 ## Kaynaklar
 
-{{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-ar} {cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ur} {cite:wikidata-liaquat-ali-khan}

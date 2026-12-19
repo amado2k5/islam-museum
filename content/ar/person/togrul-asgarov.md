@@ -17,4 +17,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikidata-togrul-asgarov}}
+{cite:wikipedia-togrul-asgarov-ar} {cite:wikipedia-togrul-asgarov-en} {cite:wikipedia-togrul-asgarov-az} {cite:wikidata-togrul-asgarov}

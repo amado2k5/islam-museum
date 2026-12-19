@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-ur} {cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ar} {cite:wikidata-liaquat-ali-khan}

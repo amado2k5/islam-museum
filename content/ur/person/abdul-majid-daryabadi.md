@@ -33,4 +33,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikidata-abdul-majid-daryabadi}}
+{cite:wikipedia-abdul-majid-daryabadi-ur} {cite:wikipedia-abdul-majid-daryabadi-en} {cite:wikipedia-abdul-majid-daryabadi-ar} {cite:wikidata-abdul-majid-daryabadi}

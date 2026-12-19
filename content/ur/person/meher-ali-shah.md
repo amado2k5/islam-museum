@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-meher-ali-shah-ur}} {{cite:wikipedia-meher-ali-shah-en}} {{cite:wikipedia-meher-ali-shah-ar}} {{cite:wikidata-meher-ali-shah}}
+{cite:wikipedia-meher-ali-shah-ur} {cite:wikipedia-meher-ali-shah-en} {cite:wikipedia-meher-ali-shah-ar} {cite:wikidata-meher-ali-shah}

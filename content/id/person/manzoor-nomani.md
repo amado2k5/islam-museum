@@ -26,4 +26,4 @@ Di antara karyanya: 'Islam Kia Hay,' 'Religion and Sharia,' 'Ma'arif al-Hadith,'
 
 ## Referensi
 
-{{cite:wikipedia-manzoor-nomani-ar}} {{cite:wikipedia-manzoor-nomani-en}} {{cite:wikipedia-manzoor-nomani-ur}} {{cite:wikidata-manzoor-nomani}}
+{cite:wikipedia-manzoor-nomani-ar} {cite:wikipedia-manzoor-nomani-en} {cite:wikipedia-manzoor-nomani-ur} {cite:wikidata-manzoor-nomani}

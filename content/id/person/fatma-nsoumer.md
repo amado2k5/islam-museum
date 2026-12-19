@@ -26,4 +26,4 @@ Ia ditangkap pada 11 Juli 1857, dan dipenjara di Al-Issawiya Zawiya di Beni Slim
 
 ## Referensi
 
-{{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}}
+{cite:wikipedia-fatma-nsoumer-ar} {cite:wikipedia-fatma-nsoumer-en} {cite:wikipedia-fatma-nsoumer-fr}

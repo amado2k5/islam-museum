@@ -19,5 +19,5 @@ translators: []
 
 ## المراجع
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

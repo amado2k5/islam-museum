@@ -25,4 +25,4 @@ He died at Dacca on 22 October 1964 and was buried in the Mausoleum of Three Lea
 
 ## References
 
-{{cite:wikipedia-khawaja-nazimuddin-en}} {{cite:wikipedia-khawaja-nazimuddin-ur}} {{cite:wikipedia-khawaja-nazimuddin-ar}} {{cite:wikidata-khawaja-nazimuddin}}
+{cite:wikipedia-khawaja-nazimuddin-en} {cite:wikipedia-khawaja-nazimuddin-ur} {cite:wikipedia-khawaja-nazimuddin-ar} {cite:wikidata-khawaja-nazimuddin}

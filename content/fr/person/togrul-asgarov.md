@@ -18,4 +18,4 @@ Il a remporté une médaille d'or aux Jeux olympiques d'été de 2012 à Londres
 
 ## Références
 
-{{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikidata-togrul-asgarov}}
+{cite:wikipedia-togrul-asgarov-ar} {cite:wikipedia-togrul-asgarov-en} {cite:wikipedia-togrul-asgarov-az} {cite:wikidata-togrul-asgarov}

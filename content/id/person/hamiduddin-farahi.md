@@ -34,4 +34,4 @@ Ia meninggal di kota Mathura setelah menjalani operasi pada 19 Jumada al-Thani 1
 
 ## Referensi
 
-{{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikidata-hamiduddin-farahi}}
+{cite:wikipedia-hamiduddin-farahi-ar} {cite:wikipedia-hamiduddin-farahi-en} {cite:wikipedia-hamiduddin-farahi-ur} {cite:wikidata-hamiduddin-farahi}

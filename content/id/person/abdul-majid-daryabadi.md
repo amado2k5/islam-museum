@@ -34,4 +34,4 @@ Ia meninggal sebelum fajar pada 6 Januari 1977 (15 Muharram 1397 H) di rumahnya 
 
 ## Referensi
 
-{{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikidata-abdul-majid-daryabadi}}
+{cite:wikipedia-abdul-majid-daryabadi-ar} {cite:wikipedia-abdul-majid-daryabadi-en} {cite:wikipedia-abdul-majid-daryabadi-ur} {cite:wikidata-abdul-majid-daryabadi}

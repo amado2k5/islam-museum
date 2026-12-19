@@ -19,5 +19,5 @@ translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 
 ## حوالہ جات
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikidata-muhammad-ali-bogra}

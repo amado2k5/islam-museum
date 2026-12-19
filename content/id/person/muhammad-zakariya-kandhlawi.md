@@ -30,4 +30,4 @@ Ia jatuh sakit di Madinah pada 16 Mei 1982, dan meninggal di sana pada 24 Mei 19
 
 ## Referensi
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} {cite:wikidata-muhammad-zakariya-kandhlawi}

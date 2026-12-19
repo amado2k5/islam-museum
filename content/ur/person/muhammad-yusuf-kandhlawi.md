@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ar} {cite:wikidata-muhammad-yusuf-kandhlawi}

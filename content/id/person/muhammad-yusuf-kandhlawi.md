@@ -34,4 +34,4 @@ Ketiga artikel Wikipedia tersebut tidak menyebutkan aliran pemikirannya dalam te
 
 ## Referensi
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikidata-muhammad-yusuf-kandhlawi}

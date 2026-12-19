@@ -26,4 +26,4 @@ L'article arabe consacre une section à son soufisme, rapportant que les spécia
 
 ## Références
 
-{{cite:wikipedia-ali-al-jifri-en}} {{cite:wikipedia-ali-al-jifri-ar}} {{cite:wikipedia-ali-al-jifri-ur}} {{cite:wikidata-ali-al-jifri}}
+{cite:wikipedia-ali-al-jifri-en} {cite:wikipedia-ali-al-jifri-ar} {cite:wikipedia-ali-al-jifri-ur} {cite:wikidata-ali-al-jifri}

@@ -92,7 +92,7 @@ certificate only, `--ignore-local-cert true` accepts that certificate. The
 preview's CSP is recorded unchanged; use a server applying production headers
 when testing those restrictions, and retain the separate Worker/security gates.
 
-The default 95 Chromium cases (94 in Firefox/WebKit) cover seven languages in
+The default 98 Chromium cases (97 in Firefox/WebKit) cover seven languages in
 Light/Dark/White. At 1280×720, the entrance's search, ten visitor-path doors and
 onward cue must fit; the complete document intentionally continues below it.
 The nine Viewpoint routes and Browse are checked in their exact order, with their
@@ -154,6 +154,14 @@ keyboard activation, existing outline links and Escape focus return. Fragment ch
 observed scroll/font settlement in Node, so they also work when page JavaScript
 is disabled. No CSS, application listener, content, focus or scroll override is
 installed to make the application pass.
+
+Three `intro-arrival-*` cases play a scrolling intro (`/en/?intro=gates`) to its
+end with wheel events and then keep scrolling, pause, or turn back. The homepage
+must move within three seconds for a reader who keeps scrolling, a reader who
+pauses or turns back must be left at the entrance, and letting the page go must
+move it by no more than the wheel did. Each engine failed here in its own way
+(`docs/engineering/museum-intro.md`, "Letting the homepage go"), so run Firefox
+and WebKit after changing the end of the intro.
 
 Failures exit nonzero. `report.json`, append-only `cases.ndjson`, screenshots,
 served document/script/style hashes, browser version, harness hash and the

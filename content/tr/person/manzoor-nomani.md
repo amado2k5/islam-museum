@@ -26,4 +26,4 @@ Eserleri arasında: 'İslam Kia Hay', 'Din ve Şeriat', 'Ma'arif al-Hadis', 'Mev
 
 ## Kaynaklar
 
-{{cite:wikipedia-manzoor-nomani-ar}} {{cite:wikipedia-manzoor-nomani-en}} {{cite:wikipedia-manzoor-nomani-ur}} {{cite:wikidata-manzoor-nomani}}
+{cite:wikipedia-manzoor-nomani-ar} {cite:wikipedia-manzoor-nomani-en} {cite:wikipedia-manzoor-nomani-ur} {cite:wikidata-manzoor-nomani}

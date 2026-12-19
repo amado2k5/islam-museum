@@ -21,4 +21,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-ali-khan-en}} {{cite:wikipedia-ali-khan-ar}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-en} {cite:wikipedia-ali-khan-ar} {cite:wikidata-ali-khan}

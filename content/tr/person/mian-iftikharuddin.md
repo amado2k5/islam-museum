@@ -36,4 +36,4 @@ Bağımsızlıktan sonra Pencap'taki Müslüman Birliği şubesinin ilk başkan�
 
 ## Kaynaklar
 
-{{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikidata-mian-iftikharuddin}}
+{cite:wikipedia-mian-iftikharuddin-ar} {cite:wikipedia-mian-iftikharuddin-en} {cite:wikipedia-mian-iftikharuddin-ur} {cite:wikidata-mian-iftikharuddin}

@@ -30,4 +30,4 @@ In Safar 1356 AH, he caught a cold that developed into typhoid fever, and he die
 
 ## References
 
-{{cite:wikipedia-meher-ali-shah-ar}} {{cite:wikipedia-meher-ali-shah-en}} {{cite:wikipedia-meher-ali-shah-ur}} {{cite:wikidata-meher-ali-shah}}
+{cite:wikipedia-meher-ali-shah-ar} {cite:wikipedia-meher-ali-shah-en} {cite:wikipedia-meher-ali-shah-ur} {cite:wikidata-meher-ali-shah}

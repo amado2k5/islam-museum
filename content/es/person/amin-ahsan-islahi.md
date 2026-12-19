@@ -34,7 +34,7 @@ Ningún artículo consultado menciona una escuela en su prosa; los valores suní
 
 ## Referencias
 
-{{cite:wikipedia-amin-ahsan-islahi-en}} {{cite:wikipedia-amin-ahsan-islahi-ur}} {{cite:wikipedia-amin-ahsan-islahi-ar}} {{cite:wikidata-amin-ahsan-islahi}}
+{cite:wikipedia-amin-ahsan-islahi-en} {cite:wikipedia-amin-ahsan-islahi-ur} {cite:wikipedia-amin-ahsan-islahi-ar} {cite:wikidata-amin-ahsan-islahi}
 
 ## En el Diccionario Oxford del Islam
 El Oxford Dictionary of Islam denomina a Amin Ahsan Islahi, que murió en 1998, un exegeta del Corán paquistaní. Dice que escribió un comentario completo sobre el Corán en el que cada sura se trata como un discurso coherente, las suras se organizan en pares y se identifican siete divisiones principales de suras, de modo que todo el Corán se convierta en un libro conectado y sistemático. {cite:oxford-dictionary-of-islam e1086}

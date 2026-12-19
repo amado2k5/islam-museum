@@ -19,4 +19,4 @@ His *al-Fatawa* (Fatawa, in three volumes) is printed. He also wrote *al-Waqi'at
 
 ## References
 
-{{cite:al-aalam}}
+{cite:al-aalam}

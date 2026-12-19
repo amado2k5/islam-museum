@@ -6,7 +6,7 @@ translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 provenance: { generated_by: "Claude Code subagent (prose-gaps misc)", model: claude-sonnet-5-5, run: prose-gaps-misc-6, source: "Encyclopaedia of Islam, 2nd ed., article 'Dhikr', vol. 2 pp. 223-226" }
 ---
 ## Overview
-Repeating the names of God, glorification and seeking forgiveness, individually and collectively; 'Surely by the remembrance of God hearts find rest'. Its forms and sessions developed in the Sufi orders. {{cite:tanzil-quran}}
+Repeating the names of God, glorification and seeking forgiveness, individually and collectively; 'Surely by the remembrance of God hearts find rest'. Its forms and sessions developed in the Sufi orders. {cite:tanzil-quran}
 
 ## Meaning and the Sufi basis
 The article "Dhikr" in the Encyclopaedia of Islam, 2nd edition, defines dhikr as the act of reminding, the oral mention of what is in memory, especially the tireless repetition of a short ejaculatory litany, and finally the very technique of this mention; it draws the root meaning from [[passage/quran-18-24|Qur'an 18:24]]. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} The article says that in Sufism dhikr is possibly the most frequent form of prayer. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} For the Sufis its Qur'anic basis is that verse, cited among others by al-Kalabadhi, together with [[passage/quran-33-41|Qur'an 33:41]], and hadiths are often quoted in support and in praise of the practice. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} The article's author compares dhikr, as a short repeated litany, with the "prayer of Jesus" of the oriental Christians, as a comparison only. {cite:encyclopaedia-of-islam-2 vol. 2 pp. 223-224}

@@ -30,4 +30,4 @@ Mekke'ye birçok kez Hac yaptı. {cite:wikipedia-waris-ali-shah-en} Avrupa seyah
 
 ## Kaynaklar
 
-{{cite:wikipedia-waris-ali-shah-en}} {{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikidata-waris-ali-shah}}
+{cite:wikipedia-waris-ali-shah-en} {cite:wikipedia-waris-ali-shah-ur} {cite:wikidata-waris-ali-shah}

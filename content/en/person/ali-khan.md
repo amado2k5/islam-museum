@@ -29,4 +29,4 @@ He died on 29 September 1958 in The Hague and is buried at the Oud Eik en Duinen
 
 ## References
 
-{{cite:wikipedia-ali-khan-en}} {{cite:wikipedia-ali-khan-ar}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-en} {cite:wikipedia-ali-khan-ar} {cite:wikidata-ali-khan}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Pengulangan nama-nama Allah, pemuliaan, dan pencarian pengampunan, baik secara individu maupun bersama; "Sesungguhnya, dalam ingatan Allah hati menemukan kedamaian," serta rumus dan pertemuan yang dikembangkan untuknya dalam tarekat Sufi. {{cite:tanzil-quran}}
+Pengulangan nama-nama Allah, pemuliaan, dan pencarian pengampunan, baik secara individu maupun bersama; "Sesungguhnya, dalam ingatan Allah hati menemukan kedamaian," serta rumus dan pertemuan yang dikembangkan untuknya dalam tarekat Sufi. {cite:tanzil-quran}
 
 ## Makna dan Dasar di antara Sufi
 Artikel "Dhikr" dalam Ensiklopedia Islam, Edisi Kedua, mendefinisikan dzikir sebagai kata kerja verbal untuk mengenang dan referensi verbal terhadap apa yang ada dalam ingatan, terutama pengulangan doa singkat yang terus-menerus diulang, dan akhirnya, ini adalah teknik dzikir itu sendiri; artikel ini memperoleh makna aslinya dari [[passage/quran-18-24|Surah Al-Kahf 18:24]]. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Artikel tersebut menyatakan bahwa dzikir dalam Sufisme mungkin merupakan bentuk permohonan yang paling sering diulang. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Dasar Al-Qurannya di kalangan Sufi adalah ayat ini, yang telah dikutip oleh al-Kalabadhi dan lainnya, bersama [[passage/quran-33-41|Surah Al-Ahzab 33:41]], dan ia sering mengutip hadis untuk mendorong dan memujinya. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Penulis artikel ini membandingkan dzikir sebagai doa singkat yang diulang dan "doa Yesus" di antara umat Kristen Timur sebagai perbandingan saja. {cite:encyclopaedia-of-islam-2 vol. 2 pp. 223-224}

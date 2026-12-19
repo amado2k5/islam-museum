@@ -26,4 +26,4 @@ Il mourut à Dhaka le 22 octobre 1964 et fut inhumé au cimetière des Trois Lea
 
 ## Références
 
-{{cite:wikipedia-khawaja-nazimuddin-ar}} {{cite:wikipedia-khawaja-nazimuddin-en}} {{cite:wikipedia-khawaja-nazimuddin-ur}} {{cite:wikidata-khawaja-nazimuddin}}
+{cite:wikipedia-khawaja-nazimuddin-ar} {cite:wikipedia-khawaja-nazimuddin-en} {cite:wikipedia-khawaja-nazimuddin-ur} {cite:wikidata-khawaja-nazimuddin}

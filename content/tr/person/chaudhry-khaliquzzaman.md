@@ -34,4 +34,4 @@ Birleşik Eyaletler'in Mirzapur bölgesindeki eski bir kasaba olan Chonar'da do�
 
 ## Kaynaklar
 
-{{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikidata-chaudhry-khaliquzzaman}}
+{cite:wikipedia-chaudhry-khaliquzzaman-ar} {cite:wikipedia-chaudhry-khaliquzzaman-en} {cite:wikipedia-chaudhry-khaliquzzaman-ur} {cite:wikidata-chaudhry-khaliquzzaman}

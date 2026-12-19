@@ -30,4 +30,4 @@ Murió el 29 de septiembre de 1958 en La Haya y está enterrado en el cementerio
 
 ## Referencias
 
-{{cite:wikipedia-ali-khan-en}} {{cite:wikipedia-ali-khan-ar}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-en} {cite:wikipedia-ali-khan-ar} {cite:wikidata-ali-khan}

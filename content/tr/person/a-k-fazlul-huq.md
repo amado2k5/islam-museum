@@ -26,4 +26,4 @@ Bengal Başbakanı olarak, kiracı çiftçilerin borçlarını hafifletmek ve to
 
 ## Kaynaklar
 
-{{cite:wikipedia-a-k-fazlul-huq-ar}} {{cite:wikipedia-a-k-fazlul-huq-en}} {{cite:wikipedia-a-k-fazlul-huq-ur}} {{cite:wikidata-a-k-fazlul-huq}}
+{cite:wikipedia-a-k-fazlul-huq-ar} {cite:wikipedia-a-k-fazlul-huq-en} {cite:wikipedia-a-k-fazlul-huq-ur} {cite:wikidata-a-k-fazlul-huq}

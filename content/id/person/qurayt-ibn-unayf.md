@@ -20,5 +20,5 @@ Abu Tammam membuka 'Diwan of Hamasah' dengan pilihan pilihan dari mereka, mengat
 
 ## Referensi
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

@@ -25,4 +25,4 @@ Forced into final exile in 1921, he settled in Oman, where he served as finance 
 
 ## References
 
-{{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}} {{cite:wikipedia-sulayman-al-baruni-ar}}
+{cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr} {cite:wikipedia-sulayman-al-baruni-ar}

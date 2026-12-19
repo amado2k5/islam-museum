@@ -20,5 +20,5 @@ Abu Tammam abrió su *Diwan al-Hamasa* con una selección de estos versos. Dijo 
 
 ## Referencias
 
-{{cite:al-aalam}}
-{{cite:hamasa-abu-tammam-ed-1916}}
+{cite:al-aalam}
+{cite:hamasa-abu-tammam-ed-1916}

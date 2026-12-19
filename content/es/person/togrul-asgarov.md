@@ -20,4 +20,4 @@ En mayo de 2017 fue descalificado por un año por una infracción de las normas 
 
 ## Referencias
 
-{{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikidata-togrul-asgarov}}
+{cite:wikipedia-togrul-asgarov-en} {cite:wikipedia-togrul-asgarov-az} {cite:wikipedia-togrul-asgarov-ar} {cite:wikidata-togrul-asgarov}

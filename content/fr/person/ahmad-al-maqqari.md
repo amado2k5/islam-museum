@@ -25,4 +25,4 @@ Il écrivit *Fath al-Muta'al*, sur les sandales du Prophète, à Médine, et *Za
 Abu Salim al-Ayyashi le qualifia de hafiz du Maghreb, et al-Qadiri écrivit que personne de son temps n'avait meilleure mémoire. Abd al-Baqi al-Hanbali dit que nul n'avait écrit meilleur livre que *Nafh al-Tib*. Le juge Ibn al-Hajj, dans *Riyad al-Ward*, décrivit le livre comme une preuve de son érudition et rejeta l'affirmation d'un rapporteur qui le disait peu fiable.{cite:nafh-tib-maqqari v.1 pp.6–7}
 
 ## Références
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

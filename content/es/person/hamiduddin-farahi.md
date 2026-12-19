@@ -34,4 +34,4 @@ Murió en Mathura el 19 de Jumada al-Akhira de 1349 H (11 de noviembre de 1930),
 
 ## Referencias
 
-{{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikidata-hamiduddin-farahi}}
+{cite:wikipedia-hamiduddin-farahi-en} {cite:wikipedia-hamiduddin-farahi-ur} {cite:wikipedia-hamiduddin-farahi-ar} {cite:wikidata-hamiduddin-farahi}

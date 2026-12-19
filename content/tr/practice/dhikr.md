@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Allah'ın isimlerinin tekrarı, yüceltilmesi ve bireysel ve toplu olarak af dileme; "Gerçekten Allah'ın anısında kalpler huzur bulur," ve bunun için Sufi tarikatlarında formüller ve toplantılar geliştirildi. {{cite:tanzil-quran}}
+Allah'ın isimlerinin tekrarı, yüceltilmesi ve bireysel ve toplu olarak af dileme; "Gerçekten Allah'ın anısında kalpler huzur bulur," ve bunun için Sufi tarikatlarında formüller ve toplantılar geliştirildi. {cite:tanzil-quran}
 
 ## Sufiler arasında Anlamı ve Kuruluşu
 İslam Ansiklopedisi'nin İkinci Baskısı'ndaki "Zikr" makalesi, zikri hafızadaki anı sözlü fiili ve özellikle tekrarlanan kısa bir duanın sürekli tekrarı olarak tanımlar ve nihayetinde bu zikrin kendisidir; makalenin orijinal anlamı [[passage/quran-18-24|Kahf Suresi 18:24]]. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Makale, tasavvufta zikrin belki de en sık tekrarlanan dua biçimi olduğunu belirtir. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Sufiler arasında Kur'an'daki temeli, el-Kalabadhi ve diğerlerinin alıntıladığı bu ayettir; ayrıca [[passage/quran-33-41|Ahzab Suresi 33:41]] ve sık sık kendisini cesaretlendirmek ve övmek için hadislerden yararlanır. {cite:encyclopaedia-of-islam-2 vol. 2 p. 223} Makalenin yazarı, zikri kısa, tekrar eden bir dua olarak, Doğu Hristiyanları arasında yapılan "İsa'nın duası"nı ise sadece bir karşılaştırma olarak karşılaştırıyor. {cite:encyclopaedia-of-islam-2 vol. 2 pp. 223-224}

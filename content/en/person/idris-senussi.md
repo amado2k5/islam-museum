@@ -29,4 +29,4 @@ He lived in exile in Cairo, where he died on 25 May 1983; he was buried in Al-Ba
 
 ## References
 
-{{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}} {{cite:wikipedia-idris-senussi-ar}}
+{cite:wikipedia-idris-senussi-en} {cite:wikipedia-idris-senussi-fr} {cite:wikipedia-idris-senussi-ar}

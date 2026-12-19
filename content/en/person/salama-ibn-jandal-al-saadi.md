@@ -15,4 +15,4 @@ His verse shows wisdom and polish. He is placed in the class of al-Mutalammis an
 
 ## References
 
-{{cite:al-aalam}}
+{cite:al-aalam}

@@ -26,4 +26,4 @@ Ia meninggal di Dhaka pada 22 Oktober 1964, dan dimakamkan di Makam Tiga Pemimpi
 
 ## Referensi
 
-{{cite:wikipedia-khawaja-nazimuddin-ar}} {{cite:wikipedia-khawaja-nazimuddin-en}} {{cite:wikipedia-khawaja-nazimuddin-ur}} {{cite:wikidata-khawaja-nazimuddin}}
+{cite:wikipedia-khawaja-nazimuddin-ar} {cite:wikipedia-khawaja-nazimuddin-en} {cite:wikipedia-khawaja-nazimuddin-ur} {cite:wikidata-khawaja-nazimuddin}

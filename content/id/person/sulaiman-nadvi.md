@@ -34,4 +34,4 @@ Catatannya mencatat afiliasi Sufinya, karena dua teks independen menyebutkan pen
 
 ## Referensi
 
-{{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikidata-sulaiman-nadvi}}
+{cite:wikipedia-sulaiman-nadvi-ar} {cite:wikipedia-sulaiman-nadvi-en} {cite:wikipedia-sulaiman-nadvi-ur} {cite:wikidata-sulaiman-nadvi}

@@ -26,4 +26,4 @@ Qabbani, 4 Aralık 2024'te Michigan, Fenton'da 79 yaşında vefat etti. {cite:wi
 
 ## Kaynaklar
 
-{{cite:wikipedia-hisham-kabbani-ar}} {{cite:wikipedia-hisham-kabbani-en}} {{cite:wikipedia-hisham-kabbani-ur}} {{cite:wikidata-hisham-kabbani}}
+{cite:wikipedia-hisham-kabbani-ar} {cite:wikipedia-hisham-kabbani-en} {cite:wikipedia-hisham-kabbani-ur} {cite:wikidata-hisham-kabbani}

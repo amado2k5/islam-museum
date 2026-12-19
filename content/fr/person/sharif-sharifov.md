@@ -18,4 +18,4 @@ Il a remporté le Championnat du monde à Istanbul en 2011 et le titre européen
 
 ## Références
 
-{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}
+{cite:wikipedia-sharif-sharifov-en} {cite:wikipedia-sharif-sharifov-az} {cite:wikipedia-sharif-sharifov-ar} {cite:wikidata-sharif-sharifov}

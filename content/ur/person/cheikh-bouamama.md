@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-cheikh-bouamama-ar}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-en}}
+{cite:wikipedia-cheikh-bouamama-ar} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-en}

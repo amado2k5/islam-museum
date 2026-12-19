@@ -26,4 +26,4 @@ El Muslim 500, citado en el artículo en inglés, lo asocia con el islam suní, 
 
 ## Referencias
 
-{{cite:wikipedia-umar-bin-hafiz-en}} {{cite:wikipedia-umar-bin-hafiz-ar}} {{cite:wikipedia-umar-bin-hafiz-ur}} {{cite:wikidata-umar-bin-hafiz}}
+{cite:wikipedia-umar-bin-hafiz-en} {cite:wikipedia-umar-bin-hafiz-ar} {cite:wikipedia-umar-bin-hafiz-ur} {cite:wikidata-umar-bin-hafiz}

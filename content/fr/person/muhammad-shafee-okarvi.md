@@ -30,4 +30,4 @@ Après une troisième crise cardiaque, il mourut à Karachi le 24 avril 1984, à
 
 ## Références
 
-{{cite:wikipedia-muhammad-shafee-okarvi-en}} {{cite:wikipedia-muhammad-shafee-okarvi-ur}} {{cite:wikipedia-muhammad-shafee-okarvi-ar}} {{cite:wikidata-muhammad-shafee-okarvi}}
+{cite:wikipedia-muhammad-shafee-okarvi-en} {cite:wikipedia-muhammad-shafee-okarvi-ur} {cite:wikipedia-muhammad-shafee-okarvi-ar} {cite:wikidata-muhammad-shafee-okarvi}

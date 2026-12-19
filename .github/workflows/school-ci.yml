@@ -28,9 +28,8 @@ jobs:
   check:
     name: Check, test and build the preview
     runs-on: ubuntu-latest
-    # The full corpus outgrew the former 30-minute budget; see docs/site/school-ci-capacity.md.
-    # All browser assertions, both projects and the subsequent host tests remain required.
-    timeout-minutes: 300
+    # Everything but the loops over every page, which the "corpus" job runs; see docs/site/school-ci-capacity.md.
+    timeout-minutes: 60
     steps:
       # Only the school, its shared page-tool input and host are checked out, with the two museum folders its Qur'an snapshot is verified
       # against (school/tools/snapshot-quran.mjs reads them from git and changes nothing) and the workflow files the
@@ -70,6 +69,8 @@ jobs:
         run: npm run build
       - name: Browser tests (journey, offline, locale, accessibility)
         working-directory: school
+        env:
+          SCHOOL_E2E_CORPUS: skip
         run: |
           npx playwright install --with-deps chromium
           npm run e2e
@@ -80,3 +81,101 @@ jobs:
         env:
           SCHOOL_BUILT_TREE: school/dist/preview
         run: node --test workers/school/test/*.test.mjs
+
+  # The loops that open every page (accessibility in both projects, reflow at three widths), split over parallel jobs.
+  # Each job takes every eighth page and runs all five loops on its slice with the same two workers, assertions and
+  # zero retries as a run of the whole school. To change the number of shards, change the list, the outputs and SHARDS.
+  corpus:
+    name: Every page, shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    outputs:
+      shard1: ${{ steps.ledger.outputs.shard1 }}
+      shard2: ${{ steps.ledger.outputs.shard2 }}
+      shard3: ${{ steps.ledger.outputs.shard3 }}
+      shard4: ${{ steps.ledger.outputs.shard4 }}
+      shard5: ${{ steps.ledger.outputs.shard5 }}
+      shard6: ${{ steps.ledger.outputs.shard6 }}
+      shard7: ${{ steps.ledger.outputs.shard7 }}
+      shard8: ${{ steps.ledger.outputs.shard8 }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            school
+            shared/page-tools
+            workers/school
+            data/passage
+            data/work/quran-source
+            .github/workflows
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: school/package-lock.json
+      - name: Install the school's own dependencies
+        working-directory: school
+        run: npm ci --no-audit --no-fund
+      - name: The loops over this shard's pages
+        working-directory: school
+        env:
+          SCHOOL_E2E_CORPUS: only
+          SCHOOL_SHARD: ${{ matrix.shard }}/${{ strategy.job-total }}
+          SCHOOL_LEDGER_DIR: ${{ runner.temp }}/ledger
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e
+      - name: Report which pages were visited
+        id: ledger
+        working-directory: school
+        env:
+          SCHOOL_SHARD: ${{ matrix.shard }}/${{ strategy.job-total }}
+          SCHOOL_LEDGER_DIR: ${{ runner.temp }}/ledger
+        run: node tools/corpus-coverage.mjs collect
+
+  # The one result that says the school was checked: it fails unless both jobs above passed and the shards together
+  # visited every page of every loop exactly once.
+  coverage:
+    name: Every page checked exactly once
+    needs: [check, corpus]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Both test jobs passed
+        env:
+          CHECK: ${{ needs.check.result }}
+          CORPUS: ${{ needs.corpus.result }}
+        run: test "$CHECK" = success && test "$CORPUS" = success
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            school
+            shared/page-tools
+            workers/school
+            data/passage
+            data/work/quran-source
+            .github/workflows
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: school/package-lock.json
+      - name: Install the school's own dependencies
+        working-directory: school
+        run: npm ci --no-audit --no-fund
+      - name: Build the preview, for its list of pages
+        working-directory: school
+        run: npm run build
+      - name: The shards visited every page exactly once
+        working-directory: school
+        env:
+          LEDGERS: ${{ toJSON(needs.corpus.outputs) }}
+          SHARDS: 8
+        run: node tools/corpus-coverage.mjs verify

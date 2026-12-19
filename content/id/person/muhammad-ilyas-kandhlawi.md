@@ -26,7 +26,7 @@ Ia meninggal di Delhi pada 13 Juli 1944 (1363 H). {cite:wikipedia-muhammad-ilyas
 
 ## Referensi
 
-{{cite:wikipedia-muhammad-ilyas-kandhlawi-ar}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-en}} {{cite:wikipedia-muhammad-ilyas-kandhlawi-ur}} {{cite:wikidata-muhammad-ilyas-kandhlawi}}
+{cite:wikipedia-muhammad-ilyas-kandhlawi-ar} {cite:wikipedia-muhammad-ilyas-kandhlawi-en} {cite:wikipedia-muhammad-ilyas-kandhlawi-ur} {cite:wikidata-muhammad-ilyas-kandhlawi}
 
 ## Dalam Oxford Dictionary of Islam
 Oxford Dictionary of Islam, yang mencatat kematiannya pada tahun 1944, menggambarkan Muhammad Ilyas sebagai ulama Sufi dan ulama Deobandi yang mendirikan komunitas Tabligh di India pada tahun 1927; catatan museum mencatat pendiriannya pada tahun 1925, dan dua tahun tersebut disajikan di sini tanpa saling berdamai. Kamus tersebut menyatakan bahwa ia percaya hanya gerakan agama populer yang dapat menghadapi upaya gerakan misionaris Hindu, menghilangkan pengaruh Hindu dari Islam, dan mengajarkan Muslim dengan tepat tentang kepercayaan dan ritual mereka. Ia menambahkan bahwa ia mendorong organisasi, perjalanan yang terorganisir, dan pendidikan sebagai sarana untuk mencapai tujuan dakwah. {cite:oxford-dictionary-of-islam e1016}
