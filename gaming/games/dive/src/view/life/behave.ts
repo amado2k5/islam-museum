@@ -9,12 +9,20 @@
 //   pair    butterflyfish: two always together, travelling over the reef and stopping to pick at it nose-down;
 //   graze   parrotfish: rowing from rock to rock, biting at the rock a few times head-down, moving on;
 //   patrol  surgeonfish: up and down a stretch of the crest, their own territory;
-//   cruise  the humphead wrasse: a slow round of its range, a few metres over the bottom.
+//   cruise  the humphead wrasse: a slow round of its range, a few metres over the bottom;
+//   hang    snappers by day: a close shoal that hardly moves, every fish facing the current in the shelter of a
+//           head or an overhang; it opens round the diver as a curtain does and closes again behind;
+//   roam    the angelfish: alone on a range of its own, and curious: it comes to look at a diver who is near,
+//           turns its flank to them for a moment and goes on its way;
+//   hunt    trevally: a small pack on a long round of the reef's edge that cruises and then runs; the small fish
+//           of every head it passes take cover as they do from the diver;
+//   clean   the cleaner wrasse: at its station by a head it dances, bobbing tail-up along a short figure of eight,
+//           and it comes out to a diver who waits close by.
 import type { Eye, Home, Obstacle } from "./types";
 import { type Pool, move } from "./sim";
 import { UPSTREAM, clamp, lerp, seeded, smooth } from "./util";
 
-export type Kind = "cloud" | "loose" | "school" | "pair" | "graze" | "patrol" | "cruise";
+export type Kind = "cloud" | "loose" | "school" | "pair" | "graze" | "patrol" | "cruise" | "hang" | "roam" | "hunt" | "clean";
 export interface Group {
   key: number;
   kind: Kind;
@@ -42,8 +50,27 @@ export interface Group {
 /** The height of the top of a head at distance ρ from its centre: a low dome falling to its rim. */
 export const headSurface = (g: Group, rho: number): number => Math.max(g.floor + 0.2, g.y - 1.4 * (rho / Math.max(g.r, 0.5)) ** 2);
 
-const scratch = { x: 0, z: 0 };
-void scratch;
+/**
+ * Where the hunters are, for the small fish to fear: x, y, z of each, as they were at the last step (`seen`) and as
+ * they are being told at this one (`told`). The sea turns the page once a step.
+ */
+let seen: number[] = [];
+let told: number[] = [];
+export function turnHunters(): void {
+  const t = seen;
+  seen = told;
+  told = t;
+  told.length = 0;
+}
+/** How near a hunter is to a group's water: 1 inside it, falling to 0 a few metres out. */
+function hunted(g: Group): number {
+  let k = 0;
+  for (let i = 0; i < seen.length; i += 3) {
+    const d = Math.hypot(seen[i]! - g.x, (seen[i + 1]! - g.y) * 0.8, seen[i + 2]! - g.z);
+    k = Math.max(k, smooth(g.r + 4.5, g.r + 1.5, d));
+  }
+  return k;
+}
 
 /** Steer round the solid rocks near a group: push out of each, sideways, while below its top. */
 function avoidRocks(g: Group, i: number, out: { x: number; z: number }): void {
@@ -105,7 +132,9 @@ export function settle(g: Group): void {
   const p = g.pool;
   const sp = p.species;
   const rnd = g.rnd;
+  let k = -1;
   for (const i of g.members) {
+    k++;
     const a = rnd() * Math.PI * 2;
     const seed = rnd();
     p.seed[i] = seed;
@@ -134,6 +163,31 @@ export function settle(g: Group): void {
       p.sz[i] = (rnd() - 0.5) * 2;
       const [lx, ly, lz] = leader(g, 0);
       p.place(i, lx + p.sx[i]! * 5, ly + p.sy[i]! * 1.5, lz + p.sz[i]! * 3, Math.cos(g.dir), Math.sin(g.dir));
+    } else if (g.kind === "hang") {
+      // a place of its own in the shoal: spread evenly over a flat lens (a sunflower's seeds), in three layers
+      const n = g.members.length;
+      const rho = g.r * Math.sqrt((k + 0.5) / n);
+      const ang = k * 2.39996 + g.key;
+      p.sx[i] = g.x + Math.cos(ang) * rho + (rnd() - 0.5) * 0.12;
+      p.sz[i] = g.z + Math.sin(ang) * rho + (rnd() - 0.5) * 0.12;
+      p.sy[i] = g.y + (((k * 0.618) % 1) - 0.5) * Math.max(0.5, g.a) + (rnd() - 0.5) * 0.1;
+      p.place(i, p.sx[i]!, p.sy[i]!, p.sz[i]!, UPSTREAM.x + (seed - 0.5) * 0.25, UPSTREAM.z);
+    } else if (g.kind === "hunt") {
+      // a place in the pack: a wedge behind its point
+      const row = Math.ceil(k / 2);
+      const side = k === 0 ? 0 : k % 2 ? 1 : -1;
+      p.sx[i] = side * row * (0.55 + 0.2 * rnd());
+      p.sz[i] = -row * (0.7 + 0.3 * rnd());
+      p.sy[i] = (rnd() - 0.5) * 0.5;
+      const [lx, ly, lz] = hunter(g, 0);
+      p.place(i, lx + p.sx[i]!, ly + p.sy[i]!, lz + p.sz[i]!, Math.cos(g.dir), Math.sin(g.dir));
+    } else if (g.kind === "clean") {
+      // a station just off the head's flank, each on its own side
+      const rho = g.r * (0.75 + 0.2 * rnd());
+      p.sx[i] = g.x + Math.cos(a) * rho;
+      p.sz[i] = g.z + Math.sin(a) * rho;
+      p.sy[i] = headSurface(g, rho) + 0.3 + 0.25 * rnd();
+      p.place(i, p.sx[i]!, p.sy[i]!, p.sz[i]!, Math.cos(a + 1.6), Math.sin(a + 1.6));
     } else if (g.kind === "pair" || g.kind === "graze") {
       // already at the rock, picking or biting
       pickPoint(g, rnd, pt, g.kind === "graze" ? 1.05 : 0.9);
@@ -182,7 +236,9 @@ export function behave(g: Group, dt: number, time: number, eye: Eye, sx: number,
   // how near the diver is to the group as a whole
   const dEye = Math.hypot(eye.x - g.x, Math.max(0, eye.y - g.y) * 0.8, eye.z - g.z);
   const near = smooth(g.r + (sp.key === "anthias" ? 5 : 3.5), g.r + 1, dEye);
-  g.fear += (near - g.fear) * Math.min(1, dt * (near > g.fear ? 3 : 0.45));
+  // (the small fish of a head fear a hunting pack as they fear the diver)
+  const dread = g.kind === "cloud" || g.kind === "loose" ? Math.max(near, hunted(g)) : near;
+  g.fear += (dread - g.fear) * Math.min(1, dt * (dread > g.fear ? 3 : 0.45));
 
   switch (g.kind) {
     case "cloud": cloud(g, dt, time, eye); break;
@@ -192,6 +248,10 @@ export function behave(g: Group, dt: number, time: number, eye: Eye, sx: number,
     case "graze": graze(g, dt, time, eye); break;
     case "patrol": patrol(g, dt, time, eye, floorAt); break;
     case "cruise": cruise(g, dt, time, eye, floorAt); break;
+    case "hang": hang(g, dt, time, eye); break;
+    case "roam": roam(g, dt, time, eye, floorAt); break;
+    case "hunt": hunt(g, dt, time, eye); break;
+    case "clean": clean(g, dt, time, eye); break;
   }
   const carry = sp.length < 0.1 ? 0.75 : sp.length < 0.2 ? 0.45 : 0.2;
   for (const i of ms) {
@@ -566,6 +626,192 @@ function cruise(g: Group, dt: number, time: number, eye: Eye, floorAt: (x: numbe
     p.fx[i] = p.fy[i] = p.fz[i] = 0;
     p.low[i] = p.floor[i]! + 0.8;
     p.maxPitch[i] = 0.35;
+  }
+}
+
+/** How far the diver's coming opens a resting shoal: a fish within this of the eye is moved out to it. */
+export const PARTING = 1.9;
+
+function hang(g: Group, _dt: number, time: number, eye: Eye): void {
+  const p = g.pool;
+  const sp = p.species;
+  // the shoal breathes as one: a slow sway with the swell, the same for all
+  const swayX = Math.sin(time * 0.52 + g.key) * 0.14;
+  const swayZ = Math.cos(time * 0.41 + g.key * 1.7) * 0.14;
+  for (const i of g.members) {
+    const seed = p.seed[i]!;
+    let tx = p.sx[i]! + swayX + Math.sin(time * 0.8 + seed * 40) * 0.04;
+    let ty = p.sy[i]! + Math.sin(time * 0.6 + seed * 23) * 0.05;
+    let tz = p.sz[i]! + swayZ;
+    // the diver parts the shoal: a place that would be too near is moved straight out from the eye
+    const dx = tx - eye.x, dy = ty - eye.y, dz = tz - eye.z;
+    const d = Math.hypot(dx, dy, dz);
+    let moved = 0;
+    if (d < PARTING && d > 1e-4) {
+      moved = (PARTING - d) / PARTING;
+      const out = (PARTING - d) / d;
+      tx += dx * out; ty += dy * out * 0.5; tz += dz * out;
+    }
+    seek(p, i, tx, ty, tz, sp.cruise * (0.8 + 3 * moved), 0.35);
+    capSpeed(p, i, sp.burst);
+    // all one way, into the current
+    p.fx[i] = UPSTREAM.x + (seed - 0.5) * 0.22;
+    p.fz[i] = UPSTREAM.z;
+    p.fy[i] = 0;
+    p.maxPitch[i] = 0.3;
+  }
+}
+
+/** The curious fish: how near the diver must be for it to come, how near it comes, and how long between looks. */
+export const CURIOUS = { from: 8, to: 2.3, rest: 28 };
+
+function roam(g: Group, dt: number, time: number, eye: Eye, floorAt: (x: number, z: number) => number): void {
+  const p = g.pool;
+  const sp = p.species;
+  for (const i of g.members) {
+    p.timer[i] = p.timer[i]! - dt;
+    // (its `fear` is the time until it will care to look at the diver again)
+    p.fear[i] = Math.max(0, p.fear[i]! - dt);
+    const ex = eye.x - p.px[i]!, ey = eye.y - p.py[i]!, ez = eye.z - p.pz[i]!;
+    const dEye = Math.hypot(ex, ey, ez);
+    const wander = (): void => {
+      const a = g.rnd() * Math.PI * 2;
+      const rho = (0.25 + 0.75 * g.rnd()) * g.r;
+      const x = g.x + Math.cos(a) * rho;
+      const z = g.z + Math.sin(a) * rho;
+      p.tx[i] = x; p.tz[i] = z; p.ty[i] = Math.min(-2, floorAt(x, z) + 0.8 + 1.6 * g.rnd());
+      p.mode[i] = 0;
+      p.timer[i] = 30;
+    };
+    if (p.mode[i] === 0) {
+      const d = Math.hypot(p.tx[i]! - p.px[i]!, p.tz[i]! - p.pz[i]!);
+      if (d < 1.2 || p.timer[i]! <= 0) wander();
+      if (p.fear[i] === 0 && dEye < CURIOUS.from && dEye > CURIOUS.to + 0.6) { p.mode[i] = 2; p.timer[i] = 14; }
+      seek(p, i, p.tx[i]!, p.ty[i]!, p.tz[i]!, sp.cruise * (0.6 + 0.2 * Math.sin(time * 0.21 + p.seed[i]! * 9)), 2);
+      p.fx[i] = p.fy[i] = p.fz[i] = 0;
+    } else if (p.mode[i] === 2) {
+      // coming to look: to a point before the diver's mask, a little to one side
+      const side = p.seed[i]! > 0.5 ? 0.5 : -0.5;
+      const tx = eye.x + eye.fx * CURIOUS.to - eye.fz * side;
+      const tz = eye.z + eye.fz * CURIOUS.to + eye.fx * side;
+      const ty = Math.min(-1.5, Math.max(p.floor[i]! + 0.6, eye.y - 0.15));
+      seek(p, i, tx, ty, tz, sp.cruise * 0.9, 1.5);
+      p.fx[i] = p.fy[i] = p.fz[i] = 0;
+      if (Math.hypot(tx - p.px[i]!, tz - p.pz[i]!) < 0.5 || dEye < CURIOUS.to) { p.mode[i] = 3; p.timer[i] = 2.5 + 2.5 * g.rnd(); }
+      else if (p.timer[i]! <= 0 || dEye > CURIOUS.from + 4) { p.fear[i] = CURIOUS.rest * 0.5; wander(); }
+    } else {
+      // the look: still, its flank turned to the diver, one eye on them
+      p.wx[i] = p.wy[i] = p.wz[i] = 0;
+      const l = Math.hypot(ex, ez) || 1;
+      const side = p.seed[i]! > 0.5 ? 1 : -1;
+      p.fx[i] = (-ez / l) * side;
+      p.fz[i] = (ex / l) * side;
+      p.fy[i] = 0;
+      if (p.timer[i]! <= 0) { p.fear[i] = CURIOUS.rest; wander(); }
+    }
+    // too close is too close, whatever it was doing
+    const k2 = shyOf(p, i, eye, sp.shy, away);
+    if (k2 > 0) {
+      p.wx[i] = p.wx[i]! + away.x * sp.burst * k2;
+      p.wz[i] = p.wz[i]! + away.z * sp.burst * k2;
+      if (p.mode[i] !== 0 && k2 > 0.3) { p.fear[i] = CURIOUS.rest; wander(); }
+    }
+    capSpeed(p, i, sp.burst);
+    p.low[i] = p.floor[i]! + 0.4;
+    p.maxPitch[i] = 0.4;
+  }
+}
+
+/**
+ * Where a hunting pack's point is at a moment: a long loop round its anchor, taken unevenly, so the pack idles along
+ * one stretch and runs the next. The fourth number is how hard it is running (0 idling .. 1 at full run).
+ */
+export function hunter(g: Group, time: number): [number, number, number, number] {
+  const w = 0.75 / Math.max(8, (g.a + g.b) * 0.5);
+  const base = time * w + g.key * 1e-3;
+  // (the wobble's slope stays under one, so the pack never goes backward along its loop)
+  const ph = base + 0.3 * Math.sin(base * 3);
+  const run = 0.5 + 0.5 * Math.cos(base * 3);
+  const ca = Math.cos(g.dir), sa = Math.sin(g.dir);
+  const u = Math.cos(ph) * g.a;
+  const v = Math.sin(ph) * g.b;
+  return [g.x + ca * u - sa * v, g.y + Math.sin(ph * 0.9 + 0.7) * 1.5, g.z + sa * u + ca * v, run];
+}
+
+function hunt(g: Group, _dt: number, time: number, eye: Eye): void {
+  const p = g.pool;
+  const sp = p.species;
+  const [lx, ly, lz, run] = hunter(g, time);
+  const [nx, , nz] = hunter(g, time + 0.5);
+  let ux = nx - lx, uz = nz - lz;
+  const ul = Math.hypot(ux, uz) || 1;
+  ux /= ul; uz /= ul;
+  // the pack closes up as it runs
+  const open = 1.25 - 0.5 * run;
+  for (const i of g.members) {
+    const tx = lx + (ux * p.sz[i]! - uz * p.sx[i]!) * open;
+    const tz = lz + (uz * p.sz[i]! + ux * p.sx[i]!) * open;
+    const ty = ly + p.sy[i]!;
+    const dx = tx - p.px[i]!, dy = ty - p.py[i]!, dz = tz - p.pz[i]!;
+    const dist = Math.hypot(dx, dy, dz) || 1;
+    const speed = lerp(sp.cruise, sp.burst * 0.8, run);
+    const pull = clamp(dist / 2.5, 0.1, 1.3);
+    p.wx[i] = ux * speed * 0.7 + (dx / dist) * speed * pull;
+    p.wy[i] = (dy / dist) * speed * pull * 0.5;
+    p.wz[i] = uz * speed * 0.7 + (dz / dist) * speed * pull;
+    // round the diver, not through them
+    const k2 = shyOf(p, i, eye, sp.shy, away);
+    if (k2 > 0) {
+      p.wx[i] = p.wx[i]! + away.x * sp.burst * k2 * 1.5;
+      p.wy[i] = p.wy[i]! + away.y * sp.burst * k2 * 0.6;
+      p.wz[i] = p.wz[i]! + away.z * sp.burst * k2 * 1.5;
+    }
+    capSpeed(p, i, sp.burst);
+    p.fx[i] = p.fy[i] = p.fz[i] = 0;
+    p.low[i] = p.floor[i]! + 1.2;
+    p.maxPitch[i] = 0.4;
+    told.push(p.px[i]!, p.py[i]!, p.pz[i]!);
+  }
+}
+
+/** The cleaner's dance: how many bobs a second, and how far the diver may be for it to come out to them. */
+export const DANCE = { beat: 0.7, reach: 3.2, near: 0.75 };
+
+function clean(g: Group, dt: number, time: number, eye: Eye): void {
+  const p = g.pool;
+  const sp = p.species;
+  for (const i of g.members) {
+    const seed = p.seed[i]!;
+    p.timer[i] = p.timer[i]! - dt;
+    if (p.timer[i]! <= 0) {
+      // now and then to another station round the head
+      const a = g.rnd() * Math.PI * 2;
+      const rho = g.r * (0.75 + 0.2 * g.rnd());
+      p.sx[i] = g.x + Math.cos(a) * rho;
+      p.sz[i] = g.z + Math.sin(a) * rho;
+      p.sy[i] = headSurface(g, rho) + 0.3 + 0.25 * g.rnd();
+      p.timer[i] = 14 + 16 * g.rnd();
+    }
+    // the centre of the dance: the station, or before a diver who waits close by
+    let cx = p.sx[i]!, cy = p.sy[i]!, cz = p.sz[i]!;
+    const ex = eye.x - cx, ey = eye.y - cy, ez = eye.z - cz;
+    const dEye = Math.hypot(ex, ey, ez);
+    if (dEye < DANCE.reach && dEye > DANCE.near) {
+      const k = (dEye - DANCE.near) / dEye;
+      cx += ex * k; cy += ey * k - 0.1; cz += ez * k;
+    }
+    // a figure of eight on its side, and the bob: the tail goes up as the head goes down
+    const ph = time * 0.9 + seed * 30;
+    const bob = Math.sin(time * DANCE.beat * Math.PI * 2 + seed * 17);
+    const ax = Math.cos(seed * 6.28), az = Math.sin(seed * 6.28);
+    const along = Math.sin(ph) * 0.22;
+    seek(p, i, cx + ax * along, cy + Math.sin(ph * 2) * 0.07 + bob * 0.03, cz + az * along, sp.cruise * 1.6, 0.25);
+    capSpeed(p, i, sp.burst);
+    const way = Math.cos(ph) >= 0 ? 1 : -1;
+    p.fx[i] = ax * way;
+    p.fz[i] = az * way;
+    p.fy[i] = -0.25 + bob * 0.75;
+    p.maxPitch[i] = 0.85;
   }
 }
 

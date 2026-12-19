@@ -25,12 +25,15 @@ import { Governor, Screen } from "./view/govern";
 import { Pace } from "./view/pace";
 import { RECOMMENDED, TIERS, learn, plan as planOf, recommend, tierOf, type Settings } from "./view/quality";
 import { Life } from "./view/life/life";
+import { Seabed } from "./view/life/seabed";
 import { Reef } from "./view/reef/reef";
 import { Stage, type Pose } from "./view/stage";
 import { furnish } from "./view/gardens";
 import { Court } from "./view/court/court";
-import { Radar } from "./ui/radar";
+import { type Place, Radar } from "./ui/radar";
 import { Hoard } from "./view/court/hoard";
+import { Observatory } from "./view/observatory/observatory";
+import { KEY as OBSERVATORY } from "./view/observatory/plan";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 import { startRoom } from "./room";
@@ -220,8 +223,9 @@ async function start(): Promise<void> {
   const reefNo = ECOS.indexOf("reef");
   const surfaceNo = ECOS.indexOf("surface");
   const inSlice = (i: number) => { const eco = Math.floor(index.meta[i]! / 8); return eco === reefNo || eco === surfaceNo; };
+  // (a landmark of the reef stands for its record wherever that record's own slope is: the record is not drawn again as a thing)
   const landmarks = new Landmarks(world.signatures.filter((s) => s.e !== "reef"), (id) => recordNo.get(id) ?? -1, stage.medium);
-  const things = new Things(index, stage.medium, sight, new Set([...landmarks.list.map((l) => l.record).filter((i) => i >= 0), ...index.ids.map((_, i) => i).filter(inSlice)]));
+  const things = new Things(index, stage.medium, sight, new Set([...landmarks.list.map((l) => l.record).filter((i) => i >= 0), ...index.ids.map((_, i) => i).filter(inSlice), ...world.signatures.filter((sig) => sig.e === "reef" && sig.id).map((sig) => recordNo.get(sig.id!) ?? -1)]));
   const { index: furniture, gardens } = furnish(world.clusters.filter((c) => c.e !== "reef" && c.e !== "surface"), terrain, world.seed);
   const props = new Things(furniture, stage.medium, sight);
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
@@ -255,6 +259,14 @@ async function start(): Promise<void> {
   // (?hoard=off leaves the sand bare)
   const hoard = courtAt && query.get("hoard") !== "off" ? new Hoard(terrain, stage.medium, { x: courtAt.p[0] + HOARD[0], z: courtAt.p[2] + HOARD[1] }, world.seed) : undefined;
   if (hoard) stage.scene.add(hoard.group);
+  // the second historic place: the Observatory of the Meridian, on a shelf of the reef's wall, deeper than the court
+  // and on the other side of the arrival from it (view/observatory/; ?observatory=off leaves the shelf bare)
+  const observatoryAt = query.get("observatory") !== "off" ? world.signatures.find((s) => s.key === OBSERVATORY) : undefined;
+  const observatory = observatoryAt ? new Observatory(terrain, stage.medium, { x: observatoryAt.p[0], z: observatoryAt.p[2] }, world.seed) : undefined;
+  if (observatory) {
+    stage.scene.add(observatory.group);
+    reef.settle(observatory.footings(world.seed));
+  }
   // ---- the words: the museum's records where the diver meets them, and the few controls there are so far
   // (?hud=off leaves the sea alone, for photographs of it)
   const hud = document.getElementById("hud")!;
@@ -263,7 +275,9 @@ async function start(): Promise<void> {
   hud.hidden = !withHud;
   const store = new Store(DATA, world, index);
   await store.setLang(lang);
-  const plaques = court && withHud ? new Plaques(store, hud, live, t, court.plaques(), canvas) : undefined;
+  // (a card opens only for a record this ocean holds: a place whose record was not compiled has no card)
+  const cards = [...(court?.plaques() ?? []), ...(observatory?.plaques() ?? [])].filter((p) => store.no(p.id) >= 0);
+  const plaques = cards.length && withHud ? new Plaques(store, hud, live, t, cards, canvas) : undefined;
   const sound = new Sound();
   const bar = document.createElement("div");
   bar.className = "hud-bar";
@@ -309,7 +323,11 @@ async function start(): Promise<void> {
   // the radar, bottom left: the diver in the middle, north on the rim, and the places of the ocean, so that a diver
   // always knows which way the court lies. Shown at every level and by default; the graphics card can hide it for this
   // visit only (?radar=off leaves it out, for photographs)
-  const radar = withHud && courtAt && query.get("radar") !== "off" ? new Radar(t, [{ key: "court", name: t.radar_court ?? "", x: courtAt.p[0], z: courtAt.p[2], icon: "court" }]) : undefined;
+  const places: Place[] = [
+    ...(courtAt ? [{ key: "court", name: t.radar_court ?? "", x: courtAt.p[0], z: courtAt.p[2], icon: "court" } as const] : []),
+    ...(observatoryAt ? [{ key: "observatory", name: t.radar_observatory ?? "", x: observatoryAt.p[0], z: observatoryAt.p[2], icon: "observatory" } as const] : []),
+  ];
+  const radar = withHud && places.length && query.get("radar") !== "off" ? new Radar(t, places) : undefined;
   if (radar) {
     hud.append(radar.element);
     graphics?.addShown("radar", t.gfx_radar!, true, (on) => (radar.visible = on));
@@ -341,6 +359,8 @@ async function start(): Promise<void> {
     quality: stage.quality,
     obstacles: (x, z, r) => reef.near(x, z, r).map((p) => ({ x: p.item.x, y: p.item.y, z: p.item.z, r: p.item.size * 0.5 })),
     homes: (x, z, r) => reef.near(x, z, r).filter((p) => p.cover >= 0.85 && p.wide >= 3).map((p) => ({ x: p.item.x, y: p.top, z: p.item.z, r: p.wide * 0.5, kind: p.kind })),
+    // a shoal rests by day in the shelter of each of the old places: inside the observatory's drum beside the arc
+    shelters: observatory ? [observatory.shelter()] : [],
    }, () => progress.pause());
   stage.scene.add(things.group, props.group, landmarks.group, reef.group);
   if (life) stage.scene.add(life.group);
@@ -433,12 +453,28 @@ async function start(): Promise<void> {
   // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
   // reef, the masonry of the court and the spans of the passage are solid to it.
   const diver = new Diver();
-  const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? [])];
+  const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? []), ...(observatory?.solids() ?? [])];
   const close: Solid[] = [];
   const waters: Waters = {
-    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, reef.floorAt(x, z)),
+    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, observatory?.floorAt(x, z) ?? -1e9, reef.floorAt(x, z)),
     solids: () => close,
   };
+  // the small animals of the bottom (view/life/seabed.ts): on the bare seabed and the old paving, never where a
+  // rock, a coral head or masonry stands
+  const bare = (x: number, z: number): number => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, observatory?.floorAt(x, z) ?? -1e9);
+  const walled = (x: number, z: number): boolean => masonry.some((m) => {
+    const c = Math.cos(m.yaw ?? 0), sn = Math.sin(m.yaw ?? 0);
+    const dx = x - m.x, dz = z - m.z;
+    return Math.abs(dx * c - dz * sn) < m.rx + 0.2 && Math.abs(dx * sn + dz * c) < m.rz + 0.2;
+  });
+  const seabed = life ? new Seabed({
+    seed: world.seed,
+    tier: stage.quality.tier,
+    ground: bare,
+    covered: (x, z) => reef.floorAt(x, z) > bare(x, z) + 0.03 || walled(x, z),
+    obstacles: (x, z, r) => reef.near(x, z, r).map((p) => ({ x: p.item.x, y: p.item.y, z: p.item.z, r: p.item.size * 0.5 })),
+  }) : undefined;
+  if (seabed) stage.scene.add(seabed.group);
   const move = (kick: Kick, dt: number) => {
     if (kick.f === 0 && kick.s === 0 && kick.u === 0 && diver.speed === 0) return;
     // what stands within reach of this step (a diver under tow covers well under a metre in one)
@@ -546,13 +582,17 @@ async function start(): Promise<void> {
     stage.setPose(pose);
     place();
     const cp = Math.cos(pose.pitch);
-    pace.time("court", () => { court?.update(stage.time, pose); plaques?.update(pose); });
+    pace.time("court", () => { court?.update(stage.time, pose); observatory?.update(stage.time, pose); plaques?.update(pose); });
     radar?.update(now, pose);
     if (sound.on) {
       sound.update({ x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
       if (++heard % 90 === 0) sound.setHeads(reef.info().heads as [number, number, number, number][]);
     }
-    pace.time("animals", () => life?.update(frozen === null ? dt : 0, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp }));
+    pace.time("animals", () => {
+      const eye = { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp };
+      life?.update(frozen === null ? dt : 0, stage.time, eye);
+      seabed?.update(frozen === null ? dt : 0, stage.time, eye);
+    });
     // (the page's own part of drawing: laying out the frame and handing it to the graphics chip, not the chip's work)
     pace.time("draw", () => stage.render(dt));
     // (of which: the seabed newly made, the ripples and the light they gather, and the picture itself)
@@ -617,8 +657,10 @@ async function start(): Promise<void> {
       stage.fillFloor();
       const cp = Math.cos(pose.pitch);
       court?.update(stage.time, pose);
+      observatory?.update(stage.time, pose);
       plaques?.update(pose);
       life?.update(dt, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
+      seabed?.update(dt, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
       // (quiet: the sea and its animals go on by the step and nothing is drawn, for the seconds before a shot begins)
       if (!quiet) stage.render(dt);
     },
@@ -712,7 +754,7 @@ async function start(): Promise<void> {
       if (reset) { pace.reset(); return null; }
       return pace.report();
     },
-    info: () => ({ ...stage.info(), lang, boot: progress.times, help: help.open, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), lang, boot: progress.times, help: help.open, plaque: plaques && plaques.shown >= 0 ? cards[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), seabed: seabed?.info() ?? null, court: court?.info() ?? null, observatory: observatory?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   // ?diag on this machine's own address: the page's account of itself, for whoever is building it (it is not for
   // visitors, is not offered on the museum's host, and so is not written in the museum's languages)
