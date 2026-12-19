@@ -30,7 +30,11 @@ export const AQUEDUCT = { x0: -20.4, x1: 9, half: 1.1, high: 9.4, arches: [-17.4
 /** how high the point of an arch stands over the quay */
 export const APEX = AQUEDUCT.open.spring + rise(AQUEDUCT.open.half, AQUEDUCT.open.apart);
 /** The tower at the aqueduct's head, which takes the water the wheel lifts. */
-export const TOWER = { x0: 9, x1: 13, half: 1.7, high: 11.8 } as const;
+export const TOWER = { x0: 9, x1: 13, half: 1.7, high: 14.2 } as const;
+/** The flume on the tower's side toward the wheel: the boxes on the rim empty into it as they come over the top. */
+export const FLUME = { wide: 1.0, long: 6.4, y: TOWER.high - 0.75 } as const;
+/** The parapet along the quay's northern edge: what still stands of it, each run from `x0` to `x1`. */
+export const PARAPET = { z: QUAY.z0 + 0.35, high: 0.85, thick: 0.5, runs: [[-34, -23.5], [-19, -8.5], [1.5, 12.6]] } as const;
 /** The great wheel: its axle lies east and west, so the wheel stands across the aqueduct's line. */
 export const WHEEL = { x: 15.3, y: 7.5, z: 0, r: 8.5, wide: 1.3, spokes: 16, paddles: 32, slow: 0.03, quick: 0.2 } as const;
 /** The race: the channel through the quay in which the wheel's foot stands. */
@@ -86,6 +90,8 @@ export function solidsOf(): Solid[] {
   out.push({ x: (PIER.x0 + PIER.x1) / 2, y: PIER.high / 2, z: 0, rx: (PIER.x1 - PIER.x0) / 2, ry: PIER.high / 2, rz: PIER.half, box: true });
   out.push({ x: PUMP.x, y: (PUMP.y - BASIN.deep) / 2, z: PUMP.z, rx: 1.0, ry: (PUMP.y + BASIN.deep) / 2, rz: 0.8, box: true });
   out.push({ x: PUMP.x, y: PUMP.y + 0.55, z: PUMP.z, rx: 1.15, ry: 0.55, rz: 0.6, box: true });
+  out.push({ x: TOWER.x1 + FLUME.wide / 2, y: FLUME.y + 0.2, z: 0, rx: FLUME.wide / 2, ry: 0.45, rz: FLUME.long / 2, box: true });
+  for (const [x0, x1] of PARAPET.runs) out.push({ x: (x0 + x1) / 2, y: PARAPET.high / 2, z: PARAPET.z, rx: (x1 - x0) / 2, ry: PARAPET.high / 2, rz: PARAPET.thick / 2, box: true });
   return out;
 }
 
