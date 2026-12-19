@@ -56,7 +56,9 @@ jobs:
       - name: Type-check
         run: npm --prefix gaming run typecheck
       - name: Unit and property tests of the games
-        run: npm --prefix gaming test
+        # DIVE's tests are left to dive-build.yml: DIVE is not one of the games, and some of them read the ocean that
+        # only DIVE's build compiles from the museum's records.
+        run: npm --prefix gaming test -- --exclude "games/dive/**"
       - name: String tables (the same keys in seven languages)
         run: npm --prefix gaming run strings
       - name: Tests of the games Worker and of the publisher
