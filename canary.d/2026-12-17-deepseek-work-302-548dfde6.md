@@ -1,2 +1,0 @@
-### Added
-- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: مسجد تفير في الأناضول والقوقاز والبلقان، في العصر الاستعماري; مدرسة شاديبي في بلاد فارس وآسيا الوسطى، في عصر إمبراطوريات البارود; محمد بن أجود الجبري والٍ، من الجزيرة العربية، في عصر إمبراطوريات البارود; أبو الفضل الطبري المحدّث، من بلاد فارس وآسيا الوسطى، في العصر العباسي المبكر. Buildings fall back to the region; persons use the primary occupation job label.

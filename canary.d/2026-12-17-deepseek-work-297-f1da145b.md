@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: حصار جيان سنة 1225م بين قوات العادل عبد الله الموحدي وحامية جيان; حصار بنشقلة سنة 1225م بين قوات العادل عبد الله الموحدي وحامية بنشقلة; معركة شيركابوت سنة 1231م بين إمبراطورية المغول والدولة الخوارزمية; حصار أرزروم سنة 1243م بين إمبراطورية المغول ودولة سلاجقة الروم. Record regions for geographic spread: andalus-europe, anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

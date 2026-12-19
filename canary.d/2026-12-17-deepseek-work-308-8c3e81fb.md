@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: معركة أروكا سنة 1102م بين كونتية البرتغال ولميقة; حصار قصر يانع سنة 1087م بين الدولة الأغلبية والإمبراطورية البيزنطية; معركة المندر سنة 1147م بين حملات صليبية ودولة سلاجقة الروم; حصار أوريويلة سنة 1145م بين الدولة المرابطية وطائفة مرسية. Record regions for geographic spread: andalus-europe, anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

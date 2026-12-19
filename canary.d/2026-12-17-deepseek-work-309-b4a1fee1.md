@@ -1,2 +1,0 @@
-### Added
-- Four event pages from the records' own sides and dates: معركة بوابة الجسر سنة 1098م بين الدولة السلجوقية وصليبي; حصار أرسوف الأول سنة 1099م بين الصليبيون بقيادة غودفري والحامية الفاطمية في أرسوف; حصار قيسارية سنة 1101م بين الصليبيون بقيادة بلدوين الأول وحامية قيسارية الفاطمية; حصار حلب سنة 1124م بين الصليبيون بقيادة بلدوين الثاني وحامية حلب بقيادة آق سنقر البرسقي. Record regions for geographic spread: levant-iraq. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
