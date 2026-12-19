@@ -96,3 +96,7 @@ html:is([lang="ar"],[lang="ur"]) .vps-entrance :is(.vp-nm,.vp-ln) { line-height:
   .museum-home .arrival h1 { font-size: clamp(2.7rem, 3vw, 5rem); }
   .museum-home .vps-entrance .vp > .door { inline-size: min(100%, clamp(8.5rem, 8vw, 15rem)); }
 }
+
+/* DIVE is a full-width sibling of the paired World/Future cards. */
+.museum-dive { margin-block-start: clamp(1.5rem, 3vw, 3rem); }
+.museum-dive > .dvf { width: 100%; margin: 0; }

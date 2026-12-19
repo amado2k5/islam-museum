@@ -381,8 +381,8 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <div class="museum-horizons wrap">
         <WorldStrip lang={lang} />
         <div id="museum-future"><FutureStrip lang={lang} /></div>
-        {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       </div>
+      {DIVE_IS_LIVE && <div class="museum-dive wrap"><DiveFront lang={lang} /></div>}
     </MuseumScene>
     <MuseumScene {lang} id="museum-art" label={T.nav.art} next="museum-gifts" nextLabel={T.nav.shop}>
   <ArtStrip lang={lang} />
