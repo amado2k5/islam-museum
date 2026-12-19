@@ -29,7 +29,15 @@ export const ring = (key, size = "") => `<span class="ringbox ${size}"><svg clas
 
 import { pageTools, PAGE_TOOL_KEYS } from "../../../shared/page-tools/render.mjs";
 
-/** The document around every page. */
+/**
+ * The document around every page.
+ *
+ * Its one inline script paints the reader's appearance and text size before the page shows. A reader who
+ * followed the museum's link arrives with the museum's appearance in the fragment (`#theme=system|light|
+ * dark|white`): the script shows it when this page would otherwise open in the opposite of it, takes the
+ * fragment out of the address and leaves the value in `window.__oieLook` for `src/client/main.ts`, which
+ * saves it by the same rule (`src/client/appearance.ts`). Without that fragment nothing here changes.
+ */
 export function shell(site, lang, { page, title, desc, body, rest = "", altRest = "", bare = false, langsFor = null }) {
   const T = site.T(lang);
   const dir = dirOf(lang);
@@ -56,7 +64,7 @@ ${alts}
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css?v=${site.stamp}">
-<script>(()=>{let p={};try{let s=JSON.parse(localStorage.getItem("oie-pending")||"null");if(s?.recover==="oie-state")s=JSON.parse(localStorage.getItem("oie-state")||"null");const o=x=>x&&typeof x==="object"&&!Array.isArray(x);p=s?.v===1&&[s.prefs,s.lessons,s.cards,s.notes,s.resp,s.days].every(o)&&Array.isArray(s.plan)?s.prefs:JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{try{p=JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{}}const t=["light","dark","white","sepia"].includes(p.theme)?p.theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(Number.isFinite(p.size)&&p.size>=15&&p.size<=28)document.documentElement.style.setProperty("--read-size",p.size+"px")})()</script>
+<script>(()=>{let p={};try{let s=JSON.parse(localStorage.getItem("oie-pending")||"null");if(s?.recover==="oie-state")s=JSON.parse(localStorage.getItem("oie-state")||"null");const o=x=>x&&typeof x==="object"&&!Array.isArray(x);p=s?.v===1&&[s.prefs,s.lessons,s.cards,s.notes,s.resp,s.days].every(o)&&Array.isArray(s.plan)?s.prefs:JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{try{p=JSON.parse(localStorage.getItem("oie-prefs")||"{}")||{}}catch{}}const d=matchMedia("(prefers-color-scheme: dark)").matches,k=x=>x==="dark"||x==="system"&&d;let t=["light","dark","white","sepia"].includes(p.theme)?p.theme:"system";try{const m=/^#theme=(system|light|dark|white)$/.exec(location.hash);if(m){window.__oieLook=m[1];if(m[1]==="white"?t!=="white":k(m[1])!==k(t))t=m[1];history.replaceState(history.state,"",location.pathname+location.search)}}catch{}document.documentElement.dataset.theme=t==="system"?(d?"dark":"light"):t;if(Number.isFinite(p.size)&&p.size>=15&&p.size<=28)document.documentElement.style.setProperty("--read-size",p.size+"px")})()</script>
 </head>
 <body>
 <a class="skip" href="#main">${esc(T("site.skip"))}</a>

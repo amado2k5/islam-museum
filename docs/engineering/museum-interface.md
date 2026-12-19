@@ -468,12 +468,55 @@ shell to these widgets merely to synchronize a preference.
 School appearance is an optional field in `school.v1.set`. Updating settings in
 memory mode `none` updates only the current page's state; it does not opt a child
 into storage. Clearing School memory returns appearance to the device setting.
-The three origins keep independent appearance preferences. Do not append theme
-or learner-state parameters to cross-origin navigation: School's plain-link and
-no-referrer privacy contract remains in force. Each application starts from its
-own saved preference or the device setting, with coordinated palettes and an
-accessible local appearance control. Returning to the museum restores its own
-choice.
+The three origins keep their own appearance preferences: each application starts
+from its own saved preference or the device setting, with coordinated palettes
+and an accessible local appearance control, and returning to the museum restores
+the museum's own choice.
+
+One thing crosses, in one direction, by the founder's request of 19 December
+2026: the museum's appearance goes with the museum's links to School and
+University, so that neither opens dark beside a light museum, or light beside a
+dark one. Until that day the rule was full independence, and a visitor with the
+museum in Light on a device set to dark found School and University dark.
+
+- **How it travels.** `site/src/shell/shell.js` adds
+  `#theme=system|light|dark|white` to a link to either host as it is followed,
+  and takes it off again at once, so the page's markup and a copied link stay
+  plain. A fragment is never sent to a server. Nothing else may be added: no
+  query parameter, no cookie, no language, no learner state, and nothing on any
+  link that leaves School or University. School's plain-link and no-referrer
+  contract (School requirement R4.5) is otherwise as it was.
+- **When it is taken.** Only when the destination would otherwise open in the
+  opposite of the museum: dark for light, or light for dark. A destination that
+  already agrees keeps its own choice, so School's White and University's Sepia
+  outlast a visit from a light museum. The museum's White is always taken. The
+  first-paint scripts apply the rule and take the fragment out of the address
+  (`school/src/client/ui.js`; the inline script in
+  `university/tools/lib/pages.mjs`, with `university/src/client/appearance.ts`).
+- **Where it is kept.** University saves it as `prefs.theme`, as it saves a
+  choice made in its own selector. School saves it in `school.v1.set` only where
+  the learner has already chosen a memory. With no memory chosen, School stores
+  nothing (its decision D8) and the appearance lasts for the visit instead: a
+  School link that is followed hands it to the next page in the tab's name,
+  which that page empties before it paints (a link opened in a new tab carries
+  the same fragment), and each page notes it on its own entry in the tab's
+  history (`history.state.look`), which brings it back on a reload or on Back.
+  The reader's own choice in School's Settings, or "Clear this browser", ends it.
+- **Never leave a name on the tab.** Chrome hands a tab's name to the next site
+  opened in that tab (Firefox and Safari clear it; measured 19 December 2026),
+  so a name kept for the whole visit would tell that site where the reader had
+  been. School sets it only while one of its own links is followed, and empties
+  it on the next page, on any click the page answers itself and on the reader's
+  next touch or key press (School decision D47).
+- **A reader who opens School or University on its own** is not touched. With no
+  such fragment and no such tab name the old paths run unchanged; both sites'
+  tests hold that for every saved choice on a light and on a dark device
+  (`school/test/e2e/appearance.spec.mjs`, `university/test/appearance.test.ts`).
+- **The museum's side is one block** in the shell, held by
+  `scripts/museum-shell.test.ts`: the two hosts and their test-copy hosts only,
+  `https` only, never a link that already has a fragment, and nothing but the
+  fragment. `scripts/school-front.test.ts` and `scripts/university-front.test.ts`
+  still hold that the links in the page's markup are plain.
 University uses its existing `prefs.theme` and `oie-prefs` cache. Its new optional
 `oie-pending` recovery journal is written before repainting a nonquiet save and
 when leaving with dirty quiet edits. A valid complete pending v1 record takes

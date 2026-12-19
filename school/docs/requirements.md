@@ -55,6 +55,7 @@ Paths are inside `school/` unless they start with `../`. Evidence for 16 Decembe
 | R4.5 | Plain same-tab links, no tracking or progress data | No parameters; `no-referrer` | `family.spec.mjs` (the museum receives no query, referrer or cookie); `school-front.test.ts` | done |
 | R4.6 | A school-only change starts no museum or university work, and the reverse | `../.github/workflows/validate.yml`, `build.yml` (`paths-ignore`); school workflows' `paths` | `school-front.test.ts`; `../workers/school/test/workflows.test.mjs` | done on paper; **unverified on GitHub** (no workflow has run) |
 | R4.7 | Zero school bytes in the museum's and university's releases, apart from the banner and links | No imports either way; the site Worker does not serve a school folder | `school-front.test.ts` | reasoned and guarded; before-and-after package inventories **not measured** (no museum build here) |
+| R4.8 | The museum's appearance comes with the museum's link; a reader who opens the school on its own gets what they got before; with no memory chosen nothing is stored, nothing is sent, and nothing is left on the tab for another site (D47) | `../site/src/shell/shell.js`; `src/client/ui.js`, `src/client/panels.js` | `test/e2e/appearance.spec.mjs` (28 tests, desktop and phone); `../scripts/museum-shell.test.ts` | done in Chromium, the suite's browser; Firefox and WebKit were checked on 19 December 2026 with a script kept outside the repository, **not in CI** |
 
 ## 5. The learning experience
 
