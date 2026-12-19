@@ -72,6 +72,13 @@ For UI maintenance, read the [interface engineering guide](../docs/engineering/m
 Appearance tokens belong in `src/styles/app.css`, the native theme selector in
 `tools/lib/pages.mjs` and `src/client/main.ts`, and its labels in all seven
 `src/i18n/` dictionaries. Preserve System, Light, Dark, White and Sepia choices.
+A reader who follows the museum's link arrives with the museum's appearance in
+the fragment (`#theme=`). The prepaint script and `src/client/appearance.ts`
+take it only where the page would otherwise open in the opposite of it (dark for
+light, or light for dark; the museum's White always), save it as `prefs.theme`
+and take the fragment out of the address. Sepia and White therefore outlast a
+visit from a light museum, and a reader who opens the University on its own is
+not touched; `test/appearance.test.ts` holds every combination.
 The prepaint reader and `src/client/store.ts` must agree on recovery preferences;
 `test/store.test.ts` covers transaction completion, reset, import, unavailable
 storage and the optional `oie-pending` journal. Real immediate-reload browser

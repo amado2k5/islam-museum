@@ -38,7 +38,9 @@ describe("the school banner and links on the museum", () => {
     walk(join(root, "site/src"));
     const landing = ["site/src/components/Landing.astro", "site/src/components/SchoolFront.astro"];
     expect(bannerFiles.sort()).toEqual(landing);
-    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro"].sort());
+    // The shell names the host for one purpose: to send the museum's appearance with a link to it, in the
+    // fragment only (founder's request, 19 December 2026; scripts/museum-shell.test.ts holds what it may do).
+    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro", "site/src/shell/shell.js"].sort());
   });
 
   it("stands right below the university banner, behind one switch", () => {

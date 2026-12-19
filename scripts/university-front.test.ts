@@ -35,7 +35,9 @@ describe("the university banner on the landing page", () => {
     walk(join(root, "site/src"));
     const landing = ["site/src/components/Landing.astro", "site/src/components/UniversityFront.astro"];
     expect(bannerFiles.sort()).toEqual(landing);
-    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro"].sort());
+    // The shell names the host for one purpose: to send the museum's appearance with a link to it, in the
+    // fragment only (founder's request, 19 December 2026; scripts/museum-shell.test.ts holds what it may do).
+    expect(hostFiles.sort()).toEqual([...landing, "site/src/components/SiteFooter.astro", "site/src/layouts/BaseLayout.astro", "site/src/shell/shell.js"].sort());
   });
 
   it("keeps one localized programme link in the shared header and wired footer", () => {

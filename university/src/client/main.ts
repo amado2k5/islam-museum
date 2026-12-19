@@ -4,6 +4,7 @@ import { load, state, save, onChange } from "./store";
 import { loadCatalog, paint, $, $$, lang, cat, t, toast } from "./model";
 
 import { initNavigation } from "./navigation";
+import { arriving } from "./appearance";
 import "../../../shared/page-tools/runtime.js";
 
 const page = document.documentElement.dataset.page || "";
@@ -34,6 +35,10 @@ function chrome(): void {
   const THEMES = ["system", "light", "dark", "white", "sepia"];
   const scheme = matchMedia("(prefers-color-scheme: dark)");
   const picker = $<HTMLSelectElement>("[data-theme-select]");
+  // The museum's appearance came with the link that was followed here. The first-paint script has shown it
+  // and tidied the address; here it becomes the reader's saved choice, by the same rule.
+  const brought = arriving(state.prefs.theme, (window as { __oieLook?: unknown }).__oieLook, scheme.matches);
+  if (brought) { state.prefs.theme = brought; save(true); }
   const applyTheme = (): void => {
     const choice = THEMES.includes(state.prefs.theme || "") ? state.prefs.theme! : "system";
     document.documentElement.dataset.theme = choice === "system" ? (scheme.matches ? "dark" : "light") : choice;
