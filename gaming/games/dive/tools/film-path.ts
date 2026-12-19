@@ -144,7 +144,10 @@ export function fastest(shot: Shot, seconds = shot.seconds, steps = 240): { metr
     const now = poseAt(shot, i / steps);
     const dt = seconds / steps;
     metres = Math.max(metres, Math.hypot(now.x - before.x, now.y - before.y, now.z - before.z) / dt);
-    const turn = Math.hypot(((now.yaw - before.yaw) * Math.cos(now.pitch)) / DEG, (now.pitch - before.pitch) / DEG);
+    // (a camera that keeps its eye on a place passes due south of it with its bearing going from 180 to -180: that is
+    // no turn at all, so the turn is measured the short way round)
+    const swung = Math.atan2(Math.sin(now.yaw - before.yaw), Math.cos(now.yaw - before.yaw));
+    const turn = Math.hypot((swung * Math.cos(now.pitch)) / DEG, (now.pitch - before.pitch) / DEG);
     degrees = Math.max(degrees, turn / dt);
     before = now;
   }
