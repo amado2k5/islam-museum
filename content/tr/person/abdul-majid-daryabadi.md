@@ -34,4 +34,4 @@ Eylül 1917'den Temmuz 1918'e kadar Haydarabad'daki Osmania Üniversitesi çevir
 
 ## Kaynaklar
 
-{{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikidata-abdul-majid-daryabadi}}
+{cite:wikipedia-abdul-majid-daryabadi-ar} {cite:wikipedia-abdul-majid-daryabadi-en} {cite:wikipedia-abdul-majid-daryabadi-ur} {cite:wikidata-abdul-majid-daryabadi}

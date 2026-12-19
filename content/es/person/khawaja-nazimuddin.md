@@ -26,4 +26,4 @@ Murió en Dacca el 22 de octubre de 1964 y fue enterrado en el Mausoleo de los T
 
 ## Referencias
 
-{{cite:wikipedia-khawaja-nazimuddin-en}} {{cite:wikipedia-khawaja-nazimuddin-ur}} {{cite:wikipedia-khawaja-nazimuddin-ar}} {{cite:wikidata-khawaja-nazimuddin}}
+{cite:wikipedia-khawaja-nazimuddin-en} {cite:wikipedia-khawaja-nazimuddin-ur} {cite:wikipedia-khawaja-nazimuddin-ar} {cite:wikidata-khawaja-nazimuddin}

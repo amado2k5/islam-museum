@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-ferhat-abbas-ar}} {{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}}
+{cite:wikipedia-ferhat-abbas-ar} {cite:wikipedia-ferhat-abbas-en} {cite:wikipedia-ferhat-abbas-fr}

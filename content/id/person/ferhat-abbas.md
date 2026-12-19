@@ -26,4 +26,4 @@ Ia memimpin pemerintahan sementara Republik Aljazair sejak deklarasi pada Septem
 
 ## Referensi
 
-{{cite:wikipedia-ferhat-abbas-ar}} {{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}}
+{cite:wikipedia-ferhat-abbas-ar} {cite:wikipedia-ferhat-abbas-en} {cite:wikipedia-ferhat-abbas-fr}

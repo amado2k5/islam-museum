@@ -33,4 +33,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-firoz-khan-noon-ur}} {{cite:wikipedia-firoz-khan-noon-en}} {{cite:wikipedia-firoz-khan-noon-ar}} {{cite:wikidata-firoz-khan-noon}}
+{cite:wikipedia-firoz-khan-noon-ur} {cite:wikipedia-firoz-khan-noon-en} {cite:wikipedia-firoz-khan-noon-ar} {cite:wikidata-firoz-khan-noon}

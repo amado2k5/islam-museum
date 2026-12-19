@@ -34,4 +34,4 @@ Emekliliğinde "Aptallardan Bilgelik" (1940), "Kokulu Toz" (1941), "Keşmir" (19
 
 ## Kaynaklar
 
-{{cite:wikipedia-firoz-khan-noon-ar}} {{cite:wikipedia-firoz-khan-noon-en}} {{cite:wikipedia-firoz-khan-noon-ur}} {{cite:wikidata-firoz-khan-noon}}
+{cite:wikipedia-firoz-khan-noon-ar} {cite:wikipedia-firoz-khan-noon-en} {cite:wikipedia-firoz-khan-noon-ur} {cite:wikidata-firoz-khan-noon}

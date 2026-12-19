@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-manzoor-nomani-ar}} {{cite:wikipedia-manzoor-nomani-en}} {{cite:wikipedia-manzoor-nomani-ur}} {{cite:wikidata-manzoor-nomani}}
+{cite:wikipedia-manzoor-nomani-ar} {cite:wikipedia-manzoor-nomani-en} {cite:wikipedia-manzoor-nomani-ur} {cite:wikidata-manzoor-nomani}

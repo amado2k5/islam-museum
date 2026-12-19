@@ -30,4 +30,4 @@ Ia meninggal karena serangan jantung pada 14 Februari 1958 di Karachi dan dimaka
 
 ## Referensi
 
-{{cite:wikipedia-abdur-rab-nishtar-ar}} {{cite:wikipedia-abdur-rab-nishtar-en}} {{cite:wikipedia-abdur-rab-nishtar-ur}} {{cite:wikidata-abdur-rab-nishtar}}
+{cite:wikipedia-abdur-rab-nishtar-ar} {cite:wikipedia-abdur-rab-nishtar-en} {cite:wikipedia-abdur-rab-nishtar-ur} {cite:wikidata-abdur-rab-nishtar}

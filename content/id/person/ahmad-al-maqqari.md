@@ -28,4 +28,4 @@ Abu Salim al-Ayashi menggambarkannya sebagai seorang penghafal Maghreb, dan al-Q
 
 ## Referensi
 
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

@@ -26,4 +26,4 @@ Ia meninggal karena serangan jantung di Islamabad pada 11 Desember 2003, dan dim
 
 ## Referensi
 
-{{cite:wikipedia-shah-ahmad-noorani-ar}} {{cite:wikipedia-shah-ahmad-noorani-en}} {{cite:wikipedia-shah-ahmad-noorani-ur}} {{cite:wikidata-shah-ahmad-noorani}}
+{cite:wikipedia-shah-ahmad-noorani-ar} {cite:wikipedia-shah-ahmad-noorani-en} {cite:wikipedia-shah-ahmad-noorani-ur} {cite:wikidata-shah-ahmad-noorani}

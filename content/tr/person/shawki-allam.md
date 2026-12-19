@@ -26,4 +26,4 @@ Kaynaklar kişisel doktrinini doğrulamamaktadır; İngilizce makale, Şubat 201
 
 ## Kaynaklar
 
-{{cite:wikipedia-shawki-allam-en}} {{cite:wikipedia-shawki-allam-ar}} {{cite:wikipedia-shawki-allam-ur}} {{cite:wikidata-shawki-allam}}
+{cite:wikipedia-shawki-allam-en} {cite:wikipedia-shawki-allam-ar} {cite:wikipedia-shawki-allam-ur} {cite:wikidata-shawki-allam}

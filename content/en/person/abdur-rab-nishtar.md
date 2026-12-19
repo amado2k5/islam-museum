@@ -30,4 +30,4 @@ He died of a heart attack on February 14, 1958, in Karachi and was buried at Qua
 
 ## References
 
-{{cite:wikipedia-abdur-rab-nishtar-ar}} {{cite:wikipedia-abdur-rab-nishtar-en}} {{cite:wikipedia-abdur-rab-nishtar-ur}} {{cite:wikidata-abdur-rab-nishtar}}
+{cite:wikipedia-abdur-rab-nishtar-ar} {cite:wikipedia-abdur-rab-nishtar-en} {cite:wikipedia-abdur-rab-nishtar-ur} {cite:wikidata-abdur-rab-nishtar}

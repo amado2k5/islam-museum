@@ -26,4 +26,4 @@ Ia meninggal pada 17 Juni 2004, dua hari sebelum ulang tahunnya yang ke-88, dan 
 
 ## Referensi
 
-{{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikidata-vilayat-inayat-khan}}
+{cite:wikipedia-vilayat-inayat-khan-ar} {cite:wikipedia-vilayat-inayat-khan-en} {cite:wikidata-vilayat-inayat-khan}

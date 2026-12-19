@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-a-k-fazlul-huq-ur}} {{cite:wikipedia-a-k-fazlul-huq-en}} {{cite:wikipedia-a-k-fazlul-huq-ar}} {{cite:wikidata-a-k-fazlul-huq}}
+{cite:wikipedia-a-k-fazlul-huq-ur} {cite:wikipedia-a-k-fazlul-huq-en} {cite:wikipedia-a-k-fazlul-huq-ar} {cite:wikidata-a-k-fazlul-huq}

@@ -30,4 +30,4 @@ Abu Dabi merkezli Müslüman Toplumlarında Barışı Teşvik Forumu'nun başkan
 
 ## Kaynaklar
 
-{{cite:wikipedia-abdallah-bin-bayyah-en}} {{cite:wikipedia-abdallah-bin-bayyah-ar}} {{cite:wikipedia-abdallah-bin-bayyah-ur}} {{cite:wikidata-abdallah-bin-bayyah}}
+{cite:wikipedia-abdallah-bin-bayyah-en} {cite:wikipedia-abdallah-bin-bayyah-ar} {cite:wikipedia-abdallah-bin-bayyah-ur} {cite:wikidata-abdallah-bin-bayyah}

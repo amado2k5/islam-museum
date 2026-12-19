@@ -30,4 +30,4 @@ Il vécut en exil au Caire, où il mourut le 25 mai 1983 et fut enterré au cime
 
 ## Références
 
-{{cite:wikipedia-idris-senussi-ar}} {{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}}
+{cite:wikipedia-idris-senussi-ar} {cite:wikipedia-idris-senussi-en} {cite:wikipedia-idris-senussi-fr}

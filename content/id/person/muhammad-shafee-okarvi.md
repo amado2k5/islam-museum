@@ -30,4 +30,4 @@ Ia meninggal di Karachi pada 24 April 1984, setelah mengalami serangan jantung k
 
 ## Referensi
 
-{{cite:wikipedia-muhammad-shafee-okarvi-ar}} {{cite:wikipedia-muhammad-shafee-okarvi-en}} {{cite:wikipedia-muhammad-shafee-okarvi-ur}} {{cite:wikidata-muhammad-shafee-okarvi}}
+{cite:wikipedia-muhammad-shafee-okarvi-ar} {cite:wikipedia-muhammad-shafee-okarvi-en} {cite:wikipedia-muhammad-shafee-okarvi-ur} {cite:wikidata-muhammad-shafee-okarvi}

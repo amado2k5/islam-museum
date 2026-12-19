@@ -26,4 +26,4 @@ Ia meninggal pada 17 Oktober 1908 di Laayoune, Sidi Mellouk dekat Oujda (artikel
 
 ## Referensi
 
-{{cite:wikipedia-cheikh-bouamama-ar}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-en}}
+{cite:wikipedia-cheikh-bouamama-ar} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-en}

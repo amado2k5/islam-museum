@@ -33,4 +33,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}
+{cite:wikipedia-khwaja-hasan-nizami-ar} {cite:wikipedia-khwaja-hasan-nizami-en} {cite:wikipedia-khwaja-hasan-nizami-ur} {cite:wikidata-khwaja-hasan-nizami}

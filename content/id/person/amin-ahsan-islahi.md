@@ -34,7 +34,7 @@ Tidak ada teks dari ketiga artikel tersebut yang disebut sebagai sekolahnya; ist
 
 ## Referensi
 
-{{cite:wikipedia-amin-ahsan-islahi-ar}} {{cite:wikipedia-amin-ahsan-islahi-en}} {{cite:wikipedia-amin-ahsan-islahi-ur}} {{cite:wikidata-amin-ahsan-islahi}}
+{cite:wikipedia-amin-ahsan-islahi-ar} {cite:wikipedia-amin-ahsan-islahi-en} {cite:wikipedia-amin-ahsan-islahi-ur} {cite:wikidata-amin-ahsan-islahi}
 
 ## Dalam Oxford Dictionary of Islam
 Oxford Dictionary of Islam menggambarkan Amin Ahsan Islahi, yang meninggal pada tahun 1998, sebagai komentator Al-Qur'an Pakistan. Ia mengatakan bahwa ia menulis komentar Al-Qur'an lengkap di mana setiap surah disampaikan secara koheren, surah disusun berpasangan, dan tujuh bagian utama didefinisikan, sehingga seluruh Al-Quran tampak sebagai sebuah kitab yang koheren dan terorganisir. {cite:oxford-dictionary-of-islam e1086}

@@ -25,4 +25,4 @@ He died of a heart attack at Islamabad on 11 December 2003 and was buried at the
 
 ## References
 
-{{cite:wikipedia-shah-ahmad-noorani-en}} {{cite:wikipedia-shah-ahmad-noorani-ur}} {{cite:wikipedia-shah-ahmad-noorani-ar}} {{cite:wikidata-shah-ahmad-noorani}}
+{cite:wikipedia-shah-ahmad-noorani-en} {cite:wikipedia-shah-ahmad-noorani-ur} {cite:wikipedia-shah-ahmad-noorani-ar} {cite:wikidata-shah-ahmad-noorani}

@@ -30,4 +30,4 @@ Bazı insanlar, Ali Khan'ın derin bağlılığıyla beslenen doğal bir şifa y
 
 ## Kaynaklar
 
-{{cite:wikipedia-ali-khan-ar}} {{cite:wikipedia-ali-khan-en}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-ar} {cite:wikipedia-ali-khan-en} {cite:wikidata-ali-khan}

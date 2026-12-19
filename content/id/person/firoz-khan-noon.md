@@ -34,4 +34,4 @@ Selama masa pensiunnya, ia menulis lima buku, termasuk "Wisdom from Fools" (1940
 
 ## Referensi
 
-{{cite:wikipedia-firoz-khan-noon-ar}} {{cite:wikipedia-firoz-khan-noon-en}} {{cite:wikipedia-firoz-khan-noon-ur}} {{cite:wikidata-firoz-khan-noon}}
+{cite:wikipedia-firoz-khan-noon-ar} {cite:wikipedia-firoz-khan-noon-en} {cite:wikipedia-firoz-khan-noon-ur} {cite:wikidata-firoz-khan-noon}

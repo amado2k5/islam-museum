@@ -29,7 +29,7 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-amin-ahsan-islahi-ur}} {{cite:wikipedia-amin-ahsan-islahi-en}} {{cite:wikipedia-amin-ahsan-islahi-ar}} {{cite:wikidata-amin-ahsan-islahi}}
+{cite:wikipedia-amin-ahsan-islahi-ur} {cite:wikipedia-amin-ahsan-islahi-en} {cite:wikipedia-amin-ahsan-islahi-ar} {cite:wikidata-amin-ahsan-islahi}
 
 ## آکسفرڈ ڈکشنری آف اسلام میں
 آکسفرڈ ڈکشنری آف اسلام امین احسن اصلاحی کو، جو 1998 میں فوت ہوئے، پاکستانی مفسر قرآن بتاتی ہے۔ وہ کہتی ہے کہ انہوں نے قرآن کی مکمل تفسیر لکھی جس میں ہر سورت کو ایک مربوط خطاب کے طور پر بیان کیا گیا ہے، سورتوں کو جوڑوں میں ترتیب دیا گیا ہے، اور سورتوں کے سات بڑے حصے متعین کیے گئے ہیں، یوں پورا قرآن ایک باہم مربوط اور منظم کتاب کے طور پر سامنے آتا ہے۔ {cite:oxford-dictionary-of-islam e1086}

@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-huseyn-shaheed-suhrawardy-ur}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-en}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ar}} {{cite:wikidata-huseyn-shaheed-suhrawardy}}
+{cite:wikipedia-huseyn-shaheed-suhrawardy-ur} {cite:wikipedia-huseyn-shaheed-suhrawardy-en} {cite:wikipedia-huseyn-shaheed-suhrawardy-ar} {cite:wikidata-huseyn-shaheed-suhrawardy}

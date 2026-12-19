@@ -29,4 +29,4 @@ He returned to India in 1926 and died of pneumonia in Delhi on 5 February 1927; 
 
 ## References
 
-{{cite:wikipedia-hazrat-inayat-khan-en}} {{cite:wikipedia-hazrat-inayat-khan-ar}} {{cite:wikipedia-hazrat-inayat-khan-ur}} {{cite:wikidata-hazrat-inayat-khan}}
+{cite:wikipedia-hazrat-inayat-khan-en} {cite:wikipedia-hazrat-inayat-khan-ar} {cite:wikipedia-hazrat-inayat-khan-ur} {cite:wikidata-hazrat-inayat-khan}

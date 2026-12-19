@@ -26,4 +26,4 @@ Eylül 1958'de ilanından Ağustos 1961'e kadar Cezayir Cumhuriyeti'nin geçici 
 
 ## Kaynaklar
 
-{{cite:wikipedia-ferhat-abbas-ar}} {{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}}
+{cite:wikipedia-ferhat-abbas-ar} {cite:wikipedia-ferhat-abbas-en} {cite:wikipedia-ferhat-abbas-fr}

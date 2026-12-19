@@ -30,4 +30,4 @@ Murió de un ataque al corazón el 14 de febrero de 1958 en Karachi y fue enterr
 
 ## Referencias
 
-{{cite:wikipedia-abdur-rab-nishtar-ar}} {{cite:wikipedia-abdur-rab-nishtar-en}} {{cite:wikipedia-abdur-rab-nishtar-ur}} {{cite:wikidata-abdur-rab-nishtar}}
+{cite:wikipedia-abdur-rab-nishtar-ar} {cite:wikipedia-abdur-rab-nishtar-en} {cite:wikipedia-abdur-rab-nishtar-ur} {cite:wikidata-abdur-rab-nishtar}

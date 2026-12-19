@@ -26,4 +26,4 @@ Le 16 octobre 1951, il fut blessé deux balles dans la poitrine alors qu'il s'ad
 
 ## Références
 
-{{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikidata-liaquat-ali-khan}}
+{cite:wikipedia-liaquat-ali-khan-ar} {cite:wikipedia-liaquat-ali-khan-en} {cite:wikipedia-liaquat-ali-khan-ur} {cite:wikidata-liaquat-ali-khan}

@@ -26,4 +26,4 @@ Bawa est décédé à Philadelphie le 8 décembre 1986.{cite:wikipedia-bawa-muha
 
 ## Références
 
-{{cite:wikipedia-bawa-muhaiyaddeen-en}} {{cite:wikipedia-bawa-muhaiyaddeen-de}} {{cite:wikipedia-bawa-muhaiyaddeen-ur}} {{cite:wikidata-bawa-muhaiyaddeen}}
+{cite:wikipedia-bawa-muhaiyaddeen-en} {cite:wikipedia-bawa-muhaiyaddeen-de} {cite:wikipedia-bawa-muhaiyaddeen-ur} {cite:wikidata-bawa-muhaiyaddeen}

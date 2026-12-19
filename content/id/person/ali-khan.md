@@ -30,4 +30,4 @@ Ia meninggal pada 29 September 1958 di Den Haag dan dimakamkan di Pemakaman Oud 
 
 ## Referensi
 
-{{cite:wikipedia-ali-khan-ar}} {{cite:wikipedia-ali-khan-en}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-ar} {cite:wikipedia-ali-khan-en} {cite:wikidata-ali-khan}

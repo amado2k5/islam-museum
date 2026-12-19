@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-shah-ahmad-noorani-ur}} {{cite:wikipedia-shah-ahmad-noorani-en}} {{cite:wikipedia-shah-ahmad-noorani-ar}} {{cite:wikidata-shah-ahmad-noorani}}
+{cite:wikipedia-shah-ahmad-noorani-ur} {cite:wikipedia-shah-ahmad-noorani-en} {cite:wikipedia-shah-ahmad-noorani-ar} {cite:wikidata-shah-ahmad-noorani}

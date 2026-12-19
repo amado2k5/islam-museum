@@ -30,4 +30,4 @@ Cayó enfermo en Medina el 16 de mayo de 1982 y falleció allí el 24 de mayo de
 
 ## Referencias
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} {cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikidata-muhammad-zakariya-kandhlawi}

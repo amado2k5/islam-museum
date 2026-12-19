@@ -34,4 +34,4 @@ Su registro documenta una afiliación sufí, porque dos textos independientes me
 
 ## Referencias
 
-{{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikidata-sulaiman-nadvi}}
+{cite:wikipedia-sulaiman-nadvi-en} {cite:wikipedia-sulaiman-nadvi-ur} {cite:wikipedia-sulaiman-nadvi-ar} {cite:wikidata-sulaiman-nadvi}

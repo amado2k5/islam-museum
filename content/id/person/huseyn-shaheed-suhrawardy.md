@@ -26,4 +26,4 @@ Ia meninggal karena serangan jantung di Beirut pada 5 Desember 1963, dan dimakam
 
 ## Referensi
 
-{{cite:wikipedia-huseyn-shaheed-suhrawardy-ar}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-en}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ur}} {{cite:wikidata-huseyn-shaheed-suhrawardy}}
+{cite:wikipedia-huseyn-shaheed-suhrawardy-ar} {cite:wikipedia-huseyn-shaheed-suhrawardy-en} {cite:wikipedia-huseyn-shaheed-suhrawardy-ur} {cite:wikidata-huseyn-shaheed-suhrawardy}

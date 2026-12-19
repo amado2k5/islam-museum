@@ -30,4 +30,4 @@ Il mourut le 29 septembre 1958 à La Haye et est enterré au cimetière Oud Eik 
 
 ## Références
 
-{{cite:wikipedia-ali-khan-en}} {{cite:wikipedia-ali-khan-ar}} {{cite:wikidata-ali-khan}}
+{cite:wikipedia-ali-khan-en} {cite:wikipedia-ali-khan-ar} {cite:wikidata-ali-khan}

@@ -16,4 +16,4 @@ Puisinya ditandai oleh kebijaksanaan dan kualitas, dan ia dianggap sebagai salah
 
 ## Referensi
 
-{{cite:al-aalam}}
+{cite:al-aalam}

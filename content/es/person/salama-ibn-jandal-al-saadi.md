@@ -16,4 +16,4 @@ Sus versos demuestran sabiduría y refinamiento. Se le sitúa en la clase de al-
 
 ## Referencias
 
-{{cite:al-aalam}}
+{cite:al-aalam}

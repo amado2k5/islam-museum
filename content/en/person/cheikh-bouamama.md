@@ -25,4 +25,4 @@ He died on 17 October 1908 (the French article's text gives 7 October) at El Aio
 
 ## References
 
-{{cite:wikipedia-cheikh-bouamama-en}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-ar}}
+{cite:wikipedia-cheikh-bouamama-en} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-ar}

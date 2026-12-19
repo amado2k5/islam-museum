@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikidata-ahmad-yar-khan-naimi}

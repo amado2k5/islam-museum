@@ -26,4 +26,4 @@ Obligado al exilio definitivo en 1921, se estableció en Omán, donde ejerció c
 
 ## Referencias
 
-{{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}} {{cite:wikipedia-sulayman-al-baruni-ar}}
+{cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr} {cite:wikipedia-sulayman-al-baruni-ar}

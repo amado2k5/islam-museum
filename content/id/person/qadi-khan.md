@@ -20,4 +20,4 @@ Monumennya karya Ozjandi merujuk pada Ozjand, sebuah tempat di wilayah Isfahan d
 
 ## Referensi
 
-{{cite:al-aalam}}
+{cite:al-aalam}

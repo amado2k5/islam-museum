@@ -34,4 +34,4 @@ Les trois articles de Wikipédia ne mentionnent pas leurs écoles de pensée dan
 
 ## Références
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikidata-muhammad-yusuf-kandhlawi}

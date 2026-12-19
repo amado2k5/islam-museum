@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-idris-senussi-ur}} {{cite:wikipedia-idris-senussi-ar}} {{cite:wikipedia-idris-senussi-en}}
+{cite:wikipedia-idris-senussi-ur} {cite:wikipedia-idris-senussi-ar} {cite:wikipedia-idris-senussi-en}

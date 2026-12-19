@@ -29,4 +29,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-muhammad-shafee-okarvi-ur}} {{cite:wikipedia-muhammad-shafee-okarvi-en}} {{cite:wikipedia-muhammad-shafee-okarvi-ar}} {{cite:wikidata-muhammad-shafee-okarvi}}
+{cite:wikipedia-muhammad-shafee-okarvi-ur} {cite:wikipedia-muhammad-shafee-okarvi-en} {cite:wikipedia-muhammad-shafee-okarvi-ar} {cite:wikidata-muhammad-shafee-okarvi}

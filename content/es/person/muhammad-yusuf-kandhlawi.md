@@ -34,4 +34,4 @@ Ninguno de los tres artículos de Wikipedia menciona una escuela en su prosa; lo
 
 ## Referencias
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikipedia-muhammad-yusuf-kandhlawi-ar} {cite:wikidata-muhammad-yusuf-kandhlawi}

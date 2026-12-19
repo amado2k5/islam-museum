@@ -18,4 +18,4 @@ Ia memenangkan Kejuaraan Dunia di Istanbul pada tahun 2011 dan gelar Eropa pada 
 
 ## Referensi
 
-{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}
+{cite:wikipedia-sharif-sharifov-en} {cite:wikipedia-sharif-sharifov-az} {cite:wikipedia-sharif-sharifov-ar} {cite:wikidata-sharif-sharifov}

@@ -30,4 +30,4 @@ Il mourut en 1905 à Diwa — le 7 avril selon les articles anglais, ce qui le p
 
 ## Références
 
-{{cite:wikipedia-waris-ali-shah-en}} {{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikidata-waris-ali-shah}}
+{cite:wikipedia-waris-ali-shah-en} {cite:wikipedia-waris-ali-shah-ur} {cite:wikidata-waris-ali-shah}

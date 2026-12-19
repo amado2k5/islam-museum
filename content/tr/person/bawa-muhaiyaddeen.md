@@ -26,4 +26,4 @@ Pawa, 8 Aralık 1986'da Philadelphia'da hayatını kaybetti. {cite:wikipedia-baw
 
 ## Kaynaklar
 
-{{cite:wikipedia-bawa-muhaiyaddeen-en}} {{cite:wikipedia-bawa-muhaiyaddeen-de}} {{cite:wikipedia-bawa-muhaiyaddeen-ur}} {{cite:wikidata-bawa-muhaiyaddeen}}
+{cite:wikipedia-bawa-muhaiyaddeen-en} {cite:wikipedia-bawa-muhaiyaddeen-de} {cite:wikipedia-bawa-muhaiyaddeen-ur} {cite:wikidata-bawa-muhaiyaddeen}

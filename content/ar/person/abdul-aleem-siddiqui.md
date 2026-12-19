@@ -29,4 +29,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}
+{cite:wikipedia-abdul-aleem-siddiqui-ar} {cite:wikipedia-abdul-aleem-siddiqui-en} {cite:wikipedia-abdul-aleem-siddiqui-ur} {cite:wikidata-abdul-aleem-siddiqui}

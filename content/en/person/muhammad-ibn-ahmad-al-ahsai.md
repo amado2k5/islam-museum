@@ -15,4 +15,4 @@ Al-Zirikli's entry lists a supercommentary (*hashiya*) on al-Suyuti's commentary
 
 ## References
 
-{{cite:al-aalam}}
+{cite:al-aalam}

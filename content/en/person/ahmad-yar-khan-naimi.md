@@ -30,4 +30,4 @@ He passed away on 3 Ramadan 1391 AH, corresponding to October 24, 1971, in Gujar
 
 ## References
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikidata-ahmad-yar-khan-naimi}

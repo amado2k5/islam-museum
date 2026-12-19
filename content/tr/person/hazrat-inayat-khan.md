@@ -26,4 +26,4 @@ Sufi yetiştirilme tarzı, ailesinin geleneğini takip etmeye ve Haydarabad'dan 
 
 ## Kaynaklar
 
-{{cite:wikipedia-hazrat-inayat-khan-ar}} {{cite:wikipedia-hazrat-inayat-khan-en}} {{cite:wikipedia-hazrat-inayat-khan-ur}} {{cite:wikidata-hazrat-inayat-khan}}
+{cite:wikipedia-hazrat-inayat-khan-ar} {cite:wikipedia-hazrat-inayat-khan-en} {cite:wikipedia-hazrat-inayat-khan-ur} {cite:wikidata-hazrat-inayat-khan}

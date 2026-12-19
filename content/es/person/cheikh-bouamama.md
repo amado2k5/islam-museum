@@ -26,4 +26,4 @@ Murió el 17 de octubre de 1908 (el texto del artículo francés indica el 7 de 
 
 ## Referencias
 
-{{cite:wikipedia-cheikh-bouamama-en}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-ar}}
+{cite:wikipedia-cheikh-bouamama-en} {cite:wikipedia-cheikh-bouamama-fr} {cite:wikipedia-cheikh-bouamama-ar}

@@ -26,4 +26,4 @@ Murió el 23 de enero de 1963 en Dacca y fue enterrado en el Palacio del Nawab e
 
 ## Referencias
 
-{{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikidata-muhammad-ali-bogra}

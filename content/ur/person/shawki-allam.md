@@ -25,4 +25,4 @@ translators: []
 
 ## حوالہ جات
 
-{{cite:wikipedia-shawki-allam-en}} {{cite:wikipedia-shawki-allam-ar}} {{cite:wikipedia-shawki-allam-ur}} {{cite:wikidata-shawki-allam}}
+{cite:wikipedia-shawki-allam-en} {cite:wikipedia-shawki-allam-ar} {cite:wikipedia-shawki-allam-ur} {cite:wikidata-shawki-allam}

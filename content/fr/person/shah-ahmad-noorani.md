@@ -26,4 +26,4 @@ Il est décédé d'une crise cardiaque à Islamabad le 11 décembre 2003 et a é
 
 ## Références
 
-{{cite:wikipedia-shah-ahmad-noorani-ar}} {{cite:wikipedia-shah-ahmad-noorani-en}} {{cite:wikipedia-shah-ahmad-noorani-ur}} {{cite:wikidata-shah-ahmad-noorani}}
+{cite:wikipedia-shah-ahmad-noorani-ar} {cite:wikipedia-shah-ahmad-noorani-en} {cite:wikipedia-shah-ahmad-noorani-ur} {cite:wikidata-shah-ahmad-noorani}

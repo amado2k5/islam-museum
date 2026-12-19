@@ -30,4 +30,4 @@ Il mourut le 3 Ramadan 1391 H, correspondant au 24 octobre 1971, au Gujarat, Pak
 
 ## Références
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{cite:wikipedia-ahmad-yar-khan-naimi-ar} {cite:wikipedia-ahmad-yar-khan-naimi-en} {cite:wikipedia-ahmad-yar-khan-naimi-ur} {cite:wikidata-ahmad-yar-khan-naimi}

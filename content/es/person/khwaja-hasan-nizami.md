@@ -34,4 +34,4 @@ Murió el 31 de julio de 1955 en Delhi y fue enterrado dentro del recinto del sa
 
 ## Referencias
 
-{{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}
+{cite:wikipedia-khwaja-hasan-nizami-en} {cite:wikipedia-khwaja-hasan-nizami-ar} {cite:wikipedia-khwaja-hasan-nizami-ur} {cite:wikidata-khwaja-hasan-nizami}

@@ -16,4 +16,4 @@ Ia menulis sebuah marginalia atas komentar Al-Alfiyya oleh Jalal al-Suyuti, kome
 
 ## Referensi
 
-{{cite:al-aalam}}
+{cite:al-aalam}

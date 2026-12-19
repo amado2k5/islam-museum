@@ -26,4 +26,4 @@ Après sa mort, il reçut la Croix de George en Angleterre et la Croix de guerre
 
 ## Références
 
-{{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikidata-noor-inayat-khan}}
+{cite:wikipedia-noor-inayat-khan-ar} {cite:wikipedia-noor-inayat-khan-en} {cite:wikipedia-noor-inayat-khan-ur} {cite:wikidata-noor-inayat-khan}

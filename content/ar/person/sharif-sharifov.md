@@ -18,4 +18,4 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## المراجع
 
-{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}
+{cite:wikipedia-sharif-sharifov-en} {cite:wikipedia-sharif-sharifov-az} {cite:wikipedia-sharif-sharifov-ar} {cite:wikidata-sharif-sharifov}

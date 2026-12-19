@@ -26,4 +26,4 @@ Ia dipaksa menjalani pengasingan terakhir pada tahun 1921, menetap di Amman di m
 
 ## Referensi
 
-{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}
+{cite:wikipedia-sulayman-al-baruni-ar} {cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr}

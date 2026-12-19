@@ -42,4 +42,4 @@ Murió en 1951 en Alipur, Narowal, donde se encuentra su tumba — el 30 de agos
 
 ## Referencias
 
-{{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{cite:wikipedia-jamaat-ali-shah-en} {cite:wikipedia-jamaat-ali-shah-ar} {cite:wikipedia-jamaat-ali-shah-ur} {cite:wikidata-jamaat-ali-shah}

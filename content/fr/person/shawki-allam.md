@@ -26,4 +26,4 @@ La source ne confirme pas sa doctrine personnelle ; l'article en anglais cite un
 
 ## Références
 
-{{cite:wikipedia-shawki-allam-en}} {{cite:wikipedia-shawki-allam-ar}} {{cite:wikipedia-shawki-allam-ur}} {{cite:wikidata-shawki-allam}}
+{cite:wikipedia-shawki-allam-en} {cite:wikipedia-shawki-allam-ar} {cite:wikipedia-shawki-allam-ur} {cite:wikidata-shawki-allam}

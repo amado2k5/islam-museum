@@ -20,4 +20,4 @@ Fakhr al-Din al-Hasan ibn Mansur ibn Ebi el-Kasım Mahmud ibn Abd al-Aziz, Kadi 
 
 ## Kaynaklar
 
-{{cite:al-aalam}}
+{cite:al-aalam}

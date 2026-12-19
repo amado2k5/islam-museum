@@ -25,4 +25,4 @@ He died at Chachran on 24 July 1901 and was buried at Mithankot.{cite:wikipedia-
 
 ## References
 
-{{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}
+{cite:wikipedia-khwaja-ghulam-farid-en} {cite:wikipedia-khwaja-ghulam-farid-ar} {cite:wikipedia-khwaja-ghulam-farid-ur} {cite:wikidata-khwaja-ghulam-farid}

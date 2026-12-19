@@ -26,4 +26,4 @@ Ia meninggal pada 23 Januari 1963 di Dhaka dan dimakamkan di Istana Nawab di Bog
 
 ## Referensi
 
-{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}
+{cite:wikipedia-muhammad-ali-bogra-ar} {cite:wikipedia-muhammad-ali-bogra-en} {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikidata-muhammad-ali-bogra}

@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}
+{cite:wikipedia-sulayman-al-baruni-ar} {cite:wikipedia-sulayman-al-baruni-en} {cite:wikipedia-sulayman-al-baruni-fr}

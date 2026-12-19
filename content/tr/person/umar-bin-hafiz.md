@@ -26,4 +26,4 @@ Tarim'de Dar Al-Mustafa'yı kurdu — İngilizce makale kuruluşunu 1993'te, Ara
 
 ## Kaynaklar
 
-{{cite:wikipedia-umar-bin-hafiz-en}} {{cite:wikipedia-umar-bin-hafiz-ar}} {{cite:wikipedia-umar-bin-hafiz-ur}} {{cite:wikidata-umar-bin-hafiz}}
+{cite:wikipedia-umar-bin-hafiz-en} {cite:wikipedia-umar-bin-hafiz-ar} {cite:wikipedia-umar-bin-hafiz-ur} {cite:wikidata-umar-bin-hafiz}

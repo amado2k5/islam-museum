@@ -26,4 +26,4 @@ Buku-bukunya meliputi « Knights of Sarasan : Advice on Courage, Generosity, and
 
 ## Références
 
-{{cite:wikipedia-pir-zia-inayat-khan-ar}} {{cite:wikipedia-pir-zia-inayat-khan-en}} {{cite:wikidata-pir-zia-inayat-khan}}
+{cite:wikipedia-pir-zia-inayat-khan-ar} {cite:wikipedia-pir-zia-inayat-khan-en} {cite:wikidata-pir-zia-inayat-khan}

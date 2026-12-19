@@ -30,4 +30,4 @@ Urduca makaledeki bağlılık ve irade bölümünde, akıl hocasının ve rehber
 
 ## Kaynaklar
 
-{{cite:wikipedia-muhammad-shafee-okarvi-ar}} {{cite:wikipedia-muhammad-shafee-okarvi-en}} {{cite:wikipedia-muhammad-shafee-okarvi-ur}} {{cite:wikidata-muhammad-shafee-okarvi}}
+{cite:wikipedia-muhammad-shafee-okarvi-ar} {cite:wikipedia-muhammad-shafee-okarvi-en} {cite:wikipedia-muhammad-shafee-okarvi-ur} {cite:wikidata-muhammad-shafee-okarvi}

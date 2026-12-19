@@ -26,4 +26,4 @@ Il mourut d'une crise cardiaque à Beyrouth le 5 décembre 1963 et fut enterré 
 
 ## Références
 
-{{cite:wikipedia-huseyn-shaheed-suhrawardy-ar}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-en}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ur}} {{cite:wikidata-huseyn-shaheed-suhrawardy}}
+{cite:wikipedia-huseyn-shaheed-suhrawardy-ar} {cite:wikipedia-huseyn-shaheed-suhrawardy-en} {cite:wikipedia-huseyn-shaheed-suhrawardy-ur} {cite:wikidata-huseyn-shaheed-suhrawardy}

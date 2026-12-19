@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-bawa-muhaiyaddeen-en}} {{cite:wikipedia-bawa-muhaiyaddeen-de}} {{cite:wikipedia-bawa-muhaiyaddeen-ur}} {{cite:wikidata-bawa-muhaiyaddeen}}
+{cite:wikipedia-bawa-muhaiyaddeen-en} {cite:wikipedia-bawa-muhaiyaddeen-de} {cite:wikipedia-bawa-muhaiyaddeen-ur} {cite:wikidata-bawa-muhaiyaddeen}

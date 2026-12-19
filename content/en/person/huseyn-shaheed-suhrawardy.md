@@ -25,4 +25,4 @@ He died of a heart attack at Beirut on 5 December 1963 and was buried in Dhaka b
 
 ## References
 
-{{cite:wikipedia-huseyn-shaheed-suhrawardy-en}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ur}} {{cite:wikipedia-huseyn-shaheed-suhrawardy-ar}} {{cite:wikidata-huseyn-shaheed-suhrawardy}}
+{cite:wikipedia-huseyn-shaheed-suhrawardy-en} {cite:wikipedia-huseyn-shaheed-suhrawardy-ur} {cite:wikipedia-huseyn-shaheed-suhrawardy-ar} {cite:wikidata-huseyn-shaheed-suhrawardy}

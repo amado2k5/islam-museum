@@ -30,4 +30,4 @@ Ramazan 1315 Hicri / 2 Şubat 1898 M.S. Kandehla'da on bir gece boyunca doğdu; 
 
 ## Kaynaklar
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} {cite:wikidata-muhammad-zakariya-kandhlawi}

@@ -26,4 +26,4 @@ En önemli eserleri arasında 'Masnavi Ma'dan al-Ishq' (1882), 'Diwan Farid' ve 
 
 ## Kaynaklar
 
-{{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}
+{cite:wikipedia-khwaja-ghulam-farid-ar} {cite:wikipedia-khwaja-ghulam-farid-en} {cite:wikipedia-khwaja-ghulam-farid-ur} {cite:wikidata-khwaja-ghulam-farid}

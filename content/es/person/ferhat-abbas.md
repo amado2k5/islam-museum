@@ -26,4 +26,4 @@ Cuando se proclamó el Gobierno Provisional de la República de Argelia en septi
 
 ## Referencias
 
-{{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}} {{cite:wikipedia-ferhat-abbas-ar}}
+{cite:wikipedia-ferhat-abbas-en} {cite:wikipedia-ferhat-abbas-fr} {cite:wikipedia-ferhat-abbas-ar}

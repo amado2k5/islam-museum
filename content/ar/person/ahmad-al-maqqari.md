@@ -27,4 +27,4 @@ translators: []
 
 ## المراجع
 
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

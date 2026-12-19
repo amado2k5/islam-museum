@@ -26,4 +26,4 @@ Qabbani est décédé le 4 décembre 2024 à Fenton, dans le Michigan, à l'âge
 
 ## Références
 
-{{cite:wikipedia-hisham-kabbani-ar}} {{cite:wikipedia-hisham-kabbani-en}} {{cite:wikipedia-hisham-kabbani-ur}} {{cite:wikidata-hisham-kabbani}}
+{cite:wikipedia-hisham-kabbani-ar} {cite:wikipedia-hisham-kabbani-en} {cite:wikipedia-hisham-kabbani-ur} {cite:wikidata-hisham-kabbani}

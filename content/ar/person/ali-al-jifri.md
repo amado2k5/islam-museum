@@ -25,4 +25,4 @@ translators: []
 
 ## المراجع
 
-{{cite:wikipedia-ali-al-jifri-en}} {{cite:wikipedia-ali-al-jifri-ar}} {{cite:wikipedia-ali-al-jifri-ur}} {{cite:wikidata-ali-al-jifri}}
+{cite:wikipedia-ali-al-jifri-en} {cite:wikipedia-ali-al-jifri-ar} {cite:wikipedia-ali-al-jifri-ur} {cite:wikidata-ali-al-jifri}

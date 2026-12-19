@@ -18,4 +18,4 @@ Sharif Naidhavovich Sharifov (11 Kasım 1988, Gonukh, Charudinsky bölgesi, Dağ
 
 ## Kaynaklar
 
-{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}
+{cite:wikipedia-sharif-sharifov-en} {cite:wikipedia-sharif-sharifov-az} {cite:wikipedia-sharif-sharifov-ar} {cite:wikidata-sharif-sharifov}

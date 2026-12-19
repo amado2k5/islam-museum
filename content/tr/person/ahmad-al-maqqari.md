@@ -28,4 +28,4 @@ Ebu Salim el-Ayaşi onu Mağrip'in ezberleyicisi olarak tanımlamış, el-Kadiri
 
 ## Kaynaklar
 
-{{cite:nafh-tib-maqqari}}
+{cite:nafh-tib-maqqari}

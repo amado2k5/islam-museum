@@ -34,4 +34,4 @@ Falleció antes del amanecer el 6 de enero de 1977 (15 de Muharram 1397 H) en su
 
 ## Referencias
 
-{{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikidata-abdul-majid-daryabadi}}
+{cite:wikipedia-abdul-majid-daryabadi-ar} {cite:wikipedia-abdul-majid-daryabadi-en} {cite:wikipedia-abdul-majid-daryabadi-ur} {cite:wikidata-abdul-majid-daryabadi}

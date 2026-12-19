@@ -42,4 +42,4 @@ Kitapları arasında şunlar yer alır: "Malfuzat Amir al-Milla", bu onun kayıt
 
 ## Kaynaklar
 
-{{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{cite:wikipedia-jamaat-ali-shah-ar} {cite:wikipedia-jamaat-ali-shah-en} {cite:wikipedia-jamaat-ali-shah-ur} {cite:wikidata-jamaat-ali-shah}
