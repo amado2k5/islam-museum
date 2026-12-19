@@ -14,6 +14,7 @@ import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import type { Terrain } from "../data/terrain";
 import { Floor } from "./floor";
 import type { Quality } from "./quality";
+import { DUSK_MOST, duskEye } from "./dusk";
 import { LAMP, lampLit, lampNeed, lampStrength, type LampMode } from "./lamp";
 import type { Media } from "./media";
 import { Medium, crossingLevel, daylight, mediumFog, startsUnder } from "./optics";
@@ -29,13 +30,6 @@ export { QUALITY, type Quality, type Tier } from "./quality";
 // (the same three rules, as the shaders read them)
 const falloffNode = (d: F): F => pow(float(LAMP.far ** 2 + LAMP.knee ** 2).div(d.mul(d).add(LAMP.knee ** 2)), LAMP.power) as unknown as F;
 const beamNode = (cos: F): F => smoothstep(Math.cos((LAMP.spot[0] * Math.PI) / 180), Math.cos((LAMP.spot[1] * Math.PI) / 180), cos).mul(1 - LAMP.round).add(LAMP.round) as unknown as F;
-/** how much less the eye opens in the deepest of a dim place (`Stage.dusk`) */
-export const DUSK = 0.45;
-/** A place may ask for more than a whole dusk (the Mill of the Winds, the deepest, does): up to this much, and the eye never shuts further than `DUSK_LEAST` of what it would be. */
-export const DUSK_MOST = 2;
-export const DUSK_LEAST = 0.14;
-/** How far the eye opens in a dusk of `d`, as a share of what the depth alone would give. */
-export const duskEye = (d: number): number => Math.max(DUSK_LEAST, 1 - DUSK * d);
 /** steps of the march along the lamp's beam in the water */
 const LAMP_STEPS = 10;
 const LAMP_AT = vec3(LAMP.at[0], LAMP.at[1], LAMP.at[2]);
@@ -129,7 +123,12 @@ export class Stage {
   /** who rules the lamp: itself (on in dim water, off in bright) or the diver's hand (view/lamp.ts) */
   lampMode: LampMode = "auto";
   /** How far into a dim place a spot of the sea is, 0 to 1: there the eye is let open less, and the lamp comes on. */
-  dusk: ((x: number, z: number) => number) | null = null;
+  /** how far into the dusk a place in the sea is (dusk.ts): given the place, and its height */
+  dusk: ((x: number, z: number, y: number) => number) | null = null;
+  /** how far the eye has opened, for what gives its own light and must look the same however far that is */
+  get eye(): typeof this.exposure {
+    return this.exposure;
+  }
   private duskNow = 0;
   private lampIsLit = false;
   private lampEase = 0;
@@ -556,6 +555,7 @@ export class Stage {
   private adapt(dt = -1): void {
     const e = this.exposureNow;
     this.medium.glow.value = Math.min(1.5, 3.4 / e);
+    this.medium.open.value = e;
     // The lamp is also what gives colour back. Twelve metres down the red of the sun is mostly gone and every
     // sponge is blue-grey; a lamp held a few metres from one shows it as it is. So the lamp comes on as the red
     // goes, well before the water is dark, and in the dusk of a deep shaded place, and is strongest in the dark.
@@ -648,7 +648,7 @@ export class Stage {
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
     const floorDepth = here.y - this.terrain.height(cam.position.x, cam.position.z);
     // (in a dim place the eye is let open less than the light there asks: the place is seen to be dim)
-    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(cam.position.x, cam.position.z))) : 0;
+    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(cam.position.x, cam.position.z, cam.position.y))) : 0;
     const target = this.held ?? this.exposureAt(depth, floorDepth) * duskEye(this.duskNow);
     const bal = this.held === null ? this.balanceAt(depth, floorDepth) : ([1, 1, 1] as const);
     // eased like the exposure, so the colour of the sea does not jump as the floor falls away under the diver
@@ -751,7 +751,7 @@ export class Stage {
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
     this.settled = false;
-    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(this.camera.position.x, this.camera.position.z))) : 0;
+    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(this.camera.position.x, this.camera.position.z, this.camera.position.y))) : 0;
     this.exposureNow = (this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z))) * (this.held === null ? duskEye(this.duskNow) : 1);
     this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y - 40) / 60));
     this.adapt();

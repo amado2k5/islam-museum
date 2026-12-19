@@ -76,6 +76,8 @@ export class Medium {
   readonly shimmer = uniform(1);
   /** how bright a lit thing (a lantern's flame) is drawn: the stage lowers it as the eye opens to the dark */
   readonly glow = uniform(1);
+  /** how far the eye has opened (the stage's exposure): what shines by itself divides by it to look the same in the dark as in the dim */
+  readonly open = uniform(1);
 
   /** Set the sun from its bearing (degrees from north toward east) and height, and derive what depends on it. */
   setSun(azimuthDeg: number, elevationDeg: number, colour: Rgb = [1, 0.955, 0.88], strength = 4.1): void {

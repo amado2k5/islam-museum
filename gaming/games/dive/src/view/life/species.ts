@@ -44,6 +44,8 @@ export interface FishSpecies {
   rough: number;
   relief: number;
   shadow: boolean;
+  /** an organ that gives its own light: where it is on the body (as the eye is given), its half length and half height, its colour and strength */
+  glow?: { t: number; y: number; long: number; high: number; colour: [number, number, number]; strength: number };
 }
 
 const rag = noise2(77);
@@ -909,6 +911,87 @@ const BARRACUDA_PAINT: Painter = {
 };
 
 // ---------------------------------------------------------------------------------------------------------------
+// Fishes for the two ends of the water (19 December 2026): one for the pitch dark of the deepest slope, one for the
+// bright skin of the sea under the boats.
+//
+// Red Sea flashlight fish, Photoblepharon steinitzi (Red Sea and western Indian Ocean): a small, deep-bodied,
+// charcoal-black fish with a pale line along the flank, and under each eye a bean-shaped organ that gives a
+// blue-green light of its own. It keeps to caves by day and comes out in the dark; here it is out where the sea is
+// dark as night (life.ts). The light is drawn by the shader (`glow`).
+// Meant to follow the species as it is described, as the builder recalls it; no drawing or photograph is copied.
+const FLASHLIGHT_SHAPE: FishShape = {
+  top: [[0, 0.03], [0.06, 0.08], [0.16, 0.14], [0.3, 0.175], [0.46, 0.178], [0.62, 0.15], [0.8, 0.095], [0.93, 0.062], [1, 0.058]],
+  bottom: [[0, 0.025], [0.07, 0.075], [0.18, 0.13], [0.34, 0.165], [0.5, 0.16], [0.66, 0.125], [0.82, 0.078], [0.94, 0.056], [1, 0.054]],
+  width: [[0, 0.02], [0.1, 0.06], [0.3, 0.08], [0.5, 0.072], [0.75, 0.042], [1, 0.018]],
+  mouthY: 0.0,
+  nose: 0.1,
+  section: 1.05,
+  eye: { t: 0.15, y: 0.05, r: 0.058 },
+  dorsal: { t0: 0.34, t1: 0.86, h: [[0, 0.03], [0.08, 0.1], [0.3, 0.06], [0.42, 0.03], [0.52, 0.12], [0.8, 0.09], [1, 0.02]], rake: 0.4, spines: 4, spineEnd: 0.35, rays: 16 },
+  anal: { t0: 0.62, t1: 0.86, h: [[0, 0.04], [0.25, 0.11], [0.7, 0.09], [1, 0.02]], rake: 0.45, spines: 2, spineEnd: 0.15, rays: 10 },
+  caudal: { shape: "forked", mid: 0.13, lobe: 0.36, spread: 0.6, rays: 17 },
+  pectoral: { t: 0.3, y: -0.02, base: 0.06, len: 0.2, shape: "pointed", rest: 0.4, tilt: 0.25, fan: 0.7, rays: 15 },
+  pelvic: { t: 0.33, y: 0, base: 0.03, len: 0.14, shape: "pointed", rest: 0.45, tilt: 0, fan: 0.6, rays: 6 },
+  gill: 0.27,
+};
+const FLASHLIGHT_PAINT: Painter = {
+  scale: 0.02,
+  scaleShow: 0.35,
+  iris: [0.08, 0.08, 0.1],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    let c: [number, number, number] = mixc([0.07, 0.07, 0.09], [0.13, 0.13, 0.16], smooth(0.2, -0.8, rel));
+    // the pale line of pored scales along the flank, and a pale spot at the top of the gill cover
+    c = mixc(c, [0.62, 0.66, 0.7], (1 - smooth(0.03, 0.07, Math.abs(rel - 0.18 + 0.25 * (t - 0.3)))) * smooth(0.26, 0.32, t) * (1 - smooth(0.9, 0.96, t)) * 0.8);
+    return [c[0], c[1], c[2], 0.25];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = mixc([0.06, 0.06, 0.08], [0.16, 0.17, 0.2], v);
+    if (tile === 0 || tile === 1) c = mixc(c, [0.5, 0.55, 0.6], smooth(0.9, 1, v) * 0.6);
+    c = shade(c, 1 - 0.12 * finRayLine(FLASHLIGHT_SHAPE, tile, u));
+    return [c[0], c[1], c[2], 1];
+  },
+};
+
+// Red Sea houndfish, Tylosurus choram (Red Sea and the Gulf of Oman): a needlefish, very long and thin, green on
+// the back and silver below, both jaws drawn out into a long beak, the back and anal fins set far back by the
+// forked tail. It lives in small companies in the top metre of the sea, just under the waves.
+// Meant to follow the species as it is described, as the builder recalls it; no drawing or photograph is copied.
+const NEEDLE_SHAPE: FishShape = {
+  top: [[0, 0.003], [0.12, 0.006], [0.24, 0.018], [0.32, 0.028], [0.5, 0.031], [0.7, 0.029], [0.86, 0.02], [0.95, 0.014], [1, 0.014]],
+  bottom: [[0, 0.003], [0.12, 0.006], [0.24, 0.02], [0.34, 0.03], [0.55, 0.031], [0.72, 0.027], [0.88, 0.018], [1, 0.013]],
+  width: [[0, 0.003], [0.2, 0.01], [0.32, 0.024], [0.6, 0.026], [0.85, 0.016], [1, 0.007]],
+  mouthY: 0.0,
+  nose: 0.27,
+  section: 0.95,
+  eye: { t: 0.275, y: 0.006, r: 0.013 },
+  dorsal: { t0: 0.72, t1: 0.9, h: [[0, 0.0], [0.15, 0.055], [0.5, 0.025], [1, 0.012]], rake: 0.7, spines: 2, spineEnd: 0.1, rays: 20 },
+  anal: { t0: 0.72, t1: 0.9, h: [[0, 0.0], [0.15, 0.055], [0.5, 0.025], [1, 0.012]], rake: 0.7, spines: 2, spineEnd: 0.1, rays: 19 },
+  caudal: { shape: "forked", mid: 0.05, lobe: 0.12, spread: 0.55, rays: 15 },
+  pectoral: { t: 0.36, y: 0.004, base: 0.014, len: 0.06, shape: "pointed", rest: 0.25, tilt: 0.3, fan: 0.5, rays: 13 },
+  pelvic: { t: 0.6, y: 0, base: 0.01, len: 0.04, shape: "pointed", rest: 0.3, tilt: 0, fan: 0.5, rays: 6 },
+  gill: 0.33,
+};
+const NEEDLE_PAINT: Painter = {
+  scale: 0.004,
+  scaleShow: 0.1,
+  iris: [0.9, 0.88, 0.7],
+  body(t, y, _v, o) {
+    const rel = (y - o.c(t)) / (y > o.c(t) ? o.up(t) : o.down(t));
+    // silver below, a blue line along the flank, blue-green on the back
+    let c = mixc([0.95, 0.96, 0.97], [0.55, 0.72, 0.8], smooth(-0.1, 0.4, rel));
+    c = mixc(c, [0.12, 0.42, 0.4], smooth(0.4, 0.95, rel));
+    c = mixc(c, [0.16, 0.3, 0.5], (1 - smooth(0.05, 0.14, Math.abs(rel - 0.22))) * 0.6 * smooth(0.3, 0.36, t));
+    return [c[0], c[1], c[2], 0.85 - 0.4 * smooth(0.3, 1, rel)];
+  },
+  fin(tile, u, v) {
+    let c: [number, number, number] = tile === 2 ? [0.16, 0.26, 0.3] : mixc([0.3, 0.4, 0.42], [0.6, 0.68, 0.7], v);
+    c = shade(c, 1 - 0.1 * finRayLine(NEEDLE_SHAPE, tile, u));
+    return [c[0], c[1], c[2], 1];
+  },
+};
+
+// ---------------------------------------------------------------------------------------------------------------
 const CARANGIFORM: Swim = { env: [0.02, -0.06, 0.16], wave: 1.05, beat0: 2.2, beatPerSpeed: 1.35, pec: 0.25, pecBeat0: 2.2, pecPerSpeed: 0.6, bodyShare: 1 };
 
 export const FISH: Record<string, FishSpecies> = {
@@ -926,5 +1009,7 @@ export const FISH: Record<string, FishSpecies> = {
   banner: { key: "banner", name: "Red Sea bannerfish (Heniochus intermedius)", length: 0.18, shape: BANNER_SHAPE, paint: BANNER_PAINT, variants: 1, swim: { env: [0.006, -0.01, 0.06], wave: 1.2, beat0: 1.6, beatPerSpeed: 1.2, pec: 0.65, pecBeat0: 3.2, pecPerSpeed: 1.2, bodyShare: 0.4 }, cruise: 0.22, burst: 1, shy: 2.2, turn: 3.2, rough: 0.42, relief: 0.4, shadow: false },
   bigeye: { key: "bigeye", name: "crescent-tail bigeye (Priacanthus hamrur)", length: 0.28, shape: BIGEYE_SHAPE, paint: BIGEYE_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 1.4, pec: 0.4, pecBeat0: 1.6 }, cruise: 0.25, burst: 1.5, shy: 1.8, turn: 3, rough: 0.4, relief: 0.4, shadow: false },
   barracuda: { key: "barracuda", name: "blackfin barracuda (Sphyraena qenie)", length: 0.85, shape: BARRACUDA_SHAPE, paint: BARRACUDA_PAINT, variants: 1, swim: { ...CARANGIFORM, env: [0.012, -0.04, 0.11], beat0: 1.1, beatPerSpeed: 1.1, pec: 0.1 }, cruise: 0.5, burst: 3.5, shy: 3.5, turn: 1.6, rough: 0.28, relief: 0.15, shadow: true },
+  flashlight: { key: "flashlight", name: "Red Sea flashlight fish (Photoblepharon steinitzi)", length: 0.1, shape: FLASHLIGHT_SHAPE, paint: FLASHLIGHT_PAINT, variants: 1, swim: { ...CARANGIFORM, beat0: 2.6, pec: 0.45 }, cruise: 0.25, burst: 1.6, shy: 1.6, turn: 3.2, rough: 0.5, relief: 0.3, shadow: false, glow: { t: 0.165, y: -0.035, long: 0.06, high: 0.022, colour: [0.55, 1, 0.9], strength: 1.4 } },
+  needle: { key: "needle", name: "Red Sea houndfish (Tylosurus choram)", length: 0.7, shape: NEEDLE_SHAPE, paint: NEEDLE_PAINT, variants: 1, swim: { ...CARANGIFORM, env: [0.01, -0.03, 0.09], beat0: 1.6, beatPerSpeed: 1.2, pec: 0.1 }, cruise: 0.6, burst: 4, shy: 3, turn: 1.8, rough: 0.26, relief: 0.1, shadow: true },
   napoleon: { key: "napoleon", name: "humphead wrasse (Cheilinus undulatus)", length: 1.2, shape: NAPOLEON_SHAPE, paint: NAPOLEON_PAINT, variants: 1, swim: { env: [0.005, -0.01, 0.07], wave: 1.25, beat0: 0.55, beatPerSpeed: 0.9, pec: 0.8, pecBeat0: 0.9, pecPerSpeed: 1.1, bodyShare: 0.35 }, cruise: 0.45, burst: 1.6, shy: 3.5, turn: 0.9, rough: 0.45, relief: 1, shadow: true },
 };

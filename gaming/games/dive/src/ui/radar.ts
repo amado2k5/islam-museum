@@ -23,7 +23,7 @@ export interface Place {
   /** metres south */
   z: number;
   /** how it is drawn on the chart: each kind of place has a mark and a colour of its own */
-  icon: "court" | "observatory" | "wheel" | "well" | "chamber" | "mill";
+  icon: "court" | "observatory" | "wheel" | "well" | "chamber" | "mill" | "tower";
 }
 
 /** metres from the dot to the rim */
@@ -193,7 +193,7 @@ export class Radar {
 }
 
 /** The colour of each kind of place on the chart: no two are alike, so that a mark is known at a glance. */
-export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3", wheel: "#ff6fa5", well: "#b08cff", chamber: "#7ddc5a", mill: "#ff8a4c" };
+export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3", wheel: "#ff6fa5", well: "#b08cff", chamber: "#7ddc5a", mill: "#ff8a4c", tower: "#ffe066" };
 
 /**
  * The observatory's mark, in turquoise: the instrument it is known by, a sixth of a circle with its two radii,
@@ -368,5 +368,32 @@ function mill(g: CanvasRenderingContext2D, x: number, y: number, scale: number):
   g.restore();
 }
 
+/** The light tower's mark, in pale yellow: a tower of three stages, each narrower than the last, with rays from its top. */
+function tower(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
+  g.save();
+  g.translate(x, y);
+  g.scale(scale, scale);
+  g.strokeStyle = COLOURS.tower;
+  g.fillStyle = COLOURS.tower;
+  g.lineWidth = 1.5;
+  g.lineJoin = "round";
+  g.lineCap = "round";
+  g.beginPath();
+  g.rect(-4, 1, 8, 6);
+  g.rect(-2.8, -3, 5.6, 4);
+  g.rect(-1.6, -5.6, 3.2, 2.6);
+  g.stroke();
+  g.beginPath();
+  g.arc(0, -7.4, 1.3, 0, Math.PI * 2);
+  g.fill();
+  g.lineWidth = 1.2;
+  g.beginPath();
+  for (const a of [-0.5, 0.5, Math.PI - 0.5, Math.PI + 0.5]) {
+    g.moveTo(Math.cos(a) * 3, -7.4 + Math.sin(a) * 3);
+    g.lineTo(Math.cos(a) * 6, -7.4 + Math.sin(a) * 6);
+  }
+  g.stroke();
+  g.restore();
+}
 /** How each kind of place is drawn. */
-const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory, wheel, well, chamber, mill };
+const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory, wheel, well, chamber, mill, tower };

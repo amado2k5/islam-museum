@@ -43,6 +43,10 @@ import { DarkChamber } from "./view/chamber/chamber";
 import { KEY as DARK_CHAMBER } from "./view/chamber/plan";
 import { WindMill } from "./view/mill/mill";
 import { KEY as MILL_OF_WINDS } from "./view/mill/plan";
+import { LightTower } from "./view/beacon/beacon";
+import { KEY as LIGHT_TOWER } from "./view/beacon/plan";
+import { seaDusk } from "./view/dusk";
+import { Boats } from "./view/boats/boats";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 import { startRoom } from "./room";
@@ -309,7 +313,22 @@ async function start(): Promise<void> {
     stage.scene.add(mill.group);
     reef.settle(mill.footings(world.seed));
   }
-  if (observatory || noria || well || chamber || mill) stage.dusk = (x, z) => Math.max(observatory?.dusk(x, z) ?? 0, noria?.dusk(x, z) ?? 0, well?.dusk(x, z) ?? 0, chamber?.dusk(x, z) ?? 0, mill?.dusk(x, z) ?? 0);
+  // ---- the seventh place: the Light Tower, DIVE's own after the lighthouse of Alexandria as al-Idrisi described
+  // it, on a terrace to the west-south-west, the deepest place of all, in the pitch dark (view/beacon/;
+  // ?tower=off leaves the slope bare)
+  const towerAt = query.get("tower") !== "off" ? world.signatures.find((s) => s.key === LIGHT_TOWER) : undefined;
+  const tower = towerAt ? new LightTower(terrain, stage.medium, { x: towerAt.p[0], z: towerAt.p[2] }, world.seed, stage.eye) : undefined;
+  if (tower) {
+    stage.scene.add(tower.group);
+    reef.settle(tower.footings(world.seed));
+  }
+  // ---- the sailing boats on the surface, with nobody in them: the museum's own, with its mark on their sails and
+  // its addresses on their sides (view/boats/; ?boats=off leaves the surface bare)
+  const boats = query.get("boats") !== "off" ? new Boats(world.seed, { x: ARRIVAL.x, z: ARRIVAL.z }, { boat_volunteer: t.boat_volunteer ?? "", boat_history: t.boat_history ?? "", boat_shop: t.boat_shop ?? "" }, getComputedStyle(document.body).fontFamily || "sans-serif", lang === "ar" || lang === "ur") : undefined;
+  if (boats) stage.scene.add(boats.group);
+  // the dusk: the sea's own by depth (dusk.ts), or a place's where that is deeper (?dusk=off leaves the sea's out)
+  const deepDusk = query.get("dusk") !== "off";
+  stage.dusk = (x, z, y) => Math.max(deepDusk ? seaDusk(-y) : 0, observatory?.dusk(x, z) ?? 0, noria?.dusk(x, z) ?? 0, well?.dusk(x, z) ?? 0, chamber?.dusk(x, z) ?? 0, mill?.dusk(x, z) ?? 0, tower?.dusk(x, z, y) ?? 0);
   // ---- the words: the museum's records where the diver meets them, and the few controls there are so far
   // (?hud=off leaves the sea alone, for photographs of it)
   const hud = document.getElementById("hud")!;
@@ -319,7 +338,7 @@ async function start(): Promise<void> {
   const store = new Store(DATA, world, index);
   await store.setLang(lang);
   // (a card opens only for a record this ocean holds: a place whose record was not compiled has no card)
-  const cards = [...(court?.plaques() ?? []), ...(observatory?.plaques() ?? []), ...(noria?.plaques() ?? []), ...(well?.plaques() ?? []), ...(chamber?.plaques() ?? []), ...(mill?.plaques() ?? [])].filter((p) => store.no(p.id) >= 0);
+  const cards = [...(court?.plaques() ?? []), ...(observatory?.plaques() ?? []), ...(noria?.plaques() ?? []), ...(well?.plaques() ?? []), ...(chamber?.plaques() ?? []), ...(mill?.plaques() ?? []), ...(tower?.plaques() ?? [])].filter((p) => store.no(p.id) >= 0);
   const plaques = cards.length && withHud ? new Plaques(store, hud, live, t, cards, canvas) : undefined;
   const sound = new Sound();
   const bar = document.createElement("div");
@@ -400,6 +419,7 @@ async function start(): Promise<void> {
     ...(wellAt ? [{ key: "well", name: t.radar_well ?? "", x: wellAt.p[0], z: wellAt.p[2], icon: "well" } as const] : []),
     ...(chamberAt ? [{ key: "chamber", name: t.radar_chamber ?? "", x: chamberAt.p[0], z: chamberAt.p[2], icon: "chamber" } as const] : []),
     ...(millAt ? [{ key: "mill", name: t.radar_mill ?? "", x: millAt.p[0], z: millAt.p[2], icon: "mill" } as const] : []),
+    ...(towerAt ? [{ key: "tower", name: t.radar_tower ?? "", x: towerAt.p[0], z: towerAt.p[2], icon: "tower" } as const] : []),
   ];
   const radar = withHud && places.length && query.get("radar") !== "off" ? new Radar(t, places) : undefined;
   if (radar) {
@@ -529,10 +549,10 @@ async function start(): Promise<void> {
   // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
   // reef, the masonry of the court and the spans of the passage are solid to it.
   const diver = new Diver();
-  const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? []), ...(observatory?.solids() ?? []), ...(noria?.solids() ?? []), ...(well?.solids() ?? []), ...(chamber?.solids() ?? []), ...(mill?.solids() ?? [])];
+  const masonry = [...(court?.solids() ?? []), ...(hoard?.solids() ?? []), ...(observatory?.solids() ?? []), ...(noria?.solids() ?? []), ...(well?.solids() ?? []), ...(chamber?.solids() ?? []), ...(mill?.solids() ?? []), ...(tower?.solids() ?? []), ...(boats?.solids() ?? [])];
   const close: Solid[] = [];
   const waters: Waters = {
-    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, observatory?.floorAt(x, z) ?? -1e9, noria?.floorAt(x, z) ?? -1e9, well?.floorAt(x, z) ?? -1e9, chamber?.floorAt(x, z) ?? -1e9, mill?.floorAt(x, z) ?? -1e9, reef.floorAt(x, z)),
+    floor: (x, z) => Math.max(stage.floorAt(x, z), court?.floorAt(x, z) ?? -1e9, observatory?.floorAt(x, z) ?? -1e9, noria?.floorAt(x, z) ?? -1e9, well?.floorAt(x, z) ?? -1e9, chamber?.floorAt(x, z) ?? -1e9, mill?.floorAt(x, z) ?? -1e9, tower?.floorAt(x, z) ?? -1e9, reef.floorAt(x, z)),
     solids: () => close,
   };
   // the small animals of the bottom (view/life/seabed.ts): on the bare seabed and the old paving, never where a
@@ -660,7 +680,7 @@ async function start(): Promise<void> {
     place();
     const cp = Math.cos(pose.pitch);
     if (stage.lampState().lit !== lampShown) showLamp();
-    pace.time("court", () => { court?.update(stage.time, pose); observatory?.update(stage.time, pose); noria?.update(stage.time, pose); well?.update(stage.time, pose); chamber?.update(stage.time, pose); mill?.update(stage.time, pose); plaques?.update(pose); });
+    pace.time("court", () => { court?.update(stage.time, pose); observatory?.update(stage.time, pose); noria?.update(stage.time, pose); well?.update(stage.time, pose); chamber?.update(stage.time, pose); mill?.update(stage.time, pose); tower?.update(stage.time, pose); boats?.update(stage.time, (x, z) => stage.surfaceAt(x, z).y); plaques?.update(pose); });
     radar?.update(now, pose);
     if (sound.on) {
       sound.update({ x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
@@ -739,7 +759,7 @@ async function start(): Promise<void> {
       noria?.update(stage.time, pose);
       well?.update(stage.time, pose);
       chamber?.update(stage.time, pose);
-      mill?.update(stage.time, pose);
+      mill?.update(stage.time, pose); tower?.update(stage.time, pose); boats?.update(stage.time, (x, z) => stage.surfaceAt(x, z).y);
       plaques?.update(pose);
       life?.update(dt, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
       seabed?.update(dt, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
@@ -836,7 +856,7 @@ async function start(): Promise<void> {
       if (reset) { pace.reset(); return null; }
       return pace.report();
     },
-    info: () => ({ ...stage.info(), lang, boot: progress.times, help: help.open, plaque: plaques && plaques.shown >= 0 ? cards[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), seabed: seabed?.info() ?? null, court: court?.info() ?? null, observatory: observatory?.info() ?? null, noria: noria?.info() ?? null, well: well?.info() ?? null, chamber: chamber?.info() ?? null, mill: mill?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    info: () => ({ ...stage.info(), lang, boot: progress.times, help: help.open, plaque: plaques && plaques.shown >= 0 ? cards[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), seabed: seabed?.info() ?? null, court: court?.info() ?? null, observatory: observatory?.info() ?? null, noria: noria?.info() ?? null, well: well?.info() ?? null, chamber: chamber?.info() ?? null, mill: mill?.info() ?? null, tower: tower?.info() ?? null, boats: boats?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
   // ?diag on this machine's own address: the page's account of itself, for whoever is building it (it is not for
   // visitors, is not offered on the museum's host, and so is not written in the museum's languages)
