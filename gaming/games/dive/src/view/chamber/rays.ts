@@ -6,7 +6,8 @@
 //     wall, and a higher lamp a lower place. The picture on the wall is the row of lamps turned about.
 //   - A lamp has a size and so has the hole, so each light on the wall is a patch, not a point: wholly lit within
 //     `core` of its middle (every part of the lamp is seen from there through the hole), and fading to nothing at
-//     `edge` (no part of it is). This is the same geometry that gives a shadow its penumbra.
+//     `edge` (no part of it is). This is the same geometry that gives a shadow its penumbra. The hole is square
+//     and the lamp round, so the patch is a square with rounded corners (`share`).
 //   - The lights cross in the hole without mixing, and part again. Put anything opaque in the way of one lamp's
 //     light, before the hole or after it, and that lamp's patch alone goes dark (`lit`). In the hole itself every
 //     lamp's light is in the same place, and a body there darkens them all.
@@ -27,6 +28,20 @@ export function spot(lamp: P3, hole: P3, screenX: number): { y: number; z: numbe
 export const core = (a: number, s: number, t: number): number => Math.max(0, a * (1 + t) - s * t);
 /** The radius at which a patch has faded to nothing. */
 export const edge = (a: number, s: number, t: number): number => a * (1 + t) + s * t;
+
+/**
+ * How much of a lamp is seen through a square hole from a place on the wall `dy` up and `dz` along from the patch's
+ * middle, 0 to 1: all of it within the square of half-side `core`, none of it beyond `edge`, and between them by how
+ * far the place is outside that square (so the patch's corners are round, as the lamp is).
+ */
+export function share(dy: number, dz: number, a: number, s: number, t: number): number {
+  const c = core(a, s, t);
+  const out = Math.hypot(Math.max(Math.abs(dy) - c, 0), Math.max(Math.abs(dz) - c, 0));
+  const soft = edge(a, s, t) - c;
+  if (soft <= 0) return out <= 0 ? 1 : 0;
+  const u = Math.max(0, Math.min(1, out / soft));
+  return 1 - u * u * (3 - 2 * u);
+}
 
 /** How strong a lamp's light is after `far` metres of sea: thinned as the square of the distance and absorbed by the water. */
 export const strength = (far: number): number => Math.exp(-ABSORBED * far) / (far * far);
