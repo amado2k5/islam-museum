@@ -23,10 +23,6 @@
   That note stays on your device and is never sent anywhere.
 
 ### Fixed
-- The build check that makes sure the homepage links to the "Curious about Islam" door from its header, its main
-  content and its footer passes again. Since the redesign the homepage's footer is its resource directory, which
-  the check did not recognise, so every pull request failed at that step. The check now reads that block; it still
-  fails if the link is missing.
 - The short description on each "featured" card in the homepage's wings is easier to read. Its grey text on the
   tinted card measured between 4.2 and 4.5 to 1, under the 4.5 to 1 that small text needs; it is now 5.6 to 1 or
   better, in every language.

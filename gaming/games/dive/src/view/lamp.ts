@@ -24,9 +24,9 @@ export const LAMP = {
   /** half the power the light falls with distance by (1 would be the inverse square) */
   power: 0.75,
   /** the bright middle: full inside the second angle, gone outside the first (degrees off the beam) */
-  spot: [25, 6] as const,
+  spot: [21, 4.5] as const,
   /** the dim round about the middle, as a share of it */
-  round: 0.3,
+  round: 0.2,
   /** how strongly a thing is lit (as the eye sees it, the exposure taken out) at which the eye begins to close */
   eye: 3.4,
   /** how bright the view may be on the whole (1 is white) before the eye closes further on it */

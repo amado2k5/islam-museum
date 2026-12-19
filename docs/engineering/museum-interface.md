@@ -125,10 +125,12 @@ existing order, links and source content.
 
 `#museum-directory` is a normal `div` within `main`, holding the original
 homepage modules in ordered scenes. Existing `#tour`, `#wings`, `#explore` and
-other historical anchors remain on their original content. The complete footer
-uses BaseLayout's after-main `directory` slot and remains a native contentinfo
-landmark. Its wrapper has a class, not another `museum-footer` ID. Do not put the
-footer inside `main` or duplicate its ID.
+other historical anchors remain on their original content. The homepage has no
+`<footer>` landmark: `Landing.astro` renders `SiteFooter` with `home` inside the
+collapsible `#museum-journey-resources` disclosure, as
+`<nav id="museum-footer">`. Inner pages render it as `<footer>` from
+BaseLayout. Do not duplicate its ID. `checkIslamGuide` in
+`scripts/check-site.ts` looks for that homepage `nav`.
 
 Home wrappers also fill the screen with the same bounded logical gutters;
 the old 1100/1240/1440px wrapper caps must not reappear on ultrawide rooms.

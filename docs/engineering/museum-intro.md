@@ -147,9 +147,15 @@ stages), `field.js` (walking forward), `garden.js` (pulling back).
 Running the repository's own checks on the finished build turned up defects outside the intro. Each was fixed where
 it lives, in the same pull request, because the checks could not pass otherwise.
 
+One more was found and is not in this change: the build check that the homepage links to the "Curious about Islam"
+door from its footer did not recognise the redesigned homepage's footer (`<nav id="museum-footer">`), so the build
+job of every pull request stopped there and its later steps (the accessibility scan, the browser regressions,
+Lighthouse) did not run on the redesigned homepage. It was repaired on `main` on 19 December 2026 by a separate
+change (`fix(check-site): find the homepage footer links in the resource directory`), and this branch uses that
+repair. The three defects below came to light only once the job could run past that step.
+
 | Where | What was wrong | What changed |
 |---|---|---|
-| `scripts/check-site.ts` | The check that the homepage links to the "Curious about Islam" door from its header, main content and footer looked for a `<footer>` element. Since the redesign the homepage's footer is the resource directory, `<nav id="museum-footer">` (or `<footer id="museum-footer">`), so the check reported the link missing and the build job of every pull request stopped there. Later steps of that job (the accessibility scan, the browser regressions, Lighthouse) therefore did not run on the redesigned homepage. | The check reads the block with `id="museum-footer"`, matching its closing tag by depth. It still fails when the link is missing. |
 | `site/src/styles/family-landing.css` | On the "featured" card in each wing of the homepage, the summary (`.feat-s`) used the muted ink on a card tinted with the wing's colour: 4.2 to 4.5 to 1 in the light theme, under the 4.5 to 1 that small text needs. `npm run axe` reported it as five serious violations (English, French, Spanish, Turkish, Indonesian). | `.wing .feat .feat-s` mixes the muted ink toward the foreground (`color-mix(in srgb, var(--muted) 65%, var(--fg))`): 5.6 to 1 or better on every wing tint, and still quieter than the card's title. Checked in seven languages, light and dark. |
 | `site/src/styles/museum-sequence.css` | In French and Turkish the entrance's shortcut row and the onward cue beside it needed 13 to 20 px more than a 1280 px window gives. The cue dropped to a second line and the entrance was 2 px taller than one screen, which the browser regression `first_scene_search_ten_doors_and_onward_cue_fit_standard_desktop` reports. | The row's column gap is 1.3rem (it was 1.8rem). The entrance is 608 px tall in all seven languages at 1280 by 720. |
 | `MuseumArrival.astro`, `Landing.astro` | The replay link was first added to that same shortcut row. It fitted in Arabic, English and Urdu, and pushed the cue onto a second line in Spanish and Indonesian (and would have in French and Turkish). | The link moved under the search field, where a third small link fits on one line at 1280 px in every language. Below about 1024 px that row wraps to two lines. |
