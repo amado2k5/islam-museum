@@ -29,6 +29,8 @@ export const BASE = { half: 3.6, y0: 0, y1: 9, wall: 1.0, room: 3.4 } as const;
 export const MID = { half: 2.7, y0: 9, y1: 16 } as const;
 export const TOP = { half: 1.8, y0: 16, y1: 20 } as const;
 export const LANTERN = { floor: 2.3, y0: 20, y1: 23.2, piers: 8, at: 1.75, pier: 0.34, cap: 1.4 } as const;
+/** Which of the lantern's piers has fallen (counted from the east toward the south). */
+export const FALLEN = 1;
 /** The walk round the foot of the eight-sided stage, on the square stage's top, with its low wall. */
 export const WALK = { wall: 0.9, thick: 0.35 } as const;
 /** The door to the room in the tower's foot, in its northern face: half its width, where its arch springs, how far apart the arch's two centres are. */
