@@ -57,6 +57,13 @@ html:is([lang="ar"],[lang="ur"]) .vps-entrance :is(.vp-nm,.vp-ln) { line-height:
 .arrival-shortcuts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.3rem; }
 .arrival-shortcuts > a { display: inline-flex; align-items: center; gap: .45rem; min-block-size: 44px; color: var(--link); font-size: .95rem; }
 .arrival-shortcuts .museum-art-credit { font-size: .75rem; }
+/* One line on a desktop, so the onward cue stays beside it: with Donate added, the French and Turkish rows pushed
+   the first screen past a 1280 x 720 window (19 December 2026). */
+@media (min-width: 1101px) {
+  .arrival-shortcuts { column-gap: .7rem; }
+  .arrival-shortcuts > a { font-size: .88rem; gap: .3rem; }
+  .arrival-shortcuts .museum-art-credit { font-size: .72rem; max-inline-size: 11rem; line-height: 1.25; }
+}
 @media (max-width: 760px) {
   .museum-scene { min-block-size: 0; padding-block: 1.25rem; }
   .museum-scene-entrance { padding-block-start: 0; }
