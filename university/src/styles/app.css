@@ -377,3 +377,9 @@ a.cite { display: inline-block; min-width: 1.5em; padding: 0 .35em; margin-inlin
 
 .xp-full-status { flex-basis: 100%; margin: 0; color: var(--ink-2); font-size: .85rem; }
 .xp-full-status:empty { display: none; }
+/* Course dots: 24px to tap (WCAG 2.5.8), 15px to see. */
+.year-dots { gap: 0; }
+.year-dots .dot { width: 24px; height: 24px; border: 0; background: transparent; position: relative; }
+.year-dots .dot::before { content: ""; position: absolute; inset: 4.5px; border-radius: 50%; border: 2.5px solid var(--st); }
+.year-dots .dot.done::before { background: var(--st); }
+.year-dots .dot.part::before { background: color-mix(in srgb, var(--st) 45%, transparent); }

@@ -70,7 +70,7 @@ function post(html) {
     const k = CALLOUTS[label.trim().toLowerCase()];
     return k ? `<blockquote class="callout callout-${k}"><p><strong class="callout-label">${label.trim()}</strong> ` : all;
   });
-  html = html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, "</table></div>");
+  html = html.replace(/<table>/g, '<div class="table-wrap" tabindex="0"><table>').replace(/<\/table>/g, "</table></div>");
   return wrapArabic(html);
 }
 export function md(text, ctx) { return post(marked.parse(cites(inlineQuran(String(text ?? "")), ctx))); }
@@ -134,7 +134,7 @@ function chainHtml(d, ctx) {
   return `<figure class="viz chain">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<ol>${d.links.map((l, i) => `<li><span class="ch-n">${i + 1}</span><span class="ch-l">${inline(l, ctx)}</span></li>`).join("")}</ol></figure>`;
 }
 function compareHtml(d, ctx) {
-  return `<figure class="viz compare">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<div class="table-wrap"><table><thead><tr><th></th>${d.columns.map((c) => `<th>${inline(c, ctx)}</th>`).join("")}</tr></thead><tbody>${d.rows.map((r) => `<tr><th scope="row">${inline(r.label ?? "", ctx)}</th>${r.cells.map((c) => `<td>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></figure>`;
+  return `<figure class="viz compare">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<div class="table-wrap" tabindex="0"><table><thead><tr><th></th>${d.columns.map((c) => `<th>${inline(c, ctx)}</th>`).join("")}</tr></thead><tbody>${d.rows.map((r) => `<tr><th scope="row">${inline(r.label ?? "", ctx)}</th>${r.cells.map((c) => `<td>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></figure>`;
 }
 
 /**
