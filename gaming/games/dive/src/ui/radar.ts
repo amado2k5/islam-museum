@@ -7,7 +7,7 @@
 // know to turn round; nearer than that it comes inside the rim, nearer the dot the nearer it is, and on the dot when
 // the diver is in it. Places come as a list, so that the court is the first of them and others are added as the
 // ocean gains them. The second, since 18 December 2026, is the Observatory of the Meridian: each kind of place has a
-// mark and a colour of its own (the court a gold horseshoe arch, the observatory a turquoise arc under a star, the wheel of waters a rose wheel of eight spokes, the well of measure a violet column cut in equal parts, the dark chamber two green rays that cross in a hole in a wall).
+// mark and a colour of its own (the court a gold horseshoe arch, the observatory a turquoise arc under a star, the wheel of waters a rose wheel of eight spokes, the well of measure a violet column cut in equal parts, the dark chamber two green rays that cross in a hole in a wall, the mill of the winds an orange wheel of six vanes behind half a wall).
 //
 // The chart is shown at every graphics level and by default; the graphics card has a box to hide it, and the choice
 // is not kept: a page loaded again shows it again. It is drawn on a small canvas of its own, at most twenty times a
@@ -23,7 +23,7 @@ export interface Place {
   /** metres south */
   z: number;
   /** how it is drawn on the chart: each kind of place has a mark and a colour of its own */
-  icon: "court" | "observatory" | "wheel" | "well" | "chamber";
+  icon: "court" | "observatory" | "wheel" | "well" | "chamber" | "mill";
 }
 
 /** metres from the dot to the rim */
@@ -193,7 +193,7 @@ export class Radar {
 }
 
 /** The colour of each kind of place on the chart: no two are alike, so that a mark is known at a glance. */
-export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3", wheel: "#ff6fa5", well: "#b08cff", chamber: "#7ddc5a" };
+export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3", wheel: "#ff6fa5", well: "#b08cff", chamber: "#7ddc5a", mill: "#ff8a4c" };
 
 /**
  * The observatory's mark, in turquoise: the instrument it is known by, a sixth of a circle with its two radii,
@@ -345,5 +345,28 @@ function chamber(g: CanvasRenderingContext2D, x: number, y: number, scale: numbe
   g.restore();
 }
 
+/** The mill of the winds' mark, in orange: six vanes about a shaft seen from above, and the half of a wall that shields one side. */
+function mill(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
+  g.save();
+  g.translate(x, y);
+  g.scale(scale, scale);
+  g.strokeStyle = COLOURS.mill;
+  g.lineCap = "round";
+  g.lineWidth = 1.6;
+  g.beginPath();
+  for (let k = 0; k < 6; k++) {
+    const a = (k / 6) * Math.PI * 2 + 0.3;
+    g.moveTo(Math.cos(a) * 1.6, -1 + Math.sin(a) * 1.6);
+    g.lineTo(Math.cos(a) * 6.6, -1 + Math.sin(a) * 6.6);
+  }
+  g.stroke();
+  g.lineWidth = 2.6;
+  g.beginPath();
+  g.moveTo(-8.5, 8);
+  g.lineTo(0.5, 8);
+  g.stroke();
+  g.restore();
+}
+
 /** How each kind of place is drawn. */
-const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory, wheel, well, chamber };
+const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory, wheel, well, chamber, mill };

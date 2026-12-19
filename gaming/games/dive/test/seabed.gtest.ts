@@ -3,7 +3,8 @@
 import { describe, expect, it } from "vitest";
 import { type Group, CURIOUS, DANCE, PARTING, behave, groupRandom, hunter, settle, turnHunters } from "../src/view/life/behave";
 import { outline } from "../src/view/life/fish";
-import { CELL, CLAM, CRAB, DENIZENS, HORSE, type Animal, type SeabedContext, clamGeometry, crabGeometry, denizens, horseGeometry, live, slope, standing, starGeometry, urchinGeometry } from "../src/view/life/seabed";
+import { CELL, CLAM, CRAB, DEEP, DENIZENS, EEL, HORSE, type Animal, type SeabedContext, clamGeometry, crabGeometry, denizens, eelGeometry, fanGeometry, horseGeometry, live, slope, standing, starGeometry, urchinGeometry } from "../src/view/life/seabed";
+import { UPSTREAM } from "../src/view/life/util";
 import { Pool } from "../src/view/life/sim";
 import { FISH } from "../src/view/life/species";
 import type { Eye } from "../src/view/life/types";
@@ -23,6 +24,13 @@ const all = (): Animal[] => {
   for (let i = -8; i < 8; i++) for (let j = -8; j < 8; j++) out.push(...denizens(ctx, i, j));
   return out;
 };
+/** The same bottom twenty-six metres lower: the deeper slope. */
+const low36: SeabedContext = { ...ctx, ground: (x, z) => ctx.ground(x, z) - 26 };
+const deep = (): Animal[] => {
+  const out: Animal[] = [];
+  for (let i = -8; i < 8; i++) for (let j = -8; j < 8; j++) out.push(...denizens(low36, i, j));
+  return out;
+};
 const rotate = (q: ArrayLike<number>, v: [number, number, number]): [number, number, number] => {
   const [x, y, z, w] = [q[0]!, q[1]!, q[2]!, q[3]!];
   const [vx, vy, vz] = v;
@@ -33,9 +41,93 @@ const rotate = (q: ArrayLike<number>, v: [number, number, number]): [number, num
 describe("the small animals of the bottom", () => {
   const animals = all();
 
-  it("are of five kinds, and every kind is found on a stretch of seabed", () => {
-    expect(DENIZENS).toEqual(["star", "urchin", "crab", "horse", "clam"]);
-    for (const kind of DENIZENS) expect(animals.filter((a) => a.kind === kind).length, kind).toBeGreaterThan(0);
+  it("are of seven kinds, and every kind is found on a stretch of seabed at its own depth", () => {
+    expect(DENIZENS).toEqual(["star", "urchin", "crab", "horse", "clam", "eel", "fan"]);
+    // ten metres down: the five of the reef's top, and neither of the deep slope's
+    for (const kind of DENIZENS) {
+      const found = animals.filter((a) => a.kind === kind).length;
+      if (kind === "eel" || kind === "fan") expect(found, kind).toBe(0);
+      else expect(found, kind).toBeGreaterThan(0);
+    }
+    // thirty-six metres down: the garden eels and the sea fans, and no clam or seahorse
+    const low = deep();
+    for (const kind of ["star", "urchin", "crab", "eel", "fan"] as const) expect(low.filter((a) => a.kind === kind).length, kind).toBeGreaterThan(0);
+    for (const kind of ["clam", "horse"] as const) expect(low.filter((a) => a.kind === kind).length, kind).toBe(0);
+    // and what lives at both depths lies in the same places at both
+    const lie = (list: Animal[]) => list.filter((a) => a.kind === "star" || a.kind === "urchin" || a.kind === "crab").map((a) => [a.kind, a.x, a.z, a.size]);
+    expect(lie(low)).toEqual(lie(animals));
+  });
+
+  it("keeps each to its depth: the line is where the clam and the eel change places", () => {
+    expect(DEEP.eel).toBeLessThanOrEqual(DEEP.clam);
+    expect(DEEP.fan).toBeGreaterThan(DEEP.eel);
+    const at = (y: number) => { const out: Animal[] = []; for (let i = -8; i < 8; i++) for (let j = -8; j < 8; j++) out.push(...denizens({ ...ctx, ground: () => y }, i, j)); return out; };
+    expect(at(DEEP.clam + 0.5).some((a) => a.kind === "clam")).toBe(true);
+    expect(at(DEEP.clam - 0.5).some((a) => a.kind === "clam")).toBe(false);
+    expect(at(DEEP.eel + 0.5).some((a) => a.kind === "eel")).toBe(false);
+    expect(at(DEEP.eel - 0.5).some((a) => a.kind === "eel")).toBe(true);
+    expect(at(DEEP.fan + 0.5).some((a) => a.kind === "fan")).toBe(false);
+    expect(at(DEEP.fan - 0.5).some((a) => a.kind === "fan")).toBe(true);
+    // no eel burrows in what was built
+    expect(at(-40).some((a) => a.kind === "eel")).toBe(true);
+    const paved: Animal[] = [];
+    for (let i = -8; i < 8; i++) for (let j = -8; j < 8; j++) paved.push(...denizens({ ...ctx, ground: () => -40, built: () => true }, i, j));
+    expect(paved.some((a) => a.kind === "eel")).toBe(false);
+    expect(paved.some((a) => a.kind === "fan")).toBe(true);
+  });
+
+  it("stands the garden eels in colonies, facing the current, and the sea fans across it", () => {
+    const low = deep();
+    const eels = low.filter((a) => a.kind === "eel");
+    expect(eels.length).toBeGreaterThan(40);
+    const up = Math.atan2(UPSTREAM.x, UPSTREAM.z);
+    for (const a of low.filter((x) => x.kind === "eel" || x.kind === "fan")) expect(Math.abs(a.yaw - up)).toBeLessThan(0.36);
+    for (const e of eels) {
+      expect(e.size).toBeGreaterThan(0.25);
+      expect(e.size).toBeLessThan(0.47);
+      // each has neighbours of its colony within a few metres
+      expect(eels.filter((o) => o !== e && Math.hypot(o.x - e.x, o.z - e.z) < 3.6).length).toBeGreaterThan(0);
+    }
+    for (const f of low.filter((a) => a.kind === "fan")) {
+      expect(f.size).toBeGreaterThan(0.34);
+      expect(f.size).toBeLessThan(0.86);
+      expect([0, 1, 2]).toContain(f.variant);
+    }
+  });
+
+  it("draws a garden eel down into the sand when the diver comes near, fast, and lets it rise slowly", () => {
+    const eel = { ...deep().find((a) => a.kind === "eel")! };
+    expect(eel.show).toBe(1);
+    const near: Eye = { x: eel.x + EEL.shy - 0.6, y: eel.y + 0.5, z: eel.z, fx: -1, fy: 0, fz: 0 };
+    for (let t = 0; t < 1; t += 1 / 30) live(eel, low36, 1 / 30, 50 + t, near);
+    expect(eel.show).toBeLessThan(0.12);
+    for (let t = 0; t < 1; t += 1 / 30) live(eel, low36, 1 / 30, 51 + t, far);
+    expect(eel.show).toBeLessThan(0.5);
+    for (let t = 0; t < 25; t += 1 / 30) live(eel, low36, 1 / 30, 52 + t, far);
+    expect(eel.show).toBeGreaterThan(0.95);
+    // it does not leave its burrow
+    expect([eel.x, eel.z]).toEqual([eel.hx, eel.hz]);
+  });
+
+  it("builds the eel as a thin body bent at the head and the fan as a flat tree of branches", () => {
+    const box = (g: { getAttribute(n: string): { count: number; getX(i: number): number; getY(i: number): number; getZ(i: number): number } }) => {
+      const p = g.getAttribute("position");
+      const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+      for (let i = 0; i < p.count; i++) [p.getX(i), p.getY(i), p.getZ(i)].forEach((v, k) => { lo[k] = Math.min(lo[k]!, v); hi[k] = Math.max(hi[k]!, v); });
+      return { lo, hi };
+    };
+    const eel = box(eelGeometry());
+    expect(eel.hi[1]!).toBeGreaterThan(0.9);
+    expect(eel.hi[1]!).toBeLessThan(1.0);
+    expect(eel.hi[0]! - eel.lo[0]!).toBeLessThan(0.07);
+    expect(eel.hi[2]!).toBeGreaterThan(0.28);
+    const fan = box(fanGeometry());
+    expect(fan.hi[1]!).toBeGreaterThan(0.7);
+    expect(fan.hi[1]!).toBeLessThan(1.15);
+    expect(fan.hi[0]! - fan.lo[0]!).toBeGreaterThan(0.6);
+    expect(fan.hi[2]! - fan.lo[2]!).toBeLessThan(0.08);
+    // the same fan every time
+    expect(Array.from(fanGeometry().getAttribute("position").array as Float32Array)).toEqual(Array.from(fanGeometry().getAttribute("position").array as Float32Array));
   });
 
   it("are the same at every visit", () => {

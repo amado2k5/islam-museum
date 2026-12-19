@@ -1,4 +1,5 @@
-// The small animals of the bottom: sea stars, long-spined urchins, reef crabs, seahorses and giant clams.
+// The small animals of the bottom: sea stars, long-spined urchins, reef crabs, seahorses and giant clams; and, on
+// the deeper slope, garden eels and sea fans.
 //
 // They do not swim about as the fishes do; each has a place on the seabed and a small life there, and each answers
 // the diver in its own way:
@@ -9,7 +10,13 @@
 //   horse    the seahorse hangs upright just over the bottom beside a rock, its back fin a blur; it drifts a little
 //            way along the rock and back, and turns its back on a diver and sinks toward the bottom;
 //   clam     the giant clam lies open with its coloured mantle spread to the light, shuts fast when a shadow
-//            comes over it, and opens again slowly.
+//            comes over it, and opens again slowly;
+//   eel      the garden eel stands out of its burrow in the deep sand with many others, facing the current and
+//            swaying in it; it draws down into the sand when a diver comes near, and rises again slowly;
+//   fan      the sea fan stands across the current on the deeper bottom and bends a little with it.
+//
+// Each keeps to its depth (`DEEP`, 19 December 2026): the clam needs the light and the seahorse the shallow weed,
+// so neither is found low on the slope; the garden eels and the sea fans begin where those leave off.
 //
 // Where they are is decided as the fishes' homes are: from a lattice of the seabed, seeded, so the same star lies
 // in the same place on every visit. They are made for the cells near the diver and let go when the diver is far.
@@ -20,13 +27,13 @@ import { Builder } from "./fish";
 import { Herd } from "./herd";
 import { inst, rotateQ } from "./shader";
 import type { Eye, Obstacle } from "./types";
-import { mixKey, seeded, smooth, wrapAngle } from "./util";
+import { UPSTREAM, mixKey, seeded, smooth, wrapAngle } from "./util";
 
 // (shader nodes are loosely typed here, as in the observatory: the arithmetic is checked by the pictures)
 type N = any; // eslint-disable-line @typescript-eslint/no-explicit-any
 
-export type Denizen = "star" | "urchin" | "crab" | "horse" | "clam";
-export const DENIZENS: readonly Denizen[] = ["star", "urchin", "crab", "horse", "clam"];
+export type Denizen = "star" | "urchin" | "crab" | "horse" | "clam" | "eel" | "fan";
+export const DENIZENS: readonly Denizen[] = ["star", "urchin", "crab", "horse", "clam", "eel", "fan"];
 
 /** The lattice: the side of a cell, metres. */
 export const CELL = 5;
@@ -34,9 +41,16 @@ export const CELL = 5;
 const REACH: Record<string, [number, number]> = { low: [14, 20], balanced: [20, 27] };
 const REACH_FULL: [number, number] = [26, 34];
 /** The most of each kind that may be drawn at once. */
-const ROOM: Record<Denizen, number> = { star: 64, urchin: 96, crab: 48, horse: 24, clam: 24 };
+const ROOM: Record<Denizen, number> = { star: 64, urchin: 96, crab: 48, horse: 24, clam: 24, eel: 160, fan: 36 };
 /** No small animal lives shallower than this (the swell breaks there), metres. */
 const SHALLOWEST = -2;
+/**
+ * The depths the small animals keep to, metres: no giant clam or seahorse lives deeper than its number, and no
+ * garden eel or sea fan shallower than its own.
+ */
+export const DEEP = { clam: -24, horse: -26, eel: -24, fan: -18 } as const;
+/** The garden eel: it draws down when the diver is nearer than `shy`, fast, to `least` of itself, and rises slowly. */
+export const EEL = { shy: 3.4, least: 0.05, sinking: 5, rising: 0.3 };
 
 /** The crab and the diver: it runs when the diver is nearer than `flee`, stands and threatens nearer than `stand`. */
 export const CRAB = { flee: 2.4, stand: 1.1, calm: 3.2, walk: 0.1, run: 0.5, range: 1.3 };
@@ -54,6 +68,8 @@ export interface SeabedContext {
   covered(x: number, z: number): boolean;
   /** the rocks within `r` metres of a place */
   obstacles(x: number, z: number, r: number): Obstacle[];
+  /** true where the bottom is what was built (paving, a terrace): no eel burrows there. Not given: all is sea bottom. */
+  built?(x: number, z: number): boolean;
 }
 
 /** One small animal: where it lives, what it is like, and the state of its small life. */
@@ -86,7 +102,7 @@ export interface Animal {
 // where they live
 
 function animal(kind: Denizen, x: number, z: number, y: number, size: number, variant: number, rnd: () => number): Animal {
-  return { kind, hx: x, hz: z, x, y, z, yaw: rnd() * Math.PI * 2, size, variant, seed: rnd(), tx: x, tz: z, mode: 0, timer: rnd() * 5, phase: rnd() * 6, gait: 0, show: kind === "clam" ? 1 : 0, rnd };
+  return { kind, hx: x, hz: z, x, y, z, yaw: rnd() * Math.PI * 2, size, variant, seed: rnd(), tx: x, tz: z, mode: 0, timer: rnd() * 5, phase: rnd() * 6, gait: 0, show: kind === "clam" || kind === "eel" ? 1 : 0, rnd };
 }
 
 /**
@@ -101,7 +117,12 @@ export function denizens(ctx: SeabedContext, i: number, j: number): Animal[] {
   const lie = (kind: Denizen, x: number, z: number, size: number, variant: number): void => {
     const y = ctx.ground(x, z);
     if (y > SHALLOWEST || ctx.covered(x, z) || slope(ctx, x, z)[1] < 0.8) return;
-    out.push(animal(kind, x, z, y, size, variant, seeded(mixKey(out.length + 1, key, 0x51))));
+    if (kind === "clam" && y < DEEP.clam) return;
+    if ((kind === "eel" && (y > DEEP.eel || ctx.built?.(x, z))) || (kind === "fan" && y > DEEP.fan)) return;
+    const a = animal(kind, x, z, y, size, variant, seeded(mixKey(out.length + 1, key, 0x51)));
+    // (an eel faces the current it feeds from; a fan stands across it)
+    if (kind === "eel" || kind === "fan") a.yaw = Math.atan2(UPSTREAM.x, UPSTREAM.z) + (a.rnd() - 0.5) * (kind === "eel" ? 0.5 : 0.7);
+    out.push(a);
   };
   // sea stars: one or two
   if (rnd() < 0.36) {
@@ -138,7 +159,7 @@ export function denizens(ctx: SeabedContext, i: number, j: number): Animal[] {
         const d = rock.r + 0.3;
         const x = rock.x + Math.cos(a) * d, z = rock.z + Math.sin(a) * d;
         const y = ctx.ground(x, z);
-        if (y > SHALLOWEST || ctx.covered(x, z)) continue;
+        if (y > SHALLOWEST || y < DEEP.horse || ctx.covered(x, z)) continue;
         const h = animal("horse", x, z, y, 0.1 + 0.07 * rnd(), Math.floor(rnd() * 3), seeded(mixKey(out.length + 1, key, 0x52)));
         // (the way out from the rock)
         h.tx = Math.cos(a);
@@ -146,6 +167,22 @@ export function denizens(ctx: SeabedContext, i: number, j: number): Animal[] {
         out.push(h);
       }
     }
+  }
+  // (the animals of the deeper slope draw after all the others, so that those stay as they were)
+  // garden eels: a colony on the deep sand, each in its own burrow
+  if (rnd() < 0.34) {
+    const [cx, cz] = spot();
+    const n = 5 + Math.floor(rnd() * 8);
+    for (let k = 0; k < n; k++) {
+      const a = rnd() * Math.PI * 2;
+      const d = 0.25 + 1.5 * Math.sqrt(rnd());
+      lie("eel", cx + Math.cos(a) * d, cz + Math.sin(a) * d, 0.26 + 0.2 * rnd(), 0);
+    }
+  }
+  // sea fans: one, two or three
+  if (rnd() < 0.3) {
+    const n = 1 + Math.floor(rnd() * 2.4);
+    for (let k = 0; k < n; k++) lie("fan", ...spot(), 0.35 + 0.5 * rnd(), Math.floor(rnd() * 3));
   }
   return out;
 }
@@ -182,6 +219,12 @@ const UP: [number, number, number] = [0, 1, 0];
 export function live(a: Animal, ctx: SeabedContext, dt: number, time: number, eye: Eye): void {
   const ex = eye.x - a.x, ey = eye.y - a.y, ez = eye.z - a.z;
   const d = Math.hypot(ex, ey, ez);
+  if (a.kind === "fan") return;
+  if (a.kind === "eel") {
+    const want = d < EEL.shy ? EEL.least : 1;
+    a.show += (want - a.show) * Math.min(1, dt * (want < a.show ? EEL.sinking : EEL.rising));
+    return;
+  }
   if (a.kind === "clam") {
     const want = d < CLAM.shut ? CLAM.least : 1;
     a.show += (want - a.show) * Math.min(1, dt * (want < a.show ? CLAM.closing : CLAM.opening));
@@ -443,6 +486,33 @@ export function horseGeometry(): THREE.BufferGeometry {
   return b.geometry();
 }
 
+/** A garden eel standing out of the sand, its head bent to the current: its measure is its length above the sand. */
+export function eelGeometry(): THREE.BufferGeometry {
+  const b = new Builder();
+  const r = 0.024;
+  tube(b, [[0, -0.04, 0, r], [0, 0.2, 0, r], [0, 0.45, 0.01, r], [0, 0.66, 0.045, r], [0, 0.82, 0.11, r * 1.05], [0, 0.9, 0.19, r * 1.2], [0, 0.92, 0.26, r * 1.05], [0, 0.915, 0.31, 0.006]], 7, BODY, 0);
+  return b.geometry();
+}
+
+/**
+ * A sea fan: branches that fork again and again in one plane, across the current. Its measure is its height. The
+ * `out` of each point is its height in the fan (so the shader bends the top more than the foot).
+ */
+export function fanGeometry(seed = 11): THREE.BufferGeometry {
+  const b = new Builder();
+  const rnd = seeded(seed);
+  const grow = (x: number, y: number, ang: number, len: number, r: number, depth: number): void => {
+    const [x1, y1] = [x + Math.sin(ang) * len, y + Math.cos(ang) * len];
+    const bow = (rnd() - 0.5) * len * 0.16;
+    tube(b, [[x, y, 0, r], [(x + x1) / 2 + Math.cos(ang) * bow, (y + y1) / 2 - Math.sin(ang) * bow, 0, r * 0.85], [x1, y1, 0, r * 0.7]], depth < 2 ? 5 : 4, BODY, 0, Math.max(0, y), Math.max(0, y1));
+    if (depth >= 4) return;
+    const turns = depth < 2 ? [-0.55, 0, 0.55] : [-0.4, 0.4];
+    for (const t of turns) grow(x1, y1, ang + t + (rnd() - 0.5) * 0.3, len * (0.62 + 0.2 * rnd()), r * 0.7, depth + 1);
+  };
+  grow(0, -0.03, 0, 0.3, 0.03, 0);
+  return b.geometry();
+}
+
 /** A giant clam: two fluted valves standing on their hinge, the mantle between their lips. Its measure is its length. */
 export function clamGeometry(): THREE.BufferGeometry {
   const b = new Builder();
@@ -633,6 +703,41 @@ export function clamMaterial(): THREE.MeshStandardNodeMaterial {
   );
 }
 
+export function eelMaterial(): THREE.MeshStandardNodeMaterial {
+  return material(
+    (p, fin, _pivot, _hinge, ia) => {
+      // it sways more the higher up its body, and when it draws down the whole of it sinks into the sand
+      const sway = fin.y.mul(fin.y);
+      const x = p.x.add(sin(ia.x.add(fin.y.mul(3.2))).mul(0.07).mul(sway));
+      const z = p.z.add(sin(ia.x.mul(0.7).add(fin.y.mul(2.1))).mul(0.05).mul(sway));
+      return vec3(x, p.y.sub(float(1).sub(ia.y).mul(0.97)), z);
+    },
+    (_fin, _il) => {
+      const g = positionGeometry as N;
+      // pale, closely spotted dark, with a dark eye
+      const spots = smoothstep(0.2, 0.42, mx_noise_float(vec3(g.x.mul(90), g.y.mul(30), g.z.mul(90))));
+      let colour: N = mix(vec3(0.8, 0.76, 0.62), vec3(0.2, 0.16, 0.12), spots.mul(0.85));
+      const eyeAt = vec3(abs(g.x), g.y, g.z).sub(vec3(0.026, 0.925, 0.24)).length();
+      colour = mix(colour, vec3(0.02, 0.02, 0.02), float(1).sub(smoothstep(0.012, 0.018, eyeAt)));
+      return { colour, rough: float(0.5) };
+    },
+  );
+}
+
+export function fanMaterial(): THREE.MeshStandardNodeMaterial {
+  return material(
+    // the whole fan leans to and fro with the water, its top the most
+    (p, fin, _pivot, _hinge, ia) => vec3(p.x.add(sin(ia.x.mul(0.5)).mul(0.015).mul(fin.y)), p.y, p.z.add(sin(ia.x.mul(0.6).add(p.x.mul(3))).mul(0.06).mul(fin.y).mul(fin.y))),
+    (_fin, il) => {
+      const g = positionGeometry as N;
+      // red, orange or violet, with the pale specks of its polyps
+      const base = pick(il.x, vec3(0.72, 0.1, 0.12), vec3(0.95, 0.5, 0.1), vec3(0.5, 0.22, 0.62));
+      const polyps = smoothstep(0.3, 0.5, mx_noise_float(g.mul(70)));
+      return { colour: mix(base, vec3(0.95, 0.9, 0.82), polyps.mul(0.4)), rough: float(0.8) };
+    },
+  );
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 
 const MAKERS: Record<Denizen, { geometry: () => THREE.BufferGeometry; material: () => THREE.Material }> = {
@@ -641,6 +746,8 @@ const MAKERS: Record<Denizen, { geometry: () => THREE.BufferGeometry; material: 
   crab: { geometry: crabGeometry, material: crabMaterial },
   horse: { geometry: horseGeometry, material: horseMaterial },
   clam: { geometry: clamGeometry, material: clamMaterial },
+  eel: { geometry: eelGeometry, material: eelMaterial },
+  fan: { geometry: () => fanGeometry(), material: fanMaterial },
 };
 
 export class Seabed {
@@ -695,10 +802,10 @@ export class Seabed {
         // behind the diver, or too far to be seen at its size: not drawn
         if (d > 2 && (dx * eye.fx + dy * eye.fy + dz * eye.fz) / d < 0.35) continue;
         if (d > this.drop) continue;
-        standing(a.yaw, a.kind === "horse" ? UP : slope(this.ctx, a.x, a.z), q);
+        standing(a.yaw, a.kind === "horse" || a.kind === "eel" || a.kind === "fan" ? UP : slope(this.ctx, a.x, a.z), q);
         ip[0] = a.x; ip[1] = a.y; ip[2] = a.z; ip[3] = a.size;
         ia[0] = a.kind === "crab" ? a.phase : a.kind === "horse" ? time * 16 + a.seed * 50 : time * (a.kind === "star" ? 0.5 : 1.1) + a.seed * 30;
-        ia[1] = a.kind === "clam" ? a.show : a.kind === "horse" ? time * 1.1 + a.seed * 9 : a.gait;
+        ia[1] = a.kind === "clam" || a.kind === "eel" ? a.show : a.kind === "horse" ? time * 1.1 + a.seed * 9 : a.gait;
         ia[2] = a.kind === "crab" ? a.show : 0;
         ia[3] = 0;
         il[0] = a.variant; il[1] = 0.88 + 0.24 * a.seed; il[2] = 0; il[3] = 0;

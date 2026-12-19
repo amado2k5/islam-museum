@@ -31,6 +31,11 @@ const falloffNode = (d: F): F => pow(float(LAMP.far ** 2 + LAMP.knee ** 2).div(d
 const beamNode = (cos: F): F => smoothstep(Math.cos((LAMP.spot[0] * Math.PI) / 180), Math.cos((LAMP.spot[1] * Math.PI) / 180), cos).mul(1 - LAMP.round).add(LAMP.round) as unknown as F;
 /** how much less the eye opens in the deepest of a dim place (`Stage.dusk`) */
 export const DUSK = 0.45;
+/** A place may ask for more than a whole dusk (the Mill of the Winds, the deepest, does): up to this much, and the eye never shuts further than `DUSK_LEAST` of what it would be. */
+export const DUSK_MOST = 2;
+export const DUSK_LEAST = 0.14;
+/** How far the eye opens in a dusk of `d`, as a share of what the depth alone would give. */
+export const duskEye = (d: number): number => Math.max(DUSK_LEAST, 1 - DUSK * d);
 /** steps of the march along the lamp's beam in the water */
 const LAMP_STEPS = 10;
 const LAMP_AT = vec3(LAMP.at[0], LAMP.at[1], LAMP.at[2]);
@@ -643,8 +648,8 @@ export class Stage {
     this.shaftsOn.value = depth > -0.5 && depth < 95 ? 1 : 0;
     const floorDepth = here.y - this.terrain.height(cam.position.x, cam.position.z);
     // (in a dim place the eye is let open less than the light there asks: the place is seen to be dim)
-    this.duskNow = this.held === null && this.dusk ? Math.min(1, Math.max(0, this.dusk(cam.position.x, cam.position.z))) : 0;
-    const target = this.held ?? this.exposureAt(depth, floorDepth) * (1 - DUSK * this.duskNow);
+    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(cam.position.x, cam.position.z))) : 0;
+    const target = this.held ?? this.exposureAt(depth, floorDepth) * duskEye(this.duskNow);
     const bal = this.held === null ? this.balanceAt(depth, floorDepth) : ([1, 1, 1] as const);
     // eased like the exposure, so the colour of the sea does not jump as the floor falls away under the diver
     const ease = this.settled ? Math.min(1, dt * 1.6) : 1;
@@ -746,8 +751,8 @@ export class Stage {
   settle(): void {
     const here = this.surfaceAt(this.camera.position.x, this.camera.position.z);
     this.settled = false;
-    this.duskNow = this.held === null && this.dusk ? Math.min(1, Math.max(0, this.dusk(this.camera.position.x, this.camera.position.z))) : 0;
-    this.exposureNow = (this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z))) * (this.held === null ? 1 - DUSK * this.duskNow : 1);
+    this.duskNow = this.held === null && this.dusk ? Math.min(DUSK_MOST, Math.max(0, this.dusk(this.camera.position.x, this.camera.position.z))) : 0;
+    this.exposureNow = (this.held ?? this.exposureAt(here.y - this.camera.position.y, here.y - this.terrain.height(this.camera.position.x, this.camera.position.z))) * (this.held === null ? duskEye(this.duskNow) : 1);
     this.band.value = 0.1 * Math.min(1, Math.max(0, (here.y - this.camera.position.y - 40) / 60));
     this.adapt();
   }

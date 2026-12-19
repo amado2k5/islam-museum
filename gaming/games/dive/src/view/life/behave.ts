@@ -390,7 +390,9 @@ function school(g: Group, dt: number, time: number, eye: Eye): void {
   let ux = nx - lx, uz = nz - lz;
   const ul = Math.hypot(ux, uz) || 1;
   ux /= ul; uz /= ul;
-  const sepR = 0.34, aliR = 1.2, cohR = 2.2;
+  // (a school of long fish keeps wider: the distances are the fusilier's, grown with the fish)
+  const big = Math.max(1, sp.length / 0.3);
+  const sepR = 0.34 * big, aliR = 1.2 * big, cohR = 2.2 * big;
   // fear spreads: a fish that sees another bolt bolts too
   for (const i of ms) p.fear[i] = Math.max(0, p.fear[i]! - dt * 0.7);
   for (let k = 0; k < ms.length; k++) {
