@@ -92,8 +92,22 @@ export function checkIslamGuide(dist: string, sitemapHas: (text: string) => bool
     const home = read(`/${lang}/`);
     if (!sitemapHas(`<loc>${host}${path}</loc>`)) errors.push(`missing sitemap entry for ${path}`);
     const gate = `/${lang}/for/curious/`;
+    // Since the redesign the homepage's footer is its resource directory, a <nav id="museum-footer"> (SiteFooter.astro,
+    // `home`); inner pages keep a <footer> with the same id. Either way the door must be linked from that block.
+    const foot = /<(footer|nav)\b[^>]*\bid="museum-footer"/.exec(home);
+    const footer = (() => {
+      if (!foot) return undefined;
+      const edge = new RegExp(`<(/?)${foot[1]}\\b`, "g");
+      edge.lastIndex = foot.index;
+      for (let depth = 0, m = edge.exec(home); m; m = edge.exec(home)) {
+        depth += m[1] ? -1 : 1;
+        if (!depth) return home.slice(foot.index, m.index);
+      }
+      return undefined;
+    })();
     for (const tag of ["header", "main", "footer"]) {
-      const section = home.match(new RegExp(`<${tag}\\b[\\s\\S]*?</${tag}>`))?.[0];
+      const section = tag === "footer" ? footer
+        : home.match(new RegExp(`<${tag}\\b[\\s\\S]*?</${tag}>`))?.[0];
       const entry = tag === "main" ? section?.split('id="viewpoints"')[0] : section;
       if (!entry?.includes(`href="${gate}"`)) errors.push(`homepage ${tag} missing link to ${gate}`);
     }

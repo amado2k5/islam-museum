@@ -1,0 +1,15 @@
+---
+// The homepage scrolling intros (docs/engineering/museum-intro.md). Homepage only, so nothing here reaches any other page:
+// the first-paint rules, the words for this language, and the small script that decides before first paint whether this
+// visit plays an intro and which one. The stage and the scenes are plain files under /shell/intro/, fetched only when one plays.
+import head from "../lib/museum-intro-head.js?raw";
+import { introData, introHead, scenesFromGlob, INTRO_CSS } from "../lib/museum-intro";
+import { ui, NUM_LOCALE, type Lang } from "../lib/i18n";
+const { lang } = Astro.props as { lang: Lang };
+const scenes = scenesFromGlob(import.meta.glob("../data/intro/*.json", { eager: true, import: "default" }));
+const data = JSON.stringify(introData(lang, ui(lang), NUM_LOCALE[lang], scenes)).replace(/</g, "\\u003c");
+const script = introHead(head, scenes).replace(/\n\s*\/\/[^\n]*/g, "").replace(/\n\s+/g, "\n").trim();
+---
+<style is:inline set:html={INTRO_CSS}></style>
+<script is:inline type="application/json" id="museum-intro-data" set:html={data}></script>
+<script is:inline set:html={script}></script>

@@ -16,6 +16,8 @@ import journeyCopy from "../data/museum-journey.json";
 import VisitDiscovery from "./VisitDiscovery.astro";
 import SiteFooter from "./SiteFooter.astro";
 import MuseumArtCredit from "./MuseumArtCredit.astro";
+import MuseumIntro from "./MuseumIntro.astro";
+import { introReplayLabel } from "../lib/museum-intro";
 import "../styles/museum-arrival.css";
 import "../styles/museum-sequence.css";
 import TodayCards from "./TodayCards.astro";
@@ -135,6 +137,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
 ---
 <BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]} home>
   <Fragment slot="head">
+    <MuseumIntro {lang} />
     <InlineStyles css={landingCss} />
     <DoorTransition />
   </Fragment>
@@ -146,6 +149,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <a href={shopForLang(lang)} rel="noopener">{T.nav.shop}<span class="flip" aria-hidden="true">→</span></a>
       <a href={`/${lang}/volunteer/`}>{T.museum.volunteer}<span class="flip" aria-hidden="true">→</span></a>
       <a href="#museum-discovery">{T.museum.discovery}<span aria-hidden="true">↓</span></a>
+      <a class="intro-replay" href={`/${lang}/?intro=play`} rel="nofollow">{introReplayLabel(lang)}<span aria-hidden="true">↻</span></a>
       <MuseumArtCredit {lang} />
     </nav>
   </MuseumScene>
