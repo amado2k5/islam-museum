@@ -397,3 +397,11 @@ Devin's schema needs arrive as `docs/requests/devin-*.md`. Unresolved references
 - 21 November 2026: the Arabic Language Browser («متصفح اللغة العربية لغة القرآن») is built at `/{lang}/arabiyya/` — 15 Qur'an verses, 77 detected passages, 114 curated records (22 new with prose in five languages, 92 tagged in place), 42 new source records, `/api/v1/arabiyya.json`; plan `docs/plan/74-arabic-language-browser.md`, requirements `docs/engineering/66-arabic-language-browser-requirements.md`; merged, goes live at the founder's next deploy; the new prose is AI-written and not read by a human.
 - 20 November 2026: the Dictionaries Browser starts at `/{lang}/maajim/` — nine dictionary records tagged `maajim-browser`, eight TDV source records and two Bulaq 1282/1865 *al-Sihah* scan records, with `/api/v1/maajim.json`; the founder chose route A (pilot from a pre-1925 print, link out for the rest); the text of the Bulaq 1282/1865 *al-Sihah* follows as 1,228 page passages (machine reading, accuracy sample stated on every page) with 6,382 entry starts marked on 1,214 pages and a roots index; plan `docs/plan/72-dictionaries-browser.md`.
 - 17 November 2026: the Heroes of Islam explorer ships at `/{lang}/heroes/` — six virtue trails (`exhibit/hero-*`, 24 hero records, trilingual narratives) with `/api/v1/heroes.json`; plan `docs/plan/71-heroes-explorer.md`, progress `docs/delegation/heroes-progress.md`.
+
+## Open Islamic Education, Islam Museum School and open work (19 December 2026)
+
+- **University** (`university.islam.museum`, code in `university/`): live; 102 units marked released, 4,732 English
+  lessons, no scholar review. Translations and their state: `university/docs/translation.md`.
+- **School** (`school.islam.museum`, code in `school/`): live; 60 courses, 1,920 lessons in English, menus in seven
+  languages; no human approval recorded in `school/reviews/approvals.yaml`.
+- **Open work**, ranked, with what testing the three sites found: `docs/engineering/110-open-work-register.md`.
