@@ -7,7 +7,7 @@
 // know to turn round; nearer than that it comes inside the rim, nearer the dot the nearer it is, and on the dot when
 // the diver is in it. Places come as a list, so that the court is the first of them and others are added as the
 // ocean gains them. The second, since 18 December 2026, is the Observatory of the Meridian: each kind of place has a
-// mark and a colour of its own (the court a gold horseshoe arch, the observatory a turquoise arc under a star).
+// mark and a colour of its own (the court a gold horseshoe arch, the observatory a turquoise arc under a star, the wheel of waters a rose wheel of eight spokes).
 //
 // The chart is shown at every graphics level and by default; the graphics card has a box to hide it, and the choice
 // is not kept: a page loaded again shows it again. It is drawn on a small canvas of its own, at most twenty times a
@@ -23,7 +23,7 @@ export interface Place {
   /** metres south */
   z: number;
   /** how it is drawn on the chart: each kind of place has a mark and a colour of its own */
-  icon: "court" | "observatory";
+  icon: "court" | "observatory" | "wheel";
 }
 
 /** metres from the dot to the rim */
@@ -193,7 +193,7 @@ export class Radar {
 }
 
 /** The colour of each kind of place on the chart: no two are alike, so that a mark is known at a glance. */
-export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3" };
+export const COLOURS: Readonly<Record<Place["icon"], string>> = { court: "#e9c46a", observatory: "#4fdfd3", wheel: "#ff6fa5" };
 
 /**
  * The observatory's mark, in turquoise: the instrument it is known by, a sixth of a circle with its two radii,
@@ -272,5 +272,28 @@ function court(g: CanvasRenderingContext2D, x: number, y: number, scale: number)
   g.restore();
 }
 
+/** The wheel of waters' mark, in rose: a wheel of eight spokes with its paddles standing out of the rim. */
+function wheel(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
+  g.save();
+  g.translate(x, y);
+  g.scale(scale, scale);
+  g.strokeStyle = COLOURS.wheel;
+  g.lineWidth = 1.9;
+  g.lineCap = "round";
+  g.beginPath();
+  g.arc(0, 0, 6.2, 0, Math.PI * 2);
+  for (let k = 0; k < 8; k++) {
+    const [c, s] = [Math.cos((k * Math.PI) / 4 + 0.39), Math.sin((k * Math.PI) / 4 + 0.39)];
+    g.moveTo(c * 1.6, s * 1.6);
+    g.lineTo(c * 8.6, s * 8.6);
+  }
+  g.stroke();
+  g.fillStyle = COLOURS.wheel;
+  g.beginPath();
+  g.arc(0, 0, 1.7, 0, Math.PI * 2);
+  g.fill();
+  g.restore();
+}
+
 /** How each kind of place is drawn. */
-const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory };
+const MARKS: Readonly<Record<Place["icon"], (g: CanvasRenderingContext2D, x: number, y: number, scale: number) => void>> = { court, observatory, wheel };
