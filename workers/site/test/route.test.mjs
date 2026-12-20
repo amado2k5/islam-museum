@@ -204,3 +204,10 @@ test("quick file caching is limited to discovery, podcast and Discord Games lega
     assert.equal(isQuickFile(path), false);
   }
 });
+
+test("the root runs the Worker first, so www.islam.museum/ redirects to the apex", () => {
+  const text = readFileSync(new URL("../wrangler.production.toml", import.meta.url), "utf8");
+  const lists = [...text.matchAll(/^run_worker_first = \[(.*)\]$/gm)];
+  assert.equal(lists.length, 2);
+  for (const [, list] of lists) assert.ok(list.startsWith('"/",'), list.slice(0, 40));
+});

@@ -24,17 +24,20 @@ export default defineConfig({
     svelte(),
     sitemap({
       i18n: { defaultLocale: "ar", locales: { ar: "ar", en: "en", ur: "ur", fr: "fr", es: "es", tr: "tr", id: "id" } },
-      // Utility routes that are deliberately noindex (search, embeds, print/poster views,
-      // the time-browser) and the graph explorer — whose ?from= copies robots.txt blocks —
-      // stay out of the submitted sitemap, so the sitemap never contradicts the pages' own
-      // indexing signals (Google Search Console notices, 9 Nov 2026).
+      // Only routes that are deliberately noindex stay out of the submitted sitemap, so it
+      // never contradicts the pages' own indexing signals (Google Search Console notices,
+      // 9 Nov 2026): search, embeds, print/poster views, the old viewpoint aliases, and the
+      // time-browser's noindex stop pages and QA index. The indexable graph explorer and
+      // time-browser pages (landing, guide and subject pages) belong in the sitemap; the
+      // graph's ?from= copies are blocked in robots.txt and never appear here.
       filter: (page) => {
         const path = new URL(page).pathname;
         // The root serves the Arabic home with canonical /ar/. Listing both creates two ar alternates.
         return (
           path !== "/" &&
           !/^\/(ar|en|ur|fr|es|tr|id)\/for\/(convert|doubter|researcher|learner|critic)\/$/.test(path) &&
-          !/^\/(ar|en|ur|fr|es|tr|id)\/(search|embed|graph|time-browser)(\/|$)/.test(path) &&
+          !/^\/(ar|en|ur|fr|es|tr|id)\/(search|embed)(\/|$)/.test(path) &&
+          !/^\/(ar|en|ur|fr|es|tr|id)\/time-browser\/(all\/|(?!s\/)[^/]+\/[^/]+\/$)/.test(path) &&
           !/\/(print|poster)\/$/.test(path)
         );
       },
