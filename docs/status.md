@@ -408,7 +408,7 @@ Devin's schema needs arrive as `docs/requests/devin-*.md`. Unresolved references
 - **School** (`school.islam.museum`, code in `school/`): live; 60 courses, 1,920 lessons in English, menus in seven
   languages; no human approval recorded in `school/reviews/approvals.yaml`.
 - **Open work**, ranked, with what testing the three sites found: `docs/engineering/110-open-work-register.md`.
-- **Board game** (Caravan of Empires, files in `boardgame/`): designed, print files built and, on 19 December 2026,
+- **Board game** (Islam-o-polee, formerly Caravan of Empires; files in `boardgame/`): designed, print files built and, on 19 December 2026,
   entered at The Game Crafter as a private draft with every image proofed and the shop page filled in (cost US$108.10,
   price US$116.99). Not bought, not published, not on sale, no site page. State: `boardgame/PROJECT-STATE.md`; design:
-  `docs/engineering/111-board-game-caravan-of-empires.md`.
+  `docs/engineering/111-board-game-islam-o-polee.md`.

@@ -1,3 +1,14 @@
+# The board game's printed QR codes. PERMANENT: these addresses are on boxes, boards and rulebooks that cannot be
+# changed after printing (AGENTS.md, "Printed addresses never change"). Never remove, rename or repurpose a line;
+# to move a page, change only where its line points. scripts/board-game-addresses.test.ts holds them.
+# THEY STAY AT THE TOP OF THIS FILE: Cloudflare counts every rule after the first wildcard rule as "dynamic",
+# keeps only 100 of those and silently drops the rest.
+/islam-o-polee /en/islam-o-polee/ 302
+/islam-o-polee/ /en/islam-o-polee/ 302
+/islam-o-polee/video /en/islam-o-polee/video/ 302
+/islam-o-polee/video/ /en/islam-o-polee/video/ 302
+/islam-o-polee/rules /en/islam-o-polee/rules/ 302
+/islam-o-polee/rules/ /en/islam-o-polee/rules/ 302
 # API JSON is served from the R2 bucket at api.islam.museum (moved there to stay
 # under the 100k-file CF Pages limit). Cloudflare Pages cannot proxy to another
 # domain, so the old /api/ addresses answer with a permanent redirect instead.

@@ -1,4 +1,4 @@
-# 111. The board game: Caravan of Empires
+# 111. The board game: Islam-o-polee
 
 State on 19 December 2026. Founder's instruction of the same day, in chat: design and prepare a printed board game for
 the museum, made to order by The Game Crafter (TGC), in English only, priced to net the museum about 6 US dollars a
@@ -8,7 +8,7 @@ yet (§8). The living state of the work is `boardgame/PROJECT-STATE.md`.
 
 ## 1. What it is
 
-**Caravan of Empires. Fourteen Centuries: the Islam Museum Board Game.** 2 to 6 players, 60 to 90 minutes, ages 14 and
+**Islam-o-polee. Fourteen Centuries: the Islam Museum Board Game.** 2 to 6 players, 60 to 90 minutes, ages 14 and
 up (TGC may not market a game to children under 14). Each player leads one of six Houses along the roads between
 Córdoba, Timbuktu, Cairo, Baghdad, Samarkand and Delhi, charters cities, builds institutions in them, hosts
 Luminaries (scholars, builders, physicians, poets and patrons, twelve women and twelve men), completes Quests, and
@@ -21,14 +21,14 @@ Everything is in `boardgame/`:
 | --- | --- |
 | `data/*.yaml` | The whole game as data: `core` (route, cities, regions, Houses, eras, economy, clock), `chronicle` (72), `quests` (36), `luminaries` (24), `charters` (34 facts), `misc` (Relief, Pacts, Curator, reference and mode cards) |
 | `rules/rulebook.html` | The single text of the rules |
-| `sim/caravan_sim.py`, `sim/check_data.py` | The simulator and the data checker; `sim/results/balance-v0.5.0.json` is the recorded 10,000-game run |
+| `sim/islam_o_polee_sim.py`, `sim/check_data.py` | The simulator and the data checker; `sim/results/balance-v0.5.0.json` is the recorded 10,000-game run |
 | `build/*.py` | The artwork and print-file builders (`art`, `cards`, `board`, `parts`, `manual`, `proof`) and `listing`, which draws the shop page's pictures from the print files |
 | `docs/` | The art bible and rights log, the listing copy, the fact audit and the fact-source log, the economy table |
 | `print-manifest.csv` | Every print file with its size and SHA-256 |
 
 The print files themselves (308 PNGs, 58 MB), the two rulebook PDFs and the contact sheets are not in git (the
 repository takes no PDFs or page images). `python3 boardgame/build/<name>.py` rebuilds them into the folder named by
-`CARAVAN_BUILD` (default `/Volumes/exmicroSD/islam-museum-boardgame-build`).
+`ISLAM_O_POLEE_BUILD` (default `/Volumes/exmicroSD/islam-museum-boardgame-build`).
 
 ## 2. How it differs from what exists
 
@@ -45,7 +45,7 @@ Looked up on 19 December 2026 (Google results for Canada and the TGC shop search
 | TGC shop: Ramadan Mubarak, Souk Arabi, Journey on the Silk Road, Desert Caravan | Small card and board games | US$23 to US$55 |
 
 No game found joins the two halves: the Islamic-themed games are quizzes, and the strategy games carry no history.
-Caravan of Empires is a strategy game in which 184 of the 216 cards carry a fact with a museum record behind it
+Islam-o-polee is a strategy game in which 184 of the 216 cards carry a fact with a museum record behind it
 (the other 32 are rule cards), spans the whole fourteen centuries, gives women and men equal place, and has no quiz
 and no elimination. It is also not a
 property-trading game on a square track: the road is a spine and two loops inside an astrolabe, hosts are paid mostly
@@ -74,7 +74,7 @@ by the bank and not by the guest, and the clock is a deck of events (§3).
 
 ## 4. Balance: 10,000 simulated games per table size
 
-`python3 boardgame/sim/caravan_sim.py` (seeded, 152 s). Bots follow fixed policies; trading, Pacts and team play are
+`python3 boardgame/sim/islam_o_polee_sim.py` (seeded, 152 s). Bots follow fixed policies; trading, Pacts and team play are
 not modelled, and no person has played the game yet. The minutes are a model (seconds per action), not a measurement.
 
 | Players | Seat win rates | House win index (1.00 is even) | Leader after Era III wins | Blowouts | Minutes (median) |
@@ -134,12 +134,12 @@ The museum handles nothing and holds no stock.
 Drawn by code as SVG and HTML and rendered by headless Chrome at 3 device pixels per CSS pixel (100 CSS pixels to
 the inch gives exactly 300 DPI). Palette from the museum's brand (teal, gold, sand) with lapis, turquoise, emerald,
 burgundy and brick; Source Serif 4 and Inter (both SIL Open Font Licence). 44 emblems of objects and buildings.
-**No human figure is drawn anywhere, and no sacred text is printed on any piece.** Every region has a colour and a
+**No face is drawn anywhere (the only figure is the faceless traveller in the logo), and no sacred text is printed on
+any piece.** Every region has a colour and a
 shape, every House a colour and an emblem, so nothing depends on colour alone. The museum's own mark is on the box
 lid, sides and base, on the board and on the rulebook's covers. Details: `boardgame/docs/art-bible.md`.
 
-QR codes on the box base, the board face and the rulebook point to three fixed addresses that do not exist yet and
-need the founder's word: `islam.museum/caravan`, `islam.museum/caravan/video`, `islam.museum/caravan/rules`.
+QR codes on the box base, the board face and the rulebook point to the three permanent addresses of section 11.
 
 ## 7. Facts
 
@@ -165,7 +165,10 @@ out). The cards avoid the disputed figure except c307, which says "around 859"; 
 ## 8. At The Game Crafter
 
 State on 19 December 2026. The game is entered in the `islam_museum` account as "Caravan of Empires" (game id
-`5A6C4C50-FC02-11F1-8214-803EFB2C9385`) and is private.
+`5A6C4C50-FC02-11F1-8214-803EFB2C9385`) and is private. The game was entered under its old name; the rename is only partly
+uploaded (the state file says exactly what is in the draft and what is not). On the same day Gemini reviewed the rules,
+cards, pictures, price and market at the founder's request; its findings, what was checked and what is still open are
+in `boardgame/PROJECT-STATE.md`.
 
 - **Uploaded and proofed.** All 308 print files are uploaded. Every image was looked at in TGC's proofer against its
   template and approved; TGC's record marks the game as proofed. Three wording slips were caught during proofing and
@@ -181,26 +184,64 @@ State on 19 December 2026. The game is entered in the `islam_museum` account as 
   shipping, taxes and the order's total are not known. TGC's paid Sanity Test and its Art Test were not bought.
 - **TGC's rule** (its help pages): a designer buys one copy before publishing and waits 10 days from that order.
 
-## 9. The name
+## 9. The name and the logo
 
-The founder asked on 19 December 2026 whether to call the game "Islamopoly". Found the same day: a United States
-trademark application for ISLAMOPOLY (serial 78353466, filed 2004) is recorded as abandoned; Hasbro claims the
-MONOPOLY name and the look of its board; and TGC's own policy says it "will not print copies of 'Opoly' games unless
-they do not infringe". The game is also not a property-trading game, so the name would describe it wrongly. The
-working recommendation is to keep "Caravan of Empires"; this is a judgement, not legal advice, and the decision is
-the founder's. Nothing has been renamed.
+The game is called **Islam-o-polee**, by the founder's decision of 19 December 2026. It was "Caravan of Empires", then
+"Islamopoly" for a few hours, then this spelling.
+
+He was told the risks first. Gemini, asked the same day in his Chrome, answered **no** to each of "carries no risk",
+"is acceptable" and "would work": it says a phonetic respelling does not escape the rights Hasbro claims in Monopoly,
+that families and schools would find it awkward, and it found no standard meaning for "polee" in the languages asked.
+To a reader of Arabic "polee" can look like «بولي», a word about urine. A United States trademark application for
+ISLAMOPOLY (serial 78353466, filed 2004) is recorded as abandoned; no other use was found by search, and no register
+was searched by a lawyer. The Game Crafter prints "-opoly" games only if they copy none of Monopoly's logo and name,
+corner squares, colour bars, Chance and Community Chest symbols or the look of its board and pieces. This is not
+legal advice.
+
+The game keeps its own look: a road with a spine and two loops inside an astrolabe, no corner squares, no Chance or
+Community Chest, lettering in the museum's serif. Its board does carry a coloured band on each city space to show the
+region; if the printer objected, those bands are the likeliest reason.
+
+**The logo** (`build/art.py`, `wordmark` and `traveller`): the name in serif capitals, gold on teal, with the middle
+"o" drawn as a little traveller, mid-stride with a staff, a satchel and a wave; the hyphens are the road's dashes and
+the other "O" is an eight-point star. The traveller has no face and borrows nothing from Monopoly's man. The museum's
+own mark stays on the box, the board and the rulebook.
 
 He also asked how the game differs from Osratouna's Deen Challenge. That is a French party quiz for ages 7 and up:
 2 to 6 players, about 25 minutes, question and challenge cards, tokens, a sand timer and a spinner, first to 10
-tokens, at about 21 euros. It has no board, map or route. Caravan of Empires is a strategy game on a 20-inch board
+tokens, at about 21 euros. It has no board, map or route. Islam-o-polee is a strategy game on a 20-inch board
 for ages 14 and up. Its packshot, contents picture and cover badges set the standard the listing pictures and the
 box lid were made to meet.
 
 ## 10. What is not done
 
-No human playtest. No proof copy ordered, so no printed copy has been seen: the box fit, the colours, the text that
-sits on the cards' safe line and the 8-point token labels are unchecked on paper. No shipping quote. Not published.
-No site page and no redirects: the three addresses in the QR codes (`islam.museum/caravan`, `/caravan/video`,
-`/caravan/rules`) do not exist and need the founder's word. No film. The English-only instruction for the game's page
-on the site conflicts with the seven-language rule of `AGENTS.md` and needs the founder's ruling before that page is
-written.
+No human playtest. No proof copy bought yet, so no printed copy has been seen: the box fit, the colours, the text that
+sits on the cards' safe line and the 8-point token labels are unchecked on paper. No shipping quote. Not published, no
+crowd sale yet (it needs the purchased copy, a contact email on the designer profile, the community test and a link to
+the film). The museum's pages for the game are written but not deployed (section 11). A 49-second film is cut
+(`build/film.py`: AI-generated cartoon family and voices, the board, cards and pieces from the print files, ending
+"Preordering will be available soon"); posted on 19 December to YouTube (`https://youtu.be/VKDW07E_8UA`) and Instagram; Facebook waits on the founder's
+account check. The pages and the game are English only by the founder's
+instruction of 19 December 2026; the site's menus and labels for them are in all seven languages.
+
+## 11. Printed addresses (permanent)
+
+Fixed by the founder on 19 December 2026. The rule is in `AGENTS.md` ("Printed addresses never change").
+
+| Printed as a QR code | Leads to today | Printed on |
+| --- | --- | --- |
+| `islam.museum/islam-o-polee` | `/en/islam-o-polee/` | board face, box base, rulebook |
+| `islam.museum/islam-o-polee/video` | `/en/islam-o-polee/video/` | box base, rulebook |
+| `islam.museum/islam-o-polee/rules` | `/en/islam-o-polee/rules/` | box base, rulebook |
+
+- The mapping is six lines at the end of `site/public/_redirects` (each address with and without the closing slash),
+  status 302. The pages are `site/src/pages/[lang]/islam-o-polee/`.
+- `scripts/board-game-addresses.test.ts` fails if a printed address in `boardgame/build/art.py` changes, a redirect
+  line goes missing, or a target page no longer exists.
+- To move a page: add the new page, change only the targets of the six lines, keep the old page until the new one is
+  live, and check the three QR codes again.
+- **The addresses work only after a deploy.** They must be live and checked on the public site before the first copy
+  ships.
+- The rules page's words are written by `boardgame/build/manual.py`; run it after a change to the rulebook. The film,
+  The Game Crafter's shop page and the preorder link are set in `site/src/data/board-game.json`.
+

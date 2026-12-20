@@ -1,0 +1,36 @@
+/* The board game's banner and pages. Written into those pages only (BoardGameStyle.astro), never into the shared
+   stylesheet, which is inlined into every page of the site. */
+.bgf { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(18px, 3vw, 44px); align-items: center; margin: 0 0 2.6rem; padding: clamp(20px, 4vw, 54px); border-radius: 18px; color: #f4fbfd; background: linear-gradient(120deg, #06202e 0%, #0a2533 46%, #155064 100%); box-shadow: 0 18px 40px -22px rgba(10, 37, 51, .65); }
+.bgf::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("/brand/lattice.svg") 0 0 / 120px 120px; opacity: .12; }
+.bgf-eyebrow { display: flex; align-items: center; gap: .9rem; margin: 0; color: #e8c97a; font-size: .8rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.bgf-eyebrow::after { content: ""; width: 3.4rem; height: 1px; background: #e8c97a; }
+html:is([lang="ar"], [lang="ur"]) .bgf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.bgf-title { margin: .35rem 0 .6rem; color: #fff; font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 500; line-height: 1.04; letter-spacing: -.01em; text-align: start; }
+html[dir="rtl"] .bgf-title { text-align: right; }
+.bgf-lede { max-width: 34rem; margin: 0 0 1rem; color: #f1f8fa; font-size: clamp(1.1rem, 1.7vw, 1.4rem); line-height: 1.4; }
+.bgf-note { margin: .8rem 0 0; color: #bcd6dd; font-size: .9rem; }
+.bgf-pic { margin: 0; }
+.bgf-pic img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 22px 40px -22px rgba(0, 0, 0, .8); }
+.bgf-pic figcaption { margin-top: .5rem; color: #bcd6dd; font-size: .84rem; text-align: center; }
+.bg-pills { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.bg-pills li { padding: 4px 14px; border: 1px solid rgba(232, 201, 122, .65); border-radius: 999px; color: #f6e3a8; font-size: .92rem; }
+.bg-links { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; padding: 0; }
+.bg-links .btn { min-height: 44px; box-sizing: border-box; border-radius: 999px; }
+.bg-links .bg-soon { border-style: dashed; }
+.bg-when { padding: 0 9px; border: 1px solid currentColor; border-radius: 999px; font-size: .8em; font-weight: 400; }
+.bg-support { margin: 14px 0 0; font-size: 1.02rem; font-weight: 600; }
+.bg-page { padding-block: 32px 48px; }
+.bg-hero { max-width: 820px; margin: 0 auto 2rem; }
+.bg-hero img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.bg-hero figcaption, .bg-card figcaption { margin-top: .5rem; color: var(--muted); font-size: .84rem; text-align: center; }
+.bg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.bg-card:only-child { grid-column: 1 / -1; }
+.bg-card { display: flex; flex-direction: column; gap: .7rem; padding: clamp(18px, 2.4vw, 30px); border: 1px solid var(--rule); border-radius: 16px; background: var(--card); box-shadow: 0 1px 2px rgba(10, 37, 51, .05); }
+.bg-card h2 { margin: 0; font-size: 1.5rem; }
+.bg-card p, .bg-card figure { margin: 0; }
+.bg-card img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.bg-play { position: relative; display: block; }
+.bg-play span { position: absolute; inset: 0; display: grid; place-items: center; }
+.bg-play span::before { content: ""; width: 74px; height: 74px; border-radius: 50%; background: rgba(6, 32, 46, .82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e8c97a' d='M9 6l9 6-9 6z'/%3E%3C/svg%3E") center / 46px no-repeat; border: 2px solid #e8c97a; }
+.bg-play:hover span::before, .bg-play:focus-visible span::before { background-color: #06202e; transform: scale(1.06); }
+@media (max-width: 820px) { .bgf, .bg-grid { grid-template-columns: minmax(0, 1fr); } }

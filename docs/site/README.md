@@ -94,3 +94,10 @@ Public name: «مستكشف الخط الزمني» / Timeline Explorer / «ٹا
 - **Rules:** no runtime AI, no AI prompt or chat, no sign-in, no request from the page. Prepared Explorer backdrops may be generated locally and served as static assets; no image is fetched from another site.
 - **Checks before deploy:** `npm run validate`, `npm run cite-check -- <ids>` on the subjects and nodes, `npm test` (`scripts/time-browser*.test.ts`), `npm run build`, `npm run check:static`, `npm run check:weight`.
 - **Known open items:** Ibn Khaldun has 3 eligible nodes, so he does not ship yet; curated backdrop media per node; the "early Ottoman" era uses the gunpowder-empires period; a native Urdu review of the new strings.
+
+## Printed addresses
+
+The board game's QR codes (`/islam-o-polee`, `/islam-o-polee/video`, `/islam-o-polee/rules`) are permanent
+(`AGENTS.md`, "Printed addresses never change"). Their redirect lines at the end of `site/public/_redirects` and the
+test `scripts/board-game-addresses.test.ts` must never be removed or weakened.
+

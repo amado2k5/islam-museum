@@ -11,6 +11,8 @@ __pycache__/
 .venv-media/
 site/public/media/*
 !site/public/media/time-browser/
+# the board game's product pictures (computer renders of its print files); its pages need them in the build
+!site/public/media/board-game/
 site/public/search-synonyms*.json
 site/public/edu/daily-schedule.json
 node_modules

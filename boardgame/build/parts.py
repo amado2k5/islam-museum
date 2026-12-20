@@ -13,6 +13,7 @@ import json, math, os, sys
 from PIL import Image
 from art import (C, REGION, HOUSE, TIER_ICON, ROMAN, OUT, REPO, URL_GAME, URL_VIDEO, URL_RULES, load, esc, pt, icon, shape_name,
                  girih, gold, star, logo, qr, page, render)
+from art import wordmark
 
 core = load("core")
 ECO = core["economy"]
@@ -114,11 +115,11 @@ def lid_badges(xr, cy, r=40, gap=12):
 def side_panel(kind, w=1111, h=307):
     """One lid side, drawn upright in a w x h frame."""
     if kind == "long":
-        return (logo(40, h / 2 - 62, 124) + T(190, h / 2 - 8, "CARAVAN OF EMPIRES", 54, 700, "url(#gold)", SERIF, "start", 'letter-spacing="2"')
-                + T(192, h / 2 + 36, "Fourteen Centuries · The Islam Museum Board Game", 21, 600, C["sand"], SANS, "start")
-                + T(192, h / 2 + 72, "islam.museum", 21, 700, C["goldlight"], SANS, "start")
+        return (wordmark(64, h / 2 - 4, 82, anchor="start")
+                + T(66, h / 2 + 36, "Fourteen Centuries · The Islam Museum Board Game", 21, 600, C["sand"], SANS, "start")
+                + logo(66, h / 2 + 50, 30) + T(104, h / 2 + 72, "islam.museum", 21, 700, C["goldlight"], SANS, "start")
                 + T(w - 40, h / 2 + 72, "2 to 6 players · 60 to 90 minutes · Ages 14+", 19, 600, C["sand"], SANS, "end"))
-    return (T(w / 2, h / 2 - 20, "CARAVAN OF EMPIRES", 60, 700, "url(#gold)", SERIF, "middle", 'letter-spacing="3"')
+    return (wordmark(w / 2, h / 2 - 12, 96)
             + T(w / 2, h / 2 + 28, "The Islam Museum Board Game", 24, 600, C["sand"])
             + logo(w / 2 - 250, h / 2 + 48, 64) + T(w / 2 - 172, h / 2 + 90, "islam.museum", 24, 700, C["goldlight"], SANS, "start")
             + T(w / 2 + 250, h / 2 + 90, "Ages 14+", 22, 700, C["sand"], SANS, "end"))
@@ -136,9 +137,8 @@ def box_top():
     # lid face
     o.append(f'<g transform="translate({f0:.1f} {f0:.1f})"><rect width="{fw:.1f}" height="{fw:.1f}" fill="url(#sky)"/><rect width="{fw:.1f}" height="{fw:.1f}" fill="url(#gd)"/>')
     c = fw / 2
-    o.append(T(c, 150, "CARAVAN", 124, 700, "url(#gold)", SERIF, "middle", 'letter-spacing="10"'))
-    o.append(T(c, 232, "OF EMPIRES", 70, 700, "url(#gold)", SERIF, "middle", 'letter-spacing="12"'))
-    o.append(T(c, 280, "FOURTEEN CENTURIES IN ONE JOURNEY", 22, 700, C["sand"], SANS, "middle", 'letter-spacing="5"'))
+    o.append(wordmark(c, 222, 114))
+    o.append(T(c, 292, "FOURTEEN CENTURIES IN ONE JOURNEY", 22, 700, C["sand"], SANS, "middle", 'letter-spacing="5"'))
     o.append(mini_board(c, 610, 290))
     o.append(skyline(60, 1010, fw - 120, C["teal2"]))
     o.append(f'<rect x="0" y="1010" width="{fw:.1f}" height="{fw - 1010:.1f}" fill="{C["teal2"]}"/>')
@@ -162,8 +162,8 @@ def box_bottom():
          f'<rect width="{S}" height="{S}" fill="{C["teal"]}"/><rect width="{S}" height="{S}" fill="url(#gd)"/>'
          f'<g transform="translate({f0:.1f} {f0:.1f})"><rect width="{fw:.1f}" height="{fw:.1f}" fill="{C["parch"]}"/>']
     m = 56
-    o.append(f'<rect width="{fw:.1f}" height="150" fill="{C["teal"]}"/>' + T(m, 78, "CARAVAN OF EMPIRES", 50, 700, "url(#gold)", SERIF, "start", 'letter-spacing="3"')
-             + T(m, 118, "Fourteen Centuries · The Islam Museum Board Game", 22, 600, C["sand"], SANS, "start") + logo(fw - m - 104, 22, 104))
+    o.append(f'<rect width="{fw:.1f}" height="150" fill="{C["teal"]}"/>' + wordmark(m, 84, 62, anchor="start")
+             + T(m, 122, "Fourteen Centuries · The Islam Museum Board Game", 20, 600, C["sand"], SANS, "start") + logo(fw - m - 104, 22, 104))
     pitch = ("Lead a House of merchants, scholars, navigators, builders, astronomers or physicians along the roads between Córdoba, "
              "Timbuktu, Cairo, Baghdad, Samarkand and Delhi. Charter cities, raise markets, libraries and hospitals, host great minds, "
              "and answer the turns of history together. No one is knocked out, nobody goes bankrupt: when the sixth era closes, "
@@ -171,7 +171,7 @@ def box_bottom():
     o.append(para(m, 196, wrap(pitch, 54), 19, 26, weight=500, anchor="start"))
     o.append(f'<image href="file://{board}" x="{fw - m - 400}" y="178" width="400" height="400"/>')
     y = 440
-    o.append(T(m, y, "A true fact on every card", 23, 700, C["teal"], SERIF, "start"))
+    o.append(T(m, y, "A true fact on 184 cards", 23, 700, C["teal"], SERIF, "start"))
     facts = ("Every city, event, quest and Luminary carries one short fact, each tied to a page of the open museum at "
              "islam.museum. Men and women, students and teachers, from fourteen centuries and three continents.")
     o.append(para(m, y + 30, wrap(facts, 56), 18, 25, weight=500, anchor="start"))
@@ -186,10 +186,11 @@ def box_bottom():
     o.append(para(m + 370, y + 30, ways, 18, 25, weight=500, anchor="start"))
     # QR codes
     y = 812
-    for i, (url, a, b) in enumerate([(URL_GAME, "The game's page", "islam.museum/caravan"), (URL_VIDEO, "How to play, on film", "islam.museum/caravan/video"),
-                                     (URL_RULES, "The rulebook", "islam.museum/caravan/rules")]):
+    for i, (url, a, b) in enumerate([(URL_GAME, "The game's page", "islam.museum/islam-o-polee"), (URL_VIDEO, "How to play, on film", "islam.museum/islam-o-polee/video"),
+                                     (URL_RULES, "The rulebook", "islam.museum/islam-o-polee/rules")]):
         x = m + i * 340
-        o.append(qr(url, x, y, 124) + T(x + 138, y + 52, a, 17, 700, C["teal"], SANS, "start") + T(x + 138, y + 76, b, 13.5, 600, C["ink"], SANS, "start"))
+        o.append(qr(url, x, y, 124) + T(x + 138, y + 52, a, 17, 700, C["teal"], SANS, "start") + T(x + 138, y + 76, b.split("/", 1)[0] + "/", 13.5, 600, C["ink"], SANS, "start")
+                 + T(x + 138, y + 95, b.split("/", 1)[1], 13.5, 600, C["ink"], SANS, "start"))
     o.append(f'<rect x="0" y="952" width="{fw:.1f}" height="{fw - 952:.1f}" fill="{C["parch2"]}"/>')
     small = [GIVING + " Priced to support the museum, not for profit.", f"Game design: {CREDIT}. {AI_LINE}",
              "For ages 14 and up. WARNING: small parts. Not for children under 3 years.",
@@ -197,7 +198,7 @@ def box_bottom():
     o.append(para(m, 982, small, 14.5, 23, weight=600, anchor="start"))
     o.append(f'<polygon points="{star(fw - m - 44, 1018, 46, 35)}" fill="{C["teal"]}"/>' + T(fw - m - 44, 1025, "14+", 19, 700, C["goldlight"], SERIF))
     o.append("</g>")
-    side = T(fw / 2, d / 2 + 14, "CARAVAN OF EMPIRES · islam.museum", 36, 700, "url(#gold)", SERIF, "middle", 'letter-spacing="3"')
+    side = T(fw / 2, d / 2 + 14, "ISLAM-O-POLEE · islam.museum", 36, 700, "url(#gold)", SERIF, "middle", 'letter-spacing="3"')
     o.append(f'<g transform="translate({f0:.1f} {f0 - d:.1f})">{side}</g><g transform="translate({f1:.1f} {f1 + d:.1f}) rotate(180)">{side}</g>')
     o.append(f'<g transform="translate({f1 + d:.1f} {f0:.1f}) rotate(90)">{side}</g><g transform="translate({f0 - d:.1f} {f1:.1f}) rotate(-90)">{side}</g>')
     return "".join(o) + "</svg>", S

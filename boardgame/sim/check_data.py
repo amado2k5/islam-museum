@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the card data of Caravan of Empires before anything is simulated or printed.
+"""Checks the card data of Islam-o-polee before anything is simulated or printed.
 
 Run from the repository root:  python3 boardgame/sim/check_data.py
 Exit code 0 means every check passed; 1 means at least one failed (each failure is printed).

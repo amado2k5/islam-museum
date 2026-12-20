@@ -1,9 +1,9 @@
-# Caravan of Empires: listing copy for The Game Crafter
+# Islam-o-polee: listing copy for The Game Crafter
 
 As entered in the game's Sell tab at The Game Crafter on 19 December 2026. The game is a private draft there: nothing
 is published. Figures marked (model) come from simulation, not from play with people.
 
-**Title:** Caravan of Empires
+**Title:** Islam-o-polee
 
 **Subtitle (on the box):** Fourteen Centuries: the Islam Museum Board Game
 
@@ -22,7 +22,7 @@ the text, because the box says 2 to 6.
 **Description:**
 
 For fourteen centuries caravans, ships and scholars tied together a world that reached from Córdoba to Delhi and from
-Timbuktu to Samarkand. In Caravan of Empires you lead one of six Houses along those roads.
+Timbuktu to Samarkand. In Islam-o-polee you lead one of six Houses along those roads.
 
 Charter cities and become their patron. Raise markets, caravanserais, libraries, hospitals and observatories. Give a
 home to Fatima al-Fihri, al-Biruni, Nana Asma'u and twenty-one more Luminaries, women and men. Answer
@@ -37,7 +37,7 @@ era closes, the greatest Legacy wins.
 - **A short fact on 184 cards,** each tied to a page of the open museum at islam.museum.
 - **Many ways to play:** two players, a shorter Sprint, a long Grand Caliphate, teams, classroom play, and a solo
   game against the Curator at three levels.
-- **No human figure is drawn and no sacred text is printed** on any piece.
+- **No face is drawn and no sacred text is printed** on any piece.
 
 *In the box*
 

@@ -1,5 +1,5 @@
 ### Changed
-- The facts on the cards of the board game Caravan of Empires now say only what a museum record says: 108 were
+- The facts on the cards of the board game Islam-o-polee now say only what a museum record says: 108 were
   reworded, 4 were given a new subject, and every fact card names the record it rests on. 184 of the 216 cards carry
   a fact; the other 32 are rule cards.
 - The game is entered at The Game Crafter as a private draft: every image was proofed there and the shop page is

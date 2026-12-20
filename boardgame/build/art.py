@@ -1,8 +1,9 @@
-"""Shared drawing kit for Caravan of Empires: palette, fonts, icons, patterns, QR codes, rendering.
+"""Shared drawing kit for Islam-o-polee: palette, fonts, icons, patterns, QR codes, rendering.
 
 Everything is drawn at 100 CSS pixels to the inch and rendered by headless Chrome at a device
 scale of 3, which gives The Game Crafter's 300 pixels to the inch exactly.
-No human figure is drawn anywhere: every emblem is an object, a building or a geometric shape.
+No face is drawn anywhere: every emblem is an object, a building or a geometric shape, and the one figure, the
+traveller in the game's name, has no face.
 """
 import hashlib, math, os, subprocess, sys, json
 import yaml
@@ -12,15 +13,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)                      # boardgame/
 REPO = os.path.dirname(ROOT)
 DATA = os.path.join(ROOT, "data")
-OUT = os.environ.get("CARAVAN_BUILD", "/Volumes/exmicroSD/islam-museum-boardgame-build")
+OUT = os.environ.get("ISLAM_O_POLEE_BUILD", "/Volumes/exmicroSD/islam-museum-boardgame-build")
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
-FONTS = os.environ.get("CARAVAN_FONTS", "/Users/ahmedabdelaal/Documents/GitHub/islam-museum/site/node_modules/@fontsource")
+FONTS = os.environ.get("ISLAM_O_POLEE_FONTS", "/Users/ahmedabdelaal/Documents/GitHub/islam-museum/site/node_modules/@fontsource")
 SCALE = 3
 
 # Fixed addresses printed on the box, the manual and the board (see docs/engineering/111).
-URL_GAME = "https://islam.museum/caravan"
-URL_VIDEO = "https://islam.museum/caravan/video"
-URL_RULES = "https://islam.museum/caravan/rules"
+# PERMANENT. These three are printed as QR codes and can never change (AGENTS.md, "Printed addresses never change").
+URL_GAME = "https://islam.museum/islam-o-polee"
+URL_VIDEO = "https://islam.museum/islam-o-polee/video"
+URL_RULES = "https://islam.museum/islam-o-polee/rules"
 
 
 def pt(n):
@@ -201,6 +203,79 @@ def logo(x, y, size):
             '<circle cx="60" cy="36" r="2.2" fill="#C5A059"/>'
             '<path d="M38 80 Q49 75 60 80 Q71 75 82 80 V92 Q71 87 60 92 Q49 87 38 92 Z" fill="#E6D5B8"/>'
             '<path d="M60 80 V92" stroke="#113F4E" stroke-width="1.5"/></g>')
+
+
+# ---- the game's own logo: its name, with the middle o as a traveller ------------------------
+_ADV = {"I": 400, "S": 578, "L": 614, "A": 712, "M": 925, "-": 340, "o": 860, "P": 655, "O": 746, "E": 630}
+_NAME = "ISLAM-o-POLEE"
+_SERIF = "&apos;Source Serif 4&apos;,serif"
+
+
+def wordmark_width(size, tracking=0.03):
+    return (sum(_ADV[c] for c in _NAME) / 1000 + tracking * (len(_NAME) - 1)) * size
+
+
+def traveller(cx, y, s, body="#E8734A"):
+    """The middle o of the name as a little traveller: the o is the body; no face, no hat or cane of any other game."""
+    def p(x, v):
+        return f"{cx + x * s:.2f} {y + v * s:.2f}"
+    ink, sand, green, gold_ = "#0B2C37", "#F2D9B1", "#2E9E6E", "#E3C680"
+    w = s
+    out = []
+    # walking staff, behind the hand
+    out.append(f'<path d="M{p(-.43, -.74)} L{p(-.37, .0)}" stroke="{gold_}" stroke-width="{.045 * w:.2f}" stroke-linecap="round" fill="none"/>')
+    # legs mid-stride, and boots
+    for a, b, c in (((-.08, -.18), (-.15, -.09), (-.22, -.025)), ((.08, -.18), (.19, -.12), (.17, -.025))):
+        out.append(f'<path d="M{p(*a)} L{p(*b)} L{p(*c)}" stroke="{sand}" stroke-width="{.085 * w:.2f}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>')
+    for x, v, r in ((-.245, -.02, -10), (.21, -.02, 0)):
+        out.append(f'<ellipse cx="{cx + x * s:.2f}" cy="{y + v * s:.2f}" rx="{.085 * w:.2f}" ry="{.048 * w:.2f}" fill="{gold_}" transform="rotate({r} {cx + x * s:.2f} {y + v * s:.2f})"/>')
+    # arms: one holds the staff, one waves
+    out.append(f'<path d="M{p(-.20, -.56)} Q{p(-.33, -.56)} {p(-.40, -.47)}" stroke="{sand}" stroke-width="{.08 * w:.2f}" stroke-linecap="round" fill="none"/>')
+    out.append(f'<path d="M{p(.20, -.57)} Q{p(.38, -.60)} {p(.40, -.82)}" stroke="{sand}" stroke-width="{.08 * w:.2f}" stroke-linecap="round" fill="none"/>')
+    out.append(f'<circle cx="{cx + .405 * s:.2f}" cy="{y - .86 * s:.2f}" r="{.062 * w:.2f}" fill="{sand}"/>')
+    out.append(f'<circle cx="{cx - .405 * s:.2f}" cy="{y - .465 * s:.2f}" r="{.058 * w:.2f}" fill="{sand}"/>')
+    # the o: the body
+    R, r, by = .285, .125, -.41
+    out.append(f'<path fill-rule="evenodd" fill="{body}" d="M{p(-R, by)} a{R * s:.2f} {R * s:.2f} 0 1 0 {2 * R * s:.2f} 0 a{R * s:.2f} {R * s:.2f} 0 1 0 {-2 * R * s:.2f} 0 Z '
+               f'M{p(-r, by)} a{r * s:.2f} {r * s:.2f} 0 1 0 {2 * r * s:.2f} 0 a{r * s:.2f} {r * s:.2f} 0 1 0 {-2 * r * s:.2f} 0 Z"/>')
+    # satchel strap
+    out.append(f'<path d="M{p(-.17, -.62)} L{p(.19, -.27)}" stroke="{ink}" stroke-width="{.035 * w:.2f}" opacity=".55" fill="none"/>')
+    out.append(f'<rect x="{cx + .12 * s:.2f}" y="{y - .31 * s:.2f}" width="{.17 * s:.2f}" height="{.13 * s:.2f}" rx="{.035 * s:.2f}" fill="{gold_}"/>')
+    # head and headwrap with its tail
+    out.append(f'<circle cx="{cx:.2f}" cy="{y - .81 * s:.2f}" r="{.14 * w:.2f}" fill="{sand}"/>')
+    out.append(f'<path d="M{p(-.155, -.84)} C{p(-.165, -1.05)} {p(.165, -1.05)} {p(.155, -.84)} C{p(.05, -.885)} {p(-.05, -.885)} {p(-.155, -.84)} Z" fill="{green}"/>')
+    out.append(f'<path d="M{p(-.13, -.90)} Q{p(-.27, -.93)} {p(-.31, -.80)} Q{p(-.22, -.85)} {p(-.13, -.82)} Z" fill="{green}"/>')
+    # a little speed
+    for v, a, b in ((-.34, -.60, -.50), (-.22, -.56, -.44)):
+        out.append(f'<path d="M{p(a, v)} L{p(b, v)}" stroke="{sand}" stroke-width="{.03 * w:.2f}" stroke-linecap="round" opacity=".7" fill="none"/>')
+    return "".join(out)
+
+
+def wordmark(x, y, size, anchor="middle", tracking=0.03, fill="url(#gold)", road="#F2D9B1"):
+    """The game's name. The middle o is a traveller on the road; the hyphens are the road's dashes."""
+    w = wordmark_width(size, tracking)
+    px = x - w / 2 if anchor == "middle" else (x - w if anchor == "end" else x)
+    out = []
+    for c in _NAME:
+        adv = _ADV[c] / 1000 * size
+        if c == "o":
+            out.append(traveller(px + adv / 2, y, size))
+        elif c == "-":
+            out.append(f'<rect x="{px + .06 * size:.2f}" y="{y - .37 * size:.2f}" width="{.22 * size:.2f}" height="{.085 * size:.2f}" rx="{.042 * size:.2f}" fill="{road}"/>')
+        elif c == "O":
+            cx, cy = px + adv / 2, y - 0.330 * size
+            R, r, hole = 0.405 * size, 0.335 * size, 0.165 * size
+            pts = []
+            for i in range(16):
+                a = math.radians(-90 + i * 22.5)
+                q = R if i % 2 == 0 else r
+                pts.append(f"{cx + q * math.cos(a):.2f} {cy + q * math.sin(a):.2f}")
+            d = "M" + " L".join(pts) + " Z" + f" M{cx - hole:.2f} {cy:.2f} a{hole:.2f} {hole:.2f} 0 1 0 {2 * hole:.2f} 0 a{hole:.2f} {hole:.2f} 0 1 0 {-2 * hole:.2f} 0 Z"
+            out.append(f'<path d="{d}" fill="{fill}" fill-rule="evenodd"/>')
+        else:
+            out.append(f'<text x="{px:.2f}" y="{y:.2f}" font-family="{_SERIF}" font-weight="700" font-size="{size:.2f}" fill="{fill}">{c}</text>')
+        px += adv + tracking * size
+    return "".join(out)
 
 
 def qr(url, x, y, size, dark=None, light="#FFFFFF"):

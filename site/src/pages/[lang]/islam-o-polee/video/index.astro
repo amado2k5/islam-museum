@@ -1,0 +1,36 @@
+---
+// The film. One of the three printed addresses (/islam-o-polee/video) leads here and must keep working.
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../components/PageHeader.astro";
+import BoardGameLinks from "../../../../components/BoardGameLinks.astro";
+import BoardGameStyle from "../../../../components/BoardGameStyle.astro";
+import links from "../../../../data/board-game.json";
+import { ui, LANGS, type Lang } from "../../../../lib/i18n";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const B = T.board_game;
+const film = links.film as string | null;
+---
+<BaseLayout lang={lang} title={`Islam-o-polee · ${B.film_title}`} description={B.lede} path={`/${lang}/islam-o-polee/video/`}>
+  <div data-pagefind-body>
+    <BoardGameStyle />
+    <PageHeader title={B.film_title} lede="Islam-o-polee" crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: "Islam-o-polee", href: `/${lang}/islam-o-polee/` }, { label: B.film_title }]} crumbsLabel={T.entity.breadcrumb} />
+    <div class="wrap museum-browser-frame bg-page">
+      <figure class="bg-hero">
+        {film
+          ? <a class="bg-play" href={film} target="_blank" rel="noopener" aria-label={B.film}><img src="/media/board-game/islam-o-polee-board.webp" alt={B.alt_board} width="1000" height="750" /><span aria-hidden="true"></span></a>
+          : <img src="/media/board-game/islam-o-polee-board.webp" alt={B.alt_board} width="1000" height="750" />}
+        <figcaption class="ui">{film ? B.ai : `${B.film}: ${B.soon}`}</figcaption>
+      </figure>
+      <div class="bg-grid">
+        <section class="bg-card">
+          <h2>{B.how_title}</h2>
+          <p>{B.how}</p>
+          <BoardGameLinks lang={lang} tone="card" about />
+        </section>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,29 @@
+---
+// The board game's buttons, the same on the Games page banner and on the game's own pages. The film, the shop page and
+// the preorder take their addresses from site/src/data/board-game.json; one without an address yet says "coming soon".
+// tone "dark" is for the lapis banners, "card" for the reading ground.
+import { ui, type Lang } from "../lib/i18n";
+import links from "../data/board-game.json";
+interface Props { lang: Lang; about?: boolean; tone?: "dark" | "card" }
+const { lang, about = false, tone = "dark" } = Astro.props;
+const B = ui(lang).board_game;
+const main = tone === "dark" ? "btn btn-gold" : "btn btn-lapis";
+const other = tone === "dark" ? "btn btn-line" : "btn btn-outline";
+const rules = { label: B.rules, href: `/${lang}/islam-o-polee/rules/`, outside: false };
+const film = { label: B.film, href: links.film as string | null, outside: true };
+const items = [
+  ...(about ? [{ label: B.more, href: `/${lang}/islam-o-polee/`, outside: false }] : []),
+  ...(film.href ? [film, rules] : [rules, film]),
+  { label: B.shop, href: links.shop as string | null, outside: true },
+  { label: B.preorder, href: links.preorder as string | null, outside: true },
+];
+---
+<ul class="bg-links ui">
+  {items.map((item, i) => (
+    <li>
+      {item.href
+        ? <a class={i === 0 ? main : other} href={item.href} target={item.outside ? "_blank" : undefined} rel={item.outside ? "noopener" : undefined}>{item.label}{item.outside && <span aria-hidden="true">↗</span>}</a>
+        : <span class={`${other} bg-soon`}>{item.label} <span class="bg-when">{B.soon}</span></span>}
+    </li>
+  ))}
+</ul>

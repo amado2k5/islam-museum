@@ -1,0 +1,58 @@
+---
+// The board game's own page. One of the three printed addresses (/islam-o-polee) leads here: see "Printed addresses
+// never change" in AGENTS.md before moving or renaming anything.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../components/PageHeader.astro";
+import BoardGameLinks from "../../../components/BoardGameLinks.astro";
+import BoardGameStyle from "../../../components/BoardGameStyle.astro";
+import links from "../../../data/board-game.json";
+import { ui, LANGS, type Lang } from "../../../lib/i18n";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const B = T.board_game;
+const film = links.film as string | null;
+---
+<BaseLayout lang={lang} title="Islam-o-polee" description={B.lede} path={`/${lang}/islam-o-polee/`}>
+  <div data-pagefind-body>
+    <BoardGameStyle />
+    <PageHeader title="Islam-o-polee" lede={B.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: T.games.title, href: `/${lang}/games/` }, { label: "Islam-o-polee" }]} crumbsLabel={T.entity.breadcrumb}>
+      <ul class="bg-pills ui">{B.facts.split(" · ").map((fact: string) => <li>{fact}</li>)}</ul>
+      <BoardGameLinks lang={lang} />
+      <p class="bg-support ui"><a href={`/${lang}/foundation/`}>{B.support}</a></p>
+    </PageHeader>
+    <div class="wrap museum-browser-frame bg-page">
+      <figure class="bg-hero">
+        <img src="/media/board-game/islam-o-polee-box.webp" alt={B.image_alt} width="1200" height="900" />
+        <figcaption class="ui">{B.image_note}</figcaption>
+      </figure>
+      <div class="bg-grid">
+        <section class="bg-card">
+          <h2>{B.how_title}</h2>
+          <p>{B.how}</p>
+          <figure><img src="/media/board-game/islam-o-polee-cards.webp" alt={B.alt_cards} width="1000" height="750" loading="lazy" /></figure>
+        </section>
+        <section class="bg-card">
+          <h2>{B.box_title}</h2>
+          <p>{B.box}</p>
+          <figure><img src="/media/board-game/islam-o-polee-contents.webp" alt={B.alt_contents} width="1000" height="750" loading="lazy" /></figure>
+        </section>
+        <section class="bg-card">
+          <h2>{B.film_title}</h2>
+          {film
+            ? <a class="bg-play" href={film} target="_blank" rel="noopener" aria-label={B.film}><img src="/media/board-game/islam-o-polee-board.webp" alt={B.alt_board} width="1000" height="750" loading="lazy" /><span aria-hidden="true"></span></a>
+            : <figure><img src="/media/board-game/islam-o-polee-board.webp" alt={B.alt_board} width="1000" height="750" loading="lazy" /></figure>}
+          <p class="muted">{B.ai}</p>
+        </section>
+        <section class="bg-card">
+          <h2>{B.rules}</h2>
+          <p>{B.english}</p>
+          <p>{B.made}</p>
+          <p class="muted">{B.honest}</p>
+          <BoardGameLinks lang={lang} tone="card" />
+        </section>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

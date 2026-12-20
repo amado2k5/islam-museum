@@ -1,0 +1,44 @@
+---
+// The rulebook. One of the three printed addresses (/islam-o-polee/rules) leads here and must keep working. The words
+// are written by boardgame/build/manual.py from the printed rulebook, in English like the game.
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../components/PageHeader.astro";
+import rules from "../../../../data/islam-o-polee-rules.en.html?raw";
+import { ui, LANGS, type Lang } from "../../../../lib/i18n";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const B = T.board_game;
+---
+<BaseLayout lang={lang} title={`Islam-o-polee · ${B.rules}`} description={B.how} path={`/${lang}/islam-o-polee/rules/`}>
+  <div data-pagefind-body>
+    <PageHeader title={B.rules} lede={B.english} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: "Islam-o-polee", href: `/${lang}/islam-o-polee/` }, { label: B.rules }]} crumbsLabel={T.entity.breadcrumb} />
+    <div class="wrap museum-browser-frame" style="padding-block:32px">
+      <article class="reading ui-body bg-rules" lang="en" dir="ltr">
+        <Fragment set:html={rules} />
+      </article>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  /* The site's reset removes list marks and heading sizes; the rulebook needs both back. */
+  .bg-rules :global(section) { margin-block-end: 28px; }
+  .bg-rules :global(h3) { font-size: 1.15em; font-weight: 700; margin: 18px 0 6px; }
+  .bg-rules :global(h4) { font-weight: 700; margin: 0 0 4px; }
+  .bg-rules :global(ul) { list-style: disc; padding-inline-start: 22px; }
+  .bg-rules :global(ol) { list-style: decimal; padding-inline-start: 26px; }
+  .bg-rules :global(li) { margin-block-end: 5px; }
+  .bg-rules :global(dt) { font-weight: 700; }
+  .bg-rules :global(dd) { margin: 0 0 8px; }
+  .bg-rules :global(aside.box) { border-inline-start: 4px solid currentColor; padding: 10px 14px 2px; margin: 12px 0; }
+  .bg-rules :global(table) { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
+  .bg-rules :global(th), .bg-rules :global(td) { border: 1px solid currentColor; padding: 6px 10px; text-align: start; vertical-align: top; }
+  .bg-rules :global(svg.setup) { display: block; width: 100%; height: auto; margin: 14px 0 8px; }
+  .bg-rules :global(.dot svg) { display: inline-block; vertical-align: -2px; }
+  .bg-rules :global(.house) { display: flex; gap: 12px; margin-block-end: 14px; }
+  .bg-rules :global(.house .hi) { flex: 0 0 44px; }
+  .bg-rules :global(.say) { font-weight: 400; margin-inline-start: 6px; }
+  .bg-rules :global(.yr), .bg-rules :global(.adr), .bg-rules :global(.seal) { opacity: 0.75; overflow-wrap: anywhere; }
+</style>
