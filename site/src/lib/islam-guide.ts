@@ -7,6 +7,6 @@ export const TOPICS = [
   ["who-was-muhammad", "what-is-mecca", "what-is-hijra", "what-is-medina", "who-led-muslims-after-prophet", "what-is-difference-sunni-shia"],
   ["what-is-mosque", "what-is-qibla", "what-is-wudu", "what-is-kaaba", "what-are-the-eids", "what-is-sadaqa"],
 ].map(group => group.map(slug => "question/" + slug));
-export const GATE_TOPICS = [...TOPICS.map(group => group[0]), "question/what-is-hijra"];
+export const GATE_TOPICS = [...TOPICS.map(group => group[0]), "question/what-is-hijra", "question/how-does-a-person-become-muslim"];
 const connected = new Set([...TOPICS.flat(), "concept/islam-din", "concept/five-pillars", "concept/shahada", "concept/iman", "concept/ihsan"]);
 export const linksToIntro = (id: string) => connected.has(id);
