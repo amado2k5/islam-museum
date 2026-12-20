@@ -60,7 +60,8 @@ for (const page of ["index.html", "404.html"]) {
   const html = readFileSync(join(dir, page), "utf8");
   for (const m of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
     // The not-found page names the museum, which is where it sends a visitor; it loads nothing from there.
-    if (/^(?:https?:)?\/\//.test(m[1]) && !(page === "404.html" && /^https:\/\/(uat\.)?islam\.museum\//.test(m[1]))) problems.push(`${page} asks for ${m[1]} from another origin`);
+    // The page's own canonical address likewise names where it lives and loads nothing.
+    if (/^(?:https?:)?\/\//.test(m[1]) && !(page === "404.html" && /^https:\/\/(uat\.)?islam\.museum\//.test(m[1])) && m[1] !== "https://dive.islam.museum/") problems.push(`${page} asks for ${m[1]} from another origin`);
   }
   if (/\sstyle="/.test(html)) problems.push(`${page} has a style attribute, which the content security policy refuses`);
   if (/<script(?![^>]*\bsrc=)/.test(html)) problems.push(`${page} has an inline script, which the content security policy refuses`);
