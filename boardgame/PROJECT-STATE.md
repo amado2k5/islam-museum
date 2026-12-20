@@ -83,9 +83,10 @@ Game id `5A6C4C50-FC02-11F1-8214-803EFB2C9385`, account `islam_museum`, name **I
   18 December; a fixed figure, to recheck when the buy button is pointed at TGC), quantity 0, type "Board game", in the Gifts and
   Kids collections (the founder's choice; there is no Games collection). The prompt is `docs/shop-listing-prompt.md` (the first request; the price, description, last line and collections were corrected
   afterwards, as above).
-- **How-to-play film:** `build/walkthrough.py` cuts it (14 narrated scenes, about 3 minutes). Narration recorded at
-  ElevenLabs (voice Cee Well, Eleven v4), **not downloaded yet**: the founder's OK is wanted. Not uploaded; show him
-  the film and the YouTube text first.
+- **How-to-play film:** `build/walkthrough.py` (14 narrated scenes, 2:55; narration from ElevenLabs, voice Cee Well,
+  Eleven v4, in `proof/video/walk-narration.mp3`, checked word for word with their speech-to-text). Published on
+  19 December to the museum's YouTube channel only: `https://youtu.be/iFRWUjGAjfc` (marked AI, not made for kids).
+  The founder's instruction: nothing to Facebook or Instagram, which also drops the Facebook post of the short film.
 
 ## Gemini's review (19 December 2026, Gemini in the founder's Chrome, "Auto" mode)
 
@@ -113,9 +114,8 @@ do not order a print yet. Checked against the files:
 
 ## Open, in order
 
-1. **Founder:** verify the Meta account for the
-   Facebook post; deploy (the printed addresses must be live before a copy ships).
-2. **Then:** post the film on Facebook; when the community test passes, fill in the Crowd Sale with a US$6
+1. **Founder:** deploy (the printed addresses must be live before a copy ships).
+2. **Then:** when the community test passes, fill in the Crowd Sale with a US$6
    payout and show it to him before it is submitted; put The Game Crafter and preorder links in
    `site/src/data/board-game.json`.
 3. **The proof copy, when it arrives:** check the box fit, the text on the cards' safe line, the white titles on the
