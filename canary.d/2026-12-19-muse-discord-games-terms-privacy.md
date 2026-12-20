@@ -1,6 +1,3 @@
-# Discord Daily Games terms/privacy pages
-
-- Added static Terms, Privacy and landing pages under `site/public/discord-games/` for the Discord application "Islam Museum Daily Games" (1583990224302776513) App Verification.
-- URLs after deploy: https://islam.museum/discord-games/terms.html and https://islam.museum/discord-games/privacy.html
-- Added `docs/discord-games-hosting.md`: Activity bundle (~53 MB) hosts separately (suggested discord-games.islam.museum via Cloudflare Pages, Ahmad deploy), URL Mapping `/` → that host.
-- No UI, layout, JS or existing-page changes.
+### Added
+- The Discord Daily Games app now has its own landing, Terms and Privacy pages at https://islam.museum/discord-games/ (Terms: https://islam.museum/discord-games/terms.html, Privacy: https://islam.museum/discord-games/privacy.html), so Discord can verify the app and players can read its rules before joining.
+- A hosting plan for the Discord Activity bundle is recorded with the pages, so the games can be served from their own address without changing the museum site itself.
