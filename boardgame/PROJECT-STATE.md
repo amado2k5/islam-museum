@@ -81,7 +81,8 @@ Game id `5A6C4C50-FC02-11F1-8214-803EFB2C9385`, account `islam_museum`, name **I
 - **shop.islam.museum** lists the game as "Coming Soon" (added by the founder's Muse assistant):
   `/products/islam-o-polee-the-islam-museum-board-game-coming-soon`. C$168.99 (US$116.99 at the Bank of Canada rate of
   18 December; a fixed figure, to recheck when the buy button is pointed at TGC), quantity 0, type "Board game", in the Gifts and
-  Kids collections (the founder's choice; there is no Games collection). The prompt is `proof/muse-shopify-prompt.md`.
+  Kids collections (the founder's choice; there is no Games collection). The prompt is `docs/shop-listing-prompt.md` (the first request; the price, description, last line and collections were corrected
+  afterwards, as above).
 - **How-to-play film:** `build/walkthrough.py` cuts it (14 narrated scenes, about 3 minutes). Narration recorded at
   ElevenLabs (voice Cee Well, Eleven v4), **not downloaded yet**: the founder's OK is wanted. Not uploaded; show him
   the film and the YouTube text first.
