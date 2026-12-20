@@ -12,12 +12,19 @@ const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
 const B = T.board_game;
 const film = links.film as string | null;
+const howto = links.howto as string | null;
 ---
 <BaseLayout lang={lang} title={`Islam-o-polee · ${B.film_title}`} description={B.lede} path={`/${lang}/islam-o-polee/video/`}>
   <div data-pagefind-body>
     <BoardGameStyle />
     <PageHeader title={B.film_title} lede="Islam-o-polee" crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: "Islam-o-polee", href: `/${lang}/islam-o-polee/` }, { label: B.film_title }]} crumbsLabel={T.entity.breadcrumb} />
     <div class="wrap museum-browser-frame bg-page">
+      {howto && (
+        <figure class="bg-hero">
+          <a class="bg-play bg-play-low" href={howto} target="_blank" rel="noopener" aria-label={B.howto}><img src="/media/board-game/islam-o-polee-howto.webp" alt={B.alt_howto} width="1000" height="563" /><span aria-hidden="true"></span></a>
+          <figcaption class="ui">{B.howto}</figcaption>
+        </figure>
+      )}
       <figure class="bg-hero">
         {film
           ? <a class="bg-play" href={film} target="_blank" rel="noopener" aria-label={B.film}><img src="/media/board-game/islam-o-polee-board.webp" alt={B.alt_board} width="1000" height="750" /><span aria-hidden="true"></span></a>

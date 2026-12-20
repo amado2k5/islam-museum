@@ -13,6 +13,7 @@ const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
 const B = T.board_game;
 const film = links.film as string | null;
+const howto = links.howto as string | null;
 ---
 <BaseLayout lang={lang} title="Islam-o-polee" description={B.lede} path={`/${lang}/islam-o-polee/`}>
   <div data-pagefind-body>
@@ -31,6 +32,7 @@ const film = links.film as string | null;
         <section class="bg-card">
           <h2>{B.how_title}</h2>
           <p>{B.how}</p>
+          {howto && <a class="bg-play bg-play-low" href={howto} target="_blank" rel="noopener" aria-label={B.howto}><img src="/media/board-game/islam-o-polee-howto.webp" alt={B.alt_howto} width="1000" height="563" loading="lazy" /><span aria-hidden="true"></span></a>}
           <figure><img src="/media/board-game/islam-o-polee-cards.webp" alt={B.alt_cards} width="1000" height="750" loading="lazy" /></figure>
         </section>
         <section class="bg-card">

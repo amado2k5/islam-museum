@@ -84,7 +84,8 @@ Game id `5A6C4C50-FC02-11F1-8214-803EFB2C9385`, account `islam_museum`, name **I
   Kids collections (the founder's choice; there is no Games collection). The prompt is `docs/shop-listing-prompt.md` (the first request; the price, description, last line and collections were corrected
   afterwards, as above).
 - **How-to-play film:** `build/walkthrough.py` (14 narrated scenes, 2:55; narration from ElevenLabs, voice Cee Well,
-  Eleven v4, in `proof/video/walk-narration.mp3`, checked word for word with their speech-to-text). Published on
+  Eleven v4, in `proof/video/walk-narration.mp3`, checked word for word with their speech-to-text). Linked from the
+  game's pages and banner (`howto` in `site/src/data/board-game.json`). Published on
   19 December to the museum's YouTube channel only: `https://youtu.be/iFRWUjGAjfc` (marked AI, not made for kids).
   The founder's instruction: nothing to Facebook or Instagram, which also drops the Facebook post of the short film.
 

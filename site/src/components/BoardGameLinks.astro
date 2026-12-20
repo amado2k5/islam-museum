@@ -11,8 +11,10 @@ const main = tone === "dark" ? "btn btn-gold" : "btn btn-lapis";
 const other = tone === "dark" ? "btn btn-line" : "btn btn-outline";
 const rules = { label: B.rules, href: `/${lang}/islam-o-polee/rules/`, outside: false };
 const film = { label: B.film, href: links.film as string | null, outside: true };
+const howto = { label: B.howto, href: links.howto as string | null, outside: true };
 const items = [
   ...(about ? [{ label: B.more, href: `/${lang}/islam-o-polee/`, outside: false }] : []),
+  ...(howto.href ? [howto] : []),
   ...(film.href ? [film, rules] : [rules, film]),
   { label: B.shop, href: links.shop as string | null, outside: true },
   { label: B.preorder, href: links.preorder as string | null, outside: true },
