@@ -193,13 +193,14 @@ test("legacy time-browser year URLs redirect to the explorer front page", () => 
   assert.deepEqual(resolve("/en/time-browser/guide/"), { type: "r2", key: "en/time-browser/guide/index.html" });
 });
 
-test("quick file caching is limited to discovery files and podcast assets", async () => {
+test("quick file caching is limited to discovery, podcast and Discord Games legal files", async () => {
   const { isQuickFile } = await import("../src/route.js");
   for (const path of ["/podcast/feed.xml", "/podcast/feed-ar.xml", "/podcast/university-feed.xml",
-    "/podcast/university-cover.jpg", "/robots.txt", "/BingSiteAuth.xml"]) {
+    "/podcast/university-cover.jpg", "/robots.txt", "/BingSiteAuth.xml",
+    "/discord-games/index.html", "/discord-games/terms.html", "/discord-games/privacy.html"]) {
     assert.equal(isQuickFile(path), true);
   }
-  for (const path of ["/feed.xml", "/podcast/big.mp3", "/en/", "/sitemap.xml", "/robots.txt/"]) {
+  for (const path of ["/feed.xml", "/podcast/big.mp3", "/en/", "/sitemap.xml", "/robots.txt/", "/discord-games/other.html"]) {
     assert.equal(isQuickFile(path), false);
   }
 });

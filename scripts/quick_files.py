@@ -1,4 +1,4 @@
-"""Build and publish only tracked podcast files and selected discovery files."""
+"""Build and publish only tracked podcast, discovery and Discord Games legal files."""
 from email.utils import parsedate_to_datetime
 from hashlib import sha256
 from pathlib import Path
@@ -35,8 +35,9 @@ def selection(value):
             paths.add(key)
     require(0 < len(paths) <= 30, "Select 1–30 quick files")
     for key in paths:
-        require(key in ROOT or re.fullmatch(r"podcast/[a-z0-9-]+\.(xml|jpg|png)", key),
-                "Use podcasts, podcast/<filename>.xml/.jpg/.png, robots.txt or BingSiteAuth.xml")
+        require(key in ROOT or re.fullmatch(r"podcast/[a-z0-9-]+\.(xml|jpg|png)", key)
+                or re.fullmatch(r"discord-games/(index|terms|privacy)\.html", key),
+                "Use podcasts, podcast/<filename>.xml/.jpg/.png, discord-games/(index|terms|privacy).html, robots.txt or BingSiteAuth.xml")
     return sorted(paths, key=lambda k: (k.endswith(".xml"), k))
 
 
@@ -46,6 +47,11 @@ def validate(key, data):
         require(data.startswith(b"\xff\xd8\xff"), "Invalid JPEG")
     elif key.endswith(".png"):
         require(data.startswith(b"\x89PNG\r\n\x1a\n"), "Invalid PNG")
+    elif key.endswith(".html"):
+        text = data.decode("utf-8")
+        require(text.lstrip().lower().startswith("<!doctype html") and "<title>" in text.lower()
+                and "</html>" in text.lower(), f"{key}: expected a complete HTML page")
+        return
     elif key == "robots.txt":
         lines = [s.strip().lower() for s in data.decode().splitlines()]
         require("user-agent: *" in lines and "allow: /" in lines and "disallow: /" not in lines
@@ -135,7 +141,8 @@ def publish(files, temp):
     for key in changed:
         file = temp / "object"
         file.write_bytes(files[key])
-        mime = {"xml": "application/xml", "txt": "text/plain", "jpg": "image/jpeg", "png": "image/png"}
+        mime = {"xml": "application/xml", "txt": "text/plain", "jpg": "image/jpeg", "png": "image/png",
+                "html": "text/html; charset=utf-8"}
         aws("put-object", "--key", key, "--body", str(file), "--cache-control", "no-store",
             "--content-type", mime[key.split(".")[-1]])
         aws("get-object", "--key", key, str(temp / "verify"))
