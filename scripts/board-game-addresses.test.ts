@@ -62,7 +62,7 @@ describe("the board game's printed addresses", () => {
   // site/public/media/ is ignored by git except for named folders: a picture left out never reaches the built site.
   it("keeps the pages' pictures in git", () => {
     const tracked = execFileSync("git", ["ls-files", "site/public/media/board-game"], { cwd: root, encoding: "utf8" });
-    for (const name of ["box", "board", "cards", "contents"]) {
+    for (const name of ["box", "board", "cards", "contents", "howto"]) {
       expect(tracked, name).toContain(`site/public/media/board-game/islam-o-polee-${name}.webp`);
     }
   });
