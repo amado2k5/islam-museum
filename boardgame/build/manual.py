@@ -13,7 +13,7 @@ import os, re, sys
 import pymupdf
 from art import (C, REGION, HOUSE, ROMAN, OUT, ROOT, URL_GAME, URL_VIDEO, URL_RULES, load, esc, icon_svg, shape_name, gold, girih,
                  logo, qr, font_css, chrome, render, page)
-from art import wordmark
+from art import wordmark, REPO
 import parts
 
 core, charters, misc = load("core"), load("charters"), load("misc")
@@ -275,6 +275,24 @@ i,em{{font-style:normal}}
 """
 
 
+def web_fragment():
+    """The rulebook's words for the museum's page at /islam-o-polee/rules: same text and tables, no print pictures."""
+    src = open(os.path.join(ROOT, "rules", "rulebook.html"), encoding="utf-8").read()
+    src = re.sub(r"<!-- Islam-o-polee.*?-->", "", src, count=1, flags=re.S)
+    fills = {"TABLE-START": table_start(), "TABLE-TIERS": table_tiers(), "TABLE-ERAS": table_eras(), "HOUSES": houses(), "GAZETTEER": gazetteer(),
+             "LUMINARIES": luminaries(), "CHRONICLE": chronicle(), "GLOSSARY": glossary(), "METHOD": METHOD, "FIG-BOX": "",
+             "FIG-BOARD": "", "FIG-QR": "", "FIG-SETUP": fig_setup()}
+    for k, v in fills.items():
+        src = src.replace(f"<!--{k}-->", v)
+    src = re.sub(r"<img[^>]*file://[^>]*>", "", src)
+    src = re.sub(r"<image[^>]*file://[^>]*?(/>|></image>)", "", src)
+    assert "file://" not in src and "<!--" not in src, "the web copy still points at a local file or an unfilled mark"
+    out = os.path.join(REPO, "site", "src", "data", "islam-o-polee-rules.en.html")
+    with open(out, "w", encoding="utf-8") as f:
+        f.write("<!-- Written by boardgame/build/manual.py from boardgame/rules/rulebook.html. Do not edit by hand. -->\n" + src.strip() + "\n")
+    print("web rules:", out, len(src), "characters")
+
+
 def build_html(css, easy=False):
     src = open(os.path.join(ROOT, "rules", "rulebook.html"), encoding="utf-8").read()
     src = re.sub(r"<!-- Islam-o-polee.*?-->", "", src, count=1, flags=re.S)
@@ -326,6 +344,7 @@ def small_type(doc, floor):
 
 
 def main():
+    web_fragment()
     src_dir, pdf_dir, png_dir = os.path.join(OUT, "src"), os.path.join(OUT, "pdf"), os.path.join(OUT, "print", "booklet")
     for d in (src_dir, pdf_dir, png_dir):
         os.makedirs(d, exist_ok=True)

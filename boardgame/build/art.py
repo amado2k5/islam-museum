@@ -19,6 +19,7 @@ FONTS = os.environ.get("ISLAM_O_POLEE_FONTS", "/Users/ahmedabdelaal/Documents/Gi
 SCALE = 3
 
 # Fixed addresses printed on the box, the manual and the board (see docs/engineering/111).
+# PERMANENT. These three are printed as QR codes and can never change (AGENTS.md, "Printed addresses never change").
 URL_GAME = "https://islam.museum/islam-o-polee"
 URL_VIDEO = "https://islam.museum/islam-o-polee/video"
 URL_RULES = "https://islam.museum/islam-o-polee/rules"

@@ -1,0 +1,25 @@
+---
+// The banner for the museum's printed board game, above the digital games. Its look follows the landing page's newest
+// banner (DiveFront.astro): lapis ground, gold eyebrow, large title, one line, pill buttons, the picture on the side.
+import { ui, type Lang } from "../lib/i18n";
+import BoardGameLinks from "./BoardGameLinks.astro";
+import BoardGameStyle from "./BoardGameStyle.astro";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const B = ui(lang).board_game;
+---
+<section class="bgf" aria-labelledby="board-game-h">
+  <BoardGameStyle />
+  <div>
+    <p class="bgf-eyebrow ui">{B.kind}</p>
+    <h2 id="board-game-h" class="bgf-title" lang="en" dir="ltr">Islam-o-polee</h2>
+    <p class="bgf-lede">{B.lede}</p>
+    <ul class="bg-pills ui">{B.facts.split(" · ").map((fact: string) => <li>{fact}</li>)}</ul>
+    <BoardGameLinks lang={lang} about />
+    <p class="bgf-note ui">{B.english}</p>
+  </div>
+  <figure class="bgf-pic">
+    <a href={`/${lang}/islam-o-polee/`}><img src="/media/board-game/islam-o-polee-box.webp" alt={B.image_alt} width="1200" height="900" /></a>
+    <figcaption class="ui">{B.image_note}</figcaption>
+  </figure>
+</section>

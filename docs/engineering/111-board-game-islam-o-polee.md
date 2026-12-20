@@ -139,8 +139,7 @@ any piece.** Every region has a colour and a
 shape, every House a colour and an emblem, so nothing depends on colour alone. The museum's own mark is on the box
 lid, sides and base, on the board and on the rulebook's covers. Details: `boardgame/docs/art-bible.md`.
 
-QR codes on the box base, the board face and the rulebook point to three fixed addresses that do not exist yet and
-need the founder's word: `islam.museum/islam-o-polee`, `islam.museum/islam-o-polee/video`, `islam.museum/islam-o-polee/rules`.
+QR codes on the box base, the board face and the rulebook point to the three permanent addresses of section 11.
 
 ## 7. Facts
 
@@ -216,9 +215,33 @@ box lid were made to meet.
 
 ## 10. What is not done
 
-No human playtest. No proof copy ordered, so no printed copy has been seen: the box fit, the colours, the text that
-sits on the cards' safe line and the 8-point token labels are unchecked on paper. No shipping quote. Not published.
-No site page and no redirects: the three addresses in the QR codes (`islam.museum/islam-o-polee`, `/islam-o-polee/video`,
-`/islam-o-polee/rules`) do not exist and need the founder's word. No film. The English-only instruction for the game's page
-on the site conflicts with the seven-language rule of `AGENTS.md` and needs the founder's ruling before that page is
-written.
+No human playtest. No proof copy bought yet, so no printed copy has been seen: the box fit, the colours, the text that
+sits on the cards' safe line and the 8-point token labels are unchecked on paper. No shipping quote. Not published, no
+crowd sale yet (it needs the purchased copy, a contact email on the designer profile, the community test and a link to
+the film). The museum's pages for the game are written but not deployed (section 11). A 49-second film is cut
+(`build/film.py`: AI-generated cartoon family and voices, the board, cards and pieces from the print files, ending
+"Preordering will be available soon"); posted on 19 December to YouTube (`https://youtu.be/VKDW07E_8UA`) and Instagram; Facebook waits on the founder's
+account check. The pages and the game are English only by the founder's
+instruction of 19 December 2026; the site's menus and labels for them are in all seven languages.
+
+## 11. Printed addresses (permanent)
+
+Fixed by the founder on 19 December 2026. The rule is in `AGENTS.md` ("Printed addresses never change").
+
+| Printed as a QR code | Leads to today | Printed on |
+| --- | --- | --- |
+| `islam.museum/islam-o-polee` | `/en/islam-o-polee/` | board face, box base, rulebook |
+| `islam.museum/islam-o-polee/video` | `/en/islam-o-polee/video/` | box base, rulebook |
+| `islam.museum/islam-o-polee/rules` | `/en/islam-o-polee/rules/` | box base, rulebook |
+
+- The mapping is six lines at the end of `site/public/_redirects` (each address with and without the closing slash),
+  status 302. The pages are `site/src/pages/[lang]/islam-o-polee/`.
+- `scripts/board-game-addresses.test.ts` fails if a printed address in `boardgame/build/art.py` changes, a redirect
+  line goes missing, or a target page no longer exists.
+- To move a page: add the new page, change only the targets of the six lines, keep the old page until the new one is
+  live, and check the three QR codes again.
+- **The addresses work only after a deploy.** They must be live and checked on the public site before the first copy
+  ships.
+- The rules page's words are written by `boardgame/build/manual.py`; run it after a change to the rulebook. The film,
+  The Game Crafter's shop page and the preorder link are set in `site/src/data/board-game.json`.
+

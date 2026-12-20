@@ -212,3 +212,5 @@ this set. Facts here were taken from `docs/plan/*`, `docs/status.md`,
 `docs/adr/*`, `package.json`, `.github/workflows/*` and the `data/` tree at
 the time of writing; live counts are always in `docs/coverage.md` and
 `api/v1/meta/coverage.json`.
+
+- [111. The board game: Islam-o-polee](111-board-game-islam-o-polee.md): the printed game, its state at The Game Crafter, and the printed addresses that never change.

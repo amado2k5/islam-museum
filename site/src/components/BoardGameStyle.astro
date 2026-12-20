@@ -1,0 +1,6 @@
+---
+// Puts board-game.css into the page that uses it, and into no other (as DiveFront.astro does for its banner).
+import css from "./board-game.css?raw";
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").trim();
+---
+<style is:inline set:html={min}></style>

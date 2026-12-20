@@ -4,6 +4,7 @@
 // imports nothing of theirs: the list below is kept in step with gaming/games/registry.json by scripts/games-page.test.ts.
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHeader from "../../../components/PageHeader.astro";
+import BoardGameBanner from "../../../components/BoardGameBanner.astro";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
 
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
@@ -51,6 +52,7 @@ const titleFaces = GAMES.map((id) => `@font-face { font-family: "im-title-${id}"
   <PageHeader title={G.title} lede={G.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: G.title }]} crumbsLabel={T.entity.breadcrumb} />
 
   <div class="wrap museum-browser-frame" style="padding-block:40px 20px">
+    <BoardGameBanner lang={lang} />
     <section aria-labelledby="games-list-h" class="p-sec">
       <h2 id="games-list-h">{G.list}</h2>
       <ul class="g-list">
