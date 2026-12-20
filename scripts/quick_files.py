@@ -163,6 +163,26 @@ def check_route(site, key):
                 "Build shared from current main and deploy shared parts to this environment first.")
 
 
+# Cloudflare injects its WebMCP bridge script into every HTML response at the
+# edge, so a quick HTML page's public bytes are the R2 object plus exactly this
+# one tag (observed live 19 Dec 2026 on all three discord-games pages; removing
+# it restores byte equality). Verification stays exact apart from that tag:
+# any other difference, a second copy, or a changed attribute still fails.
+WEBMCP_BRIDGE = re.compile(
+    rb'<script type="module" async fetchpriority="low" '
+    rb'src="https://(?:uat\.)?islam\.museum/\.webmcp/bridge\.js" '
+    rb'data-packs="mcp-server-client" data-mcp-url="/v1/graph/mcp"></script>')
+
+
+def public_bytes_match(key, data, live):
+    if live == data:
+        return True
+    if not key.endswith(".html"):
+        return False
+    stripped, count = WEBMCP_BRIDGE.subn(b"", live, count=1)
+    return count == 1 and stripped == data
+
+
 def deploy(files):
     bucket, site = SITES[os.environ["TARGET"]]
     require(os.environ["BUCKET"] == bucket and os.environ["SITE_URL"].rstrip("/") == site,
@@ -184,7 +204,7 @@ def deploy(files):
         publish(files, Path(folder))
     for key, data in files.items():
         with urlopen(site + "/" + key, timeout=30) as page:
-            require(page.status == 200 and page.read(len(data) + 1) == data,
+            require(page.status == 200 and public_bytes_match(key, data, page.read(len(data) + 512)),
                     f"{key}: R2 verified but public bytes differ at {site}/{key}. "
                     f"Cache status: {page.headers.get('cf-cache-status', 'unknown')}. "
                     "Check the active shared Worker before retrying.")

@@ -38,6 +38,20 @@ class QuickFiles(unittest.TestCase):
         with self.assertRaises(ValueError):
             q.validate("discord-games/terms.html", b"<p>no doctype or title</p>")
 
+    def test_public_html_bytes_allow_only_webmcp_bridge(self):
+        key = "discord-games/terms.html"
+        data = (q.PUBLIC / key).read_bytes()
+        bridge = (b'<script type="module" async fetchpriority="low" '
+                  b'src="https://islam.museum/.webmcp/bridge.js" '
+                  b'data-packs="mcp-server-client" data-mcp-url="/v1/graph/mcp"></script>')
+        live = data.replace(b"</title>", b"</title>" + bridge, 1)
+        self.assertTrue(q.public_bytes_match(key, data, data))
+        self.assertTrue(q.public_bytes_match(key, data, live))
+        self.assertFalse(q.public_bytes_match(key, data, live + bridge))
+        self.assertFalse(q.public_bytes_match(key, data, live.replace(b"bridge.js", b"other.js")))
+        self.assertFalse(q.public_bytes_match(key, data, live.replace(b"Terms", b"Changed", 1)))
+        self.assertFalse(q.public_bytes_match("podcast/feed.xml", b"x", b"x" + bridge))
+
     def test_bad_feed(self):
         data = (q.PUBLIC / "podcast/feed.xml").read_bytes()
         one = data[data.index(b"<item>"):data.index(b"</item>") + 7]
