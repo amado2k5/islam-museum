@@ -198,6 +198,10 @@ ${c.adults ? `<li><a href="${adultsOf(ctx, c)}">${U("home.adults")}</a></li>` : 
 </ul>
 <div class="offline-box js-only" data-offline hidden></div>
 </section>
+${c.podcast_video ? `<section aria-labelledby="podcast-video-h"><h2 id="podcast-video-h">${U("course.podcastVideoHead")}</h2>
+<p>${U("course.podcastVideoNote")}</p>
+<h3 lang="en">${esc(c.podcast_video.title)}</h3>
+<ul class="link-list"><li><a href="${esc(c.podcast_video.youtube)}" rel="noopener">${U("course.podcastVideoWatch")}</a></li></ul></section>` : ""}
 ${c.book ? `<section aria-labelledby="book-h"><h2 id="book-h">${U("course.bookHead")}</h2>
 <p>${U("course.bookNote")}</p>
 <h3 lang="en">${esc(c.book.title)}</h3>
@@ -561,12 +565,16 @@ export function podcastPage(ctx, c) {
 <header class="page-head"><p class="eyebrow"><a href="${ctx.url("course", c)}">${esc(c.short)}</a>${draftTag(ctx, p)}</p>
 <h1>${inline(p.title)}</h1><p class="lede">${inline(p.question)}</p>${prose(p.summary)}
 <p class="note">${U("time.minutes", { n: p.target_minutes })} · ${esc(p.episode)} · ${U("course.english")}</p></header>
+${c.podcast_video ? `<section aria-labelledby="podcast-video-h"><h2 id="podcast-video-h">${U("course.podcastVideoHead")}</h2>
+<p>${U("course.podcastVideoNote")}</p>
+<h3 lang="en">${esc(c.podcast_video.title)}</h3>
+<ul class="link-list"><li><a href="${esc(c.podcast_video.youtube)}" rel="noopener">${U("course.podcastVideoWatch")}</a></li></ul></section>` : ""}
 ${hasAudio ? `<section class="player" aria-labelledby="pl-h" data-player><h2 id="pl-h">${U("podcast.listen")}</h2>
 ${recorded ? "" : `<p class="notice" role="note">${U("podcast.unreviewedAudio")}</p>`}
 <audio controls preload="none" src="/media/${esc(p.audio.file)}"></audio>
 <p class="player-tools"><span class="js-only speed" role="group" aria-label="${esc(ctx.text("podcast.speed"))}" data-i18n-aria-label="podcast.speed"><span class="speed-l" aria-hidden="true">${U("podcast.speed")}</span>${[["0.75", "0.75×"], ["1", "1×"], ["1.25", "1.25×"]].map(([v, t]) => `<button type="button" class="btn btn-quiet" data-speed="${v}" aria-pressed="${v === "1"}">${t}</button>`).join("")}</span>
 <a class="btn btn-quiet" href="/media/${esc(p.audio.file)}" download>${icon("print")}${U("podcast.download")}</a> <a class="btn btn-quiet" href="#ch-h">${U("podcast.transcript")}</a></p>
-<p class="note">${inline(p.audio.performers)}</p></section>` : `<p class="notice" role="note">${U("podcast.notRecorded")}</p>`}
+<p class="note">${inline(p.audio.performers)}</p></section>` : c.podcast_video ? "" : `<p class="notice" role="note">${U("podcast.notRecorded")}</p>`}
 <section aria-labelledby="ki-h"><h2 id="ki-h">${U("podcast.ideas")}</h2><ol class="points">${p.key_ideas.map((k) => `<li>${inline(k)}</li>`).join("")}</ol></section>
 <section aria-labelledby="ch-h"><h2 id="ch-h" tabindex="-1">${U(hasAudio ? "podcast.transcript" : "podcast.script")}</h2>
 ${p.chapters.map((ch) => `<section class="chapter" id="${domId(ch.id)}"><h3><span class="l-m">${esc(ch.start)}</span> ${inline(ch.title)}</h3>${hasAudio ? `<p class="js-only"><button type="button" class="btn btn-quiet" data-seek="${secs(ch.start)}">${icon("listen")}${U("podcast.playFrom")}</button></p>` : ""}<p class="note">${U("podcast.action")} ${inline(ch.action)}</p>

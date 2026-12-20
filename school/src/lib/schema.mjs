@@ -414,6 +414,10 @@ export function checkSite(site, opts = {}) {
         ebook: { check: (v, ww) => { if (!/^https:\/\/www\.lulu\.com\/shop\/[a-z0-9-]+\/[a-z0-9-]+\/ebook\/product-[a-z0-9]+\.html$/.test(String(v))) E(ww, "must be the Lulu ebook address of this course book"); } },
         paperback: { check: (v, ww) => { if (!/^https:\/\/www\.lulu\.com\/shop\/[a-z0-9-]+\/[a-z0-9-]+\/paperback\/product-[a-z0-9]+\.html$/.test(String(v))) E(ww, "must be the Lulu paperback address of this course book"); } },
       }) }),
+      podcast_video: opt({ check: (v, w) => shape(v, w, {
+        title: forAdult(T({ max: 140 })),
+        youtube: { check: (y, ww) => { if (!/^https:\/\/youtu\.be\/[A-Za-z0-9_-]{11}$/.test(String(y))) E(ww, "must be the youtu.be address of this course podcast episode"); } },
+      }) }),
       vocabulary: opt({}), dir: opt({}), fixture: opt({}), unitRecords: opt({}), lessonRecords: opt({}), bridges: opt({}), exhibition: opt({}), podcast: opt({}), adults: opt({}),
     });
     if (c.vocabulary !== undefined) vocabulary(c);
