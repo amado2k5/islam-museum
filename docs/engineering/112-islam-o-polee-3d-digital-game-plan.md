@@ -26,7 +26,7 @@ one on the day you act on it.
 | --- | --- |
 | What it is | A 3D digital edition of the printed game, **free to play**, for **2 to 6 seats**. Each seat is a person on this device, a person online, or a computer House, in any mix (section 4.1). |
 | Where it is published | **itch.io, Steam, PlayStation, Xbox, Nintendo, Apple (iPhone, iPad and Mac App Store), Google Play, Amazon (Fire TV and Fire tablets), and direct downloads for Windows and Mac**, then other stores that are worth it (founder, 20 December 2026). Order in section 5.3. |
-| Engine | **Unity 6 (LTS) with C#.** Unreal is the wrong size for a turn-based board game. Godot is the best open-source fit but its console path is announced, not shipped (section 3). |
+| Engine | **Unity 6 (LTS) with C#, approved by the founder on 20 December 2026.** Unreal is the wrong size for a turn-based board game. Godot is the best open-source fit but its console path is announced, not shipped (section 3). |
 | How the game is built | A **rules kernel** in plain C# with no engine code, fed by the museum's `boardgame/data/*.yaml`, proved equal to the Python simulator by replaying recorded games (section 2.3). The 3D table, interface and stores sit on top of it. |
 | Family on one console | Each person gets a seat and, where the console has the controllers, their own; seats can also share a controller, which suits a turn-based game. Controller limits found: PS5 four, Switch 2 up to eight wireless, Xbox eight (section 2.6). |
 | Online, with nothing hosted by the founder | The kernel is a **headless host** that runs on one player's device, with the platforms' own networking and relay services carrying the traffic. Designed in Phase 1, built last, and a separate decision (section 2.6). |
@@ -39,7 +39,7 @@ one on the day you act on it.
 
 ### Decisions I need from the founder
 
-1. Approve **Unity 6 with C#** as the engine, or ask for a four-week Godot spike first (section 3.4).
+1. ~~Approve the engine~~ **Decided, 20 December 2026: Unity 6 with C#** (founder, in chat). The Godot spike of section 3.4 is not needed unless Unity's terms change.
 2. **Who is the publisher** on each store: the founder personally, or the not-for-profit he intends to incorporate (section 5.2).
 3. **Who pays for a free game**: the stores' fees and the console licence (section 7.1) come from somewhere, and a free game that becomes popular can run up
    online-service costs. Approve a rule that online play switches itself off, and offline play stays, if a service's free allowance is exceeded (section 2.6).
@@ -259,7 +259,7 @@ Phase 6, a separate founder decision (section 6).
 | Localisation | String tables, packages | String tables | `tr()` and translation files |
 | Version today | **Unity 6.7 LTS** available; 6.3 LTS supported to December 2027 | UE 5 (version not read) | **4.8** (download button) |
 
-### 3.2 Recommendation: Unity 6 with C#
+### 3.2 Recommendation: Unity 6 with C# (approved by the founder, 20 December 2026)
 
 1. **The console path exists today and its price is known.** The two other engines cost less on paper but Godot's console route
    is announced for 2027 and Unreal's is the heaviest. A US$2,310 yearly licence is small beside the rest of the console work.
