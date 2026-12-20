@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { loadPredicates, p } from "../lib.js";
-import { configFrom, parseEnv, queryUrl, splitStatements } from "./neo4j-http.js";
+import { configFrom, Neo4jHttp, parseEnv, queryUrl, splitStatements } from "./neo4j-http.js";
 import {
   BOOKKEEPING_NODES, CLASS_PRIORITY, GRAPH_LANGS, KIND_LABELS, STRUCTURAL_TYPES, TIERS, capacity, capacityReport, centuryAh, cslNames, cslYear, flat,
   pascal, project, projectionFromLines, projectionLines, relType, trimToTier, yearsOf, type Projection,
@@ -356,6 +356,14 @@ describe("the Query API client", () => {
     const env = parseEnv("# Wait a few minutes before connecting using these details.\nNEO4J_URI=neo4j+s://abc123.databases.neo4j.io\nNEO4J_USERNAME=abc123\nNEO4J_PASSWORD=p=ss-w0rd\nNEO4J_DATABASE=abc123\nAURA_INSTANCEID=abc123\n\n");
     expect(configFrom(env)).toEqual({ uri: "neo4j+s://abc123.databases.neo4j.io", username: "abc123", password: "p=ss-w0rd", database: "abc123" });
     expect(() => configFrom({ NEO4J_URI: "x" })).toThrow(/NEO4J_URI and NEO4J_PASSWORD/);
+  });
+
+  it("says a paused instance may be the reason when the instance cannot be reached", async () => {
+    const down = (async () => { throw Object.assign(new TypeError("fetch failed"), { cause: { code: "ENOTFOUND" } }); }) as typeof fetch;
+    const db = new Neo4jHttp({ uri: "neo4j+s://abc123.databases.neo4j.io", username: "u", password: "p", database: "neo4j" }, down, 0);
+    const message = await db.run("RETURN 1").then(() => "", (e: Error) => e.message);
+    expect(message).toMatch(/could not reach the instance \(ENOTFOUND\).*paused.*resume/);
+    expect(message).not.toContain("abc123");
   });
 
   it("turns an instance address into its Query API address", () => {
