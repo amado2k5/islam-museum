@@ -12,6 +12,7 @@ import os, sys
 from PIL import Image
 from art import (C, REGION, HOUSE, WING, WING_NAME, KIND_ICON, TIER_ICON, ROMAN, OUT, load, esc, pt, icon, icon_svg,
                  shape_name, girih, gold, star, page, render)
+from art import wordmark
 
 W, H, BLEED, SAFE = 275, 375, 12.5, 25
 ERA_COL = ["", "emerald", "burgundy", "lapis", "brick", "violet", "teal"]
@@ -72,7 +73,7 @@ def card(cid, colour, kick, title, parts, hicon=None, sub=None, foot=None, light
     tl = " long" if len(title) > 19 else ""
     hi = f'<div class="hicon">{icon_svg(hicon, 36, C["ink"] if light else C["goldlight"])}</div>' if hicon else ""
     sb = f'<div class="sub">{esc(sub)}</div>' if sub else ""
-    ft = foot or ("Caravan of Empires", cid.upper())
+    ft = foot or ("Islam-o-polee", cid.upper())
     if ref:
         return (f'<div class="card ref" style="--c:{colour}">{bg(hicon)}<div class="band"></div>'
                 f'<div class="safe" data-fit data-id="{cid}"><div class="head" data-fit data-id="{cid}-head">{hi}'
@@ -224,7 +225,7 @@ def back(key):
             f'<polygon points="{star(cx, cy, 92, 70)}" fill="url(#gold)" stroke="{C["golddark"]}" stroke-width="2"/>'
             f'<circle cx="{cx}" cy="{cy}" r="56" fill="{C["sand"]}"/>{inner}'
             f'<text x="{cx}" y="{H - 62}" text-anchor="middle" font-family="&apos;Source Serif 4&apos;" font-weight="700" font-size="{pt(13)}" fill="{C["white"]}" letter-spacing="1.5">{esc(label.upper())}</text>'
-            f'<text x="{cx}" y="{H - 42}" text-anchor="middle" font-family="Inter" font-weight="600" font-size="{pt(9)}" fill="{C["goldlight"]}" letter-spacing="2">CARAVAN OF EMPIRES</text>'
+            f'{wordmark(cx, H - 39, pt(11))}'
             f'</svg></div>')
 
 

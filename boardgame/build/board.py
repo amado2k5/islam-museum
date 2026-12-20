@@ -8,6 +8,7 @@ The board folds along the vertical and horizontal centre lines; no small text si
 """
 import json, math, os, sys
 from art import (C, REGION, ROMAN, OUT, REPO, URL_GAME, load, esc, pt, icon, shape_name, girih, gold, star, logo, qr, page, render)
+from art import wordmark
 
 S = 2025                 # canvas in CSS px (20.25 in); trim is 12.5 px in; safe zone 34 px in
 CX = CY = S / 2
@@ -210,12 +211,11 @@ def build():
              + text(300, -420, "THE EAST ROAD", 15, 700, C["teal"], F_SERIF, extra='letter-spacing="3"'))
     o.append("</g>")
     # the four corners (outside the astrolabe)
-    o.append(text(52, 92, "CARAVAN", 40, 700, "url(#gold)", F_SERIF, "start", 'letter-spacing="2"')
-             + text(52, 132, "OF EMPIRES", 29, 700, "url(#gold)", F_SERIF, "start", 'letter-spacing="2"')
-             + text(54, 160, "Fourteen Centuries", 14, 600, C["sand"], F_SANS, "start"))
+    o.append(wordmark(52, 108, 34, anchor="start")
+             + text(54, 140, "Fourteen Centuries", 14, 600, C["sand"], F_SANS, "start"))
     o.append(logo(S - 52 - 104, 48, 104) + text(S - 104, 178, "islam.museum", 15, 700, C["sand"]))
     o.append(qr(URL_GAME, 50, S - 50 - 112, 112) + text(50, S - 176, "Rules, film and story", 12.5, 700, C["sand"], F_SANS, "start")
-             + text(172, S - 62, "islam.museum", 12.5, 600, C["sand"], F_SANS, "start") + text(172, S - 46, "/caravan", 12.5, 600, C["sand"], F_SANS, "start"))
+             + text(172, S - 62, "islam.museum", 12.5, 600, C["sand"], F_SANS, "start") + text(172, S - 46, "/islam-o-polee", 12.5, 600, C["sand"], F_SANS, "start"))
     o.append(f'<polygon points="{star(S - 104, S - 112, 50, 38)}" fill="url(#gold)"/>' + text(S - 104, S - 107, "14+", 17, 700, C["teal"], F_SERIF)
              + text(S - 104, S - 46, "Ages 14 and up", 12.5, 600, C["sand"]))
     o.append("</svg>")

@@ -1,10 +1,10 @@
-# Caravan of Empires
+# Islam-o-polee
 
 The Islam Museum board game: a printed strategy game for 2 to 6 players, made to order by The Game Crafter.
 It is not part of the website and not one of the digital games under `gaming/`.
 
 - **Where things stand:** `PROJECT-STATE.md`
-- **Design, balance, components, cost:** `../docs/engineering/111-board-game-caravan-of-empires.md`
+- **Design, balance, components, cost:** `../docs/engineering/111-board-game-islam-o-polee.md`
 - **The rules:** `rules/rulebook.html`
 - **The game as data:** `data/`
 - **Simulator and checks:** `sim/`

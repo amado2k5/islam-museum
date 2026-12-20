@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Caravan of Empires — balance simulator.
+"""Islam-o-polee — balance simulator.
 
 Plays the game with heuristic bots, straight from the rules data in boardgame/data, and reports
 the numbers the design is held to: seat advantage, house win rates, runaway leaders, game length,
 money trouble and where Legacy comes from.
 
-    python3 boardgame/sim/caravan_sim.py --games 10000            # the full report
-    python3 boardgame/sim/caravan_sim.py --games 2000 --players 4 # one table size
-    python3 boardgame/sim/caravan_sim.py --json out.json          # machine-readable results
+    python3 boardgame/sim/islam_o_polee_sim.py --games 10000            # the full report
+    python3 boardgame/sim/islam_o_polee_sim.py --games 2000 --players 4 # one table size
+    python3 boardgame/sim/islam_o_polee_sim.py --json out.json          # machine-readable results
 
 What the bots do not model (stated in the report as well): free trading between players, Pact cards,
 sailing between harbours, and table talk. Everything else on the cards is played as printed.

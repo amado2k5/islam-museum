@@ -15,6 +15,7 @@ copy exists yet. The pictures of objects say so in a small line, and photographs
 import os, sys
 from PIL import Image
 from art import C, HOUSE, OUT, load, esc, icon_svg, girih, gold, logo, page, render, chrome
+from art import wordmark
 
 P = os.path.join(OUT, "print")
 L = os.path.join(OUT, "listing")
@@ -226,7 +227,7 @@ def shot_box():
 
 
 def shot_in_the_box():
-    o = [heading("In the box", "Caravan of Empires · The Islam Museum Board Game")]
+    o = [heading("In the box", "Islam-o-polee · The Islam Museum Board Game")]
     o.append(pic("board.jpg", 28, 84, 296, 296, -2, 3, 0.34))
     o.append(pill("20-inch folding board", 176, 362, C["teal"], anchor="center"))
     # the lid, straight on
@@ -268,7 +269,7 @@ def shot_table():
 
 
 def shot_cards():
-    o = [heading("216 cards in 12 kinds", f'{COUNTS["events"]} events · {COUNTS["quests"]} Quests · {COUNTS["luminaries"]} Luminaries · {COUNTS["cities"] + COUNTS["harbours"]} Charters, each with a short fact from history')]
+    o = [heading("216 cards in 12 kinds", f'Among them {COUNTS["events"]} events, {COUNTS["quests"]} Quests, {COUNTS["luminaries"]} Luminaries and {COUNTS["cities"] + COUNTS["harbours"] + 3} Charters, each with a short fact')]  # +3 honoured cities
     picks = (("era_003", "Era"), ("chronicle_025", "Chronicle"), ("luminary_001", "Luminary"), ("charter_009", "Charter"), ("quest_004", "Quest"))
     w, step, x0 = 168, 150, 22
     for i, (p, label) in enumerate(picks):
@@ -340,7 +341,7 @@ def shot_turn():
 def shot_glance():
     box, fw, d = box3d(0.27)
     o = [scene3d(box, 430, 150)]
-    o.append(heading("Caravan of Empires", "Fourteen centuries in one journey", col=C["goldlight"], size=34))
+    o.append(heading("Islam-o-polee", "Fourteen centuries in one journey", col=C["goldlight"], size=34))
     facts = ((str(COUNTS["eras"]), "eras, each with its own law", C["burgundy"]), (str(COUNTS["houses"]), "Houses to lead", C["lapis"]),
              (str(COUNTS["cities"]), "cities to charter", C["emerald"]), (str(COUNTS["luminaries"]), "Luminaries, women and men", C["brick"]),
              (str(COUNTS["cards"]), "cards", C["violet"]))
@@ -374,10 +375,8 @@ def shot_ad():
 def shot_logo():
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="350" height="150" viewBox="0 0 350 150"><defs>{gold()}'
            f'<filter id="ds" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#000000" flood-opacity="0.85"/></filter></defs>'
-           f'<g filter="url(#ds)">{logo(8, 39, 72)}'
-           f'<text x="92" y="70" font-family="{SERIF}" font-weight="700" font-size="46" letter-spacing="2" fill="url(#gold)">CARAVAN</text>'
-           f'<text x="94" y="104" font-family="{SERIF}" font-weight="700" font-size="25.5" letter-spacing="3.6" fill="url(#gold)">OF EMPIRES</text>'
-           f'<text x="95" y="126" font-family="{SANS}" font-weight="700" font-size="11.5" letter-spacing="1.2" fill="#F6EEDB">THE ISLAM MUSEUM BOARD GAME</text></g></svg>')
+           f'<g filter="url(#ds)">{wordmark(175, 86, 39)}'
+           f'<text x="175" y="116" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="11" letter-spacing="1.4" fill="#F6EEDB">THE ISLAM MUSEUM BOARD GAME</text></g></svg>')
     return svg, 350, 150
 
 
@@ -389,7 +388,17 @@ def shot_designer():
     return stage(300, 300, svg, TABLE), 300, 300
 
 
-SHOTS = {"box": ("shot_01_box", shot_box), "inbox": ("shot_02_in_the_box", shot_in_the_box), "table": ("shot_03_on_the_table", shot_table),
+def shot_brand():
+    """The game's logo on its own, stacked, for posts and the museum's page."""
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900"><defs>{gold()}{girih("gl", 70, C["gold"], 0.28, 1.4)}</defs>'
+           f'<rect width="1200" height="900" fill="{C["teal"]}"/><rect width="1200" height="900" fill="url(#gl)"/>'
+           f'{wordmark(600, 440, 128)}'
+           f'<text x="600" y="560" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="30" letter-spacing="6" fill="#F6EEDB">FOURTEEN CENTURIES IN ONE JOURNEY</text>'
+           f'<text x="600" y="660" text-anchor="middle" font-family="{SANS}" font-weight="600" font-size="24" letter-spacing="3" fill="{C["goldlight"]}">THE ISLAM MUSEUM BOARD GAME · islam.museum</text></svg>')
+    return stage(1200, 900, svg, TABLE), 1200, 900
+
+
+SHOTS = {"brand": ("islam-o-polee_logo_1200x900", shot_brand), "box": ("shot_01_box", shot_box), "inbox": ("shot_02_in_the_box", shot_in_the_box), "table": ("shot_03_on_the_table", shot_table),
          "cards": ("shot_04_cards", shot_cards), "pieces": ("shot_05_pieces", shot_pieces), "turn": ("shot_06_your_turn", shot_turn),
          "glance": ("shot_07_at_a_glance", shot_glance), "backdrop": ("tgc_backdrop_1600x600", shot_backdrop), "ad": ("tgc_ad_216x150", shot_ad),
          "logo": ("tgc_logo_350x150", shot_logo), "designer": ("tgc_designer_300x300", shot_designer)}

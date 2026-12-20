@@ -1,7 +1,7 @@
-# Caravan of Empires: project state
+# Islam-o-polee: project state
 
 The living record of the board game. Update it at the end of every working session. Design and decisions in full:
-`docs/engineering/111-board-game-caravan-of-empires.md`.
+`docs/engineering/111-board-game-islam-o-polee.md`.
 
 **Last updated:** 19 December 2026.
 
@@ -22,6 +22,9 @@ The living record of the board game. Update it at the end of every working sessi
 10. The full edition stays; no cheaper edition is made.
 11. The product and its listing are presented at least as well as comparable games on sale (he pointed to
     Osratouna's Deen Challenge).
+12. The game is called **Islam-o-polee** (he chose it after being told of the trademark and printer-policy risks; it was
+    "Caravan of Empires" until then), with a logo of its own. The film he wants may be in a 3D cartoon style, with four
+    players.
 
 ## Stop and ask the founder before
 
@@ -38,18 +41,24 @@ total first); the final Publish button; merging or deploying to islam.museum; se
 | Artwork and print files | 308 PNGs: 216 card fronts, 15 backs, board, box lid and base, 54 chit faces, 20 rulebook pages. `build/proof.py`: 0 problems |
 | Rulebook | 20 pages for print, the same as a PDF, and a 34-page easy-read PDF |
 | Facts | 184 cards carry a fact (the other 32 are rule cards). All 184 now rest on a museum record: 108 were reworded to what the record says, 4 were given a new subject, 26 stood as written (`docs/fact-audit.yaml`, `docs/fact-sources.yaml`) |
-| Listing pictures | `build/listing.py`: seven 800 × 600 pictures, the shop backdrop, the logo, the advertisement tile and the designer picture. All are renders of the print files and say so; none is a photograph |
+| Listing pictures | `build/listing.py`: seven 800 × 600 pictures, the shop backdrop, the logo, the advertisement tile, the designer picture and a stand-alone logo sheet. All are renders of the print files and say so; none is a photograph |
 | TGC terms | Read: all sales final, cancel only before production, damage in the post replaced, buyers pay their own customs |
 | Competitor scan | In the engineering document, section 2 |
 
 ## At The Game Crafter (state on 19 December 2026)
 
-The game is entered in the `islam_museum` account as **Caravan of Empires**, game id
-`5A6C4C50-FC02-11F1-8214-803EFB2C9385`. It is private: not published, nothing bought, nothing paid.
+The game is entered in the `islam_museum` account, game id `5A6C4C50-FC02-11F1-8214-803EFB2C9385`. It is private: not
+published, nothing bought, nothing paid.
+
+**The rename to Islam-o-polee is only partly there.** Uploaded and proofed: the 15 new card backs. Uploaded and **not yet
+proofed**: the new board, box top and bottom and rulebook pages 1, 3, 19 and 20. **Not uploaded:** rulebook pages 9, 17
+and 18 (fixed after the Gemini review), the new shop pictures and rulebook PDF, and the new name: TGC still calls the
+game "Caravan of Empires", with its old address and description. The founder asked for Gemini's feedback before any
+further upload or any video; upload again when he has decided what changes.
 
 - **Components entered:** Large Quad-Fold Board; Large Stout Box, printed top and bottom; fifteen Poker Decks
   (216 cards); a 20-page Jumbo Booklet; four punch-out sets (288 pieces); six wooden Halma pawns; two 16 mm dice.
-- **Proofing:** every image was looked at in TGC's proofer and approved, and TGC's record says the game is proofed.
+- **Proofing (the first upload):** every image was looked at in TGC's proofer and approved.
   Three wording slips were caught there and corrected before approval (c112 "Stricken marker", c308 "Khurasan",
   c406 "Transoxiana").
 - **Cost, as TGC shows it:** US$108.10 a copy (board 14.73, box 28.00, cards 35.88, punch-outs 21.76, booklet 4.50,
@@ -69,21 +78,50 @@ The game is entered in the `islam_museum` account as **Caravan of Empires**, gam
 - **TGC's rule for publishing** (its help pages, read 19 December 2026): the designer buys one copy first, then waits
   10 days from the order before the game can be published.
 
+## Gemini's review (19 December 2026, Gemini in the founder's Chrome, "Auto" mode)
+
+Sent: a brief, the rulebook, pictures of the parts and the text of every card (`proof/review/`, not in git). Its view:
+do not order a print yet. Checked against the files:
+
+- **Right, and fixed here:** the Dawn rule about "stricken cities and harbours" read two ways (now "a stricken city or
+  a stricken harbour"); the rulebook's list of Chronicle events was not in date order in several places, though it says
+  it is (the builder now sorts it); one shop picture listed card kinds that added to less than 216.
+- **Right, open for the founder:** Luminary l21 (Ahmad ibn Majid) repeats the House of the Compass's power word for
+  word; l14 is stronger than the House of the Star's die power; no person has played the game; the facts rest on
+  records partly drafted by AI and not read by a person; the name "Islam-o-polee" is in its view the sharpest
+  reputational risk (it prefers the old name or another).
+- **Wrong:** institution Legacy figures do match the data; the box list in the rulebook does add to 216; l09 already
+  says four Quests instead of three; the tie for last place is stated (pages 9 and 12); the "misspelt" record names
+  are real museum record ids; the booklet costs US$4.50 in all, so it cannot save US$4 to 7.
+- **Not borne out:** clipped or garbled text in the print files (the fit check finds none and every card was read in
+  TGC's proofer; it judged reduced copies).
+- **Market (its estimates, unverified; it gave no links):** comparable Islamic games US$15 to 45, heavier strategy
+  games US$50 to 80, so US$116.99 is two to three times the field; it guesses 25 to 75 copies in a first year as
+  things stand, 150 to 400 at US$79 to 89 after fixes, 600 or more with a factory run of 1,000 at US$49 to 59. Its
+  savings ideas (a smaller board or box, fewer punch-outs and cards) are not priced against TGC's catalogue, and the
+  founder decided earlier to keep the full edition. A factory run would need stock and shipping, which he ruled out
+  for the museum.
+
 ## Open, in order
 
-1. **Founder, at TGC:** add the shipping address at checkout to see shipping, taxes and the total for the proof copy;
+1. **Founder's decisions after the review:** the name; the two Luminaries; the price and whether to revisit the full
+   edition; human playtests before the proof copy.
+2. **Then TGC:** upload the three rulebook pages, proof board, box and rulebook, rename the game and refresh the shop
+   page, pictures and rulebook download.
+3. **Founder, at TGC:** add the shipping address at checkout to see shipping, taxes and the total for the proof copy;
    approve or decline that total; payout, tax and banking details are his alone.
-2. **Founder's answers:** the three QR addresses printed on the box, board and rulebook (`islam.museum/caravan`,
-   `/caravan/video`, `/caravan/rules`); English only against the site's seven-language rule for the game's page; the
-   name (he asked about "Islamopoly"; see the engineering document, section 9); whether to merge the pull request.
-3. **The proof copy, when it arrives:** check the box fit, the text that sits on the cards' safe line, the white
+4. **Founder's answers:** the three QR addresses printed on the box, board and rulebook (`islam.museum/islam-o-polee`,
+   `/islam-o-polee/video`, `/islam-o-polee/rules`); English only against the site's seven-language rule for the game's page;
+   whether to merge the pull request.
+5. **The proof copy, when it arrives:** check the box fit, the text that sits on the cards' safe line, the white
    titles on the amber band of the Sahel charters, the 8-point token labels and the colours; photograph it and
    replace the rendered listing pictures.
-4. **Human playtest.** None yet. The minutes and the balance are from simulation.
-5. **Site:** the game's page and the three redirects, on a branch; no merge without the founder.
-6. **Film and launch pack**, after the proof copy arrives. ElevenLabs and any video service need the founder's
-   sign-in and his approval of the cost. The people on screen are fourteen or older (TGC's age rule).
-7. shop.islam.museum redirect, after the game is published.
+6. **Site:** the game's page and the three redirects, on a branch; no merge without the founder.
+7. **Film** (a 3D cartoon of four players was asked for; hold until the founder has seen the review). ElevenLabs:
+   Pro plan, about 375,750 credits left on 19 December, plan cancels 13 January 2027, video generation included
+   (4 seconds at 1080p about 4,800 to 5,700 credits). Show the cost before generating. The people on screen are
+   fourteen or older (TGC's age rule).
+8. shop.islam.museum redirect, after the game is published.
 
 ## Known limits
 
@@ -111,4 +149,4 @@ python3 boardgame/build/listing.py
 ```
 
 Needs Python 3 with Pillow, PyYAML, PyMuPDF and segno, Google Chrome, and the site's `node_modules` for the fonts.
-Output goes to `$CARAVAN_BUILD` (default `/Volumes/exmicroSD/islam-museum-boardgame-build`).
+Output goes to `$ISLAM_O_POLEE_BUILD` (default `/Volumes/exmicroSD/islam-museum-boardgame-build`).

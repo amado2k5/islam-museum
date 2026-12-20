@@ -4,8 +4,8 @@
 
 Writes, under the build folder:
   print/booklet/booklet_###.png   one 2475 x 3075 px page each (Jumbo Booklet, 8 x 10 in plus 1/8 in bleed)
-  pdf/caravan-of-empires-rules.pdf            the same pages, for the website
-  pdf/caravan-of-empires-rules-easy-read.pdf  larger type, wider spacing, one column, no italics
+  pdf/islam-o-polee-rules.pdf            the same pages, for the website
+  pdf/islam-o-polee-rules-easy-read.pdf  larger type, wider spacing, one column, no italics
 
 Body text is 11 pt or larger everywhere. The page count of the booklet must be a multiple of 4.
 """
@@ -13,6 +13,7 @@ import os, re, sys
 import pymupdf
 from art import (C, REGION, HOUSE, ROMAN, OUT, ROOT, URL_GAME, URL_VIDEO, URL_RULES, load, esc, icon_svg, shape_name, gold, girih,
                  logo, qr, font_css, chrome, render, page)
+from art import wordmark
 import parts
 
 core, charters, misc = load("core"), load("charters"), load("misc")
@@ -115,7 +116,8 @@ def chronicle():
     cards = load("chronicle")
     for e in core["eras"]:
         o += f'<h3>Era {ROMAN[e["n"]]} · {esc(e["name"])} · {esc(e["years"])}</h3><p class="chron">'
-        o += " · ".join(f'{esc(c["title"])} <span class="yr">({esc(c["year"])})</span>' for c in cards if c["era"] == e["n"]) + ".</p>"
+        era = sorted((c for c in cards if c["era"] == e["n"]), key=lambda c: int(re.search(r"\d{3,4}", str(c["year"])).group()))   # "in the order of history"
+        o += " · ".join(f'{esc(c["title"])} <span class="yr">({esc(c["year"])})</span>' for c in era) + ".</p>"
     return o
 
 
@@ -192,10 +194,9 @@ def fig_qr(dark=None, light="#FFFFFF", fg=None):
 def cover():
     return (f'<svg width="825" height="1025" viewBox="0 0 825 1025"><defs>{gold()}{girih("gd", 62, C["gold"], 0.4, 1.5)}</defs>'
             f'<rect width="825" height="1025" fill="{C["teal"]}"/><rect width="825" height="1025" fill="url(#gd)"/>'
-            + parts.T(412.5, 150, "CARAVAN", 104, 700, "url(#gold)", parts.SERIF, "middle", 'letter-spacing="8"')
-            + parts.T(412.5, 222, "OF EMPIRES", 58, 700, "url(#gold)", parts.SERIF, "middle", 'letter-spacing="10"')
-            + parts.T(412.5, 266, "THE RULES OF PLAY", 20, 700, C["sand"], parts.SANS, "middle", 'letter-spacing="6"')
-            + parts.mini_board(412.5, 560, 245)
+            + wordmark(412.5, 214, 86)
+            + parts.T(412.5, 280, "THE RULES OF PLAY", 20, 700, C["sand"], parts.SANS, "middle", 'letter-spacing="6"')
+            + parts.mini_board(412.5, 572, 232)
             + logo(412.5 - 46, 838, 92) + parts.T(412.5, 962, "islam.museum", 24, 700, C["goldlight"])
             + parts.T(412.5, 988, "2 to 6 players · 60 to 90 minutes · Ages 14+", 15.5, 600, C["sand"]) + "</svg>")
 
@@ -276,7 +277,7 @@ i,em{{font-style:normal}}
 
 def build_html(css, easy=False):
     src = open(os.path.join(ROOT, "rules", "rulebook.html"), encoding="utf-8").read()
-    src = re.sub(r"<!-- Caravan.*?-->", "", src, count=1, flags=re.S)
+    src = re.sub(r"<!-- Islam-o-polee.*?-->", "", src, count=1, flags=re.S)
     board = os.path.join(OUT, "proof", "board_preview.jpg")
     fills = {"TABLE-START": table_start(), "TABLE-TIERS": table_tiers(), "TABLE-ERAS": table_eras(), "HOUSES": houses(), "GAZETTEER": gazetteer(),
              "LUMINARIES": luminaries(), "CHRONICLE": chronicle(), "GLOSSARY": glossary(), "METHOD": METHOD, "FIG-BOX": fig_box(),
@@ -286,8 +287,8 @@ def build_html(css, easy=False):
         src = src.replace(f"<!--{k}-->", v)
     assert "<!--" not in src, re.findall(r"<!--.*?-->", src)[:3]
     src = src.replace("<section>", '<section class="first">', 1)
-    title = "Caravan of Empires: the rules of play"
-    head = ('<h1>Caravan of Empires</h1><p class="sub">The rules of play · easy-read edition · islam.museum</p>'
+    title = "Islam-o-polee: the rules of play"
+    head = ('<h1>Islam-o-polee</h1><p class="sub">The rules of play · easy-read edition · islam.museum</p>'
             '<p>This edition has the same words as the printed rulebook, in larger type, in one column and without pictures of the cards.</p>') if easy else ""
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title><style>{font_css()}{css}</style></head>'
             f'<body>{head}{src}</body></html>')
@@ -357,8 +358,8 @@ def main():
         pm.save(os.path.join(png_dir, f"booklet_{i:03d}.png"))
     for pg in out:                      # the copy for the website shows the page as it is after trimming: 8 x 10 in
         pg.set_cropbox(pymupdf.Rect(9, 9, W - 9, H - 9))
-    out.set_metadata({"title": "Caravan of Empires: the rules of play", "author": "Ahmed Abdel Aal — islam.museum", "subject": "Board game rulebook"})
-    out.save(os.path.join(pdf_dir, "caravan-of-empires-rules.pdf"), garbage=3, deflate=True)
+    out.set_metadata({"title": "Islam-o-polee: the rules of play", "author": "Ahmed Abdel Aal — islam.museum", "subject": "Board game rulebook"})
+    out.save(os.path.join(pdf_dir, "islam-o-polee-rules.pdf"), garbage=3, deflate=True)
     words = sum(len(pg.get_text().split()) for pg in inner)
     small = small_type(inner, 11)
     wide = too_wide(h, int((8.25 - 1.36) * 96))
@@ -366,7 +367,7 @@ def main():
     print(f"booklet: {n} pages ({'ok' if ok else 'NOT a multiple of 4'}), {words} words inside, type under 11 pt: {small or 'none'}, wider than the page: {wide}")
     h2 = os.path.join(src_dir, "rulebook_easy_read.html")
     open(h2, "w", encoding="utf-8").write(build_html(CSS_EASY, easy=True))
-    d2 = pdf(h2, os.path.join(pdf_dir, "caravan-of-empires-rules-easy-read.pdf"))
+    d2 = pdf(h2, os.path.join(pdf_dir, "islam-o-polee-rules-easy-read.pdf"))
     wide2, small2 = too_wide(h2, int((8.5 - 1.8) * 96)), small_type(d2, 12)
     print("easy-read pdf:", len(d2), "pages; type under 12 pt:", small2 or "none", "; wider than the page:", wide2)
     return 0 if ok and not small and not small2 and wide2 == "none" else 1
