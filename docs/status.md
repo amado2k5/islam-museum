@@ -50,8 +50,9 @@ Tranco (tranco-list.eu) is a research ranking of popular domains, recomputed dai
 | 2026-12-17 | 290,260 |
 | 2026-12-18 | 281,588 |
 | 2026-12-19 | 275,627 |
+| 2026-12-20 | 269,600 |
 
-Latest, checked 19 December 2026: **#275,627** on the list dated 19 December 2026 — up 5,961 places in a day from #281,588 (list of 18 December), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 69 days later it stands 4,334,340 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 19 December rank was read from the published list file itself (list 29479) before the API carried it.
+Latest, checked 20 December 2026: **#269,600** on the list dated 20 December 2026 — up 6,027 places in a day from #275,627 (list of 19 December), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 70 days later it stands 4,340,367 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 20 December rank was read from the published list file itself (list LGNZ4) before the API carried it.
 Also recorded 30 November 2026: Cisco Umbrella's Top 1M places islam.museum at #787,553 (verified in the published list file); SimilarWeb has a profile for the domain but publishes no rank for it yet (its October 2026 estimate is the only figure it shows); Cloudflare Radar places the domain in its Top 200K bucket.
 Also recorded 1 December 2026: Cisco Umbrella's Top 1M places islam.museum at #633,088 (verified in the published list file; up from #787,553 on 30 November); Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 1 December 2026; up from the Top 200K bucket recorded in November).
 Also recorded 2 December 2026: Cisco Umbrella's Top 1M list of 2 December does not include islam.museum (verified in the published list file; it stood at #633,088 on 1 December — Umbrella's daily DNS-query list is volatile). Cloudflare Radar's bucket could not be re-read on 2 December — the ranking section of its domain page is script-rendered and did not appear in the fetched page; it was Top 100K when last read, on 1 December. SimilarWeb still publishes no rank for the domain.
@@ -84,6 +85,8 @@ Also recorded 17 December 2026: the day's Tranco list (N4J7W, 17 December 2026) 
 Also recorded 18 December 2026: the day's Tranco list (YZQXG, 18 December 2026) places the domain at #281,588 — up 8,672 places from #290,260 the day before — verified in the published list file. Cisco Umbrella's Top 1M places islam.museum at #474,805 (verified in the published list file; down from #438,488 on 17 December — Umbrella's daily DNS-query list is volatile). Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 18 December 2026; Radar publishes buckets, not an exact rank).
 
 Also recorded 19 December 2026: the day's Tranco list (29479, 19 December 2026) places the domain at #275,627 — up 5,961 places from #281,588 the day before — verified in the published list file. Cisco Umbrella's Top 1M list of 19 December does not include islam.museum (verified in the published list file; it stood at #474,805 on 18 December — Umbrella's daily DNS-query list is volatile).
+
+Also recorded 20 December 2026: the day's Tranco list (LGNZ4, 20 December 2026) places the domain at #269,600 — up 6,027 places from #275,627 the day before — verified in the published list file. Cisco Umbrella's Top 1M list of 20 December places islam.museum at #418,181 (verified in the published list file; back in the list after the 19 December absence, up from #474,805 on 18 December — Umbrella's daily DNS-query list is volatile).
 
 The wider reach evidence — Cloudflare visitor and request analytics, AI Crawl Control
 operator figures, referrals and the Singapore cloud-network investigation — lives in
