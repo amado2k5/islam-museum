@@ -65,11 +65,14 @@ Game id `5A6C4C50-FC02-11F1-8214-803EFB2C9385`, account `islam_museum`, name **I
   founder's. Estimated ship date 10 February 2027.
 - **Crafter points:** 11,970 bought by the founder for US$3.99; none spent.
 - **Preorder (Crowd Sale):** not possible yet. Done: proofed art, description, short description, cool factors,
-  backdrop, logo (transparent, with the name), advertisement, pictures, price margin. Missing: **a purchased copy**
-  (founder), **the designer contact email** (founder to say which), **a passed community test** (6,000 points, after
+  backdrop, logo (transparent, with the name), advertisement, pictures, price margin. Done since: the designer contact email
+  (`discover@islam.museum`, the founder's choice; the address receives only). Missing: **a purchased copy**
+  (founder), **a passed community test** (6,000 points, after
   the purchase). The application then takes the film link, an ad image, the sale's discount and payout, and dates;
   staff approve it by hand, so apply at least a week ahead; one sale per game, at most a month.
   (TGC help, "Crowd Sale Creator FAQ", read 19 December 2026.)
+- **Crowd sale ad:** `build/listing.py salead` draws it, 525 x 700 (TGC's template; the help text's 216 x 150 is the
+  shop ad's), copy in `proof/`. Not uploaded: the form is locked until the copy is bought.
 - **Not bought:** UV coating, TGC's paid Sanity Test (US$40), an Art Test, any promotion.
 
 ## Gemini's review (19 December 2026, Gemini in the founder's Chrome, "Auto" mode)
@@ -98,9 +101,9 @@ do not order a print yet. Checked against the files:
 
 ## Open, in order
 
-1. **Founder:** pay at TGC's checkout; say which email goes on the designer profile; verify the Meta account for the
+1. **Founder:** pay at TGC's checkout; verify the Meta account for the
    Facebook post; merge the pull request and deploy (the printed addresses must be live before a copy ships).
-2. **Then:** post the film on Facebook; add the email; run the community test; fill in the Crowd Sale with a US$6
+2. **Then:** post the film on Facebook; run the community test; fill in the Crowd Sale with a US$6
    payout and show it to him before it is submitted; put The Game Crafter and preorder links in
    `site/src/data/board-game.json`.
 3. **The proof copy, when it arrives:** check the box fit, the text on the cards' safe line, the white titles on the
