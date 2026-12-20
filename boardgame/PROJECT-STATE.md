@@ -126,6 +126,13 @@ do not order a print yet. Checked against the files:
 5. Still open from Gemini's review: Luminary l21 repeats the Compass House's power; l14 is stronger than the Star
    House's die power.
 
+## 3D digital edition (planning, 20 December 2026)
+
+The founder asked for Islam-o-polee as a 3D game for PlayStation, Xbox, Switch, PC and phones. The plan is
+`docs/engineering/112-islam-o-polee-3d-digital-game-plan.md`: engine (Unity 6 recommended), rules kernel proved against
+`sim/`, store plan, first slice. The new private repository is `amado2k5/islam-museum-islam-o-polee` (README only).
+This folder stays the single source of the rules data, the rulebook and the simulator; nothing is built yet.
+
 ## Known limits
 
 - Sprint is less even between Houses (index 0.76 to 1.25 at four players) than the standard game (0.89 to 1.15).
