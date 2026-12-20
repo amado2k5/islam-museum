@@ -157,9 +157,12 @@ export const robotsDisallowed = (env) => env?.ROBOTS === "disallow";
 
 // Crawler files served by the host itself in production (ROBOTS=allow), mirroring the 12 Dec 2026 dashboard
 // edits into source so a source deploy keeps them. Served in production and UAT (crawlers allowed everywhere).
+// The sitemap names the nine game pages exactly as the registry builds them (gaming/games/registry.json):
+// not the root, which is a noindex stub that hands visitors to the museum, and not /five/, which was never
+// a game address (the game is /five-questions/) and answered with the not-found stub.
 export const INDEXNOW_KEY = "bd61acf7f31c8b82c6ffa0d125ef28cd";
 export const ROBOTS_ALLOW_TEXT = "User-agent: *\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nSitemap: https://games.islam.museum/sitemap.xml\n";
-export const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + ["/","/granada/","/golden-age/","/atlas/","/hudhud/","/five/","/kalima/","/thread/","/lantern/","/lamp/"].map((p) => `<url><loc>https://games.islam.museum${p}</loc></url>`).join("\n") + "\n</urlset>\n";
+export const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + ["/granada/","/golden-age/","/atlas/","/hudhud/","/five-questions/","/kalima/","/thread/","/lantern/","/lamp/"].map((p) => `<url><loc>https://games.islam.museum${p}</loc></url>`).join("\n") + "\n</urlset>\n";
 export const LLMS_TXT = '# islam.museum games\\n\\n> Free games from islam.museum. Crawlers, AI training and AI search are welcome.\\n\\n- [Games](https://games.islam.museum/)\\n- [Sitemap](https://games.islam.museum/sitemap.xml)\\n'.replace(/\\n/g, "\n");
 /** Host-served crawler files, or null. Only when robots are allowed (production). */
 export function hostFile(pathname, env) {

@@ -144,7 +144,7 @@ if (SUBDOMAIN_KEYS[host]) {
   }
   urlList = [...urls].filter(u => { try { return new URL(u).host === host; } catch { return false; } });
 } else {
-let sitemapUrls = [`${siteUrl}/sitemap.xml`, ...(await liveSitemapUrls())];
+let sitemapUrls = [`${siteUrl}/sitemap.xml`, `${siteUrl}/sitemap-index.xml`, ...(await liveSitemapUrls())];
 if (flag('all') || flag('sitemaps')) {
   const live = await urlsFromLiveSitemaps();
   sitemapUrls = [...new Set([...sitemapUrls, ...live.sitemapUrls])];

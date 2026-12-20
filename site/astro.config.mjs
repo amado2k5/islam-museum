@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import svelte from "@astrojs/svelte";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
+import { inSitemap } from "./src/lib/sitemap-filter.mjs";
 
 export default defineConfig({
   site: "https://islam.museum",
@@ -24,20 +25,9 @@ export default defineConfig({
     svelte(),
     sitemap({
       i18n: { defaultLocale: "ar", locales: { ar: "ar", en: "en", ur: "ur", fr: "fr", es: "es", tr: "tr", id: "id" } },
-      // Utility routes that are deliberately noindex (search, embeds, print/poster views,
-      // the time-browser) and the graph explorer — whose ?from= copies robots.txt blocks —
-      // stay out of the submitted sitemap, so the sitemap never contradicts the pages' own
-      // indexing signals (Google Search Console notices, 9 Nov 2026).
-      filter: (page) => {
-        const path = new URL(page).pathname;
-        // The root serves the Arabic home with canonical /ar/. Listing both creates two ar alternates.
-        return (
-          path !== "/" &&
-          !/^\/(ar|en|ur|fr|es|tr|id)\/for\/(convert|doubter|researcher|learner|critic)\/$/.test(path) &&
-          !/^\/(ar|en|ur|fr|es|tr|id)\/(search|embed|graph|time-browser)(\/|$)/.test(path) &&
-          !/\/(print|poster)\/$/.test(path)
-        );
-      },
+      // Listed exactly when meant to be indexed; the one shared rule lives in
+      // src/lib/sitemap-filter.mjs (the by-language merge applies the same rule).
+      filter: inSitemap,
     }),
   ],
   vite: { plugins: [tailwindcss()], server: { fs: { allow: [".."] } } },
