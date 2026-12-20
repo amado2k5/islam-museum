@@ -94,6 +94,11 @@ position is restored. Measured by serving the live homepage through a local prox
 87, 87 before and 90, 90, 94 after the indexes and the room fetch. That is an estimate of the change, not a CI run:
 the Lighthouse step of the pull request is the measure, and the Arabic homepage has little margin.
 
+The first CI run with these changes still missed (Arabic 87, Urdu 89). The faded background picture, 39 to 85 KB,
+was the next cost on phones, so on the homepage it now waits for `load`. Same local method, three runs: Arabic 95,
+89, 89 before and 92, 92, 92 after; Urdu 89, 89, 89 before and 92, 92, 92 after. Removing the Arabic heading font
+preload was also tried and made the score worse.
+
 ## 4. Content review gates (human, by design)
 
 Automated tests can never mark content good — that is intentional:
