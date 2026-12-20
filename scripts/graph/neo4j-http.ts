@@ -50,20 +50,43 @@ export class Neo4jError extends Error {
   constructor(message: string, readonly code?: string, readonly status?: number) { super(message); }
 }
 
+/** Delay before retry `attempt` (1-based): 1s, 2s, 4s … capped at 30s, so a brief endpoint blip is ridden out. */
+export const retryDelayMs = (attempt: number) => Math.min(30_000, 1_000 * 2 ** (attempt - 1));
+
+/** The useful part of a fetch failure: undici hides it in `cause` (ENOTFOUND, ECONNRESET, UND_ERR_SOCKET …). */
+export function networkDiagnostic(error: unknown, host = ""): string {
+  const parts: string[] = [];
+  let current: any = error;
+  for (let depth = 0; current && depth < 5; depth += 1, current = current.cause) {
+    for (const key of ["code", "syscall"] as const) {
+      const value = current[key];
+      if (typeof value === "string" && value && !parts.includes(value)) parts.push(value);
+    }
+  }
+  if (!parts.length) {
+    const message = error instanceof Error ? error.message : String(error ?? "no answer");
+    parts.push(host ? message.split(host).join("<instance>") : message);
+  }
+  return parts.join(", ");
+}
+
 export class Neo4jHttp {
   readonly url: string;
   private readonly auth: string;
-  constructor(cfg: Neo4jConfig, private readonly fetchImpl: typeof fetch = fetch, private readonly retries = 3) {
+  constructor(cfg: Neo4jConfig, private readonly fetchImpl: typeof fetch = fetch, private readonly retries = 6, private readonly label?: string) {
     this.url = queryUrl(cfg.uri, cfg.database);
     this.auth = "Basic " + Buffer.from(`${cfg.username}:${cfg.password}`).toString("base64");
   }
+
+  /** Fail fast, before an expensive compile, if the instance cannot be reached at all. */
+  async preflight(): Promise<void> { await this.run("RETURN 1 AS ok"); }
 
   /** Run one statement in its own transaction. Throws Neo4jError on any error the server reports. */
   async run(statement: string, parameters: Record<string, unknown> = {}): Promise<QueryResult> {
     const body = JSON.stringify({ statement: statement.replace(/\s+/g, " ").trim(), parameters });
     let last: unknown;
     for (let attempt = 0; attempt <= this.retries; attempt += 1) {
-      if (attempt) await new Promise((r) => setTimeout(r, 500 * 2 ** attempt));
+      if (attempt) await new Promise((r) => setTimeout(r, retryDelayMs(attempt)));
       let res: Response;
       try {
         res = await this.fetchImpl(this.url, {
@@ -88,11 +111,13 @@ export class Neo4jHttp {
       return { fields, values, rows: values.map((v) => Object.fromEntries(fields.map((f, i) => [f, v[i]]))) };
     }
     if (last instanceof Neo4jError) throw last;
-    // fetch reports every network failure as "fetch failed". Say what it means here, without printing the host (a secret).
-    const code = (last as { cause?: { code?: unknown } } | undefined)?.cause?.code;
+    // fetch reports every network failure as "fetch failed"; its cause carries the diagnosis. Name the
+    // environment and cause, never the host (a secret), and do not presume the instance was paused: a
+    // transient DNS or Aura front-end failure looks exactly the same from here.
+    const host = new URL(this.url).host;
     throw new Neo4jError(
-      `neo4j: could not reach the instance (${typeof code === "string" ? code : (last as Error | undefined)?.message ?? "no answer"}). ` +
-      "A paused AuraDB instance does this: resume it in the Aura console, then run the sync again (docs/engineering/107, section 11).",
+      `neo4j: could not reach the ${this.label ? `${this.label} ` : ""}instance after ${this.retries + 1} attempts (${networkDiagnostic(last, host)}). ` +
+      "This can be a transient DNS/Aura endpoint failure or a paused instance: check the instance in the Aura console, resume it if it is paused, then run the sync again.",
     );
   }
 }

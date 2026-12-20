@@ -220,6 +220,12 @@ async function main() {
     return;
   }
 
+  const environment = args.environment ?? env.NEO4J_ENVIRONMENT;
+  if (environment && !/^[a-z][a-z0-9-]{1,30}$/.test(environment)) throw new Error("--environment must be a short lower-case name (uat, production)");
+  // Reachability first: a two-minute compile should not precede discovering the instance is unreachable.
+  const db = args.dryRun ? undefined : new Neo4jHttp(configFrom(env), fetch, 6, environment);
+  if (db) { await db.preflight(); console.log(`neo4j: ${environment ?? "instance"} reachable`); }
+
   const started = Date.now();
   let whole: Projection;
   if (args.projection) {
@@ -246,11 +252,9 @@ async function main() {
   if (args.report) writeFileSync(args.report, JSON.stringify({ commit: want.commit, capacity: before, dropped: fitted.dropped }, null, 1));
   if (args.dryRun) return;
 
-  const db = new Neo4jHttp(configFrom(env));
+  if (!db) throw new Error("sync: internal error: no database client outside a dry run");
   const full = args.mode === "full_reconcile";
   if (full) console.log(`schema: ${await applySchema(db)} statements applied`);
-  const environment = args.environment ?? env.NEO4J_ENVIRONMENT;
-  if (environment && !/^[a-z][a-z0-9-]{1,30}$/.test(environment)) throw new Error("--environment must be a short lower-case name (uat, production)");
   const result = await sync(db, want, { full, batch: args.batch, allowMassDelete: args.allowMassDelete, mode: args.mode, environment, log: (l) => console.log(l) });
   const after = await audit(db);
   note(`Wrote ${result.nodesWritten} nodes and ${result.relsWritten} relationships, relinked ${result.relinked} records, removed ${result.removed}. The database now holds ${after.nodes.toLocaleString("en-US")} nodes and ${after.rels.toLocaleString("en-US")} relationships (${((Date.now() - started) / 1000).toFixed(0)} s).`);

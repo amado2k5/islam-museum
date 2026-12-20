@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { loadPredicates, p } from "../lib.js";
-import { configFrom, Neo4jHttp, parseEnv, queryUrl, splitStatements } from "./neo4j-http.js";
+import { configFrom, Neo4jHttp, networkDiagnostic, parseEnv, queryUrl, retryDelayMs, splitStatements } from "./neo4j-http.js";
 import {
   BOOKKEEPING_NODES, CLASS_PRIORITY, GRAPH_LANGS, KIND_LABELS, STRUCTURAL_TYPES, TIERS, capacity, capacityReport, centuryAh, cslNames, cslYear, flat,
   pascal, project, projectionFromLines, projectionLines, relType, trimToTier, yearsOf, type Projection,
@@ -358,12 +358,21 @@ describe("the Query API client", () => {
     expect(() => configFrom({ NEO4J_URI: "x" })).toThrow(/NEO4J_URI and NEO4J_PASSWORD/);
   });
 
-  it("says a paused instance may be the reason when the instance cannot be reached", async () => {
-    const down = (async () => { throw Object.assign(new TypeError("fetch failed"), { cause: { code: "ENOTFOUND" } }); }) as typeof fetch;
-    const db = new Neo4jHttp({ uri: "neo4j+s://abc123.databases.neo4j.io", username: "u", password: "p", database: "neo4j" }, down, 0);
+  it("names the environment and network cause when the instance cannot be reached", async () => {
+    const down = (async () => { throw Object.assign(new TypeError("fetch failed"), { cause: { code: "ENOTFOUND", syscall: "getaddrinfo", hostname: "abc123.databases.neo4j.io" } }); }) as typeof fetch;
+    const db = new Neo4jHttp({ uri: "neo4j+s://abc123.databases.neo4j.io", username: "u", password: "p", database: "neo4j" }, down, 0, "uat");
     const message = await db.run("RETURN 1").then(() => "", (e: Error) => e.message);
-    expect(message).toMatch(/could not reach the instance \(ENOTFOUND\).*paused.*resume/);
+    expect(message).toMatch(/could not reach the uat instance after 1 attempts \(ENOTFOUND, getaddrinfo\).*transient DNS\/Aura endpoint failure or a paused instance/);
     expect(message).not.toContain("abc123");
+    expect(networkDiagnostic(new Error("connect abc123.databases.neo4j.io failed"), "abc123.databases.neo4j.io")).toBe("connect <instance> failed");
+  });
+
+  it("backs off long enough to ride out a brief endpoint blip, and preflights with one read", async () => {
+    expect([1, 2, 3, 4, 5, 6].map(retryDelayMs)).toEqual([1_000, 2_000, 4_000, 8_000, 16_000, 30_000]);
+    let calls = 0;
+    const up = (async () => { calls += 1; return new Response(JSON.stringify({ data: { fields: ["ok"], values: [[1]] } }), { status: 200 }); }) as typeof fetch;
+    await new Neo4jHttp({ uri: "neo4j+s://abc123.databases.neo4j.io", username: "u", password: "p", database: "neo4j" }, up, 0, "uat").preflight();
+    expect(calls).toBe(1);
   });
 
   it("turns an instance address into its Query API address", () => {
