@@ -1,5 +1,5 @@
 ---
-// Puts board-game.css into the page that uses it, and into no other (as DiveFront.astro does for its banner).
+// Puts board-game.css into the page that uses it, and into no other, so the site-wide stylesheet does not grow.
 import css from "./board-game.css?raw";
 const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").trim();
 ---

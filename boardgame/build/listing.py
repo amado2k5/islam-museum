@@ -5,7 +5,7 @@ the pieces, a turn at a glance, and the three images The Game Crafter's Sell tab
     python3 boardgame/build/listing.py box turn  # only the named pictures
 
 Sizes are the ones the Sell tab states (read 19 December 2026): logo exactly 350 x 150, shop backdrop exactly 1600 x 600,
-advertisement exactly 216 x 150, action shots no larger than 800 x 600, and the designer profile's logo exactly
+advertisement exactly 216 x 150, the crowd sale advertisement 525 x 700, action shots no larger than 800 x 600, and the designer profile's logo exactly
 300 x 300. Each action shot is also written at twice the
 size under listing/large/ for the museum page and for social posts.
 
@@ -372,6 +372,25 @@ def shot_ad():
     return stage(216, 150, inner, f"background:{C['teal2']};"), 216, 150
 
 
+def shot_sale_ad():
+    """The Game Crafter's crowd sale advertisement, 525 x 700 (its own template, "525 x 700 px Crowd Sale Ad Template";
+    the help page's sentence giving 216 x 150 repeats the shop ad's). Name, box, a few cards and what a crowd sale does:
+    the price falls as more people back it."""
+    box, fw, d = box3d(0.28)
+    o = [f'<svg style="position:absolute;left:0;top:0" width="525" height="700" viewBox="0 0 525 700"><defs>{gold()}{girih("ga", 54, C["gold"], 0.2, 1.2)}</defs>'
+         f'<rect width="525" height="700" fill="url(#ga)"/>{wordmark(262.5, 76, 53)}'
+         f'<text x="262.5" y="112" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="15" letter-spacing="2.4" fill="#F6EEDB">THE ISLAM MUSEUM BOARD GAME</text></svg>']
+    o.append(scene3d(box, (525 - fw) / 2, 118, 1500, "50% 20%"))
+    for back, x, y, rot in (("chronicle_025", 62, 418, -12), ("luminary_001", 162, 404, -4), ("charter_009", 262, 404, 4), ("quest_004", 362, 418, 12)):
+        o.append(card(back, x, y, 100, rot, 0.45))
+    o.append(f'<div style="position:absolute;left:0;right:0;top:600px;height:100px;background:{C["gold"]}">'
+             f'<div style="margin-top:14px;text-align:center;font:700 27px {SERIF};color:{C["teal2"]}">The crowd sale</div>'
+             f'<div style="margin-top:3px;text-align:center;font:700 17px {SANS};color:{C["teal2"]}">The price falls as more people back it</div>'
+             f'<div style="margin-top:5px;text-align:center;font:600 12px {SANS};color:{C["teal2"]}">2 to 6 players · 60 to 90 minutes · ages 14+ · islam.museum</div></div>')
+    o.append(f'<div style="position:absolute;left:0;right:0;top:580px;text-align:center;font:500 9.5px {SANS};color:rgba(255,255,255,0.66)">{NOTE}</div>')
+    return stage(525, 700, "".join(o), TABLE), 525, 700
+
+
 def shot_logo():
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="350" height="150" viewBox="0 0 350 150"><defs>{gold()}'
            f'<filter id="ds" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#000000" flood-opacity="0.85"/></filter></defs>'
@@ -401,7 +420,7 @@ def shot_brand():
 SHOTS = {"brand": ("islam-o-polee_logo_1200x900", shot_brand), "box": ("shot_01_box", shot_box), "inbox": ("shot_02_in_the_box", shot_in_the_box), "table": ("shot_03_on_the_table", shot_table),
          "cards": ("shot_04_cards", shot_cards), "pieces": ("shot_05_pieces", shot_pieces), "turn": ("shot_06_your_turn", shot_turn),
          "glance": ("shot_07_at_a_glance", shot_glance), "backdrop": ("tgc_backdrop_1600x600", shot_backdrop), "ad": ("tgc_ad_216x150", shot_ad),
-         "logo": ("tgc_logo_350x150", shot_logo), "designer": ("tgc_designer_300x300", shot_designer)}
+         "logo": ("tgc_logo_350x150", shot_logo), "designer": ("tgc_designer_300x300", shot_designer), "salead": ("tgc_crowd_sale_ad_525x700", shot_sale_ad)}
 
 
 def build(which):
