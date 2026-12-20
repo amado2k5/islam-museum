@@ -13,6 +13,7 @@ import { join, resolve } from "node:path";
 import { generateSitemap } from "../site/node_modules/@astrojs/sitemap/dist/generate-sitemap.js";
 import { writeSitemap } from "../site/node_modules/@astrojs/sitemap/dist/write-sitemap.js";
 import { SITEMAP_CONFIG_DEFAULTS } from "../site/node_modules/@astrojs/sitemap/dist/config-defaults.js";
+import { inSitemap } from "../site/src/lib/sitemap-filter.mjs";
 
 // Keep in step with site/astro.config.mjs (`site` and the sitemap integration's i18n block).
 const SITE = "https://islam.museum/";
@@ -37,8 +38,11 @@ export async function mergeSitemaps(dirs, out) {
     if (found.length === 0) throw new Error(`no page addresses found in ${dir}: refusing to write a sitemap that misses a language`);
     for (const p of found) pages.add(p);
   }
-  // Older per-language artifacts may still list the root alias alongside /ar/.
+  // Older per-language artifacts may still list the root alias alongside /ar/, and pages the
+  // sitemap rule has since learned to leave out; the merged sitemap follows the same rule as
+  // the one build (site/src/lib/sitemap-filter.mjs).
   pages.delete(SITE);
+  for (const page of pages) if (!inSitemap(page)) pages.delete(page);
   const urlData = generateSitemap([...pages], SITE, { i18n: I18N });
   await writeSitemap({ filenameBase: SITEMAP_CONFIG_DEFAULTS.filenameBase, hostname: SITE, destinationDir: resolve(out), publicBasePath: "/", sourceData: urlData, limit: SITEMAP_CONFIG_DEFAULTS.entryLimit });
   copyFileSync(join(out, "sitemap-index.xml"), join(out, "sitemap.xml"));

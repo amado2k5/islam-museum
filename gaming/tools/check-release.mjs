@@ -51,7 +51,9 @@ for (const g of pages) {
     continue;
   }
   const html = readFileSync(page, "utf8");
-  for (const m of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) if (/^(?:https?:)?\/\//.test(m[1])) problems.push(`${g.id}: the page asks for ${m[1]} from another origin`);
+  // The page's own canonical address names where it lives and loads nothing; anything else
+  // absolute is a load from another origin.
+  for (const m of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) if (/^(?:https?:)?\/\//.test(m[1]) && m[1] !== `https://games.islam.museum/${g.id}/`) problems.push(`${g.id}: the page asks for ${m[1]} from another origin`);
   if (/\sstyle="/.test(html)) problems.push(`${g.id}: the page has a style attribute, which the content security policy refuses`);
   if (/<script(?![^>]*\bsrc=)/.test(html)) problems.push(`${g.id}: the page has an inline script, which the content security policy refuses`);
 }
