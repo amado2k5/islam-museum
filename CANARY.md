@@ -15,6 +15,52 @@ below, the older way, is still accepted while the scripts that do so are moved o
 
 ---
 
+## v4.1.0 — 2026-12-20
+
+### Added
+- The pictures for the game's shop page are drawn from its print files by a new builder (`boardgame/build/listing.py`) and are labelled as renders, because no printed copy exists yet.
+- A three-minute "how to play" film of the board game Islam-o-polee is on the museum's YouTube channel, and the game's pages and banner link to it.
+- A printed board game for the museum is designed and ready for proofing: Islam-o-polee, for 2 to 6 players, with 216 cards, 184 of which carry one fact tied to a museum record. Its rules, data, simulator, artwork builders and print manifest are in `boardgame/`, and the design is written up in `docs/engineering/111-board-game-islam-o-polee.md`. Nothing is on sale and nothing on the site changes yet.
+- The Games page opens with a banner for Islam-o-polee, the museum's printed board game, and the game has its own page, a page for its film and its full rulebook to read online, in English with menus in all seven languages. Preordering is marked "coming soon".
+- The three web addresses printed as QR codes on the game are fixed for good, held by a test and a rule for everyone who works on the museum.
+- The game's page links to its short film on YouTube and says that each purchase supports islam.museum and its foundation.
+- The advertisement for the board game's crowd sale (its preorder) at The Game Crafter is now drawn from the game's print files, ready for when the sale can be opened.
+- The museum's gift shop lists the board game Islam-o-polee as coming soon.
+- A builder for a narrated "how to play" film of the game, drawn from its print files.
+- The Discord Daily Games app now has its own landing, Terms and Privacy pages at https://islam.museum/discord-games/ (Terms: https://islam.museum/discord-games/terms.html, Privacy: https://islam.museum/discord-games/privacy.html), so Discord can verify the app and players can read its rules before joining.
+- A hosting plan for the Discord Activity bundle is recorded with the pages, so the games can be served from their own address without changing the museum site itself.
+- The Discord Daily Games landing, Terms and Privacy pages can now be published immediately with the quick-files workflow, like podcast feeds, instead of waiting for a full site deploy.
+
+### Changed
+- The facts on the cards of the board game Islam-o-polee now say only what a museum record says: 108 were reworded, 4 were given a new subject, and every fact card names the record it rests on. 184 of the 216 cards carry a fact; the other 32 are rule cards.
+- The game is entered at The Game Crafter as a private draft: every image was proofed there and the shop page is filled in, at a cost of US$108.10 and a price of US$116.99. Nothing is bought, nothing is published and nothing on the site changes.
+- The museum's printed board game, designed under the name Caravan of Empires, is now called Islam-o-polee and has a logo of its own: the name with each O as an eight-point star, and a city gate at the end of a road.
+- The "What is Islam?" entry page now also offers "How does a person become a Muslim?" among its topics.
+- When the graph database cannot be reached, the sync now says so and suggests the usual cause, a paused instance, instead of only "fetch failed".
+- The homepage and the Time Machine load faster. The list of events behind "On this day", and the list behind the homepage's subject search, are now fetched after the page appears or when you use the search box, instead of being written into the page. The first room of the homepage's journey is also loaded after the page.
+- On phones, the homepage's faded background picture now appears just after the page has loaded, so the text shows sooner. It looks the same once loaded.
+- The open work list is corrected: the museum already has pages for the main newcomer searches.
+
+### Fixed
+- Three wording slips found while proofing the cards are corrected: one card named a "Crisis marker" the rules call "Stricken", and two spellings (Khurasan, Transoxiana) now match the rest of the game.
+- The box lid of the game shows its players, minutes and ages as badges, and the punch-out pieces are checked against their safe zone before a print file is written.
+- In the game's rulebook the rule for stricken harbours reads one way only, and the list of events is now in date order as it says it is.
+- Two code comments in the board game's banner tripped the check that keeps the DIVE experience apart from the games; they are reworded. Nothing on the site changes.
+- The deploy check on the shared page script now knows its newest reviewed version, so the next deploy is not stopped by it.
+- On a desktop window the French and Turkish homepages fit their first screen again: the row of shortcuts is a little more compact, so the Donate link no longer pushes the next-section cue onto a second line.
+- About 200 pages in seven languages showed raw link code, such as `[[work/…]]`, in place of a link. This happened mostly where a book title inside a link was in italics, and in a few places where a link was not closed. The links work again and the text reads as before.
+- A release note for the Discord Daily Games pages was written in a shape the museum's checks could not read, which stopped validation for every change; it is repaired so the note prints on the changelog and the checks pass again.
+- The Discord Games folder is registered in every R2 publishing list, so its pages are served from R2 with the quick-file marker and no stale caching.
+- Quick publishing of the Discord Daily Games pages no longer fails its final check: Cloudflare adds its WebMCP bridge script to every HTML page it serves, so the live pages were never byte-identical to the published files. Verification now allows exactly that one injected script and still rejects any other difference.
+
+### Tests
+- The game's data checker now fails if a fact card names no museum record, and it passes; the proof script finds no problem in the 308 print files.
+- The game's data checker passes, 10,000 simulated games per table size are recorded, and the proof script finds no problem in the 308 print files.
+- The data check now refuses a link that would print as raw code.
+
+### Data
+- Traffic rankings updated to 19 December 2026: Tranco places islam.museum at #275,627 (list 29479, up 5,961 places from #281,588 on 18 December); Cisco Umbrella's Top 1M list of 19 December does not include the domain (it stood at #474,805 on 18 December).
+
 ## v4.0.0 — 2026-12-18
 
 ### Added
