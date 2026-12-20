@@ -9,7 +9,7 @@
 - {id: l01, name: "Fatima al-Fihri", place: "Fez", lived: "died c. 880", role: "Founder", student: false, stipend: 4, legacy: 1,
    emblem: arch, power: {build_discount: {tier: 3, n: 1}},
    text: "Your Libraries and Madrasas cost 1 dinar less.",
-   fact: "Fatima al-Fihri is said to have spent her whole inheritance on the Qarawiyyin mosque and to have fasted each day until it was finished.",
+   fact: "Fatima al-Fihri is said to have inherited a fortune and set the whole of it aside to build the Qarawiyyin mosque.",
    museum: person/fatima-al-fihri}
 - {id: l02, name: "Zubayda bint Ja'far", place: "Baghdad", lived: "died 831", role: "Benefactor", student: false, stipend: 4, legacy: 1,
    emblem: well, power: {heart_bonus: 1, relief_discount: 1},
@@ -24,7 +24,7 @@
 - {id: l04, name: "Zaynab bint al-Kamal", place: "Damascus", lived: "1248–1339", role: "Teacher of hadith", student: true, stipend: 2, legacy: 1,
    emblem: scroll, power: {quest_coin: 1},
    text: "Take 1 dinar each time you score a Quest.",
-   fact: "Zaynab bint al-Kamal of Damascus received her first teaching licences as an infant and taught hadith into her nineties; she died in 1339.",
+   fact: "Zaynab bint al-Kamal of Damascus, who lived to over ninety and died in 1339, held licences from many teachers and taught hadith to many students.",
    museum: person/zaynab-bint-al-kamal}
 - {id: l05, name: "Shuhda the Scribe", place: "Baghdad", lived: "died 1178", role: "Calligrapher", student: false, stipend: 4, legacy: 3,
    emblem: pen, power: {},
@@ -39,8 +39,7 @@
 - {id: l07, name: "Dayfa Khatun", place: "Aleppo", lived: "died 1242", role: "Regent", student: false, stipend: 4, legacy: 1,
    emblem: gate, power: {dawn_bonus: 2},
    text: "Take 2 extra dinars at every Dawn.",
-   fact: "Dayfa Khatun governed Aleppo as regent from 1236 to 1242 and built the Firdaws college, which still stands.",
-   museum: null}
+   fact: "Dayfa Khatun, an Ayyubid queen and daughter of al-Malik al-Adil, founded the Firdaws college in Aleppo; its building texts date from 1235–1236.", museum: building/al-firdaws-madrasa}
 - {id: l08, name: "Shajar al-Durr", place: "Cairo", lived: "died 1257", role: "Sultan", student: false, stipend: 3, legacy: 1,
    emblem: coin, power: {truce_dawn: true},
    text: "Take a Truce token now, and another at every Dawn.",
@@ -49,7 +48,7 @@
 - {id: l09, name: "Aisha al-Ba'uniyya", place: "Damascus", lived: "died 1517", role: "Poet and scholar", student: true, stipend: 2, legacy: 1,
    emblem: lamp, power: {quest_hand: 1, quest_now: 1},
    text: "Draw a Quest now. You may hold four Quests instead of three.",
-   fact: "Aisha al-Ba'uniyya of Damascus wrote that she had memorised the Qur'an by the age of eight; she became a celebrated poet and scholar.",
+   fact: "Aisha al-Ba'uniyya of Damascus is said to have memorised the Qur'an at the age of eight; she became a celebrated poet and scholar.",
    museum: person/aisha-al-bauniyya}
 - {id: l10, name: "Mihrimah Sultan", place: "Istanbul", lived: "1522–1578", role: "Builder", student: false, stipend: 4, legacy: 1,
    emblem: dome, power: {build_discount: {tier: 5, n: 2}},
@@ -59,7 +58,7 @@
 - {id: l11, name: "Jahanara", place: "Agra and Delhi", lived: "1614–1681", role: "Princess and builder", student: true, stipend: 2, legacy: 1,
    emblem: garden, power: {home_bonus: 1},
    text: "Take 1 extra dinar each time you stop in a city of your own.",
-   fact: "Jahanara became first lady of the Mughal Empire at seventeen; she paid for Agra's Friday Mosque and laid out the great market of Delhi.",
+   fact: "Jahanara became first lady of the Mughal Empire at seventeen; she funded a madrasa at Agra's Friday Mosque and a caravanserai on Delhi's Chandni Chowk.",
    museum: person/jahanara-begum}
 - {id: l12, name: "Nana Asma'u", place: "Sokoto", lived: "1793–1864", role: "Teacher and poet", student: false, stipend: 4, legacy: 0,
    emblem: slate, power: {end_per_tier3: 1},
@@ -70,48 +69,46 @@
 - {id: l13, name: "Al-Biruni", place: "Khwarazm and Ghazna", lived: "973–c. 1050", role: "Scientist", student: true, stipend: 2, legacy: 1,
    emblem: globe, power: {reroll: true},
    text: "Once on each of your turns you may roll one die again.",
-   fact: "At seventeen al-Biruni worked out the latitude of his home town from the height of the sun; later he calculated the size of the Earth.",
+   fact: "Al-Biruni measured the size of the Earth from the height of a mountain and the dip of the horizon, in a work of 1025.",
    museum: person/al-biruni-muhammad-ibn-ahmad}
 - {id: l14, name: "Umar Khayyam", place: "Nishapur", lived: "1048–1131", role: "Mathematician", student: false, stipend: 3, legacy: 1,
    emblem: calendar, power: {nudge: true},
    text: "Once on each of your turns you may change one die by 1, up or down.",
-   fact: "Umar Khayyam of Nishapur solved cubic equations by geometry and in 1079 helped to design one of the most accurate solar calendars ever used.",
+   fact: "Umar Khayyam of Nishapur solved cubic equations with conic sections and took part in the Jalali calendar reform ordered by Sultan Malik Shah about 1079.",
    museum: person/umar-khayyam}
 - {id: l15, name: "Ibn al-Nafis", place: "Damascus and Cairo", lived: "c. 1210–1288", role: "Physician", student: false, stipend: 3, legacy: 1,
    emblem: heart, power: {plague_immune: true},
    text: "Plague and Famine cards never cost you dinars.",
-   fact: "Ibn al-Nafis, chief physician in Cairo, wrote in 1242 that blood passes from the right side of the heart to the left through the lungs.",
+   fact: "Ibn al-Nafis, chief physician in Cairo, wrote about 1242 that blood passes from the right side of the heart to the left through the lungs.",
    museum: person/ibn-al-nafis}
 - {id: l16, name: "Al-Zahrawi", place: "Córdoba", lived: "died c. 1013", role: "Surgeon", student: false, stipend: 3, legacy: 1,
    emblem: instruments, power: {build_discount: {tier: 4, n: 1}},
    text: "Your Hospitals and Observatories cost 1 dinar less.",
-   fact: "Al-Zahrawi of Córdoba drew some two hundred surgical instruments in his medical encyclopaedia, many of them of his own design.",
+   fact: "Al-Zahrawi of Córdoba named and drew about two hundred surgical instruments in his medical encyclopaedia, al-Tasrif.",
    museum: person/al-zahrawi}
 - {id: l17, name: "Al-Jazari", place: "Diyarbakır", lived: "died 1206", role: "Engineer", student: false, stipend: 3, legacy: 1,
    emblem: gear, power: {build_coin: 1},
    text: "Take 1 dinar from the bank each time you build an institution.",
-   fact: "Al-Jazari finished his book of ingenious devices about 1206; it describes water clocks, pumps and a crankshaft, with drawings for building each.",
+   fact: "Al-Jazari finished his book of ingenious devices about 1205; it describes water clocks, pumps and a crank-driven water wheel, with illustrations.",
    museum: person/al-jazari-engineer}
 - {id: l18, name: "Ibn al-Shatir", place: "Damascus", lived: "c. 1304–1375", role: "Astronomer", student: false, stipend: 4, legacy: 1,
    emblem: sundial, power: {tier4_legacy: 1},
    text: "Score 1 extra Legacy each time you build a Hospital and Observatory.",
-   fact: "Ibn al-Shatir, timekeeper of the Umayyad Mosque, devised planetary models about 1350 that match those Copernicus published two centuries later.",
+   fact: "Ibn al-Shatir, head timekeeper of the Umayyad Mosque in Damascus, devised an Earth-centred lunar model whose mathematics resembles Copernicus's, though no link is documented.",
    museum: person/ibn-al-shatir}
 - {id: l19, name: "Yaqut al-Musta'simi", place: "Baghdad", lived: "died 1298", role: "Calligrapher", student: true, stipend: 3, legacy: 3,
    emblem: reed, power: {},
    text: "No power. Worth 3 Legacy at the end of the game.",
-   fact: "Brought to Baghdad's palace as a boy, Yaqut became the leading calligrapher of his age; he reportedly kept practising through the siege of 1258.",
-   museum: null}
+   fact: "Brought to Baghdad as a boy, Yaqut became the leading calligrapher of his age and kept working there after the Mongols took it.", museum: person/yaqut-al-mustasimi}
 - {id: l20, name: "Ahmad Baba", place: "Timbuktu", lived: "1556–1627", role: "Scholar", student: false, stipend: 4, legacy: 1,
    emblem: manuscript, power: {toll_bonus_tier3: 1},
    text: "Visitors pay 1 extra dinar in your cities that have a Library and Madrasa.",
-   fact: "Ahmad Baba of Timbuktu wrote more than forty works; carried off to Marrakesh in 1594, he said he had lost a library of 1,600 volumes.",
+   fact: "Ahmad Baba of Timbuktu wrote some fifty works on Maliki law and grammar; after the Moroccan conquest he was exiled to Marrakesh.",
    museum: person/ahmad-baba-al-timbukti}
 - {id: l21, name: "Ahmad ibn Majid", place: "Julfar", lived: "c. 1432–c. 1500", role: "Navigator", student: false, stipend: 3, legacy: 1,
    emblem: dhow, power: {hazard_safe: true, sail_free: true},
    text: "Hazards never cost you dinars, and you sail between harbours free.",
-   fact: "Ahmad ibn Majid, born about 1432 on the coast of Oman, wrote some forty works on sailing by the stars and the monsoon winds.",
-   museum: null}
+   fact: "Ahmad ibn Majid, the great fifteenth-century pilot of the Indian Ocean, is counted the teacher of Sulayman al-Mahri, who wrote on the stars and winds.", museum: invention/kamal-navigation-instrument}
 - {id: l22, name: "Abbas ibn Firnas", place: "Córdoba", lived: "died 887", role: "Inventor", student: false, stipend: 3, legacy: 1,
    emblem: wing, power: {doubles_coin: 3},
    text: "Take 3 dinars each time you roll doubles.",
@@ -120,10 +117,10 @@
 - {id: l23, name: "Al-Nawawi", place: "Nawa and Damascus", lived: "1233–1277", role: "Scholar", student: true, stipend: 3, legacy: 0,
    emblem: quill, power: {end_per_quest: 2},
    text: "At the end of the game, score 1 Legacy for every two Quests you have scored.",
-   fact: "As a boy of ten, al-Nawawi is said to have preferred reciting the Qur'an to play; at eighteen he left his village for Damascus.",
+   fact: "Al-Nawawi, born in the village of Nawa in 1233, moved to Damascus as a young man to study and lived there until his death.",
    museum: person/al-nawawi}
 - {id: l24, name: "Ibn Hajar", place: "Cairo", lived: "1372–1449", role: "Scholar of hadith", student: true, stipend: 3, legacy: 1,
    emblem: inkwell, power: {heart_quest: true},
    text: "Draw a Quest each time you pass Makkah.",
-   fact: "Orphaned as a small child in Cairo, Ibn Hajar had memorised the Qur'an by nine; his commentary on al-Bukhari's Sahih is still the standard one.",
+   fact: "Ibn Hajar al-Asqalani, born in Cairo in 1372 and orphaned young, became a leading hadith scholar, known for Fath al-Bari on al-Bukhari's Sahih.",
    museum: person/ibn-hajar-al-asqalani}

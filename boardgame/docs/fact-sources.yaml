@@ -1,0 +1,1950 @@
+summary:
+  total: 138
+  kept_as_written: 26
+  rewritten_to_the_record: 108
+  new_subject: 4
+  checked_on: '2026-12-19'
+  note: Every printed fact in this file now rests on the museum records named beside it. 'printed' is the text on the card.
+items:
+- id: c101
+  deck: chronicle
+  fact: About 615 the Christian king of Aksum sheltered Muslim emigrants from Makkah and refused to hand them back.
+  status: supported
+  records:
+  - event/first-migration-to-abyssinia
+  - event/quraysh-envoys-to-the-negus
+  - event/jafar-debate-at-najashi-court
+  quote: he refused to hand them over and returned the gifts.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: About 615 the Christian king of Aksum sheltered Muslim emigrants from Makkah and refused to hand them back.
+  page: event/quraysh-envoys-to-the-negus
+- id: c103
+  deck: chronicle
+  fact: Reports say the Prophet marked out an open market in Madinah where no one could reserve a pitch and no fee was charged.
+  status: unsupported
+  records:
+  - job/muhtasib
+  - place/medina
+  quote: the Prophet inspected the markets himself and appointed Companions to oversee them in Mecca and Medina.
+  remaining: The Prophet marking out an open market in Madinah with no pitch reserved and no fee; the records only say he inspected the markets and appointed overseers.
+  safe_rewrite: Reports say the Prophet inspected the markets of Madinah himself and appointed Companions to oversee them.
+  verifier_question: Which early source (for example Ibn Majah or al-Samhudi) reports that the Prophet marked out a market in Madinah where no fee was charged, and how is its chain graded?
+  decision: rewritten
+  printed: Reports say the Prophet inspected the markets of Madinah himself and appointed Companions to oversee them.
+  page: job/muhtasib
+- id: c105
+  deck: chronicle
+  fact: Under Abu Bakr the Qur'an was collected into one volume; under Uthman, copies were sent out to the great cities.
+  status: supported
+  records:
+  - event/compilation-of-quran
+  - event/uthman-standardizes-mushaf
+  - person/abu-bakr
+  - person/uthman-ibn-affan
+  quote: copies were sent to the regional capitals.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Under Abu Bakr the Qur'an was collected into one volume; under Uthman, copies were sent out to the great cities.
+  page: person/uthman-ibn-affan
+- id: c107
+  deck: chronicle
+  fact: Jerusalem surrendered on terms in the late 630s; early accounts say the caliph Umar came himself and promised its people and churches safety.
+  status: partly
+  records:
+  - event/conquest-of-jerusalem
+  - event/umar-covenant-jerusalem
+  quote: security for their persons, property, churches and crosses; their churches neither settled nor demolished
+  remaining: That Umar came to Jerusalem in person; the records say sources differ on who received the surrender and on what Umar did, and call the later covenant versions legendary.
+  safe_rewrite: Jerusalem surrendered to the Muslims in the 630s; a covenant ascribed to the caliph Umar promised its people safety for persons, property and churches.
+  verifier_question: Which early source says Umar ibn al-Khattab went to Jerusalem in person to receive its surrender, and do historians accept it?
+  decision: rewritten
+  printed: Jerusalem surrendered to the Muslims in the 630s; a covenant ascribed to the caliph Umar promised its people safety for persons, property and churches.
+  page: event/umar-covenant-jerusalem
+- id: c108
+  deck: chronicle
+  fact: Basra and Kufa began in the 630s as army camps in Iraq and grew into capitals of grammar, law and poetry.
+  status: supported
+  records:
+  - place/kufa
+  - place/basra
+  quote: home of the Kufan school of grammar and Abu Hanifa's fiqh.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Basra and Kufa began in the 630s as army camps in Iraq and grew into capitals of grammar, law and poetry.
+  page: place/kufa
+- id: c110
+  deck: chronicle
+  fact: Drought struck Arabia about 639; Umar sent for grain caravans from Syria, Iraq and Egypt to feed the hungry.
+  status: partly
+  records:
+  - event/conquest-of-ruha
+  - event/umar-food-transport-egypt
+  quote: Khalifa puts the Year of the Ashes and the plague of Amwas in 18 AH
+  remaining: Grain sent from Syria and Iraq (records name only Egypt); record dates the Egypt food shipment 21 AH while the Year of the Ashes is 18 AH (639) in conquest-of-ruha.
+  safe_rewrite: In the Year of the Ashes, about 639, famine struck Arabia; Umar wrote to Amr ibn al-As in Egypt, who sent a food caravan.
+  verifier_question: Did Umar also send to Syria and Iraq for food in the Year of the Ashes (18 AH), and which early source says so?
+  decision: rewritten
+  printed: About 639 came the Year of the Ashes; al-Baladhuri reports that Umar, citing Madinah's hardship, had Egypt's grain shipped there by sea.
+  page: event/conquest-of-ruha
+- id: c201
+  deck: chronicle
+  fact: From 661 the Umayyad caliphs ruled from Damascus an empire that came to stretch from the Atlantic to the Indus.
+  status: partly
+  records:
+  - polity/umayyad-caliphate
+  - event/conquest-of-sind-89
+  - event/conquest-of-al-andalus
+  quote: their state reached from al-Andalus to Central Asia.
+  remaining: The exact words 'Atlantic' and 'Indus' as the limits; records say al-Andalus to Central Asia, and Sind (Indus valley) is covered in a separate record.
+  safe_rewrite: From 661 the Umayyad caliphs ruled from Damascus an empire that reached from al-Andalus in the west to Central Asia and Sind in the east.
+  verifier_question: What are the standard geographic limits (Atlantic to Indus) given for the Umayyad caliphate at its height, and in which reference?
+  decision: rewritten
+  printed: From 661 the Umayyad caliphs ruled from Damascus an empire that reached from al-Andalus in the west to Central Asia and Sind in the east.
+  page: polity/umayyad-caliphate
+- id: c204
+  deck: chronicle
+  fact: In 696–697 Abd al-Malik struck gold dinars bearing only Arabic writing, with no ruler's portrait; the design lasted for centuries.
+  status: partly
+  records:
+  - invention/abd-al-malik-epigraphic-dinar
+  - person/abd-al-malik-ibn-marwan
+  quote: A small gold piece bearing writing rather than a ruler's portrait
+  remaining: That the design lasted for centuries.
+  safe_rewrite: In 696–697 Abd al-Malik had gold dinars struck with Arabic writing in place of a ruler's portrait.
+  verifier_question: For how long did the epigraphic gold dinar design of 77 AH remain the standard in the Muslim world, per numismatic sources?
+  decision: rewritten
+  printed: In 696–697 Abd al-Malik had gold dinars struck with Arabic writing in place of a ruler's portrait.
+  page: invention/abd-al-malik-epigraphic-dinar
+- id: c205
+  deck: chronicle
+  fact: Around 700 the Umayyads changed the tax registers of Syria and Iraq from Greek and Persian into Arabic.
+  status: supported
+  records:
+  - event/arabization-of-syrian-diwan
+  - person/abd-al-malik-ibn-marwan
+  quote: the diwan of Syria remained in Greek until Abd al-Malik ibn Marwan became caliph, and that he ordered it transferred in 81 AH.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Around 700 the Umayyads changed the tax registers of Syria and Iraq from Greek and Persian into Arabic.
+  page: event/arabization-of-syrian-diwan
+- id: c206
+  deck: chronicle
+  fact: The caliph al-Walid I is credited with founding, about 707, a hospice in Damascus where the sick and the blind were cared for.
+  status: supported
+  records:
+  - invention/walid-bimaristan
+  - person/al-walid-ibn-abd-al-malik
+  quote: ordered the lepers confined so that they would not go out, and gave allowances to them and to the blind
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: The caliph al-Walid I is credited with founding, about 707, a hospice in Damascus where the sick and the blind were cared for.
+  page: invention/walid-bimaristan
+- id: c207
+  deck: chronicle
+  fact: Al-Walid I built the Great Mosque of Damascus in 706–715; its mosaics show rivers, trees and palaces without a single figure.
+  status: partly
+  records:
+  - building/umayyad-mosque
+  quote: 'show tall green trees among groups of buildings: fortresses, balconied houses, pavilions with colonnades and exedras, and nearer the front lively water.'
+  remaining: That the mosaics show no figure at all; records describe vine, trees, buildings and water and never state the absence of figures.
+  safe_rewrite: Al-Walid I built the Great Mosque of Damascus in 706–715; its glass mosaics show vines, trees, buildings and flowing water.
+  verifier_question: Do the surviving Umayyad Mosque mosaics of Damascus contain any human or animal figures, according to Creswell or the Encyclopaedia of Islam?
+  decision: rewritten
+  printed: Al-Walid I began the Great Mosque of Damascus about 706; its glass mosaics show vines, trees, buildings and flowing water.
+  page: building/umayyad-mosque
+- id: c208
+  deck: chronicle
+  fact: In 711 Tariq ibn Ziyad crossed from Morocco into Iberia; the rock where he landed is still called Gibraltar, from Jabal Tariq.
+  status: supported
+  records:
+  - place/gibraltar
+  - event/conquest-of-al-andalus
+  quote: Gibraltar is named after Tariq ibn Ziyad, because he landed there on a Saturday in Sha'ban 92 AH
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: In 711 Tariq ibn Ziyad crossed from Morocco into Iberia; the rock where he landed is still called Gibraltar, from Jabal Tariq.
+  page: place/gibraltar
+- id: c209
+  deck: chronicle
+  fact: In 711–712 Umayyad armies reached Samarkand in Central Asia and Sind on the Indus, the eastern edges of the caliphate.
+  status: partly
+  records:
+  - event/conquest-of-samarkand
+  - event/conquest-of-sind-89
+  - person/muhammad-ibn-al-qasim
+  quote: In 93 AH Qutayba made peace with the king of Khwarazm, and then raided Samarkand and took it, according to al-Tabari.
+  remaining: 'The year 711-712 for Sind: the record gives the Sind campaign as 89-96 AH (about 708-715), not 711-712; Samarkand 93 AH (about 711-712) is supported.'
+  safe_rewrite: In the early 700s Umayyad armies took Samarkand in Central Asia and Sind in the Indus valley, the eastern edges of the caliphate.
+  verifier_question: In which years did Muhammad ibn al-Qasim campaign in Sind, and when did Qutayba ibn Muslim take Samarkand?
+  decision: rewritten
+  printed: In the early 700s Umayyad armies took Samarkand in Central Asia and Sind in the Indus valley, the eastern edges of the caliphate.
+  page: event/conquest-of-samarkand
+- id: c212
+  deck: chronicle
+  fact: Abd al-Rahman I, a young Umayyad prince who escaped his family's fall, crossed to al-Andalus and made Córdoba his capital in 756.
+  status: supported
+  records:
+  - person/abd-al-rahman-al-dakhil
+  - event/abd-al-rahman-enters-andalus
+  quote: his seizing of the throne in Cordoba was on the day of the Feast of Sacrifice in Dhu al-Hijja 138 AH.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Abd al-Rahman I, a young Umayyad prince who escaped his family's fall, crossed to al-Andalus and made Córdoba his capital in 756.
+  page: person/abd-al-rahman-al-dakhil
+- id: c302
+  deck: chronicle
+  fact: The caliph al-Mansur founded Baghdad in 762 as a round city with four gates; within a century it was among the largest cities on earth.
+  status: partly
+  records:
+  - event/founding-of-baghdad
+  - place/baghdad
+  quote: al-Mansur made it a garrison city and built in it a city he began in 145 AH, and named it the City of Peace.
+  remaining: That within a century Baghdad was among the largest cities on earth; no record states this.
+  safe_rewrite: The caliph al-Mansur began building Baghdad in 762 as a round city with four gates and named it the City of Peace.
+  verifier_question: Which source supports the claim that Baghdad was among the world's largest cities within a century of its founding in 762?
+  decision: rewritten
+  printed: The caliph al-Mansur began building Baghdad in 762 as a round city with four gates and named it the City of Peace.
+  page: event/founding-of-baghdad
+- id: c303
+  deck: chronicle
+  fact: Zubayda, wife of Harun al-Rashid, paid for wells, cisterns and rest houses along the pilgrim road from Kufa to Makkah, still called Darb Zubayda.
+  status: partly
+  records:
+  - person/zubayda-bint-jafar
+  - journey/darb-zubayda
+  quote: because of the rest-houses (dur al-sabil) she established in Mecca, the cisterns, ponds and wells
+  remaining: That her wells and rest-houses lay along the Kufa-to-Makkah road; records place them in Makkah and name the road Darb Zubayda without saying she paid for it.
+  safe_rewrite: Zubayda, wife of Harun al-Rashid, is remembered for rest-houses, cisterns and wells built for pilgrims; the Kufa–Makkah pilgrim road bears her name, Darb Zubayda.
+  verifier_question: Which historian says Zubayda financed the wells and rest stations of the Kufa–Makkah pilgrim road now called Darb Zubayda?
+  decision: rewritten
+  printed: Zubayda, wife of Harun al-Rashid, is remembered for rest-houses, cisterns and wells built for pilgrims; the Kufa–Makkah pilgrim road bears her name, Darb Zubayda.
+  page: person/zubayda-bint-jafar
+- id: c304
+  deck: chronicle
+  fact: In ninth-century Baghdad, scholars of several faiths translated Greek, Persian and Indian science into Arabic, much of it under the caliph al-Ma'mun.
+  status: supported
+  records:
+  - person/abd-allah-al-mamun
+  - building/bayt-al-hikma
+  - invention/hindu-arabic-numerals-transmission
+  quote: the House of Wisdom became the centre of rendering Greek, Persian and Sanskrit works
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: In ninth-century Baghdad, scholars of several faiths translated Greek, Persian and Indian science into Arabic, much of it under the caliph al-Ma'mun.
+  page: person/abd-allah-al-mamun
+- id: c305
+  deck: chronicle
+  fact: About 820 al-Khwarizmi wrote a book on calculating by al-jabr; the words algebra and algorithm both come down from him.
+  status: partly
+  records:
+  - person/al-khwarizmi
+  - invention/algebra
+  quote: his name became "algorithm" in English and *Algorismus* in Latin
+  remaining: 'Exact date ''about 820'': records date the book only to al-Ma''mun''s reign (813-833); that the English word ''algebra'' itself derives from his book title is implied by ''al-jabr wal-muqabala'' but not stated.'
+  safe_rewrite: Under the caliph al-Ma'mun, al-Khwarizmi wrote a book on al-jabr; his own name gave English the word algorithm.
+  verifier_question: In which year was al-Khwarizmi's Kitab al-jabr wa'l-muqabala written, and does 'algebra' derive from the word al-jabr in its title?
+  decision: rewritten
+  printed: Under the caliph al-Ma'mun, al-Khwarizmi wrote a book on al-jabr; his own name gave English the word algorithm.
+  page: person/al-khwarizmi
+- id: c306
+  deck: chronicle
+  fact: Al-Mutawakkil's Great Mosque of Samarra, built about 850, was long the largest mosque in the world; its spiral minaret still stands.
+  status: partly
+  records:
+  - building/al-jami-al-kabir-samarra
+  - place/samarra
+  quote: The world's largest mosque of its age (851) with the spiral 'Malwiya' minaret in Abbasid Samarra.
+  remaining: That the spiral minaret still stands (records name the minaret but do not say it survives); 'long the largest' is stated only as 'largest of its age'.
+  safe_rewrite: Al-Mutawakkil's Great Mosque of Samarra, built about 850, was the largest mosque in the world of its age; its spiral minaret is called the Malwiya.
+  verifier_question: Does the Malwiya minaret of the Great Mosque of Samarra still stand today, and for how long was the mosque the largest in the world?
+  decision: rewritten
+  printed: Al-Mutawakkil's Great Mosque of Samarra, dated 851, was the world's largest mosque of its age; its spiral minaret is called the Malwiya.
+  page: building/al-jami-al-kabir-samarra
+- id: c307
+  deck: chronicle
+  fact: Tradition credits Fatima al-Fihri, a merchant's daughter from Kairouan, with founding the Qarawiyyin mosque in Fez in 859; it grew into a university.
+  status: partly
+  records:
+  - person/fatima-al-fihri
+  - building/qarawiyyin
+  - place/fez
+  quote: Fatima al-Fihri, daughter of a well-off Kairouan immigrant, established the building as a private prayer hall
+  remaining: '''Merchant''s daughter'' (records say daughter of a well-off Kairouan immigrant); the year: building/qarawiyyin says 857, person and place records say about 859.'
+  safe_rewrite: Tradition credits Fatima al-Fihri, daughter of a well-off family from Kairouan, with founding the Qarawiyyin mosque in Fez around 859; it grew into a university.
+  verifier_question: Was Fatima al-Fihri's father a merchant, and is the Qarawiyyin's founding dated 857 or 859?
+  decision: rewritten
+  printed: Tradition credits Fatima al-Fihri, daughter of a well-off family from Kairouan, with founding the Qarawiyyin mosque in Fez around 859; it grew into a university.
+  page: building/qarawiyyin
+- id: c308
+  deck: chronicle
+  fact: Al-Bukhari travelled from Bukhara to Egypt gathering hadith; his Sahih and that of his student Muslim are the collections Sunni Muslims trust most.
+  status: partly
+  records:
+  - person/al-bukhari
+  - person/muslim-ibn-al-hajjaj
+  quote: Muslim's collection forms, together with the Sahih of al-Bukhari, the most reliable collection of Prophetic traditions.
+  remaining: That Muslim ibn al-Hajjaj was al-Bukhari's student; no record states the teacher-student link.
+  safe_rewrite: Al-Bukhari travelled through Khorasan, Iraq, Egypt, Syria and the Hijaz gathering hadith; his Sahih and Muslim's are the two collections Sunni scholars rely on most.
+  verifier_question: Was Muslim ibn al-Hajjaj a student of al-Bukhari, and which source says so?
+  decision: rewritten
+  printed: Al-Bukhari travelled through Khurasan, Iraq, Egypt, Syria and the Hijaz gathering hadith; his Sahih and Muslim's are the two collections Sunni scholars rely on most.
+  page: person/muslim-ibn-al-hajjaj
+- id: c309
+  deck: chronicle
+  fact: From 869 to 883 enslaved East Africans, forced to clear the salt marshes of southern Iraq, rose in revolt; Basra was sacked in 871.
+  status: partly
+  records:
+  - event/zanj-rebellion
+  - event/battle-of-basra-871
+  - event/zanj-sack-of-basra-257
+  quote: the slave rising under Ali ibn Muhammad 'Sahib al-Zanj' against the Abbasid state around Basra and the Sawad of Iraq from 869 to 883
+  remaining: That the rebels were enslaved East Africans and that they were forced to clear salt marshes; records say a slave rising in the swamps between Basra and Wasit.
+  safe_rewrite: From 869 to 883 a revolt of enslaved people shook southern Iraq, rising in the swamps between Basra and Wasit; Basra was sacked in 871.
+  verifier_question: What was the origin of the Zanj slaves and what work were they forced to do before the revolt of 869?
+  decision: rewritten
+  printed: From 869 to 883 a revolt of enslaved people shook southern Iraq, rising in the swamps between Basra and Wasit; Basra was sacked in 871.
+  page: event/zanj-rebellion
+- id: c310
+  deck: chronicle
+  fact: In 929 Abd al-Rahman III took the title of caliph in Córdoba, one of the largest cities in Europe, and built the palace-city Madinat al-Zahra.
+  status: partly
+  records:
+  - person/abd-al-rahman-iii-al-nasir
+  - place/cordoba
+  quote: Abd al-Rahman ibn Muhammad al-Umawi al-Marwani, ruler of al-Andalus, who took the title Commander of the Faithful
+  remaining: That Cordoba was 'one of the largest cities in Europe'; place/cordoba says only that it rivalled Baghdad and Constantinople.
+  safe_rewrite: In 929 Abd al-Rahman III took the title Commander of the Faithful in Córdoba, a city that rivalled Baghdad and Constantinople, and founded Madinat al-Zahra.
+  verifier_question: How large was Córdoba's population in the tenth century, and was it among the largest cities of Europe?
+  decision: rewritten
+  printed: In 929 Abd al-Rahman III took the title Commander of the Faithful in Córdoba, a city that rivalled Baghdad and Constantinople, and founded Madinat al-Zahra.
+  page: person/abd-al-rahman-iii-al-nasir
+- id: c311
+  deck: chronicle
+  fact: The Fatimids, an Ismaili Shi'i dynasty, founded Cairo in 969 and al-Azhar soon after; al-Azhar later became a leading Sunni university.
+  status: supported
+  records:
+  - polity/fatimid-caliphate
+  - building/al-azhar
+  - place/cairo
+  quote: the museum's data date its founding to 969 CE
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: The Fatimids, an Ismaili Shi'i dynasty, founded Cairo in 969 and al-Azhar soon after; al-Azhar later became a leading Sunni university.
+  page: place/cairo
+- id: c312
+  deck: chronicle
+  fact: Working in Cairo about 1011–1021, Ibn al-Haytham showed by experiment that we see because light enters the eye.
+  status: partly
+  records:
+  - person/ibn-al-haytham
+  - invention/haytham-incoming-light-vision
+  - invention/kitab-al-manazir-experimental-method
+  quote: 'The eye does not reach out to touch an object with a ray: it is affected by what arrives from that object.'
+  remaining: The span 1011–1021 (records give the Book of Optics as 411 AH/1020 and Ibn al-Haytham in Egypt 996–1021); 'showed by experiment' is stated only as a programme uniting experiment with proof.
+  safe_rewrite: In Cairo about 1020, Ibn al-Haytham finished his Book of Optics, which argued that we see because light from an object reaches the eye.
+  verifier_question: In which years did Ibn al-Haytham write the Kitab al-Manazir, and what experiments did he use against the emission theory of vision?
+  decision: rewritten
+  printed: In Cairo about 1020, Ibn al-Haytham finished his Book of Optics, which argued that we see because light from an object reaches the eye.
+  page: invention/haytham-incoming-light-vision
+- id: c402
+  deck: chronicle
+  fact: In 1071 the Seljuk sultan Alp Arslan defeated the Byzantine emperor at Manzikert; Turkish settlement of Anatolia followed.
+  status: partly
+  records:
+  - event/battle-of-manzikert-463
+  - polity/rum-seljuk-sultanate
+  quote: soon after Alp Arslan's victory at Manzikert, in the activities in Anatolia of the four sons of Qutlumush
+  remaining: That Turkish settlement of Anatolia followed; records show Seljuk princes active there and the Sultanate of Rum later founded.
+  safe_rewrite: In 1071 Alp Arslan defeated the Byzantine emperor at Manzikert; soon after, Seljuk princes were active in Anatolia and the Sultanate of Rum arose.
+  verifier_question: Which scholarship describes Turkmen settlement of Anatolia after Manzikert, and how large was it?
+  decision: rewritten
+  printed: In 1071 Alp Arslan defeated the Byzantine emperor at Manzikert; soon after, Seljuk princes were active in Anatolia and the Sultanate of Rum arose.
+  page: polity/rum-seljuk-sultanate
+- id: c403
+  deck: chronicle
+  fact: In July 1099 the army of the First Crusade stormed Jerusalem and killed many of its Muslim and Jewish inhabitants.
+  status: partly
+  records:
+  - event/franks-jerusalem-492
+  - place/jerusalem
+  quote: they killed there more than seventy thousand, among them a group of scholars, worshippers and ascetics.
+  remaining: The labels 'First Crusade' and 'July' (records say Franks, 492 AH/1099 and give no month); place/jerusalem calls 70,000 an unreliable round figure.
+  safe_rewrite: In 1099 the Crusaders took Jerusalem and killed many of its people; chroniclers say Muslims and Jews were among the dead.
+  verifier_question: On what date in 1099 did the Crusaders enter Jerusalem, and what do contemporary accounts say of the victims?
+  decision: rewritten
+  printed: In 1099 the Crusaders took Jerusalem and killed many of its people; chroniclers say Muslims and Jews were among the dead.
+  page: event/franks-jerusalem-492
+- id: c404
+  deck: chronicle
+  fact: In Palermo in 1154 al-Idrisi finished a world geography and a silver map for the Norman king Roger II, built from travellers' reports.
+  status: supported
+  records:
+  - invention/tabula-rogeriana
+  - person/al-idrisi-muhammad-ibn-abd-allah
+  quote: The material was gathered over some fifteen years from earlier books and from travellers
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: In Palermo in 1154 al-Idrisi finished a world geography and a silver map for the Norman king Roger II, built from travellers' reports.
+  page: invention/tabula-rogeriana
+- id: c405
+  deck: chronicle
+  fact: After his victory at Hattin in 1187, Saladin took Jerusalem by negotiated surrender; its people were allowed to ransom themselves and leave.
+  status: supported
+  records:
+  - place/jerusalem
+  - event/saladin-jerusalem-583
+  - event/battle-of-hattin-583
+  quote: after long negotiations an agreement in Ramadan 583/November 1187 let the inhabitants ransom themselves.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: After his victory at Hattin in 1187, Saladin took Jerusalem by negotiated surrender; its people were allowed to ransom themselves and leave.
+  page: place/jerusalem
+- id: c406
+  deck: chronicle
+  fact: Between 1219 and 1221 Genghis Khan's armies took Bukhara, Samarkand, Merv and Nishapur; chroniclers describe cities emptied of their people.
+  status: partly
+  records:
+  - event/mongol-eruption-617
+  - event/siege-of-bukhara-1220
+  - place/samarqand
+  - place/nishapur
+  - place/merv
+  quote: In 618 AH, 1221 CE, the Mongols under Genghis Khan sacked the city completely.
+  remaining: That Merv was taken in 1219-1221 (place/merv says only that it was one of the largest cities of the East until the Mongols came) and that chroniclers describe cities emptied of their people.
+  safe_rewrite: From 1219 to 1221 Genghis Khan's armies swept through Transoxania and Khurasan, taking Bukhara and sacking Nishapur.
+  verifier_question: Which chronicles describe the depopulation of Merv, Nishapur, Bukhara and Samarkand in 1219–1221, and how many people died?
+  decision: rewritten
+  printed: From 1219 to 1221 Genghis Khan's armies swept through Transoxiana and Khurasan, taking Bukhara and sacking Nishapur.
+  page: place/nishapur
+- id: c407
+  deck: chronicle
+  fact: Razia ruled the Delhi Sultanate from 1236 to 1240, named heir by her father Iltutmish over his sons; she led armies and held open court.
+  status: partly
+  records:
+  - person/razia-sultana
+  quote: Her father designated her his heir after she proved her ability governing Delhi in his absence,
+  remaining: That she 'led armies' (record says she raised an army with Altunia to recover her throne) and that she held open court; 'over his sons' is implied only.
+  safe_rewrite: Razia ruled the Delhi Sultanate from 1236 to 1240; her father Iltutmish had named her heir, and she raised an army to regain her throne.
+  verifier_question: What do Juzjani or other early chroniclers say about Razia holding open court and leading troops?
+  decision: rewritten
+  printed: Razia ruled the Delhi Sultanate from 1236 to 1240; her father Iltutmish had named her heir, and she raised an army to regain her throne.
+  page: person/razia-sultana
+- id: c411
+  deck: chronicle
+  fact: Plague reached Alexandria in 1347 and Cairo, Damascus and Tunis in 1348. The historian Ibn Khaldun lost both his parents to it.
+  status: partly
+  records:
+  - place/alexandria
+  - building/masjid-sultan-hasan
+  - event/ibn-khaldun-parents-die-black-death-1349
+  - person/ibn-khaldun
+  quote: Between 748/1347 and 751/1350 the plague killed one to two hundred a day, and seven hundred at its height
+  remaining: 'Plague reaching Damascus and Tunis in 1348: records give Tunis as 1349 (Ibn Khaldun''s parents, aged seventeen) and place Cairo/Egypt in 749/1348; nothing on Damascus. The fact''s 1348 for Tunis contradicts the
+    record''s 1349.'
+  safe_rewrite: Plague struck Alexandria in 1347 and Egypt in 1348. In Tunis in 1349 the historian Ibn Khaldun, aged seventeen, lost both his parents to it.
+  verifier_question: In which years did the Black Death reach Cairo, Damascus and Tunis?
+  decision: rewritten
+  printed: Plague struck Alexandria in 1347 and Egypt in 1348. In Tunis in 1349 the historian Ibn Khaldun, aged seventeen, lost both his parents to it.
+  page: place/alexandria
+- id: c412
+  deck: chronicle
+  fact: Ibn Battuta left Tangier in 1325 for the pilgrimage and over nearly thirty years travelled through most of the Muslim world and beyond.
+  status: supported
+  records:
+  - person/ibn-battuta-muhammad
+  quote: He left Tangier on Thursday 2 Rajab 725 AH for the pilgrimage, alone
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Ibn Battuta left Tangier in 1325 for the pilgrimage and over nearly thirty years travelled through most of the Muslim world and beyond.
+  page: person/ibn-battuta-muhammad
+- id: c501
+  deck: chronicle
+  fact: Ulugh Beg governed Samarkand from his teens and built an observatory there in the 1420s; its catalogue fixed the places of 1,018 stars.
+  status: partly
+  records:
+  - person/ulugh-beg
+  - event/ulugh-beg-observatory-samarqand
+  - invention/ulugh-beg-zij
+  quote: Its catalogue of 1,018 stars — measured, not copied
+  remaining: That he governed Samarkand from his teens; records say only that he ruled Samarkand for over thirty years.
+  safe_rewrite: Ulugh Beg, Timur's grandson, ruled Samarkand for over thirty years and built an observatory there about 1420; its catalogue listed 1,018 stars.
+  verifier_question: At what age and in which year did Ulugh Beg become governor of Samarkand?
+  decision: rewritten
+  printed: Ulugh Beg, Timur's grandson, ruled Samarkand for over thirty years and built an observatory there about 1420; its catalogue listed 1,018 stars.
+  page: invention/ulugh-beg-zij
+- id: c503
+  deck: chronicle
+  fact: Sultan Mehmed II took Constantinople on 29 May 1453, aged twenty-one, and rebuilt it as his capital, resettling Muslims, Christians and Jews there.
+  status: partly
+  records:
+  - event/conquest-constantinople-857
+  - person/mehmed-ii
+  quote: any fugitive who returned within a set time could freely reoccupy his home and practise his religion
+  remaining: That he resettled Muslims, Christians and Jews there (records mention returning fugitives, Greeks, and prisoners settled); age twenty-one is derivable from birth in 1432 but not stated.
+  safe_rewrite: Mehmed II, born in 1432, took Constantinople on 29 May 1453, made it his capital and invited its fled residents to return.
+  verifier_question: Which sources say Mehmed II resettled Muslims, Christians and Jews in Constantinople after 1453?
+  decision: rewritten
+  printed: Mehmed II, born in 1432, took Constantinople on 29 May 1453, made it his capital and invited its fled residents to return.
+  page: event/conquest-constantinople-857
+- id: c506
+  deck: chronicle
+  fact: In 1513 the Ottoman admiral Piri Reis drew a world map on gazelle-skin parchment showing the Atlantic coasts of Africa and South America.
+  status: supported
+  records:
+  - invention/piri-reis-map
+  - person/piri-reis
+  quote: 'The surviving fragment, the western third, shows the Atlantic: the coasts of Europe and Africa and the New World'
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: In 1513 the Ottoman admiral Piri Reis drew a world map on gazelle-skin parchment showing the Atlantic coasts of Africa and South America.
+  page: invention/piri-reis-map
+- id: c507
+  deck: chronicle
+  fact: The Ottomans and Safavids fought from Chaldiran in 1514 until the Peace of Amasya in 1555 fixed their border and left Baghdad to the Ottomans.
+  status: supported
+  records:
+  - event/battle-chaldiran-920
+  - person/sulayman-al-qanuni
+  - event/ottoman-safavid-war-1532
+  quote: 'the peace of Amasya of May 1555 fixed the position: the Ottomans kept Iraq'
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: The Ottomans and Safavids fought from Chaldiran in 1514 until the Peace of Amasya in 1555 fixed their border and left Baghdad to the Ottomans.
+  page: person/sulayman-al-qanuni
+- id: c508
+  deck: chronicle
+  fact: Queen Gawhar Shad built a mosque and college in Herat from 1417 and helped make the Timurid capital a home of painters and poets.
+  status: supported
+  records:
+  - building/gawhar-shad-mausoleum
+  - polity/timurid-empire
+  quote: The foundation plaque of Gawhar Shad's madrasa dates the complex to 1417-1438 (820-841 AH)
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Queen Gawhar Shad built a mosque and college in Herat from 1417 and helped make the Timurid capital a home of painters and poets.
+  page: building/gawhar-shad-mausoleum
+- id: c509
+  deck: chronicle
+  fact: In 1526 Babur, a Central Asian prince descended from Timur, won the battle of Panipat and founded the Mughal Empire in India.
+  status: supported
+  records:
+  - event/battle-of-panipat-932
+  - person/babur-mughal
+  quote: descended on his father's side in the fifth generation from Timur
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: In 1526 Babur, a Central Asian prince descended from Timur, won the battle of Panipat and founded the Mughal Empire in India.
+  page: person/babur-mughal
+- id: c510
+  deck: chronicle
+  fact: The architect Sinan built the Süleymaniye in Istanbul in 1550–1557 with its colleges, hospital, kitchens and baths around the mosque.
+  status: partly
+  records:
+  - building/sulaymaniyya-mosque
+  quote: begun in 957/1550 and completed in 964/1557. It includes the mosque, two tombs, four madrasas, a dar al-hadith, a hospital, a library
+  remaining: 'The baths: no record lists baths in the Süleymaniye complex.'
+  safe_rewrite: Sinan built the Süleymaniye in Istanbul in 1550–1557, with madrasas, a hospital, a library and a public kitchen around the mosque.
+  verifier_question: Did the Süleymaniye complex include a public bath (hamam), according to Ottoman architectural sources?
+  decision: rewritten
+  printed: Sinan built the Süleymaniye in Istanbul in 1550–1557, with madrasas, a hospital, a library and a public kitchen around the mosque.
+  page: building/sulaymaniyya-mosque
+- id: c512
+  deck: chronicle
+  fact: Coffee was drunk by Sufis in Yemen in the 1400s to stay awake for night prayers; coffeehouses reached Makkah, Cairo and, about 1555, Istanbul.
+  status: partly
+  records:
+  - invention/coffee-yemen
+  - invention/coffeehouse-yemen
+  quote: towards the end of the eighth century AH / fourteenth century CE, and drinking spread from Sufi circles because it aided wakefulness for devotional nights
+  remaining: 'The date: records put Sufi coffee drinking at the end of the 14th century, not the 1400s; Istanbul coffeehouses are dated 1554, not about 1555.'
+  safe_rewrite: From the late 1300s Sufis in Yemen drank coffee to stay awake for night devotions; coffeehouses spread to Makkah, Cairo and, in 1554, Istanbul.
+  verifier_question: 'When did Yemeni Sufis begin drinking coffee for night devotions: the late 14th or the 15th century?'
+  decision: rewritten
+  printed: From the late 1300s Sufis in Yemen drank coffee to stay awake for night devotions; coffeehouses spread to Makkah, Cairo and, in 1554, Istanbul.
+  page: invention/coffee-yemen
+- id: c601
+  deck: chronicle
+  fact: The government press at Bulaq in Cairo, set up about 1820 under Muhammad Ali, printed hundreds of Arabic and Turkish books in its first decades.
+  status: partly
+  records:
+  - concept/tarikh-al-tibaa-al-arabiyya
+  - person/muhammad-ali-pasha
+  quote: founded at Bulaq in Cairo in 1820 by Muhammad Ali Pasha, after a mission to Milan in 1815
+  remaining: That it printed hundreds of Arabic and Turkish books in its first decades; records give only the founding (1820), opening (1821) and first book (1822).
+  safe_rewrite: Muhammad Ali Pasha founded a government printing press at Bulaq in Cairo in 1820; it opened in 1821 and printed its first book in 1822.
+  verifier_question: How many Arabic and Turkish titles did the Bulaq press print between 1821 and 1850?
+  decision: rewritten
+  printed: Muhammad Ali Pasha founded a government printing press at Bulaq in Cairo in 1820; it opened in 1821 and printed its first book in 1822.
+  page: concept/tarikh-al-tibaa-al-arabiyya
+- id: c602
+  deck: chronicle
+  fact: Between 1830 and 1920 France, Britain, Russia, the Netherlands and Italy came to rule most Muslim-majority lands, from Algiers to Java.
+  status: partly
+  records:
+  - period/colonial-era
+  quote: The period in which European powers subjected, ruled or dominated most of the countries with Muslim-majority populations
+  remaining: The span 1830–1920 and the named powers (France, Britain, Russia, the Netherlands, Italy); records bound the period roughly 1798 to about 1950 and name no powers.
+  safe_rewrite: From about 1800 into the 1900s, European powers conquered, ruled or dominated most Muslim-majority lands.
+  verifier_question: Which European powers ruled most Muslim-majority lands between 1830 and 1920, and which dates mark the start and end of that span?
+  decision: rewritten
+  printed: From about 1800 into the 1900s, European powers conquered, ruled or dominated most Muslim-majority lands.
+  page: period/colonial-era
+- id: c603
+  deck: chronicle
+  fact: The Suez Canal opened in 1869, joining the Mediterranean to the Red Sea; many thousands of Egyptian labourers dug it.
+  status: partly
+  records:
+  - place/suez-canal
+  quote: the canal opened on 16 November 1869 at 164 km long and 52 m wide.
+  remaining: That many thousands of Egyptian labourers dug it; no record gives the workforce.
+  safe_rewrite: The Suez Canal opened on 16 November 1869, a waterway 164 kilometres long joining the Mediterranean to the Red Sea.
+  verifier_question: How many Egyptian workers dug the Suez Canal between 1859 and 1869?
+  decision: rewritten
+  printed: The Suez Canal opened on 16 November 1869, a waterway 164 kilometres long joining the Mediterranean to the Red Sea.
+  page: place/suez-canal
+- id: c604
+  deck: chronicle
+  fact: Cairo's Museum of Arab Art, founded in 1881 and given its own building in 1903, is today the Museum of Islamic Art.
+  status: partly
+  records:
+  - place/cairo
+  quote: over twenty museums, among them the Museum of Islamic Art in its present building since 1903
+  remaining: Founding in 1881 and the earlier name Museum of Arab Art; records give only the present building since 1903.
+  safe_rewrite: Cairo's Museum of Islamic Art has stood in its present building since 1903.
+  verifier_question: When was the Museum of Arab Art in Cairo founded and when was it renamed the Museum of Islamic Art?
+  decision: rewritten
+  printed: Cairo's Museum of Islamic Art has stood in its present building since 1903.
+  page: place/cairo
+- id: c605
+  deck: chronicle
+  fact: Paid for largely by gifts from Muslims around the world, the Hijaz Railway reached Madinah from Damascus in 1908.
+  status: supported
+  records:
+  - person/abd-al-hamid-ii-uthmani
+  quote: built the Hijaz railway, begun on 1 September 1900 and paid for by collections among Muslims alone
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Paid for largely by gifts from Muslims around the world, the Hijaz Railway reached Madinah from Damascus in 1908.
+  page: person/abd-al-hamid-ii-uthmani
+- id: c606
+  deck: chronicle
+  fact: Topkapı Palace, home of the Ottoman sultans for four centuries, opened to the public as a museum in 1924.
+  status: partly
+  records:
+  - building/topkapi-palace
+  quote: in 1923 it became the property of the Turkish nation under the Istanbul museums administration, was restored for years before opening as a museum
+  remaining: The year of opening, 1924; the record gives 1923 for state ownership and says only that the palace opened as a museum after restoration.
+  safe_rewrite: Topkapı Palace, the Ottoman sultans' residence for centuries, became state property in 1923 and was later opened as a museum.
+  verifier_question: On what date was Topkapı Palace opened to the public as a museum?
+  decision: rewritten
+  printed: Topkapı Palace, the Ottoman sultans' residence for centuries, became state property in 1923 and was later opened as a museum.
+  page: building/topkapi-palace
+- id: c607
+  deck: chronicle
+  fact: Between 1945 and 1971 most Muslim-majority countries, from Indonesia and Pakistan to Algeria and the Gulf states, became independent.
+  status: partly
+  records:
+  - person/sukarno
+  - person/muhammad-ali-jinnah
+  - person/ferhat-abbas
+  - person/hamad-bin-isa-al-khalifa
+  quote: proclaimed Indonesian independence in 1945
+  remaining: That most Muslim-majority countries became independent between 1945 and 1971; records mention single cases (Bahrain 1971, Pakistan 1947, Algeria 1962) but no overview.
+  safe_rewrite: ''
+  verifier_question: Which Muslim-majority countries became independent between 1945 and 1971, with dates?
+  decision: rewritten
+  printed: Indonesia proclaimed independence in 1945; Pakistan followed in 1947, Algeria in 1962 and Bahrain in 1971, among the new nations of those decades.
+  page: person/sukarno
+- id: c608
+  deck: chronicle
+  fact: Begum Rokeya opened a school for Muslim girls in Calcutta in 1911, going from door to door to persuade families to send their daughters.
+  status: supported
+  records:
+  - person/rokeya-sakhawat-hossain
+  quote: set the school up at 13 Waliullah Lane on 16 March 1911 with eight students.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Begum Rokeya opened a school for Muslim girls in Calcutta in 1911, going from door to door to persuade families to send their daughters.
+  page: person/rokeya-sakhawat-hossain
+- id: c609
+  deck: chronicle
+  fact: The King Fahd Complex in Madinah, opened in 1984, prints millions of copies of the Qur'an each year for readers around the world.
+  status: supported
+  records:
+  - figure/kfqpc-copies-distributed
+  - figure/kfqpc-annual-capacity
+  - group/king-fahd-complex-for-printing-the-holy-quran
+  quote: Eighteen million copies a year — the average production capacity of the King Fahd Complex as of 2018
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: The King Fahd Complex in Madinah, opened in 1984, prints millions of copies of the Qur'an each year for readers around the world.
+  page: figure/kfqpc-annual-capacity
+- id: q03
+  deck: quest
+  fact: From the 1200s great mosques employed a timekeeper, an astronomer who worked out the hours of prayer from the sun and the stars.
+  status: partly
+  records:
+  - person/ibn-al-shatir
+  - person/al-tizini-muhammad-ibn-muhammad
+  - person/shams-al-din-al-mizzi-al-miqati
+  quote: an astronomer and head of the timekeepers (muwaqqitin) of the Umayyad Mosque in Damascus
+  remaining: '''From the 1200s'': records show mosque timekeepers in the 14th century (al-Mizzi 1291–1349, Ibn al-Shatir) but give no 13th-century start.'
+  safe_rewrite: By the 1300s great mosques such as the Umayyad Mosque in Damascus had a timekeeper, or muwaqqit, an astronomer who worked out the prayer times.
+  verifier_question: When did the office of muwaqqit (mosque timekeeper) begin in Egypt and Syria?
+  decision: rewritten
+  printed: By the 1300s great mosques such as the Umayyad Mosque in Damascus had a timekeeper, or muwaqqit, an astronomer who worked out the prayer times.
+  page: person/al-tizini-muhammad-ibn-muhammad
+- id: q04
+  deck: quest
+  fact: Al-Tabari, who died in Baghdad in 923, wrote a history of the world year by year, from the Creation to his own day.
+  status: supported
+  records:
+  - work/tarikh-al-rusul-wa-al-muluk
+  - person/al-tabari
+  quote: A universal chronicle arranged by Hijri year, from the creation to 302 AH
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Al-Tabari, who died in Baghdad in 923, wrote a history of the world year by year, from the Creation to his own day.
+  page: work/tarikh-al-rusul-wa-al-muluk
+- id: q05
+  deck: quest
+  fact: Ibn Jubayr left Granada for Makkah in 1183 and kept a diary of the ships, customs houses, cities and storms along his way.
+  status: partly
+  records:
+  - event/ibn-jubayr-departs-granada-578
+  - journey/granada-to-cairo
+  - person/ibn-jubayr-muhammad
+  quote: He boarded ship. His course included Ceuta and the two islands of Majorca and Sardinia. A storm drove them back to land
+  remaining: 'Customs houses: no record mentions his notes on customs; also the departure month differs (event says Safar 578, journey says 8 Shawwal 578), though both give 1183.'
+  safe_rewrite: In 1183 Ibn Jubayr left Granada for Makkah and wrote of roads, cities and sea voyages, including a storm that drove his ship back.
+  verifier_question: Does Ibn Jubayr's Rihla describe customs houses and their dues, and in which month of 578 AH did he leave Granada?
+  decision: rewritten
+  printed: In 1183 Ibn Jubayr left Granada for Makkah and wrote of roads, cities and sea voyages, including a storm that drove his ship back.
+  page: journey/granada-to-cairo
+- id: q06
+  deck: quest
+  fact: Camel caravans carried salt south across the Sahara and gold north; the crossing from Sijilmasa to the Niger took about two months.
+  status: partly
+  records:
+  - place/bilad-al-sudan
+  - place/sijilmasa
+  - place/mali
+  quote: carrying salt, a kind of pine wood, glass beads and copper bracelets and rings
+  remaining: The crossing from Sijilmasa to the Niger taking about two months (records give forty days from Sala and Takrur, and 25 days from the Sahara route to Taghaza), and camels as carriers.
+  safe_rewrite: Caravans set out from Sijilmasa carrying salt and copper south across the Sahara toward the land of gold dust, and returned with gold.
+  verifier_question: How many days did the caravan crossing from Sijilmasa to the Niger take in the 1300s?
+  decision: rewritten
+  printed: Caravans set out from Sijilmasa carrying salt and copper south across the Sahara toward the land of gold dust, and returned with gold.
+  page: place/bilad-al-sudan
+- id: q07
+  deck: quest
+  fact: Indian Ocean sailors timed their voyages by the monsoon, which blows toward India in summer and back toward Africa in winter.
+  status: partly
+  records:
+  - invention/kamal-navigation-instrument
+  - polity/malacca-sultanate
+  quote: the Arab shipmasters of the Gulf and the western Indian Ocean who needed a number, not an estimate, for their latitude
+  remaining: That the monsoon blows toward India in summer and back toward Africa in winter; records mention monsoon routes and wind systems but never the seasonal directions.
+  safe_rewrite: Arab shipmasters of the Indian Ocean sailed monsoon routes between the Gulf, India and East Africa, using the kamal to find their latitude.
+  verifier_question: In which seasons does the Indian Ocean monsoon blow toward India and back toward East Africa?
+  decision: rewritten
+  printed: Arab shipmasters of the Indian Ocean sailed monsoon routes between the Gulf, India and East Africa, using the kamal to find their latitude.
+  page: invention/kamal-navigation-instrument
+- id: q10
+  deck: quest
+  fact: In a register of Istanbul's charitable endowments drawn up in 1546, more than a third had been founded by women.
+  status: unsupported
+  records:
+  - job/waqif
+  - invention/waqf
+  quote: from caliphs and sultans and women of the dynasties down to modest founders
+  remaining: The 1546 Istanbul register and the figure of more than a third founded by women; records only say women of the dynasties were founders.
+  safe_rewrite: Waqf founders ranged from caliphs and sultans to women of the dynasties and modest donors.
+  verifier_question: What share of Istanbul's waqf foundations recorded in the 1546 survey were founded by women (cite Faroqhi or Yildirim)?
+  decision: rewritten
+  printed: Waqf founders ranged from caliphs and sultans to women of the dynasties and modest donors.
+  page: job/waqif
+- id: q11
+  deck: quest
+  fact: Al-Shafi'i, born in 767, most say in Gaza, and raised by his widowed mother in Makkah, is said to have memorised the Qur'an by seven.
+  status: partly
+  records:
+  - person/al-shafii
+  quote: while most biographers prefer Gaza
+  remaining: That he memorised the Qur'an by the age of seven; not in the record. Gaza is the preferred report of most biographers, not certain (Ashkelon and Yemen also reported).
+  safe_rewrite: Al-Shafi'i was born in 767, most biographers say in Gaza, and was raised an orphan by his mother in Makkah.
+  verifier_question: At what age is al-Shafi'i said to have memorised the Qur'an, and in which early biography?
+  decision: rewritten
+  printed: Al-Shafi'i was born in 767, most biographers say in Gaza, and was raised an orphan by his mother in Makkah.
+  page: person/al-shafii
+- id: q12
+  deck: quest
+  fact: Umm al-Darda the Younger taught law in the mosques of Damascus and Jerusalem about 700; the caliph Abd al-Malik sat among her students.
+  status: partly
+  records:
+  - person/umm-al-darda-al-sughra
+  quote: lived honoured under the Umayyads between Jerusalem and Damascus, and has hadith recorded for her by Muslim, Abu Dawud, al-Tirmidhi and Ibn Majah
+  remaining: That she taught law in the mosques of Damascus and Jerusalem and that Abd al-Malik sat among her students; the record has her praying with Abd al-Malik and recording hadith, not teaching him.
+  safe_rewrite: Umm al-Darda the Younger lived honoured under the Umayyads, half the year in Jerusalem and half in Damascus; great hadith collectors record reports from her.
+  verifier_question: Which early source says the caliph Abd al-Malik sat among Umm al-Darda's students?
+  decision: rewritten
+  printed: Umm al-Darda the Younger lived honoured under the Umayyads, half the year in Jerusalem and half in Damascus; great hadith collectors record reports from her.
+  page: person/umm-al-darda-al-sughra
+- id: q13
+  deck: quest
+  fact: Sunni law is taught in four schools, Hanafi, Maliki, Shafi'i and Hanbali, each named after a scholar who lived between 699 and 855.
+  status: supported
+  records:
+  - person/abu-hanifa
+  - person/malik-ibn-anas
+  - person/al-shafii
+  - person/ahmad-ibn-hanbal
+  - person/muhammad-mustafa-al-maraghi
+  quote: All his biographers agree on a birth date of 150/767, the year Abu Hanifa died
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Sunni law is taught in four schools, Hanafi, Maliki, Shafi'i and Hanbali, each named after a scholar who lived between 699 and 855.
+  page: person/al-shafii
+- id: q16
+  deck: quest
+  fact: Ibn Rushd of Córdoba, judge and physician, wrote commentaries on Aristotle that were studied in Europe's universities for centuries; he died in Marrakesh in 1198.
+  status: partly
+  records:
+  - person/ibn-rushd
+  quote: famous in the medieval West as Averroes
+  remaining: That his commentaries were studied in Europe's universities for centuries; records say only that he was famous in the medieval West as Averroes, the Commentator of Aristotle.
+  safe_rewrite: Ibn Rushd of Córdoba, judge and physician, was known in the medieval West as Averroes, the Commentator of Aristotle; he died in Marrakesh in 1198.
+  verifier_question: For how long and in which European universities were Ibn Rushd's Aristotle commentaries taught?
+  decision: rewritten
+  printed: Ibn Rushd of Córdoba, judge and physician, was known in the medieval West as Averroes, the Commentator of Aristotle; he died in Marrakesh in 1198.
+  page: person/ibn-rushd
+- id: q17
+  deck: quest
+  fact: The Blue Qur'an was written in gold on indigo-dyed parchment in the ninth or tenth century; many of its leaves were long kept in Kairouan.
+  status: partly
+  records:
+  - object/al-mushaf-al-azraq
+  quote: A gilded Kufic Qur'an on indigo-blue parchment, from the ninth or tenth century CE
+  remaining: That many leaves were long kept in Kairouan; the record says only that the leaves were scattered among museums and the origin is Maghrib or al-Andalus.
+  safe_rewrite: The Blue Qur'an was written in gold on indigo-blue parchment in the ninth or tenth century; its leaves are now scattered among museums.
+  verifier_question: Where were the leaves of the Blue Qur'an kept before they were dispersed, and was Kairouan their home?
+  decision: rewritten
+  printed: The Blue Qur'an was written in gold on indigo-blue parchment in the ninth or tenth century; its leaves are now scattered among museums.
+  page: object/al-mushaf-al-azraq
+- id: q18
+  deck: quest
+  fact: Abd al-Rahman al-Sufi, working in Shiraz and Isfahan about 964, drew the constellations and recorded the Andromeda galaxy as a small cloud.
+  status: partly
+  records:
+  - figure/sufi-fixed-stars
+  - person/abd-al-rahman-al-sufi
+  quote: Book of the Images of the Fixed Stars (964 CE) ... and in it the first known record of the Andromeda galaxy.
+  remaining: That he worked in Shiraz and Isfahan, and that he recorded Andromeda as a 'small cloud'; records say Rayy-born astronomer attached to Adud al-Dawla.
+  safe_rewrite: Al-Sufi, astronomer of Adud al-Dawla, finished his Book of Fixed Stars in 964; it holds the first record of Andromeda.
+  verifier_question: In which city did al-Sufi work, and how does his Book of Fixed Stars describe the Andromeda galaxy?
+  decision: rewritten
+  printed: Al-Sufi, astronomer of Adud al-Dawla, finished his Book of Fixed Stars in 964; it holds the first record of Andromeda.
+  page: figure/sufi-fixed-stars
+- id: q19
+  deck: quest
+  fact: Glassmakers in Mamluk Cairo and Damascus made enamelled and gilded lamps for mosques; many name the sultan or emir who ordered them.
+  status: partly
+  records:
+  - job/glassmaker
+  - object/qindil-va-1320
+  - object/mosque-lamp-va-802
+  quote: gilded and enamelled mosque lamps Mamluk sultans ordered from Aleppo, Damascus and Raqqa
+  remaining: That Cairo glassmakers made them (V&A records say 'Egypt or Syria') and that many name the sultan or emir; records show lamps made for the mosque of Sultan Hasan and for the official Qijlis.
+  safe_rewrite: Mamluk sultans ordered gilded, enamelled glass lamps for mosques from the workshops of Damascus, Aleppo and Raqqa; some were made for named patrons.
+  verifier_question: How many surviving Mamluk enamelled mosque lamps bear the name of a sultan or emir, and were they made in Cairo or in Damascus?
+  decision: rewritten
+  printed: Mamluk sultans ordered gilded, enamelled glass lamps for mosques from the workshops of Damascus, Aleppo and Raqqa; some were made for named patrons.
+  page: job/glassmaker
+- id: q20
+  deck: quest
+  fact: The pulpit of the Kutubiyya Mosque was made in Córdoba from 1137 and carried in pieces to Marrakesh; it is inlaid with wood and bone.
+  status: partly
+  records:
+  - object/minbar-kutubiyya
+  quote: dated in the Thesaurus of Islamic Epigraphy to 532 AH (1137–1138 CE); it was made in Cordoba
+  remaining: That it was carried in pieces to Marrakesh and that it is inlaid with wood and bone; the record says only 'inlaid wooden minbar'.
+  safe_rewrite: The pulpit of the Kutubiyya Mosque in Marrakesh was made in Córdoba from 1137–1138 and is a wooden minbar with rich inlay.
+  verifier_question: What materials are inlaid in the Kutubiyya minbar, and how was it brought from Córdoba to Marrakesh?
+  decision: rewritten
+  printed: The pulpit of the Kutubiyya Mosque in Marrakesh was made in Córdoba from 1137–1138 and is a wooden minbar with rich inlay.
+  page: object/minbar-kutubiyya
+- id: q21
+  deck: quest
+  fact: Ibn Muqla, a vizier of Baghdad who died in 940, set rules of proportion for Arabic script; Ibn al-Bawwab refined them.
+  status: partly
+  records:
+  - person/ibn-muqla
+  quote: is credited with codifying the proportioned script
+  remaining: That Ibn al-Bawwab refined his rules, and that he worked in Baghdad; neither is stated.
+  safe_rewrite: Ibn Muqla, an Abbasid vizier and master calligrapher who died in 940, is credited with codifying the rules of proportioned Arabic script.
+  verifier_question: Did Ibn al-Bawwab refine Ibn Muqla's system of proportioned script, according to Arabic calligraphy histories?
+  decision: rewritten
+  printed: Ibn Muqla, an Abbasid vizier and master calligrapher who died in 940, is credited with codifying the rules of proportioned Arabic script.
+  page: person/ibn-muqla
+- id: q23
+  deck: quest
+  fact: Al-Khalil ibn Ahmad of Basra, who died about 786, is credited with the first Arabic dictionary and with working out the metres of Arabic poetry.
+  status: partly
+  records:
+  - person/al-khalil-ibn-ahmad-al-farahidi
+  - work/kitab-al-ayn
+  quote: Kitab al-Ayn — the first Arabic dictionary arranged phonetically, attributed to al-Khalil
+  remaining: 'CONTRADICTION: record gives his death as 175 AH (791 CE), not about 786. Also not found: that he worked out the metres of Arabic poetry (record credits him with grammar, a book on rhythm and vowel signs).'
+  safe_rewrite: Al-Khalil ibn Ahmad of Basra, who died in 791, is credited with Kitab al-Ayn, the first Arabic dictionary, and taught the grammarian Sibawayh.
+  verifier_question: Did al-Khalil ibn Ahmad devise the science of Arabic poetic metres (arud), and in which year did he die?
+  decision: rewritten
+  printed: Al-Khalil ibn Ahmad of Basra, who died in 791, is credited with Kitab al-Ayn, the first Arabic dictionary, and taught the grammarian Sibawayh.
+  page: work/kitab-al-ayn
+- id: q24
+  deck: quest
+  fact: Evliya Çelebi of Istanbul travelled the Ottoman lands for some forty years from 1640 and filled ten volumes with what he saw and heard.
+  status: partly
+  records:
+  - person/evliya-celebi
+  - work/seyahatname
+  quote: According to Hammer he travelled for forty-one years through the Ottoman lands in Europe, Asia and Africa
+  remaining: The start year 1640 and 'ten volumes'; Hammer says four volumes were extant. Born in Constantinople 1020 AH (1611).
+  safe_rewrite: Evliya Çelebi, born in Istanbul in 1611, travelled for forty-one years through the Ottoman lands and wrote the Seyahatname, his book of travels.
+  verifier_question: In what year did Evliya Çelebi begin his travels, and how many volumes does the Seyahatname have?
+  decision: rewritten
+  printed: Evliya Çelebi, born in Istanbul in 1611, travelled for forty-one years through the Ottoman lands and wrote the Seyahatname, his book of travels.
+  page: person/evliya-celebi
+- id: q25
+  deck: quest
+  fact: Each year great pilgrim caravans set out from Damascus and Cairo; by camel, the road from Damascus to Madinah took about forty days.
+  status: partly
+  records:
+  - practice/mahmal
+  - practice/hajj
+  quote: The most famous was Egypt's mahmal, which left Cairo in a great procession carrying the kiswah to Mecca
+  remaining: That the road from Damascus to Madinah took about forty days; no record gives the duration.
+  safe_rewrite: Each year great pilgrim caravans set out from Cairo and Damascus for Makkah, led by a decorated empty litter called the mahmal.
+  verifier_question: How many days did the Damascus Hajj caravan take to reach Madinah?
+  decision: rewritten
+  printed: Each year great pilgrim caravans set out from Cairo and Damascus for Makkah, led by a decorated empty litter called the mahmal.
+  page: practice/mahmal
+- id: q28
+  deck: quest
+  fact: The public kitchen founded in Jerusalem in 1552 by Hürrem Sultan, wife of Süleyman the Magnificent, fed hundreds of people every day.
+  status: partly
+  records:
+  - place/jerusalem
+  - building/haseki-hurrem-mosque
+  quote: a soup kitchen founded by his wife Khurrem
+  remaining: The year 1552 and 'hundreds of people every day'; no record gives either.
+  safe_rewrite: In Jerusalem under Süleyman the Magnificent, his wife Hürrem Sultan founded a public soup kitchen.
+  verifier_question: In what year was Hürrem Sultan's soup kitchen (Haseki Sultan imaret) in Jerusalem founded, and how many people did it feed daily?
+  decision: rewritten
+  printed: In Jerusalem under Süleyman the Magnificent, his wife Hürrem Sultan founded a public soup kitchen.
+  page: place/jerusalem
+- id: q29
+  deck: quest
+  fact: About two billion people, roughly a quarter of humanity, are Muslim today; the country with the most Muslims is Indonesia.
+  status: partly
+  records:
+  - place/indonesia
+  quote: The largest Muslim-majority country; the Southeast Asian archipelago.
+  remaining: That about two billion people, roughly a quarter of humanity, are Muslim today; no record gives a world total.
+  safe_rewrite: Indonesia, a Southeast Asian archipelago, is the country with the largest Muslim population in the world.
+  verifier_question: What is the current estimate of the world's Muslim population and its share of humanity (for example Pew Research Center)?
+  decision: rewritten
+  printed: Indonesia, a Southeast Asian archipelago, is the country with the largest Muslim population in the world.
+  page: place/indonesia
+- id: q30
+  deck: quest
+  fact: Al-Azhar in Cairo has taught for more than a thousand years and today enrols students from more than a hundred countries.
+  status: partly
+  records:
+  - building/al-azhar
+  quote: in 378 AH the vizier Yaqub ibn Killis turned it into a university
+  remaining: That it enrols students from more than a hundred countries today; the record says it had 750 students from the provinces and foreign lands in 818 AH/1415 and the number of its students today is not given.
+  safe_rewrite: Al-Azhar in Cairo became a university in 378 AH (988) and has drawn students from the provinces and foreign lands since the Middle Ages.
+  verifier_question: How many countries do Al-Azhar's students come from today?
+  decision: rewritten
+  printed: Al-Azhar in Cairo became a university in 988 and has drawn students from the provinces and foreign lands since the Middle Ages.
+  page: building/al-azhar
+- id: q32
+  deck: quest
+  fact: The Old Bridge of Mostar, built in 1566 by a student of Sinan and destroyed in 1993, was rebuilt and reopened in 2004.
+  status: partly
+  records:
+  - place/mostar
+  quote: built in 1566 to a design attributed to the architect Mimar Hayruddin, pupil of Mimar Sinan
+  remaining: The year 1993 for the destruction; record says 'devastated in the 1990s war and rebuilt', and gives 2004 only via the museum card (UNESCO inscription 2005).
+  safe_rewrite: The Old Bridge of Mostar, built in 1566 by Mimar Hayruddin, a pupil of Sinan, was destroyed in the 1990s war and rebuilt.
+  verifier_question: On what date in 1993 was the Old Bridge of Mostar destroyed, and when was the rebuilt bridge reopened?
+  decision: rewritten
+  printed: The Old Bridge of Mostar, built in 1566 by Mimar Hayruddin, a pupil of Sinan, was destroyed in the 1990s war and rebuilt.
+  page: place/mostar
+- id: q33
+  deck: quest
+  fact: Words that English took from Arabic through trade include sugar, cotton, coffee, lemon, saffron, syrup, tariff and magazine.
+  status: unsupported
+  records:
+  - concept/athar-al-arabiyya-fi-al-lughat
+  quote: azúcar | سُكَّر · sukkar | sugar
+  remaining: 'The English words (sugar, cotton, coffee, lemon, saffron, syrup, tariff, magazine) and their route through trade: the museum record deliberately leaves out English examples as lacking a registered source; it
+    lists Spanish loanwords such as azúcar and algodón.'
+  safe_rewrite: Spanish words such as azúcar (sugar) and algodón (cotton) come from the Arabic sukkar and qutn.
+  verifier_question: Which etymological dictionary (for example the OED) derives English sugar, cotton, lemon, saffron, syrup, tariff and magazine from Arabic, and by what route?
+  decision: rewritten
+  printed: Spanish words such as azúcar (sugar) and algodón (cotton) come from the Arabic sukkar and qutn.
+  page: concept/athar-al-arabiyya-fi-al-lughat
+- id: q34
+  deck: quest
+  fact: The Banu Musa brothers of Baghdad described about a hundred automatic devices around 850, among them a lamp that trims itself.
+  status: partly
+  records:
+  - person/ahmad-ibn-musa-ibn-shakir
+  quote: author of the Book of Ingenious Devices (Kitab al-Hiyal), describing a hundred mechanical inventions — self-trimming lamps
+  remaining: The date 'about 850'; record says Ahmad died in the 9th century (873) and gives no composition date.
+  safe_rewrite: The Banu Musa brothers of Baghdad described a hundred ingenious devices in their ninth-century Book of Ingenious Devices, including lamps that trim and feed themselves.
+  verifier_question: When was the Banu Musa's Book of Ingenious Devices written?
+  decision: rewritten
+  printed: The Banu Musa brothers of Baghdad described a hundred ingenious devices in their ninth-century Book of Ingenious Devices, including lamps that trim and feed themselves.
+  page: person/ahmad-ibn-musa-ibn-shakir
+- id: q35
+  deck: quest
+  fact: Windmills turning on upright shafts were grinding grain in Sistan, on the eastern edge of Persia, by the tenth century.
+  status: supported
+  records:
+  - invention/sistan-vertical-axis-windmill
+  quote: 'Al-Muqaddasi (c. 375/985) lists ''windmills at Sistan and Bushanj'' among the wonders of Khurasan: querns turned by the wind on a vertical shaft'
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Windmills turning on upright shafts were grinding grain in Sistan, on the eastern edge of Persia, by the tenth century.
+  page: invention/sistan-vertical-axis-windmill
+- id: q36
+  deck: quest
+  fact: Potters in ninth-century Iraq learned to paint a metallic lustre onto glazed clay; the craft later travelled to Egypt, Syria, Persia and Spain.
+  status: partly
+  records:
+  - invention/lustreware
+  quote: Baghdad potters carried it to pottery at Samarra in the ninth century
+  remaining: 'The ordering ''later travelled to Egypt, Syria, Persia and Spain'': record has it moving to Fatimid Fustat, then Persia (Rayy, Kashan) and, through Muslim Spain, to Europe; Syria is not named.'
+  safe_rewrite: Potters in ninth-century Iraq painted a metallic lustre onto glazed clay; the craft later passed to Egypt, Persia and, via Muslim Spain, to Europe.
+  verifier_question: Did lustreware spread to Syria after its invention in Iraq, and in which centuries?
+  decision: rewritten
+  printed: Potters in ninth-century Iraq painted a metallic lustre onto glazed clay; the craft later passed to Egypt, Persia and, via Muslim Spain, to Europe.
+  page: invention/lustreware
+- id: l01
+  deck: luminary
+  fact: Fatima al-Fihri is said to have spent her whole inheritance on the Qarawiyyin mosque and to have fasted each day until it was finished.
+  status: partly
+  records:
+  - person/fatima-al-fihri
+  - building/qarawiyyin
+  quote: Fatima al-Fihri inherited a wide fortune and spent none of it on house or jewels; she set the whole of it aside for a mosque
+  remaining: That she fasted each day until the building was finished; found in no record.
+  safe_rewrite: Fatima al-Fihri is said to have inherited a fortune and set the whole of it aside to build the Qarawiyyin mosque.
+  verifier_question: Which early source says Fatima al-Fihri fasted every day until the Qarawiyyin was finished?
+  decision: rewritten
+  printed: Fatima al-Fihri is said to have inherited a fortune and set the whole of it aside to build the Qarawiyyin mosque.
+  page: person/fatima-al-fihri
+- id: l04
+  deck: luminary
+  fact: Zaynab bint al-Kamal of Damascus received her first teaching licences as an infant and taught hadith into her nineties; she died in 1339.
+  status: partly
+  records:
+  - person/zaynab-bint-al-kamal
+  quote: held licences (ijazat) from a large number, among them Ibrahim ibn Mahmud ibn al-Khayr, Abu Nasr ibn al-Ulayq
+  remaining: That she received her first licences as an infant and taught hadith into her nineties; record gives 646–740 AH, 'aged over ninety', many licences and that students including Ibn Battuta heard from her, but not
+    infancy.
+  safe_rewrite: Zaynab bint al-Kamal of Damascus, who lived to over ninety and died in 1339, held licences from many teachers and taught hadith to many students.
+  verifier_question: At what age did Zaynab bint al-Kamal receive her first ijaza, according to Ibn Hajar or al-Dhahabi?
+  decision: rewritten
+  printed: Zaynab bint al-Kamal of Damascus, who lived to over ninety and died in 1339, held licences from many teachers and taught hadith to many students.
+  page: person/zaynab-bint-al-kamal
+- id: l06
+  deck: luminary
+  fact: Fatima of Samarkand learned law from her father as a girl; in Aleppo, legal opinions went out bearing her signature beside her husband's.
+  status: supported
+  records:
+  - person/fatima-al-samarqandi
+  - person/ala-al-din-al-samarqandi
+  - person/ala-al-din-al-kasani
+  quote: fatwas at first went out in her hand and her father's, and after her marriage to al-Kasani in the hand of all three.
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Fatima of Samarkand learned law from her father as a girl; in Aleppo, legal opinions went out bearing her signature beside her husband's.
+  page: person/fatima-al-samarqandi
+- id: l07
+  deck: luminary
+  fact: Dayfa Khatun governed Aleppo as regent from 1236 to 1242 and built the Firdaws college, which still stands.
+  status: partly
+  records:
+  - building/al-firdaws-madrasa
+  quote: founded by Dayfa Khatun, daughter of Sultan al-Malik al-'Adil Sayf al-Din Abu Bakr ibn Ayyub, in the days of al-Malik al-Nasir Yusuf
+  remaining: That she governed Aleppo as regent from 1236 to 1242 and that the college still stands; no record states either.
+  safe_rewrite: Dayfa Khatun, an Ayyubid queen and daughter of al-Malik al-Adil, founded the Firdaws college in Aleppo; its building texts date from 1235–1236.
+  verifier_question: For which years was Dayfa Khatun regent of Aleppo, and does the Firdaws madrasa survive today?
+  decision: rewritten
+  printed: Dayfa Khatun, an Ayyubid queen and daughter of al-Malik al-Adil, founded the Firdaws college in Aleppo; its building texts date from 1235–1236.
+  page: building/al-firdaws-madrasa
+- id: l09
+  deck: luminary
+  fact: Aisha al-Ba'uniyya of Damascus wrote that she had memorised the Qur'an by the age of eight; she became a celebrated poet and scholar.
+  status: partly
+  records:
+  - person/aisha-al-bauniyya
+  quote: It is narrated that she memorized the entire Quran and was eight years old.
+  remaining: That she herself wrote this; the record only says 'it is narrated'. Her death year also differs inside the record (922 AH / 1516 and edtf 1517).
+  safe_rewrite: Aisha al-Ba'uniyya of Damascus is said to have memorised the Qur'an at the age of eight; she became a celebrated poet and scholar.
+  verifier_question: Does Aisha al-Ba'uniyya say herself that she memorised the Qur'an at eight, and in which of her works?
+  decision: rewritten
+  printed: Aisha al-Ba'uniyya of Damascus is said to have memorised the Qur'an at the age of eight; she became a celebrated poet and scholar.
+  page: person/aisha-al-bauniyya
+- id: l10
+  deck: luminary
+  fact: Mihrimah Sultan, daughter of Süleyman the Magnificent, had the architect Sinan build her two mosque complexes in Istanbul, at Üsküdar and Edirnekapı.
+  status: supported
+  records:
+  - building/mihrimah-edirnekapi-mosque
+  - building/mihrimah-sultan-mosque-uskudar
+  - person/mihrimah-sultan
+  quote: the second of the two complexes Sinan built for Mihrimah, Suleyman the Magnificent's daughter, completed in 1565 CE
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Mihrimah Sultan, daughter of Süleyman the Magnificent, had the architect Sinan build her two mosque complexes in Istanbul, at Üsküdar and Edirnekapı.
+  page: building/mihrimah-edirnekapi-mosque
+- id: l11
+  deck: luminary
+  fact: Jahanara became first lady of the Mughal Empire at seventeen; she paid for Agra's Friday Mosque and laid out the great market of Delhi.
+  status: partly
+  records:
+  - person/jahanara-begum
+  quote: a madrasa attached to the Jama Masjid of Agra, which she funded entirely herself in 1648
+  remaining: That she paid for Agra's Friday Mosque itself and 'laid out' Delhi's great market; the record says she funded the madrasa of the Agra Jama Masjid and commissioned the caravanserai on Chandni Chowk.
+  safe_rewrite: Jahanara became first lady of the Mughal Empire at seventeen; she funded a madrasa at Agra's Friday Mosque and a caravanserai on Delhi's Chandni Chowk.
+  verifier_question: Did Jahanara Begum finance the Jama Masjid of Agra itself, and what did she build on Chandni Chowk?
+  decision: rewritten
+  printed: Jahanara became first lady of the Mughal Empire at seventeen; she funded a madrasa at Agra's Friday Mosque and a caravanserai on Delhi's Chandni Chowk.
+  page: person/jahanara-begum
+- id: l12
+  deck: luminary
+  fact: Nana Asma'u of Sokoto wrote poems in Arabic, Fula and Hausa and trained women teachers who carried lessons from village to village.
+  status: supported
+  records:
+  - person/nana-asmau
+  quote: She wrote more than sixty works in Arabic, Fula, Hausa and Tamacheq, and built the 'Yan Taru network of travelling women teachers
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Nana Asma'u of Sokoto wrote poems in Arabic, Fula and Hausa and trained women teachers who carried lessons from village to village.
+  page: person/nana-asmau
+- id: l13
+  deck: luminary
+  fact: At seventeen al-Biruni worked out the latitude of his home town from the height of the sun; later he calculated the size of the Earth.
+  status: partly
+  records:
+  - invention/al-biruni-earth-radius
+  - person/al-biruni-muhammad-ibn-ahmad
+  quote: Mountain-height/horizon-dip derivation and experiment in Tahdid416/1025
+  remaining: That at seventeen he worked out the latitude of his home town from the height of the sun; no record states it.
+  safe_rewrite: Al-Biruni measured the size of the Earth from the height of a mountain and the dip of the horizon, in a work of 1025.
+  verifier_question: What did al-Biruni compute at age seventeen about the latitude of Kath, and in which of his works?
+  decision: rewritten
+  printed: Al-Biruni measured the size of the Earth from the height of a mountain and the dip of the horizon, in a work of 1025.
+  page: invention/al-biruni-earth-radius
+- id: l14
+  deck: luminary
+  fact: Umar Khayyam of Nishapur solved cubic equations by geometry and in 1079 helped to design one of the most accurate solar calendars ever used.
+  status: partly
+  records:
+  - person/umar-khayyam
+  - event/jalali-calendar-reform-467
+  - invention/jalali-calendar
+  quote: they produced the Jalali calendar about 467/1079
+  remaining: '''One of the most accurate solar calendars ever used'' is not stated; records also qualify Khayyam''s role as one member of a collective team (the edtf date of the reform is 1074/1075 while the text says 467/1079).'
+  safe_rewrite: Umar Khayyam of Nishapur solved cubic equations with conic sections and took part in the Jalali calendar reform ordered by Sultan Malik Shah about 1079.
+  verifier_question: How accurate was the Jalali calendar compared with the Gregorian, and what was Khayyam's exact role?
+  decision: rewritten
+  printed: Umar Khayyam of Nishapur solved cubic equations with conic sections and took part in the Jalali calendar reform ordered by Sultan Malik Shah about 1079.
+  page: event/jalali-calendar-reform-467
+- id: l15
+  deck: luminary
+  fact: Ibn al-Nafis, chief physician in Cairo, wrote in 1242 that blood passes from the right side of the heart to the left through the lungs.
+  status: partly
+  records:
+  - invention/pulmonary-circulation
+  - person/ibn-al-nafis
+  quote: that blood does not cross from the right ventricle of the heart to the left through pores in the wall between them
+  remaining: The record dates the writing only approximately (1242~) and says 'in the thirteenth century'; the fact states 1242 flatly.
+  safe_rewrite: Ibn al-Nafis, chief physician in Cairo, wrote about 1242 that blood passes from the right side of the heart to the left through the lungs.
+  verifier_question: In which year did Ibn al-Nafis write his commentary on the anatomy of the Canon, in which he described the pulmonary circulation?
+  decision: rewritten
+  printed: Ibn al-Nafis, chief physician in Cairo, wrote about 1242 that blood passes from the right side of the heart to the left through the lungs.
+  page: invention/pulmonary-circulation
+- id: l16
+  deck: luminary
+  fact: Al-Zahrawi of Córdoba drew some two hundred surgical instruments in his medical encyclopaedia, many of them of his own design.
+  status: partly
+  records:
+  - invention/al-zahrawi-surgical-instruments
+  - person/al-zahrawi
+  quote: about two hundred instruments named and many of them drawn
+  remaining: That many were 'of his own design'; the record says he catalogued and drew about two hundred instruments, not that he designed them.
+  safe_rewrite: Al-Zahrawi of Córdoba named and drew about two hundred surgical instruments in his medical encyclopaedia, al-Tasrif.
+  verifier_question: How many of the instruments in al-Zahrawi's al-Tasrif were his own inventions?
+  decision: rewritten
+  printed: Al-Zahrawi of Córdoba named and drew about two hundred surgical instruments in his medical encyclopaedia, al-Tasrif.
+  page: invention/al-zahrawi-surgical-instruments
+- id: l17
+  deck: luminary
+  fact: Al-Jazari finished his book of ingenious devices about 1206; it describes water clocks, pumps and a crankshaft, with drawings for building each.
+  status: partly
+  records:
+  - person/al-jazari-engineer
+  - invention/jazari-castle-clock
+  - invention/jazari-double-piston-pump
+  - invention/saqiya-improvements
+  quote: a book commissioned by Nasir al-Din Mahmud, completed in 1205 according to the entry
+  remaining: 'Finish year: records give 1205 (TDV), 1204 or 1206 (Hill) and 1205/1206; a ''crankshaft'' is not named (records say the first known crank in a saqiya).'
+  safe_rewrite: Al-Jazari finished his book of ingenious devices about 1205; it describes water clocks, pumps and a crank-driven water wheel, with illustrations.
+  verifier_question: In which year did al-Jazari complete his Book of Knowledge of Ingenious Mechanical Devices, and does it describe a crankshaft?
+  decision: rewritten
+  printed: Al-Jazari finished his book of ingenious devices about 1205; it describes water clocks, pumps and a crank-driven water wheel, with illustrations.
+  page: person/al-jazari-engineer
+- id: l18
+  deck: luminary
+  fact: Ibn al-Shatir, timekeeper of the Umayyad Mosque, devised planetary models about 1350 that match those Copernicus published two centuries later.
+  status: partly
+  records:
+  - person/ibn-al-shatir
+  - invention/ibn-al-shatir-lunar-model
+  quote: head timekeeper at the Umayyad Mosque, combining instruments, tables and theory
+  remaining: The date 'about 1350' (record gives a lunar model dated up to 1366) and that his models 'match' Copernicus's; the record says the Copernican similarity is a subject of comparison and no transmission route is documented.
+  safe_rewrite: Ibn al-Shatir, head timekeeper of the Umayyad Mosque in Damascus, devised an Earth-centred lunar model whose mathematics resembles Copernicus's, though no link is documented.
+  verifier_question: What date is given for Ibn al-Shatir's planetary models, and how do they relate mathematically to Copernicus's?
+  decision: rewritten
+  printed: Ibn al-Shatir, head timekeeper of the Umayyad Mosque in Damascus, devised an Earth-centred lunar model whose mathematics resembles Copernicus's, though no link is documented.
+  page: invention/ibn-al-shatir-lunar-model
+- id: l19
+  deck: luminary
+  fact: Brought to Baghdad's palace as a boy, Yaqut became the leading calligrapher of his age; he reportedly kept practising through the siege of 1258.
+  status: partly
+  records:
+  - person/yaqut-al-mustasimi
+  quote: Brought as a boy to Baghdad, he served the last Abbasid caliph, al-Musta'sim billah
+  remaining: That he kept practising through the siege of 1258; the record says only that he stayed in Baghdad after Hulegu took it and calls much of his life legend.
+  safe_rewrite: Brought to Baghdad as a boy, Yaqut became the leading calligrapher of his age and kept working there after the Mongols took it.
+  verifier_question: Is there a source for the story that Yaqut al-Musta'simi kept writing during the siege of Baghdad in 1258?
+  decision: rewritten
+  printed: Brought to Baghdad as a boy, Yaqut became the leading calligrapher of his age and kept working there after the Mongols took it.
+  page: person/yaqut-al-mustasimi
+- id: l20
+  deck: luminary
+  fact: Ahmad Baba of Timbuktu wrote more than forty works; carried off to Marrakesh in 1594, he said he had lost a library of 1,600 volumes.
+  status: partly
+  records:
+  - person/ahmad-baba-al-timbukti
+  quote: He wrote some fifty works on Maliki law, grammar and other subjects.
+  remaining: 'CONTRADICTION in date: record places the exile to Marrakesh in 1000 AH/1592, not 1594; and the loss of a 1,600-volume library is in no record (EI: his library in the Sudan is still not entirely dispersed).'
+  safe_rewrite: Ahmad Baba of Timbuktu wrote some fifty works on Maliki law and grammar; after the Moroccan conquest he was exiled to Marrakesh.
+  verifier_question: In which year was Ahmad Baba deported to Marrakesh, and how many books did he say he lost?
+  decision: rewritten
+  printed: Ahmad Baba of Timbuktu wrote some fifty works on Maliki law and grammar; after the Moroccan conquest he was exiled to Marrakesh.
+  page: person/ahmad-baba-al-timbukti
+- id: l21
+  deck: luminary
+  fact: Ahmad ibn Majid, born about 1432 on the coast of Oman, wrote some forty works on sailing by the stars and the monsoon winds.
+  status: unsupported
+  records:
+  - invention/kamal-navigation-instrument
+  - person/sulayman-al-mahri
+  quote: In Ibn Majid's age — the great fifteenth-century pilot of the Indian Ocean
+  remaining: Birth about 1432 on the coast of Oman and 'some forty works'; no record gives his life, only that he was a great fifteenth-century pilot and teacher of Sulayman al-Mahri.
+  safe_rewrite: Ahmad ibn Majid, the great fifteenth-century pilot of the Indian Ocean, taught navigators such as Sulayman al-Mahri, who wrote on the stars and winds.
+  verifier_question: What are Ahmad ibn Majid's birth year and birthplace, and how many works are attributed to him?
+  decision: rewritten
+  printed: Ahmad ibn Majid, the great fifteenth-century pilot of the Indian Ocean, is counted the teacher of Sulayman al-Mahri, who wrote on the stars and winds.
+  page: invention/kamal-navigation-instrument
+- id: l23
+  deck: luminary
+  fact: As a boy of ten, al-Nawawi is said to have preferred reciting the Qur'an to play; at eighteen he left his village for Damascus.
+  status: partly
+  records:
+  - person/al-nawawi
+  quote: born in Nawa in the Hawran in Muharram 631 AH, he moved to Damascus at nineteen
+  remaining: The anecdote of preferring Qur'an recitation to play at ten; and the record gives the move to Damascus as 'at nineteen' in one passage and 649 AH (about eighteen) elsewhere, not the fact's 'eighteen'.
+  safe_rewrite: Al-Nawawi, born in the village of Nawa in 1233, moved to Damascus as a young man to study and lived there until his death.
+  verifier_question: At what age did al-Nawawi leave Nawa for Damascus, and is the story of his childhood devotion to the Qur'an in an early biography?
+  decision: rewritten
+  printed: Al-Nawawi, born in the village of Nawa in 1233, moved to Damascus as a young man to study and lived there until his death.
+  page: person/al-nawawi
+- id: l24
+  deck: luminary
+  fact: Orphaned as a small child in Cairo, Ibn Hajar had memorised the Qur'an by nine; his commentary on al-Bukhari's Sahih is still the standard one.
+  status: partly
+  records:
+  - person/ibn-hajar-al-asqalani
+  quote: He is known for Fath al-Bari on al-Bukhari's Sahih
+  remaining: That he memorised the Qur'an by nine and that Fath al-Bari is still 'the standard' commentary; the record calls his life the final summation of the science of hadith.
+  safe_rewrite: Ibn Hajar al-Asqalani, born in Cairo in 1372 and orphaned young, became a leading hadith scholar, known for Fath al-Bari on al-Bukhari's Sahih.
+  verifier_question: At what age did Ibn Hajar memorise the Qur'an, and is Fath al-Bari still regarded as the standard commentary on al-Bukhari?
+  decision: rewritten
+  printed: Ibn Hajar al-Asqalani, born in Cairo in 1372 and orphaned young, became a leading hadith scholar, known for Fath al-Bari on al-Bukhari's Sahih.
+  page: person/ibn-hajar-al-asqalani
+- id: aleppo
+  deck: charter
+  fact: Aleppo's citadel rises on a hill at the city's heart; its great gate and bridge were built by the Ayyubid ruler al-Zahir Ghazi about 1210.
+  status: unsupported
+  records:
+  - place/aleppo
+  quote: where the citadel still stands, made it one of the strongest defensive positions in northern Syria
+  remaining: That the citadel's great gate and bridge were built by al-Zahir Ghazi about 1210; no record mentions the gate, the bridge or Ghazi's building there.
+  safe_rewrite: Aleppo's citadel still stands on a rocky height at the city's heart, one of the strongest defensive positions in northern Syria.
+  verifier_question: Who built the great gate and bridge of the Aleppo Citadel, and in which years (inscriptions of al-Zahir Ghazi, about 1209–1211)?
+  decision: rewritten
+  printed: Aleppo's citadel still stands on a rocky height at the city's heart, one of the strongest defensive positions in northern Syria.
+  page: place/aleppo
+- id: konya
+  deck: charter
+  fact: Konya was the capital of the Seljuk sultans of Rum; the poet Jalal al-Din Rumi taught there and was buried there in 1273.
+  status: partly
+  records:
+  - place/konya
+  - person/jalal-al-din-rumi
+  quote: capital of the Seljuk Sultanate of Rum from the reign of Mas'ud I (512-550/1118-1155) and the burial place of Rumi
+  remaining: That Rumi taught in Konya; the record has only that he died there on 17 December 672/1273 and that his family settled there.
+  safe_rewrite: Konya was the capital of the Seljuk sultans of Rum; the poet Jalal al-Din Rumi lived there and was buried there in 1273.
+  verifier_question: Where and what did Rumi teach in Konya, per an early biography?
+  decision: rewritten
+  printed: Konya was the capital of the Seljuk sultans of Rum; the poet Jalal al-Din Rumi lived there and was buried there in 1273.
+  page: place/konya
+- id: bursa
+  deck: charter
+  fact: Bursa became the first Ottoman capital in 1326; its Grand Mosque of 1399 has twenty domes and walls covered in giant calligraphy.
+  status: partly
+  records:
+  - place/bursa
+  - building/bursa-ulu-cami
+  quote: built by Bayezid I in 1396-9, financed with the spoil of his victory at Nicopolis
+  remaining: That its Grand Mosque has twenty domes and walls covered in giant calligraphy; record says 'many-domed prayer hall' only. First Ottoman capital 1326 is from place/bursa (taken 6 April 1326).
+  safe_rewrite: Bursa became the first Ottoman capital in 1326; its Grand Mosque, built by Bayezid I in 1396–1399, has a many-domed prayer hall.
+  verifier_question: How many domes does the Bursa Ulu Cami have, and what calligraphy covers its walls?
+  decision: rewritten
+  printed: Bursa became the first Ottoman capital in 1326; its Grand Mosque, built by Bayezid I in 1396–1399, has a many-domed prayer hall.
+  page: building/bursa-ulu-cami
+- id: istanbul
+  deck: charter
+  fact: Istanbul was the Ottoman capital from 1453; Sinan's Süleymaniye, finished in 1557, crowns one of its seven hills.
+  status: partly
+  records:
+  - place/istanbul
+  - building/sulaymaniyya-mosque
+  quote: built by Sinan on a hill overlooking the harbour, begun in 957/1550 and completed in 964/1557
+  remaining: That the Süleymaniye crowns one of Istanbul's seven hills (record says a hill overlooking the harbour).
+  safe_rewrite: Istanbul was the Ottoman capital from 1453; Sinan's Süleymaniye, finished in 1557, rises on a hill above the Golden Horn.
+  verifier_question: Is the Süleymaniye on one of Istanbul's seven hills, and which?
+  decision: rewritten
+  printed: Istanbul was the Ottoman capital from 1453; Sinan's Süleymaniye, finished in 1557, rises on a hill above the Golden Horn.
+  page: building/sulaymaniyya-mosque
+- id: kairouan
+  deck: charter
+  fact: The Great Mosque of Kairouan, founded in 670 and rebuilt in 836, has one of the oldest minarets still standing.
+  status: partly
+  records:
+  - place/qayrawan
+  - invention/minaret
+  quote: Qayrawan's tower is described as square and three-level, reaching 31.5metres
+  remaining: Rebuilding in 836 and 'one of the oldest minarets still standing'; records give the 670 founding by tradition (Uqba ibn Nafi) and the minaret's shape but not 836 or its age.
+  safe_rewrite: The Great Mosque of Kairouan, traditionally founded by Uqba ibn Nafi in 670, has a square three-level minaret about 31.5 metres high.
+  verifier_question: In what year was the Great Mosque of Kairouan rebuilt, and is its minaret among the oldest standing?
+  decision: rewritten
+  printed: The Great Mosque of Kairouan, traditionally founded by Uqba ibn Nafi in 670, has a square three-level minaret about 31.5 metres high.
+  page: invention/minaret
+- id: fez
+  deck: charter
+  fact: Fez was founded by the Idrisids about 800; its Qarawiyyin, begun in 859, is often called the oldest university still teaching.
+  status: partly
+  records:
+  - person/fatima-al-fihri
+  - building/qarawiyyin
+  - place/fez
+  quote: it also includes the University of Al-Qarawiyyin, founded in 859 AD
+  remaining: Idrisid founding about 800 (place record only says it dates to the Idrisid era around 800) and the 'oldest university still teaching' claim, which person/fatima-al-fihri attributes to Wikidata ('described as the
+    oldest continuously operating university').
+  safe_rewrite: Fez dates from the Idrisid era around 800; its Qarawiyyin, founded about 859, is described as the oldest continuously operating university in the world.
+  verifier_question: Is the Qarawiyyin recognised as the oldest continuously operating university, and by whom?
+  decision: rewritten
+  printed: Fez dates from the Idrisid era around 800; its Qarawiyyin, founded about 859, is described as the oldest continuously operating university in the world.
+  page: place/fez
+- id: marrakesh
+  deck: charter
+  fact: The Almoravids founded Marrakesh about 1070; its Kutubiyya minaret, finished about 1195, became the model for towers in Seville and Rabat.
+  status: partly
+  records:
+  - place/marrakesh
+  - object/minbar-kutubiyya
+  - building/kutubiyya-mosque
+  quote: Marrakesh is a Moroccan city founded by the Almoravids as their capital around 1070 CE.
+  remaining: Kutubiyya minaret finished about 1195 and its role as the model for the Giralda and the Hassan Tower; records give the mosque as Almohad, twelfth century, with a minaret text of about 1155.
+  safe_rewrite: The Almoravids founded Marrakesh about 1070; its Almohad Kutubiyya Mosque was built in the twelfth century.
+  verifier_question: When was the Kutubiyya minaret finished and did it serve as the model for the Giralda and Hassan Tower?
+  decision: rewritten
+  printed: The Almoravids founded Marrakesh about 1070; its Almohad Kutubiyya Mosque was built in the twelfth century.
+  page: place/marrakesh
+- id: cordoba
+  deck: charter
+  fact: The Great Mosque of Córdoba, begun in 785, grew to hold a forest of some 850 columns under red-and-white double arches.
+  status: partly
+  records:
+  - building/great-mosque-cordoba
+  - place/al-andalus
+  quote: Begun by Abd al-Rahman I in 171-172/787-788, it was completed with its minaret by Hisham I
+  remaining: 'That the mosque held about 850 columns under red-and-white double arches; records give ''a thousand'' pillars in one traveller''s account. Records also disagree on the start: building record 171-172/787-788,
+    place/al-andalus 168-170/784-786 (the fact''s 785 fits only the second).'
+  safe_rewrite: The Great Mosque of Córdoba, begun by Abd al-Rahman I in the 780s, was enlarged by later rulers into a forest of columns.
+  verifier_question: What is the surviving column count in the Great Mosque of Córdoba, and in which year was it begun?
+  decision: rewritten
+  printed: The Great Mosque of Córdoba, begun by Abd al-Rahman I in the 780s, was enlarged by later rulers into a forest of columns.
+  page: building/great-mosque-cordoba
+- id: seville
+  deck: charter
+  fact: Seville's Giralda began as the minaret of the Almohad mosque, finished in 1198; riders could climb its ramps on horseback.
+  status: unsupported
+  records:
+  - place/seville
+  - place/al-andalus
+  quote: the Giralda of Seville, one of the most beautiful minarets in the Islamic world
+  remaining: That the Giralda began as the Almohad mosque's minaret finished in 1198 and has ramps for horse riders; no record gives the date or the ramps.
+  safe_rewrite: Seville was a capital of the Almohads; its Giralda is counted among the most beautiful minarets in the Islamic world.
+  verifier_question: In which year was the Giralda finished, and were its internal ramps built wide enough for riders?
+  decision: rewritten
+  printed: Seville was a capital of the Almohads; its Giralda is counted among the most beautiful minarets in the Islamic world.
+  page: place/al-andalus
+- id: granada
+  deck: charter
+  fact: The Nasrid sultans built the Alhambra above Granada in the 1200s and 1300s; its walls carry poems carved in plaster.
+  status: partly
+  records:
+  - building/alhambra
+  - building/nasrid-palaces-alhambra
+  - place/granada
+  quote: the complex underwent frequent additions and changes during the thirteenth and fourteenth centuries
+  remaining: That its walls carry poems carved in plaster; no record states it.
+  safe_rewrite: The Nasrid rulers built the Alhambra, a palace-city on a hill above Granada, from 1238, adding to it through the thirteenth and fourteenth centuries.
+  verifier_question: Which poems are carved into the plaster walls of the Alhambra and who composed them (Ibn Zamrak)?
+  decision: rewritten
+  printed: The Nasrid rulers built the Alhambra, a palace-city on a hill above Granada, from 1238, adding to it through the thirteenth and fourteenth centuries.
+  page: building/nasrid-palaces-alhambra
+- id: kano
+  deck: charter
+  fact: Kano, a walled Hausa city, traded leather, cloth and kola across the Sahara; its Kurmi market is traditionally dated to the fifteenth century.
+  status: partly
+  records:
+  - place/kano
+  - exhibit/path-kano-hausa
+  - person/muhammad-rumfa
+  quote: Kano, the city of walls and dyers
+  remaining: The trade in leather, cloth and kola across the Sahara and the Kurmi market dated to the fifteenth century; records do not mention either. The place record is a modern reference with no medieval source.
+  safe_rewrite: Kano, a walled Hausa city of dyers in northern Nigeria, is among the oldest centres of Islam in the Hausa lands.
+  verifier_question: What was traded in Kano's Kurmi market, and when was the market founded according to the Kano Chronicle?
+  decision: rewritten
+  printed: Kano, a walled Hausa city of dyers in northern Nigeria, is among the oldest centres of Islam in the Hausa lands.
+  page: exhibit/path-kano-hausa
+- id: alexandria
+  deck: charter
+  fact: Alexandria's ancient lighthouse still stood when Muslim travellers described it; earthquakes brought it down in the fourteenth century.
+  status: partly
+  records:
+  - place/alexandria
+  quote: It survived the Arab conquests by several centuries.
+  remaining: That earthquakes brought it down in the fourteenth century; the record says only that earthquakes destroyed the Pharos and gives no date.
+  safe_rewrite: Alexandria's ancient lighthouse, the Pharos, still stood after the Arab conquests; al-Balawi described it in 1165 before earthquakes destroyed it.
+  verifier_question: In which years did earthquakes bring down the Pharos of Alexandria?
+  decision: rewritten
+  printed: Alexandria's ancient lighthouse, the Pharos, still stood after the Arab conquests; al-Balawi described it in 1165 before earthquakes destroyed it.
+  page: place/alexandria
+- id: cairo
+  deck: charter
+  fact: Cairo, founded in 969 beside the older town of Fustat, became under the Mamluks the largest city of the Muslim world.
+  status: partly
+  records:
+  - place/cairo
+  quote: the museum's data date its founding to 969 CE
+  remaining: That Cairo became the largest city of the Muslim world under the Mamluks; no record states it.
+  safe_rewrite: Cairo was founded by the Fatimids in 969 beside the older town of Fustat, and is home to al-Azhar.
+  verifier_question: Was Cairo the largest city of the Muslim world under the Mamluks, and what were its estimated population figures?
+  decision: rewritten
+  printed: Cairo was founded by the Fatimids in 969 beside the older town of Fustat, and is home to al-Azhar.
+  page: place/cairo
+- id: baghdad
+  deck: charter
+  fact: Baghdad's Mustansiriyya college, opened in 1233, taught all four Sunni schools of law under one roof and had a famous water clock.
+  status: partly
+  records:
+  - building/mustansiriyya-madrasa
+  - place/baghdad
+  quote: founded by the caliph al-Mustansir as a school for the four Sunni legal rites, and it became the exemplar of the madrasa genre
+  remaining: 'The opening year: building record says 1227 (draft card) while place/baghdad gives 631/1233, so records disagree; the clock at the entrance is recorded, but a ''water clock'' is not.'
+  safe_rewrite: Baghdad's Mustansiriyya college taught the four Sunni schools of law under one roof and had a clock at its entrance.
+  verifier_question: In which year did the Mustansiriyya of Baghdad open, and was its entrance clock a water clock?
+  decision: rewritten
+  printed: Baghdad's Mustansiriyya college taught the four Sunni schools of law under one roof and had a clock at its entrance.
+  page: building/mustansiriyya-madrasa
+- id: kufa
+  deck: charter
+  fact: Kufa, founded about 638, gave its name to Kufic, the angular script of many early Qur'an manuscripts.
+  status: supported
+  records:
+  - place/kufa
+  - concept/kufic-script
+  quote: The name comes from Kufa, but it denotes a category of angular scripts with many variations
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: kept
+  printed: Kufa, founded about 638, gave its name to Kufic, the angular script of many early Qur'an manuscripts.
+  page: concept/kufic-script
+- id: basra
+  deck: charter
+  fact: Basra, founded in the 630s, was a port for the Indian Ocean; poets competed at its Mirbad market on the desert's edge.
+  status: partly
+  records:
+  - place/basra
+  - place/al-mirbad
+  quote: al-Mirbad, Basra's square and market at its western gate
+  remaining: That poets competed at the Mirbad market on the desert's edge and that Basra was a port for the Indian Ocean; records call it Iraq's old port and a cradle of grammar, and date the camp 14 AH/635 and 17 AH/638
+    in different passages.
+  safe_rewrite: Basra, founded in the 630s as a military camp, became Iraq's old port and a cradle of Arabic grammar; its Mirbad was a market square.
+  verifier_question: Did poets compete at the Mirbad of Basra, and where did it lie in relation to the desert?
+  decision: rewritten
+  printed: Basra, founded in the 630s as a military camp, became Iraq's old port and a cradle of Arabic grammar; its Mirbad was a market square.
+  page: place/al-mirbad
+- id: shiraz
+  deck: charter
+  fact: Shiraz, city of the poets Sa'di and Hafiz, has a Friday mosque founded in the ninth century.
+  status: partly
+  records:
+  - building/atiq-jameh-shiraz
+  - exhibit/path-iran-cities
+  - exhibit/path-persian-poets
+  quote: the city's oldest mosque of 894
+  remaining: That Sa'di and Hafiz were from Shiraz (exhibit records call it the city of poetry but name no poets in the text read); the mosque is a draft card dated 894.
+  safe_rewrite: Shiraz, a city of Persian poetry, has an Atiq Jameh (Friday) mosque dating from 894, the city's oldest.
+  verifier_question: Which poets of Shiraz (Sa'di, Hafiz) are linked to the city, and when was the Atiq Jameh mosque founded?
+  decision: rewritten
+  printed: Shiraz, a city of Persian poetry, has an Atiq Jameh (Friday) mosque dating from 894, the city's oldest.
+  page: building/atiq-jameh-shiraz
+- id: isfahan
+  deck: charter
+  fact: Isfahan's Friday Mosque was rebuilt and enlarged over almost a thousand years; its Seljuk domes date from the 1080s.
+  status: unsupported
+  records:
+  - place/isfahan
+  quote: It was a Seljuk capital under Tughril Beg and Malikshah
+  remaining: That the Friday Mosque was rebuilt over almost a thousand years and has Seljuk domes of the 1080s; no record mentions the Friday Mosque of Isfahan.
+  safe_rewrite: Isfahan was a Seljuk capital under Tughril Beg and Malikshah, and later the Safavid capital that Shah Abbas replanned around the Maydan.
+  verifier_question: When were the Seljuk domes of the Isfahan Friday Mosque built (1080s under Nizam al-Mulk and Taj al-Mulk)?
+  decision: rewritten
+  printed: Isfahan was a Seljuk capital under Tughril Beg and Malikshah, and later the Safavid capital that Shah Abbas replanned around the Maydan.
+  page: place/isfahan
+- id: bukhara
+  deck: charter
+  fact: Bukhara's Kalan minaret, built in 1127, stands about forty-six metres high; it is said to have awed even Genghis Khan.
+  status: unsupported
+  records:
+  - place/bukhara
+  - building/kalan-mosque-bukhara
+  - event/siege-of-bukhara-1220
+  quote: the great congregational mosque rebuilt by the Shaybanid Ubayd Allah Khan in 1514 on the site of an older Qarakhanid mosque
+  remaining: The Kalan minaret built in 1127, its height of about forty-six metres and the tale that it awed Genghis Khan; no record mentions the minaret.
+  safe_rewrite: Bukhara, a Silk Road oasis city and centre of learning, fell to Genghis Khan in 1220; its Kalan mosque was rebuilt in 1514.
+  verifier_question: In what year was the Kalan minaret of Bukhara built, how tall is it, and is the story that Genghis Khan spared it recorded in an early source?
+  decision: rewritten
+  printed: Bukhara, a Silk Road oasis city and centre of learning, fell to Genghis Khan in 1220; its Kalan mosque was rebuilt in 1514.
+  page: building/kalan-mosque-bukhara
+- id: samarkand
+  deck: charter
+  fact: Timur made Samarkand his capital in 1370 and filled it with builders and craftsmen from across Asia.
+  status: partly
+  records:
+  - place/samarqand
+  - polity/timurid-empire
+  quote: supreme in Transoxania after about 771/1369
+  remaining: The year 1370 (record says after about 771/1369; polity record gives 771/1370 for Timur taking leadership) and that he filled it with builders and craftsmen from across Asia.
+  safe_rewrite: After about 1369 Timur made Samarkand his capital; it gained the Shah-i Zinda, Bibi Khanum, the Gur-i Mir and Ulugh Beg's madrasa and observatory.
+  verifier_question: Which craftsmen did Timur bring to Samarkand and from where?
+  decision: rewritten
+  printed: After about 1369 Timur made Samarkand his capital; it gained the Shah-i Zinda, Bibi Khanum, the Gur-i Mir and Ulugh Beg's madrasa and observatory.
+  page: place/samarqand
+- id: herat
+  deck: charter
+  fact: Herat flowered under the Timurids in the 1400s as a capital of painting, poetry and bookmaking; its Friday Mosque dates from 1200.
+  status: partly
+  records:
+  - polity/timurid-empire
+  - building/gawhar-shad-mausoleum
+  - place/harat
+  quote: under Sultan Husayn Bayqara Herat reached its height in poetry and the arts of the book before the Uzbeks took it in 913/1507
+  remaining: That Herat's Friday Mosque dates from 1200; no record gives it.
+  safe_rewrite: Herat, a Timurid capital, reached its height in the 1400s in poetry and the arts of the book; Queen Gawhar Shad built a complex there.
+  verifier_question: When was the Friday Mosque of Herat built (about 1200 under the Ghurids)?
+  decision: rewritten
+  printed: Herat, a Timurid capital, reached its height in the 1400s in poetry and the arts of the book; Queen Gawhar Shad built a complex there.
+  page: polity/timurid-empire
+- id: lahore
+  deck: charter
+  fact: Lahore's Badshahi Mosque, finished in 1673, could hold tens of thousands at prayer and was long among the largest mosques on earth.
+  status: partly
+  records:
+  - building/badshahi-mosque
+  - place/lahore
+  quote: among the last great monuments of the Mughal period and the largest mosque on the Indian subcontinent
+  remaining: That it could hold tens of thousands and was long among the largest mosques on earth; records say largest on the subcontinent.
+  safe_rewrite: Lahore's Badshahi Mosque, finished in 1673 under Aurangzeb, is the largest mosque on the Indian subcontinent.
+  verifier_question: What is the Badshahi Mosque's worshipper capacity and for how long was it the world's largest mosque?
+  decision: rewritten
+  printed: Lahore's Badshahi Mosque, finished in 1673 under Aurangzeb, is the largest mosque on the Indian subcontinent.
+  page: building/badshahi-mosque
+- id: delhi
+  deck: charter
+  fact: The Qutb Minar in Delhi, begun about 1199, rises nearly seventy-three metres and is the tallest brick minaret in the world.
+  status: partly
+  records:
+  - place/delhi
+  quote: Qutb al-Din Aybak built a mosque in 588/1192
+  remaining: That the Qutb Minar was begun about 1199, rises nearly 73 metres and is the tallest brick minaret in the world; records name the minaret but give no date or height.
+  safe_rewrite: In Delhi, Qutb al-Din Aybak built a mosque in 1192; the Quwwat al-Islam mosque and the Qutb Minar mark the start of Islamic rule there.
+  verifier_question: When was the Qutb Minar begun, what is its height, and is it the tallest brick minaret in the world?
+  decision: rewritten
+  printed: In Delhi, Qutb al-Din Aybak built a mosque in 1192; the Quwwat al-Islam mosque and the Qutb Minar mark the start of Islamic rule there.
+  page: place/delhi
+- id: tunis
+  deck: charter
+  fact: The Zaytuna Mosque of Tunis, rebuilt in 864, was a centre of teaching for a thousand years; Ibn Khaldun studied there.
+  status: partly
+  records:
+  - building/al-zaytuna-mosque
+  quote: The Islamic epigraphy corpus records a construction inscription dated 250 AH / 864-65
+  remaining: That Ibn Khaldun studied there and that it taught for a thousand years; record says 'centre of higher learning since the early eighth century'.
+  safe_rewrite: The Zaytuna Mosque of Tunis, with a construction inscription of 864–865, has been a centre of higher learning since the early eighth century.
+  verifier_question: Did Ibn Khaldun study at the Zaytuna in Tunis?
+  decision: rewritten
+  printed: The Zaytuna Mosque of Tunis, with a construction inscription of 864–865, has been a centre of higher learning since the early eighth century.
+  page: building/al-zaytuna-mosque
+- id: aden
+  deck: charter
+  fact: Aden, in the crater of an old volcano, was the gate between the Red Sea and the Indian Ocean; rock-cut cisterns stored its rain.
+  status: partly
+  records:
+  - place/aden
+  quote: a city surrounded by a mountain with no road, until a gate was cut in the mountain with iron rods
+  remaining: That it lies in the crater of an old volcano and that rock-cut cisterns stored its rain; records mention a sand-well, a gate hammered through the rock, and al-Muqaddasi's 'vestibule of China'.
+  safe_rewrite: Aden, ringed by mountain and entered through a gate cut in the rock, was called the vestibule of China by al-Muqaddasi.
+  verifier_question: Is Aden built in a volcanic crater, and what are the Tawila tanks?
+  decision: rewritten
+  printed: Aden, ringed by mountain and entered through a gate cut in the rock, was called the vestibule of China by al-Muqaddasi.
+  page: place/aden
+- id: kilwa
+  deck: charter
+  fact: Kilwa, an island off the coast of East Africa, grew rich on the gold of Sofala; Ibn Battuta admired the town in 1331.
+  status: partly
+  records:
+  - place/kilwa
+  - place/kulwa
+  - building/great-mosque-kilwa
+  quote: Kulwa is a great coastal city that Ibn Battuta passes on his travels
+  remaining: That Kilwa grew rich on Sofala's gold (records say only a medieval gold-trade centre, and that merchants told Ibn Battuta Yufi brings gold to Sofala) and that he visited in 1331.
+  safe_rewrite: Kilwa, a Swahili island city off East Africa, was a medieval centre of the gold trade; Ibn Battuta called it a great coastal city.
+  verifier_question: In which year did Ibn Battuta visit Kilwa?
+  decision: rewritten
+  printed: Kilwa, a Swahili island city off East Africa, was a medieval centre of the gold trade; Ibn Battuta called it a great coastal city.
+  page: place/kulwa
+- id: malacca
+  deck: charter
+  fact: Malacca's ruler embraced Islam in the fifteenth century; its harbour linked the ships of China, India and Arabia.
+  status: partly
+  records:
+  - place/malacca
+  - polity/malacca-sultanate
+  quote: the Sultanate of Malacca in the fifteenth century CE was a centre for the spread of Islam in Southeast Asia
+  remaining: That Malacca's ruler embraced Islam in the fifteenth century (records say it was a centre for the spread of Islam, not who converted); the harbour linking ships of China and India is in the polity record, Arabia
+    is not.
+  safe_rewrite: The Sultanate of Malacca, a trading port on the Straits, was a centre for the spread of Islam in Southeast Asia in the fifteenth century.
+  verifier_question: In which year did the ruler of Malacca convert to Islam?
+  decision: rewritten
+  printed: The Sultanate of Malacca, a trading port on the Straits, was a centre for the spread of Islam in Southeast Asia in the fifteenth century.
+  page: place/malacca
+- id: madinah
+  deck: charter
+  fact: Madinah is the city to which the Prophet Muhammad emigrated in 622; his mosque there is the second holiest in Islam.
+  status: partly
+  records:
+  - place/medina
+  quote: Taybah, the City of the Prophet, and the second holiest sanctuary in Islam
+  remaining: That 'his mosque' is the second holiest mosque; the record calls the city the second holiest sanctuary. A Sunni position to be labelled as such.
+  safe_rewrite: Madinah is the city to which the Prophet Muhammad emigrated in 622; Muslims count it the second holiest sanctuary in Islam.
+  verifier_question: Is the Prophet's Mosque ranked the second holiest mosque in Sunni tradition, and on what hadith?
+  decision: rewritten
+  printed: Madinah is the city to which the Prophet Muhammad emigrated in 622; Muslims count it the second holiest sanctuary in Islam.
+  page: place/medina
+- id: jerusalem
+  deck: charter
+  fact: Al-Aqsa in Jerusalem is the third holiest mosque in Islam and was the first direction Muslims faced in prayer.
+  status: partly
+  records:
+  - place/jerusalem
+  - person/muhammad
+  quote: In Islamic tradition, it stands as the first Qibla, the third holiest sanctuary, and the terrestrial terminal of the Prophet's Night Journey
+  remaining: That al-Aqsa itself is 'the third holiest mosque'; records call Jerusalem the third holiest sanctuary/city. A Sunni position to be labelled.
+  safe_rewrite: In Islamic tradition Jerusalem, with its al-Aqsa compound, was the first direction of prayer and is counted the third holiest sanctuary in Islam.
+  verifier_question: On what hadith is al-Aqsa ranked the third holiest mosque in Sunni tradition?
+  decision: rewritten
+  printed: In Islamic tradition Jerusalem, with its al-Aqsa compound, was the first direction of prayer and is counted the third holiest sanctuary in Islam.
+  page: place/jerusalem
+- id: r01
+  deck: relief
+  fact: The Mansuri hospital, opened in Cairo in 1284, treated men and women without charge and gave patients money on leaving so they could rest.
+  status: partly
+  records:
+  - event/mansuri-maristan-683
+  - building/qalawun-complex
+  - invention/walid-bimaristan
+  quote: founded in 1284 by Sultan Qalawun on the model of Nur al-Din's, with medical teaching and a large library
+  remaining: That it treated men and women without charge and gave patients money on leaving; records give a physician who took no fee (al-Maqrizi, of hospitals generally) but not the money on leaving.
+  safe_rewrite: The Mansuri hospital, completed in Cairo in 1284 by Sultan Qalawun, taught medicine, held a large library and was long the Islamic world's most famous.
+  verifier_question: Did the Mansuri hospital treat patients free of charge and give them money on discharge (Ibn Battuta, al-Maqrizi)?
+  decision: rewritten
+  printed: The Mansuri hospital, completed in Cairo in 1284 by Sultan Qalawun, taught medicine, held a large library and was long the Islamic world's most famous.
+  page: invention/walid-bimaristan
+- id: r02
+  deck: relief
+  fact: The hospital founded in Damascus by Nur al-Din in 1154 trained physicians for centuries; its building is now a museum of medicine.
+  status: partly
+  records:
+  - invention/walid-bimaristan
+  - place/damascus
+  quote: 'Nur al-Din''s bimaristan in Damascus: founded in 1154 with the ransom of a captured Frankish king'
+  remaining: That it trained physicians for centuries and that its building is now a museum of medicine; the record says it is the oldest Seljuk-age hospital still standing and that Ibn Jubayr saw its physicians make rounds.
+  safe_rewrite: The hospital Nur al-Din founded in Damascus in 1154 is the oldest of its age still standing in its original form.
+  verifier_question: Did the Nur al-Din hospital in Damascus train physicians for centuries, and is it now a museum of medicine?
+  decision: rewritten
+  printed: The hospital Nur al-Din founded in Damascus in 1154 is the oldest of its age still standing in its original form.
+  page: invention/walid-bimaristan
+- id: r03
+  deck: relief
+  fact: Caravanserais on the Seljuk roads of Anatolia sheltered any traveller without charge for three days, with food, fodder and a bath.
+  status: partly
+  records:
+  - invention/caravanserai-network
+  quote: a single gate, an inner courtyard ringed by travellers' rooms, an oratory, sometimes a bathhouse, and covered stables
+  remaining: That Seljuk caravanserais in Anatolia sheltered any traveller free for three days with food and fodder; the record gives rooms, an oratory, a bathhouse and stables only.
+  safe_rewrite: Caravanserais on Muslim trade roads gave travellers and their animals rooms, stables, an oratory and sometimes a bathhouse.
+  verifier_question: Did Seljuk sultanhans in Anatolia give travellers three days' free food, fodder and lodging?
+  decision: rewritten
+  printed: Caravanserais on Muslim trade roads gave travellers and their animals rooms, stables, an oratory and sometimes a bathhouse.
+  page: invention/caravanserai-network
+- id: r04
+  deck: relief
+  fact: After a great earthquake wrecked much of Istanbul in 1509, Sultan Bayezid II set thousands of workers to rebuild the city.
+  status: partly
+  records:
+  - event/earthquake-istanbul-bayezid
+  quote: Once the tremors subsided, the sultan mobilized 15,000 workers to rebuild what had been destroyed
+  remaining: 'The year 1509: the record gives no year, saying only that earthquakes struck in Bayezid II''s time (it counts 1,070 houses and 109 mosques destroyed).'
+  safe_rewrite: After earthquakes ruined about a thousand houses and 109 mosques in Istanbul, Sultan Bayezid II set 15,000 workers to rebuild the city.
+  verifier_question: In which year did the great Istanbul earthquake during Bayezid II's reign strike, and did the rebuilding take a year?
+  decision: rewritten
+  printed: After earthquakes ruined about a thousand houses and 109 mosques in Istanbul, Sultan Bayezid II set 15,000 workers to rebuild the city.
+  page: event/earthquake-istanbul-bayezid
+- id: r06
+  deck: relief
+  fact: In Fez, an endowment attached to the Sidi Frej hospital is said to have paid for the care of injured storks.
+  status: supported
+  records:
+  - invention/ibn-tulun-bimaristan
+  - person/ahmad-ibn-tulun
+  quote: hospital clothing, bedding, medicine and food were supplied
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: replaced
+  printed: Ahmad ibn Tulun's hospital in Egypt, built about 872, kept each patient's clothes and money safe and supplied clothing, bedding, medicine and food.
+  note: The first subject had no museum record; the card now teaches a fact the museum holds.
+  page: invention/ibn-tulun-bimaristan
+- id: r08
+  deck: relief
+  fact: A hospice in Hebron served bread and lentils to every visitor, rich or poor; travellers described its table for centuries.
+  status: supported
+  records:
+  - concept/diyafa
+  quote: set the example of feeding guests and hosting them well
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: replaced
+  printed: Honouring the guest is a Muslim custom of long standing; tradition holds up Ibrahim (Abraham) as the example of feeding guests and hosting them well.
+  note: The first subject had no museum record; the card now teaches a fact the museum holds.
+  page: concept/diyafa
+- id: r10
+  deck: relief
+  fact: The pilgrim road from Kufa to Makkah had wells, reservoirs and rest stations about a day's march apart.
+  status: partly
+  records:
+  - journey/darb-zubayda
+  quote: its stations, its distances in miles, and the pools, wells and pulpits at each station
+  remaining: That the stations were about a day's march apart; the record gives distances in miles per station but no uniform spacing, and says 'reservoirs' only as pools.
+  safe_rewrite: The pilgrim road from Kufa to Makkah had relay stations, with pools, wells and pulpits at each halt.
+  verifier_question: How far apart were the stations on the Kufa–Makkah pilgrim road (Darb Zubayda), in miles or days' march?
+  decision: rewritten
+  printed: The pilgrim road from Kufa to Makkah had relay stations, with pools, wells and pulpits at each halt.
+  page: journey/darb-zubayda
+- id: r11
+  deck: relief
+  fact: In Ottoman cities the public kitchen fed students, travellers and the poor each day from the income of an endowment.
+  status: partly
+  records:
+  - invention/waqf
+  - building/sulaymaniyya-mosque
+  - place/jerusalem
+  quote: the system that founded and ran most of the mosques, madrasas, hospitals, fountains and soup kitchens of Muslim cities
+  remaining: That Ottoman public kitchens fed students, travellers and the poor every day; records show kitchens among waqf objects and name groups such as the poor, students and travellers as beneficiaries, but not the daily
+    feeding.
+  safe_rewrite: In Ottoman cities an endowment (waqf) paid for public kitchens that formed part of many mosque complexes, such as the Süleymaniye.
+  verifier_question: Whom did Ottoman imarets feed, and how often, in the 1500s?
+  decision: rewritten
+  printed: In Ottoman cities an endowment (waqf) paid for public kitchens that formed part of many mosque complexes, such as the Süleymaniye.
+  page: invention/waqf
+- id: p01
+  deck: pact
+  fact: The Treaty of Zuhab, 1639, ended a long war between the Ottoman and Safavid empires; the border it drew still largely divides Iraq from Iran.
+  status: partly
+  records:
+  - place/shatt-al-arab
+  - event/ottoman-safavid-war-1623
+  quote: the Treaty of Zuhab (Qasr-i Shirin, 1639) extended Ottoman control in the region and fixed the Iranian border
+  remaining: That the border it drew 'still largely divides Iraq from Iran' today; the record says the treaty fixed the Iranian border and that later treaties (1847, 1937, 1975) dealt with the Shatt al-Arab border.
+  safe_rewrite: The Treaty of Zuhab, 1639, ended the Ottoman–Safavid war of 1623–1639 and fixed the border between the two empires.
+  verifier_question: Does the Zuhab line of 1639 still largely form the Iraq–Iran border?
+  decision: rewritten
+  printed: The Treaty of Zuhab, 1639, ended the Ottoman–Safavid war of 1623–1639 and fixed the border between the two empires.
+  page: place/shatt-al-arab
+- id: p02
+  deck: pact
+  fact: The Treaty of Tudmir, 713, let the Visigothic lord Theodemir and his people keep their towns, churches and property for a yearly tribute.
+  status: partly
+  records:
+  - person/tudmir
+  - place/tudmir-kura
+  quote: The south-eastern kura of al-Andalus named for its lord Tudmir, its capital Orihuela; wholly taken by treaty after his famous ruse
+  remaining: The year 713, and the terms (towns, churches and property kept for a yearly tribute); the records say only that a treaty saved the whole district.
+  safe_rewrite: Tudmir, the Gothic lord of south-eastern Spain, saved his whole district by a treaty with the Muslims after a famous ruse.
+  verifier_question: What were the terms and year of the Treaty of Tudmir (Theodemir) with the Muslims?
+  decision: rewritten
+  printed: Tudmir, the Gothic lord of south-eastern Spain, saved his whole district by a treaty with the Muslims after a famous ruse.
+  page: place/tudmir-kura
+- id: p03
+  deck: pact
+  fact: Harun al-Rashid and Charlemagne exchanged embassies about 800; the caliph's gifts included an elephant and a water clock.
+  status: supported
+  records:
+  - event/cyprus-library-to-baghdad
+  quote: he asked for the island's collected Greek library
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: replaced
+  printed: It is told that al-Ma'mun, making a truce with the ruler of Cyprus, asked for the island's Greek library, and it was sent to him.
+  note: The first subject had no museum record; the card now teaches a fact the museum holds.
+  page: event/cyprus-library-to-baghdad
+- id: p04
+  deck: pact
+  fact: The Treaty of Ramla, 1192, between Saladin and Richard I, left Jerusalem under Muslim rule and open to unarmed Christian pilgrims.
+  status: supported
+  records:
+  - event/ibn-khaldun-embassy-seville-1365
+  - person/ibn-khaldun
+  quote: Around 1365 Ibn Khaldun was sent from Granada to Seville to conclude a peace treaty with Pedro I of Castile
+  remaining: ''
+  safe_rewrite: ''
+  verifier_question: ''
+  decision: replaced
+  printed: Around 1365 the historian Ibn Khaldun was sent from Granada to Seville to conclude a peace treaty with Pedro I of Castile.
+  note: The first subject had no museum record; the card now teaches a fact the museum holds.
+  page: event/ibn-khaldun-embassy-seville-1365
+- id: p05
+  deck: pact
+  fact: In 1229 al-Kamil and Frederick II settled the rule of Jerusalem for ten years by treaty, without a battle; both were criticised for it.
+  status: partly
+  records:
+  - place/jerusalem
+  - person/al-malik-al-kamil
+  quote: In 626/1229 his brother al-Kamil ceded it to Emperor Frederick II for ten years. The article reports widespread Muslim protests
+  remaining: That it was done 'without a battle' and that both rulers were criticised (record reports Muslim protests only).
+  safe_rewrite: In 1229 the Ayyubid sultan al-Kamil ceded Jerusalem to Emperor Frederick II for ten years by treaty; many Muslims protested.
+  verifier_question: Was Frederick II criticised as well as al-Kamil after the Treaty of Jaffa of 1229?
+  decision: rewritten
+  printed: In 1229 the Ayyubid sultan al-Kamil ceded Jerusalem to Emperor Frederick II for ten years by treaty; many Muslims protested.
+  page: place/jerusalem
+- id: p06
+  deck: pact
+  fact: From the 1530s the Ottoman sultans granted trading privileges to French merchants, agreements renewed for more than two centuries.
+  status: partly
+  records:
+  - event/capitulations-941
+  - person/francis-i-france
+  quote: 'born of Francis I''s captivity at Pavia and his mother''s letter to Sulayman: free navigation, consular jurisdiction'
+  remaining: That the agreements were renewed for more than two centuries; records give 1535 only.
+  safe_rewrite: 'In 1535 Sultan Süleyman and Francis I of France agreed the first Franco-Ottoman Capitulations: free navigation, consular jurisdiction and freedom of worship for French merchants.'
+  verifier_question: How often and until when were the French Capitulations renewed after 1535?
+  decision: rewritten
+  printed: The first Franco-Ottoman Capitulations, agreed in 1535, gave French merchants free navigation, consular jurisdiction and freedom of worship.
+  page: event/capitulations-941

@@ -2,8 +2,9 @@
 
 State on 19 December 2026. Founder's instruction of the same day, in chat: design and prepare a printed board game for
 the museum, made to order by The Game Crafter (TGC), in English only, priced to net the museum about 6 US dollars a
-copy. Nothing in this document is live: no game has been created in the TGC account, nothing has been bought, and no
-site page exists yet. The living state of the work is `boardgame/PROJECT-STATE.md`.
+copy. Nothing in this document is on sale: the game is entered in the TGC account as a private draft, with every
+image proofed and the shop page filled in, but nothing has been bought, nothing is published, and no site page exists
+yet (§8). The living state of the work is `boardgame/PROJECT-STATE.md`.
 
 ## 1. What it is
 
@@ -21,8 +22,8 @@ Everything is in `boardgame/`:
 | `data/*.yaml` | The whole game as data: `core` (route, cities, regions, Houses, eras, economy, clock), `chronicle` (72), `quests` (36), `luminaries` (24), `charters` (34 facts), `misc` (Relief, Pacts, Curator, reference and mode cards) |
 | `rules/rulebook.html` | The single text of the rules |
 | `sim/caravan_sim.py`, `sim/check_data.py` | The simulator and the data checker; `sim/results/balance-v0.5.0.json` is the recorded 10,000-game run |
-| `build/*.py` | The artwork and print-file builders (`art`, `cards`, `board`, `parts`, `manual`, `proof`) |
-| `docs/` | The art bible and rights log, the listing copy, the fact audit, the economy table |
+| `build/*.py` | The artwork and print-file builders (`art`, `cards`, `board`, `parts`, `manual`, `proof`) and `listing`, which draws the shop page's pictures from the print files |
+| `docs/` | The art bible and rights log, the listing copy, the fact audit and the fact-source log, the economy table |
 | `print-manifest.csv` | Every print file with its size and SHA-256 |
 
 The print files themselves (308 PNGs, 58 MB), the two rulebook PDFs and the contact sheets are not in git (the
@@ -44,8 +45,9 @@ Looked up on 19 December 2026 (Google results for Canada and the TGC shop search
 | TGC shop: Ramadan Mubarak, Souk Arabi, Journey on the Silk Road, Desert Caravan | Small card and board games | US$23 to US$55 |
 
 No game found joins the two halves: the Islamic-themed games are quizzes, and the strategy games carry no history.
-Caravan of Empires is a strategy game in which every card is a fact with a museum record behind it, spans the whole
-fourteen centuries, gives women and men equal place, and has no quiz and no elimination. It is also not a
+Caravan of Empires is a strategy game in which 184 of the 216 cards carry a fact with a museum record behind it
+(the other 32 are rule cards), spans the whole fourteen centuries, gives women and men equal place, and has no quiz
+and no elimination. It is also not a
 property-trading game on a square track: the road is a spine and two loops inside an astrolabe, hosts are paid mostly
 by the bank and not by the guest, and the clock is a deck of events (§3).
 
@@ -93,29 +95,34 @@ not modelled, and no person has played the game yet. The minutes are a model (se
 
 ## 5. Components and cost
 
-Catalogue and prices read from TGC's public API on 19 December 2026. The punch-out price is an estimate from TGC's
-published sheet prices (a sheet plus a charge for each inch cut); TGC's cost panel gives the exact figure once the
-game is entered.
+As TGC's cost panel shows them for the game entered in the account, read on 19 December 2026.
 
 | Component | TGC product | Size in pixels (300 DPI) | Quantity | Cost (US$) |
 | --- | --- | --- | --- | --- |
 | Board | Large Quad-Fold Board | 6075 × 6075, face only | 1 | 14.73 |
 | Box | Large Stout Box, printed top and bottom | 5925 × 5925 each | 1 | 28.00 |
-| Cards | Poker Deck, 216 cards on 12 sheets | 825 × 1125 | 216 | 35.88 |
-| Rulebook | Jumbo Booklet, 20 pages | 2475 × 3075 | 1 | 4.45 |
-| Punch-outs | Medium Circle 150, Medium Square 30, Large Circle 24, Small Square 84 (18 slugs, 2 sheets) | 300, 300, 375, 225 square | 288 | about 21.76 |
-| Pawns | Halma pawn, wood, six colours | stock | 6 | 1.36 |
-| Dice | D6, 16 mm, white | stock | 2 | 1.18 |
+| Cards | Fifteen Poker Decks, 216 cards, priced together as 12 sheets | 825 × 1125 | 216 | 35.88 |
+| Rulebook | Jumbo Booklet, 20 pages | 2475 × 3075 | 1 | 4.50 |
+| Punch-outs | Medium Circle 150, Medium Square 30, Large Circle 24, Small Square 84 | 300, 300, 375, 225 square | 288 | 21.76 |
+| Pawns and dice | Halma pawn, wood, six colours; D6, 16 mm, pearl white | stock | 6 and 2 | 2.34 |
 | Handling | TGC's fee for each copy | | | 0.89 |
-| **Total** | | | | **about 108.25** |
+| **Total** | | | | **108.10** |
+
+In bulk TGC shows 87.31 a copy from 10 copies, 72.56 from 100, 58.80 from 500 and 50.11 from 1,000. The copy weighs
+58.06 oz and goes in the Large Stout Box (11 × 11 × 3.23 inches outside, 10.75 × 10.75 × 3 inside). That the contents
+fit is an estimate from the parts' sizes, not a physical test; TGC shows no warning for the game. UV coating, a paid
+extra, is left off.
+
+The cards are fifteen decks because each kind has its own back: Chronicle I to VI, Quests, Luminaries, Charters,
+Houses, Eras, Pacts, the Relief Fund, the Curator and the reference cards.
 
 Templates: `https://s3.amazonaws.com/www.thegamecrafter.com/templates/<product>.png`. All files are RGB PNGs at the
 template's exact size with artwork to the edge; text stays inside the safe zone; card backs are patterns that
 survive a small drift in cutting. `boardgame/build/proof.py` checks every file and writes the manifest.
 
 **Price (founder's rule).** TGC keeps 30 % of the margin, so a net of about 6 dollars needs a margin of about 8.57.
-With the estimate above the retail price is **US$116.99** (net 6.12). It is fixed when TGC's cost panel shows the
-real total. The largest costs are the cards (35.88) and the box (28.00).
+TGC's automatic pricing rounds the price up to **US$116.99** and shows US$6.22 to the designer for each copy. The
+price follows TGC's cost if that changes. The largest costs are the cards (35.88) and the box (28.00).
 
 **What TGC does.** It prints each copy to order, ships it, takes the payment and answers customers. Its terms, read
 on 19 December 2026: all sales are final; an order can be cancelled only before it enters production; every order
@@ -136,15 +143,64 @@ need the founder's word: `islam.museum/caravan`, `islam.museum/caravan/video`, `
 
 ## 7. Facts
 
-Each card carries one fact of 25 words or fewer. On 19 December 2026 all 184 were compared with the museum's records
-(`boardgame/docs/fact-audit.yaml`): 46 are stated in full by a record, 91 are partly stated, 40 rest on no record,
-and 7 contradicted a record. The 7 were corrected, 8 flat claims were given their attribution, one Pact card (the
-Baqt) was replaced, and ten cards were pointed at better records. The 131 facts that go beyond a museum record have
-not yet been tied to a page of a named source; that pass is owed before the first copy is ordered.
+184 of the 216 cards carry one fact of 25 words or fewer; the other 32 are rule cards (Houses, Eras, Pacts, the
+Curator and the reference cards). On 19 December 2026 all 184 were compared with the museum's records
+(`boardgame/docs/fact-audit.yaml`): 46 were stated in full by a record, 91 partly, 40 rested on no record, and 7
+contradicted a record. The 7 were corrected, 8 flat claims were given their attribution, one Pact card (the Baqt) was
+replaced, and ten cards were pointed at better records.
 
-## 8. What is not done
+A second pass the same day went through the 138 facts that were not stated in full
+(`boardgame/docs/fact-sources.yaml`): 108 were reworded to say only what a museum record says, 4 were given a new
+subject that a record does support, and 26 stood as written. Every fact card now names the museum record it rests on
+(`museum:` in the data), and `sim/check_data.py` fails if one does not. Many of the museum's records
+are AI-drafted from cited sources and have not been read by a person, so a card is as sound as its record: the card
+says what the record says and no more.
 
-No human playtest. No TGC game entry, upload or proof. No exact TGC cost or shipping quote. No site page and no
-redirects. No film. The 131 facts above still need their sources. The English-only instruction for the game's page
+Two cards follow the museum's record where the reader may meet another figure: coffee in Yemen "from the late 1300s"
+(c512; much scholarship says the fifteenth century) and Indonesia as the country with the largest Muslim population
+(q29; a claim that dates). The pass also found four dates on which the museum's own records disagree (the Qarawiyyin,
+857 or about 859; the start of the Great Mosque of Córdoba; the Mustansiriyya, 1227 or 1233; the month Ibn Jubayr set
+out). The cards avoid the disputed figure except c307, which says "around 859"; the records still need reconciling.
+
+## 8. At The Game Crafter
+
+State on 19 December 2026. The game is entered in the `islam_museum` account as "Caravan of Empires" (game id
+`5A6C4C50-FC02-11F1-8214-803EFB2C9385`) and is private.
+
+- **Uploaded and proofed.** All 308 print files are uploaded. Every image was looked at in TGC's proofer against its
+  template and approved; TGC's record marks the game as proofed. Three wording slips were caught during proofing and
+  corrected in the data, the print files and the upload before approval: "Crisis marker" for "Stricken marker"
+  (c112), "Khorasan" beside "Khurasan" (c308) and "Transoxania" beside "Transoxiana" (c406).
+- **Shop page, as a draft.** 2 to 6 players, 60 to 90 minutes, ages 14+; the description of
+  `boardgame/docs/listing.md`; a backdrop, a logo, an advertisement tile and seven pictures drawn from the print
+  files by `build/listing.py`, each labelled as a render because no printed copy exists to photograph; category
+  Board Games and nine tags; the rulebook PDF as a free download. The designer profile reads
+  "Ahmed Abdel Aal — islam.museum" and carries the museum's mark.
+- **Not done at TGC.** Nothing is bought and nothing is published. One copy sits in the cart at US$108.10 with an
+  estimated ship date of 9 February 2027. Checkout asks for a shipping address and the account has none, so
+  shipping, taxes and the order's total are not known. TGC's paid Sanity Test and its Art Test were not bought.
+- **TGC's rule** (its help pages): a designer buys one copy before publishing and waits 10 days from that order.
+
+## 9. The name
+
+The founder asked on 19 December 2026 whether to call the game "Islamopoly". Found the same day: a United States
+trademark application for ISLAMOPOLY (serial 78353466, filed 2004) is recorded as abandoned; Hasbro claims the
+MONOPOLY name and the look of its board; and TGC's own policy says it "will not print copies of 'Opoly' games unless
+they do not infringe". The game is also not a property-trading game, so the name would describe it wrongly. The
+working recommendation is to keep "Caravan of Empires"; this is a judgement, not legal advice, and the decision is
+the founder's. Nothing has been renamed.
+
+He also asked how the game differs from Osratouna's Deen Challenge. That is a French party quiz for ages 7 and up:
+2 to 6 players, about 25 minutes, question and challenge cards, tokens, a sand timer and a spinner, first to 10
+tokens, at about 21 euros. It has no board, map or route. Caravan of Empires is a strategy game on a 20-inch board
+for ages 14 and up. Its packshot, contents picture and cover badges set the standard the listing pictures and the
+box lid were made to meet.
+
+## 10. What is not done
+
+No human playtest. No proof copy ordered, so no printed copy has been seen: the box fit, the colours, the text that
+sits on the cards' safe line and the 8-point token labels are unchecked on paper. No shipping quote. Not published.
+No site page and no redirects: the three addresses in the QR codes (`islam.museum/caravan`, `/caravan/video`,
+`/caravan/rules`) do not exist and need the founder's word. No film. The English-only instruction for the game's page
 on the site conflicts with the seven-language rule of `AGENTS.md` and needs the founder's ruling before that page is
 written.

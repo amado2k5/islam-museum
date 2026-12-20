@@ -44,13 +44,13 @@ GLOSSARY = [
     ("Ibn", "IB-in", "“son of”; bint is “daughter of”"),
 ]
 
-METHOD = """<p>Every fact in this box was written for the game and then compared, card by card, with the records of islam.museum, which name their sources. Where a record said otherwise, the card was corrected. Some cards add a detail that the museum's record does not carry yet; those details are widely reported in the standard histories, and the card-by-card list is kept in the game's open files.</p>
+METHOD = """<p>Every fact in this box was written for the game and then read, card by card, against the records of islam.museum, which name their sources. Where a card said more than a record does, it was reworded to what the record states. The list, with the passage behind each fact, is kept in the game's open files.</p>
 <p>Where a story rests on later reports, the card says so with words such as “is said to” or “tradition credits”. Dates before the modern period are often approximate and are marked “about” or “c.”. If you find a mistake, please tell us through the game's page: we correct the files and reprint.</p>
-<p>The balance of the game was tested by computer over tens of thousands of simulated games before printing. Trading, Pacts and team play depend on the people at the table and were not simulated.</p>"""
+<p>The game's balance was tested by computer over tens of thousands of simulated games. Trading, Pacts and team play depend on the people at the table and were not simulated.</p>"""
 
 
 def museum(mid):
-    return f'<span class="adr">{SITE}{esc(mid)}</span>' if mid else ""
+    return f'<span class="adr">{esc(mid)}</span>' if mid else ""
 
 
 def table_start():

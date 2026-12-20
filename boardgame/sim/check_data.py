@@ -180,6 +180,8 @@ def main():
     refs += [(cid, c.get("museum")) for cid, c in core["cities"].items()]
     refs += [(hid, h.get("museum")) for hid, h in core["harbours"].items()]
     refs += [(s["id"], s.get("museum")) for s in spaces if s.get("museum")]
+    for k in ("relief", "pacts"):
+        refs += [(c["id"], c.get("museum")) for c in misc[k]["cards"]]
     for where, m in refs:
         if not m:
             continue
@@ -187,10 +189,49 @@ def main():
         if not os.path.exists(os.path.join(REPO, "data", m + ".yaml")):
             err(f"museum record missing: {where}: {m}")
 
+    # --- every fact rests on a museum record ---------------------------------------------
+    # The box and the rulebook say each fact has its own page in the museum, so each fact card
+    # must name a record, and its printed words must be the ones that were read against it:
+    # docs/fact-audit.yaml (verdict A: the record states the fact in full) or docs/fact-sources.yaml
+    # (the fact as reworded to what the named records say, with the passage that supports it).
+    page = dict(refs)
+    fact_of = {c["id"]: c["fact"] for c in chron + quests + lums}
+    fact_of.update(charters["cities"]); fact_of.update(charters["harbours"])
+    fact_of.update({h: v["fact"] for h, v in charters["honoured"].items()})
+    for k in ("relief", "pacts"):
+        fact_of.update({c["id"]: c["fact"] for c in misc[k]["cards"]})
+    docs = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs")
+    with open(os.path.join(docs, "fact-audit.yaml"), encoding="utf-8") as f:
+        audit = {i["id"]: i for i in yaml.safe_load(f)["items"]}
+    with open(os.path.join(docs, "fact-sources.yaml"), encoding="utf-8") as f:
+        sources = {i["id"]: i for i in yaml.safe_load(f)["items"]}
+    backed = 0
+    for fid, fact in fact_of.items():
+        if fid == "c612":      # the card about the museum itself: its page is the museum
+            backed += 1
+            continue
+        if not page.get(fid):
+            err(f"fact card names no museum record: {fid}")
+        s = sources.get(fid)
+        if s:
+            if s.get("printed") != fact:
+                err(f"fact differs from the wording read against the records (docs/fact-sources.yaml): {fid}")
+            elif not s.get("records"):
+                err(f"fact has no supporting record: {fid}")
+            else:
+                backed += 1
+        elif audit.get(fid, {}).get("verdict") == "A":
+            backed += 1
+        else:
+            err(f"fact not read against any museum record: {fid}")
+    if len(fact_of) != 184:
+        err(f"fact cards: expected 184, found {len(fact_of)}")
+
     women = [l["name"] for l in lums[:12]]
     students = [l["name"] for l in lums if l["student"]]
     print(f"cards: {sum(counts.values())}  {counts}")
     print(f"printed strings checked: {len(printed)}; museum links checked: {linked}")
+    print(f"facts resting on a museum record: {backed} of {len(fact_of)}")
     print(f"luminaries: {len(lums)} ({len(women)} women and girls first in file); student banners: {len(students)}")
     if errors:
         print(f"\nFAILED: {len(errors)} problem(s)")

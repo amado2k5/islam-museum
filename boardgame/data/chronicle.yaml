@@ -14,9 +14,9 @@
    text: "Every player takes a Truce token.",
    fact: "In Madinah the Prophet Muhammad set out a written pact that bound the town's Muslim and Jewish clans to defend one another.",
    ops: [{op: truce, who: all}], museum: event/constitution-of-medina}
-- {id: c103, era: 1, kind: trade, title: "The Market of Madinah", year: "c. 623",
+- {id: c103, era: 1, kind: trade, title: "The Market of Madinah", year: "622–632",
    text: "Every player takes 1 dinar, and 1 more for each Market they hold.",
-   fact: "Reports say the Prophet marked out an open market in Madinah where no one could reserve a pitch and no fee was charged.",
+   fact: "Reports say the Prophet inspected the markets of Madinah himself and appointed Companions to oversee them.",
    ops: [{op: gain, who: all, n: 1}, {op: per, who: all, what: tier1plus, n: 1, max: 3}], museum: place/medina}
 - {id: c104, era: 1, kind: diplomacy, title: "The Truce of Hudaybiyya", year: "628",
    text: "You take a Truce token and 2 dinars.",
@@ -30,9 +30,9 @@
    text: "War in Sham. Every chartered city of Sham is stricken unless its patron spends a Truce token.",
    fact: "In 636, beside the Yarmuk river, a Muslim army defeated the Byzantine forces; Syria passed from Byzantine to Muslim rule.",
    ops: [{op: strike, kind: war, region: sham}], museum: event/battle-of-yarmuk}
-- {id: c107, era: 1, kind: diplomacy, title: "The Keys of Jerusalem", year: "c. 637",
+- {id: c107, era: 1, kind: diplomacy, title: "The Keys of Jerusalem", year: "630s",
    text: "You may move your pawn to Jerusalem now instead of rolling. Every other player takes 1 dinar.",
-   fact: "Jerusalem surrendered on terms in the late 630s; early accounts say the caliph Umar came himself and promised its people and churches safety.",
+   fact: "Jerusalem surrendered to the Muslims in the 630s; a covenant ascribed to the caliph Umar promised its people safety for persons, property and churches.",
    ops: [{op: move, to: jerusalem}, {op: gain, who: others, n: 1}], museum: event/conquest-of-jerusalem}
 - {id: c108, era: 1, kind: architecture, title: "Kufa and Basra Founded", year: "636–638",
    text: "You may charter Kufa or Basra now, for 1 dinar less, wherever your pawn stands.",
@@ -44,20 +44,20 @@
    ops: [{op: gain, who: all, n: 2}], museum: person/umar-ibn-al-khattab}
 - {id: c110, era: 1, kind: hardship, title: "The Year of the Ashes", year: "c. 639",
    text: "Famine. Every player gives 1 dinar to the Relief Fund. Then anyone may give Relief.",
-   fact: "Drought struck Arabia about 639; Umar sent for grain caravans from Syria, Iraq and Egypt to feed the hungry.",
+   fact: "About 639 came the Year of the Ashes; al-Baladhuri reports that Umar, citing Madinah's hardship, had Egypt's grain shipped there by sea.",
    ops: [{op: lose, who: all, n: 1, kind: famine}, {op: relief_call}], museum: person/umar-ibn-al-khattab}
 - {id: c111, era: 1, kind: hardship, title: "The Plague of Amwas", year: "639",
    text: "Plague. Every player gives the Relief Fund 1 dinar for every 2 cities they hold.",
    fact: "In 639 plague swept the army camps of Syria; among the dead were the commanders Abu Ubayda and Muadh ibn Jabal.",
    ops: [{op: plague, per: 2}], museum: person/abu-ubayda-ibn-al-jarrah}
 - {id: c112, era: 1, kind: fortune, title: "Rufayda's Tent", year: "c. 627",
-   text: "Remove the Crisis marker from any one city. Every player takes 1 dinar.",
+   text: "Remove the Stricken marker from any one city. Every player takes 1 dinar.",
    fact: "Rufayda al-Aslamiyya tended the wounded in a tent beside the Prophet's mosque in Madinah; she is remembered as an early Muslim nurse.",
    ops: [{op: rebuild_one}, {op: gain, who: all, n: 1}], museum: person/rufayda-al-aslamiyya}
 
 - {id: c201, era: 2, kind: fortune, title: "Damascus, Seat of the Caliphate", year: "661",
    text: "The patron of Damascus gains 1 Legacy. If Damascus has no patron, you may charter it now.",
-   fact: "From 661 the Umayyad caliphs ruled from Damascus an empire that came to stretch from the Atlantic to the Indus.",
+   fact: "From 661 the Umayyad caliphs ruled from Damascus an empire that reached from al-Andalus in the west to Central Asia and Sind in the east.",
    ops: [{op: owner_legacy, city: damascus, n: 1, else_found: 0}], museum: polity/umayyad-caliphate}
 - {id: c202, era: 2, kind: architecture, title: "Kairouan Founded", year: "670",
    text: "You may charter Kairouan now, for 1 dinar less, wherever your pawn stands.",
@@ -69,7 +69,7 @@
    ops: [{op: build, who: active, discount: 2}], museum: building/dome-of-the-rock}
 - {id: c204, era: 2, kind: trade, title: "The Gold Dinar", year: "696–697",
    text: "Every player takes 1 dinar for each city they hold, up to 3.",
-   fact: "In 696–697 Abd al-Malik struck gold dinars bearing only Arabic writing, with no ruler's portrait; the design lasted for centuries.",
+   fact: "In 696–697 Abd al-Malik had gold dinars struck with Arabic writing in place of a ruler's portrait.",
    ops: [{op: per, who: all, what: city, n: 1, max: 3}], museum: person/abd-al-malik-ibn-marwan}
 - {id: c205, era: 2, kind: scholarship, title: "Arabic in the Registers", year: "c. 700",
    text: "You may host a Luminary now for 1 dinar less.",
@@ -79,17 +79,17 @@
    text: "Every player takes 1 dinar. The player last on the Legacy track takes 2 more.",
    fact: "The caliph al-Walid I is credited with founding, about 707, a hospice in Damascus where the sick and the blind were cared for.",
    ops: [{op: gain, who: all, n: 1}, {op: gain, who: last, n: 2}], museum: person/al-walid-ibn-abd-al-malik}
-- {id: c207, era: 2, kind: architecture, title: "The Umayyad Mosque", year: "706–715",
+- {id: c207, era: 2, kind: architecture, title: "The Umayyad Mosque", year: "c. 706",
    text: "The patron of Damascus may build there now for 2 dinars less. Every other player takes 1 dinar.",
-   fact: "Al-Walid I built the Great Mosque of Damascus in 706–715; its mosaics show rivers, trees and palaces without a single figure.",
+   fact: "Al-Walid I began the Great Mosque of Damascus about 706; its glass mosaics show vines, trees, buildings and flowing water.",
    ops: [{op: owner_build, city: damascus, discount: 2}, {op: gain, who: nonowner, city: damascus, n: 1}], museum: building/umayyad-mosque}
 - {id: c208, era: 2, kind: war, title: "The Crossing to al-Andalus", year: "711",
    text: "You may charter Córdoba or Seville now, for 1 dinar less, wherever your pawn stands.",
    fact: "In 711 Tariq ibn Ziyad crossed from Morocco into Iberia; the rock where he landed is still called Gibraltar, from Jabal Tariq.",
    ops: [{op: found, cities: [cordoba, seville], discount: 1}], museum: event/conquest-of-al-andalus}
-- {id: c209, era: 2, kind: trade, title: "Samarkand and Sind", year: "711–712",
+- {id: c209, era: 2, kind: trade, title: "Samarkand and Sind", year: "708–715",
    text: "Every player takes 1 dinar for each region in which they hold a city.",
-   fact: "In 711–712 Umayyad armies reached Samarkand in Central Asia and Sind on the Indus, the eastern edges of the caliphate.",
+   fact: "In the early 700s Umayyad armies took Samarkand in Central Asia and Sind in the Indus valley, the eastern edges of the caliphate.",
    ops: [{op: per, who: all, what: region, n: 1, max: 4}], museum: person/muhammad-ibn-al-qasim}
 - {id: c210, era: 2, kind: war, title: "Constantinople Holds", year: "717–718",
    text: "A costly siege. Every player gives 2 dinars to the Relief Fund; a player may spend a Truce token instead.",
@@ -110,47 +110,47 @@
    ops: [{op: build, who: all, discount: 1}], museum: invention/paper-mill-samarkand}
 - {id: c302, era: 3, kind: architecture, title: "The Round City", year: "762",
    text: "You may charter Baghdad now, for 2 dinars less, wherever your pawn stands.",
-   fact: "The caliph al-Mansur founded Baghdad in 762 as a round city with four gates; within a century it was among the largest cities on earth.",
+   fact: "The caliph al-Mansur began building Baghdad in 762 as a round city with four gates and named it the City of Peace.",
    ops: [{op: found, cities: [baghdad], discount: 2}], museum: event/founding-of-baghdad}
 - {id: c303, era: 3, kind: trade, title: "Zubayda's Road", year: "c. 800",
    text: "Anyone may give Relief now. Each player who does also takes 1 dinar back from the bank.",
-   fact: "Zubayda, wife of Harun al-Rashid, paid for wells, cisterns and rest houses along the pilgrim road from Kufa to Makkah, still called Darb Zubayda.",
+   fact: "Zubayda, wife of Harun al-Rashid, is remembered for rest-houses, cisterns and wells built for pilgrims; the Kufa–Makkah pilgrim road bears her name, Darb Zubayda.",
    ops: [{op: relief_call, rebate: 1}], museum: person/zubayda-bint-jafar}
 - {id: c304, era: 3, kind: scholarship, title: "The House of Wisdom", year: "c. 830",
    text: "You may host a Luminary now for 2 dinars less. Every other player takes 1 dinar for each Library and Madrasa they hold.",
    fact: "In ninth-century Baghdad, scholars of several faiths translated Greek, Persian and Indian science into Arabic, much of it under the caliph al-Ma'mun.",
    ops: [{op: patron, who: active, discount: 2}, {op: per, who: others, what: tier3plus, n: 1, max: 3}], museum: building/bayt-al-hikma}
-- {id: c305, era: 3, kind: scholarship, title: "The Book of Algebra", year: "c. 820",
+- {id: c305, era: 3, kind: scholarship, title: "The Book of Algebra", year: "813–833",
    text: "Every player who holds a Library and Madrasa gains 1 Legacy.",
-   fact: "About 820 al-Khwarizmi wrote a book on calculating by al-jabr; the words algebra and algorithm both come down from him.",
+   fact: "Under the caliph al-Ma'mun, al-Khwarizmi wrote a book on al-jabr; his own name gave English the word algorithm.",
    ops: [{op: legacy, who: tier3plus_owner, n: 1}], museum: person/al-khwarizmi}
-- {id: c306, era: 3, kind: architecture, title: "The Spiral Minaret", year: "c. 850",
+- {id: c306, era: 3, kind: architecture, title: "The Spiral Minaret", year: "851",
    text: "You may build a Market or a Caravanserai now, free.",
-   fact: "Al-Mutawakkil's Great Mosque of Samarra, built about 850, was long the largest mosque in the world; its spiral minaret still stands.",
+   fact: "Al-Mutawakkil's Great Mosque of Samarra, dated 851, was the world's largest mosque of its age; its spiral minaret is called the Malwiya.",
    ops: [{op: build, who: active, free: true, max_tier: 2}], museum: place/samarra}
-- {id: c307, era: 3, kind: architecture, title: "A Mosque for Fez", year: "859",
+- {id: c307, era: 3, kind: architecture, title: "A Mosque for Fez", year: "c. 859",
    text: "The patron of Fez gains 1 Legacy. If Fez has no patron, you may charter it now for 2 dinars less.",
-   fact: "Tradition credits Fatima al-Fihri, a merchant's daughter from Kairouan, with founding the Qarawiyyin mosque in Fez in 859; it grew into a university.",
+   fact: "Tradition credits Fatima al-Fihri, daughter of a well-off family from Kairouan, with founding the Qarawiyyin mosque in Fez around 859; it grew into a university.",
    ops: [{op: owner_legacy, city: fez, n: 1, else_found: 2}], museum: person/fatima-al-fihri}
 - {id: c308, era: 3, kind: scholarship, title: "The Sound Collections", year: "c. 846–875",
    text: "Every player draws a Quest.",
-   fact: "Al-Bukhari travelled from Bukhara to Egypt gathering hadith; his Sahih and that of his student Muslim are the collections Sunni Muslims trust most.",
+   fact: "Al-Bukhari travelled through Khurasan, Iraq, Egypt, Syria and the Hijaz gathering hadith; his Sahih and Muslim's are the two collections Sunni scholars rely on most.",
    ops: [{op: quest, who: all}], museum: person/al-bukhari}
 - {id: c309, era: 3, kind: war, title: "Revolt in the Marshes", year: "869–883",
    text: "War in Iraq. Every chartered city of Iraq is stricken unless its patron spends a Truce token.",
-   fact: "From 869 to 883 enslaved East Africans, forced to clear the salt marshes of southern Iraq, rose in revolt; Basra was sacked in 871.",
+   fact: "From 869 to 883 a revolt of enslaved people shook southern Iraq, rising in the swamps between Basra and Wasit; Basra was sacked in 871.",
    ops: [{op: strike, kind: war, region: iraq}], museum: place/basra}
 - {id: c310, era: 3, kind: fortune, title: "The Caliph of Córdoba", year: "929–936",
    text: "Every player takes 1 dinar for each city they hold in al-Andalus and the Maghrib. The patron of Córdoba gains 1 Legacy.",
-   fact: "In 929 Abd al-Rahman III took the title of caliph in Córdoba, one of the largest cities in Europe, and built the palace-city Madinat al-Zahra.",
+   fact: "In 929 Abd al-Rahman III took the title Commander of the Faithful in Córdoba, a city that rivalled Baghdad and Constantinople, and founded Madinat al-Zahra.",
    ops: [{op: per, who: all, what: "regions:andalus,maghrib", n: 1, max: 4}, {op: owner_legacy, city: cordoba, n: 1}], museum: person/abd-al-rahman-iii-al-nasir}
 - {id: c311, era: 3, kind: architecture, title: "Cairo and al-Azhar", year: "969–972",
    text: "You may charter Cairo now, for 2 dinars less, wherever your pawn stands.",
    fact: "The Fatimids, an Ismaili Shi'i dynasty, founded Cairo in 969 and al-Azhar soon after; al-Azhar later became a leading Sunni university.",
    ops: [{op: found, cities: [cairo], discount: 2}], museum: building/al-azhar}
-- {id: c312, era: 3, kind: scholarship, title: "The Book of Optics", year: "c. 1011–1021",
+- {id: c312, era: 3, kind: scholarship, title: "The Book of Optics", year: "c. 1020",
    text: "Every player takes 1 dinar, and 1 more for each Luminary they host.",
-   fact: "Working in Cairo about 1011–1021, Ibn al-Haytham showed by experiment that we see because light enters the eye.",
+   fact: "In Cairo about 1020, Ibn al-Haytham finished his Book of Optics, which argued that we see because light from an object reaches the eye.",
    ops: [{op: gain, who: all, n: 1}, {op: per, who: all, what: patron, n: 1, max: 3}], museum: person/ibn-al-haytham}
 
 - {id: c401, era: 4, kind: scholarship, title: "The Nizamiyya Colleges", year: "1065–1067",
@@ -159,11 +159,11 @@
    ops: [{op: build, who: all, discount: 2, only_tier: 3}], museum: person/nizam-al-mulk}
 - {id: c402, era: 4, kind: war, title: "Manzikert", year: "1071",
    text: "You may charter Konya or Bursa now, for 1 dinar less, wherever your pawn stands.",
-   fact: "In 1071 the Seljuk sultan Alp Arslan defeated the Byzantine emperor at Manzikert; Turkish settlement of Anatolia followed.",
+   fact: "In 1071 Alp Arslan defeated the Byzantine emperor at Manzikert; soon after, Seljuk princes were active in Anatolia and the Sultanate of Rum arose.",
    ops: [{op: found, cities: [konya, bursa], discount: 1}], museum: event/battle-of-manzikert-463}
 - {id: c403, era: 4, kind: war, title: "Jerusalem Lost", year: "1099",
    text: "War in Sham. Every chartered city of Sham is stricken unless its patron spends a Truce token. Then anyone may give Relief.",
-   fact: "In July 1099 the army of the First Crusade stormed Jerusalem and killed many of its Muslim and Jewish inhabitants.",
+   fact: "In 1099 the Crusaders took Jerusalem and killed many of its people; chroniclers say Muslims and Jews were among the dead.",
    ops: [{op: strike, kind: war, region: sham}, {op: relief_call}], museum: event/franks-jerusalem-492}
 - {id: c404, era: 4, kind: scholarship, title: "A Map for King Roger", year: "1154",
    text: "You draw 2 Quests. Every harbour pays its patron 1 dinar.",
@@ -175,11 +175,11 @@
    ops: [{op: truce, who: all}, {op: rebuild_region, regions: [sham]}], museum: event/battle-of-hattin-583}
 - {id: c406, era: 4, kind: war, title: "The Mongol Storm", year: "1219–1221",
    text: "War in the east. Bukhara, Samarkand and Nishapur are stricken, and each loses one institution, unless its patron spends a Truce token.",
-   fact: "Between 1219 and 1221 Genghis Khan's armies took Bukhara, Samarkand, Merv and Nishapur; chroniclers describe cities emptied of their people.",
+   fact: "From 1219 to 1221 Genghis Khan's armies swept through Transoxiana and Khurasan, taking Bukhara and sacking Nishapur.",
    ops: [{op: strike, kind: war, cities: [bukhara, samarkand, nishapur], lose_tier: 1}], museum: event/mongol-invasions}
 - {id: c407, era: 4, kind: fortune, title: "Sultan Razia", year: "1236–1240",
    text: "The patron of Delhi gains 1 Legacy. If Delhi has no patron, you may charter it now for 2 dinars less.",
-   fact: "Razia ruled the Delhi Sultanate from 1236 to 1240, named heir by her father Iltutmish over his sons; she led armies and held open court.",
+   fact: "Razia ruled the Delhi Sultanate from 1236 to 1240; her father Iltutmish had named her heir, and she raised an army to regain her throne.",
    ops: [{op: owner_legacy, city: delhi, n: 1, else_found: 2}], museum: person/razia-sultana}
 - {id: c408, era: 4, kind: war, title: "The Fall of Baghdad", year: "1258",
    text: "War in Iraq. Every chartered city of Iraq is stricken and Baghdad loses one institution, unless its patron spends a Truce token. Then anyone may give Relief.",
@@ -195,7 +195,7 @@
    ops: [{op: gain, who: all, n: 2}, {op: owner_gain, cities: [timbuktu, cairo], n: 2}], museum: person/mansa-musa}
 - {id: c411, era: 4, kind: hardship, title: "The Black Death", year: "1347–1349",
    text: "Plague. Every player gives the Relief Fund 1 dinar for every 2 cities they hold; cities with a Hospital do not count. Then anyone may give Relief.",
-   fact: "Plague reached Alexandria in 1347 and Cairo, Damascus and Tunis in 1348. The historian Ibn Khaldun lost both his parents to it.",
+   fact: "Plague struck Alexandria in 1347 and Egypt in 1348. In Tunis in 1349 the historian Ibn Khaldun, aged seventeen, lost both his parents to it.",
    ops: [{op: plague, per: 2}, {op: relief_call}], museum: person/ibn-khaldun}
 - {id: c412, era: 4, kind: trade, title: "The Traveller of Tangier", year: "1325–1354",
    text: "Instead of rolling, you may move your pawn to any city or harbour. Every player draws a Quest.",
@@ -204,7 +204,7 @@
 
 - {id: c501, era: 5, kind: scholarship, title: "Ulugh Beg's Observatory", year: "1420s",
    text: "Every player who holds a Hospital and Observatory gains 1 Legacy. You may host a Luminary now for 1 dinar less.",
-   fact: "Ulugh Beg governed Samarkand from his teens and built an observatory there in the 1420s; its catalogue fixed the places of 1,018 stars.",
+   fact: "Ulugh Beg, Timur's grandson, ruled Samarkand for over thirty years and built an observatory there about 1420; its catalogue listed 1,018 stars.",
    ops: [{op: legacy, who: tier4plus_owner, n: 1}, {op: patron, who: active, discount: 1}], museum: person/ulugh-beg}
 - {id: c502, era: 5, kind: trade, title: "The Treasure Fleets", year: "1405–1433",
    text: "Every harbour pays its patron 2 dinars. You may charter Malacca now, wherever your pawn stands.",
@@ -212,7 +212,7 @@
    ops: [{op: per, who: all, what: harbour, n: 2, max: 8}, {op: found, cities: [malacca], discount: 0}], museum: person/zheng-he}
 - {id: c503, era: 5, kind: war, title: "Constantinople Becomes Istanbul", year: "1453",
    text: "You may charter Istanbul now, for 1 dinar less, wherever your pawn stands. If you decline, each other player in turn may charter it at full price.",
-   fact: "Sultan Mehmed II took Constantinople on 29 May 1453, aged twenty-one, and rebuilt it as his capital, resettling Muslims, Christians and Jews there.",
+   fact: "Mehmed II, born in 1432, took Constantinople on 29 May 1453, made it his capital and invited its fled residents to return.",
    ops: [{op: found, cities: [istanbul], discount: 1, pass_on: true}], museum: event/conquest-constantinople-857}
 - {id: c504, era: 5, kind: war, title: "The Fall of Granada", year: "1492",
    text: "War in al-Andalus. Every chartered city of al-Andalus is stricken unless its patron spends a Truce token. Then anyone may give Relief.",
@@ -240,44 +240,44 @@
    ops: [{op: found, cities: [agra], discount: 1}, {op: per, who: all, what: "regions:hind", n: 1, max: 3}], museum: event/battle-of-panipat-932}
 - {id: c510, era: 5, kind: architecture, title: "Sinan and the Süleymaniye", year: "1550–1557",
    text: "Every player may build one Grand Complex now for 2 dinars less.",
-   fact: "The architect Sinan built the Süleymaniye in Istanbul in 1550–1557 with its colleges, hospital, kitchens and baths around the mosque.",
+   fact: "Sinan built the Süleymaniye in Istanbul in 1550–1557, with madrasas, a hospital, a library and a public kitchen around the mosque.",
    ops: [{op: build, who: all, discount: 2, only_tier: 5}], museum: building/sulaymaniyya-mosque}
 - {id: c511, era: 5, kind: architecture, title: "A Tomb like a Garden", year: "1632–1653",
    text: "Every player who holds a Grand Complex gains 1 Legacy. The patron of Agra gains 1 Legacy.",
    fact: "Shah Jahan built the Taj Mahal at Agra from 1632 as the tomb of his wife Mumtaz Mahal; the work took about twenty years.",
    ops: [{op: legacy, who: tier5_owner, n: 1}, {op: owner_legacy, city: agra, n: 1}], museum: building/taj-mahal}
-- {id: c512, era: 5, kind: trade, title: "Coffee", year: "c. 1450–1555",
+- {id: c512, era: 5, kind: trade, title: "Coffee", year: "c. 1400–1554",
    text: "Every player takes 1 dinar for each Market they hold, up to 4.",
-   fact: "Coffee was drunk by Sufis in Yemen in the 1400s to stay awake for night prayers; coffeehouses reached Makkah, Cairo and, about 1555, Istanbul.",
+   fact: "From the late 1300s Sufis in Yemen drank coffee to stay awake for night devotions; coffeehouses spread to Makkah, Cairo and, in 1554, Istanbul.",
    ops: [{op: per, who: all, what: tier1plus, n: 1, max: 4}], museum: place/yemen}
 
 - {id: c601, era: 6, kind: invention, title: "A Press at Bulaq", year: "1820",
    text: "Every player draws a Quest.",
-   fact: "The government press at Bulaq in Cairo, set up about 1820 under Muhammad Ali, printed hundreds of Arabic and Turkish books in its first decades.",
+   fact: "Muhammad Ali Pasha founded a government printing press at Bulaq in Cairo in 1820; it opened in 1821 and printed its first book in 1822.",
    ops: [{op: quest, who: all}], museum: person/muhammad-ali-pasha}
-- {id: c602, era: 6, kind: war, title: "Empires from Overseas", year: "1830–1920",
+- {id: c602, era: 6, kind: war, title: "Empires from Overseas", year: "1800s–1900s",
    text: "Every player gives the Relief Fund 1 dinar for every 2 cities they hold. Then anyone may give Relief.",
-   fact: "Between 1830 and 1920 France, Britain, Russia, the Netherlands and Italy came to rule most Muslim-majority lands, from Algiers to Java.",
+   fact: "From about 1800 into the 1900s, European powers conquered, ruled or dominated most Muslim-majority lands.",
    ops: [{op: plague, per: 2, kind: war}, {op: relief_call}], museum: place/algiers}
 - {id: c603, era: 6, kind: trade, title: "The Suez Canal", year: "1869",
    text: "Every harbour pays its patron 2 dinars. The patrons of Alexandria and of Cairo take 1 dinar each.",
-   fact: "The Suez Canal opened in 1869, joining the Mediterranean to the Red Sea; many thousands of Egyptian labourers dug it.",
+   fact: "The Suez Canal opened on 16 November 1869, a waterway 164 kilometres long joining the Mediterranean to the Red Sea.",
    ops: [{op: per, who: all, what: harbour, n: 2, max: 8}, {op: owner_gain, cities: [alexandria, cairo], n: 1}], museum: place/suez-canal}
-- {id: c604, era: 6, kind: museum, title: "A Museum in Cairo", year: "1881–1903",
+- {id: c604, era: 6, kind: museum, title: "A Museum in Cairo", year: "1903",
    text: "Every player may give to the Museum now: 2 dinars for 1 Legacy.",
-   fact: "Cairo's Museum of Arab Art, founded in 1881 and given its own building in 1903, is today the Museum of Islamic Art.",
+   fact: "Cairo's Museum of Islamic Art has stood in its present building since 1903.",
    ops: [{op: museum_call, cost: 2}], museum: place/cairo}
 - {id: c605, era: 6, kind: trade, title: "The Hijaz Railway", year: "1900–1908",
    text: "Every player takes 2 dinars. You may move your pawn to Madinah now instead of rolling.",
    fact: "Paid for largely by gifts from Muslims around the world, the Hijaz Railway reached Madinah from Damascus in 1908.",
    ops: [{op: gain, who: all, n: 2}, {op: move, to: madinah}], museum: place/hijaz}
-- {id: c606, era: 6, kind: museum, title: "The Palace Opens its Gates", year: "1924",
+- {id: c606, era: 6, kind: museum, title: "The Palace Opens its Gates", year: "1923",
    text: "Every player takes 1 dinar, and 1 more for each Luminary they host.",
-   fact: "Topkapı Palace, home of the Ottoman sultans for four centuries, opened to the public as a museum in 1924.",
-   ops: [{op: gain, who: all, n: 1}, {op: per, who: all, what: patron, n: 1, max: 3}], museum: place/istanbul}
+   fact: "Topkapı Palace, the Ottoman sultans' residence for centuries, became state property in 1923 and was later opened as a museum.",
+   ops: [{op: gain, who: all, n: 1}, {op: per, who: all, what: patron, n: 1, max: 3}], museum: building/topkapi-palace}
 - {id: c607, era: 6, kind: diplomacy, title: "New Nations", year: "1945–1971",
    text: "Every player takes a Truce token and may rebuild one of their stricken cities, free.",
-   fact: "Between 1945 and 1971 most Muslim-majority countries, from Indonesia and Pakistan to Algeria and the Gulf states, became independent.",
+   fact: "Indonesia proclaimed independence in 1945; Pakistan followed in 1947, Algeria in 1962 and Bahrain in 1971, among the new nations of those decades.",
    ops: [{op: truce, who: all}, {op: rebuild_own_one}], museum: place/indonesia}
 - {id: c608, era: 6, kind: scholarship, title: "A School for Girls", year: "1911",
    text: "Every player draws a Quest. The player last on the Legacy track gains 1 Legacy.",

@@ -5,28 +5,28 @@
 relief:
   rule: "Earned by rebuilding another player's stricken city. Worth 1 Legacy."
   cards:
-    - {id: r01, title: "The Mansuri Hospital", fact: "The Mansuri hospital, opened in Cairo in 1284, treated men and women without charge and gave patients money on leaving so they could rest."}
-    - {id: r02, title: "The Hospital of Nur al-Din", fact: "The hospital founded in Damascus by Nur al-Din in 1154 trained physicians for centuries; its building is now a museum of medicine."}
-    - {id: r03, title: "Three Days' Welcome", fact: "Caravanserais on the Seljuk roads of Anatolia sheltered any traveller without charge for three days, with food, fodder and a bath."}
-    - {id: r04, title: "After the Earthquake", fact: "After a great earthquake wrecked much of Istanbul in 1509, Sultan Bayezid II set thousands of workers to rebuild the city."}
-    - {id: r05, title: "Houses for the Birds", fact: "Ottoman builders set small stone houses for birds into the walls of mosques and schools; some endowments paid to feed animals in winter."}
-    - {id: r06, title: "The Storks of Fez", fact: "In Fez, an endowment attached to the Sidi Frej hospital is said to have paid for the care of injured storks."}
-    - {id: r07, title: "Before the Festival", fact: "Zakat al-fitr is a gift, traditionally of staple food, made before the festival prayer at the end of Ramadan."}
-    - {id: r08, title: "The Table of Abraham", fact: "A hospice in Hebron served bread and lentils to every visitor, rich or poor; travellers described its table for centuries."}
-    - {id: r09, title: "Water for the Street", fact: "Endowed public fountains gave drinking water on the streets of Cairo, often with a children's school on the floor above."}
-    - {id: r10, title: "Wells on the Road", fact: "The pilgrim road from Kufa to Makkah had wells, reservoirs and rest stations about a day's march apart."}
-    - {id: r11, title: "The Public Kitchen", fact: "In Ottoman cities the public kitchen fed students, travellers and the poor each day from the income of an endowment."}
-    - {id: r12, title: "Even a Smile", fact: "Sadaqa is any freely given charity; a well-known hadith counts even a smile, or clearing harm from the road, as charity."}
+    - {id: r01, title: "The Mansuri Hospital", fact: "The Mansuri hospital, completed in Cairo in 1284 by Sultan Qalawun, taught medicine, held a large library and was long the Islamic world's most famous.", museum: invention/walid-bimaristan}
+    - {id: r02, title: "The Hospital of Nur al-Din", fact: "The hospital Nur al-Din founded in Damascus in 1154 is the oldest of its age still standing in its original form.", museum: invention/walid-bimaristan}
+    - {id: r03, title: "Three Days' Welcome", fact: "Caravanserais on Muslim trade roads gave travellers and their animals rooms, stables, an oratory and sometimes a bathhouse.", museum: invention/caravanserai-network}
+    - {id: r04, title: "After the Earthquake", fact: "After earthquakes ruined about a thousand houses and 109 mosques in Istanbul, Sultan Bayezid II set 15,000 workers to rebuild the city.", museum: event/earthquake-istanbul-bayezid}
+    - {id: r05, title: "Houses for the Birds", fact: "Ottoman builders set small stone houses for birds into the walls of mosques and schools; some endowments paid to feed animals in winter.", museum: invention/waqf}
+    - {id: r06, title: "The Hospital of Ibn Tulun", fact: "Ahmad ibn Tulun's hospital in Egypt, built about 872, kept each patient's clothes and money safe and supplied clothing, bedding, medicine and food.", museum: invention/ibn-tulun-bimaristan}
+    - {id: r07, title: "Before the Festival", fact: "Zakat al-fitr is a gift, traditionally of staple food, made before the festival prayer at the end of Ramadan.", museum: practice/zakat-al-fitr}
+    - {id: r08, title: "The Table of Abraham", fact: "Honouring the guest is a Muslim custom of long standing; tradition holds up Ibrahim (Abraham) as the example of feeding guests and hosting them well.", museum: concept/diyafa}
+    - {id: r09, title: "Water for the Street", fact: "Endowed public fountains gave drinking water on the streets of Cairo, often with a children's school on the floor above.", museum: concept/sabil-kuttab}
+    - {id: r10, title: "Wells on the Road", fact: "The pilgrim road from Kufa to Makkah had relay stations, with pools, wells and pulpits at each halt.", museum: journey/darb-zubayda}
+    - {id: r11, title: "The Public Kitchen", fact: "In Ottoman cities an endowment (waqf) paid for public kitchens that formed part of many mosque complexes, such as the Süleymaniye.", museum: invention/waqf}
+    - {id: r12, title: "Even a Smile", fact: "Sadaqa is any freely given charity; a well-known hadith counts even a smile, or clearing harm from the road, as charity.", museum: practice/sadaqa}
 
 pacts:
   rule: "On your turn, offer this card to another player. If they accept, lay it between you. Until the next Dawn neither of you pays the other hospitality, and each takes 1 dinar from the bank when the other builds. Then it returns to you."
   cards:
-    - {id: p01, title: "The Peace of Zuhab", fact: "The Treaty of Zuhab, 1639, ended a long war between the Ottoman and Safavid empires; the border it drew still largely divides Iraq from Iran."}
-    - {id: p02, title: "The Pact of Tudmir", fact: "The Treaty of Tudmir, 713, let the Visigothic lord Theodemir and his people keep their towns, churches and property for a yearly tribute."}
-    - {id: p03, title: "The Elephant and the Clock", fact: "Harun al-Rashid and Charlemagne exchanged embassies about 800; the caliph's gifts included an elephant and a water clock."}
-    - {id: p04, title: "The Peace of Ramla", fact: "The Treaty of Ramla, 1192, between Saladin and Richard I, left Jerusalem under Muslim rule and open to unarmed Christian pilgrims."}
-    - {id: p05, title: "The Truce of 1229", fact: "In 1229 al-Kamil and Frederick II settled the rule of Jerusalem for ten years by treaty, without a battle; both were criticised for it."}
-    - {id: p06, title: "The Merchants' Privileges", fact: "From the 1530s the Ottoman sultans granted trading privileges to French merchants, agreements renewed for more than two centuries."}
+    - {id: p01, title: "The Peace of Zuhab", fact: "The Treaty of Zuhab, 1639, ended the Ottoman–Safavid war of 1623–1639 and fixed the border between the two empires.", museum: place/shatt-al-arab}
+    - {id: p02, title: "The Pact of Tudmir", fact: "Tudmir, the Gothic lord of south-eastern Spain, saved his whole district by a treaty with the Muslims after a famous ruse.", museum: place/tudmir-kura}
+    - {id: p03, title: "Books for a Truce", fact: "It is told that al-Ma'mun, making a truce with the ruler of Cyprus, asked for the island's Greek library, and it was sent to him.", museum: event/cyprus-library-to-baghdad}
+    - {id: p04, title: "The Embassy to Seville", fact: "Around 1365 the historian Ibn Khaldun was sent from Granada to Seville to conclude a peace treaty with Pedro I of Castile.", museum: event/ibn-khaldun-embassy-seville-1365}
+    - {id: p05, title: "The Truce of 1229", fact: "In 1229 the Ayyubid sultan al-Kamil ceded Jerusalem to Emperor Frederick II for ten years by treaty; many Muslims protested.", museum: place/jerusalem}
+    - {id: p06, title: "The Merchants' Privileges", fact: "The first Franco-Ottoman Capitulations, agreed in 1535, gave French merchants free navigation, consular jurisdiction and freedom of worship.", museum: event/capitulations-941}
 
 # Solo play: the Curator is a paper opponent. After your turn, turn one Curator card and do what it says.
 # charter: the Curator charters, free, the first open, unchartered city in the listed regions (in route order).
