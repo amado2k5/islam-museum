@@ -1,6 +1,7 @@
 // Refreshes the "this day" cards to the viewer's own day (the HTML carries the build day), using the museum's converter.
 // Reads the small JSON index embedded in the page; no network, no model.
 import { civilToHijri } from "../../../scripts/hijri/convert";
+import { todayData } from "./today-data";
 
 interface DayItem { m: number; d: number; id: string; href: string; label: string; date: string }
 interface Payload { h: DayItem[]; g: DayItem[]; hm: string[]; gm: string[]; lang: string; t: { nearest: string; none: string; ah: string; ce: string; today: string } }
@@ -105,8 +106,11 @@ function render(root: HTMLElement, p: Payload) {
   });
 }
 
-for (const root of document.querySelectorAll<HTMLElement>("[data-today]")) {
-  const el = root.querySelector<HTMLScriptElement>("script[type='application/json']");
-  if (!el) continue;
-  try { render(root, JSON.parse(el.textContent || "{}")); } catch (e) { /* the build-day cards stay */ }
+// After the page has loaded, so the fetch does not compete with what the reader is waiting to see.
+const start = () => void todayData().then((payload: Payload) => {
+  for (const root of document.querySelectorAll<HTMLElement>("[data-today]")) render(root, payload);
+}).catch(() => { /* the build-day cards stay */ });
+if (document.querySelector("[data-today]")) {
+  if (document.readyState === "complete") start();
+  else addEventListener("load", start, { once: true });
 }

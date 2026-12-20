@@ -8,7 +8,7 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker A); Claude Code (OC
 ---
 
 ## Overview
-In [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] deals with what strengthens a report thought to be [[concept/al-hadith-al-gharib|solitary]]: if, after it was thought relatively solitary, someone is found who agrees with its narrator, that is corroboration (*mutaba'a*); if a text from another Companion resembling it is found, that is a supporting report (*shahid*); and the search for them is *i'tibar*. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}
+In *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] deals with what strengthens a report thought to be [[concept/al-hadith-al-gharib|solitary]]: if, after it was thought relatively solitary, someone is found who agrees with its narrator, that is corroboration (*mutaba'a*); if a text from another Companion resembling it is found, that is a supporting report (*shahid*); and the search for them is *i'tibar*. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}
 
 ## Corroboration and its degrees
 Corroboration has degrees: if it is for the narrator himself it is complete, and if it is for his teacher or someone higher it is partial; it serves to strengthen the report. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 69}

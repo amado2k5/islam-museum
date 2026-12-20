@@ -10,7 +10,7 @@ provenance:
   source: content/en/concept/asbab-al-tan-fi-al-rawi.md
 ---
 ## Vue d’ensemble
-Après les omissions dans la chaîne, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] aborde dans [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]] la seconde cause de rejet : la mise en cause du transmetteur, qui repose selon lui sur dix éléments, certains plus dommageables que d’autres ; cinq concernent la probité et cinq la précision. Il ne sépare volontairement pas les deux groupes, afin de les classer à partir du motif de rejet le plus grave. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
+Après les omissions dans la chaîne, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] aborde dans *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]* la seconde cause de rejet : la mise en cause du transmetteur, qui repose selon lui sur dix éléments, certains plus dommageables que d’autres ; cinq concernent la probité et cinq la précision. Il ne sépare volontairement pas les deux groupes, afin de les classer à partir du motif de rejet le plus grave. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## Les dix motifs
 Il les énumère dans cet ordre : {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}
@@ -29,6 +29,6 @@ Il les énumère dans cet ordre : {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85
 L’éditeur Nur al-Din 'Itr les répartit en deux groupes : la mise en cause de la probité couvre le mensonge, le soupçon de mensonge, la conduite pécheresse, l’innovation et le caractère inconnu ; celle de la précision couvre l’erreur grossière, l’inattention, la méprise, la contradiction des transmetteurs dignes de confiance et la mauvaise mémoire. Il explique qu’Ibn Hajar les a entrelacés pour descendre à partir du plus grave : c’est pourquoi l’erreur grossière vient immédiatement après le soupçon de mensonge, comme défaut tout aussi sérieux. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## Le premier : le récit fabriqué
-La mise en cause du transmetteur pour mensonge dans le hadith prophétique rend son récit [[concept/wad-al-hadith|fabriqué (*mawdu'*)]]. Pour Ibn Hajar, le verdict de fabrication repose sur une forte probabilité, non sur la certitude, puisqu’un menteur peut dire vrai ; les spécialistes du hadith disposent toutefois d’une faculté puissante pour le distinguer. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
+La mise en cause du transmetteur pour mensonge dans le hadith prophétique rend son récit [[concept/wad-al-hadith|fabriqué (mawdu')]]. Pour Ibn Hajar, le verdict de fabrication repose sur une forte probabilité, non sur la certitude, puisqu’un menteur peut dire vrai ; les spécialistes du hadith disposent toutefois d’une faculté puissante pour le distinguer. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
 
 Voir aussi [[concept/jarh-wa-tadil|jarh wa ta'dil]].

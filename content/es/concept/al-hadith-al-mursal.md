@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-hadith-al-mursal.md}
 ---
 ## Visión general
-El segundo tipo de caída en [[person/ibn-hajar-al-asqalani|*Nuzhat al-Nazar*]] de Ibn Hajar es la pérdida del eslabón al final de la cadena, después del Sucesor: este es el *mursal*. Su forma es un Sucesor, senior o junior, que dice: «El Mensajero de Dios dijo tal o tal», o «hizo tal y tal», o «tal y cual se hizo en su presencia». {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}
+El segundo tipo de caída en *[[person/ibn-hajar-al-asqalani|Nuzhat al-Nazar]]* de Ibn Hajar es la pérdida del eslabón al final de la cadena, después del Sucesor: este es el *mursal*. Su forma es un Sucesor, senior o junior, que dice: «El Mensajero de Dios dijo tal o tal», o «hizo tal y tal», o «tal y cual se hizo en su presencia». {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}
 
 ## Por qué cuenta entre los informes rechazados
 El *mursal* figura entre los informes rechazados porque se desconoce al narrador omitido. Podría ser un Compañero o un Sucesor; si es un Sucesor, podría ser débil o digno de confianza; si es digno de confianza, podría haberlo tomado de un Compañero o de otro Sucesor; y así las posibilidades se multiplican. En teoría son infinitas; en la práctica, por encuesta, alcanzan seis o siete, siendo los Sucesores más encontrados transmitiéndose entre sí. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}

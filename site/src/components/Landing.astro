@@ -407,4 +407,13 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
   <script src="../scripts/hijri-widget.ts"></script>
   <script src="../scripts/landing-random.ts"></script>
   <script src="../scripts/museum-sequence.ts"></script>
+  <!-- On a phone the faded background picture waits for the page to load, so it does not compete with the text for
+       the first paint. It is decoration only; without JavaScript it loads as before. -->
+  <style is:inline slot="head">
+    @media (max-width: 680px) { html.js:not([data-art-ready]) .museum-atmosphere-art { background-image: none !important; } }
+  </style>
+  <script>
+    const ready = () => document.documentElement.setAttribute("data-art-ready", "");
+    if (document.readyState === "complete") ready(); else addEventListener("load", ready, { once: true });
+  </script>
 </BaseLayout>

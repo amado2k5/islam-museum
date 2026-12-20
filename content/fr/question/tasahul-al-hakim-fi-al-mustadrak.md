@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## La question
-[[person/al-hakim-al-nisaburi|Al-Hakim]] décrivit son [[work/al-mustadrak-ala-al-sahihayn|*al-Mustadrak 'ala al-Sahihayn*]] comme un recueil de hadiths dont les narrateurs sont dignes de confiance, du type sur lequel les deux maîtres ou l'un d'eux comptaient, et il suivit chaque hadith par un verdict : selon leur condition, selon la condition de l'un d'eux, ou son en chaîne. {cite:mustadrak-haramayn-1997-v1 p. 40}
+[[person/al-hakim-al-nisaburi|Al-Hakim]] décrivit son *[[work/al-mustadrak-ala-al-sahihayn|al-Mustadrak 'ala al-Sahihayn]]* comme un recueil de hadiths dont les narrateurs sont dignes de confiance, du type sur lequel les deux maîtres ou l'un d'eux comptaient, et il suivit chaque hadith par un verdict : selon leur condition, selon la condition de l'un d'eux, ou son en chaîne. {cite:mustadrak-haramayn-1997-v1 p. 40}
 
 Les critiques des hadiths après lui ont reconnu qu'il était laxiste dans ces verdicts ; Muqbil al-Wadi'i va même jusqu'à dire que les érudits ne s'opposaient à rien en lui si ce n'est à sa laxité dans le *Mustadrak*. {cite:mustadrak-haramayn-1997-v1 p. 8} La question restait : lorsque seul al-Hakim déclare un hadith sonore, que doit-on en faire ?
 

@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-Zayd ibn Sa'na was one of the Jewish rabbis of Medina, known for the story of his conversion that [[person/al-hakim-al-nisaburi|al-Hakim]] gives in the Book of Knowing the Companions of the [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]], under the heading "The conversion of Zayd ibn Sa'na", with a chain going back to [[person/abdullah-ibn-salam|'Abd Allah ibn Salam]] (hadith 6547). {cite:mustadrak-ilmiyya-ata-v3 p. 700}
+Zayd ibn Sa'na was one of the Jewish rabbis of Medina, known for the story of his conversion that [[person/al-hakim-al-nisaburi|al-Hakim]] gives in the Book of Knowing the Companions of the *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*, under the heading "The conversion of Zayd ibn Sa'na", with a chain going back to [[person/abdullah-ibn-salam|'Abd Allah ibn Salam]] (hadith 6547). {cite:mustadrak-ilmiyya-ata-v3 p. 700}
 
 ## His conversion, as the Mustadrak tells it
 The report says that Zayd recognised in the Prophet's face every sign of prophethood except two he had not yet tested: that his forbearance would outrun the rashness of anyone rash with him, and that the more roughly he was treated the more forbearing he would become. So he sought dealings with him to find out. {cite:mustadrak-ilmiyya-ata-v3 p. 700}

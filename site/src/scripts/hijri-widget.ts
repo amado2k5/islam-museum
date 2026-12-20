@@ -4,17 +4,18 @@
 // and on the canonical Time Machine page (/[lang]/time-machine/) alike, so a copied link reopens the same result.
 // An absent or malformed parameter leaves the page exactly as it was: no lookup runs and nothing is shown.
 import { civilToHijri } from "../../../scripts/hijri/convert";
+import { todayData } from "./today-data";
 
 const form = document.querySelector<HTMLFormElement>("[data-hijri-widget]");
 const out = document.getElementById("hresult");
-const todayEl = document.querySelector<HTMLElement>("[data-today] script[type='application/json']");
 if (form && out) {
-  const payload = (() => { try { return JSON.parse(todayEl?.textContent || "{}"); } catch { return {}; } })();
   const lang = document.documentElement.lang;
-  const T = payload.t ?? {};
   const input = form.querySelector<HTMLInputElement>("input[name=d]");
-  const run = (v: string) => {
+  const run = async (v: string) => {
     try {
+      // without the day's events the date is still converted
+      const payload = await todayData().catch(() => ({}));
+      const T = payload.t ?? {};
       const [y, m, d] = v.split("-").map(Number);
       const h = civilToHijri("gregorian", { y, m, d }).date;
       const gTxt = `${d} ${payload.gm?.[m - 1] ?? m} ${y}${lang === "en" ? "" : ` ${T.ce ?? ""}`}`;

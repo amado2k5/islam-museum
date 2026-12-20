@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/qubath-ibn-ashyam.md}
 ---
 ## Visión general
-Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, según la línea de Ibn Shihab que [[person/al-hakim-al-nisaburi|al-Hakim]] cita en el Libro de Conocer a los Compañeros del [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]]. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
+Qubath ibn Ashyam ibn 'Amir ibn al-Mulawwah ibn Ya'mar ibn 'Awf ibn Ka'b ibn 'Amir ibn Layth, según la línea de Ibn Shihab que [[person/al-hakim-al-nisaburi|al-Hakim]] cita en el Libro de Conocer a los Compañeros del *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}
 
 ## "El Mensajero de Dios es más grande que yo, y yo soy mayor que él"
 Abu al-Huwayrith relata que oyó [[person/abd-al-malik-ibn-marwan|a 'Abd al-Malik ibn Marwan]] preguntar a Qubath: «¿Eres mayor (*akbar*), o el Mensajero de Dios?» Él respondió: "El Mensajero de Dios es mayor que yo, y yo soy mayor que él. El Mensajero de Dios nació en el [[event/year-of-the-elephant-and-birth|Año del Elefante]] y recibió la profecía al cabo de cuarenta años después del Elefante." Al-Dhahabi lo pasa por alto sin comentario en las *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 724}

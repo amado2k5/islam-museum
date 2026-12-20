@@ -87,6 +87,12 @@ export class Neo4jHttp {
       const values: unknown[][] = json.data.values ?? [];
       return { fields, values, rows: values.map((v) => Object.fromEntries(fields.map((f, i) => [f, v[i]]))) };
     }
-    throw last instanceof Error ? last : new Neo4jError("neo4j: the request failed");
+    if (last instanceof Neo4jError) throw last;
+    // fetch reports every network failure as "fetch failed". Say what it means here, without printing the host (a secret).
+    const code = (last as { cause?: { code?: unknown } } | undefined)?.cause?.code;
+    throw new Neo4jError(
+      `neo4j: could not reach the instance (${typeof code === "string" ? code : (last as Error | undefined)?.message ?? "no answer"}). ` +
+      "A paused AuraDB instance does this: resume it in the Aura console, then run the sync again (docs/engineering/107, section 11).",
+    );
   }
 }

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## La pregunta
-[[person/al-hakim-al-nisaburi|Al-Hakim]] describió su [[work/al-mustadrak-ala-al-sahihayn|*al-Mustadrak 'ala al-Sahihayn*]] como una colección de hadices cuyos narradores son dignos de confianza, del tipo en el que confiaban los dos maestros o uno de ellos, y seguía cada hadiz con un veredicto: según su condición, según la condición de uno de ellos, o sano encadenado. {cite:mustadrak-haramayn-1997-v1 p. 40}
+[[person/al-hakim-al-nisaburi|Al-Hakim]] describió su *[[work/al-mustadrak-ala-al-sahihayn|al-Mustadrak 'ala al-Sahihayn]]* como una colección de hadices cuyos narradores son dignos de confianza, del tipo en el que confiaban los dos maestros o uno de ellos, y seguía cada hadiz con un veredicto: según su condición, según la condición de uno de ellos, o sano encadenado. {cite:mustadrak-haramayn-1997-v1 p. 40}
 
 Los críticos del hadiz después de él coincidieron en que fue laxo en estos veredictos; Muqbil al-Wadi'i llega incluso a decir que los eruditos no objetaban nada en él salvo su laxitud en el *Mustadrak*. {cite:mustadrak-haramayn-1997-v1 p. 8} La pregunta permanecía: cuando solo al-Hakim pronuncia un sonido de hadiz, ¿qué se hace con él?
 

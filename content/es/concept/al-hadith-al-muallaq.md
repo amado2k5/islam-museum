@@ -8,12 +8,12 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-En [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] clasifica los informes rechazados por causa del rechazo: o bien algo ha caído de la cadena, o bien un narrador es cuestionado por su integridad religiosa o su precisión. Una caída puede estar al principio de la cadena por obra del compilador, al final después del Sucesor o en otro lugar; la primera es el informe suspendido (*mu'allaq*), ya sea que falte un narrador o haya más. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
+En *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] clasifica los informes rechazados por causa del rechazo: o bien algo ha caído de la cadena, o bien un narrador es cuestionado por su integridad religiosa o su precisión. Una caída puede estar al principio de la cadena por obra del compilador, al final después del Sucesor o en otro lugar; la primera es el informe suspendido (*mu'allaq*), ya sea que falte un narrador o haya más. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
 
 ## Sus formas
 Las formas del informe suspendido incluyen eliminar toda la cadena y decir, por ejemplo, "El Mensajero de Dios dijo..."; eliminar todos excepto el Compañero, o todos excepto el Sucesor y el Compañero; y eliminar al propio informante del compilador y atribuir el informe al que está por encima de él. Si ese también fue maestro del compilador, no hay desacuerdo sobre si todavía se llama suspensión; La postura de Ibn Hajar es distinguir: si se sabe, por declaración explícita o por estudio de su práctica, que el compilador oculta, se juzga ocultación (*tadlis*), y en caso contrario suspensión. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76-77}
 
-Entre el informe suspendido y el [[concept/al-hadith-al-muadal|oculto (*mu'dal*)]] existe una superposición parcial: se reúnen donde faltan dos o más al principio, y el informe suspendido por sí solo se define como una omisión del compilador al inicio de la cadena. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
+Entre el informe suspendido y el [[concept/al-hadith-al-muadal|oculto (mu'dal)]] existe una superposición parcial: se reúnen donde faltan dos o más al principio, y el informe suspendido por sí solo se define como una omisión del compilador al inicio de la cadena. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
 
 ## Su situación
 La suspensión figura entre los informes rechazados porque los narradores omitidos son desconocidos; pero un informe suspendido puede considerarse sólido si resulta, por otra vía, que se le nombra. Si el compilador dice «todos los que omito son dignos de confianza», esto entra en la categoría de avalar por narradores sin nombre, que la mayoría no acepta hasta que se nombra al narrador. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 77}

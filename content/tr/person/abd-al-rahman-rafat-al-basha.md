@@ -6,7 +6,7 @@ translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not
 provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/abd-al-rahman-rafat-al-basha.md" }
 ---
 ## Özet
-Dr. Abdurrahman Rifat el-Başa, Beyrut'ta Dâru'n-Nefâis tarafından 1412 H./1992 M. yılında ilk baskısı yapılan [[work/suwar-min-hayat-al-sahaba|*Suveru min Hayâti's-Sahâbe*]] adlı eserin yazarıdır. {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
+Dr. Abdurrahman Rifat el-Başa, Beyrut'ta Dâru'n-Nefâis tarafından 1412 H./1992 M. yılında ilk baskısı yapılan *[[work/suwar-min-hayat-al-sahaba|Suveru min Hayâti's-Sahâbe]]* adlı eserin yazarıdır. {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
 
 ## Küçük okurlar için
 Sahabe kıssalarını sade ve güzel bir dille anlatan bir yazar.

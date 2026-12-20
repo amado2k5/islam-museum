@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sad-al-qaraz.md}
 ---
 ## Visión general
-Sa'd al-Qaraz, conocido como el mu'adhdhin del Mensajero de Dios, aparece en el Libro de Conocer a los Compañeros del [[person/al-hakim-al-nisaburi|*Mustadrak*]] de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]] a través de su nieto 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, por parte de su padre, por parte de su abuelo. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
+Sa'd al-Qaraz, conocido como el mu'adhdhin del Mensajero de Dios, aparece en el Libro de Conocer a los Compañeros del *[[person/al-hakim-al-nisaburi|Mustadrak]]* de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]] a través de su nieto 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, por parte de su padre, por parte de su abuelo. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
 
 ## Lo que relata sobre el llamado a la oración y las festividades
 Relata que el Profeta le dijo [[person/bilal-ibn-rabah|a Bilal]] que se tapara los oídos con los dedos porque eso llevaba su voz más lejos; que el llamado de Bilal era en pares y su iqama en frases solas, con "la oración ha comenzado" dicho una vez; y que los viernes, en tiempo del Profeta, pronunciaba el llamado cuando la sombra tenía el ancho de una correa de sandalia. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
