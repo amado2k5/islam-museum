@@ -1,0 +1,65 @@
+# Caravan of Empires — the small decks: Relief (12), Pact (6), Curator (12), Reference (6), Mode (2).
+# Era cards (6), House cards (6), Charter cards (31) and Honoured City cards (3) are generated from core.yaml
+# and charters.yaml. Deck total: 72 + 36 + 24 + 31 + 6 + 12 + 6 + 6 + 6 + 3 + 2 + 12 = 216 cards (12 sheets of 18).
+
+relief:
+  rule: "Earned by rebuilding another player's stricken city. Worth 1 Legacy."
+  cards:
+    - {id: r01, title: "The Mansuri Hospital", fact: "The Mansuri hospital, completed in Cairo in 1284 by Sultan Qalawun, taught medicine, held a large library and was long the Islamic world's most famous.", museum: invention/walid-bimaristan}
+    - {id: r02, title: "The Hospital of Nur al-Din", fact: "The hospital Nur al-Din founded in Damascus in 1154 is the oldest of its age still standing in its original form.", museum: invention/walid-bimaristan}
+    - {id: r03, title: "Three Days' Welcome", fact: "Caravanserais on Muslim trade roads gave travellers and their animals rooms, stables, an oratory and sometimes a bathhouse.", museum: invention/caravanserai-network}
+    - {id: r04, title: "After the Earthquake", fact: "After earthquakes ruined about a thousand houses and 109 mosques in Istanbul, Sultan Bayezid II set 15,000 workers to rebuild the city.", museum: event/earthquake-istanbul-bayezid}
+    - {id: r05, title: "Houses for the Birds", fact: "Ottoman builders set small stone houses for birds into the walls of mosques and schools; some endowments paid to feed animals in winter.", museum: invention/waqf}
+    - {id: r06, title: "The Hospital of Ibn Tulun", fact: "Ahmad ibn Tulun's hospital in Egypt, built about 872, kept each patient's clothes and money safe and supplied clothing, bedding, medicine and food.", museum: invention/ibn-tulun-bimaristan}
+    - {id: r07, title: "Before the Festival", fact: "Zakat al-fitr is a gift, traditionally of staple food, made before the festival prayer at the end of Ramadan.", museum: practice/zakat-al-fitr}
+    - {id: r08, title: "The Table of Abraham", fact: "Honouring the guest is a Muslim custom of long standing; tradition holds up Ibrahim (Abraham) as the example of feeding guests and hosting them well.", museum: concept/diyafa}
+    - {id: r09, title: "Water for the Street", fact: "Endowed public fountains gave drinking water on the streets of Cairo, often with a children's school on the floor above.", museum: concept/sabil-kuttab}
+    - {id: r10, title: "Wells on the Road", fact: "The pilgrim road from Kufa to Makkah had relay stations, with pools, wells and pulpits at each halt.", museum: journey/darb-zubayda}
+    - {id: r11, title: "The Public Kitchen", fact: "In Ottoman cities an endowment (waqf) paid for public kitchens that formed part of many mosque complexes, such as the Süleymaniye.", museum: invention/waqf}
+    - {id: r12, title: "Even a Smile", fact: "Sadaqa is any freely given charity; a well-known hadith counts even a smile, or clearing harm from the road, as charity.", museum: practice/sadaqa}
+
+pacts:
+  rule: "On your turn, offer this card to another player. If they accept, lay it between you. Until the next Dawn neither of you pays the other hospitality, and each takes 1 dinar from the bank when the other builds. Then it returns to you."
+  cards:
+    - {id: p01, title: "The Peace of Zuhab", fact: "The Treaty of Zuhab, 1639, ended the Ottoman–Safavid war of 1623–1639 and fixed the border between the two empires.", museum: place/shatt-al-arab}
+    - {id: p02, title: "The Pact of Tudmir", fact: "Tudmir, the Gothic lord of south-eastern Spain, saved his whole district by a treaty with the Muslims after a famous ruse.", museum: place/tudmir-kura}
+    - {id: p03, title: "Books for a Truce", fact: "It is told that al-Ma'mun, making a truce with the ruler of Cyprus, asked for the island's Greek library, and it was sent to him.", museum: event/cyprus-library-to-baghdad}
+    - {id: p04, title: "The Embassy to Seville", fact: "Around 1365 the historian Ibn Khaldun was sent from Granada to Seville to conclude a peace treaty with Pedro I of Castile.", museum: event/ibn-khaldun-embassy-seville-1365}
+    - {id: p05, title: "The Truce of 1229", fact: "In 1229 the Ayyubid sultan al-Kamil ceded Jerusalem to Emperor Frederick II for ten years by treaty; many Muslims protested.", museum: place/jerusalem}
+    - {id: p06, title: "The Merchants' Privileges", fact: "The first Franco-Ottoman Capitulations, agreed in 1535, gave French merchants free navigation, consular jurisdiction and freedom of worship.", museum: event/capitulations-941}
+
+# Solo play: the Curator is a paper opponent. After your turn, turn one Curator card and do what it says.
+# charter: the Curator charters, free, the first open, unchartered city in the listed regions (in route order).
+#          If there is none, it builds instead. build: one tier in its lowest city (if the era allows).
+# gather: the Curator scores this many Legacy. The Curator's cities charge you hospitality, paid to the bank.
+curator:
+  rule: "After each of your turns, turn Curator cards as your level says. When the deck runs out, shuffle it again."
+  levels:
+    apprentice: {cards: 1, bonus: 1, head: 0, text: "Turn one card each turn. Every card also scores the Curator 1 Legacy."}
+    curator: {cards: 2, bonus: 0, head: 0, text: "Turn two cards each turn."}
+    grand: {cards: 2, bonus: 0, head: 12, text: "Turn two cards each turn. The Curator starts with 12 Legacy."}
+  cards:
+    - {id: k01, title: "The Curator Looks West", act: charter, regions: [sham, anatolia, maghrib], gather: 0}
+    - {id: k02, title: "The Curator Looks East", act: charter, regions: [iraq, persia, transoxiana], gather: 0}
+    - {id: k03, title: "The Curator Sails South", act: charter, regions: [egypt, sahel, hind], gather: 0}
+    - {id: k04, title: "The Curator Crosses the Strait", act: charter, regions: [andalus, maghrib, egypt], gather: 0}
+    - {id: k05, title: "The Curator Follows the Silk Road", act: charter, regions: [transoxiana, hind, persia], gather: 0}
+    - {id: k06, title: "The Curator Builds", act: build, regions: [], gather: 0}
+    - {id: k07, title: "The Curator Builds Again", act: build, regions: [], gather: 0}
+    - {id: k08, title: "The Curator Raises a Dome", act: build, regions: [], gather: 1}
+    - {id: k09, title: "The Curator Opens a Gallery", act: build, regions: [], gather: 1}
+    - {id: k10, title: "The Curator Hosts a Scholar", act: gather, regions: [], gather: 2}
+    - {id: k11, title: "The Curator Finds a Manuscript", act: gather, regions: [], gather: 2}
+    - {id: k12, title: "The Curator Rests", act: rest, regions: [], gather: 0}
+
+reference:
+  - {id: f01, title: "Your Turn", lines: ["1. Chronicle: turn the top card and do what it says.", "2. Travel: roll two dice. Move by either die, or by both together.", "3. Arrive: act where you stop.", "4. Build: one institution in any of your cities, one per city. It costs 1 dinar less where your pawn stands.", "Any time on your turn: score Quests, rebuild, give Relief, trade.", "Doubles are a Fair Wind: move by one die and act, then by the other and act again."]}
+  - {id: f02, title: "Where You Stop", lines: ["Open city, no patron: you may charter it. If you pass, the others may.", "City not yet open: take 1 dinar.", "Your own city: take 1 dinar. With a Library and Madrasa, you may host a Luminary.", "Another player's city: give the host 1 dinar, 2 if they hold its Seal. The bank adds 1 for each institution.", "Oasis: a Quest and 1 dinar.", "Court: you may host a Luminary.", "Harbour: as a city; sail on for 1 dinar.", "Hazard: roll a die. 1 or 2, lose 2 dinars. 5 or 6, gain 2."]}
+  - {id: f03, title: "Institutions", lines: ["Market: 2 dinars, +1 Legacy (from Era I)", "Caravanserai: 3 dinars, +1 Legacy (from Era II)", "Library and Madrasa: 4 dinars, +2 Legacy (from Era III)", "Hospital and Observatory: 5 dinars, +2 Legacy (from Era IV)", "Grand Complex: 6 dinars, +3 Legacy (from Era V)", "Build them in this order."]}
+  - {id: f04, title: "Dawn of an Era", lines: ["1. The Relief Fund goes to whoever is last on the Legacy track.", "2. Everyone takes 2 dinars, plus 1 for each institution and each harbour they hold. Stricken cities pay nothing.", "3. Pacts end. Truce tokens stay.", "4. Whoever is last on the Legacy track becomes Caravan Leader and takes the next turn.", "5. Turn the new Era card: its cities open, its institution unlocks, its law begins."]}
+  - {id: f05, title: "Hard Times", lines: ["A stricken city earns nothing and cannot be built on.", "A Truce token, spent at once, protects one of your cities from war.", "Rebuild your own stricken city for 2 dinars.", "Give Relief: rebuild another player's city for 2 dinars and take a Relief card, worth 1 Legacy.", "Cannot pay? Pay what you have; the rest is forgiven. Nobody is ever out of the game."]}
+  - {id: f06, title: "Final Legacy", lines: ["Your place on the Legacy track", "+ each Seal: 3 with two cities of its region, 5 with all three", "+ each Luminary: as printed", "+ different wings among your scored Quests: three wings 1, five wings 3, seven wings 6, all nine wings 10", "+ 1 for every 5 dinars", "Ties: most wings, then most dinars."]}
+
+modes:
+  - {id: m01, title: "Sprint and Grand Caliphate", lines: ["Sprint: one round in each era with 4 to 6 players, two rounds with 2 or 3. Start with 4 extra dinars. Every city opens one era early.", "Grand Caliphate: three rounds in each era with 4 to 6 players, four with 3, six with 2. When an era's twelve Chronicle cards run out, the remaining turns are quiet: no card is turned."]}
+  - {id: m02, title: "Teams, Classroom and Solo", lines: ["Team Houses (4 or 6 players): partners sit opposite, never pay each other hospitality, and add their Legacy together.", "Classroom: read each fact aloud. A player who can retell the fact from the turn before takes 1 dinar.", "Solo: play against the Curator deck at Apprentice, Curator or Grand Curator level."]}

@@ -1,0 +1,49 @@
+# Caravan of Empires — the fact printed on each Charter card (27 cities, 4 harbours)
+# and on the three Honoured City cards. Prices, regions and eras live in core.yaml.
+# Every fact is 25 words or fewer. museum ids are in core.yaml.
+
+cities:
+  damascus:   "Damascus has been lived in for thousands of years; its Umayyad Mosque, finished in 715, stands where a temple and then a church once stood."
+  aleppo:     "Aleppo's citadel still stands on a rocky height at the city's heart, one of the strongest defensive positions in northern Syria."
+  konya:      "Konya was the capital of the Seljuk sultans of Rum; the poet Jalal al-Din Rumi lived there and was buried there in 1273."
+  bursa:      "Bursa became the first Ottoman capital in 1326; its Grand Mosque, built by Bayezid I in 1396–1399, has a many-domed prayer hall."
+  istanbul:   "Istanbul was the Ottoman capital from 1453; Sinan's Süleymaniye, finished in 1557, rises on a hill above the Golden Horn."
+  kairouan:   "The Great Mosque of Kairouan, traditionally founded by Uqba ibn Nafi in 670, has a square three-level minaret about 31.5 metres high."
+  fez:        "Fez dates from the Idrisid era around 800; its Qarawiyyin, founded about 859, is described as the oldest continuously operating university in the world."
+  marrakesh:  "The Almoravids founded Marrakesh about 1070; its Almohad Kutubiyya Mosque was built in the twelfth century."
+  cordoba:    "The Great Mosque of Córdoba, begun by Abd al-Rahman I in the 780s, was enlarged by later rulers into a forest of columns."
+  seville:    "Seville was a capital of the Almohads; its Giralda is counted among the most beautiful minarets in the Islamic world."
+  granada:    "The Nasrid rulers built the Alhambra, a palace-city on a hill above Granada, from 1238, adding to it through the thirteenth and fourteenth centuries."
+  timbuktu:   "Timbuktu grew rich where the Sahara meets the Niger; its mud-brick Sankore mosque was the heart of a city of scholars."
+  kano:       "Kano, a walled Hausa city of dyers in northern Nigeria, is among the oldest centres of Islam in the Hausa lands."
+  alexandria: "Alexandria's ancient lighthouse, the Pharos, still stood after the Arab conquests; al-Balawi described it in 1165 before earthquakes destroyed it."
+  cairo:      "Cairo was founded by the Fatimids in 969 beside the older town of Fustat, and is home to al-Azhar."
+  baghdad:    "Baghdad's Mustansiriyya college taught the four Sunni schools of law under one roof and had a clock at its entrance."
+  kufa:       "Kufa, founded about 638, gave its name to Kufic, the angular script of many early Qur'an manuscripts."
+  basra:      "Basra, founded in the 630s as a military camp, became Iraq's old port and a cradle of Arabic grammar; its Mirbad was a market square."
+  shiraz:     "Shiraz, a city of Persian poetry, has an Atiq Jameh (Friday) mosque dating from 894, the city's oldest."
+  isfahan:    "Isfahan was a Seljuk capital under Tughril Beg and Malikshah, and later the Safavid capital that Shah Abbas replanned around the Maydan."
+  nishapur:   "Nishapur was one of the great cities of Khurasan, home of the hadith scholar Muslim and of the mathematician and poet Umar Khayyam."
+  bukhara:    "Bukhara, a Silk Road oasis city and centre of learning, fell to Genghis Khan in 1220; its Kalan mosque was rebuilt in 1514."
+  samarkand:  "After about 1369 Timur made Samarkand his capital; it gained the Shah-i Zinda, Bibi Khanum, the Gur-i Mir and Ulugh Beg's madrasa and observatory."
+  herat:      "Herat, a Timurid capital, reached its height in the 1400s in poetry and the arts of the book; Queen Gawhar Shad built a complex there."
+  lahore:     "Lahore's Badshahi Mosque, finished in 1673 under Aurangzeb, is the largest mosque on the Indian subcontinent."
+  delhi:      "In Delhi, Qutb al-Din Aybak built a mosque in 1192; the Quwwat al-Islam mosque and the Qutb Minar mark the start of Islamic rule there."
+  agra:       "Agra was a Mughal capital; some twenty thousand workers are said to have built the Taj Mahal there between 1632 and 1653."
+
+harbours:
+  tunis:   "The Zaytuna Mosque of Tunis, with a construction inscription of 864–865, has been a centre of higher learning since the early eighth century."
+  aden:    "Aden, ringed by mountain and entered through a gate cut in the rock, was called the vestibule of China by al-Muqaddasi."
+  kilwa:   "Kilwa, a Swahili island city off East Africa, was a medieval centre of the gold trade; Ibn Battuta called it a great coastal city."
+  malacca: "The Sultanate of Malacca, a trading port on the Straits, was a centre for the spread of Islam in Southeast Asia in the fifteenth century."
+
+honoured:
+  makkah:
+    rule: "Never chartered, never built upon. Every caravan that passes or stops here takes 3 dinars. Pawns rest on the road beside it."
+    fact: "Makkah is the birthplace of the Prophet Muhammad and home of the Kaaba, toward which Muslims everywhere turn in prayer."
+  madinah:
+    rule: "Never chartered, never built upon. Stop here and draw a Quest."
+    fact: "Madinah is the city to which the Prophet Muhammad emigrated in 622; Muslims count it the second holiest sanctuary in Islam."
+  jerusalem:
+    rule: "Never chartered, never built upon. Stop here and take a Truce token."
+    fact: "In Islamic tradition Jerusalem, with its al-Aqsa compound, was the first direction of prayer and is counted the third holiest sanctuary in Islam."
