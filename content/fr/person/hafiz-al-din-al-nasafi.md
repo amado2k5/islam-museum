@@ -16,11 +16,11 @@ Parmi ses maîtres figuraient Shams al-A'imma Muhammad ibn 'Abd al-Sattar al-Kar
 Le maître des hadiths 'Abd al-Qadir al-Qurashi écrivit dans *al-Jawahir al-Mudiyya* : « l'un des ascètes ultérieurs, auteur d'ouvrages utiles sur le droit et la théorie du droit ». [[person/ibn-hajar-al-asqalani|Ibn Hajar]] le qualifia dans *al-Durar al-Kamina* d'« homme le plus érudit du monde ». Yusuf ibn Taghri Birdi écrivit dans *al-Manhal al-Safi* : « l'un des érudits ascètes et auteur d'ouvrages utiles sur le droit, la théorie juridique et l'arabe ; il étudia avec plusieurs érudits éminents jusqu'à exceller en droit, en théorie juridique, en arabe et en lexicographie. » {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11-12}
 
 ## Œuvres
-- [[work/madarik-al-tanzil|*Madarik al-Tanzil wa-Haqa'iq al-Ta'wil*]], son commentaire du Coran.
+- *[[work/madarik-al-tanzil|Madarik al-Tanzil wa-Haqa'iq al-Ta'wil]]*, son commentaire du Coran.
 - *'Umdat al-'Aqa'id*, sur la théologie.
 - *Al-Kafi fi Sharh al-Wafi*, texte et commentaire à la fois de sa propre œuvre, sur le droit hanafite.
 - *Al-Mustasfa* et son abrégé *al-Musaffa*, commentaires sur le poème didactique d'Abu Hafs al-Nasafi sur le désaccord juridique.
 - Un commentaire sur *al-Nafi'* d'Abu al-Qasim Muhammad ibn Yusuf al-Husayni al-Samarqandi.
-- [[work/kanz-al-daqaiq-nasafi|*Kanz al-Daqa'iq*]], sur le droit.
+- *[[work/kanz-al-daqaiq-nasafi|Kanz al-Daqa'iq]]*, sur le droit.
 - *Fada'il al-A'mal*.
 - *Manar al-Anwar*, sur la théorie juridique et son commentaire *Kashf al-Asrar*. {cite:tafsir-nasafi-tahqiq-2018-v1 p. 12}

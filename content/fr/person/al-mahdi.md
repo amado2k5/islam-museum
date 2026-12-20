@@ -57,7 +57,7 @@ Muhammad ibn Abd Allah al-Mansur al-Mahdi, troisième calife abbasside et fils d
 - **Griefs :** Sallam, sa mawla {cite:tarikh-khalifa-umari-1985 p. 442}
 - **Sceau :** Khalid ibn Yazid ibn Abd Allah ibn Mawhab al-Hamdani (décédé) ; puis [[person/ali-ibn-yaqtin|Ali ibn Yaqtin]] {cite:tarikh-khalifa-umari-1985 p. 443}
 - **Garde :** Muhriz Abu al-Qasim ; puis Abu al-Abbas al-Tusi ; puis Abd Allah ibn Abi al-Abbas al-Tusi {cite:tarikh-khalifa-umari-1985 p. 443}
-- **Chambellan : [[person/al-rabi-ibn-yunus|** al-Rabi', sa mawla]] ; puis al-Hasan ibn al-Rabi' {cite:tarikh-khalifa-umari-1985 p. 443}
+- **Chambellan : [[person/al-rabi-ibn-yunus| al-Rabi', sa mawla]] ; puis al-Hasan ibn al-Rabi' {cite:tarikh-khalifa-umari-1985 p. 443}
 
 ## Zimam central : mise en service, pas inventation de comptes
 Nahide Bozkurt attribue la supervision comptable en 162AH/779 et la connexion des bureaux zimam provinciaux à a168AH/784–85centre à al-Mahdi {cite:tdv-mehdi-bozkurt p.377–379}. Duri rend l'étape antérieure 162AH/778–79, puis décrit les comptes courants du zimam al-azimma central, la supervision du travail et la coordination entre un bureau, le vizir ou d'autres bureaux {cite:tdv-divan-duri Abbasid administration}. Le rendu CE de chaque source est conservé ; aucun nouveau jour ni nouveau mois n'est extrait. Son rôle dans la [[invention/al-mahdi-zimam-oversight|supervision du zimam central]] est la mise en charge institutionnelle, non l'invention de la comptabilité ni la paternité isolée d'un manuel d'exploitation. Les fonctions nommées n'établissent ni indépendance politique ni succès mesuré dans l'élimination de la corruption.

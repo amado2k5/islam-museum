@@ -12,7 +12,7 @@ provenance:
   source: content/en/concept/al-hadith-al-mursal.md
 ---
 ## Vue d’ensemble
-Pour [[person/ibn-hajar-al-asqalani|Ibn Hajar]], dans la [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], le deuxième type de lacune est la perte d’un maillon à la fin de la chaîne, après le Successeur : c’est le *mursal*. Un Successeur, ancien ou plus jeune, rapporte alors ce que le Messager de Dieu a dit, ce qu’il a fait ou ce qui a été fait en sa présence. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}
+Pour [[person/ibn-hajar-al-asqalani|Ibn Hajar]], dans la *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, le deuxième type de lacune est la perte d’un maillon à la fin de la chaîne, après le Successeur : c’est le *mursal*. Un Successeur, ancien ou plus jeune, rapporte alors ce que le Messager de Dieu a dit, ce qu’il a fait ou ce qui a été fait en sa présence. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}
 
 ## Pourquoi il compte parmi les récits rejetés
 Le *mursal* est classé parmi les récits rejetés parce qu’on ignore l’identité du transmetteur omis. C’était peut-être un Compagnon ou un Successeur. Si c’était un Successeur, il pouvait être faible ou fiable ; s’il était fiable, il pouvait tenir le récit d’un Compagnon ou d’un autre Successeur. Les possibilités se multiplient ainsi. En théorie, elles sont sans fin ; en pratique, d’après les cas relevés, on arrive à six ou sept, le maximum observé de Successeurs transmettant les uns d’après les autres. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 78}

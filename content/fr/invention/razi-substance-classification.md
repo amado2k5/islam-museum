@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 ## Résumé
 
-[[person/al-razi-abu-bakr|Le *Livre des Secrets* d'Abu Bakr al-Razi]] pose un problème pratique : comment les noms de matériaux, d'instruments et d'activités peuvent-ils devenir des connaissances récupérables ? Son ouverture annonce les matériaux, puis les instruments, puis les opérations ; les matériaux terreux reçoivent six classes imbriquées {cite:razi-asrar-danishpazhuh-1964 p.2}. La contribution est un manuel organisé et une classification, et non une invention de la matière ou de toute la chimie. Ferrario le lit comme un guide pratique doté d'un principe d'organisation distinctif, et non simplement comme une longue liste de noms {cite:ferrario-razi-pseudorazi-2024 pp.27–29}.
+[[person/al-razi-abu-bakr|Le Livre des Secrets d'Abu Bakr al-Razi]] pose un problème pratique : comment les noms de matériaux, d'instruments et d'activités peuvent-ils devenir des connaissances récupérables ? Son ouverture annonce les matériaux, puis les instruments, puis les opérations ; les matériaux terreux reçoivent six classes imbriquées {cite:razi-asrar-danishpazhuh-1964 p.2}. La contribution est un manuel organisé et une classification, et non une invention de la matière ou de toute la chimie. Ferrario le lit comme un guide pratique doté d'un principe d'organisation distinctif, et non simplement comme une longue liste de noms {cite:ferrario-razi-pseudorazi-2024 pp.27–29}.
 
 ## Ce que c'est
 

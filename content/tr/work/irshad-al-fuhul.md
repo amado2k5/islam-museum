@@ -20,7 +20,7 @@ Bir giriş, yedi amaç ve bir sonuç olarak düzenlenmiştir. {cite:irshad-al-fu
 - **Dört bölümde giriş**: hukukun ilkelerinin tanımı, öznesi, faydası ve türemesi; kararlar (hüküm, yönetici, hüküm ve hükm); dilsel ilkeler; kelimelerin sınıflandırılması; türeme, eşanlamlılık, ortaklık, gerçeklik ve metafor konuları (basılı baskının s. 3–28).
 - **Birinci Amaç: Asil Kitap**: Tanımı, tek başına aktarılan okuma, açık ve belirsiz kısımlar ve Kur'an'da Araplaştırılmış (ss. 29–32).
 - **İkinci Amaç: Sünnet**: Yasalar yoluyla bağımsızlığı, peygamberlerin yanılmazlığı, Peygamber'in eylemleri ve kuruluşu, endişesi ve gösterisi, ardından raporlar ve bunların mutevatir ve yalnız raporlara ayrılması, rivayet süreleri ve dayanıklılık seviyeleri, özgün ve kopuk, eleştiri ve doğrulama ile Sahabelerin adaleti (s. 33–70).
-- **Üçüncü hedef: Yirmi tartışmada [[concept/ijma|uzlaşma**]], bunun olasılığı ve yetkisi, Medine halkının uzlaşması, dönemin yok oluşu, sessiz uzlaşı ve üçüncü görüşün oluşturulması dahil (s. 71–89).
+- **Üçüncü hedef: Yirmi tartışmada [[concept/ijma|uzlaşma]], bunun olasılığı ve yetkisi, Medine halkının uzlaşması, dönemin yok oluşu, sessiz uzlaşı ve üçüncü görüşün oluşturulması dahil (s. 71–89).
 - **Dördüncü Amaç: Emirler ve yasaklar, genellik ve özgüllük**, mutlak, kısıtlı, genel, açık, görünür, yorumlanmış, uygulanmış, anlaşılan ve kaldırılmıştır (s. 90–197).
 - **Beşinci Amaç: [[concept/qiyas|Analogi]]** ve ilgili akıl yürütme, yedi bölümde: tanımı, otoritesi, sütunları, neden yolları, benzetmeye uygulanmayan şeyler, itirazlar ve akıl yürütme (s. 198–248).
 - **Altıncı Amaç: [[concept/ijtihad|İctihad]] ve [[concept/taqlid|Taklid]]** ve Müftü ile Seefti kararları (s. 249–272).

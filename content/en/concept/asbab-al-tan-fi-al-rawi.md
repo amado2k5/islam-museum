@@ -7,7 +7,7 @@ status: { review: published }
 provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Nuzhat al-Nazar, ed. 'Itr, al-Bushra 2011, pp. 83-85 (printed)" }
 ---
 ## Overview
-Having finished with drops from the chain, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] in [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]] turns to the second cause of rejection, impugning the narrator, which he says rests on ten things, some more damaging than others: five concern integrity and five precision. He deliberately does not keep the two groups apart, in order to arrange them from the gravest ground of rejection downwards. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
+Having finished with drops from the chain, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] in *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]* turns to the second cause of rejection, impugning the narrator, which he says rests on ten things, some more damaging than others: five concern integrity and five precision. He deliberately does not keep the two groups apart, in order to arrange them from the gravest ground of rejection downwards. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## The ten grounds
 He lists them in this order: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}
@@ -26,6 +26,6 @@ He lists them in this order: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}
 The editor Nur al-Din 'Itr sorts them into the two groups: impugning integrity covers lying, suspicion of lying, sinfulness, innovation and being unknown; impugning precision covers gross error, inattention, misapprehension, contradicting trustworthy narrators and poor memory. He explains that Ibn Hajar interleaved them to descend from the gravest, which is why gross error comes straight after suspicion of lying, as an equally serious defect. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## The first: the fabricated report
-Impugning the narrator for lying in prophetic hadith is what makes his report [[concept/wad-al-hadith|fabricated (*mawdu'*)]]. For Ibn Hajar the verdict of fabrication rests on preponderant likelihood, not certainty, since a liar may tell the truth; but hadith specialists have a strong faculty by which they tell it apart. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
+Impugning the narrator for lying in prophetic hadith is what makes his report [[concept/wad-al-hadith|fabricated (mawdu')]]. For Ibn Hajar the verdict of fabrication rests on preponderant likelihood, not certainty, since a liar may tell the truth; but hadith specialists have a strong faculty by which they tell it apart. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 85}
 
 See also [[concept/jarh-wa-tadil|jarh wa ta'dil]].

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Windows, 202
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sawad-ibn-qarib.md}
 ---
 ## Visión general
-Sawad ibn Qarib al-Azdi fue un hombre de Yemen "de una casa de rango y de pie entre ellos", un adivino ante el Islam. [[person/al-hakim-al-nisaburi|Al-Hakim]] relata su historia en el Libro de Conocer a los Compañeros de la [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]] (hadiz 6558) según lo contó Muhammad ibn Ka'b al-Qurazi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
+Sawad ibn Qarib al-Azdi fue un hombre de Yemen "de una casa de rango y de pie entre ellos", un adivino ante el Islam. [[person/al-hakim-al-nisaburi|Al-Hakim]] relata su historia en el Libro de Conocer a los Compañeros de la *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]* (hadiz 6558) según lo contó Muhammad ibn Ka'b al-Qurazi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
 
 ## Su encuentro con 'Umar
 La historia dice que [[person/umar-ibn-al-khattab|'Umar ibn al-Khattab]] estaba sentado en la mezquita cuando pasó un hombre, y alguien le dijo: este es Sawad ibn Qarib, a quien su espíritu familiar llevó la noticia de la aparición del Profeta. 'Umar lo llamó y preguntó: «¿Sigues siendo lo que eras en tu divinación?» Sawad se enfadó mucho y dijo que nadie le había confrontado con eso desde que se hizo musulmán. 'Umar respondió que la idolatría que ellos mismos habían practicado era peor que su divinidad, y le pidió que contara la historia de su espíritu. {cite:mustadrak-ilmiyya-ata-v3 p. 704-705}

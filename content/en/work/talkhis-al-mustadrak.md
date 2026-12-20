@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## Overview
-*Talkhis al-Mustadrak* is the abridgement that [[person/al-dhahabi|al-Dhahabi]] (d. 748 AH) made of al-Hakim's [[work/al-mustadrak-ala-al-sahihayn|*al-Mustadrak 'ala al-Sahihayn*]]. The publishers of the Hyderabad edition say that in it he "drew attention to [al-Hakim's] laxity and his authentications". {cite:mustadrak-nizamiyya-1341-v3 p. 2}
+*Talkhis al-Mustadrak* is the abridgement that [[person/al-dhahabi|al-Dhahabi]] (d. 748 AH) made of al-Hakim's *[[work/al-mustadrak-ala-al-sahihayn|al-Mustadrak 'ala al-Sahihayn]]*. The publishers of the Hyderabad edition say that in it he "drew attention to [al-Hakim's] laxity and his authentications". {cite:mustadrak-nizamiyya-1341-v3 p. 2}
 
 ## Contents
 Al-Dhahabi gives each hadith with a shortened chain and then agrees or disagrees with al-Hakim's verdict. Among the comments Muqbil al-Wadi'i quotes are his verdict that Anas's hadith of the Prophet and the four caliphs reciting the basmala aloud is fabricated, that "I am the city of knowledge" is among the false reports, and his remark about a narrator al-Hakim authenticated that al-Hakim himself had called him a liar in his history. {cite:mustadrak-haramayn-1997-v1 p. 18-20}

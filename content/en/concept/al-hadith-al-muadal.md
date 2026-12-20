@@ -8,7 +8,7 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker A); Claude Code (OC
 ---
 
 ## Overview
-The third class of drops from the chain in [[person/ibn-hajar-al-asqalani|Ibn Hajar]]'s [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]]: if two or more consecutive narrators are missing, the report is obscured (*mu'dal*); otherwise, if two non-consecutive narrators are missing, in two places for example, it is interrupted (*munqati'*), and so too if a single narrator is missing, or more than two, provided they are not consecutive. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 79}
+The third class of drops from the chain in [[person/ibn-hajar-al-asqalani|Ibn Hajar]]'s *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*: if two or more consecutive narrators are missing, the report is obscured (*mu'dal*); otherwise, if two non-consecutive narrators are missing, in two places for example, it is interrupted (*munqati'*), and so too if a single narrator is missing, or more than two, provided they are not consecutive. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 79}
 
 ## Obscured and suspended
 Between the obscured and the [[concept/al-hadith-al-muallaq|suspended]] report there is a partial overlap: since the obscured is defined as missing two or more, it coincides with some forms of the suspended; since the suspended is restricted to a compiler's omission at the start of the chain, it parts from it. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76} The editor explains: a report missing two together at the beginning of its chain is both suspended and obscured; the suspended alone covers one missing at the beginning or the whole chain dropped; the obscured alone covers two consecutive narrators missing from the middle of the chain. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-En [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] trata sobre lo que fortalece un informe considerado [[concept/al-hadith-al-gharib|solitario]]: si, después de que se pensaba que era relativamente solitario, se encuentra alguien que está de acuerdo con su narrador, eso es corroboración (*mutaba'a*); si se encuentra un texto de otro Compañero que se le asemeja, eso es un informe de apoyo (*shahid*); y la búsqueda de ese relato es *i'tibar*. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}
+En *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] trata sobre lo que fortalece un informe considerado [[concept/al-hadith-al-gharib|solitario]]: si, después de que se pensaba que era relativamente solitario, se encuentra alguien que está de acuerdo con su narrador, eso es corroboración (*mutaba'a*); si se encuentra un texto de otro Compañero que se le asemeja, eso es un informe de apoyo (*shahid*); y la búsqueda de ese relato es *i'tibar*. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}
 
 ## Corroboración y sus grados
 La corroboración tiene grados: si es para el narrador en sí es completa, y si es para su maestro o alguien superior, es parcial; sirve para fortalecer el informe. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 69}

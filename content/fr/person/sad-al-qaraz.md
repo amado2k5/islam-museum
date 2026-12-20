@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/person/sad-al-qaraz.md}
 ---
 ## Vue d'ensemble
-Sa'd al-Qaraz, connu sous le nom de mu'adhdhin du Messager de Dieu, apparaît dans le Livre de la Connaissance des Compagnons de la [[person/al-hakim-al-nisaburi|al-Hakim al-Hakim]] [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]] par l'intermédiaire de son petit-fils 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, de la part de son père, de son grand-père. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
+Sa'd al-Qaraz, connu sous le nom de mu'adhdhin du Messager de Dieu, apparaît dans le Livre de la Connaissance des Compagnons de la [[person/al-hakim-al-nisaburi|al-Hakim al-Hakim]] *[[work/al-mustadrak-ala-al-sahihayn|Mustadrak]]* par l'intermédiaire de son petit-fils 'Abd al-Rahman ibn 'Ammar ibn Sa'd al-Qaraz, de la part de son père, de son grand-père. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
 
 ## Ce qu'il relate à propos de l'appel à la prière et des fêtes
 Il raconte que le Prophète a dit à [[person/bilal-ibn-rabah|Bilal]] de mettre ses doigts dans ses oreilles car cela portait sa voix plus loin ; que l'appel de Bilal était en paires et son iqama en phrases uniques, avec « la prière a commencé » prononcée une seule fois ; et que les vendredis à l'époque du Prophète, il prononçait l'appel lorsque l'ombre avait la largeur d'une sangle de sandale. {cite:mustadrak-ilmiyya-ata-v3 p. 703}

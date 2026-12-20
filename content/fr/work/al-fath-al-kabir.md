@@ -22,7 +22,7 @@ L'une de ces notes s'oppose au tawassul dans la prière de clôture d'al-Nabhani
 
 :::perspectives
 - **Sunnite : Yusuf al-Nabhani** : conclut sa préface en demandant à Dieu de rendre le livre bénéfique, de le chercher à travers la position (jah) du Prophète, et de le rassembler avec son auteur parmi ceux acceptés par Dieu et par Son Prophète. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
-- **Sunnite : al-Albani** : indique dans sa note que ce tawassul n'est pas légitime, affirme qu'Abu Hanifa et d'autres imams l'ont rejeté, et fait référence à [[person/ibn-taymiyya|*Qa'ida Jalila fi al-Tawassul wa-l-Wasila* d]] 'Ibn Taymiyya. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
+- **Sunnite : al-Albani** : indique dans sa note que ce tawassul n'est pas légitime, affirme qu'Abu Hanifa et d'autres imams l'ont rejeté, et fait référence à [[person/ibn-taymiyya|Qa'ida Jalila fi al-Tawassul wa-l-Wasila d]] 'Ibn Taymiyya. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
 :::
 
 Voir aussi : [[concept/tawassul|tawassul]].

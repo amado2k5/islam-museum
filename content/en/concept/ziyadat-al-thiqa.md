@@ -8,7 +8,7 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker A); Claude Code (OC
 ---
 
 ## Overview
-*Ziyadat al-thiqa* is a word or phrase in the text or chain of a hadith that a trustworthy narrator alone adds, as the editor Nur al-Din 'Itr defines it; [[person/ibn-hajar-al-asqalani|Ibn Hajar]] in [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]] discusses additions to the text in particular. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 63}
+*Ziyadat al-thiqa* is a word or phrase in the text or chain of a hadith that a trustworthy narrator alone adds, as the editor Nur al-Din 'Itr defines it; [[person/ibn-hajar-al-asqalani|Ibn Hajar]] in *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]* discusses additions to the text in particular. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 63}
 
 ## When it is accepted
 Ibn Hajar holds that an addition by a narrator of sound or good hadith is accepted unless it contradicts the report of someone more reliable who did not mention it. Either the addition does not conflict with the report of those who omitted it, and then it is accepted without qualification, since it counts as a separate hadith that a trustworthy narrator alone transmits; or it conflicts with it, so that accepting it means rejecting the other report, and then the two are weighed and the stronger accepted and the weaker rejected. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 63-64}

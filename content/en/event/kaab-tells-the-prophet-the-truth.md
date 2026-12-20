@@ -20,7 +20,7 @@ The Prophet said: "as for this one — he has told the truth; arise until God de
 Ka'b rose and men of Banu Salama stirred and followed him, saying: we never knew you to sin before this; your sin would have been absolved by the Prophet's asking forgiveness for you had you excused yourself as the others who stayed behind did. They kept at him until he nearly went back to deny himself. {cite:ibn-hisham-saqqa 4/177-178}
 
 ## The other two men
-Then he asked: has anyone besides me met this? They said: yes, two men said what you said and were told what you were told — [[person/murara-ibn-al-rabi|Marara ibn al-Rabi' al-Amri]] of Banu Amr ibn Awf and [[person/hilal-ibn-umayya|Hilal ibn [Abi] Umayya al-Waqifi]]; they named for him two righteous men in whom was an example, and he was silent. {cite:ibn-hisham-saqqa 4/178}
+Then he asked: has anyone besides me met this? They said: yes, two men said what you said and were told what you were told — [[person/murara-ibn-al-rabi|Marara ibn al-Rabi' al-Amri]] of Banu Amr ibn Awf and [[person/hilal-ibn-umayya|Hilal]] ibn [Abi] Umayya al-Waqifi; they named for him two righteous men in whom was an example, and he was silent. {cite:ibn-hisham-saqqa 4/178}
 
 ## Source notes and markers of doubt
 - "Hilal ibn [Abi] Umayya": the word "Abi" is an addition in brackets from manuscript (a), per the editors; elsewhere it is "Hilal ibn Umayya".

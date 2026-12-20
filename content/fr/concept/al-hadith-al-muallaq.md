@@ -12,12 +12,12 @@ provenance:
   source: content/en/concept/al-hadith-al-muallaq.md
 ---
 ## Vue d’ensemble
-Dans la [[work/nuzhat-al-nazar|*Nuzhat al-Nazar*]], [[person/ibn-hajar-al-asqalani|Ibn Hajar]] classe les récits rejetés selon la raison de leur rejet : un maillon de la chaîne manque, ou l’intégrité religieuse ou la précision d’un transmetteur est mise en cause. La lacune peut se trouver au début de la chaîne, du fait du compilateur, à la fin, après le Successeur, ou ailleurs. Le premier cas est le récit suspendu (*mu’allaq*), qu’il manque un transmetteur ou davantage. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
+Dans la *[[work/nuzhat-al-nazar|Nuzhat al-Nazar]]*, [[person/ibn-hajar-al-asqalani|Ibn Hajar]] classe les récits rejetés selon la raison de leur rejet : un maillon de la chaîne manque, ou l’intégrité religieuse ou la précision d’un transmetteur est mise en cause. La lacune peut se trouver au début de la chaîne, du fait du compilateur, à la fin, après le Successeur, ou ailleurs. Le premier cas est le récit suspendu (*mu’allaq*), qu’il manque un transmetteur ou davantage. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 75-76}
 
 ## Ses formes
 La suspension peut consister à omettre toute la chaîne et à attribuer directement les propos au Messager de Dieu ; à ne garder que le Compagnon, ou le Successeur et le Compagnon ; ou à omettre le propre informateur du compilateur et à attribuer le récit au maillon précédent. Si ce dernier était aussi un maître du compilateur, les avis divergent sur le terme à employer. Ibn Hajar distingue les cas : si une déclaration explicite ou l’étude de ses usages montre que le compilateur dissimule des intermédiaires, on parle de dissimulation (*tadlis*) ; sinon, de suspension. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76-77}
 
-Le récit suspendu et celui [[concept/al-hadith-al-muadal|à lacune consécutive (*mu’dal*)]] se recoupent en partie : ils coïncident s’il manque au moins deux maillons au début ; seul le récit suspendu se définit par une omission du compilateur au début de la chaîne. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
+Le récit suspendu et celui [[concept/al-hadith-al-muadal|à lacune consécutive (mu’dal)]] se recoupent en partie : ils coïncident s’il manque au moins deux maillons au début ; seul le récit suspendu se définit par une omission du compilateur au début de la chaîne. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 76}
 
 ## Son statut
 Le récit suspendu est classé parmi les récits rejetés parce que les transmetteurs omis sont inconnus. Il peut toutefois être jugé authentique si une autre voie permet de les nommer. Si le compilateur dit que tous ceux qu’il omet sont fiables, il se porte garant de transmetteurs non nommés, ce que la majorité n’accepte pas tant que le transmetteur n’est pas identifié. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 77}

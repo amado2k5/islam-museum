@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/safina-mawla-al-nabi.md}
 ---
 ## Visión general
-Safina, el libertado del Mensajero de Dios, cuya kunya fue Abu 'Abd al-Rahman, tiene su propio capítulo en el Libro de Conocer a los Compañeros del [[person/al-hakim-al-nisaburi|*Mustadrak*]] de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]]. {cite:mustadrak-ilmiyya-ata-v3 p. 701-702}
+Safina, el libertado del Mensajero de Dios, cuya kunya fue Abu 'Abd al-Rahman, tiene su propio capítulo en el Libro de Conocer a los Compañeros del *[[person/al-hakim-al-nisaburi|Mustadrak]]* de [[work/al-mustadrak-ala-al-sahihayn|al-Hakim]]. {cite:mustadrak-ilmiyya-ata-v3 p. 701-702}
 
 ## Su nombre y apodo
 Hashraj ibn Nubata relata que le preguntó a Safina su nombre, y Safina dijo que su nombre había sido Qays y que el Profeta le había llamado Safina. El Profeta partió con sus compañeros y su equipaje pesaba sobre ellos, así que le dijo a Qays que extendiera su capa; ellos metieron su equipaje en ella y se lo cargaron, y el Profeta dijo: "Llévala, no eres más que un barco (*safina*)." Safina solía decir que si ese día hubiera cargado un camello, o dos, o cinco, o seis, no habría pesado sobre él. Al-Hakim lo declaró sólido, y al-Dhahabi estuvo de acuerdo. {cite:mustadrak-ilmiyya-ata-v3 p. 701}
