@@ -40,7 +40,7 @@ one on the day you act on it.
 ### Decisions I need from the founder
 
 1. ~~Approve the engine~~ **Decided, 20 December 2026: Unity 6 with C#** (founder, in chat). The Godot spike of section 3.4 is not needed unless Unity's terms change.
-2. **Who is the publisher** on each store: the founder personally, or the not-for-profit he intends to incorporate (section 5.2).
+2. **Who is the publisher** on each store: the founder personally, or the not-for-profit he intends to incorporate. **Recommended: incorporate first and register every store as the organisation** (section 5.2).
 3. **Who pays for a free game**: the stores' fees and the console licence (section 7.1) come from somewhere, and a free game that becomes popular can run up
    online-service costs. Approve a rule that online play switches itself off, and offline play stays, if a service's free allowance is exceeded (section 2.6).
 4. Whether the digital game shows the honorific after "the Prophet" as the museum's pages do (section 4.5).
@@ -478,17 +478,60 @@ final publish).
 | **Nintendo (Switch and Switch 2)** | Developer Portal; **individuals may register**; minors may not; no company or business address needed; Switch access needs a separate application; Nintendo age rating (IARC free for digital-only); publishing agreement; Nintendo review | Registering and tools free; **development hardware cost is inside the portal (unverified)** | Not stated publicly | Register, apply for Switch access, agreements |
 | **Other stores ("anywhere")** | Samsung Galaxy Store, Huawei AppGallery, GOG, Linux downloads, a web build on `games.islam.museum`: **not researched** | Unverified | | Decide after the main list |
 
-### 5.2 The publisher question
+### 5.2 The publisher question (decision 2)
 
-| Option | Works on | Does not work on |
+Who is named on each store. Facts read on 20 December 2026; "via search" means a search summary of the official page, to re-read when you act.
+
+**What each store allows** (from 5.1): an individual may publish on itch.io, Steam (as a sole proprietorship), Apple, Google Play (personal account, with the
+12-tester test), Nintendo and the Microsoft Store; **Xbox needs a "legally registered business name"**; Apple's fee waiver needs a legal entity with nonprofit status and
+is refused to "an individual, sole proprietor, or single-person business", to anyone who has signed the Paid Applications Agreement and to anyone who sells digital
+goods in an app, which **a free game satisfies**. An individual's legal name is shown as the seller name on Apple (Apple's enrolment page); a Google organisation
+account is not subject to the closed-test rule, which the page applies to personal accounts.
+
+**Can a store account be moved later?**
+
+| Store | Moving from an individual to an organisation |
+| --- | --- |
+| Apple | **App transfer between accounts is documented**: the app needs a released version and must not be in review; both accounts must have accepted the agreements; the recipient accepts within 60 days (Apple help pages, via search). The seller name changes |
+| Google Play | **Apps can be transferred to another developer account**; the new account pays its own US$25; support reviews within two business days; test groups do not move (Play Console Help, via search) |
+| Steam | **Valve's transfer tool** exists, with "an individual forms a corporation" as its own example; both sides approve, then Valve, usually in 2 to 7 business days; the recipient needs a complete, verified partner account (Steamworks documentation, translated pages via search) |
+| Microsoft Store | **Account type cannot be changed** (official Learn page); a new Company account is needed, and **no self-service app transfer is documented** (community answers, via search) |
+| Xbox | No individual route; the entity must exist first |
+| Nintendo, PlayStation, Amazon | Unverified |
+
+**What incorporating costs and takes** (official pages; amounts in Canadian dollars):
+
+| Step | Fee and time | Source |
 | --- | --- | --- |
-| The founder as an individual | itch.io, Steam (sole proprietorship), Apple (individual), Google Play (personal, with the 12-tester test), Nintendo, Microsoft Store (Individual), Amazon (developer account; type unverified) | Xbox (business name needed); Apple's nonprofit fee waiver |
-| A Canadian not-for-profit (founder's intention, `GOVERNANCE.md`: "none exists and no filing has been made", 21 October 2026) | Everything, including the Apple waiver and Xbox | Cannot be used before it exists; no entity name may be used until then |
+| Federal not-for-profit corporation (Canada Not-for-profit Corporations Act), online | **CA$200, 1 day**; CA$100 more for express (4 business hours); annual return CA$12 online (the 2020 notice; re-check) | Corporations Canada, "Services, fees and processing times" |
+| Ontario not-for-profit corporation (Not-for-Profit Corporations Act, 2010), online | **CA$155, 5 business days** | ontario.ca, "Cost and time required to register ... not-for-profit" |
+| D-U-N-S number (Apple and Google ask for it from an organisation; Xbox says it speeds verification) | Free; standard processing up to 30 business days; a paid fast option exists (Dun & Bradstreet Canada, via search) | |
+| Directors | Federal: at least one in general, **at least three for a corporation that solicits money from the public, two of them not officers or employees**; Ontario: at least three (via search; read the statutes) | |
+| Name | A NUANS name search report is needed for a federal filing (via search); cost unverified. `GOVERNANCE.md`: no entity name may be used before the entity exists | |
+| Lawyer, accountant, bank account | **Unverified**: get quotes. Steam wants a bank account in the signing name even for a free game | |
 
-A free game receives no money, which removes the worry about an individual collecting income meant for education; it does **not** remove the need for a
-named publisher, an identity check and, on Steam, bank and tax paperwork. A seller name on Apple and Google is public. **I am not a lawyer or an
-accountant: the founder should ask one which publisher to use.** The plan puts the entity decision before Apple, Google, Xbox and Steam, and lets itch.io
-go first as an individual because it commits to nothing.
+**Two things only a lawyer settles.** (1) Whether a federal or an Ontario corporation fits the museum, how it is governed, and whether it should later seek charity
+status, which is a different and slower route and is what Apple's phrase "nonprofit status recognised by a relevant authority" may mean in Canada: **whether a
+not-for-profit corporation qualifies for Apple's waiver is unverified**, and the cost of being refused is only US$99 a year. (2) The **rights**: the game's name, logo,
+artwork, rulebook text and code are credited "© 2026 islam.museum" and the founder's; a store contract makes the publisher warrant that it owns or may use everything
+in the game, so the founder should license or assign them to the entity in writing.
+
+**Recommendation: incorporate first, then register every store as the organisation.**
+
+1. The entity is needed by Phase 3 at the latest (Steam's paperwork), the fees are small (CA$155 to CA$300 plus advice) and the founder already intends it (`GOVERNANCE.md`).
+2. It avoids the two awkward cases: the Microsoft Store (no change of account type, no documented app transfer) and Xbox (impossible without it).
+3. It keeps a personal legal name off the public store pages and keeps Apple's fee waiver available.
+4. Nothing is lost by starting now: until the slice is built (6 to 9 weeks, estimate) the only store involved is itch.io, which the founder's own account covers.
+
+**If the entity is late:** Steam, Apple and Google can each start as the individual and move later by the tools above; the Microsoft Store and Xbox wait; the plan does
+not create those two accounts before the entity exists.
+
+**Money:** a free game receives none, which removes the worry about an individual collecting income meant for education. It does not remove the need for a named
+publisher, an identity check and, on Steam, bank and tax paperwork. A funding source for the entity's costs is decision 3.
+
+**Not done and not to be done by an agent:** choosing the name, filing, paying, signing, opening the bank account, appointing directors. I am not a lawyer or an
+accountant. **What I can prepare on request:** a one-page brief for the lawyer or accountant (the facts above, the list of what the game contains and who made it,
+what each store asks for), a draft of the wording that says who publishes, and the onboarding fields of each store in one checklist.
 
 ### 5.3 Order of applying
 
