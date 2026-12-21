@@ -715,7 +715,7 @@ class Game:
         return max(0, c)
 
     def rebuild_own(self, p):
-        for cid in [c for c in p.cities if c in self.stricken] + [h for h in p.harbours if h in self.stricken]:
+        for cid in sorted([c for c in p.cities if c in self.stricken] + [h for h in p.harbours if h in self.stricken]):
             cost = 0 if p.k.get("own_rebuild_free") else self.rebuild_cost_owner(p)
             if p.coins >= cost:
                 p.coins -= cost
@@ -904,8 +904,8 @@ class Game:
                 for q in self.who(op["who"], p):
                     self.add_legacy(q, op["n"], "chronicle")
             elif k == "rebuild_one":
-                mine = [c for c in self.stricken if self.owner.get(c) is p]
-                pool = mine or list(self.stricken)
+                mine = sorted(c for c in self.stricken if self.owner.get(c) is p)
+                pool = mine or sorted(self.stricken)
                 if pool:
                     self.stricken.discard(pool[0])
             elif k == "rebuild_region":
@@ -914,7 +914,7 @@ class Game:
                         self.stricken.discard(cid)
             elif k == "rebuild_own_one":
                 for q in self.players:
-                    mine = [c for c in self.stricken if self.owner.get(c) is q]
+                    mine = sorted(c for c in self.stricken if self.owner.get(c) is q)
                     if mine:
                         self.stricken.discard(mine[0])
             elif k == "fund_share":
