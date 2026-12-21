@@ -25,27 +25,27 @@ one on the day you act on it.
 | Question | Answer |
 | --- | --- |
 | What it is | A 3D digital edition of the printed game, **free to play**, for **2 to 6 seats**. Each seat is a person on this device, a person online, or a computer House, in any mix (section 4.1). |
-| Where it is published | **itch.io, Steam, PlayStation, Xbox, Nintendo, Apple (iPhone, iPad and Mac App Store), Google Play, Amazon (Fire TV and Fire tablets), and direct downloads for Windows and Mac**, then other stores that are worth it (founder, 20 December 2026). Order in section 5.3. |
+| Where it is published | **Only where publishing costs the founder nothing** (founder, 21 December 2026): a web build, Windows, Mac and Linux downloads on itch.io, the Microsoft Store, Amazon (Fire TV and Fire tablets) and Samsung Galaxy Store (section 5.0). |
 | Engine | **Unity 6 (LTS) with C#, approved by the founder on 20 December 2026.** Unreal is the wrong size for a turn-based board game. Godot is the best open-source fit but its console path is announced, not shipped (section 3). |
 | How the game is built | A **rules kernel** in plain C# with no engine code, fed by the museum's `boardgame/data/*.yaml`, proved equal to the Python simulator by replaying recorded games (section 2.3). The 3D table, interface and stores sit on top of it. |
 | Family on one console | Each person gets a seat and, where the console has the controllers, their own; seats can also share a controller, which suits a turn-based game. Controller limits found: PS5 four, Switch 2 up to eight wireless, Xbox eight (section 2.6). |
 | Online, with nothing hosted by the founder | The kernel is a **headless host** that runs on one player's device, with the platforms' own networking and relay services carrying the traffic. Designed in Phase 1, built last, and a separate decision (section 2.6). |
 | What to build first | The kernel and its conformance tests, then a **vertical slice: Windows, Mac and a web build on itch.io**, playable by 2 to 4 people on one machine or against computer Houses, with the real board geometry and the Sprint mode (section 6). |
-| Price | **Free.** No ads, no purchases, no tracking, no accounts. The stores still charge fees and none is recouped (section 4.7). |
+| Price | **Free, and no fee to publish it.** No ads, no purchases, no tracking, no accounts (sections 4.7 and 5.0). |
 | Repository | `amado2k5/islam-museum-islam-o-polee`, **created private on 20 December 2026** with a README only; working copy on the microSD. Rules data stays in the museum repository (section 8). |
 | Who publishes | **The founder, as a person, with personal store accounts** (decided 21 December 2026; no company or not-for-profit for now). That reaches every store on the list **except PlayStation and Xbox**, whose forms ask for a registered company (section 5.2). |
 | Second risk | The name "Islam-o-polee" next to Hasbro's Monopoly on every store (section 4.8). |
-| Time and money, **estimates** | Slice in 6 to 9 weeks; PC release in 4 to 5 months; phones in 5 to 6; consoles in 7 to 12. Verified fees in the first year: **US$324** for PC and phones (US$224 without Epic), about **US$2,634** once a Nintendo build needs Unity Pro; console hardware, legal advice, online-service overage and agent spend are not priced (section 7). |
+| Time and money, **estimates** | Slice in 6 to 9 weeks; desktop and web release in 4 to 5 months. **Store and engine fees: US$0** (section 5.0); legal advice, test devices and agent spend are not priced. |
 
 ### Decisions I need from the founder
 
 1. ~~Approve the engine~~ **Decided, 20 December 2026: Unity 6 with C#** (founder, in chat). The Godot spike of section 3.4 is not needed unless Unity's terms change.
 2. ~~Who is the publisher~~ **Decided, 21 December 2026: the founder, under personal accounts** (founder, in chat). PlayStation and Xbox are parked (section 5.2).
-3. **Who pays for a free game**: the stores' fees and the console licence (section 7.1) come from somewhere, and a free game that becomes popular can run up
+3. **Online costs.** There are no store or engine fees (section 5.0). A free game that becomes popular could still run up online-service costs: approve a rule that online play switches itself off, and offline play stays, if a service's free allowance is exceeded (section 2.6).
    online-service costs. Approve a rule that online play switches itself off, and offline play stays, if a service's free allowance is exceeded (section 2.6).
 4. Whether the digital game shows the honorific after "the Prophet" as the museum's pages do (section 4.5).
 5. Whether the new repository stays private until the slice exists, or opens at once like the museum's code (section 8).
-6. **PlayStation and Xbox.** Both sign-up forms ask for a registered company, so the registrations given to Muse should stop. Leave the two consoles out, or look for a publishing partner that already has the accounts (section 5.2)?
+6. ~~PlayStation and Xbox~~ **Decided, 21 December 2026: launch without them** (founder, in chat). Nothing is applied for, and the registrations given to Muse should stop (section 5.2).
 7. Whether the museum or its founder has received **more than US$200,000 in funding or revenue**: if so Unity Pro is required from the first day, not only for consoles (section 3.2).
 8. Whether the game carries any "support the museum" link. Default proposed: **none in the game**, only the "Read more" links to museum records; each store's rules about links and donations differ and are unverified.
 
@@ -456,10 +456,32 @@ The founder decided on 20 December 2026 that **it will be a free game.** Consequ
 The founder's list: **itch.io, Steam, PlayStation, Xbox, Nintendo, Apple (iPhone, iPad, Mac App Store), Google Play, Amazon (Fire TV and
 Fire tablets), Mac and Windows direct downloads, and anywhere else.** The game is free, so only fees, identity and rules matter, not commissions.
 
-### 5.1 The table
+### 5.0 Scope: only platforms that cost nothing (decided 21 December 2026)
 
-All rows read on 20 December 2026 unless marked. "Founder" = what only he can do (sign-in, identity, tax, bank, payment, terms,
-final publish).
+The founder: "make the game for any platform that allows the game to be free and will not require us to pay a fee". **This section governs; the tables below it, and every
+mention elsewhere of the other stores, are kept for reference only.**
+
+| In | What players get | Cost, and how it was checked |
+| --- | --- | --- |
+| Web build on itch.io (and `games.islam.museum` if the founder deploys it) | Plays in the browser on computers, and on iPhone, iPad and Android: Unity lists iOS Safari 15+ and Android Chrome (via search). Speed and controls on phones untested | Free |
+| Windows, Mac and Linux downloads on itch.io | A normal install. **Unsigned**: Mac notarization needs Apple's paid programme, so Mac users see a security warning; expect one on Windows too (not verified) | Free |
+| Microsoft Store (Windows) | Individual account | No registration fee (official page) |
+| Amazon Appstore | Fire TV and Fire tablets, with controller or remote | Free account and submission (Amazon pages, via search) |
+| Samsung Galaxy Store | Samsung Android phones and tablets | "No sign-up nor annual fee" (Samsung FAQ, via search; whether an individual may list, and review rules, not checked) |
+
+| Out | Why |
+| --- | --- |
+| Steam, Epic Games Store | US$100 per game |
+| Apple App Store (iPhone, iPad, Mac) | US$99 a year |
+| Google Play | US$25 once |
+| Nintendo | Registration is free, but a Switch build needs Unity Pro, US$2,310 a year |
+| PlayStation, Xbox | Decided out; partners share revenue or charge |
+
+- **Android download outside a store:** free today. Google's verification is enforced since 30 September 2026 only in participating stores in Brazil, Indonesia, Singapore and
+  Thailand, and goes global in 2027; then an unverified app needs the user's one-time "advanced flow", or the developer pays US$25 (the free limited account stops at 50 devices)
+  (Android developer verification FAQ, read 21 December). Offer it for now; do not build on it.
+- **Not yet checked, add if free:** Huawei AppGallery, Game Jolt, Flathub, Snap Store, GOG.
+- **Engine:** Unity Personal stays, free under US$200,000 in funding or revenue. No console build is planned, so Unity Pro is not needed.
 
 | Platform | Programme and requirements | Fees | Review and waits | Founder must |
 | --- | --- | --- | --- | --- |
@@ -552,7 +574,7 @@ the console edition would have to be sold, which breaks "free", puts money in th
 is **unknown until one is asked**. A partner also needs a licence over the name and artwork for the consoles, a content review of a religious-culture game, and a finished
 build to judge.
 
-**Recommendation: ship without PlayStation and Xbox.** Keep Nintendo, which takes a person. Once the PC build exists and people have played it, send one short, free
+**Decided, 21 December 2026: launch without PlayStation and Xbox** (founder, in chat). Keep Nintendo, which takes a person. No enquiry is planned; if the founder reopens this once the PC build has been played, send one short, free
 enquiry to two or three of these (the founder sends it), asking only: would you publish a free game, at what fee, and what rights do you need? Do not design the game
 around consoles in the meantime beyond what controller play already requires.
 
@@ -564,15 +586,11 @@ publishing is not part of a trade or profession, in the Individual account.
 
 ### 5.3 Order of applying
 
-1. **Now, free:** the itch.io page for the slice (Windows, Mac, web), private until the founder publishes.
-2. **Each account when its build is near**, opened by the founder as a person (section 5.2).
-3. **Phase 2 to 3:** Steam paperwork (the longest wait), then the Steam "coming soon" page as soon as there is a trailer. Windows and Mac
-   downloads on itch.io and the museum's page, signed and notarized.
-4. **Phase 3:** Microsoft Store and Epic.
-5. **Phase 4:** Google Play (start the 14-day closed test the day the first Android build exists, if the account is personal), then Apple (iPhone, iPad, Mac App
-   Store), then Amazon (Fire tablets first, then Fire TV, which needs the remote layout).
-6. **From the slice onward:** Nintendo registration (free), then the Switch access application. PlayStation and Xbox are parked (section 5.2).
-7. Re-check each fee, threshold and review time on the day.
+1. **With the slice:** the itch.io page (web, Windows, Mac), private until the founder publishes.
+2. **Full game:** the same page, with Linux added.
+3. **Then:** Microsoft Store.
+4. **Then:** Amazon (Fire tablets first, then Fire TV, which needs the remote layout) and Samsung Galaxy Store.
+5. Re-check that each is still free on the day; drop any that starts charging.
 
 ## 6. Phases, the first slice and what to build first
 
@@ -585,8 +603,8 @@ rules). Calendar time includes founder reviews.
 | **1. Rules kernel** | C# library: state, commands and events, **seats (local, remote, computer)**, 22 effects, 13 conditions, 23 powers, six Houses, three clocks, Curator; computer Houses ported; **headless host build**; conformance suite and the 10,000-game balance gate | Conformance passes for every table size and mode; coverage check green; balance within tolerance; a host build plays a six-seat game of computers from the command line | 2 to 3 weeks |
 | **2. Vertical slice** | Unity project; 3D table from the geometry file; pawns, dice, chits, cards drawn from data; camera; mouse, touch and controller focus; **2 to 6 seats on one machine with up to four controllers bound to seats, shared controllers, privacy screen**; computer Houses; **Sprint mode, all six Houses, all 72 Chronicle cards, Quests and Luminaries**; no Pacts or trading, no teams, Classroom or solo; save and resume; museum music; Windows, Mac and web builds on a private itch.io page | Ten computer-only games finish without a rule error in the build; a human game of Sprint finishes on each of the three builds; four people play one table on one machine; the founder plays it; frame time and memory measured on the lowest target device | 3 to 5 weeks |
 | **3. Full PC game** | All modes; Pacts and trading; tutorial built from the 14 scenes of the how-to-play film; rules reader; options; accessibility pass; Steam page; signed and notarized downloads | A person who has never seen the game finishes the tutorial; accessibility checks pass | 4 to 6 weeks |
-| **4. Phones, tablets and Amazon** | Touch layout, iOS, iPadOS, Android and Fire OS builds, Fire TV remote layout, store art and text, privacy forms, Google closed test, App Review | Real-device play on at least one phone and one tablet of each family, and on a Fire TV | 4 to 6 weeks |
-| **5. Consoles** | Nintendo (Xbox and PlayStation parked, section 5.2): port, controller, platform save and sign-in, **several controllers per console**, certification | Each platform's certification | 6 to 12 weeks each, **mostly waiting**; the lengths are unverified |
+| **4. Phones, tablets and Fire TV** | Touch layout for the web build; Android and Fire OS builds; Fire TV remote layout; store art and text; privacy forms | Real-device play in a phone browser on both families, on an Android tablet and on a Fire TV | 4 to 6 weeks |
+| **5. Consoles** | **Not planned** (section 5.0: each costs money or is out) | | |
 | **6. Online** | Transport per platform behind the host seat; invitations through the platform's friends; no chat; cost caps; subscription rules | Separate founder decision, a privacy review, and the console makers' online rules read | 4 to 8 weeks after the platforms' rules are known (estimate) |
 
 **What to build first, in order.** (1) The `board-geometry.json` exporter and the rules-pack builder in the museum repository.
@@ -602,22 +620,12 @@ accounts other than itch.io, any spend.
 
 ### 7.1 Money
 
-Verified fees only (20 December 2026), before console hardware, a lawyer and any agent spend. **The game is free, so no row is offset by income.**
+**Nothing is paid to publish or to build** (section 5.0): itch.io, Microsoft Store, Amazon, Samsung Galaxy Store and Unity Personal are free.
 
 | Item | Amount | When |
 | --- | --- | --- |
-| Unity Personal | US$0 | slice |
-| Unity Pro | US$2,310 a year (US$210 a month paid monthly) | only for console builds or over US$200K funding or revenue |
-| itch.io | US$0 | slice |
-| Steam | US$100 per product, **not recouped** | Phase 3 |
-| Apple Developer Program (also covers Mac notarization) | US$99 a year (waiver possible for a qualifying nonprofit) | Phase 3 and 4 |
-| Google Play | US$25 once | Phase 4 |
-| Amazon Appstore developer account, Microsoft Store, Nintendo registration | no fee found | Phases 3 to 5 |
-| Epic Games Store | US$100 per product (read 21 December 2026) | Phase 3 |
-| Xbox and PlayStation | not applied for: no personal route (section 5.2) | |
-| Online services (Phase 6) | Unity Relay: free for the first 50 average concurrent users, then US$0.16 per additional; other platforms unverified | Phase 6 |
-| **Sum of the verified fees, first year, PC and phones only** | **US$324** (Apple 99 + Google 25 + Steam 100 + Epic 100; Unity Personal) | |
-| **Sum of the verified fees, first year, with Nintendo** | **about US$2,634** (the above + Unity Pro 2,310) | |
+| Store and engine fees | **US$0** | |
+| Online services (Phase 6) | Unity Relay: free for the first 50 average concurrent users, then US$0.16 per additional; switch online off before paying | Phase 6 |
 
 Not priced, because I could not verify them: a Switch dev kit; code signing for Windows; the trademark clearance and legal advice;
  Apple, Android and Fire test devices; online-service use beyond the free allowance; agent and compute spend (track it
@@ -768,7 +776,7 @@ created by this work; nothing was done on the PlayStation or Xbox registrations.
 | The game | A 3D digital edition of the printed Islam-o-polee |
 | Price | **Free** |
 | Engine | **Unity 6 with C#** (approved) |
-| Where | itch.io, Steam, Nintendo, Apple (iPhone, iPad, Mac), Google Play, Amazon (Fire TV and Fire tablets), Microsoft Store and Epic, Windows and Mac downloads, and anywhere else. PlayStation and Xbox parked |
+| Where | Only platforms with no fee: web, Windows, Mac and Linux on itch.io, Microsoft Store, Amazon (Fire), Samsung Galaxy Store (section 5.0) |
 | Publisher | The founder, under personal accounts; no company or not-for-profit for now |
 | Players | 2 to 6 seats against computer Houses, several controllers on one console, and online |
 | Hosting | The founder hosts nothing; the design must still allow hosting |
@@ -776,8 +784,8 @@ created by this work; nothing was done on the PlayStation or Xbox registrations.
 
 ### Still open (with the recommendation where there is one)
 
-1. **PlayStation and Xbox:** leave them out, or research a publishing partner (section 5.2).
-2. Who pays the stores' fees, the Unity Pro licence and any online-service overage for a free game.
+1. ~~PlayStation and Xbox~~ Decided, 21 December 2026: launch without them.
+2. Online-service overage, if online play is ever built.
 3. Whether the game shows the honorific after "the Prophet".
 4. Whether the game repository becomes public.
 5. Whether the museum or founder has more than US$200,000 in funding or revenue (Unity Pro threshold).
@@ -788,7 +796,7 @@ created by this work; nothing was done on the PlayStation or Xbox registrations.
 Since 21 December 2026 the build work is assigned to Devin and ChatGPT (`coordination/PROTOCOL.md` and issues in the game repository); do not start it twice.
 
 1. Read this section and section 0, then `boardgame/PROJECT-STATE.md`.
-2. Ask the founder about PlayStation and Xbox; nothing else waits on the publisher.
+2. Nothing waits on the publisher or on the two consoles.
 3. If more than a few weeks have passed, re-read the fees, thresholds, review times, console rules and Godot's console status (sections 3 and 5).
 4. Start Phase 0 (section 6): the `board-geometry.json` exporter and the rules-pack builder in `boardgame/`; instrument the simulator to write traces;
    then the C# kernel in the game repository. None of this needs money or a sign-in.
