@@ -4,8 +4,7 @@
 // set the switch to false to take all three off.
 //
 // Every link carries the reader's language on (founder's instruction, 20 December 2026). The theory site answers at
-// /<lang>/ for all seven languages: where a translation is not ready yet it sends the reader to its English map by itself,
-// so a new language there needs no change here except the last words of the banner's lede.
+// /<lang>/ for all seven languages.
 import type { Lang } from "./i18n";
 
 const THEORY = "https://theory.islam.museum/";
