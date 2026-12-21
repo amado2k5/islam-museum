@@ -1,0 +1,3145 @@
+{
+ "board": {
+  "centre": 1012.5,
+  "disc_radius": 640.0,
+  "junction_half_angle": 7.0,
+  "limb": {
+   "inner_radius": 908.0,
+   "outer_radius": 962.0
+  },
+  "print_dpi": 300,
+  "print_size_inches": 20.25,
+  "ring": {
+   "centre_radius": 773.0,
+   "inner_radius": 646.0,
+   "outer_radius": 900.0
+  },
+  "ring_space_angle": 8.3,
+  "size": 2025.0
+ },
+ "coordinate_system": {
+  "angle": "degrees clockwise from the top of the printed board",
+  "origin": "board centre",
+  "units": "css_px",
+  "x": "right",
+  "y": "down"
+ },
+ "schema": "islam-o-polee-board-geometry/1",
+ "source": {
+  "data": "boardgame/data/core.yaml",
+  "file": "boardgame/build/board.py",
+  "note": "measurements and positions are read from the print-board source; pawn slots are stable digital placements inside the printed spaces"
+ },
+ "spaces": [
+  {
+   "angle": 180.0,
+   "center": {
+    "x": 0.0,
+    "y": 773.0
+   },
+   "chit_spot": null,
+   "id": "makkah",
+   "kind": "honoured",
+   "label": "Makkah",
+   "museum": "place/mecca",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 182.1518,
+     "radius": 745.5857,
+     "x": -27.9946,
+     "y": 745.06
+    },
+    {
+     "angle": 180.0,
+     "radius": 745.06,
+     "x": 0.0,
+     "y": 745.06
+    },
+    {
+     "angle": 177.8482,
+     "radius": 745.5857,
+     "x": 27.9946,
+     "y": 745.06
+    },
+    {
+     "angle": 182.0018,
+     "radius": 801.4291,
+     "x": -27.9946,
+     "y": 800.94
+    },
+    {
+     "angle": 180.0,
+     "radius": 800.94,
+     "x": 0.0,
+     "y": 800.94
+    },
+    {
+     "angle": 177.9982,
+     "radius": 801.4291,
+     "x": 27.9946,
+     "y": 800.94
+    }
+   ],
+   "radius": 773.0,
+   "road": "spine",
+   "route_index": 0,
+   "shape": {
+    "angle_end": 187.0,
+    "angle_start": 173.0,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "The Sanctuary"
+  },
+  {
+   "angle": 180.0,
+   "center": {
+    "x": 0.0,
+    "y": 480.0
+   },
+   "chit_spot": null,
+   "id": "madinah",
+   "kind": "honoured",
+   "label": "Madinah",
+   "museum": "place/medina",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 186.1674,
+     "radius": 549.1785,
+     "x": -59.0,
+     "y": 546.0
+    },
+    {
+     "angle": 180.0,
+     "radius": 546.0,
+     "x": 0.0,
+     "y": 546.0
+    },
+    {
+     "angle": 173.8326,
+     "radius": 549.1785,
+     "x": 59.0,
+     "y": 546.0
+    },
+    {
+     "angle": 185.701,
+     "radius": 593.9377,
+     "x": -59.0,
+     "y": 591.0
+    },
+    {
+     "angle": 180.0,
+     "radius": 591.0,
+     "x": 0.0,
+     "y": 591.0
+    },
+    {
+     "angle": 174.299,
+     "radius": 593.9377,
+     "x": 59.0,
+     "y": 591.0
+    }
+   ],
+   "radius": 480.0,
+   "road": "spine",
+   "route_index": 1,
+   "shape": {
+    "height": 300.0,
+    "type": "rect",
+    "width": 236.0,
+    "x": -118.0,
+    "y": 330.0
+   },
+   "title": "The City of the Prophet"
+  },
+  {
+   "angle": 180.0,
+   "center": {
+    "x": 0.0,
+    "y": 160.0
+   },
+   "chit_spot": null,
+   "id": "pilgrim-road",
+   "kind": "quest",
+   "label": "The Pilgrim Road",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 194.6312,
+     "radius": 233.5744,
+     "x": -59.0,
+     "y": 226.0
+    },
+    {
+     "angle": 180.0,
+     "radius": 226.0,
+     "x": 0.0,
+     "y": 226.0
+    },
+    {
+     "angle": 165.3688,
+     "radius": 233.5744,
+     "x": 59.0,
+     "y": 226.0
+    },
+    {
+     "angle": 192.2823,
+     "radius": 277.3482,
+     "x": -59.0,
+     "y": 271.0
+    },
+    {
+     "angle": 180.0,
+     "radius": 271.0,
+     "x": 0.0,
+     "y": 271.0
+    },
+    {
+     "angle": 167.7177,
+     "radius": 277.3482,
+     "x": 59.0,
+     "y": 271.0
+    }
+   ],
+   "radius": 160.0,
+   "road": "spine",
+   "route_index": 2,
+   "shape": {
+    "height": 300.0,
+    "type": "rect",
+    "width": 236.0,
+    "x": -118.0,
+    "y": 10.0
+   },
+   "title": "Oasis"
+  },
+  {
+   "angle": 0.0,
+   "center": {
+    "x": 0.0,
+    "y": -160.0
+   },
+   "chit_spot": null,
+   "id": "jerusalem",
+   "kind": "honoured",
+   "label": "Jerusalem",
+   "museum": "place/jerusalem",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 327.8852,
+     "radius": 110.982,
+     "x": -59.0,
+     "y": -94.0
+    },
+    {
+     "angle": 0.0,
+     "radius": 94.0,
+     "x": 0.0,
+     "y": -94.0
+    },
+    {
+     "angle": 32.1148,
+     "radius": 110.982,
+     "x": 59.0,
+     "y": -94.0
+    },
+    {
+     "angle": 309.7099,
+     "radius": 76.6942,
+     "x": -59.0,
+     "y": -49.0
+    },
+    {
+     "angle": 0.0,
+     "radius": 49.0,
+     "x": 0.0,
+     "y": -49.0
+    },
+    {
+     "angle": 50.2901,
+     "radius": 76.6942,
+     "x": 59.0,
+     "y": -49.0
+    }
+   ],
+   "radius": 160.0,
+   "road": "spine",
+   "route_index": 3,
+   "shape": {
+    "height": 300.0,
+    "type": "rect",
+    "width": 236.0,
+    "x": -118.0,
+    "y": -310.0
+   },
+   "title": "Al-Aqsa"
+  },
+  {
+   "angle": 0.0,
+   "center": {
+    "x": 0.0,
+    "y": -480.0
+   },
+   "chit_spot": {
+    "angle": 353.3278,
+    "radius": 533.6141,
+    "x": -62.0,
+    "y": -530.0
+   },
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "patron_marker_spot": {
+    "angle": 3.9958,
+    "radius": 545.3256,
+    "x": 38.0,
+    "y": -544.0
+   },
+   "pawn_slots": [
+    {
+     "angle": 351.8893,
+     "radius": 418.183,
+     "x": -59.0,
+     "y": -414.0
+    },
+    {
+     "angle": 0.0,
+     "radius": 414.0,
+     "x": 0.0,
+     "y": -414.0
+    },
+    {
+     "angle": 8.1107,
+     "radius": 418.183,
+     "x": 59.0,
+     "y": -414.0
+    },
+    {
+     "angle": 350.9158,
+     "radius": 373.687,
+     "x": -59.0,
+     "y": -369.0
+    },
+    {
+     "angle": 0.0,
+     "radius": 369.0,
+     "x": 0.0,
+     "y": -369.0
+    },
+    {
+     "angle": 9.0842,
+     "radius": 373.687,
+     "x": 59.0,
+     "y": -369.0
+    }
+   ],
+   "radius": 480.0,
+   "road": "spine",
+   "route_index": 4,
+   "shape": {
+    "height": 300.0,
+    "type": "rect",
+    "width": 236.0,
+    "x": -118.0,
+    "y": -630.0
+   }
+  },
+  {
+   "angle": 0.0,
+   "center": {
+    "x": 0.0,
+    "y": -773.0
+   },
+   "chit_spot": null,
+   "id": "crossroads",
+   "kind": "court",
+   "label": "Crossroads",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 2.1518,
+     "radius": 745.5857,
+     "x": 27.9946,
+     "y": -745.06
+    },
+    {
+     "angle": 0.0,
+     "radius": 745.06,
+     "x": 0.0,
+     "y": -745.06
+    },
+    {
+     "angle": 357.8482,
+     "radius": 745.5857,
+     "x": -27.9946,
+     "y": -745.06
+    },
+    {
+     "angle": 2.0018,
+     "radius": 801.4291,
+     "x": 27.9946,
+     "y": -800.94
+    },
+    {
+     "angle": 0.0,
+     "radius": 800.94,
+     "x": 0.0,
+     "y": -800.94
+    },
+    {
+     "angle": 357.9982,
+     "radius": 801.4291,
+     "x": -27.9946,
+     "y": -800.94
+    }
+   ],
+   "radius": 773.0,
+   "road": "spine",
+   "route_index": 5,
+   "shape": {
+    "angle_end": 7.0,
+    "angle_start": 353.0,
+    "crosses_zero": true,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Court of Learning"
+  },
+  {
+   "angle": 348.85,
+   "center": {
+    "x": -149.4814,
+    "y": -758.4091
+   },
+   "chit_spot": {
+    "angle": 348.85,
+    "radius": 693.0,
+    "x": -134.0111,
+    "y": -679.9191
+   },
+   "id": "aleppo",
+   "kind": "city",
+   "label": "Aleppo",
+   "patron_marker_spot": {
+    "angle": 350.874,
+    "radius": 764.4769,
+    "x": -121.2506,
+    "y": -754.8002
+   },
+   "pawn_slots": [
+    {
+     "angle": 351.0018,
+     "radius": 745.5857,
+     "x": -116.6122,
+     "y": -736.41
+    },
+    {
+     "angle": 348.85,
+     "radius": 745.06,
+     "x": -144.0784,
+     "y": -730.9965
+    },
+    {
+     "angle": 346.6982,
+     "radius": 745.5857,
+     "x": -171.5446,
+     "y": -725.5829
+    },
+    {
+     "angle": 350.8518,
+     "radius": 801.4291,
+     "x": -127.4181,
+     "y": -791.2352
+    },
+    {
+     "angle": 348.85,
+     "radius": 800.94,
+     "x": -154.8844,
+     "y": -785.8217
+    },
+    {
+     "angle": 346.8482,
+     "radius": 801.4291,
+     "x": -182.3506,
+     "y": -780.4081
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 0,
+   "shape": {
+    "angle_end": 353.0,
+    "angle_start": 344.7,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 340.55,
+   "center": {
+    "x": -257.3967,
+    "y": -728.8868
+   },
+   "chit_spot": {
+    "angle": 340.55,
+    "radius": 693.0,
+    "x": -230.758,
+    "y": -653.4522
+   },
+   "id": "konya",
+   "kind": "city",
+   "label": "Konya",
+   "patron_marker_spot": {
+    "angle": 342.574,
+    "radius": 764.4769,
+    "x": -228.9407,
+    "y": -729.391
+   },
+   "pawn_slots": [
+    {
+     "angle": 342.7018,
+     "radius": 745.5857,
+     "x": -221.6961,
+     "y": -711.863
+    },
+    {
+     "angle": 340.55,
+     "radius": 745.06,
+     "x": -248.0932,
+     "y": -702.5412
+    },
+    {
+     "angle": 338.3982,
+     "radius": 745.5857,
+     "x": -274.4902,
+     "y": -693.2195
+    },
+    {
+     "angle": 342.5518,
+     "radius": 801.4291,
+     "x": -240.3032,
+     "y": -764.5541
+    },
+    {
+     "angle": 340.55,
+     "radius": 800.94,
+     "x": -266.7003,
+     "y": -755.2323
+    },
+    {
+     "angle": 338.5482,
+     "radius": 801.4291,
+     "x": -293.0974,
+     "y": -745.9105
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 1,
+   "shape": {
+    "angle_end": 344.7,
+    "angle_start": 336.4,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 332.25,
+   "center": {
+    "x": -359.92,
+    "y": -684.0954
+   },
+   "chit_spot": {
+    "angle": 332.25,
+    "radius": 693.0,
+    "x": -322.6709,
+    "y": -613.2964
+   },
+   "id": "bursa",
+   "kind": "city",
+   "label": "Bursa",
+   "patron_marker_spot": {
+    "angle": 334.274,
+    "radius": 764.4769,
+    "x": -331.8348,
+    "y": -688.7021
+   },
+   "pawn_slots": [
+    {
+     "angle": 334.4018,
+     "radius": 745.5857,
+     "x": -322.1358,
+     "y": -672.4036
+    },
+    {
+     "angle": 332.25,
+     "radius": 745.06,
+     "x": -346.9108,
+     "y": -659.3689
+    },
+    {
+     "angle": 330.0982,
+     "radius": 745.5857,
+     "x": -371.6857,
+     "y": -646.3342
+    },
+    {
+     "angle": 334.2518,
+     "radius": 801.4291,
+     "x": -348.1544,
+     "y": -721.8567
+    },
+    {
+     "angle": 332.25,
+     "radius": 800.94,
+     "x": -372.9293,
+     "y": -708.822
+    },
+    {
+     "angle": 330.2482,
+     "radius": 801.4291,
+     "x": -397.7042,
+     "y": -695.7873
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 2,
+   "shape": {
+    "angle_end": 336.4,
+    "angle_start": 328.1,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 323.95,
+   "center": {
+    "x": -454.9036,
+    "y": -624.9734
+   },
+   "chit_spot": null,
+   "id": "court-west",
+   "kind": "court",
+   "label": "Court of Learning",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 326.1018,
+     "radius": 745.5857,
+     "x": -415.8274,
+     "y": -618.8584
+    },
+    {
+     "angle": 323.95,
+     "radius": 745.06,
+     "x": -438.4611,
+     "y": -602.3838
+    },
+    {
+     "angle": 321.7982,
+     "radius": 745.5857,
+     "x": -461.0949,
+     "y": -585.9092
+    },
+    {
+     "angle": 325.9518,
+     "radius": 801.4291,
+     "x": -448.7122,
+     "y": -664.0376
+    },
+    {
+     "angle": 323.95,
+     "radius": 800.94,
+     "x": -471.346,
+     "y": -647.563
+    },
+    {
+     "angle": 321.9482,
+     "radius": 801.4291,
+     "x": -493.9798,
+     "y": -631.0884
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 3,
+   "shape": {
+    "angle_end": 328.1,
+    "angle_start": 319.8,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Court of Learning"
+  },
+  {
+   "angle": 315.65,
+   "center": {
+    "x": -540.3576,
+    "y": -552.7591
+   },
+   "chit_spot": {
+    "angle": 315.65,
+    "radius": 693.0,
+    "x": -484.4344,
+    "y": -495.5525
+   },
+   "id": "istanbul",
+   "kind": "city",
+   "label": "Istanbul",
+   "patron_marker_spot": {
+    "angle": 317.674,
+    "radius": 764.4769,
+    "x": -514.759,
+    "y": -565.1975
+   },
+   "pawn_slots": [
+    {
+     "angle": 317.8018,
+     "radius": 745.5857,
+     "x": -500.8079,
+     "y": -552.3491
+    },
+    {
+     "angle": 315.65,
+     "radius": 745.06,
+     "x": -520.8264,
+     "y": -532.7797
+    },
+    {
+     "angle": 313.4982,
+     "radius": 745.5857,
+     "x": -540.8449,
+     "y": -513.2104
+    },
+    {
+     "angle": 317.6518,
+     "radius": 801.4291,
+     "x": -539.8703,
+     "y": -592.3079
+    },
+    {
+     "angle": 315.65,
+     "radius": 800.94,
+     "x": -559.8888,
+     "y": -572.7386
+    },
+    {
+     "angle": 313.6482,
+     "radius": 801.4291,
+     "x": -579.9073,
+     "y": -553.1692
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 4,
+   "shape": {
+    "angle_end": 319.8,
+    "angle_start": 311.5,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 307.35,
+   "center": {
+    "x": -614.492,
+    "y": -468.9655
+   },
+   "chit_spot": null,
+   "id": "middle-sea",
+   "kind": "hazard",
+   "label": "The Middle Sea",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 309.5018,
+     "radius": 745.5857,
+     "x": -575.2974,
+     "y": -474.2689
+    },
+    {
+     "angle": 307.35,
+     "radius": 745.06,
+     "x": -592.2812,
+     "y": -452.0148
+    },
+    {
+     "angle": 305.1982,
+     "radius": 745.5857,
+     "x": -609.2651,
+     "y": -429.7606
+    },
+    {
+     "angle": 309.3518,
+     "radius": 801.4291,
+     "x": -619.7189,
+     "y": -508.1703
+    },
+    {
+     "angle": 307.35,
+     "radius": 800.94,
+     "x": -636.7027,
+     "y": -485.9162
+    },
+    {
+     "angle": 305.3482,
+     "radius": 801.4291,
+     "x": -653.6866,
+     "y": -463.662
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 5,
+   "shape": {
+    "angle_end": 311.5,
+    "angle_start": 303.2,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Storm and calm"
+  },
+  {
+   "angle": 299.05,
+   "center": {
+    "x": -675.7537,
+    "y": -375.3477
+   },
+   "chit_spot": null,
+   "id": "tunis",
+   "kind": "harbour",
+   "label": "Tunis",
+   "patron_marker_spot": {
+    "angle": 301.074,
+    "radius": 764.4769,
+    "x": -654.7755,
+    "y": -394.5808
+   },
+   "pawn_slots": [
+    {
+     "angle": 301.2018,
+     "radius": 745.5857,
+     "x": -637.7353,
+     "y": -386.2536
+    },
+    {
+     "angle": 299.05,
+     "radius": 745.06,
+     "x": -651.3287,
+     "y": -361.7808
+    },
+    {
+     "angle": 296.8982,
+     "radius": 745.5857,
+     "x": -664.9221,
+     "y": -337.308
+    },
+    {
+     "angle": 301.0518,
+     "radius": 801.4291,
+     "x": -686.5853,
+     "y": -413.3874
+    },
+    {
+     "angle": 299.05,
+     "radius": 800.94,
+     "x": -700.1788,
+     "y": -388.9146
+    },
+    {
+     "angle": 297.0482,
+     "radius": 801.4291,
+     "x": -713.7722,
+     "y": -364.4418
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 6,
+   "shape": {
+    "angle_end": 303.2,
+    "angle_start": 294.9,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 290.75,
+   "center": {
+    "x": -722.8595,
+    "y": -273.867
+   },
+   "chit_spot": {
+    "angle": 290.75,
+    "radius": 693.0,
+    "x": -648.0487,
+    "y": -245.5237
+   },
+   "id": "kairouan",
+   "kind": "city",
+   "label": "Kairouan",
+   "patron_marker_spot": {
+    "angle": 292.774,
+    "radius": 764.4769,
+    "x": -704.8774,
+    "y": -295.927
+   },
+   "pawn_slots": [
+    {
+     "angle": 292.9018,
+     "radius": 745.5857,
+     "x": -686.8136,
+     "y": -290.1469
+    },
+    {
+     "angle": 290.75,
+     "radius": 745.06,
+     "x": -696.7318,
+     "y": -263.9681
+    },
+    {
+     "angle": 288.5982,
+     "radius": 745.5857,
+     "x": -706.6501,
+     "y": -237.7893
+    },
+    {
+     "angle": 292.7518,
+     "radius": 801.4291,
+     "x": -739.0689,
+     "y": -309.9446
+    },
+    {
+     "angle": 290.75,
+     "radius": 800.94,
+     "x": -748.9872,
+     "y": -283.7659
+    },
+    {
+     "angle": 288.7482,
+     "radius": 801.4291,
+     "x": -758.9054,
+     "y": -257.5871
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 7,
+   "shape": {
+    "angle_end": 294.9,
+    "angle_start": 286.6,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 282.45,
+   "center": {
+    "x": -754.8225,
+    "y": -166.6492
+   },
+   "chit_spot": {
+    "angle": 282.45,
+    "radius": 693.0,
+    "x": -676.7038,
+    "y": -149.4022
+   },
+   "id": "fez",
+   "kind": "city",
+   "label": "Fez",
+   "patron_marker_spot": {
+    "angle": 284.474,
+    "radius": 764.4769,
+    "x": -740.2133,
+    "y": -191.074
+   },
+   "pawn_slots": [
+    {
+     "angle": 284.6018,
+     "radius": 745.5857,
+     "x": -721.5043,
+     "y": -187.962
+    },
+    {
+     "angle": 282.45,
+     "radius": 745.06,
+     "x": -727.5396,
+     "y": -160.6257
+    },
+    {
+     "angle": 280.2982,
+     "radius": 745.5857,
+     "x": -733.5748,
+     "y": -133.2893
+    },
+    {
+     "angle": 284.4518,
+     "radius": 801.4291,
+     "x": -776.0702,
+     "y": -200.009
+    },
+    {
+     "angle": 282.45,
+     "radius": 800.94,
+     "x": -782.1055,
+     "y": -172.6727
+    },
+    {
+     "angle": 280.4482,
+     "radius": 801.4291,
+     "x": -788.1408,
+     "y": -145.3364
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 8,
+   "shape": {
+    "angle_end": 286.6,
+    "angle_start": 278.3,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 274.15,
+   "center": {
+    "x": -770.9732,
+    "y": -55.9403
+   },
+   "chit_spot": null,
+   "id": "khan-west",
+   "kind": "quest",
+   "label": "Oasis",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 276.3018,
+     "radius": 745.5857,
+     "x": -741.0805,
+     "y": -81.8396
+    },
+    {
+     "angle": 274.15,
+     "radius": 745.06,
+     "x": -743.1065,
+     "y": -53.9184
+    },
+    {
+     "angle": 271.9982,
+     "radius": 745.5857,
+     "x": -745.1324,
+     "y": -25.9971
+    },
+    {
+     "angle": 276.1518,
+     "radius": 801.4291,
+     "x": -796.814,
+     "y": -85.8835
+    },
+    {
+     "angle": 274.15,
+     "radius": 800.94,
+     "x": -798.8399,
+     "y": -57.9623
+    },
+    {
+     "angle": 272.1482,
+     "radius": 801.4291,
+     "x": -800.8659,
+     "y": -30.0411
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 9,
+   "shape": {
+    "angle_end": 278.3,
+    "angle_start": 270.0,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Oasis"
+  },
+  {
+   "angle": 265.85,
+   "center": {
+    "x": -770.9732,
+    "y": 55.9403
+   },
+   "chit_spot": {
+    "angle": 265.85,
+    "radius": 693.0,
+    "x": -691.183,
+    "y": 50.1509
+   },
+   "id": "cordoba",
+   "kind": "city",
+   "label": "Córdoba",
+   "patron_marker_spot": {
+    "angle": 267.874,
+    "radius": 764.4769,
+    "x": -763.9507,
+    "y": 28.3598
+   },
+   "pawn_slots": [
+    {
+     "angle": 268.0018,
+     "radius": 745.5857,
+     "x": -745.1324,
+     "y": 25.9971
+    },
+    {
+     "angle": 265.85,
+     "radius": 745.06,
+     "x": -743.1065,
+     "y": 53.9184
+    },
+    {
+     "angle": 263.6982,
+     "radius": 745.5857,
+     "x": -741.0805,
+     "y": 81.8396
+    },
+    {
+     "angle": 267.8518,
+     "radius": 801.4291,
+     "x": -800.8659,
+     "y": 30.0411
+    },
+    {
+     "angle": 265.85,
+     "radius": 800.94,
+     "x": -798.8399,
+     "y": 57.9623
+    },
+    {
+     "angle": 263.8482,
+     "radius": 801.4291,
+     "x": -796.814,
+     "y": 85.8835
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 10,
+   "shape": {
+    "angle_end": 270.0,
+    "angle_start": 261.7,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 257.55,
+   "center": {
+    "x": -754.8225,
+    "y": 166.6492
+   },
+   "chit_spot": {
+    "angle": 257.55,
+    "radius": 693.0,
+    "x": -676.7038,
+    "y": 149.4022
+   },
+   "id": "seville",
+   "kind": "city",
+   "label": "Seville",
+   "patron_marker_spot": {
+    "angle": 259.574,
+    "radius": 764.4769,
+    "x": -751.855,
+    "y": 138.3438
+   },
+   "pawn_slots": [
+    {
+     "angle": 259.7018,
+     "radius": 745.5857,
+     "x": -733.5748,
+     "y": 133.2893
+    },
+    {
+     "angle": 257.55,
+     "radius": 745.06,
+     "x": -727.5396,
+     "y": 160.6257
+    },
+    {
+     "angle": 255.3982,
+     "radius": 745.5857,
+     "x": -721.5043,
+     "y": 187.962
+    },
+    {
+     "angle": 259.5518,
+     "radius": 801.4291,
+     "x": -788.1408,
+     "y": 145.3364
+    },
+    {
+     "angle": 257.55,
+     "radius": 800.94,
+     "x": -782.1055,
+     "y": 172.6727
+    },
+    {
+     "angle": 255.5482,
+     "radius": 801.4291,
+     "x": -776.0702,
+     "y": 200.009
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 11,
+   "shape": {
+    "angle_end": 261.7,
+    "angle_start": 253.4,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 249.25,
+   "center": {
+    "x": -722.8595,
+    "y": 273.867
+   },
+   "chit_spot": {
+    "angle": 249.25,
+    "radius": 693.0,
+    "x": -648.0487,
+    "y": 245.5237
+   },
+   "id": "granada",
+   "kind": "city",
+   "label": "Granada",
+   "patron_marker_spot": {
+    "angle": 251.274,
+    "radius": 764.4769,
+    "x": -724.0092,
+    "y": 245.4297
+   },
+   "pawn_slots": [
+    {
+     "angle": 251.4018,
+     "radius": 745.5857,
+     "x": -706.6501,
+     "y": 237.7893
+    },
+    {
+     "angle": 249.25,
+     "radius": 745.06,
+     "x": -696.7318,
+     "y": 263.9681
+    },
+    {
+     "angle": 247.0982,
+     "radius": 745.5857,
+     "x": -686.8136,
+     "y": 290.1469
+    },
+    {
+     "angle": 251.2518,
+     "radius": 801.4291,
+     "x": -758.9054,
+     "y": 257.5871
+    },
+    {
+     "angle": 249.25,
+     "radius": 800.94,
+     "x": -748.9872,
+     "y": 283.7659
+    },
+    {
+     "angle": 247.2482,
+     "radius": 801.4291,
+     "x": -739.0689,
+     "y": 309.9446
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 12,
+   "shape": {
+    "angle_end": 253.4,
+    "angle_start": 245.1,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 240.95,
+   "center": {
+    "x": -675.7537,
+    "y": 375.3477
+   },
+   "chit_spot": {
+    "angle": 240.95,
+    "radius": 693.0,
+    "x": -605.818,
+    "y": 336.5019
+   },
+   "id": "marrakesh",
+   "kind": "city",
+   "label": "Marrakesh",
+   "patron_marker_spot": {
+    "angle": 242.974,
+    "radius": 764.4769,
+    "x": -680.9964,
+    "y": 347.3742
+   },
+   "pawn_slots": [
+    {
+     "angle": 243.1018,
+     "radius": 745.5857,
+     "x": -664.9221,
+     "y": 337.308
+    },
+    {
+     "angle": 240.95,
+     "radius": 745.06,
+     "x": -651.3287,
+     "y": 361.7808
+    },
+    {
+     "angle": 238.7982,
+     "radius": 745.5857,
+     "x": -637.7353,
+     "y": 386.2536
+    },
+    {
+     "angle": 242.9518,
+     "radius": 801.4291,
+     "x": -713.7722,
+     "y": 364.4418
+    },
+    {
+     "angle": 240.95,
+     "radius": 800.94,
+     "x": -700.1788,
+     "y": 388.9146
+    },
+    {
+     "angle": 238.9482,
+     "radius": 801.4291,
+     "x": -686.5853,
+     "y": 413.3874
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 13,
+   "shape": {
+    "angle_end": 245.1,
+    "angle_start": 236.8,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 232.65,
+   "center": {
+    "x": -614.492,
+    "y": 468.9655
+   },
+   "chit_spot": null,
+   "id": "great-desert",
+   "kind": "hazard",
+   "label": "The Great Desert",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 234.8018,
+     "radius": 745.5857,
+     "x": -609.2651,
+     "y": 429.7606
+    },
+    {
+     "angle": 232.65,
+     "radius": 745.06,
+     "x": -592.2812,
+     "y": 452.0148
+    },
+    {
+     "angle": 230.4982,
+     "radius": 745.5857,
+     "x": -575.2974,
+     "y": 474.2689
+    },
+    {
+     "angle": 234.6518,
+     "radius": 801.4291,
+     "x": -653.6866,
+     "y": 463.662
+    },
+    {
+     "angle": 232.65,
+     "radius": 800.94,
+     "x": -636.7027,
+     "y": 485.9162
+    },
+    {
+     "angle": 230.6482,
+     "radius": 801.4291,
+     "x": -619.7189,
+     "y": 508.1703
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 14,
+   "shape": {
+    "angle_end": 236.8,
+    "angle_start": 228.5,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Thirst and stars"
+  },
+  {
+   "angle": 224.35,
+   "center": {
+    "x": -540.3576,
+    "y": 552.7591
+   },
+   "chit_spot": {
+    "angle": 224.35,
+    "radius": 693.0,
+    "x": -484.4344,
+    "y": 495.5525
+   },
+   "id": "timbuktu",
+   "kind": "city",
+   "label": "Timbuktu",
+   "patron_marker_spot": {
+    "angle": 226.374,
+    "radius": 764.4769,
+    "x": -553.3735,
+    "y": 527.4493
+   },
+   "pawn_slots": [
+    {
+     "angle": 226.5018,
+     "radius": 745.5857,
+     "x": -540.8449,
+     "y": 513.2104
+    },
+    {
+     "angle": 224.35,
+     "radius": 745.06,
+     "x": -520.8264,
+     "y": 532.7797
+    },
+    {
+     "angle": 222.1982,
+     "radius": 745.5857,
+     "x": -500.8079,
+     "y": 552.3491
+    },
+    {
+     "angle": 226.3518,
+     "radius": 801.4291,
+     "x": -579.9073,
+     "y": 553.1692
+    },
+    {
+     "angle": 224.35,
+     "radius": 800.94,
+     "x": -559.8888,
+     "y": 572.7386
+    },
+    {
+     "angle": 222.3482,
+     "radius": 801.4291,
+     "x": -539.8703,
+     "y": 592.3079
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 15,
+   "shape": {
+    "angle_end": 228.5,
+    "angle_start": 220.2,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 216.05,
+   "center": {
+    "x": -454.9036,
+    "y": 624.9734
+   },
+   "chit_spot": {
+    "angle": 216.05,
+    "radius": 693.0,
+    "x": -407.8243,
+    "y": 560.2931
+   },
+   "id": "kano",
+   "kind": "city",
+   "label": "Kano",
+   "patron_marker_spot": {
+    "angle": 218.074,
+    "radius": 764.4769,
+    "x": -471.4367,
+    "y": 601.8076
+   },
+   "pawn_slots": [
+    {
+     "angle": 218.2018,
+     "radius": 745.5857,
+     "x": -461.0949,
+     "y": 585.9092
+    },
+    {
+     "angle": 216.05,
+     "radius": 745.06,
+     "x": -438.4611,
+     "y": 602.3838
+    },
+    {
+     "angle": 213.8982,
+     "radius": 745.5857,
+     "x": -415.8274,
+     "y": 618.8584
+    },
+    {
+     "angle": 218.0518,
+     "radius": 801.4291,
+     "x": -493.9798,
+     "y": 631.0884
+    },
+    {
+     "angle": 216.05,
+     "radius": 800.94,
+     "x": -471.346,
+     "y": 647.563
+    },
+    {
+     "angle": 214.0482,
+     "radius": 801.4291,
+     "x": -448.7122,
+     "y": 664.0376
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 16,
+   "shape": {
+    "angle_end": 220.2,
+    "angle_start": 211.9,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 207.75,
+   "center": {
+    "x": -359.92,
+    "y": 684.0954
+   },
+   "chit_spot": null,
+   "id": "khan-nile",
+   "kind": "quest",
+   "label": "Oasis",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 209.9018,
+     "radius": 745.5857,
+     "x": -371.6857,
+     "y": 646.3342
+    },
+    {
+     "angle": 207.75,
+     "radius": 745.06,
+     "x": -346.9108,
+     "y": 659.3689
+    },
+    {
+     "angle": 205.5982,
+     "radius": 745.5857,
+     "x": -322.1358,
+     "y": 672.4036
+    },
+    {
+     "angle": 209.7518,
+     "radius": 801.4291,
+     "x": -397.7042,
+     "y": 695.7873
+    },
+    {
+     "angle": 207.75,
+     "radius": 800.94,
+     "x": -372.9293,
+     "y": 708.822
+    },
+    {
+     "angle": 205.7482,
+     "radius": 801.4291,
+     "x": -348.1544,
+     "y": 721.8567
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 17,
+   "shape": {
+    "angle_end": 211.9,
+    "angle_start": 203.6,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Oasis"
+  },
+  {
+   "angle": 199.45,
+   "center": {
+    "x": -257.3967,
+    "y": 728.8868
+   },
+   "chit_spot": {
+    "angle": 199.45,
+    "radius": 693.0,
+    "x": -230.758,
+    "y": 653.4522
+   },
+   "id": "alexandria",
+   "kind": "city",
+   "label": "Alexandria",
+   "patron_marker_spot": {
+    "angle": 201.474,
+    "radius": 764.4769,
+    "x": -279.859,
+    "y": 711.4098
+   },
+   "pawn_slots": [
+    {
+     "angle": 201.6018,
+     "radius": 745.5857,
+     "x": -274.4902,
+     "y": 693.2195
+    },
+    {
+     "angle": 199.45,
+     "radius": 745.06,
+     "x": -248.0932,
+     "y": 702.5412
+    },
+    {
+     "angle": 197.2982,
+     "radius": 745.5857,
+     "x": -221.6961,
+     "y": 711.863
+    },
+    {
+     "angle": 201.4518,
+     "radius": 801.4291,
+     "x": -293.0974,
+     "y": 745.9105
+    },
+    {
+     "angle": 199.45,
+     "radius": 800.94,
+     "x": -266.7003,
+     "y": 755.2323
+    },
+    {
+     "angle": 197.4482,
+     "radius": 801.4291,
+     "x": -240.3032,
+     "y": 764.5541
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 18,
+   "shape": {
+    "angle_end": 203.6,
+    "angle_start": 195.3,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 191.15,
+   "center": {
+    "x": -149.4814,
+    "y": 758.4091
+   },
+   "chit_spot": {
+    "angle": 191.15,
+    "radius": 693.0,
+    "x": -134.0111,
+    "y": 679.9191
+   },
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "patron_marker_spot": {
+    "angle": 193.174,
+    "radius": 764.4769,
+    "x": -174.2313,
+    "y": 744.3577
+   },
+   "pawn_slots": [
+    {
+     "angle": 193.3018,
+     "radius": 745.5857,
+     "x": -171.5446,
+     "y": 725.5829
+    },
+    {
+     "angle": 191.15,
+     "radius": 745.06,
+     "x": -144.0784,
+     "y": 730.9965
+    },
+    {
+     "angle": 188.9982,
+     "radius": 745.5857,
+     "x": -116.6122,
+     "y": 736.41
+    },
+    {
+     "angle": 193.1518,
+     "radius": 801.4291,
+     "x": -182.3506,
+     "y": 780.4081
+    },
+    {
+     "angle": 191.15,
+     "radius": 800.94,
+     "x": -154.8844,
+     "y": 785.8217
+    },
+    {
+     "angle": 189.1482,
+     "radius": 801.4291,
+     "x": -127.4181,
+     "y": 791.2352
+    }
+   ],
+   "radius": 773.0,
+   "road": "west",
+   "route_index": 19,
+   "shape": {
+    "angle_end": 195.3,
+    "angle_start": 187.0,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 11.15,
+   "center": {
+    "x": 149.4814,
+    "y": -758.4091
+   },
+   "chit_spot": {
+    "angle": 11.15,
+    "radius": 693.0,
+    "x": 134.0111,
+    "y": -679.9191
+   },
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "patron_marker_spot": {
+    "angle": 13.174,
+    "radius": 764.4769,
+    "x": 174.2313,
+    "y": -744.3577
+   },
+   "pawn_slots": [
+    {
+     "angle": 13.3018,
+     "radius": 745.5857,
+     "x": 171.5446,
+     "y": -725.5829
+    },
+    {
+     "angle": 11.15,
+     "radius": 745.06,
+     "x": 144.0784,
+     "y": -730.9965
+    },
+    {
+     "angle": 8.9982,
+     "radius": 745.5857,
+     "x": 116.6122,
+     "y": -736.41
+    },
+    {
+     "angle": 13.1518,
+     "radius": 801.4291,
+     "x": 182.3506,
+     "y": -780.4081
+    },
+    {
+     "angle": 11.15,
+     "radius": 800.94,
+     "x": 154.8844,
+     "y": -785.8217
+    },
+    {
+     "angle": 9.1482,
+     "radius": 801.4291,
+     "x": 127.4181,
+     "y": -791.2352
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 0,
+   "shape": {
+    "angle_end": 15.3,
+    "angle_start": 7.0,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 19.45,
+   "center": {
+    "x": 257.3967,
+    "y": -728.8868
+   },
+   "chit_spot": {
+    "angle": 19.45,
+    "radius": 693.0,
+    "x": 230.758,
+    "y": -653.4522
+   },
+   "id": "kufa",
+   "kind": "city",
+   "label": "Kufa",
+   "patron_marker_spot": {
+    "angle": 21.474,
+    "radius": 764.4769,
+    "x": 279.859,
+    "y": -711.4098
+   },
+   "pawn_slots": [
+    {
+     "angle": 21.6018,
+     "radius": 745.5857,
+     "x": 274.4902,
+     "y": -693.2195
+    },
+    {
+     "angle": 19.45,
+     "radius": 745.06,
+     "x": 248.0932,
+     "y": -702.5412
+    },
+    {
+     "angle": 17.2982,
+     "radius": 745.5857,
+     "x": 221.6961,
+     "y": -711.863
+    },
+    {
+     "angle": 21.4518,
+     "radius": 801.4291,
+     "x": 293.0974,
+     "y": -745.9105
+    },
+    {
+     "angle": 19.45,
+     "radius": 800.94,
+     "x": 266.7003,
+     "y": -755.2323
+    },
+    {
+     "angle": 17.4482,
+     "radius": 801.4291,
+     "x": 240.3032,
+     "y": -764.5541
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 1,
+   "shape": {
+    "angle_end": 23.6,
+    "angle_start": 15.3,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 27.75,
+   "center": {
+    "x": 359.92,
+    "y": -684.0954
+   },
+   "chit_spot": {
+    "angle": 27.75,
+    "radius": 693.0,
+    "x": 322.6709,
+    "y": -613.2964
+   },
+   "id": "basra",
+   "kind": "city",
+   "label": "Basra",
+   "patron_marker_spot": {
+    "angle": 29.774,
+    "radius": 764.4769,
+    "x": 379.6242,
+    "y": -663.559
+   },
+   "pawn_slots": [
+    {
+     "angle": 29.9018,
+     "radius": 745.5857,
+     "x": 371.6857,
+     "y": -646.3342
+    },
+    {
+     "angle": 27.75,
+     "radius": 745.06,
+     "x": 346.9108,
+     "y": -659.3689
+    },
+    {
+     "angle": 25.5982,
+     "radius": 745.5857,
+     "x": 322.1358,
+     "y": -672.4036
+    },
+    {
+     "angle": 29.7518,
+     "radius": 801.4291,
+     "x": 397.7042,
+     "y": -695.7873
+    },
+    {
+     "angle": 27.75,
+     "radius": 800.94,
+     "x": 372.9293,
+     "y": -708.822
+    },
+    {
+     "angle": 25.7482,
+     "radius": 801.4291,
+     "x": 348.1544,
+     "y": -721.8567
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 2,
+   "shape": {
+    "angle_end": 31.9,
+    "angle_start": 23.6,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 36.05,
+   "center": {
+    "x": 454.9036,
+    "y": -624.9734
+   },
+   "chit_spot": null,
+   "id": "khan-gulf",
+   "kind": "quest",
+   "label": "Oasis",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 38.2018,
+     "radius": 745.5857,
+     "x": 461.0949,
+     "y": -585.9092
+    },
+    {
+     "angle": 36.05,
+     "radius": 745.06,
+     "x": 438.4611,
+     "y": -602.3838
+    },
+    {
+     "angle": 33.8982,
+     "radius": 745.5857,
+     "x": 415.8274,
+     "y": -618.8584
+    },
+    {
+     "angle": 38.0518,
+     "radius": 801.4291,
+     "x": 493.9798,
+     "y": -631.0884
+    },
+    {
+     "angle": 36.05,
+     "radius": 800.94,
+     "x": 471.346,
+     "y": -647.563
+    },
+    {
+     "angle": 34.0482,
+     "radius": 801.4291,
+     "x": 448.7122,
+     "y": -664.0376
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 3,
+   "shape": {
+    "angle_end": 40.2,
+    "angle_start": 31.9,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Oasis"
+  },
+  {
+   "angle": 44.35,
+   "center": {
+    "x": 540.3576,
+    "y": -552.7591
+   },
+   "chit_spot": {
+    "angle": 44.35,
+    "radius": 693.0,
+    "x": 484.4344,
+    "y": -495.5525
+   },
+   "id": "shiraz",
+   "kind": "city",
+   "label": "Shiraz",
+   "patron_marker_spot": {
+    "angle": 46.374,
+    "radius": 764.4769,
+    "x": 553.3735,
+    "y": -527.4493
+   },
+   "pawn_slots": [
+    {
+     "angle": 46.5018,
+     "radius": 745.5857,
+     "x": 540.8449,
+     "y": -513.2104
+    },
+    {
+     "angle": 44.35,
+     "radius": 745.06,
+     "x": 520.8264,
+     "y": -532.7797
+    },
+    {
+     "angle": 42.1982,
+     "radius": 745.5857,
+     "x": 500.8079,
+     "y": -552.3491
+    },
+    {
+     "angle": 46.3518,
+     "radius": 801.4291,
+     "x": 579.9073,
+     "y": -553.1692
+    },
+    {
+     "angle": 44.35,
+     "radius": 800.94,
+     "x": 559.8888,
+     "y": -572.7386
+    },
+    {
+     "angle": 42.3482,
+     "radius": 801.4291,
+     "x": 539.8703,
+     "y": -592.3079
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 4,
+   "shape": {
+    "angle_end": 48.5,
+    "angle_start": 40.2,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 52.65,
+   "center": {
+    "x": 614.492,
+    "y": -468.9655
+   },
+   "chit_spot": {
+    "angle": 52.65,
+    "radius": 693.0,
+    "x": 550.8964,
+    "y": -420.4309
+   },
+   "id": "isfahan",
+   "kind": "city",
+   "label": "Isfahan",
+   "patron_marker_spot": {
+    "angle": 54.674,
+    "radius": 764.4769,
+    "x": 623.7179,
+    "y": -442.0418
+   },
+   "pawn_slots": [
+    {
+     "angle": 54.8018,
+     "radius": 745.5857,
+     "x": 609.2651,
+     "y": -429.7606
+    },
+    {
+     "angle": 52.65,
+     "radius": 745.06,
+     "x": 592.2812,
+     "y": -452.0148
+    },
+    {
+     "angle": 50.4982,
+     "radius": 745.5857,
+     "x": 575.2974,
+     "y": -474.2689
+    },
+    {
+     "angle": 54.6518,
+     "radius": 801.4291,
+     "x": 653.6866,
+     "y": -463.662
+    },
+    {
+     "angle": 52.65,
+     "radius": 800.94,
+     "x": 636.7027,
+     "y": -485.9162
+    },
+    {
+     "angle": 50.6482,
+     "radius": 801.4291,
+     "x": 619.7189,
+     "y": -508.1703
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 5,
+   "shape": {
+    "angle_end": 56.8,
+    "angle_start": 48.5,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 60.95,
+   "center": {
+    "x": 675.7537,
+    "y": -375.3477
+   },
+   "chit_spot": {
+    "angle": 60.95,
+    "radius": 693.0,
+    "x": 605.818,
+    "y": -336.5019
+   },
+   "id": "nishapur",
+   "kind": "city",
+   "label": "Nishapur",
+   "patron_marker_spot": {
+    "angle": 62.974,
+    "radius": 764.4769,
+    "x": 680.9964,
+    "y": -347.3742
+   },
+   "pawn_slots": [
+    {
+     "angle": 63.1018,
+     "radius": 745.5857,
+     "x": 664.9221,
+     "y": -337.308
+    },
+    {
+     "angle": 60.95,
+     "radius": 745.06,
+     "x": 651.3287,
+     "y": -361.7808
+    },
+    {
+     "angle": 58.7982,
+     "radius": 745.5857,
+     "x": 637.7353,
+     "y": -386.2536
+    },
+    {
+     "angle": 62.9518,
+     "radius": 801.4291,
+     "x": 713.7722,
+     "y": -364.4418
+    },
+    {
+     "angle": 60.95,
+     "radius": 800.94,
+     "x": 700.1788,
+     "y": -388.9146
+    },
+    {
+     "angle": 58.9482,
+     "radius": 801.4291,
+     "x": 686.5853,
+     "y": -413.3874
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 6,
+   "shape": {
+    "angle_end": 65.1,
+    "angle_start": 56.8,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 69.25,
+   "center": {
+    "x": 722.8595,
+    "y": -273.867
+   },
+   "chit_spot": null,
+   "id": "court-east",
+   "kind": "court",
+   "label": "Court of Learning",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 71.4018,
+     "radius": 745.5857,
+     "x": 706.6501,
+     "y": -237.7893
+    },
+    {
+     "angle": 69.25,
+     "radius": 745.06,
+     "x": 696.7318,
+     "y": -263.9681
+    },
+    {
+     "angle": 67.0982,
+     "radius": 745.5857,
+     "x": 686.8136,
+     "y": -290.1469
+    },
+    {
+     "angle": 71.2518,
+     "radius": 801.4291,
+     "x": 758.9054,
+     "y": -257.5871
+    },
+    {
+     "angle": 69.25,
+     "radius": 800.94,
+     "x": 748.9872,
+     "y": -283.7659
+    },
+    {
+     "angle": 67.2482,
+     "radius": 801.4291,
+     "x": 739.0689,
+     "y": -309.9446
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 7,
+   "shape": {
+    "angle_end": 73.4,
+    "angle_start": 65.1,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Court of Learning"
+  },
+  {
+   "angle": 77.55,
+   "center": {
+    "x": 754.8225,
+    "y": -166.6492
+   },
+   "chit_spot": {
+    "angle": 77.55,
+    "radius": 693.0,
+    "x": 676.7038,
+    "y": -149.4022
+   },
+   "id": "bukhara",
+   "kind": "city",
+   "label": "Bukhara",
+   "patron_marker_spot": {
+    "angle": 79.574,
+    "radius": 764.4769,
+    "x": 751.855,
+    "y": -138.3438
+   },
+   "pawn_slots": [
+    {
+     "angle": 79.7018,
+     "radius": 745.5857,
+     "x": 733.5748,
+     "y": -133.2893
+    },
+    {
+     "angle": 77.55,
+     "radius": 745.06,
+     "x": 727.5396,
+     "y": -160.6257
+    },
+    {
+     "angle": 75.3982,
+     "radius": 745.5857,
+     "x": 721.5043,
+     "y": -187.962
+    },
+    {
+     "angle": 79.5518,
+     "radius": 801.4291,
+     "x": 788.1408,
+     "y": -145.3364
+    },
+    {
+     "angle": 77.55,
+     "radius": 800.94,
+     "x": 782.1055,
+     "y": -172.6727
+    },
+    {
+     "angle": 75.5482,
+     "radius": 801.4291,
+     "x": 776.0702,
+     "y": -200.009
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 8,
+   "shape": {
+    "angle_end": 81.7,
+    "angle_start": 73.4,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 85.85,
+   "center": {
+    "x": 770.9732,
+    "y": -55.9403
+   },
+   "chit_spot": {
+    "angle": 85.85,
+    "radius": 693.0,
+    "x": 691.183,
+    "y": -50.1509
+   },
+   "id": "samarkand",
+   "kind": "city",
+   "label": "Samarkand",
+   "patron_marker_spot": {
+    "angle": 87.874,
+    "radius": 764.4769,
+    "x": 763.9507,
+    "y": -28.3598
+   },
+   "pawn_slots": [
+    {
+     "angle": 88.0018,
+     "radius": 745.5857,
+     "x": 745.1324,
+     "y": -25.9971
+    },
+    {
+     "angle": 85.85,
+     "radius": 745.06,
+     "x": 743.1065,
+     "y": -53.9184
+    },
+    {
+     "angle": 83.6982,
+     "radius": 745.5857,
+     "x": 741.0805,
+     "y": -81.8396
+    },
+    {
+     "angle": 87.8518,
+     "radius": 801.4291,
+     "x": 800.8659,
+     "y": -30.0411
+    },
+    {
+     "angle": 85.85,
+     "radius": 800.94,
+     "x": 798.8399,
+     "y": -57.9623
+    },
+    {
+     "angle": 83.8482,
+     "radius": 801.4291,
+     "x": 796.814,
+     "y": -85.8835
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 9,
+   "shape": {
+    "angle_end": 90.0,
+    "angle_start": 81.7,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 94.15,
+   "center": {
+    "x": 770.9732,
+    "y": 55.9403
+   },
+   "chit_spot": null,
+   "id": "steppe-road",
+   "kind": "hazard",
+   "label": "The Steppe Road",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 96.3018,
+     "radius": 745.5857,
+     "x": 741.0805,
+     "y": 81.8396
+    },
+    {
+     "angle": 94.15,
+     "radius": 745.06,
+     "x": 743.1065,
+     "y": 53.9184
+    },
+    {
+     "angle": 91.9982,
+     "radius": 745.5857,
+     "x": 745.1324,
+     "y": 25.9971
+    },
+    {
+     "angle": 96.1518,
+     "radius": 801.4291,
+     "x": 796.814,
+     "y": 85.8835
+    },
+    {
+     "angle": 94.15,
+     "radius": 800.94,
+     "x": 798.8399,
+     "y": 57.9623
+    },
+    {
+     "angle": 92.1482,
+     "radius": 801.4291,
+     "x": 800.8659,
+     "y": 30.0411
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 10,
+   "shape": {
+    "angle_end": 98.3,
+    "angle_start": 90.0,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Snow and passes"
+  },
+  {
+   "angle": 102.45,
+   "center": {
+    "x": 754.8225,
+    "y": 166.6492
+   },
+   "chit_spot": {
+    "angle": 102.45,
+    "radius": 693.0,
+    "x": 676.7038,
+    "y": 149.4022
+   },
+   "id": "herat",
+   "kind": "city",
+   "label": "Herat",
+   "patron_marker_spot": {
+    "angle": 104.474,
+    "radius": 764.4769,
+    "x": 740.2133,
+    "y": 191.074
+   },
+   "pawn_slots": [
+    {
+     "angle": 104.6018,
+     "radius": 745.5857,
+     "x": 721.5043,
+     "y": 187.962
+    },
+    {
+     "angle": 102.45,
+     "radius": 745.06,
+     "x": 727.5396,
+     "y": 160.6257
+    },
+    {
+     "angle": 100.2982,
+     "radius": 745.5857,
+     "x": 733.5748,
+     "y": 133.2893
+    },
+    {
+     "angle": 104.4518,
+     "radius": 801.4291,
+     "x": 776.0702,
+     "y": 200.009
+    },
+    {
+     "angle": 102.45,
+     "radius": 800.94,
+     "x": 782.1055,
+     "y": 172.6727
+    },
+    {
+     "angle": 100.4482,
+     "radius": 801.4291,
+     "x": 788.1408,
+     "y": 145.3364
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 11,
+   "shape": {
+    "angle_end": 106.6,
+    "angle_start": 98.3,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 110.75,
+   "center": {
+    "x": 722.8595,
+    "y": 273.867
+   },
+   "chit_spot": {
+    "angle": 110.75,
+    "radius": 693.0,
+    "x": 648.0487,
+    "y": 245.5237
+   },
+   "id": "lahore",
+   "kind": "city",
+   "label": "Lahore",
+   "patron_marker_spot": {
+    "angle": 112.774,
+    "radius": 764.4769,
+    "x": 704.8774,
+    "y": 295.927
+   },
+   "pawn_slots": [
+    {
+     "angle": 112.9018,
+     "radius": 745.5857,
+     "x": 686.8136,
+     "y": 290.1469
+    },
+    {
+     "angle": 110.75,
+     "radius": 745.06,
+     "x": 696.7318,
+     "y": 263.9681
+    },
+    {
+     "angle": 108.5982,
+     "radius": 745.5857,
+     "x": 706.6501,
+     "y": 237.7893
+    },
+    {
+     "angle": 112.7518,
+     "radius": 801.4291,
+     "x": 739.0689,
+     "y": 309.9446
+    },
+    {
+     "angle": 110.75,
+     "radius": 800.94,
+     "x": 748.9872,
+     "y": 283.7659
+    },
+    {
+     "angle": 108.7482,
+     "radius": 801.4291,
+     "x": 758.9054,
+     "y": 257.5871
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 12,
+   "shape": {
+    "angle_end": 114.9,
+    "angle_start": 106.6,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 119.05,
+   "center": {
+    "x": 675.7537,
+    "y": 375.3477
+   },
+   "chit_spot": {
+    "angle": 119.05,
+    "radius": 693.0,
+    "x": 605.818,
+    "y": 336.5019
+   },
+   "id": "delhi",
+   "kind": "city",
+   "label": "Delhi",
+   "patron_marker_spot": {
+    "angle": 121.074,
+    "radius": 764.4769,
+    "x": 654.7755,
+    "y": 394.5808
+   },
+   "pawn_slots": [
+    {
+     "angle": 121.2018,
+     "radius": 745.5857,
+     "x": 637.7353,
+     "y": 386.2536
+    },
+    {
+     "angle": 119.05,
+     "radius": 745.06,
+     "x": 651.3287,
+     "y": 361.7808
+    },
+    {
+     "angle": 116.8982,
+     "radius": 745.5857,
+     "x": 664.9221,
+     "y": 337.308
+    },
+    {
+     "angle": 121.0518,
+     "radius": 801.4291,
+     "x": 686.5853,
+     "y": 413.3874
+    },
+    {
+     "angle": 119.05,
+     "radius": 800.94,
+     "x": 700.1788,
+     "y": 388.9146
+    },
+    {
+     "angle": 117.0482,
+     "radius": 801.4291,
+     "x": 713.7722,
+     "y": 364.4418
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 13,
+   "shape": {
+    "angle_end": 123.2,
+    "angle_start": 114.9,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 127.35,
+   "center": {
+    "x": 614.492,
+    "y": 468.9655
+   },
+   "chit_spot": null,
+   "id": "khan-hind",
+   "kind": "quest",
+   "label": "Oasis",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 129.5018,
+     "radius": 745.5857,
+     "x": 575.2974,
+     "y": 474.2689
+    },
+    {
+     "angle": 127.35,
+     "radius": 745.06,
+     "x": 592.2812,
+     "y": 452.0148
+    },
+    {
+     "angle": 125.1982,
+     "radius": 745.5857,
+     "x": 609.2651,
+     "y": 429.7606
+    },
+    {
+     "angle": 129.3518,
+     "radius": 801.4291,
+     "x": 619.7189,
+     "y": 508.1703
+    },
+    {
+     "angle": 127.35,
+     "radius": 800.94,
+     "x": 636.7027,
+     "y": 485.9162
+    },
+    {
+     "angle": 125.3482,
+     "radius": 801.4291,
+     "x": 653.6866,
+     "y": 463.662
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 14,
+   "shape": {
+    "angle_end": 131.5,
+    "angle_start": 123.2,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Oasis"
+  },
+  {
+   "angle": 135.65,
+   "center": {
+    "x": 540.3576,
+    "y": 552.7591
+   },
+   "chit_spot": {
+    "angle": 135.65,
+    "radius": 693.0,
+    "x": 484.4344,
+    "y": 495.5525
+   },
+   "id": "agra",
+   "kind": "city",
+   "label": "Agra",
+   "patron_marker_spot": {
+    "angle": 137.674,
+    "radius": 764.4769,
+    "x": 514.759,
+    "y": 565.1975
+   },
+   "pawn_slots": [
+    {
+     "angle": 137.8018,
+     "radius": 745.5857,
+     "x": 500.8079,
+     "y": 552.3491
+    },
+    {
+     "angle": 135.65,
+     "radius": 745.06,
+     "x": 520.8264,
+     "y": 532.7797
+    },
+    {
+     "angle": 133.4982,
+     "radius": 745.5857,
+     "x": 540.8449,
+     "y": 513.2104
+    },
+    {
+     "angle": 137.6518,
+     "radius": 801.4291,
+     "x": 539.8703,
+     "y": 592.3079
+    },
+    {
+     "angle": 135.65,
+     "radius": 800.94,
+     "x": 559.8888,
+     "y": 572.7386
+    },
+    {
+     "angle": 133.6482,
+     "radius": 801.4291,
+     "x": 579.9073,
+     "y": 553.1692
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 15,
+   "shape": {
+    "angle_end": 139.8,
+    "angle_start": 131.5,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 143.95,
+   "center": {
+    "x": 454.9036,
+    "y": 624.9734
+   },
+   "chit_spot": null,
+   "id": "malacca",
+   "kind": "harbour",
+   "label": "Malacca",
+   "patron_marker_spot": {
+    "angle": 145.974,
+    "radius": 764.4769,
+    "x": 427.7775,
+    "y": 633.5861
+   },
+   "pawn_slots": [
+    {
+     "angle": 146.1018,
+     "radius": 745.5857,
+     "x": 415.8274,
+     "y": 618.8584
+    },
+    {
+     "angle": 143.95,
+     "radius": 745.06,
+     "x": 438.4611,
+     "y": 602.3838
+    },
+    {
+     "angle": 141.7982,
+     "radius": 745.5857,
+     "x": 461.0949,
+     "y": 585.9092
+    },
+    {
+     "angle": 145.9518,
+     "radius": 801.4291,
+     "x": 448.7122,
+     "y": 664.0376
+    },
+    {
+     "angle": 143.95,
+     "radius": 800.94,
+     "x": 471.346,
+     "y": 647.563
+    },
+    {
+     "angle": 141.9482,
+     "radius": 801.4291,
+     "x": 493.9798,
+     "y": 631.0884
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 16,
+   "shape": {
+    "angle_end": 148.1,
+    "angle_start": 139.8,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 152.25,
+   "center": {
+    "x": 359.92,
+    "y": 684.0954
+   },
+   "chit_spot": null,
+   "id": "monsoon-sea",
+   "kind": "hazard",
+   "label": "The Monsoon Sea",
+   "patron_marker_spot": null,
+   "pawn_slots": [
+    {
+     "angle": 154.4018,
+     "radius": 745.5857,
+     "x": 322.1358,
+     "y": 672.4036
+    },
+    {
+     "angle": 152.25,
+     "radius": 745.06,
+     "x": 346.9108,
+     "y": 659.3689
+    },
+    {
+     "angle": 150.0982,
+     "radius": 745.5857,
+     "x": 371.6857,
+     "y": 646.3342
+    },
+    {
+     "angle": 154.2518,
+     "radius": 801.4291,
+     "x": 348.1544,
+     "y": 721.8567
+    },
+    {
+     "angle": 152.25,
+     "radius": 800.94,
+     "x": 372.9293,
+     "y": 708.822
+    },
+    {
+     "angle": 150.2482,
+     "radius": 801.4291,
+     "x": 397.7042,
+     "y": 695.7873
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 17,
+   "shape": {
+    "angle_end": 156.4,
+    "angle_start": 148.1,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   },
+   "title": "Wind and reef"
+  },
+  {
+   "angle": 160.55,
+   "center": {
+    "x": 257.3967,
+    "y": 728.8868
+   },
+   "chit_spot": null,
+   "id": "kilwa",
+   "kind": "harbour",
+   "label": "Kilwa",
+   "patron_marker_spot": {
+    "angle": 162.574,
+    "radius": 764.4769,
+    "x": 228.9407,
+    "y": 729.391
+   },
+   "pawn_slots": [
+    {
+     "angle": 162.7018,
+     "radius": 745.5857,
+     "x": 221.6961,
+     "y": 711.863
+    },
+    {
+     "angle": 160.55,
+     "radius": 745.06,
+     "x": 248.0932,
+     "y": 702.5412
+    },
+    {
+     "angle": 158.3982,
+     "radius": 745.5857,
+     "x": 274.4902,
+     "y": 693.2195
+    },
+    {
+     "angle": 162.5518,
+     "radius": 801.4291,
+     "x": 240.3032,
+     "y": 764.5541
+    },
+    {
+     "angle": 160.55,
+     "radius": 800.94,
+     "x": 266.7003,
+     "y": 755.2323
+    },
+    {
+     "angle": 158.5482,
+     "radius": 801.4291,
+     "x": 293.0974,
+     "y": 745.9105
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 18,
+   "shape": {
+    "angle_end": 164.7,
+    "angle_start": 156.4,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  },
+  {
+   "angle": 168.85,
+   "center": {
+    "x": 149.4814,
+    "y": 758.4091
+   },
+   "chit_spot": null,
+   "id": "aden",
+   "kind": "harbour",
+   "label": "Aden",
+   "patron_marker_spot": {
+    "angle": 170.874,
+    "radius": 764.4769,
+    "x": 121.2506,
+    "y": 754.8002
+   },
+   "pawn_slots": [
+    {
+     "angle": 171.0018,
+     "radius": 745.5857,
+     "x": 116.6122,
+     "y": 736.41
+    },
+    {
+     "angle": 168.85,
+     "radius": 745.06,
+     "x": 144.0784,
+     "y": 730.9965
+    },
+    {
+     "angle": 166.6982,
+     "radius": 745.5857,
+     "x": 171.5446,
+     "y": 725.5829
+    },
+    {
+     "angle": 170.8518,
+     "radius": 801.4291,
+     "x": 127.4181,
+     "y": 791.2352
+    },
+    {
+     "angle": 168.85,
+     "radius": 800.94,
+     "x": 154.8844,
+     "y": 785.8217
+    },
+    {
+     "angle": 166.8482,
+     "radius": 801.4291,
+     "x": 182.3506,
+     "y": 780.4081
+    }
+   ],
+   "radius": 773.0,
+   "road": "east",
+   "route_index": 19,
+   "shape": {
+    "angle_end": 173.0,
+    "angle_start": 164.7,
+    "crosses_zero": false,
+    "inner_radius": 646.0,
+    "outer_radius": 900.0,
+    "type": "annular-wedge"
+   }
+  }
+ ]
+}

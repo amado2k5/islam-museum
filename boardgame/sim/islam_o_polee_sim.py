@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import itertools
 import json
 import os
@@ -40,6 +41,7 @@ def load(name):
 # ------------------------------------------------------------------------------------------
 class Rules:
     def __init__(self, overrides=None):
+        self.overrides = dict(overrides or {})
         self.core = load("core")
         self.chronicle = load("chronicle")
         self.quests = load("quests")
@@ -111,6 +113,144 @@ STYLES = {
 }
 
 
+# ------------------------------------------------------------------------------------------
+# Optional conformance tracing
+# ------------------------------------------------------------------------------------------
+def trace_safe(obj):
+    """Canonical, JSON-safe form used by trace records and state hashes."""
+    if isinstance(obj, dict):
+        return {str(k): trace_safe(obj[k]) for k in sorted(obj, key=lambda x: str(x))}
+    if isinstance(obj, (list, tuple)):
+        return [trace_safe(x) for x in obj]
+    if isinstance(obj, (set, frozenset)):
+        return sorted(trace_safe(x) for x in obj)
+    return obj
+
+
+def compact_draw(obj):
+    """Keep a random result compact while preserving the order drawn.  Cards are their ids."""
+    if isinstance(obj, list):
+        return [compact_draw(x) for x in obj]
+    if isinstance(obj, tuple):
+        return [compact_draw(x) for x in obj]
+    if isinstance(obj, dict):
+        if "id" in obj:
+            return obj["id"]
+        return trace_safe(obj)
+    return obj
+
+
+class GameTrace:
+    """The one-line JSON trace of a single game."""
+
+    def __init__(self, seed, game_index, config):
+        self.seq = 0
+        self.data = {
+            "type": "islam-o-polee-trace",
+            "format": 1,
+            "seed": seed,
+            "game_index": game_index,
+            "config": trace_safe(dict(config)),
+            "draws": [],
+            "commands": [],
+            "states": [],
+        }
+
+    def _next(self):
+        self.seq += 1
+        return self.seq
+
+    def draw(self, kind, args, result):
+        self.data["draws"].append({
+            "seq": self._next(), "kind": kind, "args": trace_safe(args),
+            "result": compact_draw(result),
+        })
+
+    def command(self, turn, seat, command, **fields):
+        item = {"seq": self._next(), "turn": turn, "seat": seat, "command": command}
+        item.update(trace_safe(fields))
+        self.data["commands"].append(item)
+
+    def state(self, turn, state_hash):
+        self.data["states"].append({"turn": turn, "sha256": state_hash})
+
+    def finish(self, game, winners, totals):
+        cfg = self.data["config"]
+        cfg["houses"] = [q.house for q in game.players]
+        cfg["styles"] = [q.style for q in game.players]
+        self.data["result"] = {
+            "winners": list(winners),
+            "totals": [list(t) for t in totals],
+            "turns": game.turn,
+            "final_state_sha256": game.state_hash(),
+        }
+
+
+class TraceWriter:
+    """Writes one compact JSON object per line, one line per game."""
+
+    def __init__(self, path):
+        self.path = path
+        self.file = open(path, "w", encoding="utf-8") if path else None
+
+    def begin(self, seed, game_index, config):
+        return GameTrace(seed, game_index, config)
+
+    def finish(self, trace):
+        if not self.file:
+            return
+        json.dump(trace.data, self.file, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        self.file.write("\n")
+        self.file.flush()
+
+    def close(self):
+        if self.file:
+            self.file.close()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        self.close()
+
+
+class TracingRandom:
+    """A random.Random wrapper that records every draw while delegating exactly to it."""
+
+    def __init__(self, base, trace):
+        self.base = base
+        self.trace = trace
+
+    def sample(self, population, k):
+        result = self.base.sample(population, k)
+        self.trace.draw("sample", {"population_size": len(population), "k": k}, result)
+        return result
+
+    def shuffle(self, x):
+        self.base.shuffle(x)
+        self.trace.draw("shuffle", {"length": len(x)}, list(x))
+
+    def choice(self, seq):
+        result = self.base.choice(seq)
+        self.trace.draw("choice", {"population_size": len(seq)}, result)
+        return result
+
+    def random(self):
+        result = self.base.random()
+        self.trace.draw("random", {}, result)
+        return result
+
+    def gauss(self, mu, sigma):
+        result = self.base.gauss(mu, sigma)
+        self.trace.draw("gauss", {"mu": mu, "sigma": sigma}, result)
+        return result
+
+    def randint(self, a, b):
+        result = self.base.randint(a, b)
+        self.trace.draw("randint", {"a": a, "b": b}, result)
+        return result
+
+
 class Player:
     __slots__ = ("seat", "house", "style", "w", "coins", "legacy", "pos", "cities", "harbours", "hand",
                  "scored", "lums", "truce", "relief", "loans", "journey", "src", "shortfalls",
@@ -143,8 +283,9 @@ class Player:
 
 
 class Game:
-    def __init__(self, rules, n, rng, mode="standard", houses=None, styles=None, solo=None):
+    def __init__(self, rules, n, rng, mode="standard", houses=None, styles=None, solo=None, trace=None):
         self.R, self.n, self.rng, self.mode = rules, n, rng, mode
+        self.trace = trace
         self.eco = rules.eco
         self.solo = solo                      # None or a difficulty: "apprentice" | "curator" | "grand"
         all_houses = list(rules.core["houses"].keys())
@@ -177,6 +318,54 @@ class Game:
             self.curator.is_curator = True
             self.curator.legacy = rules.misc["curator"]["levels"][solo].get("head", 0)
             self.kdeck = []
+
+    # ---- conformance trace and canonical state ------------------------------------------
+    def log_command(self, p, command, **fields):
+        if self.trace:
+            self.trace.command(self.turn, getattr(p, "seat", None), command, **fields)
+
+    def _player_state(self, q):
+        return {
+            "seat": q.seat, "house": q.house, "style": q.style,
+            "coins": q.coins, "legacy": q.legacy, "pos": q.pos,
+            "cities": dict(sorted(q.cities.items())), "harbours": sorted(q.harbours),
+            "hand": list(q.hand), "scored": list(q.scored),
+            "lums": [l["id"] for l in q.lums],
+            "truce": q.truce, "relief": q.relief, "loans": q.loans,
+            "journey": {k: sorted(v) for k, v in q.journey.items()},
+            "src": dict(q.src), "shortfalls": q.shortfalls,
+            "powers": q.powers, "first_market_free": q.first_market_free,
+            "is_curator": q.is_curator, "turns": q.turns,
+            "tolls_paid": q.tolls_paid, "tolls_got": q.tolls_got,
+        }
+
+    def canonical_state(self):
+        """The complete serializable game state, independent of object identity and ordering."""
+        return trace_safe({
+            "mode": self.mode, "solo": self.solo, "era": self.era, "fund": self.fund,
+            "turn": self.turn, "tollfree_until": self.tollfree_until,
+            "relief_left": self.relief_left,
+            "cards_left_in_era": getattr(self, "cards_left_in_era", None),
+            "owner": {cid: q.seat for cid, q in self.owner.items()},
+            "stricken": sorted(self.stricken),
+            "qdeck": list(self.qdeck), "qdiscard": list(self.qdiscard),
+            "ldeck": [l["id"] for l in self.ldeck],
+            "display": [l["id"] for l in self.display],
+            "snap": dict(self.snap), "events": dict(self.events),
+            "built_this_turn": sorted(self.built_this_turn) if self.built_this_turn is not None else None,
+            "players": [self._player_state(q) for q in self.players],
+            "kdeck": [c["id"] for c in self.kdeck] if self.curator is not None else [],
+            "curator": self._player_state(self.curator) if self.curator is not None else None,
+        })
+
+    def state_hash(self):
+        text = json.dumps(self.canonical_state(), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+    def decide_charter(self, p, cid, price, context):
+        accepted = self.wants_charter(p, cid, price)
+        self.log_command(p, "charter-decision", context=context, city=cid, price=price, accepted=accepted)
+        return accepted
 
     # ---- helpers ---------------------------------------------------------------------
     def has(self, p, power):
@@ -230,10 +419,13 @@ class Game:
             if not picks:
                 return
             picks.sort(key=lambda q: self.quest_worth(p, q), reverse=True)
+            if len(picks) > 1:
+                self.log_command(p, "quest-draw-choice", kept=picks[0], declined=picks[1:])
             p.hand.append(picks[0])
             self.qdiscard.extend(picks[1:])
             if len(p.hand) > limit:
                 worst = min(p.hand, key=lambda q: self.quest_worth(p, q))
+                self.log_command(p, "quest-discard-choice", quest=worst, hand=list(p.hand))
                 p.hand.remove(worst)
                 p.journey.pop(worst, None)
                 self.qdiscard.append(worst)
@@ -283,6 +475,7 @@ class Game:
 
     def score_quest(self, p, qid):
         q = self.R.qmap[qid]
+        self.log_command(p, "score-quest", quest=qid)
         p.hand.remove(qid)
         p.journey.pop(qid, None)
         p.scored.append(qid)
@@ -304,7 +497,9 @@ class Game:
                         if at in need["journey"][part]:
                             p.journey.setdefault(qid, set()).add(part)
                 if "endow" in need:
-                    if p.coins >= need["endow"] + p.w["reserve"] + 2:
+                    accepted = p.coins >= need["endow"] + p.w["reserve"] + 2
+                    self.log_command(p, "endow-quest", quest=qid, cost=need["endow"], accepted=accepted)
+                    if accepted:
                         p.coins -= need["endow"]
                         self.fund += need["endow"]
                         self.score_quest(p, qid)
@@ -459,9 +654,12 @@ class Game:
             if v > best_v:
                 best, best_v = (cid, nxt, price), v
         if best is None:
+            self.log_command(p, "build-decision", accepted=False)
             return False
         if p.style == "novice" and self.rng.random() < 0.3:
+            self.log_command(p, "build-decision", accepted=False, city=best[0], tier=best[1], price=best[2], reason="novice-pass")
             return False
+        self.log_command(p, "build-decision", accepted=True, city=best[0], tier=best[1], price=best[2])
         self.do_build(p, *best)
         if self.built_this_turn is not None:
             self.built_this_turn.add(best[0])
@@ -483,7 +681,9 @@ class Game:
             if v > best_v:
                 best, best_v = lum, v
         if best is None or best_v < 0.55 / p.w["w_lum"]:
+            self.log_command(p, "host-decision", accepted=False)
             return False
+        self.log_command(p, "host-decision", accepted=True, luminary=best["id"], price=self.lum_price(p, best, discount))
         p.coins -= self.lum_price(p, best, discount)
         self.display.remove(best)
         if self.ldeck:
@@ -528,12 +728,15 @@ class Game:
             return False
         targets = [c for c in self.stricken if self.owner.get(c) is not None and self.owner[c] is not p]
         if not targets:
+            self.log_command(p, "relief-decision", accepted=False, reason="no-target")
             return False
         cost = self.relief_cost_other(p)
         if p.coins - cost < max(0, p.w["reserve"] - 1):
+            self.log_command(p, "relief-decision", accepted=False, reason="reserve", cost=cost)
             return False
         # help the player furthest behind first
         cid = min(targets, key=lambda c: self.owner[c].legacy)
+        self.log_command(p, "relief-decision", accepted=True, city=cid, cost=cost)
         p.coins -= cost
         p.coins += rebate + p.k.get("relief_coin", 0)
         self.stricken.discard(cid)
@@ -658,7 +861,7 @@ class Game:
                     if cid in self.owner or not self.open_now(cid):
                         continue
                     price = self.charter_price(p, cid, op.get("discount", 0))
-                    if self.wants_charter(p, cid, price):
+                    if self.decide_charter(p, cid, price, "chronicle-found"):
                         done = self.charter(p, cid, op.get("discount", 0))
                         break
                 if not done and op.get("pass_on"):
@@ -667,7 +870,7 @@ class Game:
                             if cid in self.owner:
                                 continue
                             price = self.charter_price(q, cid)
-                            if self.wants_charter(q, cid, price) and self.charter(q, cid):
+                            if self.decide_charter(q, cid, price, "chronicle-found-pass-on") and self.charter(q, cid):
                                 break
             elif k == "build":
                 for q in self.who(op["who"], p):
@@ -682,7 +885,7 @@ class Game:
                     self.add_legacy(o, op["n"], "chronicle")
                 elif "else_found" in op and self.open_now(op["city"]):
                     price = self.charter_price(p, op["city"], op["else_found"])
-                    if self.wants_charter(p, op["city"], price):
+                    if self.decide_charter(p, op["city"], price, "chronicle-owner-legacy"):
                         self.charter(p, op["city"], op["else_found"])
             elif k == "owner_build":
                 o = self.owner.get(op["city"])
@@ -740,6 +943,7 @@ class Game:
             v = self.space_value(p, i)
             if v > best_v:
                 best, best_v = i, v
+        self.log_command(p, "chronicle-move-choice", target=to, space=(self.R.sid[best] if best is not None else None))
         return best
 
     # ---- movement --------------------------------------------------------------------
@@ -814,6 +1018,7 @@ class Game:
                 v += self.rng.gauss(0, p.w["noise"])
                 if v > best_v:
                     best, best_v = (k, road), v
+        self.log_command(p, "move-choice", options=list(options), steps=best[0], road=best[1])
         return best
 
     def move(self, p, k, road):
@@ -847,10 +1052,13 @@ class Game:
             if v > best_v:
                 best, best_v = i, v
         if best is not None:
+            self.log_command(p, "sail-decision", accepted=True, harbour=self.R.sid[best], cost=cost)
             p.coins -= cost
             p.pos = best
             self.events["sailed"] += 1
             self.arrive(p, sailed=True)
+        else:
+            self.log_command(p, "sail-decision", accepted=False, cost=cost)
 
     def arrive(self, p, sailed=False):
         i = p.pos
@@ -882,13 +1090,13 @@ class Game:
             if o is None:
                 if self.open_now(sid):
                     price = self.charter_price(p, sid)
-                    if self.wants_charter(p, sid, price):
+                    if self.decide_charter(p, sid, price, "arrival"):
                         self.charter(p, sid)
                     else:
                         for q in order[1:]:
                             price = self.charter_price(q, sid)
                             # the others may charter at the full price
-                            if q.coins - price >= q.w["reserve"] + 2 and self.wants_charter(q, sid, price):
+                            if q.coins - price >= q.w["reserve"] + 2 and self.decide_charter(q, sid, price, "arrival-pass-on"):
                                 self.charter(q, sid)
                                 self.events["charter_passed_on"] += 1
                                 break
@@ -935,7 +1143,10 @@ class Game:
             if p.k.get("reroll") or self.has(p, "reroll"):
                 # re-roll the lower die if no option looks good
                 opts = {d1, d2, d1 + d2}
-                if max(max(self.space_value(p, self.R.advance(p.pos, k, rd)[0]) for rd in "we") for k in opts) < 1.6:
+                looks_bad = max(max(self.space_value(p, self.R.advance(p.pos, k, rd)[0]) for rd in "we") for k in opts) < 1.6
+                self.log_command(p, "reroll-decision", accepted=looks_bad, first_die=d1, second_die=d2,
+                                 looks_bad=looks_bad)
+                if looks_bad:
                     if d1 <= d2:
                         d1 = self.rng.randint(1, 6)
                     else:
@@ -973,8 +1184,11 @@ class Game:
             g = self.eco["museum_gift"]
             last_round = self.cards_left_in_era < self.n
             if p.coins >= g["cost"] + (0 if last_round else p.w["reserve"] + 3):
+                self.log_command(p, "museum-gift", accepted=True, cost=g["cost"])
                 p.coins -= g["cost"]
                 self.add_legacy(p, g["legacy"], "museum")
+            else:
+                self.log_command(p, "museum-gift", accepted=False, cost=g["cost"])
 
     def dawn(self, era):
         first = (self.era == 0)
@@ -1016,6 +1230,7 @@ class Game:
             for r in card["regions"]:
                 for cid in self.R.regions[r]:
                     if cid not in self.owner and self.open_now(cid):
+                        self.log_command(cur, "curator-charter", city=cid)
                         self.owner[cid] = cur
                         cur.cities[cid] = 0
                         cur.legacy += self.R.cities[cid]["charter_legacy"]
@@ -1029,6 +1244,7 @@ class Game:
             opts = [(lv, c) for c, lv in cur.cities.items() if lv < self.unlocked_tier()]
             if opts:
                 lv, c = min(opts)
+                self.log_command(cur, "curator-build", city=c, tier=lv + 1)
                 cur.cities[c] = lv + 1
                 cur.legacy += self.R.tier_inc[lv]
         cur.legacy += card["gather"] + level["bonus"]
@@ -1058,6 +1274,7 @@ class Game:
                 picks = [self.ldeck.pop(), self.ldeck.pop()]
                 picks.sort(key=lambda l: l["legacy"] + (2 if l["power"] else 0), reverse=True)
                 keep = picks[0]
+                self.log_command(q, "start-luminary-choice", kept=keep["id"], declined=picks[1]["id"])
                 self.ldeck.insert(0, picks[1])
                 q.lums.append(keep)
                 for pk, pv in keep["power"].items():
@@ -1074,8 +1291,11 @@ class Game:
                 if not opts:
                     break
                 opts.sort(key=lambda c: -self.city_value(q, c))
+                self.log_command(q, "founding-draft-choice", city=opts[0], choices=list(opts))
                 self.charter(q, opts[0])
         self.era = 0
+        if self.trace:
+            self.trace.state(0, self.state_hash())
         for era in range(1, 7):
             if era > 1 and eco.get("rotate_first"):
                 start = self.last_player().seat
@@ -1094,6 +1314,8 @@ class Game:
                 if self.solo:
                     self.curator_turn()
                 self.turn += 1
+                if self.trace:
+                    self.trace.state(self.turn, self.state_hash())
             self.snap[era] = [q.legacy for q in self.players]
         return self.final()
 
@@ -1133,7 +1355,7 @@ def minutes(g):
     return secs / 60.0
 
 
-def run_table(rules, n, games, seed, mode="standard", styles=None, houses=None):
+def run_table(rules, n, games, seed, mode="standard", styles=None, houses=None, trace_writer=None):
     rng = random.Random(seed)
     seat_wins = [0.0] * n
     house_wins = collections.Counter()
@@ -1150,13 +1372,26 @@ def run_table(rules, n, games, seed, mode="standard", styles=None, houses=None):
     last_ratio = []
     coins_end = []
     for gi in range(games):
+        trace = None
+        game_rng = rng
+        if trace_writer:
+            trace = trace_writer.begin(seed, gi, {
+                "players": n, "mode": mode, "solo": None,
+                "rules_version": rules.core["version"], "overrides": rules.overrides,
+                "styles_argument": styles if isinstance(styles, list) or styles == "mixed" else None,
+            })
+            game_rng = TracingRandom(rng, trace)
         st = None
         if styles == "mixed":
-            st = [rng.choice(list(STYLES)) for _ in range(n)]
+            st = [game_rng.choice(list(STYLES)) for _ in range(n)]
         elif styles:
             st = styles
-        g = Game(rules, n, rng, mode=mode, styles=st, houses=(houses(rng) if callable(houses) else houses))
+        g = Game(rules, n, game_rng, mode=mode, styles=st,
+                 houses=(houses(game_rng) if callable(houses) else houses), trace=trace)
         winners, totals = g.play()
+        if trace:
+            trace.finish(g, winners, totals)
+            trace_writer.finish(trace)
         share = 1.0 / len(winners)
         for w in winners:
             seat_wins[w] += share
@@ -1216,7 +1451,7 @@ def run_table(rules, n, games, seed, mode="standard", styles=None, houses=None):
     }
 
 
-def run_duels(rules, games_per_pair, seed):
+def run_duels(rules, games_per_pair, seed, trace_writer=None):
     """Every pair of Houses head to head, both seat orders. A House's rate is over all its duels."""
     rng = random.Random(seed)
     houses = list(rules.core["houses"].keys())
@@ -1227,8 +1462,19 @@ def run_duels(rules, games_per_pair, seed):
         aw = 0.0
         for i in range(games_per_pair):
             order = [a, b] if i % 2 == 0 else [b, a]
-            g = Game(rules, 2, rng, houses=order)
-            winners, _ = g.play()
+            trace = None
+            game_rng = rng
+            if trace_writer:
+                trace = trace_writer.begin(seed, i, {
+                    "players": 2, "mode": "standard", "solo": None, "houses": list(order),
+                    "duel": f"{a} v {b}", "rules_version": rules.core["version"], "overrides": rules.overrides,
+                })
+                game_rng = TracingRandom(rng, trace)
+            g = Game(rules, 2, game_rng, houses=order, trace=trace)
+            winners, totals = g.play()
+            if trace:
+                trace.finish(g, winners, totals)
+                trace_writer.finish(trace)
             for w in winners:
                 wins[order[w]] += 1.0 / len(winners)
                 if order[w] == a:
@@ -1241,15 +1487,26 @@ def run_duels(rules, games_per_pair, seed):
             "pairs_first_named_wins": pair}
 
 
-def run_solo(rules, games, seed):
+def run_solo(rules, games, seed, trace_writer=None):
     out = {}
     for diff in rules.misc["curator"]["levels"]:
         rng = random.Random(seed)
         w = 0
         ps, cs = [], []
-        for _ in range(games):
-            g = Game(rules, 1, rng, solo=diff)
-            _, totals = g.play()
+        for gi in range(games):
+            trace = None
+            game_rng = rng
+            if trace_writer:
+                trace = trace_writer.begin(seed, gi, {
+                    "players": 1, "mode": "standard", "solo": diff,
+                    "rules_version": rules.core["version"], "overrides": rules.overrides,
+                })
+                game_rng = TracingRandom(rng, trace)
+            g = Game(rules, 1, game_rng, solo=diff, trace=trace)
+            winners, totals = g.play()
+            if trace:
+                trace.finish(g, winners, totals)
+                trace_writer.finish(trace)
             cur = g.curator.legacy + sum(g.seal_value(k) for k in g.seals(g.curator).values())
             ps.append(totals[0][0])
             cs.append(cur)
@@ -1266,6 +1523,7 @@ def main():
     ap.add_argument("--players", type=int, default=0, help="one table size only")
     ap.add_argument("--seed", type=int, default=20261219)
     ap.add_argument("--json", default="")
+    ap.add_argument("--trace", default="", help="write one conformance-trace JSON line per game to this file")
     ap.add_argument("--quick", action="store_true", help="skip duels, modes, styles and solo")
     ap.add_argument("--set", action="append", default=[], help="override an economy number, e.g. heart_income=4")
     a = ap.parse_args()
@@ -1274,19 +1532,20 @@ def main():
         k, v = s.split("=")
         ov[k] = json.loads(v)
     rules = Rules(ov)
+    trace_writer = TraceWriter(a.trace) if a.trace else None
     t0 = time.time()
     res = {"version": rules.core["version"], "seed": a.seed, "overrides": ov, "tables": {}}
     sizes = [a.players] if a.players else [2, 3, 4, 5, 6]
     for n in sizes:
-        res["tables"][str(n)] = run_table(rules, n, a.games, a.seed + n)
+        res["tables"][str(n)] = run_table(rules, n, a.games, a.seed + n, trace_writer=trace_writer)
     if not a.quick:
-        res["duels"] = run_duels(rules, max(200, a.games // 5), a.seed + 50)
-        res["mixed_styles_4p"] = run_table(rules, 4, a.games, a.seed + 60, styles="mixed")
-        res["sprint"] = {str(n): run_table(rules, n, max(1000, a.games // 4), a.seed + 70 + n, mode="sprint")
+        res["duels"] = run_duels(rules, max(200, a.games // 5), a.seed + 50, trace_writer=trace_writer)
+        res["mixed_styles_4p"] = run_table(rules, 4, a.games, a.seed + 60, styles="mixed", trace_writer=trace_writer)
+        res["sprint"] = {str(n): run_table(rules, n, max(1000, a.games // 4), a.seed + 70 + n, mode="sprint", trace_writer=trace_writer)
                          for n in (2, 4, 6)}
-        res["grand"] = {str(n): run_table(rules, n, max(1000, a.games // 4), a.seed + 80 + n, mode="grand")
+        res["grand"] = {str(n): run_table(rules, n, max(1000, a.games // 4), a.seed + 80 + n, mode="grand", trace_writer=trace_writer)
                         for n in (2, 4, 6)}
-        res["solo"] = run_solo(rules, max(1000, a.games // 4), a.seed + 90)
+        res["solo"] = run_solo(rules, max(1000, a.games // 4), a.seed + 90, trace_writer=trace_writer)
     res["seconds"] = round(time.time() - t0, 1)
     if a.json:
         with open(a.json, "w", encoding="utf-8") as f:
@@ -1306,6 +1565,8 @@ def main():
             for n, t in res[k].items():
                 print(f"\n== {k}, {n} players == turns {t['turns']} minutes {t['minutes_p10_p50_p90']} "
                       f"seat {t['seat_win']} score {t['score_p10_p50_p90']}")
+    if trace_writer:
+        trace_writer.close()
     print(f"\n{res['seconds']} s")
 
 

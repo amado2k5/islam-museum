@@ -1,0 +1,3793 @@
+{
+ "content_hash": "sha256:afa0a3b51358b177fb4bdc3fb18f959891b31db90be3f754788728c52c922558",
+ "counts": {
+  "cards": 216,
+  "chronicle": 72,
+  "city_charters": 27,
+  "curator": 12,
+  "eras": 6,
+  "harbour_charters": 4,
+  "honoured_charters": 3,
+  "houses": 6,
+  "luminaries": 24,
+  "modes": 2,
+  "pacts": 6,
+  "quests": 36,
+  "reference": 6,
+  "relief": 12
+ },
+ "data": {
+  "charters": {
+   "cities": {
+    "agra": "Agra was a Mughal capital; some twenty thousand workers are said to have built the Taj Mahal there between 1632 and 1653.",
+    "aleppo": "Aleppo's citadel still stands on a rocky height at the city's heart, one of the strongest defensive positions in northern Syria.",
+    "alexandria": "Alexandria's ancient lighthouse, the Pharos, still stood after the Arab conquests; al-Balawi described it in 1165 before earthquakes destroyed it.",
+    "baghdad": "Baghdad's Mustansiriyya college taught the four Sunni schools of law under one roof and had a clock at its entrance.",
+    "basra": "Basra, founded in the 630s as a military camp, became Iraq's old port and a cradle of Arabic grammar; its Mirbad was a market square.",
+    "bukhara": "Bukhara, a Silk Road oasis city and centre of learning, fell to Genghis Khan in 1220; its Kalan mosque was rebuilt in 1514.",
+    "bursa": "Bursa became the first Ottoman capital in 1326; its Grand Mosque, built by Bayezid I in 1396–1399, has a many-domed prayer hall.",
+    "cairo": "Cairo was founded by the Fatimids in 969 beside the older town of Fustat, and is home to al-Azhar.",
+    "cordoba": "The Great Mosque of Córdoba, begun by Abd al-Rahman I in the 780s, was enlarged by later rulers into a forest of columns.",
+    "damascus": "Damascus has been lived in for thousands of years; its Umayyad Mosque, finished in 715, stands where a temple and then a church once stood.",
+    "delhi": "In Delhi, Qutb al-Din Aybak built a mosque in 1192; the Quwwat al-Islam mosque and the Qutb Minar mark the start of Islamic rule there.",
+    "fez": "Fez dates from the Idrisid era around 800; its Qarawiyyin, founded about 859, is described as the oldest continuously operating university in the world.",
+    "granada": "The Nasrid rulers built the Alhambra, a palace-city on a hill above Granada, from 1238, adding to it through the thirteenth and fourteenth centuries.",
+    "herat": "Herat, a Timurid capital, reached its height in the 1400s in poetry and the arts of the book; Queen Gawhar Shad built a complex there.",
+    "isfahan": "Isfahan was a Seljuk capital under Tughril Beg and Malikshah, and later the Safavid capital that Shah Abbas replanned around the Maydan.",
+    "istanbul": "Istanbul was the Ottoman capital from 1453; Sinan's Süleymaniye, finished in 1557, rises on a hill above the Golden Horn.",
+    "kairouan": "The Great Mosque of Kairouan, traditionally founded by Uqba ibn Nafi in 670, has a square three-level minaret about 31.5 metres high.",
+    "kano": "Kano, a walled Hausa city of dyers in northern Nigeria, is among the oldest centres of Islam in the Hausa lands.",
+    "konya": "Konya was the capital of the Seljuk sultans of Rum; the poet Jalal al-Din Rumi lived there and was buried there in 1273.",
+    "kufa": "Kufa, founded about 638, gave its name to Kufic, the angular script of many early Qur'an manuscripts.",
+    "lahore": "Lahore's Badshahi Mosque, finished in 1673 under Aurangzeb, is the largest mosque on the Indian subcontinent.",
+    "marrakesh": "The Almoravids founded Marrakesh about 1070; its Almohad Kutubiyya Mosque was built in the twelfth century.",
+    "nishapur": "Nishapur was one of the great cities of Khurasan, home of the hadith scholar Muslim and of the mathematician and poet Umar Khayyam.",
+    "samarkand": "After about 1369 Timur made Samarkand his capital; it gained the Shah-i Zinda, Bibi Khanum, the Gur-i Mir and Ulugh Beg's madrasa and observatory.",
+    "seville": "Seville was a capital of the Almohads; its Giralda is counted among the most beautiful minarets in the Islamic world.",
+    "shiraz": "Shiraz, a city of Persian poetry, has an Atiq Jameh (Friday) mosque dating from 894, the city's oldest.",
+    "timbuktu": "Timbuktu grew rich where the Sahara meets the Niger; its mud-brick Sankore mosque was the heart of a city of scholars."
+   },
+   "harbours": {
+    "aden": "Aden, ringed by mountain and entered through a gate cut in the rock, was called the vestibule of China by al-Muqaddasi.",
+    "kilwa": "Kilwa, a Swahili island city off East Africa, was a medieval centre of the gold trade; Ibn Battuta called it a great coastal city.",
+    "malacca": "The Sultanate of Malacca, a trading port on the Straits, was a centre for the spread of Islam in Southeast Asia in the fifteenth century.",
+    "tunis": "The Zaytuna Mosque of Tunis, with a construction inscription of 864–865, has been a centre of higher learning since the early eighth century."
+   },
+   "honoured": {
+    "jerusalem": {
+     "fact": "In Islamic tradition Jerusalem, with its al-Aqsa compound, was the first direction of prayer and is counted the third holiest sanctuary in Islam.",
+     "rule": "Never chartered, never built upon. Stop here and take a Truce token."
+    },
+    "madinah": {
+     "fact": "Madinah is the city to which the Prophet Muhammad emigrated in 622; Muslims count it the second holiest sanctuary in Islam.",
+     "rule": "Never chartered, never built upon. Stop here and draw a Quest."
+    },
+    "makkah": {
+     "fact": "Makkah is the birthplace of the Prophet Muhammad and home of the Kaaba, toward which Muslims everywhere turn in prayer.",
+     "rule": "Never chartered, never built upon. Every caravan that passes or stops here takes 3 dinars. Pawns rest on the road beside it."
+    }
+   }
+  },
+  "chronicle": [
+   {
+    "era": 1,
+    "fact": "About 615 the Christian king of Aksum sheltered Muslim emigrants from Makkah and refused to hand them back.",
+    "id": "c101",
+    "kind": "diplomacy",
+    "museum": "event/first-migration-to-abyssinia",
+    "ops": [
+     {
+      "op": "tollfree"
+     }
+    ],
+    "text": "A welcome for strangers. Until the start of your next turn, guests give their hosts nothing.",
+    "title": "The Negus Gives Refuge",
+    "year": "c. 615"
+   },
+   {
+    "era": 1,
+    "fact": "In Madinah the Prophet Muhammad set out a written pact that bound the town's Muslim and Jewish clans to defend one another.",
+    "id": "c102",
+    "kind": "diplomacy",
+    "museum": "event/constitution-of-medina",
+    "ops": [
+     {
+      "op": "truce",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes a Truce token.",
+    "title": "The Charter of Madinah",
+    "year": "622"
+   },
+   {
+    "era": 1,
+    "fact": "Reports say the Prophet inspected the markets of Madinah himself and appointed Companions to oversee them.",
+    "id": "c103",
+    "kind": "trade",
+    "museum": "place/medina",
+    "ops": [
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "tier1plus",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar, and 1 more for each Market they hold.",
+    "title": "The Market of Madinah",
+    "year": "622–632"
+   },
+   {
+    "era": 1,
+    "fact": "In 628 the Muslims and Quraysh agreed a ten-year truce at Hudaybiyya; in the peace that followed, many more people embraced Islam.",
+    "id": "c104",
+    "kind": "diplomacy",
+    "museum": "event/treaty-of-hudaybiyya",
+    "ops": [
+     {
+      "op": "truce",
+      "who": "active"
+     },
+     {
+      "n": 2,
+      "op": "gain",
+      "who": "active"
+     }
+    ],
+    "text": "You take a Truce token and 2 dinars.",
+    "title": "The Truce of Hudaybiyya",
+    "year": "628"
+   },
+   {
+    "era": 1,
+    "fact": "Under Abu Bakr the Qur'an was collected into one volume; under Uthman, copies were sent out to the great cities.",
+    "id": "c105",
+    "kind": "scholarship",
+    "museum": "event/compilation-of-quran",
+    "ops": [
+     {
+      "op": "quest",
+      "who": "all"
+     }
+    ],
+    "text": "Every player draws a Quest.",
+    "title": "The Qur'an Gathered",
+    "year": "c. 633–650"
+   },
+   {
+    "era": 1,
+    "fact": "In 636, beside the Yarmuk river, a Muslim army defeated the Byzantine forces; Syria passed from Byzantine to Muslim rule.",
+    "id": "c106",
+    "kind": "war",
+    "museum": "event/battle-of-yarmuk",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "strike",
+      "region": "sham"
+     }
+    ],
+    "text": "War in Sham. Every chartered city of Sham is stricken unless its patron spends a Truce token.",
+    "title": "Yarmuk",
+    "year": "636"
+   },
+   {
+    "era": 1,
+    "fact": "Jerusalem surrendered to the Muslims in the 630s; a covenant ascribed to the caliph Umar promised its people safety for persons, property and churches.",
+    "id": "c107",
+    "kind": "diplomacy",
+    "museum": "event/conquest-of-jerusalem",
+    "ops": [
+     {
+      "op": "move",
+      "to": "jerusalem"
+     },
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "others"
+     }
+    ],
+    "text": "You may move your pawn to Jerusalem now instead of rolling. Every other player takes 1 dinar.",
+    "title": "The Keys of Jerusalem",
+    "year": "630s"
+   },
+   {
+    "era": 1,
+    "fact": "Basra and Kufa began in the 630s as army camps in Iraq and grew into capitals of grammar, law and poetry.",
+    "id": "c108",
+    "kind": "architecture",
+    "museum": "place/kufa",
+    "ops": [
+     {
+      "cities": [
+       "kufa",
+       "basra"
+      ],
+      "discount": 1,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Kufa or Basra now, for 1 dinar less, wherever your pawn stands.",
+    "title": "Kufa and Basra Founded",
+    "year": "636–638"
+   },
+   {
+    "era": 1,
+    "fact": "The caliph Umar set up a register, the diwan, to pay stipends, and fixed the calendar to count from the Hijra.",
+    "id": "c109",
+    "kind": "invention",
+    "museum": "person/umar-ibn-al-khattab",
+    "ops": [
+     {
+      "n": 2,
+      "op": "gain",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 2 dinars.",
+    "title": "The Register and the Calendar",
+    "year": "c. 638"
+   },
+   {
+    "era": 1,
+    "fact": "About 639 came the Year of the Ashes; al-Baladhuri reports that Umar, citing Madinah's hardship, had Egypt's grain shipped there by sea.",
+    "id": "c110",
+    "kind": "hardship",
+    "museum": "person/umar-ibn-al-khattab",
+    "ops": [
+     {
+      "kind": "famine",
+      "n": 1,
+      "op": "lose",
+      "who": "all"
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "Famine. Every player gives 1 dinar to the Relief Fund. Then anyone may give Relief.",
+    "title": "The Year of the Ashes",
+    "year": "c. 639"
+   },
+   {
+    "era": 1,
+    "fact": "In 639 plague swept the army camps of Syria; among the dead were the commanders Abu Ubayda and Muadh ibn Jabal.",
+    "id": "c111",
+    "kind": "hardship",
+    "museum": "person/abu-ubayda-ibn-al-jarrah",
+    "ops": [
+     {
+      "op": "plague",
+      "per": 2
+     }
+    ],
+    "text": "Plague. Every player gives the Relief Fund 1 dinar for every 2 cities they hold.",
+    "title": "The Plague of Amwas",
+    "year": "639"
+   },
+   {
+    "era": 1,
+    "fact": "Rufayda al-Aslamiyya tended the wounded in a tent beside the Prophet's mosque in Madinah; she is remembered as an early Muslim nurse.",
+    "id": "c112",
+    "kind": "fortune",
+    "museum": "person/rufayda-al-aslamiyya",
+    "ops": [
+     {
+      "op": "rebuild_one"
+     },
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "all"
+     }
+    ],
+    "text": "Remove the Stricken marker from any one city. Every player takes 1 dinar.",
+    "title": "Rufayda's Tent",
+    "year": "c. 627"
+   },
+   {
+    "era": 2,
+    "fact": "From 661 the Umayyad caliphs ruled from Damascus an empire that reached from al-Andalus in the west to Central Asia and Sind in the east.",
+    "id": "c201",
+    "kind": "fortune",
+    "museum": "polity/umayyad-caliphate",
+    "ops": [
+     {
+      "city": "damascus",
+      "else_found": 0,
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "The patron of Damascus gains 1 Legacy. If Damascus has no patron, you may charter it now.",
+    "title": "Damascus, Seat of the Caliphate",
+    "year": "661"
+   },
+   {
+    "era": 2,
+    "fact": "Tradition credits Uqba ibn Nafi with founding Kairouan in 670 as a garrison town; it became the first great Muslim city of the Maghrib.",
+    "id": "c202",
+    "kind": "architecture",
+    "museum": "place/qayrawan",
+    "ops": [
+     {
+      "cities": [
+       "kairouan"
+      ],
+      "discount": 1,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Kairouan now, for 1 dinar less, wherever your pawn stands.",
+    "title": "Kairouan Founded",
+    "year": "670"
+   },
+   {
+    "era": 2,
+    "fact": "Completed in 691–692 under Abd al-Malik, the Dome of the Rock in Jerusalem is among the oldest Islamic monuments still standing.",
+    "id": "c203",
+    "kind": "architecture",
+    "museum": "building/dome-of-the-rock",
+    "ops": [
+     {
+      "discount": 2,
+      "op": "build",
+      "who": "active"
+     }
+    ],
+    "text": "You may build one institution now for 2 dinars less.",
+    "title": "The Dome of the Rock",
+    "year": "691–692"
+   },
+   {
+    "era": 2,
+    "fact": "In 696–697 Abd al-Malik had gold dinars struck with Arabic writing in place of a ruler's portrait.",
+    "id": "c204",
+    "kind": "trade",
+    "museum": "person/abd-al-malik-ibn-marwan",
+    "ops": [
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "city",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar for each city they hold, up to 3.",
+    "title": "The Gold Dinar",
+    "year": "696–697"
+   },
+   {
+    "era": 2,
+    "fact": "Around 700 the Umayyads changed the tax registers of Syria and Iraq from Greek and Persian into Arabic.",
+    "id": "c205",
+    "kind": "scholarship",
+    "museum": "person/abd-al-malik-ibn-marwan",
+    "ops": [
+     {
+      "discount": 1,
+      "op": "patron",
+      "who": "active"
+     }
+    ],
+    "text": "You may host a Luminary now for 1 dinar less.",
+    "title": "Arabic in the Registers",
+    "year": "c. 700"
+   },
+   {
+    "era": 2,
+    "fact": "The caliph al-Walid I is credited with founding, about 707, a hospice in Damascus where the sick and the blind were cared for.",
+    "id": "c206",
+    "kind": "fortune",
+    "museum": "person/al-walid-ibn-abd-al-malik",
+    "ops": [
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "n": 2,
+      "op": "gain",
+      "who": "last"
+     }
+    ],
+    "text": "Every player takes 1 dinar. The player last on the Legacy track takes 2 more.",
+    "title": "A House for the Sick",
+    "year": "c. 707"
+   },
+   {
+    "era": 2,
+    "fact": "Al-Walid I began the Great Mosque of Damascus about 706; its glass mosaics show vines, trees, buildings and flowing water.",
+    "id": "c207",
+    "kind": "architecture",
+    "museum": "building/umayyad-mosque",
+    "ops": [
+     {
+      "city": "damascus",
+      "discount": 2,
+      "op": "owner_build"
+     },
+     {
+      "city": "damascus",
+      "n": 1,
+      "op": "gain",
+      "who": "nonowner"
+     }
+    ],
+    "text": "The patron of Damascus may build there now for 2 dinars less. Every other player takes 1 dinar.",
+    "title": "The Umayyad Mosque",
+    "year": "c. 706"
+   },
+   {
+    "era": 2,
+    "fact": "In 711 Tariq ibn Ziyad crossed from Morocco into Iberia; the rock where he landed is still called Gibraltar, from Jabal Tariq.",
+    "id": "c208",
+    "kind": "war",
+    "museum": "event/conquest-of-al-andalus",
+    "ops": [
+     {
+      "cities": [
+       "cordoba",
+       "seville"
+      ],
+      "discount": 1,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Córdoba or Seville now, for 1 dinar less, wherever your pawn stands.",
+    "title": "The Crossing to al-Andalus",
+    "year": "711"
+   },
+   {
+    "era": 2,
+    "fact": "In the early 700s Umayyad armies took Samarkand in Central Asia and Sind in the Indus valley, the eastern edges of the caliphate.",
+    "id": "c209",
+    "kind": "trade",
+    "museum": "person/muhammad-ibn-al-qasim",
+    "ops": [
+     {
+      "max": 4,
+      "n": 1,
+      "op": "per",
+      "what": "region",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar for each region in which they hold a city.",
+    "title": "Samarkand and Sind",
+    "year": "708–715"
+   },
+   {
+    "era": 2,
+    "fact": "An Umayyad army and fleet besieged Constantinople in 717–718; winter, hunger and Greek fire forced them to withdraw.",
+    "id": "c210",
+    "kind": "war",
+    "museum": "event/siege-of-constantinople-717",
+    "ops": [
+     {
+      "kind": "war",
+      "n": 2,
+      "op": "lose",
+      "who": "all"
+     }
+    ],
+    "text": "A costly siege. Every player gives 2 dinars to the Relief Fund; a player may spend a Truce token instead.",
+    "title": "Constantinople Holds",
+    "year": "717–718"
+   },
+   {
+    "era": 2,
+    "fact": "Umar ibn Abd al-Aziz, caliph 717–720, is remembered for returning seized property, easing taxes on converts and ordering hadith to be written down.",
+    "id": "c211",
+    "kind": "diplomacy",
+    "museum": "person/umar-ibn-abd-al-aziz",
+    "ops": [
+     {
+      "op": "fund_share"
+     },
+     {
+      "op": "tollfree"
+     }
+    ],
+    "text": "Share out the Relief Fund equally; any remainder goes to the player last on the Legacy track. Until your next turn, guests give their hosts nothing.",
+    "title": "The Just Caliph",
+    "year": "717–720"
+   },
+   {
+    "era": 2,
+    "fact": "Abd al-Rahman I, a young Umayyad prince who escaped his family's fall, crossed to al-Andalus and made Córdoba his capital in 756.",
+    "id": "c212",
+    "kind": "fortune",
+    "museum": "person/abd-al-rahman-al-dakhil",
+    "ops": [
+     {
+      "city": "cordoba",
+      "else_found": 2,
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "The patron of Córdoba gains 1 Legacy. If Córdoba has no patron, you may charter it now for 2 dinars less.",
+    "title": "The Falcon of Quraysh",
+    "year": "756"
+   },
+   {
+    "era": 3,
+    "fact": "Paper was made in Samarkand from the 700s (tradition says after the battle of Talas in 751) and in Baghdad by the 790s.",
+    "id": "c301",
+    "kind": "invention",
+    "museum": "invention/paper-mill-samarkand",
+    "ops": [
+     {
+      "discount": 1,
+      "op": "build",
+      "who": "all"
+     }
+    ],
+    "text": "Every player may build one institution now for 1 dinar less.",
+    "title": "Paper",
+    "year": "751–795"
+   },
+   {
+    "era": 3,
+    "fact": "The caliph al-Mansur began building Baghdad in 762 as a round city with four gates and named it the City of Peace.",
+    "id": "c302",
+    "kind": "architecture",
+    "museum": "event/founding-of-baghdad",
+    "ops": [
+     {
+      "cities": [
+       "baghdad"
+      ],
+      "discount": 2,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Baghdad now, for 2 dinars less, wherever your pawn stands.",
+    "title": "The Round City",
+    "year": "762"
+   },
+   {
+    "era": 3,
+    "fact": "Zubayda, wife of Harun al-Rashid, is remembered for rest-houses, cisterns and wells built for pilgrims; the Kufa–Makkah pilgrim road bears her name, Darb Zubayda.",
+    "id": "c303",
+    "kind": "trade",
+    "museum": "person/zubayda-bint-jafar",
+    "ops": [
+     {
+      "op": "relief_call",
+      "rebate": 1
+     }
+    ],
+    "text": "Anyone may give Relief now. Each player who does also takes 1 dinar back from the bank.",
+    "title": "Zubayda's Road",
+    "year": "c. 800"
+   },
+   {
+    "era": 3,
+    "fact": "In ninth-century Baghdad, scholars of several faiths translated Greek, Persian and Indian science into Arabic, much of it under the caliph al-Ma'mun.",
+    "id": "c304",
+    "kind": "scholarship",
+    "museum": "building/bayt-al-hikma",
+    "ops": [
+     {
+      "discount": 2,
+      "op": "patron",
+      "who": "active"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "tier3plus",
+      "who": "others"
+     }
+    ],
+    "text": "You may host a Luminary now for 2 dinars less. Every other player takes 1 dinar for each Library and Madrasa they hold.",
+    "title": "The House of Wisdom",
+    "year": "c. 830"
+   },
+   {
+    "era": 3,
+    "fact": "Under the caliph al-Ma'mun, al-Khwarizmi wrote a book on al-jabr; his own name gave English the word algorithm.",
+    "id": "c305",
+    "kind": "scholarship",
+    "museum": "person/al-khwarizmi",
+    "ops": [
+     {
+      "n": 1,
+      "op": "legacy",
+      "who": "tier3plus_owner"
+     }
+    ],
+    "text": "Every player who holds a Library and Madrasa gains 1 Legacy.",
+    "title": "The Book of Algebra",
+    "year": "813–833"
+   },
+   {
+    "era": 3,
+    "fact": "Al-Mutawakkil's Great Mosque of Samarra, dated 851, was the world's largest mosque of its age; its spiral minaret is called the Malwiya.",
+    "id": "c306",
+    "kind": "architecture",
+    "museum": "place/samarra",
+    "ops": [
+     {
+      "free": true,
+      "max_tier": 2,
+      "op": "build",
+      "who": "active"
+     }
+    ],
+    "text": "You may build a Market or a Caravanserai now, free.",
+    "title": "The Spiral Minaret",
+    "year": "851"
+   },
+   {
+    "era": 3,
+    "fact": "Tradition credits Fatima al-Fihri, daughter of a well-off family from Kairouan, with founding the Qarawiyyin mosque in Fez around 859; it grew into a university.",
+    "id": "c307",
+    "kind": "architecture",
+    "museum": "person/fatima-al-fihri",
+    "ops": [
+     {
+      "city": "fez",
+      "else_found": 2,
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "The patron of Fez gains 1 Legacy. If Fez has no patron, you may charter it now for 2 dinars less.",
+    "title": "A Mosque for Fez",
+    "year": "c. 859"
+   },
+   {
+    "era": 3,
+    "fact": "Al-Bukhari travelled through Khurasan, Iraq, Egypt, Syria and the Hijaz gathering hadith; his Sahih and Muslim's are the two collections Sunni scholars rely on most.",
+    "id": "c308",
+    "kind": "scholarship",
+    "museum": "person/al-bukhari",
+    "ops": [
+     {
+      "op": "quest",
+      "who": "all"
+     }
+    ],
+    "text": "Every player draws a Quest.",
+    "title": "The Sound Collections",
+    "year": "c. 846–875"
+   },
+   {
+    "era": 3,
+    "fact": "From 869 to 883 a revolt of enslaved people shook southern Iraq, rising in the swamps between Basra and Wasit; Basra was sacked in 871.",
+    "id": "c309",
+    "kind": "war",
+    "museum": "place/basra",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "strike",
+      "region": "iraq"
+     }
+    ],
+    "text": "War in Iraq. Every chartered city of Iraq is stricken unless its patron spends a Truce token.",
+    "title": "Revolt in the Marshes",
+    "year": "869–883"
+   },
+   {
+    "era": 3,
+    "fact": "In 929 Abd al-Rahman III took the title Commander of the Faithful in Córdoba, a city that rivalled Baghdad and Constantinople, and founded Madinat al-Zahra.",
+    "id": "c310",
+    "kind": "fortune",
+    "museum": "person/abd-al-rahman-iii-al-nasir",
+    "ops": [
+     {
+      "max": 4,
+      "n": 1,
+      "op": "per",
+      "what": "regions:andalus,maghrib",
+      "who": "all"
+     },
+     {
+      "city": "cordoba",
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "Every player takes 1 dinar for each city they hold in al-Andalus and the Maghrib. The patron of Córdoba gains 1 Legacy.",
+    "title": "The Caliph of Córdoba",
+    "year": "929–936"
+   },
+   {
+    "era": 3,
+    "fact": "The Fatimids, an Ismaili Shi'i dynasty, founded Cairo in 969 and al-Azhar soon after; al-Azhar later became a leading Sunni university.",
+    "id": "c311",
+    "kind": "architecture",
+    "museum": "building/al-azhar",
+    "ops": [
+     {
+      "cities": [
+       "cairo"
+      ],
+      "discount": 2,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Cairo now, for 2 dinars less, wherever your pawn stands.",
+    "title": "Cairo and al-Azhar",
+    "year": "969–972"
+   },
+   {
+    "era": 3,
+    "fact": "In Cairo about 1020, Ibn al-Haytham finished his Book of Optics, which argued that we see because light from an object reaches the eye.",
+    "id": "c312",
+    "kind": "scholarship",
+    "museum": "person/ibn-al-haytham",
+    "ops": [
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "patron",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar, and 1 more for each Luminary they host.",
+    "title": "The Book of Optics",
+    "year": "c. 1020"
+   },
+   {
+    "era": 4,
+    "fact": "The vizier Nizam al-Mulk founded endowed colleges from Nishapur to Baghdad; the Baghdad Nizamiyya opened in 1067, and al-Ghazali later taught there.",
+    "id": "c401",
+    "kind": "scholarship",
+    "museum": "person/nizam-al-mulk",
+    "ops": [
+     {
+      "discount": 2,
+      "only_tier": 3,
+      "op": "build",
+      "who": "all"
+     }
+    ],
+    "text": "Every player may build one Library and Madrasa now for 2 dinars less.",
+    "title": "The Nizamiyya Colleges",
+    "year": "1065–1067"
+   },
+   {
+    "era": 4,
+    "fact": "In 1071 Alp Arslan defeated the Byzantine emperor at Manzikert; soon after, Seljuk princes were active in Anatolia and the Sultanate of Rum arose.",
+    "id": "c402",
+    "kind": "war",
+    "museum": "event/battle-of-manzikert-463",
+    "ops": [
+     {
+      "cities": [
+       "konya",
+       "bursa"
+      ],
+      "discount": 1,
+      "op": "found"
+     }
+    ],
+    "text": "You may charter Konya or Bursa now, for 1 dinar less, wherever your pawn stands.",
+    "title": "Manzikert",
+    "year": "1071"
+   },
+   {
+    "era": 4,
+    "fact": "In 1099 the Crusaders took Jerusalem and killed many of its people; chroniclers say Muslims and Jews were among the dead.",
+    "id": "c403",
+    "kind": "war",
+    "museum": "event/franks-jerusalem-492",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "strike",
+      "region": "sham"
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "War in Sham. Every chartered city of Sham is stricken unless its patron spends a Truce token. Then anyone may give Relief.",
+    "title": "Jerusalem Lost",
+    "year": "1099"
+   },
+   {
+    "era": 4,
+    "fact": "In Palermo in 1154 al-Idrisi finished a world geography and a silver map for the Norman king Roger II, built from travellers' reports.",
+    "id": "c404",
+    "kind": "scholarship",
+    "museum": "person/al-idrisi-muhammad-ibn-abd-allah",
+    "ops": [
+     {
+      "n": 2,
+      "op": "quest",
+      "who": "active"
+     },
+     {
+      "max": 4,
+      "n": 1,
+      "op": "per",
+      "what": "harbour",
+      "who": "all"
+     }
+    ],
+    "text": "You draw 2 Quests. Every harbour pays its patron 1 dinar.",
+    "title": "A Map for King Roger",
+    "year": "1154"
+   },
+   {
+    "era": 4,
+    "fact": "After his victory at Hattin in 1187, Saladin took Jerusalem by negotiated surrender; its people were allowed to ransom themselves and leave.",
+    "id": "c405",
+    "kind": "diplomacy",
+    "museum": "event/battle-of-hattin-583",
+    "ops": [
+     {
+      "op": "truce",
+      "who": "all"
+     },
+     {
+      "op": "rebuild_region",
+      "regions": [
+       "sham"
+      ]
+     }
+    ],
+    "text": "Every player takes a Truce token. Every stricken city of Sham is rebuilt, free.",
+    "title": "Hattin and Jerusalem",
+    "year": "1187"
+   },
+   {
+    "era": 4,
+    "fact": "From 1219 to 1221 Genghis Khan's armies swept through Transoxiana and Khurasan, taking Bukhara and sacking Nishapur.",
+    "id": "c406",
+    "kind": "war",
+    "museum": "event/mongol-invasions",
+    "ops": [
+     {
+      "cities": [
+       "bukhara",
+       "samarkand",
+       "nishapur"
+      ],
+      "kind": "war",
+      "lose_tier": 1,
+      "op": "strike"
+     }
+    ],
+    "text": "War in the east. Bukhara, Samarkand and Nishapur are stricken, and each loses one institution, unless its patron spends a Truce token.",
+    "title": "The Mongol Storm",
+    "year": "1219–1221"
+   },
+   {
+    "era": 4,
+    "fact": "Razia ruled the Delhi Sultanate from 1236 to 1240; her father Iltutmish had named her heir, and she raised an army to regain her throne.",
+    "id": "c407",
+    "kind": "fortune",
+    "museum": "person/razia-sultana",
+    "ops": [
+     {
+      "city": "delhi",
+      "else_found": 2,
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "The patron of Delhi gains 1 Legacy. If Delhi has no patron, you may charter it now for 2 dinars less.",
+    "title": "Sultan Razia",
+    "year": "1236–1240"
+   },
+   {
+    "era": 4,
+    "fact": "In February 1258 the Mongol army of Hülegü took Baghdad and put the caliph al-Musta'sim to death, ending five centuries of Abbasid rule there.",
+    "id": "c408",
+    "kind": "war",
+    "museum": "event/sack-of-baghdad-656",
+    "ops": [
+     {
+      "kind": "war",
+      "lose_tier_cities": [
+       "baghdad"
+      ],
+      "op": "strike",
+      "region": "iraq"
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "War in Iraq. Every chartered city of Iraq is stricken and Baghdad loses one institution, unless its patron spends a Truce token. Then anyone may give Relief.",
+    "title": "The Fall of Baghdad",
+    "year": "1258"
+   },
+   {
+    "era": 4,
+    "fact": "At Ayn Jalut in Palestine, in September 1260, the Mamluks of Egypt defeated a Mongol army and halted its advance westward.",
+    "id": "c409",
+    "kind": "diplomacy",
+    "museum": "event/ayn-jalut-658",
+    "ops": [
+     {
+      "op": "rebuild_region",
+      "regions": [
+       "sham",
+       "egypt"
+      ]
+     },
+     {
+      "city": "cairo",
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "The advance is halted. Every stricken city of Sham and Egypt is rebuilt, free. The patron of Cairo gains 1 Legacy.",
+    "title": "Ayn Jalut",
+    "year": "1260"
+   },
+   {
+    "era": 4,
+    "fact": "Mansa Musa of Mali made the pilgrimage in 1324; he is said to have given away so much gold in Cairo that its price fell.",
+    "id": "c410",
+    "kind": "trade",
+    "museum": "person/mansa-musa",
+    "ops": [
+     {
+      "n": 2,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "cities": [
+       "timbuktu",
+       "cairo"
+      ],
+      "n": 2,
+      "op": "owner_gain"
+     }
+    ],
+    "text": "Every player takes 2 dinars. The patrons of Timbuktu and of Cairo take 2 more each.",
+    "title": "The Pilgrimage of Mansa Musa",
+    "year": "1324"
+   },
+   {
+    "era": 4,
+    "fact": "Plague struck Alexandria in 1347 and Egypt in 1348. In Tunis in 1349 the historian Ibn Khaldun, aged seventeen, lost both his parents to it.",
+    "id": "c411",
+    "kind": "hardship",
+    "museum": "person/ibn-khaldun",
+    "ops": [
+     {
+      "op": "plague",
+      "per": 2
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "Plague. Every player gives the Relief Fund 1 dinar for every 2 cities they hold; cities with a Hospital do not count. Then anyone may give Relief.",
+    "title": "The Black Death",
+    "year": "1347–1349"
+   },
+   {
+    "era": 4,
+    "fact": "Ibn Battuta left Tangier in 1325 for the pilgrimage and over nearly thirty years travelled through most of the Muslim world and beyond.",
+    "id": "c412",
+    "kind": "trade",
+    "museum": "person/ibn-battuta-muhammad",
+    "ops": [
+     {
+      "op": "move",
+      "to": "any"
+     },
+     {
+      "op": "quest",
+      "who": "all"
+     }
+    ],
+    "text": "Instead of rolling, you may move your pawn to any city or harbour. Every player draws a Quest.",
+    "title": "The Traveller of Tangier",
+    "year": "1325–1354"
+   },
+   {
+    "era": 5,
+    "fact": "Ulugh Beg, Timur's grandson, ruled Samarkand for over thirty years and built an observatory there about 1420; its catalogue listed 1,018 stars.",
+    "id": "c501",
+    "kind": "scholarship",
+    "museum": "person/ulugh-beg",
+    "ops": [
+     {
+      "n": 1,
+      "op": "legacy",
+      "who": "tier4plus_owner"
+     },
+     {
+      "discount": 1,
+      "op": "patron",
+      "who": "active"
+     }
+    ],
+    "text": "Every player who holds a Hospital and Observatory gains 1 Legacy. You may host a Luminary now for 1 dinar less.",
+    "title": "Ulugh Beg's Observatory",
+    "year": "1420s"
+   },
+   {
+    "era": 5,
+    "fact": "Zheng He, a Chinese Muslim admiral, led seven Ming fleets across the Indian Ocean from 1405 to 1433, calling at Malacca, Hormuz and Aden.",
+    "id": "c502",
+    "kind": "trade",
+    "museum": "person/zheng-he",
+    "ops": [
+     {
+      "max": 8,
+      "n": 2,
+      "op": "per",
+      "what": "harbour",
+      "who": "all"
+     },
+     {
+      "cities": [
+       "malacca"
+      ],
+      "discount": 0,
+      "op": "found"
+     }
+    ],
+    "text": "Every harbour pays its patron 2 dinars. You may charter Malacca now, wherever your pawn stands.",
+    "title": "The Treasure Fleets",
+    "year": "1405–1433"
+   },
+   {
+    "era": 5,
+    "fact": "Mehmed II, born in 1432, took Constantinople on 29 May 1453, made it his capital and invited its fled residents to return.",
+    "id": "c503",
+    "kind": "war",
+    "museum": "event/conquest-constantinople-857",
+    "ops": [
+     {
+      "cities": [
+       "istanbul"
+      ],
+      "discount": 1,
+      "op": "found",
+      "pass_on": true
+     }
+    ],
+    "text": "You may charter Istanbul now, for 1 dinar less, wherever your pawn stands. If you decline, each other player in turn may charter it at full price.",
+    "title": "Constantinople Becomes Istanbul",
+    "year": "1453"
+   },
+   {
+    "era": 5,
+    "fact": "On 2 January 1492 Granada surrendered to Castile and Aragon, ending nearly eight centuries of Muslim rule in Iberia; the treaty's promises were soon broken.",
+    "id": "c504",
+    "kind": "war",
+    "museum": "event/fall-of-granada-897",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "strike",
+      "region": "andalus"
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "War in al-Andalus. Every chartered city of al-Andalus is stricken unless its patron spends a Truce token. Then anyone may give Relief.",
+    "title": "The Fall of Granada",
+    "year": "1492"
+   },
+   {
+    "era": 5,
+    "fact": "Under Songhay rule, Timbuktu's Sankore quarter drew students from across West Africa; families there still keep manuscripts on law, astronomy and medicine.",
+    "id": "c505",
+    "kind": "scholarship",
+    "museum": "place/timbuktu",
+    "ops": [
+     {
+      "city": "timbuktu",
+      "n": 1,
+      "op": "owner_legacy"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "tier3plus",
+      "who": "all"
+     }
+    ],
+    "text": "The patron of Timbuktu gains 1 Legacy. Every player takes 1 dinar for each Library and Madrasa they hold.",
+    "title": "The Scholars of Timbuktu",
+    "year": "c. 1500"
+   },
+   {
+    "era": 5,
+    "fact": "In 1513 the Ottoman admiral Piri Reis drew a world map on gazelle-skin parchment showing the Atlantic coasts of Africa and South America.",
+    "id": "c506",
+    "kind": "scholarship",
+    "museum": "person/piri-reis",
+    "ops": [
+     {
+      "max": 4,
+      "n": 1,
+      "op": "per",
+      "what": "harbour",
+      "who": "all"
+     },
+     {
+      "op": "quest",
+      "who": "active"
+     }
+    ],
+    "text": "Every harbour pays its patron 1 dinar. You draw a Quest.",
+    "title": "The Admiral's Map",
+    "year": "1513"
+   },
+   {
+    "era": 5,
+    "fact": "The Ottomans and Safavids fought from Chaldiran in 1514 until the Peace of Amasya in 1555 fixed their border and left Baghdad to the Ottomans.",
+    "id": "c507",
+    "kind": "war",
+    "museum": "event/battle-chaldiran-920",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "strike",
+      "regions": [
+       "iraq",
+       "persia"
+      ]
+     }
+    ],
+    "text": "War on the frontier. Every chartered city of Iraq and Persia is stricken unless its patron spends a Truce token.",
+    "title": "Sultan and Shah",
+    "year": "1514–1555"
+   },
+   {
+    "era": 5,
+    "fact": "Queen Gawhar Shad built a mosque and college in Herat from 1417 and helped make the Timurid capital a home of painters and poets.",
+    "id": "c508",
+    "kind": "architecture",
+    "museum": "person/gawhar-shad",
+    "ops": [
+     {
+      "cities": [
+       "herat"
+      ],
+      "discount": 1,
+      "op": "found"
+     },
+     {
+      "city": "herat",
+      "discount": 1,
+      "op": "owner_build"
+     }
+    ],
+    "text": "You may charter Herat now, for 1 dinar less, wherever your pawn stands. The patron of Herat may build there now for 1 dinar less.",
+    "title": "Gawhar Shad Builds in Herat",
+    "year": "1417–1438"
+   },
+   {
+    "era": 5,
+    "fact": "In 1526 Babur, a Central Asian prince descended from Timur, won the battle of Panipat and founded the Mughal Empire in India.",
+    "id": "c509",
+    "kind": "war",
+    "museum": "event/battle-of-panipat-932",
+    "ops": [
+     {
+      "cities": [
+       "agra"
+      ],
+      "discount": 1,
+      "op": "found"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "regions:hind",
+      "who": "all"
+     }
+    ],
+    "text": "You may charter Agra now, for 1 dinar less, wherever your pawn stands. Every player takes 1 dinar for each city they hold in Hind.",
+    "title": "Babur at Panipat",
+    "year": "1526"
+   },
+   {
+    "era": 5,
+    "fact": "Sinan built the Süleymaniye in Istanbul in 1550–1557, with madrasas, a hospital, a library and a public kitchen around the mosque.",
+    "id": "c510",
+    "kind": "architecture",
+    "museum": "building/sulaymaniyya-mosque",
+    "ops": [
+     {
+      "discount": 2,
+      "only_tier": 5,
+      "op": "build",
+      "who": "all"
+     }
+    ],
+    "text": "Every player may build one Grand Complex now for 2 dinars less.",
+    "title": "Sinan and the Süleymaniye",
+    "year": "1550–1557"
+   },
+   {
+    "era": 5,
+    "fact": "Shah Jahan built the Taj Mahal at Agra from 1632 as the tomb of his wife Mumtaz Mahal; the work took about twenty years.",
+    "id": "c511",
+    "kind": "architecture",
+    "museum": "building/taj-mahal",
+    "ops": [
+     {
+      "n": 1,
+      "op": "legacy",
+      "who": "tier5_owner"
+     },
+     {
+      "city": "agra",
+      "n": 1,
+      "op": "owner_legacy"
+     }
+    ],
+    "text": "Every player who holds a Grand Complex gains 1 Legacy. The patron of Agra gains 1 Legacy.",
+    "title": "A Tomb like a Garden",
+    "year": "1632–1653"
+   },
+   {
+    "era": 5,
+    "fact": "From the late 1300s Sufis in Yemen drank coffee to stay awake for night devotions; coffeehouses spread to Makkah, Cairo and, in 1554, Istanbul.",
+    "id": "c512",
+    "kind": "trade",
+    "museum": "place/yemen",
+    "ops": [
+     {
+      "max": 4,
+      "n": 1,
+      "op": "per",
+      "what": "tier1plus",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar for each Market they hold, up to 4.",
+    "title": "Coffee",
+    "year": "c. 1400–1554"
+   },
+   {
+    "era": 6,
+    "fact": "Muhammad Ali Pasha founded a government printing press at Bulaq in Cairo in 1820; it opened in 1821 and printed its first book in 1822.",
+    "id": "c601",
+    "kind": "invention",
+    "museum": "person/muhammad-ali-pasha",
+    "ops": [
+     {
+      "op": "quest",
+      "who": "all"
+     }
+    ],
+    "text": "Every player draws a Quest.",
+    "title": "A Press at Bulaq",
+    "year": "1820"
+   },
+   {
+    "era": 6,
+    "fact": "From about 1800 into the 1900s, European powers conquered, ruled or dominated most Muslim-majority lands.",
+    "id": "c602",
+    "kind": "war",
+    "museum": "place/algiers",
+    "ops": [
+     {
+      "kind": "war",
+      "op": "plague",
+      "per": 2
+     },
+     {
+      "op": "relief_call"
+     }
+    ],
+    "text": "Every player gives the Relief Fund 1 dinar for every 2 cities they hold. Then anyone may give Relief.",
+    "title": "Empires from Overseas",
+    "year": "1800s–1900s"
+   },
+   {
+    "era": 6,
+    "fact": "The Suez Canal opened on 16 November 1869, a waterway 164 kilometres long joining the Mediterranean to the Red Sea.",
+    "id": "c603",
+    "kind": "trade",
+    "museum": "place/suez-canal",
+    "ops": [
+     {
+      "max": 8,
+      "n": 2,
+      "op": "per",
+      "what": "harbour",
+      "who": "all"
+     },
+     {
+      "cities": [
+       "alexandria",
+       "cairo"
+      ],
+      "n": 1,
+      "op": "owner_gain"
+     }
+    ],
+    "text": "Every harbour pays its patron 2 dinars. The patrons of Alexandria and of Cairo take 1 dinar each.",
+    "title": "The Suez Canal",
+    "year": "1869"
+   },
+   {
+    "era": 6,
+    "fact": "Cairo's Museum of Islamic Art has stood in its present building since 1903.",
+    "id": "c604",
+    "kind": "museum",
+    "museum": "place/cairo",
+    "ops": [
+     {
+      "cost": 2,
+      "op": "museum_call"
+     }
+    ],
+    "text": "Every player may give to the Museum now: 2 dinars for 1 Legacy.",
+    "title": "A Museum in Cairo",
+    "year": "1903"
+   },
+   {
+    "era": 6,
+    "fact": "Paid for largely by gifts from Muslims around the world, the Hijaz Railway reached Madinah from Damascus in 1908.",
+    "id": "c605",
+    "kind": "trade",
+    "museum": "place/hijaz",
+    "ops": [
+     {
+      "n": 2,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "op": "move",
+      "to": "madinah"
+     }
+    ],
+    "text": "Every player takes 2 dinars. You may move your pawn to Madinah now instead of rolling.",
+    "title": "The Hijaz Railway",
+    "year": "1900–1908"
+   },
+   {
+    "era": 6,
+    "fact": "Topkapı Palace, the Ottoman sultans' residence for centuries, became state property in 1923 and was later opened as a museum.",
+    "id": "c606",
+    "kind": "museum",
+    "museum": "building/topkapi-palace",
+    "ops": [
+     {
+      "n": 1,
+      "op": "gain",
+      "who": "all"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "patron",
+      "who": "all"
+     }
+    ],
+    "text": "Every player takes 1 dinar, and 1 more for each Luminary they host.",
+    "title": "The Palace Opens its Gates",
+    "year": "1923"
+   },
+   {
+    "era": 6,
+    "fact": "Indonesia proclaimed independence in 1945; Pakistan followed in 1947, Algeria in 1962 and Bahrain in 1971, among the new nations of those decades.",
+    "id": "c607",
+    "kind": "diplomacy",
+    "museum": "place/indonesia",
+    "ops": [
+     {
+      "op": "truce",
+      "who": "all"
+     },
+     {
+      "op": "rebuild_own_one"
+     }
+    ],
+    "text": "Every player takes a Truce token and may rebuild one of their stricken cities, free.",
+    "title": "New Nations",
+    "year": "1945–1971"
+   },
+   {
+    "era": 6,
+    "fact": "Begum Rokeya opened a school for Muslim girls in Calcutta in 1911, going from door to door to persuade families to send their daughters.",
+    "id": "c608",
+    "kind": "scholarship",
+    "museum": "person/rokeya-sakhawat-hossain",
+    "ops": [
+     {
+      "op": "quest",
+      "who": "all"
+     },
+     {
+      "n": 1,
+      "op": "legacy",
+      "who": "last"
+     }
+    ],
+    "text": "Every player draws a Quest. The player last on the Legacy track gains 1 Legacy.",
+    "title": "A School for Girls",
+    "year": "1911"
+   },
+   {
+    "era": 6,
+    "fact": "The King Fahd Complex in Madinah, opened in 1984, prints millions of copies of the Qur'an each year for readers around the world.",
+    "id": "c609",
+    "kind": "invention",
+    "museum": "place/medina",
+    "ops": [
+     {
+      "n": 1,
+      "op": "legacy",
+      "who": "tier3plus_owner"
+     }
+    ],
+    "text": "Every player who holds a Library and Madrasa gains 1 Legacy.",
+    "title": "Printing in Madinah",
+    "year": "1984"
+   },
+   {
+    "era": 6,
+    "fact": "The Egyptian-born chemist Ahmed Zewail won the 1999 Nobel Prize for filming chemical reactions with laser flashes lasting femtoseconds.",
+    "id": "c610",
+    "kind": "scholarship",
+    "museum": "person/ahmed-zewail",
+    "ops": [
+     {
+      "discount": 2,
+      "op": "patron",
+      "who": "active"
+     },
+     {
+      "max": 3,
+      "n": 1,
+      "op": "per",
+      "what": "patron",
+      "who": "others"
+     }
+    ],
+    "text": "You may host a Luminary now for 2 dinars less. Every other player takes 1 dinar for each Luminary they host.",
+    "title": "A Prize in Stockholm",
+    "year": "1999"
+   },
+   {
+    "era": 6,
+    "fact": "The Museum of Islamic Art opened in Doha in 2008; its architect, I. M. Pei, drew on the fountain of Cairo's Ibn Tulun Mosque.",
+    "id": "c611",
+    "kind": "museum",
+    "museum": "building/museum-of-islamic-art-doha",
+    "ops": [
+     {
+      "cost": 2,
+      "op": "museum_call"
+     }
+    ],
+    "text": "Every player may give to the Museum now: 2 dinars for 1 Legacy.",
+    "title": "A Museum on the Water",
+    "year": "2008"
+   },
+   {
+    "era": 6,
+    "fact": "islam.museum opened online on 11 October 2026: a free digital museum of Islam, built in the open from cited sources.",
+    "id": "c612",
+    "kind": "museum",
+    "museum": null,
+    "ops": [
+     {
+      "cost": 3,
+      "op": "museum_call",
+      "times": 2
+     }
+    ],
+    "text": "Every player may give to the Museum now, up to twice: 3 dinars for 1 Legacy each time.",
+    "title": "A Museum Without Walls",
+    "year": "2026"
+   }
+  ],
+  "core": {
+   "cities": {
+    "agra": {
+     "charter_legacy": 1,
+     "era": 5,
+     "landmark": "The Taj Mahal",
+     "museum": "place/agra",
+     "name": "Agra",
+     "price": 6,
+     "region": "hind"
+    },
+    "aleppo": {
+     "charter_legacy": 0,
+     "era": 1,
+     "landmark": "The Citadel and Great Mosque",
+     "museum": "place/aleppo",
+     "name": "Aleppo",
+     "price": 4,
+     "region": "sham"
+    },
+    "alexandria": {
+     "charter_legacy": 0,
+     "era": 1,
+     "landmark": "The Harbour and its Lighthouse",
+     "museum": "place/alexandria",
+     "name": "Alexandria",
+     "price": 5,
+     "region": "egypt"
+    },
+    "baghdad": {
+     "charter_legacy": 1,
+     "era": 3,
+     "landmark": "The Mustansiriyya Madrasa",
+     "museum": "place/baghdad",
+     "name": "Baghdad",
+     "price": 7,
+     "region": "iraq"
+    },
+    "basra": {
+     "charter_legacy": 0,
+     "era": 1,
+     "landmark": "The Mirbad Market",
+     "museum": "place/basra",
+     "name": "Basra",
+     "price": 4,
+     "region": "iraq"
+    },
+    "bukhara": {
+     "charter_legacy": 0,
+     "era": 3,
+     "landmark": "The Kalan Minaret",
+     "museum": "place/bukhara",
+     "name": "Bukhara",
+     "price": 6,
+     "region": "transoxiana"
+    },
+    "bursa": {
+     "charter_legacy": 0,
+     "era": 4,
+     "landmark": "The Grand Mosque of Bursa",
+     "museum": "place/bursa",
+     "name": "Bursa",
+     "price": 5,
+     "region": "anatolia"
+    },
+    "cairo": {
+     "charter_legacy": 1,
+     "era": 3,
+     "landmark": "Al-Azhar",
+     "museum": "place/cairo",
+     "name": "Cairo",
+     "price": 7,
+     "region": "egypt"
+    },
+    "cordoba": {
+     "charter_legacy": 1,
+     "era": 2,
+     "landmark": "The Great Mosque of Córdoba",
+     "museum": "place/cordoba",
+     "name": "Córdoba",
+     "price": 6,
+     "region": "andalus"
+    },
+    "damascus": {
+     "charter_legacy": 1,
+     "era": 1,
+     "landmark": "The Umayyad Mosque",
+     "museum": "place/damascus",
+     "name": "Damascus",
+     "price": 5,
+     "region": "sham"
+    },
+    "delhi": {
+     "charter_legacy": 1,
+     "era": 4,
+     "landmark": "The Qutb Minar",
+     "museum": "place/delhi",
+     "name": "Delhi",
+     "price": 6,
+     "region": "hind"
+    },
+    "fez": {
+     "charter_legacy": 1,
+     "era": 3,
+     "landmark": "Al-Qarawiyyin",
+     "museum": "place/fes",
+     "name": "Fez",
+     "price": 6,
+     "region": "maghrib"
+    },
+    "granada": {
+     "charter_legacy": 1,
+     "era": 4,
+     "landmark": "The Alhambra",
+     "museum": "place/granada",
+     "name": "Granada",
+     "price": 6,
+     "region": "andalus"
+    },
+    "herat": {
+     "charter_legacy": 0,
+     "era": 5,
+     "landmark": "The Friday Mosque of Herat",
+     "museum": "place/harat",
+     "name": "Herat",
+     "price": 5,
+     "region": "transoxiana"
+    },
+    "isfahan": {
+     "charter_legacy": 1,
+     "era": 4,
+     "landmark": "The Friday Mosque of Isfahan",
+     "museum": "place/isfahan",
+     "name": "Isfahan",
+     "price": 6,
+     "region": "persia"
+    },
+    "istanbul": {
+     "charter_legacy": 2,
+     "era": 5,
+     "landmark": "The Süleymaniye Complex",
+     "museum": "place/istanbul",
+     "name": "Istanbul",
+     "price": 7,
+     "region": "anatolia"
+    },
+    "kairouan": {
+     "charter_legacy": 0,
+     "era": 2,
+     "landmark": "The Great Mosque of Kairouan",
+     "museum": "place/qayrawan",
+     "name": "Kairouan",
+     "price": 5,
+     "region": "maghrib"
+    },
+    "kano": {
+     "charter_legacy": 0,
+     "era": 5,
+     "landmark": "The Kurmi Market and the City Walls",
+     "museum": "place/kano",
+     "name": "Kano",
+     "price": 5,
+     "region": "sahel"
+    },
+    "konya": {
+     "charter_legacy": 0,
+     "era": 4,
+     "landmark": "The Alaeddin Mosque",
+     "museum": "place/konya",
+     "name": "Konya",
+     "price": 5,
+     "region": "anatolia"
+    },
+    "kufa": {
+     "charter_legacy": 0,
+     "era": 1,
+     "landmark": "The Great Mosque of Kufa",
+     "museum": "place/kufa",
+     "name": "Kufa",
+     "price": 4,
+     "region": "iraq"
+    },
+    "lahore": {
+     "charter_legacy": 0,
+     "era": 4,
+     "landmark": "The Badshahi Mosque",
+     "museum": "place/lahore",
+     "name": "Lahore",
+     "price": 5,
+     "region": "hind"
+    },
+    "marrakesh": {
+     "charter_legacy": 0,
+     "era": 4,
+     "landmark": "The Kutubiyya Mosque",
+     "museum": "place/marrakesh",
+     "name": "Marrakesh",
+     "price": 5,
+     "region": "maghrib"
+    },
+    "nishapur": {
+     "charter_legacy": 0,
+     "era": 3,
+     "landmark": "The Nizamiyya of Nishapur",
+     "museum": "place/nishapur",
+     "name": "Nishapur",
+     "price": 6,
+     "region": "persia"
+    },
+    "samarkand": {
+     "charter_legacy": 1,
+     "era": 3,
+     "landmark": "Ulugh Beg's Madrasa and Observatory",
+     "museum": "place/samarqand",
+     "name": "Samarkand",
+     "price": 7,
+     "region": "transoxiana"
+    },
+    "seville": {
+     "charter_legacy": 0,
+     "era": 2,
+     "landmark": "The Almohad Minaret (La Giralda)",
+     "museum": "place/seville",
+     "name": "Seville",
+     "price": 5,
+     "region": "andalus"
+    },
+    "shiraz": {
+     "charter_legacy": 0,
+     "era": 2,
+     "landmark": "The Old Friday Mosque",
+     "museum": "place/shiraz",
+     "name": "Shiraz",
+     "price": 5,
+     "region": "persia"
+    },
+    "timbuktu": {
+     "charter_legacy": 1,
+     "era": 4,
+     "landmark": "The Sankore Mosque and its scholars",
+     "museum": "place/timbuktu",
+     "name": "Timbuktu",
+     "price": 6,
+     "region": "sahel"
+    }
+   },
+   "clock": {
+    "grand": {
+     "2": 12,
+     "3": 12,
+     "4": 12,
+     "5": 15,
+     "6": 18
+    },
+    "sprint": {
+     "2": 4,
+     "3": 6,
+     "4": 4,
+     "5": 5,
+     "6": 6
+    },
+    "standard": {
+     "2": 8,
+     "3": 9,
+     "4": 8,
+     "5": 10,
+     "6": 12
+    }
+   },
+   "economy": {
+    "builds_per_turn": 9,
+    "city_cap_by_era": [
+     1,
+     99,
+     99,
+     99,
+     99,
+     99
+    ],
+    "coins_per_legacy": 5,
+    "dawn_base": 2,
+    "dawn_per_harbour": 1,
+    "dawn_per_tier": 1,
+    "harbour_legacy": 1,
+    "harbour_price": 5,
+    "hazard": {
+     "bad": [
+      1,
+      2
+     ],
+     "gain": 2,
+     "good": [
+      5,
+      6
+     ],
+     "lose": 2
+    },
+    "heart_income": 3,
+    "home_build_discount": 1,
+    "home_stop": 1,
+    "hospitality_bank_per_harbour": 1,
+    "hospitality_bank_per_tier": 1,
+    "hospitality_guest": 1,
+    "luminary_base_slots": 1,
+    "museum_gift": {
+     "cost": 3,
+     "legacy": 1
+    },
+    "quest_hand": 3,
+    "relief_cost": 2,
+    "relief_legacy": 1,
+    "rotate_first": true,
+    "sail_cost": 1,
+    "seal_legacy": {
+     "2": 3,
+     "3": 5
+    },
+    "seal_toll_bonus": 1,
+    "seat_bonus": {
+     "2": [
+      0,
+      1
+     ],
+     "3": [
+      0,
+      1,
+      1
+     ],
+     "4": [
+      0,
+      1,
+      1,
+      2
+     ],
+     "5": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "6": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    "start_coins": 12,
+    "tier_cost": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tier_legacy": [
+     1,
+     2,
+     4,
+     6,
+     9
+    ],
+    "trade_stop": 1,
+    "truce_max": 2,
+    "wing_bonus": {
+     "3": 1,
+     "5": 3,
+     "7": 6,
+     "9": 10
+    }
+   },
+   "eras": [
+    {
+     "key": "rashidun",
+     "law": "Charters cost 1 dinar less. Nobody may hold more than one city.",
+     "law_title": "A Young Community",
+     "n": 1,
+     "name": "The Message and the Rightly Guided",
+     "unlock_tier": 1,
+     "years": "610–661"
+    },
+    {
+     "key": "umayyad",
+     "law": "A trade stop pays 2 dinars instead of 1.",
+     "law_title": "One Coinage",
+     "n": 2,
+     "name": "Damascus and Córdoba",
+     "unlock_tier": 2,
+     "years": "661–750"
+    },
+    {
+     "key": "abbasid",
+     "law": "Luminaries cost 1 dinar less to host.",
+     "law_title": "Houses of Wisdom",
+     "n": 3,
+     "name": "The Abbasid Golden Age",
+     "unlock_tier": 3,
+     "years": "750–1055"
+    },
+    {
+     "key": "sultanates",
+     "law": "Rebuilding a stricken city costs its owner 1 dinar less (minimum 1).",
+     "law_title": "Rebuild Together",
+     "n": 4,
+     "name": "Sultanates, Crusades and Mongols",
+     "unlock_tier": 4,
+     "years": "1055–1400"
+    },
+    {
+     "key": "empires",
+     "law": "At the Dawn that closes this era, every Seal you hold pays 1 extra dinar.",
+     "law_title": "Imperial Patronage",
+     "n": 5,
+     "name": "The Great Empires",
+     "unlock_tier": 5,
+     "years": "1400–1800"
+    },
+    {
+     "key": "museum",
+     "law": "Once on your turn you may give 3 dinars to the Museum for 1 Legacy.",
+     "law_title": "Endow the Museum",
+     "n": 6,
+     "name": "The Museum Age",
+     "unlock_tier": 5,
+     "years": "1800–today"
+    }
+   ],
+   "harbours": {
+    "aden": {
+     "era": 2,
+     "landmark": "The Cisterns of Aden",
+     "museum": "place/aden",
+     "name": "Aden",
+     "sea": "The Red Sea Gate"
+    },
+    "kilwa": {
+     "era": 4,
+     "landmark": "The Great Mosque of Kilwa",
+     "museum": "place/kilwa",
+     "name": "Kilwa",
+     "sea": "The Swahili Coast"
+    },
+    "malacca": {
+     "era": 5,
+     "landmark": "The Sultan's Harbour",
+     "museum": "place/malacca",
+     "name": "Malacca",
+     "sea": "The Straits"
+    },
+    "tunis": {
+     "era": 2,
+     "landmark": "The Zaytuna Mosque",
+     "museum": "place/tunis",
+     "name": "Tunis",
+     "sea": "The Middle Sea"
+    }
+   },
+   "houses": {
+    "arch": {
+     "colour": "brick",
+     "knobs": {
+      "first_market_free": 1,
+      "start_coins": 1,
+      "tier4_discount": 1
+     },
+     "name": "The Builders of Córdoba",
+     "power": "Master Masons: your Hospitals and Observatories and your Grand Complexes cost 1 dinar less.",
+     "shape": "arch",
+     "short": "House of the Arch",
+     "start": "Start with 1 extra dinar. Your first Market is free."
+    },
+    "caravan": {
+     "colour": "amber",
+     "knobs": {
+      "dawn": 1,
+      "heart": 1
+     },
+     "name": "The Merchants of Timbuktu",
+     "power": "Gold and Salt: take 1 extra dinar each time you pass Makkah, and 1 extra dinar at every Dawn.",
+     "shape": "camel",
+     "short": "House of the Caravan",
+     "start": "No extra start: your trade begins at once."
+    },
+    "compass": {
+     "colour": "teal",
+     "knobs": {
+      "hazard_gain": 1,
+      "hazard_safe": 1,
+      "port_coin": 1,
+      "reroll": 1,
+      "sail_free": 1,
+      "start_quest": 1
+     },
+     "name": "The Navigators of Aden",
+     "power": "Monsoon Pilots: once on your turn you may roll one die again. You sail free. Hazards never cost you. Take 1 extra dinar whenever you stop at a Hazard, a harbour or an Oasis.",
+     "shape": "dhow",
+     "short": "House of the Compass",
+     "start": "Start with 1 extra Quest."
+    },
+    "lamp": {
+     "colour": "green",
+     "knobs": {
+      "own_rebuild_free": 1,
+      "plague_immune": 1,
+      "relief_coin": 2,
+      "relief_discount": 1,
+      "start_relief": 2,
+      "start_truce": 1
+     },
+     "name": "The Physicians of Cairo",
+     "power": "The Hospital: Plague and Famine never cost you dinars. You rebuild your own cities free. Giving Relief costs you 1 dinar less, and the bank pays you 2 dinars each time.",
+     "shape": "lamp",
+     "short": "House of the Lamp",
+     "start": "Start with 1 Truce token and 2 Relief cards already earned (2 Legacy)."
+    },
+    "pen": {
+     "colour": "indigo",
+     "knobs": {
+      "lum_discount": 1,
+      "start_coins": 2,
+      "start_lum": 1
+     },
+     "name": "The Scholars of Baghdad",
+     "power": "The Circle: Luminaries cost you 1 dinar less to host.",
+     "shape": "pen",
+     "short": "House of the Pen",
+     "start": "Start with 2 extra dinars and 1 Luminary: draw two, keep one."
+    },
+    "star": {
+     "colour": "violet",
+     "knobs": {
+      "heart": 1,
+      "nudge": 2
+     },
+     "name": "The Astronomers of Samarkand",
+     "power": "The Star Tables: once on your turn you may add 1 to one die. Take 1 extra dinar each time you pass Makkah.",
+     "shape": "astrolabe",
+     "short": "House of the Star",
+     "start": "No extra start: the stars are guide enough."
+    }
+   },
+   "regions": {
+    "anatolia": {
+     "dynasty": "Seljuk of Rum, Ottoman",
+     "name": "Anatolia",
+     "seal": "Seal of the Ottomans",
+     "shape": "crescent-arch"
+    },
+    "andalus": {
+     "dynasty": "Umayyad of Córdoba, Nasrid",
+     "name": "Al-Andalus",
+     "seal": "Seal of Córdoba",
+     "shape": "horseshoe"
+    },
+    "egypt": {
+     "dynasty": "Tulunid, Fatimid, Ayyubid, Mamluk",
+     "name": "Egypt",
+     "seal": "Seal of Cairo",
+     "shape": "diamond"
+    },
+    "hind": {
+     "dynasty": "Delhi Sultanate, Mughal",
+     "name": "Hind",
+     "seal": "Seal of Delhi",
+     "shape": "lotus-arch"
+    },
+    "iraq": {
+     "dynasty": "Abbasid",
+     "name": "Iraq",
+     "seal": "Seal of Baghdad",
+     "shape": "ring"
+    },
+    "maghrib": {
+     "dynasty": "Aghlabid, Almoravid, Almohad, Marinid",
+     "name": "Ifriqiya and the Maghrib",
+     "seal": "Seal of the Maghrib",
+     "shape": "square"
+    },
+    "persia": {
+     "dynasty": "Buyid, Seljuk, Safavid",
+     "name": "Persia",
+     "seal": "Seal of Isfahan",
+     "shape": "hexagon"
+    },
+    "sahel": {
+     "dynasty": "Mali, Songhay, Kano",
+     "name": "The Sahel",
+     "seal": "Seal of Mali",
+     "shape": "triangle"
+    },
+    "sham": {
+     "dynasty": "Umayyad",
+     "name": "Sham",
+     "seal": "Seal of Damascus",
+     "shape": "circle"
+    },
+    "transoxiana": {
+     "dynasty": "Samanid, Timurid",
+     "name": "Khurasan and Transoxiana",
+     "seal": "Seal of Samarkand",
+     "shape": "star8"
+    }
+   },
+   "route": {
+    "east": [
+     {
+      "id": "baghdad",
+      "kind": "city"
+     },
+     {
+      "id": "kufa",
+      "kind": "city"
+     },
+     {
+      "id": "basra",
+      "kind": "city"
+     },
+     {
+      "id": "khan-gulf",
+      "kind": "quest",
+      "name": "Oasis of the Gulf",
+      "title": "Oasis"
+     },
+     {
+      "id": "shiraz",
+      "kind": "city"
+     },
+     {
+      "id": "isfahan",
+      "kind": "city"
+     },
+     {
+      "id": "nishapur",
+      "kind": "city"
+     },
+     {
+      "id": "court-east",
+      "kind": "court",
+      "name": "Court of the East",
+      "title": "Court of Learning"
+     },
+     {
+      "id": "bukhara",
+      "kind": "city"
+     },
+     {
+      "id": "samarkand",
+      "kind": "city"
+     },
+     {
+      "id": "steppe-road",
+      "kind": "hazard",
+      "name": "The Steppe Road",
+      "title": "Snow and passes"
+     },
+     {
+      "id": "herat",
+      "kind": "city"
+     },
+     {
+      "id": "lahore",
+      "kind": "city"
+     },
+     {
+      "id": "delhi",
+      "kind": "city"
+     },
+     {
+      "id": "khan-hind",
+      "kind": "quest",
+      "name": "Oasis of Hind",
+      "title": "Oasis"
+     },
+     {
+      "id": "agra",
+      "kind": "city"
+     },
+     {
+      "id": "malacca",
+      "kind": "harbour"
+     },
+     {
+      "id": "monsoon-sea",
+      "kind": "hazard",
+      "name": "The Monsoon Sea",
+      "title": "Wind and reef"
+     },
+     {
+      "id": "kilwa",
+      "kind": "harbour"
+     },
+     {
+      "id": "aden",
+      "kind": "harbour"
+     }
+    ],
+    "spine": [
+     {
+      "id": "makkah",
+      "kind": "honoured",
+      "museum": "place/mecca",
+      "name": "Makkah",
+      "title": "The Sanctuary"
+     },
+     {
+      "id": "madinah",
+      "kind": "honoured",
+      "museum": "place/medina",
+      "name": "Madinah",
+      "title": "The City of the Prophet"
+     },
+     {
+      "id": "pilgrim-road",
+      "kind": "quest",
+      "name": "The Pilgrim Road",
+      "title": "Oasis"
+     },
+     {
+      "id": "jerusalem",
+      "kind": "honoured",
+      "museum": "place/jerusalem",
+      "name": "Jerusalem",
+      "title": "Al-Aqsa"
+     },
+     {
+      "id": "damascus",
+      "kind": "city"
+     },
+     {
+      "id": "crossroads",
+      "kind": "court",
+      "name": "The Crossroads",
+      "title": "Court of Learning"
+     }
+    ],
+    "west": [
+     {
+      "id": "aleppo",
+      "kind": "city"
+     },
+     {
+      "id": "konya",
+      "kind": "city"
+     },
+     {
+      "id": "bursa",
+      "kind": "city"
+     },
+     {
+      "id": "court-west",
+      "kind": "court",
+      "name": "Court of the West",
+      "title": "Court of Learning"
+     },
+     {
+      "id": "istanbul",
+      "kind": "city"
+     },
+     {
+      "id": "middle-sea",
+      "kind": "hazard",
+      "name": "The Middle Sea",
+      "title": "Storm and calm"
+     },
+     {
+      "id": "tunis",
+      "kind": "harbour"
+     },
+     {
+      "id": "kairouan",
+      "kind": "city"
+     },
+     {
+      "id": "fez",
+      "kind": "city"
+     },
+     {
+      "id": "khan-west",
+      "kind": "quest",
+      "name": "Oasis of the West",
+      "title": "Oasis"
+     },
+     {
+      "id": "cordoba",
+      "kind": "city"
+     },
+     {
+      "id": "seville",
+      "kind": "city"
+     },
+     {
+      "id": "granada",
+      "kind": "city"
+     },
+     {
+      "id": "marrakesh",
+      "kind": "city"
+     },
+     {
+      "id": "great-desert",
+      "kind": "hazard",
+      "name": "The Great Desert",
+      "title": "Thirst and stars"
+     },
+     {
+      "id": "timbuktu",
+      "kind": "city"
+     },
+     {
+      "id": "kano",
+      "kind": "city"
+     },
+     {
+      "id": "khan-nile",
+      "kind": "quest",
+      "name": "Oasis of the Nile",
+      "title": "Oasis"
+     },
+     {
+      "id": "alexandria",
+      "kind": "city"
+     },
+     {
+      "id": "cairo",
+      "kind": "city"
+     }
+    ]
+   },
+   "tiers": [
+    {
+     "from_era": 1,
+     "glossary": "suq",
+     "n": 1,
+     "name": "Market"
+    },
+    {
+     "from_era": 2,
+     "glossary": "khan",
+     "n": 2,
+     "name": "Caravanserai"
+    },
+    {
+     "from_era": 3,
+     "glossary": "madrasa",
+     "n": 3,
+     "name": "Library and Madrasa"
+    },
+    {
+     "from_era": 4,
+     "glossary": "bimaristan",
+     "n": 4,
+     "name": "Hospital and Observatory"
+    },
+    {
+     "from_era": 5,
+     "glossary": "the city's landmark",
+     "n": 5,
+     "name": "Grand Complex"
+    }
+   ],
+   "version": "0.5.0",
+   "wings": [
+    "time",
+    "place",
+    "people",
+    "ideas",
+    "objects",
+    "words",
+    "living",
+    "today",
+    "made"
+   ]
+  },
+  "luminaries": [
+   {
+    "emblem": "arch",
+    "fact": "Fatima al-Fihri is said to have inherited a fortune and set the whole of it aside to build the Qarawiyyin mosque.",
+    "id": "l01",
+    "legacy": 1,
+    "lived": "died c. 880",
+    "museum": "person/fatima-al-fihri",
+    "name": "Fatima al-Fihri",
+    "place": "Fez",
+    "power": {
+     "build_discount": {
+      "n": 1,
+      "tier": 3
+     }
+    },
+    "role": "Founder",
+    "stipend": 4,
+    "student": false,
+    "text": "Your Libraries and Madrasas cost 1 dinar less."
+   },
+   {
+    "emblem": "well",
+    "fact": "Zubayda's engineers cut a channel through the hills to bring spring water to the pilgrims at Makkah; she is said to have spared no cost.",
+    "id": "l02",
+    "legacy": 1,
+    "lived": "died 831",
+    "museum": "person/zubayda-bint-jafar",
+    "name": "Zubayda bint Ja'far",
+    "place": "Baghdad",
+    "power": {
+     "heart_bonus": 1,
+     "relief_discount": 1
+    },
+    "role": "Benefactor",
+    "stipend": 4,
+    "student": false,
+    "text": "Take 1 extra dinar each time you pass Makkah. Giving Relief costs you 1 dinar less."
+   },
+   {
+    "emblem": "book",
+    "fact": "Karima al-Marwaziyya taught al-Bukhari's Sahih in Makkah until her death in 1070; scholars crossed the Muslim world to hear it from her.",
+    "id": "l03",
+    "legacy": 1,
+    "lived": "died 1070",
+    "museum": "person/karima-al-marwaziyya",
+    "name": "Karima al-Marwaziyya",
+    "place": "Makkah",
+    "power": {
+     "quest_choice": true
+    },
+    "role": "Teacher of hadith",
+    "stipend": 3,
+    "student": false,
+    "text": "Whenever you draw a Quest, draw two and keep one."
+   },
+   {
+    "emblem": "scroll",
+    "fact": "Zaynab bint al-Kamal of Damascus, who lived to over ninety and died in 1339, held licences from many teachers and taught hadith to many students.",
+    "id": "l04",
+    "legacy": 1,
+    "lived": "1248–1339",
+    "museum": "person/zaynab-bint-al-kamal",
+    "name": "Zaynab bint al-Kamal",
+    "place": "Damascus",
+    "power": {
+     "quest_coin": 1
+    },
+    "role": "Teacher of hadith",
+    "stipend": 2,
+    "student": true,
+    "text": "Take 1 dinar each time you score a Quest."
+   },
+   {
+    "emblem": "pen",
+    "fact": "Shuhda of Baghdad, called the Pride of Women, was a famed calligrapher and teacher of hadith; she died in 1178 aged over ninety.",
+    "id": "l05",
+    "legacy": 3,
+    "lived": "died 1178",
+    "museum": "person/shahda-al-katiba",
+    "name": "Shuhda the Scribe",
+    "place": "Baghdad",
+    "power": {},
+    "role": "Calligrapher",
+    "stipend": 4,
+    "student": false,
+    "text": "No power. Worth 3 Legacy at the end of the game."
+   },
+   {
+    "emblem": "scales",
+    "fact": "Fatima of Samarkand learned law from her father as a girl; in Aleppo, legal opinions went out bearing her signature beside her husband's.",
+    "id": "l06",
+    "legacy": 1,
+    "lived": "12th century",
+    "museum": "person/ala-al-din-al-samarqandi",
+    "name": "Fatima of Samarkand",
+    "place": "Samarkand and Aleppo",
+    "power": {
+     "court_coin": 2
+    },
+    "role": "Jurist",
+    "stipend": 2,
+    "student": true,
+    "text": "Take 2 dinars each time you stop at a Court."
+   },
+   {
+    "emblem": "gate",
+    "fact": "Dayfa Khatun, an Ayyubid queen and daughter of al-Malik al-Adil, founded the Firdaws college in Aleppo; its building texts date from 1235–1236.",
+    "id": "l07",
+    "legacy": 1,
+    "lived": "died 1242",
+    "museum": "building/al-firdaws-madrasa",
+    "name": "Dayfa Khatun",
+    "place": "Aleppo",
+    "power": {
+     "dawn_bonus": 2
+    },
+    "role": "Regent",
+    "stipend": 4,
+    "student": false,
+    "text": "Take 2 extra dinars at every Dawn."
+   },
+   {
+    "emblem": "coin",
+    "fact": "Shajar al-Durr ruled Egypt as sultan in 1250, struck coins in her own name, and held the army together while a Crusade was defeated.",
+    "id": "l08",
+    "legacy": 1,
+    "lived": "died 1257",
+    "museum": "person/shajar-al-durr",
+    "name": "Shajar al-Durr",
+    "place": "Cairo",
+    "power": {
+     "truce_dawn": true
+    },
+    "role": "Sultan",
+    "stipend": 3,
+    "student": false,
+    "text": "Take a Truce token now, and another at every Dawn."
+   },
+   {
+    "emblem": "lamp",
+    "fact": "Aisha al-Ba'uniyya of Damascus is said to have memorised the Qur'an at the age of eight; she became a celebrated poet and scholar.",
+    "id": "l09",
+    "legacy": 1,
+    "lived": "died 1517",
+    "museum": "person/aisha-al-bauniyya",
+    "name": "Aisha al-Ba'uniyya",
+    "place": "Damascus",
+    "power": {
+     "quest_hand": 1,
+     "quest_now": 1
+    },
+    "role": "Poet and scholar",
+    "stipend": 2,
+    "student": true,
+    "text": "Draw a Quest now. You may hold four Quests instead of three."
+   },
+   {
+    "emblem": "dome",
+    "fact": "Mihrimah Sultan, daughter of Süleyman the Magnificent, had the architect Sinan build her two mosque complexes in Istanbul, at Üsküdar and Edirnekapı.",
+    "id": "l10",
+    "legacy": 1,
+    "lived": "1522–1578",
+    "museum": "person/mihrimah-sultan",
+    "name": "Mihrimah Sultan",
+    "place": "Istanbul",
+    "power": {
+     "build_discount": {
+      "n": 2,
+      "tier": 5
+     }
+    },
+    "role": "Builder",
+    "stipend": 4,
+    "student": false,
+    "text": "Your Grand Complexes cost 2 dinars less."
+   },
+   {
+    "emblem": "garden",
+    "fact": "Jahanara became first lady of the Mughal Empire at seventeen; she funded a madrasa at Agra's Friday Mosque and a caravanserai on Delhi's Chandni Chowk.",
+    "id": "l11",
+    "legacy": 1,
+    "lived": "1614–1681",
+    "museum": "person/jahanara-begum",
+    "name": "Jahanara",
+    "place": "Agra and Delhi",
+    "power": {
+     "home_bonus": 1
+    },
+    "role": "Princess and builder",
+    "stipend": 2,
+    "student": true,
+    "text": "Take 1 extra dinar each time you stop in a city of your own."
+   },
+   {
+    "emblem": "slate",
+    "fact": "Nana Asma'u of Sokoto wrote poems in Arabic, Fula and Hausa and trained women teachers who carried lessons from village to village.",
+    "id": "l12",
+    "legacy": 0,
+    "lived": "1793–1864",
+    "museum": "person/nana-asmau",
+    "name": "Nana Asma'u",
+    "place": "Sokoto",
+    "power": {
+     "end_per_tier3": 1
+    },
+    "role": "Teacher and poet",
+    "stipend": 4,
+    "student": false,
+    "text": "At the end of the game, score 1 Legacy for each Library and Madrasa you hold, up to 4."
+   },
+   {
+    "emblem": "globe",
+    "fact": "Al-Biruni measured the size of the Earth from the height of a mountain and the dip of the horizon, in a work of 1025.",
+    "id": "l13",
+    "legacy": 1,
+    "lived": "973–c. 1050",
+    "museum": "person/al-biruni-muhammad-ibn-ahmad",
+    "name": "Al-Biruni",
+    "place": "Khwarazm and Ghazna",
+    "power": {
+     "reroll": true
+    },
+    "role": "Scientist",
+    "stipend": 2,
+    "student": true,
+    "text": "Once on each of your turns you may roll one die again."
+   },
+   {
+    "emblem": "calendar",
+    "fact": "Umar Khayyam of Nishapur solved cubic equations with conic sections and took part in the Jalali calendar reform ordered by Sultan Malik Shah about 1079.",
+    "id": "l14",
+    "legacy": 1,
+    "lived": "1048–1131",
+    "museum": "person/umar-khayyam",
+    "name": "Umar Khayyam",
+    "place": "Nishapur",
+    "power": {
+     "nudge": true
+    },
+    "role": "Mathematician",
+    "stipend": 3,
+    "student": false,
+    "text": "Once on each of your turns you may change one die by 1, up or down."
+   },
+   {
+    "emblem": "heart",
+    "fact": "Ibn al-Nafis, chief physician in Cairo, wrote about 1242 that blood passes from the right side of the heart to the left through the lungs.",
+    "id": "l15",
+    "legacy": 1,
+    "lived": "c. 1210–1288",
+    "museum": "person/ibn-al-nafis",
+    "name": "Ibn al-Nafis",
+    "place": "Damascus and Cairo",
+    "power": {
+     "plague_immune": true
+    },
+    "role": "Physician",
+    "stipend": 3,
+    "student": false,
+    "text": "Plague and Famine cards never cost you dinars."
+   },
+   {
+    "emblem": "instruments",
+    "fact": "Al-Zahrawi of Córdoba named and drew about two hundred surgical instruments in his medical encyclopaedia, al-Tasrif.",
+    "id": "l16",
+    "legacy": 1,
+    "lived": "died c. 1013",
+    "museum": "person/al-zahrawi",
+    "name": "Al-Zahrawi",
+    "place": "Córdoba",
+    "power": {
+     "build_discount": {
+      "n": 1,
+      "tier": 4
+     }
+    },
+    "role": "Surgeon",
+    "stipend": 3,
+    "student": false,
+    "text": "Your Hospitals and Observatories cost 1 dinar less."
+   },
+   {
+    "emblem": "gear",
+    "fact": "Al-Jazari finished his book of ingenious devices about 1205; it describes water clocks, pumps and a crank-driven water wheel, with illustrations.",
+    "id": "l17",
+    "legacy": 1,
+    "lived": "died 1206",
+    "museum": "person/al-jazari-engineer",
+    "name": "Al-Jazari",
+    "place": "Diyarbakır",
+    "power": {
+     "build_coin": 1
+    },
+    "role": "Engineer",
+    "stipend": 3,
+    "student": false,
+    "text": "Take 1 dinar from the bank each time you build an institution."
+   },
+   {
+    "emblem": "sundial",
+    "fact": "Ibn al-Shatir, head timekeeper of the Umayyad Mosque in Damascus, devised an Earth-centred lunar model whose mathematics resembles Copernicus's, though no link is documented.",
+    "id": "l18",
+    "legacy": 1,
+    "lived": "c. 1304–1375",
+    "museum": "person/ibn-al-shatir",
+    "name": "Ibn al-Shatir",
+    "place": "Damascus",
+    "power": {
+     "tier4_legacy": 1
+    },
+    "role": "Astronomer",
+    "stipend": 4,
+    "student": false,
+    "text": "Score 1 extra Legacy each time you build a Hospital and Observatory."
+   },
+   {
+    "emblem": "reed",
+    "fact": "Brought to Baghdad as a boy, Yaqut became the leading calligrapher of his age and kept working there after the Mongols took it.",
+    "id": "l19",
+    "legacy": 3,
+    "lived": "died 1298",
+    "museum": "person/yaqut-al-mustasimi",
+    "name": "Yaqut al-Musta'simi",
+    "place": "Baghdad",
+    "power": {},
+    "role": "Calligrapher",
+    "stipend": 3,
+    "student": true,
+    "text": "No power. Worth 3 Legacy at the end of the game."
+   },
+   {
+    "emblem": "manuscript",
+    "fact": "Ahmad Baba of Timbuktu wrote some fifty works on Maliki law and grammar; after the Moroccan conquest he was exiled to Marrakesh.",
+    "id": "l20",
+    "legacy": 1,
+    "lived": "1556–1627",
+    "museum": "person/ahmad-baba-al-timbukti",
+    "name": "Ahmad Baba",
+    "place": "Timbuktu",
+    "power": {
+     "toll_bonus_tier3": 1
+    },
+    "role": "Scholar",
+    "stipend": 4,
+    "student": false,
+    "text": "Visitors pay 1 extra dinar in your cities that have a Library and Madrasa."
+   },
+   {
+    "emblem": "dhow",
+    "fact": "Ahmad ibn Majid, the great fifteenth-century pilot of the Indian Ocean, is counted the teacher of Sulayman al-Mahri, who wrote on the stars and winds.",
+    "id": "l21",
+    "legacy": 1,
+    "lived": "c. 1432–c. 1500",
+    "museum": "invention/kamal-navigation-instrument",
+    "name": "Ahmad ibn Majid",
+    "place": "Julfar",
+    "power": {
+     "hazard_safe": true,
+     "sail_free": true
+    },
+    "role": "Navigator",
+    "stipend": 3,
+    "student": false,
+    "text": "Hazards never cost you dinars, and you sail between harbours free."
+   },
+   {
+    "emblem": "wing",
+    "fact": "Ibn Firnas of Córdoba, who died in 887, made clear glass and a model of the heavens; later writers say he tried to fly.",
+    "id": "l22",
+    "legacy": 1,
+    "lived": "died 887",
+    "museum": "person/abbas-ibn-firnas",
+    "name": "Abbas ibn Firnas",
+    "place": "Córdoba",
+    "power": {
+     "doubles_coin": 3
+    },
+    "role": "Inventor",
+    "stipend": 3,
+    "student": false,
+    "text": "Take 3 dinars each time you roll doubles."
+   },
+   {
+    "emblem": "quill",
+    "fact": "Al-Nawawi, born in the village of Nawa in 1233, moved to Damascus as a young man to study and lived there until his death.",
+    "id": "l23",
+    "legacy": 0,
+    "lived": "1233–1277",
+    "museum": "person/al-nawawi",
+    "name": "Al-Nawawi",
+    "place": "Nawa and Damascus",
+    "power": {
+     "end_per_quest": 2
+    },
+    "role": "Scholar",
+    "stipend": 3,
+    "student": true,
+    "text": "At the end of the game, score 1 Legacy for every two Quests you have scored."
+   },
+   {
+    "emblem": "inkwell",
+    "fact": "Ibn Hajar al-Asqalani, born in Cairo in 1372 and orphaned young, became a leading hadith scholar, known for Fath al-Bari on al-Bukhari's Sahih.",
+    "id": "l24",
+    "legacy": 1,
+    "lived": "1372–1449",
+    "museum": "person/ibn-hajar-al-asqalani",
+    "name": "Ibn Hajar",
+    "place": "Cairo",
+    "power": {
+     "heart_quest": true
+    },
+    "role": "Scholar of hadith",
+    "stipend": 3,
+    "student": true,
+    "text": "Draw a Quest each time you pass Makkah."
+   }
+  ],
+  "misc": {
+   "curator": {
+    "cards": [
+     {
+      "act": "charter",
+      "gather": 0,
+      "id": "k01",
+      "regions": [
+       "sham",
+       "anatolia",
+       "maghrib"
+      ],
+      "title": "The Curator Looks West"
+     },
+     {
+      "act": "charter",
+      "gather": 0,
+      "id": "k02",
+      "regions": [
+       "iraq",
+       "persia",
+       "transoxiana"
+      ],
+      "title": "The Curator Looks East"
+     },
+     {
+      "act": "charter",
+      "gather": 0,
+      "id": "k03",
+      "regions": [
+       "egypt",
+       "sahel",
+       "hind"
+      ],
+      "title": "The Curator Sails South"
+     },
+     {
+      "act": "charter",
+      "gather": 0,
+      "id": "k04",
+      "regions": [
+       "andalus",
+       "maghrib",
+       "egypt"
+      ],
+      "title": "The Curator Crosses the Strait"
+     },
+     {
+      "act": "charter",
+      "gather": 0,
+      "id": "k05",
+      "regions": [
+       "transoxiana",
+       "hind",
+       "persia"
+      ],
+      "title": "The Curator Follows the Silk Road"
+     },
+     {
+      "act": "build",
+      "gather": 0,
+      "id": "k06",
+      "regions": [],
+      "title": "The Curator Builds"
+     },
+     {
+      "act": "build",
+      "gather": 0,
+      "id": "k07",
+      "regions": [],
+      "title": "The Curator Builds Again"
+     },
+     {
+      "act": "build",
+      "gather": 1,
+      "id": "k08",
+      "regions": [],
+      "title": "The Curator Raises a Dome"
+     },
+     {
+      "act": "build",
+      "gather": 1,
+      "id": "k09",
+      "regions": [],
+      "title": "The Curator Opens a Gallery"
+     },
+     {
+      "act": "gather",
+      "gather": 2,
+      "id": "k10",
+      "regions": [],
+      "title": "The Curator Hosts a Scholar"
+     },
+     {
+      "act": "gather",
+      "gather": 2,
+      "id": "k11",
+      "regions": [],
+      "title": "The Curator Finds a Manuscript"
+     },
+     {
+      "act": "rest",
+      "gather": 0,
+      "id": "k12",
+      "regions": [],
+      "title": "The Curator Rests"
+     }
+    ],
+    "levels": {
+     "apprentice": {
+      "bonus": 1,
+      "cards": 1,
+      "head": 0,
+      "text": "Turn one card each turn. Every card also scores the Curator 1 Legacy."
+     },
+     "curator": {
+      "bonus": 0,
+      "cards": 2,
+      "head": 0,
+      "text": "Turn two cards each turn."
+     },
+     "grand": {
+      "bonus": 0,
+      "cards": 2,
+      "head": 12,
+      "text": "Turn two cards each turn. The Curator starts with 12 Legacy."
+     }
+    },
+    "rule": "After each of your turns, turn Curator cards as your level says. When the deck runs out, shuffle it again."
+   },
+   "modes": [
+    {
+     "id": "m01",
+     "lines": [
+      "Sprint: one round in each era with 4 to 6 players, two rounds with 2 or 3. Start with 4 extra dinars. Every city opens one era early.",
+      "Grand Caliphate: three rounds in each era with 4 to 6 players, four with 3, six with 2. When an era's twelve Chronicle cards run out, the remaining turns are quiet: no card is turned."
+     ],
+     "title": "Sprint and Grand Caliphate"
+    },
+    {
+     "id": "m02",
+     "lines": [
+      "Team Houses (4 or 6 players): partners sit opposite, never pay each other hospitality, and add their Legacy together.",
+      "Classroom: read each fact aloud. A player who can retell the fact from the turn before takes 1 dinar.",
+      "Solo: play against the Curator deck at Apprentice, Curator or Grand Curator level."
+     ],
+     "title": "Teams, Classroom and Solo"
+    }
+   ],
+   "pacts": {
+    "cards": [
+     {
+      "fact": "The Treaty of Zuhab, 1639, ended the Ottoman–Safavid war of 1623–1639 and fixed the border between the two empires.",
+      "id": "p01",
+      "museum": "place/shatt-al-arab",
+      "title": "The Peace of Zuhab"
+     },
+     {
+      "fact": "Tudmir, the Gothic lord of south-eastern Spain, saved his whole district by a treaty with the Muslims after a famous ruse.",
+      "id": "p02",
+      "museum": "place/tudmir-kura",
+      "title": "The Pact of Tudmir"
+     },
+     {
+      "fact": "It is told that al-Ma'mun, making a truce with the ruler of Cyprus, asked for the island's Greek library, and it was sent to him.",
+      "id": "p03",
+      "museum": "event/cyprus-library-to-baghdad",
+      "title": "Books for a Truce"
+     },
+     {
+      "fact": "Around 1365 the historian Ibn Khaldun was sent from Granada to Seville to conclude a peace treaty with Pedro I of Castile.",
+      "id": "p04",
+      "museum": "event/ibn-khaldun-embassy-seville-1365",
+      "title": "The Embassy to Seville"
+     },
+     {
+      "fact": "In 1229 the Ayyubid sultan al-Kamil ceded Jerusalem to Emperor Frederick II for ten years by treaty; many Muslims protested.",
+      "id": "p05",
+      "museum": "place/jerusalem",
+      "title": "The Truce of 1229"
+     },
+     {
+      "fact": "The first Franco-Ottoman Capitulations, agreed in 1535, gave French merchants free navigation, consular jurisdiction and freedom of worship.",
+      "id": "p06",
+      "museum": "event/capitulations-941",
+      "title": "The Merchants' Privileges"
+     }
+    ],
+    "rule": "On your turn, offer this card to another player. If they accept, lay it between you. Until the next Dawn neither of you pays the other hospitality, and each takes 1 dinar from the bank when the other builds. Then it returns to you."
+   },
+   "reference": [
+    {
+     "id": "f01",
+     "lines": [
+      "1. Chronicle: turn the top card and do what it says.",
+      "2. Travel: roll two dice. Move by either die, or by both together.",
+      "3. Arrive: act where you stop.",
+      "4. Build: one institution in any of your cities, one per city. It costs 1 dinar less where your pawn stands.",
+      "Any time on your turn: score Quests, rebuild, give Relief, trade.",
+      "Doubles are a Fair Wind: move by one die and act, then by the other and act again."
+     ],
+     "title": "Your Turn"
+    },
+    {
+     "id": "f02",
+     "lines": [
+      "Open city, no patron: you may charter it. If you pass, the others may.",
+      "City not yet open: take 1 dinar.",
+      "Your own city: take 1 dinar. With a Library and Madrasa, you may host a Luminary.",
+      "Another player's city: give the host 1 dinar, 2 if they hold its Seal. The bank adds 1 for each institution.",
+      "Oasis: a Quest and 1 dinar.",
+      "Court: you may host a Luminary.",
+      "Harbour: as a city; sail on for 1 dinar.",
+      "Hazard: roll a die. 1 or 2, lose 2 dinars. 5 or 6, gain 2."
+     ],
+     "title": "Where You Stop"
+    },
+    {
+     "id": "f03",
+     "lines": [
+      "Market: 2 dinars, +1 Legacy (from Era I)",
+      "Caravanserai: 3 dinars, +1 Legacy (from Era II)",
+      "Library and Madrasa: 4 dinars, +2 Legacy (from Era III)",
+      "Hospital and Observatory: 5 dinars, +2 Legacy (from Era IV)",
+      "Grand Complex: 6 dinars, +3 Legacy (from Era V)",
+      "Build them in this order."
+     ],
+     "title": "Institutions"
+    },
+    {
+     "id": "f04",
+     "lines": [
+      "1. The Relief Fund goes to whoever is last on the Legacy track.",
+      "2. Everyone takes 2 dinars, plus 1 for each institution and each harbour they hold. Stricken cities pay nothing.",
+      "3. Pacts end. Truce tokens stay.",
+      "4. Whoever is last on the Legacy track becomes Caravan Leader and takes the next turn.",
+      "5. Turn the new Era card: its cities open, its institution unlocks, its law begins."
+     ],
+     "title": "Dawn of an Era"
+    },
+    {
+     "id": "f05",
+     "lines": [
+      "A stricken city earns nothing and cannot be built on.",
+      "A Truce token, spent at once, protects one of your cities from war.",
+      "Rebuild your own stricken city for 2 dinars.",
+      "Give Relief: rebuild another player's city for 2 dinars and take a Relief card, worth 1 Legacy.",
+      "Cannot pay? Pay what you have; the rest is forgiven. Nobody is ever out of the game."
+     ],
+     "title": "Hard Times"
+    },
+    {
+     "id": "f06",
+     "lines": [
+      "Your place on the Legacy track",
+      "+ each Seal: 3 with two cities of its region, 5 with all three",
+      "+ each Luminary: as printed",
+      "+ different wings among your scored Quests: three wings 1, five wings 3, seven wings 6, all nine wings 10",
+      "+ 1 for every 5 dinars",
+      "Ties: most wings, then most dinars."
+     ],
+     "title": "Final Legacy"
+    }
+   ],
+   "relief": {
+    "cards": [
+     {
+      "fact": "The Mansuri hospital, completed in Cairo in 1284 by Sultan Qalawun, taught medicine, held a large library and was long the Islamic world's most famous.",
+      "id": "r01",
+      "museum": "invention/walid-bimaristan",
+      "title": "The Mansuri Hospital"
+     },
+     {
+      "fact": "The hospital Nur al-Din founded in Damascus in 1154 is the oldest of its age still standing in its original form.",
+      "id": "r02",
+      "museum": "invention/walid-bimaristan",
+      "title": "The Hospital of Nur al-Din"
+     },
+     {
+      "fact": "Caravanserais on Muslim trade roads gave travellers and their animals rooms, stables, an oratory and sometimes a bathhouse.",
+      "id": "r03",
+      "museum": "invention/caravanserai-network",
+      "title": "Three Days' Welcome"
+     },
+     {
+      "fact": "After earthquakes ruined about a thousand houses and 109 mosques in Istanbul, Sultan Bayezid II set 15,000 workers to rebuild the city.",
+      "id": "r04",
+      "museum": "event/earthquake-istanbul-bayezid",
+      "title": "After the Earthquake"
+     },
+     {
+      "fact": "Ottoman builders set small stone houses for birds into the walls of mosques and schools; some endowments paid to feed animals in winter.",
+      "id": "r05",
+      "museum": "invention/waqf",
+      "title": "Houses for the Birds"
+     },
+     {
+      "fact": "Ahmad ibn Tulun's hospital in Egypt, built about 872, kept each patient's clothes and money safe and supplied clothing, bedding, medicine and food.",
+      "id": "r06",
+      "museum": "invention/ibn-tulun-bimaristan",
+      "title": "The Hospital of Ibn Tulun"
+     },
+     {
+      "fact": "Zakat al-fitr is a gift, traditionally of staple food, made before the festival prayer at the end of Ramadan.",
+      "id": "r07",
+      "museum": "practice/zakat-al-fitr",
+      "title": "Before the Festival"
+     },
+     {
+      "fact": "Honouring the guest is a Muslim custom of long standing; tradition holds up Ibrahim (Abraham) as the example of feeding guests and hosting them well.",
+      "id": "r08",
+      "museum": "concept/diyafa",
+      "title": "The Table of Abraham"
+     },
+     {
+      "fact": "Endowed public fountains gave drinking water on the streets of Cairo, often with a children's school on the floor above.",
+      "id": "r09",
+      "museum": "concept/sabil-kuttab",
+      "title": "Water for the Street"
+     },
+     {
+      "fact": "The pilgrim road from Kufa to Makkah had relay stations, with pools, wells and pulpits at each halt.",
+      "id": "r10",
+      "museum": "journey/darb-zubayda",
+      "title": "Wells on the Road"
+     },
+     {
+      "fact": "In Ottoman cities an endowment (waqf) paid for public kitchens that formed part of many mosque complexes, such as the Süleymaniye.",
+      "id": "r11",
+      "museum": "invention/waqf",
+      "title": "The Public Kitchen"
+     },
+     {
+      "fact": "Sadaqa is any freely given charity; a well-known hadith counts even a smile, or clearing harm from the road, as charity.",
+      "id": "r12",
+      "museum": "practice/sadaqa",
+      "title": "Even a Smile"
+     }
+    ],
+    "rule": "Earned by rebuilding another player's stricken city. Worth 1 Legacy."
+   }
+  },
+  "quests": [
+   {
+    "dinars": 2,
+    "fact": "The Islamic calendar counts its years from the Hijra of 622, when the Prophet Muhammad emigrated from Makkah to Madinah.",
+    "id": "q01",
+    "legacy": 1,
+    "museum": "event/hijra",
+    "need": {
+     "visit": [
+      "madinah"
+     ]
+    },
+    "text": "Stop at Madinah.",
+    "title": "The Year of the Hijra",
+    "wing": "time"
+   },
+   {
+    "dinars": 2,
+    "fact": "The Islamic year has twelve lunar months and is about eleven days shorter than the solar year, so Ramadan moves through every season.",
+    "id": "q02",
+    "legacy": 1,
+    "museum": "invention/hijri-lunar-calendar",
+    "need": {
+     "visit": [
+      "makkah"
+     ]
+    },
+    "text": "Stop exactly on Makkah.",
+    "title": "Twelve Moons",
+    "wing": "time"
+   },
+   {
+    "dinars": 0,
+    "fact": "By the 1300s great mosques such as the Umayyad Mosque in Damascus had a timekeeper, or muwaqqit, an astronomer who worked out the prayer times.",
+    "id": "q03",
+    "legacy": 2,
+    "museum": "person/ibn-al-shatir",
+    "need": {
+     "tier": [
+      4,
+      1
+     ]
+    },
+    "text": "Hold a Hospital and Observatory.",
+    "title": "The Timekeeper",
+    "wing": "time"
+   },
+   {
+    "dinars": 0,
+    "fact": "Al-Tabari, who died in Baghdad in 923, wrote a history of the world year by year, from the Creation to his own day.",
+    "id": "q04",
+    "legacy": 2,
+    "museum": "person/al-tabari",
+    "need": {
+     "eras": 3
+    },
+    "text": "Hold cities whose charters show three different era numerals.",
+    "title": "Year by Year",
+    "wing": "time"
+   },
+   {
+    "dinars": 0,
+    "fact": "In 1183 Ibn Jubayr left Granada for Makkah and wrote of roads, cities and sea voyages, including a storm that drove his ship back.",
+    "id": "q05",
+    "legacy": 4,
+    "museum": "person/ibn-jubayr-muhammad",
+    "need": {
+     "journey": [
+      [
+       "kairouan",
+       "fez",
+       "marrakesh",
+       "cordoba",
+       "seville",
+       "granada"
+      ],
+      [
+       "bukhara",
+       "samarkand",
+       "herat",
+       "lahore",
+       "delhi",
+       "agra"
+      ]
+     ]
+    },
+    "text": "Stop at a city of the Maghrib or al-Andalus, and at a city of Transoxiana or Hind. Turn this card face up at the first stop; score it at the second.",
+    "title": "From Sea to Sea",
+    "wing": "place"
+   },
+   {
+    "dinars": 0,
+    "fact": "Caravans set out from Sijilmasa carrying salt and copper south across the Sahara toward the land of gold dust, and returned with gold.",
+    "id": "q06",
+    "legacy": 2,
+    "museum": "place/sijilmasa",
+    "need": {
+     "visit": [
+      "timbuktu",
+      "kano"
+     ]
+    },
+    "text": "Stop at Timbuktu or Kano.",
+    "title": "Across the Great Desert",
+    "wing": "place"
+   },
+   {
+    "dinars": 0,
+    "fact": "Arab shipmasters of the Indian Ocean sailed monsoon routes between the Gulf, India and East Africa, using the kamal to find their latitude.",
+    "id": "q07",
+    "legacy": 2,
+    "museum": "place/aden",
+    "need": {
+     "harbours": 1
+    },
+    "text": "Hold a harbour.",
+    "title": "The Monsoon Ports",
+    "wing": "place"
+   },
+   {
+    "dinars": 0,
+    "fact": "Three great colleges face one another across the Registan, the main square of Samarkand; Ulugh Beg built the oldest in 1417–1420.",
+    "id": "q08",
+    "legacy": 2,
+    "museum": "place/samarqand",
+    "need": {
+     "visit": [
+      "samarkand",
+      "bukhara"
+     ]
+    },
+    "text": "Stop at Samarkand or Bukhara.",
+    "title": "The Golden Road",
+    "wing": "place"
+   },
+   {
+    "dinars": 0,
+    "fact": "Ibn Asakir of Damascus, who died in 1176, counted more than eighty women among the teachers from whom he learned hadith.",
+    "id": "q09",
+    "legacy": 2,
+    "museum": "person/ibn-asakir",
+    "need": {
+     "luminaries": 2
+    },
+    "text": "Host two Luminaries.",
+    "title": "A Circle of Scholars",
+    "wing": "people"
+   },
+   {
+    "dinars": 0,
+    "fact": "Waqf founders ranged from caliphs and sultans to women of the dynasties and modest donors.",
+    "id": "q10",
+    "legacy": 3,
+    "museum": "concept/waqf",
+    "need": {
+     "tier": [
+      3,
+      2
+     ]
+    },
+    "text": "Hold a Library and Madrasa in each of two cities.",
+    "title": "Founders of Endowments",
+    "wing": "people"
+   },
+   {
+    "dinars": 0,
+    "fact": "Al-Shafi'i was born in 767, most biographers say in Gaza, and was raised an orphan by his mother in Makkah.",
+    "id": "q11",
+    "legacy": 2,
+    "museum": "person/al-shafii",
+    "need": {
+     "students": 1
+    },
+    "text": "Host a Luminary who carries the Student banner.",
+    "title": "Raise a Student",
+    "wing": "people"
+   },
+   {
+    "dinars": 2,
+    "fact": "Umm al-Darda the Younger lived honoured under the Umayyads, half the year in Jerusalem and half in Damascus; great hadith collectors record reports from her.",
+    "id": "q12",
+    "legacy": 1,
+    "museum": "person/umm-al-darda-al-sughra",
+    "need": {
+     "visit": [
+      "damascus",
+      "jerusalem"
+     ]
+    },
+    "text": "Stop at Damascus or Jerusalem.",
+    "title": "A Scholar of Two Cities",
+    "wing": "people"
+   },
+   {
+    "dinars": 0,
+    "fact": "Sunni law is taught in four schools, Hanafi, Maliki, Shafi'i and Hanbali, each named after a scholar who lived between 699 and 855.",
+    "id": "q13",
+    "legacy": 3,
+    "museum": "person/al-shafii",
+    "need": {
+     "regions": 4
+    },
+    "text": "Hold cities in four different regions.",
+    "title": "The Four Schools",
+    "wing": "ideas"
+   },
+   {
+    "dinars": 0,
+    "fact": "Al-Ghazali left his teaching post in Baghdad in 1095, travelled for years, and wrote the Revival of the Religious Sciences.",
+    "id": "q14",
+    "legacy": 2,
+    "museum": "person/al-ghazali-abu-hamid",
+    "need": {
+     "visit": [
+      "nishapur",
+      "baghdad"
+     ]
+    },
+    "text": "Stop at Nishapur or Baghdad.",
+    "title": "The Revival",
+    "wing": "ideas"
+   },
+   {
+    "dinars": 0,
+    "fact": "Ibn Khaldun, born in Tunis in 1332, finished his Introduction to history in 1377; it asks why states rise, flourish and fall.",
+    "id": "q15",
+    "legacy": 2,
+    "museum": "person/ibn-khaldun",
+    "need": {
+     "visit": [
+      "tunis",
+      "cairo"
+     ]
+    },
+    "text": "Stop at Tunis or Cairo.",
+    "title": "The Introduction",
+    "wing": "ideas"
+   },
+   {
+    "dinars": 0,
+    "fact": "Ibn Rushd of Córdoba, judge and physician, was known in the medieval West as Averroes, the Commentator of Aristotle; he died in Marrakesh in 1198.",
+    "id": "q16",
+    "legacy": 2,
+    "museum": "person/ibn-rushd",
+    "need": {
+     "visit": [
+      "cordoba",
+      "marrakesh"
+     ]
+    },
+    "text": "Stop at Córdoba or Marrakesh.",
+    "title": "The Commentator",
+    "wing": "ideas"
+   },
+   {
+    "dinars": 1,
+    "fact": "The Blue Qur'an was written in gold on indigo-blue parchment in the ninth or tenth century; its leaves are now scattered among museums.",
+    "id": "q17",
+    "legacy": 2,
+    "museum": "object/al-mushaf-al-azraq",
+    "need": {
+     "visit": [
+      "kairouan"
+     ]
+    },
+    "text": "Stop at Kairouan.",
+    "title": "The Blue Qur'an",
+    "wing": "objects"
+   },
+   {
+    "dinars": 0,
+    "fact": "Al-Sufi, astronomer of Adud al-Dawla, finished his Book of Fixed Stars in 964; it holds the first record of Andromeda.",
+    "id": "q18",
+    "legacy": 2,
+    "museum": "person/al-sufi",
+    "need": {
+     "visit": [
+      "shiraz",
+      "isfahan"
+     ]
+    },
+    "text": "Stop at Shiraz or Isfahan.",
+    "title": "The Book of Fixed Stars",
+    "wing": "objects"
+   },
+   {
+    "dinars": 0,
+    "fact": "Mamluk sultans ordered gilded, enamelled glass lamps for mosques from the workshops of Damascus, Aleppo and Raqqa; some were made for named patrons.",
+    "id": "q19",
+    "legacy": 3,
+    "museum": "job/glassmaker",
+    "need": {
+     "tier": [
+      5,
+      1
+     ]
+    },
+    "text": "Hold a Grand Complex.",
+    "title": "The Mosque Lamp",
+    "wing": "objects"
+   },
+   {
+    "dinars": 0,
+    "fact": "The pulpit of the Kutubiyya Mosque in Marrakesh was made in Córdoba from 1137–1138 and is a wooden minbar with rich inlay.",
+    "id": "q20",
+    "legacy": 2,
+    "museum": "object/minbar-kutubiyya",
+    "need": {
+     "in_regions": [
+      [
+       "andalus",
+       "maghrib"
+      ],
+      2
+     ]
+    },
+    "text": "Hold two cities in al-Andalus and the Maghrib, in any mix.",
+    "title": "The Pulpit of Marrakesh",
+    "wing": "objects"
+   },
+   {
+    "dinars": 1,
+    "fact": "Ibn Muqla, an Abbasid vizier and master calligrapher who died in 940, is credited with codifying the rules of proportioned Arabic script.",
+    "id": "q21",
+    "legacy": 2,
+    "museum": "person/ibn-muqla",
+    "need": {
+     "visit": [
+      "baghdad"
+     ]
+    },
+    "text": "Stop at Baghdad.",
+    "title": "The Proportioned Script",
+    "wing": "words"
+   },
+   {
+    "dinars": 0,
+    "fact": "Ibn al-Nadim, a bookseller of Baghdad, finished in 987 a catalogue of every book in Arabic he knew of, with notes on its author.",
+    "id": "q22",
+    "legacy": 2,
+    "museum": "work/al-fihrist",
+    "need": {
+     "quests": 3
+    },
+    "text": "Have three other Quests already scored.",
+    "title": "The Bookseller's Catalogue",
+    "wing": "words"
+   },
+   {
+    "dinars": 0,
+    "fact": "Al-Khalil ibn Ahmad of Basra, who died in 791, is credited with Kitab al-Ayn, the first Arabic dictionary, and taught the grammarian Sibawayh.",
+    "id": "q23",
+    "legacy": 2,
+    "museum": "person/al-khalil-ibn-ahmad",
+    "need": {
+     "visit": [
+      "basra",
+      "kufa"
+     ]
+    },
+    "text": "Stop at Basra or Kufa.",
+    "title": "The First Dictionary",
+    "wing": "words"
+   },
+   {
+    "dinars": 0,
+    "fact": "Evliya Çelebi, born in Istanbul in 1611, travelled for forty-one years through the Ottoman lands and wrote the Seyahatname, his book of travels.",
+    "id": "q24",
+    "legacy": 2,
+    "museum": "person/evliya-celebi",
+    "need": {
+     "visit": [
+      "istanbul",
+      "bursa"
+     ]
+    },
+    "text": "Stop at Istanbul or Bursa.",
+    "title": "The Book of Travels",
+    "wing": "words"
+   },
+   {
+    "dinars": 0,
+    "fact": "Each year great pilgrim caravans set out from Cairo and Damascus for Makkah, led by a decorated empty litter called the mahmal.",
+    "id": "q25",
+    "legacy": 3,
+    "museum": "place/damascus",
+    "need": {
+     "journey": [
+      [
+       "damascus",
+       "cairo"
+      ],
+      [
+       "makkah",
+       "madinah"
+      ]
+     ]
+    },
+    "text": "Stop at Damascus or Cairo, and at Makkah or Madinah. Turn this card face up at the first stop; score it at the second.",
+    "title": "The Pilgrim Caravan",
+    "wing": "living"
+   },
+   {
+    "dinars": 0,
+    "fact": "A waqf is a gift of property whose income is set aside for good in perpetuity: schools, hospitals, fountains, bridges.",
+    "id": "q26",
+    "legacy": 2,
+    "museum": "concept/waqf",
+    "need": {
+     "endow": 3
+    },
+    "text": "Give 3 dinars to the Relief Fund.",
+    "title": "A Gift That Lasts",
+    "wing": "living"
+   },
+   {
+    "dinars": 2,
+    "fact": "Zakat, one of the five pillars of Islam, is a yearly share of wealth given to the poor and to others in need.",
+    "id": "q27",
+    "legacy": 1,
+    "museum": "concept/zakat",
+    "need": {
+     "relief": 1
+    },
+    "text": "Hold a Relief card.",
+    "title": "A Share for Those in Need",
+    "wing": "living"
+   },
+   {
+    "dinars": 0,
+    "fact": "In Jerusalem under Süleyman the Magnificent, his wife Hürrem Sultan founded a public soup kitchen.",
+    "id": "q28",
+    "legacy": 2,
+    "museum": "place/jerusalem",
+    "need": {
+     "tier": [
+      2,
+      3
+     ]
+    },
+    "text": "Hold a Caravanserai in each of three cities.",
+    "title": "The Open Kitchen",
+    "wing": "living"
+   },
+   {
+    "dinars": 0,
+    "fact": "Indonesia, a Southeast Asian archipelago, is the country with the largest Muslim population in the world.",
+    "id": "q29",
+    "legacy": 3,
+    "museum": "place/indonesia",
+    "need": {
+     "cities": 5
+    },
+    "text": "Hold five cities.",
+    "title": "The Largest Muslim Nation",
+    "wing": "today"
+   },
+   {
+    "dinars": 1,
+    "fact": "Al-Azhar in Cairo became a university in 988 and has drawn students from the provinces and foreign lands since the Middle Ages.",
+    "id": "q30",
+    "legacy": 2,
+    "museum": "building/al-azhar",
+    "need": {
+     "visit": [
+      "cairo"
+     ]
+    },
+    "text": "Stop at Cairo.",
+    "title": "A Thousand Years of Lessons",
+    "wing": "today"
+   },
+   {
+    "dinars": 0,
+    "fact": "Fazlur Rahman Khan, born in Dhaka, devised the tube structure that let Chicago's Sears Tower rise 110 storeys in 1973.",
+    "id": "q31",
+    "legacy": 3,
+    "museum": "person/fazlur-rahman-khan",
+    "need": {
+     "luminaries": 3
+    },
+    "text": "Host three Luminaries.",
+    "title": "The Tower Builder",
+    "wing": "today"
+   },
+   {
+    "dinars": 0,
+    "fact": "The Old Bridge of Mostar, built in 1566 by Mimar Hayruddin, a pupil of Sinan, was destroyed in the 1990s war and rebuilt.",
+    "id": "q32",
+    "legacy": 3,
+    "museum": "place/mostar",
+    "need": {
+     "relief": 2
+    },
+    "text": "Hold two Relief cards.",
+    "title": "The Bridge Rebuilt",
+    "wing": "today"
+   },
+   {
+    "dinars": 0,
+    "fact": "Spanish words such as azúcar (sugar) and algodón (cotton) come from the Arabic sukkar and qutn.",
+    "id": "q33",
+    "legacy": 2,
+    "museum": "concept/athar-al-arabiyya-fi-al-lughat",
+    "need": {
+     "tier": [
+      1,
+      4
+     ]
+    },
+    "text": "Hold a Market in each of four cities.",
+    "title": "Words from the Market",
+    "wing": "made"
+   },
+   {
+    "dinars": 0,
+    "fact": "The Banu Musa brothers of Baghdad described a hundred ingenious devices in their ninth-century Book of Ingenious Devices, including lamps that trim and feed themselves.",
+    "id": "q34",
+    "legacy": 4,
+    "museum": "group/banu-musa",
+    "need": {
+     "tier": [
+      4,
+      2
+     ]
+    },
+    "text": "Hold a Hospital and Observatory in each of two cities.",
+    "title": "The Book of Ingenious Devices",
+    "wing": "made"
+   },
+   {
+    "dinars": 2,
+    "fact": "Windmills turning on upright shafts were grinding grain in Sistan, on the eastern edge of Persia, by the tenth century.",
+    "id": "q35",
+    "legacy": 1,
+    "museum": "invention/sistan-vertical-axis-windmill",
+    "need": {
+     "tier": [
+      2,
+      2
+     ]
+    },
+    "text": "Hold a Caravanserai in each of two cities.",
+    "title": "The Mills of the East",
+    "wing": "made"
+   },
+   {
+    "dinars": 0,
+    "fact": "Potters in ninth-century Iraq painted a metallic lustre onto glazed clay; the craft later passed to Egypt, Persia and, via Muslim Spain, to Europe.",
+    "id": "q36",
+    "legacy": 2,
+    "museum": "invention/lustreware",
+    "need": {
+     "in_regions": [
+      [
+       "iraq",
+       "egypt",
+       "persia"
+      ],
+      2
+     ]
+    },
+    "text": "Hold two cities in Iraq, Egypt and Persia, in any mix.",
+    "title": "Lustre",
+    "wing": "made"
+   }
+  ]
+ },
+ "ordering": {
+  "cities": [
+   "damascus",
+   "aleppo",
+   "konya",
+   "bursa",
+   "istanbul",
+   "kairouan",
+   "fez",
+   "marrakesh",
+   "cordoba",
+   "seville",
+   "granada",
+   "timbuktu",
+   "kano",
+   "alexandria",
+   "cairo",
+   "baghdad",
+   "kufa",
+   "basra",
+   "shiraz",
+   "isfahan",
+   "nishapur",
+   "bukhara",
+   "samarkand",
+   "herat",
+   "lahore",
+   "delhi",
+   "agra"
+  ],
+  "harbours": [
+   "tunis",
+   "aden",
+   "kilwa",
+   "malacca"
+  ],
+  "houses": [
+   "caravan",
+   "pen",
+   "compass",
+   "arch",
+   "star",
+   "lamp"
+  ]
+ },
+ "schema": "islam-o-polee-rules-pack/1",
+ "source_files": {
+  "charters.yaml": {
+   "bytes": 5439,
+   "sha256": "d093c7fc207f575a3b63f565bbff542ebdf81210bad89d4fd4dc8c092ecf4538"
+  },
+  "chronicle.yaml": {
+   "bytes": 30989,
+   "sha256": "38e77d59348b608af28024a63e60cfeb91f7ccf9b899e36ba285564b80326322"
+  },
+  "core.yaml": {
+   "bytes": 15094,
+   "sha256": "db3fa11876b5020325ffacfc83f67b69ae7619d88f5a1a6a0ed1ebc6c1858fc4"
+  },
+  "luminaries.yaml": {
+   "bytes": 11170,
+   "sha256": "90d089553615521fed6e5e25baf2e50b54a21d540f1dc876ab9146fdbc2b6584"
+  },
+  "misc.yaml": {
+   "bytes": 9966,
+   "sha256": "cfbe6e6305f96928a1da5ac28dcae84bdb4a090707117ada6fc8c1b93131778e"
+  },
+  "quests.yaml": {
+   "bytes": 12903,
+   "sha256": "e7a905b27c018e0823fc59ec8853fa895119fab1e4261bdf6a233331be8bbc4d"
+  }
+ },
+ "validation": {
+  "command": "python3 boardgame/sim/check_data.py",
+  "output": "cards: 216  {'chronicle': 72, 'quests': 36, 'luminaries': 24, 'charters': 31, 'eras': 6, 'relief': 12, 'pacts': 6, 'houses': 6, 'reference': 6, 'honoured': 3, 'modes': 2, 'curator': 12}\nprinted strings checked: 534; museum links checked: 183\nfacts resting on a museum record: 184 of 184\nluminaries: 24 (12 women and girls first in file); student banners: 8\n\nOK: every check passed",
+  "status": "passed"
+ },
+ "version": "0.5.0"
+}
