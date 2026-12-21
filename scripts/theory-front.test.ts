@@ -10,8 +10,8 @@ import { parse } from "yaml";
 const read = (path: string) => readFileSync(join(import.meta.dirname, "..", path), "utf8").replace(/\r\n/g, "\n");
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
 const KEYS = ["eyebrow", "title", "lede", "go", "note"];
-// The theory is written in English and Arabic; the other languages say so until their translation is up.
-const NOT_YET: Record<string, RegExp> = { ur: /انگریزی اور عربی/, fr: /anglais et en arabe/, es: /inglés y en árabe/, tr: /İngilizce ve Arapça/, id: /Inggris dan Arab/ };
+// The theory is up in all seven languages (21 December 2026), so no banner may still say that it is in English and Arabic only.
+const NO_LONGER: Record<string, RegExp> = { ur: /انگریزی اور عربی/, fr: /anglais et en arabe/, es: /inglés y en árabe/, tr: /İngilizce ve Arapça/, id: /Inggris dan Arab/ };
 const AI: Record<string, RegExp> = { ar: /الذكاء الاصطناعي/, en: /AI models/, ur: /مصنوعی ذہانت/, fr: /IA/, es: /IA/, tr: /yapay zekâ/, id: /AI/ };
 const banner = read("site/src/components/TheoryFront.astro"), css = read("site/src/components/theory-front.css");
 const landing = read("site/src/components/Landing.astro"), layout = read("site/src/layouts/BaseLayout.astro"), footer = read("site/src/components/SiteFooter.astro");
@@ -56,11 +56,11 @@ describe("the theory banner and links on the museum", () => {
     expect(css).toContain('[dir="rtl"] .thf-scene { transform: scaleX(-1); }');
   });
 
-  it("says in all seven languages that it was made by AI and reviewed by no scholar, and where it is not translated yet", () => {
+  it("says in all seven languages that it was made by AI and reviewed by no scholar, and nowhere that it is still untranslated", () => {
     for (const lang of LANGS) {
       const dict = parse(read(`i18n/${lang}.yaml`)) as Record<string, Record<string, string>>;
       expect(Object.keys(dict.theory!).sort(), lang).toEqual([...KEYS].sort());
-      if (NOT_YET[lang]) expect(dict.theory!.lede, lang).toMatch(NOT_YET[lang]!);
+      if (NO_LONGER[lang]) expect(dict.theory!.lede, lang).not.toMatch(NO_LONGER[lang]!);
       expect(dict.theory!.note, lang).toMatch(AI[lang]!);
       expect(dict.theory!.note, lang).toContain("islam.museum");
       expect(dict.nav!.theory!.length, lang).toBeGreaterThan(3);
