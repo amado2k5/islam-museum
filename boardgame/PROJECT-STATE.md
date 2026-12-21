@@ -3,7 +3,7 @@
 The living record of the board game. Update it at the end of every working session. Design and decisions in full:
 `docs/engineering/111-board-game-islam-o-polee.md`.
 
-**Last updated:** 20 December 2026.
+**Last updated:** 21 December 2026.
 
 ## Founder's decisions (19 December 2026, in chat)
 
@@ -126,21 +126,24 @@ do not order a print yet. Checked against the files:
 5. Still open from Gemini's review: Luminary l21 repeats the Compass House's power; l14 is stronger than the Star
    House's die power.
 
-## 3D digital edition (planning, 20 December 2026; paused at the founder's request)
+## 3D digital edition (planning, 20 and 21 December 2026; nothing built)
 
 The founder asked for Islam-o-polee as a 3D game everywhere Monopoly is sold. The plan is
 `docs/engineering/112-islam-o-polee-3d-digital-game-plan.md`; **its section 12 says where the work stopped and how to
 resume.** Nothing is built, bought, signed in to or published.
 
-- **Decided in chat:** free game; Unity 6 with C#; itch.io, Steam, PlayStation, Xbox, Nintendo, Apple, Google Play,
-  Amazon, Windows and Mac, and anywhere else; 2 to 6 seats against computer Houses, several controllers on one console,
-  online play; the founder hosts nothing but the design must allow it.
+- **Decided in chat:** free game; Unity 6 with C#; 2 to 6 seats against computer Houses, several controllers on one
+  console, online play; the founder hosts nothing but the design must allow it. **Publisher (21 December 2026): the
+  founder, under personal accounts**, no company or not-for-profit for now. That covers itch.io, Steam, Nintendo, Apple,
+  Google Play, Amazon, the Microsoft Store, Epic and Windows and Mac downloads. **PlayStation and Xbox are parked**:
+  their forms ask for a registered company (plan section 5.2). No store account was opened by this work.
 - **Repository:** `amado2k5/islam-museum-islam-o-polee` (private, README only), working copy
   `/Volumes/exmicroSD/islam-museum-workspaces/islam-museum-islam-o-polee`. This folder stays the single source of the
   rules data, the rulebook and the simulator.
-- **Open:** the publisher (recommended: incorporate first), who pays the fees, the honorific, repository visibility, the
-  PlayStation and Xbox registrations (Muse), the Unity US$200,000 threshold, a support link.
+- **Open:** PlayStation and Xbox (leave out, or find a publishing partner), who pays the fees, the honorific, repository
+  visibility, the Unity US$200,000 threshold, a support link.
 - **Next:** the board-geometry exporter and rules-pack builder here, simulator traces, then the C# rules kernel.
+  Since 21 December 2026 the build work is assigned to Devin and ChatGPT (`coordination/PROTOCOL.md` and issues in the game repository); do not start it twice.
 
 ## Known limits
 
