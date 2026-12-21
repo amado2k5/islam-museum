@@ -726,7 +726,7 @@ class Game:
         """p rebuilds one stricken city of another player and takes a Relief card."""
         if self.relief_left <= 0:
             return False
-        targets = [c for c in self.stricken if self.owner.get(c) is not None and self.owner[c] is not p]
+        targets = sorted(c for c in self.stricken if self.owner.get(c) is not None and self.owner[c] is not p)
         if not targets:
             self.log_command(p, "relief-decision", accepted=False, reason="no-target")
             return False
