@@ -690,6 +690,8 @@ and entity types were used, so the plan matches them?
   Nintendo, Apple Game Center, Google Play Games and Amazon online services; the cost of Steam Datagram Relay.
 - Whether a free-only Google Play developer can skip the payments profile; code signing for Windows downloads; Amazon's fee and review terms.
 - Samsung Galaxy Store, Huawei AppGallery, GOG and any other store beyond the founder's list.
+- Whether a Canadian not-for-profit corporation qualifies for Apple's fee waiver; whether Steam charges the receiving account a new fee on a transfer;
+  the directors rules in the federal and Ontario statutes themselves.
 
 ## 11. Sources read on 20 December 2026
 
@@ -714,3 +716,47 @@ Museum files read: `boardgame/PROJECT-STATE.md`, `docs/engineering/111`, `boardg
 `boardgame/sim/islam_o_polee_sim.py`, `boardgame/build/board.py` and `parts.py`, `boardgame/docs/art-bible.md`, `docs/gaming/`
 (README, release-and-deploy, save-service, threat-model, ADR G-0005, G-0007, G-0012), `GOVERNANCE.md`, `AGENTS.md`,
 `docs/ai-change-gates.md`.
+
+Publisher decision (section 5.2). Pages read: Corporations Canada "Services, fees and processing times" and "Upcoming changes to not-for-profit
+corporation services"; ontario.ca "Cost and time required to register, change or search for a business name, corporation or not-for-profit";
+Apple Developer Program fee waiver and App transfer criteria. Search summaries only: Google Play "Transfer apps to a different developer account";
+Steamworks "Transferring Applications"; Microsoft Q&A threads on moving apps between accounts; Dun & Bradstreet Canada's D-U-N-S pages;
+Corporations Canada's glossary and by-law builder on directors.
+
+## 12. Where we stopped on 20 December 2026, and how to resume
+
+The founder stopped the work here, to resume later. **Nothing is built, bought, signed in to or published; no store, engine or company account was
+created by this work; nothing was done on the PlayStation or Xbox registrations.**
+
+### Choices made (the founder, in chat, 20 December 2026)
+
+| Choice | Decision |
+| --- | --- |
+| The game | A 3D digital edition of the printed Islam-o-polee |
+| Price | **Free** |
+| Engine | **Unity 6 with C#** (approved) |
+| Where | itch.io, Steam, PlayStation, Xbox, Nintendo, Apple (iPhone, iPad, Mac), Google Play, Amazon (Fire TV and Fire tablets), Windows and Mac downloads, and anywhere else |
+| Players | 2 to 6 seats against computer Houses, several controllers on one console, and online |
+| Hosting | The founder hosts nothing; the design must still allow hosting |
+| Repository | `amado2k5/islam-museum-islam-o-polee`, private, working copy on the microSD |
+
+### Still open (with the recommendation where there is one)
+
+1. **Publisher:** recommended to incorporate first and register every store as the organisation (section 5.2). **Not yet decided.**
+2. Who pays the stores' fees, the Unity Pro licence and any online-service overage for a free game.
+3. Whether the game shows the honorific after "the Prophet".
+4. Whether the game repository becomes public.
+5. The state of the PlayStation and Xbox registrations Muse is handling.
+6. Whether the museum or founder has more than US$200,000 in funding or revenue (Unity Pro threshold).
+7. Whether the game carries a support link.
+
+### What to do first on resuming
+
+1. Read this section and section 0, then `boardgame/PROJECT-STATE.md`.
+2. Ask the founder for the publisher decision and the Muse registration status.
+3. If more than a few weeks have passed, re-read the fees, thresholds, review times, console rules and Godot's console status (sections 3 and 5).
+4. Start Phase 0 (section 6): the `board-geometry.json` exporter and the rules-pack builder in `boardgame/`; instrument the simulator to write traces;
+   then the C# kernel in the game repository. None of this needs money or a sign-in.
+5. **The founder's own steps come before the Unity table:** a Unity account and its licence terms (sign-in and acceptance are his), then installing
+   Unity; measure import and build times on the microSD.
+
