@@ -477,6 +477,20 @@
       "kind": "public-download",
       "name": "Cisco Umbrella Top 1M list (2026-12-19), public download",
       "public": true
+    },
+    {
+      "id": "E73",
+      "kind": "public-download",
+      "name": "Tranco full list LGNZ4 (2026-12-20), public download",
+      "sha256": "85bbc7448b4b6c6226b5f06158f5400b4b201ad72d000681b47a4409b1ce71cc",
+      "public": true
+    },
+    {
+      "id": "E74",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-20), public download",
+      "sha256": "d9a751c08a46360543d64f05022d74ab92142bf20a46213aa3c0fd02b650780e",
+      "public": true
     }
   ],
   "rankings": [
@@ -805,6 +819,18 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-12-20",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 269600,
+      "exact": true,
+      "observed": "2026-12-20",
+      "evidence": "E73",
+      "status": "verified-file",
+      "note": "Exact row '269600,islam.museum' in the full list LGNZ4 of 4,161,746 domains (line 269600).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "umbrella-2026-11-30",
       "provider": "Cisco Umbrella",
       "metric": "rank",
@@ -1042,6 +1068,18 @@
       "evidence": "E72",
       "status": "verified-file",
       "note": "islam.museum does not appear in the Cisco Umbrella Top 1M list published 2026-12-19 (the full file of 1,000,000 rows was checked; the CSV inside the published zip is timestamped 2026-12-19 01:24 UTC); it stood at row '474805,islam.museum' in the list of 2026-12-18. Umbrella's daily DNS-query list is volatile.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-20",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 418181,
+      "exact": true,
+      "observed": "2026-12-20",
+      "evidence": "E74",
+      "status": "verified-file",
+      "note": "Exact row '418181,islam.museum' in the Cisco Umbrella Top 1M list published 2026-12-20 (1,000,000 rows; CSV inside the published zip timestamped 2026-12-20 00:53 UTC), back in the list after the 2026-12-19 absence and up from row '474805,islam.museum' on 2026-12-18. Umbrella's daily DNS-query list is volatile.",
       "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
     },
     {
@@ -1383,6 +1421,11 @@
         {
           "date": "2026-12-19",
           "rank": 275627,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 269600,
           "status": "verified-file"
         }
       ],
