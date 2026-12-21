@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "h:tirmidhi-2317"
           teach: |
-            Narrated by Abu Hurayrah: part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual. In the open dataset Ahmad Shakir and al-Albani call it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak.
+            Narrated by Abu Hurayrah: part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual. In the open dataset al-Albani calls it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak.
         - type: sort
           id: first-card
           evidence: guided
@@ -55,7 +55,7 @@ investigation:
         - type: source
           ref: "h:tirmidhi-2007"
           teach: |
-            Narrated by Hudhayfah: do not be people with no mind of their own, who follow others in good or wrong. Al-Tirmidhi calls it fair and unusual. In the open dataset Ahmad Shakir and al-Albani call it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
+            Narrated by Hudhayfah: do not be people with no mind of their own, who follow others in good or wrong. Al-Tirmidhi calls it fair and unusual. In the open dataset al-Albani calls it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
         - type: choice
           id: chain-word
           evidence: guided
@@ -196,12 +196,12 @@ checks:
         show: "h:tirmidhi-2007"
         rationale: "Setting named labels side by side, from lesson 17."
         type: choice
-        prompt: "The record for this report gives weak from Ahmad Shakir and fair from Bashar Awwad Maruf. Which line reports both fairly?"
+        prompt: "The record for this report gives weak from al-Albani and fair from Bashar Awwad Maruf. Which line reports both fairly?"
         options:
-          - { id: pair, text: "Shakir calls it weak; Maruf calls it fair.", correct: true, feedback: "Yes. Each label stays with its owner in the same kind of sentence." }
-          - { id: blend, text: "Shakir and Maruf both find it somewhat doubtful.", feedback: "This blends two different labels into a new one neither gave." }
-          - { id: tilt, text: "Though Maruf says fair, Shakir rightly says weak.", feedback: "The word rightly makes the writer the judge." }
-          - { id: flip, text: "Shakir calls it fair; Maruf calls it weak.", feedback: "The two labels have been swapped." }
+          - { id: pair, text: "Al-Albani calls it weak; Maruf calls it fair.", correct: true, feedback: "Yes. Each label stays with its owner in the same kind of sentence." }
+          - { id: blend, text: "Al-Albani and Maruf both find it somewhat doubtful.", feedback: "This blends two different labels into a new one neither gave." }
+          - { id: tilt, text: "Though Maruf says fair, al-Albani rightly says weak.", feedback: "The word rightly makes the writer the judge." }
+          - { id: flip, text: "Al-Albani calls it fair; Maruf calls it weak.", feedback: "The two labels have been swapped." }
         unsure: "Match each name to its own label."
         hint: "Check each name, and check for words that lean one way."
       - id: hd-g12.u5.cb.4

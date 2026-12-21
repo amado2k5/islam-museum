@@ -105,14 +105,14 @@ steps:
     blocks:
       - type: story
         text: |
-          Your friend shows you a page of notes on the same report. It says: "Sahih al-Bukhari, 6018. Speaker: Abu Hurayrah. Main points, for whoever believes in Allah and the Last Day: be generous to a guest; say what is good or stay silent."
+          Your friend shows you a page of notes on the same report. It says: "Sahih al-Bukhari, 6018. Narrator: Abu Hurayrah; speaker: Prophet Muhammad. Main points, for whoever believes in Allah and the Last Day: be generous to a guest; say what is good or stay silent."
       - type: choice
         id: fix
         evidence: independent
         prompt: Which change does the page need most?
         options:
           - id: both
-            text: "Change Abu Hurayrah to narrator, and add the point about not harming a neighbour."
+            text: "Name Abu Hurayrah as narrator (not speaker), and add the point about not harming a neighbour."
             correct: true
             feedback: "Yes. Abu Hurayrah passed the report on, so the speaker line should name Prophet Muhammad. One of the three points was also missing."
           - id: drop

@@ -134,7 +134,7 @@ steps:
           options:
             - { id: owner, text: "So a reader knows who weighed the views and can check it.", correct: true, feedback: "Yes. A judgement needs an owner as much as a view does." }
             - { id: long, text: "So the sentence grows longer and looks more learned to others.", feedback: "Length is not the aim. Being checkable is." }
-            - { id: end, text: "So that nobody is allowed to question the judgement again.", feedback: "Naming him does not close the question." }
+            - { id: end, text: "So nobody may question it again.", feedback: "Naming him does not close the question." }
         unsure: "Which view did he record, and which did he favour?"
         hint: "Check each report for who holds what."
         retry:

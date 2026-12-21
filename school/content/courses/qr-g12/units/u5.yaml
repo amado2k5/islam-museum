@@ -56,7 +56,7 @@ investigation:
           prompt: Which sentence best repairs the claim about 16:43?
           options:
             - { id: label, text: "Al-Sa'di draws from it that those who do not know should ask.", correct: true, feedback: "Yes. It names who draws the wider lesson and does not present it as the setting." }
-            - { id: cut, text: "The verse has no lesson at all for anyone who is studying today.", feedback: "That drops al-Sa'di's reading." }
+            - { id: cut, text: "The verse has no lesson today.", feedback: "That drops al-Sa'di's reading." }
             - { id: firm, text: "All commentators say it was revealed mainly for pupils and teachers.", feedback: "Nothing read says this. The setting given is about messengers." }
           unsure: "Who draws the lesson about asking, and from what?"
           hint: "Look for a named holder."

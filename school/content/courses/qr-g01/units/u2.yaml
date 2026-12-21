@@ -105,7 +105,7 @@ checks:
         options:
           - id: surah-112-al-ikhlas
             text: Surah 112, al-Ikhlas
-            feedback: It opens al-Ikhlas, uncounted. Here it is ayah one.
+            feedback: In al-Ikhlas the basmalah is uncounted. Here, in al-Fatihah, it is ayah one.
           - id: no-surah
             text: No surah
             feedback: It is in the Qur'an.
@@ -217,7 +217,7 @@ checks:
             feedback: Yes. The opening line is not counted.
           - id: five
             text: Five
-            feedback: Our copy counts four ayahs. Some other recognised traditions count five. The words are the same.
+            feedback: Our copy counts four ayahs. Some other recognised traditions count five. They count the words lam yalid. Those words mean “He has no child”. They count them as a separate ayah. The words of the surah are the same either way.
         unsure: Listen to each one again.
         hint: Count the numbered ayahs.
       - id: qr-g01.u2.cb.4
@@ -255,7 +255,7 @@ checks:
             feedback: Seven is for al-Fatihah.
           - id: the-number-five
             text: The number five
-            feedback: Our copy counts four ayahs. Some other recognised traditions count five. The words are the same.
+            feedback: Our copy counts four ayahs. Some other recognised traditions count five. They count the words lam yalid. Those words mean “He has no child”. They count them as a separate ayah. The words of the surah are the same either way.
         unsure: How many ayahs did Lina count?
         hint: Count the pears.
 updated: 2026-12-16

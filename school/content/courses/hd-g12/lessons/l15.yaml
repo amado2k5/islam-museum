@@ -49,7 +49,7 @@ steps:
         term: unusual
       - type: source
         ref: "h:tirmidhi-1987"
-        teach: "Jami al-Tirmidhi 1987, from Abu Dharr: be mindful of Allah wherever you are, follow a bad deed with a good one that wipes it out, and treat people with good character. Al-Tirmidhi calls it fair and sound."
+        teach: "Jami al-Tirmidhi 1987, from Abu Dharr: be mindful of Allah wherever you are, follow a bad deed with a good one that wipes it out, and treat people with good character. Al-Tirmidhi calls it fair (hasan). Some copies of his book read fair and sound (hasan sahih); Ibn Rajab, a later commentator — not the speaker or the narrator — records fair and calls the word sound found in some copies unlikely."
       - type: text
         text: |
           So unusual here is about routes, not about odd content. Fair is his verdict word. This lesson does not define its technical limits. Others judge too: for 2007, the open dataset records al-Albani calling it weak and Bashar Awwad Maruf fair.
@@ -64,7 +64,7 @@ steps:
         setup: "Our own note on report 2007."
         moves:
           - { label: The collector, text: "Al-Tirmidhi: fair and unusual, known to him only this way." }
-          - { label: Others, text: "Al-Albani and Ahmad Shakir: weak. Bashar Awwad Maruf: fair." }
+          - { label: Others, text: "Al-Albani: weak. Bashar Awwad Maruf: fair." }
           - { label: Where from, text: "Recorded in an open dataset, not a printed scholarly edition." }
       - type: choice
         id: rewrite
@@ -88,7 +88,7 @@ steps:
         evidence: independent
         prompt: What is the best repair?
         options:
-          - { id: who, text: "Write that al-Tirmidhi calls it fair and sound.", correct: true, feedback: "Yes. It names the judge and keeps both of his words." }
+          - { id: who, text: "Write that al-Tirmidhi calls it fair, noting some copies add sound.", correct: true, feedback: "Yes. It names the judge, keeps his word fair, and notes the copy difference without deciding it." }
           - { id: agree, text: "Write that it is sound by every scholar's agreement.", feedback: "Nothing shown says that all agree." }
           - { id: mine, text: "Write that you have checked it and find it sound.", feedback: "A learner reports gradings and does not make them." }
         unsure: "Whose word is sound in the description?"
@@ -96,13 +96,13 @@ steps:
         retry:
           prompt: "A second note reads: Report 2007 is graded fair. Nothing else is written. What is the best repair?"
           options:
-            - { id: both, text: "Say who calls it fair and who calls it weak.", correct: true, feedback: "Yes. Al-Tirmidhi and Maruf call it fair; al-Albani and Shakir call it weak, as recorded." }
+            - { id: both, text: "Say who calls it fair and who calls it weak.", correct: true, feedback: "Yes. Al-Tirmidhi and Maruf call it fair; al-Albani calls it weak, as recorded." }
             - { id: drop, text: "Delete the grading, because scholars disagree on it.", feedback: "A disagreement is something to report, with names." }
             - { id: pick, text: "Keep only the grading that you find more convincing.", feedback: "That hides a recorded view and puts your choice in its place." }
 
 recall:
   - { id: hd-g12.u4.l15.r1, q: "What does al-Tirmidhi's unusual refer to for report 2007?", a: "He knows the report only through this route." }
-  - { id: hd-g12.u4.l15.r2, q: "Who grades report 2007 weak, as recorded in the open dataset?", a: "Ahmad Shakir and al-Albani." }
+  - { id: hd-g12.u4.l15.r2, q: "Who grades report 2007 weak, as recorded in the open dataset?", a: "Al-Albani." }
 paper:
   title: A grading table
   text: "Make a table with columns for report number, who judged, and the word used. Fill it for 2007 and 1987 from memory, then check against the lesson. In one line, say what unusual was about."

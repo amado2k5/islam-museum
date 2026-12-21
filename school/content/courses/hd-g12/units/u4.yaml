@@ -207,9 +207,9 @@ checks:
         type: choice
         prompt: "Which statement keeps to what is shown?"
         options:
-          - { id: fs, text: "Al-Tirmidhi calls this report fair and sound.", correct: true, feedback: "Yes. These are his words as described." }
+          - { id: fs, text: "Al-Tirmidhi calls this report fair; some copies add sound.", correct: true, feedback: "Yes. Fair is his word as recorded by Ibn Rajab; some copies add sound." }
           - { id: fu, text: "Al-Tirmidhi calls this report fair and unusual.", feedback: "That is said of 2007, not of 1987." }
-          - { id: all, text: "Every scholar agrees that this report is sound.", feedback: "Only al-Tirmidhi's judgement is shown." }
+          - { id: all, text: "Every scholar agrees that this report is sound.", feedback: "The judgements shown do not say that." }
         unsure: "Whose words are reported and what are they?"
         hint: "Check each word against the description."
       - id: hd-g12.u4.cb.4

@@ -39,7 +39,7 @@ steps:
       text: Only the box, since it is a thing left with her.
       feedback: A box is a clear case. Test whether the word stops there.
     - id: money
-      text: None, unless money has changed hands.
+      text: None, unless money changed hands.
       feedback: Nothing so far mentions money. Read on.
     unsure: Think about what people are relying on her for in each case.
     hint: Ask who is relying on her, and for what.
@@ -156,7 +156,7 @@ steps:
         correct: true
         feedback: Yes. It marks both the source of the idea and the step taken.
       - id: claim
-        text: Say all five commentators discuss class reps.
+        text: Say all five discuss class reps.
         feedback: None of them was read saying anything about class reps.
       - id: none
         text: Say commentators never speak of office at all.

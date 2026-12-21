@@ -50,7 +50,7 @@ steps:
         term: iqra
       - type: text
         text: |
-          Al-Qurtubi says that most commentators take these to be the first verses revealed, relying on a report from Aishah in al-Bukhari (Sahih al-Bukhari 3). He records other views and judges this one sound.
+          Al-Qurtubi says that most commentators take these to be the first verses revealed, relying on a report narrated by Aishah in al-Bukhari (Sahih al-Bukhari 3), in which the angel came to Prophet Muhammad and asked him to read. He records other views and judges this one sound.
 
           Al-Sa'di explains that Prophet Muhammad did not then know scripture, and that Jibril pressed him until he recited. Al-Tabari explains reading in the name of your Lord as mentioning your Lord.
       - type: gloss
@@ -138,7 +138,7 @@ steps:
           prompt: Why is that revision better?
           options:
             - { id: size, text: "It claims only the agreement the source reports.", correct: true, feedback: "Yes. Most is not all, and the name lets a listener check." }
-            - { id: soft, text: "A softer sentence is always safer than a firm one.", feedback: "Softness is not the test. A firm sentence is right when the source supports it." }
+            - { id: soft, text: "Softer is always safer.", feedback: "Softness is not the test. A firm sentence is right when the source supports it." }
             - { id: long, text: "Adding a famous name makes a talk more convincing.", feedback: "A name is there so the claim can be checked, not to impress." }
         unsure: "What did al-Qurtubi actually say about how many agree, and about other views?"
         hint: "Compare the words every and most."

@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A pupil looks closely at a verse of surah al-Mulk and spots a very small letter mim above a word. "Why is there a tiny letter here?" she asks. Her friend says, "Look at the letter that comes next."
+          A pupil looks closely at a verse of surah al-Mulk and spots a very small letter mim below the ending of a word. "Why is there a tiny letter here?" she asks. Her friend says, "Look at the letter that comes next."
       - type: choice
         id: predict
         evidence: predict
@@ -60,7 +60,7 @@ steps:
         marks:
           - { words: [14, 15], label: "A tanwin at the end of word 14, then ba at the start of word 15." }
         teach: |
-          Word 14 ends in tanwin and word 15 begins with ba. So the n sound turns into a mim sound, hidden, with a nasal sound. The small mim on word 14 marks the change. Listen with a teacher or a recitation your family uses.
+          Word 14 ends in tanwin and word 15 begins with ba. So the n sound turns into a mim sound, hidden, with a nasal sound. The small mim below the tanwin on word 14 marks the change (with a kasratan the small mim is printed below; with a fathatan or dammatan it is printed above). Listen with a teacher or a recitation your family uses.
       - type: more
         title: Where the rule is listed
         source: "w:tuhfat-al-atfal"

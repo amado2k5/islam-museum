@@ -135,7 +135,7 @@ steps:
           options:
             - { id: accept, text: "Ask whether each side would accept it.", correct: true, feedback: "Yes. If one side would object, it is not shared." }
             - { id: short, text: "Ask whether it is the shortest sentence.", feedback: "A short sentence can still take one side." }
-            - { id: like, text: "Ask whether you agree with it yourself.", feedback: "Your agreement does not show what the two commentators share." }
+            - { id: like, text: "Ask if you agree yourself.", feedback: "Your agreement does not show what the two commentators share." }
         unsure: "Remove what only one commentator adds. What is left?"
         hint: "Check each sentence against both readings."
         retry:

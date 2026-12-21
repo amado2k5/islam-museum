@@ -51,7 +51,7 @@ steps:
         term: praise
       - type: text
         text: |
-          In the city of Mali he met the judge, Ali ibn Abd al-Rahman al-Jami'i. He calls him a good man of noble character.
+          In the city of Mali he met the judge, Abd al-Rahman. He calls him a good man of noble character.
 
           He also praises an earlier ruler, Mansa Musa. He calls him generous and virtuous, and says Musa gave a man named Abu Ishaq al-Sahili four thousand mithqals of gold in one day.
       - type: gloss
@@ -64,7 +64,7 @@ steps:
         setup: "Turn this into a label sentence: the judge in Mali was a good man."
         moves:
           - { label: Name the speaker, text: "Ibn Battuta says..." }
-          - { label: Name who is praised, text: "...the judge Ali ibn Abd al-Rahman..." }
+          - { label: Name who is praised, text: "...the judge Abd al-Rahman..." }
           - { label: Keep it as his view, text: "...was a good man of noble character." }
 
   - id: sort

@@ -86,7 +86,7 @@ investigation:
           prompt: "Daniyal asks an AI assistant to write his essay and plans to hand it over as his own reading. What is best?"
           options:
             - { id: own, text: "Write it himself; check any help and say how he used it.", correct: true, feedback: "Yes. The claims stay his, and the reader knows about the help." }
-            - { id: copy, text: "Rewrite it in his own words and leave the help unmentioned.", feedback: "New wording does not check the claims, and hides the help." }
+            - { id: copy, text: "Rewrite it and hide the help.", feedback: "New wording does not check the claims, and hides the help." }
             - { id: hide, text: "Change some words so that nobody can tell where it came from.", feedback: "Changed words still hide the source of the work." }
           unsure: "Whose reading is the essay meant to show?"
           hint: "Think about honesty and checking."
@@ -126,7 +126,7 @@ investigation:
             The third and fourth stops concern answering. In 17:53 God's servants are to be told to speak what is kindlier. Al-Tabari reports from al-Hasan an example: not answering in kind. In 41:34 evil is to be repelled with what is better, so that an enemy may become like a close friend. Ma'arif al-Qur'an reports from Ibn Abbas patience when angry, forbearance and pardon. These stops need a limit that is my own: answering well is not keeping silent about harm. Someone threatened tells a trusted adult, and another if the first does not help. No proof is needed first, and nobody should confront a person or gather evidence if that puts them at risk. A kind reply and a request for help can go together.
         - type: text
           text: |
-            Fifth is 49:11-12, which turns to speech about people who cannot answer: mockery, insulting nicknames, suspicion, spying and backbiting. Al-Sa'di explains backbiting as saying of your brother what he dislikes, even if it is true; the report in Sahih Muslim 2589 calls an untrue statement slander. This stop answers a mistake I once made in an earlier draft, that truth alone makes talk fair. It also has a limit: telling a teacher that someone is at risk is seeking help, not backbiting. My question here is simple: would I say this if the person could hear me and answer? If not, I wait.
+            Fifth is 49:11-12, which turns to speech about people who cannot answer: mockery, insulting nicknames, suspicion, spying and backbiting. Al-Sa'di explains backbiting as saying of your brother what he dislikes, even if it is true; the report in Sahih Muslim 2589, narrated by Abu Hurayrah reporting Prophet Muhammad, calls an untrue statement slander. This stop answers a mistake I once made in an earlier draft, that truth alone makes talk fair. It also has a limit: telling a teacher that someone is at risk is seeking help, not backbiting. My question here is simple: would I say this if the person could hear me and answer? If not, I wait.
         - type: text
           text: |
             I end with 50:18: no word is uttered without an observer ready. Commentators differ about what is written. Ibn Kathir says no word is left out, while al-Tabari also gives Ikrimah's view that only good and evil are written. I have not found a reason in my reading that obliges me to drop the second report, though Ibn Kathir gives one for the first, the general wording. I leave it open. Either way, the passage gives me a reason to think before speaking, which is where the path began.
@@ -286,7 +286,7 @@ checks:
         prompt: "A study group's pathway puts 17:36 first. A member asks why. What answer helps most?"
         options:
           - { id: reason, text: "We start with care in claims; that is our choice.", correct: true, feedback: "Yes. It gives a reason and owns the choice." }
-          - { id: fact, text: "Because it speaks of knowledge, so it belongs first.", feedback: "Belonging to a theme does not show why it comes first." }
+          - { id: fact, text: "It speaks of knowledge, so first.", feedback: "Belonging to a theme does not show why it comes first." }
           - { id: none, text: "Because a commentator says it is about checking claims.", feedback: "A commentator explains the verse, not your group's order." }
         unsure: "Whose decision was the order?"
         hint: "Look for an answer that gives a reason without overclaiming."

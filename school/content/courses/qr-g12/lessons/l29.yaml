@@ -110,14 +110,14 @@ steps:
           options:
             - { id: see, text: "It lets the reader judge why the stop belongs.", correct: true, feedback: "Yes, and the reader may disagree, which is fine." }
             - { id: proof, text: "It proves that the order is the only correct one.", feedback: "No order here is the only correct one." }
-            - { id: fill, text: "It shows that each stop came from a commentator.", feedback: "The order and choice are the curator's, so the reason is too." }
+            - { id: fill, text: "It shows a commentator chose it.", feedback: "The order and choice are the curator's, so the reason is too." }
         unsure: "What would a reader ask about that seventh stop?"
         hint: "Ask what the reader gains from the stop."
         retry:
           prompt: "Another one. A friend says Sara's order, by surah number, is wrong because theirs goes by question. What can Sara say?"
           options:
             - { id: both, text: "Both can work; mine follows surah order, and I say why.", correct: true, feedback: "Yes. She states her principle without calling it the only one." }
-            - { id: only, text: "Surah order is the only order a serious pathway can use.", feedback: "That rules out sensible choices without a reason." }
+            - { id: only, text: "Surah order is the only serious order.", feedback: "That rules out sensible choices without a reason." }
             - { id: drop, text: "Any order will do, so there is nothing to explain at all.", feedback: "Several orders can work, and each still needs its reason." }
 
 recall:

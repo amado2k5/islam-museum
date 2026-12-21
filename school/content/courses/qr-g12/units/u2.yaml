@@ -195,7 +195,7 @@ checks:
         prompt: "What would count as giving a verdict in a report of two views?"
         options:
           - { id: win, text: "Saying that one view is right and the other one wrong.", correct: true, feedback: "Yes. A fair report need not decide." }
-          - { id: owner, text: "Saying which commentator reports each of the two views.", feedback: "That is attribution, not a verdict." }
+          - { id: owner, text: "Saying who reports each view.", feedback: "That is attribution, not a verdict." }
           - { id: share, text: "Saying what the two views have in common with each other.", feedback: "That is finding shared ground." }
         unsure: "Which of these decides between them?"
         hint: "Look for the word that judges."

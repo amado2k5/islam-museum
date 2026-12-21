@@ -209,7 +209,7 @@ checks:
         kind: apply
         rationale: "Applying the present markers, from lesson 6."
         type: choice
-        prompt: "{w:p1s7} has yaktubu, he writes. Which form would be said of a woman?"
+        prompt: "{w:p1s7} has yaktubu, he writes. Which present form would be said of a woman, meaning she writes?"
         options:
           - { id: ta, text: "taktubu", correct: true, feedback: "Yes. On this verb ta- marks she." }
           - { id: at, text: "katabat", feedback: "That is the past: she wrote." }

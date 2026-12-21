@@ -6,7 +6,7 @@ title: Say it three times
 question: How did Prophet Muhammad help people understand?
 outcome:
   id: hd-g02.u1.o1
-  can: retell that he often said things three times so people understood
+  can: retell this — when he spoke, he repeated a word three times. He did so until it was understood.
 minutes: 6
 updated: '2026-12-16'
 review:
@@ -118,12 +118,12 @@ steps:
   - type: choice
     id: guided
     evidence: guided
-    prompt: In Anas's report, how many times did he say things?
+    prompt: In Anas's report, how many times would he repeat a word?
     options:
     - id: a
       text: Three times.
       correct: true
-      feedback: Yes. Three times, so people understood.
+      feedback: Yes. Three times, until it was understood.
     - id: b
       text: Only once.
       feedback: Anas told us he repeated words.
@@ -172,7 +172,7 @@ steps:
     asset: hd-g02-chat-bubbles
 recall:
 - id: hd-g02.u1.l1.r1
-  q: Why did he often say things three times?
+  q: Why did he repeat a word three times?
   a: So people understood.
 - id: hd-g02.u1.l1.r2
   q: Who told us about it?

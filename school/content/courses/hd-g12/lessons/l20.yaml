@@ -45,7 +45,7 @@ steps:
         teach: |
           Jami al-Tirmidhi 2007, narrated by Hudhayfah, says not to be people with no mind of their own, who do whatever others do, good or wrong. Make up your mind to do good when people do, and not to act unjustly when they do. Al-Tirmidhi calls it fair and unusual, known to him only by this route.
         applies: |
-          As recorded in the open dataset: Ahmad Shakir and al-Albani call it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
+          As recorded in the open dataset: Al-Albani calls it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
       - type: gloss
         term: cite
       - type: gloss
@@ -87,7 +87,7 @@ steps:
         evidence: guided
         prompt: "\"Al-Albani and Zubayr Ali Zai call Tirmidhi 2007 weak.\" What is wrong?"
         options:
-          - { id: zz, text: "Zubayr Ali Zai's recorded label is that its chain is fair.", correct: true, feedback: "Yes. The sentence puts words in his mouth. Ahmad Shakir is the other name with weak." }
+          - { id: zz, text: "Zubayr Ali Zai's recorded label is that its chain is fair.", correct: true, feedback: "Yes. The sentence puts words in his mouth. Al-Albani is the name recorded with weak." }
           - { id: aa, text: "Al-Albani's recorded label for this particular report is only fair.", feedback: "Al-Albani is recorded as calling it weak." }
           - { id: num, text: "A grading may never be given with a report number.", feedback: "Giving the number helps a reader find what was graded." }
         unsure: "Look again at each name in the recorded list."

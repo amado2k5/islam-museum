@@ -154,7 +154,7 @@ checks:
         prompt: "A made-up chess club finds rules written by members long ago. What should it do before treating them as binding?"
         options:
           - { id: ask, text: "Ask when and for whom they were written, and decide what still fits.", correct: true, feedback: "Yes. The rules may inform the decision without making it." }
-          - { id: bind, text: "Follow them all, since old rules always apply to later members.", feedback: "Age alone does not make them apply." }
+          - { id: bind, text: "Follow them all in the same way, since old rules always apply to later members.", feedback: "Age alone does not make them apply." }
           - { id: burn, text: "Ignore them, since nothing old can help a new group.", feedback: "They may raise useful questions." }
         unsure: "What would you want to know about their setting?"
         hint: "Start with who the rules were for."

@@ -140,7 +140,7 @@ steps:
           prompt: "Another one. Idris wants to know what a commentator says about a verse. Who is the better person to ask?"
           options:
             - { id: read, text: "Someone who has read it and can show him the place.", correct: true, feedback: "Yes. The knowledge fits the question and can be checked." }
-            - { id: popular, text: "Someone whom many classmates follow and like to quote.", feedback: "Being popular does not show that the person has read the commentary." }
+            - { id: popular, text: "Someone many classmates quote.", feedback: "Being popular does not show that the person has read the commentary." }
             - { id: older, text: "Whoever in the group is oldest, whatever they have read.", feedback: "Age may bring much wisdom, but this question needs someone who has read the text." }
 
 recall:

@@ -127,7 +127,7 @@ steps:
     - - i1
       - i2
       - i3
-    why: First one stone, then a base, then more.
+    why: First set a low base. Then lay the next row of stones. Then add more stones on top.
     hint: Think what happens before stones go on top.
   - type: choice
     id: own
@@ -137,7 +137,7 @@ steps:
     - id: a
       text: His son, Ismail.
       correct: true
-      feedback: Yes. The verse names Ismail.
+      feedback: Yes. Ismail was Prophet Ibrahim’s son, and the verse names him.
     - id: b
       text: His friend, Abu Bakr.
       feedback: Abu Bakr lived much later.

@@ -50,7 +50,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: A surah has small numbered parts. Each one is an ayah. Gran reads al-Ikhlas. First comes the opening line. It is not counted here. Then come four ayahs. Our copy counts four ayahs. Some other recognised traditions count five. The words are the same. Lina moves one bead for each ayah.
+        text: A surah has small numbered parts. Each one is an ayah. Gran reads al-Ikhlas. First comes the opening line. It is not counted here. Then come four ayahs. Our copy counts four ayahs. Some other recognised traditions count five. They count the words lam yalid. Those words mean “He has no child”. They count them as a separate ayah. The words of the surah are the same either way. Lina moves one bead for each ayah.
       - type: gloss
         term: ayah
       - type: source
@@ -92,7 +92,7 @@ steps:
         options:
           - id: five
             text: Five
-            feedback: Our copy counts four ayahs. Some other recognised traditions count five. The words are the same.
+            feedback: Our copy counts four ayahs. Some other recognised traditions count five. They count the words lam yalid. Those words mean “He has no child”. They count them as a separate ayah. The words of the surah are the same either way.
             picture: qr-g01-beads-5
           - id: seven
             text: Seven
@@ -139,4 +139,4 @@ paper:
   title: On paper
   text: Draw four beads on a string.
 band: 1-2
-adult_note: Read the four plain meanings, pausing after each. Do not count the opening line.
+adult_note: Read the four simple-words explanations, pausing after each. Do not count the opening line.

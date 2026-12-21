@@ -187,7 +187,7 @@ steps:
       prompt: Why does that reply hold?
       options:
       - id: words
-        text: It follows the words of the verse as a whole.
+        text: It mentions both halves, so every detail in it must be right.
         correct: true
         feedback: Right. That is what restating means.
       - id: feel

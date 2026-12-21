@@ -163,7 +163,7 @@ steps:
       prompt: Why?
       options:
       - id: honest
-        text: It tells the reader which part is reasoning and which is text.
+        text: It is shorter and simpler than the note it replaces here.
         correct: true
         feedback: Right.
       - id: safe

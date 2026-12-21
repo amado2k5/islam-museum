@@ -184,7 +184,7 @@ steps:
       prompt: Why?
       options:
       - id: only
-        text: It reports the response and adds no origin or meaning.
+        text: It repeats the account in exactly the same words as before.
         correct: true
         feedback: Right.
       - id: 'true'
